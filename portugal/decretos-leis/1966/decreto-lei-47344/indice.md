@@ -1042,7 +1042,7 @@
 
 [Artigo 411.º — (Promessa unilateral)](anexo/artigo-0411.md)
 
-[Artigo 412.º — (Transmissão dos direitos e obrigações dos promitentes)](anexo/artigo-0412.md)
+[Artigo 412.º — (Transmissão dos direitos e obrigações das partes)](anexo/artigo-0412.md)
 
 [Artigo 413.º — (Eficácia real da promessa)](anexo/artigo-0413.md)
 
@@ -2672,7 +2672,11 @@
 
 #### Secção VIII — Arrendamento de prédios urbanos e arrendamento de prédios rústicos não abrangidos na secção precedente
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1083.º — (Normas aplicáveis)](anexo/artigo-1083.md)
 
@@ -2696,11 +2700,15 @@
 
 ##### Subsecção II — Resolução do contrato
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
 [Artigo 1093.º — (Casos de resolução)](anexo/artigo-1093.md)
 
 [Artigo 1094.º — (Prazo)](anexo/artigo-1094.md)
 
 ##### Subsecção III — Denúncia do contrato
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1095.º — (Princípio geral)](anexo/artigo-1095.md)
 
@@ -2716,6 +2724,8 @@
 
 ##### Subsecção IV — Subarrendamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
 [Artigo 1101.º — (Autorização do senhorio)](anexo/artigo-1101.md)
 
 [Artigo 1102.º — (Caducidade)](anexo/artigo-1102.md)
@@ -2724,6 +2734,8 @@
 
 ##### Subsecção V — Actualização das rendas
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
 [Artigo 1104.º — (Aumento da renda)](anexo/artigo-1104.md)
 
 [Artigo 1105.º — (Avaliação fiscal)](anexo/artigo-1105.md)
@@ -2731,6 +2743,8 @@
 [Artigo 1106.º — (Obras no prédio)](anexo/artigo-1106.md)
 
 ##### Subsecção VI — Disposições especiais dos arrendamentos para habitação
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1107.º — (Casas mobiladas)](anexo/artigo-1107.md)
 
@@ -2743,6 +2757,8 @@
 [Artigo 1111.º — (Transmissão por morte do arrendatário)](anexo/artigo-1111.md)
 
 ##### Subsecção VII — Disposições especiais dos arrendamentos para comércio ou indústria
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1112.º — (Noção)](anexo/artigo-1112.md)
 
@@ -2759,6 +2775,8 @@
 [Artigo 1118.º — (Trespasse de estabelecimento comercial ou industrial)](anexo/artigo-1118.md)
 
 ##### Subsecção VIII — Disposições especiais dos arrendamentos para o exercício de profissões liberais
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1119.º — (Remissão)](anexo/artigo-1119.md)
 
@@ -4990,7 +5008,7 @@
 
 [Artigo 1977.º — (Espécies de adopção)](anexo/artigo-1977.md)
 
-[Artigo 1978.º — (Estado de abandono)](anexo/artigo-1978.md)
+[Artigo 1978.º — Confiança com vista a futura adopção](anexo/artigo-1978.md)
 
 ### Capítulo II — Adopção plena
 
@@ -5004,15 +5022,15 @@
 
 [Artigo 1983.º — (Revogação e caducidade do consentimento)](anexo/artigo-1983.md)
 
-[Artigo 1984.º — (Audição dos filhos do adoptante)](anexo/artigo-1984.md)
+[Artigo 1984.º — Audição obrigatória](anexo/artigo-1984.md)
 
-[Artigo 1985.º — (Segredo da identidade do adoptante)](anexo/artigo-1985.md)
+[Artigo 1985.º — Segredo da identidade](anexo/artigo-1985.md)
 
 [Artigo 1986.º — (Efeitos)](anexo/artigo-1986.md)
 
 [Artigo 1987.º — (Estabelecimento e prova da filiação natural)](anexo/artigo-1987.md)
 
-[Artigo 1988.º — (Apelidos do adoptado)](anexo/artigo-1988.md)
+[Artigo 1988.º — Nome próprio e apelidos do adoptado](anexo/artigo-1988.md)
 
 [Artigo 1989.º — (Irrevogabilidade da adopção plena)](anexo/artigo-1989.md)
 

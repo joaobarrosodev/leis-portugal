@@ -10,6 +10,10 @@ c) O mandatário, sobre as coisas que lhe tiverem sido entregues para execução
 
 d) O gestor de negócios, sobre as coisas que tenha em seu poder para execução da gestão, pelo crédito proveniente desta;
 
-e) O depositário e o comodatário, sobre as coisas que lhes tiverem sido entregues em consequência dos respectivos contratos, pelos créditos deles resultantes.
+e) O depositário e o comodatário, sobre as coisas que lhes tiverem sido entregues em consequência dos respectivos contratos, pelos créditos deles resultantes;
+
+f) O beneficiário da promessa de transmissão ou constituição de direito real que obteve a tradição da coisa a que se refere o contrato prometido, sobre essa coisa, pelo crédito resultante do não cumprimento imputável à outra parte, nos temos do artigo 442.º
 
 2. Quando haja transportes sucessivos, mas todos os transportadores se tenham obrigado em comum, entende-se que o último detém as coisas em nome próprio e em nome dos outros.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 379/86 - Diário da República n.º 260/1986, Série I de 1986-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/379-1986-220772)

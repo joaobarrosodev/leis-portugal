@@ -7,3 +7,5 @@
 3. Na falta de acordo, cabe ao tribunal decidir, tendo em conta a situação patrimonial dos cônjuges, as circunstâncias de facto relativas à ocupação da casa, o interesse dos filhos, a culpa imputada ao arrendatário na separação ou divórcio, o facto de ser o arrendamento anterior ou posterior ao casamento, e quaisquer outras razões atendíveis; estando o processo pendente no tribunal de menores, cabe a este a decisão.
 
 4. A transferência do direito ao arrendamento para o cônjuge do arrendatário, por efeito de acordo ou decisão judicial, deve ser notificada oficiosamente ao senhorio.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)

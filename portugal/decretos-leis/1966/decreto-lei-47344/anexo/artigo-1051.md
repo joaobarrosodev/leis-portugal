@@ -14,7 +14,9 @@ e) Pela perda da coisa locada;
 
 f) No caso de expropriação por utilidade pública, a não ser que a expropriação se compadeça com a subsistência do contrato.
 
-2 - No arrendamento urbano, o contrato não caduca pela verificação dos factos previstos na alínea c) do número anterior se o inquilino, no prazo de 180 dias após o seu conhecimento, comunicar ao senhorio, por notificação judicial, que pretende manter a sua posição contratual.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 46/85 - Diário da República n.º 217/1985, Série I de 1985-09-20](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), em vigor a partir de 1985-09-21
 

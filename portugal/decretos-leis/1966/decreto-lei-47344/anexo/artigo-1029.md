@@ -8,6 +8,8 @@ b) Os arrendamentos para o comércio, indústria ou exercício de profissão lib
 
 2. No caso da alínea a) do número anterior, a falta de escritura pública ou do registo não impede que o contrato se considere vàlidamente celebrado e plenamente eficaz pelo prazo máximo por que o poderia ser sem a exigência de escritura e de registo.
 
-3. No caso da alínea b) do n.º 1.º, a falta de escritura pública é sempre imputável ao locador e a respectiva nulidade só é invocável pelo locatário, que poderá fazer a prova do contrato por qualquer meio.
+3. (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 67/75 - Diário do Governo n.º 42/1975, Série I de 1975-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1975-160297), em vigor a partir de 1975-02-20

@@ -29,3 +29,5 @@ a) Em caso de força maior ou de doença;
 b) Se o arrendatário se ausentar por tempo não superior a dois anos, em cumprimento de deveres militares, ou no exercício de outras funções públicas ou de serviço particular por conta de outrem, e bem assim, sem dependência de prazo, se a ausência resultar de comissão de serviço público, civil ou militar, por tempo determinado;
 
 c) Se permanecerem no prédio os familiares do arrendatário.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
