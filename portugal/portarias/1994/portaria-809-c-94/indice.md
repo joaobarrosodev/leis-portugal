@@ -98,7 +98,9 @@
 
 [Artigo 37.º](anexo/artigo-0037.md)
 
-#### Secção VIII — Bovinos autóctones
+#### Secção VIII — Equinos e bovinos autóctones
+
+> Alterado pelo/a [Portaria n.º 467/95 - Diário da República n.º 114/1995, Série I-B de 1995-05-17](https://diariodarepublica.pt/dr/detalhe/portaria/467-1995-500959), em vigor a partir de 1995-05-22.
 
 [Artigo 38.º](anexo/artigo-0038.md)
 

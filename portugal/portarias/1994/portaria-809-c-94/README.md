@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-04-01 | leis-portugal (ato por identificar) |
+| 1995-05-22 | Portaria n.º 467/95 |
