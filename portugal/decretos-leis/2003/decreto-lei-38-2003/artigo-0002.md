@@ -86,7 +86,7 @@ Venda antecipada de bens
 
 2 - (N.º 2 do anterior artigo 851.º)
 
-3 - Salvo o disposto nos artigos 902.º e 903.º, a venda é efectuada pelo depositário, nos termos da venda por negociação particular, ou pelo agente de execução, nos casos em que o executado tenha assumido as funções de depositário.
+3 - Salvo o disposto nos artigos 902.º e 903.º, a venda é efectuada pelo depositário, nos termos da venda por negociação particular, ou pelo agente de execução, nos casos em que o executado ou o detentor dos bens tenha assumido as funções de depositário.
 
 Artigo 901.º-A
 
