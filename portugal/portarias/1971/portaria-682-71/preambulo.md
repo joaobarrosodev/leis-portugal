@@ -28,6 +28,12 @@ c) Menor idade.
 
 9.º Os encargos resultantes de vencimentos, gratificações e demais abonos devidos aos pilotos aviadores referidos na presente portaria serão incluídos no capítulo 2.º da tabela de despesa do orçamento geral da província de Angola.
 
+10.º O primeiro provimento poderá efectuar-se, independentemente de concurso, por pilotos que, não satisfazendo as condições prescritas no n.º 3.º, estejam já a exercer, em qualquer situação, as funções de piloto nos governos de distrito, devendo, no entanto, num prazo de dezoito meses, obter a qualificação de voo por instrumentos.
+
+11.º A falta de qualificação a que se refere o número anterior, no prazo ali fixado, implica a caducidade imediata do contrato vigente.
+
+> Aditado pelo/a [Portaria n.º 79/74](https://diariodarepublica.pt/dr/detalhe/portaria/79-1974-407353), publicado em 1974-02-05.
+
 O Ministro do Ultramar, Joaquim Moreira da Silva Cunha.
 
 Para ser publicada nos Boletins Oficiais de todas as províncias ultramarinas. - J. da Silva Cunha.
