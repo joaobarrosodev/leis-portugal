@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Destino do pessoal)
+###### Artigo 2.º — (Destino do pessoal)
 
 O pessoal em serviço nas Escolas referidas no artigo anterior, terá à data da respectiva extinção, o seguinte destino:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Providências orçamentais)
+###### Artigo 8.º — (Providências orçamentais)
 
 1 - As verbas orçamentadas para a satisfação dos encargos com os funcionários e agentes que venham a ser constituídos em excedentes são transferidas para o serviço gestor do quadro de efectivos interdepartamentais referido no n.º 2 do artigo 4.º
 

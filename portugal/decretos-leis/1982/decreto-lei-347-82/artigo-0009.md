@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Resolução de dúvidas)
+###### Artigo 9.º — (Resolução de dúvidas)
 
 As dúvidas emergentes da aplicação do presente diploma serão resolvidas por despacho do Ministro de Estado e das Finanças e do Plano e dos Ministros da Educação e da Reforma Administrativa, de harmonia com a respectiva competência.
 

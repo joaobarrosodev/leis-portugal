@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Disposições finais)
+###### Artigo 7.º — (Disposições finais)
 
 1 - São transferidos para as Escolas Superiores Agrárias de Coimbra e de Santarém o património e os serviços das Escolas de Regentes Agrícolas de Coimbra e de Santarém, respectivamente, bem como os direitos e obrigações de que estas forem titulares.
 

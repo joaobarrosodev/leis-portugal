@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Transição do pessoal)
+###### Artigo 3.º — (Transição do pessoal)
 
 1 - Será seleccionado, para efeitos da transição prevista na alínea a) do artigo anterior, todo o pessoal das Escolas de Regentes Agrícolas, pertencente ou não aos quadros, à excepção dos funcionários e agentes das seguintes carreiras e categorias:
 
