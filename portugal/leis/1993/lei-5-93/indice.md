@@ -45,3 +45,5 @@
 [Artigo 21.º — Debate e resolução](artigo-0021.md)
 
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
+
+[Assinatura](assinatura.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-03-01 | Lei n.º 5/93 |
+| 1997-12-15 | Lei n.º 126/97 |
