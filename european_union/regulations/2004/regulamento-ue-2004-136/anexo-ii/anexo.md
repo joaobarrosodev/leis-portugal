@@ -1,0 +1,11 @@
+## ANEXO II — CONTROLOS LABORATORIAIS REFERIDOS NO N.o 2 DO ARTIGO 1.o
+
+As regras seguintes devem ser aplicadas às análises laboratoriais dos produtos:
+
+1. Cada Estado-Membro submeterá remessas de produtos apresentados para importação a um plano de vigilância para verificação da conformidade com a legislação comunitária ou, onde aplicável, com a legislação nacional, nomeadamente para detectar resíduos, agentes patogénicos ou outras substâncias perigosas para o homem, os animais ou o ambiente. Estes planos de vigilância devem ser baseados na natureza dos produtos e no risco que representam, tendo em conta todos os parâmetros de vigilância pertinentes, tais como a frequência e o número de remessas que entram, bem como os resultados de vigilâncias anteriores.
+
+2. Caso se realizem ensaios aleatórios no âmbito dos planos de vigilância referidos no n.o 1, e não haja suspeitas de perigo imediato para a saúde pública ou animal, a remessa submetida a ensaio pode ser introduzida em livre prática antes de se receberem os resultados laboratoriais. Em todos os casos, o DVCE que acompanha a remessa deve ser anotada em conformidade, e a autoridade competente no local de destino deve ser notificada de acordo com o artigo 8.o da Directiva 97/78/CE.
+
+3. Caso os ensaios laboratoriais sejam realizados com base numa suspeita de irregularidade, em informações disponíveis, numa notificação prévia do Sistema de Alerta Rápido para Alimentos para Consumo Humano e Animal (RASFF) ou numa medida de salvaguarda, e quando os ensaios digam respeito a uma substância ou um agente patogénico que represente um risco directo ou imediato para a saúde animal ou pública, o veterinário oficial responsável pelo posto de inspecção fronteiriço que realizou o ensaio, ou a autoridade competente, deve adiar a aprovação veterinária ou a disponibilização da remessa até se receberem os resultados satisfatórios dos ensaios laboratoriais. Entretanto, a remessa permanecerá sob controlo das autoridades ou sob a responsabilidade do veterinário oficial ou agente oficial designado do posto de inspecção fronteiriço que tiver efectuado os controlos veterinários.
+
+4. Cada Estado-Membro informará a Comissão mensalmente dos resultados favoráveis e desfavoráveis dos ensaios laboratoriais realizados nos seus postos de inspecção fronteiriços.
