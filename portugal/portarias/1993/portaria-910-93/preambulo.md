@@ -272,7 +272,9 @@ Diploma, grau e carta de curso
 
 1 - Aos alunos aprovados em todas as disciplinas que integram o plano de estudos do curso será emitido um diploma de estudos superiores especializados do modelo constante no anexo VI à presente portaria.
 
-2 - Aos titulares do diploma de estudos superiores especializados em Engenharia e Gestão Industrial da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal que nele hajam ingressado com a titularidade da habilitação a que se refere o n.º 2.º da presente portaria, e verificada a formação de um conjunto coerente entre aquele diploma e este bacharelato, nos termos do n.º 7 do artigo 13.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, é conferido o grau de licenciado em Engenharia e Gestão Empresarial.
+2 - Aos titulares do diploma de estudos superiores especializados em Engenharia e Gestão Industrial da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal que nele hajam ingressado com a titularidade da habilitação a que se refere o n.º 2.º da presente portaria, e verificada a formação de um conjunto coerente entre aquele diploma e este bacharelato, nos termos do n.º 7 do artigo 13.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, é conferido o grau de licenciado em Engenharia e Gestão Industrial.
+
+> Alterado pelo/a [Portaria n.º 1106/95](https://diariodarepublica.pt/dr/detalhe/portaria/1106-1995-550985), publicado em 1995-09-09.
 
 3 - A verificação a que se refere o número anterior será feita caso a caso pelo conselho científico da Escola Superior de Tecnologia, que emitirá parecer escrito.
 
