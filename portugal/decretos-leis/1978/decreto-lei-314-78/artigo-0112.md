@@ -1,0 +1,3 @@
+###### Artigo 112.º — (Disposições subsidiárias)
+
+Aplicam-se aos institutos médico-psicológicos, com as necessárias adaptações, as disposições constantes dos artigos 79.º, 84.º, n.º 2 do artigo 85.º e artigos 86.º a 90.º, 94.º a 97.º e 102.º a 106.º

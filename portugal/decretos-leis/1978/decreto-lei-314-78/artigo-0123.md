@@ -1,0 +1,7 @@
+###### Artigo 123.º — (Natureza e fins)
+
+1 - Os lares residenciais são estabelecimentos abertos destinados a receber menores em regime de pós-cura ou que, por quaisquer circunstâncias, necessitem, temporariamente, da protecção dos serviços tutelares de menores.
+
+2 - A Direcção-Geral dos Serviços Tutelares de Menores pode autorizar a admissão nos lares de jovens maiores de 18 anos que se encontrem em qualquer das situações previstas no número anterior.
+
+3 - A acção dos lares residenciais será orientada no sentido da autonomia dos menores e dos jovens e da sua integração no meio social.
