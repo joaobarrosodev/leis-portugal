@@ -98,6 +98,20 @@
 
 ##### Divisão II — Regime excepcional - autonomia administrativa e financeira
 
+[Artigo 36.º — Formas de reposição](artigo-0036.md)
+
+[Artigo 37.º — Mínimo de reposição](artigo-0037.md)
+
+[Artigo 38.º — Reposição em prestações](artigo-0038.md)
+
+[Artigo 39.º — Relevação](artigo-0039.md)
+
+[Artigo 40.º — Prescrição](artigo-0040.md)
+
+[Artigo 42.º — Pagamento](artigo-0042.md)
+
+[Artigo 41.º — Emissão de guias](artigo-0041.md)
+
 #### Secção I — Princípios gerais
 
 [Artigo 43.º — Âmbito](artigo-0043.md)
