@@ -7,3 +7,9 @@
 Quadro de pessoal do Centro Regional de Segurança Social de Setúbal
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1985/07/16400/21272133.pdf)
+
+Aditamento ao quadro de pessoal do Centro Regional de Segurança Social de Setúbal (Portaria n.º 730/87):
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1987/08/19300/33053306.pdf)
+
+> Alterado pelo/a [Portaria n.º 730/87](https://diariodarepublica.pt/dr/detalhe/portaria/730-1987-418222), publicado em 1987-08-24.
