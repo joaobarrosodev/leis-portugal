@@ -14,9 +14,9 @@ e) Emitir parecer sobre todos os assuntos que forem submetidos à sua apreciaç�
 
 f) Apresentar propostas e sugestões tendentes a fomentar ou aperfeiçoar a actividade dos Serviços Sociais.
 
-Art. 36.º - 1. A constituição, o modo de designação dos seus membros e o regime de funcionamento do conselho consultivo constarão de regulamento próprio, a aprovar por despacho do Ministro do Trabalho, sem prejuízo do disposto no artigo seguinte.
+Art. 36.º A constituição, o modo de designação dos seus membros e o regime de funcionamento do conselho consultivo constarão de regulamento próprio, a aprovar por portaria do Ministro do Trabalho e Segurança Social.
 
-2. O conselho consultivo será presidido pelo director dos Serviços Sociais ou, quando se encontre presente na reunião, pelo secretário-geral do Ministério.
+> Alterado pelo/a [Portaria n.º 232/84](https://diariodarepublica.pt/dr/detalhe/portaria/232-1984-654726), publicado em 1984-04-12.
 
 Art. 37.º - 1. O número de membros do conselho consultivo eleitos será sempre igual ao dos membros nomeados.
 
