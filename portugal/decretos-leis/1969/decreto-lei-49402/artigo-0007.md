@@ -1,0 +1,3 @@
+###### Artigo 7.º
+
+São revogados o artigo 3.º e seus parágrafos e o artigo 5.º e seus parágrafos do [Decreto-Lei n.º 37570](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37570-1949-265751), de 3 de Outubro de 1949, o artigo 7.º e seus parágrafos e os artigos 8.º e 9.º do [Decreto-Lei n.º 39442](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39442-1953-649563), de 21 de Novembro de 1953, o [Decreto-Lei n.º 39549](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39549-1954-217506), de 26 de Fevereiro de 1954, e o [Decreto-Lei n.º 49264](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49264-1969-214262), de 15 de Maio de 1959.
