@@ -12,4 +12,8 @@ d) Aquisição e instalação de equipamentos e máquinas novos e destinados exc
 
 e) Iniciativas de investigação ou de formação directamente relacionadas com o projecto.
 
+f) Encargos gerais e despesas imprevistas de investimento até ao montante máximo de 12% do investimento elegível orçamentado.
+
 2 - São também elegíveis as despesas com estudos de viabilidade técnica e de viabilidade económica da cultura de espécies ainda não exploradas comercialmente em aquicultura ou de técnicas de cultura inovadoras que tenham por base trabalhos de investigação científica concludentes.
+
+> Alterado pelo/a [Portaria n.º 436/98 - Diário da República n.º 171/1998, Série I-B de 1998-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/436-1998-429428), em vigor a partir de 1998-08-01

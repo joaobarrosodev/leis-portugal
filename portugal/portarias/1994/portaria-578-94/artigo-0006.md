@@ -8,7 +8,7 @@ b) Aquisição de material de escritório, excepto equipamento informático e te
 
 c) Trabalhos preparatórios e provisórios, incluindo a aquisição de materiais e equipamentos efectuada antes da apresentação do projecto;
 
-d) Despesas de funcionamento que excedam 12% do custo do projecto;
+d) Despesas de funcionamento;
 
 e) Veículos destinados ao transporte de passageiros;
 
@@ -29,3 +29,5 @@ l) Investimentos não comprovados documentalmente e insusceptíveis de verifica�
 m) Trabalhos iniciados antes da apresentação do projecto;
 
 n) Imposto sobre o valor acrescentado (IVA) recuperável pelo beneficiário.
+
+> Alterado pelo/a [Portaria n.º 436/98 - Diário da República n.º 171/1998, Série I-B de 1998-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/436-1998-429428), em vigor a partir de 1998-08-01
