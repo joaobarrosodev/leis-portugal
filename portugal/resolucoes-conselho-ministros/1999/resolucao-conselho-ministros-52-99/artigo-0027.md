@@ -1,0 +1,9 @@
+###### Artigo 27.º — Categoria de espaço lagos e canais
+
+1 - Identifica-se na área de intervenção do PU Vilamoura a categoria de espaço lagos e canais, delimitada na planta de zonamento.
+
+2 - Localização e áreas:
+
+[[[[[[[[[[[[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)](https://files.diariodarepublica.pt/1s/1999/06/134b00/33243336.pdf)
+
+3 - Esta categoria de espaço destina-se à regularização das linhas de drenagem natural e armazenagem da água resultante, com fins de valorização ambiental e paisagística dos espaços onde estes se inserem e de suporte a actividades lúdicas complementares.

@@ -1,0 +1,3 @@
+###### Artigo 6.º — Execução e financiamento
+
+Sem prejuízo dos poderes de autorização, aprovação ou licenciamento urbanísticos, estabelecidos em lei ou regulamento, fica a cargo da LUSOTUR - Sociedade Financeira de Turismo, S. A., promover a execução e financiamento das infra-estruturas, equipamentos e demais investimentos a realizar no quadro do plano de financiamento referido no n.º 2, alínea d), do artigo 1.º e nos termos do protocolo a celebrar ao abrigo do disposto no n.º 3 do artigo 41.º do [Decreto Regulamentar n.º 11/91](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-1991-471173), de 21 de Março.
