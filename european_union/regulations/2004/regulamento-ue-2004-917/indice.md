@@ -24,14 +24,38 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+### Estudo sobre a estrutura do sector da apicultura referido no artigo 9.º
+
+[1. Recenseamento](anexo-ii/1-recenseamento.md)
+
+[2. Estrutura de comercialização](anexo-ii/2-estrutura-de-comercializacao.md)
+
+### 3. Preços
+
+[4. Custos de produção e acondicionamento](anexo-ii/4-custos-de-producao-e-acondicionamento.md)
+
+[5. Qualidade do mel](anexo-ii/5-qualidade-do-mel.md)
+
+[Notas:](anexo-ii/notas.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntc1-L_2004163PT.01008301-E0001) [JO L 125 de 28.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_125_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0001)) JO L 125 de 28.4.2004, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntc2-L_2004163PT.01008301-E0002) [JO L 173 de 1.7.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_173_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0002)) JO L 173 de 1.7.1997, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntc3-L_2004163PT.01008301-E0003) [JO L 319 de 21.11.1997, p. 4](http://publications.europa.eu/resource/oj/JOL_1997_319_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1387/2003 ([JO L 196 de 2.8.2003, p. 22](http://publications.europa.eu/resource/oj/JOL_2003_196_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0003)) JO L 319 de 21.11.1997, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1387/2003 (JO L 196 de 2.8.2003, p. 22).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntc4-L_2004163PT.01008301-E0004) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntc5-L_2004163PT.01008301-E0005) [JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 80.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0006)) JO L 208 de 24.7.1992, p. 9.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#src.E0007)) JO L 208 de 24.7.1992, p. 1.

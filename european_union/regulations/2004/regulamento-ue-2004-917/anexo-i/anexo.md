@@ -1,0 +1,55 @@
+## ANEXO I
+
+Estado-Membro Efectivo apícola Número de colmeias
+
+BE 110 750
+
+CZ 477 743
+
+DK 160 000
+
+DE 893 000
+
+EE 50 500
+
+EL 1 388 000
+
+ES 2 464 601
+
+FR 1 150 000
+
+IE 20 000
+
+IT 1 100 000
+
+CY 45 714
+
+LV 54 173
+
+LT 83 800
+
+LU 11 077
+
+HU 872 650
+
+MT 1 938
+
+NL 80 000
+
+AT 327 000
+
+PL 949 200
+
+PT 590 000
+
+SI 143 152
+
+SK 192 002
+
+FI 42 000
+
+SE 145 000
+
+UK 274 000
+
+EUR 25 11 626 300

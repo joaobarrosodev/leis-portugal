@@ -1,16 +1,14 @@
 de 29 de Abril de 2004
 
-que estabelece normas de execução do Regulamento (CE) n.º 797/2004 do Conselho relativo a acções no domínio da apicultura
+que estabelece normas de execução do Regulamento (CE) n.º 797/2004 do Conselho [**►C1**](http://publications.europa.eu/resource/celex/32004R0917R%2801%29) relativo a acções de melhoria das condições de produção e comercialização de produtos da apicultura**◄**
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 797/2004 Conselho, de 26 de Abril de 2004, relativo a acções no domínio da apicultura [([^1])](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntr1-L_2004163PT.01008301-E0001), e, nomeadamente, o seu artigo 6.º,
+Tendo em conta o Regulamento (CE) n.º 797/2004 Conselho, de 26 de Abril de 2004, relativo a acções no domínio da apicultura ([^1^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 6.º,
 
-Considerando o seguinte:
-
-(1) O Regulamento (CE) n.º 797/2004, que substitui o Regulamento (CE) n.º 1221/97 do Conselho [([^2])](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntr2-L_2004163PT.01008301-E0002), estabeleceu acções destinadas a melhorar as condições de produção e comercialização dos produtos da apicultura. Por motivos de clareza, é conveniente revogar o Regulamento (CE) n.º 2300/97 da Comissão, de 20 de Novembro de 1997, que estabelece normas de execução do Regulamento (CE) n.º 1221/97 do Conselho que estabelece as regras gerais de execução para as acções de melhoria da produção e comercialização de mel [([^3])](http://publications.europa.eu/resource/cellar/f59dc6f4-5f67-4cec-8096-d845ce4c6f30.0010.05/DOC_1#ntr3-L_2004163PT.01008301-E0003) e substitui-lo por um novo regulamento.
+(1) O Regulamento (CE) n.º 797/2004, que substitui o Regulamento (CE) n.º 1221/97 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#E0002)), estabeleceu acções destinadas a melhorar as condições de produção e comercialização dos produtos da apicultura. Por motivos de clareza, é conveniente revogar o Regulamento (CE) n.º 2300/97 da Comissão, de 20 de Novembro de 1997, que estabelece normas de execução do Regulamento (CE) n.º 1221/97 do Conselho que estabelece as regras gerais de execução para as acções de melhoria da produção e comercialização de mel ([^3^](http://publications.europa.eu/resource/cellar/20bc1cc7-b363-4652-9747-1b1320f26064.0016.03/DOC_1#E0003)) e substitui-lo por um novo regulamento.
 
 (2) O artigo 1.º do Regulamento (CE) n.º 797/2004 prevê o estabelecimento facultativo de programas apícolas pelos Estados-Membros. É necessário determinar os elementos essenciais que devem constar desses programas, bem como o prazo para a sua transmissão à Comissão.
 
