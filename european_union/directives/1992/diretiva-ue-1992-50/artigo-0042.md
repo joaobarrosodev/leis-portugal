@@ -1,0 +1,7 @@
+###### Artigo 42º
+
+1. A alínea c) do nº 1 do artigo 5º da Directiva 77/62/CEE, alterada pela Directiva 88/295/CEE, passa a ter a seguinte redacção: "c) O contravalor dos limiares em moeda nacional e o limiar fixado pelo acordo GATT expresso em ecus, são, em princípio, revistos de dois em dois anos, a partir de 1 de Janeiro de 1988. O cálculo desses contravalores baseia-se num valor diário médio dessas moedas, expresso em ecus, e do ecu expresso em DSE, verificados durante o período de 24 meses que termina no último dia do mês de Agosto imediatamente anterior à revisão que produz efeitos em 1 de Janeiro. Esses contravalores são publicados no Jornal Oficial das Comunidades Europeias no princípio de Novembro."
+
+2. O nº 2 do artigo 4ºA da Directiva 71/305/CEE, alterada pela Directiva 89/440/CEE, passa a ter a seguinte redacção: "2. a) O contravalor do limiar em moedas nacionais será, em princípio, revisto de dois em dois anos com efeitos em 1 de Janeiro de 1992. O cálculo desse contravalor baseia-se no valor diário médio dessas moedas expresso em ecus, durante o período de 24 meses que termina no último dia do mês de Agosto imediatamente anterior à revisão que produz efeitos em 1 de Janeiro. Esses contravalores serão publicados no Jornal Oficial das Comunidades Europeias no princípio de Novembro;
+
+b) O método de cálculo previsto na alínea a) será reanalisado, sob proposta da Comissão, pelo Comité consultivo dos contratos públicos, em princípio dois anos após a sua primeira utilização".
