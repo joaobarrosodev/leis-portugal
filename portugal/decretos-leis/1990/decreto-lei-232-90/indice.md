@@ -31,3 +31,5 @@
 [Artigo 14.º — Requisitos para o exercício da actividade de projectista](artigo-0014.md)
 
 [Artigo 15.º — Definição de servidões](artigo-0015.md)
+
+[Assinatura](assinatura.md)

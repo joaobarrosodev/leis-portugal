@@ -1,8 +1,6 @@
 ###### Artigo 3.º — Projectos de construção
 
-Os projectos de construção referidos no artigo anterior devem integrar:
-
-Para qualquer dos componentes do sistema mencionados no n.º 2 do artigo 1.º:
+1 - Os projectos base de construção para qualquer dos componentes do sistema mencionados no n.º 2 do artigo 1.º devem integrar:
 
 a) Memória descritiva e justificativa;
 
@@ -18,62 +16,66 @@ f) Análise dos impactes ambientais resultantes da construção e da exploraçã
 
 g) Planeamento da construção, com a indicação das previsíveis ampliações ou extensões;
 
-Para o terminal:
+h) Estrutura organizacional.
 
-a) Estudos geológicos do local;
+2 - O disposto na alínea f) do número anterior não é aplicável às redes de distribuição.
 
-b) Diagrama processual de funcionamento;
+3 - Os projectos de detalhe para cada um dos componentes do sistema a seguir indicados devem integrar:
 
-c) Diagrama de massas;
+a) Para o terminal:
 
-d) Descrição das áreas destinadas aos serviços técnicos e administrativos de apoio ao funcionamento;
+i) Estudos geológicos do local;
 
-e) Indicação de que o projecto tem em conta os preceitos do regulamento para o acesso de navios de transporte de gases combustíveis liquefeitos;
+ii) Diagrama processual de funcionamento;
 
-f) Projecto e programa das dragagens de estabelecimento e manutenção a realizar;
+iii) Diagrama de massas;
 
-g) Indicação do limite máximo do calado dos navios que venham a utilizar o terminal;
+iv) Descrição das áreas destinadas aos serviços técnicos e administrativos de apoio ao funcionamento;
 
-h) Estrutura organizacional;
+v) Indicação de que o projecto tem em conta os preceitos do regulamento para o acesso de navios de transporte de gases combustíveis liquefeitos;
 
-Para os gasodutos:
+vi) Projecto e programa das dragagens de estabelecimento e manutenção a realizar;
 
-a) Implantação das tubagens e dos diversos equipamentos;
+vii) Indicação do limite máximo do calado dos navios que venham a utilizar o terminal;
 
-b) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
+b) Para os gasodutos:
 
-c) Localização dos pontos fixos ou sinalizadores que assinalam a passagem das tubagens;
+i) Implantação das tubagens e dos diversos equipamentos;
 
-d) Indicação dos diâmetros, espessuras e tipos dos materiais da tubagem, assim como dos dispositivos para a sua protecção;
+ii) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
 
-e) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção;
+iii) Localização dos pontos fixos ou sinalizadores que assinalam a passagem das tubagens;
 
-f) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+iv) Indicação dos diâmetros, espessuras e tipos dos materiais da tubagem, assim como dos dispositivos para a sua protecção;
 
-g) Estrutura organizacional;
+v) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção;
 
-Para as redes de distribuição:
+vi) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-a) Implantação das tubagens e dos diversos equipamentos;
+c) Para as redes de distribuição, incluindo os postos de redução de 2.ª classe:
 
-b) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
+i) Implantação das tubagens e dos diversos equipamentos;
 
-c) Indicação dos diâmetros, espessuras e tipos dos materiais de toda a tubagem da rede, assim como dos dispositivos para a sua protecção;
+ii) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
 
-d) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+iii) Indicação dos diâmetros, espessuras e tipos dos materiais de toda a tubagem da rede, assim como dos dispositivos para a sua protecção;
 
-e) Estrutura organizacional;
+iv) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-Para as estações de compressão e os postos de redução de pressão:
+d) Para as estações de compressão, outros postos de redução de pressão e instalações de produção de gás natural de substituição:
 
-a) Diagrama processual de funcionamento;
+i) Diagrama processual de funcionamento;
 
-b) Implantação das tubagens e dos diversos equipamentos;
+ii) Implantação das tubagens e dos diversos equipamentos;
 
-c) Indicação dos diâmetros, espessuras e tipos de materiais das tubagens, assim como dos dispositivos para a sua protecção;
+iii) Indicação dos diâmetros, espessuras e tipos dos materiais das tubagens, assim como dos dispositivos para a sua protecção;
 
-d) Indicação dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+iv) Indicação dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-e) Indicação dos locais e áreas reservados as serventias para construção, inspecção e operações de manutenção;
+v) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção.
 
-f) Estrutura organizacional.
+4 - O lançamento e início das obras de construção de qualquer dos componentes do sistema pode fazer-se imediatamente após a aprovação do respectivo projecto base pela autoridade competente.
+
+5 - Os projectos de detalhe relativos às redes de distribuição, bem como às suas extensões e ampliações, podem assumir a natureza de projectos de detalhe tipo, sem prejuízo de as telas finais das obras executadas reflectirem no pormenor a sua efectiva configuração e implantação.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 183/94 - Diário da República n.º 150/1994, Série I-A de 1994-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-1994-291639), em vigor a partir de 1994-07-06
