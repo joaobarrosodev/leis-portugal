@@ -60,7 +60,17 @@ TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 
 2C-B (4-bromo-2,5-dimetoxifenetilamina), GHB ((gama)-ácido hidroxibutírico)
 
+2C-I (2,5-dimetoxi-4-iodofenetilamina);
+
+2C-T-2 (2,5-dimetoxi-4-etiltiofenetilamina);
+
+2C-T-7 (2,5-dimetoxi-4-propiltiofenetilamina);
+
+TMA-2 (2,4,5-trimetoxianfetamina)
+
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a [Lei n.º 14/2005 - Diário da República n.º 18/2005, Série I-A de 2005-01-26](https://diariodarepublica.pt/dr/detalhe/lei/14-2005-624464), em vigor a partir de 2005-01-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2004 - Diário da República n.º 110/2004, Série I-A de 2004-05-11](https://diariodarepublica.pt/dr/detalhe/lei/17-2004-264356), em vigor a partir de 2004-05-12
 
