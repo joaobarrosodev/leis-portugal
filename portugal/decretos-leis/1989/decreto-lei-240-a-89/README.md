@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-07-27 | Decreto-Lei n.º 240-A/89 |
 | 1994-10-27 | Decreto-Lei n.º 256/94 |
 | 2001-05-27 | Decreto-Lei n.º 163/2001 |
+| 2003-07-02 | Decreto-Lei n.º 129/2003 |

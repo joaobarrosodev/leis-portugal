@@ -38,6 +38,8 @@
 
 #### Secção I — Conselho de administração
 
+[Artigo 7.º — Órgãos](anexo/artigo-0007.md)
+
 [Artigo 8.º](anexo/artigo-0008.md)
 
 [Artigo 9.º](anexo/artigo-0009.md)
