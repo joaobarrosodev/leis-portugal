@@ -1,7 +1,5 @@
-###### Artigo 181.º — Intervenção da Comissão do Mercado de Valores Mobiliários
+###### Artigo 181.º — Sociedades gestoras de fundos de investimento
 
-1 - Sempre que o objecto da sociedade financeira compreender alguma actividade de intermediação de valores mobiliários, a autorização da constituição da sociedade será precedida de parecer da Comissão do Mercado de Valores Mobiliários.
+Às sociedades gestoras de fundos de investimento aplica-se o disposto no artigo 29.º-A.
 
-2 - A Comissão emitirá parecer no prazo de dois meses, entendendo-se em caso de silêncio que se pronunciou em sentido favorável à autorização.
-
-3 - A revogação da autorização de sociedade financeira abrangida pelo n.º 1 deve ser precedida de consulta da Comissão, a qual se pronunciará no prazo de 15 dias, entendendo-se em caso de silêncio que se pronunciou em sentido favorável à revogação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

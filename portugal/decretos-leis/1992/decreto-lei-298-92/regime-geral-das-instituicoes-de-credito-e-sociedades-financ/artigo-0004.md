@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Actividades das instituições de crédito
 
-1 - Os bancos podem efectuar as operações seguintes:
+1 - Os bancos podem efectuar as operações seguintes e prestar os serviços de investimento a que se refere o artigo 199.º-A não abrangidos por aquelas operações:
 
 a) Recepção de depósitos ou outros fundos reembolsáveis;
 
@@ -39,3 +39,5 @@ q) Outras operações análogas e que a lei lhes não proíba.
 3 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546) A aquisição da qualidade de membro de um mercado regulamentado continua a ser regulada por lei especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

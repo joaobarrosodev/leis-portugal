@@ -88,6 +88,8 @@
 
 [Artigo 29.º — Caixas económicas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
 
+[Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
+
 ### Capítulo III — Administração e fiscalização
 
 [Artigo 30.º — Idoneidade dos membros dos órgãos de administração e fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030.md)
@@ -446,7 +448,7 @@
 
 [Artigo 180.º — Regime especial](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0180.md)
 
-[Artigo 181.º — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0181.md)
+[Artigo 181.º — Sociedades gestoras de fundos de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0181.md)
 
 [Artigo 182.º — Administração e fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0182.md)
 
@@ -489,6 +491,46 @@
 [Artigo 198.º — Saneamento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0198.md)
 
 [Artigo 199.º — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199.md)
+
+## Título X-A — Serviços de investimento e empresas de investimento
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+### Capítulo I — Disposição geral
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+[Artigo 199.º-A — Definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-a.md)
+
+[Artigo 199.º-B — Regime jurídico](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-b.md)
+
+### Capítulo II — Autorização de empresas de investimento com sede em Portugal
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+[Artigo 199.º-C — Autorização de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-c.md)
+
+### Capítulo III — Actividade, na Comunidade Europeia, de empresas de investimento com sede em Portugal
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+[Artigo 199.º-D — Actividade, na Comunidade Europeia, de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-d.md)
+
+### Capítulo IV — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+[Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-e.md)
+
+### Capítulo V — Outras disposições
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
+
+[Artigo 199.º-F — Registo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
+
+[Artigo 199.º-G — Detentores de participações qualificadas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-g.md)
+
+[Artigo 199.º-H](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-h.md)
 
 ## Título XI — Sanções
 

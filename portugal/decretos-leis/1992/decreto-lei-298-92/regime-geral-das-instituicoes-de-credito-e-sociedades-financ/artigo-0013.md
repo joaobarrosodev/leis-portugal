@@ -62,4 +62,18 @@ j) Os inerentes a acções depositadas junto do participante e que este possa ex
 
 10.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
 
-11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos.
+11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
+
+12.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
+
+a) Ligadas entre si através:
+
+a1) De uma participação, entendida como a detenção, directa ou indirecta, de percentagem não inferior a 20% do capital ou dos direitos de voto de uma empresa; ou
+
+a2) De uma relação de domínio;
+
+ou
+
+b) Ligadas a uma terceira pessoa através de uma relação de domínio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

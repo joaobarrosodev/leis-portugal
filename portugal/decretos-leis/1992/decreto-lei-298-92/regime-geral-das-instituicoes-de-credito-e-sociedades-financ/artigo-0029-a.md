@@ -1,0 +1,9 @@
+###### Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários
+
+1 - Sempre que o objecto da instituição de crédito compreender alguma actividade de intermediação de valores mobiliários, o Banco de Portugal, antes de decidir sobre o pedido de autorização, solicitará informações à Comissão do Mercado de Valores Mobiliários sobre a idoneidade dos detentores de participações qualificadas.
+
+2 - Se for caso disso, a Comissão prestará as aludidas informações no prazo de dois meses.
+
+3 - A revogação da autorização de instituição de crédito referida no n.º 1 deverá ser imediatamente comunicada à Comissão.
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

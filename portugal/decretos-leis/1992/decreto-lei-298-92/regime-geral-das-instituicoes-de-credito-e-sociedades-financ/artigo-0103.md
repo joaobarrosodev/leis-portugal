@@ -25,3 +25,7 @@ g) Tratando-se de pessoa singular, se se verificar relativamente a ela algum dos
 5 - O Banco de Portugal informará a Comissão da Comunidade Europeia de qualquer tomada de participações numa instituição de crédito sempre que o participante seja pessoa singular não nacional de Estados membros da Comunidade Europeia, ou pessoa colectiva que tenha a sua sede principal e efectiva de administração em país que não seja membro da mesma Comunidade, e, em virtude da participação, a instituição se transforme em sua filial.
 
 6 - O Banco de Portugal determinará, por aviso, os elemento e informações que devem constar da comunicação prevista neste artigo.
+
+7 - Sempre que o objecto da instituição de crédito compreender alguma actividade de intermediação de valores mobiliários, o Banco de Portugal, antes de se pronunciar nos termos do n.º 1, solicitará informações à Comissão do Mercado de Valores Mobiliários sobre a idoneidade dos detentores de participações qualificadas, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de um mês.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
