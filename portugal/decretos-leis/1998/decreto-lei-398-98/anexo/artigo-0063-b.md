@@ -28,9 +28,11 @@ d) Quando seja necessário, para fins fiscais, comprovar a aplicação de subsí
 
 8 - O regime previsto nos números anteriores não prejudica a legislação aplicável aos casos de investigação por infracção penal e só pode ter por objecto operações e movimentos bancários realizados após a sua entrada em vigor, sem prejuízo do regime vigente para as situações anteriores.
 
-9 - Os actos praticados ao abrigo da competência prevista no n.º 1 devem ser objecto de comunicação ao Defensor do Contribuinte.
+9 - (Revogado).
 
 10 - Para os efeitos desta lei, considera-se documento bancário qualquer documento ou registo, independentemente do respectivo suporte, em que se titulem, comprovem ou registem operações praticadas por instituições de crédito ou sociedades financeiras no âmbito da respectiva actividade, incluindo os referentes a operações realizadas mediante utilização de cartões de crédito.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 320-A/2002 - Diário da República n.º 301/2002, 5º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-a-2002-306915), em vigor a partir de 2003-01-01, produz efeitos a partir de 2003-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
 
