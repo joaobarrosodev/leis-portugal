@@ -24,7 +24,7 @@
 
 #### SECÇÃO II — Prestações de pré-reforma
 
-[Artigo 8.º — Princípio geral](artigo-0008.md)
+[Artigo 8.º — Âmbito](artigo-0008.md)
 
 [Artigo 9.º — Montantes](artigo-0009.md)
 
