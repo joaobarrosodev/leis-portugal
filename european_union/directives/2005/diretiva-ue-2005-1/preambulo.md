@@ -1,0 +1,95 @@
+de 9 de Março de 2005
+
+que altera as Directivas 73/239/CEE, 85/611/CEE, 91/675/CEE, 92/49/CEE e 93/6/CEE do Conselho e as Directivas 94/19/CE, 98/78/CE, 2000/12/CE, 2001/34/CE, 2002/83/CE e 2002/87/CE, com vista a estabelecer uma nova estrutura orgânica para os comités no domínio dos serviços financeiros
+
+(Texto relevante para efeitos do EEE)
+
+O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 2 do artigo 47.º,
+
+Tendo em conta a proposta da Comissão,
+
+Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr1-L_2005079PT.01000901-E0001),
+
+Após consulta ao Comité das Regiões,
+
+Tendo em conta o parecer do Banco Central Europeu [([^2])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr2-L_2005079PT.01000901-E0002),
+
+Deliberando nos termos do artigo 251.º do Tratado [([^3])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr3-L_2005079PT.01000901-E0003),
+
+Considerando o seguinte:
+
+(1) A comunicação da Comissão de 11 de Maio de 1999 intitulada «Aplicação de um enquadramento para os mercados financeiros: plano de acção» identifica uma série de acções que são necessárias para a realização do mercado único dos serviços financeiros.
+
+(2) Na sua sessão de Lisboa, realizada em 23 e 24 de Março de 2000, o Conselho Europeu lançou um apelo para que este plano de acção seja executado até 2005.
+
+(3) Em 17 de Julho de 2000, o Conselho instituiu o Comité de Sábios para a regulamentação dos mercados europeus de valores mobiliários. No seu relatório final, este comité recomendou que se estabelecesse um quadro regulamentar a quatro níveis, a fim de tornar mais flexível, eficaz e transparente o processo regulamentar de aprovação da legislação comunitária no domínio dos valores mobiliários.
+
+(4) Na sua resolução sobre uma regulamentação do mercado dos valores mobiliários mais eficaz na União Europeia, o Conselho Europeu de Estocolmo de 23 e 24 de Março de 2001 acolheu favoravelmente o relatório do Comité de Sábios e apelou à implementação desta abordagem a quatro níveis.
+
+(5) Neste contexto, a Comissão aprovou em 6 de Junho de 2001 as Decisões 2001/527/CE [([^4])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr4-L_2005079PT.01000901-E0004) e 2001/528/CE [([^5])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr5-L_2005079PT.01000901-E0005), que instituem, respectivamente, o Comité das Autoridades de Regulamentação dos Mercados Europeus de Valores Mobiliários (CARMEVM) e o Comité Europeu dos Valores Mobiliários (CEVM).
+
+(6) A responsabilidade democrática e a transparência devem ser inerentes ao assim chamado processo Lamfalussy e à sua extensão, e apenas poderão ser suficientemente garantidas através do respeito do equilíbrio interinstitucional no que diz respeito às medidas de execução.
+
+(7) A presente directiva altera as Directivas do Conselho 73/239/CEE, de 24 de Julho de 1973, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo não vida e ao seu exercício [([^6])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr6-L_2005079PT.01000901-E0006), 85/611/CEE, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) [([^7])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr7-L_2005079PT.01000901-E0007), 91/675/CEE, de 19 de Dezembro de 1991, que cria um comité dos seguros [([^8])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr8-L_2005079PT.01000901-E0008), 92/49/CEE, de 18 de Junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo não vida (terceira directiva sobre o seguro não vida) [([^9])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr9-L_2005079PT.01000901-E0009), e 93/6/CEE, de 15 de Março de 1993, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito [([^10])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr10-L_2005079PT.01000901-E0010), e as Directivas do Parlamento Europeu e do Conselho 94/19/CE, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos [([^11])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr11-L_2005079PT.01000901-E0011), 98/78/CE, de 27 de Outubro de 1998, relativa à fiscalização complementar das empresas de seguros que fazem parte de um grupo segurador [([^12])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr12-L_2005079PT.01000901-E0012), 2000/12/CE, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício [([^13])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr13-L_2005079PT.01000901-E0013), 2001/34/CE, de 28 de Maio de 2001, relativa à admissão de valores mobiliários à cotação oficial de uma bolsa de valores e à informação a publicar sobre esses valores [([^14])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr14-L_2005079PT.01000901-E0014), 2002/83/CE, de 5 de Novembro de 2002, relativa aos seguros de vida [([^15])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr15-L_2005079PT.01000901-E0015), e 2002/87/CE, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro [([^16])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr16-L_2005079PT.01000901-E0016). A presente directiva visa apenas introduzir determinadas alterações na estrutura orgânica dos comités. Nenhuma dessas alterações tem por objectivo alargar os poderes de adopção de medidas de execução conferidos à Comissão pelas referidas directivas, nem os poderes conferidos ao Conselho pela Directiva 93/6/CEE.
+
+(8) Em resolução de 5 de Fevereiro de 2002, o Parlamento Europeu aprovou esta abordagem a quatro níveis para os valores mobiliários, com base na declaração solene feita perante o Parlamento, nesse mesmo dia, pela Comissão e na carta dirigida em 2 de Outubro de 2001 pelo comissário responsável pelo mercado interno ao presidente da Comissão dos Assuntos Económicos e Monetários do Parlamento sobre as garantias em relação ao papel do Parlamento Europeu neste processo. Em resolução de 21 de Novembro de 2002, o Parlamento solicitou a extensão desta abordagem, no que respeita a alguns aspectos, aos sectores bancário e dos seguros, na condição de o Conselho assumir um compromisso claro no sentido de assegurar um equilíbrio institucional adequado.
+
+(9) Os compromissos assumidos pela Comissão com respeito à legislação em matéria de valores mobiliários através da declaração de 5 de Fevereiro de 2002 e da carta de 2 de Outubro de 2001 devem ser completados através de garantias suficientes de um equilíbrio institucional adequado.
+
+(10) Em 3 de Dezembro de 2002, o Conselho convidou a Comissão a implementar medidas no que diz respeito aos restantes sectores dos serviços financeiros, com base no relatório final do Comité de Sábios.
+
+(11) São necessárias salvaguardas no que se refere à extensão da abordagem a quatro níveis, uma vez que as instituições europeias não dispõem, por ora, de uma extensa experiência prática da abordagem Lamfalussy a quatro níveis. Além disso, o primeiro e o segundo relatórios intercalares do Grupo de Controlo Interinstitucional que está a acompanhar o processo Lamfalussy contêm determinadas observações e críticas quanto ao funcionamento do processo.
+
+(12) A rapidez de adopção da legislação e a qualidade da legislação constituem objectivos fundamentais do processo Lamfalussy. O êxito do processo Lamfalussy depende mais da vontade política dos parceiros institucionais no sentido de estabelecerem um enquadramento apropriado para a adopção da legislação do que da aceleração da criação das correspondentes disposições técnicas delegadas. Além disso, uma ênfase excessiva na rapidez de criação das disposições delegadas poderá originar problemas significativos no que diz respeito à qualidade de tais disposições.
+
+(13) A extensão do processo Lamfalussy não deve prejudicar possíveis decisões sobre a organização da supervisão a nível europeu.
+
+(14) Para este efeito e no que diz respeito ao sector bancário, é necessário adaptar o papel do Comité Consultivo Bancário (CCB), instituído pela Directiva 2000/12/CE.
+
+(15) A fim de reflectir esta adaptação do seu papel, o CCB deve ser substituído pelo «Comité Bancário Europeu».
+
+(16) As medidas necessárias à execução da Directiva 2000/12/CE são medidas de âmbito geral e devem ser aprovadas nos termos do artigo 5.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^17])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr17-L_2005079PT.01000901-E0017).
+
+(17) As medidas de execução adoptadas não devem alterar as disposições fundamentais das directivas.
+
+(18) O Parlamento Europeu deve dispor de um prazo de três meses a contar da primeira transmissão do projecto de medidas de execução para poder apreciá‐las e emitir o seu parecer. No entanto, em casos urgentes e devidamente justificados, deveria ser possível encurtar este prazo. Se, dentro do referido prazo, o Parlamento Europeu tiver aprovado uma resolução, a Comissão procederá à revisão do projecto de medidas.
+
+(19) No exercício dos seus poderes de execução, a Comissão deve respeitar os seguintes princípios: necessidade de assegurar a confiança dos investidores nos mercados financeiros, mediante a promoção de elevados padrões de transparência em tais mercados; necessidade de pôr à disposição dos investidores uma vasta gama de investimentos concorrentes entre si e um nível de divulgação e protecção adaptado às suas necessidades; necessidade de assegurar que autoridades reguladoras independentes apliquem as normas de forma coerente, em especial no respeitante à luta contra o crime económico; necessidade de elevados níveis de transparência e de consulta com todos os participantes no mercado e com o Parlamento Europeu e o Conselho; necessidade de fomentar a inovação nos mercados financeiros, para que estes sejam dinâmicos e eficientes; necessidade de assegurar a integridade do mercado através de um controlo estrito e reactivo da inovação financeira; importância de reduzir os custos de acesso ao capital e de melhorar tal acesso; equilíbrio a longo prazo entre os custos e os benefícios para os participantes no mercado (compreendendo pequenas e médias empresas e pequenos investidores) em todas as medidas de execução; necessidade de fomentar a competitividade internacional dos mercados financeiros da UE, sem prejuízo da extensão, de que tanto se necessita, da cooperação internacional; necessidade de pôr em pé de igualdade todos os participantes no mercado mediante a criação de normas comunitárias, sempre que tal seja apropriado; necessidade de respeitar as diferenças dos mercados nacionais quando tais diferenças não violem indevidamente a coesão do mercado único; e necessidade de assegurar a coerência com a restante legislação comunitária na matéria, dado que a desigualdade em matéria de informação e a falta de transparência podem comprometer o funcionamento dos mercados e, sobretudo, prejudicar os consumidores e os pequenos investidores.
+
+(20) Determinadas disposições já existentes para introduzir alterações técnicas à Directiva 2000/12/CE deverão ser harmonizadas com a Decisão 1999/468/CE.
+
+(21) A fim de assegurar coerência institucional e jurídica com a abordagem adoptada noutros sectores comunitários, a Decisão 2004/10/CE da Comissão [([^18])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr18-L_2005079PT.01000901-E0018) criou o Comité Bancário Europeu, com funções consultivas para aconselhar a Comissão no desenvolvimento de legislação comunitária do sector bancário. Assim sendo, devem ser suprimidas na Directiva 2000/12/CE as referências às funções consultivas do CCB.
+
+(22) As competências do CCB no que diz respeito ao acompanhamento dos rácios de observação em matéria de solvência e liquidez das instituições de crédito deixaram de ser pertinentes, tendo em conta a harmonização das regras de adequação dos fundos próprios e a evolução verificada a nível das técnicas utilizadas pelas instituições de crédito para avaliar e gerir o seu risco de liquidez.
+
+(23) Além disso, os progressos substanciais realizados a nível da cooperação e do intercâmbio de informações entre autoridades de supervisão, em particular através de memorandos de entendimento, tornaram supérfluos o acompanhamento regular pela Comissão de determinadas decisões individuais de supervisão e a apresentação sistemática ao CCB de relatórios sobre as mesmas.
+
+(24) A criação do Comité Bancário Europeu não deve excluir outras formas de cooperação entre as diferentes autoridades envolvidas na regulamentação e na supervisão das instituições de crédito, nomeadamente no âmbito do Comité das Autoridades Europeias de Supervisão Bancária criado pela Decisão 2004/5/CE da Comissão [([^19])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr19-L_2005079PT.01000901-E0019).
+
+(25) O Comité dos Seguros (CS), criado pela Directiva 91/675/CEE, tem por objectivo assistir a Comissão no exercício dos poderes de execução que lhe são conferidos pelas directivas adoptadas no domínio dos seguros e, nomeadamente, para introduzir as adaptações técnicas necessárias para ter em consideração a evolução do sector segurador; essas medidas são adoptadas nos termos da Decisão 1999/468/CE.
+
+(26) A Directiva 91/675/CEE prevê igualmente que o CS examine todas as questões relativas à aplicação das disposições comunitárias respeitantes ao sector dos seguros e, nomeadamente, que aconselhe a Comissão sobre as novas propostas legislativas que esta pretenda apresentar ao Parlamento Europeu e ao Conselho.
+
+(27) A fim de criar um mercado interno que ofereça a devida protecção aos seguradores e beneficiários, as empresas do sector segurador e de prestação de planos complementares de pensões que agem no mercado interno segundo os princípios da liberdade de estabelecimento e da livre prestação de serviços estão sujeitas a legislação comunitária específica. Para assegurar o bom funcionamento do mercado interno e manter a estabilidade financeira, essa legislação deve poder ser adaptada rapidamente à evolução dos mercados que afecta aqueles sectores, nomeadamente nas suas vertentes financeira e técnica.
+
+(28) Assim sendo, o papel do CS deve ser adaptado e a sua denominação alterada para «Comité Europeu dos Seguros e Pensões Complementares de Reforma». No entanto, no domínio das pensões complementares de reforma, o Comité Europeu dos Seguros e Pensões Complementares de Reforma não deve tratar de questões de direito social e do trabalho como, por exemplo, a organização dos regimes complementares de reforma, em particular a participação obrigatória e os resultados de acordos colectivos de trabalho.
+
+(29) As medidas necessárias à execução dos actos abrangidos pela Directiva 91/675/CEE são medidas de âmbito geral e devem ser aprovadas nos termos do artigo 5.º da Decisão 1999/468/CE.
+
+(30) A fim de assegurar coerência institucional e jurídica com a abordagem adoptada noutros sectores comunitários, a Decisão 2004/9/CE da Comissão [([^20])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr20-L_2005079PT.01000901-E0020) criou o Comité Europeu dos Seguros e Pensões Complementares de Reforma, com funções consultivas, para assistir a Comissão nos sectores dos seguros e das pensões complementares de reforma. Assim, devem ser suprimidas na Directiva 91/675/CEE as referências às funções consultivas do CS.
+
+(31) A Directiva 85/611/CEE criou um comité de contacto OICVM com o objectivo de assistir a Comissão, facilitando a aplicação harmonizada da directiva através de consultas regulares, promovendo os contactos entre Estados‐Membros e, se necessário, aconselhando a Comissão sobre alterações a introduzir nessa directiva.
+
+(32) O Comité de Contacto OICVM age igualmente como comité no âmbito do procedimento de «comitologia», na acepção da Decisão 1999/468/CE, para assistir a Comissão nas alterações de natureza técnica a introduzir na Directiva 85/611/CEE.
+
+(33) Em 3 de Dezembro de 2002, o Conselho convidou a Comissão a tomar medidas para transferir nomeadamente para o CEVM a função consultiva relativamente à Comissão no exercício dos seus poderes de execução, que compete ao Comité de Contacto OICVM.
+
+(34) Com o objectivo de implementar plenamente o modelo estabelecido pelas directivas recentes no domínio dos valores mobiliários, nomeadamente a Directiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) [([^21])](http://publications.europa.eu/resource/cellar/056eb17a-7c0b-4221-9183-832d36b9a0da.0017.03/DOC_1#ntr21-L_2005079PT.01000901-E0021) — que atribui ao CEVM a função de aconselhar a Comissão no exercício dos seus poderes de regulamentação, remetendo no entanto para a Decisão 2001/528/CE a organização de outros aspectos do CEVM — devem ser suprimidas as disposições que prevêem, em conformidade com o artigo 53.º da Directiva 85/611/CEE, a organização e as funções do actual Comité de Contacto OICVM quando não age na qualidade de comité no âmbito do procedimento de «comitologia».
+
+(35) Assim sendo, as competências do CEVM devem ser expressamente alargadas para além das que lhe são conferidas pela Directiva 2003/6/CE, a fim de abranger as funções actualmente estabelecidas na Directiva 85/611/CEE. As medidas necessárias à execução desta última Directiva são medidas de âmbito geral e devem ser aprovadas nos termos do artigo 5.º da Decisão 1999/468/CE.
+
+(36) Por conseguinte, é igualmente necessário alterar as Directivas 73/239/CEE, 85/611/CEE, 91/675/CEE, 92/49/CEE, 93/6/CEE, 94/19/CE, 98/78/CE, 2000/12/CE, 2001/34/CE, 2002/83/CE e 2002/87/CE,
+
+ADOPTARAM A PRESENTE DIRECTIVA:
