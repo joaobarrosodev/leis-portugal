@@ -1,0 +1,3 @@
+###### Artigo 1.º — Natureza
+
+A Direcção Regional de Agricultura de Trás-os-Montes, abreviadamente designada por DRATM, é um serviço na dependência directa do Ministro da Agricultura, Pescas e Alimentação e dotado de autonomia administrativa, cuja acção se desenvolve na Região Agrária de Trás-os-Montes, definida no mapa I anexo ao [Decreto-Lei n.º 190/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1986-228013), de 16 de Julho, e que se ocupa do apoio directo ao sector agrário, a nível regional e local, com vista à sua dinamização e modernização, numa perspectiva integrada e de acordo com a política e os objectivos definidos para o sector agrário nacional.
