@@ -1,6 +1,6 @@
 ###### Artigo 80.º — Suprimento em caso de arresto penhora ou apreensão
 
-1 - Havendo registo provisório de arresto, penhora ou apreensão, em processo de falência ou insolvência, de quotas ou de direitos relativos a partes sociais inscritas em nome de pessoa diversa do requerido ou executado, o juiz deve ordenar a citação do titular inscrito para declarar, no prazo de dez dias, se a quota ou parte social lhe pertence.
+1 - Havendo registo provisório de arresto, penhora ou apreensão em processo de insolvência de quotas ou de direitos relativos a partes sociais inscritas em nome de pessoa diversa do requerido, executado, ou insolvente, o juiz deve ordenar a citação do titular inscrito para declarar, no prazo de 10 dias, se a quota ou parte social lhe pertence.
 
 2 - No caso de ausência ou falecimento do titular da inscrição, far-se-á a citação deste ou dos seus herdeiros, independentemente de habilitação.
 
@@ -11,3 +11,5 @@
 5 - O registo da acção declarativa na vigência do registo provisório é anotado neste e prorroga o respectivo prazo até caducar ou ser cancelado o registo da acção.
 
 6 - No caso de procedência da acção, pode o interessado pedir a conversão do registo no prazo de oito dias a contar do trânsito em julgado.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
