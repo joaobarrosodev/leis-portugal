@@ -50,7 +50,11 @@ Número máximo de alunos
 
 Início de funcionamento do curso
 
-O curso pode começar a funcionar a partir do ano lectivo de 2002-2003, inclusive, um ano curricular em cada ano lectivo.
+1 - O 1.º ciclo do curso pode começar a funcionar a partir do ano lectivo de 2002-2003, inclusive, um ano curricular em cada ano lectivo.
+
+2 - O 2.º ciclo do curso pode começar a funcionar a partir do ano lectivo de 2003-2004, inclusive.
+
+> Alterado pelo/a [Portaria n.º 1178/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1178-2003-483091), publicado em 2003-10-06.
 
 7.º
 
