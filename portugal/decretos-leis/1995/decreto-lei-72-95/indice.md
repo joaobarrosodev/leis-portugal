@@ -4,6 +4,8 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Prestação de serviços por terceiros](artigo-0001-a.md)
+
 [Artigo 2.º — Regime jurídico](artigo-0002.md)
 
 [Artigo 3.º — Designação](artigo-0003.md)
@@ -17,3 +19,5 @@
 [Artigo 7.º — Consórcios](artigo-0007.md)
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
+
+[Assinatura](assinatura.md)
