@@ -1,0 +1,9 @@
+###### Artigo 373.º
+
+1. ...
+
+...
+
+4. Pela frequência da disciplina a que se refere o n.º 2 os alunos pagarão a propina anual de 40$00.
+
+...

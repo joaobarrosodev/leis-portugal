@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-10-14 | Decreto n.º 43231 |
+| 1969-08-25 | leis-portugal (ato por identificar) |

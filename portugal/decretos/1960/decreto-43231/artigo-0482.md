@@ -1,0 +1,9 @@
+###### Artigo 482.º
+
+1. ...
+
+...
+
+6. Os alunos dos cursos complementares de aprendizagem e de formação profissional que se encontrem impedidos de passar ao ano seguinte, ou de concluir o curso, por falta de aprovação no exame de uma só disciplina ou trabalho que tenham frequentado com aproveitamento podem ser submetidos às provas desse exame no termo das férias grandes, se o requererem até 15 de Setembro e pagarem a propina especial de 100$00.
+
+...

@@ -1,0 +1,9 @@
+###### Artigo 316.º
+
+1. ...
+
+...
+
+7. Se o concurso documental ficar deserto, abrir-se-á concurso de provas práticas a que poderão ser admitidos candidatos não diplomados, gozando, porém, de preferência os que possuírem a habilitação de qualquer curso técnico.
+
+...

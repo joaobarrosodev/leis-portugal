@@ -1,0 +1,9 @@
+###### Artigo 405.º
+
+1. ...
+
+...
+
+4. A isenção abrange todos os emolumentos e selos da tabela n.º 4 anexa ao [Decreto-Lei n.º 37028](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37028-1948-384413).
+
+...

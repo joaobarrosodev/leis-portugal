@@ -1,0 +1,9 @@
+###### Artigo 449.º
+
+1. ...
+
+...
+
+3. Os alunos a quem, na frequência das oficinas, seja atribuída classificação anual inferior a 10 valores não podem transitar ao ano seguinte.
+
+...

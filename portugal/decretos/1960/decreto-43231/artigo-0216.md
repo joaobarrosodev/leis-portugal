@@ -1,0 +1,9 @@
+###### Artigo 216.º
+
+1. ...
+
+...
+
+3. Até 30 de Agosto de cada ano os comissariados da Mocidade Portuguesa e Mocidade Portuguesa Feminina informarão a Direcção-Geral do serviço prestado no ano escolar anterior pelos professores eventuais de Educação Física e Canto Coral.
+
+...
