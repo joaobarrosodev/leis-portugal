@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-06-15 | Lei n.º 2114 |
+| 1969-03-14 | Lei n.º 2140 |

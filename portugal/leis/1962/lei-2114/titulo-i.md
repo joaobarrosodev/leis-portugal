@@ -160,4 +160,6 @@ c) Não tiver velado pela boa conservação dos bens ou causar prejuízos graves
 
 BASE XXI
 
-As questões entre senhorios e arrendatários serão decididas, com recurso para o Tribunal da Relação competente, por uma comissão arbitral composta pelo juiz de direito da comarca, que presidirá, e representantes da Secretaria de Estado da Agricultura e da organização corporativa da lavoura.
+(Revogada.)
+
+> Alterado pelo/a [Lei n.º 2140](https://diariodarepublica.pt/dr/detalhe/lei/2140-1969-525599), publicado em 1969-03-14.
