@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 498/72
+
+Promulga o Estatuto da Aposentação
+
+- Identificador: `pt:dre:685188:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1972-34576175)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1972/decreto-lei-498-72.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1972-12-09 | Decreto-Lei n.º 498/72 |
