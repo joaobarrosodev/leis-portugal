@@ -150,6 +150,8 @@
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
+[Artigo 49.º-A — Grandes projectos de investimento](anexo/artigo-0049-a.md)
+
 ## Parte III — Dos benefícios fiscais na contribuição autárquica
 
 [Artigo 50.º — Isenções](anexo/artigo-0050.md)
