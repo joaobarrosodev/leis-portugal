@@ -1,0 +1,3 @@
+## ANEXO II — EXIGÊNCIAS EM MATÉRIA DE INFORMAÇÃO
+
+(Artigos 2.o e 3.o)
