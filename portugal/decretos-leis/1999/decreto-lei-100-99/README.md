@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-08-16 | leis-portugal (ato por identificar) |
+| 2000-05-01 | Decreto-Lei n.º 503/99 |
