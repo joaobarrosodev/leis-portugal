@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-09-22 | Portaria n.º 851/94 |
+| 2005-03-29 | Portaria n.º 311-C/2005 |
