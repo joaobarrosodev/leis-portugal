@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-06-10 | Directiva 72/221/CEE do Conselho, de 6 de Junho de 1972 |
+| 1986-01-01 | ACTO relativo às condições de adesão da República Helénica e às adaptações dos Tratados e mais 1 ato |

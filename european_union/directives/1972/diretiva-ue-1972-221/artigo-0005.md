@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 Excluindo as informações sujeitas a segredo estatístico pelas legislações nacionais, os resultados dos inquéritos são transmitidos anualmente à Comissão de acordo com um programa comum de quadros e segundo uma decomposição por actividade industrial correspondente às posições a três dígitos da NACE.
 

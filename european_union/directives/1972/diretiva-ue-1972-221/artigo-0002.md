@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 Os inquéritos cobrem todas as empresas industriais assim como, quando for caso disso, do artesanato, que ocupem 20 pessoas ou mais e cuja actividade principal pertença a um dos grupos da Nomenclatura Geral das Actividades Económicas nas Comunidades Europeias (NACE) relativos à indústria, incluindo a energia e a água bem como a construção (NACE 1 a 5).
 
