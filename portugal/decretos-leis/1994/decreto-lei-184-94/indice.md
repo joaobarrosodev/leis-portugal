@@ -88,7 +88,7 @@
 
 [Artigo 37.º — Fiscalização e acompanhamento](artigo-0037.md)
 
-[Artigo 38.º — Rescisão do contrato](artigo-0038.md)
+[Artigo 38.º — Rescisão de contrato](artigo-0038.md)
 
 [Artigo 39.º — Avaliação do Programa](artigo-0039.md)
 
@@ -99,5 +99,7 @@
 [Artigo 41.º — Regiões Autónomas](artigo-0041.md)
 
 [Artigo 42.º — Acumulação de apoios financeiros](artigo-0042.md)
+
+[Artigo 42.º-A — Prazo limite de apresentação de candidaturas e de execução dos projectos pelos promotores](artigo-0042-a.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
