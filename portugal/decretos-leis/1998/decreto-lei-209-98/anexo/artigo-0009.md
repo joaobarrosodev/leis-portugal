@@ -4,7 +4,7 @@
 
 a) Os candidatos ou condutores do grupo 2, com excepção dos referidos no artigo 5.º, n.º 2, alínea b);
 
-b) Os condutores do grupo 2 que pretendam exercer a condução de ambulâncias, de veículos de bombeiros, de automóveis pesados de passageiros de aluguer, de transporte escolar e de mercadorias perigosas e tenham, pelo menos, 65 anos de idade;
+b) Os condutores do grupo 2 que pretendam exercer a condução de ambulâncias, de veículos de bombeiros, de automóveis de passageiros de aluguer, de transporte escolar e de mercadorias perigosas e tenham, pelo menos, 65 anos de idade;
 
 c) Os condutores do grupo 1, com idade não inferior a 65 anos, para efeitos de revalidação da carta de condução.
 
@@ -29,3 +29,5 @@ h) Por iniciativa da autoridade de saúde da área de residência do condutor, q
 i) Por determinação da Direcção-Geral de Viação ou dos tribunais, nos termos da legislação aplicável.
 
 3 - Caso o examinando não compareça à inspecção especial determinada ao abrigo das alíneas a), h) e i) ou solicitada ao abrigo da alínea c) do número anterior, nem justificar devidamente a sua falta no prazo de 10 dias úteis, a autoridade de saúde deve desse facto dar conhecimento à Direcção-Geral de Viação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 315/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-1999-423058), em vigor a partir de 1999-08-16

@@ -12,4 +12,8 @@ c) Veículos das categorias D e D + E, propostos por empresa de transporte públ
 
 d) Veículos agrícolas da categoria I;
 
-e) Veículos agrícolas das categorias II e III que tenham frequentado curso adequado em centro de formação profissional reconhecido, para o efeito, pela Direcção-Geral de Viação.
+e) Veículos agrícolas das categorias II e III que tenham frequentado curso adequado em centro de formação profissional reconhecido, para o efeito, pela Direcção-Geral de Viação
+
+f) Ciclomotores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-1999-423058), em vigor a partir de 1999-08-16
