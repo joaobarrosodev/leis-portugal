@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Espite, município de Ourém, com uma área de 1700 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Espite, município de Ourém, com a área de 1245 ha.
+
+> Alterado pelo/a [Portaria n.º 689/98](https://diariodarepublica.pt/dr/detalhe/portaria/689-1998-566631), publicado em 1998-09-01.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 689/98](https://diariodarepublica.pt/dr/detalhe/portaria/689-1998-566631), publicado em 1998-09-01.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Grupo de Caçadores Desportivo de Espite (registo na Direcção-Geral das Florestas n.º 3.1034.91), com sede em Espite, Ourém, a zona de caça associativa da freguesia de Espite (processo n.º 989 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 16 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/155b00/32333233.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/09/201b00/45544555.pdf)
