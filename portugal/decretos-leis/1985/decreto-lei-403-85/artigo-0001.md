@@ -1,0 +1,3 @@
+###### Artigo 1.º
+
+A gestão do Parque Nacional da Peneda-Gerês, adiante designado por PNPG, criado pelo [Decreto n.º 187/71](https://diariodarepublica.pt/dr/detalhe/decreto/187-1971-644352), de 8 de Maio, e posteriormente alterado pelo [Decreto-Lei n.º 519-C/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-c-1979-510044), de 28 de Dezembro, passa a competir ao Serviço Nacional de Parques, Reservas e Conservação da Natureza (SNPRCN), pelo que as competências atribuídas ao Ministério da Agricultura por aqueles diplomas são transferidas para o membro do Governo que tenha a seu cargo a área do ambiente.
