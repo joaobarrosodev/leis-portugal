@@ -11,3 +11,5 @@ c) Abrangerem uma área mínima de 0,10 ha;
 d) Não se destinarem à produção de vinhos de qualidade produzidos em regiões determinadas;
 
 e) Permitirem uma utilização alternativa da superfície em causa em termos culturais rendíveis.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 254/89 - Diário da República n.º 182/1989, Série I de 1989-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1989-619338), em vigor a partir de 1989-08-14
