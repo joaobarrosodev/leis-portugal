@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-12-19 | Decreto-Lei n.º 44101 |
+| 1971-12-03 | leis-portugal (ato por identificar) |
