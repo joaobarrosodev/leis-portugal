@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-06-13 | Decreto-Lei n.º 189/90 |
 | 1991-01-02 | Lei n.º 65/90 |
 | 1991-04-15 | Decreto-Lei n.º 142-B/91 |
+| 1991-08-01 | Lei n.º 36/91 |
