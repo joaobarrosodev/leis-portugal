@@ -18,7 +18,7 @@ e) Remunerações e subsídios que a lei prescrever;
 
 f) Os previstos na legislação sobre protecção à maternidade e à paternidade;
 
-g) Direito de uso e porte de arma, nos termos do n.º 5 do presente artigo;
+g) Direito de uso e porte de arma, nos termos do n.º 7 do presente artigo;
 
 h) Prioridade nas reservas de passagem nas empresas públicas de navegação aérea durante o funcionamento efectivo da Assembleia ou por motivos relacionados com o desempenho do seu mandato.
 
@@ -31,6 +31,8 @@ h) Prioridade nas reservas de passagem nas empresas públicas de navegação aé
 7 - Para efeitos de detenção, manifesto, uso e porte de armas e suas munições, são aplicáveis aos Deputados as disposições constantes do n.º 1 do artigo 47.º do regulamento aprovado pelo Decreto-Lei n.º 37313, de 21 de Fevereiro de 1949.
 
 > Nota: [Artigo 3.º, Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238) A presente lei entra em vigor com a aprovação do Orçamento do Estado para o ano económico de 1999.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/99 - Diário da República n.º 138/1999, Série I-A de 1999-06-16](https://diariodarepublica.pt/dr/detalhe/lei/45-1999-306927), em vigor a partir de 1999-06-17
 

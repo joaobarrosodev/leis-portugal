@@ -1,9 +1,17 @@
 ###### Artigo 14.º — Deveres dos Deputados
 
-1 - Os Deputados carecem de autorização da Assembleia para serem jurados, peritos ou testemunhas.
+1 - Constituem deveres dos Deputados:
 
-2 - Os Deputados carecem de autorização da Assembleia para servirem de árbitros em processos de que seja parte o Estado ou qualquer outra pessoa colectiva de direito público.
+a) Participar nos trabalhos parlamentares e designadamente comparecer às reuniões do Plenário e às das comissões a que pertençam;
 
-3 - A autorização a que se refere o n.º 1 deve ser solicitada pelo juiz competente, ou pelo instrutor do processo, em documento dirigido ao Presidente da Assembleia da República, e a decisão será precedida de audição do Deputado.
+b) Desempenhar os cargos na Assembleia e as funções para que sejam eleitos ou designados, sob proposta dos respectivos grupos parlamentares;
+
+c) Participar nas votações;
+
+d) Assegurar o indispensável contacto com os eleitores.
+
+2 - O exercício de quaisquer outras actividades, quando legalmente admissível, não pode pôr em causa o regular cumprimento dos deveres previstos no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/99 - Diário da República n.º 138/1999, Série I-A de 1999-06-16](https://diariodarepublica.pt/dr/detalhe/lei/45-1999-306927), em vigor a partir de 1999-06-17

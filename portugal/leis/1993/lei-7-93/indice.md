@@ -40,7 +40,7 @@
 
 [Artigo 16.º — Deslocações](artigo-0016.md)
 
-[Artigo 17.º — Utilização de serviços postais, telegráficos e telefónicos](artigo-0017.md)
+[Artigo 17.º — Utilização de serviços postais e de comunicações](artigo-0017.md)
 
 [Artigo 18.º — Regime de previdência](artigo-0018.md)
 

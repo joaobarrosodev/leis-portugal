@@ -8,4 +8,6 @@
 
 4 - Não haverá substituição se já não existirem candidatos efectivos ou suplentes não eleitos na lista do Deputado a substituir.
 
-5 - A substituição prevista no presente artigo, bem como o reconhecimento do impedimento temporário de candidato não eleito e do seu termo, depende de requerimento da direcção do respectivo grupo parlamentar, ou do órgão competente do partido ou ainda do candidato com direito a preencher o lugar vago.
+5 - A substituição prevista no presente artigo, bem como o reconhecimento do impedimento temporário de candidato não eleito e do seu termo, depende de requerimento da direcção do respectivo grupo parlamentar, quando o houver, ou do candidato com direito a preencher o lugar vago.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)
