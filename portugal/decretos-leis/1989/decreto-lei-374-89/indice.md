@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Definição e forma de exercício](artigo-0002.md)
+[Artigo 2.º — Definição e formas de exercício](artigo-0002.md)
 
 ### Capítulo II — Regime da concessão
 
@@ -28,9 +28,33 @@
 
 [Artigo 10.º — Definição de servidões](artigo-0010.md)
 
-[Artigo 11.º — Pagamento das indemnizações](artigo-0011.md)
+[Artigo 10.º-A — Direitos e deveres aplicáveis à armazenagem subterrânea](artigo-0010-a.md)
 
-### Capítulo IV — Construção de instalações, gasodutos e redes de distribuição
+[Artigo 11.º — Indemnização e sinalização das servidões](artigo-0011.md)
+
+### Capítulo IV — Regime das licenças
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 8/2000 - Diário da República n.º 32/2000, Série I-A de 2000-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2000-402091), em vigor a partir de 2000-02-13
+
+[Artigo 11.º-A — Atribuição de licenças](artigo-0011-a.md)
+
+[Artigo 11.º-B — Classificação das licenças](artigo-0011-b.md)
+
+[Artigo 11.º-C — Natureza das licenças para exploração de redes locais autónomas](artigo-0011-c.md)
+
+[Artigo 11.º-D — Condições para a atribuição de licenças de redes locais autónomas](artigo-0011-d.md)
+
+[Artigo 11.º-E — Duração das licenças de exploração de redes locais autónomas](artigo-0011-e.md)
+
+[Artigo 11.º-F — Transmissão da licença](artigo-0011-f.md)
+
+[Artigo 11.º-G — Extinção das licenças](artigo-0011-g.md)
+
+[Artigo 11.º-H — Reversão dos bens](artigo-0011-h.md)
+
+[Artigo 11.º-I — Licenças para a exploração de postos de enchimento](artigo-0011-i.md)
+
+[Artigo 11.º-J — Licenças para exploração de distribuição privativa](artigo-0011-j.md)
 
 [Artigo 12.º — Apresentação dos projectos](artigo-0012.md)
 
