@@ -1,0 +1,3 @@
+###### Artigo 4º
+
+Prevenção 1. Os Estados-membros devem assegurar que, para além das medidas de prevenção de formação de resíduos de embalagens, adoptadas nos termos do artigo 9º, sejam tomadas outras medidas de prevenção, que podem consistir em programas de acção nacionais ou acções análogas, adoptadas, se for caso disso, em consulta com os operadores económicos, e destinadas a reunir e a beneficiar das múltiplas iniciativas dos Estados-membros no domínio da prevenção. Esses programas ou acções devem respeitar os objectivos da presente directiva, nos termos do nº 1 do artigo 1º 2. A Comissão contribuirá para a promoção da prevenção, incentivando a elaboração de normas europeias adequadas nos termos do artigo 10º
