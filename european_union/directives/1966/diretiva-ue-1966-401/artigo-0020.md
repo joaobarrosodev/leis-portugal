@@ -1,7 +1,19 @@
-###### Artigo 20°.
+###### Artigo 20.º
 
-1. São criados na Comunidade campos comparativos comunitários, nos quais será executado anualmente um controlo a posteriori de amostras de sementes certificadas de plantas forrageiras recolhidas através de sondagens. Esses campos serão sujeitos a exame do Comité previsto no artigo 21°..
+1. Devem ser efectuados na Comunidade ensaios e testes comparativos comunitários para o controlo ulterior de amostras de sementes de plantas forrageiras colocadas no mercado ao abrigo das disposições, compulsivas ou facultativas, da presente directiva, e colhidas durante a amostragem. Os ensaios e testes comparativos podem incluir o seguinte:
 
-2. Numa primeira fase, os exames comparativos servirão para harmonizar os métodos técnicos de certificação a fim de obter a equivalência dos resultados. Logo que tenha sido atingido este objectivo, os exames comparativos serão objecto de relatório anual de actividade notificado confidencialmente aos Estados-membros e à Comissão. A Comissão, de acordo com o procedimento previsto no artigo 21°., determinarão a data em que o relatório será elaborado pela primeira vez.
+— sementes colhidas em países terceiros,
 
-3. A Comissão adoptará, de acordo com o procedimento previsto no artigo 21°., as disposições necessárias para a execução dos exames comparativos. Sementes de plantas forrageiras produzidas em países terceiros podem ser incluídas nos exames comparativos.
+— sementes próprias para a agricultura biológica,
+
+— sementes comercializadas na perspectiva da conservação no próprio local e da utilização sustentável de recursos fitogenéticos.
+
+2. Estes ensaios e testes comparativos devem ser utilizados para harmonizar os métodos técnicos de certificação e verificar a observância das condições a que as sementes devem obedecer.
+
+3. A Comissão, deliberando nos termos do artigo 21.º, toma as disposições necessárias para a realização dos ensaios e testes comparativos. A Comissão deve informar o comité referido no artigo 21.º sobre as disposições técnicas relativas à realização dos ensaios e testes e respectivos resultados.
+
+4. A Comunidade pode contribuir financeiramente para a realização dos ensaios e testes referidos nos n.^os^ 1 e 2. A contribuição financeira não deve exceder as dotações anuais estabelecidas pela autoridade orçamental.
+
+5. Os ensaios e testes que podem beneficiar de apoio financeiro da Comunidade, bem como as normas pormenorizadas para a concessão da contribuição financeira, são estabelecidos nos termos do artigo 21.º
+
+6. Os ensaios e testes referidos nos n.^os^ 1 e 2 apenas podem ser realizados por autoridades estatais ou por pessoas colectivas agindo sob a responsabilidade do Estado.

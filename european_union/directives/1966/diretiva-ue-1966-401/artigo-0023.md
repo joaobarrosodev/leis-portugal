@@ -1,3 +1,19 @@
-###### Artigo 23°.
+###### Artigo 23º
 
-Os Estados-membros porão em vigor até 1 de Julho de 1968, o mais tardar as disposições legislativas regulamentares e administrativas necessárias para dar cumprimento às disposições do n°. 1 do artigo 14°. e, até 1 de Julho de 1969, o mais tardar, as disposições da presente directiva e seus anexos. Do facto informarão imediatamente a Comissão.
+Os Estados-membros poro em vigor até 1 de Julho de 1968, o mais tardar as disposições legislativas regulamentares e administrativas necessárias para dar cumprimento às disposições do nº 1 do artigo 14º e, até 1 de Julho de 1969, o mais tardar, as disposições da presente directiva e seus anexos. Do facto informarão imediatamente a Comissão.
+
+A Alemanha fica autorizada a aplicar, no que se refere ao território da antiga República Democártica Alemã:
+
+— o disposto no nº 1 do artigo 3º, quando se tratar:
+
+— de sementes colhidas antes da unificação alemã, ou após essa unificação, desde que os campos de produção de sementes tenham sido semeados antes dessa data,
+
+— de outras sementes, se as mesmas tiverem sido certificadas em conformidade com o disposto no nº 2 do artigo 2º,
+
+— o nº 2 do artigo 8º, no que se refere restrição às «pequenas quantidades» de sementes de *Pisum sativum L.* (partim) e de *Vicia faba* L. (partim),
+
+— o artigo 16º, dentro dos limites dos fluxos comerciais tradicionais, e para corresponder às necessidades de produção das empresas da antiga República Democrática Alemã,
+
+numa data posterior referida, mas, o mais tardar, até 31 de Dezembro de 1992, no que se refere ao terceiro travessão e, o mais tardar, até 31 de Dezembro de 1994, no que se refere aos restantes travessões.
+
+A Alemanha assegurar que as sementes em relação às quais utilizar esta autorização, com excepção das especificadas no primeiro travessão, segundo subtravessão, só sejam introduzidas na Comunidade, com excepção do território da antiga República Democrtica Alemã, se estiver estabelecido o respeito das condições previstas na presente directiva.

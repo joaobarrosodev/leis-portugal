@@ -1,3 +1,3 @@
-###### Artigo 1°.
+###### Artigo 1.º
 
-A presente directiva diz respeito às sementes de plantas forrageiras comercializadas na Comunidade, seja qual for a sua utilização como sementes.
+A presente directiva aplica-se à produção destinada à comercialização e à comercialização de sementes de plantas forrageiras na Comunidade.

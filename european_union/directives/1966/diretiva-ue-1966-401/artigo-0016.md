@@ -1,9 +1,13 @@
-###### Artigo 16°.
+###### Artigo 16º
 
 1. O Conselho, por proposta da Comissão, deliberando por maioria qualificada verificará:
 
-a) Se, no caso previsto no artigo 15°., as inspecções de campo obedecem, num país terceiro, às condições previstas no Anexo I,
+a) Se, no caso previsto no artigo 15º, as inspecções de campo obedecem, num país terceiro, às condições previstas no Anexo I,
 
-b) Se as sementes de plantas forrageiras produzidas num país terceiro e que ofereçam as mesmas garantias quanto às suas características bem como às disposições adoptadas relativamente ao seu exame para assegurar a sua identidade, para a sua marcação e para o seu controlo, são, neste aspecto, equivalentes às sementes de base, às sementes certificadas ou às sementes comerciais produzidas na Comunidade e estão em conformidade com as disposições da presente directiva.
+b) As sementes de plantas forrageiras colhidas num país terceiro que ofereçam as mesmas garantias quanto às suas características, bem como às disposições adoptadas relativamente ao seu exame para assegurar a sua identidade, para a sua marcação e para o seu controlo, são, nestes aspectos, equivalentes às sementes colhidas na Comunidade e estão em conformidade com as disposições da presente directiva.
 
-2. Enquanto o Conselho se não tiver pronunciado em conformidade com as disposições do n°. 1, podem os próprios Estados-membros proceder às verificações previstas no referido número. Este direito caduca em 1 de Julho de 1969.
+2. Os Estados-membros podem, no que respeita a um país terceiro, proceder eles próprios às verificações referidas no nº 1, enquanto o Conselho não se tiver ainda pronunciado, no quadro da presente directiva, relativamente quele país. Este direito expira em [**►M10**](http://publications.europa.eu/resource/celex/31978L1020) 1 de Julho de 1978**◄**.
+
+3. Os n^os^ 1 e 2 são aplicáveis a qualquer novo Estado-membro, pelo período compreendido entre a sua adesão e a data em que devem entrar em vigor as disposições legislativas, regulamentares ou administrativas necessárias à aplicação do disposto na presente directiva.
+
+4. O disposto no nº 1 igualmente aplicável ao território da antiga República Democrática Alemã at 31 de Dezembro de 1991. As normas de execução podem ser decididas de acordo com o procedimento previsto no artígo 21º.

@@ -1,41 +1,45 @@
-###### Artigo 3°.
+###### Artigo 3º
 
-1. Os Estados-membros determinarão que as sementes de
+1. Os Estados-membros determinarão que as sementes de:
 
-Dactylis glomerata L.
+*Brassica napus L. var. napobrassica (L.) Rchb.*
 
-Festuca arundinacea Schreb.
+*Brassica oleracea L. convar. acephala (DC.) Alef. var. medullosa Thell. + var. viridis L.*
 
-Festuca pratensis Huds.
+*Dactylis glomerata L.*
 
-Festuca rubra L.
+*Festuca arundinacea Schreber*
 
-Lolium spec.
+*Festuca pratensis Hudson*
 
-Phleum pratense L.
+*Festuca rubra L. [**►M25**](http://publications.europa.eu/resource/celex/31992L0019) × Festulolium**◄***
 
-Medicago sativa L.
+*Lolium multiflorum Lam.*
 
-Medicago varia Martyn
+*Lolium perenne L.*
 
-Pisum arvense L. e
+[**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Lolium × boucheanum Kunth.* **◄**
 
-Trifolium repens L.
+*Phleum pratense L.*
 
-apenas podem ser comercializadas se tiverem sido oficialmente certificadas «sementes de base» ou «sementes certificadas» e se obedecerem `s condições previstas no Anexo II.
+*Medicago sativa L.*
 
-2. Os Estados-membros determinarão que outras sementes de géneros e espécies de plantas forrageiras diferentes das definidas no n°. 1 só podem ser comercializadas se se tratar de sementes que tenham sido oficialmente certificadas «sementes de base» ou «sementes certificadas», ou de sementes comerciais e se, além disso, estas sementes obedecerem às condições previstas no Anexo II.
+[**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Medicago × varia T. Martyn* **◄**
 
-3. De acordo com o procedimento previsto no artigo 21°., a Comissão pode determinar que outras sementes de géneros e espécies de plantas forrageiras diferentes das definidas no n°. 1 só podem ser comercializadas a partir de datas determinadas se tiverem sido oficialmente certificadas «sementes de base» ou «sementes certificadas».
+*Pisum arvense L.*
+
+*Raphanus sativus L. var. oleiformis Pers..*
+
+*Trifolium repens L.*
+
+e, a partir de 1 de Julho de 1971, de *Trifolium pratense L.*
+
+só podem ser comercializadas se tiverem sido oficialmente certificadas como «sementes de base» ou «sementes certificadas»[**►M29**](http://publications.europa.eu/resource/celex/31998L0095) —————**◄**.
+
+1A. De acrodo (SIC! acordo) com o procedimento previsto no artigo 21º o Reino de Espanha pode ser autorizado a prever derrogações do nº 1 até 31 de Dezembro de 1989 no que se refere às sementes de *Medícago staiva*, de Brassic*a oleracea convar. acephala* e de *Raphanus sativus*.
+
+2. Os Estados-membros determinarão que outras sementes de géneros e espécies de plantas forrageiras diferentes das definidas no nº 1 só podem ser comercializadas se se tratar de sementes que tenham sido oficialmente certificadas «sementes de base» ou «sementes certificadas», ou de sementes comerciais[**►M29**](http://publications.europa.eu/resource/celex/31998L0095) —————**◄**.
+
+3. De acordo com o procedimento previsto no artigo 21º, a Comissão pode determinar que outras sementes de géneros e espécies de plantas forrageiras diferentes das definidas no nº 1 só podem ser comercializadas a partir de datas determinadas se tiverem sido oficialmente certificadas «sementes de base» ou «sementes certificadas».
 
 4. Os Estados-membros velarão por que os exames oficiais sejam efectuados de acordo com os métodos internacionais usuais, na medida em que tais métodos existam.
-
-5. Os Estados-membros podem prever derrogações às disposições dos nos. 1 e 2:
-
-a) Para as sementes de selecção de gerações anteriores às sementes de base;
-
-b) Para ensaios ou para fins científicos;
-
-c) Para trabalhos de selecção;
-
-d) Para sementes em bruto comercializadas tendo em vista o acondicionamento, desde que que a identidade dessas sementes esteja garantida.

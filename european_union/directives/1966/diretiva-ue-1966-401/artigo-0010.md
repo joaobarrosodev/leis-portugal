@@ -1,13 +1,7 @@
-###### Artigo 10°.
+###### Artigo 10º
 
-1. Os Estados-membros determinarão que as embalagens de sementes de base, de sementes certificadas e de sementes comerciais
+1. Os Estados-membros determinam que as embalagens de sementes de base, de sementes certificadas e de sementes comerciais, na medida em que as sementes dessas duas últimas categorias não se apresentem sob a forma de pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B,
 
-a) Sejam portadoras, no exterior, de uma etiqueta oficial em conformidade com o Anexo IV, redigida numa das línguas oficiais da Comunidade; a sua fixação será assegurada pelo sistema de fecho oficial; a etiqueta será de cor branca nas sementes de base; azul, nas sementes certificadas da primeira multiplicação a partir de sementes de base; vermelha, nas sementes certificadas das multiplicações seguintes a partir das sementes de base e amarelo nas sementes comerciais; no comércio entre os Estados-membros, a etiqueta indica a data do fecho oficial; se, no caso previsto na alínea a) do artigo 4°., as sementes de base e as sementes certificadas não obedecerem às condições constantes do Anexo II em relação à faculdade germinativa, disso se fará menção na etiqueta.
+a) Sejam providas no exterior de um rótulo oficial que não tenha ainda sido utilizado, o qual deverá ser conforme às condições fixadas no Anexo IV, parte A e cujas indicações sejam redigidas numa das línguas oficiais da Comunidade. A cor do rótulo será branca para as sementes de base, azul para as sementes certificadas da primeira reprodução a partir de sementes de base; vermelha para as sementes certificadas das reproduções seguintes a partir das sementes de base e castanho escuro para as sementes comerciais. Se se tratar de uma etiqueta provida de um ilhó, a sua fixação será garantida em todos os casos por um selo oficial. Se, no caso previsto no artigo 4º, alínea a), as sementes de base ou as sementes certificadas não corresponclerem às condições fixadas no Anexo II quanto capacidade germinativa, tal será mencionado no rótulo. E autorizado o emprego de rótulo oficiais adesivos. Em conformidade com o procedimento previsto no artigo 21º, poderá ser autorizado, sob controlo oficial, apor embalagem as indicações prescritas de maneira indelével e segundo o modelo do rótulo;
 
-b) Contenham, no interior, instruções oficiais sobre a cor da etiqueta reproduzindo as indicações constantes do Anexo IV relativamente à etiqueta; serão dispensadas essas instruções quando as indicações estiverem impressas de modo indelével na embalagem.
-
-2. Os Estados-membros podem:
-
-a) Determinar que a etiqueta deve indicar, em todos os casos, a data de fecho oficial;
-
-b) Prever derrogações às disposições do n°. 1, relativamente às pequenas embalagens.
+b) Incluam uma informação oficial da cor do rótulo e reproduzam pelo menos as indicações previstas para o rótulo no Anexo IV, parte A I, alínea a), pontos 3, 4 e 5 e, para as sementes comerciais, alínea b), pontos 2, 4 e 5. A informação deve ser elaborada de modo que não possa ser confundida com o rótulo referido na alínea a). A informação poderá ser dispensável quando as indicações sejam apostas de maneira indelével embalagem ou quando, em conformidade com a alínea a), sejam utilizados um rótulo adesivo ou uma etiqueta constituída por um material não susceptível de ser rasgado.
