@@ -1,0 +1,11 @@
+## ANEXO II — Mapas normalizados para fins do regime geral de incentivos fiscais e financeiros
+
+Verificação dos efeitos do investimento
+
+Mapa modelo n.º 1
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1986/05/11600/12171225.pdf)
+
+Mapa modelo n.º 2
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1986/05/11600/12171225.pdf)
