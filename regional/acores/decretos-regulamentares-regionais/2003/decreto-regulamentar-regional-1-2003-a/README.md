@@ -1,0 +1,16 @@
+# Decreto Regulamentar Regional n.º 1/2003/A
+
+Regulamenta o regime jurídico da concessão dos apoios financeiros a obras de reabilitação, reparação e beneficiação
+
+- Identificador: `pt:dre:200031:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2003-122397450)
+- Registo no leis-portugal: `data/regional/acores/decretos-regulamentares-regionais/2003/decreto-regulamentar-regional-1-2003-a.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2003-02-06 | Decreto Regulamentar Regional n.º 1/2003/A |
