@@ -4,4 +4,6 @@
 
 2 - A segurança das instalações da Assembleia Legislativa Regional é prestada de forma permanente por um dispositivo autónomo da Polícia de Segurança Pública.
 
-3 - As condições de permanência e de actuação da Polícia de Segurança Pública são definidas pelo Presidente da Assembleia Legislativa Regional, sob proposta do Conselho de Administração, ouvido o respectivo comando regional.
+3 - As condições de permanência e de actuação da Polícia de Segurança Pública são definidas pelo Presidente da Assembleia Legislativa Regional, sob proposta do Conselho de Administração, ouvidos o Conselho Consultivo e o Comando Regional da Polícia de Segurança Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), em vigor a partir de 1993-02-21

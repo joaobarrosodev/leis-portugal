@@ -20,7 +20,7 @@
 
 ### Capítulo IV — Administração da Assembleia Legislativa Regional
 
-#### Secção I — Órgãos de administração
+[Secção I — Órgãos da Assembleia Legislativa Regional](seccao-i.md)
 
 [Artigo 6.º — Órgãos](artigo-0007.md)
 
@@ -38,7 +38,21 @@
 
 [Artigo 12.º — Apoio aos vice-presidentes da Assembleia Legislativa Regional](artigo-0013.md)
 
-#### Secção III — Conselho de Administração
+#### Secção III — Conselho Consultivo
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), em vigor a partir de 1993-02-21
+
+[Artigo 12.º-A — Definição e composição](artigo-0014.md)
+
+[Artigo 12.º-B — Atribuições](artigo-0015.md)
+
+[Artigo 12.º-C — Funcionamento](artigo-0016.md)
+
+[Artigo 12.º-D — Cessação de funções](artigo-0017.md)
+
+#### Secção IV — Conselho de Administração
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), em vigor a partir de 1993-02-21
 
 [Artigo 13.º — Definição e composição](artigo-0018.md)
 
@@ -80,13 +94,11 @@
 
 [Artigo 24.º — Atribuições](artigo-0030.md)
 
-##### Subsecção III — Divisão Administrativa e Financeira
-
 [Artigo 25.º — Competências](artigo-0031.md)
 
 [Artigo 26.º — Estrutura](artigo-0032.md)
 
-##### Subsecção IV — Divisão de Documentação e Informação Bibliográfica
+##### Subsecção III — Divisão Administrativa e Financeira
 
 [Artigo 27.º — Atribuições](artigo-0036.md)
 
@@ -94,9 +106,7 @@
 
 [Artigo 29.º — Estrutura](artigo-0038.md)
 
-### Capítulo VI — Pessoal dos serviços da Assembleia Legislativa Regional
-
-#### Secção I — Disposições gerais
+##### Subsecção IV — Divisão de Documentação e Informação Bibliográfica
 
 [Artigo 30.º — Competências](artigo-0039.md)
 
@@ -104,7 +114,13 @@
 
 [Artigo 32.º — Depósito legal](artigo-0041.md)
 
+#### Secção IV — Serviço de Relações Públicas
+
 [Artigo 33.º — Âmbito funcional](artigo-0043.md)
+
+### Capítulo VI — Pessoal dos serviços da Assembleia Legislativa Regional
+
+#### Secção I — Disposições gerais
 
 [Artigo 34.º — Estatuto do pessoal parlamentar](artigo-0044.md)
 
@@ -112,7 +128,9 @@
 
 [Artigo 36.º — Recrutamento, selecção e provimento de lugares](artigo-0047.md)
 
-[Artigo 37.º — Regime e especial de trabalho](artigo-0049.md)
+[Artigo 37.º — Regime especial de trabalho](artigo-0049.md)
+
+[Artigo 37.º-A — Bolsas de estudo](artigo-0050.md)
 
 [Artigo 38.º — Dever de sigilo](artigo-0051.md)
 
@@ -136,7 +154,7 @@
 
 ### Capítulo VII — Apoio aos partidos e grupos parlamentares
 
-[Artigo 46.º — Gabinetes dos grupos parlamentares](artigo-0059.md)
+[Artigo 46.º — Gabinetes dos partidos e dos grupos parlamentares](artigo-0059.md)
 
 [Artigo 47.º — Subvenção aos partidos](artigo-0060.md)
 
@@ -167,6 +185,12 @@
 [Artigo 58.º — Transição de pessoal do quadro](artigo-0074.md)
 
 [Artigo 59.º — Integração de pessoal](artigo-0075.md)
+
+[Artigo 60.º — Norma revogatória](artigo-0060-2.md)
+
+[Artigo 61.º — Entrada em vigor](artigo-0061-2.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Região Autónoma da Madeira](anexo-i/anexo.md)
 

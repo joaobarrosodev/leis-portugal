@@ -2,4 +2,6 @@
 
 1 - O director de serviços e chefes de divisão são nomeados por despacho do Presidente da Assembleia Legislativa Regional, em regime de comissão de serviço, com observância dos requisitos legais adequados ao desempenho das respectivas funções, e escolhidos preferentemente de entre funcionários já pertencentes ao quadro da Assembleia, habilitados com licenciatura e de reconhecida competência para o desempenho do lugar.
 
-2 - Nos termos da lei, o Presidente da Assembleia Legislativa Regional, ouvido o Conselho de Administração, pode alargar a área de recrutamento e dispensar os requisitos de vinculação à função pública e de habilitações.
+2 - Nos termos da lei, o Presidente da Assembleia Legislativa Regional, ouvido o Conselho de Administração, pode alargar a área de recrutamento.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), em vigor a partir de 1993-02-21
