@@ -1,0 +1,16 @@
+# Portaria n.º 569/90
+
+Aprova o Regulamento da Pesca nas Águas Interiores não Oceânicas do Rio Tejo
+
+- Identificador: `pt:dre:572893:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1990-1078833675)
+- Registo no leis-portugal: `data/portugal/portarias/1990/portaria-569-90.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1990-08-31 | leis-portugal (ato por identificar) |

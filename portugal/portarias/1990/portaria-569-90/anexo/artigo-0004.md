@@ -1,0 +1,35 @@
+###### Artigo 4.º — Artes de pesca autorizadas
+
+1 - A pesca comercial na zona só pode ser exercida por meio de artes que estejam autorizadas e sejam licenciadas nos termos dos artigos 74.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho.
+
+2 - O exercício da pesca na zona fica limitado à utilização das seguintes artes:
+
+a) Aparelhos de anzol fundeados:
+
+Espinel, espinhel, trole ou palangre;
+
+b) Redes de tresmalho fundeadas:
+
+Branqueira;
+
+c) Covos;
+
+d) Galrichos ou nassas (para a captura da enguia);
+
+e) Redes de tresmalho de deriva:
+
+Sabogal (para a captura de saboga);
+
+Saval (para a captura de sável);
+
+f) Amostra, corrico ou corripo;
+
+g) Cana de pesca e linha de mão;
+
+h) Arrasto de vara (para a captura de camarão);
+
+i) Rede de emalhar de um pano, fundeada ou de deriva (para a captura de robalo e tainha).
+
+3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), em vigor a partir de 1991-08-31.
