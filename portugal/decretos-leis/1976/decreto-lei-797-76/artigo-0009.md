@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Excepções ao regime de atribuição)
+###### Artigo 9.º — (Excepções ao regime de atribuição)
 
 1. Sempre que tal se justifique em virtude das razões a seguir indicadas, os organismos dependentes do Ministério da Habitação, Urbanismo e Construção e as câmaras municipais poderão, relativamente aos fogos da sua propriedade e mediante acto administrativo devidamente fundamentado, excluir tais fogos do regime de atribuição estabelecido por força do artigo anterior, definindo as regras especiais a aplicar nesses casos:
 

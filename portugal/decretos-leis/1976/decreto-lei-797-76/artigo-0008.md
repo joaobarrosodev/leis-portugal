@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Regime de atribuição das habitações sociais)
+###### Artigo 8.º — (Regime de atribuição das habitações sociais)
 
 1. A atribuição de habitações, segundo os regimes legais aplicáveis, construídas ou propriedade do Estado e demais entidades referidas no n.º 1 do artigo 3.º e das casas de renda limitada ou sujeitas a condicionamento especial de renda, será feita mediante concurso, cujo regulamento será aprovado por decreto dos Ministros da Administração Interna e da Habitação, Urbanismo e Construção, atento o disposto nos números e artigos seguintes.
 

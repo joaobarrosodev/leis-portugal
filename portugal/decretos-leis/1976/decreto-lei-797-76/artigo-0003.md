@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Objecto)
+###### Artigo 3.º — (Objecto)
 
 1. Constitui função principal dos serviços municipais de habitação, além de assegurar a gestão do parque habitacional do respectivo município, a atribuição, segundo os regimes legalmente fixados, dos fogos construídos ou adquiridos para fins habitacionais pelo Estado, seus organismos autónomos, institutos públicos personalizados, pessoas colectivas de direito público, instituições de previdência e Misericórdias situados na respectiva área.
 

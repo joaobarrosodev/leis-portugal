@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Revogação e substituição)
+###### Artigo 15.º — (Revogação e substituição)
 
 1. Fica revogado o artigo 26.º do [Decreto-Lei n.º 583/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/583-1972-665133), de 30 de Dezembro, sem prejuízo de, até à publicação do decreto a que se refere o n.º 1 do artigo 8.º do presente decreto-lei, se manterem em vigor as portarias publicadas em sua execução.
 

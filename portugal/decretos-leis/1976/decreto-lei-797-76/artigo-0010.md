@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Disponibilidade de fogos para atribuição)
+###### Artigo 10.º — (Disponibilidade de fogos para atribuição)
 
 1. Para efeitos de atribuição de fogos, mediante concurso, por sorteio dos fogos de renda limitada, os proprietários ou administradores interessados indicarão ao serviço municipal de habitação a existência dos fogos disponíveis e os seus elementos identificadores necessários para a realização do concurso.
 

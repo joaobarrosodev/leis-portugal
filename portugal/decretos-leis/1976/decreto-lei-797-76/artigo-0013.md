@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Regularização de situações anteriores)
+###### Artigo 13.º — (Regularização de situações anteriores)
 
 1. A obrigatoriedade de a atribuição do direito ao arrendamento ou propriedade dos fogos referidos no n.º 2 do artigo 3.º se fazer segundo as regras contidas neste diploma e na sua regulamentação não abrange os processos iniciados ao abrigo da legislação anterior e que ainda se encontram pendentes, entendendo-se como tais aqueles em que ainda não tenham transitado em julgado o acto administrativo da atribuição.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Receitas)
+###### Artigo 6.º — (Receitas)
 
 Sem prejuízo do disposto no n.º 2 do artigo 1.º, constituirão receitas do serviço municipal de habitação:
 

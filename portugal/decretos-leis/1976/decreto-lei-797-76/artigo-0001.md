@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Criação)
+###### Artigo 1.º — (Criação)
 
 1. As câmaras municipais poderão criar, na área do respectivo município, serviços municipais de habitação, de conformidade com o disposto no Código Administrativo e no presente diploma.
 
