@@ -10,7 +10,7 @@ b) Tubos de aço:
 
 NP-1641 - Redes de distribuição de gases combustíveis. Tubos de aço sem costura. Características e ensaios;
 
-ANSI B 2,1 - American Standard Taper Thread (NPT);
+ANSI B 2,1 - Pipe Threads (except Dryseal) - NPT;
 
 ANSI B 16,5 - Steel pipe flanges and flanged fittings;
 
@@ -31,3 +31,5 @@ ISO 1133 - Plastics. Determination of the melt mass-flow rate (MFR) and the melt
 ISO 4437 - Buried polyethilene (PE) for the supply of gaseous fuels. Metric series. Specification.
 
 2 - Sem prejuízo do disposto no presente Regulamento, não é impedida a comercialização dos produtos, materiais, componentes e equipamentos por ele abrangidos, desde que acompanhados de certificados emitidos, com base em especificações e procedimentos que assegurem uma qualidade equivalente à visada por este diploma, por organismos reconhecidos segundo critérios equivalentes aos previstos na norma da série NP EN-45000, aplicáveis no âmbito do Sistema Português da Qualidade (SPQ), a que se refere o Decreto-Lei n.º 234/93, de 2 de Julho.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 173/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/173-1994-354318), produz efeitos a partir de 1994-06-21

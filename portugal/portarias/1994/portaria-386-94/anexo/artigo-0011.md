@@ -18,6 +18,8 @@
 
 8 - As válvulas e outros acessórios devem satisfazer os requisitos estabelecidos no artigo 5.º
 
-9 - As flanges a utilizar devem ser previstas para uma pressão de serviço mínima de 10 b.
+9 - As flanges a utilizar devem ser previstas para uma pressão de serviço mínima de 10 bar.
 
 > Nota: [Declaração de Rectificação n.º 173/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/173-1994-354318) retifica a tabela constante do n.º 2 do presente artigo, nos seguintes termos: onde se lê "De = 355,6" deve ler-se "De >= 355,6".
+
+> Retificado pelo/a [Declaração de Rectificação n.º 173/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/173-1994-354318), produz efeitos a partir de 1994-06-21

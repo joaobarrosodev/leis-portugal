@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Anexo — Regulamento Técnico Relativo ao Projecto, Construção, Exploração e Manutenção de Redes de Distribuição de Gases Combustíveis
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
