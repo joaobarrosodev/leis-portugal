@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São Vicente do Paul, concelho de Santarém, com uma área de 1938,75 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São Vicente do Paul, município de Santarém, com a área de 1903,21 ha.
+
+> Alterado pelo/a [Portaria n.º 625/97](https://diariodarepublica.pt/dr/detalhe/portaria/625-1997-204207), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 625/97](https://diariodarepublica.pt/dr/detalhe/portaria/625-1997-204207), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de São Vicente do Paul (registo na Direcção-Geral das Florestas n.º 3.784.90), com sede em São Vicente do Paul, Santarém, a zona de caça associativa da freguesia de São Vicente do Paul (processo n.º 813 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,6 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b02/00730074.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41224122.pdf)
+
+> Alterado pelo/a [Portaria n.º 483/95](https://diariodarepublica.pt/dr/detalhe/portaria/483-1995-503673), publicado em 1995-05-20.
