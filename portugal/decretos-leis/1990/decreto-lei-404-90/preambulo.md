@@ -7,3 +7,7 @@ No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 52/90
 > Alterado pelo/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 
 > Alterado pelo/a [Decreto-Lei n.º 143/94 - Diário da República n.º 120/1994, Série I-A de 1994-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-1994-269591), em vigor a partir de 1994-05-29
+
+> Alterado pelo/a [Lei n.º 92-A/95 - Diário da República n.º 298/1995, Suplemento n.º 1, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/lei/92-a-1995-621765), em vigor a partir de 1995-01-02
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
