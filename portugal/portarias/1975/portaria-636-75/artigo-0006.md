@@ -1,7 +1,3 @@
-###### ARTIGO 6.º — Prazos de transporte
+###### ARTIGO 6.º — Reservado
 
-As remessas serão transportadas:
-
-a) Nos percursos da via fluvial e da via férrea, com subordinação aos prazos de transporte e de entrega do regime acelerado;
-
-b) Nos percursos da camionagem, nos prazos estabelecidos nas respectivas tarifas.
+> Alterado pelo/a [Portaria n.º 527/79](https://diariodarepublica.pt/dr/detalhe/portaria/527-1979-403331), publicado em 1979-09-29.
