@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-12-20 | Decreto do Presidente da República n.º 30-I/96 |
+| 1997-01-22 | Declaração de Rectificação n.º 3/97 |
