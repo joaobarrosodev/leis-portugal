@@ -10,7 +10,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça associativa (processo n.º 994-DGF) abrangendo o prédio rústico denominado «Quinta do Numão», sito na freguesia de Numão, município de Vila Nova de Foz Côa, com uma área de 336 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça associativa (processo n.º 994-DGF) abrangendo o prédio rústico denominado «Quinta do Vesúvio», sito na freguesia de Numão, município de Vila Nova de Foz Côa, com uma área de 336 ha.
+
+> Alterado pelo/a [Portaria n.º 208/99](https://diariodarepublica.pt/dr/detalhe/portaria/208-1999-138103), publicado em 1999-03-25.
 
 2.º Mantêm-se integralmente os direitos e obrigações decorrentes da lei e constantes da [Portaria n.º 699/92](https://diariodarepublica.pt/dr/detalhe/portaria/699-1992-288585).
 
