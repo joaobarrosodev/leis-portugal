@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-04-04 | Decreto-Lei n.º 135/91 |
+| 1992-03-14 | Lei n.º 51/91 e mais 1 ato |
