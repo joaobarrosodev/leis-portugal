@@ -85,3 +85,5 @@
 [Artigo 31.º](artigo-0031.md)
 
 [Artigo 32.º](artigo-0032.md)
+
+[Artigo 33.º](artigo-0033.md)
