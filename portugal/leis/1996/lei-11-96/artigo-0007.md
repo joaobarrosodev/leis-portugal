@@ -9,3 +9,7 @@ b) Freguesias com mais de 5000 e menos de 20000 eleitores - 10%;
 c) Restantes freguesias - 9%.
 
 2 - Os tesoureiros e secretários das juntas de freguesia que não exerçam o mandato em regime de permanência têm direito a idêntica compensação no montante de 80% da atribuída ao presidente do respectivo órgão.
+
+3 - A compensação mensal para encargos tem a natureza de ajuda de custo para todos os efeitos legais.»
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 36/2004 - Diário da República n.º 190/2004, Série I-A de 2004-08-13](https://diariodarepublica.pt/dr/detalhe/lei/36-2004-508870), em vigor a partir de 2004-08-18
