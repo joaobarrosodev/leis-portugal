@@ -35,3 +35,5 @@ Solha-das-pedras (Platichtys flesus) - 25 cm (ver nota a).
 (nota a) Tamanho fixado nos anexos IV, V e VI ao Decreto Regulamentar n.º 43/87, de 17 de Julho.
 
 (nota b) Tamanho fixado pelo presente Regulamento.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 27/2001 - Diário da República n.º 12/2001, Série I-B de 2001-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/27-2001-337580), em vigor a partir de 2001-02-08.
