@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-05-16 | Portaria n.º 18475 |
+| 1971-06-30 | leis-portugal (ato por identificar) |
