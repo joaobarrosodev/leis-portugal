@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-- 1 - Na alienação em hasta pública podem os interessados apresentar previamente propostas de aquisição em carta fechada sem sujeição escrita ao valor da base de licitação.
+- 1 - Na alienação em hasta pública podem os interessados apresentar previamente propostas de aquisição em carta fechada sem sujeição estrita ao valor da base de licitação.
 
 2 - As propostas em carta fechada eventualmente apresentadas devem dar entrada no local e no prazo fixados no edital de hasta pública.
 
@@ -11,3 +11,5 @@ a) Se tiver havido lances na sessão de hasta pública, serão abertas as propos
 b) Não havendo lances na sessão de hasta pública, serão abertas as cartas que tenham sido apresentadas, efectuando-se a adjudicação provisória ao proponente que tenha oferecido maior valor.
 
 4 - As adjudicações provisórias são efectuadas, em qualquer caso, com reserva de entrega pelo Estado, nos termos da lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 256/91 - Diário da República n.º 276/1991, 2º Suplemento, Série I-A de 1991-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/256-1991-491883), produz efeitos a partir de 1991-11-03

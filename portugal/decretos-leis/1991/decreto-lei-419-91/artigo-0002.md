@@ -1,6 +1,6 @@
 ###### Artigo 2.º
 
-É autorizada a cessão, a título definitivo e oneroso, ao município de Elvas dos imóveis a seguir identificados:
+É ainda autorizada a alienação, em regime de hasta pública, ou por cessão a título definitivo a pessoas colectivas de direito ou a instituições particulares de interesse público, dos seguintes imóveis:
 
 a) PM 4/Elvas, designado «Picadeiros 1 e 2», sito em Elvas, com a área total de 1640 m2, confrontando a norte com a esplanada da fortificação junto ao meio baluarte da Corujeira, a sul com a via pública, a leste com a esplanada da fortificação entre o meio baluarte da Corujeira e as Portas de São Vicente e a oeste com o próprio Baluarte da Corujeira (Cemitério dos Ingleses, ou da Corujeira);
 
@@ -51,3 +51,5 @@ z) PM 102/Elvas, designado «Casa da Guarda das Portas de São Vicente», sito e
 aa) PM 102.1/Elvas, designado «Casa do Comandante da Guarda das Portas de São Vicente», sito em Elvas, com a área de 9 m2, confrontando a norte com a Muralha dos Terceiros, a sul com a Praça dos Combatentes da Grande Guerra, a nascente com o PM 73/Elvas e a poente com o corredor abobadado das Portas Interiores de São Vicente, sob a Muralha dos Terceiros;
 
 bb) PM 105/Elvas, designado «Casamata-Prisão sob o Revelim das Portas da Esquina», sito em Elvas, com a área de 94 m2, confrontando a norte com o corredor abobadado das Portas da Esquina, a sul com a cortina do Baluarte da Conceição, a nascente com a Avenida de 14 de Janeiro, PM 70/Elvas e o Redente do Cascalho e a poente com a cortina do Baluarte da Conceição.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 32/99 - Diário da República n.º 30/1999, Série I-A de 1999-02-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-1999-169005), em vigor a partir de 1999-02-10
