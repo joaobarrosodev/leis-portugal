@@ -26,4 +26,6 @@ Assinada em 3 de Abril de 1990.
 
 Pelo Ministro da Educação, Alberto José Nunes Correia Ralha, Secretário de Estado do Ensino Superior. - Pelo Ministro da Saúde, Albino Aroso Ramos, Secretário de Estado Adjunto do Ministro da Saúde.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/04/08900/18301831.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/04/093b00/22732274.pdf)
+
+> Alterado pelo/a [Portaria n.º 337/95](https://diariodarepublica.pt/dr/detalhe/portaria/337-1995-223819), publicado em 1995-04-20.
