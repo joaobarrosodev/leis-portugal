@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## 1ª Parte — Tabela geral
+
 [Capítulo I — Constituição física geral](capitulo-i.md)
 
 [Capítulo II — Doenças infecciosas e parasitárias](capitulo-ii.md)
@@ -38,6 +40,10 @@
 
 [Capítulo XVII](capitulo-xvii.md)
 
+## 2ª Parte — Tabelas complementares
+
+## Tabela complementar n.º 1
+
 [Capítulo I — Doenças do aparelho cardiovascular](tabela-complementar-n-o-1/capitulo-i.md)
 
 [Capítulo II — Doenças do aparelho visual](tabela-complementar-n-o-1/capitulo-ii.md)
@@ -46,11 +52,15 @@
 
 [Capítulo IV — Doenças nervosas e mentais](tabela-complementar-n-o-1/capitulo-iv.md)
 
+## Tabela complementar n.º 2
+
 [Capítulo I — Doenças do aparelho cardiovascular](tabela-complementar-n-o-2/capitulo-i.md)
 
 [Capítulo II — Doenças do aparelho visual](tabela-complementar-n-o-2/capitulo-ii.md)
 
 ### Capítulo III — Doenças dos ouvidos, nariz, faringe e laringe igual ao capítulo III da tabela complementar n.º 1.
+
+## Tabela complementar n.º 3
 
 [Capítulo I — Doenças do aparelho cárdio-vascular](tabela-complementar-n-o-3/capitulo-i.md)
 
@@ -59,6 +69,8 @@
 [Capítulo III — Doenças dos ouvidos, nariz, faringe e laringe](tabela-complementar-n-o-3/capitulo-iii.md)
 
 [Capítulo IV — Doenças nervosas e mentais](tabela-complementar-n-o-3/capitulo-iv.md)
+
+## Tabela complementar n.º 4
 
 [Capítulo I — Constituição física geral](tabela-complementar-n-o-4/capitulo-i.md)
 
@@ -71,3 +83,7 @@
 [Capítulo V — Doenças do aparelho visual](tabela-complementar-n-o-4/capitulo-v.md)
 
 [Capítulo VI — Doenças dos ossos, articulações, músculos e tendões](tabela-complementar-n-o-4/capitulo-vi.md)
+
+[3ª Parte — Instruções](3a-parte/anexo.md)
+
+[Assinatura](3a-parte/assinatura.md)

@@ -4,7 +4,7 @@
 
 86. Bronquectasias.
 
-87. Bronquites.
+87. Refracção em cicloplegia hipormotropia superior a + 4 D miopia superior a 2,5 D, em qualquer diâmetro.
 
 88. Enfizema pulmonar.
 
@@ -23,3 +23,5 @@
 95. Pneumotórax espontâneo.
 
 (nota a) Será causa de inaptidão uma anamnese de pleurisia de natureza desconhecida ocorrida há menos de um ano e as paquipleurites que interfiram com a função respiratória ou que sejam consequência de processos pleuropulmonares de natureza tuberculosa.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 273/1973, Série I de 1973-11-22](https://diariodarepublica.pt/dr/detalhe/declaracao/1973-412061), em vigor a partir de 1973-11-22
