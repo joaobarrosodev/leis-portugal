@@ -1,9 +1,5 @@
-###### Artigo 14°.
+###### Artigo 14º
 
-Os Estados-membros velarão por que as sementes de base e as sementes certificadas de qualquer natureza, oficialmente certificadas e cuja embalagem tenha sido marcada e fechada em conformidade com as disposições da presente Directiva, sejam submetidas apenas às restrições de comercialização previstas na presente Directiva no que respeita às características, às disposições do exame, à marcação e ao fecho.
+1. Os Estados-membros determinarão que as sementes comercializadas ao abrigo da presente directiva, quer obrigatória, quer facultativamente, não sejam sujeitas, no que se refere às suas características, disposições relativas ao exame, marcação e fecho, a quaisquer restrições de comercialização diferentes das estabelecidas na presente directiva ou em qualquer outra directiva.
 
-2. Os Estados-membros podem:
-
-a) Limitar a comercialização das sementes certificadas da aveia, cevada, arroz, trigo, ou espelta, às da primeira geração;
-
-b) Limitar a comercialização das sementes de cereais às sementes de variedades inscritas numa lista nacional baseada no valor cultural e de utilização para o seu território até que possa entrar em vigor um catálogo comum das variedades, devendo essa entrada em vigor ocorrer, o mais tardar até 1 de Janeiro de 1970; as condições de inscrição nesta lista são, em relação às variedades provenientes de outros Estados-membros, as mesmas das variedades nacionais.
+1.A. A Comissão autorizará, de acordo com o processo previsto no artigo 21.º para a comercialização de sementes de cereais, na totalidade ou em partes do território de um ou mais Estados-membros, a adopção de disposições mais restritivas do que as previstas no Anexo II no que diz respeito à presença de «avena fatua» naquelas sementes, se se aplicarem disposições análogas à produção local daquelas sementes e se for efectivamente levada a cabo uma campanha de erradicação de «avena fatua» nas culturas de cereais na região em causa.

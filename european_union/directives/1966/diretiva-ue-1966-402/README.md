@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-07-11 | Directiva 66/402/CEE do Conselho, de 14 de Junho de 1966 |
+| 2005-01-25 | DIRECTIVA DO CONSELHO 69/60/CEE de 18 de Fevereiro de 1969 e mais 36 atos |

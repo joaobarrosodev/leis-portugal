@@ -1,3 +1,3 @@
-###### Artigo 1°.
+###### Artigo 1.º
 
-A presente directiva diz respeito às sementes de cereais comercializadas na Comunidade.
+A presente directiva é aplicável à produção destinada à comercialização e à comercialização de sementes de cereais na Comunidade.

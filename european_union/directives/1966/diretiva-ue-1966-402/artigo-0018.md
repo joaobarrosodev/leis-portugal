@@ -1,3 +1,3 @@
-###### Artigo 18°.
+###### Artigo 18º
 
-A presente Directiva não se aplicará as sementes de cereais de que se provar destinarem-se à exportação para países terceiros.
+A presente Directiva não se aplicará às sementes de cereais de que se provar destinarem-se exportação para países terceiros.
