@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Elementos a que se refere o n.º 6.º desta portaria](anexo/anexo.md)
+[ANEXO — Elementos a que se refere o n.º 7.º desta portaria](anexo/anexo.md)
