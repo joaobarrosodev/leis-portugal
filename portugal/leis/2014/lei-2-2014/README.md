@@ -1,0 +1,16 @@
+# Lei n.º 2/2014
+
+Procede à reforma da tributação das sociedades, alterando o Código do Imposto sobre o Rendimento das Pessoas Coletivas,
+
+- Identificador: `pt:dre:571007:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634)
+- Registo no leis-portugal: `data/portugal/leis/2014/lei-2-2014.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1992-11-05 | leis-portugal (ato por identificar) |

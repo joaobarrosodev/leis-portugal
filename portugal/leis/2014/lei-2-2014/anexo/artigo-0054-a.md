@@ -1,0 +1,29 @@
+###### Artigo 54.º-A — Lucros e prejuízos de estabelecimento estável situado fora do território português
+
+1 - O sujeito passivo com sede ou direção efetiva em território português pode optar pela não concorrência para a determinação do seu lucro tributável dos lucros e dos prejuízos imputáveis a estabelecimento estável situado fora do território português, desde que se verifiquem cumulativamente os seguintes requisitos:
+
+a) Os lucros imputáveis a esse estabelecimento estável estejam sujeitos e não isentos de um imposto referido no artigo 2.º da Diretiva n.º <a href="eurlex.asp?ano=2011&id=311L0096" title="Link para Directiva da Comunidade Europeia">2011/96/UE</a>, do Conselho, de 30 de novembro, ou de um imposto de natureza idêntica ou similar ao IRC cuja taxa legal aplicável a esses lucros não seja inferior a 60 % da taxa do IRC prevista no n.º 1 do artigo 87.º;
+
+b) Esse estabelecimento estável não esteja localizado em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
+
+2 - Para efeitos do disposto no presente artigo, o conceito de estabelecimento estável é o que resulta da aplicação de convenção para evitar a dupla tributação celebrada por Portugal ou, na sua ausência, da aplicação do disposto no artigo 5.º
+
+3 - No caso do exercício da opção prevista no n.º 1, o lucro tributável do sujeito passivo deve refletir as operações com os respetivos estabelecimentos estáveis situados fora do território português e ser corrigido dos gastos correspondentes aos rendimentos imputáveis a esses estabelecimentos estáveis ou aos ativos a estes afetos, por forma a corresponder ao que seria obtido caso estes fossem empresas separadas e independentes.
+
+4 - O disposto no n.º 1 não é aplicável aos lucros imputáveis ao estabelecimento estável, incluindo os derivados da alienação ou da afetação a outros fins dos ativos afetos a esse estabelecimento, até ao montante dos prejuízos imputáveis ao estabelecimento estável que concorreram para a determinação do lucro tributável do sujeito passivo nos 12 períodos de tributação anteriores.
+
+5 - Em caso de transformação do estabelecimento estável em sociedade, o disposto nos artigos 51.º e 51.º-C e no n.º 3 do artigo 81.º não é aplicável aos lucros e reservas distribuídos ao sujeito passivo por esta sociedade, nem às mais-valias decorrentes da transmissão onerosa das partes de capital ou da liquidação dessa sociedade, até ao montante dos prejuízos imputáveis ao estabelecimento estável que concorreram para a determinação do lucro tributável do sujeito passivo nos 12 períodos de tributação anteriores.
+
+6 - A opção prevista no n.º 1 deve abranger, pelo menos, todos os estabelecimentos estáveis situados na mesma jurisdição e ser mantida por um período mínimo de três anos, a contar da data em que se inicia a sua aplicação.
+
+7 - Na desafetação de elementos patrimoniais de um estabelecimento estável situado fora do território português, considera-se valor de realização o respetivo valor de mercado.
+
+8 - No caso de exercício da opção prevista no n.º 1, não é aplicável aos lucros e prejuízos imputáveis a estabelecimento estável situado fora do território português o disposto no artigo 91.º ou outro método de eliminação da dupla tributação internacional ao abrigo de convenção para evitar a dupla tributação celebrada por Portugal.
+
+9 - No caso de aos lucros e prejuízos imputáveis a estabelecimento estável situado fora do território português deixar de ser aplicável o disposto no n.º 1:
+
+a) Não concorrem para a determinação do lucro tributável do sujeito passivo os prejuízos imputáveis ao estabelecimento estável, incluindo os derivados da alienação ou da afetação a outros fins dos ativos afetos a esse estabelecimento, até ao montante dos lucros imputáveis ao estabelecimento estável que não concorreram para a determinação do lucro tributável do sujeito passivo nos 12 períodos de tributação anteriores, nos termos previstos no n.º 1;
+
+b) Em caso de transformação do estabelecimento estável em sociedade, não é aplicável o disposto nos artigos 51.º e 51.º-C e no n.º 3 do artigo 81.º aos lucros e reservas distribuídos, nem às mais-valias decorrentes da transmissão onerosa das partes de capital e da liquidação dessa sociedade, respetivamente, até ao montante dos lucros imputáveis ao estabelecimento estável que não concorreram para a determinação do lucro tributável do sujeito passivo nos 12 períodos de tributação anteriores, nos termos previstos no n.º 1.
+
+10 - A opção e a renúncia à aplicação do disposto no n.º 1 deve ser comunicada à Autoridade Tributária e Aduaneira através do envio, por transmissão eletrónica de dados, da declaração prevista no artigo 118.º, até ao fim do 3.º mês do período de tributação em que se pretende iniciar ou cessar a respetiva aplicação.
