@@ -40,9 +40,9 @@ Círculos judiciais: Almada, Aveiro, Barcelos, Barreiro, Beja, Braga, Bragança,
 
 Comarcas:
 
-Lisboa: 4 procuradores da República.
+Lisboa: 6 procuradores da República.
 
-Porto: 3 procuradores da República.
+Porto: 4 procuradores da República.
 
 Coimbra: 1 procurador da República.
 
@@ -56,7 +56,7 @@ Abrantes: 2.
 
 Águeda: 2.
 
-Albergaria-a-Velha: 1.
+Albergaria-a-Velha: 2.
 
 Albufeira: 1.
 
@@ -72,7 +72,7 @@ Alfândega da Fé: 1.
 
 Alijó: 1.
 
-Almada: 4 (1 para o Tribunal do Trabalho).
+Almada: 6 (2 para o Tribunal do Trabalho).
 
 Almeida: 1.
 
@@ -100,25 +100,25 @@ Arouca: 1.
 
 Arraiolos: 1.
 
-Aveiro: 4 (1 para o Tribunal do Trabalho).
+Aveiro: 5 (2 para o Tribunal do Trabalho).
 
 Avis: 1.
 
 Baião: 1.
 
-Barcelos: 3 (1 para o Tribunal do Trabalho).
+Barcelos: 4 (1 para o Tribunal do Trabalho).
 
-Barreiro: 3 (1 para o Tribunal do Trabalho).
+Barreiro: 4 (1 para o Tribunal do Trabalho).
 
-Beja: 2 (1 para o Tribunal do Trabalho).
+Beja: 3 (1 para o Tribunal do Trabalho).
 
 Benavente: 1.
 
 Boticas: 1.
 
-Braga: 4 (1 para o Tribunal do Trabalho).
+Braga: 6 (2 para o Tribunal do Trabalho).
 
-Bragança: 2 (1 para o Tribunal do Trabalho).
+Bragança: 3 (1 para o Tribunal do Trabalho).
 
 Cabeceiras de Basto: 1.
 
@@ -130,11 +130,11 @@ Cantanhede: 1.
 
 Carrazeda de Ansiães: 1.
 
-Cartaxo: 1.
+Cartaxo: 2.
 
-Cascais: 4 (1 para o Tribunal do Trabalho).
+Cascais: 5 (1 para o Tribunal do Trabalho).
 
-Castelo Branco: 2 (1 para o Tribunal do Trabalho).
+Castelo Branco: 3 (1 para o Tribunal do Trabalho).
 
 Castelo de Paiva: 1.
 
@@ -150,19 +150,19 @@ Chaves 2.
 
 Cinfães: 1.
 
-Coimbra: 6 (1 para o Tribunal do Trabalho).
+Coimbra: 7 (1 para o Tribunal do Trabalho).
 
 Condeixa-a-Nova: 1.
 
 Coruche: 1.
 
-Covilhã: 2 (1 para o Tribunal do Trabalho).
+Covilhã: 3 (1 para o Tribunal do Trabalho).
 
 Cuba: 1.
 
 Elvas: 1.
 
-Espinho: 2.
+Espinho: 3.
 
 Esposende: 1.
 
@@ -170,7 +170,7 @@ Estarreja: 1.
 
 Estremoz: 1.
 
-Évora: 2 (1 para o Tribunal do Trabalho).
+Évora: 3 (1 para o Tribunal do Trabalho).
 
 Fafe: 1.
 
@@ -192,7 +192,7 @@ Fornos de Algodres: 1.
 
 Fronteira: 1.
 
-Funchal: 4 (1 para o Tribunal do Trabalho).
+Funchal: 5 (1 para o Tribunal do Trabalho).
 
 Fundão: 1.
 
@@ -202,9 +202,9 @@ Gouveia: 1.
 
 Grândola: 1.
 
-Guarda: 2 (1 para o Tribunal do Trabalho).
+Guarda: 3 (1 para o Tribunal do Trabalho).
 
-Guimarães: 4 (1 para o Tribunal do Trabalho).
+Guimarães: 6 (2 para o Tribunal do Trabalho).
 
 Horta: 1.
 
@@ -222,15 +222,15 @@ Ilha de S. Jorge: 1.
 
 Lagos: 1.
 
-Lamego: 2 (1 para o Tribunal do Trabalho).
+Lamego: 3 (1 para o Tribunal do Trabalho).
 
-Leiria: 4 (1 para o Tribunal do Trabalho).
+Leiria: 5 (1 para o Tribunal do Trabalho).
 
-Lisboa: 55 (15 para o Tribunal do Trabalho).
+Lisboa: 70 (17 para o Tribunal do Trabalho).
 
-Loulé: 1.
+Loulé: 2.
 
-Loures: 4 (1 para o Tribunal do Trabalho).
+Loures: 5 (1 para o Tribunal do Trabalho).
 
 Lourinhã: 1.
 
@@ -248,7 +248,7 @@ Mangualde: 1.
 
 Marco de Canaveses: 1.
 
-Marinha Grande: 1.
+Marinha Grande: 2.
 
 Matosinhos: 5 (2 para o Tribunal do Trabalho).
 
@@ -296,13 +296,13 @@ Nordeste: 1.
 
 Odemira: 1.
 
-Oeiras: 4 (1 para o Tribunal do Trabalho).
+Oeiras: 5 (1 para o Tribunal do Trabalho).
 
 Oleiros: 1.
 
 Olhão: 1.
 
-Oliveira de Azeméis: 2 (1 para o Tribunal do Trabalho).
+Oliveira de Azeméis: 3 (1 para o Tribunal do Trabalho).
 
 Oliveira de Frades: 1.
 
@@ -310,9 +310,9 @@ Oliveira do Hospital: 1.
 
 Ourique: 1.
 
-Ovar: 2.
+Ovar: 3.
 
-Paços de Ferreira: 1.
+Paços de Ferreira: 2.
 
 Pampilhosa da Serra: 1.
 
@@ -322,7 +322,7 @@ Paredes de Coura: 1.
 
 Penacova: 1.
 
-Penafiel: 2 (1 para o Tribunal do Trabalho).
+Penafiel: 3 (1 para o Tribunal do Trabalho).
 
 Penamacor: 1.
 
@@ -350,9 +350,9 @@ Portalegre: 2 (1 para o Tribunal do Trabalho).
 
 Portel: 1.
 
-Portimão: 2 (1 para o Tribunal do Trabalho).
+Portimão: 3 (1 para o Tribunal do Trabalho).
 
-Porto: 28 (9 para o Tribunal do Trabalho).
+Porto: 40 (12 para o Tribunal do Trabalho).
 
 Porto de Mós: 1.
 
@@ -362,7 +362,7 @@ Povoação: 1.
 
 Póvoa de Lanhoso: 1.
 
-Póvoa de Varzim: 1.
+Póvoa de Varzim: 2.
 
 Redondo: 1.
 
@@ -382,13 +382,13 @@ Santa Comba Dão: 1.
 
 Santa Cruz: 1.
 
-Santarém: 4 (1 para o Tribunal do Trabalho).
+Santarém: 5 (2 para o Tribunal do Trabalho).
 
 Santiago do Cacém: 1.
 
-Santo Tirso: 3 (1 para o Tribunal do Trabalho).
+Santo Tirso: 4 (1 para o Tribunal do Trabalho).
 
-S. João da Madeira: 1.
+São João da Madeira: 2.
 
 S. João da Pesqueira: 1.
 
@@ -400,7 +400,7 @@ Sátão: 1.
 
 Seia: 1.
 
-Seixal: 1.
+Seixal: 2.
 
 Serpa: 1.
 
@@ -412,7 +412,7 @@ Setúbal: 5 (1 para o Tribunal do Trabalho).
 
 Silves: 1.
 
-Sintra: 5 (1 para o Tribunal do Trabalho).
+Sintra: 6 (1 para o Tribunal do Trabalho).
 
 Soure: 1.
 
@@ -426,9 +426,9 @@ Tomar: 3 (1 para o Tribunal do Trabalho).
 
 Tondela: 1.
 
-Torres Novas: 1.
+Torres Novas: 2.
 
-Torres Vedras: 3 (1 para o Tribunal do Trabalho).
+Torres Vedras: 4 (1 para o Tribunal do Trabalho).
 
 Trancoso: 1.
 
@@ -440,7 +440,7 @@ Valença: 1.
 
 Valpaços: 1.
 
-Viana do Castelo: 3 (1 para o Tribunal do Trabalho).
+Viana do Castelo: 4 (1 para o Tribunal do Trabalho).
 
 Vieira do Minho: 1.
 
@@ -460,7 +460,7 @@ Vila Nova de Famalicão: 3 (1 para o Tribunal do Trabalho).
 
 Vila Nova de Foz Côa: 1.
 
-Vila Nova de Gaia: 6 (2 para o Tribunal do Trabalho).
+Vila Nova de Gaia: 7 (2 para o Tribunal do Trabalho).
 
 Vila Nova de Ourém: 1.
 
@@ -472,7 +472,7 @@ Vila Real: 3 (1 para o Tribunal do Trabalho).
 
 Vila Real de Santo António: 1.
 
-Vila Verde: 1.
+Vila Verde: 2.
 
 Vila Viçosa: 1.
 
@@ -483,6 +483,8 @@ Vinhais: 1.
 Viseu: 4 (1 para o Tribunal do Trabalho).
 
 Vouzela: 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 373/82 - Diário da República n.º 211/1982, Série I de 1982-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1982-375642), em vigor a partir de 1982-09-16
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08
 

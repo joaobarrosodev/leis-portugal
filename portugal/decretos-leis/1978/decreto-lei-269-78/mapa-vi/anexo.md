@@ -16,7 +16,7 @@ Tribunal de Menores de Lisboa
 
 Sede em Lisboa
 
-Composição: 3 juízos.
+Composição: 2 juízos.
 
 Áreas de jurisdição:
 
@@ -30,15 +30,13 @@ Tribunal de Menores do Porto
 
 Sede no Porto
 
-Composição: 2 juízos.
-
 Áreas de jurisdição:
 
 a) Comarcas de Matosinhos, Porto e Vila Nova de Gaia;
 
 b) Comarcas do distrito judicial do Porto (n.º 6 do artigo 63.º da Lei n.º 82/77, de 6 de Dezembro).
 
-Quadro de juízes: 1 por juízo.
+Quadro de juízes: 1.
 
 Tribunal de Menores de Coimbra
 
@@ -492,17 +490,21 @@ Tribunal do Trabalho de Almada
 
 Sede em Almada
 
-Área de jurisdição: Círculo judicial de Almada.
+Composição: 2 juízos.
 
-Quadro de juízes: 1.
+Área de jurisdição: círculo judicial de Almada.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho de Aveiro
 
 Sede em Aveiro
 
-Área de jurisdição: Círculo judicial de Aveiro.
+Composição: 2 juízos.
 
-Quadro de juízes: 1.
+Área de jurisdição: círculo judicial de Aveiro.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho de Barcelos
 
@@ -580,9 +582,11 @@ Tribunal do Trabalho de Guimarães
 
 Sede em Guimarães
 
-Área de jurisdição: Comarcas de Fafe, Felgueiras e Guimarães.
+Composição: 2 juízos.
 
-Quadro de juízes: 1.
+Área de jurisdição: comarcas de Fafe, Felgueiras e Guimarães.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho de Lamego
 
@@ -646,9 +650,11 @@ Tribunal do Trabalho de Santarém
 
 Sede em Santarém
 
-Área de jurisdição: Círculo judicial de Santarém.
+Composição: 2 juízos.
 
-Quadro de juízes: 1.
+Área de jurisdição: círculo judicial de Santarém.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho de Sintra
 
@@ -732,7 +738,9 @@ Quadro de juízes: 1 por juízo.
 
 Albergaria-a-Velha:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Albufeira:
 
@@ -766,7 +774,7 @@ Quadro de juízes: 1.
 
 Almada:
 
-Composição: 3 juízos:
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -846,13 +854,13 @@ Quadro de juízes: 1.
 
 Barcelos:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
 Barreiro:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -860,11 +868,9 @@ Beja:
 
 Tribunal de competência genérica:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
 
-Tribunal do Trabalho:
-
-Quadro de juízes: 1.
+Quadro de juízes: 1 por juízo.
 
 Benavente:
 
@@ -878,17 +884,21 @@ Braga:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos:
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Bragança:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Cabeceiras de Basto:
 
@@ -914,13 +924,15 @@ Quadro de juízes: 1.
 
 Cartaxo:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Cascais:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos:
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -938,7 +950,9 @@ Castelo Branco:
 
 Tribunal de competência genérica:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho:
 
@@ -976,7 +990,7 @@ Coimbra:
 
 Tribunal de competência genérica:
 
-Composição: 4 juízos.
+Composição: 5 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -994,7 +1008,9 @@ Quadro de juízes: 1.
 
 Covilhã:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Cuba:
 
@@ -1006,7 +1022,7 @@ Quadro de juízes: 1.
 
 Espinho:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1024,7 +1040,9 @@ Quadro de juízes: 1.
 
 Évora:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Fafe:
 
@@ -1072,9 +1090,17 @@ Quadro de juízes: 1.
 
 Funchal:
 
+Tribunal de competência genérica:
+
 Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
+
+Tribunal Criminal:
+
+Juízos de polícia.
+
+Quadro de juízes: 1.
 
 Fundão:
 
@@ -1096,7 +1122,9 @@ Guarda:
 
 Tribunal de competência genérica:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Tribunal do Trabalho:
 
@@ -1104,7 +1132,7 @@ Quadro de juízes: 1.
 
 Guimarães:
 
-Composição: 3 juízos:
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1142,11 +1170,13 @@ Quadro de juízes: 1.
 
 Lamego:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Leiria:
 
-Composição: 3 juízos.
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1168,13 +1198,21 @@ Juízos correccionais: Composição: 10 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Juízos de polícia: Composição: 3 juízos.
+Juízos de polícia:
+
+1 - Com sede em Lisboa e jurisdição em toda a comarca, exceptuado o Município da Amadora:
+
+Composição: 3 juízos.
 
 Quadro de juízes: 2 por juízo.
 
+2 - Com sede na Amadora e jurisdição limitada ao respectivo Município:
+
+Quadro de juízes: 1.
+
 Tribunal de Instrução Criminal:
 
-Composição: 7 juízos.
+Composição: 5 juízos.
 
 Quadro de juízes: 2 por juízo.
 
@@ -1186,19 +1224,29 @@ Quadro de juízes: 3 por juízo.
 
 Tribunal do Trabalho:
 
+1 - Com sede em Lisboa e jurisdição em toda a comarca, exceptuado o Município da Amadora:
+
 Composição: 15 juízos.
+
+Quadro de juízes: 1 por juízo.
+
+2 - Com sede na Amadora e jurisdição limitada ao respectivo Município:
+
+Composição: 2 juízos.
 
 Quadro de juízes: 1 por juízo.
 
 Loulé:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Loures:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos.
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1258,7 +1306,9 @@ Quadro de juízes: 1.
 
 Marinha Grande:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Matosinhos:
 
@@ -1358,7 +1408,7 @@ Oeiras:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos.
+Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1380,9 +1430,11 @@ Olhão:
 
 Quadro de juízes: 1.
 
-Oliveira de Azeméis.
+Oliveira de Azeméis:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Oliveira de Frades:
 
@@ -1398,13 +1450,15 @@ Quadro de juízes: 1.
 
 Ovar:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
 Paços de Ferreira:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Pampilhosa da Serra:
 
@@ -1426,7 +1480,9 @@ Quadro de juízes: 1.
 
 Penafiel:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Penamacor:
 
@@ -1492,7 +1548,9 @@ Quadro de juízes: 1.
 
 Portimão:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Porto:
 
@@ -1516,11 +1574,31 @@ Juízos de polícia: Composição: 2 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Tribunal de instrução Criminal:
+Tribunal de Instrução Criminal:
 
-Composição: 3 juízos.
+Composição: 2 juízos.
 
 Quadro de juízes: 2 por juízo.
+
+Tribunal do Trabalho:
+
+1 - Com sede no Porto e jurisdição no respectivo Município:
+
+Composição: 9 juízos.
+
+Quadro de juízes: 1 por juízo.
+
+2 - Com sede em Gondomar e jurisdição no respectivo Município:
+
+Quadro de juízes: 1.
+
+3 - Com sede na Maia e jurisdição no respectivo Município:
+
+Quadro de juízes: 1.
+
+4 - Com sede em Valongo e jurisdição no respectivo Município:
+
+Quadro de juízes: 1.
 
 Tribunal do Trabalho:
 
@@ -1546,7 +1624,9 @@ Quadro de juízes: 1.
 
 Póvoa de Varzim:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Redondo:
 
@@ -1592,13 +1672,15 @@ Quadro de juízes: 1 por juízo.
 
 Santiago do Cacém:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Santo Tirso:
 
 Tribunal de competência genérica:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1606,9 +1688,11 @@ Tribunal do Trabalho:
 
 Quadro de juízes: 1.
 
-S. João da Madeira:
+São João da Madeira:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 S. João da Pesqueira:
 
@@ -1632,7 +1716,9 @@ Quadro de juízes: 1.
 
 Seixal:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Serpa:
 
@@ -1664,7 +1750,7 @@ Quadro de juízes: 1.
 
 Sintra:
 
-Composição: 4 juízos.
+Composição: 5 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1696,13 +1782,15 @@ Quadro de juízes: 1.
 
 Torres Novas:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Torres Vedras:
 
 Tribunal de competência genérica:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1732,7 +1820,7 @@ Quadro de juízes: 1.
 
 Viana do Castelo:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1742,7 +1830,7 @@ Quadro de juízes: 1.
 
 Vila do Conde:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1774,7 +1862,7 @@ Vila Nova de Famalicão:
 
 Tribunal de competência genérica:
 
-Composição: 2 juízos.
+Composição: 3 juízos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -1788,9 +1876,17 @@ Quadro de juízes: 1.
 
 Vila Nova de Gaia:
 
+Tribunal de competência genérica:
+
 Composição: 4 juízos.
 
 Quadro de juízes: 1 por juízo.
+
+Tribunal Criminal:
+
+Juízos de polícia.
+
+Quadro de juízes: 1.
 
 Vila Nova de Ourém:
 
@@ -1818,7 +1914,9 @@ Quadro de juízes: 1.
 
 Vila Verde:
 
-Quadro de juízes: 1.
+Composição: 2 juízos.
+
+Quadro de juízes: 1 por juízo.
 
 Vila Viçosa:
 
@@ -1843,6 +1941,8 @@ Quadro de juízes: 1 por juízo (ver nota a).
 Vouzela:
 
 Quadro de juízes: 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 373/82 - Diário da República n.º 211/1982, Série I de 1982-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1982-375642), em vigor a partir de 1982-09-16
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08
 
