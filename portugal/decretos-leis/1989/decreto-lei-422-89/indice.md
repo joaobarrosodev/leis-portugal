@@ -88,15 +88,15 @@
 
 [Artigo 36.º — Restrições de acesso](artigo-0036.md)
 
-[Artigo 37.º — Expulsão das salas de jogos](artigo-0037.md)
+[Artigo 37.º — Expulsão e restrição de acesso às salas de jogos](artigo-0037.md)
 
 [Artigo 38.º — Proibição de acesso](artigo-0038.md)
 
 [Artigo 39.º — Documentos de identificação](artigo-0039.md)
 
-[Artigo 40.º — Cartões de acesso às salas de jogos tradicionais e às salas mistas](artigo-0040.md)
+[Artigo 40.º — Cartões de acesso às salas de jogos tradicionais](artigo-0040.md)
 
-[Artigo 41.º — Controlo do acesso às salas de jogos](artigo-0041.md)
+[Artigo 41.º — Controlo de acesso às salas de jogos](artigo-0041.md)
 
 [Artigo 42.º — Cartões de aceso às salas de máquinas](artigo-0042.md)
 
@@ -290,7 +290,7 @@
 
 [Artigo 125.º — Responsabilidade por acessos irregulares](artigo-0125.md)
 
-[Artigo 126.º — Emissão irregular de cartões de acesso às salas de jogos tradicionais e às salas mistas](artigo-0126.md)
+[Artigo 126.º — Emissão irregular de cartões de acesso às salas de jogos tradicionais](artigo-0126.md)
 
 [Artigo 127.º — Empréstimos](artigo-0127.md)
 

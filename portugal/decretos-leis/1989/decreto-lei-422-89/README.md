@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-01-01 | Decreto-Lei n.º 10/95 e mais 1 ato |
 | 1999-01-01 | Decreto-Lei n.º 10/95 |
 | 2004-07-21 | Lei n.º 28/2004 |
+| 2005-02-18 | Decreto-Lei n.º 40/2005 |
