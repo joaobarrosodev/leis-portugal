@@ -13,3 +13,5 @@ As contrastarias procederão, no destino a dar ao metal dos artefactos apreendid
 5 - As multas e demais imposições legais aplicadas pelas contrastarias em processo de transgressão prescrevem decorridos dez anos após a decisão do respectivo processo ter transitado em julgado e não são convertíveis em prisão.
 
 6 - Sobre as importâncias dos emolumentos e multas fixadas ao abrigo deste Regulamento não recaem quaisquer adicionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 171/99 - Diário da República n.º 116/1999, Série I-A de 1999-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1999-323950), em vigor a partir de 1999-05-24

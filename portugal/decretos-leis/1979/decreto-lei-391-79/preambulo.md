@@ -13,3 +13,5 @@ Nestes termos:
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
 > Alterado pelo/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21
+
+> Alterado pelo/a [Decreto-Lei n.º 171/99 - Diário da República n.º 116/1999, Série I-A de 1999-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1999-323950), em vigor a partir de 1999-05-24

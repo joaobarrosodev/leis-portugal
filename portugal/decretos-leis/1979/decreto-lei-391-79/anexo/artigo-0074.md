@@ -24,4 +24,6 @@ Os processos referidos no artigo anterior serão instaurados, instruídos e julg
 
 11.º Os funcionários autuantes e participantes são isentos de custas e selos, salvo se a sua actuação for julgada de má fé, caso em que lhe poderão ser aplicadas umas e outros no próprio processo, independentemente do procedimento disciplinar a que, porventura, haja lugar.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 171/99 - Diário da República n.º 116/1999, Série I-A de 1999-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1999-323950), em vigor a partir de 1999-05-24
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21
