@@ -22,7 +22,9 @@ Manda o Governo da República Portuguesa, pelos Ministros do Comércio e Turismo
 
 4 - Os preços a contratar não poderão ser superiores a um valor CIF máximo a publicar regularmente por despacho do Ministro do Comércio e Turismo ou, na falta, à média aritmética do London Daily Price para rama com 96º de polarização do mês anterior ao embarque.
 
-5 - Cada empresa refinadora indicará à AGA, até 15 de Outubro de cada ano, qual a parte da sua quota anual que tenciona utilizar no ano seguinte e por cuja importação se responsabiliza.
+5 - Cada empresa refinadora indicará à AGA, até 30 de Setembro de cada ano, qual a parte da sua quota anual que tenciona utilizar no ano seguinte e por cuja importação se responsabiliza.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1981-561612), publicado em 1981-10-07.
 
 6 - A AGA, depois de conhecida a posição de cada empresa refinadora e com a sua colaboração, elaborará o plano global de importações que assegure a regularidade do abastecimento, plano esse que será submetido à aprovação do Ministro do Comércio e Turismo até 15 de Outubro.
 
@@ -30,11 +32,13 @@ Manda o Governo da República Portuguesa, pelos Ministros do Comércio e Turismo
 
 8 - Nas importações efectuadas pelas empresas refinadoras observar-se-á o que se encontra preceituado para as importações a realizar pela AGA quanto ao recurso ao financiamento externo e à utilização da marinha mercante nacional.
 
-9 - Em consequência e na constância da política de preço adoptada quanto ao açúcar, o diferencial a aplicar sobre a quantidade de ramas recebidas no trimestre, resultante da diferença entre o preço padrão e o preço derivado, tal como a seguir definidas, será pago, ou recebido, pelo Fundo de Abastecimento, por intermédio da AGA, no prazo de cento e vinte dias a contar do fim de cada trimestre a que a importância se reporta.
+9 - Constituem receita ou encargo do Fundo de Abastecimento os resultados com as operações de importação de ramas de açúcar aprovados considerando os custos totais das operações e os preços fixados para fornecimento de ramas pela AGA à indústria refinadora de açúcar, de harmonia com os protocolos AGA/refinarias e com o preceituado no [Decreto-Lei n.º 19/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1983-307811), de 21 de Janeiro.
 
-10 - 1 - No final de cada trimestre de cada ano será calculado o preço padrão aplicado a esse trimestre, que se define como sendo igual à média aritmética do LDP (London Daily Price) para açúcar em rama, 96º de polarização, convertidos diariamente em escudos pela taxa de câmbio de venda fixada pelo Banco de Portugal.
+> Alterado pelo/a [Portaria n.º 924/85](https://diariodarepublica.pt/dr/detalhe/portaria/924-1985-170506), publicado em 1985-12-03.
 
-2 - O preço derivado das ramas a estabelecer será aquele que, para a indústria, resulta da fixação do preço de venda ao público do açúcar.
+10 - A prestação de contas relativas às importações de ramas de açúcar efectuadas e a efectuar pelos refinadores será feita directamente entre estes e o Fundo de Abastecimento, devendo a AGA pronunciar-se sobre as mesmas.
+
+> Alterado pelo/a [Portaria n.º 924/85](https://diariodarepublica.pt/dr/detalhe/portaria/924-1985-170506), publicado em 1985-12-03.
 
 11 - O Fundo de Abastecimento poderá solicitar à AGA e às empresas refinadoras todos os elementos que considere necessários ao esclarecimento das situações ocorrentes.
 
