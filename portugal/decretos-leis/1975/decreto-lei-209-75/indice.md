@@ -7,3 +7,9 @@
 [Artigo 2.º](artigo-0002.md)
 
 [Artigo 3.º](artigo-0003.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Imposto profissional](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)
