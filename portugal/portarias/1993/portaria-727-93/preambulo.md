@@ -4,7 +4,9 @@ Ao abrigo do disposto no artigo 5.º da [Lei n.º 8/90](https://diariodarepublic
 
 Manda o Governo, pelos Ministros das Finanças e da Educação, o seguinte:
 
-1.º São consignadas ao Instituto de Inovação Educacional de António Aurélio da Costa Ferreira, às Direcções Regionais de Educação, ao Departamento de Programação e Gestão Financeira, ao Departamento de Gestão de Recursos Educativos, ao Departamento do Ensino Superior, à Inspecção-Geral da Educação, ao Departamento de Ensino Secundário e ao Departamento da Educação Básica, quando por estes arrecadadas, as seguintes receitas:
+1.º São consignadas ao Instituto de Inovação Educacional de António Aurélio da Costa Ferreira, às Direcções Regionais de Educação, ao Departamento de Gestão de Recursos Educativos, ao Departamento do Ensino Superior, à Inspecção-Geral da Educação, ao Departamento de Ensino Secundário e ao Departamento da Educação Básica, quando por estes arrecadadas, as seguintes receitas:
+
+> Alterado pelo/a [Decreto-Lei n.º 47/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-1997-505783), publicado em 1997-02-25.
 
 a) Os subsídios, subvenções, comparticipações, quotizações, doações e legados concedidos por quaisquer entidades;
 
@@ -22,7 +24,9 @@ g) Os saldos das receitas consignadas.
 
 2.º Constituem receitas da Secretaria-Geral os saldos das receitas consignadas.
 
-3.º As receitas enumeradas nos números anteriores, com excepção das respeitantes ao Departamento de Programação e Gestão Financeira, são afectas ao pagamento das despesas dos serviços respectivos, mediante inscrições de dotações com compensação em receitas.
+3.º As receitas enumeradas nos números anteriores são afectas ao pagamento das despesas dos serviços respectivos, mediante inscrições de dotações com compensação em receitas.
+
+> Alterado pelo/a [Decreto-Lei n.º 47/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-1997-505783), publicado em 1997-02-25.
 
 4.º A presente portaria produz efeitos desde 3 de Maio de 1993.
 
