@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-08-19 | Decreto-Lei n.º 49194 |
+| 1973-04-11 | leis-portugal (ato por identificar) |
