@@ -96,13 +96,17 @@ Trigo-rijo de classe B - 12800$00/t;
 
 Trigo-rijo de classe C - 12800$00/t;
 
-Trigo-mole - 12800$00/t;
+Trigo-mole - 13500$00/t;
+
+> Alterado pelo/a [Portaria n.º 1027/89](https://diariodarepublica.pt/dr/detalhe/portaria/1027-1989-550856), publicado em 1989-11-25.
 
 Cevada - 15000$00/t;
 
 Triticale - 14000$00/t;
 
-Milho - 5000$00/t.
+Milho - 6000$00/t.
+
+> Alterado pelo/a [Portaria n.º 1027/89](https://diariodarepublica.pt/dr/detalhe/portaria/1027-1989-550856), publicado em 1989-11-25.
 
 Ministérios das Finanças e da Agricultura, Pescas e Alimentação.
 
