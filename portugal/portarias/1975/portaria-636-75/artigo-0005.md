@@ -1,11 +1,5 @@
-###### ARTIGO 5.º — Preços
+###### ARTIGO 5.º — Expedição dos volumes
 
-O preço de transporte dos volumes em qualquer percurso do caminho de ferro, incluindo a via fluvial entre Lisboa e Barreiro, são os seguintes, por cada volume:
+Tendo em atenção a reserva indicada no n.º 4 do artigo 2.º, a expedição efectua-se pela apresentação dos volumes na estação de origem até vinte minutos antes da hora regulamentar da partida do comboio por que se pretenda o seu seguimento.
 
-Até 5 kg ... 30$00
-
-De mais de 5 kg até 10 kg ... 50$00
-
-De mais de 10 kg até 20 kg ... 70$00
-
-De mais de 20 kg até 30 kg ... 90$00
+Em troca de cada volume receberão os expedidores uma senha numerada comprovativa da entrega dos mesmos ao caminho de ferro e da importância paga pelo transporte.
