@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto da Associação Profissional dos Médicos Dentistas
 
 ### Capítulo I — Disposições gerais
@@ -38,7 +40,7 @@
 
 [Artigo 10.º — Inscrição](anexo/artigo-0010.md)
 
-[Artigo 11.º — Anulação da inscrição](anexo/artigo-0011.md)
+[Artigo 11.º — Suspensão e anulação da inscrição](anexo/artigo-0011.md)
 
 [Artigo 12.º — Deveres dos médicos dentistas](anexo/artigo-0012.md)
 
@@ -68,11 +70,11 @@
 
 [Artigo 23.º — Efeitos das penas disciplinares no exercício de cargos na APMD](anexo/artigo-0023.md)
 
-[Artigo 24.º — Substituição do presidente e do secretário-geral](anexo/artigo-0024.md)
+[Artigo 24.º — Substituição do bastonário e do secretário-geral](anexo/artigo-0024.md)
 
-[Artigo 25.º — Substituição dos presidentes dos órgãos colegiais](anexo/artigo-0025.md)
+[Artigo 25.º — Substituição dos membros dos órgãos colegiais](anexo/artigo-0025.md)
 
-[Artigo 26.º — Substituição dos restantes membros de órgãos colegiais da APMD](anexo/artigo-0026.md)
+[Artigo 26.º — Vacatura dos órgãos](anexo/artigo-0026.md)
 
 #### Secção II — Assembleia geral da APMD
 
@@ -228,9 +230,9 @@
 
 [Artigo 92.º — Penas disciplinares](anexo/artigo-0092.md)
 
-[Artigo 93.º — Graduação da pena](anexo/artigo-0093.md)
+[Artigo 93.º — Graduação e aplicação da pena](anexo/artigo-0093.md)
 
-[Artigo 94.º — Aplicação da pena de expulsão](anexo/artigo-0094.md)
+[Artigo 94.º — Publicidade das penas](anexo/artigo-0094.md)
 
 ### Capítulo V — Meios financeiros
 
@@ -243,3 +245,27 @@
 [Artigo 98.º — Fundo de comparticipação](anexo/artigo-0098.md)
 
 [Artigo 99.º — Encerramento das contas](anexo/artigo-0099.md)
+
+### Capítulo VI — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09
+
+[Artigo 100.º — Integração dos cirurgiões dentistas](anexo/artigo-0100.md)
+
+[Artigo 101.º — Inscrição imediata na OMD](anexo/artigo-0101.md)
+
+[Artigo 102.º — Formação contínua](anexo/artigo-0102.md)
+
+[Artigo 103.º — Secção dos Cirurgiões Dentistas](anexo/artigo-0103.md)
+
+[Artigo 104.º — Comissão de avaliação curricular](anexo/artigo-0104.md)
+
+[Artigo 105.º — Competências da comissão de avaliação curricular](anexo/artigo-0105.md)
+
+[Artigo 106.º — Composição da comissão de avaliação curricular](anexo/artigo-0106.md)
+
+[Artigo 107.º — Apresentação de candidaturas](anexo/artigo-0107.md)
+
+[Artigo 108.º — Deontologia e jurisdição disciplinar](anexo/artigo-0108.md)
+
+[Artigo 109.º — Quotas e débitos regulamentares](anexo/artigo-0109.md)

@@ -10,42 +10,40 @@ c) Apresentar à assembleia geral, para discussão e votação, o relatório e c
 
 d) Autorizar aos vários órgãos colegiais a realização de despesas e promover a abertura de créditos extraordinários, quando necessário;
 
-e) Elaborar e aprovar os regulamentos dos vários órgãos, delegações e outras formas de representação que venham a ser criadas, nos termos previstos neste Estatuto;
+e) Deliberar sobre a criação de delegações ou outras formas de representação em qualquer ponto do território nacional e sobre a criação de órgãos a nível regional e elaborar e aprovar os respectivos regulamentos;
 
 f) Elaborar o regulamento eleitoral;
 
-g) Elaborar, após solicitação do presidente da APMD, parecer sobre a necessidade de criação de órgãos a nível regional, que é vinculativo;
+g) Deliberar sobre a inscrição dos médicos dentistas na APMD, no prazo máximo de 30 dias após a apresentação do seu requerimento, e deliberar sobre o reconhecimento da equivalência dos cursos, nos termos deste Estatuto e demais legislação aplicável;
 
-h) Deliberar sobre a inscrição dos médicos dentistas na APMD, no prazo máximo de 30 dias após a apresentação do seu requerimento, e deliberar sobre o reconhecimento da equivalência dos cursos, nos termos deste Estatuto e demais legislação aplicável;
+h) Elaborar e aprovar o regulamento de atribuição dos títulos de especialidade;
 
-i) Elaborar e aprovar o regulamento de atribuição dos títulos de especialidade;
+i) Solicitar ao presidente da APMD os actos necessários ao patrocínio dos médicos dentistas ou para que a APMD se constitua assistente;
 
-j) Solicitar ao presidente da APMD os actos necessários ao patrocínio dos médicos dentistas ou para que a APMD se constitua assistente;
+j) Deliberar sobre os requerimentos de renúncia aos seus cargos ou de suspensão temporária das suas funções, do presidente da APMD, do secretário-geral ou dos seus membros;
 
-l) Deliberar sobre os requerimentos de renúncia aos seus cargos ou de suspensão temporária das suas funções, do presidente da APMD, do secretário-geral ou dos seus membros;
+l) Deliberar sobre as perdas de cargos na APMD dos seus membros, do presidente da APMD ou do secretário-geral;
 
-m) Deliberar sobre as perdas de cargos na APMD dos seus membros, do presidente da APMD ou do secretário-geral;
+m) Deliberar sobre a substituição dos seus membros, do presidente da APMD e do secretário-geral, de acordo com o estabelecido neste Estatuto;
 
-n) Deliberar sobre a substituição dos seus membros, do presidente da APMD e do secretário-geral, de acordo com o estabelecido neste Estatuto;
+n) Elaborar os pareceres que lhe forem cometidos pelo secretário-geral;
 
-o) Elaborar os pareceres que lhe forem cometidos pelo secretário-geral;
+o) Fixar os valores das quotas a pagar pelos médicos dentistas inscritos na APMD;
 
-p) Fixar os valores das quotas a pagar pelos médicos dentistas inscritos na APMD;
+p) Fixar os emolumentos devidos, quer pela emissão de quaisquer documentos, quer pela prática de actos no âmbito de serviços da OMD, sejam ou não dependentes dos seus órgãos, designadamente pela inscrição dos médicos dentistas;
 
-q) Fixar os emolumentos devidos, quer pela admissão de quaisquer documentos, quer pela prática de actos no âmbito de serviços da APMD, sejam ou não dependentes dos seus órgãos, designadamente pela inscrição dos médicos dentistas;
+q) Arrecadar e distribuir receitas e satisfazer as despesas, bem como administrar as doações ou legados feitos à APMD e aceites pelo presidente desta, salvo quando se destinem a serviços e instituições dirigidos por órgão autónomo;
 
-r) Arrecadar e distribuir receitas e satisfazer as despesas, bem como administrar as doações ou legados feitos à APMD e aceites pelo presidente desta, salvo quando se destinem a serviços e instituições dirigidos por órgão autónomo;
+r) Alienar ou onerar bens e contrair empréstimos;
 
-s) Alienar ou onerar bens e contrair empréstimos;
+s) Fixar os subsídios de deslocação e as compensações de todos os membros de órgãos da OMD;
 
-t) Fixar os subsídios de deslocação de todos os membros de órgãos da APMD;
+t) Reapreciar todas as suas deliberações enviadas pelo presidente da APMD e tomar nova posição sobre elas, se não mantiverem a anterior;
 
-u) Deliberar sobre a procedência ou improcedência da justificação de falta de voto;
+u) Anular a inscrição a quem o requerer;
 
-v) Reapreciar todas as suas deliberações enviadas pelo presidente da APMD e tomar nova posição sobre elas, se não mantiverem a anterior;
+v) Deliberar sobre todos os assuntos que respeitem ao exercício da medicina dentária, aos interesses dos médicos dentistas e à gestão da APMD, que não estejam especialmente cometidos a outros órgãos, bem como exercer as demais atribuições que a lei e os regulamentos lhe confiram.
 
-x) Anular a inscrição a quem o requerer;
+2 - O conselho directivo pode cometer a algum dos seus membros qualquer das atribuições indicadas no número antecedente que, pela sua natureza, não seja incompatível com o exercício individual.
 
-z) Deliberar sobre todos os assuntos que respeitem ao exercício da medicina dentária, aos interesses dos médicos dentistas e à gestão da APMD, que não estejam especialmente cometidos a outros órgãos, bem como exercer as demais atribuições que a lei e os regulamentos lhe confiram.
-
-2 - O conselho directivo pode cometer a algum dos seus membros deliberativos qualquer das atribuições indicadas no número antecedente que, pela sua natureza, não seja incompatível com o exercício individual.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

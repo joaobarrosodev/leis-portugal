@@ -10,8 +10,14 @@ b) Cabe à APMD a autorização para o exercício da medicina dentária e a emis
 
 3 - A inscrição é requerida pelo interessado ao conselho directivo.
 
-4 - A recusa de inscrição deve ser fundamentada e notificada ao requerente, que pode recorrer da decisão para o conselho deontológico e de disciplina.
+4 - A condenação pela prática de exercício ilegal da profissão é, só por si, motivo para a recusa da inscrição nos cinco anos posteriores ao trânsito em julgado da respectiva decisão judicial.
 
-5 - A prova de exercício ilegal da profissão é, só por si, motivo para a recusa da inscrição, nos cinco anos posteriores ao requerimento de inscrição, sem admissão de recurso.
+5 - Existindo indícios, julgados suficientes pelo conselho directivo, de exercício ilegal da profissão, sem que tenha sido proferida decisão judicial nos termos do número anterior, será a inscrição admitida a título provisório até que aquela seja proferida.
 
-6 - Decorrido o prazo referido no número anterior, o médico dentista pode requerer de novo a sua inscrição, a qual lhe poderá ser recusada nos mesmos termos se, após a primeira recusa, tiver continuado a exercer ilegalmente a profissão.
+6 - Sendo proferida decisão absolutória será a inscrição convertida em definitiva; sendo proferida decisão condenatória aplicar-se-á o disposto no n.º 4.
+
+7 - Decorrido o prazo a que se refere o n.º 4, o médico dentista pode requerer de novo a sua inscrição, a qual poderá ser recusada ou admitida a título provisório, nos termos dos números anteriores, caso se verifiquem, após a primeira decisão, os mesmos fundamentos.
+
+8 - A recusa de inscrição e a inscrição a título provisório devem ser fundamentadas e notificadas ao requerente.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

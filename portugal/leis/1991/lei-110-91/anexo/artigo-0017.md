@@ -2,10 +2,14 @@
 
 1 - A eleição de todos os órgãos será feita numa só lista, salvo a do conselho deontológico e de disciplina, que englobará uma só lista autónoma.
 
-2 - As listas serão apresentadas até ao dia 1 de Outubro do ano das eleições.
+2 - As listas deverão incluir candidatos suplentes até ao limite de 50% dos candidatos efectivos.
 
-3 - Cada lista deve ser subscrita por um mínimo de cinquenta médicos dentistas (ou 10%) com inscrição em vigor e no gozo de todos os seus direitos estatutários.
+3 - As listas serão apresentadas até ao dia 1 de Outubro do ano das eleições.
 
-4 - Devem ser asseguradas iguais oportunidades a todas as listas concorrentes, sendo formada para fiscalizar a eleição uma comissão eleitoral constituída pela mesa da assembleia respectiva e por um delegado de cada uma das listas.
+4 - Cada lista deve ser subscrita por um mínimo de cinquenta médicos dentistas (ou 10%) com inscrição em vigor e no gozo de todos os seus direitos estatutários.
 
-5 - Com as candidaturas deverão ser apresentados os programas de acção dos diversos candidatos, os quais serão levados ao conhecimento de todos os membros pelo presidente da assembleia geral.
+5 - Devem ser asseguradas iguais oportunidades a todas as listas concorrentes, sendo formada para fiscalizar a eleição uma comissão eleitoral constituída pela mesa da assembleia respectiva e por um delegado de cada uma das listas.
+
+6 - Com as candidaturas deverão ser apresentados os programas de acção dos diversos candidatos, os quais serão levados ao conhecimento de todos os membros pelo presidente da assembleia geral.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Competência
 
-1 - Compete ao presidente da APMD:
+1 - Compete ao bastonário:
 
 a) Representar a APMD em juízo e fora dele, nomeadamente perante os órgãos de soberania;
 
@@ -12,7 +12,7 @@ d) Velar pelo cumprimento da legislação respeitante à APMD e zelar pela reali
 
 e) Propor ao presidente da assembleia geral a data das eleições para os vários órgãos;
 
-f) Convocar as assembleias gerais extraordinárias, precedendo prévio parecer favorável do conselho directivo para a convocação destinada à deliberação referida no artigo 28.º, n.º 3, alínea e);
+f) Convocar as assembleias gerais nos termos deste Estatuto;
 
 g) Dirigir os vários serviços da APMD de âmbito nacional;
 
@@ -22,32 +22,32 @@ i) Reenviar para o conselho directivo todas as deliberações por este tomadas c
 
 j) Fazer executar, em colaboração com o secretário-geral, as deliberações da assembleia geral e do conselho directivo;
 
-l) Solicitar o parecer do conselho directivo sobre a necessidade de criação de órgãos a nível regional;
+l) Elaborar, em coordenação com o secretário-geral, a proposta de orçamento para o ano civil seguinte e apresentá-la ao conselho directivo;
 
-m) Elaborar, em coordenação com o secretário-geral, a proposta de orçamento para o ano civil seguinte e apresentá-la ao conselho directivo;
+m) Elaborar, em coordenação com o secretário-geral, a proposta dos planos de actividade para o ano seguinte e apresentá-lo ao conselho directivo;
 
-n) Elaborar, em coordenação com o secretário-geral, a proposta dos planos de actividade para o ano seguinte e apresentá-lo ao conselho directivo;
+n) Efectuar despesas orçamentais dentro das suas competências;
 
-o) Efectuar despesas orçamentais dentro das suas competências;
+o) Promover a cobrança das receitas da APMD;
 
-p) Promover a cobrança das receitas da APMD;
+p) Promover, por iniciativa própria ou a solicitação do conselho directivo ou do médico dentista interessado, os actos necessários ao patrocínio dos médicos dentistas ou para que a APMD se constitua assistente;
 
-q) Promover, por iniciativa própria ou a solicitação do conselho directivo ou do médico dentista interessado, os actos necessários ao patrocínio dos médicos dentistas ou para que a APMD se constitua assistente;
+q) Interpor recurso para o conselho deontológico e de disciplina das deliberações de todos os órgãos da APMD que considere contrárias a este Estatuto, às leis e regulamentos ou aos interesses da APMD ou dos seus membros;
 
-r) Interpor recurso para o conselho deontológico e de disciplina das deliberações de todos os órgãos da APMD que considere contrárias a este Estatuto, às leis e regulamentos ou aos interesses da APMD ou dos seus membros;
+r) Elaborar os relatórios solicitados pelos representantes sobre assuntos da sua competência;
 
-s) Elaborar os relatórios solicitados pelos representantes sobre assuntos da sua competência;
+s) Solicitar ao secretário-geral o cometimento a qualquer órgão da APMD ou aos respectivos membros da elaboração de pareceres sobre quaisquer matérias que interessem às atribuições da APMD;
 
-t) Solicitar ao secretário-geral o cometimento a qualquer órgão da APMD ou aos respectivos membros da elaboração de pareceres sobre quaisquer matérias que interessem às atribuições da APMD;
+t) Escolher o assessor jurídico do conselho deontológico e de disciplina;
 
-u) Escolher o assessor jurídico do conselho deontológico e de disciplina;
+u) Aceitar doações ou legados feitos à APMD;
 
-v) Aceitar doações ou legados feitos à APMD;
+v) Solicitar a colaboração do secretário-geral para o exercício de qualquer das suas atribuições;
 
-x) Solicitar a colaboração do secretário-geral para o exercício de qualquer das suas atribuições;
+x) Exercer as demais atribuições que as leis e regulamentos lhe confiram e requerer ao conselho directivo a renúncia ao cargo ou a suspensão temporária das suas funções.
 
-z) Exercer as demais atribuições que as leis e regulamentos lhe confiram e requerer ao conselho directivo a renúncia ao cargo ou a suspensão temporária das suas funções.
+2 - O bastonário pode delegar no secretário-geral alguma ou algumas das suas atribuições.
 
-2 - O presidente da APMD pode delegar no secretário-geral alguma ou algumas das suas atribuições.
+3 - O bastonário, com o acordo do secretário-geral, pode igualmente delegar alguma ou algumas das suas atribuições em qualquer dos membros do conselho directivo.
 
-3 - O presidente da APMD, com o acordo do secretário-geral, pode igualmente delegar alguma ou algumas das suas atribuições em qualquer dos membros deliberativos do conselho directivo.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

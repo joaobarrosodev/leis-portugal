@@ -11,3 +11,7 @@ b) Apresentar propostas;
 c) Solicitar informações ao presidente da APMD sobre o exercício das suas competências, desde que tenham motivo justificado, aceite pelo conselho deontológico e de disciplina, para duvidar da legalidade e ou da legitimidade de tal exercício;
 
 d) Solicitar ao conselho directivo a renúncia ao seu cargo ou a suspensão temporária das suas funções.
+
+e) Exercer as atribuições que lhes forem expressamente cometidas.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

@@ -6,8 +6,6 @@
 
 3 - Os vários órgãos da APMD podem requerer a instauração de processo disciplinar, independentemente de participação.
 
-4 - A decisão de instauração do processo disciplinar compete ao presidente do conselho deontológico e de disciplina ou a dois vogais, em concordância.
+4 - A decisão sobre a instauração do processo disciplinar compete ao presidente do conselho deontológico e de disciplina, ou a dois vogais em concordância, sem possibilidade de recurso.
 
-5 - Quer da decisão de instauração quer da decisão de não instauração do processo disciplinar cabe recurso nos termos do artigo 65.º
-
-> Nota: [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110) As alterações introduzidas neste artigo só se aplicam aos processos disciplinares instaurados após a entrada em vigor da presente lei, mesmo que referentes a infracções praticadas anteriormente.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

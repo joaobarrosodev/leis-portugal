@@ -6,10 +6,12 @@ a) Exista a possibilidade de prática de novas e graves infracções ou a tentat
 
 b) O arguido tenha sido pronunciado criminalmente por crime cometido no exercício da profissão ou por crime a que corresponda pena maior.
 
-2 - A deliberação de suspensão tem de ser tomada por unanimidade dos membros do conselho deontológico e de disciplina.
+2 - A deliberação de suspensão tem de ser tomada por unanimidade.
 
 3 - A suspensão preventiva não pode exceder três meses.
 
 4 - A suspensão preventiva é sempre descontada nas penas de suspensão.
 
 5 - Os processos disciplinares com arguido suspenso preventivamente preferem, na prioridade do julgamento, e todos os demais.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09
