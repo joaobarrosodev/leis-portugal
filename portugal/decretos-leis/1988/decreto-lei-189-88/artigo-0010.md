@@ -21,3 +21,5 @@
 10 - Os encargos com o eventual reforço do ramal, para permitir a ligação de outros produtores ou consumidores, serão na totalidade repartidos entre a entidade proprietária da rede receptora, os novos produtores e os consumidores, nos termos da legislação aplicável.
 
 11 - Se o produtor também for consumidor, a ligação dos geradores pode ser feita na rede interna do consumidor, desde que respeitadas as demais condições do presente diploma.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23

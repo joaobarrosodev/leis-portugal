@@ -81,3 +81,25 @@
 [Artigo 27.º — Disposições finais](artigo-0027.md)
 
 [Assinatura](assinatura.md)
+
+## Anexo I — Regulamento para Autorização das Instalações de Produção de Energia Eléctrica Integradas no Sistema Eléctrico Independente e Baseadas na Utilização de Recursos Renováveis
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23
+
+[Anexo II](anexo-ii/anexo.md)
+
+[Artigo 1.º — Autorização da instalação](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Elaboração do projecto da instalação](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Ligação ao Sistema Eléctrico de Serviço Público (SEP)](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Responsabilidade pelos encargos da ligação ao SEP](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Ponto de interligação](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Licença de exploração](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Caducidade](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Potência de ligação à rede do SEP](anexo-i/artigo-0008.md)

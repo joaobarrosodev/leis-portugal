@@ -18,4 +18,6 @@ e) Dispositivos de reengate automático eventualmente existentes.
 
 4 - A aprovação do projecto e a vistoria das instalações serão feitos nos termos previstos no artigo 7.º
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1995-692422), em vigor a partir de 1995-11-29

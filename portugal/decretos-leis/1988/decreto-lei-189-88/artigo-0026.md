@@ -9,3 +9,5 @@ b) Tratando-se de rede já existente, exista um acordo com a entidade proprietá
 c) Esteja de acordo com as disposições regulamentares vigentes em tudo o que não contrarie o princípio exposto neste número.
 
 2 - No caso de o produtor vender a energia que produz através de rede própria, as condições de venda, nomeadamente em matéria de preços e respectiva incidência fiscal, serão as legalmente definidas para a entidade que explora a rede pública da área geográfica onde se situe a distribuição de energia em causa.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23
