@@ -1,0 +1,11 @@
+###### Artigo 2º
+
+1. a) Os veículos colocados em circulação pela primeira vez depois de decorridos 24 meses sobre a data de publicação no Jornal Oficial das Comunidades Europeias do diploma a adoptar por força do disposto no nº 2 do artigo 17º do Regulamento (CEE) nº 3821/85, com a última redacção que lhe é dada pelo presente regulamento, deverão estar equipados com um aparelho de controlo conforme com as prescrições do anexo I B do Regulamento (CEE) nº 3821/85.
+
+b) A partir da data de entrada em vigor do disposto na alínea a), todos os veículos afectos ao transporte de pessoas que tenham mais de oito lugares sentados além do lugar do condutor e um peso máximo superior a 10 toneladas, bem como os veículos afectos ao transporte de mercadorias cujo peso máximo seja superior a 12 toneladas, registados pela primeira vez a partir de 1 de Janeiro de 1996, ficarão sujeitos, na medida em que sejam na íntegra transmitidos electricamente para o respectivo aparelho de controlo, ao disposto no anexo I B do Regulamento (CEE) nº 3821/85, quando esse aparelho tiver que ser substituído.
+
+2. Os Estados-membros deverão tomar as providências necessárias para poderem emitir cartões de condutor o mais tardar decorridos 21 meses sobre a data de publicação do diploma referido na alínea a) do nº 1.
+
+3. Caso, decorridos 12 meses sobre a data de publicação do diploma referido no nº 1, não tenha sido concedida qualquer homologação CE para um aparelho de controlo conforme com as prescrições fixadas no anexo I B do Regulamento (CEE) nº 3821/85 a Comissão apresentará ao Conselho uma proposta de prorrogação dos prazos previstos nos nºs 1 e 2.
+
+4. Todos os condutores que antes da data prevista no nº 2 já se encontrem a conduzir veículos equipados com aparelhos de controlo conformes com as prescrições do anexo I B do Regulamento (CEE) nº 3821/85 mas a quem as autoridades competentes ainda não tenham podido entregar o cartão de condutor deverão, no final de cada dia de trabalho, imprimir um documento com todas as indicações relativas aos grupos de tempos registados pelo seu aparelho de controlo, indicar nesse documento todos os elementos necessários à sua identificação (nome e número da licença de condução) e assiná-lo.
