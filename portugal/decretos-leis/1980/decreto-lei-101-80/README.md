@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1980-05-08 | Decreto-Lei n.º 101/80 |
 | 1987-04-25 | Decreto-Lei n.º 178/87 |
+| 1995-02-26 | Decreto Regulamentar n.º 6/95 |
