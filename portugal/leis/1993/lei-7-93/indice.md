@@ -26,7 +26,7 @@
 
 [Artigo 10.º — Irresponsabilidade](artigo-0010.md)
 
-[Artigo 11.º — Inviolabilidade](artigo-0011.md)
+[Artigo 11.º — Imunidades](artigo-0011.md)
 
 ### Capítulo III — Condições de exercício do mandato
 
@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Indemnização por danos](artigo-0013.md)
 
-[Artigo 14.º — Direitos dos Deputados](artigo-0014.md)
+[Artigo 14.º — Deveres dos Deputados](artigo-0014.md)
 
 [Artigo 15.º — Outros direitos](artigo-0015.md)
 
