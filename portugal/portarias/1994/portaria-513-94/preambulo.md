@@ -8,7 +8,9 @@ Ao abrigo do n.º 4 do artigo 10.º do [Decreto-Lei n.º 138/90](https://diariod
 
 Manda o Governo, pelos Ministros das Obras Públicas, Transportes e Comunicações, do Comércio e Turismo e do Ambiente e Recursos Naturais, o seguinte:
 
-1.º Fica sujeito à obrigatoriedade de indicação de preços a que se refere o artigo 10.º do [Decreto-Lei n.º 138/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-1990-332222), de 26 de Abril, o custo do serviço telefónico cujo acesso é assegurado pelos empreendimentos turísticos, bem como nos estabelecimentos hoteleiros e similares dos hoteleiros.
+1.º Fica sujeito à obrigatoriedade de indicação de preços a que se refere o artigo 10.º do [Decreto-Lei n.º 138/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-1990-332222), de 26 de Abril, o custo do serviço telefónico cujo acesso é assegurado pelos empreendimentos turísticos, nomeadamente pelos estabelecimentos hoteleiros e similares dos hoteleiros.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 108/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/108-1994-307464), publicado em 1994-07-30.
 
 2.º A tabela com a indicação do preço deve indicar a data da sua entrada em vigor.
 
