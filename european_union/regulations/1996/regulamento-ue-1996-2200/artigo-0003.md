@@ -8,7 +8,7 @@ a) Os produtos expostos para efeito de venda, postos à venda, vendidos, entregu
 
 b) Os produtos encaminhados desses locais de venda por grosso para postos de acondicionamento e embalagem ou postos de armazenamento temporário situados na mesma região de produção.
 
-Em caso de aplicação do segundo parágrafo, o Estado-membro em causa informará a Comisão e comunicar-lhe-á as medidas por si tomadas com essa finalidade.
+Em caso de aplicação do segundo parágrafo, o Estado-membro em causa informará a Comissão e comunicar-lhe-á as medidas por si tomadas com essa finalidade.
 
 2. Não estão sujeitos à obrigação de conformidade com as normas no interior da região de produção:
 

@@ -1,4 +1,4 @@
-## TÍTULO VI Controlos nacionais e comunitários — Artigo 38º
+###### Artigo 38º
 
 1. Os Estados-membros tomarão as medidas necessárias para assegurar o cumprimento da regulamentação comunitária relativa ao mercado das frutas e produtos hortícolas, designadamente nos domínios referidos no anexo IV.
 

@@ -1,4 +1,4 @@
-## ANEXO II — Lista dos produtos que podem beneficiar da indemnização comunitária de retirada referida no nº 3 do artigo 23º
+### Lista dos produtos que podem beneficiar da indemnização comunitária de retirada referida no nº 3 do artigo 23º
 
 Beringelas
 

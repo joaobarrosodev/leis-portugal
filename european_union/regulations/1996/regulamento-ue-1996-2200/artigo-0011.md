@@ -1,4 +1,4 @@
-## TÍTULO II Organizações de produtores — Artigo 11º
+###### Artigo 11º
 
 1. Para efeitos do presente regulamento, entende-se por «organização de produtores» qualquer pessoa colectiva:
 
@@ -36,15 +36,13 @@ c) Cujos estatutos obriguem qualquer dos seus produtores associados, designadame
 
 3) vender por intermédio da organização de produtores a totalidade da sua produção.
 
-No entanto, se a organização de produtores o permitir, e nas condições por ela determinadas, os produtores associados podem:
+— em relação a 25 %, no máximo, da sua produção se se tratar de organizações de produtores de frutos e produtos hortícolas referidas na subalínea i) da alínea a) e a 20 % para os produtores membros de outro tipo de organização de produtores, efectuar, [**►M2**](http://publications.europa.eu/resource/celex/31999R0857) no local e/ou for a da exploração**◄**, vendas directas ao consumidor para utilização pessoal e, além disso,
 
-- em relação a 25 %, no máximo, da sua produção se se tratar de organizações de produtores de frutos e produtos hortícolas referidas na subalínea i) da alínea a) e a 20 % para os produtores membros de outro tipo de organização de produtores, efectuar, no local da exploração, vendas directas ao consumidor para utilização pessoal e, além disso,
+— comercializar, directamente ou por intermédio de outra organização de produtores determinada pela sua própria organização, os produtos que representam um volume marginal em relação ao volume comercializável desta última,
 
-- comercializar, directamente ou por intermédio de outra organização de produtores determinada pela sua própria organização, os produtos que representam um volume marginal em relação ao volume comercializável desta última,
+— comercializar, por intermédio de outra organização de produtores determinada pela sua própria organização, os produtos que, pelas suas características, não são *a priori* abrangidos pelas actividades comerciais da organização em causa,
 
-- comercializar, por intermédio de outra organização de produtores determinada pela sua própria organização, os produtos que, pelas suas características, não são a priori abrangidos pelas actividades comerciais da organização em causa,
-
-- ser autorizados, relativamente a determinados produtos nos termos do procedimento do artigo 46º, a celebrar de forma derrogatória, degressiva e transitória até 31 de Dezembro de 1999, contratos directos com as empresas de transformação,
+— ser autorizados, relativamente a determinados produtos nos termos do procedimento do artigo 46º, a celebrar de forma derrogatória, degressiva e transitória até 31 de Dezembro de 1999, contratos directos com as empresas de transformação,
 
 4) fornecer as informações pedidas pela organização de produtores para fins estatísticos, que podem dizer nomeadamente respeito às superfícies, às colheitas, aos rendimentos, às vendas directas,
 

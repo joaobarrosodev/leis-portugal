@@ -14,7 +14,7 @@ c) Que evite discriminações entre os operadores interessados.
 
 A restituição pode ser, para determinados produtos, diferenciada consoante o destino do produto sempre que a situação do comércio internacional ou as exigências específicas de alguns mercados o tornem necessário.
 
-As restituições são fixadas de acordo com o procedimento previsto no artigo 46º Essa fixação efectuar-se-á periodicamente.
+As restituições são fixadas nos termos do artigo 46.º Essa fixação efectuar-se-á periodicamente ou por concurso.
 
 As restituições fixadas periodicamente podem, se necessário, ser alteradas pela Comissão, no intervalo entre duas fixações, por sua própria iniciativa ou a pedido de um Estado-membro.
 
@@ -22,9 +22,9 @@ As restituições fixadas periodicamente podem, se necessário, ser alteradas pe
 
 a) A situação e perspectivas de evolução:
 
-- dos preços das frutas e produtos hortícolas no mercado comunitário e das disponibilidades,
+— dos preços das frutas e produtos hortícolas no mercado comunitário e das disponibilidades,
 
-- dos preços praticados no comércio internacional;
+— dos preços praticados no comércio internacional;
 
 b) As despesas de comercialização e de transporte mínimas a partir dos mercados comunitários para os portos ou outros locais de exportação da Comunidade, bem como as despesas de acesso aos países de destino;
 
@@ -54,18 +54,18 @@ b) No destino real, se for diferente do indicado no certificado. Neste caso, o m
 
 Poderão ser adoptadas medidas adequadas para evitar a utilização abusiva da flexibilidade prevista no presente número.
 
-8. De acordo com o procedimento previsto no artigo 46º pode ser feita derrogação aos nºs 6 e 7 em relação a produtos referidos no nº 2 do artigo 1º que beneficiem de restituições no âmbito de acções de ajuda alimentar.
+8. De acordo com o procedimento previsto no artigo 46º pode ser feita derrogação aos n^os^ 6 e 7 em relação a produtos referidos no nº 2 do artigo 1º que beneficiem de restituições no âmbito de acções de ajuda alimentar.
 
 9. A restituição será paga logo que seja apresentada a prova de que os produtos:
 
-- foram exportados para fora da Comunidade,
+— foram exportados para fora da Comunidade,
 
-- são de origem comunitária, e
+— são de origem comunitária, e
 
-- no caso de uma restituição diferenciada, chegaram ao destino indicado no certificado ou a outro destino para o qual tenha sido fixada uma restituição, sem prejuízo do disposto na alínea b) do nº 7. Todavia, podem prever-se derrogações a esta regra de acordo com o procedimento previsto no artigo 46º, sob reserva de condições a determinar, que possam oferecer garantias equivalentes.
+— no caso de uma restituição diferenciada, chegaram ao destino indicado no certificado ou a outro destino para o qual tenha sido fixada uma restituição, sem prejuízo do disposto na alínea b) do nº 7. Todavia, podem prever-se derrogações a esta regra de acordo com o procedimento previsto no artigo 46º, sob reserva de condições a determinar, que possam oferecer garantias equivalentes.
 
 10. O cumprimento dos limites em volume, decorrentes dos acordos celebrados em conformidade com o artigo 228º do Tratado, é assegurado com base em certificados de exportação emitidos em relação aos períodos de referência neles previstos, aplicáveis aos produtos em causa.
 
 No que se refere ao cumprimento das obrigações decorrentes dos acordos celebrados no âmbito das negociações comerciais do «Uruguay Round», a validade dos certificados de exportação não é afectada pelo termo de um período de referência.
 
-11. As regras de execução do presente artigo, incluindo as disposições relativas à redistribuição das quantidades exportáveis não atribuídas ou não utilizadas, serão adoptadas de acordo com o procedimento previsto no artigo 46º
+11. As regras de execução do presente artigo, incluindo as disposições relativas à redistribuição das quantidades exportáveis não atribuídas ou não utilizadas, serão adoptadas de acordo com o procedimento previsto no artigo 46º.

@@ -8,21 +8,19 @@
 
 a) Só podem referir-se a um dos seguintes objectivos:
 
-- conhecimento da produção e do mercado,
+— conhecimento da produção e do mercado,
 
-- regras de produção mais estritas do que as disposições eventualmente estabelecidas nas regulamentações comunitárias e nacionais,
+— regras de produção mais estritas do que as disposições eventualmente estabelecidas nas regulamentações comunitárias e nacionais,
 
-- elaboração de contratos-tipo compatíveis com a regulamentação comunitária,
+— elaboração de contratos-tipo compatíveis com a regulamentação comunitária,
 
-- regras de comercialização,
+— regras de comercialização,
 
-- regras de protecção do ambiente,
+— regras de protecção do ambiente,
 
-- acções de promoção e valorização da produção,
+— acções de promoção e valorização da produção,
 
-- acções de protecção da agricultura biológica e das denominações de origem, marcas de qualidade e indicações geográficas.
-
-As regras referidas nos segundo, quarto e quinto travessões não deverão ser diferentes das que constam do anexo III;
+— acções de protecção da agricultura biológica e das denominações de origem, marcas de qualidade e indicações geográficas.
 
 b) Devem estar a ser aplicadas há pelo menos uma campanha de comercialização;
 

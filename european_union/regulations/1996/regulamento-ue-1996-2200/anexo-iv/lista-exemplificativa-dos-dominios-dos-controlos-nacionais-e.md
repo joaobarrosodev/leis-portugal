@@ -1,4 +1,4 @@
-## ANEXO IV — Lista exemplificativa dos domínios dos controlos nacionais e dos controlos comunitários
+### Lista exemplificativa dos domínios dos controlos nacionais e dos controlos comunitários
 
 Conformidade dos produtos com as normas (artigos 7º e 8º)
 
@@ -6,7 +6,7 @@ Cumprimento das condições do reconhecimento das organizações de produtores (
 
 Execução do plano de acção (artigo 13º)
 
-- Execução do plano de reconhecimento e de utilização das ajudas (artigo 14º)
+Execução do plano de reconhecimento e de utilização das ajudas (artigo 14º)
 
 Execução do fundo e dos programas operacionais, nomeadamente, controlo sistemático da utilização dos fundos (artigo 15º)
 

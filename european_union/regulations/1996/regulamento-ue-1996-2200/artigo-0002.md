@@ -1,4 +1,4 @@
-## TÍTULO I Classificação dos produtos — Artigo 2º
+###### Artigo 2º
 
 1. Os produtos destinados a entrega no estado fresco ao consumidor podem ser classificados por referência a um sistema de normas.
 
