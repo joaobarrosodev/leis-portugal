@@ -22,7 +22,7 @@ c) Efectuar a gestão do SIPAC, nomeadamente:
 
 7) Definindo, conjuntamente com os diferentes serviços do MADRP, as medidas de apoio financeiro a criar no âmbito do fundo de calamidades;
 
-8) Promovendo, nos casos em que o considere conveniente, a confirmação, pelas direcções regionais de agricultura, das declarações prestadas pelos tomadores de seguros nas propostas de seguro, tendo em vista a atribuição da bonificação;
+8) Promovendo, nos casos em que o considere conveniente, a confirmação das declarações prestadas pelos tomadores de seguros nas propostas de seguro, tendo em vista a atribuição da bonificação;
 
 9) Promovendo, nos casos em que considere conveniente, a confirmação pelo ISP dos elementos fornecidos pelas seguradoras;
 
@@ -30,6 +30,10 @@ c) Efectuar a gestão do SIPAC, nomeadamente:
 
 11) Efectuando os pagamentos inerentes ao SIPAC;
 
-12) Efectuando os estudos estatísticos e prospectivos necessários à gestão e coordenação do Sistema;
+12) Promovendo o acompanhamento e fiscalização da verificação das condições de atribuição dos apoios;
 
-13) Praticando os demais actos necessários à regular e plena execução do SIPAC.
+13) Efectuando os estudos estatísticos e prospectivos necessários à gestão e coordenação do Sistema;
+
+14) Praticando os demais actos necessários à regular e plena execução do SIPAC.
+
+> Alterado pelo/a [Decreto-Lei n.º 23/2000 - Diário da República n.º 52/2000, Série I-A de 2000-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2000-408475), em vigor a partir de 2000-03-07
