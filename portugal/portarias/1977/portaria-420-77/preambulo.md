@@ -14,15 +14,17 @@ Manda o Conselho da Revolução, pelo Chefe do Estado-Maior da Armada, o seguint
 
 4.º A nomeação dos candidatos será feita pelo Almirante-Chefe do Estado-Maior da Armada, sob proposta do superintendente dos Serviços do Pessoal da Armada, e com base na ordenação estabelecida pelo júri referido no número seguinte.
 
-5.º A constituição do júri que fará o ordenamento relativo a que se refere o n.º 3.º é o seguinte:
+5.º A constituição do júri, a nomear por despacho do Chefe do Estado-Maior da Armada, que fará o ordenamento relativo a que se refere o n.º 3.º é a seguinte:
+
+> Alterado pelo/a [Portaria n.º 361/85](https://diariodarepublica.pt/dr/detalhe/portaria/361-1985-181579), publicado em 1985-06-14.
 
 Director-geral do Instituto Hidrográfico;
 
-Chefe da 1.ª Repartição da Direcção do Serviço de Instrução;
+2 oficiais superiores da classe de marinha, das áreas do pessoal e da instrução, a propor pelo superintendente dos Serviços do Pessoal da Armada;
 
-Chefe da 1.ª Repartição da Direcção do Serviço do Pessoal;
+2 oficiais superiores, engenheiros hidrógrafos, a propor pelo director-geral do Instituto Hidrográfico.
 
-Dois oficiais superiores, engenheiros hidrógrafos, a indicar pelo Instituto Hidrográfico.
+> Alterado pelo/a [Portaria n.º 361/85](https://diariodarepublica.pt/dr/detalhe/portaria/361-1985-181579), publicado em 1985-06-14.
 
 6.º É revogada a [Portaria n.º 23439](https://diariodarepublica.pt/dr/detalhe/portaria/23439-1968-272266), de 19 de Junho de 1968.
 
