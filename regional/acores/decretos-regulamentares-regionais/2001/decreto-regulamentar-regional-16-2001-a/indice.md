@@ -30,7 +30,7 @@
 
 [Artigo 11.º — Quadro de pessoal](artigo-0011.md)
 
-[Artigo 12.º — Carreira de subinspector de actividades culturais](artigo-0012.md)
+[Artigo 12.º — Carreira de inspector-adjunto de actividades culturais](artigo-0012.md)
 
 ### Capítulo IV — Estatuto do pessoal de inspecção da IRACA
 
@@ -40,7 +40,7 @@
 
 [Artigo 15.º — Sigilo profissional](artigo-0015.md)
 
-[Artigo 16.º — Subsídio de risco](artigo-0016.md)
+[Artigo 16.º — Suplemento de função inspectiva](artigo-0016.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
@@ -49,5 +49,7 @@
 [Artigo 18.º — Legislação revogada](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Mapa a que se refere o artigo 11.º](anexo/anexo.md)
