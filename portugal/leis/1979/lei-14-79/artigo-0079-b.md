@@ -1,4 +1,4 @@
-###### Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes.
+###### Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.
 
 1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b) e c) do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
 
@@ -19,5 +19,7 @@
 9 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 4.º dia anterior ao da realização da eleição.
 
 10 - A junta de freguesia remete os votos recebidos ao presidente da mesa da assembleia de voto até à hora prevista no artigo 41.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2001-515638), em vigor a partir de 2001-08-30
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 10/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524), em vigor a partir de 1995-04-12

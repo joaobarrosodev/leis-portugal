@@ -210,7 +210,7 @@
 
 [Artigo 79.º-A — Voto antecipado](artigo-0079-a.md)
 
-[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes.](artigo-0079-b.md)
+[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.](artigo-0079-b.md)
 
 [Artigo 79.º-C — Modo de exercício por doentes internados e por presos](artigo-0079-c.md)
 
