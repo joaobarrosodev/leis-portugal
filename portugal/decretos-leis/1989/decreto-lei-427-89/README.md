@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-12-07 | Decreto-Lei n.º 427/89 |
 | 1991-10-22 | Decreto-Lei n.º 407/91 |
 | 1992-08-18 | Lei n.º 19/92 |
+| 1995-07-26 | Decreto-Lei n.º 175/95 |
