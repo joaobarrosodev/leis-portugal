@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 185/93
+
+Aprova o novo regime jurídico da adopção. Altera o Código Civil e a Organização Tutelar de Menores
+
+- Identificador: `pt:dre:282517:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34464775)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1993/decreto-lei-185-93.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1993-05-22 | Decreto-Lei n.º 185/93 |
