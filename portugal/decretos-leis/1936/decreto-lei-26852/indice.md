@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Regulamento de licenças para instalações eléctricas
 
 ### Capítulo I — Classificação das instalações
