@@ -6,8 +6,10 @@ a) Os vales que não contenham os requisitos constantes no artigo 4.º;
 
 b) Os vales que estejam preenchidos de forma a suscitar dúvidas;
 
-c) Os vales e as autorizações de pagamento que tenham excedido o prazo de validade.
+c) Os vales que tenham excedido o prazo de validade.
 
 2 - É ainda recusado o pagamento dos vales às pessoas que não se identificarem nos termos do disposto no artigo anterior.
 
 3 - Os vales a que se referem as alíneas a) e b) do número anterior poderão ser pagos após a sua regularização, nos casos e termos constantes de normas complementares de exploração a estabelecer pelos CTT.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 75/2002 - Diário da República n.º 18/2002, Série I-B de 2002-01-22](https://diariodarepublica.pt/dr/detalhe/portaria/75-2002-235294), em vigor a partir de 2002-01-27

@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento do Serviço de Vales de Correios
+
 [Artigo 1.º — Conceito](anexo/artigo-0001.md)
 
 [Artigo 2.º — Classificação](anexo/artigo-0002.md)
@@ -20,7 +28,7 @@
 
 [Artigo 9.º — Caducidade](anexo/artigo-0009.md)
 
-[Artigo 10.º — Autorizações de pagamento](anexo/artigo-0010.md)
+[Artigo 10.º — Vales perdidos, deteriorados ou destruídos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Endosso](anexo/artigo-0011.md)
 
