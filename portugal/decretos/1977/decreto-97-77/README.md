@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-07-13 | Decreto n.º 97/77 |
+| 1977-10-15 | leis-portugal (ato por identificar) |
