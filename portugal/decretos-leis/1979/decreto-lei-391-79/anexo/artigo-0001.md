@@ -12,4 +12,8 @@ a) Os objectos feitos total ou parcialmente de um ou mais metais preciosos de to
 
 b) Os relógios de uso pessoal com caixas de metal precioso de toque não inferior a 375(por mil), adornados ou não com pedras, pérolas ou esmalte.
 
-5 - Os relógios de uso pessoal com caixas de metal pobre, plaqué ou de natureza não metálica, de origem nacional ou estrangeira, continuam sujeitos à fiscalização das contrastarias enquanto as autoridades aduaneiras o julgarem necessário.
+5 - São dispensados de intervenção das contrastarias os artefactos e outros objectos de ourivesaria nos quais, total ou parcialmente, se contenha prata de toque legal em peso inferior ao fixado mediante portaria conjunta dos Ministros das Finanças e da Indústria e Energia.
+
+6 - Os relógios de uso pessoal com caixas de metal pobre, plaqué ou de natureza não metálica, de origem nacional ou estrangeira, continuam sujeitos à fiscalização das contrastarias enquanto as autoridades aduaneiras o julgarem necessário.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 384/89 - Diário da República n.º 257/1989, Série I de 1989-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-1989-550069), em vigor a partir de 1989-11-13

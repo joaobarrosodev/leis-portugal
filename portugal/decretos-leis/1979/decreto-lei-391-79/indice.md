@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DAS CONTRASTARIAS
 
 ### Capítulo I — (Da sua constituição, objectivo e garantias)
@@ -284,4 +286,8 @@
 
 [Artigo 120.º](anexo/artigo-0120.md)
 
+[Assinatura](anexo/assinatura.md)
+
 [Anexo — (Artigo 81.º do Regulamento das Contrastarias)](anexo-2/anexo.md)
+
+[Assinatura](anexo-2/assinatura.md)
