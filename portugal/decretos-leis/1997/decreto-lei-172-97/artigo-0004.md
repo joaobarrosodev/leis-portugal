@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Condições de acesso do promotor
 
-1 - As empresas promotoras dos projectos candidatos aos regimes de apoio indicados no artigo 2.º podem beneficiar dos incentivos nele previstos desde que:
+1 - As entidades promotoras dos projectos candidatos aos regimes de apoio indicados no artigo 2.º podem beneficiar dos incentivos nele previstos desde que:
 
-a) Estejam constituídas como sociedades comerciais à data da celebração do contrato;
+a) Estejam constituídas como sociedades comerciais, cooperativas, agrupamentos complementares de empresas ou consórcios à data da celebração do contrato de concessão de incentivos;
 
 b) Se comprometam a manter uma contabilidade organizada segundo o Plano Oficial de Contabilidade;
 
@@ -19,3 +19,5 @@ a) Apresentar uma situação financeira equilibrada;
 b) Demonstrar que possui capacidade técnica e de gestão adequadas à dimensão e complexidade do projecto.
 
 3 - Quando exista investimento em formação profissional, as empresas podem beneficiar de apoios do Fundo Social Europeu, desde que cumpram o disposto no regulamento previsto no n.º 3 do artigo 2.º
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 178/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1998-486974), publicado em 1998-07-03.

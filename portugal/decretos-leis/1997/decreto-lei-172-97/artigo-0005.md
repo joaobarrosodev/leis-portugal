@@ -8,4 +8,8 @@ b) Não se terem iniciado há mais de 90 dias úteis à data de apresentação d
 
 c) Disporem de financiamento adequado, excluindo os eventuais incentivos a atribuir à candidatura.
 
-2 - As condições de acesso referidas no número anterior são objecto de regulamentação.
+2 - Para efeitos da alínea b) do n.º 1, considera-se início do projecto a data da factura mais antiga imputável ao projecto.
+
+3 - As condições de acesso referidas no n.º 1 são objecto de regulamentação.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 178/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1998-486974), publicado em 1998-07-03.

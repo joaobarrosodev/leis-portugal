@@ -10,4 +10,6 @@
 
 5 - O contrato pode ser objecto de renegociação por motivos devidamente justificados e após autorização da entidade gestora.
 
-6 - A posição jurídica do promotor no contrato pode ser objecto de cessão, por motivos devidamente justificados, após autorização da entidade gestora e homologação dos Ministros do Equipamento, do Planeamento e da Administração do Território, da Economia, para a Qualificação e o Emprego e da Ciência e da Tecnologia.
+6 - A posição jurídica do promotor no contrato pode ser objecto de cessão, por motivos devidamente justificados, após homologação dos Ministros do Equipamento, do Planeamento e da Administração do Território, da Economia, do Trabalho e da Solidariedade e da Ciência e da Tecnologia, sob proposta da entidade gestora.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 178/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1998-486974), publicado em 1998-07-03.
