@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-03-28 | Decreto-Lei n.º 44941 |
+| 1975-04-15 | leis-portugal (ato por identificar) |
