@@ -1,0 +1,3 @@
+###### Artigo 38.º
+
+As condições de abono das gratificações de serviço aéreo aos oficiais pilotos aviadores, oficiais pilotos navegadores, oficiais navegadores, oficiais técnicos pertencentes às tripulações de aeronaves em voo, sargentos pilotos, sargentos especialistas pertencentes às tripulações das aeronaves em voo, primeiros cabos readmitidos especialistas pertencentes às tripulações de aeronaves em voo e primeiros-cabos especialistas pertencentes às tripulações de aeronaves em voo são as estabelecidas no [Decreto-Lei n.º 41511](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41511-1958-303788), de 23 de Janeiro de 1958.

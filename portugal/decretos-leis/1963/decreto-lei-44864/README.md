@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-01-26 | Decreto-Lei n.º 44864 |
+| 1967-02-22 | leis-portugal (ato por identificar) |
