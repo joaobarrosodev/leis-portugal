@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Comercialização dos fogos](artigo-0011.md)
 
-[Artigo 12.º — Intransmissibilidade](artigo-0012.md)
+[Artigo 12.º — Regimes de inalienabilidade e de renda condicionada](artigo-0012.md)
 
 [Artigo 13.º — Garantia dos empréstimos](artigo-0013.md)
 
