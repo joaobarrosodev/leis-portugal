@@ -30,6 +30,8 @@ a) Instalações e equipamentos;
 
 b) Transportes e comunicações;
 
-c) Alimentação;
+c) Alimentação e dietética;
 
 d) Segurança.
+
+> Alterado pelo/a [Portaria n.º 1038/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2001-516015), publicado em 2001-08-23.
