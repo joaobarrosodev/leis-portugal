@@ -106,6 +106,12 @@ c) Na definição das formas de apoio aos delegados, aos grupos e aos professore
 
 8.6 - Colaborar com os delegados na aplicação dos critérios de avaliação dos professores em profissionalização.
 
+8.7 - Em situações excepcionais de inexistência de delegados à profissionalização, assegurar o acompanhamento dos profissionalizandos e responsabilizar-se pela sua formação e avaliação, dando e propondo ao conselho pedagógico a informação qualitativa e a classificação.
+
+8.8 - Elaborar, em conjunto com os conselhos pedagógicos, proposta de plano de formação para os casos previstos no número anterior, a submeter, nos termos dos n.os 6.2 dos regulamentos aprovados pelas Portarias n.os [606/83](https://diariodarepublica.pt/dr/detalhe/portaria/606-1983-451812) e [607/83](https://diariodarepublica.pt/dr/detalhe/portaria/607-1983-451813), de 25 de Maio, ao conselho orientador e às direcções-gerais de ensino.
+
+> Aditado pelo/a [Portaria n.º 254/83](https://diariodarepublica.pt/dr/detalhe/portaria/254-1984-654953), publicado em 1984-04-19.
+
 9 - Compete aos conselhos de professores, em colaboração com o conselho pedagógico:
 
 9.1 - Programar as actividades de formação dos docentes da escola, nomeadamente as que visem os objectivos das áreas de sistema educativo e escola, no âmbito de um plano de formação que sirva a realidade escolar e tenha em conta as suas características;
