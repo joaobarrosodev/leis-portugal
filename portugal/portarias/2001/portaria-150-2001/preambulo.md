@@ -16,7 +16,9 @@ Manda o Governo, pelo Ministro da Educação, o seguinte:
 
 Plano de estudos
 
-É aprovado o plano de estudos do curso de qualificação para o exercício de outras funções educativas na área de Educação Especial - Problemáticas de Risco da Escola Superior de Educação de Santarém, criado pela [Portaria n.º 281-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-1999-651148), de 24 de Abril, nos termos do anexo à presente portaria.
+É aprovado o plano de estudos do curso de qualificação para o exercício de outras funções educativas na área de Supervisão Pedagógica e Formação de Formadores da Escola Superior de Educação de Santarém, criado pela [Portaria n.º 281-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/281-b-1999-651148), de 24 de Abril, nos termos do anexo à presente portaria.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 9-R/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-r-2001-621327), publicado em 2001-03-31.
 
 2.º
 
