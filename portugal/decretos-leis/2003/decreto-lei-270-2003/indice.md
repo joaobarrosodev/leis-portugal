@@ -254,9 +254,11 @@
 
 [Artigo 91.º — Custos aprovados](artigo-0091.md)
 
-[Artigo 92.º — Taxas dos servidos essenciais](artigo-0092.md)
+[Artigo 92.º — Taxas dos serviços essenciais](artigo-0092.md)
 
 [Artigo 93.º — Dever de fundamentação](artigo-0093.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere o artigo 2.º, n.º 1, alínea b)]](anexo-i/anexo.md)
 

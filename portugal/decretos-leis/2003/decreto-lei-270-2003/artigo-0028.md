@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Serviços adicionais
 
-1 - Os serviços adicionais compreendem exclusivamente os seguintes serviços, que, não se incluindo nos serviços essenciais, são conexos com a actividade de prestação de serviços de transporte ferroviário:
+1 - Os serviços adicionais compreendem exclusivamente os seguintes serviços que, não se incluindo nos serviços essenciais, são conexos com a actividade de prestação de serviços de transporte ferroviário:
 
 a) Fornecimento de energia eléctrica para tracção nos termos previstos na legislação aplicável à actividade de distribuição e comercialização da mesma;
 
@@ -25,3 +25,5 @@ f) Prestação de socorro ferroviário que exceda as obrigações constantes do 
 4 - Se o gestor da infra-estrutura não prestar algum serviço adicional que lhe seja requerido deve envidar todos os esforços razoáveis para facilitar a prestação do mesmo por terceiros.
 
 5 - Pela prestação dos serviços adicionais o gestor da infra-estrutura ou outro prestador dos mesmos só poderá cobrar as tarifas ou preços que resultem das regras impostas pelo presente diploma e pelos regulamentos a que se refere o n.º 2 do artigo 52.º, nos casos previstos no artigo 55.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Pedidos de canais horários
 
-1 - Os candidatos apresentarão os seus pedidos de canais horários ao gestor da infra-estrutura até 12 meses antes da respectiva entrada em vigor.
+1 - Os candidatos apresentarão os seus pedidos de canais horários ao gestor da infra-estrutura desde 12 meses antes da respectiva entrada em vigor.
 
 2 - Um candidato que, nos termos do artigo 49.º, seja parte num acordo quadro deve apresentar o seu pedido nos termos desse acordo.
 
@@ -17,3 +17,5 @@
 8 - Esse gestor fica autorizado a actuar em nome do candidato para obter capacidade junto dos outros gestores de infra-estrutura competentes.
 
 9 - Os gestores da infra-estrutura garantirão que, relativamente à capacidade de infra-estrutura respeitante a mais de uma rede, os candidatos possam apresentar os seus pedidos directamente a uma organização conjunta criada pelos gestores da infra-estrutura.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

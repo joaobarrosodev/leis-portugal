@@ -16,7 +16,7 @@ e) Investimentos relevantes, nomeadamente com a aquisição de veículos, terren
 
 f) Encargos sobre o património da empresa;
 
-g) Plano de investimentos e respectivas fontes de financiamento, designadamente relativo ao material circulante;
+g) Plano de investimentos e respectivas fontes de financiamento, designadamente o relativo ao material circulante;
 
 h) Indicação dos estabelecimentos, instalações e restantes bens, pertencentes ou não à empresa requerente, afectos à actividade de prestação de serviços de transporte ferroviário;
 
@@ -41,3 +41,5 @@ o) Demonstração da forma como a empresa controla a aplicação de regras técn
 6 - Os custos decorrentes da aplicação do número anterior correm por conta do requerente.
 
 7 - Caso o pedido não seja instruído com todas as informações e documentos necessários, o INTF notificará o requerente para suprir a deficiência em prazo não superior a 30 dias úteis.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

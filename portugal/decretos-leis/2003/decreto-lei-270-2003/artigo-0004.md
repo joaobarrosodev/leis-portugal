@@ -12,10 +12,10 @@ d) O transporte ferroviário de passageiros realizado em território nacional, q
 
 2 - Constitui serviço concessionado, ficando sujeito a concessão ou delegação, nos termos previstos na lei, o serviço público de transporte ferroviário de passageiros no território nacional.
 
-3 - Podem ainda ser sujeitos a concessão ou delegação, nos termos previstos na lei, serviços de transporte de mercadorias quando se verifique os pressupostos constantes do n.º 4 do artigo 2.º da Lei n.º 10/90, de 17 de Março.
+3 - Podem ainda ser sujeitos a concessão ou delegação, nos termos previstos na lei, serviços de transporte de mercadorias quando se verifiquem os pressupostos constantes do n.º 4 do artigo 2.º da Lei n.º 10/90, de 17 de Março.
 
 4 - A prestação dos serviços referidos nas alíneas c) e d) será efectuada por empresas devidamente licenciadas para o efeito, estabelecidas em Portugal ou noutro Estado membro em cuja ordem jurídica sejam reconhecidos direitos idênticos às empresas nacionais.
 
 5 - As condições e limites da prestação dos serviços de transporte ferroviário de passageiros realizados em território nacional, que sejam meramente ocasionais, ou com fins exclusivamente turísticos ou históricos, serão definidos pelo INTF.
 
-> Nota: [Artigo 15.º, Decreto-Lei n.º 137-A/2009 - Diário da República n.º 112/2009, 1º Suplemento, Série I de 2009-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-a-2009-140549) Constituído como serviço concessionado o serviço público de transporte ferroviário de passageiros no território nacional prestado pela CP, E.P.E.
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

@@ -6,7 +6,7 @@
 
 2 - O n.º 4 do artigo 33.º dos Estatutos do INTF, aprovados pelo Decreto-Lei n.º 299-B/98, de 29 de Setembro, passa a ter a seguinte redacção:
 
-«4 - O despacho a que se refere a alínea b) do n.º 2 do presente artigo deve ser emitido anualmente e antecipadamente até ao dia 31 de Junho do ano anterior àquele em que vigorará, constando o valor da taxa calculada nos seus termos da proposta de orçamento apresentada pelo INTF para aprovação superior; na falta do mesmo será usada para efeitos de cálculo e devida uma taxa idêntica à fixada no ano imediatamente anterior, sem prejuízo da eventual emissão da referida portaria em momento posterior.»
+«4 - O despacho a que se refere a alínea b) do n.º 2 do presente artigo deve ser emitido anualmente e antecipadamente até ao dia 31 de Junho do ano anterior àquele em que vigorará, constando o valor da taxa calculada nos seus termos da proposta de orçamento apresentada pelo INTF para aprovação superior; na falta do mesmo será usada para efeitos de cálculo e devida uma taxa idêntica à fixada no ano imediatamente anterior, sem prejuízo da eventual emissão do referido despacho em momento posterior.»
 
 3 - O n.º 5 do artigo 33.º dos Estatutos do INTF, aprovados pelo Decreto-Lei n.º 299-B/98, de 29 de Setembro, passa a ter a seguinte redacção:
 
@@ -37,3 +37,5 @@ a) De cobrança de taxas e tarifas devidas pela utilização da infra-estrutura 
 a) As tarifas devidas pela utilização da infra-estrutura e outros proveitos resultantes do exercício da sua actividade e do aproveitamento da infra-estrutura, designadamente os resultantes de serviços e prestações acessórios e, bem assim, os emergentes do recurso aos meios previstos no Decreto-Lei n.º 269/92, de 28 de Novembro;
 
 ...»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

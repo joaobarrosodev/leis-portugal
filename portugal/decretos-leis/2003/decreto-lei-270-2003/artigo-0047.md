@@ -6,8 +6,10 @@
 
 3 - A aplicação da componente da tarifa a que se refere a alínea a) do n.º 2 do artigo 54.º fica suspensa sempre que o gestor da infra-estrutura não apresente um plano de reforço da capacidade, ou não o execute.
 
-4 - Sem prejuízo do disposto nos números anteriores, o gestor da infra-estrutura pode, mediante aprovação do INTF, continuar a aplicar essas componentes da tarifa quando:
+4 - Sem prejuízo do disposto nos números anteriores, o gestor da infra-estrutura pode, mediante aprovação do INTF, continuar a aplicar essa componente da tarifaquando:
 
 a) O plano de reforço da capacidade não puder ser realizado por circunstâncias fora do seu controlo;
 
 b) As opções disponíveis não forem económica ou financeiramente viáveis.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

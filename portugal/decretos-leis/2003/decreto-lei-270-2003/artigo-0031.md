@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Conteúdo
 
-1 - O directório da rede inclui um capítulo que enuncie as características da infra-estrutura à disposição dos operadores de transporte ferroviário, bem como as condições de acesso à mesma, contendo, nomeadamente:
+1 - O directório da rede inclui um capítulo que enuncia as características da infra-estrutura à disposição dos operadores de transporte ferroviário, bem como as condições de acesso à mesma, contendo, nomeadamente:
 
 a) Mapa da rede ferroviária com indicação do número de vias, as estações mais importantes e as distâncias quilométricas entre os principais pontos;
 
@@ -69,3 +69,5 @@ d) Promoção da concorrência no âmbito da prestação de serviços ferroviár
 4 - O directório da rede inclui, igualmente, um capítulo sobre os princípios de tarifação e o tarifário, do qual constarão todos os elementos relevantes do regime de tarifação, assim como informação suficientemente pormenorizada sobre as tarifas aplicáveis aos serviços por si prestados no termos da secção III do presente capítulo.
 
 5 - O capítulo previsto no número anterior apresentará, pormenorizadamente, a metodologia, as regras e, sendo o caso, as escalas utilizadas para a aplicação das tarifas previstas na secção VI do presente capítulo e informações sobre as alterações ao montante das tarifas já decididas ou previstas.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

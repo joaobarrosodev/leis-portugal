@@ -18,4 +18,6 @@
 
 9 - No quadro da cooperação referida no n.º 1, o gestor da infra-estrutura avaliará as necessidades e, se necessário, proporá e organizará canais horários internacionais que facilitem a exploração de composições de mercadorias sujeitas a pedidos pontuais.
 
-10 - O gestor da infra-estrutura disponibilizará aos candidatos os canais horários internacionais prestabelecidos.
+10 - O gestor da infra-estrutura disponibilizará aos candidatos canais horários internacionais preestabelecidos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

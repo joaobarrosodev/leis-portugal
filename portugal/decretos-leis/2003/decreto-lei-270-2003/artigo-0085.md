@@ -2,8 +2,12 @@
 
 1 - O gestor da infra-estrutura publicará, até dia 15 de Março de 2004, o directório da rede para o ano de 2005.
 
-2 - O directório da rede, o subsequente processo de repartição de capacidade e o capítulo sobre tarifação respeitarão o disposto no presente diploma, com as seguintes alterações:
+2 - O directório da rede e o subsequente processo de repartição respeitam o disposto no presente diploma, com as seguintes alterações:
 
 a) Os candidatos deverão efectuar os seus pedidos até ao dia 15 de Maio de 2004;
 
-b) O processo de elaboração do horário técnico, incluindo a audição dos candidatos, deverá estar concluído no dia 14 de Dezembro de 2004.
+b) O processo de elaboração do horário técnico, incluindo a audição dos candidatos, deverá estar concluído no dia 14 de Dezembro de 2004;
+
+c) É aplicado no cálculo das tarifas o regime transitório constante da secção III do capítulo IX do presente diploma, nos termos previstos em legislação especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 146/2004 - Diário da República n.º 141/2004, Série I-A de 2004-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2004-273176), em vigor a partir de 2004-06-18

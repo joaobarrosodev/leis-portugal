@@ -20,7 +20,7 @@ h) «Empresa de transporte ferroviário» uma empresa detentora de licença cuja
 
 i) «Gestor da infra-estrutura» a entidade responsável por assegurar a disponibilização da infra-estrutura e gerir a respectiva capacidade, assegurando a gestão dos sistemas de comando, controlo de circulação e segurança e assegurando ainda a renovação e manutenção da infra-estrutura e também a construção, instalação e readaptação desta;
 
-j) «Infra-estrutura ferroviária» o conjunto de todas as instalações fixas respeitantes às vias principais e de serviço e às estações necessárias à realização da circulação ferroviária, incluindo edifícios afectos ao serviço das infra-estruturas, bem como o conjunto dos elementos referidos na parte A do Regulamento n.º <a href="eurlex.asp?ano=1970&id=370R1108" title="Link para Regulamento da Comunidade Europeia">1108/70/CEE</a>;
+j) «Infra-estrutura ferroviária» o conjunto de todas as instalações fixas respeitantes às vias principais e de serviço e às estações necessárias à realização da circulação ferroviária, incluindo edifícios afectos ao serviço das infra-estruturas, bem como o conjunto dos elementos referidos na parte A do Regulamento n.º na parte A do anexo I no Regulamento n.º 1108/70/CE;
 
 l) «Licença» a autorização concedida a uma empresa, mediante a qual esta fica habilitada para o exercício da actividade de prestação de serviços de transporte ferroviário;
 
@@ -45,3 +45,5 @@ u) «Transporte combinado» o transporte no qual o camião, o reboque, o semi-re
 v) «Transporte regional» o transporte destinado a dar resposta às necessidades de uma região;
 
 x) «Transporte urbano e suburbano» o transporte destinado a dar resposta às necessidades de um centro urbano ou de uma aglomeração, bem como às necessidades de transporte entre esse centro ou essa aglomeração e os respectivos subúrbios.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02
