@@ -1,7 +1,5 @@
-###### ARTIGO 11.º — (Comissão de protecção)
+###### Artigo 11.º — (Comissão de protecção)
 
-1 - A comissão de protecção é constituída pelo director, pelo psicólogo, pelo curador do Tribunal de Menores do Funchal e por um representante da Secretaria Regional da Educação e Cultura.
+(Revogado.)
 
-2 - O representante da Secretaria Regional da Educação e Cultura é designado pelo respectivo Secretário Regional por períodos de dois anos, renováveis.
-
-3 - São aplicáveis as disposições dos artigos 92.º e 93.º da Organização Tutelar de Menores.
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), publicado em 1995-03-31.
