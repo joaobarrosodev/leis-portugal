@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-03-01 | Declaração de Rectificação n.º 1-A/2000 e mais 1 ato |
 | 2002-03-25 | Decreto-Lei n.º 61/2002 |
 | 2003-06-09 | Decreto-Lei n.º 107/2003 |
+| 2003-08-30 | Decreto-Lei n.º 357-A/2007 e mais 1 ato |
