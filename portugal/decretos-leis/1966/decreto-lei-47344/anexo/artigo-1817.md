@@ -6,6 +6,12 @@
 
 3. Se a acção se fundar em escrito no qual a pretensa mãe declare inequivocamente a maternidade, pode ser intentada nos seis meses posteriores à data em que o autor conheceu ou devia ter conhecido o conteúdo do escrito.
 
-4. Se o investigante for tratado como filho pela pretensa mãe, a acção pode ser proposta dentro do prazo de um ano, a contar da data em que cessar aquele tratamento.
+4 - Se o investigante for tratado como filho pela pretensa mãe, sem que tenha cessado voluntariamente esse tratamento, a acção pode ser proposta até um ano posterior à data da morte daquela; tendo cessado voluntariamente o tratamento como filho, a acção pode ser proposta dentro do prazo de um ano a contar da data em que o tratamento tiver cessado.
+
+5 - Se o investigante, sem que tenha cessado voluntariamente o tratamento como filho, falecer antes da pretensa mãe, a acção pode ser proposta até um ano posterior à data da morte daquele; tendo cessado voluntariamente o tratamento como filho antes da morte deste, é aplicável o disposto na segunda parte do número anterior.
+
+6 - Nos casos a que se referem os n.os 4 e 5 incumbe ao réu a prova da cessação voluntária do tratamento no ano anterior à propositura da acção.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/98 - Diário da República n.º 109/1998, Série I-A de 1998-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-1998-516740), em vigor a partir de 1998-05-13
 
 > Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-07-01
