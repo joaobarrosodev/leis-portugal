@@ -1,6 +1,19 @@
-**Directiva 2003/79/CE da Comissão, de 13 de Agosto de 2003, que altera a Directiva 91/414/CEE do Conselho com o objectivo de incluir a substância activa Coniothyrium minitans (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 205 de 14/08/2003 p. 0016 - 0018*
+2003L0079 — PT — 10.05.2004 — 001.001
 
-Directiva 2003/79/CE da Comissão
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0079:PT:NOT) [DIRECTIVA 2003/79/CE DA COMISSÃO de 13 de Agosto de 2003 que altera a Directiva 91/414/CEE do Conselho com o objectivo de incluir a substância activa Coniothyrium minitans (Texto relevante para efeitos do EEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0079:PT:NOT) (JO L 205, 14.8.2003, p.16)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0063:PT:NOT) | [Directiva 2004/63/CE da Comissão Texto relevante para efeitos do EEE de 26 de Abril de 2004](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0063:PT:NOT) | L 125 | 41 | 28.4.2004 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0079:PT:NOT)
+
+DIRECTIVA 2003/79/CE DA COMISSÃO
 
 de 13 de Agosto de 2003
 
@@ -12,11 +25,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado(1), com a última redacção que lhe foi dada pela Directiva 2003/70/CE da Comissão(2), e, nomeadamente, o n.o 1 do seu artigo 6.o,
+Tendo em conta a Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([1](http://publications.europa.eu/resource/cellar/e1622139-7a37-467e-aded-9d18e2377255.0018.02/DOC_1#E0001)), com a última redacção que lhe foi dada pela Directiva 2003/70/CE da Comissão ([2](http://publications.europa.eu/resource/cellar/e1622139-7a37-467e-aded-9d18e2377255.0018.02/DOC_1#E0002)), e, nomeadamente, o n.o 1 do seu artigo 6.o,
 
-Considerando o seguinte:
-
-(1) Em conformidade com o n.o 2 do artigo 6.o da Directiva 91/414/CEE, as autoridades alemãs receberam, em 10 de Setembro de 1997, um pedido da Prophyta GmbH (adiante designada por "requerente") com vista à inclusão da substância activa Coniothyrium minitans no anexo I da directiva. A Decisão 1998/676/CE da Comissão(3), alterada pela Decisão 2002/748/CE(4), confirmou a "conformidade" do processo, isto é, que este podia considerar-se satisfazer, em princípio, as exigências de dados e informações do anexo II e do anexo III da Directiva 91/414/CEE.
+(1) Em conformidade com o n.o 2 do artigo 6.o da Directiva 91/414/CEE, as autoridades alemãs receberam, em 10 de Setembro de 1997, um pedido da Prophyta GmbH (adiante designada por «requerente») com vista à inclusão da substância activa Coniothyrium minitans no anexo I da directiva. A Decisão 1998/676/CE da Comissão ([3](http://publications.europa.eu/resource/cellar/e1622139-7a37-467e-aded-9d18e2377255.0018.02/DOC_1#E0003)), alterada pela Decisão 2002/748/CE ([4](http://publications.europa.eu/resource/cellar/e1622139-7a37-467e-aded-9d18e2377255.0018.02/DOC_1#E0004)), confirmou a «conformidade» do processo, isto é, que este podia considerar-se satisfazer, em princípio, as exigências de dados e informações do anexo II e do anexo III da Directiva 91/414/CEE.
 
 (2) Os efeitos desta substância activa na saúde humana e no ambiente foram avaliados em conformidade com os nos 2 e 4 do artigo 6.o da Directiva 91/414/CEE, no que respeita às utilizações propostas pelo requerente. O Estado-Membro designado relator apresentou um projecto de relatório de avaliação da substância à Comissão em 13 de Março de 2000.
 
