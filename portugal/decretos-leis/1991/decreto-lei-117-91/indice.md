@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos
 
 ### Capítulo I — Firma, duração, sede e objecto
@@ -39,6 +41,8 @@
 [Artigo 5.º](anexo/artigo-0005.md)
 
 ### Capítulo III — Órgãos sociais
+
+[Artigo 6.º](anexo/artigo-0006.md)
 
 #### Secção I — Assembleia geral
 
@@ -77,3 +81,5 @@
 ### Capítulo V — Disposições finais
 
 [Artigo 20.º](anexo/artigo-0020.md)
+
+[Assinatura](anexo/assinatura.md)
