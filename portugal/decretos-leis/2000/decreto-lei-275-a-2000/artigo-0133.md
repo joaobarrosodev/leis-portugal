@@ -1,0 +1,21 @@
+###### Artigo 133.º — Especialista superior
+
+1 - A carreira de especialista superior compreende nove escalões.
+
+2 - Têm acesso ao escalão 9 os especialistas superiores do escalão 8 com três anos de permanência no escalão classificados de Muito bom e mediante realização de concurso de provas públicas, que consiste na apreciação e discussão:
+
+a) Do currículo profissional do candidato;
+
+b) De um trabalho versando um tema que estabeleça uma clara e nítida correlação com a função.
+
+3 - Têm acesso ao escalão 6 os especialistas superiores do escalão 5 com três anos de permanência no escalão classificados de Bom com distinção e mediante procedimento interno de selecção, que consiste na apreciação do currículo profissional.
+
+4 - O ingresso na carreira de especialista superior faz-se de entre indivíduos licenciados, aprovados em estágio, possuidores de carta de condução de veículos ligeiros, bem como de entre especialistas com, pelo menos, sete anos de serviço na carreira, habilitados com curso superior que não confira o grau de licenciatura, independentemente de realização de estágio, aprovados em acção de formação específica.
+
+5 - Para os efeitos do disposto no número anterior, são fixadas, em relação aos lugares a prover, as seguintes percentagens:
+
+a) Indivíduos habilitados com o grau de licenciatura - 75%;
+
+b) Especialistas - 25%.
+
+6 - Se, decorrido um concurso, o número de candidatos aprovados não preencher as percentagens fixadas no número anterior, os lugares sobrantes são distribuídos pelos outros candidatos aprovados.

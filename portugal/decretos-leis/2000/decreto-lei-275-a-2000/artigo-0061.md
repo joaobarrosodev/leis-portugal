@@ -1,0 +1,7 @@
+###### Artigo 61.º — Competência e articulação funcional
+
+1 - Aos departamentos de investigação criminal compete a prevenção, investigação criminal e coadjuvação das autoridades judiciárias na respectiva área territorial de intervenção ou excepcionalmente em resultado de despacho do director nacional.
+
+2 - As competências previstas nos artigos 30.º a 33.º que funcionalmente devam ser desenvolvidas na área territorial de intervenção dos departamentos de investigação criminal são orientadas e coordenadas pelos directores nacionais-adjuntos da direcção central respectiva, em articulação com o coordenador superior de investigação criminal ou o coordenador de investigação criminal do Departamento de Investigação Criminal, observando-se a disciplina fixada pelo director nacional.
+
+3 - Os coordenadores que chefiam departamentos de investigação criminal têm a competência conferida aos directores nacionais-adjuntos nas directorias.
