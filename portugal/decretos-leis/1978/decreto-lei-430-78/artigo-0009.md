@@ -4,6 +4,8 @@
 
 2 - Os bens reavaliados figurarão anualmente, a partir do exercício de 1979, inclusive, em mapas autónomos, do modelo n.º 7-A a que se refere a alínea c) do artigo 46.º do Código da Contribuição Industrial, com menção ao presente diploma na parte superior.
 
-3 - O cálculo do quociente referido no n.º 1 do artigo 6.º será justificado pelas empresas, devendo os contribuintes do grupo B da contribuição industrial juntar à declaração m/3 o balanço sintético, conforme o Plano Oficial de Contabilidade, do respectivo exercício.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 219/82 - Diário da República n.º 125/1982, Série I de 1982-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1982-391841), em vigor a partir de 1982-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 202/79 - Diário da República n.º 150/1979, Série I de 1979-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-1979-380356), em vigor a partir de 1979-07-07
