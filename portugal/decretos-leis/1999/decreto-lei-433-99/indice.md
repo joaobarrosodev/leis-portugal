@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Remissões](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO
 
 ## Título I — Disposições gerais
@@ -286,7 +288,7 @@
 
 [Artigo 99.º — Fundamentos da impugnação](anexo/artigo-0099.md)
 
-[Artigo 100.º — Dúvida sobre o facto tributário. Utilização de métodos indirectos](anexo/artigo-0100.md)
+[Artigo 100.º — Dúvidas sobre o facto tributário e utilização de métodos indirectos](anexo/artigo-0100.md)
 
 [Artigo 101.º — Arguição subsidiária de vícios](anexo/artigo-0101.md)
 
@@ -761,3 +763,7 @@
 [Artigo 290.º — Marcação do julgamento](anexo/artigo-0290.md)
 
 [Artigo 291.º — Ordem dos julgamentos](anexo/artigo-0291.md)
+
+[Artigo 292.º — Elaboração da conta](anexo/artigo-0292.md)
+
+[Artigo 293.º — Revisão da sentença](anexo/artigo-0293.md)
