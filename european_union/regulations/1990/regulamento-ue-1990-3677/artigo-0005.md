@@ -1,0 +1,3 @@
+###### Artigo 5º — Mecanismos específicos à exportação - Substâncias que constam do quadro II do anexo -
+
+A fim de completar o dispositivo de controlo do comércio internacional de substâncias inventariadas entre a Comunidade e países terceiros, o artigo 4º é aplicável mutatis mutandis às exportações das substâncias inventariadas constantes do quadro II do anexo, em todos os casos em que se revele que estas últimas se destinam, directa ou indirectamente, a um país que tenha comunicado à Comissão o desejo de ser previamente informado de qualquer expedição das referidas substâncias que lhe diga respeito por poderem servir para o fabrico ilícito de estupefacientes ou de substâncias psicotrópicas no seu território.
