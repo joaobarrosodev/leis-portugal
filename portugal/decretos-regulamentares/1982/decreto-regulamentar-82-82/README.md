@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-11-03 | Decreto Regulamentar n.º 82/82 |
+| 1985-06-29 | Decreto Regulamentar n.º 38/85 |
