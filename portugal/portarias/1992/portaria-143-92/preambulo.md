@@ -14,9 +14,11 @@ Manda o Governo, pelo Ministro do Planeamento e da Administração do Territóri
 
 a) O aviso a que se refere o artigo 8.º do [Decreto-Lei n.º 445/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1991-321486), de 20 de Novembro, deve obedecer às especificações definidas no anexo I;
 
-b) O aviso a que se refere o n.º 1 do artigo 9.º do [Decreto-Lei n.º 445/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1991-321486), de 20 de Novembro, deve obedecer as especificações definidas no anexo II;
+b) (Revogada.)
 
-c) O aviso a que se refere o n.º 2 do artigo 9.º do [Decreto-Lei n.º 445/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1991-321486), de 20 de Novembro, deve obedecer às especificações definidas no anexo III.
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1115-D/94](https://diariodarepublica.pt/dr/detalhe/portaria/1115-d-1994-664882), publicado em 1994-12-15.
 
 2.º Os avisos a que se referem as alíneas a) e b) do número anterior devem ter forma rectangular e dimensão não inferior a 0,8 m x 1,2 m.
 
