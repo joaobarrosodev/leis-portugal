@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-08-08 | Decreto-Lei n.º 179/2002 |
 | 2003-01-01 | Lei n.º 32-B/2002 |
 | 2003-07-03 | Decreto-Lei n.º 130/2003 |
+| 2004-01-01 | Lei n.º 107-B/2003 |
