@@ -52,6 +52,8 @@
 
 [Artigo 25.º](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DA APDL - ADMINISTRAÇÃO DOS PORTOS DO DOURO E LEIXÕES, S. A.
 
 ### Capítulo I — Denominação, duração, sede e objecto
