@@ -28,9 +28,11 @@ Ao curso aplica-se o Regulamento Geral do Curso de Licenciatura em Enfermagem, a
 
 Número máximo de alunos
 
-1 - O número máximo de novos alunos a admitir anualmente não pode exceder 60.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 120.
 
-2 - A frequência global do curso não pode exceder 240 alunos.
+2 - A frequência global do curso não pode exceder 480 alunos.
+
+> Alterado pelo/a [Portaria n.º 689/2003](https://diariodarepublica.pt/dr/detalhe/portaria/689-2003-651768), publicado em 2003-07-30.
 
 4.º
 
