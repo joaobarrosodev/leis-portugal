@@ -12,10 +12,12 @@ c) Reserva de disponibilidade imediata;
 
 d) Reserva geral.
 
-3 - A reserva de recrutamento é constituída pelos cidadãos que obtiverem o estatuto de objector de consciência, até à sua colocação efectiva.
+3 - A reserva de recrutamento é constituída pelos cidadãos que obtiveram o estatuto de objector de consciência e que aguardem, por período não superior a um ano, a sua colocação efectiva.
 
 4 - O serviço cívico efectivo normal compreende a prestação do serviço cívico desde a colocação até à passagem à reserva de disponibilidade imediata.
 
 5 - A reserva de disponibilidade imediata inicia-se com o fim da prestação do serviço cívico efectivo normal e termina quando se completarem seis anos sobre a passagem a esta situação, podendo os objectores de consciência, durante este período, ser convocados para a prestação do serviço cívico extraordinário, nos termos do artigo seguinte.
 
 6 - A reserva geral é constituída pelos objectores que transitarem da reserva de disponibilidade imediata e termina em 31 de Dezembro do ano em que completarem 35 anos de idade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 138/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/138-1999-532452), em vigor a partir de 1999-09-02

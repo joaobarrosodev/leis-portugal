@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Colocação](artigo-0011.md)
 
+[Artigo 11.º-A — Efeitos da não colocação](artigo-0011-a.md)
+
 [Artigo 12.º — Selecção e formação](artigo-0012.md)
 
 [Artigo 13.º — Mudança de colocação](artigo-0013.md)
