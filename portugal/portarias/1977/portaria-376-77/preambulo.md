@@ -22,13 +22,15 @@ Manda o Governo da República Portuguesa, pelos Ministros do Comércio e Turismo
 
 2. Aos adubos químicos mistos e químico-orgânicos sujeitos ao regime de preços declarados aplica-se, com as necessárias adaptações, o regime previsto nos n.os 2, 3 e 4 do artigo 4.º e artigos 5.º e 6.º do [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro.
 
-3.º Os preços máximos de venda ao consumidor dos adubos mencionados no n.º 1 são os constantes da lista anexa.
+3.º - (Revogado.)
 
-4.º Os preços máximos fixados referem-se a adubos destinados ao consumo no continente, colocados na estação de destino, quando transportados por caminho de ferro, ou nos depósitos dos revendedores, quando transportados por camionagem, e a adubos a consumir nos Açores e na Madeira, colocados sobre camião nos cais dos portos destes arquipélagos, quando expedidos do continente.
+4.º - (Revogado.)
 
-5.º Aos adubos referidos no n.º 1.º da presente portaria aplicam-se as disposições constantes dos n.os 3.º, 4.º, 5.º, 6.º e 7.º da [Portaria n.º 719/76](https://diariodarepublica.pt/dr/detalhe/portaria/719-1976-406878), de 27 de Novembro.
+5.º - (Revogado.)
 
-6.º As alterações aos preços agora fixados poderão ser feitas por simples despacho, de acordo com o disposto no n.º 3 do artigo 1.º do [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro.
+6.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 548/78](https://diariodarepublica.pt/dr/detalhe/portaria/548-1978-329810), publicado em 1978-09-14.
 
 7.º Fica revogada a [Portaria n.º 227/75](https://diariodarepublica.pt/dr/detalhe/portaria/227-1975-161692), de 4 de Abril.
 
