@@ -8,11 +8,15 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominadas «Herdade da Malhada», «Sítio das Noras» e outras, situadas na freguesia de Vaqueiros, concelho de Alcoutim, com uma área de 495,9280 ha.
 
-2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada à URBALGARVE - Imobiliária e Turismo, Lda., a exploração de uma zona de caça turística (processo n.º 349 da Direcção-Geral das Florestas).
+2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada à URBALGARVE II - Turismo e Construções, S. A., a exploração de uma zona de caça turística (processo n.º 349 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 345/99](https://diariodarepublica.pt/dr/detalhe/portaria/345-1999-322517), publicado em 1999-05-14.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 
-4.º Nesta zona de caça, a URBALGARVE - Imobiliária e Turismo, Lda., entidade responsável pela sua gestão, fica obrigada a cumprir e fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos processos e meios de caça respectivos.
+4.º Nesta zona de caça, a URBALGARVE II - Turismo e Construções, S. A., entidade responsável pela sua gestão, fica obrigada a cumprir e fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos processos e meios de caça respectivos.
+
+> Alterado pelo/a [Portaria n.º 345/99](https://diariodarepublica.pt/dr/detalhe/portaria/345-1999-322517), publicado em 1999-05-14.
 
 5.º A entidade concessionária fica obrigada a fazer cumprir as disposições legais e regulamentares do exercício da caça e bem assim as regras constantes do plano de ordenamento e exploração respectivo, sem prejuízo da responsabilidade pessoal dos infractores.
 
