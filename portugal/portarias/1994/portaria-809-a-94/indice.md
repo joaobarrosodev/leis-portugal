@@ -149,3 +149,5 @@
 [Artigo 53.º](regulamento-de-aplicacao-da-medida-de-infra-estruturas/artigo-0053.md)
 
 [Artigo 54.º](regulamento-de-aplicacao-da-medida-de-infra-estruturas/artigo-0054.md)
+
+[Artigo 55.º](regulamento-de-aplicacao-da-medida-de-infra-estruturas/artigo-0055.md)

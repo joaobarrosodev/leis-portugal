@@ -8,12 +8,12 @@ i) Grau de deficiência estrutural da região;
 
 ii) Potencial de desenvolvimento sócio-económico;
 
-iii) Existência de bases de planeamento;
+iii) Condicionantes à elaboração do projecto;
 
-iv) Acções que transitam do anterior QCA;
+iv) Complementaridade com outras acções;
 
-b) Planos de estruturação agrária:
+i) Grau de ruralidade;
 
-i) Potencial agrícola ou florestal da zona em estudo;
+iii) Complementaridade com outras acções.
 
-ii) Grau de deficiência estrutural.
+> Alterado pelo/a 1.º do/a [Portaria n.º 192/98 - Diário da República n.º 69/1998, Série I-B de 1998-03-23](https://diariodarepublica.pt/dr/detalhe/portaria/192-1998-196951), em vigor a partir de 1998-03-28
