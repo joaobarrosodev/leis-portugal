@@ -15,3 +15,5 @@
 [Capítulo III — Acompanhamento e avaliação](capitulo-iii.md)
 
 [Capítulo IV — Disposições finais e transitórias](capitulo-iv.md)
+
+[Assinatura](assinatura.md)
