@@ -7,23 +7,3 @@ Importa, portanto, adequar este regime às novas realidades, fixando um critéri
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-Artigo 1.º - 1 - As despesas comuns resultantes da exploração, pela Santa Casa da Misericórdia de Lisboa, dos jogos do Totobola, do Totoloto, da Lotaria Nacional, do JOKER e da Lotaria Instantânea são repartidas, respectivamente, na proporção das receitas anualmente arrecadadas em cada uma das modalidades de jogo.
-
-2 - À parte correspondente das despesas comuns calculadas nos termos do número anterior acrescem as despesas especificamente imputáveis a cada modalidade de jogo, constituindo a sua soma as respectivas despesas de exploração.
-
-Art. 2.º É revogada, na parte prejudicada pelo disposto no presente diploma, a alínea b) do n.º 2 do artigo 16.º do [Decreto-Lei n.º 84/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1985-546379), de 28 de Março, na redacção introduzida pelo [Decreto-Lei n.º 387/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1986-220896), de 17 de Novembro.
-
-Art. 3.º O presente diploma reporta os seus efeitos a 1 de Janeiro de 1995.
-
-Visto e aprovado em Conselho de Ministros de 9 de Fevereiro de 1995. - Aníbal António Cavaco Silva - Adalberto Paulo da Fonseca Mendo - José Bernardo Veloso Falcão e Cunha.
-
-Promulgado em 9 de Março de 1995.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 13 de Março de 1995.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
