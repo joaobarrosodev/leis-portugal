@@ -1,0 +1,31 @@
+## ANEXO — LINHAS DIRECTRIZES PARA A AVALIAÇÃO DOS ADITIVOS DESTINADOS À ALIMENTAÇÃO ANIMAL
+
+CONSIDERAÇÕES GERAIS
+
+As presentes linhas directrizes constituem um guia destinado à organização de processos sobre as substâncias e preparados susceptíveis de serem admitidos como aditivos nos alimentos para animais. Esses processos devem permitir avaliar os aditivos de acordo com o estado actual dos conhecimentos e assegurar que obedeçam aos princípios fundamentais impostos para a sua autorização, os quais são objecto do disposto no nº 2 do artigo 7º da Directiva 70/524/CEE do Conselho, de 23 de Novembro de 1970, relativa aos aditivos na alimentação para animais (1).
+
+Podem ser exigidos todos os estudos indicados nestas linhas directrizes e, se necessário, serão pedidas informações complementares. Regra geral, devem ser fornecidos os estudos destinados a estabelecer a identidade, as condições de utilização, as propriedades físico-químicas, os métodos de controlo e a eficácia do aditivo, bem como o seu metabolismo e os seus efeitos biológicos e toxicológicos nas espécies-alvo. Os estudos necessárias para a avalição dos riscos para a saúde humana e para o ambiente dependerão essencialmente da natureza do aditivo e das circunstâncias do seu emprego. A este respeito, não prevalecerá nenhuma regra restrita.
+
+Nem sempre seria justificável submeter os aditivos exclusivamente destinados à alimentação de animais de estimação a investigações sobre a toxicidade crónica e os efeitos de mutação genética e cancerígenos tão exaustivas como as aplicadas aos aditivos destinados a alimentos para animais de rendimento cujos produtos se destinam ao consumo humano. Para a determinação da toxicidade crónica é de modo geral suficiente proceder a estudos com a duração de um ano sobre as duas espécies-alvo ou uma espécie-alvo e ratazanas. Pode dispensar-se a investigação dos efeitos cancerígenos ou de mutação genética, quando nada indicar que possam surgir alterações resultantes da composição química ou não houver conhecimento de casos empiricamente observados na aplicação ou outras indicações nesse sentido. Pode igualmente dispensar-se a determinação de resíduos nos animais de estimação.
+
+O conhecimento do metabolismo do aditivo nos animais de rendimento, dos resíduos e da sua biodisponibilidade é essencial. Esse conhecimento deve permitir determinar, nomeadamente, a extensão dos estudos toxicológicos a levar a cabo em animais de laboratório, com vista à avaliação dos eventuais riscos para o consumidor. Essa avaliação não pode em nenhum caso basear-se em dados limitados aos efeitos directos do aditivo em animais de laboratório. Estes dados não podem fornecer informações específicas sobre os efeitos reais dos resíduos resultantes do metabolismo nas espécies a que o aditivo se destina.
+
+Qualquer pedido de autorização de um aditivo ou de uma nova utilização de um aditivo deve ser acompanhado de um constituído por relatórios pormenorizados apresentados pela ordem e segundo a numeração proposta nas linhas directrizes. A ausência no processo de qualquer dado previsto deve ser justificada. As publicações citadas como referência serão apensas ao processo. Os relatórios das experiências incluirão o plano e o número de referência da experiência, a descrição pormenorizada dos ensaios, os resultados e a sua análise bem como o nome, o endereço e a assinatura da pessoa responsável pelo estudo. O relatório deve ser acompanhado por uma declaração sobre a observância das boas práticas de laboratório assinada pelo respectivo responsável.
+
+A determinação das propriedades físico-químicas, toxicológicas e ecotoxicológicas será efectuada com o auxílio dos métodos fixados pela Directiva 84/449/CEE da Comissão, de 25 de Abril de 1984, que pela sexta vez adapta ao progresso técnico a Directiva 67/548/CEE do Conselho relativa à aproximação das disposições legislativas, rgulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas (2), ou com o auxílio de métodos internacionalmente reconhecidos nos meios científicos. A utilização de outros métodos deve ser justificada.
+
+Cada processo incluirá um resumo adequado. Os processos relativos a antibióticos, coccidiostáticos e outras substâncias medicamentosas, bem como aos factores de crescimento devem, além disso, ser necessariamente acompanhados de uma monografia conforme ao modelo que consta do capítulo V e que permita identificar e caracterizar o aditivo em causa nos termos do disposto no nº 1 do artigo 8º da Directiva 70/524/CEE relativa aos aditivos na alimentação para animais.
+
+Nestas linhas directrizes, o termo « aditivo » refere-se às substâncias activas ou aos preparados que contêm substâncias activas, no estado em que serão incorporadas nas pré-misturas e nos alimentos para animais.
+
+Qualquer modificação que intervenha no processo de fabrico ou na composição de um aditivo, no seu campo de aplicação ou nas suas condições de utilização deve ser oportunamente notificada à Comissão pelo Estado-membro que lhe enviou o processo. Pode exigir-se a apresentação de documentação adequada para uma nova avaliação. Estas exigências serão impostas, muito especialmente, nos casos de produtos obtidos a partir de microrganismos cujo património genético tenha sido alterado, ou de mutantes naturais.
+
+(1) JO nº L 270 de 14. 12. 1970, p. 1 e
+
+JO nº L 319 de 8. 12. 1984, p. 13.
+
+(2) JO no L 251 de 19. 9. 1984, p. 1.
+
+SUMÁRIO
+
+1.2 // CAPÍTULO I: // Resumo dos dados do processo. // CAPÍTULO II: // Identidade, características e condições de utilização do aditivo. Métodos de controlo. // CAPÍTULO III: // Estudos relativos à eficácia do aditivo // // 1. Estudos sobre o melhoramento da qualidade dos alimentos para animais; // // 2. Estudos sobre a influência exercida pelos aditivos nas produções de origem animal; // // 3. Estudos sobre a qualidade dos produtos de origem animal. // CAPÍTULO IV: // Estudos relativos à segurança de utilização do aditivo // // 1. Estudos sobre as espécies-alvo; // // 1.1. Estudos toxicológicos do aditivo; // // 1.2. Estudos microbiológicos do aditivo; // // 1.3. Estudo do metabolismo e dos resíduos da substância activa. // // 2. Estudos dos resíduos nas excreções. // // 3. Estudos em animais de laboratório. // CAPÍTULO V: // Modelo de monografia.
