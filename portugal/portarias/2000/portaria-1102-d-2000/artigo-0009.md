@@ -14,11 +14,13 @@ a) Utilizar nem ter a bordo qualquer outra arte, nomeadamente outro tipo de arma
 
 b) Calar e manter a bordo mais de 100 e 250 armadilhas, respectivamente, na pesca de camarão-branco-legítimo, e de navalheira e polvo.
 
-4 - A pesca de camarão-branco-legítimo, com as armadilhas referidas no n.º 1, só pode ser exercida:
+4 - A pesca do camarão-branco-legítimo, com as armadilhas referidas no n.º 1, só pode ser exercida:
 
 a) Por embarcações que não disponham cumulativamente de licenças de pesca para arrasto de vara ou «sombreiras»;
 
-b) Durante o período de 1 de Outubro a 31 de Março.
+b) Durante o período de 1 de Outubro a 30 de Abril, sem prejuízo de eventuais alterações caso imperativos de conservação dos recursos assim o determinem.
+
+> Alterado pelo/a [Portaria n.º 407/2004 - Diário da República n.º 95/2004, Série I-B de 2004-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/407-2004-223229), em vigor a partir de 2004-04-27
 
 > Alterado pelo/a [Portaria n.º 389/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/389-2002-303378), em vigor a partir de 2002-04-19
 

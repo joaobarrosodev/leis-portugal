@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-04-23 | Portaria n.º 419-A/2001 |
 | 2002-03-19 | Portaria n.º 280/2002 |
 | 2002-04-19 | Portaria n.º 389/2002 |
+| 2004-04-27 | Portaria n.º 407/2004 |
