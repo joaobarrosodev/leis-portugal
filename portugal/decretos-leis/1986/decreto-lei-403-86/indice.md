@@ -76,7 +76,7 @@
 
 [Artigo 26.º — Competência relativa às representações](anexo/artigo-0026.md)
 
-[Artigo 27.º — Mudança voluntária da sede de pessoa colectiva](anexo/artigo-0027.md)
+[Artigo 27.º — Mudança voluntária da sede ou do estabelecimento](anexo/artigo-0027.md)
 
 ### Capítulo III — Processo de registo
 
@@ -259,6 +259,14 @@
 [Artigo 112.º — Registos dependentes](anexo/artigo-0112.md)
 
 ### Capítulo VIII — Disposições diversas
+
+[Artigo 112.º-A — Legalização de livros](anexo/artigo-0112-a.md)
+
+[Artigo 112.º-B — Nomeação de auditores e de revisores oficiais de contas](anexo/artigo-0112-b.md)
+
+### Capítulo IX — Disposições diversas
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 216/94 - Diário da República n.º 192/1994, Série I-A de 1994-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1994-218347), em vigor a partir de 1994-08-25
 
 [Artigo 113.º — Modelos oficiais](anexo/artigo-0113.md)
 
