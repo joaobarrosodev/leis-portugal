@@ -1,3 +1,5 @@
 ###### Artigo 6.º — (Títulos da dívida pública)
 
-Não são considerados proveitos ou ganhos para efeitos da tributação em contribuição industrial os rendimentos de títulos da dívida pública na parte não excedente a 20000000$00 anuais.
+Os rendimentos de quaisquer títulos da dívida pública auferidos pelo Banco de Portugal não constituem proveitos ou ganhos para efeitos de tributação em contribuição industrial.
+
+> Alterado pelo/a [Decreto-Lei n.º 182/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1986-228219), publicado em 1986-07-10.
