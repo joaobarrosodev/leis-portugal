@@ -14,7 +14,9 @@ Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
 1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas a aprontar, sustentar e empregar as forças que constituirão a participação militar portuguesa nas operações da OTAN relativas ao Kosovo.
 
-2.º A participação portuguesa será constituída por três aviões F-16 e um efectivo de 53 elementos da Força Aérea Portuguesa, em teatro de operações, além dos necessários voos de sustentação.
+2.º A participação portuguesa é constituída por três aeronaves F-16, ficando mais uma pronta em território nacional, e um efectivo de 59 elementos da Força Aérea, que poderá vir a ser aumentado até um máximo de 65 elementos, sendo extensiva a outros meios que, pela natureza da sua participação em forças NATO constituídas (STANAVFORLANT), tenham de permanecer naquela área a partir de 25 de Maio de 1999.
+
+> Alterado pelo/a [Portaria n.º 476/99](https://diariodarepublica.pt/dr/detalhe/portaria/476-1999-392587), publicado em 1999-06-29.
 
 3.º As referidas forças serão colocadas na dependência do Comando Operacional do Chefe do Estado-Maior-General das Forças Armadas e sob controlo do Comando das Forças Aliadas na Europa (SACEUR).
 
