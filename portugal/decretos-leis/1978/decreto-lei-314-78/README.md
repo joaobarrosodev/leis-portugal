@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1978-12-14 | Declaração |
 | 1979-02-07 | Declaração |
 | 1993-08-22 | Decreto-Lei n.º 185/93 |
+| 1995-03-20 | Decreto-Lei n.º 48/95 |

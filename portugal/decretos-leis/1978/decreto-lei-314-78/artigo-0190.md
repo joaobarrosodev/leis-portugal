@@ -9,3 +9,5 @@
 4 - O procedimento criminal não obsta a que se requeira no tribunal competente execução destinada a obter o pagamento.
 
 5 - O disposto neste artigo e no anterior é aplicável qualquer que seja o processo em que tenha sido fixada a obrigação alimentícia.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/95 - Diário da República n.º 63/1995, Série I-A de 1995-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1995-185720), em vigor a partir de 1995-03-20
