@@ -60,9 +60,41 @@ Direcção Regional de Agricultura da Beira Litoral
 
 Concelhos de Coimbra, Condeixa-a-Nova, Penela, Pombal, Ansião, Alvaiázere, Soure, Miranda do Corvo e Lousã.
 
+Carregal do Sal;
+
+Nelas;
+
+Mangualde;
+
+Viseu;
+
+Tondela.
+
+> Aditado pelo/a [Portaria n.º 203/93](https://diariodarepublica.pt/dr/detalhe/portaria/203-1993-656416), publicado em 1993-02-18.
+
 Direcção Regional de Agricultura da Beira Interior
 
 Concelhos de Idanha-a-Nova, Castelo Branco, Vila Velha de Ródão, Penamacor, Fundão, Figueira de Castelo Rodrigo, Covilhã, Proença-a-Nova, Guarda, Pinhel, Celorico da Beira, Fornos de Algodres, Sabugal e Trancoso.
+
+Sertã;
+
+Mação;
+
+Oleiros;
+
+Meda;
+
+Seia;
+
+Vila de Rei;
+
+Belmonte;
+
+Gouveia;
+
+Almeida.
+
+> Aditado pelo/a [Portaria n.º 1108/93](https://diariodarepublica.pt/dr/detalhe/portaria/1108-1993-666566), publicado em 1993-11-02.
 
 Direcção Regional de Agricultura do Ribatejo e Oeste
 

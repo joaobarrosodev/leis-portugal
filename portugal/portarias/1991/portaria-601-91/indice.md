@@ -10,4 +10,6 @@
 
 [SECÇÃO IV — Mecanização das operações culturais](seccao-iv.md)
 
+[SECÇÃO IV-A — Implementação de regiões demarcadas](seccao-iv-a.md)
+
 [SECÇÃO V — Disposições gerais finais](seccao-v.md)
