@@ -1,4 +1,4 @@
-###### Artigo 6º
+###### Artigo 6
 
 1. Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva o mais tardar de 18 de Julho de 1996. Do facto informarão imediatamente a Comissão.
 

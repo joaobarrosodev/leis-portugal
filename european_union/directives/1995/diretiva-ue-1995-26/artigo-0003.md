@@ -1,13 +1,11 @@
-###### Artigo 3º
+###### Artigo 3
 
-1. Ao artigo 8º da Directiva 73/239/CEE e ao artigo 8º da Directiva 79/267/CEE, é aditada a seguinte disposição:
+1. Ao artigo 8.o da Directiva 73/239/CEE[►M2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0083:PT:NOT) ————— ◄, é aditada a seguinte disposição:
 
-«1a. Os Estados-membros exigirão que a administração central das empresas de seguros se situe no mesmo Estado-membro que a respectiva sede estatutária.».
+«1a. Os Estados-membros exigirão que a administração central das empresas de seguros se situe no mesmo Estado-membro que a respectiva sede estatutária.»
 
-2. Ao artigo 3º da Directiva 77/780/CEE, é aditado o seguinte número:
+.
 
-«2a. Os Estados-membros exigirão:
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000L0012:PT:NOT) —————
 
-- que a administração central das instituições de crédito que sejam pessoas colectivas e que, nos termos do respectivo direito nacional, tenham uma sede estatutária, se situe no mesmo Estado-membro que a respectiva sede estatutária,
-
-- que a administração central das demais instituições de crédito se situe no Estado-membro que tiver emitido a autorização e no qual estas operem de forma efectiva.»
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31995L0026:PT:NOT)
