@@ -7,3 +7,5 @@
 a) Aos accionistas com mais de 20% do capital das sociedades gestoras;
 
 b) Aos que exerçam funções consultivas, técnicas ou de chefia nas mesmas sociedades gestoras.
+
+> Revogado pelo/a Artigo único do/a [Decreto-Lei n.º 99/98 - Diário da República n.º 93/1998, Série I-A de 1998-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1998-175779), em vigor a partir de 1998-04-26
