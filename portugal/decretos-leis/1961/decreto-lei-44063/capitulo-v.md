@@ -48,7 +48,13 @@ Art. 64.º - 1. O Ministro da Justiça pode determinar que os livros e impressos
 
 2. No caso previsto no número anterior os livros serão legalizados na Direcção-Geral dos Registos e do Notariado, nos termos estabelecidos no artigo 40.º do Código do Notariado.
 
-Art. 65.º O prazo previsto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 42644](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42644-1959-438927), de 14 de Novembro de 1959, pode ser prorrogado por despacho do Ministro da Justiça.
+3. O saldo líquido do produto da venda dos livros e impressos, bem como das taxas de reembolso de fotocópias a cargo do Cofre dos Conservadores, Notários e Funcionários de Justiça, constitui receita do Serviço Social, criado pelo [Decreto-Lei n.º 47210](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47210-1966-480172), de 22 de Setembro de 1966.
+
+> Aditado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
+
+Art. 65.º Em caso de alteração da composição de algum dos quadros do pessoal auxiliar, os novos lugares que venham a ser criados podem ser preenchidos, em primeiro provimento, independentemente de concurso, por funcionários da respectiva repartição que reúnam os requisitos legais, mediante proposta do director-geral.
+
+> Alterado pelo/a [Decreto-Lei n.º 530/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/530-1972-685465), publicado em 1972-12-20.
 
 Art. 66.º Os lugares de chefe de secção da Direcção-Geral dos Registos e do Notariado são providos, por livre escolha do Ministro, entre os primeiros-oficiais do respectivo quadro, com mais de três anos de bom e efectivo serviço, ou entre licenciados em Direito de comprovada competência.
 

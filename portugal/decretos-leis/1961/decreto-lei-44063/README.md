@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-11-28 | Decreto-Lei n.º 44063 |
+| 1972-12-20 | Decreto-Lei n.º 15/70 e mais 1 ato |
