@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-07-25 | Portaria n.º 586/90 |
 | 1992-06-01 | Portaria n.º 448-A/92 |
+| 1992-06-30 | Portaria n.º 622/92 |
