@@ -3,3 +3,5 @@
 1 - Quem tiver inteligências com governo de Estado estrangeiro, com partido, associação, instituição ou grupo estrangeiro, ou com algum agente seu, com intenção de promover ou provocar guerra ou acção armada contra Portugal, é punido com pena de prisão de 5 a 15 anos.
 
 2 - Se à conduta descrita no número anterior se não seguir o efeito nele previsto, o agente é punido com pena de prisão de 3 a 10 anos.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 100/2003 - Diário da República n.º 265/2003, Série I-A de 2003-11-15](https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475), em vigor a partir de 2004-09-14

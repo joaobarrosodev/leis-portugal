@@ -610,6 +610,8 @@
 
 [Artigo 230.º — Perturbação de arrematações](codigo-penal/artigo-0230.md)
 
+[Artigo 229.º-A — Agravação](codigo-penal/artigo-0229-a.md)
+
 [Artigo 231.º — Receptação](codigo-penal/artigo-0231.md)
 
 [Artigo 232.º — Auxílio material](codigo-penal/artigo-0232.md)
@@ -959,6 +961,8 @@
 [Artigo 367.º — Favorecimento pessoal](codigo-penal/artigo-0367.md)
 
 [Artigo 368.º — Favorecimento pessoal praticado por funcionário](codigo-penal/artigo-0368.md)
+
+[Artigo 368.º-A — Branqueamento](codigo-penal/artigo-0368-a.md)
 
 [Artigo 369.º — Denegação de justiça e prevaricação](codigo-penal/artigo-0369.md)
 

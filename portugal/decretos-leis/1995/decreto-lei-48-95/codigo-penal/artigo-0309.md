@@ -5,3 +5,5 @@
 2 - Se, antes das hostilidades ou da declaração de guerra, o agente estiver ao serviço de Estado inimigo com autorização do Governo Português, a pena pode ser especialmente atenuada.
 
 3 - Não é punível quem, estando em território de Estado inimigo antes da declaração de guerra ou das hostilidades, for forçado pelas leis militares desse Estado a tomar armas debaixo de bandeira estrangeira contra Portugal.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 100/2003 - Diário da República n.º 265/2003, Série I-A de 2003-11-15](https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475), em vigor a partir de 2004-09-14
