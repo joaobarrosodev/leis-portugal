@@ -14,4 +14,6 @@ e) Orientar e gerir a verificação dos processos e documentos respeitantes à g
 
 f) Executar todas as demais tarefas que decorram do normal desempenho das suas funções.
 
-2 - Na dependência da DGF funciona a Repartição de Controlo Orçamental e Financeiro (RCOF).
+2 - Na dependência da DGF funciona o Departamento de Controlo Orçamental e Financeiro (DCOF).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2000/M - Diário da República n.º 68/2000, Série I-B de 2000-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2000-515270), em vigor a partir de 2000-03-22

@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Atribuições
 
-1 - À RSA compete, nomeadamente:
+1 - Ao DSA compete, nomeadamente:
 
 a) Coordenar e orientar todas as funções administrativas da DRFP, de modo a assegurar uma maior funcionalidade dos serviços;
 
@@ -24,8 +24,10 @@ j) Coordenar os serviços de reprografia;
 
 l) Executar todas as demais funções que no âmbito da sua área de intervenção decorram do normal desempenho das suas funções
 
-2 - A RSA integra duas secções:
+2 - O DSA integra duas secções:
 
 a) Secção de Expediente Geral (SEG);
 
 b) Secção de Documentação e Arquivo (SDA).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2000/M - Diário da República n.º 68/2000, Série I-B de 2000-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2000-515270), em vigor a partir de 2000-03-22

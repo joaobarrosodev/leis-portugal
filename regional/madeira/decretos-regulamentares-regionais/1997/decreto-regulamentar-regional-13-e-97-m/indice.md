@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ORGÂNICA DA DIRECÇÃO REGIONAL DE FORMAÇÃO PROFISSIONAL
 
 ### Capítulo I — Natureza e atribuições
@@ -16,6 +18,8 @@
 
 ### Capítulo II — Órgãos e serviços
 
+[Artigo 3.º — Estrutura](anexo/artigo-0003.md)
+
 #### Secção I — Conselho administrativo
 
 [Artigo 4.º — Atribuições](anexo/artigo-0004.md)
@@ -25,6 +29,8 @@
 [Artigo 5.º — Natureza e atribuições](anexo/artigo-0005.md)
 
 #### Secção III — Direcção de Serviços de Formação Profissional
+
+[Artigo 6.º — Atribuições](anexo/artigo-0006.md)
 
 ##### Subsecção I — Divisão de Formação
 
@@ -39,6 +45,8 @@
 [Artigo 9.º — Atribuições](anexo/artigo-0009.md)
 
 #### Secção IV — Direcção de Serviços do Fundo Social Europeu
+
+[Artigo 10.º — Atribuições](anexo/artigo-0010.md)
 
 ##### Subsecção I — Divisão de Análise Técnica e Pedagógica
 
@@ -58,6 +66,8 @@
 
 #### Secção V — Direcção de Serviços Administrativos, Financeiros e Património
 
+[Artigo 15.º — Atribuições](anexo/artigo-0015.md)
+
 ##### Subsecção I — Divisão de Gestão de Recursos Humanos
 
 [Artigo 16.º — Atribuições](anexo/artigo-0016.md)
@@ -66,7 +76,7 @@
 
 [Artigo 17.º — Atribuições](anexo/artigo-0017.md)
 
-[Artigo 18.º — Repartição de Controlo Orçamental e Financeiro](anexo/artigo-0018.md)
+[Artigo 18.º — Departamento de Controlo Orçamental e Financeiro](anexo/artigo-0018.md)
 
 ##### Subsecção III — Divisão de Aprovisionamento e Património
 
@@ -81,6 +91,8 @@
 [Artigo 21.º — Quadros de pessoal](anexo/artigo-0021.md)
 
 [Artigo 22.º — Transição de pessoal](anexo/artigo-0022.md)
+
+[Artigo 22.º-A — Regras de transição a chefes de departamento](anexo/artigo-0022-a.md)
 
 [Artigo 23.º — Concursos e estágios pendentes](anexo/artigo-0023.md)
 

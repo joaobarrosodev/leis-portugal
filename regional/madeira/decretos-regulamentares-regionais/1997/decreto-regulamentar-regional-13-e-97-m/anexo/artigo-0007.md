@@ -25,3 +25,7 @@ j) Coordenar e gerir os meios à sua disposição tendo em vista a gestão e o f
 l) Promover e executar os programas dos cursos de aprendizagem e os respectivos instrumentos complementares de acordo com as orientações a nível nacional, tendo em conta as especificidades da Região;
 
 m) Assegurar, em articulação com a DIOP, acções de aconselhamento vocacional nas acções de formação.
+
+2 - Na dependência da DF funciona a Secção de Apoio Logístico (SAL).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2000/M - Diário da República n.º 68/2000, Série I-B de 2000-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2000-515270), em vigor a partir de 2000-03-22
