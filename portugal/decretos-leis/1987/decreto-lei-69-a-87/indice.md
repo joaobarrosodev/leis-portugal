@@ -25,3 +25,5 @@
 [Artigo 11.º — Disposições gerais e transitórias](artigo-0011.md)
 
 [Artigo 12.º — Produção de efeitos e revogação de disposições anteriores](artigo-0012.md)
+
+[Assinatura](assinatura.md)
