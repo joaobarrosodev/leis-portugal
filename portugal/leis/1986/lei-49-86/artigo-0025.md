@@ -11,3 +11,5 @@
 5 - Serão inscritas em rubrica própria no orçamento dos respectivos ministérios as dotações para fins de divulgação legalmente admitidos.
 
 > Nota: [Acórdão n.º 461/87 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/acordao/461-1988-283372) Declara, com força obrigatória geral, a inconstitucionalidade do artigo 25.º, n.º 4, por violação dos princípios emergentes dos artigos 114.º, n.º 1, e 185.º da Constituição da República Portuguesa.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão n.º 461/87 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/acordao/461-1988-283372), produz efeitos a partir de 1987-01-01

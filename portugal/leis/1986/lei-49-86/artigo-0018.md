@@ -9,3 +9,5 @@
 4 - O Tribunal de Contas apreciará a legalidade de todas as despesas autorizadas e pagas pelo Gabinete de Gestão Financeira do Ministério da Justiça, bem como a eficiência da respectiva gestão económica, financeira e patrimonial.
 
 > Nota: [Acórdão n.º 461/87 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/acordao/461-1988-283372) Declara, com força obrigatória geral, a inconstitucionalidade do artigo 18.º, n.º 4, na parte em que atribui ao Tribunal de Contas competência para apreciar a eficiência da gestão económica, financeira e patrimonial do Gabinete de Gestão Financeira do Ministério da Justiça, por violação do artigo 219.º, conjugado com o artigo 113.º, n.º 2, da Constituição da República Portuguesa.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão n.º 461/87 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/acordao/461-1988-283372), produz efeitos a partir de 1987-01-01

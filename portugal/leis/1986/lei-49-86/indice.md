@@ -193,3 +193,7 @@
 [Artigo 89.º — Fases de serviço docente](artigo-0089.md)
 
 [Artigo 90.º — Entrada em vigor](artigo-0090.md)
+
+[Assinatura](assinatura.md)
+
+[Do MAPA I ao MAPA VII](do-mapa-i-ao-mapa-vii/anexo.md)

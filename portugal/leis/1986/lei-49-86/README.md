@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-12-31 | Lei n.º 49/86 |
+| 1988-01-31 | Lei n.º 2/88 |
