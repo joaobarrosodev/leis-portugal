@@ -6,6 +6,8 @@ Nestes termos, ao abrigo do disposto no n.º 3 do artigo 8.º do [Despacho Norma
 
 1 - O limite máximo da intervenção das sociedades de capital de risco, em resultado das acções referidas no n.º 1 do artigo 8.º do Regime de Apoio à Dinamização do Capital de Risco, não poderá ultrapassar um terço do capital das empresas participadas.
 
-2 - Os investimentos superiores a 50000 contos, sempre que promovidos por sociedades de capital de risco que não sejam maioritariamente privadas, devem ser efectuados em consórcio.
+2 - Os investimentos superiores a 150000 contos, sempre que promovidos por sociedades de capital de risco que não sejam maioritariamente privadas, devem ser efectuados em consórcio.
+
+> Alterado pelo/a [Despacho Normativo n.º 43/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1998-475098), publicado em 1998-06-15.
 
 Ministério da Indústria e Energia, 11 de Julho de 1994. - O Ministro da Indútria e Energia, Luís Fernando Mira Amaral.
