@@ -14,11 +14,9 @@ Criação
 
 2 - O curso a que se refere o n.º 1 poderá ser ministrado em Idanha-a-Nova.
 
-2.º
+2.º - (Revogado.)
 
-Plano de estudos
-
-O plano de estudos do curso de bacharelato a que se refere o n.º 1.º é o cosntante do anexo à presente portaria.
+> Alterado pelo/a [Portaria n.º 1468/95](https://diariodarepublica.pt/dr/detalhe/portaria/1468-1995-644081), publicado em 1995-12-20.
 
 3.º
 
