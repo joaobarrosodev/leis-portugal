@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-02-23 | Decreto do Presidente da República n.º 5/2002 |
+| 2002-04-04 | Declaração de Rectificação n.º 16/2002 |
