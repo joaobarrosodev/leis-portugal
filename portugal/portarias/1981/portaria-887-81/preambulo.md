@@ -30,15 +30,23 @@ A área científica do curso é a de Estudos Anglo-Portugueses.
 
 1 - São áreas obrigatórias:
 
-a) Estudos Anglo-Portugueses;
+a) Estudos Anglo-Portugueses/Estudos Anglo-Americanos;
 
-Análise das Fontes e Crítica Literária.
+b) Análise das Fontes e Crítica Literária.
+
+> Alterado pelo/a [Portaria n.º 838/89](https://diariodarepublica.pt/dr/detalhe/portaria/838-1989-547642), publicado em 1989-09-22.
 
 2 - São áreas opcionais:
 
 a) Literatura Portuguesa;
 
-b) Literatura Inglesa.
+b) Literatura de Expressão Inglesa;
+
+c) Culturas de Expressão Inglesa;
+
+d) Culturas de Expressão Portuguesa.
+
+> Alterado pelo/a [Portaria n.º 838/89](https://diariodarepublica.pt/dr/detalhe/portaria/838-1989-547642), publicado em 1989-09-22.
 
 5.º
 
@@ -50,21 +58,23 @@ A duração normal do curso é de dois anos lectivos.
 
 (Unidades de crédito)
 
-As unidades de crédito necessárias à obtenção do curso distribuem-se da seguinte forma:
+I - Áreas obrigatórias:
 
-I) Áreas obrigatórias:
-
-a) Estudos Anglo-Portugueses ... 8
+a) Estudos Anglo-Portugueses/Estudos Anglo-Americanos ... 8
 
 b) Análise das Fontes e Crítica Literária ... 4
 
-II):
+II - Áreas opcionais:
 
 a) Literatura Portuguesa ... 4
 
-b) Literatura Inglesa ... 4
+b) Literatura de Expressão Inglesa ... 4
 
-Total ... 16
+c) Culturas de Expressão Inglesa ... 4
+
+d) Culturas de Expressão Portuguesa ... 4
+
+> Alterado pelo/a [Portaria n.º 838/89](https://diariodarepublica.pt/dr/detalhe/portaria/838-1989-547642), publicado em 1989-09-22.
 
 7.º
 
