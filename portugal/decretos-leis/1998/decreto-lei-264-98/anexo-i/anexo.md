@@ -32,35 +32,47 @@ Aos combustíveis vendidos em sistema fechado (por exemplo, botijas de gás liqu
 
 2 - Creosoto:
 
-2.1 - É proibida a utilização no tratamento da madeira das substâncias constantes do n.º 4 do anexo II, bem como das preparações que as incorporem, desde que contenham:
+2.1 - É proibida a utilização no tratamento da madeira das substâncias constantes no n.º 4 do anexo II, bem como das preparações que as incorporem, desde que contenham:
 
-a) Benzo-a-pireno numa concentração superior a 0,005% em peso; ou
+a) Benzo-a-pireno numa concentração superior a 0,005% em massa; e
 
-b) Fenóis extraíveis com água numa concentração superior a 3% em peso ou a) e b) simultaneamente.
+b) Fenóis extraíveis com água numa concentração superior a 3% em massa.
 
 2.2 - É proibida a comercialização da madeira tratada com as substâncias e preparações referidas no número anterior, exceptuando-se as situações previstas nos números seguintes.
 
-2.3 - Sem prejuízo do estabelecido no n.º 2.1, as substâncias e preparações ali referidas podem ser utilizadas no tratamento da madeira em instalações industriais caso contenham:
+2.3 - Sem prejuízo do estabelecido no n.º 2.1, as substâncias e preparações ali referidas podem ser utilizadas no tratamento da madeira em instalações industriais ou por profissionais para novo tratamento in situ caso contenham:
 
-a) Benzo-a-pireno numa concentração inferior a 0,05% em peso; e
+a) Benzo-a-pireno numa concentração inferior a 0,005% em massa; e
 
-b) Fenóis extraíveis com água numa concentração inferior a 3% em peso.
+b) Fenóis extraíveis com água numa concentração inferior a 3% em massa.
 
-2.4 - As substâncias e preparações referidas no número anterior só podem ser comercializadas em embalagens de capacidade igual ou superior a 200 l e não podem ser vendidas ao público em geral.
+2.4 - As substâncias e preparações referidas no número anterior só podem ser comercializadas em embalagens de capacidade igual ou superior a 20 l e não podem ser vendidas ao público em geral.
 
-2.5 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem e rotulagem de substâncias e preparações perigosas, as embalagens das substâncias e preparações referidas no n.º 2.3 devem conter, de forma legível e indelével, a expressão: «Utilização reservada a instalações industriais.»
+2.5 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem e rotulagem de substâncias e preparações perigosas, as embalagens das substâncias e preparações referidas no n.º 2.3 devem conter, de forma legível e indelével, a expressão: 'Para utilização exclusiva em instalações industriais ou tratamento por profissionais.'
 
-2.6 - A madeira tratada segundo os processos definidos no n.º 2.3 e colocada no mercado pela primeira vez apenas é autorizada a sua utilização profissional e industrial, nomeadamente nos caminhos de ferro, no transporte de energia eléctrica e telecomunicações, em vedações, em instalações portuárias e em vias fluviais.
+2.6 - Para a madeira tratada segundo os processos definidos no n.º 2.3 e colocada no mercado pela primeira vez ou tratada de novo in situ apenas é autorizada a sua utilização profissional e industrial, nomeadamente nos caminhos de ferro, no transporte de energia eléctrica e telecomunicações, em vedações, para fins agrícolas (por exemplo, tutores de árvores), em instalações portuárias e em vias fluviais.
 
-2.7 - O disposto no n.º 2.2 não se aplica à madeira antiga tratada e comercializada em segunda mão.
+2.7 - O disposto no n.º 2.2 não se aplica à madeira antiga tratada e comercializada em segunda mão para reutilização.
 
 2.8 - No entanto, a madeira tratada, colocada pela primeira vez no mercado ou comercializada em segunda mão, não pode ser utilizada:
 
-No interior de edifícios, para fins decorativos ou não, seja qual for a sua finalidade (habitação, trabalho; lazer);
+No interior de edifícios, seja qual for a sua finalidade;
 
-No fabrico de recipientes destinados a culturas, no seu eventual retratamento, nem no fabrico de embalagens que possam entrar em contacto com outros materiais susceptíveis de contaminar produtos em bruto, intermédios e ou acabados destinados à alimentação humana e ou animal e no seu eventual retratamento;
+Em brinquedos;
 
-Em campos de jogos e outros lugares públicos de lazer ao ar livre nem em circunstâncias onde haja risco de poderem entrar em contacto com a pele.
+Em áreas de recreio;
+
+Em parques, jardins e outros lugares públicos de recreação e lazer onde haja risco de contacto frequente com a pele;
+
+No fabrico de mobiliário de jardim, por exemplo, mesas de piquenique;
+
+No fabrico e em qualquer reprocessamento de:
+
+Recipientes destinados a culturas;
+
+Embalagens que possam entrar em contacto com produtos em bruto, intermédios e ou acabados destinados à alimentação humana e ou animal;
+
+Outros materiais susceptíveis de contaminar os produtos supramencionados.
 
 3 - Solventes clorados:
 
@@ -78,11 +90,7 @@ b) Cosméticos.
 
 4.1 - É proibida a utilização do hexacloroetano (HCE), constante no n.º 6 do anexo II, na produção ou na transformação de metais não ferrosos.
 
-4.2 - Sem prejuízo do disposto no n.º 4.1, é permitida a utilização do hexacloroetano:
-
-Nas fundições de alumínio que consumam, em média, menos de 1,5 kg de HCE por dia;
-
-Na fase de refinação do grão do processo de produção das ligas de magnésio AZ 81, AZ 91 e AZ 92.
+4.2 - Eliminado.
 
 5 - Substâncias ou preparações líquidas perigosas usadas em objectos decorativos, máscaras e partidas e jogos.
 
@@ -193,6 +201,8 @@ b) Noutros edifícios, em casos de urgência.
 8.7 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem e rotulagem de substâncias e preparações perigosas, as embalagens das substâncias e preparações referidas no n.º 8.6 devem conter, de forma legível e indelével, a expressão:
 
 'Reservado aos utilizadores industriais e profissionais.'
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 238/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2002-424729), em vigor a partir de 2002-11-06, produz efeitos a partir de 2003-06-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 256/2000 - Diário da República n.º 240/2000, Série I-A de 2000-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-2000-532459), em vigor a partir de 2000-10-18
 
