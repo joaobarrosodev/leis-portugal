@@ -60,6 +60,10 @@ b) O respeito pelo primado da formação científica e pedagógica em administra
 
 c) A predominância da componente de formação específica na área de administração escolar em relação a qualquer das restantes componentes de formação.
 
+8.º Até 1998, inclusive, os docentes que disponham de um mínimo de oito anos de exercício de funções como presidente do conselho directivo ou director executivo são dispensados das componentes referidas nas alíneas b) e c) do n.º 6.º
+
+> Aditado pelo/a [Portaria n.º 1279/95](https://diariodarepublica.pt/dr/detalhe/portaria/1279-1995-677822), publicado em 1995-10-28.
+
 Ministério da Educação.
 
 Assinada em 26 de Novembro de 1992.
