@@ -12,6 +12,8 @@
 
 [Capítulo II — Estrutura do sistema educativo](capitulo-ii.md)
 
+#### Secção 1.º — Disposições gerais
+
 [Base IV](base-iv.md)
 
 [Base V](base-v.md)
@@ -69,3 +71,5 @@
 [Base XXVIII](base-xxviii.md)
 
 [Base XXIX](base-xxix.md)
+
+[Assinatura](assinatura.md)

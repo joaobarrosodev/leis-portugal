@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-07-25 | Lei n.º 5/73 |
+| 1977-02-06 | Lei n.º 5/77 e mais 1 ato |
