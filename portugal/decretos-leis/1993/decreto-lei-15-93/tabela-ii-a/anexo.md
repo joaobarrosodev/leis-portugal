@@ -44,6 +44,8 @@ Para-hexilo - 3-hexilo-1-hidroxi-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo (b
 
 PMA - 4 (alfa)-metoxi-metilfeniletilamina.
 
+PMMA - [parametoximetilanfetamina ou N-metil-1-(4-metixifenil)-2-aminopropano]
+
 Psilocibina - fosfatodiidrogenado de 3-(2-dimetilaminoetil)-4-indolilo.
 
 Psilocina - 3-(-2-dimetilaminoetil)-4-(hidroxi-indol).
@@ -57,6 +59,8 @@ Tenociclidina, TCP - 1-[1-(2-tienil) ciclo-hexil] piperidina.
 TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/47-2003-656131), em vigor a partir de 2003-08-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 69/2001 - Diário da República n.º 47/2001, Série I-A de 2001-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2001-385468), em vigor a partir de 2001-02-25
 
