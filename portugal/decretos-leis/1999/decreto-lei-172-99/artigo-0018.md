@@ -48,6 +48,10 @@ t) ...
 
 u) ...
 
-v) A emissão de warrants autónomos sobre valores mobiliários próprios colocada por subscrição particular, por entidade que não tenha valores mobiliários admitidos à negociação em mercado regulamentado nacional, bem como a emissão colocada por subscrição pública fora do mercado nacional.
+v) ...
+
+x) A emissão de warrants autónomos sobre valores mobiliários próprios colocada por subscrição particular, por entidade que não tenha valores mobiliários admitidos à negociação em mercado regulamentado nacional, bem como a emissão colocada por subscrição pública fora do mercado nacional.
 
 2 - Nos casos em que a emissão de warrants autónomos sobre valores mobiliários próprios esteja sujeita a registo na Comissão do Mercado de Valores Mobiliários, a declaração comprovativa do referido registo é objecto de simples depósito na pasta da sociedade, a realizar oficiosamente, aquando da sua recepção pelo conservador.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10-AS/99 - Diário da República n.º 150/1999, 2º Suplemento, Série I-A de 1999-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-as-1999-406332), produz efeitos a partir de 1999-05-25

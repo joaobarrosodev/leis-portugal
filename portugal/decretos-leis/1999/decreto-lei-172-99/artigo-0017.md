@@ -13,3 +13,5 @@ a) A sociedade tenha valores mobiliários admitidos à negociação ou a emissã
 b) O activo subjacente se encontre admitido à cotação, no caso de emissão de warrants autónomos.
 
 2 - Tratando-se de emissões de warrants autónomos sobre valores mobiliários próprios, a CMVM enviará à conservatória do registo comercial competente a comunicação referida no número anterior acompanhada de declaração comprovativa do registo da emissão.»
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 70/2004 - Diário da República n.º 72/2004, Série I-A de 2004-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2004-211031), em vigor a partir de 2004-03-30

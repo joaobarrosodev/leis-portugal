@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Noção](artigo-0002.md)
 
-[Artigo 3.º — Activo subjacente](artigo-0003.md)
+[Artigo 3.º — Activos subjacentes](artigo-0003.md)
 
 [Artigo 4.º — Entidades emitentes](artigo-0004.md)
 
@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Emissão de warrants autónomos pelo Estado](artigo-0014.md)
 
+[Artigo 14.º-A — Aplicação a valores mobiliários análogos](artigo-0014-a.md)
+
 [Artigo 15.º — Direito subsidiário](artigo-0015.md)
 
 [Artigo 16.º — Isenção de taxas e emolumentos](artigo-0016.md)
@@ -37,3 +39,5 @@
 [Artigo 17.º — Alteração ao Código do Mercado de Valores Mobiliários](artigo-0017.md)
 
 [Artigo 18.º — Alteração ao Código do Registo Comercial](artigo-0018.md)
+
+[Assinatura](assinatura.md)
