@@ -8,4 +8,6 @@ a) Promoção de habitação social, destinada a realojamento de pessoas residen
 
 b) Gestão patrimonial ou imobiliária de parques habitacionais e de outros bens da Região que lhe sejam afectos;
 
-c) Execução de obras a cargo de outras entidades públicas ou privadas cuja realização seja conveniente para o interesse geral.
+c) Execução de obras a cargo de outras entidades públicas cuja realização seja conveniente para o interesse geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 38/2004/A - Diário da República n.º 247/2004, Série I-A de 2004-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/38-2004-577133), em vigor a partir de 2004-10-21

@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da Sociedade de Promoção e Reabilitação de Habitação e Infra-Estruturas (SPRHI), S. A.
 
 ### Capítulo I — Denominação, duração, sede e objecto
