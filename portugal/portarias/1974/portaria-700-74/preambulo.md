@@ -62,9 +62,11 @@ Quartos dianteiros ... 40$00
 
 4.º Mantém-se o regime de «preços livres» para a venda ao público da carne de vitela.
 
-5.º Nos estabelecimentos de venda a retalho de carne de bovino e de outras espécies, bem como de produtos derivados, deverão estar afixados, em local bem visível, os preços legalmente estabelecidos e os que estiverem a ser praticados relativamente aos produtos ou peças em regime de venda livre.
+5.º - (Revogado.)
 
-6.º As peças e porções individualizadas devem encontrar-se identificadas e marcadas com os preços de venda que lhes correspondem.
+6.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 770/88](https://diariodarepublica.pt/dr/detalhe/portaria/770-1988-357113), publicado em 1988-11-30.
 
 7.º As infracções do disposto nesta portaria serão punidas nos termos do [Decreto-Lei n.º 41204](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41204-1957-279668), de 24 de Julho de 1957.
 
