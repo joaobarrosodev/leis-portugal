@@ -34,7 +34,7 @@
 
 [Artigo 13.º — (Serviço extraordinário)](artigo-0013.md)
 
-[Artigo 14.º — (Limitação ao exercício de funções operacionais)](artigo-0014.md)
+[Artigo 14.º — (Avaliação do exercício de funções operacionais)](artigo-0014.md)
 
 [Artigo 15.º — (Primeiro provimento)](artigo-0015.md)
 
@@ -49,3 +49,7 @@
 [Artigo 19.º — (Legislação revogada)](artigo-0019.md)
 
 [Artigo 20.º — (Entrada em vigor)](artigo-0020.md)
+
+[ANEXO I — Anexo a que se refere o n.º 2 do artigo 9.º do Decreto Regulamentar n.º 9/78](anexo-i/anexo.md)
+
+[ANEXO II — Anexo a que se refere o n.º 2 do artigo 9.º do Decreto Regulamentar n.º 9/78](anexo-ii/anexo.md)
