@@ -31,3 +31,5 @@ Bens dados em pagamento
 4 - O produto das vendas e as receitas referidas nos números anteriores são contabilizados como receitas fiscais, de acordo com a proveniência das dívidas ou das entidades credoras das obrigações extintas com a dação em pagamento, mesmo quando excedam o montante destas.
 
 5 - Os direitos emergentes da locação ou da oneração referidas no n.º 3 só podem ser penhorados em processo de execução fiscal.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-C/96 - Diário da República n.º 278/1996, 1º Suplemento, Série I-A de 1996-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-c-1996-248864), em vigor a partir de 1996-11-30
