@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-11-29 | Lei n.º 28/2000 |
+| 2003-08-27 | Lei n.º 35/2003 |
