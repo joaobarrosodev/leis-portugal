@@ -1,0 +1,7 @@
+###### Artigo 4º
+
+Poderá ser estabelecido um limite máximo de resíduos provisório para as substâncias farmacologicamente activas utilizadas nos medicamentos veterinários à data da entrada em vigor do presente regulamento, desde que não haja motivos para supor que, ao nível proposto, os resíduos da substância em causa constituem um risco para a saúde do consumidor. Os limites máximos de resíduos provisórios aplicam-se durante um período determinado, que não poderá exceder cinco anos. Esse período só pode ser prolongado uma vez, excepcionalmente, por um período não superior a dois anos, se se verificar que tal prolongamento permite a conclusão de estudos científicos em curso.
+
+Em circunstâncias excepcionais, poderá também ser estabelecido um limite máximo de resíduos provisório para uma substância farmacologicamente activa que não tenha ainda sido utilizada em medicamentos veterinários antes da data de entrada em vigor do presente regulamento, desde que não haja motivos para supor que, dentro do limite proposto, os resíduos da substância em causa constituem um risco para a saúde do consumidor.
+
+A lista das substâncias farmacologicamente activas utilizadas em medicamentos veterinários para as quais foram estabelecidos limites máximos de resíduos provisórios, que será adoptada em conformidade com o procedimento previsto no artigo 8º, é objecto do anexo III. Com ressalva do disposto no artigo 9º, quaisquer alterações do anexo III serão adoptadas em conformidade com o mesmo procedimento.
