@@ -6,13 +6,13 @@
 
 3 - No caso de resolução da Assembleia da República, após o texto seguir-se-á, por ordem, a menção da data da aprovação e a assinatura do Presidente da Assembleia da República.
 
-4 - No caso de decreto-lei, após o texto seguir-se-ão, por ordem, a menção da aprovação em Conselho de Ministros e da respectiva data, a menção da data da promulgação, a assinatura do Presidente da República e a assinatura do Primeiro-Ministro.
+4 - (Revogado.)
 
-5 - No caso de decreto do Governo de aprovação de tratado ou acordo internacional, após o texto seguir-se-ão, por ordem, a menção da aprovação em Conselho de Ministros e da respectiva data, a menção da data da assinatura pelo Presidente da República, a assinatura deste e a assinatura do Primeiro-Ministro.
+5 - (Revogado.)
 
-6 - No caso de decreto regulamentar do Governo, após o texto seguir-se-ão, por ordem, as assinaturas do Primeiro-Ministro e dos ministros competentes, a menção da data da promulgação, a assinatura do Presidente da Assembleia da República e a assinatura do Primeiro-Ministro.
+6 - (Revogado.)
 
-7 - No caso de qualquer outro decreto do Governo, após o texto seguir-se-ão, por ordem, as assinaturas do Primeiro-Ministro e dos ministras competentes, a menção da data da assinatura pelo Presidente da República, a assinatura deste e a assinatura do Primeiro-Ministro.
+7 - (Revogado.)
 
 8 - No caso de decreto legislativo ou decreto regulamentar regional da Assembleia Regional, após o texto seguir-se-ão, por ordem, a menção da data da aprovação, a assinatura do presidente da Assembleia Regional, a menção da data da assinatura pelo Ministro da República e a assinatura deste.
 
@@ -21,3 +21,5 @@
 10 - No caso de decreto do Ministro da República para qualquer das regiões autónomas, após o texto seguir-se-ão, por ordem, a assinatura do Ministro da República e a menção da respectiva data.
 
 11 - Entende-se por ministros competentes, para efeito do presente artigo, o Vice-Primeiro-Ministro, se o houver, bem como os ministros cujos departamentos tenham interferência na execução do diploma.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 113/88 - Diário da República n.º 82/1988, Série I de 1988-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-1988-284745), em vigor a partir de 1988-05-08
