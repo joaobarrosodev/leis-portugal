@@ -69,3 +69,7 @@
 [Artigo 25.º — Produção de efeitos](artigo-0025.md)
 
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I a IV](anexo-i-a-iv/anexo.md)
