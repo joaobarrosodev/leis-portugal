@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-04-11 | Portaria n.º 380/2001 |
+| 2001-05-30 | Despacho n.º 11457/2001 (2.ª série) |

@@ -54,7 +54,11 @@ Nos termos do n.º 3 do artigo 9.º do [Decreto-Lei n.º 15/2001](https://diario
 
 Fases de candidatura
 
-No final de Abril, Agosto e Dezembro de cada ano são encerrados os períodos de candidatura, iniciando-se o processo de instrução e decisão.
+1 - No final de Abril, Agosto e Dezembro de cada ano são encerrados os períodos de candidatura, iniciando-se o processo de instrução e decisão.
+
+2 - Excepcionalmente no ano de 2001, a 1.ª fase do período de candidatura termina em 31 de Maio.
+
+> Alterado pelo/a [Despacho n.º 11457/2001 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/despacho/11457-2001-1605526), publicado em 2001-05-30.
 
 6.º
 
