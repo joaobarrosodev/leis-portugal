@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-05-03 | Regulamento (CE) nº 1017/94 do Conselho, de 26 de Abril de 1994 |
+| 2005-01-01 | leis-portugal (ato por identificar) |
