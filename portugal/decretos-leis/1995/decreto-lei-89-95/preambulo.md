@@ -1,7 +1,3 @@
-Decreto-Lei n.º 89/95
-
-de 6 de Maio
-
 O combate ao desemprego constitui um dos objectivos prioritários a prosseguir na actual conjuntura do mercado de emprego que, tanto a nível interno como a nível comunitário, em especial para as pessoas que, pela primeira vez, pretendem integrar-se na vida activa ou para os trabalhadores que se encontrem em situação de desemprego prolongado, se apresenta ainda com características desfavoráveis.
 
 No primeiro caso, releva para uma maior dificuldade na inserção no mercado de emprego a natural inexperiência dos candidatos. No segundo caso, fazem-se sentir, com impacte negativo, razões de idade e outros factores, culturais e sociológicos, todos eles determinantes de uma desadaptação às novas exigências da prestação do trabalho, mais difíceis de superar quanto maior for a permanência na situação de desemprego.

@@ -24,7 +24,7 @@
 
 [Artigo 8.º — Suspensão da dispensa de contribuições](artigo-0008.md)
 
-[Artigo 9.º — Cessão da dispensa](artigo-0009.md)
+[Artigo 9.º — Cessação da dispensa](artigo-0009.md)
 
 [Artigo 10.º — Exigibilidade de contribuições](artigo-0010.md)
 
@@ -87,3 +87,5 @@
 [Artigo 33.º — Revogação](artigo-0033.md)
 
 [Artigo 34.º — Vigência](artigo-0034.md)
+
+[Assinatura](assinatura.md)
