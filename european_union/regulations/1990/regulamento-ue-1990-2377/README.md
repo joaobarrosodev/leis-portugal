@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-08-18 | Regulamento (CEE) nº 2377/90 do Conselho, de 26 de Junho de 1990 |
 | 2004-12-28 | M1 e mais 114 atos |
+| 2005-02-22 | REGULAMENTO (CE) N. o 2232/2004 |

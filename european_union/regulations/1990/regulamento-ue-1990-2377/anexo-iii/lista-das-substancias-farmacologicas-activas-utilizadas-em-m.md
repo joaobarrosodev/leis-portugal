@@ -160,7 +160,7 @@
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécie animal | LMR | Tecidos alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
 | [▼M111](http://publications.europa.eu/resource/celex/32004R0546) |  |  |  |  |  |
-| Ácido oxolínico [(^1^)](http://publications.europa.eu/resource/cellar/0b325427-80b2-4a97-877d-e80c5d7f71f9.0010.03/DOC_1#E1032) | Ácido oxolínico | Bovinos [(^2^)](http://publications.europa.eu/resource/cellar/0b325427-80b2-4a97-877d-e80c5d7f71f9.0010.03/DOC_1#E1033) | 100 μg/kg | Músculo |  |
+| Ácido oxolínico [(^1^)](http://publications.europa.eu/resource/cellar/bc789f56-7ee4-43c1-aad1-fafbcde2d06d.0010.03/DOC_1#E1032) | Ácido oxolínico | Bovinos [(^2^)](http://publications.europa.eu/resource/cellar/bc789f56-7ee4-43c1-aad1-fafbcde2d06d.0010.03/DOC_1#E1033) | 100 μg/kg | Músculo |  |
 | 50 μg/kg | Tecido adiposo |  |  |  |  |
 | 150 μg/kg | Fígado |  |  |  |  |
 | 150 μg/kg | Rim |  |  |  |  |
@@ -452,7 +452,7 @@
 | [▼M76](http://publications.europa.eu/resource/celex/32000R1960) |  |  |  |  |  |
 |  |  | Pescado | 10 μg/kg | Músculo e pele em proporções normais | Os LMR provisórios terminam em 1.1.2002 |
 | [▼M115](http://publications.europa.eu/resource/celex/32004R1875) |  |  |  |  |  |
-| Fenvalerato [(^1^)](http://publications.europa.eu/resource/cellar/0b325427-80b2-4a97-877d-e80c5d7f71f9.0010.03/DOC_1#E1035) | Fenvalerato (soma dos isómeros RR, SS, RS e SR) | Bovinos | 25 μg/kg | Músculo |  |
+| Fenvalerato [(^1^)](http://publications.europa.eu/resource/cellar/bc789f56-7ee4-43c1-aad1-fafbcde2d06d.0010.03/DOC_1#E1035) | Fenvalerato (soma dos isómeros RR, SS, RS e SR) | Bovinos | 25 μg/kg | Músculo |  |
 | 250 μg/kg | Gordura |  |  |  |  |
 | 25 μg/kg | Fígado |  |  |  |  |
 | 25 μg/kg | Rim |  |  |  |  |
@@ -574,6 +574,12 @@
 | 150 μg/kg | Pele e tecido adiposo |  |  |  |  |
 | 500 μg/kg | Fígado |  |  |  |  |
 | 250 μg/kg | Rim |  |  |  |  |
+| [▼M116](http://publications.europa.eu/resource/celex/32004R2232) |  |  |  |  |  |
+| Toltrazuril [(^1^)](http://publications.europa.eu/resource/cellar/bc789f56-7ee4-43c1-aad1-fafbcde2d06d.0010.03/DOC_1#E1038) | Toltrazuril sulfona | Bovinos | 100 μg/kg | Músculo |  |
+| 150 μg/kg | Tecido adiposo |  |  |  |  |
+| 500 μg/kg | Fígado |  |  |  |  |
+| 250 μg/kg | Rim |  |  |  |  |
+| (^1^)Os LMR provisórios expiram em 1 de Julho de 2006. Não utilizar em animais produtores de leite para consumo humano. |  |  |  |  |  |
 
 2.4.4. Outros agentes antiprotozoários
 
