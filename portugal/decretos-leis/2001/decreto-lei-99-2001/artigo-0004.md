@@ -1,15 +1,5 @@
 ###### Artigo 4.º — Escolas não integradas
 
-Mantêm o estatuto de escola politécnica não integrada as seguintes escolas:
+(Revogado.)
 
-a) Escola Superior de Enfermagem de Calouste Gulbenkian;
-
-b) Escola Superior de Enfermagem de São João de Deus;
-
-c) Escola Superior de Enfermagem de Vila Real;
-
-d) Escola Superior de Enfermagem de Angra do Heroísmo;
-
-e) Escola Superior de Enfermagem de Ponta Delgada;
-
-f) Escola Superior de Enfermagem da Madeira.
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), publicado em 2004-07-21.
