@@ -40,6 +40,8 @@
 
 ### Capítulo IV — Alteração do acto constitutivo
 
+[Artigo 16.º — (Requisitos de forma e publicidade)](artigo-0016.md)
+
 #### Secção I — Aumento do capital
 
 [Artigo 17.º — (Aumento do capital mediante novas entradas)](artigo-0017.md)
@@ -89,3 +91,5 @@
 [Artigo 35.º — (Infracções relativas aos documentos que sirvam de base às contas anuais)](artigo-0035.md)
 
 [Artigo 36.º — (Vigência)](artigo-0036.md)
+
+[Assinatura](assinatura.md)
