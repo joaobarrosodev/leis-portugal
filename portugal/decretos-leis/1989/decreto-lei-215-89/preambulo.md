@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30
+
 > Alterado pelo/a [Rectificação n.º 6/92 - Diário da República n.º 166/1992, Série I-A de 1992-07-21](https://diariodarepublica.pt/dr/detalhe/rectificacao/6-1992-292306), em vigor a partir de 1992-07-21
 
 > Alterado pelo/a [Lei n.º 2/92 - Diário da República n.º 57/1992, Suplemento n.º 1, Série I-A de 1992-03-09](https://diariodarepublica.pt/dr/detalhe/lei/2-1992-626237), em vigor a partir de 1992-03-14

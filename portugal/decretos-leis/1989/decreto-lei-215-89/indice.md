@@ -124,6 +124,8 @@
 
 [Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
 
+[Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado](anexo/artigo-0032-b.md)
+
 [Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
 
 [Artigo 34.º — Mais-valias de acções](anexo/artigo-0034.md)
@@ -142,7 +144,7 @@
 
 [Artigo 39.º — «Conta poupança-reformados»](anexo/artigo-0039.md)
 
-[Artigo 40.º — «Contas poupança-emigrantes» e outras](anexo/artigo-0040.md)
+[Artigo 40.º — «Conta poupança-emigrantes» e outras](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
@@ -164,6 +166,8 @@
 
 [Artigo 47.º — Estabelecimentos de ensino particular](anexo/artigo-0047.md)
 
+[Artigo 47.º-A — Sociedades ou associações científicas internacionais](anexo/artigo-0047-a.md)
+
 [Artigo 48.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0048.md)
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
@@ -184,7 +188,7 @@
 
 [Artigo 54.º — Prédios adquiridos através do sistema «poupança-emigrante»](anexo/artigo-0054.md)
 
-[Artigo 55.º — Famílias de baixos níveis de rendimento](anexo/artigo-0055.md)
+[Artigo 55.º — Prédios de reduzido valor patrimonial](anexo/artigo-0055.md)
 
 [Artigo 56.º — Fundos de investimento imobiliário](anexo/artigo-0056.md)
 

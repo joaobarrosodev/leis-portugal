@@ -1,12 +1,16 @@
 ###### Artigo 44.º — Deficientes
 
-1 - Ficam isentos de tributação em IRS 50% dos rendimentos das categorias A e B do cônjuge casado e não separado judicialmente de pessoas e bens, quando deficiente, ou do sujeito passivo deficiente, quando solteiro, viúvo, divorciado ou separado judicialmente de pessoas e bens, ou, no caso de casado e separado de facto, quando exerça a opção prevista no n.º 2 do artigo 59.º do Código do IRS.
+1 - Ficam isentos de tributação em IRS 50% dos rendimentos das categorias A e B e 30% dos rendimentos da categoria H do cônjuge casado e não separado judicialmente de pessoas e bens, quando deficiente, ou do sujeito passivo deficiente, quando solteiro, viúvo, divorciado ou separado judicialmente de pessoas e bens, ou, no caso de casado e separado de facto, quando exerça a opção prevista no n.º 2 do artigo 59.º do Código do IRS.
 
 2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependente deficientes, bem como a totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
 
 3 - Os deficientes poderão possuir uma conta de depósito bancário a qual se aplicará o regime jurídico e fiscal da «Conta poupança-reformados».
 
-4 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+4 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
+
+5 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30
 
 > Alterado pelo/a Artigo 29.º do/a [Lei n.º 65/90 - Diário da República n.º 298/1990, Suplemento n.º 3, Série I de 1990-12-28](https://diariodarepublica.pt/dr/detalhe/lei/65-1990-469072), em vigor a partir de 1991-01-02
 

@@ -12,6 +12,10 @@
 
 6 - Os rendimentos distribuídos pelos fundos de investimento imobilário aos titulares de unidades de participação são considerados em apenas 80% do seu valor para fins de IRS ou IRC.
 
+7 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes aplicados durante o ano na aquisição de certificados em fundos de investimento mobiliário, com o limite máximo de 120 contos por sujeito passivo não casado ou 240 contos por ambos os cônjuges não separados judicialmente de pessoas e bens, desde que as acções cotadas representem mais de 40% do valor da carteira do fundo e os certificados sejam detidos pelos titulares pelo menos durante dois anos e estejam depositados numa instituição de crédito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
 > Alterado pelo/a Artigo Único do/a [Lei n.º 4/90 - Diário da República n.º 41/1990, Série I de 1990-02-17](https://diariodarepublica.pt/dr/detalhe/lei/4-1990-332881), em vigor a partir de 1990-02-22
