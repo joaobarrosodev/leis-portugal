@@ -2,8 +2,18 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o.](artigo-0001-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2o.](artigo-0002-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[ANEXO — ZONAS DESFAVORECIDAS NA ACEPÇÃO DO No. 3 DO ARTIGO 3o. DA DIRECTIVA 75/268/CEE](anexo/anexo.md)
+[ANEXO I — BILAG I](anexo-i/anexo.md)
+
+[ANEXO I — LIITE I](anexo-i-2/anexo.md)
+
+[ANEXO II — BILAG II](anexo-ii/anexo.md)
+
+[ANEXO II — LIITE II](anexo-ii-2/anexo.md)
+
+[ANEXO III — BILAG III](anexo-iii/anexo.md)
+
+[ANEXO III — LIITE III](anexo-iii-2/anexo.md)
