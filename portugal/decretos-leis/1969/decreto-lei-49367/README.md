@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-11-08 | Decreto-Lei n.º 49367 |
+| 1975-02-19 | leis-portugal (ato por identificar) |

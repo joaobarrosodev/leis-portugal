@@ -1,0 +1,3 @@
+###### Artigo 35.º
+
+As atribuições dos órgãos extintos pelo disposto no artigo anterior ficam, no âmbito da competência dos governos das províncias, cometidas às reuniões estabelecidas nos artigos 29.º e 30.º do presente diploma, desde que se enquadrem na competência administrativa que lhes é atribuída, e ao conselho dos inspectores sobre que dispõe o artigo 26.º do [Decreto-Lei n.º 46447](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46447-1965-291953), de 20 de Julho de 1965, quanto aos aspectos técnicos do ensino infantil, primário e do magistério primário, sua qualidade e rendimento, e as demais ao conselho pedagógico.
