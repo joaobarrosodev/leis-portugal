@@ -1,0 +1,3 @@
+###### Artigo 5.º — Alterações no abastecimento de combustíveis
+
+Se, em resultado de alterações imprevistas no abastecimento de petróleo bruto, produtos petrolíferos ou outros hidrocarbonetos, um Estado-Membro tiver dificuldade em aplicar os limites do teor máximo de enxofre a que se referem os artigos 3.o e 4.o, informará do facto a Comissão. A Comissão poderá autorizar que, no território desse Estado-Membro, seja aplicável um limite superior por um período não superior a seis meses; notificará o Conselho e os Estados-Membros da sua decisão. Qualquer Estado-Membro poderá submeter essa decisão à apreciação do Conselho, no prazo de um mês. O Conselho, deliberando por maioria qualificada, poderá adoptar uma decisão diferente no prazo de dois meses.
