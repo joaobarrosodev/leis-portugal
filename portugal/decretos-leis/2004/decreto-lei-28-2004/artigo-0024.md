@@ -2,7 +2,7 @@
 
 1 - O direito ao subsídio de doença cessa quando for atingido o termo do período constante do certificado de incapacidade temporária para o trabalho ou, durante o referido período, desde que:
 
-a) Tenha sido declarado pelos serviços competentes do Ministério da Saúde a não subsistência da incapacidade temporária para o trabalho;
+a) Tenha sido declarada pelos serviços competentes do Ministério da Saúde a não subsistência da incapacidade temporária para o trabalho;
 
 b) O beneficiário tenha retomado o exercício de actividade profissional por se considerar apto;
 
@@ -16,6 +16,8 @@ b) O beneficiário não tiver apresentado justificação atendível para a falta
 
 c) Tiver sido declarada a não subsistência da incapacidade temporária para o trabalho pela comissão de reavaliação;
 
-d) Não tiver sido requerida a intervenção da comissão de reavaliação ou a mesma não tiver sido admitida nos termos dos artigos 37.º do Decreto-Lei n.º 360/97, de 17 de Dezembro.
+d) Não tiver sido requerida a intervenção da comissão de reavaliação ou a mesma não tiver sido admitida nos termos do artigo 37.º do Decreto-Lei n.º 360/97, de 17 de Dezembro.
 
 3 - O prazo para apresentação da justificação previsto nas alíneas a) e b) do número anterior é de cinco dias úteis, após a data de recepção da comunicação de suspensão do pagamento do subsídio ou da data marcada para o exame médico, respectivamente.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 29/2004 - Diário da República n.º 70/2004, Série I-A de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2004-209646), em vigor a partir de 2004-04-01

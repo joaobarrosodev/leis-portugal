@@ -4,8 +4,10 @@
 
 2 - Relativamente aos trabalhadores independentes e aos beneficiários do regime de inscrição facultativa, o início do pagamento do subsídio de doença está sujeito a um período de espera de 30 dias, sendo devido a partir do 31.º dia de incapacidade temporária para o trabalho.
 
-3 - Para efeitos do disposto nos números anteriores não é considerado o dia do início da incapacidade, se o mesmo tiver sido remunerado.
+3 - Para efeitos do disposto no n.º 1 não é considerado o dia do início da incapacidade, se o mesmo tiver sido remunerado.
 
 4 - Nas situações em que o certificado de incapacidade temporária não seja recebido nas instituições gestoras no prazo previsto no n.º 1 do artigo 34.º, o subsídio de doença é devido a partir da data em que seja recebido aquele certificado, sem prejuízo da aplicação dos períodos de espera previstos neste artigo.
 
 5 - Não existe período de espera nas situações de internamento hospitalar, de incapacidade decorrente de tuberculose, bem como nos casos em que a incapacidade tenha início no decurso do período de atribuição do subsídio de maternidade e ultrapasse o termo desse período.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 29/2004 - Diário da República n.º 70/2004, Série I-A de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2004-209646), em vigor a partir de 2004-04-01

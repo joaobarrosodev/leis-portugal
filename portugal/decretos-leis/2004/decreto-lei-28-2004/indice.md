@@ -133,3 +133,5 @@
 [Artigo 51.º — Norma revogatória](artigo-0051.md)
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
+
+[Assinatura](assinatura.md)

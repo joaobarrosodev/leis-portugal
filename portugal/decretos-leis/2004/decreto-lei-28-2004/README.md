@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-02-04 | Decreto-Lei n.º 28/2004 |
+| 2004-04-01 | Declaração de Rectificação n.º 29/2004 |

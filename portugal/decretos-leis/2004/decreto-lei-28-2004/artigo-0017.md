@@ -10,6 +10,8 @@ c) Agregado familiar que integre descendentes que beneficiem da bonificação po
 
 2 - O montante diário do subsídio de doença calculado sobre uma remuneração de referência superior a (euro) 500, em aplicação do disposto nas alíneas a) e b) do n.º 2 do artigo 16.º, não pode ser inferior ao valor do subsídio de doença resultante da aplicação da majoração prevista no número anterior a uma remuneração de referência de (euro) 500.
 
-3 - Para efeitos do presente diploma, as majorações previstas no número anterior não são cumuláveis.
+3 - Para efeitos do presente diploma, as majorações previstas no n.º 1 não são cumuláveis.
 
 4 - O valor monetário referido na alínea a) do n.º 1 e no n.º 2 será periodicamente revisto, tendo por referência a actualização da retribuição mínima mensal.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 29/2004 - Diário da República n.º 70/2004, Série I-A de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2004-209646), em vigor a partir de 2004-04-01
