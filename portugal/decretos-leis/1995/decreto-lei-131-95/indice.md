@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Código do Registo Civil
 
 ## Título I — Disposições gerais
@@ -54,8 +56,6 @@
 
 [Artigo 15.º — Livros de assentos da Conservatória dos Registos Centrais](anexo/artigo-0015.md)
 
-#### Secção II — Reforma dos livros
-
 [Artigo 16.º — Livros diversos](anexo/artigo-0016.md)
 
 [Artigo 17.º — Forma dos livros de assentos](anexo/artigo-0017.md)
@@ -74,6 +74,8 @@
 
 [Artigo 24.º — Livros de registo paroquial e da administração do concelho](anexo/artigo-0024.md)
 
+#### Secção II — Reforma dos livros
+
 [Artigo 25.º — Fundamento](anexo/artigo-0025.md)
 
 [Artigo 26.º — Reconstituição, havendo duplicados ou extractos](anexo/artigo-0026.md)
@@ -91,6 +93,8 @@
 [Artigo 32.º — Requisitos especiais dos assentos reformados](anexo/artigo-0032.md)
 
 [Artigo 33.º — Suprimento das omissões não reclamadas](anexo/artigo-0033.md)
+
+#### Secção III — Arquivos
 
 [Artigo 34.º — Guarda do arquivo](anexo/artigo-0034.md)
 
@@ -134,6 +138,8 @@
 
 #### Secção III — Modalidades do registo
 
+[Artigo 50.º — Assentos e averbamentos](anexo/artigo-0050.md)
+
 ##### Subsecção I — Assentos
 
 [Artigo 51.º — Formas de os lavrar](anexo/artigo-0051.md)
@@ -161,6 +167,8 @@
 [Artigo 62.º — Inalterabilidade e menções indevidas dos registos](anexo/artigo-0062.md)
 
 [Artigo 63.º — Cotas de referência](anexo/artigo-0063.md)
+
+##### Subsecção II — Declarações para assentos prestadas em conservatórias intermediárias
 
 [Artigo 64.º — Redução a auto](anexo/artigo-0064.md)
 
@@ -541,6 +549,8 @@
 ## Título III — Meios de prova e processos
 
 ### Capítulo I — Meios de prova dos factos sujeitos a registo
+
+[Artigo 211.º — Meios de prova](anexo/artigo-0211.md)
 
 #### Secção I — Certidões
 
