@@ -117,29 +117,3 @@ Secção XII - Interesses de ordem administrativa:
 § 2.º A representação dos interesses da defesa nacional competirá ao secretário adjunto do Secretariado-Geral da Defesa Nacional e aos subchefes dos Estados-Maiores do Exército, Naval e da Força Aérea.
 
 § 3.º Quando não se encontrar expressamente indicada a forma de designação dos Procuradores, competirá ao Conselho Corporativo proceder a essa designação ou estabelecer a forma por que esta deva ser feita.
-
-Art. 2.º Os presidentes das Corporações serão, por direito próprio, Procuradores à Câmara Corporativa pelas secções correspondentes e fazem parte de todas as subsecções em que estas se encontram divididas.
-
-Art. 3.º Os bastonários das Ordens serão igualmente Procuradores à Câmara Corporativa por direito próprio, tendo assento nas seguintes secções e subsecções:
-
-Bastonário da Ordem dos Advogados: 3.ª subsecção (Justiça) da secção XII (Interesses de ordem administrativa);
-
-Bastonário da Ordem dos Engenheiros: subsecções das secções III (Lavoura) e V (Indústria), em conjunto, e 4.ª subsecção (Obras públicas e comunicações) da secção XII (Interesses de ordem administrativa);
-
-Bastonário da Ordem dos Médicos: secção I (Interesses de ordem espiritual e moral); 4.ª subsecção (Educação física e desportos) da secção II (Interesses de ordem cultural).
-
-Art. 4.º Quando qualquer das secções das corporações não puder ser constituída, os representantes das respectivas actividades serão designados pelo Conselho Corporativo ou pela forma que este fixar.
-
-Art. 5.º O Conselho Corporativo poderá alterar o número e a designação dos agrupamentos de actividades e interesses previstos nos artigos anteriores, nomeadamente para adoptar a organização da Câmara Corporativa às corporações que forem instituídas.
-
-§ único. À medida que forem instituídas novas corporações, os respectivos representantes substituir-se-ão aos que estiverem a representar na Câmara os mesmos interesses.
-
-Art. 6.º O Conselho Corporativo enviará à Câmara Corporativa, até oito dias antes do início de cada legislatura, uma relação dos Procuradores que tiver designado ao abrigo da sua competência.
-
-Art. 7.º Até à data indicada no artigo anterior serão enviados à Câmara Corporativa, pelas entidades competentes, os documentos comprovativos da eleição ou escolha dos Procuradores que devam ser designados por qualquer destes meios ou a indicação das pessoas a quem compete a representação por inerência dos seus cargos.
-
-Art. 8.º O acórdão da Comissão de Verificação de Poderes da Câmara Corporativa que for lido na segunda sessão preparatória de cada legislatura deverá indicar os nomes dos Procuradores em relação às secções e subsecções da Câmara. A lista dos Procuradores será publicada no Diário do Governo.
-
-Publique-se e cumpra-se como nele se contém.
-
-Paços do Governo da República, 23 de Setembro de 1960. - AMÉRICO DEUS RODRIGUES THOMAZ. - António de Oliveira Salazar - Pedro Theotónio Pereira - Júlio Carlos Alves Dias Botelho Moniz - Arnaldo Schulz - João de Matos Antunes Varela - António Manuel Pinto Barbosa - Afonso Magalhães de Almeida Fernandes - Fernando Quintanilha Mendonça Dias - Marcello Gonçalves Nunes Duarte Mathias - Eduardo de Arantes e Oliveira - Vasco Lopes Alves - Francisco de Paula Leite Pinto - José do Nascimento Ferreira Dias Júnior - Carlos Gomes da Silva Ribeiro - Henrique Veiga de Macedo - Henrique de Miranda Vasconcelos Martins de Carvalho.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-09-23 | Decreto-Lei n.º 43178 |
+| 1965-10-15 | leis-portugal (ato por identificar) |
