@@ -363,3 +363,9 @@
 [Artigo 165.º](regulamento-geral-das-edificacoes-urbanas/artigo-0165.md)
 
 [Artigo 166.º](regulamento-geral-das-edificacoes-urbanas/artigo-0166.md)
+
+[Artigo 167.º](regulamento-geral-das-edificacoes-urbanas/artigo-0167.md)
+
+[Artigo 168.º](regulamento-geral-das-edificacoes-urbanas/artigo-0168.md)
+
+[Artigo 169.º](regulamento-geral-das-edificacoes-urbanas/artigo-0169.md)

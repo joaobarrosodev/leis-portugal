@@ -1,9 +1,7 @@
 ###### Artigo 166.º
 
-Quando o proprietário não começar as obras de reparação, beneficiação ou demolição a que aludem os artigos 9.º, 10.º e seu § 1.º e 12.º, ou as não concluir dentro dos prazos que lhe forem marcados pela câmara municipal, poderá esta entrar na posse do prédio e mandar proceder à sua execução.
+Quando o proprietário não começar as obras de reparação, de beneficiação ou de demolição, aludidas nos artigos 9.º, 10.º, 12.º e 165.º, ou as não concluir dentro dos prazos que lhe forem fixados, poderá a câmara municipal ocupar o prédio para o efeito de mandar proceder à sua execução imediata.
 
-§ único. A câmara fará extrair uma conta, que terá força executiva, para obter do proprietário o reembolso das despesas feitas com a realização dos trabalhos.
+§ único. Na falta de pagamento voluntário das despesas, proceder-se-á à cobrança coerciva, servindo de título executivo certidão passada pelos serviços municipais donde conste o quantitativo global das despesas.
 
-> Nota: [Artigo 4.º, Lei n.º 30-A/2000 - Diário da República n.º 292/2000, 2º Suplemento, Série I-A de 2000-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-a-2000-315499) prorroga a suspensão da vigência do Decreto-Lei n.º 555/99, de 16 de Dezembro, prevista no n.º 1 do art. 1.º da Lei n.º 13/2000, de 20 de Julho, até à entrada em vigor do decreto-lei a emitir ao abrigo da autorização legislativa.
-
-> Nota: [Artigo 1.º, Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281) suspende a vigência do Decreto-Lei n.º 555/99, de 16 de Dezembro, represtinando o presente artigo, com efeitos até 31 de Dezembro de 2000, inclusive.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 44258 - Diário do Governo n.º 72/1962, Série I de 1962-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44258-1962-516675), em vigor a partir de 1962-04-05
