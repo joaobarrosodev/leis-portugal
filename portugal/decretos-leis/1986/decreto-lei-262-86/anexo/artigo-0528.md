@@ -1,6 +1,6 @@
 ###### Artigo 528.º — Ilícitos de mera ordenação social
 
-1 - O gerente, administrador ou director de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade, até ao fim do terceiro mês do ano civil, o relatório da gestão, as contas do exercício e os demais documentos de prestação de contas previstos na lei, e cuja apresentação lhe esteja cometida por lei ou pelo contrato social, ou por outro título seja seu dever, será punido com coima de 10000$00 a 300000$00.
+1 - O gerente, administrador ou director de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade até ao fim do prazo previsto no n.º 1 do artigo 376.º, o relatório de gestão, as contas do exercício e os demais documentos de prestação de contas previstos na lei, e cuja apresentação lhe esteja cometida por lei, pelo contrato social, ou por outro título, bem como viole o disposto no artigo 65.º-A, será punido com coima de 10000$00 a 300000$00.
 
 2 - A sociedade que omitir em actos externos, no todo ou em parte, as indicações referidas no artigo 171.º deste Código será punida com coima de 50000$00 a 300000$00.
 
@@ -15,5 +15,7 @@
 7 - Na graduação da pena serão tidos em conta os valores do capital e do volume de negócios das sociedades, os valores das acções a que diga respeito a infracção e a condição económica pessoal dos infractores.
 
 8 - A organização do processo e a decisão sobre aplicação da coima caberão ao conservador do registo comercial territorialmente competente na área da sede da sociedade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1988-04-21

@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-10-26 | Decreto-Lei n.º 225/92 |
 | 1993-01-31 | Decreto-Lei n.º 20/93 |
 | 1995-10-08 | Decreto-Lei n.º 261/95 |
+| 1996-01-08 | Decreto-Lei n.º 328/95 |

@@ -1,6 +1,6 @@
 ###### Artigo 376.º — (Assembleia geral anual)
 
-1 - A assembleia geral dos accionistas deve reunir nos três primeiros meses de cada ano para:
+1 - A assembleia geral dos accionistas deve reunir no prazo de três meses a contar da data do encerramento do exercício ou no prazo de cinco meses a contar da mesma data quando se tratar de sociedades que devam apresentar contas consolidadas ou apliquem o método da equivalência patrimonial para:
 
 a) Deliberar sobre o relatório de gestão e as contas do exercício, quando a assembleia seja o órgão competente para isso;
 
@@ -13,3 +13,5 @@ d) Proceder às eleições que sejam da sua competência.
 2 - O conselho de administração ou a direcção deve pedir a convocação assembleia geral referida no número anterior e apresentar as propostas e documentação necessárias para que as deliberações sejam tomadas.
 
 3 - A violação do dever estabelecido pelo número anterior não impede a convocação posterior da assembleia, mas sujeita os infractores às sanções cominadas na lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08

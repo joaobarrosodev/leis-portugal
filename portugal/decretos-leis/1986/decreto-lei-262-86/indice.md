@@ -172,6 +172,8 @@
 
 [Artigo 65.º — (Dever de relatar a gestão e apresentar contas)](anexo/artigo-0065.md)
 
+[Artigo 65.º-A — Adopção do período de exercício](anexo/artigo-0065-a.md)
+
 [Artigo 66.º — Relatório de gestão](anexo/artigo-0066.md)
 
 [Artigo 67.º — (Falta de apresentação das contas e de deliberação sobre elas)](anexo/artigo-0067.md)
@@ -181,6 +183,8 @@
 [Artigo 69.º — Regime especial de invalidade das deliberações](anexo/artigo-0069.md)
 
 [Artigo 70.º — (Depósitos)](anexo/artigo-0070.md)
+
+[Artigo 70.º-A — Depósitos para as sociedades em nome colectivo e em comandita simples](anexo/artigo-0070-a.md)
 
 ### Capítulo VII — Responsabilidade civil pela constituição, administração e fiscalização da sociedade
 
@@ -794,6 +798,10 @@
 
 [Artigo 325.º — (Penhor e caução de acções próprias)](anexo/artigo-0325.md)
 
+[Artigo 325.º-A — Subscrição, aquisição e detenção de acções](anexo/artigo-0325-a.md)
+
+[Artigo 325.º-B — Regime da subscrição, aquisição e detenção de acções](anexo/artigo-0325-b.md)
+
 #### Secção IV — Transmissão de acções
 
 ##### Subsecção I — Formas de transmissão
@@ -1088,15 +1096,15 @@
 
 ### Capítulo VIII — Apreciação anual da situação da sociedade
 
-[Artigo 451.º — (Apreciação geral da administração e da fiscalização)](anexo/artigo-0451.md)
+[Artigo 451.º — Exame das contas nas sociedades com conselho fiscal](anexo/artigo-0451.md)
 
-[Artigo 452.º — (Exame das contas nas sociedades com conselho fiscal)](anexo/artigo-0452.md)
+[Artigo 452.º — Apreciação pelo conselho fiscal](anexo/artigo-0452.md)
 
-[Artigo 453.º — (Apreciação pelo conselho fiscal)](anexo/artigo-0453.md)
+[Artigo 453.º — Exame das contas nas sociedades com conselho geral](anexo/artigo-0453.md)
 
-[Artigo 454.º — (Exame das contas nas sociedades com conselho geral)](anexo/artigo-0454.md)
+[Artigo 454.º — Deliberação do conselho geral](anexo/artigo-0454.md)
 
-[Artigo 455.º — (Deliberação do conselho geral)](anexo/artigo-0455.md)
+[Artigo 455.º — Apreciação geral da administração e da fiscalização](anexo/artigo-0455.md)
 
 ### Capítulo IX — Aumento e redução do capital
 

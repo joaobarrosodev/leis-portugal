@@ -1,7 +1,7 @@
-###### Artigo 453.º — (Apreciação pelo conselho fiscal)
+###### Artigo 453.º — Exame das contas nas sociedades com conselho geral
 
-1 - O conselho fiscal deve apreciar o relatório referido no artigo anterior, o qual fica fazendo parte integrante do seu próprio relatório.
+1 - Até 30 dias antes da data da assembleia geral convocada para apreciação geral da administração e fiscalização, a direcção deve apresentar ao revisor oficial de contas o relatório de gestão e as contas do exercício.
 
-2 - Se o conselho concordar com a certificação legal das contas ou com a declaração de impossibilidade de certificação legal das contas, deve declarar expressamente tal concordância no seu relatório.
+2 - O revisor oficial de contas deve apreciar o relatório de gestão, completar o exame das contas do exercício, elaborar o relatório anual e emitir o documento de certificação legal das contas, com ou sem reservas, certificação adversa, ou declaração de impossibilidade de certificação, apresentando-os ao conselho geral e, se o entender, pode também apresentar à assembleia geral o seu relatório anual.
 
-3 - Se discordar dela, o conselho deve consignar as razões da sua discordância; se esta for no sentido de recusar a aprovação ou de a conceder com reservas, deve lançar essa menção; se a discordância for no sentido de aprovar plenamente as contas ou de as aprovar com reservas diferentes das propostas, não pode tal menção ser lançada e, em vez dela, deve ser declarado que, pelas razões especificadas, o conselho não chegou a acordo sobre a aprovação das contas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08
