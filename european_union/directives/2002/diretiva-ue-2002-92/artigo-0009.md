@@ -1,0 +1,7 @@
+###### Artigo 9.º — Intercâmbio de informações entre Estados-Membros
+
+1. As autoridades competentes dos vários Estados-Membros devem cooperar entre si a fim de assegurar a boa aplicação das disposições da presente directiva.
+
+2. As autoridades competentes devem trocar informações sobre os mediadores de seguros ou de resseguros que tiverem sido sujeitos a uma sanção referida no n.o 3 do artigo 8.o ou a uma medida referida no n.o 4 do artigo 8.o, susceptíveis de conduzir ao cancelamento da sua inscrição na lista de registo dos mediadores. Além disso, as autoridades competentes podem proceder ao intercâmbio de qualquer informação relevante a pedido de uma delas.
+
+3. Todas as pessoas que recebam ou divulguem informações relacionadas com a presente directiva estão obrigadas ao sigilo profissional, em termos idênticos aos previstos no artigo 16.o da Directiva 92/49/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo não-vida e que altera as Directivas 73/239/CEE e 88/357/CEE (terceira directiva sobre o seguro não-vida)(10), e no artigo 15.o da Directiva 92/96/CEE do Conselho, de 10 de Novembro de 1992, que estabelece a coordenação das disposições legislativas, regulamentares e administrativas relativas ao seguro directo vida e que altera as Directivas 79/267/CEE e 90/619/CEE (terceira directiva sobre o seguro de vida)(11).
