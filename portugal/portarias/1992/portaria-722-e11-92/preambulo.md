@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de São João das Lampas, município de Sintra, com uma área de 1961 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de São João das Lampas, município de Sintra, com uma área de 891,7421 ha.
+
+> Alterado pelo/a [Portaria n.º 369/2003](https://diariodarepublica.pt/dr/detalhe/portaria/369-2003-572398), publicado em 2003-05-05.
+
+1.º-A - Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1082/97](https://diariodarepublica.pt/dr/detalhe/portaria/1082-1997-677072), publicado em 1997-10-29.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores da Freguesia de São João das Lampas (registo na Direcção-Geral das Florestas n.º 3.969.91), com sede em São João das Lampas, Sintra, a zona de caça associativa da freguesia de São João das Lampas (zona 1) (processo n.º 1019 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 24 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02070208.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2003/05/103b00/29002900.pdf)
