@@ -8,7 +8,9 @@ Cumpridos os preceitos legais, com fundamento no disposto no n.º 8 do artigo 44
 
 Manda o Governo, pelos Ministros da Economia, da Agricultura, Desenvolvimento Rural e Pescas e das Cidades, Ordenamento do Território e Ambiente, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de seis anos, a concessão da zona de caça turística da Herdade do Galisteu (processo n.º 627-DGF), abrangendo o prédio rústico denominado «Herdade do Galisteu», sito na freguesia de Malpica do Tejo, município de Castelo Branco, com a área de 1439,70 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça turística da Herdade do Galisteu (processo n.º 627-DGRF), abrangendo o prédio rústico denominado Herdade do Galisteu, sito na freguesia de Malpica do Tejo, município de Castelo Branco, com a área de 1439,70 ha.
+
+> Alterado pelo/a [Portaria n.º 1033-I/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1033-i-2004-284110), publicado em 2004-08-10.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º do citado diploma, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, apresentado em 2 de Junho de 2003, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização do alojamento previsto no interior da zona de caça turística (casa principal e construções anexas com o total de sete quartos), caso venha a ser destinado à exploração turística, fazendo prova junto da Direcção-Geral do Turismo.
 
