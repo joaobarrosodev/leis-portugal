@@ -12,7 +12,7 @@
 
 [Artigo 3.º — Riscos seguráveis](artigo-0003.md)
 
-[Artigo 4.º — Factores geradores de sinistro](artigo-0004.md)
+[Artigo 4.º — Factores geradores de sinistros](artigo-0004.md)
 
 [Artigo 5.º — Limites de cobertura](artigo-0005.md)
 

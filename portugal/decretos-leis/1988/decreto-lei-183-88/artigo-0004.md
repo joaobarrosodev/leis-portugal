@@ -1,25 +1,35 @@
-###### Artigo 4.º — Factores geradores de sinistro
+###### Artigo 4.º — Factores geradores de sinistros
 
-Constituem factos geradores de sinistro, relativamente ao seguro de crédito:
+1 - Constituem factos geradores de sinistro, relativamente ao seguro de créditos:
 
-a) Insolvabilidade verificada por sentença judicial declaratória da falência do devedor ou outro acto judicial com o mesmo alcance e bem assim por concordata judicial ou extrajudicial, desde que celebrada com todos os credores e oponível a cada um deles;
+a) A insolvência declarada judicialmente;
 
-b) Insuficiência de meios, manifestada em acção executiva ou através de prova concludente, apresentada pelo segurado, relativamente à situação financeira e patrimonial do devedor;
+b) A insolvência de facto;
 
-c) Mora do devedor;
+c) A concordata judicial;
 
-d) Acto ou decisão do Governo ou entidade pública do país do devedor ou de um terceiro país que obste ao cumprimento do contrato;
+d) A concordata extrajudicial, desde que celebrada com a generalidade dos credores do devedor e oponível a cada um deles;
 
-e) Disposições legais ou actos administrativos genéricos do Governo Português visando, especificamente, o comércio externo, que impossibilitem a execução do contrato, a entrega de bens ou a prestação de serviços contratada;
+e) O incumprimento, ou mora, que prevaleça pelo prazo constitutivo de sinistro indicado na apólice;
 
-f) Moratória geral decretada pelo Governo do país do devedor ou do país interveniente no pagamento;
+f) A rescisão ou suspensão arbitrária do contrato comercial por parte do devedor;
 
-g) Disposições legais do país do devedor declarando liberatórios os pagamentos efectuados por aquele, quando, em resultado de flutuações cambiais, tais pagamentos, convertidos na moeda do contrato, não atinjam, no momento da transferência, o montante do crédito em dívida;
+g) A recusa arbitrária do devedor em aceitar os bens ou serviços encomendados;
 
-h) Suspensão ou dificuldades de transferência decorrentes de factos não imputáveis ao comprador que conduzam a atrasos na cobrança dos montantes devidos ao credor;
+h) Acto ou decisão do Governo ou de autoridades públicas do país do devedor ou de um país terceiro que obstem ao cumprimento do contrato;
 
-i) Ocorrência, fora de Portugal, de guerras, ainda que não declaradas, revoluções, motins, anexações ou factos de efeitos análogos;
+i) Moratória geral decretada pelo governo do país do devedor ou de um país terceiro interveniente no pagamento;
 
-j) Eventos catastróficos, tais como terramotos, maremotos, erupções vulcânicas, tufões, ciclones ou inundações, verificados fora de Portugal;
+j) Acontecimentos políticos, dificuldades económicas ou medidas legislativas ou administrativas que ocorram ou sejam adoptadas fora de Portugal e que impeçam ou atrasem a transferência de fundos pagos ao abrigo do contrato seguro;
 
-l) Incumprimento não imputável ao credor quando o devedor seja um Estado ou outra pessoa colectiva de direito público ou quando, tratando-se de devedor privado, o respectivo pagamento tenha sido por aqueles garantido.
+l) Disposições legais adoptadas no país do devedor declarando liberatórios os pagamentos por ele efectuados na divisa local quando, em resultado das flutuações cambiais, tais pagamentos, quando convertidos na divisa do contrato seguro, não atinjam, no momento da transferência, o montante do crédito em dívida;
+
+m) Qualquer medida ou decisão das autoridades portuguesas ou do país do titular da apólice visando especificamente o comércio externo, incluindo as medidas e decisões da Comunidade Europeia relativas ao comércio entre um Estado membro e países terceiros, e que impossibilite a execução do contrato, a entrega dos bens ou a prestação dos serviços contratada, desde que os efeitos de tal medida não sejam compensados de outro modo;
+
+n) Ocorrência, fora de Portugal, de guerras, ainda que não declaradas, revoluções, revoltas, perturbação da ordem pública, anexações ou factos de efeitos análogos;
+
+o) Eventos catastróficos, tais como terramotos, maremotos, erupções vulcânicas, tufões, ciclones ou inundações ou acidentes nucleares, verificados fora de Portugal, sempre que os seus efeitos não sejam de outro modo cobertos.
+
+2 - Para efeitos do disposto no número anterior, entende-se por 'país terceiro' país que não seja o do devedor nem o da seguradora ou o do titular da apólice.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/99 - Diário da República n.º 137/1999, Série I-A de 1999-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1999-309002), em vigor a partir de 1999-06-20

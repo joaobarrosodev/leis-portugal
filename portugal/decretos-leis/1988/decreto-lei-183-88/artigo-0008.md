@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Contrato de seguro
 
-1 - Dos contratos de seguro a que se referem os capítulos anteriores deve constar, além do estabelecido no Código Comercial, o seguinte:
+1 - Dos contratos de seguro a que se referem os capítulos anteriores deve constar, além do estabelecido no Código Comercial e, bem assim, no n.º 1 do artigo 178.º do Decreto-Lei n.º 94-B/98, de 17 de Abril, e no artigo 13.º do Decreto-Lei n.º 176/95, de 26 de Julho, o seguinte:
 
 a) Identificação do tomador do seguro e do segurado, no caso de as duas figuras não coincidirem na mesma pessoa;
 
@@ -12,4 +12,4 @@ d) Prazos de participação do sinistro e de pagamento das indemnizações.
 
 2 - A seguradora tem a faculdade de, na apólice, subordinar a eficácia do seguro a condição, bem como estabelecer prazos constitutivos de sinistro.
 
-3 - As condições gerais e especiais das apólices serão aprovadas pelo Instituto de Seguros de Portugal, nos termos legais e regulamentares em vigor, sem prejuízo do disposto no artigo 16.º, e encontram-se submetidas às regras sobre registo de documentos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/99 - Diário da República n.º 137/1999, Série I-A de 1999-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1999-309002), em vigor a partir de 1999-06-20

@@ -12,4 +12,6 @@ d) Variações cambiais relativamente a contratos cujo pagamento seja estipulado
 
 e) Elevação anormal e imprevisível dos custos de produção resultante da alteração das condições económicas que afectem o fabrico dos bens, a execução dos trabalhos ou a prestação dos serviços.
 
-2 - Os Ministros das Finanças e do Comércio e Turismo podem definir, mediante portaria conjunta, outros riscos susceptíveis de cobertura no âmbito do seguro de créditos.
+2 - Os Ministros das Finanças e da Economia podem definir, mediante portaria conjunta, outros riscos susceptíveis de cobertura no âmbito do seguro de créditos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/99 - Diário da República n.º 137/1999, Série I-A de 1999-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1999-309002), em vigor a partir de 1999-06-20
