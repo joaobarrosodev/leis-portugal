@@ -140,7 +140,9 @@ Mutuário: República Portuguesa.
 
 Executor do projecto: Junta Autónoma de Estradas (JAE).
 
-Finalidade: financiamento parcial do projecto designado «Estradas XII» - construção de diversos lanços de estrada em 4 IP, 3 IC, e 3 CN.
+Finalidade: financiamento parcial do projecto 'Estradas das XI' - construção de diversos lanços de estrada em quatro IP, três IC e três EN.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 76/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/76-1994-249181), publicado em 1994-05-31.
 
 Montante: até ao equivalente a PTE 12000 milhões - 1.ª parcela.
 
