@@ -1,0 +1,5 @@
+###### Artigo 7º
+
+1. Sem prejuízo das disposições nacionais e comunitárias relativas ao acesso ao mercado, o transporte ferroviário de mercadorias perigosas entre os territórios da Comunidade e de países terceiros, será autorizado na medida em que respeite o disposto no RID.
+
+2. A presente directiva não prejudica o direito dos Estados-membros de adoptarem no seu território, depois de informada a Comissão, regulamentação relativa aos transportes ferroviários de mercadorias perigosas efectuados a partir das Repúblicas da antiga União Soviética que não são partes contratantes da COTIF, ou com esse destino. Essa regulamentação será aplicável apenas aos transportes ferroviários de mercadorias perigosas (em pacotes, a granel ou em cisternas) por vagões de caminho-de-ferro autorizados num Estado que não seja parte contratante da COTIF. Os Estados-membros interessados garantirão, através de medidas e obrigações adequadas, a manutenção de um nível de segurança equivalente ao previsto na regulamentação do RID. No caso de alguns Estados-membros, as disposições referidas neste número serão aplicáveis apenas aos vagões-cisterna.
