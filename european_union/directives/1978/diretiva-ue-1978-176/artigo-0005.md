@@ -1,6 +1,6 @@
-###### Artigo 5o
+###### Artigo 5.º
 
-Em caso de descarga ou imersão, a autoridade competente, em conformidade com o artigo 2o e com base nas informações fornecidas nos termos do Anexo I, pode conceder a autorização referida no artigo 4o, desde que:
+Em caso de descarga ou imersão, a autoridade competente, em conformidade com o artigo 2.o e com base nas informações fornecidas nos termos do Anexo I, pode conceder a autorização referida no artigo 4.o, desde que:
 
 a) A eliminação dos detritos não possa ser efectuada por meios mais apropriados;
 

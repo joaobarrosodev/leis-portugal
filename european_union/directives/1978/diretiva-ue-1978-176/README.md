@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-02-25 | Directiva 78/176/CEE do Conselho, de 20 de Fevereiro de 1978 |
+| 1991-12-23 | leis-portugal (ato por identificar) |

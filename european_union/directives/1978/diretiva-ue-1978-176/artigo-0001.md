@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 1. A presente directiva tem por objectivo a prevenção e a diminuição progressiva, tendo em vista a sua eliminação, da poluição provocada pelos detritos provenientes da indústria do dióxido de titânio.
 
@@ -10,17 +10,17 @@ A descarga de qualquer resíduo resultante do processo de produção do dióxido
 
 b) Detrito:
 
-- qualquer resíduo resultante do processo de produção de dióxido de titânio de que o detentor se desfaz ou tem a obrigação de se desfazer por força das disposições nacionais em vigor,
+— qualquer resíduo resultante do processo de produção de dióxido de titânio de que o detentor se desfaz ou tem a obrigação de se desfazer por força das disposições nacionais em vigor,
 
-- qualquer resíduo resultante de um processo de tratamento de um resíduo mencionado no primeiro travessão;
+— qualquer resíduo resultante de um processo de tratamento de um resíduo mencionado no primeiro travessão;
 
 c) Eliminação:
 
-- a recolha, a triagem, o transporte e o tratamento dos detritos, assim como a sua armazenagem e o seu depósito sobre ou no solo e a sua injecção no solo,
+— a recolha, a triagem, o transporte e o tratamento dos detritos, assim como a sua armazenagem e o seu depósito sobre ou no solo e a sua injecção no solo,
 
-- a descarga nas águas de superfície, nas águas subterrâneas ou no mar, assim como a imersão no mar,
+— a descarga nas águas de superfície, nas águas subterrâneas ou no mar, assim como a imersão no mar,
 
-- as operações de transformação necessárias à sua reutilização, recuperação ou reciclagem;
+— as operações de transformação necessárias à sua reutilização, recuperação ou reciclagem;
 
 d) Estabelecimentos industriais já existentes:
 
