@@ -1,7 +1,11 @@
 ###### Artigo 26.º — (Fiscalização dos dados)
 
-1 - Sem prejuízo das competências próprias da Comissão Nacional de Protecção de Dados, a actividade dos centros de dados é fiscalizada por uma comissão constituída por 3 magistrados, membros do ministério público e designados pela Procuradoria-Geral da República, que elegerão de entre si o presidente.
+1 - A actividade dos centros de dados é exclusivamente fiscalizada por uma comissão constituída por três magistrados do Ministério Público, que elegerão entre si o presidente, sem prejuízo do disposto no n.º 3 do artigo seguinte.
 
-2 - A fiscalização exerce-se através de verificações periódicas dos programas, dados e informações por amostragem, fornecidos sem referência nominativa.
+2 - A comissão referida no número anterior tem sede na Procuradoria-Geral da República, que assegura os serviços de apoio necessários, sendo os seus membros designados e empossados pelo Procurador-Geral da República, aplicando-se-lhes, com as devidas adaptações, o disposto nos artigos 9.º a 12.º
 
-3 - A comissão deve ordenar o cancelamento ou rectificação de dados recolhidos que envolvam violação dos direitos, liberdades e garantias consignados na Constituição e na lei e, se for caso disso, exercer a correspondente acção penal.
+3 - A fiscalização exerce-se através de verificações periódicas dos programas, dados e informações por amostragem, fornecidos sem referência nominativa.
+
+4 - A comissão deve ordenar o cancelamento ou rectificação de dados recolhidos que envolvam violação dos direitos, liberdades e garantias consignadas na Constituição e na lei e, se for caso disso, exercer a correspondente acção penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26

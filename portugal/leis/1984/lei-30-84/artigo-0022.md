@@ -1,17 +1,15 @@
-###### Artigo 22.º — (Comissão Técnica)
+###### Artigo 22.º — Secretário-geral da Comissão Técnica
 
-1 - O Conselho Superior de Informações é assessorado, em permanência, pela Comissão Técnica.
+1 - O secretário-geral da Comissão Técnica goza de todos os direitos e regalias conferidos aos directores dos serviços de informações e dispõe de um gabinete de apoio com a composição e nas condições de prestação de serviço que forem fixadas pelo Primeiro-Ministro.
 
-2 - A Comissão Técnica funciona no âmbito do Conselho Superior de Informações.
+2 - Sem prejuízo da competência própria da Comissão Técnica, compete ao secretário-geral:
 
-3 - A Comissão Técnica é composta pelo director do Serviço de Informações Estratégicas de Defesa, pelo director do Serviço de Informações de Segurança, pelo chefe da Divisão de Informações do Estado-Maior-General das Forças Armadas e pelo secretário-geral.
+a) Assegurar o apoio funcional necessário aos trabalhos do Conselho Superior de Informações;
 
-4 - À Comissão Técnica compete:
+b) Garantir a articulação entre a Comissão Técnica e os outros órgãos e serviços do Sistema de Informações da República Portuguesa;
 
-a) Coordenar tecnicamente a actividade dos serviços, de acordo com as orientações provenientes do Conselho Superior de Informações;
+c) Transmitir informações pontuais e sistemáticas às entidades que lhe forem indicadas pelo Primeiro-Ministro;
 
-b) Emitir os pareceres que lhe sejam solicitados pelo Conselho Superior de Informações.
+d) Desenvolver a sua actividade, elaborar estudos e preparar documentos, de acordo com as orientações e determinações do Primeiro-Ministro.
 
-5 - Ao secretário-geral da Comissão Técnica compete assegurar o apoio funcional necessário aos trabalhos do Conselho Superior de Informações.
-
-6 - O secretário-geral da Comissão Técnica é nomeado e exonerado pelo Primeiro-Ministro mediante parecer dos restantes membros do Governo com assento no Conselho Superior de Informações.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26

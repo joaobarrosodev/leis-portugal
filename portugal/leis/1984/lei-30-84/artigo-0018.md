@@ -6,23 +6,21 @@
 
 a) Os vice-primeiros-ministros, se os houver;
 
-b) Os ministros de Estado, se os houver;
+b) Os ministros de Estado e da Presidência, se os houver;
 
-c) Os Ministros da Defesa Nacional, da Administração Interna, da Justiça, dos Negócios Estrangeiros e das Finanças e do Plano e os Ministros da República para as Regiões Autónomas dos Açores e da Madeira;
+c) Os Ministros da Defesa Nacional, da Administração Interna, da Justiça, dos Negócios Estrangeiros, das Finanças e os Ministros da República para as Regiões Autónomas dos Açores e da Madeira;
 
 d) Os Presidentes dos Governos Regionais dos Açores e da Madeira;
 
 e) O Chefe do Estado-Maior-General das Forças Armadas;
 
-f) O director do Serviço de Informações Estratégicas de Defesa;
+f) O director do Serviço de Informações Estratégicas de Defesa e Militares;
 
-g) O chefe da Divisão de Informações Militares do Estado-Maior-General das Forças Armadas;
+g) O director do Serviço de Informações de Segurança;
 
-h) O director do Serviço de Informações de Segurança;
+h) O secretário-geral da Comissão Técnica;
 
-i) O secretário-geral da Comissão Técnica.
-
-3 - O Conselho Superior de Informações reúne mediante convocação do Primeiro-Ministro.
+3 - O Conselho Superior de Informações funciona na Presidência do Conselho de Ministros e reúne mediante convocação do Primeiro-Ministro.
 
 4 - Compete ao Conselho Superior de Informações:
 
@@ -30,4 +28,6 @@ a) Aconselhar e coadjuvar o Primeiro-Ministro na coordenação dos serviços de 
 
 b) Pronunciar-se sobre todos os assuntos que lhe forem submetidos em matéria de informações pelo Primeiro-Ministro ou, com autorização deste, por qualquer dos seus membros;
 
-c) Propor a orientação da actividade de pesquisa pelos vários serviços de informações.
+c) Propor a orientação das actividades a desenvolver pelos serviços de informações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26
