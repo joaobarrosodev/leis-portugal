@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-08-26 | Portaria n.º 545/80 |
+| 1981-07-22 | leis-portugal (ato por identificar) |
