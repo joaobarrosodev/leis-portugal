@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-08-13 | Regulamento (CE) n° 1750/1999 da Comissão de 23 de Julho de 1999 |
+| 2002-03-22 | leis-portugal (ato por identificar) |
