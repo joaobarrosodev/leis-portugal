@@ -20,6 +20,8 @@ g) Incumprimento culposo de decisões judiciais ou arbitrais.
 
 3 - Caso a concessionária não promova a correcção ou reparação das consequências do incumprimento nos termos determinados pelo concedente, pode este rescindir a concessão, mediante notificação enviada à concessionária.
 
-4 - A rescisão é da competência do membro do Governo responsável pela área das comunicações e produz efeitos mediante notificação ao concessionário, independentemente de qualquer outra formalidade.
+4 - A rescisão é da competência do membro do Governo responsável pela área das comunicações e produz efeitos mediante notificação à concessionária, independentemente de qualquer outra formalidade.
 
 5 - Em caso de rescisão, a universalidade constituída por todos os bens e direitos afectos, de modo permanente e necessário, à concessão reverte a favor do Estado, sem qualquer indemnização e sem prejuízo da responsabilidade civil em que incorrer a concessionária e das sanções previstas na lei ou no contrato de concessão.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 23-A/99 - Diário da República n.º 303/1999, 2º Suplemento, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-a-1999-249984), produz efeitos a partir de 1999-11-09

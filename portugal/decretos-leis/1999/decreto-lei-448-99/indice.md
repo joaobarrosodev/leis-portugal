@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
 
 #### Secção I — Definições

@@ -6,4 +6,6 @@
 
 3 - O montante das multas aplicadas nos termos do presente artigo reverte para o Estado em 60% e para o ICP em 40%.
 
-4 - O pagamento das multas aplicadas nos termos do presente artigo não isenta a concessionária da responsabilidade civil por perdas e danos resultantes da infracção.
+4 - O pagamento das multas aplicadas nos termos da presente base não isenta a concessionária da responsabilidade civil por perdas e danos resultantes da infracção.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 23-A/99 - Diário da República n.º 303/1999, 2º Suplemento, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-a-1999-249984), produz efeitos a partir de 1999-11-09

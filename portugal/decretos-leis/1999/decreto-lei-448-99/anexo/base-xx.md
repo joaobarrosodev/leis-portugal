@@ -18,4 +18,6 @@ a) A criação e encerramento dos estabelecimentos postais;
 
 b) A alteração do horário de funcionamento dos estabelecimentos postais, tendo em conta as necessidades do serviço e os níveis de procura.
 
-3 - Compete à concessionária a suspensão ou cessação, temporária ou definitiva, total ou parcial, dos serviços não abrangidos na concessão, ouvido o ICP.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 150/2001 - Diário da República n.º 105/2001, Série I-A de 2001-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2001-316079), em vigor a partir de 2001-08-05
