@@ -10,7 +10,9 @@ Manda o Governo, pelos Ministros da Defesa Nacional e das Obras Públicas, Trans
 
 2.º Os impressos referidos no número anterior são adoptados para uso exclusivo das Forças Armadas, em substituição dos impressos dos modelos aprovados pelo [Decreto n.º 8023](https://diariodarepublica.pt/dr/detalhe/decreto/8023-1922-570080), de 4 de Fevereiro de 1922, e pela [Portaria n.º 13565](https://diariodarepublica.pt/dr/detalhe/portaria/13565-1951-625459), de 9 de Junho de 1951.
 
-3.º A presente portaria produz efeitos a partir de 1 de Julho de 1989.
+3.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 873/89](https://diariodarepublica.pt/dr/detalhe/portaria/873-1989-548809), publicado em 1989-10-10.
 
 Ministérios da Defesa Nacional e das Obras Públicas, Transportes e Comunicações.
 
