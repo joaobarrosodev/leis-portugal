@@ -24,7 +24,7 @@ e) Grupo Regional de Trânsito n.º 1 - Lisboa:
 
 4) Destacamento de Trânsito n.º 14 - Carregado;
 
-f) Grupo Regional de Trânsito n.º 2 - Fogueteiro, provisoriamente em:
+f) Grupo Regional de Trânsito n.º 2 - Fogueteiro, provisoriamente em Santarém:
 
 1) Destacamento de Trânsito n.º 21 - Fogueteiro;
 
@@ -69,3 +69,5 @@ i) Grupo Regional de Trânsito n.º 5 - Coimbra:
 5) Destacamento de Trânsito n.º 55 - Castelo Branco.
 
 5 - ...
+
+> Alterado pelo/a [Declaração de Rectificação n.º 64/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1993-409490), publicado em 1993-03-31.
