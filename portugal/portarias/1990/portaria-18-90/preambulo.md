@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades englobadas pela poligonal constante da planta anexa, denominadas «Herdade da Defesa da Bobadela de Baixo» e «Herdade da Defesa da Bobadela de Cima», situadas na freguesia de Capelins, concelho de Alandroal, perfazendo uma área total de 1521,7000 ha.
 
-2.º Nesta área, até 31 de Maio de 2001, é concessionada à SOCAÇA - Coutadas da Bobadela, Lda., a exploração de uma zona de caça turística (processo n.º 146 da Direcção-Geral das Florestas).
+2.º Nesta área, até 14 de Outubro de 2001, é concessionada à SOCAÇA - Coutadas da Bobadela, Lda., a exploração de uma zona de caça turística (processo n.º 146 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 80/2000](https://diariodarepublica.pt/dr/detalhe/portaria/80-2000-414224), publicado em 2000-02-19.
 
 3.º Nesta zona de caça e facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 
