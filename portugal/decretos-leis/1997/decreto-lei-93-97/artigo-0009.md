@@ -10,8 +10,10 @@ c) Zelar pelo bom estado de conservação, operacionalidade e segurança dos edi
 
 d) Regulamentar e assegurar o cumprimento da boa utilização e manutenção dos equipamentos e embarcações;
 
-e) Desenvolver, em articulação com a DFAP, as actividades referidas na alínea d) do artigo anterior;
+e) Desenvolver, em articulação com a DFAP, as actividades referidas na alínea b) do artigo anterior;
 
 f) Coordenar, em articulação com a DFAP, a gestão dos equipamentos educativos com vista à optimização dos recursos disponíveis;
 
 g) Assegurar o desenvolvimento do processo de informatização da EPMC.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14-D/97 - Diário da República n.º 175/1997, 3º Suplemento, Série I-A de 1997-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-d-1997-484777), em vigor a partir de 1997-07-31

@@ -67,3 +67,5 @@
 [Artigo 26.º — Transição de património](artigo-0026.md)
 
 [Artigo 27.º — Revogações](artigo-0027.md)
+
+[Assinatura](assinatura.md)
