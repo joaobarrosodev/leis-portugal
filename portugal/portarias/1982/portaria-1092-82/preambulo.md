@@ -102,7 +102,7 @@ Quaisquer alterações ou inserções de espécies documentais e respectivos pra
 
 (Disposições transitórias)
 
-Num período de 3 anos não poderão ser utilizadas as espécies documentais cujos prazos de conservação tenham decorrido, sem que para o efeito tenha sido emitido parecer pela comissão a que se refere o n.º 9.º
+Até que sejam definidos os conteúdos documentais com interesse histórico não poderão ser inutilizados os originais ou exemplares únicos de quaisquer espécies documentais, constantes ou não do anexo à Portaria n.º 1092/82, de 19 de Novembro, mesmo que tenham decorrido os prazos de conservação no mesmo referidos.
 
 12.º
 
@@ -117,3 +117,5 @@ Ministério do Trabalho, 4 de Novembro de 1982. - O Ministro do Trabalho, Luís 
 Prazos mínimos de conservação de espécies documentais
 
 (ver documento original)
+
+> Alterado pelo/a [Portaria n.º 131/86 - Diário da República n.º 77/1986, Série I de 1986-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/131-1986-196245), em vigor a partir de 1986-04-03
