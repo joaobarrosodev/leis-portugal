@@ -4,7 +4,9 @@ Considerando o disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei 
 
 Determina-se:
 
-1 - É criado no quadro de pessoal do Gabinete de Gestão Financeira do Ministério da Justiça, aprovado pelo [Decreto Regulamentar n.º 53/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/53-1983-452521), de 23 de Junho, um lugar de assessor, a extinguir quando vagar.
+1 - É criado no quadro de pessoal do Gabinete de Gestão Financeira do Ministério da Justiça, aprovado pelo [Decreto Regulamentar n.º 55/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/55-1983-452503), de 23 de Junho, um lugar de assessor, a extinguir quando vagar.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 42/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1991-477103), publicado em 1991-03-30.
 
 2 - A criação do lugar referido no número anterior produz efeitos desde 6 de Novembro de 1990.
 
