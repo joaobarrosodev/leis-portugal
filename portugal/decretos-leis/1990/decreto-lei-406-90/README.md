@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-12-26 | Decreto-Lei n.º 406/90 |
+| 1995-05-21 | leis-portugal (ato por identificar) |
