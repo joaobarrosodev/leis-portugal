@@ -2,4 +2,6 @@ De acordo com o disposto na parte final do n.º 2 do artigo 6.º do [Decreto-Lei
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1991/10/229b00/51875191.pdf)
 
-10.ª Delegação da Direcção-Geral da Contabilidade Pública. - A Directora, Maria Isabel Teixeira Freire Alves.
+10.ª Delegação da Direcção-Geral da Contabilidade Pública, 11 de Setembro de 1991. - A Directora, Maria Isabel Teixeira Freire Alves.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 250/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/250-1991-406727), publicado em 1991-10-31.
