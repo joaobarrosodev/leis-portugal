@@ -22,4 +22,6 @@ i) Informar a CMVM, sempre que esta o solicite, sobre as aplicações referidas 
 
 j) Praticar todos os actos adequados à boa gestão dos créditos e das respectivas garantias, caso a gestão não seja assegurada pelo cedente ou por terceiro;
 
-l) Autorizar a alienação e a oneração de créditos do fundo, nos casos previstos no n.º 5 do artigo 12.º
+l) Autorizar a alienação e a oneração de créditos do fundo, nos casos previstos nos n.ºs 5 e 6 do artigo 12.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 303/2003 - Diário da República n.º 281/2003, Série I-A de 2003-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-2003-429629), em vigor a partir de 2003-12-06

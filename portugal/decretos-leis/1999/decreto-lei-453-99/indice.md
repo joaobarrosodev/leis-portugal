@@ -160,20 +160,22 @@
 
 [Artigo 60.º — Requisitos gerais](artigo-0060.md)
 
-[Artigo 61.º — Reembolso das obrigações titularizadas](artigo-0061.md)
+[Artigo 61.º — Reembolso das obrigações titularizadas e pagamento de despesas com a emissão](artigo-0061.md)
 
 [Artigo 62.º — Princípio da segregação](artigo-0062.md)
 
-[Artigo 63.º — Garantia dos credores obrigacionistas](artigo-0063.md)
+[Artigo 63.º — Garantia dos credores obrigacionistas e demais credores da emissão](artigo-0063.md)
 
-[Artigo 64.º — Limites da emissão](artigo-0064.md)
+[Artigo 64.º — Requisitos e limites da emissão](artigo-0064.md)
 
-[Artigo 65.º — Supervisão e regulamentação](artigo-0066.md)
+[Artigo 65.º — Representante comum dos obrigacionistas](artigo-0065.md)
+
+[Artigo 66.º — Supervisão e regulamentação](artigo-0066.md)
 
 ### Capítulo IV — Disposições finais
 
-[Artigo 66.º — Actividade de intermediação em valores mobiliários](artigo-0067.md)
+[Artigo 67.º — Actividade de intermediação em valores mobiliários](artigo-0067.md)
 
-[Artigo 67.º — Ilícitos de mera ordenação social](artigo-0068.md)
+[Artigo 68.º — Ilícitos de mera ordenação social](artigo-0068.md)
 
 [Assinatura](assinatura.md)

@@ -26,6 +26,8 @@ d) Relação das sociedades em cujo capital a pessoa colectiva detenha participa
 
 5 - A CMVM pode solicitar aos requerentes informações complementares que sejam necessárias para a apreciação do pedido de autorização.
 
-6 - A CMVM, antes de decidir, solicita informações ao Banco de Portugal e ao Instituto de Seguros de Portugal respeitantes à idoneidade, à disponibilidade e à experiência profissional, se aplicável, dos membros dos órgãos de administração ou de fiscalização e dos titulares de participações qualificadas, devendo aquelas entidades, se for caso disso, prestar as referidas informações no prazo de 20 dias.
+6 - A CMVM, antes de decidir, solicita informações ao Banco de Portugal e ao Instituto de Seguros de Portugal respeitantes à idoneidade, à disponibilidade e à experiência profissional, se aplicável, dos membros dos órgãos de administração ou de fiscalização e dos titulares de participações qualificadas, devendo aquelas entidades, se for caso disso, prestar as referidas informações no prazo de 10 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 303/2003 - Diário da República n.º 281/2003, Série I-A de 2003-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-2003-429629), em vigor a partir de 2003-12-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

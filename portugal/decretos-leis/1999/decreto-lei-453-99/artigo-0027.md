@@ -2,7 +2,7 @@
 
 1 - A constituição de fundos depende de autorização da CMVM.
 
-2 - O pedido de autorização, a apresentar pela sociedade gestora, deve ser instruído com os seguintes documentos:
+2 - O pedido de autorização a apresentar pela sociedade gestora deve ser instruído com os seguintes documentos:
 
 a) Projecto do regulamento de gestão;
 
@@ -40,8 +40,10 @@ e) O risco de insolvência inerente a cada unidade de titularização.
 
 7 - A CMVM pode solicitar à sociedade gestora os esclarecimentos e as informações complementares que repute adequados, bem como as alterações necessárias aos documentos que instruem o pedido.
 
-8 - A decisão deve ser notificada pela CMVM à requerente no prazo de 30 dias a contar da data de recepção do pedido ou, se for o caso, da recepção dos pareceres previstos no n.º 3, das informações complementares ou dos documentos alterados a que se refere o número anterior, mas em caso nenhum depois de decorridos 90 dias sobre a data de apresentação do pedido.
+8 - A decisão deve ser notificada pela CMVM à requerente no prazo de 30 dias a contar da data de recepção do pedido ou, se for o caso, da recepção dos pareceres previstos no n.º 5, das informações complementares ou dos documentos alterados a que se refere o número anterior, mas em caso nenhum depois de decorridos 90 dias sobre a data de apresentação do pedido.
 
 9 - Quando a sociedade gestora requeira que a emissão das unidades de titularização se realize por recurso a subscrição pública, a concessão de autorização implica o registo da oferta pública de subscrição.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 303/2003 - Diário da República n.º 281/2003, Série I-A de 2003-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-2003-429629), em vigor a partir de 2003-12-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
