@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-06-15 | Decreto-Lei n.º 168/94 |
 | 1994-06-30 | Declaração de Rectificação n.º 88/94 |
+| 2005-02-18 | Decreto-Lei n.º 39/2005 |
