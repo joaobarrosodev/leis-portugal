@@ -1,6 +1,6 @@
-#### SECÇÃO II — Do pessoal não docente
+###### Artigo 9.º
 
-Art. 9.º - 1 - A secretaria dos institutos é dirigida por um secretário com categoria equivalente à de chefe de divisão, para todos os efeitos legais.
+1 - A secretaria dos institutos é dirigida por um secretário com categoria equivalente à de chefe de divisão, para todos os efeitos legais.
 
 2 - Compete ao secretário:
 

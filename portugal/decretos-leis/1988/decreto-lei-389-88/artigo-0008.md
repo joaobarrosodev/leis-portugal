@@ -1,6 +1,6 @@
-#### SECÇÃO I — Do pessoal docente
+###### Artigo 8.º
 
-Art. 8.º - 1 - Os quadros do pessoal docente dos institutos passam a ser os constantes do mapa I anexo ao presente diploma, que do mesmo faz parte integrante.
+1 - Os quadros do pessoal docente dos institutos passam a ser os constantes do mapa I anexo ao presente diploma, que do mesmo faz parte integrante.
 
 2 - A estrutura orgânica dos quadros referidos no número anterior será aprovada por portaria do Ministro da Educação, sob proposta do respectivo conselho científico.
 
