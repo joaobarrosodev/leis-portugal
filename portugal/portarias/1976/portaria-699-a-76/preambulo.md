@@ -4,7 +4,9 @@ Em cumprimento do disposto no artigo 15.º do [Decreto n.º 762/76](https://diar
 
 1. As revisões pessoal e de bagagem serão realizadas por pessoal convenientemente especializado para o efeito, sob orientação directa de pessoal do quadro auxiliar técnico, em termos a definir.
 
-A Direcção-Geral das Alfândegas providenciará no sentido de estarem concluídos, no final do ano de 1977, os cursos de formação adequados a esta especialização.
+A Direcção-Geral das Alfândegas providenciará no sentido de estarem concluídos, no final do ano de 1978, os cursos de formação adequados a esta especialização.
+
+> Alterado pelo/a [Portaria n.º 766/77](https://diariodarepublica.pt/dr/detalhe/portaria/766-1977-280250), publicado em 1977-12-20.
 
 Os participantes nos cursos de formação serão recrutados de entre os actuais fiéis do quadro do tráfego, com idade não superior a 55 anos.
 
