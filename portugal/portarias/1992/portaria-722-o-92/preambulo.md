@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Mido, Leomil e Cenouras, município de Almeida, com uma área de 2698 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Mido, Leomil e Cenouras, município de Almeida, com a área de 2653 ha.
+
+> Alterado pelo/a [Portaria n.º 943/97](https://diariodarepublica.pt/dr/detalhe/portaria/943-1997-650328), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 943/97](https://diariodarepublica.pt/dr/detalhe/portaria/943-1997-650328), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caça e Pesca do Planalto do Coa (registo na Direcção-Geral das Florestas n.º 2.848.91), com sede em Mido, Almeida, a zona de caça associativa do Planalto do Coa (processo n.º 1038 da Direcção-Geral das Florestas).
 
