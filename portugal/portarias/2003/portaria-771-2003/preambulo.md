@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal de São Marcos (processo n.º 3318-DGF), pelo período de seis anos, e transferida a sua gestão para a Associação de Caçadores de São Marcos, com o número de pessoa colectiva 506353826 e sede na Rua de Timor, 3, 7750 Mértola.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Salvador, município de Serpa, com a área de 4125,80 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Salvador, município de Serpa, com a área de 3655 ha.
+
+> Alterado pelo/a [Portaria n.º 1264-AE/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1264-ae-2004-615988), publicado em 2004-09-29.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
