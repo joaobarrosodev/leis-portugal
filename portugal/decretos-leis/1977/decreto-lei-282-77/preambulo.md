@@ -19,9 +19,3 @@ Exigindo que a Ordem dos Médicos, agora renovada, exerça a sua actividade com 
 8. Não pode deixar de caber ao Governo, no uso dos poderes legislativos que lhe são próprios, a aprovação do Estatuto da Ordem dos Médicos, dados os importantes fins públicos que esta prossegue, a necessidade de ser conferida à inscrição na Ordem carácter obrigatório, a atribuição de funções deontológicas e de poder disciplinar. De resto, a revogação do anterior estatuto, aprovado por decreto-lei, teria sempre de ser feita por via legislativa.
 
 Assim, o Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-> Alterado pelo/a [Declaração - Diário da República n.º 174/1977, Série I de 1977-07-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-251407), em vigor a partir de 1977-07-29
-
-> Alterado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12
-
-> Alterado pelo/a [Declaração - Diário da República n.º 221/1977, Série I de 1977-09-23](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-278539), em vigor a partir de 1977-09-23

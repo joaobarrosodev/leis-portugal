@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1977-07-29 | Declaração |
 | 1977-09-12 | Declaração |
 | 1977-09-23 | Declaração |
+| 1994-08-25 | Decreto-Lei n.º 217/94 |
