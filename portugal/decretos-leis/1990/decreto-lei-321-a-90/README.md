@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-10-15 | Decreto-Lei n.º 321-A/90 |
+| 1990-11-30 | Declaração |

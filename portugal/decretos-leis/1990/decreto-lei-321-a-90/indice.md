@@ -36,6 +36,8 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo Estatutos da sociedade
 
 ### Capítulo I — Firma, sede, objecto
@@ -53,6 +55,8 @@
 [Artigo 5.º](anexo-estatutos-da-sociedade/artigo-0005.md)
 
 ### Capítulo III — Órgãos sociais
+
+[Artigo 6.º](anexo-estatutos-da-sociedade/artigo-0006.md)
 
 #### Secção I — Assembleia geral
 
