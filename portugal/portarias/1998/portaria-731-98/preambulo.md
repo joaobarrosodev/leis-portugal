@@ -6,7 +6,9 @@ Ouvidos o Conselho Cinegético Municipal e o Conselho Nacional da Caça e da Con
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Ervedosa do Douro, município de São João da Pesqueira, com uma área de 1327 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Ervedosa do Douro, município de São João da Pesqueira, com uma área de 1109,35 ha.
+
+> Alterado pelo/a [Portaria n.º 1162/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2000-584454), publicado em 2000-12-07.
 
 2.º Pela presente portaria é concessionada, pelo período de seis anos, ao Clube de Caça e Pesca de Ervedosa do Douro (registo na Direcção-Geral das Florestas n.º 1.572.89), com sede em Ervedosa do Douro, São João da Pesqueira, a zona de caça associativa de Ervedosa do Douro (processo n.º 2066 da Direcção-Geral das Florestas).
 
@@ -24,4 +26,4 @@ Assinada em 20 de Agosto de 1998.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1998/09/209b00/47274728.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2000/12/282b00/70117012.pdf)
