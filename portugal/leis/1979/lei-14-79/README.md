@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1974-05-21 | leis-portugal (ato por identificar) |
 | 1979-08-17 | Declaração |
 | 1979-10-10 | Declaração |
+| 1983-01-01 | Decreto-Lei n.º 400/82 |

@@ -13,3 +13,5 @@
 6 - A decisão da Comissão Nacional de Eleições tem de ser tomada por maioria absoluta dos seus membros.
 
 > Nota: [Resolução n.º 104/82 - Diário da República n.º 149/1982, Série I de 1982-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao/104-1982-395477) Declara, com força obrigatória geral, a inconstitucionalidade deste artigo, na parte em que atribui à Comissão Nacional de Eleições a competência para aplicação da sanção cominada no artigo 133.º da presente lei, por ofensa do disposto no n.º 3 do artigo 37.º, conjugado com o seu n.º 2, da Constituição.
+
+> Declarada Inconstitucionalidade pelo/a [Resolução n.º 104/82 - Diário da República n.º 149/1982, Série I de 1982-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao/104-1982-395477), em vigor a partir de 1974-05-21
