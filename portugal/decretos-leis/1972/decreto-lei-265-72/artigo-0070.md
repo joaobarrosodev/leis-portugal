@@ -36,7 +36,7 @@ a) Ponto superior:
 
 b) Ponto inferior:
 
-1) No caso de não haver cobro ou forro interior: ponto de intersecção da referida linha com a face superior da caverna que intersecta ou, se não intersectar caverna alguma, com a recta que una os dois cantos superiores, mais próximos entre si, das secções feitas nas cavernas adjacentes pelo plano longitudinal da embarcação; se a referida linha intersectar a face superior de uma caverna reforçada isolada ou vau reforçado isolado, esta ou este não são de considerar e procede-se como no seguinte caso indicado acima;
+1) No caso de não haver cobro ou forro interior: ponto de intersecção da referida linha com a face superior da caverna que intersecta ou, se não intersectar caverna alguma, com a recta que una os dois cantos superiores, mais próximos entre si, das secções feitas nas cavernas adjacentes pelo plano longitudinal da embarcação; se a referida linha intersectar a face superior de uma caverna reforçada isolada ou vau reforçado isolado, esta ou este não são de considerar e procede-se como no segundo caso indicado acima;
 
 2) No caso de haver duplo fundo: ponto de intersecção da referida linha com a face superior do tecto do duplo fundo, prolongado sobre poços de esgoto quando os haja;
 
@@ -55,3 +55,5 @@ b) Linha inferior:
 3) No caso de haver cobro ou forro interior sobre as cavernas, em embarcações de madeira, ou sobre o duplo fundo, noutras embarcações: linha de intersecção com o plano transversal considerado de uma superfície, paralela à face inferior do cobro ou forro interior, situada acima dessa face 65 mm, qualquer que seja a espessura do cobro ou forro;
 
 3) Se o sistema de construção é diferente dos considerados nas subalineas 1) e 2) anteriores: compete à D. M. M. definir, caso por caso, como medir o pontal de sinal.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

@@ -22,6 +22,8 @@ a) A capitania elabora o certificado em quadruplicado, com o número de registo 
 
 b) A D. M. M. e a capitania do local de arqueação procedem nos termos da alínea c) do n.º 2.
 
-5. Quando a arqueação é feita por peritos da capitania no porto de registo, esta capitania elabora o certificado em triplicado, entrega o original ao proprietário, envia uma cópia à D. M. M. e arquiva a outra cópia.
+5. Quando a arqueação é feita por peritos da capitania do porto de registo, esta capitania elabora o certificado em triplicado, entrega o original ao proprietário, envia uma cópia à D. M. M. e arquiva a outra cópia.
 
 6. No caso de embarcações já registadas que sejam arqueadas por terem mudado de motor ou sofrido outras modificações, observa-se o disposto nos números anteriores.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

@@ -4,7 +4,7 @@ Aos delegados marítimos compete:
 
 a) Dirigir e fiscalizar os serviços da sua delegação, em conformidade com as disposições legais e as ordens e instruções superiores;
 
-b) Dar cumprimento ao disposto nas alíneas b), f), i), j), l), o), p), q), r), u), x), aa), ee), ff), gg), ll), mm), nn), pp), rr) e tt) do n.º 1 do artigo anterior, na parte que lhes competir.
+b) Dar cumprimento ao disposto nas alíneas b), f), i), j), l), o), p), q), r), u), x), aa), ee), ff), gg), ll), mm), nn), pp), rr) e tt) do n.º 1 do artigo anterior, na parte que lhes competir;
 
 c) Efectuar o registo de propriedade, a matrícula das tripulações e a determinação das lotações das embarcações de pesca e de tráfego locais, nos termos do disposto no capítulo V do presente diploma relativamente ao registo de embarcações, e nas condições estabelecidas no R. I. M., quanto à determinação das lotações e matrículas;
 
@@ -35,3 +35,5 @@ p) Organizar, em conformidade com a lei e ordens superiores, e enviar à capitan
 1) Todos os elementos necessários ao cumprimento do disposto na alínea cc) do n.º 1 do artigo anterior;
 
 2) Mapas, relações, requisições e mais documentos relativos ao serviço a seu cargo.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

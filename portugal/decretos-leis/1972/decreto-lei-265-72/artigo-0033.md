@@ -10,7 +10,7 @@ b) De carga, as que não são de passageiros.
 
 a) De carga geral, as destinadas ao transporte de mercadorias de diversa natureza;
 
-b) Especializadas, as que oferecerem a totalidade da sua capacidade de carga para transporte de mercadoria ou mercadorias com características uniformes em relação às necessidades do transporte marítimo.
+b) Especializadas, as que oferecem a totalidade da sua capacidade de carga para transporte de mercadoria ou mercadorias com características uniformes em relação às necessidades do transporte marítimo.
 
 3. As embarcações de comércio podem ainda receber as seguintes designações acessórias;
 
@@ -21,3 +21,5 @@ b) Embarcações de passageiros de convés, de peregrinos ou de emigrantes - as 
 4. A classificação de embarcações de passageiros, para efeitos da cobrança das imposições portuárias, continuará a fazer-se nos termos dos diplomas especiais aplicáveis, independentemente do disposto no presente diploma.
 
 5. A classificação a que se refere o n.º 2 pode ser alterada por portaria do Ministro da Marinha.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

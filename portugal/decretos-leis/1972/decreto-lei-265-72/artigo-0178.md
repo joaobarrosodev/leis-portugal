@@ -9,3 +9,5 @@
 4. A embarcação que tenha espia dada para outra ou para terra, quando essa espia possa embaraçar a navegação, deve conservá-la sòmente durante o período de tempo mínimo para efectuar o serviço para que ela é indispensável, devendo folgá-la sempre que seja preciso para facilitar a navegação, desde que de tal procedimento não lhe possa resultar prejuízo.
 
 5. A embarcação a quem tenha sido facilitada a navegação nas condições referidas no número anterior deve tomar as precauções necessárias para evitar danos nas espias folgadas, sendo responsável pelos prejuízos que causar.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

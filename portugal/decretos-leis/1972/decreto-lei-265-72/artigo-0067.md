@@ -16,8 +16,10 @@ f) Rebocadores e embarcações auxiliares locais e embarcações auxiliares cost
 
 g) Aos pontões;
 
-h) Às embarcações de pilotos.
+h) De pilotos.
 
 2. A D. M. M. pode determinar a aplicação da regra I aos tipos de embarcações referidos no número anterior, quando for necessário obter um resultado mais rigoroso.
 
 3. A arqueação das docas flutuantes e porta-batéis é feita segundo instruções especiais estudadas, para cada caso, pela D. M. M.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

@@ -4,7 +4,7 @@
 
 a) Fazer o policiamento geral da área de jurisdição marítima e das actividades a esta sujeitas, atendendo especialmente:
 
-1) Às zonas de pesca e seus arraiais, ao exercício da pesca e de apanha de mariscos, moluscos e plantas marinhas e à observância, nas praias, do R. A. B. P.
+1) Às zonas de pesca e seus arraiais, ao exercício da pesca e de apanha de mariscos, moluscos e plantas marinhas e à observância, nas praias, do R. A. B. P.;
 
 2) À verificação da segurança das pranchas de acesso às embarcações, à manutenção da ordem e da regularidade do serviço de embarque e desembarque das pessoas nos cais de atracação e nos pontões flutuantes que sirvam de cais de atracação a embarcações de tráfego local;
 
@@ -67,3 +67,5 @@ u) Informar o chefe da repartição marítima sobre:
 6) Quaisquer outras ocorrências ou irregularidades que se verifiquem nas áreas de jurisdição marítima, ainda que estranhas à competência da autoridade marítima.
 
 2. Ao pessoal a que se referem as alíneas b) e c) do n.º 2 do artigo anterior não compete, exclusivamente, o serviço de policiamento marítimo, cabendo-lhe ainda auxiliar o patrão-mor no desempenho de todas as suas outras funções e o escrivão no serviço de secretaria.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

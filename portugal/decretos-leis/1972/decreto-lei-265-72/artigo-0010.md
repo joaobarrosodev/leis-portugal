@@ -94,7 +94,7 @@ ee) Prestar auxílio e socorro a náufragos e a embarcações quando haja pessoa
 
 ff) Fiscalizar, nos estaleiros existentes na área de jurisdição da capitania, o cumprimento das disposições legais relativas à construção naval;
 
-gg) Assinar, visar, rubricar, ratificar ou autenticar, conforme os casos, os certificados, livros, autos, termos certidões, cópias ou outros documentos pertencentes às embarcações nacionais ou respeitantes ao serviço da capitania;
+gg) Assinar, visar, rubricar, ratificar ou autenticar, conforme os casos, os certificados,livros, autos, termos, certidões, cópias ou outros documentos pertencentes às embarcações nacionais ou respeitantes ao serviço da capitania;
 
 hh) Visitar, quando necessário, as embarcações nacionais e estrangeiras para verificar as suas condições de segurança e impedir a saída daquelas que:
 
@@ -199,3 +199,5 @@ b) Observar, no caso de ocupação abusiva de terrenos dominiais, o disposto na 
 3. O disposto na alínea t) do n.º 1 só é aplicável nos cais das zonas sob jurisdição das autoridades portuárias, quando a segurança da navegação o exigir.
 
 4. O disposto nas subalíneas 1) e 2) da alínea ii) do n.º 1 só é aplicável quando disposições legais atribuam tal competência às capitanias dos portos.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

@@ -532,4 +532,10 @@
 
 [Artigo 250.º — Data da entrada em vigor](artigo-0250.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
+
+[Quadro n.º 1](quadro-n-o-1/anexo.md)
+
+[Quadro n.º 2](quadro-n-o-2/anexo.md)

@@ -10,10 +10,12 @@ c) Amarrar a uma bóia;
 
 d) Amarrar de proa e popa, utilizando ferros ou bóias.
 
-2. A localização, forma, pintura e acessórios das bóias referidos no número anterior são estabelecidos pelas autoridades marítimas.
+2. A localização, forma, pintura e acessórios das bóias referidas no número anterior são estabelecidos pelas autoridades marítimas.
 
 3. As embarcações que entrarem em portos nacionais devem estacionar por forma a não prejudicarem a segurança do porto e cumprir as instruções que, para este fim, lhes sejam dadas pela autoridade marítima.
 
 4. As embarcações são obrigadas a amarrar ou fundear nos portos dentro dos limites dos respectivos ancoradouros ou nos locais que lhes sejam indicados pela autoridade marítima e não podem mudar de ancoradouro ou de local sem autorização da mesma autoridade.
 
 5. As embarcações de comércio só podem carregar ou descarregar fora dos locais determinados com autorização das autoridades alfandegárias, confirmada pela autoridade marítima.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29
