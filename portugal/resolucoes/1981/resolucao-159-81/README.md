@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-07-16 | Resolução n.º 159/81 |
+| 1981-08-29 | Resolução n.º 201/81 |
