@@ -1,6 +1,6 @@
 ###### Artigo 77.º — Pedido de adjudicação
 
-1 - Autorizada a reversão, o interessado deduz, no prazo de 90 dias a contar da data da notificação da autorização, perante o tribunal da comarca da situação do prédio ou da sua maior extensão, o pedido de adjudicação, instruindo a sua pretensão com os seguintes documentos:
+1 - Autorizada a reversão, o interessado deduz, no prazo de 90 dias a contar da data da notificação da autorização, perante o tribunal administrativo de círculo da situação do prédio ou da sua maior extensão, o pedido de adjudicação, instruindo a sua pretensão com os seguintes documentos:
 
 a) Notificação da autorização da reversão;
 
@@ -13,3 +13,5 @@ d) Indicação da indemnização satisfeita e da respectiva forma de pagamento;
 e) Quando for o caso, estimativa, fundamentada em relatório elaborado por perito da lista oficial à sua escolha, do valor das benfeitorias e deteriorações a que se refere o artigo seguinte.
 
 2 - No caso do n.º 2 do artigo 74.º, o pedido é deduzido pelos vários interessados que, quando necessário, podem indicar o acordo sobre a forma como a adjudicação deverá ser feita, sem prejuízo do disposto no n.º 3 do artigo seguinte.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 13/2002 - Diário da República n.º 42/2002, Série I-A de 2002-02-19](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), em vigor a partir de 2003-02-19

@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DAS EXPROPRIAÇÕES
 
 ## Título I — Disposições gerais
