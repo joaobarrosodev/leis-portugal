@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-01-15 | Portaria n.º 59/2002 |
+| 2004-05-05 | leis-portugal (ato por identificar) |
