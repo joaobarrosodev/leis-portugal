@@ -1,0 +1,3 @@
+###### ARTIGO 18.º — (Iniciativa do Fundo de Fomento da Habitação)
+
+Poderá o Fundo de Fomento da Habitação, previamente autorizado por despacho do Ministro do Equipamento Social e do Ambiente, obtida a concordância da instituição de crédito financiadora, convidar directamente, ou através de concurso, uma ou mais empresas ou grupos de empresas à celebração de contratos de desenvolvimento com vista à construção de habitações sociais em terrenos de que disponha ou que, para o efeito, lhe hajam sido cedidos pelos municípios interessados, mediante convenção a estabelecer, seguindo-se, depois, na parte aplicável, o disposto no artigo anterior.
