@@ -1,4 +1,4 @@
-###### ARTIGO 4.º
+###### Artigo 4.º
 
 1. Para o desempenho das suas atribuições compete à E. P. U. L.:
 
@@ -38,6 +38,8 @@ r) Praticar os demais actos necessários à prossecução das suas atribuições
 
 2. As obras da competência da E. P. U. L. podem ser executadas em regime de administração directa ou de empreitada e não carecem de licença se o projecto respectivo tiver sido aprovado pela câmara municipal.
 
-3. A alienação de bens imóveis só poderá ser feita mediante hasta pública, precedendo anúncios de, pelo menos, vinte dias.
+3. A alienação de bens imóveis será feita mediante hasta pública ou por propostas em carta fechada e lacrada, a abrir em sessão do conselho de administração, precedendo, em ambos os casos, anúncios de, pelo menos, vinte dias.
 
-4. Exceptuam-se do disposto no número anterior, além das cedências de terrenos a que se refere o n.º 1 do artigo 43.º do [Decreto-Lei n.º 576/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/576-1970-146730), de 24 de Novembro, as alienações a favor do Estado, dos seus institutos públicos ou de autarquias locais, as cessões para alinhamento e as que se destinem à formação de lotes para construção, desde que, neste caso, a área a ceder não seja superior a 30 por cento da área do lote a constituir, e quaisquer outras previstas na lei.
+4. Exceptuam-se do disposto no número anterior, além das alienações em relação às quais for autorizado o ajuste ou acordo directo por despacho conjunto do Ministro da Administração Interna e do Ministro da Habitação, Urbanismo e Construção, as cedências de terrenos a que se refere o n.º 1 do artigo 43.º do [Decreto-Lei n.º 576/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/576-1970-146730), de 24 de Novembro, as alienações a favor de pessoas colectivas de direito público e de pessoas colectivas de utilidade pública administrativa, as cessões para alinhamento e as que se destinem à formação de lotes para construção, desde que, neste último caso, a área a ceder não seja superior a 30% da área do lote a constituir, e quaisquer outras previstas na lei.
+
+> Alterado pelo/a [Decreto-Lei n.º 623/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/623-1976-430860), publicado em 1976-07-28.
