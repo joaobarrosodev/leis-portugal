@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-05-05 | Portaria n.º 474/93 |
+| 1993-06-30 | leis-portugal (ato por identificar) |
