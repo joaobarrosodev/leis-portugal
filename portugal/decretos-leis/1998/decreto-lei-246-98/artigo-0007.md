@@ -2,7 +2,7 @@
 
 1 - O Estado apoia e valoriza o contributo das ONGM na execução das políticas nacionais para a promoção da igualdade de oportunidades entre mulheres e homens.
 
-2 - O apoio do Estado efectiva-se através da prestação de ajuda de carácter técnico e financeiro às ONGM que desenvolvam as seguintes actividades sob a forma de programas, projectos ou acções e que tenham como objectivo:
+2 - O apoio do Estado efectiva-se através da prestação de ajuda de carácter técnico e financeiro às ONGM que desenvolvam actividades sob a forma de programas, projectos ou acções que tenham como finalidade a promoção da dignidade e da igualdade da mulher face aos demais membros da sociedade, nomeadamente os que prossigam os seguintes objectivos:
 
 a) A mudança de atitudes e mentalidades, no âmbito da igualdade de oportunidades, nomeadamente ao nível da educação, da cultura e dos meios de comunicação social;
 
@@ -22,6 +22,10 @@ h) O estudo e a investigação, nomeadamente sobre o valor económico do trabalh
 
 i) O combate à exploração da prostituição e do tráfico de mulheres e à concretização de medidas de apoio às mulheres vítimas de tráfico.
 
-3 - O apoio referido no número anterior não pode exceder 60% do total do valor do programa, projecto ou acção.
+j) A promoção da participação directa e activa das mulheres no exercício da vida política e de não discriminação no acesso a cargos políticos.
+
+3 - O apoio referido no número anterior não pode exceder 70% do total do valor do programa, projecto ou acção.
 
 4 - Em caso algum os apoios se destinam às despesas com a aquisição, construção, conservação ou reparação das instalações afectas às ONGM.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 37/99 - Diário da República n.º 122/1999, Série I-A de 1999-05-26](https://diariodarepublica.pt/dr/detalhe/lei/37-1999-316942), em vigor a partir de 1999-05-31

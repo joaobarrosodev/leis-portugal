@@ -34,10 +34,12 @@
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 
-[Artigo 17.º — Associações regionais e locais](artigo-0017.md)
+[Artigo 17.º — Associações e delegações regionais e locais](artigo-0017.md)
 
 [Artigo 18.º — Registo](artigo-0018.md)
 
-[Artigo 19.º — Relatório final](artigo-0019.md)
+[Artigo 19.º — Relatório](artigo-0019.md)
 
 [Artigo 20.º — Processos pendentes](artigo-0020.md)
+
+[Assinatura](assinatura.md)

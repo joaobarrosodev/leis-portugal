@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Decisão
 
-O Alto-Comissário profere a decisão no prazo máximo de 10 dias a contar da data da recepção do parecer referido no artigo anterior.
+O presidente da CIDM profere despacho de conformidade de acordo com os requisitos legais, no prazo máximo de 15 dias a contar da recepção do requerimento e demais documentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 37/99 - Diário da República n.º 122/1999, Série I-A de 1999-05-26](https://diariodarepublica.pt/dr/detalhe/lei/37-1999-316942), em vigor a partir de 1999-05-31
