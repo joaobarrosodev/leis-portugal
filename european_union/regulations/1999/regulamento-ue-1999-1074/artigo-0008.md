@@ -1,0 +1,11 @@
+###### Artigo 8.º — Confidencialidade e protecção de dados
+
+1. As informações obtidas no âmbito dos inquéritos externos, seja qual for a sua forma, ficam protegidas pelas disposições relevantes.
+
+2. As informações comunicadas ou obtidas no âmbito dos inquéritos internos, seja qual for a sua forma, ficam abrangidas pelo segredo profissional e beneficiam da protecção concedida pelas disposições aplicáveis às instituições das Comunidades Europeias.
+
+Essas informações não podem ser comunicadas a outras pessoas além daquelas que, nas instituições das Comunidades Europeias ou nos Estados-Membros, devam conhecê-las em razão das suas funções, nem ser utilizadas para outros fins que não sejam os de assegurar a luta contra a fraude, contra a corrupção e contra qualquer outra actividade ilegal.
+
+3. O director deve garantir que os agentes da Organização e outras pessoas sob a sua autoridade respeitem as disposições comunitárias e nacionais relativas à protecção de dados pessoais, nomeadamente as disposições previstas pela Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados(7).
+
+4. O director da Organização e os membros do Comité de Fiscalização previsto no artigo 11.o devem zelar pela aplicação das disposições contidas no presente artigo, bem como no artigo 194.o do Tratado Euratom.
