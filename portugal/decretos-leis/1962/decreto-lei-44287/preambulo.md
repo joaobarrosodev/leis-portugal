@@ -1107,31 +1107,3 @@ Nestes termos:
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte: SECÇÃO I
 
 Da competência e atribuições da Direcção-Geral dos Serviços Tutelares de Menores
-
-Artigo 1.º A Direcção-Geral dos Serviços Jurisdicionais de Menores passa a designar-se Direcção-Geral dos Serviços Tutelares de Menores e a ela ficam imediatamente subordinadas as instituições judiciárias privativas da infância, os estabelecimentos tutelares de menores e os respectivos serviços de assistência social.
-
-Art. 2.º Incumbe ao Ministro da Justiça, por intermédio da Direcção-Geral dos Serviços Tutelares de Menores:
-
-a) Orientar superiormente os serviços de execução das medidas decretadas pelos tribunais de menores e resolver as dúvidas que fundadamente se suscitem na execução das leis e regulamentos respeitantes aos serviços tutelares de menores;
-
-b) Aprovar os regulamentos dos diversos serviços, exceptuados aqueles cuja aprovação seja cometida ao Conselho Superior dos Serviços Criminais;
-
-c) Fixar ou alterar, através de portaria, o quadro do pessoal de carácter permanente dos estabelecimentos dependentes pago pelos orçamentos de receitas próprias, devendo as respectivas remunerações ser estabelecidas de harmonia com as que estejam fixadas nos quadros aprovados por lei;
-
-d) Nomear, contratar, assalariar, transferir, promover, mandar aposentar ou exonerar, nos termos legais, os funcionários dos serviços tutelares de menores e exercer sobre eles jurisdição disciplinar;
-
-e) Homologar os programas das actividades pedagógicas dos estabelecimentos elaborados pelos respectivos conselhos pedagógicos;
-
-f) Aprovar os planos de organização, apetrechamento e coordenação das actividades económicas dos estabelecimentos com vista à melhor preparação profissional dos internados;
-
-g) Fixar as remunerações a atribuir aos internados e as indemnizações a prestar à vítima ou à família nos casos de acidentes de trabalho;
-
-h) Aprovar os orçamentos das receitas próprias dos estabelecimentos dependentes, bem como da Federação Nacional das Instituições de Protecção à Infância.
-
-Art. 3.º - 1. À Direcção-Geral compete aceitar em nome do Estado as heranças, legados e doações que se destinem à fundação ou apetrechamento de estabelecimentos tutelares de menores.
-
-2. Os estabelecimentos tutelares são considerados instituições de beneficência para efeito de adquirirem a título gratuito, mediante prévia autorização ministerial, e para todos os demais fins legais.
-
-Art. 4.º - 1. A Direcção-Geral goza de autonomia administrativa tanto em relação às verbas destinadas à realização de obras da sua competência, como relativamente à Federação Nacional das Instituições de Protecção à Infância.
-
-2. Do conselho administrativo da Direcção-Geral faz parte um representante do Ministério das Finanças, recrutado, de acordo com o Ministro da Justiça, entre os chefes de repartição da Direcção-Geral da Contabilidade Pública, ao qual será atribuída uma gratificação paga pelo orçamento da Federação.
