@@ -27,3 +27,5 @@ i) Declaração do responsável pela embarcação sobre os motivos por que não 
 4. Dos factos referidos nos n.os 2 e 3 é dado conhecimento ao proprietário ou responsável pela embarcação e ainda ao cônsul respectivo se a embarcação for estrangeira; se o proprietário ou responsável pela embarcação não for encontrado ou não houver agente consular, é feita menção desse facto na nota de remessa do auto.
 
 5. Tratando-se de embarcações de tráfego local ou de pesca local ou costeira, é dispensada a remessa do auto referido no n.º 3, procedendo a autoridade marítima à sua remoção; se esta remoção der lugar a encargos por conta do Estado, deve prèviamente ser solicitada autorização superior.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 64/2005 - Diário da República n.º 52/2005, Série I-A de 2005-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2005-573315), em vigor a partir de 2005-03-20
