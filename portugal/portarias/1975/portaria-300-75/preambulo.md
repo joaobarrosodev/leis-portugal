@@ -34,7 +34,9 @@ c) Não tenham sido inibidos de conduzir nos últimos cinco anos por mais de tr�
 
 1.º Motoristas de automóveis-táxi da cidade de Coimbra com mais de dez anos de inscrição no Sindicato dos Motoristas do Distrito de Coimbra como sócios efectivos e, entre estes, aos que tenham exercido aquela profissão mais tempo nesta qualidade;
 
-2.º Cooperativa de motoristas profissionais inscritos no Sindicato dos Motoristas do Distrito de Coimbra como sócios efectivos.
+2.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 540/75](https://diariodarepublica.pt/dr/detalhe/portaria/540-1975-307603), publicado em 1975-09-04.
 
 8. Para efeitos da contagem do tempo referido no número anterior não serão considerados os períodos de interrupção do exercício efectivo da profissão, com excepção dos motivados por doença, devidamente comprovada.
 
