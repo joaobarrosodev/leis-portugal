@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Entrada em vigor)
+###### Artigo 10.º — (Entrada em vigor)
 
 O presente decreto-lei entra em vigor na data da sua publicação.
 

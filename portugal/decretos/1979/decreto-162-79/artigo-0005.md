@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Deliberações da comissão liquidatária)
+###### Artigo 5.º — (Deliberações da comissão liquidatária)
 
 1 - As deliberações da comissão liquidatária são tomadas por maioria absoluta dos seus membros.
 

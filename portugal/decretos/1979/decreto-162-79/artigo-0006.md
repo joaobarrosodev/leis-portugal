@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Vinculação)
+###### Artigo 6.º — (Vinculação)
 
 1 - Os actos e documentos relativos à liquidação deverão ser praticados ou assinados por dois membros da comissão liquidatária.
 

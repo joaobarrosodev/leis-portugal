@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Consequências da extinção)
+###### Artigo 2.º — (Consequências da extinção)
 
 1 - Com a entrada em vigor do presente decreto, caducam imediatamente todos os contratos de trabalho em que seja parte a Empresa Pública do Jornal O Século, com excepção dos relativos aos trabalhadores que se encontrem afectos às Livrarias de Lisboa e Porto e à delegação da distribuidora em Coimbra.
 

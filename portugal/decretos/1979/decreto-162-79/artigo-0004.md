@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Competência da comissão liquidatária)
+###### Artigo 4.º — (Competência da comissão liquidatária)
 
 1 - A comissão liquidatária terá os poderes necessários à liquidação da EPJS, nos limites da lei, do disposto no presente decreto e das directrizes que lhe forem fixadas pelos Ministros das Finanças da tutela.
 
