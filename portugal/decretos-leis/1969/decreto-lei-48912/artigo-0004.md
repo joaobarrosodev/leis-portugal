@@ -48,4 +48,8 @@ Bacará de banca aberta.
 
 § 4.º Precedendo parecer do Conselho de Inspecção de Jogos, pode o Ministro do Interior autorizar a exploração de outros jogos de fortuna ou azar.
 
+4) Máquinas automóveis, mecânicas, eléctricas ou electrónicas que, não pagando directamente prémios em dinheiro, fichas ou coisas com valor económico, desenvolvam temas próprios dos jogos de fortuna ou azar ou apresentem como resultado pontuações dependentes exclusiva ou fundamentalmente da sorte.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/85 - Diário da República n.º 14/1985, Série I de 1985-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-1985-328846), em vigor a partir de 1985-02-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/83 - Diário da República n.º 35/1983, Série I de 1983-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1983-310663), em vigor a partir de 1983-02-16
