@@ -1,10 +1,10 @@
 ###### Artigo 27.º
 
-1 - O nome ou denominação, a residência habitual ou a sede do proprietário ou do usufrutuário dos veículos automóveis registados e a matrícula destes são obrigatoriamente comunicados à Direcção-Geral das Contribuições e Impostos, à Direcção-Geral das Alfândegas, às direcções de viação em que os veículos estiverem matriculados, à Polícia de Segurança Pública, à Guarda Nacional Republicana e à Guarda Fiscal, devendo a comunicação ser feita, sempre que possível, mediante a instalação de terminais nos respectivos serviços.
+1 - O registo automóvel encontra-se organizado em ficheiro central informatizado.
 
-2 - É autorizado o acesso directo da Polícia Judiciária à informação constante do registo automóvel, mediante a utilização de terminais de computadores.
+2 - A base de dados do registo de automóveis tem por finalidade organizar e manter actualizada a informação respeitante à situação jurídica desses bens, com vista à segurança do comércio jurídico, nos termos e para os efeitos previstos na lei, não podendo ser utilizada para qualquer outra finalidade com aquela incompatível.
 
-3 - É autorizada a comunicação a outras entidades, públicas ou privadas, da informação constante do registo automóvel, desde que respeite exclusivamente às características dos veículos e sem referência, neste caso, aos respectivos titulares.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/2002 - Diário da República n.º 191/2002, Série I-A de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2002-171693), em vigor a partir de 2002-08-25
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 54/85 - Diário da República n.º 52/1985, Série I de 1985-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1985-326118), em vigor a partir de 1985-03-09
 
