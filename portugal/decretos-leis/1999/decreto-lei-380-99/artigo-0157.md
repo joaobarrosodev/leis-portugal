@@ -10,4 +10,6 @@
 
 5 - As normas provisórias estabelecidas ao abrigo do Decreto-Lei n.º 69/90, de 2 de Março, mantêm-se pelo prazo nelas previsto.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 53/2000 - Diário da República n.º 83/2000, Série I-A de 2000-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2000-494840), em vigor a partir de 2000-04-12

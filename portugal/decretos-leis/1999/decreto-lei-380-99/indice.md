@@ -160,7 +160,7 @@
 
 [Artigo 65.º — Acompanhamento, concertação e participação](artigo-0065.md)
 
-[Artigo 66.º — Parecer da comissão de coordenação regional](artigo-0066.md)
+[Artigo 66.º — Parecer da comissão de coordenação e desenvolvimento regional](artigo-0066.md)
 
 [Artigo 67.º — Aprovação](artigo-0067.md)
 
@@ -188,7 +188,7 @@
 
 [Artigo 77.º — Participação](artigo-0077.md)
 
-[Artigo 78.º — Parecer final da comissão de coordenação regional](artigo-0078.md)
+[Artigo 78.º — Parecer final da comissão de coordenação e desenvolvimento regional](artigo-0078.md)
 
 [Artigo 79.º — Aprovação](artigo-0079.md)
 
@@ -228,11 +228,11 @@
 
 [Artigo 93.º — Dinâmica](artigo-0093.md)
 
-[Artigo 94.º — Procedimento](artigo-0094.md)
+[Artigo 94.º — Alteração dos instrumentos de desenvolvimento territorial e dos instrumentos de política sectorial](artigo-0094.md)
 
-[Artigo 95.º — Alteração dos instrumentos de desenvolvimento territorial e dos instrumentos de política sectorial](artigo-0095.md)
+[Artigo 95.º — Alteração dos instrumentos de planeamento territorial e dos instrumentos de natureza especial](artigo-0095.md)
 
-[Artigo 96.º — Alteração dos instrumentos de planeamento territorial e dos instrumentos de natureza especial](artigo-0096.md)
+[Artigo 96.º — Procedimento](artigo-0096.md)
 
 [Artigo 97.º — Alterações sujeitas a regime simplificado](artigo-0097.md)
 
@@ -272,7 +272,7 @@
 
 [Artigo 112.º — Âmbito temporal](artigo-0112.md)
 
-[Artigo 113.º — Contra-ordenações](artigo-0113.md)
+[Artigo 113.º — Contra-ordenações por violação de medidas preventivas](artigo-0113.md)
 
 [Artigo 114.º — Embargo e demolição](artigo-0114.md)
 

@@ -6,6 +6,10 @@
 
 a) Por decreto regulamentar, em casos excepcionais de reconhecido interesse nacional ou regional, ouvidas as câmaras municipais das autarquias abrangidas;
 
-b) Por deliberação, sujeita a ratificação, da assembleia municipal, sob proposta da câmara municipal, quando se verifiquem circunstâncias excepcionais resultantes de alteração significativa das perspectivas de desenvolvimento económico e social local ou de situações de fragilidade ambiental incompatíveis com a concretização das opções estabelecidas no plano.
+b) Por deliberação da assembleia municipal, sob proposta da câmara municipal, sujeita a ratificação do Governo, quando se verifiquem circunstâncias excepcionais resultantes de alteração significativa das perspectivas de desenvolvimento económico e social local ou de situações de fragilidade ambiental incompatíveis com a concretização das opções estabelecidas no plano.
 
 3 - A resolução do Conselho de Ministros, o decreto regulamentar e a deliberação referidos nos números anteriores devem conter a fundamentação, o prazo e a incidência territorial da suspensão, bem como indicar expressamente as disposições suspensas.
+
+4 - A suspensão prevista na alínea b) do n.º 2 do presente artigo implica obrigatoriamente o estabelecimento de medidas preventivas e a abertura de procedimento de revisão ou alteração do plano municipal de ordenamento do território suspenso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

@@ -22,9 +22,9 @@ h) A identificação do sistema de execução a utilizar na área de intervenç�
 
 a) Projecto de intervenção em espaço rural;
 
-b) Plano de edificação em área dotada de rede viária, caracterizando os volumes a edificar com definição dos iecífica de aproveitamento..
+b) Plano de edificação em área dotada de rede viária, caracterizando os volumes a edificar com definição dos indicadores e parâmetros urbanísticos a utilizar;
 
-c) Plano de conservação, recuperação ou renovação do edificado;
+c) Plano de conservação, reconstrução e reabilitação urbana, designadamente de zonas históricas ou de áreas críticas de recuperação e reconversão urbanística;
 
 d) Plano de alinhamento e cércea, definindo a implantação da fachada face à via pública;
 
@@ -32,4 +32,4 @@ e) Projecto urbano, definindo a forma e o conteúdo arquitectónico a adoptar em
 
 3 - O plano de pormenor relativo a área não abrangida por plano de urbanização, incluindo as intervenções em solo rural, procede à prévia explicitação do zonamento com base na disciplina consagrada no plano director municipal.
 
-> Nota: [Artigo 4.º, Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219) O presente artigo mantém-se em vigor quanto às modalidades simplificadas de plano de pormenor previstas no seu n.º 2, em relação aos planos cuja elaboração haja sido deliberada pela câmara municipal até 24 de setembro de 2007.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

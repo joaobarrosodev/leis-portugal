@@ -8,7 +8,9 @@ b) Critérios uniformes de classificação e reclassificação do solo, de defin
 
 c) Os demais elementos que devem acompanhar os planos municipais de ordenamento do território;
 
-d) A composição interdisciplinar mínima das equipas de elaboração dos planos.
+d) Os demais elementos que devem acompanhar os planos especiais de ordenamento do território;
+
+e) A composição interdisciplinar mínima das equipas de elaboração dos planos.
 
 2 - Serão igualmente aprovados, no prazo de 180 dias:
 
@@ -19,3 +21,5 @@ b) O diploma legal de criação do observatório referido no artigo 144.º, n.º
 c) Decreto regulamentar fixando conceitos técnicos nos domínios do ordenamento do território e do urbanismo, designadamente relativos aos indicadores, parâmetros, simbologia e sistematização gráfica, a utilizar nos instrumentos de gestão territorial;
 
 d) Decreto regulamentar fixando a cartografia a utilizar nos instrumentos de gestão territorial, bem como na representação de quaisquer condicionantes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

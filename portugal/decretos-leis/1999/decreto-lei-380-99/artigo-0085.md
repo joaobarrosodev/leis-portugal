@@ -8,7 +8,7 @@ b) A definição e caracterização da área de intervenção identificando as r
 
 c) A definição dos sistemas de protecção dos valores e recursos naturais, culturais, agrícolas e florestais, identificando a estrutura ecológica municipal;
 
-d) Os objectivos prosseguidos, os meios disponíveis e as acções propostas;
+d) Os objectivos de desenvolvimento estratégico a prosseguir e os critérios de sustentabilidade a adoptar, bem como os meios disponíveis e as acções propostas;
 
 e) A referenciação espacial dos usos e das actividades nomeadamente através da definição das classes e categorias de espaços;
 
@@ -41,3 +41,5 @@ s) Os critérios de perequação compensatória de benefícios e encargos decorr
 t) A articulação do modelo de organização municipal do território com a disciplina consagrada nos demais instrumentos de gestão territorial aplicáveis;
 
 u) O prazo de vigência e as condições de revisão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

@@ -10,6 +10,6 @@ b) Plano de urbanização - 6 meses;
 
 c) Plano de pormenor - 6 meses.
 
-3 - Os prazos referidos no número anterior são reduzidos para metade nos casos em que não haja lugar a ratificação.
+3 - Os prazos fixados no número anterior suspendem-se no caso de devolução do plano ao município para reapreciação.
 
-4 - Os prazos fixados nos números anteriores suspendem-se nos casos de devolução do plano ao município para reapreciação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11
