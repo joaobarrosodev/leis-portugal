@@ -1,0 +1,16 @@
+# Lei Orgânica n.º 1/2001
+
+Lei que regula a eleição dos titulares dos órgãos das autarquias locais e segunda alteração à Lei n.º 56/98, de 18
+
+- Identificador: `pt:dre:524039:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2001-34526875)
+- Registo no leis-portugal: `data/portugal/leis-organicas/2001/lei-organica-1-2001.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2001-08-14 | Lei Orgânica n.º 1/2001 |
