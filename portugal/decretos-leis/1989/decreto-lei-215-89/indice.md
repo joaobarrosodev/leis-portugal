@@ -92,6 +92,8 @@
 
 [Artigo 21.º — Fundos de poupança-reforma](anexo/artigo-0021.md)
 
+[Artigo 21.º-A — Planos de poupança em acções](anexo/artigo-0021-a.md)
+
 [Artigo 22.º — Caixas de crédito agrícola mútuo](anexo/artigo-0022.md)
 
 [Artigo 22.º-A](anexo/artigo-0022-a.md)

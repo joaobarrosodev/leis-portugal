@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 204/95 - Diário da República n.º 180/1995, Série I-A de 1995-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1995-478414), em vigor a partir de 1995-08-10
+
 > Alterado pelo/a [Rectificação n.º 2/95 - Diário da República n.º 89/1995, Série I-A de 1995-04-15](https://diariodarepublica.pt/dr/detalhe/rectificacao/2-1995-230113), em vigor a partir de 1995-04-15
 
 > Alterado pelo/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
