@@ -34,7 +34,7 @@ n) Sociedades gestoras de patrimónios - 50000 contos;
 
 o) Sociedades de desenvolvimento regional - 600000 contos;
 
-p) Sociedades de capital de risco - 600000 contos;
+p) [Revogada]
 
 q) Sociedades administradoras de compras em grupo - 100000 ou 50000 contos, consoante administrem ou não administrem grupos constituídos para a aquisição de bens imóveis;
 
@@ -47,3 +47,5 @@ r) Sociedades de garantia mútua — 500 mil contos.
 > Alterado pelo/a [Portaria n.º 102/2002 - Diário da República n.º 27/2002, Série I-B de 2002-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/102-2002-276453), em vigor a partir de 2002-02-06
 
 > Alterado pelo/a [Portaria n.º 866/2002 - Diário da República n.º 169/2002, Série I-B de 2002-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/866-2002-188490), em vigor a partir de 2002-07-29
+
+> Alterado pelo/a Artigo 49.º do/a [Decreto-Lei n.º 319/2002 - Diário da República n.º 300/2002, Série I-A de 2002-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-2002-391198), em vigor a partir de 2003-01-02
