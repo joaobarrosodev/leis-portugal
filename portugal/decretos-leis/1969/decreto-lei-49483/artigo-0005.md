@@ -4,7 +4,7 @@ Os artigos 85.º, 100.º e 101.º do Código da Contribuição Industrial passam
 
 ...
 
-Art. 85.º A contribuição relativa aos grupos A e B será objecto da liquidação provisória nos termos seguintes:
+Art. 85.º A contribuição relativa aos grupos A e B será objecto de liquidação provisória nos termos seguintes:
 
 a) A liquidação da contribuição industrial, grupo A, será efectuada até 20 de Junho do ano seguinte àquele a que respeita, de acordo com os elementos constantes da respectiva declaração modelo n.º 2. Na falta da declaração, liquidar-se-á importância igual à da última contribuição que tiver sido liquidada;
 
@@ -35,3 +35,5 @@ Art. 101.º A contribuição industrial será paga em duas prestações iguais, 
 § 2.º ...
 
 ...
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 25/1970, Série I de 1970-01-30](https://diariodarepublica.pt/dr/detalhe/rectificacao/1970-227390), em vigor a partir de 1970-01-30
