@@ -18,6 +18,8 @@ f) Serviços de telefone nas residências dos respectivos utentes.
 
 3 - Poderá ainda ser negado o direito à restituição quando haja razões fundadas para crer que os bens ou serviços a que se refere o imposto a restituir não se destinam a consumo próprio.
 
-4 - Não se procederá à restituição do imposto contido em factura ou documento equivalente de valor unitário inferior a 20000$00, nele incluído o próprio IVA.
+4 - Não se procederá à restituição do imposto contido em factura ou documento equivalente de valor unitário inferior a 20000$00, nele incluído o próprio IVA, apenas se considerando para aquele limite o valor dos bens sujeitos a imposto.
 
 5 - A restituição do imposto poderá ser limitada pela existência de condições de reciprocidade de isenção entre Portugal e o país a que pertence a respectiva representação diplomática ou consular.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 198/90 - Diário da República n.º 139/1990, Série I de 1990-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1990-574957), em vigor a partir de 1990-06-24
