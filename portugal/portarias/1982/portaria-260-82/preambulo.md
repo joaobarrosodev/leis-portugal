@@ -18,7 +18,9 @@ Manda o Governo da República Portuguesa, pelo Ministro de Estado e das Finança
 
 3.º No caso do exercício de funções em regime de tempo parcial, os valores referidos nos números anteriores serão deduzidos das importâncias correspondentes às remunerações do lugar de que sejam titulares no seu quadro.
 
-4.º Aos peritos é atribuída uma gratificação mensal fixa de 12000$00.
+4.º Aos peritos é atribuída uma gratificação mensal ilíquida no valor de 30% da remuneração correspondente à letra B, sem diuturnidades, da tabela de remunerações dos funcionários e agentes da Administração Pública.
+
+> Alterado pelo/a [Portaria n.º 650/88](https://diariodarepublica.pt/dr/detalhe/portaria/650-1988-355508), publicado em 1988-09-28.
 
 5.º A Comissão poderá em caso de particular especialidade encomendar a entidades singulares ou colectivas de reconhecida competência a realização de trabalhos ou estudos necessários ao cumprimento das suas atribuições específicas, sendo a respectiva despesa autorizada nos termos legais.
 
