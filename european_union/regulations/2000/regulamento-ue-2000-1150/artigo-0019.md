@@ -1,0 +1,3 @@
+###### Artigo 19.º
+
+Conjuntamente com o Estado-Membro em causa, a Comissão verificará anualmente se não houve erros na tomada em consideração dos agregados que lhe foram comunicados, nomeadamente no que diz respeito aos casos assinalados ao comité de gestão do PNB. Para esse efeito, a Comissão pode consultar, em casos específicos, os cálculos e estatísticas de base (com excepção das informações relativas a pessoas colectivas e singulares determinadas) quando de outro modo não lhe for possível chegar a uma apreciação realista e equitativa. A Comissão deve observar as normas nacionais relativas ao carácter confidencial das estatísticas.

@@ -1,0 +1,5 @@
+###### Artigo 7.º
+
+1. Os Estados-Membros elaborarão anualmente uma conta recapitulativa dos direitos apurados inscritos na sua contabilidade referida no n.o 3, alínea a), do artigo 6.o e transmiti-la-ão à Comissão antes de 1 de Abril do ano seguinte ao exercício em causa. As eventuais divergências entre o montante total da conta recapitulativa e a soma dos extractos mensais transmitidos pelo Estado-Membro, entre Janeiro e Dezembro desse ano, serão objecto de comentários. A Comissão verificará a concordância da conta recapitulativa como montante dos direitos colocados à sua disposição no decurso do ano; a Comissão dispõe do prazo de dois meses a contar da data da recepção da conta recapitulativa para comunicar, se for caso disso, as suas observações ao Estado-Membro em causa.
+
+2. Após o dia 31 de Dezembro do terceiro ano seguinte a um determinado exercício, a conta recapitulativa anual referida no n.o 1 não poderá ser rectificada, nem pela Comissão nem pelo Estado-Membro em causa, excepto no que se refere aos pontos notificados antes dessa data.
