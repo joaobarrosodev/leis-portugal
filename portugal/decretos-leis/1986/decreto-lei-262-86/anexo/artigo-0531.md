@@ -1,4 +1,4 @@
-###### Artigo 510.º — (Voto plural)
+###### Artigo 531.º — (Voto plural)
 
 1 - Os direitos de voto plural constituídos legalmente antes da entrada em vigor desta lei mantêm-se.
 
@@ -7,3 +7,5 @@
 3 - Todavia, caso tais direitos tenham sido concedidos em contrapartida de contribuições especiais para a sociedade, para além das entradas, a sociedade deve pagar uma indemnização equitativa pela sua extinção ou limitação.
 
 4 - A indemnização referida no número anterior pode ser pedida judicialmente no prazo de 60 dias a contar da data em que a sócio teve conhecimento da deliberação ou, se esta for impugnada, do trânsito em julgado da respectiva sentença.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21

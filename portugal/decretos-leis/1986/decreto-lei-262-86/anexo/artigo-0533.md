@@ -1,4 +1,4 @@
-###### Artigo 512.º — (Capital mínimo)
+###### Artigo 533.º — (Capital mínimo)
 
 1 - As sociedades constituídas antes da entrada em vigor desta lei cujo capital não atinja os montantes mínimos nela estabelecidos devem aumentar o capital, pelo menos até aos referidos montantes mínimos, no prazo de três anos, a contar daquela entrada em vigor.
 
@@ -9,3 +9,5 @@
 4 - As sociedades que não tenham procedido ao aumentou do capital e à liberação deste, em conformidade com os números anteriores, devem ser dissolvidas a requerimento do Ministério Público, mediante participação do conservador do Registo Comercial.
 
 5 - Podem ser mantidos os valores nominais de quotas ou acções estipulados de harmonia com a legislação anterior, embora sejam inferiores aos valores mínimos estabelecidos nesta lei, os quais, porém, passarão a ser aplicáveis desde que o capital seja aumentado por força deste artigo ou por outras circunstâncias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21
