@@ -118,10 +118,6 @@ Capítulo V - Bilhetes especiais:
 
 Artigo 78.º - Bilhetes para crianças.
 
-Artigos 79.º a 84.º - Reservados.
+Artigos 79.º a 97.º - Reservados.
 
-Capítulo VI - Outros bilhetes:
-
-Artigo 85.º - Bilhetes sem data.
-
-Artigos 86.º a 97.º - Reservados.
+> Alterado pelo/a [Portaria n.º 735/77](https://diariodarepublica.pt/dr/detalhe/portaria/735-1977-281245), publicado em 1977-11-29.

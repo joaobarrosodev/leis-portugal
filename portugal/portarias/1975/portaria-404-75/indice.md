@@ -124,10 +124,6 @@
 
 [ARTIGO 78.º — Bilhetes para crianças](artigo-0078.md)
 
-### CAPÍTULO VI — Outros bilhetes
-
-[ARTIGO 85.º — Bilhetes sem data](artigo-0085.md)
-
 ## TÍTULO III — Bagagens
 
 ### CAPÍTULO ÚNICO — Bagagens
