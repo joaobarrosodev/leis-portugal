@@ -76,13 +76,25 @@
 
 ##### Subsecção III — Assessoria Jurídica
 
+[Artigo 25.º — Âmbito funcional](artigo-0025.md)
+
 ##### Subsecção IV — Gabinete de Estudos Parlamentares
+
+[Artigo 26.º — Âmbito funcional e estruturação](artigo-0026.md)
 
 #### Secção III — Direcções-gerais e outros serviços
 
+##### Subsecção I — Unidades orgânicas
+
 [Artigo 27.º — Estrutura](artigo-0027.md)
 
+##### Subsecção II — Direcção-Geral de Apoio Parlamentar
+
 [Artigo 28.º — Atribuições](artigo-0028.md)
+
+[Artigo 29.º — Competências](artigo-0029.md)
+
+[Artigo 30.º — Estrutura](artigo-0030.md)
 
 [Artigo 31.º — Direcção de Serviços de Apoio Técnico e de Secretariado](artigo-0031.md)
 
@@ -90,11 +102,27 @@
 
 [Artigo 33.º — Depósito legal](artigo-0033.md)
 
+##### Subsecção III — Direcção-Geral de Administração e Informática
+
+[Artigo 34.º — Atribuições](artigo-0034.md)
+
+[Artigo 35.º — Competência](artigo-0035.md)
+
+[Artigo 36.º — Estrutura](artigo-0036.md)
+
 [Artigo 37.º — Direcção de Serviços Administrativos e Financeiros](artigo-0037.md)
 
 [Artigo 38.º — Centro de Informática](artigo-0038.md)
 
+##### Subsecção IV — Direcção de Serviços de Relações Públicas e Internacionais
+
 [Artigo 39.º — Atribuições](artigo-0039.md)
+
+[Artigo 40.º — Competências](artigo-0040.md)
+
+[Artigo 41.º — Estrutura](artigo-0041.md)
+
+##### Subsecção V — Museu da Assembleia da República
 
 [Artigo 42.º — Museu](artigo-0042.md)
 
@@ -132,6 +160,8 @@
 
 [Artigo 55.º — Nomeação](artigo-0055.md)
 
+[Artigo 56.º — Directores-gerais](artigo-0056.md)
+
 [Artigo 57.º — Directores de serviços](artigo-0057.md)
 
 [Artigo 58.º — Chefes de divisão](artigo-0058.md)
@@ -141,6 +171,8 @@
 [Artigo 59.º — Requisição de técnicos](artigo-0059.md)
 
 [Artigo 60.º — Prestação de serviços](artigo-0060.md)
+
+[Artigo 61.º — Pessoal além do quadro](artigo-0061.md)
 
 ### Capítulo VII — Apoio aos partidos e grupos parlamentares
 
@@ -184,11 +216,17 @@
 
 [Artigo 76.º — Legislação aplicável e direito subsidiário](artigo-0076.md)
 
+[Artigo 77.º — Regularização das situações de acumulação e incompatibilidade](artigo-0077.md)
+
+[Artigo 78.º — Exercício transitório de atribuições](artigo-0078.md)
+
 [Artigo 79.º — Execução orçamental](artigo-0079.md)
 
 [Artigo 80.º — Direito à integração do pessoal dos gabinetes dos grupos e agrupamentos parlamentares](artigo-0080.md)
 
 [Artigo 81.º — Norma interpretativa](artigo-0081.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Quadro de pessoal da Assembleia da República](anexo-i/anexo.md)
 

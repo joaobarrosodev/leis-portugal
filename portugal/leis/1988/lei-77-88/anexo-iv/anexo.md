@@ -82,7 +82,7 @@ VII - Formação tipo G
 
 Técnicas avançadas de programação - 80 horas:
 
-1) Teóricas auxiliares de programação;
+1) Técnicas auxiliares de programação;
 
 2) Estruturas de dados (tabelas, listas, pilhas, sua manipulação e representação em memória).
 
@@ -157,3 +157,5 @@ Correspondentes de informática - 144 horas:
 7) Caso prático.
 
 O Presidente da Assembleia da República, Vitor Pereira Crespo
+
+> Retificado pelo/a [Declaração - Diário da República n.º 188/1988, Série I de 1988-08-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-376823), em vigor a partir de 1988-07-06
