@@ -8,7 +8,7 @@ b) «Emissão», a libertação de gases com efeito de estufa na atmosfera a par
 
 c) «Gases com efeito de estufa», os gases enumerados no anexo II;
 
-d) «Título de emissão de gases com efeito de estufa», o título emitido de acordo com o disposto nos artigos 5.o e 6.o;
+d) «Título de emissão de gases com efeito de estufa», o título emitido de acordo com o disposto nos artigos 5.º e 6.º;
 
 e) «Instalação», a unidade técnica fixa onde se realizam uma ou mais das actividades enumeradas no anexo I e quaisquer outras actividades directamente associadas que tenham uma relação técnica com as actividades realizadas nesse local e que possam ter influência nas emissões e na poluição;
 
@@ -20,4 +20,12 @@ h) «Novo operador», qualquer instalação que desenvolva uma ou mais actividad
 
 i) «Público», uma ou mais pessoas e, em conformidade com a legislação ou práticas nacionais, associações, organizações ou grupos de pessoas;
 
-j) «Tonelada de equivalente dióxido de carbono», uma tonelada métrica de dióxido de carbono (CO2) ou uma quantidade de qualquer outro gás com efeito de estufa referido no anexo II com um potencial de aquecimento global equivalente.
+j) «Tonelada de equivalente dióxido de carbono», uma tonelada métrica de dióxido de carbono (CO2) ou uma quantidade de qualquer outro gás com efeito de estufa referido no anexo II com um potencial de aquecimento global equivalente;
+
+k) «Parte incluída no anexo I», uma parte incluída no anexo I da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas que tenha ratificado o Protocolo de Quioto, nos termos do n.º 7 do artigo 1.º do Protocolo de Quioto;
+
+l) «Actividade de projecto», uma actividade de projecto aprovada por uma ou mais partes incluídas no anexo I, nos termos do artigo 6.º ou do artigo 12.º do Protocolo de Quioto e das decisões adoptadas por força da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto;
+
+m) «Unidade de redução de emissões» ou «URE», uma unidade emitida nos termos do artigo 6.º do Protocolo de Quioto e das decisões adoptadas por força da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto;
+
+n) «Redução certificada de emissões» ou «RCE», uma unidade emitida nos termos do artigo 12.º do Protocolo de Quioto e das decisões adoptadas por força da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto.

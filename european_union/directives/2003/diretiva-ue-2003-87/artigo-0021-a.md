@@ -1,0 +1,3 @@
+###### Artigo 21.ºA — Apoio das actividades de reforço de capacidade
+
+De acordo com a Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas, o Protocolo de Quioto e quaisquer decisões posteriormente aprovadas em sua aplicação, a Comissão e os Estados-Membros envidarão esforços para apoiar as actividades de reforço de capacidade dos países em desenvolvimento e dos países com economias em transição, a fim de os ajudar a tirar pleno partido da IC e do MDL, em complemento das suas estratégias de desenvolvimento sustentável, e de promover a participação de entidades na concepção e aplicação dos projectos de IC e MDL.

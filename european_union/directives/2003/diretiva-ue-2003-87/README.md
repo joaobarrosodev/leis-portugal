@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-10-25 | Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003 |
+| 2004-11-13 | DIRECTIVA 2004/101/CE |

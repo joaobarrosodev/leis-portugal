@@ -1,3 +1,3 @@
 ###### Artigo 17.º — Acesso à informação
 
-As decisões relativas à atribuição de licenças de emissão e as informações sobre emissões exigidas pelo título de emissão de gases com efeito de estufa e na posse da autoridade competente devem ser colocadas à disposição do público pela referida autoridade, sob reserva das restrições estabelecidas no n.o 3 do artigo 3.o e no artigo 4.o da Directiva 2003/4/CE.
+As decisões relativas à atribuição de licenças de emissão, as informações sobre as actividades de projecto em que um Estado-Membro participa ou autoriza entidades privadas ou públicas a participar e os relatórios de emissões exigíveis nos termos da autorização de emissão de gases com efeito de estufa, e que estejam na posse da autoridade competente, serão colocados à disposição do público, de acordo com a Directiva 2003/4/CE.
