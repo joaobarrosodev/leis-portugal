@@ -6,6 +6,8 @@
 
 3 - Em caso de condenação nos termos dos números anteriores, o tribunal comunica as decisões à Ordem dos Médicos ou à Ordem dos Farmacêuticos.
 
-4 - A entrega de substâncias ou preparações a doente mental manifesto ou a menor, com violação do disposto no artigo 20.º, é punida com pena de prisão até um 1 ano ou multa até 120 dias.
+4 - A entrega de substâncias ou preparações a doente mental manifesto ou a menor, com violação do disposto no deve ler-se «artigo 19.º, é punida com pena de prisão até um 1 ano ou multa até 120 dias.
 
 5 - A tentativa é punível.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21

@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Regras gerais e tabelas](artigo-0002.md)
 
-[Artigo 3.º — Critérios gerais de elaboração das tabelas](artigo-0003.md)
+[Artigo 3.º — Âmbito do controlo](artigo-0003.md)
 
 ### Capítulo II — Autorizações, fiscalização e prescrições médicas
 
@@ -169,3 +169,25 @@
 [Artigo 75.º — Norma revogatória](artigo-0075.md)
 
 [Artigo 76.º — Entrada em vigor](artigo-0076.md)
+
+[TABELA I-A](anexo-tabela-i-a/anexo.md)
+
+[TABELA I-B](tabela-i-b/anexo.md)
+
+[TABELA I-C](tabela-i-c/anexo.md)
+
+[TABELA II-A](tabela-ii-a/anexo.md)
+
+[TABELA II-B](tabela-ii-b/anexo.md)
+
+[TABELA II-C](tabela-ii-c/anexo.md)
+
+[TABELA III](tabela-iii/anexo.md)
+
+[TABELA IV](tabela-iv/anexo.md)
+
+[TABELA V](tabela-v/anexo.md)
+
+[TABELA VI](tabela-vi/anexo.md)
+
+[Assinatura](assinatura.md)

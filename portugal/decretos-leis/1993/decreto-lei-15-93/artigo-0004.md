@@ -2,7 +2,7 @@
 
 1 - O Instituto Nacional da Farmácia e do Medicamento é a entidade competente a nível nacional para estabelecer condicionamentos e conceder autorizações para as actividades previstas no n.º 4 do artigo 2.º no que concerne às substâncias e preparações compreendidas nas tabelas I a IV, dentro dos limites estritos das necessidades do País, dando prevalência aos interesses de ordem médica, médico-veterinária, científica e didáctica.
 
-2 - A Direcção-Geral do Comércio Externo é a entidade competente a nível nacional para emitir a declaração de importação e exportação das substâncias compreendidas nas tabelas V e VI.
+2 - A Direcção-Geral do Comércio Externo é a entidade competente a nível nacional para emitir a declaração de importação e a autorização de exportação das substâncias compreendidas nas tabelas V e VI.
 
 3 - A Direcção-Geral da Indústria é a autoridade competente a nível nacional para autorizar a produção e fabrico das substâncias compreendidas nas tabelas V e VI.
 
@@ -13,3 +13,5 @@
 6 - Cada autorização genérica concedida pelo Instituto Nacional da Farmácia e do Medicamento não excederá o período de um ano, prorrogável.
 
 7 - O disposto neste artigo não prejudica as competências próprias dos Ministérios do Comércio e Turismo e da Indústria e Energia em matéria de licenciamento das operações de comércio externo ou de licenciamento da instalação e laboração de estabelecimentos industriais onde se fabriquem os produtos constantes das tabelas I a VI, respectivamente.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21

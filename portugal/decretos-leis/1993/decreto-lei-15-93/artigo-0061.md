@@ -8,7 +8,7 @@ a) Seja conhecido detalhadamente o itinerário provável dos portadores e a iden
 
 b) Seja garantida pelas autoridades competentes dos países de destino e dos países de trânsito a segurança das substâncias contra riscos de fuga ou extravio;
 
-c) Sejam asseguradas pelas autoridades competentes dos países de destino ou trânsito que a sua legislação prevê as sanções penais adequadas contra os arguidos e que a acção penal será exercida;
+c) Seja assegurado pelas autoridades competentes dos países de destino ou trânsito que a sua legislação prevê as sanções penais adequadas contra os arguidos e que a acção penal será exercida;
 
 d) As autoridades judiciárias competentes dos países de destino ou de trânsito se comprometam a comunicar, com urgência, informação pormenorizada sobre os resultados da operação e os pormenores da acção desenvolvida por cada um dos agentes da prática dos crimes, especialmente dos que agiram em Portugal.
 
@@ -23,3 +23,5 @@ d) As autoridades judiciárias competentes dos países de destino ou de trânsit
 7 - Qualquer outra entidade que receba pedidos de entregas controladas, nomeadamente a Direcção-Geral das Alfândegas, através do Conselho de Cooperação Aduaneira, ou das suas congéneres estrangeiras, e sem prejuízo do tratamento da informação de índole aduaneira, deve dirigir imediatamente esses pedidos para a Polícia Judiciária, para efeito de execução.
 
 8 - Os pedidos de entregas controladas são presentes a despacho do magistrado do Ministério Público competente da comarca de Lisboa.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21
