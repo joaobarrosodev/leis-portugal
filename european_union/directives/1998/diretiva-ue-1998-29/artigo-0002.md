@@ -1,0 +1,3 @@
+###### Artigo 2º — Obrigações dos Estados-membros
+
+Os Estados-membros garantirão que qualquer organismo que preste, directa ou indirectamente, uma cobertura sob a forma de seguro, de garantia ou de refinanciamento de créditos à exportação, por conta do Estado-membro ou com o seu apoio, em representação do respectivo Governo ou sob o controlo deste e/ou actuando sob a autoridade do Governo que presta a cobertura, a seguir denominado «segurador», assegurará a cobertura das operações relativas à exportação de bens e/ou serviços nos termos do anexo, quando se destinem a países não comunitários e sejam financiadas attravés de um crédito ao comprador ou de um crédito do fornecedor ou pagas a pronto.
