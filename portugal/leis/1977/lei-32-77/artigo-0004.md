@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — Conselho administrativo
+###### Artigo 4.º — Conselho administrativo
 
 1. O conselho administrativo é composto pelos vice-presidentes da Assembleia da República, em representação dos respectivos grupos parlamentares, pelo secretário-geral da Assembleia da República e por dois representantes dos trabalhadores, eleitos, em plenário expressamente convocado para o efeito, por voto directo e secreto e pelo período da sessão legislativa.
 
@@ -9,3 +9,7 @@
 4. A presidência do conselho administrativo será assumida trimestralmente, em alternância, pelos representantes dos grupos parlamentares e de acordo com a ordem dos resultados eleitorais.
 
 5. O chefe da Divisão dos Serviços Financeiros desempenha as funções de secretário do conselho administrativo, sem direito a voto.
+
+6 - Os Vice-Presidentes da Assembleia da República poderão fazer-se substituir nas suas faltas ou impedimentos por quem tiver sido designado para o efeito pelos respectivos grupos parlamentares.
+
+> Alterado pelo/a [Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/lei/27-1979-370777), publicado em 1979-09-05.
