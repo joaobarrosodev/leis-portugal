@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-10-31 | Regulamento (CE) nº 2366/98 da Comissão de 30 de Outubro de 1998 |
+| 2003-10-18 | REGULAMENTO (CE) N. o 1273/1999 e mais 5 atos |
