@@ -1,41 +1,51 @@
 ###### Artigo 6.º — (Constituição do conselho geral)
 
-1. O conselho geral da empresa será nomeado por despacho do Ministro dos Transportes e Comunicações e será constituído por:
+1 - O conselho geral será nomeado por despacho do Ministro dos Transportes e Comunicações e será constituído por:
 
-a) Dez representantes dos Ministérios e Secretarias de Estado (um de cada um) que superintendam nos seguintes domínios:
+a) Ministro dos Transportes e Comunicações ou um seu representante, a quem compete a presidência do conselho;
 
-1) Transportes e comunicações;
+b) Representantes do Governo até ao limite de dez, devendo esta representação repartir-se, segundo critério do Conselho de Ministros, pelos Ministérios ou Secretarias de Estado que superintendem nos seguintes domínios:
+
+1) Defesa nacional;
 
 2) Administração interna;
 
-3) Comércio externo;
+3) Negócios estrangeiros;
 
-4) Finanças;
+4) Planeamento;
 
-5) Planeamento;
+5) Finanças;
 
-6) Negócios estrangeiros;
+6) Comércio e turismo;
 
-7) Obras públicas;
+7) Trabalho;
 
-8) Trabalho;
+8) Urbanismo e ambiente;
 
-9) Ambiente;
+9) Obras públicas;
 
 10) Comunicação social.
 
-b) Um representante da entidade que explore as infra-estruturas aeronáuticas;
+c) Um representante da administração pública do sector da aviação civil;
 
-c) Um representante de cada uma das autarquias locais portuguesas onde existam aeroportos internacionais;
+d) Um representante da entidade que explore as infra-estruturas aeronáuticas;
 
-d) Um representante de cada órgão regional de planeamento;
+e) Um representante de cada uma das autarquias locais portuguesas onde existam aeroportos internacionais;
 
-e) Cinco representantes dos trabalhadores da empresa, designados de entre eles pela comissão de trabalhadores;
+f) Um representante de cada área regional de planeamento;
 
-f) Os membros do conselho de gerência e da comissão de fiscalização, mas sem direito a voto.
+g) Representantes dos trabalhadores em número igual ao que vier a ser fixado na alínea b).
 
-2. A presidência do conselho geral compete ao Ministro dos Transportes e Comunicações ou ao seu representante.
+2 - Os membros do conselho geral serão designados, pelo período de três anos, renovável, pelas seguintes entidades:
 
-3. Os mandatos dos membros do conselho geral serão conferidos pelo prazo de três anos e serão renováveis.
+a) Os referidos nas alíneas a), b), c), d) e f) do n.º 1, por despacho do Ministro ou Secretário de Estado competente;
 
-4. Os membros do conselho geral perdem o seu mandato quando deixarem de ter a qualidade em virtude da qual foram designados; as pessoas que os substituírem exercerão funções até ao termo normal do membro substituído.
+b) Os referidos na alínea e) do n.º 1, pelos presidentes das câmaras municipais respectivas;
+
+c) Os referidos na alínea g) do n.º 1, pelo competente órgão representantivo dos trabalhadores da empresa.
+
+3 - Nas reuniões do conselho geral devem estar representados o conselho de gerência e a comissão de fiscalização, sem direito a voto.
+
+4 - Os membros do conselho geral perdem o seu mandato quando deixarem de ter a qualidade em virtude da qual foram designados e podem ser substituídos a todo o tempo pela entidade competente para a sua designação; as pessoas que os substituírem exercerão funções até ao termo normal do mandato dos substituídos.
+
+> Alterado pelo/a [Decreto-Lei n.º 414-A/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1977-253440), publicado em 1977-09-30.

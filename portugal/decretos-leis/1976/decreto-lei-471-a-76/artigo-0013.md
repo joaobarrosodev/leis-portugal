@@ -1,9 +1,5 @@
-###### Artigo 13.º — (Composição do conselho de direcção)
+###### Artigo 13.º — (Composição das comissões executivas)
 
-1. O conselho de direcção é composto de um presidente, que será o presidente do conselho de gerência, e de vogais, competindo a estes últimos exercer a gestão da estrutura primária da empresa.
+As comissões executivas permanentes a que se refere a alínea a) do n.º 2 do artigo 10.º são constituídas pelo membro do conselho de gerência, que preside, e pelos directores para o efeito designados.
 
-2. Sob proposta do presidente, o conselho de gerência fixará o número de vogais do conselho de direcção.
-
-3. Os vogais do conselho de direcção são nomeados, suspensos ou exonerados pelo conselho de gerência, sob proposta do seu presidente.
-
-4. Na sua primeira reunião, o presidente designará o vogal que o substituirá nas suas funções neste conselho durante os seus impedimentos.
+> Alterado pelo/a [Decreto-Lei n.º 414-A/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1977-253440), publicado em 1977-09-30.

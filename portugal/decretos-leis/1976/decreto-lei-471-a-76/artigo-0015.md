@@ -1,3 +1,5 @@
-###### Artigo 15.º — (Reuniões do conselho de direcção)
+###### Artigo 15.º — (Competência dos presidentes das comissões executivas)
 
-O conselho de direcção reúne-se ordinariamente duas vezes por mês e extraordinariamente sempre que o seu presidente ou a maioria dos seus membros o convocar.
+Compete aos presidentes das comissões executivas propor ao conselho de gerência todas as acções que excedam a sua jurisdição.
+
+> Alterado pelo/a [Decreto-Lei n.º 414-A/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1977-253440), publicado em 1977-09-30.

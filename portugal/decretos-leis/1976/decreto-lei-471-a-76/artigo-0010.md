@@ -1,44 +1,38 @@
 ###### Artigo 10.º — (Competência do conselho de gerência)
 
-1. Compete ao conselho de gerência, além dos poderes genéricos de administração e representação da empresa, praticar todos os actos que, por disposição legal ou do presente estatuto, não devem ser praticados por outro órgão da empresa.
+1 - Compete ao conselho de gerência o exercício de todos os poderes necessários para assegurar a gestão e o desenvolvimento da empresa e a administração do seu património.
 
-2. Ao conselho de gerência compete, em especial:
+2 - Compete, em especial, ao conselho de gerência:
 
-a) Apresentar ao conselho geral projectos com vista à obtenção de pareceres fundamentais para posterior aprovação pelo Ministro da Tutela;
+a) Criar comissões executivas permanentes consideradas necessárias para a descentralização e destinadas a assegurar a coordenação das actividades concorrentes para os diversos objectivos empresariais, designando os membros do conselho que, por delegação do mesmo, assumirão a presidência das referidas comissões;
 
-b) Nomear e exonerar os membros do conselho de direcção, sob proposta do presidente;
+b) Deliberar sobre a aquisição, alienação ou oneração, por qualquer modo, dos bens móveis e imóveis;
 
-c) Aprovar as propostas do conselho de direcção sobre as matérias que excedam a sua competência;
+c) Deliberar sobre o exercício, modificação ou cessação de actividades acessórias do objecto principal da empresa;
 
-d) Aprovar os regulamentos internos destinados à execução dos presentes estatutos e velar pelo seu cumprimento;
+d) Celebrar contratos-programas com o Estado e elaborar os planos plurianuais de actividade e financiamento, de harmonia com as opções e prioridades fixadas nos planos nacionais a médio prazo;
 
-e) Elaborar o relatório, o inventário, o balanço, as contas e a proposta de aplicação dos resultados relativos aos exercícios anuais da empresa, a apresentar à apreciação do conselho geral;
+e) Remeter, até 31 de Agosto, ao Ministro dos Transportes e Comunicações e ao órgão central de planeamento um anteprojecto dos elementos básicos dos planos de exploração e investimento para o ano seguinte e elaborar e remeter aos membros do conselho geral, até 15 de Setembro, o orçamento anual de exploração da TAP, a enviar com o parecer do referido órgão, até 31 de Outubro, ao Ministro dos Transportes e Comunicações, para aprovação;
 
-f) Deliberar sobre o exercício, modificação ou cessação de actividades acessórias do objecto principal da empresa;
+f) Elaborar e submeter a parecer do conselho geral e à aprovação do Ministro dos Transportes e Comunicações as actualizações orçamentais, nos casos previstos na lei;
 
-g) Deliberar sobre a aquisição, oneração ou alienação de participações sociais, bem como sobre a dissolução, liquidação, fusão ou cisão das sociedades em cujo capital a empresa participe, sem prejuízo do disposto na alínea f) do n.º 2 do artigo 3.º;
+g) Organizar, com referência a 31 de Dezembro de cada ano, os documentos de prestação de contas, a remeter aos membros do conselho geral até 10 de Julho e a submeter à aprovação do Ministro dos Transportes e Comunicações até 31 de Julho;
 
-h) Deliberar sobre a aquisição, oneração ou alienação de bens imóveis ou móveis;
+h) Contrair empréstimos e celebrar todos os contratos necessários à prossecução da actividade da empresa;
 
-i) Contrair empréstimos pecuniários ou celebrar contratos de financiamento, incluindo os empréstimos e financiamentos a longo prazo, internos ou externos, sem prejuízo do disposto no n.º 4 deste artigo e na alínea f) do n.º 2 do artigo 3.º;
+i) Confessar, desistir e transigir em quaisquer acções e comprometer-se em árbitros;
 
-j) Criar ou extinguir filiais, sucursais, agências, delegações ou qualquer outro tipo de representação da empresa no País ou no estrangeiro;
+j) Negociar e outorgar acordos colectivos de trabalho;
 
-l) Nomear os representantes da empresa nas sociedades em que ela seja sócia e fixar as directrizes a observar nestas e ou nos órgãos directivos das associações não societárias;
+k) Fixar as condições de trabalho e regulamentar a organização interna da empresa;
 
-m) Decidir sobre as medidas necessárias ao desenvolvimento das políticas e objectivos e das directivas e instruções genéricas emanadas do Governo;
+l) Assegurar o bom funcionamento e tomar as medidas necessárias à organização dos serviços da empresa, de modo a garantir uma adequada economia de meios e elevada qualidade dos serviços públicos de transporte cometidos à empresa;
 
-n) Emitir parecer sobre as matérias que lhe sejam apresentadas pelo Governo;
-
-o) Confessar, desistir ou transigir em quaisquer pleitos judiciais e comprometer-se em árbitros, com ou sem recurso;
-
-p) Nomear, suspender, transferir ou exonerar, sob proposta do seu presidente, os gestores da estrutura primária da organização da empresa;
-
-q) Estabelecer os regulamentos sobre a organização e execução dos orçamentos anuais e sobre a contabilidade da empresa.
+m) Designar e exonerar os responsáveis da estrutura orgânica da empresa.
 
 3. O conselho de gerência poderá:
 
-a) Delegar, sob proposta do presidente, quaisquer das suas atribuições em um ou mais dos seus vogais ou em comissão por eles constituída, podendo ainda os mesmos delegar os poderes que julgarem mais convenientes;
+a) Delegar quaisquer das suas atribuições em um ou mais dos seus membros ou em comissões por eles constituídas, podendo ainda os mesmos delegar os poderes que julgarem mais convenientes;
 
 b) Conferir os mandatos que julgar necessários e revogá-los;
 
@@ -53,3 +47,5 @@ a) Por dois membros do conselho de gerência;
 b) Por um membro do conselho de gerência que para tanto houver recebido delegação deste conselho;
 
 c) Pelas pessoas a que se referem as alíneas a) e b) do n.º 3 deste artigo, no âmbito dos poderes que lhe tiverem sido conferidos.
+
+> Alterado pelo/a [Decreto-Lei n.º 414-A/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1977-253440), publicado em 1977-09-30.
