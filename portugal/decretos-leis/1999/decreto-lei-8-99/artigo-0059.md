@@ -1,5 +1,5 @@
 ###### Artigo 59.º — Lista dos solicitadores. Sua divulgação e actualização
 
-1 - O conselho geral edita a lista dos solicitadores inscritos, devendo actualizá-la anualmente.
+(Revogado.)
 
-2 - Os conselhos regionais devem enviar aos tribunais e repartições públicas em cuja área de jurisdição se encontrem situados os respectivos escritórios as listas referidas no número anterior e comunicar às mesmas entidades as inscrições de novos solicitadores, bem como a suspensão e o cancelamento das inscrições.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

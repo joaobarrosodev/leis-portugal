@@ -1,15 +1,5 @@
 ###### Artigo 95.º — Penas disciplinares
 
-As penas disciplinares são as seguintes:
+(Revogado.)
 
-a) Advertência;
-
-b) Censura;
-
-c) Multa de 20% a 100% do ordenado mínimo nacional mais elevado à data da prática da infracção;
-
-d) Suspensão até 2 anos;
-
-e) Suspensão por mais de 2 até 10 anos;
-
-f) Expulsão.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

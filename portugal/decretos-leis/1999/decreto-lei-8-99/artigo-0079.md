@@ -1,5 +1,5 @@
 ###### Artigo 79.º — Das garantias em geral
 
-1 - Os magistrados, agentes de autoridade e funcionários públicos devem assegurar aos solicitadores, quando no exercício da profissão, tratamento compatível com a dignidade da solicitadoria e condições adequadas ao cabal desempenho do mandato.
+(Revogado.)
 
-2 - Nas audiências de julgamento, os solicitadores dispõem de bancada.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

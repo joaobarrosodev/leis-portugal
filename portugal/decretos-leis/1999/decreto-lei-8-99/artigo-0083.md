@@ -1,5 +1,5 @@
 ###### Artigo 83.º — Apreensão de documentos e buscas em escritório de solicitador
 
-1 - A busca e apreensão em escritório de solicitador ou em qualquer outro local onde este faça arquivo é, sob pena de nulidade, presidida por um juiz, que avisa previamente o presidente do conselho regional competente para que o mesmo, ou um seu delegado, possa estar presente.
+(Revogado.)
 
-2 - Não é permitida a apreensão de documentos abrangidos pelo segredo profissional, salvo se eles mesmos constituírem objecto ou elemento de um crime.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,3 +1,5 @@
 ###### Artigo 55.º — Não restituição das quantias pagas
 
-O solicitador cuja inscrição seja cancelada não tem direito à restituição das quotas liquidadas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

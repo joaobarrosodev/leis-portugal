@@ -1,9 +1,5 @@
 ###### Artigo 31.º — Assembleia geral ordinária
 
-A assembleia geral ordinária reúne:
+(Revogado.)
 
-a) Em Novembro de cada ano, para discutir e votar o orçamento do conselho geral para o ano seguinte;
-
-b) Em Março de cada ano, para discutir e votar o relatório e as contas do conselho geral respeitantes ao exercício anterior;
-
-c) Trienalmente, em Dezembro, para a realização das eleições previstas na alínea a) do artigo 27.º
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

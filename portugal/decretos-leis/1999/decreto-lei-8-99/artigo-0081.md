@@ -1,3 +1,5 @@
 ###### Artigo 81.º — Contrato de trabalho
 
-O contrato de trabalho celebrado com o solicitador não pode afectar os seus deveres deontológicos e a sua isenção e autonomia técnica perante o empregador.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

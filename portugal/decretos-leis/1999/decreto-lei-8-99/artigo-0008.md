@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Recursos
 
-1 - Os actos dos órgãos da Câmara admitem recurso hierárquico, nos termos do presente Estatuto.
+(Revogado.)
 
-2 - O prazo de interposição do recurso é de 10 dias, quando outro não esteja especialmente previsto.
-
-3 - Dos actos e das deliberações dos órgãos da Câmara cabe recurso contencioso nos termos da lei.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

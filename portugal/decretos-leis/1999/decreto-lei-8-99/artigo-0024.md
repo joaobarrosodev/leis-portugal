@@ -1,5 +1,5 @@
 ###### Artigo 24.º — Mandato dos substitutos
 
-1 - Nos casos previstos nos artigos 20.º e 21.º, os membros eleitos ou designados em substituição exercem funções até ao termo do mandato do respectivo antecessor.
+(Revogado.)
 
-2 - Nos casos de impedimento temporário, os substitutos exercem funções pelo tempo do impedimento.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

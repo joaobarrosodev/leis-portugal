@@ -1,5 +1,5 @@
 ###### Artigo 112.º — Registo disciplinar individual
 
-1 - A Câmara, na sede de cada conselho regional, mantém, para cada solicitador, um registo disciplinar, secreto e actualizado.
+(Revogado.)
 
-2 - Ao solicitador é facultado, quando o requeira, o direito de acesso ao seu registo disciplinar.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

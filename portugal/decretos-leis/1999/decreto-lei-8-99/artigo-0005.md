@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Requisição de documentos
 
-No exercício das suas atribuições podem os órgãos da Câmara requisitar, sem pagamento de encargos, cópias, certidões, informações e esclarecimentos, bem como pedir a confiança de processos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,3 +1,5 @@
 ###### Artigo 22.º — Impedimento temporário
 
-No caso de impedimento temporário de algum membro dos órgãos da Câmara sem que esteja prevista a sua substituição, o órgão a que pertence o impedido delibera sobre as situações de impedimento e os termos da substituição.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

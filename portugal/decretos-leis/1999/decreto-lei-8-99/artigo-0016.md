@@ -1,7 +1,5 @@
 ###### Artigo 16.º — Exercício do direito de voto
 
-1 - Têm direito de voto os solicitadores com inscrição em vigor que se encontrem no exercício dos seus direitos.
+(Revogado.)
 
-2 - O voto é secreto, podendo ser exercido pessoalmente ou por correspondência.
-
-3 - No caso de voto por correspondência, o boletim de voto é encerrado em sobrescrito e é acompanhado de carta com o nome e assinatura do votante e fotocópia do bilhete de identidade, encerrado em outro sobrescrito, o qual é endereçado à mesa da assembleia respectiva.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,7 +1,5 @@
 ###### Artigo 100.º — Natureza da instrução
 
-1 - Ao instrutor compete apurar todos os factos conducentes à verdade material, ouvindo sempre o denunciado.
+(Revogado.)
 
-2 - O instrutor pode fixar uma multa, entre 10% e 25% do salário mínimo nacional mais elevado, ao solicitador que não compareça, no decurso da instrução, às convocações que lhe sejam feitas.
-
-3 - Do despacho que fixar a multa cabe recurso, a interpor no prazo de 10 dias, em única instância, para o conselho regional.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,5 +1,5 @@
 ###### Artigo 113.º — Selo e insígnia da Câmara
 
-1 - A Câmara tem direito ao uso de selo e insígnia próprios.
+(Revogado.)
 
-2 - A insígnia é constituída pela figuração plana da esfera armilar com o escudo das armas nacionais, tendo sobreposta a balança da justiça e entrelaçada uma fita com a legenda Labor Improbus Omnia Vincit.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

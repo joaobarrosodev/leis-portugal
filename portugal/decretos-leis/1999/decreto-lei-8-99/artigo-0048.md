@@ -1,7 +1,5 @@
 ###### Artigo 48.º — Reuniões
 
-1 - Os conselhos regionais reúnem pelo menos duas vezes por mês.
+(Revogado.)
 
-2 - Os conselhos regionais só podem deliberar com a presença da maioria absoluta dos seus membros, tendo o presidente, ou quem ocupe a presidência, voto de qualidade, em caso de empate.
-
-3 - Os delegados de círculo judicial podem intervir, sem direito a voto, na reunião do respectivo conselho para tratar de assuntos relativos às suas delegações.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,5 +1,5 @@
 ###### Artigo 94.º — Efeitos do cancelamento ou suspensão de inscrição
 
-1 - O pedido de cancelamento ou suspensão de inscrição não faz cessar a responsabilidade disciplinar.
+(Revogado.)
 
-2 - O cancelamento ou suspensão ficará dependente da conclusão do processo disciplinar ou do cumprimento da pena aplicada.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

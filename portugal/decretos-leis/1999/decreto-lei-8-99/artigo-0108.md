@@ -1,3 +1,5 @@
 ###### Artigo 108.º — Deliberação do conselho de jurisdição disciplinar
 
-O conselho de jurisdição disciplinar julgará o processo no prazo de 30 dias, prazo que será de 15 dias se o arguido estiver suspenso.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

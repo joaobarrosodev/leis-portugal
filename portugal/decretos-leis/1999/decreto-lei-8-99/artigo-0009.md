@@ -1,17 +1,5 @@
 ###### Artigo 9.º — Órgãos da Câmara
 
-1 - A Câmara compreende órgãos nacionais, regionais e locais.
+(Revogado.)
 
-2 - São órgãos nacionais:
-
-a) A assembleia geral;
-
-b) O conselho geral.
-
-3 - São órgãos regionais:
-
-a) As assembleias regionais;
-
-b) Os conselhos regionais.
-
-4 - São órgãos locais as delegações.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

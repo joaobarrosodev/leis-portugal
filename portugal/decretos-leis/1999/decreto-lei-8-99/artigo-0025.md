@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Títulos honoríficos
 
-O solicitador que tenha exercido cargos nos órgãos da Câmara conserva honorariamente a designação correspondente ao cargo mais elevado que haja ocupado.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

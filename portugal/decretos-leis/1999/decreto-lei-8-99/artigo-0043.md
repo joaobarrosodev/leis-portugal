@@ -1,9 +1,5 @@
 ###### Artigo 43.º — Assembleias regionais ordinárias
 
-As assembleias regionais ordinárias reúnem:
+(Revogado.)
 
-a) Em Dezembro de cada ano, para discutir e votar o orçamento para o ano seguinte;
-
-b) Em Março de cada ano, para discutir e votar o relatório e as contas do respectivo conselho regional respeitantes ao exercício anterior;
-
-c) Trienalmente, em Dezembro, para a realização das eleições previstas na alínea b) do artigo 40.º
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

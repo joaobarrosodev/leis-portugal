@@ -1,5 +1,5 @@
 ###### Artigo 107.º — Parecer final e remessa ao conselho de jurisdição disciplinar
 
-1 - Concluído o processo, o instrutor elabora parecer final, no prazo de 10 dias, propondo o arquivamento ou a pena que entender adequada às infracções apuradas.
+(Revogado.)
 
-2 - O parecer elaborado nos termos do número anterior será de imediato apresentado ao respectivo conselho de jurisdição disciplinar, para deliberação.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

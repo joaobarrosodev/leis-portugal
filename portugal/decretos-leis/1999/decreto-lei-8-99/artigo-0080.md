@@ -1,5 +1,5 @@
 ###### Artigo 80.º — Sociedade de solicitadores
 
-1 - Os solicitadores podem constituir ou participar em sociedades com o fim exclusivo do exercício em comum da solicitadoria.
+(Revogado.)
 
-2 - À constituição de sociedades de solicitadores é aplicável, com as necessárias adaptações, o disposto para as sociedades de advogados.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

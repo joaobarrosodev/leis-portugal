@@ -1,7 +1,5 @@
 ###### Artigo 58.º — Obrigatoriedade da inscrição. Cédula profissional
 
-1 - É obrigatória a inscrição na Câmara para o exercício da profissão de solicitador.
+(Revogado.)
 
-2 - A cada solicitador inscrito é passada a respectiva cédula profissional, que serve de prova da inscrição na Câmara e do direito ao uso do título de solicitador.
-
-3 - As cédulas profissionais são emitidas pelos respectivos conselhos regionais.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

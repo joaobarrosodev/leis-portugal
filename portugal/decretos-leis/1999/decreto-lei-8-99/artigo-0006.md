@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Constituição como assistente e patrocínio
 
-Para a defesa dos seus membros, no âmbito do exercício da profissão ou do desempenho de cargos nos seus órgãos, pode a Câmara constituir-se assistente ou assegurar o seu patrocínio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,3 +1,5 @@
 ###### Artigo 41.º — Mesas
 
-É aplicável às mesas das assembleias regionais, com as necessárias adaptações, o disposto nos artigos 28.º e 29.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

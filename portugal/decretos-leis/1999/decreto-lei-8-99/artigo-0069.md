@@ -1,5 +1,5 @@
 ###### Artigo 69.º — Solicitador estagiário
 
-1 - As disposições deste Estatuto aplicam-se, com as necessárias adaptações, aos solicitadores estagiários, salvo no que se refere à capacidade eleitoral activa e passiva.
+(Revogado.)
 
-2 - A orientação geral do estágio compete à Câmara, através do conselho geral.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

@@ -1,7 +1,5 @@
 ###### Artigo 72.º — Estágio
 
-1 - A duração do estágio é de 18 meses.
+(Revogado.)
 
-2 - O estágio inicia-se uma vez por ano em data a fixar pelo conselho geral.
-
-3 - Os requerimentos para a inscrição e os documentos que o acompanham serão apresentados pelos candidatos até 30 dias antes da data do início de cada estágio.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

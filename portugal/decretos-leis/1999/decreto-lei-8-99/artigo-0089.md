@@ -1,3 +1,5 @@
 ###### Artigo 89.º — Responsabilidade disciplinar
 
-Os solicitadores estão sujeitos à jurisdição disciplinar dos órgãos da Câmara, nos termos previstos no presente Estatuto e nos respectivos regulamentos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

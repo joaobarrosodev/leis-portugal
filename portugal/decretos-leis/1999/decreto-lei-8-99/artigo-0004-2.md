@@ -1,3 +1,5 @@
 ###### Artigo 4.º — Representação
 
-A Câmara é representada em juízo e fora dele pelo presidente do conselho geral ou pelos presidentes dos conselhos regionais, conforme se trate, respectivamente, do exercício das competências do conselho geral ou dos conselhos regionais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

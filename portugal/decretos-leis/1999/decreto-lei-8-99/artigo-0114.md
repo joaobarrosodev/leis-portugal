@@ -1,5 +1,5 @@
 ###### Artigo 114.º — Trajo profissional. Direito ao uso de insígnia
 
-1 - Os solicitadores têm direito ao uso de trajo profissional.
+(Revogado.)
 
-2 - Os solicitadores que sejam ou tenham sido titulares de órgãos da Câmara, quando compareçam em actos de grande solenidade, podem usar sobre o trajo profissional insígnia de prata da Câmara, sendo de prata dourada a do presidente ou antigos presidentes do conselho geral.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

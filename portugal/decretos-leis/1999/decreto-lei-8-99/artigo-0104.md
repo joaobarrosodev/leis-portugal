@@ -1,5 +1,5 @@
 ###### Artigo 104.º — Prazo para a instrução
 
-1 - A instrução deve estar concluída no prazo de três meses a contar da data da notificação da acusação.
+(Revogado.)
 
-2 - Se tiver sido decretada a suspensão preventiva, o prazo do n.º 1 reduz-se para 60 dias.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

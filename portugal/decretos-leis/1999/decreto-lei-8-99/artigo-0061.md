@@ -1,5 +1,5 @@
 ###### Artigo 61.º — Formalidades do pedido de inscrição
 
-1 - A inscrição é requerida ao presidente do conselho regional da área onde se pretende abrir escritório.
+(Revogado.)
 
-2 - Com a apresentação do requerimento é paga a taxa devida pela inscrição, a devolver em caso de indeferimento.
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.

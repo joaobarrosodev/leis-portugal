@@ -1,3 +1,5 @@
 ###### Artigo 46.º — Composição
 
-Em cada região funciona um conselho regional constituído por um presidente, um vice-presidente, um secretário, um tesoureiro e três vogais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), publicado em 2003-04-26.
