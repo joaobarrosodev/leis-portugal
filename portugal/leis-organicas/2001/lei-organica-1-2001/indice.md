@@ -334,6 +334,8 @@
 
 ## Título VII — Apuramento
 
+[Artigo 128.º — Apuramento](anexo/artigo-0128.md)
+
 ### Capítulo I — Apuramento local
 
 [Artigo 129.º — Operação preliminar](anexo/artigo-0129.md)
@@ -597,3 +599,9 @@
 [Artigo 235.º — Aplicação](anexo/artigo-0235.md)
 
 [Anexo — Recibo comprovativo do voto antecipado](anexo-2/anexo.md)
+
+[Artigo 2.º](artigo-0002.md)
+
+[Artigo 3.º](artigo-0003.md)
+
+[Assinatura](assinatura.md)
