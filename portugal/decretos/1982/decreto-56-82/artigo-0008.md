@@ -1,0 +1,5 @@
+###### ARTIGO 8.º
+
+1 - Cada Estado Contratante deve possuir e manter uma legislação proibindo, sob pena de sanção, toda a falsificação ou uso abusivo da Marca Comum de Controle prevista na presente Convenção ou dos punções das contrastarias autorizadas cuja notificação tenha sido dada de acordo com o parágrafo 2 do artigo 5.º, assim como qualquer alteração não autorizada levada a efeito nos artefactos, ou toda a alteração ou obliteração da indicação do toque ou do punção de responsabilidade, uma vez que esteja aposta a Marca Comum de Controle.
+
+2 - Cada Estado Contratante providenciará no sentido de ser aplicada essa legislação logo que haja prova, ou seja levada ao seu conhecimento por um outro Estado Contratante, da falsificação ou uso abusivo da Marca Comum de Controle, ou dos punções das contrastarias autorizadas, ou ainda qualquer modificação não autorizada a que o artefacto tenha sido submetido, ou alteração ou obliteração da indicação do toque ou do punção de responsabilidade, uma vez que tenha sido aposta a Marca Comum de Controle. Sempre que se justifique, devem ser tomadas outras medidas adequadas.
