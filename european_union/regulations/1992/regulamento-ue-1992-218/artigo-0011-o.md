@@ -1,3 +1,0 @@
-###### Artigo 11o
-
-Os Estados-membros e a Comissão, procederão à análise e à avaliação do funcionamento do dispositivo de cooperação administrativa previsto no presente regulamento e a Comissão centralizará a experiência dos Estados-membros, em especial no que se refere a novos meios de evasão ou de fraude fiscal, a fim de melhorar o funcionamento desse dispositivo. Para o efeito, os Estados-membros comunicarão igualmente à Comissão todas as informações respeitantes ao imposto sobre o valor acrescentado relativas às transacções intracomunitárias susceptíveis de apresentarem interesse ao nível comunitário.
