@@ -18,6 +18,8 @@ g) Estudar e propor a aplicação de técnicas e métodos de gestão administrat
 
 h) Autorizar e promover obras urgentes de conservação ou remodelação dos móveis e imóveis afectos aos serviços dependentes do Ministério da Justiça, com a limitação de custos que o Ministro fixar e sob a orientação deste.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 156/2001 - Diário da República n.º 109/2001, Série I-A de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2001-314190), em vigor a partir de 2001-05-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-03
 
 > Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 235-B/83 - Diário da República n.º 126/1983, 2º Suplemento, Série I de 1983-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-b-1983-245343), em vigor a partir de 1983-06-06
