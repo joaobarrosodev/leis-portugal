@@ -10,7 +10,9 @@ a) Quando o agente da infracção for cidadão português, mas não funcionário
 
 O agente do crime for encontrado em Portugal;
 
-Os factos cometidos forem puníveis também pela legislação do lugar em que tiverem sido praticados, salvo se nesse lugar não se exceder poder unitivo;
+Os factos cometidos forem puníveis também pela legislação do lugar em que tiverem sido praticados, salvo se nesse lugar não se exercer poder punitivo;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 21/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2001-539622), publicado em 2001-12-18.
 
 Constituírem, para além disso, crimes que admitem extradição e esta não possa ser concedida;
 
