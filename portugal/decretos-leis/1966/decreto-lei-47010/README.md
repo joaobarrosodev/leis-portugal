@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-05-16 | Decreto-Lei n.º 47010 |
+| 1988-04-14 | leis-portugal (ato por identificar) |
