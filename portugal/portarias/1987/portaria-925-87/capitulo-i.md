@@ -38,4 +38,6 @@ V
 
 Sede e delegações
 
-O Centro tem a sua sede no Porto e pode criar as delegações que se mostrarem comprovadamente necessárias.
+O Centro tem a sua sede em Lordelo, Paredes, e pode criar as delegações que se mostrem comprovadamente necessárias.
+
+> Alterado pelo/a [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), publicado em 1998-04-11.

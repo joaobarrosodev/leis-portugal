@@ -24,4 +24,6 @@ Pelo Ministro do Emprego e da Segurança Social, António José de Castro Bagão
 
 Adaptação do protocolo do Centro de Formação Profissional para o Sector das Indústrias da Madeira e Mobiliário
 
-O Instituto do Emprego e Formação Profissional (IEFP) e a Associação Nacional das Indústrias da Madeira (ANIM) adaptam o protocolo que criou o Centro de Formação Profissional, de harmonia com as cláusulas seguintes:
+O Instituto do Emprego e Formação Profissional (IEFP), como primeiro outorgante, e a associação das Indústrias de Madeira e Mobiliário de Portugal (AIMMP), como segundo outorgante, adaptam o protocolo que criou o Centro de Formação Profissional, de harmonia com as cláusulas seguintes:
+
+> Alterado pelo/a [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), publicado em 1998-04-11.
