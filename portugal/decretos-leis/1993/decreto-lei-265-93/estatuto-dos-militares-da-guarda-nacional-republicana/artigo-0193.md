@@ -6,14 +6,16 @@
 
 a) General, a comandante-geral;
 
-b) Brigadeiro, a 2.º comandante-geral, a chefe do estado-maior do Comando-Geral, a inspector-geral;
+b) Brigadeiro, a 2.º comandante-geral, a inspector-geral, a chefe do estado-maior do Comando-Geral, a comandante da Escola Prática, a comandante de unidade escalão brigada;
 
-c) Coronel, a comandante de unidade de escalão brigada ou regimento, a assessor do comandante-geral, a inspector, subchefe do estado-maior, a chefe de repartição de estado-maior, a chefe de serviço ou de órgão equivalente, ao exercício de funções docentes e a outros de natureza equivalente;
+c) Coronel, a comandante de unidade de escalão regimento, a 2.º comandante de unidade de escalão brigada, a inspector, subchefe do estado-maior, a chefe de repartição de estado-maior, a chefe de serviço ou de órgão equivalente, ao exercício de funções docentes e a outros de natureza equivalente;
 
-d) Tenente-coronel, a 2.º comandante de unidade de escalão brigada ou regimento, a comandante de agrupamento ou centro de instrução a inspector; chefe de estado-maior de escalão brigada, a chefe ou adjunto de chefe de repartição de estado-maior, a chefe ou adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções docentes e a outros de natureza equivalente;
+d) Tenente-coronel, a 2.º comandante de unidade de escalão regimento, a comandante de agrupamento e de grupo, a comandante de centro de instrução, a chefe do estado-maior de escalão brigada ou regimento, a chefe ou adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções docentes e a outros de natureza equivalente;
 
-e) Major, a comandante de grupo ou batalhão, a oficial do estado-maior do Comando-Geral e das unidades a adjunto de chefe de repartição de estado-maior, a adjunto de chefe de serviço ou de órgão equivalente ao exercício de funções nos órgãos dos respectivos serviços técnicos, ao desempenho de funções de instrução na Escola Prática da Guarda e docência e a outros de natureza equivalente;
+e) Major, a comandante de batalhão, ou equivalente, a comandante de grupo, a 2.º comandante de grupo de comando de tenente-coronel, a oficial de estado-maior, a adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções nos órgãos dos respectivos serviços técnicos, ao desempenho de funções de docência e a outros de natureza equivalente;
 
-f) Capitão, a comandante de companhia ou unidade equivalente, a comandante de destacamento, a adjunto de comandante de unidade de escalão brigada, regimento ou grupo, ao exercício de funções nos órgãos de estado-maior e nos órgãos dos respectivos serviços técnicos, a instrutor e a outros de natureza equivalente;
+f) Capitão, a comandante de companhia ou unidade equivalente, a comandante de destacamento, a adjunto de comandante de grupo, ao exercício de funções nos órgãos de estado-maior e nos órgãos dos respectivos serviços técnicos, a instrutor e a outros de natureza equivalente;
 
-g) Tenente ou alferes, a comandante de destacamento, a comandante de pelotão, a comandante de subdestacamento, a adjunto de comandante de subunidades de escalão grupo ou subunidade equivalente, ao exercício de funções de estado-maior geral ou técnico, a instrutor e a outros de natureza equivalente.
+g) Tenente ou alferes, a comandante de pelotão, a adjunto de comandante de subunidade de escalão companhia, a instrutor e a outros de natureza equivalente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/99 - Diário da República n.º 128/1999, Série I-A de 1999-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1999-316373), em vigor a partir de 1999-06-07
