@@ -1,18 +1,18 @@
-**Directiva 82/471/CEE do Conselho, de 30 de Junho de 1982, relativa a certos produtos utilizados na alimentação dos animais** *Jornal Oficial nº L 213 de 21/07/1982 p. 0008 - 0014 Edição especial espanhola: Capítulo 03 Fascículo 25 p. 0311 Edição especial portuguesa: Capítulo 03 Fascículo 25 p. 0311 Edição especial finlandesa: Capítulo 3 Fascículo 15 p. 0098 Edição especial sueca: Capítulo 3 Fascículo 15 p. 0098*
+de 30 de Junho de 1982
 
-DIRECTIVA DO CONSELHO de 30 de Junho de 1982 relativa a certos produtos utilizados na alimentação dos animais
+relativa a certos produtos utilizados na alimentação dos animais
 
 (82/471/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 43o e 100o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 43º e 100º,
 
-Tendo em conta a Proposta da Comissão (1),
+Tendo em conta a Proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0003)),
 
 Considerando que a produção animal ocupa um lugar muito importante na agricultura da Comunidade e que os resultados satisfatórios dependem, em larga medida, da utilização de alimentos dos animais de boa qualidade e adequados;
 
@@ -32,9 +32,9 @@ Considerando que antes da inscrição de um produto num dos respectivos grupos, 
 
 Considerando que, para garantir o respeito dos princípios fundamentais impostos para a autorização, convém que seja, oficialmente, apresentado por um Estado-membro um processo para os produtos que pertencem a certos grupos; que a fim de facilitar o exame das substâncias em causa, esses processos deverão ser estabelecidos segundo as orientações comuns a adoptar pelo Conselho, o mais tardar na data da aplicação da presente directiva;
 
-Considerando que, até ao momento em que seja tomada uma decisão comunitária sobre o assunto, convém permitir, provisoriamente, aos Estados-membros que mantenham as autorizações nacionais que tenham concedido relativamente quer aos produtos que, actualmente, não constam do anexo da presente directiva, quer a determinados produtos que, em certos casos, correspondem a outras condições; que, todavia, no caso dos produtos obtidos a partir de levaduras do género «Candida» cultivados em n-alcanos deverá ser tomada uma decisão comunitária, num prazo de dois anos, a contar da notificação da presente directiva;
+Considerando que, até ao momento em que seja tomada uma decisão comunitária sobre o assunto, convém permitir, provisoriamente, aos Estados-membros que mantenham as autorizações nacionais que tenham concedido relativamente quer aos produtos que, actualmente, não constam do anexo da presente directiva, quer a determinados produtos que, em certos casos, correspondem a outras condições; que, todavia, no caso dos produtos obtidos a partir de leveduras do género «Candida» cultivados em n-alcanos deverá ser tomada uma decisão comunitária, num prazo de dois anos, a contar da notificação da presente directiva;
 
-Considerando que, em consequência da sua contribuição indirecta em proteínas, os compostos azotados não proteicos devem ser submetidos às disposições da presente directiva; que, consequentemente, convém alterar desde já a Directiva 70/524/CEE do Conselho, de 23 de Novembro 1970, relativamente aos aditivos na alimentação dos animais (4) no que respeita aos anexos que regulamentam, provisoriamente, o emprego dos produtos deste grupo;
+Considerando que, em consequência da sua contribuição indirecta em proteínas, os compostos azotados não proteicos devem ser submetidos às disposições da presente directiva; que, consequentemente, convém alterar desde já a Directiva 70/524/CEE do Conselho, de 23 de Novembro 1970, relativamente aos aditivos na alimentação dos animais ([^4^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0004)) no que respeita aos anexos que regulamentam, provisoriamente, o emprego dos produtos deste grupo;
 
 Considerando que o valor nutritivo dos produtos em causa, assim como a sua inocuidade, depende em larga medida das características de composição, das condições de emprego ou dos processos de fabrico dos produtos; donde se revela indispensável, em certos casos, a obrigação de marcação para que o utilizador seja protegido contra as fraudes e utilize, o melhor possível, os produtos postos à sua disposição;
 
@@ -52,6 +52,6 @@ Considerando que se deve deixar aos Estados-membros a faculdade de suspender, te
 
 Considerando que, para evitar que um Estado-membro faça uma utilização abusiva desta faculdade, importa decidir, mediante um processo comunitário de urgência e baseado em documentos justificativos, as alterações do anexo;
 
-Considerando que, para facilitar a aplicação da presente directiva, convém aplicar um processo que estabeleça uma estreita cooperação entre os Estados-membros e a Comissão no seio do Comité Permanente dos alimentos dos animais, instituído pela Decisão 70/372/CEE (5),
+Considerando que, para facilitar a aplicação da presente directiva, convém aplicar um processo que estabeleça uma estreita cooperação entre os Estados-membros e a Comissão no seio do Comité Permanente dos alimentos dos animais, instituído pela Decisão 70/372/CEE ([^5^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0005)),
 
 ADOPTOU A PRESENTE DIRECTIVA:

@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1º
 
 1. A presente directiva diz respeito aos produtos fabricados segundo certos processos técnicos com vista ao seu contributo directo ou indirecto em proteínas e postos em circulação no interior da Comunidade na qualidade de alimentos dos animais ou neles incorporados.
 
@@ -10,6 +10,12 @@ b) À fixação dos teores máximos para as substâncias e produtos indesejávei
 
 c) À fixação dos teores máximos para os resíduos de pesticidas sobre e nos produtos destinados à alimentação humana ou animal;
 
-d) À comercialização dos alimentos simples e compostos;
+d) À comercialização dos alimentos [**►M14**](http://publications.europa.eu/resource/celex/31996L0025) **◄**compostos;
 
 e) Aos microrganismos patogénicos nos alimentos dos animais.
+
+f) Aos alimentos para animais com objectivos nutricionais específicos.
+
+g) A circulação de matérias-primas para alimentação animal;
+
+3. A presente directiva não se aplica aos produtos que actuem como fontes directas ou indirectas de proteínas abrangidos pelo Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo aos géneros alimentícios e alimentos para animais geneticamente modificados ([^6^](http://publications.europa.eu/resource/cellar/d872f787-7254-41d6-b805-e6abc9f3159f.0018.03/DOC_1#E0006)).
