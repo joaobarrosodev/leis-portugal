@@ -133,3 +133,5 @@
 [Artigo 52.º — Disposição transitória](artigo-0052.md)
 
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
+
+[Assinatura](assinatura.md)
