@@ -23,5 +23,3 @@ Foram ouvidos os organismos representantivos dos trabalhadores.
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 
 Assim, no uso da autorização legislativa concedida pelo n.º 1 do artigo 1.º da Lei n.º 18/97, de 11 de Junho, nos termos das alíneas a) e b) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 45.º, Decreto-Lei n.º 101/2023 - Diário da República n.º 211/2023, Série I de 2023-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2023-223575032) Os alvarás emitidos ao abrigo do presente decreto-lei, na sua redação atual, e do Decreto-Lei n.º 297/92, de 31 de dezembro, mantêm-se em vigor até ao termo do seu prazo, sendo a renovação requerida ao abrigo do disposto no Decreto-Lei n.º 101/2023, de 31 de outubro.

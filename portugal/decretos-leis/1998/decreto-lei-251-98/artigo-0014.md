@@ -1,5 +1,11 @@
-###### Artigo 14.º — Preenchimento dos lugares no contingente
+###### Artigo 14.º — Concursos para a atribuição de licenças de táxi
 
-1 - As câmaras municipais atribuem as licenças, dentro do contingente fixado, por meio de concurso público limitado a empresas habilitadas nos termos do artigo 3.º
+1 - As câmaras municipais atribuem as licenças, dentro do contingente fixado, por meio de concurso público aberto às entidades referidas nos n.os 1 e 2 do artigo 3.º deste diploma.
 
 2 - São definidos por regulamento municipal os termos gerais dos programas de concurso, o qual deve incluir os critérios aplicáveis à hierarquização dos concorrentes.
+
+3 - No caso de a licença em concurso ser atribuída a uma das pessoas a que se refere o n.º 2 do artigo 3.º deste diploma, esta dispõe de um prazo de 180 dias para efeitos de constituição em sociedade e licenciamento para o exercício da actividade, findo o qual caduca o respectivo direito à licença.
+
+> Alterado pelo/a [Lei n.º 167/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/lei/167-1999-569879), em vigor a partir de 1999-09-23
+
+> Alterado pelo/a [Lei n.º 156/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/156-1999-570556), em vigor a partir de 1999-09-19

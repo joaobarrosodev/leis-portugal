@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Fixação de contingentes](artigo-0013.md)
 
-[Artigo 14.º — Preenchimento dos lugares no contingente](artigo-0014.md)
+[Artigo 14.º — Concursos para a atribuição de licenças de táxi](artigo-0014.md)
 
 ### Capítulo IV — Organização do mercado
 
@@ -105,3 +105,5 @@
 [Artigo 44.º — Norma revogatória](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
+
+[Assinatura](assinatura.md)

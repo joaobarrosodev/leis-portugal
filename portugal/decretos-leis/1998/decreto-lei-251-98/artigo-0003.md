@@ -2,6 +2,12 @@
 
 1 - A actividade de transportes em táxi só pode ser exercida por sociedades comerciais ou cooperativas licenciadas pela Direcção-Geral de Transportes Terrestres (DGTT), sem prejuízo do disposto no artigo 38.º
 
-2 - A licença para o exercício da actividade de transportes em táxi consubstancia-se num alvará, o qual é intransmissível e é emitido por um prazo não superior a cinco anos, renovável mediante comprovação de que se mantêm os requisitos de acesso à actividade.
+2 - Aos concursos para a concessão de licenças para a actividade de transportes em táxi podem concorrer, para além das entidades previstas no número anterior, os trabalhadores por conta de outrem, bem como os membros de cooperativas licenciadas pela Direcção-Geral de Transportes Terrestres, que preencham as condições de acesso e exercício da profissão definidas nos termos deste diploma.
 
-3 - A DGTT procederá ao registo de todas as empresas titulares de alvará para o exercício desta actividade.
+3 - Aos concursos para a concessão de licenças para a actividade de transportes em táxi podem concorrer, para além das entidades previstas no número anterior, os trabalhadores por conta de outrem, bem como os membros de cooperativas licenciadas pela Direcção-Geral de Transportes Terrestres e que preencham as condições de acesso e exercício da profissão definidas nos termos deste diploma.
+
+4 - A licença para o exercício da actividade de transportes em táxi consubstancia-se num alvará, o qual é intransmissível e é emitido por um prazo não superior a cinco anos, renovável mediante comprovação de que se mantêm os requisitos de acesso à actividade.
+
+> Alterado pelo/a [Lei n.º 167/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/lei/167-1999-569879), em vigor a partir de 1999-09-23
+
+> Alterado pelo/a [Lei n.º 156/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/156-1999-570556), em vigor a partir de 1999-09-19
