@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-10-09 | Portaria n.º 955/90 |
+| 2002-06-22 | Portaria n.º 485/99 e mais 1 ato |
