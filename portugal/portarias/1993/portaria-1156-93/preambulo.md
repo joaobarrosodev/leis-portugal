@@ -12,7 +12,13 @@ Manda o Governo, pelo Ministro da Educação, o seguinte:
 
 Vagas - 1993-1994
 
-O número de vagas para a candidatura à matrícula e inscrição, no ano lectivo de 1993-1994, no curso de estudos superiores especializados em Organização e Intervenção Sócio-Educativas ministrado pela Escola Superior de Educação (pólo da Guarda) do Instituto Politécnico da Guarda é fixado em 30.
+O número de vagas para a candidatura à matrícula e inscrição, no ano lectivo de 1993-1994, no curso de estudos superiores especializados em Organização e Intervenção Sócio-Educativas da Escola Superior de Educação do Instituto Politécnico da Guarda é o seguinte:
+
+Escola Superior de Educação da Guarda - 30;
+
+Escola Superior de Educação da Guarda (Seia) - 30.
+
+> Alterado pelo/a [Portaria n.º 1271/93](https://diariodarepublica.pt/dr/detalhe/portaria/1271-1993-537415), publicado em 1993-12-15.
 
 Ministério da Educação.
 
