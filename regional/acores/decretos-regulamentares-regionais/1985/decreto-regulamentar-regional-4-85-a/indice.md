@@ -119,3 +119,5 @@
 [Artigo 43.º](artigo-0043.md)
 
 [Artigo 44.º](artigo-0044.md)
+
+[Assinatura](assinatura.md)
