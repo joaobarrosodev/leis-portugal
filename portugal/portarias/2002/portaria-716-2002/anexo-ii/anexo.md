@@ -1,35 +1,37 @@
 ## ANEXO II — Instituto Politécnico de Castelo Branco
 
-Escola Superior de Artes Aplicadas de Castelo Branco
+Escola Superior de Artes Aplicadas
+
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
 
 Curso de Artes da Imagem
 
 2.º ciclo - Grau de licenciado
 
-Ramo de Design Gráfico
+Ramo de Design Multimédia e Audiovisuais
+
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
 
 QUADRO N.º 1
 
 1.º ano
 
-[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)
+
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
+
+Ramo de Design Gráfico
+
+> Aditado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
 
 QUADRO N.º 2
 
-2.º ano
-
-[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)
-
-Ramo de Multimédia e Audiovisuais
-
-QUADRO N.º 3
-
 1.º ano
 
-[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
 
-QUADRO N.º 4
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)](https://files.diariodarepublica.pt/1s/2004/01/011b00/02810284.pdf)
 
-2.º ano
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
 
-[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50015003.pdf)
+> Alterado pelo/a [Portaria n.º 49/2004](https://diariodarepublica.pt/dr/detalhe/portaria/49-2004-603025), publicado em 2004-01-14.
