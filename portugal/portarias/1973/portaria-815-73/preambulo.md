@@ -16,7 +16,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado das Comunic
 
 a) Empresas exploradoras de veículos ligeiros de aluguer para transporte de passageiros: seis veículos;
 
-b) Empresas exploradoras de veículos ligeiros de aluguer para transporte de mercadorias: 10 t;
+b) Empresas exploradoras de veículos ligeiros de aluguer para transporte de mercadorias - 4 t;
+
+> Alterado pelo/a [Portaria n.º 278/78](https://diariodarepublica.pt/dr/detalhe/portaria/278-1978-296241), publicado em 1978-05-17.
 
 c) Empresas exploradoras de veículos pesados, ou ligeiros e pesados conjuntamente, de aluguer para transporte de mercadorias: 40 t.
 
