@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-08-08 | Portaria n.º 430/86 |
+| 1989-08-31 | Portaria n.º 746/89 |

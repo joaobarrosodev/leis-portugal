@@ -2,7 +2,9 @@ de 8 de Agosto
 
 Atendendo a que, em cumprimento do disposto no Acto de Adesão de Portugal à Comunidade Económica Europeia, a [Portaria n.º 63-G/86](https://diariodarepublica.pt/dr/detalhe/portaria/63-g-1986-245103), de 1 de Março, estabeleceu regras de cálculo dos direitos niveladores que incidem sobre as importações dos produtos do sector do leite e produtos lácteos, idênticos às normas comunitárias aplicáveis neste sector às importações provenientes de países terceiros;
 
-Considerando que os montantes dos direitos niveladores assim calculados, que incidem sobre a importação dos produtos incluídos na posição pautal 23.07.B, genericamente denominados «leites de substituição», são muito mais elevados do que os direitos aduaneiros que anteriormente incidiam sobre aqueles mesmos produtos;
+Considerando que os montantes dos direitos niveladores assim calculados, que incidem sobre a importação dos produtos incluídos na posição pautal ex 2309, genericamente denominados «leites de substituição», são muito mais elevados do que os direitos aduaneiros que anteriormente incidiam sobre aqueles mesmos produtos;
+
+> Alterado pelo/a [Portaria n.º 746/89](https://diariodarepublica.pt/dr/detalhe/portaria/746-1989-618303), publicado em 1989-08-30.
 
 Considerando que continua a revelar-se necessário o recurso à importação de leites de substituição, dada a insuficiência da produção nacional;
 
@@ -16,7 +18,9 @@ Ouvidos os Governos das Regiões Autónomas dos Açores e da Madeira:
 
 Manda o Governo da República Portuguesa, pelos Ministros das Finanças, da Agricultura, Pescas e Alimentação e da Indústria e Comércio, o seguinte:
 
-1.º Sem prejuízo das regras de cálculo dos direitos niveladores, estabelecidos na [Portaria n.º 63-G/86](https://diariodarepublica.pt/dr/detalhe/portaria/63-g-1986-245103), de 1 de Março, para o sector do leite e produtos lácteos, o montante dos direitos niveladores efectivamente aplicáveis nas importações dos produtos, provenientes da Comunidade e de Espanha, classificados pela posição pautal 23.07.B, que constam do artigo 1.º do [Decreto-Lei n.º 513/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/513-1985-546419), de 31 de Dezembro, não pode ser superior a 7% ad valorem.
+1.º Sem prejuízo das regras de cálculo dos direitos niveladores, estabelecidos na [Portaria n.º 63-G/86](https://diariodarepublica.pt/dr/detalhe/portaria/63-g-1986-245103), de 1 de Março, para o sector do leite e produtos lácteos, o montante dos direitos niveladores efectivamente aplicáveis nas importações dos produtos, provenientes da Comunidade e de Espanha, classificados pela posição pautal ex 2309, que constam do artigo 1.º do [Decreto-Lei n.º 513/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/513-1985-546419), de 31 de Dezembro, não pode ser superior a 7% ad valorem.
+
+> Alterado pelo/a [Portaria n.º 746/89](https://diariodarepublica.pt/dr/detalhe/portaria/746-1989-618303), publicado em 1989-08-30.
 
 2.º O limite estabelecido no número anterior é transitório e será revisto, sempre que oportuno, mediante portaria dos ministros com competência nas áreas das finanças, da agricultura, do comércio e da concorrência e preços.
 
