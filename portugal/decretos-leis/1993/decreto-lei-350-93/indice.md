@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -15,6 +17,8 @@
 [Artigo 3.º — Filme nacional](artigo-0003.md)
 
 ### Capítulo II — Intervenção do Estado
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -29,6 +33,8 @@
 [Artigo 7.º — Instituto Português de Cinema e Cinemateca Portuguesa/Museu do Cinema](artigo-0007.md)
 
 ### Capítulo III — Produção cinematográfica
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -48,6 +54,8 @@
 
 ### Capítulo IV — Estabelecimentos técnicos
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -57,6 +65,8 @@
 [Artigo 15.º — Tiragem de cópias, pistagem do comentário e legendagem de filmes estrangeiros](artigo-0015.md)
 
 ### Capítulo V — Distribuição
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -69,6 +79,8 @@
 [Artigo 18.º — Relações com a exibição](artigo-0018.md)
 
 ### Capítulo VI — Exibição
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -88,6 +100,8 @@
 
 ### Capítulo VII — Relações entre o cinema, a televisão e o vídeo
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -95,6 +109,8 @@
 [Artigo 25.º — Cinema, televisão e vídeo](artigo-0025.md)
 
 ### Capítulo VIII — Filmes e videogramas publicitários
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -106,6 +122,8 @@
 
 ### Capítulo IX — Registo público
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -113,6 +131,8 @@
 [Artigo 28.º — Registo público da obra cinematográfica ou audiovisual](artigo-0028.md)
 
 ### Capítulo X — Depósito legal
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
@@ -128,6 +148,8 @@
 
 ### Capítulo XI — Promoção e divulgação
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -138,6 +160,8 @@
 
 ### Capítulo XII — Taxa de visionamento
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -146,6 +170,8 @@
 
 ### Capítulo XIII — Disposições de mera ordenação social
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
+
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
@@ -153,6 +179,8 @@
 [Artigo 36.º — Contra-ordenações](artigo-0036.md)
 
 ### Capítulo XIV — Disposições diversas e transitórias
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 42/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/lei/42-2004-480711), em vigor a partir de 2004-09-17
 
 > Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
 

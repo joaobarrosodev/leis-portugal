@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-12-31 | Declaração de Rectificação n.º 257/93 |
 | 1999-02-14 | Decreto-Lei n.º 15/99 |
 | 1999-05-20 | Resolução da Assembleia da República n.º 41/99 |
+| 2004-09-17 | Lei n.º 42/2004 |
