@@ -14,7 +14,9 @@ Assim:
 
 Manda o Governo da República Portuguesa, pelos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações, ouvidos os Governos Regionais dos Açores e da Madeira, nos termos e em execução do disposto no artigo 8.º, n.º 2, do [Decreto-Lei n.º 328-B/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-b-1986-148780), de 30 de Setembro, o seguinte:
 
-1.º O índice de localização, segundo zonas do País, a que se refere a alínea c) do n.º 1.º da [Portaria n.º 562-A/86](https://diariodarepublica.pt/dr/detalhe/portaria/562-a-1986-148781), de 30 de Setembro, será para as Regiões Autónomas dos Açores e da Madeira de 1,20.
+1.º O índice de localização, segundo zonas do País, a que se refere a alínea c) do n.º 1.º da [Portaria n.º 362/87](https://diariodarepublica.pt/dr/detalhe/portaria/362-1987-421201), de 2 de Maio, será para as Regiões Autónomas dos Açores e da Madeira de 1,25.
+
+> Alterado pelo/a [Portaria n.º 818/87](https://diariodarepublica.pt/dr/detalhe/portaria/818-1987-495505), publicado em 1987-10-02.
 
 2.º Para vigorar nas Regiões Autónomas dos Açores e da Madeira, a tabela III anexa à portaria referida no número anterior será a constante da tabela anexa à presente portaria.
 
