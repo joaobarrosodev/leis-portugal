@@ -20,12 +20,16 @@ Art. 39.º Se for vendido judicialmente terreno para construção ou direito ao 
 
 § 3.º Sendo devido imposto, a importância deste sairá do produto da venda.
 
-Art. 40.º Sem que se mostre estar pago ou não ser devido o respectivo imposto, os notários, ainda que privativos, não podendo lavrar escrituras donde constem aumentos de capital de sociedades anónimas, em comandita por acções, ou por quotas, operados mediante incorporação de fundos de reserva ou emissão de acções com reserva de preferência para os accionistas.
+Art. 40.º Sem que se mostre estar pago ou não ser devido o respectivo imposto, os notários, ainda que privativos, não poderão lavrar escrituras donde constem aumentos do capital de sociedades anónimas, em comandita por acções ou por quotas, operados mediante incorporação de fundos de reserva ou emissão de acções.
 
-§ único. A proibição referida neste artigo é extensiva às escrituras donde conste a transformação de sociedades por quotas em sociedades anónimas, com aumento de capital, quando se reserve aos antigos quotistas direito de preferência na subscrição das acções.
+§ único. A proibição referida neste artigo é extensiva às escrituras donde conste a transformação de sociedades por quotas em sociedades anónimas, com aumento de capital.
 
-Art. 41.º Até ao dia 15 de cada mês os notários enviarão às repartições de finanças competentes para liquidar o imposto a que respeita o n.º 4.º do artigo 1.º relações modelo n.º 5 donde constem todas as escrituras, celebradas no mês anterior, de aumento de capital de sociedades anónimas, em comandita por acções, ou por quotas, quando realizado mediante incorporação de fundos de reserva ou emissão de acções com reserva de preferência para os accionistas.
+> Alterado pelo/a [Decreto-Lei n.º 626/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/626-1976-430854), publicado em 1976-07-28.
 
-§ único. Das relações modelo n.º 5 constarão também as escrituras que respeitem à transformação de sociedades por quotas em sociedades anónimas, com aumento de capital, quando se reserve aos antigos quotistas direito de preferência na subscrição das acções.
+Art. 41.º Até ao dia 15 de cada mês os notários enviarão às repartições de finanças competentes para liquidar o imposto a que respeita o n.º 4.º do artigo 1.º, relações modelo n.º 5, donde constem todas as escrituras celebradas no mês anterior, de aumento de capital de sociedades anónimas, em comandita por acções ou por quotas, quando realizado mediante incorporação de fundos de reserva ou emissão de acções.
+
+§ único. Das relações modelo n.º 5 constarão também as escrituras que respeitem à transformação de sociedades por quotas em sociedades anónimas, com aumento de capital.
+
+> Alterado pelo/a [Decreto-Lei n.º 626/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/626-1976-430854), publicado em 1976-07-28.
 
 Art. 42.º Durante o mês de Janeiro de cada ano as repartições de finanças enviarão aos serviços centrais da Direcção-Geral das Contribuições e Impostos uma relação modelo n.º 6, mencionando todos os aumentos de capital das sociedades com sede na área do respectivo concelho ou bairro, realizados no ano anterior, e que tenham chegado ao seu conhecimento por qualquer forma.
