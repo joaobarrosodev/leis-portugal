@@ -25,3 +25,5 @@ Assim:
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31
+
+> Alterado pelo/a [Decreto-Lei n.º 77/96 - Diário da República n.º 139/1996, Série I-A de 1996-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1996-435395), em vigor a partir de 1996-06-23
