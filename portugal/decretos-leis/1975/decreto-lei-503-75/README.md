@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 503/75
+
+Aprova o Estatuto de Controlador do Tráfego Aéreo
+
+- Identificador: `pt:dre:307405:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1975-886301246)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1975/decreto-lei-503-75.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1975-09-13 | Decreto-Lei n.º 503/75 |
