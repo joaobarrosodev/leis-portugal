@@ -6,4 +6,6 @@
 
 3 - O acesso à categoria de embaixador será aberto a todos os ministros plenipotenciários de 1.ª classe com um ano de bom e efectivo serviço na categoria, no quadro, em comissão de serviço fora do quadro ou na disponibilidade em serviço.
 
-4 - As promoções para as categorias de ministro plenipotenciário de 2.ª classe e de 1.ª classe e de embaixador serão feitas pelo Ministro dos Negócios Estrangeiros com base na livre apreciação do mérito dos serviços prestados.
+4 - (Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 146/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-1990-571232), publicado em 1990-05-08, com efeitos a partir de 1990-05-09.
