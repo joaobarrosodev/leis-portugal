@@ -62,7 +62,7 @@ Artigo 84.º
 
 [...]
 
-1 - A liquidação do IRS, ainda que adicional, bem como a reforma da liquidação só podem efectuar-se no prazo e nos termos previstos nos artigos 45.º e 46.º da lei geral tributária.
+1 - A liquidação do IRS, ainda que adicional, bem como a reforma da liquidação efectua-se nos prazos e nos termos previstos nos artigos 45.º e 46.º da lei geral tributária.
 
 2 - Em caso de ter sido efectuado reporte de resultado líquido negativo, o prazo de caducidade é o do exercício desse direito.
 
@@ -106,7 +106,7 @@ Artigo 96.º
 
 Responsabilidade em caso de substituição
 
-1 - Em caso de substituição tributária, a entidade obrigada à retenção é responsável pelas importâncias retidas e não entregues nos cofres do Estado, ficando o substituto desobrigado de qualquer responsabilidade no seu pagamento, sem prejuízo do disposto nos números seguintes.
+1 - Em caso de substituição tributária, a entidade obrigada à retenção é responsável pelas importâncias retidas e não entregues nos cofres do Estado, ficando o substituído desobrigado de qualquer responsabilidade no seu pagamento, sem prejuízo do disposto nos números seguintes.
 
 2 - Quando a retenção for efectuada meramente a título de pagamento por conta de imposto devido a final, cabe ao substituído a responsabilidade originária pelo imposto não retido e ao substituto a responsabilidade subsidiária, ficando este ainda sujeito aos juros compensatórios devidos desde o termo do prazo de entrega até ao termo do prazo da apresentação da declaração pelo responsável originário ou até à data da entrega do imposto retido, se anterior.
 
@@ -134,9 +134,9 @@ Artigo 124.º
 
 1 - A fiscalização das normas do presente Código rege-se pelo disposto no artigo 63.º da lei geral tributária, no regime complementar do procedimento de inspecção tributária, aprovado pelo artigo 1.º do [Decreto-Lei n.º 413/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1998-285557), de 31 de Dezembro, e, ainda, no presente artigo e no artigo 125.º
 
-2 - (Actual n.º 2.)
+2 - (Actual n.º 1.)
 
-3 - (Actual n.º 3.)
+3 - (Actual n.º 2.)
 
 Artigo 125.º
 
@@ -155,3 +155,5 @@ Artigo 125.º
 6 - ...»
 
 2 - São revogados os artigos 70.º e 87.º do CIRS.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 4-C/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-c-2000-596725), publicado em 2000-01-31.
