@@ -173,3 +173,7 @@
 [Artigo 71.º — Fiscalização prévia do Tribunal de Contas](artigo-0071.md)
 
 [Artigo 72.º — Entrada em vigor](artigo-0072.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-12-31 | Lei n.º 107-B/2003 |
+| 2004-12-31 | Lei n.º 55/2004 |

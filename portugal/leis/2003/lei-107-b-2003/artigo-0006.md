@@ -39,3 +39,7 @@ Na execução do Orçamento do Estado para 2004, fica o Governo autorizado a:
 18) Transferir do Ministério da Administração Interna as verbas inscritas sob a designação «Prevenção de fogos florestais», no montante de (euro) 6500000, para o Ministério da Agricultura, Desenvolvimento Rural e Pescas;
 
 19) Proceder ao aumento dos activos financeiros inscritos no capítulo 60 do Ministério das Finanças, até ao montante de (euro) 400000000, com vista à realização de um aumento do capital da Caixa Geral de Depósitos destinado a apoiar a aquisição de activos por parte desta instituição em ordem à concretização de acções de internacionalização da sua actividade que venham a ser consideradas pelo Governo de interesse nacional.
+
+20) Transferir da dotação inscrita no orçamento do Ministério da Ciência, Inovação e Ensino Superior a verba de (euro) 1000000 para o orçamento do Ministério da Defesa Nacional, relativa à reafectação de parte do PM 65/Lisboa - Colégio de Campolide.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2004 - Diário da República n.º 304/2004, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-2004-349759), em vigor a partir de 2004-12-31

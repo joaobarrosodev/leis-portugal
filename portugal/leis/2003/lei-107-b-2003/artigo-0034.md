@@ -44,10 +44,12 @@ Os sujeitos passivos abrangidos pelo presente regime deverão, sempre que efectu
 
 Artigo 68.º-G
 
-1 - Os sujeitos passivos abrangidos pelo presente regime não podem beneficiar do regime especial de isenção do artigo 53.º nem do regime especial dos pequenos retalhistas do artigo 60.º»
+Os sujeitos passivos abrangidos pelo presente regime não podem beneficiar do regime especial de isenção do artigo 53.º nem do regime especial dos pequenos retalhistas do artigo 60.º
 
 2 - Os sujeitos passivos abrangidos pelo regime de tributação dos combustíveis líquidos que se encontrem enquadrados no regime especial de isenção do artigo 53.º ou no regime especial dos pequenos retalhistas do artigo 60.º deverão, no prazo de 15 dias, a contar da data de entrada em vigor do regime previsto no n.º 1, proceder à entrega de uma declaração, a qual produzirá efeitos à referida data.
 
 3 - São revogados o Decreto-Lei n.º 521/85, de 31 de Dezembro, o artigo 6.º do Decreto-Lei n.º 185/86, de 14 de Julho, e o Decreto-Lei n.º 164/2000, de 5 de Agosto.
 
 4 - O regime aprovado pelo n.º 1 do presente artigo entra em vigor em 1 de Janeiro de 2004.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 26-A/2004 - Diário da República n.º 50/2004, 1º Suplemento, Série I-A de 2004-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-a-2004-206417), produz efeitos a partir de 2004-01-01

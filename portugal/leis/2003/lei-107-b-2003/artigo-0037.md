@@ -50,7 +50,7 @@ b) ...
 
 c) A circulação de produtos entre o continente e as Regiões Autónomas dos Açores e da Madeira, e vice-versa, e entre as Regiões Autónomas efectua-se obrigatoriamente em regime suspensivo, podendo, nestes casos, circular com destino a operadores registados;
 
-d) (Eliminada.)
+d) ...
 
 2 - ...
 
@@ -166,7 +166,7 @@ Taxas
 
 7 - Sem prejuízo das isenções previstas no presente diploma, os produtos petrolíferos e energéticos sujeitos a imposto que não constam dos números anteriores, quando utilizados em uso carburante ou em uso combustível, são tributados com as seguintes taxas:
 
-a) Com a taxa aplicável à gasolina sem chumbo, os produtos petrolíferos e energéticos classificados pelos códigos NC 2707 10, 2707 20, 2707 30, 2707 50, 2710 11 21, 2710 11 25, 2710 11 31, 2901 10, 290 11 21, 2901 22, 2901 23, 2901 24, 2901 29 80, 2902 11 00, 2902 19 90, 2902 20, 2902 30, 2902 41 a 2902 44 e 3811 11;
+a) Com a taxa aplicável à gasolina sem chumbo, os produtos petrolíferos e energéticos classificados pelos códigos NC 2707 10, 2707 20, 2707 30, 2707 50, 2710 11 21, 2710 11 25, 2710 11 31, 2901 10, 2901 21, 2901 22, 2901 23, 2901 24, 2901 29 80, 2902 11 00, 2902 19 90, 2902 20, 2902 30, 2902 41 a 2902 44 e 3811 11;
 
 b) Com a taxa aplicável ao petróleo, os produtos petrolíferos e energéticos classificados pelo código NC 2709 00 10, consumidos em uso carburante;
 
@@ -254,4 +254,6 @@ b) Elemento ad valorem - 35%.
 
 2 - As novas taxas previstas no artigo 84.º do Código dos Impostos Especiais de Consumo só produzem efeitos a partir de 1 de Julho de 2004.
 
-3 - Nos artigos 3.º, 75.º, 76.º e 78.º do Código dos Impostos Especiais de Consumo, bem como nas epígrafes do artigo 78.º e do capítulo II, do referido Código, a menção «imposto sobre os produtos petrolíferos» passa a «imposto sobre os produtos petrolíferos e energéticos».
+3 - Nos artigos 1.º, alínea b), 75.º, 76.º e epígrafe do capítulo II do Código dos Impostos Especiais de Consumo, a menção «imposto sobre os produtos petrolíferos» passa a «imposto sobre os produtos petrolíferos e energéticos».
+
+> Retificado pelo/a [Declaração de Rectificação n.º 26-A/2004 - Diário da República n.º 50/2004, 1º Suplemento, Série I-A de 2004-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-a-2004-206417), produz efeitos a partir de 2004-01-01

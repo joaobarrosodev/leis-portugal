@@ -6,8 +6,12 @@ O artigo 6.º do Regulamento dos Impostos de Circulação e Camionagem, aprovado
 
 1 - As taxas anuais do ICi e do ICa são as seguintes:
 
-(ver tabelas no documento original)
+ICi
+
+(ver tabela no documento original)
 
 2 - ...
 
 3 - ...»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 26-A/2004 - Diário da República n.º 50/2004, 1º Suplemento, Série I-A de 2004-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-a-2004-206417), produz efeitos a partir de 2004-01-01

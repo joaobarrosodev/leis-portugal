@@ -28,7 +28,7 @@ c) ...
 
 5 - ...
 
-6 - Os rendimentos dos fundos de investimento imobiliário (FII) que constituam e operem de acordo com a legislação nacional têm o seguinte regime fiscal:
+6 - Os rendimentos dos fundos de investimento imobiliário (FII) que se constituam e operem de acordo com a legislação nacional têm o seguinte regime fiscal:
 
 a) Tratando-se de rendimentos prediais, que não sejam relativos à habitação social sujeita a regimes legais de custos controlados, há lugar a tributação, autonomamente, à taxa de 20%, que incide sobre os rendimentos líquidos dos encargos de conservação e manutenção efectivamente suportados, devidamente documentados, sendo a entrega do imposto efectuada pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar e considerando-se o imposto eventualmente retido como pagamento por conta deste imposto;
 
@@ -177,3 +177,5 @@ b) ...
 c) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos pela prática de todos os actos inseridos no processo de reorganização.
 
 2 - ...»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 26-A/2004 - Diário da República n.º 50/2004, 1º Suplemento, Série I-A de 2004-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-a-2004-206417), produz efeitos a partir de 2004-01-01
