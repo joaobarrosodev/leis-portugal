@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-05-15 | Decreto-Lei n.º 156/99 |
 | 2000-04-27 | Decreto-Lei n.º 68/2000 |
 | 2002-08-25 | Decreto-Lei n.º 185/2002 |
+| 2004-12-08 | Decreto-Lei n.º 223/2004 |
