@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — DINENSINO - Ensino, Desenvolvimento e Cooperação, C. R. L. (Beja)](anexo/anexo.md)
+[ANEXO — DINENSINO - Ensino, Desenvolvimento e Cooperação, C. R. L., Beja](anexo/anexo.md)
