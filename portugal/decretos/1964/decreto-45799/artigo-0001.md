@@ -1,0 +1,3 @@
+###### Artigo 1.º
+
+É autorizada a Direcção-Geral dos Serviços Hidráulicos a celebrar contrato com o engenheiro Manuel José Antunes Ferreira para execução da empreitada de construção da esplanada marginal Estoril-Cascais (troço entre as praias do Monte Estoril e da Conceição) e esporão de assoreamento, pela importância de 6774595$50, que poderá elevar-se a 7400000$00, no caso de haver que realizar quantidades de trabalho superiores às previstas nas medições do projecto, de serem superiormente determinadas ou aprovadas alterações ao projecto ou de haver que efectuar pagamentos de diferenciais relativos à garantia de preço de cimento, nos termos do caderno de encargos.

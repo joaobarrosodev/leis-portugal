@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-07-07 | Decreto n.º 45799 |
+| 1965-12-09 | leis-portugal (ato por identificar) |
