@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-03-28 | Decreto-Lei n.º 48297 |
+| 1985-10-16 | Lei n.º 139/85 |
