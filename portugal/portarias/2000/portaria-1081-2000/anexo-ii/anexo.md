@@ -6,7 +6,9 @@ Cálculo da avaliação final (AF)
 
 AE = Rendibilidade bruta das vendas (RBV) no ano de cruzeiro, ou seja, no segundo ano de actividade da sociedade mista:
 
-RBV = (Resultado económico bruto/(Vendas + prestrações de serviços)) x 100
+RBV = (Resultado económico bruto/(Vendas + prestações de serviços)) x 100
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-J/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-j-2000-515206), publicado em 2000-11-30.
 
 O RBV será pontuado de acordo com a seguinte tabela:
 
@@ -42,7 +44,7 @@ Ser sócio do país terceiro detentor de experiência profissional na actividade
 
 O valor deste parâmetro corresponde ao somatório resultante da atribuição da pontuação abaixo indicada a cada uma das seguintes condições:
 
-3.1 - Embarcação que utilize, em águas comunitárias, artes desajustadas face aos recursos disponíveis;
+3.1 - Embarcação que utilize, em águas comunitárias, artes desajustadas face aos recursos disponíveis; ou
 
 3.2 - Embarcação que opere em águas comunitárias praticando pescarias onde seja necessário reduzir o esforço de pesca; ou
 
