@@ -2,6 +2,12 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[3.º](3.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — Regulamento da Pesca na Ria de Formosa
@@ -30,7 +36,7 @@
 
 [Artigo 8.º — Períodos de defeso](anexo/artigo-0008.md)
 
-[Artigo 9.º — Tamanhos mínimos](anexo/artigo-0009.md)
+[Artigo 9 — Tamanhos mínimos](anexo/artigo-0009.md)
 
 [Artigo 10.º — Captura de isco](anexo/artigo-0010.md)
 
