@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1981-07-03 | Resolução n.º 144/81 |
 | 1983-04-13 | leis-portugal (ato por identificar) |
+| 1983-10-18 | Resolução do Conselho de Ministros n.º 46/83 |

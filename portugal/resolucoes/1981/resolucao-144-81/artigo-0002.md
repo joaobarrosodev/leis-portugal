@@ -2,18 +2,18 @@
 
 A Comissão será constituída por:
 
-a) Um representante do Ministro dos Assuntos Sociais, que presidirá;
+a) 1 presidente e 1 presidente-substituto, nomeados pelo Ministro do Trabalho e Segurança Social;
 
-b) Um representante do Ministério da Administração Interna;
+b) 1 representante do Ministério da Administração Interna;
 
-c) Um representante do Ministério dos Negócios Estrangeiros;
+c) 1 representante do Ministério dos Negócios Estrangeiros;
 
-d) Um representante do Ministério da Educação e Ciência;
+d) 1 representante do Ministério da justiça;
 
-e) Um representante do Ministério do Trabalho;
+e) 1 representante do Ministério da Educação;
 
-f) Um representante do Ministério dos Assuntos Sociais designado pela Direcção-Geral de Segurança Social;
+f) 1 representante do Ministério do Equipamento Social.
 
-g) Um representante do Ministério da Habitação e Obras Públicas.
+> Alterado pelo/a 2.º do/a [Resolução do Conselho de Ministros n.º 46/83 - Diário da República n.º 236/1983, Série I de 1983-10-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-1983-441361), em vigor a partir de 1983-10-18
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 25/83 - Diário da República n.º 81/1983, Série I de 1983-04-08](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/25-1983-313023), em vigor a partir de 1983-04-13
