@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-29 | Portaria n.º 680-A/2000 |
+| 2004-02-03 | Portaria n.º 1216-A/2000 e mais 2 atos |
