@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-06-24 | Decreto-Lei n.º 198/90 |
 | 1998-04-29 | Decreto-Lei n.º 108/98 |
 | 2001-01-01 | Lei n.º 30-C/2000 |
+| 2001-11-26 | Decreto-Lei n.º 296/2001 |
