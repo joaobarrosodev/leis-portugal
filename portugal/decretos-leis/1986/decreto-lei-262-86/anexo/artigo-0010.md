@@ -8,7 +8,7 @@ a) Entrem na composição de firmas ou denominações já registadas;
 
 b) Correspondam a vocábulos comuns sem tradução adequada na língua portuguesa ou de uso generalizado;
 
-c) Correspondam, total ou parcialmente, a nomes, firmas ou denominações de associados;
+c) Correspondam, total ou parcialmente, a nomes, firmas e denominações de sócios ou, tratando-se de representações, às firmas e denominações das sociedades estrangeiras correspondentes, quando legalmente registadas no país de origem;
 
 d) Constituam marca comercial ou industrial de uso legítimo, nos termos da lei respectiva;
 
@@ -33,5 +33,7 @@ b) Expressões que possam induzir em erro quanto à caracterização jurídica d
 c) Expressões que sugiram de forma enganadora uma capacidade técnica, financeira ou âmbito de actuação manifestamente desproporcionados relativamente aos meios disponíveis ou que correspondam a qualidades e ou excelências em detrimento de outrem;
 
 d) Expressões proibidas por lei ou ofensivas da moral ou dos bons costumes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 20/93 - Diário da República n.º 21/1993, Série I-A de 1993-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-1993-601285), em vigor a partir de 1993-01-31
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
