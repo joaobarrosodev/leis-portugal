@@ -1,3 +1,7 @@
 ###### Artigo 12.º — Profundidade
 
-Por dentro de 1 milha de distância à linha da costa só é permitido utilizar redes de cercar para bordo em profundidades superiores a 20 m.
+1 - Sem prejuízo do disposto no número seguinte, dentro de 1 milha de distância à linha da costa só é permitido utilizar redes de cercar para bordo em profundidades superiores a 20 m.
+
+2 - Na Região Autónoma da Madeira a utilização de redes de cercar para bordo só é permitida a profundidades superiores a 50 m.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

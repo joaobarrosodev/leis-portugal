@@ -14,7 +14,7 @@ b) Da ponta do rostro até à extremidade posterior do telso, excluindo as sedas
 
 5 - Como se exemplifica no anexo VII, o tamanho das sapateiras é calculado de uma das seguintes formas:
 
-a) Definido em cumprimento da carapaça, medido ao longo da mediana do espaço interorbital até ao bordo posterior da carapaça;
+a) Definido em comprimento da carapaça, medido ao longo da mediana do espaço interorbital até ao bordo posterior da carapaça;
 
 b) Definido em largura máxima da carapaça, medida perpendicularmente à linha mediana da carapaça;
 
@@ -28,4 +28,8 @@ c) Definido como o comprimento máximo dos dois últimos segmentos de qualquer d
 
 9 - O tamanho dos moluscos gastrópodes é determinado pelo comprimento antero-posterior da concha, medido entre o vértice e a extremidade do canal sifonal.
 
-10 - Os tamanhos mínimos das espécies assinaladas com asterisco nos anexos IV, V e VI serão fixados por portaria do Ministro da Agricultura, Pescas e Alimentação.
+10 - Para as espécies relativamente às quais não estejam fixados tamanhos mínimos pela legislação comunitária, poderão os mesmos ser fixados por portaria do Ministro da Agricultura, Pescas e Alimentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02
+
+> Retificado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634), produz efeitos a partir de 1987-09-15

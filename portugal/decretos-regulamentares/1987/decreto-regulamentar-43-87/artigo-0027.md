@@ -1,7 +1,9 @@
 ###### Artigo 27.º — Definição da arte
 
-1 - Sob o termo genérico de armadilha consideram-se as artes de pesca, nomeadamente gaiolas, bombos, morejonas ou boscas, covos ou ainda outras designações, nas quais os peixes, os moluscos e os crustáceos entram e de onde não podem sair facilmente pelos seus próprios meios.
+1 - Sob o termo genérico de armadilhas designam-se as artes de pesca fixas que se utilizam para capturar peixes, moluscos ou crustáceos, sendo constituídas por uma câmara com superfície exterior malhada ou reticulada, construídas em diversos materiais não poluentes e dispondo de uma ou mais entradas ou aberturas concebidas e implantadas de tal modo que permitam a entrada dos animais e dificultem o mais possível a respectiva saída, sendo, normalmente, caladas no fundo com ou sem isco, isoladas ou em teias e ligadas a um ou mais cabos de alagem referenciados à superfície por bóias de sinalização.
 
-2 - As armadilhas podem ser rígidas ou desmontáveis e construídas a partir de diversos materiais, como metal, madeira ou sintéticos.
+2 - É proibido utilizar armadilhas monobloco construídas integralmente em materiais não biodegradáveis.
 
-3 - Não são abrangidos neste capítulo os alcatruzes, que são objecto de normas contidas no capítulo VII deste diploma.
+3 - Não são abrangidas neste capítulo as armadilhas designadas por alcatruzes, cuja caracterização será fixada nos termos dos artigos 30.º e seguintes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

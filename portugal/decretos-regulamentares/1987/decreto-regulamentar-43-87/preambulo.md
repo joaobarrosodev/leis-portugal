@@ -1,7 +1,3 @@
-Decreto Regulamentar n.º 43/87
-
-de 17 de Julho
-
 O Decreto-Lei n.º 278/87, de 7 de Julho, fixou o quadro legal regulamentador do exercício da actividade da pesca e das culturas marinhas tendo em vista, nomeadamente, a conservação, gestão e exploração racional, fomento e valorização dos recursos, bem como a adequação da pesca aos níveis de produtividade dos recursos disponíveis, diferindo para regulamentação posterior o desenvolvimento dos princípios que consagra.
 
 Essa regulamentação abrange aspectos multifacetados, que exigem tratamento separado e autónomo, pelo que não é viável reuni-la num único diploma.

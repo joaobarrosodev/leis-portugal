@@ -12,7 +12,7 @@ d) Murejonas e covos cuja malhagem permita a introdução, sem oposição, em to
 
 e) Xalavares ou camaroeiros para a captura de caranguejos, camarões e búzios;
 
-f) Galrichos ou nassas par a captura da enguia;
+f) Galrichos ou nassas para a captura da enguia;
 
 g) Estacadas para a captura da lampreia, constituídas por redes de emalhar de um pano com malhagem não inferior a 60 mm e utilizando fisgas como auxiliar da pesca;
 
@@ -20,8 +20,14 @@ h) Redes de tresmalho de deriva para a captura de anádromos-lampreia, sável, s
 
 i) Rapeta para a pesca de meixão, nas condições definidas no artigo seguinte.
 
+j) Outras artes que tenham um âmbito de utilização marcadamente local, cujas características serão fixadas nos regulamentos de incidência local, a publicar ao abrigo do artigo 59.º do presente diploma.
+
 2 - Transitoriamente, até dois anos após a publicação do presente diploma, é também permitida a utilização de redes camaroeiras ou do pilado, cuja malhagem mínima deverá conformar-se com as normas que disciplinam ou vierem a disciplinar a sua utilização nas águas oceânicas.
 
-3 - A entralhação das artes referidas nas alíneas b) e h) do n.º 1 deve obedecer ao disposto no artigo 20.º e a utilização da arte referida na alínea b) do mesmo número está sujeita ao prescrito no artigo 23.º, ambos do presente diploma.
+3 - Para as artes referidas nomeadamente nas alíneas b), d), e), f), g), i) e j) poderão ser estabelecidos por portaria do Ministro da Agricultura, Pescas e Alimentação sistemas de entralhação com fio biodegradável.
 
 4 - Os regulamentos de incidência local previstos no artigo 59.º deste diploma poderão estabelecer outros requisitos e condicionamentos das artes de pesca referidas no n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02
+
+> Retificado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634), produz efeitos a partir de 1988-07-16

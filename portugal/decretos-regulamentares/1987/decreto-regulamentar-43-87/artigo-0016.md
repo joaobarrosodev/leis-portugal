@@ -2,4 +2,8 @@
 
 1 - É proibido o exercício da pesca com redes de emalhar fundeadas a uma distância inferior a 1/4 de milha da linha de costa.
 
-2 - Por dentro da linha de 3 milhas de distância à costa não pode ser exercida a pesca com redes de emalhar fundeadas por embarcações de arqueação bruta superior a 5 tab.
+2 - Sem prejuízo do disposto no número anterior, por portaria do Ministro da Agricultura, Pescas e Alimentação poderão ser estabelecidas outras limitações ao exercício da pesca com redes de emalhar fundeadas que se mostrem necessárias à prossecução do objecto do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02
+
+> Retificado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634), produz efeitos a partir de 1987-09-15

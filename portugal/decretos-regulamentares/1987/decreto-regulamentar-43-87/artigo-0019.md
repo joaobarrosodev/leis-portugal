@@ -8,6 +8,8 @@
 
 a) 10 m na rede de emalhar fundeada de um pano;
 
-b) 2 m na rede de tresmalho;
+b) 3 m na rede de tresmalho, salvo na costa continental portuguesa, entre o cabo de São Vicente e o rio Guadiana, em que a altura da rede não pode ser superior a 2 m;
 
 c) 10 m na rede de emalhar de deriva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

@@ -38,10 +38,12 @@ h) Operar com embarcações para além do limite exterior das respectivas áreas
 
 i) Operar com embarcações cujas dimensões ou características técnicas não obedeçam às normas estabelecidas;
 
-j) Operar com embarcações que não respeitem as características, requisitos técnicos e de segurança legalmente estabelecidos nos domínios mencionados no n.º 2 artigo 66.º do presente diploma;
+j) Operar com embarcações que não respeitem as características, requisitos técnicos e de segurança legalmente estabelecidos nos domínios mencionados no n.º 2 do artigo 66.º do presente diploma;
 
 l) Exercer a pesca sem ser portador da respectiva licença.
 
 3 - Os montantes máximos e mínimos das coimas definidas nos números anteriores serão reduzidos a metade no caso de as infracções serem praticadas com embarcações de convés aberto ou sem o auxílio de embarcações.
 
 4 - A tentativa é punível nos termos gerais.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634), produz efeitos a partir de 1988-07-16

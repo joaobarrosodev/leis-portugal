@@ -1,5 +1,5 @@
 ###### Artigo 20.º — Entralhação da rede
 
-1 - Um ano após a entrada em vigor do presente diploma a entralhação de qualquer rede de emalhar deve ser feita com fio que se decomponha de forma natural e que não tenha levado tratamento de conservação.
+O Ministro da Agricultura, Pescas e Alimentação poderá estabelecer, mediante portaria, a sujeição da utilização de redes de emalhar a sistemas de entralhação com fio biodegradável.
 
-2 - A entralhação referida no número anterior pode ser substituída pelo uso de tralhas duplas, sendo uma sem flutuadores, onde entralha a rede, e a outra, com as bóias, abotoada à primeira com fio que se decomponha de forma natural e que não tenha levado tratamento de conservação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

@@ -10,7 +10,11 @@
 
 ## Título II — Da pesca em águas oceânicas
 
+### Capítulo I — Artes de pesca
+
 [Artigo 3.º — Tipos de artes de pesca](artigo-0003.md)
+
+### Capítulo II — Pesca com redes de arrasto
 
 [Artigo 4.º — Definição](artigo-0004.md)
 
@@ -22,6 +26,8 @@
 
 [Artigo 8.º — Fixação de dispositivos às redes](artigo-0008.md)
 
+### Capítulo III — Pesca com artes de cercar para bordo
+
 [Artigo 9.º — Definição da arte](artigo-0009.md)
 
 [Artigo 10.º — Malhagem das redes](artigo-0010.md)
@@ -31,6 +37,8 @@
 [Artigo 12.º — Profundidade](artigo-0012.md)
 
 [Artigo 13.º — Fontes luminosas para efeitos de chamariz](artigo-0013.md)
+
+### Capítulo IV — Pesca com redes de emalhar
 
 [Artigo 14.º — Definição da arte](artigo-0014.md)
 
@@ -52,23 +60,31 @@
 
 [Artigo 23.º — Tempo de permanência na água](artigo-0023.md)
 
+### Capítulo V — Pesca com aparelhos de anzol
+
 [Artigo 24.º — Definições](artigo-0024.md)
 
 [Artigo 25.º — Características da arte](artigo-0025.md)
 
 [Artigo 26.º — Abandono de aparelhos de anzol no mar](artigo-0026.md)
 
+### Capítulo VI — Pesca com armadilhas
+
 [Artigo 27.º — Definição da arte](artigo-0027.md)
 
-[Artigo 28.º — Malhagem das armadilhas](artigo-0028.md)
+[Artigo 28.º — Características, malhagem e número de armadilhas](artigo-0028.md)
 
 [Artigo 29.º — Confecção da arte](artigo-0029.md)
 
+### Capítulo VII — Pesca com alcatruzes
+
 [Artigo 30.º — Definição da arte](artigo-0030.md)
 
-[Artigo 31.º — Área de pesca](artigo-0031.md)
+[Artigo 31.º — Áreas de pesca](artigo-0031.md)
 
-[Artigo 32.º — Número de alcatruzes](artigo-0032.md)
+[Artigo 32.º — Características e número de alcatruzes](artigo-0032.md)
+
+### Capítulo VIII — Pesca com ganchorra
 
 [Artigo 33.º — Definição da arte](artigo-0033.md)
 
@@ -82,9 +98,13 @@
 
 [Artigo 38.º — Potência propulsora máxima das embarcações](artigo-0038.md)
 
+### Capítulo IX — Outras artes de pesca
+
 [Artigo 39.º — Outras artes de pesca](artigo-0039.md)
 
-[Artigo 40.º — Sinalização e exercício da pesca](artigo-0040.md)
+### Capítulo X — Sinalização e exercício da pesca
+
+[Artigo 40.º — Sinalização exercício da pesca](artigo-0040.md)
 
 [Artigo 41.º — Sinalização das artes de deriva](artigo-0041.md)
 
@@ -99,6 +119,8 @@
 [Artigo 46.º — Assinalamento das fases da faina da pesca](artigo-0046.md)
 
 [Artigo 47.º — Normas para o exercício da pesca por embarcações](artigo-0047.md)
+
+### Capítulo XI — Disposições comuns
 
 [Artigo 48.º — Tamanhos mínimos dos peixes, crustáceos e moluscos](artigo-0048.md)
 
@@ -124,7 +146,7 @@
 
 [Artigo 58.º — Proibição da pesca em zonas insalubres](artigo-0058.md)
 
-[Artigo 59.º — Regulamentos da pesca de incidência local](artigo-0059.md)
+[Artigo 59.º — Regulamentos de pesca de incidência local](artigo-0059.md)
 
 [Artigo 60.º — Editais](artigo-0060.md)
 
@@ -190,4 +212,12 @@
 
 [Artigo 85.º — Protocolos de cooperação](artigo-0085.md)
 
+[Artigo 85.º-A — Apanha de espécies marinhas](artigo-0085-a.md)
+
+[Artigo 85.º-B — Legislação revogada](artigo-0085-b.md)
+
 [Artigo 86.º — Entrada em vigor](artigo-0086.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — ANEXO I ao ANEXO VII](anexo/anexo.md)

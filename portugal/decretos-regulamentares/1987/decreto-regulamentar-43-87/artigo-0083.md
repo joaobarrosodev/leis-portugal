@@ -1,8 +1,8 @@
 ###### Artigo 83.º — Obtenção do livrete de actividade
 
-1 - Aos proprietários das embarcações de pesca é concedido o prazo de um ano, a contar da data de publicação do presente diploma, para obterem o livrete de actividade das suas embarcações em conformidade com o disposto no artigo 80.º, sem o que as embarcações não poderão ser licenciadas a partir daquela data.
+1 - Os proprietários das embarcações de pesca deverão até 30 de Junho de 1989, obter junto da DGP o livrete de actividade das suas embarcações, em conformidade com o disposto no artigo 80.º, sem o qual as mesmas não poderão ser licenciadas a partir daquela data.
 
-2 - A emissão do livrete deverá ser requerida ao director-geral das Pescas pelos interessados, que deverão:
+2 - Com vista à obtenção do livrete dentro do prazo referido no número anterior, deverão os interessados requerê-lo atempadamente ao director-geral das Pescas e:
 
 a) Juntar cópia do título de registo de propriedade (TRP);
 
@@ -21,3 +21,7 @@ d) Juntar declaração sobre as vendas de pescado efectuadas nos últimos três 
 6 - Poderão ser estabelecidos na altura desta vistoria e averbados no livrete quaisquer condicionamentos adicionais ao uso das artes de pesca.
 
 7 - O Ministério da Agricultura, Pescas e Alimentação publicará no Diário da República, no prazo máximo de dois anos a contar da data da publicação do presente diploma, as listas das embarcações autorizadas a utilizar cada arte de pesca.
+
+8 - As competências que neste artigo são atribuídas à DGP e ao director-geral das Pescas são exercidas nas regiões autónomas pelos correspondentes órgãos de governo próprio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

@@ -1,3 +1,7 @@
-###### Artigo 59.º — Regulamentos da pesca de incidência local
+###### Artigo 59.º — Regulamentos de pesca de incidência local
 
-O Ministro da Agricultura, Pescas e Alimentação estabelecerá as normas complementares reguladoras do exercício da pesca em áreas determinadas, com características de incidência local, no continente, sob proposta da DGP e ouvidos o INIP e as capitanias do porto da respectiva área.
+1 - Sob proposta da DGP e ouvidos o INIP e as capitanias de porto da respectiva área, o Ministro da Agricultura, Pescas e Alimentação estabelecerá, mediante portaria, as normas reguladoras do exercício da pesca em áreas determinadas de águas interiores não oceânicas e com marcada especificidade local.
+
+2 - Nas regiões autónomas compete aos respectivos órgãos do governo regional a fixação dos regulamentos referidos no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

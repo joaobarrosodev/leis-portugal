@@ -17,3 +17,7 @@ e) Fisgas, excepto como auxiliar da pesca da lampreia nas estacadas.
 a) O «batuque», ou «valar águas», ou sistema semelhante;
 
 b) A utilização de fontes luminosas - candeio - para efeito de chamariz de peixe, excepto para a pesca do meixão referida no artigo 54.º e para a pesca com toneiras ou taloeiras.
+
+3 - Por portaria do Ministro da Agricultura, Pescas e Alimentação poderá ser proibida a utilização de outras artes de pesca, de acordo com os objectivos prosseguidos pelo disposto no presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02
