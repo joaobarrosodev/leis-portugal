@@ -18,4 +18,6 @@ e) Todos os outros documentos que, nos termos da lei, devam recolher aos arquivo
 
 4 - As entidades que tiverem a seu cargo a documentação referida no n.º 1 do presente artigo deverão, no acto de entrega, fazê-la acompanhar de relação em duplicado.
 
-5 - As despesas com o transporte da documentação referida no número anterior constituirão encargo do Instituto Português do Património Cultural.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 47/2004 - Diário da República n.º 53/2004, Série I-A de 2004-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2004-551647), em vigor a partir de 2004-03-08
