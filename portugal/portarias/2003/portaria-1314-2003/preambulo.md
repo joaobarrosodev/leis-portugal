@@ -30,6 +30,8 @@ As regras de transição entre o anterior e o novo plano de estudos são fixadas
 
 Aplicação
 
-O disposto no presente diploma aplica-se a partir do ano lectivo de 2003-2004, inclusive.
+O disposto no presente diploma aplica-se a partir do 2.º semestre do ano lectivo de 2002-2003, inclusive.
+
+> Alterado pelo/a [Portaria n.º 178/2004](https://diariodarepublica.pt/dr/detalhe/portaria/178-2004-569536), publicado em 2004-02-23.
 
 A Ministra da Ciência e do Ensino Superior, Maria da Graça Martins da Silva Carvalho, em 11 de Novembro de 2003.
