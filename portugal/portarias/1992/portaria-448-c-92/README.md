@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-05-30 | Portaria n.º 448-C/92 |
+| 1992-10-31 | Declaração de Rectificação n.º 177/92 |

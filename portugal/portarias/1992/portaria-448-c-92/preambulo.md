@@ -2,7 +2,9 @@ de 30 de Maio
 
 Considerando que o [Decreto-Lei n.º 48/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1992-198546), de 7 de, Abril, que determinou a extinção da Direcção-Geral da Comunicação Social, previu no n.º 2 do artigo 2.º a faculdade de os funcionários desta extinta Direcção-Geral, em regime de requisição ou destacamento, poderem optar pela integração nos quadros dos organismos nos quais exercem funções;
 
-Considerando que o licenciado Sebastião José de Sousa Dias, assessor principal do quadro da extinta Direcção-Geral, se encontra a exercer funções, em regime de requisição, no Instituto Português do Livro e da Leitura, tendo declarado optar pela integração no quadro de pessoal deste organismo;
+Considerando que o licenciado Sebastião José de Sousa Diniz, assessor principal do quadro da extinta Direcção-Geral, se encontra a exercer funções, em regime de requisição, no Instituto Português do Livro e da Leitura, tendo declarado optar pela integração no quadro de pessoal deste organismo;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 177/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/177-1992-627609), publicado em 1992-10-31.
 
 Considerando o interesse manifestado pelo Instituto Português do Livro e da Leitura na integração do indicado funcionário no seu quadro de pessoal;
 
