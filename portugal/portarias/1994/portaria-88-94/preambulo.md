@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Espírito Santo, município de Nisa, com uma área de 1691,25 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Espírito Santo, município de Nisa, com a área de 1480,66 ha.
+
+> Alterado pelo/a [Portaria n.º 959/97](https://diariodarepublica.pt/dr/detalhe/portaria/959-1997-650335), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 959/97](https://diariodarepublica.pt/dr/detalhe/portaria/959-1997-650335), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada até 15 de Julho de 2004 à Associação de Caçadores de Rio de Bucho (registo no Instituto Florestal n.º 4.1023.91), com sede em Espírito Santo, Nisa, a zona de caça associativa de Rio de Bucho (processo n.º 1076 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 12 de Janeiro de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/02/031b00/06080608.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/49004900.pdf)
