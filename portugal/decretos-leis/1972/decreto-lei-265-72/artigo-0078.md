@@ -14,7 +14,7 @@ e) Data da vistoria de registo.
 
 2. O registo definitivo é feito mediante requerimento assinado pelo proprietário da embarcação ou pelo seu representante legal ou voluntário, com indicação do nome, lugar e data da construção e sistema de propulsão ou aparelho da embarcação, actividade a que esta se destina e área onde pretende exercê-la e instruído com:
 
-a) Documento comprovativo da nacionalidade portuguesa do requerente;
+a) Documento comprovativo de que o requerente tem a nacionalidade portuguesa ou é nacional de um dos Estados da União Europeia ou do espaço económico europeu;
 
 b) Certidão da autorização do Ministro da Marinha para a construção ou aquisição, nos casos em que for necessária;
 
@@ -41,3 +41,5 @@ i) Documento comprovativo do pagamento dos direitos e outras despesas alfandegá
 6. Os documentos que servirem de base ao registo são arquivados na repartição marítima.
 
 7. O processo de registo definitivo das embarcações de recreio não obedece ao disposto no presente artigo, sendo regulado por legislação especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 208/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2000-580778), em vigor a partir de 2000-09-03
