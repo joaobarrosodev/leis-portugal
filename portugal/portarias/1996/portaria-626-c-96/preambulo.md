@@ -50,23 +50,41 @@ b) As referências dos nacionais cujos processos não tenham tido movimentação
 
 4 - Independentemente de eventual designação que os proponentes pretendam dar às listas, a cada uma corresponde uma letra do alfabeto português, atribuída sequencialmente pela ordem do sorteio.
 
-5 - O embaixador de Portugal no círculo eleitoral de que se trate envia a cada posto consular um exemplar da matriz do boletim de voto naquele círculo.
+5 - O embaixador de Portugal no círculo eleitoral de que se trate envia a cada posto consular a relação completa de todas as listas definitivamente admitidas para divulgação junto das comunidades portuguesas, bem como um exemplar da matriz do boletim de voto naquele círculo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-X/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-x-1996-623002), publicado em 1996-12-31.
 
 6 - Os boletins de voto são de forma rectangular, com as dimensões apropriadas para neles caber a indicação de todas as listas submetidas à votação em cada círculo, e são impressos ou fotocopiados em papel branco, igual, liso e não transparente.
 
-7 - Em cada boletim de voto são impressas as letras correspondentes às listas, incluindo outras designações que eventualmente lhes tenham sido atribuídas, dispostas horizontalmente, umas abaixo das outras, pela ordem resultante do sorteio efectuado nos termos do n.º 1.
+7 - Para além de eventual autenticação, através de carimbo aposto a tinta azul pelo respectivo consulado, da indicação da eleição e do círculo eleitoral de que se trata, o boletim de voto deve conter os seguintes elementos relativos a cada lista apresentada a votação:
 
-8 - Na linha correspondente a cada lista figura um quadrado em branco, destinado a ser assinalado com a escolha do eleitor.
+a) Letra que lhe coube no sorteio a que se refere o n.º 10.º, n.º 3;
 
-9 - A multiplicação dos boletins de voto e a respectiva entrega ou remessa, em número igual ao dos eleitores inscritos na assembleia ou secção de voto, mais 20%, em sobrescrito fechado e lacrado, aos presidentes das mesas que funcionem na sua área de jurisdição é da responsabilidade dos cônsules de Portugal ou de quem desempenhe as suas funções.
+b) Outra designação que, eventualmente, lhe tenha sido atribuída;
+
+c) Nomes dos candidatos, pelo menos no que se refere aos efectivos;
+
+d) Designação da organização não governamental de portugueses no estrangeiro pelo qual os candidatos sejam propostos, com indicação da área consular da respectiva sede ou lugar onde exerce actividade, ou, sendo caso disso, a designação de 'independente'.
+
+8 - Os elementos relativos a cada lista apresentada a votação referidos no número anterior são dispostos no boletim de voto, sequencialmente, pela ordem resultante do sorteio efectuado nos termos do n.º 1, com o arranjo gráfico mais adequado ao número de listas concorrentes e ao número de elementos de cada lista, figurando, no espaço destinado a cada uma, um quadrado em branco destinado a assinalar a escolha do eleitor.
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
+
+9 - A multiplicação dos boletins de voto e a respectiva entrega ou remessa, em sobrescrito fechado e lacrado, aos presidentes das mesas que funcionem na sua área de jurisdição é da responsabilidade dos cônsules de Portugal ou de quem desempenhe as suas funções.
 
 10 - A difusão ou distribuição dos boletins de voto não poderá ter início antes de 23 de Abril de 1997.
 
-11.º - 1 - Até 20 de Março de 1997, os cônsules de Portugal designam os representantes dos respectivos postos nas comissões eleitorais a que se refere o artigo 9.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro.
+11 - À entrada de cada sala onde tenha lugar o acto eleitoral, do lado de fora da porta, são afixadas as listas na sua forma completa, incluindo nomes e referências de todos os candidatos, efectivos e suplentes.
+
+> Aditado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
+
+11.º - 1 - Até 20 de Março de 1997, os cônsules de Portugal designam os representantes dos respectivos postos nas comissões eleitorais a que se refere o artigo 11.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro.
 
 2 - Até à data prevista no número anterior, as entidades primeiras proponentes de cada lista designam os seus representantes e informam da designação o gerente do posto consular da sua área de jurisdição, para efeitos da constituição da comissão eleitoral a que se refere o artigo 9.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro.
 
 3 - As comissões eleitorais devem estar constituídas até 22 de Março de 1997.
+
+4 - Nos postos consulares devem ser previstos locais delimitados onde cada uma das listas possa afixar a sua propaganda eleitoral, não podendo as autoridades públicas portuguesas beneficiar ou prejudicar qualquer das listas.
 
 12.º - 1 - A cada posto consular corresponde uma assembleia de voto.
 
@@ -74,7 +92,9 @@ b) As referências dos nacionais cujos processos não tenham tido movimentação
 
 a) Possa como tal ser considerada de acordo com o n.º 3 do artigo 1.º da mesma lei;
 
-b) Se encontre localizada em zona considerada de fácil acesso para um número de eleitores que se presume não inferior a 1000;
+b) Se encontre localizada em zona considerada de fácil acesso para um mínimo de 1000 eleitores, número que poderá ser inferior se a comissão eleitoral considerar de atender fundamentos que lhe sejam apresentados para o efeito, designadamente em matéria de segurança, de distância geográfica ou de dificuldade de acesso ou de transporte;
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
 
 c) Seja considerada, por todos os elementos da comissão eleitoral, idónea para o efeito, tendo em conta o disposto no n.º 4 do artigo 12.º;
 
@@ -84,13 +104,21 @@ e) Declare que a realização do acto eleitoral na sua sede não envolve encargo
 
 3 - As organizações não governamentais que pretendam apresentar candidatura à realização do acto eleitoral na respectiva sede devem fazê-lo perante a comissão eleitoral até 27 de Março de 1997, para efeitos de deliberação desta.
 
-4 - Em caso de manifesta impossibilidade de as instalações consulares poderem abrir ao público no dia das eleições, a comissão eleitoral delibera sobre o local em que as mesmas terão lugar, à luz dos critérios referidos no n.º 10.º, n.º 2.
+4 - Em caso de impossibilidade de o acto eleitoral poder ter lugar nas instalações consulares, designadamente por estas não poderem abrir ao público no dia das eleições, a comissão eleitoral delibera sobre o local em que as mesmas terão lugar, à luz dos critérios referidos no n.º 2.
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
 
 5 - O presidente da comissão eleitoral, até 3 de Abril de 1997, notifica as organizações não governamentais que apresentaram candidatura à realização do acto eleitoral na respectiva sede da deliberação daquela comissão eleitoral sobre a aceitação ou recusa, acompanhada da respectiva justificação.
 
 6 - A partir de 3 de Abril de 1997, as autoridades portuguesas, o cônsul de Portugal e os representantes das listas divulgam junto da comunidade portuguesa o local em que funcionarão a assembleia eleitoral e os seus eventuais desdobramentos, também designados secções de voto.
 
-7 - Nos casos em que se verifique desdobramento da assembleia eleitoral e salvo quando o número de eleitores constantes nos cadernos eleitorais de um posto consular seja inferior, os cadernos eleitorais serão divididos de modo que cada volume contenha as referências de, pelo menos, 1000 eleitores.
+7 - Sem prejuízo dos ajustamentos decorrentes da parte final da alínea b) do n.º 2 e do n.º 8, bem como das situações em que o número de eleitores constantes nos cadernos eleitorais de um posto consular seja inferior, nos casos em que se verifique desdobramento da assembleia eleitoral, os cadernos eleitorais serão divididos de modo que cada volume contenha as referências de, pelo menos, 1000 eleitores.
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
+
+8 - Em situações de natureza excepcional, por proposta fundamentada do respectivo cônsul e com a concordância da maioria de dois terços das listas candidatas no círculo eleitoral de que se trate, poderá o Secretário de Estado das Comunidades Portuguesas, sem prejuízo e critérios de rigor e fiabilidade, autorizar a realização do acto eleitoral com dispensa dos requisitos previstos na alínea d) do n.º 12.º, n.º 2.
+
+> Aditado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
 
 13.º - 1 - O período de campanha eleitoral inicia-se em 1 de Abril de 1997 e finda às 24 horas de 25 de Abril de 1997.
 
@@ -114,7 +142,9 @@ e) Declare que a realização do acto eleitoral na sua sede não envolve encargo
 
 16.º - 1 - Constituída a mesa, o presidente declara iniciadas as operações eleitorais, procede com os restantes membros da mesa e os delegados das listas à revista da câmara de voto e dos documentos de trabalho da mesa e exibe a urna perante os presentes, para que todos possam verificar que está vazia.
 
-2 - Não havendo nenhuma irregularidade, votam imediatamente os membros da mesa, desde que se encontrem inscritos nessa assembleia ou secção de voto.
+2 - Não havendo nenhuma irregularidade, votam imediatamente os membros da mesa e os representantes das listas que se encontrem inscritos nos cadernos eleitorais dessa assembleia ou secção de voto ou que exibam certidão de eleitor emitida pelo consulado em que estão inscritos e de cujos cadernos eleitorais constem.
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
 
 3 - A assembleia eleitoral é considerada em funcionamento até serem concluídas todas as operações de votação e apuramento.
 
@@ -132,11 +162,13 @@ e) Declare que a realização do acto eleitoral na sua sede não envolve encargo
 
 4 - Reconhecido o eleitor, o presidente diz em voz alta o seu número de inscrição consular e o seu nome e, depois de verificada a inscrição, entrega-lhe o boletim de voto.
 
-5 - Em seguida, o eleitor dirige-se ao local de voto situado na assembleia ou secção de voto em zona em que é assegurada privacidade, e aí, sozinho, marca uma cruz no quadrado respectivo da lista em que vota e dobra o boletim em quatro.
+5 - Em seguida, o eleitor dirige-se ao local de voto situado na assembleia ou secção de voto em zona em que é assegurada privacidade, e aí, sozinho, marca uma cruz no quadrado respectivo da lista em que vota e dobra o boletim de voto em quatro ou oito, conforme a respectiva dimensão.
 
-6 - Enquanto o eleitor vota, o presidente copia as referências do documento utilizado para a identificação para o correspondente espaço do caderno eleitoral, ou, no caso do n.º 2, colhe, no mesmo espaço, as rubricas de dois eleitores que tenham procedido ao reconhecimento.
+6 - Enquanto o eleitor vota, o presidente copia os elementos pertinentes do documento utilizado para a identificação para os correspondentes espaços da folha de caderno eleitoral de que se trate, e, no caso do n.º 2, colhe, no local destinado à referenciação, as rubricas de dois eleitores que tenham procedido ao reconhecimento.
 
-7 - Voltando para junto da mesa, o eleitor entrega o boletim ao presidente, que o introduz na urna, enquanto os escrutinadores descarregam o voto, rubricando, com o eleitor, os cadernos eleitorais na coluna a isso destinada e na linha correspondente ao nome do eleitor.
+7 - Voltando para junto da mesa, o eleitor entrega o boletim de voto ao presidente, que o introduz na urna, enquanto os escrutinadores descarregam o voto, rubricando a folha de caderno eleitoral de que se trate, na coluna a isso destinada e na linha correspondente ao nome do eleitor, o qual, se puder, também rubricará no lugar próprio, devendo constar da acta todos os casos de impossibilidade.
+
+> Alterado pelo/a [Portaria n.º 268-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-1997-444445), publicado em 1997-04-18.
 
 8 - Se, por inadvertência, o eleitor deteriorar o boletim, deve pedir outro ao presidente, devolvendo-lhe o primeiro.
 
@@ -162,7 +194,7 @@ c) No qual tenha sido feito qualquer corte, desenho ou rasura ou quando tenha si
 
 4 - Todas as deliberações da mesa são tomadas por maioria absoluta dos membros presentes e fundamentadas, tendo o presidente voto de desempate.
 
-20.º - 1 - Encerrada a votação, o presidente da mesa, pela ordem a seguir indicada:
+20.º Encerrada a votação, o presidente da mesa, pela ordem a seguir indicada:
 
 a) Procede à contagem dos boletins que não foram utilizados e dos que foram inutilizados pelos eleitores e encerra-os num sobrescrito, que fecha e lacra para posterior envio ao embaixador de Portugal na sede do círculo eleitoral a que se referem os n.os 3 e 4 do artigo 6.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro;
 
@@ -172,7 +204,7 @@ c) Manda abrir e voltar a urna de modo que dela caiam todos os boletins de voto 
 
 d) Se o número efectivo de votantes foi inferior a 100, encerra os boletins de voto, sem que estes sejam desdobrados, num sobrescrito, que fecha e lacra, e em que escreve por fora a identificação da secção de voto e o número de boletins que o sobrescrito contém, para imediato envio, pela via que considere mais rápida e segura, ao gerente do posto consular, ou ao embaixador de Portugal na sede do círculo eleitoral, conforme os casos;
 
-e) No caso previsto no número anterior, determina ao secretário da mesa a elaboração da acta das operações eleitorais, encerrando-se os trabalhos;
+e) No caso previsto na alínea anterior, determina ao secretário da mesa a elaboração da acta das operações eleitorais, encerrando-se os trabalhos;
 
 f) Se o número efectivo de votantes for superior a 100, manda proceder à contagem dos votos, nos termos do artigo 102.º da Lei Eleitoral para a Assembleia da República, com as devidas adaptações;
 
@@ -180,7 +212,7 @@ g) No caso previsto no número anterior, após a contagem de votos, comunica, po
 
 i) No final dos trabalhos das assembleias ou secções de voto, envia os documentos respeitantes à eleição ao embaixador de Portugal na sede do círculo eleitoral, na sua qualidade de presidente da assembleia de apuramento geral.
 
-21.º As assembleias de apuramento geral, às quais cabe o apuramento dos resultados da eleição em cada círculo eleitoral e a proclamação dos candidatos eleitos, funcionam na embaixada de Portugal na sede do círculo eleitoral e são constituídas, nos termos do n.º 2 do artigo 3.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro, até 24 de Abril de 1997.
+21.º As assembleias de apuramento geral, às quais cabe o apuramento dos resultados da eleição em cada círculo eleitoral e a proclamação dos candidatos eleitos, funcionam na embaixada de Portugal na sede do círculo eleitoral e são constituídas, nos termos do n.º 2 do artigo 13.º da [Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/lei/48-1996-241642), de 4 de Setembro, até 24 de Abril de 1997.
 
 22.º - 1 - Sem prejuízo do disposto nos números seguintes, o apuramento geral é regulado, com as devidas adaptações, pelo disposto nos artigos 109.º e seguintes da Lei Eleitoral para a Assembleia da República.
 

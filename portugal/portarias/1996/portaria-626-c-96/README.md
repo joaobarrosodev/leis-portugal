@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-11-04 | Portaria n.º 626-C/96 |
+| 1997-04-23 | Portaria n.º 268-A/97 e mais 1 ato |
