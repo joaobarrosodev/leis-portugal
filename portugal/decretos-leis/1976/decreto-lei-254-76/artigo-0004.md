@@ -1,9 +1,13 @@
 ###### Artigo 4.º
 
-1. A comissão de classificação etária de espectáculos cinematográficos passará a classificá-los também em pornográficos e não pornográficos, para o efeito do disposto no número seguinte:
+1. A Comissão de Classificação dos Espectáculos passará a classificar os espectáculos cinematográficos em pornográficos e não pornográficos, para os efeitos do disposto no número seguinte.
 
-2. Em relação aos filmes classificados de pornográficos, serão agravadas a sobretaxa de importação e as taxas incidentes sobre o preço dos bilhetes, nos termos que vierem a ser regulamentados, sendo proibida a entrada e assistência às respectivas exibições de menores de 18 anos.
+2. Em relação aos filmes classificados de pornográficos, serão agravadas as taxas de distribuição e as incidentes sobre o preço dos bilhetes, nos termos que vierem a ser regulamentados, sendo proibida a entrada e assistência às respectivas exibições de menores de 18 anos.
 
-3. O disposto nos números anteriores poderá vir a ser aplicado, com as necessárias adaptações, aos espectáculos teatrais ou em recintos de diversões nocturnas ou ainda aos objectos e publicações referidos no n.º 1 do artigo 1.º por decreto dos Ministros das Finanças, da Administração Interna e da Tutela.
+3. O disposto nos números anteriores poderá vir a ser aplicado, com as necessárias adaptações, aos espectáculos teatrais ou em recintos de diversões nocturnas, ou ainda aos objectos e publicações referidas no n.º 1 do artigo 1.º por decreto dos Ministros das Finanças, da Administração Interna e da Tutela.
 
-4. Sobre os filmes produzidos em Portugal classificados de pornográficos incidirá uma taxa especial equivalente à sobretaxa de importação prevista no antecedente n.º 2, sendo igualmente agravadas, nos termos do mesmo número, as taxas incidentes sobre os preços dos bilhetes e proibida a entrada de menores de 18 anos às respectivas exibições.
+4. A Comissão de Classificação dos Espectáculos passará a classificar também como filmes de qualidade os que pela sua qualidade técnica, temática, artística ou pedagógica mereçam esse atributo.
+
+5. Os filmes classificados de qualidade ficarão isentos do pagamento das taxas de distribuição e de visto.
+
+> Alterado pelo/a [Decreto-Lei n.º 653/76 - Diário da República n.º 178/1976, Série I de 1976-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/653-1976-431008), em vigor a partir de 1976-08-05

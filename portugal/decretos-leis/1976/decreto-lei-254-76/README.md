@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-04-07 | Decreto-Lei n.º 254/76 |
+| 1976-08-05 | Decreto-Lei n.º 653/76 |
