@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Mesa
 
-1 - A mesa da assembleia geral é constituída por um presidente e dois secretários, eleitos de entre os sócios inscritos há mais de seis meses.
+1 - A mesa da assembleia geral é constituída por um presidente, um vice-presidente e dois secretários, eleitos de entre os sócios inscritos há mais de seis meses.
 
 2 - Compete ao presidente da mesa da assembleia geral, designadamente:
 
@@ -14,10 +14,14 @@ d) Dar posse aos membros dos corpos sociais, assinando os respectivos termos de 
 
 3 - O presidente da mesa da assembleia geral pode corresponder-se com qualquer entidade, pública ou privada, sobre assuntos cuja competência não pertença a outros corpos sociais.
 
-4 - Aos secretários da mesa da assembleia geral compete, designadamente:
+4 - Compete ao vice-presidente da mesa da assembleia geral substituir o presidente nas suas faltas e impedimentos.
+
+5 - Aos secretários da mesa da assembleia geral compete, designadamente:
 
 a) Elaborar e assinar as actas das reuniões da assembleia geral;
 
 b) Elaborar e fazer seguir o expediente da mesa da assembleia geral;
 
 c) Arquivar os documentos e zelar pela segurança dos respectivos arquivos.
+
+> Alterado pelo/a [Portaria n.º 110/2001](https://diariodarepublica.pt/dr/detalhe/portaria/110-2001-386815), publicado em 2001-02-22.
