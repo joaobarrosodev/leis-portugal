@@ -1,0 +1,19 @@
+###### Artigo 66.º — Subsídio por morte
+
+1 - Sem prejuízo de outros subsídios por morte devidos aos funcionários do Estado e previstos no regime geral da função pública, em caso de falecimento de um funcionário diplomático colocado nos serviços externos, constituem encargo do Ministério dos Negócios Estrangeiros:
+
+a) As despesas com o funeral, a trasladação do féretro para Portugal e o acompanhamento deste pelo cônjuge sobrevivo e pelos descendentes a seu cargo;
+
+b) O retorno do cônjuge sobrevivo e dos filhos ao posto, bem como o seu regresso definitivo e dos eventuais acompanhantes autorizados a Portugal;
+
+c) O transporte dos seus bens;
+
+d) O pagamento de um montante correspondente aos abonos mensais referidos nas alíneas a) e b) do n.º 1 do artigo 61.º;
+
+e) O pagamento de um montante correspondente ao subsídio de instalação a que o funcionário diplomático teria direito se regressasse com vida a Portugal.
+
+2 - Os montantes a que se referem as alíneas d) e e) do número anterior são liquidados pelo Ministério dos Negócios Estrangeiros em favor dos herdeiros, por uma só vez.
+
+3 - Caso o falecimento se verifique no decurso do ano lectivo, os filhos dependentes terão direito, até conclusão daquele, a 50% do montante do abono a que se refere a alínea a) do n.º 1 do artigo 61.º e à totalidade do abono referido na alínea e) do mesmo número e artigo.
+
+4 - Em caso de falecimento no estrangeiro de um funcionário diplomático que, embora colocado nos serviços internos, se haja deslocado em missão de serviço público, constituem encargo do Ministério dos Negócios Estrangeiros as despesas com o funeral, a trasladação do féretro para Portugal e as viagens do cônjuge sobrevivo de forma a este poder acompanhar o féretro no seu regresso ao País.
