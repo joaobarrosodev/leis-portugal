@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Criação da Madeira Parques Empresariais, S. A.](artigo-0001.md)
+[Artigo 1.º — Criação da MPE - Madeira Parques Empresariais, Sociedade Gestora, S. A.](artigo-0001.md)
 
 [Artigo 2.º — Concessão de serviço público](artigo-0002.md)
 
@@ -39,6 +39,8 @@
 [Artigo 18.º — Alterações posteriores aos estatutos](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Identificação dos parques empresariais e dos parques industriais, e respectivos locais, objecto da concessão](anexo-i/anexo.md)
 
