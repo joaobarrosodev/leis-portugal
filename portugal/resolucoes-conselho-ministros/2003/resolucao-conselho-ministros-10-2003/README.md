@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-01-28 | Resolução do Conselho de Ministros n.º 10/2003 |
+| 2003-07-13 | Resolução do Conselho de Ministros n.º 89/2003 |
