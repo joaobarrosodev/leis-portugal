@@ -16,7 +16,9 @@ Instalações oficinais.
 
 2 - No presente ano fica vedado à empresa lançar e financiar qualquer projecto de investimento não contemplado no n.º 1, salvo quando sujeito a autorização específica do Ministro de Estado e das Finanças e do Plano e do Ministro da Habitação, Obras Públicas e Transportes.
 
-3 - A despesa de investimento referida no n.º 1 será parcialmente financiada por uma dotação de capital estatutário no montante de 47 milhões de escudos. Esta e eventualmente outra dotação adicional poderão assumir a forma de empréstimo subordinado ou de quase capital, nos termos que venham a ser definidos.
+3 - A despesa de investimento referida no n.º 1 será parcialmente financiada por uma dotação de capital de 162 milhões de escudos. Esta e eventualmente outra dotação adicional poderão assumir a forma de empréstimo subordinado ou de quase capital, nos termos que venham a ser definidos.
+
+> Alterado pelo/a [Despacho Normativo n.º 292/82](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1982-318149), publicado em 1982-12-30.
 
 4 - É atribuído ao STCP - Serviço de Transportes Colectivos do Porto um subsídio não reembolsável no montante de 600 milhões de escudos, a realizar por conta da dotação de 11000 milhões de escudos inscrita no Orçamento Geral do Estado para 1982, que se destina a compensar a empresa, durante o corrente ano, pelas obrigações de serviço público que lhe são impostas pelo Estado.
 
