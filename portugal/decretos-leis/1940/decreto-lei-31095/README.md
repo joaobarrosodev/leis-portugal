@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-07-01 | Decreto-Lei n.º 167/97 |
 | 1999-10-18 | Lei n.º 169/99 |
 | 2002-01-01 | Decreto-Lei n.º 323/2001 |
+| 2004-01-01 | Lei n.º 15/2002 |

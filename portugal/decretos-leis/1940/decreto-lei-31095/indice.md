@@ -2108,9 +2108,15 @@
 
 ## Parte IV — Do contencioso administrativo
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 ## Título I — Dos tribunais do contencioso administrativo
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 ### Capítulo I — Da organização
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 796.º](anexo-codigo-administrativo/artigo-0796.md)
 
@@ -2144,6 +2150,8 @@
 
 ### Capítulo II — Do funcionamento
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 [Artigo 811.º](anexo-codigo-administrativo/artigo-0811.md)
 
 [Artigo 812.º](anexo-codigo-administrativo/artigo-0812.md)
@@ -2154,7 +2162,11 @@
 
 ## Título II — Da competência contenciosa
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 815.º](anexo-codigo-administrativo/artigo-0815.md)
 
@@ -2167,6 +2179,8 @@
 [Artigo 819.º](anexo-codigo-administrativo/artigo-0819.md)
 
 ### Capítulo II — Da competência contenciosa dos auditores
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 830.º](anexo-codigo-administrativo/artigo-0830.md)
 
@@ -2196,13 +2210,21 @@
 
 ### Capítulo III — Da competência contenciosa do Supremo Tribunal Administrativo
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 [Artigo 833.º](anexo-codigo-administrativo/artigo-0833.md)
 
 ## Título III — Do processo nas auditorias
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 ### Capítulo I — Dos recursos da competência dos auditores
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 #### Secção I — Articulados
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 834.º](anexo-codigo-administrativo/artigo-0834.md)
 
@@ -2226,6 +2248,8 @@
 
 #### Secção II — Prova
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 [Artigo 844.º](anexo-codigo-administrativo/artigo-0844.md)
 
 [Artigo 845.º](anexo-codigo-administrativo/artigo-0845.md)
@@ -2236,6 +2260,8 @@
 
 #### Secção III — Discussão e julgamento
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 [Artigo 848.º](anexo-codigo-administrativo/artigo-0848.md)
 
 [Artigo 849.º](anexo-codigo-administrativo/artigo-0849.md)
@@ -2244,11 +2270,15 @@
 
 ### Capítulo II — Das acções
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 [Artigo 851.º](anexo-codigo-administrativo/artigo-0851.md)
 
 [Artigo 852.º](anexo-codigo-administrativo/artigo-0852.md)
 
 ### Capítulo III — Dos recursos das decisões dos auditores
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 853.º](anexo-codigo-administrativo/artigo-0853.md)
 
@@ -2269,6 +2299,8 @@
 [Artigo 861.º](anexo-codigo-administrativo/artigo-0861.md)
 
 ### Capítulo IV — Direito subsidiário
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
 
 [Artigo 862.º](anexo-codigo-administrativo/artigo-0862.md)
 

@@ -48,4 +48,6 @@ Compete ao auditor julgar:
 
 9.º Ordenar a consignação em depósito da quantia ou cousa devida nos casos admitidos pela lei, em que o devedor pretenda livrar-se de obrigação emergente de contrato administrativo.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 15/2002 - Diário da República n.º 45/2002, Série I-A de 2002-02-22](https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920), em vigor a partir de 2004-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
