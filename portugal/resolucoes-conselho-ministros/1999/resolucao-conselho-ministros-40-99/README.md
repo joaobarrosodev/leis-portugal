@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-05-08 | Resolução do Conselho de Ministros n.º 40/99 |
+| 1999-05-31 | Declaração de Rectificação n.º 10-AL/99 |
