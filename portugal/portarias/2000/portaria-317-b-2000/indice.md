@@ -110,7 +110,7 @@
 
 #### SECÇÃO II — Pagamentos dos incentivos
 
-[Artigo 35.º — Pagamentos por adiantamentos ou na totalidade](anexo/artigo-0035.md)
+[Artigo 35.º — Pagamento](anexo/artigo-0035.md)
 
 [Artigo 36.º — Pagamento da componente formação profissional](anexo/artigo-0036.md)
 
@@ -122,7 +122,7 @@
 
 [Artigo 38.º — Base documental](anexo/artigo-0038.md)
 
-[Artigo 39.º — Verificação física dos projectos de investimento](anexo/artigo-0039.md)
+[Artigo 39.º — Verificação dos projectos](anexo/artigo-0039.md)
 
 ### CAPÍTULO X — Disposições finais e transitórias
 
@@ -130,8 +130,8 @@
 
 [Artigo 41.º — Regiões Autónomas dos Açores e da Madeira](anexo/artigo-0041.md)
 
-[ANEXO I — Aplicações relevantes e percentagem máxima do investimento elegível no URBCOM](anexo-i/anexo.md)
+[ANEXO I](anexo-i/anexo.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
-[ANEXO III — Normas de candidatura das câmaras municipais, nos termos do n.º 3 do artigo 7.º do URBCOM](anexo-iii/anexo.md)
+[ANEXO III](anexo-iii/anexo.md)

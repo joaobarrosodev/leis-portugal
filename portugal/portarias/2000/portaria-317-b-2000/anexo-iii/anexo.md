@@ -1,4 +1,60 @@
-## ANEXO III — Normas de candidatura das câmaras municipais, nos termos do n.º 3 do artigo 7.º do URBCOM
+## ANEXO III
+
+Critérios para avaliação da qualidade dos projectos relativamente às candidaturas das empresas no URBCOM
+
+A qualidade do projecto (QP), referida nos artigos 17.º e 23.º do URBCOM, é avaliada através da aplicação de dois critérios:
+
+A - atractividade do estabelecimento;
+
+B - reestruturação funcional da empresa.
+
+O grau de atractividade do estabelecimento é avaliado através do peso relativo dos investimentos elegíveis nas seguintes áreas de impacte (a. i.), face ao investimento elegível total (IET):
+
+Modernização/optimização das estruturas físicas;
+
+Equipamentos mais modernos;
+
+Expansão das estruturas físicas;
+
+Equipamentos inovadores;
+
+Visual do estabelecimento;
+
+Adequação do visual do estabelecimento à imagem urbana da área de intervenção, definida no estudo global.
+
+Projecto de forte atractividade - aquele que inclua investimentos em a. i. que contemplem o enquadramento da imagem do estabelecimento conforme definido no estudo global para a zona de intervenção em que se insere, bem como a introdução de equipamentos inovadores para o sector de actividade em causa.
+
+O grau de reestruturação funcional é avaliado através do peso relativo dos investimentos elegíveis nas seguintes a. i., face ao IET:
+
+Melhoria dos processos de gestão;
+
+Melhoria da qualidade da oferta;
+
+Diversificação/especialização da oferta da empresa;
+
+Complementaridade da oferta da empresa relativamente à existente na área de intervenção;
+
+Novos processos de gestão;
+
+Nível de qualidade acentuadamente elevado;
+
+Adequação do ramo de actividade conforme identificado no estudo global;
+
+Adequação da forma de venda à estrutura comercial definida no estudo global.
+
+Projecto de forte reestruturação funcional - investimentos em a. i. que visem melhorias acentuadas nas diversas áreas funcionais da empresa, na qualidade e na complementaridade da oferta e dos serviços prestados ao consumidor. Serão ainda qualificados como forte os projectos de empresas novas ou de empresas existentes que venham a desenvolver actividades identificadas no estudo global como falhas de mercado ou sobre as quais existe oferta insuficiente.
+
+Consoante a distribuição dos investimentos nas referidas áreas de impacte, poderão ocorrer as seguintes situações:
+
+[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/02/032b01/00020007.pdf)](https://files.diariodarepublica.pt/1s/2002/02/032b01/00020007.pdf)
+
+A QP será forte quando o valor do investimento elegível afecto às áreas de impacte consideradas de forte atractividade e ou forte reestruturação funcional (indicadores I(índice AF) e I(índice BF), respectivamente) for superior a 40% do IET, sendo necessário que o valor do investimento elegível, repartido pelas áreas de impacte do outro critério (indicadores I(índice A) e I(índice B)), seja representativo de, pelo menos, 10% do IET.
+
+Nos restantes casos, a QP será média.
+
+ANEXO IV
+
+Normas de candidatura das câmaras municipais, nos termos do n.º 3 do artigo 8.º do URBCOM
 
 1 - A apresentação e instrução das candidaturas dos municípios no âmbito do URBCOM é efectuada nos seguintes termos:
 
@@ -20,7 +76,7 @@
 
 1.3.6 - Limitação a 31 de Dezembro de 2007 da respectiva execução financeira, comprovada pelas datas das ordens de pagamento e respectivos recibos.
 
-1.4 - A CCR competente emite, sobre cada processo de candidatura, um parecer relativo ao cumprimento das condições mencionadas no n.º 1.3, donde conste necessariamente o montante de apoio a conceder face às despesas elegíveis, calculadas tendo em conta o parecer da DGCC referido no n.º 1.6 deste anexo.
+1.4 - A CCR competente emite, sobre cada processo de candidatura, um parecer relativo ao cumprimento das condições mencionadas no n.º 1.3, donde conste necessariamente o montante de apoio a conceder face às despesas elegíveis calculadas tendo em conta o parecer da DGCC referido no n.º 1.2 deste anexo.
 
 1.5 - As CCR devem remeter os processos de candidatura, devidamente instruídos com o respectivo parecer, à DGCC, no prazo máximo de 30 dias úteis a contar da data em que o processo esteja completo.
 
@@ -71,3 +127,5 @@
 6 - No quadro das suas competências, a fiscalização e controlo dos projectos, nas suas componentes material, financeira e contabilística, incluindo a verificação documental e física, são assegurados pelas CCR.
 
 7 - Complementarmente ao acompanhamento dos projectos, a DGCC e o gestor promoverão, por sua iniciativa e no âmbito das suas competências, actividades de controlo de projectos no local.
+
+> Alterado pelo/a [Portaria n.º 113-A/2002](https://diariodarepublica.pt/dr/detalhe/portaria/113-a-2002-402706), publicado em 2002-02-07.

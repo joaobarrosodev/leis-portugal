@@ -6,6 +6,10 @@
 
 3 - O montante do investimento elegível do projecto promocional tem como limite 10% do montante do investimento total dos projectos empresariais da área de intervenção.
 
-4 - Em situações de excepcional relevância comercial devidamente fundamentadas, o limite fixado no número anterior pode ser alterado, a solicitação da estrutura associativa, por despacho do Ministro da Economia.
+4 - Em situações de excepcional relevância comercial, devidamente fundamentadas, os limites fixados nos números anteriores podem ser alterados, a solicitação da estrutura associativa, por despacho do Ministro da Economia.
 
 5 - Quando exista formação profissional, o incentivo a conceder decorre da legislação que regulamenta os apoios do FSE, nos termos da qual se estabelecem os mecanismos de financiamento desta componente.
+
+6 - O limite referido no n.º 3 terá uma redução de 30% se a taxa de adesão dos estabelecimentos for inferior a 50%.
+
+> Alterado pelo/a [Portaria n.º 113-A/2002](https://diariodarepublica.pt/dr/detalhe/portaria/113-a-2002-402706), publicado em 2002-02-07.
