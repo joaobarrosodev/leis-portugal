@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-06-13 | Decreto-Lei n.º 198/99 |
 | 1999-10-20 | Decreto-Lei n.º 410/99 e mais 1 ato |
 | 2000-01-10 | Decreto-Lei n.º 273/2001 e mais 1 ato |
+| 2001-12-22 | Decreto-Lei n.º 323/2001 |
