@@ -1,0 +1,3 @@
+###### Artigo 11.º
+
+Se, relativamente a uma determinada matéria-prima, o requerente não entregar a quantidade exigível de acordo com o presente regulamento, será considerado, para efeitos do n.o 2 do artigo 9.o do Regulamento (CEE) n.o 3887/92, como não tendo cumprido todas as obrigações que lhe incumbem, em relação às parcelas retiradas destinadas a fins não alimentares, no que se refere a uma superfície calculada multiplicando a superfície das terras retiradas que tiver utilizado para a produção da matéria-prima em conformidade com o referido regulamento pela quebra proporcional na entrega dessa mesma matéria-prima.
