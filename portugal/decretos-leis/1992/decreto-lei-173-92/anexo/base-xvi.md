@@ -1,6 +1,6 @@
 ###### Base XVI — Termo de concessão
 
-1 - Decorrido o prazo por que foi outorgada a concessão ou qualquer das suas prorrogações, a concessionária entregará à JAPC, sem qualquer encargo para o Estado, as obras, edifícios, instalações, equipamentos, quaisquer ónus ou encargos, em estado de bom funcionamento, conservação e segurança, não podendo a concessionária reclamar indemnização alguma ou invocar, com qualquer fundamento, o direito de retenção.
+1 - Decorrido o prazo por que foi outorgada a concessão ou qualquer das suas prorrogações, a concessionária entregará à JAPC, sem qualquer encargo para o Estado, as obras, edifícios, instalações, equipamentos, apetrechos e demais bens afectos à concessão, livres de quaisquer ónus ou encargos, em estado de bom funcionamento, conservação e segurança, não podendo a concessionária reclamar indemnização alguma ou invocar, com qualquer fundamento, o direito de retenção.
 
 2 - Servirá de documento de referência para entrega dos bens afectos à concessão o último inventário submetido à JAPC, nos termos do n.º 8 da base XVII.
 
@@ -19,3 +19,5 @@
 9 - Pelas novas instalações que tenham sido estabelecidas nos últimos 15 anos do prazo da concessão, a concessionária terá direito a receber, no acto da entrega, uma indemnização correspondente ao seu valor, deduzindo-se 1/15 desse valor por cada ano decorrido a partir da sua entrada em exploração.
 
 10 - A fixação do valor das instalações a que se refere o número anterior, bem como as condições de cessão das obras em curso, serão reguladas por acordo ou, na sua falta, nos termos do disposto no n.º 1 da base XXVIII.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 133/92 - Diário da República n.º 200/1992, 1º Suplemento, Série I-A de 1992-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/133-1992-423394), em vigor a partir de 1992-08-31

@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Bases anexas ao Decreto-Lei n.º 173/92
 
 ### Capítulo I — Objecto e fins da concessão
