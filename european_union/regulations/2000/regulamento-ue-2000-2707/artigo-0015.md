@@ -4,6 +4,8 @@
 
 2. Os Estados-Membros comunicarão, até 31 de Dezembro de cada ano:
 
-a) As quantidades para as quais tenham sido pagas ajudas no ano lectivo precedente;
+a) As quantidades relativamente às quais tenham sido pagas ajudas no ano lectivo precedente, bem como a quantidade máxima permitida;
 
-b) Uma lista das acções de informação e promoção relativas a produtos lácteos eventualmente realizadas no âmbito da distribuição dos produtos subvencionados nas escolas.
+b) Uma lista das acções de informação e promoção relativas a produtos lácteos eventualmente realizadas no âmbito da distribuição dos produtos subvencionados nas escolas;
+
+c) Os preços máximos referidos no n.º 1, segundo parágrafo, do artigo 14.º para o ano lectivo em curso, juntamente com os elementos justificativos da sua fixação.
