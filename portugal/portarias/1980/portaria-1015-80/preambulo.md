@@ -18,7 +18,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Saúde, 
 
 2.º Os referidos Centros de Saúde Mental exercerão a sua actividade na área dos respectivos distritos, com as excepções constantes dos n.os 3.º e 4.º
 
-3.º No distrito de Castelo Branco, os concelhos de Belmonte, Covilhã e Penamacor continuam integrados na área da responsabilidade do Centro de Saúde Mental da Covilhã.
+3.º No distrito de Castelo Branco, os concelhos de Belmonte, Covilhã, Fundão e Penamacor continuam integrados na área de responsabilidade do Centro de Saúde Mental da Covilhã.
+
+> Alterado pelo/a [Portaria n.º 427/81](https://diariodarepublica.pt/dr/detalhe/portaria/427-1981-573729), publicado em 1981-05-25.
 
 4.º No distrito de Setúbal, enquanto não forem organizados os serviços da área metropolitana de Lisboa, os concelhos do Barreiro, Montijo, Seixal, Almada, Moita e Alcochete continuam integrados na área da responsabilidade do Hospital de Miguel Bombarda.
 
