@@ -1,4 +1,4 @@
-###### ARTIGO 4.º
+###### Artigo 4.º
 
 1 - A comissão instaladora exercerá funções até à tomada de posse dos órgãos autárquicos da nova freguesia.
 

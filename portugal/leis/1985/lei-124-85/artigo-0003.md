@@ -1,4 +1,4 @@
-###### ARTIGO 3.º
+###### Artigo 3.º
 
 1 - A comissão instaladora da nova freguesia será constituída nos termos e no prazo previstos no artigo 10.º da [Lei n.º 11/82](https://diariodarepublica.pt/dr/detalhe/lei/11-1982-391832), de 2 de Junho.
 
