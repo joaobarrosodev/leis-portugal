@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Chancelaria, concelho de Torres Novas, com uma área de 1997,1880 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Chancelaria, município de Torres Novas, com a área de 1723,3776 ha.
+
+> Alterado pelo/a [Portaria n.º 885/97](https://diariodarepublica.pt/dr/detalhe/portaria/885-1997-644517), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 885/97](https://diariodarepublica.pt/dr/detalhe/portaria/885-1997-644517), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de nove anos, à ARRIFAIRE - Associação Coutada Serra de Aire (registo na Direcção-Geral das Florestas n.º 3.743.90), com sede em Pafarrão, Chancelaria, Torres Novas, a zona de caça associativa de Chancelaria (processo n.º 767 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b02/00710072.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48174817.pdf)
