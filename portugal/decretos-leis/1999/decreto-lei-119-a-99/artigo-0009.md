@@ -1,0 +1,3 @@
+###### Artigo 9.º — Redenominação do capital social em euros
+
+Os aumentos do capital social da PT referidos nos artigos 7.º e 8.º podem ser deliberados em euros na mesma assembleia geral que tenha eventualmente deliberado a redenominação das acções representativas do capital da PT, conjuntamente ou não com a modificação do seu valor nominal em euros, assim como os correspondentes reforços de capital por incorporação de reservas, e, em qualquer caso, antes que aqueles se encontrem registados, mas as deliberações respeitantes aos aumentos do capital a que aludem os artigos 7.º e 8.º só produzirão efeitos no momento em que se encontrarem efectuados os registos que sejam prévios.
