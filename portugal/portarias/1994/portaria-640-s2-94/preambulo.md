@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Santo Antão do Tojal, município de Loures, com uma área de 1500 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Santo Antão do Tojal, município de Loures, com a área de 562,4721 ha.
+
+> Alterado pelo/a [Portaria n.º 858/97](https://diariodarepublica.pt/dr/detalhe/portaria/858-1997-644512), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 858/97](https://diariodarepublica.pt/dr/detalhe/portaria/858-1997-644512), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Freguesia de Santo Antão do Tojal (registo no Instituto Florestal n.º 3.1260.92), com sede na Rua de 25 de Abril, 39, Santo Antão do Tojal, Loures, a zona de caça associativa de Santo Antão do Tojal (processo n.º 1654 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 5 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/162b03/00630063.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/47974798.pdf)
