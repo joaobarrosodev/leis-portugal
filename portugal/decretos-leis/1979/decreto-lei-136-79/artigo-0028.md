@@ -7,3 +7,7 @@
 3 - As providências a que se referem os n.os 1 e 2 substituem, para os efeitos legais, a publicação no Diário da República.
 
 4 - O Banco de Portugal pode dispensar o cumprimento das obrigações constantes do n.º 1 às caixas económicas cuja reduzida dimensão o justifique.
+
+5 - As caixas económicas existentes e com sede nas Regiões Autónomas deverão igualmente remeter os elementos constantes dos n.os 1 e 2 ao respectivo Governo Regional e proceder à sua publicação no Jornal Oficial da referida Região.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 281/80 - Diário da República n.º 187/1980, Série I de 1980-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/281-1980-470815), em vigor a partir de 1980-08-19
