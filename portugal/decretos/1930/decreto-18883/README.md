@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1930-09-27 | Decreto n.º 18883 |
+| 1930-10-31 | Rectificação |

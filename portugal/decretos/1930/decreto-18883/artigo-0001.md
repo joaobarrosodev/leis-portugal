@@ -12,7 +12,7 @@ Artigo 3.º As disciplinas professadas na Escola Militar agrupar-se hão em cade
 
 4.ª cadeira. — Organização dos exércitos. Organização militar portuguesa. Estratégia, geografia e história militar.
 
-5.ª cadeira (em dois anos). — Balística externa e resistência das bôcas de fogo.
+5.ª cadeira (em dois anos). — Balística interna e resistência das bôcas de fogo.
 
 6.ª cadeira (em dois anos). — Balística externa e suas aplicações. Meteorologia.
 
@@ -401,3 +401,5 @@ h) Cursos práticos de língua francesa e inglesa. Laboratório de análise quí
 Artigo 39.º No regulamento da Escola Militar serão fixadas as disposições do carácter transitório que forem julgadas necessárias para a aplicação do presente diploma.
 
 Artigo 40.º Fica revogada a legislação em contrário.
+
+> Retificado pelo/a [Rectificação - Diário do Govêrno n.º 254/1930, Série I de 1930-10-31](https://diariodarepublica.pt/dr/detalhe/rectificacao/1930-658385), em vigor a partir de 1930-10-31.

@@ -1,0 +1,3 @@
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Setembro de 1930. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luís António de Magalhães Correia — João Antunes Guimarães — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
