@@ -25,3 +25,5 @@ Assim:
 No uso da autorização legislativa concedida pela Lei n.º 98/88, de 17 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a [Declaração - Diário da República n.º 49/1989, Suplemento n.º 1, Série I de 1989-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-244913), em vigor a partir de 1989-02-28
+
+> Alterado pelo/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29

@@ -2,12 +2,12 @@
 
 1 - O Ministro das Finanças pode regulamentar, mediante portaria, os termos e os elementos a que devem obedecer os relatórios anuais e as contas das SGPS.
 
-2 - Todas as SGPS, qualquer que seja o seu tipo ou estrutura, têm obrigação de designar um revisor oficial de contas ou uma sociedade de revisores oficiais de contas, nos termos do artigo 446.º do Código das Sociedades Comerciais.
+2 - As SGPS devem designar e manter um revisor oficial de contas ou uma sociedade de revisores oficiais de contas, desde o início de actividade, excepto se tal designação já lhes for exigida nos termos de outras disposições legais.
 
-3 - Às SGPS que tenham conselho fiscal não é aplicável o disposto no n.º 2 do artigo 414.º do Código das Sociedades Comerciais.
+3 - Sem prejuízo dos deveres previstos na legislação aplicável, é dever do revisor oficial de contas, ou da sociedade de revisores oficiais de contas, comunicar à Inspecção-Geral de Finanças, logo que delas tomem conhecimento, as infracções ao disposto no presente diploma que sejam imputadas à respectiva SGPS.
 
-4 - É dever do revisor oficial de contas, ou da sociedade de revisores de contas, comunicar à Inspecção-Geral de Finanças, logo que delas tomem conhecimento, as infracções ao disposto no presente diploma que sejam imputadas à respectiva SGPS.
+4 - A Inspecção-Geral de Finanças, enquanto entidade a quem compete a supervisão das SGPS, comunicará ao Ministério Público as infracções que, nos termos deste diploma, determinem a dissolução das sociedades e aplicará as coimas previstas no n.º 1 do artigo 13.º
 
-5 - A Inspecção-Geral de Finanças comunicará ao Ministério Público as infracções que, nos termos deste diploma, determinem a dissolução das sociedades e aplicará as coimas previstas no n.º 1 do artigo 13.º
+5 - Ficam também sujeitas a registo especial e supervisão do Banco de Portugal as SGPS relativamente às quais se verifique alguma das situações previstas no artigo 117.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, sendo equiparadas a sociedades financeiras para efeitos do disposto no título XI do mesmo Regime Geral.
 
-6 - As SGPS poderão ser sujeitas à supervisão do Banco de Portugal sempre que a sua participação em instituições bancárias ou parabancárias ultrapasse certos limites, a fixar mediante portaria do Ministro das Finanças, atenta a necessidade de assegurar o controlo monetário.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29
