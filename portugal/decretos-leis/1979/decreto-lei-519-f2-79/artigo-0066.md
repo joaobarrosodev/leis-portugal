@@ -26,7 +26,7 @@ l) Os vencimentos do pessoal eventual em regime de prestação de serviço;
 
 m) As ajudas de custo e despesas de transporte devidas ao director-geral dos Registos e do Notariado pelas suas deslocações em serviço;
 
-n) Todas as despesas respeitantes ao curso de formação profissional de conservadores e notários;
+n) (Revogada).
 
 o) O fornecimento de fardamento para o pessoal auxiliar;
 
@@ -49,3 +49,5 @@ x) As demais despesas expressamente previstas no presente diploma.
 2 - Constitui encargo dos cofres o saldo negativo mensal das taxas de reembolso.
 
 3 - Nas despesas de apetrechamento e aquisição de mobiliário a cargo dos cofres considera-se compreendido o fornecimento de todos os objectos de utilização permanente necessários ao funcionamento dos serviços.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/80 - Diário da República n.º 88/1980, Série I de 1980-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1980-681996), em vigor a partir de 1980-04-20

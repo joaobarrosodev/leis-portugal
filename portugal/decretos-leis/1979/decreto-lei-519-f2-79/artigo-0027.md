@@ -15,3 +15,5 @@ c) Com o exercício da advocacia, excepto quanto a conservadores e notários de 
 4 - O Ministro da Justiça pode prorrogar o prazo previsto no número anterior por períodos de três anos, caso a caso, desde que não haja prejuízo para o exercício do cargo, considerando a classe do lugar e as classificações de serviço do conservador ou notário, se e enquanto não for transferido.
 
 5 - O exercício da advocacia, nos casos em que é permitido, pode ser proibido pelo Ministro da Justiça aos conservadores e notários que, por causa dele, descuidem os serviços a seu cargo ou se utilizem deste em proveito da sua clientela de advogado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/80 - Diário da República n.º 88/1980, Série I de 1980-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1980-681996), em vigor a partir de 1980-04-20

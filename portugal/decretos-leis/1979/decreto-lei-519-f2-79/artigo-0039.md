@@ -1,7 +1,7 @@
 ###### Artigo 39.º
 
-1 - Os adjuntos dos conservadores e notários que, decorrido um ano após a sua colocação, referida no n.º 1 do artigo 38.º, não tiverem ingressado nos quadros de conservadores ou notários cessam o seu vínculo com a Administração e ficam obrigados a indemnizar a Direcção de Serviços dos Cofres dos Conservadores, Notários e Funcionários de Justiça pelas despesas, incluindo subsídios de formação, a que a sua frequência tenha dado lugar, nos termos a fixar em regulamento, a menos que a falta de nomeação lhes não seja imputável.
+1 - Os adjuntos dos conservadores e notários, colocados nos termos referidos no n.º 1 do artigo 38.º, que obtiverem aprovação no concurso de habilitação permanecem como adjuntos dos conservadores ou notários até à sua colocação nos quadros.
 
-2 - Igual obrigação de indemnização recai sobre os adjuntos de conservadores e notários que, injustificadamente, não tenham tomado posse do lugar para que foram nomeados e, bem assim, sobre os conservadores ou notários que, também injustificadamente, requeiram a exoneração ou a passagem à licença
+2 - Os adjuntos dos conservadores e notários que, injustificadamente, não concorrerem às vagas abertas no período máximo de um ano após a realização dos concursos ou não tomem posse do lugar para que foram nomeados e, bem assim, os que, também injustificadamente, requeiram a exoneração ou passagem à licença ilimitada antes de decorridos cinco anos sobre a colocação a que se refere o n.º 1 do artigo 38.º cessam o seu vínculo com a Administração e ficam igualmente obrigados a restituir ao Cofre dos Conservadores, Notários e Funcionários de Justiça os vencimentos que hajam auferido, nos termos a fixar em regulamento.
 
-ilimitada antes de decorridos cinco anos sobre a colocação a que se refere o n.º 1 do artigo 38.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/80 - Diário da República n.º 88/1980, Série I de 1980-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1980-681996), em vigor a partir de 1980-04-20

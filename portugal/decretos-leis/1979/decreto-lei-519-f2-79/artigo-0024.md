@@ -19,3 +19,5 @@ d) Reunir os demais requisitos de ingresso na função pública.
 3) Os inspectores e os técnicos dos serviços técnicos da Direcção-Geral dos Registos e do Notariado, bem como os chefes dos mesmos serviços, com mais de cinco anos de bom e efectivo serviço.
 
 3 - Os primeiros-ajudantes e segundos-ajudantes. licenciados em Direito, com mais de cinco anos de bom e efectivo serviço como ajudantes, beneficiam do regime especial de frequência do curso de formação profissional de conservadores e de notários, a prever no regulamento do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/80 - Diário da República n.º 88/1980, Série I de 1980-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1980-681996), em vigor a partir de 1980-04-20

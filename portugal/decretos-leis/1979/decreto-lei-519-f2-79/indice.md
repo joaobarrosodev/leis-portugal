@@ -224,6 +224,10 @@
 
 [Artigo 89.º](artigo-0089.md)
 
+[Artigo 89.º-A](artigo-0089-a.md)
+
+[Artigo 89.º-B](artigo-0089-b.md)
+
 [Artigo 90.º](artigo-0090.md)
 
 [Artigo 91.º](artigo-0091.md)
@@ -237,3 +241,5 @@
 [Artigo 95.º](artigo-0095.md)
 
 [Artigo 96.º](artigo-0096.md)
+
+[Assinatura](assinatura.md)
