@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Arrouquelas, município de Rio Maior, com uma área de 713,1030 ha, e na freguesia de Alcoentre, município da Azambuja, com uma área de 847,9930 ha, perfazendo uma área de 1475,4710 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Arrouquelas e Alcoentre, municípios de Rio Maior e Azambuja, com a área de 1338,5153 ha.
+
+> Alterado pelo/a [Portaria n.º 1078/97](https://diariodarepublica.pt/dr/detalhe/portaria/1078-1997-673605), publicado em 1997-10-27.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1078/97](https://diariodarepublica.pt/dr/detalhe/portaria/1078-1997-673605), publicado em 1997-10-27.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2000, à Associação Desportiva de Caçadores de Quebradas (registo no Instituto Florestal n.º 3.1104.92), com sede em Quebradas, Azambuja, a zona de caça associativa de Quebradas (processo n.º 1031 do Instituto Florestal).
 
@@ -38,4 +44,4 @@ Assinada em 17 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/155b00/36283629.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/10/249b00/58145815.pdf)
