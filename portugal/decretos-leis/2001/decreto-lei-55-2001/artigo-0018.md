@@ -14,4 +14,6 @@ e) Os lugares da carreira do grupo de pessoal de guardaria providos pelos funcio
 
 f) Os lugares da carreira de auxiliar de museografia são convertidos em lugares da carreira de auxiliar administrativo.
 
-2 - Para efeitos da aplicação do regime previsto no presente diploma, os quadros de pessoal dos organismos e serviços referidos no artigo 1.º serão alterados no prazo de um ano.
+2 - Para efeitos da aplicação do regime previsto no presente diploma, os quadros de pessoal dos organismos e serviços referidos no artigo 1.º serão alterados no prazo de um ano a contar da data de entrada em vigor do presente diploma.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 89/2001](https://diariodarepublica.pt/dr/detalhe/lei/89-2001-522218), publicado em 2001-08-10.
