@@ -8,6 +8,8 @@ Mediante pedido escrito da Comissão, os Estados-Membros devem fornecer, no praz
 
 2. Os Estados-Membros só podem emitir autorizações de pesca de profundidade para os seus navios se:
 
-a) A potência global dos referidos navios não exceder a potência global determinada em conformidade com o n.o 1; e/ou
+a) A potência global dos referidos navios não exceder a potência global determinada em conformidade com o n.º 1; e/ou
 
-b) O volume global dos referidos navios não exceder o volume global determinado em conformidade com o n.o 1.
+b) O volume global dos referidos navios não exceder o volume global determinado em conformidade com o n.º 1.
+
+3. Em derrogação do n.º 1, os Estados-Membros que aderiram à União Europeia em 2004 calculam a potência global e o volume global dos seus navios que, durante o ano 2000, 2001 ou 2002, desembarcaram mais de 10 toneladas de qualquer mistura de espécies de profundidade. Estes valores globais devem ser comunicados à Comissão.

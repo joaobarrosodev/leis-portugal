@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-28 | Regulamento (CE) n.° 2347/2002 do Conselho, de 16 de Dezembro de 2002 |
+| 2004-05-01 | REGULAMENTO (CE) N. o 2269/2004 |
