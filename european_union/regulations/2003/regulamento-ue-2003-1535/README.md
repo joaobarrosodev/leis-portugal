@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-08-30 | Regulamento (CE) n.° 1535/2003 da Comissão, de 29 de Agosto de 2003 |
+| 2004-03-14 | REGULAMENTO (CE) N. o 386/2004 e mais 1 ato |

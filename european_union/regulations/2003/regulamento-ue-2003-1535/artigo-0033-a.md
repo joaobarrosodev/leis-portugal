@@ -1,0 +1,3 @@
+###### Artigo 33.ºA — Rescisão de um contrato por facto imputável à outra parte
+
+Sempre que uma das partes contratantes referidas nos artigos 3.º e 6.ºA do Regulamento (CE) n.º 2201/96 não possa cumprir as suas obrigações contratuais por facto imputável à outra parte, a parte em causa pode ser autorizada pelas autoridades competentes do Estado-Membro interessado, em conformidade com a legislação nacional, a rescindir esses contratos ou a transferi-los, inalterados, para outro transformador aprovado, no caso das organizações de produtores, ou para outra organização de produtores, no caso dos transformadores.

@@ -8,6 +8,6 @@ As autoridades competentes podem solicitar as informações complementares que c
 
 Em caso de alteração, depois de comunicados, dos dados referidos no primeiro parágrafo, os dados alterados serão comunicados, nas mesmas condições que a comunicação inicial, antes da saída da entrega. Depois da comunicação inicial, só será admitida uma alteração.
 
-2. Depois de uma análise de riscos efectuada pelo Estado-Membro em que tiver lugar a transformação, às organizações de produtores e aos transformadores, o Estado-Membro pode decidir dispensar uma organização de produtores das comunicações previstas no n.o 1 do presente artigo.
+2. Com base numa análise de riscos efectuada pelo Estado-Membro em que tem lugar a transformação ou pelo Estado-Membro em que a organização de produtores tem a sua sede social, às organizações de produtores e aos transformadores, os Estados-Membros podem, no que lhes diz respeito, decidir dispensar certas organizações de produtores das obrigações previstas no n.º 1.
 
 O Estado-Membro pode, igualmente, com base nessa análise, decidir solicitar informações menos pormenorizadas, desde que isso não comprometa o controlo efectivo do regime de ajudas.

@@ -1,8 +1,6 @@
-### CAPÍTULO II CONTRATOS — Artigo 4.o
+###### Artigo 4.º — Forma dos contratos
 
-Forma dos contratos
-
-1. Os contratos referidos nos artigos 3.o e 6.oA do Regulamento (CE) n.o 2201/96 (adiante designados por "contratos") serão celebrados por escrito. Cada contrato terá um número de identificação.
+1. Os contratos referidos nos artigos 3.º e 6.ºA do Regulamento (CE) n.º 2201/96 (adiante designados por «contratos») serão celebrados por escrito. Cada contrato terá um número de identificação.
 
 2. Os contratos assumirão uma das seguintes formas:
 
