@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-03-25 | Portaria n.º 198/98 |
 | 1999-08-25 | Portaria n.º 673-A/99 |
+| 1999-10-25 | Portaria n.º 931/99 |
