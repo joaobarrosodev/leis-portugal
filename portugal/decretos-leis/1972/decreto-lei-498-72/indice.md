@@ -260,9 +260,9 @@
 
 [Artigo 117.º — (Tempo de serviço na reserva)](estatuto-da-aposentacao/artigo-0117.md)
 
-[Artigo 118.º — (Casos de reforma)](estatuto-da-aposentacao/artigo-0118.md)
+[Artigo 118.º — Casos de reforma](estatuto-da-aposentacao/artigo-0118.md)
 
-[Artigo 119.º — (Exame médico)](estatuto-da-aposentacao/artigo-0119.md)
+[Artigo 119.º — Exame médico](estatuto-da-aposentacao/artigo-0119.md)
 
 [Artigo 120.º — (Passagem da reserva à reforma)](estatuto-da-aposentacao/artigo-0120.md)
 
