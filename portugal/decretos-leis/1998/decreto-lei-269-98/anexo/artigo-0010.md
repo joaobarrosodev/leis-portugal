@@ -8,7 +8,7 @@ a) Identificar a secretaria do tribunal a que se dirige;
 
 b) Identificar as partes;
 
-c) Indicar o lugar onde deve ser feita a notificação;
+c) Indicar o lugar onde deve ser feita a notificação, devendo mencionar se se trata de domicílio convencionado, nos termos do n.º 1 do artigo 2.º do diploma preambular;
 
 d) Expor sucintamente os factos que fundamentam a pretensão;
 
@@ -17,3 +17,5 @@ e) Formular o pedido, com discriminação do valor do capital, juros vencidos e 
 f) Indicar a taxa de justiça paga.
 
 3 - Quando subscrito por mandatário judicial, é bastante a menção da existência do mandato e do domicílio profissional do mandatário.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 383/99 - Diário da República n.º 223/1999, Série I-A de 1999-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1999-556239), em vigor a partir de 1999-10-23

@@ -4,21 +4,29 @@
 
 [Artigo 1.º — Procedimentos especiais](artigo-0001.md)
 
-[Artigo 2.º — Contagem de prazos](artigo-0004.md)
+[Artigo 2.º — Fixação de domicílio das partes](artigo-0002.md)
 
-[Artigo 3.º — Alteração ao Código de Processo Civil](artigo-0005.md)
+[Artigo 3.º — Recusa de assinatura do aviso ou de recebimento da carta](artigo-0003.md)
 
-[Artigo 4.º — Pagamento de taxa de justiça](artigo-0006.md)
+[Artigo 4.º — Contagem de prazos](artigo-0004.md)
 
-[Artigo 5.º — Revogação](artigo-0007.md)
+[Artigo 5.º — Alteração ao Código de Processo Civil](artigo-0005.md)
 
-[Artigo 6.º — Entrada em vigor](artigo-0008.md)
+[Artigo 6.º — Pagamento de taxa de justiça](artigo-0006.md)
+
+[Artigo 7.º — Revogação](artigo-0007.md)
+
+[Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)
 
 ### Capítulo I — Acção declarativa
 
 [Artigo 1.º — Petição e contestação](anexo/artigo-0001.md)
+
+[Artigo 1.º-A — Convenção de domicílio](anexo/artigo-0001-a.md)
 
 [Artigo 2.º — Falta de contestação](anexo/artigo-0002.md)
 
@@ -43,6 +51,8 @@
 [Artigo 11.º — Recusa do requerimento](anexo/artigo-0011.md)
 
 [Artigo 12.º — Notificação do requerimento](anexo/artigo-0012.md)
+
+[Artigo 12.º-A — Convenção de domicílio](anexo/artigo-0012-a.md)
 
 [Artigo 13.º — Conteúdo da notificação](anexo/artigo-0013.md)
 

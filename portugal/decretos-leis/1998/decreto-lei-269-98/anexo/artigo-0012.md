@@ -4,10 +4,10 @@
 
 2 - À notificação é aplicável, com as devidas adaptações, o disposto nos artigos 231.º e 232.º, nos n.os 2 a 5 do artigo 236.º e nos artigos 237.º e 238.º do Código de Processo Civil.
 
-3 - Se o requerido, ou qualquer das pessoas referidas no n.º 2 do artigo 236.º do Código de Processo Civil, recusar a assinatura do aviso de recepção ou o recebimento da carta, o distribuidor postal lavra nota do incidente antes de a devolver.
+3 - Se qualquer da pessoas referidas no n.º 2 do artigo 236.º, diversa do notificando, recusar a assinatura do aviso de recepção ou o recebimento da carta, o distribuidor postal lavra nota do incidente antes de a devolver.
 
 4 - Não sendo possível a notificação nos termos dos números anteriores, a secretaria procederá conforme considere mais conveniente, tentando, designadamente, a notificação noutro local conhecido ou aguardando o regresso do requerido.
 
 5 - O disposto no presente artigo não prejudica a notificação promovida por mandatário judicial, nos termos previstos no Código de Processo Civil para a citação.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 99/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/99-2019-120944158) Declarada a inconstitucionalidade, com força obrigatória geral, da norma constante dos n.ºs 3 e 5 do presente artigo.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 383/99 - Diário da República n.º 223/1999, Série I-A de 1999-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1999-556239), em vigor a partir de 1999-10-23
