@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-09-13 | Decreto Legislativo Regional n.º 16/93/M |
+| 1998-09-17 | leis-portugal (ato por identificar) |
