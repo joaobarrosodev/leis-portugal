@@ -16,7 +16,7 @@ e) Possuir os meios financeiros adequados ao desenvolvimento da sua actividade e
 
 Cobertura do activo líquido pelos capitais próprios, acrescidos, quando necessário, de suprimentos ou de empréstimos de accionistas, superior a 25%.
 
-Caso a candidatura venha a ser aprovada, o montante dos suprimentos ou dos empréstimos de accionistas, que contribua para garantir os referidos 25% deverá ser integrado em capitais próprios antes da assinatura do contrato;
+Caso a candidatura venha a ser aprovada, o montante dos suprimentos ou dos empréstimos de accionistas, que contribua para garantir os referidos 25%, deverá ser integrado em capitais próprios antes da assinatura do contrato;
 
 f) Comprovar que têm a sua situação contributiva regularizada perante o Estado e a segurança social, bem como que têm a sua situação regularizada em relação ao Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento;
 
@@ -39,3 +39,5 @@ Existência de um fundo de maneio adequado à actividade global da empresa;
 c) Dispor de um mínimo de quatro técnicos especializados em regime permanente no quadro de pessoal da entidade.
 
 3 - As empresas cujo acto de constituição se tenha verificado nos 60 dias úteis anteriores à data de apresentação da candidatura apenas estão obrigadas ao cumprimento das condições previstas nas alíneas a) das condições de pré-projecto e b) das condições de pós-projecto, devendo, contudo, comprovar que já requereram a sua inscrição na conservatória do registo comercial competente, sem prejuízo da oportuna comprovação do preenchimento das restantes condições.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 154/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/154-1994-354314), publicado em 1994-09-30.
