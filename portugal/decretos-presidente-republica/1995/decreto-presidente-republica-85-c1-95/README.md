@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-12-22 | Decreto do Presidente da República n.º 85-C1/95 |
+| 1996-02-14 | Declaração de Rectificação n.º 3/96 |
