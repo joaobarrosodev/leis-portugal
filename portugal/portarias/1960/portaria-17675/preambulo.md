@@ -158,6 +158,10 @@ b) Manter os serviços administrativos necessários à boa actuação das brigad
 
 10.º Os encargos de qualquer natureza decorrentes do funcionamento das brigadas serão suportados pela dotação inscrita na rubrica «Aproveitamento de recursos - Fomento agrário, florestal e pecuário» do Plano do Fomento, da província de Moçambique.
 
+§ único. Sob proposta do governador-geral de Moçambique, simultânea ou posterior à da criação de qualquer brigada, poderá o Ministro do Ultramar determinar, por despacho, que as despesas decorrentes do seu funcionamento sejam imputadas a outra rubrica do II Plano de Fomento, quando a haja especificamente consignada à finalidade própria da brigada em referência.
+
+> Aditado pelo/a [Portaria n.º 17762](https://diariodarepublica.pt/dr/detalhe/portaria/17762-1960-503778), publicado em 1960-06-06.
+
 Ministério do Ultramar, 15 de Abril de 1960. - Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Fomento Ultramarino.
 
 Para ser publicada no Boletim Oficial de Moçambique. - Carlos Abecasis.
