@@ -1,15 +1,11 @@
 ## ANEXO — Universidade Lusíada
 
-Mestrado em Relações Internacionais
+Curso de Relações Internacionais
 
-QUADRO I
+> Alterado pelo/a [Portaria n.º 1168/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1168-2000-582846), publicado em 2000-12-12.
 
-Disciplinas obrigatórias
+Grau de mestre
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/01/024b00/05370538.pdf)
+[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2000/12/285b00/70707070.pdf)
 
-QUADRO II
-
-Disciplinas opcionais
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/01/024b00/05370538.pdf)
+> Alterado pelo/a [Portaria n.º 1168/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1168-2000-582846), publicado em 2000-12-12.
