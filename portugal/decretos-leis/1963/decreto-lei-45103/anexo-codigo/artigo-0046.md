@@ -2,23 +2,25 @@
 
 A declaração de que trata o artigo precedente será acompanhada dos seguintes documentos:
 
-a) Relação dos representantes permanentes, administradores, gerentes e membros do conselho fiscal;
+a) Cópia da acta da reunião ou assembleia de aprovação de contas e do parecer do conselho fiscal, quando legalmente exigidos;
 
-b) Cópia da acta da reunião ou assembleia de aprovação de contas;
+b) Balanços de verificação (balancetes progressivos do Razão geral), antes e depois dos lançamentos de rectificação ou regularização e de apuramento dos resultados do exercício;
 
-c) Balanços de verificação (balancetes progressivos do razão geral), antes e depois dos lançamentos de rectificação ou regularização e de apuramento dos resultados do exercício;
+c) Mapas modelos n.os 6 e 7 das reintegrações e amortizações contabilizadas;
 
-d) Mapa do balanço final do exercício, extraído dos livros competentes com a indicação das pessoas que o assinaram;
+d) Mapa modelo n.º 8 do movimento das provisões;
 
-e) Mapas da conta de resultados do exercício ou de ganhos e perdas e, sempre que necessária ao esclarecimento dela, da conta ou contas de exploração;
+e) Documento comprovativo dos créditos considerados incobráveis, nos termos do artigo 34.º, com indicação da data do trânsito em julgado da respectiva decisão;
 
-f) Relatório técnico onde, com base em mapas discriminativos, serão comentados sucintamente:
+f) Documentos em que se indiquem as importâncias a deduzir, nos termos dos artigos 42.º, 43.º, 44.º e 89.º do Código, bem como da base IX da Lei n.º 3/72, de 27 de Maio, do Decreto-Lei n.º 74/74, de 28 de Fevereiro, e demais legislação aplicável;
+
+g) Outros elementos exigidos na declaração.
 
 1.º As reintegrações e amortizações contabilizadas, com indicação do método utilizado, das taxas aplicadas e dos valores iniciais e actuais dos diversos elementos sobre que aquelas recaíram;
 
 2.º As alterações sofridas pelas existências de todas as categorias e os critérios que presidiram à sua valorimetria;
 
-3.º As provisões constituídas ou as alterações nelas ocorridas;
+§ 3.º Os documentos a que se refere a alínea f) serão do modelo n.º 9 e isentos de imposto do selo, não podendo pela indicação das quantias a deduzir ser cobrada qualquer importância.
 
 4.º Os créditos incobráveis verificados;
 
@@ -35,3 +37,5 @@ g) Certidão em que se indique a importância dos rendimentos e dos impostos ded
 § 1.º Não estando aprovadas as contas, indicar-se-ão os motivos que a tal obstaram; e se a aprovação tiver sido efectuada judicialmente, juntar-se-á documento comprovativo do facto.
 
 § 2.º Os documentos mencionados neste artigo consideram-se parte integrante da declaração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 503-B/76 - Diário da República n.º 151/1976, 1º Suplemento, Série I de 1976-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-b-1976-232737), em vigor a partir de 1976-07-05.

@@ -1,5 +1,7 @@
 ###### Artigo 108.º
 
-Para pagamento da contribuição industrial relativa aos três últimos anos, a Fazenda Nacional goza de privilégio creditório mobiliário e imobiliário sobre o estabelecimento do contribuinte ou sobre quaisquer bens seus duradouramente afectos, no todo ou em parte, ao exercício do comércio ou indústria.
+Para pagamento da contribuição industrial, a Fazenda Nacional goza do privilégio referido no artigo 736.º do Código Civil.
 
 § único. Os mencionados bens podem ser executados pela Fazenda Nacional, ainda que tenham passado para o poder de terceiro, antes ou depois da liquidação da contribuição industrial, salvo se a transmissão se tiver operado por venda judicial em processo a que o Estado deva ser chamado a deduzir os seus direitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 503-B/76 - Diário da República n.º 151/1976, 1º Suplemento, Série I de 1976-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-b-1976-232737), em vigor a partir de 1976-07-05.

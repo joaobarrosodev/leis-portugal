@@ -40,19 +40,21 @@ Estão isentos de contribuição industrial:
 
 19.º As associações de instrução, cultura, recreio, educação física ou desporto, com estatutos aprovados pela autoridade competente, relativamente à exploração directa de bilhares ou outros jogos, bufetes, restaurantes e serviços similares, utilizados apenas pelos sócios;
 
-20.º A venda ou revenda de tabaco nacional;
+20.º (Eliminado)
 
 21.º A actividade de pesquisas, feito o registo mineiro, salvo quando exercida por pessoas singulares ou colectivas que explorem a indústria de pesquisas;
 
 22.º Os exploradores de minas, pelos lucros correspondentes à produção de minérios e carvões para directa aplicação na metalurgia nacional, quando por eles fornecidos aos estabelecimentos metalúrgicos.
 
-23.º Os que exerçam directamente a pesca, embora com auxílio de familiares, mas sem intervenção de capital estranho;
+23.º Os que exerçam directamente a pesca, embora com auxílio de familiares ou em regime de companha, mas sem intervenção de capital estranho;
 
 24.º As explorações apícolas;
 
-25.º Os rendimentos de natureza comercial ou industrial que constituam matéria colectável do imposto sobre a indústria agrícola.
+25.º Os rendimentos sujeitos ao imposto sobre a indústria agrícola.
 
 § único. São excluídas da isenção a que se refere o n.º 16.º as concessionárias de produção térmica em centrais que utilizem combustíveis estrangeiros, com inobservância das condições fixadas no § único do artigo 67.º do Decreto-Lei n.º 43335, de 19 de Novembro de 1960.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 503-B/76 - Diário da República n.º 151/1976, 1º Suplemento, Série I de 1976-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-b-1976-232737), em vigor a partir de 1976-07-05.
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 375/74 - Diário do Governo n.º 193/1974, 1º Suplemento, Série I de 1974-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-1974-401755), em vigor a partir de 1974-08-25.
 

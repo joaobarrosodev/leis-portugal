@@ -1,3 +1,5 @@
 ###### Artigo 113.º
 
-O triplicado das declarações a que se referem os artigos 45.º e 47.º será logo remetido directamente à Direcção-Geral das Contribuições e Impostos, a qual, em face dos elementos de que dispuser ou puder obter, verificará a conformidade dos factos declarados, com vista ao correcto apuramento da matéria colectável, promovendo, se for caso disso, o exame à escrita do contribuinte.
+O duplicado das declarações a que se referem os artigos 45.º e 47.º acompanhado dos respectivos anexos e, bem asssim, dos documentes apresentados, serão remetidos directamente à Direcção-Geral das Contribuições e Impostos, a qual, em face dos elementos de que dispuser ou puder obter, verificará a conformidade dos factos declarados, com vista ao correcto apuramento da matéria colectável, promovendo, se for caso disso, o exame à escrita do contribuinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 503-B/76 - Diário da República n.º 151/1976, 1º Suplemento, Série I de 1976-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-b-1976-232737), em vigor a partir de 1976-07-05.

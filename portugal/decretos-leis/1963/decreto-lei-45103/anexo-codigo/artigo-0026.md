@@ -8,7 +8,7 @@ Consideram-se custos ou perdas imputáveis ao exercício os que, dentro de limit
 
 3.º Encargos de natureza financeira, entre os quais juros de capitais alheios empenhados na exploração, descontos, ágios, transferências, oscilações cambiais, gastos com operações de crédito, cobrança de dívidas e emissão de acções e obrigações, e prémios de reembolso;
 
-4.º Encargos de natureza administrativa, designadamente com remunerações, ajudas de custo, material de consumo corrente, transportes e comunicações, rendas, contencioso, e seguros com excepção dos de vida;
+4.º Encargos de natureza administrativa, designadamente com remunerações, ajudas de custo, pensões de reforma, complementos de pensões de reforma, material de consumo corrente, transportes e comunicações, rendas, contencioso e seguros, com excepção dos de vida constituídos facultativamente;
 
 5.º Encargos com análises, racionalização, investigação e consulta;
 
@@ -19,3 +19,5 @@ Consideram-se custos ou perdas imputáveis ao exercício os que, dentro de limit
 8.º Provisões;
 
 9.º Indemnizações resultantes de eventos cujo risco não seja segurável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 503-B/76 - Diário da República n.º 151/1976, 1º Suplemento, Série I de 1976-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-b-1976-232737), em vigor a partir de 1976-07-05.

@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1974-01-05 | Decreto-Lei n.º 718/73 |
 | 1974-08-25 | Decreto-Lei n.º 375/74 |
 | 1975-08-06 | Decreto-Lei n.º 408-A/75 |
+| 1976-07-05 | Decreto-Lei n.º 503-B/76 |

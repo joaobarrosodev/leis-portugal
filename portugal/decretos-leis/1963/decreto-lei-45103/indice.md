@@ -112,8 +112,6 @@
 
 [Artigo 27.º](anexo-codigo/artigo-0027.md)
 
-[Artigo 28.º](anexo-codigo/artigo-0028.md)
-
 [Artigo 29.º](anexo-codigo/artigo-0029.md)
 
 [Artigo 30.º](anexo-codigo/artigo-0030.md)
@@ -232,7 +230,7 @@
 
 ### Capítulo V — Liquidação
 
-[Artigo 84.º — A competência para a liquidação da contribuição industrial pertence à repartição de finanças em que deva ser apresentada a declaração do contribuinte, nos termos dos artigos 45.º, 55.º ou 60.º](anexo-codigo/artigo-0084.md)
+[Artigo 84.º](anexo-codigo/artigo-0084.md)
 
 [Artigo 85.º](anexo-codigo/artigo-0085.md)
 
@@ -286,8 +284,6 @@
 
 [Artigo 108.º](anexo-codigo/artigo-0108.md)
 
-[Artigo 109.º](anexo-codigo/artigo-0109.md)
-
 ### Capítulo VII — Fiscalização
 
 [Artigo 110.º](anexo-codigo/artigo-0110.md)
@@ -313,8 +309,6 @@
 [Artigo 120.º](anexo-codigo/artigo-0120.md)
 
 [Artigo 120.º-A](anexo-codigo/artigo-0120-a.md)
-
-[Artigo 121.º](anexo-codigo/artigo-0121.md)
 
 [Artigo 122.º](anexo-codigo/artigo-0122.md)
 
@@ -364,7 +358,7 @@
 
 [Artigo 143.º](anexo-codigo/artigo-0143.md)
 
-[Artigo 144.º — Incorrem na multa de 20000$00 a 500000$00 os contribuintes do grupo A que não observarem na organização da sua escrita as disposições expressamente mencionadas no artigo 51.º](anexo-codigo/artigo-0144.md)
+[Artigo 144.º](anexo-codigo/artigo-0144.md)
 
 [Artigo 145.º](anexo-codigo/artigo-0145.md)
 
