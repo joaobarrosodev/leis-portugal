@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Atribuições)
+###### Artigo 5.º — (Atribuições)
 
 1 - O Centro exerce as atribuições que lhe são conferidas pelo artigo 76.º da Organização Tutelar de Menores dentro da área estabelecida na alínea b) do n.º 2 da [Portaria n.º 2/79](https://diariodarepublica.pt/dr/detalhe/portaria/2-1979-476538), de 3 de Janeiro.
 

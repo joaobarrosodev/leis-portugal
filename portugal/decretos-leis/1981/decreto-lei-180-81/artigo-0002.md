@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Natureza)
+###### Artigo 2.º — (Natureza)
 
 1 - O Centro é simultaneamente um estabelecimento tutelar de menores dependente do Ministério da Justiça e um estabelecimento de reabilitação social dependente da Secretaria Regional dos Assuntos Sociais da Região Autónoma da Madeira.
 

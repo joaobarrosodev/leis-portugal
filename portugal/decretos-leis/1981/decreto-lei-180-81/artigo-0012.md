@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Execução de medidas)
+###### Artigo 12.º — (Execução de medidas)
 
 1 - Quando o Tribunal de Menores do Funchal decretar as medidas previstas nas alíneas i) e l) do artigo 18.º da Organização Tutelar de Menores, o processo tutelar será enviado, a título devolutivo, directamente ao Centro, que promoverá a sua execução.
 

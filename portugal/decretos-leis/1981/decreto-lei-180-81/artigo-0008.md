@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Competência do director)
+###### Artigo 8.º — (Competência do director)
 
 Compete ao director:
 

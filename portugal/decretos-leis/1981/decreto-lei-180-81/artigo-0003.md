@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Dependência)
+###### Artigo 3.º — (Dependência)
 
 1 - O Centro está hierarquicamente dependente da Secretaria Regional dos Assuntos Sociais, a quem incumbe o provimento dos lugares do respectivo quadro.
 

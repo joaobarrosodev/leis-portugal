@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Participação do director em reuniões conjuntas e envio de informação técnica)
+###### Artigo 9.º — (Participação do director em reuniões conjuntas e envio de informação técnica)
 
 1 - O director do Centro pode ser convocado, através da Secretaria Regional dos Assuntos Sociais, para reuniões conjuntas de directores de estabelecimentos tutelares de menores ou destes e de funcionários dos serviços centrais da Direcção-Geral dos Serviços Tutelares de Menores.
 

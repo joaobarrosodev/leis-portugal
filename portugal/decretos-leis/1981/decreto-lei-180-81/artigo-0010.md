@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Conselho pedagógico)
+###### Artigo 10.º — (Conselho pedagógico)
 
 1 - O conselho pedagógico é constituído pelo director, pelo psicólogo, pelo médico e por mais dois elementos designados pelo prazo de dois anos pelo Secretário Regional dos Assuntos Sociais de entre técnicos de educação e assistência social especialmente qualificados.
 
