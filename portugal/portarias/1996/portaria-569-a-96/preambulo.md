@@ -80,7 +80,9 @@ ANEXO I
 
 2.º As cláusulas dos contratos celebrados ao abrigo da [Portaria n.º 809-E/94](https://diariodarepublica.pt/dr/detalhe/portaria/809-e-1994-617289), de 12 de Setembro, que contrariem o direito comunitário deverão ser alteradas nos termos do disposto na presente portaria.
 
-3.º A título excepcional para o presente ano, os processos de candidatura às ajudas previstas na secção I do capítulo IV da [Portaria n.º 809-E/94](https://diariodarepublica.pt/dr/detalhe/portaria/809-e-1994-617289), de 12 de Setembro, podem ser apresentados até 30 de Outubro e a celebração dos contratos entre os respectivos beneficiários e o IFADAP para efeitos da atribuição das ajudas pode ter lugar até 31 de Janeiro do próximo ano.
+3.º A título excepcional para o presente ano, os processos de candidatura às ajudas previstas na secção I do capítulo IV da [Portaria n.º 809-E/94](https://diariodarepublica.pt/dr/detalhe/portaria/809-e-1994-617289), de 12 de Setembro, podem ser apresentados até 30 de Outubro, a respectiva análise, aprovação pela Direcção-Geral do Desenvolvimento Rural e envio subsequente ao IFADAP até 28 de Fevereiro e a contratação das ajudas por este Instituto até 15 de Março de 1997.
+
+> Alterado pelo/a [Portaria n.º 117/97](https://diariodarepublica.pt/dr/detalhe/portaria/117-1997-507176), publicado em 1997-02-20.
 
 Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
 
