@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-10-08 | Decreto Regulamentar n.º 56/80 |
+| 1982-03-25 | leis-portugal (ato por identificar) |
