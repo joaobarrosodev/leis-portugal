@@ -1,0 +1,7 @@
+###### Artigo 10.º
+
+1 - O Conselho Nacional dos Serviços de Incêndios cessa funções na data da constituição do CCSNB agora criado.
+
+2 - A competência atribuída em leis e regulamentos ao Conselho Nacional dos Serviços de Incêndios transita para o CCSNB.
+
+> Aditado pelo/a [Lei n.º 10/79 - Diário da República n.º 66/1979, Série I de 1979-03-20](https://diariodarepublica.pt/dr/detalhe/lei/10-1979-383426), em vigor a partir de 1979-03-20

@@ -1,21 +1,29 @@
 ###### Artigo 2.º — Compete ao Conselho Coordenador do Serviço de Bombeiros:
 
-a) Apoiar o Governo na definição da política a desenvolver no sector;
+1 - O SNB fica a cargo do Conselho Coordenador do Serviço Nacional de Bombeiros (CCSNB), que funciona junto do Gabinete de Apoio às Autarquias Locais e que tem a seguinte composição:
 
-b) Promover a realização de estudos sobre o melhor ordenamento territorial dos meios de acção de combate a incêndios, propondo as medidas, designadamente de carácter legislativo, destinadas a corrigir assimetrias no domínio da instituição desses meios, permitindo racionalizar a sua implantação a nível regional e local;
+Presidente - director-geral do Gabinete de Apoio às Autarquias Locais;
 
-c) Promover a realização de acções globais de planeamento, coordenação e implementação de medidas que visem maior economia e uma utilização racional de esforços e de equipamentos de combate a incêndios e colaborar com as entidades responsáveis por outras formas de prestação de socorros também confiadas aos bombeiros;
+Vogais:
 
-d) Colaborar com outros departamentos governamentais em matéria relacionada com a acção dos bombeiros, incluindo participação na elaboração de estudos ou projectos de natureza legislativa que versem questões de segurança ou que impliquem riscos de incêndios;
+Inspector de incêndios de cada zona;
 
-e) Propor a distribuição da colecta cobrada pela Inspecção de Seguros, nos termos legalmente previstos, bem como de outras dotações próprias a inscrever no orçamento do Ministério da Administração Interna para apoio financeiro dos corpos de bombeiros;
+Um representante dos corpos de bombeiros voluntários de cada zona;
 
-f) Incentivar todas as formas de auxílio possível ao cabal exercício da missão dos corpos de bombeiros;
+Um representante dos corpos de bombeiros municipais;
 
-g) Promover a realização de concursos de fornecimento de material de combate a incêndios e correlativos;
+Um representante do conselho administrativo e técnico da Liga dos Bombeiros Portugueses;
 
-h) Fiscalizar a observância, pelos corpos de bombeiros, das leis e regulamentos e transmitir-lhes as instruções necessárias;
+Secretário - director dos serviços onde se inserem os serviços de apoio ao CCSNB ou seu substituto legal.
 
-i) Deliberar sobre os recursos que, nos termos da lei, lhe sejam apresentados em matéria disciplinar;
+2 - Os representantes dos corpos de bombeiros voluntários e municipais e o representante do conselho administrativo e técnico da Liga dos Bombeiros Portugueses são nomeados pelo Ministro da Administração Interna, sob proposta da Liga dos Bombeiros Portugueses, ouvidos os inspectores de incêndios.
 
-j) Exercer as demais atribuições que lhe forem confiadas pelas leis ou regulamentos.
+3 - O presidente do CCSNB tem voto de qualidade e o secretário não tem direito a voto.
+
+4 - Por despacho conjunto dos Ministros da Administração Interna e das Finanças e do Plano pode ser atribuída gratificação aos membros do CCSNB pelo exercício das respectivas funções, de reconhecido interesse público.
+
+5 - Os membros a quem não seja atribuída a gratificação referida no número anterior têm direito a senhas de presença, nos termos legalmente fixados para a função pública.
+
+6 - Os vogais que não residam em Lisboa têm também direito a abono de transporte e a ajudas de custo, estas calculadas pela categoria mais elevada da respectiva tabela.
+
+> Alterado pelo/a [Lei n.º 10/79 - Diário da República n.º 66/1979, Série I de 1979-03-20](https://diariodarepublica.pt/dr/detalhe/lei/10-1979-383426), em vigor a partir de 1979-03-20
