@@ -2,48 +2,68 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o](artigo-0001-o.md)
+[Artigo 1.º — Definições](artigo-0001.md)
 
-[Artigo 2o](artigo-0002-o.md)
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
-[Artigo 3o](artigo-0003-o.md)
+[Artigo 3.º — Condições de obtenção do certificado](artigo-0003.md)
 
-[Artigo 4o](artigo-0004-o.md)
+[Artigo 4.º — Objecto da protecção](artigo-0004.md)
 
-[Artigo 5o](artigo-0005-o.md)
+[Artigo 5.º — Efeitos do certificado](artigo-0005.md)
 
-[Artigo 6o](artigo-0006-o.md)
+[Artigo 6.º — Direito ao certificado](artigo-0006.md)
 
-[Artigo 7o](artigo-0007-o.md)
+[Artigo 7.º — Pedido de certificado](artigo-0007.md)
 
-[Artigo 8o](artigo-0008-o.md)
+[Artigo 8.º — Conteúdo do pedido de certificado](artigo-0008.md)
 
-[Artigo 9o](artigo-0009-o.md)
+[Artigo 9.º — Apresentação do pedido de certificado](artigo-0009.md)
 
-[Artigo 10o](artigo-0010-o.md)
+[Artigo 10.º — Concessão do certificado ou recusa do pedido de certificado](artigo-0010.md)
 
-[Artigo 11o](artigo-0011-o.md)
+[Artigo 11.º — Publicação](artigo-0011.md)
 
-[Artigo 12o](artigo-0012-o.md)
+[Artigo 12.º — Taxas anuais](artigo-0012.md)
 
-[Artigo 13o](artigo-0013-o.md)
+[Artigo 13.º — Período de validade do certificado](artigo-0013.md)
 
-[Artigo 14o](artigo-0014-o.md)
+[Artigo 14.º — Caducidade do certificado](artigo-0014.md)
 
-[Artigo 15o](artigo-0015-o.md)
+[Artigo 15.º — Nulidade do certificado](artigo-0015.md)
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 16.º — Divulgação da caducidade ou nulidade](artigo-0016.md)
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 17.º — Recurso](artigo-0017.md)
 
-[Artigo 18o](artigo-0018-o.md)
+[Artigo 18.º — Processo](artigo-0018.md)
 
-[Artigo 19o](artigo-0019-o.md)
+## DISPOSIÇÕES TRANSITÓRIAS
 
-[Artigo 20o](artigo-0020-o.md)
+[Artigo 19.º](artigo-0019.md)
 
-[Artigo 21o](artigo-0021-o.md)
+[Artigo 19.º-A — Disposições suplementares relativas ao alargamento da Comunidade](artigo-0019-a.md)
 
-[Artigo 22o](artigo-0022-o.md)
+[Artigo 20.º](artigo-0020.md)
 
-[Artigo 23o](artigo-0023-o.md)
+[Artigo 21.º](artigo-0021.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+## DISPOSIÇÃO FINAL
+
+[Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0001)) JO n.º C 114 de 8. 5. 1990, p. 10.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0002)) JO n.º C 19 de 28. 1. 1991, p. 94 e
+
+> JO n.º C 150 de 15. 6. 1992.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0003)) JO n.º C 69 de 18. 3. 1991, p. 22.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0004)) JO n.º 22 de 9. 12. 1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 89/341/CEE (JO n.º L 142 de 25. 5. 1989, p. 11).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0005)) JO n.º L 317 de 6. 11. 1981, p. 1. Directiva alterada pela Directiva 90/676/CEE (JO n.º L 373 de 31. 12. 1990, p. 15).

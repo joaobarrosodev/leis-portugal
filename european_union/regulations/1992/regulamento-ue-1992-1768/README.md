@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-07-02 | Regulamento (CEE) nº 1768/92 do Conselho, de 18 de Junho de 1992 |
+| 2004-05-01 | Acto de Adesão da Áustria, da Finlândia e da Suécia e mais 1 ato |

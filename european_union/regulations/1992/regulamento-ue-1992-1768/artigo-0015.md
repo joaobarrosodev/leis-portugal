@@ -1,8 +1,8 @@
-###### Artigo 15o
+###### Artigo 15.º — Nulidade do certificado
 
-Nulidade do certificado 1. O certificado será anulado:
+1. O certificado será anulado:
 
-a) Se tiver sido concedido contrariamente ao disposto no artigo 3o;
+a) Se tiver sido concedido contrariamente ao disposto no artigo 3.º;
 
 b) Se a patente de base tiver caducado antes do termo do seu período de validade legal;
 

@@ -1,16 +1,16 @@
-**Regulamento (CEE) nº 1768/92 do Conselho, de 18 de Junho de 1992, relativo à criação de um certificado complementar de protecção para os medicamentos** *Jornal Oficial nº L 182 de 02/07/1992 p. 0001 - 0005 Edição especial finlandesa: Capítulo 13 Fascículo 23 p. 0078 Edição especial sueca: Capítulo 13 Fascículo 23 p. 0078*
+de 18 de Junho de 1992
 
-REGULAMENTO (CEE) No 1768/92 DO CONSELHO de 18 de Junho de 1992 relativo à criação de um certificado complementar de protecção para os medicamentos
+relativo à criação de um certificado complementar de protecção para os medicamentos
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 100oA,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 100.ºA,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0003)),
 
 Considerando que a investigação no domínio farmacêutico contribui de forma decisiva para a melhoria contínua da saúde pública;
 

@@ -1,0 +1,3 @@
+###### Artigo 2.º — Âmbito de aplicação
+
+Os produtos protegidos por uma patente no território de um Estado-membro e sujeitos, enquanto medicamentos, antes da sua colocação no mercado, a um processo de autorização administrativa por força das Directivas 65/65/CEE ([^4^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0004)) ou 81/851/CEE ([^5^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0005)), podem ser objecto de um certificado, nas condições e segundo as regras previstas no presente regulamento.
