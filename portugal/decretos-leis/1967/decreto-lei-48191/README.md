@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1967-12-30 | Decreto-Lei n.º 48191 |
 | 1968-01-08 | Declaração |
+| 1968-12-08 | Decreto-Lei n.º 48725 |
