@@ -12,8 +12,10 @@
 
 [5.º — Despesas não elegíveis](5.md)
 
-[6.º — Natureza e cálculo dos incentivos a fundo perdido](artigo-0006.md)
+[Artigo 6.º — Natureza e cálculo dos incentivos a fundo perdido](artigo-0006.md)
 
 [7.º — Decisão](7.md)
 
 [8.º — Contrato de concessão de incentivos](8.md)
+
+[Assinatura](assinatura.md)
