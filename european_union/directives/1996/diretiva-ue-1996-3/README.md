@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-01-27 | Directiva 96/3/Euratom, CECA, CE da Comissão, de 26 de Janeiro de 1996 |
+| 2004-02-11 | leis-portugal (ato por identificar) |

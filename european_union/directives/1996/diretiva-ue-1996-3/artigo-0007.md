@@ -1,13 +1,5 @@
-###### Artigo 7º
+###### Artigo 7.º
 
 Os Estados-membros são os destinatários da presente directiva.
 
-Feito em Bruxelas, em 26 de Janeiro de 1996.
-
-Pela Comissão
-
-Martin BANGEMANN
-
-Membro da Comissão
-
-(1) JO nº L 175 de 19. 7. 1993, p. 1.
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004:PT:NOT)
