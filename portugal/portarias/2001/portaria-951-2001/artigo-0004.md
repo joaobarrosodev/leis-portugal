@@ -4,4 +4,6 @@
 
 2 - Retomando uma embarcação a actividade, cessa o pagamento do prémio de imobilização temporária atribuído ao armador e as compensações salariais aos respectivos tripulantes e trabalhadores de terra.
 
-3 - Caso os beneficiários do apoio retomem a actividade, devem proceder à devolução do prémio e compensação salarial relativos ao mês em causa, indevidamente recebidos pro rata temporis, ficando impedidos de apresentar nova candidatura.
+3 - Caso os beneficiários do apoio retomem a actividade, devem proceder à devolução do prémio e compensação salarial relativos ao mês em causa, indevidamente recebidos pro rata temporis.
+
+> Alterado pelo/a [Portaria n.º 1273/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1273-2001-603513), publicado em 2001-11-13.
