@@ -146,11 +146,11 @@
 
 [Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
 
-[Artigo 39.º — Conta poupança-reformados](anexo/artigo-0039.md)
+[Artigo 39.º — Contas poupança-reformados](anexo/artigo-0039.md)
 
 [Artigo 40.º — Contas poupança-emigrantes e outras](anexo/artigo-0040.md)
 
-[Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
+[Artigo 40.º-A — Depósitos de instituições de crédito não residentes](anexo/artigo-0040-a.md)
 
 ### Capítulo II — Das zonas francas
 
@@ -176,9 +176,11 @@
 
 [Artigo 48.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0048.md)
 
+[Artigo 48.º-A — Criação de empregos para jovens](anexo/artigo-0048-a.md)
+
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
-[Artigo 49.º-A — Benefícios fiscais em regime contratual](anexo/artigo-0049-a.md)
+[Artigo 49.º-A — Incentivos fiscais ao investimento de natureza contratual](anexo/artigo-0049-a.md)
 
 [Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
 
