@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 110-A/81
+
+Altera a tabela de vencimentos, gratificações e pensões dos funcionários e agentes da Administração Pública, da administração
+
+- Identificador: `pt:dre:466655:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1981-211733698)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1981/decreto-lei-110-a-81.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1981-05-14 | Decreto-Lei n.º 110-A/81 |
