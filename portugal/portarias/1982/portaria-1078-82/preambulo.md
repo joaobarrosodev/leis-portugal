@@ -38,7 +38,9 @@ Tribunal do Trabalho de Braga
 
 Secretaria judicial:
 
-Secção central e 4 secções de processos:
+Secção central e 3 secções de processos:
+
+> Alterado pelo/a [Portaria n.º 1140/82](https://diariodarepublica.pt/dr/detalhe/portaria/1140-1982-379335), publicado em 1982-12-11.
 
 Pessoal:
 
@@ -48,19 +50,21 @@ Cargos:
 
 Secretário judicial ... 1
 
-Escrivão de direito ... 4
+Escrivão de direito ... 3
 
-Escrivão-adjunto (ver nota a) ... 6
+Escrivão-adjunto (ver nota a) ... 5
 
-Oficial judicial ... 4
+Oficial judicial ... 3
 
-Escriturário judicial (ver nota a) ... 7
+Escriturário judicial (ver nota a) ... 5
 
-(nota a) Afecto ao serviço do ministério público:
+(nota a) Afecto ao serviço do Ministério Público:
 
-1 lugar de escrivão-adjunto.
+1 lugar de escrivão-adjunto;
 
 1 lugar de escriturário judicial.
+
+> Alterado pelo/a [Portaria n.º 1140/82](https://diariodarepublica.pt/dr/detalhe/portaria/1140-1982-379335), publicado em 1982-12-11.
 
 Tribunal de Cascais
 
@@ -117,6 +121,10 @@ Escrivão-adjunto (ver nota a) (ver nota b) ... 7
 Oficial judicial ... 4
 
 Escriturário judicial (ver nota a) (ver nota b) ... 9
+
+Oficial porteiro ... 1
+
+> Alterado pelo/a [Portaria n.º 1149/82](https://diariodarepublica.pt/dr/detalhe/portaria/1149-1982-379165), publicado em 1982-12-14.
 
 (nota a) Afecto ao serviço do ministério público:
 
