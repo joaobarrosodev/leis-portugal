@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1983-02-23 | Decreto-Lei n.º 101/83 |
 | 1983-05-30 | Decreto-Lei n.º 214/83 |
 | 1985-06-30 | Decreto-Lei n.º 198/85 |
+| 1987-06-03 | Decreto-Lei n.º 215/87 |

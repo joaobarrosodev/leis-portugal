@@ -170,9 +170,9 @@
 
 [Artigo 77.º — (Penas criminais)](estatuto-da-aposentacao/artigo-0077.md)
 
-[Artigo 78.º — (Incompatibilidades)](estatuto-da-aposentacao/artigo-0078.md)
+[Artigo 78.º — Incompatibilidades](estatuto-da-aposentacao/artigo-0078.md)
 
-[Artigo 79.º — (Exercício de funções publicas por aposentados)](estatuto-da-aposentacao/artigo-0079.md)
+[Artigo 79.º — Exercício de funções publicas por aposentados](estatuto-da-aposentacao/artigo-0079.md)
 
 [Artigo 80.º — (Nova aposentação)](estatuto-da-aposentacao/artigo-0080.md)
 
