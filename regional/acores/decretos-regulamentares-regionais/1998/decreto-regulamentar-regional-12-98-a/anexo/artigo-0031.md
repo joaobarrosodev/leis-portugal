@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Definição e competências
 
-1 - A DRH é o órgão de estudo, coordenação, fiscalização e execução das acções de habitação de acordo com os objectivos do Governo Regional e em íntima colaboração com as autarquias locais, instituições de utilidade pública e entidades particulares ou cooperativas, na perspectiva da criação de condições de melhor habitabilidade para as populações.
+1 - A DRH é o serviço de estudo, coordenação, fiscalização e execução das acções de habitação de acordo com os objectivos do Governo Regional e em íntima colaboração com as autarquias locais, instituições de utilidade pública e entidades particulares ou cooperativas, na perspectiva da criação de condições de melhor habitabilidade para as populações.
 
 2 - Compete à DRH, designadamente:
 
@@ -35,3 +35,5 @@ o) Promover, de harmonia com outros serviços, o estudo da legislação em maté
 p) Proceder ao lançamento e à execução das diligências necessárias à consecução das medidas através das quais se implanta e realiza a política habitacional.
 
 3 - O director regional de Habitação tem competência delegada para outorgar, em nome da Região Autónoma dos Açores, em todos os contratos que, de algum modo, respeitem ao serviço em causa, podendo ser substituído no exercício dessa competência delegada, nas suas faltas e impedimentos, pelo seu substituto legal ou por qualquer outro director regional ou equiparado da SRHE, para o efeito designado por despacho do Secretário Regional.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

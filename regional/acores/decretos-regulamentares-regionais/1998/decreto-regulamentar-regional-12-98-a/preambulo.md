@@ -16,4 +16,4 @@ Foram ouvidas as associações sindicais, de acordo com o Decreto-Lei n.º 45-A/
 
 Assim, o Governo Regional decreta, nos termos da primeira parte da alínea b) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 5 do artigo 231.º da Constituição, o seguinte:
 
-> Nota: [Artigo 8.º, Decreto Regulamentar Regional n.º 4/2011/A - Diário da República n.º 21/2011, Série I de 2011-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2011-280199) O presente diploma encontra-se revogado na parte que se refere à orgânica e ao quadro do pessoal dirigente, de direcção específica e de chefia por ele aprovados.
+> Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

@@ -8,7 +8,7 @@ b) Proceder ao serviço de arquivo geral da SRHE;
 
 c) Dirigir e superintender o pessoal auxiliar dependente do SDCF;
 
-d) Assegurar o registo, classificação, expediente, arquivo e controlo da documentação do Gabinete do Secretário Regional e dos órgãos dele dependentes;
+d) Assegurar o registo, classificação, expediente, arquivo e controlo da documentação do Gabinete do Secretário Regional e dos órgãos e serviços dele dependentes;
 
 e) Dar apoio administrativo aos diversos sectores, designadamente em matéria de dactilografia e reprografia;
 
@@ -22,4 +22,6 @@ i) Praticar e assegurar tudo o mais que se torne necessário ao apetrechamento d
 
 j) Executar as demais tarefas que lhe forem superiormente cometidas.
 
-2 - A RSA é dirigida por um chefe de repartição, a quem cabe dirigir e coordenar as actividades da RSA e a ligação funcional dos serviços administrativos das delegações de ilha.
+2 - A RSA é dirigida por um chefe de repartição, a quem cabe dirigir e coordenar as actividades da RSA e a ligação funcional aos serviços administrativos das delegações de ilha.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

@@ -14,6 +14,8 @@ e) Apresentar sugestões quanto à política a seguir com o pessoal, com acçõe
 
 f) Propor medidas tendentes ao aumento da qualidade e produtividade do trabalho e assegurar o respectivo controlo e execução;
 
-g) Verificar a assiduidade do pessoal, dando dela conta aos respectivos superiores hierárquicos e à Secção de Vencimentos;
+g) Verificar a assiduidade do pessoal, dando dela conta aos respectivos superiores hierárquicos e à Secção de Contabilidade e Vencimentos;
 
 h) Executar as demais tarefas que lhe forem superiormente cometidas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

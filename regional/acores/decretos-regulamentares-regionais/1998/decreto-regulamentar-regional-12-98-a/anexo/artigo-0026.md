@@ -16,10 +16,12 @@ e) Promover, em especial por meio de cursos, conferências, congressos e outras 
 
 f) Proceder ao estudo e observação do comportamento de obras com vista a informar acerca das suas condições de segurança e durabilidade;
 
-g) Assegurar o contacto estreito com as empresas ligadas à construção civil e produção de materiais, propondo medidas de apoio, de fomento na aplicação de materiais regionais e equipamento e de aumento da produtividade, nomeadamente através da normalização, modulação e racionalização de elementos construtivos;
+g) Assegurar o contacto estreito com as empresas ligadas à construção civil e produção de materiais, propondo medidas de apoio, de fomento na aplicação de materiais regionais e equipamento adequado e de aumento da produtividade, nomeadamente através da normalização, modulação e racionalização de elementos construtivos;
 
 h) Colaborar com as entidades oficiais competentes na concessão de homologações de materiais e de elementos e processos de construção na Região e contribuir para o controlo de qualidade da produção;
 
 i) Apoiar as entidades regionais competentes nas acções de fiscalização à indústria de construção civil, através de estudos e ensaios dos materiais de construção produzidos e comercializados na Região.
 
 3 - As actividades do LREC decorrem segundo um programa anual a aprovar pelo Secretário Regional, devendo ser objecto de revisões trimestrais.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

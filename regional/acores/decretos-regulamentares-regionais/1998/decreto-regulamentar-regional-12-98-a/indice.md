@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Orgânica da Secretaria Regional da Habitação e Equipamentos
 
 ### Capítulo I — Natureza e atribuições
@@ -192,7 +194,7 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 75.º — Equipas de projecto](anexo/artigo-0075.md)
+[Artigo 75.º — Equipas de projecto e grupos de trabalho](anexo/artigo-0075.md)
 
 [Artigo 76.º — Transição de pessoal](anexo/artigo-0076.md)
 
