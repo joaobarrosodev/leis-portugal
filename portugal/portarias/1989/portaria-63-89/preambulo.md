@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades denominadas «Herdade do Furadouro», «Herdade do Ratinho», «Godinha», «Courelas da Capela», «Courela n.º 3», «Courela n.º 4», «Courela n.º 6», «Herdade da Briosa» e «Castelos», situadas na freguesia de Ciladas de São Romão, concelho de Vila Viçosa, com uma área total de 769 ha, constantes da planta anexa a este diploma.
 
-2.º Nesta área é concedida à ASTECA - Associação de Tiro e Caça a exploração de uma zona de caça associativa (processo n.º 32 da Direcção-Geral das Florestas), por um período de seis anos.
+2.º Nesta área é concedida à ASTECA - Associação de Tiro e Caça a exploração de uma zona associativa (processo n.º 32 da Direcção-Geral das Florestas), por um período de 12 anos.
+
+> Alterado pelo/a [Portaria n.º 1003/92](https://diariodarepublica.pt/dr/detalhe/portaria/1003-1992-221163), publicado em 1992-10-22.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os membros da ASTECA - Associação de Tiro e Caça, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
