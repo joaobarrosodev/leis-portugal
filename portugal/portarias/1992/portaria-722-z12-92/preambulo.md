@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Mões e Moledo, município de Castro Daire, com uma área de 2000 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Mões e Moledo, município de Castro Daire, com a área de 1997 ha.
+
+> Alterado pelo/a [Portaria n.º 633/97](https://diariodarepublica.pt/dr/detalhe/portaria/633-1997-204192), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 633/97](https://diariodarepublica.pt/dr/detalhe/portaria/633-1997-204192), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca de Mões (registo na Direcção-Geral das Florestas n.º 2.974.91), com sede em Mões, Castro Daire, a zona de caça associativa de Mões (processo n.º 1235 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02380239.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41284128.pdf)
