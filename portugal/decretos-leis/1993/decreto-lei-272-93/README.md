@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-08-04 | Decreto-Lei n.º 272/93 |
+| 1996-09-03 | leis-portugal (ato por identificar) |
