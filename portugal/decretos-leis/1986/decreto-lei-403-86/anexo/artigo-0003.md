@@ -24,7 +24,7 @@ j) A deliberação de amortização, conversão e remissão de acções;
 
 l) A emissão de obrigações e a respectiva autorização;
 
-m) A designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização das sociedades;
+m) A designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização das sociedades, bem como do secretário da sociedade;
 
 n) A prestação de contas das sociedades anónimas, em comandita por acções, bem como das sociedades por quotas e em nome colectivo, quando houver lugar a depósito, e de contas consolidadas das sociedades obrigadas a prestá-las;
 
@@ -41,6 +41,10 @@ s) O encerramento da liquidação ou o regresso à actividade da sociedade;
 t) A deliberação de manutenção do domínio total de uma sociedade por outra, em relação de grupo, bem como o termo dessa situação;
 
 u) O contrato de subordinação, suas modificações e seu termo.
+
+v) A cessação da existência do conselho fiscal e a introdução do fiscal único.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08
 
