@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Santa Maria, São Pedro e Gaeiras, município de Óbidos, com uma área de 1998,40 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Santa Maria, São Pedro e Gaeiras, município de Óbidos, com a área de 1208,50 ha.
+
+> Alterado pelo/a [Portaria n.º 933/97](https://diariodarepublica.pt/dr/detalhe/portaria/933-1997-650333), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 933/97](https://diariodarepublica.pt/dr/detalhe/portaria/933-1997-650333), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores do município de Óbidos (registo na Direcção-Geral das Florestas n.º 3.378.88) e Clube de Caçadores das Gaeiras (registo na Direcção-Geral das Florestas n.º 3.306.88), com sede na Rua Principal, 75, Gaeiras, Óbidos, a zona de caça associativa da freguesia de Santa Maria e parte das freguesias de Gaeiras e São Pedro (processo n.º 948 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 1 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00510052.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48804881.pdf)
