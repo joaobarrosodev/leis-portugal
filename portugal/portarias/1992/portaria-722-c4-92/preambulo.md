@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Castanheira, município de Mogadouro, com uma área de 1556 ha.
 
-2.º Pelo presente diploma é concessionada, pelo período de nove anos, à Associação de Caçadores de Castanheira (registo na Direcção-Geral das Florestas n.º 1.1076.92), com sede em Castanheira, Mogadouro, a zona de caça associativa de Castanheira (processo n.º 1072 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada até 15 de Julho de 2004, à Associação de Caçadores de Castanheira (registo na Direcção-Geral n.º 1.1076.92), com sede em Castanheira, Mogadouro, a zona de caça associativa de Castanheira (processo n.º 1072-DGF).
+
+> Alterado pelo/a [Portaria n.º 511/2001](https://diariodarepublica.pt/dr/detalhe/portaria/511-2001-344193), publicado em 2001-05-19.
 
 3.º A Associação de Caçadores de Castanheira, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
