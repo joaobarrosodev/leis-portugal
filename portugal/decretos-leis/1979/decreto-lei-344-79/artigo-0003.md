@@ -1,6 +1,6 @@
-###### ARTIGO 3.º — (Regime jurídico das habitações)
+###### Artigo 3.º — (Regime jurídico das habitações)
 
-1 - As habitações construídas ao abrigo de contratos de desenvolvimento são consideradas casas de renda limitada, sujeitas ao regime do [Decreto-Lei n.º 608/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/608-1973-621756), de 14 de Novembro, e demais legislação aplicável, salvo no que respeita à atribuição das habitações em primeira transmissão, que se fará, independentemente de concurso, por comercialização directa.
+1 - As habitações construídas ao abrigo de contratos de desenvolvimento são consideradas casas de renda limitada, sujeitas ao regime do Decreto-Lei n.º 608/75, de 14 de Novembro, e demais legislação aplicável, salvo no que respeita à atribuição das habitações em primeira transmissão, que se fará, independentemente de concurso, por comercialização directa, e no que respeita aos custos, em que se observará o disposto no n.º 1 do artigo 10.º, com a redacção dada pelo presente diploma.
 
 2 - As habitações destinam-se a venda quer para aquisição de casa própria, quer para arrendamento, nos termos da legislação referida no número anterior.
 
@@ -13,3 +13,5 @@ O FFH poderá, porém, afectar as mesmas habitações aos regimes legais previst
 5 - Para efeitos do artigo 15.º do [Decreto-Lei n.º 608/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/608-1973-621756), é documento bastante o certificado emitido pelo FFH de onde conste a natureza de renda limitada da habitação objecto de registo.
 
 6 - O mesmo documento certificará, para todos os efeitos previstos no presente diploma, a natureza da renda limitada das habitações a que se refere o n.º 1.
+
+> Alterado pelo/a [Decreto-Lei n.º 14/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1981-389871), publicado em 1981-01-27.

@@ -1,10 +1,10 @@
-###### ARTIGO 11.º — (Revisão de preços)
+###### Artigo 11.º — (Revisão de preços)
 
 1 - À revisão de preços prevista no artigo anterior aplica-se o disposto no [Decreto-Lei n.º 273-B/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-b-1975-626600), com as adaptações seguintes.
 
 2 - Os custos de construção para edifícios e infra-estruturas serão revistos através das fórmulas acordadas no contrato a partir dos índices oficiais referentes a mão-de-obra e aos materiais que representam mais de 1% dos custos referidos.
 
-3 - Os índices base serão os do mês em que se verifique o acordo sobre o valor de venda inicial.
+3 - Os índices de base reportam-se ao mês anterior ao da publicação da portaria de custos, com base na qual foram calculados os valores iniciais.
 
 4 - O valor de venda inicial será revisto a partir dos cálculos efectuados para as revisões do custo de construção e do custo das infra-estruturas urbanísticas, segundo a seguinte fórmula:
 
@@ -25,3 +25,5 @@ t(índice f) = Percentagem do valor atribuído ao terreno relativamente ao custo
 e(índice v) = Percentagem de outros encargos indirectos revisíveis relativamente ao custo da construção;
 
 e(índice f) = Percentagem de outros encargos indirectos não revisíveis relativamente ao custo da construção.
+
+> Alterado pelo/a [Decreto-Lei n.º 14/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1981-389871), publicado em 1981-01-27.
