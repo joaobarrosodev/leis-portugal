@@ -1,0 +1,7 @@
+###### Artigo 4.º
+
+1. Os Estados-Membros devem determinar que as substâncias indesejáveis enumeradas no anexo I da presente directiva só podem ser toleradas nos produtos destinados à alimentação animal nas condições previstas no mesmo anexo.
+
+2. A fim de reduzir ou eliminar as fontes de substâncias indesejáveis nos produtos destinados à alimentação animal, os Estados-Membros efectuam, em cooperação com os operadores económicos, investigações destinadas a determinar as fontes de substâncias indesejáveis, nos casos em que os limites máximos sejam ultrapassados e em que seja detectado um aumento dos teores dessas substâncias, tendo em conta os teores de base. Para uma abordagem uniforme em caso de aumento dos teores, pode ser necessário fixar limiares de intervenção para além dos quais se procederia a essas análises. Esses limiares podem ser estabelecidos no anexo II da presente directiva.
+
+Os Estados-Membros comunicam à Comissão e aos outros Estados-Membros todas as informações relevantes e as investigações sobre as fontes, bem como as medidas tomadas para reduzir ou eliminar o teor de substâncias indesejáveis. Essas informações são comunicadas no quadro do relatório anual a enviar à Comissão nos termos do artigo 22.o da Directiva 95/53/CE, excepto se essas informações assumirem uma importância imediata para os restantes Estados-Membros. Nesse caso, as informações devem ser enviadas imediatamente.
