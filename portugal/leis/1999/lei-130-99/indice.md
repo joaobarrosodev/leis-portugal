@@ -148,6 +148,12 @@
 
 [Artigo 71.º](artigo-0071.md)
 
+### Capítulo IV — Republicação
+
+[Artigo 72.º](artigo-0072.md)
+
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO POLÍTICO-ADMINISTRATIVO DA REGIÃO AUTÓNOMA DA MADEIRA
 
 ## Título I — Princípios fundamentais
