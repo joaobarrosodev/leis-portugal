@@ -344,6 +344,12 @@
 
 [Artigo 129.º — Recibo de entrega e devolução de letras](anexo/artigo-0129.md)
 
+[Artigo 129.º-A — Estabelecimento bancário](anexo/artigo-0129-a.md)
+
+[Artigo 129.º-B — Notificações a efectuar pelos estabelecimentos bancários](anexo/artigo-0129-b.md)
+
+[Artigo 129.º-C — Urgência](anexo/artigo-0129-c.md)
+
 [Artigo 130.º — Protesto de outros títulos](anexo/artigo-0130.md)
 
 #### Secção IV — Averbamentos

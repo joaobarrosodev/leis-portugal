@@ -18,4 +18,6 @@ f) Assinatura das pessoas notificadas que tenham comparecido, ou declaração de
 
 3 - Os declarantes podem requerer pública-forma do instrumento de protesto, sendo igual faculdade conferida aos notificados que tenham declarado verbalmente as razões da falta de aceite ou de pagamento.
 
-4 - O instrumento de protesto deve ser expedido mediante o preenchimento de impresso de modelo aprovado.
+4 - O instrumento de protesto deve ser expedido mediante o preenchimento de impresso de modelo aprovado por despacho do director-geral dos Registos e do Notariado, podendo ser submetido a tratamento informático, mediante despacho da mesma entidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 380/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1998-217323), em vigor a partir de 1998-12-02
