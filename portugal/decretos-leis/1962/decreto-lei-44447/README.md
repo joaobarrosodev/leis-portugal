@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-07-04 | Decreto-Lei n.º 44447 |
+| 1987-01-31 | Decreto-Lei n.º 37/87 |

@@ -84,9 +84,9 @@ Art. 11.º A formação destina-se a enquadrar administrativamente, e para efeit
 
 Art. 12.º As companhias móveis de polícia são unidades de polícia especialmente instruídas para a manutenção da ordem pública e destinadas a acorrer ràpidamente a qualquer local onde for julgada necessária a sua presença.
 
-Art. 13.º A escola prática de polícia destina-se a instruir os novos agentes alistados e organizar cursos e exames para promoção ou especialização dos agentes policiais.
+Art. 13.º - (Revogado.)
 
-Deverá ainda servir de centro experimental e orientador da instrução da corporação.
+> Alterado pelo/a [Decreto-Lei n.º 37/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1987-663327), publicado em 1987-01-26.
 
 Art. 14.º Os cargos de chefes das 2.ª e 3.ª Repartições serão providos nos termos do artigo 57.º do [Decreto-Lei n.º 39497](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39497-1953-650349), de 31 de Dezembro de 1953, na redacção dada pelo [Decreto-Lei n.º 43757](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43757-1961-171348), de 29 de Junho de 1961, competindo-lhes o vencimento da letra F.
 
