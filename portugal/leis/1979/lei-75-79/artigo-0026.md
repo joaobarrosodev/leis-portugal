@@ -1,4 +1,4 @@
-###### ARTIGO 26.º — (Emissão da resposta)
+###### Artigo 26.º — (Emissão da resposta)
 
 1 - A emissão da resposta será feita até setenta e duas horas a contar da comunicação ao interessado.
 

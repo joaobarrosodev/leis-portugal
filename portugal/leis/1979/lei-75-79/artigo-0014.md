@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Conselho de redacção)
+###### Artigo 14.º — (Conselho de redacção)
 
 1 - Nos serviços de informação da empresa pública concessionária de radiotelevisão com mais de cinco jornalistas profissionais serão constituídos conselhos de redacção compostos por número ímpar de elementos eleitos de entre si por todos os jornalistas profissionais ao serviço da respectiva entidade.
 

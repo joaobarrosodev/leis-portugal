@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — (Responsabilidade criminal)
+###### Artigo 29.º — (Responsabilidade criminal)
 
 1 - Os actos ou comportamentos lesivos de interesse jurídico penalmente protegido perpetrados através da radiotelevisão serão punidos nos termos dos crimes de abuso de liberdade de imprensa.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Publicidade)
+###### Artigo 11.º — (Publicidade)
 
 1 - É permitida a publicidade na radiotelevisão, com duração não superior a oito minutos por cada hora de emissão e por canal.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Restrições à publicidade)
+###### Artigo 12.º — (Restrições à publicidade)
 
 É proibida a publicidade:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Órgãos de programação)
+###### Artigo 13.º — (Órgãos de programação)
 
 1 - A responsabilidade da programação da radiotelevisão é da competência de uma direcção de programas.
 

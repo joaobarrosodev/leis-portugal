@@ -1,4 +1,4 @@
-###### ARTIGO 30.º — (Exercício ilegal da actividade de radiotelevisão)
+###### Artigo 30.º — (Exercício ilegal da actividade de radiotelevisão)
 
 1 - O exercício ilegal da actividade de radiotelevisão determina o encerramento da estação emissora e das respectivas instalações e sujeita os responsáveis à pena de prisão maior de dois a oito anos e à multa de 1000000$00 a 50000000$00.
 

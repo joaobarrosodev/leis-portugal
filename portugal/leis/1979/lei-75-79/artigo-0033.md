@@ -1,4 +1,4 @@
-###### ARTIGO 33.º — (Suspensão do exercício de direito de antena)
+###### Artigo 33.º — (Suspensão do exercício de direito de antena)
 
 1 - Todo aquele que no exercício do seu direito de antena infrinja o disposto no artigo 7.º será, consoante a gravidade da infracção, punido com a suspensão do exercício do mesmo direito por período de um a doze meses, com um mínimo de seis meses em caso de reincidência, sem prejuízo de outras sanções previstas na lei.
 

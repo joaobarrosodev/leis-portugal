@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Programas interditos)
+###### Artigo 7.º — (Programas interditos)
 
 É proibida a transmissão de programas ou mensagens que:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Reserva de tempo de antena)
+###### Artigo 20.º — (Reserva de tempo de antena)
 
 1 - Os titulares do direito de antena solicitarão a reserva do tempo de antena a que tenham direito até quinze dias antes da emissão, devendo a respectiva gravação ser efectuada ou os materiais pré-gravados entregues até setenta e duas horas antes da emissão do programa.
 

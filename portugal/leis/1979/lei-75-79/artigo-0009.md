@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Identificação dos programas transmitidos)
+###### Artigo 9.º — (Identificação dos programas transmitidos)
 
 1 - Os programas incluirão a indicação do título e do nome do responsável, bem como as fichas artística e técnica.
 

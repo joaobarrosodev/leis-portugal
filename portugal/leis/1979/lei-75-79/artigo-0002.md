@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Titularidade e natureza)
+###### Artigo 2.º — (Titularidade e natureza)
 
 1 - A radiotelevisão só pode ser objecto de propriedade do Estado.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Fins da radiotelevisão)
+###### Artigo 3.º — (Fins da radiotelevisão)
 
 1 - São fins da radiotelevisão:
 

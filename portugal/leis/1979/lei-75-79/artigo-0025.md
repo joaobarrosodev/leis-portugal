@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — (Decisão sobre a transmissão da resposta)
+###### Artigo 25.º — (Decisão sobre a transmissão da resposta)
 
 1 - A radiotelevisão decidirá sobre a transmissão da resposta no prazo de setenta e duas horas a contar da recepção da carta em que tiver sido formalizado o pedido e comunicará ao interessado a respectiva decisão nas quarenta e oito horas seguintes.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 35.º — (Desobediência qualificada)
+###### Artigo 35.º — (Desobediência qualificada)
 
 Constituem crime de desobediência qualificada:
 

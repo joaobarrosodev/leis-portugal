@@ -1,4 +1,4 @@
-###### ARTIGO 47.º — (Exercido do direito de greve
+###### Artigo 47.º — (Exercido do direito de greve
 
 pelos trabalhadores da radiotelevisão)
 

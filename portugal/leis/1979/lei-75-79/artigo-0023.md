@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — (Diligências prévias)
+###### Artigo 23.º — (Diligências prévias)
 
 1 - O titular do direito de resposta ou quem legitimamente o represente para o efeito do seu exercício poderá exigir visionamento do material da emissão em causa e solicitar da empresa pública de radiotelevisão cabal esclarecimento sobre se o conteúdo da mesma se lhe refere ou ainda sobre o seu preciso entendimento e significado.
 

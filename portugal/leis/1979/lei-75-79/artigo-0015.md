@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Jornalistas e equiparados)
+###### Artigo 15.º — (Jornalistas e equiparados)
 
 1 - Os jornalistas dos serviços de informação da radiotelevisão ficam sujeitos ao disposto na Lei de Imprensa e demais legislação aplicável aos jornalistas profissionais, com as necessárias adaptações.
 

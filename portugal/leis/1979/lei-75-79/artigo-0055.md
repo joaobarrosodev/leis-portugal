@@ -1,4 +1,4 @@
-###### ARTIGO 55.º — (Entrada em vigor)
+###### Artigo 55.º — (Entrada em vigor)
 
 O presente diploma entra em vigor decorridos sessenta dias a contar da data da sua publicação.
 

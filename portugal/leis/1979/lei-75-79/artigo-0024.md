@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Exercício e conteúdo do direito de resposta)
+###### Artigo 24.º — (Exercício e conteúdo do direito de resposta)
 
 1 - O direito de resposta deverá ser exercido pelo seu directo titular, pelo respectivo representante legal, ou ainda pelos seus herdeiros ou cônjuge sobrevivo, nos vinte dias seguintes ao da emissão.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Direito de antena)
+###### Artigo 17.º — (Direito de antena)
 
 1 - Aos partidos políticos e às organizações sindicais, profissionais e patronais será garantido o direito a tempo de antena na radiotelevisão, nos termos da Constituição da República e da presente lei.
 

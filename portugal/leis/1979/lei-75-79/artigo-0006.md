@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Orientação geral da programação)
+###### Artigo 6.º — (Orientação geral da programação)
 
 1 - Compete exclusivamente à empresa pública concessionária da actividade de radiotelevisão definir a programação que, dentro dos limitei da lei, tenha por adequada à realização dos seus objectivos estatutários.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 36.º — (Violação da liberdade de exercício da actividade de radiotelevisão)
+###### Artigo 36.º — (Violação da liberdade de exercício da actividade de radiotelevisão)
 
 1 - Quem ofender qualquer dos direitos, liberdades ou garantias consagrados na presente lei será condenado na pena de multa de 50000$00 a 500000$00.
 
