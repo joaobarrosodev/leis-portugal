@@ -312,6 +312,8 @@
 
 [Artigo 120.º](anexo-codigo/artigo-0120.md)
 
+[Artigo 120.º-A](anexo-codigo/artigo-0120-a.md)
+
 [Artigo 121.º](anexo-codigo/artigo-0121.md)
 
 [Artigo 122.º](anexo-codigo/artigo-0122.md)
@@ -360,7 +362,7 @@
 
 [Artigo 142.º](anexo-codigo/artigo-0142.md)
 
-[Artigo 143.º — As infracções dos artigos 116.º a 118.º e a falta das comunicações ou informações a que aludem os artigos 119.º, 125.º e 126.º, bem como as omissões ou inexactidões nelas praticadas, serão punidas com multa de 100$00 a 10000$00, salvo sendo cometidas por funcionários públicos, aos quais será aplicável o disposto no artigo 148.º](anexo-codigo/artigo-0143.md)
+[Artigo 143.º](anexo-codigo/artigo-0143.md)
 
 [Artigo 144.º — Incorrem na multa de 20000$00 a 500000$00 os contribuintes do grupo A que não observarem na organização da sua escrita as disposições expressamente mencionadas no artigo 51.º](anexo-codigo/artigo-0144.md)
 
