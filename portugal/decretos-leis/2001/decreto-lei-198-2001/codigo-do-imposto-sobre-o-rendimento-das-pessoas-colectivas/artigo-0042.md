@@ -22,7 +22,9 @@ i) As despesas com combustíveis na parte em que o sujeito passivo não faça pr
 
 j) Os juros e outras formas de remuneração de suprimentos e empréstimos feitos pelos sócios à sociedade, na parte em que excedam o valor correspondente à taxa de referência Euribor a 12 meses do dia da constituição da dívida ou outra taxa definida por portaria do Ministro das Finanças que utilize aquela taxa como indexante.
 
-2 - (Eliminada.)
+2 - Tratando-se de sociedades de profissionais sujeitas ao regime de transparência fiscal, para efeitos de dedução dos correspondentes encargos, poderá ser fixado por portaria do Ministro das Finanças o número máximo de veículos e o respectivo valor.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, 1º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
