@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-02-07 | Portaria n.º 58-B/98 |
 | 1998-04-16 | Portaria n.º 238-C/98 |
 | 1999-08-05 | Portaria n.º 604-C/99 |
+| 1999-08-19 | Portaria n.º 669-B/99 |
