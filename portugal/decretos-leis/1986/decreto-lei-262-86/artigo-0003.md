@@ -8,7 +8,7 @@ b) A Lei de 11 de Abril de 1901;
 
 c) O Decreto n.º 1645, de 15 de Junho de 1915;
 
-d) O Decreto-Lei n.º 49831, de 15 de Novembro de 1969;
+d) O Decreto-Lei n.º 49381, de 15 de Novembro de 1969;
 
 e) O Decreto-Lei n.º 1/71, de 6 de Janeiro;
 
@@ -18,6 +18,8 @@ g) O Decreto-Lei n.º 154/72, de 10 de Maio;
 
 h) O Decreto-Lei n.º 598/73, de 8 de Novembro;
 
-i) O Decreto-Lei n.º 398/77, de 15 de Setembro.
+i) O Decreto-Lei n.º 389/77, de 15 de Setembro.
 
 2 - As disposições do Código das Sociedades Comerciais não revogam os preceitos de lei que consagram regimes especiais para certas sociedades.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

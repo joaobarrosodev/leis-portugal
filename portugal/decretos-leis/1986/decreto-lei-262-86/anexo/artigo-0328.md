@@ -1,4 +1,4 @@
-###### Artigo 328.º — (Limitações à transmissão de acções)
+###### Artigo 328.º — Limitações à transmissão de acções
 
 1 - O contrato de sociedade não pode excluir a transmissibilidade das acções nem limitá-la além do que a lei permitir.
 
@@ -6,7 +6,7 @@
 
 a) Subordinar a transmissão das acções nominativas ao consentimento da sociedade;
 
-b) Estabelecer um direito de preferência dos outros accionistas, no caso de alienação de acções nominativas;
+b) Estabelecer um direito de preferência dos outros accionistas e as condições do respectivo exercício, no caso de alienação de acções nominativas;
 
 c) Subordinar a transmissão de acções nominativas e a constituição de penhor ou usufruto sobre elas à existência de determinados requisitos, subjectivos ou objectivos, que estejam de acordo com o interesse social.
 
@@ -15,3 +15,5 @@ c) Subordinar a transmissão de acções nominativas e a constituição de penho
 4 - As cláusulas previstas neste artigo devem ser transcritas nos títulos das acções, sob pena de serem inoponíveis a adquirentes de boa fé.
 
 5 - As cláusulas previstas nas alíneas a) e c) do n.º 2 não podem ser invocadas em processo executivo ou de liquidação de patrimónios.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -1,14 +1,14 @@
-###### Artigo 59.º — (Acção de anulação)
+###### Artigo 59.º — Acção de anulação
 
 1 - A anulabilidade pode ser arguida pelo órgão de fiscalização ou por qualquer sócio que não tenha votado no sentido que fez vencimento nem posteriormente tenha aprovado a deliberação, expressa ou tacitamente.
 
-2 - O prazo para a proposição da acção de anulação é de 30 dias, contados a partir da data:
+2 - O prazo para a proposição da acção de anulação é de 30 dias contados a partir:
 
-a) Em que foi encerrada a assembleia geral;
+a) Da data em que foi encerrada a assembleia geral;
 
-b) Em que a deliberação se considera tomada, quando não o tenha sido em assembleia geral;
+b) Do 3.º dia subsequente à data do envio da acta da deliberação por voto escrito;
 
-c) Em que o sócio teve conhecimento da deliberação, se esta incidir sobre assunto que não constava do aviso convocatório.
+c) Da data em que o sócio teve conhecimento da deliberação, se esta incidir sobre assunto que não constava da convocatória.
 
 3 - Sendo uma assembleia geral interrompida por mais de quinze dias, a acção de anulação de deliberação anterior à interrupção pode ser proposta nos 30 dias seguintes àquele em que a deliberação foi tomada.
 
@@ -17,3 +17,5 @@ c) Em que o sócio teve conhecimento da deliberação, se esta incidir sobre ass
 5 - Embora a lei exija a assinatura da acta por todos os sócios, bastará, para o efeito do número anterior, que ela seja assinada por todos os sócios votantes no sentido que fez vencimento.
 
 6 - Tendo o voto sido secreto, considera-se que não votaram no sentido que fez vencimento apenas aqueles sócios que, na própria assembleia ou perante notário, nos cinco dias seguintes à assembleia tenham feito consignar que votaram contra a deliberação tomada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

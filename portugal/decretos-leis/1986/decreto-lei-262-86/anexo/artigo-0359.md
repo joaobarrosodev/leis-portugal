@@ -1,6 +1,6 @@
 ###### Artigo 359.º — (Atribuições e responsabilidade do representante comum)
 
-1 - O representante comum deve praticar, em nome de todos os obrigacionistas, os actos de gestão destinados à defesa dos interesses comuns destes, competindo-lhes nomeadamente:
+1 - O representante comum deve praticar, em nome de todos os obrigacionistas, os actos de gestão destinados à defesa dos interesses comuns destes, competindo-lhe nomeadamente:
 
 a) Representar o conjunto dos obrigacionistas nas suas relações com a sociedade;
 
@@ -21,3 +21,5 @@ f) Convocar a assembleia de obrigacionistas e assumir a respectiva presidência,
 4 - A assembleia de obrigacionistas pode aprovar um regulamento das funções de representante comum.
 
 5 - Não é permitido ao representante comum receber juros ou quaisquer importâncias devidas pela sociedade aos obrigacionistas, individualmente considerados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

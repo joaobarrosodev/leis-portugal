@@ -1,4 +1,4 @@
-###### Artigo 381.º — (Período de representação)
+###### Artigo 381.º — (Pedido de representação)
 
 1 - Se alguém solicitar representação de mais de cinco accionistas para votar em assembleia geral, deve observar-se o disposto nas alíneas e números seguintes:
 
@@ -19,5 +19,7 @@ c) O pedido de representação deve conter, pelo menos: a especificação da ass
 6 - O solicitante da representação deve enviar, à sua custa, ao accionista representado cópia da acta da assembleia.
 
 7 - Se não for observado o disposto nos números anteriores, um accionista não pode representar mais do que cinco outros.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

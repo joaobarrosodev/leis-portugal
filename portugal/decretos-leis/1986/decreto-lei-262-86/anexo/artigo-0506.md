@@ -16,4 +16,6 @@ d) Por denúncia de alguma das sociedades, nos termos do número seguinte, se o 
 
 4 - A denúncia por alguma das sociedades não pode ter lugar antes de o contrato ter vigorado cinco anos; deve ser autorizada por deliberação da assembleia geral, nos termos do n.º 2, é comunicada à outra sociedade, por carta registada, e só produz efeitos no fim do exercício seguinte.
 
-5 - A acção prevista no n.º 3, alínea d), é autorizada por deliberação tomada nos termos do n.º 2.
+5 -A denúncia prevista no n.º 3, alínea d), é autorizada por deliberação tomada nos termos do n.º 2.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

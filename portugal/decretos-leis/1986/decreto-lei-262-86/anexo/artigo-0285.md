@@ -1,4 +1,4 @@
-###### Artigo 285.º — (Realização das entradas)
+###### Artigo 285.º — Realização das entradas
 
 1 - O contrato de sociedade não pode diferir a realização das entradas em dinheiro por mais de cinco anos.
 
@@ -10,4 +10,4 @@
 
 5 - As perdas referidas no número anterior devem ser comunicadas, por carta registada, aos interessados; além disso, deve ser publicado anúncio donde constem, sem referência aos titulares, os números das acções perdidas a favor da sociedade e a data da perda.
 
-6 - O contrato de sociedade pode estabelecer ainda outras penalidades para o caso de mora do accionista.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -16,7 +16,7 @@
 
 a) Sobre a constituição da sociedade, nos precisos termos do projecto registado;
 
-b) Sobre as nomeações para os órgãos sociais.
+b) Sobre as designações para os órgãos sociais.
 
 8 - Com o voto unânime de todos os promotores e subscritores podem ser introduzidas alterações no projecto de contrato de sociedade.
 
@@ -25,3 +25,5 @@ b) Sobre as nomeações para os órgãos sociais.
 10 - No caso previsto no artigo 280.º, n.º 3, a deliberação ali referida deve fixar o montante do capital e o número das acções, em conformidade com as subscrições efectuadas.
 
 11 - A acta deve ser assinada pelos promotores e por todos os subscritores que tenham aprovado a constituição da sociedade.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

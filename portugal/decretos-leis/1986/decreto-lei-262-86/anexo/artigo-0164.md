@@ -8,4 +8,6 @@
 
 4 - É aplicável o disposto no artigo 163.º, n.º 4.
 
-5 - No caso de falecimento do liquidatário, aplica-se o disposto no artigo 163.º, n.º 5.
+5 - No caso de falecimento dos liquidatários, aplica-se o disposto no artigo 163.º, n.º 5.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -6,7 +6,7 @@
 
 3 - Os administradores devem ser convocados por escrito, com a antecedência adequada, salvo quando o contrato de sociedade preveja a reunião em datas prefixadas ou outra forma de convocação.
 
-4 - O conselho não pode deliberar sem que esteja presente a maioria dos seus membros.
+4 - O conselho não pode deliberar sem que esteja presente ou representada a maioria dos seus membros.
 
 5 - O contrato de sociedade pode permitir que qualquer administrador se faça representar numa reunião por outro administrador, mediante carta dirigida ao presidente, mas cada instrumento de representação não pode ser utilizado mais do que uma vez.
 
@@ -15,3 +15,5 @@
 7 - As deliberações são tomadas por maioria dos votos dos administradores presentes ou representados e dos que, caso o contrato de sociedade o permita, votem por correspondência.
 
 8 - De cada reunião deve ser lavrada acta no livro respectivo, assinada por todos os que nela tenham participado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

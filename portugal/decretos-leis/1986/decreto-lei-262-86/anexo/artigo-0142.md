@@ -1,8 +1,8 @@
-###### Artigo 142.º — (Casos de dissolução por sentença ou deliberação)
+###### Artigo 142.º — Causas de dissolução por sentença ou deliberação
 
 1 - Pode ser requerida a dissolução judicial da sociedade com fundamento em facto previsto na lei ou no contrato e ainda:
 
-a) Quando o número de sócios for inferior ao mínimo exigido por lei, excepto se um dos sócios restantes for o Estado ou entidade a ele equiparada por lei para esse feito;
+a) Quando, por período superior a um ano, o número de sócios for inferior ao mínimo exigido por lei, excepto se um dos sócios for o Estado ou entidade a ele equiparada por lei para esse efeito;
 
 b) Quando a actividade que constitui o objecto contratual se torne de facto impossível;
 
@@ -15,3 +15,5 @@ d) Quando a sociedade exerça de facto uma actividade não compreendida no objec
 3 - Nos casos previstos no n.º 1 podem os sócios, por maioria absoluta dos votos expressos na assembleia, dissolver a sociedade, com fundamento no facto ocorrido.
 
 4 - A deliberação prevista no número anterior pode ser tomada nos seis meses seguintes à ocorrência da causa de dissolução e, a partir dela ou da escritura exigida pelo artigo 145.º, n.º 1, considera-se a sociedade dissolvida, mas, se a deliberação for judicialmente impugnada, a dissolução ocorre na data do trânsito em julgado da sentença.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

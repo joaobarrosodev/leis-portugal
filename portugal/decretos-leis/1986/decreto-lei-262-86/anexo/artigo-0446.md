@@ -4,6 +4,8 @@
 
 2 - A designação é feita por tempo não superior a três anos.
 
-3 - Aplica-se a este revisor oficial de contas e à sociedade de revisores oficiais de contas o disposto no artigo 414.º
+3 - Aplica-se a este revisor oficial de contas e à sociedade de revisores oficiais de contas o disposto nos artigos 414.º, 416.º e 419.º
 
-4 - O revisor ficial de contas designado tem os poderes e deveres atribuídos por esta lei ao conselho fiscal e aos seus membros.
+4 - O revisor oficial de contas designado tem os poderes e deveres atribuídos por esta lei ao conselho fiscal e aos seus membros.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

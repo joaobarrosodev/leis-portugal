@@ -20,12 +20,14 @@ a) Relativamente a acções e obrigações possuídas à data da designação ou
 
 b) Nos 30 dias seguintes a algum dos factos referidos nos n.os 1 e 3 deste artigo, mas sempre a tempo de ser dado cumprimento ao disposto no n.º 5.
 
-5 - Em anexo ao relatório anual do órgão de administração, será apresentada, relativamente a cada uma das pessoas referidas no n.º 1, a lista das suas acções e obrigações abrangidas pelos n.os 1 e 2, com menção dos factos enumerados nesse mesmo número e no n.º 3, ocorridos durante o exercício a que o relatório respeita, especificando montante das acções ou obrigações negociadas ou oneradas, a data do facto e a contrapartida paga ou recebida.
+5 - Em anexo ao relatório anual do órgão de administração, será apresentada, relativamente a cada uma das pessoas referidas no n.º 1, a lista das suas acções e obrigações abrangidas pelos n.os 1 e 2, com menção dos factos enumerados nesses mesmos números e no n.º 3, ocorridos durante o exercício a que o relatório respeita, especificando montante das acções ou obrigações negociadas ou oneradas, a data do facto e a contrapartida paga ou recebida.
 
 6 - São abrangidas pelo disposto neste artigo as aquisições e alienações em bolsa e as que porventura estejam sujeitas a termo ou condição suspensiva.
 
 7 - As comunicações são feitas, por escrito, ao órgão de administração e ao órgão de fiscalização.
 
 8 - A falta culposa de cumprimento do disposto nos n.os 1 e 2 deste artigo constitui justa causa de destituição.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

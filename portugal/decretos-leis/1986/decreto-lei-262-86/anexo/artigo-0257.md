@@ -12,4 +12,6 @@
 
 6 - Constituem justa causa de destituição, designadamente, a violação grave dos deveres do gerente e a sua incapacidade para o exercício normal das respectivas funções.
 
-7 - Não havendo indemnização contratual estipulada, o gerente destituído sem justa causa tem direito a ser indemnizado dos prejuízos sofridos, entendendo-se, porém, que ele não se manteria no cargo ainda por mais de quatro anos ou do tempo que faltar para perfazer o prazo por que fora nomeado.
+7 - Não havendo indemnização contratual estipulada, o gerente destituído sem justa causa tem direito a ser indemnizado dos prejuízos sofridos, entendendo-se, porém, que ele não se manteria no cargo ainda por mais de quatro anos ou do tempo que faltar para perfazer o prazo por que fora designado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

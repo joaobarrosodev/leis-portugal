@@ -10,4 +10,6 @@
 
 5 - O sócio que utilize as informações obtidas de modo a prejudicar injustamente a sociedade ou outros sócios é responsável, nos termos gerais, pelos prejuízos que lhes causar e fica sujeito a exclusão.
 
-6 - No caso de ao sócio ser recusado o exercício dos direitos atribuídos nos número anteriores, pode requerer inquérito judicial nos termos previstos no artigo 450.º
+6 - No caso de ao sócio ser recusado o exercício dos direitos atribuídos nos números anteriores, pode requerer inquérito judicial nos termos previstos no artigo 450.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

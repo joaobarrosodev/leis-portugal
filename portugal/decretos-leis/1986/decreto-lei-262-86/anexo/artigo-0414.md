@@ -1,4 +1,4 @@
-###### Artigo 414.º — (Requisitos e incompatibilidades)
+###### Artigo 414.º — Requisitos e incompatibilidades
 
 1 - Os membros do conselho fiscal e os fiscais únicos podem não ser accionistas, mas devem ser pessoas singulares com capacidade jurídica plena, excepto se forem sociedades de advogados ou sociedades de revisores oficiais de contas.
 
@@ -20,7 +20,7 @@ f) Os que exerçam funções em empresa concorrente;
 
 g) Os cônjuges, parentes e afins na linha recta e até ao terceiro grau, inclusive, na linha colateral, de pessoas impedidas por força do disposto nas alíneas a), b), c), d) e f), bem como os cônjuges das pessoas abrangidas pelo disposto na alínea e);
 
-h) Os que exerçam funções de administração ou fiscalização em cinco sociedades, exceptuando as sociedades de advogados e as sociedades de revisores oficiais de contas;
+h) Os que exerçam funções de administração ou de fiscalização em cinco sociedades, exceptuando as sociedades de advogados, as sociedades de revisores oficiais de contas e os revisores oficiais de contas, aplicando-se a estes o regime do artigo 9.º do Decreto-Lei n.º 519-L2/79, de 29 de Dezembro;
 
 i) Os revisores oficiais de contas em relação aos quais se verifiquem outras incompatibilidades previstas na respectiva legislação;
 
@@ -35,3 +35,5 @@ j) Os interditos, os inabilitados, os insolventes, os falidos e os condenados a 
 7 - A sociedade de advogados que fizer parte do conselho fiscal deve, para os efeitos do número anterior, designar um dos seus sócios.
 
 8 - Os revisores designados nos termos do n.º 6 e os sócios de sociedades de advogados, designados nos termos do n.º 7, ficam sujeitos às incompatibilidades previstas no n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -2,7 +2,7 @@
 
 1 - O preceituado nos artigos anteriores aplica-se, com as excepções estabelecidas nos números seguintes, à incorporação por uma sociedade de outra de cujas partes, quotas ou acções aquela seja a única titular, directamente ou por pessoas que detenham essas participações por conta dela mas em nome próprio.
 
-2 - Não são neste caso aplicáveis as disposições relativas à troca de participações sociais aos relatórios dos órgãos sociais e de peritos da sociedade incorporada e à responsabilidade desses órgãos e peritos.
+2 - Não são neste caso aplicáveis as disposições relativas à troca de participações sociais, aos relatórios dos órgãos sociais e de peritos da sociedade incorporada e à responsabilidade desses órgãos e peritos.
 
 3 - A escritura de fusão pode ser lavrada sem prévia deliberação de assembleias gerais, desde que se verifiquem cumulativamente os seguintes requisitos:
 
@@ -15,5 +15,7 @@ com a antecedência mínima de dois meses relativamente à data da escritura;
 c) Os sócios tenham podido tomar conhecimento, na sede social, da documentação referida no artigo 101.º, a partir, pelo menos, do 8.º dia seguinte à publicação do projecto de fusão e disso tenham sido avisados no mesmo projecto ou simultaneamente com a comunicação deste;
 
 d) Até quinze dias antes da data marcada para a escritura não tenha sido requerida, por sócios detentores de 5% do capital social, a convocação da assembleia geral para se pronunciar sobre a fusão.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

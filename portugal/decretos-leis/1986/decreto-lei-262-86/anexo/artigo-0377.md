@@ -1,6 +1,6 @@
 ###### Artigo 377.º — (Convocação da assembleia)
 
-1 - As assembleias gerais são convocadas pelo presidente da mesa ou, nos casos especiais previsto na lei, pelo tribunal, pelo conselho fiscal ou pelo conselho geral.
+1 - As assembleias gerais são convocadas pelo presidente da mesa ou, nos casos especiais previsto na lei, pelo tribunal, pelo conselho geral, pelo conselho fiscal ou pelo tribunal.
 
 2 - A convocatória deve ser publicada.
 
@@ -25,3 +25,5 @@ e) A ordem da dia.
 7 - O conselho fiscal ou o conselho geral só pode convocar a assembleia geral dos accionistas depois de ter, sem resultado, requerido a convocação ao presidente da mesa da assembleia-geral; fazendo essa convocação, o conselho fixa a ordem do dia e pode, se ocorrerem motivos que o justifiquem, escolher um local de reunião diverso da sede, dentro da comarca judicial onde esta se situe.
 
 8 - O aviso convocatório deve mencionar claramente o assunto sobre o qual a deliberação será tomada. Quando este assunto for a alteração do contrato, deve mencionar as cláusulas a modificar, suprimir ou aditar e o texto integral das cláusulas propostas ou a indicação de que tal texto fica à disposição dos accionistas na sede social, a partir da data da publicação, sem prejuízo de na assembleia serem propostas pelos sócios redacções diferentes para as mesmas cláusulas ou serem deliberadas alterações de outras cláusulas que forem necessárias em consequência de alterações relativas a cláusulas mencionadas no aviso.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

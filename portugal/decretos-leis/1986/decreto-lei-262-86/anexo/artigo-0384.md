@@ -1,12 +1,12 @@
-###### Artigo 384.º — (Votos)
+###### Artigo 384.º — Votos
 
 1 - Na falta de diferente cláusula contratual, a cada acção corresponde um voto.
 
 2 - O contrato de sociedade pode:
 
-a) Fazer corresponder um só voto a um certo número de acções, contanto que sejam abrangidas todas as acções emitidas pela sociedade e fique cabendo um voto, pelo menos, a cada 20000$00 de capital;
+a) Fazer corresponder um só voto a um certo número de acções, contanto que sejam abrangidas todas as acções emitidas pela sociedade e fique cabendo um voto, pelo menos, a cada 100000$00 de capital;
 
-b) Estabelecer que não sejam contados votos acima de certo número, quando emitidos por um só accionista, em nome próprio ou também como correspondente de outro.
+b) Estabelecer que não sejam contados votos acima de certo número, quando emitidos por um só accionista, em nome próprio ou também como representante de outro.
 
 3 - A limitação de votos permitida pelo n.º 2, alínea b), pode ser estabelecida para todas as acções ou apenas para acções de uma ou mais categorias, mas não para accionistas determinados, e não vale em relação aos votos que pertençam ao Estado ou a entidades a ele equiparadas por lei para este efeito.
 
@@ -27,3 +27,5 @@ d) Qualquer relação, estabelecida ou a estabelecer, entre a sociedade e o acci
 7 - O disposto no número anterior não pode ser preterido pelo contrato de sociedade.
 
 8 - A forma de exercício do voto pode ser determinada pelo contrato, por deliberação dos sócios ou por decisão do presidente da assembleia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

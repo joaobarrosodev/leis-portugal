@@ -10,10 +10,12 @@ c) Perda pelo sócio de parte da sua quota, na hipótese prevista no artigo 204.
 
 d) Exclusão do sócio;
 
-e) Consentimento previsto no artigo 260.º, n.º 1;
+e) Consentimento previsto no artigo 254.º, n.º 1;
 
 f) Destituição, por justa causa, da gerência que estiver exercendo ou de membro do órgão de fiscalização;
 
 g) Qualquer relação, estabelecida ou a estabelecer, entre a sociedade e o sócio estranha ao contrato de sociedade.
 
 2 - O disposto nas alíneas do número anterior não pode ser preterido no contrato de sociedade.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

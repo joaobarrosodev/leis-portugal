@@ -6,8 +6,10 @@
 
 3 - Os outorgantes da escritura declararão sob sua responsabilidade que:
 
-a) Os direitos dos sócios exonerados podem ser satisfeitos sem afectação do capital, nos termos do artigo 34.º;
+a) Os direitos dos sócios exonerados podem ser satisfeitos sem afectação do capital, nos termos do artigo 32.º;
 
 b) Não houve oposição nos prazos estabelecidos nos n.os 2 e 3 do artigo 131.º
 
 4 - A escritura não poderá ser outorgada se, entretanto, o património da sociedade se tiver tornado inferior ao capital.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

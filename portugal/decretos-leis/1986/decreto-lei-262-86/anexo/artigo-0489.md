@@ -1,6 +1,6 @@
 ###### Artigo 489.º — (Domínio total superveniente)
 
-1 - A sociedade que, directamente ou por outras sociedades ou pessoas que preencham os requisitos indicados no artigo 483.º, n.º 2, domine totalmente uma outra sociedade, por não haver outros sócios, forma um grupo com esta última, por força da lei, salvo se a assembleia geral da primeira tomar algumas das deliberações previstas nas alíneas a) e b) do número seguinte.
+1 - A sociedade que, directamente ou por outras sociedades ou pessoas que preencham os requisitos indicados no artigo 483.º, n.º 2, domine totalmente uma outra sociedade, por não haver outros sócios, forma um grupo com esta última, por força da lei, salvo se a assembleia geral da primeira tomar alguma das deliberações previstas nas alíneas a) e b) do número seguinte.
 
 2 - Nos seis meses seguintes à ocorrências dos pressupostos acima referidos, a administração da sociedade dominante deve convocar a assembleia geral desta para deliberar, em alternativa, sobre:
 
@@ -23,3 +23,5 @@ c) Se mais de 10% do capital da sociedade dependente deixar de pertencer à soci
 5 - Na hipótese prevista na alínea c) do número anterior, a sociedade dominante deve comunicar esse facto, imediatamente e por escrito, à sociedade dependente.
 
 6 - A administração da sociedade dependente deve pedir o registo da deliberação referida na alínea c) do n.º 2, bem como do termo da relação de grupo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -9,3 +9,5 @@
 4 - Se uma pessoa colectiva for designada administrador, deve nomear uma pessoa singular para exercer o cargo em nome próprio; a pessoa colectiva responde solidariamente com a pessoa designada pelos actos desta.
 
 5 - O contrato de sociedade pode autorizar a eleição de administradores suplentes, até número igual a um terço do número de administradores efectivos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

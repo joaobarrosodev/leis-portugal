@@ -8,4 +8,6 @@
 
 4 - Os membros do conselho fiscal e os fiscais destituídos são obrigados a apresentar ao presidente da mesa da assembleia geral, no prazo de 30 dias, um relatório sobre a fiscalização exercida até ao termo das respectivas funções.
 
-5 - Apresentado o relatório, deve o presidente da mesa da assembleia geral facultar desde logo cópias à administração e ao conselho fiscal e submetê-lo oportunamente à apreciação da assembleia.
+5 - Apresentado o relatório, deve o presidente da mesa da assembleia geral facultar, desde logo, cópias à administração e ao conselho fiscal e submetê-lo oportunamente à apreciação da assembleia.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
