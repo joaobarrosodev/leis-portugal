@@ -1,0 +1,11 @@
+###### Artigo 66.º
+
+1. O gestor orçamental é responsável pecuniariamente nas condições do Estatuto, que dispõe que o funcionário pode ser obrigado a reparar, na totalidade ou em parte, o prejuízo sofrido pelas Comunidades em consequência de faltas pessoais graves em que tiver incorrido durante ou em relação com o exercício das suas funções, em especial quando apura direitos de cobrança ou emite ordens de cobrança, autoriza uma despesa ou assina uma ordem de pagamento sem dar cumprimento ao presente Regulamento Financeiro e às suas normas de execução. O mesmo se aplica quando, por falta pessoal grave, o gestor orçamental neglicenciar a elaboração de um acto que dê origem a um crédito ou neglicenciar ou retardar, sem justificação, a emissão de ordens de cobrança, ou neglicenciar ou retardar, sem justificação, a emissão de uma ordem de pagamento, quando daí possa resultar uma responsabilidade civil da instituição em relação a terceiros.
+
+2. Sempre que um gestor orçamental delegado ou subdelegado considere que uma decisão que lhe incumbe está ferida de irregularidade ou infringe os princípios da boa gestão financeira, deve assinalar tal facto à autoridade delegante por escrito. Se a autoridade delegante emitir uma instrução fundamentada por escrito dirigida ao gestor orçamental delegado ou subdelegado, no sentido de tomar a decisão acima referida, este último fica eximido da sua responsabilidade.
+
+3. Em caso de subdelegação, no âmbito dos seus serviços, o gestor orçamental delegado continua a ser responsável pela eficácia dos sistemas de gestão e de controlo interno instituídos e pela escolha do gestor subdelegado.
+
+4. A fim de detectar a existência de uma irregularidade financeira e determinar as suas consequências, cada instituição criará uma instância especializada, independente no plano funcional, neste domínio.
+
+Com base no parecer desta instância, a instituição decidirá sobre a eventual instauração de um processo com vista a apurar a responsabilidade disciplinar ou pecuniária. Se a instância tiver detectado problemas sistémicos, transmitirá ao gestor orçamental e ao gestor orçamental delegado, caso este não esteja em causa, bem como ao auditor interno um relatório acompanhado de recomendações.

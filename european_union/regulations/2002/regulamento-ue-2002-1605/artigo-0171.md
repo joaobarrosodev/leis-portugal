@@ -1,0 +1,7 @@
+###### Artigo 171.º
+
+1. São considerados como "serviços ou organismos europeus" para efeitos de aplicação do presente título as estruturas administrativas criadas por uma ou mais instituições com o fim de realizar tarefas horizontais específicas.
+
+2. As disposições do presente título são igualmente aplicáveis ao Organismo Europeu de Luta Antifraude.
+
+3. As disposições das partes I e III são aplicáveis ao funcionamento dos serviços e organismos europeus, sob reserva das derrogações previstas no presente título.
