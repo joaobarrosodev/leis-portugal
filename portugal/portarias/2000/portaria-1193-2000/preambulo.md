@@ -26,6 +26,16 @@ Ano e semestre lectivos
 
 2 - O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
 
+2.º-A
+
+Número máximo de alunos
+
+1 - O número máximo de novos alunos a admitir anualmente ao curso não pode exceder 80.
+
+2 - A frequência global do curso não pode exceder 320 alunos.
+
+> Aditado pelo/a [Portaria n.º 1145/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1145-2001-615056), publicado em 2001-09-27.
+
 3.º
 
 Aplicação
