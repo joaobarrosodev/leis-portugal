@@ -26,7 +26,11 @@
 
 [Artigo 12.º — Meios de prova](artigo-0012.md)
 
-[Artigo 13.º — Modo de pagamento das contribuições](artigo-0013.md)
+[Artigo 13.º — Pagamento das contribuições](artigo-0013.md)
+
+[Artigo 13.º-A — Reembolso de contribuições](artigo-0013-a.md)
+
+[Artigo 13.º-B — Pagamento em prestações](artigo-0013-b.md)
 
 [Artigo 14.º — Procedimentos administrativos](artigo-0014.md)
 
