@@ -14,16 +14,14 @@ N.º 10.º, n.º 2: 42,3 ECU/dia, até ao montante máximo de 3018,8 ECU por té
 
 N.º 10.º, n.º 3: 50500 ECU.
 
-7.º Os valores fixados na Portaria n. 1177/95, de 26 de Setembro, são alterados para os seguintes montantes:
+7.º - (Revogado.)
 
-N.º 7.º, n.º 1:
+> Alterado pelo/a [Portaria n.º 346/98](https://diariodarepublica.pt/dr/detalhe/portaria/346-1998-475972), publicado em 1998-06-05.
 
-22701,2 ECU;
+8.º - (Revogado.)
 
-28376,5 ECU;
+Ministérios da Agricultura, do Desenvolvimento Rural e das Pescas e do Ambiente.
 
-N.º 7.º, n.º 2:
+Assinada em 25 de Julho de 1996.
 
-22701,2 ECU;
-
-28376,5 ECU.
+Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural. - A Ministra do Ambiente, Elisa Maria da Costa Guimarães Ferreira.
