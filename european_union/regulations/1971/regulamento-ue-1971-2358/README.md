@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-11-05 | Regulamento (CEE) nº 2358/71 do Conselho, de 26 de Outubro de 1971 |
+| 2002-07-01 | M1 e mais 26 atos |
