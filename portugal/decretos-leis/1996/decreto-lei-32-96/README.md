@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-04-11 | Decreto-Lei n.º 32/96 |
+| 1996-04-30 | leis-portugal (ato por identificar) |
