@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-01-01 | Lei n.º 102/97 |
 | 1998-04-28 | Lei n.º 18/98 |
 | 1999-09-30 | Lei n.º 142/99 |
+| 2000-06-03 | Decreto-Lei n.º 70/2000 |
