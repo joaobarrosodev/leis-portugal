@@ -1,6 +1,8 @@
 de 14 de Junho
 
-Pela [Portaria n.º 1053/90](https://diariodarepublica.pt/dr/detalhe/portaria/1053-1990-555993), de 12 de Outubro, foi concessionada ao Clube de Caçadores das Cortes da Venda uma zona de caça associativa pelo período de 12 anos (processo n.º 453 da DGF).
+Pela [Portaria n.º 1052/90](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1990-555992), de 12 de Outubro, foi concessionada ao Clube de Caçadores das Cortes da Venda uma zona de caça associativa pelo período de 12 anos (processo n.º 453 da DGF).
+
+> Alterado pelo/a [Declaração de Rectificação n.º 104/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-1994-307461), publicado em 1994-07-30.
 
 Por efeito desta concessão, ficou o Clube de Caçadores das Cortes da Venda, como titular da zona de caça, sujeito ao cumprimento das obrigações legais e das decorrentes do plano de ordenamento e exploração cinegético.
 
@@ -14,7 +16,9 @@ Assim, com fundamento na alínea b) do n.º 1 do artigo 85.º do [Decreto-Lei n.
 
 Manda o Governo, pelo Ministro da Agricultura o seguinte:
 
-1.º É revogada a [Portaria n.º 1053/90](https://diariodarepublica.pt/dr/detalhe/portaria/1053-1990-555993), de 12 de Outubro, extinguindo-se, em consequência, a concessão para exploração cinegética na modalidade de zona de caça associativa atribuída ao Clube de Caçadores das Cortes da Venda.
+1.º É revogada a [Portaria n.º 1052/90](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1990-555992), de 12 de Outubro, extinguindo-se, em consequência, a concessão para exploração cinegética na modalidade de zona de caça associativa atribuída ao Clube de Caçadores das Cortes da Venda.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 104/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-1994-307461), publicado em 1994-07-30.
 
 2.º Fica o Clube de Caçadores das Cortes da Venda obrigado a proceder ao levantamento das tabuletas de sinalização no prazo de 30 dias contados do início da vigência do presente diploma.
 
