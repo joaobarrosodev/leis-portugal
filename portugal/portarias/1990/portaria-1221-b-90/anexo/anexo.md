@@ -6,7 +6,9 @@ a) Consumos domésticos - todos aqueles que não estejam incluídos nas alíneas
 
 b) Consumos não domésticos:
 
-b.1) Consumos de actividades comerciais, industriais, agrícolas e similares - aqueles que resultam da utilização de água no exercício de actividades comerciais, industriais ou agrícolas, incluindo os consumos das empresas públicas e das profissões liberais e dos registos por contadores em nome de quaisquer sociedades;
+b.1) Consumos de actividades comerciais, industriais, agrícolas e similares - aqueles que resultam da utilização de água no exercício de actividades comerciais, industriais ou agrícolas, incluindo os consumos das empresas públicas e das profissões liberais e dos registados por contadores em nome de quaisquer sociedades;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 25/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/25-1991-444270), publicado em 1991-01-31.
 
 b.2) Consumos de instituições e agremiações privadas de beneficência, culturais, desportivas e de interesse público e das autarquias de Lisboa, com exclusão dos da respectiva Câmara Municipal - aqueles que são utilizados em instalações exclusivamente afectas ao exercício de actividades próprias de tais entidades;
 
