@@ -1,0 +1,3 @@
+###### Artigo 405.º — Noção
+
+Constitui fundamento de despedimento do trabalhador a sua inadaptação superveniente ao posto de trabalho, nos termos dos artigos seguintes.

@@ -1,0 +1,3 @@
+###### Artigo 615.º — Regime
+
+As contra-ordenações laborais são reguladas pelo disposto neste Código e, subsidiariamente, pelo regime geral das contra-ordenações.

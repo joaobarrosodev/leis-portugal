@@ -1,0 +1,3 @@
+###### Artigo 402.º — Noção
+
+A extinção do posto de trabalho determina o despedimento justificado por motivos económicos, tanto de mercado como estruturais ou tecnológicos, relativos à empresa, nos termos previstos para o despedimento colectivo.

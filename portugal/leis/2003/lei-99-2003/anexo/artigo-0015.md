@@ -1,0 +1,3 @@
+###### Artigo 15.º — Liberdade de expressão e de opinião
+
+É reconhecida no âmbito da empresa a liberdade de expressão e de divulgação do pensamento e opinião, com respeito dos direitos de personalidade do trabalhador e empregador, incluindo as pessoas singulares que o representam, e do normal funcionamento da empresa.

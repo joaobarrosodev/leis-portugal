@@ -1,0 +1,5 @@
+###### Artigo 313.º — Mudança de categoria
+
+1 - O trabalhador só pode ser colocado em categoria inferior àquela para que foi contratado ou a que foi promovido quando tal mudança, imposta por necessidades prementes da empresa ou por estrita necessidade do trabalhador, seja por este aceite e autorizada pela Inspecção-Geral do Trabalho.
+
+2 - Salvo disposição em contrário, o trabalhador não adquire a categoria correspondente às funções que exerça temporariamente.

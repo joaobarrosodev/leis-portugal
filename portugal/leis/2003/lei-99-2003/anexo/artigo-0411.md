@@ -1,0 +1,9 @@
+###### Artigo 411.º — Nota de culpa
+
+1 - Nos casos em que se verifique algum comportamento susceptível de integrar o conceito de justa causa enunciado no n.º 1 do artigo 396.º, o empregador comunica, por escrito, ao trabalhador que tenha incorrido nas respectivas infracções a sua intenção de proceder ao despedimento, juntando nota de culpa com a descrição circunstanciada dos factos que lhe são imputados.
+
+2 - Na mesma data é remetida à comissão de trabalhadores da empresa cópia daquela comunicação e da nota de culpa.
+
+3 - Se o trabalhador for representante sindical, é ainda enviada cópia dos dois documentos à associação sindical respectiva.
+
+4 - A comunicação da nota de culpa ao trabalhador interrompe a contagem dos prazos estabelecidos no artigo 372.º

@@ -1,0 +1,3 @@
+###### Artigo 512.º — Regime subsidiário
+
+As associações de empregadores estão sujeitas ao regime geral do direito de associação em tudo o que não contrarie este Código.

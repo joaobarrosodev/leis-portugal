@@ -1,0 +1,3 @@
+###### Artigo 504.º — Crédito de horas dos delegados sindicais
+
+Cada delegado sindical dispõe, para o exercício das suas funções, de um crédito de cinco horas por mês ou, tratando-se de delegado que faça parte da comissão intersindical, de um crédito de oito horas por mês.

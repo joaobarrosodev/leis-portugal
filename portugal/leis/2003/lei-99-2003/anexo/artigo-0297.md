@@ -1,0 +1,5 @@
+###### Artigo 297.º — Hospitalização
+
+1 - O internamento e os tratamentos previstos na alínea a) do n.º 1 do artigo anterior devem ser feitos em estabelecimento adequado ao restabelecimento e reabilitação do sinistrado.
+
+2 - O recurso, quando necessário, a estabelecimento hospitalar fora do território nacional será feito após parecer de junta médica comprovando a impossibilidade de tratamento em hospital no território nacional.

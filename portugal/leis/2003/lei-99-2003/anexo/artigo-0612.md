@@ -1,0 +1,3 @@
+###### Artigo 612.º — Retenção de quota sindical
+
+A retenção e não entrega à associação sindical da quota sindical cobrada pelo empregador é punida com a pena prevista para o crime de abuso de confiança.

@@ -1,0 +1,5 @@
+###### Artigo 259.º — Feriados
+
+1 - O trabalhador tem direito à retribuição correspondente aos feriados, sem que o empregador os possa compensar com trabalho suplementar.
+
+2 - O trabalhador que realiza a prestação em empresa legalmente dispensada de suspender o trabalho em dia feriado obrigatório tem direito a um descanso compensatório de igual duração ou ao acréscimo de 100% da retribuição pelo trabalho prestado nesse dia, cabendo a escolha ao empregador.

@@ -1,0 +1,3 @@
+###### Artigo 393.º — Cessação por acordo
+
+O empregador e o trabalhador podem fazer cessar o contrato de trabalho por acordo, nos termos do disposto no artigo seguinte.
