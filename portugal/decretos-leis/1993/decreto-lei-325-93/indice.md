@@ -4,9 +4,15 @@
 
 ## Título I — Imposto de consumo sobre o tabaco
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 ### Capítulo I — Incidência
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 #### Secção I — Âmbito de aplicação
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 1.º — Incidência objectiva](artigo-0001.md)
 
@@ -14,19 +20,27 @@
 
 #### Secção II — Facto gerador e exigibilidade
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 3.º — Facto gerador e exigibilidade](artigo-0003.md)
 
 #### Secção III — Sujeitos passivos
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 4.º — Sujeitos passivos](artigo-0004.md)
 
 ### Capítulo II — Isenções
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 5.º — Isenções](artigo-0005.md)
 
 [Artigo 6.º — Reembolsos](artigo-0006.md)
 
 ### Capítulo III — Estrutura e taxas
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 7.º — Imposto de consumo relativo aos cigarros](artigo-0007.md)
 
@@ -38,7 +52,11 @@
 
 ### Capítulo IV — Liquidação e pagamento
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 #### Secção I — Liquidação
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 11.º — Competência para a administração do imposto](artigo-0011.md)
 
@@ -50,13 +68,19 @@
 
 #### Secção II — Pagamento
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 15.º — Pagamento do imposto](artigo-0015.md)
 
 [Artigo 16.º — Falta de pagamento do imposto](artigo-0016.md)
 
 ### Capítulo V — Fiscalização
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 #### Secção I — Produção e transformação de tabaco manufacturado
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 17.º — Condições do exercício da indústria tabaqueira](artigo-0017.md)
 
@@ -68,6 +92,8 @@
 
 #### Secção II — Armazenagem
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 21.º — Entrepostos fiscais de armazenagem](artigo-0021.md)
 
 [Artigo 22.º — Depositários autorizados](artigo-0022.md)
@@ -78,9 +104,13 @@
 
 #### Secção III — Operadores registados e representantes fiscais
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 25.º — Autorização dos operadores registados ou dos representantes fiscais](artigo-0025.md)
 
 #### Secção IV — Autorizações e revogações
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 26.º — Notificação](artigo-0026.md)
 
@@ -88,17 +118,23 @@
 
 #### Secção V — Apuramento
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 28.º — Varejos](artigo-0028.md)
 
 [Artigo 29.º — Casos fortuitos ou de força maior](artigo-0029.md)
 
 #### Secção VI — Garantias
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 30.º — Entrepostos fiscais e operadores](artigo-0030.md)
 
 [Artigo 31.º — Conteúdo e alterações das garantias](artigo-0031.md)
 
 #### Secção VII — Condicionamentos da circulação interna dos produtos de tabaco em curso de transformação e do tabaco manufacturado
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 32.º — Circulação de tabaco manufacturado entre entrepostos fiscais](artigo-0032.md)
 
@@ -110,11 +146,15 @@
 
 #### Secção VIII — Outras obrigações dos agentes económicos
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 36.º — Obrigações de informação das empresas tabaqueiras](artigo-0036.md)
 
 [Artigo 37.º — Obrigação de prestação de informações](artigo-0037.md)
 
 ## Título II — Regime aduaneiro
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 38.º — Direitos de importação](artigo-0038.md)
 
@@ -128,11 +168,17 @@
 
 ## Título III — Regime de exploração da indústria
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 43.º — Proibição do exercício da indústria tabaqueira fora do recinto das fábricas](artigo-0043.md)
 
 ## Título IV — Regime de comercialização
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 ### Capítulo I — Condições a preencher pelos produtos
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 44.º — Igualdade de condições](artigo-0044.md)
 
@@ -154,9 +200,13 @@
 
 ### Capítulo II — Preço de venda ao público
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 53.º — Fixação do preço](artigo-0053.md)
 
 ## Título V — Regime especial do tabaco em situação irregular
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 54.º — Depósito do tabaco](artigo-0054.md)
 
@@ -174,6 +224,8 @@
 
 ## Título VI — Infracções fiscais aduaneiras
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 [Artigo 61.º — Crimes fiscais](artigo-0061.md)
 
 [Artigo 61.º-A — Contra-ordenações fiscais](artigo-0061-a.md)
@@ -181,6 +233,8 @@
 [Artigo 61.º-B — Direito subsidiário](artigo-0061-b.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 62.º — Dever de participação](artigo-0062.md)
 
