@@ -1,18 +1,8 @@
-###### Artigo 148.º — (Competência)
+###### Artigo 148.º — (Composição)
 
-Compete ao Conselho de Estado:
+A Assembleia da República tem o mínimo de cento e oitenta e o máximo de duzentos e trinta Deputados, nos termos da lei eleitoral.
 
-a) Pronunciar-se sobre a dissolução da Assembleia da República e dos órgãos de governo próprio das regiões autónomas;
-
-b) Pronunciar-se sobre a demissão do Governo, no caso previsto no n.º 2 do artigo 198.º;
-
-c) Pronunciar-se sobre a nomeação e a exoneração dos Ministros da República para as regiões autónomas;
-
-d) Pronunciar-se sobre a declaração da guerra e a feitura da paz;
-
-e) Pronunciar-se sobre os actos do Presidente da República interino referidos no artigo 142.º;
-
-f) Pronunciar-se nos demais casos previstos na Constituição e, em geral, aconselhar o Presidente da República no exercício das suas funções, quando este lho solicitar.
+> Alterado pelo/a Artigo 92.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 103.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -1,8 +1,14 @@
-###### Artigo 236.º — (Dissolução dos órgãos regionais)
+###### Artigo 236.º — (Categorias de autarquias locais e divisão administrativa)
 
-1. Os órgãos de governo próprio das regiões autónomas podem ser dissolvidos pelo Presidente da República, por prática de actos contrários à Constituição, ouvidos a Assembleia da República e o Conselho de Estado.
+1. No continente as autarquias locais são as freguesias, os municípios e as regiões administrativas.
 
-2. Em caso de dissolução dos órgãos regionais, o governo da região é assegurado pelo Ministro da República.
+2. As regiões autónomas dos Açores e da Madeira compreendem freguesias e municípios.
+
+3. Nas grandes áreas urbanas e nas ilhas, a lei poderá estabelecer, de acordo com as suas condições específicas, outras formas de organização territorial autárquica.
+
+4. A divisão administrativa do território será estabelecida por lei.
+
+> Alterado pelo/a Artigo 159.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 155.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

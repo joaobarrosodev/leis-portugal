@@ -1,9 +1,7 @@
-###### Artigo 241.º — (Órgãos deliberativos e executivos)
+###### Artigo 241.º — (Poder regulamentar)
 
-1. A organização das autarquias locais compreende uma assembleia eleita dotada de poderes deliberativos e um órgão colegial executivo perante ela responsável.
+As autarquias locais dispõem de poder regulamentar próprio nos limites da Constituição, das leis e dos regulamentos emanados das autarquias de grau superior ou das autoridades com poder tutelar.
 
-2. A assembleia será eleita por sufrágio universal, directo e secreto dos cidadãos residentes, segundo o sistema da representação proporcional.
-
-3. Os órgãos das autarquias locais podem efectuar consultas directas aos cidadãos eleitores recenseados na respectiva área, por voto secreto, sobre matérias incluídas na sua competência exclusiva, nos casos, nos termos e com a eficácia que a lei estabelecer.
+> Alterado pelo/a Artigo 164.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 184.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

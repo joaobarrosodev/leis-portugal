@@ -1,7 +1,7 @@
-###### Artigo 187.º — (Conselho de Ministros)
+###### Artigo 187.º — (Formação)
 
-1. O Conselho de Ministros é constituído pelo Primeiro-Ministro, pelos Vice-Primeiros-Ministros, se os houver, e pelos Ministros.
+1. O Primeiro-Ministro é nomeado pelo Presidente da República, ouvidos os partidos representados na Assembleia da República e tendo em conta os resultados eleitorais.
 
-2. A lei pode criar Conselhos de Ministros especializados em razão da matéria.
+2. Os restantes membros do Governo são nomeados pelo Presidente da República, sob proposta do Primeiro-Ministro.
 
-3. Podem ser convocados para participar nas reuniões do Conselho de Ministros os Secretários e Subsecretários de Estado.
+> Alterado pelo/a Artigo 123.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05

@@ -1,8 +1,8 @@
-###### Artigo 298.º — (Data e entrada em vigor da Constituição)
+###### Artigo 298.º — (Regime aplicável aos órgãos das autarquias locais)
 
-1. A Constituição da República Portuguesa tem a data da sua aprovação pela Assembleia Constituinte, 2 de Abril de 1976.
+Até à entrada em vigor da lei prevista no n.º 3 do artigo 239.º, os órgãos das autarquias locais são constituídos e funcionam nos termos de legislação correspondente ao texto da Constituição na redacção que lhe foi dada pela Lei Constitucional n.º 1/92, de 25 de Novembro.
 
-2. A Constituição da República Portuguesa entra em vigor no dia 25 de Abril de 1976.
+> Alterado pelo/a Artigo 191.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 202.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

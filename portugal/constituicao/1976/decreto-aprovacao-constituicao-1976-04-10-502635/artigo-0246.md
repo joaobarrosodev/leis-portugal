@@ -1,7 +1,5 @@
-###### Artigo 246.º — (Assembleia de freguesia)
+###### Artigo 246.º — (Junta de freguesia)
 
-1. A assembleia de freguesia é eleita pelos cidadãos eleitores residentes na área da freguesia.
+A junta de freguesia é o órgão executivo colegial da freguesia.
 
-2. Podem apresentar candidaturas para as eleições dos órgãos das freguesias, além dos partidos políticos, outros grupos de cidadãos eleitores, nos termos estabelecidos por lei.
-
-3. A lei pode determinar que nas freguesias de população diminuta a assembleia de freguesia seja substituída pelo plenário dos cidadãos eleitores.
+> Alterado pelo/a Artigo 169.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05

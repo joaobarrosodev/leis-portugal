@@ -1,12 +1,10 @@
-###### Artigo 128.º — (Data da eleição)
+###### Artigo 128.º — (Mandato)
 
-1. O Presidente da República será eleito entre o sexagésimo e o trigésimo dia anteriores ao termo do mandato do seu antecessor ou entre o sexagésimo e o nonagésimo dia posteriores à vagatura do cargo.
+1. O mandato do Presidente da República tem a duração de cinco anos e termina com a posse do novo Presidente eleito.
 
-2. A eleição não poderá efectuar-se nos noventa dias anteriores ou posteriores à data de eleições para a Assembleia da República.
+2. Em caso de vagatura, o Presidente da República a eleger inicia um novo mandato.
 
-3. No caso previsto no número anterior, a eleição efectuar-se-á entre o nonagésimo e o centésimo dia posteriores à data das eleições para a Assembleia da República, sendo o mandato do Presidente cessante automaticamente prolongado pelo período necessário.
-
-4. A data da realização do primeiro dos dois possíveis sufrágios será marcada de forma a permitir que ambos se realizem dentro dos períodos referidos nos n.os 1 e 3.
+> Alterado pelo/a Artigo 87.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 97.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

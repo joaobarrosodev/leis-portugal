@@ -1,12 +1,18 @@
-###### Artigo 218.º — (Garantias e incompatibilidades)
+###### Artigo 218.º — (Conselho Superior da Magistratura)
 
-1. Os juízes são inamovíveis, não podendo ser transferidos, suspensos, aposentados ou demitidos senão nos casos previstos na lei.
+1. O Conselho Superior da Magistratura é presidido pelo Presidente do Supremo Tribunal de Justiça e composto pelos seguintes vogais:
 
-2. Os juízes não podem ser responsabilizados pelas suas decisões, salvas as excepções consignadas na lei.
+a) Dois designados pelo Presidente da República;
 
-3. Os juízes em exercício não podem desempenhar qualquer outra função pública ou privada, salvo as funções docentes ou de investigação científica de natureza jurídica, não remuneradas, nos termos da lei.
+b) Sete eleitos pela Assembleia da República;
 
-4. Os juízes em exercício não podem ser nomeados para comissões de serviço estranhas à actividade dos tribunais sem autorização do conselho superior competente.
+c) Sete juízes eleitos pelos seus pares, de harmonia com o princípio da representação proporcional.
+
+2. As regras sobre garantias dos juízes são aplicáveis a todos os vogais do Conselho Superior da Magistratura.
+
+3. A lei poderá prever que do Conselho Superior da Magistratura façam parte funcionários de justiça, eleitos pelos seus pares, com intervenção restrita à discussão e votação das matérias relativas à apreciação do mérito profissional e ao exercício da função disciplinar sobre os funcionários de justiça.
+
+> Alterado pelo/a Artigo 142.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 138.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

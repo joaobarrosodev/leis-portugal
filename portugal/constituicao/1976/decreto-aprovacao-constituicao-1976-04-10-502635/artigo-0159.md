@@ -1,18 +1,14 @@
-###### Artigo 159.º — (Poderes dos Deputados)
+###### Artigo 159.º — (Deveres)
 
-Constituem poderes dos Deputados:
+Constituem deveres dos Deputados:
 
-a) Apresentar projectos de revisão constitucional;
+a) Comparecer às reuniões do Plenário e às das comissões a que pertençam;
 
-b) Apresentar projectos de lei ou de resolução e propostas de deliberação;
+b) Desempenhar os cargos na Assembleia e as funções para que sejam designados, sob proposta dos respectivos grupos parlamentares;
 
-c) Fazer perguntas ao Governo sobre quaisquer actos deste ou da Administração Pública e obter resposta em prazo razoável, salvo o disposto na lei em matéria de segredo de Estado;
+c) Participar nas votações.
 
-d) Requerer e obter do Governo ou dos órgãos de qualquer entidade pública os elementos, informações e publicações oficiais que considerem úteis para o exercício do seu mandato;
-
-e) Requerer a constituição de comissões parlamentares de inquérito;
-
-f) Os consignados no Regimento.
+> Alterado pelo/a Artigo 103.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 107.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -1,7 +1,17 @@
-###### Artigo 99.º — (Formas de exploração de terra alheia)
+###### Artigo 99.º — (Objectivos da política comercial)
 
-1. Os regimes de arrendamento e de outras formas de exploração de terra alheia serão regulados por lei de modo a garantir a estabilidade e os legítimos interesses do cultivador.
+São objectivos da política comercial:
 
-2. São proibidos os regimes de aforamento e colonia e serão criadas condições aos cultivadores para a efectiva abolição do regime de parceria agrícola.
+a) A concorrência salutar dos agentes mercantis;
+
+b) A racionalização dos circuitos de distribuição;
+
+c) O combate às actividades especulativas e às práticas comerciais restritivas;
+
+d) O desenvolvimento e a diversificação das relações económicas externas;
+
+e) A protecção dos consumidores.
+
+> Alterado pelo/a Artigo 65.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 74.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07

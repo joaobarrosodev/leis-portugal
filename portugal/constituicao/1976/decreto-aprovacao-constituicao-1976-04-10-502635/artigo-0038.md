@@ -4,7 +4,7 @@
 
 2. A liberdade de imprensa implica:
 
-a) A liberdade de expressão e criação dos jornalistas e colaboradores literários, bem como a intervenção dos primeiros na orientação editorial dos respectivos órgãos de comunicação social, salvo quando pertencerem ao Estado ou tiverem natureza doutrinária ou confessional;
+a) A liberdade de expressão e criação dos jornalistas e colaboradores, bem como a intervenção dos primeiros na orientação editorial dos respectivos órgãos de comunicação social, salvo quando tiverem natureza doutrinária ou confessional;
 
 b) O direito dos jornalistas, nos termos da lei, ao acesso às fontes de informação e à protecção da independência e do sigilo profissionais, bem como o direito de elegerem conselhos de redacção;
 
@@ -19,6 +19,8 @@ c) O direito de fundação de jornais e de quaisquer outras publicações, indep
 6. A estrutura e o funcionamento dos meios de comunicação social do sector público devem salvaguardar a sua independência perante o Governo, a Administração e os demais poderes públicos, bem como assegurar a possibilidade de expressão e confronto das diversas correntes de opinião.
 
 7. As estações emissoras de radiodifusão e de radiotelevisão só podem funcionar mediante licença, a conferir por concurso público, nos termos da lei.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 22.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -1,5 +1,5 @@
-###### Artigo 247.º — (Junta de freguesia)
+###### Artigo 247.º — (Associação)
 
-1. A junta de freguesia é o órgão executivo da freguesia, sendo eleita por escrutínio secreto pela assembleia de entre os seus membros.
+As freguesias podem constituir, nos termos da lei, associações para administração de interesses comuns.
 
-2. O presidente da junta é o cidadão que encabeça a lista mais votada na eleição da assembleia ou, não existindo esta, o cidadão que para esse cargo for eleito pelo plenário.
+> Alterado pelo/a Artigo 170.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05

@@ -1,16 +1,10 @@
-###### Artigo 171.º — (Discussão e votação)
+###### Artigo 171.º — (Legislatura)
 
-1. A discussão dos projectos e propostas de lei compreende um debate na generalidade e outro na especialidade.
+1. A legislatura tem a duração de quatro sessões legislativas.
 
-2. A votação compreende uma votação na generalidade, uma votação na especialidade e uma votação final global.
+2. No caso de dissolução, a Assembleia então eleita inicia nova legislatura cuja duração será inicialmente acrescida do tempo necessário para se completar o período correspondente à sessão legislativa em curso à data da eleição.
 
-3. Se a Assembleia assim o deliberar, os textos aprovados na generalidade serão votados na especialidade pelas comissões, sem prejuízo do poder de avocação pela Assembleia e do voto final desta para aprovação global.
-
-4. São obrigatoriamente votadas na especialidade pelo Plenário as leis sobre as matérias previstas nas alíneas a) a f), h), n) e p) do artigo 167.º, bem como na alínea s) do n.º 1 do artigo 168.º
-
-5. As leis orgânicas carecem de aprovação, na votação final global, por maioria absoluta dos Deputados em efectividade de funções.
-
-6. As disposições das leis que regulam as matérias referidas nos n.os 1 e 2 do artigo 152.º e na alínea p) do artigo 167.º carecem de aprovação por maioria de dois terços dos Deputados presentes, desde que superior à maioria absoluta dos Deputados em efectividade de funções.
+> Alterado pelo/a Artigo 114.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 116.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

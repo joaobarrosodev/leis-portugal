@@ -4,13 +4,15 @@
 
 a) À retribuição do trabalho, segundo a quantidade, natureza e qualidade, observando-se o princípio de que para trabalho igual salário igual, de forma a garantir uma existência condigna;
 
-b) À organização do trabalho em condições socialmente dignificantes, de forma a facultar a realização pessoal;
+b) A organização do trabalho em condições socialmente dignificantes, de forma a facultar a realização pessoal e a permitir a conciliação da actividade profissional com a vida familiar;
 
-c) À prestação do trabalho em condições de higiene e segurança;
+c) A prestação do trabalho em condições de higiene, segurança e saúde;
 
 d) Ao repouso e aos lazeres, a um limite máximo da jornada de trabalho, ao descanso semanal e a férias periódicas pagas;
 
-e) À assistência material, quando involuntariamente se encontrem em situação de desemprego.
+e) À assistência material, quando involuntariamente se encontrem em situação de desemprego;
+
+f) A assistência e justa reparação, quando vítimas de acidente de trabalho ou de doença profissional.
 
 2. Incumbe ao Estado assegurar as condições de trabalho, retribuição e repouso a que os trabalhadores têm direito, nomeadamente:
 
@@ -22,7 +24,13 @@ c) A especial protecção do trabalho das mulheres durante a gravidez e após o 
 
 d) O desenvolvimento sistemático de uma rede de centros de repouso e de férias, em cooperação com organizações sociais;
 
-e) A protecção das condições de trabalho e a garantia dos benefícios sociais dos trabalhadores emigrantes.
+e) A protecção das condições de trabalho e a garantia dos benefícios sociais dos trabalhadores emigrantes;
+
+f) A protecção das condições de trabalho dos trabalhadores-estudantes.
+
+3. Os salários gozam de garantias especiais, nos termos da lei.
+
+> Alterado pelo/a Artigo 33.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 31.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

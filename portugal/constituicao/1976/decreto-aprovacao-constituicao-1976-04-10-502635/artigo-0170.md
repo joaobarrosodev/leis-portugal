@@ -1,20 +1,10 @@
-###### Artigo 170.º — (Iniciativa da lei e do referendo)
+###### Artigo 170.º — (Processo de urgência)
 
-1. A iniciativa da lei e do referendo compete aos Deputados, aos grupos parlamentares e ao Governo, competindo a iniciativa da lei, no respeitante às regiões autónomas, às respectivas assembleias legislativas regionais.
+1. A Assembleia da República pode, por iniciativa de qualquer Deputado ou grupo parlamentar, ou do Governo, declarar a urgência do processamento de qualquer projecto ou proposta de lei ou de resolução.
 
-2. Os Deputados, os grupos parlamentares e as assembleias legislativas regionais não podem apresentar projectos de lei, propostas de lei ou propostas de alteração que envolvam, no ano económico em curso, aumento das despesas ou diminuição das receitas do Estado previstas no Orçamento.
+2. A Assembleia pode ainda, por iniciativa das Assembleias Legislativas Regionais dos Açores ou da Madeira, declarar a urgência do processamento de qualquer proposta de lei da sua iniciativa.
 
-3. Os Deputados e os grupos parlamentares não podem apresentar projectos de referendo que envolvam, no ano económico em curso, aumento das despesas ou diminuição das receitas do Estado previstas no Orçamento.
-
-4. Os projectos e as propostas de lei e de referendo definitivamente rejeitados não podem ser renovados na mesma sessão legislativa, salvo nova eleição da Assembleia da República.
-
-5. Os projectos de lei, as propostas de lei do Governo e os projectos e propostas de referendo não votados na sessão legislativa em que tiverem sido apresentados não carecem de ser renovados na sessão legislativa seguinte, salvo termo da legislatura.
-
-6. As propostas de lei e de referendo caducam com a demissão do Governo.
-
-7. As propostas de lei da iniciativa das assembleias legislativas regionais caducam com o termo da respectiva legislatura, caducando apenas com o termo da legislatura da Assembleia da República as que já tenham sido objecto de aprovação na generalidade.
-
-8. As comissões parlamentares podem apresentar textos de substituição, sem prejuízo dos projectos e das propostas de lei e de referendo a que se referem, quando não retirados.
+> Alterado pelo/a Artigo 114.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 115.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -2,15 +2,15 @@
 
 1. Todos têm direito ao trabalho.
 
-2. O dever de trabalhar é inseparável do direito ao trabalho, excepto para aqueles que sofram diminuição de capacidade por razões de idade, doença ou invalidez.
-
-3. Incumbe ao Estado, através da aplicação de planos de política económica e social, garantir o direito ao trabalho, assegurando:
+2. Para assegurar o direito ao trabalho, incumbe ao Estado promover:
 
 a) A execução de políticas de pleno emprego;
 
 b) A igualdade de oportunidades na escolha da profissão ou género de trabalho e condições para que não seja vedado ou limitado, em função do sexo, o acesso a quaisquer cargos, trabalho ou categorias profissionais;
 
-c) A formação cultural, técnica e profissional dos trabalhadores.
+c) A formação cultural e técnica e a valorização profissional dos trabalhadores.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 31.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -1,10 +1,16 @@
-###### Artigo 158.º — (Exercício da função de Deputado)
+###### Artigo 158.º — (Direitos e regalias)
 
-1. São garantidas aos Deputados condições adequadas ao eficaz exercício das suas funções, designadamente ao indispensável contacto com os cidadãos eleitores.
+Os Deputados gozam dos seguintes direitos e regalias:
 
-2. A lei regula as condições em que a falta dos Deputados, por causa de reuniões ou missões da Assembleia, a actos ou diligências oficiais a ela estranhos constitui motivo justificado de adiamento destes.
+a) Adiamento do serviço militar, do serviço cívico ou da mobilização civil;
 
-3. As entidades públicas têm, nos termos da lei, o dever de cooperar com os Deputados no exercício das suas funções.
+b) Livre trânsito e direito a passaporte especial nas suas deslocações oficiais ao estrangeiro;
+
+c) Cartão especial de identificação;
+
+d) Subsídios que a lei prescrever.
+
+> Alterado pelo/a Artigo 102.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a Artigo 106.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-10-30 | Lei Constitucional n.º 1/82 |
 | 1989-08-07 | Lei Constitucional n.º 1/89 |
 | 1992-11-30 | Lei Constitucional n.º 1/92 |
+| 1997-10-05 | Lei Constitucional n.º 1/97 |
