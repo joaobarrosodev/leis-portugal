@@ -1,0 +1,3 @@
+###### Artigo 48.º — Aplicação do regime especial de execução de dívidas à RAM
+
+As competências atribuídas pelo [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, com as alterações do [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, ao Instituto de Gestão Financeira da Segurança Social consideram-se atribuídas, para os mesmos fins, na RAM, ao CSSM, relativamente às execuções das pessoas colectivas e pessoas singulares com sede, direcção efectiva, domicílio profissional ou residência na Madeira.
