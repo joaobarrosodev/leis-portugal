@@ -1,19 +1,37 @@
-###### Artigo 61.º-A — Contra-ordenações fiscais aduaneiras
+###### Artigo 61.º-A — Contra-ordenações fiscais
 
-1 - Constitui contra-ordenação fiscal aduaneira:
+1 - Será punido com coima de 100000$00 a 20000000$00 quem praticar um dos actos seguintes:
 
-a) Punível com coima de 200000$00 a 4000000$00, a obstrução, pelos operadores económicos ou seus representantes, à fiscalização das condições do exercício da sua actividade;
+a) Utilizar tabacos manufacturados para um fim diferente do declarado;
 
-b) Punível com coima de 10000$00 a 500000$00, a não prestação de informação prevista na lei ao serviço fiscalizador;
+b) Introduzir no consumo ou comercializar tabacos manufacturados a preço diferente do preço de venda ao público homologado;
 
-c) Puníveis com coima igual ao décuplo do imposto de consumo devido, a subtracção ou tentativa de subtracção do tabaco à fiscalização, à saída dos entrepostos fiscais de produção e transformação;
+c) Recusar, obstruir ou impedir a fiscalização das condições do exercício da sua actividade, nomeadamente a não prestação de informação legalmente prevista ao serviço fiscalizador;
 
-d) Punível com coima igual ao décuplo da diferença do imposto em causa, a comercialização de tabaco manufacturado a preço diferente do preço homologado constante da estampilha especial;
+d) Não inscrever imediatamente na contabilidade, conforme o previsto nos artigos 9.º, 10.º, 13.º, 16.º e 17.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, as expedições, recepções e introduções no consumo de tabacos manufacturados ou apresentar faltas de produtos em percentagens superiores às permitidas por lei;
 
-e) Punível com coima de 100000$00 a 1000000$00, a comercialização de embalagens de tabaco sem os dizeres obrigatórios previstos na lei;
+e) Não apresentar nas estâncias aduaneiras competentes os documentos de acompanhamento (DA e DAS), as declarações de introdução no consumo (DIC) e a autoliquidação nos prazos legalmente fixados;
 
-f) Punível com coima de 100000$00 a 1000000$00, as menções incorrectas quanto aos teores de condensado e nicotina.
+f) Expedir tabacos manufacturados em regime suspensivo sem prestação de garantia ou cujo montante do imposto em dívida seja superior ao montante da garantia;
 
-2 - Ao processamento das contra-ordenações fiscais aduaneiras são aplicáveis as disposições do Decreto-Lei n.º 376-A/89, de 25 de Outubro.
+g) Armazenar tabacos manufacturados em entreposto fiscal diferente do autorizado;
+
+h) Subtrair tabacos manufacturados à fiscalização à saída dos entrepostos fiscais de produção e transformação;
+
+i) Introduzir no consumo tabacos manufacturados que não correspondam às características físicas e de apresentação declaradas;
+
+j) Armazenar em entreposto fiscal tabacos manufacturados que não se encontrem em regime suspensivo, sem autorização da estância aduaneira competente ou, embora com autorização, tal não seja relevado contabilisticamente;
+
+l) Detiver ou consumir, em território nacional, tabacos manufacturados declarados para consumo noutro Estado membro, com violação do disposto no artigo 6.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro;
+
+m) Introduzir no consumo ou comercializar tabacos manufacturados, com violação do disposto no artigo 50.º, n.º 2;
+
+n) Introduzir no consumo ou comercializar tabacos manufacturados sem o preço de venda ao público aposto na estampilha especial prevista no artigo 50.º
+
+2 - A tentativa é punível.
+
+3 - Se os factos referidos nos números anteriores forem imputados a título de negligência a coima será reduzida a metade.
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, 2º Suplemento, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/94 - Diário da República n.º 194/1994, Série I-A de 1994-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1994-218721), em vigor a partir de 1994-08-28

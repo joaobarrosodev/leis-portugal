@@ -1,5 +1,9 @@
 ###### Artigo 15.º — Pagamento do imposto
 
-1 - O imposto liquidado nos termos do artigo 13.º deve ser pago durante o mês seguinte àquele a que disser respeito.
+1 - O imposto liquidado nos termos dos n.os 1 e 2 do artigo 13.º deverá ser pago até ao último dia útil de cada mês, relativamente às introduções no consumo processadas no mês anterior.
 
-2 - O pagamento do imposto e demais imposições do mesmo decorrentes será efectuado em local a fixar por despacho do membro do Governo competente.
+2 - Nos casos previstos no n.º 3 do artigo 13.º, as importâncias liquidadas serão pagas no prazo de cinco dias, contados a partir da data da respectiva notificação.
+
+3 - O pagamento do imposto e demais imposições do mesmo decorrentes será efectuado em local a fixar por despacho do membro do Governo competente.
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, 2º Suplemento, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28

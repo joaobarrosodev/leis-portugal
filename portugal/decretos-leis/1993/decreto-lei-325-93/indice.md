@@ -168,15 +168,17 @@
 
 [Artigo 58.º — Aquisição e destino do tabaco próprio para consumo](artigo-0058.md)
 
-[Artigo 59.º — Tabaco sujeito à acção fiscal](artigo-0059.md)
+[Artigo 59.º — Tabaco sujeição a acção fiscal](artigo-0059.md)
 
 [Artigo 60.º — Âmbito de aplicação](artigo-0060.md)
 
 ## Título VI — Infracções fiscais aduaneiras
 
-[Artigo 61.º — Contrabando qualificado](artigo-0061.md)
+[Artigo 61.º — Crimes fiscais](artigo-0061.md)
 
-[Artigo 61.º-A — Contra-ordenações fiscais aduaneiras](artigo-0061-a.md)
+[Artigo 61.º-A — Contra-ordenações fiscais](artigo-0061-a.md)
+
+[Artigo 61.º-B — Direito subsidiário](artigo-0061-b.md)
 
 ## Título VII — Disposições finais e transitórias
 
