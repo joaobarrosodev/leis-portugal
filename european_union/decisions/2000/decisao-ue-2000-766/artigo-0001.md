@@ -1,3 +1,0 @@
-###### Artigo 1.º
-
-Para efeitos da presente decisão, entende-se por "proteínas animais transformadas" a farinha de carne e ossos, a farinha de carne, a farinha de ossos, a farinha de sangue, o plasma seco e outros produtos do sangue, as proteínas hidrolisadas, a farinha de cascos, a farinha de chifres, os subprodutos do matadouro de aves, a farinha de penas, os torresmos secos, a farinha de peixe, o fosfato dicálcico, a gelatina e quaisquer outros produtos semelhantes, incluindo misturas, os alimentos para animais, os aditivos destinados à alimentação animal e as pré-misturas para alimentos para animais contendo estes produtos.
