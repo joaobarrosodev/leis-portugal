@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-01-22 | Decreto-Lei n.º 15/93 |
 | 1993-02-21 | Declaração de Rectificação n.º 20/93 |
+| 1995-04-27 | Decreto-Lei n.º 81/95 |
