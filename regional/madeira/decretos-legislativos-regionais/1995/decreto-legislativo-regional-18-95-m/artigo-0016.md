@@ -1,6 +1,8 @@
 ###### Artigo 16.º — Vigência
 
-O regime previsto no presente diploma vigorará até ao fim do ano de 1998.
+O regime previsto no presente diploma vigorará enquanto perdurarem as condições económico-sociais que motivaram a sua elaboração.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 30/98/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-1998-187521), publicado em 1998-12-29.
 
 Aprovado em sessão plenária da Assembleia Legislativa Regional, em 6 de Julho de 1995.
 
