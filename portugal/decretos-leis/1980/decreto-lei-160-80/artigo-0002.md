@@ -1,23 +1,17 @@
-###### Artigo 2.º — (Âmbito quanto às prestações)
+###### Artigo 2.º — Âmbito quanto às prestações
 
 O esquema de protecção social previsto neste diploma compreende as seguintes modalidades de prestações:
 
-1) De protecção às crianças, jovens e famílias:
+a) Subsídio familiar a crianças e jovens;
 
-a) Abono de família;
+b) Subsídio por frequência de estabelecimentos de educação especial;
 
-b) Subsídio de aleitação;
+c) Pensão de orfandade;
 
-c) Abono complementar a crianças e jovens deficientes;
+d) Pensão social de velhice e invalidez;
 
-d) Subsídio por frequência de estabelementos de educação especial;
+e) Subsídio por assistência de terceira pessoa;
 
-e) Pensão de orfandade;
+f) Equipamento social.
 
-2) De protecção aos idosos e deficientes:
-
-f) Pensal social de velhice ou invalidez;
-
-g) Suplemento de pensão a grandes inválidos;
-
-h) Equipamento social.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 133-C/97 - Diário da República n.º 124/1997, 1º Suplemento, Série I-A de 1997-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-c-1997-158180), em vigor a partir de 1997-07-01
