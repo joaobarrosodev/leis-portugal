@@ -86,6 +86,8 @@
 
 [Artigo 37.º — Condições de aposentação](estatuto-da-aposentacao/artigo-0037.md)
 
+[Artigo 37.º-A — Aposentação antecipada](estatuto-da-aposentacao/artigo-0037-a.md)
+
 [Artigo 38.º — (Aposentação extraordinária)](estatuto-da-aposentacao/artigo-0038.md)
 
 [Artigo 39.º — Aposentação voluntária](estatuto-da-aposentacao/artigo-0039.md)
@@ -118,7 +120,7 @@
 
 [Artigo 52.º — (Subscritores em serviço nos organismos de coordenação económica e na administração ultramarina)](estatuto-da-aposentacao/artigo-0052.md)
 
-[Artigo 53.º — (Cálculo da pensão)](estatuto-da-aposentacao/artigo-0053.md)
+[Artigo 53.º — Cálculo da pensão](estatuto-da-aposentacao/artigo-0053.md)
 
 [Artigo 54.º — (Pensão de aposentação extraordinária)](estatuto-da-aposentacao/artigo-0054.md)
 
