@@ -12,7 +12,7 @@ c) Certidão de despacho ministerial autorizando o registo temporário do navio 
 
 d) Original ou cópia certificada do contrato de fretamento em casco nu, com opção de compra, devidamente traduzido em língua portuguesa;
 
-e) Declaração do proprietário autorizando a nacionalização e registo temporário do navio em Portugal;
+e) Declaração do proprietário autorizando o registo temporário do navio em Portugal;
 
 f) Documento, emitido pela entidade competente do país onde o navio está registado, autorizando o registo em Portugal nos termos do presente diploma;
 
@@ -29,3 +29,5 @@ l) Documento comprovativo da autorização do Banco de Portugal;
 m) Certidão do termo da vistoria de registo.
 
 3 - É dispensada a apresentação dos documentos que já tenham instruído o requerimento referido no artigo 2.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 199/84 - Diário da República n.º 137/1984, Série I de 1984-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-1984-386594), em vigor a partir de 1984-06-15

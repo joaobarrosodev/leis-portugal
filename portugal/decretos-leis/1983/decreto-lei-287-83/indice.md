@@ -29,3 +29,5 @@
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 14.º](artigo-0014.md)
+
+[Assinatura](assinatura.md)

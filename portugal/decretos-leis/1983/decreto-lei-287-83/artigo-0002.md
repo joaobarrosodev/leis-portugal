@@ -6,7 +6,7 @@ a) Original ou cópia certificada do contrato de fretamento do navio em casco nu
 
 b) Nota descritiva das vantagens e do interesse que advém para a economia nacional e para o requerente com o registo e embandeiramento temporário do navio estrangeiro em questão;
 
-c) Declaração do proprietário autorizando a nacionalização e registo temporário do seu navio em Portugal;
+c) Declaração do proprietário autorizando o registo temporário do navio em Portugal;
 
 d) Documento, emitido pela entidade competente do país onde o navio está registado, autorizando o registo em Portugal nos termos do presente diploma;
 
@@ -15,3 +15,5 @@ e) Certidão do registo de propriedade do navio, donde constem as hipotecas e ou
 f) Cópia do certificado de arqueação do navio;
 
 g) Cópia dos certificados de segurança do navio e os da sua sociedade de classificação, devidamente válidos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 199/84 - Diário da República n.º 137/1984, Série I de 1984-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-1984-386594), em vigor a partir de 1984-06-15
