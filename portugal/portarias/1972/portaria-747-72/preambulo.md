@@ -98,17 +98,11 @@ e) O valor das entregas suplementares relativas a cada ano contratual não será
 
 (Juro)
 
-1. Os depósitos de poupança vencerão juros de taxa progressiva, com os seguintes limites máximos:
+1. (Revogado.)
 
-a) 5,75 por cento, no primeiro ano de duração do depósito;
+> Revogado pelo/a [Portaria n.º 830-A/74](https://diariodarepublica.pt/dr/detalhe/portaria/830-a-1974-251988), publicado em 1974-12-21.
 
-b) 6 por cento, no segundo ano;
-
-c) 6,25 por cento, no terceiro ano;
-
-d) 6,5 por cento, no quarto e quinto anos;
-
-e) 6,75 por cento, nos anos subsequentes.
+> Alterado pelo/a [Portaria n.º 911/73](https://diariodarepublica.pt/dr/detalhe/portaria/911-1973-195460), publicado em 1973-12-21.
 
 2. Os juros contar-se-ão anualmente sobre as importâncias sucessivamente entregues, pelo tempo em que permaneçam na conta do depósito, e poderão ser liquidados ao depositante ou capitalizados na mesma conta, considerando-se, neste último caso, como entregas suplementares, nos termos do n.º 8.º, ou, se o depositante o preferir, como prestações regulares, para os efeitos do n.º 7.º
 
