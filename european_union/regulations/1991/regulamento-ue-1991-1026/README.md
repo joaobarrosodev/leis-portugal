@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-04-26 | Regulamento (CEE) nº 1026/91 do Conselho, de 22 de Abril de 1991 |
+| 1991-04-29 | leis-portugal (ato por identificar) |
