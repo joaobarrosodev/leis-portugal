@@ -15,3 +15,5 @@
 [Artigo 6.º — (Prazos de pagamento das contribuições)](artigo-0006.md)
 
 [Artigo 7.º — (Forma e local do pagamento de contribuições)](artigo-0007.md)
+
+[Assinatura](assinatura.md)
