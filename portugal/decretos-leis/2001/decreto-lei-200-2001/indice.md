@@ -87,3 +87,7 @@
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
 [Artigo 37.º — Disposição revogatória](artigo-0037.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo Mapa — (a que se refere o n.º 1 do artigo 29.º)](anexo-mapa/anexo.md)
