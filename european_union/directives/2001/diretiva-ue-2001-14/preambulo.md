@@ -1,24 +1,24 @@
 de 26 de Fevereiro de 2001
 
-relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação da segurança
+relativa à repartição de capacidade da infra-estrutura ferroviária e à aplicação de taxas de utilização da infra-estrutura ferroviária
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 71.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0004)), em função do projecto comum aprovado pelo Comité de conciliação em 22 de Novembro de 2000,
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0004)), em função do projecto comum aprovado pelo Comité de conciliação em 22 de Novembro de 2000,
 
 (1) Uma maior integração do sector ferroviário da Comunidade constitui um elemento essencial para a realização do mercado interno e contribui para a mobilidade sustentável.
 
-(2) A Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^5^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0005)), estabelece determinados direitos de acesso, no âmbito do transporte ferroviário internacional, para as empresas de transporte ferroviário e agrupamentos internacionais de empresas de transporte ferroviário. Esses direitos pressupõem a utilização da infra-estrutura ferroviária por múltiplos utilizadores.
+(2) A Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^5^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0005)), estabelece determinados direitos de acesso, no âmbito do transporte ferroviário internacional, para as empresas de transporte ferroviário e agrupamentos internacionais de empresas de transporte ferroviário. Esses direitos pressupõem a utilização da infra-estrutura ferroviária por múltiplos utilizadores.
 
-(3) A Directiva 95/19/CE do Conselho, de 19 de Junho de 1995, relativa à repartição das capacidades de infra-estrutura ferroviária e à cobrança de taxas de utilização da infra-estrutura ([^6^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0006)), institui um enquadramento geral para a repartição de capacidades da infra-estrutura ferroviária.
+(3) A Directiva 95/19/CE do Conselho, de 19 de Junho de 1995, relativa à repartição das capacidades de infra-estrutura ferroviária e à cobrança de taxas de utilização da infra-estrutura ([^6^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0006)), institui um enquadramento geral para a repartição de capacidades da infra-estrutura ferroviária.
 
 (4) Estas directivas não impediram uma variação considerável da estrutura e do nível das taxas de utilização da infra-estrutura ferroviária, bem como da forma e duração dos processos de repartição das capacidades.
 
@@ -108,10 +108,10 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (47) É necessário tomar medidas especiais para atender à situação geopolítica e geográfica específica de determinados Estados-Membros, bem como à organização específica do sector ferroviário em diversos Estados-Membros, assegurando simultaneamente a integridade do mercado interno.
 
-(48) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0007)).
+(48) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0007)).
 
 (49) Segundo os princípios da subsidiariedade e da proporcionalidade previstos no artigo 5.º do Tratado, os objectivos da presente directiva, nomeadamente a coordenação de mecanismos nos Estados-Membros no que respeita à atribuição de capacidade de infra-estrutura ferroviária, à cobrança de taxas de utilização da referida infra-estrutura e à certificação da segurança, não podem ser suficientemente realizados pelos Estados-Membros, atendendo à necessidade de assegurar condições de acesso justas e não discriminatórias e de ter em conta as dimensões manifestamente internacionais presentes no funcionamento de elementos significativos das redes ferroviárias, podendo, pois, devido à necessidade de uma acção transnacional coordenada, ser melhor alcançados pela Comunidade. A presente directiva não excede o necessário para atingir aqueles objectivos.
 
-(50) O Regulamento (CEE) n.º 2830/77 do Conselho, de 12 de Dezembro de 1977, relativo às medidas necessárias para tornar comparáveis as contabilidades e as contas anuais das empresas de caminho-de-ferro ([^8^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0008)), o Regulamento (CEE) n.º 2183/78 do Conselho, de 19 de Setembro de 1978, relativo à fixação de princípios uniformes para o cálculo dos custos das empresas de caminho-de-ferro ([^9^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0009)), a Decisão 82/529/CEE, de 19 de Julho de 1982, relativa à formação dos preços para os transportes ferroviários internacionais de mercadorias ([^10^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0010)), e a Decisão 83/418/CEE, de 25 de Julho de 1983, relativa à autonomia comercial dos caminhos-de-ferro na gestão dos seus tráfegos internacionais de passageiros e bagagens ([^11^](http://publications.europa.eu/resource/cellar/958ff5f9-155b-4268-8620-383db91b0acf.0010.03/DOC_1#E0011)), e a Directiva 95/19/CE tornaram-se obsoletos com a presente directiva e devem, por conseguinte, ser revogados,
+(50) O Regulamento (CEE) n.º 2830/77 do Conselho, de 12 de Dezembro de 1977, relativo às medidas necessárias para tornar comparáveis as contabilidades e as contas anuais das empresas de caminho-de-ferro ([^8^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0008)), o Regulamento (CEE) n.º 2183/78 do Conselho, de 19 de Setembro de 1978, relativo à fixação de princípios uniformes para o cálculo dos custos das empresas de caminho-de-ferro ([^9^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0009)), a Decisão 82/529/CEE, de 19 de Julho de 1982, relativa à formação dos preços para os transportes ferroviários internacionais de mercadorias ([^10^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0010)), e a Decisão 83/418/CEE, de 25 de Julho de 1983, relativa à autonomia comercial dos caminhos-de-ferro na gestão dos seus tráfegos internacionais de passageiros e bagagens ([^11^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0011)), e a Directiva 95/19/CE tornaram-se obsoletos com a presente directiva e devem, por conseguinte, ser revogados,
 
 APROVARAM A PRESENTE DIRECTIVA:

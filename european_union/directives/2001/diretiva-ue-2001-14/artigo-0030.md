@@ -14,7 +14,7 @@ d) Ao regime de tarificação;
 
 e) Ao nível ou estrutura das taxas de utilização da infra-estrutura que as empresas pagam ou possam vir a pagar;
 
-f) Ao certificado de segurança, à aplicação e controlo das normas e regras de segurança.
+f) As disposições relativas ao acesso nos termos do artigo 10.º da Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^13^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0013)), alterada pela Directiva 2004/51/CE do Parlamento Europeu e do Conselho, de 30 de Abril de 2004, que altera a Directiva 91/440/CEE do Conselho relativa ao desenvolvimento dos caminhes-de-ferro comunitários ([^14^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0014)).
 
 3. A entidade reguladora deve garantir que as taxas fixadas pelo gestor da infra-estrutura cumprem o disposto no capítulo II e não são discriminatórias. A negociação do nível das taxas de utilização da infra-estrutura entre os candidatos e o gestor da infra-estrutura, só é permitida se for efectuada sob a supervisão da entidade reguladora. A entidade reguladora deve intervir se as negociações puderem ser contrárias ao disposto na presente directiva.
 
