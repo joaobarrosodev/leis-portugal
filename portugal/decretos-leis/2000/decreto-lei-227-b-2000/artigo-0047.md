@@ -8,6 +8,8 @@ b) O titular da zona de caça não cumpra de forma reiterada ou continuada obrig
 
 2 - No caso previsto na alínea a) do número anterior é devida indemnização reportada ao termo do período de concessão ou de cada período de renovação em curso.
 
-3 - Quando se tratar de ZCN, ZCM e ZCA, a revogação é determinada por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+3 - Quando se tratar de ZCA, a revogação é determinada por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 4 - Quando se tratar de ZCT, a revogação é determinada por portaria conjunta dos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.

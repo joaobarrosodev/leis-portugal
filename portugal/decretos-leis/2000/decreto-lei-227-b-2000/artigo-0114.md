@@ -6,4 +6,6 @@
 
 3 - A autorização prevista na alínea f) do n.º 1 do artigo 38.º carece de parecer favorável do Instituto da Conservação da Natureza.
 
-4 - As direcções regionais de agricultura devem comunicar ao Instituto da Conservação da Natureza as informações que lhe forem prestadas nos termos do disposto nas alíneas c) e h) do artigo 19.º, na alínea g) do n.º 1 do artigo 38.º e no n.º 1 dos artigos 39.º e 40.º
+4 - As direcções regionais de agricultura devem comunicar ao Instituto da Conservação da Natureza as informações que lhe forem prestadas nos termos do disposto nas alíneas f) e h) do artigo 19.º, na alínea g) do n.º 1 do artigo 38.º e no n.º 1 do artigo 40.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.

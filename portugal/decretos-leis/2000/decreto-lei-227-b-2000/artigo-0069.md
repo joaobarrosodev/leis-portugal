@@ -23,3 +23,7 @@ b) A licença para caça maior.
 6 - A licença regional de caça permite caçar na área da região cinegética a que respeita.
 
 7 - O exercício da caça a aves aquáticas e às espécies de caça maior só é permitido a quem, sendo titular de licença geral válida para a correspondente área, seja também titular da respectiva licença especial.
+
+8 - Por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, pode ser dispensada a licença especial de caça maior aos caçadores residentes na freguesia ou freguesias onde se situa a área a bater ou a montear aos javalis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.

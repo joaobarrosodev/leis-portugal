@@ -16,8 +16,10 @@ ii) Recursos humanos e materiais a disponibilizar pela entidade candidata;
 
 iii) Orçamento previsional e fontes de financiamento para o período de transferência;
 
-iv) Plano anual de exploração para a época venatória em que ocorra a transferência;
+iv) Plano anual de exploração para a época venatória em que ocorra a transferência ou para a seguinte, caso o tempo processual não o permita;
 
 v) Proposta dos critérios de proporcionalidade a utilizar para o acesso dos caçadores e sua fundamentação;
 
 vi) Proposta das taxas a cobrar pelo exercício da caça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.

@@ -8,7 +8,7 @@ b) Efectuar repovoamentos fora das condições previstas no n.º 1 do artigo 5.�
 
 c) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM, fixados nas respectivas portarias de constituição de ZCM e nas portarias de transferência de gestão de ZCN;
 
-d) O não cumprimento pelas respectivas entidades gestoras, de ZCN e ZCM, das obrigações constantes nas alíneas b), c), d), f), g), h) e i) do artigo 19.º;
+d) O não cumprimento, pelas respectivas entidades gestoras de ZCN e ZCM, das obrigações constantes nas alíneas b), c), d), f), g), h) e i) do artigo 19.º e no n.º 4 do artigo 23.º;
 
 e) A exigência de quaisquer contrapartidas, por parte das ZCA, a caçadores não sócios pelo exercício da caça ou de actividades de carácter venatório;
 
@@ -22,7 +22,7 @@ i) Exercício da caça em zonas de caça concessionadas sem aprovação do respe
 
 j) A prática de actividades de carácter venatório previstas no n.º 1 do artigo 51.º, fora de campos de treino de caça;
 
-k) A infracção ao disposto nos n.os 3 e 6 do artigo 51.º;
+k) A infracção ao disposto nos n.os 3 e 7 do artigo 51.º;
 
 l) A infracção ao disposto no n.º 4 do artigo 60.º;
 
@@ -36,11 +36,11 @@ p) A infracção ao disposto nos n.os 3 e 4 do artigo 73.º;
 
 q) A infracção ao disposto nas alíneas a), b) e c) do n.º 3 do artigo 75.º e alíneas a), b) e c) do n.º 1 do artigo 76.º;
 
-r) A infracção ao disposto no n.º 1 do artigo 75.º e n.º 2 do artigo 76.º;
+r) a infracção ao disposto no n.º 5 do artigo 75.º e n.º 2 do artigo 76.º;
 
 s) A infracção ao disposto no n.º 2 do artigo 79.º, n.º 5, n.º 6 e n.º 7 do artigo 80.º e n.º 3 do artigo 81.º;
 
-t) A utilização, no exercício venatório, de cães em número superior ao previsto nas alíneas b) e c) do n.º 1 e n.º 4 do artigo 80.º;
+t) A utilização, no exercício venatório, de cães em número superior ao previsto nos n.os 1 e 4 do artigo 80.º;
 
 u) A infracção ao disposto no n.º 2 do artigo 83.º;
 
@@ -74,9 +74,9 @@ ff) A infracção ao disposto nos n.os 1 e 2 do artigo 104.º;
 
 gg) A não marcação dos exemplares mortos no exercício da caça quando a mesma seja exigida nos termos do n.º 4 do artigo 104.º;
 
-hh) Deter ou transportar quantitativos de exemplares mortos de espécies cinegéticas superiores aos definidos nos termos dos n.os 5 e 6 do artigo 104.º;
+hh) Deter ou transportar quantitativos de exemplares mortos de espécies cinegéticas superiores aos definidos nos termos do n.º 1 do artigo 105.º, e bem assim a detenção, no exercício da caça, de pombos, tordos e estorninhos-malhados, depois de finda a jornada de caça a estas espécies;
 
-ii) A infracção ao disposto no n.º 6 do artigo 104.º, quando os exemplares não estejam devidamente marcados;
+ii) A infracção ao disposto no n.º 7 do artigo 104.º, quando os exemplares não estejam devidamente marcados;
 
 jj) A infracção ao disposto no n.º 8 do artigo 104.º;
 
@@ -103,3 +103,5 @@ d) De 100000$00 a 750000$00, no caso das alíneas b), e), y), aa), bb3), dd) e m
 3 - No caso de se tratar de pessoas colectivas, o montante máximo das coimas definidas nas alíneas a), b), c) e d) do número anterior é de 5000000$00.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.

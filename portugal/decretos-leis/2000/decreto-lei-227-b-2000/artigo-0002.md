@@ -53,3 +53,9 @@ x) Período de lua cheia - o período que decorre entre as cinco noites que ante
 y) Enclave - terrenos situados no interior de zona de caça não incluídos na mesma, ou que confinem com ela em, pelo menos, três quartos do seu perímetro;
 
 z) Unidade biológica - área onde se encontram reunidos os factores físicos e bióticos indispensáveis para o estabelecimento de uma determinada população em todas as fases do seu ciclo de vida.
+
+aa) Jornada de caça - exercício do acto venatório de um caçador por um dia de caça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.
+
+> Alterado pelo/a [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), publicado em 2001-12-26.
