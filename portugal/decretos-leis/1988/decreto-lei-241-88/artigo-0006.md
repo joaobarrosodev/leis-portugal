@@ -6,7 +6,7 @@ a) SNPRCN, que a coordena e orienta;
 
 b) Câmaras Municipais de Vila do Bispo, Aljezur, Odemira e Sines;
 
-c) Comissão de Coordenação da Região do Algarve, Comissão de Coordenação da Região do Alentejo, Direcção-Geral do Ordenamento do Território, Direcção-Geral da Marinha e Direcção-Geral de Hidráulica e Engenharia Agrícola.
+c) Comissão de Coordenação da Região do Algarve, Comissão de Coordenação da Região do Alentejo, Direcção-Geral do Ordenamento do Território, Direcção-Geral da Marinha, Direcção-Geral de Hidráulica e Engenharia Agrícola e Direcção-Geral dos Portos.
 
 2 - O SNPRCN é representado pelo respectivo presidente, pelo vice-presidente ou por um director de serviços com poderes delegados para o efeito.
 
@@ -33,3 +33,5 @@ f) Tomar as medidas administrativas de reposição e renaturalização previstas
 7 - A comissão directiva reunirá ordinariamente de dois em dois meses e extraordinariamente sempre que convocada por três dos seus membros.
 
 8 - A comissão directiva elabora e aprova o seu próprio regimento.
+
+> Alterado pelo/a [Lei n.º 51/90](https://diariodarepublica.pt/dr/detalhe/lei/51-1990-574312), publicado em 1990-08-27.
