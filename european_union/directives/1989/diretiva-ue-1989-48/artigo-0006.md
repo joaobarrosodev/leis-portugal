@@ -1,0 +1,13 @@
+###### Artigo 6º
+
+1. A autoridade competente do Estado-membro de acolhimento, que subordine o acesso a uma profissão regulamentada à apresentação de provas de honorabilidade, de boa conduta ou de não estar em situação de falência, ou que suspenda ou proíba o exercício dessa profissão em caso de falta profissional grave ou de infracção penal, aceitará, como prova suficiente para os nacionais dos Estados-membros que pretendam exercer essa profissão no seu território, a apresentação de documentos, emitidos pelas autoridades competentes do Estado-membro de origem ou de proveniência, comprovativos de que estão reunidas essas condições.
+
+Quando os documentos referidos no primeiro parágrafo não forem emitidos pelas autoridades competentes do Estado-membro de origem ou de proveniência, serão substituídos por uma declaração, feita sob juramento - ou, nos Estados-membros onde um tal juramento não exista, por uma declaração solene -, feita pelo interessado perante uma autoridade judicial ou administrativa competente ou, eventualmente, perante um notário ou um organismo profissional qualificado do Estado-membro de origem ou de proveniência, que emitirá um atestado fazendo fé desse juramento ou declaração solene.
+
+2. Sempre que a autoridade competente do Estado-membro de acolhimento exigir aos nacionais desse Estado-membro, para o acesso a uma profissão regulamentada ou para o seu exercício, um documento relativo à saúde física ou mental, aceitará como prova suficiente para esse efeito o documento exigido no Estado-membro de origem ou de proveniência.
+
+Sempre que o Estado-membro de origem ou de proveniência não exigir qualquer documento dessa natureza para o acesso à profissão em causa ou para o seu exercício, o Estado-membro de acolhimento aceitará dos nacionais do Estado-membro de origem ou de proveniência um certificado emitido por uma autoridade competente desse Estado correspondente aos certificados do Estado-membro de acolhimento.
+
+3. A autoridade competente do Estado-membro de acolhimento pode exigir que os documentos ou certificados referidos nos nºs 1 e 2 não tenham sido emitidos há mais de três meses.
+
+4. Sempre que a autoridade competente do Estado-membro de acolhimento exigir aos nacionais desse Estado-membro que façam um juramento ou declaração solene para o acesso a uma profissão regulamentada ou o seu exercício e quando a fórmula desse juramento ou dessa declaração não puder ser utilizada pelos nacionais dos outros Estados-membros, a autoridade competente do Estado-membro de acolhimento procurará que seja apresentada aos interessados uma fórmula apropriada e equivalente.
