@@ -48,9 +48,9 @@ d) Meras obras de manutenção e conservação das instalações;
 
 e) Equipamentos e outros bens em estado de uso;
 
-f) Veículos automóveis de peso bruto superior a 2500 kg, reboques e semi-reboques.
+f) Veículos automóveis de peso bruto superior a 3500 kg, reboques e semi-reboques.
 
-3 - As despesas com mobiliário e equipamentos sociais só poderão ser consideradas como relevantes desde que, após requerimento específico do promotor ao Ministro do Comércio e Turismo, sejam reconhecidas, por despacho deste, como de particular relevância para o projecto.
+3 - As despesas com mobiliário e equipamentos sociais só podem ser consideradas relevantes desde que sejam reconhecidas como de particular relevância para o projecto por despacho do Ministro da Economia, a requerimento do promotor.
 
 4 - A aplicação relevante só é considerada, para o efeito de financiamento, quando exista adequação do investimento ao objectivo do projecto.
 
@@ -59,3 +59,5 @@ f) Veículos automóveis de peso bruto superior a 2500 kg, reboques e semi-reboq
 6 - Para efeitos de financiamento, as aplicações relevantes não podem ultrapassar os valores absolutos ou relativos nem os condicionalismos que forem fixados em regulamento.
 
 7 - O cálculo das aplicações relevantes é efectuado a preços correntes.
+
+> Alterado pelo/a [Decreto-Lei n.º 162/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1997-162667), publicado em 1997-06-27.

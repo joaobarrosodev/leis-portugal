@@ -14,4 +14,6 @@ e) A criação ou dinamização de projectos piloto que, pelo seu carácter inov
 
 f) Estimular um melhor ambiente financeiro para as empresas do sector.
 
-2 - A qualificação de projecto especial é atribuída por despacho do Ministro do Comércio e Turismo, sob proposta fundamentada da comissão de avaliação.
+2 - A qualificação de projecto especial é atribuída por despacho do Ministro da Economia, sob proposta fundamentada da comissão de avaliação.
+
+> Alterado pelo/a [Decreto-Lei n.º 162/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1997-162667), publicado em 1997-06-27.

@@ -12,4 +12,6 @@ d) Realização de missões técnicas que se enquadrem nos objectivos do Program
 
 2 - Aplicam-se aos projectos abrangidos pelo presente subcapítulo as disposições constantes das alíneas b) a f) do n.º 2 e os n.os 3, 4, 5 e 7 do artigo 7.º
 
-3 - As aplicações referidas na alínea a) do n.º 2 do artigo 7.º só poderão ser consideradas relevantes desde que, sobre requerimento específico do promotor, um despacho do Ministro do Comércio e Turismo reconheça que a aplicação é de particular relevância para assegurar um adequado desempenho das funções da estrutura associativa.
+3 - A exclusão prevista na alínea a) do n.º 2 do artigo 7.º pode ser afastada se a referida aplicação for considerada de particular relevância para assegurar um adequado desempenho das funções da estrutura associativa por despacho do Ministro da Economia, a requerimento do promotor.
+
+> Alterado pelo/a [Decreto-Lei n.º 162/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1997-162667), publicado em 1997-06-27.
