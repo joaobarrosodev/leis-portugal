@@ -22,4 +22,6 @@
 
 [Artigo 10.º — Encargos](artigo-0010.md)
 
+[Artigo Anexo I — Esquema de apresentação da candidatura](artigo-anexo-i.md)
+
 [ANEXO — Esquema de apresentação do projecto de investimento](anexo/anexo.md)

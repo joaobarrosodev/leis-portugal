@@ -2,20 +2,16 @@
 
 Os projectos candidatos devem satisfazer as seguintes condições específicas, além do previsto no artigo 5.º do [Decreto-Lei n.º 172/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-1997-150765), de 16 de Julho:
 
-a) Incluir um diagnóstico estratégico da empresa, com uma identificação sumária de ameaças e oportunidades concorrenciais, bem como a identificação dos seus pontos fortes e fracos, incluindo necessidades de formação, como suporte à justificação do projecto;
+a) Respeitar o esquema de apresentação da candidatura constante de anexo ao presente diploma;
 
-b) Respeitar o esquema de apresentação do projecto de investimento constante do anexo ao presente diploma;
+b) Demonstrar viabilidade técnica, económica e financeira, no caso da implementação de programas estratégicos de investimento;
 
-c) Envolver um montante de investimento elegível não directamente produtivo inferior a 30000 contos;
+c) Garantir o financiamento do investimento com um mínimo de 30% de capitais próprios, no caso de investimentos não directamente produtivos, definidos nos termos da alínea a) do n.º 1 do artigo 2.º;
 
-d) Envolver um montante de investimento elegível directamente produtivo, associado a investimento não produtivo, que não ultrapasse o triplo deste;
+d) Garantir uma situação financeira pós-projecto (ano após a conclusão do projecto) equilibrada, entendida como uma autonomia financeira não inferior a 20%, no caso de programas estratégicos de investimento definidos nos termos da alínea b) do n.º 1 do artigo 2.º;
 
-e) Demonstrar viabilidade técnica, económica e financeira, no caso da implementação de programas estratégicos de investimento;
+e) Ter parecer favorável do ICEP - Investimentos, Comércio Externo e Turismo de Portugal, quando se trate de projectos que envolvam promoção ou marketing;
 
-f) Garantir o financiamento do investimento com um mínimo de 30% de capitais próprios, no caso de investimentos não directamente produtivos, definidos nos termos do n.º 1 do artigo 2.º;
+f) Ter aprovação das entidades competentes, de acordo com a natureza dos projectos, nomeadamente em matéria ambiental e de energias alternativas.
 
-g) Garantir uma situação financeira pós-projecto (ano após a conclusão do projecto) equilibrada, entendida como uma autonomia financeira não inferior a 20%, no caso de programas estratégicos de investimento definidos nos termos do n.º 2 do artigo 2.º;
-
-h) Ter parecer favorável do ICEP - Investimentos, Comércio Externo e Turismo de Portugal, quando se trate de projectos que envolvam promoção ou marketing;
-
-i) Ter aprovação das entidades competentes, de acordo com a natureza dos projectos, nomeadamente em matéria ambiental e de energias alternativas.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 76/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-1998-486932), publicado em 1998-07-03.
