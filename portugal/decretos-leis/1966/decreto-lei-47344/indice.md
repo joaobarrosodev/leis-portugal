@@ -2614,7 +2614,11 @@
 
 #### Secção VII — Arrendamento rural
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
 
 [Artigo 1064.º — (Noção e disposições aplicáveis)](anexo/artigo-1064.md)
 
@@ -2647,6 +2651,8 @@
 [Artigo 1078.º — (Subarrendamento)](anexo/artigo-1078.md)
 
 ##### Subsecção II — Arrendamento rural ao cultivador directo
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
 
 [Artigo 1079.º — (Disposições aplicáveis)](anexo/artigo-1079.md)
 
