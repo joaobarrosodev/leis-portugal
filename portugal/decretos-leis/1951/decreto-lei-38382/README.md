@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-11-09 | Decreto-Lei n.º 463/85 |
 | 1986-07-05 | Decreto-Lei n.º 172-H/86 |
 | 1993-03-08 | Decreto-Lei n.º 61/93 |
+| 2000-04-14 | Lei n.º 13/2000 e mais 1 ato |
