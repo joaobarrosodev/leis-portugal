@@ -1,0 +1,7 @@
+###### Artigo 24.º — Seguro alternativo de saúde
+
+1 - Podem ser celebrados contratos de seguro por força dos quais as entidades seguradoras assumam, no todo ou em parte, a responsabilidade pela prestação de cuidados de saúde aos beneficiários do SNS.
+
+2 - Os contratos a que se refere o número anterior não podem, em caso algum, restringir o direito de acesso aos cuidados de saúde e devem salvaguardar o direito de opção dos beneficiários, podendo, todavia, responsabilizá-los, de acordo com critérios a definir.
+
+3 - O regime de seguros a que se refere o presente artigo é definido em portaria conjunta dos Ministros das Finanças e da Saúde.

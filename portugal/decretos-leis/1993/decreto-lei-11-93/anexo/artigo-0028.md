@@ -1,0 +1,9 @@
+###### Artigo 28.º — Gestão de instituições e serviços do SNS por outras entidades
+
+1 - A gestão de instituições e serviços do SNS pode ser entregue a outras entidades mediante contrato de gestão ou a grupo de médicos em regime de convenção.
+
+2 - Através do contrato de gestão o Ministro da Saúde pode autorizar a entrega da gestão de instituições e serviços de saúde integrados no SNS, ou parte funcionalmente autónoma, a entidades públicas ou privadas, com a faculdade de realizar obras ou adquirir equipamentos, mediante a retribuição das prestações de saúde.
+
+3 - O conjunto de cláusulas a que, em regime de convenção, deve obedecer a gestão de instituições e serviços ou a prestação de cuidados de saúde no âmbio do SNS por grupos de médicos, mediante a retribuição das prestações de saúde, é aprovado por portaria do Ministro da Saúde.
+
+4 - As instituições e serviços de saúde geridos nos termos dos números anteriores integram-se no SNS, estando as entidades gestoras obrigadas a assegurar o acesso às prestações de saúde nos termos dos demais estabelecimentos.
