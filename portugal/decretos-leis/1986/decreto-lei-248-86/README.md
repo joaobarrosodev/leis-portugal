@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1986-08-25 | Decreto-Lei n.º 248/86 |
 | 1999-01-01 | Decreto-Lei n.º 343/98 |
+| 2000-05-01 | Decreto-Lei n.º 36/2000 |

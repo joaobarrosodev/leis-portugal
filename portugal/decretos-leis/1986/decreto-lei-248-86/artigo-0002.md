@@ -1,8 +1,8 @@
 ###### Artigo 2.º — (Forma do acto constitutivo)
 
-1 - O estabelecimento individual de responsabilidade limitada constitui-se mediante escritura pública, em que deve outorgar o proprietário dos bens, por si ou por intermédio de representante legalmente habilitado.
+1 - O estabelecimento individual de responsabilidade limitada constitui-se mediante documento particular, excepto se forem efectuadas entradas em bens diferentes de dinheiro para cuja transmissão seja necessária escritura pública, caso em que o acto constitutivo deve revestir esta forma.
 
-2 - A escritura deve indicar:
+2 - O documento de constituição deve conter:
 
 a) A firma, sede, objecto e capital do estabelecimento;
 
@@ -15,3 +15,5 @@ d) A data em que o estabelecimento inicia a sua actividade e o respectivo prazo 
 e) O montante aproximado dos impostos ou taxas a cujo pagamento o titular fique sujeito em virtude da constituição do estabelecimento individual de responsabilidade limitada.
 
 3 - A firma do estabelecimento será constituída pelo nome do titular, acrescido ou não de uma referência ao objecto do comércio nele exercido, e incluirá sempre o aditamento «estabelecimento individual de responsabilidade limitada» ou a sigla «E. I. R. L.».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2000 - Diário da República n.º 62/2000, Série I-A de 2000-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2000-411872), em vigor a partir de 2000-05-01
