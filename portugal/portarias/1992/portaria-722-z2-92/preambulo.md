@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Vales, município de Valpaços, com uma área de 1995 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Vales, município de Valpaços, com a área de 1642 ha.
+
+> Alterado pelo/a [Portaria n.º 1051/97](https://diariodarepublica.pt/dr/detalhe/portaria/1051-1997-667880), publicado em 1997-10-14.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1051/97](https://diariodarepublica.pt/dr/detalhe/portaria/1051-1997-667880), publicado em 1997-10-14.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Tiro, Caça e Pesca de Valpaços (registo na Direcção-Geral das Florestas n.º 1.018.87), com sede em Valpaços, a zona de caça associativa de Vales (processo n.º 1062 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 7 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00660066.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/10/238b00/54825483.pdf)
