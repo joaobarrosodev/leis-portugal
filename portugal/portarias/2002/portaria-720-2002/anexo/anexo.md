@@ -10,7 +10,9 @@ QUADRO N.º 1
 
 1.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50105012.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50105012.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50105012.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50105012.pdf)
+[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85408540.pdf)
+
+> Alterado pelo/a [Portaria n.º 1402/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1402-2003-423636), publicado em 2003-12-22.
 
 QUADRO N.º 2
 
