@@ -1,3 +1,11 @@
-###### Artigo 10.º — Unidade monetária
+###### Artigo 10.º — Fases de implementação
 
-À elaboração da contabilidade aplica-se o disposto no Decreto-Lei n.º 138/98, de 16 de Maio, que estabelece regras de contabilização a observar no processo de transição para o euro.
+1 - Durante um período transitório, que durará até 1 de Janeiro de 2001, as autarquias locais na elaboração das contas e documentos de gestão podem optar entre a aplicação do regime contabilístico anterior ou o aprovado pelo presente diploma.
+
+2 - Até à data referida no número anterior devem ser elaborados e aprovados o inventário e respectiva avaliação, bem como o balanço inicial, os documentos previsionais e o sistema de controlo interno.
+
+3 - As autarquias locais que optem por aplicar desde já o POCAL devem previamente elaborar e aprovar os documentos referidos no número anterior.
+
+4 - A elaboração das contas das autarquias locais segundo o plano aprovado pelo presente diploma é obrigatória a partir do exercício relativo ao ano de 2001, com excepção do plano plurianual de investimentos, cuja apreciação e aprovação só é obrigatória a partir de 1 de Janeiro de 2002.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 162/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/162-1999-570561), em vigor a partir de 1999-09-19

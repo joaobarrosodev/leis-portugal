@@ -1,7 +1,5 @@
-###### Artigo 11.º — Fases de implementação
+###### Artigo 11.º — Regiões Autónomas
 
-1 - Até 1 de Janeiro de 2000 devem ser elaborados e aprovados o inventário e respectiva avaliação, bem como o sistema de controlo interno.
+O disposto no presente diploma aplica-se às Regiões Autónomas dos Açores e da Madeira, com as necessárias adaptações.
 
-2 - Os documentos previsionais e, quando aplicável, o balanço inicial devem igualmente estar concluídos na data prevista no número anterior.
-
-3 - As autarquias locais devem iniciar a elaboração de contas segundo o plano aprovado pelo presente diploma no exercício relativo ao ano de 2000.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 162/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/162-1999-570561), em vigor a partir de 1999-09-19
