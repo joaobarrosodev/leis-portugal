@@ -38,6 +38,8 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 375-A/99 - Diário da República n.º 220/1999, Suplemento n.º 1, Série I-A de 1999-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-a-1999-508858), em vigor a partir de 1999-10-20
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 224-A/96 - Diário da República n.º 274/1996, Suplemento n.º 2, Série I-A de 1996-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-a-1996-553668), em vigor a partir de 1997-01-01

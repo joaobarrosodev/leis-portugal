@@ -6,7 +6,9 @@
 
 3 - O imposto sobre as sucessões e doações considera-se assegurado desde que esteja instaurado o respectivo processo de liquidação e dele conste o prédio a que o registo se refere.
 
-4 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial, partilha extrajudicial e escritura de doação, bem como às que tenham ocorrido há mais de 20 anos.
+4 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial, partilha extrajudicial e escritura de doação, bem como relativamente a qualquer outra transmissão, desde que tenham decorrido os prazos de caducidade da liquidação ou de prescrição previstos nas leis fiscais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17
 

@@ -8,7 +8,7 @@ b) Os factos jurídicos que determinem a constituição ou a modificação da pr
 
 c) Os factos jurídicos confirmativos de convenções anuláveis ou resolúveis que tenham por objecto os direitos mencionados na alínea a);
 
-d) A emissão do alvará de loteamento, seus aditamentos e alterações;
+d) A autorização de loteamento, seus aditamentos e alterações;
 
 e) A mera posse;
 
@@ -26,7 +26,7 @@ l) A locação financeira e as suas transmissões;
 
 m) O arrendamento por mais de 6 anos e as suas transmissões ou sublocações, exceptuado o arrendamento rural;
 
-n) A penhora, o arresto, a apreensão em processo de falência ou insolvência e o arrolamento, bem como quaisquer outros actos ou providências que afectem a livre disposição de bens;
+n) A penhora, o arresto, a apreensão em processo de falência e o arrolamento, bem como quaisquer outros actos ou providências que afectem a livre disposição de bens;
 
 o) O penhor, a penhora, o arresto e o arrolamento de créditos garantidos por hipoteca ou consignação de rendimentos e quaisquer outros actos ou providências que incidam sobre os mesmos créditos;
 
@@ -47,5 +47,7 @@ v) A concessão em bens do domínio público e as suas transmissões, quando sob
 x) Os factos jurídicos que importem a extinção de direitos, ónus ou encargos registados.
 
 2 - O disposto na alínea a) do número anterior não abrange a comunicabilidade de bens resultante do regime matrimonial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-10-01
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17

@@ -2,9 +2,13 @@
 
 1 - A apresentação pode ser feita pelo correio.
 
-2 - O apresentante deve enviar os documentos e a requisição em carta registada, fazendo-os acompanhar do respectivo preparo e identificando-se nos termos previstos no n.º 2 do artigo 42.º
+2 - O apresentante deve enviar os documentos e a requisição em carta registada, acompanhados do respectivo preparo, identificando-se nos termos previstos nos n.os 2 e 3 do artigo 42.º
 
 3 - A apresentação é anotada no Diário, com a observação «Correspondência», no dia da recepção e imediatamente após a última apresentação feita pessoalmente, observando-se o disposto no artigo 63.º, se necessário.
+
+4 - No prazo de cinco dias após a feitura do registo, os documentos que serviram de base à sua realização são devolvidos aos interessados, por meio de carta registada, juntamente com fotocópia dos registos efectuados e o excesso de preparo, se o houver.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 255/93 - Diário da República n.º 164/1993, Série I-A de 1993-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1993-389636), em vigor a partir de 1993-08-15
 

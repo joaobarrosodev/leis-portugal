@@ -1,5 +1,5 @@
-###### Artigo 115.º — (Conteúdo)
+###### Artigo 115.º — (Fotocópia dos registos lavrados)
 
-1 - Quando não for apresentado ou passado título de registo, é entregue ao interessado, por cada requisição, uma nota de registo de modelo oficial, com indicação do número das descrições e das inscrições ou averbamentos efectuados, e menção da natureza, se os registos forem provisórios.
+Por cada pedido de registo é gratuitamente enviada ou entregue aos interessados uma fotocópia não certificada dos actos lavrados.
 
-2 - A nota de registo é assinada pelo conservador ou ajudante, sendo pago por verba o selo devido pela totalidade dos actos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10

@@ -1,5 +1,5 @@
-###### Artigo 106.º — (Espécies)
+###### Artigo 106.º — (Finalidade das bases de dados)
 
-1 - O registo prova-se por meio de títulos de registo, certidões, fotocópias e notas de registo.
+As bases de dados do registo predial têm por finalidade organizar e manter actualizada a informação respeitante à situação jurídica dos prédios, com vista à segurança do comércio jurídico, nos termos e para os efeitos previstos na lei, não podendo ser utilizada para qualquer outra finalidade com aquela incompatível.
 
-2 - O período de validade exigido para os documentos referidos no número anterior pode ser prorrogado por períodos sucessivos de igual duração, através de confirmação da conservatória.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10

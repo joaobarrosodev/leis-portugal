@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-06-01 | Decreto-Lei n.º 67/96 |
 | 1997-01-01 | Decreto-Lei n.º 224-A/96 |
 | 1999-10-20 | Decreto-Lei n.º 375-A/99 |
+| 2000-01-10 | Decreto-Lei n.º 533/99 |

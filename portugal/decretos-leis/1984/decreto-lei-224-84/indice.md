@@ -142,6 +142,8 @@
 
 [Artigo 41.º — (Princípio da instância)](codigo-do-registo-predial/artigo-0041.md)
 
+[Artigo 41.º-A — (Apresentação por notário)](codigo-do-registo-predial/artigo-0041-a.md)
+
 [Artigo 42.º — (Elementos da requisição)](codigo-do-registo-predial/artigo-0042.md)
 
 ### Capítulo III — Documentos
@@ -160,7 +162,7 @@
 
 [Artigo 47.º — (Aquisição e hipoteca antes de lavrado o contrato)](codigo-do-registo-predial/artigo-0047.md)
 
-[Artigo 48.º — (Aquisição por arrematação judicial)](codigo-do-registo-predial/artigo-0048.md)
+[Artigo 48.º — (Aquisição por venda judicial)](codigo-do-registo-predial/artigo-0048.md)
 
 [Artigo 49.º — (Aquisição em comunhão hereditária)](codigo-do-registo-predial/artigo-0049.md)
 
@@ -300,21 +302,43 @@
 
 [Artigo 105.º — (Buscas)](codigo-do-registo-predial/artigo-0105.md)
 
-### Capítulo II — Meios de prova
+### Capítulo II — Protecção de dados pessoais
 
-[Artigo 106.º — (Espécies)](codigo-do-registo-predial/artigo-0106.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
-#### Secção I — Títulos de registo
+#### Secção I — Bases de dados
 
-[Artigo 107.º — (Emissão dos títulos)](codigo-do-registo-predial/artigo-0107.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
-[Artigo 108.º — (Elementos a anotar no título)](codigo-do-registo-predial/artigo-0108.md)
+[Artigo 106.º — (Finalidade das bases de dados)](codigo-do-registo-predial/artigo-0106.md)
 
-[Artigo 109.º — (Valor probatório dos títulos)](codigo-do-registo-predial/artigo-0109.md)
+[Artigo 107.º — (Entidade responsável pelo tratamento das bases de dados)](codigo-do-registo-predial/artigo-0107.md)
 
-[Artigo 110.º — (Conferência com as matrizes)](codigo-do-registo-predial/artigo-0110.md)
+[Artigo 108.º — (Dados recolhidos)](codigo-do-registo-predial/artigo-0108.md)
 
-#### Secção II — Certidões e fotocópias
+[Artigo 109.º — (Modo de recolha)](codigo-do-registo-predial/artigo-0109.md)
+
+#### Secção II — Comunicação e acesso aos dados
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-10-01
+
+[Artigo 109.º-A — Comunicação de dados](codigo-do-registo-predial/artigo-0109-a.md)
+
+[Artigo 109.º-B — Condições da comunicação de dados](codigo-do-registo-predial/artigo-0109-b.md)
+
+[Artigo 109.º-C — Acesso directo aos dados](codigo-do-registo-predial/artigo-0109-c.md)
+
+[Artigo 109.º-D — Direito à informação](codigo-do-registo-predial/artigo-0109-d.md)
+
+[Artigo 109.º-E — Segurança da informação](codigo-do-registo-predial/artigo-0109-e.md)
+
+[Artigo 109.º-F — Sigilo](codigo-do-registo-predial/artigo-0109-f.md)
+
+### Capítulo III — Meios de prova
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
+
+[Artigo 110.º — (Espécies)](codigo-do-registo-predial/artigo-0110.md)
 
 [Artigo 111.º — (Requisição)](codigo-do-registo-predial/artigo-0111.md)
 
@@ -324,9 +348,7 @@
 
 [Artigo 114.º — (Certidões para instrução de processos)](codigo-do-registo-predial/artigo-0114.md)
 
-#### Secção III — Notas de registo
-
-[Artigo 115.º — (Conteúdo)](codigo-do-registo-predial/artigo-0115.md)
+[Artigo 115.º — (Fotocópia dos registos lavrados)](codigo-do-registo-predial/artigo-0115.md)
 
 ## Título VI — Do suprimento, da rectificação e da reconstituição do registo
 
@@ -386,19 +408,15 @@
 
 ## Título VII — Da impugnação das decisões do conservador
 
-### Capítulo I — Disposições gerais
+[Artigo 140.º — (Admissibilidade do recurso)](codigo-do-registo-predial/artigo-0140.md)
 
-[Artigo 140.º — (Reclamação)](codigo-do-registo-predial/artigo-0140.md)
+[Artigo 141.º — (Prazo do recurso)](codigo-do-registo-predial/artigo-0141.md)
 
-[Artigo 141.º — (Formalidades da reclamação)](codigo-do-registo-predial/artigo-0141.md)
+[Artigo 142.º — (Interposição do recurso)](codigo-do-registo-predial/artigo-0142.md)
 
-[Artigo 142.º — (Recurso hierárquico)](codigo-do-registo-predial/artigo-0142.md)
+[Artigo 143.º — (Audição do notário)](codigo-do-registo-predial/artigo-0143.md)
 
-[Artigo 143.º — (Apreciação do recurso hierárquico)](codigo-do-registo-predial/artigo-0143.md)
-
-[Artigo 144.º — (Registos dependentes)](codigo-do-registo-predial/artigo-0144.md)
-
-### Capítulo II — Recurso contencioso
+[Artigo 144.º — (Apreciação do recurso hierárquico)](codigo-do-registo-predial/artigo-0144.md)
 
 [Artigo 145.º — (Recurso contencioso)](codigo-do-registo-predial/artigo-0145.md)
 
@@ -406,9 +424,15 @@
 
 [Artigo 147.º — (Recurso da sentença)](codigo-do-registo-predial/artigo-0147.md)
 
-[Artigo 148.º — (Valor do recurso e isenção)](codigo-do-registo-predial/artigo-0148.md)
+[Artigo 147.º-A — Valor do recurso e isenção](codigo-do-registo-predial/artigo-0147-a.md)
 
-[Artigo 149.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0149.md)
+[Artigo 147.º-B — Direito subsidiário](codigo-do-registo-predial/artigo-0147-b.md)
+
+[Artigo 147.º-C — Impugnação da conta dos actos e da recusa de passagem de certidões](codigo-do-registo-predial/artigo-0147-c.md)
+
+[Artigo 148.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0148.md)
+
+[Artigo 149.º — (Registos dependentes)](codigo-do-registo-predial/artigo-0149.md)
 
 ## Título VIII — Disposições diversas
 

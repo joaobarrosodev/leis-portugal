@@ -6,4 +6,6 @@
 
 3 - O registo convertido em definitivo conserva a prioridade que tinha como provisório.
 
-4 - Em caso de recusa, o registo feito na sequência de recurso ou reclamação julgados procedentes conserva a prioridade correspondente à apresentação do acto recusado.
+4 - Em caso de recusa, o registo feito na sequência de recurso julgado procedente conserva a prioridade correspondente à apresentação do acto recusado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10

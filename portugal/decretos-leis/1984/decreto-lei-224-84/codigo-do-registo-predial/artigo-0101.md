@@ -22,7 +22,9 @@ i) A consignação judicial de rendimentos de imóveis objecto de inscrição de
 
 j) A transmissão dos arrendamentos inscritos e os subarrendamentos;
 
-l) A transmissão de concessões inscritas.
+l) A transmissão de concessões inscritas;
+
+m) A transmissão da locação financeira.
 
 2 - São registados nos mesmos termos:
 
@@ -42,7 +44,9 @@ f) O cancelamento total ou parcial dos registos.
 
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
 
-5 - A inscrição da aquisição por arrematação em hasta pública determina o averbamento oficioso de cancelamento dos registos que são judicialmente mandados cancelar.
+5 - A inscrição de aquisição, em processo de execução, de bens penhorados determina o averbamento oficioso de cancelamento dos registos que forem judicialmente mandados cancelar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17
 

@@ -1,3 +1,5 @@
-###### Artigo 48.º — (Aquisição por arrematação judicial)
+###### Artigo 48.º — (Aquisição por venda judicial)
 
-O registo provisório de aquisição por arrematação judicial é feito com base em certidão comprovativa da arrematação e do depósito da décima parte do preço e das despesas prováveis.
+Nos casos de venda judicial em que a lei dispense o adquirente do depósito da totalidade do preço, o registo provisório de aquisição é feito com base em certidão comprovativa da identificação do adquirente, do objecto e do depósito da parte do preço exigida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
