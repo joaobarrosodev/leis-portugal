@@ -40,6 +40,18 @@ Limitações quantitativas
 
 A matrícula e a inscrição no curso estão sujeitas às limitações quantitativas a fixar anualmente por portaria conjunta dos Ministros da Educação e do Comércio e Turismo, sob proposta da ESHTE.
 
+4.º-A
+
+Supranumerários
+
+1 - Para além das vagas fixadas nos termos do n.º 4.º, pode ainda ser criado um contingente especial destinado a estudantes nacionais dos países africanos de expressão portuguesa, desde que a sua candidatura seja apresentada previamente pela via diplomática, no âmbito dos acordos de cooperação firmados pelo Estado Português.
+
+2 - O número de vagas deste contingente é fixado pelo director da Escola e não pode ser superior a 10% das vagas fixadas nos termos do n.º 4.º
+
+3 - Os estudantes a que se refere o n.º 1 devem satisfazer as condições de acesso fixadas nos termos do n.º 3.º e estão sujeitos, se excederem o número de vagas fixadas nos termos do n.º 4.º, às regras e critérios de selecção e seriação estabelecidos pela presente portaria.
+
+> Aditado pelo/a [Portaria n.º 1151/97](https://diariodarepublica.pt/dr/detalhe/portaria/1151-1997-687024), publicado em 1997-11-12.
+
 5.º
 
 Concurso de acesso
@@ -169,6 +181,14 @@ O plano de estudo do curso é o fixado em anexo à presente portaria.
 Duração
 
 A duração do curso é de dois anos lectivos.
+
+15.º-A
+
+Horário pós-laboral
+
+O curso pode funcionar em horário pós-laboral, com o plano de estudos e duração fixados pelos n.os 14.º e 15.º
+
+> Aditado pelo/a [Portaria n.º 1151/97](https://diariodarepublica.pt/dr/detalhe/portaria/1151-1997-687024), publicado em 1997-11-12.
 
 16.º
 
