@@ -15,3 +15,5 @@ Realçando a experiência já adquirida, o caminho já percorrido pela legislaç
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Assinatura do/a [Decreto-Lei n.º 61/97 - Diário da República n.º 71/1997, Série I-A de 1997-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-1997-526180), em vigor a partir de 1997-03-30
