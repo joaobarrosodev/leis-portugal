@@ -9,3 +9,5 @@
 [Artigo 3.º — Regulamentação](artigo-0003.md)
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
+
+[Assinatura](assinatura.md)
