@@ -18,6 +18,16 @@ Criação
 
 O Instituto Politécnico de Faro, através da sua Escola Superior de Educação, confere o diploma do curso de Professores do Ensino Básico na variante de Educação Física, ministrando, em consequência, o respectivo curso.
 
+1.º-A
+
+Curso de Professores do Ensino Básico na variante de Educação Física
+
+1 - O curso de Professores do Ensino Básico na variante de Educação Física poderá ser ministrado em Faro e em Vila Real de Santo António.
+
+2 - À transferência de alunos entre as duas localidades onde a Escola Superior de Educação poderá ministrar o curso aplicam-se, com as necessárias adaptações, as regras do regime de transferência.
+
+> Aditado pelo/a [Portaria n.º 1060/92](https://diariodarepublica.pt/dr/detalhe/portaria/1060-1992-585022), publicado em 1992-11-13.
+
 2.º
 
 Plano de estudos
