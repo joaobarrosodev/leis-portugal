@@ -10,7 +10,7 @@ c) Rendimentos e situação patrimonial do titular e dos restantes membros do ag
 
 d) Situações determinantes da dispensa de disponibilidade activa para a inserção profissional;
 
-e) Identificação dos principais problemas que condicionam a autonomia social e económica do titular e dos membros do seu agregado familiar;
+e) Identificação dos principais problemas e das situações jurídico-legais que condicionam a autonomia social e económica do titular e dos membros do seu agregado familiar;
 
 f) Identificação das capacidades e potencialidades reveladas pelo titular e pelos membros do seu agregado familiar que devam subscrever o programa de inserção;
 
@@ -19,3 +19,5 @@ g) Parecer do técnico responsável pela elaboração do relatório social sobre
 h) Projecto de programa de inserção, elaborado em conjunto pelo técnico referido na alínea anterior, pelo titular da prestação e pelos membros do respectivo agregado familiar em condições de o subscrever.
 
 2 - O relatório social tem natureza confidencial, sem prejuízo de deverem ser extractados os elementos necessários, por um lado, à confirmação ou refutação das declarações constantes do requerimento para atribuição da prestação e, por outro, à fundamentação do projecto de programa de inserção a apresentar ao núcleo executivo da CLA.
+
+> Alterado pelo/a [Decreto-Lei n.º 84/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2000-275431), publicado em 2000-05-11.

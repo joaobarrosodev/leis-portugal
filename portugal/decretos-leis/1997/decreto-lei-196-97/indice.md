@@ -50,6 +50,8 @@
 
 [Artigo 20.º — Periodicidade do pagamento](artigo-0020.md)
 
+[Artigo 20.º-A — Compensação](artigo-0020-a.md)
+
 ### CAPÍTULO V — Processo de atribuição da prestação
 
 [Artigo 21.º — Competência para atribuição da prestação](artigo-0021.md)
@@ -74,13 +76,13 @@
 
 [Artigo 31.º — Indeferimento liminar](artigo-0031.md)
 
-[Artigo 32.º — Remessa para elaboração do relatório social](artigo-0032.md)
+[Artigo 32.º — Remessa para elaboração de relatório social](artigo-0032.md)
 
 [Artigo 33.º — Informação social](artigo-0033.md)
 
 [Artigo 34.º — Despacho decisório](artigo-0034.md)
 
-[Artigo 35.º — Audição prévia do requerente](artigo-0035.md)
+[Artigo 35.º — Audição do requerente](artigo-0035.md)
 
 ### CAPÍTULO VI — Programa de inserção
 
@@ -94,23 +96,31 @@
 
 [Artigo 40.º — Acordo de inserção](artigo-0040.md)
 
-[Artigo 41.º — Acompanhamento do acordo de inserção](artigo-0041.md)
+[Artigo 41.º — Acompanhamento do programa de inserção](artigo-0041.md)
 
 [Artigo 42.º — Revisão do acordo de inserção](artigo-0042.md)
 
-[Artigo 43.º — Consequências da não celebração ou do incumprimento](artigo-0043.md)
+[Artigo 43.º — Não celebração ou incumprimento do acordo pelo titular](artigo-0043.md)
+
+[Artigo 43.º-A — Não celebração ou incumprimento do acordo por membro do agregado familiar](artigo-0043-a.md)
+
+[Artigo 43.º-B — Alteração da residência](artigo-0043-b.md)
 
 ### CAPÍTULO VII — Revisão da prestação
 
 [Artigo 44.º — Situações determinantes da revisão](artigo-0044.md)
 
-[Artigo 45.º — Excepção ao recálculo da prestação](artigo-0045.md)
+[Artigo 45.º — Excepção à revisão da prestação](artigo-0045.md)
 
 [Artigo 46.º — Suspensão da prestação](artigo-0046.md)
 
 [Artigo 47.º — Cessação da prestação](artigo-0047.md)
 
-[Artigo 48.º — Produção de efeitos](artigo-0048.md)
+[Artigo 47.º-A — Manutenção dos programas de inserção](artigo-0047-a.md)
+
+[Artigo 48.º — Produção de efeitos da alteração da prestação](artigo-0048.md)
+
+[Artigo 48.º-A — Restituição das prestações indevidamente pagas](artigo-0048-a.md)
 
 ### CAPÍTULO VIII — Disposições transitórias e finais
 
