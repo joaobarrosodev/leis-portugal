@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-11-22 | Decreto-Lei n.º 43345 |
+| 1972-10-13 | leis-portugal (ato por identificar) |
