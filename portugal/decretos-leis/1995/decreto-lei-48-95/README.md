@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-06-01 | Lei n.º 7/2000 |
 | 2001-07-18 | Lei n.º 77/2001 |
 | 2001-08-30 | Lei n.º 100/2001 e mais 3 atos |
+| 2001-12-22 | Decreto-Lei n.º 323/2001 |

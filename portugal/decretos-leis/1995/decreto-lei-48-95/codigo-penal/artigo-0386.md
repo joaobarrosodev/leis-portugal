@@ -10,4 +10,14 @@ c) Quem, mesmo provisória ou temporariamente, mediante remuneração ou a títu
 
 2 - Ao funcionário são equiparados os gestores, titulares dos órgãos de fiscalização e trabalhadores de empresas públicas, nacionalizadas, de capitais públicos ou com participação maioritária de capital público e ainda de empresas concessionárias de serviços públicos.
 
-3 - A equiparação a funcionário, para efeito da lei penal, de quem desempenhe funções políticas é regulada por lei especial.
+3 - São ainda equiparadas ao funcionário, para efeitos do disposto nos artigos 372.º a 374.º:
+
+a) Os magistrados, funcionários, agentes e equiparados da União Europeia, independentemente da nacionalidade e residência;
+
+b) Os funcionários nacionais de outros Estados-Membros da União Europeia, quando a infracção tiver sido cometida, total ou parcialmente, em território português;
+
+c) Todos os que exerçam funções idênticas às descritas no n.º 1 no âmbito de qualquer organização internacional de direito público de que Portugal seja membro, quando a infracção tiver sido cometida, total ou parcialmente, em território português.
+
+4 - A equiparação a funcionário, para efeito da lei penal, de quem desempenhe funções políticas é regulada por lei especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01
