@@ -1,0 +1,67 @@
+## ANEXO I A — MAR BÁLTICO
+
+Os TAC nesta zona, com excepção do da solha, são todos adoptados no âmbito da IBSFC.
+
+>POSIÇÃO NUMA TABELA>
+
+Condições especiais:
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+Condições especiais:
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+Condições especiais:
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+Condições especiais:
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+Condições especiais:
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
