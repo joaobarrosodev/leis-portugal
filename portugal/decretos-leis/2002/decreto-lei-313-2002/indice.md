@@ -34,6 +34,8 @@
 
 [Artigo 12.º — Entrada em serviço das instalações](artigo-0012.md)
 
+[Artigo 12.º-A — Declaração de conformidade da instalação](artigo-0012-a.md)
+
 [Artigo 13.º — Capacidade técnica](artigo-0013.md)
 
 [Artigo 14.º — Seguro de responsabilidade civil](artigo-0014.md)
@@ -56,7 +58,9 @@
 
 [Artigo 20.º — Marcação CE de conformidade](artigo-0020.md)
 
-### Capítulo VIII — Fiscalização e regime sancionatório
+### Capítulo VIII — Fiscalização, regime sancionatório e taxas
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2004 - Diário da República n.º 136/2004, Série I-A de 2004-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2004-286112), em vigor a partir de 2004-06-16
 
 [Artigo 21.º — Fiscalização](artigo-0021.md)
 
@@ -65,6 +69,8 @@
 [Artigo 23.º — Instrução dos processos e aplicação das coimas](artigo-0023.md)
 
 [Artigo 24.º — Produto das coimas](artigo-0024.md)
+
+[Artigo 24.º-A — Taxas](artigo-0024-a.md)
 
 ### Capítulo IX — Disposições finais e transitórias
 
@@ -77,6 +83,8 @@
 [Artigo 28.º — Regulamentação](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Subsistemas de uma instalação](anexo-i/anexo.md)
 
