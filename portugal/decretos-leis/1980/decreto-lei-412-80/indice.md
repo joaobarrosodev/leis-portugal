@@ -42,7 +42,7 @@
 
 [Artigo 17.º — (Prazos de requerimento)](artigo-0017.md)
 
-[Artigo 18.º — (Provimento em instituições particulares de solariedade social)](artigo-0018.md)
+[Artigo 18.º — (Provimento em instituições de solidariedade social e tutelares de menores)](artigo-0018.md)
 
 ### CAPÍTULO IV — Concurso de docentes
 
