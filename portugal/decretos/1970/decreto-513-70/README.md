@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1970-11-30 | Rectificação |
 | 1980-11-12 | Decreto Regulamentar n.º 13/80 |
 | 1987-01-02 | Decreto-Lei n.º 404/86 |
+| 1991-03-23 | Decreto-Lei n.º 110/91 |

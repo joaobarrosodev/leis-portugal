@@ -11,3 +11,5 @@
 5. Em caso de reincidência, as multas fixadas neste artigo poderão ser elevadas para o dobro.
 
 6. As multas serão aplicadas pela Direcção-Geral dos Serviços Eléctricos, com recurso para o Secretário de Estado da Indústria no prazo do seu pagamento voluntário.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 110/91 - Diário da República n.º 64/1991, Série I-A de 1991-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1991-475949), em vigor a partir de 1991-03-23
