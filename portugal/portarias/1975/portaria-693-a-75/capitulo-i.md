@@ -10,11 +10,15 @@ a) Ser cidadão português;
 
 b) Ter aptidão física verificada em inspecção médica, efectuada pelo júri de admissão ao concurso para oficiais médicos, nomeado para o efeito por despacho do Chefe do Estado-Maior do Exército (CEME), sobre proposta do director do Serviço de Saúde Militar;
 
-c) Não ter mais de 30 anos de idade no dia 31 de Dezembro do corrente ano;
+c) Ter idade igual ou inferior a 30 anos de idade no dia 31 de Dezembro do ano de abertura do concurso, excepto no que respeita aos militares dos quadros permanentes;
+
+> Alterado pelo/a [Portaria n.º 547/89](https://diariodarepublica.pt/dr/detalhe/portaria/547-1989-619944), publicado em 1989-07-17.
 
 d) Estar legalmente habilitado com as licenciaturas em Medicina, Farmácia ou Medicina Veterinária;
 
-e) Ter cumprido ou estar a cumprir o serviço militar, sem prejuízo de casos especiais a serem apreciados pela Direcção do Serviço de Saúde (DSS);
+e) Encontrarem-se abrangidos pela Lei do Serviço Militar e com a sua situação regularizada perante os imperativos decorrentes desta lei e seu regulamento;
+
+> Alterado pelo/a [Portaria n.º 547/89](https://diariodarepublica.pt/dr/detalhe/portaria/547-1989-619944), publicado em 1989-07-17.
 
 f) Não ter sido condenado nos tribunais civis ou militares em pena que o impossibilite de seguir a carreira das armas ou de ingressar no corpo de oficiais do quadro permanente do Exército.
 
