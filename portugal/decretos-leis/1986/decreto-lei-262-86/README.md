@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-07-12 | Decreto-Lei n.º 162/2002 |
 | 2003-06-09 | Decreto-Lei n.º 107/2003 |
 | 2004-04-25 | Decreto-Lei n.º 88/2004 |
+| 2005-01-23 | Declaração de Rectificação n.º 7/2005 e mais 1 ato |
