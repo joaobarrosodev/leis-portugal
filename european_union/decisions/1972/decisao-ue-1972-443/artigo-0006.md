@@ -1,4 +1,4 @@
-###### Artigo 6o
+###### Artigo 6.º
 
 1. As empresas da indústria de carvão devem comunicar à Comissão as transacções por alinhamento no mercado comum que incluam um transporte marítimo. Esta comunicação deve referir o montante do frete marítimo em que se baseou o cálculo da redução de alinhamento.
 
