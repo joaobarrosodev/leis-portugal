@@ -26,7 +26,7 @@
 
 #### Secção II — Ramos de actividade
 
-[Artigo 9.º — Enumeração](artigo-0009.md)
+[Artigo 9.º — Ramos de actividade](artigo-0009.md)
 
 ##### Subsecção I — Ramo de engenharia sanitária
 

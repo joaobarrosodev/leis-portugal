@@ -8,7 +8,7 @@ b) Horário acrescido.
 
 2 - O trabalho em regime de tempo parcial pode ser prestado nas situações e nos termos previstos na lei geral aplicável à função pública.
 
-3 - Em função das condições e necessidades do regular e eficiente funcionamento dos serviços, poderão ser delimitados períodos de prestação de trabalho em serviços de urgência, até ao limite máximo de doze horas semanais, bem como ser adoptadas modalidades de horário de trabalho previstas na lei geral aplicável à função pública, designadamente horários desfasados, de acordo com regras a definir por despacho do Ministro da Saúde.
+3 - Em função das condições e necessidades do regular e eficiente funcionamento dos serviços, serão delimitados períodos de prestação de trabalho em serviços de urgência, até ao limite máximo de doze horas semanais, bem como adoptadas modalidades de horário de trabalho previstas na lei geral aplicável à função pública, designadamente horários desfasados, de acordo com regras a definir por despacho do Ministro da Saúde.
 
 4 - Às modalidades de tempo completo e de horário acrescido corresponde a prestação de trinta e cinco horas e de quarenta e duas horas de trabalho normal por semana, respectivamente.
 
@@ -17,3 +17,5 @@ b) Horário acrescido.
 6 - Os técnicos superiores de saúde que exerçam funções em condições que envolvam excepcional risco usufruirão de direitos especiais quanto às condições de prestação de trabalho, em termos a definir por decreto-lei.
 
 7 - Aos técnicos superiores de saúde no exercício de funções dirigentes ou com idade superior a 50 anos poderá ser concedida, a seu pedido, dispensa de prestação de serviço de urgência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20

@@ -1,4 +1,4 @@
-###### Artigo 9.º — Enumeração
+###### Artigo 9.º — Ramos de actividade
 
 1 - A carreira dos técnicos superiores de saúde desenvolve-se por ramos de actividade que a seguir se indicam juntamente com as correspondentes licenciaturas adequadas:
 
@@ -8,7 +8,7 @@ Licenciaturas em Engenharia do Ambiente, Engenharia Civil, Engenharia Química e
 
 Ramo de farmácia:
 
-Licenciaturas em Farmácia, Ciências Farmacêuticas e as antigas licenciaturas em Ciências Farmacêuticas (ramo A e opção A);
+Licenciaturas em Ciências Farmacêuticas e antigas licenciaturas em Farmácia e Ciências Farmacêuticas (opção A e ramo A);
 
 Ramo de física hospitalar:
 
@@ -16,15 +16,11 @@ Licenciaturas em Física, Físico-Químicas e Engenharia Física;
 
 Ramo de genética:
 
-Licenciaturas em Biologia, Bioquímica, Ciências Farmacêuticas, Farmácia e Química;
+Licenciaturas em Biologia, Bioquímica, Ciências Farmacêuticas, Química e antigas licenciaturas em Farmácia e Ciências Farmacêuticas (opção B e ramo B e opção C e ramo C);
 
 Ramo de laboratório:
 
-Licenciaturas em Biologia, Bioquímica, Ciências Farmacêuticas, Farmácia, Química e as antigas licenciaturas em Ciências Farmacêuticas (opção C ou ramo C);
-
-Ramo laboratorial de medicina nuclear e radiações ionizantes:
-
-Licenciaturas em Biologia, Ciências Farmacêuticas, Ciências Físico-Químicas, Engenharia Electrotécnica, Engenharia Química, Farmácia, Física e Química;
+Licenciaturas em Biologia, Bioquímica, Ciências Farmacêuticas, Química, Química Aplicada, Química Tecnológica e antigas licenciaturas em Farmácia e Ciências Farmacêuticas (opção B e ramo B e opção C e ramo C);
 
 Ramo de nutrição:
 
@@ -34,12 +30,14 @@ Ramo de veterinária:
 
 Licenciatura em Medicina Veterinária.
 
+Ramo de psicologia clínica:
+
+Licenciatura em Psicologia e em Psicologia Clínica.
+
 2 - Os ramos reflectem a diferenciação e qualificação profissionais, sem prejuízo da intercomplementaridade de formação e da devida cooperação profissional.
 
 3 - Por portaria conjunta dos Ministros da Saúde e das Finanças podem incluir-se no âmbito da carreira prevista neste diploma outros ramos de actividade.
 
 4 - O elenco das licenciaturas previstas no n.º 1 deste artigo pode ser alterado por portaria do Ministro da Saúde.
 
-> Nota: [Artigo 24.º, Decreto-Lei n.º 109/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2017-108074438) Revogado, a partir de 31 de agosto de 2017, o n.º 1 do presente artigo, na parte que respeita ao ramo de farmácia.
-
-> Nota: [Artigo 1.º, Portaria n.º 159/2016 - Diário da República n.º 110/2016, Série I de 2016-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/159-2016-74604862) Para efeitos de ingresso no estágio da carreira de técnico superior de saúde é aditado ao elenco das licenciaturas previstas no n.º 1 do presente artigo, para o ramo de nutrição, as licenciaturas em Dietética e em Dietética e Nutrição, e posse da respetiva cédula profissional.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20

@@ -10,6 +10,10 @@
 
 a) Farmácia hospitalar;
 
-b) Farmacoterapia.
+b) Farmacoterapia;
+
+c) Radiofarmácia.
 
 5 - Poderão ser reconhecidas outras áreas profissionais específicas, por portaria do Ministro da Saúde.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20
