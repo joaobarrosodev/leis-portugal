@@ -38,12 +38,14 @@ Tresmalho (para a captura de anádromos);
 
 5) Rapeta, peneira ou peneiro (para a captura de meixão);
 
-6) Berbigoeiro, apenas na preia-mar.
+6) Berbigoeira, apenas na baixa-mar;
 
 7) Berbigoeiro (para a captura de berbigão);
 
 8) Cana de pesca e linha de mão.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a [Portaria n.º 398/98 - Diário da República n.º 158/1998, Série I-B de 1998-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/398-1998-484831), em vigor a partir de 1998-07-16
 
 > Alterado pelo/a [Portaria n.º 1091/95 - Diário da República n.º 205/1995, Série I-B de 1995-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/1091-1995-546612), em vigor a partir de 1995-09-10
