@@ -8,10 +8,12 @@ Art. 72.º Em cada direcção de finanças existirá uma comissão de revisão d
 
 Presidente - o director de finanças do distrito.
 
-Vogais - um delegado da Fazenda Nacional, nomeado pelo director-geral das Contribuições e Impostos, e dois delegados do respectivo comércio ou indústria, designados pelo organismo que a nível distrital represente os contribuintes.
+Vogais - um delegado da Fazenda Nacional, nomeado pelo director-geral das Contribuições e Impostos, e dois delegados do respectivo ramo de comércio ou indústria, designados pelo organismo que a nível distrital represente os contribuintes.
 
 ...
 
 Art. 79.º ...
 
 § 4.º As revisões referidas no corpo deste artigo e no § 2.º serão notificadas ao contribuinte pela forma prevista no § 4.º do artigo 70.º, podendo, no caso de revisão efectuada pelo chefe da repartição de finanças, tanto o contribuinte como a Fazenda Nacional, representada pelo Ministério Público, reclamar nos termos do mesmo artigo, no prazo de quinze dias a contar da notificação.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 209/1979, Série I de 1979-09-10](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-370622), em vigor a partir de 1979-09-10
