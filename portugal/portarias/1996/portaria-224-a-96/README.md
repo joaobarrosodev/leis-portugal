@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-07-20 | Portaria n.º 452-A/2000 |
 | 2000-08-03 | Portaria n.º 538-A/2000 |
 | 2000-09-14 | Portaria n.º 773-A/2000 |
+| 2000-09-28 | Portaria n.º 897-A/2000 |
