@@ -10,15 +10,15 @@ Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos 
 
 1971 ... 100000000$00
 
-1972 ... 175000000$00
+1972 ... 215000000$00
 
-1973 ... 175000000$00
+1973 ... 240000000$00
 
-1974 ... 175000000$00
+1974 ... 150000000$00
 
-1975 ... 65000000$00
+1975 ... 3478315$00
 
-1976 ... 18478315$00
+> Alterado pelo/a [Portaria n.º 767/72](https://diariodarepublica.pt/dr/detalhe/portaria/767-1972-685640), publicado em 1972-12-23.
 
 ... 708478315$00
 
