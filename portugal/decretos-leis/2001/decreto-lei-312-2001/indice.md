@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Critérios de selecção de pedidos para atribuição da capacidade de recepção de energia eléctrica](artigo-0013.md)
 
-[Artigo 14.º — Atribuição do ponto de recepção de energia eléctrica por concurso](artigo-0014.md)
+[Artigo 14.º — Atribuição de potência através de procedimento concursal](artigo-0014.md)
 
 [Artigo 15.º — Limitação da capacidade de recepção de energia eléctrica](artigo-0015.md)
 
@@ -51,6 +51,8 @@
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Pedido de informação prévia](anexo-i/anexo.md)
 
