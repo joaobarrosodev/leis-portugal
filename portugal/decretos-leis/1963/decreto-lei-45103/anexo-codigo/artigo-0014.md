@@ -46,11 +46,15 @@ Estão isentos de contribuição industrial:
 
 22.º Os exploradores de minas, pelos lucros correspondentes à produção de minérios e carvões para directa aplicação na metalurgia nacional, quando por eles fornecidos aos estabelecimentos metalúrgicos.
 
-23.º As explorações apícolas;
+23.º Os que exerçam directamente a pesca, embora com auxílio de familiares, mas sem intervenção de capital estranho;
 
-24.º Os rendimentos de natureza comercial ou industrial que constituam matéria colectável do imposto sobre a indústria agrícola.
+24.º As explorações apícolas;
+
+25.º Os rendimentos de natureza comercial ou industrial que constituam matéria colectável do imposto sobre a indústria agrícola.
 
 § único. São excluídas da isenção a que se refere o n.º 16.º as concessionárias de produção térmica em centrais que utilizem combustíveis estrangeiros, com inobservância das condições fixadas no § único do artigo 67.º do Decreto-Lei n.º 43335, de 19 de Novembro de 1960.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 375/74 - Diário do Governo n.º 193/1974, 1º Suplemento, Série I de 1974-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-1974-401755), em vigor a partir de 1974-08-25.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 237/70 - Diário do Governo n.º 122/1970, Série I de 1970-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1970-142369), em vigor a partir de 1970-06-01.
 
