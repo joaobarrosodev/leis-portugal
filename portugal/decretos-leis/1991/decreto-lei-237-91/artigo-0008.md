@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Capital social
 
-1 - As SACEG devem ter realizado um capital social mínimo fixado por portaria do Ministro das Finanças.
+O capital social das SACEG será obrigatoriamente representado por acções nominativas ou ao portador registadas.
 
-2 - As SACEG só podem constituir-se depois de os accionistas fundadores fazerem prova de realização do capital social referido no número precedente.
-
-3 - O capital social será obrigatoriamente representado por acções nominativas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/94 - Diário da República n.º 22/1994, Série I-A de 1994-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-1994-495494), em vigor a partir de 1994-02-01

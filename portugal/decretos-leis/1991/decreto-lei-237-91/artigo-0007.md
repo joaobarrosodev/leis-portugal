@@ -15,3 +15,5 @@ d) Indicação do montante do capital social;
 e) Estudo de viabilidade económica e financeira.
 
 3 - O Banco de Portugal poderá solicitar aos requerentes informações ou elementos complementares e efectuar as averiguações que considere necessárias ou úteis à elaboração do seu parecer ou à instrução do processo de autorização.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/94 - Diário da República n.º 22/1994, Série I-A de 1994-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-1994-495494), em vigor a partir de 1994-02-01
