@@ -12,7 +12,7 @@ d) Um representante da Fundação do Desporto;
 
 e) Um representante da Confederação do Desporto de Portugal;
 
-f) Um representante de cada uma das ligas profissionais, constituídas nos termos da Lei de Bases do Sistema Desportivo;
+f) Um representante de cada uma das federações unidesportivas em que se disputem competições desportivas de natureza profissional, bem como das respectivas ligas profissionais, constituídas nos termos da Lei de Bases do Sistema Desportivo;
 
 g) Um representante do Clube Nacional de Imprensa Desportiva;
 
@@ -20,14 +20,24 @@ h) Um representante do Gabinete Coordenador do Desporto Escolar;
 
 i) Um representante das instituições de ensino superior que leccionem cursos no âmbito do desporto, a designar pelo Conselho de Reitores das Universidades Portuguesas;
 
-j) Dois representantes de organizações sócio-profissionais, sendo um em representação das organizações sindicais dos praticantes desportivos profissionais e outro das associações de classe dos restantes agentes desportivos profissionais;
+j) Um representante da Confederação Portuguesa das Associações de Treinadores;
 
-l) Um representante do Instituto Nacional para Aproveitamento dos Tempos Livres dos Trabalhadores;
+l) Um representante das organizações sindicais de praticantes desportivos profissionais;
 
-m) Um representante de cada uma das Regiões Autónomas, nomeados pelos Governos Regionais;
+m) Um representante do Instituto Nacional para Aproveitamento dos Tempos Livres dos Trabalhadores;
 
-n) Um representante da Associação Nacional de Municípios Portugueses;
+n) Um representante de cada uma das Regiões Autónomas, nomeados pelos Governos Regionais;
 
-o) Seis pessoas de reconhecido mérito no âmbito da actividade desportiva, a designar pelo membro do Governo responsável pela área do desporto.
+o) Um representante da Associação Nacional de Municípios Portugueses;
 
-2 - Sempre que exista mais de uma organização sócio-profissional, os representantes referidos na alínea j) do número anterior são designados pelo Comité Olímpico de Portugal, em regime de rotatividade, de entre as organizações existentes.
+p) Um representante da modalidade desportiva individual olímpica mais representativa;
+
+q) Seis pessoas de reconhecido mérito no âmbito da actividade desportiva, a designar pelo membro do Governo responsável pela área do desporto.
+
+2 - Sempre que exista mais de uma organização sindical de praticantes desportivos profissionais, o representante referido na alínea l) do número anterior é designado pelo Comité Olímpico de Portugal, em regime de rotatividade, de entre as organizações existentes.
+
+3 - O representante previsto na alínea p) do n.º 1 do presente artigo é designado pelo Comité Olímpico de Portugal.
+
+4 - A representação das federações unidesportivas mencionadas na alínea f) do n.º 1 do presente artigo será feita pelos respectivos presidentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 336/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-2001-536643), em vigor a partir de 2001-12-25
