@@ -1,0 +1,53 @@
+**Regulamento (CE) n.o 2887/2000 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2000, relativo à oferta de acesso desagregado ao lacete local (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 336 de 30/12/2000 p. 0004 - 0008*
+
+Regulamento (CE) n.o 2887/2000 do Parlamento Europeu e do Conselho
+
+de 18 de Dezembro de 2000
+
+relativo à oferta de acesso desagregado ao lacete local
+
+(Texto relevante para efeitos do EEE)
+
+O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, o seu artigo 95.o,
+
+Tendo em conta a proposta da Comissão,
+
+Tendo em conta o parecer do Comité Económico e Social(1),
+
+Deliberando nos termos do artigo 251.o do Tratado(2),
+
+Considerando o seguinte:
+
+(1) As conclusões do Conselho Europeu de Lisboa de 23 e 24 de Março de 2000 assinalam que, para que a Europa tire pleno partido do potencial de crescimento e criação de emprego da economia digital baseada no conhecimento, é necessário que as empresas e os cidadãos tenham acesso a uma infra-estrutura de comunicações de classe mundial e a preços moderados, bem como a uma ampla gama de serviços. Nelas se apelou aos Estados-Membros para que, em colaboração com a Comissão, trabalhassem no sentido de fomentar a concorrência nas redes de acesso local antes do final de 2000, e assegurar a oferta de acesso desagregado ao lacete local, contribuindo assim para uma redução substancial dos custos associados à utilização da Internet. O Conselho Europeu de Santa Maria da Feira, realizado em 20 de Junho de 2000, aprovou o Plano de Acção eEurope proposto, que atribui prioridade imediata à oferta de acesso desagregado ao lacete local.
+
+(2) A desagregação do lacete local complementará as disposições de direito comunitário vigentes que garantem o serviço universal e o acesso, a preços acessíveis, a todos os cidadãos através do reforço da concorrência, da garantia da eficiência económica e da aquisição de um benefício máximo para os utilizadores.
+
+(3) O "lacete local" é o circuito físico em pares de condutores metálicos entrançados da rede telefónica pública fixa que liga o ponto terminal da rede nas instalações do assinante ao repartidor principal ou a uma instalação equivalente. Como assinala o 5.o relatório da Comissão sobre a aplicação do pacote regulamentar das telecomunicações, a rede de acesso local continua a ser um dos segmentos menos concorrenciais do mercado de telecomunicações liberalizado. Os novos operadores não dispõem de infra-estruturas de rede alternativas de grande cobertura e não podem, com as tecnologias tradicionais, igualar as economias de escala e a cobertura dos operadores designados como tendo poder de mercado significativo no mercado das redes telefónicas públicas fixas. Esta situação tem origem no facto de a instalação das infra-estruturas de acesso local em fio metálico ter sido efectuada ao longo de um período de tempo significativo por operadores protegidos por direitos exclusivos e que puderam, assim, financiar os seus custos de investimento com preços de monopólio.
+
+(4) A Resolução do Parlamento Europeu, de 13 de Junho de 2000, sobre a Comunicação da Comissão relativa à Análise do Quadro Regulamentar das Comunicações, de 1999, sublinha a importância de permitir que o sector desenvolva infra-estruturas que promovam o crescimento das comunicações electrónicas e do comércio electrónico e a importância de estabelecer uma regulamentação que apoie esse crescimento. A resolução frisa que a desagregação do lacete local é, neste momento, pertinente sobretudo para as infra-estruturas metálicas das entidades dominantes e que o investimento em infra-estruturas alternativas deve poder garantir uma rendibilidade razoável, uma vez que tal poderá facilitar a expansão dessas infra-estruturas nas zonas em que a sua penetração é ainda baixa.
+
+(5) A oferta directa de novos lacetes em fibra óptica de elevada capacidade aos principais utilizadores constitui um mercado específico, que está a desenvolver-se em condições de concorrência, com novos investimentos. O presente regulamento refere-se, por conseguinte, ao acesso aos lacetes locais metálicos, sem prejuízo das obrigações nacionais no que se refere a outros tipos de acesso às infra-estruturas locais.
+
+(6) Não seria economicamente viável para os novos operadores duplicar toda a infra-estrutura de acesso local em fio metálico do operador histórico num prazo razoável. As infra-estruturas alternativas, como a televisão por cabo, os satélites e os lacetes locais sem fios não oferecem de momento a mesma funcionalidade nem a mesma ubiquidade, embora as situações dos diferentes Estados-Membros possam variar.
+
+(7) O acesso desagregado ao lacete local permite aos novos operadores entrar em concorrência com os operadores notificados, oferecendo serviços de transmissão de dados de alto débito para o acesso permanente à Internet e para aplicações multimédia a partir da tecnologia da linha de assinante digital (Digital Subscriber Line, DSL), bem como serviços de telefonia vocal. Um pedido razoável de acesso desagregado implica que o acesso é necessário para a prestação dos serviços do beneficiário e que a sua recusa poderia impedir, restringir ou distorcer a concorrência no sector.
+
+(8) O presente regulamento impõe a obrigação de oferta de acesso desagregado ao lacete local em fio metálico exclusivamente para os operadores de rede designados pelas autoridades reguladoras nacionais como tendo um poder de mercado significativo no mercado de oferta de redes telefónicas públicas fixas, nos termos das disposições comunitárias aplicáveis (a seguir designados "operadores notificados"). Os Estados-Membros já notificaram a Comissão dos nomes dos operadores das redes públicas fixas que têm poder de mercado significativo nos termos do anexo I, parte 1, da Directiva 97/33/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1997, relativa à interligação no sector das telecomunicações com o objectivo de assegurar o serviço universal e a interoperabilidade através da aplicação dos princípios da oferta de rede aberta (ORA)(3), e da Directiva 98/10/CE do Parlamento Europeu e do Conselho, de 26 de Fevereiro de 1998, relativa à aplicação da oferta de rede aberta (ORA) à telefonia vocal e ao serviço universal de telecomunicações num ambiente concorrencial(4).
+
+(9) Não se pode exigir que o operador notificado ofereça tipos de acesso que não tem condições para disponibilizar, por exemplo, caso o cumprimento de um pedido possa originar a violação dos direitos de um terceiro independente. A obrigação de oferecer acesso desagregado ao lacete local não implica que os operadores notificados tenham de instalar infra-estruturas de rede locais inteiramente novas especificamente para satisfazer os pedidos dos beneficiários.
+
+(10) Embora a negociação comercial constitua o método preferencial para acordar as condições técnicas e as tarifas de acesso ao lacete local, a experiência mostra que é necessária uma intervenção reguladora na maioria dos casos, dada a diferença de poder negocial entre o novo operador e o operador notificado, e a falta de alternativas. Em determinadas circunstâncias, a autoridade reguladora nacional pode, de acordo com a legislação comunitária, intervir por iniciativa própria para assegurar a concorrência leal, a eficácia económica e o máximo benefício para os utilizadores finais. O incumprimento pelo operador notificado dos prazos acordados deverá dar direito ao beneficiário a receber uma indemnização.
+
+(11) As regras de determinação dos custos e de tarifação das linhas de assinante e recursos conexos deverão ser transparentes, não-discriminatórias e objectivas, para garantir a equidade. As regras de tarifação devem possibilitar ao fornecedor do lacete local a cobertura dos custos pertinentes incorridos e a obtenção de um lucro razoável, de modo a garantir o desenvolvimento a longo prazo e a modernização das infra-estruturas de acesso local. As regras de tarifação devem igualmente promover uma concorrência equitativa e sustentável, sem perder de vista a necessidade do investimento em infra-estruturas alternativas, e garantir que não haja distorções da concorrência, nomeadamente uma compressão das margens entre os preços dos serviços por grosso e a retalho do operador notificado. É importante que as autoridades responsáveis pela concorrência sejam consultadas a este respeito.
+
+(12) Os operadores notificados deverão fornecer a terceiros informações e oferecer-lhes um acesso desagregado nas mesmas condições e com a mesma qualidade que fornecem aos seus próprios serviços ou às empresas suas associadas. A publicação, pelo operador notificado, de uma oferta de referência adequada para o acesso desagregado ao lacete local, dentro de um curto prazo e preferencialmente na Internet, sob a supervisão da autoridade reguladora nacional, contribuiria para criar condições de mercado transparentes e não discriminatórias.
+
+(13) Na Recomendação 2000/417/CE, de 25 de Maio de 2000, sobre o acesso separado à linha de assinante: permitir o fornecimento concorrencial de uma ampla gama de serviços de comunicações electrónicas, incluindo serviços multimédia de banda larga e Internet de elevado débito(5), e na Comunicação de 26 de Abril de 2000(6), a Comissão forneceu orientações detalhadas com o objectivo de assistir as autoridades reguladoras nacionais na regulação equitativa das diferentes formas de oferta de acesso desagregado ao lacete local.
+
+(14) De acordo com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado, o objectivo de assegurar um quadro harmonizado para a oferta de acesso desagregado ao lacete local a fim de possibilitar o fornecimento de uma infra-estrutura de comunicações de classe mundial e a preços moderados e de uma ampla gama de serviços às empresas e cidadãos na Comunidade não pode ser realizado pelos Estados-Membros de forma segura, harmonizada e atempada, podendo, pois, ser melhor alcançado pela Comunidade. De acordo com o princípio da proporcionalidade consagrado no mesmo artigo, as disposições do presente regulamento não excedem o necessário para atingir esse objectivo. Estas disposições são adoptadas sem prejuízo de disposições nacionais conformes com o direito comunitário que estabeleçam medidas mais pormenorizadas, por exemplo em matéria de partilha virtual de locais.
+
+(15) O presente regulamento vem complementar o quadro regulamentar das telecomunicações, em especial as Directivas 97/33/CE e 98/10/CE. O novo quadro regulamentar para as comunicações electrónicas deverá integrar disposições adequadas que permitam substituir o presente regulamento,
+
+ADOPTARAM O PRESENTE REGULAMENTO:
