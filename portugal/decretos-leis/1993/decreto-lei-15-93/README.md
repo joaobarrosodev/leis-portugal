@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-09-08 | Lei n.º 45/96 |
 | 2000-09-02 | Decreto-Lei n.º 214/2000 |
 | 2001-02-25 | Decreto-Lei n.º 69/2001 |
+| 2001-08-30 | Lei n.º 101/2001 e mais 1 ato |
