@@ -146,13 +146,29 @@ b) Máquinas industriais ... 100$00
 
 c) Veículos cujos pesos e dimensões excedem os previstos nos artigos 18.º e 19.º do Código da Estrada (por veículo e por viagem) ... 100$00
 
+5.3 - Aprovação de contentores por modelo e passagem do respectivo certificado, de acordo com a resolução n.º 31 do grupo de peritos dos problemas aduaneiros relativos a transportes do Comité dos Transportes Interiores da Comissão Económica para a Europa ... 7500$00
+
+> Aditado pelo/a [Portaria n.º 476/78](https://diariodarepublica.pt/dr/detalhe/portaria/476-1978-299012), publicado em 1978-08-22.
+
 II - Ensino de condução
 
 1 - Instrução:
 
 a) Licenças de aprendizagem ... 100$00
 
-b) Exame para instrutor ... 500$00
+b) Exame para instrutor:
+
+1) Exame teórico (por tipo de ensino) ... 600$00
+
+2) Exame prático:
+
+1) De teoria da condução ... 600$00
+
+2) De mecânica automóvel ... 600$00
+
+3) De prática da condução (por classe de veículos) ... 600$00
+
+> Alterado pelo/a [Portaria n.º 322/80](https://diariodarepublica.pt/dr/detalhe/portaria/322-1980-473110), publicado em 1980-06-07.
 
 c) Licença para o serviço de instrução (por veículo):
 
@@ -165,6 +181,16 @@ c) Licença para o serviço de instrução (por veículo):
 4) Automóveis pesados ... 500$00
 
 5) Tractores agrícolas ... 150$00
+
+d) Curso de formação de instrutor:
+
+1) Teoria da condução ... 2000$00
+
+2) Mecânica automóvel ... 2000$00
+
+3) Prática da condução ... 2000$00
+
+> Aditado pelo/a [Portaria n.º 322/80](https://diariodarepublica.pt/dr/detalhe/portaria/322-1980-473110), publicado em 1980-06-07.
 
 2 - Escolas de condução:
 

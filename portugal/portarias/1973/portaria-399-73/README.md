@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-06-07 | Portaria n.º 399/73 |
+| 1980-06-07 | Portaria n.º 476/78 e mais 1 ato |
