@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-05-01 | Decreto-Lei n.º 64-A/2000 |
 | 2001-09-04 | Decreto-Lei n.º 237/2001 |
 | 2002-01-01 | Decreto-Lei n.º 322-A/2001 e mais 1 ato |
+| 2003-09-22 | Decreto-Lei n.º 194/2003 |

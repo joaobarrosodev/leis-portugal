@@ -96,6 +96,8 @@ Assim:
 
 Ao abrigo da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 322-A/2001 - Diário da República n.º 288/2001, Suplemento n.º 1, Série I-A de 2001-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
