@@ -1,7 +1,5 @@
 ###### Artigo 26.º — Situação contributiva perante a Segurança Social
 
-1 - Não serão efectuados quaisquer pagamentos relativos à comparticipação pública nacional necessária à intervenção do FSE sempre que as entidades beneficiárias, directa ou indirectamente, não demonstrem ter a sua situação contributiva regularizada perante a Segurança Social.
+(Revogado.)
 
-2 - Para efeitos do disposto no número anterior, sempre que houver lugar a qualquer pagamento, deverá ser remetida ao DAFSE certidão comprovativa de que a entidade tem a sua situação contributiva regularizada perante a Segurança Social.
-
-3 - As entidades que, nos termos do presente diploma, organizem programas quadro deverão observar o procedimento previsto nos número anteriores relativamente às entidades que beneficiem desses programas.
+> Revogado pelo/a Artigo 4.º do/a [Despacho Normativo n.º 257/91](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/257-1991-331414), publicado em 1991-11-11.
