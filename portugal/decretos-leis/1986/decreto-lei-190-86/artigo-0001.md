@@ -7,3 +7,5 @@
 3 - As DRA são serviços dotados de autonomia administrativa, cuja acção se desenvolve em regiões agrárias, agrupando zonas agrárias.
 
 4 - As regiões e as zonas agrárias por elas compreendidas são as constantes do mapa I anexo ao presente diploma.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 46/89 - Diário da República n.º 38/1989, Série I de 1989-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1989-611345), em vigor a partir de 1989-02-20

@@ -73,3 +73,5 @@
 [Artigo 31.º — (Transição de pessoal dirigente)](artigo-0031.md)
 
 [Artigo 32.º — (Revogação de legislação anterior)](artigo-0032.md)
+
+[Assinatura](assinatura.md)
