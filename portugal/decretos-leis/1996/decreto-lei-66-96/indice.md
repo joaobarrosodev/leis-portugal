@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME JURÍDICO DOS EMOLUMENTOS DO TRIBUNAL DE CONTAS
 
 ### Capítulo I — Disposições gerais
