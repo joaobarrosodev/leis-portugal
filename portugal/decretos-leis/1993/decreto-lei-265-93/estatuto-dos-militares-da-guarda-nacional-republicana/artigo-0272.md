@@ -1,21 +1,33 @@
 ###### Artigo 272.º — Condições gerais de admissão
 
-O militar que obedeça aos requisitos referidos no artigo anterior pode concorrer ao curso de formação de praças desde que satisfaça as seguintes condições:
+Podem concorrer ao curso de formação de praças os cidadãos que satisfaçam as condições seguintes:
 
-a) Ser cidadão português de origem;
+a) Tenham nacionalidade portuguesa;
 
-b) Possuir qualidades morais e comportamento cívico que se ajustem às características expressas no artigo 2.º;
+b) Possuam qualidades morais e comportamento cívico que se ajustem às características expressas no artigo 2.º;
 
-c) Não ter sido condenado por qualquer crime;
+c) Não tenham sido condenados por qualquer crime doloso;
 
-d) Estar classificado na 1.ª classe de comportamento militar ou na 2.ª classe sem castigos, podendo ser admitido aquele que tenha sido punido com pena inferior a 10 dias de detenção, desde que a natureza da(s) falta(s) não colida(m) com as características de «soldado da lei» definidas no artigo 2.º;
+d) Não tenham menos de 20 nem tenham completado 28 anos de idade em 31 de Dezembro do ano de ingresso;
 
-e) Se em regime de contrato, ser autorizado a concorrer e a ser admitido na Guarda pelo respectivo CEM;
+e) Tenham, no mínimo, 1,60 m de altura se forem candidatos femininos e 1,65 m se forem candidatos masculinos e tenham robustez física necessária ao serviço da Guarda;
 
-f) Ter menos de 26 anos de idade em 31 de Dezembro do ano de ingresso;
+f) Tenham reconhecida aptidão física e psíquica e cumprido as leis de vacinação obrigatória;
 
-g) Ter, no mínimo, 1,65 m de altura e o aspecto, proporções e robustez física necessários ao serviço da Guarda;
+g) Tenham como habilitações literárias mínimas o 9.º ano de escolaridade ou equivalente;
 
-h) Ter reconhecida aptidão física e psíquica;
+h) Não estejam abrangidos pelo estatuto de objector de consciência;
 
-i) Ter as habilitações literárias exigidas para inscrição no concurso de admissão.
+i) Tenham cumprido a Lei do Serviço Militar;
+
+j) No caso de terem cumprido ou estarem a cumprir o serviço militar:
+
+i) Tenham sido, ou sejam, praças ou sargentos das Forças Armadas; e
+
+ii) Estejam na 1.ª classe de comportamento militar ou na 2.ª classe sem castigo, tendo sido punidos com pena inferior a 10 dias de detenção, desde que a natureza da(s) falta(s) não colida(m) com as características de 'soldado da lei' definidas no artigo 2.º;
+
+l) Sendo militares em regime de contrato, sejam autorizados a concorrer e a ser admitidos na Guarda pelo respectivo chefe de estado-maior;
+
+m) Não estejam inibidos do exercício de funções públicas ou interditos para o exercício das funções a que se candidatam.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 297/98 - Diário da República n.º 224/1998, Série I-A de 1998-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-1998-244949), em vigor a partir de 1998-10-01
