@@ -9,3 +9,5 @@ a) Se aquele a quem o processo respeita cometer, depois dos 16 anos, crime a que
 b) Se o tribunal requisitante tiver fundadas razões para crer que o acusado é delinquente de difícil correcção;
 
 c) Quando se trate de elementos que interessem à apreciação de pedido de indemnização por danos resultantes da conduta do menor.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

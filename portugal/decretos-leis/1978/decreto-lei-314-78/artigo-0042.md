@@ -3,3 +3,5 @@
 1 - Em qualquer altura do processo tutelar, o tribunal pode ordenar, a título provisório, as medidas e providências referidas no artigo 19.º e as diligências que se tornem indispensáveis para assegurar a sua execução efectiva; do mesmo modo, podem ser provisoriamente alteradas as medidas e providências já decretadas a título definitivo.
 
 2 - Para efeito do disposto no número anterior, o tribunal procederá às averiguações sumárias que julgue necessárias, podendo ainda recorrer às autoridades policiais e permitir às pessoas a quem incumba o cumprimento das suas decisões a entrada, durante o dia, em qualquer casa, mesmo usando da força.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

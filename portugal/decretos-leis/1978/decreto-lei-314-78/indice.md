@@ -4,7 +4,11 @@
 
 ## Título I — Dos tribunais de menores
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 ### Capítulo I — Natureza, fins e organização
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 1.º — (Natureza)](artigo-0001.md)
 
@@ -16,6 +20,8 @@
 
 ### Capítulo II — Funcionamento
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 5.º — (Funcionamento)](artigo-0005.md)
 
 [Artigo 6.º — (Serviço de apoio social)](artigo-0006.md)
@@ -26,6 +32,8 @@
 
 ### Capítulo III — Atribuições dos magistrados
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 9.º — (Juízes)](artigo-0009.md)
 
 [Artigo 10.º — (Curadores de menores)](artigo-0010.md)
@@ -33,6 +41,8 @@
 [Artigo 11.º — (Envio de mapas)](artigo-0011.md)
 
 ### Capítulo IV — Medidas aplicáveis
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07
 
@@ -74,7 +84,11 @@
 
 ### Capítulo V — Processo tutelar
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 30.º — (Competência exclusiva dos tribunais de menores)](artigo-0030.md)
 
@@ -111,6 +125,8 @@
 [Artigo 46.º — (Revisão de decisões)](artigo-0046.md)
 
 #### Secção II — Formalismo processual
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 47.º — (Iniciativa processual)](artigo-0047.md)
 
@@ -162,9 +178,15 @@
 
 ## Título II — Dos estabelecimentos tutelares de menores
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 ### Capítulo I — Organização e funcionamento
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 #### Secção I — Dependência, fins e classificação
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 71.º — (Dependência)](artigo-0071.md)
 
@@ -175,6 +197,8 @@
 [Artigo 74.º — (Número, sede e denominação)](artigo-0074.md)
 
 #### Secção II — Centros de observação e acção social
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 75.º — (Natureza)](artigo-0075.md)
 
@@ -224,6 +248,8 @@
 
 #### Secção III — Estabelecimentos de reeducação
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 98.º — (Natureza)](artigo-0098.md)
 
 [Artigo 99.º — (Fins)](artigo-0099.md)
@@ -248,6 +274,8 @@
 
 #### Secção IV — Institutos médico-psicológicos
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 109.º — (Natureza)](artigo-0109.md)
 
 [Artigo 110.º — (Regime de funcionamento)](artigo-0110.md)
@@ -257,6 +285,8 @@
 [Artigo 112.º — (Disposições subsidiárias)](artigo-0112.md)
 
 #### Secção V — Lares de semi-internato
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 113.º — (Natureza e fins)](artigo-0113.md)
 
@@ -274,6 +304,8 @@
 
 #### Secção VI — Lares de transição
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 120.º — (Natureza e fins)](artigo-0120.md)
 
 [Artigo 121.º — (Regime de colocação)](artigo-0121.md)
@@ -281,6 +313,8 @@
 [Artigo 122.º — (Disposições subsidiárias)](artigo-0122.md)
 
 #### Secção VII — Lares residenciais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 123.º — (Natureza e fins)](artigo-0123.md)
 
@@ -292,6 +326,8 @@
 
 #### Secção VIII — Centros de acolhimento especializado
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 127.º — (Natureza e fins)](artigo-0127.md)
 
 [Artigo 128.º — (Assistência técnica)](artigo-0128.md)
@@ -299,6 +335,8 @@
 [Artigo 129.º — (Disposições subsidiárias)](artigo-0129.md)
 
 ### Capítulo II — Estabelecimentos tutelares administrados por entidades particulares especializadas
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 130.º — (Administração dos estabelecimentos)](artigo-0130.md)
 
@@ -318,11 +356,15 @@
 
 ### Capítulo III — Colaboração de entidades particulares com os serviços tutelares de menores
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 [Artigo 138.º — (Colaboração com entidades particulares)](artigo-0138.md)
 
 [Artigo 139.º — (Acordos com entidades particulares)](artigo-0139.md)
 
 ### Capítulo IV — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
 
 [Artigo 140.º — (Processos administrativos)](artigo-0140.md)
 

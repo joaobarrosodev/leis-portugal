@@ -9,3 +9,5 @@ b) Ordenar a observação do menor;
 c) Nos casos previstos no artigo 4.º, determinar a guarda do menor, por período não superior a vinte dias, no estabelecimento tutelar mais próximo ou em local apropriado da sede do tribunal quando, verificadas as condições a que se refere o n.º 3 do artigo anterior, seja de presumir a aplicabilidade de medida da exclusiva competência de tribunal de menores.
 
 2 - O disposto na alínea c) do número anterior é igualmente aplicável em qualquer outro momento de processo tutelar, contanto que nunca se ultrapasse, no total, o período máximo fixado para a guarda do menor.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

@@ -8,4 +8,6 @@ b) Se entreguem à mendicidade, vadiagem, prostituição, libertinagem, abuso de
 
 c) Sejam agentes de algum facto qualificado pela lei penal como crime ou contravenção.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
+
 > Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07

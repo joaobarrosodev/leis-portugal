@@ -7,3 +7,5 @@ a) Decretar medidas relativamente a menores que sejam vítimas de maus tratos ou
 b) Decretar medidas relativamente a menores que, tendo atingido os 14 anos, se mostrem gravemente inadaptados à disciplina da família, do trabalho ou do estabelecimento em que se encontrem internados;
 
 c) Apreciar e decidir pedidos de protecção de menores contra o exercício abusivo de autoridade na família ou nas instituições a que estejam entregues.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

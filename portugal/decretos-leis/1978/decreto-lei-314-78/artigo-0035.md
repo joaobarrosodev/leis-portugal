@@ -5,3 +5,5 @@
 2 - Relativamente a cada menor, organizar-se-á um único processo, ainda que lhe sejam atribuídos factos diversos, ocorridos na mesma ou em diferentes comarcas.
 
 3 - Sempre que o menor volte a encontrar-se nas situações descritas nos artigos 13.º a 15.º, havendo processo pendente, nele correrão os termos relativos à nova situação; estando já findo, instaurar-se-á novo processo no tribunal territorialmente competente, requisitando-se e apensando-se o primitivo processo.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

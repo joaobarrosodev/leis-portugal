@@ -3,3 +3,5 @@
 1 - Quando decretar as medidas de acompanhamento educativo, colocação em família idónea, em estabelecimento de educação ou em regime de aprendizagem ou de trabalho, o tribunal poderá fixar as obrigações a que o menor fica especialmente sujeito em matéria de instrução, preparação profissional e utilização do tempo livre e definirá os deveres das pessoas a quem ele é confiado.
 
 2 - Ao serviço de apoio social incumbe orientar, auxiliar e vigiar, em conformidade com as directivas do tribunal, os menores sujeitos à medida de acompanhamento educativo.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

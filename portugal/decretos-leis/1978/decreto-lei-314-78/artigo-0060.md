@@ -1,3 +1,5 @@
 ###### Artigo 60.º — (Decisão final)
 
 Quando considere ser de aplicar alguma das medidas referidas nas alíneas a) a h) do artigo 18.º, o juiz proferirá decisão final, que pode ser ditada para a acta.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

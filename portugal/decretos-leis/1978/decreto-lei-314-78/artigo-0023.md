@@ -9,3 +9,5 @@ b) Exercício de actividade de carácter e interesse social, segundo forma e dur
 c) Reparação dos prejuízos causados, na medida das possibilidades do menor;
 
 d) Pagamento de quantia, a fixar pelo juiz segundo as disponibilidades do menor, em benefício de instituição pública ou particular de assistência.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

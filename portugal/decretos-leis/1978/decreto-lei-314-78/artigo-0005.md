@@ -7,3 +7,5 @@
 3 - Os magistrados do Ministério Público que exercem funções nos tribunais de menores têm a designação de curadores de menores.
 
 4 - Junto das secretarias funciona um serviço de apoio social, com a estrutura constante do diploma que organizar os quadros e carreiras de pessoal dos serviços tutelares de menores.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19

@@ -1,3 +1,5 @@
 ###### Artigo 39.º — (Violação do segredo de justiça)
 
 A violação do carácter secreto dos processos tutelares e a utilização das certidões para fim diverso do expressamente alegado constituem crime de desobediência.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 166/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567), em vigor a partir de 1999-09-19
