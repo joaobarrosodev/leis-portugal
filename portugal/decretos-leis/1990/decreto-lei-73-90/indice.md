@@ -140,6 +140,8 @@
 
 [Artigo 63.º — Produção de efeitos](artigo-0063.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Carreiras médicas](anexo-i/anexo.md)
 
 [Anexo II — Internatos médicos](anexo-ii/anexo.md)
