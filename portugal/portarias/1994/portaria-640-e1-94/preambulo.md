@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia e município de Penacova, com uma área de 1998 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia e município de Penacova, com a área de 1804,75 ha.
+
+> Alterado pelo/a [Portaria n.º 529/97](https://diariodarepublica.pt/dr/detalhe/portaria/529-1997-149440), publicado em 1997-07-23.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 529/97](https://diariodarepublica.pt/dr/detalhe/portaria/529-1997-149440), publicado em 1997-07-23.
 
 2.º Pelo presente diploma é concessionada, pelo período de 20 anos, ao Clube Desportivo e Cultural de Penacova (registo no Instituto Florestal n.º 2.348.88), com sede na Costa do Sol, Penacova, a zona de caça associativa de Penacova (processo n.º 1661 do Instituto Florestal).
 
