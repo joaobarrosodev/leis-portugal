@@ -1,8 +1,8 @@
-### CAPÍTULO II Disposições relativas à circulação entre Estados-Membros — Artigo 5.o
+###### Artigo 5.º
 
-1. Os animais de companhia das espécies referidas nas partes A e B do anexo I devem, aquando da respectiva circulação e sem prejuízo dos requisitos previstos no artigo 6.o, estar:
+1. Os animais de companhia das espécies referidas nas partes A e B do anexo I devem, aquando da respectiva circulação e sem prejuízo dos requisitos previstos no artigo 6.º, estar:
 
-a) Identificados nos termos do artigo 4.o, e
+a) Identificados nos termos do artigo 4.º, e
 
 b) Acompanhados de um passaporte emitido por um veterinário habilitado pela autoridade competente, que comprove uma vacinação, eventualmente revacinação, anti-rábica válida, segundo as recomendações do laboratório de fabrico, realizada no animal em causa com uma vacina inactivada de pelo menos uma unidade antigénica por dose (norma OMS).
 

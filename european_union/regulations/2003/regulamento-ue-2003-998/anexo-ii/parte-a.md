@@ -1,5 +1,10 @@
-## PARTE A — Suécia
+### PARTE A
 
-Irlanda
+| IE | - | Irlanda |
+| --- | --- | --- |
 
-Reino Unido
+| SE | - | Suécia |
+| --- | --- | --- |
+
+| UK | - | Reino Unido |
+| --- | --- | --- |

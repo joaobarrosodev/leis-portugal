@@ -1,15 +1,25 @@
-#### Secção 2 — Andorra
+#### Secção 2
 
-Islândia
+| AD | - | Andorra |
+| --- | --- | --- |
 
-Liechtenstein
+| CH | - | Suíça |
+| --- | --- | --- |
 
-Mónaco
+| IS | - | Islândia |
+| --- | --- | --- |
 
-Noruega
+| LI | - | Liechtenstein |
+| --- | --- | --- |
 
-São Marino
+| MC | - | Mónaco |
+| --- | --- | --- |
 
-Suíça
+| NO | - | Noruega |
+| --- | --- | --- |
 
-Vaticano
+| SM | - | São Marino |
+| --- | --- | --- |
+
+| VA | - | Estado da Cidade do Vaticano |
+| --- | --- | --- |
