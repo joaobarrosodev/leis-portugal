@@ -30,7 +30,9 @@ j) Um representante da IGAT - Inspecção-Geral da Administração do Territóri
 
 k) Um representante da ANEOP - Associação Nacional de Empreiteiros de Obras Públicas;
 
-l) Um representante da AEOPS - Associação de Empresas de Construção de Obras Públicas;
+l) Um representante da AECOPS - Associação de Empresas de Construção de Obras Públicas;
+
+> Retificado pelo/a [Declaração de Rectificação n.º 17-D/99](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-d-1999-431669), publicado em 1999-10-30.
 
 m) Um representante da AICCOPN - Associação dos Industriais da Construção Civil e Obras Públicas;
 
@@ -42,9 +44,15 @@ p) Um representante da APIEE - Associação Portuguesa dos Industriais de Energi
 
 q) Um representante da APORBET - Associação Portuguesa de Fabricantes de Misturas Betuminosas.
 
-2.º Da 1.ª secção da CCEOPP fazem parte as entidades referidas no número anterior, com excepção das previstas nas alíneas g), h) e i).
+r) Um representante de um serviço do Governo Regional dos Açores ou de um organismo autónomo com funções no âmbito das obras públicas e particulares;
 
-3.º Da 2.ª secção fazem parte as entidades referidas no número anterior, com excepção das previstas nas alíneas g), h), i), l), m) e n) do n.º 1.º
+s) Um representante de um serviço do Governo Regional da Madeira ou de um organismo autónomo com funções no âmbito das obras públicas e particulares;
+
+> Aditado pelo/a [Portaria n.º 987/2000 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/987-2000-2644757), publicado em 2000-07-12.
+
+2.º Da 1.ª secção da CCEOPP fazem parte as entidades referidas no número anterior, com excepção das previstas nas alíneas g), h), i) e j).
+
+3.º Da 2.ª secção fazem parte as entidades referidas nas alíneas g), h), i), j), l), m) e n) do n.º 1.º
 
 4.º A Comissão de Índices e Fórmulas de Empreitadas (CIFE), para além do seu presidente, é composta pelas seguintes entidades:
 
@@ -67,6 +75,12 @@ h) Um representante da AECOPS - Associação de Empresas de Construção de Obra
 i) Um representante da ANEOP - Associação Nacional de Empreiteiros de Obras Públicas;
 
 j) Um representante da APCMC - Associação Portuguesa dos Comerciantes de Materiais de Construção.
+
+l) Um representante de um serviço do Governo Regional dos Açores ou de um organismo autónomo com funções no âmbito das obras públicas e particulares;
+
+m) Um representante de um serviço do Governo Regional da Madeira ou de um organismo autónomo com funções no âmbito das obras públicas e particulares;
+
+> Aditado pelo/a [Portaria n.º 987/2000 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/987-2000-2644757), publicado em 2000-07-12.
 
 5.º A presente portaria entra em vigor no dia imediato ao da sua publicação.
 
