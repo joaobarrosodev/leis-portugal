@@ -1,0 +1,3 @@
+###### Artigo 16º
+
+1. A pedido do beneficiário, é adiantada uma prestação, podendo ir até 50 % da contribuição comunitária ao custo do projecto, a partir do quarto mês que segue a assinatura do contrato indicado no artigo 14º, mediante a apresentação dos documentos comprovativos apropriados. O pagamento da prestação está sujeito à constituição de uma garantia de um montante equivalente, a favor da Comissão. A liberação da garantia só pode intervir com o acordo da Comissão. 2. O pagamento do saldo da contribuição comunitária é subordinado à boa execução do contrato e à apresentação, o mais tardar três meses após o termo da execução do projecto, de um relatório de avaliação dos resultados da acção ou das acções elaborado pelo beneficiário.
