@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-29 | Regulamento (CE) n.o 2037/2000 do Parlamento Europeu e do Conselho, de 29 de Junho de 2000 |
+| 2004-12-24 | REGULAMENTO (CE) N. o 2038/2000 e mais 6 atos |
