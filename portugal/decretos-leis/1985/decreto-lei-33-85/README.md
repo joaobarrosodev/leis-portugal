@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-01-31 | Decreto-Lei n.º 33/85 |
+| 1991-01-16 | leis-portugal (ato por identificar) |
