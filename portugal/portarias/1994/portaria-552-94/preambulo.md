@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Cartaxo, Vila Chã de Ourique e Vale da Pinta, município do Cartaxo, com uma área de 2778,3710 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos nas freguesias de Cartaxo, Vila Chã de Ourique e Vale da Pinta, município do Cartaxo, com a área de 2281,5430 ha.
+
+> Alterado pelo/a [Portaria n.º 899/97](https://diariodarepublica.pt/dr/detalhe/portaria/899-1997-650096), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 899/97](https://diariodarepublica.pt/dr/detalhe/portaria/899-1997-650096), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, até 8 de Julho de 2000, à Associação de Caçadores e Pescadores do Concelho do Cartaxo (registo no Instituto Florestal n.º 3.723.90), com sede na Rua de Serpa Pinto, 21-A, rés-do-chão, Cartaxo, a zona de caça associativa do Cartaxo e Vila Chã de Ourique (processo n.º 791 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 17 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/158b00/37023702.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48364836.pdf)
