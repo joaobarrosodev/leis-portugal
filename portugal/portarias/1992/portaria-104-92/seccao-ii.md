@@ -4,15 +4,25 @@
 
 Despesas elegíveis
 
-1 - Para efeitos da presente secção são consideradas as seguintes despesas e respectivos custos máximos:
+1 - Para efeitos da presente secção, são consideradas as despesas com a aquisição de:
 
-a) Máquinas automotrizes de colheita - até 350 contos por hectare;
+a) Máquinas de colheita automotrizes;
 
-b) Plantadores, semeadores, armadores e arrancadores - até 1000 contos por hectare.
+b) Máquinas de colheita rebocáveis;
 
-2 - As despesas com a aquisição das máquinas referidas na alínea a) do ponto anterior só são elegíveis quando se trate de áreas com, pelo menos, 50 ha.
+c) Plantadores, semeadores, armadores, arrancadores e sachadores.
 
-3 - As despesas com a aquisição das máquinas referidas na alínea b) do ponto 1 só são elegíveis quando se trate de áreas com, pelo menos, 2 ha.
+2 - As despesas com a aquisição das máquinas referidas na alínea a) do número anterior só são elegíveis quando se trate de:
+
+a) Áreas com, pelo menos, 30 ha;
+
+b) Máquinas cuja potência seja igual ou superior a 70 cv.
+
+3 - As despesas com a aquisição das máquinas referidas na alínea b) do n.º 1 só são elegíveis, no caso da cultura do tomate de indústria, quando se trate de áreas com, pelo menos, 10 ha.
+
+4 - As despesas com a aquisição das máquinas referidas na alínea c) do n.º 1 só são elegíveis quando se trate de áreas com, pelo menos, 2 ha.
+
+> Alterado pelo/a [Portaria n.º 209/93](https://diariodarepublica.pt/dr/detalhe/portaria/209-1993-656141), publicado em 1993-02-19.
 
 6.º
 

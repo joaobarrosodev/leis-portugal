@@ -2,9 +2,11 @@
 
 15.º
 
-Ajudas à mecanização e a culturas protegidas
+Ajudas às culturas protegidas
 
-1 - O processo de candidatura às ajudas a atribuir às acções referidas nas alíneas a) e b) do n.º 3.º inicia-se com a apresentação pelos interessados, junto do serviço regional de agricultura competente, de uma ficha de inscrição, de acordo com modelo a distribuir por esse mesmo serviço, até ao último dia do mês de Fevereiro de cada ano.
+1 - O processo de candidatura às ajudas a atribuir às acções referidas na alínea b) do n.º 3.º inicia-se com a apresentação pelos interessados, junto do serviço regional de agricultura competente, de uma ficha de inscrição, de acordo com modelo a distribuir por esse serviço, até ao último dia do mês de Fevereiro de cada ano.
+
+> Alterado pelo/a [Portaria n.º 209/93](https://diariodarepublica.pt/dr/detalhe/portaria/209-1993-656141), publicado em 1993-02-19.
 
 2 - A ficha de inscrição deve ser acompanhada de elementos comprovativos dos requisitos de acesso às ajudas e das declarações em que sejam assumidos os compromissos exigidos para a sua concessão.
 
@@ -13,6 +15,18 @@ Ajudas à mecanização e a culturas protegidas
 4 - Os candidatos que tenham obtido decisão preliminar favorável deverão proceder à entrega dos respectivos projectos de investimento, junto dos serviços regionais de agricultura competentes, nos meses de Abril e Maio desse ano.
 
 5 - Os projectos apresentados serão objecto de análise e decisão final até 31 de Julho de cada ano.
+
+15.º-A
+
+Ajudas à mecanização
+
+1 - No caso das ajudas a atribuir à acção prevista na alínea a) do n.º 3.º, o processo de candidatura inicia-se com a apresentação pelos interessados, junto do serviço regional de agricultura competente, de um projecto de investimento, até ao último dia do mês de Fevereiro de cada ano.
+
+2 - Os projectos apresentados devem ser acompanhados de elementos comprovativos dos requisitos de acesso às ajudas e das declarações em que sejam assumidos os compromissos exigidos para a sua concessão.
+
+3 - Os projectos apresentados serão objecto de análise e decisão até 31 de Março de cada ano.
+
+> Aditado pelo/a [Portaria n.º 209/93](https://diariodarepublica.pt/dr/detalhe/portaria/209-1993-656141), publicado em 1993-02-19.
 
 16.º
 
