@@ -38,6 +38,8 @@
 
 [Artigo 14.º — Montante e duração da dispensa](artigo-0014.md)
 
+[Artigo 14.º-A — Acumulação de incentivos](artigo-0014-a.md)
+
 [Artigo 15.º — Regime aplicável](artigo-0015.md)
 
 ### Capítulo III — Apoio financeiro
