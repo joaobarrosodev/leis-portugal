@@ -12,7 +12,7 @@ Licenciaturas em Ciências Farmacêuticas e antigas licenciaturas em Farmácia e
 
 Ramo de física hospitalar:
 
-Licenciaturas em Física, Físico-Químicas e Engenharia Física;
+Licenciaturas em Física, Físico-Químicas e Engenharia Física, Física Aplicada, Física Tecnológica e Engenharia Física Tecnológica;
 
 Ramo de genética:
 
@@ -39,5 +39,7 @@ Licenciatura em Psicologia e em Psicologia Clínica.
 3 - Por portaria conjunta dos Ministros da Saúde e das Finanças podem incluir-se no âmbito da carreira prevista neste diploma outros ramos de actividade.
 
 4 - O elenco das licenciaturas previstas no n.º 1 deste artigo pode ser alterado por portaria do Ministro da Saúde.
+
+> Alterado pelo/a Artigo único do/a [Portaria n.º 1359/2003 - Diário da República n.º 287/2003, Série I-B de 2003-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/1359-2003-431239), em vigor a partir de 2003-12-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 501/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), em vigor a partir de 1999-11-20
