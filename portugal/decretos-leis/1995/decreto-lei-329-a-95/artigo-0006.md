@@ -16,6 +16,8 @@ f) Passam a ser de 40 dias os prazos cuja duração seja igual ou superior a 25 
 
 2 - O disposto no número anterior não é aplicável aos prazos directamente estabelecidos nos diplomas que regem o processo constitucional.
 
-3 - Mantém-se em vigor, para o efeito da remissão operada pelo n.º 1 do artigo 104.º do Código de Processo Penal, o disposto no n.º 3 do artigo 144.º do Código de Processo Civil, na redacção anterior à do Decreto-Lei n.º 329-A/95.
+3 - (Revogado;)
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 180/96 - Diário da República n.º 223/1996, Série I-A de 1996-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1996-214238), em vigor a partir de 1996-09-30
