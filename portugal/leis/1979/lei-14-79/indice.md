@@ -340,7 +340,7 @@
 
 [Artigo 131.º — Utilização de publicidade comercial](artigo-0131.md)
 
-[Artigo 132.º — Violação dos deveres das estações privadas de rádio](artigo-0132.md)
+[Artigo 132.º — Violação dos deveres das estações de rádio e televisão](artigo-0132.md)
 
 [Artigo 133.º — Suspensão do direito de antena](artigo-0133.md)
 
