@@ -20,57 +20,77 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
-Artigo 1.º - 1 - É criada uma sociedade anónima de responsabilidade limitada com a designação de SILOPOR - Empresa de Silos Portuários, S. A. R. L., abreviadamente designada por SILOPOR.
+Artigo 1.º - 1 - É criada a sociedade anónima com a designação de SILOPOR - Empresa de Silos Portuários, S. A., abreviadamente designada por SILOPOR.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 2 - A constituição da sociedade mencionada no número anterior resulta de uma cisão operada na Empresa Pública do Abastecimento de Cereais (EPAC), criada pelo [Decreto-Lei n.º 663/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/663-1976-429776), de 4 de Agosto, e produz-se nos termos dos n.os 2 e 3 do artigo 40.º do [Decreto-Lei n.º 260/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1976-502786), de 8 de Abril, e demais legislação aplicável.
 
-3 - A SILOPOR é uma sociedade de capitais maioritariamente públicos que se rege pelo presente diploma legal, pelos seus estatutos e pela legislação aplicável às sociedades anónimas de responsabilidade limitada.
+3 - A SILOPOR é uma sociedade de capitais públicos que se rege pelo presente diploma legal, pelos seus estatutos e pela legislação aplicável às sociedades anónimas.
 
-Art. 2.º - 1 - Do património imobiliário e mobiliário da EPAC é destacado o acervo de bens a seguir indicados, que passará a constituir património da nova sociedade:
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
+
+Art. 2.º - 1 - Do património imobiliário da EPAC é destacado o acervo de bens a seguir indicados, que passará a constituir património da nova sociedade:
+
+> Alterado pelo/a [Decreto-Lei n.º 376/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1988-354087), publicado em 1988-10-21.
 
 a) O terminal portuário da Trafaria;
 
 b) O terminal portuário do Beato;
 
-c) Os armazéns situados no Montijo e Seixalinho;
+c) O silo de Leixões;
 
-d) O terminal portuário de Leixões;
+d) As instalações mecânicas situadas no cais do Seixalinho.
 
-e) Edifício Conde Valbon, sito em Lisboa.
+> Alterado pelo/a [Decreto-Lei n.º 376/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1988-354087), publicado em 1988-10-21.
 
 2 - Compreendem-se nos bens mencionados no número anterior todos os equipamentos, instalações e materiais afectos à actividade pela EPAC naqueles locais.
 
-3 - No património destacado para a SILOPOR incluem-se ainda todos os contratos de arrendamento sobre bens imóveis de que a EPAC era sujeito e que estavam afectos à prossecução da actividade ora objecto da nova sociedade.
+3 - Os bens referidos nos números anteriores são transferidos pelo seu valor contabilístico, líquido de amortizações, até ser efectivado o relatório referido no n.º 9.
+
+> Alterado pelo/a [Decreto-Lei n.º 376/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1988-354087), publicado em 1988-10-21.
 
 4 - A SILOPOR assumirá todas as situações activas e passivas emergentes de contratos celebrados pela EPAC e respeitantes à actividade a prosseguir pela SILOPOR.
 
 5 - As posições contratuais assumidas pela EPAC no âmbito dos contratos de financiamento correspondentes aos investimentos e benfeitorias em curso sobre os bens afectos à actividade objecto da nova sociedade transmitem-se para esta.
 
-6 - Pelas obrigações contraídas pela EPAC à data do registo da cisão ora estabelecida são solidariamente responsáveis aquela e a nova sociedade.
+6 - O valor dos bens referidos nos n.os 1 e 2, deduzido da soma da importância do capital social destacado da EPAC mais a importância dos financiamentos aludidos no número anterior que transitam para o património da SILOPOR, constituirá dívida desta sociedade à empresa pública.
 
-7 - A EPAC e a SILOPOR celebrarão um acordo onde se estabeleça a composição, categorias e funções do pessoal ao serviço da primeira e que integrará o quadro do pessoal da nova sociedade, sem prejuízo da natureza do vínculo laboral e garantindo-se os direitos e regalias adquiridos pelos trabalhadores.
+7 - A SILOPOR celebrará com a EPAC um acordo onde se estabeleça a composição, categorias e funções do pessoal actualmente ao serviço da EPAC que eventualmente venham a integrar o quadro de pessoal da nova sociedade, sem prejuízo da natureza do vínculo laboral, garantindo-se os direitos e regalias adquiridos pelos trabalhadores que transitam para a SILOPOR à data da transferência.
+
+8 - A SILOPOR constituirá o seu quadro inicial, reportado à data de 12 de Setembro de 1986, com pessoal exclusivamente transferido dos quadros da EPAC.
+
+9 - Uma comissão composta por três elementos, sendo um escolhido pela EPAC, outro pela SILOPOR e um terceiro, que presidirá, pelo Ministro das Finanças, elaborará, até 31 de Outubro de 1988, um relatório onde esteja determinado o valor real da dívida referida no n.º 6 anterior e se proponha a metodologia a adaptar para a respectiva liquidação.
+
+> Alterado pelo/a [Decreto-Lei n.º 376/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1988-354087), publicado em 1988-10-21.
 
 Art. 3.º - 1 - A SILOPOR terá inicialmente um capital social de 3500000 contos, integralmente subscrito e realizado pelo Estado, obtido mediante destaque do capital social da EPAC.
 
 2 - As acções representativas do capital subscrito pelo Estado permanecerão na titularidade da Direcção-Geral do Tesouro, mas os direitos sociais do Estado como accionista e nomeadamente a sua representação em assembleia geral serão exercidos por quem for designado por despacho conjunto dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações.
 
-Art. 4.º - 1 - O capital social será, em qualquer momento, representado por acções de tipo A e de tipo B, com as seguintes características:
+Art. 4.º - 1 - O capital social deve ser, em qualquer momento, representado por acções de tipo A e de tipo B, com as seguintes características:
 
-a) As acções de tipo A serão nominativas e só podem pertencer ou ser subscritas pelo Estado, pessoas colectivas de direito público, empresas públicas e sociedades que por determinação legal pertençam ao sector público;
+a) As acções de tipo A são nominativas e só podem pertencer ou ser subscritas pelo Estado, pessoas colectivas de direito público, empresas públicas e sociedades que, por determinação legal, pertençam ao sector público;
 
-b) As acções de tipo B serão nominativas ou ao portador, podendo pertencer ou ser subscritas por entidades públicas ou privadas.
+b) As acções de tipo B são nominativas ou ao portador, podendo pertencer ou ser subscritas por entidades públicas ou privadas.
 
-2 - Serão obrigatoriamente de tipo A as acções necessárias para que 51% do capital social existente em cada momento esteja representado por acções de tipo A.
+2 - São obrigatoriamente de tipo A as acções necessárias para que 51% do capital social existente em cada momento esteja representado por acções de tipo A.
 
-3 - Serão acções de tipo B todas as demais acções da sociedade.
+3 - São acções de tipo B todas as demais acções da sociedade.
 
-4 - As acções são livremente transferíveis entre as entidades a quem puderem pertencer.
+4 - As acções são livremente transferíveis entre as entidades a que puderem pertencer.
 
-Art. 5.º - 1 - A maioria absoluta do capital social e dos votos emergentes das acções emitidas deve sempre pertencer aos titulares de acções de tipo A.
+5 - A maioria absoluta do capital social e dos votos emergentes das acções emitidas deve sempre pertencer aos titulares de acções de tipo A.
 
-2 - A designação dos titulares dos órgãos sociais cabe sempre à maioria dos votos expressos em assembleia geral, sendo no entanto permitidas cláusulas estatutárias que reservem a designação de uma minoria desses titulares aos possuidores de acções de tipo B.
+6 - A designação dos titulares dos órgãos sociais cabe sempre à maioria dos votos expressos em assembleia geral, sendo, no entanto, permitidas cláusulas estatutárias que reservem a designação de uma minoria desses titulares aos possuidores de acções de tipo B.
 
-Art. 6.º - 1 - Sem prejuízo do disposto na lei comercial quanto à prestação de informação aos sócios, o conselho de administração enviará aos Ministérios das Finanças e das Obras Públicas, Transportes e Comunicações, pelo menos quinze dias antes da data da assembleia geral, a quem cabe a apreciação:
+> Alterado pelo/a [Decreto-Lei n.º 376/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1988-354087), publicado em 1988-10-21.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
+
+Art. 5.º - 1 - Sem prejuízo do disposto na lei comercial quanto à prestação de informação aos sócios, o conselho de administração enviará aos Ministérios das Finanças e das Obras Públicas, Transportes e Comunicações, pelo menos quinze dias antes da data da assembleia geral, a quem cabe a apreciação:
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 a) O relatório e contas com apreciação da forma como foram executados os orçamentos anuais aprovados;
 
@@ -80,15 +100,21 @@ b) Quaisquer elementos adequados à compreensão integral da situação económi
 
 3 - Os Ministros das Finanças e das Obras Públicas, Transportes e Comunicações definirão por despacho as regras a aplicar para efeitos do disposto nos números anteriores.
 
-Art. 7.º A SILOPOR fica autorizada a proceder imediatamente à constituição das reservas de reavaliação de activos corpóreos correspondentes aos exercícios em que a EPAC, podendo fazê-lo, não exerceu tal direito, no relativo aos bens destacados para o património da SILOPOR, e a incorporar tais resmas no seu capital social.
+Art. 6.º A SILOPOR fica autorizada a proceder imediatamente à constituição das reservas de reavaliação de activos corpóreos correspondentes aos exercícios em que a EPAC, podendo fazê-lo, não exerceu tal direito, no relativo aos bens destacados para o património da SILOPOR, e a incorporar tais resmas no seu capital social.
 
-Art. 8.º - 1 - Aplica-se à SILOPOR o disposto no artigo 5.º do [Decreto-Lei n.º 663/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/663-1976-429776), de 4 de Agosto.
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
+
+Art. 7.º - 1 - Aplica-se à SILOPOR o disposto no artigo 5.º do [Decreto-Lei n.º 663/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/663-1976-429776), de 4 de Agosto.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 2 - É concedida à nova sociedade isenção total do pagamento dos impostos e outras imposições legais que forem devidos pelos actos de constituição e transmissão do património e respectivos registos, em aplicação do disposto no presente diploma legal.
 
 3 - O presente diploma é título bastante para a comprovação do previsto no artigo 2.º para todos os efeitos legais, incluindo os de registo, devendo quaisquer actos necessários à regularização da situação ser feitos pelas repartições competentes com base em simples comunicação subscrita por dois membros do conselho de administração da SILOPOR, confirmada por despacho conjunto dos Ministros da Agricultura, Pescas e Alimentação e das Obras Públicas, Transportes e Comunicações.
 
-Art. 9.º - 1 - A SILOPOR terá como órgãos a assembleia geral, o conselho de administração e o conselho fiscal, com composição e competências fixadas nos estatutos.
+Art. 8.º - 1 - A SILOPOR terá como órgãos a assembleia geral, o conselho de administração e o conselho fiscal, com composição e competências fixadas nos estatutos.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 2 - No entanto, constituirão sempre competência da assembleia geral:
 
@@ -102,15 +128,31 @@ d) Autorizar a prossecução de actividades que não se compreendam no objecto p
 
 e) Deliberar sobre aquisição e alienação de participações sociais.
 
-Art. 10.º São aprovados os estatutos da SILOPOR anexos, que se consideram parte integrante deste diploma.
+Art. 9.º São aprovados os estatutos da SILOPOR anexos, que se consideram parte integrante deste diploma.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 2 - Os presentes estatutos não carecem de redução a escritura pública, devendo o registo comercial competente ser feito com base no Diário da República em que hajam sido publicados.
 
-3 - As eventuais alterações aos presentes estatutos poderão ser efectuadas de harmonia com as disposições aplicáveis da lei comercial e dos próprios estatutos e produzirão todos os seus efeitos, independentemente da forma legislativa, desde que não contradigam o disposto nos artigos deste decreto-lei, sendo bastante a sua redução a escritura pública e o subsequente registo.
+3 - As eventuais alterações aos estatutos em anexo poderão ser efectuadas de harmonia com as disposições aplicáveis da lei comercial e dos próprios estatutos e produzirão todos os seus efeitos, independentemente da forma legislativa, desde que não contradigam o disposto nos artigos deste diploma, sendo bastante a sua redução a escritura pública e o subsequente registo.
 
-Art. 11.º - 1 - A cisão determinada pelo presente diploma produz os seus efeitos na data da entrada em vigor do mesmo.
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
+
+Art. 10.º - 1 - A cisão determinada pelo presente diploma produz os seus efeitos na data da entrada em vigor do mesmo.
+
+> Alterado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 2 - Fica desde já convocada a assembleia geral para eleger os corpos sociais e deliberar sobre a respectiva remuneração, que reunirá cinco dias após a data da publicação do presente diploma.
+
+Art. 11.º No prazo de 60 dias o Governo determinará, por decreto-lei, as formas de adequação das restantes funções e estruturas da EPAC às novas realidades do mercado.
+
+Art. 12.º - 1 - A actividade da sociedade SILOPOR iniciar-se-á no dia da publicação deste diploma.
+
+2 - Desde o dia da sua criação por meio do [Decreto-Lei n.º 293-A/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-a-1986-587622), de 12 de Setembro, até ao dia da publicação da Resolução n.º 186 da Assembleia da República, que suspende a vigência daquele diploma, as receitas, despesas e saldos decorrentes do funcionamento da SILOPOR deverão inscrever-se na contabilidade da EPAC.
+
+3 - O destacamento dos bens e pessoal referidos neste diploma da empresa pública para a nova sociedade produzirá efeito a partir da data da publicação da presente lei.
+
+> Aditado pelo/a [Lei n.º 32/87](https://diariodarepublica.pt/dr/detalhe/lei/32-1987-420029), publicado em 1987-07-10.
 
 Visto e aprovado em Conselho de Ministros de 15 de Julho de 1986. - Eurico Silva Teixeira de Melo - Fernando Augusto dos Santos Martins - João Maria Leitão de Oliveira Martins - Rui Carlos Alvarez Carp - José Augusto Sacadura Garcia Marques - António Amaro de Matos.
 
@@ -124,4 +166,4 @@ Referendado em 12 de Setembro de 1986.
 
 O Primeiro-Ministro, Aníbal António Cavaco Silva.
 
-Estatutos da SILOPOR - Empresa de Silos Portuários, S. A. R. L.
+ESTATUTOS DA SILOPOR - EMPRESA DE SILOS PORTUÁRIOS, S. A.
