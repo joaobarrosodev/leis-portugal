@@ -38,4 +38,8 @@ i) Qualquer outro comportamento especialmente exigido pelo caso.
 
 5 - A decisão de suspensão, em conformidade com o n.º 1, não é susceptível de impugnação.
 
+6 - Em processos por crime de maus tratos entre cônjuges, entre quem conviva em condições análogas ou seja progenitor de descendente comum em 1.º grau, pode ainda decidir-se, sem prejuízo do disposto no n.º 1, pela suspensão provisória do processo a livre requerimento da vítima, tendo em especial consideração a sua situação e desde que ao arguido não haja sido aplicada medida similar por infracção da mesma natureza.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2000 - Diário da República n.º 123/2000, Série I-A de 2000-05-27](https://diariodarepublica.pt/dr/detalhe/lei/7-2000-291937), em vigor a partir de 2000-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
