@@ -34,4 +34,6 @@ e) Cesse a actividade agrícola ao abrigo do Regulamento (CEE) n.º 2079/92, do 
 
 10 - Em caso de divergência entre as áreas e ou animais declarados e os efectivamente controlados, as penalizações a aplicar são as previstas no Regulamento (CEE) n.º 3887/92, da Comissão, de 23 de Dezembro.
 
+> Revogado pelo/a 3.º do/a [Portaria n.º 46-A/2001 - Diário da República n.º 21/2001, 1º Suplemento, Série I-B de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/46-a-2001-220163), em vigor a partir de 2001-01-30
+
 > Retificado pelo/a [Declaração de Rectificação n.º 10-H/98 - Diário da República n.º 125/1998, 3º Suplemento, Série I-B de 1998-05-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-h-1998-248869), em vigor a partir de 1998-05-30

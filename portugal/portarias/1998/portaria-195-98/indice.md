@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — Regulamento de Aplicação do Regime de Ajudas à Melhoria da Eficácia das Estruturas Agrícolas
@@ -131,6 +135,8 @@
 [Artigo 45.º — Limites das ajudas](anexo/artigo-0045.md)
 
 #### Secção II — Indemnizações compensatórias
+
+> Revogado pelo/a 3.º do/a [Portaria n.º 46-A/2001 - Diário da República n.º 21/2001, 1º Suplemento, Série I-B de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/46-a-2001-220163), em vigor a partir de 2001-01-30
 
 [Artigo 46.º — Natureza da ajuda](anexo/artigo-0046.md)
 

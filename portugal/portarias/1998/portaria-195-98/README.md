@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-03-24 | Portaria n.º 195/98 |
 | 1998-05-30 | Declaração de Rectificação n.º 10-H/98 |
+| 2001-01-30 | Portaria n.º 46-A/2001 |
