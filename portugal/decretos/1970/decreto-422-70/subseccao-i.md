@@ -54,4 +54,6 @@ Art. 15.º - 1. Os serviços centrais serão chefiados por peritos industriais, 
 
 4. O laboratório será chefiado pelo funcionário provido no cargo de chefe de laboratório.
 
-Art. 16.º Os Serviços poderão ser subdivididos em repartições, divisões e secções, técnicas ou administrativas, sendo as técnicas chefiadas por peritos industriais com os cursos adequados.
+Art. 16.º Os serviços poderão ser subdivididos em repartições, divisões e secções, técnicas ou administrativas, sendo as técnicas chefiadas por peritos industriais ou técnicos de 1.ª classe com os cursos adequados.
+
+> Alterado pelo/a [Decreto n.º 570/73](https://diariodarepublica.pt/dr/detalhe/decreto/570-1973-412625), publicado em 1973-10-31.
