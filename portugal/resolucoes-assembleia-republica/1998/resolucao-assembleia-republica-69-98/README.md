@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-12-22 | Resolução da Assembleia da República n.º 69/98 |
+| 2002-07-20 | Resolução da Assembleia da República n.º 48/2002 |
