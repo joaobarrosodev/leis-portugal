@@ -11,3 +11,5 @@ Por outro lado, a Lei n.º 10-B/96, Orçamento do Estado para 1996, estabelece q
 Assim, nos termos do n.º 1 do artigo 4.º do Decreto-Lei n.º 124/94, de 18 de Maio, com a redacção que lhe foi dada pela Lei n.º 10-B/96, de 23 de Março:
 
 Manda o Governo, pelos Ministros das Finanças e da Economia, o seguinte:
+
+> Revogado pelo/a 7.º do/a [Portaria n.º 1226-A/2001 - Diário da República n.º 247/2001, 1º Suplemento, Série I-B de 2001-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/1226-a-2001-229517), em vigor a partir de 2001-10-25
