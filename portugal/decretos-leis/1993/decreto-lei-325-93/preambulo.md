@@ -17,3 +17,5 @@ Assim:
 No uso da autorização legislativa concedida pelos n.os 1 e 2 do artigo 44.º da Lei n.º 30-C/92, de 28 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

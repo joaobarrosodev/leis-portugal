@@ -22,6 +22,8 @@ d) A garantia prestada isoladamente é válida até ao apuramento do regime de s
 
 7 - Nos casos de declarações para livre prática e consumo ou de introduções no consumo por operadores não registados, o montante da garantia é igual ao montante do imposto a pagar.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22
 
 > Retificado pelo/a [Declaração de Rectificação n.º 233/93 - Diário da República n.º 280/1993, 3º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/233-1993-428840), em vigor a partir de 1993-11-30

@@ -5,3 +5,5 @@
 2 - Na falta de decisão no prazo de 90 dias a contar da data da indicação de novos preços de venda ao público, considera-se a homologação tacitamente concedida.
 
 3 - Apenas poderão ser introduzidos no consumo produtos de tabaco ao preço anterior durante um prazo máximo de 30 dias após a homologação dos novos preços.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

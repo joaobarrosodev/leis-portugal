@@ -21,3 +21,5 @@ c) Inspeccionar os serviços ou departamentos da Direcção-Geral das Alfândega
 d) Inspeccionar, por determinação superior, outros serviços da Direcção-Geral das Contribuições e Impostos, da Direcção-Geral do Tesouro e da Direcção-Geral das Alfândegas;
 
 e) Realizar inquéritos e sindicâncias aos serviços referidos nas alíneas a) e b), bem como instaurar e instruir processos disciplinares ao respectivo pessoal, em relação a infracções verificadas no decurso das suas acções.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

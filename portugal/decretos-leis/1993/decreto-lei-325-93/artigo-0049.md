@@ -9,3 +9,5 @@
 4 - No caso em que o destinatário da exportação o imponha como condição da mesma, poderão ser dispensados os dizeres e a referência «exportação» e utilizadas marcas que não sejam propriedade da empresa, observando esta as normas em vigor sobre a matéria.
 
 5 - O fabricante tem a faculdade de fazer constar dos invólucros, pacotes e volumes o código de barras do produto.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

@@ -32,6 +32,8 @@ n) Introduzir no consumo ou comercializar tabacos manufacturados sem o preço de
 
 3 - Se os factos referidos nos números anteriores forem imputados a título de negligência a coima será reduzida a metade.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, 2º Suplemento, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/94 - Diário da República n.º 194/1994, Série I-A de 1994-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1994-218721), em vigor a partir de 1994-08-28

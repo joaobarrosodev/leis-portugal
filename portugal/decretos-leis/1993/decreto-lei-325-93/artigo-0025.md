@@ -18,4 +18,6 @@ f) Certificado do registo criminal dos comerciantes em nome individual ou dos s�
 
 3 - Após a concessão do estatuto referido no n.º 1, os operadores económicos apresentarão anualmente, até fins de Fevereiro, à estância aduaneira competente, os documentos referidos nas alíneas b) e f) do número anterior.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22

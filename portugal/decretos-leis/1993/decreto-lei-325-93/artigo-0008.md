@@ -18,4 +18,6 @@ Rapé ... 16,21
 
 Tabaco de mascar ... 16,21
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 75/94 - Diário da República n.º 55/1994, Série I-A de 1994-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-1994-275465), em vigor a partir de 1994-03-08

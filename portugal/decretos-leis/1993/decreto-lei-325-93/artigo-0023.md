@@ -32,4 +32,6 @@ m) Uma relação, por parte de cada sócio da empresa candidata à constituiçã
 
 4 - Consideram-se automaticamente constituídos como entrepostos fiscais de produção e transformação, à data da entrada em vigor do presente diploma, as fábricas em laboração pertencentes à Tabaqueira - Empresa Industrial de Tabacos, S. A., Fábrica de Tabacos Micaelense, E. P., e Empresa Madeirense de Tabacos, S. A., devendo a DGA atribuir a estes entrepostos um número de identificação, nos termos do número anterior.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22

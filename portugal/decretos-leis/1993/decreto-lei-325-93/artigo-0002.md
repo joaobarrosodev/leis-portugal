@@ -55,3 +55,5 @@ c) De uma capa de tabaco reconstituído.
 10 - São equiparados aos cigarros e ao tabaco de fumar os produtos constituídos exclusiva ou parcialmente por substâncias que, não sendo tabaco, obedeçam aos outros critérios dos n.os 3, 4, 5 ou 6, exceptuando os produtos que tenham uma função exclusivamente medicinal.
 
 11 - São equiparados ao rapé e ao tabaco de mascar os produtos constituídos parcialmente por substâncias que, não sendo tabaco, obedeçam aos outros critérios dos n.os 7 ou 8.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

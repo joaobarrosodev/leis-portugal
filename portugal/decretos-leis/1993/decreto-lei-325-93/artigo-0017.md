@@ -6,4 +6,4 @@
 
 3 - Serão fixadas por portaria do Ministro das Finanças as normas de fiscalização da indústria tabaqueira.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084) O presente artigo continua a aplicar-se até à data de entrada em vigor da Portaria que regulamenta o controlo declarativo-contabilístico dos entrepostos fiscais de produção e transformação de tabacos manufacturados.
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
