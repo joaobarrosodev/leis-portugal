@@ -1,0 +1,5 @@
+###### Artigo 25.º — Citações e notificações
+
+Sem prejuízo do que neste Código especificamente se estabelece a propósito da citação dos contra-interessados quando estes sejam em grande número, é aplicável o disposto na lei processual civil em matéria de citações e notificações.
+
+> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 539/2024 - Diário da República n.º 179/2024, Série I de 2024-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/539-2024-887804379) declara a inconstitucionalidade, com força obrigatória geral, com efeitos a partir de 16 de novembro de 2019, da norma que resulta da interpretação conjugada do n.º 1 do artigo 11.º com o n.º 4 do presente artigo, segundo a qual, nos tribunais administrativos, quando seja demandado o Estado ou na mesma ação sejam demandados diversos ministérios, a representação do Estado pelo Ministério Público é uma possibilidade, sendo a citação dirigida unicamente ao Centro de Competências Jurídicas do Estado, que assegura a sua transmissão aos serviços competentes e coordena os termos da respetiva intervenção em juízo.
