@@ -1,0 +1,5 @@
+###### Artigo 1.º
+
+Para financiamento de investimentos no sector turístico programados no III Plano de Fomento, é o Fundo de Turismo, organismo autónomo com personalidade jurídica, autorizado a contrair, nos três primeiros anos de execução do Plano (1968 a 1970), um empréstimo interno amortizável até à importância de 360000 contos, a emitir por séries de obrigações, denominado «Empréstimo para fomento do turismo - III Plano de Fomento».Art. 2.º - 1. O montante das obrigações de cada série, assim como as condições de emissão não estabelecidas neste diploma, serão oportunamente fixados, caso por caso, mediante portaria conjunta da Presidência do Conselho e do Ministério das Finanças, sob proposta elaborada pela comissão administrativa do Fundo, após o que a Direcção-Geral da Fazenda Pública emitirá a correspondente obrigação geral.
+
+2. Na determinação destas condições deverá atender-se à natureza específica dos empreendimentos a financiar e às condições prevalecentes no mercado de capitais.
