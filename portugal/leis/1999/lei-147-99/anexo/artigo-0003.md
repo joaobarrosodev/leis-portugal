@@ -1,0 +1,17 @@
+###### Artigo 3.º — Legitimidade da intervenção
+
+1 - A intervenção para promoção dos direitos e protecção da criança e do jovem em perigo tem lugar quando os pais, o representante legal ou quem tenha a guarda de facto ponham em perigo a sua segurança, saúde, formação, educação ou desenvolvimento, ou quando esse perigo resulte de acção ou omissão de terceiros ou da própria criança ou do jovem a que aqueles não se oponham de modo adequado a removê-lo.
+
+2 - Considera-se que a criança ou o jovem está em perigo quando, designadamente, se encontra numa das seguintes situações:
+
+a) Está abandonada ou vive entregue a si própria;
+
+b) Sofre maus tratos físicos ou psíquicos ou é vítima de abusos sexuais;
+
+c) Não recebe os cuidados ou a afeição adequados à sua idade e situação pessoal;
+
+d) É obrigada a actividades ou trabalhos excessivos ou inadequados à sua idade, dignidade e situação pessoal ou prejudiciais à sua formação ou desenvolvimento;
+
+e) Está sujeita, de forma directa ou indirecta, a comportamentos que afectem gravemente a sua segurança ou o seu equilíbrio emocional;
+
+f) Assume comportamentos ou se entrega a actividades ou consumos que afectem gravemente a sua saúde, segurança, formação, educação ou desenvolvimento sem que os pais, o representante legal ou quem tenha a guarda de facto se lhes oponham de modo adequado a remover essa situação.
