@@ -1,7 +1,7 @@
-###### Artigo 45.º — Tribunal competente
+###### Artigo 45.º — Tutela judicial
 
-1 - O conhecimento das acções a que se referem os artigos 66.º, n.º 3, da Constituição e 41.º e 42.º da presente lei é da competência dos tribunais comuns.
+1 - Sem prejuízo da legitimidade de quem se sinta ameaçado ou tenha sido lesado nos seus direitos, à actuação perante a jurisdição competente do correspondente direito à cessação da conduta ameaçadora ou lesiva e à indemnização pelos danos que dela possam ter resultado, ao abrigo do disposto no capítulo anterior, também ao Ministério Público compete a defesa dos valores protegidos pela presente lei, nomeadamente através da utilização dos mecanismos nela previstos.
 
-2 - Nos termos dos artigos 66.º, n.º 3, da Constituição e 40.º da presente lei, os lesados têm legitimidade para demandar os infractores nos tribunais comuns para obtenção das correspondentes indemnizações.
+2 - É igualmente reconhecido a qualquer pessoa, independentemente de ter interesse pessoal na demanda, bem como às associações e fundações defensoras dos interesses em causa e às autarquias locais, o direito de propor e intervir, nos termos previstos na lei, em processos principais e cautelares destinados à defesa dos valores protegidos pela presente lei.
 
-3 - Sem prejuízo da legitimidade dos lesados para propor as acções, compete ao Ministério Público a defesa dos valores protegidos por esta lei, através, nomeadamente, dos mecanismos previstos na presente lei.
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 13/2002 - Diário da República n.º 42/2002, Série I-A de 2002-02-19](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), em vigor a partir de 2003-02-19

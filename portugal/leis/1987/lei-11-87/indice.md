@@ -106,7 +106,7 @@
 
 ### Capítulo VIII — Penalizações
 
-[Artigo 45.º — Tribunal competente](artigo-0045.md)
+[Artigo 45.º — Tutela judicial](artigo-0045.md)
 
 [Artigo 46.º — Crimes contra o ambiente](artigo-0046.md)
 
@@ -123,3 +123,5 @@
 [Artigo 51.º — Legislação complementar](artigo-0051.md)
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
+
+[Assinatura](assinatura.md)
