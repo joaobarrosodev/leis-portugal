@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Romeira e Várzea, município de Santarém, com uma área de 698,8380 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Várzea e Romeira, município de Santarém, com a área de 570,6632 ha.
+
+> Alterado pelo/a [Portaria n.º 880/97](https://diariodarepublica.pt/dr/detalhe/portaria/880-1997-644524), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 880/97](https://diariodarepublica.pt/dr/detalhe/portaria/880-1997-644524), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, até 5 de Junho de 2003, ao Clube de Caçadores da Romeira (registo na Direcção-Geral das Florestas n.º 3.778.90), com sede no Beco Casal das Telheiras, Romeira, Santarém, a zona de caça associativa da Romeira (processo n.º 580 da Direcção-Geral das Florestas).
 
