@@ -16,4 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Instruções gerais](anexo-i/anexo.md)
+
+[Anexo II — Modelo de atestado médico de incapacidade](anexo-ii/anexo.md)

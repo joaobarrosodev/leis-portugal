@@ -4,10 +4,12 @@
 
 2 - As juntas médicas são constituídas nas sub-regiões de saúde, por despacho do delegado regional de saúde, e têm a seguinte composição:
 
-a) O delegado sub-regional de saúde, que presidirá;
+a) O adjunto do delegado regional de saúde, que presidirá;
 
-b) Dois vogais efectivos e dois vogais suplentes, designados pelo delegado regional de saúde de entre os delegados de saúde ou seus adjuntos.
+b) Dois vogais efectivos e dois vogais suplentes, designados pelo delegado regional de saúde, de entre os delegados concelhios de saúde ou seus adjuntos.
 
 3 - Nas sub-regiões de saúde de maior densidade populacional poderão ser constituídas mais de uma junta médica, por despacho do delegado regional de saúde, sob proposta do adjunto do delegado regional de saúde.
 
 4 - O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-B/96 - Diário da República n.º 278/1996, 1º Suplemento, Série I-A de 1996-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-b-1996-248863), em vigor a partir de 1996-11-30
