@@ -1,0 +1,3 @@
+###### Artigo 1.º
+
+Os servidores das autarquias locais em qualquer das situações a que se refere o artigo 3.º do regulamento aprovado pelo [Decreto n.º 45688](https://diariodarepublica.pt/dr/detalhe/decreto/45688-1964-582660), de 27 de Abril de 1964, passam a beneficiar da assistência na doença nos mesmos termos que os servidores civis do Estado, considerando-se-lhes aplicáveis todas as disposições daquele diploma, bem como do [Decreto-Lei n.º 45002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45002-1963-628294), de 27 de Abril de 1963, e demais legislação complementar e ainda os despachos e instruções expedidos para sua execução, através da Assistência na Doença aos Servidores Civis do Estado (A. D. S. E.).
