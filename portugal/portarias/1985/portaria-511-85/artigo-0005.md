@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Enunciação dos serviços)
+###### Artigo 5.º — (Enunciação dos serviços)
 
 O Centro dispõe dos seguintes serviços:
 
@@ -14,8 +14,12 @@ e) A Divisão de Organização e Informática;
 
 f) A Divisão de Gestão de Pessoal e Apoio Técnico;
 
-g) O Centro de Relações Públicas e Documentação;
+g) A Divisão de Contra-Ordenações;
 
-h) O Serviço de Fiscalização;
+h) O Centro de Relações Públicas e Documentação;
 
-i) Os serviços locais.
+i) O Serviço de Fiscalização;
+
+j) Os serviços locais.
+
+> Alterado pelo/a [Portaria n.º 345/93](https://diariodarepublica.pt/dr/detalhe/portaria/345-1993-638920), publicado em 1993-03-23.
