@@ -4,7 +4,9 @@ Considerando o disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei 
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal da Direcção-Geral das Alfândegas, constante da [Portaria n.º 54/88](https://diariodarepublica.pt/dr/detalhe/portaria/54-1988-282698), de 27 de Janeiro, um lugar de primeiro-verificador superior, a extinguir quando vagar.
+1 - É criado no quadro de pessoal da Direcção-Geral das Alfândegas, constante da [Portaria n.º 531-A/93](https://diariodarepublica.pt/dr/detalhe/portaria/531-a-1993-425882), de 20 de Maio, um lugar de primeiro-verificador superior, a extinguir quando vagar.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 33/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/33-1994-425709), publicado em 1994-02-28.
 
 2 - A criação do lugar referido no número anterior produz efeitos a partir de 31 de Janeiro de 1991.
 
