@@ -22,4 +22,8 @@ a) No âmbito do processo de execução fiscal, nos casos em que o pagamento do 
 
 b) Para pagamento de valores selados e impressos.
 
+3.º O disposto nos números anteriores não se aplica quando o montante a pagar por meio de cheque não for superior a 12500$00.
+
+> Aditado pelo/a [Portaria n.º 891/2001](https://diariodarepublica.pt/dr/detalhe/portaria/891-2001-378927), publicado em 2001-07-30.
+
 O Ministro das Finanças, António Luciano Pacheco de Sousa Franco, em 26 de Agosto de 1999.
