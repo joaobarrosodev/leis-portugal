@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-06-03 | Portaria n.º 337/85 |
+| 1999-04-05 | Decreto-Lei n.º 108/99 |
