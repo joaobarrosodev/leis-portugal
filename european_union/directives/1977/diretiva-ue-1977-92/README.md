@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-01-31 | Directiva 77/92/CEE do Conselho, de 13 de Dezembro de 1976 |
+| 2005-01-15 | leis-portugal (ato por identificar) |
