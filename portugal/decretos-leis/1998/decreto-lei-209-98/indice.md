@@ -20,6 +20,8 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Aptidão física, mental e psicológica

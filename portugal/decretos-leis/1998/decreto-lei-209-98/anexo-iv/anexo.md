@@ -240,9 +240,9 @@ Lagoa (Ponta Delgada) ... LAG
 
 Lagos ... LGS
 
-Lajes das Flores ... LJF
+Lajes das Flores ... LGF
 
-Lajes do Pico ... LJP
+Lajes do Pico ... LGP
 
 Lamego ... LMG
 
@@ -608,4 +608,6 @@ Vinhais ... VNH
 
 Viseu ... VIS
 
-Vouzela ... VLZ
+Vouzela ... VZL
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-C/98 - Diário da República n.º 226/1998, 3º Suplemento, Série I-A de 1998-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-c-1998-513630), em vigor a partir de 1998-07-20
