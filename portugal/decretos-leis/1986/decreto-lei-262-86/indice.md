@@ -102,7 +102,7 @@
 
 [Artigo 34.º — (Restituição de bens indevidamente recebidos)](anexo/artigo-0034.md)
 
-[Artigo 35.º — (Perda de metade do capital)](anexo/artigo-0035.md)
+[Artigo 35.º — Perda de metade do capital](anexo/artigo-0035.md)
 
 #### Secção III — Regime da sociedade antes do registo. Invalidade do contrato
 
@@ -344,7 +344,7 @@
 
 ### Capítulo XII — Dissolução da sociedade
 
-[Artigo 141.º — (Casos de dissolução imediata)](anexo/artigo-0141.md)
+[Artigo 141.º — Casos de dissolução imediata](anexo/artigo-0141.md)
 
 [Artigo 142.º — Causas de dissolução por sentença ou deliberação](anexo/artigo-0142.md)
 

@@ -1,4 +1,4 @@
-###### Artigo 141.º — (Casos de dissolução imediata)
+###### Artigo 141.º — Casos de dissolução imediata
 
 1 - A sociedade dissolve-se nos casos previstos no contrato e ainda:
 
@@ -12,4 +12,8 @@ d) Pela ilicitude superveniente do objecto contratual;
 
 e) Pela declaração de falência da sociedade.
 
-2 - Nos casos de dissolução imediata previstos nas alíneas a), c) e d) do n.º 1, podem os sócios deliberar, por maioria simples dos votos produzidos na assembleia, o reconhecimento da dissolução e, bem assim, pode qualquer sócio, sucessor de sócio, credor da sociedade ou credor de sócio de responsabilidade ilimitada promover a justificação notarial da dissolução.
+f) Pela perda de metade do capital social, nos termos do n.º 4 do artigo 35.º
+
+2 - No caso da dissolução imediata prevista nas alíneas a), c), d) e f) do n.º 1, podem os sócios deliberar, por maioria simples dos votos produzidos em assembleia, o reconhecimento da dissolução e, bem assim, pode qualquer sócio, sucessor de sócio, credor da sociedade ou credor de sócio de responsabilidade ilimitada, promover a justificação notarial da dissolução.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/2002 - Diário da República n.º 158/2002, Série I-A de 2002-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2002-198676), em vigor a partir de 2002-07-12
