@@ -1,0 +1,3 @@
+###### Artigo 61.º — Prados
+
+Em caso de aplicação do artigo 59.o, os Estados-Membros podem também, de acordo com critérios objectivos e dentro do limite máximo regional ou parte deste, estabelecer diferentes valores unitários para os direitos a atribuir aos agricultores referidos no n.o 1 do artigo 59.o, em relação aos hectares afectados a prados na data prevista nos pedidos de ajuda por superfície para 2003 e a qualquer outro hectare elegível ou, em alternativa, em relação aos hectares ocupados por pastagens permanentes na data prevista nos pedidos de ajudas por superfície para 2003 e a qualquer outro hectare elegível.

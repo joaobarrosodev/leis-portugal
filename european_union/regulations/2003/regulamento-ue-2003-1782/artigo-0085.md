@@ -1,0 +1,3 @@
+###### Artigo 85.º — Superação das subsuperfícies de base
+
+Sempre que um Estado-Membro subdivida a sua SNG em subsuperfícies de base e sejam excedidos os limites numa ou mais subsuperfícies de base, a superfície por agricultor para a qual é pedida a ajuda comunitária deve ser reduzida proporcionalmente à superação, no ano em questão, para os agricultores das subsuperfícies de base onde o limite tenha sido excedido. Esta redução deve ser efectuada quando, no Estado-Membro em questão, as superfícies situadas nas subsuperfícies de base que não tenham atingido os seus limites tiverem sido redistribuídas pelas subsuperfícies de base em que esses limites tenham sido excedidos.

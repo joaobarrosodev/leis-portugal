@@ -1,0 +1,3 @@
+###### Artigo 155.º — Outras regras de transição
+
+Podem ser adoptadas, nos termos do n.o 2 do artigo 144.o, outras medidas necessárias para facilitar a transição das disposições previstas nos regulamentos referidos nos artigos 152.o e 153.o para as previstas no presente regulamento, nomeadamente as relativas à aplicação dos artigos 4.o e 5.o e do Anexo do Regulamento (CE) n.o 1259/1999 e do artigo 6.o do Regulamento (CE) n.o 1251/1999, bem como aos planos de melhoramento referidos no artigo 86.o do presente regulamento. Os regulamentos e artigos referidos nos artigos 152.o e 153.o continuam a ser aplicáveis para efeitos do estabelecimento dos montantes de referência referidos no Anexo VII.

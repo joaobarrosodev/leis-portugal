@@ -1,0 +1,3 @@
+###### Artigo 15.º — Obrigações dos organismos privados acreditados e das autoridades designadas
+
+Sem prejuízo da legislação nacional relativa ao acesso do público aos documentos, os Estados-Membros devem assegurar que os organismos privados e as autoridades designadas referidos no artigo 13.o se abstenham de revelar a quem quer que seja, com excepção do agricultor que gere a exploração em questão, informações e dados pessoais ou individuais que obtenham no âmbito das suas actividades de aconselhamento, salvo irregularidades ou infracções constatadas durante as mesmas e abrangidas pela obrigatoriedade, determinada pelo direito comunitário ou nacional, de comunicação à autoridade pública, nomeadamente tratando-se de infracções penais.

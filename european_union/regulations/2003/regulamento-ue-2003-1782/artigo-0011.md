@@ -1,0 +1,5 @@
+###### Artigo 11.º — Disciplina financeira
+
+1. A partir do orçamento de 2007, a fim de assegurar que as dotações para o financiamento da política agrícola comum actualmente inscritas na rubrica 1a) (medidas de apoio aos mercados e ajudas directas) respeitem os limites máximos anuais fixados na Decisão dos Representantes dos Governos dos Estados-Membros, reunidos no Conselho em 18 de Novembro de 2002, relativa às conclusões da reunião do Conselho Europeu de Bruxelas de 24 e 25 de Outubro de 2002, será determinado um ajustamento dos pagamentos directos sempre que as previsões apontem para que vão ser excedidos, em determinado exercício orçamental, os montantes previstos na rubrica 1a), tendo em conta uma margem de 300 milhões de euros abaixo dos montantes previstos e antes de aplicada a modulação referida no n.o 2 do artigo 10.o, sem prejuízo das Perspectivas Financeiras para 2007-2013.
+
+2. O Conselho, com base numa proposta da Comissão apresentada o mais tardar até 31 de Março do ano civil a que se aplica o ajustamento referido no n.o 1, fixará esse ajustamento o mais tardar até 30 de Junho do mesmo ano civil.
