@@ -1,7 +1,5 @@
 ###### Artigo 17.º — Centros de apoio regional
 
-Aos CAR compete especialmente:
+(Revogado.)
 
-a) Apoiar o desenvolvimento das acções promovidas pelos serviços a que se referem as alíneas a) a h) do n.º 1 do artigo 6.º;
-
-b) Executar, em articulação com os Serviços Administrativos, as tarefas de carácter administrativo inerentes ao seu funcionamento.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

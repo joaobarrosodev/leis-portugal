@@ -1,3 +1,5 @@
 ###### Artigo 37.º — Dever de sigilo
 
-Além da sujeição aos deveres gerais inerentes ao exercício da função pública, os funcionários da IGF estão especialmente obrigados a guardar rigoroso sigilo em todos os assuntos de que tiverem conhecimento no exercício ou por causa do exercício das suas funções.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

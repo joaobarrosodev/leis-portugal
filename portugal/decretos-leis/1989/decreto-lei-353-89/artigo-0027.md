@@ -1,3 +1,5 @@
 ###### Artigo 27.º — Quadro do pessoal
 
-O quadro do pessoal da IGF é o constante do mapa anexo ao presente diploma, que dele faz parte integrante.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

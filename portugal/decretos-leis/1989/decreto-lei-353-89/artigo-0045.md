@@ -1,3 +1,5 @@
 ###### Artigo 45.º — Inspectores de finanças chefes
 
-Enquanto não forem preenchidos todos os lugares de inspector de finanças chefe, poderá o inspector-geral, sob proposta do respectivo dirigente, designar temporariamente inspectores com categoria igual ou superior a inspector de finanças para orientar grupos de inspecção.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

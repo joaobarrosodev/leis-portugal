@@ -1,5 +1,5 @@
 ###### Artigo 26.º — Plano e relatório anual de actividades
 
-1 - A IGF procederá à elaboração do plano de actividades e do relatório anual, a submeter a despacho do Ministro das Finanças.
+(Revogado.)
 
-2 - Para efeitos do referido no número anterior, os diferentes serviços elaborarão anualmente o seu plano de actividades e o relatório referente à acção desenvolvida no ano anterior, que submeterão à apreciação do inspector-geral.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

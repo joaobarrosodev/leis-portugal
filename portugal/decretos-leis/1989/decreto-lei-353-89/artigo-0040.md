@@ -1,3 +1,5 @@
 ###### Artigo 40.º — Fiscalização do resultado das acções da IGF
 
-Com vista ao acompanhamento pela IGF da execução das medidas preconizadas na sequência da sua intervenção, os órgãos ou serviços que superintendem nas entidades inspeccionadas deverão dar conhecimento das providências e decisões finais entretanto adoptadas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-1 - A Inspecção-Geral de Finanças (IGF) é um serviço de controlo financeiro e de apoio técnico do Ministério das Finanças e funciona na directa dependência do Ministro das Finanças.
+(Revogado.)
 
-2 - A actuação da IGF abrange entidades do sector público administrativo e empresarial, bem como dos sectores privado e cooperativo.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

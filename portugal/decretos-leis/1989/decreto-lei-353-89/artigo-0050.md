@@ -1,3 +1,5 @@
 ###### Artigo 50.º — Dispensa transitória de condições
 
-Durante três anos, contados da data da entrada em vigor do presente diploma, os lugares de secretário de finanças coordenador poderão ser providos por secretários de finanças especialistas com qualidades de chefia adequadas ao exercício da função ou por secretários de finanças principais com classificação superior a Bom e as mencionadas qualidades de chefia.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

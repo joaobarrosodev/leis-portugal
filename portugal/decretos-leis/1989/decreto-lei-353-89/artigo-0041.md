@@ -1,3 +1,5 @@
 ###### Artigo 41.º — Fornecimento à IGF de instruções administrativas
 
-Serão fornecidos à IGF exemplares de todas as instruções administrativas emanadas de entidades públicas que tenham por destinatário entidades objecto da intervenção da IGF e que respeitem a matérias da sua competência.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

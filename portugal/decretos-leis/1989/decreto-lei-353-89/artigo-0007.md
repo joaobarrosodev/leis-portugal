@@ -1,7 +1,5 @@
 ###### Artigo 7.º — Inspecção de Serviços Públicos
 
-À ISP compete especialmente:
+(Revogado.)
 
-a) Proceder, por determinação superior, a inspecções respeitantes à gestão e à situação económico-financeira de quaisquer serviços públicos ou pessoas colectivas de direito público, exceptuados os referidos nos artigos 8.º e 10.º;
-
-b) Efectuar a auditoria de organismos públicos, emitindo parecer sobre os documentos de prestação de contas, nos casos legalmente previstos ou determinados superiormente.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

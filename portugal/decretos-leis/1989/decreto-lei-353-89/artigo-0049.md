@@ -1,3 +1,5 @@
 ###### Artigo 49.º — Preenchimento de lugares
 
-Quando, por força da aplicação do presente diploma, os lugares providos em qualquer categoria excedam a respectiva dotação, consideram-se os mesmos preenchidos por conta das vagas existentes nas categorias superiores.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

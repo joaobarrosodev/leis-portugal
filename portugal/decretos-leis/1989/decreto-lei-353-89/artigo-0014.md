@@ -1,11 +1,5 @@
 ###### Artigo 14.º — Serviço Jurídico
 
-Ao SJ compete especialmente:
+(Revogado.)
 
-a) Realizar acções de natureza inspectiva, nomeadamente em colaboração com outros serviços da IGF;
-
-b) Instruir processos disciplinares que decorram das acções previstas na alínea anterior ou que lhe sejam determinados superiormente;
-
-c) Instaurar e instruir processos de transgressão relativos, designadamente, a entidades previstas na alínea a) do artigo anterior, nos termos legalmente previstos;
-
-d) Elaborar estudos e pareceres de natureza jurídica sobre matérias da competência da IGF.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.

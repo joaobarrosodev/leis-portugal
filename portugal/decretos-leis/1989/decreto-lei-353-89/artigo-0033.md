@@ -1,3 +1,5 @@
 ###### Artigo 33.º — Provimento de outro pessoal
 
-O provimento dos lugares das restantes carreiras previstas no quadro do pessoal da IGF será feito nos termos da lei geral.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.
