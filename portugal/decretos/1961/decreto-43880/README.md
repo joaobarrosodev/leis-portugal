@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-08-25 | Decreto n.º 43880 |
+| 1969-11-08 | leis-portugal (ato por identificar) |
