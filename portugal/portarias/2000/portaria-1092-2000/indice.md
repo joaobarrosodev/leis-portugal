@@ -20,7 +20,7 @@
 
 [Artigo 7.º — Despesas elegíveis](anexo/artigo-0007.md)
 
-[Artigo 8.º — Apresentação de candidaturas](anexo/artigo-0008.md)
+[Artigo 8 — Apresentação de candidaturas](anexo/artigo-0008.md)
 
 [Artigo 9.º — Critérios de análise e selecção](anexo/artigo-0009.md)
 
