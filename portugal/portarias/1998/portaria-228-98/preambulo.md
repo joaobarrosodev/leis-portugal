@@ -112,9 +112,11 @@ d) Por cada unidade de arqueação bruta acima de 200 GT, as taxas da alínea c)
 
 Anual - 48$00;
 
-Semestral - 6$00;
+Semestral - 26$00;
 
-Trimestral - 5$00.
+Trimestral - 15$00.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 9-H/98](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-h-1998-668497), publicado em 1998-04-30.
 
 2 - ...
 
