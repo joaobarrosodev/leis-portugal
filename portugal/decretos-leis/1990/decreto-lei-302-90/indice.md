@@ -30,4 +30,16 @@
 
 [Artigo 14.º — Aplicação às regiões autónomas](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Princípios a observar na ocupação, uso e transformação da faixa costeira
+
+[I — Ocupação do solo](anexo/i.md)
+
+[II — Acesso ao litoral](anexo/ii.md)
+
+[III — Infra-estruturas](anexo/iii.md)
+
+[IV — Construções e espaços verdes](anexo/iv.md)
+
+[V — Estaleiros](anexo/v.md)
