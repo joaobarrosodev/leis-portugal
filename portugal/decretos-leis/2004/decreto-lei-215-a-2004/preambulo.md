@@ -2,7 +2,9 @@ de 3 de Setembro
 
 A Constituição da República Portuguesa comete ao Governo competência exclusiva para legislar no que respeita à sua organização e funcionamento.
 
-Assim, no estrito cumprimento do disposto no n.º 2 do artigo 198.º da Constituição, é aprovado o diploma que consagra a orgânica do XVI Governo Constitucional.
+Assim, e no estrito cumprimento do disposto no n.º 2 do artigo 198.º da Constituição, é aprovado o diploma que consagra a orgânica do XVI Governo Constitucional.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/2004](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-2004-576111), publicado em 2004-10-18.
 
 O presente normativo traduz as prioridades do XVI Governo Constitucional, e enquadra os instrumentos essenciais para a promoção dos objectivos fundamentais da acção governativa:
 
