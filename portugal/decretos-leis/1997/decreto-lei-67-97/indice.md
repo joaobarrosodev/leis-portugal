@@ -105,3 +105,5 @@
 [Artigo 46.º — Revogação da legislação anterior](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)
