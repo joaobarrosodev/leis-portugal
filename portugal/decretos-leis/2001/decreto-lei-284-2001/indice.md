@@ -15,3 +15,5 @@
 [Artigo 6.º — Créditos anteriores](artigo-0006.md)
 
 [Artigo 7.º — Inscrição orçamental](artigo-0007.md)
+
+[Assinatura](assinatura.md)
