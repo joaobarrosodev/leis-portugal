@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Projectos não admissíveis](artigo-0003.md)
 
-[Artigo 4.º — Critérios de selecção](artigo-0004.md)
+[Artigo 4.º — Critérios de prioridade](artigo-0004.md)
 
 [Artigo 5.º — Despesas elegíveis](artigo-0005.md)
 
@@ -26,4 +26,4 @@
 
 [Artigo 12.º — Alterações ao projecto](artigo-0012.md)
 
-[Artigo 13.º — Disposições transitórias](artigo-0013.md)
+[Artigo 13.º — Data limite da apresentação das candidaturas](artigo-0013.md)

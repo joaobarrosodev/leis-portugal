@@ -1,7 +1,5 @@
 ###### Artigo 9.º — Indeferimento das candidaturas
 
-São indeferidos os processos de candidatura que:
+(Revogado.)
 
-a) Não sejam objecto de despacho favorável do Ministro do Mar;
-
-b) Não supram as deficiências no prazo de 15 dias após notificação da DGP ou do IFADAP, se prazo maior não for expressamente concedido.
+> Revogado pelo/a [Portaria n.º 437/98](https://diariodarepublica.pt/dr/detalhe/portaria/437-1998-429422), publicado em 1998-07-27.
