@@ -11,5 +11,3 @@
 5 - Como sanção acessória de contra-ordenação estabelecida nos n.os 1 e 2 deste artigo poderá ser determinada, no todo ou em parte, a apreensão e perda de bens ou valores utilizados para a perpetração da infracção, incluindo os destinados a prémios ou que como tal hajam sido distribuídos.
 
 6 - É competente para aplicação das sanções previstas no presente diploma a mesa da Santa Casa da Misericórdia de Lisboa para a gerência das apostas mútuas, e o produto das coimas e da venda dos bens e valores apreendidos integrará o produto líquido da exploração dos concursos.
-
-> Nota: [Artigo 2.º, Decreto-Lei n.º 317/2002 - Diário da República n.º 299/2002, Série I-A de 2002-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2002-404744) Os valores das contraordenações previstas no presente artigo são convertidos para euro na republicação do presente diploma, em anexo ao Decreto-Lei n.º 317/2002, de 27 de dezembro.

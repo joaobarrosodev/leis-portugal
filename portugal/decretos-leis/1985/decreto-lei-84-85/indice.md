@@ -36,6 +36,14 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+[Artigo 17.º-A](artigo-0017-a.md)
+
+[Artigo 17.º-B](artigo-0017-b.md)
+
+[Artigo 17.º-C](artigo-0017-c.md)
+
+[Artigo 17.º-D](artigo-0017-d.md)
+
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
