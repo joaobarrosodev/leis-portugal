@@ -20,9 +20,9 @@
 
 [Artigo 9.º — Formas de emissão](artigo-0009.md)
 
-[Artigo 10.º — Admissão à cotação](artigo-0010.md)
+[Artigo 10.º — Admissão à negociação](artigo-0010.md)
 
-[Artigo 11.º — Regime de contabilização](artigo-0011.md)
+[Artigo 11.º — Regime de contabilidade](artigo-0011.md)
 
 [Artigo 12.º — Revogações e remissões](artigo-0012.md)
 
