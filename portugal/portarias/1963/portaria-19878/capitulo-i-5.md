@@ -2,9 +2,11 @@
 
 Art. 105.º Pelo fornecimento de água potável às embarcações cobram-se as seguintes taxas:
 
-Nas tomas de água dos cais, por metro cúbico, 7$50;
+Nas tomas de água dos cais, por metro cúbico - 8$00.
 
-Em barcaças ou barco-cisterna, por metro cúbico, 15$00.
+Em barcaças ou barco-cisterna, por metro cúbico - 15$00.
+
+> Alterado pelo/a [Portaria n.º 701/74](https://diariodarepublica.pt/dr/detalhe/portaria/701-1974-471312), publicado em 1974-10-28.
 
 § 1.º A importância mínima a cobrar por fornecimento de água é equivalente ao preço de:
 
@@ -20,7 +22,9 @@ Art. 107.º Quando a água requisitada não for fornecida por culpa do requisita
 
 Art. 108.º Pelos fornecimentos de água a navios por qualquer outra entidade estranha à Junta, mas por esta autorização, serão reduzidas de 50 por cento as taxas referidas nos artigos anteriores, sendo a sua cobrança e entrega à Junta Da responsabilidade dessa entidade.
 
-Art. 109.º O fornecimento de água para usos terrestres será feito, normalmente, por meio de contador, à taxa de 4$50 por metro cúbico.
+Art. 109.º O fornecimento de água para usos terrestres será feito, normalmente, por meio de contador, à taxa de 5$00 por metro cúbico.
+
+> Alterado pelo/a [Portaria n.º 701/74](https://diariodarepublica.pt/dr/detalhe/portaria/701-1974-471312), publicado em 1974-10-28.
 
 § 1.º O mínimo a cobrar mensalmente no caso de um fornecimento permanente, ou em cada caso de fornecimento eventual, será de 2 m3.
 

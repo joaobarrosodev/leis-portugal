@@ -4,7 +4,13 @@ Art. 121.º A execução de quaisquer obras sem licença, ou o não cumprimento 
 
 § único. Se o dono ou autor da obra não proceder a essa demolição no prazo que para o efeito lhe for marcado por escrito e na forma legal, o director dos portos mandará proceder à mesma demolição, à custa do referido interessado.
 
-Art. 122.º As licenças a que se refere o artigo 1.º do [Decreto n.º 15631](https://diariodarepublica.pt/dr/detalhe/decreto/15631-1928-590102), de 25 de Junho de 1928, designadamente para extracção de pedra, areia, burgau, etc., são concedidas e cobradas, nos termos do mesmo artigo, pelas capitanias dos portos.
+Art. 122.º Compete à Junta Autónoma dos Portos do Norte, nos termos legais, licenciar os actos a praticar na área da sua jurisdição, referidos nos n.os 1, 2, 5, 7, 8, 11, 12, 17, 19, 20 e 24 da alínea ss) do n.º 1 do artigo 10.º do Regulamento Geral das Capitanias, aprovado pelo [Decreto-Lei n.º 265/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513), de 31 de Julho.
+
+§ 1.º Até à revisão do Regulamento Geral das Capitanias, as actividades indicadas sob o n.º 20 da alínea ss) referidas neste artigo, quando requeridas para praias de banhos, serão licenciadas pelas autoridades marítimas, sob parecer das autoridades portuárias.
+
+§ 2.º Pela extracção de areia ou burgau nas áreas de jurisdição da Junta, com excepção das praias de banhos e dos varadouros, será cobrada, por cada metro cúbico, a importância de 5$50.
+
+> Alterado pelo/a [Portaria n.º 701/74](https://diariodarepublica.pt/dr/detalhe/portaria/701-1974-471312), publicado em 1974-10-28.
 
 Art. 123.º Para construção de edifícios, alpendres, telheiros, coberturas, etc.:
 
