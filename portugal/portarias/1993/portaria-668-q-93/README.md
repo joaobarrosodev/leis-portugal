@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-07-15 | Portaria n.º 668-Q/93 |
+| 1993-09-30 | Declaração de Rectificação n.º 186/93 |

@@ -10,7 +10,9 @@ Em simultâneo, também como exemplo e testemunho cultural de relações harmoni
 
 Deste modo:
 
-Com fundamento no estabelecido pelos artigos 19.º, 20.º e 25.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134), de 27 de Agosto, e 64.º do [Decreto-Lei n.º 251/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-1982-395352), de 12 de Novembro;
+Com fundamento no estabelecido pelos artigos 19.º, 20.º e 25.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134), de 27 de Agosto, e 64.º do [Decreto-Lei n.º 251/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-1992-584874), de 12 de Novembro;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 186/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/186-1993-451186), publicado em 1993-09-30.
 
 Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
