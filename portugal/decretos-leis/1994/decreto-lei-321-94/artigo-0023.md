@@ -18,7 +18,7 @@ f) O comandante da Escola Prática de Polícia;
 
 g) Os comandantes metropolitanos;
 
-h) Os comandantes regionais;
+h) O comandante regional da Região Autónoma da Madeira e o comandante regional da Região Autónoma dos Açores mais graduado, aplicando-se subsidiariamente o princípio da maior antiguidade;
 
 i) O comandante das forças especiais;
 
@@ -35,3 +35,5 @@ o) O guarda principal mais antigo.
 3 - São membros nomeados três comandantes de comandos de polícia, a nomear pelo comandante-geral.
 
 4 - São membros eleitos três vogais eleitos de entre os candidatos apresentados pelas associações profissionais, nos termos da lei.
+
+> Alterado pelo/a [Decreto-Lei n.º 255/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1995-575732), publicado em 1995-09-30.
