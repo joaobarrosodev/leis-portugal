@@ -4,7 +4,7 @@
 
 a) Produtos de origem animal abrangidos pelo artigo 15.º, nomeadamente sémen, embriões e óvulos;
 
-i) leite cru, na acepção da Directiva 92/46/CEE ([^13^](http://publications.europa.eu/resource/cellar/9b3aa758-82de-4017-b96e-5253367c158e.0010.03/DOC_1#E0013));
+i) leite cru, na acepção da Directiva 92/46/CEE ([^13^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0013));
 
 ii) leite destinado ao fabrico de produtos à base de leite, na acepção da Directiva 92/46/CEE;
 
@@ -12,7 +12,7 @@ iii) leite de consumo tratado termicamente, na acepção da Directiva 92/46/CEE;
 
 iv) fosfato dicálcico (sem vestígios de proteína ou de gordura);
 
-v) peles e couros, na acepção da Directiva 92/118/CEE ([^14^](http://publications.europa.eu/resource/cellar/9b3aa758-82de-4017-b96e-5253367c158e.0010.03/DOC_1#E0014));
+v) peles e couros, na acepção da Directiva 92/118/CEE ([^14^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0014));
 
 vi) gelatina, na acepção da Directiva 92/118/CEE, derivada das peles e couros referidos na subalínea v);
 

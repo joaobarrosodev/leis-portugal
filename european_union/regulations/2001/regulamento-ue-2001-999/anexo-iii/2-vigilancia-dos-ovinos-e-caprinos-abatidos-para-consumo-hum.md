@@ -4,7 +4,7 @@ a) Ovinos
 
 b) Caprinos
 
-| Estado-Membro | Dimensão mínima da amostra de caprinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/9b3aa758-82de-4017-b96e-5253367c158e.0010.03/DOC_1#E0048) |
+| Estado-Membro | Dimensão mínima da amostra de caprinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0048) |
 | --- | --- |
 | Espanha | 125 500 |
 | França | 93 000 |
