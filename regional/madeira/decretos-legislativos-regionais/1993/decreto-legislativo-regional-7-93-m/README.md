@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-06-25 | Decreto Legislativo Regional n.º 7/93/M |
+| 1993-08-31 | Declaração de Rectificação n.º 149/93 |
