@@ -1,0 +1,16 @@
+# Decreto Regulamentar n.º 22-A/98
+
+Aprova o Regulamento de Sinalização do Trânsito
+
+- Identificador: `pt:dre:302974:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/1998-169035729)
+- Registo no leis-portugal: `data/portugal/decretos-regulamentares/1998/decreto-regulamentar-22-a-98.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-10-01 | Decreto Regulamentar n.º 22-A/98 |
