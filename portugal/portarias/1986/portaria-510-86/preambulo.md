@@ -15,3 +15,8 @@ Ministério do Trabalho e Segurança Social.
 Assinada em 7 de Agosto de 1986.
 
 O Ministro do Trabalho e Segurança Social, Luís Fernando Mira Amaral.
+
+
+Protocolo para a Criação do Centro de Formação Profissional para o Comércio
+
+Por acordo entre o Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), e a Confederação do Comércio e Serviços de Portugal (CCP), devidamente representados para o efeito, e nos termos do [Decreto-Lei n.º 165/85](https://diariodarepublica.pt/web/guest/pesquisa/-/search/151559/details/normal?l=1), de 16 de maio, é criado um centro protocolar no sector do comércio e afins, o qual se regerá nos termos que se seguem:
