@@ -62,8 +62,6 @@
 
 ##### Subsecção I — Direcção Central de Investigação, Pesquisa e Análise da Informação
 
-[Artigo 22.º — Serviços Centrais](artigo-0022.md)
-
 [Artigo 23.º — Competência e estrutura](artigo-0023.md)
 
 [Artigo 24.º — Departamento de Investigação](artigo-0024.md)
@@ -207,6 +205,8 @@
 [Artigo 75.º — Entrada em vigor](artigo-0075.md)
 
 [Artigo 76.º — Norma revogatória](artigo-0076.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Postos de fronteira](anexo-i/anexo.md)
 
