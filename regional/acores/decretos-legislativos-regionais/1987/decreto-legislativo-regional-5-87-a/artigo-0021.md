@@ -1,0 +1,9 @@
+###### Artigo 21.º — Concurso
+
+1 - O concurso é o processo de recrutamento e selecção normal e obrigatório para o provimento de lugares vagos dos serviços referidos no artigo 1.º do presente diploma.
+
+2 - ...
+
+3 - ...
+
+4 - ...

@@ -1,0 +1,3 @@
+###### Artigo 1.º — Âmbito
+
+O regime do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, à excepção do artigo 18.º, alínea l) do artigo 20.º, n.º 4 do artigo 23.º, artigo 31.º, n.º 1 do artigo 32.º, n.º 4 do artigo 33.º, n.º 2 do artigo 34.º, alínea d) do n.º 4 do artigo 37.º, artigo 39.º, artigo 40.º, artigo 41.º e alíneas b), e), f) e g) do artigo 42.º, aplica-se a todos os serviços da administração regional autónoma dos Açores e institutos públicos regionais que revistam a natureza de serviços personalizados ou de fundos públicos, de acordo com as seguintes adaptações:
