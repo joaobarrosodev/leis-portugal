@@ -4,7 +4,7 @@
 
 2 - A disciplina do n.º 2 do artigo 38.º do Código do IRC é também aplicável quando os beneficiários forem fundos de poupança-reforma, a que se refere o número anterior.
 
-3 - Para efeitos de IRS, é dedutível ao rendimento colectável, e até à concorrência deste, o valor aplicado, no respectivo ano, em planos individuais de poupança-reforma (PPR), com o limite máximo do menor dos valores seguintes: 20% do rendimento total bruto englobado e 500 contos por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens.
+3 - Para efeitos de IRS, é dedutível ao rendimento colectável, e até à concorrência deste, o valor aplicado, no respectivo ano, em planos individuais de poupança-reforma (PPR), com o limite máximo do menor dos valores seguintes: 20% do rendimento total bruto englobado e 250 contos por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens.
 
 4 - A usufruição dos benefícios previstos nos números anteriores ficará sem efeito, sendo devidas as prestações tributárias correspondentes aos benefícios, acrescidas dos respectivos juros compensatórios, se aos participantes for atribuído qualquer rendimento ou for concedido o reembolso dos certificados, salvo, neste último caso, ocorrendo situações de reforma, desemprego de longa duração, invalidez ou doença grave, conforme definido na lei, ou, atingidos os 60 anos de idade, a subscrição se tiver iniciado há pelo menos cinco anos.
 
@@ -19,6 +19,8 @@ c) De acordo com as regras estabelecidas nas alíneas anteriores quanto à respe
 6 - Ficam isentas do imposto sobre as sucessões e doações as transmissões por morte a favor do cônjuge sobrevivo e dos filhos ou adoptados, no caso de adopção plena, dos valores acumulados afectos a um plano poupança-reforma.
 
 7 - Ficam isentos de imposto municipal de sisa e de imposto sobre as sucessões e doações, por avença, os fundos de poupança-reforma constituídos de acordo com a legislação nacional.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 
 > Rectificado pelo/a [Rectificação n.º 6/92 - Diário da República n.º 166/1992, Série I-A de 1992-07-21](https://diariodarepublica.pt/dr/detalhe/rectificacao/6-1992-292306), em vigor a partir de 1992-07-21
 

@@ -14,6 +14,8 @@
 
 6 - Para efeitos de concessão e cessação da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º, com as necessárias adaptações.
 
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
+
 > Alterado pelo/a Artigo 30.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, Suplemento n.º 1, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
 
 > Alterado pelo/a Artigo 36.º do/a [Lei n.º 2/92 - Diário da República n.º 57/1992, Suplemento n.º 1, Série I-A de 1992-03-09](https://diariodarepublica.pt/dr/detalhe/lei/2-1992-626237), em vigor a partir de 1992-03-14

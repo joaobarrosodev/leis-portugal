@@ -1,6 +1,10 @@
 ###### Artigo 44.º — Deficientes
 
-1 - Ficam isentos de tributação em IRS 50% dos rendimentos das categorias A e B e 30% dos rendimentos da categoria H do cônjuge casado e não separado judicialmente de pessoas e bens, quando deficiente, ou do sujeito passivo deficiente, quando solteiro, viúvo, divorciado ou separado judicialmente de pessoas e bens, ou, no caso de casado e separado de facto, quando exerça a opção prevista no n.º 2 do artigo 59.º do Código do IRS.
+1 - Ficam isentos de tributação em IRS os rendimentos das categorias A, B e H auferidos por titulares deficientes, nos termos seguintes:
+
+a) Em 50%, com o limite de 2200 contos, os rendimentos das categorias A e B;
+
+b) Em 30%, com o limite de 1240 contos, os rendimentos da categoria H.
 
 2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependente deficientes, bem como a totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
 
@@ -9,6 +13,8 @@
 4 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
 
 5 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30
 

@@ -102,7 +102,7 @@
 
 [Artigo 26.º — Sociedades de gestão e investimento imobiliário](anexo/artigo-0026.md)
 
-[Artigo 27.º — Bancos de investimento e sociedades de investimento](anexo/artigo-0027.md)
+[Artigo 27.º — Sociedades de investimento](anexo/artigo-0027.md)
 
 [Artigo 28.º — Sociedades financeiras de corretagem](anexo/artigo-0028.md)
 
@@ -144,7 +144,7 @@
 
 [Artigo 39.º — Conta «Poupança-reformados»](anexo/artigo-0039.md)
 
-[Artigo 40.º — «Conta Poupança-Emigrantes» e outras](anexo/artigo-0040.md)
+[Artigo 40.º — Contas poupança-emigrante e outras](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
@@ -172,7 +172,7 @@
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
-[Artigo 49.º-A — Projectos de investimento](anexo/artigo-0049-a.md)
+[Artigo 49.º-A — Grandes projectos de investimento](anexo/artigo-0049-a.md)
 
 [Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
 

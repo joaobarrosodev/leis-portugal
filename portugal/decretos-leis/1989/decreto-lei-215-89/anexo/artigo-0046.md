@@ -4,6 +4,10 @@
 
 2 - O Ministro das Finanças pode, a requerimento das empresas interessadas, ou registo, conceder isenção de IRS relativamente aos rendimentos auferidos por pessoas deslocadas no estrangeiro ao serviço daquelas, ao abrigo de contratos celebrados com entidades estrangeiras, desde que sejam demonstradas as vantagens desses contratos para o interesse nacional.
 
+3 - O disposto nos números anteriores não prejudica o englobamento dos rendimentos isentos, para efeitos do disposto no artigo 72.º do Código do IRS e determinação da taxa aplicável ao restante rendimento colectável.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
+
 > Alterado pelo/a Artigo 29.º do/a [Lei n.º 65/90 - Diário da República n.º 298/1990, Suplemento n.º 3, Série I de 1990-12-28](https://diariodarepublica.pt/dr/detalhe/lei/65-1990-469072), em vigor a partir de 1991-01-02
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31
