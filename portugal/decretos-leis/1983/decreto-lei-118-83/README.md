@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 118/83
+
+Estabelece o funcionamento e o esquema de benefícios da Direcção-Geral de Protecção Social aos Funcionários e Agentes
+
+- Identificador: `pt:dre:311397:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1983-127022688)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1983/decreto-lei-118-83.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1983-02-25 | Decreto-Lei n.º 118/83 |
