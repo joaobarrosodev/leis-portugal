@@ -1,0 +1,3 @@
+###### ARTIGO 7.º
+
+Para efeitos de reconhecimento da isenção estabelecida no n.º 1 do artigo 7.º do [Decreto-Lei n.º 540/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/540-1976-431455), com a redacção que lhe é dada por esta lei, os interessados apresentarão no respectivo cartório notarial, onde ficarão arquivados, os necessários documentos passados pela instituição de crédito e repartição de finanças competentes e, havendo liquidação de sisa, nos termos do n.º 2 do mesmo artigo, os documentos emanados da instituição de crédito ficarão arquivados na repartição de finanças liquidadora.
