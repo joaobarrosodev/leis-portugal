@@ -174,6 +174,8 @@
 
 [Artigo 81.º — Reforma e alteração de registo](artigo-0081.md)
 
+[Artigo 81.º-A](artigo-0081-a.md)
+
 [Artigo 82.º — Autorização para reforma de registo](artigo-0082.md)
 
 [Artigo 83.º — Termos da reforma de registo](artigo-0083.md)
