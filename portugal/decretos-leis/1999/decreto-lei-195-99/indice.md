@@ -1,0 +1,17 @@
+# Decreto-Lei n.º 195/99
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Âmbito](artigo-0001.md)
+
+[Artigo 2.º — Caução em caso de incumprimento](artigo-0002.md)
+
+[Artigo 3.º — Accionamento da caução](artigo-0003.md)
+
+[Artigo 4.º — Restituição da caução](artigo-0004.md)
+
+[Artigo 5.º — Validade da caução](artigo-0005.md)
+
+[Artigo 6.º — Cauções anteriores](artigo-0006.md)
+
+[Artigo 7.º — Entrada em vigor e disposições finais](artigo-0007.md)
