@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+## Regulamento de Aplicação da Medida de Infra-Estruturas
+
+[Assinatura](assinatura.md)
+
 ### Capítulo I — Disposições iniciais
 
 [Artigo 1.º](regulamento-de-aplicacao-da-medida-de-infra-estruturas/artigo-0001.md)
