@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-08-03 | Lei n.º 2127 |
+| 1992-08-19 | Lei n.º 22/92 e mais 1 ato |
