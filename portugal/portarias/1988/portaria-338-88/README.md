@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-05-28 | Portaria n.º 338/88 |
+| 1990-03-18 | Portaria n.º 182/90 |

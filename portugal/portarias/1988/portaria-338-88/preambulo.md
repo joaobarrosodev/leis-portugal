@@ -26,7 +26,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, em confor
 
 6.º - 1 - O pagamento da ajuda atribuída será feito em duas prestações, sendo a primeira equivalente a 50% do montante atribuído, paga após a aprovação da acção de formação e dentro do período de 60 dias anteriores ao início da mesma.
 
-2 - A segunda prestação será paga no final da acção, mediante apresentação pela entidade promotora, nos serviços regionais do MAPA, de um relatório final e dos documentos comprovativos das despesas efectuadas.
+2 - A segunda prestação será paga após apresentação pela entidade promotora nos serviços regionais do MAPA de um relatório final da mesma e dos documentos comprovativos das despesas efectuadas. A apresentação do relatório final deve ocorrer até dois meses após o termo da acção de formação.
+
+> Alterado pelo/a [Portaria n.º 182/90](https://diariodarepublica.pt/dr/detalhe/portaria/182-1990-333302), publicado em 1990-03-13.
 
 7.º Por despacho do Ministro, poderão excepcionalmente ter acesso a esta ajuda as acções de formação profissional realizadas posteriormente a 1 de Setembro de 1986 e anteriores à publicação desta portaria, desde que devidamente justificada a sua realização e que seja compatível com as normas desta portaria.
 
