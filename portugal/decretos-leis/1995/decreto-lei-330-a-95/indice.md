@@ -18,4 +18,6 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)

@@ -1,15 +1,5 @@
 ## Anexo I
 
-1 - São os seguintes os empréstimos a que se refere a alínea b) do artigo 7.º do presente decreto-lei:
+(Revogado).
 
-Empréstimos com aval do Estado
-
-(ver documento original)
-
-2 - São os seguintes os empréstimos a que se refere a alínea c) do artigo 7.º do presente decreto-lei:
-
-Empréstimos subsidiários
-
-(ver documento original)
-
-3 - O empréstimo do Banco Europeu de Investimento a que se refere a alínea d) do artigo 7.º do presente decreto-lei é o identificado no n.º 1 supra, sob a designação de BRISA VI-B, celebrado em 15 de Março de 1993, pelo montante de PTE 7000000000.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 294/97 - Diário da República n.º 247/1997, Série I-A de 1997-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1997-671934), em vigor a partir de 1997-10-25
