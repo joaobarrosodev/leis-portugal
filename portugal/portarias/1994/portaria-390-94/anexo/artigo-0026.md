@@ -1,0 +1,11 @@
+###### Artigo 26.º — Categorias 1 e 2
+
+1 - As categorias 1 e 2 correspondem a regiões desérticas ou montanhosas, pastagens, terras de cultivo, zonas rurais, zonas na proximidade de aglomerações e, em geral, a todas as localizações não compreendidas nas categorias 3 e 4.
+
+2 - O índice da densidade de edifícios por 10 km é obtido a partir da média aritmética dos 10 índices de densidade de edifícios por quilómetro.
+
+3 - Para se obter a densidade de edifícios por quilómetro, apenas são contabilizáveis os imóveis susceptíveis de serem ocupados por pessoas, situados no interior de uma faixa de terreno com 0,4 km de largura para cada lado do eixo do traçado da tubagem projectada e 1 km de comprimento.
+
+4 - Pela categoria 1 são abrangidos os locais nos quais a densidade de edifícios por 10 km seja inferior a 8 e a densidade de edifícios por quilómetro inferior a 13.
+
+5 - Incluem-se na categoria 2 os locais em que a densidade de edifícios por 10 km seja igual ou superior a 8 e a densidade de edifícios por quilómetro seja igual ou superior a 13.
