@@ -1,6 +1,8 @@
 de 13 de Maio
 
-Pela [Portaria n.º 411/94](https://diariodarepublica.pt/dr/detalhe/portaria/411-1994-290627), de 27 de Junho, foi concessionada à Clérigos - Agro-Pecuária e Cinegética, Lda., a zona de caça turística da Herdade dos Clérigos (processo n.º 1426-DGF), situada no município de Arraiolos, com uma área de 399,75 ha, válida até 27 de Junho de 2004.
+Pela [Portaria n.º 411/94](https://diariodarepublica.pt/dr/detalhe/portaria/411-1994-290627), de 27 de Junho, foi concessionada à Clérigos - Agro-Pecuária e Cinegética, Lda., a zona de caça turística da Herdade dos Clérigos (processo n.º 1426-DGF), situada no município de Arraiolos, com uma área de 399,75 ha, válida até 27 de Junho de 2014.
+
+> Alterado pelo/a [Portaria n.º 252/2003](https://diariodarepublica.pt/dr/detalhe/portaria/252-2003-215479), publicado em 2003-03-19.
 
 Vem agora Joaquim Manuel Ramalho requerer a transmissão da concessão da zona de caça atrás citada.
 
