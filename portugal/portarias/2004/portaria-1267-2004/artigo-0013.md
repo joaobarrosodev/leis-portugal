@@ -34,11 +34,11 @@ h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
 9 - Para as apostas realizadas através da plataforma de acesso multicanal, o cartão de jogador com o qual foi efectuada uma aposta é o único documento válido para solicitar o pagamento dos prémios e constitui a única prova da participação nos concursos.
 
-10 - A participação nos concursos mediante registo e validação informático só é válida quando, cumulativamente:
+10 - A participação nos concursos mediante registo e validação informáticos só é válida quando, cumulativamente:
 
 a) As apostas tenham sido registadas validamente e não tenham sido anuladas nos suportes informáticos do sistema central, de acordo com os requisitos e procedimentos estabelecidos no presente Regulamento;
 
-b) A cópia de segurança dos ditos suportes se encontre em poder do júri dos concursos e arquivada, sob sua custódia, em lugar de segurança antes da hora do começo do sorteio.
+b) A cópia de segurança dos ditos suportes tenha sido enviadoa pelo órgão de fiscalização denominado por LOI (lottery operator independent), a que se refere o artigo seguinte, e a mesma tenha sido recepcionada e se encontre à guarda do auditor independente previsto no artigo 6.º, n.º 2, do Decreto-Lei n.º 210/2004, de 20 de Agosto, antes da hora do começo do sorteio, encontrando-se a mesma arquivada sob custódia do referido LOI.
 
 11 - Para todos os efeitos, entender-se-á como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassete, banda magnética ou outro em que se encontrem gravadas as apostas correspondentes a cada concurso.
 
@@ -46,4 +46,6 @@ b) A cópia de segurança dos ditos suportes se encontre em poder do júri dos c
 
 13 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
-14 - Sem prejuízo do disposto nos números anteriores, se as apostas não puderem, por qualquer motivo, participar no concurso, os jogadores apenas têm direito à devolução dos montantes que tiverem pago.
+14 - Se as apostas não puderem, por qualquer motivo, participar no concurso, cabe à direcção do Departamento de Jogos decidir se os apostadores têm direito à devolução dos montantes que tiverem pago ou ao pagamento dos prémios a que teriam direito se as apostas tivessem validamente participado no concurso, ouvido o júri de reclamações.
+
+> Alterado pelo/a [Portaria n.º 1528/2004 - Diário da República n.º 305/2004, Série I-B de 2004-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1528-2004-350143), em vigor a partir de 2005-01-01
