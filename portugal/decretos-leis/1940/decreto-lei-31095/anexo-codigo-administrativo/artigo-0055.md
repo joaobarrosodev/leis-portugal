@@ -2,7 +2,7 @@
 
 Carecem de aprovação do conselho municipal, para se tornarem executórias, as deliberações das câmaras:
 
-1.º Que revistam a forma de postura ou regulamento policial, exceptuados os respeitantes a polícia sanitária e ao trânsito na via pública;
+1.º Que revistam a forma de postura ou regulamento policial, exceptuadas as respeitantes a polícia sanitária;
 
 2.º Que envolvam alienação do bens próprios do concelho;
 
@@ -22,7 +22,7 @@ Carecem de aprovação do conselho municipal, para se tornarem executórias, as 
 
 10.º Que respeitem à criação ou adesão a uma federação de municípios, ou à sua dissolução e ao destino a dar aos respectivos bens.
 
-§ 1.º As posturas e regulamentos relativos a polícia sanitária e ao trânsito na via pública carecem de aprovação do Governo, pelos Ministérios da Saúde e Assistência e das Comunicações, respectivamente.
+§ 1.º As posturas e regulamentos relativos a polícia sanitária carecem de aprovação do Governo, pelo Ministério da Saúde e Assistência.
 
 § 2.º As deliberações que respeitem à municipalização de serviços, concessão de exclusivos por prazo superior a um ano e criação, remodelação ou supressão de partidos, depois de aprovadas pelo conselho municipal, carecem de aprovação do Governo, pelo Ministério do Interior, ouvido o Ministério respectivo quando se trate de deliberações sobre partidos.
 
@@ -33,6 +33,8 @@ Carecem de aprovação do conselho municipal, para se tornarem executórias, as 
 § 5.º A aprovação a que se referem os parágrafos anteriores será pedida pelo presidente da câmara aos Ministérios respectivos, por intermédio do governador civil.
 
 § 6.º Quanto à matéria dos §§ 1.º e 2.º, considerar-se á aprovada a deliberação se, dentro do prazo de trinta dias, contados da data da entrada do processo, devidamente organizado, no Ministério a que tenha sido solicitada a aprovação, não fôr publicada portaria concedendo-a ou negando-a.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 48890 - Diário do Governo n.º 53/1969, Série I de 1969-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48890-1969-525232)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 2102 - Diário do Governo n.º 57/1960, Série I de 1960-03-10](https://diariodarepublica.pt/dr/detalhe/lei/2102-1960-281861)
 
