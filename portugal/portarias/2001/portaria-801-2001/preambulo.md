@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Idanha-a-Velha (processo n.º 2657-DGF), pelo período de seis anos, e transferida a sua gestão para a Junta de Freguesia de Idanha-a-Velha.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Idanha-a-Velha, município de Idanha-a-Nova, com a área de 2013,72 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Idanha-a-Velha e Medelim, município de Idanha-a-Nova, com uma área de 2013,72 ha.
+
+> Alterado pelo/a [Portaria n.º 1306/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1306-2001-567027), publicado em 2001-11-22.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 

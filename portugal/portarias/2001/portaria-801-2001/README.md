@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-07-25 | Portaria n.º 801/2001 |
+| 2001-11-27 | Portaria n.º 1306/2001 |
