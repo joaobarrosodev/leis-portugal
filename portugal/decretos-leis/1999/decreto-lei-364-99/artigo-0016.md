@@ -1,0 +1,3 @@
+###### Artigo 16.º — Convocação de assembleias gerais
+
+No prazo máximo de 30 dias contados da data de publicação da resolução do Conselho de Ministros que determine o vencedor do concurso público, os conselhos de administração da GESCARTÃO, da Portucel Viana - Empresa Produtora de Papéis Industriais, S. A., da Portucel Recicla - Indústria de Papel Reciclado, S. A., e da Portucel Embalagem - Empresa Produtora de Embalagens de Cartão, S. A., requererão a convocação das assembleias gerais de accionistas para reunir no prazo mínimo previsto na lei, a fim de serem eleitos os membros dos órgãos sociais.
