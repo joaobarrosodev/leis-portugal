@@ -90,4 +90,6 @@
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro de pessoal a que se refere n.º 1 do artigo 22.º](anexo/anexo.md)
