@@ -36,9 +36,7 @@
 
 [Artigo 9.º — Direcção de Serviços de Recursos Humanos](artigo-0009.md)
 
-[Artigo 10.º](artigo-0010.md)
-
-[Divisão de Pessoal](divisao-de-pessoal.md)
+[Artigo 10.º — Divisão de Pessoal](artigo-0010.md)
 
 [Artigo 11.º — Gabinete de Formação](artigo-0011.md)
 
@@ -46,17 +44,13 @@
 
 [Artigo 13.º](artigo-0013.md)
 
-[Secção de Processamento de Abonos](seccao-de-processamento-de-abonos.md)
-
 [Artigo 14.º — Secção de Processamento de Prestações Complementares, Ajudas de Custo e Serviço Extraordinário](artigo-0014.md)
 
 ##### SUBSECÇÃO II — Direcção de Serviços de Arquivo e Documentação
 
 [Artigo 15.º — Direcção de Serviços de Arquivo e Documentação](artigo-0015.md)
 
-[Artigo 16.º](artigo-0016.md)
-
-[Divisão de Arquivo](divisao-de-arquivo.md)
+[Artigo 16.º — Divisão de Arquivo](artigo-0016.md)
 
 [Artigo 17.º — Centro de Documentação](artigo-0017.md)
 
@@ -68,11 +62,7 @@
 
 ##### Divisão de Instalações e Equipamento
 
-[Artigo 19.º](artigo-0019.md)
-
-[Divisão de Instalações e Equipamento](divisao-de-instalacoes-e-equipamento.md)
-
-##### SUBSECÇÃO V — Gabinete de Organização, Gestão e Informática
+[Artigo 19.º — Divisão de Instalações e Equipamento](artigo-0019.md)
 
 [Artigo 20.º — Gabinete de Organização, Gestão e Informática](artigo-0020.md)
 
@@ -86,15 +76,9 @@
 
 [Artigo 23.º](artigo-0023.md)
 
-[Secção de Expediente Geral](seccao-de-expediente-geral.md)
-
 [Artigo 24.º](artigo-0024.md)
 
-[Secção de Administração Financeira](seccao-de-administracao-financeira.md)
-
 [Artigo 25.º](artigo-0025.md)
-
-[Secção de Economato e Património](seccao-de-economato-e-patrimonio.md)
 
 ### CAPÍTULO III — Princípios de gestão
 
