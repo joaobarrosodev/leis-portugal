@@ -15,3 +15,7 @@
 [Artigo 6.º](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
