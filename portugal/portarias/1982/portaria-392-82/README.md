@@ -1,0 +1,16 @@
+# Portaria n.º 392/82
+
+Aprova o Regulamento dos Serviços Sociais da Guarda Fiscal
+
+- Identificador: `pt:dre:606484:por`
+- Texto consolidado: Diário da República Eletrónico (DRE)
+- Registo no leis-portugal: `data/portugal/portarias/1982/portaria-392-82.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1982-04-20 | Portaria n.º 392/82 |
