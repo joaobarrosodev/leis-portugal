@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-10-28 | Resolução do Conselho de Ministros n.º 38/89 |
+| 1989-11-29 | Resolução do Conselho de Ministros n.º 41/89 e mais 1 ato |
