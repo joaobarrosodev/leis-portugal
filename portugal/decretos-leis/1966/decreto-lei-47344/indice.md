@@ -4044,7 +4044,7 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 1615.º — (Publicidade e solenidade)](anexo/artigo-1615.md)
+[Artigo 1615.º — Publicidade e forma](anexo/artigo-1615.md)
 
 [Artigo 1616.º — (Pessoas que devem intervir)](anexo/artigo-1616.md)
 
