@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-03-22 | Decreto Regulamentar n.º 9/93 |
+| 1996-01-01 | leis-portugal (ato por identificar) |

@@ -1,6 +1,6 @@
-#### SECÇÃO I — Conselho directivo
+###### Artigo 2.º
 
-Art. 2.º - 1 - O conselho directivo é o órgão de direcção do INGA e rege-se, quanto à sua composição, competências e funcionamento, pela legislação invocada no artigo 1.º
+1 - O conselho directivo é o órgão de direcção do INGA e rege-se, quanto à sua composição, competências e funcionamento, pela legislação invocada no artigo 1.º
 
 2 - Os membros do conselho directivo do INGA estão sujeitos ao Estatuto do Gestor Público, nos termos do n.º 4 do artigo 8.º do [Decreto-Lei n.º 282/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1988-376841), de 12 de Agosto, auferem remuneração e têm regalias idênticas às dos membros dos conselhos de gestão ou das comissões executivas das empresas públicas do grupo B.
 
