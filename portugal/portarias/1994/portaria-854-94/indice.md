@@ -65,3 +65,5 @@
 [Artigo 25.º — Incumprimento](artigo-0025.md)
 
 [Artigo 26.º — Acumulação das ajudas](artigo-0026.md)
+
+[Assinatura](assinatura.md)
