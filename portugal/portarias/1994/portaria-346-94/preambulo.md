@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Soalheira, município do Fundão, com uma área de 413,1250 ha, e freguesias de Louriçal do Campo e São Vicente da Baira, município de Castelo Branco, com uma área de 908,5375 ha, perfazendo uma área de 1321,6625 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Soalheira, Louriçal do Campo e São Vicente da Beira, municípios de Fundão e Castelo Branco, com a área de 1242,3075 ha.
+
+> Alterado pelo/a [Portaria n.º 834/97](https://diariodarepublica.pt/dr/detalhe/portaria/834-1997-642886), publicado em 1997-09-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 834/97](https://diariodarepublica.pt/dr/detalhe/portaria/834-1997-642886), publicado em 1997-09-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca da Gardunha (registo no Instituto Florestal n.º 2.818.90) com sede na Rua da Ladeira, 3, Soalheira, Fundão, a zona de caça associativa da Soalheira, processo n.º 1467 do Instituto Florestal.
 
@@ -30,4 +36,4 @@ Assinada em 11 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/127b00/29222922.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/206b00/47164716.pdf)
