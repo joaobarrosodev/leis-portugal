@@ -12,7 +12,7 @@ d) As decorrentes de serviços prestados, licenças, multas e taxas sanitárias;
 
 e) Os rendimentos da exploração de quaisquer bens próprios ou de que tenha fruição;
 
-f) O produto da alimentação ou cedência de bens ou direitos do seu património;
+f) O produto da alienação ou cedência de bens ou direitos do seu património;
 
 g) Os bens de fundos capitalizados;
 

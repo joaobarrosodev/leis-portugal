@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-01-24 | Decreto Regulamentar Regional n.º 3/86/A |
+| 2001-09-11 | Decreto Regulamentar Regional n.º 6/90/A e mais 3 atos |

@@ -52,7 +52,7 @@
 
 #### SECÇÃO II — Conselho de administração
 
-[Artigo 18.º — (Composição)](artigo-0018.md)
+[Artigo 18.º — Composição](artigo-0018.md)
 
 [Artigo 19.º — (Atribuições)](artigo-0019.md)
 
@@ -100,7 +100,7 @@
 
 ##### SUBSECÇÃO III — Atendimento permanente
 
-[Artigo 37.º — (Caracterização e competências)](artigo-0037.md)
+[Artigo 37.º — Caracterização e competência](artigo-0037.md)
 
 ##### SUBSECÇÃO IV — Acção social
 
@@ -164,7 +164,7 @@
 
 #### SECÇÃO III — Condições especiais de remuneração
 
-[Artigo 62.º — (Remuneração de cargos)](artigo-0062.md)
+[Artigo 62.º — Remuneração dos cargos](artigo-0062.md)
 
 [Artigo 63.º — (Remuneração de trabalho nocturno)](artigo-0063.md)
 
@@ -210,7 +210,7 @@
 
 [Artigo 82.º — (Normas de serviço)](artigo-0082.md)
 
-## TÍTULO II — Comissões coordenadoras de ilhas
+## TÍTULO II — Comissões coordenadoras de ilha
 
 [Artigo 83.º — (Criação)](artigo-0083.md)
 
