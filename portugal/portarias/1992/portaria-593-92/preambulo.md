@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Ázere, Carapinha, Covelo e Mouronho, município de Tábua, com uma área de 1758,4375 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Ázere, Carapinha, Covelo e Mouronho, município de Tábua, com a área de 1401,61 ha.
+
+> Alterado pelo/a [Portaria n.º 626/97](https://diariodarepublica.pt/dr/detalhe/portaria/626-1997-204208), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 626/97](https://diariodarepublica.pt/dr/detalhe/portaria/626-1997-204208), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca de Tábua (registo na Direcção-Geral das Florestas n.º 2.412.88), com sede em Tábua, a zona de caça associativa de Ázere, Carapinha, Covelo e Mouronho (processo n.º 926 da Direcção-Geral das Florestas).
 
