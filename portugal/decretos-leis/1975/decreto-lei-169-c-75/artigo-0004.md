@@ -1,5 +1,7 @@
 ###### Artigo 4.º
 
-Os trabalhadores rurais permanentes ao serviço das entidades referidas no artigo anterior contribuirão, em cada mês, para o Fundo de Desemprego, com 0,5% dos ordenados e demais meios de retribuição indicados no mesmo preceito.
+Os trabalhadores rurais permanentes ao serviço das entidades referidas no artigo anterior contribuirão, em cada mês, para o Fundo de Desemprego, com 1,5% dos ordenados e demais meios de retribuição indicados no mesmo preceito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 239/83 - Diário da República n.º 132/1983, Série I de 1983-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-1983-451843), em vigor a partir de 1983-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 760/75 - Diário do Governo n.º 300/1975, 3º Suplemento, Série I de 1975-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/760-1975-355299), em vigor a partir de 1976-01-05
