@@ -40,4 +40,8 @@ Aquisição de frota.
 
 6 - A empresa deverá apresentar ao Ministro de Estado e das Finanças e do Plano e ao Ministro da Habitação, Obras Públicas e Transportes, no prazo de 30 dias a contar da data da publicação do presente despacho, os instrumentos previsionais de gestão para 1982, actualizados de acordo com as alterações decorrentes dos números anteriores e outras que, entretanto, lhe tenham sido comunicadas, de acordo com o artigo 13.º do [Decreto-Lei n.º 260/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1976-502786), de 8 de Abril, com a nova redacção introduzida pelo [Decreto-Lei n.º 25/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-1979-393621), de 19 de Fevereiro.
 
+7 - É atribuída à Rodoviária Nacional uma dotação de 285 milhões de escudos para realização do capital estatutário a que se refere o artigo 20.º do Acordo de Saneamento Económico-Financeiro entre o Estado e a Rodoviária Nacional, E. P., publicado no Diário da República, 2.ª série, de 30 de Setembro de 1978.
+
+> Aditado pelo/a [Despacho Normativo n.º 292/82](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1982-318149), publicado em 1982-12-30.
+
 Ministérios das Finanças e do Plano e da Habitação, Obras Públicas e Transportes, 31 de Maio de 1982. - O Ministro de Estado e das Finanças e do Plano, João Maurício Fernandes Salgueiro. - O Ministro da Habitação, Obras Públicas e Transportes, José Carlos Pinto Soromenho Viana Baptista.
