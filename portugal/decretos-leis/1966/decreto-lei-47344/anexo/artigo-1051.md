@@ -1,6 +1,6 @@
 ###### Artigo 1051.º — (Casos de caducidade)
 
-O contrato de locação caduca:
+1.O contrato de locação caduca:
 
 a) Findo o prazo estipulado ou estabelecido por lei;
 
@@ -15,3 +15,9 @@ e) Por morte do locatário ou, tratando-se de pessoa colectiva, pela extinção 
 f) Pela perda da coisa locada;
 
 g) No caso de expropriação por utilidade pública, a não ser que a expropriação se compadeça com a subsistência do contrato.
+
+2. Nos casos das alíneas c) e d), manter-se-á a posição do locatário, com actualização de renda, nos termos legais, se assim for requerido.
+
+3. O locatário que pretenda exercer o direito que lhe confere o número anterior deverá notificar judicialmente o locador no prazo de cento e oitenta dias, contados do conhecimento do facto determinante da caducidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 67/75 - Diário do Governo n.º 42/1975, Série I de 1975-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1975-160297), em vigor a partir de 1975-02-20

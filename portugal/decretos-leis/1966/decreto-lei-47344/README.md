@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-11-25 | Decreto-Lei n.º 47344 |
+| 1975-02-20 | Decreto-Lei n.º 67/75 |

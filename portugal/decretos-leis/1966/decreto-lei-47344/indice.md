@@ -48,6 +48,8 @@
 
 [Artigo 23.º — (Testamentaria)](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO CIVIL
 
 ## Livro I — PARTE GERAL
@@ -407,6 +409,8 @@
 [Artigo 150.º — (Actos anteriores à publicidade da acção)](anexo/artigo-0150.md)
 
 [Artigo 151.º — (Levantamento da interdição)](anexo/artigo-0151.md)
+
+##### Subsecção IV — Inabilitações
 
 [Artigo 152.º — (Pessoas sujeitas a inabilitação)](anexo/artigo-0152.md)
 
@@ -2622,13 +2626,9 @@
 
 [Artigo 1068.º — (Mora do arrendatário)](anexo/artigo-1068.md)
 
-##### Subsecção II — Arrendamento rural ao cultivador directo
-
 [Artigo 1069.º — (Redução da renda)](anexo/artigo-1069.md)
 
 [Artigo 1070.º — (Revisão da renda)](anexo/artigo-1070.md)
-
-##### Subsecção I — Disposições gerais
 
 [Artigo 1071.º — (Cláusulas proibidas)](anexo/artigo-1071.md)
 
@@ -2646,7 +2646,7 @@
 
 [Artigo 1078.º — (Subarrendamento)](anexo/artigo-1078.md)
 
-##### Subsecção III — Denúncia do contrato
+##### Subsecção II — Arrendamento rural ao cultivador directo
 
 [Artigo 1079.º — (Disposições aplicáveis)](anexo/artigo-1079.md)
 
@@ -2655,6 +2655,10 @@
 [Artigo 1081.º — (Pagamento da renda em prestações)](anexo/artigo-1081.md)
 
 [Artigo 1082.º — (Indemnização por benfeitorias)](anexo/artigo-1082.md)
+
+#### Secção VIII — Arrendamento de prédios urbanos e arrendamento de prédios rústicos não abrangidos na secção precedente
+
+##### Subsecção I — Disposições gerais
 
 [Artigo 1083.º — (Normas aplicáveis)](anexo/artigo-1083.md)
 
@@ -2666,25 +2670,23 @@
 
 [Artigo 1087.º — (Prazo)](anexo/artigo-1087.md)
 
-##### Subsecção IV — Subarrendamento
-
 [Artigo 1088.º — (Prova)](anexo/artigo-1088.md)
 
 [Artigo 1089.º — (Quantitativo da renda)](anexo/artigo-1089.md)
 
 [Artigo 1090.º — (Vencimento da renda)](anexo/artigo-1090.md)
 
-##### Subsecção V — Actualização das rendas
-
 [Artigo 1091.º — (Antecipação de renda)](anexo/artigo-1091.md)
 
-##### Subsecção VI — Disposições especiais dos arrendamentos para habitação
-
 [Artigo 1092.º — (Deteriorações lícitas)](anexo/artigo-1092.md)
+
+##### Subsecção II — Resolução do contrato
 
 [Artigo 1093.º — (Casos de resolução)](anexo/artigo-1093.md)
 
 [Artigo 1094.º — (Prazo)](anexo/artigo-1094.md)
+
+##### Subsecção III — Denúncia do contrato
 
 [Artigo 1095.º — (Princípio geral)](anexo/artigo-1095.md)
 
@@ -2698,11 +2700,15 @@
 
 [Artigo 1100.º — (Denúncia para aumento de capacidade do prédio)](anexo/artigo-1100.md)
 
+##### Subsecção IV — Subarrendamento
+
 [Artigo 1101.º — (Autorização do senhorio)](anexo/artigo-1101.md)
 
 [Artigo 1102.º — (Caducidade)](anexo/artigo-1102.md)
 
 [Artigo 1103.º — (Direitos do senhorio em relação ao subarrendatário)](anexo/artigo-1103.md)
+
+##### Subsecção V — Actualização das rendas
 
 [Artigo 1104.º — (Aumento da renda)](anexo/artigo-1104.md)
 
@@ -2710,9 +2716,9 @@
 
 [Artigo 1106.º — (Obras no prédio)](anexo/artigo-1106.md)
 
-[Artigo 1107.º — (Casas mobiladas)](anexo/artigo-1107.md)
+##### Subsecção VI — Disposições especiais dos arrendamentos para habitação
 
-##### Subsecção VII — Disposições especiais dos arrendamentos para comércio ou indústria
+[Artigo 1107.º — (Casas mobiladas)](anexo/artigo-1107.md)
 
 [Artigo 1108.º — (Indústrias domésticas)](anexo/artigo-1108.md)
 
@@ -2722,11 +2728,11 @@
 
 [Artigo 1111.º — (Transmissão por morte do arrendatário)](anexo/artigo-1111.md)
 
+##### Subsecção VII — Disposições especiais dos arrendamentos para comércio ou indústria
+
 [Artigo 1112.º — (Noção)](anexo/artigo-1112.md)
 
 [Artigo 1113.º — (Morte do arrendatário)](anexo/artigo-1113.md)
-
-#### Secção VIII — Arrendamento de prédios urbanos e arrendamento de prédios rústicos não abrangidos na secção precedente
 
 [Artigo 1114.º — (Cessação por caducidade ou por denúncia do senhorio)](anexo/artigo-1114.md)
 
@@ -2737,6 +2743,8 @@
 [Artigo 1117.º — (Direito de preferência)](anexo/artigo-1117.md)
 
 [Artigo 1118.º — (Trespasse de estabelecimento comercial ou industrial)](anexo/artigo-1118.md)
+
+##### Subsecção VIII — Disposições especiais dos arrendamentos para o exercício de profissões liberais
 
 [Artigo 1119.º — (Remissão)](anexo/artigo-1119.md)
 
@@ -4334,6 +4342,8 @@
 
 ### Capítulo XI — Separação dos cônjuges e dos bens
 
+#### Secção I — Simples separação judicial de bens
+
 [Artigo 1767.º — (Fundamento da separação)](anexo/artigo-1767.md)
 
 [Artigo 1768.º — (Carácter litigioso da separação)](anexo/artigo-1768.md)
@@ -4342,9 +4352,13 @@
 
 [Artigo 1770.º — (Efeitos)](anexo/artigo-1770.md)
 
-### Capítulo XII — Dissolução do casamento
+[Artigo 1771.º — (Irrevogabilidade)](anexo/artigo-1771.md)
 
-#### Secção I — Disposições gerais
+[Artigo 1772.º — (Separação de bens com outros fundamentos)](anexo/artigo-1772.md)
+
+#### Secção II — Separação judicial de pessoas e bens
+
+##### Subsecção I — Disposições gerais
 
 [Artigo 1773.º — (Separação litigiosa e por mútuo consentimento)](anexo/artigo-1773.md)
 
@@ -4355,6 +4369,8 @@
 [Artigo 1776.º — (Reconciliação)](anexo/artigo-1776.md)
 
 [Artigo 1777.º — (Aplicabilidade aos casamentos católicos)](anexo/artigo-1777.md)
+
+##### Subsecção II — Separação litigiosa
 
 [Artigo 1778.º — (Fundamentos)](anexo/artigo-1778.md)
 
@@ -4372,11 +4388,17 @@
 
 [Artigo 1785.º — (Benefícios recebidos pelos cônjuges ou que eles hajam de receber)](anexo/artigo-1785.md)
 
+##### Subsecção III — Separação por mútuo consentimento
+
 [Artigo 1786.º — (Requisitos)](anexo/artigo-1786.md)
 
 [Artigo 1787.º — (Desnecessidade de fundamentação)](anexo/artigo-1787.md)
 
 [Artigo 1788.º — (Separação provisória)](anexo/artigo-1788.md)
+
+### Capítulo XII — Dissolução do casamento
+
+#### Secção I — Disposições gerais
 
 [Artigo 1789.º — (Causas de dissolução)](anexo/artigo-1789.md)
 
@@ -4384,11 +4406,11 @@
 
 [Artigo 1791.º — (Efeitos do divórcio)](anexo/artigo-1791.md)
 
+#### Secção II — Divórcio
+
 [Artigo 1792.º — (Carácter litigioso)](anexo/artigo-1792.md)
 
 [Artigo 1793.º — (Conversão da separação em divórcio)](anexo/artigo-1793.md)
-
-#### Secção II — Divórcio
 
 [Artigo 1794.º — (Decisão)](anexo/artigo-1794.md)
 
@@ -4408,6 +4430,10 @@
 
 [Artigo 1800.º — (Prova da filiação)](anexo/artigo-1800.md)
 
+### Capítulo II — Filhos legítimos
+
+#### Secção I — Requisitos da legitimidade
+
 [Artigo 1801.º — (Presunção de legitimidade)](anexo/artigo-1801.md)
 
 [Artigo 1802.º — (Casamento putativo)](anexo/artigo-1802.md)
@@ -4419,6 +4445,8 @@
 [Artigo 1805.º — (Restabelecimento da coabitação)](anexo/artigo-1805.md)
 
 [Artigo 1806.º — (Dupla presunção de legitimidade)](anexo/artigo-1806.md)
+
+#### Secção II — Prova e vindicação da legitimidade
 
 [Artigo 1807.º — (Obrigatoriedade da declaração de legitimidade)](anexo/artigo-1807.md)
 
@@ -4435,6 +4463,8 @@
 [Artigo 1813.º — (Meios de prova. Posse de estado)](anexo/artigo-1813.md)
 
 [Artigo 1814.º — (Averiguação oficiosa)](anexo/artigo-1814.md)
+
+#### Secção III — Impugnação da legitimidade
 
 [Artigo 1815.º — (Regra geral)](anexo/artigo-1815.md)
 
@@ -4454,11 +4484,17 @@
 
 [Artigo 1823.º — (Morte do filho)](anexo/artigo-1823.md)
 
+### Capítulo III — Filhos ilegítimos
+
+#### Secção I — Disposições gerais
+
 [Artigo 1824.º — (Noção)](anexo/artigo-1824.md)
 
 [Artigo 1825.º — (Formas de reconhecimento)](anexo/artigo-1825.md)
 
 [Artigo 1826.º — (Casos em que não é admitido o reconhecimento)](anexo/artigo-1826.md)
+
+#### Secção II — Perfilhação
 
 [Artigo 1827.º — (Carácter pessoal e livre)](anexo/artigo-1827.md)
 
@@ -4488,6 +4524,8 @@
 
 [Artigo 1840.º — (Perfilhação posterior a investigação judicial)](anexo/artigo-1840.md)
 
+#### Secção III — Reconhecimento oficioso
+
 [Artigo 1841.º — (Quando se verifica)](anexo/artigo-1841.md)
 
 [Artigo 1842.º — (Declaração de maternidade)](anexo/artigo-1842.md)
@@ -4497,6 +4535,8 @@
 [Artigo 1844.º — (Audiência da mãe)](anexo/artigo-1844.md)
 
 [Artigo 1845.º — (Averiguação oficiosa)](anexo/artigo-1845.md)
+
+[Artigo 1846.º — (Impugnação do reconhecimento)](anexo/artigo-1846.md)
 
 [Artigo 1847.º — (Paternidade desconhecida)](anexo/artigo-1847.md)
 
@@ -4508,6 +4548,10 @@
 
 [Artigo 1851.º — (Investigação em processo crime)](anexo/artigo-1851.md)
 
+#### Secção IV — Reconhecimento judicial
+
+##### Subsecção I — Disposições gerais
+
 [Artigo 1852.º — (Quando se verifica)](anexo/artigo-1852.md)
 
 [Artigo 1853.º — (Improcedência da acção oficiosa)](anexo/artigo-1853.md)
@@ -4518,9 +4562,13 @@
 
 [Artigo 1856.º — (Alimentos provisórios)](anexo/artigo-1856.md)
 
+##### Subsecção II — Investigação de maternidade ilegítima
+
 [Artigo 1857.º — (Admissibilidade da acção)](anexo/artigo-1857.md)
 
 [Artigo 1858.º — (Legitimidade)](anexo/artigo-1858.md)
+
+##### Subsecção III — Investigação de paternidade ilegítima
 
 [Artigo 1859.º — (Investigação da paternidade)](anexo/artigo-1859.md)
 
@@ -4538,6 +4586,8 @@
 
 [Artigo 1866.º — (Valor dos pressupostos de admissibilidade)](anexo/artigo-1866.md)
 
+#### Secção V — Filhos incestuosos
+
 [Artigo 1867.º — (Noção)](anexo/artigo-1867.md)
 
 [Artigo 1868.º — (Regime)](anexo/artigo-1868.md)
@@ -4550,23 +4600,29 @@
 
 [Artigo 1872.º — (Efeitos do registo secreto)](anexo/artigo-1872.md)
 
+#### Secção VI — Legitimação dos filhos ilegítimos
+
 [Artigo 1873.º — (Legitimação pelo casamento)](anexo/artigo-1873.md)
-
-### Capítulo II — Filhos legítimos
-
-#### Secção I — Requisitos da legitimidade
 
 [Artigo 1874.º — (Reconhecimento para efeito de legitimação)](anexo/artigo-1874.md)
 
 [Artigo 1875.º — (Efeitos)](anexo/artigo-1875.md)
 
-[Artigo 1876.º — (Dever fundamental dos filhos)](anexo/artigo-1876.md)
+### Capítulo IV — Efeitos da filiação
 
-#### Secção II — Prova e vindicação da legitimidade
+#### Secção I — Disposições gerais
+
+[Artigo 1876.º — (Dever fundamental dos filhos)](anexo/artigo-1876.md)
 
 [Artigo 1877.º — (Direito ao nome)](anexo/artigo-1877.md)
 
 [Artigo 1878.º — (Reconhecimento da filiação ilegítima)](anexo/artigo-1878.md)
+
+#### Secção II — Poder paternal
+
+##### Subsecção I — Poder paternal em relação aos filhos legítimos
+
+##### Divisão I — Poder paternal na constância do matrimónio
 
 [Artigo 1879.º — (Natureza e conteúdo)](anexo/artigo-1879.md)
 
@@ -4610,6 +4666,8 @@
 
 [Artigo 1899.º — (Entrega dos bens ao filho)](anexo/artigo-1899.md)
 
+##### Divisão II — Poder paternal após a cessação da coabitação dos cônjuges
+
 [Artigo 1900.º — (Viuvez)](anexo/artigo-1900.md)
 
 [Artigo 1901.º — (Segundas núpcias)](anexo/artigo-1901.md)
@@ -4617,6 +4675,8 @@
 [Artigo 1902.º — (Separação de pessoas e bens, divórcio, declaração de nulidade ou anulação do casamento)](anexo/artigo-1902.md)
 
 [Artigo 1903.º — (Separação de facto)](anexo/artigo-1903.md)
+
+##### Subsecção II — Poder paternal em relação aos filhos ilegítimos
 
 [Artigo 1904.º — (Poder paternal dos pais ilegítimos)](anexo/artigo-1904.md)
 
@@ -4629,6 +4689,8 @@
 [Artigo 1908.º — (Exclusão do usufruto legal)](anexo/artigo-1908.md)
 
 [Artigo 1909.º — (Filhos adulterinos)](anexo/artigo-1909.md)
+
+##### Subsecção III — Inibição do poder paternal
 
 [Artigo 1910.º — (Inibição de pleno direito)](anexo/artigo-1910.md)
 
@@ -4647,6 +4709,8 @@
 [Artigo 1917.º — (Levantamento da inibição)](anexo/artigo-1917.md)
 
 [Artigo 1918.º — (Alimentos)](anexo/artigo-1918.md)
+
+##### Subsecção IV — Registo das decisões relativas ao poder paternal
 
 [Artigo 1919.º — (Obrigatoriedade do registo)](anexo/artigo-1919.md)
 
@@ -4810,6 +4874,10 @@
 
 [Artigo 1986.º — (Irrevogabilidade da adopção)](anexo/artigo-1986.md)
 
+### Capítulo III — Adopção restrita
+
+#### Secção I — Efeitos e requisitos da adopção restrita
+
 [Artigo 1987.º — (Efeitos)](anexo/artigo-1987.md)
 
 [Artigo 1988.º — (Requisitos)](anexo/artigo-1988.md)
@@ -4819,8 +4887,6 @@
 [Artigo 1990.º — (O adoptado e a família natural)](anexo/artigo-1990.md)
 
 [Artigo 1991.º — (O adoptado e a família do adoptante)](anexo/artigo-1991.md)
-
-### Capítulo III — Adopção restrita
 
 [Artigo 1992.º — (Poder paternal)](anexo/artigo-1992.md)
 
@@ -4835,6 +4901,8 @@
 [Artigo 1997.º — (Relação dos bens do adoptado)](anexo/artigo-1997.md)
 
 [Artigo 1998.º — (Prestação de contas pelos adoptantes)](anexo/artigo-1998.md)
+
+#### Secção II — Revogação da adopção restrita
 
 [Artigo 1999.º — (Casos de revogação)](anexo/artigo-1999.md)
 
@@ -4874,6 +4942,8 @@
 
 ### Capítulo II — Disposições especiais
 
+#### Secção I — Obrigação alimentar relativamente a cônjuges
+
 [Artigo 2015.º — (Princípio geral)](anexo/artigo-2015.md)
 
 [Artigo 2016.º — (Separação judicial de pessoas e bens e divórcio)](anexo/artigo-2016.md)
@@ -4883,6 +4953,8 @@
 [Artigo 2018.º — (Apanágio do cônjuge sobrevivo)](anexo/artigo-2018.md)
 
 [Artigo 2019.º — (Cessação da obrigação alimentar)](anexo/artigo-2019.md)
+
+#### Secção II — Obrigação alimentar dos parentes
 
 [Artigo 2020.º — (Descendentes e ascendentes)](anexo/artigo-2020.md)
 
@@ -5172,27 +5244,29 @@
 
 [Artigo 2140.º — (Descendentes do segundo grau e seguintes)](anexo/artigo-2140.md)
 
-[Artigo 2141.º — (Ascendentes do primeiro grau)](anexo/artigo-2141.md)
-
 ### Capítulo III — Sucessão dos ascendentes
 
+[Artigo 2141.º — (Ascendentes do primeiro grau)](anexo/artigo-2141.md)
+
 [Artigo 2142.º — (Ascendentes do segundo grau e seguintes)](anexo/artigo-2142.md)
+
+### Capítulo IV — Sucessão dos irmãos e seus descendentes
 
 [Artigo 2143.º — (Irmãos legítimos e descendentes legítimos destes)](anexo/artigo-2143.md)
 
 [Artigo 2144.º — (Irmãos ilegítimos e descendentes destes)](anexo/artigo-2144.md)
 
-### Capítulo IV — Sucessão dos irmãos e seus descendentes
-
 [Artigo 2145.º — (Irmãos germanos e unilaterais)](anexo/artigo-2145.md)
 
-[Artigo 2146.º — (Usufruto do cônjuge sobrevivo)](anexo/artigo-2146.md)
-
 ### Capítulo V — Sucessão do cônjuge
+
+[Artigo 2146.º — (Usufruto do cônjuge sobrevivo)](anexo/artigo-2146.md)
 
 [Artigo 2147.º — (Chamamento do cônjuge)](anexo/artigo-2147.md)
 
 [Artigo 2148.º — (Cônjuge divorciado ou separado judicialmente de pessoas e bens)](anexo/artigo-2148.md)
+
+### Capítulo VI — Sucessão dos outros colaterais
 
 [Artigo 2149.º — (Colaterais legítimos)](anexo/artigo-2149.md)
 
@@ -5578,6 +5652,8 @@
 
 [Artigo 2316.º — (Alienação ou transformação da coisa legada)](anexo/artigo-2316.md)
 
+#### Secção III — Caducidade
+
 [Artigo 2317.º — (Casos de caducidade)](anexo/artigo-2317.md)
 
 [Artigo 2318.º — (Caducidade por superveniência de descendentes)](anexo/artigo-2318.md)
@@ -5615,3 +5691,5 @@
 [Artigo 2333.º — (Remuneração)](anexo/artigo-2333.md)
 
 [Artigo 2334.º — (Intransmissibilidade)](anexo/artigo-2334.md)
+
+[Assinatura](anexo/assinatura.md)
