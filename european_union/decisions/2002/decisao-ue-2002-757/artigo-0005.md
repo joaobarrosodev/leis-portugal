@@ -1,0 +1,3 @@
+###### Artigo 5.º
+
+A partir de 1 de Novembro de 2002, os vegetais de Rhododendron spp., excepto os de Rhododendron simsii Planch., e de Viburnum spp., com excepção dos frutos e sementes, originários da Comunidade não podem ser retirados do seu local de produção a não ser que respeitem as condições estabelecidas no ponto 3 do anexo da presente decisão. Os produtores desses vegetais devem estar registados em conformidade com o disposto na Directiva 92/90/CEE do Conselho[(4)](http://publications.europa.eu/resource/cellar/010cc64b-3055-405b-a57e-7464c4739102.0010.05/DOC_1#ntr4-L_2002252PT.01003701-E0004).
