@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-05-16 | Decreto-Lei n.º 49009 |
+| 1975-01-31 | leis-portugal (ato por identificar) |
