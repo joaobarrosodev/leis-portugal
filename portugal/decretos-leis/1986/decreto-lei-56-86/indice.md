@@ -59,3 +59,5 @@
 [Artigo 28.º — (Direito aplicável)](artigo-0028.md)
 
 [Artigo 29.º — (Adaptação das sociedades existentes)](artigo-0029.md)
+
+[Assinatura](assinatura.md)
