@@ -70,15 +70,17 @@ r) Apoiar o ensino da língua portuguesa como segunda língua e língua viva;
 
 s) Conceber uma organização articulada entre a educação física e o desporto escolar;
 
-t) Concretizar a integração do desporto escolar nas actividades da escola e fomentar a sua ligação com os clubes e federações desportivas;
+t) (Revogada.)
 
-u) Estabelecer princípios regulamentadores de actividades lúdicas de iniciação desportiva nas escolas do 1.º ciclo;
+u) (Revogada.)
 
-v) Planear, em articulação com as direcções regionais de educação, as tarefas de incidência nacional de educação física e do desporto escolar resultantes da harmonização entre estas e as actividades programadas a nível regional;
+v) (Revogada.)
 
-x) Preparar e organizar as reuniões das estruturas de coordenação do desporto escolar, em colaboração com o Departamento do Ensino Secundário;
+x) (Revogada.)
 
-z) Celebrar acordos com entidades nacionais e estrangeiras, tendo em vista a cooperação e o financiamento de programas internacionais de desporto escolar.
+z) (Revogada.)
+
+> Alterado pelo/a [Decreto-Lei n.º 165/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1996-241670), publicado em 1996-09-05.
 
 4.º Ao Núcleo de Organização Pedagógica e Apoios Educativos cabe:
 
