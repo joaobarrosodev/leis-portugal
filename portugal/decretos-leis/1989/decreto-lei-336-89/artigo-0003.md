@@ -20,7 +20,7 @@ a) Os sócios podem também ser SAG;
 
 b) A qualidade de agricultor a título principal dos sócios pode verificar-se em relação à sociedade em si ou e às explorações que lhe estão associadas;
 
-c) O número de sócios poderá ir até 20, cabendo a cada um pelo menos 5% do capital social;
+c) Não é necessário observar-se o limite máximo de sócios nem o limite mínimo de participação no capital social previstos nas alíneas b) e e) do número anterior;
 
 d) Não é necessário verificar-se o volume mínimo de trabalho previsto na alínea d) do número anterior;
 
@@ -29,3 +29,5 @@ e) A sede poderá localizar-se na área de qualquer das explorações associadas
 3 - Os estatutos das SAG devem mencionar, de forma explícita, os requisitos definidos nos números anteriores.
 
 4 - As referências aos conceitos de agricultor a título principal, capacidade profissional bastante e unidade homem/trabalho (UHT) devem entender-se no sentido definido pelo Decreto-lei n.º 79-A/87, de 18 de Fevereiro.
+
+> Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 382/93 - Diário da República n.º 270/1993, Série I-A de 1993-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1993-676432), em vigor a partir de 1993-11-23

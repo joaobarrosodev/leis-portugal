@@ -29,5 +29,3 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açore
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a [Decreto-Lei n.º 339/90 - Diário da República n.º 251/1990, Série I de 1990-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1990-565862), em vigor a partir de 1990-11-04
