@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-07-10 | Decreto n.º 48479 |
+| 1970-05-12 | leis-portugal (ato por identificar) |
