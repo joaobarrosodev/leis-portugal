@@ -122,7 +122,7 @@
 
 [Artigo 49.º — Legislação revogada](artigo-0049.md)
 
-[Artigo 50.º — Aplicação aos estabelecimentos de ensino dependentes do Ministério do Emprego e da Segurança Social](artigo-0050.md)
+[Artigo 50.º — A aplicação aos estabelecimentos de ensino dependentes dos Ministérios do Emprego e da Segurança Social e da Defesa Nacional](artigo-0050.md)
 
 [Artigo 51.º — Aplicação às Regiões Autónomas dos Açores e da Madeira](artigo-0051.md)
 
