@@ -10,7 +10,9 @@ Manda o Governo, pelo Ministro do Equipamento, do Planeamento e da Administraç�
 
 3.º É extinto, com efeitos a partir de 1 de Julho de 1997, o prémio de rendibilidade previsto nos n.os 21.º e seguintes da [Portaria n.º 1238/95](https://diariodarepublica.pt/dr/detalhe/portaria/1238-1995-663876), de 12 de Outubro, integrando-se o respectivo montante na correspondente remuneração base, com arredondamento à centena de escudos imediatamente superior e sem prejuízo do disposto no número seguinte.
 
-4.º Os montantes de subsídio de turno e de isenção de horário de trabalho, o abono para falhas e o valor da remuneração horária para efeito de trabalho extraordinário, subsídio de prevenção e subsídio compensatório de trabalho por turnos continuarão a ser calculados com base na tabela resultante da aplicação do n.º 1.º da presente portaria.
+4.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 316/98](https://diariodarepublica.pt/dr/detalhe/portaria/316-1998-459408), publicado em 1998-05-26.
 
 5.º Ficam revogados, a partir de 1 de Julho de 1997, os n.os 21.º, 22.º, 23.º e 24.º da [Portaria n.º 1238/95](https://diariodarepublica.pt/dr/detalhe/portaria/1238-1995-663876), de 12 de Outubro.
 
