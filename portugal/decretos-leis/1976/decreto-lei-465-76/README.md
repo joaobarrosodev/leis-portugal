@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-06-11 | Decreto-Lei n.º 465/76 |
 | 1976-07-05 | Declaração |
+| 1978-11-14 | Decreto-Lei n.º 325/78 |
