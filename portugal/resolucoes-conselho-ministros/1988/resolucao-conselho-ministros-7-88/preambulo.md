@@ -26,9 +26,11 @@ c) Conselho coordenador.
 
 3 - A comissão executiva é o órgão responsável pela coordenação da preparação e implementação da operação integrada de desenvolvimento, designadamente no que respeita a assegurar a eficaz articulação entre as actuações da responsabilidade das várias entidades intervenientes.
 
-4 - A comissão executiva será constituída por um presidente, uma direcção de acções de fomento económico e uma direcção de infra-estruturas.
+4 - A comissão executiva será constituída por um presidente e três directores.
 
-5 - O presidente da comissão executiva bem como os responsáveis pelas duas direcções são nomeados pelo Ministro do Planeamento e da Administração do Território.
+5 - Os membros da comissão executiva são nomeados por despacho do Ministro do Planeamento e da Administração do Território.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 4/90](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/4-1990-332962), publicado em 1990-02-28.
 
 6 - A comissão executiva depende directamente do Ministro do Planeamento e da Administração do Território.
 
@@ -48,25 +50,25 @@ b) Financiamentos comunitários, englobados no programa da operação integrada 
 
 12 - A comissão de acompanhamento é o órgão responsável pelo acompanhamento da preparação e implementação da operação integrada de desenvolvimento, designadamente no que respeita a garantir a sua avaliação e correcção.
 
-13 - A comissão de acompanhamento será constituída por representantes das seguintes instituições:
+13 - A comissão de acompanhamento será constituída por representantes das seguintes entidades:
 
-a) Direcção-Geral do Desenvolvimento Regional;
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-219533), publicado em 1988-03-31.
 
-b) Comissão das Comunidades Europeias;
+a) Ministro da Indústria e Energia;
 
-c) Comissão de Coordenação Regional de Lisboa e Vale do Tejo;
+b) Ministro do Emprego e da Segurança Social;
 
-d) Comissão executiva do Gabinete para a Operação Integrada de Desenvolvimento da Península de Setúbal;
+c) Governador civil de Setúbal;
 
-e) Governo Civil do Distrito de Setúbal;
+d) Direcção-Geral do Desenvolvimento Regional;
 
-f) Associação de Municípios do Distrito de Setúbal;
+e) Comissão das Comunidades Europeias;
 
-g) Núcleo Empresarial Regional de Setúbal;
+f) Comissão de Coordenação Regional de Lisboa e Vale do Tejo;
 
-h) União dos Sindicatos de Setúbal;
+g) Comissão executiva do Gabinete da Operação Integrada de Desenvolvimento da Península de Setúbal;
 
-i) União Geral de Trabalhadores (Setúbal).
+h) Forças sociais mais relevantes na vida económica e social da zona, designadas por despacho do Ministro do Planeamento e da Administração do Território.
 
 14 - A comissão de acompanhamento será presidida pelo director-geral do Desenvolvimento Regional.
 

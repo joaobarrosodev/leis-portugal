@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-02-19 | Resolução do Conselho de Ministros n.º 7/88 |
+| 1990-03-05 | Resolução do Conselho de Ministros n.º 4/90 e mais 1 ato |
