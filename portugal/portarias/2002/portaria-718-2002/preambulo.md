@@ -20,9 +20,11 @@ Plano de estudos
 
 2.º
 
-Estágio
+Estágio e Seminário
 
-A unidade curricular Estágio realiza-se nos termos fixados por regulamento a aprovar pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+As unidades curriculares 'Estágio' e 'Seminário' realizam-se nos termos fixados por regulamento a aprovar pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Alterado pelo/a [Portaria n.º 1306/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1306-2003-445524), publicado em 2003-11-20.
 
 3.º
 
