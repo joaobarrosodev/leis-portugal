@@ -62,7 +62,7 @@ Para as campanhas de comercialização de 1998/1999 a 2000/2001, a percentagem r
 
 10. O Conselho, deliberando por maioria qualificada sob proposta da Comissão, estabelecerá as normas gerais de aplicação do presente artigo.
 
-11. Os rendimentos referidos no n.º 7 e as normas de execução do presente artigo serão adoptados de acordo com o processo previsto no artigo 38.º e, se for caso disso, com o processo previsto no artigo 13.º do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^12^](http://publications.europa.eu/resource/cellar/b663665c-6e4d-484e-8ec2-700ac52da675.0010.03/DOC_1#E0012)).
+11. Os rendimentos referidos no n.º 7 e as normas de execução do presente artigo serão adoptados de acordo com o processo previsto no artigo 38.º e, se for caso disso, com o processo previsto no artigo 13.º do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^12^](http://publications.europa.eu/resource/cellar/ef00aef0-7174-4ffb-a076-68d9b5b6d4fd.0010.03/DOC_1#E0012)).
 
 4. São suprimidos os artigos 5.ºA, 7.º e 8.º
 
@@ -92,7 +92,7 @@ e) Estudos de avaliação dos resultados das campanhas de promoção.
 
 6. O primeiro parágrafo do artigo 11.ºA passa a ter a seguinte redacção:
 
-«Os Estados-membros tomarão, no que lhes disser respeito, as medidas necessárias para penalizar as infracções ao regime de ajuda a que se refere o artigo 5.º Caso os serviços de controlo previstos no Regulamento (CEE) n.º 2262/84 do Conselho, de 17 de Julho de 1984, que prevê medidas especiais no sector do azeite ([^13^](http://publications.europa.eu/resource/cellar/b663665c-6e4d-484e-8ec2-700ac52da675.0010.03/DOC_1#E0013)), assinalem a ocorrência de uma infracção, os Estados-membros tomarão uma decisão sobre o seguimento a dar nos 12 meses subsequentes.
+«Os Estados-membros tomarão, no que lhes disser respeito, as medidas necessárias para penalizar as infracções ao regime de ajuda a que se refere o artigo 5.º Caso os serviços de controlo previstos no Regulamento (CEE) n.º 2262/84 do Conselho, de 17 de Julho de 1984, que prevê medidas especiais no sector do azeite ([^13^](http://publications.europa.eu/resource/cellar/ef00aef0-7174-4ffb-a076-68d9b5b6d4fd.0010.03/DOC_1#E0013)), assinalem a ocorrência de uma infracção, os Estados-membros tomarão uma decisão sobre o seguimento a dar nos 12 meses subsequentes.
 
 7. É suprimido o artigo 12.º
 
