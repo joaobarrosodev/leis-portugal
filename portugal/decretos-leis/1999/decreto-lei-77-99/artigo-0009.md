@@ -23,3 +23,5 @@ c) A localização dos estabelecimentos.
 8 - Qualquer pedido só será processado após comprovação do pagamento das coimas aplicadas por decisão tornada definitiva, nos termos do artigo 32.º
 
 9 - Um novo pedido que seja efectuado até seis meses após o termo de validade da licença, por não ter sido requerida a sua revalidação nos termos do artigo 13.º, implica um agravamento da respectiva taxa, estabelecido pela portaria referida no n.º 3 do artigo 14.º
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

@@ -5,3 +5,5 @@
 2 - A não comprovação do pagamento da taxa no prazo de 15 dias a contar da emissão da respectiva guia implica o indeferimento do pedido.
 
 3 - As taxas constituem receita do IMOPPI e são fixadas, bem como os procedimentos administrativos previstos no n.º 1, por portaria do Ministro do Equipamento, do Planeamento e da Administração do Território.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

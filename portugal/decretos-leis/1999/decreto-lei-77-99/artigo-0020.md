@@ -31,3 +31,5 @@ h) A identificação das entidades, seguradoras ou bancárias, através das quai
 7 - O contrato deve ser assinado em duplicado, sendo um exemplar entregue ao interessado e destinando-se o outro a arquivo, após inscrição no livro de registos a que se refere a alínea e) do n.º 1 do artigo 22.º
 
 8 - O incumprimento do disposto nos n.os 1, 2 e 6 do presente artigo gera a nulidade do contrato, não podendo esta, contudo, ser invocada pela entidade mediadora.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

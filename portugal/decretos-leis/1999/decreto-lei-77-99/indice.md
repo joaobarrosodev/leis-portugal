@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Noção de empresa de mediação imobiliária](artigo-0002.md)
@@ -19,6 +21,8 @@
 [Artigo 7.º — Denominação e obrigação de identificação](artigo-0007.md)
 
 ### Capítulo II — Do licenciamento e registo
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
 
 [Artigo 8.º — Licença](artigo-0008.md)
 
@@ -38,6 +42,8 @@
 
 ### Capítulo III — Do exercício da actividade
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
+
 [Artigo 16.º — Estabelecimentos](artigo-0016.md)
 
 [Artigo 17.º — Negócios sobre estabelecimentos comerciais](artigo-0017.md)
@@ -53,6 +59,8 @@
 [Artigo 22.º — Deveres para com o IMOPPI](artigo-0022.md)
 
 ### Capítulo IV — Da responsabilidade e garantias
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
 
 [Artigo 23.º — Da responsabilidade](artigo-0023.md)
 
@@ -72,6 +80,8 @@
 
 ### Capítulo V — Da fiscalização e sanções
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
+
 [Artigo 31.º — Competências dos serviços de inspecção do IMOPPI](artigo-0031.md)
 
 [Artigo 32.º — Contra-ordenações](artigo-0032.md)
@@ -81,6 +91,8 @@
 [Artigo 34.º — Competência para aplicação das sanções](artigo-0034.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
 
 [Artigo 35.º — Idioma dos documentos](artigo-0035.md)
 

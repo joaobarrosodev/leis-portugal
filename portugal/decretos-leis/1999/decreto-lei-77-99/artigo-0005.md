@@ -39,3 +39,5 @@ i) Condenação, com trânsito em julgado, não suspensa na sua execução, por 
 j) Condenação, com trânsito em julgado, pela prática dos crimes referidos no artigo 2.º do Decreto-Lei n.º 325/95, de 2 de Dezembro, relativo ao branqueamento de capitais e de outros bens provenientes dos crimes nele indicados.
 
 4 - As condenações referidas nas alíneas c), d), e), g) e h) do número anterior não relevam após o decurso do prazo de dois anos contados do cumprimento integral das obrigações decorrentes da aplicação da última sanção.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

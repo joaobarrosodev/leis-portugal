@@ -11,3 +11,5 @@ b) Ao reembolso dos montantes que tenham recebido em violação do disposto no n
 c) Ao ressarcimento dos danos patrimoniais causados aos interessados, decorrentes de acções ou omissões das empresas e seus representantes, ou do incumprimento de outras obrigações resultantes do exercício da actividade.
 
 3 - Nenhuma empresa pode iniciar a sua actividade sem fazer prova junto do IMOPPI de que as garantias exigidas foram prestadas e se encontram em vigor.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

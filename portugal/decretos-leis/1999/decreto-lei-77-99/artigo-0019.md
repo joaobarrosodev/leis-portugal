@@ -13,3 +13,5 @@ b) Caso seja celebrado contrato-promessa relativo ao negócio visado pelo contra
 4 - Caso a entidade mediadora tenha celebrado contratos de mediação com ambas as partes no mesmo negócio, cujo objecto material seja o mesmo bem imóvel, a remuneração só é devida por quem primeiro a contratou, excepto se houver acordo expresso de todas as partes na respectiva divisão.
 
 5 - A alteração subjectiva numa das partes do negócio visado por exercício do direito legal de preferência não afasta o direito a remuneração da empresa de mediação.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.

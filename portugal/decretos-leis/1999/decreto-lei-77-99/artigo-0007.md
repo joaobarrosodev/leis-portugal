@@ -9,3 +9,5 @@
 4 - Todas as pessoas que prestem serviços às empresas de mediação, no âmbito da respectiva actividade externa, devem estar identificadas através de cartões de identificação fornecidos pelas mesmas, dos quais deverá constar o seu nome e fotografia actualizada, bem como a identificação da empresa, nos termos do n.º 2 do presente artigo.
 
 5 - Todas as empresas de mediação que desenvolvam a sua actividade no âmbito de contratos de concessão ou uso de marcas, incluindo os contratos de franquia, estão sujeitas ao disposto no presente artigo.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 211/2004 - Diário da República n.º 196/2004, Série I-A de 2004-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290), em vigor a partir de 2004-09-19.
