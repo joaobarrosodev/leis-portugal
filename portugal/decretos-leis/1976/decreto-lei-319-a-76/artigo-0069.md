@@ -7,3 +7,5 @@
 3. Se a Comissão Nacional das Eleições verificar qualquer irregularidade nas contas, deverá notificar o candidato para apresentar, no prazo de quinze dias, novas contas regularizadas. Sobre as novas contas deverá a Comissão Nacional pronunciar-se no prazo de quinze dias.
 
 4. Se o candidato não prestar contas no prazo fixado no n.º 1 deste artigo, não apresentar novas contas regularizadas, nos termos e no prazo do n.º 3 deste artigo, ou se a Comissão Nacional das Eleições concluir que houve infracção ao disposto nos artigos 66.º e 68.º, deverá fazer a respectiva participação criminal.
+
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-12-01
