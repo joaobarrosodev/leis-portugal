@@ -54,7 +54,9 @@ g) Serviço de dermatovenereologia.
 
 10. Enquanto não for possível prover as vagas existententes nos cargos de chefes ou de assistentes dos serviços médicos do Hospital da Marinha nas condições estabelecidas nesta portaria, o superintendente dos Serviços do Pessoal da Armada poderá autorizar, mediante proposta do director do Hospital da Marinha, informada favoràvelmente pelo director do Serviço de Saúde Naval, que os tais cargos sejam exercidos, a título transitório e até se verificar o provimento definitivo, por outros médicos navais.
 
-11. Os postos dos chefes e assistentes dos serviços médicos do Hospital da Marinha e o número de assistentes que pertence a cada serviço serão os fixados na lotação do Hospital da Marinha.
+11. Os postos dos chefes e assistentes dos serviços médicos do Hospital da Marinha serão os compatíveis com a respectiva lotação. O número de assistentes que pertence a cada serviço e respectivas especializações serão fixados por despacho ministerial.
+
+> Alterado pelo/a [Portaria n.º 148/70](https://diariodarepublica.pt/dr/detalhe/portaria/148-1970-228657), publicado em 1970-03-14.
 
 12. As funções que competem aos chefes e assistentes dos serviços médicos do Hospital da Marinha serão as estabelecidas no regulamento interno do mesmo Hospital.
 

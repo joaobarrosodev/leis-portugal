@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-11-28 | Portaria n.º 24444 |
+| 1970-03-14 | Portaria n.º 148/70 |
