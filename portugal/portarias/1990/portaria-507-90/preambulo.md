@@ -28,7 +28,9 @@ h) Para a aveia - 32000$00/t.
 
 4.º Os preços de orientação de mercado para o cereal importado, a partir de 1 de Julho de 1990, são os seguintes:
 
-a) Para o trigo-mole - os preços estabelecidos na alínea a) do n.º 3.º, acrescidos de 7200$00/t;
+a) Para o trigo-mole, os preços estabelecidos na alínea a) do n.º 3, acrescidos de 2875$00/t.
+
+> Alterado pelo/a [Portaria n.º 1177-A/90](https://diariodarepublica.pt/dr/detalhe/portaria/1177-a-1990-628018), publicado em 1990-12-03.
 
 b) Para o trigo-rijo - os preços estabelecidos na alínea b) do n.º 3.º para o trigo-rijo da classe A, acrescidos de 2270$00/t;
 
