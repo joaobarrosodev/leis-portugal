@@ -10,7 +10,7 @@ Biologia.
 
 3 - Condições necessárias à concessão do grau:
 
-a) 122,5 unidades de crédito;
+a) 124 unidades de crédito;
 
 b) Aprovação em estágio profissionalizante.
 
@@ -18,14 +18,14 @@ b) Aprovação em estágio profissionalizante.
 
 4.1 - Áreas científicas obrigatórias principais:
 
-4.1.1 - Biologia ... 52
+4.1.1 - Biologia ... 57
 
-4.1 .2 - Tecnologias Biológicas ... 30
+4.1.2 - Tecnologias Biológicas ... 30
 
 4.2 - Áreas científicas obrigatórias afins:
 
-4.2.1 - Física ... 8
+4.2.1 - Física ... 7
 
 4.2.2 - Matemática ... 10
 
-4.2.3 - Química ... 22,5
+4.2.3 - Química ... 20

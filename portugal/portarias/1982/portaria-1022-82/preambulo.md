@@ -16,7 +16,9 @@ a) Matemática;
 
 b) Ensino da Matemática;
 
-c) Computação;
+c) Informática.
+
+> Alterado pelo/a [Portaria n.º 447/88](https://diariodarepublica.pt/dr/detalhe/portaria/447-1988-373254), publicado em 1988-07-08.
 
 d) Estatística e Investigação Operacional;
 
@@ -70,6 +72,18 @@ Os elementos a que se refere o n.º 2 do artigo 2.º do [Decreto-Lei n.º 173/80
 
 3 - As inscrições em cada curso só poderão ter início após a publicação do despacho a que se refere o presente número.
 
+3.º-A
+
+Disciplinas de opção
+
+1 - O número mínimo de alunos necessário ao funcionamento de cada disciplina que integra o plano de estudos como disciplina de opção é de dez.
+
+2 - Exceptuam-se do disposto no n.º 1 os casos em que o docente assegure a docência da disciplina para além do número máximo de horas de serviço de aulas a que é obrigado por lei.
+
+3 - O regime do presente número aplica-se igualmente aos conjuntos de disciplinas inscritos em alternativa no plano de estudos, sem prejuízo de ser assegurado sempre o funcionamento de um deles.
+
+> Aditado pelo/a [Portaria n.º 447/88](https://diariodarepublica.pt/dr/detalhe/portaria/447-1988-373254), publicado em 1988-07-08.
+
 4.º
 
 (Elencos comuns de disciplinas)
@@ -78,19 +92,21 @@ Os elementos a que se refere o n.º 2 do artigo 2.º do [Decreto-Lei n.º 173/80
 
 2 - São cursos da mesma área científica para os efeitos deste número os seguintes:
 
-a) Área da Matemática Pura:
+a) Área de Matemática:
 
 I) Matemática;
 
-II) Ensino da Matemática;
+II) Ensino da Matemática.
 
-b) Área da Matemática Aplicada:
+> Alterado pelo/a [Portaria n.º 844/89](https://diariodarepublica.pt/dr/detalhe/portaria/844-1989-548204), publicado em 1989-09-26.
 
-I) Computação;
+b) Área de Matemática Aplicada:
 
-II) Estatística e Investigação Operacional;
+I) Estatística e Investigação Operacional;
 
-III) Probabilidades e Estatística;
+II) Probabilidades e Estatística.
+
+> Alterado pelo/a [Portaria n.º 447/88](https://diariodarepublica.pt/dr/detalhe/portaria/447-1988-373254), publicado em 1988-07-08.
 
 c) Área da Física:
 
@@ -130,7 +146,13 @@ IV) Ensino da Biologia.
 
 3 - O curso de licenciatura em Bioquímica terá um conjunto de disciplinas comuns correspondente apenas ao primeiro ano dos cursos da área da Química.
 
-4 - O curso de licenciatura em Engenharia Geográfica terá um conjunto de disciplinas comuns correspondente apenas ao primeiro ano dos cursos da área da Física.
+4 - O curso de licenciatura em Engenharia Geográfica terá um conjunto de disciplinas comuns correspondentes apenas ao 1.º ano dos cursos da área de Matemática Aplicada.
+
+> Alterado pelo/a [Portaria n.º 551/86](https://diariodarepublica.pt/dr/detalhe/portaria/551-1986-221571), publicado em 1986-09-25.
+
+5 - O curso de licenciatura em Informática terá um conjunto de disciplinas comuns correspondente apenas ao 1.º ano dos cursos da área de Matemática Aplicada.
+
+> Aditado pelo/a [Portaria n.º 447/88](https://diariodarepublica.pt/dr/detalhe/portaria/447-1988-373254), publicado em 1988-07-08.
 
 5.º
 

@@ -6,7 +6,7 @@
 
 [ANEXO II — Licenciatura em Ensino da Matemática](anexo-ii/anexo.md)
 
-[ANEXO III — Licenciatura em Computação](anexo-iii/anexo.md)
+[ANEXO III — Licenciatura em Informática](anexo-iii/anexo.md)
 
 [ANEXO IV — Licenciatura em Estatística e Investigação Operacional](anexo-iv/anexo.md)
 
@@ -42,4 +42,4 @@
 
 [ANEXO XX — Licenciatura em Recursos Faunísticos e Ambiente](anexo-xx/anexo.md)
 
-[ANEXO XXI — Licenciatura em Ensino da Biologia](anexo-xxi/anexo.md)
+[ANEXO XXI — Licenciatura em Ensino de Biologia](anexo-xxi/anexo.md)
