@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-09-12 | Decreto Regulamentar n.º 40/86 |
+| 1998-02-09 | Decreto Regulamentar n.º 2/98 |

@@ -20,7 +20,7 @@
 
 [Artigo 9.º — (Pensões de sobrevivência)](artigo-0009.md)
 
-[Artigo 10.º — (Proibição de acumulação de pensões com exercício de actividade)](artigo-0010.md)
+[Artigo 10.º — Proibição de acumulação de pensões com exercício de actividade](artigo-0010.md)
 
 [Artigo 11.º — (Norma revogatória)](artigo-0011.md)
 
