@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-12-30 | Decreto-Lei n.º 44131 |
+| 1978-09-11 | Decreto-Lei n.º 284/78 e mais 1 ato |
