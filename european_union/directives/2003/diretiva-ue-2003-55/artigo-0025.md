@@ -22,7 +22,11 @@ As entidades instituídas nos termos do presente artigo devem publicar um relat�
 
 2. As entidades reguladoras são responsáveis por fixar ou aprovar, antes da sua entrada em vigor, pelo menos as metodologias a utilizar para calcular ou estabelecer as condições de:
 
-a) Ligação e acesso às redes nacionais, incluindo as tarifas de transporte e distribuição. Estas tarifas ou metodologias devem permitir que os investimentos necessários nas redes sejam realizados de molde a garantir a sua viabilidade;
+[▼C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:20::NOT)
+
+a) Ligação e acesso às redes nacionais, incluindo as tarifas de transporte e distribuição, e os termos, condições e tarifas de acesso às instalações GNL. Estas tarifas ou metodologias devem permitir que os investimentos necessários nas redes e nas instalações GNL sejam realizados de molde a garantir a sua viabilidade;
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055:PT:NOT)
 
 b) Prestação de serviços de compensação.
 

@@ -88,6 +88,4 @@
 
 [ANEXO A — Medidas de protecção dos consumidores](anexo-a/anexo.md)
 
-## ANEXO B — Quadro de correspondência
-
->POSIÇÃO NUMA TABELA>
+[ANEXO B — Quadro de correspondência](anexo-b/anexo.md)

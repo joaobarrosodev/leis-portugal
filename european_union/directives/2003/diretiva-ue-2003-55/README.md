@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-07-15 | Directiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003 |
+| 2003-08-04 | leis-portugal (ato por identificar) |

@@ -14,9 +14,9 @@ e) A derrogação não prejudica a concorrência nem o funcionamento eficaz do m
 
 2. O n.o 1 aplica-se igualmente aos aumentos significativos de capacidade nas infra estruturas existentes e às alterações dessas infra-estruturas que permitam o desenvolvimento de novas fontes de fornecimento de gás.
 
-3. a) A entidade reguladora referida no artigo 25.o pode decidir, caso a caso, sobre a derrogação referida nos n.os 1 e 2. Todavia, os Estados-Membros podem determinar que as entidades reguladoras submetam o seu parecer sobre o pedido de derrogação à apreciação do organismo competente do Estado-Membro, para decisão formal. Este parecer será publicado juntamente com a decisão;
+a) A entidade reguladora referida no artigo 25.o pode decidir, caso a caso, sobre a derrogação referida nos n.os 1 e 2. Todavia, os Estados-Membros podem determinar que as entidades reguladoras submetam o seu parecer sobre o pedido de derrogação à apreciação do organismo competente do Estado-Membro, para decisão formal. Este parecer será publicado juntamente com a decisão;
 
-b) i) A derrogação poderá abranger a totalidade ou partes, respectivamente, da nova infra-estrutura, da estrutura existente significativamente ampliada ou da alteração da infra estrutura existente;
+i) A derrogação poderá abranger a totalidade ou partes, respectivamente, da nova infra-estrutura, da estrutura existente significativamente ampliada ou da alteração da infra estrutura existente;
 
 ii) Ao decidir conceder uma derrogação, há que analisar, caso a caso, se é necessário impor condições no que se refere à duração da derrogação e ao acesso não discriminatório à interligação;
 

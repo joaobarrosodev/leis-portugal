@@ -1,6 +1,16 @@
-**Directiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno de gás natural e que revoga a Directiva 98/30/CE** *Jornal Oficial nº L 176 de 15/07/2003 p. 0057 - 0078*
+2003L0055 — PT — 04.08.2003 — 000.001
 
-Directiva 2003/55/CE do Parlamento Europeu e do Conselho
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055:PT:NOT) [DIRECTIVA 2003/55/CE DO PARLAMENTO EUROPEU E DO CONSELHO de 26 de Junho de 2003 que estabelece regras comuns para o mercado interno de gás natural e que revoga a Directiva 98/30/CE](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055:PT:NOT) (JO L 176, 15.7.2003, p.57)
+
+Rectificado por:
+
+[►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055R(02):PT:NOT) [Rectificação, JO L 016, 23.1.2004, p. 74 (03/55)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055R(02):PT:NOT)
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0055:PT:NOT)
+
+DIRECTIVA 2003/55/CE DO PARLAMENTO EUROPEU E DO CONSELHO
 
 de 26 de Junho de 2003
 
@@ -10,17 +20,15 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 47.o e os seus artigos 55.o e 95.o,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([2](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
+Deliberando nos termos do artigo 251.o do Tratado ([3](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A Directiva 98/30/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a regras comuns para o mercado do gás natural(4), contribuiu de forma importante para a criação do mercado interno do gás.
+(1) A Directiva 98/30/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a regras comuns para o mercado do gás natural ([4](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0004)), contribuiu de forma importante para a criação do mercado interno do gás.
 
 (2) A experiência adquirida com a aplicação da referida directiva demonstra os benefícios que podem a resultar do mercado interno do gás em termos de aumento de eficiência, reduções de preços, padrões de serviço mais elevados e maior competitividade. Todavia, subsistem deficiências significativas e possibilidades de melhorar o funcionamento do mercado, sendo necessárias medidas concretas, nomeadamente, para assegurar condições de concorrência equitativas e para reduzir os riscos de ocorrência de posições dominantes no mercado e de comportamentos predatórios, garantindo tarifas de transporte e distribuição não discriminatórias através do acesso à rede com base em tarifas publicadas antes da sua entrada em vigor e garantindo a protecção dos direitos dos pequenos clientes e dos clientes vulneráveis.
 
@@ -38,11 +46,7 @@ Considerando o seguinte:
 
 (9) No caso de uma empresa de gás natural que desempenhe actividades relacionadas com o transporte, o armazenamento ou o gás natural liquefeito (GNL) e que se encontre separada, no plano jurídico, das empresas que desempenham actividades de produção e/ou de fornecimento, o operador designado da rede pode ser a mesma empresa que é proprietária da infra-estrutura.
 
-(10) Para assegurar um acesso eficiente e não discriminatório às redes é conveniente que as redes de transporte e de distribuição sejam exploradas por entidades juridicamente separadas nos casos em que existam empresas verticalmente integradas. A Comissão deverá avaliar medidas de efeito equivalente, desenvolvidas pelos Estados-Membros para realizar o objectivo da presente exigência, e, sempre que adequado, apresentar propostas de alteração da presente directiva.
-
-É também conveniente que os operadores das redes de transporte e de distribuição tenham o direito efectivo de tomar decisões no tocante aos activos necessários para manter, explorar e desenvolver as redes, se os activos em questão forem propriedade de empresas verticalmente integradas e forem por elas explorados.
-
-É todavia importante distinguir entre essa separação jurídica e a separação da propriedade. A separação jurídica não implica uma mudança de propriedade dos bens e nada impede a aplicação de condições de emprego semelhantes ou iguais em toda a empresa verticalmente integrada. Contudo, deverá assegurar-se a existência de um processo de tomada de decisões não discriminatório mediante medidas de organização em matéria de independência dos responsáveis pelas decisões.
+(10) Para assegurar um acesso eficiente e não discriminatório às redes é conveniente que as redes de transporte e de distribuição sejam exploradas por entidades juridicamente separadas nos casos em que existam empresas verticalmente integradas. A Comissão deverá avaliar medidas de efeito equivalente, desenvolvidas pelos Estados-Membros para realizar o objectivo da presente exigência, e, sempre que adequado, apresentar propostas de alteração da presente directiva. É também conveniente que os operadores das redes de transporte e de distribuição tenham o direito efectivo de tomar decisões no tocante aos activos necessários para manter, explorar e desenvolver as redes, se os activos em questão forem propriedade de empresas verticalmente integradas e forem por elas explorados. É todavia importante distinguir entre essa separação jurídica e a separação da propriedade. A separação jurídica não implica uma mudança de propriedade dos bens e nada impede a aplicação de condições de emprego semelhantes ou iguais em toda a empresa verticalmente integrada. Contudo, deverá assegurar-se a existência de um processo de tomada de decisões não discriminatório mediante medidas de organização em matéria de independência dos responsáveis pelas decisões.
 
 (11) A fim de não impor encargos financeiros e administrativos desproporcionados às pequenas empresas de distribuição, é conveniente autorizar os Estados-Membros a dispensá-las, se for caso disso, das exigências legais de separação da distribuição.
 
@@ -50,7 +54,7 @@ Considerando o seguinte:
 
 (13) A existência de uma regulação eficaz por parte de uma ou mais entidades reguladoras nacionais é um factor importante na garantia de acesso não discriminatório à rede. Os Estados-Membros devem especificar as funções, competências e poderes administrativos dessas entidades reguladoras. É importante que as entidades reguladoras de todos os Estados-Membros partilhem o mesmo conjunto mínimo de competências. Essas entidades deverão ter competência para fixar ou aprovar as tarifas ou, pelo menos, as metodologias subjacentes ao cálculo das tarifas de transporte e distribuição e das tarifas de acesso às instalações de GNL. A fim de se evitar situações de incerteza e diferendos dispendiosos e prolongados, essas tarifas deverão ser publicadas antes da sua entrada em vigor.
 
-(14) A Comissão manifestou a intenção de criar um Grupo Europeu de Entidades Reguladoras para os Mercados da Electricidade e do Gás, que constituiria um mecanismo consultivo adequado para encorajar a cooperação e a coordenação das entidades reguladoras nacionais, visando promover o desenvolvimento do mercado interno da electricidade e do gás e contribuir para a aplicação coerente, em todos os Estados-Membros, da presente directiva, da Directiva 2003/54/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade(5), e do Regulamento (CE) n.o 1228/2003 do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de electricidade(6).
+(14) A Comissão manifestou a intenção de criar um Grupo Europeu de Entidades Reguladoras para os Mercados da Electricidade e do Gás, que constituiria um mecanismo consultivo adequado para encorajar a cooperação e a coordenação das entidades reguladoras nacionais, visando promover o desenvolvimento do mercado interno da electricidade e do gás e contribuir para a aplicação coerente, em todos os Estados-Membros, da presente directiva, da Directiva 2003/54/CE do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade ([5](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0005)), e do Regulamento (CE) n.o 1228/2003 do Parlamento Europeu e do Conselho, de 26 de Junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de electricidade ([6](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0006)).
 
 (15) A fim de assegurar o acesso efectivo ao mercado a todos os agentes, incluindo novos operadores, são necessários mecanismos de compensação não discriminatórios e que reflictam os custos. Para o conseguir, deverão criar-se, logo que a liquidez do mercado do gás o permita, mecanismos transparentes e baseados no mercado para o fornecimento e a compra do gás necessário aos requisitos de compensação. Na ausência de mercados em situação de liquidez, as entidades reguladoras nacionais deverão desempenhar um papel activo no sentido de garantir que as tarifas de compensação não sejam discriminatórias e reflictam os custos. Simultaneamente, deverão ser criados os incentivos adequados para manter o equilíbrio entre o aprovisionamento e a retirada de gás, evitando colocar a rede em perigo.
 
@@ -74,9 +78,7 @@ Considerando o seguinte:
 
 (25) Os contratos a longo prazo continuarão a ser uma componente importante do abastecimento dos Estados-Membros em gás, pelo que deverão manter-se como uma opção para as empresas de fornecimento de gás, na medida em que não comprometam os objectivos da presente directiva e sejam compatíveis com o Tratado, e nomeadamente com as regras de concorrência. Por conseguinte, é necessário tê-los em conta no planeamento da capacidade de fornecimento e transporte das empresas de gás.
 
-(26) A fim de garantir a manutenção de elevados padrões de serviço público na Comunidade, os Estados-Membros deverão notificar periodicamente a Comissão de todas as medidas adoptadas para alcançar os objectivos da presente directiva. A Comissão deverá publicar periodicamente um relatório que analise as medidas adoptadas a nível nacional para alcançar os objectivos de serviço público e compare a sua eficácia, com o objectivo de recomendar a adopção de medidas à escala nacional que permitam alcançar elevados padrões de serviço público.
-
-Os Estados-Membros deverão garantir que os clientes, ao serem ligados à rede de gás, sejam informados dos seus direitos ao fornecimento de gás natural de uma qualidade específica a preços razoáveis. As medidas tomadas pelos Estados-Membros para proteger os consumidores finais poderão ser diferentes consoante se trate de consumidores domésticos ou de pequenas e médias empresas.
+(26) A fim de garantir a manutenção de elevados padrões de serviço público na Comunidade, os Estados-Membros deverão notificar periodicamente a Comissão de todas as medidas adoptadas para alcançar os objectivos da presente directiva. A Comissão deverá publicar periodicamente um relatório que analise as medidas adoptadas a nível nacional para alcançar os objectivos de serviço público e compare a sua eficácia, com o objectivo de recomendar a adopção de medidas à escala nacional que permitam alcançar elevados padrões de serviço público. Os Estados-Membros deverão garantir que os clientes, ao serem ligados à rede de gás, sejam informados dos seus direitos ao fornecimento de gás natural de uma qualidade específica a preços razoáveis. As medidas tomadas pelos Estados-Membros para proteger os consumidores finais poderão ser diferentes consoante se trate de consumidores domésticos ou de pequenas e médias empresas.
 
 (27) O cumprimento dos requisitos de serviço público constitui uma exigência fundamental da presente directiva, e é importante que nela sejam especificadas normas mínimas comuns, a respeitar por todos os Estados-Membros, que tenham em conta os objectivos de protecção do consumidor, de segurança do fornecimento, de protecção do ambiente e de equivalência dos níveis de concorrência em todos os Estados-Membros. É importante que os requisitos de serviço público possam ser interpretados numa base nacional, tendo em conta as circunstâncias nacionais, e sujeitos ao respeito do direito comunitário.
 
@@ -86,12 +88,12 @@ Os Estados-Membros deverão garantir que os clientes, ao serem ligados à rede d
 
 (30) Atendendo a que o objectivos da acção encarada, nomeadamente a criação de um mercado interno do gás plenamente operacional e em que prevaleça a lealdade de concorrência, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão e aos efeitos da acção prevista, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
 
-(31) À luz da experiência adquirida com a aplicação da Directiva 91/296/CEE do Conselho, de 31 de Maio de 1991, relativa ao trânsito de gás natural por redes(7), devem ser tomadas medidas para assegurar regimes homogéneos e não discriminatórios de acesso ao transporte, incluindo os fluxos transfronteiriços de gás entre Estados-Membros. A fim de garantir um tratamento homogéneo do acesso às redes de gás também no caso do trânsito, a referida directiva deverá ser revogada, sem prejuízo da continuidade dos contratos celebrados nos termos da mesma. A revogação da Directiva 91/296/CEE não é impeditiva da futura celebração de contratos a longo prazo.
+(31) À luz da experiência adquirida com a aplicação da Directiva 91/296/CEE do Conselho, de 31 de Maio de 1991, relativa ao trânsito de gás natural por redes ([7](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0007)), devem ser tomadas medidas para assegurar regimes homogéneos e não discriminatórios de acesso ao transporte, incluindo os fluxos transfronteiriços de gás entre Estados-Membros. A fim de garantir um tratamento homogéneo do acesso às redes de gás também no caso do trânsito, a referida directiva deverá ser revogada, sem prejuízo da continuidade dos contratos celebrados nos termos da mesma. A revogação da Directiva 91/296/CEE não é impeditiva da futura celebração de contratos a longo prazo.
 
 (32) Dada a amplitude das alterações introduzidas na Directiva 98/30/CE, é conveniente, por razões de clareza e racionalização, refundir as disposições em questão.
 
 (33) A presente directiva respeita os direitos fundamentais e observa os princípios reconhecidos, nomeadamente, na Carta dos Direitos Fundamentais da União Europeia.
 
-(34) As medidas necessárias para a execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(8),
+(34) As medidas necessárias para a execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([8](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0008)),
 
 APROVARAM A SEGUINTE DIRECTIVA:

@@ -1,22 +1,22 @@
 ## ANEXO A — Medidas de protecção dos consumidores
 
-Sem prejuízo das regras comunitárias em matéria de protecção dos consumidores, em especial da Directiva 97/7/CE do Parlamento Europeu e do Conselho(1) e da Directiva 93/13/CEE do Conselho(2), as medidas referidas no artigo 3.o destinam se a garantir que os clientes:
+Sem prejuízo das regras comunitárias em matéria de protecção dos consumidores, em especial da Directiva 97/7/CE do Parlamento Europeu e do Conselho ([15](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0015)) e da Directiva 93/13/CEE do Conselho ([16](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0016)), as medidas referidas no artigo 3.o destinam se a garantir que os clientes:
 
 a) Tenham direito a um contrato com o seu fornecedor de serviços de gás que especifique:
 
-- a identidade e o endereço do fornecedor,
+— a identidade e o endereço do fornecedor,
 
-- os serviços fornecidos, os níveis de qualidade dos serviços fornecidos, bem como a data de ligação inicial,
+— os serviços fornecidos, os níveis de qualidade dos serviços fornecidos, bem como a data de ligação inicial,
 
-- se forem oferecidos serviços de manutenção, o tipo desses serviços,
+— se forem oferecidos serviços de manutenção, o tipo desses serviços,
 
-- os meios através dos quais podem ser obtidas informações actualizadas sobre as tarifas e as taxas de manutenção aplicáveis,
+— os meios através dos quais podem ser obtidas informações actualizadas sobre as tarifas e as taxas de manutenção aplicáveis,
 
-- a duração do contrato, as condições de renovação e termo dos serviços e do contrato, a existência de um eventual direito de rescisão,
+— a duração do contrato, as condições de renovação e termo dos serviços e do contrato, a existência de um eventual direito de rescisão,
 
-- qualquer compensação e as disposições de reembolso aplicáveis se os níveis de qualidade dos serviços contratados não forem atingidos e
+— qualquer compensação e as disposições de reembolso aplicáveis se os níveis de qualidade dos serviços contratados não forem atingidos e
 
-- o método a utilizar para dar início aos procedimentos de resolução de litígios de acordo com a alínea f).
+— o método a utilizar para dar início aos procedimentos de resolução de litígios de acordo com a alínea f).
 
 As condições devem ser equitativas e previamente conhecidas. Essas informações deverão, em qualquer caso, ser prestadas antes da celebração ou confirmação do contrato. Caso os contratos sejam celebrados através de intermediários, as referidas informações serão igualmente prestadas antes da celebração do contrato;
 
@@ -28,12 +28,6 @@ d) Disponham de uma ampla escolha quanto aos métodos de pagamento. Qualquer dif
 
 e) Não tenham de efectuar qualquer pagamento por mudarem de fornecedor;
 
-f) Disponham de procedimentos transparentes, simples e baratos para o tratamento das suas queixas. Tais procedimentos devem permitir que os litígios sejam resolvidos de modo justo e rápido, prevendo, quando justificado, um sistema de reembolso e/ou compensação. Os procedimentos devem seguir, sempre que possível, os princípios fixados na Recomendação 98/257/CE da Comissão(3);
+f) Disponham de procedimentos transparentes, simples e baratos para o tratamento das suas queixas. Tais procedimentos devem permitir que os litígios sejam resolvidos de modo justo e rápido, prevendo, quando justificado, um sistema de reembolso e/ou compensação. Os procedimentos devem seguir, sempre que possível, os princípios fixados na Recomendação 98/257/CE da Comissão ([17](http://publications.europa.eu/resource/cellar/b6d16182-7f5c-4531-9eef-9344b757682f.0010.02/DOC_1#E0017));
 
 g) Ligados à rede de gás sejam informados do seu direito de serem abastecidos, nos termos da legislação nacional aplicável, com gás natural de qualidade especificada, a preços razoáveis.
-
-(1) JO L 144 de 4.6.1997, p. 19.
-
-(2) JO L 95 de 21.4.1993, p. 29.
-
-(3) JO L 115 de 17.4.1998, p. 31.
