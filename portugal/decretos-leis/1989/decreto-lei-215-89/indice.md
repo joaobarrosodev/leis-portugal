@@ -106,7 +106,7 @@
 
 [Artigo 25.º — Mais-valias no âmbito do processo de privatização](anexo/artigo-0025.md)
 
-[Artigo 26.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0026.md)
+[Artigo 26.º — Mais-valias realizadas por não residentes](anexo/artigo-0026.md)
 
 [Artigo 27.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0027.md)
 
@@ -154,7 +154,7 @@
 
 [Artigo 41.º — Casas de renda condicionada](anexo/artigo-0041.md)
 
-[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0042.md)
+[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação](anexo/artigo-0042.md)
 
 [Artigo 43.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0043.md)
 
@@ -180,13 +180,15 @@
 
 [Artigo 52.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0052.md)
 
-[Artigo 53.º — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0053.md)
+[Artigo 53.º — Associações e confederações](anexo/artigo-0053.md)
 
 [Artigo 54.º — Estabelecimentos de ensino particular](anexo/artigo-0054.md)
 
 [Artigo 55.º — Sociedades ou associações científicas internacionais](anexo/artigo-0055.md)
 
 [Artigo 56.º — Propriedade intelectual](anexo/artigo-0056.md)
+
+[Artigo 56.º-A — Baldios e comunidades locais](anexo/artigo-0056-a.md)
 
 ## Parte III — Benefícios fiscais com carácter temporário
 

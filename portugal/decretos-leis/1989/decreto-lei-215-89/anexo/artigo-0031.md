@@ -1,8 +1,8 @@
 ###### Artigo 31.º — Sociedades gestoras de participações sociais (SGPS) e sociedades de capital de risco (SCR)
 
-1 - Às SGPS e às SCR é aplicável o disposto no n.º 1 do artigo 46.º do CIRC, sem dependência dos requisitos aí exigidos quanto à percentagem de participação e ao prazo em que esta tenha permanecido na sua titularidade.
+Às SGPS e às SCR é aplicável o disposto nos n.os 1 e 5 do artigo 46.º do Código do IRC, sem dependência dos requisitos aí exigidos quanto à percentagem de participação e ao período de detenção, bem como o disposto no n.º 1 e no n.º 4 do artigo 45.º daquele Código, neste último caso sem dependência dos requisitos aí exigidos quanto á percentagem de participação.
 
-2 - Às mais-valias e menos-valias obtidas pelas SGPS e SCR, mediante a venda ou troca das quotas ou acções de que sejam titulares, é aplicável o disposto no artigo 45.º do Código do IRC, sempre que o respectivo valor de realização seja reinvestido, total ou parcialmente, na aquisição de outras quotas, acções ou títulos emitidos pelo Estado, no prazo aí fixado.
+> Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

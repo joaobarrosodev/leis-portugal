@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 86.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
+
 > Alterado pelo/a [Lei n.º 85/2001 - Diário da República n.º 180/2001, Série I-A de 2001-08-04](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), em vigor a partir de 2001-08-09
 
 > Alterado pelo/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08

@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Conta poupança-reformados
 
-Beneficiam de isenção de IRS os juros das contas poupança-reformados constituídas nos termos legais, na parte cujo saldo não ultrapasse 1945000$00 ((euro) 9701,62).
+Beneficiam de isenção de IRS os juros das contas poupança-reformados constituídas nos termos legais, na parte cujo saldo não ultrapasse (euro) 9968,41.
+
+> Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

@@ -6,9 +6,13 @@ a) O pessoal das missões diplomáticas e consulares, quanto às remunerações 
 
 b) O pessoal ao serviço de organizações estrangeiras ou internacionais, quanto às remunerações auferidas nessa qualidade.
 
-2 - O disposto no número anterior não prejudica o englobamento dos rendimentos isentos, para efeitos do disposto no n.º 4 do artigo 22.º do Código do IRS e determinação da taxa aplicável ao restante rendimento colectável.
+2 - As isenções previstas no número anterior não abrangem, designadamente, os membros do pessoal administrativo, técnico, de serviço e equiparados, das missões diplomáticas e consulares, quando sejam residentes em território português e não se verifique a existência de reciprocidade.
 
-3 - O reconhecimento relativo ao preenchimento dos requisitos de isenção, quando necessário, é da competência do Ministro das Finanças.
+3 - Os rendimentos isentos nos termos do n.º 1 são obrigatoriamente englobados para efeito de determinação da taxa a aplicar aos restantes rendimentos.
+
+4 - O reconhecimento relativo ao preenchimento dos requisitos de isenção, quando necessário, é da competência do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
