@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 1. Os pedidos de certificado de importação no âmbito do contingente referido devem ser apresentados às autoridades competentes da França designadas para esta efeito, em cada segunda-feira até às 13 horas, hora de Bruxelas, e, caso não se trate de um dia útil, o primeiro dia útil seguinte.
 
@@ -8,9 +8,9 @@
 
 4. Os certificados serão emitidos, o mais tardar, no quinto dia útil seguinte ao dia da entrega do pedido.
 
-5. Em derrogação ao disposto no no 4 do artigo 8o do Regulamento (CEE) no 3719/88 da Comissão (2), a quantidade importada não pode ser superior àquela indicada nas casas 17 e 18 do certificado de importação. O algarismo 0 será escrito, para este efeito, na casa 19 do referido certificado.
+5. Em derrogação ao disposto no n.o 4 do artigo 8.o do Regulamento (CEE) n.o 3719/88 da Comissão ([2](http://publications.europa.eu/resource/cellar/f71e47e4-dbd5-4fed-b5c5-00c2d0e93d95.0022.02/DOC_1#E0002)), a quantidade importada não pode ser superior àquela indicada nas casas 17 e 18 do certificado de importação. O algarismo 0 será escrito, para este efeito, na casa 19 do referido certificado.
 
-6. O pedido de certificado de importação e o certificado incluem na rubrica « Notas » e na casa 24, respectivamente, a menção « isenção do direito nivelador (contingente ilha da Reunião) - Regulamento (CEE) no 338/92) ».
+6. O pedido de certificado de importação e o certificado incluem na rubrica «Notas» e na casa 24, respectivamente, a menção «isenção do direito nivelador (contingente ilha da Reunião) - Regulamento (CEE) n.o 338/92)».
 
 7. O certificado torna obrigatória a importação a partir dos Estados ACP. O pedido de certificado bem como o certificado incluem na casa 8 a menção ao país ACP de origem.
 
