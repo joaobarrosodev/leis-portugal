@@ -2,12 +2,12 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1º](artigo-0001.md)
+[Artigo 1o](artigo-0001-o.md)
 
-[Artigo 2º](artigo-0002.md)
+[Artigo 2o](artigo-0002-o.md)
 
-[Artigo 3º](artigo-0003.md)
+[Artigo 3o](artigo-0003-o.md)
 
-[Artigo 4º](artigo-0004.md)
+[Artigo 4o](artigo-0004-o.md)
 
-[ANEXO — UNIÃO DAS CONFEDERAÇÕES DA INDÚSTRIA E DO PATRONATO DA EUROPA CONFEDERAÇÃO EUROPEIA DOS SINDICATOS CENTRO EUROPEU DAS EMPRESAS PÚBLICAS](anexo/anexo.md)
+[ANEXO — UNIÃO DAS CONFEDERAÇÕES DA INDÚSTRIA E DO PATRONATO DA EUROPA](anexo/anexo.md)
