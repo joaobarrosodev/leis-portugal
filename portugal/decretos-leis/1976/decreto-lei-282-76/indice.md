@@ -63,3 +63,7 @@
 [Artigo 30.º](artigo-0030.md)
 
 [Artigo 31.º](artigo-0031.md)
+
+[Assinatura](assinatura.md)
+
+[QUADRO — (a que se referem os artigos 3.º, 4.º e 18.º)](quadro/anexo.md)

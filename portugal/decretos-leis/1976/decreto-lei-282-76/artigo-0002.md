@@ -20,10 +20,10 @@ f) Grupo 6 - Faroleiros.
 
 4. O pessoal do grupo 4 destina-se ao serviço das embarcações portuárias da Marinha, em terra ou a bordo, e agrupa-se em três classes: a de manobra, a de máquinas e a de electricidade.
 
-5. Ao pessoal do grupo 5 compete desempenhar funções de pilotagem dos portos e barcos do Algarve, embarcando nos navios de guerra em missão de fiscalização na costa sul e noutros navios de guerra que requisitam os seus serviços para demandar os portos e barras do Algarve.
+5. Ao pessoal do grupo 5 compete desempenhar funções de pilotagem dos portos e barras do Algarve, embarcando nos navios de guerra em missão de fiscalização na costa sul e noutros navios de guerra que requisitam os seus serviços para demandar os portos e barras do Algarve.
 
 6. Ao pessoal do grupo 6 compete desempenhar, de acordo com a legislação relativa ao serviço de faróis, funções respeitantes ao assinalamento marítimo, de vigilância e de socorro.
 
 7. Quando todo o pessoal que, à data da entrada em vigor deste decreto-lei, constituir os efectivos do grupo 3 tiver passado à aposentação e, nos termos do n.º 2 do artigo 16.º, as funções cometidas a este grupo estiverem a ser desempenhadas unicamente por pessoal do grupo 1, o grupo 3 será extinto.
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 248/95 - Diário da República n.º 219/1995, Série I-A de 1995-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656) São revogadas as disposições do Decreto-Lei n.º 282/76, de 20 de Abril, que contemplam os grupos 1 (Polícia Marítima) e 3 (cabos-de-mar).
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1976, Série I de 1976-09-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-408545), em vigor a partir de 1976-04-25

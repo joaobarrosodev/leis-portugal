@@ -4,10 +4,14 @@
 
 2. O regime de diuturnidades do mesmo pessoal será igual ao do pessoal das forças militarizadas, tendo em conta a correspondência dos respectivos vencimentos de base.
 
-3. A contagem do tempo de serviço para abonos de diuturnidades é feita:
+3 - A contagem de tempo de serviço para abonos de diuturnidades é feita:
 
 a) A partir da data de ingresso no QPMM; ou
 
-b) Para os indivíduos transferidos para o QPMM ao abrigo do artigo 22.º do Decreto-Lei n.º 190/75 ou do artigo 24.º do presente diploma, a partir da data de ingresso no QPMM; ou ainda
+b) Para os indivíduos transferidos para o QPMM ao abrigo do artigo 22.º do Decreto-Lei n.º 190/75, ou do artigo 24.º do presente diploma, a partir da data de ingresso no QPCMM; e ainda
 
-c) Para os indivíduos directamente provenientes dos quadros permanentes da Armada, do Exército ou da Força Aérea ou dos quadros da Polícia de Segurança Pública, da Guarda Nacional Republicana ou da Guarda Fiscal, a partir da data em que naqueles ramos das forças armadas ou naquelas corporações hajam iniciado a contagem do tempo de serviço para efeito de abono de diuturnidades.
+c) Por forma a incluir todo o tempo de serviço prestado em qualquer dos ramos das forças armadas, nos quadros da Polícia de Segurança Pública, Guarda Nacional Republicana e Guarda Fiscal ou nos quadros de pessoal civil militarizado dos ramos onde eles existem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 227/78 - Diário da República n.º 183/1978, Série I de 1978-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1978-299628), em vigor a partir de 1978-08-15
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1976, Série I de 1976-09-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-408545), em vigor a partir de 1976-04-25
