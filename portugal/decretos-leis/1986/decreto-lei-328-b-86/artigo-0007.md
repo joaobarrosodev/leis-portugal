@@ -24,6 +24,8 @@ Uma parte dos juros devidos, sendo o valor restante adicionado ao capital em dí
 
 8 - A duração do período de aplicação de taxa fixa será definida por portaria conjunta dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/93 - Diário da República n.º 163/1993, Série I-A de 1993-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1993-390060), em vigor a partir de 1993-07-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 150-B/91 - Diário da República n.º 93/1991, 1º Suplemento, Série I-A de 1991-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-b-1991-478049), em vigor a partir de 1991-04-27

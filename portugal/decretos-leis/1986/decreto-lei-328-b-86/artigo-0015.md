@@ -12,4 +12,6 @@ d) Os mutuários beneficiarão de uma bonificação de juro em condições a def
 
 e) A prestação de fiança prevista na alínea b) não prejudica a concessão da bonificação referida na alínea anterior.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 137/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-1998-521592), em vigor a partir de 1998-05-21

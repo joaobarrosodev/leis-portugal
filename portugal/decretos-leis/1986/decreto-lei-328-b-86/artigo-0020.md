@@ -13,3 +13,5 @@
 6 - Durante o prazo referido no número anterior não é permitida a alienação do prédio ou a constituição de quaisquer ónus ou encargos não relacionados com a garantia do empréstimo.
 
 7 - A fiança a que se refere a alínea b) do artigo 15.º é aplicável a este empréstimo sempre que os mutuários reúnam os requisitos previstos no artigo 13.º
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12

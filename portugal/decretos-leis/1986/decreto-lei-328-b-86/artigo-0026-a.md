@@ -14,4 +14,6 @@ ii) O prazo do novo empréstimo não for superior ao período de tempo em falta 
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 137/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-1998-521592) O disposto no presente artigo aplica-se às operações de crédito já contratadas.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-1998-521592), em vigor a partir de 1998-05-21

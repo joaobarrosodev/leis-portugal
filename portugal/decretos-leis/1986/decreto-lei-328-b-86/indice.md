@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições comuns
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 [Artigo 1.º — (Âmbito)](artigo-0001.md)
 
 [Artigo 2.º — (Regimes de crédito)](artigo-0002.md)
@@ -14,6 +16,8 @@
 
 ### Capítulo II — Regime geral de crédito
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 [Artigo 5.º — (Acesso)](artigo-0005.md)
 
 [Artigo 6.º — (Instituições de crédito competentes)](artigo-0006.md)
@@ -21,6 +25,8 @@
 [Artigo 7.º — Condições do empréstimo](artigo-0007.md)
 
 ### Capítulo III — Regime de crédito bonificado
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
 
 [Artigo 8.º — (Acesso)](artigo-0008.md)
 
@@ -34,6 +40,8 @@
 
 ### Capítulo IV — Regime de crédito jovem bonificado
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 [Artigo 13.º — Acesso](artigo-0013.md)
 
 [Artigo 14.º — (Instituições de crédito competentes)](artigo-0014.md)
@@ -46,6 +54,8 @@
 
 ### Capítulo V — Aquisição de terreno
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 [Artigo 18.º — (Acesso)](artigo-0018.md)
 
 [Artigo 19.º — (Instituições de crédito competentes)](artigo-0019.md)
@@ -55,6 +65,8 @@
 [Artigo 21.º — (Instrução dos pedidos)](artigo-0021.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
 
 [Artigo 22.º — (Apreciação e decisão dos pedidos)](artigo-0022.md)
 

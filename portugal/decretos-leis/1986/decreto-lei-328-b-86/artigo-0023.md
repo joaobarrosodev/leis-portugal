@@ -14,4 +14,6 @@ b) O penhor poderá, no caso de não ser satisfeito o limite definido na alínea
 
 5 - Nos casos em que o regime de amortização conduza ao aumento do saldo devedor do empréstimo, a hipoteca a que se alude no n.º 1 poderá ser registada pelo montante máximo que se prevê venha a atingir aquele saldo, sendo o registo gratuito na parte que exceder o capital mutuado.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 137/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-1998-521592), em vigor a partir de 1998-05-21

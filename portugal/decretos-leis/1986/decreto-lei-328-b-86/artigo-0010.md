@@ -14,6 +14,8 @@
 
 7 - Os mutuários podem, em qualquer anuidade, no decurso do período de vida do empréstimo, optar pelo regime de prestações constantes ou progressivas, conforme o caso, competindo às instituições de crédito decidir sobre a sua oportunidade.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 349/98 - Diário da República n.º 261/1998, Série I-A de 1998-11-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318), em vigor a partir de 1998-11-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 150-B/91 - Diário da República n.º 93/1991, 1º Suplemento, Série I-A de 1991-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-b-1991-478049), em vigor a partir de 1991-04-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/89 - Diário da República n.º 152/1989, Série I de 1989-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-1989-619728), em vigor a partir de 1989-07-10
