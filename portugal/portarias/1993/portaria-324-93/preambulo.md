@@ -20,7 +20,9 @@ b) O teor total em microrganismos viáveis de uma água mineral natural deve est
 
 c) Na emergência, o teor de microrganismos referido na alínea b), após cultura em meio gelosado, não deve normalmente exceder os seguintes valores, que são considerados como números guia, e não como concentrações máximas:
 
-20/ml a 22 (mais ou menos) 1ºC às 72 (mais ou menos) horas;
+20/ml a 22 (mais ou menos) 1ºC às 72 (mais ou menos) 4 horas;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 73/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-1993-425573), publicado em 1993-04-30.
 
 5/ml a 37 (mais ou menos) 1ºC às 24 (mais ou menos) 1 hora.
 
