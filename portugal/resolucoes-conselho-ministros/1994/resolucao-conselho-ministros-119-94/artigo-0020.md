@@ -12,4 +12,6 @@ a) A área bruta de implantação máxima por parcela é de 1000 m2, incluindo h
 
 b) A altura máxima das construções, medida à platibanda ou beirado, é de 6,5 m e dois pisos para as habitacionais e 3,5 m e um piso para as não habitacionais;
 
-c) Constituem excepções ao disposto na alínea anterior os silos, depósitos de água ou instalações especiais devidamente justificadas.
+c) Constituem excepções ao disposto nas alíneas anteriores os silos, depósitos de água e instalações especiais devidamente justificadas, bem como as edificações destinadas aos fins previstos na alínea f) do artigo 22.º
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 101/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-1997-160516), publicado em 1997-07-01.
