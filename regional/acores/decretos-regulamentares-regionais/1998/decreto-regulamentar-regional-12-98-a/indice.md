@@ -184,7 +184,7 @@
 
 [Artigo 70.º — Técnicos superiores juristas](anexo/artigo-0070.md)
 
-[Artigo 71.º — Ingresso em algumas carreiras do grupo de pessoal técnico-profissional](anexo/artigo-0071.md)
+[Artigo 71.º — Carreira de técnico profissional de viação](anexo/artigo-0071.md)
 
 [Artigo 72.º — Ingresso em algumas carreiras do grupo de pessoal auxiliar](anexo/artigo-0072.md)
 
