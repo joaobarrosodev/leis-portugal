@@ -28,6 +28,26 @@ Plano de estudos
 
 É aprovado o plano de estudos do curso nos termos do anexo à presente portaria.
 
+3.º-A
+
+Duração do curso
+
+O curso tem a duração de cinco anos.
+
+3.º-B
+
+Duração do semestre lectivo
+
+O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
+
+3.º-C
+
+Unidades curriculares de opção
+
+O elenco de unidades curriculares de opção a oferecer é fixado pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Aditado pelo/a [Portaria n.º 1480/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1480-2002-450624), publicado em 2002-11-21.
+
 4.º
 
 Grau
