@@ -67,3 +67,5 @@
 [Artigo 32.º — (Preceitos revogados)](artigo-0032.md)
 
 [Artigo 33.º — (Vigência)](artigo-0033.md)
+
+[Assinatura](assinatura.md)
