@@ -6,7 +6,7 @@ a) Aeronave - aparelho cuja sustentação na atmosfera provém de reacções do 
 
 b) Voo - deslocação da aeronave desde o momento em que inicia a corrida para efeito de descolagem até que termina a corrida após a aterragem;
 
-c) Passageiros - ocupantes da aeronave que não são membros da tripulação, sendo os alunos-pilotos em comando duplo assimilados aos passageiros;
+c) Passageiros - qualquer pessoa, excepto membros da tripulação, transportada ou a ser transportada na aeronave, com o consentimento do transportador aéreo, incluindo os alunos-pilotos em comando duplo, que são considerados passageiros;
 
 d) Proprietário de aeronave - entidade em cujo nome a aeronave se encontra registada;
 
@@ -22,12 +22,10 @@ i) Desembarque - acção de deixar uma aerovane após a aterragem, salvo para os
 
 j) Transporte aéreo - transporte em aeronave de pessoas, bagagens, carga e ou correio;
 
-l) Acidente de aviação - acontecimento ligado à utilização de uma aeronave, que se produz entre o momento em que uma pessoa embarca com a intenção de efectuar um voo e o momento em que todas as pessoas que embarcaram com essa intenção são desembarcadas, e no decurso do qual uma pessoa e mortalmente atingida ou gravemente ferida em virtude de se encontrar:
+l) Acidente de aviação:
 
-Na aeronave; ou
+i) Acontecimento ligado à utilização de uma aeronave, que se produz entre o momento em que uma pessoa embarca com a intenção de efectuar um voo e o momento em que todas as pessoas que embarcaram com essa intenção são desembarcadas e no decurso do qual uma pessoa é mortalmente atingida ou gravemente ferida em virtude de se encontrar na aeronave ou em contacto directo com qualquer parte da aeronave, incluindo as partes que se tenham desprendido, ou directamente expostas ao sopro dos reactores, salvo se se tratar de lesões devidas a causas naturais, a ferimentos provocados à pessoa por ela própria ou por terceiros ou a ferimentos sofridos por um passageiro clandestino escondido em locais diferentes daqueles a que os passageiros e a tripulação têm normalmente acesso; e ou
 
-Em contacto directo com qualquer parte da aeronave, incluindo as partes que se tenham desprendido; ou
+ii) Acontecimento ligado à utilização de uma aeronave que produz danos à superfície, seja por objectos que dela se soltem ou sejam lançados, incluindo os alijamentos resultantes de força maior.
 
-Directamente expostas ao sopro dos reactores;
-
-salvo se se tratar de lesões devidas a causas naturais, a ferimentos provocados à pessoa por ela própria ou por terceiros ou a ferimentos sofridos por um passageiro clandestino escondido em locais diferentes daqueles a que os passageiros e a tripulação têm normalmente acesso.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 279/95 - Diário da República n.º 248/1995, Série I-A de 1995-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1995-668114), em vigor a partir de 1995-10-31
