@@ -15,3 +15,5 @@ d) Compra de reprodutores machos.
 3 - As ajudas previstas nas alíneas a) e b) do número anterior não se aplicam aos investimentos efectuados nos sectores dos suínos e das aves e dos ovos.
 
 4 - Sem prejuízo do disposto na legislação aplicável ao sector do leite, os investimentos efectuados neste sector só podem beneficiar das ajudas previstas nesta subsecção no caso de não elevarem o número de vacas leiteiras acima de 50 por UHT e por exploração.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -61,3 +61,5 @@ b) Permita melhorar a rentabilidade dos capitais de exploração já existentes,
 15) Primeira aquisição de gado: aquisição de gado quando em situação de início de actividade ou aumento de efectivo;
 
 16) Exploração agrícola: conjunto de terras, contíguas ou não, utilizadas para a produção agrícola e que, constituindo uma unidade técnico-económica caracterizada pela utilização em comum dos meios de produção, estão submetidas a uma gestão única, independentemente do título posse, do regime jurídico e da área ou localização.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

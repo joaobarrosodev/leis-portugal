@@ -31,3 +31,5 @@ a) No caso de jovens agricultores, subvenção financeira a fundo perdido no val
 b) Nos restantes casos, bonificação de juros, de acordo com a linha de crédito definida na Portaria n.º 432/95, de 11 de Maio.
 
 8 - Os jovens agricultores podem optar pela concessão da ajuda nos termos da alínea b) do número anterior.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -7,3 +7,5 @@
 3 - Não estão sujeitos à obrigação prevista no número anterior os seareiros e rendeiros, que, no entanto, não podem beneficiar, durante um período mínimo de cinco anos, de mais de uma ajuda para o mesmo tipo de investimento em capital fixo inanimado.
 
 4 - A ajuda referida no n.º 1 só é concedida relativamente à parcela do investimento que não exceda 90000 ECU por UHT e 180000 ECU por exploração para um período de seis anos, independentemente do número de planos apresentados.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

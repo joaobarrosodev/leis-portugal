@@ -63,3 +63,5 @@ b) No caso de se destinarem à exploração de recursos cinegéticos, a realizar
 13 - Sempre que as explorações agrícolas recorram a baldios para a alimentação do seu efectivo pecuário, a área destes será considerada proporcionalmente ao número de cabeças que os utilizem, para determinação da capacidade forrageira da exploração.
 
 14 - Nos investimentos feitos em capital fixo vivo apenas a primeira aquisição prevista no plano de melhoria beneficia de ajuda.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -13,3 +13,5 @@ a) 12500 ECU, quando a habitação se situe dentro da própria exploração;
 b) 10000 ECU, quando a habitação se situe fora da exploração e num raio máximo de 20km a partir do assento de lavoura da exploração.
 
 3 - As ajudas previstas nos números anteriores podem ser atribuídas aos sócios gerentes de pessoas colectivas, desde que aqueles preencham as condições estabelecidas no artigo 12.º
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -11,3 +11,5 @@ c) A indicação das acções a empreender, com destaque para os investimentos p
 2 - O plano de melhoria deve, através de um cálculo específico, justificar a realização dos investimentos, face à situação actual da exploração e da sua economia, e demonstrar que os mesmos originam uma melhoria duradoura dessa situação.
 
 3 - O plano de melhoria deve demonstrar a compatibilidade financeira dos investimentos previstos com os respectivos encargos e receitas de exploração.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -27,3 +27,5 @@ d) Comprometer-se a assegurar o exercício da actividade agrícola na exploraç�
 3 - Os beneficiários com idade superior a 70 anos deverão ainda indicar um substituto que, reunindo a condição de acesso prevista na alínea a) do n.º 2, assuma o compromisso de assegurar a continuidade da actividade agrícola em caso de impedimento dos candidatos.
 
 4 - Para os investimentos poderem beneficiar das ajudas previstas nesta secção é ainda necessário que o seu valor não seja inferior a 2200 ECU e que respeitem a uma exploração agrícola cujo rendimento do trabalho por UHT não seja superior a 120% do rendimento referência.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

@@ -12,6 +12,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
@@ -20,9 +22,15 @@
 
 ### Capítulo II — Ajudas aos investimentos nas explorações agrícolas
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 #### Secção I — Ajudas comparticipadas pela Comunidade Europeia
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 ##### Subsecção I — Regime geral
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 4.º — Condições de acesso](anexo/artigo-0004.md)
 
@@ -40,6 +48,8 @@
 
 ##### Subsecção II — Jovem agricultor
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 11.º — Tipo de ajudas](anexo/artigo-0011.md)
 
 [Artigo 12.º — Ajuda à primeira instalação](anexo/artigo-0012.md)
@@ -50,13 +60,19 @@
 
 #### Secção II — Ajudas nacionais
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 ##### Subsecção I — Regime geral
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 15.º — Objecto, forma e valor das ajudas](anexo/artigo-0015.md)
 
 [Artigo 16.º — Âmbito temporal das ajudas](anexo/artigo-0016.md)
 
 ##### Subsecção II — Regime especial
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 17.º — Explorações com mais de uma UHT](anexo/artigo-0017.md)
 
@@ -68,6 +84,8 @@
 
 #### Secção III — Planos de melhoria
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 21.º — Planos de melhoria](anexo/artigo-0021.md)
 
 [Artigo 22.º — Elaboração de planos de melhoria](anexo/artigo-0022.md)
@@ -76,11 +94,17 @@
 
 ### Capítulo III — Aquisição de prédios rústicos
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 24.º — Ajudas à aquisição de prédios rústicos](anexo/artigo-0024.md)
 
 ### Capítulo IV — Outras medidas de apoio às explorações agrícolas
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 #### Secção I — Ajudas à contabilidade de gestão
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 25.º — Natureza e beneficiários](anexo/artigo-0025.md)
 
@@ -91,6 +115,8 @@
 [Artigo 28.º — Valor das ajudas](anexo/artigo-0028.md)
 
 #### Secção II — Ajudas a agrupamentos de produtores
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 29.º — Natureza e beneficiários](anexo/artigo-0029.md)
 
@@ -104,6 +130,8 @@
 
 #### Secção III — Ajudas a serviços de gestão
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 34.º — Natureza e beneficiários](anexo/artigo-0034.md)
 
 [Artigo 35.º — Beneficiários](anexo/artigo-0035.md)
@@ -114,7 +142,11 @@
 
 ### Capítulo V — Medidas específicas para regiões desfavorecidas
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 #### Secção I — Investimentos colectivos
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 38.º — Natureza das ajudas](anexo/artigo-0038.md)
 
@@ -126,6 +158,8 @@
 
 #### Secção II — Indemnizações compensatórias
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
+
 [Artigo 42.º — Natureza da ajuda](anexo/artigo-0042.md)
 
 [Artigo 43.º — Beneficiários e condições de acesso](anexo/artigo-0043.md)
@@ -133,6 +167,8 @@
 [Artigo 44.º — Valor e limites das ajudas](anexo/artigo-0044.md)
 
 ### Capítulo VI — Disposições processuais
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 45.º — Indemnizações compensatórias](anexo/artigo-0045.md)
 
@@ -147,6 +183,8 @@
 [Artigo 50.º — Prazos processuais](anexo/artigo-0050.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
 
 [Artigo 51.º — Explorações agrícolas localizadas em regiões distintas](anexo/artigo-0051.md)
 

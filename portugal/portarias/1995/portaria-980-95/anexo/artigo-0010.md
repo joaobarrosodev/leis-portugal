@@ -19,3 +19,5 @@ d) As explorações, ou partes de explorações associadas, tenham sido geridas 
 5 - Os limites referidos na alínea a) do n.º 2 do artigo 5.º, no artigo 6.º e na parte final do n.º 2 do artigo 9.º podem, no caso de explorações associadas, ser multiplicados pelo número dessas explorações, não podendo, no entanto, exceder 200 vacas ou 540000 ECU.
 
 6 - Para efeitos do disposto no número anterior, a exploração agrícola associada abrange as fracções dela autonomizadas e individualmente geridas.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

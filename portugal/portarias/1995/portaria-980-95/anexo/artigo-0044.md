@@ -13,3 +13,5 @@
 6 - Nas restantes zonas desfavorecidas não é considerado o efectivo bovino leiteiro cujo leite seja destinado à comercialização, com excepção das que constam do anexo IV, nas quais esse efectivo é elegível até 20 CN por exploração.
 
 7 - Por despacho do Ministro da Agricultura podem vir a ser definidas outras zonas em que o efectivo bovino leiteiro seja considerado para efeitos de cálculo de indemnizações compensatórias, desde que a produção de leite aí seja considerada importante e até aos limites de CN por exploração que venham a ser fixados naquele diploma.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

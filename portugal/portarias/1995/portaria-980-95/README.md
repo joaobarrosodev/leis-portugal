@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-01-12 | leis-portugal (ato por identificar) |
 | 1998-02-24 | Portaria n.º 83/98 |
+| 1998-03-29 | Portaria n.º 195/98 |

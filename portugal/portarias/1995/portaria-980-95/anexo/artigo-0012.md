@@ -29,3 +29,5 @@ b) Esteja inscrito e se comprometa a frequentar, com aproveitamento, até ao fin
 4 - A figura do comodato não é reconhecida para efeitos do n.º 1 deste artigo e do n.º 1 do artigo 14.º
 
 5 - Quando um dos cônjuges tiver já beneficiado de ajudas nacionais ou comparticipadas pela Comunidade Europeia aos investimentos, não poderá o outro instalar-se na mesma exploração objecto das ajudas como jovem agricultor ao abrigo do presente diploma.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

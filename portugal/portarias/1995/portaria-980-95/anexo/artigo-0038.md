@@ -37,3 +37,5 @@ d) Aquisição de tractores e alfaias agrícolas necessários à realização da
 e) Aquisição de equipamento destinado ao acondicionamento elementar dos produtos da exploração.
 
 5 - Exclusivamente nas zonas de montanha podem ser concedidas ajudas aos investimentos destinados à construção e conservação de caminhos agrícolas e pontões que facilitem o acesso imediato aos prados e pastagens e ainda à construção e reparação de abrigos e parques para gado.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

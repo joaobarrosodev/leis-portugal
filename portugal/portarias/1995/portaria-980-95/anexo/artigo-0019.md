@@ -7,3 +7,5 @@
 3 - Para beneficiar das ajudas referidas nos números anteriores o agricultor deve garantir a continuidade da actividade agrícola na exploração para a qual o plano foi aprovado durante um período mínimo de cinco anos a contar da data da sua aprovação e, em qualquer caso, até ao seu termo.
 
 4 - Não estão sujeitos à obrigação prevista no número anterior os seareiros e rendeiros que, no entanto, não podem beneficiar durante um período mínimo de cinco anos de mais outra ajuda para o mesmo tipo de investimento em capital fixo inanimado.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.

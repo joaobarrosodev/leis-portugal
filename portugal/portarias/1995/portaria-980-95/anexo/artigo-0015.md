@@ -19,3 +19,5 @@ b) Relativamente à fracção de investimento que exceda 360000 ECU, a ajuda é 
 3 - No caso de jovens agricultores, o valor da ajuda referida na alínea a) do número anterior é majorado em 25%.
 
 4 - Para efeitos de determinação da fracção de investimento que é objecto de ajuda nos termos do n.º 2, dever-se-á calcular o peso relativo das diferentes componentes no investimento total e fazê-lo incidir na parte que excede os limites fixados no artigo 6.º
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 195/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/195-1998-199636), em vigor a partir de 1998-03-29.
