@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## REGULAMENTO DA PESCA POR ARTE ENVOLVENTE-ARRASTANTE
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](regulamento-da-pesca-por-arte-envolvente-arrastante/artigo-0001.md)
@@ -31,6 +33,8 @@
 [Artigo 12.º — Cancelamento da autorização](regulamento-da-pesca-por-arte-envolvente-arrastante/artigo-0012.md)
 
 [Artigo 13.º — Mudança de porto de registo](regulamento-da-pesca-por-arte-envolvente-arrastante/artigo-0013.md)
+
+[Assinatura](regulamento-da-pesca-por-arte-envolvente-arrastante/assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 
