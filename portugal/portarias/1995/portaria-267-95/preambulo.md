@@ -220,6 +220,30 @@ a) A aprovação na totalidade das unidades curriculares que integram o respecti
 
 b) A realização, com aproveitamento, do projecto a que se refere o n.º 17.º
 
+21-A.º
+
+Grau de licenciado
+
+1 - Aos titulares do diploma de estudos superiores especializados em Gestão e Extensão Agrárias que nele hajam ingressado com a titularidade de um dos bacharelatos a que se refere o n.º 1 do n.º 3.º é conferido o grau de licenciado em Gestão e Extensão Agrárias, desde que se verifique a efectiva formação de um conjunto coerente entre o curso de bacharelato e o curso de estudos superiores especializados, nos termos do disposto no n.º 7 do artigo 13.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro.
+
+2 - Compete ao conselho científico da Escola Superior Agrária do Instituto Politécnico de Coimbra verificar, em cada caso concreto, a existência da referida coerência.
+
+21.º-B
+
+Classificação do grau de licenciado
+
+A classificação do grau de licenciado é a resultante do cálculo da expressão seguinte, arredondada às unidades (considerando como unidade a fracção não inferior a cinco décimas):
+
+(3B + 2D)/5
+
+em que:
+
+B é a classificação final do curso com que ingressou no curso de estudos superiores especializados;
+
+D é a classificação final do curso de estudos superiores especializados.
+
+> Aditado pelo/a [Portaria n.º 822/97](https://diariodarepublica.pt/dr/detalhe/portaria/822-1997-643715), publicado em 1997-09-05.
+
 22.º
 
 Prazos
