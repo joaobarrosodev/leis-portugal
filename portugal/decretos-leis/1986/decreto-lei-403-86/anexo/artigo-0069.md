@@ -30,7 +30,7 @@ m) A deliberação de aprovação do projecto de fusão e de cisão;
 
 n) O termo da situação de domínio total superveniente de grupo;
 
-o) A emissão de cada série de obrigações.
+o) A emissão, mediante oferta particular, de cada série de obrigações;
 
 p) O despacho de prosseguimento da acção de recuperação da empresa e a decisão de homologação ou não homologação da deliberação da assembleia de credores proferidos no correspondente processo.
 
@@ -53,6 +53,8 @@ f) O cancelamento, total ou parcial, dos registos.
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
 
 5 - O trânsito em julgado da decisão de homologação ou não homologação da deliberação da assembleia de credores em processo especial de recuperação de empresa determina os averbamentos de conversão em definitivo ou de cancelamento dos correspondentes factos registados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2003-553421), em vigor a partir de 2003-06-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 216/94 - Diário da República n.º 192/1994, Série I-A de 1994-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1994-218347), em vigor a partir de 1994-08-25
 

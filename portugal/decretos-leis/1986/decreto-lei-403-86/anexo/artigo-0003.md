@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Sociedades comerciais e sociedades civis sob forma comercial
 
-1 - Estão sujeitos a registo os seguintes factos relativos às sociedades comerciais e sociedades civis sob forma comercial:
+Estão sujeitos a registo os seguintes factos relativos às sociedades comerciais e sociedades civis sob forma comercial:
 
 a) O contrato de sociedade;
 
@@ -22,7 +22,7 @@ i) A amortização de quotas e a exclusão e exoneração de sócios de sociedad
 
 j) A deliberação de amortização, conversão e remissão de acções;
 
-l) A emissão de obrigações e a respectiva autorização;
+l) A emissão de obrigações realizada através de oferta particular;
 
 m) A designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização das sociedades, bem como do secretário da sociedade;
 
@@ -47,6 +47,8 @@ v) A cessação da existência do conselho fiscal e a introdução do fiscal ún
 v) A emissão de warrants autónomos sobre valores mobiliários próprios colocada por subscrição particular, por entidade que não tenha valores mobiliários admitidos à negociação em mercado regulamentado nacional, bem como a emissão colocada por subscrição pública fora do mercado nacional.
 
 2 - Nos casos em que a emissão de warrants autónomos sobre valores mobiliários próprios esteja sujeita a registo na Comissão do Mercado de Valores Mobiliários, a declaração comprovativa do referido registo é objecto de simples depósito na pasta da sociedade, a realizar oficiosamente, aquando da sua recepção pelo conservador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2003-553421), em vigor a partir de 2003-06-09
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 172/99 - Diário da República n.º 117/1999, Série I-A de 1999-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-1999-323701), em vigor a partir de 1999-05-25
 
