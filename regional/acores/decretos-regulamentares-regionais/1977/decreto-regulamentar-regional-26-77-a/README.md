@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-09-20 | Decreto Regulamentar Regional n.º 26/77/A |
+| 1979-02-07 | leis-portugal (ato por identificar) |
