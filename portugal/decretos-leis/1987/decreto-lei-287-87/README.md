@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-07-25 | Decreto-Lei n.º 287/87 |
+| 1991-05-26 | Decreto-Lei n.º 191/91 |
