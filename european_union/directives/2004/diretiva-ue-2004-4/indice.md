@@ -12,4 +12,4 @@
 
 [Artigo 5.º](artigo-0005.md)
 
-[ANEXO — "ANEXO](anexo/anexo.md)
+[ANEXO](anexo/anexo.md)

@@ -1,6 +1,16 @@
-**Directiva 2004/4/CE da Comissão, de 15 de Janeiro de 2004, que altera a Directiva 96/3/CE que faculta uma derrogação a certas normas da Directiva 93/43/CEE do Conselho, relativa à higiene dos géneros alimentícios, no que respeita ao transporte marítimo de óleos e gorduras líquidos a granel (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 015 de 22/01/2004 p. 0025 - 0030*
+2004L0004 — PT — 11.02.2004 — 000.001
 
-Directiva 2004/4/CE da Comissão
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004:PT:NOT) [DIRECTIVA 2004/4/CE DA COMISSÃO de 15 de Janeiro de 2004 que altera a Directiva 96/3/CE que faculta uma derrogação a certas normas da Directiva 93/43/CEE do Conselho, relativa à higiene dos géneros alimentícios, no que respeita ao transporte marítimo de óleos e gorduras líquidos a granel (Texto relevante para efeitos do EEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004:PT:NOT) (JO L 015, 22.1.2004, p.25)
+
+Rectificado por:
+
+[►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004R(01):PT:NOT) [Rectificação, JO L 081, 19.3.2004, p. 92 (04/4)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004R(01):PT:NOT)
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004L0004:PT:NOT)
+
+DIRECTIVA 2004/4/CE DA COMISSÃO
 
 de 15 de Janeiro de 2004
 
@@ -12,11 +22,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 93/43/CEE do Conselho, de 14 de Junho de 1993, relativa à higiene dos géneros alimentícios(1), e, nomeadamente, o n.o 3 do seu artigo 3.o,
+Tendo em conta a Directiva 93/43/CEE do Conselho, de 14 de Junho de 1993, relativa à higiene dos géneros alimentícios ([1](http://publications.europa.eu/resource/cellar/bfec5477-1674-479b-a7a0-c1a24cec05f8.0010.02/DOC_1#E0001)), e, nomeadamente, o n.o 3 do seu artigo 3.o,
 
-Considerando o seguinte:
-
-(1) É necessário alterar a Directiva 96/3/CE da Comissão, de 26 de Janeiro de 1996, que faculta uma derrogação a certas normas da Directiva 93/43/CEE do Conselho, relativa à higiene dos géneros alimentícios, no que respeita ao transporte marítimo de óleos e gorduras líquidos a granel(2), a fim de ter em conta os progressos científicos.
+(1) É necessário alterar a Directiva 96/3/CE da Comissão, de 26 de Janeiro de 1996, que faculta uma derrogação a certas normas da Directiva 93/43/CEE do Conselho, relativa à higiene dos géneros alimentícios, no que respeita ao transporte marítimo de óleos e gorduras líquidos a granel ([2](http://publications.europa.eu/resource/cellar/bfec5477-1674-479b-a7a0-c1a24cec05f8.0010.02/DOC_1#E0002)), a fim de ter em conta os progressos científicos.
 
 (2) Tendo por base avaliações levadas a cabo pelo Comité Científico da Alimentação Humana e, em especial, o seu parecer de 20 de Setembro de 1996, com a última redacção que lhe foi dada em 12 de Junho de 1997 (107.a reunião plenária) e o parecer actualizado de 4 de Abril de 2003 sobre o risco potencial que o transporte de óleos e gorduras em reservatórios de navios pode representar para a saúde humana devido às substâncias propostas como cargas anteriores aceitáveis, torna-se necessário alterar a lista de cargas anteriores aceitáveis constante do anexo da Directiva 96/3/CE.
 
