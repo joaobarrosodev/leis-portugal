@@ -10,7 +10,7 @@ I - Região Agrária de Entre Douro e Minho; sede - Braga
 
 4.ª Zona Agrária - Alto Cávado; sede - Braga (quatro municípios; 752 km2; 210000 habitantes): Amares, Braga, Terras de Bouro e Vila Verde.
 
-5.ª Zona Agrária - Vale do Ave; sede - Guimarães (seis municípios; 1250 km2; 460000 habitantes): Fafe, Guimarães, Póvoa de Lanhoso, Vieira do Minho, Vila Nova de Famalicão e Santo Tirso.
+5.ª Zona Agrária - Vale do Ave; sede - Guimarães (oito municípios; 1259 km2; 465000 habitantes): Fafe Guimarães, Póvoa de Lanhoso, Santo Tirso, Trofa, Vieira do Minho, Vila Nova de Famalicão e Vizela.
 
 6.ª Zona Agrária - Terras da Maia; sede - Vila do Conde (três municípios; 316 km2; 211000 habitantes): Maia, Póvoa de Varzim e Vila do Conde.
 
@@ -94,7 +94,7 @@ V - Região Agrária do Ribatejo e Oeste; sede - Vila Franca de Xira
 
 2.ª Zona Agrária - Torres Vedras; sede - Torres Vedras (sete municípios; 1449 km2; 201000 habitantes): Alenquer, Cadaval, Lourinhã, Sobral de Monte Agraço, Torres Vedras, Arruda dos Vinhos e Mafra.
 
-3.ª Zona Agrária - Loures; sede - Loures (sete municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais, Lisboa, Loures, Oeiras, Sintra e Vila Franca de Xira.
+3.ª Zona Agrária - Loures; sede - Loures (oito municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais, Lisboa, Loures, Odivelas, Oeiras, Sintra e Vila Franca de Xira.
 
 4.ª zona Agrária - Setúbal; sede - Setúbal (três municípios; 828 km2; 179000 habitantes): Palmela, Sesimbra e Setúbal.
 
@@ -147,3 +147,5 @@ VII - Região Agrária do Algarve; sede - Faro
 5.ª Zona Agrária - Alcoutim; sede - Alcoutim (um município; 965 km2; 10000 habitantes): Alcoutim, freguesia de Cachopo (do concelho de Tavira) e freguesias de Azinhal e Odeleite (do concelho de Castro Marim).
 
 (ver documento original)
+
+> Alterado pelo/a [Decreto-Lei n.º 163/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), em vigor a partir de 1999-05-18

@@ -6,7 +6,7 @@ Minho-Lima (dez municípios; 2213 km2; 265000 habitantes): Arcos de Valdevez, Ca
 
 Cávado (seis municípios; 1216 km2; 352000 habitantes): Amares, Barcelos, Braga, Esposende, Terras de Bouro e Vila Verde.
 
-Ave (seis municípios; 1250 km2; 460000 habitantes): Fafe, Guimarães, Póvoa de Lanhoso, Vieira do Minho, Vila Nova de Famalicão e Santo Tirso.
+Ave (oito municípios; 1259 km2; 465000 habitantes): Fafe, Guimarães, Póvoa de Lanhoso, Santo Tirso, Trofa, Vieira do Minho, Vila Nova de Famalicão e Vizela.
 
 Grande Porto (nove municípios; 815 km2; 1170000 habitantes): Espinho, Gondomar, Maia, Matosinhos, Porto, Póvoa de Varzim, Valongo, Vila do Conde e Vila Nova de Gaia.
 
@@ -44,7 +44,7 @@ Lisboa e Vale do Tejo
 
 Oeste (treze municípios; 2506 km2; 365000 habitantes): Alcobaça, Bombarral, Caldas da Rainha, Nazaré, Óbidos, Peniche, Alenquer, Arruda dos Vinhos, Cadaval, Lourinhã, Mafra, Sobral de Monte Agraço e Torres Vedras.
 
-Grande Lisboa (sete municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais, Lisboa, Loures, Oeiras, Sintra e Vila Franca de Xira.
+Grande Lisboa (oito municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais, Lisboa, Loures, Odivelas, Oeiras, Sintra e Vila Franca de Xira.
 
 Península de Setúbal (nove municípios; 1529 km2; 661000 habitantes): Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal.
 
@@ -67,3 +67,5 @@ Algarve
 Algarve (dezasseis municípios; 4960 km2; 339000 habitantes): Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
 
 (ver documento original)
+
+> Alterado pelo/a [Decreto-Lei n.º 163/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), em vigor a partir de 1999-05-18
