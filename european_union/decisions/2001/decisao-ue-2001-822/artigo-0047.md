@@ -1,0 +1,9 @@
+###### Artigo 47.º — Pagamentos correntes e movimentos de capitais
+
+1. Sem prejuízo do disposto no n.o 2:
+
+a) Os Estados-Membros e as autoridades dos PTU não colocarão qualquer restrição aos pagamentos da balança de transações correntes efectuados numa moeda livremente conversível entre nacionais da Comunidade e dos PTU;
+
+b) No que se refere às transações da conta das operações de capital da balança de pagamentos, os Estados-Membros e as autoridades dos PTU não imporão qualquer restrição à livre circulação dos capitais relativos aos investimentos directos realizados em sociedades constituídas em conformidade com a legislação do Estado-Membro, do país ou do território de acolhimento e aos investimentos realizados em conformidade com as disposições da presente decisão, bem como à liquidação ou ao repatriamento de tais investimentos e de quaisquer lucros deles resultantes.
+
+2. A Comunidade, os Estados-Membros e os PTU terão o direito de adoptar as medidas a que se referem, mutatis mutandis, os artigos 57.o, 58.o, 59.o, 60.o e 301.o do Tratado, nas condições nelas enunciadas. De igual modo, caso um ou vários PTU ou um ou vários Estados-Membros enfrentem ou possam vir a enfrentar graves dificuldades a nível da balança de pagamentos, as autoridades do PTU, o Estado-Membro ou a Comunidade podem, em conformidade com as condições previstas no Acordo Geral sobre as Pautas Aduaneiras e Comércio, o Acordo Geral sobre o Comércio de Serviços e os artigos VIII e XIV dos Estatutos do Fundo Monetário Internacional, adoptar, por um período limitado, restrições relativas às transações correntes que não poderão exceder o estritamente necessário para sanar a situação da balança de pagamentos. As autoridades do PTU, o Estado-Membro ou a Comunidade, consoante o caso informarão imediatamente as outras partes, comunicando-lhes o mais rapidamente possível um calendário com vista à eliminação das medidas em questão.

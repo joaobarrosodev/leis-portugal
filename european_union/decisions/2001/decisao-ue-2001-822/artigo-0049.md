@@ -1,0 +1,5 @@
+###### Artigo 49.º — Protecção dos direitos de propriedade intelectual
+
+1. Convém assegurar um nível adequado e eficaz de protecção dos direitos de propriedade intelectual, industrial e comercial, incluindo os meios de obrigar o respeito desses direitos, mediante o alinhamento pelas normas internacionais mais exigentes, com vista a reduzir as distorções e os entraves às trocas comerciais bilaterais.
+
+2. Os direitos de propriedade intelectual abrangem em especial os direitos de autor, nomeadamente os direitos de autor em matéria de programas informáticos e direitos conexos, os modelos de utilidade, as patentes, designadamente as invenções biotecnológicas, os desenhos e modelos industriais, as indicações geográficas, incluindo as denominações de origem, as marcas de fabrico de comércio e de serviços, as topografias de circuitos integrados, a protecção jurídica das bases de dados e a protecção contra a concorrência desleal mencionada no artigo 10.o-A da Convenção de Paris para a protecção da propriedade industrial e a protecção de informações confidenciais relativas ao saber-fazer.

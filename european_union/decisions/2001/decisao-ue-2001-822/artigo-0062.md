@@ -1,0 +1,3 @@
+###### Artigo 62.º — Revisão
+
+Antes de 31 de Dezembro de 2007, o Conselho, deliberando por unanimidade mediante proposta da Comissão, estabelecerá as disposições a prever com vista à aplicação subsequente dos princípios consagrados nos artigos 182.o a 186.o do Tratado. Neste contexto, o Conselho aprovará nomeadamente as medidas necessárias no caso de um PTU, segundo as normas constitucionais que lhe são próprias, se submeter a medidas preferenciais especiais entre a Comunidade e diversos parceiros da região a que pertence. Neste contexto, o Conselho terá nomeadamente em conta as obrigações internacionais assumidas pela Comunidade, os seus Estados-Membros e, eventualmente, os PTU, designadamente no âmbito da OMC.
