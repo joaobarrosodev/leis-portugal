@@ -1,9 +1,11 @@
 ###### Artigo 26.º
 
-1 - Constitui contra-ordenação, punível com coima mínima de 100000$00 e máxima de 1500000$00, colocar em circulação ou fazer circular aeronave submetida ao regime de seguro obrigatório sem que este haja sido celebrado.
+1 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação muito grave o acto de colocar em circulação ou de fazer circular aeronave submetida ao regime de seguro obrigatório sem que este haja sido celebrado.
 
-2 - Constitui contra-ordenação, punível com coima mínima de 50000$00 e máxima de 100000$00, pilotar aeronave submetida ao regime de seguro obrigatório sem se fazer acompanhar do respectivo certificado ou apólice comprovativos da sua existência.
+2 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação leve a pilotagem de aeronave submetida ao regime de seguro obrigatório sem se fazer acompanhar do respectivo certificado ou apólice comprovativos da sua existência.
 
-3 - O montante máximo da coima a aplicar nos termos do n.º 1 do presente artigo não pode exceder os 200000$00 no caso de o agente ser pessoa singular.
+3 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
 
-4 - O montante máximo previsto no n.º 1 do presente artigo será elevado para 3000000$00 em caso de dolo, quando o agente for pessoa colectiva.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
