@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+O quadro do pessoal operário e auxiliar aprovado pelo mapa anexo ao [Decreto-Lei n.º 308/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-1974-402961), de 6 de Julho, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 483/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/483-1974-473370), de 25 de Setembro, e pela [Portaria n.º 1096/80](https://diariodarepublica.pt/dr/detalhe/portaria/1096-1980-457074), de 27 de Dezembro, nos termos do artigo 19.º do [Decreto-Lei n.º 191-C/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-c-1979-432673), é substituído pelo quadro junto ao presente diploma.
