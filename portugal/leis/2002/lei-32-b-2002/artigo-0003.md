@@ -1,0 +1,3 @@
+###### Artigo 3.º — Perda de autonomia financeira
+
+Ao abrigo do disposto no n.º 1 do artigo 90.º da Lei n.º 91/2001, de 20 de Agosto, introduzido pelo artigo 2.º da Lei Orgânica n.º 2/2002, de 28 de Agosto, os serviços e fundos autónomos identificados no quadro anexo à presente lei, passam ao regime de autonomia administrativa a partir de 1 de Janeiro de 2003, mantendo a personalidade jurídica e o património próprio de que eventualmente sejam dotados nos termos das suas leis orgânicas, e continuando a reger-se, no âmbito dos contratos de trabalho em que sejam parte, pelo regime que lhes era aplicável.

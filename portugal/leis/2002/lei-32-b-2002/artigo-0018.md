@@ -1,0 +1,3 @@
+###### Artigo 18.º — Retenção aos fundos municipais
+
+É retida a percentagem de 0,2% do Fundo Base Municipal, do Fundo Geral Municipal e do Fundo de Coesão Municipal de cada município do continente, constituindo um décimo dessa retenção receita própria da Direcção-Geral das Autarquias Locais, nos termos da alínea d) do n.º 1 do artigo 18.º do Decreto-Lei n.º 154/98, de 6 de Junho, e destinando-se o restante a custear as despesas com o pessoal dos gabinetes de apoio técnico, sendo a correspondente retenção inscrita nos orçamentos das respectivas comissões de coordenação regional, com excepção da dos municípios integrados nas áreas metropolitanas de Lisboa e do Porto, a qual é transferida para estas entidades.
