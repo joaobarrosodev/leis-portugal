@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesia de Lapas, Ribeira e São Pedro, município de Torres Novas, com uma área de 1939,44 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Lapas, Ribeira e São Pedro, município de Torres Novas, com a área de 1658,04 ha.
+
+> Alterado pelo/a [Portaria n.º 950/97](https://diariodarepublica.pt/dr/detalhe/portaria/950-1997-650305), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 950/97](https://diariodarepublica.pt/dr/detalhe/portaria/950-1997-650305), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada pelo período de 12 anos, a Três Unidos - Associação de Caça de Lapas, Ribeira e São Pedro (registo no Instituto Florestal n.º 3.1100.92), com sede na Encosta do Vale, 25, Torres Novas, a zona de caça associativa das freguesias de Lapas, Ribeira e São Pedro (processo n.º 1282 do Instituto Florestal).
 
