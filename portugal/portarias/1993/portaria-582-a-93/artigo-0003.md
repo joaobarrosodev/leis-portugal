@@ -1,0 +1,3 @@
+###### Artigo 3.º — Âmbito
+
+Os pares estabelecimento/curso abrangidos pelo presente Regulamento são os abrangidos pela alínea a) do n.º 1 e pela alínea c) do n.º 2 do artigo 24.º do [Decreto-Lei n.º 189/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1992-240823), de 3 de Setembro.
