@@ -1,0 +1,19 @@
+###### Artigo 74.º — Taxas liberatórias
+
+1 - ...
+
+a) ...
+
+b) ...
+
+c) 25%, os rendimentos referidos no artigo 12.º;
+
+d) 25%, os rendimentos das categorias A e B e as comissões devidas por intermediação na celebração de quaisquer contratos, quando quaisquer deles sejam auferidos por não residentes em Portugal;
+
+e) ...
+
+f) 20%, outros rendimentos de aplicação de capitais, não mencionados nas alíneas anteriores, dos não residentes em Portugal, excepto no que respeita aos rendimentos referidos na alínea h) do artigo 6.º, em que a taxa é de 25%:
+
+g) ...
+
+2 - ...
