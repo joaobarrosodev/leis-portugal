@@ -26,7 +26,7 @@ c) A suspensão da instância por não se terem encontrado bens penhoráveis, no
 
 3 - Na sequência de despacho judicial, procede-se ainda à introdução dos seguintes dados:
 
-a) A pendência do processo de falência, bem como a sua extinção por falta ou insuficiência de bens susceptíveis de apreensão;
+a) A declaração de insolvência e a nomeação de um administrador da insolvência, bem como o encerramento do processo especial de insolvência;
 
 b) O arquivamento do processo executivo de trabalho, por não se terem encontrado bens para penhora.
 
@@ -37,3 +37,5 @@ b) O arquivamento do processo executivo de trabalho, por não se terem encontrad
 6 - O solicitador de execução pode, se necessário para o fim previsto no número anterior, socorrer-se das bases de dados, arquivos e outros registos, nos termos previstos no artigo 833.º do Código de Processo Civil.
 
 7 - Se o solicitador de execução não proceder à indicação dos elementos solicitados, com fundamento na inexistência dos mesmos, a secretaria inscreve a execução no registo informático sem tais elementos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
