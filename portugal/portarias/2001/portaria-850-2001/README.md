@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-07-26 | Portaria n.º 850/2001 |
+| 2001-08-31 | Declaração de Rectificação n.º 15-J/2001 |
