@@ -16,7 +16,9 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Constituir a autoridade nacional do Tratado de Proibição Total de Ensaios Nucleares, de harmonia com o disposto no n.º 4 do artigo III do Tratado, a qual será o órgão de ligação directa com a organização do Tratado de Proibição Total de Ensaios Nucleares e com os Estados Partes para garantir o cumprimento das obrigações decorrentes da ratificação do Tratado:
 
-a) A autoridade nacional será presidida por um alto funcionário do Ministério dos Negócios Estrangeiros e integrará dois representantes do Ministério das Finanças, um do Ministério do Ambiente e do Ordenamento do Território e um do Governo Regional dos Açores, a designar por despacho dos titulares das respectivas pastas;
+a) A autoridade nacional será presidida por um alto funcionário do Ministério dos Negócios Estrangeiros e integrará dois representantes do Ministério das Finanças, um do Ministério do Ambiente e do Ordenamento do Território e um do Ministério da Ciência e da Tecnologia, a designar por despacho dos titulares das respectivas pastas, bem como um representante do Governo Regional dos Açores;
+
+> Alterado pelo/a [Resolução n.º 26/2002 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/resolucao/26-2002-3654492), publicado em 2002-03-07.
 
 b) Para além dos representantes ministeriais mencionados na alínea anterior, poderão ainda fazer parte da autoridade nacional, mediante proposta a formular nesse sentido pela mesma, elementos de outros ministérios ou entidades cuja participação venha a ser considerada necessária para a prossecução dos objectivos do Tratado.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-08-29 | Resolução n.º 102/2001 (2.ª série) |
+| 2002-03-07 | Resolução n.º 26/2002 (2.ª série) |
