@@ -22,4 +22,6 @@ g) ...
 
 h) Autorizar e promover obras urgentes de conservação ou remodelação dos móveis e imóveis afectos aos serviços dependentes do Ministério da Justiça, com a limitação de custos que o Ministro fixar e sob a orientação deste.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 156/2001 - Diário da República n.º 109/2001, Série I-A de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2001-314190), em vigor a partir de 2001-05-16
+
 > Retificado pelo/a [Declaração - Diário da República n.º 147/1985, 1º Suplemento, Série I de 1985-06-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-431017), em vigor a partir de 1985-06-29
