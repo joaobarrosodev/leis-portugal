@@ -28,21 +28,23 @@
 
 [Artigo 4.º — Direito subsidiário](anexo/artigo-0004.md)
 
-### Capítulo II — Das disposições aplicáveis aos crimes fiscais
-
 [Artigo 5.º — Momento e lugar da prática da infracção fiscal](anexo/artigo-0005.md)
 
 [Artigo 6.º — Actuação em nome de outrem](anexo/artigo-0006.md)
 
 [Artigo 7.º — Responsabilidade penal das pessoas colectivas e equiparadas](anexo/artigo-0007.md)
 
+[Artigo 7.º-A — Responsabilidade civil subsidiária](anexo/artigo-0007-a.md)
+
 [Artigo 8.º — Incapazes](anexo/artigo-0008.md)
+
+### Capítulo II — Das disposições aplicáveis aos crimes fiscais
 
 [Artigo 9.º — Penas aplicáveis aos crimes fiscais](anexo/artigo-0009.md)
 
 [Artigo 10.º — Determinação da medida da pena](anexo/artigo-0010.md)
 
-[Artigo 11.º — Pena de multa](anexo/artigo-0011.md)
+[Artigo 11.º — Pena de prisão ou multa. Suspensão](anexo/artigo-0011.md)
 
 [Artigo 12.º — Penas acessórias aplicáveis aos crimes fiscais](anexo/artigo-0012.md)
 
@@ -66,7 +68,7 @@
 
 [Artigo 21.º — Afastamento excepcional da aplicação de coimas](anexo/artigo-0021.md)
 
-[Artigo 22.º — Disposições complementares sobre contra-ordenações fiscais](anexo/artigo-0022.md)
+[Artigo 22.º — Disposição complementar sobre contra-ordenações fiscais](anexo/artigo-0022.md)
 
 ## Parte II — Das infracções fiscais em especial
 
@@ -78,7 +80,7 @@
 
 [Artigo 25.º — Frustração de créditos fiscais](anexo/artigo-0025.md)
 
-[Artigo 26.º — Arquivamento do processo e isenção da pena](anexo/artigo-0026.md)
+[Artigo 26.º — Arquivamento do processo e isenção e redução da pena](anexo/artigo-0026.md)
 
 [Artigo 27.º — Violação de segredo fiscal](anexo/artigo-0027.md)
 
@@ -90,11 +92,11 @@
 
 [Artigo 30.º — Violação de segredo fiscal](anexo/artigo-0030.md)
 
-[Artigo 31.º — Entrega de declarações fora do prazo](anexo/artigo-0031.md)
+[Artigo 31.º — Falta de entrega de declarações ou sua entrega fora do prazo legal](anexo/artigo-0031.md)
 
-[Artigo 32.º — Falta de entrega de declarações](anexo/artigo-0032.md)
+[Artigo 32.º — Falta de entrega, ou entrega fora do prazo, de exibição ou de apresentação de documentos e de declarações](anexo/artigo-0032.md)
 
-[Artigo 33.º — Falta de entrega, de exibição ou de apresentação de documentos](anexo/artigo-0033.md)
+[Artigo 33.º — Falsificação, viciação e alteração de documentos fiscalmente relevantes](anexo/artigo-0033.md)
 
 [Artigo 34.º — Omissões ou inexactidões nas declarações ou em outros documentos fiscalmente relevantes](anexo/artigo-0034.md)
 

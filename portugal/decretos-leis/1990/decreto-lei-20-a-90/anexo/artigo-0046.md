@@ -1,3 +1,9 @@
 ###### Artigo 46.º — Constituição de assistente
 
-Se o auto de averiguações for remetido ao Ministério Público, a administração fiscal pode constituir-se assistente, assim o declarando no próprio auto.
+1 - Se o auto de averiguações for remetido ao Ministério Público, a administração fiscal pode constituir-se assistente, assim o declarando no próprio auto.
+
+2 - A administração fiscal é representada por advogado ou licenciado em Direito com funções de apoio jurídico que para o efeito for designado.
+
+3 - A administração fiscal goza em matéria de custas e taxa de justiça do regime fixado para o Ministério Público em processo criminal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01

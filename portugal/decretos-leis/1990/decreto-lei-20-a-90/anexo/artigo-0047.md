@@ -5,3 +5,7 @@
 2 - Se persistirem razões para dúvidas quanto à atitude a tomar, nos termos do número anterior, pode o Ministério Público proceder previamente a acto de inquérito que se lhe afigure indispensável ao esclarecimento da situação.
 
 3 - Não tem aplicação o disposto nos artigos 280.º, 281.º e 282.º do Código de Processo Penal.
+
+4 - A decisão do arquivamento do processo de inquérito será obrigatoriamente comunicada à direcção distrital de finanças competente para efeitos de eventual responsabilidade contra-ordenacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01

@@ -1,11 +1,11 @@
-###### Artigo 31.º — Entrega de declarações fora do prazo
+###### Artigo 31.º — Falta de entrega de declarações ou sua entrega fora do prazo legal
 
-1 - À entrega das declarações que para efeitos fiscais devam ser apresentadas ou prestadas a fim de que a administração fiscal, especificamente, determine, avalie ou controle a matéria colectável fora do prazo legalmente estabelecido, será aplicável coima de 5000$00 a 100000$00.
+1 - À falta de entrega ou entrega fora do prazo legal das declarações ou relações que para efeitos fiscais devem ser apresentadas a fim de que a administração fiscal, especificamente, determine, avalie ou controle a matéria colectável será aplicável coima de 10000$00 a 800000$00.
 
-2 - Se a conduta referida no número anterior for imputável a título de negligência, será aplicável coima de 2000$00 a 50000$00.
+2 - Se a conduta referida no número anterior for imputável a título de negligência, os limites aí referidos reduzem-se para metade.
 
-3 - É equivalente à entrega de declarações fora do prazo a entrega de guias de pagamento ou de documentos análogos referentes a retenções na fonte que deveriam ter sido efectuadas e cujas quantias deveriam ter sido entregues nos termos da lei, quando fora do prazo legalmente estabelecido.
+3 - Se as condutas referidas nos números anteriores forem imputáveis a pessoa colectiva ou entidade fiscalmente equiparada, os limites das coimas neles previstos elevar-se-ão para o dobro.
 
-4 - A entrega fora do prazo verifica-se quando a declaração é entregue, espontaneamente, antes do levantamento de auto de notícia ou de participação do recebimento de denúncia ou do início de qualquer exame à escrita efectuado pelos serviços tributários competentes.
+4 - Para efeitos deste artigo, são equiparadas às declarações referidas no n.º 1 as declarações que o contribuinte periodicamente deva apresentar para efeitos estatísticos ou similares.
 
-5 - Se as condutas referidas nos n.os 1 e 2 forem imputáveis a pessoa colectiva ou entidade fiscalmente equiparada, os limites das coimas neles previstas elevar-se-ão para o dobro.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01

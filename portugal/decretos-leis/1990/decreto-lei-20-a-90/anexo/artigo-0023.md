@@ -1,31 +1,31 @@
 ###### Artigo 23.º — Fraude fiscal
 
-1 - Quem, com intenção de obter para si ou para outrem vantagem patrimonial indevida:
+1 - Constituem fraude fiscal as condutas ilegítimas tipificadas no presente artigo que visem a não liquidação, entrega ou pagamento do imposto ou a obtenção indevida de benefícios fiscais, reembolsos ou outras vantagens patrimoniais susceptíveis de causarem diminuição das receitas tributárias.
 
-a) Ocultar ou alterar factos ou valores que devam constar das declarações que, para efeitos fiscais, apresente ou preste a fim de que a administração fiscal, especificamente, determine, avalie ou controle a matéria colectável; ou
+2 - A fraude fiscal pode ter lugar por:
 
-b) Celebrar negócio jurídico simulado, quer quanto ao valor quer quanto à natureza quer por interposição, omissão ou substituição de pessoas,
+a) Ocultação ou alteração de factos ou valores que devam constar das declarações apresentadas ou prestadas a fim de que a administração fiscal especificamente fiscalize, determine, avalie ou controle a matéria colectável;
 
-dirigidos a uma diminuição das receitas fiscais ou à obtenção de um benefício fiscal injustificado, será punido com multa até 1000 dias.
+b) Ocultação de factos ou valores não declarados e que devam ser revelados à administração fiscal;
 
-2 - Se nos casos previstos no número anterior:
+c) Celebração de negócio simulado, quer quanto ao valor, quer quanto à natureza, quer por interposição, omissão ou substituição de pessoas.
 
-a) A vantagem patrimonial indevida for superior a 1000000$00;
+3 - Para efeitos do número anterior considera-se que tem lugar a ocultação ou alteração de factos ou valores quando se verifique qualquer das seguintes circunstâncias:
 
-b) O agente for funcionário público e tiver abusado gravemente das suas funções;
+a) A vantagem patrominial ilegítima pretendida for superior a 1000 contos para as pessoas singulares e 2000 contos para as pessoas colectivas ou entes fiscalmente equiparados;
 
-c) O agente se tiver socorrido, para a prática do crime, do auxílio de funcionário público com grave abuso das suas funções;
+b) O agente se tiver conluiado com terceiros que estejam sujeitos a obrigações acessórias para efeitos de fiscalização tributária;
 
-d) O agente manipular indevidamente livros ou documentos fiscalmente relevantes;
+c) O agente for funcionário público e tiver abusado gravemente das suas funções;
 
-a pena não será inferior a 700 dias de multa.
+d) O agente se tiver socorrido do auxílio do funcionário público com grave abuso das suas funções;
 
-3 - Para os efeitos da alínea d) do número anterior, verifica-se manipulação indevida quando o agente:
+e) O agente falsificar ou viciar, ocultar, destruir, inutilizar ou recusar entregar, exibir ou apresentar livros e quaisquer outros documentos ou elementos probatórios exigidos pela lei fiscal;
 
-a) Falsificar ou viciar, ocultar, destruir, danificar, inutilizar ou recusar entregar, exibir ou apresentar documentos fiscalmente relevantes;
+f) O agente usar os livros ou quaisquer outros elementos referidos no número anterior sabendo-os falsificados ou viciados por terceiros.
 
-b) Usar tais livros ou documentos sabendo-os falsificados ou viciados por terceiros.
+4 - A pena aplicável à fraude fiscal é de prisão até três anos ou multa não inferior ao valor da vantagem patrimonial pretendida, nem superior ao dobro, sem que esta possa ultrapassar o limite máximo abstractamente estabelecido, salvo se, tratando-se de pessoas singulares, na ocultação ou alteração dos factos ou valores ou na simulação se verificar a acumulação de mais de uma das circunstâncias referidas nas alíneas c) a f) do número anterior, caso em que é exclusivamente aplicável a pena de prisão de um até cinco anos.
 
-4 - Se nos casos previstos nos números anteriores a vantagem patrimonial indevida não for superior a 100000$00, a pena será de multa até 100 dias.
+5 - Se a vantagem patrimonial pretendida não for superior a 100000$00, a pena será de multa até 60 dias.
 
-5 - Para os efeitos do presente artigo só são documentos fiscalmente relevantes os livros de escrituração ou quaisquer outros documentos exigidos pela lei fiscal.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01
