@@ -4,11 +4,13 @@ Na previsão de que outras caixas económicas do continente e das ilhas adjacent
 
 Nestes termos, determino o seguinte:
 
-1 - Poderão solicitar a sua participação no sistema de poupança-crédito as caixas económicas que satisfaçam simultaneamente as seguintes condições:
+1 - Poderão solicitar a sua participação no sistema de poupança-crédito as caixas económicas que satisfaçam, simultaneamente, as seguintes condições:
 
-a) Capital e reservas não inferiores a 5000 contos;
+a) Capital e reservas não inferiores a 10000 contos;
 
-b) Depósitos à ordem, com pré-aviso e a prazo: saldo global não inferior a 150000 contos.
+b) Depósitos à ordem, com pré-aviso e a prazo: saldo global não inferior a 300000 contos.
+
+> Alterado pelo/a [Despacho Normativo n.º 132/84](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/132-1984-381538), publicado em 1984-08-03.
 
 2 - Não estando as caixas económicas autorizadas a exercer o comércio de câmbios, os meios de pagamento sobre o exterior enviados pelos emigrantes para crédito das suas contas de depósito no quadro do sistema de poupança-crédito deverão ser convertidos em escudos, logo após a sua recepção, num banco comercial ou em qualquer outra instituição autorizada a exercer o comércio de câmbios, por forma a facilitar-se o acesso dos emigrantes ao circuito cambial oficial.
 
