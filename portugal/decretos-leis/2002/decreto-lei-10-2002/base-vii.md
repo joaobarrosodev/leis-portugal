@@ -4,8 +4,10 @@
 
 2 - A concessionária suporta os custos inerentes à condução dos processos expropriativos e o pagamento das indemnizações ou de outras compensações aos expropriados e aos titulares dos prédios servientes, bem como os custos decorrentes da aquisição por via do direito privado dos bens imóveis e direitos a eles inerentes no que respeita aos prédios e parcelas a expropriar ou a adquirir a particulares.
 
-3 - Compete ao Ministro do Equipamento Social a prática do acto que individualize os bens a expropriar nos termos do n.º 2 do artigo 10.º do Código das Expropriações, o qual deve conter a declaração de utilidade pública com carácter de urgência, no prazo de 45 dias a contar da apresentação pela concessionária da documentação exigida para esse efeito.
+3 - Compete ao ministro que detenha a tutela sectorial a prática do acto que individualize os bens a expropriar nos termos do n.º 2 do artigo 10.º do Código das Expropriações, o qual deve conter a declaração de utilidade pública com carácter de urgência, no prazo de 45 dias a contar da apresentação pela concessionária da documentação exigida para esse efeito.
 
 4 - Compete à concessionária apresentar atempadamente ao Estado todos os elementos e documentos necessários à prática do acto de declaração de utilidade pública, de acordo com legislação em vigor.
 
-5 - O Ministro do Equipamento Social pode designar uma entidade que coordene e fiscalize a condução dos processos expropriativos ou relativos à aquisição de bens pela via do direito privado.
+5 - O ministro que detenha a tutela sectorial pode designar uma entidade que coordene e fiscalize a condução dos processos expropriativos ou relativos à aquisição de bens pela via do direito privado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07

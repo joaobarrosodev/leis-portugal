@@ -1,6 +1,6 @@
 ###### Base V — Características gerais do sistema
 
-O sistema de metro concessionado tem as seguintes características gerais, que devem ser asseguradas pela concessionária:
+Sem prejuízo do disposto no n.º 2 da base I, o sistema de metro concessionado tem as seguintes características gerais, que devem ser asseguradas pela concessionária:
 
 a) A rede compreende uma linha axial, de cariz suburbano, e uma linha urbana a implantar no concelho de Coimbra; a construção e exploração destas linhas poderá ter lugar em fases distintas;
 
@@ -13,3 +13,5 @@ d) A energia utilizada na tracção deve ser tecnológica e ambientalmente adapt
 e) Os padrões de segurança e de qualidade do sistema devem ser mantidos em níveis elevados e sujeitos a actualizações;
 
 f) As instalações, as infra-estruturas e o material circulante devem estar sujeitos a vigilância por forma a garantir a sua integridade e a adequada protecção dos passageiros e dos funcionários do sistema de metro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07

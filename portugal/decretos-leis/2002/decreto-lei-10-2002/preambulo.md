@@ -1,7 +1,3 @@
-Decreto-Lei n.º 10/2002
-
-de 24 de Janeiro
-
 O projecto de metropolitano ligeiro de superfície a implantar nos municípios de Coimbra, Miranda do Corvo e Lousã é um elemento determinante para o desenvolvimento daquela região, integrando a sua concretização um processo de modernização e articulação dos sistemas de transportes, contribuindo para a melhoria das acessibilidades, viabilizando novas actividades económicas geradoras de maior riqueza e bem-estar social, bem como a promoção das condições de planeamento e de ordenamento urbano.
 
 Através do Decreto-Lei n.º 70/94, de 3 de Março, estabeleceu-se o primeiro regime jurídico de exploração do metropolitano ligeiro de superfície nos municípios de Coimbra, Miranda do Corvo e Lousã, que, essencialmente, consagrava a atribuição da exploração desse sistema, em exclusivo, a uma sociedade anónima de capitais exclusivamente públicos, a qual veio a ser constituída no dia 20 de Maio de 1996, sob a firma Metro-Mondego, S. A., cujo capital social era maioritariamente detido pelos referidos municípios.
@@ -22,17 +18,13 @@ Artigo 1.º
 
 Concessão de serviço público
 
-1 - O Estado atribui à Metro-Mondego, S. A., em exclusivo, a concessão em regime de serviço público:
+1 - O Estado atribui à Metro-Mondego, S. A., em exclusivo, a concessão, em regime de serviço público, da exploração de um sistema de metro ligeiro de superfície nos municípios de Coimbra, Miranda do Corvo e Lousã, sem prejuízo do disposto no número seguinte.
 
-a) Da implementação, supervisão e manutenção da infraestrutura de um sistema de transporte público de passageiros em modo rodoviário em sítio próprio, nos municípios de Coimbra, Miranda do Corvo e Lousã, designado sistema "Metrobus", pelo prazo de 40 anos, contados a partir de 7 de dezembro de 2004, o qual pode ser prorrogado nos termos previstos nas bases da concessão;
+2 - Revelando-se económica e socialmente mais vantajoso, a concessionária, em parte do troço denominado por ramal da Lousã, entre Coimbra-B e Serpins, pode optar por soluções tecnológicas alternativas àquela que for escolhida para o restante sistema, assegurando o aproveitamento racional do canal ferroviário existente.
 
-b) Da exploração do sistema Metrobus, pelo prazo de 10 anos, a contar do início da entrada em serviço do referido sistema, prorrogável por cinco anos, uma única vez, nos termos previstos no contrato de serviço público.
+3 - A concessão rege-se pelas bases da concessão que constam do anexo I ao presente diploma e que dele fazem parte integrante.
 
-2 - A concessão rege-se pelas bases que constam do anexo i ao presente decreto-lei e do qual fazem parte integrante.
-
-3 - Os prazos essenciais para a implementação e entrada em serviço do sistema Metrobus são os estabelecidos nos instrumentos contratuais respetivos.
-
-4 - À concessão aplica-se o disposto no Regulamento (CE) n.º 1370/2007, do Parlamento Europeu e do Conselho, de 23 de outubro de 2007, na sua redação atual, e no Regime Jurídico do Serviço Público de Transporte de Passageiros, aprovado em anexo à Lei n.º 52/2015, de 9 de junho, na sua redação atual.
+4 - A concessão é atribuída pelo prazo de 40 anos, o qual pode ser prorrogado nos termos previstos nas bases de concessão.
 
 Artigo 2.º
 
@@ -52,81 +44,75 @@ Da concessionária
 
 Artigo 4.º
 
-Implementação, supervisão e manutenção da infraestrutura do sistema Metrobus
+Contratação e fiscalização
 
-1 - Sem prejuízo do disposto no artigo 6.º, cabe à Metro-Mondego, S. A., ainda que por intermédio de terceiros, proceder à implementação, designadamente através da conceção, projeto, fiscalização e realização das obras de construção da infraestrutura do sistema Metrobus, bem como à respetiva supervisão e manutenção da infraestrutura.
+1 - Para a prossecução do objecto da concessão, pode a Metro-Mondego, S. A., proceder à contratação, nomeadamente através da subconcessão total ou parcial, por concurso, das prestações necessárias à concepção e projecto, à realização das obras de construção, ao fornecimento, montagem e manutenção do material circulante e dos demais equipamentos que constituem o sistema e à sua exploração.
 
-2 - Constituem infraestruturas de longa duração os bens propriedade do Estado sob gestão da Metro-Mondego, S. A., necessários ao funcionamento do sistema Metrobus.
+2 - A contratação pela Metro-Mondego, S. A., através de subconcessão, das prestações necessárias à concepção e projecto, à realização das obras de construção, ao fornecimento, montagem e manutenção do material circulante e dos demais equipamentos que constituem o sistema não pode exceder o prazo de 34 anos a contar da data de assinatura do respectivo contrato de subconcessão.
 
-3 - O Estado assegura à Metro-Mondego, S. A., os meios necessários para o cumprimento do disposto no n.º 1.
+3 - A contratação pela Metro-Mondego, S. A., através de subconcessão, das prestações necessárias à exploração do sistema não pode exceder, na primeira subconcessão, o prazo de nove anos e, nas seguintes, o prazo de cinco anos, a contar da data da assinatura do respectivo contrato de subconcessão.
 
-4 - (Revogado.)
+4 - À contratação pela Metro-Mondego, S. A., através de subconcessão, das prestações referidas nos números anteriores aplica-se, com as devidas adaptações, o regime jurídico previsto no Decreto-Lei n.º 86/2003, de 26 de Abril.
 
-5 - (Revogado.)
+5 - A Metro-Mondego, S. A., não pode, directa ou indirectamente, participar no capital das subconcessionárias.
 
-6 - (Revogado.)
+6 - A Metro-Mondego, S. A., pode, por concurso, contratar empresas para a fiscalização das prestações referidas no n.º 1, sem prejuízo dos deveres de fiscalização das actividades da concessionária cometidas a esta ou a outras entidades nos termos das bases da concessão.
 
 Artigo 5.º
 
-Exploração do sistema Metrobus
+Do pessoal
 
-1 - A Metro-Mondego, S. A., procede diretamente à exploração do sistema Metrobus, nos termos previstos no contrato de serviço público.
+1 - Podem ser autorizados a exercer funções na Metro-Mondego, S. A., em regime de requisição ou comissão de serviço, nos termos da lei, funcionários e agentes do Estado, dos institutos públicos, das autarquias locais e trabalhadores de empresas públicas e de capitais exclusiva ou maioritariamente públicos, os quais conservarão todos os direitos e regalias inerentes ao seu quadro de origem.
 
-2 - A prorrogação da concessão, a que se refere a alínea b) do n.º 1 do artigo 1.º, é decidida pelo Estado.
+2 - Os trabalhadores da CP - Caminhos de Ferro Portugueses, E. P., e da Rede Ferroviária Nacional - REFER, E. P., que em função da redução do serviço público de transporte ferroviário e de gestão da infra-estrutura e da sua cessação fiquem progressivamente excedentários são integrados na Metro-Mondego, S. A., ou na sua subconcessionária, com a salvaguarda dos seus direitos e regalias.
 
-3 - No final da concessão, o Estado salvaguarda todos os deveres contraídos pela Metro-Mondego, S. A., relativamente ao pessoal contratado para a exploração do sistema Metrobus, podendo, designadamente, assegurar a sua transição para o contexto da solução que vier a ser definida para a continuidade da operação do referido sistema.
+3 - Consideram-se excedentários os trabalhadores que a CP - Caminhos de Ferro Portugueses, E. P., e a Rede Ferroviária Nacional - REFER, E. P., após as diligências de integração desenvolvidas, não tenham sido comprovadamente recolocados nas respectivas empresas, nomeadamente através de processos de reconversão ou requalificação profissional ou com os quais não tenham acordado a revogação dos contratos de trabalho ou a passagem à situação de reforma.
 
-4 - No final da concessão, o Estado assume a posição da Metro-Mondego, S. A., em todos e quaisquer contratos vigentes relativos ao fornecimento e manutenção do material circulante do sistema Metrobus.
+4 - Os encargos suportados pela CP - Caminhos de Ferro Portugueses, E. P., e pela Rede Ferroviária Nacional - REFER, E. P., com as medidas de revogação de contratos de trabalho ou reforma são assumidos pelo Estado, no âmbito da programação financeira do sistema de metro ligeiro dos municípios de Coimbra, Miranda do Corvo e Lousã.
 
-5 - Para efeitos do disposto nos n.os 3 e 4, a Metro-Mondego, S. A., não pode assumir compromissos contratuais que se prolonguem por período superior ao de vigência do contrato de concessão sem a aprovação prévia das respetivas condições contratuais pelo Estado.
+5 - Aos trabalhadores integrados na Metro-Mondego, S. A., poder-se-ão aplicar as medidas previstas no n.º 4, devendo o Estado assegurar os encargos decorrentes da sua aplicação.
 
 Artigo 6.º
 
-Regime transitório
+Regime transitório de exploração
 
-1 - A Infraestruturas de Portugal, S. A., (IP, S. A.) mantém a exploração e a gestão dos bens do domínio público ferroviário, atualmente sob sua gestão, até à receção provisória de cada troço das empreitadas de construção da infraestrutura base a executar por esta ao abrigo do disposto na Resolução do Conselho de Ministros n.º 25/2019, de 31 de janeiro, na sua redação atual, momento a partir do qual a Metro-Mondego, S. A., assume tais poderes.
+1 - A CP - Caminhos de Ferro Portugueses, E. P., e a Rede Ferroviária Nacional - REFER, E. P., mantêm, nos termos definidos nos números seguintes, o regime de serviço público de exploração e de gestão do ramal da Lousã até que as obras de construção do sistema objecto da concessão inviabilizem a exploração ferroviária.
 
-2 - Cabe à Metro-Mondego, S. A., ainda que por intermédio de terceiros, assegurar a realização de transporte alternativo durante a fase de implementação da infraestrutura do sistema Metrobus, até à entrada em funcionamento deste, em articulação com as autoridades de transportes competentes, nos termos previstos na Lei n.º 52/2015, de 9 de junho, na sua redação atual.
+2 - Cabe à Metro-Mondego, S. A., assegurar a realização de transportes alternativos durante a fase de construção e implementação do sistema objecto da concessão, até à entrada em funcionamento deste.
 
-3 - O Estado assegura à Metro-Mondego, S. A., os meios necessários para o cumprimento do disposto no número anterior.
+3 - Para assegurar o disposto no n.º 1, a Metro-Mondego, S. A., convencionará, nos termos a fixar por despacho conjunto dos ministros da tutela financeira e da tutela sectorial, as seguintes prestações de serviços:
 
-4 - (Revogado.)
+a) A realização pela CP - Caminhos de Ferro Portugueses, E. P., do serviço de transporte ferroviário na área de implantação do sistema de metro;
 
-5 - (Revogado.)
+b) A realização pela Rede Ferroviária Nacional - REFER, E. P., dos serviços de gestão da infra-estrutura ferroviária.
 
-6 - (Revogado.)
+4 - Quando as obras inviabilizarem a prestação do serviço ferroviário será o mesmo substituído por transporte alternativo rodoviário assegurado pela Metro-Mondego, S. A.
+
+5 - Se, até à data da celebração das prestações de serviços referidas no n.º 3, a CP - Caminhos de Ferro Portugueses, E. P., ou a Rede Ferroviária Nacional - REFER, E. P., tiverem de realizar investimentos ou de incorrer em encargos face à ocorrência de casos de força maior ou de alterações imprevistas às circunstâncias que determinaram as obrigações de manutenção de serviço público, nos termos do n.º 1, o Estado assegura a adequada compensação à empresa que tenha realizado o investimento ou sofrido o encargo.
+
+6 - No caso de ser manifestamente impossível à Metro-Mondego, S. A., suportar, total ou parcialmente, os encargos decorrentes das obrigações a que se referem os n.os 2, 3 e 4, quer através dos seus recursos próprios, quer pela imputação desses encargos à subconcessionária, o Estado assegura à Metro-Mondego, S. A., os meios necessários ao ressarcimento dessas obrigações.
 
 Artigo 7.º
 
-Resolução de conflitos e aprovação de condições e requisitos técnicos
+Contratos ou acordos
 
-1 - Cabe à Autoridade da Mobilidade e dos Transportes, nos termos do Decreto-Lei n.º 78/2014, de 14 de maio, na sua redação atual, dirimir, pela via da conciliação, os conflitos ou litígios decorrentes do disposto no artigo anterior.
-
-2 - Sem prejuízo das competências próprias de outras entidades, compete ao Instituto da Mobilidade e dos Transportes, I. P., (IMT, I. P.) aprovar, por deliberação do conselho diretivo, as condições e requisitos técnicos necessários à implementação do sistema Metrobus.
+Cabe ao Instituto Nacional do Transporte Ferroviário dirimir, pela via da conciliação, os conflitos ou litígios decorrentes da celebração ou da execução dos contratos referidos no n.º 3 do artigo anterior e, nos casos em que tal não se mostre possível, promover a sua resolução pelo recurso à arbitragem nos termos da Lei n.º 31/86, de 29 de Agosto.
 
 Artigo 8.º
 
-Património
+Bens de domínio público
 
-1 - O troço denominado "Ramal da Lousã", situado entre Coimbra-B e Serpins, é desclassificado da rede ferroviária nacional e todos os bens do domínio público ferroviário são afetos ao objeto da concessão, ficando sob gestão da Metro-Mondego, S. A., no momento referido no n.º 1 do artigo 6.º, e são discriminados em peças desenhadas, preparadas pela IP, S. A., ainda que em formato digital, com base no projeto de execução das obras e respetivos elementos cadastrais.
+1 - Os bens de domínio público ferroviário sob gestão da Rede Ferroviária Nacional - REFER, E. P., a serem afectos ao sistema objecto da concessão devem ser discriminados em autos de entrega subscritos por representantes da Rede Ferroviária Nacional - REFER, E. P., e da Metro-Mondego, S. A., e homologados pelo Instituto Nacional do Transporte Ferroviário.
 
-2 - No prazo máximo de dois anos, contados da data referida no número anterior, as peças ali referidas podem ser corrigidas com base nos elementos resultantes das telas finais e do cadastro dos bens do domínio público ferroviário, sem prejuízo do encerramento dos processos de expropriação pendentes.
+2 - O troço denominado ramal da Lousã, entre Coimbra-B e Serpins, é desclassificado da rede ferroviária nacional e passará a ser gerido pela Metro-Mondego, S. A.
 
-3 - Os processos de expropriação necessários à implementação do sistema Metrobus que sejam assegurados pela IP, S. A., bem como os processos que findarem após o momento referido no n.º 1, são objeto de comunicação escrita à Metro-Mondego, S. A., com envio dos respetivos elementos comprovativos.
+3 - Os bens de domínio público ferroviário sob gestão da Rede Ferroviária Nacional - REFER, E. P., não contemplados nos autos de entrega referidos no n.º 1 e que sejam incluídos no ramal da Lousã transitam por despacho conjunto dos ministros que detenham a tutela financeira e a tutela sectorial para os domínios privativos das empresas referidas nesse número.
 
-4 - A Metro-Mondego, S. A., pode celebrar autos de transferência dos bens referidos no n.º 1, que não sejam necessários à exploração do sistema Metrobus, com as autarquias em cujo território se encontram.
+4 - É retirado da relação das linhas e ramais mencionada no n.º 1 do artigo 2.º dos estatutos da CP - Caminhos de Ferro Portugueses, E. P., o troço indicado no n.º 2, podendo esta empresa continuar a utilizar o troço entre Coimbra-A e Coimbra-B até que a implementação do sistema objecto da concessão o inviabilize.
 
-5 - A IP, S. A., procede, na data referida no n.º 1, à atualização do cadastro dos bens e direitos do domínio público do Estado sob sua gestão, dando de tanto conhecimento ao IMT, I. P., e à Direção-Geral do Tesouro e Finanças nos termos das disposições legais aplicáveis.
+5 - Na estação de Coimbra-B deve a Rede Ferroviária Nacional - REFER, E. P., assegurar a necessária intermodalidade com o sistema objecto da concessão.
 
-6 - A CP - Comboios de Portugal, E. P. E., pode continuar a utilizar o troço entre Coimbra-A e Coimbra-B até que a implementação do sistema Metrobus o inviabilize.
-
-7 - Na estação de Coimbra-B deve a IP, S. A., assegurar a necessária intermodalidade com o sistema Metrobus.
-
-8 - Fora dos casos previstos no artigo 6.º, a transferência da responsabilidade da IP, S. A., para a Metro-Mondego, S. A., pelas obras em bens a integrar no objeto da concessão ocorre no momento da respetiva receção provisória, sem prejuízo de acordo das referidas entidades em sentido diverso.
-
-9 - O Estado assegura à IP, S. A., a adequada compensação pelos bens integrados no objeto da concessão, sendo o valor desta compensação fixado por despacho dos membros do Governo responsáveis pelas áreas das finanças e dos transportes.
-
-10 - O Estado, a Metro-Mondego, S. A., a IP, S. A., e os municípios podem acordar entre si, mediante contratos a celebrar, individual ou conjuntamente, nos termos da lei, a afetação ao sistema Metrobus de outros bens não previstos no artigo 6.º ou nos números anteriores, bem como o destino a conferir a bens que ao mesmo não se revelem necessários, fixando as condições financeiras a observar para o efeito.
+6 - O Estado assegura à Rede Ferroviária Nacional - REFER, E. P., a adequada compensação pelas infra-estruturas transferidas para a Metro-Mondego, S. A., sendo o valor desta compensação fixado por despacho conjunto dos ministros da tutela financeira e da tutela sectorial.
 
 Artigo 9.º
 
@@ -151,3 +137,5 @@ ANEXO I
 (a que se refere o artigo 1.º)
 
 Bases da concessão do sistema de metro ligeiro de superfície do Mondego
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07

@@ -10,7 +10,7 @@
 
 [Base III — Regime da concessão](base-iii.md)
 
-[Base IV — Prazo da concessão](base-iv.md)
+[Base IV — Prazos da concessão e subconcessão](base-iv.md)
 
 [Base V — Características gerais do sistema](base-v.md)
 
@@ -26,7 +26,7 @@
 
 [Base IX — Regime tarifário](base-ix.md)
 
-[Base X — Indemnizações compensatórias pelo serviço público](base-x.md)
+[Base X — Compensações pela obrigação da prestação de serviço público](base-x.md)
 
 #### Secção IV — Relações com o concedente
 
@@ -60,7 +60,7 @@
 
 [Base XXIII — Prémios](base-xxiii.md)
 
-[Base XXIV — Aprovação do contrato](base-xxiv.md)
+[Base XXIV — Aprovação e alteração dos contratos de subconcessão](base-xxiv.md)
 
 #### Secção VII — Sanções
 

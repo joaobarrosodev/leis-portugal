@@ -1,5 +1,7 @@
 ###### Base XVII — Natureza e estrutura do concurso
 
-1 - Os concursos referidos na base anterior são lançados pela concessionária e correm na sua dependência; compete por isso à concessionária realizar todos os actos relativos à condução e organização dos concursos tais como a elaboração dos respectivos anúncios, programas de concurso e cadernos de encargos, bem como decidir sobre a qualificação ou admissão de concorrentes, sobre a selecção de concorrentes para a fase de negociação, se a ela houver lugar, e sobre a adjudicação final das propostas.
+1 - Os concursos referidos na base anterior são lançados pela concessionária.
 
-2 - Os anúncios, programas de concurso, cadernos de encargos, selecção de concorrentes para a fase de negociação e a adjudicação final das propostas carecem, todavia, como requisito de eficácia, de homologação conjunta por parte dos Ministros das Finanças e do Equipamento Social.
+2 - Sem prejuízo da aplicabilidade, com as necessárias adaptações, do regime previsto no Decreto-Lei n.º 86/2003, de 26 de Abril, compete à concessionária realizar as operações inerentes à realização dos concursos a que se refere a base anterior, designadamente elaborar os instrumentos relativos ao lançamento dos concursos e decidir sobre os recursos administrativos apresentados no âmbito do concurso e sobre os relatórios de avaliação e hierarquização elaborados pela comissão de avaliação das propostas, bem como decidir sobre a adjudicação das subconcessões depois de obtidos os correspondentes despachos ministeriais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07

@@ -1,6 +1,6 @@
 ###### Base II — Actividades da concessionária
 
-1 - A concessionária tem como objecto e actividade principal a realização das prestações inerentes à concessão, ou seja, a concepção, projecto, realização das obras de construção, fornecimento e montagem do material circulante e dos demais equipamentos que constituem o sistema de metro e a sua exploração.
+1 - A concessionária tem como objecto e actividade principal a realização das prestações inerentes à concessão, ou seja, a concepção, projecto, realização das obras de construção, fornecimento, montagem e manutenção do material circulante e dos demais equipamentos que constituem o sistema objecto da concessão e sua exploração.
 
 2 - A concessionária pode ainda exercer as seguintes actividades autónomas:
 
@@ -14,4 +14,6 @@ d) Transferência de tecnologia e de know-how.
 
 3 - As actividades autónomas referidas no n.º 2 são acessórias do objecto da concessão e destinam-se a assegurar os fins sociais do sistema de transporte concessionado e o equilíbrio comercial da sua exploração.
 
-4 - A concessionária pode, para o desenvolvimento das actividades autónomas referidas nesta base, ou outras, criar empresas total ou parcialmente por si detidas, ou tomar participações no capital de outras empresas, mediante autorização prévia dos Ministros das Finanças e do Equipamento Social.
+4 - A concessionária pode, para o desenvolvimento das actividades autónomas referidas nesta base, ou outras, criar empresas total ou parcialmente por si detidas, ou tomar participações no capital de outras empresas, mediante autorização prévia dos ministros que detenham a tutela financeira e a tutela sectorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07
