@@ -1,0 +1,5 @@
+###### Artigo 14.º
+
+As declarações basear-se-ão num exame dos sistemas de gestão e de controlo, das constatações dos controlos já efectuados e, se necessário, de um controlo complementar por amostragem de transacções, bem como do relatório final elaborado em conformidade com o n.o 4 do artigo F do anexo II do Regulamento (CE) n.o 1164/94. A pessoa ou serviço que emite a declaração efectuará as verificações necessárias para obter uma garantia suficiente de que a declaração certificada de despesas é correcta, de que as transacções correspondentes são legais e regulares e de que o projecto foi realizado em conformidade com as condições da decisão de concessão de apoio e os objectivos fixados para o projecto.
+
+As declarações serão estabelecidas com base num modelo indicativo constante do anexo III e serão acompanhadas de um relatório que conterá todas as informações pertinentes para justificar a declaração, incluindo um resumo das conclusões de todos os controlos realizados pelos organismos nacionais e comunitários de que o declarante tenha tido conhecimento.
