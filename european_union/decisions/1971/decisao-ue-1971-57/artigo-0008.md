@@ -1,0 +1,3 @@
+###### Artigo 8.º
+
+O Director-Geral manterá o [►M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31984D0339:PT:NOT) Conselho Científico do CCI ◄ regularmente informado da gestão do Centro Comum de Investigação, nomeadamente no que diz respeito aos principais contratos ou transacções celebrados, à acção conduzida em matéria de gestão do pessoal; à fixação do programa detalhado do Centro e às alterações importantes introduzidas nos programa previamente estabelecidos. Com base nestas informações, o[►M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31984D0339:PT:NOT) Conselho Científico do CCI ◄ pode formular pareceres destinados ao Director-Geral.
