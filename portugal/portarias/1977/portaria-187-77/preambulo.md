@@ -56,6 +56,20 @@ t) Um representante dos agentes de navegação;
 
 u) Um representante dos agentes transitários.
 
+v) Um representante da Cosec - Companhia de Seguro de Créditos, E. P.
+
+> Aditado pelo/a [Portaria n.º 559/77](https://diariodarepublica.pt/dr/detalhe/portaria/559-1977-286343), publicado em 1977-09-08.
+
+v) Um representante do Sindicato dos Ajudantes e Praticantes de Despachante Oficial, Despachantes Privativos e Agentes Aduaneiros;
+
+w) Um representante da Câmara dos Despachantes Oficiais.
+
+> Aditado pelo/a [Portaria n.º 795/77](https://diariodarepublica.pt/dr/detalhe/portaria/795-1977-276635), publicado em 1977-12-30.
+
+v) Um representante dos bancos de poupança e investimento.
+
+> Aditado pelo/a [Portaria n.º 318/80](https://diariodarepublica.pt/dr/detalhe/portaria/318-1980-473094), publicado em 1980-06-06.
+
 3.º O Conselho terá as seguintes funções genéricas de carácter consultivo:
 
 a) Emitir parecer sobre os assuntos de comércio externo que forem submetidos à sua apreciação pelo Governo ou por qualquer dos seus vogais;
