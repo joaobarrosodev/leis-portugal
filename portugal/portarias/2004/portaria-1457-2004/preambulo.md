@@ -8,7 +8,9 @@ Cumpridos os preceitos legais, com fundamento no disposto no n.º 3 do artigo 16
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Turismo, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de seis anos, a concessão da zona de caça turística da Zangarilha (processo n.º 945-DGRF), abrangendo vários prédios rústicos sitos na freguesia e município de Portel, com a área de 291 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça turística da Zangarilha (processo n.º 945-DGRF), abrangendo vários prédios rústicos sitos na freguesia e município de Portel, com a área de 291 ha.
+
+> Alterado pelo/a [Portaria n.º 90/2005](https://diariodarepublica.pt/dr/detalhe/portaria/90-2005-623599), publicado em 2005-01-25.
 
 2.º A presente renovação é condicionada à apresentação de comprovativo da habilitação da entidade requerente para gerir zonas de caça turísticas no prazo de seis meses após a publicação da presente portaria.
 
