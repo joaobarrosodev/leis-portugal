@@ -10,4 +10,16 @@ a) Todas as recompensas em que os interessados sejam nominalmente designados, co
 
 b) As penas impostas por sentenças transitadas em julgado;
 
-c) As penas disciplinares, ainda que abrangidas pelo disposto no artigo 157.º deste Regulamento.
+c) As penas disciplinares ainda que abrangidas pelo disposto no artigo 157.º deste Regulamento, com as excepções previstas no n.º 4.
+
+4 - As penas aplicadas aos militares até ao dia do juramento de bandeira só serão averbadas nos respectivos registos e só produzem efeitos futuros no caso de serem penas:
+
+a) De prisão disciplinar agravada;
+
+b) De prisão disciplinar;
+
+c) De detenção ou proibição de saída quando superior a 5 dias, aplicados de uma só vez;
+
+d) De detenção ou proibição de saída quando ao militar tenha sido aplicada anteriormente qualquer das penas referidas nas alíneas a), b) e c) anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 434-I/82 - Diário da República n.º 251/1982, 2º Suplemento, Série I de 1982-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/434-i-1982-243481), em vigor a partir de 1982-12-28
