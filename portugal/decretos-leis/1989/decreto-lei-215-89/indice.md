@@ -116,7 +116,7 @@
 
 [Artigo 34.º — Mais-valias de acções](anexo/artigo-0034.md)
 
-[Artigo 35.º — Transformação de sociedades por quotas em sociedades anónimas](anexo/artigo-0035.md)
+[Artigo 35.º — Transformação de sociedades por quotas em sociedades anónimas e ofertas públicas de aquisição de acções](anexo/artigo-0035.md)
 
 [Artigo 36.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0036.md)
 
@@ -144,9 +144,9 @@
 
 [Artigo 44.º — Deficientes](anexo/artigo-0044.md)
 
-[Artigo 45.º — Propriedade artística e literária](anexo/artigo-0045.md)
+[Artigo 45.º — Propriedade intelectual](anexo/artigo-0045.md)
 
-[Artigo 46.º — Acordos de cooperação](anexo/artigo-0046.md)
+[Artigo 46.º — Acordos e relações de cooperação](anexo/artigo-0046.md)
 
 [Artigo 47.º — Estabelecimentos de ensino particular](anexo/artigo-0047.md)
 

@@ -4,8 +4,10 @@
 
 2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependente deficientes, bem como a totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
 
-3 - Às contas cujos titulares sejam deficientes é aplicável o regime fiscal da «conta poupança-reformados».
+3 - Os deficientes poderão possuir uma conta de depósito bancário a qual se aplicará o regime jurídico e fiscal da «Conta poupança-reformados».
 
 4 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 65/90 - Diário da República n.º 298/1990, Suplemento n.º 3, Série I de 1990-12-28](https://diariodarepublica.pt/dr/detalhe/lei/65-1990-469072), em vigor a partir de 1991-01-02
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31
