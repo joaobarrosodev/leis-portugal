@@ -54,7 +54,9 @@ a) Valor militar;
 
 b) Cruz de guerra.
 
-11.º Enquanto estiver em vigor para as praças da Armada a equiparação do curso de especialização em fuzileiro especial ao curso do 1.º grau, a promoção das praças ultramarinas do quadro da classe de fuzileiros do C. D. M. G. não depende de qualquer outro curso, até ao posto de cabo, inclusive.
+11.º Para as praças ultramarinas do quadro da classe de fuzileiros do C. D. M. G., a especialização em fuzileiro especial, realizada nas condições estabelecidas no n.º 6.º, é equiparada ao curso do 1.º grau, pelo que a promoção daquelas praças até ao posto de cabo, inclusive, não depende de qualquer outro curso.
+
+> Alterado pelo/a [Portaria n.º 660/73](https://diariodarepublica.pt/dr/detalhe/portaria/660-1973-413025), publicado em 1973-10-03.
 
 12.º Os vencimentos e outros abonos devidos às praças ultramarinas do quadro da classe de fuzileiros do C. D. M. G. são os estabelecidos no [Decreto-Lei n.º 44864](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44864-1963-193229), de 26 de Janeiro de 1963, e, nos termos do artigo 12.º do [Decreto n.º 45008](https://diariodarepublica.pt/dr/detalhe/decreto/45008-1963-628304), de 1 de Maio de 1963, constituem encargo do orçamento privativo do C. D. M. G. No entanto, aquelas praças que, noutra qualidade, prestavam serviço no C. D. M. G. ou na Repartição Provincial dos Serviços de Marinha mantêm os vencimentos que vinham percebendo até atingirem posto ou período de readmissão que lhes dê direito a vencimento superior.
 
