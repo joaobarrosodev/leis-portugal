@@ -6,4 +6,8 @@
 
 3 - Quando exista legislação especial que determine a aprovação por decreto-lei de plano sectorial, deve a respectiva alteração e suspensão revestir a mesma forma.
 
-4 - As normas provisórias estabelecidas ao abrigo do Decreto-Lei n.º 69/90, de 2 de Março, mantêm-se pelo prazo nelas previsto.
+4 - Aos planos municipais de ordenamento do território em elaboração à data da entrada em vigor do presente diploma aplica-se o disposto no artigo 8.º do Decreto-Lei n.º 69/90, de 2 de Março, desde que as normas provisórias sejam estabelecidas até ao dia 31 de Maio de 2000.
+
+5 - As normas provisórias estabelecidas ao abrigo do Decreto-Lei n.º 69/90, de 2 de Março, mantêm-se pelo prazo nelas previsto.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 53/2000 - Diário da República n.º 83/2000, Série I-A de 2000-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2000-494840), em vigor a partir de 2000-04-12

@@ -391,3 +391,5 @@
 [Artigo 159.º — Norma revogatória](artigo-0159.md)
 
 [Artigo 160.º — Entrada em vigor](artigo-0160.md)
+
+[Assinatura](assinatura.md)
