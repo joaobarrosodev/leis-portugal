@@ -70,10 +70,14 @@ C é a taxa de concentração (isto é, 1 = 100 g/100 g, 0,001 = 1000 mg/kg).
 
 Trata-se de uma equação geral relativa à fidelidade considerada independente da substância analisada ou da matriz e dependente apenas da concentração no caso da maior parte dos métodos de análise de rotina.
 
-4.4 - Cálculo da taxa de recuperação - o resultado analítico é registado, corrigido ou não com o valor da taxa de recuperação. O modo de registo e a taxa de recuperação devem ser indicados.
+44.4 - Cálculo da taxa de recuperação e registo dos resultados. - O resultado analítico é registado corrigido ou não com o valor da taxa de recuperação. O modo de registo e a taxa de recuperação devem ser indicados. O resultado analítico corrigido em função da taxa de recuperação é utilizado para verificar a conformidade (v. n.os 5.2.2, 5.4.2, 5.5.1.2 e 5.5.2.3 deste artigo).
+
+O resultado analítico deve ser registado como x +/- U, em que x é o resultado analítico e U é a incerteza expandida da medição, utilizando um factor de cobertura de K = 2 com um nível de confiança de aproximadamente 95%.
 
 4.5 - Normas de qualidade aplicáveis aos laboratórios - os laboratórios devem obedecer às disposições do Decreto-Lei n.º 132/2000.
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880) Com as alterações produzidas pelo Decreto-Lei n.º 72-I/2003, no quadro constante do n.º 4.3 do presente anexo, a amplitude de concentração «0,01-0,5 (mi)g/kg» relativa à recuperação aflatoxina M(índice 1) deve ser substituída por «0,01-0,05 (mi)g/kg.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2004 - Diário da República n.º 130/2004, Série I-A de 2004-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2004-281205), em vigor a partir de 2004-06-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880), em vigor a partir de 2003-04-15

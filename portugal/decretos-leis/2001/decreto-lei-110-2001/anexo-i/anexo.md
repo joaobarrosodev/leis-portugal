@@ -74,7 +74,7 @@ Cada sublote deve ser objecto de uma amostragem separada;
 
 Número de tomas elementares - 100. No caso dos lotes <15 t, o número de tomas elementares a colher depende da massa do lote, com um mínimo de 10 e um máximo de 100 (v. n.º 4.3);
 
-Massa de amostra global = 30 kg, grosseiramente misturada, a dividir em três subamostras iguais de 10 kg antes de triturar (esta divisão em três subamostras não é necessária no caso dos amendoins, dos frutos de casca rija e dos frutos secos destinados a ser submetidos a um tratamento de triagem ou a outros tratamentos físicos e no caso de se dispor de equipamento que permita homogeneizar uma amostra de 30 kg). As amostras globais (menor que) 10 kg não devem ser subdivididas em subamostras. No caso das especiarias, a massa da amostra global não excederá 10 kg, pelo que não é necessária a divisão em subamostras.
+Massa da amostra global igual a 30 kg, grosseiramente misturada, a dividir em três subamostras iguais de 10 kg antes de triturar (esta divisão em três subamostras não é necessária no caso dos amendoins, dos frutos de casca rija, dos frutos secos e do milho destinados a ser submetidos a um tratamento de triagem ou a outros tratamentos físicos e no caso de se dispor de equipamento que permita homogeneizar uma amostra de 30 kg). As amostras globais menores que 10 kg não devem ser subdivididas em subamostras. No caso das especiarias, a massa da amostra global não excederá 10 kg, pelo que não é necessária a divisão em subamostras.
 
 Amostra para laboratório - uma subamostra de 10 kg (cada subamostra deve ser finamente triturada separadamente e cuidadosamente misturada a fim de garantir uma homogeneização completa em conformidade com as disposições do anexo II);
 
@@ -82,23 +82,23 @@ Nos casos em que não seja possível aplicar o método de colheita atrás descri
 
 5.2.2 - Aceitação de um lote ou sublote:
 
-Para os amendoins, os frutos de casca rija e os frutos secos destinados a serem submetidos a um tratamento de triagem ou a outros tratamentos físicos e as especiarias:
+Para os amendoins, os frutos de casca rija, os frutos secos e o milho destinados a serem submetidos a um tratamento de triagem ou a outros tratamentos físicos e para as especiarias:
 
-Aceitação se a amostra global ou a média das subamostras respeitarem o limite máximo;
+Aceitação, se a amostra global ou a média das subamostras respeitar o limite máximo, tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se a amostra global ou a média das subamostras excederem o limite máximo;
+Rejeição, se a amostra global ou a média das subamostras exceder o limite máximo, com um grau de confiança elevado, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
-Para os amendoins, para os frutos de casca rija, para os frutos secos e para os cereais destinados ao consumo humano directo:
+Para os amendoins, os frutos de casca rija, os frutos secos e os cereais destinados ao consumo humano directo, bem como para os cereais, com excepção do milho, destinados a serem submetidos a um tratamento de triagem ou a outros tratamentos físicos:
 
-Aceitação se nenhuma das subamostras exceder o limite máximo;
+Aceitação, se nenhuma das subamostras respeitar o limite máximo, tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se uma ou várias subamostras excederem o limite máximo;
+Rejeição, se uma ou várias das subamostras exceder o limite máximo, com um grau de confiança elevado, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
-No caso de uma amostra global <10 kg:
+No caso de uma amostra global inferior a 10 kg:
 
-Aceitação se a amostra global respeitar o limite máximo;
+Aceitação, se a amostra global respeitar o limite máximo tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se a amostra global exceder o limite máximo.
+Rejeição, se a amostra global exceder o limite máximo, com um grau de confiança elevado, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
 5.3 - Frutos de casca rija, com excepção dos amendoins, dos pistácios e das castanhas do Brasil, frutos secos, com excepção dos figos secos, e cereais (lotes <50 t):
 
@@ -130,9 +130,9 @@ Massa de amostra global - mínimo de 0,5 kg ou litros;
 
 5.4.2 - Aceitação de um lote ou sublote:
 
-Aceitação se a amostra global respeitar o limite máximo;
+Aceitação, se a amostra global respeitar o limite máximo, tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se a amostra global exceder o limite máximo.
+Rejeição, se a amostra global exceder o limite máximo, com um grau de confiança elevado, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
 5.5 - Produtos derivados e géneros alimentícios compostos de diversos ingredientes:
 
@@ -148,9 +148,9 @@ Para os outros produtos lácteos é aplicado um método de colheita equivalente;
 
 5.5.1.2 - Aceitação de um lote ou sublote:
 
-Aceitação se a amostra global respeitar o limite máximo;
+Aceitação, se a amostra global respeitar o limite máximo, tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se a amostra global exceder o limite máximo;
+Rejeição, se a amostra global exceder o limite máximo, com um grau de confiança elevado tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
 5.5.2 - Outros produtos derivados que apresentem partículas muito finas, tais como farinha, pasta de figos e pasta de amendoins (distribuição homogénea da contaminação pelas aflatoxinas):
 
@@ -170,9 +170,9 @@ Cada sublote deve ser objecto de uma amostragem separada;
 
 5.5.2.3 - Aceitação de um lote ou sublote:
 
-Aceitação se a amostra global respeitar o limite máximo;
+Aceitação, se a amostra global respeitar o limite máximo, tendo em conta a incerteza de medição e a correcção em função da recuperação;
 
-Rejeição se a amostra global exceder o limite máximo.
+Rejeição, se a amostra global exceder o limite máximo, com um grau de confiança elevado, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
 5.6 - Outros produtos que apresentem partículas relativamente grosseiras (distribuição heterogénea da contaminação pelas aflatoxinas) - método de colheita e aceitação em conformidade com o disposto nos n.os 5.2 e 5.3 deste anexo para produtos agrícolas não transformados.
 
@@ -181,5 +181,7 @@ Rejeição se a amostra global exceder o limite máximo.
 Sempre que possível, a colheita de amostras de géneros alimentícios a aplicar na venda a retalho deverá ser feita em conformidade com as disposições de amostragem acima mencionadas. Quando tal não for possível, pode recorrer-se a outros métodos eficazes de colheita de amostras, desde que garantam uma representatividade suficiente do lote amostrado.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880) Com as alterações produzidas pelo Decreto-Lei n.º 72-I/2003, ao quadro n.º 2 do n.º 5.2 do presente anexo, é aditado o produto «especiarias».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2004 - Diário da República n.º 130/2004, Série I-A de 2004-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2004-281205), em vigor a partir de 2004-06-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880), em vigor a partir de 2003-04-15
