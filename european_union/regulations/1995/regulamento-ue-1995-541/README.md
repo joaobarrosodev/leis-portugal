@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-03-11 | Regulamento (CE) nº 541/95 da Comissão, de 10 de Março de 1995 |
+| 2003-10-01 | leis-portugal (ato por identificar) |
