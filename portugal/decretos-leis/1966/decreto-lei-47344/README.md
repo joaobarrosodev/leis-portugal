@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 47344
+
+Aprova o Código Civil e regula a sua aplicação - Revoga, a partir da data da entrada em vigor do novo Código Civil,
+
+- Identificador: `pt:dre:477358:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1966/decreto-lei-47344.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1966-11-25 | Decreto-Lei n.º 47344 |

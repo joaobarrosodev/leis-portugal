@@ -1,0 +1,3 @@
+###### Artigo 1302.º — (Objecto do direito de propriedade)
+
+Só as coisas corpóreas, móveis ou imóveis, podem ser objecto do direito de propriedade regulado neste código.
