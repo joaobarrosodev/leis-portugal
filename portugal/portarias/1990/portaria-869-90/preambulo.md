@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominada «Herdade de Matraque» e outras, situadas na freguesia e concelho de Portel, com uma área de 1237,28 ha.
 
-2.º Nesta área, até ao dia 31 de Maio de 2000, é concessionada ao Clube de Caça e Pesca de Matraque (registo na Direcção-Geral das Florestas n.º 4.710.90) a exploração de uma zona de caça associativa (processo n.º 372 da Direcção-Geral das Florestas).
+2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada ao Clube de Caça e Pesca de Matraque (registo na Direcção-Geral das Florestas n.º 4.710.90) a exploração de uma zona de caça associativa (processo n.º 372 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 433/92](https://diariodarepublica.pt/dr/detalhe/portaria/433-1992-515975), publicado em 1992-05-26.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os associados do Clube de Caça e Pesca de Matraque, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
