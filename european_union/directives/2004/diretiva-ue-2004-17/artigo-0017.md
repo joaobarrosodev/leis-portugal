@@ -8,21 +8,13 @@ Sempre que a entidade adjudicante preveja prémios ou pagamentos a candidatos ou
 
 3. Nos acordos-quadro e nos sistemas de aquisição dinâmicos, o valor estimado a tomar em consideração é o valor máximo estimado, sem IVA, de todos os contratos previstos durante toda a vigência do acordo-quadro ou do sistema.
 
-4. Para efeitos da aplicação do artigo 16.o, as entidades adjudicantes incluem no valor estimado dos contratos de empreitada de obras o custo da obra e o valor de todos os fornecimentos ou serviços necessários à execução da obra e postos à disposição do empreiteiro por aquelas entidades.
+4. Para efeitos da aplicação do artigo 16.º, as entidades adjudicantes incluem no valor estimado dos contratos de empreitada de obras o custo da obra e o valor de todos os fornecimentos ou serviços necessários à execução da obra e postos à disposição do empreiteiro por aquelas entidades.
 
 5. O valor dos fornecimentos ou serviços que não sejam necessários à execução de um contrato de empreitada de obras específico não pode ser acrescentado ao valor desse contrato se tal tiver como resultado a exclusão desses fornecimentos ou serviços do âmbito da presente directiva.
 
-6. a) Sempre que uma obra prevista ou um projecto de aquisição de serviços possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes.
+a) Sempre que uma obra prevista ou um projecto de aquisição de serviços possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes.
 
-Sempre que o valor cumulado dos lotes seja igual ou superior ao limiar estabelecido no artigo 16.o, a presente directiva aplica-se à adjudicação de cada lote.
-
-Contudo, as entidades adjudicantes podem derrogar esta aplicação para lotes cujo valor estimado, sem IVA, seja inferior a 80000 EUR no caso dos serviços, e a um milhão EUR, no caso de contratos das empreitada de obras, desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes.
-
-b) Sempre que uma proposta para a aquisição de fornecimentos similares possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes para a aplicação do artigo 16.o
-
-Sempre que o valor cumulado dos lotes seja igual ou superior ao limiar estabelecido no artigo 16.o, a presente directiva aplica-se à adjudicação de cada lote.
-
-Contudo, as entidades adjudicantes podem derrogar esta aplicação para lotes cujo valor estimado, sem IVA, seja inferior a 80000 EUR, desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes.
+b) Sempre que uma proposta para a aquisição de fornecimentos similares possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes para a aplicação do artigo 16.º
 
 7. No caso de contratos de fornecimento ou de serviços que tenham carácter regular ou que se destinem a ser renovados durante um determinado período, o valor estimado do contrato deve ser calculado com base:
 

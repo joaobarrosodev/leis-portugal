@@ -2,19 +2,29 @@
 
 [preambulo](preambulo.md)
 
-## TÍTULO I — DISPOSIÇÕES GERAIS APLICÁVEIS AOS CONTRATOS E AOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO
+## TÍTULO I
 
-### CAPÍTULO I — Termos de base
+### DISPOSIÇÕES GERAIS APLICÁVEIS AOS CONTRATOS E AOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO
+
+## CAPÍTULO I
+
+### Termos de base
 
 [Artigo 1.º — Definições](artigo-0001.md)
 
-### CAPÍTULO II — Definição das entidades e actividades abrangidas
+## CAPÍTULO II
 
-#### Secção 1 — Entidades
+### Definição das entidades e actividades abrangidas
+
+## Secção 1
+
+### Entidades
 
 [Artigo 2.º — Entidades adjudicantes](artigo-0002.md)
 
-#### Secção 2 — Actividades
+## Secção 2
+
+### Actividades
 
 [Artigo 3.º — Gás, combustível para aquecimento e electricidade](artigo-0003.md)
 
@@ -30,13 +40,19 @@
 
 [Artigo 9.º — Contratos que abrangem várias actividades](artigo-0009.md)
 
-### CAPÍTULO III — Princípios gerais
+## CAPÍTULO III
+
+### Princípios gerais
 
 [Artigo 10.º — Princípios de adjudicação dos contratos](artigo-0010.md)
 
-## TÍTULO II — DISPOSIÇÕES APLICÁVEIS AOS CONTRATOS
+## TÍTULO II
 
-### CAPÍTULO I — Disposições gerais
+### DISPOSIÇÕES APLICÁVEIS AOS CONTRATOS
+
+## CAPÍTULO I
+
+### Disposições gerais
 
 [Artigo 11.º — Operadores económicos](artigo-0011.md)
 
@@ -48,21 +64,33 @@
 
 [Artigo 15.º — Sistemas de aquisição dinâmicos](artigo-0015.md)
 
-### CAPÍTULO II — Limiares e exclusões
+## CAPÍTULO II
 
-#### Secção 1 — Limiares
+### Limiares e exclusões
+
+## Secção 1
+
+### Limiares
 
 [Artigo 16.º — Montantes dos limiares dos contratos](artigo-0016.md)
 
 [Artigo 17.º — Métodos de cálculo do valor estimado dos contratos, dos acordos-quadro e dos sistemas de aquisição dinâmicos](artigo-0017.md)
 
-[Secção 2 — Contratos e concessões e contratos sujeitos a regime especial](seccao-2.md)
+## Secção 2
+
+### Contratos e concessões e contratos sujeitos a regime especial
+
+## SUBSECÇÃO 1
 
 [Artigo 18.º — Concessões de obras ou de serviços](artigo-0018.md)
 
+## SUBSECÇÃO 2
+
+### Exclusões aplicáveis a todas as entidades adjudicantes e a todos os tipos de contratos
+
 [Artigo 19.º — Contratos celebrados para efeitos de revenda ou locação a terceiros](artigo-0019.md)
 
-[Artigo 20.º](artigo-0020.md)
+[Artigo 20.º — Contratos celebrados com fins que não correspondam à prossecução de uma actividade abrangida ou à prossecução em países terceiros de uma actividade abrangida](artigo-0020.md)
 
 [Artigo 21.º — Contratos secretos ou que exigem medidas de segurança especiais](artigo-0021.md)
 
@@ -70,11 +98,23 @@
 
 [Artigo 23.º — Contratos adjudicados a uma empresa associada, a uma empresa comum ou a uma entidade adjudicante que integre uma empresa comum](artigo-0023.md)
 
+## SUBSECÇÃO 3
+
+### Exclusões aplicáveis a todas as entidades adjudicantes, mas apenas aos contratos de serviços
+
 [Artigo 24.º — Contratos relativos a certos serviços excluídos do âmbito de aplicação da presente directiva](artigo-0024.md)
 
 [Artigo 25.º — Contratos de serviços adjudicados com base num direito exclusivo](artigo-0025.md)
 
-[Artigo 26.º](artigo-0026.md)
+## SUBSECÇÃO 4
+
+### Exclusões unicamente aplicáveis a certas entidades adjudicantes
+
+[Artigo 26.º — Contratos adjudicados por certas entidades adjudicantes para aquisição de água e para fornecimento de energia ou de combustíveis destinados à produção de energia](artigo-0026.md)
+
+## SUBSECÇÃO 5
+
+### Contratos sujeitos a regime especial, disposições relativas às centrais de compras e ao procedimento geral em caso de exposição directa à concorrência
 
 [Artigo 27.º — Contratos sujeitos a regime especial](artigo-0027.md)
 
@@ -84,7 +124,9 @@
 
 [Artigo 30.º — Procedimento para determinar se uma determinada actividade está directamente exposta à concorrência](artigo-0030.md)
 
-### CAPÍTULO III — Regras aplicáveis aos contratos de serviços
+## CAPÍTULO III
+
+### Regras aplicáveis aos contratos de serviços
 
 [Artigo 31.º — Contratos de serviços enumerados no anexo XVII A](artigo-0031.md)
 
@@ -92,7 +134,9 @@
 
 [Artigo 33.º — Contratos mistos que incluam serviços enumerados no anexo XVII A e serviços enumerados no anexo XVII B](artigo-0033.md)
 
-### CAPÍTULO IV — Regras específicas relativas ao caderno de encargos e aos documentos do contrato
+## CAPÍTULO IV
+
+### Regras específicas relativas ao caderno de encargos e aos documentos do contrato
 
 [Artigo 34.º — Especificações técnicas](artigo-0034.md)
 
@@ -106,13 +150,19 @@
 
 [Artigo 39.º — Obrigações relativas à fiscalidade, à protecção do ambiente e às disposições em matéria de protecção e condições de trabalho](artigo-0039.md)
 
-### CAPÍTULO V — Procedimentos
+## CAPÍTULO V
+
+### Procedimentos
 
 [Artigo 40.º — Utilização de concursos públicos, concursos limitados e procedimentos por negociação](artigo-0040.md)
 
-### CAPÍTULO VI — Regras de publicidade e de transparência
+## CAPÍTULO VI
 
-#### Secção 1 — Publicação dos anúncios
+### Regras de publicidade e de transparência
+
+## Secção 1
+
+### Publicação dos anúncios
 
 [Artigo 41.º — Anúncios periódicos indicativos e anúncios relativos à existência de um sistema de qualificação](artigo-0041.md)
 
@@ -122,7 +172,9 @@
 
 [Artigo 44.º — Redacção e modalidades de publicação dos anúncios](artigo-0044.md)
 
-#### Secção 2 — Prazos
+## Secção 2
+
+### Prazos
 
 [Artigo 45.º — Prazos de recepção dos pedidos de participação e de recepção das propostas](artigo-0045.md)
 
@@ -130,7 +182,9 @@
 
 [Artigo 47.º — Convites para apresentação de propostas ou para negociação](artigo-0047.md)
 
-#### Secção 3 — Comunicações e informações
+## Secção 3
+
+### Comunicações e informações
 
 [Artigo 48.º — Regras aplicáveis às comunicações](artigo-0048.md)
 
@@ -138,11 +192,15 @@
 
 [Artigo 50.º — Informações a conservar sobre as adjudicações](artigo-0050.md)
 
-### CAPÍTULO VII — Desenrolar do processo
+## CAPÍTULO VII
+
+### Desenrolar do processo
 
 [Artigo 51.º — Disposições gerais](artigo-0051.md)
 
-#### Secção 1 — Qualificação e selecção qualitativa
+## Secção 1
+
+### Qualificação e selecção qualitativa
 
 [Artigo 52.º — Reconhecimento mútuo em matéria de condições administrativas, técnicas ou financeiras, bem como relativamente a certificados, testes e justificações](artigo-0052.md)
 
@@ -150,7 +208,9 @@
 
 [Artigo 54.º — Critérios de selecção qualitativa](artigo-0054.md)
 
-#### Secção 2 — Adjudicação do contrato
+## Secção 2
+
+### Adjudicação do contrato
 
 [Artigo 55.º — Critérios de adjudicação](artigo-0055.md)
 
@@ -158,13 +218,17 @@
 
 [Artigo 57.º — Propostas anormalmente baixas](artigo-0057.md)
 
-#### Secção 3 — Propostas que englobam produtos originários de países terceiros e relações com esses países
+## Secção 3
+
+### Propostas que englobam produtos originários de países terceiros e relações com esses países
 
 [Artigo 58.º — Propostas que englobam produtos originários de países terceiros](artigo-0058.md)
 
 [Artigo 59.º — Relações com os países terceiros em matéria de contratos de empreitada de obras, de fornecimento e de serviços](artigo-0059.md)
 
-## TÍTULO III — REGRAS APLICÁVEIS AOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO NO DOMÍNIO DOS SERVIÇOS
+## TÍTULO III
+
+### REGRAS APLICÁVEIS AOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO NO DOMÍNIO DOS SERVIÇOS
 
 [Artigo 60.º — Disposição geral](artigo-0060.md)
 
@@ -180,7 +244,9 @@
 
 [Artigo 66.º — Decisões do júri](artigo-0066.md)
 
-## TÍTULO IV — OBRIGAÇÕES ESTATÍSTICAS, COMPETÊNCIA DE EXECUÇÃO E DISPOSIÇÕES FINAIS
+## TÍTULO IV
+
+### OBRIGAÇÕES ESTATÍSTICAS, COMPETÊNCIA DE EXECUÇÃO E DISPOSIÇÕES FINAIS
 
 [Artigo 67.º — Obrigações estatísticas](artigo-0067.md)
 
@@ -200,62 +266,552 @@
 
 [Artigo 75.º — Destinatários](artigo-0075.md)
 
-[ANEXO I — ENTIDADES ADJUDICANTES NOS SECTORES DO TRANSPORTE OU DISTRIBUIÇÃO DE GÁS OU DE COMBUSTÍVEL PARA AQUECIMENTO](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — ENTIDADES ADJUDICANTES NOS SECTORES DA PRODUÇÃO, TRANSPORTE OU DISTRIBUIÇÃO DE ELECTRICIDADE](anexo-ii/anexo.md)
+### ENTIDADES ADJUDICANTES NOS SECTORES DO TRANSPORTE OU DISTRIBUIÇÃO DE GÁS OU DE COMBUSTÍVEL PARA AQUECIMENTO
 
-[ANEXO III — ENTIDADES ADJUDICANTES NOS SECTORES DA PRODUÇÃO, DO TRANSPORTE OU DISTRIBUIÇÃO DE ÁGUA POTÁVEL](anexo-iii/anexo.md)
+[Bélgica](anexo-i/belgica.md)
 
-[ANEXO IV — ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS DE TRANSPORTE FERROVIÁRIO](anexo-iv/anexo.md)
+[Dinamarca](anexo-i/dinamarca.md)
 
-[ANEXO V — ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS URBANOS DE CAMINHO DE FERRO, ELÉCTRICOS, TRÓLEIS OU AUTOCARROS](anexo-v/anexo.md)
+[Alemanha](anexo-i/alemanha.md)
 
-[ANEXO VI — ENTIDADES ADJUDICANTES NO SECTOR DOS SERVIÇOS POSTAIS](anexo-vi/anexo.md)
+[Grécia](anexo-i/grecia.md)
 
-[ANEXO VII — ENTIDADES ADJUDICANTES NOS SECTORES DA PROSPECÇÃO E EXTRACÇÃO DE PETRÓLEO OU GÁS](anexo-vii/anexo.md)
+[Espanha](anexo-i/espanha.md)
 
-[ANEXO VIII — ENTIDADES ADJUDICANTES NOS SECTORES DA PROSPECÇÃO E EXTRACÇÃO DE CARVÃO E DE OUTROS COMBUSTÍVEIS SÓLIDOS](anexo-viii/anexo.md)
+[França](anexo-i/franca.md)
 
-[ANEXO IX — ENTIDADES ADJUDICANTES NO DOMÍNIO DOS PORTOS MARÍTIMOS, DOS PORTOS INTERIORES E DE OUTROS TERMINAIS](anexo-ix/anexo.md)
+[Irlanda](anexo-i/irlanda.md)
 
-[ANEXO X — ENTIDADES ADJUDICANTES NO DOMÍNIO DAS INSTALAÇÕES AEROPORTUÁRIAS](anexo-x/anexo.md)
+[Itália](anexo-i/italia.md)
 
-[ANEXO XI — LISTA DA LEGISLAÇÃO COMUNITÁRIA REFERIDA NO N.o 3 DO ARTIGO 30.o](anexo-xi/anexo.md)
+[Luxemburgo](anexo-i/luxemburgo.md)
 
-[ANEXO XII — LISTA DAS ACTIVIDADES REFERIDAS NA ALÍNEA b) DO N.o 2 DO ARTIGO 1.o(1)](anexo-xii/anexo.md)
+[Países Baixos](anexo-i/paises-baixos.md)
 
-[ANEXO XIII — INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE CONCURSO](anexo-xiii/anexo.md)
+[Áustria](anexo-i/austria.md)
 
-[ANEXO XIV — INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS RELATIVOS À EXISTÊNCIA DE UM SISTEMA DE QUALIFICAÇÃO](anexo-xiv/anexo.md)
+[Portugal](anexo-i/portugal.md)
 
-[ANEXO XV A — A. INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS PERIÓDICOS INDICATIVOS](anexo-xv-a/anexo.md)
+[Finlândia](anexo-i/finlandia.md)
 
-[ANEXO XV B](anexo-xv-b/anexo.md)
+[Suécia](anexo-i/suecia.md)
 
-[ANEXO XVI — INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE ADJUDICAÇÃO](anexo-xvi/anexo.md)
+[Reino Unido](anexo-i/reino-unido.md)
 
-[ANEXO XVII A(1) — SERVIÇOS NA ACEPÇÃO DO ARTIGO 31.o](anexo-xvii-a-1/anexo.md)
+## ANEXO II
 
-## ANEXO XVII B — SERVIÇOS NA ACEPÇÃO DO ARTIGO 32.o
+### ENTIDADES ADJUDICANTES NOS SECTORES DA PRODUÇÃO, TRANSPORTE OU DISTRIBUIÇÃO DE ELECTRICIDADE
 
->POSIÇÃO NUMA TABELA>
+[Bélgica](anexo-ii/belgica.md)
 
-[ANEXO XVIII — INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE CONCURSO PARA TRABALHOS DE CONCEPÇÃO](anexo-xviii/anexo.md)
+[Dinamarca](anexo-ii/dinamarca.md)
 
-[ANEXO XIX — INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS RELATIVOS AOS RESULTADOS DOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO](anexo-xix/anexo.md)
+[Alemanha](anexo-ii/alemanha.md)
 
-[ANEXO XX — CARACTERÍSTICAS RELATIVAS À PUBLICAÇÃO](anexo-xx/anexo.md)
+[Grécia](anexo-ii/grecia.md)
 
-[ANEXO XXI — DEFINIÇÃO DE DETERMINADAS ESPECIFICAÇÕES TÉCNICAS](anexo-xxi/anexo.md)
+[Espanha](anexo-ii/espanha.md)
 
-[ANEXO XXII — QUADRO RECAPITULATIVO DOS PRAZOS PREVISTOS NO ARTIGO 45.o](anexo-xxii/anexo.md)
+[França](anexo-ii/franca.md)
 
-[ANEXO XXIII — DISPOSIÇÕES INTERNACIONAIS DE DIREITO LABORAL A QUE SE REFERE O N.o 4 DO ARTIGO 59.o](anexo-xxiii/anexo.md)
+[Irlanda](anexo-ii/irlanda.md)
 
-[ANEXO XXIV](anexo-xxiv/anexo.md)
+[Itália](anexo-ii/italia.md)
 
-## ANEXO XXV — PRAZOS DE TRANSPOSIÇÃO E DE APLICAÇÃO
+[Luxemburgo](anexo-ii/luxemburgo.md)
 
->POSIÇÃO NUMA TABELA>
+[Países Baixos](anexo-ii/paises-baixos.md)
 
-[ANEXO XXVI — QUADRO DE CORRESPONDÊNCIA(1)](anexo-xxvi/anexo.md)
+[Áustria](anexo-ii/austria.md)
+
+### Portugal
+
+[— DIPLOMAS BASE](anexo-ii/diplomas-base.md)
+
+[— PRODUÇÃO DE ENERGIA ELÉCTRICA](anexo-ii/producao-de-energia-electrica.md)
+
+[— TRANSPORTE DE ENERGIA ELÉCTRICA](anexo-ii/transporte-de-energia-electrica.md)
+
+[— DISTRIBUIÇÃO DE ENERGIA ELÉCTRICA](anexo-ii/distribuicao-de-energia-electrica.md)
+
+[Finlândia](anexo-ii/finlandia.md)
+
+[Suécia](anexo-ii/suecia.md)
+
+[Reino Unido](anexo-ii/reino-unido.md)
+
+## ANEXO III
+
+### ENTIDADES ADJUDICANTES NOS SECTORES DA PRODUÇÃO, DO TRANSPORTE OU DISTRIBUIÇÃO DE ÁGUA POTÁVEL
+
+[Bélgica](anexo-iii/belgica.md)
+
+[Dinamarca](anexo-iii/dinamarca.md)
+
+[Alemanha](anexo-iii/alemanha.md)
+
+[Grécia](anexo-iii/grecia.md)
+
+[Espanha](anexo-iii/espanha.md)
+
+[França](anexo-iii/franca.md)
+
+[Irlanda](anexo-iii/irlanda.md)
+
+[Itália](anexo-iii/italia.md)
+
+[Luxemburgo](anexo-iii/luxemburgo.md)
+
+[Países Baixos](anexo-iii/paises-baixos.md)
+
+[Áustria](anexo-iii/austria.md)
+
+[Portugal](anexo-iii/portugal.md)
+
+[Finlândia](anexo-iii/finlandia.md)
+
+[Suécia](anexo-iii/suecia.md)
+
+[Reino Unido](anexo-iii/reino-unido.md)
+
+## ANEXO IV
+
+### ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS DE TRANSPORTE FERROVIÁRIO
+
+[Bélgica](anexo-iv/belgica.md)
+
+[Dinamarca](anexo-iv/dinamarca.md)
+
+[Alemanha](anexo-iv/alemanha.md)
+
+[Grécia](anexo-iv/grecia.md)
+
+[Espanha](anexo-iv/espanha.md)
+
+[França](anexo-iv/franca.md)
+
+[Irlanda](anexo-iv/irlanda.md)
+
+[Itália](anexo-iv/italia.md)
+
+[Luxemburgo](anexo-iv/luxemburgo.md)
+
+[Países Baixos](anexo-iv/paises-baixos.md)
+
+[Áustria](anexo-iv/austria.md)
+
+[Portugal](anexo-iv/portugal.md)
+
+[Finlândia](anexo-iv/finlandia.md)
+
+[Suécia](anexo-iv/suecia.md)
+
+[Reino Unido](anexo-iv/reino-unido.md)
+
+## ANEXO V
+
+### ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS URBANOS DE CAMINHO DE FERRO, ELÉCTRICOS, TRÓLEIS OU AUTOCARROS
+
+[Bélgica](anexo-v/belgica.md)
+
+[Dinamarca](anexo-v/dinamarca.md)
+
+[Alemanha](anexo-v/alemanha.md)
+
+[Grécia](anexo-v/grecia.md)
+
+[Espanha](anexo-v/espanha.md)
+
+[França](anexo-v/franca.md)
+
+[Irlanda](anexo-v/irlanda.md)
+
+[Itália](anexo-v/italia.md)
+
+[Luxemburgo](anexo-v/luxemburgo.md)
+
+[Países Baixos](anexo-v/paises-baixos.md)
+
+[Áustria](anexo-v/austria.md)
+
+[Portugal](anexo-v/portugal.md)
+
+[Finlândia](anexo-v/finlandia.md)
+
+[Suécia](anexo-v/suecia.md)
+
+[Reino Unido](anexo-v/reino-unido.md)
+
+## ANEXO VI
+
+### ENTIDADES ADJUDICANTES NO SECTOR DOS SERVIÇOS POSTAIS
+
+[BÉLGICA](anexo-vi/belgica.md)
+
+[DINAMARCA](anexo-vi/dinamarca.md)
+
+[ALEMANHA](anexo-vi/alemanha.md)
+
+[GRÉCIA](anexo-vi/grecia.md)
+
+[ESPANHA](anexo-vi/espanha.md)
+
+[FRANÇA](anexo-vi/franca.md)
+
+[IRLANDA](anexo-vi/irlanda.md)
+
+[ITÁLIA](anexo-vi/italia.md)
+
+[LUXEMBURGO](anexo-vi/luxemburgo.md)
+
+[PAÍSES BAIXOS](anexo-vi/paises-baixos.md)
+
+[ÁUSTRIA](anexo-vi/austria.md)
+
+[PORTUGAL](anexo-vi/portugal.md)
+
+[FINLÂNDIA](anexo-vi/finlandia.md)
+
+[SUÉCIA](anexo-vi/suecia.md)
+
+[REINO UNIDO](anexo-vi/reino-unido.md)
+
+## ANEXO VII
+
+### ENTIDADES ADJUDICANTES NOS SECTORES DA PROSPECÇÃO E EXTRACÇÃO DE PETRÓLEO OU GÁS
+
+[Bélgica](anexo-vii/belgica.md)
+
+[Dinamarca](anexo-vii/dinamarca.md)
+
+[Alemanha](anexo-vii/alemanha.md)
+
+[Grécia](anexo-vii/grecia.md)
+
+[Espanha](anexo-vii/espanha.md)
+
+[França](anexo-vii/franca.md)
+
+[Irlanda](anexo-vii/irlanda.md)
+
+[Itália](anexo-vii/italia.md)
+
+[Luxemburgo](anexo-vii/luxemburgo.md)
+
+[Países Baixos](anexo-vii/paises-baixos.md)
+
+[Áustria](anexo-vii/austria.md)
+
+[Portugal](anexo-vii/portugal.md)
+
+[Finlândia](anexo-vii/finlandia.md)
+
+[Suécia](anexo-vii/suecia.md)
+
+[Reino Unido](anexo-vii/reino-unido.md)
+
+## ANEXO VIII
+
+### ENTIDADES ADJUDICANTES NOS SECTORES DA PROSPECÇÃO E EXTRACÇÃO DE CARVÃO E DE OUTROS COMBUSTÍVEIS SÓLIDOS
+
+[Bélgica](anexo-viii/belgica.md)
+
+[Dinamarca](anexo-viii/dinamarca.md)
+
+[Alemanha](anexo-viii/alemanha.md)
+
+[Grécia](anexo-viii/grecia.md)
+
+[Espanha](anexo-viii/espanha.md)
+
+[França](anexo-viii/franca.md)
+
+[Irlanda](anexo-viii/irlanda.md)
+
+[Itália](anexo-viii/italia.md)
+
+[Luxemburgo](anexo-viii/luxemburgo.md)
+
+[Países Baixos](anexo-viii/paises-baixos.md)
+
+[Áustria](anexo-viii/austria.md)
+
+[Portugal](anexo-viii/portugal.md)
+
+[Finlândia](anexo-viii/finlandia.md)
+
+[Suécia](anexo-viii/suecia.md)
+
+[Reino Unido](anexo-viii/reino-unido.md)
+
+## ANEXO IX
+
+### ENTIDADES ADJUDICANTES NO DOMÍNIO DOS PORTOS MARÍTIMOS, DOS PORTOS INTERIORES E DE OUTROS TERMINAIS
+
+[Bélgica](anexo-ix/belgica.md)
+
+[Dinamarca](anexo-ix/dinamarca.md)
+
+[Alemanha](anexo-ix/alemanha.md)
+
+[Grécia](anexo-ix/grecia.md)
+
+[Espanha](anexo-ix/espanha.md)
+
+[França](anexo-ix/franca.md)
+
+[Irlanda](anexo-ix/irlanda.md)
+
+[Itália](anexo-ix/italia.md)
+
+[Luxemburgo](anexo-ix/luxemburgo.md)
+
+[Países Baixos](anexo-ix/paises-baixos.md)
+
+[Áustria](anexo-ix/austria.md)
+
+[Portugal](anexo-ix/portugal.md)
+
+[Finlândia](anexo-ix/finlandia.md)
+
+[Suécia](anexo-ix/suecia.md)
+
+[Reino Unido](anexo-ix/reino-unido.md)
+
+## ANEXO X
+
+### ENTIDADES ADJUDICANTES NO DOMÍNIO DAS INSTALAÇÕES AEROPORTUÁRIAS
+
+[Bélgica](anexo-x/belgica.md)
+
+[Dinamarca](anexo-x/dinamarca.md)
+
+[Alemanha](anexo-x/alemanha.md)
+
+[Grécia](anexo-x/grecia.md)
+
+[Espanha](anexo-x/espanha.md)
+
+[França](anexo-x/franca.md)
+
+[Irlanda](anexo-x/irlanda.md)
+
+[Itália](anexo-x/italia.md)
+
+[Luxemburgo](anexo-x/luxemburgo.md)
+
+[Países Baixos](anexo-x/paises-baixos.md)
+
+[Áustria](anexo-x/austria.md)
+
+[Portugal](anexo-x/portugal.md)
+
+[Finlândia](anexo-x/finlandia.md)
+
+[Suécia](anexo-x/suecia.md)
+
+[Reino Unido](anexo-x/reino-unido.md)
+
+## ANEXO XI
+
+### LISTA DA LEGISLAÇÃO COMUNITÁRIA REFERIDA NO N.º 3 DO ARTIGO 30.º
+
+[A. TRANSPORTE OU DISTRIBUIÇÃO DE GÁS OU DE COMBUSTÍVEL PARA AQUECIMENTO](anexo-xi/a-transporte-ou-distribuicao-de-gas-ou-de-combustivel-para-a.md)
+
+[B. PRODUÇÃO, TRANSPORTE OU DISTRIBUIÇÃO DE ELECTRICIDADE](anexo-xi/b-producao-transporte-ou-distribuicao-de-electricidade.md)
+
+[C. PRODUÇÃO, TRANSPORTE OU DISTRIBUIÇÃO DE ÁGUA POTÁVEL](anexo-xi/c-producao-transporte-ou-distribuicao-de-agua-potavel.md)
+
+[D. ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS DE CAMINHOS-DE-FERRO](anexo-xi/d-entidades-adjudicantes-no-dominio-dos-servicos-de-caminhos.md)
+
+[E. ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS URBANOS DE CAMINHOS-DE-FERRO, ELÉCTRICOS, TRÓLEIS OU AUTOCARROS](anexo-xi/e-entidades-adjudicantes-no-dominio-dos-servicos-urbanos-de.md)
+
+[F. ENTIDADES ADJUDICANTES NO DOMÍNIO DOS SERVIÇOS POSTAIS](anexo-xi/f-entidades-adjudicantes-no-dominio-dos-servicos-postais.md)
+
+[G. PESQUISA E EXTRACÇÃO DE PETRÓLEO OU DE GÁS](anexo-xi/g-pesquisa-e-extraccao-de-petroleo-ou-de-gas.md)
+
+[H. PESQUISA E EXTRACÇÃO DE CARVÃO E DE OUTROS COMBUSTÍVEIS SÓLIDOS](anexo-xi/h-pesquisa-e-extraccao-de-carvao-e-de-outros-combustiveis-so.md)
+
+[I. ENTIDADES ADJUDICANTES NO DOMÍNIO DAS INSTALAÇÕES DE PORTOS MARÍTIMOS OU INTERIORES OU DE OUTROS TERMINAIS](anexo-xi/i-entidades-adjudicantes-no-dominio-das-instalacoes-de-porto.md)
+
+[J. ENTIDADES ADJUDICANTES NO DOMÍNIO DAS INSTALAÇÕES AEROPORTUÁRIAS](anexo-xi/j-entidades-adjudicantes-no-dominio-das-instalacoes-aeroport.md)
+
+## ANEXO XII
+
+[LISTA DAS ACTIVIDADES REFERIDAS NA ALÍNEA b) DO N.º 2 DO ARTIGO 1.º (^37^)](anexo-xii/lista-das-actividades-referidas-na-alinea-b-do-n-o-2-do-arti.md)
+
+## ANEXO XIII
+
+### INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE CONCURSO
+
+[A. CONCURSOS PÚBLICOS](anexo-xiii/a-concursos-publicos.md)
+
+[B. CONCURSOS LIMITADOS](anexo-xiii/b-concursos-limitados.md)
+
+[C. PROCEDIMENTOS POR NEGOCIAÇÃO](anexo-xiii/c-procedimentos-por-negociacao.md)
+
+[D. ANÚNCIO DE CONTRATO SIMPLIFICADO NO ÂMBITO DE UM SISTEMA DE AQUISIÇÃO DINÂMICO (^38^)](anexo-xiii/d-anuncio-de-contrato-simplificado-no-ambito-de-um-sistema-d.md)
+
+## ANEXO XIV
+
+[INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS RELATIVOS À EXISTÊNCIA DE UM SISTEMA DE QUALIFICAÇÃO](anexo-xiv/informacoes-que-devem-constar-dos-anuncios-relativos-a-exist.md)
+
+## ANEXO XV A
+
+### A. INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS PERIÓDICOS INDICATIVOS
+
+[I. RUBRICAS A PREENCHER EM QUALQUER HIPÓTESE](anexo-xv-a/i-rubricas-a-preencher-em-qualquer-hipotese.md)
+
+[II. INFORMAÇÕES A PRESTAR OBRIGATORIAMENTE QUANDO O ANÚNCIO SERVIR COMO MEIO DE ABERTURA DO CONCURSO OU PERMITIR UMA REDUÇÃO DOS PRAZOS DE RECEPÇÃO DAS PROPOSTAS](anexo-xv-a/ii-informacoes-a-prestar-obrigatoriamente-quando-o-anuncio-s.md)
+
+## ANEXO XV B
+
+[INFORMAÇÕES QUE DEVEM CONSTAR DO ANÚNCIO RELATIVO À PUBLICAÇÃO DE UM ANÚNCIO PERIÓDICO INDICATIVO SOBRE UM PERFIL DE ADQUIRENTE NÃO UTILIZADO COMO MEIO DE ABERTURA DE CONCURSO](anexo-xv-b/informacoes-que-devem-constar-do-anuncio-relativo-a-publicac.md)
+
+## ANEXO XVI
+
+### INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE ADJUDICAÇÃO
+
+[I. Informações para publicação no Jornal Oficial das Comunidades Europeias (^39^)](anexo-xvi/i-informacoes-para-publicacao-no-jornal-oficial-das-comunida.md)
+
+[II. Informações não destinadas a publicação.](anexo-xvi/ii-informacoes-nao-destinadas-a-publicacao.md)
+
+## ANEXO XVII A ([^40^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#E1035))
+
+[SERVIÇOS NA ACEPÇÃO DO ARTIGO 31.º](anexo-xvii-a-40/servicos-na-acepcao-do-artigo-31-o.md)
+
+## ANEXO XVII B
+
+[SERVIÇOS NA ACEPÇÃO DO ARTIGO 32.º](anexo-xvii-b/servicos-na-acepcao-do-artigo-32-o.md)
+
+## ANEXO XVIII
+
+[INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS DE CONCURSO PARA TRABALHOS DE CONCEPÇÃO](anexo-xviii/informacoes-que-devem-constar-dos-anuncios-de-concurso-para.md)
+
+## ANEXO XIX
+
+[INFORMAÇÕES QUE DEVEM CONSTAR DOS ANÚNCIOS RELATIVOS AOS RESULTADOS DOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO](anexo-xix/informacoes-que-devem-constar-dos-anuncios-relativos-aos-res.md)
+
+## ANEXO XX
+
+### CARACTERÍSTICAS RELATIVAS À PUBLICAÇÃO
+
+[1. Publicação dos anúncios](anexo-xx/1-publicacao-dos-anuncios.md)
+
+[2. Publicação de informações complementares ou adicionais](anexo-xx/2-publicacao-de-informacoes-complementares-ou-adicionais.md)
+
+[3. Formato e modalidades de envio dos anúncios por via electrónica](anexo-xx/3-formato-e-modalidades-de-envio-dos-anuncios-por-via-electr.md)
+
+## ANEXO XXI
+
+[DEFINIÇÃO DE DETERMINADAS ESPECIFICAÇÕES TÉCNICAS](anexo-xxi/definicao-de-determinadas-especificacoes-tecnicas.md)
+
+## ANEXO XXII
+
+[QUADRO RECAPITULATIVO DOS PRAZOS PREVISTOS NO ARTIGO 45.º](anexo-xxii/quadro-recapitulativo-dos-prazos-previstos-no-artigo-45-o.md)
+
+## ANEXO XXIII
+
+[DISPOSIÇÕES INTERNACIONAIS DE DIREITO LABORAL A QUE SE REFERE O N.º 4 DO ARTIGO 59.º](anexo-xxiii/disposicoes-internacionais-de-direito-laboral-a-que-se-refer.md)
+
+## ANEXO XXIV
+
+[EXIGÊNCIAS RELATIVAS AOS DISPOSITIVOS DE RECEPÇÃO ELECTRÓNICA DE PROPOSTAS, DE PEDIDOS DE PARTICIPAÇÃO, DE PEDIDOS DE QUALIFICAÇÃO OU DE PLANOS E PROJECTOS NOS CONCURSOS PARA TRABALHOS DE CONCEPÇÃO](anexo-xxiv/exigencias-relativas-aos-dispositivos-de-recepcao-electronic.md)
+
+## ANEXO XXV
+
+[PRAZOS DE TRANSPOSIÇÃO E DE APLICAÇÃO](anexo-xxv/prazos-de-transposicao-e-de-aplicacao.md)
+
+## ANEXO XXVI
+
+[QUADRO DE CORRESPONDÊNCIA (^43^)](anexo-xxvi/quadro-de-correspondencia-43.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 112, e JO C 203 E de 27.8.2002, p. 183.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0002)) JO C 193 de 10.7.2001, p. 1.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0003)) JO C 114 de 16.5.2001, p. 23.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Janeiro de 2002 (JO C 271 E de 7.11.2002, p. 293), posição comum do Conselho de 20 de Março de 2003 (JO C 147 E de 24.6.2003, p. 137) e posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 29 de Janeiro de 2004 e decisão do Conselho de 2 de Fevereiro de 2004.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0005)) JO L 199 de 9.8.1993, p. 84. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão (JO L 285 de 29.10.2001, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0006)) JO L 374 de 31.12.1987, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2410/92 (JO L 240 de 24.8.1992, p. 18).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0007)) JO L 374 de 31.12.1987, p. 9. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0008)) JO C 156 de 3.6.1999, p. 3.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0009)) JO L 297 de 29.10.1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/22/CE do Parlamento Europeu e do Conselho (JO L 164 de 30.6.1994, p. 3).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0010)) JO L 336 de 23.12.1994, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0011)) Ver página 114 do presente Jornal Oficial.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0012)) JO L 15 de 21.1.1998, p. 14. Directiva com a redacção que lhe foi dada pela Directiva 2002/39/CE (JO L 176 de 5.7.2002, p. 21).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0013)) JO L 164 de 30.6.1994, p. 3.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0014)) JO L 316 de 17.12.1993, p. 41.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0015)) JO L 156 de 13.6.1997, p. 55.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0016)) JO L 68 de 12.3.2002, p. 31.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0017)) JO L 16 de 23.1.2004, p. 57.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0018)) JO L 18 de 21.1.1997, p. 1.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0019)) JO L 13 de 19.1.2000, p. 12.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0020)) JO L 178 de 17.7.2000, p. 1.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0021)) Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001, que permite a participação voluntária de organizações num sistema comunitário de gestão ambiental e de auditoria (EMAS) (JO L 114 de 24.4.2001, p. 1).
+
+> ([^22^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0022)) Directiva 2000/78/CE do Conselho, de 27 de Novembro de 2000, que estabelece um quadro geral de igualdade de tratamento no emprego e na actividade profissional (JO L 303 de 2.12.2000, p. 16).
+
+> ([^23^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0023)) Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976, relativa à concretização do princípio da igualdade de tratamento entre homens e mulheres no que se refere ao acesso ao emprego, à formação e promoção profissionais e às condições de trabalho (JO L 39 de 14.2.1976, p. 40). Directiva com a redacção que lhe foi dada pela Directiva 2002/73/CE do Parlamento Europeu e do Conselho—(JO L 269 de 5.10.2002, p. 15).
+
+> ([^24^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0024)) JO L 124 de 8.6.1971, p. 1.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0025)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+
+> ([^26^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0026)) JO L 340 de 16.12.2002, p. 1.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0027)) JO L 193 de 18.7.1983, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
+
+> ([^28^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0028)) Nota: o título da directiva foi adaptado para tomar em conta a renumeração dos artigos do Tratado nos termos do artigo 12.º do Tratado de Amesterdão; originalmente o título referia a alínea g) do n.º 3 do artigo 54.º do Tratado.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0029)) JO L 129 de 27.5.1993, p. 25.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0030)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2700/2000 do Parlamento Europeu e do Conselho (JO L 311 de 12.12.2000, p. 17).
+
+> ([^31^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0031)) JO L 185 de 16.8.1971, p. 15. Decisão com a redacção que lhe foi dada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
+
+> ([^32^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0032)) JO L 76 de 23.3.1992, p. 14.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0033)) JO L 204 de 21.7.1998, p. 1.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0034)) JO L 27 de 30.1.1997, p. 20.
+
+> ([^35^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0035)) JO L 15 de 21.1.1998, p. 14. Directiva com a última redacção que lhe foi dada pela Directiva 2002/39/CE (JO L 176 de 5.7.2002, p. 21).
+
+> ([^36^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0036)) JO L 164 de 30.6.1994, p 3.
+
+> ([^37^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E0037)) Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura NACE.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1034)) Tendo em vista a admissão no sistema, com o objectivo de poder participar mais tarde num concurso para um contrato específico.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1033)) As informações das rubricas 6, 9 e 11 serão consideradas não destinadas a publicação se a entidade adjudicante considerar que a sua divulgação é susceptível de lesar um interesse comercial sensível.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1035)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1038)) JO L 285 de 29.10.2001, p. 1, e JO L 214 de 9.8.2002, p. 1.
+
+> ([^42^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1039)) Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas (JO L 13 de 19.1.2000, p. 12).
+
+> ([^43^](http://publications.europa.eu/resource/cellar/f4492089-255a-4f9e-9694-69387c906fc5.0010.03/DOC_1#src.E1036)) «Adaptado» indica que a redacção foi reformulada sem alteração do âmbito de aplicação do texto da directiva revogada. As alterações do âmbito de aplicação das disposições da directiva revogada são indicadas pela menção «Alterado».
