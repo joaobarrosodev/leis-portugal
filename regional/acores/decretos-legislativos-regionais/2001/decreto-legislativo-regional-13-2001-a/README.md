@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 13/2001/A
+
+Cria a reserva florestal de recreio da Prainha, na freguesia da Prainha, concelho de São Roque, na ilha do Pico
+
+- Identificador: `pt:dre:522975:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2001-949827571)
+- Registo no leis-portugal: `data/regional/acores/decretos-legislativos-regionais/2001/decreto-legislativo-regional-13-2001-a.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2001-08-04 | Decreto Legislativo Regional n.º 13/2001/A |
