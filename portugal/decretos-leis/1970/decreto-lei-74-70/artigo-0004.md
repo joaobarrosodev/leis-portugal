@@ -2,4 +2,6 @@
 
 1. As disposições deste decreto-lei não se aplicam aos serviços com autonomia administrativa e financeira e àqueles que tenham receitas próprias.
 
-2. É revogado o artigo 28.º do Decreto-Lei n.º 38523, de 23 de Novembro de 1951, mantendo-se em vigor o seu § único, para aplicação aos serviços que menciona.
+2. (Revogado.)
+
+> Alterado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
