@@ -40,7 +40,7 @@
 
 [Artigo 4.º](anexo/artigo-0004.md)
 
-[Artigo 5.º](anexo/artigo-0005.md)
+[Artigo 5.º — Derrogação ao regime de sujeição das aquisições intracomunitárias de bens](anexo/artigo-0005.md)
 
 [Artigo 6.º](anexo/artigo-0006.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 10.º](anexo/artigo-0010.md)
 
-[Artigo 11.º](anexo/artigo-0011.md)
+[Artigo 11.º — Transmissão de bens de outro Estado membro para Portugal em regime de vendas à distância](anexo/artigo-0011.md)
 
 [Artigo 12.º](anexo/artigo-0012.md)
 
@@ -96,9 +96,9 @@
 
 [Artigo 24.º](anexo/artigo-0024.md)
 
-[Artigo 25.º](anexo/artigo-0025.md)
+[Artigo 25.º — Obrigação de registo ou de declarações de alterações para o Estado e demais pessoas colectivas e para os sujeitos passivos isentos](anexo/artigo-0025.md)
 
-[Artigo 26.º](anexo/artigo-0026.md)
+[Artigo 26.º — Obrigação de registo para os sujeitos passivos não residentes que efectuem vendas à distância](anexo/artigo-0026.md)
 
 [Artigo 27.º](anexo/artigo-0027.md)
 
