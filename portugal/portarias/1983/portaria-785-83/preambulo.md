@@ -24,7 +24,9 @@ Manda o Governo da República Portuguesa, pelo Ministro do Trabalho e Segurança
 
 5.º A Comissão Instaladora do Centro Regional de Segurança Social de Lisboa prosseguirá as acções, já iniciadas, de reordenamento e unificação dos serviços de apoio técnico e administrativo com vista à oportuna criação do respectivo departamento.
 
-6.º É revogada a [Portaria n.º 84/83](https://diariodarepublica.pt/dr/detalhe/portaria/84-1983-308512), de 27 de Janeiro.
+6.º São revogados os n.os 2.º, 3.º e 4.º da [Portaria n.º 84/83](https://diariodarepublica.pt/dr/detalhe/portaria/84-1983-308512), de 27 de Janeiro.
+
+> Alterado pelo/a [Portaria n.º 484/84](https://diariodarepublica.pt/dr/detalhe/portaria/484-1984-386039), publicado em 1984-07-20.
 
 7.º A presente portaria entra imediatamente em vigor.
 
