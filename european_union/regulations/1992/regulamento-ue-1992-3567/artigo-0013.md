@@ -1,3 +1,0 @@
-###### Artigo 13°
-
-Se necessário, os Estados-membros tomarão as medidas transitórias adequadas para encontrar soluções equitativas a problemas que possam surgir nas relações contratuais existentes, aquando da entrada em vigor do presente regulamento, entre produtores que não sejam proprietários do conjunto dos terrenos que exploram e os proprietários desses terrenos, em caso de transferência de direitos ao prémio ou de outros actos com os mesmos efeitos. Tais medidas só podem ser tomadas para resolução de dificuldades relacionadas com a introdução de um regime de direito ao prémio vinculado ao produtor, sempre no respeito dos princípios que regem esse vínculo.
