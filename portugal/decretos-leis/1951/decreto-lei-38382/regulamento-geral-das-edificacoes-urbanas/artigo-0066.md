@@ -1,5 +1,15 @@
-###### Artigo 66.º
+###### Artigo 66
 
-Os compartimentos das habitações, com excepção apenas dos casos previstos nos artigos 67.º e 68.º, não poderão ter área inferior a 9 metros quadrados. Além disso, nas habitações com menos de cinco compartimentos, um, no mínimo, deverá ter área não inferior a 12 metros quadrados, e nas habitações com cinco ou mais compartimentos haverá, pelo menos, dois com 12 metros quadrados de área.
+1. Os compartimentos de habitação não poderão ser em número e área inferiores aos indicados no quadro seguinte:
 
-No número de compartimentos acima referidos não se incluem os vestíbulos, retretes, casas de banho, despensas e outras divisões de função similar à de qualquer destes compartimentos.
+(ver documento original)
+
+2. No número de compartimentos acima referidos não se incluem vestíbulos, instalações sanitárias, arrumos e outros compartimentos de função similar.
+
+3. O suplemento de área obrigatório referido no n.º 1 não pode dar origem a um espaço autónomo e encerrado, deve distribuir-se pela cozinha e sala, e terá uma sua parcela afectada ao tratamento de roupa, na proporção que estiver mais de acordo com os objectivos da solução do projecto.
+
+4. Quando o tratamento de roupa se fizer em espaço delimitado, a parcela do suplemento de área referida no n.º 3, destinada a essa função, não deve ser inferior a 2 m2.
+
+5. O tipo de fogo é definido pelo número de quartos de dormir, e para a sua identificação utiliza-se o símbolo T(índice x), em que x representa o número de quartos de dormir.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 650/75 - Diário do Governo n.º 267/1975, Série I de 1975-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/650-1975-310259), em vigor a partir de 1975-12-01.

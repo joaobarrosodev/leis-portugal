@@ -164,7 +164,7 @@
 
 [Artigo 65.º](regulamento-geral-das-edificacoes-urbanas/artigo-0065.md)
 
-[Artigo 66.º](regulamento-geral-das-edificacoes-urbanas/artigo-0066.md)
+[Artigo 66](regulamento-geral-das-edificacoes-urbanas/artigo-0066.md)
 
 [Artigo 67.º](regulamento-geral-das-edificacoes-urbanas/artigo-0067.md)
 
@@ -207,6 +207,34 @@
 [Artigo 85.º](regulamento-geral-das-edificacoes-urbanas/artigo-0085.md)
 
 [Artigo 86.º](regulamento-geral-das-edificacoes-urbanas/artigo-0086.md)
+
+[Artigo 87.º](regulamento-geral-das-edificacoes-urbanas/artigo-0087.md)
+
+[Artigo 88.º](regulamento-geral-das-edificacoes-urbanas/artigo-0088.md)
+
+[Artigo 89.º](regulamento-geral-das-edificacoes-urbanas/artigo-0089.md)
+
+[Artigo 90.º](regulamento-geral-das-edificacoes-urbanas/artigo-0090.md)
+
+[Artigo 91.º](regulamento-geral-das-edificacoes-urbanas/artigo-0091.md)
+
+[Artigo 92.º](regulamento-geral-das-edificacoes-urbanas/artigo-0092.md)
+
+[Artigo 93.º](regulamento-geral-das-edificacoes-urbanas/artigo-0093.md)
+
+[Artigo 94.º](regulamento-geral-das-edificacoes-urbanas/artigo-0094.md)
+
+[Artigo 95.º](regulamento-geral-das-edificacoes-urbanas/artigo-0095.md)
+
+[Artigo 96.º](regulamento-geral-das-edificacoes-urbanas/artigo-0096.md)
+
+[Artigo 97.º](regulamento-geral-das-edificacoes-urbanas/artigo-0097.md)
+
+[Artigo 98.º](regulamento-geral-das-edificacoes-urbanas/artigo-0098.md)
+
+[Artigo 99.º](regulamento-geral-das-edificacoes-urbanas/artigo-0099.md)
+
+[Artigo 100.º](regulamento-geral-das-edificacoes-urbanas/artigo-0100.md)
 
 ### Capítulo V — Abastecimento de água potável
 
