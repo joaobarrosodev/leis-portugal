@@ -20,7 +20,7 @@ Das 13.ª e 18.ª cadeiras. — Um oficial de engenharia;
 
 Da 15.ª cadeira. — Um oficial de cavalaria;
 
-Das 17.ª e 24.ª cadeiras. — Um oficial de engenharia;
+Das 17.ª e 26.ª cadeiras. — um oficial de engenharia;
 
 Da 19.ª cadeira. — Um oficial de qualquer arma habilitado com a cadeira de astronomia e geodesia das Faculdades de Sciências ou equivalentes do Instituto Superior Técnico, ou da Escola do Exército, Escola de Guerra e Escola Militar;
 
@@ -30,8 +30,12 @@ Das 22.ª e 27.ª cadeiras. — Um oficial de engenharia, ou de qualquer arma, c
 
 Das 23.ª e 28.ª cadeiras. — Um oficial de engenharia, ou de qualquer arma, com o curso de engenharia civil;
 
+Da 24.ª cadeira. — um oficial de engenharia;
+
 Da 25.ª cadeira. — Um oficial de engenharia, ou de qualquer arma, habilitado com o curso de engenheiro electrotécnico, professado em qualquer escola superior de engenharia;
 
 Da 26.ª cadeira. — Um oficial de engenharia, ou de qualquer arma, habilitado com o curso de engenharia civil;
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto n.º 15122 - Diário do Govêrno n.º 54/1928, Série I de 1928-03-07](https://diariodarepublica.pt/dr/detalhe/decreto/15122-1928-647155), em vigor a partir de 1928-03-07
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto n.º 13657 - Diário do Govêrno n.º 105/1927, Série I de 1927-05-23](https://diariodarepublica.pt/dr/detalhe/decreto/13657-1927-687398), em vigor a partir de 1927-05-23
