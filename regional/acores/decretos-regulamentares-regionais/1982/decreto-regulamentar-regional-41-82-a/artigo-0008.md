@@ -18,4 +18,6 @@ g) Organizar e processar a movimentação de fundos, controlando as respectivas 
 
 h) Organizar e manter actualizada a contabilidade do GRGFD e, de um modo geral, assegurar a respectiva gestão orçamental.
 
-2 - Os Serviços de Gestão Financeira e Patrimonial serão chefiados por um primeiro-oficial.
+2 - A chefia dos Serviços de Gestão Financeira e Patrimonial exercer-se-á nos termos do n.º 5 do artigo 4.º
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 48/83/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/48-1983-443676), publicado em 1983-11-04.

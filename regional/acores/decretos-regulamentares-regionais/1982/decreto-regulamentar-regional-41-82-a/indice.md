@@ -44,6 +44,8 @@
 
 [Artigo 17.º — (Deslocações)](artigo-0017.md)
 
+[Artigo 17.º-A — (Identificação)](artigo-0017-a.md)
+
 [Artigo 18.º — (Incompatibilidades)](artigo-0018.md)
 
 ### CAPÍTULO V — Disposições finais e transitórias

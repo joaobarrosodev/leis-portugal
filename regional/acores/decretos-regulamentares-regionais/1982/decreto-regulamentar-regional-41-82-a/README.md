@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-11-09 | Decreto Regulamentar Regional n.º 41/82/A |
+| 1983-11-04 | Decreto Regulamentar Regional n.º 48/83/A |

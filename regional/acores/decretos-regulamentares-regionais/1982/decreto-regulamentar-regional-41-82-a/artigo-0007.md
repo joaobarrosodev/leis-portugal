@@ -24,4 +24,6 @@ j) Promover a reclamação das contribuições em dívida, nos processos de liqu
 
 l) Organizar os processos de restituição de quantias pagas indevidamente pelos contribuintes, bem como informar os processos de reclamação ou recursos interpostos contra a liquidação de contribuições.
 
-2 - Os Serviços de Fiscalização e Contencioso serão chefiados por um subinspector principal.
+2 - A chefia dos Serviços de Fiscalização e Contencioso exercer-se-á nos termos do n.º 5 do artigo 4.º
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 48/83/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/48-1983-443676), publicado em 1983-11-04.
