@@ -1,7 +1,5 @@
 ###### Artigo 22.º
 
-Disposições finais e transitórias
-
 (Subsistência de direitos dos actuais beneficiários do Fundo)
 
 1 - Os valores dos complementos de pensão atribuídos até à data da entrada em vigor do presente Regulamento manter-se-ão em vigor, sem prejuízo do disposto nos números seguintes.

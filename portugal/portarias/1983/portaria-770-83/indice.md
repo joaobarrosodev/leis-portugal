@@ -56,7 +56,7 @@
 
 [Artigo 21.º — (Contabilidade de receitas e despesas)](artigo-0021.md)
 
-### CAPÍTULO IV
+### CAPÍTULO IV — Disposições finais e transitórias
 
 [Artigo 22.º](artigo-0022.md)
 
