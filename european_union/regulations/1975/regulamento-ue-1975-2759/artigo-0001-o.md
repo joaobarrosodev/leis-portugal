@@ -1,0 +1,7 @@
+###### Artigo 1o
+
+1. A organização comum de mercado no sector da carne de porco compreende um regime de preços e de trocas, e é aplicável aos seguintes produtos:
+
+"" ID="1">a) 01.03 A II> ID="2">Animais vivos da espécie suína, de espécies domésticas, excepto os reprodutores de raça pura"> ID="1">b) 02.01 A III a)> ID="2">Carnes da espécie suína doméstica, frescas, refrigeradas ou congeladas"> ID="1">02.01 B II c)> ID="2">Miudezas da espécie suína doméstica, frescas, refrigeradas ou congeladas"> ID="1">02.05 A e B> ID="2">Toucinho, com exclusão do toucinho que contenha partes magras (entremeado) e gordura de porco não prensada, nem fundida, nem extraída pela acção de solventes, fresco, refrigerado, congelado, salgado ou em salmoura, seco ou fumado"> ID="1">02.06 B> ID="2">Carnes e miudezas comestíveis da espécie suína doméstica, salgadas ou em salmoura, secas ou fumadas"> ID="1">15.01 A> ID="2">Banha e outras gorduras de porco, prensadas, fundidas ou extraídas pela acção de solventes"> ID="1">c) 16.01> ID="2">Salsichas, chouriços e outros enchidos, de carne, de miudezas ou de sangue"> ID="1">16.02 A II> ID="2">Outros preparados e conservas de carne ou de miudezas que contenham fígado, com excepção do de ganso ou de pato"> ID="1">16.02 B III a)> ID="2">Outros preparados e conservas de carnes ou de miudezas, não especificados, que contenham carne ou miudezas da espécie suína doméstica">
+
+2. Na acepção do presente regulamento, é considerado como trimestre um período de três meses com início em 1 de Fevereiro, 1 de Maio, 1 de Agosto ou 1 de Novembro.
