@@ -17,3 +17,5 @@ b) No caso de agente, a retoma do contrato administrativo de provimento que o vi
 4 - Nos casos previstos nas alíneas a) e b) do n.º 3, se o serviço de origem se situar na área dos municípios de Lisboa e Porto ou na área dos seus municípios limítrofes, a colocação pode fazer-se em serviços naqueles situados, independentemente do acordo do funcionário ou agente.
 
 5 - Em qualquer dos casos previstos no n.º 3, os funcionários e agentes têm sempre direito à aplicação do regime previsto no Decreto-Lei n.º 13/97, de 17 de Janeiro.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11

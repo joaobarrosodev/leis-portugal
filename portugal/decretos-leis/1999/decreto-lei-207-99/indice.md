@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
+
 [Artigo 1.º — Natureza e regime](artigo-0001.md)
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Responsabilidade civil, penal e disciplinar](artigo-0004.md)
 
 ### Capítulo II — Princípios de organização
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 5.º — Actividade](artigo-0005.md)
 
@@ -24,13 +28,19 @@
 
 ### Capítulo III — Órgãos e competências
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
+
 #### Secção I — Estrutura
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 9.º — Órgãos da ULS](artigo-0009.md)
 
 [Artigo 10.º — Comissões de apoio técnico](artigo-0010.md)
 
 #### Secção II — Conselho geral
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 11.º — Composição do conselho geral](artigo-0011.md)
 
@@ -39,6 +49,8 @@
 [Artigo 13.º — Funcionamento](artigo-0013.md)
 
 #### Secção III — Conselho de administração
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 14.º — Composição do conselho de administração](artigo-0014.md)
 
@@ -58,6 +70,8 @@
 
 #### Secção IV — Órgãos de direcção técnica
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
+
 [Artigo 22.º — Função](artigo-0022.md)
 
 [Artigo 23.º — Directores clínicos](artigo-0023.md)
@@ -66,6 +80,8 @@
 
 #### Secção V — Órgão de fiscalização
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
+
 [Artigo 25.º — Composição da comissão de fiscalização](artigo-0025.md)
 
 [Artigo 26.º — Competência](artigo-0026.md)
@@ -73,6 +89,8 @@
 [Artigo 27.º — Funcionamento](artigo-0027.md)
 
 ### Capítulo IV — Gestão patrimonial e financeira
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 28.º — Receitas](artigo-0028.md)
 
@@ -92,11 +110,15 @@
 
 ### Capítulo V — Do pessoal
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
+
 [Artigo 36.º — Regime](artigo-0036.md)
 
 [Artigo 37.º — Dotação de pessoal](artigo-0037.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
 
 [Artigo 38.º — Regime experimental](artigo-0038.md)
 
@@ -109,3 +131,5 @@
 [Artigo 42.º — Contrato-programa](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)

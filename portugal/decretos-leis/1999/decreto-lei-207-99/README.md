@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-09 | leis-portugal (ato por identificar) |
+| 2002-12-11 | Decreto-Lei n.º 283/2002 |

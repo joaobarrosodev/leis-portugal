@@ -23,3 +23,5 @@ d) Aprovar as tabelas de preços a cobrar nos casos previstos na lei;
 e) Autorizar a aquisição e venda de bens imóveis, precedendo parecer favorável da comissão de fiscalização, quando as verbas globais correspondentes não estejam previstas nos orçamentos aprovados;
 
 f) Autorizar a contracção de empréstimos, precedendo parecer favorável da comissão de fiscalização.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 283/2002 - Diário da República n.º 285/2002, Série I-A de 2002-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2002-438184), em vigor a partir de 2002-12-11
