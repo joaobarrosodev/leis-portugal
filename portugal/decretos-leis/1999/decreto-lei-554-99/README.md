@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 554/99
+
+Transpõe para a ordem jurídica portuguesa a Directiva n.º 96/96/CE, do Conselho, de 20 de Dezembro de 1996, alterada
+
+- Identificador: `pt:dre:655681:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-920794486)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1999/decreto-lei-554-99.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1999-12-16 | Decreto-Lei n.º 554/99 |
