@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-09-10 | Decreto n.º 683-A/76 |
+| 1977-05-03 | Decreto-Lei n.º 178-A/77 e mais 1 ato |
