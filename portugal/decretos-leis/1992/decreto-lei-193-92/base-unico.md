@@ -27,3 +27,5 @@ Base XVIII
 11 - A detecção das infracções previstas no n.º 7 pode ser efectuada através de equipamentos técnicos que registem a imagem do veículo com o qual a infracção foi praticada.
 
 12 - Os aparelhos a utilizar para o fim mencionado no número anterior devem ser previamente aprovados pela Direcção-Geral de Viação, nos termos e para os efeitos do n.º 5 do artigo 64.º do Código da Estrada.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 206/92 - Diário da República n.º 301/1992, 8º Suplemento, Série I-A de 1992-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/206-1992-449957), em vigor a partir de 1992-12-31

@@ -3,3 +3,5 @@
 [Diploma](preambulo.md)
 
 [Base único](base-unico.md)
+
+[Assinatura](assinatura.md)
