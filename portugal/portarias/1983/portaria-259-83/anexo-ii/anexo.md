@@ -2,50 +2,46 @@
 
 1 - Área científica do curso:
 
-Ciência e Tecnologia da Cerâmica e do Vidro.
+a) Ciência e Tecnologia da Cerâmica e do Vidro.
 
 2 - Duração normal do curso:
 
-5 anos lectivos.
+Cinco anos lectivos.
 
-3 - Condições necessárias à concessão do grau:
+3 - Número total mínimo de unidades de crédito necessário à concessão do grau:
 
-169,5 unidades de crédito.
+170,5.
 
 4 - Áreas científicas e distribuição das unidades de crédito:
 
-4.1 - Obrigatórias:
+4.1 - Áreas científicas obrigatórias:
 
-4.1.1 - Ciência da Cerâmica e do Vidro ... 42,5
+a) Ciência da Cerâmica e do Vidro ... 43
 
-4.1.2 - Tecnologia da Cerâmica e do Vidro ... 35
+b) Tecnologia da Cerâmica e do Vidro ... 35
 
-4.1.3 - Física ... 12,5
+c) Física ... 12,5
 
-4.1.4 - Geologia ... 6,5
+d) Geologia ... 6,5
 
-4.1.5 - Matemática ... 21
+e) Matemática ... 21,5
 
-4.1.6 - Química ... 12,5
+f) Química ... 12,5
 
-4.2 - Optativas:
+4.2 - Conjunto das áreas científicas optativas:
 
-4.2.1 - Ciência da Cerâmica e do Vidro ... 20,5
+a) Ciência da Cerâmica e do Vidro ... 20,5
 
-4.2.2 - Tecnologia da Cerâmica e do Vidro ... 20,5
+b) Tecnologia da Cerâmica e do Vidro ... 20,5
 
-4.2.3 - Física ... 20,5
+c) Matemática ... 20,5
 
-4.2.4 - Geologia ... 20,5
+d) Química ... 20,5
 
-4.2.5 - Matemática ... 20,5
+e) Electrónica ... 20,5
 
-4.2.6 - Química ... 20,5
-
-4.2.7 - Electrónica ... 20,5
-
-4.2.8 - Ciências Sociais ... 20,5
-
-4.2.9 - Línguas Estrangeiras Modernas ... 20,5
+f) Ciências Sociais ... 20,5
 
 4.3 - Projecto ... 19
+
+> Alterado pelo/a [Portaria n.º 880/89](https://diariodarepublica.pt/dr/detalhe/portaria/880-1989-548823), publicado em 1989-10-11.

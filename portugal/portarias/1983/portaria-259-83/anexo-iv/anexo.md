@@ -1,41 +1,39 @@
 ## ANEXO IV — Licenciatura em Ensino de Biologia o Geologia
 
-1 - Área científica do curso:
+1 - Áreas científicas do curso:
 
-Biologia e Geologia.
+a) Biologia;
+
+b) Geologia;
+
+c) Ciências da Educação.
 
 2 - Duração normal do curso:
 
-5 anos lectivos.
+Cinco anos lectivos.
 
 3 - Condições necessárias à concessão do grau:
 
-a) 143 unidades de crédito;
+a) Obtenção de um mínimo de 139 unidades de crédito;
 
-b) Aprovação em estágio pedagógico.
+b) Aprovação no estágio pedagógico.
 
 4 - Áreas científicas e distribuição das unidades de crédito:
 
-4.1 - Obrigatórias:
+4.1 - Áreas científicas obrigatórias:
 
-4.1.1 - Ciências da Educação ... 28
+a) Ciências da Educação ... 28
 
-4.1.2 - Biologia ... 49
+b) Biologia ... 52,5
 
-4.1.3 - Geologia ... 28
+c) Geociências ... 31,5
 
-4.1.4 - Física ... 3,5
+d) Física ... 3,5
 
-4.1.5 - Química ... 9
+e) Química ... 9
 
-4.1.6 - Matemática ... 6,5
+f) Matemática ... 6,5
 
-4.2 - Optativas:
+4.2 - Seminário científico-pedagógico ... 8
 
-4.2.1 - Ciências da Educação ... 11
-
-4.2.2 - Biologia ... 11
-
-4.2.3 - Geologia ... 11
-
-4.3 - Seminário (monografia) ... 8
+> Alterado pelo/a [Portaria n.º 880/89](https://diariodarepublica.pt/dr/detalhe/portaria/880-1989-548823), publicado em 1989-10-11.

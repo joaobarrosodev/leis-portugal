@@ -1,39 +1,37 @@
 ## ANEXO V — Licenciatura em Ensino de Física e Química
 
-1 - Área científica do curso:
+1 - Áreas científicas do curso:
 
-Física e Química
+a) Física;
+
+b) Química;
+
+c) Ciências da Educação.
 
 2 - Duração normal do curso:
 
-5 anos lectivos.
+Cinco anos lectivos.
 
 3 - Condições necessárias à concessão do grau:
 
-a) 140 unidades de crédito;
+a) Obtenção de um mínimo de 134 unidades de crédito;
 
-b) Aprovação em estágio pedagógico.
+b) Aprovação no estágio pedagógico.
 
 4 - Áreas científicas e distribuição das unidades de crédito:
 
-4.1 - Obrigatórias:
+4.1 - Áreas científicas obrigatórias:
 
-4.1.1 - Ciências da Educação ... 28
+a) Ciências da Educação ... 28
 
-4.1.2 - Física ... 37,5
+b) Física ... 40,5
 
-4.1.3 - Química ... 34,5
+c) Química ... 38
 
-4.1.4 - Matemática ... 16
+d) Matemática ... 16
 
-4.1.5 - Electrónica ... 3,5
+e) Electrónica ... 3,5
 
-4.2 - Optativas:
+4.2 - Seminário científico-pedagógico ... 8
 
-4.2.1 - Ciências da Educação ... 12,5
-
-4.2.2 - Física ... 12,5
-
-4.2.3 - Química ... 12,5
-
-4.3 - Seminário (monografia) ... 8
+> Alterado pelo/a [Portaria n.º 880/89](https://diariodarepublica.pt/dr/detalhe/portaria/880-1989-548823), publicado em 1989-10-11.
