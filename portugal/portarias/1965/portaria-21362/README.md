@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-06-30 | Portaria n.º 21362 |
+| 1976-06-01 | Portaria n.º 820/73 e mais 1 ato |
