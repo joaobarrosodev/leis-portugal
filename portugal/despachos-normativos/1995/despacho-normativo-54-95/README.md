@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-09-18 | Despacho Normativo n.º 54/95 |
+| 1996-10-16 | Despacho Normativo n.º 41/96 |
