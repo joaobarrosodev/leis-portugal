@@ -1,7 +1,7 @@
-###### Artigo 109.º — (Notificações. Indeferimento tácito)
+###### Artigo 109.º — (Notificação)
 
-1. O interessado será notificado das resoluções preparatórias ou definitivas da Caixa e, em caso de recurso, da remessa do processo ao Ministro das Finanças e da respectiva decisão.
+1 - O interessado será notificado das resoluções preparatórias ou definitivas da Caixa.
 
 2. As notificações previstas no número anterior e quaisquer comunicações ao interessado serão feitas através do serviço a que o mesmo pertença, se estiver na efectividade.
 
-3. O prazo legal para a verificação do indeferimento tácito do recurso conta-se a partir da data em que o processo é recebido no Gabinete do Ministro.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/83 - Diário da República n.º 120/1983, Série I de 1983-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809), em vigor a partir de 1983-05-30

@@ -236,7 +236,9 @@
 
 [Artigo 108.º — (Competência para as resoluções)](estatuto-da-aposentacao/artigo-0108.md)
 
-[Artigo 109.º — (Notificações. Indeferimento tácito)](estatuto-da-aposentacao/artigo-0109.md)
+[Artigo 108.º-A — (Recurso hierárquico)](estatuto-da-aposentacao/artigo-0108-a.md)
+
+[Artigo 109.º — (Notificação)](estatuto-da-aposentacao/artigo-0109.md)
 
 [Artigo 110.º — (Consulta do processo)](estatuto-da-aposentacao/artigo-0110.md)
 

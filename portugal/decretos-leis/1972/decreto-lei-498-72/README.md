@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1979-07-01 | Decreto-Lei n.º 191-A/79 |
 | 1983-02-13 | Decreto-Lei n.º 75/83 |
 | 1983-02-23 | Decreto-Lei n.º 101/83 |
+| 1983-05-30 | Decreto-Lei n.º 214/83 |
