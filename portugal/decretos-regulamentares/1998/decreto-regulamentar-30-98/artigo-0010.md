@@ -18,7 +18,7 @@ g) A remoção e ou dano de quaisquer substratos marinhos;
 
 h) O lançamento de águas residuais de uso doméstico e outras susceptíveis de causarem poluição no mar, no solo ou no subsolo;
 
-i) A prática de actividades susceptíveis de perturbar e deteriorar os factores naturais da área localizada entre as Buzinas e a Pedra Negra no período compreendido entre 1 de Fevereiro e 1 de Julho, nomeadamente o trânsito ou permanência de qualquer embarcação no período compreendido entre 1 de Fevereiro e 1 de Julho a uma distância inferior a 250 m da linha de costa;
+i) A prática de actividades susceptíveis de perturbar e deteriorar os factores naturais da área localizada entre as Buzinas e a Pedra Negra, nomeadamente a navegação de embarcações de recreio com motor no Carreiro Maldito e no rio da Poveira, no período compreendido entre 1 de Fevereiro e 1 de Julho;
 
 j) A prática de actividades desportivas susceptíveis de provocarem poluição ou ruído ou de deteriorarem os factores naturais da área, nomeadamente a motonáutica competitiva e a utilização de motos de água e similares;
 
@@ -28,7 +28,7 @@ m) A permanência de embarcações atracadas nos cais do Carreiro do Mosteiro e 
 
 n) A utilização de aparelhos de amplificação sonora e receptores de radiodifusão, excepto quando usados no interior dos edifícios e das embarcações, desde que não sejam audíveis do exterior, ou quando usados como objectos estritamente militares ou de sinalização sonora de auxílio à navegação;
 
-o) A utilização de quaisquer veículos terrestres motorizados e de motores, com excepção dos adstritos às actividades da Reserva Natural, Câmara Municipal de Peniche, Direcção de Faróis e outros serviços públicos;
+o) A utilização de quaisquer veículos terrestres motorizados e de motores de combustão na área terrestre da Reserva, com excepção dos adstritos às actividades da Reserva Natural, da Câmara Municipal de Peniche, Direcção de Faróis e outros serviços públicos;
 
 p) A prática de foguear, excepto nas áreas com infra-estruturas a isso destinadas;
 
@@ -43,3 +43,5 @@ t) A navegação no Carreiro do Mosteiro, na zona compreendida entre a praia e a
 u) A instalação ou afixação de mensagens e a inscrição ou pintura mural, de carácter temporário ou permanente, incluindo a colocação de meios amovíveis, fora do perímetro dos aglomerados urbanos, com excepção da sinalização específica da área protegida, da Câmara Municipal ou da Marinha;
 
 v) A caça e a pesca, nos termos do disposto nos artigos 13.º e 14.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 32/99 - Diário da República n.º 294/1999, Série I-B de 1999-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/32-1999-654500), em vigor a partir de 1999-12-21

@@ -42,4 +42,6 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Limites da Reserva Natural](anexo-i/anexo.md)
