@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-03-27 | Decreto Regulamentar Regional n.º 4/85/A |
 | 1985-05-31 | Declaração |
+| 1988-10-27 | Decreto Regulamentar Regional n.º 60/88/A |
