@@ -90,11 +90,13 @@ d) Seminário ... 5
 
 2.4 - Ramo de Expressão Artística/Dança:
 
-a) Teoria de Eprssão Artística ... 10
+a) Teoria da Expressão Artística ... 10
 
-b) Técnicas Corporais de Expressão Artística ... 22
+b) Técnicas Corporais da Expressão Artística ... 22
 
-c) Teoria e Metodologia da Dança ... 3
+c) Teoria e Metodologia da Dança ... 23
+
+> Alterado pelo/a [Portaria n.º 766/85](https://diariodarepublica.pt/dr/detalhe/portaria/766-1985-178344), publicado em 1985-10-10.
 
 d) Desenvolvimento e Gestão ... 3
 
@@ -102,7 +104,9 @@ e) Seminário ... 5
 
 2.5 - Ramo de Ergonomia:
 
-a) Teoria do Rendimento Humano ... 2
+a) Teoria do Rendimento Humano ... 22
+
+> Alterado pelo/a [Portaria n.º 766/85](https://diariodarepublica.pt/dr/detalhe/portaria/766-1985-178344), publicado em 1985-10-10.
 
 b) Análise de Postos de Trabalho ... 12
 
