@@ -1,0 +1,7 @@
+###### Artigo 54.º
+
+1. Uma pessoa que exerça, num Estado-Membro, as actividades da pessoa referida no artigo 52.o, no momento da entrada em vigor da Directiva 81/851/CEE, sem obedecer ao disposto no artigo 53.o, está qualificada para continuar a exercer estas actividades neste Estado.
+
+2. O titular de um diploma, certificado ou outro título, sancionando um ciclo de formação universitária - ou um ciclo de formação considerado equivalente pelo Estado-Membro em causa - num curso científico que o habilite a exercer as actividades da pessoa referida no artigo 52.o, em conformidade com a legislação deste Estado, pode - quando tiver iniciado a sua formação antes de 9 de Outubro de 1981 - ser considerado qualificado para assumir, neste Estado, as funções da pessoa referida no artigo 52.o, na condição de ter previamente exercido, antes de 9 de Outubro de 1991, durante pelo menos dois anos, numa ou várias empresas que tenham obtido a autorização de fabrico, actividades de fiscalização da produção e/ou actividades de análise qualitativa e quantitativa das substâncias activas, bem como de ensaios e verificações necessários para assegurar a qualidade dos medicamentos veterinários, sob a autoridade directa de uma pessoa referida no artigo 52.o
+
+Quando o interessado tiver adquirido a experiência prática referida no primeiro parágrafo antes de 9 de Outubro de 1971, exigir-se-á um ano suplementar de experiência prática que corresponda às condições referidas no primeiro parágrafo e seja efectuado imediatamente antes do exercício destas actividades.
