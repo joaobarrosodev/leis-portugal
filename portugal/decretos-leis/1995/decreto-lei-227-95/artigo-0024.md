@@ -1,5 +1,7 @@
 ###### Artigo 24.º — Remunerações
 
-1 - A estrutura indiciária da carreira de inspecção superior consta do mapa II anexo ao presente diploma, que dele faz parte integrante.
+1 - Ao exercício de funções do pessoal de inspecção corresponde o estatuto remuneratório do lugar de origem, com todas as regalias ao mesmo inerentes.
 
-2 - Os estagiários são remunerados de acordo com o mapa mencionado no número anterior, sem prejuízo do direito de opção pela remuneração do lugar de origem, no caso de pessoal já vinculado à função pública.
+2 - O pessoal dirigente e de inspecção tem direito a um suplemento correspondente a 30% do vencimento base ilíquido, o qual é considerado para todos os efeitos como vencimento, nomeadamente para efeitos do cálculo dos subsídios de férias e de Natal, bem como da pensão de aposentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1996-09-01

@@ -1,5 +1,5 @@
 ###### Artigo 30.º — Preenchimento transitório de lugares
 
-1 - Durante o período transitório de três anos, a contar da data da entrada em vigor do presente diploma, a IGAI pode, por conta das vagas de lugares de acesso da carreira de inspecção superior que não possam ser preenchidas por funcionários de categoria imediatamente inferior, nomear para lugares de ingresso tantos funcionários quantas as vagas existentes na outras categorias da mesma carreira.
+Durante três anos contados a partir da data da primeira tomada de posse do inspector-geral, a IGAI pode, nos termos da lei e dentro das respectivas dotações orçamentais, recorrer à contratação de pessoal técnico e administrativo devidamente habilitado.
 
-2 - Para os efeitos do disposto no número anterior, a categoria de ingresso da carreira de inspecção superior corresponde à categoria de inspector, nos termos do presente diploma.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1996-09-01

@@ -44,15 +44,17 @@
 
 #### Secção I — Quadro e carreiras
 
-[Artigo 17.º — Quadros e dotação do pessoal](artigo-0017.md)
+[Artigo 17.º — Quadro privativo](artigo-0017.md)
 
 [Artigo 18.º — Pessoal dirigente](artigo-0018.md)
 
-[Artigo 19.º — Carreira de inspecção superior](artigo-0019.md)
+[Artigo 18.º-A — Pessoal de chefia](artigo-0018-a.md)
 
-[Artigo 20.º — Ingresso na carreira de inspecção superior](artigo-0020.md)
+[Artigo 19.º — Pessoal de inspecção](artigo-0019.md)
 
-[Artigo 21.º — Acesso na carreira de inspecção superior](artigo-0021.md)
+[Artigo 20.º — Função de interesse público](artigo-0020.md)
+
+[Artigo 21.º — Recrutamento do pessoal de inspecção](artigo-0021.md)
 
 [Artigo 22.º — Estágio](artigo-0022.md)
 
@@ -72,8 +74,16 @@
 
 [Artigo 29.º — Regime de prestação do trabalho](artigo-0029.md)
 
+[Artigo 29.º-A — Uso e porte de arma](artigo-0029-a.md)
+
+[Artigo 29.º-B — Garantias](artigo-0029-b.md)
+
 ### Capítulo IV — Disposições transitórias
 
 [Artigo 30.º — Preenchimento transitório de lugares](artigo-0030.md)
 
 [Artigo 31.º — Valor do suplemento](artigo-0031.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo

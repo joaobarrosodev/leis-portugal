@@ -1,5 +1,7 @@
-###### Artigo 19.º — Carreira de inspecção superior
+###### Artigo 19.º — Pessoal de inspecção
 
-1 - O pessoal de inspecção e fiscalização integra uma carreira de inspecção superior de regime especial.
+1 - O pessoal de inspecção integra um corpo especial sujeito a regime próprio e não se desenvolve em carreira.
 
-2 - A carreira de inspecção desenvolve-se pelas categorias de inspector superior principal, inspector superior, inspector principal e inspector.
+2 - As categorias do pessoal de inspecção são as de inspector superior principal, inspector superior e inspector principal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1996-09-01

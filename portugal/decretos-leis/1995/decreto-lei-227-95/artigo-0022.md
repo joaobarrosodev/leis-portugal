@@ -7,3 +7,5 @@
 3 - A desistência e a não admissão dos estagiários aprovados que excedam o número de vagas fixado implica a imediata cessação da comissão de serviço extraordinária ou a rescisão do contrato administrativo de provimento sem que tal confira direito a qualquer indemnização.
 
 4 - O regulamento do estágio é aprovado por portaria do Ministro da Administração Interna.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1998-09-01

@@ -2,7 +2,7 @@
 
 1 - Compete ao SIF:
 
-a) Realizar inspecções, inquéritos e sindicâncias aos serviços centrais, aos governos civis e às forças e serviços de segurança integrados na orgânica do MAI;
+a) Realizar inspecções, inquéritos, sindicâncias e processos de averiguações aos serviços centrais, aos governos civis e às forças e serviços de segurança integrados na orgânica do MAI;
 
 b) Averiguar do cumprimento das disposições legais e regulamentares, das instruções superiores e dos programas e planos aprovados por parte dos serviços referidos na alínea anterior;
 
@@ -25,3 +25,5 @@ c) Proceder ao tratamento da legislação e demais documentação de interesse p
 d) Elaborar estudos, pareceres e informações sobre matérias da competência do SIF;
 
 e) Desenvolver e gerir aplicações informáticas, nomeadamente bases de dados sobre matérias de interesse para o SIF.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1996-09-01
