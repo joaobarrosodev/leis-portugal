@@ -1,3 +1,15 @@
 ###### Artigo 17.º
 
-Os emolumentos devidos, nos termos do artigo 7.º do decreto n.º 12:445, de 29 de Setembro de 1926, pela entrada de um requerimento pedindo licença prévia de estabelecimento de uma instalação eléctrica de serviço público, bem como os que são devidos pela entrada do respectivo requerimento de vistoria e pela realização desta, serão cobrados por uma só vez, juntamente com a taxa de licença de estabelecimento a que se refere o artigo 23.º
+1. O projecto deve ser acompanhado de um termo de responsabilidade pela sua elaboração, assinado por um engenheiro electrotécnico ou engenheiro técnico da especialidade de electrotecnia.
+
+2. Todas as peças do projecto serão rubricadas pelo técnico responsável, à excepção da última peça escrita, onde deverá constar a assinatura, o nome por extenso e as referências da inscrição na Direcção-Geral dos Serviços Eléctricos.
+
+3. É mantida a faculdade de assinar termos de responsabilidade aos indivíduos que, à data da publicação deste Regulamento, eram considerados habilitados para o fazer e se encontrem inscritos no registo para tal existente na Direcção-Geral dos Serviços Eléctricos.
+
+4. A Direcção-Geral dos Serviços Eléctricos inscreverá, em cadastro especial, os técnicos que satisfaçam todas as condições para assumir as responsabilidades pela elaboração do projecto e exploração das instalações eléctricas, de harmonia com as exigências constantes do diploma a que se refere o número seguinte.
+
+5. O exercício da actividade do técnico responsável será regulamentado por diploma conjunto dos Ministérios da Indústria e Tecnologia e do Trabalho.
+
+6. O termo de responsabilidade pode dizer respeito à elaboração do projecto e à exploração das instalações e referir-se ao conjunto das instalações do requerente ou a parte desse conjunto. Nestes dois últimos casos é dispensável a apresentação de um termo de responsabilidade por cada pedido.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

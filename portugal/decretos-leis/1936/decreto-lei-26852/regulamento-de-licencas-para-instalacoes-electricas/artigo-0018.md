@@ -1,11 +1,25 @@
 ###### Artigo 18.º
 
-Após a recepção do projecto a Repartição dos Serviços Eléctricos procederá ao seu estudo dentro do menor prazo compatível com as exigências do serviço e verificará se êle se apresenta instruído com os documentos e esclarecimentos essenciais de apreciação, e na sua falta exigirá que lhe sejam apresentados pelo requerente num prazo que poderá variar de quinze a sessenta dias, conforme a importância dos documentos pedidos.
+1. Após a recepção do projecto, a Direcção-Geral dos Serviços Eléctricos verificará se ele se apresenta instruído com os documentos e esclarecimentos essenciais de apreciação, exigindo, na sua falta, que lhe sejam apresentados pelo requerente, e procederá ao seu estudo.
 
-§ 1.º A falta de apresentação dos documentos exigidos dentro do prazo estabelecido poderá dar lugar a que o processo seja arquivado.
+A Direcção-Geral dos Serviços Eléctricos poderá mandar introduzir no projecto as modificações que julgar indispensáveis para garantir a segurança da instalação e do público ou para fazer respeitar as disposições de segurança fixadas nos respectivos regulamentos. Se as modificações forem de pequena importância, não justificando a exigência da substituição ou alteração do projecto, poderão ser impostas na licença sob a forma de cláusulas, que serão comunicadas ao interessado ou anotadas no próprio projecto e nas respectivas cópias, o que, em qualquer dos casos, obrigará o requerente a observá-las escrupulosamente.
 
-§ 2.º A Repartição dos Serviços Eléctricos poderá mandar introduzir no projecto as modificações que julgar indispensáveis para garantir a segurança da instalação e do público em geral ou para fazer respeitar as normas de segurança fixadas nos regulamentos técnicos. Se estas modificações forem de pequena importância, não justificando a exigência da substituição ou alteração do projecto, poderão ser impostas na licença sob a forma de cláusulas, que serão comunicadas ao interessado, ou ser anotadas no próprio projecto e nas respectivas cópias, ficando em qualquer dos casos o requerente obrigado a observá-las escrupulosamente.
+2. Os elementos referidos no número anterior serão apresentados pelo requerente num prazo que poderá variar de quinze a sessenta dias, conforme a importância dos documentos pedidos. A falta de apresentação dos elementos no prazo fixado poderá dar lugar a que o processo seja arquivado.
 
-§ 3.º Se o cumprimento integral das normas técnicas estabelecidas para as interferências com as linhas de telecomunicação apresentar dificuldades graves que a Repartição dos Serviços Eléctricos não possa por si só resolver, ou se surgir qualquer dúvida na apreciação do projecto por desconhecimento das características das linhas de telecomunicação existentes ou de quaisquer pormenores da técnica da transmissão telefónica ou telegráfica, a Repartição dos Serviços Eléctricos entender-se-á directamente com a Direcção dos Serviços de Estudos, Construção e Conservação, da Administração Geral dos Correios e Telégrafos, que lhe prestará a colaboração necessária para a habilitar a remover as dificuldades surgidas.
+3. Sempre que se trate de linhas de alta tensão que cruzem linhas de telecomunicação ou tenham extensão superior a 500 m, consultar-se-ão os Correios e Telecomunicações de Portugal, enviando-se-lhes os elementos para a conveniente apreciação das eventuais interferências.
 
-§ 4.º Das imposições feitas pela Repartição dos Serviços Eléctricos poderão os interessados recorrer para o Ministro das Obras Públicas e Comunicações, que ouvirá o parecer da Junta de Electrificação Nacional.
+4. No caso de o pedido de licença abranger linhas de alta ou baixa tensão que atravessem caminhos de ferro entre agulhas de estação ou ocupem terrenos dos mesmos, atravessem rios navegáveis ou ocupem a zona de estradas nacionais ou outras sujeitas à jurisdição da Junta Autónoma de Estradas, proceder-se-á a consultas nos termos do Decreto-Lei n.º 30349 e do Decreto n.º 30350, de 2 de Abril de 1940. Proceder-se-á igualmente a consulta no caso de linhas de alta ou baixa tensão que cruzem caminhos de ferro electrificados.
+
+5. Além das consultas indicadas nos números anteriores, deverão consultar-se outros departamentos oficiais sempre que as instalações interfiram com os seus domínios ou actividades.
+
+6. A falta de resposta, no prazo de trinta dias, das entidades consultadas nos números anteriores é considerada como parecer favorável.
+
+7. A Direcção-Geral dos Serviços Eléctricos procederá, para os processos convenientemente instruídos e não abrangidos pelo número seguinte, ao seu estudo, por forma que a guia da taxa de licença de estabelecimento seja emitida no prazo de sessenta dias contados da data de entrada do pedido.
+
+8. Nos processos em que houver lugar à realização das consultas previstas nos n.os 3, 4 e 5 ou à publicação dos éditos previstos no artigo 19.º, a expedição dos ofícios para concretização daquelas formalidades deverá verificar-se no prazo referido no número anterior e a das guias quinze dias após a recepção das respostas.
+
+9. No caso dos processos deficientemente instruídos ou cujo andamento dependa de terceiros, os prazos referidos nos n.os 6 e 7 contar-se-ão a partir da recepção dos elementos que impedem o seu andamento. Do facto deve ser dado conhecimento ao requerente.
+
+10. Os prazos referidos nos números anteriores não se aplicam às obras comparticipadas pelo Estado, atendendo ao planeamento a que as mesmas estão sujeitas.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

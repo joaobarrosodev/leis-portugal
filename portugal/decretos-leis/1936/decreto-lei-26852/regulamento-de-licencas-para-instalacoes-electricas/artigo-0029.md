@@ -1,17 +1,11 @@
 ###### Artigo 29.º
 
-Com o fim de serem dispensadas da apresentação dos desenhos e cálculos dos postes de cada linha ou ramal, exigidos nas alíneas f) e j) do artigo 15.º, poderão as emprêsas concessionárias do Estado para distribuição de energia eléctrica em alta tensão requerer a aprovação de um projecto geral de postes-tipo a empregar nas suas linhas; êsses postes poderão ser diferentes conforme a secção, o número e a natureza dos condutores empregados, o vão adoptado, a tensão de serviço e as diversas condições de exploração a que são destinados.
+1. Com o fim de ser dispensada em todos os projectos a que se refere o artigo 15.º a inclusão dos desenhos, descrições, cálculos, etc., que sejam comuns a diversas instalações, poderão os distribuidores e os fabricantes de equipamentos e materiais para instalações eléctricas requerer a aprovação de um projecto de instalações eléctricas tipo ou elementos tipo de instalações eléctricas.
 
-§ 1.º O projecto geral de postes-tipo será normalmente entregue em triplicado, mas a Repartição dos Serviços Eléctricos poderá pedir a apresentação de um quarto exemplar, sempre que a área da concessão da emprêsa requerente não esteja toda compreendida dentro da área de uma secção de fiscalização.
+2. O projecto a que se refere o número anterior será elaborado de acordo com o artigo 15.º, na parte aplicável, e será apresentado em triplicado se as instalações do requerente se situarem apenas dentro da área de uma direcção de fiscalização. Se a zona abrangida pelas instalações disser respeito a mais de uma direcção de fiscalização, o número de exemplares do projecto será aumentado em conformidade.
 
-§ 2.º O projecto geral dos postes-tipo compreenderá, além de quaisquer outros elementos que a Repartição dos Serviços Eléctricos julgue em cada caso necessários para a sua apreciação, as seguintes peças:
+3. As instalações tipo e os elementos tipo das instalações deverão ter uma designação, constituída por letras e números, para se identificarem nos projectos.
 
-a) Desenhos de todos os tipos de postes, tendo cada tipo uma designação especial por meio de números ou de letras, que sirva para fàcilmente o distinguir dos restantes;
+4. A aprovação do projecto das instalações tipo e dos elementos tipo das instalações compete ao director-geral dos Serviços Eléctricos.
 
-b) Desenhos dos isoladores a empregar em cada caso;
-
-c) Cálculo completo de cada um dos tipos de postes para as condições mais desfavoráveis em que possa ser empregado e do respectivo maciço de fundação, supondo o poste colocado em terreno de resistência média;
-
-d) Cálculo mecânico das linhas, justificando o valor da tensão máxima dos condutores que fôr adoptado para o cálculo de cada um dos tipos de postes.
-
-§ 3.º A aprovação dos projectos gerais de postes-tipo compete ao presidente da Junta de Electrificação Nacional.
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

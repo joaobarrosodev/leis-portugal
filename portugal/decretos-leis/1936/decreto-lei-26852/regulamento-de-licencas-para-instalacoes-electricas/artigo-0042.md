@@ -1,5 +1,13 @@
 ###### Artigo 42.º
 
-O chefe da secção de fiscalização eléctrica mandará, dentro do menor prazo compatível com as exigências do serviço, proceder a essa vistoria, na qual se verificará se o estabelecimento da instalação satisfaz a todas as prescrições técnicas e de segurança regulamentares, fazendo-se as medidas e ensaios necessários para apreciar devidamente as condições do seu funcionamento e da segurança da sua exploração, devendo o funcionário ou funcionários que procederem à vistoria elaborar um relatório, do qual constarão os resultados das medidas e ensaios efectuados, bem como o seu parecer e propostas fundamentadas sôbre o assunto, tendo especialmente em vista a segurança pública e a da exploração da instalação e das canalizações telegráficas, telefónicas e outras preexistentes.
+1. Os requerimentos de vistoria referentes a instalações eléctricas de serviço público, ou de serviço particular de 1.º e 2.º categorias, deverão ser acompanhados de um termo de responsabilidade pela sua exploração, dispensando a sua apresentação se o termo de responsabilidade pela elaboração do projecto abranger também a responsabilidade pela exploração.
 
-§ único. Quando se tratar de rêdes de baixa tensão deverão em geral fazer-se, se as necessidades do serviço o permitirem, medições da tensão nos pontos extremos da rêde e nos seus pontos de alimentação, quanto possível à hora da carga máxima, para verificar se a queda de tensão nos condutores excede as tolerâncias admissíveis.
+2. A responsabilidade pela exploração das instalações deve ser assumida por um engenheiro electrotécnico ou engenheiro técnico da especialidade de electrotecnia. Para instalações de tensão até 30 kV e potência até 250 kVA o termo de responsabilidade pode ser assinado por um montador electricista com o curso das escolas industriais ou equivalente.
+
+3. São aplicáveis à responsabilidade pela exploração as disposições dos n.os 2 a 6 do artigo 17.º
+
+4. A responsabilidade pela exploração das instalações pertencentes a uma entidade deverá, em regra, ser assumida por um único técnico. Contudo, quando se tratar de um conjunto de instalações importantes, poderão aceitar-se diferentes técnicos responsáveis.
+
+5. Se o pedido de vistoria não for acompanhado do termo de responsabilidade, no caso de este ter sido apresentado anteriormente, deverá o requerimento ser assinado também pelo técnico responsável.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

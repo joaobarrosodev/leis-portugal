@@ -1,17 +1,35 @@
 ###### Artigo 27.º
 
-As pequenas modificações das rêdes de distribuição de energia eléctrica em baixa tensão já autorizadas, constando de substituição de postes, desvios de traçado de extensão não superior a 500 metros, ou refôrço da secção dos condutores existentes, e o estabelecimento de novos ramais numa zona já servida por uma rêde de distribuição autorizada, da qual constituam ampliações, desde que nenhum dos ramais a instalar tenha uma extensão superior a 500 metros, não necessitam de licença prévia; estas modificações e ampliações só poderão porém entrar em exploração depois de vistoriadas e aprovadas pela fiscalização técnica do Govêrno.
+1. Não carecem de licença de estabelecimento as instalações eléctricas a seguir indicadas, desde que não sejam comparticipadas pelo Estado, com o condicionamento indicado no n.º 2:
 
-§ 1.º Para êste efeito, logo que estejam concluídos os trabalhos de estabelecimento das obras abrangidas pelas disposições dêste artigo, deverá o concessionário enviar à respectiva secção de fiscalização, acompanhando o requerimento de vistoria, um projecto em triplicado, assinado pelo técnico responsável da respectiva rêde, compreendendo:
+a) Linhas de alta tensão subterrâneas, de tensão nominal inferior a 60 kV, e suas modificações;
 
-a) Planta geral da área em que ficam situadas as modificações ou ampliações feitas, indicando o seu traçado, o número e as secções dos condutores empregados, designando a parte aérea e a subterrânea, a distribuição provável das cargas, a extensão de cada ramal ou dos desvios de traçado, e indicando claramente quais as linhas da antiga rêde que alimentam os novos ramais e a composição dessas mesmas linhas;
+b) Alterações de tensão ou de número e secção de condutores de linhas de alta tensão aéreas se as novas características já estavam previstas no projecto que serviu de base ao licenciamento;
 
-b) Uma pequena memória descritiva e justificativa da instalação, indicando as condições gerais do seu estabelecimento e da sua exploração e os tipos de apoios, suportes e isoladores empregados;
+c) Linhas aéreas de alta tensão, de tensão nominal superior a 1 kV e inferior a 60 kV, com extensão não superior a 500 m, sem cruzamentos nem travessias, quando os terrenos atravessados pertencerem exclusivamente ao proprietário da linha ou da instalação a abastecer;
 
-c) Desenhos dos apoios empregados, se forem de tipo diferente dos existentes na antiga rêde.
+d) Linhas aéreas de alta tensão, de tensão nominal não superior a 1 kV;
 
-§ 2.º O projecto a que se refere o parágrafo anterior poderá ser dispensado quando se tratar de pequenas modificações ou ampliações de carácter temporário que se tornem necessárias para efeito da execução de obras estranhas à instalação ou por motivos semelhantes. Nesses casos as secções de fiscalização autorizarão essas modificações ou ampliações por ofício, a requerimento do interessado, impondo as condições de segurança que julgarem convenientes, independentemente de conhecimento superior.
+e) Subestações de transformação ou de conversão, de tensão inferior a 60 kV;
 
-§ 3.º Se a rêde ampliada ou modificada não tiver declaração de utilidade pública e os novos traçados ocuparem quaisquer domínios públicos ou particulares, só poderão ser estabelecidos depois de obtidas pelo concessionário as autorizações para essa ocupação, dadas pelas entidades competentes. Em caso contrário aplicar-se-á a doutrina do § 3.º do artigo 26.º
+f) Postos de transformação e ou de corte, de tensão inferior a 60 kV;
 
-§ 4.º As instalações abrangidas pelas disposições dêste artigo só poderão ser estabelecidas dentro da área da respectiva concessão, ficando sujeitas a todas as determinações do caderno de encargos. No caso de não serem respeitadas essas determinações ou de as ampliações feitas excederem a área da concessão, o concessionário incorre na penalidade imposta pelo § 1.º do artigo 59.º
+g) Modificações, incluindo aumentos de potência, alterações de tensão de subestações, postos de transformação e ou de corte;
+
+h) Redes de distribuição de energia eléctrica em baixa tensão;
+
+i) Instalações de telecomunicação, com exclusão das radioeléctricas, auxiliares da exploração dos serviços públicos de produção, transporte ou distribuição de energia eléctrica e instalações de telecomando ou sinalização dos serviços públicos de abastecimento de águas, saneamento e incêndios;
+
+j) As instalações indicadas nos n.os 2 e 4 do artigo 9.º, quando de serviço público.
+
+2. A dispensa de licença de estabelecimento para as instalações enumeradas nas alíneas a), d), h), e i) do n.º 1 só é consentida quando as instalações não interferirem com estradas nacionais fora de aglomerados populacionais, caminhos de ferro ou com rios, ou que ocupem terrenos do distribuidor ou dos proprietários servidos pelas instalações a estabelecer.
+
+3. A entidade que pretender estabelecer uma instalação abrangida pelo n.º 1 deverá, antes de iniciar os trabalhos, apresentar à direcção de fiscalização eléctrica respectiva um projecto, em triplicado, elaborado de acordo com a parte aplicável do artigo 15.º, observando também o disposto no artigo 16.º acompanhado de comunicação da data prevista para o início dos trabalhos.
+
+4. O projecto a que se refere o n.º 3 pode ser dispensado para as instalações abrangidas pela alínea a) do n.º 1 se se tratar de ampliações ou modificações que não excedam 1000 m de extensão, devendo, porém, até ao fim de Junho do ano seguinte àquele em que foram efectuados os trabalhos, ser apresentados, em triplicado, na direcção de fiscalização eléctrica respectiva, por subestação ou posto de corte, uma pequena memória descritiva e uma planta com os traçados da rede, indicando os tipos e secções dos traçados.
+
+5. Para as instalações indicadas nas alíneas a), d), h) e i) do n.º 1 que ocupem estradas nacionais proceder-se-á à execução dos trabalhos como prescreve o Decreto n.º 30350, de 2 de Abril de 1940.
+
+6. Para a abertura à exploração deverá o interessado, após a conclusão dos trabalhos, requerer a vistoria como prescreve o artigo 41.º, salvo se se tratar de instalações abrangidas pelo n.º 4.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

@@ -1,5 +1,7 @@
 ###### Artigo 47.º
 
-A licença de exploração será concedida por meio de um título, que, pela Repartição dos Serviços Eléctricos, será enviado ao interessado, e do qual constará uma descrição sumária da instalação, indicando a sua potência, tensão, destino, comprimento das linhas de alta tensão e outros esclarecimentos que forem necessários para a identificar, a data em que foi concedida a licença de estabelecimento e a entidade que a concedeu, a data em que foi realizada a primeira vistoria e a data do despacho do presidente da Junta de Electrificação Nacional que mandou conceder a licença de exploração. Êste título será assinado pelo chefe da secção de licenças da Repartição dos Serviços Eléctricos.
+1. Para as instalações eléctricas de serviço particular de 2.º categoria cuja vistoria tenha sido delegada no respectivo distribuidor proceder-se-á de forma análoga ao indicado no artigo 45.º, dando conhecimento à respectiva direcção de fiscalização.
 
-§ único. No caso das instalações abrangidas pelas disposições do artigo 27.º não se passará título de licença, mas um dos exemplares do projecto será devolvido ao concessionário, devidamente visado, acompanhado de um ofício em que lhe será dado conhecimento do despacho que autorizou a exploração, o qual poderá ser também averbado nas peças do projecto, se o concessionário assim o desejar.
+2. O distribuidor só ligará à sua rede a instalação se ela satisfizer ao prescrito no n.º 4 do artigo 45.º e discriminará todas as deficiências verificadas, devolvendo o projecto que anteriormente lhe fora remetido pela direcção de fiscalização eléctrica, que oportunamente efectuará a vistoria.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

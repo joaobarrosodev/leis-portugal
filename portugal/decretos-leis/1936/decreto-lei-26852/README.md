@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1936-07-30 | Decreto-Lei n.º 26852 |
 | 1936-10-01 | Rectificação |
 | 1976-04-06 | Decreto-Lei n.º 229/76 |
+| 1976-06-10 | Decreto-Lei n.º 446/76 |
