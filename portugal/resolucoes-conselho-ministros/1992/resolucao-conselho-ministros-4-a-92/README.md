@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-02-04 | Resolução do Conselho de Ministros n.º 4-A/92 |
+| 1992-02-29 | Declaração de Rectificação n.º 19/92 |
