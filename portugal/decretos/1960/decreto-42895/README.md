@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-03-31 | Decreto n.º 42895 |
+| 1977-02-23 | Decreto Regulamentar n.º 14/77 |
