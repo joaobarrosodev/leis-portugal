@@ -4,7 +4,7 @@
 
 2 - Em representação do responsável pelo respectivo departamento, poderão ser nomeados para o CPO:
 
-a) Um representante de cada um dos Ministérios da Agricultura e Pescas, da Educação, das Finanças, da Coordenação Económica e do Plano, da Habitação e Obras Públicas, da Indústria e dos Transportes e Comunicações, nomeado pelo respectivo Ministro;
+a) Um representante de cada um dos ministérios ou secretarias de Estado que tenham actividades relacionadas com a oceanologia, nomeadamente ambiente marinho, aquacultura, defesa nacional, direito do mar, educação, energia dos oceanos, engenharia oceânica, finanças, indústria, obras públicas, oceanografia, ordenamento do litoral, pescas, plano, portos, recursos oceânicos, relações internacionais e transportes marítimos;
 
 b) Um representante da Marinha, nomeado pelo Chefe do Estado-Maior da Armada;
 
@@ -19,3 +19,5 @@ d) Um representante do Governo Regional da Madeira e um representante do Governo
 5 - Os membros da CPO são nomeados por dois anos, prorrogáveis por sucessivos períodos anuais.
 
 6 - Nas faltas e impedimentos dos membros da CPO referidos nas alíneas a) a d) do n.º 2 poderão ser designados, nos termos aí previstos, membros substitutos.
+
+> Alterado pelo/a [Portaria n.º 181/82 - Diário da República n.º 33/1982, Série I de 1982-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/181-1982-600479), em vigor a partir de 1982-02-14
