@@ -4,9 +4,11 @@ Ministério da Educação Nacional, 8 de Setembro de 1961. - O Ministro da Educa
 
 Regulamento do Prémio Prof. Abílio Aires
 
-Artigo 1.º O Prémio Prof. Abílio Aires será atribuído anualmente ao aluno distinto mais classificado na cadeira de Cálculo das Probabilidades da Faculdade de Ciências da Universidade do Porto.
+Artigo 1.º O Prémio Prof. Abílio Aires será atribuído anualmente ao aluno distinto da Faculdade de Ciências da Universidade do Porto mais classificado (por média aritmética) nas 2 disciplinas semestrais de Probabilidades e Estatística e de Análise Numérica e Cálculo Automático frequentadas desde 1976 até 1979 e de Probabilidades e Estatística e de Cálculo Automático frequentadas a Partir de 1980.
 
-§ único. Havendo dois ou mais alunos nas condições estabelecidas no corpo deste artigo, será o prémio atribuído àquele que se mostre viver em condições económicas mais desfavoráveis.
+§ único. Havendo 2 ou mais alunos nas condições estabelecidas no corpo deste artigo, será o prémio atribuído àquele que se mostre viver em condições económicas mais desfavoráveis.
+
+> Alterado pelo/a [Portaria n.º 909/83](https://diariodarepublica.pt/dr/detalhe/portaria/909-1983-442772), publicado em 1983-10-01.
 
 Art. 2.º O prémio será constituído pelo rendimento anual da importância de 16000$00, já entregue pelos seus instituidores, que vai ser convertida em certificado de renda perpétua assentado à Faculdade, adicionada de outras que porventura venham a ser oferecidas com idêntico fim.
 
