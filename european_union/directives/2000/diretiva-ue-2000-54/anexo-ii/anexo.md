@@ -1,0 +1,5 @@
+## ANEXO II — SINAL INDICATIVO DE PERIGO BIOLÓGICO
+
+[n.o 2, alínea e), do artigo 6.o]
+
+>PIC FILE= "L_2000262PT.002803.EPS">
