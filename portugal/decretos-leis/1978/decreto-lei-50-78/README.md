@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-03-28 | Decreto-Lei n.º 50/78 |
+| 1978-05-13 | Declaração |
