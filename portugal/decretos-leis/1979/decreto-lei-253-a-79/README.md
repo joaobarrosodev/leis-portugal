@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-07-27 | Decreto-Lei n.º 253-A/79 |
+| 1994-07-04 | leis-portugal (ato por identificar) |
