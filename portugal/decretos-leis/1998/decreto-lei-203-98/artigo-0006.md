@@ -18,8 +18,10 @@ g) A prontidão dos serviços prestados;
 
 h) O valor do equipamento que o salvador utilizou.
 
-2 - Pelo pagamento do salário de salvação marítima fixado nos termos do número anterior, respondem a embarcação e os restantes bens salvos, na proporção dos respectivos valores, calculados no final das operações de salvação marítima.
+2 - Pelo pagamento do salário de salvação marítima, fixado nos termos do número anterior, respondem a embarcação e os restantes bens salvos, na proporção dos respectivos valores, calculados no final das operações de salvação marítima.
 
 3 - O montante do salário de salvação marítima, excluídos os juros e as despesas com custas judiciais, não pode exceder o valor da embarcação e dos restantes bens que se conseguiram salvar, calculados no final das operações de salvação marítima.
 
-4 - Não resulta afectados o salário de salvação marítima, sempre que o salvador tenha sido obrigado a aceitar a intervenção de outros, nos termos da alínea d) do artigo 4.º, e se demonstre a manifesta desnecessidade desta intervenção.
+4 - Não resulta afectado o salário de salvação marítima, sempre que o salvador tenha sido obrigado a aceitar a intervenção de outros, nos termos da alínea d) do artigo 4.º, e se demonstre a manifesta desnecessidade desta intervenção.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-M/98 - Diário da República n.º 175/1998, 5º Suplemento, Série I-A de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-m-1998-182250), em vigor a partir de 1998-07-31
