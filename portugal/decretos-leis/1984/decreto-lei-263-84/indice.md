@@ -19,3 +19,9 @@
 [Artigo 8.º — (Competência do Ministério das Finanças e do Plano)](artigo-0008.md)
 
 [Artigo 9.º — (Entrada em vigor)](artigo-0009.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA I — Quadro paralelo de pessoal da Direcção-Geral do Tesouro, a que se refere o artigo 6.º, n.os 1 e 3, do presente decreto-lei](mapa-i/anexo.md)
+
+[MAPA II — Quadro de pessoal da Direcção-Geral do Tesouro, a que se refere o artigo 6.º, n.º 4, do presente decreto-lei](mapa-ii/anexo.md)
