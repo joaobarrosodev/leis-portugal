@@ -2,7 +2,7 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — Carreira técnica de aviação civil](artigo-0001.md)
+[Artigo 1.º — Carreira técnica de inspecção de aviação civil](artigo-0001.md)
 
 [Artigo 2.º — Conteúdo funcional da carreira](artigo-0002.md)
 
