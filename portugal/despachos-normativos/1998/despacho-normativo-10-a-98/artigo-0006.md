@@ -53,3 +53,7 @@ b) Os diagnósticos e análises estratégicas concluídos há menos de 120 dias 
 c) As despesas no âmbito da formação profissional cujo período de elegibilidade se determina nos termos do despacho conjunto dos ministros competentes que regulamenta os apoios a conceder pelo Fundo Social Europeu no quadro do PEDIP II, a que se refere o artigo 8.º do [Despacho Normativo n.º 545/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/545-1994-231890);
 
 d) Os adiantamentos para sinalização até 50% do custo de cada equipamento, não podendo ultrapassar 25% do custo global dos equipamentos, sempre que os documentos justificativos desses adiantamentos se refiram aos 60 dias úteis que antecederam a data da apresentação da candidatura.
+
+4 - Em casos excepcionais, devidamente fundamentados, o limite de 2,5 milhões previsto na alínea h) do n.º 1 poderá ser ultrapassado, mediante despacho do Ministro da Economia.
+
+> Alterado pelo/a [Despacho Normativo n.º 71/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/71-1998-235100) e [Despacho Normativo n.º 3/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-1999-181383), publicado em 1999-01-26.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-02-13 | Despacho Normativo n.º 10-A/98 |
+| 1999-01-31 | Despacho Normativo n.º 71/98 e mais 3 atos |

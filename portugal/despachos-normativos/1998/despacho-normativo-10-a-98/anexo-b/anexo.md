@@ -36,7 +36,7 @@ b) Majorações de carácter industrial:
 
 3 - O acréscimo do incentivo a fundo perdido resultante da aplicação das majorações industriais não poderá ultrapassar o equivalente a 10% do montante das aplicações relevantes referidas na alínea b) do n.º 1 do artigo 9.º
 
-2.º
+3.º
 
 Incentivo final
 

@@ -40,7 +40,7 @@
 
 ## ANEXO A — Metodologia para a determinação da valia industrial
 
-[Artigo 1.º — Critérios de selecção](anexo-a/artigo-0001.md)
+[1.º — Critérios de selecção](anexo-a/1-o.md)
 
 [ANEXO B — Metodologia para o cálculo da percentagem final do incentivo](anexo-b/anexo.md)
 
