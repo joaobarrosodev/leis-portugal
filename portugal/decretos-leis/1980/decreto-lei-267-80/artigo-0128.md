@@ -1,3 +1,5 @@
-###### Artigo 125.º — (Suspensão de direitos políticos)
+###### Artigo 127.º — Prescrição
 
-A condenação a pena de prisão por infracção eleitoral dolosa prevista na presente lei é obrigatoriamente acompanhada de condenação em suspensão de direitos políticos de um a cinco anos.
+O procedimento por infracções eleitorais prescreve no prazo de um ano a contar da prática do facto punível.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

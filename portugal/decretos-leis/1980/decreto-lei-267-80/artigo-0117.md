@@ -1,5 +1,7 @@
-###### Artigo 114.º — (Destino da documentação)
+###### Artigo 116.º — (Destino da documentação)
 
-1 - Os cadernos eleitorais e demais documentação presente à assembleia de apuramento geral são entregues à Secretaria Regional da Administração Pública, que os conserva e guarda sob sua responsabilidade.
+1 - Os cadernos eleitorais e demais documentação presente à assembleia de apuramento geral são entregues ao membro do Governo Regional com competência em matéria eleitoral, que os conserva e guarda sob sua responsabilidade.
 
-2 - Terminado o prazo de recurso contencioso, ou decididos os recursos que tenham sido apresentados, a Secretaria Regional da Administração Pública remete às comissões de recenseamento os cadernos de recenseamento das freguesias respectivas e procede à distribuição dos restantes documentos, com excepção das actas das assembleias eleitorais.
+2 - Terminado o prazo de recurso contencioso ou decididos os recursos que tenham sido apresentados, o membro do Governo Regional com competência em matéria eleitoral remete às comissões de recenseamento os cadernos de recenseamento das freguesias respectivas e procede à destruição dos restantes documentos, com excepção das actas das assembleias eleitorais.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

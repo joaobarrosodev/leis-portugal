@@ -1,4 +1,4 @@
-###### Artigo 94.º — (Proibição de presença de força armada e casos em que pode comparecer)
+###### Artigo 95.º — (Proibição de presença de força armada e casos em que pode comparecer)
 
 1 - Salvo o disposto nos números seguintes, nos locais onde se reunirem as assembleias de voto, e num raio de 100 m, é proibida a presença de força armada.
 
@@ -9,3 +9,5 @@
 4 - Quando o entenda necessário, o comandante da força armada, ou um seu delegado credenciado, pode visitar, desarmado e por um período máximo de dez minutos, a assembleia ou secção de voto, a fim de estabelecer contacto com o presidente da mesa ou com quem o substitua.
 
 5 - Nos casos previstos nos n.os 2 e 3, as operações eleitorais na assembleia ou secção de voto são suspensas, sob pena de nulidade da eleição, até que o presidente da mesa considere verificadas as condições para que possam prosseguir.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

@@ -1,4 +1,4 @@
-###### Artigo 66.º — (Propaganda gráfica e sonora)
+###### Artigo 67.º — (Propaganda gráfica e sonora)
 
 1 - As juntas de freguesia devem estabelecer, até três dias antes do início da campanha eleitoral, espaços especiais em locais certos destinados à afixação de cartazes, fotografias, jornais murais, manifestos e avisos.
 
@@ -7,3 +7,5 @@
 3 - A afixação de cartazes e a propaganda sonora não carecem de autorização nem de comunicação às autoridades administrativas.
 
 4 - Não é permitida a afixação de cartazes nem a realização de inscrições ou pinturas murais em monumentos nacionais, nos edifícios religiosos, nos edifícios sede de órgãos de soberania, de regiões autónomas ou do Poder Local, nos sinais de trânsito ou placas de sinalização rodoviária, no interior de quaisquer repartições ou edifícios públicos ou franqueados ao público, incluindo os estabelecimentos comerciais.
+
+> Republicado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

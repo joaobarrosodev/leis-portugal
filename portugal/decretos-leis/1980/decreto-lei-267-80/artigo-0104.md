@@ -1,4 +1,4 @@
-###### Artigo 102.º — (Contagem dos votos)
+###### Artigo 103.º — (Contagem dos votos)
 
 1 - Um dos escrutinadores desdobra os boletins, um a um, e anuncia em voz alta qual a lista votada. O outro escrutinador regista numa folha branca ou, de preferência, num quadro bem visível, e separadamente, os votos atribuídos a cada lista, os votos em branco e os votos nulos.
 
@@ -13,3 +13,5 @@
 6 - A reclamação ou protesto não atendidos não impedem a contagem do boletim de voto para efeitos de apuramento parcial.
 
 7 - O apuramento assim efectuado é imediatamente publicado por edital afixado à porta principal do edifício da assembleia ou secção de voto, em que se discriminam o número de votos de cada lista, o número de votos em branco e o de votos nulos.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

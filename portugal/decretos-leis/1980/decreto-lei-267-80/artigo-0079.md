@@ -1,25 +1,21 @@
-###### Artigo 79.º — (Pessoalidade e presencialidade do voto)
+###### Artigo 79.º — Modo de exercício do direito de voto por estudantes
 
-1 - O direito de voto é exercido directamente pelo cidadão eleitor.
+1 - Qualquer eleitor que esteja nas condições previstas na alínea d) do n.º 1 do artigo 79.º-A pode requerer ao presidente da câmara do município em que se encontre recenseado, até ao 20.º dia anterior ao da eleição, a documentação necessária ao exercício do direito de voto, enviando fotocópias autenticadas do seu bilhete de identidade e do seu cartão de eleitor e juntando documento comprovativo passado pelo estabelecimento de ensino onde se encontre matriculado ou inscrito.
 
-2 - O direito de voto é exercido presencialmente pelo cidadão eleitor, salvo o disposto nos números seguintes.
+2 - O presidente da câmara envia, por correio registado com aviso de recepção, até ao 17.º dia anterior ao da eleição:
 
-3 - Podem votar por correspondência os membros das forças armadas e das forças militarizadas que no dia da eleição estejam impedidos de se deslocar à assembleia ou secção de voto por imperativo do exercício das suas funções, bem como os que, por força da sua actividade profissional, na data fixada para a eleição se encontrem presumivelmente embarcados.
+a) Ao eleitor, a documentação necessária ao exercício do direito de voto, acompanhada dos documentos enviados pelo eleitor;
 
-4 - Entre o 10.º e o 5.º dia anteriores ao designado para a eleição, os eleitores que votem por correspondência devem dirigir-se ao presidente da câmara do município onde se encontrem deslocados, manifestando a sua vontade de exercer por aquela forma o seu direito de voto.
+b) Ao presidente da câmara do município onde se encontrem eleitores nas condições definidas no n.º 1, a relação nominal dos referidos eleitores.
 
-5 - No acto, o cidadão deve apresentar o seu cartão de eleitor, fazer prova da sua identidade e do impedimento invocado, para o que apresentará documento autenticado pelo seu superior hierárquico ou pelo comandante do navio ou da aeronave, conforme os casos.
+3 - O presidente da câmara do município onde se situe o estabelecimento de ensino em que o eleitor se encontre matriculado ou inscrito notifica, até ao 16.º dia anterior ao da eleição, as listas concorrentes à eleição para cumprimento dos fins previstos no n.º 3 do artigo 79.º
 
-6 - O presidente da câmara municipal entregará ao cidadão eleitor um boletim de voto e dois envelopes.
+4 - A nomeação de delegados das listas deve ser transmitida ao presidente da câmara até ao 14.º dia anterior ao da eleição.
 
-7 - Um dos envelopes, de cor azul, destina-se a receber o boletim de voto; o outro envelope, branco, destina-se a conter o envelope anterior, tendo aposta na face a indicação «Voto por correspondência».
+5 - A votação dos estudantes realizar-se-á nos paços do concelho do município em que se situar o respectivo estabelecimento de ensino, no 9.º dia anterior ao da eleição, entre as 9 e as 19 horas, sob a responsabilidade do presidente da câmara municipal, ou vereador por ele designado, cumprindo-se o disposto nos n.os 3, 4, 5, 6, 7 e 8 do artigo 79.º-B.
 
-8 - O cidadão eleitor preencherá o boletim em condições que garantam o sigilo de voto, introduzindo-o depois, dobrado em quatro, no envelope de cor azul, o qual será devidamente fechado e lacrado, na presença do eleitor, pelo presidente da câmara municipal, sendo assinado no verso por ambos.
+6 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 7.º dia anterior ao da realização da eleição.
 
-9 - O envelope de cor azul será a seguir introduzido no envelope branco, juntamente com o documento comprovativo a que se refere o n.º 5, sendo o envelope branco devidamente fechado e lacrado.
+7 - A junta de freguesia destinatária dos votos recebidos remete-os ao presidente da mesa da assembleia de voto até à hora prevista no artigo 41.º
 
-10 - O presidente da câmara municipal endereçará o envelope branco à mesa da assembleia ou secção de voto do eleitor, ao cuidado da respectiva junta de freguesia, e enviá-lo-á por correio registado com aviso de recepção até ao 4.º dia anterior ao da eleição.
-
-11 - O presidente da câmara municipal entregará ao cidadão eleitor, em duplicado, recibo comprovativo do exercício do direito de voto por correspondência, de modelo anexo a este diploma, do qual constará o nome, domicílio, número do bilhete de identidade, assembleia ou secção de voto a que pertence e número de inscrição no recenseamento, sendo o documento assinado pelo presidente da câmara e autenticado com o carimbo ou selo branco do município.
-
-12 - O cidadão eleitor enviará à mesa da assembleia ou secção a que pertence, por carta registada com aviso de recepção, até ao 4.º dia anterior ao da eleição, o duplicado do recibo referido no número anterior.
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

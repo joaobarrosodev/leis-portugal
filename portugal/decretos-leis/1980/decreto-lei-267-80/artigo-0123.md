@@ -1,5 +1,7 @@
-###### Artigo 120.º — (Verificação de poderes)
+###### Artigo 122.º — (Verificação de poderes)
 
-1 - A Assembleia Regional verifica os poderes dos candidatos proclamados eleitos.
+1 - A Assembleia Legislativa Regional verifica os poderes dos candidatos proclamados eleitos.
 
-2 - Para efeitos do número anterior, a Secretaria Regional da Administração Pública envia à Assembleia Regional um exemplar da acta de apuramento geral.
+2 - Para efeitos do número anterior, o membro do Governo Regional com competência em matéria eleitoral envia à Assembleia Legislativa Regional um exemplar da acta de apuramento geral.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

@@ -1,4 +1,4 @@
-###### Artigo 105.º — (Acta das operações eleitorais)
+###### Artigo 106.º — (Acta das operações eleitorais)
 
 1 - Compete ao secretário proceder à elaboração da acta das operações de votação e apuramento.
 
@@ -12,16 +12,16 @@ c) As deliberações tomadas pela mesa durante as operações;
 
 d) O número total de eleitores inscritos e o de votantes;
 
-e) Os números de inscrição no recenseamento dos eleitores que não votaram e dos que votaram por correspondência;
+e) O número de inscrição no recenseamento dos eleitores que votaram antecipadamente;
 
-f) O número e o nome dos eleitores cujo duplicado do recibo de voto por correspondência referido no n.º 11 do artigo 79.º tenha sido recebido sem que à mesa tenha chegado o correspondente boletim de voto, ou vice-versa;
+f) Revogada;
 
-g) O número de votos obtidos por cada lista, o de votos em branco e o de votos nulos;
+g) O número de boletins de voto sobre os quais haja incidido reclamação ou protesto;
 
-h) O número de boletins de voto sobre os quais haja incidido reclamação ou protesto;
+h) As divergências de contagem, se as houver, a que se refere o n.º 3 do artigo 102.º, com indicação precisa das diferenças notadas;
 
-i) As divergências de contagem, se as houver, a que se refere o n.º 3 do artigo 101.º, com indicação precisa das diferenças notadas;
+i) O número de reclamações, protestos e contraprotestos apensos à acta;
 
-j) O número de reclamações, protestos e contraprotestos apensos à acta;
+j) Quaisquer outras ocorrências que a mesa julgar dever mencionar.
 
-l) Quaisquer outras ocorrências que a mesa julgar dever mencionar.
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

@@ -1,4 +1,4 @@
-###### Artigo 24.º — (Requisitos de apresentação)
+###### Artigo 25.º — (Requisitos de apresentação)
 
 1 - A apresentação consiste na entrega da lista contendo os nomes e demais elementos de identificação dos candidatos e do mandatário da lista, bem como da declaração de candidatura, e ainda, no caso de lista apresentada por coligação, a indicação do partido que propõe cada um dos candidatos.
 
@@ -16,10 +16,12 @@ d) Concordam com o mandatário indicado na lista.
 
 4 - Cada lista é instruída com os seguintes documentos:
 
-a) Certidão, ou pública-forma da certidão, do Supremo Tribunal de Justiça, comprovativa do registo do partido político e da respectiva data, e ainda, no caso de lista apresentada por coligação, documentos comprovativos dos requisitos exigidos no n.º 1 do artigo 22.º
+a) Certidão, ou pública-forma da certidão, do Tribunal Constitucional, comprovativa do registo do partido político e da respectiva data, e ainda, no caso de lista apresentada por coligação, documentos comprovativos dos requisitos exigidos no n.º 1 do artigo 22.º
 
 b) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos, bem como do mandatário, identificando-os em função dos elementos referidos no n.º 2;
 
 c) Atestado de residência de cada um dos candidatos comprovativo da residência habitual na Região há mais de dois anos.
 
 > Nota: [Acórdão n.º 136/90 - Diário da República n.º 126/1990, Série I de 1990-06-01](https://diariodarepublica.pt/dr/detalhe/acordao/136-1990-574876) Declarada a inconstitucionalidade, com força obrigatória geral, da al. c) do nº 4 do presente artigo, pelo Acórdão 136/90.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

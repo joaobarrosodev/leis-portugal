@@ -1,4 +1,4 @@
-###### Artigo 64.º — (Publicações de carácter jornalístico)
+###### Artigo 65.º — (Publicações de carácter jornalístico)
 
 1 - As publicações noticiosas diárias ou não diárias de periodicidade inferior a oito dias que pretendam inserir matéria respeitante à campanha eleitoral devem comunicá-lo à Comissão Nacional de Eleições até três dias antes da abertura da campanha eleitoral.
 
@@ -7,3 +7,5 @@
 3 - O disposto no n.º 1 não se aplica à imprensa estatizada, que deve inserir sempre matéria respeitante à campanha eleitoral e cumprir, para efeito de igualdade de tratamento, o preceituado na legislação referida no número anterior.
 
 4 - As publicações referidas no n.º 1 que não tenham feito a comunicação ali prevista não podem inserir propaganda eleitoral, mas apenas a matéria que eventualmente lhes seja enviada pela Comissão Nacional de Eleições.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

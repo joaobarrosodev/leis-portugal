@@ -1,4 +1,4 @@
-###### Artigo 96.º — (Modo como vota cada eleitor)
+###### Artigo 97.º — (Modo como vota cada eleitor)
 
 1 - Cada eleitor, apresentando-se perante a mesa, indica o seu número de inscrição no recenseamento e o seu nome, entregando ao presidente o bilhete de identidade, se o tiver.
 
@@ -10,4 +10,6 @@
 
 5 - Voltando para junto da mesa, o eleitor entrega o boletim ao presidente, que o introduz na urna, enquanto os escrutinadores descarregam o voto, rubricando os cadernos eleitorais na coluna a isso destinada e na linha correspondente ao nome do eleitor.
 
-6 - Se, por inadvertência, o eleitor deteriorar o boletim, deve pedir outro ao presidente, devolvendo-lhe o primeiro. O presidente escreve no boletim devolvido a nota de inutilizado, rubrica-o e conserva-o para os efeitos do n.º 7 do artigo 95.º
+6 - Se, por inadvertência, o eleitor deteriorar o boletim, deve pedir outro ao presidente, devolvendo-lhe o primeiro. O presidente escreve no boletim devolvido a nota de inutilizado, rubrica-o e conserva-o para os efeitos do n.º 8 do artigo 95.º
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

@@ -1,4 +1,4 @@
-###### Artigo 98.º — (Voto em branco ou nulo)
+###### Artigo 99.º — (Voto em branco ou nulo)
 
 1 - Considera-se voto em branco o do boletim de voto que não tenha sido objecto de qualquer tipo de marca.
 
@@ -12,4 +12,6 @@ c) No qual tenha sido feito qualquer corte, desenho ou rasura ou quando tenha si
 
 3 - Não se considera voto nulo o do boletim de voto no qual a cruz, embora não perfeitamente desenhada ou excedendo os limites do quadrado, assinale inequivocamente a vontade do eleitor.
 
-4 - Considera-se ainda como voto em branco o voto por correspondência quando o boletim de voto não chega ao seu destino nas condições previstas no artigo 79.º ou seja recebido em envelopes que não estejam devidamente fechados.
+4 - Considera-se ainda voto nulo o voto antecipado quando o boletim de voto não chega ao seu destino nas condições previstas nos artigos 79.º-B e 79.º-C ou seja recebido em sobrescrito que não esteja devidamente fechado.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

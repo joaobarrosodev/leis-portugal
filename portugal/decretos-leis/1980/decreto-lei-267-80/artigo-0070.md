@@ -1,11 +1,15 @@
-###### Artigo 69.º — (Custo da utilização)
+###### Artigo 70.º — (Custo da utilização)
 
 1 - É gratuita a utilização, nos termos consignados nos artigos precedentes, das emissões das estações públicas e privadas de rádio e de televisão, das publicações de carácter jornalístico e dos edifícios ou recintos públicos.
 
-2 - A Região indemnizará as estações privadas de rádio pela utilização correspondente às emissões previstas na alínea c) do n.º 2 do artigo 62.º, mediante o pagamento de uma quantia previamente acordada com elas ou o pagamento dos lucros cessantes, devidamente comprovados perante o Secretário Regional da Administração Pública.
+2 - A Região compensará as estações de rádio e televisão pela utilização, devidamente comprovada, correspondente às emissões previstas no n.º 2 do artigo 62.º mediante o pagamento de quantia constante de tabelas a homologar pelo membro do Governo Regional com competência em matéria eleitoral até ao 6.º dia anterior à abertura da campanha eleitoral.
 
-3 - Os proprietários das salas de espectáculos ou os que as explorem, quando fizerem a declaração prevista no n.º 1 do artigo 65.º ou quando tenha havido a requisição prevista no mesmo número, devem indicar o preço a cobrar pela sua utilização, o qual não poderá ser superior à receita líquida correspondente a um quarto da lotação da respectiva sala num espectáculo normal.
+3 - As tabelas referidas no número anterior são fixadas para as rádios que emitam a partir da Região por uma comissão arbitral composta por um representante da Direcção Regional de Organização e Administração Pública, um da Inspecção Administrativa Regional, um da Radiodifusão Portuguesa, S. A., um da Associação de Rádios de Inspiração Cristã (ARIC) e um da Associação Portuguesa da Radiodifusão.
 
-4 - O preço referido no número anterior e demais condições de utilização são uniformes para todas as candidaturas.
+4 - Os proprietários das salas de espectáculos ou os que as explorem, quando fizerem a declaração prevista no n.º 1 do artigo 65.º ou quando tenha havido a requisição prevista no mesmo número, devem indicar o preço a cobrar pela sua utilização, o qual não poderá ser superior à receita líquida correspondente a um quarto da lotação da respectiva sala num espectáculo normal.
+
+5 - O preço referido no número anterior e demais condições de utilização são uniformes para todas as candidaturas.
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 224/1980, Série I de 1980-09-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-461657)
