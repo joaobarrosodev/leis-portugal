@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Alvorge, Santiago da Guarda e Torre de Vale de Todos, município de Ansião, com uma área de 1978,0180 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Alvorge, Santiago da Guarda e Torre de Vale de Todos, município de Ansião, com a área de 1570,5180 ha.
+
+> Alterado pelo/a [Portaria n.º 639/97](https://diariodarepublica.pt/dr/detalhe/portaria/639-1997-204218), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 639/97](https://diariodarepublica.pt/dr/detalhe/portaria/639-1997-204218), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Monte Alvão (registo no Instituto Florestal n.º 2.1237.92), com sede em Santiago da Guarda, Ansião, a zona de caça associativa de Monte Alvão (zona B) (processo n.º 1572 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 1 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/148b00/34323433.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41324133.pdf)
