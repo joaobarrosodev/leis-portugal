@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Alterações ao Código de Processo Civil
+
+[Artigo 1.º](artigo-0001.md)
+
+[Artigo 2.º](artigo-0002.md)
+
+[Artigo 3.º](artigo-0003.md)
+
 ### Capítulo II — Alterações ao Código Civil
 
 [Artigo 4.º](artigo-0004.md)
@@ -35,5 +43,7 @@
 [Artigo 16.º](artigo-0016.md)
 
 [Artigo 17.º](artigo-0017.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo CÓDIGO DE PROCESSO CIVIL](anexo-codigo-de-processo-civil/anexo.md)
