@@ -18,7 +18,7 @@
 
 [Artigo 6.º](artigo-0006.md)
 
-### CAPÍTULO III — Órgãos da empresa
+### CAPÍTULO III — Órgãos
 
 #### SECÇÃO I — Disposições gerais
 
@@ -48,7 +48,7 @@
 
 [Artigo 17.º](artigo-0017.md)
 
-#### SECÇÃO IV — Direcção-Geral
+#### SECÇÃO IV — Comissão de fiscalização
 
 [Artigo 18.º](artigo-0018.md)
 
@@ -56,7 +56,7 @@
 
 [Artigo 20.º](artigo-0020.md)
 
-#### SECÇÃO V — Comissão de fiscalização
+#### SECÇÃO V — Órgãos de articulação com o poder local
 
 [Artigo 21.º](artigo-0021.md)
 

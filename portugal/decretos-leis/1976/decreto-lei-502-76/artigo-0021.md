@@ -1,7 +1,5 @@
 ###### Artigo 21.º
 
-1. A comissão de fiscalização será composta por três membros, que escolherão de entre si o presidente, e por dois membros suplentes.
+Os membros da comissão de fiscalização poderão assistir, individual ou colectivamente, sem direito de voto, às reuniões do conselho de gerência sempre que o presidente deste o entenda conveniente.
 
-2. Os membros da comissão de fiscalização serão nomeados por despacho conjunto dos Ministros das Finanças e da Indústria e Tecnologia, sendo um efectivo e um suplente indicados pelos trabalhadores da empresa.
-
-3. Um dos membros efectivos e um dos membros suplentes da comissão de fiscalização serão obrigatoriamente revisores oficiais de contas.
+> Alterado pelo/a [Decreto-Lei n.º 427/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1982-376043), publicado em 1982-10-21.

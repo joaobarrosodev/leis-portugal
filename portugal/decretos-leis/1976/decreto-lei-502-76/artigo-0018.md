@@ -1,9 +1,7 @@
 ###### Artigo 18.º
 
-1. A direcção-geral será presidida pelo director-geral e nela terão assento os directores responsáveis pelos grandes departamentos ou por conjuntos de departamentos da empresa.
+1 - A comissão de fiscalização será composta por 5 membros.
 
-2. Nos termos do n.º 2, alínea j), do artigo 14.º, o conselho de gerência, ouvidos os directores, nomeará o director-geral.
+2 - O presidente e demais membros da comissão de fiscalização serão nomeados por despacho conjunto do Ministro de Estado e das Finanças e do Plano e do Ministro da Indústria, Energia e Exportação, sendo um deles indicado pelos trabalhadores da empresa.
 
-3. O director-geral assistirá, sem direito a voto, às reuniões do conselho de gerência.
-
-4. O funcionamento da direcção-geral será definido em regulamento interno por ela elaborado e aprovado pelo conselho de gerência.
+> Alterado pelo/a [Decreto-Lei n.º 427/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1982-376043), publicado em 1982-10-21.
