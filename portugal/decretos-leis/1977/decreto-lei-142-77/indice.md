@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ## Título I — Da disciplina militar
@@ -98,7 +100,7 @@
 
 [Artigo 37.º — (Limites da competência para punir)](anexo/artigo-0037.md)
 
-[Artigo 38.º — (Competência disciplinar do CEMGFA)](anexo/artigo-0038.md)
+[Artigo 38.º — (Competência disciplinar do CEMGFA e Vice-CEMGFA)](anexo/artigo-0038.md)
 
 [Artigo 39.º — (Competência dos Chefes dos Estados-Maiores dos ramos das forças armadas)](anexo/artigo-0039.md)
 
