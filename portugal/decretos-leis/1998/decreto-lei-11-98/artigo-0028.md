@@ -9,3 +9,5 @@
 4 - Nos casos referidos no número anterior o director do instituto determina qual o local de realização da perícia.
 
 5 - Compete ainda ao serviço de tanatologia forense a realização de outros actos neste domínio, designadamente de identificação de cadáveres e de restos humanos, de embalsamamento e de estudo de peças anatómicas, sem prejuízo do disposto no artigo 37.º, n.º 1.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

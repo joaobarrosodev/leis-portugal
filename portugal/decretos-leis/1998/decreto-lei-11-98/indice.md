@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Divisão territorial](artigo-0002.md)
@@ -20,7 +22,11 @@
 
 ### Capítulo II — Serviços médico-legais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 #### Secção I — Conselho Superior de Medicina Legal
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
 
 [Artigo 8.º — Natureza e competência](artigo-0008.md)
 
@@ -32,6 +38,8 @@
 
 #### Secção II — Conselhos médico-legais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 [Artigo 12.º — Competência](artigo-0012.md)
 
 [Artigo 13.º — Composição](artigo-0013.md)
@@ -40,7 +48,11 @@
 
 #### Secção III — Institutos de medicina legal
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 ##### Subsecção I — Natureza, organização e funcionamento
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
 
 [Artigo 15.º — Sede](artigo-0015.md)
 
@@ -68,6 +80,8 @@
 
 ##### Subsecção II — Competências dos serviços
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 [Artigo 27.º — Competências](artigo-0027.md)
 
 [Artigo 28.º — Tanatologia](artigo-0028.md)
@@ -87,6 +101,8 @@
 [Artigo 35.º — Administração geral](artigo-0035.md)
 
 #### Secção IV — Gabinetes médico-legais
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
 
 [Artigo 36.º — Organização e funcionamento](artigo-0036.md)
 

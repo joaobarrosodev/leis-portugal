@@ -25,3 +25,5 @@ b) A coordenação de todas as actividades de gestão técnica, científica e de
 c) A avaliação da eficácia e eficiência do serviço, promovendo a sua reorganização e actualização sempre que necessário.
 
 4 - Os directores de serviço referidos no n.º 1 podem optar pela remuneração correspondente ao seu lugar de origem, tendo direito, nesse caso, a um acréscimo salarial mensal de montante igual a 25% do seu vencimento base.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

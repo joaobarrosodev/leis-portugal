@@ -23,3 +23,5 @@ g) Os espólios e os outros recursos que lhe sejam atribuídos.
 4 - Constituem despesas dos institutos os encargos de funcionamento necessários à satisfação das suas atribuições legais.
 
 5 - Sem prejuízo do disposto no artigo 4.º do Decreto-Lei n.º 118/83, de 25 de Fevereiro, a autonomia financeira a que se refere o n.º 1 não prejudica o direito dos funcionários a serem beneficiários da ADSE.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

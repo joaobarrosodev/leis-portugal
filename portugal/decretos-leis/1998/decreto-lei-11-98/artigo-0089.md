@@ -9,3 +9,5 @@
 4 - Mantêm-se em vigor os concursos de habilitação e de provimento cujos avisos de abertura se encontrem publicados à data da entrada em vigor do presente diploma, sendo os respectivos candidatos graduados ou providos, conforme for o caso, nos correspondentes graus ou categorias segundo as regras de transição do presente diploma.
 
 5 - O tempo de serviço prestado na categoria que deu origem à transição conta, para efeitos de promoção, como prestado na nova categoria a partir da data do início das funções correspondentes às da categoria para que se operou a transição.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

@@ -39,3 +39,5 @@ q) Desenvolver as restantes acções necessárias ao regular funcionamento dos s
 r) Exercer as demais competências que lhe sejam cometidas por lei.
 
 2 - O director é substituído, nas suas faltas e impedimentos, pelo director de serviço que indicar ou, na falta de designação, pelo director mais antigo.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

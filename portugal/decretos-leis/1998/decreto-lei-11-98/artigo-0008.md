@@ -33,3 +33,5 @@ n) Propor ao Ministro da Justiça a fixação dos preços dos exames requisitado
 o) Propor ao Ministro da Justiça a fixação do valor das compensações e das remunerações referidas no artigo 14.º, n.º 4;
 
 p) Apresentar ao Ministro da Justiça, até 31 de Março do ano seguinte àquele a que respeita, um relatório sobre a situação médico-legal do País, bem como sobre a actividade desenvolvida durante o ano pelo Conselho.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

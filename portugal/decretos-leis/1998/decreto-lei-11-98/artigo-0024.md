@@ -32,6 +32,8 @@ i) Pronunciar-se sobre qualquer outro assunto de gestão financeira e patrimonia
 
 7 - Os fundos do instituto só podem ser movimentados mediante a assinatura do tesoureiro e de, pelo menos, um dos membros do conselho administrativo.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
+
 > Alterado pelo/a [Decreto-Lei n.º 499/99 - Diário da República n.º 270/1999, Série I-A de 1999-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/499-1999-634923), em vigor a partir de 1999-11-24
 
 > Retificado pelo/a [Declaração de Rectificação n.º 9-B/98 - Diário da República n.º 100/1998, 1º Suplemento, Série I-A de 1998-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-b-1998-276576)

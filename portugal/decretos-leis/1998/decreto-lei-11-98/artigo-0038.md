@@ -17,3 +17,5 @@ e) Apresentar ao director do instituto, até 31 de Janeiro do ano seguinte àque
 f) Desenvolver as restantes acções necessárias ao regular funcionamento do gabinete.
 
 3 - Ao coordenador, pelo exercício das suas funções de coordenação, é atribuído um acréscimo mensal de 10% da remuneração devida ao 1.º escalão da categoria de chefe de serviço de medicina legal em dedicação exclusiva.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27

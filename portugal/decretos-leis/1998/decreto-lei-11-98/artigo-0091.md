@@ -17,3 +17,5 @@ e) O Decreto-Lei n.º 431/91, de 2 de Novembro.
 a) O despacho conjunto da Presidência do Conselho de Ministros e do Ministério da Justiça publicado no Diário da República, 2.ª série, n.º 237, de 14 de Outubro de 1983;
 
 b) Os artigos 54.º e 69.º a 73.º do Decreto-Lei n.º 387-C/87, de 29 de Dezembro.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 96/2001 - Diário da República n.º 72/2001, Série I-A de 2001-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), em vigor a partir de 2001-03-27
