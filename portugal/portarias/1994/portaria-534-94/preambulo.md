@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Odeleite, município de Castro Marim, com uma área de 730 ha, e na freguesia e município de Alcoutim, com uma área de 203 ha, perfazendo uma área de 933 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Odeleite e Alcoutim, municípios de Castro Marim e Alcoutim, com a área de 812 ha.
+
+> Alterado pelo/a [Portaria n.º 841/97](https://diariodarepublica.pt/dr/detalhe/portaria/841-1997-642888), publicado em 1997-09-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 841/97](https://diariodarepublica.pt/dr/detalhe/portaria/841-1997-642888), publicado em 1997-09-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores Amigos da Natureza (registo no Instituto Florestal n.º 5.779.90), com sede em Odeleite, Castro Marim, a zona de caça associativa da Telhada (processo n.º 1581 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 20 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/156b00/36653665.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/206b00/47204721.pdf)
