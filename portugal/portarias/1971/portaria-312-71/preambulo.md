@@ -78,6 +78,10 @@ Os funcionários que secretariam o conselho provincial de crédito e seguros per
 
 Os chefes de repartição, chefes de divisão e chefes de secção, e primeiros-oficiais, no caso de chefiarem delegações privativas, perceberão adicionalmente a gratificação mensal de 1000$00.
 
+Quando da transição para o quadro comum das Inspecções Provinciais de Crédito e Seguros de Angola e Moçambique, constante do mapa I anexo à presente portaria, resultar para alguns agentes diminuição de remunerações ou de outros direitos, enquanto permanecerem na categoria para onde transitem, os mesmos agentes mantêm as suas remunerações e outras regalias inerentes.
+
+> Aditado pelo/a [Portaria n.º 742/71](https://diariodarepublica.pt/dr/detalhe/portaria/742-1971-165998), publicado em 1971-12-31.
+
 MAPA III
 
 Gratificações mensais máximas, por ocupação exclusiva, a atribuírem-se nos termos do n.º 4 da Portaria n.º 312/71, de 18 de Junho.
