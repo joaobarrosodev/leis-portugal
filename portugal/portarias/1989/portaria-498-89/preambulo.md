@@ -16,7 +16,13 @@ Ao abrigo do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/87](http
 
 Manda o Governo, pelos Ministros das Finanças e da Educação, o seguinte:
 
-1.º Os beneficiários do seguro do desportista federado previsto no [Decreto-Lei n.º 162/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1987-666156), de 8 de Abril, suportarão o encargo de uma prestação periódica correspondente à respectiva comparticipação no pagamento do prémio a efectuar de acordo com o disposto no artigo 8.º, n.º 1, daquele diploma legal, nos termos seguintes:
+1.º Os atletas abrangidos pelo seguro do desportista federado, previsto no [Decreto-Lei n.º 162/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1987-666156), de 8 de Abril, suportarão o encargo de uma prestação periódica correspondente à respectiva comparticipação no pagamento do prémio, a efectuar de acordo com o disposto no n.º 1 do artigo 8.º daquele diploma legal, nos termos seguintes:
+
+Cada federação desportiva poderá definir, no âmbito da sua modalidade, segundo critérios que atendam ao risco, nomeadamente conforme a idade, treino e competição, a prestação periódica de cada pessoa segura correspondente à respectiva comparticipação no pagamento do prémio do seguro;
+
+As federações serão sempre responsáveis perante o INFD pela observância dos seguintes valores médios por atleta inscrito:
+
+> Alterado pelo/a [Portaria n.º 781/91](https://diariodarepublica.pt/dr/detalhe/portaria/781-1991-682239), publicado em 1991-08-08.
 
 Praticantes das modalidades integradas no escalão A e participantes não praticantes de todas as modalidades - 350$00;
 
