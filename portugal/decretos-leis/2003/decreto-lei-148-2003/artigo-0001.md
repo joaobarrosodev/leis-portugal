@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma transpõe para o ordenamento jurídico interno a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0052" title="Link para Directiva da Comunidade Europeia">2000/52/CE</a>, da Comissão, de 26 de Julho, que altera a Directiva n.º <a href="eurlex.asp?ano=1980&id=380L0723" title="Link para Directiva da Comunidade Europeia">80/723/CEE</a>, da Comissão, de 25 de Junho, relativa à transparência das relações financeiras entre as entidades públicas dos Estados membros e as empresas públicas, bem como à transparência financeira relativamente a determinadas empresas.
