@@ -46,7 +46,7 @@ Total ... 17
 
 4.1 - Área de especialização em Literaturas Francesa e Portuguesa:
 
-a) Filosofia Românica;
+a) Filologia Românica;
 
 b) Línguas e Literaturas Modernas (variantes com Estudos Franceses).
 
