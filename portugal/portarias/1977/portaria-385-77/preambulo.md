@@ -248,7 +248,51 @@ V
 
 Importação de reprodutores, de sémen e de outros meios biológicos susceptíveis de serem utilizados no domínio da reprodução
 
-26.ª Revogado;
+26.ª Para a importação de reprodutores, de sémen e de outros meios biológicos susceptíveis de serem utilizados no domínio da reprodução estabelecem-se as condições zootécnicas e sanitárias constantes deste regulamento.
+
+1 - As condições de ordem zootécnica são as seguintes:
+
+a) Só é permitida a importação de animais das espécies equina, bovina, porcina, ovina e caprina para utilização como reprodutores quando os exemplares escolhidos pertençam a raças que hajam sido reconhecidas pela Direcção-Geral dos Serviços Pecuários com interesse no fomento e melhoramento animal e se encontrem inscritos em livro genealógico igualmente reconhecido pela mesma Direcção-Geral;
+
+b) Exceptuam-se os núcleos destinados a estudos previamente considerados de interesse pela Direcção-Geral dos Serviços Pecuários, os quais serão realizados de acordo com protocolo a aprovar pela mesma Direcção-Geral nos termos constantes do capítulo IV «Ensaios para introdução de novas raças»;
+
+c) Para o reconhecimento da inscrição em livro genealógico será exigido documento comprovativo de que os animais estão inscritos a título definitivo, ou de que são descendentes directos destes e se encontram registados no livro de nascimentos;
+
+d) Os reprodutores masculinos a importar deverão ser filhos de pai testado favoravelmente, sempre que existam serviços de testagem para a espécie e raça devidamente reconhecidos pela Direcção-Geral dos Serviços Pecuários;
+
+e) A capacidade reprodutiva dos animais terá de ser garantida pela entidade exportadora, podendo a Direcção-Geral dos Serviços Pecuários estabelecer, para cada espécie e raça, limites de idade aos reprodutores a importar;
+
+f) Para as fêmeas em idade reprodutiva poderá exigir-se certificado de gestação e fixar-se o limite máximo em que os animais podem ser embarcados relativamente ao tempo de gravidez;
+
+g) Poderá ser exigido o conhecimento do grupo sanguíneo dos animais a importar, nas espécies onde for praticável tal classificação;
+
+h) Para as espécies avícolas e cunículas, além das raças puras, e permitida a importação de reprodutores híbridos (parents stock);
+
+i) No caso da espécie porcina, para as explorações providas de grand parents, podem ser autorizadas importações de reprodutores híbridos (parents), a título excepcional, mas somente durante o tempo necessário para a obtenção destes reprodutores (parents);
+
+j) Para identificação dos reprodutores será aceite o processo utilizado no país exportador, podendo, no entanto, exigir-se marcação especial dos animais para efeitos de desembaraço aduaneiro;
+
+l) Só poderá ser importado sémen proveniente de reprodutores que satisfaçam as condições expressas neste regulamento;
+
+m) A Direcção-Geral dos Serviços Pecuários poderá condicionar o número de animais e de doses de sémen a importar, de cada raça, de acordo com as necessidades e os objectivos do fomento e melhoramento animal;
+
+n) A importação de outros meios biológicos será considerada caso a caso;
+
+o) A Direcção-Geral dos Serviços Pecuários divulgará a lista da documentação de natureza zootécnica a apresentar pelos importadores para cumprimento do presente regulamento.
+
+2 - Condições de natureza sanitária:
+
+a) A importação de reprodutores, de sémen e de outros meios biológicos a utilizar na reprodução fica sujeita aos condicionalismos a impor, caso a caso, pela Direcção-Geral dos Serviços Pecuários, em função da situação sanitária do país exportador no momento da operação;
+
+b) A apreciação dos casos que forem apresentados poderá levar ao impedimento das importações, sempre que a isso aconselhe a situação sanitária do país ou região de origem;
+
+c) Na hipótese de haver lugar a parecer sanitário favorável, o condicionalismo previsto no número anterior será formulado de harmonia com o esquema prescrito no Código Zoo-sanitário Internacional e com os aditamentos reputados indispensáveis à defesa sanitária do País;
+
+d) A Direcção-Geral dos Serviços Pecuários exigirá, em presença de cada caso, a pertinente documentação de natureza sanitária, podendo ainda determinar quarentenas com vista à realização e repetição de exames ou provas julgadas necessárias.
+
+VI
+
+Utilização de reprodutores em cobrição natural ou inseminação artificial e aplicação do sémen produzido no País ou importado
 
 27.ª Na utilização de reprodutores em cobrição natural, na produção de sémen e na sua aplicação serão observados os preceitos constantes deste regulamento.
 
@@ -268,7 +312,17 @@ f) Dispor, nos locais destinados à beneficiação das fêmeas, de troncos de co
 
 1 - Em períodos que não ultrapassem seis meses serão inspeccionados pela autoridade veterinária competente sob o ponto de vista sanitário e reprodutivo os reprodutores existentes nos postos de cobrição.
 
-29.ª Revogado;
+29.ª Os reprodutores utilizados na produção de sémen para inseminação artificial terão de satisfazer os requisitos estabelecidos no capítulo III «Aprovação de reprodutores para cobrição natural e para inseminação artificial».
+
+1 - No caso dos reprodutores bovinos leiteiros e com vista à sua testagem deve atender-se aos seguintes condicionalismos:
+
+a) Serem utilizados na produção de sémen tão cedo quanto possível;
+
+b) Dos reprodutores sujeitos a este esquema far-se-ão reservas de sémen correspondentes a 10% do efectivo da raça;
+
+c) Desde o início da actividade reprodutiva do dador até ao conhecimento do seu poder melhorador, através de teste de descendência, as fêmeas beneficiadas anualmente não poderão exceder 1% do efectivo total da raça;
+
+d) Os reprodutores serão eliminados à medida que forem sendo conhecidos os factores hereditários que contrariem a sua utilização.
 
 30.ª A aplicação de sémen somente pode ser feita por indivíduos que:
 
@@ -300,7 +354,7 @@ Instituição e funcionamento dos livros genealógicos e dos registos zootécnic
 
 36.ª A instituição dos livros genealógicos compete às associações de criadores legalmente constituídas, cuja capacidade para o efeito seja reconhecida pela Direcção-Geral dos Serviços Pecuários, ou, com carácter supletivo, a esta mesma Direcção-Geral.
 
-1 - Nos livros instituídos pelas associações de criadores, os secretários técnicos e os presidentes das comissões de admissão serão médicos veterinários de competência reconhecida pela Direcção-Geral dos Serviços Pecuários.
+1 - Nos livros instituídos pelas associações de criadores, os secretários técnicos e os presidentes das comissões de admissão são técnicos reconhecidos pelo Instituto de Estruturas Agrárias e Desenvolvimento Rural e com curso superior adequado às funções a desempenhar.
 
 2 - Quando instituídos pela Direcção-Geral dos Serviços Pecuários, os livros genealógicos funcionarão com a participação dos criadores aderentes, através de delegados seus na direcção e nas comissões de admissão.
 
@@ -1087,3 +1141,5 @@ Pelo Ministro da Agricultura e Pescas, António Carlos Ribeiro Campos, Secretár
 > Alterado pelo/a [Portaria n.º 820/81 - Diário da República n.º 218/1981, Série I de 1981-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/820-1981-563219), em vigor a partir de 1981-09-27
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 228/92 - Diário da República n.º 243/1992, Série I-A de 1992-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-1992-221351), em vigor a partir de 1992-10-26
+
+> Alterado pelo/a [Portaria n.º 930/94 - Diário da República n.º 242/1994, Série I-B de 1994-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/930-1994-610182), em vigor a partir de 1994-10-24
