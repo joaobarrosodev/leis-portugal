@@ -10,4 +10,8 @@
 
 5 - O disposto nos n.os 3 e 4 não se aplica à pesca do candil na área de jurisdição da Capitania da Nazaré.
 
-6 - Nas áreas de jurisdição das capitanias da RAM a utilização de fontes luminosas para efeitos de chamariz só é permitida para além da batimétrica dos 50 m.
+6 - Na pesca de cercar para bordo por embarcações de pesca local que utilizam uma arte de comprimento máximo de 140 m e altura máxima de 25 m na área de jurisdição da Capitania de Lagos, a utilização de fontes luminosas para efeitos de chamariz é permitida para além da uma milha de distância à linha de costa.
+
+7 - Nas áreas de jurisdição das capitanias da RAM a utilização de fontes luminosas para efeitos de chamariz só é permitida para além da batimétrica dos 50 m.
+
+> Alterado pelo/a [Portaria n.º 346/2002 - Diário da República n.º 77/2002, Série I-B de 2002-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/346-2002-301007), em vigor a partir de 2002-04-07

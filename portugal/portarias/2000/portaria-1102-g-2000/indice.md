@@ -25,3 +25,5 @@
 [Artigo 11.º — Utilização de fontes luminosas para efeitos de chamariz](artigo-0011.md)
 
 [Artigo 12.º — Captura de isco vivo](artigo-0012.md)
+
+[Assinatura](assinatura.md)
