@@ -8,4 +8,12 @@ a) Os elementos complementares completamente reintegrados na data da reavaliaç�
 
 b) Os elementos de reduzido valor cujo custo de aquisição ou de produção tenha sido deduzido num só exercício, nos termos do artigo 31.º do Código do IRC.
 
-3 - A reavaliação deve reportar-se a 31 de Dezembro de 1990 ou, se o exercício económico não coincidir com o ano civil nos termos previstos nos n.os 2 e 3 do artigo 7.º do Código do IRC, ao fim do período de tributação em curso à data da publicação do presente diploma e constar do balanço referente à respectiva data ou do balanço do período de tributação seguinte, no caso de os sujeitos passivos já terem procedido ao encerramento das contas ou não poderem efectuar a reavaliação em tempo útil.
+3 - A reavaliação deve reportar-se a 31 de Dezembro de 1990 ou, se o exercício económico não coincidir com o ano civil, nos termos previstos nos n.os 2 e 3 do artigo 7.º do Código do IRC:
+
+a) À data do início do período de tributação em curso em 31 de Dezembro de 1990, se o respectivo termo ocorrer no 2.º semestre de 1991:
+
+b) À data do termo do período de tributação em curso em 31 de Dezembro de 1990, se o respectivo termo ocorrer no 1.º semestre de 1991.
+
+4 - A reavaliação deve constar do balanço referente ao termo do exercício em que se integra a data a que se reporta a reavaliação ou do balanço relativo ao termo do período de tributação seguinte, no caso de os sujeitos passivos já terem procedido ao encerramento das contas ou não puderem efectuar a reavaliação em tempo útil.
+
+> Alterado pelo/a [Decreto-Lei n.º 360/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1991-292879), publicado em 1991-09-28.
