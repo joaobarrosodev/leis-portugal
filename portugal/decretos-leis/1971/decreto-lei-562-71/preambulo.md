@@ -202,7 +202,9 @@ b) Em cada secção de processos, os mencionados nas alíneas a) e b) do artigo 
 
 2. Nos tribunais cuja secretaria seja composta de uma só secção haverá os livros mencionados nas alíneas a) e b) de número anterior, a cargo do respectivo chefe.
 
-Art. 2.º Com excepção das execuções, nos processos em que não haja preparos ou divisão de custas, estas são lançadas apenas no livro «Pagamentos» logo que sejam pagas.
+Art. 2.º (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 85/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1976-506869), publicado em 1976-01-28.
 
 Art. 3.º Na elaboração da conta dos processos cíveis observar-se-á, na parte aplicável, o disposto no artigo 11.º do [Decreto-Lei n.º 49213](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49213-1969-214886), de 29 de Agosto de 1969.
 
