@@ -12,4 +12,6 @@ d) Realização de estudos estratégicos sobre as fileiras agro-alimentar e flor
 
 2 - As acções piloto de demonstração previstas na alínea b) do n.º 1 apenas são elegíveis desde que se reportem a projectos de experimentação apoiados no âmbito do presente Regulamento.
 
-3 - Às acções previstas na alínea c) do n.º 1 apenas são elegíveis projectos apresentados pelo COTR, individualmente ou em conjunto com qualquer das restantes entidades referidas no artigo anterior.
+3 - Às acções previstas na alínea c) do n.º 1, apenas são elegíveis projectos apresentados pelo COTR, ou por outras entidades referidas no artigo anterior em parceria com o COTR.
+
+> Alterado pelo/a Artigo ÚNICO do/a [Portaria n.º 1131/2002 - Diário da República n.º 197/2002, Série I-B de 2002-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/1131-2002-173542), em vigor a partir de 2002-09-01
