@@ -24,4 +24,4 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Artigo 105.º, Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) revoga o presente diploma, a partir de 05.08.2022, sem prejuízo do regime transitório constante do seu artigo 104.º.
+> Rectificado pelo/a [Declaração de Rectificação n.º 42/93 - Diário da República n.º 76/1993, Suplemento n.º 2, Série I-A de 1993-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/42-1993-682866), em vigor a partir de 1993-03-31

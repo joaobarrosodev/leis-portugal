@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto do Serviço Nacional de Saúde
 
 ### Capítulo I — Natureza e objectivo
