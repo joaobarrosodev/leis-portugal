@@ -26,7 +26,7 @@
 
 [Artigo 3.º — Espécies de instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0003.md)
 
-[Artigo 4.º — Actividades das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
+[Artigo 4.º — Actividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
 
 [Artigo 5.º — Sociedades financeiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0005.md)
 

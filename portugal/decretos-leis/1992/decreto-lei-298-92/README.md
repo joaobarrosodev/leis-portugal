@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-01-31 | Declaração de Rectificação n.º 4-E/97 |
 | 1999-06-27 | Decreto-Lei n.º 222/99 |
 | 2000-10-18 | Decreto-Lei n.º 250/2000 |
+| 2001-11-08 | Decreto-Lei n.º 285/2001 |
