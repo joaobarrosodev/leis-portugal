@@ -11,3 +11,5 @@
 5 - As quantias relativas às despesas a que se refere o número anterior, quando não pagas voluntariamente no prazo de 20 dias a contar da notificação para o efeito, são cobradas judicialmente, servindo de título executivo certidão, passada pelos serviços competentes, comprovativa das despesas efectuadas.
 
 6 - O crédito referido no n.º 4 goza de privilégio imobiliário sobre o lote ou terrenos onde se situa a edificação, graduado a seguir à alínea b) do artigo 748.º do Código Civil.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

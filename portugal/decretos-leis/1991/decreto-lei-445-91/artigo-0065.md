@@ -21,3 +21,5 @@ h) Parques nacionais, parques naturais, reservas naturais, reservas de recreio, 
 i) Áreas integradas na Reserva Agrícola Nacional, a que se refere o Decreto-Lei n.º 196/89, de 14 de Junho;
 
 j) Áreas integradas na Reserva Ecológica Nacional, a que se refere o Decreto-Lei n.º 93/90, de 19 de Março.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

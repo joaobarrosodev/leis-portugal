@@ -28,6 +28,8 @@ f) As obras e trabalhos promovidos pelas entidades concessionárias de serviços
 
 8 - As obras previstas no n.º 4 que sejam executadas em desconformidade com os elementos apresentados pelo interessado ou com as disposições legais e regulamentares aplicáveis são passíveis de embargo e demolição, nos termos dos artigos 57.º e 58.º
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 29/92 - Diário da República n.º 205/1992, Série I-A de 1992-09-05](https://diariodarepublica.pt/dr/detalhe/lei/29-1992-235289), em vigor a partir de 1991-09-10, produz efeitos a partir de 1992-02-18

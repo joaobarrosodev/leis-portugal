@@ -15,3 +15,5 @@ a) À decisão da Comissão da Reserva Ecológica Nacional; ou
 b) À aprovação, por despacho conjunto dos Ministros do Planeamento e da Administração do Território, das Obras Públicas, Transportes e Comunicações, da Agricultura, Pescas e Alimentação, do Comércio e Turismo e do Ambiente e Recursos Naturais.
 
 6 - Na situação prevista no n.º 4, a câmara municipal não pode emitir informação prévia favorável nem aprovar o projecto de arquitectura sem a aprovação do projecto por qualquer das entidades referidas nos números anteriores.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
