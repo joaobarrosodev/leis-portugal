@@ -24,6 +24,12 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Artigo 7.º-A](artigo-0007-a.md)
+
+[Artigo 7.º-B](artigo-0007-b.md)
+
+### Capítulo II — Remunerações acessórias
+
 [Artigo 8.º](artigo-0008.md)
 
 [Artigo 9.º](artigo-0009.md)
@@ -72,7 +78,15 @@
 
 [Artigo 24.º](artigo-0024.md)
 
-### Capítulo V — Disposições finais e transitórias
+### Capítulo V — Subsídio de refeição
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 245/81 - Diário da República n.º 193/1981, Série I de 1981-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-1981-575937), em vigor a partir de 1981-08-29
+
+[Artigo 24.º-A](artigo-0024-a.md)
+
+### Capítulo VI — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 245/81 - Diário da República n.º 193/1981, Série I de 1981-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-1981-575937)
 
 [Artigo 25.º](artigo-0025.md)
 
@@ -95,3 +109,5 @@
 [Artigo 34.º](artigo-0034.md)
 
 [Artigo 35.º](artigo-0035.md)
+
+[Assinatura](assinatura.md)
