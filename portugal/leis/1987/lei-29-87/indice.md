@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Contagem de tempo de serviço e reforma antecipada](artigo-0018.md)
 
+[Artigo 18.º-A — Suspensão da reforma antecipada](artigo-0018-a.md)
+
 [Artigo 19.º — Subsídio de reintegração](anexo-18-o-d/artigo-0019.md)
 
 [Artigo 20.º — Protecção penal](anexo-18-o-d/artigo-0020.md)
