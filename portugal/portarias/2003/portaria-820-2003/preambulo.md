@@ -66,7 +66,11 @@ Reconhecimento dos graus
 
 Início de funcionamento
 
-O curso pode entrar em funcionamento a partir do ano lectivo de 2003-2004, inclusive, um ano curricular em cada ano lectivo.
+1 - O 1.º ciclo do curso pode começar a funcionar a partir do ano lectivo de 2003-2004, inclusive, um ano curricular em cada ano lectivo.
+
+2 - O 2.º ciclo do curso pode começar a funcionar a partir do ano lectivo de 2004-2005, inclusive.
+
+> Alterado pelo/a [Portaria n.º 1275/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1275-2004-590481), publicado em 2004-10-07.
 
 9.º
 
