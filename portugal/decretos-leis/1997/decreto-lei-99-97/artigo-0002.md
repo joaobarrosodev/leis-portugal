@@ -44,6 +44,10 @@ f) Aplicar e zelar pelo cumprimento, no sector vitivinícola, das disposições 
 
 g) Assegurar a representação nacional no Comité de Gestão do Mercado Vitivinícola e nos demais comités relacionados com vinhos e produtos vínicos e participar nos grupos de trabalho do Conselho.
 
+h) Aplicar as coimas e sanções acessórias relativamente às contra-ordenações previstas nos artigos 58.º e 59.º, na alínea c) do n.º 1 do artigo 64.º e nos artigos 61.º, 66.º, 67.º, 68.º, 69.º e 70.º do Decreto-Lei n.º 28/84, de 20 de Janeiro, sempre que se trate de infracções relativas ao não cumprimento de disposições legais aplicáveis à vinha, à produção, comércio e transformação do vinho e dos produtos de origem vitivinícola e às actividades desenvolvidas no sector vitivinícola;
+
+i) Autuar e instruir os processos de contra-ordenação a que se refere a alínea anterior, sem prejuízo das competências de outras autoridades previstas na lei.
+
 5 - Compete ainda ao IVV, no âmbito do controlo oficial:
 
 a) Fiscalizar as actividades desenvolvidas no sector vitivinícola, podendo vistoriar, em qualquer momento, os estabelecimentos de produção, transformação, armazenamento e comércio de vinhos e produtos vínicos;
@@ -61,3 +65,17 @@ f) Apreender ou condicionar o trânsito e o comércio de vinhos e produtos víni
 g) Solicitar das autoridades competentes, designadamente judiciais, fiscais, alfandegárias e policiais, toda a colaboração necessária para a execução de quaisquer acções de fiscalização;
 
 h) Aplicar as coimas e outras sanções acessórias devidas nos processos de contra-ordenação por infracções às normas que regulam a matéria da vinha e a produção e o comércio do vinho e produtos vínicos, nos termos da legislação em vigor sobre a matéria.
+
+6 - O produto das coimas e sanções acessórias aplicadas ao abrigo do presente diploma reverte:
+
+a) 10% para a entidade autuante;
+
+b) 10% para a entidade instrutora;
+
+c) 30% para o IVV;
+
+d) 20% para o Instituto de Reinserção Social;
+
+e) 30% para o Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 295/97 - Diário da República n.º 247/1997, Série I-A de 1997-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1997-671935), em vigor a partir de 1997-11-23
