@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Remuneração](artigo-0005.md)
 
+[Artigo 5.º-A — Despesas de representação dos membros das juntas de freguesia em regime de permanência](artigo-0005-a.md)
+
 [Artigo 6.º — Periodicidade da remuneração](artigo-0006.md)
 
 [Artigo 7.º — Abonos aos titulares das juntas de freguesia](artigo-0007.md)
