@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Instrução e aplicação](artigo-0014.md)
 
-[Artigo 15.º — Norma transitória](artigo-0015.md)
+[Artigo 15.º — Aplicações às Regiões Autónomas](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
