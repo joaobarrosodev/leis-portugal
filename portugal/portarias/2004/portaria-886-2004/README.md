@@ -1,0 +1,16 @@
+# Portaria n.º 886/2004
+
+Cria o curso profissional de nível secundário de educação de técnico de química industrial
+
+- Identificador: `pt:dre:505652:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-130550531)
+- Registo no leis-portugal: `data/portugal/portarias/2004/portaria-886-2004.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2004-07-21 | Portaria n.º 886/2004 |
