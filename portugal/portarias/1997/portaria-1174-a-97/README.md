@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-11-17 | Portaria n.º 1174-A/97 |
+| 1997-12-31 | leis-portugal (ato por identificar) |
