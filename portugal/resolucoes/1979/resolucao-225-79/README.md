@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-07-31 | Resolução n.º 225/79 |
+| 1980-08-19 | Resolução n.º 287/80 |
