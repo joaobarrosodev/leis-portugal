@@ -25,3 +25,7 @@ i) Matéria-prima destinada exclusivamente a fabricantes autorizados de alimento
 ii) Interdita a utilização tal qual em alimentação animal;
 
 iii) Teor em substância ou produto indesejável presente.
+
+8 - As disposições previstas no número anterior são também aplicáveis às matérias-primas para alimentação animal e às substâncias ou produtos indesejáveis referidos no anexo II, parte B, cujo teor máximo não é fixado na parte A, se o teor da substância ou do produto indesejável presente na matéria-prima para alimentação animal for superior na coluna 3 do anexo I.
+
+> Alterado pelo/a [Decreto-Lei n.º 182/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1999-321688), publicado em 1999-05-22.
