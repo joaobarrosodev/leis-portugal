@@ -1,0 +1,3 @@
+###### ARTIGO 21.º — (Definição)
+
+O Supremo Tribunal de Justiça é o órgão superior da hierarquia dos tribunais judiciais.
