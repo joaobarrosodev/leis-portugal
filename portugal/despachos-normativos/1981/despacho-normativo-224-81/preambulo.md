@@ -10,7 +10,11 @@ Tendo em conta os trabalhos desenvolvidos pelo grupo de trabalho criado pelo Des
 
 4 - É atribuída uma dotação para capital social no montante de 104 milhões de escudos, a realizar por conta da dotação de 18000 milhões de escudos inscrita no Orçamento Geral do Estado para 1981, que se destina ao saneamento da estrutura financeira da empresa e que será complementada oportunamente por acções de consolidação do passivo e de reavaliação do activo.
 
-5 - É atribuída uma dotação de capital no montante de 319 milhões de escudos, a realizar por conta da dotação de 18000 milhões de escudos inscrita no Orçamento Geral do Estado para 1981, que se destina ao reembolso do crédito intercalar mobilizado para execução dos projectos inscritos no PISEE/80, de acordo com o [Despacho Normativo n.º 250/80](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/250-1980-470641), publicado no Diário da República, 1.ª série, de 16 de Agosto de 1980.
+5 - É atribuída uma dotação de capital no montante de 273 milhões de escudos, a realizar por conta da dotação de 18000 milhões de escudos inscrita no Orçamento Geral do Estado para 1981, que se destina ao reembolso do crédito intercalar mobilizado para execução dos projectos inscritos no PISEE/80, de acordo com o [Despacho Normativo n.º 250/80](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/250-1980-470641), publicado no Diário da República, 1.ª série, de 16 de Agosto de 1980.
+
+As despesas de investimento em bens patrimoniais referidas no n.º 1 serão financiadas, numa parcela correspondente a 3% do total, por uma dotação de capital de 46 milhões de escudos, a realizar por conta da dotação de 18000 milhões de escudos inscrita no Orçamento Geral do Estado para 1981.
+
+> Alterado pelo/a [Despacho Normativo n.º 352/81](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/352-1981-144433), publicado em 1981-12-31.
 
 6 - Para financiar as despesas de investimento referidas no n.º 1 fica a empresa autorizada a recorrer aos mercados interno e externo para a obtenção de capital alheio a médio ou longo prazo necessário à concretização dos projectos incluídos no Programa de Investimentos do Sector Empresarial do Estado para 1981.
 
