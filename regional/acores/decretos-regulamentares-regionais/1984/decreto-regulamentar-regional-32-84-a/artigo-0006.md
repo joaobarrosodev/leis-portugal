@@ -1,6 +1,6 @@
-#### SECÇÃO IV — Mandatos
+###### Artigo 6.º
 
-Art. 6.º - 1 - Os mandatos dos membros das comissões têm a duração de 3 anos, com início em 1 de Janeiro, exceptuando o primeiro mandato, que excederá aquele período em função da entrada em vigor do presente diploma.
+1 - Os mandatos dos membros das comissões têm a duração de 3 anos, com início em 1 de Janeiro, exceptuando o primeiro mandato, que excederá aquele período em função da entrada em vigor do presente diploma.
 
 2 - Os mandatos dos membros das comissões venatórias extinguem-se por abandono ou renúncia expressa, por impedimento de desempenho de funções e por punição com interdição do direito de caçar.
 
