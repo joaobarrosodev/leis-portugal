@@ -1,4 +1,4 @@
-###### ARTIGO 22.º — (Funcionamento e conservação)
+###### Artigo 22.º — (Funcionamento e conservação)
 
 1 - O funcionamento dos serviços públicos instalados nos equipamentos relativos a empreendimentos intermunicipais, bem como a respectiva conservação, são, salvo acordo em contrário, da responsabilidade dos municípios interessados.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Dono da obra)
+###### Artigo 15.º — (Dono da obra)
 
 1 - A responsabilidade pela execução do empreendimento intermunicipal competirá à câmara municipal designada pelos municípios interessados.
 

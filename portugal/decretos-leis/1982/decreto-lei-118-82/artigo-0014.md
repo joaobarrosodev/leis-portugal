@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Programa anual de empreendimentos intermunicipais)
+###### Artigo 14.º — (Programa anual de empreendimentos intermunicipais)
 
 1 - O programa anual de empreendimentos intermunicipais será estabelecido mediante a homologação, por despacho do Ministro de Estado e das Finanças e do Plano e do Ministro da Administração Interna, das propostas de programas regionais de empreendimentos intermunicipais.
 

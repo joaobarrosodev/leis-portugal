@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Elaboração de propostas de programa regional de empreendimentos intermunicipais)
+###### Artigo 12.º — (Elaboração de propostas de programa regional de empreendimentos intermunicipais)
 
 1 - Compete às comissões de coordenação regional, com o apoio do Ministério das Finanças e do Plano, ouvidos os respectivos conselhos consultivos regionais, elaborar as propostas de programas regionais de empreendimentos intermunicipais.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Elaboração de propostas pelos municípios)
+###### Artigo 10.º — (Elaboração de propostas pelos municípios)
 
 1 - As câmaras municipais interessadas apresentarão as propostas de empreendimentos intermunicipais em reunião dos presidentes dos órgãos executivos dos municípios integrados nos agrupamentos de municípios definidos pelo [Decreto-Lei n.º 58/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1979-382847), de 29 de Março, para efeitos de ordenação de acordo com as prioridades de investimento aí definidas.
 

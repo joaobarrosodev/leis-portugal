@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Processamento de encargos)
+###### Artigo 16.º — (Processamento de encargos)
 
 1 - O processamento da participação financeira da administração central será efectuado pela comissão de coordenação regional respectiva a favor do dono da obra, mediante a apresentação de autos de medição, e em quantitativo equivalente ao da aplicação da percentagem de participação financeira da administração central definida no n.º 4 do artigo 7.º ao montante referido no respectivo auto de medição.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Registos contabilísticos)
+###### Artigo 18.º — (Registos contabilísticos)
 
 1 - As transferências para as comissões de coordenação regional a que alude o n.º 4 do artigo 8.º, relativas à participação financeira da administração central no programa anual de empreendimentos intermunicipais, serão contabilizadas em conta de ordem, através da elaboração de orçamentos suplementares.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Iniciativa)
+###### Artigo 2.º — (Iniciativa)
 
 1 - A iniciativa de realização de empreendimentos intermunicipais caberá aos municípios ou aos departamentos da administração central.
 

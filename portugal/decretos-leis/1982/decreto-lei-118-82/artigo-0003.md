@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Municípios interessados)
+###### Artigo 3.º — (Municípios interessados)
 
 1 - Os empreendimentos intermunicipais serão obrigatoriamente propostos e financiados por 2 ou mais municípios.
 

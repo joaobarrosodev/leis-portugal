@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Projectos aprovados)
+###### Artigo 5.º — (Projectos aprovados)
 
 1 - A colaboração técnica e financeira da administração central em empreendimentos intermunicipais dependerá da existência de projectos aprovados.
 

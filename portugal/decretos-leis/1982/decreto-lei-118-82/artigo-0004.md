@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Sectores de investimento)
+###### Artigo 4.º — (Sectores de investimento)
 
 1 - Os empreendimentos intermunicipais deverão enquadrar-se nos sectores prioritários de investimento definidos por despacho normativo conjunto do Ministro de Estado e das Finanças e do Plano e dos Ministros da Administração Interna e da Habitação, Obras Públicas e Transportes.
 

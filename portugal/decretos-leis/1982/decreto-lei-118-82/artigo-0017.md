@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Relatório de execução)
+###### Artigo 17.º — (Relatório de execução)
 
 1 - O dono da obra de cada empreendimento intermunicipal elaborará semestralmente relatórios da respectiva execução física e financeira, bem como um relatório final, que remeterá aos demais municípios interessados e à respectiva comissão de coordenação regional.
 
