@@ -14,7 +14,7 @@
 
 [Artigo 5.º — Direitos e obrigações do operador](anexo/artigo-0005.md)
 
-[Artigo 6.º — Telefone móvel](anexo/artigo-0006.md)
+[Artigo 6.º — Equipamento terminal](anexo/artigo-0006.md)
 
 [Artigo 7.º — Perturbações radioeléctricas](anexo/artigo-0007.md)
 
