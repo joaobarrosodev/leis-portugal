@@ -60,7 +60,7 @@ Medicamentos e acessórios médicos
 
 14. Os militares da Armada prestando serviço efectivo têm direito, gratuitamente, aos medicamentos e outro material necessário ao seu tratamento, os quais são fornecidos pela Farmácia Central da Marinha:
 
-a) Directamente pela Farmácia, quando prescritos nas consultas externas do Hospital da Marinha, mediante apresentação da respectiva receita médica;
+> Alterado pelo/a [Portaria n.º 397/79](https://diariodarepublica.pt/dr/detalhe/portaria/397-1979-377897), publicado em 1979-08-06.
 
 b) Através do Hospital da Marinha, para os internados, mediante requisição do respectivo serviço do Hospital;
 
