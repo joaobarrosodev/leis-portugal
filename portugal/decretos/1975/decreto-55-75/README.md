@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-06-27 | Decreto Regulamentar n.º 36/82 |
 | 1982-12-27 | Decreto n.º 130/82 |
 | 1984-07-11 | Decreto-Lei n.º 226/84 |
+| 2002-01-01 | Decreto-Lei n.º 323/2001 |
