@@ -1,0 +1,3 @@
+###### Artigo 3.º — Levantamento das situações
+
+Compete aos municípios proceder ao levantamento rigoroso das situações referidas no número anterior existentes na respectiva área de jurisdição, devendo para o efeito apresentar ao Governo Regional dos Açores ou ao respectivo governo civil, conforme o caso, uma listagem das situações abrangidas pelo presente diploma, da qual constem a composição, grau de parentesco, rendimentos e património do agregado familiar, a localização da habitação sinistrada, o título de ocupação, o valor da renda, a descrição dos danos sofridos, a determinação da área a reconstruir e uma estimativa dos respectivos custos.
