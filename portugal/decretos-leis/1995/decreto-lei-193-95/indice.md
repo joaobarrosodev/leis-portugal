@@ -41,3 +41,5 @@
 [Artigo 19.º — Disposição transitória](artigo-0019.md)
 
 [Artigo 20.º — Conselho Nacional de Cartografia](artigo-0020.md)
+
+[Assinatura](assinatura.md)
