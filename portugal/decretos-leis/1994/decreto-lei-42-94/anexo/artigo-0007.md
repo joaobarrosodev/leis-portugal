@@ -1,6 +1,6 @@
-### CAPÍTULO III — Órgãos sociais
+###### Artigo 7.º
 
-Art. 7.º - 1 - São órgãos da sociedade a assembleia geral, o conselho de administração e o conselho fiscal.
+1 - São órgãos da sociedade a assembleia geral, o conselho de administração e o conselho fiscal.
 
 2 - O mandato dos titulares dos órgãos da sociedade tem a duração de três anos, sendo permitida a sua renovação.
 

@@ -1,0 +1,5 @@
+###### Artigo 6.º
+
+1 - Quando haja aumento de capital, os accionistas terão preferência na subscrição das novas acções na proporção das que possuírem.
+
+2 - Sempre que num aumento de capital haja accionistas que renunciem à subscrição das acções que hes competiam, poderão as mesmas ser subscritas pelos demais accionistas na proporção das suas participações.

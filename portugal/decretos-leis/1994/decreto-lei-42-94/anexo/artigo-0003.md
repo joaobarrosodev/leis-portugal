@@ -1,12 +1,6 @@
-### CAPÍTULO I — Denominação, duração, sede e objecto
+###### Artigo 3.º
 
-Artigo 1.º A sociedade adopta a forma de sociedade anónima e a denominação de OGMA - Indústria Aeronáutica de Portugal, S. A., podendo ser designada, de forma abreviada, por OGMA, S. A.
-
-Art. 2.º - 1 - A sociedade é constituída por tempo indeterminado e a sua sede é em Alverca.
-
-2 - Por deliberação do conselho de administração a sociedade pode mudar a sua sede e ainda criar ou extinguir, em qualquer ponto do território nacional ou fora dele, agências, delegações ou quaisquer outras formas de representação.
-
-Art. 3.º - 1 - A sociedade tem por objecto:
+1 - A sociedade tem por objecto:
 
 a) A manutenção, reparação e modificação de aeronaves, motores, aviónicos, acessórios e equipamentos de terra;
 
