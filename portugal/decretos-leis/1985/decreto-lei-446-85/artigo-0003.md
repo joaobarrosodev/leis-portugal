@@ -6,12 +6,10 @@ a) A cláusulas típicas aprovadas pelo legislador;
 
 b) A cláusulas que resultem de tratados ou convenções internacionais vigentes em Portugal;
 
-c) A cláusulas impostas ou expressamente aprovadas por entidades públicas com competência para limitar a autonomia privada;
+c) A contratos submetidos a normas de direito público;
 
-d) A contratos submetidos a normas de direito público;
+d) A actos do direito da família ou do direito das sucessões;
 
-e) A actos do direito da família ou do direito das sucessões;
+e) A cláusulas de instrumentos de regulamentação colectiva de trabalho.
 
-f) A cláusulas de instrumentos de regulamentação colectiva de trabalho.
-
-2 - Quando, por força da alínea c) do número anterior, funcionem cláusulas contratuais gerais do tipo das que neste diploma são proibidas, podem as associações de defesa do consumidor dotadas de representatividade, as associações sindicais, profissionais ou de interesses económicos legalmente constituídas, actuando no âmbito das atribuições respectivas, ou o Provedor de Justiça, solicitar aos órgãos competentes as alterações necessárias.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15

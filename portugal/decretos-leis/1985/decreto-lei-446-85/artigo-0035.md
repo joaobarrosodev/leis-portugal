@@ -1,3 +1,7 @@
-###### Artigo 35.º — (Direito ressalvado)
+###### Artigo 35.º — Serviço de registo
 
-Ficam ressalvadas todas as disposições legais que, em concreto, se mostrem mais favoráveis ao aderente que subscreva ou aceite propostas que contenham cláusulas contratuais gerais.
+1 - Mediante portaria do Ministério da Justiça, a publicar dentro dos seis meses subsequentes à entrada em vigor do presente diploma, será designado o serviço que fica incumbido de organizar e manter actualizado o registo das cláusulas contratuais abusivas que lhe sejam comunicadas, nos termos do artigo anterior.
+
+2 - O serviço referido no número precedente deve criar condições que facilitem o conhecimento das cláusulas consideradas abusivas por decisão judicial e prestar os esclarecimentos que lhe sejam solicitados dentro do âmbito das respectivas atribuições.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15

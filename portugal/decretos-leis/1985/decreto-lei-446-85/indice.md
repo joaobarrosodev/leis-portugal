@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — (Cláusulas contratuais gerais)](artigo-0001.md)
+[Artigo 1.º — Cláusulas contratuais gerais](artigo-0001.md)
 
 [Artigo 2.º — (Forma, extensão, conteúdo e autoria)](artigo-0002.md)
 
@@ -14,7 +14,7 @@
 
 [Artigo 4.º — (Inclusão em contratos singulares)](artigo-0004.md)
 
-[Artigo 5.º — (Comunicação)](artigo-0005.md)
+[Artigo 5.º — Comunicação](artigo-0005.md)
 
 [Artigo 6.º — (Dever de informação)](artigo-0006.md)
 
@@ -22,7 +22,7 @@
 
 [Artigo 8.º — (Cláusulas excluídas dos contratos singulares)](artigo-0008.md)
 
-[Artigo 9.º — (Subsistência dos contratos singulares)](artigo-0009.md)
+[Artigo 9.º — Subsistência dos contratos singulares](artigo-0009.md)
 
 ### Capítulo III — Interpretação e integração das cláusulas contratuais gerais
 
@@ -36,46 +36,70 @@
 
 [Artigo 13.º — (Subsistência dos contratos singulares)](artigo-0013.md)
 
-[Artigo 14.º — (Redução)](artigo-0014.md)
+[Artigo 14.º — Redução](artigo-0014.md)
 
 ### Capítulo V — Cláusulas contratuais gerais proibidas
 
-#### Secção II — Relações com consumidores finais
+#### Secção I — Disposições comuns por natureza
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
+
+[Artigo 15.º — Princípio geral](artigo-0015.md)
+
+[Artigo 16.º — Concretização](artigo-0016.md)
+
+#### Secção II — Relações entre empresários ou entidades equiparadas
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
+
+[Artigo 17.º — Âmbito das proibições](artigo-0017.md)
+
+[Artigo 18.º — Cláusulas absolutamente proibidas](artigo-0018.md)
+
+[Artigo 19.º — Cláusulas relativamente proibidas](artigo-0019.md)
+
+#### Secção III — Relações com os consumidores finais
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
 
 [Artigo 20.º — (Âmbito das proibições)](artigo-0020.md)
 
-[Artigo 21.º — (Cláusulas absolutamente proibidas)](artigo-0021.md)
+[Artigo 21.º — Cláusulas absolutamente proibidas](artigo-0021.md)
 
-[Artigo 22.º — (Cláusulas relativamente proibidas)](artigo-0022.md)
+[Artigo 22.º — Cláusulas relativamente proibidas](artigo-0022.md)
 
-[Artigo 23.º — (Declaração de nulidade)](artigo-0023.md)
+[Artigo 23.º — Limitação do efeito da escolha da lei](artigo-0023.md)
 
 ### Capítulo VI — Disposições processuais
 
-[Artigo 24.º — (Acção inibitória)](artigo-0024.md)
+[Artigo 24.º — Declaração de nulidade](artigo-0024.md)
 
-[Artigo 25.º — (Legitimidade activa)](artigo-0025.md)
+[Artigo 25.º — Acção inibitória](artigo-0025.md)
 
-[Artigo 26.º — (Legitimidade passiva)](artigo-0026.md)
+[Artigo 26.º — Legitimidade activa](artigo-0026.md)
 
-[Artigo 27.º — (Tribunal competente)](artigo-0027.md)
+[Artigo 27.º — Legitimidade passiva](artigo-0027.md)
 
-[Artigo 28.º — (Forma de processo e isenções)](artigo-0028.md)
+[Artigo 28.º — Tribunal competente](artigo-0028.md)
 
-[Artigo 29.º — (Parte decisória da sentença)](artigo-0029.md)
+[Artigo 29.º — Forma de processo e isenções](artigo-0029.md)
 
-[Artigo 30.º — (Proibição provisória)](artigo-0030.md)
+[Artigo 30.º — Parte decisória da sentença](artigo-0030.md)
 
-[Artigo 31.º — (Consequências da proibição definitiva)](artigo-0031.md)
+[Artigo 31.º — Proibição provisória](artigo-0031.md)
 
-[Artigo 32.º — (Sanção pecuniária compulsória)](artigo-0032.md)
+[Artigo 32.º — Consequências da proibição definitiva](artigo-0032.md)
 
-[Artigo 33.º — (Aplicação no espaço)](artigo-0033.md)
+[Artigo 33.º — Sanção pecuniária compulsória](artigo-0033.md)
 
-[Artigo 34.º — (Aplicação no tempo)](artigo-0034.md)
+[Artigo 34.º — Comunicação das decisões judiciais para efeito de registo](artigo-0034.md)
 
 ### Capítulo VII — Normas de conflitos
 
-[Artigo 35.º — (Direito ressalvado)](artigo-0035.md)
+[Artigo 35.º — Serviço de registo](artigo-0035.md)
 
-[Artigo 36.º — (Vigência)](artigo-0036.md)
+[Artigo 36.º — Aplicação no tempo](artigo-0036.md)
+
+[Artigo 37.º — Direito ressalvado](artigo-0037.md)
+
+[Assinatura](assinatura.md)

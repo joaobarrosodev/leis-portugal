@@ -1,5 +1,7 @@
-###### Artigo 29.º — (Parte decisória da sentença)
+###### Artigo 29.º — Forma de processo e isenções
 
-1 - A decisão que proíba as cláusulas contratuais gerais especificará o âmbito da proibição, designadamente através da referência concreta do seu teor e a indicação do tipo de contratos a que a proibição se reporta.
+1 - A acção destinada a proibir o uso ou a recomendação de cláusulas contratuais gerais que se considerem abusivas segue os termos do processo sumário de declaração e está isenta de custas.
 
-2 - A pedido do autor, pode ainda o vencido ser condenado a dar publicidade à proibição, pelo modo e durante o tempo que o tribunal determine.
+2 - O valor das acções referidas no número anterior excede l$00 ao fixado para a alçada da Relação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
