@@ -11,3 +11,11 @@ b) Assegurar aos serviços e fundos autónomos a prestação de serviços equipa
 3 - As Regiões Autónomas e as autarquias locais, incluindo os respectivos serviços e fundos autónomos, podem, igualmente, dispor de contas abertas na Direcção-Geral do Tesouro, para efeito de prestação, por parte desta, de serviços equiparados aos da actividade bancária, em apoio às suas tesourarias.
 
 4 - As contas abertas na Direcção-Geral do Tesouro, em execução do disposto nos números anteriores, são remuneradas.
+
+5 - Constitui receita afecta à actividade da Direcção-Geral do Tesouro a remuneração auferida pela gestão global dos fundos públicos e pela prestação dos serviços equiparados aos da actividade bancária previstos no presente artigo.
+
+6 - A receita referida no número anterior é consignada ao pagamento das despesas da Direcção-Geral do Tesouro previstas no n.º 4 e de outros custos específicos da prestação de serviços equiparados aos da actividade bancária e da participação nos sistemas de compensação interbancária, mediante inscrição de dotações com compensação em receita.
+
+> Alterado pelo/a Artigo 55.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, 2º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, 2º Suplemento, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), produz efeitos a partir de 2000-01-01

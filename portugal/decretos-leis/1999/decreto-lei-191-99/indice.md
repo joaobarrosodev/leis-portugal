@@ -2,6 +2,12 @@
 
 [Diploma](preambulo.md)
 
+[Artigo](artigo.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — REGIME DA TESOURARIA DO ESTADO
+
 ### Capítulo I — Enquadramento
 
 [Artigo 1.º — Âmbito de intervenção](anexo/artigo-0001.md)
