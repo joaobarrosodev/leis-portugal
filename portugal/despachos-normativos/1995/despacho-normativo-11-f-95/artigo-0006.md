@@ -2,11 +2,11 @@
 
 1 - As entidades beneficiárias deverão cumprir as seguintes condições gerais de acesso:
 
-a) Terem sido convidadas ou seleccionadas nos termos previstos no n.º 3 do artigo 2.º, no âmbito de iniciativas da Administração;
+a) Ter sido convidadas nos termos previstos no n.º 3 do artigo 2.º, no âmbito de iniciativas voluntaristas da Administração;
 
-b) Possuírem composição patrimonial maioritariamente detida por empresas e ou associações do sector industrial;
+b) Comprovar, através da natureza dos serviços que prestam, que desenvolvem dominantemente actividades de interesse para a indústria;
 
-c) Terem uma composição dos órgãos sociais que reflicta a proporção da contribuição dos diversos sócios para o património associativo;
+c) Ter uma composição dos órgãos sociais que assegure a intervenção dos diferentes tipos de interesses, nomeadamente científicos, tecnológicos e empresariais, na definição da estratégia e no prosseguimento das actividades que desenvolvem;
 
 d) Possuírem uma estrutura organizacional, meios financeiros e recursos humanos qualificados adequados à realização do projecto;
 
@@ -17,3 +17,5 @@ f) Comprovarem que possuem ou virão a possuir sistemas de controlo adequados à
 g) Comprovar que têm a sua situação contributiva regularizada perante o Estado e a segurança social, bem como a sua situação regularizada em relação ao Instituo de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPEMEI).
 
 2 - Poderão vir a ser estabelecidas condições específicas de acesso nos termos de referência das diferentes formas de dinamização destas actividades, tendo em conta as especificidades próprias dos objectivos a atingir.
+
+> Alterado pelo/a [Despacho Normativo n.º 39/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/39-1998-472717), publicado em 1998-06-08.

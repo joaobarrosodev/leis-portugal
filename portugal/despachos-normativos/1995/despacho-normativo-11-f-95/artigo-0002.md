@@ -10,12 +10,10 @@ c) Consciencializar os industriais para os processos de mutação industrial e a
 
 2 - Os projectos a que se refere o número anterior desenvolver-se-ão, designadamente, através de actividades de I&DT e de outras actividades científicas, técnicas e tecnológicas, incluindo estudos e trabalhos de adaptação a imposições normativas com inpacte na indústria.
 
-3 - Dado o carácter supletivo das actividades a apoiar relativamente aos vários regimes de apoio do PEDIP II, os projectos serão dinamizados pela equipa de projecto, ouvido o gestor, com recurso a uma das seguintes formas:
+3 - Dado o carácter supletivo das actividades a apoiar relativamente aos vários regimes de apoio do PEDIP II, os projectos serão dinamizados pela equipa de projecto através da promoção, junto do universo dos potenciais promotores, de apresentação de propostas de ideias que possam conduzir à realização de projectos enquadráveis no âmbito do presente diploma, tendo em conta os estudos de diagnóstico e análise estratégica que tiverem sido aprovados no âmbito do Sistema de Incentivos à Consolidação das Infra-Estruturas Tecnológicas e da Qualidade, regulamentado pelo [Despacho Normativo n.º 555/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/555-1994-231882), de 29 de Julho.
 
-a) Promoção personalizada;
+4 - Decorrente da apreciação das propostas de ideias apresentadas e da sua selecção por uma comissão de apreciação presidida pelo gestor do PEDIP, com base em parecer prévio emitido pelo organismo gestor, os potenciais promotores serão convidados a apresentar as respectivas candidaturas, nos termos que vierem a ser definidos pela comissão atrás referida.
 
-b) Escolha limitada;
+5 - O apoio a este tipo de projectos será formalizado através de contrato-programa a celebrar entre a Administração e o promotor, no qual deverão ficar claramente estipulados os objectivos a alcançar, as acções a desenvolver, o seu calendário de realização, o processo de acompanhamento e avaliação e os indicadores de execução.
 
-c) Concurso.
-
-4 - O apoio a este tipo de projectos será formalizado através de contrato-programa a celebrar entre a Administração e o promotor, no qual deverão ficar claramente estipulados os objectivos a alcançar, as acções a desenvolver, o seu calendário de realização, o processo de acompanhamento e avaliação e os indicadores de execução.
+> Alterado pelo/a [Despacho Normativo n.º 39/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/39-1998-472717), publicado em 1998-06-08.
