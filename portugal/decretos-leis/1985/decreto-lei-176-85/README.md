@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-05-22 | Decreto-Lei n.º 176/85 |
 | 1985-10-28 | leis-portugal (ato por identificar) |
+| 1990-01-21 | Decreto-Lei n.º 22/90 |
