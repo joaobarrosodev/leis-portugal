@@ -20,4 +20,6 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
-> Nota: [Artigo 22.º, Decreto-Lei n.º 111/2017 - Diário da República n.º 168/2017, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) Revoga o presente diploma, nos termos do n.º 2 do artigo 22.º
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 154/2000 - Diário da República n.º 167/2000, Série I-A de 2000-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2000-320972), em vigor a partir de 1999-12-22
+
+> Alterado pelo/a [Acórdão n.º 405/2003 - Diário da República n.º 239/2003, Série I-A de 2003-10-15](https://diariodarepublica.pt/dr/detalhe/acordao/405-2003-477302), em vigor a partir de 2003-10-15

@@ -14,17 +14,23 @@
 
 ### Capítulo II — Exercício profissional
 
+## Subcapítulo I — Profissões e conteúdo funcional
+
 [Artigo 5.º — Profissões que integram a carreira](artigo-0005.md)
 
 [Artigo 6.º — Conteúdo funcional](artigo-0006.md)
 
 [Artigo 7.º — Funções das categorias](artigo-0007.md)
 
+## Subcapítulo II — Direcção
+
 [Artigo 8.º — Técnico-director](artigo-0008.md)
 
 [Artigo 9.º — Nomeação do técnico-director](artigo-0009.md)
 
 [Artigo 10.º — Cessação da comissão de serviço](artigo-0010.md)
+
+## Subcapítulo III — Coordenação
 
 [Artigo 11.º — Coordenação](artigo-0011.md)
 
@@ -197,6 +203,8 @@
 [Artigo 90.º — Norma revogatória](artigo-0090.md)
 
 [Artigo 91.º — Entrada em vigor](artigo-0091.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Tabelas (a que se referem os artigos 4.º, 9.º e 11.º)](anexo-i/anexo.md)
 
