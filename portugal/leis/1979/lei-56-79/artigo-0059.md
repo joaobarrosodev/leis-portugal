@@ -1,0 +1,5 @@
+###### Artigo 59.º
+
+Os beneficiários de esquemas de protecção na doença privativos de sector de actividades ou de estratos profissionais determinados integrar-se-ão, na parte referente a cuidados de saúde, no esquema de prestações do SNS, à medida que a sua estrutura entre em funcionamento nos respectivos distritos.
+
+> Nota: [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993) Declara a inconstitucionalidade, com força obrigatória, do art. 17.º do Decreto-Lei n.º 254/82, de 29 deJunho, na parte em que revoga o presente artigo.
