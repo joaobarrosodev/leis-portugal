@@ -170,7 +170,7 @@
 
 [Artigo 63.º — (Cumulação de pensões de invalidez e velhice)](artigo-0063.md)
 
-[Artigo 64.º — (Pensões de sobrevivência)](artigo-0064.md)
+[Artigo 64.º — Pensões de sobrevivência](artigo-0064.md)
 
 [Artigo 65.º — (Subsídio por morte)](artigo-0065.md)
 
