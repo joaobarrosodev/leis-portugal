@@ -10,7 +10,9 @@ Com fundamento no disposto nos artigos 12.º e 25.º do [Decreto-Lei n.º 227-B/
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Florestas, o seguinte:
 
-1.º São anexados à zona de caça municipal criada pela [Portaria n.º 845/2003](https://diariodarepublica.pt/dr/detalhe/portaria/845-2003-659893), de 14 de Agosto, vários prédios rústicos, sitos na freguesia de Andrães, município de Vila Real, com a área de 350 ha, ficando a mesma com a área total de 2881 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça municipal criada pela [Portaria n.º 845/2003](https://diariodarepublica.pt/dr/detalhe/portaria/845-2003-659893), de 14 de Agosto, vários prédios rústicos, sitos na freguesia de Nogueira, município de Vila Real, com a área de 350 ha, ficando a mesma com a área total de 2881 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1480/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1480-2004-219722), publicado em 2004-12-23.
 
 2.º A presente anexação só produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
