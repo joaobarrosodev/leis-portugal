@@ -1,12 +1,14 @@
 ## ANEXO II — Instituto Politécnico de Bragança
 
-Escola Superior de Educação de Bragança
+Escola Superior de Educação
+
+> Alterado pelo/a [Portaria n.º 1406/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1406-2003-423640), publicado em 2003-12-22.
 
 Curso de Tradução
 
-2.º ciclo
+2.º ciclo - Grau de licenciado
 
-Grau de licenciado
+> Alterado pelo/a [Portaria n.º 1406/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1406-2003-423640), publicado em 2003-12-22.
 
 Ramo de Tradução Literária
 
@@ -14,7 +16,9 @@ QUADRO N.º 1
 
 1.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)
+
+> Alterado pelo/a [Portaria n.º 1406/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1406-2003-423640), publicado em 2003-12-22.
 
 Ramo de Tradução Técnico-Científica
 
@@ -22,4 +26,6 @@ QUADRO N.º 2
 
 1.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)](https://files.diariodarepublica.pt/1s/2002/06/139b00/48894891.pdf)
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)](https://files.diariodarepublica.pt/1s/2003/12/294b00/85478550.pdf)
+
+> Alterado pelo/a [Portaria n.º 1406/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1406-2003-423640), publicado em 2003-12-22.
