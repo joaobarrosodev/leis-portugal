@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-07-13 | Portaria n.º 19272 |
+| 1963-08-08 | Portaria n.º 19999 |
