@@ -1,0 +1,3 @@
+###### Artigo 11º
+
+A partir de 1 de Janeiro de 2002, os Estados-membros participantes emitirão moedas expressas em euros ou em cents, que respeitem as denominações e as especificações técnicas que o Conselho possa adoptar nos termos do nº 2, segundo período, do artigo 105ºA do Tratado. Sem prejuízo do artigo 15º, essas moedas serão as únicas moedas com curso legal em todos esses Estados-membros. À excepção da autoridade emissora e das pessoas especificamente designadas pela legislação nacional do Estado-membro emissor, ninguém poderá ser obrigado a aceitar mais de cinquenta moedas num único pagamento.
