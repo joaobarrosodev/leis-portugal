@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Olaia, município de Torres Novas, com uma área de 1596 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Olaia, município de Torres Novas, com a área de 1404,6247 ha.
+
+> Alterado pelo/a [Portaria n.º 603/97](https://diariodarepublica.pt/dr/detalhe/portaria/603-1997-204061), publicado em 1997-08-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 603/97](https://diariodarepublica.pt/dr/detalhe/portaria/603-1997-204061), publicado em 1997-08-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube Desportivo de Caça e Pesca Argense (registo na Direcção-Geral das Florestas n.º 3.746.90), com sede na Rua das Andorinhas, Árgea, Torres Novas, a zona de caça associativa da freguesia de Olaia (processo n.º 894 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Maio de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/142b00/29302931.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/180b00/40744075.pdf)
