@@ -1,7 +1,5 @@
 ###### Artigo 33.º — Formação
 
-1 - O IGM promoverá a formação do seu pessoal, através de cursos, estágios e outras acções, utilizando sempre que possível as estruturas de formação existentes na Administração Pública.
+(Revogado.)
 
-2 - Pode o IGM, no âmbito das suas funções, conceder bolsas ou promover estágios nos termos regulamentados por despacho conjunto dos Ministros das Finanças e da Indústria e Energia.
-
-Disposições finais e transitórias
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

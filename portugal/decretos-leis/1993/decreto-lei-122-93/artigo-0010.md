@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Auditoria
 
-A comissão de fiscalização, por sua iniciativa devidamente fundamentada, pode ser coadjuvada por técnicos qualificados especificamente designados ou contratados para acções programadas de auditoria ou por empresas da especialidade.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

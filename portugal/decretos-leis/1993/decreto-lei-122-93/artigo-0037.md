@@ -1,7 +1,5 @@
 ###### Artigo 37.º — Sucessão nos direitos e obrigações
 
-1 - Transita para a titularidade do IGM, sem dependência de qualquer formalidade, a universalidade dos direitos e obrigações afecta ao funcionamento da DGGM.
+(Revogado.)
 
-2 - As referências feitas na lei à DGGM consideram-se efectuadas ao IGM.
-
-3 - Até às necessárias alterações orçamentais, as receitas e despesas do IGM são suportadas pelos orçamentos afectos à DGMM.
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

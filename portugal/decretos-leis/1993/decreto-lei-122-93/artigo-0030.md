@@ -1,3 +1,5 @@
 ###### Artigo 30.º — Prestação de contas
 
-Anualmente, o IGM procede à prestação de contas, nos termos estabelecidos no artigo 5.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Junho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

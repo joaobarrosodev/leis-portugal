@@ -1,3 +1,5 @@
 ###### Artigo 34.º — Transição de pessoal
 
-A transição para o quadro de pessoal a que se refere o n.º 1 do artigo 31.º do presente diploma faz-se, nos termos da lei geral, de entre o pessoal em serviço na actual Direcção-Geral de Geologia e Minas (DGGM), bem como de entre funcionários afectos aos sectores de mineralogia e metalurgia do Departamento de Tecnologia dos Materiais do INETI, provido nos quadros constantes dos mapas II, VI e XV anexos à [Portaria n.º 704/87](https://diariodarepublica.pt/dr/detalhe/portaria/704-1987-417631), de 18 de Agosto, do anexo II ao [Decreto Regulamentar n.º 13/90](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1990-571468), de 13 de Maio, e do mapa anexo à [Portaria n.º 371-A/91](https://diariodarepublica.pt/dr/detalhe/portaria/371-a-1991-459611), de 3 de Abril.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

@@ -1,5 +1,5 @@
 ###### Artigo 31.º — Quadro e regime de pessoal
 
-1 - O quadro de pessoal do IGM será aprovado por portaria conjunta dos Ministros das Finanças e da Indústria e Energia.
+(Revogado.)
 
-2 - O pessoal do IGM e o preenchimento dos lugares do quadro regem-se pelo disposto nas leis gerais da função pública.
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

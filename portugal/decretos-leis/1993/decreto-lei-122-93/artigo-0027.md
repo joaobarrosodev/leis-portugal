@@ -1,5 +1,5 @@
-###### Artigo 27.º
+###### Artigo 27.º — Património
 
-Património
+(Revogado.)
 
-O património do IGM é constituído pela universalidade dos seus bens, direitos e obrigações.
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Validade dos concursos
 
-Mantém-se a validade dos concursos que se encontrem abertos no âmbito da actual DGGM à data da publicação deste diploma para os lugares do quadro do IGM, com respeito pelos respectivos prazos de validade e números de vagas constantes dos respectivos avisos de abertura.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.

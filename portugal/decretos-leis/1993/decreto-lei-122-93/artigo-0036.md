@@ -1,3 +1,5 @@
 ###### Artigo 36.º — Cessação das comissões de serviço
 
-Com a entrada em vigor do presente diploma são dadas por findas as comissões de serviço do pessoal dirigente da actual DGGM.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.
