@@ -15,3 +15,5 @@
 [Artigo 6.º](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
+
+[Assinatura](assinatura.md)

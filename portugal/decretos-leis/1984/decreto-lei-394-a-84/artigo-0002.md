@@ -2,9 +2,9 @@
 
 1 - As pessoas singulares ou colectivas sujeitas ao cumprimento das obrigações previstas no presente diploma e em relação às quais se não verifique, à data de 1 de Setembro de 1984, qualquer das condições de dispensa previstas nos n.os 2 e 3 do artigo 1.º devem apresentar, em triplicado, a declaração de registo, conforme modelo anexo a este diploma, de acordo com o seguinte calendário:
 
-a) De 2 a 31 de Janeiro de 1985 contribuintes do grupo C da contribuição industrial e contribuintes de imposto profissional;
+a) De 2 a 31 de Janeiro de 1985: contribuintes do grupo C da contribuição industrial e contribuintes de imposto profissional;
 
-b) De 2 de Janeiro a 28 de Fevereiro de 1985 contribuintes do grupo A e do grupo B da contribuição industrial e organismos não tributados em qualquer destes impostos.
+b) De 2 de Janeiro a 28 de Fevereiro de 1985: contribuintes do grupo A e do grupo B da contribuição industrial e organismos não tributados neste imposto.
 
 2 - As pessoas singulares ou colectivas em relação às quais se deixe de verificar, entre 1 de Setembro de 1984 e a data da entrada em vigor do Código do Imposto sobre o Valor Acrescentado, qualquer dos condicionalismos de dispensa referidos nos n.os 2 e 3 do artigo 1.º apresentarão a declaração de registo, conforme modelo anexo a este diploma:
 
@@ -29,3 +29,5 @@ b) Os sujeitos passivos iniciem a sua actividade entre 1 de Setembro e 31 de Dez
 6 - As declarações, a apresentar em triplicado na repartição de finanças referida no artigo 70.º do Código do Imposto sobre o Valor Acrescentado, não deverão conter emendas ou rasuras e serão assinadas pelas pessoas obrigadas à sua apresentação, pelos representantes legais ou mandatários e ainda, quando o houver, pelo responsável pela contabilidade.
 
 7 - O triplicado da declaração será restituído ao apresentante averbado do recebimento dos exemplares entregues.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 49/1985, 2º Suplemento, Série I de 1985-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-190662), em vigor a partir de 1985-02-28
