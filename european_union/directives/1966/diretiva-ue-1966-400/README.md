@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-07-11 | Directiva 66/400/CEE do Conselho, de 14 de Junho de 1966 |
+| 2002-08-09 | leis-portugal (ato por identificar) |
