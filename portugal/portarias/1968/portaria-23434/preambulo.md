@@ -10,7 +10,11 @@ Manda o Governo da República Portuguesa, pelo Ministro da Marinha, o seguinte:
 
 2.º As especializações referidas no número anterior são obtidas mediante cursos de especialização frequentados por grumetes e marinheiros das classes referidas no número anterior.
 
-3.º As praças especializadas em clarim, condutor de automóveis ou sapador submarino deixam automàticamente de ser consideradas como especializadas quando forem promovidos a cabo na classe a que pertencem, a menos que nessa data estejam nos cursos de conversão para ingresso, respectivamente, nas classes de mestres clarins, de condutores mecânicos de automóveis ou de mergulhadores. Quando assim suceder, a especialização manter-se-á até ao ingresso nas citadas classes.
+3.º As praças especializadas em clarim, condutor de automóveis ou sapador submarino deixam automàticamente de ser consideradas especializadas quando forem promovidas a cabo na classe a que pertencem, a menos que nessa data tenham logrado aprovação nos concursos de admissão aos cursos de conversão e aguardem o início ou estejam a frequentar os referidos cursos para ingresso, respectivamente, nas classes de mestres clarins, de condutores mecânicos de automóveis ou de mergulhadores, ou ainda, no caso dos sapadores submarinos, tenham declarado ser voluntários para ingressar na classe de mergulhadores, e a declaração tenha sido aceite em função das informações e conveniência de serviço.
+
+Quando assim suceder, a especialização manter-se-á até ao ingresso nas citadas classes.
+
+> Alterado pelo/a [Portaria n.º 23933](https://diariodarepublica.pt/dr/detalhe/portaria/23933-1969-527452), publicado em 1969-02-22.
 
 4.º Às praças habilitadas com as especializações referidas no n.º 1.º competem, particularmente, as seguintes atribuições:
 
