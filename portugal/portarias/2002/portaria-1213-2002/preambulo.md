@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Arouca:
 
 Manda o Governo, pelos Ministros da Agricultura, Desenvolvimento Rural e Pescas e das Cidades, Ordenamento do Território e Ambiente, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois iguais períodos, à Associação de Caça e Pesca Entre Rio Paiva e Paivô, com o número de pessoa colectiva 505407469 e sede em Silveiras, Covelo de Paivô, Arouca, a zona de caça associativa de Entre Rio Paiva e Paivô (processo n.º 2996-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Covelo de Paivô, município de Arouca, com uma área de 715 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois iguais períodos, à Associação de Caça e Pesca de Entre Rio Paiva e Paivô, com o número de pessoa colectiva 505407469 e sede em Silveiras, Covelo de Paivó, Arouca, a zona de caça associativa de Entre Rio Paiva e Paivô (processo n.º 2996-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Covelo de Paivó e Janarde, município de Arouca, com uma área de 715 ha.
+
+> Alterado pelo/a [Portaria n.º 1503/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1503-2002-406499), publicado em 2002-12-14.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, por criação de zonas de interdição à caça (ao abrigo do artigo 115.º do diploma atrás citado), ou ser sujeita a condicionantes adicionais sempre que sejam introduzidas alterações de condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade com a actividade cinegética, até ao máximo de 10% da área total da zona de caça.
 
