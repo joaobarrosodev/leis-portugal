@@ -1,9 +1,7 @@
 ###### Artigo 7.º — (Aquisições vedadas)
 
-Não podem ser adquiridos pela sociedade:
+1 - Não podem ser adquiridos pela sociedade imóveis da propriedade de empresas de cujos órgãos façam parte um ou mais administradores da sociedade, em nome próprio ou em representação de outrem, seus cônjuges e parentes ou afins no 1.º grau.
 
-a) Imóveis da propriedade de entidades que sejam membros dos órgãos sociais da sociedade ou que possuam mais de 20% do capital social desta;
+2 - A disposição constante do número anterior não é aplicável à transmissão de propriedade de imóveis para efeitos de realização do capital social inicial.
 
-b) Imóveis da propriedade de empresa cujo capital social seja pertencente em percentagem superior a 20% a um ou mais administradores da sociedade, em nome próprio ou em representação de outrem, e aos seus cônjuges e parentes ou afins no 1.º grau;
-
-c) Imóveis da propriedade de empresas de cujos órgãos façam parte um ou mais administradores da sociedade, em nome próprio ou em representação de outrem, seus cônjuges e parentes ou afins no 1.º grau.
+> Alterado pelo/a [Decreto-Lei n.º 237/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1987-419178), publicado em 1987-06-12.

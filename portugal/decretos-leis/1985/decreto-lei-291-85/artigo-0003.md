@@ -1,6 +1,6 @@
 ###### Artigo 3.º — (Processo de constituição)
 
-1 - A constituição das SGII depende da autorização do Ministro das Finanças e do Plano.
+1 - A constituição das SGII depende de autorização do Ministro das Finanças, a conceder mediante portaria.
 
 2 - O requerimento para a autorização de constituição deve ser acompanhado dos seguintes elementos:
 
@@ -8,12 +8,10 @@ a) Indicação do montante do capital social e modo da sua realização;
 
 b) Identificação dos accionistas fundadores e respectivas participações;
 
-c) Projecto de pacto social;
+c) Projecto de contrato de sociedade;
 
 d) Exposição dos objectivos essenciais e das necessidades de ordem económico-financeira que visam satisfazer;
 
-e) Estudo de viabilidade económico-financeira.
+e) Estudo da viabilidade económico-financeira.
 
-3 - Verificada a existência dos pressupostos legais e atenta a sua contribuição para o fomento do investimento imobiliário e desenvolvimento económico, o Ministro das Finanças e do Plano, ouvido o Banco de Portugal, poderá conceder, por portaria, a autorização de constituição, aprovando os respectivos estatutos.
-
-4 - Quando se trate de sociedades com sede nas regiões autónomas, as autorizações serão ainda precedidas de parecer do respectivo governo regional.
+> Alterado pelo/a [Decreto-Lei n.º 237/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1987-419178), publicado em 1987-06-12.
