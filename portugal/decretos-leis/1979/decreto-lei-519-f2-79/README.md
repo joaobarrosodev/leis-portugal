@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-10-05 | Decreto-Lei n.º 312/90 |
 | 1991-04-07 | Decreto-Lei n.º 131/91 |
 | 1993-09-01 | Decreto-Lei n.º 300/93 |
+| 1995-09-15 | Decreto-Lei n.º 131/95 |
