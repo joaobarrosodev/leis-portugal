@@ -36,6 +36,12 @@ i) Um representante da Administração do Porto de Sines;
 
 j) Um representante do Instituto Português do Património Cultural.
 
+l) Um representante da Junta Autónoma de Estradas;
+
+m) Um representante da Direcção-Geral dos Recursos Naturais.
+
+> Aditado pelo/a [Resolução do Conselho de Ministros n.º 42/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/42-1989-550808), publicado em 1989-12-02.
+
 5 - O PROT do Litoral Alentejano deverá considerar e compatibilizar os planos, programas e projectos já existentes, nomeadamente no âmbito dos planos directores municipais em curso, da Reserva Natural do Estuário do Sado e da Área de Paisagem Protegida do Sudoeste Alentejano e Costa Vicentina, bem como articular-se com o processo em curso para realização de um estudo de ordenamento e aproveitamento do litoral alentejano.
 
 Presidência do Conselho de Ministros, 9 de Fevereiro de 1989. - O Primeiro-Ministro, Aníbal António Cavaco Silva.
