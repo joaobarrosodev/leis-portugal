@@ -96,7 +96,7 @@
 
 [Artigo 34.º — (Editais sobre as assembleias de voto)](artigo-0034.md)
 
-[Artigo 35.º — (Mesas das assembleias de voto)](artigo-0035.md)
+[Artigo 35.º — Mesas das assembleias e secções de voto](artigo-0035.md)
 
 [Artigo 36.º — (Delegados das candidaturas)](artigo-0036.md)
 
@@ -108,7 +108,11 @@
 
 [Artigo 40.º — (Permanência da mesa)](artigo-0040.md)
 
+[Artigo 40.º-A — Dispensa de actividade profissional](artigo-0040-a.md)
+
 [Artigo 41.º — (Poderes dos delegados das candidaturas)](artigo-0041.md)
+
+[Artigo 41.º-A — Imunidades e direitos](artigo-0041-a.md)
 
 [Artigo 42.º — (Cadernos eleitorais)](artigo-0042.md)
 
@@ -182,7 +186,13 @@
 
 #### Secção I — Exercício de direito de sufrágio
 
-[Artigo 70.º — (Exercício presencial do voto)](artigo-0070.md)
+[Artigo 70.º — Presencialidade e pessoalidade do voto](artigo-0070.md)
+
+[Artigo 70.º-A — Voto antecipado](artigo-0070-a.md)
+
+[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes.](artigo-0070-b.md)
+
+[Artigo 70.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-c.md)
 
 [Artigo 71.º — (Unicidade de voto)](artigo-0071.md)
 
@@ -190,7 +200,7 @@
 
 [Artigo 73.º — (Segredo do voto)](artigo-0073.md)
 
-[Artigo 74.º — (Voto dos cegos e deficientes)](artigo-0074.md)
+[Artigo 74.º — Voto dos deficientes](artigo-0074.md)
 
 [Artigo 75.º — (Requisitos do exercício do direito de voto)](artigo-0075.md)
 
@@ -199,6 +209,8 @@
 #### Secção II — Votação
 
 [Artigo 77.º — (Abertura da votação)](artigo-0077.md)
+
+[Artigo 77.º-A — Procedimento da mesa em relação aos votos antecipados](artigo-0077-a.md)
 
 [Artigo 78.º — (Ordem de votação)](artigo-0078.md)
 
@@ -325,6 +337,10 @@
 [Artigo 122.º — (Utilização de publicidade comercial)](artigo-0122.md)
 
 [Artigo 123.º — (Violação dos deveres das estações de rádio)](artigo-0123.md)
+
+[Artigo 123.º-A — Suspensão do direito de antena](artigo-0123-a.md)
+
+[Artigo 123.º-B — Processo de suspensão do exercício do direito de antena](artigo-0123-b.md)
 
 [Artigo 124.º — (Violação da liberdade de reunião eleitoral)](artigo-0124.md)
 

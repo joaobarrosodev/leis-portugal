@@ -12,7 +12,7 @@ c) As deliberações tomadas pela mesa durante as operações;
 
 d) O número total de eleitores inscritos e de votantes;
 
-e) Os nomes dos eleitores inscritos que não votaram;
+e) Número de inscrição dos eleitores que exerceram o direito de voto antecipadamente;
 
 f) O número de votos obtidos por cada candidato e o de votos em branco e de votos nulos;
 
@@ -22,4 +22,4 @@ h) As divergências de contagem, se as houver, a que se refere o n.º 3 do artig
 
 i) Quaisquer outras ocorrências que a mesa julgar dignas de menção;
 
-j) O número de reclamações, protestos e contraprotestos apensos à acta.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/95 - Diário da República n.º 95/1995, Série I-A de 1995-04-22](https://diariodarepublica.pt/dr/detalhe/lei/11-1995-223465), em vigor a partir de 1995-04-27
