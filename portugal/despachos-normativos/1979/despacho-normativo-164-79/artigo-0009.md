@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Do chefe da secção)
+###### Artigo 9.º — (Do chefe da secção)
 
 1 - Compete ao chefe da secção o exercício dos actos necessários para assegurar a gestão e administração de todos os serviços da secção e postos dela dependentes, de acordo com o regulamento da secção e a orientação superior recebida.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Serviços da secção)
+###### Artigo 4.º — (Serviços da secção)
 
 As secções compreendem:
 

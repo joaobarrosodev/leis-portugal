@@ -1,3 +1,3 @@
-###### ARTIGO 13.º — (Entrada em vigor)
+###### Artigo 13.º — (Entrada em vigor)
 
 O presente Regulamento entra em vigor no dia imediato ao da sua publicação.

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Do serviço de exploração)
+###### Artigo 8.º — (Do serviço de exploração)
 
 1 - O recinto de lota compreende as seguintes áreas:
 
@@ -40,7 +40,7 @@ b) Após a pesagem, o pescado deverá ser exposto aos compradores.
 
 a) A venda do pescado, enquanto não for introduzido outro método, efectuar-se-á por licitação verbal, em razão do valor decrescente, devendo o pregão ser feito em voz alta e cadenciada, pausando na mudança das centenas ou dezenas, anunciando-as claramente, até ser obtido o primeiro sinal de compra por parte de um comprador;
 
-b) Em caso de dúvida quanto ao comprador que deu o primeiro sinal de compra, o vendedor, de acordo com a autoridade marítima presente à lota, decidirá da entrega do pescado;
+b) No caso de dúvida quanto ao comprador que deu o primeiro sinal de compra, o vendedor fará a entrega do pescado àquele que melhor se tiver feito ouvir. Se a dúvida persistir, o vendedor procederá de imediato a novo leilão.
 
 c) Não será permitido na mesma lota ou noutra, a qualquer título, segundo leilão do pescado, salvo no caso de não levantamento do pescado na primeira venda, de acordo com as normas constantes do regulamento da secção;
 
@@ -75,3 +75,5 @@ a) Após o acto da venda, o pescado será transportado para o local na lota dest
 b) As entregas do pescado serão devidamente fiscalizadas por um funcionário do serviço da lota designado para o efeito;
 
 c) Em caso algum o pescado poderá sair da lota sem estar vendido ou a sua saída devidamente legalizada, não sendo consideradas quaisquer reclamações após a saída do mesmo.
+
+> Alterado pelo/a [Despacho Normativo n.º 320/79](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/320-1979-364762), publicado em 1979-10-17.

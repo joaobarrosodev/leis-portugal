@@ -1,4 +1,4 @@
-###### ARTIGO 15.º
+###### Artigo 15.º
 
 Os regulamentos das secções serão homologados por despacho do Secretário de Estado das Pescas.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Direcção da secção)
+###### Artigo 3.º — (Direcção da secção)
 
 A direcção da secção será exercida pelo chefe da secção.
 

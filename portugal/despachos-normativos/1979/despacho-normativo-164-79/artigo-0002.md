@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Distribuição geográfica)
+###### Artigo 2.º — (Distribuição geográfica)
 
 1 - Para a prossecução do disposto no artigo 1.º, as secções e postos de vendagem estão agrupados, no continente, em três zonas:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Atribuições das secções)
+###### Artigo 5.º — (Atribuições das secções)
 
 1 - São atribuições das secções e postos de vendagem:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Natureza e fins)
+###### Artigo 1.º — (Natureza e fins)
 
 1 - As secções e postos de vendagem instalados nos diferentes pontos do território nacional ficam sob a orientação, fiscalização e gestão do serviço de lotas e vendagem.
 
