@@ -65,3 +65,5 @@
 [Artigo 25.º — Aplicação subsidiária](artigo-0025.md)
 
 [Artigo 26.º — Produção de efeitos](artigo-0026.md)
+
+[Assinatura](assinatura.md)
