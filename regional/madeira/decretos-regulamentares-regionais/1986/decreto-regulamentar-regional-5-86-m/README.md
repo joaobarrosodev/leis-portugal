@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-04-03 | Decreto Regulamentar Regional n.º 5/86/M |
+| 1990-01-01 | leis-portugal (ato por identificar) |
