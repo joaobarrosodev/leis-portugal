@@ -24,11 +24,13 @@
 
 [Artigo 6.º — Competência do CA](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Comissão executiva](anexo/artigo-0006-a.md)
+
 [Artigo 7.º — Competência do presidente do CA](anexo/artigo-0007.md)
 
 [Artigo 8.º — Competência do vice-presidente do CA](anexo/artigo-0008.md)
 
-[Artigo 9.º — Reuniões do CA](anexo/artigo-0009.md)
+[Artigo 9.º — Reuniões](anexo/artigo-0009.md)
 
 #### SECÇÃO III — Comissão de fiscalização
 
