@@ -4,4 +4,6 @@
 
 2 - Os primeiros-sargentos só poderão ser nomeados para o estágio de promoção a sargento-ajudante, previsto no artigo 249.º do Estatuto e consequentemente promovidos a este posto, se possuírem habilitações literárias iguais ou equivalentes ao 9.º ano de escolaridade.
 
-3 - Os segundos-sargentos só podem ser promovidos ao posto imediato se possuírem habilitações literárias iguais ou equivalentes ao 9.º ano de escolaridade.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 504/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/504-1999-643283), em vigor a partir de 1999-11-25
