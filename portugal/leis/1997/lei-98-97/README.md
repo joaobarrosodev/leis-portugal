@@ -1,0 +1,16 @@
+# Lei n.º 98/97
+
+Lei de Organização e Processo do Tribunal de Contas
+
+- Identificador: `pt:dre:193663:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1997-66689638)
+- Registo no leis-portugal: `data/portugal/leis/1997/lei-98-97.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1997-08-26 | Lei n.º 98/97 |

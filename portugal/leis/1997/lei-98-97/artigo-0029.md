@@ -1,0 +1,9 @@
+###### Artigo 29.º — Intervenção do Ministério Público
+
+1 - O Ministério Público é representado, junto da sede do Tribunal de Contas, pelo Procurador-Geral da República, que pode delegar as suas funções num ou mais dos procuradores-gerais-adjuntos.
+
+2 - Nas secções regionais, o Ministério Público é representado pelo magistrado para o efeito designado pelo Procurador-Geral da República, o qual é substituído, nas suas faltas e impedimentos, pelo seu substituto legal.
+
+3 - No colectivo a que se refere o n.º 1 do artigo 42.º, a representação do Ministério Público é assegurada pelo magistrado colocado na secção regional que preparar o parecer sobre a conta da Região Autónoma.
+
+4 - O Ministério Público intervém oficiosamente e de acordo com as normas de processo nas 1.ª e 3.ª Secções, devendo ser-lhe entregues todos os relatórios e pareceres aprovados na sequência de acções de verificação, controlo e auditoria aquando da respectiva notificação, podendo solicitar a entrega de todos os documentos ou processos que entenda necessários.
