@@ -1,51 +1,87 @@
 ###### Artigo 4.º
 
-1. A indicação do método de produção, nos termos do n.o 1, alínea b), do artigo 4.o do Regulamento (CE) n.o 104/2000, deve incluir, conforme se trate de pesca no mar ou em águas interiores, ou de aquicultura uma das seguintes menções:
+1. A indicação do método de produção, nos termos do n.º 1, alínea b), do artigo 4.º do Regulamento (CE) n.º 104/2000, deve incluir, conforme se trate de pesca no mar ou em águas interiores, ou de aquicultura uma das seguintes menções:
 
-- em língua espanhola:
+— em língua espanhola:
 
-"... pescado..." ou "... pescado en aguas dulces..." ou "... criado...",
+«… pescado …» ou «… pescado en aguas dulces …» ou «… criado …»,
 
-- na língua dinamarquesa:
+— na língua checa:
 
-"... fanget..." ou "... fanget i ferskvand..." ou "... opdrættet...",
+«… *uloveno v moři* …» ou «… *uloveno ve sladkých vodách* …» ou «… *pochází z chovu* …»,
 
-- na língua alemã:
+— na língua dinamarquesa:
 
-"... gefangen..." ou "... aus Binnenfischerei..." ou "... aus Aquakultur..." ou "gezüchtet...",
+«… fanget …» ou «… fanget i ferskvand …» ou «… opdrættet …»,
 
-- na língua grega:
+— na língua alemã:
 
-"... αλιευμένο..." ou "... αλιευμένο σε γλυκά νερά..." ou "... υδατοκαλλιέργειας...",
+«… gefangen …» ou «… aus Binnenfischerei …» ou «… aus Aquakultur …» ou «gezüchtet …»,
 
-- na língua inglesa:
+— na língua estónia:
 
-"... caught..." ou "... caught in freshwater..." ou "... farmed..." ou "... cultivated...",
+«… *püütud merest* …» ou «… *püütud sisevetest* …» ou «… *kasvatatud* …»,
 
-- na língua francesa:
+— na língua grega:
 
-"... pêché..." ou "... pêché en eaux douces..." ou "... élevé...",
+«… αλιευμένο …» ou «… αλιευμένο σε γλυκά νερά …» ou «… υδατοκαλλιέργειας …»,
 
-- na língua italiana:
+— na língua inglesa:
 
-"... prodotto della pesca..." ou "... prodotto della pesca in acque dolci..." ou "... prodotto di acquacoltura...",
+«… caught …» ou «… caught in freshwater …» ou «… farmed …» ou «… cultivated …»,
 
-- na língua neerlandesa:
+— na língua francesa:
 
-"... gevangen" ou "... gevangen in zoet water..." ou "... aquacultuurproduct...",
+«… pêché …» ou «… pêché en eaux douces …» ou «… élevé …»,
 
-- na língua portuguesa:
+— na língua italiana:
 
-"... capturado..." ou "... capturado em água doce..." ou "... de aquicultura...",
+[**►C1**](http://publications.europa.eu/resource/celex/32001R2065R%2801%29) «… pescato …», …«… pescatto in acque dolci …», …«… allevato…»**◄**,
 
-- na língua finlandesa:
+— na língua letã:
 
-"... pyydetty..." ou "... pyydetty makeasta vedestä..." ou "... viljelty...",
+«… *nozvejots jūrā* …» ou «… *nozvejots saldūdeņos* …» ou «… *izaudzēts* …»,
 
-- na língua sueca:
+— na língua lituana:
 
-"... fiskad..." ou "... fiskad i sötvatten..." ou "... odlad...".
+«… *sužvejota* …» ou «… *sužvejota gėluose vandenyse* …» ou «… *užauginta* …»,
+
+— na língua húngara:
+
+«… *tengeri halzsákmányból* …» ou «… *édesvízi halzsákmányból* …» ou «… *akvakultúrából* …»,
+
+— na língua maltesa:
+
+«… *maqbud mill- baħar* …» ou «… *maqbud mill- ilma ħelu* …» ou «… *prodott ta*»«*l-akwakultura* …»,
+
+— na língua neerlandesa:
+
+«… gevangen» ou «… gevangen in zoet water …» ou «… aquacultuurproduct …»,
+
+— na língua polaca:
+
+«… *poławiane w morzu* …» ou «… *poławiane w wodach śródlądowych* …» ou «… *produkty pochodzące z chowu lub hodowli* …»,
+
+— na língua portuguesa:
+
+«… capturado …» ou «… capturado em água doce …» ou «… de aquicultura …»,
+
+— na língua eslovaca:
+
+«… *produkt morského rybolovu* …» ou «… *produkt zo sladkovodného rybárstva* …» ou «… *produkt farmového chovu rýb* …»,
+
+— na língua eslovena:
+
+«… *ujeto* …» ou «… *ujeto v celinskih vodah* …» ou «… *vzrejeno* …» ou «… *gojeno* …»,
+
+— na língua finlandesa:
+
+«… pyydetty …» ou «… pyydetty makeasta vedestä …» ou «… viljelty …»,
+
+— na língua sueca:
+
+«… fiskad …» ou «… fiskad i sötvatten …» ou «… odlad …».
 
 2. Relativamente às espécies pescadas no mar, o Estado-Membro pode permitir a omissão do método de produção na venda ao consumidor final, desde que resulte claramente da denominação comercial, assim como da zona de captura, que se trata de uma espécie pescada no mar. Tal permissão não pode ser concedida em caso de dúvida sobre o método de produção.
 
-3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.o 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.o 2792/1999 do Conselho(4)
+3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.º 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.º 2792/1999 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/aa3caa2a-90f8-4e0a-abb2-0778df24e45e.0017.03/DOC_1#E0004))
