@@ -20,11 +20,13 @@ c) Tem assegurada a sua viabilidade económica.
 
 6 - Compete à DGPA emitir o título de reconhecimento dos AP, remetê-lo à DRA e, simultaneamente, dar conhecimento ao requerente.
 
-7 - As ajudas aos AP destinadas a contribuir para os custos da sua gestão, que não ultrapassarão 15000 ECU por agrupamento e 90% dos custos totais elegíveis, são concedidos até:
+7 - As ajudas aos AP destinadas a contribuir para os custos da sua gestão, que não ultrapassarão 17730 ECU por agrupamento e 90% dos custos totais elegíveis, são concedidos até:
 
-a) 8000 ECU em relação ao tipo de agrupamento;
+a) 9460 ECU em relação ao tipo de agrupamento;
 
-b) 7000 ECU em relação ao número de associados.
+b) 8275 ECU em relação ao número de associados.
+
+> Alterado pelo/a [Despacho Normativo n.º 247/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/247-1994-264749), publicado em 1994-04-18.
 
 8 - Na determinação do montante relativo à alínea a) do número anterior, são atribuídos até:
 
@@ -42,7 +44,9 @@ c) 100%, a mais de 100 associados.
 
 10 - O cálculo do montante máximo da ajuda a conceder nos termos dos números anteriores faz-se pela seguinte fórmula:
 
-Ajuda em ECU = 6000 A + 5000 B
+Ajuda em ECU = 9460 A + 8275 B
+
+> Alterado pelo/a [Despacho Normativo n.º 247/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/247-1994-264749), publicado em 1994-04-18.
 
 onde:
 
