@@ -4,9 +4,9 @@ Compete ao Presidente da República, relativamente a outros órgãos:
 
 a) Presidir ao Conselho de Estado;
 
-b) Marcar o dia das eleições do Presidente da República, dos Deputados à Assembleia da República e às assembleias regionais, de harmonia com a lei eleitoral;
+b) Marcar, de harmonia com a lei eleitoral, o dia das eleições do Presidente da República, dos Deputados à Assembleia da República, dos Deputados ao Parlamento Europeu e dos deputados às assembleias legislativas regionais;
 
-c) Convocar extraordinariamente a Assembleia da República:
+c) Convocar extraordinariamente a Assembleia da República;
 
 d) Dirigir mensagens à Assembleia da República;
 
@@ -20,7 +20,7 @@ h) Nomear e exonerar os membros do Governo, sob proposta do Primeiro-Ministro;
 
 i) Presidir ao Conselho de Ministros, quando o Primeiro-Ministro lho solicitar;
 
-j) Dissolver os órgãos das regiões autónomas, por iniciativa própria ou sob proposta do Governo, ouvidos a Assembleia da República e o Conselho de Estado;
+j) Dissolver os órgãos de governo próprio das regiões autónomas, por sua iniciativa ou sob proposta do Governo, ouvidos a Assembleia da República e o Conselho de Estado;
 
 l) Nomear e exonerar, sob proposta do Governo e ouvido o Conselho de Estado, os Ministros da República para as regiões autónomas;
 
@@ -31,5 +31,7 @@ n) Nomear cinco membros do Conselho de Estado e dois vogais do Conselho Superior
 o) Presidir ao Conselho Superior de Defesa Nacional;
 
 p) Nomear e exonerar, sob proposta do Governo, o Chefe do Estado-Maior-General das Forças Armadas, o Vice-Chefe do Estado-Maior-General das Forças Armadas, quando exista, e os Chefes de Estado-Maior dos três ramos das Forças Armadas, ouvido, nestes dois últimos casos, o Chefe do Estado-Maior-General das Forças Armadas.
+
+> Alterado pelo/a Artigo 99.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 109.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

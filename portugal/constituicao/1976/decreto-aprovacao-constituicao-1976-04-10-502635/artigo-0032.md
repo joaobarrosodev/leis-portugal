@@ -14,4 +14,8 @@
 
 7. Nenhuma causa pode ser subtraída ao tribunal cuja competência esteja fixada em lei anterior.
 
+8. Nos processos por contra-ordenação são assegurados ao arguido os direitos de audiência e defesa.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
+
 > Alterado pelo/a Artigo 25.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

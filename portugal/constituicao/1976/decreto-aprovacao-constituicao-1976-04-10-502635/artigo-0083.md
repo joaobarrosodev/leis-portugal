@@ -1,5 +1,5 @@
-###### Artigo 83.º — (Nacionalizações efectuadas depois de 25 de Abril de 1974)
+###### Artigo 83.º — (Requisitos de apropriação colectiva)
 
-1. Todas as nacionalizações efectuadas depois de 25 de Abril de 1974 são conquistas irreversíveis das classes trabalhadoras.
+A lei determinará os meios e as formas de intervenção e de apropriação colectiva de meios de produção e solos, bem como os critérios de fixação da correspondente indemnização.
 
-2. As pequenas e médias empresas indirectamente nacionalizadas, fora dos sectores básicos da economia, poderão, a título excepcional, ser integradas no sector privado, desde que os trabalhadores não optem pelo regime de autogestão ou de cooperativa.
+> Alterado pelo/a Artigo 52.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07

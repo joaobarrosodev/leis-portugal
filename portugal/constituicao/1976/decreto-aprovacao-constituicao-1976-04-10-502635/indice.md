@@ -90,9 +90,9 @@
 
 [Artigo 38.º — (Liberdade de imprensa e meios de comunicação social)](artigo-0038.md)
 
-[Artigo 39.º — (Órgãos de comunicação social pertencentes a entidades públicas ou delas dependentes)](artigo-0039.md)
+[Artigo 39.º — (Alta Autoridade para a Comunicação Social)](artigo-0039.md)
 
-[Artigo 40.º — (Direito de antena)](artigo-0040.md)
+[Artigo 40.º — (Direitos de antena, de resposta e de réplica política)](artigo-0040.md)
 
 [Artigo 41.º — (Liberdade de consciência, de religião e de culto)](artigo-0041.md)
 
@@ -120,7 +120,7 @@
 
 [Artigo 51.º — (Associações e partidos políticos)](artigo-0051.md)
 
-[Artigo 52.º — (Direito de petição e de acção popular)](artigo-0052.md)
+[Artigo 52.º — (Direito de petição e direito de acção popular)](artigo-0052.md)
 
 ### Capítulo III — Direitos, liberdades e garantias dos trabalhadores
 
@@ -130,13 +130,11 @@
 
 [Artigo 54.º — (Comissões de trabalhadores)](artigo-0054.md)
 
-[Artigo 55.º — (Direitos das comissões de trabalhadores)](artigo-0055.md)
+[Artigo 55.º — (Liberdade sindical)](artigo-0055.md)
 
-[Artigo 56.º — (Liberdade sindical)](artigo-0056.md)
+[Artigo 56.º — (Direitos das associações sindicais e contratação colectiva)](artigo-0056.md)
 
-[Artigo 57.º — (Direitos das associações sindicais o contratação colectiva)](artigo-0057.md)
-
-[Artigo 58.º — (Direito à greve e proibição do «lock-out»)](artigo-0058.md)
+[Artigo 57.º — (Direito à greve e proibição do lock-out)](artigo-0057.md)
 
 ## Título III — Direitos e deveres económicos, sociais e culturais
 
@@ -144,9 +142,11 @@
 
 > Alterado pelo/a Artigo 42.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
-[Artigo 59.º — (Direito ao trabalho)](artigo-0059.md)
+[Artigo 58.º — (Direito ao trabalho)](artigo-0058.md)
 
-[Artigo 60.º — (Direitos dos trabalhadores)](artigo-0060.md)
+[Artigo 59.º — (Direitos dos trabalhadores)](artigo-0059.md)
+
+[Artigo 60.º — (Direitos dos consumidores)](artigo-0060.md)
 
 [Artigo 61.º — (Iniciativa privada, cooperativa e autogestionária)](artigo-0061.md)
 
@@ -186,7 +186,7 @@
 
 [Artigo 75.º — (Ensino público, particular e cooperativo)](artigo-0075.md)
 
-[Artigo 76.º — (Universidade)](artigo-0076.md)
+[Artigo 76.º — (Universidade e acesso ao ensino superior)](artigo-0076.md)
 
 [Artigo 77.º — (Participação democrática no ensino)](artigo-0077.md)
 
@@ -202,39 +202,41 @@
 
 [Artigo 81.º — (Incumbências prioritárias do Estado)](artigo-0081.md)
 
-[Artigo 82.º — (Intervenção, nacionalização e socialização)](artigo-0082.md)
+[Artigo 82.º — (Sectores de propriedade dos meios de produção)](artigo-0082.md)
 
-[Artigo 83.º — (Nacionalizações efectuadas depois de 25 de Abril de 1974)](artigo-0083.md)
+[Artigo 83.º — (Requisitos de apropriação colectiva)](artigo-0083.md)
 
-[Artigo 84.º — (Cooperativas e experiências de autogestão)](artigo-0084.md)
+[Artigo 84.º — (Domínio público)](artigo-0084.md)
 
-[Artigo 85.º — (Empresas privadas)](artigo-0085.md)
+[Artigo 85.º — (Nacionalizações efectuadas depois de 25 de Abril de 1974)](artigo-0085.md)
 
-[Artigo 86.º — (Actividade económica e investimentos estrangeiros)](artigo-0086.md)
+[Artigo 86.º — (Cooperativas e experiências de autogestão)](artigo-0086.md)
 
-[Artigo 87.º — (Meios de produção em abandono)](artigo-0087.md)
+[Artigo 87.º — (Empresas privadas)](artigo-0087.md)
 
-[Artigo 88.º — (Actividades delituosas contra a economia nacional)](artigo-0088.md)
+[Artigo 88.º — (Actividade económica e investimentos estrangeiros)](artigo-0088.md)
 
-## Título II — Estruturas da propriedade dos meios de produção
+[Artigo 89.º — (Meios de produção em abandono)](artigo-0089.md)
 
-[Artigo 89.º — (Sectores de propriedade dos meios de produção)](artigo-0089.md)
+[Artigo 90.º — (Participação dos trabalhadores na gestão)](artigo-0090.md)
 
-[Artigo 90.º — (Desenvolvimento da propriedade social)](artigo-0090.md)
+## Título II — Planos
 
-## Título III — Plano
+> Alterado pelo/a Artigo 62.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
-[Artigo 91.º — (Objectivos do Plano)](artigo-0091.md)
+[Artigo 91.º — (Objectivos dos planos)](artigo-0091.md)
 
-[Artigo 92.º — (Força jurídica)](artigo-0092.md)
+[Artigo 92.º — (Natureza dos planos)](artigo-0092.md)
 
-[Artigo 93.º — (Estrutura)](artigo-0093.md)
+[Artigo 93.º — (Elaboração dos planos)](artigo-0093.md)
 
-[Artigo 94.º — (Elaboração e execução)](artigo-0094.md)
+[Artigo 94.º — (Execução dos planos)](artigo-0094.md)
 
-[Artigo 95.º — (Regiões Plano)](artigo-0095.md)
+[Artigo 95.º — (Conselho Económico e Social)](artigo-0095.md)
 
-## Título IV — Política agrícola e reforma agrária
+## Título III — Políticas agrícola, comercial e industrial
+
+> Alterado pelo/a Artigo 70.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 80.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
@@ -242,23 +244,25 @@
 
 [Artigo 97.º — (Eliminação dos latifúndios)](artigo-0097.md)
 
-[Artigo 98.º — (Minifúndios)](artigo-0098.md)
+[Artigo 98.º — (Redimensionamento do minifúndio)](artigo-0098.md)
 
-[Artigo 99.º — (Pequenos e médios agricultores)](artigo-0099.md)
+[Artigo 99.º — (Formas de exploração de terra alheia)](artigo-0099.md)
 
-[Artigo 100.º — (Cooperativas e outras formas de exploração colectiva)](artigo-0100.md)
+[Artigo 100.º — (Auxílio do Estado)](artigo-0100.md)
 
-[Artigo 101.º — (Formas de exploração de terra alheia)](artigo-0101.md)
+[Artigo 101.º — (Participação na definição da política agrícola)](artigo-0101.md)
 
-[Artigo 102.º — (Auxílio do Estado)](artigo-0102.md)
+[Artigo 102.º — (Objectivos da política comercial)](artigo-0102.md)
 
-[Artigo 103.º — (Ordenamento, reconversão agrária e preços)](artigo-0103.md)
+[Artigo 103.º — (Objectivos da política industrial)](artigo-0103.md)
 
-[Artigo 104.º — (Participação na reforma agrária)](artigo-0104.md)
+## Título IV — Sistema financeiro e fiscal
 
-## Título V — Sistema financeiro e fiscal
+> Alterado pelo/a Artigo 81.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
-[Artigo 105.º — (Sistema financeiro e monetário)](artigo-0105.md)
+[Artigo 104.º — (Sistema financeiro)](artigo-0104.md)
+
+[Artigo 105.º — (Banco de Portugal)](artigo-0105.md)
 
 [Artigo 106.º — (Sistema fiscal)](artigo-0106.md)
 
@@ -266,13 +270,9 @@
 
 [Artigo 108.º — (Orçamento)](artigo-0108.md)
 
-## Título VI — Comércio e protecção do consumidor
+[Artigo 109.º — (Elaboração do Orçamento)](artigo-0109.md)
 
-> Alterado pelo/a Artigo 88.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
-
-[Artigo 109.º — (Comércio)](artigo-0109.md)
-
-[Artigo 110.º — (Protecção do consumidor)](artigo-0110.md)
+[Artigo 110.º — (Fiscalização)](artigo-0110.md)
 
 ## Parte III — Organização do poder político
 
@@ -292,11 +292,11 @@
 
 [Artigo 117.º — (Partidos políticos e direito de oposição)](artigo-0117.md)
 
-[Artigo 118.º — (Organizações populares de base)](artigo-0118.md)
+[Artigo 118.º — (Referendo)](artigo-0118.md)
 
 [Artigo 119.º — (Órgãos colegiais)](artigo-0119.md)
 
-[Artigo 120.º — (Estatuto dos titulares dos cargos políticos)](artigo-0120.md)
+[Artigo 120.º — (Estatuto dos titulares de cargos políticos)](artigo-0120.md)
 
 [Artigo 121.º — (Princípio da renovação)](artigo-0121.md)
 
@@ -414,7 +414,7 @@
 
 [Artigo 169.º — (Forma dos actos)](artigo-0169.md)
 
-[Artigo 170.º — (Iniciativa legislativa)](artigo-0170.md)
+[Artigo 170.º — (Iniciativa da lei e do referendo)](artigo-0170.md)
 
 [Artigo 171.º — (Discussão e votação)](artigo-0171.md)
 
@@ -502,59 +502,65 @@
 
 ### Capítulo I — Princípios gerais
 
-[Artigo 205.º — (Definição)](artigo-0205.md)
+[Artigo 205.º — (Função jurisdicional)](artigo-0205.md)
 
-[Artigo 206.º — (Função jurisdicional)](artigo-0206.md)
+[Artigo 206.º — (Independência)](artigo-0206.md)
 
 [Artigo 207.º — (Apreciação da inconstitucionalidade)](artigo-0207.md)
 
-[Artigo 208.º — (Independência)](artigo-0208.md)
+[Artigo 208.º — (Decisões dos tribunais)](artigo-0208.md)
 
-[Artigo 209.º — (Coadjuvação de outras autoridades)](artigo-0209.md)
+[Artigo 209.º — (Audiências dos tribunais)](artigo-0209.md)
 
-[Artigo 210.º — (Decisões dos tribunais)](artigo-0210.md)
-
-[Artigo 211.º — (Audiências dos tribunais)](artigo-0211.md)
+[Artigo 210.º — (Júri, participação popular e assessoria técnica)](artigo-0210.md)
 
 ### Capítulo II — Organização dos tribunais
 
-[Artigo 212.º — (Categorias de tribunais)](artigo-0212.md)
+[Artigo 211.º — (Categorias de tribunais)](artigo-0211.md)
 
-[Artigo 213.º — (Tribunal Constitucional)](artigo-0213.md)
+[Artigo 212.º — (Supremo Tribunal de Justiça e instâncias)](artigo-0212.md)
 
-[Artigo 214.º — (Supremo Tribunal de Justiça)](artigo-0214.md)
+[Artigo 213.º — (Competência e especialização dos tribunais judiciais)](artigo-0213.md)
 
-[Artigo 215.º — (Instâncias)](artigo-0215.md)
+[Artigo 214.º — (Tribunais administrativos e fiscais)](artigo-0214.md)
 
-[Artigo 216.º — (Especialização)](artigo-0216.md)
+[Artigo 215.º — (Tribunais militares)](artigo-0215.md)
 
-[Artigo 217.º — (Júri, participação popular e assessoria técnica)](artigo-0217.md)
-
-[Artigo 218.º — (Tribunais militares)](artigo-0218.md)
-
-[Artigo 219.º — (Competência do Tribunal de Contas)](artigo-0219.md)
+[Artigo 216.º — (Tribunal de Contas)](artigo-0216.md)
 
 ### Capítulo III — Estatuto dos juízes
 
 > Alterado pelo/a Artigo 167.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
-[Artigo 220.º — (Magistratura dos tribunais judiciais)](artigo-0220.md)
+[Artigo 217.º — (Magistratura dos tribunais judiciais)](artigo-0217.md)
 
-[Artigo 221.º — (Garantias e incompatibilidades)](artigo-0221.md)
+[Artigo 218.º — (Garantias e incompatibilidades)](artigo-0218.md)
 
-[Artigo 222.º — (Nomeação, colocação, transferência e promoção de juízes)](artigo-0222.md)
+[Artigo 219.º — (Nomeação, colocação, transferência e promoção de juízes)](artigo-0219.md)
 
-[Artigo 223.º — (Conselho Superior da Magistratura)](artigo-0223.md)
+[Artigo 220.º — (Conselho Superior da Magistratura)](artigo-0220.md)
 
 ### Capítulo IV — Ministério Público
 
-[Artigo 224.º — (Funções e estatuto)](artigo-0224.md)
+[Artigo 221.º — (Funções e estatuto)](artigo-0221.md)
 
-[Artigo 225.º — (Agentes do Ministério Público)](artigo-0225.md)
+[Artigo 222.º — (Procuradoria-Geral da República)](artigo-0222.md)
 
-[Artigo 226.º — (Procuradoria-Geral da República)](artigo-0226.md)
+## Título VI — Tribunal Constitucional
 
-## Título VI — Regiões autónomas
+> Aditado pelo/a Artigo 143.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
+
+[Artigo 223.º — (Definição)](artigo-0223.md)
+
+[Artigo 224.º — (Composição e estatuto dos juízes)](artigo-0224.md)
+
+[Artigo 225.º — (Competência)](artigo-0225.md)
+
+[Artigo 226.º — (Organização e funcionamento)](artigo-0226.md)
+
+## Título VII — Regiões autónomas
+
+> Alterado pelo/a Artigo 148.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 117.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
@@ -572,13 +578,15 @@
 
 [Artigo 233.º — (Órgãos de governo próprio das regiões)](artigo-0233.md)
 
-[Artigo 234.º — (Competência exclusiva da assembleia regional)](artigo-0234.md)
+[Artigo 234.º — (Competência da assembleia legislativa regional)](artigo-0234.md)
 
 [Artigo 235.º — (Assinatura e veto do Ministro da República)](artigo-0235.md)
 
 [Artigo 236.º — (Dissolução dos órgãos regionais)](artigo-0236.md)
 
-## Título VII — Poder local
+## Título VIII — Poder local
+
+> Alterado pelo/a Artigo 156.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 117.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
@@ -620,37 +628,41 @@
 
 [Artigo 252.º — (Câmara municipal)](artigo-0252.md)
 
-[Artigo 253.º — (Conselho municipal)](artigo-0253.md)
+[Artigo 253.º — (Associação e federação)](artigo-0253.md)
 
-[Artigo 254.º — (Associação e federação)](artigo-0254.md)
-
-[Artigo 255.º — (Participação nas receitas dos impostos directos)](artigo-0255.md)
+[Artigo 254.º — (Participação nas receitas dos impostos directos)](artigo-0254.md)
 
 ### Capítulo IV — Região administrativa
 
-[Artigo 256.º — (Instituição das regiões)](artigo-0256.md)
+[Artigo 255.º — (Criação legal)](artigo-0255.md)
+
+[Artigo 256.º — (Instituição em concreto)](artigo-0256.md)
 
 [Artigo 257.º — (Atribuições)](artigo-0257.md)
 
-[Artigo 258.º — (Órgãos da região)](artigo-0258.md)
+[Artigo 258.º — (Planeamento)](artigo-0258.md)
 
-[Artigo 259.º — (Assembleia regional)](artigo-0259.md)
+[Artigo 259.º — (Órgãos da região)](artigo-0259.md)
 
-[Artigo 260.º — (Junta regional)](artigo-0260.md)
+[Artigo 260.º — (Assembleia regional)](artigo-0260.md)
 
-[Artigo 261.º — (Conselho regional)](artigo-0261.md)
+[Artigo 261.º — (Junta regional)](artigo-0261.md)
 
 [Artigo 262.º — (Representante do Governo)](artigo-0262.md)
 
-### Capítulo V — Organizações populares de base territorial
+### Capítulo V — Organizações de moradores
+
+> Alterado pelo/a Artigo 168.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 [Artigo 263.º — (Constituição e área)](artigo-0263.md)
 
 [Artigo 264.º — (Estrutura)](artigo-0264.md)
 
-[Artigo 265.º — (Funções)](artigo-0265.md)
+[Artigo 265.º — (Direitos e competência)](artigo-0265.md)
 
-## Título VIII — Administração Pública
+## Título IX — Administração Pública
+
+> Alterado pelo/a Artigo 172.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 117.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
@@ -668,7 +680,9 @@
 
 [Artigo 272.º — (Polícia)](artigo-0272.md)
 
-## Título IX — Defesa nacional
+## Título X — Defesa nacional
+
+> Alterado pelo/a Artigo 177.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 204.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
 
@@ -682,9 +696,9 @@
 
 ## Parte IV — Garantia e revisão da Constituição
 
-## Título I — Garantia da Constituição
+## Título I — Fiscalização da constitucionalidade
 
-### Capítulo I — Fiscalização da constitucionalidade
+> Alterado pelo/a Artigo 181.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 [Artigo 277.º — (Inconstitucionalidade por acção)](artigo-0277.md)
 
@@ -700,46 +714,38 @@
 
 [Artigo 283.º — (Inconstitucionalidade por omissão)](artigo-0283.md)
 
-### Capítulo II — Tribunal Constitucional
-
-> Alterado pelo/a Artigo 218.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
-
-[Artigo 284.º — (Composição)](artigo-0284.md)
-
-[Artigo 285.º — (Secções)](artigo-0285.md)
-
 ## Título II — Revisão constitucional
 
-[Artigo 286.º — (Competência e tempo de revisão)](artigo-0286.md)
+[Artigo 284.º — (Competência e tempo de revisão)](artigo-0284.md)
 
-[Artigo 287.º — (Iniciativa da revisão)](artigo-0287.md)
+[Artigo 285.º — (Iniciativa da revisão)](artigo-0285.md)
 
-[Artigo 288.º — (Aprovação e promulgação)](artigo-0288.md)
+[Artigo 286.º — (Aprovação e promulgação)](artigo-0286.md)
 
-[Artigo 289.º — (Novo texto da Constituição)](artigo-0289.md)
+[Artigo 287.º — (Novo texto da Constituição)](artigo-0287.md)
 
-[Artigo 290.º — (Limites materiais da revisão)](artigo-0290.md)
+[Artigo 288.º — (Limites materiais da revisão)](artigo-0288.md)
 
-[Artigo 291.º — (Limites circunstanciais da revisão)](artigo-0291.md)
+[Artigo 289.º — (Limites circunstanciais da revisão)](artigo-0289.md)
 
 ## Disposições finais e transitórias
 
-[Artigo 292.º — (Direito constitucional anterior)](artigo-0292.md)
+[Artigo 290.º — (Direito anterior)](artigo-0290.md)
 
-[Artigo 293.º — (Direito ordinário anterior)](artigo-0293.md)
+[Artigo 291.º — (Distritos)](artigo-0291.md)
 
-[Artigo 294.º — (Estatutos das regiões autónomas)](artigo-0294.md)
+[Artigo 292.º — (Estatuto de Macau)](artigo-0292.md)
 
-[Artigo 295.º — (Distritos)](artigo-0295.md)
+[Artigo 293.º — (Autodeterminação e independência de Timor Leste)](artigo-0293.md)
 
-[Artigo 296.º — (Estatuto de Macau)](artigo-0296.md)
+[Artigo 294.º — (Incriminação e julgamento dos agentes e responsáveis da PIDE/DGS)](artigo-0294.md)
 
-[Artigo 297.º — (Independência de Timor Leste)](artigo-0297.md)
+[Artigo 295.º — (Regra especial sobre partidos)](artigo-0295.md)
 
-[Artigo 298.º — (Incriminação e julgamento dos agentes e responsáveis da PIDE/DGS)](artigo-0298.md)
+[Artigo 296.º — (Princípios para a reprivatização prevista no n.º 1 do artigo 85.º)](artigo-0296.md)
 
-[Artigo 299.º — (Regras especiais sobre partidos)](artigo-0299.md)
+[Artigo 297.º — (Estatuto provisório da Região Autónoma da Madeira)](artigo-0297.md)
 
-[Artigo 300.º — (Data e entrada em vigor da Constituição)](artigo-0300.md)
+[Artigo 298.º — (Data e entrada em vigor da Constituição)](artigo-0298.md)
 
 [Assinatura](assinatura.md)

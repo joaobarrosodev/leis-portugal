@@ -1,7 +1,7 @@
-###### Artigo 253.º — (Conselho municipal)
+###### Artigo 253.º — (Associação e federação)
 
-1. A assembleia municipal pode instituir, como órgão consultivo, um conselho municipal.
+Os municípios podem constituir associações e federações para a administração de interesses comuns.
 
-2. A lei define as regras de composição do conselho municipal, de modo a garantir adequada representação às organizações económicas, sociais, culturais e profissionais existentes na área do município.
+> Alterado pelo/a Artigo 160.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 191.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

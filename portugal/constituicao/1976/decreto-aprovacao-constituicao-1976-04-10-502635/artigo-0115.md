@@ -2,9 +2,9 @@
 
 1. São actos legislativos as leis, os decretos-leis e os decretos legislativos regionais.
 
-2. As leis e os decretos-leis têm igual valor, sem prejuízo da subordinação às correspondentes leis dos decretos-leis publicados no uso de autorização legislativa e dos que desenvolvam as bases gerais dos regimes jurídicos.
+2. As leis e os decretos-leis têm igual valor, sem prejuízo do valor reforçado das leis orgânicas e da subordinação às correspondentes leis dos decretos-leis publicados no uso de autorização legislativa e dos que desenvolvam as bases gerais dos regimes jurídicos.
 
-3. Os decretos legislativos regionais versam sobre matérias de interesse específico para as respectivas regiões e não reservadas à Assembleia da República ou ao Governo, não podendo dispor contra as leis gerais da República.
+3. Os decretos legislativos regionais versam sobre matérias de interesse específico para as respectivas regiões e não reservadas à Assembleia da República ou ao Governo, não podendo dispor contra as leis gerais da República, sem prejuízo do disposto na alínea b) do n.º 1 do artigo 229.º
 
 4. São leis gerais da República as leis e os decretos-leis cuja razão de ser envolva a sua aplicação sem reservas a todo o território nacional.
 
@@ -13,5 +13,7 @@
 6. Os regulamentos do Governo revestem a forma de decreto regulamentar quando tal seja determinado pela lei que regulamentam, bem como no caso de regulamentos independentes.
 
 7. Os regulamentos devem indicar expressamente as leis que visam regulamentar ou que definem a competência subjectiva e objectiva para a sua emissão.
+
+> Alterado pelo/a Artigo 91.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 93.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

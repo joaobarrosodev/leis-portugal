@@ -1,7 +1,9 @@
-###### Artigo 76.º — (Universidade)
+###### Artigo 76.º — (Universidade e acesso ao ensino superior)
 
-1. O regime de acesso à Universidade deve ter em conta as necessidades em quadros qualificados e a elevação do nível educativo, cultural e científico do país, estimulando e favorecendo a entrada de trabalhadores e de filhos de trabalhadores.
+1. O regime de acesso à Universidade e às demais instituições de ensino superior garante a igualdade de oportunidades e a democratização do sistema de ensino, devendo ter em conta as necessidades em quadros qualificados e a elevação do nível educativo, cultural e científico do país.
 
-2. As universidades gozam, nos termos da lei, de autonomia científica, pedagógica, administrativa e financeira.
+2. As universidades gozam, nos termos da lei, de autonomia estatutária, científica, pedagógica, administrativa e financeira.
+
+> Alterado pelo/a Artigo 45.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
 > Alterado pelo/a Artigo 63.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
