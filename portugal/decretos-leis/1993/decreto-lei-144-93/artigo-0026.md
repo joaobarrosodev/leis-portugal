@@ -18,4 +18,6 @@ e) Representantes de outros agentes desportivos englobados na respectiva federa�
 
 4 - Relativamente aos clubes e sociedades com fins desportivos dotados de direito de voto, devem os estatutos definir os factores de ponderação aplicáveis com base, entre outros critérios, no número de associados que possuam e nos níveis de competição em que participam.
 
-5 - Os membros referidos nas alíneas b) e e) do n.º 1, quando existam associações de âmbito nacional representativas dos respectivos elementos, devem ser designados por estas.
+5 - Os membros referidos nas alíneas b) a e) do n.º 1, quando existam associações de âmbito nacional representativas dos respectivos elementos, devem ser designados por estas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 129/93 - Diário da República n.º 178/1993, 1º Suplemento, Série I-A de 1993-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/129-1993-616588), produz efeitos a partir de 1993-05-01

@@ -1,7 +1,3 @@
-Decreto-Lei n.º 144/93
-
-de 26 de Abril
-
 O enquadramento normativo das federações desportivas, enquanto segmento do fenómeno desportivo, é essencial para o desenvolvimento do desporto nacional, com especial relevo no percurso da alta competição.
 
 Tal fenómeno, que alia tradição e modernidade, não pode desconhecer que a própria Carta Olímpica renunciou ao amadorismo e a Carta Europeia do Desporto consagrou, no seu artigo 8.º, o desporto profissional como realidade autónoma.

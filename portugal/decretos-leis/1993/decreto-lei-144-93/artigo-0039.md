@@ -1,19 +1,23 @@
-###### Artigo 39.º — Competências do organismo autónomo
+###### Artigo 39.º — Competências da liga profissional de clubes
 
-1 - Sem prejuízo de outras competências previstas nos estatutos da federação, cabe ao organismo autónomo:
+1 - Sem prejuízo de outras competências previstas nos estatutos da federação, cabe à liga profissional de clubes:
 
-a) Organizar e regulamentar as competições profissionais da respectiva modalidade, respeitando as regras técnicas definidas pelos órgãos federativos competentes, nacionais e internacionais;
+a) Organizar e regulamentar as competições de natureza profissional que se disputem no âmbito da respectiva federação, respeitando as regras técnicas definidas pelos órgãos federativos competentes, nacionais e internacionais;
 
-b) Coordenar e administrar o específico sistema de arbitragem, nos termos definidos pelos estatutos federativos;
+b) Exercer, relativamente aos clubes seus associados, as funções de tutela, controlo e supervisão que forem estabelecidas legalmente ou pelos estatutos e regulamentos desportivos;
 
-c) Exercer, relativamente às competições profissionais, o poder disciplinar em primeiro grau de decisão, nos termos dos estatutos federativos;
+c) Exercer o poder disciplinar e gerir o específico sector de arbitragem nos termos definidos pelos estatutos federativos e pelo protocolo referido no artigo 40.º;
 
 d) Definir critérios de afectação e assegurar a supervisão das receitas directamente provenientes das competições profissionais;
 
-e) Definir regras de gestão e fiscalização de contas aplicáveis aos clubes ou sociedades com fins desportivos nele integrados;
+e) Definir regras de gestão e fiscalização de contas aplicáveis aos clubes nela integrados;
 
 f) Registar os contratos de trabalho dos respectivos praticantes desportivos profissionais;
 
-g) Promover acções de formação dos agentes desportivos.
+g) Promover acções de formação dos agentes desportivos;
 
-2 - Cabe ao organismo autónomo aprovar, no âmbito das competições de carácter profissional, os regulamentos a que se referem as alíneas b), e) e f) do artigo 21.º
+h) Exercer as demais competências que lhe sejam atribuídas por lei ou pelos estatutos federativos.
+
+2 - Cabe à liga profissional de clubes aprovar, no âmbito das competições de carácter profissional, os regulamentos a que se referem as alíneas b), e) e f) do artigo 21.º, nos termos definidos pelos estatutos federativos e pelo protocolo referido no artigo 40.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 111/97 - Diário da República n.º 107/1997, Série I-A de 1997-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1997-384599), em vigor a partir de 1997-05-14

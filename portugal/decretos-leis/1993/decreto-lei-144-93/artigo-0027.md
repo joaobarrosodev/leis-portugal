@@ -15,3 +15,11 @@ d) Assegurar a organização e o funcionamento dos serviços, bem como a escritu
 e) Contratar e gerir o pessoal ao serviço da federação;
 
 f) Assegurar a gestão corrente dos negócios federativos.
+
+g) Participar, quando o entenda conveniente, nas reuniões de quaisquer órgãos federativos, podendo nelas intervir na discussão, mas sem direito a voto;
+
+h) Convocar extraordinariamente a assembleia geral da federação, podendo nela participar nos termos da alínea anterior.
+
+3 - Nas federações no âmbito das quais se disputem competições de natureza profissional, o presidente será coadjuvado por um vice-presidente, designado pela liga profissional de clubes, ao qual compete substituí-lo nas suas faltas, ausências ou impedimentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 111/97 - Diário da República n.º 107/1997, Série I-A de 1997-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1997-384599), em vigor a partir de 1997-05-14

@@ -10,4 +10,6 @@ b) Verificar a regularidade dos livros, registos contabilísticos e documentos q
 
 c) Acompanhar o funcionamento da federação, participando aos órgãos competentes as irregularidades de que tenha conhecimento.
 
-3 - Um dos membros do conselho fiscal deve ser, obrigatoriamente, revisor oficial de contas.
+3 - Quando um dos membros do conselho fiscal não tenha tal qualidade, as contas das federações desportivas deverão ser, obrigatoriamente, certificadas por um revisor oficial de contas antes da sua aprovação em assembleia geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 111/97 - Diário da República n.º 107/1997, Série I-A de 1997-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1997-384599), em vigor a partir de 1997-05-14

@@ -44,6 +44,10 @@
 
 [Artigo 18.º — Cancelamento](artigo-0018.md)
 
+[Artigo 18.º-A — Suspensão da utilidade pública desportiva](artigo-0018-a.md)
+
+[Artigo 18.º-B — Consequências jurídicas do cancelamento da utilidade pública desportiva](artigo-0018-b.md)
+
 [Artigo 19.º — Iniciativa e processo](artigo-0019.md)
 
 ### Capítulo IV — Organização interna das federações dotadas de utilidade pública desportiva
@@ -66,6 +70,10 @@
 
 [Artigo 26.º — Composição da assembleia geral](artigo-0026.md)
 
+[Artigo 26.º-A — Federações com competições de natureza profissional](artigo-0026-a.md)
+
+[Artigo 26.º-B — Repartição de votos](artigo-0026-b.md)
+
 [Artigo 27.º — Presidente](artigo-0027.md)
 
 [Artigo 28.º — Direcção](artigo-0028.md)
@@ -82,7 +90,7 @@
 
 #### Secção III — Organização do sector profissional
 
-[Artigo 34.º — Organismo autónomo](artigo-0034.md)
+[Artigo 34.º — Liga profissional de clubes](artigo-0034.md)
 
 [Artigo 35.º — Carácter profissional das competições](artigo-0035.md)
 
@@ -92,11 +100,11 @@
 
 [Artigo 38.º — Pedido de reconhecimento da natureza profissional de competições](artigo-0038.md)
 
-[Artigo 39.º — Competências do organismo autónomo](artigo-0039.md)
+[Artigo 39.º — Competências da liga profissional de clubes](artigo-0039.md)
 
 [Artigo 40.º — Protocolo](artigo-0040.md)
 
-[Artigo 41.º — Regimento do organismo autónomo](artigo-0041.md)
+[Artigo 41.º — Regimento da liga profissional de clubes](artigo-0041.md)
 
 #### Secção IV — Titulares dos órgãos
 
@@ -125,3 +133,5 @@
 [Artigo 51.º — Manutenção e isenção e regalias](artigo-0051.md)
 
 [Artigo 52.º — Regime transitório](artigo-0052.md)
+
+[Assinatura](assinatura.md)
