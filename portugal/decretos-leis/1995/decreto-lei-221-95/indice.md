@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Provas](artigo-0002.md)
 
-[Artigo 3.º — Exames para obtenção de carta de condução](artigo-0003.md)
+[Artigo 3.º — Exames para obtenção da carta de condução](artigo-0003.md)
 
 [Artigo 4.º — Exames para obtenção de licenças de condução](artigo-0004.md)
 
