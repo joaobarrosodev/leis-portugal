@@ -120,13 +120,17 @@
 
 [Artigo 36.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0036.md)
 
+[Artigo 36.º-A — Empréstimos de instituições financeiras não residentes](anexo/artigo-0036-a.md)
+
 [Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
 
-[Artigo 38.º — «Conta poupança-habitação»](anexo/artigo-0038.md)
+[Artigo 38.º — Conta poupança-habitação](anexo/artigo-0038.md)
 
 [Artigo 39.º — «Conta poupança-reformados»](anexo/artigo-0039.md)
 
 [Artigo 40.º — «Contas poupança-emigrantes» e outras](anexo/artigo-0040.md)
+
+[Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
 ### Capítulo II — Das zonas francas
 
@@ -165,5 +169,7 @@
 [Artigo 54.º — Prédios adquiridos através do sistema «poupança-emigrante»](anexo/artigo-0054.md)
 
 [Artigo 55.º — Famílias de baixos níveis de rendimento](anexo/artigo-0055.md)
+
+[Artigo 56.º — Fundos de investimento imobiliário](anexo/artigo-0056.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)

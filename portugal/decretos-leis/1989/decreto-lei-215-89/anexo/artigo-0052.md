@@ -14,4 +14,6 @@
 
 6 - Para efeitos de concessão e cessação da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º, com as necessárias adaptações.
 
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 189/90 - Diário da República n.º 132/1990, Série I de 1990-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1990-575135), em vigor a partir de 1990-06-13
+
 > Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31

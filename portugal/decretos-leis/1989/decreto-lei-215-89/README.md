@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-12-05 | Decreto-Lei n.º 416/89 |
 | 1990-02-22 | Lei n.º 4/90 |
 | 1990-03-25 | Decreto-Lei n.º 95/90 |
+| 1990-06-13 | Decreto-Lei n.º 189/90 |
