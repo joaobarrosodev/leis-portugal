@@ -1,0 +1,7 @@
+###### Artigo 75º — Processo oral
+
+1. O instituto recorrerá ao processo oral, quer oficiosamente quer a pedido de uma parte no processo, desde que o considere útil.
+
+2. O processo oral perante os examinadores, a divisão de oposição e a Divisão Jurídica e de Administração de Marcas não é público.
+
+3. O processo oral, incluindo o proferimento da decisão, será público perante a divisão de anulação e as câmaras de recurso, salvo decisão em contrário da instância à qual a causa tenha sido submetida, no caso de a publicidade poder apresentar inconvenientes graves e injustificados, nomeadamente para uma das partes no processo.

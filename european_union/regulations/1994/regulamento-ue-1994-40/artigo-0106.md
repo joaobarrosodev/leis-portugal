@@ -1,0 +1,5 @@
+###### Artigo 106º — Proibição do uso de marcas comunitárias
+
+1. Salvo disposição em contrário, o presente regulamento não afecta o direito, existente por força da lei dos Estados-membros, de intentar acções contra o uso de uma marca comunitária posterior, por violação de direitos anteriores na acepção do artigo 8º ou do nº 2 do artigo 52º. Deixará, no entanto de ser possível intentar acções por violação de direitos anteriores na acepção dos nºs 2 e 4 do artigo 8º quando o titular do direito anterior já não puder, por força do nº 2 do artigo 53º, pedir a nulidade da marca comunitária.
+
+2. Salvo disposição em contrário, o presente regulamento não afecta o direito de intentar, com base no direito civil, administrativo ou penal de um Estado-membro, ou com base em disposições do direito comunitário, acções que tenham por objectivo a proibição do uso de uma marca comunitária, na medida em que o direito desse Estado-membro ou o direito comunitário possa ser invocado para proibir o uso de uma marca nacional.

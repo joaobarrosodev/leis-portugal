@@ -1,0 +1,13 @@
+###### Artigo 42º — Oposição
+
+1. Pode ser apresentada oposição ao registo da marca no prazo de três meses a contar da publicação do pedido de marca comunitária, com o fundamento de que o registo da marca deve ser recusado por força do artigo 8º:
+
+a) Nos casos referidos nos nºs 1 e 5 do artigo 8º, pelos titulares das marcas anteriores a que se refere o nº 2 do artigo 8º e pelos licenciados habilitados pelos titulares dessas marcas;
+
+b) Nos casos referidos no nº 3 do artigo 8º, pelos titulares das marcas a que se refere esta disposição;
+
+c) Nos casos referidos no nº 4 do artigo 8º, pelos titulares de marcas ou sinais anteriores a que se refere esta disposição, bem como pelas pessoas autorizadas, por força do direito nacional aplicável, a exercer esses direitos.
+
+2. Pode igualmente ser formulada oposição ao registo da marca nas condições fixadas no nº 1 em caso de publicação de um pedido modificado nos termos do nº 2, segundo período, do artigo 44º
+
+3. A oposição deve ser apresentada por escrito e fundamentada, só se considerando apresentada após pagamento da taxa de oposição. O opositor pode apresentar em seu apoio factos, provas e observações num prazo fixado pelo instituto.

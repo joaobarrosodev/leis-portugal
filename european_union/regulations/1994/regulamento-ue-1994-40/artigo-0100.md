@@ -1,0 +1,7 @@
+###### Artigo 100º — Regras específicas em matéria de conexão
+
+1. Salvo se existirem razões especiais para que o processo prossiga, um tribunal de marcas comunitárias a que seja submetida uma acção referida no artigo 92º, com excepção de uma acção de verificação de não contrafacção, suspenderá a instância por sua própria iniciativa, após audição das partes, ou a pedido de uma das partes e após audição das outras partes, sempre que a validade da marca comunitária já tenha sido contestada num outro tribunal de marcas comunitárias por um pedido reconvencional ou já tenha sido apresentado ao instituto um pedido de extinção ou de nulidade.
+
+2. Salvo se existirem razões especiais para que o processo prossiga, quando um pedido de extinção ou de nulidade for apresentado ao instituto, este suspenderá a instância, por sua própria iniciativa, após audição das partes, ou a pedido de uma das partes e após audição das outras partes, sempre que a validade de marca comunitária já tenha sido contestada num tribunal de marcas comunitárias por um pedido reconvencional. Todavia, se uma das partes no processo pendente no tribunal de marcas comunitárias o requerer, o tribunal pode, após audição das outras partes, suspender o processo. Nesse caso, o instituto prosseguirá o processo perante ele pendente.
+
+3. Sempre que o tribunal de marcas comunitárias suspender o processo, pode ordenar medidas provisórias e cautelares aplicáveis durante o período de suspensão.

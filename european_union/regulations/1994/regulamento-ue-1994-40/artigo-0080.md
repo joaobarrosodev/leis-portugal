@@ -1,0 +1,7 @@
+###### Artigo 80º — Fim das obrigações financeiras
+
+1. O direito do instituto de exigir o pagamento de taxas prescreve no prazo de quatro anos a contar do termo do ano civil em que a taxa se tornar exigível.
+
+2. Os direitos em relação ao instituto em matéria de reembolso de taxas ou de montantes por este cobrados em excesso aquando do pagamento de taxas prescrevem no prazo de quatro anos a contar do termo do ano civil em que o direito se constituir.
+
+3. O prazo previsto nos nºs 1 e 2 é interrompido, no caso referido no nº 1, por um convite ao pagamento da taxa e, no caso referido no nº 2, por um requerimento escrito para o exercício desse direito. Esse prazo recomeça a correr a partir da data da sua interrupção e expira, o mais tardar, no termo de um prazo de seis anos a contar do termo do ano civil em que tiver começado a correr inicialmente, a não ser que entretanto tenha sido iniciada uma acção judicial para fazer valer esse direito; nesse caso, o prazo expirará no mínimo no termo de um prazo de um ano a contar da data em que a decisão tiver transitado em julgado.
