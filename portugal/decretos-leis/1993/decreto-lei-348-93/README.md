@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 348/93
+
+Transpõe para a ordem jurídica interna a Directiva n.º 89/656/CEE, do Conselho, de 30 de Novembro, relativa às prescrições
+
+- Identificador: `pt:dre:646298:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-886137962)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1993/decreto-lei-348-93.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1993-10-01 | Decreto-Lei n.º 348/93 |
