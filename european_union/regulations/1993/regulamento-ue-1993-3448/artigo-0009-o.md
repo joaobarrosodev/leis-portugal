@@ -1,0 +1,3 @@
+###### Artigo 9o
+
+Quando, ao abrigo de um regulamento que estabeleça a organização comum de mercado num determinado sector, for decidida a aplicação de direitos niveladores, taxas ou outras medidas à exportação de um produto agrícola referido no anexo A, podem ser adoptadas, de acordo com o procedimento previsto no artigo 16o e tomando devidamente em consideração o interesse específico da indústria de transformação, medidas adequadas em relação a certas mercadorias cuja exportação seja, devido ao seu elevado teor do referido produto agrícola e às suas eventuais utilizações, susceptível de prejudicar a realização do objectivo fixado no sector agrícola em causa.
