@@ -11,21 +11,3 @@ de 17 de Outubro
 Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-Artigo 1.º O artigo 6.º do Código do Registo Civil passa a ter a seguinte redacção:
-
-Art. 6.º - 1 - ...
-
-2 - ...
-
-3 - Em casos de manifesta urgência e provando os interessados que o registo do acto realizado no estrangeiro ainda não está integrado na Conservatória dos Registos Centrais, podem as certidões emitidas pelos serviços consulares ser aceites como prova do registo respectivo.
-
-Art. 2.º Mantêm-se em vigor as disposições do [Decreto-Lei n.º 249/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1977-253436), de 14 de Junho, relativas ao ingresso no registo civil português dos actos do estado civil lavrados nas ex-colónias, respeitantes a cidadãos portugueses.
-
-Maria de Lourdes Ruivo da Silva Matos Pintasilgo - Pedro de Lemos e Sousa Macedo.
-
-Promulgado em 8 de Outubro de 1979.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
