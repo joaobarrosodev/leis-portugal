@@ -1,27 +1,11 @@
 ###### Artigo 9.º — Direcções de estradas
 
-1 - As direcções de exploração compreendem subunidades orgânicas, designadas direcções de estradas, com as seguintes áreas de intervenção geográfica:
-
-No âmbito da Direcção de Exploração do Norte/Porto:
-
-As Direcções de Estradas dos Distritos de Viana do Castelo, Braga, Bragança, Vila Real e Porto;
-
-No âmbito da Direcção de Exploração das Beiras:
-
-A Direcção de Estradas dos Distritos de Aveiro, Viseu, Guarda, Coimbra e Castelo Branco;
-
-No âmbito da Direcção de Exploração do Centro:
-
-As Direcções de Estradas dos Distritos de Leiria, Santarém, Portalegre e Évora;
-
-No âmbito da Direcção de Exploração de Lisboa:
-
-As Direcções de Estradas dos Distritos de Lisboa e Setúbal;
-
-No âmbito da Direcção de Exploração do Sul:
-
-As Direcções de Estradas dos Distritos de Beja e Faro.
+1 - As direcções de estradas têm âmbito distrital, sendo as seguintes: Direcção de Estradas do Distrito de Viana do Castelo, Braga, Bragança, Vila Real, Porto, Aveiro, Viseu, Guarda, Coimbra, Castelo Branco, Leiria, Santarém, Portalegre, Évora, Lisboa, Setúbal, Beja e Faro.
 
 2 - Cada direcção de estradas é chefiada por um director com categoria correspondente a chefe de divisão, nomeado, nos termos da lei geral, em comissão de serviço.
 
-3 - Os directores de estradas exercem as competências que lhe forem delegadas ou subdelegadas pelo respectivo director de exploração, essencialmente nos domínios da exploração, polícia e segurança das estradas.
+3 - As direcções de estradas prosseguem as atribuições referidas na última redacção das alíneas b) e c) do artigo 2.º, bem como as previstas no artigo 63.º do [Decreto-Lei n.º 184/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1978-297450), de 18 de Julho, no que se refere às estradas nacionais e às estradas regionais, quando criadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1997-361886), publicado em 1997-06-06.
+
+> Alterado pelo/a [Decreto-Lei n.º 141/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1997-361886), publicado em 1997-06-06.

@@ -12,6 +12,8 @@ d) A Divisão de Expropriações da Direcção de Serviços de Construção;
 
 e) As direcções de exploração;
 
-f) As direcções de estradas no âmbito das direcções de exploração;
+f) As direcções de estradas no âmbito da Direcção de Serviços de Conservação;
 
 g) As divisões de estudo e planeamento e as de projecto, acompanhamento e apoio das direcções regionais de estradas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1997-361886), publicado em 1997-06-06.
