@@ -50,6 +50,8 @@
 
 #### Secção III — Água para consumo humano
 
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 243/2001 - Diário da República n.º 206/2001, Série I-A de 2001-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2001-631198), em vigor a partir de 2003-12-25
+
 [Artigo 20.º — Objectivo e âmbito](artigo-0020.md)
 
 [Artigo 21.º — Normas de qualidade](artigo-0021.md)
@@ -193,6 +195,8 @@
 [Artigo 81.º — Regiões Autónomas](artigo-0081.md)
 
 [Artigo 82.º — Anexos](artigo-0082.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Qualidade das águas doces superficiais destinadas à produção de água para consumo humano](anexo-i/anexo.md)
 

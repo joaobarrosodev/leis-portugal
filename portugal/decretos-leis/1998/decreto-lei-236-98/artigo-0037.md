@@ -2,7 +2,7 @@
 
 1 - As disposições constantes da presente secção podem não ser aplicadas quando:
 
-a) Ocorram circunstâncias meteorológicas excepcionais ou circunstâncias geográficas especiais e o não cumprimento se refira apenas aos parâmetros com (O) no anexo X;
+a) Ocorram circunstâncias meteorológicas excepcionais ou circunstâncias geográficas especiais e o não cumprimento se refira apenas aos parâmetros assinalados com (O) no anexo X;
 
 b) As águas estejam sujeitas a um enriquecimento natural em certas substâncias que implique a não observância desses valores.
 
@@ -11,3 +11,5 @@ b) As águas estejam sujeitas a um enriquecimento natural em certas substâncias
 3 - A DRA apresentará à DGF um pedido de derrogação devidamente fundamentado e documentado com a proposta de medidas a tomar e o prazo previsto para a derrogação, competindo à DGF decidir sobre a derrogação e os seus termos.
 
 4 - O INAG será informado pela DRA sobre o pedido de derrogação, seus fundamentos, proposta de medidas e prazos, bem como sobre as recomendações e decisões da DGF com ele relacionadas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 22-C/98 - Diário da República n.º 277/1998, 1º Suplemento, Série I-A de 1998-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-c-1998-406284), em vigor a partir de 1998-08-06

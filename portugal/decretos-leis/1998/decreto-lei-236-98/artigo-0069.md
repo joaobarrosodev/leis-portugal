@@ -1,6 +1,6 @@
 ###### Artigo 69.º — Verificação de conformidade
 
-1 - Compete à entidade cuja descarga haja sido licenciada nos termos do artigo 65.º efectuar controlo da qualidade das águas residuais, o que inclui a determinação das características físicas e químicas para avaliação da sua conformidade com os VLE fixados na norma de descarga, de acordo com os métodos analíticos de referência indicados no anexo XXII.
+1 - Compete à entidade cuja descarga haja sido licenciada nos termos do artigo 65.º efectuar o controlo da qualidade das águas residuais, o que inclui a determinação das características físicas e químicas para avaliação da sua conformidade com os VLE fixados na norma de descarga, de acordo com os métodos analíticos de referência indicados no anexo XXII.
 
 2 - A entidade licenciada pode requerer à DRA autorização para utilizar outros métodos analíticos, cabendo-lhe fazer prova, em conformidade com o disposto no artigo 75.º, de que os limites de detecção, a precisão e a exactidão dos mesmos são, pelo menos, comparáveis com os que figuram no anexo XXII.
 
@@ -19,3 +19,5 @@ b) O valor máximo observado durante o mês de laboração para cada uma das sub
 7 - No que respeita às substâncias das famílias ou grupos de substâncias da lista I, as disposições constantes de diploma legal específico prevalecem sobre o disposto nos números anteriores em tudo o que as contradiga.
 
 8 - A entidade licenciada comunicará à DRA os resultados do autocontrolo de acordo com o estabelecido na licença.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 22-C/98 - Diário da República n.º 277/1998, 1º Suplemento, Série I-A de 1998-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-c-1998-406284), em vigor a partir de 1998-08-06
