@@ -8,6 +8,8 @@ Quando não ocorra nenhum dos casos previstos no artigo anterior e se mostrar fe
 
 § 3.º Se o recorrente requerer na petição a suspensão da executoriedade do acto recorrido, o auditor resolverá no despacho de recebimento, que em tal caso será proferido mesmo em férias, se é de conceder ao recurso o efeito suspensivo.
 
-§ 4.º Verificando-se a hipótese prevista no § 2.º do artigo 836.º, o auditor ordenará que na citação se dê conhecimento à autoridade ou órgão recorrido de que deve, com a contestação, juntar o documento recusado, sob pena de multa até 10.000$00 aplicável no próprio processo aos responsáveis pela desobediência.
+§ 4.º Verificando-se a hipótese prevista no § 2.º do artigo 836.º, o auditor ordenará que na citação se dê conhecimento à autoridade ou órgão recorrido de que deve, com a contestação, juntar o documento recusado, sob pena de multa até (euro) 49,88 aplicável no próprio processo aos responsáveis pela desobediência.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

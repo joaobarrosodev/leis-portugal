@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-06-18 | Decreto-Lei n.º 247/87 |
 | 1997-07-01 | Decreto-Lei n.º 167/97 |
 | 1999-10-18 | Lei n.º 169/99 |
+| 2002-01-01 | Decreto-Lei n.º 323/2001 |
