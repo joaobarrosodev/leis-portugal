@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-06-12 | Portaria n.º 18523 |
+| 1973-10-19 | Portaria n.º 723/73 |

@@ -6,7 +6,9 @@ a) Habilitações literárias, comprovadas documentalmente;
 
 b) Robustez física necessária ao exercício da profissão;
 
-c) Idade mínima tal que, quando terminado o curso, o candidato tenha atingido os 21 anos;
+c) Idade mínima de 16 anos completos até ao dia 31 de Dezembro do ano em que sejam admitidos ao curso.
+
+> Alterado pelo/a [Portaria n.º 723/73](https://diariodarepublica.pt/dr/detalhe/portaria/723-1973-412390), publicado em 1973-10-19.
 
 d) Bom comportamento moral.
 
