@@ -1,0 +1,3 @@
+###### Artigo 1o
+
+No caso de os produtos sujeitos a impostos especiais de consumo, que tenham já sido introduzidos no consumo num Estado-membro, se destinarem a ser entregues noutro Estado-membro para fins comerciais, tal como referido no artigo 7o da Directiva 92/12/CEE, a pessoa que pretende efectuar a entrega deve elaborar um documento de acompanhamento simplificado. Durante o transporte desses produtos de um Estado-membro para outro Estado-membro o documento deve acompanhar a remessa, bem como ser colocado à disposição das autoridades competentes dos Estados-membros para efeitos de controlo.
