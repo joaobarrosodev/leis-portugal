@@ -177,3 +177,73 @@ Técnico de Higiene e Saúde Ambiental;
 Técnico de Radiologia;
 
 Técnico de Radioterapia.
+
+Iniciados no ano lectivo de 1980-1981:
+
+Cursos de:
+
+Fisioterapia;
+
+Ortóptica.
+
+Iniciados no ano lectivo de 1981-1982:
+
+Cursos de:
+
+Análises Clínicas e Saúde Pública;
+
+Medicina Nuclear;
+
+Neurofisiografia.
+
+Iniciados no ano lectivo de 1982-1983:
+
+Cursos de:
+
+Anatomia Patológica;
+
+Fisioterapia.
+
+Iniciados no ano lectivo de 1983-1984:
+
+Cursos de:
+
+Audiometria;
+
+Cardiopneumografia;
+
+Medicina Nuclear;
+
+Radioterapia;
+
+Terapêutica da Fala;
+
+Terapêutica Ocupacional.
+
+Iniciados no ano lectivo de 1985-1986:
+
+Cursos de:
+
+Análises Clínicas e Saúde Pública;
+
+Cardiopneumografia;
+
+Terapêutica Ocupacional.
+
+Iniciados no ano lectivo de 1987-1988:
+
+Cursos de:
+
+Medicina Nuclear;
+
+Terapêutica da Fala;
+
+Terapêutica Ocupacional.
+
+Iniciado no ano lectivo de 1989-1990:
+
+Curso de:
+
+Cardiopneumografia.
+
+> Aditado pelo/a [Portaria n.º 234/99](https://diariodarepublica.pt/dr/detalhe/portaria/234-1999-138814), publicado em 1999-04-05.
