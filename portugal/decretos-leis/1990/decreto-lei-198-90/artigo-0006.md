@@ -34,4 +34,6 @@ g) Marca e número do contentor ou vagão, quando se trate de carga consolidada.
 
 6 - Nas transmissões de bens abrangidos pelo presente artigo o vendedor pode exigir do adquirente o montante do IVA, obrigando-se à sua restituição quando lhe for entregue o certificado comprovativo da exportação.
 
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2004 - Diário da República n.º 96/2004, Série I-A de 2004-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2004-223074), em vigor a partir de 2004-05-23
+
 > Alterado pelo/a Artigo 35.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
