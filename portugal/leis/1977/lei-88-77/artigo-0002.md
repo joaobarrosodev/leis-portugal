@@ -1,4 +1,4 @@
-###### ARTIGO 2.º
+###### Artigo 2.º
 
 O empréstimo referido no artigo anterior será amortizado em dez anuidades, a partir de 1983, e o seu produto destina-se a financiar despesas orçamentais e a reforçar, no montante de 3,5 milhões de contos, a tesouraria do Estado.
 
