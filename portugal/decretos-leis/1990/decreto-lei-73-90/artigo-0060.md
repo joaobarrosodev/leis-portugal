@@ -15,3 +15,5 @@
 7 - Os médicos com o grau de especialista e não integrados em carreira transitam de acordo com as regras dos artigos 51.º e 52.º, permanecendo no respectivo escalão de transição até integração na carreira.
 
 8 - Aos médicos referidos nos n.os 6 e 7 será concedido pelo Ministro da Saúde, em caso de conveniência de serviço, o regime de dedicação exclusiva, com horário de trabalho semanal de 35 ou 42 horas.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 128/92 - Diário da República n.º 152/1992, Série I-A de 1992-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258), em vigor a partir de 1992-07-09
