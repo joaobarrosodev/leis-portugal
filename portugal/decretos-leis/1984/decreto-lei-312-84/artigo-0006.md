@@ -1,7 +1,9 @@
 ###### Artigo 6.º
 
-- 1 - Os assistentes das disciplinas previstas nos protocolos referidos no artigo 1.º deste diploma são contratados por um período de 3 anos, prorrogável tacitamente ano a ano por um máximo de 3 vezes.
+1 - Os assistentes das disciplinas previstas nos protocolos referidos no artigo 1.º deste diploma são contratados por um período de 3 anos, prorrogável tacitamente ano a ano por um máximo de 3 vezes.
 
 2 - O contrato caducará obrigatoriamente no termo da sua duração ou de qualquer das suas prorrogações se até lá o interessado não fizer prova de ter obtido o grau de assistente hospitalar, de saúde pública ou de clínica geral.
 
-3 - Obtido o grau a que se refere o número anterior, o contrato passará ao regime de prorrogação previsto nos n.os 2, 3 e 4 do artigo 26.º do Estatuto da Carreira Docente Universitária, sendo o interessado provido, nos termos da legislação vigente, como assistente da instituição ou estabelecimento em que for ministrado o ensino da respectiva disciplina, ainda que supranumerário, e, neste caso, em lugar a extinguir com a cessação do contrato de docente.
+3 - Obtido o grau a que se refere o número anterior, o contrato passará ao regime de prorrogação previsto no artigo 26.º do Estatuto da Carreira Docente Universitária, sendo o interessado provido, nos termos da legislação vigente, como assistente da instituição ou estabelecimento em que for ministrado o ensino da respectiva disciplina, ainda que supranumerário, e, neste caso, em lugar a extinguir com a cessação do contrato de docente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 294/85 - Diário da República n.º 168/1985, Série I de 1985-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262), em vigor a partir de 1985-07-29

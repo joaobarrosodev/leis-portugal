@@ -2,7 +2,7 @@
 
 - 1 - Os docentes providos em lugares das instituições hospitalares ou dos estabelecimentos de saúde, ainda que na qualidade de supranumerários, ficam obrigados à prestação das funções assistenciais próprias do respectivo cargo na instituição ou estabelecimento correspondente e ao exercício das funções previstas no Estatuto da Carreira Docente Universitária.
 
-2 - As funções a que se refere o número anterior, bem como as de assistente e de assistente estagiário previstas no n.º 4 do artigo 5.º do presente diploma, serão exercidas dentro do tempo de serviço a que os interessados estão obrigados na instituição hospitalar ou no estabelecimento de saúde correspondente, com o mínimo de 36 horas de serviço semanal e conferem o direito aos seguintes abonos:
+2 - As funções a que se refere o número anterior, bem como as de assistente e assistente estagiário previstas no artigo 4.º e no n.º 4 do artigo 5.º, do presente diploma, serão exercidas dentro do tempo de serviço a que os interessados estão obrigados na instituição hospitalar ou no estabelecimento de saúde correspondente, com o mínimo de 36 horas de serviço semanal, e conferem o direito aos seguintes abonos:
 
 a) 100% do vencimento correspondente ao cargo de docente e dos subsídios e outras remunerações acessórias devidos pelo exercício desse cargo, que serão suportados pelas verbas próprias do estabelecimento de ensino respectivo;
 
@@ -13,3 +13,5 @@ c) Durante a frequência do internato complementar, o assistente e o assistente 
 3 - Os docentes providos em lugares de assistente hospitalar, de chefe de serviço ou de consultor terão ainda direito ao valor total dos abonos correspondentes às percentagens previstas no quadro I, anexo ao Decreto-Lei n.º 310/82, de 3 de Agosto, sempre que se verifique o exercício dos cargos de direcção ou chefia ou de funções em regime de tempo completo prolongado.
 
 4 - Os abonos a que se referem os números anteriores não prejudicam o regime de dedicação exclusiva previsto no Estatuto da Carreira Docente Universitária.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 294/85 - Diário da República n.º 168/1985, Série I de 1985-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262), em vigor a partir de 1985-07-29

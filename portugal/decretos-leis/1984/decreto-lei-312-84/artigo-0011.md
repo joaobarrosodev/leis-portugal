@@ -8,6 +8,8 @@ b) Como professor associado convidado, no caso de chefe de serviço hospitalar o
 
 c) Como professor catedrático convidado, no caso de director de serviço.
 
-2 - Os contratos serão anuais e prorrogáveis por períodos de igual duração, nos termos do n.º 2 do artigo 31.º do Estatuto da Carreira Docente Universitária.
+2 - Os contratos serão anuais e prorrogáveis por períodos de igual duração, por um máximo de quatro vezes, podendo, subsequentemente, ser reconduzidos por períodos de 5 anos, nos termos do n.º 2 do artigo 31.º do Estatuto da Carreira Docente Universitária.
 
-3 - O pessoal das carreiras médicas contratado para o exercício de funções docentes ao abrigo do disposto nos números anteriores terá direito, para além das remunerações e acréscimos sobre o vencimento base que lhe couberem na respectiva instituição hospitalar ou estabelecimento de saúde, a um suplemento de 30% do vencimento correspondente da categoria para que for contratado, a abonar pela faculdade, mesmo que se encontre em regime de dedicação exclusiva.
+3 - As funções dos docentes contratados ao abrigo do disposto nos números anteriores serão exercidas dentro do tempo de serviço a que os interessados estão obrigados na instituição hospitalar ou no estabelecimento de saúde correspondente e conferem o direito, para além das remunerações e acréscimo sobre o vencimento base que lhes couber na respectiva instituição hospitalar ou estabelecimento de saúde, a um suplemento de 30% do vencimento correspondente à categoria para que forem contratados, a abonar pela faculdade, mesmo que se encontrem em regime de dedicação exclusiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 294/85 - Diário da República n.º 168/1985, Série I de 1985-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262), em vigor a partir de 1985-07-29
