@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1967-09-18 | Decreto-Lei n.º 47947 |
 | 1980-09-17 | Decreto-Lei n.º 377/80 |
+| 1984-06-19 | Decreto-Lei n.º 198/84 |
