@@ -1,0 +1,3 @@
+###### Artigo 7°
+
+Os Estados-membros assegurarão que os estabelecimentos de crédito e as instituições financeiras se abstenham de executar as transacções que saibam ou suspeitem estar relacionadas com o branqueamento de capitais antes de avisarem as autoridades referidas no artigo 6° As autoridades podem, nas condições determinadas pela legislação nacional, dar instruções para que a operação não seja executada. No caso de se suspeitar que a operação em questão vai dar lugar a uma operação de branqueamento e de a abstenção não ser possível ou ser susceptível de impedir o procedimento judicial contra os beneficiários da operação suspeita de branqueamento, os estabelecimentos e instituições em questão fornecerão imediatamente as informações requeridas.
