@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 2/2001/M
+
+Define o regime de redução da taxa geral do imposto sobre o rendimento das pessoas colectivas prevista no CIRC, para
+
+- Identificador: `pt:dre:319308:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2001-876297534)
+- Registo no leis-portugal: `data/regional/madeira/decretos-legislativos-regionais/2001/decreto-legislativo-regional-2-2001-m.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2001-02-20 | Decreto Legislativo Regional n.º 2/2001/M |
