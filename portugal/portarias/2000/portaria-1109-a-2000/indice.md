@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Contrato de concessão e pagamento de ajudas](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Obrigações dos beneficiários](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Normas técnicas de execução](anexo/artigo-0011.md)
 
 [Artigo 12.º — Disposições transitórias](anexo/artigo-0012.md)
