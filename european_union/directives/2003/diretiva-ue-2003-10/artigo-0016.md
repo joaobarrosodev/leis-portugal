@@ -1,0 +1,5 @@
+###### Artigo 16.º — Relatórios
+
+De cinco em cinco anos, os Estados-Membros devem apresentar à Comissão um relatório sobre a aplicação prática da presente directiva, indicando os pontos de vista dos parceiros sociais. O relatório conterá uma descrição das melhores práticas destinadas a evitar o ruído com efeitos nocivos para a saúde e de outras formas de organização do trabalho, conjuntamente com as medidas tomadas pelos Estados-Membros para divulgar o conhecimento dessas práticas.
+
+Com base nesses relatórios, a Comissão procederá a uma avaliação global da execução da presente directiva, nomeadamente à luz da investigação e dos conhecimentos científicos neste domínio e tendo em conta inter alia, as implicações da presente directiva para os sectores da música e do entretenimento. A Comissão informa o Parlamento Europeu, o Conselho, o Comité Económico e Social e o Comité Consultivo para a Segurança, Higiene e Protecção da Saúde no Local de Trabalho desta avaliação, propondo, se necessário, alterações.
