@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-10-26 | Decreto-Lei n.º 433/99 |
 | 2000-04-09 | Lei n.º 3-B/2000 |
+| 2001-01-01 | Acórdão do Tribunal Constitucional n.º 759/2013 e mais 1 ato |

@@ -412,6 +412,14 @@
 
 [Artigo 146.º — Meios processuais acessórios](anexo/artigo-0146.md)
 
+[Artigo 146.º-A — Processo especial de derrogação do dever de sigilo bancário](anexo/artigo-0146-a.md)
+
+[Artigo 146.º-B — Tramitação do recurso interposto pelo contribuinte](anexo/artigo-0146-b.md)
+
+[Artigo 146.º-C — Tramitação do pedido de autorização da administração tributária](anexo/artigo-0146-c.md)
+
+[Artigo 146.º-D — Processo urgente](anexo/artigo-0146-d.md)
+
 ### Capítulo VI — Da intimação para um comportamento
 
 [Artigo 147.º — Intimação para um comportamento](anexo/artigo-0147.md)
