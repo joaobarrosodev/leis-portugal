@@ -18,4 +18,6 @@ g) As mercadorias movimentadas nos transportes fluviais colectivos.
 
 2 - Consideram-se passageiros em trânsito os que, durante, a mesma escala, desembarquem e voltem a embarcar na mesma embarcação e no mesmo porto, continuando a viagem.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 797/82 - Diário da República n.º 193/1982, Série I de 1982-08-21](https://diariodarepublica.pt/dr/detalhe/portaria/797-1982-397529), em vigor a partir de 1982-09-01

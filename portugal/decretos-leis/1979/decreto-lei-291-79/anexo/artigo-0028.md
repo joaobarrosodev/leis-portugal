@@ -9,3 +9,5 @@ b) Taxas de comunicações - devidas pela utilização de telefones e sistemas d
 c) Taxas por serviços diversos - devidas pelo fornecimento de impressos, de cópias e de fotocópias, pela passagem de documentos e por outros actos diversos;
 
 d) Taxas de portagens especiais - devidas no embarque, à saída do País, pelos passageiros e veículos que utilizem a ponte de Vila Real de Santo António.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15

@@ -18,6 +18,8 @@ T = unidades de arqueação bruta (GT);
 
 L = comprimento de fora a fora das embarcações, em metros.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15
+
 > Alterado pelo/a 1.º do/a [Portaria n.º 228/98 - Diário da República n.º 85/1998, Série I-B de 1998-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/228-1998-167404), em vigor a partir de 1998-05-01
 
 > Alterado pelo/a 5.º do/a [Portaria n.º 69/94 - Diário da República n.º 26/1994, 1º Suplemento, Série I-B de 1994-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/69-1994-348336), produz efeitos a partir de 1994-02-01

@@ -1,3 +1,5 @@
 ###### Artigo 12.º — Tráfego
 
 Por tráfego de mercadorias no porto entende-se o conjunto de operações de movimentação de mercadorias, desde a sua entrada nas instalações do porto até à sua saída.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15

@@ -21,3 +21,5 @@ em que t é a tonelagem de arqueação bruta ou o deslocamento, conforme se trat
 4 - As taxas estabelecidas nos números anteriores correspondem ao tempo de duração de uma hora para embarcações até 10000 tAB e de uma hora e trinta minutos para embarcações de tonelagem superior. O tempo excedente é facturado pela taxa de rebocador ou de lancha à hora.
 
 5 - Se os serviços de atracação ou de desatracação forem efectuados fora do porto interior, será cobrada a taxa dos números anteriores correspondente à tonelagem da embarcação a que for prestado o serviço e à potência do rebocador ou lancha utilizado, acrescida da do rebocador ou lancha à hora correspondente ao tempo decorrido desde a sua largada do fundeadouro até começar a prestação do serviço no local da operação e ainda do tempo de regresso, contado desde o final da prestação do serviço até à chegada ao local do fundeadouro do rebocador ou da lancha.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15

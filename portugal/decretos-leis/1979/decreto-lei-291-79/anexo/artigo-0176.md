@@ -13,3 +13,5 @@ d) Por cada camião de carga, até 3,5 t de peso bruto, incluindo o pessoal da c
 e) Por cada autocarro de passageiros ou camião de carga, acima de 3,5 t de peso bruto, incluindo o pessoal da condução ... 30$00
 
 2 - A empresa ou empresas transportadoras deverão, sob sua responsabilidade, encarregar-se da cobrança das taxas referidas no número anterior e fazer a entrega do produto dessa cobrança, até ao dia 5 do mês seguinte àquele a que respeite, nos serviços da administração portuária local.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15

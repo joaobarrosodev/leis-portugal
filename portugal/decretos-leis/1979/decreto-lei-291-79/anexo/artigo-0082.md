@@ -23,3 +23,5 @@ Do grupo V dessa relação constará uma rubrica de «mercadorias não especific
 4 - Os acrescentamentos e correcções à relação que venham a mostrar-se necessários ser-lhes-ão introduzidos mediante intervenção das mesmas entidades que promoveram a publicação da portaria a que se refere o número anterior, devendo, anualmente, ser publicadas, em novas portarias, relações actualizadas e corrigidas.
 
 5 - Até à entrada em vigor da portaria a que alude o n.º 3 mantêm-se as actuais tarifas provisórias designadamente as aprovadas pela Portaria n.º 34/78, de 16 de Janeiro.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15
