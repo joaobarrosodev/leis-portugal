@@ -1,0 +1,3 @@
+###### Artigo 28.º
+
+A Comissão deve apresentar ao Parlamento Europeu e ao Conselho, até 31 de Dezembro de 2005, um relatório sobre as consequências ambientais da criação de ovinos e caprinos em determinadas regiões da Comunidade bem como sobre o impacto do regime de prémios e sobre o funcionamento do sistema de pagamento adicionais tendo em conta a melhoria da identificação e do registo dos ovinos e caprinos. Se for caso disso, o relatório deve ser acompanhado de propostas. O relatório deve ter em conta, nomeadamente, os relatórios apresentados pelos Estados-Membros sobre a aplicação das medidas previstas nos termos do artigo 3.o do Regulamento (CE) n.o 1259/1999.
