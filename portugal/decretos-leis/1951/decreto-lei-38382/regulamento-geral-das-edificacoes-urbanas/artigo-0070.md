@@ -2,15 +2,11 @@
 
 1. A largura dos corredores das habitações não deve ser inferior a 1,10 m.
 
-2 - Todos os vãos de portas dos edifícios não poderão ter largura útil inferior a 0,75 m.
+2. No caso de corredores secundários com comprimento igual ou menor que 1,50 m, poderá autorizar-se a largura mínima de 0,90 m.
 
-Art. 2.º O lancil dos passeios, nas passadeiras destinadas a travessia de peões, será sutado, na extensão de 1 m, com inclinação máxima de 45º e assinalado com cor apropriada.
+> Nota: [Decreto-Lei n.º 172-H/86 - Diário da República n.º 147/1986, 1º Suplemento, Série I de 1986-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-h-1986-518817) As alterações introduzidas no presente artigo, pelo Decreto-Lei n.º 43/82, de 8 de fevereiro, foram sucessivamente suspensas pelos Decretos-Leis n.ºs 204/82, de 22 de maio, 185/83, de 9 de maio, 376/83, de 10 de outubro, 466/83, de 31 de dezembro, e 369/84, de 27 de novembro, até à sua revogação, pelo Decreto-Lei n.º 172-H/86, de 30 de junho.
 
-Art. 3.º - 1 - As alterações introduzidas ao Regulamento Geral das Edificações Urbanas pelo presente diploma aplicam-se apenas aos projectos que dêem entrada nas instâncias competentes decorridos 60 dias sobre a sua publicação.
-
-2 - Na reapreciação dos projectos cuja aprovação tenha caducado continuará a aplicar-se o disposto na anterior redacção dos preceitos alterados pelo presente diploma.
-
-3 - O disposto no artigo 2.º aplica-se também às passadeiras existentes, devendo as câmaras municipais proceder aos trabalhos necessários no prazo de 2 anos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 172-H/86 - Diário da República n.º 147/1986, 1º Suplemento, Série I de 1986-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-h-1986-518817), em vigor a partir de 1986-07-05, produz efeitos a partir de 1985-08-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 43/82 - Diário da República n.º 32/1982, Série I de 1982-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1982-600506), em vigor a partir de 1982-02-13
 
