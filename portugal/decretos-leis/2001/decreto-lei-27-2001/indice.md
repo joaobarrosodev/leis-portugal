@@ -25,3 +25,5 @@
 [Artigo 11.º — Benefícios fiscais e parafiscais](artigo-0011.md)
 
 [Artigo 12.º — Legislação revogada e normas transitórias](artigo-0012.md)
+
+[Assinatura](assinatura.md)
