@@ -1,0 +1,3 @@
+###### Artigo 4o
+
+Cada Estado-membro reconhece como prova suficiente para os nacionais dos Estados-membros cujos diplomas, certificados e outros títulos não correspondam ao conjunto de exigências mínimas de formação previstas no artigo 1o da Directiva 78/1027/CEE, os diplomas, certificados e outros títulos de veterinário emitidos por esses Estados-membros antes da aplicação da Directiva 78/1027/CEE acompanhados de um certificado comprovativo de que tais nacionais se consagraram efectiva e licitamente às actividades em causa durante pelo menos tres anos consecutivos no decurso dos cinco que precederam a emissão do certificado.
