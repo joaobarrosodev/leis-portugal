@@ -1,12 +1,14 @@
 ## Anexo II — Tamanhos mínimos das espécies
 
+Tamanhos mínimos das espécies
+
 (a que se refere o artigo 8.º)
 
-Amêijoa, amêijoa-boa ou amêijoa-cristã (Ruditapes decussata) - 3 cm (ver nota b).
+Amêijoa, amêijoa-boa ou amêijoa-cristã (Ruditapes decussatus) - 4 cm (ver nota b).
 
-Amêijoa-de-cão ou amêijoa-bicuda (Venerupis aurea) - 2,5 cm (ver nota b).
+Amêijoa-bicuda ou amêijoa-de-cão (Venerupis aurea) - 3,5 cm (ver nota b).
 
-Amêijoa-macha ou amêijoa-judia (Venerupis corrugata) - 2,5 cm (ver nota b).
+Amêijoa-macha ou amêijoa-judia (Venerupis pullastra) - 3,5 cm (ver nota b).
 
 Amêijoa-branca ou cadelinha (Spisula solida) - 2,5 cm (ver nota a).
 
@@ -41,3 +43,5 @@ Tainha (Mugilidae) - 20 cm (ver nota a).
 (nota a) Tamanho fixado nos anexos IV, V e VI ao Decreto Regulamentar n.º 43/87, de 17 de Julho.
 
 (nota b) Tamanho fixado pelo presente Regulamento.
+
+> Alterado pelo/a [Portaria n.º 219/98 - Diário da República n.º 79/1998, Série I-B de 1998-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/219-1998-209004), em vigor a partir de 1998-04-08
