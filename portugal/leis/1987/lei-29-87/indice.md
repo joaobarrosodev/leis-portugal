@@ -36,7 +36,7 @@
 
 [Artigo 17.º — Seguro de acidentes](artigo-0017.md)
 
-[Artigo 18.º — Contagem de tempo de serviço](artigo-0018.md)
+[Artigo 18.º — Contagem de tempo de serviço e reforma antecipada](artigo-0018.md)
 
 [Artigo 19.º — Subsídio de reintegração](anexo-18-o-d/artigo-0019.md)
 
@@ -57,3 +57,5 @@
 [Artigo 27.º — Disposições finais](anexo-18-o-d/artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](anexo-18-o-d/artigo-0028.md)
+
+[Assinatura](anexo-18-o-d/assinatura.md)
