@@ -74,7 +74,7 @@
 
 [Artigo 23.º — Responsabilidade tributária subsidiária](anexo/artigo-0023.md)
 
-[Artigo 24.º — Responsabilidade dos corpos sociais e responsáveis técnicos](anexo/artigo-0024.md)
+[Artigo 24.º — Responsabilidade dos membros de corpos sociais e responsáveis técnicos](anexo/artigo-0024.md)
 
 [Artigo 25.º — Responsabilidade do titular de estabelecimento individual de responsabilidade limitada](anexo/artigo-0025.md)
 
@@ -176,7 +176,13 @@
 
 [Artigo 63.º — Inspecção](anexo/artigo-0063.md)
 
+[Artigo 63.º-A — Informações relativas a operações financeiras](anexo/artigo-0063-a.md)
+
+[Artigo 63.º-B — Acesso a informações e documentos bancários](anexo/artigo-0063-b.md)
+
 [Artigo 64.º — Confidencialidade](anexo/artigo-0064.md)
+
+[Artigo 64.º-A — Garantias especiais de confidencialidade](anexo/artigo-0064-a.md)
 
 #### Secção II — Contribuintes e outros interessados
 
@@ -206,7 +212,7 @@
 
 [Artigo 74.º — Ónus da prova](anexo/artigo-0074.md)
 
-[Artigo 75.º — Declarações e outros elementos dos contribuintes](anexo/artigo-0075.md)
+[Artigo 75.º — Declaração e outros elementos dos contribuintes](anexo/artigo-0075.md)
 
 [Artigo 76.º — Valor probatório](anexo/artigo-0076.md)
 
@@ -246,13 +252,15 @@
 
 [Artigo 89.º — Indicadores de actividade inferiores aos normais](anexo/artigo-0089.md)
 
+[Artigo 89.º-A — Manifestações de fortuna](anexo/artigo-0089-a.md)
+
 ##### Subsecção II — Critérios
 
 [Artigo 90.º — Determinação da matéria tributável por métodos indirectos](anexo/artigo-0090.md)
 
 ##### Subsecção III — Procedimentos
 
-[Artigo 91.º — Pedido de revisão da matéria colectável](anexo/artigo-0091.md)
+[Artigo 91.º — Pedido de revisão da matéria tributável](anexo/artigo-0091.md)
 
 [Artigo 92.º — Procedimento de revisão](anexo/artigo-0092.md)
 
