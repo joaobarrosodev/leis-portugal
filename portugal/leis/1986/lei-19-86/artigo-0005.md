@@ -29,3 +29,5 @@ e) Executar os trabalhos preventivos que, no uso dos poderes conferidos pelo art
 3 - Constitui contra-ordenação punida com coima de 10000$00 a 70000$00 a desobediência ao condicionamento ou à proibição do acesso de pessoas e ou viaturas a locais determinados e expressamente sinalizados que se situem dentro do perímetro da região delimitada por motivo de situação declarada muito crítica.
 
 4 - Os actos descritos nas alíneas a), b) e c) do n.º 1 não constituem contra-ordenação desde que o agente tenha tomado todas as providências adequadas à prevenção do potencial perigo de incêndio.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 334/90 - Diário da República n.º 250/1990, Série I de 1990-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1990-565874), em vigor a partir de 1990-10-30
