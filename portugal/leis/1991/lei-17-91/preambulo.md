@@ -4,7 +4,9 @@ Alteração do nome da sede do concelho de Ourém e definição do seu aglomerad
 
 A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 168.º e 169.º, n.º 3, da Constituição, o seguinte:
 
-Artigo único. A sede do concelho de Ourém é constituída pelas freguesias de Nossa Senhora da Piedade e de Nossa Senhora das Misericórdias e passa a denominar-se Ourém.
+Artigo único. A sede do concelho de Ourém é constituída pela zona urbana das freguesias de Nossa Senhora da Piedade e de Nossa Senhora das Misericórdias e tem a denominação de Ourém.
+
+> Alterado pelo/a [Lei n.º 91/99](https://diariodarepublica.pt/dr/detalhe/lei/91-1999-357512), publicado em 1999-07-14.
 
 Aprovada em 18 de Abril de 1991.
 
