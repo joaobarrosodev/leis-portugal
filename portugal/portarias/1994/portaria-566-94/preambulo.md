@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Luso, município da Mealhada, com uma área de 1259,1875 ha, e na freguesia de Trezói, município de Mortágua, com uma área de 545,50 ha, perfazendo uma área de 1804,6875 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia do Luso, município da Mealhada, com a área de 620,9375 ha.
+
+> Alterado pelo/a [Portaria n.º 843/97](https://diariodarepublica.pt/dr/detalhe/portaria/843-1997-642890), publicado em 1997-09-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 843/97](https://diariodarepublica.pt/dr/detalhe/portaria/843-1997-642890), publicado em 1997-09-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca Beira-Luso (registo no Instituto Florestal n.º 2.304.88), com sede no Luso, Mealhada, a zona de caça associativa do Luso (processo n.º 1614 do Instituto Florestal).
 
@@ -30,4 +36,6 @@ Assinada em 30 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/159b00/37173718.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/06/129b00/35713571.pdf)
+
+> Alterado pelo/a [Portaria n.º 546/95](https://diariodarepublica.pt/dr/detalhe/portaria/546-1995-526054), publicado em 1995-06-03.
