@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades denominadas «Herdade das Roças», situada na freguesia de Raposa, concelho de Almeirim, «Arneiro Alto», «Casal do Zebro» e «Herdade das Mulas», situadas na freguesia de Vale de Cavalos, concelho da Chamusca, com uma área total de 1494,4620 ha, constantes da planta anexa a este diploma.
 
-2.º Nesta área é concedida à Calha do Grou - Associação de Caçadores a exploração de uma zona de caça associativa (processo n.º 6 da Direcção-Geral das Florestas) por um período de seis anos.
+2.º Nesta área é concedida à Calha do Grou - Associação de Caçadores a exploração de uma zona de caça associativa (processo n.º 6 do Instituto Florestal) por um período de sete anos.
+
+> Alterado pelo/a [Portaria n.º 536/94](https://diariodarepublica.pt/dr/detalhe/portaria/536-1994-290664), publicado em 1994-07-08.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os membros da Calha do Grou - Associação de Caçadores, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
