@@ -27,3 +27,5 @@
 [Artigo 12.º — Antigas sociedades de controlo](artigo-0012.md)
 
 [Artigo 13.º — Sanções](artigo-0013.md)
+
+[Assinatura](assinatura.md)
