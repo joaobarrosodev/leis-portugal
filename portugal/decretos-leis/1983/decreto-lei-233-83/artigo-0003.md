@@ -12,4 +12,6 @@
 
 6 - O apoio técnico e administrativo do conselho será assegurado pela Secretaria-Geral do Ministério da Justiça ou pelo Gabinete de Gestão Financeira, conforme for proposto pelo conselho e aprovado pelo Ministro.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 156/2001 - Diário da República n.º 109/2001, Série I-A de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2001-314190), em vigor a partir de 2001-05-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-02
