@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-07-22 | Portaria n.º 570/89 |
 | 1991-10-15 | Portaria n.º 1052/91 |
 | 1994-07-14 | Decreto-Lei n.º 12/94 |
+| 1995-04-26 | Portaria n.º 346/95 |
