@@ -44,6 +44,10 @@
 
 [Artigo 8.º — [...]](anexo-iii/artigo-0008.md)
 
+[Artigo 9.º — Incentivos](anexo-iii/artigo-0009.md)
+
+[Artigo 12.º — Limites do incentivo](anexo-iii/artigo-0012.md)
+
 [ANEXO A — Metodologia para determinação da valia industrial](anexo-a/anexo.md)
 
 [ANEXO B — Metodologia do cálculo da percentagem final do incentivo](anexo-b/anexo.md)
