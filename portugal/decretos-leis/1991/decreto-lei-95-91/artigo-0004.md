@@ -8,4 +8,6 @@
 
 4 - Em consequência do estabelecido no número anterior, serão elaborados programas específicos no no âmbito dos sistemas dos ensinos básico e secundário, conforme definido na Lei n.º 46/86, de 14 de Outubro.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 74/2004 - Diário da República n.º 73/2004, Série I-A de 2004-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), em vigor a partir de 2004-03-31
+
 > Retificado pelo/a [Declaração de Rectificação n.º 35/91 - Diário da República n.º 74/1991, 1º Suplemento, Série I-A de 1991-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/35-1991-618693), produz efeitos a partir de 1991-03-03
