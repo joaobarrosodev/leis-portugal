@@ -47,3 +47,5 @@
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)

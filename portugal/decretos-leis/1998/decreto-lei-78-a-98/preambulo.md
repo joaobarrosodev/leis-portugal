@@ -7,3 +7,5 @@ Decorrido o período de consolidação desta iniciativa, torna-se agora necessá
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 87/2000 - Diário da República n.º 110/2000, Série I-A de 2000-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2000-275243), em vigor a partir de 2000-05-17
