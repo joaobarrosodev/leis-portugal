@@ -1,6 +1,8 @@
 de 24 de Abril
 
-Pela [Portaria n.º 606/95](https://diariodarepublica.pt/dr/detalhe/portaria/606-1995-517627), de 19 de Junho, foi concessionada à Associação de Caça e Pesca Senhora do Almortão a zona de caça associativa da Senhora do Almortão, processo n.º 447-DGF, situada na freguesia e município de Idanha-a-Nova, com uma área de 1622,0975 ha, válida até 31 de Maio de 2002.
+Pela [Portaria n.º 606/95](https://diariodarepublica.pt/dr/detalhe/portaria/606-1995-517627), de 19 de Junho, foi concessionada à Associação de Caça e Pesca Senhora do Almortão a zona de caça associativa da Senhora do Almortão, processo n.º 447-DGF, situada na freguesia e município de Idanha-a-Nova, com uma área de 1622,0975 ha, válida até 31 de Maio de 2000.
+
+> Alterado pelo/a [Portaria n.º 354/99](https://diariodarepublica.pt/dr/detalhe/portaria/354-1999-323314), publicado em 1999-05-17.
 
 A concessionária requereu agora a anexação à referida zona de caça de alguns prédios rústicos sitos no município de Idanha-a-Nova, com uma área de 181,35 ha.
 
