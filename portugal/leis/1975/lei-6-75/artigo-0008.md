@@ -1,4 +1,4 @@
-###### ARTIGO 8.º
+###### Artigo 8.º
 
 Este diploma entra imediatamente em vigor.
 

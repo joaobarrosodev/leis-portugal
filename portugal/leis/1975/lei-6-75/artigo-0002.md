@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — Responsabilidade política do Governo Provisório
+###### Artigo 2.º — Responsabilidade política do Governo Provisório
 
 1. O Primeiro-Ministro responde perante o Presidente da República pela política geral do Governo.
 
