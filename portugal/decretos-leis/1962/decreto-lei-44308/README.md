@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-04-27 | Decreto-Lei n.º 44308 |
+| 1982-01-05 | leis-portugal (ato por identificar) |
