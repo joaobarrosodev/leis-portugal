@@ -34,6 +34,14 @@ p) Investigação e formação directamente relacionadas com o objectivo do proj
 
 q) Realização de seminários ou colóquios destinados a divulgar os resultados dos projectos de demonstração;
 
-r) Despesas gerais de investimento e imprevistos, nomeadamente com estudos técnico-económicos e de impacte ambiental e os custos associados às garantias exigidas no âmbito da execução do projecto, até ao limite máximo de 12% das despesas elegíveis.
+r) Despesas gerais de investimento e imprevistos, nomeadamente com estudos técnico-económicos e de impacte ambiental, acréscimos de preços e custos associados às garantias prestadas por bancos ou outras instituições financeiras exigidas no âmbito da execução do projecto, até ao limite máximo de 12% das despesas elegíveis.
 
 2 - Tratando-se de um projecto de investimento que envolva a mudança de localização de uma unidade existente, ao montante do investimento elegível da nova unidade, independentemente de nesta virem também a ser desenvolvidas outras actividades, será deduzido o montante resultante da soma do valor líquido, real ou presumido, da unidade abandonada com o valor das indemnizações eventualmente recebidas, depois de deduzido o valor, real ou presumido, do terreno onde a nova unidade vai ser implantada; contudo, se o investimento em causa for justificado por imperativos legais ou se o PDM estipular para o local utilização diferente da actividade a abandonar e desde que o investimento não implique um aumento de capacidade instalada, não será feita qualquer dedução relativamente às despesas elegíveis. Caso se verifique esse aumento, a dedução às despesas elegíveis deverá ser feita na proporção directa desse aumento de capacidade instalada, não podendo nunca essa dedução ser superior à que resultaria se a mudança não fosse efectuada por imperativos legais ou por imposição do PDM. Em nenhuma situação o investimento elegível corrigido poderá ser superior ao investimento elegível da nova unidade.
+
+3 - O cálculo do montante das despesas elegíveis previstas nas alíneas d) e r) do n.º 1 faz-se do seguinte modo:
+
+a) Para a alínea d) toma-se como base de cálculo dos 20% a totalidade das despesas elegíveis previstas nas demais alíneas, com excepção da alínea r);
+
+b) Para a alínea r) toma-se como base de cálculo dos 12% a totalidade das despesas elegíveis previstas nas demais alíneas, incluindo a despesa calculada nos termos da alínea anterior.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 158/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/158-2003-197551), em vigor a partir de 2003-02-16

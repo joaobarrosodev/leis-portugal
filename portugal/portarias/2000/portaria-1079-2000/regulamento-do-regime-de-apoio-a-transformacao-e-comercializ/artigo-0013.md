@@ -50,6 +50,8 @@ d) O limite máximo do subsídio a fundo perdido é de (euro) 1820000 e o do tot
 
 2 - A comparticipação financeira do Estado Português e do IFOP, por efeito de acumulação das diferentes majorações atribuídas a cada projecto, não pode ser superior a 50%, excepto no caso de projectos apresentados por pequenas e médias empresas (PME), como tal caracterizadas no anexo V, em que esta taxa é acrescida em 10% do investimento elegível sob a forma de subsídio reembolsável.
 
-3 - O subsídio reembolsável assume a forma de empréstimo à taxa 0, sendo amortizado no prazo máximo de cinco anos, nele se incluindo o período máximo de dois anos de carência.
+3 - O subsídio reembolsável assume a forma de empréstimo à taxa 0, amortizável no prazo máximo de cinco anos, sendo de dois anos o período de carência e de três anos o período de reembolso para os projectos de investimento de montante superior a (euro) 50000. Para os projectos de investimento de montante igual ou inferior a (euro) 50000 o prazo é de três anos, sendo de um ano o período de carência e de dois anos o período de reembolso.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 158/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/158-2003-197551), em vigor a partir de 2003-02-16
 
 > Alterado pelo/a 1.º do/a [Portaria n.º 56-D/2001 - Diário da República n.º 24/2001, 2º Suplemento, Série I-B de 2001-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/56-d-2001-163805), em vigor a partir de 2001-02-03

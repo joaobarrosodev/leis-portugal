@@ -10,8 +10,10 @@
 
 5 - A primeira prestação dos apoios só será paga após a realização de 25% do investimento elegível.
 
-6 - O apoio será pago proporcionalmente à realização do investimento elegível e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 20% desse apoio, percentagem que apenas será paga, no caso de novas construções, após comprovação da parte do promotor de que possui número de controlo veterinário.
+6 - O apoio será pago proporcionalmente à realização do investimento elegível e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 10% desse apoio, percentagem que apenas será paga no caso de novas construções, após comprovação da parte do promotor de que possui número de controlo veterinário.
 
 7 - O subsídio reembolsável será libertado após o pagamento do subsídio a fundo perdido.
 
 8 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento do apoio mediante a constituição de garantias a favor do IFADAP.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 158/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/158-2003-197551), em vigor a partir de 2003-02-16

@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Despesas não elegíveis
 
-Não são elegíveis, para efeitos de concessão de apoio, as seguintes despesas:
+Não são elegíveis para efeitos de concessão de apoio as seguintes despesas:
 
 a) Compra de terrenos para construção e respectivas despesas;
 
@@ -14,7 +14,7 @@ e) Trabalhos e equipamentos de embelezamento e de manutenção, nomeadamente arr
 
 f) Aquisição de quaisquer veículos e de equipamentos sem certificado ATP;
 
-g) Aquisição de telemóveis, material de escritório e mobiliário;
+g) Aquisição de equipamentos móveis de comunicações, material e mobiliário de escritório;
 
 h) Despesas de funcionamento;
 
@@ -33,3 +33,5 @@ o) Encargos financeiros, com excepção dos previstos na alínea r) do artigo 11
 p) Investimentos não comprovados documentalmente;
 
 q) Imposto sobre o valor acrescentado (IVA) recuperável pelo beneficiário.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 158/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/158-2003-197551), em vigor a partir de 2003-02-16
