@@ -6,9 +6,9 @@ a) Apoio à silvicultura;
 
 b) Apoio ao restabelecimento do potencial de produção silvícola;
 
-c) Apoio à produção de plantas e sementes;
+c) [Revogada];
 
-d) Apoio à colheita, transformação e comercialização de cortiça;
+d) [Revogada];
 
 e) Apoio à exploração florestal, comercialização e transformação de material lenhoso e de gema de pinheiro;
 
@@ -25,3 +25,5 @@ j) Apoio à prevenção de riscos provocados por agentes bióticos e abióticos;
 k) Apoio à valorização e conservação dos espaços florestais de interesse público.
 
 2 - As subacções referidas no número anterior regem-se, em tudo o que não se encontre especialmente previsto neste Regulamento, pelos regulamentos de aplicação das correspondentes acções e subacções do Programa AGRO e da medida AGRIS.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1300/2001 - Diário da República n.º 270/2001, Série I-B de 2001-11-21](https://diariodarepublica.pt/dr/detalhe/portaria/1300-2001-570101), em vigor a partir de 2001-11-26

@@ -6,7 +6,7 @@
 
 a) Promover a arborização, a beneficiação e o reforço da multifuncionalidade dos espaços florestais;
 
-b) Incentivar a produção de materiais florestais de reprodução de qualidade e a beneficiação de materiais de base;
+b) [Revogada];
 
 c) Estimular a modernização e o desenvolvimento das actividades de exploração florestal e de transformação e comercialização de produtos florestais;
 
@@ -17,3 +17,5 @@ e) Estimular a instalação de organizações de produtores florestais e de outr
 f) Valorizar e conservar os espaços florestais de interesse público;
 
 g) Dinamizar a preparação e aplicação de sistemas de prevenção de riscos por agentes bióticos e abióticos.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1300/2001 - Diário da República n.º 270/2001, Série I-B de 2001-11-21](https://diariodarepublica.pt/dr/detalhe/portaria/1300-2001-570101), em vigor a partir de 2001-11-26
