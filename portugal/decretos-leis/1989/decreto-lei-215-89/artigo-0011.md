@@ -36,6 +36,8 @@ h) ...
 
 Artigo 21.º
 
+[...]
+
 1 - ...
 
 2 - ...
@@ -53,3 +55,5 @@ a) Os rendimentos isentos serão considerados, sem deduções, para efeitos do d
 b) Para efeitos da alínea anterior, quando seja de aplicar o disposto no artigo 72.º, o quociente da divisão por 2 ou por 1,85, consoante os casos, dos rendimentos isentos será imputado proporcionalmente à fracção de rendimento a que corresponde a taxa média e a taxa normal.
 
 2 - As alterações introduzidas pelo número anterior produzem efeitos desde 1 de Janeiro de 1989.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31

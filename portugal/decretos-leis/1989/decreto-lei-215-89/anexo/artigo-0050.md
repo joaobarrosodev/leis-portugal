@@ -14,7 +14,7 @@ e) As pessoas colectivas de utilidade pública administrativa e as de mera utili
 
 f) As instituições particulares de solidariedade social e as pessoas colectivas a elas legalmente equiparadas, em relação aos prédios ou parte de prédios destinados directamente à realização dos seus fins, salvo no que respeita às misericórdias, caso em que o benefício abrange quaisquer imóveis de que sejam proprietárias;
 
-g) As entidades licenciadas ou que venham a ser licenciadas para operar no âmbito institucional na zona franca da Madeira e da zona franca da ilha de Santa Maria, relativamente aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+g) As entidades licenciadas ou que venham a ser licenciadas para operar no âmbito institucional da zona franca da Madeira e da zona franca da ilha de Santa Maria, relativamente aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
 
 h) Os estabelecimentos de ensino particular integrados no sistema educativo, quanto aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
 
@@ -35,3 +35,5 @@ b) No caso previsto na alínea j), no ano, inclusive, em que se verificar a ced�
 5 - Nas situações abrangidas pela primeira parte do número anterior, se o pedido for apresentado para além do prazo referido, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da sua apresentação.
 
 6 - Os benefícios constantes das alíneas b) a j) do n.º 1 cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários ou usufrutuários dar cumprimento ao disposto no n.º 1 do artigo 14.º do Código da CA.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31

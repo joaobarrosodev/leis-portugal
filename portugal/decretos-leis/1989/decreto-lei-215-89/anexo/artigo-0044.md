@@ -2,8 +2,10 @@
 
 1 - Ficam isentos de tributação em IRS 50% dos rendimentos das categorias A e B do cônjuge casado e não separado judicialmente de pessoas e bens, quando deficiente, ou do sujeito passivo deficiente, quando solteiro, viúvo, divorciado ou separado judicialmente de pessoas e bens, ou, no caso de casado e separado de facto, quando exerça a opção prevista no n.º 2 do artigo 59.º do Código do IRS.
 
-2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependentes deficientes, bem como a totalidade dos prémios de seguros em que aquele figure como primeiro beneficiário, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
+2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependente deficientes, bem como a totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
 
 3 - Às contas cujos titulares sejam deficientes é aplicável o regime fiscal da «conta poupança-reformados».
 
 4 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31

@@ -8,8 +8,10 @@
 
 4 - São isentos de IRS ou de IRC os rendimentos resultantes da concessão ou cedência temporária de patentes de invenção, licenças de exploração, modelos de utilidade, desenhos e modelos industriais, marcas, nomes e insígnias de estabelecimentos, processos de fabrico ou conservação de produtos e direitos análogos, bem como os derivados de assistência técnica e pela prestação de informações respeitantes a uma experiência no sector industrial, comercial ou científico, desde que respeitantes à actividade desenvolvida pelas empresas nas zonas francas.
 
-5 - Aos investimentos directos estrangeiros que se destinem à instalação de novas empresas nas zonas francas será aplicado o regime de benefícios fiscais constantes dos números anteriores.
+5 - Aos investimentos directos estrangeiros que se destinem à instalação de novas empresas nas zonas francas será aplicado o regime de benefícios fiscais constante dos números anteriores.
 
 6 - São isentos de IRS ou de IRC os rendimentos pagos por entidades instaladas nas zonas francas a utentes dos seus serviços, desde que não residentes em território português.
 
 7 - O regime fiscal previsto nos n.os 1 a 4, salvo a data indicada no n.º 2, que será 31 de Dezembro de 2017, será aplicado à empresa concessionária da exploração da zona franca, aos respectivos sócios ou titulares e aos actos e operações por ela praticados conexos com o seu objecto.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31
