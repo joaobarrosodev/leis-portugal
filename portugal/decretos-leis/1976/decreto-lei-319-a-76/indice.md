@@ -24,7 +24,7 @@
 
 ### Capítulo I — Organização do colégio eleitoral
 
-[Artigo 7.º — (Território eleitoral)](artigo-0007.md)
+[Artigo 7.º — Círculo eleitoral único](artigo-0007.md)
 
 [Artigo 8.º — (Colégio eleitoral)](artigo-0008.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 15.º — (Requisitos formais da apresentação)](artigo-0015.md)
 
-[Artigo 16.º — (Mandatários e representantes distritais das candidaturas)](artigo-0016.md)
+[Artigo 16.º — Mandatários e representantes das candidaturas](artigo-0016.md)
 
 [Artigo 17.º — (Recepção de candidaturas)](artigo-0017.md)
 
@@ -90,9 +90,13 @@
 
 [Artigo 31.º — (Assembleia de voto)](artigo-0031.md)
 
+[Artigo 31.º-A — Assembleia de voto no estrangeiro](artigo-0031-a.md)
+
 [Artigo 32.º — (Dia e hora das assembleias de voto)](artigo-0032.md)
 
 [Artigo 33.º — (Local das assembleias de voto)](artigo-0033.md)
+
+[Artigo 33.º-A — Locais de assembleia de voto no estrangeiro](artigo-0033-a.md)
 
 [Artigo 34.º — (Editais sobre as assembleias de voto)](artigo-0034.md)
 
@@ -194,6 +198,8 @@
 
 [Artigo 70.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-c.md)
 
+[Artigo 70.º-D — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0070-d.md)
+
 [Artigo 71.º — (Unicidade de voto)](artigo-0071.md)
 
 [Artigo 72.º — (Direito e dever de votar)](artigo-0072.md)
@@ -230,6 +236,8 @@
 
 [Artigo 86.º — (Boletins de voto)](artigo-0086.md)
 
+[Artigo 86.º-A — Boletins de voto no estrangeiro](artigo-0086-a.md)
+
 [Artigo 87.º — (Modo como vota cada eleitor)](artigo-0087.md)
 
 [Artigo 88.º — (Voto em branco ou nulo)](artigo-0088.md)
@@ -244,6 +252,8 @@
 
 [Artigo 91.º — (Contagem dos votantes e dos boletins de voto)](artigo-0091.md)
 
+[Artigo 91.º-A — Apuramento parcial no estrangeiro](artigo-0091-a.md)
+
 [Artigo 92.º — (Contagem de votos)](artigo-0092.md)
 
 [Artigo 93.º — (Destino dos boletins de voto objecto de reclamações ou protesto)](artigo-0093.md)
@@ -257,6 +267,8 @@
 #### Secção II — Apuramento distrital
 
 [Artigo 97.º — (Apuramento distrital)](artigo-0097.md)
+
+[Artigo 97.º-A — Apuramento intermédio](artigo-0097-a.md)
 
 [Artigo 98.º — (Assembleia de apuramento distrital)](artigo-0098.md)
 

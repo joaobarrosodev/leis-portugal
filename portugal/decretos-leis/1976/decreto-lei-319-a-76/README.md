@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-04-27 | Lei n.º 11/95 |
 | 1995-08-23 | Lei n.º 35/95 |
 | 1997-09-17 | Lei n.º 110/97 |
+| 2000-08-29 | Lei Orgânica n.º 3/2000 |
