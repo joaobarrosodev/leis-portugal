@@ -19,3 +19,5 @@ f) Representante de cada uma das empresas concessionárias de serviço público 
 3 - Nos casos em que na área de jurisdição da câmara municipal ou da associação ou das federações de municípios exista mais de um delegado escolar e ou mais de um orientador pedagógico ou coordenador da Telescola, todos terão assento no CCTE.
 
 4 - O CCTE poderá, eventualmente, ser alargado ao director escolar e ao técnico responsável regional para a Acção Social Escolar, desde que a organização dos transportes escolares requeira uma coordenação de âmbito intermunicipal.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 7/2003 - Diário da República n.º 12/2003, Série I-A de 2003-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2003-176533), em vigor a partir de 2003-01-20, produz efeitos a partir de 2003-01-01
