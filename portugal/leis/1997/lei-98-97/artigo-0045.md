@@ -1,21 +1,9 @@
 ###### Artigo 45.º — Efeitos do visto
 
-1 - Nenhum acto, contrato ou instrumento jurídico sujeito à fiscalização prévia do Tribunal de Contas pode ser executado ou originar qualquer pagamento antes do visto ou da declaração de conformidade, salvo quando lhe sejam atribuídos efeitos retroactivos nos termos da lei e do disposto nos números seguintes.
+1 - Os actos, contratos e demais instrumentos sujeitos à fiscalização prévia do Tribunal de Contas podem produzir todos os seus efeitos antes do visto ou da declaração de conformidade, excepto quanto aos pagamentos a que derem causa e sem prejuízo do disposto nos números seguintes.
 
-2 - Podem, todavia, produzir todos os seus efeitos antes do visto, excepto o pagamento do respectivo preço:
+2 - Nos casos previstos no número anterior, a recusa do visto implica apenas ineficácia jurídica dos respectivos actos, contratos e demais instrumentos após a data da notificação da respectiva decisão aos serviços ou organismos interessados.
 
-a) Os contratos de obras públicas;
+3 - Os trabalhos realizados ou os bens ou serviços adquiridos após a celebração do contrato e até à data da notificação da recusa do visto poderão ser pagos após esta notificação, desde que o respectivo valor não ultrapasse a programação contratualmente estabelecida para o mesmo período.
 
-b) Os contratos de aquisição de bens ou de serviços, em caso de manifesta urgência declarada em despacho fundamentado pela entidade com competência originária para autorizar a respectiva despesa;
-
-c) Os contratos de adesão.
-
-3 - As nomeações e os contratos administrativos de provimento, nos casos de urgente conveniência de serviço declarada em despacho fundamentado da entidade com competência originária para a respectiva autorização, podem produzir efeitos antes do visto quanto ao início de funções e processamento dos respectivos abonos.
-
-4 - Os empréstimos contraídos no mercado externo podem produzir efeitos antes do visto, se obtiverem parecer favorável do Banco de Portugal quanto à sua urgência face às condições vantajosas de câmbio e juro.
-
-5 - Nos casos previstos nos n.os 2, 3 e 4, a recusa do visto implica apenas ineficácia jurídica dos respectivos actos, contratos e demais instrumentos após a data da notificação da respectiva decisão aos serviços ou organismos.
-
-6 - Nos casos previstos no n.º 2, os trabalhos realizados ou os bens ou serviços adquiridos após a celebração do contrato e até à data da notificação da recusa do visto poderão ser pagos após a notificação, desde que o respectivo valor não ultrapasse a programação financeira contratualmente estabelecida para o mesmo período.
-
-7 - A competência para a declaração de urgência prevista nos n.os 2, alínea b), e 3 é indelegável.
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

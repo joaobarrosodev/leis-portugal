@@ -14,4 +14,6 @@ c) Ilegalidade que altere ou possa alterar o respectivo resultado financeiro.
 
 4 - Nos casos previstos na alínea c) do número anterior, o Tribunal, em decisão fundamentada, pode conceder o visto e fazer recomendações aos serviços e organismos no sentido de suprir ou evitar no futuro tais ilegalidades.
 
-5 - Nenhuma nomeação ou contrato de pessoal pode ser publicado no Diário da República sem menção da data do respectivo visto, expresso ou tácito, ou declaração de conformidade ou de que não carece de fiscalização prévia.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

@@ -26,4 +26,6 @@ d) Comunicar ao Ministério Público os casos de infracções financeiras detect
 
 3 - Em sessão diária de visto os juízes de turno, estando de acordo, podem conceder ou reconhecer a isenção ou dispensa de visto, bem como solicitar elementos adicionais ou informações aos respectivos serviços ou organismos.
 
-4 - Durante as férias judiciais os turnos para sessão diária de visto integram apenas um juiz da 1.ª Secção, sendo adjunto um juiz das outras secções, segundo a escala a aprovar pelos respectivos plenários, sob proposta do Presidente, após audição dos interessados.
+4 -(Revogado).
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

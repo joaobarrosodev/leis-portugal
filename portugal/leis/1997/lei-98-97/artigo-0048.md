@@ -1,13 +1,5 @@
-###### Artigo 48.º — Selectividade, flexibilização e substituição do controlo prévio
+###### Artigo 48.º — Dispensa da fiscalização prévia
 
-1 - Sem prejuízo da programação selectiva das actividades do Tribunal, bem como da redução gradual do âmbito da fiscalização prévia, nos termos do presente diploma, as leis do Orçamento disporão, em cada ano, sobre a actualização dos valores abaixo dos quais os actos e contratos ficam isentos de fiscalização prévia.
+As leis do orçamento fixarão, para vigorar em cada ano orçamental, o valor contratual, com exclusão do montante do imposto sobre o valor acrescentado que for devido, abaixo do qual os contratos referidos na alínea b) do n.º 1 do artigo 46.º ficam dispensados de fiscalização prévia.
 
-2 - A programação da acção fiscalizadora da 1.ª Secção a que se refere o artigo 38.º será feita nos termos decorrentes do número anterior.
-
-3 - O Tribunal pode, em resolução do plenário geral, determinar a cessação permanente do regime de fiscalização prévia para certos serviços, entidades ou tipos de actos genericamente definidos, com fundamento na inviabilidade ou inutilidade do respectivo controlo ou na existência de um controlo interno seguro e fiável, passando em tal situação a vigorar o seguinte sistema de controlo substitutivo da fiscalização prévia:
-
-a) Inspecção regular pelo Tribunal de Contas dos serviços de controlo interno, os quais devem obediência às instruções sobre controlo interno prévio aprovadas pela 1.ª Secção do Tribunal;
-
-b) Possibilidade de o Tribunal efectuar sobre actos individuais ou certas categorias de actos controlo anterior à despesa, simultâneo ou sucessivo;
-
-c) Possibilidade de suspensão temporária ou recusa de efeitos financeiros, por deliberação do Tribunal, em subsecção da 1.ª Secção, quando, respectivamente, houver fundadas suspeitas ou se tiver feito a verificação de ilegalidade, irregularidade ou falta de cabimento orçamental.
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

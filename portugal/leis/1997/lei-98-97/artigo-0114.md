@@ -6,7 +6,7 @@ a) Até 31 de Dezembro de 1997, as minutas dos contratos de valor igual ou super
 
 b) Até 31 de Dezembro de 1998, os contratos administrativos de provimento, bem como todas as primeiras nomeações para os quadros da administração central, regional e local.
 
-2 - A partir de 1 de Janeiro de 1998, os actos a que se referem as alíneas a) e b) do n.º 1 do artigo 46.º, bem como a alínea b) do número anterior, podem produzir todos os seus efeitos antes do visto, excepto o pagamento do preço respectivo, quando for caso disso, aplicando-se à recusa de visto o disposto no n.º 5 do artigo 45.º
+2 - A partir de 1 de Janeiro de 1998, os actos a que se referem as alíneas a) e b) do n.º 1 do artigo 46.º, bem como a alínea b) do número anterior, podem produzir todos os seus efeitos antes do visto, excepto o pagamento do preço respectivo, quando for caso disso, aplicando-se à recusa de visto o disposto no n.º 2 e 3 do artigo 45.º
 
 3 - Estão excluídos da fiscalização prévia prevista nos números anteriores:
 
@@ -27,3 +27,5 @@ g) Os contratos de trabalho a termo certo.
 4 - Para efeitos da alínea b) do n.º 1 do artigo 46.º do presente diploma, só devem ser remetidos ao Tribunal de Contas os contratos celebrados pela administração directa e indirecta do Estado, pela administração directa e indirecta das Regiões Autónomas e pelas autarquias locais, federações e associações de municípios que excedam um montante a definir anualmente.
 
 5 - Para o ano de 1997, o montante referido no número anterior é fixado em 600 vezes o valor correspondente ao índice 100 da escala indiciária do regime geral da função pública, arredondado para a centena de contos imediatamente superior.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
