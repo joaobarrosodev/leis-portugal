@@ -12,6 +12,16 @@ Objectivo
 
 A presente portaria visa alterar a regulamentação do curso de bacharelato em Gestão ministrado pela Escola Superior de Gestão, Hotelaria e Turismo do Instituto Politécnico de Faro e criado pela [Portaria n.º 317-H/86](https://diariodarepublica.pt/dr/detalhe/portaria/317-h-1986-621750), de 24 de Junho, alterada pela [Portaria n.º 430/89](https://diariodarepublica.pt/dr/detalhe/portaria/430-1989-620349), de 12 de Junho.
 
+1.º-A
+
+Curso de Gestão
+
+1 - O curso de Gestão poderá ser ministrado em Faro e em Portimão.
+
+2 - À transferência de alunos entre as duas localidades onde a Escola Superior de Gestão, Hotelaria e Turismo de Faro poderá ministrar o curso aplicam-se, com as necessárias adaptações, as regras do regime de transferência.
+
+> Aditado pelo/a [Portaria n.º 969/92](https://diariodarepublica.pt/dr/detalhe/portaria/969-1992-225993), publicado em 1992-10-12.
+
 2.º
 
 Opções
