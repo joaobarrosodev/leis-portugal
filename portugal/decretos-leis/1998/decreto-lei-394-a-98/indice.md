@@ -20,6 +20,10 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — BASES DA CONCESSÃO DO SISTEMA DE METRO LIGEIRO DO PORTO](anexo-i/anexo.md)
+
 #### Secção I — Disposições e princípios gerais
 
 [Base I — Objecto](anexo-i/base-i.md)
@@ -92,6 +96,8 @@
 
 [Secção IX — Contencioso](anexo-i/seccao-ix.md)
 
+[Anexo II — ACORDO PARASSOCIAL DOS ACCIONISTAS DA METRO DO PORTO, S. A. (AQUI DESIGNADA MP)](anexo-ii/anexo.md)
+
 [Artigo 1.º](anexo-ii/artigo-0001.md)
 
 [Artigo 2.º](anexo-ii/artigo-0002.md)
@@ -115,6 +121,8 @@
 [Artigo 11.º](anexo-ii/artigo-0011.md)
 
 [Artigo 12.º](anexo-ii/artigo-0012.md)
+
+[Assinatura](anexo-ii/assinatura.md)
 
 [Anexo III — ESTATUTOS DA METRO DO PORTO, S. A. (AQUI DESIGNADA MP)](anexo-iii/anexo.md)
 
