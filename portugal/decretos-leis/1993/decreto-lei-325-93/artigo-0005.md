@@ -24,11 +24,19 @@ j) O tabaco a que se refere o n.º 2 do artigo 35.º
 
 2 - A isenção estabelecida na alínea b) do número anterior está dependente da verificação cumulativa das seguintes condições:
 
-a) Que o tabaco se destine a consumo de bordo de embarcações ou aeronaves nacionais e de embarcações estrangeiras ou matriculadas no estrangeiro que operem entre portos nacionais ou exclusivamente a partir destes;
+a) Que o tabaco se destine a consumo de bordo de embarcações ou aeronaves que operem a partir de portos ou aeroportos nacionais;
 
 b) Que esse consumo se faça fora do espaço fiscal português;
 
-c) Que o tabaco fornecido se limite a dois maços de cigarros por pessoa e dia de viagem;
+c) Que o tabaco fornecido se limite, por pessoa e dia de viagem, às seguintes quantidades, que não poderão ser cumuláveis:
+
+Cigarros - 2 maços;
+
+Cigarrilhas - 10 unidades;
+
+Charutos - 3 unidades;
+
+Tabaco para fumar - 40 g.
 
 d) Que o tabaco fornecido seja conservado em compartimento selado pela autoridade aduaneira nos termos da legislação própria.
 
@@ -37,5 +45,7 @@ d) Que o tabaco fornecido seja conservado em compartimento selado pela autoridad
 4 - A violação das condições fixadas no n.º 2 determina a liquidação do imposto à entidade requisitante e a suspensão dos fornecimentos aos infractores entre três meses e dois anos, aplicável pelo Ministro das Finanças, sem prejuízo de outras sanções previstas na lei.
 
 5 - Considera-se que a detenção de tabaco visa fins comerciais quando se mostre verificado o condicionalismo previsto nos n.os 2 e 3 do artigo 8.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro.
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, 2º Suplemento, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 233/93 - Diário da República n.º 280/1993, 3º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/233-1993-428840), em vigor a partir de 1993-11-30
