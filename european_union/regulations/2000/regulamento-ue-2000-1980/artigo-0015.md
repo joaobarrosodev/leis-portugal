@@ -1,0 +1,3 @@
+###### Artigo 15.º — Fórum de Consulta
+
+A Comissão assegurará que, no exercício das suas actividades, o CREUE respeite a participação equilibrada de todas as partes interessadas relativamente a cada grupo de produtos, como a indústria e os prestadores de serviços, incluindo as pequenas e médias empresas (PME), os artesãos e as respectivas associações, os sindicatos, os comerciantes, os retalhistas, os importadores, os grupos de protecção do ambiente e as organizações de consumidores. Estas partes reunir-se-ão num fórum de consulta. O regulamento interno do fórum será elaborado pela Comissão nos termos do artigo 17.o
