@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Tó, município de Mogadouro, com uma área de 1826 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Tó, município de Mogadouro, com uma área de 1941 ha.
+
+> Alterado pelo/a [Portaria n.º 1326/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1326-2003-437654), publicado em 2003-11-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Tó (registo no Instituto Florestal n.º 1.1429.94), com sede em Tó, Mogadouro, a zona de caça associativa de Tó (processo n.º 1691 do Instituto Florestal).
 
@@ -30,4 +32,4 @@ Assinada em 14 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/162b02/00140015.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2003/11/276b00/81038103.pdf)
