@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Azambuja, Vale Paraíso e Aveiras de Baixo, município de Azambuja, com uma área de 1144,7470 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias da Azambuja, Vale Paraíso e Aveiras de Baixo, município da Azambuja, com a área de 1080,7970 ha.
+
+> Alterado pelo/a [Portaria n.º 1052/97](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1997-667881), publicado em 1997-10-14.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1052/97](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1997-667881), publicado em 1997-10-14.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2002, à Associação de Caçadores de Vale Paraíso (registo na Direcção-Geral das Florestas n.º 3.912.91), com sede em Vale Paraíso, Azambuja, a zona de caça associativa de Vale Paraíso (processo n.º 1220 da Direcção-Geral das Florestas).
 
@@ -40,4 +46,4 @@ Assinada em 26 de Setembro de 1996.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/10/231b01/00180019.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/10/238b00/54835484.pdf)
