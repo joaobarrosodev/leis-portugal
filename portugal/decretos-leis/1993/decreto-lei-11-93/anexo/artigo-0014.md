@@ -9,3 +9,5 @@
 4 - O exercício de funções no conselho interno não dá lugar a qualquer remuneração suplementar.
 
 5 - Os regulamentos internos das unidades de saúde são aprovados por portaria do Ministro da Saúde.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15

@@ -5,3 +5,5 @@
 2 - O coordenador é apoiado por uma estrutura técnica e administrativa.
 
 3 - O coordenador sub-regional é nomeado pelo Ministro da Sáude, sob proposta do conselho de administração da respectiva ARS, e é equiparado a subdirector-geral.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 156/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-1999-331072), em vigor a partir de 1999-05-15
