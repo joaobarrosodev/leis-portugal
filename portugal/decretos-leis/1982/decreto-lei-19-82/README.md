@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 19/82
+
+Estabelece normas sobre transporte aéreo não regular
+
+- Identificador: `pt:dre:600723:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1982-886181524)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1982/decreto-lei-19-82.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1982-01-28 | Decreto-Lei n.º 19/82 |
