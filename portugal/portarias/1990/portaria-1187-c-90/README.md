@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-12-07 | Portaria n.º 1187-C/90 |
+| 1997-08-23 | Portaria n.º 724/97 |
