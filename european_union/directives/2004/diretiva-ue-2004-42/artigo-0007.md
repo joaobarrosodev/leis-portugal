@@ -1,0 +1,3 @@
+###### Artigo 7.º — Relatórios
+
+Os Estados-Membros devem apresentar relatórios sobre os resultados do programa de controlo, para demonstrar o cumprimento da presente directiva, bem como sobre as categorias e quantidades de produtos autorizados ao abrigo do n.o 3 do artigo 3.o. Os dois primeiros relatórios serão apresentados à Comissão 18 meses após as datas fixadas no Anexo II para o cumprimento dos valores-limite de COV; posteriormente, deve ser apresentado um relatório de cinco em cinco anos. A Comissão estabelecerá previamente, nos termos do n.o 2 do artigo 12.o, um modelo comum para a transmissão dos dados de controlo. Os dados anuais serão disponibilizados à Comissão a pedido desta.
