@@ -11,3 +11,5 @@
 5 - A associação pode beneficiar dos sistemas e programas específicos de apoio financeiro aos municípios, legalmente previstos, nomeadamente no quadro da cooperação técnica e financeira entre o Estado e as autarquias locais.
 
 6 - A associação não pode contratar empréstimos a favor de qualquer dos municípios associados.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 11/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/lei/11-2003-533576), em vigor a partir de 2003-08-11

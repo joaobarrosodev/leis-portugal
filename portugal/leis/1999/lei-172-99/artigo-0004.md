@@ -21,3 +21,5 @@ f) A duração, quando a associação não se constitua por tempo indeterminado.
 4 - Os estatutos podem ser modificados por acordo dos municípios associados, de harmonia com o regime estabelecido no presente diploma para a respectiva aprovação.
 
 5 - Compete à assembleia intermunicipal, por sua iniciativa própria ou sob proposta do conselho de administração, aprovar alterações aos estatutos, desde que haja acordo prévio e expresso dos órgãos dos municípios associados.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 11/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/lei/11-2003-533576), em vigor a partir de 2003-08-11

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-09-21 | Lei n.º 172/99 |
 | 2001-01-01 | Lei n.º 30-C/2000 |
+| 2003-08-11 | Lei n.º 11/2003 |

@@ -14,4 +14,6 @@
 
 7 - O exercício das funções de administrador-delegado é incompatível com o exercício de qualquer cargo político em regime de permanência e cessa por deliberação do conselho de administração.
 
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 11/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/lei/11-2003-533576), em vigor a partir de 2003-08-11
+
 > Alterado pelo/a Artigo 20.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01

@@ -13,3 +13,5 @@
 6 - Na falta de acordo, nos termos dos números anteriores, e sem prejuízo do necessário acordo dos municípios associados respectivos, o pessoal é repartido entre os municípios, na proporção da sua contribuição total e geral para as despesas da associação, através de lista nominativa aprovada pelo conselho de administração.
 
 7 - São criados, nos quadros de pessoal dos municípios associados, os lugares necessários à integração do pessoal da associação extinta, a extinguir quando vagarem.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 11/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/lei/11-2003-533576), em vigor a partir de 2003-08-11

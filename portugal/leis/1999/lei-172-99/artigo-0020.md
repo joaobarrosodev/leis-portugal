@@ -9,3 +9,5 @@
 4 - Ao pessoal da associação referido nos n.os 1 e 2 aplicar-se-á a legislação relativa aos trabalhadores da administração local.
 
 5 - Em todos os casos em que a associação opte pela constituição de quadro próprio, deverá obrigatoriamente resolver todas as situações do pessoal do quadro antes da deliberação de dissolução da associação.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 11/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/lei/11-2003-533576), em vigor a partir de 2003-08-11
