@@ -39,3 +39,11 @@
 [Artigo 18.º — Revogação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[DECLARAÇÃO DA COMISSÃO](declaracao-da-comissao.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/2b23873c-819d-45d9-ae5a-595a59542afc.0005.03/DOC_2#src.E0001)) JO L 240 de 24.8.1992, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/2b23873c-819d-45d9-ae5a-595a59542afc.0005.03/DOC_2#src.E0002)) JO L 158 de 23.6.1990, p. 59.

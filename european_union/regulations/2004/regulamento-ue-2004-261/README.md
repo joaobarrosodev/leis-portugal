@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-02-17 | Regulamento (CE) n.° 261/2004 do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004 |
+| 2005-02-17 | leis-portugal (ato por identificar) |
