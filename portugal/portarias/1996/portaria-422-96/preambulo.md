@@ -44,7 +44,9 @@ Podem candidatar-se à matrícula e inscrição no curso os candidatos que satis
 
 a) Ser titular do grau de bacharel ou de licenciado;
 
-b) Ter experiência profissional como educador de infância ou professor do 1.º ciclo do ensino básico.
+b) Ter experiência profissional como educador de infância ou professor do ensino básico ou secundário.
+
+> Alterado pelo/a [Portaria n.º 432/97](https://diariodarepublica.pt/dr/detalhe/portaria/432-1997-160513), publicado em 1997-07-01.
 
 6.º
 
