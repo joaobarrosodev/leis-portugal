@@ -1,0 +1,5 @@
+###### Artigo 10.º
+
+1. Serão reconduzidos todos os agentes e auxiliares de ensino eventuais ou provisórios dos ensinos preparatório e secundário, com habilitação própria, que já o hajam requerido ou o façam nos oito dias subsequentes à entrada em vigor deste decreto-lei e cujo serviço não se tenha tornado desnecessário por virtude de alteração de plano de estudos, de redução do número de horas semanais destinadas à correspondente disciplina ou especialidade, de funcionamento de estágio, de diminuição do número de alunos ou de colocação, nas respectivas escolas, de professor extraordinário do quadro ou de agente ou auxiliar de ensino com habilitação pedagógica que legalmente lhes deva preferir.
+
+2. Se o número de agentes ou auxiliares de ensino eventuais ou provisórios com habilitação própria a admitir, para certo grupo ou especialidade, em determinado estabelecimento de ensino, for inferior ao daqueles que nele se encontrem nas condições previstas no número anterior para efeitos de recondução, terão prioridade os de superior classificação profissional.
