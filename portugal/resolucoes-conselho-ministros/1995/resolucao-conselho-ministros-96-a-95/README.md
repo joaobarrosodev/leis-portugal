@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-10-06 | Resolução do Conselho de Ministros n.º 96-A/95 |
+| 1998-09-24 | leis-portugal (ato por identificar) |
