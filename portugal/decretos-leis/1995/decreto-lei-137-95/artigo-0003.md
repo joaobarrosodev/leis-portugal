@@ -14,6 +14,8 @@ c) A venda do produtor ao consumidor, para o caso dos produtos embalados de form
 
 4 - Para os produtos a que se refere o presente artigo, o pagamento da taxa ao IVV é efectuado no prazo de 60 dias a contar da data em que o pagamento se torna exigível.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 119/97 - Diário da República n.º 112/1997, Série I-A de 1997-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1997-397133), em vigor a partir de 1997-06-14
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 278/95 - Diário da República n.º 247/1995, Série I-A de 1995-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1995-668291), em vigor a partir de 1995-06-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 75/95 - Diário da República n.º 149/1995, Suplemento n.º 1, Série I-A de 1995-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-1995-584648), em vigor a partir de 1995-06-30

@@ -5,3 +5,5 @@
 2 - A parte da taxa a que se refere o n.º 1 do artigo 1.º destinada a acções de promoção genérica dos produtos vínicos, no âmbito da participação a que se refere o artigo 4.º do Decreto-Lei n.º 102/93, de 2 de Abril, é fixada anualmente por despacho do Ministro da Agricultura, não devendo ser inferior a 25% do respectivo valor.
 
 3 - No que respeita às Regiões Autónomas dos Açores e da Madeira, a matéria referida nos números anteriores será objecto de regulamentação a elaborar pelos respectivos órgãos competentes.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 119/97 - Diário da República n.º 112/1997, Série I-A de 1997-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1997-397133), em vigor a partir de 1997-06-14

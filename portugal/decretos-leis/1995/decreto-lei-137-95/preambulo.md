@@ -21,7 +21,3 @@ Como condição da universabilidade do sistema agora instituído, apenas possív
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a [Decreto-Lei n.º 278/95 - Diário da República n.º 247/1995, Série I-A de 1995-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1995-668291), em vigor a partir de 1995-10-30
-
-> Alterado pelo/a [Declaração de Rectificação n.º 75/95 - Diário da República n.º 149/1995, Suplemento n.º 1, Série I-A de 1995-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-1995-584648), em vigor a partir de 1995-06-30
