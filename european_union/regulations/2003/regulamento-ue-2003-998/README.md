@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-07-03 | REGULAMENTO (CE) N. o 592/2004 |
 | 2004-10-13 | DECISÃO DO CONSELHO de 13 de Setembro de 2004 |
 | 2004-11-23 | REGULAMENTO (CE) N. o 1994/2004 |
+| 2004-12-03 | REGULAMENTO (CE) N. o 2054/2004 |

@@ -50,6 +50,8 @@ PF — Polinésia Francesa
 
 PM — São Pedro e Miquelon
 
+RU — Federação da Rússia
+
 SG — Singapura
 
 SH — Santa Helena
