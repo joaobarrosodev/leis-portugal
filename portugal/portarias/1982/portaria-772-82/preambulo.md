@@ -102,6 +102,8 @@ Os prazos de candidatura e inscrição e o calendário lectivo serão lixados pe
 
 (Dispensa das provas complementares e doutoramento)
 
-Os titulares de aprovação em curso terão dispensa da prova a que se refere o n.º 3 do artigo 8.º do [Decreto-Lei n.º 388/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1970-139272), de 18 de Agosto, para obtenção do grau de doutor nas especialidades indicadas nos anexos I a III.
+Os titulares de aprovação em cada curso terão dispensa da prova a que se refere o n.º 3 do artigo 8.º do [Decreto-Lei n.º 388/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1970-139272), de 18 de Agosto, para obtenção do grau de doutor nas especialidades indicadas nos anexos I a III.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375865), publicado em 1982-09-21.
 
 Ministério da Educação, 23 de Julho de 1982. - O Ministro da Educação, João José Fraústo da Silva.
