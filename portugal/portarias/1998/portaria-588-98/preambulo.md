@@ -6,7 +6,9 @@ Ouvidos o Conselho Nacional da Caça e da Conservação da Fauna e o Conselho Ci
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Peraboa, município da Covilhã, com uma área de 1779 ha, e na freguesia de Caria, município de Belmonte, com uma área de 171 ha, perfazendo uma área de 1950 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Peraboa, município da Covilhã, com uma área de 1777,50 ha, e na freguesia de Caria, município de Belmonte, com uma área de 171 ha, perfazendo uma área de 1948,50 ha.
+
+> Alterado pelo/a [Portaria n.º 176/99](https://diariodarepublica.pt/dr/detalhe/portaria/176-1999-144855), publicado em 1999-03-13.
 
 2.º Pela presente portaria é concessionada pelo período de 12 anos ao Clube de Caça e Pesca de Peraboa (registo na Direcção-Geral das Florestas n.º 2.1589.97), com sede em Peraboa, Covilhã, a zona de caça associativa de Peraboa (processo n.º 2003 da Direcção-Geral das Florestas).
 
@@ -22,4 +24,4 @@ Assinada em 31 de Julho de 1998.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1998/08/193b00/42154216.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1999/03/061b00/14041405.pdf)
