@@ -6,13 +6,21 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma que dele faz parte integrante, sitos na freguesia do Turcifal, município de Torres Vedras, com uma área de 1953,1250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia do Turcifal, município de Torres Vedras, com a área de 1690,3125 ha.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores da Freguesia do Turcifal (registo no Instituto Florestal n.º 3.1159.92), com sede no Turcifal, Torres Vedras, a zona de caça associativa do Turcifal (processo n.º 1418 do Instituto Florestal).
+> Alterado pelo/a [Portaria n.º 974/97](https://diariodarepublica.pt/dr/detalhe/portaria/974-1997-654144), publicado em 1997-09-22.
 
-3.º O Clube de Caçadores da Freguesia do Turcifal, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
 
-4.º Nesta zona de caça associativa é facultado o exercício venatório a todos os associados do Clube de Caçadores da Freguesia do Turcifal, com observância das regras legais e das suas normas estatutárias e regulamentares.
+> Aditado pelo/a [Portaria n.º 974/97](https://diariodarepublica.pt/dr/detalhe/portaria/974-1997-654144), publicado em 1997-09-22.
+
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Freguesia do Turcifal (registo no Instituto Florestal n.º 3.1159.92), com sede no Turcifal, Torres Vedras, a zona de caça associativa do Turcifal (processo n.º 1418 do Instituto Florestal).
+
+> Retificado pelo/a [Portaria n.º 774/94](https://diariodarepublica.pt/dr/detalhe/portaria/774-1994-219152), publicado em 1994-08-26.
+
+3.º A Associação de Caçadores da Freguesia do Turcifal, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+
+4.º Nesta zona de caça associativa é facultado o exercício venatório a todos os associados da Associação de Caçadores da Freguesia do Turcifal, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
 5.º - 1 - A zona de caça associativa será obrigatoriamente sinalizada com tabuletas do modelo n.º 3 definido na [Portaria n.º 697/88](https://diariodarepublica.pt/dr/detalhe/portaria/697-1988-354162), de 17 de Outubro, conjuntamente com o sinal do modelo anexo à [Portaria n.º 569/89](https://diariodarepublica.pt/dr/detalhe/portaria/569-1989-619925), de 22 de Julho.
 
@@ -30,4 +38,4 @@ Assinada em 8 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/00850086.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/219b00/52015202.pdf)
