@@ -1,0 +1,3 @@
+###### Artigo 108.º
+
+Todo o pessoal do Laboratório Nacional de Engenharia Civil terá a sua inscrição na Caixa Geral de Aposentações reportada à data em que foi admitido ao serviço do Estado, ficando sujeito, relativamente ao tempo de serviço em que não esteve inscrito, ao pagamento da quota legal, calculada sobre o vencimento que actualmente aufere e acrescida do juro a que se refere o artigo 12.º do [Decreto-Lei n.º 26503](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26503-1936-690220), de 6 de Abril de 1936. O débito apurado poderá ser pago, sem acréscimo de novos juros, em prestações mensais descontáveis em folha, no número máximo de 60.
