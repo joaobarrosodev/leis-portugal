@@ -1,0 +1,3 @@
+###### Artigo 5o.
+
+O Conselho, deliberando por maioria qualificada, sob proposta da Comissão, estabelece as normas sanitárias e de higiene a que devem obedecer os pratos cozinhados, com excepção dos pratos cozinhados, à base de carne, obtidos a partir de matérias-primas de origem animal não abrangidas pela presente directiva. Na expectativa desta decisão, os Estados-membros velarão por que os pratos cozinhados em questão, desde que sejam fabricados num estabelecimento definido na alínea p) do artigo 2o., respeitem as regras de higiene previstas no capítulo II do anexo A e por que esses pratos satisfaçam, além disso, as exigências específicas previstas no capítulo IX do anexo B e sejam controlados nos termos do artigo 7o.

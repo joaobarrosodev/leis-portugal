@@ -1,0 +1,7 @@
+###### Artigo 16o.
+
+1. Na pendência de regulamentação comunitária relativa às normas sanitárias aplicável aquando do colocação de carnes de caça selvagem no mercado, continuarão a ser aplicáveis as normas nacionais relativas à utilização destas carnes nos estabelecimentos referidos na presente directiva e à colocação no mercado de produtos à base de carne que contenham estas carnes, no respeito das disposições gerais do Tratado.
+
+2. Na pendência da elaboração, no âmbito da legislação comunitária sobre aditivos, da lista de géneros alimentícios aos quais se podem acrescentar aditivos autorizados, assim como do estabelecimento das condições dessa adição e, se necessário, de uma limitação quanto ao objectivo tecnológico da sua utilização, continuarão a ser aplicáveis, no respeito pelas disposições gerais do Tratado, desde que se apliquem indistintamente à produção nacional e ao comércio, as regulamentações nacionais e os convénios bilaterais existentes à data do início da aplicação da Directiva 88/658/CEE que restringem a utilização de aditivos nos produtos abrangidos pela presente directiva.
+
+Até que essa lista seja elaborada, continuarão em vigor as regulamentações nacionais, bem como os convénios bilaterais que regulam a utilização de aditivos nos produtos abrangidos pela presente directiva, no respeito pelas disposições gerais do Tratado e pela regulamentação comunitária em vigor em matéria de aditivos.
