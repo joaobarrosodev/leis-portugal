@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-06-19 | Portaria n.º 286/79 |
+| 1995-11-18 | leis-portugal (ato por identificar) |
