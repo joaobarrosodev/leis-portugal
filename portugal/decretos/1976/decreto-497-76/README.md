@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-06-29 | Decreto n.º 497/76 |
+| 1979-10-25 | Decreto-Lei n.º 430/79 |
