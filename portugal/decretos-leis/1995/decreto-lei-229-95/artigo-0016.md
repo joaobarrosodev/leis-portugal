@@ -6,6 +6,8 @@
 
 3 - Apreciada a exposição e aceite a justificação alegada no sentido de não ser imputada ao sujeito passivo a responsabilidade do extravio, o director distrital de finanças remeterá para a DSCIVA as declarações e meios de pagamento referidos no número anterior.
 
-4 - São aplicáveis supletivamente as normas do Código de Processo Tributário relativas ao processo gracioso de reclamação, designadamente no que se refere à matéria de competência e às regras de tramitação dos processos, em tudo o que não estiver previsto nos números anteriores.
+4 - São aplicáveis as normas da Lei Geral Tributária e do Código de Procedimento e de Processo Tributário relativas ao procedimento de reclamação graciosa, designadamente no que se refere à matéria de competência e às regras de tramitação dos procedimentos, em tudo o que não estiver previsto nos números anteriores.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 160/2003 - Diário da República n.º 165/2003, Série I-A de 2003-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2003-670764), em vigor a partir de 2003-07-24
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 472/99 - Diário da República n.º 260/1999, Série I-A de 1999-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986), em vigor a partir de 1999-11-13
