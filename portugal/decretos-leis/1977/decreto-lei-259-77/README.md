@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1977-06-21 | Decreto-Lei n.º 259/77 |
 | 1977-07-30 | Rectificação |
+| 1978-09-10 | Decreto-Lei n.º 271/78 |
