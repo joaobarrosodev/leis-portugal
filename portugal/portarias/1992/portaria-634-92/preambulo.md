@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Cortes, município de Leiria, com uma área de 1146 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Cortes, município de Leiria, com a área de 853,80 ha.
+
+> Alterado pelo/a [Portaria n.º 907/97](https://diariodarepublica.pt/dr/detalhe/portaria/907-1997-650094), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 907/97](https://diariodarepublica.pt/dr/detalhe/portaria/907-1997-650094), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à Associação de Caçadores Nascentes do Liz (registo na Direcção-Geral das Florestas n.º 2.1033.91), com sede em Fontes, Cortes, Leiria, a zona de caça associativa da freguesia de Cortes (processo n.º 895 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 4 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/151b00/31773177.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48424842.pdf)
