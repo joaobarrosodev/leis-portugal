@@ -2,11 +2,11 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 1.º — Âmbito e objectivos](anexo/artigo-0001.md)
+
 ## Anexo — Regulamento do Regime de Apoio à Renovação e Modernização da Frota de Pesca
 
 ### Capítulo I — Construção de novas embarcações
-
-[Artigo 1.º — Âmbito e objectivos](anexo/artigo-0001.md)
 
 [Artigo 2.º — Condições de acesso](anexo/artigo-0002.md)
 

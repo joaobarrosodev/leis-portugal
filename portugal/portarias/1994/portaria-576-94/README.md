@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-07-12 | Portaria n.º 576/94 |
+| 1994-08-31 | Declaração de Rectificação n.º 138/94 |
