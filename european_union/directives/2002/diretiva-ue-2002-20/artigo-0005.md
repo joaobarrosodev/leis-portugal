@@ -1,0 +1,15 @@
+###### Artigo 5.º — Direitos de utilização de radiofrequências e números
+
+1. Se possível, nomeadamente quando seja mínimo o risco de interferências nocivas, os Estados-Membros não farão depender a utilização das radiofrequências da concessão de direitos de utilização individuais, mas incluirão as condições de utilização dessas radiofrequências na autorização geral.
+
+2. Se for necessário conceder direitos individuais de utilização de radiofrequências e números, os Estados-Membros concederão esses direitos, mediante pedido, a qualquer empresa que ofereça ou utilize serviços ou redes ao abrigo da autorização geral, sob reserva do disposto nos artigos 6.o, 7.o e no n.o 1, alínea c), do artigo 11.o da presente directiva e de quaisquer outras regras que garantam a utilização eficiente desses recursos, em conformidade com a Directiva 2002/21/CE (directiva-quadro).
+
+Sem prejuízo dos critérios e procedimentos específicos, aprovados pelos Estados-Membros para a concessão de direitos de utilização de radiofrequências aos prestadores de serviços de difusão de conteúdos de rádio e televisão, para alcançar objectivos de interesse geral, em conformidade com a direito comunitário, esses direitos de utilização serão concedidos através de procedimentos abertos, transparentes e não discriminatórios. Ao concederem direitos de utilização, os Estados-Membros especificarão se esses direitos podem ser transferidos por iniciativa do respectivo titular, e em que condições, no caso das radiofrequências, em conformidade com o disposto no artigo 9.o da Directiva 2002/21/CE (directiva-quadro). Caso os Estados-Membros concedam direitos de utilização por um período de tempo limitado, a validade será adequado ao serviço em causa.
+
+3. As decisões sobre direitos de utilização serão tomadas, comunicadas e tornadas públicas logo que possível após a recepção do pedido completo pela autoridade reguladora nacional, no prazo de três semanas, no caso dos números concedidos para fins específicos no âmbito do plano nacional de numeração, e de seis semanas, no caso das radiofrequências concedidas para fins específicos no âmbito do plano nacional de frequências. Este último prazo não poderá prejudicar os acordos internacionais eventualmente aplicáveis à utilização de radiofrequências ou de posições orbitais.
+
+4. Caso se decida, consultadas as partes interessadas nos termos do artigo 6.o da Directiva 2002/21/CE (directiva-quadro), que os direitos de utilização de números de valor económico excepcional devem ser concedidos através de procedimentos de selecção concorrenciais ou comparativos, os Estados-Membros podem prorrogar o período máximo de três semanas até ao limite de três semanas.
+
+Em relação aos procedimentos de selecção concorrenciais ou comparativos para as radiofrequências aplica-se o artigo 7.o
+
+5. Os Estados-Membros não limitarão o número de direitos de utilização a conceder, excepto quando tal seja necessário para garantir a utilização eficiente das radiofrequências, nos termos do disposto no artigo 7.o

@@ -1,0 +1,3 @@
+###### Artigo 13.º — Taxas aplicáveis aos direitos de utilização e direitos de instalação de recursos
+
+Os Estados-Membros podem autorizar a autoridade competente a impor taxas sobre os direitos de utilização das radiofrequências, ou números ou direitos de instalação de recursos em propriedade pública ou privada que reflictam a necessidade de garantir a utilização óptima desses recursos. Os Estados-Membros garantirão que tais taxas sejam objectivamente justificadas, transparentes, não discriminatórias e proporcionais relativamente ao fim a que se destinam e terão em conta os objectivos do artigo 8.o da Directiva 2002/21/CE (directiva-quadro).

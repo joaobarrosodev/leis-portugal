@@ -1,0 +1,5 @@
+###### Artigo 15.º — Publicação de informações
+
+1. Os Estados-Membros assegurarão que todas as informações pertinentes sobre direitos, condições, procedimentos, encargos, taxas e decisões relativos às autorizações gerais e aos direitos de utilização sejam tornadas públicas e mantidas devidamente actualizadas, de modo a serem facilmente acessíveis a todas as partes interessadas.
+
+2. No caso de as informações referidas no n.o 1, e em particular as informações relativas aos procedimentos e às condições aplicáveis ao direito de instalação de recursos, se encontrarem em diferentes níveis da administração pública, a autoridade reguladora nacional deve envidar todos os esforços razoáveis, tendo em conta os custos envolvidos, para dar uma visão global dessas informações de modo facilmente acessível ao utilizador, incluindo informações sobre os respectivos níveis da administração pública e das suas autoridades competentes, a fim de facilitar a apresentação de pedidos de direitos de instalação de recursos.
