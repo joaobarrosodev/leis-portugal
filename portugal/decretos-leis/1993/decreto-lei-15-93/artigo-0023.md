@@ -11,3 +11,5 @@ c) Os adquirir ou receber a qualquer título, utilizar, deter ou conservar é pu
 2 - A punição pelos crimes previstos no número anterior não excederá a aplicável às correspondentes infracções dos artigos 21.º, 22.º, 24.º e 25.º
 
 3 - A punição pelos crimes previstos no n.º 1 tem lugar ainda que os factos referidos nos artigos 21.º, 22.º, 24.º e 25.º hajam sido praticados fora do território nacional.
+
+> Revogado pelo/a Artigo 55.º do/a [Lei n.º 11/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422), em vigor a partir de 2004-04-01
