@@ -56,9 +56,11 @@ a) Chefe do Centro de Gestão;
 
 b) Adjunto-inspector;
 
-c) Secção de Gestão Econócimo-Orçamental;
+c) Secção de Gestão Económico-Orçamental;
 
-d) Secção de Gestão e Contabilidade;
+d) Secção de Gestão Financeira e Contabilidade;
+
+> Alterado pelo/a [Portaria n.º 226/78](https://diariodarepublica.pt/dr/detalhe/portaria/226-1978-425549), publicado em 1978-04-22.
 
 e) Secção de Verificação de Contas;
 
