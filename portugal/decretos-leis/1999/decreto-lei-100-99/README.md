@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-08-16 | leis-portugal (ato por identificar) |
 | 2000-05-01 | Decreto-Lei n.º 503/99 |
+| 2000-05-10 | Decreto-Lei n.º 70-A/2000 |

@@ -8,6 +8,8 @@
 
 4 - Nos casos previstos no artigo anterior, o pagamento do subsídio de férias é efectuado no mês de Junho ou em conjunto com a remuneração mensal do mês anterior ao do gozo das férias, quando a aquisição do respectivo direito ocorrer em momento posterior.
 
-5 - O acréscimo da duração do período de férias referido nas alíneas b) a d) do n.º 1 do artigo 2.º não releva, em caso algum, para o abono do subsídio de férias.
+5 - Os acréscimos de duração do período de férias referidos nas alíneas b) a d) do n.º 1 e no n.º 3 do artigo 2.º não relevam, em caso algum, para o abono do subsídio de férias.
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 70-A/2000 - Diário da República n.º 104/2000, 1º Suplemento, Série I-A de 2000-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-a-2000-510265), em vigor a partir de 2000-05-10, com efeitos a partir de 2000-04-10.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 117/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), em vigor a partir de 1999-08-16.
