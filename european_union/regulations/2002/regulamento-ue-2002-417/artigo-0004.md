@@ -4,74 +4,36 @@
 
 a) Para os petroleiros da categoria 1:
 
-- 2003 para os navios entregues em 1973 ou em data anterior,
+— 2003 para os navios entregues em 1980 ou em data anterior,
 
-- 2004 para os navios entregues em 1974 e 1975,
+— 2004 para os navios entregues em 1981,
 
-- 2005 para os navios entregues em 1976 e 1977,
+— 2005 para os navios entregues em 1982 ou em data posterior;
 
-- 2006 para os navios entregues em 1978, 1979 e 1980,
+b) Para os petroleiros das categorias 2 e 3:
 
-- 2007 para os navios entregues em 1981 ou em data ulterior.
+— 2003 para os navios entregues em 1975 ou em data anterior,
 
-b) Para os petroleiros da categoria 2:
+— 2004 para os navios entregues em 1976,
 
-- 2003 para os navios entregues em 1973 ou em data anterior,
+— 2005 para os navios entregues em 1977,
 
-- 2004 para os navios entregues em 1974 e 1975,
+— 2006 para os navios entregues em 1978 e 1979,
 
-- 2005 para os navios entregues em 1976 e 1977,
+— 2007 para os navios entregues em 1980 e 1981,
 
-- 2006 para os navios entregues em 1978 e 1979,
+— 2008 para os navios entregues em 1982,
 
-- 2007 para os navios entregues em 1980 e 1981,
+— 2009 para os navios entregues em 1983,
 
-- 2008 para os navios entregues em 1982,
+— 2010 para os navios entregues em 1984 ou em data posterior.
 
-- 2009 para os navios entregues em 1983,
+2. Sem prejuízo da alínea a) do n.º 1, os petroleiros das categorias 2 ou 3, equipados apenas com fundos duplos ou de forros duplos não utilizados para o transporte de petróleo e que se estendam por todo o comprimento da cisterna de carga, ou que disponham de espaços de casco duplo não utilizados para o transporte de petróleo e que se estendam por todo o comprimento da cisterna de carga, mas que não satisfaçam as condições que dispensam da aplicação da alínea c) do n.º 1 da regra 13G revista do anexo I da Convenção MARPOL 73/78, podem continuar a operar após a data referida na alínea a) do n.º 1, desde que não seja ultrapassada, em 2015, a data do aniversário da entrega do navio ou o dia, calculado a partir da data da sua entrega, em que o navio atinja os 25 anos de idade, consoante a data que ocorrer primeiro.
 
-- 2010 para os navios entregues em 1984,
+3. Nenhum navio petroleiro que transporte petróleos ou fracções petrolíferas pesados, independentemente do seu pavilhão, pode ser autorizado a demandar os portos ou os terminais no mar sob a jurisdição de um Estado-Membro, a abandandoná-los ou a fundear em zonas sob a jurisdição de um Estado-Membro, excepto se for de casco duplo.
 
-- 2011 para os navios entregues em 1985,
+4. Os petroleiros utilizados exclusivamente nos portos e na navegação interior podem ser dispensados da obrigação prevista no n.º 3, se estiverem devidamente autorizados nos termos da legislação aplicável em matéria de navegação interior.
 
-- 2012 para os navios entregues em 1986,
+5. Os petroleiros com um porte bruto inferior a 5 000 toneladas devem cumprir o disposto no n.º 3 o mais tardar em 2008, na data de aniversário da sua entrega.
 
-- 2013 para os navios entregues em 1987,
-
-- 2014 para os navios entregues em 1988,
-
-- 2015 para os navios entregues em 1989 ou em data ulterior.
-
-c) Para os petroleiros da categoria 3:
-
-- 2003 para os navios entregues em 1973 ou em data anterior,
-
-- 2004 para os navios entregues em 1974 e 1975,
-
-- 2005 para os navios entregues em 1976 e 1977,
-
-- 2006 para os navios entregues em 1978 e 1979,
-
-- 2007 para os navios entregues em 1980 e 1981,
-
-- 2008 para os navios entregues em 1982,
-
-- 2009 para os navios entregues em 1983,
-
-- 2010 para os navios entregues em 1984,
-
-- 2011 para os navios entregues em 1985,
-
-- 2012 para os navios entregues em 1986,
-
-- 2013 para os navios entregues em 1987,
-
-- 2014 para os navios entregues em 1988,
-
-- 2015 para os navios entregues em 1989 ou em data ulterior.
-
-2. Os petroleiros da categoria 1 com idade igual ou superior a 25 anos, contados a partir da respectiva data de entrega, devem obedecer a uma das seguintes disposições:
-
-a) Estar providos de tanques laterais ou de espaços do duplo fundo não utilizados para o transporte de hidrocarbonetos e que satisfaçam as prescrições de largura e altura da Regra 13E(4) do anexo I da MARPOL 73/78, cubram pelo menos 30 % do Lt em todo o calado do navio, de ambos os lados, ou pelo menos 30 % da zona de fundo projectada dentro do comprimento Lt, sendo a definição Lt a dada no ponto 2 das regra 13E da MARPOL 73/78; ou
-
-b) Operar com carga hidrostaticamente equilibrada, tendo em conta as directrizes definidas pela Resolução MEPC 64(36) da OMI.
+6. Até 21 de Outubro de 2005 e quando as condições do gelo exigirem a utilização de navios reforçados para navegar no gelo, os Estados-Membros podem autorizar os petroleiros de casco simples, reforçados para navegar no gelo e com fundos duplos não utilizados para o transporte de petróleo, que se estendam por todo o comprimento da cisterna de carga e que transportem petróleos e fracções petrolíferas pesadas, a demandar ou abandonar os portos ou a fundearem numa zona sob a sua jurisdição, desde que os petróleos e fracções petrolíferas pesados apenas sejam transportados nos tanques centrais do petroleiro.
