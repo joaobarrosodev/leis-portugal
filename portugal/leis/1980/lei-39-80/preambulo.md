@@ -1,0 +1,19 @@
+Reconhecendo as históricas aspirações autonomistas do povo açoriano que, há mais de um século, iniciou a luta pela conquista do direito à livre administração dos Açores pelos açorianos;
+
+Honrando a memória dos primeiros autonomistas que afirmaram a identidade açoriana e a unidade do seu povo e homenageando o ingente combate de todos quantos, sucedendo-lhes no tempo, mantiveram e mantêm vivo o ideal autonomista;
+
+Afirmando-se herdeiros daqueles que historicamente resistiram ao isolamento e ao abandono, às intempéries e a outros cataclismos da natureza, aos ciclos de escassez material e às mais variadas contrariedades, forjando assim um singular e orgulhoso portuguesismo a que ousaram nomear de açorianidade;
+
+Partilhando com os demais portugueses a vitória e a instauração da democracia que consagrou o reconhecimento constitucional da autonomia política e legislativa açoriana;
+
+Proclamando que a autonomia expressa a identidade açoriana, o livre exercício do seu auto-governo e a promoção do bem-estar do seu povo;
+
+Exercitando uma prerrogativa constitucional exclusiva, o povo açoriano, através dos seus legítimos representantes, apresentou à Assembleia da República um projecto de estatuto, que foi debatido e votado, tendo dado origem ao presente Estatuto Político-Administrativo da Região Autónoma dos Açores.
+
+A Assembleia da República decreta, nos termos da alínea b) do artigo 164.º, do n.º 2 do artigo 169.º e do n.º 1 do artigo 228.º da Constituição, precedendo proposta da Assembleia Regional dos Açores, nos termos do n.º 1 do artigo 228.º e da alínea c) do n.º 1 do artigo 229.º da Constituição, o seguinte:
+
+> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 403/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/403-2009-490240) Declara a inconstitucionalidade, com força obrigatória geral, das seguintes normas do Estatuto Político-Administrativo da Região Autónoma dos Açores, na redacção que lhe foi conferida pela Lei n.º 2/2009, de 12 de Janeiro: 1 - Da norma constante do artigo 4.º, n.º 4, primeira parte, por violação conjugada do disposto nos artigos 164.º, alínea s), e 11.º, n.º 1, da Constituição da República Portuguesa; 2 - Das normas constantes do artigo 7.º, n.º 1, alíneas i) e j), por violação conjugada do disposto nos artigos 6.º, 7.º, 110.º, n.º 2, 225.º, n.º 3, e 227.º, n.º 1, alínea u), da Constituição da República Portuguesa; 3 - Das normas constantes dos artigos 7.º, n.º 1, alínea o), 47.º, n.º 4, alínea c), 67.º, alínea d), 101.º, n.º 1, alínea n), e 130.º, por violação do disposto no artigo 23.º da Constituição da República Portuguesa; 4 - Da norma constante do artigo 114.º, na parte relativa à dissolução da Assembleia Legislativa, por violação conjugada do disposto nos artigos 133.º, alínea j), e 110.º, n.º 2, da Constituição da República Portuguesa; 5 - Da norma constante do artigo 119.º, n.os 1 a 5, por violação conjugada do disposto nos artigos 110.º, n.º 2, 229.º, n.º 2, e 225.º, n.º 3, da Constituição da República Portuguesa; 6 - Da norma constante do artigo 140.º, n.º 2, por violação conjugada do disposto nos artigos 110.º, n.º 2, e 226.º, n.os 2 e 4, da Constituição da República Portuguesa.
+
+> Nota: [Artigo 4.º, Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681) A expressão «Assembleia Regional» constante da presente lei, na redacção que lhe foi dada pela Lei n.º 9/87, de 26 de Março, é substituída pela expressão «Assembleia Legislativa Regional».
+
+> Nota: [Artigo 4.º, Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494) A expressão «decreto regional», constante da presente Lei é substituída por «decreto legislativo regional».
