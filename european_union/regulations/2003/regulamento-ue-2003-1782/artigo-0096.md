@@ -1,9 +1,26 @@
 ###### Artigo 96.º — Pagamentos complementares
 
-1. No período compreendido entre 2004 e 2007, os Estados-Membros devem efectuar anualmente, nos seus territórios, pagamentos complementares aos produtores, num total equivalente aos montantes globais anuais estabelecidos no n.o 2. Estes pagamentos são efectuados segundo critérios objectivos e de uma forma que garanta a igualdade de tratamento dos produtores e evite distorções de mercado e de concorrência. Além disso, os pagamentos não devem depender das flutuações dos preços de mercado.
+1. No período compreendido entre 2004 e 2007, os Estados-Membros devem efectuar anualmente, nos seus territórios, pagamentos complementares aos produtores, num total equivalente aos montantes globais anuais estabelecidos no n.º 2. Estes pagamentos são efectuados segundo critérios objectivos e de uma forma que garanta a igualdade de tratamento dos produtores e evite distorções de mercado e de concorrência. Além disso, os pagamentos não devem depender das flutuações dos preços de mercado.
 
-Os suplementos de prémio só podem ser concedidos a título de montante suplementar por montante de prémio, como previsto no n.o 2 do artigo 95.o
+Os suplementos de prémio só podem ser concedidos a título de montante suplementar por montante de prémio, como previsto no n.º 2 do artigo 95.º
 
 2. Pagamentos complementares: montantes globais expressos em milhões de euros:
 
->POSIÇÃO NUMA TABELA>
+|  | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0036) |
+| --- | --- | --- | --- |
+| Bélgica | 12,12 | 24,30 | 36,45 |
+| Dinamarca | 16,31 | 32,70 | 49,05 |
+| Alemanha | 101,99 | 204,53 | 306,79 |
+| Grécia | 2,31 | 4,63 | 6,94 |
+| Espanha | 20,38 | 40,86 | 61,29 |
+| França | 88,70 | 177,89 | 266,84 |
+| Irlanda | 19,20 | 38,50 | 57,76 |
+| Itália | 36,34 | 72,89 | 109,33 |
+| Luxemburgo | 0,98 | 1,97 | 2,96 |
+| Países Baixos | 40,53 | 81,29 | 121,93 |
+| Áustria | 10,06 | 20,18 | 30,27 |
+| Portugal | 6,85 | 13,74 | 20,62 |
+| Finlândia | 8,81 | 17,66 | 26,49 |
+| Suécia | 12,09 | 24,24 | 36,37 |
+| Reino Unido | 53,40 | 107,09 | 160,64 |
+| (^1^)E, em caso de aplicação do artigo 70.º, anos civis seguintes. |  |  |  |

@@ -2,16 +2,16 @@
 
 1. No período compreendido entre 2004 e 2007, os produtores de leite podem beneficiar de um prémio aos produtos lácteos. O prémio é concedido por ano civil, por exploração e por tonelada da quantidade de referência individual elegível para o prémio e disponível na exploração.
 
-2. Sem prejuízo do n.o 3 e das reduções resultantes da aplicação do n.o 4, a quantidade de referência individual de leite disponível na exploração em 31 de Março do ano civil em questão, expressa em toneladas, é multiplicada por:
+2. Sem prejuízo do n.º 3 e das reduções resultantes da aplicação do n.º 4, a quantidade de referência individual de leite disponível na exploração em 31 de Março do ano civil em questão, expressa em toneladas, é multiplicada por:
 
-- 8,15 euros por tonelada, para o ano civil de 2004,
+— 8,15 euros por tonelada, para o ano civil de 2004,
 
-- 16,31 euros por tonelada, para o ano civil de 2005,
+— 16,31 euros por tonelada, para o ano civil de 2005,
 
-- 24,49 euros por tonelada, para os anos civis de 2006 e 2007, e
+— 24,49 euros por tonelada, para os anos civis de 2006 e 2007, e
 
-em caso de aplicação do artigo 70.o, para os anos civis seguintes.
+em caso de aplicação do artigo 70.º, para os anos civis seguintes.
 
-3. As quantidades de referência individuais que tenham sido objecto de cessão temporária, nos termos do artigo 6.o do Regulamento (CEE) n.o 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos(32), ou do artigo 16.o do Regulamento (CE) n.o 1788/2003 do Conselho, de 29 de Setembro de 2003, que institui uma imposição no sector do leite e dos productos lácteos(33), em 31 de Março do ano civil em questão são consideradas disponíveis na exploração do cessionário para esse ano civil.
+3. As quantidades de referência individuais que tenham sido objecto de cessão temporária, nos termos do artigo 6.º do Regulamento (CEE) n.º 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos ([^32^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0034)), ou do artigo 16.º do Regulamento (CE) n.º 1788/2003 do Conselho, de 29 de Setembro de 2003, que institui uma imposição no sector do leite e dos productos lácteos ([^33^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0035)), em 31 de Março do ano civil em questão são consideradas disponíveis na exploração do cessionário para esse ano civil.
 
-4. Para efeitos do n.o 2, sempre que, em 31 de Março de um dado ano civil, a soma da totalidade das quantidades de referência individuais de um Estado-Membro for superior à soma das quantidades totais correspondentes desse Estado-Membro fixadas no Anexo I do Regulamento (CEE) n.o 3950/92, para o período de 12 meses de 1999/2000, o Estado-Membro em questão deve, com base em critérios objectivos, tomar as medidas necessárias para, nesse sentido, reduzir o montante total das quantidades individuais de referência elegíveis para o prémio no seu território.
+4. Para efeitos do n.º 2, sempre que, em 31 de Março de um dado ano civil, a soma da totalidade das quantidades de referência individuais de um Estado-Membro for superior à soma das quantidades totais correspondentes desse Estado-Membro fixadas no Anexo I do Regulamento (CEE) n.º 3950/92, para o período de 12 meses de 1999/2000, o Estado-Membro em questão deve, com base em critérios objectivos, tomar as medidas necessárias para, nesse sentido, reduzir o montante total das quantidades individuais de referência elegíveis para o prémio no seu território.

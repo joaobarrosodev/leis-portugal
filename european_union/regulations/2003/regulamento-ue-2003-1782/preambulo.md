@@ -1,28 +1,68 @@
-**Regulamento (CE) n.° 1782/2003 do Conselho, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores e altera os Regulamentos (CEE) n.° 2019/93, (CE) n.° 1452/2001, (CE) n.° 1453/2001, (CE) n.° 1454/2001, (CE) n.° 1868/94, (CE) n.° 1251/1999, (CE) n.° 1254/1999, (CE) n.° 1673/2000, (CEE) n.° 2358/71, e (CE) n.° 2529/2001** *Jornal Oficial nº L 270 de 21/10/2003 p. 0001 - 0069*
-
-Regulamento (CE) n.o 1782/2003 do Conselho
-
 de 29 de Setembro de 2003
 
-que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores e altera os Regulamentos (CEE) n.o 2019/93, (CE) n.o 1452/2001, (CE) n.o 1453/2001, (CE) n.o 1454/2001, (CE) n.o 1868/94, (CE) n.o 1251/1999, (CE) n.o 1254/1999, (CE) n.o 1673/2000, (CEE) n.o 2358/71, e (CE) n.o 2529/2001
+que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores e altera os Regulamentos (CEE) n.º 2019/93, (CE) n.º 1452/2001, (CE) n.º 1453/2001, (CE) n.º 1454/2001, (CE) n.º 1868/94, (CE) n.º 1251/1999, (CE) n.º 1254/1999, (CE) n.º 1673/2000, (CEE) n.º 2358/71, e (CE) n.º 2529/2001
 
-SUMÁRIO
-
->POSIÇÃO NUMA TABELA>
+| SUMÁRIO |  |
+| --- | --- |
+| TÍTULO I | ÂMBITO DE APLICAÇÃO E DEFINIÇÕES |
+| TÍTULO II | DISPOSIÇÕES GERAIS |
+| Capítulo 1 | Condicionalidade |
+| Capítulo 2 | Modulação e disciplina financeira |
+| Capítulo 3 | Sistema de aconselhamento agrícola |
+| Capítulo 4 | Sistema integrado de gestão e de controlo |
+| Capítulo 5 | Outras disposições gerais |
+| TÍTULO III | REGIME DE PAGAMENTO ÚNICO |
+| Capítulo 1 | Disposições gerais |
+| Capítulo 2 | Determinação do montante |
+| Capítulo 3 | Direitos aos pagamentos |
+| Secção 1 | Direitos aos pagamentos baseados na superfície |
+| Secção 2 | Direitos aos pagamentos sujeitos a condições especiais |
+| Capítulo 4 | Utilização das terras no âmbito do regime de pagamento único |
+| Secção 1 | Utilização das terras |
+| Secção 2 | Direitos por retirada de terras da produção |
+| Capítulo 5 | Implementação regional e facultativa |
+| Secção 1 | Implementação regional |
+| Secção 2 | Implementação parcial |
+| Secção 3 | Exclusões facultativas |
+| Secção 4 | Transição facultativa |
+| TÍTULO IV | OUTROS REGIMES DE AJUDA |
+| Capítulo 1 | Prémio específico à qualidade para o trigo duro |
+| Capítulo 2 | Prémio às proteaginosas |
+| Capítulo 3 | Pagamento específico para o arroz |
+| Capítulo 4 | Pagamento por superfície para os frutos de cascarija |
+| Capítulo 5 | Ajuda às culturas energéticas |
+| Capítulo 6 | Ajuda à batata para fécula |
+| Capítulo 7 | Prémio aos produtos lácteos e pagamentos complementares |
+| Capítulo 8 | Ajuda regional específica para as culturas arvenses |
+| Capítulo 9 | Ajuda às sementes |
+| Capítulo 10 | Pagamento por superfície para as culturas arvenses |
+| Capítulo 11 | Prémios aos ovinos e caprinos |
+| Capítulo 12 | Pagamentos para a carne de bovino |
+| Capítulo 13 | Ajuda às leguminosas para grão |
+| TÍTULO V | DISPOSIÇÕES TRANSITÓRIAS E FINAIS |
+| ANEXO I | Lista dos regimes de apoio que preenchem os critériosestabelecidos no artigo 1.º |
+| ANEXO II | Limites máximos nacionais referidos no n.º 2 doartigo 12.º |
+| ANEXO III | Requisitos legais de gestão referidos nos artigos 3.ºe 4.º |
+| ANEXO IV | Boas condições agrícolas e ambientais referidas noartigo 5.º |
+| ANEXO V | Regimes de apoio compatíveis referidos no artigo26.º |
+| ANEXO VI | Lista dos pagamentos directos relacionados com opagamento único referido no artigo 33.º |
+| ANEXO VII | Cálculo do montante de referência referido no artigo37.º |
+| ANEXO VIII | Limites máximos nacionais referidos no artigo 41.º |
+| ANEXO IX | Lista das culturas arvenses referida no artigo 66.º |
+| ANEXO X | Zonas tradicionais de produção de trigo duro referidasno artigo 74.º |
+| ANEXO XI | Lista das espécies de sementes referida no artigo99.º |
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os artigos 36.o e 37.o e o n.o 2 do artigo 299.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os artigos 36.º e 37.º e o n.º 2 do artigo 299.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu(1),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0003)),
 
 (1) Devem ser estabelecidas condições comuns para os pagamentos directos efectuados a título dos diversos regimes de apoio ao rendimento no âmbito da política agrícola comum.
 
@@ -32,7 +72,7 @@ Considerando o seguinte:
 
 (4) Uma vez que as pastagens permanentes têm um efeito ambiental positivo, é conveniente adoptar medidas que incentivem a manutenção das pastagens permanentes existentes a fim de evitar a sua conversão maciça em terras aráveis.
 
-(5) A fim de se conseguir um melhor equilíbrio entre os instrumentos de política agrícola destinados a promover uma agricultura sustentável e os que visam fomentar o desenvolvimento rural, deve ser instituído, à escala comunitária e com carácter obrigatório, um sistema de redução progressiva dos pagamentos directos no período de 2005 a 2012. Todos os pagamentos directos, para além de determinados montantes, devem ser reduzidos anualmente numa certa percentagem. As poupanças daí resultantes devem ser utilizadas para financiar medidas de desenvolvimento rural e repartidas pelos Estados-Membros de acordo com critérios objectivos a definir. Todavia, é conveniente estabelecer que uma determinada percentagem desses montantes permaneça nos Estados-Membros onde foram gerados. Até 2005, os Estados-Membros podem continuar a aplicar a modulação prevista, a título facultativo, no Regulamento (CE) n.o 1259/1999 do Conselho, de 17 de Maio de 1999, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum(4).
+(5) A fim de se conseguir um melhor equilíbrio entre os instrumentos de política agrícola destinados a promover uma agricultura sustentável e os que visam fomentar o desenvolvimento rural, deve ser instituído, à escala comunitária e com carácter obrigatório, um sistema de redução progressiva dos pagamentos directos no período de 2005 a 2012. Todos os pagamentos directos, para além de determinados montantes, devem ser reduzidos anualmente numa certa percentagem. As poupanças daí resultantes devem ser utilizadas para financiar medidas de desenvolvimento rural e repartidas pelos Estados-Membros de acordo com critérios objectivos a definir. Todavia, é conveniente estabelecer que uma determinada percentagem desses montantes permaneça nos Estados-Membros onde foram gerados. Até 2005, os Estados-Membros podem continuar a aplicar a modulação prevista, a título facultativo, no Regulamento (CE) n.º 1259/1999 do Conselho, de 17 de Maio de 1999, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum ([^4^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0004)).
 
 (6) A fim de assegurar que as dotações para o financiamento da política agrícola comum [rubrica 1a)] respeitem os limites máximos anuais fixados nas Perspectivas Financeiras, convém prever um mecanismo financeiro para ajustar, se necessário, os pagamentos directos. Deve ser determinado um ajustamento do apoio directo sempre que as previsões apontem para que, em determinado exercício orçamental, vá ser excedida a rubrica 1a), com uma margem de segurança de 300 milhões de euros.
 
@@ -42,9 +82,9 @@ Considerando o seguinte:
 
 (9) A fim de facilitar a introdução do sistema de aconselhamento agrícola, é necessário que os Estados-Membros disponham de um prazo para a sua criação. Os agricultores devem ter poder aderir voluntariamente ao sistema, com prioridade para os que recebam mais do que determinado montante de pagamentos directos por ano. Uma vez que devem servir para aconselhar os agricultores, as informações obtidas durante esta actividade de aconselhamento devem ser consideradas confidenciais, excepto em casos de infracção grave ao direito comunitário ou nacional.
 
-(10) Em conformidade com o artigo 8.o do Regulamento (CE) n.o 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum(5), os Estados-Membros devem tomar as medidas necessárias para se assegurarem da realidade e da regularidade das operações financiadas pelo Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA), secção "Garantia", assim como para prevenir e combater as irregularidades.
+(10) Em conformidade com o artigo 8.º do Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^5^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0005)), os Estados-Membros devem tomar as medidas necessárias para se assegurarem da realidade e da regularidade das operações financiadas pelo Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA), secção «Garantia», assim como para prevenir e combater as irregularidades.
 
-(11) A fim de reforçar a eficácia e a utilidade dos mecanismos de gestão e de controlo, é necessário adaptar o sistema criado pelo Regulamento (CEE) n.o 3508/92 do Conselho, de 27 de Novembro de 1992, que estabelece um sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitários(6), de forma a incluir o regime de pagamento único, os regimes de apoio ao trigo duro, às proteaginosas, às culturas energéticas, ao arroz, à fécula de batata, aos frutos de casca rija, ao leite, às sementes, às leguminosas para grão e as ajudas regionais específicas, bem como o controlo da aplicação das regras relativas à condicionalidade, à modulação e ao sistema de aconselhamento agrícola. É também necessário prever a possibilidade de incluir, numa fase posterior, outros regimes de ajuda.
+(11) A fim de reforçar a eficácia e a utilidade dos mecanismos de gestão e de controlo, é necessário adaptar o sistema criado pelo Regulamento (CEE) n.º 3508/92 do Conselho, de 27 de Novembro de 1992, que estabelece um sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitários ([^6^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0006)), de forma a incluir o regime de pagamento único, os regimes de apoio ao trigo duro, às proteaginosas, às culturas energéticas, ao arroz, à fécula de batata, aos frutos de casca rija, ao leite, às sementes, às leguminosas para grão e as ajudas regionais específicas, bem como o controlo da aplicação das regras relativas à condicionalidade, à modulação e ao sistema de aconselhamento agrícola. É também necessário prever a possibilidade de incluir, numa fase posterior, outros regimes de ajuda.
 
 (12) Para assegurar um controlo efectivo e impedir que vários pedidos de ajuda sejam apresentados a diferentes organismos pagadores de um mesmo Estado-Membro, cada Estado-Membro deve instaurar um sistema único de registo da identidade dos agricultores que apresentem pedidos de ajuda no âmbito do sistema integrado.
 
@@ -58,9 +98,9 @@ Considerando o seguinte:
 
 (17) Num intuito de simplificação, é conveniente autorizar os Estados-Membros a preverem a apresentação de um pedido único para vários regimes de ajudas e a substituírem o pedido anual por um pedido permanente, sujeito apenas a confirmação anual.
 
-(18) Os Estados-Membros devem ter a possibilidade de utilizar os montantes libertados pelas reduções de pagamentos no âmbito da modulação para determinadas medidas adicionais no quadro do apoio ao desenvolvimento rural previsto no Regulamento (CE) n.o 1257/1999, de 17 de Maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural(7).
+(18) Os Estados-Membros devem ter a possibilidade de utilizar os montantes libertados pelas reduções de pagamentos no âmbito da modulação para determinadas medidas adicionais no quadro do apoio ao desenvolvimento rural previsto no Regulamento (CE) n.º 1257/1999, de 17 de Maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural ([^7^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0007)).
 
-(19) Uma vez que não é possível prever os montantes que serão libertados pela condicionalidade com antecedência suficiente para que possam ser utilizados para determinadas medidas adicionais no quadro do apoio ao desenvolvimento rural, é conveniente que, com excepção de determinada percentagem a reter pelo Estado-Membro, esses montantes sejam creditados ao FEOGA, secção "Garantia".
+(19) Uma vez que não é possível prever os montantes que serão libertados pela condicionalidade com antecedência suficiente para que possam ser utilizados para determinadas medidas adicionais no quadro do apoio ao desenvolvimento rural, é conveniente que, com excepção de determinada percentagem a reter pelo Estado-Membro, esses montantes sejam creditados ao FEOGA, secção «Garantia».
 
 (20) Os pagamentos previstos a título dos regimes comunitários de apoio devem ser efectuados pelas autoridades nacionais competentes aos beneficiários na íntegra, sob reserva das reduções referidas no presente regulamento, e em prazos prescritos.
 
@@ -76,9 +116,9 @@ Considerando o seguinte:
 
 (26) Uma vez que os benefícios, em termos de simplificação administrativa, serão tanto maiores quanto maior for o número de sectores incluídos, o regime deverá abranger, numa primeira fase, todos os produtos incluídos no regime das culturas arvenses e ainda as leguminosas para grão, as sementes, a carne de bovino e os ovinos. Devem também ser integrados no regime os pagamentos revistos para o arroz e o trigo duro, bem como o pagamento no sector do leite uma vez a reforma integralmente implementada. Devem ainda ser incluídos no regime os pagamentos para a batata para fécula e as forragens secas, mantendo-se embora pagamentos distintos para a indústria de transformação.
 
-(27) No caso do cânhamo, é conveniente prever medidas específicas para evitar a intromissão de culturas ilícitas nas que podem beneficiar do pagamento único e a consequente perturbação da organização comum de mercado deste produto. Por conseguinte, é necessário prever a concessão de pagamentos por superfície unicamente em relação às superfícies semeadas com variedades de cânhamo que ofereçam certas garantias no que diz respeito ao teor de substâncias psicotrópicas. Devem ser adaptadas em conformidade as referências às medidas específicas previstas no Regulamento (CE) n.o 1673/2000 do Conselho, de 27 de Julho de 2000, que estabelece a organização comum de mercado no sector do linho e do cânhamo destinados à produção de fibras(8).
+(27) No caso do cânhamo, é conveniente prever medidas específicas para evitar a intromissão de culturas ilícitas nas que podem beneficiar do pagamento único e a consequente perturbação da organização comum de mercado deste produto. Por conseguinte, é necessário prever a concessão de pagamentos por superfície unicamente em relação às superfícies semeadas com variedades de cânhamo que ofereçam certas garantias no que diz respeito ao teor de substâncias psicotrópicas. Devem ser adaptadas em conformidade as referências às medidas específicas previstas no Regulamento (CE) n.º 1673/2000 do Conselho, de 27 de Julho de 2000, que estabelece a organização comum de mercado no sector do linho e do cânhamo destinados à produção de fibras ([^8^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0008)).
 
-(28) A fim de que os agricultores sejam livres de escolher o que produzem nas suas terras - incluindo produtos ainda abrangidos pelo apoio não dissociado - reforçando assim a sua orientação para o mercado, o pagamento único não deve ser condicionado à produção de nenhum produto específico. Todavia, por forma a evitar distorções da concorrência, devem ser excluídos alguns produtos da produção em terras elegíveis.
+(28) A fim de que os agricultores sejam livres de escolher o que produzem nas suas terras — incluindo produtos ainda abrangidos pelo apoio não dissociado — reforçando assim a sua orientação para o mercado, o pagamento único não deve ser condicionado à produção de nenhum produto específico. Todavia, por forma a evitar distorções da concorrência, devem ser excluídos alguns produtos da produção em terras elegíveis.
 
 (29) É conveniente que a determinação do montante a que o agricultor deve ter direito a título do novo regime seja feita com base nos montantes que lhe foram concedidos durante um período de referência. A fim de atender a situações específicas, é necessário estabelecer uma reserva nacional. Essa reserva poderá ser também utilizada para facilitar a participação de novos agricultores no regime. O pagamento único deve ser fixado a nível da exploração.
 
@@ -106,22 +146,22 @@ Considerando o seguinte:
 
 (41) Actualmente, o apoio às culturas energéticas consiste na possibilidade de produzir culturas industriais em terras retiradas da produção. As culturas energéticas representam a maior parte da produção não alimentar nas terras retiradas da produção. Deve ser instaurada uma ajuda específica às culturas energéticas com vista a diminuir as emissões de dióxido de carbono. Deve ser estabelecida uma superfície máxima garantida, devendo-se proceder a reduções proporcionais em caso de superação dessa superfície. As disposições adoptadas devem ser revistas após um determinado período, tendo em conta a implementação da iniciativa comunitária no domínio dos biocombustíveis.
 
-(42) A fim de manter a produção de fécula nas zonas de produção tradicionais, e em reconhecimento da importância da cultura da batata no ciclo agronómico, é conveniente prever um pagamento suplementar aos produtores de batata para fécula. Além disso, uma vez que o sistema de pagamento aos produtores de batata para fécula deverá ser parcialmente integrado no regime de pagamento único, é necessário alterar o Regulamento (CE) n.o 1868/94 do Conselho, de 27 de Julho de 1994, que institui um regime de contingentes para a produção de fécula de batata(9).
+(42) A fim de manter a produção de fécula nas zonas de produção tradicionais, e em reconhecimento da importância da cultura da batata no ciclo agronómico, é conveniente prever um pagamento suplementar aos produtores de batata para fécula. Além disso, uma vez que o sistema de pagamento aos produtores de batata para fécula deverá ser parcialmente integrado no regime de pagamento único, é necessário alterar o Regulamento (CE) n.º 1868/94 do Conselho, de 27 de Julho de 1994, que institui um regime de contingentes para a produção de fécula de batata ([^9^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0009)).
 
 (43) A inclusão das culturas arvenses, da carne de bovino e dos ovinos alarga o regime de pagamento único aos prémios pagos nas regiões ultraperiféricas e nas ilhas do Mar Egeu, para maior simplificação e a fim de evitar a manutenção de um quadro jurídico e administrativo para um pequeno número de agricultores daquelas regiões. Todavia, por forma a preservar o papel de um certo tipo de produção nestas regiões da Comunidade, é conveniente prever que os Estados-Membros possam decidir que não têm de incluir esses pagamentos no regime de pagamento único, devendo a mesma possibilidade aplicar-se aos pagamentos suplementares em certas regiões da Suécia e da Finlândia, bem como à ajuda às sementes. Nestes casos, a continuidade dos regimes vigentes implica que o direito à ajuda seja subordinado a determinadas condições, dispondo a Comissão da competência para estabelecer as respectivas regras de execução.
 
 (44) A fim de facilitar a transição entre os regimes vigentes de pagamentos para as culturas arvenses e de prémios à pecuária, por um lado, e o novo regime de pagamento único, por outro, é conveniente prever algumas adaptações dos actuais pagamentos directos nestes sectores.
 
-(45) A actividade agrícola nos Açores encontra-se fortemente dependente da produção de produtos lácteos. Por conseguinte, é aconselhável prorrogar e alargar as medidas previstas no artigo 23.o do Regulamento (CE) n.o 1453/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor dos Açores e da Madeira(10), e, durante um período total de seis campanhas de comercialização a contar da campanha de 1999/2000, derrogar de determinadas disposições da organização comum de mercado no sector do leite e dos produtos lácteos no que respeita à limitação da produção, a fim de atender ao estado de desenvolvimento e às condições de produção locais. Esta medida deverá permitir, durante o seu período de aplicação, prosseguir a reestruturação do sector no arquipélago sem interferir no mercado dos produtos lácteos e sem afectar significativamente o bom funcionamento do regime da imposição aos níveis português e comunitário.
+(45) A actividade agrícola nos Açores encontra-se fortemente dependente da produção de produtos lácteos. Por conseguinte, é aconselhável prorrogar e alargar as medidas previstas no artigo 23.º do Regulamento (CE) n.º 1453/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor dos Açores e da Madeira ([^10^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0010)), e, durante um período total de seis campanhas de comercialização a contar da campanha de 1999/2000, derrogar de determinadas disposições da organização comum de mercado no sector do leite e dos produtos lácteos no que respeita à limitação da produção, a fim de atender ao estado de desenvolvimento e às condições de produção locais. Esta medida deverá permitir, durante o seu período de aplicação, prosseguir a reestruturação do sector no arquipélago sem interferir no mercado dos produtos lácteos e sem afectar significativamente o bom funcionamento do regime da imposição aos níveis português e comunitário.
 
-(46) A aplicação do regime de pagamento único por exploração implicará, na prática, o abandono do programa de reconversão de terras actualmente consagradas às culturas arvenses para a produção animal extensiva em Portugal previsto no Regulamento (CE) n.o 1017/94 do Conselho(11). Por conseguinte, o Regulamento (CE) n.o 1017/94 deve ser revogado aquando da entrada em vigor do regime de pagamento único.
+(46) A aplicação do regime de pagamento único por exploração implicará, na prática, o abandono do programa de reconversão de terras actualmente consagradas às culturas arvenses para a produção animal extensiva em Portugal previsto no Regulamento (CE) n.º 1017/94 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0011)). Por conseguinte, o Regulamento (CE) n.º 1017/94 deve ser revogado aquando da entrada em vigor do regime de pagamento único.
 
-(47) Na sequência das alterações e novas disposições acima referidas, devem ser revogados o Regulamento (CEE) n.o 3508/92 do Conselho, o Regulamento (CE) n.o 1577/96 do Conselho, de 30 de Julho de 1996, que institui uma medida específica a favor de determinadas leguminosas para grão(12), e o Regulamento (CE) n.o 1251/1999 do Conselho, de 17 de Maio de 1999, que institui um sistema de apoio aos produtores de determinadas culturas arvenses(13). O Regulamento (CE) n.o 1259/1999 deve também ser revogado, com excepção de algumas disposições que prevêem regimes específicos temporários e facultativos.
+(47) Na sequência das alterações e novas disposições acima referidas, devem ser revogados o Regulamento (CEE) n.º 3508/92 do Conselho, o Regulamento (CE) n.º 1577/96 do Conselho, de 30 de Julho de 1996, que institui uma medida específica a favor de determinadas leguminosas para grão ([^12^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0012)), e o Regulamento (CE) n.º 1251/1999 do Conselho, de 17 de Maio de 1999, que institui um sistema de apoio aos produtores de determinadas culturas arvenses ([^13^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0013)). O Regulamento (CE) n.º 1259/1999 deve também ser revogado, com excepção de algumas disposições que prevêem regimes específicos temporários e facultativos.
 
-(48) Na prática, perderam o seu significado, pelo que devem ser revogadas, as disposições específicas relativas aos pagamentos directos incluídas no Regulamento (CEE) n.o 2358/71 do Conselho, de 26 de Outubro de 1971, que estabelece a organização comum de mercado no sector das sementes(14), no Regulamento (CEE) n.o 2019/93 do Conselho, de 19 de Julho de 1993, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor das ilhas menores do mar Egeu(15), no Regulamento (CE) n.o 1254/1999 do Conselho, de 17 de Maio de 1999, que estabelece a organização comum de mercado no sector da carne de bovino(16), no Regulamento (CE) n.o 1452/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor dos departamentos franceses ultramarinos(17), no Regulamento (CE) n.o 1453/2001, no Regulamento (CE) n.o 1454/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor das Ilhas Canárias(18), e no Regulamento (CE) n.o 2529/2001 do Conselho, de 19 de Dezembro de 2001, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino(19).
+(48) Na prática, perderam o seu significado, pelo que devem ser revogadas, as disposições específicas relativas aos pagamentos directos incluídas no Regulamento (CEE) n.º 2358/71 do Conselho, de 26 de Outubro de 1971, que estabelece a organização comum de mercado no sector das sementes ([^14^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0014)), no Regulamento (CEE) n.º 2019/93 do Conselho, de 19 de Julho de 1993, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor das ilhas menores do mar Egeu ([^15^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0015)), no Regulamento (CE) n.º 1254/1999 do Conselho, de 17 de Maio de 1999, que estabelece a organização comum de mercado no sector da carne de bovino ([^16^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0016)), no Regulamento (CE) n.º 1452/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor dos departamentos franceses ultramarinos ([^17^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0017)), no Regulamento (CE) n.º 1453/2001, no Regulamento (CE) n.º 1454/2001 do Conselho, de 28 de Junho de 2001, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor das Ilhas Canárias ([^18^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0018)), e no Regulamento (CE) n.º 2529/2001 do Conselho, de 19 de Dezembro de 2001, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino ([^19^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0019)).
 
 (49) Aquando da entrada em vigor do presente regulamento, a Comunidade é constituída por 15 Estados-Membros. Atendendo a que, de acordo com o Tratado de Adesão de 2003, a adesão dos novos Estados-Membros terá lugar em 1 de Maio de 2004, o presente regulamento deverá ser adaptado, à data da adesão, de acordo com os procedimentos previstos naquele Tratado, de modo a torná-lo aplicável aos novos Estados-Membros.
 
-(50) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(20),
+(50) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^20^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0020)),
 
 APROVOU O PRESENTE REGULAMENTO:
