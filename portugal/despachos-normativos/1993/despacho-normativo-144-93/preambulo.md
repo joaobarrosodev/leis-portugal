@@ -4,7 +4,9 @@ Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diari
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, constante do anexo III à [Portaria n.º 461/87](https://diariodarepublica.pt/dr/detalhe/portaria/461-1987-421818), de 2 de Junho, um lugar de assessor principal.
+1 - É criado no quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, a que se refere o artigo 16.º do [Decreto-Lei n.º 147/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-1993-300009), de 3 de Maio, um lugar de assessor principal.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 157/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/157-1993-285678), publicado em 1993-08-31.
 
 2 - O lugar referido no número anterior será extinto quando vagar.
 
