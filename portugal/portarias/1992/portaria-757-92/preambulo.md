@@ -18,7 +18,9 @@ b) Direcção-Geral dos Edifícios e Monumentos Nacionais;
 
 c) Direcção-Geral das Instalações e Equipamentos de Saúde;
 
-d) Direcção-Geral dos Equipamentos Educativos;
+d) Departamento de Gestão de Recursos Educativos;
+
+> Alterado pelo/a [Portaria n.º 307/94](https://diariodarepublica.pt/dr/detalhe/portaria/307-1994-262600), publicado em 1994-05-18.
 
 e) Direcção-Geral de Portos;
 
@@ -26,7 +28,9 @@ f) Associação Nacional de Municípios Portugueses;
 
 g) Associação de Industriais da Construção Civil e Obras Públicas do Norte;
 
-h) Associação de Empresas de Construção e Obras Públicas do Sul;
+h) AECOPS - Associação de Empresas de Construção e Obras Públicas.
+
+> Alterado pelo/a [Portaria n.º 307/94](https://diariodarepublica.pt/dr/detalhe/portaria/307-1994-262600), publicado em 1994-05-18.
 
 i) Associação da Indústria, Associação da Construção - Região Autónoma da Madeira;
 
@@ -64,7 +68,9 @@ Direcção-Geral dos Edifícios e Monumentos Nacionais;
 
 Direcção-Geral das Instalações e Equipamentos de Saúde;
 
-Direcção-Geral dos Equipamentos Educativos;
+Departamento de Gestão de Recursos Educativos;
+
+> Alterado pelo/a [Portaria n.º 307/94](https://diariodarepublica.pt/dr/detalhe/portaria/307-1994-262600), publicado em 1994-05-18.
 
 Departamento Central de Planeamento do Ministério do Planeamento e da Administração do Território;
 
