@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos
 
 ### Capítulo I — Designação, duração, sede e fins

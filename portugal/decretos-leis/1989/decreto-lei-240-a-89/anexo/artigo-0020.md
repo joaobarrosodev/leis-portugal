@@ -27,3 +27,5 @@ Cooperativa Árvore.
 3 - No caso de renúncia, impedimento definitivo ou morte da pessoa singular designada nos termos do número anterior, a pessoa colectiva que a havia designado indicará novo representante, o qual, uma vez aprovado pelo conselho de fundadores, por simples maioria, passará a fazer parte deste órgão nos termos do número anterior.
 
 4 - Não poderão ser cooptados como administradores nem os membros por natureza, nem os membros do conselho de fundadores referidos na alínea b) do n.º 1 que o sejam há menos de cinco anos.
+
+> Alterado pelo/a [Decreto-Lei n.º 256/94 - Diário da República n.º 245/1994, Série I-A de 1994-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-1994-626220), em vigor a partir de 1994-10-27

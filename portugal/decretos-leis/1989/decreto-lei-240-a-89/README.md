@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-07-27 | Decreto-Lei n.º 240-A/89 |
+| 1994-10-27 | Decreto-Lei n.º 256/94 |
