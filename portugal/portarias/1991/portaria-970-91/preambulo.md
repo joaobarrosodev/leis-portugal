@@ -12,6 +12,16 @@ Criação
 
 O Instituto Politécnico de Faro, através da sua Escola Superior de Gestão, Hotelaria e Turismo, confere o grau de bacharel em Gestão Hoteleira, ministrando, em consequência, o respectivo curso.
 
+1.º-A
+
+Curso de Gestão Hoteleira
+
+1 - O curso de Gestão Hoteleira poderá ser ministrado em Faro e em Portimão.
+
+2 - À transferência de alunos entre as duas localidades onde a Escola Superior de Gestão, Hotelaria e Turismo de Faro poderá ministrar o curso aplicam-se, com as necessárias adaptações, as regras do regime de transferência.
+
+> Aditado pelo/a [Portaria n.º 971/92](https://diariodarepublica.pt/dr/detalhe/portaria/971-1992-225995), publicado em 1992-10-12.
+
 2.º
 
 Plano de estudos
