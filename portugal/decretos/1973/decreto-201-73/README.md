@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-05-03 | Decreto n.º 201/73 |
+| 1976-04-06 | leis-portugal (ato por identificar) |
