@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-08-08 | Decreto-Lei n.º 327/85 |
+| 2003-01-01 | Lei n.º 32-B/2002 |
