@@ -1,0 +1,13 @@
+Com a reforma da Política Agrícola Comum aprovada no final de 2003, a agricultura europeia encontra-se hoje claramente confrontada, por um lado, com a necessidade de reforçar a sua vertente de sustentabilidade e de preservação do ambiente e, por outro, com uma preocupação acrescida com a qualidade dos produtos alimentares.
+
+Simultaneamente, a nova política de desligamento da maior parte das ajudas directas recomenda que sejam adoptadas medidas, no plano nacional, que forneçam aos agricultores alternativas viáveis de reconversão ou que permitam o robustecimento das suas explorações.
+
+Ora, no âmbito desta reforma, foi atribuído a Portugal um lote excepcional de cerca de 90000 novos direitos ao prémio à vaca aleitante, para, tendo em atenção as vertentes de sustentabilidade, de preservação do ambiente e da melhoria da qualidade, poder contrariar os efeitos negativos do desligamento das ajudas directas e, assim, continuar a incentivar a reconversão para a bovinicultura extensiva e o robustecimento das estruturas existentes.
+
+Neste contexto, em 2004, através do Despacho Normativo n.º 11/2004, de 9 de Fevereiro, publicado no Diário da República, 1.ª série-B, de 3 de Março de 2004, foram disponibilizados 25000 direitos para suprir o défice de direitos dos efectivos autóctones existentes, considerados estes que são como um instrumento essencial para a preservação do património genético nacional e para o desenvolvimento da pecuária extensiva.
+
+Por outro lado, com vista a suprir o défice de direitos de todos os efectivos nacionais já existentes e explorados em regime extensivo - viabilizando as explorações que, mesmo com escassez de direitos, têm vindo a investir no sector das vacas aleitantes e têm vindo a promover a reconversão, efeito para o qual se estima uma necessidade de 65000 direitos, já reservados para incluir num lote a atribuir em 2005 e cujas regras de atribuição serão definidas em diploma próprio.
+
+Por último, com o intuito de possibilitar a reconversão para a bovinicultura extensiva dos produtores nacionais que assim o decidam e possibilitar o aumento do efectivo aleitante nacional, importa providenciar, desde já, a atribuição de todos os direitos actualmente disponíveis na reserva nacional que se destinam a ser utilizados em 2005, sendo para o efeito necessário determinar as respectivas regras de atribuição.
+
+Assim, ao abrigo do artigo 9.º do Regulamento (CE) n.º [1254/99](http://data.europa.eu/eli/reg/1999/1254/oj?locale=pt), do Conselho, de 17 de Maio, e do n.º 8.º do Despacho Normativo n.º 2/2000, de 10 de Janeiro, com a redacção que lhe foi dada pelo Despacho Normativo n.º 7/2004, de 30 de Janeiro, determino o seguinte:
