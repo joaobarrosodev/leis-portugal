@@ -7,3 +7,5 @@ a) Desaparecimento da situação de dependência;
 b) Inexistência da assistência por terceira pessoa;
 
 c) Colocação em estabelecimento de saúde ou de apoio social, nos termos do artigo 30.º
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 265/99 - Diário da República n.º 162/1999, Série I-A de 1999-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1999-357518), em vigor a partir de 1999-08-01
