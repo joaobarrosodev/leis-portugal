@@ -4,6 +4,8 @@
 
 2 - A gestão patrimonial e financeira da CMVM rege-se segundo princípios de direito privado, não lhe sendo aplicável o regime geral da actividade financeira dos fundos e serviços autónomos.
 
-3 - O orçamento da CMVM, que constará do Orçamento do Estado, é elaborado de acordo com o Plano Oficial de Contabilidade, não lhe sendo aplicável o regime da contabilidade pública.
+3 - A contabilidade da CMVM é elaborada de acordo com o Plano Oficial de Contabilidade, não lhe sendo aplicável o regime da contabilidade pública.
 
-4 - A contabilidade da CMVM é elaborada de acordo com o Plano Oficial de Contabilidade, não lhe sendo aplicável o regime da contabilidade pública, devendo, contudo, ser apresentados mapas consolidados, de acordo com o Plano Oficial de Contabilidade Pública, a aprovar pelo Ministro das Finanças.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/2000 - Diário da República n.º 222/2000, Série I-A de 2000-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2000-559629)

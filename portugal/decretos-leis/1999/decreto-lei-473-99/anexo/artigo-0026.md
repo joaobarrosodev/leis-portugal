@@ -2,28 +2,22 @@
 
 1 - Constituem receitas da CMVM, para além de outras que a lei preveja:
 
-a) As taxas devidas pelas entidades gestoras de mercados, de sistemas de liquidação e de sistemas centralizados de valores mobiliários;
+a) O produto das taxas a que se refere o artigo 25.º-A;
 
-b) As taxas devidas pela transmissão de valores mobiliários admitidos à negociação em mercado regulamentado e realizadas fora de mercado regulamentado;
+b) As custas dos processos de contra- ordenação;
 
-c) As taxas devidas por operações sobre valores mobiliários, realizadas em mercados registados ou por entidades gestoras de fundos de investimento;
+c) As receitas provenientes das publicações obrigatórias ou de quaisquer outras publicações efectuadas no respectivo boletim;
 
-d) As taxas devidas pelos serviços de registo, de autorização e de outros serviços a cargo da CMVM, incluindo os serviços inerentes à manutenção do registo dos intermediários financeiros, bolsas de valores e outras entidades gestoras de mercados, entidades gestoras de sistemas de liquidação e de sistemas centralizados de valores mobiliários, instituições de investimento colectivo e outras entidades registadas na CMVM;
+d) O produto da venda ou assinatura do boletim da CMVM e de quaisquer estudos, obras ou outras edições da sua responsabilidade;
 
-e) As custas dos processos de contra-ordenação;
+e) O produto da alienação ou da cedência, a qualquer título, de direitos integrantes do seu património;
 
-f) As receitas provenientes das publicações obrigatórias ou de quaisquer outras publicações efectuadas no respectivo boletim;
+f) As receitas decorrentes de aplicações financeiras dos seus recursos;
 
-g) O produto da venda ou assinatura do boletim da CMVM e de quaisquer estudos, obras ou outras edições da sua responsabilidade;
+g) As comparticipações, os subsídios e os donativos.
 
-h) O produto da alienação ou da cedência, a qualquer título, de direitos integrantes do seu património;
+2 - Os saldos de gerência de cada exercício transitam para o ano seguinte.
 
-i) As receitas decorrentes de aplicações financeiras dos seus recursos;
+3 - É vedado à CMVM contrair empréstimos sob qualquer forma.
 
-j) As comparticipações, os subsídios e os donativos.
-
-2 - As taxas a que se referem as alíneas a), b) e c) do número anterior são fixadas, ouvida a CMVM, por portaria do Ministro das Finanças, em função das operações realizadas, liquidadas ou registadas.
-
-3 - Os saldos de gerência de cada exercício transitam para o ano seguinte.
-
-4 - É vedado à CMVM contrair empréstimos sob qualquer forma.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30

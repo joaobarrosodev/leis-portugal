@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA COMISSÃO DO MERCADO DE VALORES MOBILIÁRIOS
 
 ### Capítulo I — Natureza, regime e sede
@@ -75,6 +77,8 @@
 [Artigo 25.º — Remunerações](anexo/artigo-0025.md)
 
 ### Capítulo IV — Regime financeiro
+
+[Artigo 25.º-A — Taxas](anexo/artigo-0025-a.md)
 
 [Artigo 26.º — Receitas](anexo/artigo-0026.md)
 

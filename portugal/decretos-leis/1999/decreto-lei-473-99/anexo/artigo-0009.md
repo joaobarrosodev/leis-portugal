@@ -26,7 +26,7 @@ l) Arrecadar as receitas;
 
 m) Deliberar sobre a instalação e o encerramento de delegações e outras formas de representação;
 
-n) Aprovar os regulamentos e os outros actos normativos cuja competência a lei atribua à CMVM, incluindo a definição de taxas pela realização de operações e pela prestação de quaisquer serviços, salvo quando a lei atribua essa competência ao Ministro das Finanças;
+n) Aprovar os regulamentos e os outros actos normativos cuja competência a lei atribua à CMVM, incluindo a definição das taxas a que se refere o presente Estatuto, salvo quando a lei atribua essa competência ao Ministro das Finanças;
 
 o) Aprovar recomendações genéricas dirigidas às entidades sujeitas à sua supervisão e pareceres genéricos sobre questões relevantes que lhe sejam colocadas;
 
@@ -37,3 +37,5 @@ q) Determinar a abertura de processo de averiguações preliminares relativas a 
 r) Praticar os demais actos de supervisão da CMVM definidos na lei;
 
 s) Deliberar sobre quaisquer outras matérias que sejam atribuídas por lei à CMVM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30
