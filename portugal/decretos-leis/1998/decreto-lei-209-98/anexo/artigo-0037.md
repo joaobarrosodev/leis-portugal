@@ -18,4 +18,10 @@ d) Apresentem certificado escolar comprovativo da frequência, no mínimo, do 7.
 
 5 - Para efeitos do disposto no número anterior devem as licenças de condução ser apreendidas pelo agente de autoridade que presenciar a prática da infracção e remetidas à Direcção-Geral de Viação, com emissão de guia de substituição válida pelo período máximo de 60 dias.
 
-6 - Os titulares das licenças referidas no presente artigo podem, quando perfizerem 16 anos, requerer, nos termos do n.º 1 do artigo 30.º, exame para obtenção de licença de condução, sendo dispensada a propositura por escola de condução.
+6 - Nos 60 dias subsequentes à caducidade referida no n.º 3, podem os titulares de licença especial de condução caducada requerer, na câmara municipal da área da sua residência, emissão de licença de condução de ciclomotores com dispensa de exame.
+
+7 - O requerimento a que se refere o número anterior deve ser instruído com a licença especial de condução caducada e os documentos a que se referem as alíneas a) e b) do n.º 2 do artigo 24.º do presente diploma e o n.º 6 do artigo 126.º do Código da Estrada.
+
+8 - O título caducado deve ser arquivado no respectivo processo dos serviços competentes das câmaras municipais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 570/99 - Diário da República n.º 298/1999, Série I-A de 1999-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/570-1999-661365), em vigor a partir de 1999-12-29
