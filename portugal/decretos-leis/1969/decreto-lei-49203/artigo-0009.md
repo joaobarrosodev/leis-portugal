@@ -1,0 +1,3 @@
+###### Artigo 9.º
+
+O pessoal dos quadros do Estado que for colocado no Gabinete do Plano do Cunene será considerado em comissão de serviço pelo tempo fixado pelo Ministro do Ultramar, podendo as respectivas vagas ser preenchidas interinamente nas categorias e classes respectivas e mantendo, enquanto ela durar, todos os direitos como se permanecessem ao serviço no seu próprio quadro, inclusive às promoções legais e à aposentação. A nomeação deverá ser prèviamente autorizada pelo Ministério de que dependem os funcionários, no caso de estes não pertencerem ao Ministério do Ultramar. Os funcionários regressarão aos seus quadros logo que seja dada por finda a comissão.
