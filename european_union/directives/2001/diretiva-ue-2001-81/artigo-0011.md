@@ -1,0 +1,3 @@
+###### Artigo 11.º — Cooperação com países terceiros
+
+De modo a promover a realização do objectivo estabelecido no artigo 1.o, e sem prejuízo do disposto no artigo 300.o do Tratado, a Comissão e os Estados-Membros, conforme o caso, devem prosseguir a cooperação bilateral e multilateral com países terceiros e organizações internacionais relevantes, tais como a UNECE, a Organização Marítima Internacional e a Organização da Aviação Civil Internacional, inclusivamente através do intercâmbio de informações, no domínio da investigação e desenvolvimento científico e técnico e com o objectivo de melhorar as condições para a facilitação da redução das emissões.
