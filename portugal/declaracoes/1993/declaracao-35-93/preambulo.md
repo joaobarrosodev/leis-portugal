@@ -2,4 +2,6 @@ De harmonia com o disposto na parte final do n.º 2 do artigo 6.º do [Decreto-L
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1993/03/064b00/13031306.pdf)
 
-12.ª Delegação da Direcção-Geral da Contabilidade Pública, 16 de Fevereiro de 1993. - O Director, José Manuel Pereira Mentes.
+12.ª Delegação da Direcção-Geral da Contabilidade Pública, 16 de Fevereiro de 1993. - O Director, José Manuel Pereira Mendes.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 65/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/65-1993-409510), publicado em 1993-03-31.

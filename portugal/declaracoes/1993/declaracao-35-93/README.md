@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-03-17 | Declaração n.º 35/93 |
+| 1993-03-31 | Declaração de Rectificação n.º 65/93 |
