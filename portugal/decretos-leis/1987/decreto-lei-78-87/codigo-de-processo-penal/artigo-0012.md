@@ -1,12 +1,10 @@
-###### Artigo 12.º — (Competência das relações)
+###### Artigo 12.º — Competência das relações
 
 1 - Compete ao plenário das relações, em matéria penal:
 
 a) Conhecer dos conflitos de competência entre secções;
 
-b) Julgar os recursos de decisões proferidas, em 1.ª instância, pelas secções;
-
-c) Exercer as demais atribuições conferidas por lei.
+b) Exercer as demais atribuições conferidas por lei.
 
 2 - Compete às secções criminais das relações, em matéria penal:
 
@@ -23,3 +21,5 @@ e) Julgar os processos judiciais de extradição;
 f) Julgar os processos de revisão e confirmação de sentença penal estrangeira;
 
 g) Exercer as demais atribuições conferidas por lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 387-E/87 - Diário da República n.º 298/1987, 2º Suplemento, Série I de 1987-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-e-1987-670286), em vigor a partir de 1988-01-01

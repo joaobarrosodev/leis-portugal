@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1987-02-17 | leis-portugal (ato por identificar) |
 | 1987-05-16 | Declaração |
+| 1988-01-01 | Decreto-Lei n.º 387-E/87 |

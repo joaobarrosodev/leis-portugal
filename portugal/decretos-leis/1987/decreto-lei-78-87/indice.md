@@ -64,7 +64,7 @@
 
 [Artigo 11.º — (Competência do Supremo Tribunal de Justiça)](codigo-de-processo-penal/artigo-0011.md)
 
-[Artigo 12.º — (Competência das relações)](codigo-de-processo-penal/artigo-0012.md)
+[Artigo 12.º — Competência das relações](codigo-de-processo-penal/artigo-0012.md)
 
 [Artigo 13.º — (Competência do tribunal do júri)](codigo-de-processo-penal/artigo-0013.md)
 
@@ -72,7 +72,7 @@
 
 [Artigo 15.º — (Determinação da pena aplicável)](codigo-de-processo-penal/artigo-0015.md)
 
-[Artigo 16.º — (Competência do tribunal singular)](codigo-de-processo-penal/artigo-0016.md)
+[Artigo 16.º — Competência do tribunal singular](codigo-de-processo-penal/artigo-0016.md)
 
 [Artigo 17.º — (Competência do juiz de instrução)](codigo-de-processo-penal/artigo-0017.md)
 
