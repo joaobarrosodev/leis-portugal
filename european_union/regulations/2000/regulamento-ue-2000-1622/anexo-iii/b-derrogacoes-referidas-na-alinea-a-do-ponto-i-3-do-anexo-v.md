@@ -1,0 +1,3 @@
+### B. Derrogações referidas na alínea a) do ponto I.3 do anexo V e na alínea a) do ponto K.10 do anexo VI do Regulamento (CE) n.º 1493/1999, relativas à constituição do vinho de base destinado à elaboração de vinhos espumantes de qualidade de tipo aromático e de veqprd de tipo aromático
+
+Em derrogação da alínea a) do ponto K.10 do anexo VI, um veqprd do tipo aromático pode ser obtido mediante a utilização, para a constituição do vinho de base, de vinhos provenientes de uvas da casta «Prosecco» colhidas nas regiões determinadas com denominação de origem «Conegliano-Valdobbiadene» e «Montello e Colli Asolani».
