@@ -8,4 +8,4 @@
 
 4 - Os actos administrativos do Governador e dos Secretários-Adjuntos podem ser contenciosamente impugnados pelos interessados, com base em incompetência, usurpação ou desvio de poder, vício de forma ou violação de lei, regulamento ou contrato administrativo.
 
-5 - Compete ao Supremo Tribunal Administrativo julgar os recursos interpostos dos actos definitivos e executórios do Governador e dos Secretários-Adjuntos, a interpor no prazo de 45 dias contados a partir da data da publicação do conhecimento oficial do acto ou da notificação do começo da execução ou do termo do prazo dentro do qual o acto recorrido devia ser praticado.
+> Retificado pelo/a [Declaração de Rectificação n.º 15-L/96 - Diário da República n.º 248/1996, 1º Suplemento, Série I-A de 1996-10-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-l-1996-434611), em vigor a partir de 1996-10-25

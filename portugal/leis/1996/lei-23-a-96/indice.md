@@ -30,6 +30,8 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## ANEXO — Estatuto Orgânico de Macau
 
 ### Capítulo I — Disposições gerais
