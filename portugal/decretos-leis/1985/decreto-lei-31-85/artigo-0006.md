@@ -1,11 +1,11 @@
-###### Artigo 6.º — Outros casos de abandono em favor do Estado
+###### Artigo 6.º — Outros casos de abandono e perda a favor do Estado
 
-1 - Uma vez cumpridas as disposições legais aplicáveis, consideram-se igualmente abandonados em favor do Estado:
+1 - Uma vez cumpridas as disposições legais aplicáveis, consideram-se igualmente abandonados a favor do Estado:
 
-a) Os veículos automóveis cujos proprietários não tenham efectuado o pagamento dos direitos aduaneiros e demais disposições no prazo de 90 dias contados da data da posse do veículo pelo Estado, sem prejuízo de prazo mais curto fixado em lei especial;
+a) Os veículos automóveis apreendidos ou colocados à ordem das alfândegas quando, após decisão da autoridade competente, não forem iniciadas as formalidades relativas à admissão/importação, no prazo de 60 dias seguidos, ou não forem pagos ou garantidos os direitos e demais imposições em dívida no prazo de 10 dias, contados em ambos os casos a partir da respectiva notificação, se dentro do mesmo prazo não for solicitada a sua reexpedição/reexportação;
 
-b) Os veículos apreendidos nos termos do n.º 1 do artigo 43.º do Código da Estrada, decorridos 90 dias sobre a data de apreensão, verificado o condicionalismo referido no n.º 5 do mesmo preceito;
+b) Os veículos automóveis que se encontrem nas situações previstas nos n.os 1 e 4 do artigo 167.º do Código da Estrada.
 
-c) Os veículos removidos por estacionamento abusivo ou por constituírem evidente perigo ou grave perturbação para o trânsito, nos termos do Decreto-Lei n.º 57/76, de 22 de Janeiro, decorridos 90 ou 30 dias, contados da notificação ou do último dos anúncios, conforme os casos, nos termos dos artigos 4.º e 5.º daquele diploma.
+2 - Cumpridas as formalidades legais prévias do abandono ou da perda, a entidade que superintender no processo comunicará o facto à DGPE no prazo máximo de 10 dias, indicando as características do veículo, nos termos do n.º 1 do artigo 2.º
 
-2 - Cumpridas as formalidades legais prévias do abandono, a entidade que superintender no processo ou que tiver determinado a apreensão comunicará o abandono à DGPE no prazo máximo de 5 dias, indicando as características do veículo nos termos do n.º 1 do artigo 2.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/97 - Diário da República n.º 19/1997, Série I-A de 1997-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1997-581223), em vigor a partir de 1997-01-24

@@ -1,3 +1,7 @@
-###### Artigo 15.º — Veículos de matrícula estrangeira
+###### Artigo 15.º — Venda de veículos matriculados
 
-Os tribunais ou entidades que, nos termos do presente diploma, procedam à venda de veículos automóveis de matrícula estrangeira ou que, sendo embora de matrícula nacional, se presuma terem sido introduzidos ilegalmente no País comunicarão tal venda ao director da alfândega que superintenda na área em que a mesma se realize.
+1 - Os veículos portadores de matrícula nacional ou estrangeira, quando destinados a sucata, não podem ser vendidos sem que as chapas das matrículas sejam retiradas e os livretes devolvidos à entidade emissora ou cancelados e juntos ao respectivo processo de venda.
+
+2 - A venda em leilão não dispensa o pagamento dos direitos aduaneiros e das imposições fiscais que se mostrarem devidos, caso sejam declarados para introdução no consumo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/97 - Diário da República n.º 19/1997, Série I-A de 1997-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-1997-581223), em vigor a partir de 1997-01-24
