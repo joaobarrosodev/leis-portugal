@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Regulamento Interno do Hospital de Sobral Cid
+
 ### Capítulo I — O Hospital - definição, objectivos e estrutura
 
 [Artigo 1.º — Definição](regulamento-interno-do-hospital-de-sobral-cid/artigo-0001.md)
