@@ -18,7 +18,7 @@ a) À Direcção-Geral das Florestas, nos casos previstos nas alíneas b) e c), 
 
 b) Às direcções regionais de agricultura, nos casos previstos na alínea a).
 
-5 - Nas situações em que a densidade do arvoredo não atinja os valores mínimos estabelecidos na alínea q) do artigo 1.º, o corte ou arranque de sobreiros ou azinheiras carece apenas de autorização da direcção regional de agricultura competente.
+5 - Nas situações não abrangidas pelo disposto na alínea q) do artigo 1.º ou no artigo 1.º-A, o corte ou arranque de sobreiros e azinheiras carece apenas de autorização da direcção regional de agricultura competente.
 
 6 - Os cortes necessários aos empreendimentos agrícolas a que se refere a alínea b) do n.º 2 do artigo 2.º só podem ser autorizados quando reúnam, cumulativamente, as seguintes condições:
 
@@ -29,3 +29,5 @@ b) Verificar-se uma correcta gestão e um bom estado vegetativo e sanitário da 
 7 - As áreas sujeitas a corte a que se refere o número anterior não podem ser desafectadas do uso agrícola durante 25 anos.
 
 8 - A Direcção-Geral das Florestas e as direcções regionais de agricultura podem, desde que de forma devidamente fundamentada, alterar o critério e a intensidade dos cortes ou arranques ou adiar a sua execução.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2004 - Diário da República n.º 152/2004, Série I-A de 2004-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2004-517471), em vigor a partir de 2004-07-05

@@ -4,6 +4,8 @@
 
 [Artigo 1.º — Definições](artigo-0001.md)
 
+[Artigo 1.º-A — Protecção de pequenos núcleos](artigo-0001-a.md)
+
 [Artigo 2.º — Conversões](artigo-0002.md)
 
 [Artigo 3.º — Corte ou arranque](artigo-0003.md)
@@ -55,3 +57,5 @@
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)

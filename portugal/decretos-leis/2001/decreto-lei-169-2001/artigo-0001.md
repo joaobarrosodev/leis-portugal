@@ -32,7 +32,7 @@ o) Pau batido - tipo de descortiçamento no qual toda a superfície do sobreiro 
 
 p) Pernada - ramificações principais e que se inserem directamente no tronco da árvore;
 
-q) Povoamento de sobreiro, de azinheira ou misto - formação vegetal onde se verifica presença de sobreiros ou azinheiras, associados ou não entre si ou com outras espécies, cuja densidade satisfaz os seguintes valores mínimos:
+q) 'Povoamento de sobreiro, de azinheira ou misto' a formação vegetal com área superior a 0,50 ha e, no caso de estruturas, com largura superior a 20 m, onde se verifica presença de sobreiros ou azinheiras associados ou não entre si ou com outras espécies, cuja densidade satisfaz os seguintes valores mínimos:
 
 i) 50 árvores por hectare, no caso de árvores com altura superior a 1 m, que não atingem 30 cm de perímetro à altura do peito;
 
@@ -47,3 +47,5 @@ r) Talhadia - regime em que a continuidade do povoamento é garantida pelo aprov
 s) Toiça - parte da árvore que permanece agarrada ao solo após o abate;
 
 t) Varas ou polas - rebentos de toiça ou raiz explorados no regime de talhadia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2004 - Diário da República n.º 152/2004, Série I-A de 2004-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2004-517471), em vigor a partir de 2004-07-05
