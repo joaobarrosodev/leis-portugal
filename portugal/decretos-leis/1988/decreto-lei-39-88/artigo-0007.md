@@ -1,0 +1,11 @@
+###### Artigo 7.º
+
+- 1 - Pela classificação de cada videograma será devida uma taxa, de valor a fixar anualmente por portaria conjunta do Ministro das Finanças e do membro do Governo responsável pela área da cultura.
+
+2 - No caso de videogramas classificados como pornográficos, o valor da taxa devida será o que resulte da multiplicação do valor referido no número anterior pelo coeficiente 20 ou pelo coeficiente 8, nos casos previstos no n.º 1 do artigo 4.º
+
+3 - Nos restantes casos que caibam na previsão do n.º 1 do artigo 4.º, o valor da taxa devida será o que resulte da multiplicação do valor referido no n.º 1 pelo coeficiente 0,2.
+
+4 - Os videogramas classificados de qualidade ficam isentos de taxa.
+
+5 - Os pagamentos das taxas referidas nos n.os 1, 2, e 3 e das etiquetas referidas no artigo 5.º é feito na Caixa Geral de Depósitos por meio de guia passada pela DGEDA, constituindo receita do Fundo de Fomento Cultural.
