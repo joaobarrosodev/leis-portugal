@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-08-09 | Decreto Legislativo Regional n.º 22/96/A |
+| 1997-12-17 | Decreto Legislativo Regional n.º 25/97/A |
