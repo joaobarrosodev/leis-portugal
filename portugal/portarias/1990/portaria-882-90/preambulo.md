@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados na freguesia de Aldeia Gavinha, concelho de Alenquer, com uma área total de 822,16 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Aldeia Gavinha, município de Alenquer, com uma área de 692,2630 ha.
+
+> Alterado pelo/a [Portaria n.º 596/97](https://diariodarepublica.pt/dr/detalhe/portaria/596-1997-142972), publicado em 1997-08-05.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 596/97](https://diariodarepublica.pt/dr/detalhe/portaria/596-1997-142972), publicado em 1997-08-05.
 
 2.º Nesta área, até ao dia 31 de Maio de 2003, é concessionada à Associação de Caçadores da Freguesia de Aldeia Gavinha (registo na Direcção-Geral das Florestas n.º 3.630.90) a exploração de uma zona de caça associativa (processo n.º 366 da Direcção-Geral das Florestas).
 
@@ -28,4 +34,4 @@ Assinada em 27 de Agosto de 1990.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/09/21900/39103910.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/179b00/40674068.pdf)
