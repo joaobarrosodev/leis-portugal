@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1970-06-01 | Decreto-Lei n.º 237/70 |
 | 1971-01-01 | Decreto-Lei n.º 653/70 |
 | 1972-01-01 | Decreto-Lei n.º 542/71 |
+| 1974-01-05 | Decreto-Lei n.º 718/73 |
