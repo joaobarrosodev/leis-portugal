@@ -12,4 +12,6 @@ c) Delegações aduaneiras;
 
 d) Postos fiscais.
 
-3 - Na definição das regiões aduaneiras atender-se-á, em princípio, às circunstâncias aduaneiras existentes, podendo, no entanto, aquelas vir a ser modificadas em função do que vier a ser legalmente definido relativamente às regiões Plano.
+3 - Na definição das regiões aduaneiras atender-se-á, em princípio, as circunscrições aduaneiras existentes, podendo, no entanto, aquelas vir a ser modificadas em função do que vier a ser legalmente definido relativamente às regiões Plano.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

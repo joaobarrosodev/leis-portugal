@@ -10,7 +10,7 @@ Compete aos directores de serviços:
 
 4) Promover a preparação dos planos de acção anuais das respectivas direcções de serviços, de harmonia com os objectivos superiormente fixados, acompanhando e avaliando a sua execução, e superintender na elaboração de um relatório anual que sintetize a actividade desenvolvida pelos serviços a seu cargo;
 
-5) Pronunciar-se sobre todos os assuntos que caibam na esfera da competência das respectivas disposições de serviços e despachar aqueles que, pela sua natureza, disposição da lei ou delegação, não devam ser submetidos a despacho superior;
+5) Pronunciar-se sobre todos os assuntos que caibam na esfera da competência das respectivas direcções de serviços e despachar aqueles que, pela sua natureza, disposição da lei ou delegação, não devam ser submetidos a despacho superior;
 
 6) Colaborar na articulação funcional das direcções de serviços;
 
@@ -19,3 +19,5 @@ Compete aos directores de serviços:
 8) Mandar passar as certidões que forem requeridas nos termos legais, mediante despacho permissivo do Ministro de Estado e das Finanças e do Plano ou do director-geral;
 
 9) Desempenhar outras funções que por lei ou determinação superior lhe sejam cometidas.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

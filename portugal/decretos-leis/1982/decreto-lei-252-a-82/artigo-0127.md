@@ -1,6 +1,6 @@
 ###### Artigo 127.º — (Regras gerais de transição)
 
-1 - Sem prejuízo do estabelecido na presente subsecção, para casos especiais a transição do pessoal efectuar-se-á nos termos das regras gerais constantes do presente artigo.
+1 - Sem prejuízo do estabelecido na presente subsecção, para casos especiais, a transição do pessoal efectuar-se-á nos termos das regras gerais constantes do presente artigo.
 
 2 - Os funcionários e agentes que à data da entrada em vigor do presente diploma prestam serviço na DGA transitarão para os novos quadros estruturados nos termos do presente decreto-lei, observado o requisito das habilitações legais, de acordo com as seguintes regras gerais:
 
@@ -16,4 +16,6 @@ c) Para categoria que integre as funções que o funcionário ou agente desempen
 
 5 - A correspondência funcional a que se referem as alíneas b) e c) será determinada por despacho do Ministro de Estado e das Finanças e do Plano e do membro do Governo que tiver a seu cargo a função pública.
 
-6 - A integração a que se refere o n.º 1 do presente artigo far-se-á sem prejuízo do disposto na alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 140/81, de 30 de Maio.
+6 - A integração a que se refere o n.º 2 do presente artigo far-se-á sem prejuízo do disposto na alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 140/81, de 30 de Maio.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

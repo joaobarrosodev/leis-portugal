@@ -2,7 +2,7 @@
 
 Compete aos secretários aduaneiros:
 
-1) A legalização dos títulos de propriedades;
+1) A legalização dos títulos de propriedade;
 
 2) A conferência do pedido dos bilhetes de despacho com os respectivos títulos de propriedade;
 
@@ -29,3 +29,5 @@ Compete aos secretários aduaneiros:
 13) Outros serviços de contabilidade, nos termos da lei ou dos regulamentos;
 
 14) Outras tarefas de natureza técnica e administrativa que, na área de competência do respectivo serviço, lhes sejam superiormente determinadas.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

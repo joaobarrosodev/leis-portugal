@@ -10,6 +10,8 @@
 
 5 - A não comparência ao acto da posse no prazo legal importa:
 
-a) A anulação automática da nomeação quando se trate de primeira nomeação da DGA;
+a) A anulação automática da nomeação quando se trate de primeira nomeação na DGA;
 
 b) A impossibilidade de provimento noutros lugares ou cargos da DGA pelo período de 3 anos, a contar da data em que deveria ter ocorrido a posse, nos restantes casos.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

@@ -1,8 +1,8 @@
 ###### Artigo 139.º — (Alargamento de áreas de recrutamento para provimento excepcional)
 
-1 - Às primeiras provas de selecção ou cursos que se realizarem, após executado o estabelecido no artigo anterior, para o preenchimento das vagas de reverificador e de primeiro-verificador e ainda para o provimento dos lugares de técnico verificador principal, secretário aduaneiro principal e técnico auxiliar de verificação principal podem concorrer os funcionários da categoria imediatamente inferior com, pelo menos, 1 ano de efectivo serviço na categoria e que reúnam ainda os seguintes requisitos:
+1 - Às primeiras provas de selecção ou cursos que se realizarem, após executado o estabelecido no artigo anterior, para o preenchimento das vagas de reverificador e de primeiro-verificador superior e ainda para o provimento dos lugares de técnico verificador principal, secretário aduaneiro principal e técnico auxiliar de verificação principal podem concorrer os funcionários da categoria imediatamente inferior com, pelo menos, 1 ano de efectivo serviço na categoria e que reúnam ainda os seguintes requisitos:
 
-a) Para reverificador e primeiro-verificador, os que possuam o mínimo de 6 anos de efectivo serviço, respectivamente na carreira ou na área funcional;
+a) Para reverificador e primeiro-verificador superior, os que possuam o mínimo de 6 anos de efectivo serviço, respectivamente na carreira ou na área funcional;
 
 b) Para técnico verificador principal, os que possuam o mínimo de 6 anos de efectivo serviço, cumulativamente, na carreira actual e nos quadros de pessoal auxiliar técnico-aduaneiro ou técnico-aduaneiro, conforme se trate, respectivamente, de pessoal sempre pertencente à DGA ou oriundo das alfândegas das ex-colónias;
 
@@ -15,3 +15,5 @@ d) Para técnico auxiliar de verificação principal os que possuam o mínimo de
 a) Para chefe de repartição, os chefes de secção e os funcionários aduaneiros diplomados com curso superior e com o mínimo de 3 anos de efectivo serviço nas alfândegas;
 
 b) Para chefe de secção, os secretários aduaneiros principais com o mínimo de 10 anos de bom e efectivo serviço nas alfândegas.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

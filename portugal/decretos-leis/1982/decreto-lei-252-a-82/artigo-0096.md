@@ -14,6 +14,8 @@ e) Quando, tratando-se de admissão, os nomeados residirem no continente e forem
 
 2 - O transporte a que os funcionários aduaneiros têm direito nos termos do número anterior efectuar-se-á, quando em transporte público, de acordo com o estabelecido na lei geral.
 
-3 - Em caso de falta de legislação para transportes públicos ou quando a urgência o exigir e assim for superiormente reconhecido, utilizar-se-ão outros meios de transporte, cujo custo será reembolsado mediante apresentação do documento de despesa respectivo.
+3 - Em caso de falta de ligação para transportes públicos ou quando a urgência o exigir e assim for superiormente reconhecido, utilizar-se-ão outros meios de transporte, cujo custo será reembolsado mediante apresentação do documento de despesa respectivo.
 
 4 - Se o funcionário utilizar transporte próprio, aplicar-se-á o disposto na lei geral.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

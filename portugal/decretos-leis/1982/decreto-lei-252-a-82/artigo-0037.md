@@ -8,8 +8,10 @@ b) Estudar e, sendo caso disso, dar conhecimento aos serviços das recomendaçõ
 
 c) Centralizar a informação necessária a uma correcta avaliação das mercadorias, promovendo, nomeadamente, a recolha e o tratamento sistemático de documentos inerentes ao despacho aduaneiro e de outros suportes de informação justificativos do valor;
 
-d) Emitir informações e pareceres sobre valor aduaneiro, em especial sobre as questões levantadas pelos serviços regionais e periféricos, que, pela sua complexidade ou necessidade de harmonização, não possam ser resolvidas a esse nível;
+d) Emitir informações e pareceres sobre valor aduaneiro, em especial sobre as questões levantadas pelas alfândegas, que, pela sua complexidade ou necessidade de harmonização, não possam ser resolvidas a esse nível;
 
 e) Elaborar estudos e emitir pareceres sobre as questões antidumping, o imposto sobre o valor acrescentado (IVA) e outros problemas relacionados com a fiscalidade indirecta, no domínio da sua competência;
 
 f) Proceder a investigações e inquéritos para o controle do valor aduaneiro das mercadorias com a colaboração, quando julgada necessária, da Divisão de Investigação e Fiscalização.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

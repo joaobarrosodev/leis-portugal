@@ -2,7 +2,7 @@
 
 São atribuições da Divisão da Nomenclatura e Gestão Pautal:
 
-a) Manter actualizada a Pauta dos Direitos de Importação e as respectivas notas explicativas;
+a) Manter actualizada a Pauta dos Direitos de Importação e as respectivas Notas Explicativas;
 
 b) Estruturar e harmonizar a Pauta dos Direitos de Importação em função da Pauta Exterior Comum da CEE;
 
@@ -17,3 +17,5 @@ f) Proceder ao estudo e compilação dos pareceres sobre classificação pautal 
 g) Estudar as implicações aduaneiras de carácter pautal incidentes sobre os sistemas de contingentação e limitações pautais;
 
 h) Elaborar normas e instruções para os serviços sobre classificação pautal.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

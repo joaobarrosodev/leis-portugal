@@ -12,7 +12,7 @@
 
 Esse período de transferência só poderá exceder o período de 1 ano com a anuência expressa dos serviços e do funcionário transferido.
 
-6 - Os funcionários podem requerer a permuta quando sejam da mesma categoria, que só será concedida se não houver inconveniência para os serviços e que deverá ser sempre devidamente fundamentada.
+6 - Os funcionários podem requerer a permuta quando sejam da mesma categoria, que só será concedida se não houver inconveniência para os serviços, que deverá ser sempre devidamente fundamentada.
 
 7 - Os condicionalismos referidos no n.º 5 não se aplicam nos casos em que a transferência se der por motivos disciplinares.
 
@@ -25,3 +25,5 @@ Esse período de transferência só poderá exceder o período de 1 ano com a an
 a) Os referidos critérios serão elaborados com base em princípios gerais a definir pela Direcção de Serviços de Organização e Recursos Humanos;
 
 b) As escalas de deslocação para cada ano serão elaboradas e publicadas, com a necessária antecedência, no ano anterior.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

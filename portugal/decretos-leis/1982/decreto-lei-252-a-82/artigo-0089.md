@@ -2,7 +2,7 @@
 
 1 - Os concursos para admissão a lugares do quadro serão abertos prioritariamente entre os funcionários da DGA que nela prestem serviço há mais de 1 ano e que possuam as habilitações literárias exigidas para as correspondentes categorias.
 
-2 - Para satisfação daqueles objectivos serão orgapresente diploma, o número de lugares a prover nos termos do número anterior não poderá exceder metade do número de vagas a preencher.
+2 - Sem prejuízo dos casos específicos previstos no presente diploma, o número de lugares a prover nos termos do número anterior não poderá exceder metade do número de vagas a preencher.
 
 3 - A ordenação dos candidatos nos concursos documentais para efeitos de admissão nos lugares do quadro da DGA será feita de acordo com o mais elevado nível de currículo e, em caso de igualdade, observando as condições de preferência a estabelecer nos termos do n.º 3 do artigo 50.º do presente diploma.
 
@@ -20,7 +20,7 @@ d) Maior antiguidade na DGA.
 
 a) A ordem de preferência estabelecida no número anterior, na parte aplicável, no provimento por pessoal da DGA;
 
-b) A ordem de preferência a estabelecer nos termos da parte final do n.º 1 do presente artigo.
+b) A ordem de preferência a estabelecer nos termos da parte final do n.º 3 do presente artigo, nos restantes casos.
 
 6 - Verificando-se igualdade na classificação final ou na graduação prevista, respectivamente, nos n.os 3 e 4 do artigo anterior, será observada a seguinte ordem de preferência:
 
@@ -33,3 +33,5 @@ c) Ter mais idade.
 7 - Nas admissões aos diferentes lugares do quadro terão sempre preferência, em igualdade de circunstâncias, os funcionários da DGA.
 
 8 - As disposições previstas neste artigo não prejudicam outras condições de preferência estabelecidas no presente diploma para casos especiais.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

@@ -12,7 +12,7 @@ c) As oficinas de reprografia.
 
 3 - Incumbe em especial à secção de administração de pessoal:
 
-a) Executar as acções administrativas e o expediente respeitante ao regime estatutário do pessoal, nomeadamente em matéria de recrutamento, selecção, movimentação, provimento disciplinar, assiduidade, benefícios sociais e cessação da relação jurídica de emprego;
+a) Executar as acções administrativas e o expediente respeitante ao regime estatutário do pessoal, nomeadamente em matéria de recrutamento, selecção, movimentação, provimento, disciplina, assiduidade, benefícios sociais e cessação da relação jurídica de emprego;
 
 b) Organizar e manter permanentemente actualizado um registo central biográfico, técnico e disciplinar do pessoal da DGA;
 
@@ -35,3 +35,5 @@ f) Organizar e manter actualizado o cadastro e o inventário do património da D
 g) Propor e tomar as providências necessárias à segurança das instalações e equipamentos e à segurança no trabalho dos funcionários.
 
 5 - Incumbe às oficinas de reprografia a impressão ou reprodução de documentos, a impressão de manuais e de outros elementos destinados à formação e documentação dos funcionários e, em geral, de suportes de informação com interesse para as actividades da DGA.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

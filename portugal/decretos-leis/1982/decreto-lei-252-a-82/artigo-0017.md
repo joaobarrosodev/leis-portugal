@@ -8,6 +8,8 @@ b) Preparar e redigir projectos de diplomas de acordo com as normas técnicas do
 
 c) Intervir em quaisquer sindicâncias, inquéritos ou averiguações, sempre que para a instrução dos respectivos processos se torne indispensável o apoio da divisão;
 
-d) Apoiar o director-geral relativamente aos pareceres judiciais e de contencioso administrativo em que a DGA seja interessada;
+d) Apoiar o director-geral relativamente aos processos judiciais e de contencioso administrativo em que a DGA seja interessada;
 
 e) Manter actualizados os ficheiros de legislação, jurisprudência e doutrina e de outra informação sobre matéria jurídica com interesse para os serviços.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20
