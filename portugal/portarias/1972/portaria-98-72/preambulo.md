@@ -20,6 +20,8 @@ b) Com as dimensões de 34,5 mm x 25,6 mm e denteado de 13,5:
 
 3. Os valores correspondentes da série ordinária actualmente em circulação manterão a sua validade postal até 31 de Dezembro de 1972.
 
-O prazo para troca dos selos sobrantes no 3.º Depósito Central dos CTT termina, conforme estabelecido no n.º 4 da [Portaria n.º 266/71](https://diariodarepublica.pt/dr/detalhe/portaria/266-1971-644570), em 31 de Março de 1973.
+O prazo para troca dos selos sobrantes em poder de quaisquer entidades termina em 31 de Março de 1973, devendo a sua devolução ao 3.º Depósito Central ser efectuada até 30 de Junho seguinte, conforme estabelecido no n.º 4 da [Portaria n.º 266/71](https://diariodarepublica.pt/dr/detalhe/portaria/266-1971-644570), com a redacção da presente portaria.
+
+> Alterado pelo/a [Portaria n.º 416/72](https://diariodarepublica.pt/dr/detalhe/portaria/416-1972-675860), publicado em 1972-07-28.
 
 O Secretário de Estado das Comunicações e Transportes, João Maria Leitão de Oliveira Martins.
