@@ -10,7 +10,9 @@ Manda o Conselho da Revolução, pelo Chefe do Estado-Maior da Força Aérea, o 
 
 a) Mecânico de material terrestre/polícia aérea (MMT/PA);
 
-b) Mecânico de material terrestre/sapador bombeiro (MMT/SB);
+b) Mecânico de material terrestre/operador de sistemas de assistência e socorros (MMT/OPSAS);
+
+> Alterado pelo/a [Portaria n.º 498/82](https://diariodarepublica.pt/dr/detalhe/portaria/498-1982-392450), publicado em 1982-05-15.
 
 2.º A especialidade de praças mecânico de armamento e equipamento, especialidade básica, passa a integrar mais o ramo de mecânico de armamento e equipamento/polícia aérea (MARME/PA).
 
