@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-07-05 | Despacho Normativo n.º 47/85 |
 | 1985-08-31 | Declaração |
+| 1990-05-19 | Despacho Normativo n.º 29/90 |
