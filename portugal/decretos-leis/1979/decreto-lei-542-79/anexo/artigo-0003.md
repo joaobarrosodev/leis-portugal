@@ -2,4 +2,6 @@
 
 1 - As actividades do sistema público de educação pré-escolar realizam-se em jardins-de-infância.
 
-2 - Os jardins-de-infância do sistema público a funcionarem na dependência do Ministério da Educação são designados pelo nome da localidade onde funcionam, salvo nos casos em que, existindo mais do que um na mesma localidade, a cada um deles será atribuído um número.
+2 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 387/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1990-565376), publicado em 1990-12-10.
