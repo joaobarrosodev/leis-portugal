@@ -70,9 +70,9 @@ Art. 5.º São isentos de portagem os veículos automóveis do Estado, do corpo 
 
 Art. 6.º A falta de pagamento da importância das portagens fixadas no presente decreto-lei será punida com multa correspondente a vinte vezes a taxa devida e na sua cobrança aplicar-se-á o disposto no artigo 11.º da [Lei n.º 1955](https://diariodarepublica.pt/dr/detalhe/lei/1955-1937-426104), de 17 de Maio de 1937, não cabendo aos autuantes qualquer participação nas multas cobradas.
 
-Art. 7.º É a Junta Autónoma de Estradas autorizada, mediante despacho do Ministro das Obras Públicas, a contratar ou assalariar, além do quadro, o pessoal necessário para o serviço de portagens, com as categorias e as remunerações que forem fixadas no mesmo despacho, com o acordo do Ministro das Finanças.
+Art. 7.º (Revogado.)
 
-§ único. Ao pessoal referido neste artigo serão fornecidos fardamentos e impermeáveis para o desempenho do serviço que lhe compete, sendo os encargos suportados pelas verbas que forem destinadas à conservação e exploração das obras.
+> Alterado pelo/a [Decreto-Lei n.º 360/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1983-442320), publicado em 1983-09-14.
 
 Art. 8.º No exercício das suas funções os indivíduos empregados nos serviços de cobrança da portagem serão, para todos os efeitos legais, agentes de autoridade, e terão, portanto, competência para o levantamento de autos de notícia sobre as transgressões à referida cobrança e demais normas aplicadas ao trânsito na auto-estrada e na ponte, fazendo aqueles autos fé em juízo até prova em contrário. Nesses autos será dispensada a indicação de testemunhas sempre que as circunstâncias da verificação da infracção não permitam indicá-las.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-05-22 | Decreto-Lei n.º 43705 |
+| 1983-09-19 | Decreto-Lei n.º 360/83 |
