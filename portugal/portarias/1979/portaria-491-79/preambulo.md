@@ -12,6 +12,24 @@ Manda o Governo da República Portuguesa, pelo Ministro da Educação e Investig
 
 2.º O plano de estudos é o fixado pelo artigo 3.º do [Decreto n.º 53/78](https://diariodarepublica.pt/dr/detalhe/decreto/53-1978-294565), de 31 de Maio, sendo a escolaridade semanal a fixada no anexo I a esta portaria.
 
-3.º A tabela de precedências é a constante do anexo II a esta portaria.
+3.º
+
+(Disciplinas de opção)
+
+1 - O elenco de disciplinas de opção será fixado anualmente pelo conselho científico.
+
+2 - O conselho científico fixará o número máximo de alunos a admitir à inscrição nas disciplinas de opção.
+
+3 - O número mínimo de alunos a admitir à inscrição em cada disciplina de opção é de 10, nos termos do n.º 3 do artigo 5.º do [Decreto n.º 53/78](https://diariodarepublica.pt/dr/detalhe/decreto/53-1978-294565), de 31 de Maio.
+
+4 - Exceptuam-se do disposto no n.º 3 os casos em que:
+
+a) O docente assegure a regência da disciplina a título gratuito;
+
+b) O docente assegure a regência da disciplina para além do número máximo de horas de serviço de aulas ou seminários a que é obrigado por lei;
+
+c) Não existindo outro serviço para distribuir ao docente, este complete com a regência da disciplina o número de horas de ensino que por lei deva assegurar.
+
+> Alterado pelo/a [Portaria n.º 817/82](https://diariodarepublica.pt/dr/detalhe/portaria/817-1982-396689), publicado em 1982-08-28.
 
 Ministério da Educação e Investigação Científica, 30 de Julho de 1979. - O Ministro da Educação e Investigação Científica, Luís Francisco Valente de Oliveira.
