@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-10-06 | Declaração de Rectificação n.º 12-A/2000 |
+| 2000-12-30 | Declaração de Rectificação n.º 16-AI/2000 |
