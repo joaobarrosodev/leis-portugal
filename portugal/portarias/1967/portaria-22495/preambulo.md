@@ -8,7 +8,9 @@ Artigo 1.º É instituído na Faculdade de Ciências da Universidade do Porto um
 
 Art. 2.º A importância doada será convertida em certificado de renda perpétua assentado à Faculdade.
 
-Art. 3.º O prémio será atribuído ao aluno distinto da Faculdade de Ciências da Universidade do Porto que obtiver mais elevada classificação na disciplina de Análise Infinitesimal II e que revelar aptidões para a investigação.
+Art. 3.º O prémio será atribuído ao aluno distinto da Faculdade de Ciências da Universidade do Porto que obtiver mais elevada classificação nas disciplinas de Análise Superior I e Análise Superior II e que revelar aptidões para a investigação.
+
+> Alterado pelo/a [Portaria n.º 246/80](https://diariodarepublica.pt/dr/detalhe/portaria/246-1980-473898), publicado em 1980-05-14.
 
 § único. Não havendo alunos nas condições referidas, o prémio será atribuído ao aluno distinto que obtiver mais elevada classificação em outra disciplina das licenciaturas em Matemática, a indicar pelos professores do 1.º grupo da 1.ª secção.
 
