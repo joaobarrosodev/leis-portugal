@@ -1,3 +1,5 @@
 ###### Artigo 59.º — Natureza e âmbito
 
-O Conselho de Ciências e Tecnologia de Defesa (CCTD) é o órgão de natureza consultiva e coordenadora para as actividades de investigação científica e desenvolvimento tecnológico no âmbito do Ministério da Defesa Nacional.
+(Revogado.)
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 40/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1997-661915), publicado em 1997-10-03.
