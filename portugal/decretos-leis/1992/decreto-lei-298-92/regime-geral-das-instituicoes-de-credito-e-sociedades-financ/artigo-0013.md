@@ -1,0 +1,65 @@
+###### Artigo 13.º — Outras definições
+
+Para efeitos do presente diploma, entende-se por:
+
+1.º Filial: pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa-mãe, se encontre numa relação de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa-mãe de que ambas dependem.
+
+2.º Relação de domínio: relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
+
+a) Se verifique alguma das seguintes situações:
+
+I) Deter a pessoa singular ou colectiva em causa a maioria dos direitos de voto;
+
+II) Ser sócio da sociedade e ter o direito de designar ou de destituir mais de metade dos membros do órgão de administração ou do órgão de fiscalização;
+
+III) Poder exercer influência dominante sobre a sociedade, por força de contrato ou de cláusula dos estatutos desta;
+
+IV) Ser sócio da sociedade e controlar por si só, em virtude de acordo concluído com outros sócios desta, a maioria dos direitos de voto;
+
+V) Deter uma participação não inferior a 20% no capital da sociedade, desde que exerça efectivamente sobre esta uma influência dominante ou se encontrem ambas colocadas sob direcção única;
+
+b) Considera-se, para efeitos da aplicação dos números I), II) e IV), que:
+
+I) Aos direitos de voto, de designação ou de destituição do participante equiparam-se os direitos de qualquer outra sociedade dependente do dominante ou que com este se encontre numa relação de grupo, bem como os de qualquer pessoa que actue em nome próprio, mas por conta do dominante ou de qualquer outra das referidas sociedades;
+
+II) Dos direitos indicados no número anterior deduzem-se os direitos relativos às acções detidas por conta de pessoa que não seja o dominante ou outra das referidas sociedades, ou relativos às acções detidas em garantia, desde que, neste último caso, tais direitos sejam exercidos em conformidade com as instruções recebidas, ou a posse das acções seja operação corrente da empresa detentora em matéria de empréstimos e os direitos de voto sejam exercidos no interesse do prestador da garantia;
+
+c) Para efeitos da aplicação dos números I) e IV) da alínea a), deverão ser deduzidos, à totalidade dos direitos de voto correspondentes ao capital da sociedade dependente, os direitos de voto relativos à participação detida por esta sociedade, por uma sua filial ou por uma pessoa em nome próprio mas por conta de qualquer destas sociedades;
+
+3.º Sociedades em relação de grupo: sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respectivas sedes se situarem em Portugal ou no estrangeiro;
+
+4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro país da Comunidade Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a> do Conselho, de 15 de Dezembro de 1989, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
+
+5.º Sucursal: estabelecimento de uma empresa desprovido de personalidade jurídica e que efectue directamente, no todo ou em parte, operações inerentes à actividade da empresa;
+
+6.º Agência: sucursal, no país, de instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de instituição de crédito ou instituição financeira com sede no estrangeiro;
+
+7.º Participação qualificada: a participação, directa ou indirecta, que represente percentagem não inferior a 10% do capital ou dos direitos de voto da instituição participada ou que, por qualquer outro motivo, possibilite influência significativa na gestão, considerando-se como equiparados aos direitos de voto do participante, para efeitos da presente definição:
+
+a) Os detidos por pessoas ou sociedades referidas no n.º 2 do artigo 447.º do Código das Sociedades Comerciais;
+
+b) Os detidos por outras pessoas ou entidades, em nome próprio ou alheio, mas por conta do participante;
+
+c) Os detidos por sociedade dominadas pelo participante;
+
+d) Os detidos por sociedades que se encontrem em relação de grupo com a sociedade participante;
+
+e) Os detidos por terceiro com a qual o participante tenha celebrado acordo que obrigue a adoptar, através do exercício concertado dos respectivos direitos de voto, uma política comum em relação à gestão da sociedade em causa;
+
+f) Os detidos por terceiro, por força de acordo celebrado com o participante ou com uma das sociedades referidas nas alíneas c) e d) e no qual se preveja transferência provisória desses direitos de voto;
+
+g) Os inerentes a acções do participante entregues em garantia, excepto quando o credor detiver esses direitos e declarar a intenção de os exercer, caso em que serão considerados como próprios do credor;
+
+h) Os inerentes a acções de que o participante detenha o usufruto;
+
+i) Os que, por força de acordo, o participante ou uma das outras pessoas ou entidades referidas nas alíneas anteriores tenham o direito de adquirir por sua exclusiva iniciativa;
+
+j) Os inerentes a acções depositadas junto do participante e que este possa exercer como entender na ausência de instruções específicas dos respectivos detentores;
+
+8.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
+
+9.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
+
+10.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
+
+11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos.

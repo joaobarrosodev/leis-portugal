@@ -1,0 +1,3 @@
+###### Artigo 230.º — Decisão judicial por despacho
+
+O juiz pode decidir por despacho quando não considere necessária a audiência de julgamento e o arguido, o Ministério Público ou o Banco de Portugal não se oponham a esta forma de decisão.
