@@ -2,9 +2,9 @@
 
 As taxas do imposto são as seguintes:
 
-a) Automóveis de cilindrada de 1700 cm3 a 2600 cm3 - 40000$00;
+a) Eliminada;
 
-b) Automóveis de cilindrada de mais de 2600 cm3 - 60000$00;
+b) Eliminada;
 
 c) Motociclos de cilindrada de mais de 500 cm3 - 15000$00;
 
@@ -51,5 +51,7 @@ De mais de 50 t:
 1400$00 por tonelada ou fracção;
 
 700$00 por cada 10 H. P. ou fracção.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 209/90 - Diário da República n.º 146/1990, Série I de 1990-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-1990-575356), em vigor a partir de 1990-07-02
 
 > Alterado pelo/a ARTIGO ÚNICO do/a [Decreto-Lei n.º 94/84 - Diário da República n.º 72/1984, Série I de 1984-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1984-661905), em vigor a partir de 1984-03-31
