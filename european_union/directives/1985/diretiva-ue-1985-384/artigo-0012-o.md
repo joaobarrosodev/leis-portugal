@@ -1,0 +1,7 @@
+###### Artigo 12o
+
+Sem prejuízo do disposto no artigo 10, cada Estado-membro reconhecerá, atribuindo-lhes no seu território, no que diz respeito ao acesso às actividades referidas no artigo 1 e ao seu exercício com o título prifissional de arquitecto, o mesmo efeito que aos diplomas, certificados e outros títulos de arquitecto por ele emitidos:
+
+- os certificados concedos aos nacionais dos Estados-membros pelos Estados-membros que, no momento da notificação da presente directiva, têm uma regulamentação do acesso e do exercício das actividades referidas no artigo 1 com o título profissional de arquitecto e que comprovem que o seu títular recebeu a autorização de usar o título profissional de arquitecto antes da aplicação da presente directiva e se dedicou efectivamente, no âmbito dessa regilamentação, às actividades em causa durante pelo menos três anos consecutivos no decurso dos cinco anos anteriores à emissão dos certificados,
+
+- os certificados concedidos nacionais dos Estados-membros pelos Estados-membros que, entre o momento da notificação e o da aplicação da presente directiva, introduzam uma regulamentação do acesso e do exercício das actividades referidas no artigo 1o com o título profissional de arquitecto e que comprovem que o seu titular recebeu a autorização de usar o título profissional de arquitecto no momento da aplicação da presente directiva e se dedicou efectivamente, no âmbito dessa regulamentação, às actividades em causa durante pelo menos três anos consecutivos no decurso dos cinco anos anteriores à emissão dos certificados.
