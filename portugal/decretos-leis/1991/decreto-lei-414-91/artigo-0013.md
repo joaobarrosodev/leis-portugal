@@ -30,6 +30,8 @@ m) O apoio técnico aos profissionais de saúde, serviços ou departamentos;
 
 n) A participação em júris de concursos e de avaliação.
 
+o) A realização de acções de inspecção, quando integrados em estabelecimentos ou serviços que detenham competências fiscalizadoras.
+
 2 - Ao técnico superior de saúde farmacêutico assessor são atribuídas, além de todas as funções do assistente e do assistente principal:
 
 a) A emissão de pareceres técnico-científicos;
@@ -57,3 +59,5 @@ f) A planificação, coordenação, orientação e avaliação das actividades d
 g) A participação na formação profissional complementar dos técnicos superiores de saúde do ramo de farmácia;
 
 h) A coordenação e avaliação dos técnicos superiores de saúde do ramo farmacêutico, integrados na correspondente unidade de acção.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 241/94 - Diário da República n.º 220/1994, Série I-A de 1994-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1994-604441), em vigor a partir de 1994-09-27
