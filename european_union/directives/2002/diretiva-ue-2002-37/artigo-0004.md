@@ -1,0 +1,5 @@
+###### Artigo 4.º
+
+1. Os Estados-Membros reapreciarão as autorizações concedidas a cada produto fitossanitário que contenha etofumesato de forma a garantir o cumprimento das condições aplicáveis ao etofumesato estabelecidas no anexo I da Directiva 91/414/CEE. Se necessário, os Estados-Membros alterarão ou revogarão as autorizações, em conformidade com a Directiva 91/414/CEE, até 1 de Setembro de 2003.
+
+2. Os Estados-Membros reavaliarão cada produto fitossanitário autorizado que contenha etofumesato como única substância activa ou que contenha etofumesato e outras substâncias activas incluídas no anexo I da Directiva 91/414/CEE até 1 de Março de 2003, em conformidade com os princípios uniformes estabelecidos no anexo VI da Directiva 91/414/CEE, com base num processo que satisfaça as exigências do anexo III da mesma. Na sequência dessa avaliação, os Estados-Membros determinarão se o produto satisfaz as condições estabelecidas no n.o 1, alíneas b), c), d) e e), do artigo 4.o da Directiva 91/414/CEE. Se necessário, os Estados-Membros alterarão ou revogarão a autorização respeitante a cada produto fitossanitário até 28 de Fevereiro de 2007.
