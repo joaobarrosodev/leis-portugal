@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-06-28 | Decreto Legislativo Regional n.º 15/85/M |
+| 1992-03-20 | leis-portugal (ato por identificar) |
