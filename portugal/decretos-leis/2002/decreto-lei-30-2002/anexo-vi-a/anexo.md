@@ -32,11 +32,19 @@ HC + NO(índice x) (g/km) (ver nota 2): ...
 
 2.2 - Tipo II:
 
-CO (g/min) (ver nota 2): ...
+CO (g/min) (ver nota 1): ...
 
-HC (g/min) (ver nota 2): ...
+HC (g/min) (ver nota 1): ...
 
-CO (% vol) (ver nota 1): ...
+CO (% vol.) à velocidade normal de marcha lenta sem carga (ver nota 2): ...
+
+Especificar velocidade de marcha lenta sem carga (ver nota 2) (ver nota 3): ...
+
+CO (% vol.) à velocidade normal de marcha lenta sem carga (ver nota 2): ...
+
+Especificar velocidade de marcha lenta sem carga (ver nota 2) (ver nota 3): ...
+
+Temperatura do óleo do motor (ver nota 2) (ver nota 4):
 
 3 - Motor de ignição por compressão:
 
@@ -44,8 +52,14 @@ Variante/versão: ...
 
 Valor corrigido do coeficiente de absorção (m(elevado a -1)): ...
 
-(nota 1) Apenas para os motociclos e triciclos a motor e para os quadriciclos definidos no artigo 2.º
+(nota 1) Apenas para os motociclos e quadriciclos ligeiros definidos no artigo 2.º
 
-(nota 2) Apenas para os motociclos e quadriciclos ligeiros definidos no artigo 2.º
+(nota 2) Apenas para os motociclos e triciclos a motor e para os quadriciclos definidos no artigo 2.º
+
+(nota 3) Referir a tolerância da medição.
+
+(nota 4) Aplicável apenas aos motores a quatro tempos.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 14/2005 - Diário da República n.º 6/2005, Série I-A de 2005-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2005-457048), em vigor a partir de 2005-01-15
 
 > Aditado pelo/a Anexo VI-A do/a [Decreto-Lei n.º 238/2003 - Diário da República n.º 229/2003, Série I-A de 2003-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2003-484390)
