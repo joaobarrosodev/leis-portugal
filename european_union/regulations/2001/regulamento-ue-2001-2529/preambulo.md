@@ -1,32 +1,26 @@
-**Regulamento (CE) n.° 2529/2001 do Conselho, de 19 de Dezembro de 2001, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino** *Jornal Oficial nº L 341 de 22/12/2001 p. 0003 - 0014*
-
-Regulamento (CE) n.o 2529/2001 do Conselho
-
 de 19 de Dezembro de 2001
 
 que estabelece a organização comum de mercado no sector das carnes de ovino e caprino
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 36.o e 37.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 36.º e 37.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu(2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social(3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) As disposições relativas à organização comum de mercado no sector das carnes de ovino e caprino foram estabelecidas em vários regulamentos. Por razões de clareza, esses regulamentos devem ser revogados e substituídos por um novo regulamento. O Regulamento (CEE) n.o 2644/80 do Conselho, de 14 de Outubro de 1980, que estabelece as regras gerais relativas à intervenção no sector das carnes de ovino e caprino(4), o Regulamento (CEE) n.o 3901/89 do Conselho, de 12 de Dezembro de 1989, que estabelece a definição dos borregos engordados para obtenção de carcaças pesadas(5), o Regulamento (CEE) n.o 1323/90 do Conselho, de 14 de Maio de 1990, que institui uma ajuda específica à criação de ovinos e caprinos em determinadas zonas desfavorecidas da Comunidade(6), o Regulamento (CEE) n.o 3493/90 do Conselho, de 27 de Novembro de 1990, que estabelece as regras gerais relativas à concessão do prémio em benefício dos produtores de carne de ovino e caprino(7), o Regulamento (CEE) n.o 338/91 do Conselho, de 5 de Fevereiro de 1991, que determina a qualidade-tipo comunitária de carcaças de ovino frescas ou refrigeradas(8), e o Regulamento (CE) n.o 2467/98 do Conselho, de 3 de Novembro de 1998, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino(9), são substituídos por novas disposições do presente regulamento e devem, pois, ser revogados.
+(1) As disposições relativas à organização comum de mercado no sector das carnes de ovino e caprino foram estabelecidas em vários regulamentos. Por razões de clareza, esses regulamentos devem ser revogados e substituídos por um novo regulamento. O Regulamento (CEE) n.º 2644/80 do Conselho, de 14 de Outubro de 1980, que estabelece as regras gerais relativas à intervenção no sector das carnes de ovino e caprino ([^4^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0004)), o Regulamento (CEE) n.º 3901/89 do Conselho, de 12 de Dezembro de 1989, que estabelece a definição dos borregos engordados para obtenção de carcaças pesadas ([^5^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0005)), o Regulamento (CEE) n.º 1323/90 do Conselho, de 14 de Maio de 1990, que institui uma ajuda específica à criação de ovinos e caprinos em determinadas zonas desfavorecidas da Comunidade ([^6^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0006)), o Regulamento (CEE) n.º 3493/90 do Conselho, de 27 de Novembro de 1990, que estabelece as regras gerais relativas à concessão do prémio em benefício dos produtores de carne de ovino e caprino ([^7^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0007)), o Regulamento (CEE) n.º 338/91 do Conselho, de 5 de Fevereiro de 1991, que determina a qualidade-tipo comunitária de carcaças de ovino frescas ou refrigeradas ([^8^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0008)), e o Regulamento (CE) n.º 2467/98 do Conselho, de 3 de Novembro de 1998, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino ([^9^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0009)), são substituídos por novas disposições do presente regulamento e devem, pois, ser revogados.
 
 (2) A organização comum dos mercados agrícolas pode tomar diversas formas, consoante os produtos.
 
-(3) Para atingir os objectivos estabelecidos no artigo 33.o do Tratado, nomeadamente estabilizar os mercados e assegurar um nível de vida decente à população agrícola em causa, é necessário prever determinadas medidas que permitam facilitar a adaptação da oferta às exigências do mercado. Devem ser previstas medidas respeitantes ao mercado interno que incluam, nomeadamente, um prémio aos produtores de carnes de ovino e de caprino e um regime de armazenagem privada.
+(3) Para atingir os objectivos estabelecidos no artigo 33.º do Tratado, nomeadamente estabilizar os mercados e assegurar um nível de vida decente à população agrícola em causa, é necessário prever determinadas medidas que permitam facilitar a adaptação da oferta às exigências do mercado. Devem ser previstas medidas respeitantes ao mercado interno que incluam, nomeadamente, um prémio aos produtores de carnes de ovino e de caprino e um regime de armazenagem privada.
 
 (4) O montante do prémio a conceder aos produtores deve ter em consideração as diversas especializações dos sistemas de produção na Comunidade. O prémio relativo às cabras deve ser concedido aos produtores em zonas específicas onde a criação de caprinos seja essencialmente orientada para a produção de carne de caprino e onde as técnicas de criação de caprinos e da de ovinos sejam de natureza semelhante.
 
-(5) Deve, também, ser previsto o pagamento de um prémio complementar aos produtores de zonas em que a produção de ovinos e caprinos constitua uma actividade tradicional ou contribua de forma significativa para a economia rural. A concessão do prémio complementar deve limitar-se aos produtores em cujas explorações pelo menos 50 % da superfície utilizada para a agricultura se situe em zonas desfavorecidas, definidas em conformidade com o Regulamento (CE) n.o 1257/1999, de 27 de Maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural e que altera e revoga determinados regulamentos(10).
+(5) Deve, também, ser previsto o pagamento de um prémio complementar aos produtores de zonas em que a produção de ovinos e caprinos constitua uma actividade tradicional ou contribua de forma significativa para a economia rural. A concessão do prémio complementar deve limitar-se aos produtores em cujas explorações pelo menos 50 % da superfície utilizada para a agricultura se situe em zonas desfavorecidas, definidas em conformidade com o Regulamento (CE) n.º 1257/1999, de 27 de Maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural e que altera e revoga determinados regulamentos ([^10^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0010)).
 
 (6) É oportuno, por razões administrativas, que a data de início de pagamento dos prémios coincida com o início do ano orçamental. A fim de alcançar o impacto económico desejado, os prémios devem ser concedidos dentro de certos prazos.
 
@@ -64,12 +58,12 @@ Considerando o seguinte:
 
 (23) O bom funcionamento de um mercado único assente em preços comuns ficaria comprometido com a concessão de certas ajudas. Assim, as disposições do Tratado que regem os auxílios estatais devem ser aplicáveis à carne de ovino e de caprino.
 
-(24) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/486/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(11).
+(24) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/486/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^11^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0011)).
 
-(25) As despesas efectuadas pelos Estados-Membros, em consequência das obrigações resultantes do presente regulamento, enquadram-se no âmbito do Regulamento (CE) n.o 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum(12).
+(25) As despesas efectuadas pelos Estados-Membros, em consequência das obrigações resultantes do presente regulamento, enquadram-se no âmbito do Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^12^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#E0012)).
 
 (26) O impacto ambiental da produção de ovinos e caprinos em determinadas regiões da Comunidade constitui motivo de preocupação. A Comissão deve elaborar um relatório sobre esta matéria com base na experiência adquirida, se necessário acompanhado de propostas.
 
-(27) A transição das disposições do Regulamento (CE) n.o 2467/98 para as previstas no presente regulamento pode dar origem a dificuldades que não são abordadas no presente regulamento. A fim de fazer face a essas dificuldades, a Comissão deve ser autorizada a adoptar medidas de transição. A Comissão deve também ser autorizada a resolver problemas práticos específicos,
+(27) A transição das disposições do Regulamento (CE) n.º 2467/98 para as previstas no presente regulamento pode dar origem a dificuldades que não são abordadas no presente regulamento. A fim de fazer face a essas dificuldades, a Comissão deve ser autorizada a adoptar medidas de transição. A Comissão deve também ser autorizada a resolver problemas práticos específicos,
 
 ADOPTOU O PRESENTE REGULAMENTO:
