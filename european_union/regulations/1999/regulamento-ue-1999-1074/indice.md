@@ -14,13 +14,13 @@
 
 [Artigo 6.º — Realização dos inquéritos](artigo-0006.md)
 
-[Artigo 7.º — Obrigação de informar a Organização](artigo-0007.md)
+[Artigo 7.º — Obrigação de informar o►C1:PT:NOT) Organismo ◄](artigo-0007.md)
 
 [Artigo 8.º — Confidencialidade e protecção de dados](artigo-0008.md)
 
 [Artigo 9.º — Relatório de inquérito e sequência dos inquéritos](artigo-0009.md)
 
-[Artigo 10.º — Transmissão de informações pela Organização](artigo-0010.md)
+[Artigo 10.º — Transmissão de informações pelo►C1:PT:NOT) Organismo ◄](artigo-0010.md)
 
 [Artigo 11.º — Comité de Fiscalização](artigo-0011.md)
 
