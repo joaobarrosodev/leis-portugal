@@ -12,4 +12,8 @@
 
 6 - As auto-estradas ou grandes obras de arte construídas por concessão serão exploradas em regime de portagem.
 
-7 - O regime de concessão da construção, conservação e exploração das auto-estradas ou grandes obras de arte constará de legislação especial.
+7 - O regime de concessão a que se refere o presente artigo pode aplicar-se também a outros troços de itinerários principais ou complementares da rede nacional de estradas.
+
+8 - O regime de concessão da construção, conservação e exploração das auto-estradas ou grandes obras de arte constará de legislação especial.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, 2º Suplemento, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-04-09

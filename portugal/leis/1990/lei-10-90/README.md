@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-03-17 | Lei n.º 10/90 |
+| 2000-04-09 | Lei n.º 3-B/2000 |

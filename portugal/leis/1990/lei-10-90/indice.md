@@ -85,3 +85,5 @@
 [Artigo 34.º — Legislação revogada](artigo-0034.md)
 
 [Artigo 35.º — Regulamentação da lei relativamente às regiões autónomas](artigo-0035.md)
+
+[Assinatura](assinatura.md)
