@@ -8,7 +8,7 @@ b) Possuam qualidades morais e comportamento cívico que se ajustem às caracter
 
 c) Não tenham sido condenados por qualquer crime doloso;
 
-d) Não tenham menos de 20 nem tenham completado 28 anos de idade em 31 de Dezembro do ano de ingresso;
+d) Não tenham menos de 20 nem tenham completado 28 anos de idade em 31 de Dezembro do ano de ingresso, não sendo aplicável o mecanismo de abate à idade cronológica previsto no artigo 47.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Regimes de Contrato e Voluntariado;
 
 e) Tenham, no mínimo, 1,60 m de altura se forem candidatos femininos e 1,65 m se forem candidatos masculinos e tenham robustez física necessária ao serviço da Guarda;
 
@@ -18,16 +18,16 @@ g) Tenham como habilitações literárias mínimas o 9.º ano de escolaridade ou
 
 h) Não estejam abrangidos pelo estatuto de objector de consciência;
 
-i) Tenham cumprido a Lei do Serviço Militar;
+i) Tenham cumprido, no mínimo, dois anos de serviço efectivo militar, e desde que:
 
-j) No caso de terem cumprido ou estarem a cumprir o serviço militar:
-
-i) Tenham sido, ou sejam, praças ou sargentos das Forças Armadas; e
+i) Prestem ou tenham prestado serviço militar em regime de contrato nas categorias de praças ou de sargentos; e
 
 ii) Estejam na 1.ª classe de comportamento militar ou na 2.ª classe sem castigo, tendo sido punidos com pena inferior a 10 dias de detenção, desde que a natureza da(s) falta(s) não colida(m) com as características de 'soldado da lei' definidas no artigo 2.º;
 
-l) Sendo militares em regime de contrato, sejam autorizados a concorrer e a ser admitidos na Guarda pelo respectivo chefe de estado-maior;
+j) Sendo militares em regime de contrato e sem prejuízo do tempo mínimo referido na alínea i), sejam autorizados a concorrer e a ser admitidos na Guarda pelo respectivo chefe do Estado-Maior;
 
-m) Não estejam inibidos do exercício de funções públicas ou interditos para o exercício das funções a que se candidatam.
+l) Não estejam inibidos do exercício de funções públicas ou interditos para o exercício das funções a que se candidatam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2004-270807), em vigor a partir de 2004-06-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 297/98 - Diário da República n.º 224/1998, Série I-A de 1998-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-1998-244949), em vigor a partir de 1998-10-01

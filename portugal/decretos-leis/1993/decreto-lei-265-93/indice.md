@@ -600,13 +600,13 @@
 
 [Artigo 248.º — Articulação do curso de formação de sargentos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0248.md)
 
-[Artigo 249.º — Nomeação para o estágio de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0249.md)
+[Artigo 249.º — Nomeação para o curso de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0249.md)
 
-[Artigo 250.º — Falta de aproveitamento no estágio de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0250.md)
+[Artigo 250.º — Falta de aproveitamento no curso de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0250.md)
 
-[Artigo 251.º — Exclusão do estágio de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0251.md)
+[Artigo 251.º — Exclusão do curso de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0251.md)
 
-[Artigo 252.º — Articulação do estágio de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0252.md)
+[Artigo 252.º — Realização do curso de promoção a sargento-ajudante](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0252.md)
 
 [Artigo 253.º — Nomeação para o curso de promoção a sargento-chefe](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0253.md)
 
