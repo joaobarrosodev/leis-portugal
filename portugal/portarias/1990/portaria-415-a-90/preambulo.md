@@ -28,4 +28,6 @@ O Secretário de Estado da Segurança Social, José Luís Campos Vieira de Castr
 
 Tabela anexa
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/06/12801/00020003.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/06/129b00/30713072.pdf)
+
+> Alterado pelo/a [Portaria n.º 512/91](https://diariodarepublica.pt/dr/detalhe/portaria/512-1991-633554), publicado em 1991-06-06.
