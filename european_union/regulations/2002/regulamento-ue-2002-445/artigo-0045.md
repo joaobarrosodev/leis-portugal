@@ -1,0 +1,7 @@
+###### Artigo 45.º
+
+Se for caso disso, os documentos de programação em matéria de desenvolvimento rural e os documentos únicos de programação do objectivo n.o 2 serão revistos em função de alterações da legislação comunitária.
+
+O n.o 3 do artigo 44.o não se aplicará a essas revisões.
+
+Se a alteração dos documentos de programação em matéria de desenvolvimento rural ou dos documentos únicos de programação do objectivo n.o 2 se limitar a tornar os documentos conformes à nova regulamentação comunitária, essa alteração será transmitida à Comissão para informação.
