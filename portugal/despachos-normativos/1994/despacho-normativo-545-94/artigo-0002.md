@@ -36,6 +36,8 @@ Apoio à certificação e à calibração;
 
 Apoio à implementação de sistemas de gestão pela qualidade total;
 
+Apoio à certificação no domínio do ambiente, ao registo no EMAS e à atribuição do rótulo ecológico a produtos;
+
 f) Regime de Apoio à Utilização do Sistema de Propriedade Industrial;
 
 g) Regime de Apoio à Adesão ao Mercado de Capitais;
@@ -51,3 +53,5 @@ i) Regime de Apoio à Cooperação Interempresas.
 2 - A regulamentação dos regimes de apoio referidos no número anterior será aprovada por despacho do Ministro da Indústria e Energia ou, quando aplicável, por despacho conjunto.
 
 3 - Poderão ser objecto de tratamento específico, nos termos a definir por despacho do Ministro da Indústria e Energia, os projectos desenvolvidos no âmbito de agregados industriais abrangidos por programas estratégicos integrados no quadro da política industrial.
+
+> Alterado pelo/a [Despacho Normativo n.º 24/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-1998-209002), publicado em 1998-04-03.
