@@ -34,21 +34,25 @@ f) Quando os militares considerados deslocados venham a ser transferidos para a 
 
 6.º As Repartições de Oficiais e de Sargentos e Praças deverão enviar à Direcção do Serviço de Administração cópia da ordem de colocação ou de transferência dos militares dos quadros permanentes.
 
-7.º Para efeito do disposto nesta portaria, são considerados como família do militar:
+7. Para efeito do disposto nesta portaria são considerados como família do militar:
+
+> Alterado pelo/a [Portaria n.º 313/77](https://diariodarepublica.pt/dr/detalhe/portaria/313-1977-252994), publicado em 1977-05-30.
 
 A mulher;
 
 Os filhos menores;
 
-As filhas solteiras;
+Outras pessoas que se prove estarem a seu cargo.
 
-Outras pessoas que, estando a seu cargo, confiram direito a abono de família.
+> Alterado pelo/a [Portaria n.º 313/77](https://diariodarepublica.pt/dr/detalhe/portaria/313-1977-252994), publicado em 1977-05-30.
 
 8.º Não terá direito ao subsídio de deslocamento o militar que na guarnição onde for colocado possa ter habitação para si e sua família de conta do Estado, desde que a ocupe com a família.
 
 9.º Os oficiais, sargentos e cabos readmitidos, presentes na metrópole, com encargos de família, devem enviar, através dos respectivos comandos ou chefias, às competentes repartições da Direcção do Serviço de Pessoal uma declaração com a indicação da guarnição onde têm a residência familiar, devendo, por outro lado, qualquer alteração ser comunicada às mesmas entidades, mencionando a guarnição da nova residência familiar e a data da sua transferência.
 
-10.º O subsídio de deslocamento é inacumulável com o abono de ajudas de custo.
+10.º (Revogado.)
+
+> Revogado pelo/a [Portaria n.º 40/76](https://diariodarepublica.pt/dr/detalhe/portaria/40-1976-506999), publicado em 1976-01-29.
 
 11.º Para contagem do ano de manutenção de residência familiar servirá de meio de prova o triplicado do contrato de arrendamento visado pela repartição de finanças ou por outro documento que legalmente o substitua, ou prova de que a casa de residência é propriedade do militar.
 
