@@ -9,3 +9,5 @@
 4. O suprimento judicial só deve ser concedido quando os melhoramentos sejam de utilidade manifesta para o prédio ou para a produção; o proprietário fica, neste caso, com o direito de se substituir ao arrendatário na execução das obras pelo modo e dentro do prazo que forem determinados.
 
 5. É lícito ao proprietário efectuar em prestações anuais, de valor nunca inferior a um terço da renda, o pagamento da indemnização devida; mas, se não renunciar expressamente a este direito, terá de consentir na renovação do contrato pelos anos necessários para o reembolso da respectiva importância.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

@@ -3,3 +3,5 @@
 1. Quando os melhoramentos importem alteração sensível do regime de exploração do prédio ou o arrendatário se não conforme com o acréscimo da renda, tem este a faculdade de denunciar o contrato.
 
 2. A denúncia só produz os seus efeitos no fim do ano agrícola em que as obras se iniciem ou em que o arrendatário tenha conhecimento do aumento da renda.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

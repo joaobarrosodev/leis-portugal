@@ -7,3 +7,5 @@
 3. As cláusulas derrogadoras do disposto no n.º 1 consideram-se não escritas.
 
 4. Para o exercício dos direitos facultados nesse mesmo número deve o arrendatário avisar por escrito o senhorio, a fim de lhe permitir a verificação do prejuízo.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
