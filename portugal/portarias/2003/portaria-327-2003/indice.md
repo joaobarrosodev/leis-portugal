@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO N.º 3.4, «PREVENÇÃO DE RISCOS PROVOCADOS POR AGENTES BIÓTICOS E ABIÓTICOS»
