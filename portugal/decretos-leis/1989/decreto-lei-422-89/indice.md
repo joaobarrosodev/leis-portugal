@@ -42,7 +42,9 @@
 
 [Artigo 18.º — Utilidade pública e utilidade turística](artigo-0018.md)
 
-### Capítulo II — Dos bens afectos às concessões
+### Capítulo III — Dos bens afectos às concessões
+
+> Alterado pelo/a [Declaração - Diário da República n.º 299/1989, 1º Suplemento, Série I de 1989-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-261942), em vigor a partir de 1990-01-01
 
 [Artigo 19.º — Bens do Estado](artigo-0019.md)
 
@@ -367,3 +369,5 @@
 [Artigo 161.º — Aplicação nas regiões autónomas](artigo-0161.md)
 
 [Artigo 162.º — Entrada em vigor](artigo-0162.md)
+
+[Assinatura](assinatura.md)
