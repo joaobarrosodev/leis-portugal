@@ -1,0 +1,3 @@
+###### Artigo 32.º — Montante do subsídio
+
+O subsídio por morte é igual a seis vezes o valor da remuneração de referência calculada nos termos do artigo seguinte.
