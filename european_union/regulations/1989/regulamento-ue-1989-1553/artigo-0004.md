@@ -8,21 +8,21 @@ As operações a que se aplique, nos termos do n.o 2 do artigo 28.o da Directiva
 
 2. A repartição por taxas do IVA será efectuada em relação às categorias adiante enumeradas, na medida em que sejam oneradas de IVA não dedutível:
 
-- consumo final das famílias, incluindo o autoconsumo dos agricultores sujeitos ao regime forfetário e as suas vendas directas ao consumidor final,
+— consumo final das famílias, incluindo o autoconsumo dos agricultores sujeitos ao regime forfetário e as suas vendas directas ao consumidor final,
 
-- consumo intermédio das administrações privadas e das administrações públicas,
+— consumo intermédio das administrações privadas e das administrações públicas,
 
-- consumo intermédio dos outros sectores,
+— consumo intermédio dos outros sectores,
 
-- formação bruta de capital fixo das administrações privadas e das administrações públicas,
+— formação bruta de capital fixo das administrações privadas e das administrações públicas,
 
-- formação bruta de capital fixo dos outros sectores,
+— formação bruta de capital fixo dos outros sectores,
 
-- terrenos contruídos e para construção definidos no n.o 3, alínea b), do artigo 4.o da Directiva 77/388/CEE,
+— terrenos contruídos e para construção definidos no n.o 3, alínea b), do artigo 4.o da Directiva 77/388/CEE,
 
-- operações sobre ouro, com exclusão do destinado a fins industriais,
+— operações sobre ouro, com exclusão do destinado a fins industriais,
 
-efectuadas no território referido no artigo 3.o da Directiva 77/388/CEE para o Estado-membro em causa.
+2. efectuadas no território referido no artigo 3.o da Directiva 77/388/CEE para o Estado-membro em causa.
 
 3. Em relação à repartição do consumo final, o autoconsumo dos agricultores sujeitos ao regime forfetário e as suas vendas directas ao consumidor final serão sujeitos a uma taxa que corresponde à percentagem do IVA cobrado a montante dessas operações.
 

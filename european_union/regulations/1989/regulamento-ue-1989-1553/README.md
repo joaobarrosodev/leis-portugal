@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-06-07 | Regulamento (CEE, Euratom) nº 1553/89 do Conselho, de 29 de Maio de 1989 |
+| 2003-06-05 | leis-portugal (ato por identificar) |
