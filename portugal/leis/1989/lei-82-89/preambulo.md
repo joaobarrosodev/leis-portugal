@@ -12,7 +12,9 @@ A norte, com Pipinhas, Barranco das Taipas, Vale Chão e Bornico;
 
 A sul, com Padrona de Baixo, Monte da Figueira e Almarjões;
 
-A nascente, com Figueirinha, Caldeirão e Ribeira da Corte Brique;
+A nascente, com Figueirinha, Caldeirão e o limite da freguesia de Santa Clara-a-Velha;
+
+> Alterado pelo/a [Lei n.º 29/91](https://diariodarepublica.pt/dr/detalhe/lei/29-1991-662957), publicado em 1991-07-17.
 
 A poente, Geraldo Pais, Giz, Monte Novo Tamanqueira, Tamanqueirinha e Canadá.
 
