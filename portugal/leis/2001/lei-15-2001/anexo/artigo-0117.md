@@ -6,4 +6,6 @@
 
 3 - A falta de exibição pública dos dísticos ou outros elementos comprovativos do pagamento do imposto que seja exigido é punível com coima de (euro) 25 a (euro) 500.
 
-4 - A falta de apresentação ou apresentação fora do prazo legal das declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares é punível com coima de (euro) 50 a (euro) 250 euros.
+4 - A falta de apresentação ou apresentação fora do prazo legal das declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares é punível com coima de (euro) 50 a (euro) 250.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 15/2001 - Diário da República n.º 180/2001, Série I-A de 2001-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2001-522862), em vigor a partir de 2001-07-05

@@ -36,6 +36,8 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## REGIME GERAL DAS INFRACÇÕES TRIBUTÁRIAS
 
 ## Parte I — Princípios gerais
@@ -85,6 +87,8 @@
 [Artigo 20.º — Perda de armas e outros instrumentos](anexo/artigo-0020.md)
 
 [Artigo 21.º — Prescrição, interrupção e suspensão do procedimento criminal](anexo/artigo-0021.md)
+
+[Artigo 22.º — Dispensa e atenuação especial da pena](anexo/artigo-0022.md)
 
 ### Capítulo III — Disposições aplicáveis às contra-ordenações
 
@@ -326,9 +330,15 @@
 
 [Artigo 125.º — Pagamento indevido de rendimentos](anexo/artigo-0125.md)
 
+[Artigo 125.º-A — Pagamento ou colocação à disposição de rendimentos ou ganhos conferidos por ou associados a valor mobiliários](anexo/artigo-0125-a.md)
+
+[Artigo 125.º-B — Inexistência de prova da apresentação da declaração de aquisição e alienação de acções e outros valores mobiliários ou da intervenção de entidades relevantes](anexo/artigo-0125-b.md)
+
 [Artigo 126.º — Transferência para o estrangeiro de rendimentos sujeitos a tributação](anexo/artigo-0126.md)
 
 [Artigo 127.º — Impressão de documentos por tipografias não autorizadas](anexo/artigo-0127.md)
+
+## CÓDIGO DE PROCEDIMENTO E DE PROCESSO TRIBUTÁRIO
 
 ## Título I — Disposições gerais
 
@@ -1079,6 +1089,8 @@
 [Artigo 292.º — Elaboração da conta](anexo-2/artigo-0292.md)
 
 [Artigo 293.º — Revisão da sentença](anexo-2/artigo-0293.md)
+
+## LEI GERAL TRIBUTÁRIA
 
 ## Título I — Da ordem tributária
 
