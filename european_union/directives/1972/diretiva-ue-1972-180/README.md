@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-05-08 | Directiva 72/180/CEE da Comissão, de 14 de Abril de 1972 |
+| 2003-10-15 | leis-portugal (ato por identificar) |
