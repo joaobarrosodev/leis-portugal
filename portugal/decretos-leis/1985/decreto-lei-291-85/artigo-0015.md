@@ -20,4 +20,8 @@ h) Dedução ao rendimento global líquido, para efeitos do imposto complementar
 
 i) Isenção do imposto sobre as sucessões e doações para as transmissões de acções por morte dos sócios, até ao limite de 200000$00 por cada adquirente.
 
+j) Não incidência de contribuição predial sobre o valor das rendas de prédios urbanos que façam parte dos elementos activos das SGII.
+
 2 - Os incentivos fiscais estabelecidos neste artigo são concedidos por um período de 20, 19, 18, 11 e 10 anos, consoante as sociedades beneficiárias se venham a constituir, respectivamente, no 1.º, 2.º, 3.º, 4.º ou 5.º anos a partir da data da entrada em vigor deste diploma.
+
+> Alterado pelo/a [Decreto-Lei n.º 211-A/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-1986-301037), publicado em 1986-07-31.
