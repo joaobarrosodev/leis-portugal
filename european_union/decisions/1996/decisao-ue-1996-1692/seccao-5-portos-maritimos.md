@@ -1,0 +1,3 @@
+#### SECÇÃO 5 PORTOS MARÍTIMOS — Artigo 12º Características
+
+Os portos marítimos permitirão o desenvolvimento do transporte marítimo e constituirão os pontos de ligação marítima com as ilhas e de interconexão entre o transporte marítimo e os outros modos de transporte; fornecerão equipamentos e serviços aos operadores de transporte. As suas infra-estruturas oferecerão uma série de serviços para o transporte de passageiros e de mercadorias, compreendendo serviços de ferry, de navegação de curta e longa distância, abrangendo a navegação costeira no interior da Comunidade e entre esta e países terceiros.

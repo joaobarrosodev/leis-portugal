@@ -1,0 +1,5 @@
+#### SECÇÃO 6 AEROPORTOS — Artigo 13º Características
+
+1. A rede transeuropeia de aeroportos será constituída pelos aeroportos situados no território da Comunidade e abertos ao tráfego aéreo comercial que respeitem as especificações do anexo II. Esses aeroportos serão designados de forma diferente, consoante o nível e o tipo de tráfego que assegurem e de acordo com as funções que desempenhem dentro da rede. Estes aeroportos permitirão o desenvolvimento de ligações aéreas e a interconexão do transporte aéreo com os outros modos de transporte.
+
+2. Os pontos de conexão internacionais e os pontos de conexão comunitários constituirão o núcleo da rede transeuropeia de aeroportos. As ligações entre a Comunidade e o resto do mundo serão asseguradas na maior parte dos casos pelos pontos de conexão internacionais. Os pontos de conexão comunitários assegurarão essencialmente ligações no interior da Comunidade, sendo as ligações extra-comunitárias uma parte ainda secundária da sua actividade. Os pontos de conexão regionais e de acesso facilitarão o acesso ao núcleo da rede ou contribuirão para desenclavar as regiões periféricas e isoladas.
