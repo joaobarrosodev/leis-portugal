@@ -1,0 +1,5 @@
+###### Artigo 21.º
+
+1 - Até à aplicação de regulamentação constante de diploma legal ou instrumento de regulamentação colectiva de trabalho, continuará a aplicar-se aos trabalhadores da APA, S. A., provenientes da Junta Autónoma do Porto de Aveiro, e com as necessárias adaptações, o regime jurídico constante do Estatuto do Pessoal das Administrações dos Portos, aprovado pelo [Decreto-Lei n.º 101/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-1988-286360), de 26 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 316/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1991-618109), de 20 de Agosto, e demais legislação complementar.
+
+2 - Até à aplicação da regulamentação referida no número anterior, continuará a aplicar-se aos trabalhadores da APA, S. A., provenientes do Instituto Nacional de Pilotagem dos Portos, e com as necessárias adaptações, o regime jurídico de pessoal constante do [Decreto-Lei n.º 361/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/361-1978-429270), de 27 de Novembro, e demais legislação complementar.
