@@ -23,3 +23,7 @@
 [10.º — Entrada em funcionamento e regime de transição](10.md)
 
 [11.º — Disposição revogatória](11.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo à Portaria n.º 968/91](anexo-a-portaria-n-o-968-91/anexo.md)
