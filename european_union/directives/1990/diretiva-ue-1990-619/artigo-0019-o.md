@@ -1,7 +1,0 @@
-###### Artigo 19o
-
-1. Os Estados-membros da prestação de serviços poderão manter ou introduzir disposições legislativas, regulamentares ou administrativas justificadas pela preocupação de proteger o segurando, nomeadamente no que respeita à aprovação das condições gerais e especiais das apólices de seguros, dos formulários e outros impressos destinados a ser utilizados nas relações com os segurandos, das tarifas e de quaisquer outros documentos necessários ao exercício normal do controlo, na condição, porém, de as normas do Estado-membro do estabelecimento não serem suficientes para alcançar o nível de protecção necessário e de as exigências do Estado-membro da prestação de serviços não ultrapassarem o nível necessário para esse efeito.
-
-2. Todavia, relativamente aos compromissos subscritos segundo as modalidades referidas no artigo 13o, os Estados-membros da prestação de serviços não preverão disposições que exijam a aprovação ou a comunicação das condições gerais e especiais das apólices de seguros, nas tarifas e dos formulários e outros impressos que a empresa tenha intenção de utilizar nas suas relações com os segurandos.
-
-3. No intuito de controlar a observância das disposições legislativas, regulamentares e administrativas respeitantes a esses compromissos, os referidos Estados-membros apenas podem exigir a comunicação não sistemática desses requisitos e desses outros documentos, sem que essa exigência possa constituir condição prévia ao exercício da actividade pela empresa.
