@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Veículos sujeitos a inspecção periódica](anexo-i/anexo.md)
 
 [Anexo II — Pontos de controlo obrigatórios](anexo-ii/anexo.md)

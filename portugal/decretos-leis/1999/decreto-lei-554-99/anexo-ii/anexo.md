@@ -50,9 +50,11 @@ Na ausência desta informação, o teor máximo de CO não deve exceder 0,5 vol.
 
 Medição com o motor acelerado sem carga, a uma velocidade de, pelo menos, 2000 r. p. m.:
 
-Teor de CO: máximo 0,3 vol.%;
+O teor máximo de CO dos gases de escape é o indicado pelo fabricante do veículo a velocidade elevada sem carga. Na ausência desta informação o teor máximo de CO não deve exceder 0,3 vol.%;
 
-Lambda: 1(mais ou menos)0,03 ou de acordo com as especificações do fabricante.
+A razão ar/combustível, lambda, deve ser igual a 1 (mais ou menos) 0,03% ou de acordo com as especificações do fabricante.
+
+No que diz respeito aos veículos a motor equipados com sistemas de diagnóstico a bordo e, em alternativa, ao controlo especificado nas 'Medições com o motor em marcha lenta sem carga', pode observar-se o funcionamento correcto do sistema de emissões através da leitura adequada do dispositivo OBD e a verificação simultânea do funcionamento correcto do sistema OBD, utilizando tecnologia adequada e submetida a prévia aprovação da DGV.
 
 8.2.2 - Veículos a motor equipado com motores de ignição por compressão (motores diesel):
 
@@ -76,14 +78,12 @@ Estão isentos do cumprimento destes requisitos os veículos matriculados ou pos
 
 (ver quadro no documento original)
 
-> Nota: [Artigo 2.º, Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242) O n.º 10 do presente anexo, quer na coluna relativa aos veículos 1, 2, 3 e 9 do anexo i, quer na coluna respeitante aos veículos 4, 5, 6, 7 e 8 do anexo i, passa a ter a seguinte redacção: «10 - Identificação do veículo: 10.1 - Chapas de matrícula. 10.2 - Número do quadro.»
-
-> Nota: [Artigo 4.º, Decreto-Lei n.º 112/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2009-608684) O n.º 10 do presente anexo, quer na coluna relativa aos veículos 1, 2, 3 e 9 do anexo i, quer na coluna respeitante aos veículos 4, 5, 6, 7 e 8 do anexo i, passa a ter a seguinte redacção: «10 - Identificação do veículo: 10.1 - Chapas de matrícula. 10.2 - Dispositivo electrónico de matrícula. 10.3. - Número do quadro.»
-
-> Nota: [Artigo 3.º, Decreto-Lei n.º 109/2004 - Diário da República n.º 111/2004, Série I-A de 2004-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2004-264287) A partir de 17 de maio de 2004, o 4.º parágrafo do n.º 7.10 do presente anexo, passa a ter a seguinte redacção: «7.10 - Dispositivo de limitação da velocidade: ... Se for possível, verificar se o dispositivo de limitação de velocidade impede que os veículos mencionados no artigo 1.º do Decreto Regulamentar n.º 7/98, de 6 de Maio, excedam os valores impostos.».
-
 > Nota: [Artigo 2.º, Decreto-Lei n.º 107/2002 - Diário da República n.º 89/2002, Série I-A de 2002-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2002-304329) O n.º 7.10 do presente anexo passa a ter, com efeitos a partir de 1 de março de 2003, a seguinte redacção: «7.10 - Dispositivo de limitação da velocidade: ... Sendo possível verificar se a velocidade fixada no dispositivo de limitação da velocidade satisfaz os limites indicados no artigo 1.º do Decreto Regulamentar n.º 7/98, de 6 de Maio, e se o dispositivo da limitação de velocidade impede que os veículos mencionados naqueles artigos e diplomas excedem esses valores prefixados.»
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 107/2002 - Diário da República n.º 89/2002, Série I-A de 2002-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2002-304329) A alteração introduzida ao n.º 8.2.1, alínea b), n.º 4), do presente artigo pelo artigo 3.º do Decreto-Lei n.º 107/2002, produz efeitos a partir de 1 de março de 2002.
 
 > Nota: [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383) No n.º 1.4.2, «Eficiência», onde se lê «uma alteração de travagem» deve ler-se «uma relação de travagem».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2002 - Diário da República n.º 89/2002, Série I-A de 2002-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2002-304329)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383), produz efeitos a partir de 1999-12-17

@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Tipos de deficiências
 
-1 - As deficiências encontradas nas observações e verificações dos pontos de controlo obrigatórios, identificados no anexo I, são graduadas em três tipos:
+1 - As deficiências encontradas nas observações e verificações dos pontos de controlo obrigatórios, identificados no anexo II, são graduadas em três tipos:
 
 Tipo 1 - deficiência que não afecta gravemente as condições de funcionamento do veículo nem directamente as suas condições de segurança, não implicando, por isso, nova apresentação do veículo a inspecção para verificação da reparação efectuada;
 
@@ -16,4 +16,6 @@ Tipo 3 - deficiência muito grave que implica a paralisação do veículo ou per
 
 3 - Sempre que, nos termos do presente artigo, sejam observadas deficiências no veículo, devem os inspectores delas dar conhecimento ao seu apresentante, anotando-as devidamente na ficha.
 
-4 - Na classificação das deficiências observadas, os inspectores devem actuar de acordo com os procedimentos ou instruções técnicas aprovados nos termos da alínea d) do n.º 3 do artigo 5.º
+4 - Na classificação das deficiências observadas, os inspectores devem actuar de acordo com os procedimentos ou instruções técnicas aprovados nos termos da alínea d) do n.º 4 do artigo 5.º
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383), produz efeitos a partir de 1999-12-17
