@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Benefícios a conceder às empresas construtoras)
+###### Artigo 8.º — (Benefícios a conceder às empresas construtoras)
 
 1 - As empresas construtoras que sejam sujeitos de CDH usufruem dos seguintes benefícios:
 
@@ -10,10 +10,8 @@ c) Redução até 90% da contribuição Industrial que incidir sobre o lucro obt
 
 d) Gratuitidade dos actos de registo predial inerentes ao objecto do CDH, incluindo os relativos aos terrenos referidos na alínea b).
 
-2 - No CDH poderão, ainda, estabelecer-se a favor da empresa construtora os seguintes benefícios:
+2 - (Revogado.)
 
-a) Garantia de compra das habitações, a exercer pela câmara municipal contratante;
+3 - (Revogado.)
 
-b) Prestação de apoio técnico especializado.
-
-3 - Os benefícios previstos no número anterior, bem como as condições de que dependa a sua concessão, serão estabelecidos no respectivo contrato, com observância dos princípios constantes do presente decreto-lei.
+> Alterado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.

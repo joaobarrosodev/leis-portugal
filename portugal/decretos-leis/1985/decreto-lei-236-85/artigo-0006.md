@@ -1,5 +1,5 @@
-###### ARTIGO 6.º — (Terrenos para construção)
+###### Artigo 6.º — (Terrenos para construção)
 
-1 - Os CDH compreendem a execução de programas de edificações em terrenos de propriedade das empresas construtoras ou a elas cedidos em regime de direito de superfície.
+(Revogado.)
 
-2 - A cedência de terrenos em regime de direito de superfície deve ser outorgada por escritura pública até à celebração dos CDH.
+> Revogado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.

@@ -1,9 +1,5 @@
-###### ARTIGO 4.º — (Requisitos essenciais das empresas)
+###### Artigo 4.º — (Requisitos essenciais das empresas)
 
-As empresas construtoras para celebrarem CDH devem preencher designadamente, os seguintes requisitos:
+(Revogado.)
 
-a) Possuir alvará adequado ao valor do contrato e à natureza da obra;
-
-b) Apresentar uma estrutura financeira equilibrada;
-
-c) Possuir, por si ou através de contrato com terceiros, os quadros e o equipamento indispensáveis.
+> Revogado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.

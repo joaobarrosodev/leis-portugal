@@ -1,3 +1,5 @@
-###### ARTIGO 18.º — (Valor máximo de venda nas segundas transmissões)
+###### Artigo 18.º — (Valor máximo de venda nas segundas transmissões)
 
-Nas segundas transmissões das habitações construídas ao abrigo de CDH, o valor máximo de venda será determinado de acordo com o estipulado no regime de renda condicionada.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.

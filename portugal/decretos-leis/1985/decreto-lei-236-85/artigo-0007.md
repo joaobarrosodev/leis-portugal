@@ -1,5 +1,5 @@
-###### ARTIGO 7.º — (Investimentos anual)
+###### Artigo 7.º — (Investimentos anual)
 
-1 - Os Ministros das Finanças e do Plano e do Equipamento Social definirão anualmente, por despacho, sob proposta do INH, os montantes a afectar ao financiamento de novos contratos.
+(Revogado.)
 
-2 - Ao INH cabe acordar com as instituições especiais de crédito referidas no artigo 1.º os montantes a financiar.
+> Revogado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.

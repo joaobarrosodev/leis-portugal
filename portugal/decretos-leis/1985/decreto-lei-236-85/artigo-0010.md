@@ -1,5 +1,5 @@
-###### ARTIGO 10.º — (Controle da execução do contrato)
+###### Artigo 10.º — (Controle da execução do contrato)
 
-1 - Cabe às empresas construtoras contratantes a prova, até às datas que figurem no contrato, da efectiva consecução dos objectivos e metas fixados e bem assim, se for caso disso, que lhes não é imputável a sua eventual falta de cumprimento.
+(Revogado.)
 
-2 - Caberá à câmara municipal contratante fiscalizar a execução das obras, e, conjuntamente com a entidade financiadora e com o eventual apoio técnico do INH, acompanhar o desenvolvimento da execução dos projectos e programas objecto do contrato, bem como exigir da empresa contratante todos os elementos de prova que considere indispensáveis para averiguar o efectivo cumprimento do contrato e da aplicação dos créditos.
+> Revogado pelo/a [Decreto-Lei n.º 39/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1989-610412), publicado em 1989-02-01.
