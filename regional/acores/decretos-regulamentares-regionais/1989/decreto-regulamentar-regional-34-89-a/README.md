@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-10-21 | Decreto Regulamentar Regional n.º 34/89/A |
+| 1994-11-26 | Decreto Regulamentar Regional n.º 6/94/A e mais 1 ato |
