@@ -110,11 +110,11 @@
 
 [Artigo 45.º — (Função fiscalizadora e inspectiva)](artigo-0045.md)
 
-[Artigo 46.º — (Função judiciária)](artigo-0046.md)
+[Artigo 46.º — (Função interventiva)](artigo-0046.md)
 
 [Artigo 47.º — (Providência cautelar)](artigo-0047.md)
 
-[Artigo 48.º — (Homologação do visto dos actos de gerência)](artigo-0048.md)
+[Artigo 48.º — (Homologação ou visto dos actos de gerência)](artigo-0048.md)
 
 [Artigo 49.º — (Poder de requisição)](artigo-0049.md)
 

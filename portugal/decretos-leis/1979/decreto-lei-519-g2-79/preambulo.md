@@ -56,31 +56,19 @@ Nestes termos:
 
 Tendo presente o disposto no artigo 63.º da Constituição e em conformidade com o respectivo programa:
 
-O Governo decreta, nos termos da alínea a) do n.º 1 da Constituição, o seguinte:
+O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
-Artigo 1.º - 1 - É aprovado por este decreto-lei o Estatuto das Instituições Privadas de Solidariedade Social, referidas no n.º 3 do artigo 63.º da Constituição.
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-679457), publicado em 1980-02-18.
 
-2 - O Estatuto vai anexo a este diploma e entra em vigor no dia 1 de Janeiro de 1980.
+Artigo 1.º - (Revogado.)
 
-3 - No texto do Estatuto, as instituições [privadas de solidariedade social são designadas apenas por instituições.
+> Revogado pelo/a [Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), publicado em 1983-02-25.
 
-Art. 2.º - 1 - As instituições privadas de solidariedade social ficam submetidas ao regime estabelecido pelo Estatuto, salvo no que especificamente diga respeito a fins estranhos ao sistema de segurança social que eventualmente prossigam.
+Art. 2.º - (Revogado.)
 
-2 - Ficam igualmente abrangidas por este Estatuto as instituições ou entidades privadas que, juntamente com objectivos respeitantes à efectivação de direitos sociais ou culturais, prossigam actividades de segurança social, mas só quanto ao exercício destas e à respectiva acção orientadora e tutelar do Estado.
+Art. 3.º (Revogado.)
 
-3 - O disposto nos números anteriores aplica-se às organizações e instituições religiosas que por forma exclusiva ou cumulativa prossigam actividades de segurança social, mas, tratando-se de organizações ou instituições da igreja católica, a aplicação do Estatuto far-se-á com respeito pelas disposições da Concordata entre a Santa Sé e a República Portuguesa de 7 de Maio de 1940.
-
-4 - Os serviços e estabelecimentos criados ou mantidos por empresas destinados a desenvolver acções de segurança social em benefício do respectivo pessoal e seus familiares ficam sujeitos à orientação técnica e à fiscalização do Ministério dos Assuntos Sociais.
-
-5 - As associações de socorros mútuos, como instituições privadas de solidariedade social, regem-se pelas disposições do Estatuto que lhes sejam aplicáveis e pelas que constem de diploma próprio, a publicar.
-
-6 - As organizações populares de base territorial ficam sujeitas ao disposto no Estatuto pelo que respeita a iniciativas do âmbito da segurança social que eventualmente desenvolvam.
-
-Art. 3.º A aplicação do Estatuto nas Regiões Autónomas dos Açores e da Madeira será determinada, com as adaptações necessárias, em decretos regionais e terá lugar logo que ali se organizem os serviços indispensáveis.
-
-Art. 4.º - 1 - O Ministério dos Assuntos Sociais emitirá os regulamentos e as instruções indispensáveis à execução do Estatuto agora aprovado.
-
-2 - As dúvidas que surjam na aplicação deste diploma e do Estatuto serão resolvidas por despacho do Ministro da Coordenação Social e dos Assuntos Sociais.
+Art. 4.º - (Revogado.)
 
 Visto e aprovado em Conselho de Ministros de 11 de Dezembro de 1979. - Maria de Lourdes Ruivo da Silva Matos Pintasilgo - Pedro de Lemos e Sousa Macedo - Alfredo Bruto da Costa.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-12-29 | Decreto-Lei n.º 519-G2/79 |
+| 1983-02-25 | Decreto-Lei n.º 467/80 e mais 3 atos |
