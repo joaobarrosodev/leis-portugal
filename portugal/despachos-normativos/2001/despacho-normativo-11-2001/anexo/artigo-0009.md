@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Despesas elegíveis
 
-Para efeitos de concessão de apoio, são elegíveis as seguintes despesas:
+1 - Para os efeitos de concessão de apoio, são elegíveis as seguintes despesas:
 
 a) Construção ou adaptação de edifícios ou de instalações e aquisição de equipamentos que beneficiem as condições de desembarque, movimentação, primeira venda, tratamento e armazenagem dos produtos da pesca;
 
@@ -34,4 +34,8 @@ p) Sistemas e equipamentos não directamente produtivos relacionados com o proje
 
 q) Despesas gerais de investimento e imprevistos, nomeadamente com estudos técnico-económicos e de impacte ambiental, e os custos associados às garantias exigidas no âmbito da execução do projecto, até ao limite máximo de 12% das despesas elegíveis.
 
+2 - Para o cálculo do montante das despesas elegíveis previstas na alínea q) do n.º 1, torna-se como base de cálculo dos 12% a totalidade das despesas elegíveis previstas nas demais alíneas.
+
 > Nota: [Despacho Normativo n.º 31/2002 - Diário da República n.º 98/2002, Série I-B de 2002-04-27](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-2002-288212) As alterações introduzidas ao presente artigo, aplicam-se a todas as candidaturas já apresentadas e que ainda não foram objecto de decisão.
+
+> Alterado pelo/a [Despacho Normativo n.º 31/2002 - Diário da República n.º 98/2002, Série I-B de 2002-04-27](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-2002-288212), em vigor a partir de 2002-05-02
