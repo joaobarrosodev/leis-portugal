@@ -46,9 +46,9 @@ Não é permitida a venda a prestações, qualquer que seja a sua forma, para os
 
 Bens não destinados a consumo
 
-1 - Não ficam sujeitos ao disposto nesta portaria, quer quanto ao desembolso inicial, quer quanto ao prazo máximo para o pagamento total do montante da operação, as vendas a prestações de bens de equipamentos ou investimento ou quaisquer outros que se destinem à actividade produtiva, salvo o disposto no n.º 2 seguinte.
+Não ficam sujeitas ao disposto nesta portaria, quer quanto ao desembolso inicial, quer quanto ao prazo máximo para o pagamento total do montante da operação, as vendas a prestações de bens de equipamentos ou investimento ou quaisquer outros que se destinem à actividade produtiva, salvo tratando-se de automóveis ligeiros.
 
-2 - Tratando-se de automóveis ligeiros, mesmo que destinados à actividade produtiva, aplica-se o disposto na alínea e) do mapa anexo.
+> Alterado pelo/a [Portaria n.º 328/89](https://diariodarepublica.pt/dr/detalhe/portaria/328-1989-611725), publicado em 1989-05-08.
 
 4.º
 
