@@ -1,6 +1,6 @@
-### CAPÍTULO V — Do Instituto de Medicina Tropical, da Escola Médico-Cirúrgica de Goa e do Hospital do Ultramar
+###### Artigo 19.º
 
-Art. 19.º O Instituto de Medicina Tropical, a Escola Médico-Cirúrgica de Goa e o Hospital do Ultramar submeterão a despacho, por intermédio do director-geral, os assuntos que careçam de resolução ministerial.
+O Instituto de Medicina Tropical, a Escola Médico-Cirúrgica de Goa e o Hospital do Ultramar submeterão a despacho, por intermédio do director-geral, os assuntos que careçam de resolução ministerial.
 
 § 1.º Os assuntos exclusivamente didácticos do Instituto de Medicina Tropical e da Escola Médico-Cirúrgica de Goa continuam a ser resolvidos através da Direcção-Geral do Ensino.
 

@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+Além das funções de ordem geral atribuídas às Direcções-Gerais do Ministério do Ultramar pela sua lei orgânica, compete à Direcção-Geral de Saúde e Assistência estudar e propor as medidas profilácticas e terapêuticas indispensáveis à defesa e protecção da saúde, à melhoria das condições fisiológicas da população, à prevenção e combate das endemias e epidemias, à protecção dos grupos vulneráveis, à protecção e amparo dos indivíduos e dos seus agrupamentos naturais contra carências e outras disfunções sociais, flagelos ou calamidades públicas, cuja prevenção ou correcção caibam nos planos gerais da assistência médico-social.

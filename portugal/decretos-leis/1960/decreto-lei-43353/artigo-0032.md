@@ -1,8 +1,6 @@
-### CAPÍTULO VII — Disposições gerais
+###### Artigo 32.º
 
-Art. 31.º Os professores do Instituto de Medicina Tropical e o pessoal técnico do Hospital do Ultramar desempenham funções de consultores da Direcção-Geral, cumprindo-lhes dar parecer, nos termos que lhes forem determinados, sobre matérias da sua especialidade. Podem ainda ser encarregados de missões de informação ou inspecção em relação aos serviços dependentes da Direcção-Geral.
-
-Art. 32.º O n.º 8.º do artigo 4.º do [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957, passa a ter a seguinte redacção: «Os serviços de saúde e assistência (Direcção-Geral de Saúde e Assistência)». São revogados os artigos 46.º a 48.º e o n.º 6.º do artigo 142.º do [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957. O mapa n.º 10 anexo ao [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957, é substituído pelo mapa que fica anexo ao presente diploma.
+O n.º 8.º do artigo 4.º do [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957, passa a ter a seguinte redacção: «Os serviços de saúde e assistência (Direcção-Geral de Saúde e Assistência)». São revogados os artigos 46.º a 48.º e o n.º 6.º do artigo 142.º do [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957. O mapa n.º 10 anexo ao [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957, é substituído pelo mapa que fica anexo ao presente diploma.
 
 Publique-se e cumpra-se como nele se contém.
 

@@ -1,12 +1,6 @@
-### CAPÍTULO I — Da Direcção-Geral e suas funções
+###### Artigo 3.º
 
-Artigo 1.º É criada a Direcção-Geral de Saúde e Assistência do Ultramar, directamente subordinada ao Ministro, com a organização, competência e atribuições que constam do presente diploma e ainda aquelas que lhe venham a ser confiadas por despacho ministerial.
-
-§ único. As organizações canónicas com fins de saúde e assistência ficam sujeitas, nesta parte, ao regime especial previsto no artigo 4.º da Concordata.
-
-Art. 2.º Além das funções de ordem geral atribuídas às Direcções-Gerais do Ministério do Ultramar pela sua lei orgânica, compete à Direcção-Geral de Saúde e Assistência estudar e propor as medidas profilácticas e terapêuticas indispensáveis à defesa e protecção da saúde, à melhoria das condições fisiológicas da população, à prevenção e combate das endemias e epidemias, à protecção dos grupos vulneráveis, à protecção e amparo dos indivíduos e dos seus agrupamentos naturais contra carências e outras disfunções sociais, flagelos ou calamidades públicas, cuja prevenção ou correcção caibam nos planos gerais da assistência médico-social.
-
-Art. 3.º Compete especialmente à Direcção-Geral de Saúde e Assistência do Ultramar:
+Compete especialmente à Direcção-Geral de Saúde e Assistência do Ultramar:
 
 1.º Cumprir e fazer cumprir as leis, tratados e convenções sanitárias.
 
@@ -43,7 +37,3 @@ Art. 3.º Compete especialmente à Direcção-Geral de Saúde e Assistência do 
 17.º Estudar e informar para despacho ministerial os assuntos respeitantes a concursos, promoções, movimento e situação do pessoal dos quadros dos serviços de saúde e assistência e dos organismos dependentes da Direcção-Geral e dirigir à Direcção-Geral de Administração Política e Civil o respectivo expediente.
 
 18.º Estudar e propor reformas legislativas em matéria de saúde, higiene e assistência no ultramar.
-
-Art. 4.º A Direcção-Geral de Saúde e Assistência do Ultramar terá duas repartições, com o pessoal constante do mapa anexo a este diploma, e a ela ficarão subordinados os inspectores superiores de saúde, o inspector superior de assistência, o Conselho de Saúde e Higiene e o Conselho de Assistência. São organismos dependentes da Direcção-Geral o Instituto de Medicina Tropical, a Escola Médico-Cirúrgica de Goa e o Hospital do Ultramar.
-
-§ único. A distribuição do pessoal pelos vários serviços da Direcção-Geral de Saúde e Assistência será feita em portaria.
