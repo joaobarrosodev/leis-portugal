@@ -32,7 +32,9 @@ e) Os guardas que não ingressarem no quadro, por não o desejarem ou por falta 
 
 f) Os mecânicos de 1.ª classe transitam para operários especializados de 1.ª classe;
 
-g) Os radiomontadores transitam para radiotécnicos montadores de 2.ª classe;
+g) Os radiomontadores transitam para radiotécnicos montadores de 1.ª classe;
+
+> Retificado pelo/a [Rectificação](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-684200), publicado em 1973-03-16.
 
 h) Os carpinteiros e mecânicos de 3.ª classe, o capataz-geral e os electricistas de 2.ª classe transitam para operários especializados de 2.ª classe;
 
@@ -48,7 +50,7 @@ n) Os cabos auxiliares (condutores de viaturas) transitam para cabos auxiliares 
 
 o) Os guardas auxiliares de 1.ª e 2.ª classes transitam para guardas auxiliares.
 
-Art. 5.º - 1. Os cabos e guardas da Polícia Administrativa de Moçambique transitarão, se o requererem dentro do prazo referido no artigo 4.º, n.º 1, alínea d), para lugares, respectivamente, de cabos auxiliares e guardas auxiliares do novo quadro da corporação, mediante despacho do Governador-Geral do Estado de Moçambique, anotado pelo Tribunal Administrativo, considerando-se os requerentes empossados nos novos lugares na data da publicação do mesmo despacho no Boletim Oficial.
+Art. 5.º - 1. Os cabos e guardas da Polícia Administrativa de Moçambique transitarão, se o requererem dentro do prazo fixado no artigo 4.º, n.º 2, alínea d), para lugares, respectivamente, de cabos auxiliares e guardas auxiliares do novo quadro da corporação, mediante despacho do Governador-Geral do Estado de Moçambique, anotado pelo Tribunal Administrativo, considerando-se os requerentes empossados nos novos lugares na data da publicação do mesmo despacho no Boletim Oficial.
 
 2. Até à transição prevista no número anterior os cabos e guardas ali referidos permanecerão nos seus actuais lugares, com os vencimentos a eles inerentes.
 
@@ -62,9 +64,13 @@ Art. 6.º - 1. Os membros das «milícias de intervenção» passam a depender d
 
 3. Aos membros das «milícias de intervenção» que se encontrarem na dependência da P. S. P. de Moçambique será, para efeitos de aplicação do Código de Justiça Militar e do Regulamento Disciplinar dos Corpos de Policia de Segurança Pública do Ultramar, atribuída a categoria de guarda auxiliar.
 
-4. Os membros das milícias de intervenção» que satisfizerem os requisitos legais poderão, se o requererem dentro do prazo fixado no artigo 4.º, n.º 1, alínea d), ingressar nos quadros da P. S. P. como guardas auxiliares, contando-se-lhes, para todos os efeitos legais, o tempo de serviço prestado nas «milícias» como se o tivesse sido na P. S. P.
+4. Os membros das milícias de intervenção» que satisfizerem os requisitos legais poderão, se o requererem dentro do prazo fixado no artigo 4.º, n.º 2, alínea d), ingressar nos quadros da P. S. P. como guardas auxiliares, contando-se-lhes, para todos os efeitos legais, o tempo de serviço prestado nas «milícias» como se o tivesse sido na P. S. P.
 
 5. O ingresso a que se refere o número anterior será feito por despacho do Governador-Geral, anotado pelo Tribunal Administrativo e publicado no Boletim Oficial, considerando-se empossados nos novos lugares na data daquela publicação.
+
+6. Serão designados por guardas rurais os membros das «milícias e intervenção» que passem para a dependência da Polícia de Segurança Pública.
+
+> Aditado pelo/a [Decreto-Lei n.º 467/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/467-1974-473286), publicado em 1974-09-20.
 
 Art. 7.º As despesas com o pessoal decorrentes da integração na P. S. P. de Moçambique da Policia Administrativa e dos membros das «milícias de intervenção» serão cobertas pela transferência para o capítulo 4.º do orçamento da corporação das verbas atribuídos aos distritos para pagamento dos encargos com o referido pessoal disponíveis na altura da sua integração.
 
