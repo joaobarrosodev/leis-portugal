@@ -358,37 +358,75 @@
 
 [Artigo 117.º — (Regularidade fiscal)](codigo-do-registo-predial/artigo-0117.md)
 
+[Artigo 117.º-A — Restrições à admissibilidade da justificação](codigo-do-registo-predial/artigo-0117-a.md)
+
+[Artigo 117.º-B — Requerimento inicial](codigo-do-registo-predial/artigo-0117-b.md)
+
+[Artigo 117.º-C — Meios de prova](codigo-do-registo-predial/artigo-0117-c.md)
+
+[Artigo 117.º-D — Apresentação](codigo-do-registo-predial/artigo-0117-d.md)
+
+[Artigo 117.º-E — Averbamento de pendência da justificação](codigo-do-registo-predial/artigo-0117-e.md)
+
+[Artigo 117.º-F — Indeferimento liminar](codigo-do-registo-predial/artigo-0117-f.md)
+
+[Artigo 117.º-G — Citação](codigo-do-registo-predial/artigo-0117-g.md)
+
+[Artigo 117.º-H — Instrução e decisão](codigo-do-registo-predial/artigo-0117-h.md)
+
+[Artigo 117.º-I — Recurso para o tribunal de 1.ª instância](codigo-do-registo-predial/artigo-0117-i.md)
+
+[Artigo 117.º-J — Decisão do recurso](codigo-do-registo-predial/artigo-0117-j.md)
+
+[Artigo 117.º-L — Recurso para o tribunal da Relação](codigo-do-registo-predial/artigo-0117-l.md)
+
+[Artigo 117.º-M — Devolução do processo](codigo-do-registo-predial/artigo-0117-m.md)
+
+[Artigo 117.º-N — Nova justificação](codigo-do-registo-predial/artigo-0117-n.md)
+
+[Artigo 117.º-O — Incompatibilidades](codigo-do-registo-predial/artigo-0117-o.md)
+
+[Artigo 117.º-P — Direito subsidiário](codigo-do-registo-predial/artigo-0117-p.md)
+
 [Artigo 118.º — (Outros casos de justificação)](codigo-do-registo-predial/artigo-0118.md)
 
 [Artigo 119.º — (Suprimento em caso de arresto, penhora ou apreensão)](codigo-do-registo-predial/artigo-0119.md)
 
 ### Capítulo II — Da rectificação do registo
 
-[Artigo 120.º — (Iniciativa)](codigo-do-registo-predial/artigo-0120.md)
+[Artigo 120.º — (Processo de rectificação)](codigo-do-registo-predial/artigo-0120.md)
 
-[Artigo 121.º — (Desconformidade com o título)](codigo-do-registo-predial/artigo-0121.md)
+[Artigo 121.º — (Iniciativa)](codigo-do-registo-predial/artigo-0121.md)
 
-[Artigo 122.º — (Deficiências dos títulos)](codigo-do-registo-predial/artigo-0122.md)
+[Artigo 122.º — (Efeitos da rectificação)](codigo-do-registo-predial/artigo-0122.md)
 
-[Artigo 123.º — (Registos indevidamente lavrados)](codigo-do-registo-predial/artigo-0123.md)
+[Artigo 123.º — (Requerimento inicial)](codigo-do-registo-predial/artigo-0123.md)
 
-[Artigo 124.º — (Efeitos da rectificação)](codigo-do-registo-predial/artigo-0124.md)
+[Artigo 124.º — (Consentimento dos interessados)](codigo-do-registo-predial/artigo-0124.md)
 
-[Artigo 125.º — (Forma de consentimento)](codigo-do-registo-predial/artigo-0125.md)
+[Artigo 125.º — (Casos de dispensa de consentimento dos interessados)](codigo-do-registo-predial/artigo-0125.md)
 
-[Artigo 126.º — (Rectificação em conferência)](codigo-do-registo-predial/artigo-0126.md)
+[Artigo 126.º — (Averbamento de pendência da rectificação)](codigo-do-registo-predial/artigo-0126.md)
 
-[Artigo 127.º — (Rectificação judicial)](codigo-do-registo-predial/artigo-0127.md)
+[Artigo 127.º — (Indeferimento liminar)](codigo-do-registo-predial/artigo-0127.md)
 
-[Artigo 128.º — (Petição e remessa a juízo)](codigo-do-registo-predial/artigo-0128.md)
+[Artigo 128.º — (Emolumentos)](codigo-do-registo-predial/artigo-0128.md)
 
 [Artigo 129.º — (Citação)](codigo-do-registo-predial/artigo-0129.md)
 
-[Artigo 130.º — (Execução da sentença)](codigo-do-registo-predial/artigo-0130.md)
+[Artigo 130.º — (Instrução e decisão)](codigo-do-registo-predial/artigo-0130.md)
 
-[Artigo 131.º — (Recurso)](codigo-do-registo-predial/artigo-0131.md)
+[Artigo 131.º — (Recurso para o tribunal de 1.ª instância)](codigo-do-registo-predial/artigo-0131.md)
 
-[Artigo 132.º — (Isenções)](codigo-do-registo-predial/artigo-0132.md)
+[Artigo 132.º — (Decisão do recurso)](codigo-do-registo-predial/artigo-0132.md)
+
+[Artigo 132.º-A — Recurso para o tribunal da Relação](codigo-do-registo-predial/artigo-0132-a.md)
+
+[Artigo 132.º-B — Devolução do processo](codigo-do-registo-predial/artigo-0132-b.md)
+
+[Artigo 132.º-C — Gratuitidade do registo e custas](codigo-do-registo-predial/artigo-0132-c.md)
+
+[Artigo 132.º-D — Incompatibilidades](codigo-do-registo-predial/artigo-0132-d.md)
 
 ### Capítulo III — Reconstituição do registo
 
