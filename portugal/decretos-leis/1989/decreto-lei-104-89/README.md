@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-04-06 | Decreto-Lei n.º 104/89 |
 | 1994-07-14 | Decreto-Lei n.º 12/94 |
 | 1999-12-01 | Lei n.º 114/99 |
+| 2001-11-22 | Decreto-Lei n.º 280/2001 |

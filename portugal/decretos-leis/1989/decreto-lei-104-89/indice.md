@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objecto e definições
 
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definição de inscrição marítima](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Inscritos marítimos](artigo-0003.md)
 
 ### Capítulo II — Inscrição marítima
+
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
 
 [Artigo 4.º — Pedido de inscrição](artigo-0004.md)
 
@@ -28,6 +32,8 @@
 
 ### Capítulo III — Cédulas marítimas
 
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
+
 [Artigo 11.º — Definição](artigo-0011.md)
 
 [Artigo 12.º — Emissão das cédulas](artigo-0012.md)
@@ -39,6 +45,8 @@
 [Artigo 15.º — Processo de emissão e alteração das cédulas marítimas](artigo-0015.md)
 
 ### Capítulo IV — Marítimos e sua classificação
+
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
 
 [Artigo 16.º — Classificação dos marítimos](artigo-0016.md)
 
@@ -60,6 +68,8 @@
 
 ### Capítulo V — Responsabilidade contra-ordenacional
 
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
+
 [Artigo 25.º — Princípios gerais de responsabilidade contra-ordenacional](artigo-0025.md)
 
 [Artigo 26.º — Contra-ordenações](artigo-0026.md)
@@ -69,6 +79,8 @@
 [Artigo 28.º — Entidades competentes para a fiscalização, instrução dos processos de contra-ordenações e aplicação das respectivas coimas](artigo-0028.md)
 
 ### Capítulo VI — Disposições diversas
+
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
 
 [Artigo 29.º — Designações](artigo-0029.md)
 

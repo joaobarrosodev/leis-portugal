@@ -21,3 +21,5 @@ d) Por impossibilidade superveniente e definitiva da prestação de trabalho.
 3 - É competente para a suspensão e cancelamento da inscrição marítima o capitão do porto onde o marítimo estiver inscrito.
 
 4 - O cancelamento da inscrição determina a caducidade de certificados e outros documentos afins, com excepção das cartas e diplomas de habilitação específica exigidos para a inscrição ou para o ingresso em nova categoria.
+
+> Revogado pelo/a Artigo 86.º do/a [Decreto-Lei n.º 280/2001 - Diário da República n.º 246/2001, Série I-A de 2001-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020), em vigor a partir de 2001-11-22
