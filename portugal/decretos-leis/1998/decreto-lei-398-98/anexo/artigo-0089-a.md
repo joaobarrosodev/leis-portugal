@@ -8,6 +8,8 @@ a) Os bens adquiridos no ano em causa ou nos três anos anteriores pelo sujeito 
 
 b) Os bens de que frua no ano em causa o sujeito passivo ou qualquer elemento do respectivo agregado familiar, adquiridos, nesse ano ou nos três anos anteriores, por sociedade na qual detenham, directa ou indirectamente, participação maioritária, ou por entidade sediada em território de fiscalidade privilegiada ou cujo regime não permita identificar o titular respectivo.
 
+c) Os suprimentos e empréstimos efectuados pelo sócio à sociedade, no ano em causa, ou por qualquer elemento do seu agregado familiar.
+
 3 - Verificadas as situações previstas no n.º 1, cabe ao sujeito passivo a prova de que correspondem à realidade os rendimentos declarados e de que é outra a fonte das manifestações de fortuna evidenciadas, nomeadamente herança ou doação, rendimentos que não esteja obrigado a declarar, utilização do seu capital ou recurso ao crédito.
 
 4 - Quando o sujeito passivo não faça a prova referida no número anterior, considera-se como rendimento tributável em sede de IRS, a enquadrar na categoria G, quando não existam indícios fundados, de acordo com os critérios previstos no artigo 90.º, que permitam à administração tributária fixar rendimento superior, o rendimento padrão apurado nos termos da tabela seguinte:
@@ -21,6 +23,8 @@ b) Os bens de que frua no ano em causa o sujeito passivo ou qualquer elemento do
 7 - Ao recurso referido no número anterior aplica-se, com as necessárias adaptações, a tramitação prevista no artigo 146.º-B do Código de Procedimento e de Processo Tributário.
 
 8 - Para a aplicação dos n.os 3 a 4 da tabela, atende-se ao valor médio de mercado, considerando, sempre que exista, o indicado pelas associações dos sectores em causa.
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, 2º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01, produz efeitos a partir de 2004-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
 
