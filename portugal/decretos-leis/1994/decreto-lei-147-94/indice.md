@@ -29,3 +29,5 @@
 [Artigo 13.º — Fiscalização](artigo-0013.md)
 
 [Artigo 14.º — Produção de efeitos](artigo-0014.md)
+
+[Assinatura](assinatura.md)
