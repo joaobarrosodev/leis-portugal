@@ -1,0 +1,3 @@
+###### Artigo 16.º — Transição de pessoal
+
+A transição do pessoal da DRCI para o quadro a aprovar nos termos do n.º 2 do artigo 13.º do presente diploma far-se-á pela aplicação deste diploma e elaboração da lista nominativa, aprovada pelo Secretário Regional, com dispensa de quaisquer outras formalidades legais, sempre que o provimento se processar em categoria igual ou equivalente à que detinha no respectivo quadro de origem; quando não se verifique coincidência de índice, o provimento far-se-á para o escalão cujo índice seja imediatamente superior na estrutura da categoria para o qual se processa a integração.
