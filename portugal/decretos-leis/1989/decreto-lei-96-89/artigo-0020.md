@@ -1,5 +1,9 @@
 ###### Artigo 20.º
 
-- 1 - Sem prejuízo do disposto no número seguinte, o comandante e pelo menos metade dos tripulantes dos navios registados no MAR devem ser cidadãos portugueses.
+- 1 - Sem prejuízo do disposto nos números seguintes, o comandante e pelo menos 50% dos tripulantes dos navios registados no MAR devem ser cidadãos de nacionalidade portuguesa ou de Estados membros da Comunidade Europeia.
 
-2 - Em casos especiais devidamente justificados, nomeadamente quando não existam tripulantes portugueses disponíveis, poderá o ministro com tutela sobre os transportes marítimos autorizar o MAR a permitir o embarque de tripulantes estrangeiros para além do máximo estipulado no número anterior.
+2 - Em casos especiais devidamente justificados, nomeadamente quando não existam ou não se encontrem disponíveis tripulantes das nacionalidades referidas no número anterior, poderá ser autorizado pelo Ministro do Mar o embarque de tripulantes estrangeiros para além do máximo estipulado no número anterior.
+
+3 - O disposto no presente artigo não se aplica às embarcações de recreio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 393/93 - Diário da República n.º 274/1993, Série I-A de 1993-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1993-674418), em vigor a partir de 1993-11-28

@@ -1,4 +1,4 @@
-###### Artigo 4.º
+###### Artigo 4.º — - 1 - O MAR tem uma comissão técnica constituída da seguinte forma:
 
 1 - O MAR tem uma comissão técnica constituída da seguinte forma:
 
@@ -13,3 +13,7 @@ c) Um representante da Inspecção-Geral de Navios.
 3 - O capitão do porto assessorará a comissão sempre que esta o solicite.
 
 4 - O apoio funcional à comissão e o suporte de todas as despesas por esta realizadas serão assegurados pela Região Autónoma da Madeira.
+
+5 - A comissão técnica articula com a Direcção-Geral de Portos, Navegação e Transportes Marítimos as modalidades de aplicação de normas e procedimentos necessários ao exercício das suas funções.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 393/93 - Diário da República n.º 274/1993, Série I-A de 1993-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1993-674418), em vigor a partir de 1993-11-28

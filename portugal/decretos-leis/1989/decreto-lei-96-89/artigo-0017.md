@@ -17,3 +17,5 @@ b) Identificação completa, em caso de se tratar de pessoa singular;
 c) Título de aquisição do navio.
 
 3 - Nos casos em que se situe fora da Região Autónoma da Madeira o domicílio ou sede das entidades referidas no número anterior que tenham por objecto a indústria de transporte marítimo deverão ser cumpridos os requisitos a que aludem os n.os 2 e 3 do artigo 11.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 393/93 - Diário da República n.º 274/1993, Série I-A de 1993-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1993-674418), em vigor a partir de 1993-11-28

@@ -10,7 +10,7 @@
 
 [Artigo 3.º](artigo-0003.md)
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — - 1 - O MAR tem uma comissão técnica constituída da seguinte forma:](artigo-0004.md)
 
 ### Capítulo II — Exercício da actividade
 
@@ -73,3 +73,5 @@
 [Artigo 29.º](artigo-0029.md)
 
 [Artigo 30.º](artigo-0030.md)
+
+[Assinatura](assinatura.md)
