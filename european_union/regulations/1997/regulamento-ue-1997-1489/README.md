@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-07-30 | Regulamento (CE) nº 1489/97 da Comissão de 29 de Julho de 1997 |
+| 2004-01-01 | leis-portugal (ato por identificar) |
