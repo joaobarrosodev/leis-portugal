@@ -1,3 +1,3 @@
-###### Artigo 49.º — Concorrentes excluídos e preteridos
+###### Artigo 49.º — Suspensão ou anulação do concurso
 
-Os concorrentes excluídos e preteridos no concurso não têm direito, por esse facto, a nenhuma indemnização.
+O Estado reserva o direito de, em qualquer momento e até à decisão final, suspender ou anular o processo de alienação das acções objecto deste concurso, desde que razões de interesse público ou social o justifiquem.

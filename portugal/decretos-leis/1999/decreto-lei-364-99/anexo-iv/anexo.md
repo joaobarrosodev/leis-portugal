@@ -1,6 +1,6 @@
 ## ANEXO IV — Modelo de garantia bancária/seguro-caução
 
-(artigo 45.º do caderno de encargos)
+(artigo 44.º do caderno de encargos)
 
 Garantia bancária/seguro-caução n.º ...
 

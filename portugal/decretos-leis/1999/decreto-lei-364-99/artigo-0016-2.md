@@ -10,7 +10,7 @@ a) Não sejam entregues no local e no prazo fixados;
 
 b) Não observem o disposto nos n.os 2 a 4 do artigo 4.º;
 
-c) Nos documentos exigidos no artigo 90.º incluam qualquer referência que o júri considere indiciadora do valor oferecido pelas acções objecto do presente concurso;
+c) Nos documentos exigidos no artigo 9.º incluam qualquer referência que o júri considere indiciadora do valor oferecido pelas acções objecto do presente concurso;
 
 d) Na respectiva organização não observem o disposto no artigo 11.º e desde que o júri considere a falta perturbadora do processo;
 

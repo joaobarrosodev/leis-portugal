@@ -170,9 +170,9 @@
 
 [Artigo 47.º — Garantias bancárias e seguros-caução](artigo-0047.md)
 
-[Artigo 49.º — Concorrentes excluídos e preteridos](artigo-0049.md)
+[Artigo 48.º — Concorrentes excluídos e preteridos](artigo-0048.md)
 
-[Artigo 50.º — Suspensão ou anulação do concurso](artigo-0050.md)
+[Artigo 49.º — Suspensão ou anulação do concurso](artigo-0049.md)
 
 [ANEXO I — Modelo de carta para oferta de compra de acções](anexo-i/anexo.md)
 
