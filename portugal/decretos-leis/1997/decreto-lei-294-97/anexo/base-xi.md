@@ -28,6 +28,12 @@ d) Custos com os equipamentos directamente afectos à exploração da rede conce
 
 10 - Ao valor global das comparticipações financeiras devidas pelo Estado nos termos do n.º 1 da presente base serão deduzidas as verbas recebidas pela concessionária de outras entidades, designadamente no quadro de financiamentos da União Europeia, que se destinem a comparticipar no investimento em imobilizado corpóreo reversível.
 
+10-A - O Estado pagará à concessionária as importâncias das portagens devidas na ligação do nó de Braga Sul à circular sul de Braga em função dos valores de tráfego registados e das portagens calculadas nos termos do presente contrato de concessão, obrigando-se a concessionária a instalar naquela ligação, a seu custo, equipamento de contagem e classificação de tráfego que permita, em tempo real, assegurar ao Estado o controlo efectivo do número e tipo de veículos que passam e que constituirão a base de cálculo da remuneração à concessionária.
+
+10-B - No cálculo da remuneração à concessionária, contabilizada nos termos definidos nesta base, será deduzido o montante correspondente ao diferencial de custos que resultariam do investimento na construção, incluindo praças de portagem, e da operação de portagem, tal como é efectuada nos restantes lanços de auto-estrada da concessão.
+
+10-C - O regime estabelecido nos números precedentes 10-A e 10-B poderá ser substituído por outro que venha a obter acordo entre o Estado e a concessionária e que tenha em atenção o valor da ligação em causa, estimado em avaliação financeira, a efectuar por entidade independente, designada por comum acordo.
+
 11 - Os montantes correspondentes as comparticipações financeiras devidas nos termos dos números anteriores serão contabilizados numa conta corrente exclusivamente afecta a esse efeito, procedendo-se à verificação e pagamento do respectivo saldo com regularidade semestral, por referência às datas de 30 de Junho e 31 de Dezembro.
 
 12 - Os movimentos de abertura da conta corrente mencionada no número anterior, com referência a 1 de Julho de 1997, consistirão:
@@ -38,7 +44,7 @@ ii) A crédito, por idêntico montante, correspondente à utilização da parcel
 
 13 - A conta corrente mencionada nos números precedentes 11 e 12 será ainda movimentada:
 
-i) A débito, pelos montantes das comparticipações financeiras devidas pelo Estado em função dos investimentos realizados a partir de 1 de Julho de 1997, por juros compensatórios e reajustamentos ou correcções a favor da concessionária, tudo nos termos da presente base, e pelos pagamentos efectuados ao Estado para regularização de saldos credores;
+i) A débito, pelos montantes das comparticipações financeiras devidas pelo Estado em função dos investimentos realizados a partir de 1 de Julho de 1997, por juros compensatórios e reajustamentos ou correcções a favor da concessionária, tudo nos termos da presente base, e pelos pagamentos efectuados ao Estado para regularização de saldos credores, assim como pelos valores resultantes do disposto nos n.os 10-A e 10-B;
 
 ii) A crédito, pelas comparticipações financeiras comunitárias concedidas, ainda que não recebidas, pela utilização de créditos do Estado a que se refere a alínea b) do n.º 1 da base XII, por juros compensatórios e reajustamentos ou correcções a favor do Estado, nos termos da presente base, e pelas importâncias recebidas do Estado para regularização de saldos devedores.
 
@@ -57,3 +63,5 @@ ii) A crédito, pelas comparticipações financeiras comunitárias concedidas, a
 20 - Em caso de apuramento de saldo credor, à base de incidência dos juros compensatórios são deduzidas as comparticipações comunitárias que sejam devidas à concessionária e que esta ainda não tenha recebido.
 
 21 - A concessionária facultará anualmente ao Ministério das Finanças, até 15 de Agosto, os elementos necessários à previsão da evolução do saldo da conta corrente no ano seguinte.
+
+> Alterado pelo/a Base XI do/a [Decreto-Lei n.º 287/99 - Diário da República n.º 174/1999, Série I-A de 1999-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1999-345533), em vigor a partir de 1999-07-29

@@ -6,7 +6,7 @@ a) A 1/IP 1 - Auto-Estrada do Norte - desde Vila Franca de Xira até Carvalhos, 
 
 b) A 2/IP 1 - Auto-Estrada do Sul - desde Fogueteiro até à via longitudinal do Algarve, com a extensão de 230,5 km;
 
-c) A 3/IP 1 - auto-estrada Porto-Valença desde o nó da Maia até Valença, com a extensão de 98,2 km, e a ligação do nó de Braga Sul à circular sul de Braga, com a extensão de 4,5 km;
+c) A 3/IP 1 - auto-estrada Porto-Valença - desde o nó da Maia até Valença, com a extensão de 98,2 km;
 
 d) A 4/IP 4 - auto-estrada Porto-Amarante desde o nó de Ermesinde até Amarante, com a extensão de 48,3 km;
 
@@ -54,7 +54,11 @@ Auto-estrada Porto-Valença: sublanço Porto-Maia, na extensão de 8,3 km;
 
 Auto-estrada Porto (Águas Santas)-Amarante: entre Águas Santas e o nó de Ermesinde, com a extensão de 3 km;
 
-A 9 - Auto-Estrada do Norte-CREL: desde o Estádio Nacional (A 5) até Alverca, com a extensão de 34,4 km.
+A 9 - CREL - Circular Regional Exterior de Lisboa - desde o Estádio Nacional (A 5) até Alverca, com a extensão de 34,4 km;
+
+d) Construídas pela concessionária e ficando sujeitas ao regime de portagem previsto nos n.os 10-A a 10-C da base XI:
+
+Ligação do nó de Braga Sul à circular sul de Braga, com a extensão de 5 km.
 
 3 - As auto-estradas indicadas nos precedentes n.os 1 e 2 consideram-se divididas nos lanços e sublanços referidos no quadro constante do n.º 1 da base VII.
 
@@ -73,3 +77,5 @@ a) Se uma das extremidades entroncar de nível com uma estrada da rede nacional,
 b) Enquanto não estiver prevista a construção do lanço ou sublanço que lhe fique contíguo, a sua extensão será provisoriamente determinada pela distância que medeia entre o último perfil transversal de auto-estrada construído e a entrar em serviço e o eixo da obra de arte da outra extremidade.
 
 7 - Os traçados de cada um dos lanços ou sublanços, bem como os respectivos nós e ramais de ligação, serão os que figurarem nos projectos aprovados.
+
+> Alterado pelo/a Base I do/a [Decreto-Lei n.º 287/99 - Diário da República n.º 174/1999, Série I-A de 1999-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1999-345533), em vigor a partir de 1999-07-29

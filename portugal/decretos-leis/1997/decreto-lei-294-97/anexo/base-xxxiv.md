@@ -17,3 +17,13 @@
 8 - A concessionária deverá dar a conhecer ao Ministro das Finanças e ao ministro da tutela do sector rodoviário o conteúdo de todos os contratos referidos no n.º 6 desta base, enviando-lhes cópia autenticada dos mesmos, no prazo de 30 dias a contar da data da sua celebração.
 
 9 - No caso de rescisão da concessão, o Estado respeitará os direitos emergentes dos contratos que a concessionária tenha celebrado com terceiros para a construção e exploração das áreas de serviço.
+
+-A
+
+Outras infra-estruturas
+
+1 - A concessionária pode, relativamente a infra-estruturas ou obras acessórias, efectuadas ou a efectuar, que sejam exigidas pela, ou se integrem na, concessão, desde que a cessão não prejudique o objecto da concessão, e mediante autorização do Ministro das Finanças e do ministro da tutela do sector rodoviário, que verificará o preenchimento do requisito anterior, ceder a terceiro a instalação e ou exploração de infra-estruturas, designadamente de infra-estruturas de telecomunicações, para fins diferentes da concessão, sem prejuízo dos direitos do concedente, nos termos das bases XLI, XLII, XLIV e XLV.
+
+2 - É aplicável o disposto no n.º 7 da base IV, bem como, até ao termo da concessão, no n.º 9 da mesma base.
+
+> Alterado pelo/a Base XXXIV do/a [Decreto-Lei n.º 287/99 - Diário da República n.º 174/1999, Série I-A de 1999-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1999-345533), em vigor a partir de 1999-07-29
