@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 290/92
+
+Transpõe a Directiva n.º 91/680/CEE, de 16 de Dezembro, alterando o Código do IVA no atinente às transacções intracomunitárias
+
+- Identificador: `pt:dre:621714:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1992-34554675)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1992/decreto-lei-290-92.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1992-12-28 | Decreto-Lei n.º 290/92 |
