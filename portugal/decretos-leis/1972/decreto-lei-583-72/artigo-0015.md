@@ -1,6 +1,6 @@
-### CAPÍTULO II — Dos meios financeiros
+###### Artigo 15.º
 
-Art. 15.º - 1. Constituem receitas do Fundo:
+1. Constituem receitas do Fundo:
 
 a) As verbas que lhe forem destinadas pelo Governo, designadamente as provenientes de dotações orçamentais e de comparticipações do Fundo de Desemprego;
 
@@ -23,19 +23,3 @@ h) As receitas a que se refere o artigo 51.º do [Decreto-Lei n.º 576/70](https
 3. As comparticipações das entidades referidas na alínea c) do n.º 1 poderão consistir na cedência de terrenos, desde que estes reúnam as condições para a prossecução das finalidades do Fundo.
 
 4. O conselho geral, no plano a que se refere o artigo 6.º, estabelecerá qual a parte das receitas referidas nas alíneas d) e e) do n.º 1 deste artigo e nas alíneas b) e c) do n.º 1 do artigo 51.º do [Decreto-Lei n.º 576/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/576-1970-146730), de 24 de Novembro, que será afecta aos programas de urbanização a que se refere o n.º 2 do artigo 3.º deste diploma.
-
-Art. 16.º - 1. O Fundo arrecadará e administrará as suas receitas e satisfará, por meio delas, os encargos da sua actividade.
-
-2. Para efeitos do disposto no n.º 1, o Fundo organizará o orçamento anual das suas receitas e despesas, o qual será sujeito à aprovação do Ministro das Obras Públicas e ao visto do Ministro das Finanças.
-
-3. As despesas inerentes à fiscalização dos trabalhos a cargo do Fundo serão fixadas por despacho do Ministro das Obras Públicas, por proposta do conselho administrativo, não podendo exceder 5 por cento da verba orçamentada para a execução das respectivas obras.
-
-4. As alterações ao orçamento anual do Fundo serão efectuadas, sempre que se mostrem indispensáveis, por meio de orçamentos suplementares sujeitos às formalidades indicadas no n.º 2.
-
-5. Os saldos apurados no fim de cada ano económico serão transferidos para a gerência do ano seguinte, a fim de serem utilizados pelo Fundo.
-
-Art. 17.º - 1. A fiscalização pelo Tribunal de Contas da actividade do Fundo exerce-se através do seu delegado permanente, ficando apenas sujeitos a visto do referido Tribunal os diplomas referentes ao pessoal do quadro, bem como as contas de exercício, sem prejuízo do disposto no número seguinte.
-
-2. Os contratos de pessoal não pertencente ao quadro, bem como os contratos de empreitada ou fornecimento de material, a celebrar pelo Fundo são dispensados do visto do Tribunal de Contas, qualquer que seja o seu valor, desde que sobre eles haja sido prestado parecer favorável pelo delegado daquele Tribunal junto do conselho administrativo.
-
-3. As despesas e os contratos que, nos termos deste diploma e demais legislação, careçam de aprovação do Ministro das Obras Públicas ou do Conselho de Ministros serão submetidos a despacho depois de aprovados pelo conselho administrativo do Fundo.
