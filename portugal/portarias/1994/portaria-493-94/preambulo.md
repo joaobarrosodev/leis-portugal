@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Maxial, município de Torres Vedras, com uma área de 1800 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Maxial, município de Torres Vedras, com a área de 1618,2572 ha.
+
+> Alterado pelo/a [Portaria n.º 1079/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1079-2003-493176), publicado em 2003-09-29.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores Os Emes do Oeste (registo no Instituto Florestal n.º 3.1382.93), com sede no Maxial, Torres Vedras, a zona de caça associativa de Maxial (processo n.º 1544 do Instituto Florestal).
 
