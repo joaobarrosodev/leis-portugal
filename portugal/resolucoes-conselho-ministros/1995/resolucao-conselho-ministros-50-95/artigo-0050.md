@@ -16,7 +16,7 @@ e) Afectação dos terrenos para equipamentos colectivos ou outros serviços urb
 
 3 - Operações de loteamento urbano, destinado à habitação, comércio, serviços e equipamentos, excepto o disposto no número seguinte:
 
-a) Área utilizável: >= 40%;
+a) Área utilizável: =< 40%;
 
 b) Densidade mínima de 30 fogos/hectare e máxima de 40 fogos/hectare;
 
@@ -30,7 +30,7 @@ f) Infra-estruturas: obrigatoriamente ligadas às redes públicas.
 
 4 - Aos loteamentos que tenham por objecto áreas de construção degradada ou de indústrias e oficinas não compatíveis com usos urbanos poderá ser aplicado o índice de utilização bruto de 1,2 com uma cércea máxima de três pisos ou 9,5 m.
 
-5 - A construção em parcelas ou lotes já existentes ou resultantes de destaque, nos termos da legislação em vigor, bem como a alteração das construções existentes, desde que a parcela tenha uma frente mínima de 10 m, ficando sujeita às seguintes regras:
+5 - A construção em parcelas ou lotes já existentes ou resultantes de destaque nos termos da legislação em vigor, bem como a alteração das construções existentes, fica sujeita às seguintes regras:
 
 a) Índice de utilização líquido: 1,8, aplicável a uma profundidade máxima de 20 m;
 
@@ -41,3 +41,5 @@ c) Número máximo de pisos: três ou 9,5 m de cércea;
 d) Têm de ser garantidos os alinhamentos estabelecidos pelas construções existentes ou que venham a ser fixados pela Câmara Municipal;
 
 e) Infra-estruturas: obrigatoriamente ligadas às redes públicas.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.

@@ -4,7 +4,7 @@
 
 2 - Os espaços urbanizáveis para fins comerciais/industriais integram as seguintes categorias, em função das suas características e usos predominantes, conforme delimitação na planta de ordenamento-síntese:
 
-a) Espaço urbanizável para fins comerciais/industriais I - EN 125, a nascente de Olhão;
+a) Espaço urbanizável para fins comerciais/industriais I - Belmonte de Baixo, a poente da cidade de Olhão.
 
 b) Espaço urbanizável para fins comerciais/industriais II - Piares, a norte da Quinta de Marim.
 
@@ -63,3 +63,5 @@ c) Cércea máxima: 12 m;
 d) Infra-estruturas: obrigatoriamente ligadas às redes públicas;
 
 e) Estacionamento: um lugar por 100 m2 de superfície de pavimento.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.

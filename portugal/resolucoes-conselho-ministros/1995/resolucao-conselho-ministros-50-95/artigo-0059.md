@@ -2,7 +2,7 @@
 
 1 - A elaboração de planos de urbanização e de pormenor deve garantir a necessária infra-estruturação urbana e a disponibilização das áreas necessárias aos equipamentos colectivos e espaços verdes e fica sujeita aos seguintes parâmetros:
 
-Área utilizável: 40%;
+Área utilizável: =< 40%;
 
 Índice máximo de utilização bruto: 1,0;
 
@@ -18,7 +18,7 @@ Infra-estruturas: obrigatoriamente ligadas às redes públicas.
 
 3 - Operações de loteamento urbano destinado à habitação, comércio, serviços e equipamentos:
 
-Área utilizável: 40%;
+Área utilizável: =< 40%;
 
 Densidade habitacional máxima: 50 fogos/hectare;
 
@@ -32,4 +32,6 @@ Estacionamento: um lugar por 100 m2 de superfície de pavimento, a distribuir po
 
 Infra-estruturas: obrigatoriamente ligadas às redes públicas.
 
-4 - No espaço urbanizável I é permitida a realização de obras de alteração, bem como de conservação dos edifícios existentes.
+4 - No espaço urbanizável I é permitida a realização de obras de alteração e ampliação, bem como de conservação dos edifícios existentes.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.

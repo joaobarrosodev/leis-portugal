@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-05-31 | Resolução do Conselho de Ministros n.º 50/95 |
+| 1997-09-03 | Resolução do Conselho de Ministros n.º 143/97 |

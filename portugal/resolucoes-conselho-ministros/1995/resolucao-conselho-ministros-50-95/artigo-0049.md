@@ -42,12 +42,12 @@ b) Índice máximo de utilização bruta: 1,0, aplicável à área que exceda os
 
 6 - A construção em parcelas já existentes ou resultantes de destaque, nos termos da legislação em vigor, bem como a alteração das construções existentes, fica sujeita às seguintes regras:
 
-a) Frente mínima de parcela: 10 m;
+a) Cércea máxima: igual à média dos edifícios confinantes, caso não sejam definidas cérceas diferentes em plano de pormenor, estudos de conjunto ou Regulamento Municipal de Edificações Urbanas;
 
-b) Cércea máxima: igual à média dos edifícios confinantes, caso não sejam definidas cérceas diferentes em plano de pormenor, estudos de conjunto ou Regulamento Municipal de Edificações Urbanas;
+b) Número máximo de pisos: cinco pisos, salvo se for definida outra em plano de urbanização ou plano de pormenor;
 
-c) Número máximo de pisos: cinco pisos, salvo se for definida outra em plano de urbanização ou plano de pormenor;
+c) Garantia dos alinhamentos estabelecidos pelas construções existentes ou que venham a ser fixados pela Câmara Municipal;
 
-d) Garantia dos alinhamentos estabelecidos pelas construções existentes ou que venham a ser fixados pela Câmara Municipal;
+d) Infra-estruturas: obrigatoriamente ligadas às redes públicas.
 
-e) Infra-estruturas: obrigatoriamente ligadas às redes públicas.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.

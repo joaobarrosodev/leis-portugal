@@ -10,18 +10,10 @@ Em caso de ruína eminente comprovada por vistoria municipal;
 
 Quando o edifício for considerado de manutenção inconveniente perante a apresentação de elementos elucidativos da pretensão, nomeadamente armazéns, anexos de edifícios principais, edifícios dissonantes que descaracterizem o conjunto edificado em que se integram ou construções cuja demolição seja necessária para melhorar a salubridade e ou a segurança dos edifícios confinantes;
 
-b) Nos casos em que, nos termos da alínea anterior, seja permitida a demolição, a nova edificação a erigir deverá obedecer às seguintes regras:
-
-O edifício deverá integrar-se de forma harmoniosa no conjunto existente, respeitando a morfologia e volumetria da zona envolvente;
-
-A superfície total de pavimento não poderá ser superior ao existente antes da demolição;
-
-O número máximo de pisos é de três;
+b) Nos casos em que, nos termos da alínea anterior, seja permitida a demolição, a nova edificação deverá integrar-se de forma harmoniosa no conjunto existente, respeitando a morfologia e volumetria da zona envolvente, não podendo o número de pisos ser superior a três;
 
 c) Admite-se o preenchimento de parcelas livres e a remodelação ou ampliação de edifícios existentes desde que se integrem de forma harmoniosa no conjunto existente, respeitando a morfologia e volumetria da zona envolvente, não podendo ultrapassar a cércea máxima dos edifícios confinantes;
 
-d) Admite-se a instalação de actividades terciárias, turismo e artesanato desde que:
+d) Admite-se a instalação de actividades terciárias, turismo e artesanato desde que se integrem de forma harmoniosa no conjunto existente respeitando a volumetria da zona envolvente.
 
-Seja respeitada a volumetria da zona envolvente;
-
-A superfície total de pavimento não exceda o existente antes da remodelação.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.

@@ -4,7 +4,7 @@
 
 Não represente encargos adicionais para a autarquia, nomeadamente quanto à realização de infra-estruturas;
 
-A superfície total de pavimento para habitação não pode ultrapassar 200 m2;
+A superfície total de pavimento não pode ultrapassar 300 m2;
 
 Número máximo de pisos: dois ou 6,5 m de cércea;
 
@@ -14,7 +14,7 @@ Infra-estruturas, sem prejuízo do disposto no artigo 17.º do presente Regulame
 
 Número máximo de pisos: dois ou 6,5 m de cércea;
 
-A superfície de pavimento poderá ser acrescida desde que o total da construção não exceda 250 m2, exceptuando-se os edifícios que já tenham área superior, caso em que não será permitido qualquer aumento de área;
+A superfície de pavimento poderá ser acrescida desde que o total da construção não exceda 300 m2, exceptuando-se os edifícios que já tenham área superior, caso em que não será permitido qualquer aumento de área;
 
 Deverão ser mantidas as características arquitectónicas e construtivas preexistentes;
 
@@ -43,3 +43,5 @@ O edifício só pode destinar-se a uma única habitação ou a instalações par
 Número máximo de pisos: dois ou 6,5 m de cércea;
 
 Infra-estruturas: sem prejuízo do disposto no artigo 17.º do presente Regulamento, admitem-se sistemas autónomos de abastecimento de água e de tratamento de esgotos de acordo com legislação específica, à excepção das áreas localizadas em espaços agrícolas condicionados.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 143/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-1997-197290), publicado em 1997-08-29.
