@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-02-07 | Decreto do Presidente da República n.º 5/98 |
+| 1998-02-27 | Declaração de Rectificação n.º 6/98 |
