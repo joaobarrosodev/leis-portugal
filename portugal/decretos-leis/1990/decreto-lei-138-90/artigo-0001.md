@@ -2,8 +2,14 @@
 
 1 - Todos os bens destinados à venda a retalho devem exibir o respectivo preço de venda ao consumidor.
 
-2 - Os géneros alimentícios e os produtos não alimentares postos à disposição do consumidor devem conter também o preço da unidade de medida, quer sejam comercializados a granel ou pré-embalados, em quantidades preestabelecidas ou em quantidades variáveis.
+2 - Os géneros alimentícios e os produtos não alimentares postos à disposição do consumidor devem conter também o preço por unidade de medida.
 
-3 - O preço de venda e o preço da unidade de medida, seja qual for o suporte utilizado para os indicar, referem-se ao preço total expresso em moeda portuguesa, devendo incluir todas as taxas, de modo que o consumidor possa conhecer o montante exacto que tem a pagar.
+3 - Nos produtos vendidos a granel apenas deverá ser indicado o preço por unidade de medida.
 
-4 - Os géneros alimentícios comercializados nos hotéis, estabelecimentos similares e cantinas, desde que sejam consumidos no local de venda, são objecto de disposições especiais.
+4 - Sempre que as disposições comunitárias ou nacionais exijam a indicação do peso líquido e do peso líquido escorrido para determinados produtos pré-embalados, será suficiente indicar o preço por unidade de medida do peso líquido escorrido.
+
+5 - O preço de venda e o preço por unidade de medida, seja qual for o suporte utilizado para os indicar, referem-se ao preço total expresso em moeda com curso legal em Portugal, devendo incluir todos os impostos, taxas e outros encargos que nele sejam repercutidos, de modo que o consumidor possa conhecer o montante exacto que tem a pagar.
+
+6 - Os géneros alimentícios comercializados nos hotéis, estabelecimentos similares e cantinas, desde que sejam consumidos no local da venda, são objecto de disposições especiais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1999-321723), em vigor a partir de 1999-05-18

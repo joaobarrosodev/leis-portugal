@@ -12,7 +12,7 @@ d) Aos géneros alimentícios vendidos nos locais de produção agrícola;
 
 e) Aos produtos não alimentares vendidos em hasta pública, bem como à venda de objectos de arte e antiguidades.
 
-2 - A indicação do preço da unidade de medida a que se refere o n.º 2 do artigo 1.º não é aplicável:
+2 - A indicação do preço por unidade de medida a que se refere o n.º 2 do artigo 1.º não é aplicável:
 
 a) Aos géneros alimentícios e produtos não alimentares comercializados através de distribuidor automático;
 
@@ -26,16 +26,12 @@ e) Aos géneros alimentícios ou produtos não alimentares diferentes comerciali
 
 f) Aos produtos não alimentares destinados a serem misturados para obter um preparado e colocados numa mesma embalagem;
 
-g) Aos géneros alimentícios comercializados em embalagens até 50 gramas ou mililitros ou com mais de 10 quilogramas ou litros;
+g) Aos géneros alimentícios comercializados em embalagens até 50 g ou 50 ml ou com mais de 10 kg ou 10 l;
 
-h) Aos géneros alimentícios pré-embalados constantes do anexo I ao presente diploma, do qual faz parte integrante, quando comercializados segundo as gamas nele referidas;
+h) Aos géneros alimentícios ou produtos não alimentares dispensados da indicação de peso ou volume, nos termos da legislação em vigor;
 
-i) Aos produtos não alimentares pré-embalados constantes do anexo II ao presente diploma, do qual faz parte integrante, quando comercializados segundo as gamas nele referidas;
+i) Ao novo preço da unidade de medida dos géneros alimentícios facilmente perecíveis em caso de venda com desconto justificada pelo risco de alteração;
 
-j) Aos géneros alimentícios e produtos não alimentares contidos em embalagens colectivas, quando constituídas por embalagens individuais correspondentes a alguma das seguintes gamas de quantidades: 0,025 l, 0,050 l, 0,075 l, 0,1 l, 0,125 l e 0,150 l;
+j) Aos géneros alimentícios e produtos não alimentares quando o seu preço for idêntico ao preço de venda.
 
-l) Aos géneros alimentícios, ou produtos não alimentares dispensados da indicação de peso ou volume, nos termos da legislação em vigor;
-
-m) Ao novo preço da unidade de medida dos géneros alimentícios facilmente perecíveis em caso de venda com desconto justificada pelo risco de alteração;
-
-n) Aos géneros alimentícios e produtos não alimentares mencionados nos anexos I e II ao presente diploma, quando comercializados em quantidades inferiores ao mais baixo, ou superiores ao mais elevado, dos valores que constam nas gamas naqueles referidas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1999-321723), em vigor a partir de 1999-05-18

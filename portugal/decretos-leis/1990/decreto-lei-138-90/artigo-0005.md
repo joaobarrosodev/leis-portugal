@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Formas de indicação do preço
 
-1 - A indicação dos preços de venda e da unidade de medida deve ser feita de modo inequívoco, fácil e perfeitamente legível, através da utilização de letreiros, etiquetas ou listas, por forma a alcançar-se a melhor informação para o consumidor.
+1 - A indicação dos preços de venda e por unidade de medida deve ser feita em dígitos de modo visível, inequívoco, fácil e perfeitamente legível, através da utilização de letreiros, etiquetas ou listas, por forma a alcançar-se a melhor informação para o consumidor.
 
 2 - Para efeitos do disposto no número anterior considera-se:
 
@@ -17,3 +17,7 @@ c) Lista, todo o suporte onde sejam indicados os preços de vários bens ou serv
 5 - Os bens ou prestações de serviço, vendidos ao mesmo preço e expostos ao público em conjunto, podem ser objecto de uma única marcação de preço.
 
 6 - Quando o preço indicado não compreender um elemento ou prestação de serviço indispensável ao emprego ou à finalidade do bem ou serviço proposto, essa particularidade deve estar explicitamente indicada.
+
+7 - Sem prejuízo da informação relativa a outras formas de pagamento, deve ser indicado sempre o preço a pronto pagamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1999-321723), em vigor a partir de 1999-05-18

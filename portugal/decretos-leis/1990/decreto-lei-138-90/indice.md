@@ -20,17 +20,21 @@
 
 [Artigo 9.º — Regulamentação especial](artigo-0009.md)
 
-[Artigo 10.º — Indicação dos preços dos serviços](artigo-0010.md)
+[Artigo 10.º — Indicação do preço dos serviços](artigo-0010.md)
 
 [Artigo 11.º — Infracções](artigo-0011.md)
 
 [Artigo 12.º — Fiscalização, instrução dos processos e aplicação das coimas](artigo-0012.md)
 
-[Artigo 13.º — Aplicação às regiões autónomas](artigo-0013.md)
+[Artigo 13.º — Destino do montante das coimas](artigo-0013.md)
 
-[Artigo 14.º — Revogação](artigo-0014.md)
+[Artigo 14.º — Aplicação às Regiões Autónomas](artigo-0014.md)
 
-[Artigo 15.º — Entrada em vigor](artigo-0015.md)
+[Artigo 15.º — Revogação](artigo-0015.md)
+
+[Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Géneros alimentícios pré-embalados em quantidades preestabelecidas a que se refere o artigo 4.º](anexo-i/anexo.md)
 
