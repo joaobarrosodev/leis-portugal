@@ -1,0 +1,3 @@
+###### Artigo 7.º — Transparência
+
+As eventuais condições e preços normais aplicáveis à reutilização de documentos detidos por organismos públicos são pré-estabelecidos e publicados, quando possível e adequado, por via electrónica. A pedido, o organismo do sector público indicará a base de cálculo utilizada para estabelecer o preço publicado. O organismo do sector público em questão deve indicar ainda quais os factores que serão tidos em conta no cálculo dos preços, em casos atípicos. Os organismos do sector público garantirão que os requerentes da reutilização de documentos sejam informados das vias de recurso de que dispõem para poderem contestar as decisões ou práticas que os afectam.
