@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-11-15 | Decreto n.º 47314 |
+| 1970-04-09 | leis-portugal (ato por identificar) |
