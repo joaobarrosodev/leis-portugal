@@ -1,4 +1,6 @@
-Despacho Regulamentar n.º 80/85
+Decreto Regulamentar n.º 80/85
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-546396), publicado em 1985-12-31.
 
 de 4 de Dezembro
 
