@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-02-13 | Decreto-Lei n.º 20/86 |
+| 1996-03-28 | Lei n.º 10-B/96 |
