@@ -1,0 +1,15 @@
+### CAPÍTULO VI Importações provenientes de países terceiros — Artigo 29º
+
+1. A admissão ou manutenção nas listas dos países terceiros previstas na legislação comunitária e a partir dos quais os Estados-membros estão autorizados a importar animais e produtos de origem animal abrangidos pela presente directiva depende da apresentação, pelo país terceiro em questão, de um plano que especifique as garantias dadas por esse país em matéria de vigilância dos grupos de resíduos e substâncias referidos no anexo I. Esse plano deve ser actualizado a pedido da Comissão, designadamente quando tal for exigido pelos controlos referidos no nº 3.
+
+O disposto no artigo 8º sobre prazos de apresentação e de actualização dos planos é aplicável aos planos a apresentar por países terceiros.
+
+As garantias devem ter um efeito pelo menos equivalente ao resultante das garantias previstas na presente directiva e, em especial, satisfazer as exigências do artigo 4º e especificar os elementos previstos no artigo 7º da presente directiva, bem como preencher os requisitos do nº 2 do artigo 11º da Directiva 96/22/CE.
+
+A Comissão aprovará o plano em questão nos termos do procedimento previsto no artigo 33º Segundo o mesmo procedimento, podem ser aceites garantias alternativas às resultantes da aplicação da presente directiva.
+
+2. A inscrição de um país terceiro nas listas dos países terceiros previstas na legislação comunitária ou o benefício do «prelisting» podem, se não forem respeitadas as exigências previstas no nº 1, ser suspensos nos termos do procedimento previsto no artigo 33º, a pedido de um Estado-membro ou por iniciativa da Comissão.
+
+3. O cumprimento das exigências e garantias constantes dos planos apresentados pelos países terceiros em questão será verificado por ocasião dos controlos previstos no artigo 5º da Directiva 72/462/CEE (22) e nas Directivas 90/675/CEE (23) e 91/496/CEE (24).
+
+4. Os Estados-membros informarão anualmente a Comissão dos resultados dos controlos de resíduos realizados em animais e produtos importados a partir de países terceiros, nos termos das Directivas 90/675/CEE e 91/496/CEE.

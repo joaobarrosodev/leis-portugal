@@ -1,0 +1,25 @@
+###### Artigo 14º
+
+1. Cada Estado-membro designará, pelo menos, um laboratório nacional de referência, devendo atribuir-se cada resíduo ou grupo de resíduos a um único laboratório nacional de referência.
+
+Todavia, até 31 de Dezembro de 2000, os Estados-membros poderão continuar a atribuir a análise de um mesmo resíduo ou grupo de resíduos a vários laboratórios nacionais designados antes da data de adopção da presente directiva.
+
+A lista dos laboratórios assim designados será elaborada nos termos do procedimento previsto no artigo 33º
+
+Compete a esses laboratórios:
+
+- coordenar as actividades dos laboratórios nacionais de rotina responsáveis pelas análises dos resíduos e, em especial, as normas e métodos de análise para cada resíduo ou grupo de resíduos em causa,
+
+- prestar assistência à autoridade competente na organização do plano de vigilância dos resíduos,
+
+- organizar periodicamente testes comparativos para cada resíduo ou grupo de resíduos para os quais foram designados,
+
+- garantir a observância dos limites estabelecidos pelos laboratórios nacionais,
+
+- assegurar a difusão das informações fornecidas pelos laboratórios comunitários de referência,
+
+- garantir ao seu pessoal a possibilidade de participar nos estágios de aperfeiçoamento organizados pela Comissão ou pelos laboratórios comunitários de referência.
+
+2. Os laboratórios comunitários de referência são os designados no capítulo 1 do anexo V.
+
+Os poderes e as condições de actividade destes laboratórios são definidos no capítulo 2 do anexo V.

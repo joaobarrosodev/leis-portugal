@@ -1,0 +1,3 @@
+###### Artigo 17º
+
+Em caso de verificação da existência de um tratamento ilegal, a autoridade competente deve certificar-se de que a ou as explorações de criação postas em causa durante os controlos referidos na alínea b) do artigo 13º são imediatamente colocadas sob controlo oficial. Além disso, a autoridade competente deve certificar-se de que todos os animais em questão ostentam uma marca ou uma identificação oficial e de que, numa primeira fase, é efectuada uma colheita de amostras oficiais sobre uma amostragem estatisticamente representativa, que assente em bases científicas reconhecidas a nível internacional.
