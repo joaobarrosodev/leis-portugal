@@ -1,11 +1,21 @@
 ###### Artigo 5.º — Inelegibilidade
 
-1 - São inelegíveis para o Parlamento Europeu:
+São inelegíveis para o Parlamento Europeu:
 
-a) Os cidadãos abrangidos por qualquer inelegibilidade prevista em normas comunitárias aplicáveis;
+a) O Presidente da República;
 
-b) Os cidadãos abrangidos por qualquer das inelegibilidades gerais previstas na legislação aplicável à eleição de deputados à Assembleia da República;
+b) O Primeiro-Ministro;
 
-c) Os membros do Governo, de órgão de governo próprio de região autónoma, do Governo ou da Assembleia Legislativa de Macau e os governadores civis em funções à data da apresentação das candidaturas, bem como os juízes do Tribunal Constitucional não abrangidos pelo disposto na alínea anterior.
+c) Os governadores civis e vice-governadores civis em exercício de funções;
 
-2 - A inelegibilidade referida na alínea c) do número anterior não tem lugar quando as entidades nela referidas façam prova da suspensão das respectivas funções à data da apresentação das candidaturas, mantendo-se a suspensão até ao dia das eleições.
+d) Os cidadãos abrangidos por qualquer das inelegibilidades gerais previstas na legislação aplicável à eleição dos deputados à Assembleia da República;
+
+e) Aqueles que exerçam funções diplomáticas à data da apresentação das candidaturas, desde que não incluídos na alínea anterior;
+
+f) Os juízes em exercício de funções, não abrangidos pela alínea d);
+
+g) Os membros da Comissão Nacional de Eleições;
+
+h) Os cidadãos abrangidos por qualquer inelegibilidade prevista em normas comunitárias aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/lei/4-1994-275395)

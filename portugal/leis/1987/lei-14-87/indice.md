@@ -20,6 +20,10 @@
 
 [Artigo 9.º — Apresentação de candidaturas](artigo-0009.md)
 
+[Artigo 9.º-A — Requisitos especiais de apresentação de candidaturas](artigo-0009-a.md)
+
+[Artigo 9.º-B — Assembleias eleitorais](artigo-0009-b.md)
+
 [Artigo 10.º — Campanha eleitoral](artigo-0010.md)
 
 [Artigo 11.º — Boletins de voto](artigo-0011.md)
@@ -29,6 +33,10 @@
 [Artigo 13.º — Contencioso eleitoral](artigo-0013.md)
 
 [Artigo 14.º — Ilícito eleitoral](artigo-0014.md)
+
+[Artigo 14.º-A — Candidatura múltipla](artigo-0014-a.md)
+
+[Artigo 14.º-B — Voto múltiplo](artigo-0014-b.md)
 
 [Artigo 15.º — Duração transitória do mandato](artigo-0015.md)
 
