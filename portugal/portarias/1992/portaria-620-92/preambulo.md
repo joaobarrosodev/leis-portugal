@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Meca, município de Alenquer, com uma área de 1408 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Meca, município de Alenquer, com a área de 968,0760 ha.
+
+> Alterado pelo/a [Portaria n.º 740/97](https://diariodarepublica.pt/dr/detalhe/portaria/740-1997-193421), publicado em 1997-08-25.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 740/97](https://diariodarepublica.pt/dr/detalhe/portaria/740-1997-193421), publicado em 1997-08-25.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores do Município de Alenquer (registo da Direcção-Geral das Florestas n.º 3.482.89), com sede na Rua de Sacadura Cabral, bloco social, cave, esquerdo, Alenquer, a zona de caça associativa da freguesia de Meca (processo n.º 908 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Maio de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/147b00/30753075.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/195b00/43954395.pdf)
