@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 270/2003
+
+Define as condições de prestação dos serviços de transporte ferroviário por caminho de ferro e de gestão da infra-estrutura
+
+- Identificador: `pt:dre:466832:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-58605750)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2003/decreto-lei-270-2003.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2003-10-28 | Decreto-Lei n.º 270/2003 |
