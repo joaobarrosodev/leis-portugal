@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-06-28 | leis-portugal (ato por identificar) |
+| 2001-04-11 | Portaria n.º 345/2001 |
