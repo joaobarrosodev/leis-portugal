@@ -1,22 +1,6 @@
-### CAPÍTULO III — Gestão financeira e patrimonial
+###### Artigo 17.º
 
-Art. 15.º - 1 - A gestão financeira e patrimonial do SNR bem como a sua administração são orientadas pelos princípios da gestão por objectivos e do controlo orçamental e financeiro dos resultados.
-
-2 - Para execução do disposto no número anterior, será assegurado o estabelecimento de um sistema de informação integrada e de difusão das informações necessárias à elaboração de programas e à sua correcta execução.
-
-3 - Na gestão administrativa, financeira e patrimonial do SNR observar-se-ão os seguintes instrumentos de previsão e controlo:
-
-a) Planos de actividades e financeiros anuais e plurianuais;
-
-b) Relatório de actividades e conta de gerência anuais;
-
-c) Documentos de avaliação de resultados.
-
-Art. 16.º - 1 - O SNR pode aceitar doações, heranças ou legados, carecendo da competente autorização quando envolvam encargos.
-
-2 - O SNR pode adquirir, alienar ou onerar os bens, móveis e imóveis, que integrem o respectivo património, nos termos legais.
-
-Art. 17.º - 1 - Constituem receitas do SNR:
+1 - Constituem receitas do SNR:
 
 a) As dotações atribuídas no Orçamento do Estado;
 

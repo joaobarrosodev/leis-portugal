@@ -1,8 +1,6 @@
-### CAPÍTULO I — Natureza e atribuições
+###### Artigo 2.º
 
-Artigo 1.º O Secretariado Nacional de Reabilitação, adiante abreviadamente designado por SNR, é uma pessoa colectiva de direito público dotada de autonomia administrativa, que funciona sob tutela do Ministro do Emprego e da Segurança Social.
-
-Art. 2.º O SNR tem por atribuições:
+O SNR tem por atribuições:
 
 a) Contribuir para a definição da política nacional de reabilitação de deficientes e para a sua concretização;
 
