@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e dispensada a a
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos situados na freguesia do Carvalhal, concelho do Bombarral, com uma área total de 2950 ha, constantes da planta anexa a este diploma.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Carvalhal, município do Bombarral, com a área de 2620,2844 ha.
+
+> Alterado pelo/a [Portaria n.º 872/97](https://diariodarepublica.pt/dr/detalhe/portaria/872-1997-644493), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 872/97](https://diariodarepublica.pt/dr/detalhe/portaria/872-1997-644493), publicado em 1997-09-10.
 
 2.º Nesta área é concessionada à Associação de Caçadores da Freguesia do Carvalhal a exploração de uma zona de caça associativa (processo n.º 142 da Direcção-Geral das Florestas), por um período de 12 anos.
 
@@ -30,4 +36,4 @@ Assinada em 27 de Setembro de 1989.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1989/10/23700/44974497.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48084809.pdf)
