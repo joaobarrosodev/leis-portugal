@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-09-23 | Directiva 80/876/CEE do Conselho, de 15 de Julho de 1980 |
+| 2003-12-11 | leis-portugal (ato por identificar) |
