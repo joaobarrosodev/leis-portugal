@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-08-15 | Decreto-Lei n.º 255/93 |
 | 1995-01-01 | Decreto-Lei n.º 267/94 |
 | 1996-06-01 | Decreto-Lei n.º 67/96 |
+| 1997-01-01 | Decreto-Lei n.º 224-A/96 |
