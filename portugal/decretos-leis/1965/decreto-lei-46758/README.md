@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-12-18 | Decreto-Lei n.º 46758 |
+| 1974-12-28 | leis-portugal (ato por identificar) |
