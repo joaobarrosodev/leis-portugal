@@ -106,7 +106,9 @@ b) Às ajudas de custo fixadas na lei geral, tal como se tivessem de se deslocar
 
 Se, porém, mais de um serviço de assistência for prestado no mesmo local, na mesma ocasião ou sucessivamente, a mercadoria pertencer ao mesmo dono e os respectivos despachos forem solicitados pelo mesmo despachante, somente corresponderá um subsídio de deslocação ou transporte ao conjunto daqueles serviços, salvo quando sejam interrompidos por espaço igual ou superior a 1 hora.
 
-9.ª As taxas de tráfego de assistência, com excepção das fixadas no artigo 8.º, que terão o destino indicado na respectiva nota, pertencem 50% ao Estado e o remanescente constituirá receita do cofre aludido no artigo 319.º da Reforma Aduaneira.
+9.ª As taxas de tráfego de assistência, com excepção das fixadas no artigo 8.º, que terão o destino indicado na respectiva nota, pertencem 50% ao Estado e, do remanescente, metade pertence aos funcionários que prestarem o serviço e a outra metade constituirá receita do Cofre aludido no artigo 319.º da Reforma Aduaneira.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520020), publicado em 1984-08-31.
 
 10.ª As despesas de transporte e as ajudas de custo serão recebidas por inteiro pelos funcionários e por intermédio dos tesoureiros das alfândegas. Os subsídios de deslocação serão distribuídos pelos funcionários, de acordo com o estabelecido por despacho ministerial.
 
@@ -183,6 +185,10 @@ a) Os fixados no artigo 2.º, segundo o que na respectiva nota se encontra deter
 b) Os fixados no artigo 4.º, integralmente aos funcionários;
 
 c) Os fixados nos artigos 3.º, 5.º, 6.º e 7.º, 50% ao Estado, e o remanescente constituíra receita do cofre de emolumentos referido no artigo 319.º da Reforma Aduaneira.
+
+1) Metade aos funcionários dos quadros aduaneiros que os prestarem e a outra metade constituirá receita do Cofre de emolumentos referido no artigo 319.º da Reforma Aduaneira;
+
+2) Aos graduados e praças da Guarda Fiscal que os houverem prestado.
 
 10.ª Os emolumentos a que se referem os artigos 5.º e 6.º não são devidos, nas casas fiscais da fronteira, pelo serviço de conferência de trânsito ou transferência de mercadorias quando esse serviço seja realizado dentro das horas do expediente ordinário.
 
