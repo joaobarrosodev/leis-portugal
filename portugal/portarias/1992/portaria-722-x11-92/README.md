@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-07-15 | Portaria n.º 722-X11/92 |
+| 1999-05-05 | Portaria n.º 937/97 e mais 1 ato |

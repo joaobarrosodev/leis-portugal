@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Arranhó, município de Arruda dos Vinhos, com uma área de 1958,0020 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Arranhó, município de Arruda dos Vinhos, com uma área de 1382,4863 ha.
+
+> Alterado pelo/a [Portaria n.º 302/99](https://diariodarepublica.pt/dr/detalhe/portaria/302-1999-332435), publicado em 1999-04-30.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 937/97](https://diariodarepublica.pt/dr/detalhe/portaria/937-1997-650321), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Freguesia de Arranhó (registo na Direcção-Geral das Florestas n.º 3.1003.91), com sede na Rua do 1.º de Maio, 26, Arranhó, Arruda dos Vinhos, a zona de caça associativa da Freguesia de Arranhó (processo n.º 1183 da Direcção-Geral das Florestas).
 
