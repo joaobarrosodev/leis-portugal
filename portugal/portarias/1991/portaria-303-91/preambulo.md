@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitas ao regime cinegético especial as propriedades integradas na totalidade da freguesia de Ventosa, concelho de Alenquer, com uma área total de 1929,3724 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Ventosa, município de Alenquer, com uma área de 2206,8044 ha.
+
+> Alterado pelo/a [Portaria n.º 899/94](https://diariodarepublica.pt/dr/detalhe/portaria/899-1994-595507), publicado em 1994-10-04.
 
 2.º Nesta área, até ao dia 31 de Maio de 1997, é concessionada à Associação de Caçadores Olho-Alvo (registo na Direcção-Geral das Florestas n.º 3.649.90) a exploração de uma zona de caça associativa (processo n.º 560 da Direcção-Geral das Florestas).
 
