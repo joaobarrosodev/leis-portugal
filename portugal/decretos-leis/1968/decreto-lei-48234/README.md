@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-01-31 | Decreto-Lei n.º 48234 |
+| 1979-09-10 | leis-portugal (ato por identificar) |
