@@ -1,5 +1,5 @@
-###### ARTIGO 1.º — (Autarquias locais)
+###### Artigo 1.º — (Autarquias locais)
 
-1. A organização democrática do Estado compreende a existência de autarquias locais.
+(Revogado.)
 
-2. As autarquias locais são pessoas colectivas territoriais dotadas de órgãos representativos, que visam a prossecução de interesses próprios das populações respectivas.
+> Revogado pelo/a [Decreto-Lei n.º 100/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1984-661715), publicado em 1984-03-29, com efeitos a partir de 1984-04-28.
