@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-02-15 | Decreto-Lei n.º 75-A/91 |
+| 1994-01-01 | Decreto-Lei n.º 19/94 |

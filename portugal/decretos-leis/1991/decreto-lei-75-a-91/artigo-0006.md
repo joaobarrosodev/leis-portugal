@@ -8,7 +8,7 @@ b) Obras de remodelação em instalações directamente ligadas à actividade pr
 
 c) Material de carga directamente afecto à actividade principal;
 
-d) Material de transporte directamente afecto à actividade principal, nos casos em que seja indispensável à boa execução do projecto;
+d) Material de transporte directamente afecto à actividade principal, apenas nos casos em que a reduzida dimensão da empresa ou o tipo de actividade não justificam a contratação de serviços de transporte;
 
 e) Assistência técnica e elaboração de estudos directamente ligados à realização do investimento, com excepção daqueles que tenham sido concluídos há mais de um ano à data de apresentação da candidatura.
 
@@ -17,3 +17,5 @@ e) Assistência técnica e elaboração de estudos directamente ligados à reali
 3 - Exclui-se da noção de aplicações relevantes toda e qualquer despesa efectuada com aquisição de imóveis, trespasses, terrenos, mobiliário, equipamentos sociais, veículos ligeiros de passageiros, veículos ligeiros mistos com peso bruto inferior a 2500 kg, bem como com equipamentos que não sejam adquiridos em primeira mão.
 
 4 - O cálculo das aplicações relevantes é efectuado a preços correntes.
+
+> Alterado pelo/a [Decreto-Lei n.º 19/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1994-496132), publicado em 1994-01-25.
