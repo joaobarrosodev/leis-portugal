@@ -1,9 +1,11 @@
 ###### Artigo único
 
-Pela prestação de todos os serviços aduaneiros conducentes ao desalfandegamento das mercadorias importadas e verificadas nos terminais TIR cobrar-se-á, por cada bilhete de despacho, a taxa de serviço englobada de 0,4% sobre o valor CIF das mercadorias a importar, num mínimo de 2000$00.
-
-Da totalidade da receita proveniente desta taxa, 50% constituirá receita do Estado, 25% constituirá receita a repartir equitativamente pelos cofres de emolumentos referidos no artigo 319.º da Reforma Aduaneira e o remanescente reverterá a favor do cofre de subsídios de deslocação.
+(Revogado.)
 
 Terminal Internacional Rodoviário de Alverca
 
 REGULAMENTO INTERNO
+
+> Alterado pelo/a [Decreto-Lei n.º 36/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1985-327824), publicado em 1985-02-06.
+
+> Revogado pelo/a [Decreto-Lei n.º 136/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1986-228849), publicado em 1986-06-12, com efeitos a partir de 1986-06-17.
