@@ -76,7 +76,9 @@
 
 [Artigo 17.º — Definição e efeitos da consulta prévia](anexo/artigo-0017.md)
 
-## Parte II — Dos benefícios fiscais nos impostos sobre o rendimento
+## Parte II — Dos benefícios fiscais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
 ### Capítulo I — Do sistema financeiro e mercado de capitais
 
@@ -112,9 +114,15 @@
 
 [Artigo 30.º-B — Fundos de garantia](anexo/artigo-0030-b.md)
 
+[Artigo 30.º-C — Empresas portuguesas no estrangeiro](anexo/artigo-0030-c.md)
+
+[Artigo 30.º-D — Empresas armadoras da marinha mercante nacional](anexo/artigo-0030-d.md)
+
 [Artigo 31.º — Acções cotadas em bolsa](anexo/artigo-0031.md)
 
 [Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
+
+[Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
 
 [Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
 
@@ -161,6 +169,8 @@
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
 [Artigo 49.º-A — Grandes projectos de investimento](anexo/artigo-0049-a.md)
+
+[Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
 
 ## Parte III — Dos benefícios fiscais na contribuição autárquica
 

@@ -1,6 +1,6 @@
 ###### Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos destinados à habitação
 
-1 - Ficam isentos, nos termos da tabela a que se refere o n.º 5, os prédios ou partes de prédios urbanos habitacionais construídos, ampliados, melhorados ou adquiridos destinados à habitação própria permanente e sejam efectivamente afectos a tal fim, no prazo de seis meses após a aquisição ou a conclusão da construção, da ampliação ou dos melhoramentos, salvo por motivo não imputável ao beneficiário.
+1 - Ficam isentos, nos termos da tabela a que se refere o n.º 5, os prédios ou parte de prédios urbanos habitacionais construídos, ampliados, melhorados ou adquiridos destinados à habitação própria permanente e sejam efectivamente afectos a tal fim, no prazo de seis meses após a aquisição ou a conclusão da construção, da ampliação ou dos melhoramentos, salvo por motivo não imputável ao beneficiário, devendo o pedido de isenção ser apresentado pelos sujeitos passivos até ao termo dos 90 dias subsequentes àquele prazo.
 
 2 - É aplicável à isenção prevista no número anterior o disposto no n.º 2 do artigo 51.º
 
@@ -13,6 +13,8 @@
 (ver documento original)
 
 6 - Para efeitos de concessão e cessação da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 189/90 - Diário da República n.º 132/1990, Série I de 1990-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1990-575135), em vigor a partir de 1990-06-13
 

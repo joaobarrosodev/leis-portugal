@@ -12,6 +12,10 @@
 
 6 - São isentos de IRS ou de IRC os rendimentos pagos por entidades instaladas nas zonas francas a utentes dos seus serviços, desde que não residentes em território português.
 
-7 - O regime fiscal previsto nos n.os 1 a 4, salvo a data indicada no n.º 2, que será 31 de Dezembro de 2017, será aplicado à empresa concessionária da exploração da zona franca, aos respectivos sócios ou titulares e aos actos e operações por ela praticados conexos com o seu objecto.
+7 - São isentos de selo os documentos, livros, papéis, contratos, operações, actos e produtos previstos na Tabela Geral do Imposto do Selo respeitantes a entidades licenciadas nas zonas francas da Madeira e da ilha de Santa Maria, salvo quando tenham por intervenientes ou destinatários entidades residentes em território nacional.
+
+8 - O regime fiscal previsto nos n.os 1 a 4, salvo a data indicada no n.º 2, que será 31 de Dezembro de 2017, será aplicado à empresa concessionária da exploração da zona franca, aos respectivos sócios ou titulares e aos actos e operações por ela praticados conexos como o seu objecto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505254), em vigor a partir de 1989-10-31
