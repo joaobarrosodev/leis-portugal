@@ -17,27 +17,3 @@ de 24 de Novembro
 Nestes termos:
 
 Usando da faculdade conferida pelo artigo 3.º, n.º 1, alínea 3), da Lei Constitucional n.º 6/75, de 26 de Março, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º As pensões devidas por acidentes de trabalho e doenças profissionais, independentemente da entidade responsável, são sempre calculadas com base na [Lei n.º 2137](https://diariodarepublica.pt/dr/detalhe/lei/2137-1968-256472), de 3 de Agosto de 1965, e [Decreto n.º 360/71](https://diariodarepublica.pt/dr/detalhe/decreto/360-1971-635246), de 21 de Agosto, e no salário anual de 48000$00, caso a retribuição real anual seja inferior a este valor.
-
-Art. 2.º Não estão abrangidas pelo disposto no artigo anterior as pensões resultantes de incapacidades inferiores a 30%.
-
-Art. 3.º - 1. As pensões já estabelecidas em tribunal de trabalho serão actualizadas em conformidade com o disposto nos artigos 1.º e 2.º
-
-2. A actualização a que se refere o número anterior será automática e imediata caso a responsabilidade esteja a cargo de entidade seguradora (companhia de seguros ou Caixa Nacional de Seguros de Doenças Profissionais), mas devendo a mencionada entidade fazer a correspondente comunicação ao tribunal do trabalho e competindo ao Ministério Público promover eventuais rectificações.
-
-3. Se a responsabilidade recair sobre entidades diferentes das constantes no número anterior, deverá o Ministério Público promover oficiosamente a actualização.
-
-Art. 4.º As disposições dos artigos antecedentes são identicamente aplicáveis sempre que as incapacidades resultantes de dois ou mais acidentes perfaçam incapacidade de 30% ou mais.
-
-Art. 5.º O aumento das pensões referido no artigo 1.º e a actualização referida no n.º 1 do artigo 3.º, caso sejam da responsabilidade das entidades seguradoras, não implicam a constituição das correspondentes reservas matemáticas.
-
-Art. 6.º O presente diploma produz efeitos a partir de 1 de Julho último.
-
-Visto e aprovado em Conselho de Ministros. - José Baptista Pinheiro de Azevedo - Vasco Fernando Leote de Almeida e Costa - Francisco Salgado Zenha - Jorge de Carvalho Sá Borges.
-
-Promulgado em 11 de Novembro de 1975.
-
-Publique-se.
-
-O Presidente da República, FRANCISCO DA COSTA GOMES.
