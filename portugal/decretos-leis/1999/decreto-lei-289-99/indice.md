@@ -130,6 +130,8 @@
 
 [Artigo 51.º — Entrada em vigor](artigo-0051.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A](anexo-a/anexo.md)
 
 [Anexo B](anexo-b/anexo.md)
