@@ -1,3 +1,15 @@
-###### ARTIGO 82.º — (Pessoalidade do voto)
+###### Artigo 82.º — (Pessoalidade de voto)
 
-O direito de sufrágio só pode ser exercido pelo cidadão eleitor. Não se consente forma alguma de representação.
+1 - O direito de sufrágio é exercido pelo cidadão eleitor, salvo o disposto nos números seguintes.
+
+2 - Podem exercer o direito de voto por intermédio de representante os membros das forças armadas, das forças militarizadas, bem como os trabalhadores das repartições civis do Estado, das autarquias locais, dos estabelecimentos hospitalares, das empresas públicas ou das empresas concessionárias de serviços públicos que, no dia da eleição, estiverem impedidos de se deslocarem à assembleia ou secção de voto em que se encontram inscritos, por imperativo do exercício das suas funções, devendo obrigatoriamente fazer prova desse impedimento.
+
+3 - Cada eleitor só poderá nomear validamente um representante e fá-lo-á através de documento isento de selo, com assinatura do representado reconhecida notarialmente. O representante deverá estar devidamente inscrito na mesma comissão de recenseamento do representado e só pessoalmente poderá exercer o direito de voto que lhe foi delegado.
+
+4 - Cada representante só poderá representar validamente um cidadão eleitor, excepto se este for membro das forças armadas. A representação envolve a transferência para o representante dos direitos e deveres que pertenciam ao representado na eleição de Deputados à Assembleia Constituinte.
+
+5 - Não poderá exercer pessoalmente o seu direito de voto o representado presente no dia da eleição na freguesia correspondente à assembleia de voto em que se encontra inscrito, se já tiver nomeado validamente representante seu.
+
+6 - No acto da votação, o representante, apresentando-se perante a mesa, deverá identificar-se ao presidente, nos termos da legislação eleitoral, exibindo também a procuração do representado e o documento autenticado pela autoridade hierarquicamente superior comprovativo da impossibilidade de exercício do direito de voto. O presidente da mesa, depois de apreciar a regularidade formal destes documentos e de reconhecer o votante como o representante validamente nomeado, dirá o nome do representado em voz alta e entregará o boletim de voto ao representante. Os nomes dos eleitores que votaram através de representante constarão obrigatoriamente da acta das operações eleitorais.
+
+> Alterado pelo/a [Decreto-Lei n.º 188-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-a-1975-688866), publicado em 1975-04-08.
