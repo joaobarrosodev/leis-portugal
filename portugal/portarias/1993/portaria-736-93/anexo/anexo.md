@@ -4,13 +4,17 @@ a) Na dependência da DRARN Norte:
 
 Divisão do Minho e Lima: sediada em Viana do Castelo, a sua área de jurisdição abrange os municípios de Arcos de Valdevez, Caminha, Melgaço, Monção, Paredes de Coura, Ponte da Barca, Ponte de Lima, Valença, Viana do Castelo e Vila Nova de Cerveira;
 
-Divisão do Cávado e Ave: sediada em Braga, a sua área de jurisdição abrange os municípios de Amares, Barcelos, Braga, Esposende, Terras de Bouro, Vila Verde, Fafe, Póvoa de Lanhoso, Vieira do Minho, Vila Nova de Famalicão e Santo Tirso;
+Divisão do Cávado e Ave: sediada em Braga, a sua área de jurisdição abrange os municípios de Amares, Barcelos, Braga, Esposende, Guimarães, Terras de Bouro, Vila Verde, Fafe, Póvoa de Lanhoso, Vieira do Minho, Vila Nova de Famalicão e Santo Tirso;
+
+> Alterado pelo/a [Portaria n.º 866/94](https://diariodarepublica.pt/dr/detalhe/portaria/866-1994-607126), publicado em 1994-09-27.
 
 Divisão do Grande Porto, Tâmega e Entre Douro e Vouga: sediada no Porto, a sua área de jurisdição abrange os municípios de Espinho, Gondomar, Maia, Matosinhos, Porto, Póvoa de Varzim, Valongo, Vila do Conde, Vila Nova de Gaia, Castelo de Paiva, Cabeceiras de Basto, Celorico de Basto, Amarante, Baião, Felgueiras, Lousada, Marco de Canaveses, Paços de Ferreira, Paredes, Penafiel, Mondim de Basto, Ribeira de Pena, Cinfães, Resende, Arouca, Feira, Oliveira de Azeméis, São João da Madeira e Vale de Cambra;
 
-Divisão do Douro: sediada em Vila Real, a sua área de jurisdicação abrange os municípios de Carrazeda de Ansiães, Freixo de Espada à Cinta, Torre de Moncorvo, Vila Flor, Vila Nova de Foz Côa, Alijó, Mesão Frio, Peso da Régua, Sabrosa, Santa Marta de Penaguião, Vila Real, Armamar, Lamego, Moimenta da Beira, Penedono, São João da Pesqueira, Sernancelhe, Tabuaço e Tarouca;
+Divisão do Douro: sediada em Régua, a sua área de jurisdição abrange os municípios de Carrazeda de Ansiães, Freixo de Espada à Cinta, Torre de Moncorvo, Vila Flor, Vila Nova de Foz Côa, Alijó, Mesão Frio, Peso da Régua, Sabrosa, Santa Marta de Penaguião, Vila Real, Armamar, Lamego, Moimenta da Beira, Penedono, São João da Pesqueira, Sernancelhe, Tabuaço e Tarouca;
 
-Divisão do Alto Douro e Trás-os-Montes: sediada em Bragança, abrange os municípios de Aflândega da Fé, Bragança, Macedo de Cavaleiros, Miranda do Douro, Mirandela, Mogadouro, Vimioso, Vinhais, Boticas, Chaves, Montalegre, Murça, Valpaços e Vila Pouca de Aguiar.
+Divisão do Alto Douro e Trás-os-Montes: sediada em Mirandela, abrange os municípios de Alfândega da Fé, Bragança, Macedo de Cavaleiros, Miranda do Douro, Mirandela, Mogadouro, Vimioso, Vinhais, Boticas, Chaves, Montalegre, Murça, Valpaços e Vila Pouca de Aguiar.
+
+> Alterado pelo/a [Portaria n.º 866/94](https://diariodarepublica.pt/dr/detalhe/portaria/866-1994-607126), publicado em 1994-09-27.
 
 b) Na dependência da DRARN Centro:
 
