@@ -16,7 +16,9 @@ b) Motoristas profissionais de veículos automóveis ligeiros de passageiros em 
 
 c) Motoristas profissionais, exercendo a profissão por conta de outrem, residentes no concelho de Oeiras há mais de um ano;
 
-d) Indústrias de transportes com sede ou residência no concelho de Oeiras há mais de um ano;
+d) Industriais de transportes com sede ou residência no concelho de Oeiras há mais de um ano;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 60/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-1994-176518), publicado em 1994-04-30.
 
 e) Concorrentes com carta de condução residentes no concelho de Oeiras há mais de um ano.
 
