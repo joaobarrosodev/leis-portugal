@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-12-26 | Decreto-Lei n.º 461/82 |
 | 1983-05-30 | Decreto-Lei n.º 217/83 |
 | 1985-03-09 | Decreto-Lei n.º 54/85 |
+| 1988-11-14 | Decreto-Lei n.º 403/88 |
