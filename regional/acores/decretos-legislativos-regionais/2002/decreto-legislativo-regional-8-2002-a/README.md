@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 8/2002/A
+
+Estabelece o regime jurídico da atribuição do acréscimo regional ao salário mínimo, do complemento regional de pensão
+
+- Identificador: `pt:dre:303252:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2002-119420465)
+- Registo no leis-portugal: `data/regional/acores/decretos-legislativos-regionais/2002/decreto-legislativo-regional-8-2002-a.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2002-04-10 | Decreto Legislativo Regional n.º 8/2002/A |
