@@ -1,11 +1,15 @@
 ###### Artigo 7.º
 
-1 - Cabe ao INH, directamente ou através de instituições de crédito, conceder empréstimos destinados a financiar:
+1 - Os financiamentos referidos no n.º 1 do artigo anterior são concedidos em partes iguais de comparticipação e de empréstimo e estão sujeitos aos seguintes limites máximos:
 
-a) Até 50% do custo de aquisição e de infra-estruturação dos terrenos, bem como do custo de construção dos empreendimentos promovidos pelos municípios;
+a) Nos casos das alíneas a) e b), 80% dos preços máximos fixados, para cada ano, para efeito de aquisição das habitações, de acordo com a sua tipologia, das respectivas partes acessórias e, se for o caso, do equipamento social, por portaria dos Ministros das Finanças e das Obras Públicas, Transportes e Habitação;
 
-b) Até 50% do valor de aquisição de fogos pelos municípios.
+b) No caso da alínea c), 80% dos valores máximos dos custos fixados para a habitação de custos controlados;
 
-2 - Para efeitos da alínea b) do número anterior apenas se consideram os fogos cujos custos se enquadrem nos preços máximos fixados nos termos do artigo anterior.
+c) No caso das obras de recuperação de fogos ou de prédios devolutos, 60% do preço máximo aplicável ao fogo nos termos da portaria referida na alínea a) do presente número;
 
-3 - As condições dos empréstimos são fixadas nos termos do Decreto-Lei n.º 110/85, de 17 de Abril.
+d) No caso de aquisição de prédios ou fracções autónomas de prédios devolutos degradados e respectiva recuperação, o preço máximo aplicável aos fogos nos termos da portaria referida na alínea a) do presente número.
+
+2 - Para efeito do disposto nas alíneas c) e d) do número anterior, quando das obras de recuperação do fogo resulte tipologia diferente da inicial, é a tipologia final que deve ser considerada para efeito de fixação do preço máximo desse fogo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 271/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2003-466834), em vigor a partir de 2003-10-29

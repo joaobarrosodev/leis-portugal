@@ -44,4 +44,18 @@
 
 [Artigo 21.º](artigo-0021.md)
 
+[Artigo 22.º](artigo-0022.md)
+
+[Artigo 23.º](artigo-0023.md)
+
+[Artigo 24.º](artigo-0024.md)
+
+[Artigo 25.º](artigo-0025.md)
+
+[Artigo 26.º](artigo-0026.md)
+
+[Artigo 27.º](artigo-0027.md)
+
+[Artigo 28.º](artigo-0028.md)
+
 [Assinatura](assinatura.md)

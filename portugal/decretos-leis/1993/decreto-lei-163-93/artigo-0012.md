@@ -1,5 +1,5 @@
 ###### Artigo 12.º
 
-1 - A comparticipação do IGAPHE não é acumulável com qualquer outra comparticipação ou subsídio concedidos por outras entidades para o mesmo fim, salvo se tal comparticipação ou subsídio estiver expressamente previsto no acordo geral de adesão celebrado.
+Salvo nos casos expressamente previstos nos acordos gerais de adesão celebrados, as comparticipações concedidas ao abrigo do presente diploma não são acumuláveis com apoios financeiros concedidos por outras entidades para o mesmo fim, ficando o beneficiário, em caso de incumprimento, obrigado a restituir ao INH a parte da comparticipação recebida correspondente ao valor do apoio financeiro da outra entidade.
 
-2 - Em caso de incumprimento do disposto no número anterior, o município fica obrigado a restituir ao IGAPHE o valor da comparticipação recebida, até ao limite do valor da comparticipação ou subsídio concedido por outra entidade.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 271/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2003-466834), em vigor a partir de 2003-10-29
