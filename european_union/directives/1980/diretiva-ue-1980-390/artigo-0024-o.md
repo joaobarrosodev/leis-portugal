@@ -1,0 +1,5 @@
+###### Artigo 24o
+
+1. Sempre que, para um mesmo valor mobiliário, forem apresentados ao mesmo tempo ou em datas aproximadas pedidos de admissão à cotação oficial em bolsas situadas ou que funcionem em vários Estados-membros, as autoridades competentes informa-se-ao mutuamente e esforçar-se-ao por coordenar ao maximo as suas exigências relativamente ao prospecto, por evitar a multiplicidade de formalidades e por aceitar um texto único que apenas precise, eventualmente, de ser traduzido e de ser completado com as exigências próprias de cada Estado-membro em questão.
+
+2. Sempre que for apresentado um pedido de admissão à cotação oficial relativamente a um valor mobiliário já cotado num outro Estado-membro há menos de seis meses, as autoridades competentes a quem o pedido é apresentado contactarão aquelas que já admitiram o valor mobiliário à cotação oficial e dispensarão, na medida do possível, a entidade emitente desse valor mobiliário de elaborar um novo prospecto, sem prejuízo da eventual necessidade de actualizar, traduzir ou elaborar um suplemento correspondente às exigências próprias do Estado-membro em questão.
