@@ -1,6 +1,6 @@
 ###### Artigo 447.º — (Publicidade de participações dos membros de órgãos de administração e fiscalização)
 
-1 - Os membros dos órgãos de administração e de fiscalização de uma sociedade anónima devem comunicar à sociedade o número de acções e de obrigações da sociedade de que são titulares, e bem assim todas as suas aquisições, onerações ou cessações de titulares por qualquer causa, e de acções e de obrigações da mesma sociedade com as quais aquela esteja em relação de domínio ou de grupo.
+1 - Os membros dos órgãos de administração e de fiscalização de uma sociedade anónima devem comunicar à sociedade o número de acções e de obrigações da sociedade de que são titulares, e bem assim todas as suas aquisições, onerações ou cessações de titularidade por qualquer causa, e de acções e de obrigações da mesma sociedade com as quais aquela esteja em relação de domínio ou de grupo.
 
 2 - O disposto no número anterior é extensivo às acções e obrigações:
 
@@ -27,3 +27,5 @@ b) Nos 30 dias seguintes a algum dos factos referidos nos n.os 1 e 3 deste artig
 7 - As comunicações são feitas, por escrito, ao órgão de administração e ao órgão de fiscalização.
 
 8 - A falta culposa de cumprimento do disposto nos n.os 1 e 2 deste artigo constitui justa causa de destituição.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

@@ -12,6 +12,8 @@
 
 [Artigo 5.º — (Diploma especial)](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DAS SOCIEDADES COMERCIAIS
 
 ## Título I — Parte geral
@@ -235,6 +237,10 @@
 [Artigo 93.º — (Fiscalização)](anexo/artigo-0093.md)
 
 #### Secção III — Redução do capital
+
+[Artigo 94.º — (Convocatória da assembleia)](anexo/artigo-0094.md)
+
+[Artigo 95.º — (Autorização judicial)](anexo/artigo-0095.md)
 
 [Artigo 96.º — (Ressalva do capital mínimo)](anexo/artigo-0096.md)
 
@@ -1010,6 +1016,10 @@
 
 [Artigo 423.º — (Reuniões e deliberações)](anexo/artigo-0423.md)
 
+#### Secção III — Direcção
+
+> Aditado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
+
 [Artigo 424.º — (Composição da direcção)](anexo/artigo-0424.md)
 
 [Artigo 425.º — (Designação)](anexo/artigo-0425.md)
@@ -1084,7 +1094,7 @@
 
 ### Capítulo IX — Aumento e redução do capital
 
-[Artigo 456.º — (Aumento do capital resolvido pelo órgão de administração)](anexo/artigo-0456.md)
+[Artigo 456.º — (Aumento do capital deliberação pelo órgão de administração)](anexo/artigo-0456.md)
 
 [Artigo 457.º — (Subscrição incompleta)](anexo/artigo-0457.md)
 
@@ -1211,6 +1221,8 @@
 [Artigo 506.º — (Termo do contrato)](anexo/artigo-0506.md)
 
 [Artigo 507.º — (Aquisição do domínio total)](anexo/artigo-0507.md)
+
+[Artigo 508.º — (Convenção de atribuição de lucros)](anexo/artigo-0508.md)
 
 ## Título VII — Disposições finais e transitórias
 

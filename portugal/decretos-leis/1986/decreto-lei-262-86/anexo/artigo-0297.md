@@ -4,7 +4,7 @@
 
 a) O conselho de administração ou a direcção, com o consentimento do conselho fiscal ou do conselho geral, resolva a distribuição;
 
-b) A resolução do conselho de administração ou da direcção seja precedida de um balanço intercalar, elaborado com a antecedência máxima de 30 dias e certificado pelo revisor de contas, que demonstre a existência nessa ocasião de importâncias disponíveis para distribuição aos accionistas, de harmonia com os artigos 32.º e 33.º, tendo em conta os resultados verificados durante a parte já decorrida desse exercício em que a distribuição é efectuada;
+b) A resolução do conselho de administração ou da direcção seja precedida de um balanço intercalar, elaborado com a antecedência máxima de 30 dias e certificado pelo revisor oficial de contas, que demonstre a existência nessa ocasião de importâncias disponíveis para distribuição aos accionistas, de harmonia com os artigos 32.º e 33.º, tendo em conta os resultados verificados durante a parte já decorrida desse exercício em que a distribuição é efectuada;
 
 c) Seja efectuada uma só distribuição no decurso de cada exercício e sempre na segunda metade deste;
 
@@ -13,3 +13,5 @@ d) As importâncias a distribuir não excedam metade das distribuíveis, referid
 2 - A distribuição, durante o exercício, de reservas constituídas em exercícios anteriores, quer tenham, quer não tenham essa distribuição como fim específico, fica sujeita aos pressupostos e limitações prescritos nas alíneas a), b) e d) do número anterior.
 
 3 - Se o contrato de sociedade for alterado para nele ser concedida a autorização prevista no n.º 1 deste artigo, a primeira distribuição só pode ser efectuada no exercício seguinte àquele em que ocorrer a alteração contratual.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

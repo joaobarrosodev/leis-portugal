@@ -16,4 +16,6 @@
 
 a) Se forem amortizadas acções inteiramente liberadas, postas à disposição da sociedade, a título gratuito;
 
-b) Se para a amortização de acções inteiramente liberadas forem unicamente utilizados fundos que, nos termos dos artigos 34.º e 35.º, possam ser distribuídos aos accionistas; neste caso, deve ser criada uma reserva sujeita ao regime de reserva legal, de montante equivalente à soma do valor nominal das acções amortizadas.
+b) Se para a amortização de acções inteiramente liberadas forem unicamente utilizados fundos que, nos termos dos artigos n.º 32.º e 33.º, possam ser distribuídos aos accionistas; neste caso, deve ser criada uma reserva sujeita ao regime de reserva legal, de montante equivalente à soma do valor nominal das acções amortizadas.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

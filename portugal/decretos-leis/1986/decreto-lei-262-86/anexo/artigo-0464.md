@@ -4,8 +4,10 @@
 
 2 - A simples vontade de sócio ou sócios, quando não manifestada na deliberação prevista no número anterior, não pode constituir causa contratual de dissolução.
 
-3 - As sociedades anónimas podem ser judicialmente dissolvidas se durante mais de um ano o número de accionistas for inferior a cinco, mesmo que seja um único.
+3 - As sociedades anónimas podem ser judicialmente dissolvidas, se durante mais de um ano o número de accionistas for inferior a cinco, mesmo que seja um único.
 
 4 - O disposto no número anterior não é aplicável se um dos accionistas for o Estado ou entidade a ele equiparada por lei para este efeito.
 
 5 - No caso previsto no n.º 3 e até ao fim do prazo aí referido, qualquer accionista pode requerer ao tribunal que lhe seja concedido um prazo razoável a fim de regularizar a situação, suspendendo-se entretanto a dissolução da sociedade.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

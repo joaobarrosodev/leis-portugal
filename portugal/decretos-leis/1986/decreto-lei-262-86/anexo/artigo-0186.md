@@ -2,7 +2,7 @@
 
 1 - A sociedade pode excluir um sócio nos casos previstos na lei e no contrato e ainda:
 
-a) Quando lhe seja imputável violação grave das suas obrigações para com a sociedade, designadamente da proibição de concorrência prescrita pelo artigo 189.º, ou quando for destituído da gerência com fundamento em justa causa que consista em facto culposo susceptível de causar prejuízo à sociedade;
+a) Quando lhe seja imputável violação grave das suas obrigações para com a sociedade, designadamente da proibição de concorrência prescrita pelo artigo 180.º, ou quando for destituído da gerência com fundamento em justa causa que consista em facto culposo susceptível de causar prejuízo à sociedade;
 
 b) Em caso de interdição, inabilitação, declaração de falência ou de insolvência;
 
@@ -14,4 +14,6 @@ c) Quando, sendo o sócio de indústria, se impossibilite de prestar à sociedad
 
 4 - O sócio excluído tem direito ao valor da sua parte social, calculado nos termos previstos no artigo 105.º, n.º 2, com referência ao momento da deliberação de exclusão.
 
-5 - Se por força do disposto no artigo 195.º não puder a parte social ser liquidada, o sócio retoma o direito aos lucros e à quota de liquidação até lhe ser efectuado o pagamento.
+5 - Se por força do disposto no artigo 188.º não puder a parte social ser liquidada, o sócio retoma o direito aos lucros e à quota de liquidação até lhe ser efectuado o pagamento.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

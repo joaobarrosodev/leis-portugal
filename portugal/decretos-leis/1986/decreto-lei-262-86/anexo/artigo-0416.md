@@ -2,4 +2,6 @@
 
 1 - A falta de designação do revisor oficial de contas pelo órgão social competente, no prazo legal, deve ser comunicada à Câmara dos Revisores Oficiais de Contas nos quinze dias seguintes.
 
-2 - No prazo de quinze dias a contar da comunicação referida no número anterior, a Câmara dos Revisores Oficiais de Contas deve nomear oficiosamente um revisor oficial de contas para a sociedade, podendo a assembleia geral confirmar a designação ou eleger outro revisor oficial de contas para completar o respectivo mandato.
+2 - No prazo de quinze dias a contar da comunicação referida no número anterior, a Câmara dos Revisores Oficiais de Contas deve nomear oficiosamente um revisor oficial de contas para a sociedade, podendo a assembleia geral confirmar a designação ou eleger outro revisor oficial de contas para completar o respectivo período de funções.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

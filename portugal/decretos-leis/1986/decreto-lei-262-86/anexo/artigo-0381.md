@@ -8,7 +8,7 @@ b) A concessão de representação é revogável, importando revogação a prese
 
 c) O pedido de representação deve conter, pelo menos: a especificação da assembleia, pela indicação do lugar, dia, hora da reunião e ordem do dia; as indicações sobre consultas de documentos por accionistas; a indicação precisa da pessoa ou pessoas que são oferecidas como representantes; o sentido em que o representante exercerá o voto na falta de instruções do representado; a menção de que, caso surjam circunstâncias imprevistas, o representante votará no sentido que julgue satisfazer melhor os interesses do representado.
 
-2 - A sociedade não pode, nem por si nem por pessoa interposta, solicitar representações a favor de quem quer que seja; os membros do conselho fiscal ou do conselho geral não podem solicitá-las nem ser indicados como representantes.
+2 - A sociedade não pode, nem por si nem por si, nem por pessoa interposta, solicitar representações a favor de quem quer que seja; os membros do conselho fiscal ou do conselho geral não podem solicitá-las nem ser indicados como representantes.
 
 3 - Só podem ser indicadas como representantes pessoas que, por si ou como representantes de accionistas, possam exercer o direito de voto ou sejam administradores ou directores da sociedade.
 
@@ -19,3 +19,5 @@ c) O pedido de representação deve conter, pelo menos: a especificação da ass
 6 - O solicitante da representação deve enviar, à sua custa, ao accionista representado cópia da acta da assembleia.
 
 7 - Se não for observado o disposto nos números anteriores, um accionista não pode representar mais do que cinco outros.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

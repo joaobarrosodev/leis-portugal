@@ -1,6 +1,6 @@
 ###### Artigo 495.º — (Projecto de contrato de subordinação)
 
-As administrações das sociedades que pretendam celebrar contrato de subordinação devem elaborar, em conjunto, um projecto donde constem, além de outros elementos necessários, os convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico como no económico:
+As administrações das sociedades que pretendam celebrar contrato de subordinação devem elaborar, em conjunto, um projecto donde constem, além de outros elementos necessários ou convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico como no económico:
 
 a) Os motivos, as condições e os objectivos do contrato relativamente às duas sociedades intervenientes;
 
@@ -21,3 +21,5 @@ h) O prazo, a contar da celebração do contrato, dentro do qual os sócios livr
 i) A importância que a sociedade que ficará a ser directora deverá entregar anualmente à outra sociedade para manutenção de distribuição de lucros ou o modo de calcular essa importância;
 
 j) A convenção de atribuição de lucros, se a houver.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
