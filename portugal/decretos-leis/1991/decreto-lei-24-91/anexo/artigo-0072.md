@@ -1,3 +1,5 @@
 ###### Artigo 72.º — Aplicação dos meios líquidos excedentários
 
-Após a constituição do sistema integrado do crédito agrícola mútuo, e sem prejuízo das regras de solvabilidade e liquidez a que estiverem sujeitas, as caixas agrícolas associadas da Caixa Central só podem aplicar capitais, não utilizados em operações de crédito agrícola ou em aplicações financeiras realizadas nos termos do artigo 39.º, na constituição de depósitos na Caixa Central ou ainda noutras instituições de crédito, desde que, neste caso, se trate de depósitos à ordem destinados a assegurar o seu regular funcionamento e a conveniente salvaguarda de valores.
+Sem prejuízo das regras de solvabilidade e liquidez a que estiverem sujeitas, as caixas agrícolas associadas da Caixa Central só podem aplicar capitais, não utilizados em operações de crédito agrícola ou em aplicações financeiras realizadas nos termos do artigo 39.º, na constituição de depósitos na Caixa Central ou ainda noutras instituições de crédito, desde que, neste caso, se trate de depósitos à ordem destinados a assegurar o seu regular funcionamento e a conveniente salvaguarda de valores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

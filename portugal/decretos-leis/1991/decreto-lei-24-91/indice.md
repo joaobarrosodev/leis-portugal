@@ -24,6 +24,10 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — REGIME JURÍDICO DO CRÉDITO AGRÍCOLA MÚTUO E DAS COOPERATIVAS DE CRÉDITO AGRÍCOLA](anexo/anexo.md)
+
 ### Capítulo I — Das caixas de crédito agrícola mútuo
 
 [Artigo 1.º — Natureza e objecto](anexo/artigo-0001.md)
@@ -44,7 +48,7 @@
 
 [Artigo 9.º — Revogação da autorização](anexo/artigo-0009.md)
 
-[Artigo 10.º — Registo especial](anexo/artigo-0010.md)
+[Artigo 10.º — Registo no Banco de Portugal](anexo/artigo-0010.md)
 
 [Artigo 11.º — Falta de autorização ou do registo especial](anexo/artigo-0011.md)
 
@@ -80,7 +84,7 @@
 
 [Artigo 27.º — Operações de crédito agrícola](anexo/artigo-0027.md)
 
-[Artigo 28.º — Beneficiários das operações activas](anexo/artigo-0028.md)
+[Artigo 28.º — Beneficiários das operações de crédito](anexo/artigo-0028.md)
 
 [Artigo 29.º — Condições especiais de acesso ao crédito](anexo/artigo-0029.md)
 
@@ -96,9 +100,11 @@
 
 [Artigo 35.º — Prestação de serviços](anexo/artigo-0035.md)
 
-[Artigo 36.º — Comércio de câmbios e operações cambiais](anexo/artigo-0036.md)
+[Artigo 36.º — Operações cambiais](anexo/artigo-0036.md)
 
-[Artigo 37.º — Supervisão das caixas agrícolas](anexo/artigo-0037.md)
+[Artigo 36.º-A — Alargamento das actividades das caixas agrícolas](anexo/artigo-0036-a.md)
+
+[Artigo 37.º — Auditoria das caixas agrícolas](anexo/artigo-0037.md)
 
 [Artigo 38.º — Solvabilidade e liquidez](anexo/artigo-0038.md)
 
@@ -148,7 +154,9 @@
 
 [Artigo 59.º — Prestação de serviços pela Caixa Central](anexo/artigo-0059.md)
 
-[Artigo 60.º — Aplicações financeiras](anexo/artigo-0060.md)
+[Artigo 60.º — Participações financeiras](anexo/artigo-0060.md)
+
+[Artigo 60.º-A — Alargamento da actividade](anexo/artigo-0060-a.md)
 
 [Artigo 61.º — Contrato de agência](anexo/artigo-0061.md)
 
@@ -156,21 +164,21 @@
 
 [Artigo 62.º — Âmbito de aplicação](anexo/artigo-0062.md)
 
-[Artigo 63.º — Sistema integrado do crédito agrícola mútuo](anexo/artigo-0063.md)
+[Artigo 63.º — Composição e admissão ao sistema integrado do crédito agrícola mútuo](anexo/artigo-0063.md)
 
 [Artigo 64.º — Constituição do sistema integrado do crédito agrícola mútuo](anexo/artigo-0064.md)
 
 [Artigo 65.º — Representação e coordenação do sistema](anexo/artigo-0065.md)
 
-[Artigo 66.º — Conselho de riscos](anexo/artigo-0066.md)
+[Artigo 66.º — Conselho consultivo](anexo/artigo-0066.md)
 
 [Artigo 67.º — Conteúdo obrigatório dos estatutos das caixas agrícolas](anexo/artigo-0067.md)
 
 [Artigo 68.º — Condições de exoneração](anexo/artigo-0068.md)
 
-[Artigo 69.º — Causas de exclusão](anexo/artigo-0069.md)
+[Artigo 69.º — Exclusão e outras sanções](anexo/artigo-0069.md)
 
-[Artigo 70.º — Regime das caixas agrícolas associadas](anexo/artigo-0070.md)
+[Artigo 70.º — Normas especificamente aplicáveis às caixas agrícolas associadas](anexo/artigo-0070.md)
 
 [Artigo 71.º — Capital social mínimo das caixas agrícolas integradas no sistema](anexo/artigo-0071.md)
 
@@ -178,13 +186,15 @@
 
 [Artigo 73.º — Autorização para o exercício do comércio de câmbios](anexo/artigo-0073.md)
 
-[Artigo 74.º — Supervisão da solvabilidade e liquidez](anexo/artigo-0074.md)
+[Artigo 74.º — Regime prudencial e supervisão](anexo/artigo-0074.md)
 
 [Artigo 75.º — Orientação das associadas](anexo/artigo-0075.md)
 
 [Artigo 76.º — Fiscalização](anexo/artigo-0076.md)
 
 [Artigo 77.º — Poderes de intervenção](anexo/artigo-0077.md)
+
+[Artigo 77.º-A — Designação de directores provisórios](anexo/artigo-0077-a.md)
 
 [Artigo 78.º — Garantia da Caixa Central](anexo/artigo-0078.md)
 

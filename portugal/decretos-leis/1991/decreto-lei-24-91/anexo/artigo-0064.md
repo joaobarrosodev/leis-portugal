@@ -7,3 +7,5 @@
 3 - A associação à Caixa Central está ainda sujeita ao registo especial previsto no artigo 10.º
 
 4 - O Banco de Portugal publicitará, por aviso, a constituição do sistema integrado de crédito agrícola mútuo.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

@@ -1,7 +1,11 @@
 ###### Artigo 55.º — Órgãos sociais da Caixa Central
 
-1 - São órgãos da Caixa Central a assembleia geral, o conselho de administração e o conselho fiscal.
+1 - A administração e a fiscalização da Caixa Central podem adoptar uma das modalidades previstas no artigo 278.º do Código das Sociedades Comerciais.
 
-2 - Após a constituição do sistema integrado do crédito agrícola mútuo, haverá ainda na Caixa Central um conselho de riscos com as funções e a composição previstas no artigo 66.º
+2 - Haverá ainda na Caixa Central um conselho consultivo com as funções e a composição previstas no artigo 66.º
 
 3 - O exercício das funções de director, gerente, consultor, técnico, mandatário ou trabalhador de uma caixa agrícola não é incompatível com o exercício das mesmas ou de outras funções na Caixa Central.
+
+4 - Aos membros dos órgãos de administração e fiscalização da Caixa Central, incluindo os do conselho geral, se o houver, são aplicáveis as disposições dos artigos 30.º a 33.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

@@ -1,7 +1,11 @@
-###### Artigo 74.º — Supervisão da solvabilidade e liquidez
+###### Artigo 74.º — Regime prudencial e supervisão
 
-1 - Após a constituição do sistema integrado do crédito agrícola mútuo, a supervisão da solvabilidade e liquidez da Caixa Central e das caixas agrícolas suas associadas é efectuada com base em contas consolidadas, sem prejuízo do disposto no artigo 38.º
+1 - Compete ao Banco de Portugal definir relações e limites prudenciais aplicáveis ao sistema integrado do crédito agrícola mútuo.
 
-2 - A consolidação compete à Caixa Central e operar-se-á nos termos que forem definidos pelo Banco de Portugal.
+2 - Sem prejuízo do cumprimento pela Caixa Central das relações e limites prudenciais aplicáveis aos bancos, a supervisão prudencial do sistema integrado de crédito agrícola mútuo é efectuada pelo Banco de Portugal com base em contas consolidadas.
 
-3 - O balanço e as contas anuais do sistema integrado do crédito agrícola mútuo são sujeitos a certificação legal.
+3 - Sem prejuízo da faculdade do exercício dos poderes atribuídos pelo Regime Geral das Instituições de Crédito e Sociedades Financeiras ao Banco de Portugal, cabe à Caixa Central assegurar o cumprimento das regras de solvabilidade e liquidez do sistema integrado do crédito agrícola mútuo e das caixas agrícolas a ele pertencentes, bem como orientá-las e fiscalizá-las, nos termos dos artigos 75.º e 76.º
+
+4 - A consolidação das contas da Caixa Central e das caixas agrícolas suas associadas é da responsabilidade daquela instituição e operar-se-á nos termos que forem definidos pelo Banco de Portugal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

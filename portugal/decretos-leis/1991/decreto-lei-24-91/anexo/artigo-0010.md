@@ -1,31 +1,15 @@
-###### Artigo 10.º — Registo especial
+###### Artigo 10.º — Registo no Banco de Portugal
 
-1 - As caixas agrícolas estão sujeitas a registo especial no Banco de Portugal.
+1 - Para além do disposto no Regime Geral das Instituições de Crédito e Sociedades Financeiras, estão também sujeitos a registo especial no Banco de Portugal:
 
-2 - O registo especial abrange:
+a) A área de acção;
 
-a) A denominação;
+b) O capital subscrito e o realizado à data do encerramento das contas.
 
-b) O objecto;
+2 - O registo das alterações do elemento referido na alínea b) do número anterior deve ser requerido no prazo de 30 dias a contar da data da sessão da assembleia geral que aprovar as contas.
 
-c) A data da escritura de constituição;
+3 - Quando se trate do registo de membros da direcção ou do conselho fiscal de caixas agrícolas associadas da Caixa Central, o Banco de Portugal solicitará o parecer daquela instituição.
 
-d) A data da publicação dos estatutos no Diário da República;
+4 - O parecer referido no número anterior deve ser emitido no prazo de 10 dias, entendendo-se, em caso de silêncio, que a Caixa Central se pronunciou no sentido favorável à realização do registo.
 
-e) A data e o número da respectiva matrícula;
-
-f) O lugar da sede;
-
-g) O lugar e a data da criação das delegações;
-
-h) A área de acção;
-
-i) O capital subscrito;
-
-j) O capital realizado;
-
-l) A identificação dos membros da direcção, do conselho fiscal e da mesa da assembleia geral;
-
-m) As alterações que se verificarem nos elementos referidos nas alíneas anteriores.
-
-3 - O averbamento das alterações relativas aos elementos abrangidos pelo registo especial deve ser requerido no prazo de 30 dias a contar da data em que elas se verificarem, salvo o averbamento das alterações do capital subscrito e do realizado, que deve ser requerido no prazo de 30 dias a contar da data da sessão da assembleia geral que aprovar as contas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

@@ -13,3 +13,7 @@
 6 - A designação do delegado da Caixa Central a que se refere o n.º 2 deste artigo só poderá ser feita pelo prazo máximo de 90 dias, salvo acordo da direcção da caixa agrícola na sua prorrogação.
 
 7 - A Caixa Central informará o Banco de Portugal, no prazo de cinco dias, das decisões que tomar, nos termos deste artigo, e da respectiva fundamentação.
+
+8 - A Caixa Central enviará ao Banco de Portugal cópia dos relatórios elaborados pelo seu delegado no exercício das funções a que se refere este artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

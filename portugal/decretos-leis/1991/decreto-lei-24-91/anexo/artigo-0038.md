@@ -19,3 +19,5 @@ b) Os limites e as formas de cobertura dos recursos alheios e de quaisquer outra
 c) Os limites, globais e por empresa, à aquisição de títulos emitidos por outras entidades.
 
 2 - Compete igualmente ao Banco de Portugal fixar os elementos que podem integrar os fundos próprios das caixas agrícolas e da Caixa Central e definir as características que os mesmos devem revestir.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

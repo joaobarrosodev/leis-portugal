@@ -1,6 +1,8 @@
 ###### Artigo 57.º — Obtenção de recursos
 
-Para a prossecução das suas finalidades, pode a Caixa Central:
+Para a prossecução das suas actividades, pode a Caixa Central, designadamente:
+
+a) Receber depósitos ou outros fundos reembolsáveis;
 
 a) Receber por depósito, das associadas ou de terceiros, fundos reembolsáveis;
 
@@ -10,4 +12,6 @@ c) Emitir obrigações a médio e a longo prazo;
 
 d) Emitir obrigações de caixa;
 
-e) Efectuar operações de compra de fundos no mercado monetário, nas condições a determinar pelo Banco de Portugal.
+e) Efectuar operações de compra de fundos no mercado monetário e cambial e no mercado interbancário de títulos, nas condições a determinar pelo Banco de Portugal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

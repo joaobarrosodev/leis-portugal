@@ -5,3 +5,5 @@
 2 - A concessão de crédito nos casos previstos no número anterior depende sempre de prévio parecer favorável do conselho fiscal e tem de ser aprovada por todos os membros da direcção que não estejam impedidos de intervir na decisão em virtude do disposto no mesmo número.
 
 3 - Todos os que tiverem culposamente intervindo na apreciação ou decisão de operações de crédito com desrespeito do estabelecido no número anterior respondem solidariamente pelo reembolso da dívida em caso de incumprimento, sem prejuízo da responsabilidade disciplinar, estatutária, civil ou criminal a que também haja lugar.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17
