@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Autoridades de polícia criminal](artigo-0011.md)
 
+[Artigo 11.º-A — Competências processuais](artigo-0011-a.md)
+
 [Artigo 12.º — Segredo de justiça e profissional](artigo-0012.md)
 
 [Artigo 13.º — Deveres especiais](artigo-0013.md)
@@ -78,7 +80,7 @@
 
 [Artigo 31.º — Direcção Central de Investigação do Tráfico de Estupefacientes](artigo-0031.md)
 
-[Artigo 32.º — Direcção Central de Investigação da Corrupção e Criminalidade Económica](artigo-0032.md)
+[Artigo 32.º — Direcção Central de Investigação da Corrupção e Criminalidade Económica e Financeira](artigo-0032.md)
 
 [Artigo 33.º — Extensão de competências](artigo-0033.md)
 
@@ -433,3 +435,5 @@
 [Artigo 178.º — Legislação complementar](artigo-0178.md)
 
 [Artigo 179.º — Norma revogatória](artigo-0179.md)
+
+[Assinatura](assinatura.md)

@@ -20,4 +20,6 @@ c) Ao pagamento uma vez por ano das despesas de deslocação para si e respectiv
 
 4 - Os funcionários referidos no número anterior que prestem serviço nas Regiões Autónomas têm direito a um subsídio de fixação de montante a fixar por portaria dos Ministros das Finanças e da Justiça e do membro do Governo responsável pela área da Administração Pública, actualizável anualmente nos termos do aumento geral para a função pública.
 
-5 - O direito referido na alínea e) do n.º 3 não é cumulável com outro da mesma natureza.
+5 - O direito referido na na alínea c) do n.º 3 não é cumulável com outro da mesma natureza.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-D/2000 - Diário da República n.º 277/2000, 3º Suplemento, Série I-A de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-d-2000-296391), produz efeitos a partir de 2000-11-14

@@ -26,7 +26,7 @@ h) Apresentar ao director nacional, até 15 de Março, o relatório anual;
 
 i) Exercer as competências delegadas e subdelegadas pelo director nacional, designadamente para despachar assuntos de administração geral;
 
-j) Delegar ou subdelegar as competências referidas nas alíneas anteriores nos directores nacionais-adjuntos, sempre que o entendam conveniente e sejam delegáveis;
+j) Delegar ou subdelegar as competências referidas nas alíneas anteriores nos subdirectores nacionais-adjuntos, sempre que o entendam conveniente e sejam delegáveis;
 
 l) Exercer as demais competências que lhes sejam conferidas.
 
@@ -55,3 +55,5 @@ j) Delegar ou subdelegar as competências referidas nas alíneas anteriores nos 
 l) Exercer as demais competências que lhes sejam conferidas.
 
 4 - Nas faltas e impedimentos e em caso de vacatura do lugar, o director nacional-adjunto é substituído por um dos subdirectores nacionais-adjuntos que directamente o coadjuvem e, na falta destes, por aquele designado pelo director nacional.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-D/2000 - Diário da República n.º 277/2000, 3º Suplemento, Série I-A de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-d-2000-296391), produz efeitos a partir de 2000-11-14

@@ -1,7 +1,3 @@
-Decreto-Lei n.º 275-A/2000
-
-de 9 de Novembro
-
 As profundas alterações sociais e económicas verificadas nas últimas décadas determinaram mudanças significativas das características da criminalidade. A supressão das barreiras fronteiriças no quadro europeu, a evolução tecnológica bem como a intensificação dos fenómenos mediáticos têm vindo a contribuir para a aceleração da globalização dos comportamentos individuais a todos os níveis, donde resulta o aparecimento e a generalização de novas formas de criminalidade, cada vez mais sofisticadas, opacas e imunes aos métodos tradicionais de investigação.
 
 É, assim, crescente a convicção de que, perante os desafios que a evolução apontada coloca, a sociedade portuguesa não pode prescindir de uma polícia criminal especialmente preparada, científica e tecnicamente apetrechada e dotada de uma estrutura orgânica que lhe permita, com elevado grau de eficácia, prosseguir a sua função decisiva no âmbito da prevenção da criminalidade, da investigação criminal e da coadjuvação das autoridades judiciárias.
@@ -51,5 +47,3 @@ Foi ouvida a Comissão Nacional de Protecção de Dados.
 Foram observados os procedimentos da Lei n.º 23/98, de 26 de Maio.
 
 Assim, nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 105.º, Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595) Sem prejuízo da revogação do presente decreto-Lei pelo Decreto-Lei n.º 138/2019: I) Os artigos 69.º e 160.º do Decreto-Lei n.º 275-A/2000, de 9 de novembro, na sua redação atual, produzem efeitos enquanto subsistir a categoria de agente motorista; II) Os artigos 73.º a 76.º do Decreto-Lei n.º 275-A/2000, de 9 de novembro, na sua redação atual, produzem efeitos enquanto subsistirem as respetivas carreiras; III) O n.º 7 do artigo 79.º do Decreto-Lei n.º 275-A/2000, de 9 de novembro, na sua redação atual, produz os seus efeitos nos termos do disposto no n.º 6 do artigo 98.º
