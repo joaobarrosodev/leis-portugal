@@ -132,6 +132,8 @@
 
 [Artigo 52.º — Extinção do Centro Regional de Informação de Mercados Agrícolas dos Açores (CRIMA)](artigo-0052.md)
 
+[Artigo 52.º-A — Extinção do matadouro de Ribeira Grande](artigo-0052-a.md)
+
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
 [Artigo 54.º — Vigência e produção de efeitos](artigo-0054.md)
