@@ -1,8 +1,10 @@
 ###### Artigo 8.º — Prazos
 
-1 - Nenhum cadáver pode ser inumado, cremado, encerrado em caixão de zinco ou colocado em câmara frigorífica antes de decorridas vinte e quatro horas sobre o óbito.
+1 - Nenhum cadáver pode ser inumado, cremado ou encerrado antes de decorridas vinte e quatro horas sobre o óbito.
 
-2 - Um cadáver deve ser inumado ou cremado dentro dos seguintes prazos máximos:
+2 - Nenhum cadáver pode ser encerrado em câmara frigorífica antes de decorridas seis horas após a constatação de sinais de certeza de morte.
+
+3 - Um cadáver deve ser inumado ou cremado dentro dos seguintes prazos máximos:
 
 a) Se imediatamente após a verificação do óbito tiver sido entregue a uma das pessoas indicadas no artigo 3.º - em setenta e duas horas;
 
@@ -12,8 +14,10 @@ c) Se tiver havido autópsia médico-legal ou clínica - em quarenta e oito hora
 
 d) Nos casos previstos no n.º 1 do artigo 5.º - em vinte e quatro horas a contar do momento em que for entregue a uma das pessoas indicadas no artigo 3.º
 
-3 - Nos casos previstos no n.º 1 do artigo 5.º, se o cadáver não for entregue a uma das pessoas indicadas no artigo 3.º, não pode ser cremado, devendo a sua inumação ter lugar decorridos 30 dias sobre a data da verificação do óbito.
+4 - Nos casos previstos no n.º 1 do artigo 5.º, se o cadáver não for entregue a uma das pessoas indicadas no artigo 3.º, não pode ser cremado, devendo a sua inumação ter lugar decorridos 30 dias sobre a data da verificação do óbito.
 
-4 - Quando não haja lugar à realização de autópsia médico-legal e houver perigo para a saúde pública, a autoridade de saúde pode ordenar, por escrito, que se proceda à inumação, cremação, encerramento em caixão de zinco ou colocação do cadáver em câmara frigorífica antes de decorrido o prazo previsto no n.º 1.
+5 - Quando haja lugar à realização da autópsia médico-legal e houver perigo para a saúde pública, a autoridade de saúde pode ordenar, por escrito, que se proceda à inumação, cremação ou encerramento em caixão de zinco antes de decorrido o prazo previsto no n.º 1.
 
-5 - O disposto nos números anteriores não se aplica aos fetos mortos.
+6 - O disposto nos números anteriores não se aplica aos fetos mortos.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03

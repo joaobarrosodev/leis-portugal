@@ -92,6 +92,8 @@
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Requerimento para Inumação ou Cremação](anexo-ii/anexo.md)

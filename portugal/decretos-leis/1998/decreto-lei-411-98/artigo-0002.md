@@ -2,7 +2,7 @@
 
 Para efeitos do disposto no presente decreto-lei, considera-se:
 
-a) Autoridade de polícia: a Guarda Nacional Republicana e a Polícia de Segurança Pública;
+a) Autoridade de polícia: a Guarda Nacional Republicana, a Polícia de Segurança Pública e a Polícia Marítima;
 
 b) Autoridade de saúde: o delegado regional de saúde, o delegado concelhio de saúde ou os seus adjuntos;
 
@@ -27,3 +27,5 @@ k) Viatura e recipiente apropriados: aqueles em que seja possível proceder ao t
 l) Período neonatal precoce: as primeiras cento e sessenta e oito horas de vida;
 
 m) Entidade responsável pela administração de um cemitério: a câmara municipal ou a junta de freguesia, consoante o cemitério em causa pertença ao município ou à freguesia.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03

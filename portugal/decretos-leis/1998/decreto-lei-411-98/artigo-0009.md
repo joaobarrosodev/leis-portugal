@@ -2,7 +2,7 @@
 
 1 - Nenhum cadáver pode ser inumado, cremado, encerrado em caixão de zinco ou colocado em câmara frigorífica sem que tenha sido previamente lavrado o respectivo assento ou auto de declaração de óbito ou emitido boletim de óbito nos termos do n.º 2.
 
-2 - Aos sábados, domingos e dias feriados, nas localidades onde não exista conservatória do registo civil ou exista apenas uma, a emissão do boletim de óbito é da competência da autoridade de polícia com jurisdição na freguesia em cuja área o óbito ocorreu ou, desconhecida aquela, onde o mesmo foi verificado.
+2 - Fora do período de funcionamento das conservatórias do registo civil, incluindo sábados, domingos e feriados, a emissão do boletim de óbito é da competência da autoridade de polícia com jurisdição na freguesia em cuja área o óbito ocorreu ou desconhecida aquela, onde o mesmo foi verificado.
 
 3 - Para os efeitos do disposto no número anterior, devem as conservatórias fornecer os impressos que forem necessários.
 
@@ -15,3 +15,5 @@
 7 - A entidade responsável pela administração do cemitério procede ao arquivamento do boletim de óbito.
 
 8 - Sempre que ocorrer morte fetal com tempo de gestação igual ou superior a 22 semanas completas, é aplicável, com as necessárias adaptações, o disposto nos números anteriores.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03

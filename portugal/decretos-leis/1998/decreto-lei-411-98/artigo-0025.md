@@ -8,7 +8,7 @@ b) O transporte de cadáver fora de cemitério, por estrada ou por via férrea, 
 
 c) O transporte de ossadas fora de cemitério, por estrada ou por via férrea, marítima ou aérea, em infracção ao disposto no artigo 6.º, n.os 2 e 3;
 
-d) O transporte de cadáver ou ossadas, fora de cemitério, por estrada ou por via férrea, marítima ou aérea, desacompanhado de fotocópia simples de um dos documentos previstos no n.º 1 do artigo 9.º;
+d) O transporte de cadáver ou de ossadas, fora de cemitério, por estrada ou por via férrea, marítima ou aérea, desacompanhado de certificado de óbito ou de fotocópia simples de um dos documentos previstos no n.º 1 do artigo 9.º;
 
 e) A inumação, cremação, encerramento em caixão de zinco ou colocação em câmara frigorífica de cadáver antes de decorridas vinte e quatro horas sobre o óbito;
 
@@ -47,3 +47,5 @@ c) A infracção ao disposto no n.º 3 do artigo 8.º;
 d) A trasladação de ossadas sem ser em caixa de zinco com a espessura mínima de 0,4 mm ou de madeira.
 
 3 - A negligência e a tentativa são puníveis.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03

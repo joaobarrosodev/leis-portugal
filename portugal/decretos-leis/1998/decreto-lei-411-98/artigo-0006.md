@@ -22,6 +22,10 @@ b) Caixa de madeira facilmente destrutível por acção do calor - para cremaç�
 
 6 - A viatura que for apropriada e exclusivamente destinada ao transporte de cadáveres fora de cemitério, por estrada, é igualmente apropriada para o transporte de ossadas.
 
-7 - Nos casos previstos nos n.os 1 a 3, a entidade responsável pelo transporte do caixão ou da caixa deve ser portadora de fotocópia simples de um dos documentos previstos no n.º 1 do artigo 9.º
+7 -  - Nos casos previstos nos n.os 1 a 3, a entidade responsável pelo transporte do caixão ou da caixa deve ser portadora do certificado de óbito ou da fotocópia simples de um dos documentos previstos no n.º 1 do artigo 9.º
 
 8 - O disposto nos n.os 1 e 7 não se aplica à remoção de cadáver prevista nos n.os 1 e 2 do artigo 5.º
+
+9 - Compete à Guarda Nacional Republicana e à Polícia de Segurança Pública a passagem dos livres-trânsitos, previstos nos acordos referidos no n.º 2 do artigo 1.º, necessários ao transporte para países estrangeiros de cadáveres, cujo óbito tenha sido verificado em Portugal.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/2000 - Diário da República n.º 24/2000, Série I-A de 2000-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), em vigor a partir de 2000-02-03
