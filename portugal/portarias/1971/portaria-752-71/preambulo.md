@@ -4,6 +4,8 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Informa�
 
 É aprovado o quadro de pessoal da Comissão Regional de Turismo da Serra da Arrábida, assim constituído, o qual substitui o anteriormente aprovado:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1971/12/30401/00050005.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1982/04/10000/10991100.pdf)
+
+> Alterado pelo/a [Portaria n.º 448/82](https://diariodarepublica.pt/dr/detalhe/portaria/448-1982-393048), publicado em 1982-04-30.
 
 O Secretário de Estado da Informação e Turismo, César Henrique Moreira Baptista.
