@@ -1,30 +1,30 @@
-**Directiva 95/18/CE do Conselho, de 19 de Junho de 1995, relativa às licenças das empresas de transporte ferroviário** *Jornal Oficial nº L 143 de 27/06/1995 p. 0070 - 0074*
+de 19 de Junho de 1995
 
-DIRECTIVA 95/18/CE DO CONSELHO de 19 de Junho de 1995 relativa às licenças das empresas de transporte ferroviário
+relativa às licenças das empresas de transporte ferroviário
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o seu artigo 75º;
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o seu artigo 75.º;
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189º C do Tratado (3),
+Deliberando nos termos do artigo 189.º C do Tratado ([^3^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0003)),
 
 Considerando que o mercado único deve constituir um espaço sem fronteiras internas em que seja garantida a livre circulação de mercadorias, pessoas, serviços e capitais;
 
 Considerando que o princípio da livre prestação de serviços se deve aplicar ao sector ferroviário, tendo em conta as características específicas desse sector;
 
-Considerando que a Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários (4) prevê que as empresas de transporte ferroviário e os agrupamentos internacionais dessas empresas gozem de determinados direitos de acesso ao tráfico internacional ferroviário nela previstos;
+Considerando que a Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^4^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0004)) prevê que as empresas de transporte ferroviário e os agrupamentos internacionais dessas empresas gozem de determinados direitos de acesso ao tráfico internacional ferroviário nela previstos;
 
-Considerando que, a fim de garantir uma aplicação uniforme e não discriminatória dos direitos de acesso às infra-estruturas ferroviárias em toda a Comunidade, é necessário criar uma licença a favor das empresas de transporte ferroviário que efectuem os serviços a que se refere o artigo 10º da Directiva 91/440/CEE;
+Considerando que, a fim de garantir uma aplicação uniforme e não discriminatória dos direitos de acesso às infra-estruturas ferroviárias em toda a Comunidade, é necessário criar uma licença a favor das empresas de transporte ferroviário que efectuem os serviços a que se refere o artigo 10.º da Directiva 91/440/CEE;
 
-Considerando que é oportuno manter o âmbito de aplicação da Directiva 91/440/CEE, incluindo as excepções nela previstas para os serviços regionais, urbanos e suburbanos, especificando ao mesmo tempo que as operações de transporte efectuado por serviços de vai-vem através do túnel do Canal da Mancha ficam igualmente excluídas desse âmbito de aplicação;
+Considerando que é oportuno manter o âmbito de aplicação da Directiva 91/440/CEE, incluindo as excepções nela previstas para os serviços regionais, urbanos e suburbanos, especificando ao mesmo tempo que as operações de transporte efectuado por serviços de vai-vem através du túnel do Canal da Mancha ficam igualmente excluídas desse âmbito de aplicação;
 
 Considerando que, nesta óptica, as licenças emitidas aos Estados-membros se devem considerar válidas em toda a Comunidade;
 
-Considerando que as condições comunitárias de acesso ou de trânsito das infraestruturas ferroviárias serão reguladas por outros diplomas comunitários;
+Considerando que as condições comunitárias de acesso ou de trânsito pelas infraestruturas ferroviárias serão reguladas por outros diplomas comunitários;
 
 Considerando que, tendo e conta o princípio de subsidiariedade e a fim de garantir a uniformidade e a transparência exigidas, a Comunidade deve fixar as grande linhas deste sistema de licenças, deixando aos Estados-membros a responsabilidade pela respectiva concessão e administração;
 
