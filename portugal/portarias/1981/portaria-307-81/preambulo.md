@@ -4,7 +4,11 @@ O [Decreto-Lei n.º 299/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/
 
 Nestes termos e ao abrigo do disposto nos artigos 2.º, 3.º, 4.º e 5.º do supramencionado diploma legal:
 
-Manda o Governo da República Portuguesa, pelo Ministro das Finanças e do Plano, aprovar, sob proposta do Governo Regional dos Açores, a emissão de 27 milhões de escudos em moedas de 100$00 alusivas à Região Autónoma dos Açores, em conformidade com os desenhos do verso e reverso da moeda, que junto se publicam.
+Aprovar, sob proposta do Governo Regional dos Açores, a emissão de 19250000$00, em moedas de 25$00, e 27000000$00, em moedas de 100$00, alusivas à Região Autónoma dos Açores.
+
+O verso e anverso das moedas em causa serão em tudo conformes com os desenhos que junto se publicam, excepto no respeitante aos algarismos, que deverão ser, na de 25$00, 25 em lugar de 100.
+
+> Alterado pelo/a [Portaria n.º 406/81](https://diariodarepublica.pt/dr/detalhe/portaria/406-1981-573683), publicado em 1981-05-21.
 
 Ministério das Finanças e do Plano, 5 de Fevereiro de 1981. - O Ministro das Finanças e do Plano, João António de Morais Leitão.
 
