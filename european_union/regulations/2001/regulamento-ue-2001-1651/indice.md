@@ -6,8 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-[ANEXO I — "ANEXO II](anexo-i/anexo.md)
+[ANEXO I](anexo-i/anexo.md)
 
-[ANEXO II — "ANEXO III](anexo-ii/anexo.md)
+[ANEXO II](anexo-ii/anexo.md)
 
-[ANEXO III — "ANEXO IV](anexo-iii/anexo.md)
+[ANEXO III](anexo-iii/anexo.md)

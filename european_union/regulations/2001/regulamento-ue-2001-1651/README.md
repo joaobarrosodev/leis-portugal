@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-08-15 | Regulamento (CE) n.° 1651/2001 da Comissão, de 14 de Agosto de 2001 |
+| 2001-08-18 | leis-portugal (ato por identificar) |
