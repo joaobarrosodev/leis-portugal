@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-08-10 | Decreto-Lei n.º 44506 |
+| 1969-03-01 | leis-portugal (ato por identificar) |
