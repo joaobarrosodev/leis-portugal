@@ -8,4 +8,6 @@
 
 4 - A Polícia Judiciária fará o relato da intervenção do funcionário ou do terceiro à autoridade judiciária competente no prazo máximo de quarenta e oito horas após o termo daquela.
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 101/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei/101-2001-515636), em vigor a partir de 2001-08-30
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/lei/45-1996-241229), em vigor a partir de 1996-09-08
