@@ -22,7 +22,7 @@
 
 a) Para efeitos do disposto no artigo 6.º do Regulamento (CEE) n.º [3252/88](http://data.europa.eu/eli/reg/1988/3252/oj?locale=pt) da Comissão, deverá ser apresentado à Direcção-Geral do Comércio Externo um pedido de certificado para a importação de cereal em grão;
 
-b) O certificado para importação de cereal em grão não importado em regime de concurso público será emitido no terceiro dia útil seguinte ao da apresentação do pedido, sem prejuízo do disposto no artigo 274.º do Acto de Adesão;
+b) O certificado para importação de cereal em grão não importado em regime de concurso público será concedido no 3.º dia útil a contar do dia da apresentação do pedido, considerando-se o dia de apresentação como 1.º dia, sem prejuízo do disposto no artigo 274.º do Acto de Adesão;
 
 c) Os pedidos de certificados apresentados depois das 13 horas consideram-se apresentados no primeiro dia útil seguinte;
 
@@ -35,3 +35,7 @@ f) O pedido de certificado será obrigatoriamente acompanhado da constituição 
 g) A caução a constituir a favor da Direcção-Geral do Comércio Externo será efectuada por depósito na Caixa Geral de Depósitos, mediante guia em triplicado, ou por garantia bancária;
 
 h) O montante da caução a que se refere a alínea anterior será de 120$00 por tonelada, sendo o direito nivelador a pagar o direito nivelador em vigor à data do desalfandegamento, e será de 3000$00 por tonelada no caso de o importador desejar usar da faculdade prevista no n.º 8 do presente artigo.
+
+11 - A prefixação pode ser suspensa, caso ocorram perturbações de mercado, por aviso do INGA - Instituto Nacional de Intervenção e Garantia Agrícola à Direcção-Geral do Comércio Externo, com efeitos imediatos após o seu conhecimento por esta Direcção-Geral, devendo o texto do aviso explicitar a data limite da duração da suspensão.
+
+> Alterado pelo/a [Decreto-Lei n.º 229/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-1989-619960), publicado em 1989-07-20.
