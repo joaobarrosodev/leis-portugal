@@ -68,7 +68,9 @@ Grupos/subgrupos:
 
 9.3 - Planeamento Regional e Urbano.
 
-10 - Engenharia Electrónica.
+10 - Engenharia Electrotécnica.
+
+> Alterado pelo/a [Portaria n.º 693/85](https://diariodarepublica.pt/dr/detalhe/portaria/693-1985-177429), publicado em 1985-09-18.
 
 10.1 - Electrónica.
 
