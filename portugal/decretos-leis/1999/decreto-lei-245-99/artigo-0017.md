@@ -16,8 +16,10 @@ d) Utilização para outros fins;
 
 e) Destruição dos produtos.
 
-4 - A DGAIEC, em colaboração com a DGV, zelará para que as operações enumeradas nas alíneas do número anterior não tenham consequências desfavoráveis para a saúde humana e animal e para o meio ambiente.
+4 - A DGAIEC, em colaboração com a DGV, fiscalizará as operações enumeradas nas alíneas do número anterior, de forma a evitar que estas tenham consequências desfavoráveis para a saúde humana e animal e para o meio ambiente.
 
 5 - As despesas decorrentes das medidas tomadas em conformidade com os n.os 1 e 3 do presente artigo ficam a cargo do titular da autorização de importação ou do seu representante.
 
 6 - As despesas efectuadas com a recolha das amostras e com as análises laboratoriais no âmbito do controlo físico constituem encargos do importador ou do seu representante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09

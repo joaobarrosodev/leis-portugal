@@ -2,7 +2,7 @@
 
 Para efeitos do presente diploma entende-se por:
 
-a) Controlo oficial no domínio da alimentação animal, a seguir designado «controlo» - o controlo efectuado pela autoridade competente para verificar a conformidade com as disposições nacionais previstas nos n.os 1 e 2 do presente diploma;
+a) Controlo oficial no domínio da alimentação animal, a seguir designado «controlo» - o controlo efectuado pela autoridade competente para verificar a conformidade com as disposições nacionais previstas nos n.os 1 e 2 do artigo 1.º do presente diploma;
 
 b) Controlo documental - a verificação dos documentos que acompanham o produto ou de quaisquer outros dados relativos ao produto;
 
@@ -10,13 +10,13 @@ c) Controlo de identidade - a verificação, por simples inspecção visual, da 
 
 d) Controlo físico - o controlo do próprio produto, podendo eventualmente incluir colheita de amostras para análise laboratorial;
 
-e) Produto - o alimento para animais ou qualquer substância utilizada na sua alimentação;
+e) Produto destinado à alimentação animal ou produto - o alimento para animais ou qualquer substância utilizada na alimentação animal;
 
-f) Autoridade competente - Direcção-Geral de Veterinária - é a autoridade nacional competente para coordenar o sistema nacional de controlo oficial no domínio da alimentação animal, sendo igualmente a autoridade interlocutora, sobre a matéria, com a Comissão da União Europeia, podendo, sempre que necessário, recorrer à colaboração de outras entidades, designadamente mediante a celebração de protocolos;
+f) Autoridade competente - a Direcção-Geral de Veterinária (DEV), que é a autoridade nacional competente para coordenar o sistema nacional de controlo oficial no domínio da alimentação animal sendo igualmente a autoridade interlocutora, sobre a matéria, com a Comissão da União Europeia, podendo, sempre que necessário, recorrer à colaboração de outras entidades, designadamente mediante a celebração de protocolos;
 
 g) Estabelecimento - qualquer empresa que proceda à produção ou ao fabrico de um produto, ou que o detenha numa fase intermédia antes da sua colocação em circulação, incluindo a da transformação e a da embalagem, ou que coloque o produto em circulação;
 
-h) Colocação em circulação - a detenção de produtos para efeitos da sua venda ou de qualquer outra forma de transmissão para terceiros, a título gratuito ou oneroso, bem como a venda e as outras formas de transmissão;
+h) Colocação em circulação ou circulação - a detenção de produtos destinados à alimentação animal para efeitos de venda, incluindo a proposta de venda ou de qualquer outra forma de transmissão para terceiros, a título gratuito ou oneroso, bem como a própria venda e qualquer outra forma de transmissão;
 
 i) Operador/receptor - qualquer pessoa que detenha os referidos produtos destinados a ser colocados em circulação ou utilização, provenientes do comércio intracomunitário;
 
@@ -42,6 +42,6 @@ p) Alimentos complementares para animais - as misturas de alimentos contendo teo
 
 q) Alimentos minerais - os alimentos complementares constituídos principalmente por minerais e contendo, pelo menos, 40% de cinza total;
 
-r) Ração diária - a quantidade total de alimentos, referida a um teor de humidade de 12%, necessária, em média, por dia a um animal de uma espécie, idade, função e rendimento zootécnico bem definidos, para satisfazer o conjunto das suas necessidades;
+r) Ração diária - a quantidade total de alimentos, referida a um teor de humidade de 12%, necessária, em média, por dia a um animal de uma espécie, idade, função e rendimento zootécnico bem definidos, para satisfazer o conjunto das suas necessidades.
 
-s) Alimentos para animais com objectivos nutricionais específicos - os alimentos compostos que, em virtude da sua composição específica ou do seu processo específico de fabrico, se distinguem nitidamente tanto dos alimentos correntes como dos alimentos definidos no Regulamento do Fabrico, Comercialização e Utilização de Alimentos Medicamentosos para Animais, aprovado pela Portaria n.º 327/90, de 28 de Abril, e se presumem destinados a suprir necessidades nutricionais específicas.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09

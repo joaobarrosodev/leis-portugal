@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Princípios gerais aplicáveis às importações provenientes de países terceiros
 
-1 - A DGAIEC, de forma a determinar o regime aduaneiro que lhes é aplicável, tomará todas as medidas necessárias para que, aquando da introdução no território nacional de produtos destinados à alimentação animal provenientes de países terceiros, seja efectuado um controlo documental de cada lote e um controlo de identidade a fim de se comprovar o seguinte:
+1 - A DGAIEC, de forma a determinar o regime aduaneiro que lhe é aplicável, tomará todas as medidas necessárias para que, aquando da introdução no território nacional de produtos destinados à alimentação animal provenientes de países terceiros, seja efectuado um controlo documental de cada lote e um controlo de identidade a fim de se comprovar o seguinte:
 
 a) A sua natureza;
 
@@ -12,4 +12,6 @@ c) O seu destino geográfico.
 
 3 - A DGAIEC, em estreita colaboração com a DGV, deve certificar-se da conformidade dos produtos através de um controlo físico antes da sua colocação em livre prática.
 
-4 - Aquando da colocação em livre prática dos produtos deve ser emitido pelos serviços competentes da DGV ou pelas DRA, consoante o caso, em quadruplicado, um documento, conforme modelo a aprovar por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sob proposta do director-geral de Veterinária, destinando-se o original a acompanhar o produto, a 1.ª via à DGAIEC, a 3.ª via ao importador e a 4.ª via ao posto de inspecção fronteiriço (PIF).
+4 - Aquando da colocação em livre prática dos produtos, deve ser emitido pela DGV ou pelas DRA, consoante o caso, em quadruplicado, um documento, conforme modelo a aprovar por portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas, sob proposta do director-geral de Veterinária, destinando-se o original a acompanhar o produto e as cópias à DGAIEC, ao importador e ao posto de inspecção fronteiriço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09

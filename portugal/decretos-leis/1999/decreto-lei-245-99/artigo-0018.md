@@ -4,12 +4,4 @@
 
 2 - O programa referido no número anterior deve ter em conta a especificidade nacional, indicando, nomeadamente, a natureza e a frequência dos controlos a efectuar regularmente.
 
-3 - A DGV comunicará à Comissão da União Europeia, todos os anos, antes de 1 de Abril e, pela primeira vez, antes de 1 de Abril de 2000, todas as informações referentes ao ano anterior, relativas à execução do programa previsto no n.º 1 do presente artigo, especificando:
-
-a) Os critérios que presidiram à elaboração desse programa;
-
-b) O número e a natureza dos controlos efectuados;
-
-c) Os resultados dos controlos, em especial o número e a natureza das infracções verificadas;
-
-d) As medidas tomadas no caso de terem sido verificadas infracções.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09

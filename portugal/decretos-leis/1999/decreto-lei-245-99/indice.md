@@ -18,13 +18,17 @@
 
 [Artigo 5.º — Comunicações obrigatórias relativas ao fabrico nacional](artigo-0005.md)
 
+[Artigo 5.º-A — Plano operacional de intervenção](artigo-0005-a.md)
+
 [Artigo 6.º — Comunicações obrigatórias relativas às trocas intracomunitárias](artigo-0006.md)
 
 [Artigo 7.º — Comunicações obrigatórias relativas às importações de países terceiros](artigo-0007.md)
 
 [Artigo 8.º — Regulamentação](artigo-0008.md)
 
-### Capítulo IV — Controlo, fiscalização e penalidades
+### Capítulo IV — Disposições gerais e controlos
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09
 
 [Artigo 9.º — Princípios gerais aplicáveis aos controlos](artigo-0009.md)
 
@@ -46,7 +50,9 @@
 
 [Artigo 18.º — Programa nacional de controlo no âmbito da alimentação animal](artigo-0018.md)
 
-### Capítulo V — Disposições finais
+### Capítulo VII — Disposições finais
+
+> Alterado pelo/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479)
 
 [Artigo 24.º — Exportação para países terceiros](artigo-0024.md)
 
@@ -54,7 +60,19 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+### Capítulo V — Sistema de informação relativo aos riscos decorrentes dos alimentos para animais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09
+
 [Artigo 19.º — Lista de laboratórios](artigo-0019.md)
+
+[Artigo 19.º-A — Informações a prestar pelos responsáveis dos estabelecimentos](artigo-0019-a.md)
+
+[Artigo 19.º-B — Avaliação do risco](artigo-0019-b.md)
+
+### Capítulo VI — Penalidades
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 247/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-2002-425479), em vigor a partir de 2002-11-09
 
 [Artigo 20.º — Regime sancionatório aplicável](artigo-0020.md)
 
@@ -63,3 +81,7 @@
 [Artigo 22.º — Instrução, aplicação e destino da receita das coimas](artigo-0022.md)
 
 [Artigo 23.º — Controlo, fiscalização e penalidades nas Regiões Autónomas](artigo-0023.md)
+
+[Assinatura](assinatura.md)
+
+[Anexos](anexos/anexo.md)
