@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-12-27 | Lei n.º 71/78 |
+| 2000-04-17 | Lei n.º 4/2000 |
