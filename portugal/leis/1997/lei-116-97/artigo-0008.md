@@ -11,3 +11,5 @@
 5 - Os exames e provas de avaliação, bem como os serviços mínimos de apoio aos trabalhadores-estudantes, deverão funcionar também em horário pós-laboral, quando cumpridos os requisitas definidos no n.º 4 do artigo 12.º
 
 6 - Os trabalhadores-estudantes têm direito a aulas de compensação sempre que essas aulas, pela sua natureza, sejam pelos docentes consideradas como imprescindíveis para o processo de avaliação e aprendizagem.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), em vigor a partir de 2003-12-01.

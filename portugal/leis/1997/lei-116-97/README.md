@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-12-01 | leis-portugal (ato por identificar) |
+| 2003-12-01 | Lei n.º 99/2003 |

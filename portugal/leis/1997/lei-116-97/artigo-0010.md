@@ -7,3 +7,5 @@
 3 - Para os efeitos dos números anteriores, considera-se aproveitamento escolar o trânsito de ano ou a aprovação em pelo menos metade das disciplinas em que o trabalhador-estudante estiver matriculado, arredondando-se por defeito este número quando necessário, considerando-se falta de aproveitamento a desistência voluntária de qualquer disciplina, excepto se justificada por facto que não seja imputável ao próprio, nomeadamente doença prolongada, acidente, gravidez ou cumprimento de obrigações legais.
 
 4 - No ano subsequente àquele em que perdeu as regalias previstas neste diploma, pode o trabalhador-estudante requerer novamente a aplicação deste estatuto.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), em vigor a partir de 2003-12-01.

@@ -13,3 +13,5 @@ c) Os dias de ausência referidos nas alíneas anteriores não poderão exceder 
 3 - As entidades empregadoras podem exigir, a todo o tempo, prova da necessidade das referidas deslocações e do horário das provas de avaliação de conhecimentos.
 
 4 - Para efeitos da aplicação do presente artigo, consideram-se provas de avaliação todas as provas escritas e orais, incluindo exames, bem como a apresentação de trabalhos, quando estes as substituam.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), em vigor a partir de 2003-12-01.

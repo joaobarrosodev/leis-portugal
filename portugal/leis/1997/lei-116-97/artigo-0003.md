@@ -21,3 +21,5 @@ d) Duração de trabalho igual ou superior a trinta e oito horas - dispensa até
 6 - O período normal de trabalho de um trabalhador-estudante não pode ser superior a oito horas por dia e a quarenta horas por semana, no qual se inclui o trabalho suplementar, excepto se prestado por casos de força maior.
 
 7 - Mediante acordo, podem as partes afastar a aplicação do número anterior em favor do regime flexível previsto na lei geral, tendo o trabalhador-estudante direito, nesse caso, a um dia por mês de dispensa de trabalho, sem perda de remuneração.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), em vigor a partir de 2003-12-01.

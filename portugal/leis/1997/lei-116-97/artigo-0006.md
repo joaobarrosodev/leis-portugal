@@ -11,3 +11,5 @@ a) Com quarenta e oito horas de antecedência, no caso de se pretender um dia de
 b) Com oito dias de antecedência, no caso de se pretender dois a cinco dias de licença;
 
 c) Com um mês de antecedência, caso se pretenda mais de cinco dias de licença.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), em vigor a partir de 2003-12-01.
