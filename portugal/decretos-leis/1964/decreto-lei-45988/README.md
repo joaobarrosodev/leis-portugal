@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-10-22 | Decreto-Lei n.º 45988 |
+| 1969-09-11 | leis-portugal (ato por identificar) |
