@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Instituto Superior de Matemática e Gestão - ISMAG](anexo/anexo.md)
+[ANEXO](anexo/anexo.md)

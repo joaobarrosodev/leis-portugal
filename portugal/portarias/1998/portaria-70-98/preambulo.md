@@ -16,6 +16,26 @@ Alteração do plano de estudos
 
 O plano de estudos do curso de licenciatura em Urbanismo ministrado pelo Instituto Superior de Matemática e Gestão - ISMAG, cujo funcionamento foi autorizado pela [Portaria n.º 1124/91](https://diariodarepublica.pt/dr/detalhe/portaria/1124-1991-343937), de 29 de Outubro, passa a ser o constante do anexo à presente portaria.
 
+1.º-A
+
+Duração
+
+1 - O curso tem a duração de cinco anos.
+
+2 - O número de semanas lectivas efectivas de cada ano lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 30.
+
+3 - O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
+
+1.º-B
+
+Número máximo de alunos
+
+1 - O número de novos alunos a admitir anualmente no curso não pode exceder 50.
+
+2 - A frequência global do curso não pode exceder 250 alunos.
+
+> Aditado pelo/a [Portaria n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/portaria/96-2003-173167), publicado em 2003-01-23.
+
 2.º
 
 Aplicação
