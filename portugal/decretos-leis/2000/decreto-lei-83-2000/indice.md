@@ -127,3 +127,5 @@
 [Artigo 51.º — Legislação revogada](artigo-0051.md)
 
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
+
+[Assinatura](assinatura.md)
