@@ -1,0 +1,19 @@
+## ANEXO
+
+PARTE A Condições gerais 1. Quando forem indicadas na coluna 2 da parte B mais de um grupo de características nutricionais para o mesmo objectivo nutricional, assinaladas por « e/ou », o fabricante pode optar por utilizar os grupos de características essenciais alternativamente ou de forma combinada, a fim de conseguir o objectivo nutricional definido na coluna I. Para cada opção, as declarações de rotulagem correspondentes são definidas na coluna 4.
+
+2. Quando for mencionado na coluna 2 ou na coluna 4 da parte B um grupo de aditivos, o ou os aditivos utilizados devem ser autorizados pela Directiva 70/524/CEE do Conselho (1) como correspondendo à característica essencial especificada.
+
+3. Quando seja exigida na coluna 4 da parte B a indicação da(s) fonte(s) dos ingredientes ou dos constituintes analíticos, o fabricante deve apresentar uma declaração precisa (por exemplo com o nome específico do ou dos ingredientes, a espécie animal ou a parte do animal) que permita avaliar a conformidade do alimento com as características nutricionais essenciais correspondentes.
+
+4. Quando na coluna 4 da parte B seja exigida a declaração de uma substância, também autorizada como aditivo, acompanhada da expressão « total », o teor declarado deve referir-se, conforme adequado, à quantidade naturalmente presente sem qualquer adição ou, por derrogação à Directiva 70/524/CEE, à quantidade total de substâncias naturalmente presente e à quantidade adicionada como aditivo.
+
+5. As declarações exigidas na coluna 4 com a indicação « caso adicionado » são obrigatórias sempre que o ingrediente ou o aditivo tenha sido incorporado ou aumentado especificamente para permitir a realização de um objectivo nutricional específico.
+
+6. As declarações efectuadas em conformidade com a coluna 4 da parte B no que diz respeito aos constituintes analíticos e aos aditivos devem ser quantitativas.
+
+7. O prazo de utilização recomendado indicado na coluna 5 da parte B refere-se a um período durante o qual, normalmente, são conseguidos os objectivos nutricionais propostos. Os fabricantes podem indicar períodos mais precisos dentro de limites fixos.
+
+8. Quando um alimento se destine a satisfazer mais de um objectivo nutricional específico, deve ser conforme às entradas correspondentes na parte B.
+
+9. No caso dos alimentos complementares com objectivos nutricionais específicos destinados a animais, nas instruções de utilização constantes do rótulo devem ser fornecidos dados sobre o equilíbrio da ração diária.
