@@ -1,0 +1,3 @@
+###### Artigo 8
+
+As decisões do Conselho de intensificar as sanções, nos termos do n.o 11 do artigo 104.oC, à excepção da conversão dos depósitos em multas prevista no artigo 14.o do presente regulamento, serão tomadas, o mais tardar, no prazo de dois meses a contar das datas de notificação previstas no Regulamento (CE) n.o 3605/93. As decisões do Conselho de revogar parte ou a totalidade das decisões que tomou por força do n.o 12 do artigo 104.oC serão tomadas o mais rapidamente possível e, em qualquer caso, o mais tardar no prazo de dois meses a contar das datas de notificação previstas no Regulamento (CE) n.o 3605/93.
