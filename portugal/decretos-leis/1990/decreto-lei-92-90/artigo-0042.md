@@ -10,6 +10,8 @@
 
 5 - Concluída cada fase do estágio, o respectivo orientador elabora, no prazo de oito dias, relatório fundamentado sobre o aproveitamento do estagiário, com especial incidência sobre a sua idoneidade cívica, aptidão e interesse pelo serviço, sendo o relatório remetido de imediato à DGRN.
 
-6 - É condição necessária para a frequência da fase seguinte do estágio o bom aproveitamento na fase imediatamente precedente.
+6 - A passagem à fase seguinte do estágio faz-se de imediato, sob condição de o estagiário vir a obter aproveitamento na fase precedente.
 
 7 - Aos estagiários pode ser atribuído um subsídio mensal de formação, a fixar por despacho do Ministro da Justiça, sob proposta do director-geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

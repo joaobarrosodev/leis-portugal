@@ -1,5 +1,9 @@
-###### Artigo 29.º — Provimento
+###### Artigo 29.º — Colocação
 
-1 - Os auxiliares de conservador e notário aprovados no concurso de provas públicas transitam automaticamente, sem dependência de qualquer formalidade, para adjuntos de conservador e notário das repartições em que estiverem colocados.
+1 - Os auditores aprovados no concurso de provas públicas são colocados como adjuntos de conservadores e notários por despacho do director-geral, sem dependência de quaisquer outras formalidades.
 
-2 - Os candidatos aprovados no concurso de provas públicas podem requerer a sua nomeação como adjuntos de conservador e notário de serviços constantes de lista aprovada pelo director-geral, sob proposta do Conselho Técnico.
+2 - A colocação referida no número anterior deve ser requerida para os serviços que, para o efeito, tenham sido previamente publicitados mediante listas afixadas na DGRN, no prazo de 10 dias a contar da publicação do respectivos aviso no Diário da República.
+
+3 - Enquanto não forem colocados nos termos do número anterior, os auditores permanecem nos serviços onde se encontrem a completar a formação, sendo-lhes rescindido o contrato ou dada por finda a comissão de serviço extraordinária se não requererem a colocação como adjuntos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

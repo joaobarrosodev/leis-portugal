@@ -8,4 +8,6 @@ a) Docentes universitários, sem prejuízo do seu estatuto de dedicação exclus
 
 b) Conservadores e notários classificados de Muito bom ou especialistas de reconhecido mérito.
 
-3 - Os conservadores e notários referidos no número anterior são escolhidos pelo director-geral dos Registos e do Notariado, mediante audição prévia do Conselho Técnico da DGRN, e exercem as suas funções em regime de destacamento.
+3 - Os conservadores e notários referidos no número anterior são escolhidos pelo director-geral, mediante audição prévia do Conselho Técnico da DGRN.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

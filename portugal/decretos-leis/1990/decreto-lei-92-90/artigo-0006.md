@@ -6,7 +6,7 @@
 
 a) A indicação de que podem candidatar-se indivíduos detentores dos requisitos a que se refere o artigo 3.º do presente diploma;
 
-b) O programa, data e local da realização das provas de aptidão e o número de candidatos a admitir;
+b) O programa das provas de aptidão e o número de candidatos a admitir;
 
 c) A forma e prazo para apresentação das candidaturas, elementos que devam constar do requerimento de admissão, enumeração dos documentos necessários e, bem assim, daqueles cuja apresentação inicial seja dispensável;
 
@@ -19,3 +19,5 @@ f) Quaisquer outras indicações julgadas necessárias para melhor esclareciment
 3 - No prazo de 15 dias a contar da data do aviso a que se refere o número anterior, os candidatos devem requerer à DGRN o ingresso no curso de extensão universitária ou no curso de formação.
 
 4 - Os requerimentos são dirigidos ao director-geral e devem ser instruídos com os documentos comprovativos dos requisitos de admissibilidade e ingresso especificados no aviso de abertura, aplicando-se subsidiariamente a lei geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

@@ -2,8 +2,10 @@
 
 1 - Os requerimentos de admissão ao concurso devem ser apresentados no prazo de 15 dias a contar da publicação do aviso.
 
-2 - Os auditores dos registos e do notariado com bom aproveitamento no estágio e exonerados nos termos do n.º 2 do artigo 19.º e os auxiliares de conservadores e notários são concorrentes obrigatórios ao primeiro concurso de provas públicas para conservador e notário que se realiza após o termo do estágio.
+2 - Os auditores dos registos e do notariado com aproveitamento no estágio, mesmo os que não tenham usado da faculdade prevista no n.º 1 do artigo 19.º, são concorrentes obrigatórios ao primeiro concurso de provas públicas para conservador e notário que se realize após o termo do estágio.
 
-3 - Os auxiliares de conservador e notário que não se apresentem a prestar provas são exonerados por simples despacho do director-geral, só podendo ser admitidos ao concurso de provas públicas seguinte.
+3 - Aos auditores que não se candidatarem ou não se apresentarem às provas é automaticamente rescindindo o contrato ou dada por finda a comissão de serviço extraordinária.
 
-4 - Os auditores dos registos e do notariado a que se refere o n.º 2 que não se apresentem a prestar provas só podem ser admitidos ao concurso seguinte àquele a que não compareceram.
+4 - Os auditores dos registos e do notariado acima mencionados só podem ser admitidos ao concurso que se seguir àquele a que não compareceram.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

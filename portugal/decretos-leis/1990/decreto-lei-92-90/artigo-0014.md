@@ -2,6 +2,8 @@
 
 1 - O regime do curso que, na falta do curso de extensão universitária, venha a ser ministrado para conservadores e notários é definido em regulamento aprovado por despacho do Ministro da Justiça.
 
-2 - São docentes do curso a que se refere o número anterior conservadores e notários classificados de Muito bom, para tal escolhidos e destacados nos termos do n.º 3 do artigo anterior.
+2 - São docentes do curso a que se refere o número anterior conservadores e notários classificados de Muito bom e para tal escolhidos nos termos do n.º 3 do artigo anterior.
 
-3 - Podem ainda leccionar docentes universitários, sem prejuízo do seu estatuto de dedicação exclusiva, e especialistas de reconhecido mérito, mediante convite do director-geral dos Registos e do Notariado, ouvido o Conselho Técnico da DGRN.
+3 - Podem ainda leccionar docentes universitários, sem prejuízo do seu estatuto de dedicação exclusiva, e especialistas de reconhecido mérito, mediante convite do director-geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

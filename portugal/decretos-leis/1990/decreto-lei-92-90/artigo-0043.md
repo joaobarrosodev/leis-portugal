@@ -4,6 +4,8 @@
 
 2 - A convocação dos estagiários para o concurso a que se refere o número anterior é publicitada por aviso publicado no Diário da República, 2.ª série, com, pelo menos, 15 dias de antecedência relativamente à data da sua realização.
 
-3 - As provas integram uma parte teórica e uma parte prática, resultando a classificação final da média simples ou ponderada das classificações nelas obtidas.
+3 - As provas públicas são escritas, resultando a classificação final da média simples ou ponderada das classificações nelas obtidas.
 
 4 - O júri do concurso de provas públicas é designado pelo director-geral dos Registos e do Notariado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

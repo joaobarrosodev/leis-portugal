@@ -1,5 +1,5 @@
 ###### Artigo 50.º — Júris
 
-1 - Os membros dos júris referidos nos artigos 9.º, 25.º e 38.º e no n.º 4 do artigo 43.º têm direito a uma gratificação individual final fixada em função do número de candidatos em prova.
+Os membros dos júris referidos nos artigos 9.º, 25.º, 38.º e no n.º 4 do artigo 43.º têm direito a uma gratificação individual final, fixada por despacho do Ministro da Justiça em função do número de candidatos em prova.
 
-2 - O montante da gratificação a atribuir aos elementos dos júris é o resultante da multiplicação do valor a fixar pelo Ministro da Justiça entre 200$00 e 1000$00 pelo número de candidatos em prova, não podendo exceder a remuneração auferida por conservador ou notário de 2.ª classe.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

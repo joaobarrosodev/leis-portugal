@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Auditores dos registos e do notariado](artigo-0004.md)
 
-[Artigo 5.º — Tempo de serviço, férias e faltas](artigo-0005.md)
+[Artigo 5.º — Férias e faltas](artigo-0005.md)
 
 #### Secção II — Provas de aptidão
 
@@ -48,9 +48,9 @@
 
 [Artigo 18.º — Suspensão do estágio](artigo-0018.md)
 
-[Artigo 19.º — Cessação do estágio](artigo-0019.md)
+[Artigo 19.º — Complemento de formação](artigo-0019.md)
 
-[Artigo 20.º — Auxiliares de conservadores e notários](artigo-0020.md)
+[Artigo 20.º — Repetição do estágio](artigo-0020.md)
 
 #### Secção V — Concurso de provas públicas
 
@@ -72,13 +72,13 @@
 
 #### Secção VI — Adjuntos de conservadores e notários
 
-[Artigo 29.º — Provimento](artigo-0029.md)
+[Artigo 29.º — Colocação](artigo-0029.md)
 
 [Artigo 30.º — Direitos, deveres e incompatibilidades dos adjuntos de conservador e notário](artigo-0030.md)
 
-[Artigo 31.º — Destacamentos](artigo-0031.md)
+[Artigo 31.º — Destacamento](artigo-0031.md)
 
-[Artigo 32.º — Obrigatoriedade de concorrer e dever de permanência na função](artigo-0032.md)
+[Artigo 32.º — Reposições, obrigatoriedade de concorrer e dever de permanência na função](artigo-0032.md)
 
 ### Capítulo II — Carreira de escriturário dos registos e do notariado
 
@@ -157,3 +157,5 @@
 [Artigo 64.º — Revogação](artigo-0064.md)
 
 [Artigo 65.º — Produção de efeitos](artigo-0065.md)
+
+[Assinatura](assinatura.md)

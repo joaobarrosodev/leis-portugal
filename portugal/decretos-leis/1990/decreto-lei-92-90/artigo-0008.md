@@ -6,8 +6,10 @@ a) A resolução de uma questão prática de direito civil e de direito processu
 
 b) A resolução de uma questão prática de direito comercial;
 
-c) A elaboração de uma nota de síntese a partir de documentos respeitantes a problemas jurídicos.
+c) A resolução de uma questão prática de direito substantivo que abranja matérias relacionadas com os registos e o notariado.
 
 2 - A prova da alínea a) do número anterior tem a duração de três horas e as das alíneas b) e c) do mesmo número têm a de hora e meia cada uma, devendo repartir-se por dois dias.
 
 3 - Os candidatos podem socorrer-se de apontamentos pessoais e têm acesso a elementos de legislação e de literatura jurídica.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

@@ -6,4 +6,6 @@
 
 3 - Os testes de aptidão não podem realizar-se antes de decorridos 30 dias sobre a data da publicação da lista a que se refere o n.º 1.
 
-4 - A admissão dos candidatos vinculados à função pública é feita em regime de destacamento ou de requisição, consoante os casos, e não depende de autorização.
+4 - A admissão dos candidatos vinculados à função pública é feita em regime de comissão extraordinária de serviço.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

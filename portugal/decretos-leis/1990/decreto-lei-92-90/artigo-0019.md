@@ -1,9 +1,9 @@
-###### Artigo 19.º — Cessação do estágio
+###### Artigo 19.º — Complemento de formação
 
-1 - Concluído o estágio e enquanto não se realizar o concurso de provas públicas para ingresso na carreira de conservador e notário, os auditores que tiverem obtido bom aproveitamento podem requerer colocação como auxiliares dos conservadores e notários dos serviços que, para o efeito, tenham sido previamente publicitados mediante listas afixadas na DGRN.
+1 - Concluído o estágio e enquanto não se realizar o concurso de provas públicas para ingresso na carreira de conservador e notário, os auditores que tiverem obtido aproveitamento podem requerer a continuação em funções nos serviços onde tenham concluído a última fase do estágio.
 
-2 - Os auditores que não requererem colocação nos termos previstos no número anterior consideram-se automaticamente exonerados no termo do prazo para a apresentação do requerimento de colocação como auxiliares.
+2 - Aos auditores a que se refere o n.º 4 do artigo 4.º considera-se, para efeitos do disposto no número anterior, automaticamente prorrogada a comissão de serviço extraordinária.
 
-3 - Os auditores que não completem o estágio ou que não obtenham bom aproveitamento em alguma das fases do mesmo só podem ser admitidos ao concurso de provas públicas seguinte desde que realizem estágio com bom aproveitamento em todas as fases em que o não tenham obtido.
+3 - O requerimento a que se refere o n.º 1 deve ser entregue na DGRN ou remetido pelo correio com aviso de recepção, até 10 dias após o termo do estágio, sob pena de se considerar automaticamente rescindido o contrato ou findo o regime de comissão de serviço extraordinária.
 
-4 - O auditor que repete o estágio em qualquer das fases não tem direito ao subsídio mensal de formação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

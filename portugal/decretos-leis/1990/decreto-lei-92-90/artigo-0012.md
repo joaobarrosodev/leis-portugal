@@ -2,4 +2,8 @@
 
 1 - A validade dos testes de aptidão é limitada ao curso que imediatamente se lhes seguir.
 
-2 - Por motivos ponderosos e se tal for requerido até ao início do curso subsequente, o director-geral dos Registos e do Notariado pode autorizar a frequência de curso posterior a candidatos que não tenham podido apresentar-se àquele para que foram seleccionados.
+2 - Os candidatos que, por motivos ponderosos devidamente justificados, não possam apresentar-se à frequência do curso para que foram seleccionados podem requerer ao director-geral, no prazo de 15 dias a contar da publicação do aviso referido no n.º 4 do artigo anterior, autorização para frequentar o curso subsequente.
+
+3 - O deferimento do pedido apresentado nos termos do número anterior não dispensa os candidatos de requererem o ingresso no curso para cuja frequência tenham sido autorizados, após a publicação do aviso a que se refere o artigo 6.º do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

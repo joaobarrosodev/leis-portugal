@@ -1,9 +1,15 @@
-###### Artigo 32.º — Obrigatoriedade de concorrer e dever de permanência na função
+###### Artigo 32.º — Reposições, obrigatoriedade de concorrer e dever de permanência na função
 
-1 - Os adjuntos de conservador e notário que injustificadamente não concorram às vagas abertas no ano subsequente à realização do concurso de provas públicas ou não tomem posse do lugar para que foram nomeados cessam automaticamente o seu vínculo à DGRN, ficando obrigados a restituir ao Cofre dos Conservadores, Notários e Funcionários de Justiça a totalidade das remunerações que tiverem auferido durante o processo de admissão.
+1 - Os auditores que injustificadamente não completem o processo de admissão previsto no presente diploma ficam obrigados a restituir ao Cofre dos Conservadores, Notários e Funcionários de Justiça a totalidade das remunerações que tiverem auferido.
 
-2 - O dever de restituir estabelecido no número anterior cabe, quanto à totalidade das remunerações auferidas durante um ano, aos adjuntos e aos conservadores e notários, sempre que requeiram a exoneração ou licença sem vencimento de longa duração antes de decorridos cinco anos sobre a sua primeira colocação após o concurso de habilitação.
+2 - O dever de restituir estabelecido no número anterior, que se circunscreve ao montante das remunerações auferidas durante o período de formação, é aplicável aos adjuntos quando, injustificadamente, não concorram às vagas abertas no ano subsequente à realização do concurso de provas públicas ou não tomem posse do lugar para que foram nomeados.
 
-3 - A restituição referida nos números anteriores pode efectuar-se em prestações de número não superior a oito, no prazo máximo de dois anos.
+3 - Os adjuntos e os conservadores e notários que, sem motivo atendível, requeiram a exoneração ou licença sem vencimento de longa duração antes de decorridos três anos sobre a sua primeira nomeação ficam obrigados a restituir ao Cofre dos Conservadores, Notários e Funcionários de Justiça a totalidade das remunerações auferidas durante o período de formação.
 
-4 - O concurso de provas públicas é válido por cinco anos, podendo a sua validade ser prorrogada anualmente por despacho do director-geral, sempre que o adjunto se mantenha nesta situação funcional por motivos que lhe não sejam imputáveis.
+4 - Aos licenciados referidos nos números anteriores será automaticamente rescindido o vínculo a DGRN.
+
+5 - As restituições referidas no presente artigo podem efectuar-se em prestações de número não superior a 12, no prazo máximo de três anos.
+
+6 - O concurso de provas públicas é válido por cinco anos, podendo a sua validade ser prorrogada anualmente por despacho do director-geral, a requerimento do interessado, sempre que o adjunto se mantenha nesta situação funcional por motivos que lhe não sejam imputáveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

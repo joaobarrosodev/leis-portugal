@@ -1,3 +1,5 @@
 ###### Artigo 48.º — Remuneração de docentes conservadores e notários
 
-Os conservadores e notários, enquanto exercerem funções docentes nos termos dos artigos 13.º e 14.º, têm direito a um subsídio de docência, a fixar por despacho do Ministro da Justiça, de montante não inferior a 25% do respectivo vencimento de categoria, e ajudas de custo e despesas de transporte quando exerçam funções fora da localidade onde o curso seja ministrado.
+Os conservadores e notários, enquanto exercerem funções docentes nos termos dos artigos 13.º e 14.º, têm direito a uma remuneração mensal correspondente ao número de horas leccionadas nesse mês a multiplicar pelo valor da remuneração horária, para o efeito fixada anualmente por despacho do Ministro da Justiça, acrescida de ajudas de custos e despesas de transporte, quando exerçam funções fora da localidade onde o curso é ministrado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

@@ -1,5 +1,7 @@
-###### Artigo 20.º — Auxiliares de conservadores e notários
+###### Artigo 20.º — Repetição do estágio
 
-1 - A colocação como auxiliar de conservador ou notário é feita por despacho do director-geral, a publicar no Diário da República, 2.ª série, fixando o despacho de colocação o prazo para o início de funções.
+1 - Os auditores que não completem o estágio ou que não obtenham aproveitamento em alguma das fases do mesmo só podem ser admitidos ao concurso de provas públicas seguinte desde que realizem estágio com aproveitamento nas fases em que o não tenham obtido.
 
-2 - O auxiliar de conservador ou notário tem direito a uma remuneração igual ao vencimento da categoria de conservador ou notário de 3.ª classe em lugar da mesma classe e pode inscrever-se nos Serviços Sociais do Ministério da Justiça, sendo-lhe aplicável o disposto no n.º 2 do artigo 4.º
+2 - Os auditores acima referidos não têm direito ao subsídio mensal de formação correspondente às fases de estágio que repetirem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08
