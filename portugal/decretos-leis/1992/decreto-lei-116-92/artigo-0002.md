@@ -22,9 +22,17 @@ Art. 3.º É aditado o artigo 26.º-A aos Estatutos dos Caminhos de Ferro Portug
 
 Art. 26.º-A. A exploração da ligação fluvial Lisboa-Terreiro do Paço ao Barreiro é assegurada pelos Caminhos de Ferro Portugueses, E. P., podendo estes constituir uma empresa para tal exploração.
 
-Art. 4.º É cometida aos Caminhos de Ferro Portugueses, E. P., a exploração, em regime de concessão, de um troço de linha férrea que ligará Campolide ao Pinhal Novo, pela actual ponte sobre o Tejo em Lisboa.
+Artigo 4.º
 
-Art. 5.º - 1 - Os Caminhos de Ferro Portugueses, E. P., poderão subconcessionar a exploração do transporte ferroviário nas linhas de via estreita, nas linhas de Cascais e do Algarve, no ramal da Lousã e nos troços de linha de Vila Nova de Gaia-Porto (São Bento), pela Ponte de São João, e Azambuja-Setúbal, pela actual ponte sobre o Tejo em Lisboa.
+1 - A exploração do serviço de transporte ferroviário de passageiros entre Roma-Areeiro e Pinhal Novo, com passagem pela Ponte de 25 de Abril, é atribuída pelo Estado, mediante concurso internacional, em regime de concessão.
+
+2 - A concessão referida no número anterior poderá estender-se até à Gare do Oriente e até Praias do Sado (via Setúbal).
+
+3 - A CP e outros operadores ferroviários só poderão explorar serviços de transporte ferroviário nos troços mencionados nos números anteriores nos termos e dentro dos limites estabelecidos no regime da concessão referida no n.º 1.
+
+Artigo 5.º
+
+1 - Os Caminhos de Ferro Portugueses, E. P., poderão subconcessionar a exploração do transporte ferroviário nas linhas de via estreita, nas linhas de Cascais e do Algarve, no ramal da Lousã e nos troços de linha de Vila Nova de Gaia-Porto (São Bento) pela Ponte de São João.
 
 2 - As subconcessões podem, nos termos que vierem a constar nos respectivos cadernos de encargos, ser estabelecidas mediante condições que obriguem o subconcessionário a proceder à modernização e ou à construção das linhas ou troços de linhas, existentes ou novos.
 
@@ -63,6 +71,8 @@ Art. 11.º Os preços a praticar pelos operadores subconcessionários não estã
 Art. 12.º - 1 - Os subconcessionários ficam sujeitos ao cumprimento das leis e regulamentos relativos à exploração ferroviária aplicáveis aos Caminhos de Ferro Portugueses, E. P.
 
 2 - A fiscalização da actividade dos subconcessionários, nos termos do número anterior, é da competência da Direcção-Geral de Transportes Terrestres.
+
+> Alterado pelo/a [Decreto-Lei n.º 274/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-1998-567187), publicado em 1998-09-05.
 
 Visto e aprovado em Conselho de Ministros de 2 de Abril de 1992. - Aníbal António Cavaco Silva - Jorge Braga de Macedo - Joaquim Martins Ferreira do Amaral.
 
