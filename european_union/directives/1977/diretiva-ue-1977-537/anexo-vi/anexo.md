@@ -1,0 +1,5 @@
+## ANEXO VI — VALORES LIMITES APLICÁVEIS NO ENSAIO A REGIMES ESTABILIZADOS
+
+"" ID="1">& le; 42> ID="2">2,26"> ID="1">45> ID="2">2,19"> ID="1">50> ID="2">2,08"> ID="1">55> ID="2">1,985"> ID="1">60> ID="2">1,90"> ID="1">65> ID="2">1,84"> ID="1">70> ID="2">1,775"> ID="1">75> ID="2">1,72"> ID="1">80> ID="2">1,665"> ID="1">85> ID="2">1,62"> ID="1">90> ID="2">1,575"> ID="1">95> ID="2">1,535"> ID="1">100> ID="2">1,495"> ID="1">105> ID="2">1,465"> ID="1">110> ID="2">1,425"> ID="1">115> ID="2">1,395"> ID="1">120> ID="2">1,37"> ID="1">125> ID="2">1,345"> ID="1">130> ID="2">1,32"> ID="1">135> ID="2">1,30"> ID="1">140> ID="2">1,27"> ID="1">145> ID="2">1,25"> ID="1">150> ID="2">1,225"> ID="1">155> ID="2">1,205"> ID="1">160> ID="2">1,19"> ID="1">165> ID="2">1,17"> ID="1">170> ID="2">1,155"> ID="1">175> ID="2">1,14"> ID="1">180> ID="2">1,125"> ID="1">185> ID="2">1,11"> ID="1">190> ID="2">1,095"> ID="1">195> ID="2">1,08"> ID="1">& ge; 200> ID="2">1,065">
+
+Nota: Embora os valores acima citados estejam arredondados às 0,01 ou 0,005 mais próximas, tal não significa que as medições devam ser efectuadas com esta presisão.
