@@ -113,3 +113,5 @@
 [Artigo 38.º — Legislação complementar](artigo-0038.md)
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
+
+[Artigo 40.º — Composição transitória do Tribunal Superior de Justiça](artigo-0040.md)
