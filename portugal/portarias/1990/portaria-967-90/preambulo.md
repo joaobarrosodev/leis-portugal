@@ -6,19 +6,27 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º É criada a Zona de Caça Social do Baceiro (processo n.º 382 da Direcção-Geral das Florestas), situada nas freguesias de Carragosa, Espinhosela e Parâmio, concelho de Bragança, com uma área total de 4150 ha, cujos limites constam da planta anexa, de que faz parte integrante.
+1.º - (Revogado.)
 
-2.º A exploração desta zona de caça é concessionada, por tempo indeterminado, à Direcção-Geral das Florestas, que poderá delegar a administração em outras entidades quando se verifiquem as condições previstas no n.º 5 do artigo 78.º do [Decreto-Lei n.º 274-A/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-a-1988-455890) de 3 de Agosto.
+> Revogado pelo/a [Portaria n.º 633/2001](https://diariodarepublica.pt/dr/detalhe/portaria/633-2001-362080), publicado em 2001-06-26, com efeitos a partir de 2001-07-01.
 
-3.º A Direcção-Geral de Florestas ou a entidade a quem esta delegar a administração da zona fica obrigada a cumprir e fazer cumprir o plano de ordenamento e exploração cinegéticos e as disposições legais e regulamentares do exercício da caça, sem prejuízo da responsabilidade pessoal dos infractores.
+2.º - (Revogado.)
 
-4.º Nesta zona de caça o acesso dos caçadores será feito por inscrição prévia e sorteio público, ou outra forma que garanta igualdade de acessibilidade, sendo reservada uma parte das admissões para caçadores com residência registada na carta de caçador no concelho de Bragança.
+3.º - (Revogado.)
 
-5.º A linha perimetral desta zona de caça é obrigatoriamente sinalizada com tabuletas do modelo n.º 2 definido na [Portaria n.º 697/88](https://diariodarepublica.pt/dr/detalhe/portaria/697-1988-354162), de 17 de Outubro, sendo aplicável em conjunto o disposto neste diploma legal e na [Portaria n.º 569/89](https://diariodarepublica.pt/dr/detalhe/portaria/569-1989-619925), de 22 de Julho.
+4.º - (Revogado.)
 
-6.º As propriedades que integram esta zona de caça, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 274-A/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-a-1988-455890), para efeitos de polícia e fiscalização da caça, ficam submetidas ao regime florestal, obrigando-se a concessionária a manter três guardas florestais auxiliares dotados de meio de transporte.
+> Alterado pelo/a [Portaria n.º 465/99](https://diariodarepublica.pt/dr/detalhe/portaria/465-1999-393028), publicado em 1999-06-25.
 
-7.º As demais regras de funcionamento desta zona de caça social, após aprovação por despacho do Ministro da Agricultura, Pescas e Alimentação, serão publicadas em edital da Direcção-Geral de Florestas.
+5.º - (Revogado.)
+
+6.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 465/99](https://diariodarepublica.pt/dr/detalhe/portaria/465-1999-393028), publicado em 1999-06-25.
+
+7.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 465/99](https://diariodarepublica.pt/dr/detalhe/portaria/465-1999-393028), publicado em 1999-06-25.
 
 Ministério da Agricultura, Pescas e Alimentação.
 
