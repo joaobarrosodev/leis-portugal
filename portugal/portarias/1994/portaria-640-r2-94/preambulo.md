@@ -10,7 +10,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Rosmaninhal, município de Idanha-a-Nova, com uma área de 1391,5650 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia do Rosmaninhal, município de Idanha-a-Nova, com uma área de 145,2650 ha.
+
+> Alterado pelo/a [Portaria n.º 1030/95](https://diariodarepublica.pt/dr/detalhe/portaria/1030-1995-431799), publicado em 1995-08-22.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, à CUBEIRA - Sociedade Agrícola e Cinegética, Lda., com o número de pessoa colectiva 971617805 e sede no lugar da Capa Rota, Estrada de Albarraque, Sintra, a zona de caça turística da Cubeira (processo n.º 773 do Instituto Florestal).
 
