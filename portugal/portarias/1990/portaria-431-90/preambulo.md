@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades englobadas pela poligonal constante da planta anexa, denominadas «Herdade dos Sordos», «Vale de Zebro» e anexas, com uma área de 1936,8750 ha, situadas nas freguesias de Assumar e Monforte, concelho de Monforte.
 
-2.º Nesta área, até ao dia 31 de Maio de 2001, é concedida à Associação de Caçadores José Maria Pereira de Moura (registo na Direcção-Geral das Florestas n.º 4.458.89) a exploração de uma zona de caça associativa (processo n.º 111 da Direcção-Geral das Florestas).
+2.º Nesta área, até ao dia 12 de Agosto de 2001, é concedida à Associação de Caçadores José Maria Pereira de Moura (registo na Direcção-Geral das Florestas n.º 4.458.89) a exploração de uma zona de caça associativa (processo n.º 111 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 65/2000](https://diariodarepublica.pt/dr/detalhe/portaria/65-2000-402571), publicado em 2000-02-15.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os membros da Associação de Caçadores José Maria Pereira de Moura, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
