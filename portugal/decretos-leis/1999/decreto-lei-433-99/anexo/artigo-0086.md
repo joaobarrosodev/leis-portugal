@@ -1,4 +1,4 @@
-###### Artigo 86.º — Termo do pagamento voluntário
+###### Artigo 86.º — Termo do prazo de pagamento voluntário. Pagamentos por conta
 
 1 - Findo o prazo de pagamento voluntário, começarão a vencer-se juros de mora nos termos das leis tributárias.
 
@@ -17,5 +17,7 @@ b) Abranger o pagamento por conta a parte da colecta que não for objecto de rec
 6 - Aos pagamentos por conta previstos no presente artigo aplica-se, com as necessárias adaptações, o disposto aos pagamentos por conta na execução fiscal.
 
 7 - No caso de recurso hierárquico com efeito suspensivo da liquidação, o contribuinte deve proceder ao pagamento da liquidação provisória, com base na matéria tributável não contestada, no prazo do pagamento voluntário, passando, caso contrário, o recurso hierárquico a ter efeito meramente devolutivo.
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 50.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -4,8 +4,10 @@
 
 2 - Os recursos hierárquicos são dirigidos ao mais elevado superior hierárquico do autor do acto e interpostos, no prazo de 30 dias a contar da notificação do acto respectivo, perante o autor do acto recorrido.
 
-3 - Os recursos hierárquicos devem subir no prazo de 15 dias, acompanhados de informação sucinta ou parecer do autor do acto recorrido e do processo a que respeite o acto ou, quando tiverem efeitos meramente devolutivos, com um seu extracto.
+3 - Os recursos hierárquicos devem, salvo no caso de revogação total do acto previsto no número seguinte, subir no prazo de 15 dias, acompanhados do processo a que respeite o acto ou, quando tiverem efeitos meramente devolutivos, com um seu extracto.
 
 4 - No prazo referido no número anterior pode o autor do acto recorrido revogá-lo total ou parcialmente.
 
 5 - Os recursos hierárquicos serão decididos no prazo máximo de 60 dias.
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2013-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 252.º — Outras modalidades de venda
 
-1 - A venda por uma das modalidades extrajudiciais previstas no Código de Processo Civil só se efectuará nos seguintes casos:
+1 - A venda por outra das modalidades previstas no Código de Processo Civil só é efectuada nos seguintes casos:
 
 a) Quando a modalidade de venda for a de propostas em carta fechada e no dia designado para a abertura de propostas se verificar a inexistência de proponentes ou a existência apenas de propostas de valor inferior ao valor base anunciado;
 
@@ -9,5 +9,7 @@ b) Quando os bens a vender forem valores mobiliários admitidos à cotação em 
 2 - Quando haja fundada urgência na venda de bens, ou estes sejam de valor não superior a 40 unidades de conta, a venda é feita por negociação particular.
 
 3 - Quando tenha lugar a venda por negociação particular, são publicitados na Internet, nos termos definidos em portaria do Ministro das Finanças, o nome ou firma do executado, o órgão por onde corre o processo, a identificação sumária dos bens, o local, o prazo e as horas em que estes podem ser examinados, o valor base da venda e o nome ou firma do negociador, bem como a residência ou sede deste.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

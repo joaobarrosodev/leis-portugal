@@ -8,7 +8,7 @@
 
 a) Seja qual for a situação da declaração a substituir, se ainda decorrer o prazo legal da respectiva entrega;
 
-b) Sem prejuízo da responsabilidade contra-ordenacional que ao caso couber, nos seguintes prazos:
+b) Sem prejuízo da responsabilidade contra-ordenacional que ao caso couber, quando desta declaração resultar imposto superior ou reembolso inferior ao anteriormente apurado, nos seguintes prazos:
 
 I) Nos 30 dias seguintes ao termo do prazo legal, seja qual for a situação da declaração a substituir;
 
@@ -23,5 +23,7 @@ III) Até 60 dias antes do termo do prazo de caducidade, para a correcção de e
 6 - Da apresentação das declarações de substituição não pode resultar a ampliação dos prazos de reclamação graciosa, impugnação judicial ou revisão do acto tributário, que seriam aplicáveis caso não tivessem sido apresentadas.
 
 7 - Sempre que a entidade competente tome conhecimento de factos tributários não declarados pelo sujeito passivo e do suporte probatório necessário, o procedimento de liquidação é instaurado oficiosamente pelos competentes serviços.
+
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

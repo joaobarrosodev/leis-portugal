@@ -12,6 +12,4 @@
 
 6 - O disposto no presente artigo não se aplica às dívidas de recursos próprios comunitários.
 
-> Nota: [Artigo 17.º, Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130) A Lei n.º 7/2021, de 26 de fevereiro, dispõe os n.os 3 a 10 e 12 a 14 do artigo 169.º entram em vigor a 1 de julho de 2021.
-
-> Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+> Alterado pelo/a Artigo 44.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2013-01-01

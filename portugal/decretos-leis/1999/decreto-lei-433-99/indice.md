@@ -48,7 +48,7 @@
 
 [Artigo 7.º — Curador especial ou provisório](anexo/artigo-0007.md)
 
-[Artigo 8.º — Representação das entidades que careçam de personalidade tributária e das sociedades ou pessoas colectivas sem representante conhecido](anexo/artigo-0008.md)
+[Artigo 8.º — Representação das entidades desprovidas de personalidade jurídica mas que dispõem de personalidade tributária e das sociedades ou pessoas colectivas sem representante conhecido](anexo/artigo-0008.md)
 
 #### Secção II — Da legitimidade
 
@@ -246,7 +246,7 @@
 
 [Artigo 85.º — Prazos. Proibição da moratória e da suspensão da execução](anexo/artigo-0085.md)
 
-[Artigo 86.º — Termo do pagamento voluntário](anexo/artigo-0086.md)
+[Artigo 86.º — Termo do prazo de pagamento voluntário. Pagamentos por conta](anexo/artigo-0086.md)
 
 [Artigo 87.º — Dação em pagamento antes da execução fiscal](anexo/artigo-0087.md)
 

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-01 | Acórdão do Tribunal Constitucional n.º 759/2013 e mais 1 ato |
 | 2001-07-05 | Lei n.º 15/2001 |
 | 2002-01-01 | Lei n.º 109-B/2001 |
+| 2003-07-24 | Decreto-Lei n.º 160/2003 |
