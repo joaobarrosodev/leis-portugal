@@ -82,6 +82,8 @@ Lista de corantes azóicos:
 
 (ver tabela no documento original)
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 123/2004 - Diário da República n.º 121/2004, Série I-A de 2004-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2004-252837), produz efeitos a partir de 2004-12-25
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 208/2003 - Diário da República n.º 213/2003, Série I-A de 2003-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2003-503818), em vigor a partir de 2003-09-16
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 238/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2002-424729), em vigor a partir de 2022-11-06, produz efeitos a partir de 2003-01-18
