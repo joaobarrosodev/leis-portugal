@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-07-25 | Despacho Normativo n.º 131/84 |
+| 1984-10-31 | leis-portugal (ato por identificar) |
