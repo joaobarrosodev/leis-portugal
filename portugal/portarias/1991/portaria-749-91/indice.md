@@ -24,7 +24,7 @@
 
 [Artigo 9.º — Prazos de amortização](anexo-i/artigo-0009.md)
 
-[Artigo 10.º — Prazo de utilização em caso de construção](anexo-i/artigo-0010.md)
+[Artigo 10.º — Prazo de utilização em caso de construção ou de beneficiação de habitação própria](anexo-i/artigo-0010.md)
 
 [Artigo 11.º — Pagamento do empréstimo](anexo-i/artigo-0011.md)
 

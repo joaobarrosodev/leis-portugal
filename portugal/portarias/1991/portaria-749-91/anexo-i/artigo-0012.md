@@ -1,7 +1,7 @@
 ###### Artigo 12.º — Pagamento antecipado
 
-1 - O beneficiário do crédito poderá antecipar o reembolso do empréstimo, no todo ou em parte, devendo prevenir a entidade gestora do Fundo de Pensões dos Militares das Forças Armadas 30 dias antes daquele em que pretende usar dessa faculdade de tal facto, não resultando, no entanto, qualquer restituição de juros.
+1 - O beneficiário do crédito pode antecipar o reembolso do empréstimo no todo ou em parte, devendo prevenir a entidade gestora do Fundo de Pensões dos Militares das Forcas Armadas 30 dias antes do exercício de tal faculdade.
 
-2 - Se a antecipação do reembolso for total e não for apresentada qualquer justificação aceitável, o participante ficará impedido de recorrer a novo empréstimo ao abrigo deste regulamento.
+2 - As habitações adquiridas, construídas ou beneficiadas com empréstimos concedidos nos termos do presente regulamento só podem ser alienadas na condição de liquidação imediata do empréstimo.
 
-3 - As habitações adquiridas ou construídas com empréstimos concedidos nos termos do presente regulamento só poderão ser alienadas na condição de liquidação imediata do empréstimo.
+> Alterado pelo/a [Portaria n.º 1338/95](https://diariodarepublica.pt/dr/detalhe/portaria/1338-1995-683026), publicado em 1995-11-11.

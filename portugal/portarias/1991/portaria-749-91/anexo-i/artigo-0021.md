@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Instrução dos processos
 
-São indispensáveis para a concretização dos empréstimos os documentos que a seguir se enunciam:
+São indispensáveis para a concretização dos empréstimos os seguintes documentos:
 
 1) Empréstimos para aquisição de moradia ou andar já construído:
 
@@ -39,3 +39,13 @@ f) Certidão da conservatória do registo predial donde constem todos os registo
 g) Identificação completa dos vendedores;
 
 h) Certidão de loteamento, quando necessária.
+
+3) Empréstimo para beneficiação de habitação própria:
+
+a) Certidão da conservatória do registo predial, de onde constem todos os registos em vigor, incluindo os provisórios;
+
+b) Orçamento e projecto autenticado pelos serviços técnicos da câmara municipal respectiva, memória descritiva, caderno de encargos e cálculos de estabilidade;
+
+c) Caderno de encargos da obra, de onde deve constar o respectivo preço e condições de pagamento, assim como a menção expressa da data limite para a conclusão da obra.
+
+> Alterado pelo/a [Portaria n.º 1338/95](https://diariodarepublica.pt/dr/detalhe/portaria/1338-1995-683026), publicado em 1995-11-11.
