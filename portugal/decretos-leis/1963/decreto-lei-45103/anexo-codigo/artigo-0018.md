@@ -2,9 +2,9 @@
 
 Beneficiam temporàriamente de isenção da contribuição industrial:
 
-1.º A empresa exploradora do Hotel Ritz, em Lisboa, nos termos do § 2.º do artigo 5.º do Decreto-Lei n.º 39173, de 16 de Abril de 1953;
+§ 1.º O Governo poderá isentar temporàriamente de contribuição industrial as empresas exploradoras dos estabelecimentos hoteleiros e similares do aeroporto de Santa Maria, independentemente da declaração de utilidade turística de harmonia com as Leis n.os 2073 e 2081, de 23 de Dezembro de 1954 e de 4 de Junho de 1956, respectivamente.
 
-2.º As empresas exploradoras de estabelecimentos hoteleiros ou similares classificados de utilidade turística, de harmonia com as Leis n.os 2073 e 2081, de 23 de Dezembro de 1954 e de 4 de Junho de 1956, respectivamente;
+§ 2.º O Ministro das Finanças, com base em parecer fundamentado da Direcção-Geral das Contribuições e Impostos, e ouvido o Ministério da Economia, pode conceder a isenção de contribuição industrial aos lucros provenientes da concessão ou cedência temporária de patentes de invenção, licenças de exploração, modelos de utilidade, desenhos e modelos industriais, marcas, nomes e insígnias de estabelecimentos, processos de fabrico ou de conservação de produtos e direitos análogos, quando estes bens sejam utilizados em unidades industriais instaladas em regiões econòmicamente mais desfavorecidas ou em unidades industriais de aproveitamento de recursos locais. Esta isenção só poderá ter lugar nos primeiros dez anos contados do começo da exploração da unidade industrial em que tais bens são utilizados.
 
 3.º A exploração das pousadas regionais, nos termos do artigo 5.º do Decreto-Lei n.º 31259, de 9 de Maio de 1941;
 
@@ -21,3 +21,5 @@ Beneficiam temporàriamente de isenção da contribuição industrial:
 9.º Os exploradores de minas, relativamente às explorações cujo equipamento venha a mostrar-se adequado às possibilidades dos jazigos concedidos, e durante dez anos a contar da data em que tal facto seja reconhecido por despacho do Secretário de Estado da Indústria sobre parecer do Conselho Superior de Minas e Serviços Geológicos.
 
 § único. O Governo poderá isentar temporàriamente de contribuição industrial as empresas exploradoras dos estabelecimentos hoteleiros e similares do aeroporto de Santa Maria, independentemente da declaração de utilidade turística, de harmonia com as Leis n.os 2073 e 2081, de 23 de Dezembro de 1954 e de 4 de Junho de 1956, respectivamente.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 48316 - Diário do Governo n.º 82/1968, Série I de 1968-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48316-1968-234926), em vigor a partir de 1968-04-10.
