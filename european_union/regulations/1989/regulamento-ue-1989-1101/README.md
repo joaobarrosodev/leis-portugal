@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-04-28 | Regulamento (CEE) nº 1101/89 do Conselho de 27 de Abril de 1989 |
+| 1998-04-23 | leis-portugal (ato por identificar) |

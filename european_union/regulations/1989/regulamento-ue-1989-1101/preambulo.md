@@ -1,20 +1,40 @@
-**Regulamento (CEE) nº 1101/89 do Conselho de 27 de Abril de 1989 relativo ao saneamento estrutural da navegação interior** *Jornal Oficial nº L 116 de 28/04/1989 p. 0025 - 0029 Edição especial finlandesa: Capítulo 7 Fascículo 3 p. 0165 Edição especial sueca: Capítulo 7 Fascículo 3 p. 0165*
+1989R1101 — PT — 23.04.1998 — 004.001
 
-(2) JO nº C 326 de 19. 12. 1988, p. 54.
+Este documento constitui um instrumento de documentação e não vincula as instituições
 
-(3) JO nº C 318 de 12. 12. 1988, p. 58.
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31989R1101:PT:NOT) [REGULAMENTO (CEE) N.o 1101/89 DO CONSELHO de 27 de Abril de 1989 relativo ao saneamento estrutural da navegação interior](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31989R1101:PT:NOT) (JO L 116, 28.4.1989, p.25)
 
-REGULAMENTO (CEE) Nº 1101/89 DO CONSELHO de 27 de Abril de 1989 relativo ao saneamento estrutural da navegação interior
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990R3572:PT:NOT) | [Regulamento (CEE) n.o 3572/90 do Conselho de 4 de Dezembro de 1990](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990R3572:PT:NOT) | L 353 | 12 | 17.12.1990 |
+| [►M2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R0844:PT:NOT) | [Regulamento (CE) n.o 844/94 do Conselho de 12 de Abril de 1994](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R0844:PT:NOT) | L 98 | 1 | 16.4.1994 |
+| [►M3](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R2812:PT:NOT) | [Regulamento (CE) n.o 2812/94 da Comissão de 18 de Novembro de 1994](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R2812:PT:NOT) | L 298 | 22 | 19.11.1994 |
+| [►M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R3314:PT:NOT) | [Regulamento (CE) n.o 3314/94 do Conselho de 22 de Dezembro de 1994](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994R3314:PT:NOT) | L 350 | 8 | 31.12.1994 |
+| [►M5](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31995R2819:PT:NOT) | [Regulamento (CE) n.o 2819/95 do Conselho de 5 de Dezembro de 1995](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31995R2819:PT:NOT) | L 292 | 7 | 7.12.1995 |
+| [►M6](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996R2254:PT:NOT) | [Regulamento (CE) n.o 2254/96 do Conselho de 19 de Novembro de 1996](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996R2254:PT:NOT) | L 304 | 1 | 27.11.1996 |
+| [►M7](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996R2310:PT:NOT) | [Regulamento (CE) n.o 2310/96 da Comissão de 2 de Dezembro de 1996](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996R2310:PT:NOT) | L 313 | 8 | 3.12.1996 |
+| [►M8](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998R0742:PT:NOT) | [Regulamento (CE) n.o 742/98 da Comissão de 2 de Abril de 1998](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998R0742:PT:NOT) | L 103 | 3 | 3.4.1998 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31989R1101:PT:NOT)
+
+REGULAMENTO (CEE) N.o 1101/89 DO CONSELHO
+
+de 27 de Abril de 1989
+
+relativo ao saneamento estrutural da navegação interior
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europia e, nomeadamente, o seu artigo 75º
+Tendo em conta o Tratado que institui a Comunidade Económica Europia e, nomeadamente, o seu artigo 75.o
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/aa445e89-9d86-4bc0-8f9f-c8b79c8862e9.0010.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/aa445e89-9d86-4bc0-8f9f-c8b79c8862e9.0010.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/aa445e89-9d86-4bc0-8f9f-c8b79c8862e9.0010.02/DOC_1#E0003)),
 
 Considerando que o excesso estrutural da capacidade de carga, que se manifesta há já algum tempo nas frotas que operam na rede de vias navegáveis interligadas da Bélgica, Alemanha, França, Luxemburgo e Países Baixos, afecta sensivelmente a economia dos transportes e, nomeadamente, o sector dos transportes de mercadorias por via navegável;
 
@@ -34,7 +54,7 @@ Considerando que, devido às diferenças fundamentais existentes entre os mercad
 
 Considerando que, no âmbito de uma política económica conforme ao Tratado, o saneamento estrutural de um determinado sector económico incumbe em primeiro lugar aos operadores desse sector; que os custos do sistema a criar devem, portanto, ser suportados pelas empresas que operam no sector da navegação interior; que, para assegurar o arranque do sistema e para o tornar operacional desde o início se deve no entanto encarar um pré-financiamento pelos Estados-membros em questão, sob a forma de empréstimos reembolsáveis; que, devido à situação económica difícil dessas empresas, seria conveniente que esses empréstimos fossem concedidos sem juros;
 
-Considerando que, nos termos do artigo 74º do Tratado, os objectivos deste último são prosseguidos, no que se refere aos transportes, no âmbito de uma política comum; que decorre do artigo 77º que esta política pode incluir o recurso a auxílios, nomeadamente quando estes correspondam a necessidades de coordenação dos transportes; que a acção da Comunidade neste domínio, incluindo em matéria de auxílios, deve todavia ter em conta os diferentes objectivos gerais do artigo 3º do Tratado, e nomeadamente, o objectivo enunciado na alínea f) em matéria de concorrência; que, tal como para os auxílios sujeitos às regras do artigo 92º e seguintes do Tratado, é conveniente assegurar que as medidas previstas pelo presente regulamento bem como a sua aplicação não falseiem ou ameacem falsear a concorrência, nomeadamente favorecendo certas empresas de forma contrária ao interesse comum; que, para colocar assim as empresas em questão em condições de concorrência iguais, as quotizações a pagar aos fundos de desmantelamento e os prémios de desmantelamento devem comportar taxas uniformes; que é igualmente necessário que a acção de desmantelamento seja empreendida simultaneamente, com a mesma duração e nas mesmas condições em todos os Estados-membros implicados;
+Considerando que, nos termos do artigo 74.o do Tratado, os objectivos deste último são prosseguidos, no que se refere aos transportes, no âmbito de uma política comum; que decorre do artigo 77.o que esta política pode incluir o recurso a auxílios, nomeadamente quando estes correspondam a necessidades de coordenação dos transportes; que a acção da Comunidade neste domínio, incluindo em matéria de auxílios, deve todavia ter em conta os diferentes objectivos gerais do artigo 3.o do Tratado, e nomeadamente, o objectivo enunciado na alínea f) em matéria de concorrência; que, tal como para os auxílios sujeitos às regras do artigo 92.o e seguintes do Tratado, é conveniente assegurar que as medidas previstas pelo presente regulamento bem como a sua aplicação não falseiem ou ameacem falsear a concorrência, nomeadamente favorecendo certas empresas de forma contrária ao interesse comum; que, para colocar assim as empresas em questão em condições de concorrência iguais, as quotizações a pagar aos fundos de desmantelamento e os prémios de desmantelamento devem comportar taxas uniformes; que é igualmente necessário que a acção de desmantelamento seja empreendida simultaneamente, com a mesma duração e nas mesmas condições em todos os Estados-membros implicados;
 
 Considerando que convém impedir que os efeitos da acção coordenada de desmantelamento sejam anulados por uma entrada em serviço simultânea de uma capacidade de carga suplementar; que se revela necessário prever temporariamente medidas tendentes a travar esses investimentos, sem que essas medidas possam contudo levar a um bloqueio total do acesso ao mercado dos transportes por via navegável ou à introdução de um contingentamento das frotas nacionais;
 
