@@ -15,3 +15,7 @@ c) Por cada quilograma de explosivos não se poderão vender mais de 20 detonado
 4 - Nas licenças de aquisição e emprego os vendedores deverão averbar as quantidades vendidas, mencionando a data e autenticando a venda com o seu carimbo e rubrica do gerente ou responsável pelo estabelecimento.
 
 5 - Não é permitida a venda de produtos explosivos cujo fabrico esteja proibido nos termos do artigo 15.º
+
+6 - A venda de bombas de arremesso só pode ser feita às pessoas que, tendo obtido das entidades competentes autorização para a sua aquisição e lançamento, exibam o respectivo documento comprovativo no momento da compra.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 474/88 - Diário da República n.º 294/1988, Série I de 1988-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/474-1988-361108), em vigor a partir de 1988-12-27

@@ -9,3 +9,15 @@
 4 - Nos pedidos de aquisição e emprego de explosivos ou de pólvora negra deverão constar a natureza, o número e a data das cédulas dos operadores encarregados da sua aplicação, elementos que deverão ser inscritos pelo vendedor daquelas substâncias nos livros de registo legalmente existentes.
 
 5 - Os estabelecimentos de fabrico de produtos explosivos que pretendam adquirir explosivos ou pólvora negra para empregar nos seus fabricos não necessitam de dispor de pessoal habilitado com a cédula de operador para efeitos de obtenção da respectiva licença de aquisição.
+
+6 - As autorizações referidas no n.º 6 do artigo 22.º deverão ser requeridas no comando concelhio da respectiva autoridade policial, só podendo ser concedidas se estiverem verificadas, cumulativamente, as seguintes condições:
+
+a) Ter o requerente idade não inferior a 18 anos;
+
+b) Destinarem-se as bombas de arremesso a ser usadas para fins não lúdicos, designadamente na defesa de produções agrícolas ou florestais, ou, ainda, para o exercício autorizado da caça de batida;
+
+c) Quando o local projectado para o lançamento não implique perigo ou prejuízo para terceiros;
+
+d) Quando as quantidades sejam devidamente justificadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 474/88 - Diário da República n.º 294/1988, Série I de 1988-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/474-1988-361108), em vigor a partir de 1988-12-27

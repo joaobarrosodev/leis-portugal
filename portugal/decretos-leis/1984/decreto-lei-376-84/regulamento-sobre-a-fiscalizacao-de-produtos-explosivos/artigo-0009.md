@@ -18,8 +18,10 @@ g) Informar a Comissão dos Explosivos sobre a idoneidade das entidades que requ
 
 h) Fiscalizar os registos de entradas e saídas de produtos explosivos ou de matérias perigosas nas fábricas, oficinas, paióis, depósitos ou armazéns;
 
-i) Conceder licenças para o lançamento de foguetes ou a queima de quaisquer outros fogos-de-artifício, indicando os locais mais adequados para a sua execução;
+i) Conceder licenças para a aquisição e lançamento de bombas de arremesso, bem como para o lançamento de foguetes ou queima de quaisquer outros fogos-de-artifício, indicando os locais mais adequados à sua execução, e fiscalizar o seu emprego, licenças que não poderão ter validade superior a um ano;
 
 j) Prestar à Comissão dos Explosivos toda a cooperação que por esta lhe seja solicitada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 474/88 - Diário da República n.º 294/1988, Série I de 1988-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/474-1988-361108), em vigor a partir de 1988-12-27
 
 > Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036)
