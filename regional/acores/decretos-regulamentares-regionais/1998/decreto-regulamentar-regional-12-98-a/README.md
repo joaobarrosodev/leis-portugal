@@ -1,0 +1,16 @@
+# Decreto Regulamentar Regional n.º 12/98/A
+
+Aprova a orgânica da Secretaria Regional da Habitação e Equipamentos
+
+- Identificador: `pt:dre:516914:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/1998-169110707)
+- Registo no leis-portugal: `data/regional/acores/decretos-regulamentares-regionais/1998/decreto-regulamentar-regional-12-98-a.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-05-06 | Decreto Regulamentar Regional n.º 12/98/A |
