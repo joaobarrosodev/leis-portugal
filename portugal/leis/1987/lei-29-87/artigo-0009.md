@@ -9,3 +9,5 @@ b) Freguesias com mais de 5000 e menos de 20000 eleitores - 10%;
 c) Restantes freguesias - 8%.
 
 2 - Os tesoureiros e os secretários das juntas de freguesia têm direito a idêntica compensação no montante de 80% da atribuída ao presidente do respectivo órgão.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 11/96 - Diário da República n.º 92/1996, Série I-A de 1996-04-18](https://diariodarepublica.pt/dr/detalhe/lei/11-1996-571653)
