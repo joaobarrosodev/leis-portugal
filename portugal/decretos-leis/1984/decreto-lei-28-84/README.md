@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-01-20 | Decreto-Lei n.º 28/84 |
 | 1984-03-31 | Declaração |
 | 1999-02-02 | Decreto-Lei n.º 20/99 |
+| 1999-05-18 | Decreto-Lei n.º 162/99 |
