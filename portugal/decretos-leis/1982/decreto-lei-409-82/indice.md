@@ -10,7 +10,7 @@
 
 [Artigo 4.º — (Isenção do imposto sobre as sucessões e doações)](artigo-0004.md)
 
-[Artigo 5.º](artigo-0005.md)
+[Artigo 5.º — (Tributação em imposto complementar e imposto sobre as sucessões e doações de acções ao portador não registadas cotadas na bolsa).](artigo-0005.md)
 
 [Artigo 6.º — (Títulos da dívida pública)](artigo-0006.md)
 
