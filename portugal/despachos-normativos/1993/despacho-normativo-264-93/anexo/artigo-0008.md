@@ -4,8 +4,10 @@
 
 a) Incluir uma fundamentação prévia da necessidade do diagnóstico ou auditoria nas áreas visadas, bem como o plano de trabalhos a executar e a respectiva metodologia;
 
-b) Os estudos deverão ser executados por entidades reconhecidas pela DGI como centros de competência nas áreas ou sectores em causa.
+b) Os estudos devem ser executados por entidades externas com qualificação e experiência profissional adequadas.
 
 2 - Os projectos inseridos na submedida C1c deverão obedecer às condições que vierem a ser definidas no aviso de abertura do concurso para selecção de equipas de animação, nomeadamente quanto à sua localização geográfica e plano de acções a desenvolver.
 
 Medida C2 - Apoio a acções que visem a melhoria da produtividade
+
+> Alterado pelo/a [Despacho Normativo n.º 59/98 - Diário da República n.º 201/1998, Série I-B de 1998-09-01](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/59-1998-566636), em vigor a partir de 1998-09-06

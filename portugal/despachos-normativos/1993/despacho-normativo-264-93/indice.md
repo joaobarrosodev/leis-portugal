@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento de Aplicação do Subprograma C do Programa Operacional RETEX
+
 [Artigo 1.º — Âmbito e objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Condições gerais de acesso](anexo/artigo-0002.md)
