@@ -13,3 +13,5 @@ Os assalariados de um e outro sexo com mais de três anos de bom e efectivo serv
 § 2.º Para os efeitos do que dispõe êste artigo deverá o assalariado ou pessoa de família fazer a participação da doença ao chefe dos respectivos serviços no prazo de vinte e quatro horas e por escrito, a fim de a mesma ser comprovada.
 
 § 3.º O assalariado que tiver dado parte de doente e não fôr encontrado no seu domicílio ou no lugar onde tiver indicado estar doente, ou que dêles se ausentar sem licença de um médico municipal ou privativo dos serviços, além da perda do direito aos abonos a que se refere êste artigo será dispensado do serviço.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 247/87 - Diário da República n.º 137/1987, Série I de 1987-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013), em vigor a partir de 1987-06-18

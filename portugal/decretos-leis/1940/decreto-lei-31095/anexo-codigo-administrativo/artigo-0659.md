@@ -7,3 +7,5 @@ Aos assalariados de um e outro sexo com bom comportamento, zêlo e reconhecida a
 § 2.º As licenças serão concedidas, a requerimento do interessado, pelo presidente do respectivo corpo administrativo, que poderá delegar a sua competência nos chefes de secretaria ou directores dos serviços.
 
 § 3.º Independentemente das faltas dadas no gôzo de licença poderão os assalariados dos quadros permanentes faltar ao trabalho ou ser autorizados a ausentar-se dêle, com perda de salário, sempre que participem a falta ou saída aos respectivos chefes.
+
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 247/87 - Diário da República n.º 137/1987, Série I de 1987-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013), em vigor a partir de 1987-06-18

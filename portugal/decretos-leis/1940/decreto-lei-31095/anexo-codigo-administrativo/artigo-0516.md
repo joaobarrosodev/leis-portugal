@@ -8,4 +8,6 @@ A licença ilimitada só pode ser concedida aos funcionários com mais de três 
 
 § 3.º Os funcionários que, após estarem mais de dois anos na situação de licença ilimitada, pretendam regressar ao serviço não o poderão fazer sem prévia inspecção médica e, no caso de terem funções de direcção ou chefia, devem demonstrar que têm actualizados os conhecimentos necessários ao exercício das suas funções, por meio de provas a fixar por despacho do Ministro do Interior, sob proposta do director geral.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 247/87 - Diário da República n.º 137/1987, Série I de 1987-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013), em vigor a partir de 1987-06-18
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36602 - Diário do Governo n.º 273/1947, Série I de 1947-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36602-1947-636682)

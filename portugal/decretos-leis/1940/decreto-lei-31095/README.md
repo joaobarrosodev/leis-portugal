@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1977-11-23 | Lei n.º 79/77 |
 | 1979-07-01 | Decreto-Lei n.º 191-E/79 |
 | 1985-01-01 | Decreto-Lei n.º 399-B/84 |
+| 1987-06-18 | Decreto-Lei n.º 247/87 |

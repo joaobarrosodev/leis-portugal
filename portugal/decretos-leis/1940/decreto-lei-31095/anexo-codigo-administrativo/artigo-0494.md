@@ -14,4 +14,6 @@ e) De valor que, sob proposta das Câmaras Municipais de Lisboa e Pôrto, fôr d
 
 § único. A caução será prestada mediante depósito de dinheiro ou de títulos da dívida pública fundada, primeira hipoteca sôbre prédios urbanos ou seguro de caução.
 
+> Revogado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 247/87 - Diário da República n.º 137/1987, Série I de 1987-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013), em vigor a partir de 1987-06-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
