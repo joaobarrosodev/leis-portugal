@@ -26,9 +26,9 @@
 
 [Artigo 11.º](artigo-0011.md)
 
-[Artigo 12.º](artigo-0012.md)
-
 [Artigo 12.º-A](artigo-0012-a.md)
+
+[Artigo 12.º](artigo-0012.md)
 
 [Artigo 12.º-B](artigo-0012-b.md)
 

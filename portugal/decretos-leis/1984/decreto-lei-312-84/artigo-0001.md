@@ -15,3 +15,5 @@ c) O regime de relações entre a função docente e a assistencial;
 d) A composição e a competência de uma comissão mista e permanente encarregada de assegurar o funcionamento dos protocolos e o seu respeito;
 
 e) A distribuição de encargos financeiros.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 206/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2004-480522), em vigor a partir de 2004-09-19
