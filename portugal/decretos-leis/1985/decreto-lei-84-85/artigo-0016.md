@@ -10,7 +10,7 @@ b) Despesas de exploração - as especificamente imputáveis a cada um dos concu
 
 3 - A distribuição dos resultados de exploração do totobola é feita de acordo com as seguintes normas:
 
-a) Federação Portuguesa de Futebol e clubes de futebol das 1.ª, 2.ª e 3.ª Divisões Nacionais - 50%;
+a) Para promoção e desenvolvimento do futebol, nos termos fixados no presente diploma - 50%;
 
 b) Santa Casa da Misericórdia de Lisboa - 21,5%;
 
@@ -45,6 +45,8 @@ h) Prevenção e reparação de situações de calamidade pública - 1,5%;
 i) Associações de bombeiros voluntários - 2%;
 
 j) Policiamento de espectáculos desportivos - 1,5%.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 371/90 - Diário da República n.º 274/1990, Série I de 1990-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-1990-564811), em vigor a partir de 1990-12-02
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 387/86 - Diário da República n.º 265/1986, Série I de 1986-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1986-220896), em vigor a partir de 1987-01-01
 

@@ -28,6 +28,8 @@
 
 [Artigo 13.º](artigo-0013.md)
 
+[Artigo 13.º-A](artigo-0013-a.md)
+
 [Artigo 14.º](artigo-0014.md)
 
 [Artigo 15.º](artigo-0015.md)
