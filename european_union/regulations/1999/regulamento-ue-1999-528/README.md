@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-03-11 | Regulamento (CE) n° 528/1999 da Comissão de 10 de Março de 1999 |
+| 2001-11-01 | leis-portugal (ato por identificar) |

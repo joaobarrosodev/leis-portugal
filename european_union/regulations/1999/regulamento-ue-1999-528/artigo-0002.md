@@ -1,4 +1,4 @@
-###### Artigo 2.°
+###### Artigo 2.º
 
 1. Cada um dos Estados-membros em questão elaborará, até 31 de Março de cada ano, o programa das acções previstas para o ciclo de produção seguinte.
 
@@ -14,4 +14,4 @@ Os contratos ou convenções com estes centros, organismos ou organizações de 
 
 O programa será aprovado e executado sob responsabilidade do Estado-membro em causa.
 
-2. Antes de 1 de Maio de cada ano, cada Estado-membro produtor comunicará à Comissão a lista das acções previstas para o ciclo de produção seguinte, classificadas de acordo com as categorias de acções referidas no n.° 2 do artigo 1.°, bem como as despesas previsionais em questão.
+2. Antes de 1 de Maio de cada ano, cada Estado-membro produtor comunicará à Comissão a lista das acções previstas para o ciclo de produção seguinte, classificadas de acordo com as categorias de acções referidas no n.o 2 do artigo 1.o, bem como as despesas previsionais em questão.
