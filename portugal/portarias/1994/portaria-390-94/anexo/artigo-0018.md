@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Determinação das pressões máxima e mínima para os ensaios
 
-1 - As pressões máxima e mínima do ensaio em fábrica, expressas em bars, correspondendo respectivamente às tensões limite, são determinadas pela forma indicada no quadro seguinte:
+1 - As pressões máxima e mínima do ensaio em fábrica, expressas em bar, correspondendo respectivamente às tensões limite, são determinadas pela forma indicada no quadro seguinte:
 
 QUADRO I
 
@@ -13,3 +13,5 @@ QUADRO I
 4 - No âmbito do presente Regulamento, entende-se por «tensão perimetral (sigma)» o esforço de tracção actuando tangencialmente à circunferência exterior da secção recta das tubagens, produzida pela pressão do fluido no seu interior.
 
 5 - O «limite elástico convencional», abreviadamente designado «limite elástico», pretende designar a carga necessária para, em relação à secção inicial do provete, provocar o alongamento, plástico e elástico em carga, de 0,5% do comprimento inicial entre marcas, de acordo com as normas mencionadas no artigo 61.º do Regulamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

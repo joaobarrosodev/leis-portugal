@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento Técnico Relativo ao Projecto, Construção, Exploração e Manutenção de Gasodutos de Transporte de Gases Combustíveis
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)

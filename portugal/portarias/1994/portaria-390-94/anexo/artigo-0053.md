@@ -8,10 +8,12 @@ QUADRO IV
 
 2 - Salvo decisão em contrário do técnico responsável pela inspecção e certificação, as condições constantes do quadro IV relativas às categorias 3 e 4 não terão aplicação nos seguintes casos:
 
-a) Se no momento da realização do ensaio de resistência, a temperatura do solo à profundidade da tubagem for inferior ou igual a 0ºC ou puder baixar até esse nível do fim do ensaio ou ainda se não se dispuser de água em quantidade e qualidade convenientes;
+a) Se no momento da realização do ensaio de resistência, a temperatura do solo à profundidade da tubagem for inferior ou igual a 0ºC ou puder baixar até esse nível antes do fim do ensaio ou ainda se não se dispuser de água em quantidade e qualidade convenientes;
 
 b) Se o relevo da zona atravessada for de forma a obrigar a um seccionamento excessivo da tubagem para se poder efectuar o ensaio hidráulico.
 
 3 - Nos casos indicados no número anterior, a prova de resistência será efectuada com ar a uma pressão igual ao produto de 1,1 pela pressão de serviço máxima.
 
 4 - Os ensaios de resistência terão a duração mínima de seis horas, à pressão máxima de ensaio.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

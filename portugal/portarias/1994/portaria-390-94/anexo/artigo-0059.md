@@ -2,9 +2,9 @@
 
 1 - A inspecção dos gasodutos deve ser de dois tipos:
 
-a) A que tem por objectivo a detenção de danos causados por terceiros - tipo A -, a qual pode ser efectuada por meios aéreos, veículos terrestres ou a pé.
+a) A que tem por objectivo a detecção de danos causados por terceiros - tipo A -, a qual pode ser efectuada por meios aéreos, veículos terrestres ou a pé.
 
-b) A que tem por objectivo a detenção de possíveis anomalias - tipo B -, a qual deve ser feita a pé.
+b) A que tem por objectivo a detecção de possíveis anomalias - tipo B -, a qual deve ser feita a pé.
 
 2 - O processo utilizado para a detecção de fugas deve garantir a necessária eficácia.
 
@@ -21,3 +21,5 @@ QUADRO V
 6 - As instalações de protecção catódica devem ser controladas com a periodicidade preconizada pelo seu fabricante.
 
 7 - O funcionamento dos principais dispositivos de corte deve ser verificado periodicamente.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

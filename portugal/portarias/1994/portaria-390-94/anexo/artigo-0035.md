@@ -8,7 +8,7 @@
 
 4 - Depois de instaladas nas valas e antes de realizados os ensaios de recepção, deve o interior das tubagens ser cuidadosamente limpo e desembaraçado de quaisquer corpos estranhos.
 
-5 - Nas travessias das vias férreas, cursos de água ou estradas, devem as tubagens ser instaladas com uma manga de protecção de resistência adequada aos esforços a que vai ser submetida, em toda a extensão da travessia.
+5 - Nas travessias das vias férreas, cursos de água ou estradas, devem as tubagens, sempre que necessário e possível, ser instaladas com uma manga de protecção de resistência adequada aos esforços a que vai ser submetida, em toda a extensão da travessia.
 
 6 - O espaço anelar entre a tubagem e a manga deve ser convenientemente ventilado de modo que eventuais fugas de gás sejam conduzidas até aos extremos da manga, os quais devem descarregar essas fugas por forma a não constituírem perigo.
 
@@ -21,3 +21,5 @@ a) Contra a corrosão, interna e externamente;
 b) Com isolamento eléctrico, em relação à tubagem que envolvem;
 
 c) Com protecção catódica, sempre que necessário.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

@@ -33,3 +33,5 @@ QUADRO III
 (ver documento original)
 
 4 - Quando se adoptar uma das soluções previstas na alínea b) do número anterior, o elemento de protecção deve ser colocado de modo que as distâncias entre os seus extremos e os pontos mais próximos dos edifícios obedeçam ao estabelecido no quadro III.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30

@@ -6,9 +6,9 @@ P = (20 x E x e/D) x F
 
 sendo:
 
-P = pressão de cálculo, expressa em bars;
+P = pressão de cálculo, expressa em bar;
 
-E = limite elástico mínimo do metal fixado nas especificações dos tubos, expresso em newtons por milímetro quadrado;
+E = limite elástico mínimo do metal fixado nas especificações dos tubos,  expresso em Newtons por milímetro quadrado;
 
 D = diâmetro exterior nominal dos tubos, expresso em milímetros;
 
@@ -20,4 +20,6 @@ F = factor de segurança correspondente à categoria do local de implantação d
 
 3 - A fórmula mencionada no n.º 1 do presente artigo pode também ser usada para calcular a espessura da parede dos tubos, não devendo, contudo, neste caso, ser consideradas as tolerâncias para menos admitidas nas normas de fabrico dos tubos.
 
-4 - O valor máximo da pressão de serviço não deve, sem caso algum, ultrapassar o valor da pressão de cálculo.
+4 - O valor máximo da pressão de serviço não deve, em caso algum, ultrapassar o valor da pressão de cálculo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 171/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/171-1994-354297), em vigor a partir de 1994-09-30
