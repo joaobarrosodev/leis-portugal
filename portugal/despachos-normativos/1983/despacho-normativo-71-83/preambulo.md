@@ -20,7 +20,9 @@ I
 
 Milho
 
-1 - Os preços de aquisição do milho da produção a praticar pela Empresa Pública de Abastecimento de Cereais - EPAC na campanha de 1983 são fixados em 19$50/kg para os milhos brancos e 20$00/kg para os milhos amarelos e aplicam-se ao cereal que se apresente são, isento de cheiros estranhos e de depredadores vivos, com coloração própria e mais as seguintes características para a qualidade tipo:
+1 - Os preços de aquisição do milho da produção nacional a praticar pela Empresa Pública de Abastecimento de Cereais - EPAC na campanha de 1983 são fixados em 22$50 kg para os milhos brancos e 23$00/kg para os milhos amarelos, e aplicam-se ao cereal que se apresente são, isentos de cheiros estranhos e de predadores vivos, com coloração própria e mais as seguintes características para a qualidade tipo:
+
+> Alterado pelo/a [Despacho Normativo n.º 192/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1983-441482), publicado em 1983-10-14.
 
 Teor de humidade - 14%;
 
@@ -34,7 +36,9 @@ Impurezas:
 
 1) Constituídas por grãos - 4%;
 
-2) Outras - 1%.
+2) Outras 1%.
+
+> Alterado pelo/a [Despacho Normativo n.º 192/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1983-441482), publicado em 1983-10-14.
 
 2 - As tolerâncias para a qualidade mínima são as seguintes:
 
@@ -82,9 +86,13 @@ II
 
 Sorgo
 
-10 - A Empresa Pública de Abastecimento de Cereais - EPAC adquirirá ao preço de 17$50/kg o sorgo de produção nacional da campanha de 1983 que se encontre são, isento de cheiros estranhos e de depredadores vivos, com coloração própria e mais as seguintes características:
+10 - A Empresa Pública de Abastecimento de Cereais - EPAC adquirirá ao preço de 21$70/kg o sorgo da produção nacional da campanha de 1983 que se encontre são, isento de cheiros estranhos e de predadores vivos, com coloração própria e mais as seguintes características:
 
-Humidade - máximo 14%;
+> Alterado pelo/a [Despacho Normativo n.º 192/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1983-441482), publicado em 1983-10-14.
+
+Humidade - máximo 14%
+
+> Alterado pelo/a [Despacho Normativo n.º 192/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1983-441482), publicado em 1983-10-14.
 
 Peso específico - mínimo 71 kg/hl;
 
