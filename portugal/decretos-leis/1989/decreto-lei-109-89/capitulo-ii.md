@@ -14,6 +14,10 @@ b) As acções adicionais necessárias para que 51% do capital social existente 
 
 3 - As acções são livremente transferíveis entre as entidades a que puderem pertencer, sem prejuízo dos limites à participação estabelecidos pela lei.
 
+4 - No caso de transmissão para entidades privadas, nos termos da lei, de acções detidas pelo Estado, os outros accionistas poderão gozar, com respeito a tal transmissão, de direito de preferência na proporção do número de acções de cada um, sem prejuízo das disposições legais que reservem para certas categorias de adquirentes uma percentagem das acções a alienar.
+
+> Aditado pelo/a [Decreto-Lei n.º 283-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-a-1989-220475), publicado em 1989-08-23.
+
 Art. 5.º - 1 - O capital social é de 1500000000$00, estando integralmente subscrito e realizado pelo Estado à data da entrada em vigor dos presentes estatutos.
 
 2 - O capital social referido no número anterior é representado por 1500000 acções com o valor nominal de 1000$00 cada uma, sendo 765000 do tipo A e 735000 do tipo B.
