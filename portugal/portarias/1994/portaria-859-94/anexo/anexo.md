@@ -146,7 +146,9 @@ As faixas de frequências designadas para operação destes equipamentos são as
 
 9500 MHz-9975 MHz; frequência preferida: 9520 MHz;
 
-13,4 MHz-14,0 GHz; frequência preferida: 13,55 GHz.
+13,4 GHz-14,0 GHz; frequência preferida: 13,55 GHz.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 178/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/178-1994-354311), publicado em 1994-09-30.
 
 A potência de pico máxima permitida é de 25 mW p. i. r. e.
 
@@ -225,3 +227,63 @@ As frequências designadas para operação destes equipamentos são as seguintes
 35,200 MHz.
 
 A p. a. r. máxima permitida é de 100 mW e o seu funcionamento deve ser compatível com um espaçamento entre canais de 10 kHz.
+
+2.8 - Equipamentos de pequena potência para Imobilização de veículos
+
+2.8.1 - Caracterização dos equipamentos:
+
+Estes equipamentos caracterizam-se por:
+
+a) Serem exclusivamente utilizados para o fim de imobilização de veículos;
+
+b) Destinarem-se a uso privativo;
+
+c) Operarem numa base de não interferência e de não protecção relativamente a sistemas ou serviços devidamente autorizados.
+
+2.8.2 - Faixa de frequências e valores máximos de intensidade de campo:
+
+A faixa de frequências a ser utilizada deve ser de 9 kHz a 135 kHz e o valor de intensidade do campo magnético associado a qualquer sistema indutivo de imobilização de veículos não deverá exceder o valor de 42 dB(mi)A/m (medida efectuada a 10 m da fonte emissora).
+
+> Aditado pelo/a [Portaria n.º 649/95](https://diariodarepublica.pt/dr/detalhe/portaria/649-1995-475677), publicado em 1995-06-22.
+
+2.9 - Equipamentos de pequena potência PMR 446
+
+2.9.1 - Caracterização dos equipamentos:
+
+Estes equipamentos caracterizam-se por:
+
+a) Destinarem-se a uso privativo;
+
+b) Configurarem apenas estações móveis;
+
+c) Operarem numa base de não coordenação de frequências sem direito a protecção contra interferências causadas por outros utilizadores do mesmo serviço;
+
+d) Obedecerem ao especificado na norma ETS 300 296 do ETSI no que respeita a procedimentos de avaliação de conformidade;
+
+e) Utilizarem antena incorporada.
+
+2.9.2 - Faixa de frequências e valor máximo de potência aparente radiada (p. a. r.).
+
+A faixa de frequências designada para esta categoria de equipamentos está compreendida entre 446,0 MHz e 446,1 MHz e planificada para uma separação de 12,5 kHz entre canais adjacentes.
+
+As frequências centrais para operação desta categoria de equipamentos são as seguintes:
+
+F1 - 446,00625 MHz;
+
+F2 - 446,01875 MHz;
+
+F3 - 446,03125 MHz;
+
+F4 - 446,04375 MHz;
+
+F5 - 446,05625 MHz;
+
+F6 - 446,06875 MHz;
+
+F7 - 446,08125 MHz;
+
+F8 - 446,09375 MHz.
+
+A p. a. r. máxima permitida é de 500 mW.
+
+> Aditado pelo/a [Portaria n.º 802/99](https://diariodarepublica.pt/dr/detalhe/portaria/802-1999-560777), publicado em 1999-09-20.
