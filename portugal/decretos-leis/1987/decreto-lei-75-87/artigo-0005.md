@@ -1,3 +1,5 @@
 ###### Artigo 5.º
 
-Estes empréstimos poderão beneficiar de um período de carência até cinco anos, o seu prazo total não poderá exceder quinze anos e os juros a vencer em 1987 e 1988 serão parcialmente capitalizados, de modo a serem pagos 50% dos juros vencidos no 1.º ano e 75% no 2.º ano.
+O prazo total destes empréstimos não poderá exceder 20 anos.
+
+> Alterado pelo/a Artigo 54.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, 1º Suplemento, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
