@@ -4,7 +4,9 @@ Ao abrigo do disposto no n.º 3 do artigo 7.º do [Decreto-Lei n.º 483-F/88](ht
 
 Manda o Governo, pelos Ministros das Finanças, da Agricultura, Pescas e Alimentação e do Comércio e Turismo, o seguinte:
 
-1.º Os preços limiares de importação para efeitos de construção dos direitos niveladores aplicáveis à importação de cereal em grão são os seguintes, por tonelada de cereal, e a partir das seguintes datas:
+1.º Os preços limiares de importação para efeitos de construção dos direitos niveladores aplicáveis à importação de cereal em grão são os seguintes, por tonelada de cereal, a partir das seguintes datas:
+
+> Alterado pelo/a [Portaria n.º 700/89](https://diariodarepublica.pt/dr/detalhe/portaria/700-1989-619291), publicado em 1989-08-17.
 
 A partir de 1 de Junho de 1989, inclusive:
 
@@ -28,9 +30,11 @@ Trigo-mole e mistura de trigo e centeio ... 48200$00
 
 Trigo-rijo ... 56160$00
 
-A partir de 15 de Setembro de 1989, inclusive:
+A partir de 1 de Setembro de 1989, inclusive:
 
-Milho ... 39500$00
+Milho ... 40500$00
+
+> Alterado pelo/a [Portaria n.º 700/89](https://diariodarepublica.pt/dr/detalhe/portaria/700-1989-619291), publicado em 1989-08-17.
 
 2.º - 1 - As existências de trigo-mole e mistura de trigo-mole e centeio importados à data da entrada em vigor dos preços limiares referidos no n.º 1.º serão declaradas ao INGA - Instituto Nacional de Intervenção e Garantia Agrícola pelos importadores, industriais utilizadores e armazenistas de cereais, no prazo de três dias úteis a partir daquela data, por carta registada com aviso de recepção.
 
