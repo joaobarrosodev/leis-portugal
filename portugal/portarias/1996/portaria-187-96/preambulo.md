@@ -16,6 +16,14 @@ Manda o Governo, pelos Ministros das Finanças e do Equipamento, do Planeamento 
 
 3.º As zonas do País a que se referem os números anteriores são as constantes do quadro anexo II.
 
+4.º Sem prejuízo do disposto nos números anteriores, a título excepcional e em casos devidamente fundamentados, poderá ainda ser admitida a aquisição de fogos pelos municípios cujos preços sejam superiores aos dos limites máximos fixados, mediante despacho conjunto de autorização dos Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território.
+
+5.º No caso das aquisições de fogos a efectuar pelas famílias, nos termos do [Decreto-Lei n.º 79/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-1996-431037), de 20 de Junho, é igualmente aplicável o disposto no número anterior, devendo, em qualquer caso, os respectivos pedidos ser objecto de parecer prévio favorável do Instituto de Gestão e Alienação do Património Habitacional do Estado.
+
+6.º O excesso verificado entre o valor de aquisição dos fogos e os limites de preços máximos fixados na presente portaria não releva em caso algum para efeitos de determinação do montante das comparticipações e financiamentos a conceder ao abrigo dos Decretos-Leis n.os [163/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1993-274242), de 7 de Maio, e [79/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-1996-431037), de 20 de Junho, devendo ser suportado na sua totalidade pelos municípios ou pelas famílias adquirentes, consoante os casos.
+
+> Aditado pelo/a [Portaria n.º 357/96](https://diariodarepublica.pt/dr/detalhe/portaria/357-1996-405912), publicado em 1996-08-16.
+
 Ministérios das Finanças e do Equipamento, do Planeamento e da Administração do Território.
 
 Assinada em 14 de Maio de 1996.
