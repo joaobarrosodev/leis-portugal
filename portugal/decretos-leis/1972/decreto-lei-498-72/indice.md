@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Estatuto da Aposentação
+
 ## Parte I — Regime geral
 
 ### Capítulo I — Inscrição
@@ -94,7 +96,7 @@
 
 [Artigo 42.º — (Aposentação compulsiva)](estatuto-da-aposentacao/artigo-0042.md)
 
-[Artigo 43.º — (Regime de aposentação)](estatuto-da-aposentacao/artigo-0043.md)
+[Artigo 43.º — (Regime da aposentação)](estatuto-da-aposentacao/artigo-0043.md)
 
 [Artigo 44.º — (Cargo pelo qual se verifica a aposentação)](estatuto-da-aposentacao/artigo-0044.md)
 
@@ -180,7 +182,9 @@
 
 [Artigo 83.º — (Subsídio por morte)](estatuto-da-aposentacao/artigo-0083.md)
 
-### Capítulo VI — Processo de aposentações
+### Capítulo VI — Processo de aposentação
+
+> Rectificado pelo/a [Rectificação - Diário do Governo n.º 11/1973, Série I de 1973-01-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-683653), em vigor a partir de 1973-01-01
 
 [Artigo 84.º — (Instauração do processo)](estatuto-da-aposentacao/artigo-0084.md)
 
@@ -309,3 +313,5 @@
 [Artigo 142.º — (Modificações ao Estatuto)](estatuto-da-aposentacao/artigo-0142.md)
 
 [Artigo 143.º — (Resolução genérica de dúvidas)](estatuto-da-aposentacao/artigo-0143.md)
+
+[Assinatura](estatuto-da-aposentacao/assinatura.md)

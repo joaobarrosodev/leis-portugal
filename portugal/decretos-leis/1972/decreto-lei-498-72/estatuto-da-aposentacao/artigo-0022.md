@@ -2,4 +2,6 @@
 
 1. Será eliminado o subscritor que, a título definitivo, cesse o exercício do seu cargo, salvo se for investido noutro a que corresponda igualmente direito de inscrição.
 
-2. O antigo subscritor será de novo inscrito se for readmitido em quaisquer funções públicas previstas nos artigos 1.º e 2.º e satisfazer ao disposto no artigo 4.º
+2. O antigo subscritor será de novo inscrito se for readmitido em quaisquer funções públicas previstas nos artigos 1.º e 2.º e satisfizer ao disposto no artigo 4.º
+
+> Rectificado pelo/a [Rectificação - Diário do Governo n.º 11/1973, Série I de 1973-01-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-683653), em vigor a partir de 1973-01-01
