@@ -4,34 +4,48 @@
 
 2 - São objectivos dos centros:
 
-a) Apoiar a investigação aplicada, a realizar no âmbito de instituições científicas adequadas, tendente à introdução de novos produtos, à melhoria da qualidade dos produtos e dos processos industriais;
+a) Promover a valorização industrial do conhecimento tendente à introdução de novos produtos e processos industriais através de actividades de assistência técnica e tecnológica;
 
-b) Promover a formação técnica e tecnológica especializada do pessoal das empresas no domínio das suas actividades e a divulgação de informação técnica e tecnológica;
+b) Promover a melhoria dos produtos e processos tendo em conta a sua qualidade, design, conformidade com normas, compatibilidade com o meio ambiente e eficiência energética;
 
-c) Prestar serviços técnicos e tecnológicos.
+c) Promover a difusão de técnicas e tecnologias, proceder à sua demonstração e generalizar a utilização de práticas adequadas;
 
-3 - Na prossecução dos objectivos referidos no número anterior, incumbe aos centros desenvolver as seguintes acções:
+d) Promover a formação especializada do pessoal das empresas e dos seus futuros quadros no domínio da tecnologia e da gestão empresarial.
 
-a) Prestar apoio directo às empresas industriais, particularmente no que se refere à resolução de problemas de natureza técnica e tecnológica;
+3 - Na prossecução dos objectivos referidos no número anterior, cabe aos centros desenvolver as seguintes acções:
 
-b) Ensaiar métodos e processos de fabrico no âmbito das tecnologias de produção do sector e promover a sua transferência para as empresas industriais directa e indirectamente associadas;
+a) Prestar apoio directo às empresas industriais, com especial incidência nas PME, particularmente no que se refere à resolução de problemas de natureza técnica e tecnológica;
 
-c) Estudar a utilização de matérias-primas nacionais com vista ao fabrico de novos produtos ou à melhoria de qualidade dos existentes;
+b) Realizar estudos de diagnóstico ambiental em empresas e prestar serviços de apoio, com vista à integração do vector ambiental na gestão das empresas;
 
-d) Colaborar com organismos de investigação, universidades e empresas em projectos de I. D. & D. e de inovação industrial;
+c) Participar na realização de diagnósticos sectoriais da indústria e colaborar na identificação das acções prioritárias para desenvolver o sector, bem como os sectores afins ou complementares;
 
-e) Proceder a ensaios e análises laboratoriais de caracterização de matérias-primas, de produtos e de equipamentos;
+d) Prestar serviços às empresas para a melhoria da qualidade e do design dos seus produtos;
 
-f) Certificar a conformidade dos produtos com especificações aplicáveis e normas, obtida a respectiva qualificação pelo Instituto Português da Qualidade;
+e) Ensaiar métodos e processos de fabrico no âmbito das tecnologias de produção do sector e promover a sua transferência para as empresas industriais directa e indirectamente associadas;
 
-g) Colaborar em estudos de normalização e elaboração de especificações técnicas para as indústrias do sector;
+f) Proceder a ensaios e análises laboratoriais de caracterização de matérias-primas, de produtos e de equipamentos;
 
-h) Organizar, coordenar e divulgar a informação técnica e tecnológica de interesse para o sector;
+g) Estudar a utilização de matérias-primas nacionais com vista à valorização dos recursos endógenos;
 
-i) Promover e participar em programas de formação técnica e realizar estágios de formação tecnológica para o pessoal das empresas industriais associadas;
+h) Colaborar com organismos de investigação, universidades, institutos politécnicos e empresas em produtos de IDT e de inovação industrial;
 
-j) Colaborar na identificação de acções prioritárias a desenvolver para o sector;
+i) Colaborar com as instituições de ensino especializado;
 
-k) Contribuir para o fortalecimento das ligações entre a universidade e a indústria.
+j) Contribuir para o fortalecimento das relações entre as instituições de ensino universitário e politécnico e a indústria;
+
+l) Certificar a conformidade dos produtos com as especificações e normas aplicáveis, obtida a respectiva acreditação pelo Instituto Português da Qualidade;
+
+m) Colaborar em estudos de normalização e elaboração de especificações técnicas para as indústrias do sector;
+
+n) Organizar, coordenar e divulgar a informação técnica e tecnológica de interesse para o sector;
+
+o) Promover e participar em programas de formação técnica e realizar estágios de formação tecnológica para o pessoal das empresas industriais associadas;
+
+p) Participar em programas de formação técnica destinados a jovens saídos do sistema formal de ensino, visando promover a sua adequada integração no sistema produtivo;
+
+q) Participar em programas de cooperação e intercâmbio tecnológico entre os centros homólogos internacionais, com vista à criação de sinergias sectoriais.
 
 4 - Nos estatutos dos centros poderão ser definidas outras acções para além das incluídas no número anterior, de acordo com os objectivos definidos no presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 312/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1995-692423), em vigor a partir de 1995-11-29
