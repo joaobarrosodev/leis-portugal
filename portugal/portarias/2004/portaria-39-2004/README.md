@@ -1,0 +1,16 @@
+# Portaria n.º 39/2004
+
+Aprova o Regulamento do Totobola. Revoga a Portaria n.º 549/2001, de 31 de Maio, na redacção dada pela Portaria n.º
+
+- Identificador: `pt:dre:241015:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-107761918)
+- Registo no leis-portugal: `data/portugal/portarias/2004/portaria-39-2004.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2004-01-12 | Portaria n.º 39/2004 |
