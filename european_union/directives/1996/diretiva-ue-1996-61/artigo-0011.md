@@ -1,0 +1,3 @@
+###### Artigo 11º — Evolução das melhores técnicas disponíveis
+
+Os Estados-membros zelam por que a autoridade competente se mantenha ou seja informada da evolução das melhores técnicas disponíveis.

@@ -1,0 +1,5 @@
+###### Artigo 17º — Efeitos transfronteiras
+
+1. Quando um Estado-membro verificar que a exploração de uma instalação pode ter efeitos nocivos e significativos no ambiente de outro Estado-membro ou quando um Estado-membro, susceptível de ser fortemente afectado por essa exploração, apresentar um pedido nesse sentido, o Estado-membro em cujo território tiver sido requerida a licença nos termos do artigo 4º ou do nº 2 do artigo 12º deve comunicar ao outro Estado-membro os elementos apresentados em conformidade com o artigo 6º na mesma altura em que os colocar à disposição dos seus próprios nacionais. Esses elementos servem de base para as consultas necessárias no âmbito das relações bilaterais entre os dois Estados-membros, de acordo com os princípios da reciprocidade e da igualdade de tratamento.
+
+2. Os Estados-membros zelam por que, no âmbito das suas relações bilaterais, nos casos referidos no nº 1, os pedidos sejam igualmente colocados, durante um período adequado, à disposição do público do Estado-membro susceptível de ser afectado, para que este possa tomar posição sobre o assunto antes de a autoridade competente tomar uma decisão.
