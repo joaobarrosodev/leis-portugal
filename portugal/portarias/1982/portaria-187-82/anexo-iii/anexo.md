@@ -10,7 +10,9 @@ Física Experimental e Aplicada.
 
 3 - Áreas científicas e unidades de crédito necessárias à conclusão do curso:
 
-3.1 - Áreas de especialização em Electrónica e Física Aplicada:
+3.1 - Área de especialização em Electrónica e Física Aplicada:
+
+> Alterado pelo/a [Portaria n.º 1016/82](https://diariodarepublica.pt/dr/detalhe/portaria/1016-1982-378302), publicado em 1982-11-03.
 
 a) Obrigatórias:
 
@@ -18,21 +20,25 @@ I) Electrónica e Instrumentação ... 5
 
 II) Métodos de Computação ... 5
 
+III) Mecânica Quântica ... 4
+
+> Aditado pelo/a [Portaria n.º 1016/82](https://diariodarepublica.pt/dr/detalhe/portaria/1016-1982-378302), publicado em 1982-11-03.
+
 b) Optativas:
 
-I) Mecânica Quântica ... 10
+I) Física do Estado Sólido ... 6
 
-II) Física do Estado Sólido ... 10
+II) Física Atómica e Molecular ... 6
 
-III) Física Atómica e Molecular ... 10
+III) Física Nuclear ... 6
 
-IV) Física Nuclear ... 10
+IV) Física de Radiação ... 6
 
-V) Física da Radiação ... 10
+V) Biofísica ... 6
 
-VI) Biofísica ... 10
+VI) Estatística ... 6
 
-VII) Estatística ... 10
+> Alterado pelo/a [Portaria n.º 1016/82](https://diariodarepublica.pt/dr/detalhe/portaria/1016-1982-378302), publicado em 1982-11-03.
 
 Total ... 20
 
