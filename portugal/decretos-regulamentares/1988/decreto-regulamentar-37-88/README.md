@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-10-26 | Decreto Regulamentar n.º 37/88 |
+| 1989-09-29 | leis-portugal (ato por identificar) |
