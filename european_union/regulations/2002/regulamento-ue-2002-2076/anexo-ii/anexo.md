@@ -6,8 +6,11 @@
 | 2-aminobutano | Reino Unido | Batata de semente armazenada |
 | Irlanda | Batata de semente armazenada |  |
 | 1,3-dicloropropeno (cis) | Países Baixos | Bolbos de flores, morangos, produtos hortícolas, árvores em viveiro, culturas perenes e material de replantação de pomares |
+| [▼M3](http://publications.europa.eu/resource/celex/32004R1765) |  |  |
 | 4-CPA (ácido 4-clorofenoxiacético) | Grécia | Uvas (sem grainha) |
 | Espanha | Tomates, beringelas |  |
+| França | Tomates, beringelas |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32003R1336) |  |  |
 | Acifluorfena | Itália | Soja |
 | Azaconazole | Bélgica | Pimentos doces, tomates, tratamento de lesões em árvores |
 | Países Baixos | Tomates |  |
@@ -17,7 +20,7 @@
 | Bromopropilato | Bélgica | Feijão |
 | Itália | Pomóideas, vinhas |  |
 | Espanha | Limões, tomates, pomóideas, vinhas |  |
-| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/7a637274-31c7-4878-b118-42c282fcbd15.0010.03/DOC_1#E1001)] | Países Baixos | Frutos |
+| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001)] | Países Baixos | Frutos |
 | Cartape | Itália | Pomóideas, prunóideas, tomates, beringelas, pimentos, melões, aboborinhas, plantas ornamentais |
 | Quinometionato | Grécia | Melão, melancia |
 | Espanha | Cucurbitáceas |  |
@@ -88,7 +91,7 @@
 | França | Aipos, lentilhas, alhos franceses |  |
 | Piridafentião | Espanha | Vinhas, prados, limões |
 | Resmetrina | Reino Unido | Cogumelos |
-| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/7a637274-31c7-4878-b118-42c282fcbd15.0010.03/DOC_1#E1001) | Áustria | Silvicultura |
+| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001) | Áustria | Silvicultura |
 | Setoxidime | Áustria | Morangos |
 | Bélgica | Alhos franceses, feijão, couves |  |
 | Itália | Produtos hortícolas |  |
@@ -97,7 +100,7 @@
 | Irlanda | Couves, couves-de-bruxelas, couves-galegas |  |
 | Tiossulfato de sódio e prata | Dinamarca | Flores de corte, plantas em vasos |
 | Sulfotepe | Alemanha | Plantas ornamentais e produtos hortícolas em estufa |
-| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/7a637274-31c7-4878-b118-42c282fcbd15.0010.03/DOC_1#E1001) | Irlanda | Como desinfectante |
+| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001) | Irlanda | Como desinfectante |
 | Reino Unido | Como desinfectante |  |
 | Temefos | Espanha | Arroz |
 | Terbacil | Espanha | Hortelãs |
