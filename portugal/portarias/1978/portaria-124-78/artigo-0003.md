@@ -1,4 +1,4 @@
-###### ARTIGO 3.º
+###### Artigo 3.º
 
 O Prémio Escolar Distrito de Aveiro destina-se a ser anualmente distribuído, em partes iguais, por um aluno do ensino preparatório e outro do ensino secundário pertencentes a estabelecimentos de ensino situados nos concelhos referidos no artigo 1.º que se mostrem carecidos de recursos e desde que tenham no ano escolar anterior obtido o melhor aproveitamento escolar dentro dos seguintes mínimos:
 
