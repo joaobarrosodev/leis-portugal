@@ -18,7 +18,7 @@ g) A infracção do disposto no n.º 4 do artigo 2.º;
 
 h) O estacionamento dos veículos na via pública quando não alugados, salvo nos lugares referidos no artigo 31.º;
 
-i) A não exibição pelo locatário da licença do veículo quando lhe tenha sido previamente entregue pelo locador, nos termos do n.º 1 do artigo 21.º
+i) [Revogada.]
 
 2 - As contra-ordenações previstas no número anteriro são punidas com as seguintes coimas:
 
@@ -27,3 +27,5 @@ a) De 100000$00 a 200000$00, nos casos previstos nas alíneas a), b), c) e d);
 b) De 50000$00 a 100000$00, nos casos previstos nas alíneas e) e f);
 
 c) De 10000$00 a 20000$00, nos casos previstos nas alíneas g), h) e i).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 306/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-1994-571178), em vigor a partir de 1994-12-24

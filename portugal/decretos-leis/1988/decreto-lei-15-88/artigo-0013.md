@@ -7,3 +7,5 @@ a) Aquando do seu licenciamento, salvo tratando-se de veículos registados em no
 b) Quando tenham sofrido acidente que obrigue a interrupção prolongada da exploração do veículo.
 
 2 - A Direcção-Geral de Transportes Terrestres poderá ordenar a inspecção dos veículos sempre que o entender conveniente.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 306/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-1994-571178), em vigor a partir de 1994-12-24

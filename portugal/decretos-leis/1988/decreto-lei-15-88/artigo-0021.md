@@ -10,6 +10,8 @@
 
 5 - Se o locatário perder a documentação referida no número anterior, deverá pagar ao locador a importância que constar do respectivo contrato.
 
-6 - A não entrega pelo locador dos documentos referidos no n.º 1 implica para este a responsabilidade pelas infracções decorrentes da sua não exibição pelo locatário.
+6 - A não apresentação dos documentos referidos no n.º 1, quando solicitada pelas entidades fiscalizadoras, é sempre imputável ao locatário, o qual deve exigir ao locador a sua entrega antes da realização do transporte.
 
 7 - Fora do caso previsto no número anterior, a responsabilidade pelas infracções decorrentes da não exibição dos documentos relativos ao veículo será sempre do locatário.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 306/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-1994-571178), em vigor a partir de 1994-12-24

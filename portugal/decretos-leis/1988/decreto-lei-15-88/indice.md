@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Título](artigo-0001.md)
 
-[Artigo 2.º — Quem pode exercer a indústria](artigo-0002.md)
+[Artigo 2.º — Requisitos de acesso à actividade](artigo-0002.md)
 
 [Artigo 3.º — Número mínimo de veículos](artigo-0003.md)
 
