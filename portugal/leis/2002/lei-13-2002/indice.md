@@ -100,21 +100,23 @@
 
 [Artigo 30.º — Funcionamento](anexo/artigo-0030.md)
 
-### Capítulo IV — Tribunal Central Administrativo
+### Capítulo IV — Tribunais centrais administrativos
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 
 #### Secção I — Disposições gerais
 
-[Artigo 31.º — Sede, jurisdição e poderes de cognição](anexo/artigo-0031.md)
+[Artigo 31.º — Sede e poderes de cognição](anexo/artigo-0031.md)
 
 [Artigo 32.º — Organização](anexo/artigo-0032.md)
 
-[Artigo 33.º — Presidência do Tribunal](anexo/artigo-0033.md)
+[Artigo 33.º — Presidência dos tribunais centrais administrativos](anexo/artigo-0033.md)
 
 [Artigo 34.º — Composição, preenchimento das secções e regime das sessões](anexo/artigo-0034.md)
 
 [Artigo 35.º — Formação de julgamento](anexo/artigo-0035.md)
 
-[Artigo 36.º — Competência do Presidente](anexo/artigo-0036.md)
+[Artigo 36.º — Competência dos presidentes dos tribunais centrais administrativos](anexo/artigo-0036.md)
 
 #### Secção II — Secção de Contencioso Administrativo
 

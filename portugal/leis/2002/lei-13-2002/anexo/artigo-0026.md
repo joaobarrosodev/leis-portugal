@@ -2,7 +2,7 @@
 
 Compete à Secção de Contencioso Tributário do Supremo Tribunal Administrativo conhecer:
 
-a) Dos recursos dos acórdãos da Secção de Contencioso Tributário do Tribunal Central Administrativo, proferidos em 1.º grau de jurisdição;
+a) Dos recursos dos acórdãos da Secção de Contencioso Tributário dos tribunais centrais administrativos, proferidos em primeiro grau de jurisdição;
 
 b) Dos recursos interpostos de decisões dos tribunais tributários com exclusivo fundamento em matéria de direito;
 
@@ -18,4 +18,4 @@ g) Dos conflitos de competência entre tribunais tributários;
 
 h) De outras matérias que lhe sejam deferidas por lei.
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 74-B/2023 - Diário da República n.º 166/2023, 1º Suplemento, Série I de 2023-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-b-2023-220956295) A alteração ao presente artigo aplica-se aos processos pendentes nos tribunais tributários à data de entrada em vigor do Decreto-Lei n.º 74-B/202.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01

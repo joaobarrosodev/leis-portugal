@@ -1,6 +1,6 @@
-###### Artigo 36.º — Competência do Presidente
+###### Artigo 36.º — Competência dos presidentes dos tribunais centrais administrativos
 
-1 - Compete ao Presidente do Tribunal Central Administrativo:
+1 - Compete ao presidente de cada tribunal central administrativo:
 
 a) Representar o Tribunal e assegurar as relações deste com os demais órgãos de soberania e quaisquer autoridades;
 
@@ -43,6 +43,8 @@ t) Exercer as demais funções que lhe sejam atribuídas por lei.
 2 - O Presidente é apoiado administrativamente por um secretário pessoal, nos termos a fixar em diploma complementar.
 
 3 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e no secretário do Tribunal a competência para a correição dos processos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19
 

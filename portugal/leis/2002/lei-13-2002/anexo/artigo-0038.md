@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Competência da Secção de Contencioso Tributário
 
-Compete à Secção de Contencioso Tributário do Tribunal Central Administrativo conhecer:
+Compete à Secção de Contencioso Tributário de cada tribunal central administrativo conhecer:
 
 a) Dos recursos de decisões dos tribunais tributários, salvo o disposto na alínea b) do artigo 26.º;
 
@@ -15,3 +15,5 @@ e) Dos pedidos de execução das suas decisões;
 f) Dos pedidos de produção antecipada de prova formulados em processo nela pendente;
 
 g) Dos demais meios processuais que por lei sejam submetidos ao seu julgamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01

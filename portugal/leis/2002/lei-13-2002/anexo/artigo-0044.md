@@ -3,3 +3,7 @@
 1 - Compete aos tribunais administrativos de círculo conhecer, em 1.ª instância, de todos os processos do âmbito da jurisdição administrativa, com excepção daqueles cuja competência, em 1.º grau de jurisdição, esteja reservada aos tribunais superiores e da apreciação dos pedidos que nestes processos sejam cumulados.
 
 2 - Compete ainda aos tribunais administrativos de círculo satisfazer as diligências pedidas por carta, ofício ou outros meios de comunicação que lhes sejam dirigidos por outros tribunais administrativos.
+
+3 - Nas execuções que sejam da competência dos tribunais administrativos, as funções de agente de execução são desempenhadas por oficial de justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01

@@ -22,7 +22,7 @@ i) Votar as decisões, em caso de empate;
 
 j) Assegurar o andamento dos processos no respeito pelos prazos estabelecidos, podendo determinar a substituição provisória do relator, por redistribuição, em caso de impedimento prolongado;
 
-l) Dar posse aos juízes do Supremo Tribunal Administrativo e ao presidente do Tribunal Central Administrativo;
+l) Dar posse aos juízes do Supremo Tribunal Administrativo e aos presidentes dos tribunais centrais administrativos;
 
 m) Solicitar o suprimento de necessidades de resposta adicional através do recurso à bolsa de juízes;
 
@@ -41,5 +41,7 @@ s) Elaborar um relatório anual sobre o estado dos serviços;
 t) Exercer as demais funções que lhe sejam atribuídas por lei.
 
 2 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e para presidir às sessões do pleno da secção e, no secretário do Tribunal, a competência para a correição dos processos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19

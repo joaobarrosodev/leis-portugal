@@ -12,9 +12,9 @@ d) Fiscalização da legalidade das normas e demais actos jurídicos praticados 
 
 e) Questões relativas à validade de actos pré-contratuais e à interpretação, validade e execução de contratos a respeito dos quais haja lei específica que os submeta, ou que admita que sejam submetidos, a um procedimento pré-contratual regulado por normas de direito público;
 
-f) Questões relativas à interpretação, validade e execução de contratos de objecto passível de acto administrativo, de contratos especificamente a respeito dos quais existam normas de direito público que regulem aspectos do respectivo regime substantivo, ou de contratos que as partes tenham expressamente submetido a um regime substantivo de direito público;
+f) Questões relativas à interpretação, validade e execução de contratos de objecto passível de acto administrativo, de contratos especificamente a respeito dos quais existam normas de direito público que regulem aspectos específicos do respectivo regime substantivo, ou de contratos em que pelo menos uma das partes seja uma entidade pública ou um concessionário que actue no âmbito da concessão e que as partes tenham expressamente submetido a um regime substantivo de direito público;
 
-g) Responsabilidade civil extracontratual das pessoas colectivas de direito público, incluindo por danos resultantes do exercício da função política e legislativa, nos termos da lei, bem como a resultante do funcionamento da administração da justiça;
+g) Questões em que, nos termos da lei, haja lugar a responsabilidade civil extracontratual das pessoas colectivas de direito público, incluindo a resultante do exercício da função jurisdicional e da função legislativa;
 
 h) Responsabilidade civil extracontratual dos titulares de órgãos, funcionários, agentes e demais servidores públicos;
 
@@ -22,7 +22,7 @@ i) Responsabilidade civil extracontratual dos sujeitos privados, aos quais seja 
 
 j) Relações jurídicas entre pessoas colectivas de direito público ou entre órgãos públicos, no âmbito dos interesses que lhes cumpre prosseguir;
 
-l) Promoção da prevenção, da cessação ou da perseguição judicial de infracções cometidas por entidades públicas contra valores e bens constitucionalmente protegidos como a saúde pública, o ambiente, o urbanismo, o ordenamento do território, a qualidade de vida, o património cultural e os bens do Estado, das Regiões Autónomas e das autarquias locais;
+l) Promover a prevenção, cessação e reparação de violações a valores e bens constitucionalmente protegidos, em matéria de saúde pública, ambiente, urbanismo, ordenamento do território, qualidade de vida, património cultural e bens do Estado, quando cometidas por entidades públicas, e desde que não constituam ilícito penal ou contra-ordenacional;
 
 m) Contencioso eleitoral relativo a órgãos de pessoas colectivas de direito público para que não seja competente outro tribunal;
 
@@ -45,5 +45,7 @@ b) A fiscalização dos actos materialmente administrativos praticados pelo Pres
 c) A fiscalização dos actos materialmente administrativos praticados pelo Conselho Superior da Magistratura e pelo seu Presidente;
 
 d) A apreciação de litígios emergentes de contratos individuais de trabalho, que não confiram a qualidade de agente administrativo, ainda que uma das partes seja uma pessoa colectiva de direito publico.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19
