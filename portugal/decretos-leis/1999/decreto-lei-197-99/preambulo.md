@@ -69,3 +69,5 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açore
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 20.º da Lei n.º 87-B/98, de 31 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 245/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2003-482628), em vigor a partir de 2003-10-08

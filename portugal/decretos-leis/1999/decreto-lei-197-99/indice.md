@@ -526,6 +526,8 @@
 
 [Artigo 209.º — Entrada em vigor](artigo-0209.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Modelo de declaração (artigo 33.º, n.º 2)](anexo-i/anexo.md)
 
 [Anexo II — Modelo de anúncio de abertura de concurso público (artigo 87.º, n.º 1)](anexo-ii/anexo.md)

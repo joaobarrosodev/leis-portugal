@@ -1,21 +1,5 @@
 ## Anexo IX — Modelo de anúncio de resultados de concurso para trabalhos de concepção (artigo 169.º, n.º 2)
 
-1 - Designação, endereço, números de telefone, telex e telefax da entidade adjudicante.
+(ver documento original)
 
-2 - Identificação do anúncio de abertura do concurso para trabalhos de concepção.
-
-3 - Descrição do projecto.
-
-4 - Número total de concorrentes.
-
-5 - Número de concorrentes estrangeiros.
-
-6 - Vencedor ou vencedores do concurso.
-
-7 - Se for caso disso, prémio ou prémios atribuídos.
-
-8 - Outras informações.
-
-9 - Data do envio do anúncio para publicação no Diário da República e, se for o caso, no Jornal Oficial das Comunidades Europeias.
-
-10 - Data da recepção do anúncio para publicação na Imprensa Nacional-Casa da Moeda, E. P., e, se for o caso, no Serviço de Publicações Oficiais das Comunidades Europeias.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 245/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2003-482628), em vigor a partir de 2003-10-08

@@ -1,15 +1,5 @@
 ## Anexo X — Modelo de anúncio indicativo (artigo 195.º, n.º 1)
 
-1 - Designação, endereço, números de telefone, telex e telefax da entidade adjudicante e do serviço junto do qual podem ser obtidas informações adicionais.
+(ver documento original)
 
-2 - Montante global das aquisições previstas para cada uma das categorias dos serviços enumerados nos anexos V e VI e dos bens com referência à Classificação Estatística de Produtos por Actividade, a que se refere o Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R3696" title="Link para Regulamento da Comunidade Europeia">3696/93</a>, do Conselho, de 29 de Outubro, publicado no Jornal Oficial das Comunidades Europeias, n.º L 342, de 31 de Dezembro de 1993, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=1998&id=398R1232" title="Link para Regulamento da Comunidade Europeia">1232/98</a>, do Conselho, de 16 de Junho, publicado no Jornal Oficial das Comunidades Europeias, de 22 de Junho de 1998.
-
-3 - Data prevista para início dos procedimentos, por categoria de serviços ou bens.
-
-4 - Outras informações.
-
-5 - Indicação se o contrato a celebrar é ou não abrangido pelo acordo sobre contratos públicos aprovado pela Decisão n.º <a href="eurlex.asp?ano=1994&id=394D0800" title="Link para Decisão da Comunidade Europeia">94/800/CE</a>, do Conselho, de 22 de Dezembro, publicada no Jornal Oficial das Comunidades Europeias, n.º L 336, de 23 de Dezembro de 1994.
-
-6 - Data do envio do anúncio para publicação no Jornal Oficial das Comunidades Europeias.
-
-7 - Data da recepção do anúncio para publicação no Serviço de Publicações Oficiais das Comunidades Europeias.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 245/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2003-482628), em vigor a partir de 2003-10-08
