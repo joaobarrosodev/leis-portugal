@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-02-22 | eu:celex:32003D0122:por |
+| 2004-05-01 | REGULAMENTO (CE) N . o 886/2004 |
