@@ -1,8 +1,3 @@
-| 30.12.2002 | PT | Jornal Oficial das Comunidades Europeias | L 355/1 |
-| --- | --- | --- | --- |
-
-REGULAMENTO (CE) N.o 2320/2002 DO PARLAMENTO EUROPEU E DO CONSELHO
-
 de 16 de Dezembro de 2002
 
 relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil
@@ -11,19 +6,17 @@ relativo ao estabelecimento de regras comuns no domínio da segurança da aviaç
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 80.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
 Tendo em conta as conclusões do Conselho «Transportes» de 16 de Outubro de 2001 e, nomeadamente, o seu ponto 9,
 
-Tendo em conta a proposta da Comissão[(1)](http://publications.europa.eu/resource/cellar/89fe2ceb-4b2c-4491-b62a-d8cbd77615e0.0010.05/DOC_1#ntr1-L_2002355PT.01000101-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/06bdc251-178a-48dd-aed0-a4d4e4eee634.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu[(2)](http://publications.europa.eu/resource/cellar/89fe2ceb-4b2c-4491-b62a-d8cbd77615e0.0010.05/DOC_1#ntr2-L_2002355PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/06bdc251-178a-48dd-aed0-a4d4e4eee634.0018.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado[(3)](http://publications.europa.eu/resource/cellar/89fe2ceb-4b2c-4491-b62a-d8cbd77615e0.0010.05/DOC_1#ntr3-L_2002355PT.01000101-E0003), tendo em conta o projecto comum aprovado em 15 de Novembro de 2002 pelo Comité de Conciliação,
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/06bdc251-178a-48dd-aed0-a4d4e4eee634.0018.03/DOC_1#E0003)), tendo em conta o projecto comum aprovado em 15 de Novembro de 2002 pelo Comité de Conciliação,
 
 (1) Os actos criminosos cometidos em Nova Iorque e Washington em 11 de Setembro de 2001 demonstram que o terrorismo é uma das maiores ameaças aos ideais de democracia e liberdade e aos valores da paz que constituem a própria essência da União Europeia.
 
@@ -47,10 +40,10 @@ Considerando o seguinte:
 
 (11) O acompanhamento das medidas de segurança exige a criação a nível nacional de sistemas de controlo da qualidade adequados e a organização de inspecções sob a autoridade da Comissão, para verificar a eficácia de cada um dos sistemas nacionais.
 
-(12) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão[(4)](http://publications.europa.eu/resource/cellar/89fe2ceb-4b2c-4491-b62a-d8cbd77615e0.0010.05/DOC_1#ntr4-L_2002355PT.01000101-E0004).
+(12) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/06bdc251-178a-48dd-aed0-a4d4e4eee634.0018.03/DOC_1#E0004)).
 
 (13) Em 2 de Dezembro de 1987, foram acordadas em Londres pelo Reino de Espanha e o Reino Unido, através de uma declaração conjunta efectuada pelos ministros dos Negócios Estrangeiros dos dois países, disposições que têm em vista uma maior cooperação na utilização do aeroporto de Gibraltar e que não foram ainda aplicadas.
 
-(14) Atendendo a que os objectivos da acção encarada, nomeadamente o estabelecimento e aplicação uniforme de disposições adequadas no domínio da política da aviação, não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão europeia do presente regulamento, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento limita-se às normas de base comuns indispensáveis para alcançar os objectivos de segurança da aviação, não excedendo o necessário para esse efeito,
+(14) Atendendo a que os objectivos da acção encarada, nomeadamente o estabelecimento e aplicação uniforme de disposições adequadas no domínio da política da aviação, não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão europeia do presente regulamento, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento limita-se às normas de base comuns indispensáveis para alcançar os objectivos de segurança da aviação, não excedendo o necessário para esse efeito,
 
 APROVARAM O PRESENTE REGULAMENTO:

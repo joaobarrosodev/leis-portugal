@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-30 | Regulamento (CE) n.° 2320/2002 do Parlamento Europeu e do Conselho de 16 de Dezembro de 2002 |
+| 2004-05-20 | REGULAMENTO (CE) N. o 849/2004 |
