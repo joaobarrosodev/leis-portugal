@@ -1,0 +1,3 @@
+###### Artigo 22.º — (Prorrogação do período para as deduções referentes aos reinvestimentos e investimentos realizados nos anos de 1973 a 1975)
+
+As deduções nos termos do artigo 44.º do Código da Contribuição Industrial, da alínea f) da base IX da [Lei n.º 3/72](https://diariodarepublica.pt/dr/detalhe/lei/3-1972-681856), de 27 de Maio, e do n.º 3.º do despacho de 31 de Janeiro de 1968 do Conselho de Ministros para os Assuntos Económicos referentes aos reinvestimentos e investimentos realizados nos anos de 1973 a 1975 que não puderam ser efectuados no período de três anos que está fixado por falta ou insuficiência da matéria colectável, poderão sê-lo ainda até ao fim do segundo ano imediato ao último daqueles três.
