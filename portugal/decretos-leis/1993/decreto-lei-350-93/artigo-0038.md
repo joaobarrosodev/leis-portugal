@@ -8,4 +8,6 @@
 
 4 - Com a entrada em vigor do presente diploma são revogados a Lei n.º 7/71, de 7 de Dezembro, à excepção das bases XLVII a XLIX, o Decreto-Lei n.º 257/75, de 26 de Maio, o Decreto Regulamentar n.º 28/80, de 31 de Julho, o Decreto-Lei n.º 22/84, de 14 de Janeiro, o Decreto-Lei n.º 279/85, de 19 de Julho, o artigo 10.º, n.os 2 e 3, do Decreto-Lei n.º 39/88, de 6 de Fevereiro, e demais legislação complementar.
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
+
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14

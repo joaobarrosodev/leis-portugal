@@ -14,4 +14,6 @@ c) A legendagem em português, para exibição comercial, dos filmes falados nou
 
 4 - Nos dias 1 e 15 de cada mês devem os laboratórios enviar ao IPC, devidamente preenchido, impresso próprio do qual conste o número de cópias dos filmes que tenham legendado, com indicação do título original, do título em português e do distribuidor que tenha encomendado o trabalho.
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
+
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14

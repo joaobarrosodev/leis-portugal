@@ -16,4 +16,6 @@ b) Apoio financeiro.
 
 4 - Mediante protocolos a assinar com os titulares da exploração dos recintos de cinema, o Estado pode conceder incentivos à exibição de filmes nacionais e equiparados, de filmes de Estados membros da Comunidade Europeia, de filmes originários de países de língua oficial portuguesa e de filmes que tenham obtido apoio à distribuição.
 
+> Reposto em Vigor pelo/a [Resolução da Assembleia da República n.º 41/99 - Diário da República n.º 113/1999, Série I-A de 1999-05-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-1999-322172), em vigor a partir de 1999-05-20
+
 > Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
