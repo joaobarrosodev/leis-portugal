@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Alcorochel e Brogueira, município de Torres Novas, com uma área de 1765,5180 ha, e na freguesia de Azinhaga, município da Golegã, com uma área de 233,7080 ha, perfazendo uma área de 1999,2260 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Alcorochel, Brogueira e Azinhaga, municípios de Torres Novas e Golegã, com a área de 1937,9333 ha.
+
+> Alterado pelo/a [Portaria n.º 622/97](https://diariodarepublica.pt/dr/detalhe/portaria/622-1997-204193), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 622/97](https://diariodarepublica.pt/dr/detalhe/portaria/622-1997-204193), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2007, ao Clube de Caça de Alcorochel (registo no Instituto Florestal n.º 3.1018.91), com sede em Alcorochel, Torres Novas, a zona de caça associativa de Alcorochel, Caniços e Paul (processo n.º 1044 do Instituto Florestal).
 
