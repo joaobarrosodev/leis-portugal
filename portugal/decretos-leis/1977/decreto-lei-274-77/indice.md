@@ -53,3 +53,5 @@
 [Artigo 20.º — (Fiscalização)](artigo-0020.md)
 
 [Artigo 21.º — (Interpretação)](artigo-0021.md)
+
+[Assinatura](assinatura.md)
