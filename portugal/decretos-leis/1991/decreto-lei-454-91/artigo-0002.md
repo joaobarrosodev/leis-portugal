@@ -1,9 +1,15 @@
 ###### Artigo 2.º — Comunicações
 
-1 - As instituições de crédito são obrigadas a comunicar ao Banco de Portugal, no prazo e pela forma que este lhes determinar, todos os casos de:
+As instituições de crédito são obrigadas a comunicar ao Banco de Portugal, no prazo e pela forma que este lhes determinar, todos os casos de:
 
-a) Rescisão da convenção de cheque que hajam decidido e da celebração de nova convenção com as mesmas entidades;
+a) Rescisão da convenção de cheque;
 
-b) Emissão de cheques sobre elas sacados, em data posterior à notificação a que se refere o n.º 4 do artigo 1.º, pelas entidades com quem hajam rescindido a convenção de cheque, disso notificando igualmente o sacador e os outros co-titulares da conta sacada.
+b) Apresentação a pagamento, nos termos e prazos da Lei Uniforme Relativa ao Cheque, de cheque que não seja integralmente pago por falta de provisão ou por qualquer dos factos previstos no artigo 11.º, n.º 1, sem que tenha sido rescindida a convenção de cheque;
 
-2 - Com base nas comunicações das instituições de crédito, o Banco de Portugal registará todos os casos de entidades abrangidas pela rescisão.
+c) Emissão de cheque sobre elas sacado, em data posterior à notificação a que se refere o artigo 1.º, n.º 4, pelas entidades com quem hajam rescindido a convenção de cheque;
+
+d) Não pagamento de cheque de valor não superior a 12500$00, emitido através de módulo por elas fornecido;
+
+e) Recusa de pagamento de cheques com inobservância do disposto no artigo 9.º, n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 316/97 - Diário da República n.º 268/1997, Série I-A de 1997-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1997-694244), em vigor a partir de 1998-01-01

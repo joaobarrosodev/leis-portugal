@@ -1,7 +1,9 @@
 ###### Artigo 3.º — Listagem
 
-1 - As entidades que tenham sido objecto de duas ou mais rescisões de convenção de cheque, ou que hajam violado o disposto no n.º 5 do artigo 1.º, serão incluídas numa listagem de utilizadores de cheque que oferecem risco, a comunicar pelo Banco de Portugal a todas as instituições de crédito.
+1 - As entidades que tenham sido objecto de rescisão de convenção de cheque ou que hajam violado o disposto no artigo 1.º, n.º 4, são incluídas numa listagem de utilizadores de cheque que oferecem risco, a comunicar pelo Banco de Portugal a todas as instituições de crédito.
 
-2 - Nenhuma instituição de crédito poderá confiar impressos de cheques a entidades que integrem a listagem referida no número anterior.
+2 - A inclusão na listagem a que se refere o número anterior determina para qualquer outra instituição de crédito a imediata rescisão de convenção de idêntica natureza, bem como a proibição de celebrar nova convenção de cheque, durante os dois anos seguintes, contados a partir da data da decisão de rescisão da convenção.
 
-3 - As instituições de crédito que, à data da comunicação referida no n.º 1, mantenham convenção de cheque com as entidades que integrem a listagem referida no mesmo número deverão proceder à sua imediata rescisão, sendo aplicáveis, com as necessárias adaptações, os n.os 3, 4 e 5 do artigo 1.º
+3 - É correspondentemente aplicável o disposto no artigo 1.º, n.º 6.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 316/97 - Diário da República n.º 268/1997, Série I-A de 1997-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1997-694244), em vigor a partir de 1998-01-01

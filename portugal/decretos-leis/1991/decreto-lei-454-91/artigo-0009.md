@@ -1,13 +1,15 @@
 ###### Artigo 9.º — Outros casos de obrigatoriedade de pagamento pelo sacado
 
-1 - As instituições de crédito são ainda obrigadas a pagar, não obstante a falta ou insuficiência de provisão:
+1 - Sem prejuízo do disposto no artigo 8.º, as instituições de crédito são ainda obrigadas a pagar qualquer cheque emitido através de módulo por elas fornecido:
 
-a) Qualquer cheque emitido através de módulo por elas fornecido com violação do dever de rescisão a que se referem os n.os 1 a 5 do artigo 1.º;
+a) Em violação do dever de rescisão a que se refere o artigo 1.º, n.os 1 a 4;
 
-b) Qualquer cheque emitido através de módulo por elas fornecido, após rescisão da convenção de cheque, com violação do dever a que se refere o n.º 6 do artigo 1.º;
+b) Após a rescisão da convenção de cheque, com violação do dever a que se refere o artigo 1.º, n.º 6;
 
-c) Qualquer cheque fornecido a entidades que integrem a listagem a que se refere o artigo 3.º;
+c) A entidades que integrem a listagem referida no artigo 3.º;
 
-d) Qualquer cheque fornecido com violação do disposto no n.º 9 do artigo 12.º
+d) Em violação do disposto no artigo 12.º, n.º 5.
 
-2 - Em caso de recusa do pagamento, a instituição sacada deve provar que satisfaz as prescrições legais relativas à obrigação de rescisão da convenção de cheque e aos requisitos fixados pelo Banco de Portugal a que se refere o artigo 7.º
+2 - Em caso de recusa de pagamento, a instituição sacada deve provar que observou as normas relativas ao fornecimento de módulos de cheque e à obrigação de rescisão da convenção de cheque.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 316/97 - Diário da República n.º 268/1997, Série I-A de 1997-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1997-694244), em vigor a partir de 1998-01-01

@@ -1,15 +1,23 @@
 ###### Artigo 11.º — Crime de emissão de cheque sem provisão
 
-1 - Será condenado nas penas previstas para o crime de burla, observando-se o regime geral de punição deste crime, quem, causando prejuízo patrimonial:
+1 - Quem, causando prejuízo patrimonial ao tomador do cheque ou a terceiro:
 
-a) Emitir e entregar a outrem cheque de valor superior ao indicado no artigo 8.º que não for integralmente pago por falta de provisão, verificada nos termos e prazos da Lei Uniforme Relativa ao Cheque;
+a) Emitir e entregar a outrem cheque para pagamento de quantia superior a 12500$00 que não seja integralmente pago por falta de provisão ou por irregularidade do saque;
 
-b) Levantar, após a entrega do cheque, os fundos necessários ao seu pagamento integral;
+b) Antes ou após a entrega a outrem de cheque sacado pelo próprio ou por terceiro, nos termos e para os fins da alínea anterior, levantar os fundos necessários ao seu pagamento, proibir à instituição sacada o pagamento desse cheque, encerrar a conta sacada ou, por qualquer modo, alterar as condições da sua movimentação, assim impedindo o pagamento do cheque; ou
 
-c) Proibir à instituição sacada o pagamento de cheque emitido e entregue.
+c) Endossar cheque que recebeu, conhecendo as causas de não pagamento integral referidas nas alíneas anteriores;
 
-2 - Nas mesmas penas incorre quem endossar cheque que recebeu, conhecendo a falta de provisão e causando com isso a outra pessoa um prejuízo patrimonial.
+se o cheque for apresentado a pagamento nos termos e prazos estabelecidos pela Lei Uniforme Relativa ao Cheque, é punido com pena de prisão até 3 anos ou com pena de multa ou, se o cheque for de valor elevado, com pena de prisão até 5 anos ou com pena de multa até 600 dias.
 
-3 - A responsabilidade pela prática do crime de emissão de cheques sem provisão extingue-se pelo pagamento, efectuado até ao primeiro interrogatório de arguido em processo penal, directamente pelo sacador ao portador do cheque, do montante deste, acrescido dos juros compensatórios e moratórios calculados à taxa máxima de juro praticada, no momento do pagamento, pela entidade bancária sacada, para operações activas de crédito, acrescido ainda de 10 pontos percentuais, podendo ser efectuado depósito à sua ordem se o portador do cheque recusar receber ou dar quitação.
+2 - Para efeitos do disposto no número anterior, considera-se valor elevado o montante constante de cheque não pago que exceda o valor previsto no artigo 202.º, alínea a), do Código Penal.
 
-4 - Os mandantes, ainda que pessoas colectivas, sociedades ou meras associações de facto, são civil e solidariamente responsáveis pelo pagamento de multas e indemnizações em que forem condenados os seus representantes, contanto que estes tenham agido nessa qualidade e no interesse dos representados.
+3 - O disposto no n.º 1 não é aplicável quando o cheque seja emitido com data posterior à da sua entrega ao tomador.
+
+4 - Os mandantes, ainda que pessoas colectivas, sociedades ou meras associações de facto, são civil e solidariamente responsáveis pelo pagamento de multas e de indemnizações em que forem condenados os seus representantes pela prática do crime previsto no n.º 1, contanto que estes tenham agido nessa qualidade e no interesse dos representados.
+
+5 - A responsabilidade criminal extingue-se pela regularização da situação, nos termos e prazo previstos no artigo 1.º-A.
+
+6 - Se o montante do cheque for pago, com reparação do dano causado, já depois de decorrido o prazo referido no n.º 5, mas até ao início da audiência de julgamento em 1.ª instância, a pena pode ser especialmente atenuada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 316/97 - Diário da República n.º 268/1997, Série I-A de 1997-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1997-694244), em vigor a partir de 1998-01-01

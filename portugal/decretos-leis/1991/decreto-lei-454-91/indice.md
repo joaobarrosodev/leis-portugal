@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Rescisão da convenção de cheque](artigo-0001.md)
 
+[Artigo 1.º-A — Falta de pagamento de cheque](artigo-0001-a.md)
+
 [Artigo 2.º — Comunicações](artigo-0002.md)
 
 [Artigo 3.º — Listagem](artigo-0003.md)
@@ -14,7 +16,7 @@
 
 [Artigo 5.º — Notificações](artigo-0005.md)
 
-[Artigo 6.º — Cheques avulsos](artigo-0006.md)
+[Artigo 6.º — Movimentação de contas de depósito](artigo-0006.md)
 
 [Artigo 7.º — Competência do Banco de Portugal](artigo-0007.md)
 
@@ -30,9 +32,13 @@
 
 [Artigo 11.º — Crime de emissão de cheque sem provisão](artigo-0011.md)
 
+[Artigo 11.º-A — Queixa](artigo-0011-a.md)
+
 [Artigo 12.º — Sanções acessórias](artigo-0012.md)
 
 [Artigo 13.º — Tribunal competente](artigo-0013.md)
+
+[Artigo 13.º-A — Dever de colaboração na investigação](artigo-0013-a.md)
 
 ### Capítulo IV — Contra-ordenações
 
@@ -43,3 +49,5 @@
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
