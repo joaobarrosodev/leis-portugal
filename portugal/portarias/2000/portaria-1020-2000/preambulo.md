@@ -42,8 +42,12 @@ O disposto no presente diploma aplica-se a partir do ano lectivo de 2000-2001, i
 
 4.º
 
-Transição
+Regime transitório
 
-As regras de transição entre o anterior e o novo plano de estudos são fixadas pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+1 - As regras da transição entre o anterior e o novo plano de estudos são fixadas pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+2 - Aos alunos da opção e do ramo de Gestão de Comércio e Serviços é facultado, nos termos fixados pelo órgão legal e estatutariamente competente do estabelecimento de ensino, o prosseguimento dos estudos nos mesmos.
+
+> Alterado pelo/a [Portaria n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/portaria/320-2002-300448), publicado em 2002-03-23.
 
 Pelo Ministro da Educação, José Joaquim Dinis Reis, Secretário de Estado do Ensino Superior, em 20 de Setembro de 2000.
