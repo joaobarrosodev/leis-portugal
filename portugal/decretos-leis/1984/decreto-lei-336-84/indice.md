@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## PORTLINE - Transportes Marítimos Internacionais, S. A. R. L. — Estatutos
 
 ### Capítulo I — Denominação, sede, duração e objecto
@@ -37,6 +39,8 @@
 ### Capítulo III — Órgãos sociais
 
 #### Secção I — Assembleia geral
+
+[Artigo 9.º](portline-transportes-maritimos-internacionais-s-a-r-l/artigo-0009.md)
 
 [Artigo 10.º](portline-transportes-maritimos-internacionais-s-a-r-l/artigo-0010.md)
 
@@ -78,6 +82,8 @@
 
 [Artigo 26.º](portline-transportes-maritimos-internacionais-s-a-r-l/artigo-0026.md)
 
+## TRANSINSULAR - Transportes Marítimos Insulares, S. A. R. L. — Estatutos
+
 ### Capítulo I — Denominação, sede, duração e objecto
 
 [Artigo 1.º](transinsular-transportes-maritimos-insulares-s-a-r-l/artigo-0001.md)
@@ -101,6 +107,8 @@
 ### Capítulo III — Órgãos sociais
 
 #### Secção I — Assembleia geral
+
+[Artigo 9.º](transinsular-transportes-maritimos-insulares-s-a-r-l/artigo-0009.md)
 
 [Artigo 10.º](transinsular-transportes-maritimos-insulares-s-a-r-l/artigo-0010.md)
 
