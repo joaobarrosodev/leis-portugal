@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-03-31 | Despacho Normativo n.º 217/94 |
+| 1994-10-18 | Despacho Normativo n.º 715/94 e mais 1 ato |

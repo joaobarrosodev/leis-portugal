@@ -4,7 +4,9 @@ Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diari
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal a que se refere o mapa anexo XXIV ao [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor, a extinguir quando vagar.
+1 - É criado no quadro de pessoal a que se refere o mapa anexo XXIV ao [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor principal, a extinguir quando vagar.
+
+> Alterado pelo/a [Despacho Normativo n.º 715/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/715-1994-618304), publicado em 1994-10-13.
 
 2 - A criação do lugar previsto no número anterior produz efeitos a partir de 29 de Maio de 1993.
 
