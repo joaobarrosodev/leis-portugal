@@ -6,17 +6,9 @@ A Assembleia da República resolve, nos termos dos artigos 166.º, n.º 5, e 178
 
 2 - A Comissão tem por objecto a apreciação política de actos dos Governos nos seguintes casos:
 
-Alienação da TORRALTA;
+Processos de privatização do BTA, do BESCL, do Jornal de Notícias, do Diário de Notícias, da Tranquilidade e da Mundial-Confiança;
 
-Participação do IPE no capital da Companhia Real de Distribuição;
-
-Processo de atribuição da terceira rede de telefones móveis;
-
-Dação em pagamento das dívidas da Grão-Pará ao Estado;
-
-Substituição de gestores das empresas públicas EDP, TRANSGÁS e PORTUCEL;
-
-Processos de privatização do BTA, do BESCL, do Jornal de Notícias e Diário de Notícias, da Tranquilidade e da Mundial-Confiança;
+> Alterado pelo/a [Resolução da Assembleia da República n.º 26/99](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/26-1999-138568), publicado em 1999-03-30.
 
 Processo de oferta pública de aquisição do BPA lançado pelo BCP.
 
