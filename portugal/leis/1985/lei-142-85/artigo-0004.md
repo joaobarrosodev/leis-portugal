@@ -94,7 +94,7 @@ o) Agência bancária.
 
 a) Na área da futura circunscrição municipal, o número de eleitores nela residentes será superior a 30000;
 
-b) A área da futura circunscrição cuja criação é pretendida será superior a 30 km2;
+b) A área da futura circunscrição cuja criação é pretendida será superior a 24 km2;
 
 c) Existência de um centro urbano, constituído em aglomerado contínuo, com um número mínimo de 10000 eleitores residentes e contando com os seguintes equipamentos colectivos:
 
@@ -127,3 +127,5 @@ Parque e jardim público;
 Recinto desportivo.
 
 5 - O novo município a criar deve ter fronteira com mais de um município, caso não seja criado junto à orla marítima ou à fronteira com país vizinho, e ser geograficamente contínuo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 32/98 - Diário da República n.º 164/1998, Série I-A de 1998-07-18](https://diariodarepublica.pt/dr/detalhe/lei/32-1998-424490), em vigor a partir de 1998-07-23
