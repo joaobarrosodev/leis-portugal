@@ -23,3 +23,5 @@ a) A nível central, pela Direcção de Serviços de Informações e Relações 
 b) A nível distrital, pelas direcções distritais de finanças, através de delegações de informações fiscais;
 
 c) A nível local ou concelhio, pelos bairros fiscais, em Lisboa e no Porto, pelas repartições de finanças e por delegações concelhias de informações fiscais, nos casos em que se justifiquem.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 408/93 - Diário da República n.º 290/1993, Série I-A de 1993-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1993-533376), em vigor a partir de 1993-12-19

@@ -79,3 +79,5 @@ f) Assegurar a participação nos trabalhos de organismos internacionais especia
 g) Colaborar com as associações ou outros organismos nacionais dedicados ao estudo das matérias fiscais;
 
 h) Organizar e assegurar o funcionamento de um serviço de documentação e consulta dos elementos relativos ao progresso da ciência e técnica fiscais.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 408/93 - Diário da República n.º 290/1993, Série I-A de 1993-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1993-533376), em vigor a partir de 1993-12-19

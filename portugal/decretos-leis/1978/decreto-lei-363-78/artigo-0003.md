@@ -19,3 +19,5 @@ g) Contribuir para a investigação no domínio da fiscalidade e para o aperfei�
 h) Estudar e propor medidas fiscais de carácter normativo;
 
 i) Informar sobre os resultados e as circunstâncias ou factos observados na execução das leis.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 408/93 - Diário da República n.º 290/1993, Série I-A de 1993-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1993-533376), em vigor a partir de 1993-12-19

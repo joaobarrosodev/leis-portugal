@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-11-28 | Decreto-Lei n.º 363/78 |
 | 1988-01-15 | Decreto-Lei n.º 6/88 |
+| 1993-12-19 | Decreto-Lei n.º 408/93 |
