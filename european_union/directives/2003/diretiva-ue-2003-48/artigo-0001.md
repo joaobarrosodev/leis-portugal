@@ -1,6 +1,4 @@
-### CAPÍTULO I DISPOSIÇÕES INTRODUTÓRIAS — Artigo 1.o
-
-Objectivo
+###### Artigo 1.º — Objectivo
 
 1. A presente directiva tem por objectivo final permitir que os rendimentos da poupança sob a forma de juros, pagos num Estado-Membro a beneficiários efectivos que sejam pessoas singulares com residência fiscal num outro Estado-Membro, sejam sujeitos a uma tributação efectiva em conformidade com a legislação deste último Estado-Membro.
 

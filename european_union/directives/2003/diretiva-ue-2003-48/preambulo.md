@@ -1,31 +1,24 @@
-| 26.6.2003 | PT | Jornal Oficial da União Europeia | L 157/38 |
-| --- | --- | --- | --- |
-
-DIRECTIVA 2003/48/CE DO CONSELHO
-
 de 3 de Junho de 2003
 
 relativa à tributação dos rendimentos da poupança sob a forma de juros
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 94.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 94.º,
 
-Tendo em conta a proposta da Comissão[(1)](http://publications.europa.eu/resource/cellar/3429c157-8cf1-48e6-bb84-6d624dc7afa5.0010.05/DOC_1#ntr1-L_2003157PT.01003801-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu[(2)](http://publications.europa.eu/resource/cellar/3429c157-8cf1-48e6-bb84-6d624dc7afa5.0010.05/DOC_1#ntr2-L_2003157PT.01003801-E0002),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social[(3)](http://publications.europa.eu/resource/cellar/3429c157-8cf1-48e6-bb84-6d624dc7afa5.0010.05/DOC_1#ntr3-L_2003157PT.01003801-E0003),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) Os artigos 56.o a 60.o do Tratado garantem a livre circulação dos capitais.
+(1) Os artigos 56.º a 60.º do Tratado garantem a livre circulação dos capitais.
 
 (2) Os rendimentos da poupança sob a forma de juros gerados por créditos constituem rendimentos tributáveis para os residentes de todos os Estados-Membros.
 
-(3) Nos termos do n.o 1 do artigo 58.o do Tratado, os Estados-Membros têm o direito de aplicar as disposições pertinentes do seu direito fiscal que estabeleçam uma distinção entre contribuintes que não se encontrem em idêntica situação no que se refere ao seu lugar de residência ou ao lugar em que o seu capital é investido, bem como de tomar todas as medidas indispensáveis para impedir infracções às suas leis e regulamentos, nomeadamente em matéria fiscal.
+(3) Nos termos do n.º 1 do artigo 58.º do Tratado, os Estados-Membros têm o direito de aplicar as disposições pertinentes do seu direito fiscal que estabeleçam uma distinção entre contribuintes que não se encontrem em idêntica situação no que se refere ao seu lugar de residência ou ao lugar em que o seu capital é investido, bem como de tomar todas as medidas indispensáveis para impedir infracções às suas leis e regulamentos, nomeadamente em matéria fiscal.
 
-(4) As normas de direito fiscal dos Estados-Membros destinadas a combater os abusos ou as fraudes não devem constituir, nos termos do n.o 3 do artigo 58.o do Tratado, um meio de discriminação arbitrária, nem uma restrição dissimulada à livre circulação de capitais e de pagamentos tal como estabelecida no artigo 56.o do Tratado.
+(4) As normas de direito fiscal dos Estados-Membros destinadas a combater os abusos ou as fraudes não devem constituir, nos termos do n.º 3 do artigo 58.º do Tratado, um meio de discriminação arbitrária, nem uma restrição dissimulada à livre circulação de capitais e de pagamentos tal como estabelecida no artigo 56.º do Tratado.
 
 (5) Na ausência de uma coordenação dos regimes nacionais relativos à fiscalidade dos rendimentos da poupança sob a forma de juros, nomeadamente no que diz respeito ao tratamento dos juros recebidos por não residentes, é actualmente possível e frequente que os residentes dos Estados-Membros escapem a qualquer forma de tributação no seu Estado-Membro de residência sobre os juros recebidos num outro Estado-Membro.
 
@@ -37,19 +30,19 @@ Considerando o seguinte:
 
 (9) A melhor forma de atingir o objectivo visado pela presente directiva é centrar a sua aplicação nos pagamentos de juros efectuados ou atribuídos por operadores económicos estabelecidos nos Estados-Membros a ou em nome de beneficiários efectivos que sejam pessoas singulares residentes noutro Estado-Membro.
 
-(10) Atendendo a que o objectivo da presente directiva não pode ser suficientemente realizado pelos Estados-Membros, devido à falta de coordenação dos regimes nacionais de tributação dos rendimentos da poupança, e pode, pois, ser melhor alcançado ao nível comunitário, a Comunidade pode adoptar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva limita-se ao mínimo necessário para alcançar esses objectivos e não excede o necessário para esse efeito.
+(10) Atendendo a que o objectivo da presente directiva não pode ser suficientemente realizado pelos Estados-Membros, devido à falta de coordenação dos regimes nacionais de tributação dos rendimentos da poupança, e pode, pois, ser melhor alcançado ao nível comunitário, a Comunidade pode adoptar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva limita-se ao mínimo necessário para alcançar esses objectivos e não excede o necessário para esse efeito.
 
 (11) O agente pagador é o operador económico que paga ou atribui o pagamento de juros em proveito imediato do beneficiário efectivo.
 
-(12) Na definição das noções de pagamento de juros e de mecanismo do agente pagador, deve ser feita referência, se for caso disso, à Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM)[(4)](http://publications.europa.eu/resource/cellar/3429c157-8cf1-48e6-bb84-6d624dc7afa5.0010.05/DOC_1#ntr4-L_2003157PT.01003801-E0004).
+(12) Na definição das noções de pagamento de juros e de mecanismo do agente pagador, deve ser feita referência, se for caso disso, à Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#E0004)).
 
 (13) O âmbito de aplicação da presente directiva deve ser limitado à tributação dos rendimentos da poupança sob a forma de pagamentos de juros gerados por créditos, excluindo nomeadamente as questões relacionadas com a tributação das pensões e das prestações de seguro.
 
 (14) O objectivo final que consiste em permitir uma tributação efectiva dos juros no Estado-Membro de residência fiscal do beneficiário efectivo pode ser alcançado através da troca de informações entre Estados-Membros relativas a esses pagamentos de juros.
 
-(15) A Directiva 77/799/CEE do Conselho, de 19 de Dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos directos e indirectos[(5)](http://publications.europa.eu/resource/cellar/3429c157-8cf1-48e6-bb84-6d624dc7afa5.0010.05/DOC_1#ntr5-L_2003157PT.01003801-E0005), já constitui uma base para os Estados-Membros procederem à troca de informações para efeitos fiscais sobre os rendimentos abrangidos pela presente directiva, devendo continuar a aplicar-se a essa troca de informações, a par da presente directiva, sempre que esta última não derrogue o disposto na Directiva 77/799/CEE.
+(15) A Directiva 77/799/CEE do Conselho, de 19 de Dezembro de 1977, relativa à assistência mútua das autoridades competentes dos Estados-Membros no domínio dos impostos directos e indirectos ([^5^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#E0005)), já constitui uma base para os Estados-Membros procederem à troca de informações para efeitos fiscais sobre os rendimentos abrangidos pela presente directiva, devendo continuar a aplicar-se a essa troca de informações, a par da presente directiva, sempre que esta última não derrogue o disposto na Directiva 77/799/CEE.
 
-(16) A troca automática de informações entre Estados-Membros relativas aos pagamentos de juros abrangidos pela presente directiva permite uma tributação efectiva desses juros no Estado-Membro de residência fiscal do beneficiário efectivo, nos termos da legislação nacional desse Estado. Consequentemente, é necessário estabelecer que os Estados-Membros que troquem informações em aplicação da presente directiva deixam de poder recorrer à possibilidade, prevista no artigo 8.o da Directiva 77/799/CEE, de limitar a troca de informações.
+(16) A troca automática de informações entre Estados-Membros relativas aos pagamentos de juros abrangidos pela presente directiva permite uma tributação efectiva desses juros no Estado-Membro de residência fiscal do beneficiário efectivo, nos termos da legislação nacional desse Estado. Consequentemente, é necessário estabelecer que os Estados-Membros que troquem informações em aplicação da presente directiva deixam de poder recorrer à possibilidade, prevista no artigo 8.º da Directiva 77/799/CEE, de limitar a troca de informações.
 
 (17) Devido a diferenças de carácter estrutural, a Bélgica, o Luxemburgo e a Áustria não poderão aplicar a troca automática de informações a partir da mesma data que os outros Estados-Membros. Durante um período de transição, e uma vez que a retenção na fonte é susceptível de garantir um mínimo de tributação efectiva, em particular mediante a aplicação de uma taxa que aumentará progressivamente até 35 %, estes três Estados-Membros devem aplicar a retenção na fonte aos rendimentos da poupança abrangidos pela presente directiva.
 
