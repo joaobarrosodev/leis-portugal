@@ -35,3 +35,5 @@
 [Artigo 16.º — (Disposições transitórias)](artigo-0016.md)
 
 [Artigo 17.º — (Norma revogatória)](artigo-0017.md)
+
+[Assinatura](assinatura.md)
