@@ -1,14 +1,14 @@
-###### Artigo 6º
+###### Artigo 6.º
 
 Menções obrigatórias para a identificação:
 
-a) A menção « ADUBO CEE » em maiúsculas;
+a) A menção «[►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31997L0063:PT:NOT) ADUBO CE ◄ » em maiúsculas;
 
 b) A designação do tipo de adubo:
 
-- quer em conformidade com o anexo I da Directiva 76/116/CEE, acrescentando à designação do tipo respectivo a menção « contém... » seguida do ou dos nomes dos elementos presentes, que são objecto da presente directiva, ou do seu símbolo químico. Os números que indicam os teores dos elementos objecto da Directiva 76/116/CEE podem ser completados com os dos elementos objecto do anexo I da presente directiva, sendo estes últimos números inscritos entre parênteses,
+— quer em conformidade com o anexo I da Directiva 76/116/CEE, acrescentando à designação do tipo respectivo a menção «contém …» seguida do ou dos nomes dos elementos presentes, que são objecto da presente directiva, ou do seu símbolo químico. Os números que indicam os teores dos elementos objecto da Directiva 76/116/CEE podem ser completados com os dos elementos objecto do anexo I da presente directiva, sendo estes últimos números inscritos entre parênteses,
 
-- quer em conformidade com o anexo I da presente directiva;
+— quer em conformidade com o anexo I da presente directiva;
 
 c) Os teores garantidos para cada elemento fertilizante e os teores garantidos sob as formas e/ou solubilidades, sempre que sejam prescritos nos anexos das directivas relativas aos adubos.
 
