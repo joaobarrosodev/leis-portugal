@@ -170,8 +170,6 @@
 
 [Artigo 64.º — Natureza secreta do processo](artigo-0064.md)
 
-#### Secção II — Instrução do processo
-
 [Artigo 65.º — Prescrição do procedimento disciplinar](artigo-0065.md)
 
 [Artigo 66.º — Nulidades](artigo-0066.md)
@@ -182,8 +180,6 @@
 
 [Artigo 69.º — Medida e graduação das penas](artigo-0069.md)
 
-#### Secção III — Defesa do arguido
-
 [Artigo 70.º — Circunstâncias atenuantes especiais](artigo-0070.md)
 
 [Artigo 71.º — Circunstâncias agravantes](artigo-0071.md)
@@ -193,6 +189,8 @@
 [Artigo 73.º — Prescrição das penas](artigo-0073.md)
 
 [Artigo 74.º — Publicidade das penas](artigo-0074.md)
+
+#### Secção II — Instrução do processo
 
 [Artigo 75.º — Instrução do processo](artigo-0075.md)
 
@@ -208,7 +206,7 @@
 
 [Artigo 81.º — Termo da instrução](artigo-0081.md)
 
-#### Secção IV — Julgamento
+#### Secção III — Defesa do arguido
 
 [Artigo 82.º — Notificação da acusação](artigo-0082.md)
 
@@ -222,9 +220,9 @@
 
 [Artigo 87.º — Realização de novas diligências](artigo-0087.md)
 
-#### Secção V — Garantias
-
 [Artigo 88.º — Confiança do processo](artigo-0088.md)
+
+#### Secção IV — Julgamento
 
 [Artigo 89.º — Relatório final](artigo-0089.md)
 
@@ -234,11 +232,17 @@
 
 [Artigo 92.º — Prazo para decisão](artigo-0092.md)
 
+#### Secção V — Garantias
+
 [Artigo 93.º — Garantias impugnatórias](artigo-0093.md)
 
 [Artigo 94.º — Garantias jurisdicionais](artigo-0094.md)
 
+#### Secção VI — Processo de inquérito
+
 [Artigo 95.º — Processo de inquérito](artigo-0095.md)
+
+#### Secção VII — Revisão
 
 [Artigo 96.º — Requisitos da revisão](artigo-0096.md)
 
@@ -253,6 +257,8 @@
 [Artigo 101.º — Efeitos da revisão procedente](artigo-0101.md)
 
 [Artigo 102.º — Direitos do arguido](artigo-0102.md)
+
+#### Secção VIII — Disposições finais
 
 [Artigo 103.º — Produção de efeitos das penas](artigo-0103.md)
 
