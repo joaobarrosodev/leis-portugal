@@ -1,0 +1,3 @@
+###### Artigo 28.º
+
+Quando, expirados os prazos previstos nos artigos 20.º ou 21.º, o declarante não tiver apresentado os elementos necessários à determinação definitiva do valor aduaneiro, ou não tiver comunicado os elementos ou apresentado os documentos em falta, os serviços aduaneiros procederão, nos termos do n.º 2 do artigo 42.º, ao registo imediato da liquidação a título de direitos de importação, dos montantes devidos, cativando, para o efeito, a garantia prestada em conformidade com o disposto na alínea b) do artigo 26.º, na alínea b) do n.º 2 do artigo 27.º, ou no n.º 3 do mesmo preceito, consoante os casos.

@@ -1,0 +1,3 @@
+###### Artigo 53.º
+
+Nos casos previstos na alínea c) do n.º 1 do artigo 50.º e sem prejuízo da eventual anulação da declaração, nos termos do artigo 31.º, ou do abandono ou destruição das mercadorias, nos termos do artigo 54.º, quando o declarante não tiver pago ou garantido o montante dos direitos de importação devidos antes de decorrido o prazo previsto no artigo 51.º, os serviços aduaneiros procederão à venda das mercadorias em hasta pública, observando-se, na parte aplicável, o disposto no título IV do Regulamento das Alfândegas, aprovado pelo [Decreto n.º 31730](https://diariodarepublica.pt/dr/detalhe/decreto/31730-1941-469185), de 15 de Dezembro de 1941.
