@@ -19,37 +19,3 @@ Neste âmbito, importa, nomeadamente, explicitar o exacto alcance da reversão q
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-Artigo 1.º - 1 - O Ministro das Obras Públicas, Transportes e Comunicações fica autorizado a aceitar, em nome do Governo, a cessação do actual contrato de concessão da Companhia Portuguesa Rádio Marconi, S. A. (CPRM).
-
-2 - Sem prejuízo do disposto no artigo seguinte, a cessação do contrato de concessão da CPRM produz todos os seus efeitos no momento da aludida aceitação.
-
-Art. 2.º - 1 - Para a execução do disposto no artigo 18.º do contrato de concessão da CPRM, esta sociedade e o Instituto das Comunicações de Portugal (ICP) estabelecerão, no prazo de 30 dias a contar da publicação do presente diploma, o inventário dos bens, bem como o elenco das posições jurídicas que se transmitem com o estabelecimento, incluindo as de natureza laboral, afectos à exploração da concessão.
-
-2 - Os efeitos do disposto no artigo 18.º do contrato de concessão da CPRM produzem-se com a homologação, pelo Ministro das Obras Públicas, Transportes e Comunicações, do inventário e do elenco referidos no número anterior.
-
-3 - O acto de fixação dos activos que irão integrar o estabelecimento da Portugal Telecom, S. A., previsto na cláusula 45.ª do contrato de concessão celebrado em 20 de Março de 1995 entre o Estado e esta empresa, constitui título bastante para efeitos de registo dos mesmos a favor da transmissária.
-
-4 - São isentos de quaisquer taxas, emolumentos e outros encargos legais os actos necessários à regularização da transmissão referida no número anterior, bem como os decorrentes da aplicação da cláusula 27.ª do mencionado contrato de concessão.
-
-Art. 3.º - 1 - Os trabalhadores da CPRM que vierem a ser integrados na Portugal Telecom, S. A. (PT), por efeito do disposto no artigo anterior e do contrato de concessão desta última, mantêm perante a Caixa de Previdência do Pessoal da CPRM os direitos inerentes à sua qualidade de beneficiários, assumindo a PT, perante aquela Caixa, todas as obrigações do âmbito do regime geral da segurança social que cabiam à mesma Caixa relativamente aos trabalhadores referidos, até à definição que vier a ser tomada aquando da integração da Caixa de Previdência do Pessoal da CPRM no sistema da segurança social.
-
-2 - A PT é garante, nos termos do Código das Sociedades Comerciais, das obrigações actualmente assumidas pela CPRM no âmbito do regime geral da segurança social, relativamente aos trabalhadores não abrangidos pelo disposto no número anterior.
-
-3 - As contribuições para o Fundo de Pensões da Marconi, que garante o pagamento de complementos de pensões de reforma, relativas aos trabalhadores que, por efeito do disposto no artigo anterior e no contrato de concessão da PT, sejam integrados nesta última, passam, enquanto for o caso nos termos legal e contratualmente aplicáveis, a ser asseguradas por esta empresa.
-
-Art. 4.º A associação sem fins lucrativos equiparada a instituição particular de solidariedade social nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 122/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-1994-264277), de 14 de Maio, que a PT, em execução do mesmo preceito, venha a constituir com os CTT - Correios de Portugal, S. A., ou com outras entidades, poderá alargar o respectivo âmbito de actuação a trabalhadores da CPRM.
-
-Art. 5.º O presente diploma entra em vigor no dia imediato ao da sua publicação.
-
-Visto e aprovado em Conselho de Ministros de 8 de Setembro de 1995. - Aníbal António Cavaco Silva - Joaquim Martins Ferreira do Amaral.
-
-Promulgado em 13 de Outubro de 1995.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 16 de Outubro de 1995.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
