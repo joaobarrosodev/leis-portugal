@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-01-05 | Declaração de Rectificação n.º 5-A/97 e mais 1 ato |
 | 1998-11-11 | Declaração de Rectificação n.º 3-D/99 e mais 1 ato |
 | 2000-03-01 | Decreto-Lei n.º 486/99 |
+| 2000-05-01 | Decreto-Lei n.º 36/2000 |
