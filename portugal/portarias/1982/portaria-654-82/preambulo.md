@@ -24,7 +24,9 @@ O curso de licenciatura em Psicologia da Faculdade de Psicologia e de Ciências 
 
 (Ramos)
 
-1 - O curso desdobra-se nos ramos de:
+O curso desdobra-se nos ramos de:
+
+> Alterado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
 
 a) Orientação Escolar e Profissional;
 
@@ -34,7 +36,7 @@ c) Psicoterapia e Aconselhamento;
 
 d) Psicologia Social.
 
-2 - O plano de estudos e a data de início de funcionamento do ramo de Psicologia Social serão fixados por portaria do Ministro da Educação e das Universidades, sob proposta do conselho científico, verificadas as condições científicas e materiais para tal necessárias.
+> Alterado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
 
 3.º
 
@@ -56,7 +58,13 @@ c) Biologia;
 
 d) Ciências Sociais;
 
-e) Matemática e Estatística.
+e) Ciências da Educação;
+
+> Aditado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
+
+f) Matemática e Estatística.
+
+> Alterado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
 
 2 - São áreas científicas obrigatórias específicas de cada ramo:
 
@@ -112,11 +120,17 @@ Biologia ... 6
 
 Ciências Sociais ... 3
 
+Ciências da Educação ... 2
+
+> Aditado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
+
 Matemática e Estatística ... 15
 
-Área científica específica de cada ramo ... 21
+Área científica de cada ramo ... 21
 
-Áreas científicas optativas ... 14
+Áreas científicas optativas ... 12
+
+> Alterado pelo/a [Portaria n.º 523/86](https://diariodarepublica.pt/dr/detalhe/portaria/523-1986-221984), publicado em 1986-09-13.
 
 Estágio ... 10
 
