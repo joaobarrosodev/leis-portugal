@@ -48,9 +48,9 @@
 
 ### Capítulo IV — Gestão
 
-[Artigo 18.º — (Património)](artigo-0018.md)
+[Artigo 18.º — Capital](artigo-0018.md)
 
-[Artigo 19.º — (Receitas)](artigo-0019.md)
+[Artigo 19.º — Outras receitas](artigo-0019.md)
 
 [Artigo 20.º — (Instrumentos de previsão e controle)](artigo-0020.md)
 
