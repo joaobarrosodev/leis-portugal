@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento Anexo
+
 #### Secção I — Do registo
 
 [Artigo 1.º](anexo/artigo-0001.md)
