@@ -1,7 +1,11 @@
 ###### Artigo 2.º — Definições
 
-Para os efeitos deste diploma entende-se por:
+Para efeitos do presente diploma entende-se por:
 
-a) Águas oceânicas - as águas marítimas que se situam por fora da linha da costa e das linhas de fecho naturais das embocaduras dos rios, rias, lagoas, portos artificiais e docas;
+a) 'Águas oceânicas' as águas marítimas que se situam para fora das linhas de base normais e de base rectas, e abrangem o mar territorial, a zona contígua e do restante espaço marítimo jurisdicional até ao limite exterior da zona económica exclusiva;
 
-b) Águas interiores não oceânicas sob jurisdição da autoridade marítima, abreviadamente designadas por águas interiores não oceânicas - os rios, estuários, rias, lagoas, portos artificiais, docas e outras águas para dentro das respectivas linhas de fecho naturais e que estão incluídas na área de jurisdição das capitanias do porto, com excepção dos troços internacionais.
+b) 'Águas interiores marítimas' as águas que se situam entre as linhas de fecho naturais das embocaduras dos rios, rias, lagoas, portos artificiais e docas e as linhas de base rectas;
+
+c) 'Águas interiores não marítimas' todas as águas designadamente rios, estuários, rias, lagoas, portos artificiais e docas, que se encontram para dentro das respectivas linhas de fecho naturais e estão sob jurisdição das capitanias dos portos nos termos da legislação em vigor, com excepção dos troços internacionais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

@@ -8,37 +8,35 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-## Título II — Da pesca em águas oceânicas
+## Título II — Da pesca em águas oceânicas e em águas interiores marítimas
 
-### Capítulo I — Artes de pesca
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
-[Artigo 3.º — Tipos de artes de pesca](artigo-0003.md)
+### Capítulo I — Métodos de pesca
 
-### Capítulo II — Pesca com redes de arrasto
+> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
-[Artigo 4.º — Definição](artigo-0004.md)
+[Artigo 3.º — Métodos de pesca](artigo-0003.md)
 
-[Artigo 5.º — Malhagem mínima](artigo-0005.md)
+[Artigo 4.º — Apanha](artigo-0004.md)
 
-[Artigo 6.º — Malhagens de 40 mm e inferiores](artigo-0006.md)
+[Artigo 5.º — Pesca à linha](artigo-0005.md)
 
-[Artigo 7.º — Áreas de exercício da pesca](artigo-0007.md)
+[Artigo 6.º — Pesca por armadilha](artigo-0006.md)
 
-[Artigo 8.º — Fixação de dispositivos às redes](artigo-0008.md)
+[Artigo 7.º — Pesca por arte de arrasto](artigo-0007.md)
 
-### Capítulo III — Pesca com artes de cercar para bordo
+[Artigo 8.º — Pesca por arte envolvente-arrastante](artigo-0008.md)
 
-[Artigo 9.º — Definição da arte](artigo-0009.md)
+[Artigo 9.º — Pesca por arte de cerco](artigo-0009.md)
 
-[Artigo 10.º — Malhagem das redes](artigo-0010.md)
+[Artigo 10.º — Pesca por rede de emalhar](artigo-0010.md)
 
 [Artigo 11.º — Dimensões das redes](artigo-0011.md)
 
 [Artigo 12.º — Profundidade](artigo-0012.md)
 
 [Artigo 13.º — Fontes luminosas para efeitos de chamariz](artigo-0013.md)
-
-### Capítulo IV — Pesca com redes de emalhar
 
 [Artigo 14.º — Definição da arte](artigo-0014.md)
 
@@ -60,15 +58,11 @@
 
 [Artigo 23.º — Tempo de permanência na água](artigo-0023.md)
 
-### Capítulo V — Pesca com aparelhos de anzol
-
 [Artigo 24.º — Definições](artigo-0024.md)
 
 [Artigo 25.º — Características da arte](artigo-0025.md)
 
 [Artigo 26.º — Abandono de aparelhos de anzol no mar](artigo-0026.md)
-
-### Capítulo VI — Pesca com armadilhas
 
 [Artigo 27.º — Definição da arte](artigo-0027.md)
 
@@ -76,15 +70,11 @@
 
 [Artigo 29.º — Confecção da arte](artigo-0029.md)
 
-### Capítulo VII — Pesca com alcatruzes
-
 [Artigo 30.º — Definição da arte](artigo-0030.md)
 
 [Artigo 31.º — Áreas de pesca](artigo-0031.md)
 
 [Artigo 32.º — Características e número de alcatruzes](artigo-0032.md)
-
-### Capítulo VIII — Pesca com ganchorra
 
 [Artigo 33.º — Definição da arte](artigo-0033.md)
 
@@ -98,11 +88,11 @@
 
 [Artigo 38.º — Potência propulsora máxima das embarcações](artigo-0038.md)
 
-### Capítulo IX — Outras artes de pesca
-
 [Artigo 39.º — Outras artes de pesca](artigo-0039.md)
 
-### Capítulo X — Sinalização e exercício da pesca
+### Capítulo II — Sinalização e exercício da pesca
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 [Artigo 40.º — Sinalização exercício da pesca](artigo-0040.md)
 
@@ -120,7 +110,9 @@
 
 [Artigo 47.º — Normas para o exercício da pesca por embarcações](artigo-0047.md)
 
-### Capítulo XI — Disposições comuns
+### Capítulo III — Disposições comuns
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 [Artigo 48.º — Tamanhos mínimos dos peixes, crustáceos e moluscos](artigo-0048.md)
 
@@ -132,11 +124,13 @@
 
 [Artigo 51.º-A — Outros condicionalismos ao exercício da pesca](artigo-0051-a.md)
 
-## Título III — Da pesca em águas interiores não oceânicas
+## Título III — Da pesca em águas interiores não marítimas
 
-[Artigo 52.º — Artes e práticas de pesca proibidas](artigo-0052.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
-[Artigo 53.º — Artes de pesca e condições da sua utilização](artigo-0053.md)
+[Artigo 52.º — Métodos e práticas de pesca proibidos](artigo-0052.md)
+
+[Artigo 53.º — Métodos e artes de pesca e condições da sua utilização](artigo-0053.md)
 
 [Artigo 54.º — Pesca do meixão](artigo-0054.md)
 
@@ -164,7 +158,7 @@
 
 [Artigo 65.º — Embarcações de pesca do largo](artigo-0065.md)
 
-[Artigo 66.º — Características e requisitos das embarcações](artigo-0066.md)
+[Artigo 66.º — Características e requisitos técnicos das embarcações](artigo-0066.md)
 
 [Artigo 67.º — Requisitos das embarcações de pesca local](artigo-0067.md)
 
@@ -180,7 +174,7 @@
 
 [Artigo 71.º — Elementos do pedido](artigo-0071.md)
 
-[Artigo 72.º — Autorização para o afretamento de embarcações de pesca estrangeiras](artigo-0072.md)
+[Artigo 72.º — Autorização para o afretamento de embarcações](artigo-0072.md)
 
 [Artigo 73.º — Autorização para o exercício da actividade e para o uso de artes](artigo-0073.md)
 
@@ -188,9 +182,11 @@
 
 [Artigo 74.º — Licenciamento](artigo-0074.md)
 
+[Artigo 74.º-A — Critérios e condições](artigo-0074-a.md)
+
 [Artigo 75.º — Trâmites do licenciamento](artigo-0075.md)
 
-[Artigo 76.º — Renovação automática das licenças](artigo-0076.md)
+[Artigo 76.º — Concessão das licenças](artigo-0076.md)
 
 [Artigo 77.º — Emissão e formalização das licenças](artigo-0077.md)
 

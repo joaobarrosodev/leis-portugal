@@ -10,4 +10,6 @@ b) A capacidade e o peso máximos, tanto em pescado e gelo como em artes e outro
 
 c) As artes e outros instrumentos que estão autorizados a usar, bem como as suas características.
 
-3 - A licença inicial só será concedida após o averbamento no livrete de actividade dos elementos referidos no número anterior.
+3 - A licença só será concedida após o averbamento no livrete de actividade dos elementos referidos no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

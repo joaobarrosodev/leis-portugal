@@ -1,28 +1,26 @@
-###### Artigo 3.º — Tipos de artes de pesca
+###### Artigo 3.º — Métodos de pesca
 
-Em águas oceânicas a pesca só pode ser exercida por meio das seguintes artes:
+1 - Em águas oceânicas e em águas interiores marítimas: a pesca só pode ser exercida por meio dos seguintes métodos de pesca:
 
-a) Redes de arrasto;
+a) Apanha;
 
-b) Redes de cercar para bordo;
+b) Pesca à linha;
 
-c) Redes de emalhar;
+c) Pesca por armadilha;
 
-d) Aparelhos de anzol;
+d) Pesca por arte de arrasto;
 
-e) Armadilhas;
+e) Pesca por arte envolvente-arrastante;
 
-f) Alcatruzes;
+f) Pesca por arte de cerco;
 
-g) Ganchorra;
+g) Pesca por rede de emalhar.
 
-h) Redes camaroeiras e do pilado;
+2 - Sem prejuízo do disposto no número anterior, e sempre que tal se justifique, poderá o membro do Governo responsável pelo sector das pescas estabelecer e regular por portaria outros métodos de pesca.
 
-i) Xávegas;
+3 - As disposições reguladoras das características das artes e condições do exercício da pesca por qualquer dos métodos referidos no n.º 1 são aprovadas por portaria do membro do Governo responsável pelo sector das pescas e outros competentes em razão da matéria.
 
-j) Sacadas;
-
-k) Toneiras.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02
 

@@ -35,3 +35,5 @@ b) Evitar toda a acção que arrisque agravar o prejuízo para as suas próprias
 c) Envidar todos os esforços para recobrar artes de pesca que tenham perdido e, sempre que as não recobrarem, comunicar à repartição marítima do primeiro porto nacional em que entrem as circunstâncias dessa perda e a posição geográfica em que se deu;
 
 d) Tentar recobrar as artes que tenham feito perder por colisão ou qualquer outra forma de interferência, ficando responsáveis pelo pagamento de todos os prejuízos, excepto se as artes não estavam marcadas conforme se dispõe no presente regulamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958)

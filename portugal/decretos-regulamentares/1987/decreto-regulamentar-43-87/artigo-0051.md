@@ -1,5 +1,7 @@
 ###### Artigo 51.º — Operações de transformação
 
-1 - De acordo com o artigo 10.º do Regulamento (CEE) n.º 3094/86 é proibido efectuar a bordo de um navio de pesca qualquer transformação física ou química dos peixes para a produção de farinha, óleo ou produtos similares.
+1 - De acordo com o artigo 42.º do Regulamento (CE) n.º 850/98, de 30 de Março, é proibido efectuar a bordo de um navio de pesca qualquer transformação física ou química dos peixes para a produção de farinha, óleo ou produtos similares.
 
 2 - O disposto no número anterior não se aplica à transformação de restos de peixe.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

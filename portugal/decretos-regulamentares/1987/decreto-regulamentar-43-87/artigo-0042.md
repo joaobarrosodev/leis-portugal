@@ -15,3 +15,5 @@ c) Bóias intermédias - cada uma, de dia, com uma bandeira ou um reflector e, d
 4 - Uma bóia suplementar, com um mastro guarnecido, de dia, com uma bandeira ou um reflector de radar e, de noite, com um farol, pode ser colocada de 70 m a 100 m de distância de cada uma das bóias das extremidades, a fim de indicarem a direcção em que a arte ou instrumento de pesca está lançado.
 
 5 - Para efeitos do disposto neste artigo, consideram-se como oeste os quadrantes sudoeste e noroeste da agulha, incluindo o norte, e como leste os quadrantes nordeste e sueste da agulha, incluindo o sul.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958)

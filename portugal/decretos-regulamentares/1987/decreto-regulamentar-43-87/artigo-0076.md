@@ -1,13 +1,9 @@
-###### Artigo 76.º — Renovação automática das licenças
+###### Artigo 76.º — Concessão das licenças
 
-A renovação das licenças de pesca será sempre concedida aos que a tiverem requerido nos termos do artigo anterior, salvo recusa expressa da DGP, a comunicar ao requerente, com conhecimento à respectiva capitania de porto, até 30 de Novembro de cada ano, fundamentada em um ou mais dos seguintes motivos:
+1 - A renovação das licenças de pesca será sempre concedida aos que a tiverem requerido nos termos do artigo anterior, salvo recusa expressa da DGPA, a comunicar ao requerente, com conhecimento à capitania do porto do registo, até 30 de Novembro de cada ano, com fundamento nos critérios e condições fixados no despacho previsto no artigo 74.º-A.
 
-a) Necessidade de conservação de recursos degradados;
+2 - No caso previsto nos n.os 4 e 6 do artigo anterior, o prazo de que a DGPA dispõe para notificar os requerentes é de 90 dias.
 
-b) Número máximo de autorizações e licenças fixadas nos termos do n.º 4 do artigo 73.º;
-
-c) Falta de actividade não justificada por período superior a seis meses consecutivos;
-
-d) Incumprimento reiterado das normas reguladoras do exercício da pesca.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

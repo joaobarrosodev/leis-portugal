@@ -1,3 +1,5 @@
-###### Artigo 9.º — Definição da arte
+###### Artigo 9.º — Pesca por arte de cerco
 
-Entende-se por arte de cercar para bordo uma rede de cercar sustentada por flutuadores e mantida na vertical por pesos, a qual, largada de uma embarcação, é manobrada de maneira a envolver o cardume e a fechar-se em forma de bolsa pela parte inferior para efectuar a captura.
+Por pesca por arte de cerco entende-se qualquer método de pesca que utiliza parede de rede sempre longa e alta, que é largada de modo a cercar completamente as presas e a reduzir a capacidade de fuga.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

@@ -5,3 +5,5 @@
 2 - A rede de emalhar fundeada pode ser de um pano, denominando-se rede de emalhar fundeada de um pano, ou pode ser composta de três panos de rede, sendo o do meio - miúdo - de malha mais fechada e os exteriores - alvitanas - de malha bastante mais larga, denominando-se rede de tresmalho.
 
 3 - A rede de emalhar de deriva é uma arte rectangular mantida à superfície ou próximo desta por meio de bóias e que voga livremente ao sabor da corrente por si só ou em conjunto com a embarcação a que se encontre amarrada.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

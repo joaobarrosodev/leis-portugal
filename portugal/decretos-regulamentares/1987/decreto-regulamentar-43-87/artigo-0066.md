@@ -1,4 +1,4 @@
-###### Artigo 66.º — Características e requisitos das embarcações
+###### Artigo 66.º — Características e requisitos técnicos das embarcações
 
 1 - As embarcações de pesca devem possuir as características e os requisitos técnicos que lhes permitam exercer a actividade para que estão autorizadas em condições de segurança, com mar grosso e vento fresco, tendo em conta a natureza e extensão das viagens e a distância e localização dos pesqueiros mais afastados em que estão autorizadas a operar.
 
@@ -8,6 +8,10 @@ a) Dimensões, propulsão, equipamentos, alojamentos, porões e conservação de
 
 b) Capacidade e peso máximos de transporte, tanto em pescado e gelo como em artes e outros instrumentos de pesca;
 
-c) Meios de salvação e equipamento de navegação e de radiocomunicações exigidos internacionalmente;
+c) Meios de salvação e equipamentos de navegação, segurança e de radiocomunicações;
 
-d) Condições, meios e outros factores de segurança, nomeadamente os constantes da legislação em vigor sobre segurança.
+d) Certificação técnica e demais documentação de bordo exigível nos termos legais;
+
+e) Condições e outros factores de higiene e segurança, nomeadamente os constantes da legislação em vigor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
