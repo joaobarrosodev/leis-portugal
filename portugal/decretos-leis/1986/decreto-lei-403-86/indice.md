@@ -70,13 +70,13 @@
 
 ### Capítulo II — Competência para o registo
 
-[Artigo 24.º — Competência relativa aos comerciantes individuais](anexo/artigo-0024.md)
+[Artigo 24.º — Competência relativa aos comerciantes individuais e aos estabelecimentos individuais de responsabilidade limitada](anexo/artigo-0024.md)
 
 [Artigo 25.º — Competência relativa a pessoas colectivas](anexo/artigo-0025.md)
 
 [Artigo 26.º — Competência relativa às representações](anexo/artigo-0026.md)
 
-[Artigo 27.º — Mudança ou deslocação voluntária da sede da pessoa colectiva](anexo/artigo-0027.md)
+[Artigo 27.º — Mudança voluntária da sede da pessoa colectiva](anexo/artigo-0027.md)
 
 ### Capítulo III — Processo de registo
 
@@ -263,3 +263,5 @@
 [Artigo 113.º — Modelos oficiais](anexo/artigo-0113.md)
 
 [Artigo 114.º — Contas](anexo/artigo-0114.md)
+
+[Artigo 115.º — Direito subsidiário](anexo/artigo-0115.md)
