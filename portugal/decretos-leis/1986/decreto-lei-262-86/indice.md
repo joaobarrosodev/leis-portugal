@@ -644,6 +644,8 @@
 
 [Artigo 262.º — (Fiscalização)](anexo/artigo-0262.md)
 
+[Artigo 262.º-A — Dever de prevenção](anexo/artigo-0262-a.md)
+
 ### Capítulo VII — Apreciação anual da situação da sociedade
 
 [Artigo 263.º — (Relatório de gestão e contas do exercício)](anexo/artigo-0263.md)
@@ -665,6 +667,24 @@
 ### Capítulo IX — Dissolução da sociedade
 
 [Artigo 270.º — (Dissolução da sociedade)](anexo/artigo-0270.md)
+
+### Capítulo X — Sociedades unipessoais por quotas
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
+
+[Artigo 270.º-A — Constituição](anexo/artigo-0270-a.md)
+
+[Artigo 270.º-B — Firma](anexo/artigo-0270-b.md)
+
+[Artigo 270.º-C — Efeitos da unipessoalidade](anexo/artigo-0270-c.md)
+
+[Artigo 270.º-D — Pluralidade de sócios](anexo/artigo-0270-d.md)
+
+[Artigo 270.º-E — Decisões do sócio](anexo/artigo-0270-e.md)
+
+[Artigo 270.º-F — Contrato do sócio com a sociedade unipessoal](anexo/artigo-0270-f.md)
+
+[Artigo 270.º-G — Disposições subsidiárias](anexo/artigo-0270-g.md)
 
 ## Título IV — Sociedades anónimas
 
@@ -706,9 +726,11 @@
 
 [Artigo 286.º — (Responsabilidade dos antecessores)](anexo/artigo-0286.md)
 
-#### Secção II — Obrigações e prestações acessórias
+#### Secção II — Obrigação de prestações acessórias
 
-[Artigo 287.º — (Obrigações e prestações acessórias)](anexo/artigo-0287.md)
+> Rectificado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
+
+[Artigo 287.º — (Obrigação de prestações acessórias)](anexo/artigo-0287.md)
 
 #### Secção III — Direito à informação
 
@@ -956,7 +978,9 @@
 
 [Artigo 389.º — (Assembleias especiais de accionistas)](anexo/artigo-0389.md)
 
-### Capítulo VI — Administração e fiscalização
+### Capítulo VI — Administração, fiscalização e secretário da sociedade
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
 #### Secção I — Conselho de administração
 
@@ -1006,7 +1030,9 @@
 
 [Artigo 412.º — (Arguição da invalidade de deliberações)](anexo/artigo-0412.md)
 
-#### Secção II — Conselho fiscal
+#### Secção II — Fiscalização
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
 [Artigo 413.º — (Composição do órgão de fiscalização)](anexo/artigo-0413.md)
 
@@ -1022,13 +1048,17 @@
 
 [Artigo 419.º — (Destituição)](anexo/artigo-0419.md)
 
-[Artigo 420.º — (Competência do conselho fiscal)](anexo/artigo-0420.md)
+[Artigo 420.º — Competência do fiscal único e do conselho fiscal](anexo/artigo-0420.md)
 
-[Artigo 421.º — (Poderes do conselho)](anexo/artigo-0421.md)
+[Artigo 420.º-A — Dever de vigilância](anexo/artigo-0420-a.md)
 
-[Artigo 422.º — (Deveres dos membros do conselho fiscal)](anexo/artigo-0422.md)
+[Artigo 421.º — Poderes do fiscal único e dos membros do conselho fiscal](anexo/artigo-0421.md)
+
+[Artigo 422.º — Deveres do fiscal único e dos membros do conselho fiscal](anexo/artigo-0422.md)
 
 [Artigo 423.º — (Reuniões e deliberações)](anexo/artigo-0423.md)
+
+[Artigo 423.º-A — Norma de remissão](anexo/artigo-0423-a.md)
 
 #### Secção III — Direcção
 
@@ -1083,6 +1113,22 @@
 #### Secção V — Revisor oficial de contas
 
 [Artigo 446.º — (Designação)](anexo/artigo-0446.md)
+
+#### Secção VI — Secretário da sociedade
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
+
+[Artigo 446.º-A — Designação](anexo/artigo-0446-a.md)
+
+[Artigo 446.º-B — Competência](anexo/artigo-0446-b.md)
+
+[Artigo 446.º-C — Período de duração das funções](anexo/artigo-0446-c.md)
+
+[Artigo 446.º-D — Regime facultativo de designação do secretário](anexo/artigo-0446-d.md)
+
+[Artigo 446.º-E — Registo do cargo](anexo/artigo-0446-e.md)
+
+[Artigo 446.º-F — Responsabilidade](anexo/artigo-0446-f.md)
 
 ### Capítulo VII — Publicidade de participações e abuso de informações
 
