@@ -6,6 +6,8 @@
 
 3 - A competência para a constituição das garantias previstas no número anterior pertence aos Ministros das Finanças e da Solidariedade e Segurança Social, que poderão delegar, e que regulamentarão, por despacho conjunto, as formas de articulação entre os serviços competentes.
 
-4 - As mesmas entidades poderão, a todo o tempo, efectuar nova penhora ou constituir nova hipoteca ou penhor em substituição dos que tenham recaído sobre bens desaparecidos, deteriorados ou desvalorizados, sem prejuízo de o devedor poder nomear outros bens à penhora, nos termos do artigo 297.º do Código de Processo Tributário.
+4 - As entidades referidas no n.º 2 poderão, a todo o tempo, efectuar nova penhora ou constituir nova hipoteca ou penhor em substituição dos que tenham recaído sobre bens desaparecidos, deteriorados ou desvalorizados, sem prejuízo de o devedor poder nomear outros bens à penhora, nos termos do artigo 297.º do Código de Processo Tributário.
 
-5 - Com excepção do pagamento das importâncias destinadas, na sua totalidade, a objectivos de acção social, poderá ser efectuada, como garantia do pagamento das prestações referidas no artigo 4.º, a retenção até 50% das importâncias que, a qualquer título, devam ser pagas ao devedor pelo Estado, pelas instituições de segurança social ou por institutos públicos.
+5 - Com excepção do pagamento das importâncias destinadas, na sua totalidade, a objectivos de acção social, poderá ser efectuada, como garantia do pagamento das prestações referidas no artigo 5.º, a retenção até 50% das importâncias que, a qualquer título, devam ser pagas ao devedor pelo Estado, pelas instituições de segurança social ou por institutos públicos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-D/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-d-1996-248865), publicado em 1996-11-30.
