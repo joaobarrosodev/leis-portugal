@@ -62,6 +62,10 @@
 
 [Artigo 24.º](artigo-0024.md)
 
+[Artigo 25.º](artigo-0025.md)
+
+[Artigo 26.º](artigo-0026.md)
+
 ### Capítulo V — Do pessoal
 
 [Artigo 27.º](artigo-0027.md)
@@ -73,3 +77,5 @@
 [Artigo 29.º](artigo-0029.md)
 
 [Artigo 30.º](artigo-0030.md)
+
+[Assinatura](assinatura.md)

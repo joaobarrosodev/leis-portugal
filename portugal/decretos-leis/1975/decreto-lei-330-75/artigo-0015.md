@@ -6,7 +6,7 @@ a) Emitir parecer sobre qualquer questão relativa à ANOP, a pedido do Ministro
 
 b) Emitir parecer, em tempo útil, sobre o plano previsional das receitas e despesas da ANOP, que lhe será submetido anualmente pelo conselho de administração, competindo-lhe examinar se este plano assegura ou não uma situação superavitária ou, pelo menos, um equilíbrio entre as receitas e as despesas.
 
-No caso de não estar assegurada qualquer desta situações, deve o conselho fiscal repeitar o referido plano previsional, provocando uma nova deliberação do conselho de administração em ordem à satisfação de um daqueles requisitos;
+No caso de não estar assegurada qualquer desta situações, deve o conselho fiscal respeitar o referido plano previsional, provocando uma nova deliberação do conselho de administração em ordem à satisfação de um daqueles requisitos;
 
 c) Acompanhar de forma permanente a gestão financeira da ANOP;
 
@@ -15,3 +15,5 @@ d) Emitir parecer sobre qualquer plano de actividade que envolva gastos ou recei
 e) Pronunciar-se sobre as condições de empréstimos a contrair, de amortização de bens, de constituição de provisões e reservas de aquisição, de transmissão e constituição de direitos relativos a bens imóveis e de aplicação dos lucros de exercício;
 
 f) Exercer as demais funções de exame em relação aos actos especificados em regulamento e com vista à mais eficiente consecução do objectivo social.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 212/1975, Série I de 1975-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-307412), em vigor a partir de 1975-09-13
