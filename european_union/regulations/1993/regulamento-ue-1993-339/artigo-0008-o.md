@@ -1,0 +1,3 @@
+###### Artigo 8o
+
+No prazo de três meses a contar da entrada em vigor do presente regulamento e para efeitos da sua aplicação, será estabelecida, nos termos do procedimento previsto no artigo 9o, a lista dos produtos ou categorias de produtos que, nos limites da regulamentação comunitária, são particularmente visados pelo segundo travessão do artigo 2o; esta lista será estabelecida com base na experiência e/ou nas regras aplicáveis em matéria de segurança dos produtos. De acordo com o mesmo processo, a referida lista será revista sempre que necessário, a fim de a ajustar às novas situações resultantes da experiência e da evolução das regras aplicáveis em matéria de segurança dos produtos.
