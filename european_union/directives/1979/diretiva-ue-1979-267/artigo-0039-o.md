@@ -1,7 +1,0 @@
-###### Artigo 39o
-
-1. A Comissão submeterá ao Conselho, num prazo de seis anos a contar da notificação da presente directiva, um relatório sobre as consequências das exigências financeiras estabelecidas pela presente directiva na situação dos mercados de seguros dos Estados-membros. A Comissão submeterá ao Conselho, em caso de necessidade, relatórios intercalares antes do termo do período de transição, previsto no no 1 do artigo 33o.
-
-2. No termo de um período de dez anos, a contar da data da notificação da presente directiva, a Comissão submeterá ao Conselho um relatório consagrado às operações dos dois tipos de empresas abrangidas pelo campo de aplicação da presente directiva, isto é, as empresas que praticam a acumulação do exercício das actividades referidas na Primeira Directiva de Coordenação (seguro não vida) e pela presente directiva e as empresas que apenas exerçam as actividades referidas na presente directiva.
-
-3. O Conselho, deliberando sob proposta da Comissão, procederá, de dois em dois anos, ao exame e, se for caso disso, à revisão dos montantes referidos em unidades de conta na presente directiva, tendo em conta a evolução da situação económica e monetária na Comunidade. A Comissão submeterá ao Conselho a sua primeira proposta relativamente a esta matéria, simultaneamente com uma proposta relativa aos seguros não vida, de acordo com o disposto no artigo 3o da Directiva 76/580/CEE (8), e o mais tardar quatro anos após a notificação da presente directiva.

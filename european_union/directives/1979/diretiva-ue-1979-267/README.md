@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-03-13 | Primeira Directiva 79/267/CEE do Conselho, de 5 de Março de 1979 |
+| 2002-12-19 | leis-portugal (ato por identificar) |

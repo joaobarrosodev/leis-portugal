@@ -1,3 +1,0 @@
-###### Artigo 36o
-
-Durante um período que expira aquando da entrada em vigor de um acordo concluído nos termos do artigo 32o com um país terceiro e, o mais tardar, no termo de um prazo de quatro anos após a notificação da presente directiva, cada Estado-membro pode manter, a favor das empresas desse país estabelecidas no seu território, o regime que lhes era aplicado em 1 de Janeiro de 1979, no que diz respeito à congruência e à localização das reservas técnicas, incluindo as reservas matemáticas, desde que informe os outros Estados-membros e a Comissão e desde que não exceda os limites de flexibilidade concedidos, ao abrigo do no 2 do artigo 17o, às empresas de Estados-membros estabelecidas no seu território.
