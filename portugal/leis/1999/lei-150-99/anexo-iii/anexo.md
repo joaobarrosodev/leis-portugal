@@ -196,7 +196,7 @@
 
 23.3 - Ordens e escritos de qualquer natureza, com exclusão dos cheques, nos quais se determine pagamento ou entrega de dinheiro com cláusula à ordem ou à disposição, ainda que sob a forma de correspondência - sobre o respectivo valor, com o mínimo de (euro) 1 ... 0,5%
 
-23.4 - Extractos de facturas e facturas conferidas - sobre o respectivo valor, com o mínimo de (euro) 0,5 ... 5%
+23.4 - Extractos de facturas e facturas conferidas - sobre o respectivo valor, com um mínimo de (euro) 0,5 - 0,5%
 
 24 - Títulos de dívida pública emitidos por governos estrangeiros, com exclusão dos títulos de dívida pública emitidos por Estados membros da União Europeia, quando existentes ou postos à venda no território nacional - sobre o valor nominal ... 0,9%
 
@@ -225,6 +225,8 @@
 27.1 - Trespasses de estabelecimento comercial, industrial ou agrícola - sobre o seu valor ... 5%
 
 27.2 - Subconcessões e trespasses de concessões feitos pelo Estado, pelas Regiões Autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração sobre o seu valor ... 5%
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 > Alterado pelo/a Tabela Geral do Imposto do Selo do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
