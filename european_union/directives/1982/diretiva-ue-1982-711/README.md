@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-10-23 | Directiva 82/711/CEE do Conselho, de 18 de Outubro de 1982 |
+| 1997-09-01 | leis-portugal (ato por identificar) |
