@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 199/96
+
+Executa as autorizações legislativas concedidas ao Governo através da alínea f) do n.º 1 do artigo 34.º e da alínea
+
+- Identificador: `pt:dre:226202:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-835637613)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1996/decreto-lei-199-96.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1996-10-18 | Decreto-Lei n.º 199/96 |

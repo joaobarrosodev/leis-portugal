@@ -1,0 +1,5 @@
+###### Artigo 3.º
+
+São revogados os n.os 19 e 39 do artigo 9.º e as alíneas i) e l) do n.º 1 do artigo 13.º do Código do Imposto sobre o Valor Acrescentado.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 33/2025 - Diário da República n.º 58/2025, Série I de 2025-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2025-912066242) Os sujeitos passivos revendedores de objetos de arte que tenham optado pela tributação segundo o regime especial previsto no anexo ao presente diploma, na sua redação atual, podem deduzir o imposto, expresso em fatura, suportado nas aquisições de objetos de arte adquiridos nas condições previstas nas alíneas a) a c) do n.º 2 do presente artigo na redação vigente até à entrada em vigor do Decreto-Lei n.º 33/2025, de 24 de março, e o imposto devido ou pago na importação desses bens, passando a aplicar-se-lhes a disciplina geral do IVA. O imposto apurado nestes termos é objeto de dedução até ao fim do período de tributação seguinte aquele em curso na data da publicação do Decreto-Lei n.º 33/2025, de 24 de março.
