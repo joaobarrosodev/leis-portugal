@@ -1,0 +1,3 @@
+###### Artigo 2º
+
+A menos que sejam aplicáveis outras disposições para a concessão da autorização de comercialização por parte da Comunidade, o detentor da autorização de comercialização deverá notificar a suspeita de reacções adversas imprevistas e sem gravidade numa secção específica e claramente identificada dos registos periódicos referidos no nº 2 do artigo 22º e no nº 2 do artigo 44º do Regulamento (CEE) nº 2309/93 « actualizações da segurança ». Estas actualizações da segurança devem consistir em linhas descritivas de caso individuais e ser acompanhadas por uma avaliação científica global, incluindo uma análise narrativa da natureza e de outras características relevantes das reacções, e, em especial, de eventuais alterações de frequência.
