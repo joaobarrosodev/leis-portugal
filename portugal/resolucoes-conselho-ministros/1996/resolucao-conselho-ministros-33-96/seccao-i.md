@@ -4,11 +4,15 @@ Projectos de dinamização integrados e de cooperação empresarial
 
 5.º
 
-Valor de facturação
+Valor da facturação
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 109/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-1997-156008), publicado em 1997-07-04.
 
 1 - Para efeitos do disposto no n.º 1 do artigo 4.º e no n.º 1 do artigo 15.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, considera-se que a facturação anual global do último exercício aprovado, das empresas individualmente consideradas, ou do grupo empresarial a que estão associadas, não pode ser superior a 10 milhões de contos.
 
-2 - Para efeitos do número anterior, considera-se que as empresas se encontram associadas a um grupo empresarial sempre que participem, directa ou indirectamente, no capital social de outras, ou sejam por outras participadas, directa ou indirectamente.
+2 - Para efeitos do número anterior, considera-se que as empresas se encontram associadas a um grupo empresarial sempre que sejam participadas por outras empresas em qualquer percentagem do seu capital ou quando participem no capital de outras numa percentagem superior a 10%.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 109/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-1997-156008), publicado em 1997-07-04.
 
 3 - O volume de facturação referido no n.º 1 pode ser objecto de correcção, em 31 de Dezembro de cada ano, por portaria conjunta dos Ministros do Equipamento, do Planeamento e da Administração do Território e da Economia.
 
@@ -110,6 +114,16 @@ b) A duração do financiamento não pode ser superior a quatro anos;
 
 c) O período de carência não pode ter duração superior a dois anos.
 
+7 - Logo após a conclusão dos projectos, verificada através do relatório final de vistoria, será transferido para as intituições de crédito, com a sua concordância, tendo em vista o posterior pagamento ao promotor, o valor correspondente ao pagamento da totalidade dos juros vincendos dos empréstimos bonificados.
+
+8 - No final do Programa, caso se verifique a existência de projectos não concluídos, o montante a transferir para as instituições de crédito relativo a juros vincendos, tendo em vista o seu posterior pagamento ao promotor, corresponderá ao grau de execução do projecto respectivo, procedendo-se, previamente, à realização das acções de fiscalização apropriadas.
+
+9 - Para os efeitos referidos nos n.os 7 e 8, o gestor deverá promover a transferência de fundos do orçamento da Intervenção Operacional de Comércio e Serviços para o IAPMEI.
+
+10 - No caso referido no n.º 6, aplica-se igualmente o disposto nos n.os 7, 8 e 9.
+
+> Aditado pelo/a [Resolução do Conselho de Ministros n.º 59/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-1999-389818), publicado em 1999-06-23.
+
 13.º
 
 Bonificação de rendas de contratos de locação financeira
@@ -136,7 +150,9 @@ Subvenção financeira a fundo perdido
 
 1 - Para efeitos da alínea c) do n.º 1 do artigo 8.º e do artigo 19.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, a subvenção financeira a fundo perdido é calculada nas condições referidas nos números seguintes e com base no vencimento líquido correspondente ao escalão 1 (único titular, não casado) das categorias de técnico superior de 1.ª classe e de assessor da Administração Pública, consoante se trate de quadros médios (bacharéis ou equiparados) ou quadros superiores (licenciados), respectivamente.
 
-2 - A equiparação a bacharéis decorre da lei geral, podendo, no entanto, a Direcção-Geral do Comércio conceder, para efeitos do disposto no presente número, tratamento idêntico a técnicos de elevada especialização, devidamente certificada, particularmente no domínio de tecnologias avançadas, e que sejam indispensáveis à viabilização do projecto.
+2 - A equiparação a bacharéis decorre da lei geral, podendo, no entanto, o IAPMEI, no que se refere aos projectos do subcapítulo I, e a DGCC, no que se refere aos projectos do subcapítulo II, conceder, para efeitos do disposto no presente número, tratamento a técnicos de elevada especialização, devidamente certificada, particularmente no domínio de tecnologias avançadas, e que sejam indispensáveis à viabilização do projecto.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 109/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-1997-156008), publicado em 1997-07-04.
 
 3 - A subvenção financeira referida no n.º 1 é concedida durante um período de três anos, de forma degressiva, através de uma redução anual acumulada de 10%.
 

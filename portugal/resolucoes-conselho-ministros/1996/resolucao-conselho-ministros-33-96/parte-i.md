@@ -8,13 +8,17 @@ As candidaturas ao Programa de Apoio à Modernização do Comércio, adiante des
 
 Processo de decisão
 
-1 - Para efeitos da execução do disposto no n.º 7 do artigo 29.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, a comissão de avaliação reúne, rem regra, trimestralmente.
+1 - Para efeitos da execução do disposto no n.º 8 do artigo 29.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, a comissão de avaliação reúne, em regra, trimestralmente.
 
-2 - Em cada reunião da comissão de avaliação só serão apreciados e objecto de parecer os processos de candidatura que, após instrução técnica pelas entidades referidas no n.º 2 do artigo 30.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, quando aplicável, tenham dado entrada na Direcção-Geral do Comércio até 30 dias úteis antes da data da sua realização.
+2 - Em cada reunião da comissão de avaliação só serão apreciados e objecto de parecer os processos de candidatura que, após instrução técnica pelas instituições de crédito ou estruturas associativas referidas nos n.os 2 e 4 do artigo 30.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, quando aplicáveis, tenham dado entrada no Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI), no que se refere aos projectos do subcapítulo I, e na Direcção-Geral do Comércio e da Concorrência, no que se refere aos projectos dos subcapítulos II e IV, até 30 dias úteis antes da data da sua realização.
 
-3 - Conjuntamente com o seu parecer, a comissão de avaliação elabora, em cada reunião, e submete aos órgãos de gestão do Programa de Apoio ao Comércio e Serviços, para efeitos do disposto no n.º 1 do artigo 29.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, uma lista hierarquizada dos processos de candidatura em função dos respectivos indicadores de relevância comercial, determinados em conformidade com os n.os 9.º e 20.º do presente Regulamento.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-1999-389818), publicado em 1999-06-23.
 
-4 - Os órgãos de gestão do Programa de Apoio ao Comércio e Serviços atribuirão prioridade, para aprovação ministerial, aos processos de candidatura que tenham relevância comercial mais elevada até ao esgotamento das disponibilidades orçamentais previamente definidas para cada trimestre por despacho do Ministro da Economia.
+3 - Conjuntamente com o seu parecer, a comissão de avaliação elabora em cada reunião, e submete aos órgãos de gestão da Intervenção Operacional Comércio e Serviços, para efeitos do disposto no n.º 1 do artigo 29.º do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho, uma lista hierarquizada dos processos de candidatura em função dos respectivos indicadores de relevância comercial, determinados em conformidade com os n.os 9.º e 20.º do presente Regulamento.
+
+4 - Os órgãos de gestão da Intervenção Operacional Comércio e Serviços atribuirão prioridade, para aprovação ministerial, aos processos de candidatura que tenham relevância comercial mais elevada, até ao esgotamento das disponibilidades orçamentais previamente definidas para cada trimestre por despacho do Ministro da Economia.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 109/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-1997-156008), publicado em 1997-07-04.
 
 5 - O despacho ministerial referido no número precedente individualizará os montantes orçamentais adstritos às secções I e II do subcapítulo I e aos subcapítulos II e III do [Decreto-Lei n.º 184/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1994-291641), de 1 de Julho.
 
