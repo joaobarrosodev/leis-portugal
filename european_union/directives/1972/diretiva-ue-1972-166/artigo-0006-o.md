@@ -1,0 +1,3 @@
+###### Artigo 6o
+
+Cada Estado-membro tomará as medidas adequadas para que qualquer veículo que, tendo o seu estacionamento habitual num país terceiro ou no território não europeu de um Estado-membro, entre no território onde o Tratado que institui a Comunidade Económica Europeia é aplicável, só possa circular no seu território se os riscos que resultam da circulação do referido veículo se encontrarem cobertos, em relação à totalidade do território onde o Tratado que institui a Comunidade Económica Europeia é aplicável, por um contrato de seguro, efectuado de acordo com as condições fixadas por cada legislação nacional para o seguro obrigatório de responsabilidade civil que resultam da circulação de veículos.
