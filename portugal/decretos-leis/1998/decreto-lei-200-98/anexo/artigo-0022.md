@@ -14,7 +14,7 @@ c) Áreas de manobra, fundeadouros e bóias de amarração;
 
 d) Informação hidrográfica e geológica do plano de água;
 
-e) Ajudas à navegação, incluindo radiofaróis, faróis, marcas, sinais e bóias;
+e) Ajudas à navegação, com excepção do serviço de assinalamento marítimo que o Estado, através do Sistema da Autoridade Marítima (SAM), presta a embarcações nacionais e estrangeiras, nas áreas sob jurisdição marítima nacional;
 
 f) Radares e sistemas de controlo de tráfego marítimo.
 
@@ -33,3 +33,5 @@ d) Sistemas de vigilância, detecção, alarme e combate a incêndios ou desastr
 e) Sistemas de recolha e tratamento de efluentes sólidos, líquidos e gasosos poluentes;
 
 f) Sistemas de conservação do ambiente e detecção e limitação das consequências de acidentes ecológicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 539/99 - Diário da República n.º 288/1999, Série I-A de 1999-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/539-1999-632934), em vigor a partir de 1999-12-14
