@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-01-15 | Portaria n.º 22/72 |
+| 1979-07-14 | leis-portugal (ato por identificar) |
