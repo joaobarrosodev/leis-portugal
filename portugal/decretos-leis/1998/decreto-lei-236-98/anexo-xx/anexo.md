@@ -1,0 +1,7 @@
+## Anexo XX — Disposições específicas relativas a pesticidas e a compostos organoclorados
+
+De acordo com o disposto na Directiva n.º <a href="eurlex.asp?ano=1984&id=384L0491" title="Link para Directiva da Comunidade Europeia">84/491/CEE</a>, de 9 de Outubro, relativa aos valores limites e aos objectivos de qualidade para a descarga de hexaclorociclo-hexano, na Directiva n.º <a href="eurlex.asp?ano=1986&id=386L0280" title="Link para Directiva da Comunidade Europeia">86/280/CEE</a>, de 12 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de tetracloreto de carbono, DDT e pentaclorofenol, e na Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0347" title="Link para Directiva da Comunidade Europeia">88/347/CEE</a>, de 16 de Junho, relativa aos valores limites e aos objectivos de qualidade para a descarga de substâncias perigosas - aldrina, dialdrina, endrina, isodrina, hexaclorobenzeno, hexaclorobutadieno e clorofórmio -, são indicadas no quadro as normas de qualidade a cumprir nas diversas categorias de água e os respectivos métodos analíticos de referência:
+
+(ver quadro no documento original)
+
+> Nota: [Artigo 12.º, Decreto-Lei n.º 52/99 - Diário da República n.º 43/1999, Série I-A de 1999-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-1999-158445) No que respeita ao mercúrio, consideram-se derrogadas as disposições dos anexos XVIII, XXI e XXII
