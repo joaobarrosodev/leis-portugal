@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-03-16 | Portaria n.º 150-B/2000 |
 | 2000-03-30 | Portaria n.º 182-A/2000 |
 | 2000-04-27 | Portaria n.º 224-B/2000 |
+| 2000-05-11 | Portaria n.º 249-B/2000 |
