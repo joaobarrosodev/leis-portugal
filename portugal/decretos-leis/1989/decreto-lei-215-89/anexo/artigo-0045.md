@@ -1,8 +1,10 @@
 ###### Artigo 45.º — Prédios de reduzido valor patrimonial
 
-1 - Ficam isentos de contribuição autárquica os prédios rústicos e urbanos pertencentes a sujeitos passivos cujo rendimento bruto total do agregado familiar englobado para efeitos de IRS não seja superior ao dobro do salário mínimo nacional mais elevado e cujo valor patrimonial global não exceda 1345000$00 ((euro) 6708,83).
+1 - Ficam isentos de contribuição autárquica os prédios rústicos e urbanos pertencentes a sujeitos passivos cujo rendimento bruto total do agregado familiar englobado para efeitos de IRS não seja superior ao dobro do salário mínimo nacional mais elevado e cujo valor patrimonial global não exceda (euro) 6843.
 
 2 - As isenções a que se refere o número anterior são reconhecidas pelo chefe de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, que deve ser apresentado pelos sujeitos passivos até 30 de Junho do ano em que tenha início a isenção solicitada.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

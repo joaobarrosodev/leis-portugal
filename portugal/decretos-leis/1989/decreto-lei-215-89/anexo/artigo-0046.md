@@ -1,6 +1,8 @@
 ###### Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma
 
-Ficam isentos de contribuição autárquica os prédios integrados em fundos de investimento imobiliário e equiparáveis, em fundos de pensões constituídos de acordo com a legislação nacional e em fundos de poupança-reforma.
+Ficam isentos de contribuição autárquica os prédios integrados em fundos de investimento imobiliário e equiparáveis, em fundos de pensões e em fundos de poupança-reforma, que se constituam e operem de acordo com a legislação nacional.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

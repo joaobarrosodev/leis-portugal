@@ -8,7 +8,7 @@ a) A entidades não residentes e sem estabelecimento estável em território por
 
 b) A entidades não residentes e sem estabelecimento estável em território português que sejam domiciliadas em país, território ou região, sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
 
-c) Às mais-valias realizadas por entidades não residentes com a transmissão onerosa de participações qualificadas;
+c) (Eliminada);
 
 d) Às mais valias realizadas por entidades não residentes com a transmissão onerosa de partes sociais em sociedades residentes em território português cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados ou que, sendo sociedades gestoras ou detentora de participações sociais, se encontrem em relação de domínio, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, a título de dominantes, com sociedades dominadas, igualmente residentes em território português, cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados.
 
@@ -16,13 +16,11 @@ d) Às mais valias realizadas por entidades não residentes com a transmissão o
 
 a) A pessoas singulares não residentes e sem estabelecimento estável em território português que sejam residentes em país, território ou região, sujeitas a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
 
-b) Às mais-valias realizadas por pessoas singulares com a transmissão onerosa de participações qualificadas;
+b) (Eliminada);
 
 c) Às mais-valias realizadas por pessoas singulares com a transmissão onerosa de partes sociais em sociedades residentes em território português cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados ou que, sendo sociedades gestoras ou detentora de participações sociais, se encontrem em relação de domínio, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, a título de dominantes, com sociedades dominadas, igualmente residentes em território português, cujo activo seja constituído, em mais de 50%, por bens imobiliários aí situados.
 
-4 - Para efeitos deste artigo, considera-se alienação de participação qualificada a de 2% dos direitos de voto correspondentes ao capital social de uma sociedade emitente de acções ou outros valores mobiliários admitidos à negociação em mercado regulamentado ou de 10% dos direitos de voto correspondentes ao capital social de qualquer outra sociedade.
-
-5 - Considera-se que há alienação de participação qualificada quando o conjunto das transmissões para a mesma entidade ou pessoa singular, ou outras que com estas se encontrem em relação de domínio ou de grupo, tal como esta é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, realizadas em qualquer momento num período de 12 meses, a contar da data da primeira transmissão, ultrapasse os limites previstos no número anterior.
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

@@ -2,7 +2,7 @@
 
 1 - Ficam isentos de IRC os rendimentos dos fundos poupança-reforma (FPR), poupança-educação (FPE) e poupança-reforma/educação (FPR/E) que se constituam e operem nos termos da legislação nacional.
 
-2 - São dedutíveis à colecta do IRS, nos termos e condições previstos no artigo 78.º do respectivo Código, 25% do valor aplicado no respectivo ano em planos individuais de poupança-reforma (PPR), poupança-educação (PPE) e poupança-reforma/educação (PPR/E), com o limite máximo do menor dos seguintes valores: 5% do rendimento total bruto englobado e (euro) 648,44 por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, desde que, excepto em caso de morte do subscritor, não haja lugar a reembolso do montante em causa no prazo mínimo de um ano a contar da data dessas entregas.
+2 - São dedutíveis à colecta do IRS, nos termos e condições previstos no artigo 78.º do respectivo Código, 25% do valor aplicado no respectivo ano em planos individuais de poupança-reforma (PPR), poupança-educação (PPE) e poupança-reforma/educação (PPR/E), com o limite máximo do menor dos seguintes valores: 5% do rendimento total bruto englobado e (euro) 661,41 por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, desde que, excepto em caso de morte do subscritor, não haja lugar a reembolso do montante em causa no prazo mínimo de cinco anos a contar da data dessas entregas.
 
 3 - As importâncias pagas pelos fundos de poupança-reforma, poupança-educação e poupança-reforma/educação, mesmo nos casos de reembolso por morte do participante, ficam sujeitas a tributação nos seguintes termos:
 
@@ -35,6 +35,8 @@ a) No caso de valores aplicados por sujeito passivo com idade compreendida entre
 b) No caso de valores aplicados pelo sujeito passivo com idade inferior a 35 anos, em 10%.
 
 11 - Os benefícios previstos nos n.os 2 e 3 são aplicáveis às entregas efectuadas pelas entidades empregadoras em nome e em favor dos seus trabalhadores.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

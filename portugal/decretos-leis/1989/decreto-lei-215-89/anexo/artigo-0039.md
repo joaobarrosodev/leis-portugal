@@ -24,6 +24,10 @@ b) Eliminação da dupla tributação económica nos termos e condições estabe
 
 6 - Excluem-se da aplicação do disposto nos números anteriores os investimentos efectuados em zonas francas ou nos países, territórios e regiões, sujeitos a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças.
 
+7 - No caso de os projectos de investimento se realizarem num Estado membro da União Europeia, o disposto no presente artigo aplica-se exclusivamente a pequenas e médias empresas, definidas nos termos comunitários.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08

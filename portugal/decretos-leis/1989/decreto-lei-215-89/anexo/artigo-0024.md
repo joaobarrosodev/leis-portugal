@@ -1,8 +1,8 @@
 ###### Artigo 24.º — Planos de poupança em acções
 
-1 - Ficam isentos de IRC os rendimentos de fundos de poupança em acções (FPA).
+1 - Ficam isentos de IRC os rendimentos de fundos de poupança em acções (FPA) que se constituam e operem de acordo com a legislação nacional.
 
-2 - Para efeitos de IRS é dedutível à colecta, nos termos e condições previstos no artigo 78.º do respectivo Código, o valor aplicado em plano poupança-acções (PPA), até 7,5% das entregas efectuadas anualmente, com o limite máximo de 39300$00 ((euro) 196,03) por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, desde que, excepto em caso de morte do subscritor, não haja lugar a reembolso no prazo mínimo de seis meses a contar da data dessas entregas.
+2 - Para efeitos de IRS, é dedutível à colecta, nos termos e condições previstos no artigo 78.º do respectivo Código, o valor aplicado em plano poupança-acções (PPA), até 7,5% das entregas efectuadas anualmente, com o limite máximo de (euro) 199,95 por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens, desde que, excepto em caso de morte do subscritor, não haja lugar a reembolso no prazo mínimo de seis meses a contar da data dessas entregas.
 
 3 - A diferença, quando positiva, entre o valor devido aquando do encerramento dos PPA e as importâncias entregues pelo subscritor está sujeita a IRS de acordo com as regras aplicáveis aos rendimentos da categoria E deste imposto, mas com observância, com as necessárias adaptações, das regras previstas no n.º 3 do artigo 5.º do respectivo Código, designadamente quanto ao montante a tributar por retenção na fonte e à taxa de tributação.
 
@@ -13,6 +13,8 @@
 6 - Os FPA estão isentos de imposto sobre sucessões e doações por avença.
 
 7 - No caso de incumprimento das condições estabelecidas para subscrição dos PPA, são acrescidas, consoante os casos, ao rendimento ou à colecta do IRS do ano em que seja reconhecido esse incumprimento, as importâncias deduzidas para efeitos deste imposto, majoradas em 10% por cada ano, ou fracção, decorrido desde aquele em que foi exercido o direito à dedução, aplicando-se a taxa de tributação de 20% à diferença, quando positiva, entre o valor devido aquando do encerramento do PPA e as importâncias entregues pelo subscritor.
+
+> Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 1.º do/a Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03, em vigor a partir de 2001-07-08
 
