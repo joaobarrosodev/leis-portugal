@@ -34,6 +34,14 @@ n) No reporte, ao primeiro alienante;
 
 o) Nos seguros, ao tomador, e, na actividade de mediação, ao mediador;
 
-p) Em quaisquer outros actos, contratos e operações, ao requerente, ao requisitante, ao primeiro signatário, ao beneficiário ou ao destinatário dos mesmos.
+p) Na constituição de uma sociedade de capitais, à sociedade de constituir;
+
+q) No aumento de capital de uma sociedade de capitais, à sociedade cujo capital é aumentado;
+
+r) Na transferência de sede estatutária ou de direcção efectiva de uma sociedade de capitais, à sociedade cuja sede ou direcção efectiva é transferida;
+
+s) Em quaisquer outros actos, contratos e operações, ao requerente, ao requisitante, ao primeiro signatário, ao beneficiário ou ao destinatário dos mesmos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 322-B/2001 - Diário da República n.º 288/2001, 1º Suplemento, Série I-A de 2001-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-b-2001-330633), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
