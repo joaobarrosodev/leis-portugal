@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Seixo do Coa, município do Sabugal, com uma área de 1860 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Seixo do Côa, município do Sabugal, com uma área de 1844,6875 ha.
+
+> Alterado pelo/a [Portaria n.º 135/95](https://diariodarepublica.pt/dr/detalhe/portaria/135-1995-198929), publicado em 1995-02-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação Desportiva de Caça e Pesca do Seixo do Coa (registo no Instituto Florestal n.º 2.1144.92), com sede em Seixo do Coa, Sabugal, a zona de caça associativa do Seixo do Coa (processo n.º 1670 do Instituto Florestal).
 
