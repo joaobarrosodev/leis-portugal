@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 152/97
+
+Transpõe para o direito interno a Directiva n.º 91/271/CEE, do Conselho, de 21 de Maio de 1991, relativamente ao
+
+- Identificador: `pt:dre:365343:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1997-75044039)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1997/decreto-lei-152-97.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1997-06-19 | Decreto-Lei n.º 152/97 |
