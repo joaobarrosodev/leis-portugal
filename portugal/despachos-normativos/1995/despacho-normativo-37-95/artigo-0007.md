@@ -38,7 +38,7 @@ c) Escola Superior de Tecnologia, Gestão, Arte e Design das Caldas da Rainha;
 
 d) Escola Superior da Tecnologia do Mar de Peniche;
 
-e) Outras que eventualmente venham a ser criadas.
+e) Outras que eventualmente venham a ser criadas ou integradas.
 
 7 - O IPL integra ainda as seguintes unidades orgânicas:
 
@@ -83,3 +83,5 @@ d) A Repartição de Serviços Técnicos, com as Secções de Obras, Manutençã
 13 - Os Serviços Académicos constituem uma divisão à qual incumbe a actividade relacionada com processos individuais de alunos, propinas, matrículas e outros respeitantes a alunos.
 
 13.1 - Os Serviços Académicos devem ter uma estrutura descentralizada, em termos a definir pelo conselho geral.
+
+> Alterado pelo/a [Despacho Normativo n.º 41/2001](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-2001-584408), publicado em 2001-10-20.

@@ -198,4 +198,6 @@
 
 [Artigo 74.º — Eleição dos órgãos das escolas](artigo-0074.md)
 
+[Artigo 74.º-A — Revisão dos estatutos das escolas integradas](artigo-0074-a.md)
+
 [Artigo 75.º — Entrada em vigor](artigo-0075.md)
