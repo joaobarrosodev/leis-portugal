@@ -35,3 +35,5 @@ Assim:
 Ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da Madeira;
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 28/84, de 14 de Agosto, e nos termos das alíneas a) e c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Declaração - Diário da República n.º 300/1990, Suplemento n.º 5, Série I de 1990-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-247073), em vigor a partir de 1990-12-31

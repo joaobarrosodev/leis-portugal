@@ -165,3 +165,5 @@
 [Artigo 59.º — Revogação](artigo-0059.md)
 
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
+
+[Assinatura](assinatura.md)

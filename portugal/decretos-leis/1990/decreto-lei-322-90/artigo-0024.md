@@ -4,4 +4,6 @@
 
 2 - No caso de o beneficiário se encontrar a receber uma pensão limitada, o cálculo da pensão de sobrevivência é feito em função do montante a que o beneficiário teria direito, se não existisse limitação.
 
-3 - Nas situações em que os beneficiários, à data da morte, não perfizerem 60 meses com contribuições, a pensão é calculada com base na fórmula R/60, sendo R o total das remunerações registadas em que se verificou incidência contributiva.
+3 - Nas situações em que os beneficiários, à data da morte, não perfizerem 60 meses com contribuições, a pensão é calculada com base na fórmula R/60, sendo R o total das remunerações registadas no período em que se verificou incidência contributiva.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 300/1990, Suplemento n.º 5, Série I de 1990-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-247073), em vigor a partir de 1990-12-31
