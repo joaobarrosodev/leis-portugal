@@ -1,5 +1,5 @@
-###### Artigo 183.º — Dispensa de concurso
+###### Artigo 183.º — Obrigatoriedade de concurso público
 
-1 - Os contratos devem ser sempre precedidos de concurso público, o qual só pode ser dispensado por proposta devidamente fundamentada do órgão competente, que mereça a concordância expressa, consoante os casos, do órgão superior da hierarquia ou do órgão de tutela.
+Com ressalva do disposto nas normas que regulam a realização de despesas públicas ou em legislação especial, os contratos administrativos devem ser precedidos de concurso público.
 
-2 - Sem prejuízo do número anterior, a realização ou dispensa do concurso público ou limitado, bem como o ajuste directo, dependem da observância das normas que regulam a realização de despesas públicas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05

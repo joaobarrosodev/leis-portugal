@@ -32,6 +32,8 @@
 
 [Artigo 6.º — Princípios da justiça e da imparcialidade](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Princípio da boa fé](anexo/artigo-0006-a.md)
+
 [Artigo 7.º — Princípio da colaboração da Administração com os particulares](anexo/artigo-0007.md)
 
 [Artigo 8.º — Princípio da participação](anexo/artigo-0008.md)
@@ -72,7 +74,7 @@
 
 [Artigo 22.º — Quórum](anexo/artigo-0022.md)
 
-[Artigo 23.º — Obrigatoriedade de voto](anexo/artigo-0023.md)
+[Artigo 23.º — Proibição da abstenção](anexo/artigo-0023.md)
 
 [Artigo 24.º — Formas de votação](anexo/artigo-0024.md)
 
@@ -320,7 +322,7 @@
 
 [Artigo 122.º — Forma dos actos](anexo/artigo-0122.md)
 
-[Artigo 123.º — Objecto](anexo/artigo-0123.md)
+[Artigo 123.º — Menções obrigatórias](anexo/artigo-0123.md)
 
 [Artigo 124.º — Dever de fundamentação](anexo/artigo-0124.md)
 
@@ -460,7 +462,7 @@
 
 [Artigo 182.º — Escolha do co-contratante](anexo/artigo-0182.md)
 
-[Artigo 183.º — Dispensa de concurso](anexo/artigo-0183.md)
+[Artigo 183.º — Obrigatoriedade de concurso público](anexo/artigo-0183.md)
 
 [Artigo 184.º — Forma dos contratos](anexo/artigo-0184.md)
 
@@ -471,3 +473,5 @@
 [Artigo 187.º — Execução forçada das prestações](anexo/artigo-0187.md)
 
 [Artigo 188.º — Cláusula compromissória](anexo/artigo-0188.md)
+
+[Artigo 189.º — Legislação subsidiária](anexo/artigo-0189.md)

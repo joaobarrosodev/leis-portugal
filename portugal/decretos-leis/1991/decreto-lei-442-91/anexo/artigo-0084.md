@@ -5,3 +5,7 @@
 2 - A decisão de ordenar ou alterar qualquer medida provisória deve ser fundamentada e fixar prazo para a sua validade.
 
 3 - A revogação das medidas provisórias também deve ser fundamentada.
+
+4 - O recurso hierárquico necessário das medidas provisórias não suspende a sua eficácia, salvo quando o órgão competente o determine.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05

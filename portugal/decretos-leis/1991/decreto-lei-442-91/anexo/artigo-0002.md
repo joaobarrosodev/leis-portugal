@@ -12,8 +12,12 @@ c) Os órgãos das autarquias locais e suas associações e federações.
 
 3 - O regime instituído pelo presente Código é ainda aplicável aos actos praticados por entidades concessionárias no exercício de poderes de autoridade.
 
-4 - Os princípios gerais da actividade administrativa definidos no presente Código são aplicáveis a toda a actuação da Administração, ainda que meramente técnica ou de gestão privada.
+4 - Os preceitos deste Código podem ser mandados aplicar por lei à actuação dos órgãos das instituições particulares de interesse público.
 
-5 - Os preceitos deste Código podem ser mandados aplicar por lei à actuação dos órgãos das instituições particulares de interesse público.
+5 - Os princípios gerais da actividade administrativa constantes do presente Código e as normas que concretizam preceitos constitucionais são aplicáveis a toda e qualquer actuação da Administração Pública, ainda que meramente técnica ou de gestão privada.
 
-6 - As disposições deste Código são ainda supletivamente aplicáveis a procedimentos especiais, desde que não envolvam diminuição das garantias dos particulares.
+6 - As disposições do presente Código relativas à organização e à actividade administrativas são aplicáveis a todas as actuações da Administração Pública no domínio da gestão pública.
+
+7 - No domínio da actividade de gestão pública, as restantes disposições do presente Código aplicam-se supletivamente aos procedimentos especiais, desde que não envolvam diminuição das garantias dos particulares.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05

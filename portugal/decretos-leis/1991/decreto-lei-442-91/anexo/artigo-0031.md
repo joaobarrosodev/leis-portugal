@@ -4,8 +4,12 @@
 
 2 - A suspensão cessa:
 
-a) Quando, dependendo a decisão da questão prejudical da formulação de pedido pelo interessado, o mesmo não o apresentar perante o órgão administrativo ou o tribunal competente dentro dos 30 dias seguintes à notificação da suspensão, ou quando o processo instaurado para conhecimento da questão prejudicial estiver parado, por culpa do interessado, por mais de 30 dias;
+a) Quando a decisão da questão prejudicial depender da apresentação de pedido pelo interessado e este o não apresentar perante o órgão administrativo ou o tribunal competente nos 30 dias seguintes à notificação da suspensão;
 
-b) Quando, por circunstâncias supervenientes, a falta de resolução imediata do assunto causar graves prejuízos.
+b) Quando o procedimento ou o processo instaurado para conhecimento da questão prejudicial estiver parado, por culpa do interessado, por mais de 30 dias;
+
+c) Quando, por circunstâncias supervenientes, a falta de resolução imediata do assunto causar graves prejuízos.
 
 3 - Se não for declarada a suspensão ou esta cessar, o órgão administrativo conhecerá das questões prejudiciais, mas a respectiva decisão não produzirá quaisquer efeitos fora do procedimento em que for proferida.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05

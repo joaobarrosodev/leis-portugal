@@ -4,7 +4,7 @@
 
 a) Que se limitem a interpretar actos anteriores;
 
-b) Que dêem execução a decisões dos tribunais, anulatórias de actos administrativos;
+b) Que dêem execução a decisões dos tribunais, anulatórias de actos administrativos, salvo tratando-se de actos renováveis;
 
 c) A que a lei atribua efeito retroactivo.
 
@@ -15,3 +15,5 @@ a) Quando a retroactividade seja favorável para os interessados e não lese dir
 b) Quando estejam em causa decisões revogatórias de actos administrativos tomadas por órgãos ou agentes que os praticaram, na sequência de reclamação ou recurso hierárquico;
 
 c) Quando a lei o permitir.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05

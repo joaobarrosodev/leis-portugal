@@ -11,3 +11,7 @@ b) Quando seja razoavelmente de prever que a diligência possa comprometer a exe
 a) Se os interessados já se tiverem pronunciado no procedimento sobre as questões que importem à decisão e sobre as provas produzidas;
 
 b) Se os elementos constantes do procedimento conduzirem a uma decisão favorável aos interessados.
+
+c) Quando o número de interessados a ouvir seja de tal forma elevado que a audiência se torne impraticável, devendo nesse caso proceder-se a consulta pública, quando possível, pela forma mais adequada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/96 - Diário da República n.º 26/1996, Série I-A de 1996-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), em vigor a partir de 1996-02-05
