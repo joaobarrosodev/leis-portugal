@@ -1,0 +1,5 @@
+###### Artigo 38.º — Segredo profissional
+
+1 - Os titulares dos órgãos do IFT bem como os funcionários, agentes e mandatários deste estão obrigados ao dever de sigilo, encontrando-se ainda sujeitos às regras de segredo profissional previstas nos artigos 78.º a 80.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo [Decreto-Lei n.º 298/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953), de 31 de Dezembro.
+
+2 - Independentemente da responsabilidade civil e criminal que resulte da violação do dever a que alude o artigo anterior, o infractor incorre em responsabilidade disciplinar, que poderá originar, conforme a gravidade da falta, a destituição ou rescisão do respectivo contrato de trabalho, conforme seja cometida por um membro dos órgãos do IFT ou por elemento do seu pessoal, permitindo ainda ao conselho de administração, quando praticada por pessoa ou entidade vinculada ao IFT por contrato de prestação de serviços, suspender imediatamente esse contrato.
