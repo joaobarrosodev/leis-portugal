@@ -10,6 +10,8 @@ c) Actuar como mandatários dos armadores ou transportadores marítimos, podendo
 
 d) Em geral, prestar protecção, apoio e assistência aos armadores ou transportadores marítimos de que sejam representantes, competindo-lhes a defesa dos interesses dos navios que lhes estejam consignados, cabendo-lhes facultar, em particular aos respectivos capitães, todas as informações da sua especialidade, bem como, directa ou indirectamente, proporcionar-lhes os serviços que por eles sejam solicitados.
 
-2 - As actividades referidas no número anterior podem ser exercidas directamente pelos armadores ou transportadores marítimos em relação aos navios por si explorados.
+2 - Para efeitos do presente diploma, entende-se que todas as referências a armadores ou transportadores marítimos abrangem também os fretadores e ainda os proprietários de navios que os não explorem directamente.
 
-3 - Para os efeitos deste diploma, entende-se que todas as referências a armadores ou transportadores marítimos abrangem também os fretadores ou afretadores e ainda os proprietários de navios que os não explorem directamente.
+3 - As actividades referidas no n.º 1 podem ser exercidas directamente pelos armadores inscritos na Direcção-Geral da Navegação e dos Transportes marítimos no porto onde está instalada a sua sede social e em relação aos navios por si explorados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/91 - Diário da República n.º 85/1991, Série I-A de 1991-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1991-615858), em vigor a partir de 1991-04-17

@@ -1,5 +1,7 @@
 ###### Artigo 10.º
 
-1 - O agente de navegação responde solidariamente com o armador perante a autoridade portuária por tarifas e demais encargos inerentes ao navio e, bem assim, por danos em infra-estruturas e equipamentos causados pelo navio.
+1 - O agente de navegação responde, perante a autoridade portuária, por tarifas e demais encargos relativamente a serviços prestados ao navio.
 
-2 - O agente de navegação tem direito de regresso contra o armador do navio.
+2 - Aos danos produzidos pelo navio em infra-estruturas e equipamentos é aplicável a legislação nacional, designadamente a que introduz em direito interno a legislação internacional sobre a matéria.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/91 - Diário da República n.º 85/1991, Série I-A de 1991-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1991-615858), em vigor a partir de 1991-04-17

@@ -8,8 +8,10 @@ b) Certidões de registo comercial comprovando não estarem os administradores o
 
 c) Declaração certificando experiência profissional da actividade exercida pelo responsável técnico ou formação profissional adequada.
 
-2 - A Direcção-Geral da Marinha de Comércio deve pronunciar-se no prazo de 30 dias a contar da data da recepção do requerimento.
+2 - A Direcção-Geral da Navegação e dos Transportes Marítimos deve pronunciar-se no prazo de 30 dias a contar da data da recepção do requerimento.
 
-3 - Quando o pedido for formulado em nome de sociedade a constituir, os documentos referidos no número anterior podem ser apresentados posteriormente, caso em que a inscrição fica condicionada a essa apresentação, devendo a Direcção-Geral da Marinha de Comércio comunicar ao requerente a aceitação provisória do processo, indicando os documentos em falta.
+3 - Quando o pedido for formulado em nome de sociedade a constituir, os documentos referidos no n.º 1 podem ser apresentados posteriormente, caso em que a inscrição fica condicionada a essa apresentação, devendo a Direcção-Geral da Navegação e dos Transportes marítimos comunicar ao requerente a aceitação provisória do processo, indicando os documentos em falta.
 
 4 - Para efeitos de apreciação pela Direcção-Geral da Marinha de Comércio dos processos de autorização para o acesso à actividade, e sempre que tal se justifique, serão ouvidas as associações de agentes de navegação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/91 - Diário da República n.º 85/1991, Série I-A de 1991-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1991-615858), em vigor a partir de 1991-04-17

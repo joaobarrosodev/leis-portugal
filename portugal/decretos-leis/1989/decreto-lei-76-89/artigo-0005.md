@@ -1,6 +1,6 @@
 ###### Artigo 5.º
 
-1 - A inscrição na Direcção-Geral da Marinha de Comércio é cancelada:
+1 - A inscrição na Direcção-Geral da Navegação e dos Transportes Marítimos é cancelada:
 
 a) Quando se extinga, por qualquer causa, a sociedade titular;
 
@@ -11,3 +11,5 @@ c) Quando a sociedade for condenada por actos de concorrência desleal;
 d) Quando a sociedade deixe de reunir os requisitos exigidos no artigo 3.º e não regularize a situação no prazo de seis meses.
 
 2 - Os processos de cancelamento devem ser instaurados oficiosamente, sendo obrigatória a audição do agente de navegação visado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 148/91 - Diário da República n.º 85/1991, Série I-A de 1991-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1991-615858), em vigor a partir de 1991-04-17

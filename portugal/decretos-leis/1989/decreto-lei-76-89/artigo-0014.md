@@ -2,4 +2,6 @@
 
 1 - Compete às autoridades portuárias fiscalizar o cumprimento das disposições legais e regulamentares que disciplinem a actividade de agente de navegação, sem prejuízo das competências cometidas a outros órgãos da Administração Pública.
 
-2 - A concessão das licenças previstas no artigo 5.º, bem como o cancelamento das mesmas, devem ser comunicados à Direcção-Geral da Marinha de Comércio pelas autoridades portuárias.
+2 - A concessão das licenças previstas no artigo 6.º, bem como o cancelamento das mesmas, devem ser comunicadas à Direcção-Geral da Navegação e dos Transportes Marítimos pelas autoridades portuárias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/91 - Diário da República n.º 85/1991, Série I-A de 1991-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1991-615858), em vigor a partir de 1991-04-17
