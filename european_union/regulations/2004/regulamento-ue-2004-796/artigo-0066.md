@@ -1,0 +1,15 @@
+###### Artigo 66º — Aplicação de reduções em caso de negligência
+
+1. Sem prejuízo do artigo 71.º, sempre que um incumprimento determinado resulte de negligência do agricultor, será aplicada uma redução ao montante global dos pagamentos directos, conforme definidos na alínea d) do artigo 2.º do Regulamento (CE) n.º 1782/2003, concedidos ou a conceder ao agricultor em questão na sequência dos pedidos de ajudas que tenha apresentado ou que apresentará no decurso do ano civil da verificação. Essa redução será, como regra, de 3 % desse montante global.
+
+No entanto, o organismo pagador pode, com base na avaliação apresentada pela autoridade de controlo competente no relatório do controlo em conformidade com o n.º 1, alínea c), do artigo 48.º, decidir quer reduzir essa percentagem para 1 % quer aumentá-la para 5 % desse montante global ou, nos casos referidos no n.º 1, segundo parágrafo da alínea c), do artigo 48.º do presente regulamento, não impor quaisquer reduções.
+
+2. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a vários actos ou normas do mesmo domínio abrangido pela condicionalidade, esses casos serão, para efeitos da fixação da redução em conformidade com o n.º 1, considerados como um incumprimento.
+
+3. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a diferentes domínios abrangidos pela condicionalidade, o processo de fixação da redução estabelecido no n.º 1 será aplicado individualmente a cada incumprimento. As percentagens de reduções resultantes serão adicionadas. A redução máxima não excederá, porém, 5 % do montante global referido no n.º 1.
+
+4. Sem prejuízo dos casos de incumprimento deliberado em conformidade com o artigo 67.º, quando tiverem sido determinados incumprimentos reiterados, a percentagem fixada em conformidade com o n.º 1 no que diz respeito ao primeiro incumprimento será, em relação à primeira reiteração, multiplicada por três. Para esse efeito, o organismo pagador determinará, no caso de essa percentagem ter sido fixada em conformidade com o n.º 2, qual a percentagem que teria sido aplicada ao primeiro incumprimento do requisito ou norma em questão.
+
+Caso se verifiquem subsequentemente reiterações, o resultado da redução calculada para a reiteração precedente será, em cada uma das vezes, multiplicado por três. A redução máxima não excederá, porém, 15 % do montante global referido no n.º 1.
+
+Quando for atingido o valor máximo de 15 %, a autoridade competente informará o agricultor em causa de que, se o mesmo incumprimento for determinado novamente, se considerará que o agricultor agiu deliberadamente, na acepção do artigo 67.º. Se for subsequentemente detectado um novo incumprimento, a percentagem de redução a aplicar será determinada pelo produto por três do resultado do produto anterior, se for caso disso, antes da aplicação da limitação a 15 % prevista na última frase do segundo parágrafo.

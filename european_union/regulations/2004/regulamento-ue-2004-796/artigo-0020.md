@@ -1,0 +1,3 @@
+###### Artigo 20º — Derrogações da data-limite de apresentação dos pedidos de ajudas, dos documentos comprovativos dos contratos e das declarações
+
+Em derrogação do n.º 1 do artigo 5.º do Regulamento (CEE, Euratom) n.º 1182/71 do Conselho [([^17])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr17-L_2004141PT.01001801-E0017), quando a última data para a apresentação de um pedido de ajuda ou de qualquer documento comprovativo, contrato ou declaração no âmbito do presente título coincida com um feriado, um sábado ou um domingo, esta deve ser entendida como o primeiro dia útil seguinte.

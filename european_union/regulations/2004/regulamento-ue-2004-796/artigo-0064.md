@@ -1,0 +1,5 @@
+###### Artigo 64º — Prémio aos produtos lácteos e pagamentos complementares
+
+No que diz respeito às verificações efectuadas relativamente aos pedidos de ajudas relativos ao prémio aos produtos lácteos e aos pagamentos complementares, são aplicáveis o artigo 50.º, o n.º 1 do artigo 51.º e o artigo 53.º, entendendo-se por «superfície» a «quantidade de referência individual» e por «superfície determinada» a «quantidade de referência individual determinada».
+
+Se, nos casos referidos no artigo 30.º do Regulamento (CE) n.º 2237/2003, a pessoa em causa não retomar a produção até à data-limite de apresentação do pedido, considerar-se-á que a quantidade de referência individual determinada é igual a zero. Nesse caso, o pedido de ajudas da pessoa em causa no ano em questão será recusado. Aos pagamentos de ajudas, a título de qualquer dos regimes de ajudas estabelecidos nos títulos III e IV do Regulamento (CE) n.º 1782/2003, a que a pessoa teria direito no âmbito dos pedidos que apresentar no ano civil subsequente ao ano civil da verificação será deduzido um montante igual ao correspondente ao pedido recusado.

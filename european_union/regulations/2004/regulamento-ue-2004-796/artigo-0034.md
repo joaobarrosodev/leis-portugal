@@ -1,0 +1,7 @@
+###### Artigo 34º — Calendário dos controlos in loco
+
+1. Relativamente aos regimes de ajudas diferentes dos previstos no n.º 6 do artigo 123.º e no artigo 130.º do Regulamento (CE) n.º 1782/2003, 60 %, pelo menos, do número mínimo de controlos *in loco* previsto no n.º 2, última frase da alínea b), do artigo 26.º do presente regulamento devem ser realizados ao longo de todo o período de retenção respeitante ao regime de ajudas em causa. Os controlos *in loco* correspondentes à percentagem remanescente devem ser realizados ao longo de todo o período de retenção respeitante a, pelo menos, um daqueles regimes de ajudas.
+
+No entanto, se um Estado-Membro recorrer às possibilidades previstas no artigo 68.º do Regulamento (CE) n.º 1782/2003, o número mínimo de controlos *in loco* previsto no n.º 2, última frase da alínea b), do artigo 26.º do presente regulamento será integralmente realizado durante o período de retenção respeitante ao regime de ajudas em causa.
+
+2. Serão realizados durante o período de retenção, pelo menos, 50 % do número mínimo de controlos *in loco* previsto no n.º 2, alínea c), do artigo 26.º. No entanto, o número mínimo de controlos *in loco* será integralmente realizado durante o período de retenção nos Estados-Membros em que não esteja inteiramente estabelecido e aplicado o sistema previsto no Regulamento (CE) n.º 21/2004 no que respeita aos ovinos e caprinos, nomeadamente em relação à identificação dos animais e à correcta manutenção dos registos.

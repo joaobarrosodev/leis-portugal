@@ -1,0 +1,5 @@
+###### Artigo 54º — Reduções e exclusões relativas aos pedidos de ajudas às sementes
+
+1. Se se concluir que as sementes objecto de um pedido de ajudas não foram efectivamente comercializadas – na acepção da alínea b), subalínea iii), do artigo 31.º – para sementeira pelo agricultor, a ajuda a pagar para a espécie em causa, após aplicação de eventuais reduções em conformidade com o artigo 52.º, será diminuída de 50 % se a quantidade não comercializada exceder em mais de 2 %, mas não em mais de 5 %, a quantidade abrangida pelo pedido de ajudas. Se a quantidade não comercializada exceder 5 %, não será concedida qualquer ajuda às sementes para a campanha de comercialização em causa.
+
+2. Se se verificar que foi pedida uma ajuda para sementes não certificadas oficialmente ou sementes não colhidas no território do Estado-Membro em causa durante o ano civil em que é iniciada a campanha de comercialização em relação à qual foi fixada essa ajuda, não será concedida qualquer ajuda a título da campanha de comercialização em causa e da campanha seguinte.

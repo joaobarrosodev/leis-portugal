@@ -1,0 +1,337 @@
+# Regulamento (CE) n.° 796/2004 da Comissão, de 21 de Abril de 2004
+
+[preambulo](preambulo.md)
+
+## PARTE I
+
+### ÂMBITO DE APLICAÇÃO E DISPOSIÇÕES GERAIS
+
+[Artigo 1º — Âmbito de aplicação](artigo-0001.md)
+
+[Artigo 2º — Definições](artigo-0002.md)
+
+[Artigo 3º — Manutenção das terras ocupadas por pastagens permanentes à escala do Estado-Membro](artigo-0003.md)
+
+[Artigo 4º — Manutenção das terras ocupadas por pastagens permanentes à escala do agricultor](artigo-0004.md)
+
+## PARTE II
+
+### O SISTEMA INTEGRADO DE GESTÃO E DE CONTROLO
+
+## TÍTULO I
+
+### GENERALIDADES
+
+[Artigo 5º — Identificação dos agricultores](artigo-0005.md)
+
+[Artigo 6º — Identificação das parcelas agrícolas](artigo-0006.md)
+
+[Artigo 7º — Identificação e registo dos direitos ao pagamento](artigo-0007.md)
+
+[Artigo 8º — Princípios gerais relativos às parcelas agrícolas](artigo-0008.md)
+
+[Artigo 9º — Sistema de controlo da condicionalidade](artigo-0009.md)
+
+[Artigo 10º — Pagamento das ajudas](artigo-0010.md)
+
+## TÍTULO II
+
+### PEDIDOS DE AJUDAS
+
+## CAPÍTULO I
+
+### O PEDIDO ÚNICO
+
+[Artigo 11º — Data de apresentação do pedido único](artigo-0011.md)
+
+[Artigo 12º — Conteúdo do pedido único](artigo-0012.md)
+
+[Artigo 13º — Requisitos especificamente aplicáveis ao pedido único](artigo-0013.md)
+
+[Artigo 14º — Regras gerais aplicáveis ao pedido único e declarações relativas a utilizações específicas das superfícies](artigo-0014.md)
+
+[Artigo 15º — Alterações aos pedidos únicos](artigo-0015.md)
+
+## CAPÍTULO II
+
+### PEDIDOS DE AJUDAS «ANIMAIS»
+
+[Artigo 16º — Requisitos relativos aos pedidos de ajudas «animais»](artigo-0016.md)
+
+## CAPÍTULO III
+
+### PEDIDO DE AJUDAS A TÍTULO DO PRÉMIO AOS PRODUTOS LÁCTEOS E DOS PAGAMENTOS COMPLEMENTARES
+
+[Artigo 17º — Requisitos relativos aos pedidos de ajudas a título do prémio aos produtos lácteos e dos pagamentos complementares](artigo-0017.md)
+
+## CAPÍTULO IV
+
+### DISPOSIÇÕES COMUNS
+
+[Artigo 18º — Simplificação de procedimentos](artigo-0018.md)
+
+[Artigo 19º — Correcção de erros manifestos](artigo-0019.md)
+
+[Artigo 20º — Derrogações da data-limite de apresentação dos pedidos de ajudas, dos documentos comprovativos dos contratos e das declarações](artigo-0020.md)
+
+[Artigo 21º — Apresentação tardia](artigo-0021.md)
+
+[Artigo 22º — Retirada de pedidos de ajudas](artigo-0022.md)
+
+## TÍTULO III
+
+### CONTROLOS
+
+## CAPÍTULO I
+
+### DISPOSIÇÕES COMUNS
+
+[Artigo 23º — Princípios gerais](artigo-0023.md)
+
+## CAPÍTULO II
+
+### CONTROLOS RELATIVOS AOS CRITÉRIOS DE ELEGIBILIDADE
+
+## Secção I
+
+### Controlos administrativos
+
+[Artigo 24º — Controlos cruzados](artigo-0024.md)
+
+## Secção II
+
+### Controlos in loco
+
+## Subsecção I
+
+### Disposições comuns
+
+[Artigo 25º — Princípios gerais](artigo-0025.md)
+
+[Artigo 26º — Taxa de controlo](artigo-0026.md)
+
+[Artigo 27º — Selecção da amostra de controlo](artigo-0027.md)
+
+[Artigo 28º — Relatórios dos controlos](artigo-0028.md)
+
+## Subsecção II
+
+### Controlos in loco dos pedidos únicos relativos aos regimes de ajudas «superfícies»
+
+[Artigo 29º — Elementos dos controlos in loco](artigo-0029.md)
+
+[Artigo 30º — Determinação das superfícies](artigo-0030.md)
+
+[Artigo 31º — Elementos dos controlos in loco relativos aos pedidos de ajudas às sementes](artigo-0031.md)
+
+[Artigo 32º — Teledetecção](artigo-0032.md)
+
+[Artigo 33º — Verificação do teor de tetra-hidrocanabinol do cânhamo](artigo-0033.md)
+
+## Subsecção III
+
+### Controlos in loco relativos aos pedidos de ajudas «animais»
+
+[Artigo 34º — Calendário dos controlos in loco](artigo-0034.md)
+
+[Artigo 35º — Elementos dos controlos in loco](artigo-0035.md)
+
+[Artigo 36º — Medidas de controlo no que respeita aos controlos in loco em matadouros](artigo-0036.md)
+
+[Artigo 37º — Medidas de controlo no que respeita ao prémio concedido após exportação](artigo-0037.md)
+
+[Artigo 38º — Disposições especiais relativas aos pagamentos complementares](artigo-0038.md)
+
+[Artigo 39º — Disposições especiais relativas aos relatórios dos controlos](artigo-0039.md)
+
+## Subsecção IV
+
+### Controlos in loco relativamente aos pedidos de ajudas a título do prémio aos produtos lácteos e dos pagamentos complementares
+
+[Artigo 40º — Controlos in loco relativamente aos pedidos de ajudas a título do prémio aos produtos lácteos e dos pagamentos complementares](artigo-0040.md)
+
+## CAPÍTULO III
+
+### CONTROLOS RELATIVOS À CONDICIONALIDADE
+
+## Secção I
+
+### Disposições comuns
+
+[Artigo 41º — Princípios gerais e definições](artigo-0041.md)
+
+[Artigo 42º — Autoridade de controlo competente](artigo-0042.md)
+
+## Secção II
+
+### Controlos administrativos
+
+[Artigo 43º — Controlos administrativos](artigo-0043.md)
+
+## Secção iii
+
+### Controlos in loco
+
+[Artigo 44º — Taxa mínima de controlo](artigo-0044.md)
+
+[Artigo 45º — Selecção da amostra de controlo](artigo-0045.md)
+
+[Artigo 46º — Determinação do cumprimento dos requisitos e normas](artigo-0046.md)
+
+[Artigo 47º — Elementos dos controlos in loco](artigo-0047.md)
+
+[Artigo 48º — Relatórios dos controlos](artigo-0048.md)
+
+## TÍTULO IV
+
+[BASE PARA O CÁLCULO DAS AJUDAS, REDUÇÕES E EXCLUSÕES](base-para-o-calculo-das-ajudas-reducoes-e-exclusoes.md)
+
+## CAPÍTULO I
+
+### VERIFICAÇÕES RELATIVAS AOS CRITÉRIOS DE ELEGIBILIDADE
+
+## Secção I
+
+### Regime de pagamento único e outros regimes de ajudas «superfícies»
+
+[Artigo 49º — Princípios gerais](artigo-0049.md)
+
+[Artigo 50º — Base de cálculo no que diz respeito às superfícies declaradas](artigo-0050.md)
+
+[Artigo 51º — Reduções e exclusões nos casos de sobredeclaração](artigo-0051.md)
+
+[Artigo 52º — Reduções relativamente aos pedidos de ajudas à batata para fécula e às sementes](artigo-0052.md)
+
+[Artigo 53º — Sobredeclaração deliberada](artigo-0053.md)
+
+[Artigo 54º — Reduções e exclusões relativas aos pedidos de ajudas às sementes](artigo-0054.md)
+
+[Artigo 55º — Cálculo da superfície forrageira com vista aos prémios referidos no artigo 131.º do Regulamento (CE) n.º 1782/2003](artigo-0055.md)
+
+[Artigo 56º — Cálculo da superfície forrageira com vista ao pagamento por extensificação em conformidade com o artigo 132.º do Regulamento (CE) n.º 1782/2003](artigo-0056.md)
+
+## Secção II
+
+### Prémios «animais»
+
+[Artigo 57º — Base de cálculo](artigo-0057.md)
+
+[Artigo 58º — Substituição](artigo-0058.md)
+
+[Artigo 59º — Reduções e exclusões no que respeita aos bovinos objecto de pedidos de ajudas](artigo-0059.md)
+
+[Artigo 60º — Reduções e exclusões no que respeita aos ovinos ou caprinos objecto de pedidos de ajudas](artigo-0060.md)
+
+[Artigo 61º — Circunstâncias naturais](artigo-0061.md)
+
+[Artigo 62º — Declarações e certificados falsos emitidos por matadouros](artigo-0062.md)
+
+[Artigo 63º — Verificações relativas aos pagamentos complementares](artigo-0063.md)
+
+## Secção III
+
+### Prémio aos produtos lácteos e pagamentos complementares
+
+[Artigo 64º — Prémio aos produtos lácteos e pagamentos complementares](artigo-0064.md)
+
+## CAPÍTULO II
+
+### VERIFICAÇÕES RELATIVAS À CONDICIONALIDADE
+
+[Artigo 65º — Princípios gerais e definições](artigo-0065.md)
+
+[Artigo 66º — Aplicação de reduções em caso de negligência](artigo-0066.md)
+
+[Artigo 67º — Aplicação de reduções e exclusões em casos de incumprimento deliberado](artigo-0067.md)
+
+## CAPÍTULO III
+
+### DISPOSIÇÕES COMUNS
+
+[Artigo 68º — Excepções à aplicação de reduções e exclusões](artigo-0068.md)
+
+[Artigo 69º — Alterações e ajustamentos de inscrições na base de dados informatizada referente aos bovinos](artigo-0069.md)
+
+## TÍTULO V
+
+### DISPOSIÇÕES GERAIS
+
+[Artigo 70º — Pagamentos mínimos](artigo-0070.md)
+
+[Artigo 71º — Cumulação de reduções](artigo-0071.md)
+
+[Artigo 72º — Força maior e circunstâncias excepcionais](artigo-0072.md)
+
+[Artigo 73º — Recuperação de pagamentos indevidos](artigo-0073.md)
+
+[Artigo 74º — Cedência de explorações](artigo-0074.md)
+
+[Artigo 75º — Medidas adicionais e assistência mútua entre Estados-Membros](artigo-0075.md)
+
+[Artigo 76º — Comunicações](artigo-0076.md)
+
+## PARTE III
+
+### MODULAÇÃO
+
+[Artigo 77º — Base de cálculo da redução](artigo-0077.md)
+
+[Artigo 78º — Chave de repartição](artigo-0078.md)
+
+[Artigo 79º — Montante suplementar de ajuda](artigo-0079.md)
+
+## PARTE IV
+
+### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+
+[Artigo 80º — Revogações](artigo-0080.md)
+
+[Artigo 81.º — Entrada em vigor](artigo-0081.md)
+
+## Notas
+
+> [(^1^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc1-L_2004141PT.01001801-E0001) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 ([JO L 5 de 9.1.2004, p. 8](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC)).
+
+> [(^2^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc2-L_2004141PT.01001801-E0002) [JO L 327 de 12.12.2001, p. 11](http://publications.europa.eu/resource/oj/JOL_2001_327_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2004 ([JO L 17 de 24.1.2004, p. 7](http://publications.europa.eu/resource/oj/JOL_2004_017_R_TOC)).
+
+> [(^3^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc3-L_2004141PT.01001801-E0003) [JO L 204 de 11.8.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_204_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia – Anexo II: Lista referida no artigo 20.º do Acto de Adesão – 6. Agricultura – B. Legislação veterinária e fitossanitária – I. Legislação veterinária ([JO L 236 de 23.9.2003, p. 381](http://publications.europa.eu/resource/oj/JOL_2003_236_R_TOC)).
+
+> [(^4^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc4-L_2004141PT.01001801-E0004) [JO L 156 de 25.6.2003, p. 9](http://publications.europa.eu/resource/oj/JOL_2003_156_R_TOC).
+
+> [(^5^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc5-L_2004141PT.01001801-E0005) [JO L 160 de 26.6.1999, p. 103](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+
+> [(^6^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc6-L_2004141PT.01001801-E0006) [JO L 204 de 11.8.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_204_R_TOC).
+
+> [(^7^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc7-L_2004141PT.01001801-E0007) [JO L 355 de 5.12.1992, p. 32](http://publications.europa.eu/resource/oj/JOL_1992_355_R_TOC).
+
+> [(^8^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc8-L_2004141PT.01001801-E0008) [JO L 5 de 9.1.2004, p. 8](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC).
+
+> [(^9^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc9-L_2004141PT.01001801-E0009) [JO L 281 de 4.11.1999, p. 30](http://publications.europa.eu/resource/oj/JOL_1999_281_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1473/2003 ([JO L 211 de 21.8.2003, p. 12](http://publications.europa.eu/resource/oj/JOL_2003_211_R_TOC)).
+
+> [(^10^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc10-L_2004141PT.01001801-E0010) [JO L 341 de 22.12.2001, p. 105](http://publications.europa.eu/resource/oj/JOL_2001_341_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2307/2003 ([JO L 342 de 30.12.2003, p. 11](http://publications.europa.eu/resource/oj/JOL_2003_342_R_TOC)).
+
+> [(^11^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc11-L_2004141PT.01001801-E0011) [JO L 160 de 26.6.1999, p. 103](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+
+> [(^12^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc12-L_2004141PT.01001801-E0012) [JO L 160 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+
+> [(^13^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc13-L_2004141PT.01001801-E0013) [JO L 215 de 30.7.1992, p. 85](http://publications.europa.eu/resource/oj/JOL_1992_215_R_TOC).
+
+> [(^14^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc14-L_2004141PT.01001801-E0014) [JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+
+> [(^15^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc15-L_2004141PT.01001801-E0015) [JO L 112 de 3.5.1994, p. 2](http://publications.europa.eu/resource/oj/JOL_1994_112_R_TOC).
+
+> [(^16^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc16-L_2004141PT.01001801-E0016) [JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC).
+
+> [(^17^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc17-L_2004141PT.01001801-E0017) [JO L 124 de 8.6.1971, p. 1](http://publications.europa.eu/resource/oj/JOL_1971_124_R_TOC).
+
+> [(^18^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc18-L_2004141PT.01001801-E0018) [JO L 177 de 4.8.1972, p. 1](http://publications.europa.eu/resource/oj/JOL_1972_177_R_TOC).
+
+> [(^19^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc19-L_2004141PT.01001801-E0019) [JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1783/2003 ([JO L 270 de 21.10.2003, p. 70](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC)).
+
+> [(^20^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc20-L_2004141PT.01001801-E0020) [JO L 74 de 15.3.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_074_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 963/2003 ([JO L 138 de 5.6.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_138_R_TOC)).
+
+> [(^21^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc21-L_2004141PT.01001801-E0021) [JO L 312 de 23.12.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_312_R_TOC).
+
+> [(^22^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc22-L_2004141PT.01001801-E0022) [JO L 56 de 2.3.1988, p. 1](http://publications.europa.eu/resource/oj/JOL_1988_056_R_TOC).
+
+> [(^23^)](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntc23-L_2004141PT.01001801-E0023) [JO L 77 de 14.3.1998, p. 3](http://publications.europa.eu/resource/oj/JOL_1998_077_R_TOC).

@@ -1,0 +1,11 @@
+###### Artigo 15º — Alterações aos pedidos únicos
+
+1. Após a data-limite para a apresentação do pedido único, as parcelas agrícolas, eventualmente ligadas aos direitos ao pagamento correspondentes, que ainda não tenham sido declaradas no pedido único a título de nenhum dos regimes de ajudas «superfícies» podem ser acrescentadas ao pedido único, desde que sejam respeitados todos os requisitos previstos nos regimes de ajudas em causa.
+
+Nas mesmas condições, podem ser feitas alterações no que respeita à utilização ou ao regime, relativamente a parcelas agrícolas já declaradas no pedido único.
+
+Caso as alterações referidas no primeiro e segundo parágrafos tenham repercussões a nível de qualquer documento comprovativo ou contrato a apresentar, serão também autorizadas as alterações correspondentes nesses documentos ou contratos.
+
+2. Sem prejuízo das datas fixadas pela Finlândia ou pela Suécia para a apresentação do pedido único em conformidade com o n.º 2, primeiro parágrafo, do artigo 11.º, as alterações nos termos do n.º 1 do presente artigo serão comunicadas por escrito à autoridade competente até 31 de Maio – no caso da Finlândia e da Suécia, até 15 de Junho – do ano civil em causa.
+
+3. Sempre que a autoridade competente já tenha informado o agricultor da existência de irregularidades no pedido único ou lhe tenha dado conhecimento da sua intenção de realizar um controlo *in loco* e o controlo revelar irregularidades, não podem ser feitas alterações em conformidade com o n.º 1 relativamente às parcelas a que dizem respeito as irregularidades.

@@ -1,0 +1,19 @@
+###### Artigo 24º — Controlos cruzados
+
+1. Os controlos administrativos previstos no artigo 23.º do Regulamento (CE) n.º 1782/2003 devem permitir a detecção de irregularidades, nomeadamente a detecção automática através de meios informáticos, incluindo controlos cruzados:
+
+a) Dos direitos ao pagamento e parcelas declarados, respectivamente, a fim de evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil ou campanha de comercialização e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajudas «superfícies» referidos nos anexos I e V do Regulamento (CE) n.º 1782/2003;
+
+b) Dos direitos ao pagamento, para verificar a sua existência e a elegibilidade a título da ajuda;
+
+c) Das parcelas agrícolas declaradas no pedido único e das parcelas de referência constantes do sistema de identificação das parcelas agrícolas, para verificar que as superfícies em si são elegíveis, a título da ajuda;
+
+d) Dos direitos ao pagamento e da superfície determinada, a fim de verificar que os direitos estão ligados a igual número de hectares elegíveis, definidos respectivamente no n.º 2 do artigo 44.º e no n.º 2 do artigo 54.º do Regulamento (CE) n.º 1782/2003;
+
+e) Através da base de dados informatizada referente aos bovinos, para verificar a elegibilidade a título da ajuda e evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil;
+
+f) Quando devam ser apresentados documentos comprovativos, contratos ou declarações de multiplicação, e se for caso disso, das parcelas agrícolas declaradas no pedido único, por um lado, e dos documentos comprovativos, contratos ou declarações de multiplicação, por outro lado, a fim de verificar a elegibilidade da superfície em causa a título da ajuda;
+
+g) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância das condições previstas pelas directivas indicadas no n.º 1 do artigo 1.º do Regulamento (CEE) n.º 1674/72 do Conselho, de 2 de Agosto de 1972, que fixa as regras gerais da concessão e do financiamento da ajuda no sector das sementes [([^18])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr18-L_2004141PT.01001801-E0018);
+
+2. A indicação de irregularidades resultantes de controlos cruzados será seguida dos procedimentos administrativos adequados e, se for caso disso, de controlos *in loco*.

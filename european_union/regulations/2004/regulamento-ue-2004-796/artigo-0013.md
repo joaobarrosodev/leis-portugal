@@ -1,0 +1,39 @@
+###### Artigo 13º — Requisitos especificamente aplicáveis ao pedido único
+
+1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE [([^16])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr16-L_2004141PT.01001801-E0016), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
+
+Caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os referidos rótulos ou documentos devem ser apresentados até 30 de Junho.
+
+Os Estados-Membros podem determinar que os rótulos de sementes de cânhamo destinado à produção de fibras sejam devolvidos ao agricultor, após terem sido apresentados, caso devam ser também apresentados a outras autoridades nacionais.
+
+No caso de cânhamo destinado à produção de fibras, devem ser fornecidas para cada variedade semeada todas as informações necessárias para identificar as parcelas semeadas com cânhamo.
+
+Nesse caso, e no caso de o agricultor pretender produzir cânhamo em conformidade com o artigo 52.º do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir:
+
+a) Uma cópia do contrato ou compromisso referido nos artigos 52.º e 106.º daquele regulamento, excepto se o Estado-Membro tiver previsto a apresentação de uma cópia em data ulterior, que não poderá ser posterior a 15 de Setembro;
+
+b) No caso referido no artigo 52.º daquele regulamento, a indicação das quantidades de sementes utilizadas (kg por hectare);
+
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE, nomeadamente o seu artigo 12.º; contudo, caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho; caso os rótulos devam ser também apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados nos termos do presente número.
+
+2. Caso as terras retiradas da produção sejam utilizadas em conformidade com a alínea b) do artigo 55.º do Regulamento (CE) n.º 1782/2003 ou com o n.º 3, primeiro travessão, do artigo 107.º do mesmo regulamento, o pedido único deve incluir as provas necessárias, exigidas na regulamentação sectorial aplicável.
+
+3. Caso se refira ao prémio específico à qualidade para o trigo duro, previsto no capítulo 1 do título IV do Regulamento (CE) n.º 1782/2003, ou ao complemento ou ajuda especial para o trigo duro, previstos no artigo 105.º do mesmo regulamento, o pedido único deve incluir uma prova, nos termos da regulamentação a estabelecer pelo Estado-Membro, de que foi utilizada a quantidade mínima de sementes certificadas de trigo duro.
+
+4. Caso se refira ao pagamento específico para o arroz previsto no capítulo 3 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir a especificação da variedade de arroz semeada e a identificação das parcelas correspondentes.
+
+5. Caso se refira ao pagamento por superfície para os frutos de casca rija previsto no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir o número de árvores, a sua posição e o seu tipo.
+
+6. Caso se refira à ajuda às culturas energéticas prevista no capítulo 5 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma cópia do contrato celebrado entre o requerente e um primeiro transformador nos termos do artigo 35.º do Regulamento (CE) n.º 2237/2003.
+
+7. Caso se refira à ajuda à batata para fécula prevista no capítulo 6 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma cópia do contrato de cultura; os Estados-Membros podem, contudo, prever que a referida cópia possa ser apresentada até uma data ulterior, que não deverá ser posterior a 30 de Junho.
+
+8. Caso se refira à ajuda às sementes prevista no capítulo 9 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir:
+
+a) Uma cópia do contrato ou da declaração de multiplicação; contudo, os Estados-Membros podem prever que a referida cópia possa ser apresentada até uma data ulterior, que não deverá ser posterior a 15 de Setembro;
+
+b) A indicação das espécies semeadas em cada parcela;
+
+c) A indicação da quantidade de semente certificada produzida, expressa em quintais com uma casa decimal; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a 15 de Junho do ano seguinte ao da colheita;
+
+d) Uma cópia dos documentos comprovativos de que as quantidades de sementes referidas foram oficialmente certificadas; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a 31 de Maio do ano seguinte ao da colheita.
