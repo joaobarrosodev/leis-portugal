@@ -1,3 +1,0 @@
-#### SECÇÃO VIII — Servidões das pedreiras e minas
-
-Art. 26.º As servidões das pedreiras e minas são definidas nos termos da legislação específica em vigor (designadamente os Decretos-Leis n.os [88/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-1990-333161), [89/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-1990-333156) e [90/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1990-333160), todos de 16 de Março), incluindo, para as pedreiras, zonas de defesa conforme os casos previstos no artigo 13.º do [Decreto-Lei n.º 89/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-1990-333156), de 16 de Março.
