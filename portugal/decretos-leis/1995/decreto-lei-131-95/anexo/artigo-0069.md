@@ -6,31 +6,37 @@ a) O casamento, sua dissolução, declaração de inexistência ou nulidade, anu
 
 b) O estabelecimento da filiação;
 
-c) (Revogada.)
+c) O casamento dos pais, entre si, posterior ao registo de nascimento do filho;
 
-d) (Revogada.)
+d) A adopção plena e a revisão da respectiva sentença e a adopção restrita, sua conversão, revisão e revogação;
 
-e) O casamento dos pais, entre si, posterior ao registo de nascimento do filho;
+e) A regulação do exercício do poder paternal, sua cessação e a alteração que respeite à confiança do filho;
 
-f) A adopção plena e a revisão da respectiva sentença e a adopção restrita, sua conversão, revisão e revogação;
+f) A inibição e a suspensão do exercício do poder paternal, bem como as providências limitativas desse poder;
 
-g) A regulação do exercício do poder paternal, sua cessação e a alteração que respeite à confiança do filho;
+g) A interdição e a inabilitação definitivas, a tutela de menor ou interdito, a administração de bens de menor e a curadoria de inabilitado, a curadoria provisória ou definitiva de ausente e a incapacidade de menor casado para administrar os bens, sua modificação e extinção;
 
-h) A inibição e a suspensão do exercício do poder paternal, bem como as providências limitativas desse poder;
+h) A declaração de insolvência, o indeferimento do respectivo pedido e o encerramento do processo de insolvência;
 
-i) A interdição e a inabilitação definitivas, a tutela de menor ou interdito, a administração de bens de menor e a curadoria de inabilitado, a curadoria provisória ou definitiva de ausente e a incapacidade de menor casado para administrar os bens, sua modificação e extinção;
+i) A nomeação e cessação de funções do administrador judicial e do administrador judicial provisório da insolvência, a atribuição ao devedor da administração da massa insolvente, bem como a proibição da prática de certos actos sem o consentimento do administrador da insolvência e a cessação dessa administração;
 
-j) A alteração de nome;
+j) A inabilitação e a inibição do insolvente para o exercício do comércio e de determinados cargos;
 
-l) A conservação dos apelidos dos cônjuges que tenha lugar em caso de dissolução do casamento ou de novas núpcias;
+l) O início, cessação antecipada e decisão final do procedimento de exoneração do passivo restante e a revogação desta;
 
-m) O óbito e a morte presumida judicialmente declarada;
+m) A alteração de nome;
 
-n) Em geral, todos os factos jurídicos que modifiquem os elementos de identificação ou o estado civil do registado.
+n) A conservação dos apelidos dos cônjuges que tenha lugar em caso de dissolução do casamento ou de novas núpcias;
+
+o) O óbito e a morte presumida judicialmente declarada;
+
+p) Em geral, todos os factos jurídicos que modifiquem os elementos de identificação ou o estado civil do registado.
 
 2 - A perfilhação dependente de assentimento só é averbada quando este for prestado.
 
 3 - Os factos referidos na alínea h) do n.º 1 são averbados aos assentos de nascimento dos filhos.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 20-AS/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-as-2001-203233), em vigor a partir de 1995-09-15
 
