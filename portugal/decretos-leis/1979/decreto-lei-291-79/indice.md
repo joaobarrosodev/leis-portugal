@@ -170,7 +170,7 @@
 
 [Artigo 63.º — Reduções](anexo/artigo-0063.md)
 
-[Artigo 64.º — Embarcações de pesca local e costeira, de tráfego local e de navegação costeira - taxas](anexo/artigo-0064.md)
+[Artigo 64.º — Embarcações de pesca local e costeira, de tráfego local e de navegação costeira - Taxas](anexo/artigo-0064.md)
 
 [Artigo 65.º — Taxa de utilização de docas de marés](anexo/artigo-0065.md)
 
