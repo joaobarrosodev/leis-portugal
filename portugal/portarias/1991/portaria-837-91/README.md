@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-08-16 | Portaria n.º 837/91 |
+| 1997-06-07 | leis-portugal (ato por identificar) |
