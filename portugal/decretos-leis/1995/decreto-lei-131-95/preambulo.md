@@ -50,6 +50,12 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 3/95, de 20 de Fevereiro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
+
+> Alterado pelo/a [Declaração de Rectificação n.º 20-AS/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-as-2001-203233), em vigor a partir de 1995-09-15
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2001-516053), em vigor a partir de 2001-09-19
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 375-A/99 - Diário da República n.º 220/1999, 1º Suplemento, Série I-A de 1999-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-a-1999-508858), em vigor a partir de 1999-10-20
