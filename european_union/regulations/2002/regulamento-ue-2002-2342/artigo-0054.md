@@ -1,0 +1,5 @@
+###### Artigo 54.º — Relatórios sobre procedimentos por negociação
+
+(Artigo 60.o do Regulamento Financeiro)
+
+Os gestores orçamentais delegados farão, para cada exercício, um inventário dos contratos objecto de procedimentos por negociação na acepção dos artigos 126.o, 127.o, 242.o, 244.o, 246.o e 247.o. Se a proporção de procedimentos por negociação face ao número de contratos adjudicados pelo mesmo gestor orçamental delegado aumentar sensivelmente face aos exercícios anteriores, ou se esta proporção for consideravelmente superior à média registada a nível da sua Instituição, o gestor orçamental competente apresentará à referida Instituição um relatório, expondo as eventuais medidas tomadas para inverter esta tendência. Cada Instituição transmitirá à Autoridade Orçamental um relatório sobre os procedimentos por negociação. No que diz respeito à Comissão, este relatório será anexado ao resumo dos relatórios anuais de actividades a que faz alusão o n.o7 do artigo 60.o do Regulamento Financeiro.

@@ -1,0 +1,11 @@
+###### Artigo 155.º — Contratos distintos e por lotes
+
+(Artigo 105.o do Regulamento Financeiro)
+
+1. O valor estimado de um contrato não pode ser calculado com o intuito de o eximir às obrigações definidas pelo presente regulamento. Nenhum contrato pode ser cindido para os mesmos efeitos.
+
+2. Quando o objecto do contrato de serviços ou de obras for dividido em vários lotes, cada um objecto de um contrato, o valor de cada lote deve ser tido em conta para efeitos da avaliação global do limiar aplicável.
+
+Sempre que o valor global dos lotes for igual ou superior aos limiares referidos no artigo 158.o, as disposições do n.o 1 do artigo 90.o e os n.os 1 e 2 do artigo 91.o do Regulamento Financeiro são aplicáveis a cada lote, salvo a lotes cujo valor estimado seja inferior a 80000 euros no caso de contratos de serviços ou a 1 milhão de euros no de contratos de obras, desde que o montante cumulado destes lotes não exceda 20 % do valor cumulado do conjunto dos lotes que formam o contrato em causa.
+
+3. Sempre que esteja prevista a aquisição de fornecimentos homogéneos, que possam conduzir a contratos simultâneos relativos a lotes distintos, a determinação do limiar aplicável efectuar-se-á com base no valor estimado de todos os lotes.
