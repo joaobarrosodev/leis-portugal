@@ -4,7 +4,7 @@
 
 a) De presença, durante o estacionamento fora das localidades ou enquanto aguardam a abertura de passagem de nível;
 
-b) De cruzamento, em locais cuja iluminação permita ao condutor uma visibilidade não inferior a 10 m, no cruzamento com outros veículos, pessoas ou animais, quando o veículo transite a menos de 100 m daquele que o precede, na aproximação de passagem de nível fechada ou durante a paragem ou detenção da marcha do veículo;
+b) De cruzamento, em locais cuja iluminação permita ao condutor uma visibilidade não inferior a 100 m, no cruzamento com outros veículos, pessoas ou animais, quando o veículo transite a menos de 100 m daquele que o precede, na aproximação de passagem de nível fechada ou durante a paragem ou detenção da marcha do veículo;
 
 c) De estrada, nos restantes casos;
 
@@ -17,3 +17,5 @@ d) De nevoeiro à retaguarda, sempre que as condições meteorológicas ou ambie
 4 - Quem infringir o disposto nos números anteriores é sancionado com coima de (euro) 30 a (euro) 150, salvo o disposto no número seguinte.
 
 5 - Quem utilizar os máximos no cruzamento com outros veículos, pessoas ou animais ou quando o veículo transite a menos de 100 m daquele que o precede ou ainda durante a paragem ou detenção da marcha do veículo é sancionado com coima de (euro) 60 a (euro) 300.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 19-B/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-b-2001-683980), publicado em 2001-09-29.
