@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-07-26 | Decreto-Lei n.º 176/95 |
+| 1995-09-30 | Declaração de Rectificação n.º 118/95 |

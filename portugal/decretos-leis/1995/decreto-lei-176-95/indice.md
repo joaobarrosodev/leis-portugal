@@ -71,3 +71,5 @@
 [Artigo 26.º — Correspondência de conceitos](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
