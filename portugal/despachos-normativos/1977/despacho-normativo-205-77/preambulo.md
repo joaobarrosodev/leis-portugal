@@ -8,17 +8,11 @@ A - Taxas relativas a secagem de arroz
 
 B - Preços de compra e venda de arroz para semente pelo Instituto dos Cereais
 
-2.º Os preços de aquisição à lavoura pelo Instituto dos Cereais de arroz para semente são os preços base do arroz comum, acrescidos dos seguintes bónus, por tonelada:
+2.º - (Revogado.)
 
-1.ª geração ... 3000$00
+3.º - (Revogado.)
 
-2.ª geração ... 2500$00
-
-3.º Os preços de venda pelo Instituto dos Cereais de semente certificada de arroz são os seguintes, por tonelada:
-
-1.ª geração ... 13400$00
-
-2.ª geração ... 12700$00
+> Alterado pelo/a [Despacho Normativo n.º 76/78](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1978-446676), publicado em 1978-02-25.
 
 4.º Ficam revogados os n.os 15.º e 16.º do despacho de 11 de Outubro de 1976, publicado no Diário da República, 1.ª série, n.º 248, de 22 de Outubro de 1976.
 
