@@ -13,3 +13,5 @@ As empresas concessionárias ficam obrigadas, além do mais que consta do presen
 5) A realizar, de harmonia com as directrizes e instruções da Direcção-Geral do Turismo, ouvido o Conselho de Inspecção de Jogos, a propaganda da zona no estrangeiro;
 
 6) A constituir na Caixa Geral de Depósitos, Crédito e Previdência, à ordem do presidente do Conselho de Inspecção de Jogos, antes de iniciada a exploração, depósito da importância necessária para garantir o pagamento dos encargos prováveis durante um mês e a reforçá-lo no decurso da exploração, de modo a mantê-lo sempre no nível desses encargos. Este depósito será constituído em dinheiro ou títulos de crédito, podendo ser substituído por garantia bancária.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01

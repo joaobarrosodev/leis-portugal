@@ -8,4 +8,6 @@ Aqueles que infringirem o disposto no artigo 2.º, quer explorando jogos de fort
 
 § 3.º O disposto nos parágrafos anteriores é aplicável nos casos em que o Ministro do Interior tenha usado da faculdade prevista no § único do artigo 2.º deste diploma.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22/85 - Diário da República n.º 14/1985, Série I de 1985-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-1985-328846), em vigor a partir de 1985-02-16

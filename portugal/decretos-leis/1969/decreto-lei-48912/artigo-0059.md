@@ -6,4 +6,6 @@ Os que, sem a necessária autorização ou em desconformidade com o condicioname
 
 § 2.º As autoridades administrativas poderão ordenar o encerramento até três meses dos estabelecimentos em que se promovam ou realizem as referidas operações.
 
-§ 3.º Aplica-se às máquinas e utensílios cuja utilização não haja sido autorizada pelo Ministro do Interior o preceituado no § 2.º do artigo 56.º
+§ 3.º (Revogado.)
+
+> Alterado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01

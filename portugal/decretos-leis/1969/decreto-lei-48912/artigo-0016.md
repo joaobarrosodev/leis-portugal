@@ -9,3 +9,5 @@ Os casinos das zonas de jogo e demais imóveis afectados às concessões satisfa
 § 3.º Nenhuma alteração se poderá realizar nos casinos sem o acordo do Conselho de Inspecção de Jogos.
 
 § 4.º Sem prejuízo dos serviços de exploração directamente relacionados com a actividade da empresa concessionária, poderão ser utilizadas dependências do casino, ou seus anexos, para actividades de carácter comercial ou industrial que o Conselho de Inspecção de Jogos, ouvida a Direcção-Geral do Turismo, entenda não colidirem com o fim principal a que se destinam, as quais, no entanto, só podem ser cedidas a terceiro a título de mera ocupação com carácter precário.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01

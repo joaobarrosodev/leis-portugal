@@ -11,3 +11,5 @@ O capital em giro inicial das bancas não poderá ser inferior a 140000$00 na zo
 § 4.º O Conselho de Inspecção de Jogos fixará os valores mínimos e máximos das apostas em função do capital em giro inicial, não podendo, porém, os máximos exceder, relativamente a cada uma das marcações que seja possível efectuar, por cada jogador, importância da qual resulte que o valor do prémio, acrescido do valor da aposta, exceda 5,5 por cento do capital em giro inicial da respectiva banca.
 
 § 5.º O disposto na parte final do parágrafo anterior não é aplicável ao bacará, nem ao écarté.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01

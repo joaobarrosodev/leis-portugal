@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 6.º](artigo-0006.md)
 
 ### Capítulo II — Das concessões
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
 
 [Artigo 7.º](artigo-0007.md)
 
@@ -38,6 +42,8 @@
 
 ### Capítulo III — Dos bens afectos às concessões
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
+
 [Artigo 16.º](artigo-0016.md)
 
 [Artigo 17.º](artigo-0017.md)
@@ -51,6 +57,8 @@
 [Artigo 21.º](artigo-0021.md)
 
 ### Capítulo IV — Do funcionamento dos casinos
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
 
 [Artigo 22.º](artigo-0022.md)
 
@@ -77,6 +85,8 @@
 [Artigo 33.º](artigo-0033.md)
 
 ### Capítulo V — Do regime tributário
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
 
 [Artigo 34.º](artigo-0034.md)
 
@@ -105,6 +115,8 @@
 [Artigo 45.º](artigo-0045.md)
 
 ### Capítulo VII — Da fiscalização do jogo
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
 
 [Artigo 46.º](artigo-0046.md)
 
@@ -145,6 +157,8 @@
 [Artigo 63.º](artigo-0063.md)
 
 ### Capítulo IX — Disposições finais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
 
 [Artigo 64.º](artigo-0064.md)
 

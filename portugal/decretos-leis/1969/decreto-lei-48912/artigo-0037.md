@@ -76,4 +76,6 @@ Nesta última hipótese, o imposto é devido em relação ao referido capital, a
 
 § 2.º As bases fixadas por este artigo poderão ser revistas pelo Governo quando se verifiquem circunstâncias que notoriamente influam nos resultados da exploração.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/86 - Diário da República n.º 144/1986, Série I de 1986-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1986-228458), em vigor a partir de 1986-07-01

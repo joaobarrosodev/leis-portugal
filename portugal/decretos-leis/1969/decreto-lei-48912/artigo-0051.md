@@ -27,3 +27,5 @@ h) Por outras infracções aos preceitos do presente diploma ou seus regulamento
 § 4.º Na falta de pagamento das multas no prazo de trinta dias, a contar da notificação, ou, tendo havido recurso hierárquico, dentro dos cinco dias posteriores à notificação da respectiva decisão, proceder-se-á à sua cobrança coerciva, nos termos prescritos para as contribuições e impostos do Estado, mediante certidão expedida pelo Conselho de Inspecção de Jogos, da qual deverão constar a proveniência da dívida, sua importância, data do vencimento, designação da empresa devedora e sua sede, bem como os nomes dos administradores, directores ou gerentes responsáveis.
 
 § 5.º É de cinco anos o prazo da prescrição das infracções abrangidas por este artigo.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 422/89 - Diário da República n.º 277/1989, Série I de 1989-12-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), em vigor a partir de 1990-01-01
