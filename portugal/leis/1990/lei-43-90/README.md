@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-08-10 | Lei n.º 43/90 |
 | 1993-03-21 | Lei n.º 6/93 |
+| 2003-06-09 | Lei n.º 15/2003 |

@@ -10,10 +10,12 @@ a) Se ocorre algumas das causas legalmente previstas que determinem o seu indefe
 
 b) Se foram observados os requisitos mencionados nos n.os 2 e 4 do artigo 9.º
 
-4 - A comissão competente deve apreciar as petições no prazo prorrogável de 60 dias a contar da data da reunião a que se refere o número anterior.
+4 - A comissão competente deve apreciar as petições no prazo de 60 dias a contar da data da reunião a que se refere o número anterior.
 
 5 - Se ocorrer o caso previsto no n.º 5 do artigo 9.º, o prazo estabelecido no número anterior só começa a correr na data em que se mostrem supridas as deficiências verificadas.
 
 6 - Findo o exame da petição, é elaborado um relatório final, que deverá ser enviado ao Presidente da Assembleia da República com a proposta das providências que julgue adequadas, se for caso disso.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 15/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/lei/15-2003-553422), em vigor a partir de 2003-06-09
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21

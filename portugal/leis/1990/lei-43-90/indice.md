@@ -32,6 +32,8 @@
 
 [Artigo 13.º — Tramitação](artigo-0013.md)
 
+[Artigo 13.º-A — Controlo informático e divulgação da tramitação](artigo-0014.md)
+
 [Artigo 14.º — Enquadramento orgânico](artigo-0015.md)
 
 ### Capítulo III — Petições dirigidas à Assembleia da República
@@ -39,6 +41,8 @@
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21
 
 [Artigo 15.º — Tramitação](artigo-0017.md)
+
+[Artigo 15.º-A — Registo informático](artigo-0018.md)
 
 [Artigo 16.º — Efeitos](artigo-0019.md)
 
@@ -49,6 +53,8 @@
 [Artigo 19.º — Sanções](artigo-0023.md)
 
 [Artigo 20.º — Apreciação pelo Plenário](artigo-0024.md)
+
+[Artigo 20.º-A — Não caducidade](artigo-0025.md)
 
 [Artigo 21.º — Publicação](artigo-0026.md)
 
