@@ -12,7 +12,9 @@ No uso da autorização legislativa concedida pela alínea s) do artigo 4.º da 
 
 Artigo 1.º Aos rendimentos da dívida pública interna emitida entre 1 de Janeiro de 1989 e a data da publicação do presente diploma aplica-se a taxa de tributação que resulta do n.º 5 do artigo 3.º da [Lei n.º 8/89](https://diariodarepublica.pt/dr/detalhe/lei/8-1989-246135), de 22 de Abril, como se aquela dívida tivesse sido emitida até 31 de Dezembro de 1988.
 
-Art. 2.º Os rendimentos da dívida pública interna que venha a ser emitida após a publicação do presente diploma contam apenas por 80% para fins de IRS e de IRC.
+Art. 2.º (Revogado.)
+
+> Alterado pelo/a [Lei n.º 65/90](https://diariodarepublica.pt/dr/detalhe/lei/65-1990-469072), publicado em 1990-12-28.
 
 Art. 3.º O presente diploma entra em vigor no dia imediato ao da sua publicação.
 
