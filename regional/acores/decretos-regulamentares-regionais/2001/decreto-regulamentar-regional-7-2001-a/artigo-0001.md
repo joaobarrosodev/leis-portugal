@@ -4,10 +4,16 @@
 
 a) Pessoal de matadouros;
 
-b) Técnicos profissionais de controlo;
+b) Pessoal operário;
 
-c) Técnicos superiores.
+c) Técnicos profissionais de controlo;
 
-2 - Na carreira de técnico profissional de controlo são abrangidos os funcionários que exercem funções de classificação de carcaças.
+d) Técnicos;
 
-3 - Na carreira de técnico superior são abrangidos os engenheiros mecânicos responsáveis pela manutenção dos equipamentos.
+e) Técnicos superiores.
+
+2 - Na carreira de técnico profissional de controlo e técnica são abrangidos os funcionários que exercem funções de classificação de carcaças.
+
+3 - Na carreira de técnico superior são abrangidos os funcionários cujas funções estejam directamente relacionadas com as actividades do matadouro, nomeadamente recepção, abate, manipulação de carnes, acondicionamento, embalagem, armazenagem e transporte.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 17/2004/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2004-277121), publicado em 2004-06-07.
