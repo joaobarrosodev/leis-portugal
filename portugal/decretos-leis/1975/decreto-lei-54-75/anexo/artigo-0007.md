@@ -1,5 +1,5 @@
 ###### Artigo 7.º
 
-1. A taxa de reembolso das despesas referidas no artigo 49.º do Decreto-Lei n.º 44063, de 28 de Novembro de 1954, é fixada em 2$00 por cada registo.
+Por cada remessa de requerimentos e documentos ... 30$00
 
-2. A importância correspondente à taxa de reembolso a que se refere o número anterior considera-se englobada no emolumento cobrado pelo respectivo acto de registo, ao qual deverá ser deduzida, lançando-se na coluna do livro a esse fim reservada apenas o emolumento líquido desse encargo.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 31/78 - Diário da República n.º 33/1978, Série I de 1978-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1978-448532), em vigor a partir de 1978-09-24
