@@ -6,8 +6,10 @@ a) Orientar e dinamizar os médicos do seu distrito médico, de acordo com as ca
 
 b) Velar pelo cumprimento dos preceitos deontológicos e fazer aplicar as normas recebidas e sugerir normas a executar;
 
-c) Dar sequência ao problema de segurança social aprovado;
+c) Dar sequência ao programa de segurança social aprovado;
 
 d) Proceder ao registo dos quadros, geral e especial, de todos os médicos do distrito médico;
 
 e) Escolher de entre os seus elementos, substitutos dos membros consultivos do conselho regional.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 221/1977, Série I de 1977-09-23](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-278539), em vigor a partir de 1977-09-23
