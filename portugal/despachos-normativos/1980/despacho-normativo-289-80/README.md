@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-08-27 | Despacho Normativo n.º 289/80 |
+| 1982-01-11 | Despacho Normativo n.º 21/81 e mais 1 ato |
