@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Usseira, São Pedro e Gaeiras, município de Óbidos, com uma área de 1940 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Usseira, São Pedro e Gaeiras, município de Óbidos, com a área de 1414 ha.
+
+> Alterado pelo/a [Portaria n.º 594/97](https://diariodarepublica.pt/dr/detalhe/portaria/594-1997-142970), publicado em 1997-08-05.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 594/97](https://diariodarepublica.pt/dr/detalhe/portaria/594-1997-142970), publicado em 1997-08-05.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores do Concelho de Óbidos (registo na Direcção-Geral das Florestas n.º 3.378.88) e Clube de Caçadores das Gaeiras (registo na Direcção-Geral das Florestas n.º 3.306.88), com sede na Rua Principal, 75, Gaeiras, Óbidos, a zona de caça associativa da freguesia de Usseira e parte das freguesias de São Pedro e Gaeiras (processo n.º 902 da Direcção-Geral das Florestas).
 
