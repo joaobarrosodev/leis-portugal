@@ -1,0 +1,3 @@
+###### Artigo 9o.
+
+Qualquer decisão tomada de acordo com as disposições adoptadas em execução da presente directiva no sentido de recusar ou retirar a homologação CEE de um pneumático ou de um veículo no que respeita à montagem dos respectivos pneumáticos que implique a proibição de comercialização ou de utilização deve indicar em pormenor as razões em que se fundamenta. Tais decisões deverão ser notificadas às partes interessadas, que deverão ser simultaneamente informadas dos recursos à sua disposição nos termos da legislação em vigor nos Estados-membros e dos prazos de que dispõem para a interposição desses recursos.
