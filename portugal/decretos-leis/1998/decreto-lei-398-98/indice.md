@@ -128,7 +128,7 @@
 
 [Artigo 45.º — Caducidade do direito à liquidação](anexo/artigo-0045.md)
 
-[Artigo 46.º — Suspensão do prazo de caducidade](anexo/artigo-0046.md)
+[Artigo 46.º — Suspensão e interrupção do prazo de caducidade](anexo/artigo-0046.md)
 
 [Artigo 47.º — Fiscalização tributária a solicitação do sujeito passivo](anexo/artigo-0047.md)
 
