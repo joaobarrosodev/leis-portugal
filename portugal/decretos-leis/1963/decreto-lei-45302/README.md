@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-10-11 | Decreto-Lei n.º 45302 |
+| 1965-08-31 | leis-portugal (ato por identificar) |
