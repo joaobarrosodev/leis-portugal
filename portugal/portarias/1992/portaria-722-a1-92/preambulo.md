@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Terrenho, Castanheira, Sebadelhe da Serra e Torre do Terrenho, município de Trancoso, com uma área de 1940 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Terrenho, Castanheira, Sebadelhe da Serra e Torre do Terrenho, município de Trancoso, com a área de 1935 ha.
+
+> Alterado pelo/a [Portaria n.º 918/97](https://diariodarepublica.pt/dr/detalhe/portaria/918-1997-650084), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 918/97](https://diariodarepublica.pt/dr/detalhe/portaria/918-1997-650084), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Liga dos Amigos da Caça e Pesca da Cabeça do Lagar (registo na Direcção-Geral das Florestas n.º 2.1041.91), com sede em Terrenho, Trancoso, a zona de caça associativa de Cabeça do Lagar (processo n.º 1122 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00320032.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48504850.pdf)
