@@ -1,7 +1,0 @@
-###### Artigo 11º — Co-instalação e partilha de funcionalidades
-
-Sempre que, nos termos da legislação nacional, uma organização que ofereça redes públicas e/ou serviços de telecomunicações acessíveis ao público tenha o direito de instalar funcionalidades em terrenos públicos ou privados ou ainda sobre ou sob estes, ou que tal organização possa recorrer a um processo de expropriação ou de utilização de propriedades, as autoridades reguladoras nacionais encorajarão a partilha das referidas funcionalidades e/ou propriedades com outras organizações que ofereçam redes e serviços de telecomunicações acessíveis ao público, nomeadamente quando outras organizações, em consequência dos requisitos essenciais, deixem de ter acesso a alternativas viáveis.
-
-Os acordos de co-instalação ou partilha de funcionalidades assumirão em princípio a forma de acordos comerciais e técnicos entre as partes interessadas. A autoridade reguladora nacional pode intervir para resolver litígios, conforme previsto no artigo 9º
-
-Em especial, os Estados-membros só podem impor disposições relativas à partilha de funcionalidades e/ou propriedades (incluindo a co-instalação física) após um período adequado de consulta pública, durante o qual todas as partes interessadas devem ter a oportunidade de exprimir a sua opinião. Tais disposições podem incluir regras de repartição dos custos da partilha de funcionalidades e/ou propriedades.
