@@ -1,9 +1,5 @@
 ###### Artigo 9.º — Direcção de Serviços de Recursos Humanos
 
-A Direcção de Serviços de Recursos Humanos compreende:
+(Revogado.)
 
-a) A Divisão de Pessoal;
-
-b) O Gabinete de Formação;
-
-c) A Repartição Financeira dos Recursos Humanos.
+> Revogado pelo/a [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), publicado em 2002-10-17.

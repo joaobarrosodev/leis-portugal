@@ -1,11 +1,5 @@
 ###### Artigo 33.º — Comercialização de documentos
 
-A Secretaria-Geral pode assegurar a comercialização de:
+(Revogado.)
 
-a) Publicações e documentos editados por si, pela Editorial do Ministério da Educação ou por outros serviços públicos;
-
-b) Impressos;
-
-c) Selos fiscais;
-
-d) Informações sobre o sistema educativo em suporte informático.
+> Revogado pelo/a [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), publicado em 2002-10-17.

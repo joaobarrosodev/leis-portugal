@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-A Secretaria-Geral, adiante designada por SG, é um serviço central do Ministério da Educação, adiante designado por ME, dotado de autonomia administrativa.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), publicado em 2002-10-17.

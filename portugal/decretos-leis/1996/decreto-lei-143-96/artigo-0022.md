@@ -1,11 +1,5 @@
 ###### Artigo 22.º — Repartição de Administração Geral
 
-1 - A Repartição de Administração Geral é o serviço de apoio administrativo nas áreas do expediente geral, da administração financeira e patrimonial e do economato e património.
+(Revogado.)
 
-2 - A Repartição de Administração Geral compreende as seguintes secções:
-
-a) A Secção de Expediente Geral;
-
-b) A Secção de Administração Financeira;
-
-c) A Secção de Economato e Património.
+> Revogado pelo/a [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), publicado em 2002-10-17.

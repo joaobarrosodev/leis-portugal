@@ -1,17 +1,5 @@
 ###### Artigo 5.º — Serviços
 
-A SG integra os seguintes serviços:
+(Revogado.)
 
-a) A Direcção de Serviços de Recursos Humanos;
-
-b) A Direcção de Serviços de Arquivo e Documentação;
-
-c) O Gabinete de Organização, Gestão e Informática;
-
-d) O Centro de Informação e Relações Públicas;
-
-e) A Divisão de Instalações e Equipamento;
-
-f) O Gabinete Jurídico;
-
-g) A Repartição de Administração Geral.
+> Revogado pelo/a [Decreto-Lei n.º 208/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2002-432449), publicado em 2002-10-17.
