@@ -1,3 +1,5 @@
-###### ARTIGO 156.º — (Entrada abusiva de força armada na assembleia de voto)
+###### Artigo 156.º — (Não comparência da força armada)
 
-A autoridade militar ou policial por cuja ordem alguma força militar ou policial se apresentar no local onde estiver reunida uma assembeia de voto ou na sua proximidade até 100 m, sem requisição do presidente da respectiva mesa, será punida com a pena de prisão até um ano.
+Sempre que seja necessária a presença da força armada nos casos previstos no artigo 97.º, n.º 3, o comandante da mesma será punido com pena de prisão até um ano se injustificadamente não comparecer.
+
+> Alterado pelo/a [Decreto-Lei n.º 137-C/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-c-1975-303242), publicado em 1975-03-17.
