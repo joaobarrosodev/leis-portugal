@@ -14,4 +14,8 @@ c) Prestações de serviços de reparação de veículos, com excepção de emba
 
 4 - As despesas a que se referem as alíneas a), b) e c) do n.º 1 deverão ser comprovadas através de factura ou documento equivalente processado em forma legal.
 
+5 - Para efeitos da dedução prevista na alínea c) do n.º 1, os sujeitos passivos abrangidos pelo regime simplificado do IRS ou do IRC que prestem serviços de reparação de veículos, com excepção de embarcações e aeronaves, devem fazer constar da factura ou documento equivalente a referência à aplicação do regime.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 256/2003 - Diário da República n.º 244/2003, Série I-A de 2003-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-2003-476751), em vigor a partir de 2004-01-01
+
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2003 - Diário da República n.º 28/2003, Série I-A de 2003-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2003-209041), em vigor a partir de 2003-01-01
