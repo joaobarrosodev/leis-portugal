@@ -20,6 +20,8 @@ d) Informação, constante do respectivo processo individual, de comandantes, di
 
 2.º No mapa que consta do artigo 16.º do EOA é introduzirá entre as especializações de informática e mergulhador, a especialização de hidrografia, a que corresponde a letra designativa H, e marinha como classe em que pode ser obtida.
 
-3.º Mediante proposta do director-geral do Instituto Hidrográfico, o Chefe do Estado-Maior da Armada pode considerar especializados em hidrografia os oficiais da classe de marinha que, à data da publicação desta portaria, por actividades anteriormente desenvolvidas no campo da hidrografia, tenham obtido conhecimentos julgados equivalentes aos ministrados no curso que confere a especialização.
+3.º Mediante proposta do director-geral do Instituto Hidrográfico, o Chefe do Estado-Maior da Armada pode considerar especializados em hidrografia os oficiais da classe de marinha que, à data do início do primeiro curso de especialização a realizar no Instituto Hidrográfico, tenham obtido conhecimentos julgados equivalentes aos ministrados no curso que confere a especialização.
+
+> Alterado pelo/a [Portaria n.º 584/82](https://diariodarepublica.pt/dr/detalhe/portaria/584-1982-395907), publicado em 1982-06-16.
 
 Estado-Maior da Armada, 5 de Janeiro de 1978. - O Chefe do Estado-Maior da Armada, Augusto Souto Silva Cruz, almirante.
