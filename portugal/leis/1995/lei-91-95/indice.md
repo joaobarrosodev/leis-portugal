@@ -144,6 +144,8 @@
 
 [Artigo 56.º — Comparticipação nos custos das obras de urbanização](artigo-0056.md)
 
-[Artigo 57.º — Prazo de vigência](artigo-0057.md)
+[Artigo 56.º-A — Avaliação anual](artigo-0056-a.md)
+
+[Artigo 57.º — Prazos](artigo-0057.md)
 
 [Assinatura](assinatura.md)

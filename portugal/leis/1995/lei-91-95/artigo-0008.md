@@ -2,16 +2,22 @@
 
 1 - O prédio ou prédios integrados na mesma AUGI ficam sujeitos a administração conjunta, assegurada pelos respectivos proprietários ou comproprietários.
 
-2 - Os órgãos da administração dos prédios integrados nas AUGI são os seguintes:
+2 - Sem prejuízo do disposto no n.º 5 do presente artigo, os órgãos da administração conjunta são os seguintes:
 
 a) A assembleia de proprietários ou comproprietários;
 
-b) A comissão de administração.
+b) A comissão de administração;
 
 c) A comissão de fiscalização.
 
 3 - A administração conjunta é instituída por iniciativa de qualquer proprietário ou comproprietário ou da câmara municipal, mediante convocatória da assembleia constitutiva.
 
-4 - A administração conjunta não goza de personalidade jurídica, mas fica obrigatoriamente sujeita a inscrição no Registo Nacional de Pessoas Colectivas, para efeitos de identificação.
+4 - A anexação ou o fraccionamento das AUGI já delimitadas, nos termos do disposto no n.º 6 do artigo 1.º da presente lei, determina a realização de nova assembleia constitutiva para a eleição das comissões de administração e de fiscalização, convocada nos termos do disposto nos n.os 2 a 5 do artigo 11.º
+
+5 - Nas AUGI em que, nos termos do artigo seguinte, tenha assento na assembleia um número de interessados igual ou inferior a 15, as competências da comissão de administração podem ser atribuídas a um administrador único, por deliberação da assembleia constitutiva.
+
+6 - A administração conjunta não goza de personalidade jurídica, mas fica obrigatoriamente sujeita a inscrição no Registo Nacional de Pessoas Colectivas, para efeitos de identificação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

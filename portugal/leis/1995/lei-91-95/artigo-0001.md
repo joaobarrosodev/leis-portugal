@@ -10,8 +10,10 @@
 
 5 - A delimitação do perímetro das AUGI é feita com recurso a qualquer meio gráfico, cadastral ou registral que identifique com clareza a área delimitada, a qual corresponde à área que, no entendimento da câmara municipal, deve ser objecto de um único processo de reconversão urbanística, podendo integrar um ou mais prédios contíguos.
 
-6 - Até à convocação da assembleia constitutiva da administração conjunta podem ser propostas alterações à delimitação das AUGI, fundamentadas, designadamente, no melhor conhecimento da realidade local, nos ajustamentos de escalas e na melhor delimitação técnica.
+6 - Podem ser propostas alterações à delimitação e à modalidade de reconversão das AUGI, fundamentadas, designadamente, no melhor conhecimento da realidade local, nos ajustamentos de escalas e na melhor delimitação técnica.
 
 7 - As áreas de loteamento e construções ilegais não abrangidos pelos n.os 2 e 3 são objecto de estudo com vista à sua reafectação ao uso previsto em PMOT.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

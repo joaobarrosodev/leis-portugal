@@ -4,8 +4,10 @@
 
 2 - Os índices urbanísticos e as tipologias de ocupação da proposta de reconversão podem também ser diversos dos definidos pelo PMOT em vigor, se a sua aplicação estrita inviabilizar a operação de reconversão.
 
-3 - As alterações ao PMOT previstas no número anterior estão sujeitas ao disposto no n.º 4 do artigo 20.º do Decreto-Lei n.º 69/90, de 2 de Março, na redacção do Decreto-Lei n.º 155/97, de 24 de Junho.
+3 - As alterações ao PMOT previstas no número anterior estão sujeitas ao disposto no n.º 2 do artigo 96.º e no artigo 97.º do Decreto-Lei n.º 380/99, de 22 de Setembro.
 
-4 - Quando as parcelas que devam integrar gratuitamente o domínio público de acordo com a operação de reconversão forem inferiores às que resultam do regime jurídico aplicável, há lugar à compensação prevista no n.º 4 do artigo 16.º do Decreto-Lei n.º 448/91, de 29 de Novembro, a qual deve, sempre que possível, ser realizada em espécie e no território das freguesias onde se situa a AUGI.
+4 - Quando as parcelas que devam integrar gratuitamente o domínio público de acordo com a operação de reconversão forem inferiores às que resultam do regime jurídico aplicável, há lugar à compensação prevista no n.º 4 do artigo 44.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, a qual deve, sempre que possível, ser realizada em espécie e no território das freguesias onde se situa a AUGI.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

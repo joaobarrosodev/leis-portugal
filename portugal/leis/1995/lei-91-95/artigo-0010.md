@@ -14,9 +14,7 @@ d) Aprovar o projecto de reconversão a apresentar à câmara municipal, na moda
 
 e) Avaliar a solução urbanística preconizada no plano de pormenor em sede de inquérito público;
 
-f) Aprovar os mapas referidos na alínea b) do n.º 1 do artigo 15.º;
-
-g) Aprovar, após parecer da comissão de fiscalização, os orçamentos apresentados pela comissão de administração para a execução das obras de urbanização;
+f) Aprovar os mapas e os respectivos métodos e fórmulas de cálculo e as datas para a entrega das comparticipações referidos na alínea c) do n.º 1 do artigo 15.º; g) Aprovar, após parecer da comissão de fiscalização, os orçamentos apresentados pela comissão de administração para a execução das obras de urbanização;
 
 h) Aprovar o projecto de acordo de divisão da coisa comum;
 
@@ -28,6 +26,8 @@ j) Aprovar, após parecer da comissão de fiscalização, as contas finais da ad
 
 4 - A assembleia de proprietários e comproprietários não pode constituir mandatário para o exercício das funções da comissão de administração, sem prejuízo do disposto no n.º 2 do artigo 55.º
 
-5 - A pública-forma da acta que contém a deliberação da assembleia que determine o pagamento de comparticipação nas despesas de reconversão constitui título executivo.
+5 - A fotocópia certificada da acta que contém a deliberação da assembleia que determine o pagamento de comparticipação nas despesas de reconversão constitui título executivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

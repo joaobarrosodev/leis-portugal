@@ -12,4 +12,8 @@
 
 6 - Devem estar presentes nas assembleias de proprietários ou comproprietários os membros da comissão de fiscalização, sempre que sejam apreciadas matérias incluídas no âmbito das suas competências.
 
+7 - Os interessados que, por transmissão entre vivos do seu direito, deixem de ter assento na assembleia devem, no prazo de 15 dias, comunicar por escrito esse facto à comissão de administração, indicando igualmente o nome e a morada do novo titular, sob pena de responderem pelos danos a que a sua omissão der causa.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

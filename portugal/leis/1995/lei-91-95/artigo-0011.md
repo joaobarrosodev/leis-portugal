@@ -2,7 +2,7 @@
 
 1 - A assembleia reúne por iniciativa da comissão de administração ou de um grupo de proprietários ou comproprietários detentores de 5% do número total de votos na assembleia, calculado nos termos do artigo 13.º
 
-2 - A assembleia é convocada por escrito, mediante aviso enviado pelo correio para a morada dos membros que nela podem ter assento, presumindo-se, na falta de outra indicação, que a morada é a constante da inscrição registral do respectivo direito.
+2 - A assembleia é convocada por escrito, mediante registo postal enviado para a morada dos membros que nela podem ter assento, presumindo-se, na falta de outra indicação, que a morada é a constante da inscrição registral do respectivo direito.
 
 3 - O aviso convocatório é obrigatoriamente afixado na sede da junta de freguesia e publicado num dos jornais de divulgação nacional.
 
@@ -21,5 +21,7 @@ a) Lista dos titulares inscritos do prédio, identificados, tanto quanto possív
 b) Cópia do alvará de loteamento;
 
 c) Projecto de divisão proposto.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19
