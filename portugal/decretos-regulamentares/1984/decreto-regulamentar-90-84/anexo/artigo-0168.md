@@ -62,7 +62,7 @@ Nota. - Estes valores são válidos para a temperatura ambiente de 20ºC e foram
 
 QUADRO 3.6
 
-Intensidades máximas de corrente permanente admissíveis em cabos blindados, com isolamento e bainha de policloreto do vinilo, do tipo VHV, instalados ao ar.
+Intensidades máximas de corrente permanente admissíveis em cabos blindados, com isolamento e bainha, de policloreto de vinilo, do tipo VHV, instalados ao ar.
 
 (Artigo 11.º - Comentário 2)
 
@@ -329,3 +329,5 @@ Secção do condutor neutro nas redes trifásicas
 (Artigo 151.º)
 
 (ver documento original)
+
+> Retificado pelo/a [Declaração - Diário da República n.º 49/1985, 2º Suplemento, Série I de 1985-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-190659), em vigor a partir de 1985-02-28

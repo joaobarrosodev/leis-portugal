@@ -6,7 +6,7 @@
 
 3 - A protecção e o comando dos candeeiros poderão ser feitos individualmente ou por grupos.
 
-4 - Os aparelhos de protecção e de comando dos candeeiros deverão ficar instalados em quadros devidamente dimensionados, os quais deverão estar alojados, em regra, no interior do espaço protegido pela porta ou tampa referidos no n.º 2.
+4 - Os aparelhos de protecção e de comando dos candeeiros deverão ficar instalados em quadros devidamente dimensionados, os quais deverão estar alojados, em regra, no interior do espaço protegido pela porta ou tampa referida no n.º 2.
 
 5 - Quando, pela sua situação ou dimensões, não for possível instalar o quadro referido no número anterior no interior da coluna do candeeiro, ou quando esta não existir, o quadro será colocado em local apropriado junto do seu braço.
 
@@ -15,3 +15,5 @@
 Comentários. - 1 - Em locais onde seja possível que as aguas possam submergir o quadro, recomenda-se aumentar a altura indicada no n.º 2 do artigo;
 
 2 - No n.º 5 do artigo estão contemplados os casos dos braços de candeeiros estabelecidos em postes de redes aéreas ou fixados a obras de arte ou a paredes de edifícios.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 49/1985, 2º Suplemento, Série I de 1985-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-190659), em vigor a partir de 1985-02-28

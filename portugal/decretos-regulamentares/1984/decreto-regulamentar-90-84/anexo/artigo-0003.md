@@ -124,7 +124,7 @@ c) Em redes subterrâneas, o quadro (armário) ou o aparelho de ligação onde �
 
 Comentários. - 1 - A resistência de terra de um eléctrodo de terra X, que é constituído, praticamente, pela resistência de contacto e das camadas de terreno que ficam na proximidade do eléctrodo e nas quais a existência de uma densidade de corrente elevada provoca quedas de tensão sensíveis, pode medir-se (fig. 1) fazendo circular entre X e um eléctrodo de terra auxiliar A (eléctrodo auxiliar de corrente) uma corrente I(índice XA) e medindo a tensão U(índice XB) entre X e outro eléctrodo auxiliar B (eléctrodo auxiliar de tensão).
 
-Quando os eléctrodos estiverem suficientemente afastados uns dos outros, o quociente U(índice XB) I(índice XA) toma um valor limite que é a resistência de terra do eléctrodo X.
+Quando os eléctrodos estiverem suficientemente afastados uns dos outros, <span style="font-size: 11.008px; text-align: justify; white-space-collapse: collapse;">o quociente U(índice XB)/I(índice XA)</span> toma um valor limite que é a resistência de terra do eléctrodo X.
 
 (ver documento original)
 
@@ -179,3 +179,5 @@ Comentário. - Num solo homogéneo pode admitir-se que o potencial varia sensive
 v = Vo x (r/l)
 
 Os eléctrodos extensos originam, portanto, grandes zonas de influência.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 49/1985, 2º Suplemento, Série I de 1985-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-190659), em vigor a partir de 1985-02-28

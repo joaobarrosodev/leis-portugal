@@ -16,6 +16,8 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Generalidades
