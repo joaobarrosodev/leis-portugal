@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-12-18 | Portaria n.º 23785 |
+| 1998-12-02 | leis-portugal (ato por identificar) |
