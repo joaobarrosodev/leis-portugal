@@ -16,7 +16,7 @@ f) Certificado internacional das linhas de carga ou certificado das linhas de á
 
 g) Impresso para informação das condições em que foi feito o carregamento;
 
-h) Certificado de inspecção dos meios de salvação;
+h) (Revogada.)
 
 i) Certificados e outros documentos do Regulamento do Serviço Radioeléctrico das Embarcações (R. S. R. E.);
 
@@ -85,3 +85,5 @@ c) Rebocadores e embarcações auxiliares locais e costeiros, todos, com excepç
 a) Estabelecer a obrigatoriedade da existência a bordo de outros documentos ou eliminar algum ou alguns dos indicados neste capítulo para todas as embarcações ou para determinados tipos, desde que não sejam exigidos por acordos internacionais a que Portugal tenha aderido ou por legislação própria;
 
 b) Isentar as embarcações do Estado de possuírem algum ou alguns dos documentos referidos no n.º 5.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 191/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046), em vigor a partir de 1998-08-09
