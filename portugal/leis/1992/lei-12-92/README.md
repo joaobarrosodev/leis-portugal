@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-07-16 | Lei n.º 12/92 |
+| 1992-09-12 | Rectificação n.º 10/92 |
