@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1973-10-17 | Portaria n.º 709/73 |
 | 1973-11-22 | Declaração |
+| 1982-06-23 | Portaria n.º 600/82 |

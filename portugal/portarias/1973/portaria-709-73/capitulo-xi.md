@@ -92,10 +92,12 @@ Perturbações da função
 
 181. Agudeza visual - é incompatível com todo o serviço da aeronáutica uma agudeza visual inferior a 1/10 num dos olhos e 5/10 no outro, medida nas tabelas regulamentares, depois da correcção com lentes apropriadas.
 
-a) Para praças especialistas torna-se necessária a agudeza visual mínima de 5/10 e corrigível para 10/10 com lentes apropriadas.
+a) Para as especialidades que no quadro constante da 3.ª parte - Instruções - têm a indicação de lhes ser aplicável determinada tabela complementar, torna-se necessária a agudeza visual mínima indicada nessa tabela.
 
 182. Ametropias - mesmo permitindo a visão igual ou superior à estabelecida no n.º 181, são incompatíveis com todo o serviço, quando objectivamente se verifique serem superiores a nove dioptrias em ambos os olhos, bem como as anisometropias muito acentuadas que não permitam correcção utilizável dentro dos limites de visão fixados no n.º 181.
 
 183. Campo visual - as hemianopsias, os escotomas extensos e as retracções concêntricas, quando bilaterais e superiores a 40º.
 
 184. Hemeralopia incurável.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 600/82 - Diário da República n.º 138/1982, Série I de 1982-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/600-1982-395935), em vigor a partir de 1982-06-23
