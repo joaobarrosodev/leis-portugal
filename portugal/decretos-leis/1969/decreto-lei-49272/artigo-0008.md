@@ -1,0 +1,3 @@
+###### Artigo 8.º
+
+O pessoal que actualmente presta serviço no Rádio Clube de S. Tomé e no Emissor Regional da Guiné, e que venha a transitar para o quadro geral da Emissora Nacional ao abrigo do disposto nos Decretos-Leis n.os 48934 e 49084, de 27 de Março e de 26 de Junho de 1969, respectivamente, será provido, sem outras formalidades além das previstas naqueles diplomas, logo que nesse quadro seja aumentado o número de unidades necessário, considerando-se até então, e desde a data da transição, admitido nos termos do artigo 18.º do [Decreto-Lei n.º 41484](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41484-1957-251232), sem prejuízo dos direitos conferidos por aqueles dois diplomas.
