@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-06-26 | Directiva 2003/49/CE do Conselho, de 3 de Junho de 2003 |
+| 2004-05-01 | DIRECTIVA 2004/66/CE DO CONSELHO de 26 de Abril de 2004 e mais 1 ato |

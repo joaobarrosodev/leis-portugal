@@ -1,4 +1,4 @@
-## ANEXO — Lista das sociedades abrangidas pela alínea a) do artigo 3.o da directiva
+### Lista das sociedades abrangidas pela alínea a) do artigo 3.º da directiva
 
 a) Sociedades de direito belga conhecidas por «naamloze vennootschap»/«société anonyme», «commanditaire vennootschap op aandelen»/«société en commandite par actions», «besloten vennootschap met beperkte aansprakelijkheid»/«société privée à responsabilité limitée», bem como os organismos de direito público que operam em regime de direito privado;
 
@@ -28,4 +28,26 @@ m) Sociedades de direito finlandês conhecidas por «osakeyhtiö/aktiebolag», �
 
 n) Sociedades de direito sueco conhecidas por «aktiebolag» e «försäkringsaktiebolag»;
 
-o) Sociedades constituídas de acordo com o direito do Reino Unido.
+o) Sociedades constituídas de acordo com o direito do Reino Unido;
+
+p) As sociedades de direito checo conhecidas por: «akciová společnost», «společnost s ručením omezeným», «veřejná obchodní společnost», «komanditní společnost», «družstvo»;
+
+q) As sociedades de direito estónio conhecidas por: «täisühing», «usaldusühing», «osaühing», «aktsiaselts», «tulundusühistu»;
+
+r) As sociedades de direito cipriota denominadas sociedades constituídas em conformidade com o direito das sociedades, os organismos públicos e outros organismos assimilados a sociedades pela legislação relativa ao imposto sobre os rendimentos;
+
+s) As sociedades de direito letão conhecidas por: «akciju sabiedrība», «sabiedrība ar ierobežotu atbildību»;
+
+t) As sociedades constituídas segundo o direito lituano;
+
+u) As sociedades de direito húngaro conhecidas por: «közkereseti társaság», «betéti társaság», «közös vállalat», «korlátolt felelősségű társaság», «részvénytársaság», «egyesülés», «közhasznú társaság», «szövetkezet»;
+
+v) As sociedades de direito maltês conhecidas por: «Kumpaniji ta’ Responsabilita’ Limitata», «Soċjetajiet in akkomandita li l-kapital tagħhom maqsum f’azzjonijiet»;
+
+w) As sociedades de direito polaco conhecidas por: «spółka akcyjna», «spółka z ograniczoną odpowiedzialnością»;
+
+x) As sociedades de direito esloveno conhecidas por: «delniška družba», «komanditna delniška družba», «komanditna družba», «družba z omejeno odgovornostjo», «družba z neomejeno odgovornostjo»;
+
+y) As sociedades de direito eslovaco conhecidas por: «akciová spoločnos», «spoločnosť s ručením obmedzeným», «komanditná spoločnos», «verejná obchodná spoločnos», «družstvo».
+
+---
