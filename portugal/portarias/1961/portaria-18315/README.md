@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-03-11 | Portaria n.º 18315 |
+| 1963-05-08 | leis-portugal (ato por identificar) |
