@@ -8,9 +8,11 @@ Considerando a necessidade de regulamentação de aspectos processuais de atribu
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Para o corrente ano, relativamente às indemnizações compensatórias com vencimento em 1 de Setembro de 1992, o prazo de inscrição ou reinscrição decorre entre 17 de Fevereiro e 31 de Março.
+1.º Para o corrente ano, relativamente às indemnizações compensatórias com vencimento em 1 de Setembro de 1993, o prazo de inscrição ou reinscrição decorre entre 15 de Março e 30 de Abril.
 
-2.º O prazo de reclamação relativo às indemnizações compensatórias de 1991 termina a 31 de Março do corrente ano.
+2.º O prazo de reclamação relativo às indemnizações compensatórias de 1992 termina a 30 de Abril do corrente ano.
+
+> Alterado pelo/a [Portaria n.º 355/93](https://diariodarepublica.pt/dr/detalhe/portaria/355-1993-678800), publicado em 1993-03-25.
 
 3.º No caso de o agricultor se inscrever pela primeira vez, deve apresentar conjuntamente com o requerimento e o formulário, devidamente preenchidos:
 
