@@ -147,3 +147,21 @@
 [Artigo 66.º — (Imposto do selo nos processos judiciais)](artigo-0066.md)
 
 [Artigo 67.º — (Entrada em vigor)](artigo-0067.md)
+
+[Assinatura](assinatura.md)
+
+## Anexos à Lei n.º 2-B/85, de 28 de Fevereiro
+
+[MAPA I — Receitas do Estado](mapa-i/anexo.md)
+
+[MAPA II — Despesas por departamentos do Estado e capítulos](mapa-ii/anexo.md)
+
+[MAPA III — Despesas por grandes agrupamentos económicos](mapa-iii/anexo.md)
+
+[MAPA IV — Classificação funcional das despesas públicas](mapa-iv/anexo.md)
+
+[MAPA V — Orçamento da Segurança Social para 1985](mapa-v/anexo.md)
+
+[MAPA VI — Verbas a distribuir pelos municípios nos termos do artigo 7.º do Decreto-Lei n.º 98/84, de 29 de Março](mapa-vi/anexo.md)
+
+[MAPA VII — Programas e projectos plurianuais](mapa-vii/anexo.md)

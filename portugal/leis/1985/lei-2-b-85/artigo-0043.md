@@ -6,4 +6,6 @@ a) Prorrogar, até 31 de Dezembro de 1985, o prazo fixado no artigo 4.º da Lei 
 
 b) Alargar às empresas públicas que celebrem até 31 de Dezembro de 1985 acordo de saneamento económico-financeiro ao abrigo do Decreto-Lei n.º 353-C/77, de 29 de Agosto, os benefícios fiscais indicados na legislação referida na alínea anterior;
 
-c) Estabelecer que até à publicação da lei prevista no artigo 1.º do Decreto-Lei n.º 125/79, de 10 de Maio, podem ser concedidos às empresas assistidas pela PAREMPRESA - Sociedade Parabancária para a Recuperação de Empresas, S. A. R. L., entre os benefícios previstos nas Leis n.os 36/77 e 39/77, ambas de 17 de Junho, os que se mostrem indispensáveis à recuperação das mesmas.
+c) Estabelecer que até à publicação da lei prevista no artigo 12.º do Decreto-Lei n.º 125/79, de 10 de Maio, podem ser concedidos às empresas assistidas pela PAREMPRESA - Sociedade Parabancária para a Recuperação de Empresas, S. A. R. L., entre os benefícios previstos nas Leis n.os 36/77 e 39/77, ambas de 17 de Junho, os que se mostrem indispensáveis à recuperação das mesmas.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 91/1985, Série I de 1985-04-19](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-324326), em vigor a partir de 1985-04-19

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-02-28 | Lei n.º 2-B/85 |
+| 1985-04-19 | Declaração |
