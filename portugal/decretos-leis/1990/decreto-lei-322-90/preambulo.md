@@ -39,3 +39,5 @@ No desenvolvimento do regime jurídico estabelecido pela Lei n.º 28/84, de 14 d
 > Alterado pelo/a [Declaração - Diário da República n.º 300/1990, Suplemento n.º 5, Série I de 1990-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-247073), em vigor a partir de 1990-12-31
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 141/91 - Diário da República n.º 83/1991, Série I-A de 1991-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1991-616263), em vigor a partir de 1991-07-01
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 265/99 - Diário da República n.º 162/1999, Série I-A de 1999-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1999-357518), em vigor a partir de 1999-08-01

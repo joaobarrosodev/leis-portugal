@@ -58,6 +58,8 @@
 
 ##### Subsecção III — Do subsídio por assistência de terceira pessoa
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 265/99 - Diário da República n.º 162/1999, Série I-A de 1999-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1999-357518), em vigor a partir de 1999-08-01
+
 [Artigo 20.º — Condição de atribuição](artigo-0020.md)
 
 [Artigo 21.º — Caracterização da situação de dependência](artigo-0021.md)
@@ -85,6 +87,8 @@
 [Artigo 30.º — Prestações adicionais de pensão](artigo-0030.md)
 
 #### Secção II — Do montante do subsídio por assistência de terceira pessoa
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 265/99 - Diário da República n.º 162/1999, Série I-A de 1999-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1999-357518), em vigor a partir de 1999-08-01
 
 [Artigo 31.º — Valor do subsídio](artigo-0031.md)
 
@@ -121,6 +125,8 @@
 [Artigo 42.º — Momento da cessação da pensão](artigo-0042.md)
 
 #### Secção II — Do início e cessação do subsídio por assistência de terceira pessoa
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 265/99 - Diário da República n.º 162/1999, Série I-A de 1999-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1999-357518), em vigor a partir de 1999-08-01
 
 [Artigo 43.º — Início](artigo-0043.md)
 
