@@ -28,7 +28,9 @@ Zona C:
 
 Nome completo do utente, data de nascimento (ano com quatro dígitos, mês e dia), designação da sub-região de saúde, centro de saúde e sede ou extensão da residência do utente.
 
-No lado direito a data de emissão do cartão (ano com quatro dígitos, mês e dia) e, no canto inferior direito, o código de barras que represente o número de identificação do utente.
+No lado direito a data de emissão do cartão (ano com quatro dígitos, mês e dia) e, no canto inferior direito, o código de barras que represente o número de identificação do utente e a existência - sim ou não - de: regime especial de comparticipação de medicamentos; isenção de taxas moderadoras; outras situações de isenção e subsistema de saúde ou seguradora.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 6-R/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-r-1997-602496), publicado em 1997-03-31.
 
 Verso
 
@@ -36,7 +38,9 @@ Zona D:
 
 Fita magnética contendo as seguintes informações sobre o utente:
 
-Número de identificação, nome completo, data de nascimento, sexo, naturalidade, nacionalidade, região de saúde, sub-região de saúde, centro de saúde - sede e ou extensão - da residência do utente, subsistema de saúde/seguradora que suporta/comparticipa nos encargos com saúde, respectivo número de beneficiário/apólice e data de validade, existência - sim ou não - de: regime especial de comparticipação de medicamentos e respectiva data de validade; isenção de taxas moderadoras e respectiva data de validade, e outras situações de isenção, com a respectiva data de validade.
+Número de identificação, nome completo, data de nascimento, sexo, naturalidade, nacionalidade, região de saúde, sub-região de saúde, centro de saúde - sede e ou extensão - da residência do utente, subsistema de saúde/seguradora que suporta/comparticipa nos encargos com saúde, respectivo número de beneficiário/apólice e data de validade, código de: regime especial de comparticipação de medicamentos e respectiva data de validade; isenção de taxas moderadoras e respectiva data de validade, e outras situações de isenção, com a respectiva data de validade.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 6-R/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-r-1997-602496), publicado em 1997-03-31.
 
 Zona E:
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-03-06 | Portaria n.º 161-A/97 |
+| 1997-03-31 | Declaração de Rectificação n.º 6-R/97 |
