@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Cervos, município de Montalegre, com uma área de 1975 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Cervos, município de Montalegre, com uma área de 1970 ha.
+
+> Alterado pelo/a [Portaria n.º 1001/95](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1995-434667), publicado em 1995-08-19.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores do Leiranco (registo no Instituto Florestal n.º 1.1266.92), com sede em Cervos, Montalegre, a zona de caça associativa do Leiranco (processo n.º 1559 do Instituto Florestal).
 
