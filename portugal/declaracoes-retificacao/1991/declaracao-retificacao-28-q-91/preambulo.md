@@ -6,6 +6,8 @@ No cap. 05, div. 03, subdiv. 01, onde se lê «C. E. 07.01.07 - Material de info
 
 No cap. 07, div. 01, onde se lê «C. E. 07.01.08 - Maquin. e equipamento - 14694 contos» deve ler-se «C.E. 07.01.08 - Maquin. e equipamento - 14690 contos».
 
-No cap. 60, div. 01, subdiv. 09, onde se lê «C. E. 09.07.00 - B - Execução de avales - 3930000 contos» deve ler-se «C. E. 07.07.00 - B - Execução de avales - 2930000 contos».
+No cap. 60, div. 01, subdiv. 09, onde se lê «C. E. 09.07.00 - B - Execução de avales - 3930000 contos» deve ler-se «C. E. 09.07.00 - B - Execução de avales - 2930000 contos».
+
+> Alterado pelo/a [Declaração de Rectificação n.º 83/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/83-1991-459577), publicado em 1991-04-30.
 
 Secretaria-Geral da Presidência do Conselho de Ministros, 25 de Fevereiro de 1991. - O Secretário-Geral, França Martins.
