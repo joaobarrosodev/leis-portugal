@@ -4,7 +4,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Marinha, nos termos d
 
 1.º A coluna relativa ao gabinete do chefe do Estado-Maior da Armada do quadro anexo à [Portaria n.º 20170](https://diariodarepublica.pt/dr/detalhe/portaria/20170-1963-688237), de 15 de Novembro de 1963, passa a incluir, na parte respeitante a oficiais, os seguintes:
 
-Capitão-de-mar-e-guerra ... 1
+Capitão-de-mar-e-guerra ou capitão-de-fragata ... 1
+
+> Alterado pelo/a [Portaria n.º 799/74](https://diariodarepublica.pt/dr/detalhe/portaria/799-1974-466852), publicado em 1974-12-09.
 
 Capitão-tenente ... (e) 1
 
