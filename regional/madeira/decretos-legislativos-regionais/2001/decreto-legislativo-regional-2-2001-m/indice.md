@@ -13,3 +13,5 @@
 [Artigo 5.º — Implementação](artigo-0006.md)
 
 [Artigo 6.º — Produção de efeitos](artigo-0007.md)
+
+[Assinatura](assinatura.md)
