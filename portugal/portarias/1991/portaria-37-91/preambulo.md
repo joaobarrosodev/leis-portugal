@@ -16,4 +16,6 @@ Ministério do Comércio e Turismo.
 
 Assinada em 14 de Dezembro de 1990.
 
-Pelo Ministro do Comércio e Turismo, Miguel António Igrejas Horta e Costa, Secretário de Estado do Comércio Externo.
+Pelo Ministro do Comércio e Turismo, José António Leite de Araújo, Secretário de Estado do Comércio Interno.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 16/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-1991-444264), publicado em 1991-01-31.
