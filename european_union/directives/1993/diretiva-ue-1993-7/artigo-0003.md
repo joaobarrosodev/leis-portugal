@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3.º
 
 Cada Estado-membro designará uma ou mais autoridades centrais que exercerão as funções previstas na presente directiva.
 

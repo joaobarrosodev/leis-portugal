@@ -1,4 +1,4 @@
-###### Artigo 18o
+###### Artigo 18.º
 
 Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva, o mais tardar, no prazo de nove meses a partir da sua adopção, excepto em relação ao Reino da Bélgica, à República Federal da Alemanha e ao Reino dos Países Baixos, que devem adaptar-se à presente directiva, o mais tardar, doze meses a partir da data da sua adopção.
 

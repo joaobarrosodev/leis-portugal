@@ -1,4 +1,4 @@
-###### Artigo 16o
+###### Artigo 16.º
 
 1. Os Estados-membros apresentarão à Comissão, trienalmente e pela primeira vez em Fevereiro de 1996, um relatório sobre a aplicação da presente directiva.
 

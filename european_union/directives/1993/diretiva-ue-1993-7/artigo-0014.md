@@ -1,4 +1,4 @@
-###### Artigo 14o
+###### Artigo 14.º
 
 1. Os Estados-membros podem alargar a obrigatoriedade de restituição a outras categorias de bens culturais para além das previstas no anexo.
 
