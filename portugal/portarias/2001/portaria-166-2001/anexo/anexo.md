@@ -12,10 +12,14 @@ QUADRO N.º 1
 
 1.º ano
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/03/056b00/12451247.pdf)](https://files.diariodarepublica.pt/1s/2001/03/056b00/12451247.pdf)
+[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/02/034b00/10651066.pdf)
+
+> Alterado pelo/a [Portaria n.º 136/2002](https://diariodarepublica.pt/dr/detalhe/portaria/136-2002-273668), publicado em 2002-02-09.
 
 QUADRO N.º 2
 
 2.º ano
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/03/056b00/12451247.pdf)](https://files.diariodarepublica.pt/1s/2001/03/056b00/12451247.pdf)
+[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/09/208b00/58015803.pdf)](https://files.diariodarepublica.pt/1s/2001/09/208b00/58015803.pdf)
+
+> Alterado pelo/a [Portaria n.º 1090/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1090-2001-629578), publicado em 2001-09-07.
