@@ -6,7 +6,7 @@ a) 1$00 para a gasolina super com chumbo e para a gasolina sem chumbo IO 95;
 
 b) 5% para o gasóleo, excepto o disposto na alínea c);
 
-c) 8% para o gasóleo utilizado na actividade agrícola;
+c) 3,5% para o gasóleo utilizado na actividade agrícola;
 
 d) 0$50 para o fuelóleo com teor de enxofre superior a 1%.
 
@@ -15,5 +15,7 @@ d) 0$50 para o fuelóleo com teor de enxofre superior a 1%.
 3 - Os preços máximos de venda ao público da gasolina super com chumbo, da gasolina sem chumbo IO 95 e do gasóleo são fixados em escudos exactos.
 
 4 - Os preços máximos de venda ao público do fuelóleo com teor de enxofre superior a 1% são fixados em escudos exactos ou em meios escudos exactos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 759-A/96 - Diário da República n.º 298/1996, 1º Suplemento, Série I-B de 1996-12-26](https://diariodarepublica.pt/dr/detalhe/portaria/759-a-1996-375190), em vigor a partir de 1996-12-27
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 575-A/96 - Diário da República n.º 238/1996, 1º Suplemento, Série I-B de 1996-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/575-a-1996-245882), em vigor a partir de 1996-10-15
