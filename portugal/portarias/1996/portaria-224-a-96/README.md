@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-12-23 | Portaria n.º 1102-A/99 |
 | 2000-01-06 | Portaria n.º 5-B/2000 |
 | 2000-01-20 | Portaria n.º 16-B/2000 |
+| 2000-03-02 | Portaria n.º 116-B/2000 |
