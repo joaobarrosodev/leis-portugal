@@ -1,0 +1,79 @@
+# Decreto-Lei n.º 189/88
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Actividade de produção de energia eléctrica](artigo-0001.md)
+
+[Artigo 2.º — Imparcialidade](artigo-0002.md)
+
+### Capítulo II — Meios
+
+[Artigo 3.º — Normas gerais](artigo-0003.md)
+
+[Artigo 4.º — Expropriações por utilidade pública](artigo-0004.md)
+
+[Artigo 5.º — Cedência de bens do domínio privado](artigo-0005.md)
+
+[Artigo 6.º — Utilização de bens do domínio público](artigo-0006.md)
+
+[Artigo 7.º — Obras hidroeléctricas](artigo-0007.md)
+
+[Artigo 8.º — Servidões administrativas](artigo-0008.md)
+
+### Capítulo III — Requisitos técnicos e de segurança
+
+#### Secção I — Condições técnicas gerais
+
+[Artigo 10.º — Ligação à rede receptora](artigo-0010.md)
+
+[Artigo 11.º — Limites de potência](artigo-0011.md)
+
+[Artigo 12.º — Factor de potência](artigo-0012.md)
+
+[Artigo 13.º — Distorção harmónica](artigo-0013.md)
+
+#### Secção II — Protecções
+
+[Artigo 14.º — Geral](artigo-0014.md)
+
+#### Secção III — Condições técnicas especiais
+
+[Artigo 15.º — Ligação de geradores assíncronos](artigo-0015.md)
+
+[Artigo 16.º — Ligação de geradores síncronos](artigo-0016.md)
+
+[Artigo 17.º — Regime de neutro](artigo-0017.md)
+
+#### Secção IV — Medida da energia fornecida pelo produtor
+
+[Artigo 18.º — Equipamentos e regras técnicas de medida](artigo-0018.md)
+
+#### Secção V — Projecto e vistoria
+
+[Artigo 19.º — Elaboração do projecto e vistoria da instalação](artigo-0019.md)
+
+[Artigo 20.º — Exploração e inspecções](artigo-0020.md)
+
+### Capítulo IV — Facturação da energia pelo produtor
+
+[Artigo 21.º — Diagramas previstos](artigo-0021.md)
+
+[Artigo 22.º — Tarifa de venda](artigo-0022.md)
+
+[Artigo 23.º — Garantia do Estado](artigo-0023.md)
+
+[Artigo 24.º — Independência de facturações](artigo-0024.md)
+
+### Capítulo V — Incentivos
+
+[Artigo 25.º — Investimento estrangeiro](artigo-0025.md)
+
+### Capítulo VI — Distribuição autónoma de energia
+
+[Artigo 26.º — Distribuição em rede própria](artigo-0026.md)
+
+### Capítulo VII
+
+[Artigo 27.º — Disposições finais](artigo-0027.md)
