@@ -30,7 +30,7 @@
 
 ### Capítulo III — Do exercício da acção popular
 
-[Artigo 12.º — Acção procedimental administrativa e acção popular civil](artigo-0012.md)
+[Artigo 12.º — Acção popular administrativa e acção popular civil](artigo-0012.md)
 
 [Artigo 13.º — Regime especial de indeferimento da petição inicial](artigo-0013.md)
 
@@ -67,3 +67,5 @@
 [Artigo 27.º — Ressalva de casos especiais](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
