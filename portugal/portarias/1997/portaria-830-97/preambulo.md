@@ -14,7 +14,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Fronteira, com uma área de 510,6470 ha.
 
-2.º Pela presente portaria é concessionada, até 1 de Julho de 2011, ao Clube de Caçadores de Fronteira (registo na Direcção-Geral das Florestas n.º 4.185.87), com sede na Rua de Avis, 15, 1.º, direito, Fronteira, a zona de caça associativa (processo n.º 376 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, até 1 de Junho de 2011, ao Clube de Caçadores de Fronteira (registo na Direcção-Geral das Florestas n.º 4.185.87), com sede na Rua de Avis, 15, 1.º, direito, Fronteira, a zona de caça associativa (processo n.º 376 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 522/98](https://diariodarepublica.pt/dr/detalhe/portaria/522-1998-437798), publicado em 1998-08-14.
 
 3.º O Clube de Caçadores de Fronteira, como entidade gestora da zona de caça associativa concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
