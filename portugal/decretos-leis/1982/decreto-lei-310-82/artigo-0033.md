@@ -8,6 +8,8 @@
 
 4 - O disposto no número anterior não prejudica a candidatura a eventual concurso para o lugar do quadro da instituição referida.
 
-5 - Os médicos das condições do n.º 2 do presente artigo que não consigam integração em nenhum quadro, terão garantia de colocação findo o prazo referido, na situação que melhor convier aos serviços, dentro da sua área profissional.
+5 - (Revogado.)
 
-6 - Aos internos do internato complementar que não concluam o respectivo internato será garantido lugar como clínico geral.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 12-A/86 - Diário da República n.º 16/1986, 1º Suplemento, Série I de 1986-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-1986-598165), em vigor a partir de 1986-01-25

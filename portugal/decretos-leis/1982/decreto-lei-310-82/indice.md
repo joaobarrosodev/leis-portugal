@@ -113,3 +113,5 @@
 [Artigo 44.º — (Entrada em vigor)](artigo-0044.md)
 
 [Artigo 45.º — (Interpretação)](artigo-0045.md)
+
+[Assinatura](assinatura.md)

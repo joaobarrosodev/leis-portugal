@@ -28,7 +28,7 @@ d) Modalidades de formação contínua, para formação profissional complementa
 
 7 - Os internatos e ciclos de estudos especiais obedecem a regulamentos especiais, a aprovar por portaria do Ministro dos Assuntos Sociais.
 
-8 - Enquanto se mantiverem em período de formação sujeitos ao regulamento dos internatos, os médicos consideram-se sem vínculo definitivo à função pública, com direito à remuneração estabelecida para o internato que frequentem.
+8 - O internato geral não confere aos médicos que o frequentam qualquer vínculo à função pública, sendo-lhe atribuído um subsídio mensal de montante a fixar em despacho dos Ministros das Finanças e da Saúde.
 
 9 - Os ciclos de estudos especiais são instituídos com vista ao aperfeiçoamento em áreas específicas de actividades, conexas com o exercício profissional diferenciado.
 
@@ -45,3 +45,5 @@ d) Modalidades de formação contínua, para formação profissional complementa
 15 - São garantidos aos médicos de todas as carreiras meios de actualização permanente e reciclagem através de cursos e seminários de promoção profissional, permitindo-se-lhes a utilização de 15 dias por ano, em comissão gratuita de serviço.
 
 16 - Aos médicos com funções de direcção ou gestão serão facultados cursos ou seminários relativos a estas áreas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 12-A/86 - Diário da República n.º 16/1986, 1º Suplemento, Série I de 1986-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-1986-598165), em vigor a partir de 1986-01-25
