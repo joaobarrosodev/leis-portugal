@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-09-10 | Decreto n.º 48573 |
+| 1972-03-07 | leis-portugal (ato por identificar) |
