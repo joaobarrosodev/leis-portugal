@@ -74,7 +74,7 @@
 
 [Artigo 31.º — Quadro de pessoal da função pública](artigo-0031.md)
 
-[Artigo 32.º — Regime de contrato individual de trabalho](artigo-0032.md)
+[Artigo 32.º — Regime de contratação](artigo-0032.md)
 
 [Artigo 33.º — Pessoal convidado](artigo-0033.md)
 
