@@ -1,0 +1,17 @@
+###### Artigo 6.º — Condições e conteúdo do título de emissão de gases com efeito de estufa
+
+1. O título de emissão de gases com efeito de estufa, pelo qual é permitida a emissão de gases com efeito de estufa de uma parte ou da totalidade de uma instalação, é emitido pela autoridade competente mediante prova de que o operador é capaz de monitorizar e comunicar as emissões.
+
+O título de emissão de gases com efeito de estufa pode abranger uma ou mais instalações no mesmo local, exploradas pelo mesmo operador.
+
+2. Os títulos de emissão de gases com efeito de estufa devem incluir os seguintes elementos:
+
+a) Nome e endereço do operador;
+
+b) Descrição das actividades e emissões da instalação;
+
+c) Requisitos de monitorização, especificando a metodologia e a frequência do exercício dessa monitorização;
+
+d) Regras de comunicação de informações; e
+
+e) A obrigação de devolver licenças de emissão equivalentes ao total das emissões da instalação em cada ano civil, verificadas em conformidade com o artigo 15.o, no prazo de quatro meses a contar do termo do ano em causa.

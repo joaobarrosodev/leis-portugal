@@ -1,0 +1,9 @@
+###### Artigo 16.º — Sanções
+
+1. Os Estados-Membros devem estabelecer as regras relativas às sanções aplicáveis em caso de infracção às disposições nacionais aprovadas por força da presente directiva e tomar todas as medidas necessárias para garantir a sua aplicação. As sanções impostas devem ser efectivas, proporcionadas e dissuasivas. Os Estados-Membros devem notificar as referidas disposições à Comissão até 31 de Dezembro de 2003, devendo notificá-la o mais rapidamente possível de qualquer alteração posterior que lhes diga respeito.
+
+2. Os Estados-Membros devem assegurar a publicação dos nomes dos operadores que não devolvam licenças de emissão suficientes nos termos do n.o 3 do artigo 12.o
+
+3. Os Estados-Membros devem assegurar que os operadores de instalações que não devolvam, até 30 de Abril de cada ano, licenças de emissão suficientes para cobrir as suas emissões no ano anterior sejam obrigados a pagar uma multa pelas emissões excedentárias. A multa por emissões excedentárias será igual a 100 euros por cada tonelada de equivalente dióxido de carbono emitida pela instalação relativamente à qual o operador não tenha devolvido licenças. O pagamento da multa por emissões excedentárias não dispensa o operador da obrigação de devolver uma quantidade de licenças de emissão equivalente às emissões excedentárias aquando da devolução das licenças de emissão relativas ao ano civil subsequente.
+
+4. Durante o período de três anos com início em 1 de Janeiro de 2005, os Estados-Membros devem aplicar uma multa por emissões excedentárias mais baixa, igual a 40 euros por cada tonelada de equivalente dióxido de carbono emitida pela instalação relativamente à qual o operador não tenha devolvido licenças. O pagamento da multa por emissões excedentárias não dispensa o operador da obrigação de devolver uma quantidade de licenças de emissão equivalente às emissões excedentárias aquando da devolução das licenças de emissão relativas ao ano civil subsequente.

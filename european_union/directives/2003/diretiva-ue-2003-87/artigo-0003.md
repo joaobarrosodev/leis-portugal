@@ -1,0 +1,23 @@
+###### Artigo 3.º — Definições
+
+Para efeitos da presente directiva, entende-se por:
+
+a) «Licença de emissão», a licença de emitir uma tonelada de equivalente dióxido de carbono durante um determinado período, que só é válido para efeitos do cumprimento da presente directiva e que é transferível em conformidade com as suas disposições;
+
+b) «Emissão», a libertação de gases com efeito de estufa na atmosfera a partir de fontes existentes numa instalação;
+
+c) «Gases com efeito de estufa», os gases enumerados no anexo II;
+
+d) «Título de emissão de gases com efeito de estufa», o título emitido de acordo com o disposto nos artigos 5.o e 6.o;
+
+e) «Instalação», a unidade técnica fixa onde se realizam uma ou mais das actividades enumeradas no anexo I e quaisquer outras actividades directamente associadas que tenham uma relação técnica com as actividades realizadas nesse local e que possam ter influência nas emissões e na poluição;
+
+f) «Operador», qualquer pessoa que explore ou controle uma instalação ou, caso a legislação nacional o preveja, em quem tenha sido delegado um poder económico decisivo sobre o funcionamento técnico da instalação;
+
+g) «Pessoa», qualquer pessoa singular ou colectiva;
+
+h) «Novo operador», qualquer instalação que desenvolva uma ou mais actividades assinaladas no anexo I, que tenha obtido um título ou uma actualização do título de emissão de gases com efeito de estufa, em virtude de uma alteração na natureza ou funcionamento ou de uma extensão da instalação, no seguimento da notificação à Comissão do plano nacional de atribuição;
+
+i) «Público», uma ou mais pessoas e, em conformidade com a legislação ou práticas nacionais, associações, organizações ou grupos de pessoas;
+
+j) «Tonelada de equivalente dióxido de carbono», uma tonelada métrica de dióxido de carbono (CO2) ou uma quantidade de qualquer outro gás com efeito de estufa referido no anexo II com um potencial de aquecimento global equivalente.
