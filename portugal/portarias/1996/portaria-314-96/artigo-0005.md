@@ -1,5 +1,5 @@
 ###### Artigo 5.º — Forma de concessão do apoio directo
 
-1 - Os apoios financeiros previstos no presente Regulamento são atribuídos mediante concurso.
+(Revogado.)
 
-2 - Compete ao Ministro da Cultura determinar o número de concursos a realizar anualmente.
+> Revogado pelo/a [Portaria n.º 482/2001](https://diariodarepublica.pt/dr/detalhe/portaria/482-2001-313815), publicado em 2001-05-10.

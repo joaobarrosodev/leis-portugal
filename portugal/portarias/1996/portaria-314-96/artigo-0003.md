@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Modalidade de apoio financeiro
 
-O financiamento directo a conceder pelo IPACA reveste unicamente a forma de subsídio a fundo perdido.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 482/2001](https://diariodarepublica.pt/dr/detalhe/portaria/482-2001-313815), publicado em 2001-05-10.

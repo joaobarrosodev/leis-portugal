@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Desistência
 
-1 - Os beneficiários podem desistir do apoio concedido até ao momento da celebração do acordo de apoio financeiro referido no artigo 12.º
+(Revogado.)
 
-2 - Em caso de desistência, o apoio financeiro reverte a favor do candidato ordenado imediatamente a seguir na lista final aprovada.
+> Revogado pelo/a [Portaria n.º 482/2001](https://diariodarepublica.pt/dr/detalhe/portaria/482-2001-313815), publicado em 2001-05-10.
