@@ -14,4 +14,8 @@
 
 [Artigo 6.º — Expropriações e acordos de colaboração técnico-financeira](artigo-0006.md)
 
+[Artigo 6.º-A — Acesso a acções financiadas](artigo-0006-a.md)
+
 [Artigo 7.º — Duração e efeitos suspensivos](artigo-0007.md)
+
+[Assinatura](assinatura.md)
