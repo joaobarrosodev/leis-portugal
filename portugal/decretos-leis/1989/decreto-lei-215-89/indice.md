@@ -144,7 +144,7 @@
 
 [Artigo 39.º — «Conta poupança-reformados»](anexo/artigo-0039.md)
 
-[Artigo 40.º — «Conta poupança-emigrantes» e outras](anexo/artigo-0040.md)
+[Artigo 40.º — «Conta Poupança-Emigrantes» e outras](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
