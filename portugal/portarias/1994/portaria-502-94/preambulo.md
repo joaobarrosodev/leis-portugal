@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Colmeal, município de Figueira de Castelo Rodrigo, com uma área de 2000 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Colmeal, município de Figueira de Castelo Rodrigo, com uma área 1997,30 ha.
+
+> Alterado pelo/a [Portaria n.º 482/95](https://diariodarepublica.pt/dr/detalhe/portaria/482-1995-503672), publicado em 1995-05-20.
 
 2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a Paulo Jorge Ramos de Meireles Pereira, entidade equiparada a pessoa colectiva com o n.º 813294762 e sede na Rua da Vigorosa, 594, 3.º, Porto, a zona de caça turística dos Luzelos (processo n.º 1555 do Instituto Florestal).
 
