@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-04-23 | Decreto-Lei n.º 75-A/86 |
+| 1990-03-01 | leis-portugal (ato por identificar) |
