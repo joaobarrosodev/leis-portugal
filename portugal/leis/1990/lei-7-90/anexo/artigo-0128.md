@@ -20,12 +20,14 @@ QUADRO ANEXO A
 
 Escalões de competência disciplinar
 
-(ver documento original)
+(ver quadro no documento original)
 
 QUADRO ANEXO B
 
 Escalões de competência disciplinar
 
-(ver documento original)
+(ver quadro no documento original)
+
+> Alterado pelo/a Artigo 103.º do/a [Lei n.º 5/99 - Diário da República n.º 22/1999, Série I-A de 1999-01-27](https://diariodarepublica.pt/dr/detalhe/lei/5-1999-180022), em vigor a partir de 1999-02-26
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 255/95 - Diário da República n.º 227/1995, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1995-575732), em vigor a partir de 1995-10-05
