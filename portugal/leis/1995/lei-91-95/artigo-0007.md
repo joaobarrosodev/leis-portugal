@@ -6,6 +6,8 @@
 
 3 - O não preenchimento de qualquer dos requisitos previstos neste artigo constitui fundamento de indeferimento do pedido de legalização.
 
-4 - O instrumento da reconversão estabelece o prazo em que os donos das construções com ele não conformes e que não preencham os requisitos mínimos de habitabilidade são obrigados a proceder às alterações necessárias.
+4 - O instrumento de reconversão estabelece o prazo em que os donos das construções com ele não conformes são obrigados a proceder às alterações necessárias.
 
 5 - A demolição e alteração de qualquer construção para cumprimento do instrumento de reconversão não confere ao respectivo dono direito a indemnização e constitui ónus sujeito a registo predial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

@@ -11,3 +11,9 @@ b) Sem o apoio da administração conjunta.
 3 - Na reconversão sem o apoio da administração conjunta, sem prejuízo do disposto no artigo 3.º, compete à câmara municipal realizar todos os actos previstos na presente lei relativos à emissão do título de reconversão e execução integral das infra-estruturas.
 
 4 - Os interessados a que se refere o artigo 9.º podem aderir individualmente ao processo de reconversão realizado sem o apoio da administração conjunta.
+
+5 - Na reconversão sem o apoio da administração conjunta a câmara municipal remete, conforme o caso, o alvará de loteamento ou a certidão do plano de pormenor à conservatória do registo predial, que procede à sua inscrição e dos ónus e outros factos sujeitos a registo deles constantes.
+
+6 - Nos casos previstos no número anterior a realização das inscrições é dispensada de preparo, competindo ao conservador notificar os interessados para o pagamento dos respectivos emolumentos, após a feitura do registo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

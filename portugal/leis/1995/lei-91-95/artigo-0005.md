@@ -2,10 +2,12 @@
 
 1 - Nas áreas de loteamento ou construção ilegais parcialmente classificadas como espaço urbano ou urbanizável no respectivo PMOT, a operação de reconversão pode abranger a sua totalidade, desde que se verifiquem cumulativamente os seguintes requisitos:
 
-a) A maior parte da área abrangida pela operação estar classificada como urbana ou urbanizável;
+a) A maior parte da área delimitada estar classificada como urbana ou urbanizável;
 
-b) A área não classificada como urbana ou urbanizável estar ocupada maioritariamente com construções destinadas a habitação própria e permanente que preencham as condições de salubridade e segurança previstas neste diploma e que se encontrem participadas na respectiva matriz à data da entrada em vigor da presente lei.
+b) A área não classificada como urbana ou urbanizável estar ocupada maioritariamente com construções destinadas a habitação própria que preencham as condições de salubridade e segurança previstas nesta lei e que se encontrem participadas na respectiva matriz à data da entrada em vigor da presente lei.
 
 2 - As áreas abrangidas por reserva ou servidão podem ser desafectadas até ao estrito limite do necessário à viabilização da operação de reconversão, desde que não seja posto em causa o conteúdo essencial ou o fim da reserva ou da servidão.
 
-3 - Nos casos previstos no presente artigo é obrigatória a execução de plano de pormenor de alteração do PMOT em vigor, nos termos do Decreto-Lei n.º 69/90, de 2 de Março.
+3 - Nos casos previstos neste artigo é obrigatória a alteração do PMOT em vigor.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

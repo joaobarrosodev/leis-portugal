@@ -1,9 +1,21 @@
-###### Artigo 30.º — Inscrição registral
+###### Artigo 30.º — Actos de registo predial e deveres fiscais
 
-1 - A câmara municipal remete o alvará de loteamento à conservatória do registo predial, que procede à sua inscrição e dos ónus e outros factos sujeitos a registo dele constantes e dá cumprimento ao disposto no n.º 3 do artigo 16.º do Decreto-Lei n.º 448/91, de 29 de Novembro.
+1 - A rectificação na descrição predial da área de prédio integrado em AUGI, quando promovida pela comissão de administração, não carece de prévia rectificação do título que serviu de base ao registo, desde que a diferença não seja superior a 15% para mais ou para menos relativamente à área constante na descrição predial, considerando-se imputada a diferença às áreas a integrar no domínio público.
 
-2 - Caso o alvará de loteamento respeite a prédio em compropriedade, a individualização dos lotes a que se refere o artigo 54.º do Código do Registo Predial só tem lugar simultaneamente com a inscrição de aquisição por divisão de coisa comum.
+2 - A requisição de registo que recaia sobre quota parte de prédio indiviso integrado em AUGI não carece de declaração complementar a que se refere o n.º 6 do artigo 42.º do Código do Registo Predial.
 
-3 - É dispensada a menção dos sujeitos passivos na inscrição da aquisição do lote por divisão de coisa comum.
+3 - O registo do alvará não dá lugar, de imediato, à abertura das novas descrições, que serão abertas quando for requerida a inscrição de aquisição.
 
-4 - Nos casos em que a AUGI compreender exclusivamente parcelas de terreno já destacadas, é inutilizada a descrição do prédio de que os lotes foram desanexados e são canceladas as inscrições.
+4 - A inscrição do alvará de loteamento e dos ónus e outros factos sujeitos a registo do mesmo constantes é instruída com os seguintes elementos:
+
+a) Alvará de loteamento;
+
+b) Prova da entrega na repartição de finanças de cópia do alvará de loteamento.
+
+5 - Caso o alvará de loteamento respeite a prédio em compropriedade, a individualização dos lotes a que se refere o artigo 54.º do Código do Registo Predial só tem lugar simultaneamente com a inscrição de aquisição por divisão de coisa comum.
+
+6 - É dispensada a menção dos sujeitos passivos na inscrição da aquisição do lote por divisão de coisa comum.
+
+7 - Nos prédios constituídos em compropriedade, o prazo de apresentação da declaração modelo n.º 129 para efeitos de inscrição do lote na matriz a que se refere o artigo 14.º do Código da Contribuição Autárquica conta-se a partir da data da inscrição da aquisição do lote por divisão de coisa comum.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

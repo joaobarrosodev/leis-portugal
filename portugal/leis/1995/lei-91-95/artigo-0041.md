@@ -4,10 +4,16 @@
 
 2 - Com a petição e contestação são indicados todos os meios de prova.
 
-3 - A citação é efectuada por carta registada com aviso de recepção, presumindo-se que a residência do citando é a que consta da inscrição do seu direito no registo predial.
+3 - Os interessados são citados para contestar no prazo de 15 dias, sendo advertidos, no acto de citação, de que a falta de contestação importa a condenação no projecto de divisão proposto.
 
-4 - Sendo devolvida a carta de citação, o tribunal ordena, oficiosamente e sem mais formalidades, a citação edital.
+4 - (Anterior n.º 3.)
 
-5 - É dispensado o louvado dos peritos para a composição dos quinhões.
+5 - Se o peso do duplicado da petição inicial e dos documentos que a acompanham exceder o limite estabelecido no regulamento para o serviço público de correios, a citação é acompanhada apenas da petição inicial e é feita com a advertência especial de que os duplicados dos documentos estão à disposição do citando na secretaria.
 
-6 - As custas do processo são suportadas pelos interessados na proporção do seu direito.
+6 - Sendo devolvida a carta de citação, o tribunal ordena, oficiosamente e sem mais formalidades, a citação edital.
+
+8 - É dispensado o louvado dos peritos para a composição dos quinhões.
+
+9 - As custas do processo são suportadas pelos interessados na proporção do seu direito.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

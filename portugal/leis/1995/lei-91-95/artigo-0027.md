@@ -2,8 +2,14 @@
 
 1 - Havendo lugar à execução de obras de urbanização, a caução de boa execução pode ser prestada nos termos gerais, caso a comissão de administração o declare no prazo de oito dias após a notificação da deliberação prevista no artigo anterior.
 
-2 - Na falta de indicação, no prazo referido no número anterior, considera-se que a caução é prestada por primeira hipoteca legal sobre todos os lotes que integram a AUGI.
+2 - Nos casos de deferimento tácito, o prazo a que se refere o número anterior contar-se-á da data do início da produção dos efeitos do acto.
 
-3 - A hipoteca legal é registada oficiosamente no acto de inscrição da autorização do loteamento, com base no respectivo título.
+3 - Na falta de indicação, no prazo referido no número anterior, considera-se que a caução é prestada por primeira hipoteca legal sobre todos os lotes que integram a AUGI.
 
-4 - Cada lote responde apenas pela parte do montante da garantia que lhe cabe nos termos fixados no alvará de loteamento, sendo lícito ao seu titular requerer a substituição da hipoteca legal por outro meio de caução admissível, valendo a deliberação camarária de aceitação como título bastante para o cancelamento da inscrição da hipoteca legal.
+4 - A hipoteca legal é registada oficiosamente no acto de inscrição da autorização do loteamento, com base no respectivo título.
+
+5 - Cada lote responde apenas pela parte do montante da garantia que lhe cabe nos termos fixados no alvará de loteamento, sendo lícito ao seu titular requerer a substituição da hipoteca legal por outro meio de caução admissível, valendo a deliberação camarária de aceitação como título bastante para o cancelamento da inscrição da hipoteca legal.
+
+6 - Em conformidade com o andamento dos trabalhos, mesmo em caso de prestação de caução por hipoteca legal, e mediante requerimento da comissão de administração, pode haver lugar à redução parcial das garantias, reportando-se a mesma, proporcionalmente, apenas aos lotes cujas comparticipações não estejam em mora.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

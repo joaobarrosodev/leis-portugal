@@ -7,3 +7,9 @@
 3 - A requerimento de qualquer proprietário, comproprietário ou da câmara municipal, deve a conservatória do registo predial emitir, gratuitamente e no prazo de 30 dias, uma certidão da descrição e de todos os registos em vigor sobre o prédio ou prédios da AUGI, a qual não pode servir para outro fim que não seja o de comprovar a legitimidade de participação na assembleia.
 
 4 - A câmara municipal pode participar na assembleia, mediante representante devidamente credenciado.
+
+5 - O representante da câmara municipal deve, durante o funcionamento da administração conjunta, procurar fornecer os esclarecimentos necessários e úteis de acordo com o previsto nesta lei.
+
+6 - Devem estar presentes nas assembleias de proprietários ou comproprietários os membros da comissão de fiscalização, sempre que sejam apreciadas matérias incluídas no âmbito das suas competências.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

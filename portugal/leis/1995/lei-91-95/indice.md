@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Áreas parcialmente classificadas como urbanas ou urbanizáveis](artigo-0005.md)
 
-[Artigo 6.º — Cedências](artigo-0006.md)
+[Artigo 6.º — Cedências e parâmetros urbanísticos](artigo-0006.md)
 
 [Artigo 7.º — Construções existentes](artigo-0007.md)
 
@@ -40,7 +40,15 @@
 
 [Artigo 16.º — Destituição da comissão de administração](artigo-0016.md)
 
+[Artigo 16.º-A — Comissão de fiscalização](artigo-0016-a.md)
+
+[Artigo 16.º-B — Competências da comissão de fiscalização](artigo-0016-b.md)
+
+[Artigo 16.º-C — Gestão financeira da AUGI](artigo-0016-c.md)
+
 [Artigo 17.º — Cessação da administração conjunta](artigo-0017.md)
+
+[Artigo 17.º-A — Informação prévia](artigo-0017-a.md)
 
 ### Capítulo IV — Do processo de reconversão
 
@@ -58,9 +66,9 @@
 
 [Artigo 23.º — Construções posteriores à deliberação de reconversão](artigo-0023.md)
 
-[Artigo 24.º — Autorização provisória de obras](artigo-0024.md)
+[Artigo 24.º — Deliberação sobre o pedido de licenciamento da operação de loteamento](artigo-0024.md)
 
-[Artigo 25.º — Deliberação final](artigo-0025.md)
+[Artigo 25.º — Deliberação sobre o pedido de licenciamento de obras de urbanização](artigo-0025.md)
 
 [Artigo 26.º — Conteúdo da deliberação](artigo-0026.md)
 
@@ -70,11 +78,11 @@
 
 [Artigo 29.º — Alvará de loteamento](artigo-0029.md)
 
-[Artigo 30.º — Inscrição registral](artigo-0030.md)
+[Artigo 30.º — Actos de registo predial e deveres fiscais](artigo-0030.md)
 
 #### Secção II — Reconversão por iniciativa municipal
 
-[Artigo 31.º — Plano de pormenor de reconversão](artigo-0031.md)
+[Artigo 31.º — Processos de reconversão por iniciativa municipal](artigo-0031.md)
 
 [Artigo 32.º — Modalidades de reconversão por iniciativa municipal](artigo-0032.md)
 
@@ -87,6 +95,8 @@
 [Artigo 35.º — Pedido de declaração da AUGI](artigo-0035.md)
 
 ### Capítulo V — Da divisão da coisa comum
+
+[Artigo 36.º — Modalidades de divisão](artigo-0036.md)
 
 #### Secção I — Divisão por acordo de uso
 
@@ -135,3 +145,5 @@
 [Artigo 56.º — Comparticipação nos custos das obras de urbanização](artigo-0056.md)
 
 [Artigo 57.º — Prazo de vigência](artigo-0057.md)
+
+[Assinatura](assinatura.md)

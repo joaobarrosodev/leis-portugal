@@ -8,6 +8,10 @@ a) A assembleia de proprietários ou comproprietários;
 
 b) A comissão de administração.
 
+c) A comissão de fiscalização.
+
 3 - A administração conjunta é instituída por iniciativa de qualquer proprietário ou comproprietário ou da câmara municipal, mediante convocatória da assembleia constitutiva.
 
 4 - A administração conjunta não goza de personalidade jurídica, mas fica obrigatoriamente sujeita a inscrição no Registo Nacional de Pessoas Colectivas, para efeitos de identificação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

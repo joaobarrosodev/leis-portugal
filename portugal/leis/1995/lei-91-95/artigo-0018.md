@@ -8,18 +8,22 @@ b) Memória descritiva e justificativa, que, em especial, deve fundamentar, se f
 
 c) Levantamento topográfico da AUGI;
 
-d) Planta que evidencie a realidade actual da AUGI e, nomeadamente, a repartição do solo emergente do loteamento de génese ilegal, com a indicação concreta da implantação, da área de construção e do número de pisos ou cérceas das construções existentes, identificando as que não cumprem o estudo de loteamento e os requisitos do Regulamento Geral das Edificações Urbanas ou de outras disposições legais aplicáveis;
+d) Planta que evidencie a realidade actual da AUGI e, nomeadamente, a repartição do solo emergente do loteamento de génese ilegal, com a indicação concreta da implantação, da área de construção, o número de pisos, as cérceas e as cotas de soleira das construções existentes, identificando ainda as construções que não cumpram os requisitos das várias disposições legais aplicáveis ao exterior das edificações, com indicação das construções a demolir e ou a alterar em face da proposta de reconversão;
 
 e) Planta síntese do loteamento pretendido;
 
 f) Listagem dos possuidores de cada uma das parcelas em que se subdividiu o loteamento ilegal, reportada à planta referida na alínea d) e à certidão registral;
 
-g) Projectos das redes viária, de electricidade, águas, esgotos e de arranjos de espaços exteriores, bem como o faseamento da sua execução;
+g) Pública-forma das actas das reuniões da assembleia onde tenham sido tomadas as deliberações previstas nas alíneas a), b) e c) do n.º 2 do artigo 10.º
 
-h) Orçamentos das obras de urbanização e de outras operações previstas;
+2 - Após a aprovação do loteamento, são apresentados na câmara municipal os seguintes elementos:
 
-i) Certidão das actas das reuniões da assembleia onde tenham sido tomadas as deliberações previstas nas alíneas a), b), c) e f) do n.º 2 do artigo 10.º
+a) Projectos das redes viária, de electricidade, de águas, de esgotos e de arranjos de espaços exteriores, bem como o faseamento da sua execução;
 
-2 - A câmara municipal pode dispensar a apresentação dos elementos referidos na alínea g) do número anterior, desde que seja reconhecido pelas entidades gestoras das redes que as mesmas já existem e estão em condições de funcionamento.
+b) Orçamento das obras de urbanização e de outras operações previstas, bem como a quota de comparticipação de cada lote nos custos de execução das obras e da caução legal, nos termos do n.º 3 do artigo 26.º
 
-3 - É sempre dispensada a apresentação de estudo de impacte ambiental.
+3 - A câmara municipal pode dispensar a apresentação dos elementos referidos na alínea a) do número anterior, desde que seja reconhecido pelas entidades gestoras das redes que as mesmas já existem e estão em condições de funcionamento.
+
+4 - É sempre dispensada a apresentação de estudo de impacte ambiental.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

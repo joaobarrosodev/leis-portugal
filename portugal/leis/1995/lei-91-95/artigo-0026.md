@@ -1,19 +1,9 @@
 ###### Artigo 26.º — Conteúdo da deliberação
 
-1 - A deliberação abrange a aprovação dos projectos de obras de urbanização e fixa ainda o montante da caução da sua boa execução.
+1 - Com a aprovação dos projectos de obras de urbanização, a câmara municipal fixa o montante da caução para a boa execução dos mesmos.
 
 2 - Na deliberação é fixada a quota de comparticipação de cada lote nos custos de execução das obras e da caução.
 
-3 - Cada lote comparticipa na totalidade dos custos referidos no número anterior na proporção da área de construção que lhe é atribuída no estudo de loteamento em relação à área total de construção de uso privado aprovado.
+3 - Se outro critério não for adoptado por deliberação fundamentada, cada lote comparticipa na totalidade dos custos referidos no número anterior na proporção da área de construção que lhe é atribuída no estudo de loteamento em relação à área total de construção de uso privado aprovada.
 
-4 - A deliberação incorpora ainda a identificação:
-
-a) Das construções a demolir e a alterar e o respectivo prazo, o qual não pode ser inferior a três anos;
-
-b) De outras condicionantes que impendem sobre o lote ou a construção que ficam sujeitas a registo;
-
-c) Das soluções previstas para a realização das expectativas dos interessados.
-
-5 - A moratória fixada na alínea a) do número anterior não é aplicável aos casos em que a câmara municipal fundamentadamente reconheça a necessidade de demolição urgente.
-
-6 - A falta de deliberação dentro do prazo fixado no n.º 1 do artigo 25.º é considerada para todos os efeitos como deferimento, considerando-se fixado em três anos o prazo máximo de manutenção temporária a que se refere o n.º 4.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

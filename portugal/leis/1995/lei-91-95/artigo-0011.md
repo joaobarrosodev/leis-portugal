@@ -13,3 +13,13 @@
 6 - Se as deliberações sobre as matérias constantes da ordem de trabalhos dependerem da consulta a peças escritas ou desenhadas, devem estas estar à disposição para tal fim, durante o prazo de antecedência do aviso convocatório, na sede da junta de freguesia, circunstância que deve constar também expressamente do texto da convocatória.
 
 7 - A convocatória da assembleia constitutiva da administração conjunta deve ser feita com antecedência mínima de 30 dias e ser enviada a quem nela tenha direito a participar, mediante registo postal e aviso de recepção.
+
+8 - No decurso do prazo que medeia entre o aviso da assembleia convocada para deliberar sobre o projecto de acordo de divisão da coisa comum e a realização da mesma, ficam à disposição na sede da junta ou juntas de freguesia, para consulta dos interessados, os seguintes elementos:
+
+a) Lista dos titulares inscritos do prédio, identificados, tanto quanto possível, nos termos da alínea e) do n.º 1 do artigo 93.º do Código do Registo Predial, com referência à quota indivisa que cada um detém e à inscrição que lhe corresponde, lista essa que se destina a ser assinada pelos próprios na assembleia, para verificação dos interessados presentes e respectivo número de votos;
+
+b) Cópia do alvará de loteamento;
+
+c) Projecto de divisão proposto.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

@@ -1,9 +1,7 @@
 ###### Artigo 39.º — Registo predial
 
-As inscrições de aquisição fundadas em divisão por acordo de uso são instruídas com os seguintes documentos:
+1 - A assembleia a que se refere o artigo anterior pode ter lugar antes de efectuada no registo predial a inscrição do alvará de loteamento.
 
-a) Título da reconversão, que pode ser o alvará de loteamento ou a certidão do plano de pormenor de reconversão;
+2 - A deliberação que aprova o acordo de divisão produz efeitos em relação ao comproprietário que tenha inscrito o seu direito após a publicação do aviso convocatório da respectiva assembleia.
 
-b) Acta da assembleia referida no artigo anterior;
-
-c) Prova da entrega na repartição de finanças do documento que constitui o título da reconversão.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19

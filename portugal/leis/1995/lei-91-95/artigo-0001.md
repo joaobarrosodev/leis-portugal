@@ -6,6 +6,12 @@
 
 3 - São ainda considerados AUGI os prédios ou conjuntos de prédios parcelados anteriormente à entrada em vigor do Decreto-Lei n.º 46673, de 29 de Novembro de 1965, quando predominantemente ocupados por construções não licenciadas.
 
-4 - As câmaras municipais ficam obrigadas a delimitar o perímetro e a fixar a modalidade de reconversão das AUGI existentes na área do município no prazo de 180 dias após a entrada em vigor da presente lei.
+4 - As câmaras municipais delimitam o perímetro e fixam a modalidade de reconversão das AUGI existentes na área do município, por sua iniciativa ou a requerimento de qualquer interessado, nos termos do artigo 35.º
 
-5 - As áreas de loteamento e construção ilegais não abrangidas pelo número anterior são objecto de estudo com vista à sua reafectação ao uso previsto em PMOT.
+5 - A delimitação do perímetro das AUGI é feita com recurso a qualquer meio gráfico, cadastral ou registral que identifique com clareza a área delimitada, a qual corresponde à área que, no entendimento da câmara municipal, deve ser objecto de um único processo de reconversão urbanística, podendo integrar um ou mais prédios contíguos.
+
+6 - Até à convocação da assembleia constitutiva da administração conjunta podem ser propostas alterações à delimitação das AUGI, fundamentadas, designadamente, no melhor conhecimento da realidade local, nos ajustamentos de escalas e na melhor delimitação técnica.
+
+7 - As áreas de loteamento e construções ilegais não abrangidos pelos n.os 2 e 3 são objecto de estudo com vista à sua reafectação ao uso previsto em PMOT.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 165/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), em vigor a partir de 1999-09-19
