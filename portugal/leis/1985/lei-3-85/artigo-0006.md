@@ -6,8 +6,10 @@ a) No caso da alínea a) do n.º 1 do artigo 4.º, pelo decurso do período de s
 
 b) No caso da alínea b) do n.º 1 do artigo 4.º por decisão absolutória ou equivalente, ou com o cumprimento da pena;
 
-c) Nos casos das alíneas c) e d) do n.º 1 do artigo 4.º, pela cessação da função incompatível com a de Deputado.
+c) No caso da alínea c) do n.º 1 do artigo 4.º, pela cessação da função incompatível com a de deputado.
 
 2 - Com a retoma pelo Deputado do exercício do mandato, cessam automaticamente todos os poderes do último Deputado da respectiva lista que nessa data esteja a exercer o mandato.
 
 3 - O regresso antecipado do Deputado não pode ocorrer antes de decorridos os 15 dias previstos no n.º 5 do artigo 5.º
+
+> Alterado pelo/a [Lei n.º 98/89](https://diariodarepublica.pt/dr/detalhe/lei/98-1989-551248), publicado em 1989-12-29.
