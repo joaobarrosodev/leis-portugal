@@ -8,11 +8,11 @@ b) Mestre encarregado do tráfego local;
 
 c) Vigia da marinha mercante;
 
-d) Mergulhador de 1.ª classe;
+d) (Revogado.)
 
-e) Mergulhador de 2.ª classe;
+e) (Revogado.)
 
-f) Mergulhador de 3.ª classe;
+f) (Revogado.)
 
 g) Apanhador de algas;
 
@@ -23,3 +23,5 @@ i) Ajudante de banheiro;
 j) Auxiliar de artes de pesca fixas e móveis.
 
 2 - As categorias referidas nas alíneas h), i) e j) do número anterior serão extintas quando todos os marítimos que as possuam, à data da entrada em vigor do presente diploma, tenham a sua inscrição cancelada ou tenham ingressado noutra categoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/94 - Diário da República n.º 12/1994, Série I-A de 1994-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-1994-509199), em vigor a partir de 1994-07-14

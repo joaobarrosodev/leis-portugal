@@ -81,3 +81,5 @@
 [Artigo 33.º — Formação, matrícula e recrutamento dos marítimos](artigo-0033.md)
 
 [Artigo 34.º — Legislação revogada](artigo-0034.md)
+
+[Assinatura](assinatura.md)
