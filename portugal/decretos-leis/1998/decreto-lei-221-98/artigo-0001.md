@@ -96,7 +96,7 @@ d) Cartão de identificação de pessoa colectiva ou de comerciante em nome indi
 
 e) Previsão valorizada da quantidade média mensal de tabacos manufacturados a receber em regime de suspensão de imposto, no que se refere aos operadores registados;
 
-f) [Anterior alínea b).]
+f) [Anterior n.º 1, alínea b).]
 
 3 - Após a concessão do estatuto referido no n.º 1, os operadores económicos apresentarão anualmente, até fins de Fevereiro, à estância aduaneira competente, os documentos referidos nas alíneas b) e f) do número anterior.
 
@@ -205,3 +205,5 @@ Artigo 46.º
 5 - No caso de determinada marca de tabacos deixar de ser comercializada, o operador económico em causa deve comunicá-lo à DGAIEC, indicando a data em que tal ocorreu, para efeitos de cancelamento da autorização de comercialização e do respectivo preço de venda ao público, homologado nos termos do presente artigo e do artigo 53.º
 
 6 - Na ausência da comunicação referida no número anterior, consideram-se tacitamente revogados a autorização de comercialização e o respectivo preço de venda ao público, se durante 12 meses seguidos não se proceder a qualquer introdução no consumo de determinada marca de tabacos.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13-D/98 - Diário da República n.º 200/1998, 2º Suplemento, Série I-A de 1998-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-d-1998-574719), em vigor a partir de 1998-08-31
