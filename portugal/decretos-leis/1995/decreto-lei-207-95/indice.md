@@ -498,6 +498,8 @@
 
 [Artigo 186.º — Participação de actos](anexo/artigo-0186.md)
 
+[Artigo 186.º-A — Requisição do registo](anexo/artigo-0186-a.md)
+
 [Artigo 187.º — Remessa de fichas e cópias de registos à Conservatória dos Registos Centrais](anexo/artigo-0187.md)
 
 [Artigo 188.º — Índice e relação organizados pela Conservatória dos Registos Centrais](anexo/artigo-0188.md)

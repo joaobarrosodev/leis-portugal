@@ -10,6 +10,8 @@ a) Nos actos de transmissão ou de constituição de encargos outorgados por que
 
 b) Nos casos de urgência, devidamente comprovada, motivada por perigo de vida dos outorgantes ou por extravio ou inutilização do registo causados por incêndio, inundação ou outra calamidade como tal reconhecida por despacho do Ministro da Justiça.
 
-4 - A prova dos números das descrições e das referências relativas às inscrições na conservatória é feita pela exibição de certidão de teor, passada com antecedência não superior a seis meses, ou do título de registo ou, ainda, quanto a prédios situados em concelho onde tenha vigorado o registo obrigatório, pela exibição da respectiva caderneta predial, desde que qualquer destes últimos documentos se encontre actualizado.
+4 - A prova dos números das descrições e das referências relativas às inscrições na conservatória é feita pela exibição de certidão de teor, passada com antecedência não superior a seis meses, ou, quanto a prédios situados em concelho onde tenha vigorado o registo obrigatório, pela exibição da respectiva caderneta predial, desde que este documento se encontre actualizado.
 
 5 - A não descrição dos prédios prova-se mediante a exibição de certidão válida por três meses.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 410/99 - Diário da República n.º 241/1999, Série I-A de 1999-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/410-1999-667144), em vigor a partir de 1999-10-25

@@ -22,7 +22,7 @@ i) A referência ao juramento ou compromisso de honra dos intérpretes, peritos 
 
 j) As declarações correspondentes ao cumprimento das demais formalidades exigidas pela verificação dos casos previstos nos artigos 65.º e 66.º;
 
-l) A menção de haver sido feita aos outorgantes, em voz alta e na presença simultânea de todos os intervenientes, a leitura do instrumento lavrado e a explicação do seu conteúdo;
+l) A menção de haver sido feita a leitura do instrumento lavrado, ou de ter sido dispensada a leitura pelos intervenientes, bem como a menção da explicação do seu conteúdo;
 
 m) A indicação dos outorgantes que não assinem e a declaração, que cada um deles faça, de que não assina por não saber ou por não poder fazê-lo;
 
@@ -39,3 +39,5 @@ n) As assinaturas, em seguida ao contexto, dos outorgantes que possam e saibam a
 6 - Os instrumentos de actas de reuniões de órgãos sociais são lavrados pelo notário, com base na declaração de quem dirigir a assembleia, devendo ser assinados pelos sócios presentes e pelo notário, quando relativos a sociedades em nome colectivo ou sociedades por quotas, e pelos membros da mesa e pelo notário quanto às demais.
 
 7 - O notário pode inserir, nas actas a que se refere o número anterior, qualquer declaração dos intervenientes que lhe seja requerida para delas constar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 410/99 - Diário da República n.º 241/1999, Série I-A de 1999-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/410-1999-667144), em vigor a partir de 1999-10-25
