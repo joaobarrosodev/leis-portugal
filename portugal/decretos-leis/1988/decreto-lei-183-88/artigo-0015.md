@@ -4,8 +4,10 @@
 
 2 - O Estado pode igualmente garantir, total ou parcialmente, o seguro de outros riscos não mencionados no número anterior.
 
-3 - As garantias e promessas de garantia do Estado são emitidas pela COSEC, após deliberação da Comissão Nacional das Garantias de Créditos, mediante proposta da COSEC, homologada pelo Governo, nos termos do Decreto-Lei n.º 372/82, de 10 de Setembro.
+3 - As garantias e promessas de garantia do Estado são propostas pela COSEC ao Conselho de Garantias Financeiras para deliberação.
 
-4 - Os montantes das indemnizações decorrentes dos contratos de seguro celebrados pela COSEC com a garantia do Estado são por este postos à disposição daquela após homologação pelo Governo da deliberação da Comissão Nacional das Garantias de Créditos que tenha aprovado a regulação do sinistro e serão entregues pela COSEC aos segurados no prazo de cinco dias úteis contados do seu recebimento.
+4 - A COSEC pode, porém, com derrogação do disposto no n.º 3, aprovar directamente a concessão de garantias e promessas de garantia do Estado nos termos e até aos limites fixados por portaria conjunta dos Ministros das Finanças e do Comércio e Turismo.
 
-5 - A COSEC pode, porém, com derrogação do disposto no n.º 3, aprovar directamente a concessão de garantias e promessas de garantia do Estado nos termos e até aos limites fixados por portaria conjunta dos Ministros das Finanças e do Comércio e Turismo.
+5 - As garantias e promessas de garantia do Estado são emitidas pela COSEC, por conta do Estado, após a sua aprovação nos termos dos n.os 3 e 4, conforme os casos.
+
+> Alterado pelo/a [Decreto-Lei n.º 127/91 - Diário da República n.º 68/1991, Série I-A de 1991-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-1991-471961), em vigor a partir de 1991-03-27

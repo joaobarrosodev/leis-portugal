@@ -44,7 +44,7 @@
 
 [Artigo 16.º — Apólices e prémios](artigo-0016.md)
 
-[Artigo 17.º — Regime de recuperações](artigo-0017.md)
+[Artigo 17.º — Indemnizações e recuperações](artigo-0017.md)
 
 [Artigo 18.º — Comissão Nacional das Garantias de Créditos](artigo-0018.md)
 
@@ -61,3 +61,5 @@
 ### Capítulo VII — Disposição final
 
 [Artigo 23.º — Disposição revogatório](artigo-0023.md)
+
+[Assinatura](assinatura.md)
