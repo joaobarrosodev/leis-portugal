@@ -1,0 +1,3 @@
+###### Artigo 23.º — Enriquecimento quando as condições climáticas tenham sido excepcionalmente desfavoráveis
+
+Os anos no decurso dos quais é autorizado, de acordo com o procedimento previsto no artigo 75.o do Regulamento (CE) n.o 1493/1999, o aumento do título alcoométrico volúmico referido no ponto C.3 do anexo V do mesmo regulamento devido a condições climáticas excepcionalmente desfavoráveis, em conformidade com o ponto C.4 do mesmo anexo, figuram no anexo XIV do presente regulamento, juntamente com a indicação das zonas vitícolas, das regiões geográficas e das castas em causa, se for caso disso.
