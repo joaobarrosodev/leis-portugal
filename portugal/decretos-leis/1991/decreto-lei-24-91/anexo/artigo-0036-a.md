@@ -24,4 +24,10 @@ g) Gestão e consultoria em gestão de outros patrimónios.
 
 5 - O Banco de Portugal identificará, por aviso, as condições de que depende a autorização prevista no n.º 1 e a revogação da autorização prevista no n.º 2.
 
+6 - As caixas agrícolas que apresentem condições estruturais adequadas e meios suficientes poderão ser autorizadas pelo Banco de Portugal a efectuar operações de crédito com finalidades distintas das previstas no artigo 27.º
+
+7 - O Banco de Portugal fixará, por instruções, o limite do valor global das operações realizadas ao abrigo das autorizações concedidas nos termos do número anterior, em percentagem do valor do respectivo activo.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

@@ -10,10 +10,12 @@
 
 5 - A nomeação do delegado bem como os respectivos poderes devem ser registados por averbamento à matrícula da caixa agrícola, sob pena de não produzirem efeitos relativamente a terceiros.
 
-6 - A designação do delegado da Caixa Central a que se refere o n.º 2 deste artigo só poderá ser feita pelo prazo máximo de 90 dias, salvo acordo da direcção da caixa agrícola na sua prorrogação.
+6 - A designação do delegado da Caixa Central a que se refere o n.º 2 só poderá ser feita pelo prazo máximo de um ano, o qual, havendo motivo fundado, poderá ser prorrogado por igual período.
 
 7 - A Caixa Central informará o Banco de Portugal, no prazo de cinco dias, das decisões que tomar, nos termos deste artigo, e da respectiva fundamentação.
 
 8 - A Caixa Central enviará ao Banco de Portugal cópia dos relatórios elaborados pelo seu delegado no exercício das funções a que se refere este artigo.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17
