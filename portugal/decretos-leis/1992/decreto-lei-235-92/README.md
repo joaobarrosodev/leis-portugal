@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-10-24 | Decreto-Lei n.º 235/92 |
 | 1992-12-23 | Declaração de Rectificação n.º 174/92 |
+| 1999-12-01 | Lei n.º 114/99 |

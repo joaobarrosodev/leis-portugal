@@ -72,7 +72,7 @@
 
 [Artigo 35.º — Documentos a entregar ao trabalhador](artigo-0035.md)
 
-[Artigo 36.º — Sanções](artigo-0036.md)
+[Artigo 36.º — Contra-ordenações](artigo-0036.md)
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
