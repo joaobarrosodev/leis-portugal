@@ -180,6 +180,14 @@ b) Tratando-se de outros candidatos, a entrada em exercício na escola que lhes 
 
 34.º Se os professores referidos no número anterior não tomarem posse no prazo ali estabelecido, poderão fazê-lo até 31 de Agosto seguinte ao da publicação do provimento, mantendo a colocação que possuam, no ensino primário, à data da posse, até 1 de Setembro seguinte, com todas as regalias inerentes à sua qualidade de professores efectivos, excepto no que se refere à data de provimento na escola, que será a do primeiro dia do ano escolar da sua efectiva apresentação para exercer na mesma.
 
+34.º-A - O prazo para a tomada de posse a que se referem os n.os 29.º a 34.º desta portaria beneficia de uma dilação de trinta dias para os professores que se encontrem numa das seguintes situações:
+
+a) Residam nas Regiões Autónomas dos Açores ou da Madeira ou no território de Macau;
+
+b) Se encontrem em serviço no âmbito do ensino português no estrangeiro.
+
+> Aditado pelo/a [Portaria n.º 666/81](https://diariodarepublica.pt/dr/detalhe/portaria/666-1981-577107), publicado em 1981-08-05.
+
 35.º As dúvidas surgidas na execução desta portaria serão resolvidas por despacho ministerial.
 
 Ministério da Educação e Ciência, 9 de Janeiro de 1981. - O Ministro da Educação e Ciência, Vítor Pereira Crespo.
