@@ -1,5 +1,5 @@
 ###### Artigo 12.º
 
-1 - Quando, por facto imputável ao contribuinte, for retardada a liquidação de parte ou da totalidade da contribuição devida, a esta acrescerão juros compensatórios correspondentes à taxa básica de desconto do Banco de Portugal em vigor na data em que se tiver iniciado o retardamento da liquidação, acrescida de 5 pontos percentuais, sem prejuízo da sanção cominada ao infractor.
+Quando, por facto imputável ao sujeito passivo, for retardada a liquidação de parte ou da totalidade da contribuição devida, a esta acrescerão juros compensatórios nos termos do artigo 35.º da lei geral tributária.
 
-2 - Os juros serão contados dia a dia, desde o termo do prazo para o cumprimento da obrigação de que resultou o atraso na liquidação até à data em que vier a ser corrigida ou suprida a falta.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 472/99 - Diário da República n.º 260/1999, Série I-A de 1999-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986), em vigor a partir de 1999-11-13

@@ -4,6 +4,6 @@
 
 2 - Não haverá lugar a anulação quando o seu quantitativo seja inferior a 2000$00.
 
-3 - Contar-se-ão a favor do contribuinte juros indemnizatórios correspondentes à taxa básica de desconto do Banco de Portugal em vigor na data do pagamento, acrescida de 5 pontos percentuais, sempre que, estando paga a contribuição, se determine em processo de reclamação graciosa ou de impugnação judicial que na liquidação houve erro imputável aos serviços.
+3 -  São devidos juros indemnizatórios nos termos do artigo 43.º da lei geral tributária e são liquidados e pagos nos termos do Código de Procedimento e de Processo Tributário.
 
-4 - Os juros serão contados dia a dia desde a data do pagamento da contribuição até à data da emissão da respectiva nota de crédito.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 472/99 - Diário da República n.º 260/1999, Série I-A de 1999-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986), em vigor a partir de 1999-11-13
