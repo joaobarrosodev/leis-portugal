@@ -1,5 +1,5 @@
-###### Artigo 3.º — (Aproveitamentos hidroeléctricos das obras)
+###### Artigo 3.º — Aproveitamentos hidroeléctricos das obras
 
-1 - Os aproveitamentos hidroeléctricos consequentes das obras de fomento hidroagrícola serão integrados na rede de produção eléctrica nacional.
+A exploração dos aproveitamentos hidroeléctricos das obras subordina-se, sempre, às necessidades hidroagrícolas.
 
-2 - A exploração dos aproveitamentos referidos no número anterior subordinar-se-á, porém, às necessidades hidroagrícolas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), em vigor a partir de 2002-04-07

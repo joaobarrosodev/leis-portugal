@@ -1,19 +1,23 @@
-###### Artigo 56.º — (Atribuições das direcções regionais de agricultura na exploração e conservação das obras)
+###### Artigo 56.º — Atribuições das DRA
 
-As direcções regionais de agricultura têm as seguintes atribuições em matéria de exploração e conservação das obras de fomento hidroagrícola:
+As DRA têm as seguintes atribuições em matéria de exploração e conservação das obras de aproveitamento hidroagrícola:
 
-1) Receber da Direcção-Geral de Hidráulica e Engenharia Agrícola as obras ou partes das obras dos grupos III e IV cuja execução tenha cabido àquela Direcção-Geral e entregá-las às entidades que devam explorá-las e conservá-las;
+a) Receber do IHERA as obras ou partes das obras do grupo IV cuja execução tenha cabido àquele Instituto e entregá-las às entidades que devam explorá-las e conservá-las;
 
-2) Entregar as obras, ou parte delas, dos grupos III e IV cuja execução lhes tenha cabido às entidades que devam explorá-las e conservá-las;
+b) Entregar as obras, ou parte delas, do grupo IV cuja execução lhes tenha cabido às entidades que devam explorá-las e conservá-las;
 
-3) Superintender na exploração e conservação das obras a cargo das juntas de agricultores ou cooperativas de rega, formulando as recomendações convenientes, respondendo às consultas recebidas e assegurando a necessária assistência técnica;
+c) Superintender na conservação e exploração das obras do grupo IV, formulando as recomendações convenientes, respondendo às consultas recebidas e assegurando a necessária assistência técnica;
 
-4) Assistir tecnicamente os beneficiários das obras do grupo IV sempre que para isso solicitadas;
+d) Assistir tecnicamente os beneficiários das obras do grupo IV, sempre que para isso solicitadas;
 
-5) Propor ao Ministro da Agricultura, Comércio e Pescas a suspensão das atribuições das juntas de agricultores ou da actividade das cooperativas de rega quando se verifiquem deficiências ou falta de diligência na sua actuação que ponham em risco a exploração e conservação das obras e dar parecer sobre os requerimentos de suspensão apresentados pelos beneficiários;
+e) Propor ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas a suspensão das atribuições das juntas de agricultores ou da actividade das cooperativas de rega quando se verifiquem deficiências ou falta de diligência na sua actuação que ponham em risco a exploração e conservação das obras e dar parecer sobre os requerimentos de suspensão apresentados pelos beneficiários;
 
-6) Exercer, até eleição de novas juntas, as atribuições das juntas suspensas;
+f) Exercer, até eleição de novas juntas, as atribuições das juntas suspensas;
 
-7) Aprovar os orçamentos e contas anuais apresentados pelas juntas de agricultores;
+g) Aprovar os orçamentos e as contas anuais apresentados pelas juntas de agricultores;
 
-8) Conceder, procedendo o despacho ministerial de autorização e mediante proposta devidamente fundamentada, subsídios, quando para tal habilitadas, às juntas de agricultores, cooperativas de rega e aos beneficiários das obras do grupo IV, destinados a financiar as despesas fortuitas ou extraordinárias com a exploração e conservação das obras, e propor a concessão de empréstimos.
+h) Conceder, procedendo o despacho ministerial de autorização e mediante proposta devidamente fundamentada, subsídios, quando para tal habilitadas, às juntas de agricultores, às cooperativas de rega e aos beneficiários das obras do grupo IV, destinados a financiar as despesas fortuitas ou extraordinárias com a exploração e conservação das obras;
+
+i) Realizar todos os actos da competência do IHERA em relação às obras do grupo III que por este lhes venham a ser consignados mediante protocolo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), em vigor a partir de 2002-04-07

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1982-07-10 | Decreto-Lei n.º 269/82 |
 | 1992-05-02 | Decreto-Lei n.º 69/92 |
+| 2002-04-07 | Decreto-Lei n.º 86/2002 |

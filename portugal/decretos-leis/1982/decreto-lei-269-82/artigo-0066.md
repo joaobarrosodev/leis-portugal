@@ -1,3 +1,7 @@
-###### Artigo 66.º — (Conceito de taxa de exploração e conservação)
+###### Artigo 66.º — Taxa de conservação
 
-Sem prejuízo do disposto no n.º 18) do artigo 55.º, as despesas de exploração e conservação de cada obra serão integralmente suportadas por todos os beneficiários e utentes a título precário respectivos, com o produto de uma taxa anual denominada «taxa de exploração e conservação».
+1 - Pelos prédios e parcelas beneficiados pelas obras de aproveitamento hidroagrícolas, é devida pelos proprietários ou usufrutuários uma taxa de conservação anual por hectare beneficiado.
+
+2 - A taxa de conservação destina-se exclusivamente a cobrir os custos de conservação das infra-estruturas e será fixada nos regulamentos provisório e ou definitivo, previstos no n.º 2 do artigo 20.º e na alínea a) do artigo 55.º do presente diploma, ficando sujeita a revisão anual por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), em vigor a partir de 2022-04-07

@@ -1,31 +1,37 @@
-###### Artigo 12.º — (Elementos dos estudos de viabilidade)
+###### Artigo 12.º — Conteúdo dos estudos prévios
 
-Os estudos de viabilidade incluirão obrigatoriamente:
+1 - Os estudos prévios visam a definição do interesse hidroagrícola das obras, a avaliação da viabilidade económica, social e ambiental e a fixação das condições técnicas e financeiras de exequibilidade.
 
-1) Delimitação da zona a beneficiar, na escala 1:25000;
+2 - Os estudos prévios incluirão obrigatoriamente:
 
-2) Carta de solos e de capacidade de uso para fins agrícolas;
+a) Delimitação da zona a beneficiar, numa escala não inferior a 1:25000;
 
-3) Carta de aptidão para o regadio;
+b) Cartas temáticas relevantes para a caracterização de aptidão dos solos para o regadio;
 
-4) Projecto agrícola e a caracterização das unidades de exploração a estabelecer na zona a beneficiar;
+c) Definição do projecto agrícola e caracterização das unidades de exploração a estabelecer na zona a beneficiar;
 
-5) Indicações de todas as acções e estudos complementares necessários à execução e posterior utilização do empreendimento, nomeadamente reestruturação agrária e infra-estruturas de apoio;
+d) Indicação de todas as acções e estudos complementares necessários à execução e posterior utilização do empreendimento, nomeadamente reestruturação agrária e infra-estruturas de apoio;
 
-6) Preços mínimos e máximos aplicáveis a cada uma das classes de capacidade de uso dos solos em sequeiro existentes na zona a beneficiar e preços mínimos e máximos aplicáveis a cada uma das classes de aptidão dos solos para o regadio já existente à data do despacho conjunto a que se refere o artigo 10.º;
+e) Preços mínimos e máximos aplicáveis às terras do sequeiro a beneficiar conforme a sua aptidão agrícola e preços mínimos e máximos aplicáveis ao regadio já existente à data do despacho a que se refere o artigo 10.º;
 
-7) Características técnicas, económicas e sociais do empreendimento;
+f) Características técnicas, económicas e sociais do empreendimento;
 
-8) Avaliação do volume de água disponível para os diversos fins;
+g) Avaliação do volume de água disponível para os diversos fins;
 
-9) Estimativa dos custos e previsão dos encargos a suportar pelos beneficiários directos e pela colectividade;
+h) Especificação dos investimentos públicos e privados necessários;
 
-10) Especificação dos investimentos públicos e privados necessários;
+i) Situação agrícola actual e sua potencialidade sem obra;
 
-11) Situação agrícola actual e sua potencialidade sem obra;
+j) Dados meteorológicos (30 anos), quando existentes;
 
-12) Dados meteorológicos (30 anos);
+l) Estudo do regime dos cursos de água;
 
-13) Regime dos cursos de água;
+m) Viabilidade económica e social do empreendimento, designadamente no que respeita à estimativa de custos e previsão dos encargos de conservação e exploração a suportar pelos beneficiários e ao levantamento das expectativas dos agricultores em relação à obra e inerentes acções de reestruturação agrária;
 
-14) Viabilidade económica e social do empreendimento, designadamente no que respeita à aceitação da obra e inerentes acções de reestruturação agrária, pelos agricultores.
+n) Identificação dos principais impactes e condicionantes ambientais, devendo apresentar, se possível, soluções técnicas e de localização alternativas.
+
+3 - Após a sua conclusão pelo IHERA, os estudos prévios são objecto de parecer do INAG no âmbito do regime jurídico da utilização do domínio público hídrico.
+
+4 - Para os projectos sujeitos ao regime de avaliação de impacte ambiental, de acordo com o previsto no Decreto-Lei n.º 69/2000, de 3 de Maio, os estudos prévios deverão ser obrigatoriamente acompanhados de um estudo de impacte ambiental.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), em vigor a partir de 2002-04-07

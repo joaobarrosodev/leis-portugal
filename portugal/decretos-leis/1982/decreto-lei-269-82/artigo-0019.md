@@ -1,27 +1,25 @@
-###### Artigo 19.º — (Menções obrigatórias do projecto de regulamento provisório)
+###### Artigo 19.º — Menções obrigatórias do projecto de regulamento provisório
 
 Do projecto de regulamento provisório constarão, além das disposições especiais que para cada caso devem ser fixadas:
 
-1) Descrição das obras ou blocos constituintes a que o mesmo regulamento é de aplicar;
+a) Descrição das obras ou blocos constituintes a que o mesmo regulamento é de aplicar;
 
-2) Custo total das obras, efectivo ou estimado, se aquele ainda não puder ser definitivamente fixado;
+b) Custo total das obras, efectivo ou estimado, se aquele ainda não puder ser definitivamente fixado;
 
-3) Estabelecimento de parâmetros a considerar para as unidades de exploração previstas na zona a beneficiar, designadamente quanto ao seu número, área e características;
+c) Origens da água e plano da sua utilização, no caso de obras de rega ou mistas de defesa, enxugo e rega;
 
-4) Indicação das culturas e afolhamentos previstos e respectivas dotações máximas de água de rega por hectare;
+d) Duração prevista para o primeiro período a que se refere o n.º 2 do artigo 5.º em relação ao conjunto das obras ou aos seus blocos constituintes;
 
-5) Origens da água e plano da sua utilização, no caso de obras de rega ou mistas de defesa, enxugo e rega;
+e) Valores dos padrões de rendimento ou de intensidade de exploração exigível para os diversos tipos de exploração cultural após a entrada da obra, ou dos seus blocos constituintes, em funcionamento, previstos para as duas fases referidas no n.º 2 do artigo 5.º;
 
-6) Duração prevista para o 1.º período a que se refere o n.º 2 do artigo 5.º em relação ao conjunto das obras ou aos seus blocos constituintes;
+f) Prazo e juro fixados para a amortização da obra a que se refere o artigo 13.º;
 
-7) Valores dos padrões de rendimento ou de intensidade de exploração exigível para os diversos tipos de exploração cultural após a entrada da obra, ou dos seus blocos constituintes, no 2.º período a que se refere o n.º 2 do artigo 5.º;
+g) Progressão do valor da taxa de beneficiação, quando admitido;
 
-8) Prazo e juro fixados para a amortização da obra a que se refere o artigo 13.º;
+h) Critérios de repartição pelos utentes dos encargos anuais relativos à taxa de beneficiação;
 
-9) Progressão do valor da taxa de beneficiação quando admitida;
+i) Direitos e obrigações dos utentes de água para fins não agrícolas;
 
-10) Critérios de repartição, pelos utentes, dos encargos anuais relativos à taxa de beneficiação e à taxa de exploração e conservação;
+j) Especificação dos critérios nos quais se baseie a determinação da taxa de conservação e fixação do seu montante provisório.
 
-11) Número de prestações em que as taxas de exploração e conservação e de beneficiação poderão ser pagas em cada ano e épocas de pagamento dessas prestações;
-
-12) Direitos e obrigações dos utentes de água para fins não agrícolas
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 86/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), em vigor a partir de 2022-04-07
