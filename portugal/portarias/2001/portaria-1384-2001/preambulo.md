@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Santa Luzia (processo n.º 2713-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caçadores de Viana do Castelo, com o número de pessoa colectiva 502501152 e sede na Rua de Abel Viana, 4900-480 Viana do Castelo.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Areosa, Carreço e Afife, município de Viana do Castelo, com uma área de 3250 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Areosa, Carreço e Afife, município de Viana do Castelo, com uma área de 3815 ha.
+
+> Alterado pelo/a [Portaria n.º 678/2003](https://diariodarepublica.pt/dr/detalhe/portaria/678-2003-651754), publicado em 2003-07-30.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
