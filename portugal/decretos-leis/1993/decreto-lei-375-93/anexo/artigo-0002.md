@@ -35,3 +35,5 @@ Do município de Sobral de Monte Agraço, parte das freguesias de Sapataria, Sã
 Do município de Torres Vedras, parte das freguesias de A dos Cunhados, Campelos, Freiria, Maxial, Monte Redondo, Ponte do Rol, Ramalhal, São Mamede, São Miguel, São Pedro da Cadeira, São Pedro e Santiago, Santa Maria do Castelo, Silveira e Turcifal.
 
 2 - Nos casos em que somente parte de freguesias são aptas à produção de vinhos com direito a denominação de origem, compete à Comissão Vitivinícola Regional de Alenquer, Arruda e Torres Vedras (CVRAATV) a definição das áreas aptas.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 212/2004 - Diário da República n.º 198/2004, Série I-A de 2004-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2004-479875), em vigor a partir de 2004-10-22
