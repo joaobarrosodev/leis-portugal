@@ -2,11 +2,11 @@
 
 1 - Com vista ao aproveitamento turístico dos recursos cinegéticos, nas ZCT os concessionários devem assegurar, para além do exercício da caça, a prestação de serviços turísticos, de alojamento, animação, restauração e infra-estruturas de apoio aos caçadores, nos termos previstos nos números seguintes.
 
-2 - As ZCT devem dispor de alojamento turístico no interior das mesmas ou, quando não existirem, num raio de 50 km contado a partir de qualquer ponto de delimitação da concessão, outras formas de alojamento turístico.
+2 - As ZCT devem dispor de alojamento turístico no interior das mesmas quando não existirem, num raio de 50 km contado a partir de qualquer ponto de delimitação da concessão, outras formas de alojamento turístico.
 
 3 - No caso de não serem prestados serviços de alojamento turístico dentro das ZCT, os respectivos concessionários devem assegurar a prestação desse tipo de serviços através de vínculo contratual adequado com entidades prestadoras desse tipo de serviços na região.
 
-4 - Sem prejuízo do disposto no número seguinte, nas ZCT devem ainda existir infra-estruturas de apoio aos caçadores, em edifício já existente ou a criar para o efeito, desde que o mesmo respeite a traça arquitectónica da região onde se insere, nos termos a definir por portaria conjunta dos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas.
+4 - Sem prejuízo do disposto no número seguinte, nas ZCT devem ainda existir infra-estruturas de apoio aos caçadores, em edifício já existente ou a criar para o efeito, devendo o mesmo respeitar a traça arquitectónica da região onde se insere, nos termos a definir por portaria conjunta dos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 5 - Quando a mesma pessoa, singular ou colectiva, for simultaneamente concessionária de duas ou mais ZCT e as mesmas perfizerem uma área igual ou superior a 5000 ha, o regime previsto no número anterior poderá ser alterado nos termos que vierem a ser definidos na portaria nele prevista.
 
@@ -19,3 +19,5 @@
 DIVISÃO II
 
 Procedimentos para a concessão das zonas de caça
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14-B/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-b-2000-437448), publicado em 2000-10-31.
