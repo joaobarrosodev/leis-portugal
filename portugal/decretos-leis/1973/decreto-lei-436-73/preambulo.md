@@ -13,27 +13,3 @@ De tudo isto resulta a necessidade de estruturar um quadro técnico, superior e 
 Nestes termos:
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º O quadro do pessoal da Biblioteca Geral da Universidade de Coimbra passa a ser o constante do mapa anexo a este diploma.
-
-Art. 2.º Poderá ser contratado ou assalariado além do quadro outro pessoal auxiliar necessário ao serviço, nas condições fixadas pelo § 2.º do artigo 1.º do [Decreto-Lei n.º 42046](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42046-1958-198100), de 23 de Dezembro de 1958.
-
-Art. 3.º Os contínuos, guardas e serventes têm direito à concessão de fardamento, sendo-lhes aplicável, para o efeito, o disposto no [Decreto-Lei n.º 45678](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45678-1964-472289), de 25 de Abril de 1964.
-
-Art. 4.º - 1. O pessoal do quadro actual irá ocupar, sem dependência de quaisquer formalidades, lugares da sua categoria no novo quadro, segundo relação a publicar no Diário do Governo.
-
-2. O Ministro da Educação Nacional poderá livremente nomear os actuais funcionários da Biblioteca para lugares de categoria imediatamente superior previstos no novo quadro, desde que para tanto possuam as habilitações legais.
-
-Visto e aprovado em Conselho de Ministros. - Marcello Caetano - Manuel Artur Cotta Agostinho Dias - José Veiga Simão.
-
-Promulgado em 8 de Agosto de 1973.
-
-Publique-se.
-
-O Presidente da República, AMÉRICO DEUS RODRIGUES THOMAZ.
-
-Mapa a que se refere o artigo 1.º
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1973/08/20100/15251525.pdf)
-
-O Ministro da Educação Nacional, José Veiga Simão.
