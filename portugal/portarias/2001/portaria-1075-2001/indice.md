@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Curso de complemento de formação em Enfermagem](anexo/anexo.md)
+[ANEXO — Curso de complemento de formação em enfermagem](anexo/anexo.md)
