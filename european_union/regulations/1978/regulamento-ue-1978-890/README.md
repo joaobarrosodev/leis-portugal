@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-04-29 | Regulamento (CEE) nº 890/78 da Comissão, de 28 de Abril de 1978 |
+| 2004-12-18 | REGULAMENTO (CEE) N. o 890/78 e mais 12 atos |

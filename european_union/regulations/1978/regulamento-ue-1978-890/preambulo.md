@@ -1,14 +1,14 @@
-**Regulamento (CEE) nº 890/78 da Comissão, de 28 de Abril de 1978, relativo às modalidades de certificação do lúpulo** *Jornal Oficial nº L 117 de 29/04/1978 p. 0043 - 0049 Edição especial finlandesa: Capítulo 3 Fascículo 9 p. 0224 Edição especial grega: Capítulo 03 Fascículo 21 p. 0013 Edição especial sueca: Capítulo 3 Fascículo 9 p. 0224 Edição especial espanhola: Capítulo 03 Fascículo 14 p. 0017 Edição especial portuguesa: Capítulo 03 Fascículo 14 p. 0017*
+de 28 de Abril de 1978
 
-REGULAMENTO (CEE) No 890/78 DA COMISSÃO de 28 de Abril de 1978 relativo às modalidades de certificação do lúpulo
+relativo às modalidades de certificação do lúpulo
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
 
-Tendo em conta o Regulamento (CEE) no 1696/71 do Conselho, de 26 de Julho de 1971, que estabelece a organização comum de mercado no sector do lúpulo (1), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 1170/77 (2) e, nomeadamente o no 5 do seu artigo 2o,
+Tendo em conta o Regulamento (CEE) n.º 1696/71 do Conselho, de 26 de Julho de 1971, que estabelece a organização comum de mercado no sector do lúpulo ([^1^](http://publications.europa.eu/resource/cellar/606f902a-9e3d-425b-b0d4-ef85ffb66325.0016.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1170/77 ([^2^](http://publications.europa.eu/resource/cellar/606f902a-9e3d-425b-b0d4-ef85ffb66325.0016.03/DOC_1#E0002)) e, nomeadamente o n.º 5 do seu artigo 2.º,
 
-Considerando que o Regulamento (CEE) no 1784/77 do Conselho de 19 de Julho de 1977 (3) estabeleceu as regras gerais para a certificação do lúpulo;
+Considerando que o Regulamento (CEE) n.º 1784/77 do Conselho de 19 de Julho de 1977 ([^3^](http://publications.europa.eu/resource/cellar/606f902a-9e3d-425b-b0d4-ef85ffb66325.0016.03/DOC_1#E0003)) estabeleceu as regras gerais para a certificação do lúpulo;
 
 Considerando que, para assegurar uma aplicação uniforme do processo de certificação nos Estados-membros, convém definir os produtos que estão sujeitos a esse processo, as operações envolvidas e as indicações que devem constar nos vários documentos que acompanham os referidos produtos;
 
@@ -26,7 +26,7 @@ Considerando que convém prever que a certificação do lúpulo preparado a part
 
 Considerando que quando a substituição da embalagem de um produto é feita sob controlo oficial e sem transformação, é também conveniente simplificar o processo de certificação subsequente;
 
-Considerando que o Regulamento (CEE) no 1784/77 prevê no no 1, segundo parágrafo, do seu artigo 1o, que os produtos isentos de certificação devem ser sujeitos a um controlo; que este controlo deve assegurar que esses produtos, por um lado, não podem perturbar o circuito normal de comercialização dos produtos certificados e por outro estão conformes com o fim a que se destinam e são utilizados apenas pelos seus destinatários;
+Considerando que o Regulamento (CEE) n.º 1784/77 prevê no n.º 1, segundo parágrafo, do seu artigo 1.º, que os produtos isentos de certificação devem ser sujeitos a um controlo; que este controlo deve assegurar que esses produtos, por um lado, não podem perturbar o circuito normal de comercialização dos produtos certificados e por outro estão conformes com o fim a que se destinam e são utilizados apenas pelos seus destinatários;
 
 Considerando que convém encarregar deste controlo os organismos que asseguram a certificação;
 
