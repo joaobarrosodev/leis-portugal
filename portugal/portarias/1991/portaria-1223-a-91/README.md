@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-12-30 | Portaria n.º 1223-A/91 |
+| 1993-02-24 | leis-portugal (ato por identificar) |
