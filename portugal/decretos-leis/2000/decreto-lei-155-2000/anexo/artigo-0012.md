@@ -1,0 +1,9 @@
+###### Artigo 12.º — Vinculação da sociedade
+
+1 - A sociedade obriga-se:
+
+a) Pela assinatura de dois directores, sendo uma delas a do presidente;
+
+b) Pela assinatura de um procurador ou procuradores, dentro dos limites do respectivo mandato.
+
+2 - Em assuntos de mero expediente basta a assinatura de um director.
