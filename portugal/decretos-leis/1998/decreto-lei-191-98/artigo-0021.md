@@ -6,6 +6,8 @@
 
 3 - As disposições constantes da parte I do Regulamento só serão aplicadas às embarcações já existentes depois de decorridos dois anos contados da data da entrada em vigor do presente diploma.
 
-4 - Caso seja requerida a renovação do certificado de navegabilidade das embarcações referidas no número anterior, só lhes será aplicável o disposto na parte I do Regulamento a partir da segunda renovação do certificado.
+4 - (Revogado).
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 271/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2001-621555) O prazo previsto no n.º 3 do presente artigo, é alargado até 1 de Julho de 2002.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 271/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2001-621555), em vigor a partir de 2001-10-18

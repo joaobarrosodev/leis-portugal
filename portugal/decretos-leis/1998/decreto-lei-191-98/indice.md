@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
+[Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -204,7 +204,9 @@
 
 [Artigo 56.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0056.md)
 
-### Subcapítulo 5 — Embarcações registadas na área de navegação local
+### Subcapítulo 5 — Embarcações registadas na área de navegação local imobilizadas
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 271/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2001-621555), em vigor a partir de 2001-10-18
 
 [Artigo 57.º — Meios de salvação individuais](anexo-n-o-1/artigo-0057.md)
 
