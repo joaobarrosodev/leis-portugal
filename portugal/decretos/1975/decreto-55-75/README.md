@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1975-02-12 | Decreto n.º 55/75 |
 | 1975-03-14 | Decreto-Lei n.º 132-B/75 |
 | 1982-06-27 | Decreto Regulamentar n.º 36/82 |
+| 1982-12-27 | Decreto n.º 130/82 |

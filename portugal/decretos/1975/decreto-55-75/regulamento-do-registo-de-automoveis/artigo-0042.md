@@ -8,4 +8,6 @@
 
 4. A apresentação em conservatória intermediária faz sustar o prazo a que se refere este artigo desde a sua data até que hajam decorrido três dias úteis sobre a recepção dos documentos na conservatória competente; no caso de remessa nas condições previstas no artigo 40.º, o prazo sustar-se-á da data da expedição até três dias depois da data da recepção.
 
-5. O disposto nos números anteriores é aplicável, com as necessárias adaptações, aos registos de usufruto e de reserva de propriedade.
+5 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, aos registos de usufruto, de reserva de propriedade e de locação financeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto n.º 130/82 - Diário da República n.º 275/1982, Série I de 1982-11-27](https://diariodarepublica.pt/dr/detalhe/decreto/130-1982-379909), em vigor a partir de 1982-12-27
