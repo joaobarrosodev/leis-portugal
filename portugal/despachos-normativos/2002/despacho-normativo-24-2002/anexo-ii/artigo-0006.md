@@ -16,4 +16,8 @@ f) Despesas com a concepção e reprodução de documentação técnica necessá
 
 g) Outras despesas com a promoção do projecto, bem como com a organização de reuniões científicas e de divulgação do projecto.
 
+h) Aquisição e instalação de equipamentos pedagógicos em estruturas formativas públicas com actividade relevante na área do turismo.
+
 2 - Todas as despesas elegíveis são objecto de uma análise de razoabilidade e de adequação aos valores médios de mercado.
+
+> Alterado pelo/a [Despacho Normativo n.º 54/2002](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-2002-441146), publicado em 2002-12-03.
