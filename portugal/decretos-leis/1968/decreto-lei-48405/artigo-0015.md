@@ -4,7 +4,7 @@ A verificação da eficiência dos Serviços de Justiça Fiscal competirá:
 
 a) Na parte respeitante à actividade judicial, a um inspector dos tribunais das contribuições e impostos designado nos termos do artigo 16.º;
 
-b) Na parte relativa à acção do Ministério Público das Contribuições e Impostos, a directores-orientadores do Ministério Público das Contribuições e Impostos recrutados entre directores de finanças e a técnicos verificadores do Serviço de Prevenção e Fiscalização Tributária escolhidos entre técnicos verificadores de 1.ª classe.
+b) Na parte relativa à acção do Ministério Público das Contribuições e Impostos, a directores-orientadores do Ministério Público das Contribuições e Impostos recrutados entre directores de finanças e a técnicos reverificadores do Serviço de Prevenção e Fiscalização Tributária escolhidos entre técnicos verificadores de 1.ª classe.
 
 § 1.º O disposto na alínea a) do presente artigo respeita ùnicamente à boa execução e aperfeiçoamento dos serviços judiciais e não afecta o estabelecido na lei quanto à classificação ou à qualificação do mérito dos juízes.
 
@@ -19,3 +19,5 @@ c) Desempenhar as funções relativas à disciplina dos serviços do Ministério
 d) Assegurar a uniformidade de interpretação das normas fiscais de acordo com os critérios seguidos pelos serviços competentes, submetendo os casos de divergência ou conflito a despacho do director-geral.
 
 § 3.º O exercício das funções a que se refere o presente artigo será remunerado por gratificação acrescida ao vencimento da categoria.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 177/1968, Série I de 1968-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1968-273626), em vigor a partir de 1968-07-27

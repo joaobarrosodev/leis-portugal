@@ -47,3 +47,9 @@
 [Artigo 22.º](artigo-0022.md)
 
 [Artigo 23.º](artigo-0023.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)
