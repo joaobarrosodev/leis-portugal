@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO I — DISPOSIÇÕES INTRODUTÓRIAS
+## CAPÍTULO I
+
+### DISPOSIÇÕES INTRODUTÓRIAS
 
 [Artigo 1.º](artigo-0001.md)
 
@@ -10,7 +12,9 @@
 
 [Artigo 3.º](artigo-0003.md)
 
-### CAPÍTULO II — AJUDA
+## CAPÍTULO II
+
+### AJUDA
 
 [Artigo 4.º](artigo-0004.md)
 
@@ -32,7 +36,9 @@
 
 [Artigo 13.º](artigo-0013.md)
 
-### CAPÍTULO III — REGIME COMERCIAL COM PAÍSES TERCEIROS
+## CAPÍTULO III
+
+### REGIME COMERCIAL COM PAÍSES TERCEIROS
 
 [Artigo 14.º](artigo-0014.md)
 
@@ -40,7 +46,9 @@
 
 [Artigo 16.º](artigo-0016.md)
 
-### CAPÍTULO IV — DISPOSIÇÕES GERAIS
+## CAPÍTULO IV
+
+### DISPOSIÇÕES GERAIS
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -50,7 +58,7 @@
 
 [Artigo 20.º](artigo-0020.md)
 
-[Artigo 21.º — Podem ser adoptadas medidas transitórias nos termos do n.o 2 do artigo 18.o](artigo-0021.md)
+[Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º](artigo-0022.md)
 
@@ -62,6 +70,24 @@
 
 [Artigo 26.º](artigo-0026.md)
 
-## ANEXO — QUADRO DE CORRESPONDÊNCIA
+## ANEXO
 
->POSIÇÃO NUMA TABELA>
+[QUADRO DE CORRESPONDÊNCIA](anexo/quadro-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 41.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0003)) Parecer emitido em 2 de Julho de 2003 (ainda não publicado no Jornal Oficial).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0004)) JO L 63 de 21.3.1995, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0005)) Ver página 1 do presente Jornal Oficial.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/41bd6d2b-c4c0-453f-b45e-09b7de660ad8.0017.03/DOC_1#src.E0008)) Ver página 78 do presente Jornal Oficial.
