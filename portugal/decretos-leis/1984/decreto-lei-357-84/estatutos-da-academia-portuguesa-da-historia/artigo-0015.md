@@ -1,6 +1,6 @@
 ###### Artigo 15.º
 
-1 - Constituem direitos dos sócios da Academia:
+1 - Constituem direitos dos académicos:
 
 a) Gozar de honras e preeminências idênticas às dos sócios da Academia das Ciências de Lisboa e da Academia Nacional de Belas-Artes;
 
@@ -14,6 +14,8 @@ e) Solicitar, através do secretário-geral, a quaisquer serviços públicos, mo
 
 f) Obter gratuitamente o diploma e o bilhete de identificação académica que correspondam à sua categoria.
 
-2 - O direito previsto na alínea d) do número anterior é, em princípio, privativo dos académicos nacionais.
+2 - O direito previsto na alínea d) do número anterior exerce-se mediante o levantamento das publicações pelo próprio na sede da Academia ou o seu envio à cobrança pelo correio, de acordo com as instruções que o académico transmita à secretaria.
 
 3 - O exercício da faculdade a que se refere a alínea e) do n.º 1 depende de prévio despacho favorável do presidente da Academia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 170/95 - Diário da República n.º 164/1995, Série I-A de 1995-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1995-462028), em vigor a partir de 1995-07-23

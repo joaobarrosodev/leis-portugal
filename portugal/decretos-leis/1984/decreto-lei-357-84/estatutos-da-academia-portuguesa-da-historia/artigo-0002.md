@@ -14,4 +14,6 @@ e) Procurar servir de orientadora dos estudos históricos nacionais;
 
 f) Cooperar em tudo o que respeita à inventariação e defesa do património histórico e documental da Nação, emitindo parecer sobre esta matéria sempre que lhe seja solicitado.
 
-2 - A Academia poderá desenvolver, em ligação com instituições ou entidades nacionais ou estrangeiras, sobretudo dos países e comunidades de expressão portuguesa, especialmente por delegação daquelas, quaisquer actividades conformes aos fins definidos nos presentes Estatutos.
+2 - A Academia poderá desenvolver, em ligação com instituições ou entidades nacionais ou estrangeiras, nomeadamente de países e comunidades de expressão portuguesa, quaisquer actividades conformes aos fins definidos nos presentes Estatutos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 170/95 - Diário da República n.º 164/1995, Série I-A de 1995-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1995-462028), em vigor a partir de 1995-07-23

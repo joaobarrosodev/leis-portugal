@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Estatutos da Academia Portuguesa da História
 
 ### Capítulo I — Natureza, fins e sede
@@ -18,7 +20,9 @@
 
 [Artigo 4.º](estatutos-da-academia-portuguesa-da-historia/artigo-0004.md)
 
-### Capítulo II — Académicos e presidentes de honra
+### Capítulo II — Académicos, presidentes de honra e beneméritos
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 170/95 - Diário da República n.º 164/1995, Série I-A de 1995-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1995-462028), em vigor a partir de 1995-07-23
 
 [Artigo 5.º](estatutos-da-academia-portuguesa-da-historia/artigo-0005.md)
 
@@ -114,6 +118,18 @@
 
 [Artigo 48.º](estatutos-da-academia-portuguesa-da-historia/artigo-0048.md)
 
+[Artigo 49.º](estatutos-da-academia-portuguesa-da-historia/artigo-0049.md)
+
+[Artigo 50.º](estatutos-da-academia-portuguesa-da-historia/artigo-0050.md)
+
+[Artigo 51.º](estatutos-da-academia-portuguesa-da-historia/artigo-0051.md)
+
+[Artigo 52.º](estatutos-da-academia-portuguesa-da-historia/artigo-0052.md)
+
+[Artigo 53.º](estatutos-da-academia-portuguesa-da-historia/artigo-0053.md)
+
+[Artigo 54.º](estatutos-da-academia-portuguesa-da-historia/artigo-0054.md)
+
 ### Capítulo VI — Regime financeiro
 
 [Artigo 55.º](estatutos-da-academia-portuguesa-da-historia/artigo-0055.md)
@@ -135,3 +151,5 @@
 [Artigo 62.º](estatutos-da-academia-portuguesa-da-historia/artigo-0062.md)
 
 [Artigo 63.º](estatutos-da-academia-portuguesa-da-historia/artigo-0063.md)
+
+[Artigo 64.º](estatutos-da-academia-portuguesa-da-historia/artigo-0064.md)

@@ -4,7 +4,7 @@ Compete à assembleia reunida em sessão restrita a académicos de número e equ
 
 a) Eleger os membros do conselho académico;
 
-b) Eleger os presidentes de honra previstos no n.º 2 do artigo 9.º, assim como eleger e excluir, nos termos estatutários, sócios de qualquer categoria;
+b) Eleger o presidente de honra previsto no n.º 2 do artigo 9.º, assim como eleger e excluir, nos termos estatutários, académicos de qualquer categoria e beneméritos;
 
 c) Promover ou sancionar a realização de sessões gerais extraordinárias da assembleia ou de sessões solenes da Academia e seus programas;
 
@@ -13,3 +13,5 @@ d) Apreciar a colaboração académica ou a justificação da sua falta, com vis
 e) Ocupar-se da elaboração ou revisão dos Estatutos, regulamentos internos e regulamentos de prémios da Academia;
 
 f) Deliberar sobre a aceitação ou rejeição de doações e deixas testamentárias feitas à Academia com cláusulas modais ou condicionais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 170/95 - Diário da República n.º 164/1995, Série I-A de 1995-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1995-462028), em vigor a partir de 1995-07-23
