@@ -28,7 +28,9 @@ c) Representante da Inspecção-Geral de Jogos;
 
 d) Representante do Fundo de Turismo;
 
-e) Representante da Direcção-Geral do Ordenamento do Território.
+e) Um representante da comissão de coordenação regional da área respectiva.
+
+> Alterado pelo/a [Portaria n.º 283/89](https://diariodarepublica.pt/dr/detalhe/portaria/283-1989-615230), publicado em 1989-04-15.
 
 2.º É revogada a [Portaria n.º 34/73](https://diariodarepublica.pt/dr/detalhe/portaria/34-1973-683591), de 20 de Janeiro.
 
