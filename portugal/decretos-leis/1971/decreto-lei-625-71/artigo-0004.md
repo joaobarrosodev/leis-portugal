@@ -1,6 +1,6 @@
 ###### Artigo 4.º
 
-1. O imposto sobre o rendimento do petróleo será de 50 por cento do rendimento tributável determinado nos termos que se seguem.
+1 - A taxa do imposto sobre o rendimento do petróleo será de 45% do rendimento tributável, determinado nos termos que se seguem.
 
 2. O rendimento tributável reportar-se-á ao saldo revelado pela conta de resultados do exercício ou de ganhos e perdas, elaborada em obediência a sãos princípios de contabilidade, e consistirá na diferença entre todos os proveitos ou ganhos realizados no exercício e os custos ou perdas imputáveis ao mesmo, uns e outros corrigidos nos termos deste diploma e do respectivo regulamento aprovado pelo Governo.
 
@@ -10,7 +10,7 @@ a) Da actividade básica, tais como os resultantes da venda de produtos e de qua
 
 b) De actividades complementares ou acessórias, incluindo as de carácter social e assistencial;
 
-c) De rendimentos de bens ou valores mantidos como reserva ou para fruição, salvo os que provierem de quaisquer títulos da dívida pública;
+c) De rendimentos de bens ou valores mantidos como reserva ou para fruição;
 
 d) De operações de natureza financeira, tais como juros, dividendos e participações em lucros de sociedades, descontos, ágios, transferências, oscilações cambiais e prémios de emissão de obrigações;
 
@@ -24,7 +24,11 @@ h) Da transmissão onerosa, qualquer que seja o título por que se opere, de qua
 
 i) De quaisquer contratos ou acordos relativos à cedência de direitos ou comparticipações de terceiros em direitos ou produtos.
 
-4. São também havidos como proveitos ou ganhos os valores correspondentes aos produtos entregues a título de pagamento do imposto sobre a produção de petróleo, na exacta medida em que este seja considerado custo.
+4 - São também havidos como proveitos ou ganhos na exacta medida em que os respectivos encargos sejam considerados custos do exercício:
+
+a) Os valores de construções, equipamentos ou outros bens de investimento, de natureza corpórea ou incorpórea, produzidos e utilizados na própria empresa;
+
+b) Os valores correspondentes ao produtos entregues a título de pagamento do imposto sobre a produção de petróleo.
 
 5. São ainda havidas como proveitos ou ganhos as indemnizações que, de algum modo, representem compensação dos que deixarem de ser obtidos.
 
@@ -34,7 +38,7 @@ a) Encargos da actividade básica, acessória ou complementar, relativos à prod
 
 b) Encargos de recolha, armazenagem, transporte, entrega, distribuição e venda;
 
-c) Encargos de natureza administrativa, designadamente remunerações, ajudas de custo, material de consumo corrente, transportes e comunicações, deslocações e transferências de pessoal, rendas, contencioso e seguros, com excepção dos de vida;
+c) Encargos de natureza administrativa, designadamente remunerações, ajudas de custo, material de consumo corrente, transportes e comunicações, deslocações e transferência de pessoal, rendas, contencioso e seguros, com excepção dos de vida, constituídos facultativamente;
 
 d) Encargos com análises, racionalização, investigação, consulta e ainda com a especialização do seu pessoal de harmonia com programas aprovados pelo Secretário de Estado da Indústria;
 
@@ -42,7 +46,7 @@ e) Encargos fiscais e parafiscais a que o contribuinte estiver sujeito, incluind
 
 f) Reintegrações das instalações de produção afectas a áreas demarcadas definitivamente, recolha, armazenagem, entrega, transporte e tratamento de petróleo;
 
-g) Reintegrações e amortizações do custo de concessão calculado proporcionalmente às áreas demarcadas definitivamente para produção e às áreas abandonadas;
+g) Reintegrações e amortizações do custo da concessão, calculadas à taxa máxima de 25%, na parte que, no total da área da concessão, corresponder proporcionalmente à soma das áreas demarcadas definitivamente para produção com as áreas abandonadas;
 
 h) Reintegrações e amortizações de quaisquer elementos do activo sujeitos a deperecimento diferentes dos referidos nas alíneas f) e g);
 
@@ -56,7 +60,19 @@ l) Juros e outros encargos relativos a empréstimos quando autorizados pelo Secr
 
 m) Donativos concedidos ao Estado e às autarquias locais, bem como os concedidos a instituições portuguesas de ensino ou de investigação científica que pelo Ministro das Finanças, ouvido o da Economia, sejam consideradas de interesse para o desenvolvimento industrial do País;
 
-n) 80 por cento dos gastos suportados com a manutenção facultativa de creches, lactários, cantinas, bibliotecas e escolas, bem como outras realizações de utilidade social devidamente reconhecidas pela Direcção-Geral das Contribuições e Impostos em benefício do pessoal da empresa e seus familiares.
+n) Os gastos suportados com a manutenção facultativa de creches, lactários, cantinas, bibliotecas e escolas, bem como com outras realizações de utilidade social devidamente reconhecidas pela Direcção-Geral das Contribuições e Impostos em benefício do pessoal da empresa e seus familiares.
+
+6-A - Poderão ainda os contribuintes constituir anualmente uma provisão para a reconstituição de jazigos (PRJ), a considerar como custo do exercício, obedecendo aos seguintes condicionalismos:
+
+a) A PRJ não poderá exceder o mais baixo dos seguintes valores:
+
+1) 25% do valor bruto das vendas do petróleo produzido pelo contribuinte nas respectivas áreas de concessão, efectuadas no exercício a que respeita a provisão;
+
+2) 40% do montante em que se computar o rendimento tributável declarado pelo contribuinte, nos termos deste decreto-lei e do respectivo regulamento, calculado sem consideração da PRJ;
+
+b) As importâncias constitutivas da PRJ deverão ser investidas em prospecção ou pesquisa de petróleo no espaço a que se refere o n.º 2 do artigo 1.º dentro dos três anos seguintes ao da respectiva constituição;
+
+c) A PRJ será considerada como proveito ou ganho, para efeitos fiscais, se for aplicada para fins diferentes daqueles para que é estabelecida ou se a sua aplicação se não verificar, no todo ou em parte, no prazo a que se refere a alínea anterior.
 
 7. Não se consideram custos ou perdas do exercício:
 
@@ -66,7 +82,7 @@ b) As despesas de representação, ainda que escrituradas sob qualquer outro tí
 
 c) As despesas ou quotas de despesas com instalações próprias ou alheias fora do País;
 
-d) As verbas escrituradas a título de fundos, provisões e reservas;
+d) As verbas escrituradas a título de fundos, provisões e reservas, salvo o disposto no n.º 6-A;
 
 e) As diferenças para menos entre o valor de realização e o valor de aquisição deduzido das respectivas reintegrações e amortizações acumuladas e contabilizadas na transmissão, qualquer que seja o título por que se opere, de bens do activo imobilizado ou de bens ou valores mantidas como reserva ou para fruição;
 
@@ -85,5 +101,7 @@ k) Os direitos e mais imposições aduaneiras de importação sobre artigos que 
 8. Os prejuízos verificados em determinado exercício serão deduzidos aos rendimentos tributáveis, havendo-os, de um, ou mais, dos cinco anos seguintes.
 
 9. Do imposto liquidado e até à concorrência da respectiva importância, deduzir-se-á a parte do Estado nos impostos sobre o rendimento liquidados ao mesmo contribuinte no ano a que aquele imposto respeita.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 256/81 - Diário da República n.º 200/1981, Série I de 1981-09-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-1981-565219), em vigor a partir de 1981-09-06
 
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 126/1972, Série I de 1972-05-29](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-681846), em vigor a partir de 1972-06-03
