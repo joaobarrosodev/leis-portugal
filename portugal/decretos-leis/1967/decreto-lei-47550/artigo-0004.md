@@ -1,0 +1,3 @@
+###### Artigo 4.º
+
+Os militares em tratamento ou na situação de licença da junta hospitalar ou de saúde na província a que pertencem, noutra província ou na metrópole, incluindo o tempo de viagem, por motivo de alguma das causas previstas nas alíneas a), b) e c) do artigo 1.º do [Decreto-Lei n.º 45684](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45684-1964-582656), de 27 de Abril de 1964, mantêm o direito ao abono de todos os vencimentos correspondentes à efectividade de serviço na respectiva província, com a excepção da subvenção de campanha, que cessará, para os que dela estavam a ser abonados, após o período de dois anos contados a partir da data da baixa.

@@ -1,0 +1,3 @@
+###### Artigo 15.º
+
+O pessoal das guarnições dos navios da Armada atribuídos sem carácter permanente aos comandos ultramarinos, em relação ao qual se verifique qualquer das circunstâncias previstas neste diploma, nomeadamente quando careça de tratamento, quer este deva ter lugar na própria província, quer noutra província ou na metrópole, passa à situação de adido ao comando ultramarino respectivo e fica abrangido pelo regime estabelecido para as forças de desembarque pelos artigos 3.º e 4.º do [Decreto-Lei n.º 43773](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43773-1961-172893), de 1 de Julho de 1961, sendo-lhe então aplicáveis as disposições do presente diploma.
