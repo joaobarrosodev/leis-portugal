@@ -1,7 +1,9 @@
-###### Artigo 4º
+###### Artigo 4.º
 
 Os Estados-membros são os destinatários da presente directiva.
 
-Feito no Luxemburgo, em 17 de Julho de 1995.
+([1](http://publications.europa.eu/resource/cellar/4e968c8c-8e38-4997-80cb-b47b190ac341.0009.02/DOC_1#src.E0001)) JO n.o L 221 de 7. 8. 1986, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 94/29/CE (JO n.o L 189 de 23. 7. 1994, p. 67).
 
-Pelo Conselho O Presidente L. ATIENZA SERNA
+([2](http://publications.europa.eu/resource/cellar/4e968c8c-8e38-4997-80cb-b47b190ac341.0009.02/DOC_1#src.E0002)) JO n.o L 221 de 7. 8. 1986, p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 94/29/CE (JO n.o L 189 de 23. 7. 1994, p. 67).
+
+([3](http://publications.europa.eu/resource/cellar/4e968c8c-8e38-4997-80cb-b47b190ac341.0009.02/DOC_1#src.E0003)) JO n.o L 230 de 19. 8. 1991, p. 1.
