@@ -26,15 +26,11 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Seguran�
 
 4.º Às subcomissões de participação e consulta compete pronunciarem-se sobre todas as propostas e pareceres da subcomissão técnica e sugerirem a esta as alterações à tabela que entenderem convenientes.
 
-5.º A subcomissão técnica é composta pelos seguintes elementos, que funcionam como peritos técnicos:
+5.º A subcomissão técnica é composta pelos seguintes elementos:
 
-a) 1 representante da Secretaria de Estado da Segurança Social, que coordenará os trabalhos;
+a) Dois representantes da Secretaria de Estado da Segurança Social, um dos quais coordenará os trabalhos.
 
-b) 1 representante da Direcção-Geral da Segurança Social;
-
-c) 1 representante da Caixa Nacional de Seguros de Doenças Profissionais;
-
-d) 1 representante do Instituto de Seguros de Portugal.
+> Alterado pelo/a [Portaria n.º 690/88](https://diariodarepublica.pt/dr/detalhe/portaria/690-1988-355128), publicado em 1988-10-14.
 
 6.º As subcomissões de participação e consulta são constituídas pelos seguintes membros:
 
@@ -58,7 +54,23 @@ c) 2 representantes dos trabalhadores designados pelas associações sindicais;
 
 d) 2 representantes dos empregadores designados pelas associações patronais.
 
-7.º A comissão permanente é presidida pelo representante da Secretaria de Estado da Segurança Social, ao qual competirá definir as normas de articulação e funcionamento das subcomissões.
+7.º A comissão permanente terá um presidente e um vice-presidente, que serão os representantes designados pela Secretaria de Estado da Segurança Social.
+
+> Alterado pelo/a [Portaria n.º 690/88](https://diariodarepublica.pt/dr/detalhe/portaria/690-1988-355128), publicado em 1988-10-14.
+
+7.º-A. Compete ao presidente:
+
+a) Convocar as reuniões da comissão permanente e das subcomissões;
+
+b) Orientar globalmente os trabalhos da comissão permanente e da subcomissão técnica.
+
+7.º-B. Compete ao vice-presidente:
+
+a) Apoiar tecnicamente e substituir o presidente no exercício das suas funções;
+
+b) Orientar e coordenar as reuniões de trabalho dos peritos médicos responsáveis pela elaboração dos capítulos relativos às várias especialidades.
+
+> Aditado pelo/a [Portaria n.º 690/88](https://diariodarepublica.pt/dr/detalhe/portaria/690-1988-355128), publicado em 1988-10-14.
 
 8.º Por deliberação do presidente da comissão permanente, ouvidos os demais elementos, poderão ser solicitados a tomar parte nos seus trabalhos técnicos especializados nas matérias em discussão.
 
