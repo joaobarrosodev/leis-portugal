@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-02-10 | Regulamento (CEE) nº 281/71 da Comissão, de 9 de Fevereiro de 1971 |
+| 2004-01-27 | leis-portugal (ato por identificar) |
