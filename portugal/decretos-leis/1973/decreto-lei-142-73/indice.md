@@ -16,7 +16,7 @@
 
 [Artigo 5.º — (Inscrição facultativa)](artigo-0005.md)
 
-[Artigo 6.º — (Actuais contribuintes do Montepio)](artigo-0006.md)
+[Artigo 6.º — (Contribuintes já inscritos no Montepio)](artigo-0006.md)
 
 [Artigo 7.º — (Forma de inscrição)](artigo-0007.md)
 
@@ -31,6 +31,8 @@
 [Artigo 12.º — (Cancelamento da inscrição)](artigo-0012.md)
 
 [Artigo 13.º — (Suspensão da inscrição)](artigo-0013.md)
+
+[Artigo 13.º-A — (Efeitos de amnistia, anulação ou revogação de pena expulsiva)](artigo-0013-a.md)
 
 ### Capítulo III — Quotas
 
@@ -92,7 +94,7 @@
 
 [Artigo 40.º — (Herdeiros hábeis)](artigo-0040.md)
 
-[Artigo 41.º — (Cônjuge e ex-cônjuge)](artigo-0041.md)
+[Artigo 41.º — (Ex-cônjuge e pessoa em união de facto)](artigo-0041.md)
 
 [Artigo 42.º — (Filhos)](artigo-0042.md)
 
@@ -106,7 +108,7 @@
 
 [Artigo 47.º — (Extinção da qualidade de pensionista)](artigo-0047.md)
 
-[Artigo 48.º — (Dote)](artigo-0048.md)
+[Artigo 48.º — (Subsídio de casamento)](artigo-0048.md)
 
 ### Capítulo VI — Processo
 
@@ -138,17 +140,17 @@
 
 [Artigo 61.º — (Aplicabilidade do regime do Estatuto aos actuais contribuintes)](artigo-0061.md)
 
-[Artigo 62.º — (Prazo, forma e efeitos do pedido)](artigo-0062.md)
+[Artigo 62.º — (Termos do pedido)](artigo-0062.md)
 
 [Artigo 63.º — (Retroacção)](artigo-0063.md)
 
-[Artigo 64.º — (Inscrição, retroacção e contagem requeridas pelos herdeiros hábeis dos actuais contribuintes)](artigo-0064.md)
+[Artigo 64.º — (Inscrição, retroacção e contagem requeridas pelos herdeiros hábeis)](artigo-0064.md)
 
 [Artigo 65.º — (Regime aplicável no caso de não ter sido requerida a retroacção)](artigo-0065.md)
 
 [Artigo 66.º — (Cálculo da pensão)](artigo-0066.md)
 
-[Artigo 67.º — (Actuais contribuintes na situação de licença ilimitada ou de inactividade)](artigo-0067.md)
+[Artigo 67.º — (Contribuintes na situação de licença ilimitada ou de inactividade)](artigo-0067.md)
 
 [Artigo 68.º — (Regime transitório)](artigo-0068.md)
 

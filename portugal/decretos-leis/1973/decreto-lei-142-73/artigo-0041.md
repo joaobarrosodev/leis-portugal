@@ -1,13 +1,7 @@
-###### Artigo 41.º — (Cônjuge e ex-cônjuge)
+###### Artigo 41.º — (Ex-cônjuge e pessoa em união de facto)
 
-1. O cônjuge viúvo só terá direito à pensão de sobrevivência:
+1 - Os divorciados ou separados judicialmente de pessoas e bens só se considerarão herdeiros hábeis para efeitos de pensão de sobrevivência se tiverem direito a receber do contribuinte à data da sua morte pensão de alimentos fixada ou homologada judicialmente.
 
-a) Se existirem filhos do casamento com o contribuinte, ainda que nascituros;
+3 - Aquele que no momento da morte do contribuinte estiver nas condições previstas no artigo 2020.º do Código Civil só será considerado herdeiro hábil para efeitos de pensão de sobrevivência depois de sentença judicial que lhe fixe o direito a alimentos e a pensão de sobrevivência será devida a partir do dia 1 do mês seguinte àquele em que a requeira, enquanto se mantiver o referido direito.
 
-b) Se, não existindo filhos do casamento, este houver durado um ano, pelo menos, ou a morte do contribuinte tiver resultado de acidente.
-
-2. Os divorciados ou separados judicialmente de pessoas e bens só se considerarão herdeiros hábeis para efeitos de pensão de sobrevivência se houverem sido casados pelo menos um ano com o contribuinte falecido e tiverem direito a receber dele à data da sua morte pensão de alimentos fixada ou homologada judicialmente.
-
-3. Se o interessado for o cônjuge ou ex-cônjuge marido, só terá direito à pensão se, além de se verificarem os requisitos para cada caso exigidos pelos números anteriores, sofrer de incapacidade permanente e total para o trabalho ou tiver completado 65 anos à data do falecimento da contribuinte.
-
-> Nota: [Acórdão do Tribunal Constitucional n.º 313/2008 - Diário da República n.º 126/2008, Série I de 2008-07-02](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/313-2008-456481) declara, com força obrigatória geral, a inconstitucionalidade, por violação do princípio da igualdade, da norma constante do trecho final do n.º 2 do presente artigo, na redacção introduzida pelo Decreto-Lei n.º 191-B/79, de 25 de Junho.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-B/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-b-1979-432672), em vigor a partir de 1979-07-01
