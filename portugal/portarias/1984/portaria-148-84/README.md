@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-03-15 | Portaria n.º 148/84 |
 | 1984-05-31 | Declaração |
+| 1992-02-15 | Portaria n.º 90-A/92 |
