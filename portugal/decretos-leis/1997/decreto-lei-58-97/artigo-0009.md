@@ -1,4 +1,4 @@
-###### Artigo 9.º — Repartição de Serviços Administrativos
+###### Artigo 9.º — Divisão dos Serviços Administrativos
 
 1 - A Repartição de Serviços Administrativos compreende:
 
@@ -6,7 +6,7 @@ a) A Secção de Pessoal, Expediente e Arquivo;
 
 b) A Secção de Contabilidade, Tesouraria e Aprovisionamento.
 
-2 - À Repartição de Serviços Administrativos, através da Secção de Pessoal, Expediente e Arquivo, compete:
+2 - À Divisão dos Serviços Administrativos, através da Secção de Pessoal, Expediente e Arquivo, compete:
 
 a) Organizar os processos de admissão, requisição, transferência e quaisquer outras formas de mobilidade dos funcionários;
 
@@ -22,7 +22,7 @@ f) Organizar o arquivo corrente, mantendo-o operacional e de fácil acesso;
 
 g) Informatizar os arquivos.
 
-3 - À Repartição de Serviços Administrativos, através da Secção de Contabilidade, Tesouraria e Aprovisionamento, compete:
+3 - À Divisão dos Serviços Administrativos, através da Secção de Contabilidade, Tesouraria e Aprovisionamento, compete:
 
 a) Elaborar o projecto de orçamento do GRI e apresentar os elementos indispensáveis à execução de balancetes e relatórios financeiros periódicos e finais;
 
@@ -39,3 +39,5 @@ f) Organizar e manter actualizado o inventário dos bens do GRI;
 g) Realizar as acções necessárias à aquisição, conservação, reparação, locação e alienação de quaisquer bens móveis ou imóveis afectos ao GRI;
 
 h) Zelar pela segurança e higiene dos edifícios em que os serviços se encontram instalados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

@@ -12,4 +12,6 @@ d) Departamento de Assuntos Europeus;
 
 e) Centro de Informação e Documentação;
 
-f) Repartição de Serviços Administrativos.
+f) Divisão dos Serviços Administrativos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

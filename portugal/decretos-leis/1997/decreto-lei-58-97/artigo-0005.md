@@ -2,14 +2,18 @@
 
 À Direcção de Serviços de Projectos e de Divulgação compete:
 
-a) Conceber, propor e executar projectos de divulgação da cultura portuguesa no estrangeiro;
+a) Conceber, propor e executar projectos de divulgação da cultura portuguesa e assegurar o desenvolvimento de actividades de promoção da cultura portuguesa, no plano nacional e no plano internacional;
 
-b) Emitir parecer sobre a organização de actividades culturais destinadas ao estrangeiro da iniciativa de outros serviços ou organismos do Ministério da Cultura, quando estes não disponham de competência específica no domínio das relações internacionais;
+b) Emitir parecer sobre a organização de actividades culturais da iniciativa de outros serviços ou organismos do Ministério da Cultura, no âmbito da divulgação da cultura portuguesa;
 
 c) Colaborar na programação das actividades culturais dos institutos e centros portugueses no estrangeiro;
 
 d) Recolher, tratar e difundir toda a informação sobre as actividades de divulgação de cultura portuguesa no estrangeiro;
 
-e) Sem prejuízo de competências específicas de outros serviços, preparar e apoiar financeiramente a participação portuguesa nas mostras internacionais pluridisciplinares;
+e) Apoiar a participação portuguesa nas mostras internacionais pluridisciplinares;
 
 f) Conceber, coordenar e executar projectos de divulgação de valores estrangeiros em Portugal.
+
+2 - A Direcção de Serviços de Projectos e de Divulgação é dirigida por um director de serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

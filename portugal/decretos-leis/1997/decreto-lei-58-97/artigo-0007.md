@@ -10,12 +10,14 @@ c) Preparar a participação do Ministério da Cultura nas sessões do Conselho 
 
 d) Proceder ao tratamento e distribuição da documentação proveniente das instituições comunitárias;
 
-e) Representar o Ministro da Cultura na preparação das respostas a dar no âmbito do contencioso comunitário;
+e) Representar o Ministro da Cultura na preparação das respostas a dar no âmbito do contencioso comunitário, em articulação com o MNE;
 
-f) Elaborar as observações pertinentes, no âmbito das questões prejudiciais que respeitem ao Ministério da Cultura, remetendo-as ao MNE;
+f) Promover reuniões internas para preparar a participação do Ministério da Cultura em instituições comunitárias;
 
-g) Promover reuniões internas para preparação da posição do Ministério da Cultura a veicular junto das instituições comunitárias;
+g) Propor a representação nacional aos grupos de trabalho ou comités sectoriais das instituições comunitárias, no âmbito das atribuições do Ministério da Cultura.
 
 h) Propor a representação nacional aos grupos de trabalho ou comités sectoriais no âmbito das atribuições do Ministério da Cultura.
 
 2 - O Departamento de Assuntos Europeus é equiparado a direcção de serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

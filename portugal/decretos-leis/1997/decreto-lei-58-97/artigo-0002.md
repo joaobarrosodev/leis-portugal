@@ -1,12 +1,12 @@
 ###### Artigo 2.º — Atribuições
 
-1 - São atribuições do GRI:
+1 - São atribuições do GRCI:
 
-a) Conceber, coordenar, apoiar ou financiar projectos de iniciativa pública ou privada que se destinem a promover a cultura portuguesa no estrangeiro ou a receber os valores culturais estrangeiros em Portugal, em coordenação ou sob orientação do Ministério dos Negócios Estrangeiros (MNE);
+a) Conceber, coordenar, apoiar ou financiar projectos de iniciativa pública ou privada que se destinem a promover a cultura portuguesa no estrangeiro ou a receber os valores culturais estrangeiros em Portugal;
 
-b) Participar, sob a orientação do MNE, na negociação e conclusão dos acordos internacionais de cooperação cultural, assegurando a respectiva execução nas áreas da competência do Ministério da Cultura;
+b) Participar na negociação e conclusão dos acordos internacionais de cooperação cultural, assegurando a respectiva execução nas áreas da competência do Ministério da Cultura;
 
-c) Representar o Ministério da Cultura nas organizações internacionais com competência na área da cultura, nomeadamente a UNESCO e o Conselho da Europa, participando na negociação e na execução de projectos gerados em tais organizações e que respeitem a áreas tuteladas por este Ministério;
+c) Representar o Ministério da Cultura nas organizações internacionais com competência na área da cultura;
 
 d) Apoiar acções de formação pós-universitária no estrangeiro, através de concessão de bolsas de estudo de longa e de curta duração ou da concessão de subsídios para o efeito;
 
@@ -22,4 +22,8 @@ i) Celebrar protocolos ou contratos com entidades públicas ou privadas, naciona
 
 j) Assegurar a edição de publicações referentes às actividades de divulgação que levar a cabo ou de outro modo difundir as acções que promova.
 
-2 - O GRI tem competência para conceder subsídios destinados a financiar acções no âmbito das suas atribuições.
+l) Preparar, organizar, coordenar e assegurar o desenvolvimento de acções de divulgação e promoção da cultura portuguesa, no plano nacional e no plano internacional.
+
+2 - O GRCI tem competência para atribuir apoios financeiros destinados a desenvolver acções no âmbito das suas atribuições, de acordo com regulamento a aprovar por decreto regulamentar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

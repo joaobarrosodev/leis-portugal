@@ -1,13 +1,9 @@
 ###### Artigo 13.º — Transição de pessoal
 
-1 - O pessoal do quadro do Gabinete das Relações Culturais Internacionais, adiante abreviadamente designado GRCI, bem como, mediante requerimento, o pessoal requisitado e destacado, e o pessoal pertencente ao quadro da Direcção-Geral dos Serviços de Gestão e Organização, em serviço no GRCI, transitam para o quadro do GRI, de acordo com as regras seguintes:
+1 - O pessoal que integra o actual quadro de pessoal do GRI transita para o quadro previsto no n.º 2 do artigo anterior, para a mesma carreira, categoria e escalão que possui, sem prejuízo dos processos de reclassificação profissional que se justifiquem de acordo com o Decreto-Lei n.º 497/99, de 19 de Novembro.
 
-a) Para a mesma carreira, categoria e escalão que o funcionário possui;
-
-b) Para carreira que integra as funções desempenhadas pelo funcionário, respeitadas as habilitações legalmente exigidas em categoria e escalão que resulte da aplicação das regras estabelecidas no artigo 18.º do Decreto-Lei n.º 353-A/89, de 16 de Outubro;
-
-c) A categoria referida na alínea anterior corresponde à mais elevada que comporte remuneração indiciária imediatamente superior à efectivamente auferida na categoria de origem.
-
-2 - Nas situações previstas na alínea b) do número anterior, será considerado, para efeitos de promoção e progressão, o tempo de serviço prestado em idêntico desempenho na categoria de que transitam.
+2 - A transição de pessoal para o quadro do DGCPRI é feita por lista nominativa aprovada por despacho do Ministro da Cultura, sujeita a publicação no Diário da República.
 
 3 - A transição de pessoal para o quadro do GRI é feita por lista nominativa aprovada por despacho do Ministro da Cultura, sujeita a fiscalização prévia do Tribunal de Contas e publicação no Diário da República.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2002-448749), em vigor a partir de 2002-11-23

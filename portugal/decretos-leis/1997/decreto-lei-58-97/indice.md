@@ -22,7 +22,7 @@
 
 [Artigo 8.º — Centro de Informação e Documentação](artigo-0008.md)
 
-[Artigo 9.º — Repartição de Serviços Administrativos](artigo-0009.md)
+[Artigo 9.º — Divisão dos Serviços Administrativos](artigo-0009.md)
 
 ### Capítulo III — Administração financeira e patrimonial
 
@@ -32,7 +32,7 @@
 
 ### Capítulo IV — Pessoal
 
-[Artigo 12.º — Quadro](artigo-0012.md)
+[Artigo 12.º — Quadros de pessoal](artigo-0012.md)
 
 [Artigo 13.º — Transição de pessoal](artigo-0013.md)
 
@@ -49,5 +49,7 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal dirigente do GRI a que se refere o artigo 12.º](anexo/anexo.md)
