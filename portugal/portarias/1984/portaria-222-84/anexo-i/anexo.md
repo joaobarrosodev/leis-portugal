@@ -10,7 +10,9 @@ a) Literatura Alemã ... 8
 
 b) História da Cultura Alemã ... 8
 
-c) Problemas de Investigação ... 4
+c) Problemas de Investigação ... 8
+
+> Alterado pelo/a [Portaria n.º 793/85](https://diariodarepublica.pt/dr/detalhe/portaria/793-1985-177656), publicado em 1985-10-19.
 
 d) Literatura Comparada ... 4
 
@@ -19,6 +21,10 @@ e) Literatura Portuguesa ... 4
 f) História das Ideias ... 4
 
 g) Teoria da Literatura ... 4
+
+h) Linguística Alemã ... 4
+
+> Aditado pelo/a [Portaria n.º 793/85](https://diariodarepublica.pt/dr/detalhe/portaria/793-1985-177656), publicado em 1985-10-19.
 
 Total ... 16
 
