@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-21 | Decreto n.º 49073 |
+| 1973-10-10 | Decreto n.º 512/73 |

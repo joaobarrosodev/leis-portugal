@@ -32,7 +32,7 @@ c) Dos Serviços de Combate à Lepra e Tuberculose de Angola e de Moçambique.
 
 § 2.º Os serviços enumerados no parágrafo anterior continuam a reger-se pelos respectivos diplomas orgânicos, com as alterações determinadas pelo presente decreto.
 
-§ 3.º A Missão de Combate às Tripanossomíases de Moçambique dependerá transitòriamente dos serviços provinciais de veterinária nos termos previstos em diploma especial.
+> Alterado pelo/a [Decreto n.º 512/73](https://diariodarepublica.pt/dr/detalhe/decreto/512-1973-413202), publicado em 1973-10-10.
 
 § 4.º A Missão de Combate às Tripanossomíases da Guiné e as Missões de Erradicação do Paludismo de Cabo Verde e de S. Tomé e Príncipe encarregar-se-ão também do estudo e combate a outras endemias existentes nas respectivas províncias.
 
