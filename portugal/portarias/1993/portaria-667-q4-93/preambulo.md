@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, e que dele faz parte integrante, sitos nas freguesias de Telhado e Aldeia Nova, município do Fundo, com uma área de 1387,50 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesias de Telhado e Aldeia Nova, município do Fundão, com a área de 1130,6250 ha.
+
+> Alterado pelo/a [Portaria n.º 976/97](https://diariodarepublica.pt/dr/detalhe/portaria/976-1997-654146), publicado em 1997-09-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 976/97](https://diariodarepublica.pt/dr/detalhe/portaria/976-1997-654146), publicado em 1997-09-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Grupo Desportivo, Cultural e Recreativo do Telhado (registo no Instituto Florestal n.º 2.1009.91), com sede na Rua de 11 de Abril, 27, Telhado, Fundo, a zona de caça associativa do Telhado (processo n.º 1380 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/00980098.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/219b00/52035203.pdf)
