@@ -38,15 +38,15 @@
 
 [Artigo 13.º — (Indeferimento)](artigo-0013.md)
 
-[Artigo 14.º — (Multas)](artigo-0014.md)
+[Artigo 14.º — Contra-ordenações e coimas](artigo-0014.md)
 
-[Artigo 15.º — (Cancelamento e proibição de efectuar voos)](artigo-0015.md)
+[Artigo 15.º — Sanções acessórias](artigo-0015.md)
 
-[Artigo 16.º — (Responsabilidade civil)](artigo-0016.md)
+[Artigo 16.º — Responsabilidade civil](artigo-0016.md)
 
-[Artigo 17.º — (Pagamento de multas, despesas judiciais e indemnizações)](artigo-0017.md)
+[Artigo 17.º — Aplicação e pagamento das coimas](artigo-0017.md)
 
-[Artigo 18.º — (Competência para aplicação das sanções)](artigo-0018.md)
+[Artigo 18.º — Competência para o processamento das contra-ordenaçõe](artigo-0018.md)
 
 [Artigo 19.º — (Cadastro dos transportadores)](artigo-0019.md)
 

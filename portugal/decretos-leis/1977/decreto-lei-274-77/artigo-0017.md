@@ -1,7 +1,5 @@
-###### Artigo 17.º — (Pagamento de multas, despesas judiciais e indemnizações)
+###### Artigo 17.º — Aplicação e pagamento das coimas
 
-1. O pagamento das multas será efectuado no Banco de Portugal, como Caixa Geral do Tesouro, mediante guias passadas pela Direcção-Geral da Aeronáutica Civil, dentro do prazo de trinta dias, contado da data da notificação ao transportador.
+A decisão que aplique a coima deverá observar todas as formalidades estabelecidas no artigo 58.º do Decreto-Lei n.º 433/82, de 27 de Outubro, devendo o respectivo pagamento processar-se nos termos do artigo 88.º do mesmo diploma.
 
-2. Quando o pagamento da multa se não efectue dentro do prazo determinado no número anterior, será ordenada pela Direcção-Geral da Aronáutica Civil a sua cobrança coerciva pelos tribunais das contribuições e impostos, constituindo título executivo certidão passada pela mesma Direcção-Geral, extraída de livros ou documentos donde conste a importância em dívida e com os demais requisitos exigidos no artigo 156.º do Código de Processos das Contribuições e Impostos.
-
-3. O pagamento das multas, despesas judiciais e eventuais idemnizações devidas será efectuado por força da garantia bancária que tiver sido prestada nos termos da alínea b) do n.º 1 do artigo 10.º deste diploma. Se tal garantia não tiver sido prestada ou for julgada insuficiente, o Ministério Público ou os interessados poderão requerer o arresto da aeronave utilizada na prática da contravenção.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/88 - Diário da República n.º 138/1988, Série I de 1988-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-1988-371780), em vigor a partir de 1988-06-22

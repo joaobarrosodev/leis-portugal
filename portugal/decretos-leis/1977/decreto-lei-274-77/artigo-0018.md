@@ -1,5 +1,5 @@
-###### Artigo 18.º — (Competência para aplicação das sanções)
+###### Artigo 18.º — Competência para o processamento das contra-ordenaçõe
 
-1. A aplicação das sanções referidas neste diploma é da competência do director-geral da Aeronáutica Civil, que tomará em consideração a gravidade e frequência das infracções cometidas.
+Compete ao director-geral da Aviação Civil o processamento das contra-ordenações e a aplicação das coimas e sanções acessórias previstas neste diploma
 
-2. Da decisão do director-geral da Aeronáutica Civil que aplicar qualquer das sanções a que se refere o número anterior cabe recurso, sem efeito suspensivo, para o Ministro dos Transportes e Comunicações, o qual deverá ser interposto no prazo de quinze dias, contados da data em que o transportador tiver sido notificado.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/88 - Diário da República n.º 138/1988, Série I de 1988-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-1988-371780), em vigor a partir de 1988-06-22
