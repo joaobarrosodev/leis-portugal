@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Critérios de selecção](artigo-0006.md)
 
-[Artigo 7.º — Natureza e intensidade do incentivo](artigo-0007.md)
+[Artigo 7.º — Natureza, intensidade e cumulação do incentivo](artigo-0007.md)
 
 [Artigo 8.º — Processo de decisão](artigo-0008.md)
 

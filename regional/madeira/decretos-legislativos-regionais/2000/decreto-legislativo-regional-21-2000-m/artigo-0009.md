@@ -14,6 +14,10 @@ e) Fiscalizar e acompanhar a execução dos projectos;
 
 f) Efectuar o pagamento dos incentivos.
 
+g) Elaborar as minutas de contrato de concessão de incentivos;
+
+h) Celebrar com os promotores os contratos de concessão de incentivos.
+
 2 - Compete à Direcção Regional de Planeamento, nomeadamente, efectuar a avaliação do impacte dos projectos realizados, tendo em conta os seus objectivos e enquadramento estratégico regional, através dos relatórios remetidos ao gestor do POPRAM.
 
 3 - Compete à Direcção Regional de Formação Profissional:
@@ -32,4 +36,6 @@ c) Solicitar, sempre que necessário, parecer a outras entidades;
 
 d) Elaborar a lista dos projectos seleccionados e não seleccionados, devidamente quantificados e fundamentados, em função dos critérios de selecção;
 
-e) Submeter os referidos projectos a homologação do secretário regional que tutela o IDE-RAM.
+e) Submeter os referidos projectos a aprovação do gestor regional dos fundos comunitários, sob parecer da unidade de gestão do POPRAM III.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 12/2001/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2001-313839), publicado em 2001-05-10.
