@@ -8,7 +8,7 @@ b) Conferências, lições, alocuções e sermões;
 
 c) Obras dramáticas e dramático-musicais e a sua encenação;
 
-d) Obras coreográficas e pantominas, cuja expressão se fixa por escrito ou por qualquer outra forma;
+d) Obras coreográficas e pantomimas, cuja expressão se fixa por escrito ou por qualquer outra forma;
 
 e) Composições musicais, com ou sem palavras;
 
@@ -27,3 +27,5 @@ l) Projectos, esboços e obras plásticas respeitantes à arquitectura, ao urban
 m) Lemas ou divisas, ainda que de carácter publicitário, se se revestirem de originalidade;
 
 n) Paródias e as restantes composições do género literário, musical ou outro, ainda que inspiradas num tema ou motivo de outra obra.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19

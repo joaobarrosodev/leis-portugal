@@ -1,21 +1,21 @@
-###### Artigo 181.º — (Noção)
+###### Artigo 176.º — (Licença especial)
 
-1 - As prestações dos artistas intérpretes ou executantes, dos produtores de fonogramas e de videogramas e dos organismos de radiofusão são protegidas nos termos deste título.
+1 - Quando, passados 7 anos sobre a publicação de obra escrita em língua estrangeira, o titular do direito de tradução, ou outrem com autorização deste, não a tiver publicado em português, poderá qualquer pessoa obter do Ministério da Cultura uma licença não exclusiva para traduzir e publicar a obra.
 
-2 - Artistas intérpretes ou executantes são os actores, cantores, músicos, bailarinos e outros que representem, cantem, recitem, declamem, interpretem ou executem de qualquer maneira obras literárias ou artísticas.
+2 - Esta licença só poderá ser concedida quando o requerente provar que solicitou do titular do direito de tradução a autorização de traduzir e de publicar a tradução e, depois das devidas diligências da sua parte, não pôde estabelecer contacto com o autor ou obter a sua autorização.
 
-3 - Produtor de fonograma ou de videograma é a pessoa singular ou colectiva que produz pela primeira vez o fonograma ou videograma.
+3 - Nas mesmas condições, a licença poderá também ser concedida quando, tratando-se de uma tradução já publicada em português, as edições estiverem esgotadas.
 
-4 - Fonograma é toda a fixação exclusivamente sonora de sons provenientes de uma execução ou quaisquer outros.
+4 - Se o requerente não puder estabelecer contacto com o titular do direito de tradução, deverá enviar cópias do seu pedido ao editor, cujo nome figura na obra, e ao representante diplomático ou consular do Estado a que pertença o titular do direito de tradução - caso a nacionalidade do titular do direito de tradução seja conhecida - ou ao organismo eventualmente designado pelo governo desse Estado.
 
-5 - Videograma é o registo em suporte material de uma sequência de imagens acompanhada ou não de sons, registo esse que pode ser obtido por câmara-vídeo ou outro processo, como a cópia de obra cinematográfica ou televisiva, e que se destina ao visionamento em ecrã ou à difusão áudio-visual.
+5 - A licença não poderá ser concedida antes de findo o prazo de 2 meses, a contar da remessa das cópias do pedido.
 
-6 - Cópia é o suporte material em que se reproduzem sons ou imagens, separada ou cumulativamente, captados directa ou indirectamente de um fonograma ou videograma, e se incorporam, total ou parcialmente, os sons ou imagens nestes fixados.
+6 - Deve ser fixada uma remuneração equitativa, conforme aos usos internacionais, em benefício do titular do direito de tradução, cujo pagamento será caucionado pelo requerente.
 
-7 - Reprodução é a obtenção de cópias de uma fixação ou de uma parte qualitativa ou quantitativamente significativa dessa fixação.
+7 - Não são consideradas válidas licenças obtidas em país estrangeiro, mas poderá fazer-se a importação e a venda de exemplares de traduções desta forma obtidas.
 
-8 - Emissão de radiodifusão é a difusão de sons ou de imagens e sons, por meio de ondas radioeléctricas, destinada à recepção pelo público.
+8 - A licença de tradução é intransmissível.
 
-9 - Retransmissão é a emissão simultânea por um organismo de radiodifusão de uma emissão de outro organismo de radiodifusão.
+9 - Quando o autor haja exercido o direito de retirada, a licença não pode ser concedida.
 
-10 - Salvo indicado em contrário, a referência isolada neste título a artista aplica-se a qualquer artista intérprete ou executante e o termo execução abrange a interpretação.
+> Rectificado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19

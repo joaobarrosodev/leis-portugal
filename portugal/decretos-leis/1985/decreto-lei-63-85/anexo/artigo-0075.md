@@ -2,7 +2,7 @@
 
 São lícitas, sem o consentimento do autor, as seguintes utilizações de obra literária ou artística:
 
-a) A reprodução pelos meios de comunicação social, para fins de informação, de discursos, alocuções e conferências pronunciadas em público que não entrem nas categorias previstas no artigo 7.º, no todo, por extracto ou em forma de resumo;
+a) A reprodução pelos meios de comunicação social, para fins de informação, de discursos, alocuções e conferências pronunciadas em público que não entrem nas categorias previstas no artigo 7.º, por extracto ou em forma de resumo;
 
 b) A selecção regular de artigos da imprensa periódica, sob forma de revista de imprensa;
 
@@ -17,3 +17,5 @@ f) A inserção de citações ou resumos de obras alheias, quaisquer que sejam o
 g) A inclusão de peças curtas ou fragmentos de obras alheias em obras próprias destinadas ao ensino;
 
 h) A execução de hinos ou de cantos patrióticos oficialmente adoptados e de obras de carácter exclusivamente religioso durante os actos de culto ou as práticas religiosas.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19

@@ -1,5 +1,7 @@
-###### Artigo 205.º — (Apreensão e perda de coisas relacionadas com a prática de crime)
+###### Artigo 201.º — (Violação do direito moral)
 
-1 - Serão sempre apreendidos e declarados perdidos a favor do Estado os exemplares de cópias das obras que serviram ou estavam destinadas a servir para a prática dos crimes atrás referidos ou que por eles foram produzidos, bem como os respectivos invólucros materiais.
+1 - Quem se arrogar fraudulentamente a paternidade de uma obra ou de prestação de um artista que sabe não lhe pertencer será punido com prisão até 1 ano e multa de 100 a 200 dias.
 
-2 - Sem prejuízo do disposto no artigo seguinte, o tribunal ordenará que os objectos referidos no número anterior sejam destruídos total ou parcialmente ou postos fora de comércio.
+2 - Na mesma pena incorre quem fraudulentamente atentar contra a genuinidade ou integridade da obra ou prestação de artista, praticando acto que a desvirtue e possa afectar a honra e reputação do autor ou do artista.
+
+3 - O procedimento criminal depende de queixa.

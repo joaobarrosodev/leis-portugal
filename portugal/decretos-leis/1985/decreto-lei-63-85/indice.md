@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DO DIREITO DE AUTOR E DOS DIREITOS CONEXOS
 
 ## Título I — Da obra protegida e do direito de autor
@@ -30,17 +32,17 @@
 
 [Artigo 8.º — (Compilações e anotações de textos oficiais)](anexo/artigo-0008.md)
 
+[Artigo 9.º — (Reconhecimento do direito de autor)](anexo/artigo-0009.md)
+
 ### Capítulo II — Do direito de autor
 
 #### Secção I — Do conteúdo do direito de autor
 
-[Artigo 9.º — (Reconhecimento do direito de autor)](anexo/artigo-0009.md)
-
 [Artigo 10.º — (Conteúdo do direito de autor)](anexo/artigo-0010.md)
 
-#### Secção II — Da atribuição do direito de autor
-
 [Artigo 11.º — (Suportes da obra)](anexo/artigo-0011.md)
+
+#### Secção II — Da atribuição do direito de autor
 
 [Artigo 12.º — (Titularidade)](anexo/artigo-0012.md)
 
@@ -82,7 +84,21 @@
 
 [Artigo 30.º — (Obra de autor anónimo)](anexo/artigo-0030.md)
 
-### Capítulo IV — Da duração
+### Capítulo IV — Do regime internacional
+
+> Aditado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
+
+[Artigo 31.º — (Competência da ordem jurídica portuguesa)](anexo/artigo-0063.md)
+
+[Artigo 32.º — (Reciprocidade)](anexo/artigo-0064.md)
+
+[Artigo 33.º — (País de origem de obra publicada)](anexo/artigo-0065.md)
+
+[Artigo 34.º — (País de origem de obra não publicada)](anexo/artigo-0066.md)
+
+### Capítulo V — Da duração
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
 [Artigo 35.º — (Regra geral)](anexo/artigo-0031.md)
 
@@ -102,7 +118,9 @@
 
 [Artigo 43.º — (Queda no domínio público)](anexo/artigo-0039.md)
 
-### Capítulo V — Da transmissão e oneração do conteúdo patrimonial do direito de autor
+### Capítulo VI — Da transmissão e oneração do conteúdo patrimonial do direito de autor
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
 [Artigo 44.º — (Disponibilidade dos poderes patrimoniais)](anexo/artigo-0040.md)
 
@@ -136,7 +154,9 @@
 
 [Artigo 59.º — (Usucapião)](anexo/artigo-0055.md)
 
-### Capítulo VI — Dos direitos morais
+### Capítulo VII — Dos direitos morais
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
 [Artigo 60.º — (Definição)](anexo/artigo-0056.md)
 
@@ -151,14 +171,6 @@
 [Artigo 65.º — (Direitos morais no caso de penhora)](anexo/artigo-0061.md)
 
 [Artigo 66.º — (Direito de retirada)](anexo/artigo-0062.md)
-
-[Artigo 31.º — (Competência da ordem jurídica portuguesa)](anexo/artigo-0063.md)
-
-[Artigo 32.º — (Reciprocidade)](anexo/artigo-0064.md)
-
-[Artigo 33.º — (País de origem de obra publicada)](anexo/artigo-0065.md)
-
-[Artigo 34.º — (País de origem de obra não publicada)](anexo/artigo-0066.md)
 
 ## Título II — Da reprodução da obra literária ou artística
 
@@ -176,9 +188,11 @@
 
 [Artigo 71.º — (Faculdade legal da tradução)](anexo/artigo-0071.md)
 
+[Artigo 72.º — (Circunstâncias excepcionais)](anexo/artigo-0072.md)
+
 #### Secção II — Da gestão do direito de autor
 
-[Artigo 73.º — (Poderes de gestão)](anexo/artigo-0072.md)
+[Artigo 73.º — (Poderes de gestão)](anexo/artigo-0073-2.md)
 
 [Artigo 74.º — (Mandatários do autor)](anexo/artigo-0073.md)
 
@@ -310,9 +324,11 @@
 
 [Artigo 132.º — (Retribuição)](anexo/artigo-0131.md)
 
+[Artigo 133.º — (Regime aplicável)](anexo/artigo-0133.md)
+
 [Artigo 134.º — (Co-produção)](anexo/artigo-0132.md)
 
-[Artigo 135.º — (Cessão dos direitos do produtor)](anexo/artigo-0133.md)
+[Artigo 135.º — (Cessão dos direitos do produtor)](anexo/artigo-0135-2.md)
 
 [Artigo 136.º — (Identificação da obra e do autor)](anexo/artigo-0134.md)
 
@@ -332,9 +348,11 @@
 
 [Artigo 143.º — (Identificação da obra e do autor)](anexo/artigo-0142.md)
 
+[Artigo 144.º — (Remissão)](anexo/artigo-0144.md)
+
 [Artigo 145.º — (Regime)](anexo/artigo-0143.md)
 
-[Artigo 146.º — (Obras que já foram objecto de fixação)](anexo/artigo-0144.md)
+[Artigo 146.º — (Obras que já foram objecto de fixação)](anexo/artigo-0146-2.md)
 
 [Artigo 147.º — (Cessão dos direitos do produtor)](anexo/artigo-0145.md)
 
@@ -386,19 +404,29 @@
 
 [Artigo 168.º — (Indicações obrigatórias)](anexo/artigo-0167.md)
 
+[Artigo 169.º — (Reprodução de fotografias publicadas)](anexo/artigo-0169.md)
+
+[Artigo 170.º — (Reprodução livre)](anexo/artigo-0170.md)
+
 [Artigo 171.º — (Reprodução de fotografia encomendada)](anexo/artigo-0168.md)
 
 #### Secção IX — Da tradução e outras transformações
 
-[Artigo 172.º — (Autorização do autor)](anexo/artigo-0169.md)
+[Artigo 172.º — (Autorização do autor)](anexo/artigo-0172.md)
 
-[Artigo 174.º — (Compensação suplementar)](anexo/artigo-0170.md)
+[Artigo 173.º — (Regime aplicável)](anexo/artigo-0173.md)
+
+[Artigo 174.º — (Compensação suplementar)](anexo/artigo-0174-2.md)
 
 [Artigo 175.º — (Indicação do tradutor)](anexo/artigo-0171.md)
 
+[Artigo 176.º — (Licença especial)](anexo/artigo-0176.md)
+
 #### Secção X — Dos jornais e outras publicações periódicas
 
-[Artigo 177.º — (Protecção)](anexo/artigo-0173.md)
+[Artigo 177.º — (Protecção)](anexo/artigo-0177-2.md)
+
+[Artigo 178.º — (Artigos de actualidade)](anexo/artigo-0178.md)
 
 [Artigo 179.º — (Trabalhos jornalísticos por conta de outrem)](anexo/artigo-0174.md)
 
@@ -406,17 +434,19 @@
 
 ## Título III — Dos direitos conexos
 
-[Artigo 181.º — (Noção)](anexo/artigo-0176.md)
+[Artigo 181.º — (Noção)](anexo/artigo-0181-2.md)
 
 [Artigo 182.º — (Ressalva dos direitos dos autores)](anexo/artigo-0177.md)
 
-[Artigo 183.º — (Poder de impedir)](anexo/artigo-0178.md)
+[Artigo 183.º — (Poder de impedir)](anexo/artigo-0183-2.md)
 
 [Artigo 184.º — (Autorização para radiodifundir)](anexo/artigo-0179.md)
 
 [Artigo 185.º — (Identificação)](anexo/artigo-0180.md)
 
 [Artigo 186.º — (Representação dos artistas)](anexo/artigo-0181.md)
+
+[Artigo 187.º — (Casos excepcionais)](anexo/artigo-0187.md)
 
 [Artigo 188.º — (Utilizações ilícitas)](anexo/artigo-0182.md)
 
@@ -428,7 +458,7 @@
 
 [Artigo 192.º — (Duração)](anexo/artigo-0186.md)
 
-[Artigo 193.º — (Direitos dos organismos de radiodifusão)](anexo/artigo-0187.md)
+[Artigo 193.º — (Direitos dos organismos de radiodifusão)](anexo/artigo-0193-2.md)
 
 [Artigo 194.º — (Duração)](anexo/artigo-0188.md)
 
@@ -446,11 +476,15 @@
 
 ## Título IV — Da violação e defesa do direito de autor e dos direitos conexos
 
+[Artigo 201.º — (Violação do direito moral)](anexo/artigo-0201.md)
+
 [Artigo 202.º — (Contrafacção)](anexo/artigo-0196.md)
+
+[Artigo 203.º — (Usurpação)](anexo/artigo-0203.md)
 
 [Artigo 204.º — (Aproveitamento de obra contrafeita ou usurpada)](anexo/artigo-0199.md)
 
-[Artigo 205.º — (Apreensão e perda de coisas relacionadas com a prática de crime)](anexo/artigo-0201.md)
+[Artigo 205.º — (Apreensão e perda de coisas relacionadas com a prática de crime)](anexo/artigo-0205-2.md)
 
 [Artigo 206.º — (Regime especial de apreensão e destruição em caso de violação do direito moral)](anexo/artigo-0202.md)
 
@@ -474,6 +508,8 @@
 
 ## Título V — Do registo
 
+[Tabela a que se refere o n.º 3 do artigo 75.º](anexo/tabela-a-que-se-refere-o-n-o-3-do-artigo-75-o.md)
+
 [Artigo 216.º — (Regra geral)](anexo/artigo-0213.md)
 
 [Artigo 217.º — (Registo constitutivo)](anexo/artigo-0214.md)
@@ -481,3 +517,7 @@
 [Artigo 218.º — (Objecto do registo)](anexo/artigo-0215.md)
 
 [Artigo 219.º — (Nome literário ou artístico)](anexo/artigo-0216.md)
+
+[Artigo 220.º — (Litígios)](anexo/artigo-0217.md)
+
+[Assinatura](anexo/assinatura.md)
