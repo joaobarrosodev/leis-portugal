@@ -28,7 +28,7 @@
 
 [Base I — Objecto](anexo-i/base-i.md)
 
-[Base II — Outras actividades da concessionária](anexo-i/base-ii.md)
+[Base II — Actividades da concessionária](anexo-i/base-ii.md)
 
 [Base III — Regime da concessão](anexo-i/base-iii.md)
 
@@ -49,6 +49,8 @@
 [Base X — Utilização do domínio público](anexo-i/base-x.md)
 
 [Base XI — Servidões e expropriações](anexo-i/base-xi.md)
+
+[Base XI-A — Servidões de implantação de catenária](anexo-i/base-xi-a.md)
 
 [Base XII — Isenções](anexo-i/base-xii.md)
 
@@ -148,7 +150,7 @@
 
 [Artigo 9.º — Alienação de acções](anexo-iii/artigo-0009.md)
 
-[Artigo 10.º](anexo-iii/artigo-0010.md)
+[Artigo 10.º — Prestações acessórias](anexo-iii/artigo-0010.md)
 
 [Artigo 11.º — Obrigações](anexo-iii/artigo-0011.md)
 

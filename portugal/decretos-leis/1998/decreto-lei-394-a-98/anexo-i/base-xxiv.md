@@ -1,6 +1,6 @@
 ###### Base XXIV — Multas
 
-1 - Pelo incumprimento de qualquer das obrigações inerentes à concessão poderá a concessionária ser punida com multa de 1000000$00 a 100000000$00, segundo a sua gravidade.
+1 - Pelo incumprimento de qualquer das obrigações inerentes à concessão poderá a concessionária ser punida com multa de (euro) 200000 a (euro) 20000000, segundo a sua gravidade.
 
 2 - É da competência da Direcção-Geral de Transportes Terrestres a aplicação das multas previstas na presente base.
 
@@ -13,3 +13,5 @@
 6 - Os limites das multas referidos no n.º 1 serão automaticamente actualizados em 1 de Janeiro de cada ano, de acordo com o índice de preços no consumidor publicado no Boletim do Instituto Nacional de Estatística.
 
 7 - O pagamento das multas previstas na presente base não isenta a concessionária da responsabilidade criminal, contra-ordenacional, regulamentar e civil em que incorrer, nem exclui a fiscalização, controlo e poder sancionatório de outras entidades que decorram da lei ou regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 261/2001 - Diário da República n.º 224/2001, Série I-A de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2001-615832), em vigor a partir de 2001-09-27

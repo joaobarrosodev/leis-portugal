@@ -4,7 +4,7 @@
 
 2 - As indemnizações compensatórias consistirão em dotações pecuniárias ou em outras medidas com vista a equilibrar financeiramente a exploração do sistema e serão objecto dos seguintes contratos-programa a celebrar entre o Estado e a concessionária:
 
-a) O primeiro, a ser celebrado no prazo de 18 meses a contar da publicação do diploma que aprova as presentes bases, respeitante ao período inicial de operação do sistema;
+a) O primeiro, a ser celebrado até um ano antes da entrada em serviço do primeiro troço do sistema;
 
 b) O segundo, a ser celebrado no prazo de 18 meses após a entrada em funcionamento de todo o sistema, respeitante aos 5 anos seguintes ao termo do período inicial de operação do sistema.
 
@@ -13,3 +13,5 @@ b) O segundo, a ser celebrado no prazo de 18 meses após a entrada em funcioname
 4 - As indemnizações compensatórias a receber pela concessionária serão reduzidas ou eliminadas desde que a fixação dos tarifários anuais respeitantes a todos os sistemas de transporte público da área metropolitana do Porto deixe de estar sujeita a homologação ou controlo administrativo e na medida em que a livre fixação do tarifário permita cobrir os custos de funcionamento do sistema de metro em regime de serviço público e de acordo com os critérios referidos no n.º 1.
 
 5 - Para efeitos do n.º 1, não serão considerados eventuais custos advenientes do pagamento pela concessionária de emolumentos, taxas, tarifas e preços de serviços cobrados pelos municípios em virtude da implantação e funcionamento do sistema de metro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 261/2001 - Diário da República n.º 224/2001, Série I-A de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2001-615832), em vigor a partir de 2001-09-27

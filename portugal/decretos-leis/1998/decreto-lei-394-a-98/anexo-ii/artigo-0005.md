@@ -7,3 +7,7 @@ a) Alienação, oneração ou locação de activos corpóreos, incorpóreos e fi
 b) Participação da Metro do Porto, S. A., no capital de outras sociedades, em agrupamentos complementares de empresas e a celebração de contratos de consórcio e de quaisquer outros acordos ou contratos de cooperação e de associação em participação;
 
 c) Vinculação em qualquer acto ou contrato cujo impacte financeiro global para a MP seja superior a 5% dos capitais próprios desta.
+
+d) Constituição e destituição de comissão executiva e fixação do respectivo âmbito da delegação de poderes.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 261/2001 - Diário da República n.º 224/2001, Série I-A de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2001-615832), em vigor a partir de 2001-09-27
