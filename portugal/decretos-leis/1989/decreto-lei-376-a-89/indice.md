@@ -189,3 +189,5 @@
 [Artigo 69.º — Execução patrimonial](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0069.md)
 
 [Artigo 70.º — Execução contra o responsável civil](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0070.md)
+
+[Assinatura](regime-juridico-das-infraccoes-fiscais-aduaneiras/assinatura.md)

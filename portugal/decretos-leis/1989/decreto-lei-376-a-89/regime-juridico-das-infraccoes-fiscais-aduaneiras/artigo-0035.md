@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Descaminho
 
-1 - A todo o facto que tenha por fim evitar, no todo ou em parte, o pagamento da prestação tributária aduaneira, tal como definida no artigo 2.º deste Regime Jurídico, ou fazer passar através das alfândegas ou delas retirar quaisquer mercadorias sem serem submetidas às competentes formalidades de desembaraço fiscal, ou mediante falsas indicações, será aplicável coima de 10000$00 a 10000000$00.
+1 - A todo o facto que tenha por fim evitar, no todo ou em parte, o pagamento da prestação tributária aduaneira, tal como definida no artigo 2.º deste Regime Jurídico, ou fazer passar através das alfândegas ou delas retirar quaisquer mercadorias sem serem submetidas às competentes formalidades de desembaraço fiscal, ou mediante falsas indicações, será aplicável coima de 20000$00 a 10000000$00.
 
 2 - A mesma coima será aplicável quando, nas mesmas condições:
 
@@ -18,10 +18,12 @@ f) Através de diversos formulários de despacho, se proceder à importação de
 
 g) Se verifique a falta ou excesso de mercadorias armazenadas sob regime suspensivo.
 
-3 - Tratando-se de mercadorias de valor inferior a 10000$00, a entidade competente poderá limitar-se a uma advertência ao infractor.
+3 - Tratando-se de mercadorias de valor inferior a 20000$00, a entidade competente poderá limitar-se a uma advertência ao infractor.
 
 4 - Tratando-se de mercadorias de importação ou exportação proibidas, a coima aplicável será de 200000$00 a 10000000$00.
 
-5 - Se os factos referidos nos números anteriores forem imputáveis a título de negligência, será aplicável coima de 5000$00 a 500000$00.
+5 - Se os factos referidos nos números anteriores forem imputáveis a título de negligência, será aplicável coima de 10000$00 a 1000000$00.
 
 6 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 98/94 - Diário da República n.º 90/1994, Série I-A de 1994-04-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1994-263935), em vigor a partir de 1994-06-01
