@@ -24,6 +24,10 @@ Art. 120.º Os autos ou participações de infracções de que a Polícia de Seg
 
 § 2.º Os autos de notícia levantados pela Polícia de Segurança Pública, nos termos do artigo 166.º do Código de Processo Penal, e os corpos de delito devidamente organizados quanto às infracções possíveis de acção penal equivalem, para todos os efeitos, quando remetidos ao tribunal à acusação em processo penal.
 
+§ 3.º Às pessoas que, devidamente notificadas, não comparecerem a qualquer diligência relativa a processo crime será aplicável, com a devida adaptação, o disposto no artigo 91.º do Código de Processo Penal, salvo tratando-se de notificação para pagamento de multa por contravenção, em que unicamente se remeterá o processo à entidade competente para os ulteriores termos.
+
+> Aditado pelo/a [Decreto n.º 442/73](https://diariodarepublica.pt/dr/detalhe/decreto/442-1973-413866), publicado em 1973-09-04.
+
 Art. 121.º Haverá em todos os concelhos ou circunscrições postos policiais, aquartelados na sede respectiva.
 
 § único. Poderão ainda ser instalados postos policiais fora daquelas sedes, em localidades que pela sua importância o justifiquem.
