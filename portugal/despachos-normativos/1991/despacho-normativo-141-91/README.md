@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-07-16 | Despacho Normativo n.º 141/91 |
+| 1991-10-04 | Despacho Normativo n.º 218/91 |
