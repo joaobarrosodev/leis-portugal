@@ -56,6 +56,10 @@ k) Ensaios de experimentação pró-normativa;
 
 l) Organização, no País, de reuniões internacionais de âmbito normativo;
 
+m) Construção e adaptação de edifícios destinados à actividade laboratorial, sujeito a um custo máximo por metro quadrado e até um limite máximo de comparticipação de 7500 contos;
+
+n) Aquisição de unidades móveis directamente associadas à actividade.
+
 3 - Os critérios para a determinação dos níveis, bem como os limites máximos a considerar nos custos associados às aplicações relevantes referidas nas alíneas a), i) e j) do n.º 1, bem como a alínea g) do n.º 2, serão definidos por despacho do Ministro da Indústria e Energia.
 
 4 - As aplicações relevantes das alíneas f) a l) do n.º 2 só serão comparticipadas no caso de ON acreditados ou reconhecidos.
@@ -64,4 +68,8 @@ l) Organização, no País, de reuniões internacionais de âmbito normativo;
 
 6 - Para efeitos do disposto na alínea k) do n.º 1 deste artigo, entende-se por assistência técnica todo o trabalho desenvolvido na entidade promotora por entidade externa, a fim de implementar e executar as acções necessárias ao projecto em causa.
 
-7 - O limite estabelecido na alínea a) do n.º 1 do presente artigo poderá ser ultrapassado em casos de excepcional interesse a definir superiormente.
+7 - As aplicações relevantes previstas nas alíneas m) e n) do n.º 2 só serão comparticipadas no caso de organismos de verificação metrológica.
+
+8 - Os limites estabelecidos nas alíneas a) do n.º 1 e m) do n.º 2 do presente artigo poderão ser ultrapassados em caso de excepcional interesse, a definir superiormente.
+
+> Alterado pelo/a [Despacho Normativo n.º 11-G/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-g-1995-263701), publicado em 1995-03-06.

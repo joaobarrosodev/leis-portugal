@@ -4,7 +4,7 @@ Os promotores deverão cumprir as seguintes condições:
 
 1 - Condições pré-projecto:
 
-a) Encontrar-se devidamente acreditados ou reconhecidos no âmbito do SPQ, com excepção dos promotores dos projectos transitados do Programa Operacional Prisma abrangidos pelo disposto no artigo 22.º do [Decreto-Lei n.º 177/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1994-290635), de 27 de Junho;
+a) Encontrar-se devidamente acreditados ou reconhecidos no âmbito do SPQ, ou ter apresentado o respectivo processo no IPQ, devendo, contudo, comprovar a sua acreditação ou reconhecimento antes da assinatura do contrato, com excepção dos projectos transitados do Programa Operacional Prisma abrangidos pelo disposto no artigo 22.º do [Decreto-Lei n.º 177/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1994-290635), de 27 de Junho;
 
 b) Comprovar que dispõem de contabilidade organizada de acordo com as especificações do Plano Oficial de Contabilidade, quando aplicável;
 
@@ -20,7 +20,7 @@ a) Apresentar condições de viabilização auto-sustentável a prazo;
 
 b) Possuir a estrutura organizacional, os meios financeiros e os recursos humanos adequados que confiram capacidade técnica adequada às exigências da sua actividade e à execução da estratégia subjacente ao projecto apresentado;
 
-c) Obrigar-se, após a conclusão do projecto, à prestação de serviços, no âmbito do SPQ, por um período de cinco anos;
+c) Obrigar-se, após a conclusão do projecto, à prestação de serviços, no âmbito do SPQ, por um período de cinco anos, com excepção dos organismos de normalização candidatos à acção B, em que esse período é de apenas três anos.
 
 3 - No caso de as entidades beneficiárias serem empresas, deverão ainda ser cumpridas as seguintes condições de acesso pré-projecto:
 
@@ -41,3 +41,5 @@ a) Demonstrar possuírem uma situação económica e financeira equilibrada, cum
 Cobertura do activo líquido pelos capitais próprios superior a 30% ou financiamento do investimento por capitais próprios em percentagem superior a 35%;
 
 Existência de um fundo de maneio adequado à actividade global da empresa.
+
+> Alterado pelo/a [Despacho Normativo n.º 11-G/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-g-1995-263701), publicado em 1995-03-06.
