@@ -74,7 +74,9 @@ Os accionistas das sociedades a fundir que, em virtude do número de acções re
 
 4 - Acções atribuídas à IPE e tratamento das acções destinadas a trabalhadores - de acordo com a relação de troca das acções das três sociedades a fundir constantes do referido projecto, a IPE receberá 1070740 acções da nova sociedade resultante da fusão.
 
-Os trabalhadores da Companhia de Seguros Garantia, S. A., bem como aqueles que hajam mantido vínculo laboral durante mais de três anos, poderão adquirir à IPE até 98000 acções da sociedade resultante da fusão. Estas acções serão vendidas pelo preço, por acção, de 80% da média das cotações das primeiras 10 sessões em que ocorram transacções, pago em duas prestações semestrais sucessivas de 50% cada uma, vencendo-se a primeira no dia da celebração do contrato e a segunda até 180 dias depois, e não poderão ser alienadas enquanto não estiver paga a totalidade do preço.
+Os trabalhadores da Companhia de Seguros Garantia, S. A., bem como aqueles que hajam mantido vínculo laboral durante mais de três anos, poderão adquirir, mediante subscrição pública, até 98000 acções da sociedade resultante da fusão. Estas acções serão vendidas pelo preço, por acção, de 80% da média das cotações das últimas 10 sessões anteriores à realização da oferta pública de subscrição, pago em duas prestações semestrais sucessivas de 50% cada uma, vencendo-se a primeira no dia da celebração do contrato e a segunda até 180 dias depois, e não poderão ser alienadas enquanto não estiver paga a totalidade do preço.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 269/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/269-1994-244935), publicado em 1994-12-31.
 
 5 - Participadas qualificadas - após a concretização da presente fusão, o Grupo UAP (representado pela UAP Internacional, UAP Vie e UAP IARD) passará a deter 1904459 acções representativas do capital social da Aliança UAP - Companhia de Seguros, S. A. (27,568893%), a que corresponderão 19044 votos (27,568893%).
 
