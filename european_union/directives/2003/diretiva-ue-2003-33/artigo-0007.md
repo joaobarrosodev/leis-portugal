@@ -1,0 +1,5 @@
+###### Artigo 7.º — Sanções e aplicação
+
+Os Estados-Membros estabelecem o regime de sanções aplicáveis em caso de infracção das disposições nacionais aprovadas em execução da presente directiva e tomam todas as medidas necessárias para assegurar a sua aplicação. As sanções impostas devem ser efectivas, proporcionadas e dissuasivas. Os Estados-Membros devem notificar as referidas disposições à Comissão até à data indicada no artigo 10.º, devendo notificá-la o mais rapidamente possível de qualquer alteração posterior que lhes diga respeito.
+
+O referido regime deve incluir disposições que garantam às pessoas ou organizações, que, nos termos da legislação nacional, justifiquem um interesse legítimo na supressão de publicidade, de patrocínio ou de outra actividade incompatível com a presente directiva, a possibilidade de intentar acções judiciais contra tal publicidade ou patrocínio, ou de os submeter à apreciação do organismo administrativo competente para decidir sobre as queixas ou para instaurar os processos judiciais adequados.
