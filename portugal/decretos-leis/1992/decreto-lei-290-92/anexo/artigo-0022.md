@@ -6,11 +6,13 @@
 
 3 - Os sujeitos passivos referidos nas alíneas b) e c) do n.º 1 do artigo 2.º e os particulares que efectuem aquisições intracomunitárias de meios de transporte novos deverão entregar na tesouraria da Fazenda Pública competente o correspondente imposto antes de procederem ao respectivo registo, licença ou matrícula.
 
-4 - Não obstante o disposto no número anterior, os particulares e os sujeitos passivos que não possuam o estatuto de operador registado, a que se refere o artigo 15.º do Decreto-Lei n.º 40/93, de 18 de Fevereiro, deverão pagar o imposto devido pelas aquisições intracomunitárias de veículos automóveis sujeitos a imposto automóvel junto das entidades competentes para a cobrança deste imposto.
+4 - Não obstante o disposto no número anterior, os particulares e os sujeitos passivos referidos nas alíneas a), b) e c) do n.º 1 do artigo 2.º que não possuam o estatuto de operador registado, a que se refere o artigo 15.º do Decreto-Lei n.º 40/93, de 18 de Fevereiro, deverão pagar o imposto devido pelas aquisições intracomunitárias de veículos automóveis sujeitos a imposto automóvel junto das entidades competentes para a cobrança deste imposto.
 
 5 - Os sujeitos passivos abrangidos pelo disposto no n.º 1 do artigo 5.º que efectuem aquisições intracomunitárias de bens sujeitos a impostos especiais de consumo deverão pagar o imposto devido junto das entidades competentes para a cobrança daqueles impostos.
 
 6 - O pagamento do imposto devido pelas aquisições intracomunitárias referidas nos n.os 4 e 5 será efectuado em simultâneo com o imposto automóvel ou com os impostos especiais de consumo.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31/2001 - Diário da República n.º 33/2001, Série I-A de 2001-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2001-319904), em vigor a partir de 2001-07-01
 
