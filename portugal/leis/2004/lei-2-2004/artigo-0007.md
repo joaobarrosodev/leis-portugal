@@ -1,0 +1,67 @@
+###### Artigo 7.º — Competências dos titulares dos cargos de direcção superior
+
+1 - Compete aos titulares dos cargos de direcção superior de 1.º grau, no âmbito da gestão geral do respectivo serviço ou organismo:
+
+a) Elaborar os planos anuais e plurianuais de actividades, com identificação dos objectivos a atingir pelos serviços, os quais devem contemplar medidas de desburocratização, qualidade e inovação;
+
+b) Assegurar, controlar e avaliar a execução dos planos de actividades e a concretização dos objectivos propostos;
+
+c) Elaborar os relatórios de actividades com indicação dos resultados atingidos face aos objectivos definidos, bem como o balanço social, nos termos da lei aplicável;
+
+d) Praticar todos os actos necessários ao normal funcionamento dos serviços e organismos, no âmbito da gestão dos recursos humanos, financeiros, materiais e patrimoniais, tendo em conta os limites previstos nos respectivos regimes legais, desde que tal competência não se encontre expressamente cometida a outra entidade e sem prejuízo dos poderes de direcção do membro do Governo respectivo;
+
+e) Propor ao membro do Governo competente a prática dos actos de gestão do serviço ou organismo para os quais não tenha competência própria ou delegada, assim como as medidas que considere mais aconselháveis para se atingirem os objectivos e metas consagrados na lei e no Programa do Governo;
+
+f) Organizar a estrutura interna do serviço ou organismo, designadamente através da criação, modificação ou extinção de unidades orgânicas flexíveis, e definir as regras necessárias ao seu funcionamento, articulação e, quando existam, formas de partilha de funções comuns;
+
+g) Garantir a efectiva participação dos funcionários na preparação dos planos e relatórios de actividades e proceder à sua divulgação e publicitação;
+
+h) Proceder à difusão interna das missões e objectivos do serviço, das competências das unidades orgânicas e das formas de articulação entre elas, desenvolvendo formas de coordenação e comunicação entre as unidades orgânicas e respectivos funcionários;
+
+i) Acompanhar e avaliar sistematicamente a actividade do serviço, responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de impacte da actividade e da qualidade dos serviços prestados;
+
+j) Elaborar planos de acção que visem o aperfeiçoamento e a qualidade dos serviços, nomeadamente através de cartas de qualidade, definindo metodologias de melhores práticas de gestão e de sistemas de garantia de conformidade face aos objectivos exigidos;
+
+l) Propor a adequação de disposições legais ou regulamentares desactualizadas e a racionalização e simplificação de procedimentos;
+
+m) Representar o serviço ou organismo que dirige, assim como estabelecer as ligações externas, ao seu nível, com outros serviços e organismos da Administração Pública e com outras entidades congéneres, nacionais, internacionais e estrangeiras.
+
+2 - No âmbito da gestão dos recursos humanos, compete aos titulares dos cargos de direcção superior de 1.º grau, designadamente:
+
+a) Dinamizar e acompanhar o processo de avaliação do mérito dos funcionários, garantindo a aplicação uniforme do regime de avaliação no âmbito do respectivo serviço ou organismo;
+
+b) Garantir a elaboração e actualização do diagnóstico de necessidades de formação do serviço ou organismo e, com base neste, a elaboração do respectivo plano de formação, individual ou em grupo, bem como efectuar a avaliação dos efeitos da formação ministrada ao nível da eficácia do serviço e do impacte do investimento efectuado;
+
+c) Adoptar os horários de trabalho mais adequados ao funcionamento dos serviços, observados os condicionalismos legais, bem como estabelecer os instrumentos e práticas que garantam o controlo efectivo da assiduidade;
+
+d) Autorizar a acumulação de actividades docentes em estabelecimento de ensino público, assim como de actividades de carácter ocasional e temporário que possam ser consideradas complemento do cargo ou função e ainda a acumulação de funções privadas, nos termos da lei, aos funcionários e agentes do serviço ou organismo;
+
+e) Exercer a competência em matéria disciplinar prevista na lei.
+
+3 - No âmbito da gestão orçamental e realização de despesas, compete aos titulares dos cargos de direcção superior de 1.º grau, designadamente:
+
+a) Elaborar os projectos de orçamento de funcionamento e de investimento, tendo em conta os planos de actividades e os programas aprovados;
+
+b) Executar o orçamento de acordo com uma rigorosa gestão dos recursos disponíveis, adoptando as medidas necessárias à correcção de eventuais desvios ou propondo as que ultrapassem a sua competência;
+
+c) Elaborar e aprovar a conta de gerência;
+
+d) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
+
+e) Autorizar a realização de despesas públicas, com obras e aquisição de bens e serviços, dentro dos limites estabelecidos por lei;
+
+f) Autorizar a prestação de serviços e a venda de produtos próprios, fixando os respectivos preços.
+
+4 - No âmbito da gestão de instalações e equipamento, compete aos titulares dos cargos de direcção superior de 1.º grau, designadamente:
+
+a) Superintender na utilização racional das instalações afectas ao respectivo serviço ou organismo, bem como na sua manutenção e conservação e beneficiação;
+
+b) Promover a melhoria de equipamentos que constituam infra-estruturas ao atendimento;
+
+c) Velar pela existência de condições de saúde, higiene e segurança no trabalho, garantindo, designadamente, a avaliação e registo actualizado dos factores de risco, planificação e orçamentação das acções conducentes ao seu efectivo controlo;
+
+d) Gerir de forma eficaz e eficiente a utilização, manutenção e conservação dos equipamentos afectos ao respectivo serviço ou organismo.
+
+5 - Os titulares dos cargos de direcção superior de 2.º grau têm as competências que lhes forem delegadas ou subdelegadas, bem como as que expressamente lhes forem atribuídas pelo diploma orgânico ou estatutário do respectivo serviço ou organismo.
+
+6 - As competências dos titulares dos cargos de direcção superior de 1.º grau em matéria de gestão de recursos humanos não prejudicam as competências dos dirigentes dos serviços e organismos responsáveis pela gestão centralizada de recursos humanos de cada ministério.
