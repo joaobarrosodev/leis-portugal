@@ -1,0 +1,3 @@
+###### Artigo 44.º — Interdição de utilização
+
+Os presidentes das câmaras municipais e o director-geral do Turismo, consoante os casos, são competentes para determinar a interdição temporária da utilização de partes individualizadas, instalações ou equipamentos dos estabelecimentos de restauração e de bebidas, sem prejuízo das competências atribuídas às autoridades de saúde, nessa matéria, pelo Decreto-Lei n.º 336/93, de 29 de Setembro, que, pelo seu deficiente estado de conservação ou pela falta de cumprimento do disposto no presente diploma e no regulamento a que se refere o n.º 5 do artigo 1.º, sejam susceptíveis de pôr em perigo a saúde pública ou a segurança dos utentes, ouvidas as autoridades de saúde pública com competência territorial.
