@@ -62,15 +62,9 @@ b) Experiência profissional mais adequada.
 
 20. O período de duração dos cursos referidos nos n.os 18 e 19 é considerado um período experimental.
 
-21. Ao pessoal contratado ao abrigo da presente portaria são atribuídas as seguintes remunerações:
+21. Ao pessoal contratado ao abrigo da presente portaria são atribuídas as remunerações correspondentes ao vencimento base dos funcionários do quadro que exerçam funções idênticas, conforme o quadro anexo, que faz parte integrante da presente portaria.
 
-a) Licenciados em Direito, Engenharia Civil, Economia, Finanças ou Gestão de Empresas ... 10200$00
-
-b) Diplomados com o curso de engenheiro técnico ... 8000$00
-
-c) Indivíduos com as qualificações referidas nas alíneas b) e c) do n.º 5 ... 7000$00
-
-d) Indivíduos com as qualificações referidas no n.º 6 ... 6400$00
+> Alterado pelo/a [Portaria n.º 390/77](https://diariodarepublica.pt/dr/detalhe/portaria/390-1977-250029), publicado em 1977-06-27.
 
 22. Às remunerações referidas no número anterior acrescem as equivalentes a um mês de subsídio de Natal e o subsídio de férias nas condições determinadas para o funcionalismo público em geral.
 
