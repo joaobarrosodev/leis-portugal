@@ -58,7 +58,9 @@ e) Com os juros vencidos e a pagar pelo depositário.
 
 7.º Durante o período de vigência do depósito de poupança-crédito podem ser livremente efectuados levantamentos de fundos, pelo que para este tipo de depósito não é permitida a emissão de promissórias.
 
-8.º - 1 - Os depósitos de poupança-crédito vencem juros à taxa atribuída aos depósitos a prazo de cento e oitenta dias, que serão contados ao semestre e capitalizados na própria conta.
+8.º - 1 - Os depósitos de poupança-crédito vencem juros à taxa atribuída aos depósitos a prazo de 180 dias, que serão contados ao semestre e capitalizados ou não na própria conta, segundo vontade expressa do depositante.
+
+> Alterado pelo/a [Portaria n.º 505/82](https://diariodarepublica.pt/dr/detalhe/portaria/505-1982-392465), publicado em 1982-05-18.
 
 2 - Por cada período completo de um ano e um dia em que a conta não registe levantamentos creditar-se-á um prémio correspondente ao diferencial da taxa de juro para os depósitos a prazo de mais de um ano.
 
