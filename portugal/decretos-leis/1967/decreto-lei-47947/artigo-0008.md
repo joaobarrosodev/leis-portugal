@@ -6,4 +6,6 @@ a) Ordenar a venda em hasta pública do pescado existente na embarcação que ju
 
 b) Avisar da ocorrência o agente consular do Estado cuja bandeira a embarcação arvora;
 
-c) Designar dia e hora para o julgamento.
+c) Ordenar a notificação do transgressor para, querendo, no prazo de dez dias, proceder ao pagamento voluntário conjunto da multa e despesas.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 377/80 - Diário da República n.º 211/1980, Série I de 1980-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1980-460808), em vigor a partir de 1980-09-17

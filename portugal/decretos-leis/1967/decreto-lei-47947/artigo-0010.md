@@ -1,11 +1,5 @@
 ###### Artigo 10.º
 
-1. O capitão do porto procederá a julgamento com observância das formalidades prescritas para o julgamento dos transgressores nacionais.
+No caso de a contravenção ser punida unicamente com multa e haver pagamento voluntário, o capitão do porto levantará a retenção da embarcação e de todo o material com ela retido, em conformidade com o disposto no artigo 15.º
 
-2. A não comparência, por qualquer circunstância, do agente consular que tenha sido devidamente avisado não determina o adiamento do julgamento, o qual, neste caso, se fará na presença de duas testemunhas idóneas, que assinarão a respectiva acta.
-
-3. Não comparecendo o agente consular, se o transgressor não tiver advogado constituído e não confessar totalmente a transgressão, o capitão do porto nomear-lhe-á defensor oficioso, que será um advogado ou, na falta deste, uma pessoa idónea.
-
-4. Se o capitão do porto julgar necessária a realização de diligência essencial para a descoberta da verdade, adiará o julgamento, designando logo novo dia.
-
-Na realização de tais diligências não poderá exceder-se o prazo de quinze dias.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 377/80 - Diário da República n.º 211/1980, Série I de 1980-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1980-460808), em vigor a partir de 1980-09-17

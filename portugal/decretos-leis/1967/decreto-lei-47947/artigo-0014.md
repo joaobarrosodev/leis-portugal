@@ -1,11 +1,5 @@
 ###### Artigo 14.º
 
-1. Autuado o recurso, será o processo concluso ao juiz, que o mandará com vista ao Ministério Público, por sete dias, para alegar ou requerer o que tiver por conveniente, proferindo seguidamente a sentença no prazo de catorze dias.
+Quando houver responsabilidade criminal do pessoal de equipagem da embarcação, nos termos do n.º 1 do artigo 6.º, de tais factos será imediatamente dado conhecimento pelo capitão do porto ao tribunal judicial competente.
 
-2. Se de o juiz entender que não pode tomar conhecimento, exporá sucintamente as suas razões e mandará ouvir cada uma das partes, decidindo, em seguida; no prazo de dois dias, a questão prévia.
-
-3. Se no processo houver acto ou omissão que ofereça dúvida e que possa influir na decisão do recurso, ordenará o juiz as providências necessárias para o seu suprimento e, feito este, se procederá de conformidade com o preceituado no n.º 1.
-
-4. Da sentença do juiz cabe apenas recurso para o tribunal da relação do distrito que será processado e julgada coma os recursos em processo penal.
-
-5. Os recursos estão isentos do imposto de justiça e custas.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 377/80 - Diário da República n.º 211/1980, Série I de 1980-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1980-460808), em vigor a partir de 1980-09-17
