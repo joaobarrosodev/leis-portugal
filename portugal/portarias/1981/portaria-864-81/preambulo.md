@@ -14,4 +14,12 @@ Quadro de pessoal da Delegação da Zona Centro do Instituto de Assistência Psi
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1981/09/22300/25932593.pdf)
 
-Nota. - O funcionário administrativo que desempenhar as funções de tesoureiro manterá a actual remuneração mensal de 200$00 para falhas, sem prejuízo da revisão deste quantitativo nos termos da lei aplicável.
+Nota. - O funcionário administrativo que desempenhar as funções de tesoureiro manterá a actual remuneração de 500$00 para falhas, sem prejuízo da revisão deste quantitativo nos termos da lei geral aplicável.
+
+Alteração ao quadro de pessoal da Delegação da Zona Centro do Instituto de Assistência Psiquiátrica, na parte referente ao pessoal técnico superior (Portaria n.º 954/84):
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1984/12/29500/38493850.pdf)
+
+> Alterado pelo/a [Portaria n.º 954/84](https://diariodarepublica.pt/dr/detalhe/portaria/954-1984-396365), publicado em 1984-12-22.
+
+> Alterado pelo/a [Portaria n.º 283/83](https://diariodarepublica.pt/dr/detalhe/portaria/283-1983-310462), publicado em 1983-03-17.
