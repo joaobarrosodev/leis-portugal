@@ -10,4 +10,6 @@ QUADRO N.º 3
 
 3.º ano
 
-[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/10/234b00/64036403.pdf)](https://files.diariodarepublica.pt/1s/2001/10/234b00/64036403.pdf)
+[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/11/265b00/73037304.pdf)](https://files.diariodarepublica.pt/1s/2001/11/265b00/73037304.pdf)
+
+> Alterado pelo/a [Portaria n.º 1286/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1286-2001-604843), publicado em 2001-11-15.
