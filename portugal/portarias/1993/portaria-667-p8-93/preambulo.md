@@ -10,7 +10,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º É criada a zona de caça nacional da Quinta do Canal e Ínsua (processo n.º 1230 do Instituto Florestal), situada na freguesia de Alqueidão, município da Figueira da Foz, com uma área total de 415,5232 ha, cujos limites constam da planta anexa a este diploma, de que faz parte integrante.
+1.º É criada a Zona de Caça Nacional da Quinta do Canal e Ínsua (processo n.º 1230 do Instituto Florestal), situada na freguesia de Alqueidão, município da Figueira da Foz, com uma área total de 405 ha, cujos limites constam da planta anexa ao presente diploma e que dele faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 437/95](https://diariodarepublica.pt/dr/detalhe/portaria/437-1995-510177), publicado em 1995-05-11.
 
 2.º A exploração desta zona de caça é concessionada pelo período de seis anos ao Instituto Florestal.
 
