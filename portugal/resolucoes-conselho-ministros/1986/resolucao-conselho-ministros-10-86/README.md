@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-01-28 | Resolução do Conselho de Ministros n.º 10/86 |
+| 1986-05-10 | Resolução do Conselho de Ministros n.º 35/86 |

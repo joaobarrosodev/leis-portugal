@@ -8,6 +8,12 @@ Nestes termos, o Conselho de Ministros, reunido em 9 de Janeiro de 1986, resolve
 
 2 - Determinar que o disposto no n.º 1 não é aplicável aos subsídios de acção social directa, bem como a quaisquer subsídios de montante inferior a 50000$00.
 
-3 - Determinar que a publicação a que se refere o n.º 1 se efectue na 2.ª série do Diário da República até ao dia 15 do mês seguinte àquele a que os subsídios digam respeito.
+3 - Determinar que a publicação a que se refere o n.º 1 se efectue na 2.ª série do Diário da República até ao último dia útil do mês seguinte àquele a que os subsídios digam respeito.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 35/86](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/35-1986-227436), publicado em 1986-05-05.
+
+4 - A publicação a que se refere o n.º 1 compete à Secretaria-Geral da Presidência do Conselho de Ministros, a qual centralizará as operações de recolha dos elementos a publicar, para o que as secretarias-gerais ou organismos equiparados dos diversos ministérios lhe enviarão a lista respectiva até ao dia 15 do mês seguinte àquele a que os subsídios respeitem.
+
+> Aditado pelo/a [Resolução do Conselho de Ministros n.º 35/86](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/35-1986-227436), publicado em 1986-05-05.
 
 Presidência do Conselho de Ministros. - O Primeiro-Ministro, Aníbal António Cavaco Silva.
