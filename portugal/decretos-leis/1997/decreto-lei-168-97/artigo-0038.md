@@ -12,7 +12,7 @@ d) A violação do disposto nos n.os 1 e 2 do artigo 26.º;
 
 e) A violação do disposto no artigo 27.º;
 
-f) A utilização, directa ou indirecta, de edifício ou parte de edifício para a exploração de serviços de restauração ou de bebidas sem a respectiva licença de utilização turística emitida nos termos do presente diploma ou autorização de abertura emitida nos termos do artigo 36.º do Decreto-Lei n.º 328/86, de 30 de Setembro, ou de legislação anterior;
+f) A utilização, directa ou indirecta, de edifício ou parte de edifício para a exploração de serviços de restauração ou de bebidas sem a respectiva licença de utilização emitida nos termos do presente diploma ou autorização de abertura emitida nos termos do artigo 36.º do Decreto-Lei n.º 328/86, de 30 de Setembro, ou de legislação anterior;
 
 g) A violação do disposto no artigo 29.º;
 
@@ -49,5 +49,7 @@ s) A violação do disposto no n.º 2 do artigo 49.º
 6 - Nos casos previstos nas alíneas b), d), e), f), g), h), i), j), p), q) e r) do n.º 1 a tentativa é punível.
 
 7 - A negligência é punível.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 222/2000 - Diário da República n.º 209/2000, Série I-A de 2000-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2000-577710), em vigor a partir de 2000-09-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 139/99 - Diário da República n.º 96/1999, Série I-A de 1999-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827), em vigor a partir de 1999-04-25
