@@ -42,6 +42,8 @@
 
 [Artigo 14.º — Licença especial para assistência a filhos](artigo-0014.md)
 
+[Artigo 14.º-A — Licença especial para a assistência a deficientes e a doentes crónicos](artigo-0014-a.md)
+
 [Artigo 15.º — Trabalho em tempo parcial e horário flexível](artigo-0015.md)
 
 [Artigo 16.º — Protecção da segurança e saúde](artigo-0016.md)
@@ -59,6 +61,8 @@
 [Artigo 20.º — (Subsídio em caso de assistência a menores doentes)](artigo-0020.md)
 
 [Artigo 21.º — (Relevância para acesso a prestações de Segurança Social)](artigo-0021.md)
+
+[Artigo 21.º-A — Subsídio em caso de licença especial para assistência a deficientes profundos e doentes crónicos](artigo-0021-a.md)
 
 [Artigo 22.º — (Meios de apoio à infância)](artigo-0022.md)
 
