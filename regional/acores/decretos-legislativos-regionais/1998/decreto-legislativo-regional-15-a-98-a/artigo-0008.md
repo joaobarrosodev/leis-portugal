@@ -1,4 +1,4 @@
-###### Artigo 8.º
+###### Artigo 8.º — Área e tipologia das habitações
 
 1 - As habitações a reconstruir e a reabilitar devem manter as áreas e tipologias correspondentes às anteriormente existentes, em condições de salubridade e segurança, com excepção das que se mostrem manifestamente insuficientes para o número de membros do agregado familiar, caso em que se poderá ampliar a moradia, de acordo com a tipologia do quadro previsto no n.º 2.
 
@@ -15,3 +15,5 @@ b) Classe II - 25%;
 c) Classe III - 0%;
 
 d) Classe IV - 0%.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 23/2004/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2004-517445), publicado em 2004-06-29.

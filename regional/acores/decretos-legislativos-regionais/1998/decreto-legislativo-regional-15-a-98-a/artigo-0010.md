@@ -1,12 +1,12 @@
-###### Artigo 10.º
+###### Artigo 10.º — Limites dos apoios
 
 1 - O valor dos financiamentos, por habitação, passíveis de apoio a fundo perdido e bonificação de juros no âmbito do presente diploma, não poderá exceder os seguintes limites:
 
-a) Nos casos de aquisição ou construção, 80000$00 por metro quadrado, com as especificidades constantes do quadro do artigo 8.º;
+a) Nos casos de aquisição ou construção, (euro) 448,92 por metro quadrado, com as especificidades constantes do quadro do artigo 8.º;
 
-b) Nos casos de reconstrução e reabilitação, 80000$00 por metro quadrado, de harmonia com um orçamento aprovado pelos serviços competentes do Governo Regional;
+b) Nos casos de reconstrução e reabilitação, (euro) 448,92 por metro quadrado, de harmonia com um orçamento aprovado pelos serviços competentes do Governo Regional;
 
-c) No caso de reparações, 3000000$00.
+c) No caso de reparações, (euro) 14963,94.
 
 2 - Os valores por metro quadrado fixados nas alíneas a) e b) são passíveis de actualização pelo Governo Regional.
 
@@ -19,3 +19,5 @@ b) Classe II - 25%;
 c) Classe III - 0%;
 
 d) Classe IV - 0%.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 23/2004/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2004-517445), publicado em 2004-06-29.

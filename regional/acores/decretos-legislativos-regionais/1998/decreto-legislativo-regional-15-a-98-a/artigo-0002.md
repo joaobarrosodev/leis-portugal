@@ -1,6 +1,6 @@
-###### Artigo 2.º
+###### Artigo 2.º — Conceitos
 
-Para efeitos do presente diploma considera-se:
+Para efeitos do presente diploma, considera-se:
 
 a) «Sinistrado»: a pessoa cuja habitação foi destruída ou danificada pelo sismo;
 
@@ -31,3 +31,7 @@ m) «Construção e reconstrução»: os trabalhos necessários à edificação 
 n) «Reabilitação»: os trabalhos necessários à consolidação estrutural do imóvel existente;
 
 o) «Reparação»: os trabalhos necessários à eliminação dos danos emergentes do sismo.
+
+p) 'Solo apto para construção' o que permite a construção da habitação considerada para efeitos da determinação do apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 23/2004/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2004-517445), publicado em 2004-06-29.
