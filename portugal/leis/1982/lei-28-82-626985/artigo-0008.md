@@ -6,6 +6,8 @@ a) Receber e admitir as candidaturas para Presidente da República;
 
 b) Verificar a morte e declarar a incapacidade para o exercício da função presidencial de qualquer candidato a Presidente da República, para o efeito do disposto no n.º 3 do artigo 127.º da Constituição;
 
-c) Julgar os recursos interpostos de decisões sobre reclamações e protestos apresentados no acto de apuramento geral das eleições do Presidente da República;
+c) julgar os recursos interpostos de decisões sobre reclamações e protestos apresentados nos actos de apuramento, parcial, distrital e geral da eleição do Presidente da República, nos termos dos artigos 114.º e 115.º do Decreto-Lei n.º 319-A/76, de 3 de Maio;
 
-d) Julgar os recursos em matéria de contencioso de apresentação de candidaturas e de contencioso eleitoral relativamente às eleições para a Assembleia da República, assembleias regionais e órgãos do poder local.
+d) julgar os recursos em matéria de contencioso de apresentação de candidaturas e de contencioso eleitoral relativamente às eleições para o Presidente da República, Assembleia da República, assembleias regionais e órgãos de poder local.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27

@@ -128,6 +128,8 @@
 
 ### Capítulo II — Processos de fiscalização da constitucionalidade e da legalidade
 
+### Subcapítulo I — Processos de fiscalização abstrata
+
 #### Secção I — Disposições comuns
 
 [Artigo 51.º — (Recebimento e admissão)](artigo-0051.md)
@@ -172,6 +174,8 @@
 
 [Artigo 68.º — (Efeitos da verificação)](artigo-0068.md)
 
+### Subcapítulo II — Processos de fiscalização concreta
+
 [Artigo 69.º — (Legislação aplicável)](artigo-0069.md)
 
 [Artigo 70.º — (Decisões de que pode recorrer-se)](artigo-0070.md)
@@ -208,6 +212,8 @@
 
 ### Capítulo III — Outros processos
 
+### Subcapítulo I — Processos relativos à morte, impossibilidade física permanente, impedimento temporário, perda de cargo e destituição do Presidente da República
+
 [Artigo 86.º — (Iniciativa dos processos)](artigo-0086.md)
 
 [Artigo 87.º — (Morte do Presidente da República)](artigo-0087.md)
@@ -219,6 +225,8 @@
 [Artigo 90.º — (Perda do cargo de Presidente da República por ausência do território nacional)](artigo-0090.md)
 
 [Artigo 91.º — (Destituição do cargo de Presidente da República)](artigo-0091.md)
+
+### Subcapítulo II — Processos eleitorais
 
 #### Secção I — Processo relativo à eleição do Presidente da República
 
@@ -246,16 +254,44 @@
 
 [Artigo 100.º — (Tramitação e julgamento)](artigo-0100.md)
 
+##### Subsecção II — Outros processos eleitorais
+
 [Artigo 101.º — (Contencioso de apresentação de candidaturas)](artigo-0101.md)
 
 [Artigo 102.º — (Contencioso eleitoral)](artigo-0102.md)
 
+##### Subsecção III — Processos relativos a partidos políticos, coligações e frentes
+
 [Artigo 103.º — (Registo e contencioso relativos a partidos, coligações e frentes)](artigo-0103.md)
 
+#### Secção IV — Processos relativos a organizações que perfilhem a ideologia fascista
+
 [Artigo 104.º — (Declaração)](artigo-0104.md)
+
+#### Secção V — Processos relativos à verificação da constitucionalidade e da legalidade de consultas directas aos eleitores
 
 [Artigo 105.º — (Remissão)](artigo-0105.md)
 
 ## Título IV — Disposições finais e transitórias
 
+[Artigo 106.º — (Processos pendentes no Conselho da Revolução, na Comissão Constitucional e no Supremo Tribunal Administrativo)](artigo-0106.md)
+
+[Artigo 107.º — (Registo de partidos)](artigo-0107.md)
+
+[Artigo 108.º — (Comissão Constitucional)](artigo-0108.md)
+
+[Artigo 109.º — (Primeira designação dos juízes)](artigo-0109.md)
+
+[Artigo 110.º — (Pessoal da Comissão Constitucional)](artigo-0110.md)
+
+[Artigo 111.º — (Biblioteca e arquivo da Comissão Constitucional)](artigo-0111.md)
+
 [Artigo 112.º — (Publicação oficial de acórdãos)](artigo-0115.md)
+
+[Artigo 113.º — (Funcionamento durante o ano de 1982)](artigo-0113.md)
+
+[Artigo 114.º — (Providências orçamentais)](artigo-0114.md)
+
+[Artigo 115.º — (Entrada em vigor)](artigo-0115-2.md)
+
+[Assinatura](assinatura.md)
