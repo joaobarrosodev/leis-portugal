@@ -8,7 +8,9 @@ Atendendo à necessidade de promover o ordenamento aquícola do rio Tâmega, con
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo das bases IV, XXIX e XXXIII da [Lei n.º 2097](https://diariodarepublica.pt/dr/detalhe/lei/2097-1959-432642), de 6 de Junho de 1959, e dos artigos 5.º e 84.º do [Decreto n.º 44623](https://diariodarepublica.pt/dr/detalhe/decreto/44623-1962-156660), de 10 de Outubro de 1962, o seguinte:
 
-1.º É criada uma zona de pesca reservada no troço do rio Tâmega (albufeira do Torrão) compreendido entre a ponte da A 4 no lugar de Formão, freguesia de Cepelos, concelho de Amarante, a montante, e a ponte de Baía, freguesia de Salvador do Monte, concelho de Amarante, a jusante, numa extensão de 2,5 km.
+1.º É criada uma zona de pesca reservada no troço do rio Tâmega (albufeira do Torrão) compreendido entre a ponte da A 4 no lugar de Formão, freguesia de Cepelos, na margem esquerda, e lugar de Amarantinho, freguesia de Fregim, na margem direita, concelho de Amarante, a montante, e a ponte de Baía, freguesia de Salvador do Monte, na margem esquerda, e freguesia de Vila Caiz, na margem direita, concelho de Amarante, a jusante, numa extensão de 2,5 km.
+
+> Alterado pelo/a [Portaria n.º 255/2003](https://diariodarepublica.pt/dr/detalhe/portaria/255-2003-215373), publicado em 2003-03-19.
 
 2.º A zona de pesca reservada ora constituída reger-se-á pelo Regulamento publicado em anexo a este diploma.
 
