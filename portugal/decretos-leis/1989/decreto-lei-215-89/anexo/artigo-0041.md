@@ -32,7 +32,11 @@ b) Não gozam da isenção prevista no número anterior as entidades residentes 
 
 4 - São isentos de IRC os juros de empréstimos contraídos por entidades instaladas nas zonas francas, desde que o produto desses empréstimos se destine à realização de investimentos e ao normal funcionamento das mutuárias, no âmbito da zona franca, e desde que os mutuantes sejam não residentes no restante território português, exceptuados os respectivos estabelecimentos estáveis nele situados.
 
-5 - São isentos de IRS ou de IRC os rendimentos resultantes da concessão ou cedência temporária, por entidades não residentes em território português, exceptuados os estabelecimentos estáveis aí situados e fora das zonas francas, de patentes de invenção, licenças de exploração, modelos de utilidade, desenhos e modelos industriais, marcas, nomes e insígnias de estabelecimentos, processos de fabrico ou conservação de produtos e direitos análogos, bem como os derivados da assistência técnica e da prestação de informações relativas a uma dada experiência no sector industrial, comercial ou científico, desde que respeitantes à actividade desenvolvida pelas empresas no âmbito da respectiva zona franca.
+5 - São isentos de IRS ou de IRC:
+
+a) Os rendimentos resultantes da concessão ou cedência temporária, por entidades não residentes em território português, exceptuados os estabelecimentos estáveis aí situados e fora das zonas francas, de patentes de invenção, licenças de exploração, modelos de utilidade, desenhos e modelos industriais, marcas, nomes e insígnias de estabelecimentos, processos de fabrico ou conservação de produtos e direitos análogos, bem como os derivados da assistência técnica e da prestação de informações relativas a uma dada experiência no sector industrial, comercial ou científico, desde que respeitantes à actividade desenvolvida pelas empresas no âmbito da zona franca;
+
+b) Os rendimentos das prestações de serviços auferidos por entidades não residentes e não imputáveis a estabelecimento estável situado em território português fora das zonas francas, desde que devidos por entidades instaladas na mesma e respeitem à actividade aí desenvolvida.
 
 6 - São isentos de IRS ou de IRC os rendimentos pagos pelas instituições de crédito instaladas nas zonas francas, quaisquer que sejam as actividades exercidas pelos seus estabelecimentos estáveis nelas situados, relativamente às operações de financiamento dos passivos de balanço desses estabelecimentos, desde que os beneficiários desses rendimentos sejam:
 
@@ -59,6 +63,8 @@ b) Todos os rendimentos decorrentes da prestação de serviços a pessoas singul
 13 - Para os efeitos do disposto nos números anteriores, consideram-se residentes em território português as entidades como tal qualificadas nos termos dos Códigos do IRS e do IRC e que não sejam consideradas residentes de outro Estado por força de convenção destinada a eliminar a dupla tributação de que o Estado Português seja parte.
 
 14 - Quando a qualidade de não residente não resulte inequivocamente dos documentos que suportam a operação, deve aquela ser comprovada através de declaração do próprio, contendo todos os elementos de identificação, a qual é considerada documento fiscalmente relevante para todos os efeitos legais.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 25/98 - Diário da República n.º 34/1998, Série I-A de 1998-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-1998-229284), em vigor a partir de 1998-02-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 307/95 - Diário da República n.º 268/1995, Série I-A de 1995-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1995-690175), em vigor a partir de 1995-11-25
 
