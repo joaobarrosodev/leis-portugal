@@ -91,3 +91,7 @@
 [Artigo 44.º — (Antiguidade e precedência)](artigo-0044.md)
 
 [Artigo 45.º — (Dúvidas)](artigo-0045.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Tabela a que se refere o n.º 1 do artigo 31.º do Decreto-Lei n.º 185/81](anexo/anexo.md)

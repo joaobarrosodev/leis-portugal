@@ -8,4 +8,6 @@
 
 4 - Considera-se regime de tempo integral o que corresponde ao horário semanal de trabalho da generalidade dos funcionários públicos, compreendendo um máximo de doze horas de aulas semanais e um mínimo de seis.
 
-5 - O regime de tempo parcial reportar-se-á ao número de horas de aulas semanais a fixar no contrato, as quais se compreenderão entre um mínimo de quatro e um máximo de doze.
+5 - O regime de tempo parcial reportar-se-á ao número total de horas de serviço semanal, incluindo aulas, sua preparação e apoio aos alunos, e é contratualmente fixado entre um mínimo de oito e um máximo de vinte e duas horas.
+
+> Alterado pelo/a [Decreto-Lei n.º 69/88 - Diário da República n.º 52/1988, Série I de 1988-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1988-287590), em vigor a partir de 1988-03-08

@@ -24,4 +24,6 @@ d) Ajudas do custo;
 
 e) Despesas de deslocação.
 
-8 - O pessoal contratado em regime de tempo parcial será remunerado proporcionalmente ao número de horas de aulas semanais contratualmente fixado nos termos do n.º 5 do artigo 34.º, devendo a remuneração ficar compreendida entre um mínimo de 20% e um máximo de 60% do vencimento da categoria a que for equiparado.
+8 - O pessoal contratado em regime de tempo parcial será remunerado proporcionalmente ao número total de horas de serviço semanal contratualmente fixado nos termos do n.º 5 do artigo 34.º, devendo a remuneração ficar compreendida entre um mínimo de 20% e um máximo de 60% do vencimento da categoria a que for equiparado.
+
+> Alterado pelo/a [Decreto-Lei n.º 69/88 - Diário da República n.º 52/1988, Série I de 1988-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1988-287590), em vigor a partir de 1988-03-08
