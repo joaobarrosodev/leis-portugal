@@ -4,6 +4,12 @@
 
 2 - Excluem-se do disposto no número anterior os rendimentos provenientes de obras escritas sem carácter literário, artístico ou científico, obras de arquitectura e obras publicitárias.
 
+3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 27194.
+
+4 - Os rendimentos a que se refere o n.º 1 podem ser distribuídos por um período máximo de três anos.
+
+> Alterado pelo/a Artigo 39.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01

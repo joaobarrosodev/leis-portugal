@@ -58,3 +58,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-01-01 | Decreto-Lei n.º 17/2003 e mais 2 atos |
 | 2003-07-29 | Decreto-Lei n.º 163/2003 |
 | 2004-01-01 | Lei n.º 83-C/2013 e mais 3 atos |
+| 2005-01-01 | Lei n.º 55-B/2004 |

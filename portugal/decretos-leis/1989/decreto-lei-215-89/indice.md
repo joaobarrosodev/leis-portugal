@@ -130,6 +130,8 @@
 
 [Artigo 33.º — Zona Franca da Madeira e Zona Franca da ilha de Santa Maria](anexo/artigo-0033.md)
 
+[Artigo 33.º-A — Lucro tributável das operações realizadas no âmbito das Zonas Francas da Madeira e da Ilha de Santa Maria](anexo/artigo-0033-a.md)
+
 [Artigo 34.º — Regime especial aplicável às entidades licenciadas na zona franca da Madeira a partir de 1 de Janeiro de 2003](anexo/artigo-0034.md)
 
 ### Capítulo V — Benefícios fiscais em razão de relações internacionais
