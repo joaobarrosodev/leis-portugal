@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Mestrado em Matemática](anexo/anexo.md)
+[ANEXO — Universidade Lusíada (Lisboa)](anexo/anexo.md)
