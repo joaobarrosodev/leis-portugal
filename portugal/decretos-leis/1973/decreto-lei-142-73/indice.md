@@ -44,7 +44,7 @@
 
 [Artigo 17.º — (Entrega directa do desconto)](artigo-0017.md)
 
-[Artigo 18.º — (Mecanização do serviço)](artigo-0018.md)
+[Artigo 18.º — (Relação de descontos)](artigo-0018.md)
 
 [Artigo 19.º — (Pagamento directo de quota)](artigo-0019.md)
 
