@@ -160,7 +160,9 @@ f) Altera-se a condição de acesso «Ter frequentado uma acção de formação 
 
 g) Retira-se o compromisso «Cumprir as normas constantes dos contratos com a respectiva associação».
 
-Medida n.º 1.3, «Protecção integrada». - Nesta medida introduzem-se as seguintes alterações:
+Medida n.º 1.3, «Produção integrada». - Nesta medida introduzem-se as seguintes alterações:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5-F/2003](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-f-2003-483606), publicado em 2003-04-30.
 
 a) Altera-se o valor da ajuda do 1.º escalão (valores da ajuda por hectares):
 
@@ -642,13 +644,15 @@ Até 50 ha - (euro) 150;
 
 100 ha-200 ha - (euro) 70;
 
-A atribuir à área semeada com cultura arvense anual [cereais para grão (excepto trigo-mole ou duro); leguminosas secas para grão (excepto feijão), girassol, colza e linho oleaginoso]:
+A atribuir à área semeada com cultura arvense anual [cereais para grão (excepto trigo-mole ou duro), leguminosas secas para grão (excepto feijão), girassol, colza e linho oleaginoso]:
 
-Até 50 ha - (euro) 150;
+Até 50 ha - (euro) 100;
 
-50 ha-100 ha - (euro) 115;
+50 ha-100 ha - (euro) 75;
 
-100 ha-200 ha - (euro) 70;
+100 ha-200 ha - (euro) 50;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 7-I/2003](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-i-2003-487944), publicado em 2003-05-31.
 
 Ajuda complementar para o uso de técnicas de mobilização mínima por hectares:
 

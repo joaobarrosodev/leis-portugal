@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-04-11 | Resolução do Conselho de Ministros n.º 58/2003 |
+| 2003-05-31 | Declaração de Rectificação n.º 7-I/2003 e mais 1 ato |
