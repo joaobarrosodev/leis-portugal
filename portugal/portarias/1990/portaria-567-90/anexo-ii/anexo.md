@@ -44,4 +44,6 @@ Tainha (Mugilidae) - 20 cm (ver nota a).
 
 (nota b) Tamanho fixado pelo presente Regulamento.
 
+> Revogado pelo/a [Portaria n.º 27/2001 - Diário da República n.º 12/2001, Série I-B de 2001-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/27-2001-337580), em vigor a partir de 2001-01-20
+
 > Alterado pelo/a [Portaria n.º 219/98 - Diário da República n.º 79/1998, Série I-B de 1998-04-03](https://diariodarepublica.pt/dr/detalhe/portaria/219-1998-209004), em vigor a partir de 1998-04-08
