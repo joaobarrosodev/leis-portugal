@@ -1,5 +1,5 @@
-###### ARTIGO 91.º — (Tutela administrativa)
+###### Artigo 91.º — (Tutela administrativa)
 
-1. Compete ao Governo o exercício da tutela administrativa, a qual, enquanto subsistir o distrito, será exercida através do governador civil na área da sua jurisdição.
+(Revogado.)
 
-2. A tutela inspectiva é superintendida pelos Ministérios da Administração Interna e das Finanças e tem exclusivamente por objecto averiguar se são cumpridas as obrigações impostas por lei.
+> Revogado pelo/a [Lei n.º 87/89](https://diariodarepublica.pt/dr/detalhe/lei/87-1989-547247), publicado em 1989-09-09, com efeitos a partir de 1989-09-14.
