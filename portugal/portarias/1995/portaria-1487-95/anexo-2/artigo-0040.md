@@ -1,0 +1,3 @@
+###### Artigo 40.º — Vigência
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
