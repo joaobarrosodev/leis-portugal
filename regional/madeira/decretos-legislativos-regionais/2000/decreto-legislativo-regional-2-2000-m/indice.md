@@ -19,3 +19,5 @@
 [Artigo 8.º — Norma transitória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)

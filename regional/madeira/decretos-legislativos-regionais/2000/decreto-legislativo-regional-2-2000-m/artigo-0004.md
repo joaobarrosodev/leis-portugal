@@ -11,3 +11,7 @@ c) Facultar aos alunos contactos com o mundo do trabalho e experiência profissi
 d) Promover, conjuntamente com outros agentes e instituições locais, a concretização de um projecto de formação de recursos humanos qualificados que responda às necessidades do desenvolvimento integrado regional e local;
 
 e) Facultar aos alunos uma sólida formação geral, científica e tecnológica capaz de os preparar para a vida activa e para o prosseguimento de estudos.
+
+f) Facultar aos alunos uma educação artística vocacional, que consiste em funções especializadas destinadas a indivíduos com comprovadas aptidões ou talentos em algumas áreas artísticas específicas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 21/2002/M - Diário da República n.º 265/2002, Série I-A de 2002-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2002-449271), em vigor a partir de 2002-11-17
