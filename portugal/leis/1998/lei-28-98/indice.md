@@ -95,3 +95,11 @@
 [Artigo 40.º — Liberdade de contratar](artigo-0040.md)
 
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
+
+### Capítulo VII — Sanções
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 114/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/114-1999-345122), em vigor a partir de 1999-12-01
+
+[Artigo 42.º — Contra-ordenações](artigo-0042.md)
+
+[Assinatura](assinatura.md)
