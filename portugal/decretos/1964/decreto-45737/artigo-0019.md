@@ -1,6 +1,6 @@
-#### SECÇÃO I — Dos quadros e categorias
+###### Artigo 19.º
 
-Art. 19.º O pessoal do Corpo de Polícia de Segurança Pública da Guiné é o constante do mapa anexo a este diploma e distribui-se pelos quadros e categorias seguintes:
+O pessoal do Corpo de Polícia de Segurança Pública da Guiné é o constante do mapa anexo a este diploma e distribui-se pelos quadros e categorias seguintes:
 
 Dos quadros permanentes:
 
