@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades dos Pelados», «Cardeais», «Azinhal», «Cotovia e Choça», «Courela do Touril» e outros, sitos nas freguesias de Trindade, Albernoa, Santa Clara do Louredo e Cabeça Gorda, município de Beja, com uma área de 5396,6448 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2002, à SOPELADOS - Sociedade Turística e Cinegética dos Pelados, com o número de pessoa colectiva 502346132 e sede na Herdade dos Pelados, Beja, a zona de caça turística da Herdade dos Pelados e Mingorra (processo n.º 1129 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2000, à SOPELADOS - Sociedade Turística e Cinegética dos Pelados, com o número de pessoa colectiva 502346132 e sede na Herdade dos Pelados, Beja, a zona de caça turística da Herdade dos Pelados e Mingorra (processo n.º 1129 do Instituto Florestal).
+
+> Alterado pelo/a [Portaria n.º 895/99](https://diariodarepublica.pt/dr/detalhe/portaria/895-1999-673588), publicado em 1999-10-11.
 
 3.º A SOPELADOS - Sociedade Turística e Cinegética dos Pelados, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
