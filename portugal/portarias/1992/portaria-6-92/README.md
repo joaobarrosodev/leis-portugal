@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-01-06 | Portaria n.º 6/92 |
+| 1992-08-17 | leis-portugal (ato por identificar) |
