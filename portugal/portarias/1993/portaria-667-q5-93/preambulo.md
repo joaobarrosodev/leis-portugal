@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Assentiz, Almoster e Vila de Marmeleira, municípios de Santarém e de Rio Maior, com uma área de 1479,75 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Assentiz, Almoster e Vila de Marmeleira, municípios de Santarém e Rio Maior, com a área de 1496,8611 ha.
+
+> Alterado pelo/a [Portaria n.º 874/97](https://diariodarepublica.pt/dr/detalhe/portaria/874-1997-644515), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 874/97](https://diariodarepublica.pt/dr/detalhe/portaria/874-1997-644515), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, até 6 de Junho de 2006, ao Clube de Caçadores de Assentiz (registo no Instituto Florestal n.º 3.692.90), com sede em Assentiz, Rio Maior, a zona de caça associativa (processo n.º 535 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01150116.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48094810.pdf)
