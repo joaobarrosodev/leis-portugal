@@ -11,3 +11,9 @@ c) A guia de remessa será feita em triplicado, ficando o original no serviço d
 d) O triplicado será provisoriamente utilizado no arquivo intermédio ou definitivo como instrumento de descrição documental, após ter sido conferido e completado com as referências topográficas e demais informação pertinente, só podendo ser eliminado após a elaboração do respectivo inventário.
 
 2 - Os documentos a que se referem as alíneas a) e b) do presente artigo serão de modelo a aprovar por portaria conjunta dos membros do Governo Regional com competência nas áreas da cultura e da Administração Pública.
+
+3 - A documentação a incorporar no arquivo definitivo público (Arquivo Regional da Madeira) deve cumprir ainda os requisitos de inventariação, desinfestação, higienização e acondicionamento estabelecidos pelo órgão de gestão regional de arquivos.
+
+4 - Os encargos de inventariação, higienização e transporte da documentação a incorporar no arquivo definitivo público serão da responsabilidade da instituição remetente, ficando os encargos relativos à desinfestação dos mesmos sob responsabilidade da referida entidade receptora.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 15/2004/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2004-526854), publicado em 2004-07-14.

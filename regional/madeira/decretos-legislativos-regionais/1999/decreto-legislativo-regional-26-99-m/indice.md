@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Avaliação e selecção](artigo-0003.md)
 
+[Artigo 3.º-A — Avaliação de documentação acumulada](artigo-0003-a.md)
+
 [Artigo 4.º — Documentos de conservação permanente](artigo-0004.md)
 
 [Artigo 5.º — Processo de avaliação](artigo-0005.md)
