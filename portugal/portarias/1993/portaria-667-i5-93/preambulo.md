@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Degracias e Pombalinho, município de Soure, com uma área de 1980 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Degracias e Pombalinho, município de Soure, com uma área de 1968,20 ha.
+
+> Alterado pelo/a [Portaria n.º 1194/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1194-2000-659974), publicado em 2000-12-20.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores e Pescadores da Freguesia de Degracias (registo no Instituto Florestal n.º 2.1099.92), com sede em Degracias, Soure, a zona de caça associativa de Degracias e Pombalinho (processo n.º 1334 do Instituto Florestal).
 
@@ -30,4 +32,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01100110.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2000/12/292b00/73977398.pdf)
