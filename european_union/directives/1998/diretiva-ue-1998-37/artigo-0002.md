@@ -1,0 +1,7 @@
+###### Artigo 2º
+
+1. Os Estados-membros tomarão todas as medidas úteis para que as máquinas ou os componentes de segurança a que se aplica a presente directiva só possam ser colocados no mercado e em serviço se não comprometerem a segurança e a saúde das pessoas e, se for caso disso, dos animais domésticos ou dos bens, quando convenientemente instalados, mantidos e utilizados de acordo com o fim a que se destinam.
+
+2. A presente directiva não prejudica a faculdade de os Estados-membros estabelecerem, no respeito do Tratado, as exigências que considerem necessárias para garantir a protecção das pessoas e, em especial, dos trabalhadores ao utilizarem as máquinas ou componentes de segurança em questão, desde que isso não implique modificações dessas máquinas ou componentes de segurança em relação às disposições da presente directiva.
+
+3. Os Estados-membros não levantarão obstáculos, nomeadamente em feiras, exposições e demonstrações, à apresentação de máquinas ou de componentes de segurança que não sejam conformes com a presente directiva, desde que um painel visível indique claramente a sua não conformidade e a impossibilidade de aquisição dessas máquinas ou desses componentes de segurança antes de serem postos em conformidade pelo fabricante ou pelo seu mandatário estabelecido na Comunidade. Por ocasião das demonstrações, devem ser tomadas medidas de segurança adequadas, a fim de garantir a protecção das pessoas.
