@@ -1,9 +1,11 @@
 ###### Artigo 5.º — Condições para a homologação
 
-1 - A Direcção-Geral de Viação procederá à homologação do modelo de veículo, componentes ou unidades técnicas que satisfaça as seguintes condições:
+1 - A Direcção-Geral de Viação procede à homologação a todos os modelos de veículos, sistemas, unidades técnicas ou componentes que satisfaçam as seguintes condições:
 
-a) O modelo de veículo obedeça às prescrições técnicas das directivas específicas e corresponda aos dados fornecidos pelo fabricante previstos na lista exaustiva constante do anexo I;
+a) O modelo de veículo deve obedecer aos requisitos técnicos das directivas específicas e corresponder ao descrito pelo fabricante de acordo com os dados previstos na lista exaustiva constante do anexo I ao presente Regulamento;
 
-b) A unidade técnica ou o componente obedeçam às prescrições técnicas da directiva específica que lhe diz respeito ou correspondam aos dados fornecidos pelo fabricante previstos na lista exaustiva constante do anexo I.
+b) O sistema, unidade técnica ou componente deve obedecer aos requisitos técnicos da directiva específica pertinente e corresponde ao descrito pelo fabricante de acordo com os dados previstos na lista exaustiva constante do anexo I.
 
 2 - Antes de proceder à homologação de um modelo de veículo ou à homologação de um componente ou unidade técnica, a Direcção-Geral de Viação tomará as medidas necessárias para se assegurar, se necessário em colaboração com as autoridades competentes do Estado-Membro em que a produção é efectuada ou introduzida na Comunidade, que as disposições do anexo VI foram respeitadas, a fim de que os veículos produzidos, introduzidos no mercado ou em circulação novos sejam conformes ao modelo de veículo homologado e as unidades técnicas ou os componentes produzidos, colocados no mercado novos, sejam conformes ao modelo homologado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 238/2003 - Diário da República n.º 229/2003, Série I-A de 2003-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2003-484390), em vigor a partir de 2003-10-04

@@ -1,9 +1,15 @@
 ###### Artigo 9.º — Declaração de conformidade
 
-1 - Para cada veículo construído em conformidade com o modelo homologado, é emitida pelo fabricante uma declaração de conformidade cujo modelo figura na parte A do anexo IV.
+1 - Para cada veículo construído em conformidade com o modelo homologado, é emitido pelo fabricante um certificado de conformidade, cujo modelo figura na parte A do anexo IV, que acompanhará o veículo.
 
 2 - Pode ser solicitado, para constar no respectivo documento de matrícula, que sejam mencionadas na declaração de conformidade outras indicações para além das incluídas na parte A do anexo IV, desde que figurem explicitamente na ficha de informações.
 
-3 - Para cada unidade técnica ou componente que não seja de origem, fabricados em conformidade com o modelo homologado, o fabricante deve emitir uma declaração de conformidade cujo modelo figura na parte B do anexo IV, dispensando-se essa declaração para as unidades técnicas ou componentes de origem.
+3 - O certificado de conformidade deve ser emitido de modo a excluir qualquer possibilidade de falsificação, devendo, para o efeito, a impressão ser feita em papel protegido, quer por elementos gráficos a cores, quer por uma filigrana com a marca de identificação do fabricante do veículo.
 
-4 - Se a unidade técnica ou o componente a homologar cumprirem a respectiva função ou apresentem uma característica específica apenas em ligação com outros elementos do veículo e, por esse facto, o respeito de uma ou várias prescrições apenas puder ser verificado quando a unidade técnica ou o componente a homologar funcionem em ligação com outros elementos do veículo, simulados ou reais, o alcance da homologação da unidade técnica ou do componente deve ser limitado, devendo o respectivo certificado de homologação mencionar as eventuais restrições relativas à utilização e as eventuais prescrições de montagem, devendo-se, aquando da homologação de um modelo de veículo, verificar se aquelas restrições e prescrições foram respeitadas.
+4 - Para cada unidade técnica ou componente que não seja de origem, fabricado em conformidade com o modelo homologado, o fabricante deve emitir um certificado de conformidade, cujo modelo figura na parte B do anexo IV, dispensando-se essa declaração para as unidades técnicas e componentes de originais.
+
+5 - Se a unidade técnica ou componente a homologar apenas cumpra a sua função ou apresente as suas características em conjugação com outros componentes do veículo e, por esse motivo, o cumprimento de um ou mais requisitos só possa ser verificado quando tal unidade técnica ou componente funcionar em conjugação com esses outros componentes do veículo, quer reais, quer simulados, o âmbito da homologação dessa unidade técnica ou componente tem de ser limitado em conformidade.
+
+6 - No caso indicado no número anterior, o respectivo certificado de homologação da unidade técnica ou componente deverá mencionar as restrições de utilização e conter as eventuais instruções de montagem, devendo-se, aquando da homologação de um modelo de veículo, verificar se aquelas restrições e requisitos foram respeitadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 238/2003 - Diário da República n.º 229/2003, Série I-A de 2003-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2003-484390), em vigor a partir de 2003-10-04

@@ -8,6 +8,12 @@
 
 4 - Se a mesma autoridade verificar que uma alteração das indicações que figuram na ficha de informações justifica novas verificações ou novos ensaios, informará desse facto ao fabricante e procederá aos ensaios.
 
-5 - No caso das verificações indicadas nos números anteriores provocarem uma alteração do certificado de homologação de um modelo de veículo, componente ou unidade técnica existente ou a emissão de um novo certificado, essa mesma autoridade transmitirá os documentos actualizados às autoridades competentes dos outros Estados-Membros no prazo de um mês a contar da data da respectiva emissão.
+5 - No caso de os controlos ou ensaios implicarem alterações ao certificado de homologação existente ou a elaboração de novo certificado, a Direcção-Geral de Viação deve informar as autoridades competentes dos outros Estados membros, nos termos do artigo 8.º do presente Regulamento.
 
-6 - Se um certificado de homologação de um modelo de veículo, componente ou unidade técnica deixar de ter efeito na sequência da respectiva revogação ou da paragem definitiva da produção do modelo de veículo, da unidade técnica ou do componente homologados, a Direcção-Geral de Viação deve comunicar tal facto, no prazo de um mês, às autoridades competentes dos outros Estados-Membros, se tiver procedido a essas homologações.
+6 - Em caso de alteração das indicações constantes da ficha de informações, o fabricante deve substituir as páginas alteradas desse documento e enviá-las à Direcção-Geral de Viação, indicando claramente as alterações efectuadas bem como a data de substituição das páginas.
+
+7 - O número de referência da ficha de informações apenas deve ser alterado nos casos em que as alterações nela efectuadas requeiram a alteração de uma ou mais entradas do certificado de conformidade apresentado no anexo IV, com excepção dos n.os 19.1 e 45 a 51, inclusive.
+
+8 - Sempre que um certificado de homologação deixe de produzir efeitos devido à cessação definitiva da produção do modelo de veículo, do sistema, da unidade técnica ou do componente homologados, a Direcção-Geral de Viação deve comunicar tal facto, no prazo de um mês, às autoridades competentes dos outros Estados membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 238/2003 - Diário da República n.º 229/2003, Série I-A de 2003-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2003-484390), em vigor a partir de 2003-10-04

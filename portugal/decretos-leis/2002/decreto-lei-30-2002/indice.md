@@ -2,6 +2,18 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 1.º — Aprovação](artigo-0001.md)
+
+[Artigo 2.º — Revogação](artigo-0002.md)
+
+[Artigo 3.º — Produção de efeitos](artigo-0003.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DA HOMOLOGAÇÃO DE VEÍCULOS A MOTOR DE DUAS E TRÊS RODAS E RESPECTIVO INDICADOR DE VELOCIDADE
+
+### Capítulo I
+
 #### Secção I — Âmbito de aplicação e definições
 
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
@@ -40,6 +52,8 @@
 
 [Artigo 17.º — Fundamentação da recusa ou revogação de homologação](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Notificação à Comissão](anexo/artigo-0017-a.md)
+
 #### Secção III — Condições de colocação no mercado
 
 [Artigo 18.º — Colocação no mercado](anexo/artigo-0018.md)
@@ -47,6 +61,8 @@
 #### Secção IV — Dispensas
 
 [Artigo 19.º — Dispensas](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Derrogação dos n.os 1 e 2 do artigo 18.º](anexo/artigo-0019-a.md)
 
 ### Capítulo II — Indicador de velocidade
 
@@ -70,17 +86,23 @@
 
 [Artigo 25.º — Conformidade da produção](anexo/artigo-0025.md)
 
-[Anexo I — [n.º 6 do artigo 3.º e alínea a) do n.º 1 do artigo 5.º]](anexo-i/anexo.md)
+[Anexo I — [n.º 7 do artigo 3.º e alínea a) do n.º 1 do artigo 5.º]](anexo-i/anexo.md)
 
 [Anexo II — (n.º 1 do artigo 4.º)](anexo-ii/anexo.md)
 
 [Anexo III — (n.º 1 do artigo 7.º)](anexo-iii/anexo.md)
 
-[Anexo IV — (n.º 2 do artigo 5.º e n.º 1 do artigo 9.º)](anexo-iv/anexo.md)
+[Anexo IV — (artigo 9.º)](anexo-iv/anexo.md)
 
 [Anexo V — (n.º 2 do artigo 12.º)](anexo-v/anexo.md)
 
 [Anexo VI — (n.º1 do artigo 6.º)](anexo-vi/anexo.md)
+
+[Anexo VI-A — Resultados dos ensaios](anexo-vi-a/anexo.md)
+
+[Anexo VI-B — Veículos de fim de série](anexo-vi-b/anexo.md)
+
+[Anexo VI-C — Quadro de correspondência](anexo-vi-c/anexo.md)
 
 [Anexo VII — [n.º 3, alínea e), do artigo 24.º]](anexo-vii/anexo.md)
 

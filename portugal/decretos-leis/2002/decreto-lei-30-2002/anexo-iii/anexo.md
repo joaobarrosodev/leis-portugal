@@ -1,35 +1,39 @@
 ## Anexo III — (n.º 1 do artigo 7.º)
 
-Certificado de homologação de modelo de veículo
+Modelo
 
-(modelo)
+[formato máximo: A4 (210 mm x 297 mm)]
 
-A) Procedimento a seguir
+Certificado de homologação CE
 
-A emissão de certificado de homologação de um modelo de veículo, no âmbito do processo de homologação de um modelo de veículo, comporta as seguintes operações:
+[Carimbo da autoridade administrativa]
 
-1) Preencher as rubricas previstas para o efeito no modelo de certificado de homologação de um modelo de veículo que figura na secção B) do presente anexo, com base nos dados correspondentes que figuram na ficha de informações;
+Comunicação relativa a:
 
-2) Se em frente à rubrica do modelo do certificado de homologação de um modelo de veículo figurar a menção «CONF», verificar a exactidão das indicações que constam da ficha de informações e inscrever uma cruz numa das duas casas conforme o resultado das verificações efectuadas: a primeira casa se as indicações que constam da ficha de informações são exactas e a segunda casa se essas indicações não são exactas;
+Homologação (ver nota 1);
 
-3) Se em frente da rubrica do modelo de certificado de homologação de um modelo de veículo figurar a menção «DE», verificar a conformidade do elemento ou da característica em rubrica com as prescrições da directiva específica que lhe diz respeito e inscrever uma cruz numa das duas casas conforme o resultado das verificações efectuadas: a primeira casa se as prescrições da directiva específica foram respeitadas e a segunda casa se essas prescrições não foram respeitadas;
+Prorrogação da homologação (ver nota 1);
 
-4) Preencher, na sequência das verificações indicadas nos n.os 2) e 3), o certificado de homologação de um modelo de veículo constante da secção C).
+Recusa de homologação (ver nota 1);
 
-B) Modelo de certificado de homologação de modelo de veículo
+Revogação da homologação (ver nota 1);
 
-(ver modelo no documento original)
+de um tipo de veículo no que diz respeito à Directiva n.º 2002/24/CE.
 
-C) Certificado de homologação de modelo de veículo
+Número da homologação: ...
 
-Eu, abaixo assinado, certifico que a descrição contida na ficha de informações no ..., fornecida pelo fabricante corresponde ao ciclomotor/motociclo/triciclo/quadriciclo (ver nota 1) identificado no ponto 1 do presente certificado de homologação de um modelo de veículo e apresentado como protótipo de uma série de veículos.
+Razão da extensão: ...
 
-Das verificações efectuadas resulta que o veículo acima descrito e apresentado como protótipo de uma série SATISFAZ/NÃO SATISFAZ (ver nota 1) as menções (CONF e DE) indicadas no presente certificado de homologação de um modelo de veículo.
+Anexos:
 
-Feito em ..., em ...
+Ficha de informações, partes 1 e 2 (anexo III);
 
-... (assinatura)
+Resultado dos ensaios (anexo VI-A);
 
-... (função)
+Nome(s) e espécime(s) das assinaturas das pessoas autorizadas a assinar os certificados de conformidade e declaração da respectiva posição na sociedade;
+
+Modelo do certificado de conformidade.
 
 (nota 1) Riscar o que não interessa.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 238/2003 - Diário da República n.º 229/2003, Série I-A de 2003-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-2007-641686), em vigor a partir de 2003-10-04
