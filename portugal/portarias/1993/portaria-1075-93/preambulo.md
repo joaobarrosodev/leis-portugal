@@ -26,17 +26,25 @@ Os regimes de frequência, avaliação de conhecimentos, transição de ano e de
 
 4.º
 
-Condições para obtenção do grau
+Condições para a obtenção do grau
 
-É condição para a obtenção do grau de bacharel a aprovação na totalidade das disciplinas que integram o respectivo plano de estudos.
+1 - São condições para a obtenção do grau de bacharel, cumulativamente:
+
+a) A aprovação na totalidade das unidades curriculares que integram o respectivo plano de estudos;
+
+b) A realização, com aproveitamento, do estágio no final do curso.
+
+2 - O estágio é objecto de avaliação, que se traduzirá numa classificação, nos termos a regulamentar pelo órgão legal e estatutariamente competente.
+
+> Alterado pelo/a [Portaria n.º 250/2002](https://diariodarepublica.pt/dr/detalhe/portaria/250-2002-265505), publicado em 2002-03-12.
 
 5.º
 
 Classificação final
 
-1 - A classificação final é a média aritmética ponderada, arredondada às unidades (considerando-se como unidade a fracção não inferior a cinco décimas), das classificações das disciplinas que integram o plano de estudos.
+A classificação final é a média aritmética ponderada, arredondada às unidades (considerando-se como unidade a fracção não inferior a cinco décimas), das classificações das unidades curriculares que integram o plano de estudos e do estágio a que se refere o n.º 2 do número anterior.
 
-2 - Os coeficientes de ponderação são fixados pelo conselho científico.
+> Alterado pelo/a [Portaria n.º 250/2002](https://diariodarepublica.pt/dr/detalhe/portaria/250-2002-265505), publicado em 2002-03-12.
 
 6.º
 
