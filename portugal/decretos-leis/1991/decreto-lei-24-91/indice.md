@@ -201,3 +201,7 @@
 [Artigo 79.º — Exercício do direito ao reembolso](anexo/artigo-0079.md)
 
 [Artigo 80.º — Reforço dos fundos próprios da Caixa Central](anexo/artigo-0080.md)
+
+[Artigo 81.º — Providências extraordinárias](anexo/artigo-0081.md)
+
+[Artigo 82.º — Aquisição de títulos detidos por entidades não pertencentes ao sistema integrado do crédito agrícola mútuo](anexo/artigo-0082.md)

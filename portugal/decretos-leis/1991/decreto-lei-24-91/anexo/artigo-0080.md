@@ -1,6 +1,6 @@
 ###### Artigo 80.º — Reforço dos fundos próprios da Caixa Central
 
-1 - No caso de crise de solvabilidade ou outro desequilíbrio grave da situação financeira da Caixa Central, poderá esta exigir às caixas agrícolas associadas a subscrição e a realização de um aumento do capital social necessário para corrigir a situação verificada e até ao limite do valor do capital da Caixa Central.
+1 - No caso de a Caixa Central se encontrar em situação de desequilíbrio financeiro, traduzido, designadamente, na redução dos fundos próprios a um nível inferior ao mínimo legal ou na inobservância dos rácios e limites prudenciais que lhe são aplicáveis, poderá esta exigir às caixas agrícolas associadas a subscrição e a realização de um aumento do capital social necessário para corrigir a situação verificada e até ao limite do valor do capital da Caixa Central.
 
 2 - As caixas agrícolas contribuirão para este aumento de capital na proporção dos seus fundos próprios apurados no último balanço aprovado.
 
@@ -15,5 +15,7 @@
 7 - Nos casos de exoneração ou exclusão de uma caixa agrícola os títulos de capital correspondentes à participação no aumento de capital referido nos números anteriores só poderão ser restituídos precedendo deliberação da assembleia geral que o permita.
 
 8 - O incumprimento pelas caixas agrícolas das obrigações previstas nos n.os 1 a 3 determinará, sem prejuízo do disposto no n.º 6, a aplicação, com as necessárias adaptações, do disposto nos n.os 2 e 3 do artigo 79.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 102/99 - Diário da República n.º 76/1999, Série I-A de 1999-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1999-138778), em vigor a partir de 1999-04-05
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17
