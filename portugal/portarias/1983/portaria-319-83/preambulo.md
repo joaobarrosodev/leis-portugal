@@ -12,13 +12,17 @@ Manda o Governo da República Portuguesa, pelo Ministro da Indústria, Energia e
 
 a) Pelo presidente e pelo vice-presidente do LNETI;
 
-b) Pelos directores dos institutos e dos departamentos não integrados em institutos;
+b) Pelos directores dos institutos e dos departamentos;
+
+> Alterado pelo/a [Portaria n.º 452/84](https://diariodarepublica.pt/dr/detalhe/portaria/452-1984-385983), publicado em 1984-07-12.
 
 c) Pelos directores dos serviços de relações exteriores, dos serviços administrativos e dos serviços de finanças e património;
 
 d) Pelo coordenador da assessoria jurídica;
 
-e) Por 6 representantes eleitos de entre o pessoal de investigação e técnico superior.
+e) Por 6 representantes eleitos de entre o pessoal de investigação e técnico superior, bem como pessoal dirigente oriundo destas carreiras, não incluído nas alíneas a), b), c) e d).
+
+> Alterado pelo/a [Portaria n.º 842/83](https://diariodarepublica.pt/dr/detalhe/portaria/842-1983-455428), publicado em 1983-08-20.
 
 2.º Os membros referidos na alínea e) do número anterior serão eleitos pela forma seguinte:
 
