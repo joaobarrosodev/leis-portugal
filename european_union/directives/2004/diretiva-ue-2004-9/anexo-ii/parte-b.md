@@ -1,0 +1,5 @@
+## PARTE B — PRAZOS DE TRANSPOSIÇÃO
+
+(artigo 9.o)
+
+>POSIÇÃO NUMA TABELA>
