@@ -12,7 +12,7 @@ a) Dimensão da população e/ou
 
 b) Rendimentos a longo prazo, e/ou
 
-c) Estatísticas de mortalidade de pesca e/ou
+c) Taxa de mortalidade por pesca; e/ou
 
 d) Estabilidade das capturas.
 
@@ -26,7 +26,7 @@ Esses planos podem abranger a pesca de uma única unidade populacional ou as pes
 
 Os planos de recuperação são plurianuais e devem indicar o prazo esperado para alcançar os objectivos estabelecidos.
 
-4. Os planos de recuperação podem incluir qualquer das medidas previstas nas alíneas c) a h) do n.o 2 do artigo 4.o, bem como regras de exploração que consistam num grupo pré-determinado de parâmetros biológicos que regem os limites de captura.
+4. Os planos de recuperação podem incluir qualquer das medidas previstas nas alíneas c) a h) do n.º 2 do artigo 4.º, bem como regras de exploração que consistam num grupo pré-determinado de parâmetros biológicos que regem os limites de captura.
 
 Os planos de recuperação devem incluir limitações do esforço de pesca, excepto se tal não for necessário para cumprir o objectivo do plano. As medidas a incluir nos planos de recuperação devem ser proporcionais aos objectivos, às metas e ao calendário previsto, e serão decididas pelo Conselho, tendo em conta:
 

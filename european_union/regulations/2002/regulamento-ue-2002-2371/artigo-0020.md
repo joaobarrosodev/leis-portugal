@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Repartição das possibilidades de pesca
 
-1. O Conselho, deliberando por maioria qualificada, sob proposta da Comissão, deve decidir das limitações das capturas e/ou do esforço de pesca e da repartição das possibilidades de pesca entre os Estados-Membros, bem como das condições associadas a esses limites. As possibilidades de pesca devem ser repartidas pelos Estados-Membros de forma que assegure a cada um deles uma estabilidade relativa das actividades de pesca para cada unidade populacional ou pesqueiro.
+1. O Conselho, deliberando por maioria qualificada, sob proposta da Comissão, deve decidir das limitações das capturas e/ou do esforço de pesca e da repartição das possibilidades de pesca entre os Estados-Membros, bem como das condições associadas a esses limites. As possibilidades de pesca devem ser repartidas pelos Estados-Membros de forma que assegure a cada um deles uma estabilidade relativa das actividades de pesca para [**►C1**](http://publications.europa.eu/resource/celex/32002R2371R%2802%29) cada unidade populacional ou pescaria.**◄**
 
 2. Sempre que a Comunidade fixe novas possibilidades de pesca, o Conselho deve decidir da chave de repartição destas últimas, atendendo aos interesses de cada Estado-Membro.
 
