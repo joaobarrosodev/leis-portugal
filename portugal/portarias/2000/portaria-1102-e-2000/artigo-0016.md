@@ -20,10 +20,12 @@ a) Uma grelha de barras paralelas - disposta no sentido do comprimento, não pod
 
 b) Malha rígida (retículo) - não inferior a 15 mm quando destinada à captura de conquilha ou 20 mm para a captura de outras espécies;
 
-c) Rede - malhagem mínima de 30 mm.
+c) Rede - malhagem mínima de 25 mm.
 
 4 - Quando na parte posterior da armação metálica não se verifique o revestimento referido nas alíneas a) e b) do número anterior, pode ser acoplado a esta parte da armação um saco com malhagem mínima de 30 mm.
 
 5 - O saco referido no n.º 2 obedecerá às características de malhagem referidas no número anterior.
 
 6 - A medição da malhagem referida nas alíneas b) e c) do n.º 3 é efectuada nos termos do n.º 2 do artigo 50.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-M/2000 - Diário da República n.º 277/2000, 4º Suplemento, Série I-B de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-m-2000-515208), em vigor a partir de 2000-11-23

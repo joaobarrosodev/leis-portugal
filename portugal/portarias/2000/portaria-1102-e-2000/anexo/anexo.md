@@ -1,3 +1,9 @@
 ## Anexo — Classes de malhagens, espécies alvo e percentagens de captura exigidas
 
-(ver quadro no documento original)
+(ver tabela no documento original)
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 419-B/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2001-468398), em vigor a partir de 2001-04-23
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-AF/2000 - Diário da República n.º 300/2000, 6º Suplemento, Série I-B de 2000-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-af-2000-188553), em vigor a partir de 2000-11-23
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-M/2000 - Diário da República n.º 277/2000, 4º Suplemento, Série I-B de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-m-2000-515208), em vigor a partir de 2000-11-23

@@ -12,7 +12,7 @@ c) O intervalo entre os dentes não pode ser inferior a 15 mm.
 
 3 - É proibido dotar a ganchorra de qualquer dispositivo em forma de lâmina, nomeadamente na parte inferior da armação metálica, ou de patins no caso das ganchorras que utilizem sacos de rede.
 
-4 - Quando dotada de grelha, a distância entre as barras da mesma não pode ser inferior a 8 mm, sendo proibida a fixação de quaisquer dispositivos que lhe reduza a dimensão.
+4 - Quando dotada de grelha, na sua parte anterior, a distância entre as barras da mesma não pode ser inferior a 8 mm.
 
 5 - Com excepção da pesca da vieira, o saco não poderá ser metálico e a sua malhagem não pode ser inferior a 30 mm quando se destine à captura de amêijoa-branca, pé-de-burrinho e conquilha, 60 mm quando se destine à captura de longueirão ou navalha e 70 mm quando se destine à captura de amêijola.
 
@@ -29,3 +29,5 @@ d) Número máximo de estruturas elevatórias ou patins - 3 para a parte anterio
 e) Largura máxima das estruturas elevatórias ou patins - 1,5 cm na parte anterior e 10 cm na parte posterior;
 
 f) O espaçamento mínimo entre barras é de 27 mm para a captura dirigida à amêijola, de 12 mm para a captura dirigida à amêijoa-branca e pé-de-burrinho, 8 mm para a captura dirigida à conquilha e 9 mm para a captura dirigida à navalha e longueirão.
+
+> Alterado pelo/a [Portaria n.º 419-B/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2001-468398), em vigor a partir de 2001-04-23

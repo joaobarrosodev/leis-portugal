@@ -58,7 +58,7 @@
 
 [Artigo 25.º — Embarcações](artigo-0025.md)
 
-[Artigo 26.º — Zonas de operação](artigo-0026.md)
+[Artigo 26.º — Área de actuação](artigo-0026.md)
 
 [Artigo 27.º — Período hábil de pesca](artigo-0027.md)
 
@@ -67,5 +67,7 @@
 [Artigo 29.º — Proibição de outras artes de pesca](artigo-0029.md)
 
 [Artigo 30.º — Disposições transitórias](artigo-0030.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Classes de malhagens, espécies alvo e percentagens de captura exigidas](anexo/anexo.md)
