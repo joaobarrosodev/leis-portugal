@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-09-13 | Portaria n.º 571-A/77 |
+| 1980-06-26 | Portaria n.º 662/78 e mais 4 atos |

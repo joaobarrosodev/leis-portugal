@@ -10,7 +10,9 @@ a) Conselho da Arma de Infantaria (CAI):
 
 1) Militares nomeados por inerência de funções - dois militares, mediante proposta do director da Arma, que pelas funções de inspecção, direcção ou chefia que desempenhem proporcionem uma maior operacionalidade ao funcionamento do Conselho;
 
-2) Militares nomeados por designação - dois oficiais e dois sargentos, mediante proposta do CEME, que pela sua competência e experiência pessoal permitam equilibrar a composição do Conselho, nomeadamente no aspecto de conhecimento das actividades gerais do Exército ou das unidades com diversa implantação territorial;
+2) Militares nomeados por designação - dois oficiais e dois sargentos, mediante proposta do VCEME, que pela sua competência e experiência pessoal permitam equilibrar a composição do Conselho, nomeadamente no aspecto de conhecimento das actividades gerais do Exército ou das unidades com diversa implantação territorial;
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-278926), publicado em 1977-10-11.
 
 3) Militares nomeados mediante eleição:
 
@@ -46,17 +48,23 @@ Dois oficiais do quadro técnico de exploração;
 
 Um oficial do quadro técnico de manutenção;
 
-Um sargento-chefe de exploração;
+Um sargento-mor ou sargento-chefe de exploração;
+
+> Alterado pelo/a [Portaria n.º 655/79](https://diariodarepublica.pt/dr/detalhe/portaria/655-1979-366601), publicado em 1979-12-07.
 
 Um sargento-ajudante de exploração;
 
 Dois primeiros-sargentos ou segundos-sargentos de exploração;
 
-Um sargento-chefe mecânico;
+Um sargento-mor ou sargento-chefe mecânico;
+
+> Alterado pelo/a [Portaria n.º 655/79](https://diariodarepublica.pt/dr/detalhe/portaria/655-1979-366601), publicado em 1979-12-07.
 
 Um sargento-ajudante mecânico;
 
-Dois primeiros-sargentos ou segundos-sargentos mecânicos;
+Dois primeiros-sargentos ou segundos-sargentos mecânicos.
+
+> Alterado pelo/a [Portaria n.º 655/79](https://diariodarepublica.pt/dr/detalhe/portaria/655-1979-366601), publicado em 1979-12-07.
 
 d) Conselho do Serviço de Saúde:
 
@@ -66,9 +74,11 @@ d) Conselho do Serviço de Saúde:
 
 3) Militares nomeados mediante eleição:
 
-Um coronel ou tenente-coronel médico;
+Um coronel, tenente-coronel ou major médico;
 
-Um major ou capitão médico;
+Um capitão ou subalterno médico;
+
+> Alterado pelo/a [Portaria n.º 350/80](https://diariodarepublica.pt/dr/detalhe/portaria/350-1980-473564), publicado em 1980-06-26.
 
 Dois oficiais farmacêuticos de qualquer posto;
 
@@ -82,7 +92,9 @@ Dois primeiros-sargentos ou segundos-sargentos do ramo médico;
 
 Dois sargentos do ramo farmacêutico;
 
-Dois sargentos do ramo veterinário;
+Dois sargentos do ramo veterinário.
+
+> Alterado pelo/a [Portaria n.º 350/80](https://diariodarepublica.pt/dr/detalhe/portaria/350-1980-473564), publicado em 1980-06-26.
 
 e) Conselho do Serviço de Material:
 
