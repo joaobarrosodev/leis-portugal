@@ -92,23 +92,23 @@
 
 > Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
-[Artigo 31.º — (Regra geral)](anexo/artigo-0031.md)
+[Artigo 31.º — Regra geral](anexo/artigo-0031.md)
 
-[Artigo 32.º — (Obra feita em colaboração e obra colectiva)](anexo/artigo-0032.md)
+[Artigo 32.º — Obra de colaboração e obra colectiva](anexo/artigo-0032.md)
 
-[Artigo 33.º — (Obra anónima e equiparada)](anexo/artigo-0033.md)
+[Artigo 33.º — Obra anónima e equiparada](anexo/artigo-0033.md)
 
-[Artigo 34.º — (Obra fotográfica e equiparada e obra de arte aplicada)](anexo/artigo-0034.md)
+[Artigo 34.º — Obra cinematográfica ou áudio-visual](anexo/artigo-0034.md)
 
-[Artigo 35.º — (Obra cinematográfica)](anexo/artigo-0035.md)
+[Artigo 35.º — Obra publicada ou divulgada em partes](anexo/artigo-0035.md)
 
-[Artigo 36.º — (Protecção de partes ou volumes de obra)](anexo/artigo-0036.md)
+[Artigo 36.º — Programa de computador](anexo/artigo-0036.md)
 
-[Artigo 37.º — (Contagem do prazo de caducidade)](anexo/artigo-0037.md)
+[Artigo 37.º — Obra estrangeira](anexo/artigo-0037.md)
 
-[Artigo 38.º — (Protecção de obra estrangeira)](anexo/artigo-0038.md)
+[Artigo 38.º — Domínio público](anexo/artigo-0038.md)
 
-[Artigo 39.º — (Queda no domínio público)](anexo/artigo-0039.md)
+[Artigo 39.º — Obras no domínio público](anexo/artigo-0039.md)
 
 ### Capítulo V — Da transmissão e oneração do conteúdo patrimonial do direito de autor
 
@@ -450,7 +450,7 @@
 
 [Artigo 182.º — (Utilizações ilícitas)](anexo/artigo-0182.md)
 
-[Artigo 183.º — Duração](anexo/artigo-0183.md)
+[Artigo 183.º — Duração dos direitos conexos](anexo/artigo-0183.md)
 
 [Artigo 184.º — Autorização do produtor](anexo/artigo-0184.md)
 
