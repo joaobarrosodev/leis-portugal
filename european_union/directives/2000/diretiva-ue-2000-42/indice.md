@@ -14,12 +14,6 @@
 
 [Artigo 6.º](artigo-0006.md)
 
-## ANEXO I — >POSIÇÃO NUMA TABELA>
+[ANEXO I — ANEXO II](anexo-i/anexo.md)
 
-## ANEXO II — >POSIÇÃO NUMA TABELA>
-
-## ANEXO III — >POSIÇÃO NUMA TABELA>
-
-## ANEXO IV — >POSIÇÃO NUMA TABELA>
-
->POSIÇÃO NUMA TABELA>
+[ANEXO III — ANEXO IV](anexo-iii/anexo.md)
