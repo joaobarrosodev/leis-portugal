@@ -18,9 +18,9 @@ Art. 2.º - 1 - A TAP, S. A., sucede automática e globalmente à empresa públi
 
 Art. 3.º - A TAP, S. A., assegurará a exploração dos serviços públicos de transporte aéreo de passageiros, carga e correio e as actividades que lhes sejam complementares, subsidiárias ou acessórias, no mesmo âmbito e com os direitos, obrigações e demais condições, nomeadamente os derivados do contrato de concessão previsto no [Decreto-Lei n.º 39188](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39188-1953-528399), de 25 de Abril de 1953, bem como da legislação complementar, que vinham sendo observadas pela TAP, E. P.
 
-Art. 4.º - 1 - As acções representativas do capital subscrito pelo Estado serão detidas pela Direcção-Geral do Tesouro.
+Art. 4.º - (Revogado.)
 
-2 - Os direitos do Estado, como accionista da sociedade, são exercidos por um representante designado por despacho conjunto do Ministro das Finanças e do Ministro das Obras Públicas, Transportes e Comunicações.
+> Alterado pelo/a [Decreto-Lei n.º 122/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-1998-516726), publicado em 1998-05-09.
 
 Art. 5.º - O capital inicial da TAP, S. A., é de 12006036000$00 e encontra-se realizado pelos valores integrantes do património da sociedade.
 
@@ -36,13 +36,9 @@ Art. 7.º - 1 - Enquanto não forem eleitos os membros dos órgãos sociais, os 
 
 3 - A assembleia geral referida no n.º 2 será presidida pelo presidente do conselho de administração da sociedade, servindo de secretário uma pessoa por aquele designada.
 
-Art. 8.º - 1 - Sem prejuízo do disposto na lei comercial quanto à prestação de informação aos accionistas, o conselho de administração enviará ao Ministério das Finanças, pelo menos 30 dias antes da data da assembleia geral anual:
+Art. 8.º - (Revogado.)
 
-a) O relatório de gestão e as contas do exercício;
-
-b) Quaisquer elementos adequados à compreensão integral da situação económica e financeira da empresa, eficiência da gestão e perspectivas da sua evolução.
-
-2 - O conselho fiscal enviará trimestralmente ao Ministério das Finanças um relatório sucinto em que se refiram os controlos efectuados, as anomalias detectadas e os principais desvios em relação às previsões.
+> Alterado pelo/a [Decreto-Lei n.º 122/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-1998-516726), publicado em 1998-05-09.
 
 Art. 9.º - Até ao termo dos correspondentes contratos, o Estado mantém, perante as instituições financeiras ou outras entidades que celebraram contratos com a TAP, E. P., as mesmas relações de suporte que mantinha relativamente àquela empresa pública, não podendo o presente decreto-lei ser considerado como causa de alteração de circunstâncias ou de default para efeitos dos referidos contratos.
 
