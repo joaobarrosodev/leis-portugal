@@ -9,3 +9,5 @@ Assim:
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 8/85, de 4 de Junho, e nos termos das alíneas a) e c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a [Decreto-Lei n.º 116/99 - Diário da República n.º 87/1999, Série I-A de 1999-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1999-544612), em vigor a partir de 1999-04-19
+
+> Alterado pelo/a [Decreto-Lei n.º 219/2002 - Diário da República n.º 244/2002, Série I-A de 2002-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2002-432182), em vigor a partir de 2002-10-27
