@@ -1,0 +1,7 @@
+#### SECÇÃO 7 — Relatório sobre a cobertura e a qualidade das estatísticas
+
+1. Para as características enumeradas na secção 3 e para cada artigo dos tipos de operação enumerado no ponto 2 da secção 8, os Estados-Membros indicarão em que percentagem os dados coligidos representam o universo de resíduos do respectivo artigo. O requisito mínimo de cobertura será fixado de acordo com o procedimento definido no n.o 2 do artigo 7.o do presente regulamento.
+
+2. Para as características enumeradas na secção 3, os Estados-Membros submeterão um relatório de qualidade, indicando o grau de exactidão dos dados recolhidos.
+
+3. A Comissão incluirá os relatórios sobre a cobertura e a qualidade no relatório previsto no artigo 8.o do presente regulamento.
