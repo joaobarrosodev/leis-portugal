@@ -138,7 +138,7 @@ b) Às categorias de 1.ª classe, por progressão.
 
 a) À categoria de 1.ª classe, por progressão;
 
-b) À categoria de 2.ª classe, por progressão.
+b) À categoria de principal, por progressão.
 
 30 - O recrutamento para ingresso nas carreiras de operador de máquinas pesadas e ou terraplenagem, horticultura, pecuária, operador de máquinas copiadoras e calculadoras, operador de máquinas ligeiras, motoristas de ligeiros e motoristas de pesados far-se-á por concurso de prestação de provas.
 
@@ -161,5 +161,7 @@ b) Às categorias de encarregado, por escolha de entre os contínuos, guardas e 
 37 - O recrutamento para ingresso na carreira de motorista de embarcações salva-vidas far-se-á na modalidade estabelecida por despacho dos respectivos CEMs.
 
 38 - O acesso na carreira referida no número anterior far-se-á, à categoria de 1.ª classe, por progressão.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 290/1982, Série I de 1982-12-17](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-379553), em vigor a partir de 1982-12-17
 
 > Retificado pelo/a [Declaração - Diário da República n.º 251/1982, Série I de 1982-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-378170), em vigor a partir de 1982-10-29
