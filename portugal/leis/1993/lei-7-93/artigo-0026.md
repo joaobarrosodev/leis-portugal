@@ -1,9 +1,21 @@
-###### Artigo 26.º — Antigos Deputados
+###### Artigo 26.º — Registo de interesses
 
-1 - Os antigos Deputados que tenham exercido mandato de Deputado durante, pelo menos, quatro anos têm direito a um cartão de identificação próprio.
+1 - É criado um registo de interesses na Assembleia da República.
 
-2 - Os antigos Deputados a que se refere o número anterior têm direito de livre trânsito no edifício da Assembleia da República.
+2 - O registo de interesses consiste na inscrição, em livro próprio, de todas as actividades susceptíveis de gerarem incompatibilidades ou impedimentos e quaisquer actos que possam proporcionar proveitos financeiros ou conflitos de interesses.
 
-3 - Os Deputados a que se refere o presente artigo têm ainda as regalias que vierem a ser fixadas por despacho do Presidente da Assembleia da República, ouvida a Conferência dos Representantes dos Grupos Parlamentares.
+3 - Para efeitos do disposto no número anterior, serão inscritos, em especial, os seguintes factos:
 
-4 - Os Deputados que tenham exercido as funções de Presidente da Assembleia da República gozam de estatuto próprio, fixado nos termos do número anterior.
+a) Actividades públicas ou privadas, nelas se incluindo actividades comerciais ou empresariais e, bem assim, o exercício de profissão liberal;
+
+b) Desempenho de cargos sociais, ainda que a título gratuito;
+
+c) Apoios ou benefícios financeiros ou materiais recebidos para o exercício das actividades respectivas, designadamente de entidades estrangeiras;
+
+d) Entidades a quem sejam prestados serviços remunerados de qualquer natureza;
+
+e) Sociedades em cujo capital o titular, por si, pelo cônjuge ou pelos filhos, disponha de capital.
+
+4 - O registo é público e pode ser consultado por quem o solicitar.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)

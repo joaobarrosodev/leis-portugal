@@ -50,6 +50,8 @@
 
 [Artigo 21.º — Impedimentos](artigo-0021.md)
 
+[Artigo 21.º-A — Impedimentos aplicáveis a sociedades](artigo-0021-a.md)
+
 [Artigo 22.º — Dever de declaração](artigo-0022.md)
 
 [Artigo 23.º — Faltas](artigo-0023.md)
@@ -60,14 +62,26 @@
 
 ### Capítulo IV — Antigos Deputados e Deputados honorários
 
-[Artigo 26.º — Antigos Deputados](artigo-0026.md)
+[Artigo 26.º — Registo de interesses](artigo-0026.md)
 
-[Artigo 27.º — Deputado honorário](artigo-0027.md)
+[Artigo 27.º — Eventual conflito de interesses](artigo-0027.md)
+
+[Artigo 28.º — Comissão Parlamentar de Ética](artigo-0028.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 28.º — Encargos](artigo-0028.md)
+[Artigo 29.º — Antigos Deputados](artigo-0029.md)
 
-[Artigo 29.º — Disposição revogatória](artigo-0029.md)
+[Artigo 30.º — Deputado honorário](artigo-0030.md)
+
+### Capítulo VI — Disposições finais e tansitórias
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)
+
+[Artigo 31.º — Encargos](artigo-0031.md)
+
+[Artigo 32.º — Disposição revogatória](artigo-0032.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Cartão especial de identificação a que se refere o n.º 2 do artigo 15.º do Estatuto dos Deputados](anexo/anexo.md)

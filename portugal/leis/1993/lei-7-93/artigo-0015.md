@@ -12,9 +12,11 @@ d) Cartão especial de identificação;
 
 e) Remunerações e subsídios que a lei prescrever;
 
-f) Direito de uso e porte de arma, nos termos do n.º 5 do presente artigo;
+f) Os previstos na legislação sobre protecção à maternidade e à paternidade;
 
-g) Prioridade nas reservas de passagem nas empresas públicas de navegação aérea durante o funcionamento efectivo da Assembleia ou por motivos relacionados com o desempenho do seu mandato.
+g) Direito de uso e porte de arma, nos termos do n.º 5 do presente artigo;
+
+h) Prioridade nas reservas de passagem nas empresas públicas de navegação aérea durante o funcionamento efectivo da Assembleia ou por motivos relacionados com o desempenho do seu mandato.
 
 2 - O cartão especial de identificação deve mencionar, para além do nome do Deputado, das assinaturas do próprio e do Presidente da Assembleia da República, o número, arquivo e data de emissão do respectivo bilhete de identidade, em conformidade com o modelo anexo.
 
@@ -25,3 +27,5 @@ g) Prioridade nas reservas de passagem nas empresas públicas de navegação aé
 5 - Para efeitos de detenção, manifesto, uso e porte de armas e suas munições, são aplicáveis aos Deputados as disposições constantes do n.º 1 do artigo 47.º do regulamento aprovado pelo Decreto-Lei n.º 37313, de 21 de Fevereiro de 1949.
 
 > Nota: [Artigo 3.º, Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238) A presente lei entra em vigor com a aprovação do Orçamento do Estado para o ano económico de 1999.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238)

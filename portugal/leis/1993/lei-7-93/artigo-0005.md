@@ -6,16 +6,22 @@
 
 a) Doença grave;
 
-b) Actividade profissional inadiável;
+b) Exercício da licença por maternidade ou paternidade;
 
-c) Exercício de funções específicas no respectivo partido;
+c) Actividade profissional inadiável;
 
-d) Razões importantes relacionadas com a vida e interesses do Deputado.
+d) Exercício de funções específicas no respectivo partido;
+
+e) Razões importantes relacionadas com a vida e interesses do Deputado.
 
 3 - O requerimento de substituição será apresentado directamente pelo próprio Deputado ou através da direcção do grupo parlamentar, acompanhado, neste caso, de declaração de anuência do Deputado a substituir.
 
-4 - Os Deputados que se encontrem vinculados à função pública ou a empresa pública, nacionalizada ou maioritariamente participada por capitais públicos, bem como os restantes trabalhadores por conta de outrem, podem não reassumir as correspondentes funções, sem perda de direitos e regalias, salvo o direito à retribuição, em caso de suspensão do mandato por um período de 45 dias em cada sessão legislativa.
+4 - A substituição temporária do deputado, quando se fundamente em licença por maternidade ou paternidade, não implica a cessação do processamento da remuneração nem a perda da contagem de tempo de serviço.
 
-5 - A suspensão temporária do mandato não pode ocorrer por período inferior a 45 dias, sem prejuízo da aplicação do n.º 2 do artigo 4.º
+5 - Os Deputados que se encontrem vinculados à função pública ou a empresa pública, nacionalizada ou maioritariamente participada por capitais públicos, bem como os restantes trabalhadores por conta de outrem, podem não reassumir as correspondentes funções, sem perda de direitos e regalias, salvo o direito à retribuição, em caso de suspensão do mandato por um período de 45 dias em cada sessão legislativa.
+
+6 - A suspensão temporária do mandato não pode ocorrer por período inferior a 45 dias, sem prejuízo da aplicação do n.º 2 do artigo 4.º
 
 > Nota: [Artigo 3.º, Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238) A presente lei entra em vigor com a aprovação do Orçamento do Estado para o ano económico de 1999.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238)

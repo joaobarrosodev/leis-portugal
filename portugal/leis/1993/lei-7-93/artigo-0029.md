@@ -1,5 +1,11 @@
-###### Artigo 29.º — Disposição revogatória
+###### Artigo 29.º — Antigos Deputados
 
-1 - É revogada a alínea a) do n.º 1 do artigo 3.º do Decreto-Lei n.º 70/79, de 31 de Março, alterado pela Lei n.º 18/81, de 17 de Agosto, e pela Lei n.º 3/87, de 9 de Janeiro, na parte respeitante aos Deputados.
+1 - Os antigos Deputados que tenham exercido mandato de Deputado durante, pelo menos, quatro anos têm direito a um cartão de identificação próprio.
 
-2 - Fica revogada toda a restante legislação em contrário ao presente Estatuto.
+2 - Os antigos Deputados a que se refere o número anterior têm direito de livre trânsito no edifício da Assembleia da República.
+
+3 - Os Deputados a que se refere o presente artigo têm ainda as regalias que vierem a ser fixadas por despacho do Presidente da Assembleia da República, ouvida a Conferência dos Representantes dos Grupos Parlamentares.
+
+4 - Os Deputados que tenham exercido as funções de Presidente da Assembleia da República gozam de estatuto próprio, fixado nos termos do número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)

@@ -1,17 +1,29 @@
 ###### Artigo 21.º — Impedimentos
 
-1 - É vedado aos Deputados da Assembleia da República:
+1 - Os Deputados podem exercer outras actividades desde que não incompatíveis com o disposto nos números seguintes, devendo comunicá-las, quanto à sua natureza e identificação, ao Tribunal Constitucional.
 
-a) Exercer o mandato judicial como autores nas acções cíveis contra o Estado;
+2 - Sem prejuízo do disposto nos regimes de incompatibilidades e impedimentos previstos em lei especial, designadamente para o exercício de cargos ou actividades profissionais, são ainda incompatíveis com o exercício do mandato de Deputados à Assembleia da República:
 
-b) Servir de perito ou árbitro a título remunerado em qualquer processo em que sejam parte o Estado e demais pessoas colectivas de direito público;
+a) A titularidade de membro de órgão de pessoa colectiva pública e, bem assim, de órgão de sociedades de capitais maioritária ou exclusivamente públicos ou de concessionários de serviços públicos;
 
-c) Integrar a administração de sociedades concessionárias de serviços públicos;
+b) A prestação de serviços profissionais, de consultadoria, assessoria e patrocínio, a pessoas colectivas públicas, a concessionários de serviços públicos ou a empresas concorrentes a concursos públicos e servir de perito ou árbitro a título remunerado em qualquer processo em que sejam parte o Estado e demais pessoas colectivas de direito público;
 
-d) No exercício de actividade de comércio ou indústria, participar em concursos públicos de fornecimentos de bens e serviços, bem como em contratos com o Estado e outras pessoas colectivas de direito público;
+c) Cargos de nomeação governamental, cuja aceitação não seja autorizada pela comissão parlamentar competente em matéria de incompatibilidades e impedimentos.
+
+3 - É igualmente vedado aos Deputados, em regime de acumulação, sem prejuízo do disposto em lei especial:
+
+a) No exercício de actividades de comércio ou indústria, por si ou entidade em que detenham participação, celebrar contratos com o Estado e outras pessoas colectivas de direito público, participar em concursos de fornecimento de bens, de serviços, empreitadas ou concessões, abertos pelo Estado e demais pessoas colectivas de direito público, e, bem assim, por sociedades de capitais maioritária ou exclusivamente públicos ou por concessionários de serviços públicos;
+
+b) Prestar consultadoria ou assessoria a entidades privadas titulares de interesses opostos aos do Estado ou demais pessoas colectivas públicas e designadamente exercer o mandato judicial como autores nas acções cíveis contra o Estado;
+
+c) Patrocinar Estados estrangeiros;
+
+d) Beneficiar, pessoal e indevidamente, de actos ou tomar parte em contratos em cujo processo de formação intervenham órgãos ou serviços colocados sob sua directa influência;
 
 e) Figurar ou de qualquer forma participar em actos de publicidade comercial.
 
-2 - Os impedimentos constantes da alínea b) do n.º 1 deste artigo poderão ser supridos em razão de interesse público por deliberação da Assembleia da República.
+4 - Sem prejuízo da responsabilidade que ao caso couber, a infracção ao disposto nos números anteriores implica a perda de mandato, nos termos do artigo 8.º, e, bem assim, a obrigatoriedade de reposição da quantia correspondente à totalidade da remuneração certa e permanente que o titular aufira pelo exercício de funções públicas, desde o momento e enquanto ocorrer a situação de incompatibilidade.
 
-3 - Os Deputados que exerçam funções de nomeação ou representação governamental não vedadas nos termos da lei, deverão informar o Presidente da Assembleia da República, que dará conhecimento do facto à comissão competente.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 8/99 - Diário da República n.º 34/1999, Série I-A de 1999-02-10](https://diariodarepublica.pt/dr/detalhe/lei/8-1999-169957), em vigor a partir de 1999-02-11
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)
