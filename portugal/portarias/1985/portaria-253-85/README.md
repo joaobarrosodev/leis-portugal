@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-05-07 | Portaria n.º 253/85 |
 | 1985-05-31 | leis-portugal (ato por identificar) |
 | 1988-03-27 | Portaria n.º 174/88 |
+| 1990-12-20 | Portaria n.º 1207/90 |

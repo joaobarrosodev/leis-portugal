@@ -10,7 +10,7 @@
 
 5 - Os primeiros-sargentos só são elegíveis desde que tenham, pelo menos, 3 anos de posto.
 
-6 - Só serão representados os postos, de cada classe, referidos em II, n.º 1, alínea b), quando existir um mínimo de 3 ou 6 sargentos elegíveis, respectivamente, nos postos de sargento-ajudante ou de primeiro-sargento.
+6 - Só serão representados os postos, de cada classe, referidos em II, n.º 1, alínea b), quando existir um mínimo de sargentos elegíveis em número de três nos postos de sargento-chefe ou de sargento-ajudante e de seis no posto de primeiro-sargento.
 
 7 - Serão publicados na OP2 e OP8, com antecedência, a lista nominal dos membros por inerência, a lista dos representantes a eleger, as datas e horas para as eleições e os esclarecimentos complementares necessários.
 
@@ -59,6 +59,8 @@ l) Os sargentos que prestam serviço fora do Departamento da Marinha, com excep�
 10 - Serão considerados nulos os votos que não respeitem o disposto em IV, n.os 3, 4 e 5.
 
 11 - Em caso de impedimento definitivo de qualquer dos membros eleitos, será aquele substituído pelo sargento que se lhe seguir em número de votos na eleição realizada, desempatando a maior antiguidade.
+
+> Alterado pelo/a 4.º do/a [Portaria n.º 1207/90 - Diário da República n.º 288/1990, Série I de 1990-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/1207-1990-563263), em vigor a partir de 1990-12-20
 
 > Alterado pelo/a 1.º do/a [Portaria n.º 174/88 - Diário da República n.º 68/1988, Série I de 1988-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/174-1988-285745), em vigor a partir de 1988-03-27
 
