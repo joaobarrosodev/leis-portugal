@@ -60,3 +60,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-08-16 | Portaria n.º 979-A/2001 |
 | 2001-08-30 | Portaria n.º 1045-A/2001 |
 | 2001-09-27 | Portaria n.º 1140-A/2001 |
+| 2001-10-11 | Portaria n.º 1179-A/2001 |
