@@ -11,3 +11,5 @@ b) No caso previsto na alínea i) da alínea a) do artigo 54.º: os sistemas ind
 c) No caso previsto nas alíneas ii) a iv) da alínea a) do artigo 54.º: a exploração deve estar equipada com um sistema de tratamento de águas residuais devidamente licenciada ou, caso não esteja, o projecto incluir a realização desse investimento;
 
 d) No caso previsto na alínea i) da alínea b) do artigo 54.º: deve tratar-se de estabelecimentos avícolas de recria de frangos e de produção de ovos, em que as galinhas estejam alojadas em baterias, ou de centros de incubação ou, ainda, de outros estabelecimentos avícolas, desde que por imposição de entidade licenciadora.
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.

@@ -4,7 +4,13 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — Regulamento de Aplicação da Medida de Apoio as Explorações Agrícolas
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 ### Capítulo I — Disposições iniciais
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 1.º](anexo/artigo-0001.md)
 
@@ -15,6 +21,8 @@
 [Artigo 4.º](anexo/artigo-0004.md)
 
 ### Capítulo II — Olivicultura
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 5.º](anexo/artigo-0005.md)
 
@@ -32,13 +40,19 @@
 
 ### Capítulo III — Reestruturação e inovação do sector agrícola
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 #### Secção I — Disposições iniciais
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 12.º](anexo/artigo-0012.md)
 
 [Artigo 13.º](anexo/artigo-0013.md)
 
 #### Secção II — Fruticultura
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 14.º](anexo/artigo-0014.md)
 
@@ -50,6 +64,8 @@
 
 #### Secção III — Horticultura
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 18.º](anexo/artigo-0018.md)
 
 [Artigo 19.º](anexo/artigo-0019.md)
@@ -59,6 +75,8 @@
 [Artigo 21.º](anexo/artigo-0021.md)
 
 #### Secção IV — Floricultura
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 22.º](anexo/artigo-0022.md)
 
@@ -70,6 +88,8 @@
 
 #### Secção V — Orizicultura
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 26.º](anexo/artigo-0026.md)
 
 [Artigo 27.º](anexo/artigo-0027.md)
@@ -79,6 +99,8 @@
 [Artigo 29.º](anexo/artigo-0029.md)
 
 #### Secção VI — Batata-semente
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 30.º](anexo/artigo-0030.md)
 
@@ -90,6 +112,8 @@
 
 #### Secção VII — Apicultura
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 34.º](anexo/artigo-0034.md)
 
 [Artigo 35.º](anexo/artigo-0035.md)
@@ -100,6 +124,8 @@
 
 #### Secção VIII — Equinos e bovinos autóctones
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 > Alterado pelo/a [Portaria n.º 467/95 - Diário da República n.º 114/1995, Série I-B de 1995-05-17](https://diariodarepublica.pt/dr/detalhe/portaria/467-1995-500959), em vigor a partir de 1995-05-22.
 
 [Artigo 38.º](anexo/artigo-0038.md)
@@ -107,6 +133,8 @@
 [Artigo 39.º](anexo/artigo-0039.md)
 
 #### Secção IX — Ovinos e caprinos
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 40.º](anexo/artigo-0040.md)
 
@@ -120,6 +148,8 @@
 
 #### Secção X — Suínos de raças autóctones
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 45.º](anexo/artigo-0045.md)
 
 [Artigo 46.º](anexo/artigo-0046.md)
@@ -132,6 +162,8 @@
 
 #### Secção XI — Actividades alternativas
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 50.º](anexo/artigo-0050.md)
 
 [Artigo 51.º](anexo/artigo-0051.md)
@@ -139,6 +171,8 @@
 [Artigo 52.º](anexo/artigo-0052.md)
 
 ### Capítulo IV — Protecção ambiental e bem-estar animal
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 53.º](anexo/artigo-0053.md)
 
@@ -149,6 +183,8 @@
 [Artigo 56.º](anexo/artigo-0056.md)
 
 ### Capítulo V — Melhoria das estruturas vitivinícolas
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 57.º](anexo/artigo-0057.md)
 
@@ -162,6 +198,8 @@
 
 ### Capítulo VI — Reinstalação de prados
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 62.º](anexo/artigo-0062.md)
 
 [Artigo 63.º](anexo/artigo-0063.md)
@@ -174,6 +212,8 @@
 
 ### Capítulo VII — Apoio complementar aos investimentos
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 67.º](anexo/artigo-0067.md)
 
 [Artigo 68.º](anexo/artigo-0068.md)
@@ -184,6 +224,8 @@
 
 ### Capítulo VIII — Normas processuais
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 [Artigo 71.º](anexo/artigo-0071.md)
 
 [Artigo 72.º](anexo/artigo-0072.md)
@@ -193,6 +235,8 @@
 [Artigo 74.º](anexo/artigo-0074.md)
 
 ### Capítulo IX — Disposições transitórias
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
 
 [Artigo 75.º](anexo/artigo-0075.md)
 

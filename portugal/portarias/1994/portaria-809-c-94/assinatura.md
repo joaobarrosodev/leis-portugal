@@ -2,6 +2,4 @@ Assinada em 9 de Setembro de 1994.
 
 O Ministro da Agricultura, António Duarte Silva.
 
-Anexo a que se refere a Portaria n.º 809-C/94
-
-Regulamento de Aplicação da Medida de Apoio as Explorações Agrícolas
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.

@@ -19,3 +19,5 @@ a) Até 10 ha: 100% do seu valor;
 b) Mais de 10 ha e até 20 ha: 50% do seu valor.
 
 4 - O pagamento da primeira prestação dos prémios referidos nos números anteriores tem lugar no prazo de um ano a contar da data do primeiro pagamento da ajuda aos investimentos em causa.
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.

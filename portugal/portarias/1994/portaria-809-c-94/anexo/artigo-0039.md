@@ -20,4 +20,6 @@ b) 6000$00 por ponto de inscrição para a raça Sorraia;
 
 c) 4000$00 por ponto de inscrição para a raça Garrana.
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 > Alterado pelo/a [Portaria n.º 467/95 - Diário da República n.º 114/1995, Série I-B de 1995-05-17](https://diariodarepublica.pt/dr/detalhe/portaria/467-1995-500959), em vigor a partir de 1995-05-22.

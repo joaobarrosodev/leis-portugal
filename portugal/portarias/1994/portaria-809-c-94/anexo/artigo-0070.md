@@ -7,3 +7,5 @@
 3 - As majorações referidas no número anterior incidem apenas sobre as fracções de investimento objecto de ajuda sob a forma de subvenção financeira a fundo perdido.
 
 4 - Para efeitos do n.º 2, não são elegíveis as despesas com a aquisição de tractores agrícolas de potência superior a 15 cv no caso de explorações situadas em regiões favorecidas.
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.

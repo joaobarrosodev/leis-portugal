@@ -27,3 +27,5 @@ i) Até 10 ha: 100000$00 por hectare;
 ii) Mais de 10 ha até 20 ha: 50000$00 por hectare.
 
 3 - O prémio referido no número anterior é repartido por três prestações anuais e sucessivas no valor de, respectivamente, 50%, 30% e 20%, devendo a primeira ser paga no prazo de um ano a contar da data do primeiro pagamento da ajuda aos invetimentos em causa.
+
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.

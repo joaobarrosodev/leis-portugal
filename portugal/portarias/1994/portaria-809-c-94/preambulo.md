@@ -12,4 +12,6 @@ Ministério da Agricultura.
 
 > Nota: [2.º, Portaria n.º 1044/94 - Diário da República n.º 274/1994, Série I-B de 1994-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/1044-1994-547027) No ano de 1994, há lugar a um período excepcional de candidatura às ajudas previstas na presente portaria, que decorre entre 1 de Novembro e 15 de Dezembro.
 
+> Revogado pelo/a [Portaria n.º 196/98 - Diário da República n.º 70/1998, Série I-B de 1998-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637), em vigor a partir de 1998-03-29.
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1044/94 - Diário da República n.º 274/1994, Série I-B de 1994-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/1044-1994-547027).
