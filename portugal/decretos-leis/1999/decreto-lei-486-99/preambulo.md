@@ -154,6 +154,8 @@ Foi ouvido o Conselho Nacional do Mercado de Valores Mobiliários e, individualm
 
 Assim, no uso da autorização legislativa concedida pela Lei n.º 106/99, de 26 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30
+
 > Alterado pelo/a [Decreto-Lei n.º 107/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2003-553421), em vigor a partir de 2003-06-09
 
 > Alterado pelo/a [Declaração de Rectificação n.º 5-C/2003 - Diário da República n.º 100/2003, Suplemento n.º 3, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2003-235918), em vigor a partir de 2003-09-15
