@@ -1,27 +1,27 @@
 ###### Artigo 7.º
 
-As instalações eléctricas de serviço particular que se encontrem sujeitas à fiscalização da Repartição dos Serviços Eléctricos classificam-se, para efeitos do seu licenciamento, em cinco categorias distintas:
+As instalações eléctricas de serviço particular classificam-se, para efeito do seu licenciamento, em cinco categorias distintas:
 
-1.ª categoria
+1.ª categoria:
 
-a) Instalações de carácter permanente cujas linhas ultrapassem os limites de uma propriedade particular;
+Instalações de carácter permanente com produção própria.
 
-b) Instalações de carácter permanente cujas linhas, não ultrapassando os limites de uma propriedade particular, fiquem a menos de 10 metros, em projecção horizontal, de qualquer linha telegráfica ou telefónica preexistente;
+2.ª categoria:
 
-c) Instalações de carácter permanente com produção própria, exceptuando as incluídas na 4.ª categoria.
+Instalações que sejam alimentadas por uma rede pública em alta tensão, com exclusão das indicadas na alínea b) da 4.ª categoria
 
-2.ª categoria
+3.ª categoria:
 
-Instalações que não pertençam à 1.ª categoria e que sejam alimentadas por uma rêde pública em alta tensão.
+Instalações de baixa tensão que não pertençam à 1.ª categoria e situadas em recintos públicos ou privados destinados a espectáculos ou outras diversões, incluindo-se especificamente nesta categoria as instalações eléctricas de teatros, cinemas, praças de touros, casinos, circos, clubes, associações recreativas ou desportivas, campos de desporto, casas de jogo, autódromos e outros recintos de diversão.
 
-3.ª categoria
+4.ª categoria:
 
-Instalações que não pertençam a qualquer das categorias anteriores, situadas em recintos públicos ou privados, destinados a espectáculos ou outras diversões, e alimentadas por uma rêde pública em baixa tensão ; incluem-se especificadamente nesta categoria as instalações eléctricas de teatros, cinemas, praças de touros, circos, estádios, casinos, clubes, associações recreativas ou desportivas e casas de jôgo.
+a) Instalações de carácter permanente que ultrapassem os limites de uma propriedade particular;
 
-4.ª categoria
+b) Instalações que incluam linhas aéreas de alta tensão de extensão superior a 500 m ou que cruzem linhas de telecomunicação.
 
-Instalações com produção própria, cujas linhas não ultrapassem os limites de uma propriedade particular nem fiquem a menos de 10 metros, em projecção horizontal, de qualquer linha telegráfica ou telefónica preexistente, sejam exclusivamente para uso do seu proprietário e não se encontrem situadas em estabelecimentos comerciais ou industriais, colégios com internato, sedes de bancos ou companhias, hotéis, pensões, sociedades recreativas ou desportivas, casas de espectáculos ou quaisquer lugares frequentados pelo público.
+5.ª categoria:
 
-5.ª categoria
+Instalações que não pertençam a nenhuma das categorias anteriores e sejam alimentadas, em baixa tensão, por uma rede de distribuição.
 
-Instalações que não pertençam a nenhuma das categorias anteriores e que sejam alimentadas por uma fonte estranha em baixa tensão, incluindo as que forem estabelecidas temporàriamente em locais frequentados pelo público por motivo de festejos, divertimentos, ou outro semelhante, e ainda as destinadas a reclamos luminosos.
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 517/80 - Diário da República n.º 253/1980, Série I de 1980-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/517-1980-457674), em vigor a partir de 1981-01-29

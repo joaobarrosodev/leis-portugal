@@ -1,5 +1,5 @@
 ###### Artigo 12.º
 
-As instalações eléctricas de 4.ª categoria não necessitam de qualquer licença nem ficam obrigatòriamente sujeitas à fiscalização técnica do Govêrno; mas o proprietário de uma instalação desta natureza deverá, antes de iniciar a sua exploração, apresentar na respectiva administração do concelho ou bairro uma declaração escrita em duplicado e em papel selado, na qual indicará o fim, uso, natureza e sistema da mesma instalação. Recebida a declaração, desta se passará recibo ao apresentante, remetendo-se o duplicado à Repartição dos Serviços Eléctricos, que mandará verificar se a instalação está de facto abrangida nesta categoria.
+As instalações eléctricas de serviço particular de 4.ª categoria carecem de licença de estabelecimento concedida pelo Director-Geral de Energia e são tratadas, para efeito de licenciamento, como se fossem de 1.ª categoria.
 
-§ único. Se o proprietário de uma instalação eléctrica desta natureza preferir que ela fique sujeita à fiscalização técnica do Govêrno, proceder-se-á para o seu licenciamento como se a instalação fôsse de 2.ª categoria.
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 517/80 - Diário da República n.º 253/1980, Série I de 1980-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/517-1980-457674), em vigor a partir de 1981-01-29
