@@ -60,6 +60,8 @@
 
 [Artigo 24.º — Autonomia administrativa](artigo-0024.md)
 
+[Artigo 24.º-A — Despesas classificadas](artigo-0024-a.md)
+
 #### Secção II — Directoria Nacional
 
 ##### Subsecção I — Composição e direcção

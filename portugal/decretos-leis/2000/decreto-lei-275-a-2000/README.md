@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-08-30 | Lei n.º 103/2001 |
 | 2002-01-01 | Decreto-Lei n.º 323/2001 |
 | 2002-12-18 | Decreto-Lei n.º 304/2002 |
+| 2003-03-18 | Decreto-Lei n.º 43/2003 |
