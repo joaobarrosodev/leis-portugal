@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-01-19 | Decreto n.º 44860 |
+| 1971-03-03 | leis-portugal (ato por identificar) |
