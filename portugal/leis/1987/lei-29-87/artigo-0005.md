@@ -2,7 +2,7 @@
 
 1 - Os eleitos locais têm direito, nos termos definidos nas alíneas seguintes:
 
-a) A uma remuneração ou compensação mensal;
+a) A uma remuneração ou compensação mensal e a despesas de representação;
 
 b) A dois subsídios extraordinários anuais;
 
@@ -41,5 +41,7 @@ s) Ao exercício de todos os direitos previstos na legislação sobre protecçã
 2 - Os direitos referidos nas alíneas a), b), e), f), m), n), r) e s) do número anterior apenas são concedidos aos eleitos locais em regime de permanência.
 
 3 - O direito referido na alínea h) do n.º 1 é exclusivo dos presidentes das câmaras municipais e dos seus substitutos legais.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 50/99 - Diário da República n.º 145/1999, Série I-A de 1999-06-24](https://diariodarepublica.pt/dr/detalhe/lei/50-1999-390240), em vigor a partir de 1999-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 127/97 - Diário da República n.º 285/1997, Série I-A de 1997-12-11](https://diariodarepublica.pt/dr/detalhe/lei/127-1997-404521), em vigor a partir de 1997-12-16
