@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-06-14 | Decreto-Lei n.º 249/77 |
+| 1997-04-01 | leis-portugal (ato por identificar) |
