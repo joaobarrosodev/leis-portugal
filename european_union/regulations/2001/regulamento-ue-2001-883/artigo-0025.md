@@ -1,0 +1,7 @@
+###### Artigo 25.º — Descrição dos documentos
+
+1. Os formulários VI 1 são constituídos, por esta ordem, por um original, dactilografado ou manuscrito, e por uma cópia, obtida directamente daquele. Os formulários VI 2 são constituídos, por esta ordem, por um original e duas cópias. Um formulário VI 2 é um extracto em que são inscritos os dados constantes de um documento VI 1 ou de outro extracto VI 2, elaborado em conformidade com o modelo do anexo X e visado por uma estância aduaneira da Comunidade.
+
+O original e a cópia acompanharão o produto. Os formulários VI 1 e VI 2 devem ser preenchidos à máquina ou à mão ou por recurso a meios técnicos equivalentes reconhecidos por um organismo oficial. Em caso de preenchimento à mão, este deve ser feito a tinta e em letra de imprensa. Os formulários não podem conter rasuras ou emendas. As alterações devem ser feitas riscando as indicações erradas e acrescentando, se for caso disso, as indicações pretendidas. As alterações assim efectuadas devem ser aprovadas pelo seu autor e visadas pelo organismo oficial, pelo laboratório ou pelas autoridades aduaneiras.
+
+2. Os documentos VI 1 e os extractos VI 2 serão identificados com um número de ordem atribuído, no caso dos documentos VI 1, pelo organismo oficial a que pertencer o funcionário responsável que assinar o certificado e, no caso dos extractos VI 2, pela estância aduaneira que os visar em conformidade com os n.os 2 e 3 do artigo 28.o
