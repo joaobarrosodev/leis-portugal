@@ -26,7 +26,9 @@ f) Um psicólogo;
 
 g) Um médico, em representação do Centro de Saúde;
 
-h) Um representante da Guarda Nacional Repúblicana;
+h) Um representante da Polícia de Segurança Pública e um representante da Guarda Nacional Republicana;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 248/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/248-1993-661537), publicado em 1993-11-30.
 
 i) Um representante das associações de pais.
 
