@@ -200,4 +200,6 @@
 
 [Artigo 77.º](anexo/artigo-0077.md)
 
+[Artigo 75.º-A](anexo/artigo-0075-a.md)
+
 [Anexo — Ajudas ao rendimento](anexo-2/anexo.md)
