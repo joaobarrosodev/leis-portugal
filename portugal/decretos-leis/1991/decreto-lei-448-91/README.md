@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 448/91
+
+Aprova o regime jurídico dos loteamentos urbanos. Revoga o Decreto-Lei n.º 400/84, de 31 de Dezembro
+
+- Identificador: `pt:dre:308715:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-893692967)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1991/decreto-lei-448-91.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1991-11-29 | Decreto-Lei n.º 448/91 |
