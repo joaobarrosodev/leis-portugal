@@ -1,0 +1,16 @@
+# Lei n.º 4/85
+
+Estatuto remuneratório dos titulares de cargos políticos
+
+- Identificador: `pt:dre:325545:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1985-34475275)
+- Registo no leis-portugal: `data/portugal/leis/1985/lei-4-85.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1985-04-09 | Lei n.º 4/85 |
