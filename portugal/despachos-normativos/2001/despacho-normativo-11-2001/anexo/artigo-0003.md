@@ -26,4 +26,10 @@ l) Melhoria das condições de limpeza e ambientais dos portos de pesca;
 
 m) Implantação de sistemas de informação que contribuam para uma melhoria na obtenção de dados sobre o sector da pesca.
 
-2 - Consideram-se projectos ou acções de interesse colectivo aqueles cujos bens ou serviços oferecidos beneficiem de forma geral um conjunto significativo de utilizadores dos portos de pesca e não discriminem o acesso a esses bens e serviços em função de um preço, sendo este fixado na óptica de financiamento dos custos de exploração.
+2 - Consideram-se projectos ou acções de interesse colectivo:
+
+a) Os prosseguidos por entidades públicas ou sujeitas a controlo público, nos termos do artigo 2.º;
+
+b) Os prosseguidos por organizações de produtores da pesca ou associações de armadores e pescadores, sem fins lucrativos, cujos bens ou serviços oferecidos beneficiem de forma geral um conjunto significativo de utilizadores dos portos de pesca e não discriminem o acesso a esses bens ou serviços em função de um preço, sendo este fixado na óptica de financiamento dos custos de exploração.
+
+> Alterado pelo/a [Despacho Normativo n.º 33/2001 - Diário da República n.º 181/2001, Série I-B de 2001-08-06](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/33-2001-522985), em vigor a partir de 2001-08-11
