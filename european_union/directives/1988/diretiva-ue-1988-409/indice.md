@@ -2,16 +2,16 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1g.](artigo-0001-g.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2g.](artigo-0002-g.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 3g.](artigo-0003-g.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 4g.](artigo-0004-g.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 5g.](artigo-0005-g.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 6g.](artigo-0006-g.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 7g. — Os Estados-membros são os destinatários da presente](artigo-0007-g.md)
+[Artigo 7.º](artigo-0007.md)
