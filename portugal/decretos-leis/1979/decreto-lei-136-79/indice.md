@@ -16,6 +16,8 @@
 
 #### Secção I — Operações activas e cambiais
 
+[Artigo 12.º-A — Outras operações](artigo-0012-a.md)
+
 [Artigo 5.º — (Operações de crédito)](artigo-0005.md)
 
 [Artigo 6.º — (Limites e condições das operações de crédito)](artigo-0006.md)
