@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Orca, município do Fundão, com uma área de 3000 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Orca, município do Fundão, com a área de 2866 ha.
+
+> Alterado pelo/a [Portaria n.º 947/97](https://diariodarepublica.pt/dr/detalhe/portaria/947-1997-650319), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 947/97](https://diariodarepublica.pt/dr/detalhe/portaria/947-1997-650319), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à Associação de Caçadores da Freguesia da Orca (registo na Direcção-Geral das Florestas n.º 2.998.91), com sede em Martianas, Alpedrinha, a zona de caça associativa da Herdade da Sardeira e outras (processo n.º 1258 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00290029.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48914891.pdf)
