@@ -124,6 +124,14 @@
 
 ### Capítulo IV — Exploração e conservação das obras
 
+### A) Entidades a quem compete a exploração e conservação das obras
+
+[Artigo 47.º — (Exploração e conservação das obras no aspecto global)](artigo-0047.md)
+
+[Artigo 48.º — (Exploração e conservação das obras a cargo da Dircção-Geral de Hidráulica e Engenharia Agrícola)](artigo-0048.md)
+
+### B) Exploração pelos beneficiários
+
 #### Secção I — Das obras dos grupos I e II
 
 [Artigo 49.º — (Criação de associações de beneficiários)](artigo-0049.md)
@@ -142,7 +150,11 @@
 
 [Artigo 54.º — (Exploração e conservação)](artigo-0054.md)
 
+### C) Atribuições da Direcção-Geral de Hidráulica e Engenharia Agrícola
+
 [Artigo 55.º — (Atribuições da Direcção-Geral de Hidráulica e Engenharia Agrícola em matéria de exploração e conservação de obras)](artigo-0055.md)
+
+### D) Atribuições das direcções regionais de agricultura
 
 [Artigo 56.º — (Atribuições das direcções regionais de agricultura na exploração e conservação das obras)](artigo-0056.md)
 
@@ -184,6 +196,8 @@
 
 ### Capítulo VI — Regime das zonas beneficiadas
 
+### A) Cadastro das obras
+
 [Artigo 70.º — (Cadastro obrigatório das áreas beneficiadas)](artigo-0070.md)
 
 [Artigo 71.º — (Elementos cadastrais - sua reclamação)](artigo-0071.md)
@@ -198,6 +212,10 @@
 
 [Artigo 76.º — (Nota de registo)](artigo-0076.md)
 
+[Artigo 76.º-A](artigo-0076-a.md)
+
+### B) Obrigação da rega e economia de exploração
+
 [Artigo 77.º — (Aquisição de terras pelo Estado)](artigo-0077.md)
 
 [Artigo 78.º — (Faculdade de expropriação de terras beneficiadas)](artigo-0078.md)
@@ -211,6 +229,14 @@
 ### Capítulo VII — Crédito aos agricultores
 
 [Artigo 82.º — (Crédito bonificado)](artigo-0082.md)
+
+[Artigo 83.º — (Crédito para obras complementares)](artigo-0083.md)
+
+[Artigo 84.º — (Amortização de empréstimos)](artigo-0084.md)
+
+[Artigo 85.º — (Linhas específicas de crédito)](artigo-0085.md)
+
+[Artigo 86.º — (Acções de crédito não especificadas)](artigo-0086.md)
 
 ### Capítulo VIII — Disposições gerais e transitórias
 
@@ -227,3 +253,5 @@
 [Artigo 92.º — (Regime transitório)](artigo-0092.md)
 
 [Artigo 93.º — (Resolução de dúvidas)](artigo-0093.md)
+
+[Assinatura](assinatura.md)
