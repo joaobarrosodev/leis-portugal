@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Caria, município de Belmonte, com uma área de 1630 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Caria, município de Belmonte, com a área de 1615,3125 ha.
+
+> Alterado pelo/a [Portaria n.º 912/97](https://diariodarepublica.pt/dr/detalhe/portaria/912-1997-650101), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 912/97](https://diariodarepublica.pt/dr/detalhe/portaria/912-1997-650101), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, ao Clube de Caça e Pesca de Caria (registo na Direcção-Geral das Florestas n.º 2.301.88), com sede em Caria, Belmonte, a zona de caça associativa de Caria (processo n.º 965 da Direcção-Geral das Florestas).
 
