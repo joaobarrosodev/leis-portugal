@@ -12,11 +12,19 @@ Artigo 1.º - 1 - De harmonia com o disposto no artigo 8.º do [Decreto-Lei n.º
 
 a) Capital inter-regional - contravalor em escudos 47167 dólares dos EUA;
 
-b) Fundo para Operações Especiais - contravalor em escudos 210790 dólares dos EUA.
+b) Fundo para Operações Especiais - 210790 dólares dos Estados Unidos da América.
+
+> Alterado pelo/a [Decreto-Lei n.º 259/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1985-183431), publicado em 1985-07-15.
 
 2 - As promissórias referidas no n.º 1 deste artigo deverão ser emitidas com data de 31 de Outubro de 1984.
 
-Art. 2.º O serviço da emissão ficará a cargo da Junta do Crédito Público e as promissórias serão entregues ao Banco de Portugal, na sua qualidade de depositário dos haveres em escudos do Banco Interamericano de Desenvolvimento, conforme está previsto no artigo 4.º do [Decreto-Lei n.º 40-A/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1980-218926), de 14 de Março, e na secção 4 do artigo XIV do Convénio Constitutivo deste Banco.
+Art. 2.º - 1 - O serviço da emissão das promissórias referidas no artigo anterior ficará a cargo da junta do Crédito Público.
+
+2 - As promissórias referidas na alínea a) do n.º 1 do artigo anterior serão entregues ao Banco de Portugal, na sua qualidade de depositário dos haveres em escudos do Banco Interamericano de Desenvolvimento, conforme previsto no artigo 4.º do [Decreto-Lei n.º 40-A/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1980-218926), de 14 de Março, e na secção 4 do artigo XIV do Convénio Constitutivo deste Banco.
+
+3 - As promissórias referidas na alínea b) do n.º 1 do artigo anterior serão entregues ao Banco Interamericano de Desenvolvimento.
+
+> Alterado pelo/a [Decreto-Lei n.º 259/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1985-183431), publicado em 1985-07-15.
 
 Art. 3.º das promissórias mencionadas no artigo 1.º deste diploma constarão os seguintes elementos:
 
