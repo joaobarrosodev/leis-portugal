@@ -4,9 +4,13 @@ Ao abrigo do disposto no n.º 1 do artigo 1.º do [Decreto-Lei n.º 75-Q/77](htt
 
 Manda o Governo da República Portuguesa, pelo Secretário de Estado do Comércio Interno, aprovar o seguinte:
 
-1.º Ficam sujeitas ao regime de preços declarados, a que se refere o artigo 3.º do [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro, as leveduras destinadas ao fabrico do pão e dos produtos afins incluídas no desdobramento da classificação das actividades económicas (CAE, revisão de 1973) 3121.4.0, independentemente do volume de facturação das empresas produtoras ou importadoras.
+1.º - (Revogado.)
 
-2.º Ficam sujeitos ao regime de preços declarados, a que se refere o artigo 3.º do [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro, os aditivos destinados ao fabrico do pão e dos produtos afins, incluídos no desdobramento da classificação das actividades económicas (CAE, revisão de 1973) 3121.9.9, produzidos ou importados por empresas cuja facturação bruta total correspondente a vendas no mercado interno, no ano anterior, tenha sido superior a 250000 contos, e cuja facturação nos produtos incluídos naquele desdobramento CAE tenha sido superior a 80000 contos.
+> Alterado pelo/a [Portaria n.º 95/89](https://diariodarepublica.pt/dr/detalhe/portaria/95-1989-611675), publicado em 1989-02-04.
+
+2.º - (Revogado.)
+
+> Revogado pelo/a [Portaria n.º 51/89](https://diariodarepublica.pt/dr/detalhe/portaria/51-1989-610922), publicado em 1989-01-26, com efeitos a partir de 1989-01-27.
 
 3.º Este diploma entra em vigor no dia seguinte ao da sua publicação.
 
