@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-02-11 | Decreto Regulamentar n.º 4/78 |
+| 1979-05-23 | Decreto Regulamentar n.º 26/79 |

@@ -50,18 +50,20 @@ Acolhimento;
 
 i) Desempenhar outras funções que, no âmbito do Serviço e de acordo com as suas qualificações, lhe forem atribuídas.
 
-3 - Ao assistente graduado de operações aeroportuárias compete o desempenho das funções inerentes ao contrôle e segurança na área de movimento, designadamente:
+3 - Ao assistente graduado de operações aeroportuárias compete o desempenho de funções inerentes à segurança na área de movimento, designadamente:
 
-a) Controlar as manobras das aeronaves no solo, incluindo as operações de estacionamento nas áreas de tráfego e manutenção;
+a) Auxiliar, em coordenação com os órgãos de contrôle do tráfego aéreo apropriados, as manobras das aeronaves no solo, incluindo as operações de estacionamento nos parques;
 
-b) Controlar e disciplinar, na área de movimento, toda a movimentação de pessoas, veículos e equipamento;
+b) Disciplinar e fiscalizar toda a movimentação de pessoas e equipamentos na área de movimento;
 
-c) Inspeccionar a área de movimento e estabelecer nesta a necessária vigilância, de forma a assegurar os padrões e normas de segurança recomendados pela OACI e homologados ou estabelecidos pela DGAC;
+c) Inspeccionar a área de movimento e estabelecer a necessária vigilância para, em colaboração com os órgãos apropriados de contrôle do tráfego aéreo, assegurar o cumprimento dos padrões e normas de segurança estabelecidos pela OACI e homologados pela DGAC;
 
-d) Cooperar, no âmbito das suas atribuições, com o serviço de socorros e serviços e entidades afectos ao sistema de segurança da aviação civil;
+d) Cooperar, no âmbito das suas atribuições, e entidades afectos ao sistema de segurança da aviação civil;
 
-e) Controlar e, eventualmente, promover ou executar, no todo ou em parte e de acordo com as suas qualificações, as operações de assistência às aeronaves;
+e) Controlar e, eventualmente, promover ou executar, no todo ou em parte e de acordo com as suas qualificações, as operações de assistência às aeronaves no solo;
 
 f) Desempenhar outras funções que, no âmbito do serviço e de acordo com as suas qualificações, lhe forem atribuídas.
 
 4 - Ao assistente de operações aeroportuárias compete, quando integrado na actividade operacional do serviço, coadjuvar o restante pessoal assistente nas actividades do respectivo serviço, desempenhando as tarefas que lhe forem cometidas.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 26/79](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/26-1979-382780), publicado em 1979-05-23.
