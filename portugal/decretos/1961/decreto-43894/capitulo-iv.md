@@ -14,13 +14,23 @@ Art. 28.º A classificação das povoações é feita sobre processo organizado 
 
 2.º A planta ou o esboço referidos nos §§ 1.º e 2.º do artigo 33.º;
 
-3.º Pareceres dos serviços competentes sobre as condições económicas e sociais da povoação e sobre as obras já realizadas ou a realizar para a sua conveniente urbanização;
+3.º Pareceres dos serviços competentes sobre as condições económicas e sociais da povoação e sobre as obras já realizadas ou a realizar para a sua conveniente urbanização, sendo sempre obrigatória a audição da Repartição de Urbanismo da Direcção dos Serviços de Obras Públicas e Transportes.
+
+> Alterado pelo/a [Decreto n.º 47167](https://diariodarepublica.pt/dr/detalhe/decreto/47167-1966-469428), publicado em 1966-08-26.
 
 4.º A autorização do Ministro do Ultramar, quando necessária.
 
-§ 1.º Quando as povoações abranjam, no todo ou em parte, terrenos sobre os quais tenham jurisdição os serviços de marinha, os de portos, caminhos de ferro e transportes ou os de aeronáutica, devem ser pedidos os pareceres destes.
+§ 1.º Quando as povoações abranjam, no todo ou em parte, terrenos sobre os quais tenham jurisdição os serviços de marinha, os dos portos, caminhos de ferro e transportes ou os de aeronáutica, devem ser pedidos pareceres destes e em quaisquer casos o dos serviços de obras públicas e transportes.
+
+> Alterado pelo/a [Decreto n.º 47167](https://diariodarepublica.pt/dr/detalhe/decreto/47167-1966-469428), publicado em 1966-08-26.
 
 § 2.º As plantas ou esboços aprovados para povoações classificadas, bem como quaisquer modificações que posteriormente lhes sejam introduzidas, estarão patentes ao público na sede dos serviços de agrimensura, bem como nas suas repartições distritais e nas secretarias dos postos e concelhos ou circunscrições administrativos em cuja área fique situada a povoação, publicando-se no Boletim Oficial aviso deste facto.
+
+§ 3.º No caso de os serviços de obras públicas e transportes reconhecerem a necessidade de prévia elaboração de plantas de divisão em talhões ou esboços para demarcação referidos no n.º 2.º, serão esses elementos preparados por aqueles serviços com base nas plantas ou esboços topográficos a fornecer pelos serviços geográficos e cadastrais.
+
+§ 4.º Os elementos para demarcação referidos no parágrafo anterior são exigíveis sempre que as povoações sejam pelo menos sedes de administração de circunscrição ou concelho ou outras que, não o sendo, apresentem iniciativas ou ocupação merecedoras de atenção especial em matéria urbanística.
+
+> Aditado pelo/a [Decreto n.º 47167](https://diariodarepublica.pt/dr/detalhe/decreto/47167-1966-469428), publicado em 1966-08-26.
 
 Art. 29.º As áreas e limites das povoações classificadas e as dos seus subúrbios serão fixadas em cada província, segundo a importância daquelas.
 

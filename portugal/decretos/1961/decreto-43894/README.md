@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-09-06 | Decreto n.º 43894 |
+| 1966-08-26 | Decreto n.º 47167 |
