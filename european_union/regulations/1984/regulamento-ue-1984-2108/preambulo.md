@@ -1,17 +1,9 @@
-**Regulamento (CEE) nº 2108/84 da Comissão, de 23 de Julho de 1984, que prevê regras pormenorizadas para a determinação da malhagem das redes de pesca** *Jornal Oficial nº L 194 de 24/07/1984 p. 0022 - 0023 Edição especial finlandesa: Capítulo 4 Fascículo 2 p. 0019 Edição especial espanhola: Capítulo 04 Fascículo 3 p. 0060 Edição especial sueca: Capítulo 4 Fascículo 2 p. 0019 Edição especial portuguesa: Capítulo 04 Fascículo 3 p. 0060*
+> 1984R2108 — PT — 14.02.2003 — 002.001
 
-REGULAMENTO (CEE) No 2108/84 DA COMISSÃO de 23 de Julho de 1984 que prevê regras pormenorizadas para a determinação da malhagem das redes de pesca
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31984R2108) [REGULAMENTO (CEE) N.º 2108/84 DA COMISSÃO](http://publications.europa.eu/resource/celex/31984R2108) [de 23 de Julho de 1984](http://publications.europa.eu/resource/celex/31984R2108) [que prevê regras pormenorizadas para a determinação da malhagem das redes de pesca](http://publications.europa.eu/resource/celex/31984R2108) (JO L 194, 24.7.1984, p.22)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) no 171/83 do Conselho, de 25 de Janeiro de 1983, que prevê certas medidas técnicas de conservação dos recursos da pesca (1), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 1637/84 (2) e, nomeadamente, o seu artigo 6o,
-
-Considerando que é necessário, para assegurar o respeito das medidas técnicas de conservação dos recursos de pesca, prever regras pormenorizadas para a determinação da malhagem;
-
-Considerando que é necessário para esse efeito definir os tipos de bitolas, o seu método de utilização, a escolha das malhas a meda, a técnica de medida de una malha, e o método de cálculo da malhagem, bem como descrever o desenrola do procedimento de controlo;
-
-Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão dos Recursos da Pesca,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 129/2003 da Comissão de 24 de Janeiro de 2003](http://publications.europa.eu/resource/celex/32003R0129) — L 22 — 5 — 25.1.2003

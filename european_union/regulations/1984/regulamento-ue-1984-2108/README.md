@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-07-24 | Regulamento (CEE) nº 2108/84 da Comissão, de 23 de Julho de 1984 |
+| 2003-02-14 | leis-portugal (ato por identificar) |
