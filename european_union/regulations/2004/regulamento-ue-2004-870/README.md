@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-30 | Regulamento (CE) n.° 870/2004 do Conselho, de 24 de Abril de 2004 |
+| 2004-05-07 | leis-portugal (ato por identificar) |

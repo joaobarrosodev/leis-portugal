@@ -1,0 +1,9 @@
+### 2. ACÇÕES E DOMÍNIOS EXCLUÍDOS
+
+Estão especificamente excluídas de qualquer participação financeira por parte da Comunidade, no âmbito do presente programa, as seguintes acções: estudos teóricos, estudos para verificação de hipóteses, estudos destinados ao desenvolvimento de técnicas ou instrumentos, trabalhos que envolvam técnicas não ensaiadas ou sistemas «modelo», e todas as outras actividades de investigação. Tais acções são elegíveis no âmbito dos programas-quadro comunitários de investigação e desenvolvimento tecnológico. A adaptação de métodos existentes aos objectivos de uma actividade no âmbito do regulamento pode, no entanto, ser considerada elegível para apoio a título do programa comunitário.
+
+Não podem ser apoiadas acções elegíveis para apoio a título do programa-quadro de acções da Comunidade Europeia em matéria de investigação, desenvolvimento tecnológico e demonstração.
+
+O apoio concedido no âmbito do presente programa não pode dizer respeito a compromissos já existentes nos Estados-Membros e/ou que, nos termos do artigo 14.º do Regulamento (CE) n.º 445/2002, sejam elegíveis no âmbito do capítulo VI do título II do Regulamento (CE) n.º 1257/1999. Devem, no entanto, ser encorajadas as acções conducentes a uma sinergia entre o Regulamento (CE) n.º 1257/1999 e o presente programa.
+
+As acções que envolvam animais inferiores, plantas inferiores e microrganismos, incluindo os fungos, só serão elegíveis na medida em que os mesmos sejam criados ou cultivados em terra e sejam, ou possam ser, úteis para a agricultura, incluindo os que estejam aptos a ser utilizados como meios de luta biológica, na sua acepção mais ampla. Serão abertas excepções nos casos específicos de relações directas e definidas entre genes de parasitas ou simbiontes e genes dos respectivos hospedeiros, em que ambos os organismos devam ser conservados. A recolha e a aquisição de material ficam subordinadas às prioridades acima referidas.
