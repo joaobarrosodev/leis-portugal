@@ -120,7 +120,9 @@ d) Instrutor mais idoso.
 
 29.º A morte de qualquer sócio de entidade colectiva ocorrida entre a data da apresentação da proposta e a da autorga do alvará não prejudica os direitos do concorrente, designadamente no que se refere à aplicação dos critérios de preferência previstos no presente diploma.
 
-30.º O prazo de cento e vinte dias referido no n.º 23.º da presente portaria poderá ser prorrogado uma única vez e por tempo não superior ao prazo inicial, mediante requerimento justificativo.
+30.º O prazo referido no n.º 23.º pode ser prorrogado, por idênticos períodos, nos casos em que a Direcção-Geral de Viação entender que houve razões justificativas do não cumprimento do disposto naquele número.
+
+> Alterado pelo/a [Portaria n.º 125/79](https://diariodarepublica.pt/dr/detalhe/portaria/125-1979-383427), publicado em 1979-03-20.
 
 31.º O decurso dos prazos sem que tenham sido cumpridas as formalidades referidas no n.º 23.º do presente diploma equivale à desistência, com perda das cauções a favor do Estado.
 
