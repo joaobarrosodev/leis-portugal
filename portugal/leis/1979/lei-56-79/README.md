@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1979-09-15 | Lei n.º 56/79 |
 | 1982-07-04 | Acórdão n.º 39/84 e mais 1 ato |
+| 1993-10-20 | Decreto-Lei n.º 361/93 |

@@ -46,6 +46,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
+
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
@@ -62,9 +64,13 @@
 
 #### Secção I
 
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
+
 [Artigo 24.º](artigo-0024.md)
 
 #### Secção II
+
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
 
 [Artigo 25.º](artigo-0025.md)
 
@@ -83,6 +89,8 @@
 [Artigo 31.º](artigo-0031.md)
 
 #### Secção IV
+
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
 
 [Artigo 32.º](artigo-0032.md)
 
@@ -106,11 +114,15 @@
 
 ### Capítulo IV — Dos serviços prestadores dos cuidados de saúde
 
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
+
 [Artigo 42.º](artigo-0042.md)
 
 [Artigo 43.º](artigo-0043.md)
 
 ## Título V — Do estatuto do pessoal
+
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
 
 [Artigo 44.º](artigo-0044.md)
 
@@ -126,11 +138,15 @@
 
 ## Título VI — Do financiamento
 
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
+
 [Artigo 50.º](artigo-0050.md)
 
 [Artigo 51.º](artigo-0051.md)
 
 ## Título VII — Da articulação com o sector privado
+
+> Reposto em Vigor pelo/a [Acórdão n.º 39/84 - Diário da República n.º 104/1984, Série I de 1984-05-05](https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993), em vigor a partir de 1982-07-04
 
 [Artigo 52.º](artigo-0052.md)
 
