@@ -9,3 +9,7 @@
 4 - Os membros do CREFP, com excepção dos previstos na alínea cc) do n.º 1 do artigo 4.º deste diploma, poderão ser substituídos, nas suas faltas ou impedimentos, por quem as respectivas entidades ou organizações designarem, devendo, para o efeito, ser dado conhecimento prévio ao presidente do CREFP.
 
 5 - As substituições dos membros referidos na citada alínea cc) do n.º 1 do artigo 4.º só ocorrerão quando se verificar a sua impossibilidade de exercício definitivo ou temporário, desde que superior a seis meses.
+
+6 - Nos casos em que esteja presente o membro do Governo Regional a quem competir a tutela da educação e formação profissional, competir-lhe-á presidir ao plenário do CREFP.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 20/2002/M - Diário da República n.º 265/2002, Série I-A de 2002-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-449375), em vigor a partir de 2002-11-17
