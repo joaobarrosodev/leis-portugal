@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-26 | Regulamento (CE) n° 1260/1999 do Conselho de 21 de Junho de 1999 |
+| 2005-02-22 | REGULAMENTO (CE) N. o 1447/2001 e mais 3 atos |
