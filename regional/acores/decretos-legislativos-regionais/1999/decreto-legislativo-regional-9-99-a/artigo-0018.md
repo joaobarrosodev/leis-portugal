@@ -18,6 +18,10 @@ c) Alimentar os animais;
 
 d) A presença de mergulhadores com escafandro autónomo ou semiautónomo, assim como a utilização de veículos motorizados de deslocação subaquática, na área de aproximação dos cetáceos;
 
-e) Poluir o mar com resíduos sólidos ou líquidos.
+e) Poluir o mar com resíduos sólidos ou líquidos;
+
+f) Utilizar o sonar, inclusive fora da área de aproximação.
 
 4 - A observação nocturna é proibida, excepto para fins científicos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 10/2003/A - Diário da República n.º 69/2003, Série I-A de 2003-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2003-217369), em vigor a partir de 2003-03-27

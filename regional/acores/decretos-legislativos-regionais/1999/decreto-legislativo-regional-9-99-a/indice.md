@@ -68,7 +68,7 @@
 
 [Artigo 29.º — Receitas](artigo-0029.md)
 
-[Artigo 30.º — Arresto preventivo](artigo-0030.md)
+[Artigo 30.º — Apreensão de embarcações e aeronaves](artigo-0030.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
@@ -78,11 +78,13 @@
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista de espécies de cetáceos dos Açores](anexo-i/anexo.md)
 
 [Anexo II — Ficha de registo das observações](anexo-ii/anexo.md)
 
-[Anexo III — Princípios relativos à observação de cetáceos por uma embarcação](anexo-ii-2/anexo.md)
+[Anexo II — Princípios relativos à observação de cetáceos por uma embarcação](anexo-ii-2/anexo.md)
 
 [Anexo IV — Observação de cetáceos por aeronaves](anexo-iv/anexo.md)
 

@@ -8,10 +8,12 @@ b) Oferecer aos turistas informação significativa sobre as espécies de cetác
 
 c) Afixar o título da respectiva licença, em local bem visível, no centro de recepção e informação dos clientes;
 
-d) Fornecer à DRT, até ao fim de cada ano civil, a estatística da clientela da empresa durante o ano em causa, organizada por mês e nacionalidade, bem como as fichas de registo das observações de cetáceos, cujo modelo consta do anexo II;
+d) Fornecer à DRT, até ao fim de cada ano civil, a estatística da clientela da empresa durante o ano em causa, organizada por mês e nacionalidade;
 
 e) Sempre que solicitado pela DRT, com 15 dias de antecedência, autorizar o embarque gratuito nas suas plataformas de observadores científicos, em número não superior a três por ano;
 
 f) Colaborar com as autoridades fiscalizadoras da actividade, nomeadamente facultando o seu livre acesso às suas instalações e equipamentos e o embarque gratuito nas suas plataformas de observação, bem como toda a documentação e informação solicitadas.
 
 2 - As informações previstas na alínea d) do número anterior têm carácter confidencial e serão utilizadas exclusivamente para fins estatísticos ou de investigação científica.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 10/2003/A - Diário da República n.º 69/2003, Série I-A de 2003-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2003-217369), em vigor a partir de 2003-03-27
