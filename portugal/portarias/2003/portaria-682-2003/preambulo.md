@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Nelas:
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, ao Clube de Caça e Pesca de Nelas com o número de pessoa colectiva 501899588 e sede no Apartado 117, 3502-062 Nelas, a zona de caça associativa de Nelas (processo n.º 3365-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Carvalhal Redondo, Nelas, Santar, Senhorim e Vilar Seco, município de Nelas, com uma área de 3929,7320 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois iguais períodos, ao Clube de Caça e Pesca de Nelas, com o número de pessoa colectiva 501899588, com sede no Apartado 117, 3502-062 Nelas, a zona de caça associativa de Nelas (processo n.º 3365-DGF), englobando os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Carvalhal, Redondo, Nelas, Santar, Senhorim, Vilar Seco, Canas de Senhorim e Moreira, município de Nelas, com a área de 3929,7320 ha.
+
+> Alterado pelo/a [Portaria n.º 220/2004](https://diariodarepublica.pt/dr/detalhe/portaria/220-2004-551669), publicado em 2004-03-03.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
