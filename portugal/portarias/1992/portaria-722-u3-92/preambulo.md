@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Almargem do Bispo, município de Sintra, com uma área de 722,9350 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Almargem do Bispo, município de Sintra, com a área de 480,7120 ha.
+
+> Alterado pelo/a [Portaria n.º 1145/97](https://diariodarepublica.pt/dr/detalhe/portaria/1145-1997-687787), publicado em 1997-11-10.
+
+1.º-A - Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1145/97](https://diariodarepublica.pt/dr/detalhe/portaria/1145-1997-687787), publicado em 1997-11-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caçadores Os Bem Entendidos de Albogas (registo na Direcção-Geral das Florestas n.º 3.1031.91), com sede na Rua de Leonel Bento, 10, Albogas, Almargem do Bispo, a zona de caça associativa de Covas de Ferro e Albogas (processo n.º 1078 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 7 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00810081.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/260b00/61366136.pdf)
