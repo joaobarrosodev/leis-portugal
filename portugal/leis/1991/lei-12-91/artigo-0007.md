@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Bilhete de identidade de estrangeiros
 
-Os cidadãos estrangeiros, de nacionalidade desconhecida, ou apátridas, não podem requerer bilhete de identidade se residirem há menos de seis meses em território português, salvo se, por força do artigo 3.º ou de lei especial, for obrigatória a sua posse.
+(Revogado.)
+
+> Revogado pelo/a Artigo 162.º do/a [Decreto-Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2001-239249), publicado em 2001-01-10.
