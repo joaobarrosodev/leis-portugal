@@ -69,3 +69,5 @@
 [Artigo 24.º — Extinção das servidões](artigo-0024.md)
 
 [Artigo 25.º — Legislação subsidiária](artigo-0025.md)
+
+[Assinatura](assinatura.md)
