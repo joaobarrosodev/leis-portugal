@@ -1,4 +1,6 @@
-Segundo comunicação do Ministério da Agricultura, Pescas e Alimentação, a [Portaria n.º 108/90](https://diariodarepublica.pt/dr/detalhe/portaria/108-1990-334639), publicada no Diário da República, 1.ª série, n.º 249, de 27 de Outubro de 1990, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com as seguintes inexactidões, que assim se rectificam:
+Segundo comunicação do Ministério da Agricultura, Pescas e Alimentação, a [Portaria n.º 1086/90](https://diariodarepublica.pt/dr/detalhe/portaria/1086-1990-565790), publicada no Diário da República, 1.ª série, n.º 249, de 27 de Outubro de 1990, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com as seguintes inexactidões, que assim se rectificam:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 28-T/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-t-1991-292497), publicado em 1991-02-28.
 
 No artigo 20.º, n.º 2, alínea a), onde se lê «Para o exame da alínea a), na EPP» deve ler-se «Para o exame da alínea a) do n.º 1, na EPP».
 
