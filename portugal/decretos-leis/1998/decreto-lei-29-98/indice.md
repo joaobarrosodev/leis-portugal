@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -52,7 +54,7 @@
 
 #### Secção I — Tabela aplicável
 
-[Artigo 9.º — Taxa de justiça nos tribunais tributários de 1.ª instância e nas repartições de finanças](anexo-2/artigo-0009.md)
+[Artigo 9.º — Taxa de justiça nos tribunais tributários de 1.ª Instância e nas repartições de finanças](anexo-2/artigo-0009.md)
 
 [Artigo 10.º — Taxa de justiça nos recursos](anexo-2/artigo-0010.md)
 
