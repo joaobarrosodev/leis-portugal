@@ -49,3 +49,5 @@
 [Artigo 19.º — Extinção](artigo-0019.md)
 
 [Artigo 20.º — Produção de efeitos](artigo-0020.md)
+
+[Assinatura](assinatura.md)
