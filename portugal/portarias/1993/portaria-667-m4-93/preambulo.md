@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Barreira, município de Meda, com uma área de 1790 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Barreira, município de Meda, com a área de 1789,0472 ha.
+
+> Alterado pelo/a [Portaria n.º 1028/98](https://diariodarepublica.pt/dr/detalhe/portaria/1028-1998-219361), publicado em 1998-12-15.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca da Barreira (registo no Instituto Florestal n.º 2.1211.92), com sede em Barreira, Meda, a zona de caça associativa da Barreira (processo n.º 1338 do Instituto Florestal).
 
