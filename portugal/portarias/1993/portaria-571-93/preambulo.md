@@ -48,7 +48,9 @@ d) Elaborar normas de higiene e segurança, bem como de correcta utilização da
 
 e) Elaborar planos anuais e plurianuais de resposta às necessidades em matéria de equipamentos educativos e definir programas para a sua concretização;
 
-f) Proceder a estudos relativos a mobiliário e outro equipamento, tendo em vista a evolução tecnológica e os conceitos de saúde e segurança;
+f) Proceder a estudos relativos a mobiliário escolar e outro equipamento necessário ao funcionamento das escolas, tendo em vista a sua adequação ergonómica e funcional, as suas condições de segurança e a evolução tecnológica, e promover concursos de qualificação de equipamento e outras acções conducentes à racionalização global dos processos levados a efeito pelas direcções regionais de educação e por outros organismos para apetrechamento de escolas;
+
+> Alterado pelo/a [Portaria n.º 55/94](https://diariodarepublica.pt/dr/detalhe/portaria/55-1994-512397), publicado em 1994-01-21.
 
 g) Criar e manter actualizado um serviço de informação de crédito empresarial, de empreiteiros e fornecedores, em colaboração com as direcções regionais de educação;
 
