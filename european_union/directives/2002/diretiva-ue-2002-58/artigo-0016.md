@@ -1,0 +1,5 @@
+###### Artigo 16.º — Disposições transitórias
+
+1. O disposto no artigo 12.o não é aplicável às edições de listas já elaboradas ou colocadas no mercado, em formato impresso ou electrónico off-line, antes da entrada em vigor das disposições nacionais adoptadas nos termos da presente directiva.
+
+2. No caso de os dados pessoais dos assinantes de serviços públicos fixos ou móveis de telefonia vocal terem sido incluídos numa lista pública de assinantes, em conformidade com o disposto na Directiva 95/46/CE e no artigo 11.o da Directiva 97/66/CE, antes da entrada em vigor das disposições nacionais adoptadas nos termos da presente directiva, os dados pessoais desses assinantes podem manter-se nessa lista pública nas suas versões impressa ou electrónica, incluindo versões com funções de pesquisa inversa, a menos que os assinantes se pronunciem em contrário depois de terem recebido informação completa sobre as finalidades e as opções, em conformidade com o disposto no artigo 12.o da presente directiva.

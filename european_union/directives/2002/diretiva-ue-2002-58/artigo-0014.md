@@ -1,0 +1,7 @@
+###### Artigo 14.º — Características técnicas e normalização
+
+1. Na execução do disposto na presente directiva, os Estados-Membros garantirão, sem prejuízo do disposto nos n.os 2 e 3, que não sejam impostos requisitos obrigatórios sobre características técnicas específicas dos equipamentos terminais ou de outros equipamentos de comunicações electrónicas que possam impedir a colocação no mercado e a livre circulação desses equipamentos nos Estados-Membros e entre estes.
+
+2. Nos casos em que a execução das disposições da presente directiva só possa ser feita através da exigência de características técnicas específicas em redes de comunicações electrónicas, os Estados-Membros informarão a Comissão nos termos do procedimento previsto na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação(9).
+
+3. Caso seja necessário, poderão ser adoptadas medidas para garantir que o equipamento terminal seja construído de uma forma compatível com o direito de os utilizadores protegerem e controlarem a utilização dos seus dados pessoais, em conformidade com o disposto na Directiva 1999/5/CE e na Decisão 87/95/CEE do Conselho, de 22 de Dezembro de 1986, relativa à normalização no domínio das tecnologias da informação e das telecomunicações(10).
