@@ -70,7 +70,9 @@
 
 [Artigo 22.º — Disposição complementar sobre contra-ordenações fiscais](anexo/artigo-0022.md)
 
-## Parte II — Das infracções fiscais em especial
+## Parte II — Das infracções fiscais em especial e das infracções contra a segurança social
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
 
 ### Capítulo I — Dos crimes fiscais
 
@@ -84,7 +86,21 @@
 
 [Artigo 27.º — Violação de segredo fiscal](anexo/artigo-0027.md)
 
-### Capítulo II — Das contra-ordenações fiscais
+### Capítulo II — Dos crimes contra a segurança social
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
+
+[Artigo 27.º-A — Fraude à segurança social](anexo/artigo-0027-a.md)
+
+[Artigo 27.º-B — Abuso de confiança em relação à segurança social](anexo/artigo-0027-b.md)
+
+[Artigo 27.º-C — Frustração de créditos da segurança social](anexo/artigo-0027-c.md)
+
+[Artigo 27.º-D — Violação de sigilo sobre a situação contributiva](anexo/artigo-0027-d.md)
+
+[Artigo 27.º-E — Arquivamento do processo e isenção da pena](anexo/artigo-0027-e.md)
+
+### Capítulo III — Das contra-ordenações fiscais
 
 [Artigo 28.º — Recusa de entrega, exibição ou apresentação de escrita e de documentos fiscalmente relevantes](anexo/artigo-0028.md)
 
@@ -114,7 +130,9 @@
 
 ## Parte III — Do processo
 
-### Capítulo I — Processo penal fiscal
+### Capítulo I — Processo penal fiscal e de segurança social
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
 
 [Artigo 41.º — Direito aplicável](anexo/artigo-0041.md)
 
@@ -137,6 +155,8 @@
 [Artigo 50.º — Suspensão do processo penal fiscal](anexo/artigo-0050.md)
 
 [Artigo 51.º — Caso julgado das sentenças de impugnação e de oposição](anexo/artigo-0051.md)
+
+[Artigo 51.º-A — Competência no âmbito do processo penal de segurança social](anexo/artigo-0051-a.md)
 
 ### Capítulo II — Processo das contra-ordenações fiscais
 
