@@ -1,0 +1,3 @@
+###### Artigo 13.º
+
+Sem prejuízo do disposto no artigo 16.º do [Decreto n.º 43895](https://diariodarepublica.pt/dr/detalhe/decreto/43895-1961-180994), de 6 de Setembro de 1961, a remodelação das missões e brigadas exija orientação técnica é assegurada por entidades privadas carece de acordo prévio com as referidas entidades, sem exceder os prazos dos respectivos contratos, e em caso algum o fim de 1964. A remodelação das brigadas existentes e colocadas na situação prevista no artigo 70.º do [Decreto-Lei n.º 41169](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41169-1957-149817), de 29 de Junho de 1957, e sua integração nos serviços provinciais serão reguladas por portaria ministerial, ouvido o Conselho Superior de Fomento Ultramarino.
