@@ -4,9 +4,11 @@ Manda o Governo, pelo Ministro do Mar, ao abrigo do disposto na alínea d) do ar
 
 1.º São aprovados os seguintes modelos de cartão de identificação anexos à presente portaria:
 
-Modelo 1 - para uso do pessoal dos gabinetes dos membros do Governo e dirigentes do Ministério com categoria equiparada a director-geral (anexo I);
+Modelo n.º 1 - para uso do pessoal dos gabinetes dos membros do Governo e dos dirigentes dos organismos e serviços do Ministério do Mar com categoria igual ou superior à de chefe de divisão ou legalmente equiparados (anexo I);
 
-Modelo 2 - para o restante pessoal dos organismos e serviços sob tutela do Ministério do Mar (anexo II).
+Modelo n.º 2 - para o restante pessoal dos referidos organismos e serviços (anexo II).
+
+> Alterado pelo/a [Portaria n.º 9/95](https://diariodarepublica.pt/dr/detalhe/portaria/9-1995-367810), publicado em 1995-01-05.
 
 2.º Os cartões serão de cor branca, com uma faixa diagonal com as cores verde e vermelha no canto superior esquerdo, contendo o modelo 1 a menção «livre trânsito», em letras maiúsculas de cor vermelha.
 

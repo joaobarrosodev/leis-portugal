@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-01-05 | Portaria n.º 9/93 |
+| 1995-01-10 | Portaria n.º 9/95 |
