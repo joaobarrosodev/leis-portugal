@@ -50,15 +50,19 @@ As unidades de crédito necessárias à obtenção do curso distribuem-se da seg
 
 a) Obrigatórias:
 
-I) Química Física ... 5
+Química Teórica ... 10
 
-II) Química Teórica ... 15
+> Alterado pelo/a [Portaria n.º 189/85](https://diariodarepublica.pt/dr/detalhe/portaria/189-1985-325536), publicado em 1985-04-06.
 
 b) Opcionais:
 
-Áreas I e II ... 5
+Química-Física ou Química Teórica ... 5
 
-Total ... 25
+> Alterado pelo/a [Portaria n.º 189/85](https://diariodarepublica.pt/dr/detalhe/portaria/189-1985-325536), publicado em 1985-04-06.
+
+Total ... 15
+
+> Alterado pelo/a [Portaria n.º 189/85](https://diariodarepublica.pt/dr/detalhe/portaria/189-1985-325536), publicado em 1985-04-06.
 
 7.º
 
