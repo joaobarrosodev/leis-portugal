@@ -1,11 +1,5 @@
-###### Artigo 53.º — (Direitos dos trabalhadores)
+###### Artigo 53.º — (Segurança no emprego)
 
-Todos os trabalhadores, sem distinção de idade, sexo, raça, nacionalidade, religião ou ideologia, têm direito:
+É garantida aos trabalhadores a segurança no emprego, sendo proibidos os despedimentos sem justa causa ou por motivos políticos ou ideológicos.
 
-a) À retribuição do trabalho, segundo a quantidade, natureza e qualidade, observando-se o princípio de que para trabalho igual salário igual, de forma a garantir uma existência condigna;
-
-b) À organização do trabalho em condições socialmente dignificantes, de forma a facultar a realização pessoal;
-
-c) À prestação do trabalho em condições de higiene e segurança;
-
-d) Ao repouso e aos lazeres, a um limite máximo da jornada de trabalho, ao descanso semanal e a férias periódicas pagas.
+> Alterado pelo/a Artigo 44.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,9 +1,9 @@
-###### Artigo 84.º — (Cooperativismo)
+###### Artigo 84.º — (Cooperativas e experiências de autogestão)
 
-1. O Estado deve fomentar a criação e a actividade de cooperativas, designadamente de produção, de comercialização e de consumo.
+1. O Estado estimula e apoia a criação e a actividade de cooperativas.
 
-2. Sem prejuízo do seu enquadramento no Plano, e desde que observados os princípios cooperativos, não haverá restrições à constituição de cooperativas, as quais podem livremente agrupar-se em uniões, federações e confederações.
+2. A lei definirá os benefícios fiscais e financeiros das cooperativas, bem como condições mais favoráveis à obtenção de crédito e auxílio técnico.
 
-3. A constituição e o funcionamento das cooperativas não dependem de qualquer autorização.
+3. São apoiadas pelo Estado as experiências viáveis de autogestão.
 
-4. A lei definirá os benefícios fiscais e financeiros das cooperativas, bem como condições mais favoráveis à obtenção de crédito e auxílio técnico.
+> Alterado pelo/a Artigo 71.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

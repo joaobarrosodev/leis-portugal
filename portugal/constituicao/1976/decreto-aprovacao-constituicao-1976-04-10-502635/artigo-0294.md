@@ -1,5 +1,5 @@
-###### Artigo 294.º — (Entrada em funcionamento do sistema dos órgãos de soberania)
+###### Artigo 294.º — (Estatutos das regiões autónomas)
 
-1. O sistema dos órgãos de soberania previsto na Constituição entra em funcionamento com a posse do Presidente da República eleito nos termos da Constituição.
+Os estatutos provisórios das regiões autónomas estarão em vigor até serem promulgados os estatutos definitivos, a elaborar nos termos da Constituição.
 
-2. Continuarão em vigor até à data referida no número anterior as leis constitucionais vigentes sobre a organização, a competência e o funcionamento dos órgãos de soberania posteriores a 25 de Abril de 1974.
+> Alterado pelo/a Artigo 229.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

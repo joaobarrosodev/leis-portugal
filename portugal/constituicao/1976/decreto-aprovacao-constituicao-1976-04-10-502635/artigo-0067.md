@@ -1,13 +1,19 @@
 ###### Artigo 67.º — (Família)
 
-O Estado reconhece a constituição da família e assegura a sua protecção, incumbindo-lhe, designadamente:
+1. A família, como elemento fundamental da sociedade, tem direito à protecção da sociedade e do Estado e à efectivação de todas as condições que permitam a realização pessoal dos seus membros.
+
+2. Incumbe, designadamente, ao Estado para protecção da família:
 
 a) Promover a independência social e económica dos agregados familiares;
 
-b) Desenvolver uma rede nacional de assistência materno-infantil e realizar uma política de terceira idade;
+b) Promover a criação de uma rede nacional de assistência materno-infantil, de uma rede nacional de creches e de infra-estruturas de apoio à família, bem como uma política de terceira idade;
 
 c) Cooperar com os país na educação dos filhos;
 
 d) Promover, pelos meios necessários, a divulgação dos métodos de planeamento familiar e organizar as estruturas jurídicas e técnicas que permitam o exercício de uma paternidade consciente;
 
-e) Regular os impostos e os benefícios sociais, de harmonia com os encargos familiares.
+e) Regular os impostos e os benefícios sociais, de harmonia com os encargos familiares;
+
+f) Definir, ouvidas as associações representativas das famílias, e executar uma política de família com carácter global e integrado.
+
+> Alterado pelo/a Artigo 56.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

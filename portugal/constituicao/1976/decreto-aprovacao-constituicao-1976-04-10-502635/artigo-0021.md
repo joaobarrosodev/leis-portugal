@@ -1,5 +1,5 @@
-###### Artigo 21.º — (Responsabilidade civil do Estado)
+###### Artigo 21.º — (Direito de resistência)
 
-1. O Estado e as demais entidades públicas são civilmente responsáveis, em forma solidária com os titulares dos seus órgãos, funcionários ou agentes, por acções ou omissões praticadas no exercício das suas funções e por causa desse exercício, de que resulte violação dos direitos, liberdades e garantias ou prejuízo para outrem.
+Todos têm o direito de resistir a qualquer ordem que ofenda os seus direitos, liberdades e garantias e de repelir pela força qualquer agressão, quando não seja possível recorrer à autoridade pública.
 
-2. Os cidadãos injustamente condenados têm direito, nas condições que a lei prescrever, à revisão da sentença e à indemnização pelos danos sofridos.
+> Alterado pelo/a Artigo 15.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

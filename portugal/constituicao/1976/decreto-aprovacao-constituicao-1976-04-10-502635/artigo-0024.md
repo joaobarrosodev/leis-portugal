@@ -1,7 +1,7 @@
-###### Artigo 24.º — (Provedor de Justiça)
+###### Artigo 24.º — (Direito à vida)
 
-1. Os cidadãos podem apresentar queixas por acções ou omissões dos poderes públicos ao Provedor de Justiça, que as apreciará sem poder decisório, dirigindo aos órgãos competentes as recomendações necessárias para prevenir e reparar injustiças.
+1. A vida humana é inviolával.
 
-2. A actividade do Provedor de Justiça é independente dos meios graciosos e contenciosos previstos na Constituição e nas leis.
+2. Em caso algum haverá pena de morte.
 
-3. O Provedor de Justiça é designado pela Assembleia da República.
+> Alterado pelo/a Artigo 20.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -11,3 +11,7 @@
 5. Os pais têm o direito e o dever de educação dos filhos.
 
 6. Os filhos não podem ser separados dos pais, salvo quando estes não cumpram os seus deveres fundamentais para com eles e sempre mediante decisão judicial.
+
+7. A adopção é regulada e protegida nos termos da lei.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

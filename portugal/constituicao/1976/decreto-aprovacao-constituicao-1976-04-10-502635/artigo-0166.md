@@ -1,11 +1,21 @@
-###### Artigo 166.º — (Competência em relação a outros órgãos)
+###### Artigo 166.º — (Competência quanto a outros órgãos)
 
-Compete à Assembleia da República, em relação a outros órgãos:
+Compete à Assembleia da República, relativamente a outros órgãos:
 
-a) Apreciar o programa do Governo;
+a) Testemunhar a tomada de posse do Presidente da República;
 
-b) Votar moções de confiança e de censura ao Governo;
+b) Dar assentimento à ausência do Presidente da República do território nacional;
 
-c) Pronunciar-se sobre a dissolução ou a suspensão dos órgãos das regiões autónomas;
+c) Promover o processo de acusação contra o Presidente da República por crimes praticados no exercício das suas funções e decidir sobre a suspensão de membros do Governo, no caso previsto no artigo 199.º;
 
-d) Designar o Provedor de Justiça, um dos membros da Comissão Constitucional e dois dos membros da comissão consultiva para os assuntos das regiões autónomas.
+d) Apreciar o programa do Governo;
+
+e) Votar moções de confiança e de censura ao Governo;
+
+f) Pronunciar-se sobre a dissolução dos órgãos das regiões autónomas;
+
+g) Eleger, segundo o sistema de representação proporcional, cinco membros do Conselho de Estado;
+
+h) Eleger, por maioria de dois terços dos Deputados presentes, desde que superior à maioria absoluta dos Deputados em efectividade de funções, dez juízes do Tribunal Constitucional, o Provedor de Justiça, o presidente do Conselho Nacional do Plano, sete vogais do Conselho Superior da Magistratura, onze membros do Conselho de Comunicação Social e os membros de outros órgãos constitucionais cuja designação seja cometida à Assembleia da República.
+
+> Alterado pelo/a Artigo 126.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

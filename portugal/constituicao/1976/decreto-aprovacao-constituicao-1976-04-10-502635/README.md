@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-04-10 | Decreto de Aprovação da Constituição |
+| 1982-10-30 | Lei Constitucional n.º 1/82 |

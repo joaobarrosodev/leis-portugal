@@ -1,5 +1,15 @@
-###### Artigo 275.º — (Isenção partidária)
+###### Artigo 275.º — (Forças Armadas)
 
-1. As Forças Armadas Portuguesas estão ao serviço do povo português, e não de qualquer partido ou organização, sendo rigorosamente apartidárias.
+1. Às Forças Armadas incumbe a defesa militar da República.
 
-2. Os elementos das Forças Armadas Portuguesas têm de observar os objectivos do povo português consignados na Constituição e não podem aproveitar-se da sua arma, posto ou função para impor, influenciar ou impedir a escolha de uma determinada via política democrática.
+2. As Forças Armadas compõem-se exclusivamente de cidadãos portugueses e a sua organização baseia-se no serviço militar obrigatório e é única para todo o território nacional.
+
+3. As Forças Armadas obedecem aos órgãos de soberania competentes, nos termos da Constituição e da lei.
+
+4. As Forças Armadas estão ao serviço do povo português, são rigorosamente apartidárias e os seus elementos não podem aproveitar-se da sua arma, do seu posto ou da sua função para qualquer intervenção política.
+
+5. As Forças Armadas podem colaborar, nos termos da lei, em tarefas relacionadas com a satisfação das necessidades básicas e a melhoria da qualidade de vida das populações.
+
+6. As leis que regulam os regimes do estado de sítio e do estado de emergência fixam as condições do emprego das Forças Armadas quando se verifiquem aquelas situações.
+
+> Alterado pelo/a Artigo 209.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -7,3 +7,5 @@ A Revolução restituiu aos Portugueses os direitos e liberdades fundamentais. N
 A Assembleia Constituinte afirma a decisão do povo português de defender a independência nacional, de garantir os direitos fundamentais dos cidadãos, de estabelecer os princípios basilares da democracia, de assegurar o primado do Estado de Direito democrático e de abrir caminho para uma sociedade socialista, no respeito da vontade do povo português, tendo em vista a construção de um país mais livre, mais justo e mais fraterno.
 
 A Assembleia Constituinte, reunida na sessão plenária de 2 de Abril de 1976, aprova e decreta a seguinte Constituição da República Portuguesa:
+
+> Alterado pelo/a Artigo 248.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

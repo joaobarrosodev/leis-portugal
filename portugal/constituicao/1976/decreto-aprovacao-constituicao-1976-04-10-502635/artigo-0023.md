@@ -1,9 +1,9 @@
-###### Artigo 23.º — (Extradição e expulsão)
+###### Artigo 23.º — (Provedor de Justiça)
 
-1. Não são admitidas a extradição e a expulsão de cidadãos portugueses do território nacional.
+1. Os cidadãos podem apresentar queixas por acções ou omissões dos poderes públicos ao Provedor de Justiça, que as apreciará sem poder decisório, dirigindo aos órgãos competentes as recomendações necessárias para prevenir e reparar injustiças.
 
-2. Não é admitida a extradição por motivos políticos.
+2. A actividade do Provedor de Justiça é independente dos meios graciosos e contenciosos previstos na Constituição e nas leis.
 
-3. Não há extradição por crimes a que corresponda pena de morte segundo o direito do Estado requisitante.
+3. O Provedor de Justiça é designado pela Assembleia da República.
 
-4. A extradição e a expulsão só podem ser decididas por autoridade judicial.
+> Alterado pelo/a Artigo 18.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,5 +1,7 @@
-###### Artigo 25.º — (Direito à vida)
+###### Artigo 25.º — (Direito à integridade pessoal)
 
-1. A vida humana é inviolával.
+1. A integridade moral e física dos cidadãos é inviolável.
 
-2. Em caso algum haverá pena de morte.
+2. Ninguém pode ser submetido a tortura, nem a tratos ou penas cruéis, degradantes ou desumanos.
+
+> Alterado pelo/a Artigo 20.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,5 +1,5 @@
 ###### Artigo 292.º — (Direito constitucional anterior)
 
-1. As disposições da Constituição de 1933, revogada pela Revolução de 25 de Abril de 1974, que foram ressalvadas pela Lei n.º 3/74, de 14 de Maio, caducam com a entrada em vigor da Constituição.
+As leis constitucionais posteriores a 25 de Abril de 1974 não ressalvadas neste capítulo são consideradas leis ordinárias, sem prejuízo do disposto no artigo 293.º
 
-2. As leis constitucionais posteriores a 25 de Abril de 1974 não referidas no artigo 294.º, nem ressalvadas neste capítulo, passam a ser consideradas leis ordinárias, sem prejuízo do disposto no artigo 293.º
+> Alterado pelo/a Artigo 226.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

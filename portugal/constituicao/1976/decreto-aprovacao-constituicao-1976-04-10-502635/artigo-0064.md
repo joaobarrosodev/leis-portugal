@@ -15,3 +15,7 @@ c) Orientar a sua acção para a socialização da medicina e dos sectores médi
 d) Disciplinar e controlar as formas empresariais e privadas da medicina, articulando-as com o serviço nacional de saúde;
 
 e) Disciplinar e controlar a produção, a comercialização e o uso dos produtos químicos, biológicos e farmacêuticos e outros meios de tratamento e diagnóstico.
+
+4. O serviço nacional de saúde tem gestão descentralizada e participada.
+
+> Alterado pelo/a Artigo 54.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

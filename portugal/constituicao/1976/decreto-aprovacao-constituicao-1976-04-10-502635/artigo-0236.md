@@ -1,17 +1,7 @@
-###### Artigo 236.º — (Comissão consultiva para as regiões autónomas)
+###### Artigo 236.º — (Dissolução dos órgãos regionais)
 
-1. Junto do Presidente da República funcionará uma comissão consultiva para os assuntos das regiões autónomas, com a seguinte competência:
+1. Os órgãos das regiões autónomas podem ser dissolvidos pelo Presidente da República, por prática de actos contrários à Constituição, ouvidos a Assembleia da República e o Conselho de Estado.
 
-a) Emitir parecer, a solicitação do Ministro da República, acerca da legalidade dos diplomas emanados dos órgãos regionais;
+2. Em caso de dissolução dos órgãos regionais, o governo da região é assegurado pelo Ministro da República.
 
-b) Emitir parecer, a solicitação dos presidentes das assembleias regionais, acerca da conformidade das leis, dos regulamentos e de outros actos dos órgãos de soberania com os direitos das regiões, consagrados nos estatutos;
-
-c) Emitir parecer sobre as demais questões cuja apreciação lhe seja solicitada pelo Presidente da República ou lhe seja atribuída pelos estatutos ou pelas leis gerais da República.
-
-2. Compõem a comissão:
-
-a) Um cidadão de reconhecido mérito, que presidirá, designado pelo Presidente da República;
-
-b) Quatro cidadãos de reconhecido mérito e comprovada competência em matéria jurídica, sendo designados dois pela Assembleia da República e um por cada assembleia regional.
-
-3. O julgamento das questões previstas nas alíneas a) e b) do n.º 1 compete ao tribunal de última instância designado por lei da República.
+> Alterado pelo/a Artigo 180.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

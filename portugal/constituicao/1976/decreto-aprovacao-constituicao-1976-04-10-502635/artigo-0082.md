@@ -1,5 +1,5 @@
 ###### Artigo 82.º — (Intervenção, nacionalização e socialização)
 
-1. A lei determinará os meios e as formas de intervenção e de nacionalização e socialização dos meios de produção, bem como os critérios de fixação de indemnizações.
+A lei determinará os meios e as formas de intervenção e de nacionalização e socialização de meios de produção, bem como os critérios de fixação de indemnizações.
 
-2. A lei pode determinar que as expropriações de latifundiários e de grandes proprietários e empresários ou accionistas não dêem lugar a qualquer indemnização.
+> Alterado pelo/a Artigo 70.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

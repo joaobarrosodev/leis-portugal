@@ -2,8 +2,6 @@
 
 1. Todos os cidadãos têm o direito de tomar parte na vida política e na direcção dos assuntos públicos do país, directamente ou por intermédio de representantes livremente eleitos.
 
-2. O sufrágio é universal, igual e secreto e reconhecido a todos os cidadãos maiores de 18 anos, ressalvadas as incapacidades da lei geral, e o seu exercício é pessoal e constitui um dever cívico.
+2. Todos os cidadãos têm o direito de ser esclarecidos objectivamente sobre actos do Estado e demais entidades públicas e de ser informados pelo Governo e outras autoridades acerca da gestão dos assuntos públicos.
 
-3. Todos os cidadãos têm o direito de ser esclarecidos objectivamente sobre actos do Estado e demais entidades públicas e de ser informados pelo Governo e outras autoridades acerca da gestão dos assuntos públicos.
-
-4. Todos os cidadãos têm o direito de acesso, em condições de igualdade e liberdade, às funções públicas.
+> Alterado pelo/a Artigo 38.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

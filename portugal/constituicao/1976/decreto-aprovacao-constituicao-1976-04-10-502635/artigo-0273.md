@@ -1,11 +1,7 @@
-###### Artigo 273.º — (Funções)
+###### Artigo 273.º — (Defesa nacional)
 
-1. As Forças Armadas Portuguesas garantem a independência nacional, a unidade do Estado e a integridade do território.
+1. É obrigação do Estado assegurar a defesa nacional.
 
-2. As Forças Armadas Portuguesas são parte do povo e, identificadas com o espírito do Programa do Movimento das Forças Armadas, asseguram o prosseguimento da Revolução de 25 de Abril de 1974.
+2. A defesa nacional tem por objectivos garantir, no respeito das instituições democráticas, a independência nacional, a integridade do território e a liberdade e a segurança das populações contra qualquer agressão ou ameaça externas.
 
-3. As Forças Armadas Portuguesas garantem o regular funcionamento das instituições democráticas e o cumprimento da Constituição.
-
-4. As Forças Armadas Portuguesas têm a missão histórica de garantir as condições que permitam a transição pacífica e pluralista da sociedade portuguesa para a democracia e o socialismo.
-
-5. As Forças Armadas Portuguesas colaboram nas tarefas de reconstrução nacional.
+> Alterado pelo/a Artigo 206.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

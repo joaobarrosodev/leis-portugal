@@ -1,7 +1,5 @@
-###### Artigo 144.º — (Organização e funcionamento)
+###### Artigo 144.º — (Definição)
 
-1. Compete ao Conselho da Revolução regular a sua organização e o seu funcionamento e elaborar o regimento interno.
+O Conselho de Estado é o órgão político de consulta do Presidente da República.
 
-2. O Conselho da Revolução funciona em regime de permanência.
-
-3. A competência do Conselho da Revolução não pode ser objecto de delegação total nem irrevogável em qualquer dos seus membros.
+> Alterado pelo/a Artigo 118.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,7 +1,7 @@
 ###### Artigo 128.º — (Data da eleição)
 
-1. O Presidente da República será eleito até trinta dias antes do termo do mandato do seu antecessor ou nos sessenta dias posteriores à vagatura do cargo.
+1. O Presidente da República será eleito entre o sexagésimo e o trigésimo dia anteriores ao termo do mandato do seu antecessor ou posteriores à vagatura do cargo.
 
-2. A eleição não poderá efectuar-se nos sessenta dias anteriores ou posteriores à data das eleições para a Assembleia da República, sendo prolongado o mandato do Presidente cessante pelo período necessário.
+2. A eleição não poderá efectuar-se nos noventa dias anteriores ou posteriores à data das eleições para a Assembleia da República, sendo automaticamente prolongado o mandato do Presidente cessante pelo período necessário.
 
-3. Durante o prolongamento previsto no número anterior é vedada a dissolução da Assembleia da República, sem prejuízo do disposto no n.º 3 do artigo 198.º
+> Alterado pelo/a Artigo 102.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,5 +1,9 @@
-###### Artigo 218.º — (Competência dos tribunais militares)
+###### Artigo 218.º — (Tribunais militares)
 
-1. Os tribunais militares têm competência para o julgamento. em matéria criminal, dos crimes essencialmente militares.
+1. Compete aos tribunais militares o julgamento dos crimes essencialmente militares.
 
 2. A lei, por motivo relevante, poderá incluir na jurisdição dos tribunais militares crimes dolosos equiparáveis aos previstos no n.º 1.
+
+3. A lei pode atribuir aos tribunais militares competência para a aplicação de medidas disciplinares.
+
+> Alterado pelo/a Artigo 166.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

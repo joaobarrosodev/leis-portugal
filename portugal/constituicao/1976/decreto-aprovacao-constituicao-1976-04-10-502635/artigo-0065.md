@@ -13,3 +13,5 @@ c) Estimular a construção privada, com subordinação aos interesses gerais.
 3. O Estado adoptará uma política tendente a estabelecer um sistema de renda compatível com o rendimento familiar e de acesso à habitação própria.
 
 4. O Estado e as autarquias locais exercerão efectivo controlo do parque imobiliário, procederão à necessária nacionalização ou municipalização dos solos urbanos e definirão o respectivo direito de utilização.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,9 +1,15 @@
-###### Artigo 96.º — (Objectivos da reforma agrária)
+###### Artigo 96.º — (Objectivos da política agrícola)
 
-A reforma agrária é um dos instrumentos fundamentais para a construção da sociedade socialista e tem como objectivos:
+1. A política agrícola tem como objectivos:
 
-a) Promover a melhoria da situação económica, social e cultural dos trabalhadores rurais e dos pequenos e médios agricultores pela transformação das estruturas fundiárias e pela transferência progressiva da posse útil da terra e dos meios de produção directamente utilizados na sua exploração para aqueles que a trabalham, como primeiro passo para a criação de novas relações de produção na agricultura;
+a) Promover a melhoria da situação económica, social e cultural dos trabalhadores rurais e dos pequenos e médios agricultores pela transformação das estruturas fundiárias e pela transferência progressiva da posse útil da terra e dos meios de produção directamente utilizados na sua exploração para aqueles que a trabalham;
 
 b) Aumentar a produção e a produtividade da agricultura, dotando-a das infra-estruturas e dos meios humanos, técnicos e financeiros adequados, tendentes a assegurar o melhor abastecimento do país, bem como o incremento da exportação;
 
-c) Criar as condições necessárias para atingir a igualdade efectiva dos que trabalham na agricultura com os demais trabalhadores e evitar que o sector agrícola seja desfavorecido nas relações de troca com os outros sectores.
+c) Criar as condições necessárias para atingir a igualdade efectiva dos que trabalham na agricultura com os demais trabalhadores e evitar que o sector agrícola seja desfavorecido nas relações de troca com os outros sectores;
+
+d) Assegurar o uso e a gestão racionais dos solos e dos restantes recursos naturais, bem como a manutenção da sua capacidade de regeneração;
+
+2. A reforma agrária é um dos instrumentos fundamentais da realização dos objectivos da política agrícola.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30

@@ -1,11 +1,5 @@
-###### Artigo 270.º — (Regime da função pública)
+###### Artigo 270.º — (Restrições ao exercício de direitos)
 
-1. Os funcionários e agentes do Estado e das demais entidades públicas estão exclusivamente ao serviço do interesse público, tal como é definido, nos termos da lei, pelos órgãos competentes da Administração.
+A lei pode estabelecer restrições ao exercício dos direitos de expressão, reunião, manifestação, associação e petição colectiva e à capacidade eleitoral passiva dos militares e agentes militarizados dos quadros permanentes em serviço efectivo, na estrita medida das exigências das suas funções próprias.
 
-2. Os funcionários e agentes do Estado e das demais entidades públicas não podem ser prejudicados ou beneficiados em virtude do exercício de quaisquer direitos políticos previstos na Constituição, nomeadamente por opção partidária.
-
-3. Em processo disciplinar são garantidas ao arguido a sua audiência e defesa.
-
-4. Não é permitida a acumulação de empregos ou cargos públicos, salvo nos casos expressamente admitidos por lei.
-
-5. A lei determina as incompatibilidades entre o exercício de empregos ou cargos públicos e o de outras actividades.
+> Alterado pelo/a Artigo 202.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30
