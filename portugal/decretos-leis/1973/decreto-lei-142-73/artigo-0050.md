@@ -4,4 +4,6 @@
 
 2. Em casos devidamente justificados pode a administração da Caixa aceitar atestados médicos passados ou confirmados pela competente autoridade sanitária, sem prejuízo de promover, quando o julgue necessário, que o interessado seja submetido à junta médica referida no número anterior.
 
-3. Pela realização da junta médica em consequência do pedido do interessado é devida a taxa de 50$00, a pagar previamente por aquele.
+3. Pela realização da junta médica em consequência de pedido do interessado é devida a taxa de 50$00, a pagar previamente por aquele.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 122/1973, Série I de 1973-05-24](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-422466), produz efeitos a partir de 1973-03-01

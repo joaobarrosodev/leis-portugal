@@ -169,3 +169,5 @@
 [Artigo 75.º — (Resolução genérica de dúvidas)](artigo-0075.md)
 
 [Artigo 76.º — (Revogação)](artigo-0076.md)
+
+[Assinatura](assinatura.md)
