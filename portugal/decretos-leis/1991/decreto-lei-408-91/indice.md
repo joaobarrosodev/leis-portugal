@@ -25,3 +25,5 @@
 [Artigo 11.º — Regime de contabilização](artigo-0011.md)
 
 [Artigo 12.º — Revogações e remissões](artigo-0012.md)
+
+[Assinatura](assinatura.md)
