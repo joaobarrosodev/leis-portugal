@@ -110,7 +110,9 @@ Os prazos de candidatura e de inscrição e o calendário lectivo serão fixados
 
 (Dispensa das provas complementares de doutoramento)
 
-Os titulares de aprovação no curso terão dispensa da prova a que se refere o n.º 3 do artigo 8.º do [Decreto-Lei n.º 388/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1970-139272), de 18 de Agosto, para a obtenção do grau de doutor em Engenharia Mecânica, nas especialidades de Máquinas Térmicas e de Tecnologia da Transferência de Calor.
+Os titulares de aprovação no curso terão dispensa da prova a que se refere o n.º 3 do artigo 8.º do [Decreto-Lei n.º 388/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1970-139272), de 18 de Agosto, para a obtenção do grau de doutor em Engenharia nas especialidades de Máquinas Térmicas, Tecnologia da Transferência de Calor e Mecânica dos Fluidos (compressíveis).
+
+> Alterado pelo/a [Portaria n.º 896/83](https://diariodarepublica.pt/dr/detalhe/portaria/896-1983-442927), publicado em 1983-09-27.
 
 13.º
 
