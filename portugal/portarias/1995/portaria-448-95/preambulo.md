@@ -56,7 +56,9 @@ Disciplinas optativas
 
 3 - As disciplinas optativas poderão ser comuns às várias opções, ou às obrigatórias de outras opções, e funcionarão em função das exigências tecnológicas do mercado de trabalho, da procura dos alunos e da disponibilidade em docentes da Escola Superior Agrária.
 
-4 - A listagem das disciplinas optativas, por opção, é apresentada no anexo III.
+4 - O elenco das disciplinas optativas de cada uma das opções a que se refere o n.º 3.º é fixado anualmente pelo conselho científico.
+
+> Alterado pelo/a [Portaria n.º 1065/97](https://diariodarepublica.pt/dr/detalhe/portaria/1065-1997-672659), publicado em 1997-10-21.
 
 5.º
 
