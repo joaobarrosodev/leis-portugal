@@ -1,0 +1,3 @@
+###### Artigo 29.º
+
+Devem as câmaras municipais e as juntas de freguesia, em prazo a fixar pelo Ministro do Interior, elaborar os seus regulamentos sobre a polícia dos cemitérios, discriminando os preceitos a observar quanto ao regime de serviço, à recepção de cadáveres, inumação em sepulturas temporárias, perpétuas e jazigos, depósito em ossários, transladações, concessões de terrenos para sepulturas perpétuas e jazigos particulares, construções funerárias, uso e fruição de sepulturas perpétuas e jazigos, destino das sepulturas perpétuas e jazigos abandonados, taxas, licenças e outras disposições julgadas convenientes.
