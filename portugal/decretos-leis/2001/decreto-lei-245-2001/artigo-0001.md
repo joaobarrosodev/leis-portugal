@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma procede à reestruturação do Conselho Nacional de Higiene e Segurança no Trabalho, doravante designado abreviadamente por CNHST, criado pela Resolução do Conselho de Ministros n.º 204/82, de 16 de Novembro, com as alterações introduzidas pelas Resoluções do Conselho de Ministros n.os [12/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-1983-307817), de 21 de Janeiro, e [50/86](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/50-1986-228460), de 26 de Junho, definindo as suas funções, organização e funcionamento.
