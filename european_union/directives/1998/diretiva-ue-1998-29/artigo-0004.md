@@ -1,11 +1,11 @@
-###### Artigo 4º — Comité
+###### Artigo 4.º — Comité
 
-A Comissão será assistida por um comité composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+1. A Comissão é assistida por um comité.
 
-O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.o e 7.o da Decisão 1999/468/CE ([6](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#E0006)).
 
-A Comissão adoptará medidas que são imediatamente aplicáveis. Todavia, se não forem conformes com o parecer emitido pelo comité, serão imediatamente comunicadas pela Comissão ao Conselho. Nesse caso:
+O prazo previsto no n.o 3 do artigo 4.o da Decisão 1999/468/CE é de um mês.
 
-- a Comissão deferirá, por um período de um mês, no máximo, contar da data dessa comunicação, a aplicação das medidas que aprovou,
+3. O comité aprovará o seu regulamento interno.
 
-- o Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto primeiro travessão.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998L0029:PT:NOT)

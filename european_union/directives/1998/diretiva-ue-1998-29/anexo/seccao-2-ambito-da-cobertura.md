@@ -16,11 +16,11 @@ a) A cobertura do risco de fabrico deve incluir, dentro do limite do valor do co
 
 A cobertura do risco de fabrico não incluirá:
 
-- os custos suportados relativamente a bens e/ou serviços para os quais a cobertura do risco de crédito já tenha produzido efeitos,
+— os custos suportados relativamente a bens e/ou serviços para os quais a cobertura do risco de crédito já tenha produzido efeitos,
 
-- os montantes pagos pelo titular da apólice devido ao chamamento de uma caução emitida relativamente ao contrato coberto. No entanto, tal não impede o segurador de cobrir estes riscos fora do âmbito de aplicação da presente directiva,
+— os montantes pagos pelo titular da apólice devido ao chamamento de uma caução emitida relativamente ao contrato coberto. No entanto, tal não impede o segurador de cobrir estes riscos fora do âmbito de aplicação da presente directiva,
 
-- os montantes relativos a multas e indemnizações pagas pelo titular da apólice ao devedor;
+— os montantes relativos a multas e indemnizações pagas pelo titular da apólice ao devedor;
 
 b) A cobertura do risco de crédito incluirá o montante (capital e juros) devidos pelo comprador ao abrigo do contrato comercial ou pelo mutuário ao abrigo do contrato de empréstimo, incluindo os juros exigíveis depois da data de vencimento (juros de mora).
 
@@ -42,7 +42,7 @@ No caso de operações em que o pagamento ou o financiamento esteja previsto em 
 
 11. Fornecimentos estrangeiros
 
-As subcontratações firmadas com parceiros de um ou mais Estados-membros são automaticamente incluídas na cobertura, em conformidade com a Decisão 82/854/CEE do Conselho, de 10 de Dezembro de 1982, relativa ao regime aplicável, nos domínios das garantias e dos financiamentos à exportação, a certas subcontratações com parceiros de outros Estados-membros ou de países não membros das Comunidades Europeias (1).
+As subcontratações firmadas com parceiros de um ou mais Estados-membros são automaticamente incluídas na cobertura, em conformidade com a Decisão 82/854/CEE do Conselho, de 10 de Dezembro de 1982, relativa ao regime aplicável, nos domínios das garantias e dos financiamentos à exportação, a certas subcontratações com parceiros de outros Estados-membros ou de países não membros das Comunidades Europeias ([8](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#E0008)).
 
 12. Produção de efeitos da cobertura
 

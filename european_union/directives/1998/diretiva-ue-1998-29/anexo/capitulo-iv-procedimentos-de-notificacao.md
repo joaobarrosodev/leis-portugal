@@ -4,19 +4,19 @@
 
 a) Os seguradores aplicarão os procedimentos abaixo enunciados aos princípios comuns estabelecidos nos capítulos I a III;
 
-b) Estes procedimentos complementam os estabelecidos pela Decisão 73/391/CEE do Conselho, de 13 de Dezembro de 1973, relativa aos procedimentos de consulta e de informação nos domínios do seguro de crédito, das garantias e dos créditos financeiros (2).
+b) Estes procedimentos complementam os estabelecidos pela Decisão 73/391/CEE do Conselho, de 13 de Dezembro de 1973, relativa aos procedimentos de consulta e de informação nos domínios do seguro de crédito, das garantias e dos créditos financeiros ([9](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#E0009)).
 
 44. Tipos de procedimentos de notificação
 
 Existem quatro tipos de procedimentos de notificação, destinados à Comissão e aos outros seguradores:
 
-- notificação anual para informação,
+— notificação anual para informação,
 
-- notificação para decisão,
+— notificação para decisão,
 
-- notificação ex ante para informação,
+— notificação ex ante para informação,
 
-- notificação ex post para informação.
+— notificação ex post para informação.
 
 Os dados fornecidos não devem serem divulgados a terceiros.
 
@@ -24,15 +24,15 @@ Os dados fornecidos não devem serem divulgados a terceiros.
 
 a) No final de cada ano e, o mais tardar, até 30 de Abril do ano seguinte, cada segurador apresentará aos outros seguradores e à Comissão um relatório retrospectivo sobre a sua actividade no ano anterior. Este relatório deve cobrir todos os países devedores e precisar, relativamente a cada um desses países:
 
-- o montante total da cobertura oferecida pelo segurador,
+— o montante total da cobertura oferecida pelo segurador,
 
-- o montante total em risco, tal como definido no ponto 40,
+— o montante total em risco, tal como definido no ponto 40,
 
-- os prémios adquiridos,
+— os prémios adquiridos,
 
-- o montante das recuperações efectuadas,
+— o montante das recuperações efectuadas,
 
-- o montante das indemnizações pagas;
+— o montante das indemnizações pagas;
 
 b) No início de cada ano, o mais tardar até 31 de Janeiro, cada segurador apresentará aos outros seguradores e à Comissão um relatório sobre a política de cobertura, incluindo o tipo e o nível do limite máximo, bem como as condições que o segurador tenciona impor sistematicamente para a concessão da sua cobertura, tal como previstas ou aplicáveis no ano seguinte.
 
@@ -42,7 +42,7 @@ a) No caso de propostas concorrentes de exportadores ou de bancos comunitários,
 
 b) Em caso de desacordo quanto ao estatuto do devedor, os seguradores interessados facultarão as informações disponíveis aos outros seguradores a fim de determinarem, numa base mutuamente acordada, o estatuto do devedor;
 
-c) Se os seguradores não chegarem a acordo sobre o estatuto do devedor, no prazo de 10 dias úteis a contar da data do pedido de informação, os seguradores interessados apresentarão a questão e todas as informações pertinentes à Comissão, que tomará então uma decisão em conformidade com o procedimento previsto no artigo 4º da directiva.
+c) Se os seguradores não chegarem a acordo sobre o estatuto do devedor, no prazo de 10 dias úteis a contar da data do pedido de informação, os seguradores interessados apresentarão a questão e todas as informações pertinentes à Comissão, que tomará então uma decisão em conformidade com o procedimento previsto no artigo 4.o da directiva.
 
 47. Notificação ex ante para informação
 
@@ -68,6 +68,20 @@ d) Cada segurador deve responder imediatamente e pormenorizadamente a qualquer p
 
 Todas as notificações serão normalmente efectuadas através de um sistema de correio electrónico ou, se necessário, através de qualquer outro meio adequado de comunicação escrita imediata.
 
-(1) JO L 357 de 18. 12. 1982, p. 20.
+([1](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0001)) JO L 336 de 23. 12. 1994, p. 156.
 
-(2) JO L 346 de 17. 12. 1973, p. 1. Decisão com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+([2](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0002)) JO 66 de 27. 10. 1960, p. 1339/60.
+
+([3](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0003)) JO L 44 de 22. 2. 1993, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 97/530/CE (JO L 216 de 8. 8. 1997, p. 77).
+
+([4](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0004)) JO L 254 de 23. 11. 1970, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+([5](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0005)) JO L 254 de 23. 11. 1970, p. 26. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+([6](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+
+([7](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0007)) JO L 346 de 17. 12. 1973, p. 1. Decisão alterada pela Decisão 76/641/CEE (JO L 223 de 16. 8. 1976, p. 25).
+
+([8](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0008)) JO L 357 de 18. 12. 1982, p. 20.
+
+([9](http://publications.europa.eu/resource/cellar/b5d78584-6fab-4952-8b0d-02a7ad002ede.0018.02/DOC_1#src.E0009)) JO L 346 de 17. 12. 1973, p. 1. Decisão com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
