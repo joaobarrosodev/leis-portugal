@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-04-22 | Decreto n.º 42937 |
+| 1963-03-13 | leis-portugal (ato por identificar) |
