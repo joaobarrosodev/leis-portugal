@@ -82,7 +82,9 @@ Art. 12.º Das embalagens deverá constar obrigatòriamente:
 
 5.º A qualidade e o tipo do produto.
 
-Art. 13.º As embalagens não poderão mencionar firma, denominação ou recompensa a cujo uso o fabricante não tiver direito, nome de fábrica diferente da que tiver produzido as massas embaladas, nome ou marca diferente da que a mesma fábrica tiver adoptado.
+Art. 13.º A utilização nas embalagens da firma ou denominação social do fabricante do nome ou insígnia do estabelecimento fabril, das marcas dos produtos e das recompensas rege-se pelo disposto no Código Comercial e no Código da Propriedade Industrial.
+
+> Alterado pelo/a [Portaria n.º 615/72](https://diariodarepublica.pt/dr/detalhe/portaria/615-1972-690206), publicado em 1972-10-18.
 
 II. Fiscalização e sanções
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-03-03 | Decreto n.º 45588 |
+| 1972-10-18 | Portaria n.º 615/72 |
