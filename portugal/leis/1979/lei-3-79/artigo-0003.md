@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Plano Nacional de Alfabetização e Educação de Base de Adultos)
+###### Artigo 3.º — (Plano Nacional de Alfabetização e Educação de Base de Adultos)
 
 1 - A actividade do Estado em matéria de alfabetização e educação de base dos adultos é definida no Plano Nacional de Alfabetização e Educação de Base de Adultos.
 

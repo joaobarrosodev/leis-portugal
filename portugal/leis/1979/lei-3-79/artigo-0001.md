@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Princípios)
+###### Artigo 1.º — (Princípios)
 
 1 - Incumbe ao Estado, nos termos da Constituição, assegurar o ensino básico universal e eliminar o analfabetismo.
 

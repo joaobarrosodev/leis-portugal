@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Definição e âmbito)
+###### Artigo 2.º — (Definição e âmbito)
 
 1 - A alfabetização e educação de base são entendidas na dupla perspectiva da valorização pessoal dos adultos e da sua progressiva participação na vida cultural, social e política, tendo em vista a construção de uma sociedade democrática e independente.
 

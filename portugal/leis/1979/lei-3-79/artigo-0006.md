@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Atribuições do CNAEBA)
+###### Artigo 6.º — (Atribuições do CNAEBA)
 
 1 - Ao Conselho Nacional de Alfabetização e Educação de Base de Adultos incumbe especialmente:
 

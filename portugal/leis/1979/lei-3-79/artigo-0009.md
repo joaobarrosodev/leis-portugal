@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Dos agentes e das instalações)
+###### Artigo 9.º — (Dos agentes e das instalações)
 
 1 - No recrutamento dos agentes executivos do Plano Nacional de Alfabetização e Educação de Base de Adultos dá-se prioridade aos professores do ensino primário que não tenham obtido colocação e se disponham a adquirir formação adequada.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Competência do Governo)
+###### Artigo 10.º — (Competência do Governo)
 
 1 - Compete ao Governo:
 

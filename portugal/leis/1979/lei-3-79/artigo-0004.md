@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Elaboração do Plano Nacional de Alfabetização e Educação de Base de Adultos)
+###### Artigo 4.º — (Elaboração do Plano Nacional de Alfabetização e Educação de Base de Adultos)
 
 1 - A elaboração do Plano Nacional de Alfabetização e Educação de Base de Adultos incumbe ao Governo, com a participação do Conselho Nacional de Alfabetização e Educação de Base de Adultos (CNAEBA), a fim de possibilitar a intervenção das autarquias locais e, de forma geral, de todos os interessados em colaborar na sua realização.
 
