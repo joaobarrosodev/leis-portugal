@@ -1,0 +1,3 @@
+###### Artigo 111.º — (Titularidade e exercício do poder)
+
+O poder político pertence ao povo e é exercido nos termos da Constituição.

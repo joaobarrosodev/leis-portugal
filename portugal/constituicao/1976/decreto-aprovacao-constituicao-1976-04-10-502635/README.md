@@ -1,0 +1,16 @@
+# Decreto de Aprovação da Constituição
+
+Aprova a Constituição da República Portuguesa
+
+- Identificador: `pt:dre:502635:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775)
+- Registo no leis-portugal: `data/portugal/constituicao/1976/decreto-aprovacao-constituicao-1976-04-10-502635.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1976-04-10 | Decreto de Aprovação da Constituição |
