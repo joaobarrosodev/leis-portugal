@@ -1,0 +1,3 @@
+###### Artigo 3.º — Quadros de pessoal docente
+
+Nos termos do artigo 25.º do Estatuto da Carreira Docente, aprovado pelo [Decreto-Lei n.º 139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril, alterado pelo [Decreto-Lei n.º 1/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1998-224179), de 2 de Janeiro, aplicado à Região pelo [Decreto Legislativo Regional n.º 16/98/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-1998-223192), de 6 de Novembro, os quadros de pessoal docente dos estabelecimentos de educação e de ensino da Região Autónoma dos Açores, qualquer que seja o grau de ensino neles ministrado, estruturam-se em quadros de escola e quadros de zona pedagógica.
