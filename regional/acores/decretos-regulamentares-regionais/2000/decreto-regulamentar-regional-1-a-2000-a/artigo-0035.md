@@ -2,7 +2,7 @@
 
 1 - Os docentes dos quadros de escola que pretendam beneficiar de deslocação por um ano escolar terão de fazer a necessária candidatura à afectação por prioridade, nos termos dos números seguintes.
 
-2 - Nos oito dias úteis subsequentes à publicação das listas de colocações do concurso externo, os docentes dos quadros de escola não abrangidos pelas alíneas a) e b) do n.º 4 do artigo 10.º e pela alínea a) do n.º 4 do artigo 25.º do presente Regulamento devem preencher o boletim adequado para afectação por prioridade, editado pela Direcção Regional da Educação, ordenando as suas preferências.
+2 - Nos oito dias úteis subsequentes à publicação das listas de colocações do concurso externo, os docentes dos quadros de escola não abrangidos pelas alíneas a) e b) do n.º 4 e a) e b) do n.º 5 do artigo 10.º e pelas alíneas a) e c) do n.º 4 do artigo 25.º do presente Regulamento devem preencher o boletim adequado para afectação por prioridade, editado pela Direcção Regional da Educação, ordenando as suas preferências.
 
 3 - O boletim é entregue na escola onde o docente se encontra em exercício de funções, sendo de imediato remetido pelo órgão de gestão e administração à Direcção Regional da Educação.
 
