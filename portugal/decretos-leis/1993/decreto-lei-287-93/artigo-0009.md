@@ -12,7 +12,7 @@ d) O Decreto-Lei n.º 265/75, de 28 de Maio.
 
 2 - Exceptuam-se do disposto no número antecedente os seguintes preceitos, que se mantêm em vigor, com as necessárias adaptações:
 
-a) Os artigos 39.º a 41.º, 43.º, 44.º, n.os 1 e 3, 45.º, 54.º, 56.º, 57.º, 65.º, n.os 1 e 2, e 70.º do Decreto-Lei n.º 48953, de 5 de Abril de 1969;
+a) Os artigos 39.º, 40.º, 43.º, 44.º, n.os 1 e 3, 45.º, 54.º, 56.º, 57.º, 65.º, n.os 1 e 2, e 70.º do Decreto-Lei n.º 48953, de 5 de Abril de 1969;
 
 b) Os artigos 13.º a 31.º e 35.º do regulamento aprovado pelo Decreto n.º 694/70, de 31 de Dezembro.
 
@@ -24,4 +24,4 @@ b) Os artigos 13.º a 31.º e 35.º do regulamento aprovado pelo Decreto n.º 69
 
 6 - Mantém-se igualmente em vigor o artigo 16.º do Decreto-Lei n.º 48953, de 5 de Abril de 1969, em relação às operações e aos contratos de depósito nele previstos que tenham sido realizados até à data de entrada em vigor do presente diploma, sem prejuízo do disposto na legislação que rege o Fundo de Garantia de Depósitos.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 877/2023 - Diário da República n.º 18/2024, Série I de 2024-01-25](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/877-2023-838972842) Declara a inconstitucionalidade, com força obrigatória geral, da norma contida no n.º 4 do presente artigo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56-A/2005 - Diário da República n.º 44/2005, 1º Suplemento, Série I-A de 2005-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-a-2005-613684), em vigor a partir de 2005-03-04

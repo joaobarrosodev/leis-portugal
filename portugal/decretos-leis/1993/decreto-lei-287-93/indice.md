@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da Caixa Geral de Depósitos
 
 ### Capítulo I — Natureza, denominação, duração, sede e objecto
