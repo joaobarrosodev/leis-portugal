@@ -80,6 +80,8 @@
 
 [Artigo 36.º — Perda de coisas ou direitos relacionados com o facto](artigo-0036.md)
 
+[Artigo 36.º-A — Defesa de direitos de terceiros de boa fé](artigo-0036-a.md)
+
 [Artigo 37.º — Bens transformados, convertidos ou misturados](artigo-0037.md)
 
 [Artigo 38.º — Lucros e outros benefícios](artigo-0038.md)
@@ -110,6 +112,8 @@
 
 [Artigo 49.º — Aplicação da lei penal portuguesa](artigo-0049.md)
 
+[Artigo 49.º-A — Liberdade condicional](artigo-0049-a.md)
+
 [Artigo 50.º — Medidas respeitantes a menores](artigo-0050.md)
 
 [Artigo 51.º — Legislação processual penal](artigo-0051.md)
@@ -130,7 +134,9 @@
 
 [Artigo 58.º — Cooperação internacional](artigo-0058.md)
 
-[Artigo 59.º — Conduta não punível](artigo-0059.md)
+[Artigo 59.º — Condutas não puníveis](artigo-0059.md)
+
+[Artigo 59.º-A — Protecção de funcionário e de terceiro infiltrados](artigo-0059-a.md)
 
 [Artigo 60.º — Prestação de informações e apresentação de documentos](artigo-0060.md)
 
@@ -156,7 +162,9 @@
 
 [Artigo 69.º — Representação internacional](artigo-0069.md)
 
-[Artigo 70.º — Actividades de prevenção primária](artigo-0070.md)
+[Artigo 70.º — Actividades de prevenção](artigo-0070.md)
+
+[Artigo 70.º-A — Relatório anual](artigo-0070-a.md)
 
 [Artigo 71.º — Diagnóstico e quantificação de substâncias](artigo-0071.md)
 

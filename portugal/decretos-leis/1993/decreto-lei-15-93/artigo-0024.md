@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Agravação
 
-As penas previstas nos artigos 21.º, 22.º e 23.º são aumentadas de um quarto nos seus limites mínimo e máximo se:
+As penas previstas nos artigos 21.º, 22.º e 23.º são aumentadas de um terço nos seus limites mínimo e máximo se:
 
 a) As substâncias ou preparações foram entregues ou se destinavam a menores ou diminuídos psíquicos;
 
@@ -23,3 +23,5 @@ i) O agente utilizar a colaboração, por qualquer forma, de menores ou de dimin
 j) O agente actuar como membro de bando destinado à prática reiterada dos crimes previstos nos artigos 21.º e 22.º, com a colaboração de, pelo menos, outro membro do bando;
 
 l) As substâncias ou preparações foram corrompidas, alteradas ou adulteradas, por manipulação ou mistura, aumentando o perigo para a vida ou para a integridade física de outrem.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/lei/45-1996-241229), em vigor a partir de 1996-09-08

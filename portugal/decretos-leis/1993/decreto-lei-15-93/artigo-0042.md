@@ -1,5 +1,9 @@
 ###### Artigo 42.º — Atendimento e tratamento de consumidores
 
-1 - O Ministério da Saúde desenvolverá, através dos serviços respectivos, as acções necessárias à prestação de atendimento a toxicodependentes ou outros consumidores que se apresentem espontaneamente.
+1 - O Ministério da Saúde desenvolverá, através dos serviços respectivos, as acções necessárias à prestação de atendimento gratuito a toxicodependentes ou outros consumidores.
 
-2 - O Ministro da Saúde estabelecerá, mediante portaria, as condições em que entidades privadas podem atender e tratar toxicodependentes, bem como o tipo de fiscalização a que ficam sujeitas.
+2 - Os cidadãos sujeitos a tratamento nos termos do presente diploma, no âmbito de processo em curso ou de suspensão de execução de pena, terão acesso urgente aos serviços de saúde competentes.
+
+3 - O Ministro da Saúde estabelecerá, mediante portaria, as condições em que entidades privadas podem atender e tratar toxicodependentes, bem como o tipo de fiscalização a que ficam sujeitas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/lei/45-1996-241229), em vigor a partir de 1996-09-08

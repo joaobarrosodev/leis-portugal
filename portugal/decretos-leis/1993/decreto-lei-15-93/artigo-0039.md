@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Destino dos bens declarados perdidos a favor do Estado
 
-1 - As recompensas, objectos, direitos ou vantagens declarados perdidos a favor do Estado, nos termos dos artigos 35.º a 37.º, revertem:
+1 - As recompensas, objectos, direitos ou vantagens declarados perdidos a favor do Estado, nos termos dos artigos 35.º a 38.º, revertem:
 
 a) Em 30% para a entidade coordenadora do Programa Nacional de Combate à Droga, destinando-se ao apoio de acções, medidas e programas de prevenção do consumo de droga;
 
@@ -13,3 +13,5 @@ c) Em 20% para os organismos do Ministério da Justiça, nos termos das disposi�
 3 - Não são alienados os bens, objectos ou instrumentos declarados perdidos a favor do Estado que, pela sua natureza ou características, possam vir a ser utilizados na prática de outras infracções, devendo ser destruídos no caso de não oferecerem interesse criminalístico, científico ou didáctico.
 
 4 - Na falta de convenção internacional, os bens ou produtos apreendidos a solicitação de autoridades de Estado estrangeiro ou os fundos provenientes da sua venda são repartidos entre o Estado requerente e o Estado requerido, na proporção de metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/lei/45-1996-241229), em vigor a partir de 1996-09-08
