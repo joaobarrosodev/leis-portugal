@@ -13,33 +13,3 @@ Outras mais auto-estradas ou troços de auto-estradas se impõem ou virão a imp
 É propósito do Governo dar ao problema das infra-estruturas rodoviárias, nacionais e municipais, renovada atenção, em correspondência com a especial importância que elas assumem para o progresso económico do País, e é dentro dessa ideia de reforço dos meios de acção que se vai encetar o sistema do financiamento privado para a execução de auto-estradas, em uso generalizado noutros países. Esta a finalidade do presente diploma.
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2 do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º Fica autorizado o Ministério das Obras Públicas a abrir concurso público para a concessão da construção, conservação e exploração de auto-estradas ou seus troços, para cumprimento dos programas de auto-estradas aprovadas pelo Conselho de Ministros.
-
-Art. 2.º Cabe ao Conselho de Ministros adjudicar em cada caso a concessão, cuja outorga será feita por decreto referendado pelos Ministros da Justiça, das Finanças, das Obras Públicas e das Comunicações, tendo anexo o respectivo caderno de encargos.
-
-Art. 3.º As concessões darão às entidades concessionárias o direito de perceber dos utentes das auto-estradas ou dos troços das auto-estradas a que se refiram a taxa de portagem fixada no decreto de ourtoga da concessão.
-
-Art. 4.º O Estado poderá, quando as circunstâncias o aconselhem, participar no capital das entidades concessionárias directamente ou por intermédio das suas instituições de crédito.
-
-Art. 5.º - 1. O Estado garantirá às entidades concessionárias, pelo exercício da concessão, os seguintes benefícios:
-
-a) Insenção das taxas de licença;
-
-b) Insenção de impostos, de contribuições e de outros encargos fiscais;
-
-c) Insenção de direitos de importação para as máquinas a utilizar na construção e na conservação das auto-estradas, mediante informação favorável da Junta Autónoma de Estradas, nos termos do artigo 169.º do Estatuto das Estradas Nacionais, aprovado pela lei n.º 2037, de 19 de Agosto de 1949.
-
-2. A insenção a que se refere a alínea c) do número anterior será também concedida aos empreiteiros dos concessionários, que como tais forem reconhecidos pelo Ministério das Obras Públicas.
-
-Art. 6.º - 1. Serão consideradas de utilidade pública as expropriações necessárias à construção das auto-estradas a que se refere o presente diploma, em conformidade com os planos gerais e as plantas parcelares aprovados pelo Ministro das Obras Públicas.
-
-2. É aplicável às expropriações para os fins previstos no presente diploma o regime definido na [Lei n.º 2142](https://diariodarepublica.pt/dr/detalhe/lei/2142-1969-201462), de 14 de Maio de 1969.
-
-Visto e aprovado em Conselho de Ministros. - Marcello Caetano - João Augusto Dias Rosas - Rui Alves da Silva Sanches.
-
-Promulgado em 15 de Outubro de 1969.
-
-Publique-se
-
-Presidência da República, 25 de Outubro de 1969. - AMÉRICO DEUS RODRIGUES THOMAZ.

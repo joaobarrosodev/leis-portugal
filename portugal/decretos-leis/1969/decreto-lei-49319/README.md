@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-10-25 | Decreto-Lei n.º 49319 |
+| 1999-07-17 | leis-portugal (ato por identificar) |
