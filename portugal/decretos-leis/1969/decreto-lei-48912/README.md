@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-03-18 | Decreto-Lei n.º 48912 |
+| 1979-12-20 | Decreto-Lei n.º 489/79 |

@@ -151,3 +151,5 @@
 [Artigo 65.º](artigo-0065.md)
 
 [Artigo 66.º](artigo-0066.md)
+
+[Assinatura](assinatura.md)
