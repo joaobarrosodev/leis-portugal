@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-05-10 | Decreto-Lei n.º 152/89 |
 | 1989-06-30 | Declaração |
 | 1990-03-25 | Decreto-Lei n.º 95/90 |
+| 1991-07-31 | Decreto-Lei n.º 262/91 |

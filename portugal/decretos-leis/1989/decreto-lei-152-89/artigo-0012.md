@@ -1,3 +1,9 @@
 ###### Artigo 12.º
 
-Até 31 de Dezembro de 1989, e sem prejuízo das demais características relativas à sua tipificação, serão considerados como veículos automóveis ligeiros de mercadorias aqueles que apresentem mais de uma porta do lado esquerdo, desde que uma delas seja do tipo corrediço, e sejam providos de vidros laterais fixos em toda a extensão da caixa de carga.
+1 - As entidades que beneficiem de isenção de imposto automóvel não podem, por qualquer forma, alienar os respectivos veículos antes de decorrido o prazo de cinco anos, contado da data de introdução no consumo, salvo legislação específica em contrário.
+
+2 - A alienação do veículo automóvel objecto da isenção antes do decurso do prazo estabelecido no número anterior dará lugar ao pagamento do montante proporcional ao tempo em falta, e segundo as taxas em vigor à data da concessão do benefício.
+
+3 - Se a alienação se efectuar a um sujeito passivo beneficiário, ele próprio, da isenção fiscal, a mesma manter-se-á desde que, para o efeito, a Direcção-Geral das Alfândegas certifique aquela qualidade ou estatuto.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 262/91 - Diário da República n.º 170/1991, Série I-A de 1991-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1991-690984), em vigor a partir de 1991-07-31

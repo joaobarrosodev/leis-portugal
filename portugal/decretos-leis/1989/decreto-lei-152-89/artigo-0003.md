@@ -5,3 +5,7 @@
 2 - Qualquer veículo automóvel sujeito ao IA só pode ser matriculado e registado quando se mostrem solvidos ou garantidos os inerentes compromissos perante o Estado, nos termos do Decreto-Lei n.º 289/88, de 24 de Agosto.
 
 3 - No caso de ser transformada a natureza dos veículos automóveis, nos termos do n.º 2 do artigo 1.º, estes só poderão ser legalizados pela Direcção-Geral de Viação após comprovação do pagamento do IA.
+
+4 - Os veículos cujas matrículas tenham sido canceladas junto da Direcção-Geral de Viação só poderão voltar a ser matriculados e registados depois de cumprido o disposto nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 262/91 - Diário da República n.º 170/1991, Série I-A de 1991-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1991-690984), em vigor a partir de 1991-07-31
