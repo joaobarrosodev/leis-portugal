@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Assunção de dívidas
 
-1 - Poderão beneficiar do regime previsto no presente diploma os terceiros que assumam a dúvida, desde que prestem garantia pelo valor do respectivo capital, mediante requerimento fundamentado, dirigido aos Ministros das Finanças ou da Solidariedade e Segurança Social, quanto a este se as dívidas se não encontrarem em fase executiva e respeitarem a créditos de instituições da segurança social.
+1 - Poderão beneficiar do regime previsto no presente diploma os terceiros que assumam a dívida, desde que prestem garantia pelo valor do respectivo capital, mediante requerimento fundamentado, dirigido aos Ministros das Finanças ou da Solidariedade e Segurança Social, quanto a este se as dívidas se não encontrarem em fase executiva e respeitarem a créditos de instituições da segurança social.
 
 2 - O despacho de aceitação da assunção de dívida e das garantias previstas no número anterior determina a extinção das garantias que tenham sido prestadas pelo devedor e o levantamento da penhora eventualmente efectuada no mesmo processo.
 

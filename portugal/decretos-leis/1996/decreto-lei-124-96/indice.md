@@ -12,7 +12,7 @@
 
 ### CAPÍTULO II — Regimes prestacionais
 
-[Artigo 4.º — Redução do valor dos créditos por juros de mora](artigo-0004.md)
+[Artigo 4.º — Redução do valor dos créditos por juros de mora e juros compensatórios](artigo-0004.md)
 
 [Artigo 5.º — Diferimento do pagamento dos créditos](artigo-0005.md)
 
@@ -43,6 +43,8 @@
 [Artigo 16.º — Custas](artigo-0016.md)
 
 [Artigo 17.º — Emolumentos](artigo-0017.md)
+
+[Artigo 17.º-A — Multas ao ex-Fundo de Desemprego e encargos bancários](artigo-0017-a.md)
 
 ### CAPÍTULO V — Disposições finais e transitórias
 

@@ -4,7 +4,7 @@
 
 a) Não se verifique a existência das seguintes circunstâncias, devendo a própria entidade apresentar declaração nesse sentido:
 
-i) Pronúncia por prática de crimes fiscais conexos com as dívidas em causa, imputáveis aos devedores em caso de pessoas singulares ou, em caso de pessoas colectivas, a quem os represente e permaneça em funções;
+i) Pronúncia por prática de crimes fiscais conexos com as dívidas em causa, imputáveis aos devedores em caso de pessoas singulares ou, em caso de pessoas colectivas, a quem as representam e permaneça em funções;
 
 ii) Paralisação da actividade da entidade devedora por período que faça supor a inviabilidade da sua recuperação;
 
