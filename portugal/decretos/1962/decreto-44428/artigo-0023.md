@@ -1,6 +1,6 @@
-### CAPÍTULO VII — Disposição final
+###### Artigo 23.º
 
-Art. 23.º Os casos omissos neste diploma e as dúvidas suscitadas na sua aplicação serão resolvidos por despacho do Ministro do Interior, sob proposta fundamentada da Junta da Emigração.
+Os casos omissos neste diploma e as dúvidas suscitadas na sua aplicação serão resolvidos por despacho do Ministro do Interior, sob proposta fundamentada da Junta da Emigração.
 
 Publique-se e cumpra-se como nele se contém.
 

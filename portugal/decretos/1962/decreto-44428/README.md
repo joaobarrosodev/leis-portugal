@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-06-29 | Decreto n.º 44428 |
+| 1988-12-04 | leis-portugal (ato por identificar) |

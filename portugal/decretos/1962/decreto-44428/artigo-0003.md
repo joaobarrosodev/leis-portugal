@@ -1,6 +1,6 @@
-### CAPÍTULO II — Do recrutamento de emigrantes
+###### Artigo 3.º
 
-Art. 3.º O recrutamento no País de indivíduos de nacionalidade portuguesa para trabalharem no estrangeiro depende de autorização da Junta da Emigração, mediante parecer favorável da Direcção-Geral do Trabalho e Corporações.
+O recrutamento no País de indivíduos de nacionalidade portuguesa para trabalharem no estrangeiro depende de autorização da Junta da Emigração, mediante parecer favorável da Direcção-Geral do Trabalho e Corporações.
 
 § 1.º Para efeitos do disposto neste artigo, a Junta da Emigração exigirá a prova da idoneidade e capacidade das entidades interessadas em cada recrutamento, bem como dos respectivos representantes.
 
