@@ -11,3 +11,5 @@
 5 - Se o impedimento for de longa duração, o director-geral pode determinar o provimento interino do lugar ou que a chefia dos respectivos serviços seja exercida por outro conservador ou notário nas condições previstas na lei.
 
 6 - O conservador dos Registos Centrais será substituído pelo conservador-adjunto mais antigo ou pelo designado pelo director-geral dos Registos e do Notariado. Na falta ou impedimento de todos, a substituição caberá a um dos funcionários mais graduados designado pelo director-geral.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 256/95 - Diário da República n.º 227/1995, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-1995-575724), em vigor a partir de 1995-10-05
