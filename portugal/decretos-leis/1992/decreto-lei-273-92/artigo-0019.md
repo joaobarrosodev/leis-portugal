@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Director clínico
 
-1 - O director clínico é o director da área de assistência oncológica diferenciada, nomeado pelo Ministro da Saúde, sob proposta do director do centro, de entre os médicos com a categoria de chefe de serviço do respectivo quadro.
+1 - (Revogado.)
 
 2 - Compete ao director clínico, em geral, coordenar toda a assistência prestada aos doentes, assegurar o funcionamento harmónico dos serviços de assistência, garantir a correcção e prontidão dos cudidados de saúde prestados e dirigir a acção médica.
 
@@ -17,3 +17,5 @@ d) Decidir os conflitos que surjam entre os serviços de acção médica;
 e) Assegurar a prática multidisciplinar da oncologia.
 
 4 - O director clínico é coadjuvado no exercício das suas funções por dois a cinco adjuntos, por si nomeados de entre o corpo clínico do centro, sendo um o subdirector da área de investigação oncológica e outro o subdirector da área do ensino oncológico.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), publicado em 1996-08-13.
