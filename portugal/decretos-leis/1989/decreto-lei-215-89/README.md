@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-07-21 | Rectificação n.º 6/92 |
 | 1992-08-30 | Decreto-Lei n.º 187/92 |
 | 1992-09-30 | Declaração de Rectificação n.º 146/92 |
+| 1992-12-31 | Decreto-Lei n.º 289/92 |

@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Obrigações emitidas em 1989](artigo-0004.md)
 
-[Artigo 5.º — Obrigações - imposto sobre as sucessões e doações por avença](artigo-0005.md)
+[Artigo 5.º — Obrigações - Imposto sobre as sucessões e doações por avença](artigo-0005.md)
 
 [Artigo 6.º — Crédito fiscal por investimento nos casos de falta ou insuficiência de colecta](artigo-0006.md)
 
@@ -82,7 +82,7 @@
 
 ### Capítulo I — Do sistema financeiro e mercado de capitais
 
-[Artigo 18.º — Mais-valias e menos-valias - Reinvestimentos dos valores de realização](anexo/artigo-0018.md)
+[Artigo 18.º — Mais-valias e menos-valias Reinvestimento dos valores de realização](anexo/artigo-0018.md)
 
 [Artigo 19.º — Fundos de investimento](anexo/artigo-0019.md)
 
@@ -118,9 +118,9 @@
 
 [Artigo 30.º-D — Empresas armadoras da marinha mercante nacional](anexo/artigo-0030-d.md)
 
-[Artigo 31.º — Acções cotadas em bolsa](anexo/artigo-0031.md)
+[Artigo 31.º — Acções admitidas à negociação dos mercados de bolsa](anexo/artigo-0031.md)
 
-[Artigo 32.º — Acções adquiridas no âmbito das privatizações](anexo/artigo-0032.md)
+[Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
 
 [Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
 
@@ -140,9 +140,9 @@
 
 [Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
 
-[Artigo 38.º — Conta poupança-habitação](anexo/artigo-0038.md)
+[Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
 
-[Artigo 39.º — «Conta poupança-reformados»](anexo/artigo-0039.md)
+[Artigo 39.º — Conta «Poupança-reformados»](anexo/artigo-0039.md)
 
 [Artigo 40.º — «Conta Poupança-Emigrantes» e outras](anexo/artigo-0040.md)
 
@@ -172,7 +172,7 @@
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
-[Artigo 49.º-A — Grandes projectos de investimento](anexo/artigo-0049-a.md)
+[Artigo 49.º-A — Projectos de investimento](anexo/artigo-0049-a.md)
 
 [Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
 

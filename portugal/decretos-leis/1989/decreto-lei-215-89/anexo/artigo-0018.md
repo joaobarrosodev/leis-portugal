@@ -1,4 +1,4 @@
-###### Artigo 18.º — Mais-valias e menos-valias - Reinvestimentos dos valores de realização
+###### Artigo 18.º — Mais-valias e menos-valias Reinvestimento dos valores de realização
 
 1 - O disposto no artigo 44.º do Código do IRC é aplicável, com as limitações indicadas nos números seguintes, não só às mais-valias e menos-valias no mesmo mencionadas, mas também às realizadas mediante transmissão onerosa de imobilizações financeiras, sempre que o respectivo valor de realização seja reinvestido, total ou parcialmente, no prazo mencionado naquele artigo, na aquisição, fabricação ou construção de elementos do activo imobilizado corpóreo, na aquisição de quotas ou acções de sociedades comerciais ou civis sob forma comercial com sede ou direcção efectiva em território português ou ainda em títulos do Estado Português.
 
@@ -10,7 +10,7 @@ a) Às mais-valias e menos-valias realizadas relativas a imobilizações finance
 
 b) À aquisição de quotas ou acções próprias;
 
-c) Sem prejuízo do disposto no n.º 2, às transmissões onerosas de quotas, acções ou outros valores mobiliários efectuadas entre uma sociedade e qualquer dos seus sócios.
+c) Sem prejuízo do disposto no n.º 2, às transmissões onerosas de quotas, acções ou outros valores mobiliários efectuadas entre uma sociedade e qualquer dos seus sócios, ainda que realizadas através de relações indirectas entre empresas.
 
 4 - Para beneficiarem do disposto no n.º 1, as quotas, acções ou títulos do Estado Português objecto do reinvestimento deverão permanecer na titularidade do adquirente até ao fim do segundo período de tributação posterior ao da sua aquisição, aplicando-se, com as necessárias adaptações, o disposto no n.º 5 do artigo 44.º do Código do IRC sempre que se verifique a sua transmissão antes dessa data, salvo em consequência de fusão ou cisão da sociedade participada ou de actos de concentração de empresas tal como são definidos no artigo 2.º do Decreto-Lei n.º 404/90, de 21 de Dezembro, devendo o somatório do prazo de detenção dos valores mobiliários referidos neste número adicionado com o prazo de detenção dos valores a que deram origem satisfazer o período mencionado.
 
@@ -19,6 +19,8 @@ c) Sem prejuízo do disposto no n.º 2, às transmissões onerosas de quotas, ac
 a) Considera-se data de aquisição das acções para efeitos do disposto na alínea a) do n.º 3 a data de aquisição das quotas que lhes deram origem;
 
 b) Considera-se que as quotas objecto de reinvestimento permaneceram na titularidade do adquirente pelo prazo referido no n.º 4 quando o prazo de detenção daquelas, adicionado ao das acções a que deram origem, satisfaça o aludido período.
+
+> Alterado pelo/a Artigo 30.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, Suplemento n.º 1, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30
 
