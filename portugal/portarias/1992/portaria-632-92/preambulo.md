@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia e município de Santa Marta de Penaguião, com uma área de 1992,40 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sito na freguesia e município de Santa Marta de Penaguião, com a área de 1893,8529 ha.
+
+> Alterado pelo/a [Portaria n.º 586/98](https://diariodarepublica.pt/dr/detalhe/portaria/586-1998-445328), publicado em 1998-08-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 586/98](https://diariodarepublica.pt/dr/detalhe/portaria/586-1998-445328), publicado em 1998-08-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Penaguião (registo na Direcção-Geral das Florestas n.º 1.293.88), com sede no apartado 13, Santa Marta de Penaguião, a zona de caça associativa de Penaguião (processo n.º 852 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 3 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/151b00/31753176.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/08/193b00/42144215.pdf)
