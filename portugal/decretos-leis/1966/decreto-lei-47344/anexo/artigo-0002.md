@@ -2,4 +2,4 @@
 
 Nos casos declarados na lei, podem os tribunais fixar, por meio de assentos, doutrina com força obrigatória geral.
 
-> Nota: [Acórdão n.º 743/96 - Diário da República n.º 165/1996, Série I-A de 1996-07-18](https://diariodarepublica.pt/dr/detalhe/acordao/743-1996-413777) Declarada a inconstitucionalidade, com força obrigatória geral, da norma do constante no presente artigo, na parte em que atribui aos tribunais competência para fixar doutrina com força obrigatória geral, por violação do disposto do n.º 5 do artigo 115.º, da Constituição da República Portuguesa.
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 329-A/95 (1.ª Parte) - Diário da República n.º 285/1995, 1º Suplemento, Série I-A de 1995-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-a-1995-226051), em vigor a partir de 1996-03-01
