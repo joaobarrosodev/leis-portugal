@@ -114,7 +114,7 @@
 
 [Artigo 49.º — (Retribuição-base)](artigo-0049.md)
 
-[Artigo 50.º — (Limites da retribuição-base)](artigo-0050.md)
+[Artigo 50.º — Limites da retribuição-base](artigo-0050.md)
 
 [Artigo 51.º — (Modo de fixação das pensões)](artigo-0051.md)
 
@@ -146,9 +146,9 @@
 
 ### CAPÍTULO VII — Remição de pensões
 
-[Artigo 64.º — (Condições de remição)](artigo-0064.md)
+[Artigo 64.º — Condições de remição](artigo-0064.md)
 
-[Artigo 65.º — (Capital)](artigo-0065.md)
+[Artigo 65.º — Capital](artigo-0065.md)
 
 [Artigo 66.º — (Impenhorabilidade e inalienabilidade dos imóveis)](artigo-0066.md)
 
@@ -164,7 +164,7 @@
 
 #### SECÇÃO II — Caucionamento de pensões
 
-[Artigo 70.º — (Obrigação do caucionamento)](artigo-0070.md)
+[Artigo 70.º — Obrigação do caucionamento](artigo-0070.md)
 
 [Artigo 71.º — (Intervenção da Inspecção-Geral de Crédito e Seguros)](artigo-0071.md)
 
@@ -174,7 +174,7 @@
 
 [Artigo 73.º — (Isenções fiscais)](artigo-0073.md)
 
-[Artigo 74.º — (Representantes das responsáveis)](artigo-0074.md)
+[Artigo 74.º — Representantes das responsáveis](artigo-0074.md)
 
 [Artigo 75.º — (Afixação obrigatória)](artigo-0075.md)
 

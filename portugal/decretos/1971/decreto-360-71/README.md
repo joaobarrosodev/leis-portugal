@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-08-21 | Decreto n.º 360/71 |
+| 1994-01-01 | Decreto-Lei n.º 459/79 e mais 7 atos |
