@@ -1,7 +1,9 @@
 ###### Artigo 13.º — (Comissão instaladora)
 
-1 - Com vista a proceder à implantação de estruturas e serviços, funcionará, no período que decorrer entre a publicação da lei e a constituição dos órgãos do novo município, uma comissão instaladora, que promoverá as acções necessárias à instalação daqueles órgãos e assegurará a gestão corrente da autarquia.
+1 - (Revogado).
 
-2 - A comissão instaladora será composta por 5 membros designados pelo Ministro da Administração Interna, que tomará em consideração os resultados eleitorais globais obtidos pelas forças políticas nas últimas eleições autárquicas realizadas para as assembleias das freguesias que integram o novo município, aplicando-se, com as necessárias adaptações, o disposto no artigo 10.º da Lei n.º 11/82, de 2 de Junho.
+2 - (Revogado).
 
 3 - Ao Ministério da Administração Interna competirá assegurar as instalações e os meios materiais e financeiros necessários à actividade da comissão instaladora.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 48/99 - Diário da República n.º 138/1999, Série I-A de 1999-06-16](https://diariodarepublica.pt/dr/detalhe/lei/48-1999-306918), em vigor a partir de 1999-06-17, produz efeitos a partir de 1998-09-15
