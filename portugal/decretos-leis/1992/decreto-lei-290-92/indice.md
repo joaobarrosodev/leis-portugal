@@ -26,6 +26,8 @@
 
 [Artigo 12.º](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime do IVA nas Transacções Intracomunitárias
 
 ### Capítulo I — Incidência
@@ -98,7 +100,9 @@
 
 [Artigo 26.º](anexo/artigo-0026.md)
 
-[Artigo 28.º](anexo/artigo-0027.md)
+[Artigo 27.º](anexo/artigo-0027.md)
+
+[Artigo 28.º](anexo/artigo-0028-2.md)
 
 [Artigo 29.º](anexo/artigo-0028.md)
 
