@@ -28,6 +28,8 @@ b) Relativamente às entidades que não tenham sede nem direcção efectiva em t
 
 8 - Exceptuam-se do disposto no número anterior os seguintes rendimentos, obtidos por entidades não residentes, que não sejam imputáveis a estabelecimento estável situado em território português:
 
-a) Ganhos resultantes da transmissão onerosa de imóveis e ganhos mencionados na alínea b) do n.º 3 do artigo 4.º, em que o facto gerador se considera verificado na data da transmissão;
+a) Ganhos resultantes da transmissão onerosa de imóveis, em que o facto gerador se considera verificado na data da transmissão;
 
 b) Rendimentos objecto de retenção na fonte a título definitivo, em que o facto gerador se considera verificado na data em que ocorra a obrigação de efectuar aquela.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01

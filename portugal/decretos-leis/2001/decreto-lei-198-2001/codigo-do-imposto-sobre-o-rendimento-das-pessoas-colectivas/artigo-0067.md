@@ -16,7 +16,11 @@ b) Uma sociedade (sociedade cindida) é dissolvida e dividido o seu património 
 
 3 - Considera-se entrada de activos a operação pela qual uma sociedade (sociedade contribuidora) transfere, sem que seja dissolvida, o conjunto ou um ou mais ramos da sua actividade para outra sociedade (sociedade beneficiária), tendo como contrapartida partes do capital social da sociedade beneficiária.
 
-4 - Para efeitos do número anterior, ramo de actividade é o conjunto de elementos que constituam, do ponto de vista organizacional, uma unidade económica autónoma, ou seja, um conjunto capaz de funcionar pelos seus próprios meios, o qual pode compreender as dívidas contraídas para a sua organização ou funcionamento.
+4 - Para efeitos do número anterior, considera-se 'ramo de actividade':
+
+a) O conjunto de elementos que constituam, do ponto de vista organizacional, uma unidade económica autónoma, ou seja, um conjunto capaz de funcionar pelos seus próprios meios, o qual pode compreender as dívidas contraídas para a sua organização ou funcionamento;
+
+b) A detenção e gestão de participações em sociedades que desenvolvam actividades no mesmo ramo, desde que tais participações correspondam a, pelo menos, 10% do capital com direito de voto da sociedade participada ou que o valor de aquisição de cada participação não seja inferior a (euro) 5000000, de acordo com o último balanço aprovado.
 
 5 - Considera-se permuta de partes sociais a operação pela qual uma sociedade (sociedade adquirente) adquire uma participação no capital social de outra (sociedade adquirida), que tem por efeito conferir-lhe a maioria dos direitos de voto desta última, mediante a atribuição aos sócios desta, em troca dos seus títulos, de partes representativas do capital social da primeira sociedade e, eventualmente, de uma quantia em dinheiro não superior a 10% do valor nominal ou, na falta de valor nominal, do valor contabilístico equivalente ao nominal dos títulos entregues em troca.
 
@@ -33,5 +37,7 @@ b) Sociedade ou sociedades de outros Estados membros da União Europeia, desde q
 9 - Às fusões e cisões, efectuadas nos termos legais, de sujeitos passivos do IRC residentes em território português que não sejam sociedades e aos respectivos membros, bem como às entradas de activos e permutas de partes sociais em que intervenha pessoa colectiva que não seja sociedade, é aplicável, com as necessárias adaptações, o regime da presente subsecção, na parte respectiva.
 
 10 - O regime especial estabelecido não se aplica, total ou parcialmente, quando se conclua que as operações abrangidas pelo mesmo tiveram como principal objectivo ou como um dos principais objectivos a evasão fiscal, o que pode considerar-se verificado, nomeadamente, nos casos em que as sociedades intervenientes não tenham a totalidade dos seus rendimentos sujeitos ao mesmo regime de tributação em IRC ou quando as operações não tenham sido realizadas por razões económicas válidas, tais como a reestruturação ou a racionalização das actividades das sociedades que nelas participam, procedendo-se então, se for caso disso, às correspondentes liquidações adicionais de imposto.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12

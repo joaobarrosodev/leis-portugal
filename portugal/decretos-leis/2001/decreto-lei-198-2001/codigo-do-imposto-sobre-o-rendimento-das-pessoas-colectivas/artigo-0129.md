@@ -10,4 +10,6 @@
 
 5 - Sempre que o contribuinte utilize o recurso previsto neste artigo, não pode, em relação à matéria recorrida, socorrer-se dos meios de defesa previstos no artigo anterior, quanto ao acto de liquidação adicional consequente.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

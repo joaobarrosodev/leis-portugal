@@ -18,6 +18,14 @@ g) Rendimentos prediais referidos na alínea c) do n.º 1 do artigo 88.º, quand
 
 h) Rendimentos obtidos por sociedades gestoras de participações sociais (SGPS), de que seja devedora sociedade por elas participada durante pelo menos um ano e a participação não seja inferior a 10% do capital com direito de voto da sociedade participada, quer por si só, quer conjuntamente com participações de outras sociedades em que as SGPS sejam dominantes, resultantes de contratos de suprimento celebrados com aquelas sociedades ou de tomadas de obrigações daquelas.
 
-2 - Não existe ainda obrigação de efectuar a retenção na fonte de IRC, no todo ou em parte, consoante os casos, quando os sujeitos passivos beneficiem de isenção total ou parcial relativa a rendimentos que seriam sujeitos a essa retenção na fonte, feita que seja a prova, pelos sujeitos passivos, perante a entidade pagadora, da isenção de que aproveitam.
+2 - Não existe ainda obrigação de efectuar a retenção na fonte de IRC, no todo ou em parte, consoante os casos, relativamente aos rendimentos referidos no n.º 1 do artigo 88.º, quando os sujeitos passivos beneficiem de isenção total ou parcial ou, por força de uma convenção destinada a eliminar a dupla tributação celebrada por Portugal, a competência para a tributação dos rendimentos auferidos por um residente do outro Estado contratante não seja atribuída ao Estado da fonte ou o seja apenas de forma limitada.
+
+3 - Nas situações referidas no número anterior, os beneficiários dos rendimentos devem fazer prova perante a entidade que se encontra obrigada a efectuar a retenção na fonte, da verificação dos pressupostos legais de que depende a isenção ou dos que resultem de convenção destinada a eliminar a dupla tributação, consistindo neste último caso, na apresentação de um formulário de modelo a aprovar por despacho do Ministro das Finanças certificado pelas autoridades competentes do respectivo Estado de residência.
+
+4 - Quando não seja efectuada a prova até ao termo do prazo estabelecido para a entrega do imposto, fica o substituto tributário obrigado a entregar a totalidade do imposto que deveria ter sido deduzido nos termos da lei.
+
+5 - O sujeito passivo não residente, quando não tenha efectuado a prova no prazo referido no número anterior, pode requerer à Direcção-Geral dos Impostos o reconhecimento dos benefícios resultantes de convenção destinada a eliminar a dupla tributação e solicitar o reembolso do imposto retido na fonte, no prazo de dois anos a contar da data da verificação do facto gerador do imposto, mediante apresentação de formulário de modelo a aprovar por despacho do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

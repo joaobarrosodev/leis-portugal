@@ -28,10 +28,12 @@ c) Rendimentos a seguir mencionados cujo devedor tenha residência, sede ou dire
 
 8) Rendimentos provenientes de operações relativas a instrumentos financeiros derivados;
 
-d) Rendimentos derivados do exercício em território português da actividade de profissionais de espectáculos ou desportistas, excepto quando seja feita prova de que estes não controlam directa ou indirectamente a entidade que obtém o rendimento.
+d) Rendimentos derivados do exercício em território português da actividade de profissionais de espectáculos ou desportistas.
 
 4 - Não se consideram obtidos em território português os rendimentos enumerados na alínea c) do número anterior quando os mesmos constituam encargo de estabelecimento estável situado fora desse território relativo à actividade exercida por seu intermédio e, bem assim, quando não se verificarem essas condições, os rendimentos referidos no n.º 7) da mesma alínea, quando os serviços de que derivam, sendo realizados integralmente fora do território português, não respeitem a bens situados nesse território nem estejam relacionados com estudos, projectos, apoio técnico ou à gestão, serviços de contabilidade ou auditoria e serviços de consultoria, organização, investigação e desenvolvimento em qualquer domínio.
 
 5 - Para efeitos do disposto neste Código, o território português compreende também as zonas onde, em conformidade com a legislação portuguesa e o direito internacional, a República Portuguesa tem direitos soberanos relativamente à prospecção, pesquisa e exploração dos recursos naturais do leito do mar, do seu subsolo e das águas sobrejacentes.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

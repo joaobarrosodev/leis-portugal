@@ -24,7 +24,7 @@ h) Rendimentos referidos no n.º 4 do artigo 101.º do Código do IRS, nas condi
 
 a) Quando, nos termos dos artigos 9.º e 10.º, ou nas situações previstas no Estatuto dos Benefícios Fiscais, se excluam da isenção de IRC todos ou parte dos rendimentos de capitais;
 
-b) Quando, não se tratando de rendimentos prediais, o titular dos rendimentos seja entidade não residente que não tenha estabelecimento estável em território português ou que, tendo-o, esses rendimentos não lhe sejam imputáveis.
+b) Quando, não se tratando de rendimentos prediais, nem dos rendimentos previstos na alínea h) do n.º 1, o titular dos rendimentos seja entidade não residente que não tenha estabelecimento estável em território português ou que, tendo-o, esses rendimentos não lhe sejam imputáveis.
 
 4 - As retenções na fonte de IRC são efectuadas às taxas previstas para efeitos de retenções na fonte de IRS, relativas a residentes em território português, aplicando-se aos rendimentos referidos na alínea d) do n.º 1 a taxa de 20%.
 
@@ -33,5 +33,11 @@ b) Quando, não se tratando de rendimentos prediais, o titular dos rendimentos s
 6 - A obrigação de efectuar a retenção na fonte de IRC ocorre na data que estiver estabelecida para obrigação idêntica no Código do IRS ou, na sua falta, na data da colocação à disposição dos rendimentos, devendo as importâncias retidas ser entregues ao Estado até ao dia 20 do mês seguinte àquele em que foram deduzidas e essa entrega ser feita nos termos estabelecidos no Código do IRS ou em legislação complementar.
 
 7 - A retenção na fonte a que se refere a alínea f) do n.º 1 tem lugar sempre que o titular dos rendimentos aí mencionados não faça prova junto da entidade devedora dos mesmos, antes da sua colocação à disposição, de que não é controlado directa ou indirectamente pelos profissionais de espectáculos ou desportistas.
+
+8 - Tratando-se de rendimentos de valores mobiliários sujeitos a registo ou depósito, emitidos por entidades residentes em território português, a obrigação de efectuar a retenção na fonte é da responsabilidade das entidades registadoras ou depositárias.
+
+Artigo 90.º
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -1,6 +1,12 @@
-###### Artigo 46.º — Dupla tributação económica
+###### Artigo 46.º — Eliminação da dupla tributação económica de lucros distribuídos
 
-1 - Para efeitos de determinação do lucro tributável das sociedades comerciais ou civis sob forma comercial, cooperativas e empresas públicas, com sede ou direcção efectiva em território português, são deduzidos os rendimentos, incluídos na base tributável, correspondentes a lucros distribuídos por entidades com sede ou direcção efectiva no mesmo território, sujeitas e não isentas de IRC ou sujeitas ao imposto referido no artigo 7.º, nas quais o sujeito passivo detenha directamente uma participação no capital não inferior a 10% e desde que esta participação tenha permanecido na sua titularidade, de modo ininterrupto, durante o ano anterior à data da colocação à disposição dos lucros ou, se detida há menos tempo, desde que a participação seja mantida durante o tempo necessário para completar aquele período.
+1 - Na determinação do lucro tributável das sociedades comerciais ou civis sob forma comercial, cooperativas e empresas públicas, com sede ou direcção efectiva em território português, são deduzidos os rendimentos, incluídos na base tributável, correspondentes a lucros distribuídos, desde que sejam verificados os seguintes requisitos:
+
+a) A sociedade que distribui os lucros tenha a sede ou direcção efectiva no mesmo território e esteja sujeita e não isenta de IRC ou esteja sujeita ao imposto referido no artigo 7.º;
+
+b) A entidade beneficiária não seja abrangida pelo regime da transparência fiscal previsto no artigo 6.º;
+
+c) A entidade beneficiária detenha directamente uma participação no capital da sociedade que distribui os lucros não inferior a 10% ou com um valor de aquisição não inferior a (euro) 20000000 e esta tenha permanecido na sua titularidade, de modo ininterrupto, durante o ano anterior à data da colocação à disposição dos lucros ou, se detida há menos tempo, desde que a participação seja mantida durante o tempo necessário para completar aquele período.
 
 2 - O disposto no número anterior é aplicável, independentemente da percentagem de participação e do prazo em que esta tenha permanecido na sua titularidade, aos rendimentos de participações sociais em que tenham sido aplicadas as reservas técnicas das sociedades de seguros e das mútuas de seguros e, bem assim, aos rendimentos das seguintes sociedades:
 
@@ -26,8 +32,10 @@ a) A definição de entidade residente é a que resulta da legislação fiscal d
 
 b) O critério de participação no capital referido no n.º 1 é substituído pelo da detenção de direitos de voto quando este estiver estabelecido em acordo bilateral.
 
-7 - No caso de entidades com sede ou direcção efectiva em território português que não preencham os requisitos do n.º 1 e, bem assim, nos rendimentos que o associado aufira da associação à quota, a dedução é apenas de 50% dos rendimentos incluídos na base tributável correspondentes a lucros sempre que distribuídos por entidade com sede ou direcção efectiva no mesmo território, sujeita e não isenta de IRC.
+7 - A dedução a que se refere o n.º 1 é apenas de 50% dos rendimentos incluídos na base tributável correspondentes a lucros distribuídos quando não se verifique qualquer dos requisitos previstos nas alíneas b) e c) do mesmo número e, bem assim, relativamente aos rendimentos que o associado aufira da associação à quota e desde que se verifique, em qualquer dos casos, o requisito da alínea a) do n.º 1.
 
 8 - Se a detenção da participação mínima referida no n.º 1 deixar de se verificar antes de completado o período de um ano aí mencionado, deve corrigir-se a dedução em conformidade com o disposto no número anterior, ou anular-se a mesma, sem prejuízo da consideração do crédito imposto por dupla tributação internacional a que houver lugar, de acordo com o disposto no artigo 85.º, respectivamente.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

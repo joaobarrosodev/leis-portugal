@@ -474,7 +474,7 @@
 
 ##### Subsecção VII — Dedução de lucros anteriormente tributados
 
-[Artigo 46.º — Dupla tributação económica](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0046.md)
+[Artigo 46.º — Eliminação da dupla tributação económica de lucros distribuídos](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0046.md)
 
 ##### Subsecção VIII — Dedução de prejuízos
 
@@ -573,6 +573,12 @@
 > Aditado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 [Artigo 79.º-A — Carteiras de investimento das empresas de seguros](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0079-a.md)
+
+##### Subsecção IX — Competência para a determinação da matéria colectável
+
+> Aditado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
+[Artigo 79.º-B — Competência para a determinação da matéria colectável no âmbito da avaliação directa](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0079-b.md)
 
 ### Capítulo IV — Taxas
 
@@ -673,6 +679,8 @@
 [Artigo 119.º — Deveres de cooperação dos organismos oficiais e de outras entidades](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0119.md)
 
 [Artigo 120.º — Obrigações das entidades que devam efectuar retenções na fonte](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0120.md)
+
+[Artigo 120.º-A — Obrigações acessórias relativas a valores mobiliários](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0120-a.md)
 
 [Artigo 121.º — Processo de documentação fiscal](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0121.md)
 

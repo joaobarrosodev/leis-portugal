@@ -24,6 +24,10 @@ j) Os juros e outras formas de remuneração de suprimentos e empréstimos feito
 
 2 - Tratando-se de sociedades de profissionais sujeitas ao regime de transparência fiscal, para efeitos de dedução dos correspondentes encargos, poderá ser fixado por portaria do Ministro das Finanças o número máximo de veículos e o respectivo valor.
 
+3 - A diferença negativa entre as mais-valias e as menos-valias realizadas mediante a transmissão onerosa de partes de capital, incluindo a sua remissão e amortização com redução de capital, concorre para a formação do lucro tributável em apenas metade do seu valor.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
 > Alterado pelo/a Artigo 22.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, 1º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

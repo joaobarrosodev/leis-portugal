@@ -18,12 +18,14 @@ c) Na transferência de estabelecimentos estáveis situados em território portu
 
 6 - Sempre que, durante o período de aplicação do regime especial de tributação dos grupos de sociedades previsto no artigo 63.º ou imediatamente após o seu termo, e em resultado de uma operação de fusão envolvendo a totalidade das sociedades abrangidas por aquele regime, uma das sociedades pertencentes ao grupo incorpore as restantes ou haja lugar à constituição de uma nova sociedade, pode o Ministro das Finanças, a requerimento da sociedade dominante apresentado no prazo de 90 dias após o registo da fusão, autorizar que os prejuízos fiscais do grupo ainda por deduzir possam ser deduzidos do lucro tributável da sociedade incorporante ou da nova sociedade resultante da fusão, nas condições referidas nos números anteriores.
 
-7 - O requerimento referido no n.º 1, quando acompanhado dos elementos previstos no n.º 2, considera-se tacitamente deferido se a decisão não for proferida no prazo de três meses a contar da sua apresentação, sem prejuízo das disposições legais antiabuso eventualmente aplicáveis.
+7 - O requerimento referido no n.º 1, quando acompanhado dos elementos previstos no n.º 2, considera-se tacitamente deferido se a decisão não for proferida no prazo de seis meses a contar da sua apresentação, sem prejuízo das disposições legais antiabuso eventualmente aplicáveis.
 
 8 - Para efeitos do cômputo do prazo referido no número anterior, considera-se que o mesmo se suspende sempre que o procedimento estiver parado por motivo imputável ao requerente.
 
 9 - No caso de ocorrer o deferimento tácito, a dedução dos prejuízos fiscais considera-se automaticamente escalonada por um período mínimo de três anos, não podendo em cada um dos dois primeiros praticar-se dedução superior a um terço do total dos prejuízos.
 
 10 - A limitação referida na parte final do número anterior não se aplica na medida em que importe perda do direito à dedução por aplicação do disposto no artigo 47.º
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12

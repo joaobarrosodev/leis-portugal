@@ -2,10 +2,12 @@
 
 1 - Nos casos de liquidação efectuada pela Direcção-Geral dos Impostos, o contribuinte é notificado para pagar o imposto e juros que se mostrem devidos, no prazo de 30 dias a contar da notificação.
 
-2 - A notificação a que se refere o número anterior é feita por carta registada, com aviso de recepção, nos termos do Código de Procedimento e de Processo Tributário.
+2 - A notificação a que se refere o número anterior é feita nos termos do Código de Procedimento e de Processo Tributário.
 
 3 - Não sendo pago o imposto no prazo estabelecido no n.º 1, começam a correr imediatamente juros de mora sobre o valor da dívida.
 
 4 - Decorrido o prazo no n.º 1 sem que se mostre efectuado o respectivo pagamento, há lugar a procedimento executivo.
 
 5 - Se a liquidação referida no n.º 1 der lugar a reembolso de imposto, o mesmo é efectuado nos termos dos n.os 3 e 6 do artigo 96.º
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, 2º Suplemento, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
