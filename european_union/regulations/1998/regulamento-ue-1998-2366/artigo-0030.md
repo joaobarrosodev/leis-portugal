@@ -8,7 +8,7 @@ Complementarmente, proceder-se-á a uma verificação sumária da existência do
 
 — 10 % em 1999/2000,
 
-— [**►M3**](http://publications.europa.eu/resource/celex/32001R2070) 20 % de 2000/2001 a 2003/2004**◄**.
+— 20 % de 2000-2001 a 2004-2005.
 
 2. A verificação aprofundada comportará:
 
