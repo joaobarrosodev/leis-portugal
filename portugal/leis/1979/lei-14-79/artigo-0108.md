@@ -12,8 +12,10 @@ d) Seis presidentes de assembleia ou secção de voto designados pelo governador
 
 e) Um chefe de secretaria judicial da sede do círculo eleitoral, escolhido pelo presidente, que serve de secretário, sem voto.
 
-2 - A assembleia deve estar constituída até à antevéspera da eleição, dando-se imediato conhecimento público dos nomes dos cidadãos que a compõem, através de edital a afixar à porta do governo civil ou, nas regiões autónomas, à porta de edifício que o Ministro da República para o efeito indicar. As designações previstas nas alíneas c) e d) do número anterior deverão ser comunicadas ao presidente até três dias antes da eleição.
+2 - A assembleia de apuramento geral deve estar constituída até à antevéspera da eleição, dando-se imediato conhecimento público dos nomes dos cidadãos que a compõem, através de edital a afixar à porta dos edifícios para o efeito designados nos termos do artigo anterior. As designações previstas nas alíneas c) e d) do número anterior deverão ser comunicadas ao presidente até três dias antes da eleição.
 
 3 - Os candidatos e os mandatários das listas podem assistir, sem voto, mas com direito de reclamação, protesto ou contraprotesto, aos trabalhos da assembleia de apuramento geral.
 
 4 - Os cidadãos que façam parte das assembleias de apuramento geral são dispensados do dever de comparência ao respectivo emprego ou serviço durante o período de funcionamento daquelas, sem prejuízo de todos os seus direitos ou regalias, incluindo o direito à retribuição, desde que provem o exercício de funções através de documento assinado pelo presidente da assembleia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524), em vigor a partir de 1995-04-12

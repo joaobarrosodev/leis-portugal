@@ -1,11 +1,21 @@
 ###### Artigo 5.º — Inelegibilidades gerais
 
-1 - São inelegíveis para a Assembleia da República:
+São inelegíveis para a Assembleia da República:
 
-a) Os magistrados judiciais ou do Ministério Público em efectividade de serviço;
+a) O Presidente da República;
 
-b) Os militares e os elementos das forças militarizadas pertencentes aos quadros permanentes, enquanto prestarem serviço activo;
+b) Os governadores civis e vice-governadores em exercício de funções;
 
-c) Os diplomatas de carreira em efectividade de serviço.
+c) Os magistrados judiciais ou do Ministério Público em efectividade de serviço;
 
-2 - São ainda inelegíveis os abrangidos pelo artigo 308.º da Constituição, nos termos e pelo período aí previstos.
+d) Os juízes em exercício de funções não abrangidos pela alínea anterior;
+
+e) Os militares e os elementos das forças militarizadas pertencentes aos quadros permanentes, enquanto prestarem serviço activo;
+
+f) Os diplomatas de carreira em efectividade de serviço;
+
+g) Aqueles que exerçam funções diplomáticas à data da apresentação das candidaturas, desde que não incluídos na alínea anterior;
+
+h) Os membros da Comissão Nacional de Eleições.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524), em vigor a partir de 1995-04-12

@@ -12,7 +12,7 @@ c) As deliberações tomadas pela mesa durante as operações;
 
 d) O número total de eleitores inscritos e o de votantes;
 
-e) Os números de inscrição no recenseamento dos eleitores que não votaram e dos que votaram por correspondência;
+e) O número de inscrição no recenseamento dos eleitores que votaram antecipadamente;
 
 f) O número e o nome dos eleitores cujo duplicado do recibo de voto por correspondência referido no n.º 11 do artigo 79.º tenha sido recebido sem que à mesa tenha chegado o correspondente boletim de voto, ou vice-versa;
 
@@ -25,3 +25,5 @@ i) As divergências de contagem, se as houver, a que se refere o n.º 3 do artig
 j) O número de reclamações, protestos e contraprotestos apensos à acta;
 
 l) Quaisquer outras ocorrências que a mesa julgar dever mencionar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524), em vigor a partir de 1995-04-12

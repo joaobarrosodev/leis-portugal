@@ -26,7 +26,7 @@
 
 [Artigo 8.º — Direito a dispensa de funções](artigo-0008.md)
 
-[Artigo 9.º — Incompatibilidades](artigo-0009.md)
+[Artigo 9.º — Obrigatoriedade de suspensão do mandato](artigo-0009.md)
 
 [Artigo 10.º — Imunidades](artigo-0010.md)
 
@@ -70,9 +70,9 @@
 
 [Artigo 22.º-A — Decisão](artigo-0022-a.md)
 
-[Artigo 23.º — Apresentação de candidaturas](artigo-0023.md)
+[Artigo 23.º — (Apresentação de candidaturas)](artigo-0023.md)
 
-[Artigo 24.º — Requisitos de apresentação](artigo-0024.md)
+[Artigo 24.º — (Requisitos de apresentação)](artigo-0024.md)
 
 [Artigo 25.º — Mandatários das listas](artigo-0025.md)
 
@@ -110,7 +110,7 @@
 
 ### Capítulo III — Constituição das assembleias de voto
 
-[Artigo 40.º — Assembleias de voto](artigo-0040.md)
+[Artigo 40.º — (Assembleias de voto)](artigo-0040.md)
 
 [Artigo 41.º — Dia e hora das assembleias de voto](artigo-0041.md)
 
@@ -118,7 +118,7 @@
 
 [Artigo 43.º — Editais sobre as assembleias de voto](artigo-0043.md)
 
-[Artigo 44.º — Mesas das assembleias e secções de voto](artigo-0044.md)
+[Artigo 44.º — (Mesas das assembleias e secções de voto)](artigo-0044.md)
 
 [Artigo 45.º — Delegados das listas](artigo-0045.md)
 
@@ -130,7 +130,9 @@
 
 [Artigo 49.º — Permanência na mesa](artigo-0049.md)
 
-[Artigo 50.º — Poderes dos delegados das listas](artigo-0050.md)
+[Artigo 50.º — Poderes dos delegados](artigo-0050.md)
+
+[Artigo 50.º-A — Imunidades e direitos](artigo-0050-a.md)
 
 [Artigo 51.º — Cadernos de recenseamento](artigo-0051.md)
 
@@ -152,7 +154,7 @@
 
 [Artigo 58.º — Liberdade de expressão e de informação](artigo-0058.md)
 
-[Artigo 59.º — Liberdade de reunião](artigo-0059.md)
+[Artigo 59.º — (Liberdade de reunião)](artigo-0059.md)
 
 [Artigo 60.º — Proibição da divulgação de sondagens](artigo-0060.md)
 
@@ -206,6 +208,12 @@
 
 [Artigo 79.º — Pessoalidade e presencialidade do voto](artigo-0079.md)
 
+[Artigo 79.º-A — Voto antecipado](artigo-0079-a.md)
+
+[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes.](artigo-0079-b.md)
+
+[Artigo 79.º-C — Modo de exercício por doentes internados e por presos](artigo-0079-c.md)
+
 [Artigo 80.º — Unicidade do voto](artigo-0080.md)
 
 [Artigo 81.º — Direito e dever de votar](artigo-0081.md)
@@ -222,15 +230,15 @@
 
 [Artigo 86.º — Abertura da votação](artigo-0086.md)
 
-[Artigo 87.º — Votos por correspondência](artigo-0087.md)
+[Artigo 87.º — Procedimento da mesa em relação aos votos antecipados](artigo-0087.md)
 
 [Artigo 88.º — Ordem da votação](artigo-0088.md)
 
 [Artigo 89.º — Continuidade das operações eleitorais e encerramento da votação](artigo-0089.md)
 
-[Artigo 90.º — (Não realização da votação em qualquer assembleia de voto)](artigo-0090.md)
+[Artigo 90.º — Não realização da votação em qualquer assembleia de voto](artigo-0090.md)
 
-[Artigo 91.º — Polícia da assembleia de voto](artigo-0091.md)
+[Artigo 91.º — Polícia das assembleias de voto](artigo-0091.md)
 
 [Artigo 92.º — Proibição de propaganda](artigo-0092.md)
 
@@ -242,9 +250,9 @@
 
 [Artigo 96.º — Modo como vota cada eleitor](artigo-0096.md)
 
-[Artigo 97.º — (Voto dos cegos e deficientes)](artigo-0097.md)
+[Artigo 97.º — Voto dos deficientes](artigo-0097.md)
 
-[Artigo 98.º — Voto em branco ou nulo](artigo-0098.md)
+[Artigo 98.º — Voto branco ou nulo](artigo-0098.md)
 
 [Artigo 99.º — Dúvidas, reclamações, protestos e contraprotestos](artigo-0099.md)
 
@@ -268,7 +276,7 @@
 
 #### Secção II — Apuramento geral
 
-[Artigo 107.º — (Apuramento geral do círculo)](artigo-0107.md)
+[Artigo 107.º — Apuramento geral do círculo](artigo-0107.md)
 
 [Artigo 108.º — Assembleia de apuramento geral](artigo-0108.md)
 
@@ -334,9 +342,9 @@
 
 [Artigo 132.º — Violação dos deveres das estações privadas de rádio](artigo-0132.md)
 
-[Artigo 133.º — Utilização abusiva do tempo de antena](artigo-0133.md)
+[Artigo 133.º — Suspensão do direito de antena](artigo-0133.md)
 
-[Artigo 134.º — Suspensão do direito de antena](artigo-0134.md)
+[Artigo 134.º — Processo de suspensão do exercício do direito de antena](artigo-0134.md)
 
 [Artigo 135.º — Violação da liberdade de reunião eleitoral](artigo-0135.md)
 
@@ -424,7 +432,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Recibo a que se refere o n.º 11 do artigo 79.º](anexo-i/anexo.md)
+[Anexo I — (Recibo a que se refere o n.º 11 do artigo 79.º)](anexo-i/anexo.md)
 
 [Assinatura](anexo-i/assinatura.md)
 
