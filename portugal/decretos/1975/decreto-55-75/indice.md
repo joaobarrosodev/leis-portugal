@@ -8,11 +8,11 @@
 
 #### Secção I — Livros e verbetes
 
-[Artigo 1.º — (Livro de serviços de registo)](regulamento-do-registo-de-automoveis/artigo-0001.md)
+[Artigo 1.º — (Livro de registos e talonário de apresentações)](regulamento-do-registo-de-automoveis/artigo-0001.md)
 
-[Artigo 2.º — (Desdobramento do livro de registos)](regulamento-do-registo-de-automoveis/artigo-0002.md)
+[Artigo 2.º — (Desdobramento do livro de registos e do talonário de apresentações)](regulamento-do-registo-de-automoveis/artigo-0002.md)
 
-[Artigo 3.º — (Encadernação e numeração dos livros)](regulamento-do-registo-de-automoveis/artigo-0003.md)
+[Artigo 3.º — (Encadernação e numeração dos livros e talonários)](regulamento-do-registo-de-automoveis/artigo-0003.md)
 
 [Artigo 4.º — (Legalização e selagem)](regulamento-do-registo-de-automoveis/artigo-0004.md)
 
@@ -36,7 +36,7 @@
 
 #### Secção II — Requerimentos
 
-[Artigo 11.º — (Requisitos dos requerimentos)](regulamento-do-registo-de-automoveis/artigo-0011.md)
+[Artigo 11.º — (Requerimentos)](regulamento-do-registo-de-automoveis/artigo-0011.md)
 
 [Artigo 12.º — (Dispensa de reconhecimento de assinaturas)](regulamento-do-registo-de-automoveis/artigo-0012.md)
 
@@ -54,7 +54,7 @@
 
 [Artigo 18.º — (Elementos a anotar no título)](regulamento-do-registo-de-automoveis/artigo-0018.md)
 
-[Artigo 19.º — (Lançamento e rubrica das anotações)](regulamento-do-registo-de-automoveis/artigo-0019.md)
+[Artigo 19.º — (Lançamento das anotações)](regulamento-do-registo-de-automoveis/artigo-0019.md)
 
 [Artigo 20.º — (Continuação das anotações em novo exemplar)](regulamento-do-registo-de-automoveis/artigo-0020.md)
 

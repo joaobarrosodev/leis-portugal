@@ -12,6 +12,8 @@ d) A residência habitual ou sede da pessoa ou sociedade proprietária ou usufru
 
 2. A anotação do direito de propriedade ou usufruto consistirá na simples indicação da qualidade de proprietário ou usufrutuário do titular do direito registado; tratando-se de registo de compropriedade, no caso de as quotas-partes dos comproprietários serem desiguais, indicar-se-á a fracção pertencente a cada um dos comproprietários.
 
-3. No caso de transmissão de veículo com reserva do direito de propriedade, da anotação, além do nome ou denominação do comprador e do vendedor, deve constar a menção do evento cuja verificação limita a reserva convencionada.
+3. (Revogado).
 
-4. Tratando-se de registo de hipoteca, a anotação deve conter, em especial, a menção da quantia global assegurada.
+4. (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27

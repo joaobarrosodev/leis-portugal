@@ -1,7 +1,9 @@
 ###### Artigo 38.º — (Anotação de apresentação em conservatória intermediária)
 
-1. A repartição intermediária lavrará nota de apresentação, no competente livro, do requerimento recebido, fazendo dela constar a conservatória para onde vai ser enviado, e, depois de anotar no requerimento apresentado o número e a estação emissora do respectivo vale do correio, remetê-lo-á, com os demais documentos, dentro do prazo de dois dias, à conservatória competente.
+1 - A repartição intermediária lavrará nota de apresentação, no competente livro, do requerimento recebido, fazendo dela constar a conservatória para onde vai ser enviado e remetê-lo-á, com os demais documentos, dentro do prazo de 2 dias, à conservatória competente.
 
 2. A conservatória intermediária deve passar e entregar ao apresentante, nas condições previstas no artigo 23.º, guia de substituição do livrete e do título de registo que lhe hajam sido entregues.
 
 3. A apresentação efectuada nos termos deste artigo não confere nenhum direito de prioridade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27

@@ -7,3 +7,9 @@
 3. Logo após ser lavrado o registo, será este facto anotado na margem superior do requerimento ou do documento que lhe tenha servido de base, em termos idênticos aos previstos nos números anteriores.
 
 4. A anotação a que se refere o número anterior pode efectuar-se por qualquer processo gráfico e deve ser rubricada pelo conservador ou pelo ajudante.
+
+5 - Nas conservatórias em que o serviço de registos tenha sido submetido a tratamento automático, o registo de direito ou facto a ele sujeito efectua-se pela sua gravação em suporte magnético.
+
+6 - Nas conservatórias referidas no número anterior, os factos ou direitos cujo registo fica excluído da automatização registar-se-ão mediante o simples lançamento no talão da respectiva apresentação do vocábulo «Registado» ou «Registada» e da rubrica do conservador ou do ajudante competente, sendo ao vocábulo referido aditada a palavra «provisoriamente», no caso de se tratar de registo provisório por natureza.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 36/82 - Diário da República n.º 141/1982, Série I de 1982-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/36-1982-395312), em vigor a partir de 1982-06-27
