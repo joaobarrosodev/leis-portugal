@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-31 | Regulamento (CEE) nº 3950/92 do Conselho, de 28 de Dezembro de 1992 |
+| 2004-04-01 | leis-portugal (ato por identificar) |
