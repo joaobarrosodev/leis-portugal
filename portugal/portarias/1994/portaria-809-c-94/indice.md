@@ -4,8 +4,6 @@
 
 [Assinatura](assinatura.md)
 
-## Anexo — Regulamento de Aplicação da Medida de Apoio as Explorações Agrícolas
-
 ### Capítulo I — Disposições iniciais
 
 [Artigo 1.º](anexo/artigo-0001.md)

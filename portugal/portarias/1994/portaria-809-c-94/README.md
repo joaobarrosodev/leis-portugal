@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-05-22 | Portaria n.º 467/95 |
 | 1995-08-22 | Portaria n.º 990/95 |
 | 1998-01-12 | Portaria n.º 14-A/98 |
+| 1998-02-24 | Portaria n.º 83/98 |
