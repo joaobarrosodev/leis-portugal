@@ -1,0 +1,9 @@
+###### Artigo 17.º — Transferências de quantidades de referência juntamente com as terras
+
+1. As quantidades de referência individuais são transferidas com a exploração para os produtores que a retomem, em caso de venda, arrendamento, transmissão por herança ou herança antecipada, ou de qualquer outra transferência que tenha efeitos jurídicos comparáveis para os produtores, segundo regras a determinar pelos Estados-Membros tendo em conta as superfícies utilizadas para a produção leiteira ou outros critérios objectivos e eventuais acordos entre as partes. A parte da quantidade de referência que eventualmente não seja transferida com a exploração será acrescentada à reserva nacional.
+
+2. Sempre que, nos termos do n.o 1, tenham sido ou sejam transferidas quantidades de referência através de arrendamentos rurais ou por outros meios que tenham efeitos jurídicos comparáveis, os Estados-Membros podem determinar, com base em critérios objectivos e para que as quantidades de referência sejam exclusivamente atribuídas aos produtores, que a quantidade de referência não seja transferida juntamente com a exploração.
+
+3. Em caso de transferência de terras para autoridades públicas e/ou por motivos de utilidade pública ou quando a transferência for efectuada para fins não agrícolas, os Estados-Membros preverão a aplicação das disposições necessárias à salvaguarda dos legítimos interesses das partes e, nomeadamente, que o produtor que sai tenha condições para prosseguir a produção leiteira, caso pretenda fazê-lo.
+
+4. Na ausência de acordo entre as partes, no caso de arrendamentos rurais que caduquem sem recondução possível em condições análogas ou em situações com efeitos jurídicos comparáveis, as quantidades de referência individuais disponíveis serão transferidas, total ou parcialmente, para os produtores que os retomem, segundo disposições adoptadas ou a adoptar pelos Estados-Membros, tendo em conta os interesses legítimos das partes.

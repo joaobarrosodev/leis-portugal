@@ -1,0 +1,7 @@
+###### Artigo 11.º — Papel dos compradores
+
+1. O comprador é responsável pela cobrança, junto dos produtores, das contribuições por estes devidas a título da imposição e deve pagar ao organismo competente do Estado-Membro, antes de uma data a fixar e de acordo com modalidades a estabelecer nos termos do n.o 2 do artigo 23.o, o montante dessas contribuições, que deve reter sobre o preço do leite pago aos produtores responsáveis pela superação ou, se tal não for possível, cobrar por qualquer outro meio adequado.
+
+2. Se um ou vários compradores forem substituídos, no todo ou em parte, por um só comprador, as quantidades de referência individuais dos produtores serão tomadas em consideração para o remanescente do período de doze meses em curso, após dedução das quantidades já entregues e tendo em conta o seu teor de matéria gorda. As mesmas disposições são aplicáveis sempre que um produtor passe de um comprador para outro.
+
+3. Se, durante o período de referência, as quantidades entregues por um produtor excederem a sua quantidade de referência, o Estado-Membro pode decidir, segundo modalidades por ele estabelecidas, que, a título de adiantamento sobre a contribuição do produtor para a imposição, o comprador deduza uma parte do preço do leite nas entregas desse produtor que superem a sua quantidade de referência disponível para entrega. O Estado-Membro pode prever disposições específicas que permitam aos compradores deduzir esse adiantamento no caso de os produtores efectuarem entregas a vários compradores.
