@@ -18,4 +18,6 @@ e) Tratando-se de operações incluídas na alínea e) do n.º 1 do artigo 2.º,
 
 4 - A rentabilidade financeira do projecto será verificada para períodos de análise iguais à vida útil das instalações não superiores a 20 anos, excepto para as operações referentes a centrais mini-hídricas, para as quais esse período máximo será de 30 anos.
 
-5 - A execução do projecto deverá ter lugar durante o período de vigência do Quadro Comunitário de Apoio.
+5 - As operações candidatas deverão ter lugar durante o período de vigência do Quadro Comunitário de Apoio para 1994-1999.
+
+> Alterado pelo/a Artigo 1.º do/a [Despacho Normativo n.º 18/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-1997-529430), publicado em 1997-04-04.
