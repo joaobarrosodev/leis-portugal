@@ -51,3 +51,5 @@ b) A disponibilização e o uso dos sistemas de fornecimento de energia e fluido
 c) A utilização do domínio público e das infra-estruturas e estruturas de parqueamento, com exclusão do fornecimento de condutores e de meios de manobra do equipamento rolante parqueado.
 
 4 - São sujeitos passivos destas taxas os requisitantes dos serviços e bens fornecidos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

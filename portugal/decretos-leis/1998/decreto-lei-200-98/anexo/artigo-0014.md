@@ -13,3 +13,5 @@ b) A GT e o tempo (T) de permanência da embarcação ou navio no porto.
 4 - As avenças devidas pelas embarcações de recreio referidas no n.º 2, quando não utilizem os locais a elas especificamente destinados, e restantes embarcações serão proporcionais à área ocupada e ao número de dias de avença.
 
 5 - São sujeitos passivos desta componente da taxa de uso do porto os armadores, os proprietários das embarcações de pesca ou de recreio ou os respectivos representantes legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -21,3 +21,5 @@ f) Os navios em serviço de baldeação, quando o requeiram.
 4 - As taxas de uso do porto aplicáveis aos navios-tanques destinados ao transporte de ramas e produtos petrolíferos com tanques de lastro segregado serão obrigatoriamente calculadas em função da GT reduzida.
 
 5 - As reduções previstas nos n.os 1 e 3 deste artigo são cumulativas.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -19,3 +19,5 @@ d) Os navios que operem em serviço de curta distância, incluindo os que esteja
 5 - A taxa aplicável será também reduzida em 25% caso o piloto se atrase a entrar a bordo mais de trinta minutos em relação à hora para que o serviço foi requisitado.
 
 6 - As percentagens previstas nos n.os 4 e 5 têm carácter supletivo, podendo as autoridades portuárias estabelecer outra redução, dentro dos limites fixados nos termos do n.º 5 do artigo 10.º
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

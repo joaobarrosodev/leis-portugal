@@ -15,3 +15,5 @@
 7 - Considera-se serviço de correr ao longo do cais ou de outras estruturas de atracação, a prestar apenas se e quando pedido pelo comandante do navio servido, a manobra efectuada pela embarcação ou navio para mudar de local de estacionamento na mesma estrutura, sem deixar de ter contacto com ela.
 
 8 - Em qualquer dos serviços mencionados nos números anteriores estão incluídos os custos do transporte do piloto da estação ao navio, por lancha, e respectivo regresso.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

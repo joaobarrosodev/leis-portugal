@@ -9,3 +9,5 @@ b) Ocorram operações de embarque, desembarque e trânsito de passageiros e as 
 c) Sejam usadas instalações portuárias nas operações de movimentação e venda de pescado.
 
 2 - As taxas de movimentação de cargas integram a utilização dos meios operacionais e humanos necessários à execução da operação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -9,3 +9,5 @@
 4 - A autoridade portuária poderá ainda, para efeitos de fixação das taxas unitárias referidas nos n.os 2 e 3 deste artigo, diferenciar a situação de embarque ou desembarque.
 
 5 - São sujeitos passivos desta componente da taxa de uso do porto os donos da carga ou os respectivos representantes legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

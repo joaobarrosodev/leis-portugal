@@ -19,3 +19,5 @@ a) Inspecção e desembaraço de cargas recebidas ou expedidas por terra, para e
 b) Inspecção e desembaraço de cargas recebidas ou expedidas por mar, para efeitos de sanidade animal ou vegetal.
 
 5 - Os serviços das autoridades de saúde, de sanidade animal e de sanidade vegetal serão prestados tendo como objectivo o cumprimento do Regulamento Sanitário Internacional e demais legislação aplicável.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -21,3 +21,5 @@ g) Dimensão dos navios ou embarcações: GT.
 3 - Os serviços prestados ao navio e à carga pelas autoridades aduaneira, marítima, de saúde ou de sanidade animal ou vegetal essencialmente com recurso a meios humanos deverão ser organizados em pacote e taxados com base no tempo normal necessário, medido em homens vezes hora, consoante a natureza do serviço prestado.
 
 4 - Salvo disposição em contrário, as unidades de medida estabelecidas para aplicação do presente Regulamento são indivisíveis, considerando-se o arredondamento por excesso.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

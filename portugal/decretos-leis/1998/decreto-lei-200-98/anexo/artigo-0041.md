@@ -25,3 +25,5 @@ b) Os passageiros, na hipótese prevista na alínea c) do n.º 1;
 c) Os compradores, quando o pescado fresco seja transaccionado ou avaliado em lota;
 
 d) Os donos do pescado fresco proveniente de outros portos e entrado no porto por via terrestre para aí ser processado ou transaccionado fora da lota.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

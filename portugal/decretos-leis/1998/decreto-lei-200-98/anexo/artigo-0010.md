@@ -9,3 +9,5 @@
 4 - Compete às autoridades portuárias propor a actualização anual das taxas.
 
 5 - As taxas destinadas a vigorar, em cada porto, no ano civil subsequente, não poderão divergir da média resultante das taxas similares de todos os portos comerciais do continente em mais que uma percentagem a fixar conjuntamente pelas autoridades portuárias em sede do Conselho Nacional Marítimo-Portuário, atentos os princípios enunciados neste artigo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -131,3 +131,5 @@ a) A deslocação do equipamento amovível da sua estação para o local da pres
 b) A utilização das infra-estruturas e sistemas de querenagem bem como o pessoal para as manobras de pôr a seco e a nado, com exclusão do fornecimento de reboques e de berços de querenagem.
 
 10 - São sujeitos passivos destas taxas os requisitantes dos equipamentos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

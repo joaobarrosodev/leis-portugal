@@ -7,3 +7,5 @@
 a) Navios porta-contentores: 1.º ano, 80%; 2.º ano, 85%; 3.º ano, 90%; 4.º ano, 95%; 5.º ano, 100%;
 
 b) Navios roll on roll off e ferry-boats: 1.º ano, 70%; 2.º ano, 75%; 3.º ano, 80%; 4.º ano, 90%; 5.º ano; 100%.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

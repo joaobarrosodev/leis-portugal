@@ -16,4 +16,6 @@ a) Vigilância, policiamento, controlo e fiscalização do respeito dos normativ
 
 b) Outros serviços administrativos e técnicos prestados às cargas de acordo com a legislação em vigor.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 539/99 - Diário da República n.º 288/1999, Série I-A de 1999-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/539-1999-632934), em vigor a partir de 1999-12-14

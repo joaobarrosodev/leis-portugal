@@ -23,3 +23,5 @@ Embarcações com mais de 150000 GT.
 3 - As autoridades portuárias poderão, relativamente a cada uma das classes de GT definidas no número anterior, estabelecer subclasses disjuntas.
 
 4 - São sujeitos passivos destas taxas os armadores ou os respectivos representantes legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

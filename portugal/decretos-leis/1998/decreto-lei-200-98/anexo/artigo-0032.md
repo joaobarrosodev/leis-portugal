@@ -31,3 +31,5 @@ Embarcações com mais de 150000 GT.
 7 - Os restantes serviços de reboque não referidos nos números anteriores serão tarifados nos termos do n.º 1 do artigo 48.º
 
 8 - São sujeitos passivos destas taxas os armadores ou os respectivos representantes legais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

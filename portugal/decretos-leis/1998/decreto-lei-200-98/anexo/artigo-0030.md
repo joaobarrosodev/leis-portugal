@@ -15,3 +15,5 @@ c) Se o navio pilotado manobrar só com recurso à força de tracção de reboca
 4 - A percentagem prevista no n.º 3 deste artigo tem carácter supletivo, podendo as autoridades portuárias estabelecer outro aumento, dentro dos limites fixados nos termos do n.º 5 do artigo 10.º
 
 5 - Caso a operação de pilotagem ultrapasse o período previsto no n.º 1 do artigo 27.º, será cobrado um adicional por hora indivisível, a fixar pelo competente sujeito activo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

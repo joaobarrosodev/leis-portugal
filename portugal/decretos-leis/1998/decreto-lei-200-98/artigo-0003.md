@@ -52,4 +52,6 @@ aa) Portaria n.º 1152-H/94, de 29 de Dezembro;
 
 bb) Portaria n.º 1159/94, de 31 de Dezembro.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 539/99 - Diário da República n.º 288/1999, Série I-A de 1999-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/539-1999-632934), em vigor a partir de 1999-12-14

@@ -23,3 +23,5 @@ d) Restantes embarcações ou navios.
 6 - Sempre que a permanência do navio no porto, incluindo o tempo destinado às operações de carga e descarga e tráfego de passageiros, exceda o tempo limite fixado pelas autoridades portuárias por motivos não imputáveis a esta, a taxa de uso do porto poderá sofrer agravamentos percentuais crescentes por períodos sucessivos de tempo.
 
 7 - Sempre que o navio pretenda prolongar a estadia em porto para além do limite fixado para eventuais operações de carga e descarga e tráfego de passageiros e dessa pretensão envie aviso prévio às autoridades portuárias, ser-lhe-á aplicada a tarifa de estacionamento prevista no artigo 22.º durante tal prolongamento.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

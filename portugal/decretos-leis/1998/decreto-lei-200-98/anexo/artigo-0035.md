@@ -17,3 +17,5 @@ d) O valor da taxa de uso de equipamento prevista no artigo 48.º relativa aos r
 e) De 100%, quando os serviços de reboque forem prestados em consequência de os navios terem garrado ou partido amarras.
 
 4 - As percentagens previstas no n.º 3 deste artigo têm carácter supletivo, podendo as autoridades portuárias estabelecer outro agravamento, dentro dos limites fixados nos termos do n.º 5 do artigo 10.º
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14
