@@ -10,4 +10,6 @@
 
 5 - Os contratos de trabalho a termo certo consideram-se sempre celebrados por urgente conveniência de serviço.
 
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 23/2004 - Diário da República n.º 145/2004, Série I-A de 2004-06-22](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), em vigor a partir de 2004-07-22
+
 > Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22
