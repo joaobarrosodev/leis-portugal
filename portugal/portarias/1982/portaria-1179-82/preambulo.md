@@ -18,9 +18,11 @@ O curso de licenciatura em Matemática da Universidade de Aveiro, criado pelo ar
 
 O curso desdobra-se nos seguintes ramos:
 
-a) Probabilidades e Estatística;
+a) Estatística, Investigação Operacional e Computação;
 
-b) Sistemas Lineares e Teoria do Controle.
+b) Teoria Matemática dos Sistemas.
+
+> Alterado pelo/a [Portaria n.º 681/86](https://diariodarepublica.pt/dr/detalhe/portaria/681-1986-220891), publicado em 1986-11-13.
 
 3.º
 
@@ -34,35 +36,43 @@ A área científica do curso é a Matemática.
 
 As áreas científicas e as unidades de crédito necessárias à conclusão do curso distribuem-se da seguinte forma:
 
-1) Ramo de Probabilidades e Estatística:
+1) Ramo de Estatística, Investigação Operacional e Computação:
 
 a) Obrigatórias:
 
-I) Análise ... 52,5
+I) Matemática ... 90,5
 
-II) Álgebra ... 18
+II) Física ... 4
 
-III) Geometria e Desenho ... 8
+b) Optativas:
 
-IV) Probabilidades e Estatística ... 43,5
+I) Matemática ... 16
 
-Total ... 122
+II) Electrónica ... 16
 
-2) Ramo de Sistemas Lineares e Teoria do Controle:
+c) Seminário ... 2
+
+Total ... 122,5
+
+2) Ramo de Teoria Matemática dos Sistemas:
 
 a) Obrigatórias:
 
-I) Análise ... 52,5
+I) Matemática ... 90,5
 
-II) Álgebra ... 18
+II) Física ... 4
 
-III) Geometria e Desenho ... 8
+b) Optativas:
 
-IV) Probabilidades e Estatística ... 15,5
+I) Matemática ... 16
 
-V) Sistemas Lineares e Teoria do Controle ... 28
+II) Física ... 16
 
-Total ... 122
+c) Seminário ... 12
+
+Total ... 122,5
+
+> Alterado pelo/a [Portaria n.º 681/86](https://diariodarepublica.pt/dr/detalhe/portaria/681-1986-220891), publicado em 1986-11-13.
 
 5.º
 
