@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-09-17 | Directiva 96/49/CE do Conselho de 23 de Julho de 1996 |
 | 2003-04-09 | M1 e mais 6 atos |
+| 2004-10-06 | DIRECTIVA 2004/89/CE DA COMISSÃO de 13 de Setembro de 2004 |

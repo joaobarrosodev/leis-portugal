@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 75.º,
 
-Tendo em conta a proposta da Comissão ([^3^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0003)),
+Tendo em conta a proposta da Comissão ([^3^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0004)),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0004)),
 
-Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^5^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0005)),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^5^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0005)),
 
 (1) Considerando que, nos últimos anos, o transporte ferroviário de mercadorias perigosas registou uma expansão considerável, aumentando os riscos em caso de acidente; que, por conseguinte, se devem adoptar medidas destinadas a assegurar que este tipo de transporte se efectue nas melhores condições de segurança possíveis;
 
@@ -22,7 +22,7 @@ Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^
 
 (5) Considerando que o disposto na presente directiva não prejudica o compromisso assumido pela Comunidade e pelos Estados-membros, de acordo com os objectivos definidos no capítulo 19 da agenda 21 da Conferência da CNUAD do Rio de Janeiro, de Junho de 1992, de se empenharem na harmonização futura dos sistemas de classificação das substâncias perigosas;
 
-(6) Considerando que não há ainda legislação comunitária específica que regule as condições de segurança em que devem ser transportados os agentes biológicos e os microrganismos geneticamente modificados, abrangidos pelas Directivas 90/219/CEE ([^6^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0006)), 90/220/CEE ([^7^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0007)) e 90/679/CEE ([^8^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#E0008));
+(6) Considerando que não há ainda legislação comunitária específica que regule as condições de segurança em que devem ser transportados os agentes biológicos e os microrganismos geneticamente modificados, abrangidos pelas Directivas 90/219/CEE ([^6^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0006)), 90/220/CEE ([^7^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0007)) e 90/679/CEE ([^8^](http://publications.europa.eu/resource/cellar/cfb5ef4a-4ef2-423f-85c0-1a21795878cc.0010.03/DOC_1#E0008));
 
 (7) Considerando que o disposto na presente directiva é aplicável sem prejuízo da aplicação de outras disposições comunitárias relativas à segurança dos trabalhadores e à protecção do ambiente;
 
