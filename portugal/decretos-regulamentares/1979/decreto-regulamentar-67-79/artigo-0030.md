@@ -1,10 +1,6 @@
-### CAPÍTULO II — Disposições gerais e transitórias
+###### Artigo 30.º
 
-Art. 28.º Tudo o que não estiver previsto neste diploma será regulado pela lei geral, que constituirá direito subsidiário deste Regulamento.
-
-Art. 29.º As disposições aplicáveis às secções regionais do Tribunal de Contas entrarão em vigor após o período do regime de instalação.
-
-Art. 30.º As dúvidas e casos omissos serão resolvidos por despacho conjunto dos Secretários de Estado das Finanças e da Administração Pública.
+As dúvidas e casos omissos serão resolvidos por despacho conjunto dos Secretários de Estado das Finanças e da Administração Pública.
 
 Maria de Lourdes Ruivo da Silva Matos Pintasilgo - Manuel da Costa Brás - António Luciano Pacheco de Sousa Franco.
 

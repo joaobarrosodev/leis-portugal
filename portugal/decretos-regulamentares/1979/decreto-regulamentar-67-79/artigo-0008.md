@@ -1,6 +1,6 @@
-#### SECÇÃO II — Dos candidatos
+###### Artigo 8.º
 
-Art. 8.º - 1 - Os candidatos deverão instruir os seus requerimentos com os seguintes documentos:
+1 - Os candidatos deverão instruir os seus requerimentos com os seguintes documentos:
 
 a) Certidão de registo de nascimento ou bilhete de identidade;
 
