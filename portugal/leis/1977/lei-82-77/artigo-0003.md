@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Independência)
+###### Artigo 3.º — (Independência)
 
 1. Os tribunais judiciais são independentes.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 74.º — (Juízes de paz)
+###### Artigo 74.º — (Juízes de paz)
 
 1. Nos julgados de paz exerce funções um juiz de paz.
 

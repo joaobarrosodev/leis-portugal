@@ -1,4 +1,4 @@
-###### ARTIGO 40.º — (Competência das secções)
+###### Artigo 40.º — (Competência das secções)
 
 Compete às secções, conforme a sua especialização:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 72.º — (Tribunais de distrito e de círculo)
+###### Artigo 72.º — (Tribunais de distrito e de círculo)
 
 1. Nos distritos e nos círculos judiciais pode haver tribunais de competência especializada ou específica com jurisdição em todas ou algumas das comarcas a eles pertencentes.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 28.º — (Distribuição de competência pelas secções)
+###### Artigo 28.º — (Distribuição de competência pelas secções)
 
 A distribuição de competência pelas secções do Supremo Tribunal de Justiça faz-se de harmonia com as seguintes regras:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 38.º — (Funcionamento)
+###### Artigo 38.º — (Funcionamento)
 
 1. As relações funcionam sob a direcção de um presidente, em plenário, ou por secções especializadas.
 

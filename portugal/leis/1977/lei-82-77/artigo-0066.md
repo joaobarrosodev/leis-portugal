@@ -1,4 +1,4 @@
-###### ARTIGO 66.º — (Competência cível)
+###### Artigo 66.º — (Competência cível)
 
 Compete aos tribunais do trabalho conhecer, em matéria cível:
 
@@ -18,7 +18,7 @@ g) Das questões emergentes de contratos de aprendizagem e de tirocínio;
 
 h) Das questões entre trabalhadores ao serviço da mesma entidade, a respeito de direitos e obrigações que resultem de actos praticados em comum na execução das suas relações de trabalho ou que resultem de acto ilícito praticado por um deles na execução do serviço e por motivo deste, ressalvada a competência dos tribunais criminais quanto à responsabilidade civil conexa com a criminal;
 
-i) Das questões entre instituições de previdência ou de abono de família, seus beneficiários ou contribuintes, quando respeitem a direitos, poderes ou obrigações legais, regulamentares ou estatutárias de umas ou outros;
+i) Das questões entre instituições de previdência ou de abono de família e seus beneficiários, quando respeitem a direitos, poderes ou obrigações legais, regulamentares ou estatutárias de umas ou outros;
 
 j) Das questões entre organismos sindicais e sócios ou pessoas por eles representados, ou afectados por decisões suas, quando respeitem a direitos, poderes ou obrigações legais, regulamentares ou estatutárias de uns ou de outros;
 
@@ -35,3 +35,5 @@ p) Das questões reconvencionais que com a acção tenham as relações de conex
 q) Das questões cíveis relativas à greve;
 
 r) Das demais questões que por lei lhe sejam atribuídas.
+
+> Alterado pelo/a [Decreto-Lei n.º 348/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), publicado em 1980-09-03.

@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — (Preenchimento das secções)
+###### Artigo 23.º — (Preenchimento das secções)
 
 1. Compete ao Conselho Superior da Magistratura indicar os juízes para as várias secções. Na designação tomar-se-á em conta o grau de especialização de cada juiz e a preferência que manifestar.
 

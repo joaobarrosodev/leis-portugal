@@ -1,4 +1,4 @@
-###### ARTIGO 92.º — (Regulamentação e entrada em vigor)
+###### Artigo 92.º — (Regulamentação e entrada em vigor)
 
 1. A presente lei entra imediatamente em vigor quanto ao disposto no n.º 3 do artigo 83.º
 

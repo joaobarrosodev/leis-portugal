@@ -1,4 +1,4 @@
-###### ARTIGO 55.º — (Competência administrativa do juiz de direito)
+###### Artigo 55.º — (Competência administrativa do juiz de direito)
 
 1. Compete ao juiz de direito:
 

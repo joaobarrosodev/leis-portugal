@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — (Competência das secções)
+###### Artigo 29.º — (Competência das secções)
 
 1. Compete às secções do Supremo Tribunal de Justiça, conforme a sua especialização:
 

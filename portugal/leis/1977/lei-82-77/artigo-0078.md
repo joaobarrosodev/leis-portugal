@@ -1,4 +1,4 @@
-###### ARTIGO 78.º — (Advogados)
+###### Artigo 78.º — (Advogados)
 
 1. Os advogados colaboram na administração da justiça, competindo-lhes, de forma exclusiva e com as excepções previstas na lei, a defesa jurídica das partes.
 

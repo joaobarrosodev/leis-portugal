@@ -1,4 +1,4 @@
-###### ARTIGO 67.º — (Competência contravencional)
+###### Artigo 67.º — (Competência contravencional)
 
 Compete aos tribunais do trabalho conhecer e julgar, em matéria contravencional:
 

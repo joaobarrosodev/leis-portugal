@@ -1,4 +1,4 @@
-###### ARTIGO 58.º — (Funcionamento)
+###### Artigo 58.º — (Funcionamento)
 
 1. Nas acções que tenham por objecto questões de arrendamento rural, o tribunal é constituído pelo juiz singular ou pelo colectivo, conforme os casos, e por dois juízes sociais.
 

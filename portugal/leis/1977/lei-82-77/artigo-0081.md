@@ -1,4 +1,4 @@
-###### ARTIGO 81.º — (Instalação dos tribunais judiciais)
+###### Artigo 81.º — (Instalação dos tribunais judiciais)
 
 1. As despesas com a instalação e funcionamento dos tribunais judiciais constituem encargo do Estado.
 

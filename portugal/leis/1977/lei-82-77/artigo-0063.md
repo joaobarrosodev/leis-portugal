@@ -1,4 +1,4 @@
-###### ARTIGO 63.º — (Competência)
+###### Artigo 63.º — (Competência)
 
 1. Compete aos tribunais de menores decretar medidas relativamente a menores que, tendo completado 12 anos e antes de perfazerem 16, se encontrem em alguma das seguintes situações:
 

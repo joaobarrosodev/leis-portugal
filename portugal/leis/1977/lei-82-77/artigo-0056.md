@@ -1,4 +1,4 @@
-###### ARTIGO 56.º — (Espécies)
+###### Artigo 56.º — (Espécies)
 
 1. Podem ser criados os seguintes tribunais de competência especializada:
 

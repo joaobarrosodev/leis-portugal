@@ -1,4 +1,4 @@
-###### ARTIGO 64.º — (Funcionamento)
+###### Artigo 64.º — (Funcionamento)
 
 1. O tribunal de menores funciona, em regra, com um só juiz.
 

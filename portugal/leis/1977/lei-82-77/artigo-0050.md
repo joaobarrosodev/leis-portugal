@@ -1,4 +1,4 @@
-###### ARTIGO 50.º — (Composição)
+###### Artigo 50.º — (Composição)
 
 1. Nas comarcas de Lisboa e Porto, o tribunal colectivo é constituído pelo juiz do processo, que preside, e por dois juízes da mesma comarca.
 

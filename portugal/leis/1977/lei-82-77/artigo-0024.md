@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Funcionamento)
+###### Artigo 24.º — (Funcionamento)
 
 1. O Supremo Tribunal de Justiça funciona, sob a direcção de um presidente, em plenário, por secções especializadas ou em reunião conjunta de secções.
 

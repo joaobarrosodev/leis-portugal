@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Execução das decisões dos tribunais judiciais)
+###### Artigo 6.º — (Execução das decisões dos tribunais judiciais)
 
 1. As decisões do tribunais judiciais são obrigatórias para todas as entidades públicas e privadas e prevalecem sobre as de quaisquer outras autoridades.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 35.º — (Competência do presidente)
+###### Artigo 35.º — (Competência do presidente)
 
 Compete ao presidente do Supremo Tribunal de Justiça:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 76.º — (Competência dos juízes de paz)
+###### Artigo 76.º — (Competência dos juízes de paz)
 
 1. Compete aos juízes de paz:
 

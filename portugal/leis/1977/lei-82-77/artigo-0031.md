@@ -1,4 +1,4 @@
-###### ARTIGO 31.º — (Eleição do presidente)
+###### Artigo 31.º — (Eleição do presidente)
 
 1. Os juízes que compõem o Supremo Tribunal de Justiça elegem, de entre si e por escrutínio secreto, o presidente do Tribunal.
 

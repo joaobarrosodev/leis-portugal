@@ -1,4 +1,4 @@
-###### ARTIGO 82.º — (Presidentes dos tribunais superiores e vice-presidente do Supremo Tribunal de Justiça)
+###### Artigo 82.º — (Presidentes dos tribunais superiores e vice-presidente do Supremo Tribunal de Justiça)
 
 1. As funções exercidas pelos actuais presidentes dos tribunais superiores cessam decorridos três anos após a respectiva eleição.
 

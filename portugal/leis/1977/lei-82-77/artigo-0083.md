@@ -1,4 +1,4 @@
-###### ARTIGO 83.º — (Extinção de órgãos jurisdicionais)
+###### Artigo 83.º — (Extinção de órgãos jurisdicionais)
 
 1. São extintos os órgãos jurisdicionais não previstos nesta lei com competência, atribuída por lei anterior, para dirimir conflitos de interesses públicos e privados, com excepção dos tribunais militares, do Tribunal de Contas, dos tribunais administrativos e dos tribunais fiscais.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Lei reguladora da competência)
+###### Artigo 18.º — (Lei reguladora da competência)
 
 1. A competência fixa-se no momento em que a acção se propõe, sendo irrelevantes as modificações de facto que ocorram posteriormente.
 

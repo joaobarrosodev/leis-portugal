@@ -1,4 +1,4 @@
-###### ARTIGO 73.º — (Julgados de paz)
+###### Artigo 73.º — (Julgados de paz)
 
 1. Em cada freguesia pode haver um julgado de paz.
 

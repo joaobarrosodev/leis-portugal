@@ -1,4 +1,4 @@
-###### ARTIGO 61.º — (Competência)
+###### Artigo 61.º — (Competência)
 
 1. Compete aos tribunais de família preparar e julgar:
 

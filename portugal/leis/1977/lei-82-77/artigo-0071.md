@@ -1,4 +1,4 @@
-###### ARTIGO 71.º — (Competência do juiz)
+###### Artigo 71.º — (Competência do juiz)
 
 Sem prejuízo das funções jurisdicionais previstas no artigo anterior, compete ao juiz do tribunal de execução das penas:
 

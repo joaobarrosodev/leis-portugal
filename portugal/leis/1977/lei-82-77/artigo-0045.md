@@ -1,4 +1,4 @@
-###### ARTIGO 45.º — (Espécies de tribunais de comarca)
+###### Artigo 45.º — (Espécies de tribunais de comarca)
 
 1. Os tribunais de comarca são de competência genérica, salvo disposição em contrário.
 

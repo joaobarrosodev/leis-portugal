@@ -1,4 +1,4 @@
-###### ARTIGO 62.º — (Jurisdição de menores)
+###### Artigo 62.º — (Jurisdição de menores)
 
 1. Compete aos tribunais de família, relativamente a menores:
 

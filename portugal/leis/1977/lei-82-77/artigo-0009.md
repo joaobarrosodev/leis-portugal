@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Férias judiciais)
+###### Artigo 9.º — (Férias judiciais)
 
 1. Nos tribunais judiciais há férias.
 

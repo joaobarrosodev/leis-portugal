@@ -1,4 +1,4 @@
-###### ARTIGO 68.º — (Juízes sociais)
+###### Artigo 68.º — (Juízes sociais)
 
 1. Nas causas referidas nas alíneas a), b), e), f), g) e q) do artigo 66.º em que deva intervir o colectivo, o tribunal é constituído pelo colectivo e por dois juízes sociais.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Competência territorial)
+###### Artigo 17.º — (Competência territorial)
 
 1. O Supremo Tribunal de Justiça tem jurisdição em todo o território, as relações no respectivo distrito judicial e os tribunais de 1.ª instância na área das respectivas circunscrições.
 

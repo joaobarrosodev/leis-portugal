@@ -1,4 +1,4 @@
-###### ARTIGO 75.º — (Requisitos para a eleição dos juízes de paz)
+###### Artigo 75.º — (Requisitos para a eleição dos juízes de paz)
 
 Podem ser eleitos juízes de paz cidadãos de reputada idoneidade que reúnam as seguintes condições:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 77.º — (Ministério Público)
+###### Artigo 77.º — (Ministério Público)
 
 1. O Ministério Público é o órgão do Estado encarregado de, junto dos tribunais judiciais, defender a legalidade democrática, representar o Estado, exercer a acção penal e promover a realização do interesse social.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 37.º — (Composição)
+###### Artigo 37.º — (Composição)
 
 1. As relações compreendem secções especializadas de jurisdição cível, criminal e social.
 

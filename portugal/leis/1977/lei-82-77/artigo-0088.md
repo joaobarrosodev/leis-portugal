@@ -1,4 +1,4 @@
-###### ARTIGO 88.º — (Extinção da categoria de corregedor)
+###### Artigo 88.º — (Extinção da categoria de corregedor)
 
 1. É extinta a categoria de corregedor.
 

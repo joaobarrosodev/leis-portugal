@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Tribunais de 1.ª instância)
+###### Artigo 12.º — (Tribunais de 1.ª instância)
 
 1. Os tribunais judiciais de 1.ª instância são, em regra, os de comarca.
 

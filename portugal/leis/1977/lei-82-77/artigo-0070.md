@@ -1,4 +1,4 @@
-###### ARTIGO 70.º — (Competência)
+###### Artigo 70.º — (Competência)
 
 Compete ao tribunal de execução das penas decidir sobre a modificação ou substituição das penas ou medidas de segurança, em curso de execução, e em especial:
 

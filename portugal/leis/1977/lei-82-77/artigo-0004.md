@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Defesa dos direitos)
+###### Artigo 4.º — (Defesa dos direitos)
 
 1. A todos é assegurado o acesso aos tribunais judiciais para defesa dos seus direitos, não podendo a justiça ser denegada por insuficiência de meios económicos.
 

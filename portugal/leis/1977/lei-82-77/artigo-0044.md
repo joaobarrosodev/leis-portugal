@@ -1,4 +1,4 @@
-###### ARTIGO 44.º — (Tribunais de comarca)
+###### Artigo 44.º — (Tribunais de comarca)
 
 1. Em cada comarca há um tribunal de comarca.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 27.º — (Competência do plenário)
+###### Artigo 27.º — (Competência do plenário)
 
 Compete ao Supremo Tribunal de Justiça, funcionando em plenário:
 

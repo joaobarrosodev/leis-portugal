@@ -1,4 +1,4 @@
-###### ARTIGO 47.º — (Funcionamento)
+###### Artigo 47.º — (Funcionamento)
 
 1. Os tribunais de comarca funcionam com juiz singular, com tribunal colectivo ou com júri.
 

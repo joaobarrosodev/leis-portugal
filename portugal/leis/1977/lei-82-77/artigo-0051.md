@@ -1,4 +1,4 @@
-###### ARTIGO 51.º — (Competência)
+###### Artigo 51.º — (Competência)
 
 1. Compete ao tribunal colectivo:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 54.º — (Tribunais de comarca)
+###### Artigo 54.º — (Tribunais de comarca)
 
 Compete aos tribunais de comarca:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 39.º — (Competência do plenário)
+###### Artigo 39.º — (Competência do plenário)
 
 Compete às relações, funcionando em plenário:
 
