@@ -8,6 +8,8 @@ b) Pronunciar-se sobre os orçamentos e contas de gerência elaborados pelo Gabi
 
 c) Apreciar e dar parecer sobre o plano financeiro e sobre o relatório anual de actividades do Gabinete de Gestão Financeira;
 
-d) Propor, fundamentalmente, ao Ministro da Justiça as providências que repute adequadas em matéria de gestão financeira.
+d) Propor, fundamentadamente, ao Ministro da Justiça as providências que repute adequadas em matéria de gestão financeira.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 147/1985, 1º Suplemento, Série I de 1985-06-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-431017), em vigor a partir de 1985-06-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-02
