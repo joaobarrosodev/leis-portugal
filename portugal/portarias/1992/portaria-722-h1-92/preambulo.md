@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Santa Maria, Parceiros da Igreja e Brogueira, município de Torres Novas, com uma área de 1858,2670 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Santa Maria, Parceiros da Igreja e Brogueira, município de Torres Novas, com a área de 1490,2290 ha.
+
+> Alterado pelo/a [Portaria n.º 107/98](https://diariodarepublica.pt/dr/detalhe/portaria/107-1998-211394), publicado em 1998-02-26.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 107/98](https://diariodarepublica.pt/dr/detalhe/portaria/107-1998-211394), publicado em 1998-02-26.
 
 2.º Pelo presente diploma é concessionada, pelo período de doze anos, à Garça-Real - Associação de Caçadores das Freguesias de Santa Maria, Parceiros da Igreja e Brogueira (registo na Direcção-Geral das Florestas n.º 3.1035.91), com sede na Rua de Santo António, 53, Torres Novas, a zona de caça associativa das freguesias de Santa Maria, Parceiros da Igreja e Brogueira (zona A) (processo n.º 1117 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00370038.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/02/048b00/07810782.pdf)
