@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-04-07 | Portaria n.º 22624 |
+| 1970-06-15 | Portaria n.º 285/70 |

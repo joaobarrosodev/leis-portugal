@@ -228,9 +228,13 @@ A classificação será igual à média dos valores dados pelos diferentes membr
 
 49. As resoluções do júri poderão ser tomadas por maioria, devendo neste caso o vogal discordante fazer juntar à acta o seu voto devidamente fundamentado.
 
-50. Das decisões do júri de admissões e promoções pode haver recurso para o Secretário de Estado da Agricultura, que ouvirá a Procuradoria-Geral da República sempre que se invoque preterição ou ofensa de qualquer formalidade essencial do processo.
+50. Das deliberações do júri de admissões e promoções cabe recurso para o Secretário de Estado da Agricultura, que ouvirá a Procuradoria-Geral da República sempre que se invoque preterição ou ofensa de qualquer formalidade essencial do processo.
 
-§ único. O recurso terá de ser interposto no prazo de oito dias, a partir da data da publicação a que se refere o § 3.º do n.º 47.
+§ 1.º O recurso será interposto no prazo de quinze dias, a contar da data da publicação no Diário do Governo da lista de classificação.
+
+§ 2.º Até ao termo do prazo de interposição dos recursos, assiste aos candidatos nos respectivos concursos o direito de consultarem, na Repartição dos Serviços Administrativos, as actas a que se refere o n.º 48.
+
+> Alterado pelo/a [Portaria n.º 285/70](https://diariodarepublica.pt/dr/detalhe/portaria/285-1970-142689), publicado em 1970-06-15.
 
 V
 
