@@ -24,7 +24,7 @@ c) Amêijola, amêijoa-brilhante ou clame-dura (Callista chione);
 
 d) Amêijoa-cão ou bicuda (Venerupis aurea);
 
-e) Amêijoa-macha ou judia (Venerupispullastra);
+e) Amêijoa-macha ou judia (Venerupis pullastra);
 
 f) Amêijoa-redonda ou relógio (Dosinia exoleta);
 
@@ -97,3 +97,5 @@ i) Percebe ou perceve (Pollicipes pollicipes);
 j) Ralo (Upogebia spp.);
 
 l) Santola (Maja squinado).
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-L/2000 - Diário da República n.º 277/2000, 4º Suplemento, Série I-B de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-l-2000-515207), em vigor a partir de 2000-11-27

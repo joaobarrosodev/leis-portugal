@@ -44,6 +44,8 @@
 
 [Artigo 18.º — Regiões Autónomas](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Espécies animais marinhas que podem ser objecto de apanha nos termos do artigo 3.º](anexo-i/anexo.md)
 
 [Anexo II — Zonas a que se refere o artigo 6.º](anexo-ii/anexo.md)
