@@ -204,6 +204,18 @@ c) Educadores de infância e professores do ensino primário a prestar serviço 
 
 4 - Os contingentes especiais a que se refere o n.º 3 serão criados e regulamentados por despacho do Ministro da Educação e Cultura, sob proposta da comissão instaladora do Instituto Politécnico de Lisboa, ouvida a comissão instaladora da Escola Superior de Educação.
 
+15.º-A
+
+Supranumerários
+
+1 - Existirá ainda um contingente especial, para além das vagas fixadas nos termos do n.º 15.º, destinado a estudantes nacionais das Repúblicas Popular de Angola, de Cabo Verde, da Guiné-Bissau, Popular de Moçambique e Democrática de São Tomé e Príncipe, desde que a sua candidatura seja apresentada previamente pela via diplomática, através do Gabinete Coordenador do Ingresso no Ensino Superior, no âmbito dos acordos de cooperação firmados pelo Estado Português.
+
+2 - Os estudantes a que se refere o n.º 1 têm de satisfazer todas as condições de acesso a que se refere o n.º 16.º e estarão sujeitos, se excederem o número de vagas fixadas, às regras de selecção e seriação fixadas pela presente portaria.
+
+3 - O número de vagas a afectar a este contingente será fixado pelo presidente da comissão instaladora do Instituto Politécnico de Lisboa e não poderá exceder 10% das vagas fixadas nos termos do n.º 1 do n.º 15.º
+
+> Aditado pelo/a [Portaria n.º 721/89](https://diariodarepublica.pt/dr/detalhe/portaria/721-1989-618367), publicado em 1989-08-24.
+
 16.º
 
 (Condições de acesso)
