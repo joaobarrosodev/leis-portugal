@@ -14,4 +14,6 @@ b) Sendo satisfeita a indemnização por companhia de seguros, aquela não se de
 
 5 - Quem infringir o disposto nos n.os 2 e 3 é sancionado com coima de (euro) 300 a (euro) 3000.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 44/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), em vigor a partir de 2005-03-25
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 265-A/2001 - Diário da República n.º 226/2001, 1º Suplemento, Série I-A de 2001-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-a-2001-245683), em vigor a partir de 2001-10-01

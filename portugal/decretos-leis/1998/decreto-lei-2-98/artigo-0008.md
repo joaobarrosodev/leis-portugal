@@ -9,3 +9,5 @@
 4 - Caso as entidades referidas no número anterior discordem das recomendações, devem disso informar a Direcção-Geral de Viação, com a indicação dos fundamentos.
 
 5 - Se a Direcção-Geral de Viação entender que se mantém a necessidade de correcção ou colocação de sinalização, pode notificar a entidade competente para, no prazo que indicar, não inferior a 30 dias, implementar as medidas adequadas.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 44/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), em vigor a partir de 2005-03-25

@@ -467,3 +467,5 @@ h) Seja determinada a apreensão do veículo nos termos do n.º 3 do artigo 152.
 5 - Deve ainda ser passada guia de substituição de livrete, válida para os percursos necessários às reparações a efectuar para regularização da situação do veículo, bem como para a sua apresentação a inspecção.
 
 6 - Sem prejuízo do disposto nos n.os 3 a 5, quem conduzir veículo cujo livrete tenha sido apreendido é sancionado com coima de 50000$00 a 250000$00, quando se trate de automóvel, motociclo ou reboque, e de 30000$00 a 150000$00, quando se trate de outro veículo a motor.»
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 44/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), em vigor a partir de 2005-03-25

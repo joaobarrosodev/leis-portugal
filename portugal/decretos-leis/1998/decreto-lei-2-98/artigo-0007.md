@@ -19,3 +19,5 @@ d) Às câmaras municipais, nas vias públicas sob a respectiva jurisdição.
 5 - Cabe ainda à Direcção-geral de Viação aprovar o uso de quaisquer aparelhos ou instrumentos na fiscalização do trânsito.
 
 6 - As entidades fiscalizadoras do trânsito devem remeter à Direcção-Geral de Viação cópia das participações de acidente de que tomem conhecimento, sempre que lhes seja solicitado.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 44/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), em vigor a partir de 2005-03-25
