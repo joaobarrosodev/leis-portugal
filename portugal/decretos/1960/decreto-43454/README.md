@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1962-09-24 | Decreto-Lei n.º 44580 |
 | 1964-04-12 | Decreto-Lei n.º 45643 |
 | 1968-01-27 | Decreto-Lei n.º 48214 |
+| 2002-05-05 | Decreto-Lei n.º 122/2002 |
