@@ -390,7 +390,9 @@ j) Manter os serviços do FNSE permanentemente informados de todas as dificuldad
 
 a) É fixada em 10$00 a quotização anual a pagar para o FNSE pelos alunos do ensino primário e do CPTV;
 
-b) Os alunos que já tenham efectuado o pagamento da quotização segundo o valor em vigor à data da publicação do presente despacho deverão efectuar segunda prestação até ao dia 30 de Outubro, no prazo de trinta dias após a publicação deste despacho.
+b) Os alunos que já tenham efectuado o pagamento da quotização segundo o valor em vigor à data da publicação do presente despacho deverão efectuar segunda prestação no prazo a estabelecer pelo Instituto de Acção Social Escolar.
+
+> Alterado pelo/a [Despacho Normativo n.º 376/79](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/376-1979-365894), publicado em 1979-12-24.
 
 6.3 - O valor da segunda prestação será entregue e depositado nos termos e prazos estabelecidos para a quotização efectuada no acto da matrícula, nomeadamente:
 
