@@ -1,3 +1,5 @@
-###### ARTIGO 11.º — (Arredondamento por excesso)
+###### Artigo 11.º — (Arredondamento por excesso)
 
-Quando a importância total de juros de mora em dívida termina em fracção de escudo, deverá fazer-se o arredondamento por excesso, não podendo, em qualquer caso, liquidar-se menos de 1$00.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 73/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1999-144994), publicado em 1999-03-16.

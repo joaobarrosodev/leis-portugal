@@ -1,5 +1,5 @@
-###### ARTIGO 7.º — (Anulação oficiosa de juros indevidos)
+###### Artigo 7.º — (Anulação oficiosa de juros indevidos)
 
-1. Quando, por motivos imputáveis aos serviços, tenham sido liquidados juros superiores aos devidos, proceder-se-á a anulação oficiosa, se ainda não tiverem decorrido cinco anos sobre o pagamento.
+(Revogado.)
 
-2. Não se procederá a anulação quando o seu quantitativo seja inferior a 10$00.
+> Revogado pelo/a [Decreto-Lei n.º 73/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1999-144994), publicado em 1999-03-16.

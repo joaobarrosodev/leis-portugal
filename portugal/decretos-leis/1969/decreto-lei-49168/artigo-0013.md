@@ -1,6 +1,8 @@
-###### ARTIGO 13.º — (Resolução de dúvidas)
+###### Artigo 13.º — (Resolução de dúvidas)
 
-O Ministro das Finanças resolverá, por despacho, todas as dúvidas que se suscitem na aplicação deste diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 73/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1999-144994), publicado em 1999-03-16.
 
 Visto e aprovado em Conselho de Ministros. - Marcello Caetano - João Augusto Dias Rosas.
 

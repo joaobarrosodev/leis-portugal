@@ -1,3 +1,5 @@
-###### ARTIGO 6.º — (Prazo de liquidação)
+###### Artigo 6.º — (Prazo de liquidação)
 
-A liquidação de juros de mora não poderá ultrapassar os últimos cinco anos anteriores à data do pagamento da dívida sobre que incidem.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 73/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1999-144994), publicado em 1999-03-16.

@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (juros devidos pelos exactores em alcance)
+###### Artigo 4.º — (juros devidos pelos exactores em alcance)
 
 1. Quando os exactores sejam encontrados em alcance de dinheiros ou outros valores à sua guarda, a liquidação dos respectivos juros de mora será efectuada com a observância das seguintes regras:
 

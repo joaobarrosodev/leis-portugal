@@ -1,5 +1,5 @@
-###### ARTIGO 8.º — (Reclamações e impugnações dos contribuintes)
+###### Artigo 8.º — (Reclamações e impugnações dos contribuintes)
 
-1. Poderão os contribuintes reclamar contra a liquidação de juros ou impugná-la com os fundamentos e nos termos do Código de Processo das Contribuições e Impostos.
+(Revogado.)
 
-2. Não poderá haver reclamação nem impugnação, se a quantia em causa for inferior a 10$00.
+> Revogado pelo/a [Decreto-Lei n.º 73/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1999-144994), publicado em 1999-03-16.
