@@ -123,3 +123,19 @@
 [Artigo 60.º — (Providências orçamentais)](artigo-0060.md)
 
 [Artigo 61.º — (Entrada em vigor)](artigo-0061.md)
+
+[Assinatura](assinatura.md)
+
+[Mapa I — Distritos judiciais](mapa-i/anexo.md)
+
+[Mapa II — Comarcas](mapa-ii/anexo.md)
+
+[Mapa III — Círculos judiciais](mapa-iii/anexo.md)
+
+[Mapa IV — Supremo Tribunal de Justiça](mapa-iv/anexo.md)
+
+[Mapa V — Tribunais de Relação](mapa-v/anexo.md)
+
+[Mapa VI — Tribunais judiciais de 1.ª instância](mapa-vi/anexo.md)
+
+[Mapa VII — Tribunais de 2.ª Instância](mapa-vii/anexo.md)
