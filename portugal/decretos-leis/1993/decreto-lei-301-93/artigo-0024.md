@@ -11,3 +11,5 @@ b) Na disciplina ou disciplinas em que o limite de faltas foi excedido, se o alu
 3 - A retenção por falta de assiduidade não determina a exclusão da frequência do aluno, subsistindo o dever de assiduidade mesmo quando excedido o limite anual de faltas injustificadas.
 
 4 - A retenção por falta de assiduidade é decidida no final do ano lectivo.
+
+> Revogado pelo/a Artigo 60.º do/a [Lei n.º 30/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), em vigor a partir de 2002-12-25

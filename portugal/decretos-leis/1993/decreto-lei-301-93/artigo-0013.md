@@ -11,3 +11,5 @@
 a) Pelo professor, no livro de ponto ou de frequência;
 
 b) Pelo director de turma, nos suportes administrativos adequados ao efeito.
+
+> Revogado pelo/a Artigo 60.º do/a [Lei n.º 30/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), em vigor a partir de 2002-12-25

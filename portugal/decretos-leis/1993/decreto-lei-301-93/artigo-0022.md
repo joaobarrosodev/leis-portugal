@@ -19,3 +19,5 @@ a) Inviabilizar a avaliação sumativa do aluno;
 b) Determinar a falta de aproveitamento escolar do aluno;
 
 c) Indicar a recusa de integração cívica do aluno na comunidade escolar.
+
+> Revogado pelo/a Artigo 60.º do/a [Lei n.º 30/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), em vigor a partir de 2002-12-25

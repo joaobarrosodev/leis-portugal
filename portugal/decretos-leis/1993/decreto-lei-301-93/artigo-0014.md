@@ -21,3 +21,5 @@ h) Por impedimento decorrente de religião professada pelo aluno;
 i) Por participação em provas desportivas ou eventos culturais, nos termos da legislação em vigor;
 
 j) Por facto não imputável ao aluno, designadamente determinado por motivos imprevistos ou por cumprimento de obrigações legais.
+
+> Revogado pelo/a Artigo 60.º do/a [Lei n.º 30/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-2002-405481), em vigor a partir de 2002-12-25

@@ -79,3 +79,5 @@
 [Artigo 33.º — Disposições sobre duração de escolaridade obrigatória](artigo-0033.md)
 
 [Artigo 34.º — Norma revogatória](artigo-0034.md)
+
+[Assinatura](assinatura.md)
