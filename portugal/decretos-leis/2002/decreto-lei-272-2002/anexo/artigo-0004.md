@@ -2,7 +2,7 @@
 
 1 - O capital social inicial é de (euro) 29930000 e encontra-se integralmente subscrito e realizado.
 
-2 - O capital é representado por 3993 acções, com o valor nominal de (euro) 10000 cada uma.
+2 - O capital é representado por 2993 acções, com o valor nominal de (euro) 10000 cada uma.
 
 3 - As acções são nominativas e revestem a forma escritural.
 
@@ -15,3 +15,5 @@
 7 - O direito de preferência referido no número anterior deve ser exercido no prazo de 15 dias úteis a contar da notificação, por carta registada com aviso de recepção, que para o efeito deve ser enviada pelo accionista alienante.
 
 8 - A falta de exercício do direito de preferência no prazo fixado confere ao accionista alienante o direito a transmitir livremente as acções, sem prejuízo do disposto no n.º 4 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2003-692434), publicado em 2003-06-24.
