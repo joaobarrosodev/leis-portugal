@@ -1,3 +1,5 @@
 ###### Artigo 15.º
 
-A prática das operações a que se reporta o artigo 5.º por pessoas que não reúnam as qualidades aí estabelecidas constitui contravenção punível com a multa de 10000$00 a 20000$00 e envolve a perda para o Estado do material utilizado.
+A competência para a aplicação das coimas e penas acessórias, previstas no presente diploma, cabe ao director-geral da Pecuária, podendo essa competência ser delegada nos directores regionais de agricultura.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 37/92 - Diário da República n.º 74/1992, Série I-A de 1992-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1992-187930), em vigor a partir de 1992-04-02
