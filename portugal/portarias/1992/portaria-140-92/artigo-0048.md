@@ -2,7 +2,7 @@
 
 1 - O conselho consultivo é composto pelos seguintes elementos efectivos, cada um dos quais terá um substituto, nomeados por despacho do Secretário de Estado da Segurança Social:
 
-a) O presidente da direcção da Caixa de Previdência dos Profissionais de Espectáculos, que presidirá;
+a) O presidente do conselho directivo do Instituto de Gestão Financeira da Segurança Social, que presidirá;
 
 b) Um elemento a designar por cada um dos sindicatos representativos dos beneficiários activos do Fundo;
 
@@ -19,6 +19,8 @@ g) Um elemento a designar pelos pensionistas.
 2 - Para os efeitos da alínea b) do número anterior, consideram-se representativos dos beneficiários activos do Fundo os sindicatos que contem entre os seus sócios pelo menos 10% dos referidos beneficiários.
 
 3 - O conselho consultivo terá um vice-presidente, escolhido pelo próprio conselho de entre os seus membros, o qual substituirá o presidente nas suas faltas e impedimentos.
+
+> Alterado pelo/a [Portaria n.º 101/94 - Diário da República n.º 33/1994, Série I-B de 1994-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/101-1994-522234), em vigor a partir de 1994-02-14
 
 > Alterado pelo/a [Portaria n.º 96/93 - Diário da República n.º 20/1993, Série I-B de 1993-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/96-1993-602508), em vigor a partir de 1993-01-30
 
