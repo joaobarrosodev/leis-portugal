@@ -4,6 +4,14 @@ Art. 3.º - 1. Na sede de cada concelho do continente e das ilhas adjacentes hav
 
 2. Na sede dos concelhos de Lisboa e Porto pode haver mais de uma conservatória do registo civil e do registo predial.
 
+3. Nos concelhos onde, nos termos da alínea b) do § 2.º do artigo 1.º do Código Administrativo, sejam criados bairros administrativos pode haver delegações dos serviços de registo com sede nos respectivos núcleos populacionais.
+
+4. As delegações a que se refere o número anterior pertencem e ficam subordinadas às conservatórias em cuja área territorial se situem.
+
+5. Os actos da competência das delegações são os determinados no Regulamento do presente diploma.
+
+> Aditado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
+
 Art. 4.º - 1. A adaptação da competência territorial dos serviços de registo predial e comercial às áreas concelhias, mediante a criação de conservatórias privativas na sede de cada concelho, só será efectuada à medida que o incremento dos serviços o justifique.
 
 2. A competência territorial das conservatórias de Lisboa e Porto deve ser fixada com base na divisão administrativa do respectivo concelho e por forma que o volume e o rendimento do serviço de cada conservatória da mesma espécie sejam, tanto quanto possível, igualados.

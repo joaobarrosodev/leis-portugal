@@ -1,6 +1,8 @@
 #### SECÇÃO VII — Instalações e funcionamento dos serviços
 
-Art. 15.º - 1. Constitui encargo obrigatório das câmaras municipais o fornecimento de casa, água e luz para a conveniente instalação e funcionamento das conservatórias do registo civil e predial.
+Art. 15.º - 1. Constitui encargo obrigatório das câmaras municipais o fornecimento de casa, água e luz para a conveniente instalação e funcionamento das conservatórias dos registos civil e predial, bem como das respectivas delegações.
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 2. O encargo é extensivo a todos os serviços de registo e do notariado, quando instalados em edifício cuja construção tenha sido subsidiada pelo Cofre dos Conservadores, Notários e Funcionários de Justiça.
 

@@ -8,13 +8,21 @@ Art. 19.º - 1. Cada conservatória e cada cartório notarial é chefiado respec
 
 4. Os serviços anexados funcionam, conforme os casos, sob a chefia de um só conservador ou conservador-notário.
 
+5. Os arquivos centrais são chefiados por um conservador.
+
+6. As delegações dos serviços de registo são chefiadas por ajudantes dos quadros auxiliares das conservatórias a que pertençam.
+
+> Aditado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
+
 Art. 20.º - 1. O ingresso nos quadros de conservador ou notário é reservado aos cidadãos portugueses, de ambos os sexos, aprovados em concurso de habilitação, comum a essas funções.
 
 2. São dispensados do concurso de habilitação:
 
 a) Os magistrados judiciais e do Ministério Público, ou chefes de repartição, assessores e inspectores da Direcção-Geral dos Registos e do Notariado com mais de dois anos de bom e efectivo serviço;
 
-b) Os primeiros e segundos-oficiais, licenciados em Direito, da Direcção-Geral dos Registos e do Notariado, com mais de quatro anos de bom e efectivo serviço prestado na repartição técnica;
+b) Os primeiros-oficiais e os primeiros-ajudantes licenciados em Direito da Direcção-Geral dos Registos e do Notariado e da Conservatória dos Registos Centrais com mais de quatro anos de bom e efectivo serviço;
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 c) Os licenciados com a classificação mínima de 14 valores nos cursos complementares a que se refere o [Decreto-Lei n.º 34850](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34850-1945-521831), de 21 de Agosto de 1945, e os que se encontram nas condições previstas no artigo 2.º do [Decreto n.º 35489](https://diariodarepublica.pt/dr/detalhe/decreto/35489-1946-337605), de 5 de Fevereiro de 1946.
 
@@ -23,6 +31,10 @@ c) Os licenciados com a classificação mínima de 14 valores nos cursos complem
 Art. 21.º - 1. Os conservadores e notários são funcionários públicos vitalícios e exercem as suas funções na área de jurisdição da respectiva conservatória ou cartório.
 
 2. Os conservadores e notários são substituídos, na sua falta ou impedimento, pelos respectivos ajudantes ou por conservador ou notário da mesma localidade e, na falta ou impedimento de uns e outros, pelo secretário da câmara municipal, enquanto não for designada outra pessoa idónea pelo director-geral.
+
+3. Os ajudantes das delegações, na sua falta ou impedimento, são substituídos pelo funcionário do quadro auxiliar da respectiva conservatória designado pelo director-geral.
+
+> Aditado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 Art. 22.º - 1. O exercício do cargo de conservador ou notário é incompatível:
 
@@ -40,7 +52,9 @@ Art. 23.º - 1. Os conservadores e notários são integrados em três quadros di
 
 3. O número de funcionários de cada classe é igual ao número de lugares da mesma classe.
 
-4. O conservador dos Registos Centrais faz parte do quadro de 1.ª classe do registo civil e os conservadores privativos do registo comercial e de automóveis pertencem ao quadro do registo predial.
+4. Os conservadores da Conservatória dos Registos Centrais e dos arquivos centrais fazem parte do quadro de 1.ª classe do registo civil, e os conservadores privativos dos registos comercial e de automóveis pertencem ao quadro de 1.ª classe do registo predial.
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 5. Os funcionários providos em lugares anexados nos termos do artigo 13.º serão colocados simultâneamente nos quadros a que pertençam os lugares que ocupam, enquanto durar a acumulação das respectivas funções.
 
@@ -48,15 +62,23 @@ Art. 24.º O acesso dos conservadores e notários à classe imediata é realizad
 
 Art. 25.º - 1. Os lugares vagos de conservador e notário são providos mediante concurso documental aberto perante a Direcção-Geral dos Registos e do Notariado, nos termos previstos no regulamento do presente diploma, salvo em caso de transferência compulsiva ou determinada por conveniência de serviço.
 
-2. Os magistrados judiciais e do Ministério Público, bem como o chefe da repartição técnica, os assessores e inspectores da Direcção-Geral dos Registos e do Notariado podem concorrer às vagas de 2.ª classe, quando tenham, pelo menos, oito anos de bom e efectivo serviço, e às de 1.ª classe quando tiverem dezasseis anos de serviço nas mesmas condições.
+2. O director do Gabinete Técnico, os técnicos de 1.ª classe e os inspectores da Direcção-Geral dos Registos e do Notariado podem concorrer às vagas de 2.ª classe, quando tenham, pelo menos, oito anos de bom e efectivo serviço, e às de 1.ª classe quando tiverem dezasseis anos de serviço nas mesmas condições.
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 3. Os conservadores e notários dos quadros do ultramar, habilitados com o concurso a que se refere o artigo 20.º, podem concorrer, como conservadores e notários de 3.ª classe, às vagas dos quadros correspondentes da metrópole.
 
 4. Os agentes do Ministério Público a que se refere o artigo 346.º do Estatuto Judiciário são providos, independentemente de concurso, em lugares de conservadores ou notários, nos termos daquele preceito.
 
-Art. 26.º Os funcionários que sejam nomeados conservadores ou notários, nos termos do artigo anterior, ocupam nos respectivos quadros o lugar correspondente ao tempo de serviço que tiverem nas funções anteriores, independentemente da classe do lugar em que foram providos.
+Art. 26.º - 1. Os funcionários que sejam nomeados conservadores ou notários, nos termos do n.º 2 do artigo anterior, ocupam nos respectivos quadros o lugar correspondente ao tempo de serviço que tiverem nas funções anteriores, independentemente da classe do lugar em que forem providos.
 
-Art. 27.º - 1. Os lugares de conservador dos Registos Centrais e seu adjunto serão providos, por livre escolha do Ministro da Justiça, entre os chefes de repartição e inspectores da Direcção-Geral dos Registos e do Notariado ou conservadores e notários com mais de dez anos de bom e efectivo serviço.
+2. Os conservadores e notários que transitem de um para outro quadro ocupam no quadro de 3.ª classe do serviço em que venham a ser colocados o lugar correspondente ao tempo de serviço que tiverem nas funções anteriores.
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
+
+Art. 27.º - 1. Os lugares de conservador dos Registos Centrais, do seu adjunto e de conservadores dos arquivos centrais são providos, por livre escolha do Ministro da Justiça, entre o director de serviços, chefes de repartição e inspectores da Direcção-Geral dos Registos e do Notariado ou conservadores e notários com mais de cinco anos de bom e efectivo serviço.
+
+> Alterado pelo/a [Decreto-Lei n.º 15/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1970-227266), publicado em 1970-01-14.
 
 2. O provimento do lugar de adjunto é sempre feito em comissão de serviço por períodos trienais renováveis.
 
