@@ -11,3 +11,5 @@
 5 - Podem aderir à convenção outros profissionais de saúde que acordem com os médicos a sua participação, em termos a definir no despacho que autorize a convenção.
 
 6 - Os médicos que assegurem a gestão de um serviço de saúde em regime de convenção devem constituir, para esse efeito, uma pessoa colectiva, sob qualquer das formas previstas na lei.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 185/2002 - Diário da República n.º 191/2002, Série I-A de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2002-171692), em vigor a partir de 2002-08-25

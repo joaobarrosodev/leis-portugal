@@ -17,3 +17,5 @@ c) Formação profissional.
 5 - Os bens adquiridos pela entidade gestora nos termos da alínea a) do número anterior revertem para o Estado findo o contrato, sem prejuízo do direito a compensação relativamente à parte não subsidiada.
 
 6 - São da responsabilidade da entidade gestora todas as despesas motivadas pela prática de actos de administração ordinária indispensáveis ao normal funcionamento e conservação do estabelecimento.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 185/2002 - Diário da República n.º 191/2002, Série I-A de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2002-171692), em vigor a partir de 2002-08-25
