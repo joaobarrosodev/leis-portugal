@@ -34,7 +34,9 @@ j) Um representante das associações de pais.
 
 3.º A Comissão de Protecção poderá deliberar que dela façam parte outros membros, nas situações previstas no artigo 14.º do [Decreto-Lei n.º 189/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1991-639490), de 17 de Maio.
 
-4.º Nos 30 dias seguintes à publicação da presente portaria, as entidades que integram a Comissão de Protecção indicarão o seu representante e respectivo substituto ao procurador da República no círculo judicial de Mirandela, ao presidente da Câmara Municipal de Alijó e à presidente do Instituto de Reinserção Social.
+4.º Nos 30 dias seguintes à publicação da presente portaria, as entidades que integram a Comissão de Protecção indicarão o seu representante e respectivo substituto ao procurador da República no círculo judicial de Vila Real, ao presidente da Câmara Municipal de Alijó e ao presidente do Instituto de Reinserção Social.
+
+> Alterado pelo/a [Portaria n.º 567/99](https://diariodarepublica.pt/dr/detalhe/portaria/567-1999-345514), publicado em 1999-07-28.
 
 5.º O psicólogo referido na alínea g) do n.º 2.º será designado por alguma das instituições que integram a Comissão ou que com ela colaborem.
 
