@@ -2,4 +2,6 @@
 
 (ver tabelas no documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 218/2002 - Diário da República n.º 244/2002, Série I-A de 2002-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2002-432181), em vigor a partir de 2002-10-23
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 274/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2000-621962), em vigor a partir de 2000-11-14
