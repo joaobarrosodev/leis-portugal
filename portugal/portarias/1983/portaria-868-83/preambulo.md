@@ -8,23 +8,25 @@ Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e d
 
 1.º A tabela de ajudas de custo constante da [Portaria n.º 795/81](https://diariodarepublica.pt/dr/detalhe/portaria/795-1981-562986), de 12 de Setembro, é substituída pela que seguidamente se publica:
 
-Chefe de Estado-Maior-General das Forças Armadas, Vice-Chefe do Estado-Maior-General das Forças Armadas, Chefes dos Estados-Maiores do Exército, da Armada e da Força Aérea ... 2800$00
+Chefe do Estado-Maior-General das Forças Armadas e Chefes dos Estados-Maiores da Armada, do Exército e da Força Aérea ... 3440$00
 
-Oficiais generais ... 2400$00
+Oficiais generais ... 2950$00
 
-Oficiais superiores ... 2400$00
+Oficiais superiores ... 2950$00
 
-Outros oficiais, aspirantes a oficial e cadetes ... 2000$00
+Outros oficiais, aspirantes a oficial e cadetes ... 2460$00
 
-Sargentos-mores e sargentos-chefes ... 2000$00
+Sargentos-mores e sargentos-chefes ... 2460$00
 
-Outros sargentos, furriéis e subsargentos ... 1800$00
+Outros sargentos, furriéis e subsargentos ... 2220$00
 
-Primeiros-despenseiros, praças do grupo A da Armada e praças readmitidas, contratadas e convocadas do Exército e da Força Aérea ... 1800$00
+Primeiros-despenseiros, praças do grupo A da Armada e praças readmitidas, contratadas e convocadas do Exército e da Força Aérea ... 2220$00
 
-Primeiros-grumetes, segundos-grumetes alunos e segundos-grumetes da Armada, primeiros-cabos, segundos-cabos e soldados do Exército e da Força Aérea ... (ver nota a) 630$00
+Primeiros-grumetes, segundos-grumetes alunos e segundos-grumetes da Armada, primeiros-cabos, segundos-cabos e soldados do Exército e da Força Aérea (ver nota a) ... 780$00
 
-Outras praças ... (ver nota a) 400$00
+Outras praças (ver nota a) ... 490$00
+
+> Alterado pelo/a [Portaria n.º 407/84](https://diariodarepublica.pt/dr/detalhe/portaria/407-1984-387283), publicado em 1984-06-23.
 
 (nota a) Ajudas de custo a título de subsídio de alimentação.
 
