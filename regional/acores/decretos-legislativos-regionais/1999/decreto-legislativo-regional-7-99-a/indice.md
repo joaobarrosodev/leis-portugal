@@ -63,3 +63,5 @@
 [Artigo 23.º — Revogação](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
