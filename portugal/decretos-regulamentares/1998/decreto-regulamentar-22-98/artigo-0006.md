@@ -4,13 +4,13 @@
 
 2 - No caso previsto no número anterior, pode o interessado, no prazo de 8 dias a contar da data da comunicação prevista no número anterior, pronunciar-se, por escrito, junto do director-geral do Turismo, de forma fundamentada.
 
-3 - Logo que recebida a resposta do interessado, o director-geral do Turismo pode determinar a intervenção de uma comissão, composta por:
+3 - Logo que recebida a resposta do interessado prevista no número anterior, o director-geral do Turismo pode determinar a intervenção de uma comissão, composta por:
 
 a) Um perito por ele nomeado, que presidirá;
 
 b) Um representante da Direcção-Geral do Turismo;
 
-c) Um representante da Confederação do Turismo Português ou da FERECA - Federação da Restauração, Cafés, Pastelarias e Similares, consoante se trate, respectivamente, de empreendimentos turísticos ou de estabelecimentos de restauração e de bebidas, salvo se o requerente, na sua resposta, indicar outra associação empresarial que o represente;
+c) Um representante da Confederação do Turismo Português ou da Federação da Restauração, Cafés, Pastelarias e Similares, quando se tratar de estabelecimentos de restauração e de bebidas, salvo se o requerente na sua resposta indicar outra organização empresarial que o represente;
 
 d) Um representante do órgão regional ou local de turismo competente em razão do território;
 
@@ -29,3 +29,5 @@ f) O requerente participa sem direito a voto.
 8 - O parecer previsto no número anterior não tem natureza vinculativa.
 
 9 - A Direcção-Geral do Turismo, quando for caso disso, reformulará a posição inicial de acordo com o sentido do parecer da comissão.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 1/2002](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2002-584674), publicado em 2002-01-03.

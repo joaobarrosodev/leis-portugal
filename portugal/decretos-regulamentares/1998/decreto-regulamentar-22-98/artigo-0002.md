@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Condições gerais
 
-1 - Para poderem ser reconhecidos de interesse para o turismo, os estabelecimentos, iniciativas, projectos e actividades referidos no n.º 1 do artigo anterior devem preencher, cumulativamente, para além das condições específicas previstas no artigo seguinte, as seguintes condições:
+1 - Para poderem ser reconhecidos de interesse para o turismo, os estabelecimentos, iniciativas, projectos e actividades referidos no artigo anterior devem preencher cumulativamente, para além das condições específicas previstas no artigo seguinte, as seguintes condições:
 
 a) Contribuir para a atracção de turistas, nacionais e estrangeiros, ou constituir um meio para a ocupação dos seus tempos livres ou para a satisfação das necessidades e expectativas decorrentes da sua permanência na região visitada;
 
@@ -12,4 +12,6 @@ d) Possuir projecto aprovado pelas entidades competentes para o efeito, quando e
 
 e) Não estarem próximos de estruturas urbanas ou ambientais degradadas, com excepção dos estabelecimentos já existentes ou a construir, quando se enquadrem num processo de requalificação urbana ou ambiental.
 
-2 - Os estabelecimentos e equipamentos referidos no artigo 1.º, com excepção dos previstos nas alíneas c), e) e i), devem estar abertos todo o ano, sem prejuízo do disposto nas alíneas a) dos n.os 8 e 9 do artigo seguinte.
+2 - Sem prejuízo do disposto nos n.os 8 e 9 ao artigo seguinte e dos dias de descanso semanal, quando existirem, os estabelecimentos referidos nas alíneas a), b), d) e f) a i) do artigo 1.º devem estar abertos todo o ano.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 1/2002](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2002-584674), publicado em 2002-01-03.
