@@ -6,7 +6,7 @@
 
 a) Capacidade financeira do devedor;
 
-b) Montante da dívida, não podendo cada prestação ter valor inferior a metade do salário mínimo nacional mais elevado;
+b) Montante da dívida, não podendo cada prestação ter montante inferior a valor a fixar por despachos dos Ministros das Finanças e da Solidariedade e Segurança Social;
 
 c) Risco financeiro envolvido;
 
@@ -17,3 +17,5 @@ d) Circunstâncias determinantes da origem das dívidas.
 4 - Quando, por motivo não imputável ao devedor, o pagamento não tenha sido efectuado no prazo previsto no número anterior, poderá ser requerida a relevação do atraso, desde que o pagamento se efectue nos primeiros cinco dias úteis do mês seguinte.
 
 5 - O prazo de prescrição das dívidas suspende-se durante o período de pagamento em prestações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 235-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-a-1996-694044), publicado em 1996-12-09.

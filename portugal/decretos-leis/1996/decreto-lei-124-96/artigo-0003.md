@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Condições de acesso
 
-1 - O acesso a qualquer das medidas excepcionais previstas no presente diploma depende da apresentação de requerimento, por parte do devedor, e do preenchimento das seguintes condições:
+1 - O acesso a qualquer das medidas excepcionais previstas no presente diploma depende da apresentação de requerimento, por parte do devedor, e, salvo no caso de pagamento imediato, do preenchimento das seguintes condições:
 
 a) Compromisso expresso de cumprimento futuro das suas obrigações tributárias, ou das contribuições para as instituições de previdência ou de segurança social;
 
@@ -23,3 +23,5 @@ c) O devedor incorra em incumprimento de qualquer obrigação tributária princi
 4 - No caso de conversão de créditos em capital, o incumprimento determinará a exigibilidade da importância correspondente à participação assumida.
 
 5 - Sempre que a autorização de aplicação das medidas excepcionais previstas no presente diploma tenha sido concedida no quadro de processo judicial de recuperação de empresa, o incumprimento das obrigações por parte do devedor é equiparado, para todos os efeitos legais, a incumprimento das deliberações da assembleia de credores que tiver aprovado as providências de recuperação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 235-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-a-1996-694044), publicado em 1996-12-09.
