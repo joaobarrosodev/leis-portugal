@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-09-15 | Decreto-Lei n.º 163/95 |
 | 1996-03-01 | Decreto-Lei n.º 68/96 e mais 1 ato |
 | 1996-03-11 | Decreto-Lei n.º 14/96 |
+| 1997-04-01 | Decreto-Lei n.º 35/97 |
