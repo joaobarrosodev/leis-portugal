@@ -20,11 +20,11 @@
 
 [Artigo 6.º — Incidência da quota](estatuto-da-aposentacao/artigo-0006.md)
 
-[Artigo 7.º — (Desconto da quota)](estatuto-da-aposentacao/artigo-0007.md)
+[Artigo 7.º — Desconto da quota](estatuto-da-aposentacao/artigo-0007.md)
 
-[Artigo 8.º — (Entrega directa do desconto)](estatuto-da-aposentacao/artigo-0008.md)
+[Artigo 8.º — Entrega directa do desconto](estatuto-da-aposentacao/artigo-0008.md)
 
-[Artigo 9.º — (Mecanização do serviço)](estatuto-da-aposentacao/artigo-0009.md)
+[Artigo 9.º — Relação de descontos](estatuto-da-aposentacao/artigo-0009.md)
 
 [Artigo 10.º — (Pagamento directo da quota)](estatuto-da-aposentacao/artigo-0010.md)
 
