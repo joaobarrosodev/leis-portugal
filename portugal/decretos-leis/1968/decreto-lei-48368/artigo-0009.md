@@ -1,10 +1,6 @@
-### CAPÍTULO 14.º — Defesa nacional
+###### Artigo 9.º
 
-Artigo 318.º-A «Reequipamento extraordinário do Exército e da Aeronáutica» ... 1000000000$00
-
-Art. 8.º Para compensação do crédito previsto no artigo precedente é adicionada igual importância à verba inscrita no capítulo 9.º, artigo 284.º «Produto de venda de títulos ou de empréstimos», do actual orçamento das receitas do Estado.
-
-Art. 9.º Este diploma entra imediatamente em vigor.
+Este diploma entra imediatamente em vigor.
 
 Publique-se e cumpra-se como nele se contém.
 
