@@ -1,6 +1,19 @@
-**2002/106/CE: Decisão da Comissão, de 1 de Fevereiro de 2002, que aprova um Manual Diagnóstico que estabelece procedimentos diagnósticos, métodos de amostragem e critérios de avaliação dos testes laboratoriais de confirmação da peste suína clássica (Texto relevante para efeitos do EEE) [notificada com o número C(2002) 381]** *Jornal Oficial nº L 039 de 09/02/2002 p. 0071 - 0088*
+2002D0106 — PT — 11.12.2003 — 001.001
 
-Decisão da Comissão
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002D0106:PT:NOT) [DECISÃO DA COMISSÃO de 1 de Fevereiro de 2002 que aprova um Manual Diagnóstico que estabelece procedimentos diagnósticos, métodos de amostragem e critérios de avaliação dos testes laboratoriais de confirmação da peste suína clássica [notificada com o número C(2002) 381] (Texto relevante para efeitos do EEE) (2002/106/CE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002D0106:PT:NOT) (JO L 039, 9.2.2002, p.71)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003D0859:PT:NOT) | [Decisão da Comissão de 5 de Dezembro de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003D0859:PT:NOT) | L 324 | 55 | 11.12.2003 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002D0106:PT:NOT)
+
+DECISÃO DA COMISSÃO
 
 de 1 de Fevereiro de 2002
 
@@ -16,9 +29,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica(1), e, nomeadamente, o n.o 3 do seu artigo 17.o e o n.o 1 do seu artigo 29.o,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([1](http://publications.europa.eu/resource/cellar/7cd5fa26-399d-4d3d-87ac-8f44f59f1a5c.0018.02/DOC_1#E0001)), e, nomeadamente, o n.o 3 do seu artigo 17.o e o n.o 1 do seu artigo 29.o,
 
 (1) É necessário estabelecer a nível comunitário procedimentos diagnósticos, métodos de amostragem e critérios de avaliação dos resultados dos testes laboratoriais de confirmação da peste suína clássica.
 

@@ -26,6 +26,6 @@
 
 [CAPÍTULO VII — Princípios e aplicação dos testes serológicos e avaliação dos respectivos resultados](anexo/capitulo-vii.md)
 
-[CAPÍTULO VIII — Testes discriminativos em caso de vacinação de emergência](anexo/capitulo-viii.md)
+[CAPÍTULO VIII Testes discriminativos em caso de vacinação de emergência — A. Princípios de base](anexo/capitulo-viii-testes-discriminativos-em-caso-de-vacinacao-de.md)
 
 [CAPÍTULO IX — Requisitos mínimos de segurança no que respeita aos laboratórios da peste suína clássica](anexo/capitulo-ix.md)
