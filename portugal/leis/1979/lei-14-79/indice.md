@@ -56,7 +56,7 @@
 
 ### Capítulo I — Marcação da data das eleições
 
-[Artigo 19.º — Marcação das eleições](artigo-0019.md)
+[Artigo 19.º — (Marcação das eleições)](artigo-0019.md)
 
 [Artigo 20.º — Dia das eleições](artigo-0020.md)
 
@@ -66,7 +66,9 @@
 
 [Artigo 21.º — Poder de apresentação](artigo-0021.md)
 
-[Artigo 22.º — Coligações para fins eleitorais](artigo-0022.md)
+[Artigo 22.º — (Coligações para fins eleitorais)](artigo-0022.md)
+
+[Artigo 22.º-A — Decisão](artigo-0022-a.md)
 
 [Artigo 23.º — Apresentação de candidaturas](artigo-0023.md)
 
@@ -82,19 +84,19 @@
 
 [Artigo 29.º — Publicação das decisões](artigo-0029.md)
 
-[Artigo 30.º — Reclamações](artigo-0030.md)
+[Artigo 30.º — (Reclamações)](artigo-0030.md)
 
 [Artigo 31.º — Sorteio das listas apresentadas](artigo-0031.md)
 
 #### Secção II — Contencioso da apresentação das candidaturas
 
-[Artigo 32.º — Recurso para o tribunal da relação](artigo-0032.md)
+[Artigo 32.º — (Recurso para o Tribunal Constitucional)](artigo-0032.md)
 
 [Artigo 33.º — Legitimidade](artigo-0033.md)
 
-[Artigo 34.º — (Requerimento de interposição do recurso)](artigo-0034.md)
+[Artigo 34.º — (Interposição e subida de recurso)](artigo-0034.md)
 
-[Artigo 35.º — Decisão](artigo-0035.md)
+[Artigo 35.º — (Decisão)](artigo-0035.md)
 
 [Artigo 36.º — Publicação das listas](artigo-0036.md)
 
@@ -224,7 +226,7 @@
 
 [Artigo 89.º — Continuidade das operações eleitorais e encerramento da votação](artigo-0089.md)
 
-[Artigo 90.º — Não realização da votação em qualquer assembleia de voto](artigo-0090.md)
+[Artigo 90.º — (Não realização da votação em qualquer assembleia de voto)](artigo-0090.md)
 
 [Artigo 91.º — Polícia da assembleia de voto](artigo-0091.md)
 
@@ -238,7 +240,7 @@
 
 [Artigo 96.º — Modo como vota cada eleitor](artigo-0096.md)
 
-[Artigo 97.º — Voto dos cegos e deficientes](artigo-0097.md)
+[Artigo 97.º — (Voto dos cegos e deficientes)](artigo-0097.md)
 
 [Artigo 98.º — Voto em branco ou nulo](artigo-0098.md)
 
@@ -260,11 +262,11 @@
 
 [Artigo 105.º — Acta das operações eleitorais](artigo-0105.md)
 
-[Artigo 106.º — Envio à assembleia de apuramento geral](artigo-0106.md)
+[Artigo 106.º — (Envio à assembleia de apuramento geral)](artigo-0106.md)
 
 #### Secção II — Apuramento geral
 
-[Artigo 107.º — Apuramento geral do círculo](artigo-0107.md)
+[Artigo 107.º — (Apuramento geral do círculo)](artigo-0107.md)
 
 [Artigo 108.º — Assembleia de apuramento geral](artigo-0108.md)
 
@@ -273,6 +275,8 @@
 [Artigo 110.º — Operação preliminar](artigo-0110.md)
 
 [Artigo 111.º — Operações de apuramento geral](artigo-0111.md)
+
+[Artigo 111.º-A — Termo do apuramento geral](artigo-0111-a.md)
 
 [Artigo 112.º — Proclamação e publicação dos resultados](artigo-0112.md)
 
@@ -288,9 +292,9 @@
 
 [Artigo 117.º — Recurso contencioso](artigo-0117.md)
 
-[Artigo 118.º — Tribunal competente e prazos](artigo-0118.md)
+[Artigo 118.º — (Tribunal competente, processo e prazos)](artigo-0118.md)
 
-[Artigo 119.º — Nulidade das eleições](artigo-0119.md)
+[Artigo 119.º — (Nulidade das eleições)](artigo-0119.md)
 
 [Artigo 120.º — Verificação de poderes](artigo-0120.md)
 
@@ -408,9 +412,11 @@
 
 [Artigo 170.º — Isenções](artigo-0170.md)
 
-[Artigo 171.º — Termo de prazos](artigo-0171.md)
+[Artigo 171.º — (Termo de prazos)](artigo-0171.md)
 
 [Artigo 172.º — Regime aplicável fora do território nacional](artigo-0172.md)
+
+[Artigo 172.º-A — Direito subsidiário](artigo-0172-a.md)
 
 [Artigo 173.º — Revogação](artigo-0173.md)
 
