@@ -27,3 +27,7 @@
 [Artigo 12.º](artigo-0012.md)
 
 [Artigo 13.º](artigo-0013.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

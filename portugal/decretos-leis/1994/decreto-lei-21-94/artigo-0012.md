@@ -1,9 +1,17 @@
 ###### Artigo 12.º
 
-- 1 - Constitui contra-ordenação, punível com coima mínima de 50000$00 e máxima de 300000$00, o exercício de funções de pessoal técnico de voo de aviação civil sem licença adequada, emitida pela DGAC nos termos do presente diploma.
+1 - Para efeitos da aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações muito graves:
 
-2 - As entidades empregadoras que tenham ao seu serviço pessoal técnico de voo sem as adequadas licenças emitidas pela DGAC incorrem em contra-ordenação, punível com coima mínima de 100000$00 e máxima de 500000$00 por cada profissional em situação irregular.
+a) O exercício de funções de pessoal técnico de voo de aviação civil sem licença adequada, emitida pelo INAC nos termos do presente diploma;
 
-3 - Constitui contra-ordenação, punível com coima mínima de 50000$00 e máxima de 150000$00, a infracção ao disposto no artigo 8.º
+b) Empregar ou ter ao seu serviço pessoal técnico de voo sem as adequadas licenças emitidas pelo INAC nos termos do presente diploma;
 
-4 - A tentativa e a negligência são puníveis.
+c) A violação do disposto no artigo 8.º
+
+2 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
