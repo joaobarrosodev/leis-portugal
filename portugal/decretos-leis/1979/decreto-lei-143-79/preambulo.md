@@ -16,7 +16,9 @@ Art. 2.º Com excepção das disposições de natureza administrativa compatíve
 
 Art. 3.º As normas técnicas constantes do presente Regulamento poderão ser alteradas, com vista à sua adaptação à evolução da regulamentação internacional, por portaria conjunta do Ministro da Defesa Nacional e do Ministro dos Transportes e Comunicações.
 
-Art. 4.º Ficam revogadas as disposições referentes ao transporte rodoviário constantes do título VII do Regulamento sobre Substâncias Explosivas, aprovado pelo [Decreto-Lei n.º 37925](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37925-1950-481140), de 1 de Agosto de 1950, e o artigo 24.º, n.º 1, do Código da Estrada, aprovado pelo [Decreto-Lei n.º 39672](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39672-1954-514819), de 20 de Maio de 1954.
+Art. 4.º Ficam revogadas as disposições referentes ao transporte rodoviário constantes do título VII do Regulamento sobre Substâncias Explosivas, aprovado pelo [Decreto-Lei n.º 37925](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37925-1950-481140), de 1 de Agosto de 1950, o [Decreto n.º 47874](https://diariodarepublica.pt/dr/detalhe/decreto/47874-1967-390058), de 30 de Agosto de 1967, na parte aplicável, e o artigo 24.º, n.º 1, do Código da Estrada, aprovado pelo [Decreto-Lei n.º 39672](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39672-1954-514819), de 20 de Maio de 1954.
+
+> Alterado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-378952), publicado em 1979-08-20.
 
 Art. 5.º Este diploma entrará em vigor cento e oitenta dias após a data da sua publicação.
 
