@@ -110,6 +110,8 @@
 
 [Artigo 38.º — Sinais de direcção](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Outros sinais de direcção](anexo/artigo-0038-a.md)
+
 [Artigo 39.º — Colocação e características](anexo/artigo-0039.md)
 
 [Artigo 40.º — Sinais de confirmação](anexo/artigo-0040.md)
