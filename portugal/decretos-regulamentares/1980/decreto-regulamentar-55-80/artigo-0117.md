@@ -5,3 +5,5 @@
 2 - A designação é feita pelo director-geral dos Registos e do Notariado, sob proposta do conservador da conservatória a que o posto pertence, instruída com informação de concordância do administrador do hospital onde o posto esteja instalado.
 
 3 - Nos casos de urgência pode ser dispensada a informação a que alude o número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 131/95 - Diário da República n.º 131/1995, Série I-A de 1995-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238), em vigor a partir de 1995-06-11

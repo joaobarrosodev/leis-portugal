@@ -5,3 +5,5 @@
 2 - Do mesmo mapa consta o número de conservadores-adjuntos e de conservadores auxiliares da Conservatória dos Registos Centrais.
 
 3 - As Conservatórias do Registo Civil da Moita e de Loures têm delegações nas localidades indicadas no mapa referido no n.º 1 deste artigo.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 131/95 - Diário da República n.º 131/1995, Série I-A de 1995-06-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238), em vigor a partir de 1995-06-11
