@@ -34,7 +34,7 @@
 
 [Artigo 8.º — Composição](anexo/artigo-0008.md)
 
-[Artigo 9.º — Reuniões](anexo/artigo-0009.md)
+[Artigo 9.º — Funcionamento](anexo/artigo-0009.md)
 
 #### Secção II — Serviços de apoio técnico
 
