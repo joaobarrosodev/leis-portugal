@@ -26,29 +26,41 @@ A área científica do curso é a Matemática Aplicada.
 
 4.º
 
-(Áreas científicas e unidades de crédito)
+Estrutura curricular
 
-As áreas científicas e as unidades de crédito necessárias à conclusão do curso distribuem-se da seguinte forma:
+As áreas científicas e as unidades de crédito necessárias à conclusão do curso são as seguintes:
 
-a) Áreas científicas obrigatórias:
+I) Áreas científicas obritatórias:
 
-I) Análise Funcional ... 6
+a) Análise Funcional ... (ver nota a) 18
 
-II) Equações Diferenciais ... 4
+b) Equações Diferenciais ... (ver nota a) 18
 
-III) Análise Numérica ... 4
+c) Análise Numérica ... (ver nota a) 18
 
-b) Áreas científicas optativas:
+d) Probabilidades Aplicadas ... (ver nota a) 18
 
-I) Análise Funcional ... 8
+e) Computação ... (ver nota a) 18
 
-II) Equações Diferenciais ... 8
+II) Áreas científicas optativas:
 
-III) Análise Numérica ... 8
+a) Análise Funcional ... 6
 
-IV) Probabilidades Aplicadas ... 8
+b) Equações Diferenciais ... 6
 
-Total ... 22
+c) Análise Numérica ... 6
+
+d) Probabilidades Aplicadas ... 6
+
+e) Computação ... 6
+
+f) Aplicações à Engenharia e à Física ... 6
+
+Total ... 24
+
+(nota a) Sendo destas 12 unidades de crédito obtidas numa das áreas científicas e 6 unidades de crédito em áreas científicas diferentes da anterior.
+
+> Alterado pelo/a [Portaria n.º 634/87](https://diariodarepublica.pt/dr/detalhe/portaria/634-1987-420579), publicado em 1987-07-20.
 
 5.º
 
