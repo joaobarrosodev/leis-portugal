@@ -11,3 +11,5 @@ b) Sem prejuízo do disposto na alínea c) do n.º 2 da base I, os utentes da A-
 c) Os aderentes ao sistema via verde deverão utilizar as vias especificamente sinalizadas para esse efeito;
 
 d) O não cumprimento das regras de controlo de portagem, nomeadamente a não apresentação do título de trânsito na portagem de saída, será punida nos termos dos n.os 7 e seguintes da base XVIII anexa ao Decreto-Lei n.º 315/91, de 20 de Agosto.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 314-A/2002 - Diário da República n.º 298/2002, 1º Suplemento, Série I-A de 2002-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-a-2002-584819), em vigor a partir de 2003-01-01
