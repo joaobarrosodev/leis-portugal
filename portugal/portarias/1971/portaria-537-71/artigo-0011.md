@@ -1,6 +1,6 @@
-#### SECÇÃO VI — Serviço de Assistência Oficinal
+###### Artigo 11.º
 
-Art. 11.º - 1. O Serviço de Assistência Oficinal (S. A. O.) tem atribuições análogas às dos serviços de igual designação dos comandos territoriais, competindo-lhe em especial:
+1. O Serviço de Assistência Oficinal (S. A. O.) tem atribuições análogas às dos serviços de igual designação dos comandos territoriais, competindo-lhe em especial:
 
 a) Montar, desmontar, conduzir, conservar, manter e reparar as máquinas e os dispositivos técnicos, mecânicos e ópticos dos equipamentos de sinalização marítima;
 

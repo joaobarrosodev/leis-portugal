@@ -1,6 +1,6 @@
-#### SECÇÃO V — Gabinete Técnico
+###### Artigo 10.º
 
-Art. 10.º - 1. Ao Gabinete Técnico (G. T.) compete o estudo de todos os problemas técnicos relativos a alumiamento e assinalamento marítimos.
+1. Ao Gabinete Técnico (G. T.) compete o estudo de todos os problemas técnicos relativos a alumiamento e assinalamento marítimos.
 
 2. Para o desempenho das suas atribuições o G. T. disporá:
 

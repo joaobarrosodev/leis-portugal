@@ -1,6 +1,6 @@
-#### SECÇÃO IV — Secretaria
+###### Artigo 9.º
 
-Art. 9.º À Secretaria compete realizar todos os trabalhos de expediente e arquivo necessários ao funcionamento da D. F., com excepção dos que pertençam à secretaria do Conselho Administrativo, cumprindo-lhe em especial:
+À Secretaria compete realizar todos os trabalhos de expediente e arquivo necessários ao funcionamento da D. F., com excepção dos que pertençam à secretaria do Conselho Administrativo, cumprindo-lhe em especial:
 
 a) Registar as publicações classificadas;
 

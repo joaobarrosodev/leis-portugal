@@ -1,6 +1,6 @@
-#### SECÇÃO II — Director
+###### Artigo 7.º
 
-Art. 7.º - 1. Ao director compete, de uma maneira geral, dirigir e fiscalizar toda a actividade da D. F. e, em especial:
+1. Ao director compete, de uma maneira geral, dirigir e fiscalizar toda a actividade da D. F. e, em especial:
 
 a) Propor as modificações a efectuar na sinalização marítima, incluindo a instalação e extinção de sinais marítimos;
 

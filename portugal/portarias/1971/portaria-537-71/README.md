@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-10-04 | Portaria n.º 537/71 |
+| 1978-02-11 | leis-portugal (ato por identificar) |

@@ -1,6 +1,6 @@
-#### SECÇÃO XI — Biblioteca
+###### Artigo 16.º
 
-Art. 16.º À Biblioteca compete:
+À Biblioteca compete:
 
 a) Catalogar, arquivar, conservar e guardar os livros, publicações periódicas e outros documentos de estudo e consulta pertencentes à Direcção;
 

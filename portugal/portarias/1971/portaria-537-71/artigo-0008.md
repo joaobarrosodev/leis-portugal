@@ -1,6 +1,6 @@
-#### SECÇÃO III — Subdirector
+###### Artigo 8.º
 
-Art. 8.º - 1. Ao subdirector compete:
+1. Ao subdirector compete:
 
 a) Substituir o director nas suas faltas ou impedimentos;
 

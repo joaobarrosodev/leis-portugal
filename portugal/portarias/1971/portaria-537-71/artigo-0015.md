@@ -1,6 +1,6 @@
-#### SECÇÃO X — Serviços Gerais
+###### Artigo 15.º
 
-Art. 15.º - 1. Os Serviços Gerais têm atribuições análogas às dos serviços do mesmo nome dos comandos e unidades da Armada, competindo-lhes, especialmente:
+1. Os Serviços Gerais têm atribuições análogas às dos serviços do mesmo nome dos comandos e unidades da Armada, competindo-lhes, especialmente:
 
 a) Conservar e manter as bóias, aprestos marítimos e, na parte que lhes competir, as embarcações;
 

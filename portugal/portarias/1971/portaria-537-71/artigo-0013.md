@@ -1,6 +1,6 @@
-#### SECÇÃO VIII — Serviço de Abastecimento
+###### Artigo 13.º
 
-Art. 13.º O Serviço de Abastecimento tem atribuições análogas às dos serviços de igual designação dos comandos territoriais, forças e unidades navais, competindo-lhe em especial:
+O Serviço de Abastecimento tem atribuições análogas às dos serviços de igual designação dos comandos territoriais, forças e unidades navais, competindo-lhe em especial:
 
 a) Submeter à apreciação do conselho administrativo os assuntos de serviço que careçam da sua resolução;
 

@@ -1,32 +1,6 @@
-### CAPÍTULO I — Atribuições e competência
+###### Artigo 3.º
 
-Artigo 1.º - 1. A Direcção de Faróis (D. F.) é o organismo da Direcção-Geral dos Serviços de Fomento Marítimo (D. G. S. F. M.) que tem como atribuições os assuntos relativos ao alumiamento e assinalamento marítimos.
-
-2. Incumbe à D. F., nos termos do número anterior:
-
-a) Tratar de todos os assuntos relativos à sinalização marítima do continente e ilhas adjacentes;
-
-b) Prestar às direcções e repartições provinciais dos serviços de marinha das províncias ultramarinas, quando solicitado, as informações e pareceres técnicos que estejam no âmbito das suas atribuições.
-
-Art. 2.º - 1. A sinalização marítima compreende o conjunto de todos os sinais destinados a prevenir a navegação da aproximação da terra ou de perigos próximos, fornecendo-lhe, ao mesmo tempo, os meios de determinar ou rectificar a sua posição, traçar a sua derrota junto da costa e praticar a navegação em portos, rios, canais ou lagos.
-
-2. A sinalização marítima compreende:
-
-a) Faróis;
-
-b) Farolins;
-
-c) Barcos-faróis;
-
-d) Bóias luminosas ou cegas;
-
-e) Sinais de nevoeiro;
-
-f) Marcas;
-
-g) Radiofaróis.
-
-Art. 3.º - 1. A D. F. tem como principais atribuições:
+1. A D. F. tem como principais atribuições:
 
 a) Instalar, manter e conservar todos os sinais marítimos indicados no n.º 2 do artigo anterior, incluindo os respectivos equipamentos e máquinas;
 
