@@ -60,8 +60,12 @@ III) Disponibilidade em Portugal de activos de valor pelo menos igual ao mínimo
 
 IV) Depósito, a título de caucionamento, de uma importância correspondente a metade do valor mínimo do fundo de garantia legalmente estabelecido para as sucursais de empresas de seguros estrangeiras.
 
+j) No caso de se pretender cobrir riscos do ramo 'Responsabilidade civil de veículos terrestres a motor com excepção da responsabilidade do transportador', nome e endereço do representante designado em cada um dos demais Estados membros para o tratamento e a regularização no país de residência da vítima dos sinistros ocorridos num Estado distinto do da residência desta.
+
 3 - O disposto nas alíneas h) e i) do n.º 2 não prejudica a possibilidade de a empresa de seguros, logo no momento do pedido de autorização para a abertura da sucursal, poder solicitar a concessão dos benefícios previstos no artigo 108.º
 
 4 - À instrução do pedido de autorização é aplicável, com as necessárias adaptações, o disposto nos n.os 6 a 9 do artigo 14.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-A/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2003-315884), em vigor a partir de 2003-04-19, produz efeitos a partir de 2003-01-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

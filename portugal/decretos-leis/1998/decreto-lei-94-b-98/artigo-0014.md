@@ -64,4 +64,6 @@ V) Previsão da margem de solvência e dos meios financeiros necessários à sua
 
 9 - A instrução do processo deve incluir ainda um parecer de um actuário, que cumpra os requisitos aplicáveis ao actuário responsável, sobre a adequação das tarifas, das provisões técnicas e do resseguro.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-A/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2003-315884), em vigor a partir de 2003-04-19, produz efeitos a partir de 2003-01-20
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -21,3 +21,7 @@ e) Sempre que existam relações de proximidade entre a empresa e outras pessoas
 i) Inexistência de entraves, resultantes das referidas relações de proximidade, ao exercício das funções de supervisão;
 
 ii) Inexistência de entraves ao exercício das funções de supervisão fundadas em disposições legislativas, regulamentares ou administrativas de um país terceiro a que estejam sujeitas uma ou mais pessoas singulares ou colectivas com as quais a empresa tenha relações de proximidade.
+
+f) Relativamente às empresas de seguros que pretendam cobrir riscos do ramo 'Responsabilidade civil de veículos terrestres a motor com excepção da responsabilidade do transportador', designação, em cada um dos demais Estados membros, de um representante para o tratamento e a regularização, no país de residência da vítima, dos sinistros ocorridos num Estado distinto do da residência desta ('representante para sinistros').
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-A/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2003-315884), em vigor a partir de 2003-04-19, produz efeitos a partir de 2003-01-20
