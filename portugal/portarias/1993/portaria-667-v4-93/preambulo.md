@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Serra do Bouro, município das Caldas da Rainha, com uma área de 1320 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Serra do Bouro, município das Caldas da Rainha, com a área de 656 ha.
+
+> Alterado pelo/a [Portaria n.º 1148/97](https://diariodarepublica.pt/dr/detalhe/portaria/1148-1997-687790), publicado em 1997-11-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1148/97](https://diariodarepublica.pt/dr/detalhe/portaria/1148-1997-687790), publicado em 1997-11-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de 21 anos, à Associação de Caçadores da Freguesia de Serra do Bouro (registo no Instituto Florestal n.º 3.1153.92), com sede no Centro Cultural, Serra do Bouro, Caldas da Rainha, a zona de caça associativa da Freguesia de Serra do Bouro (processo n.º 1476 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01020102.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/260b00/61386138.pdf)
