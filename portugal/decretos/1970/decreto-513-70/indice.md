@@ -116,7 +116,7 @@
 
 [Artigo 39.º — Encravamento das portas de patamar](anexo/artigo-0039.md)
 
-[Artigo 40.º — Dispositivos de «contrôle» do encravamento e do fecho das portas de patamar](anexo/artigo-0040.md)
+[Artigo 40.º — Dispositivo de «contrôle» do encravamento e do fecho das portas de patamar](anexo/artigo-0040.md)
 
 [Artigo 41.º — Movimento da cabina com as portas abertas](anexo/artigo-0041.md)
 
@@ -166,7 +166,7 @@
 
 [Artigo 62.º — Enrolamento dos cabos nos tambores](anexo/artigo-0062.md)
 
-[Artigo 63.º — Repartição da carga pelos cabos ou cadeias de suspensão](anexo/artigo-0063.md)
+[Artigo 63.º — Repartição de carga pelos cabos ou cadeias de suspensão](anexo/artigo-0063.md)
 
 [Artigo 64.º — Protecção dos órgãos de suspensão](anexo/artigo-0064.md)
 
@@ -220,13 +220,13 @@
 
 [Artigo 86.º — Disposições gerais](anexo/artigo-0086.md)
 
-[Artigo 87.º — Protecção dos motores](anexo/artigo-0087.md)
+[Artigo 87.º — Protecção dos motores dos elevadores](anexo/artigo-0087.md)
 
-[Artigo 88.º — Corte geral do circuito de alimentação das máquinas](anexo/artigo-0088.md)
+[Artigo 88.º — Quadro da casa das máquinas](anexo/artigo-0088.md)
 
-[Artigo 89.º — Condutores de circuitos diferentes enfiados no mesmo tubo ou fazendo parte do mesmo cabo](anexo/artigo-0089.md)
+[Artigo 89.º — Iluminação e tomadas da cabina](anexo/artigo-0089.md)
 
-[Artigo 90.º — Circuito de iluminação](anexo/artigo-0090.md)
+[Artigo 90.º — Iluminação e tomadas da casa das máquinas e dos locais das rodas de desvio](anexo/artigo-0090.md)
 
 [11 - Comandos](anexo/11-comandos.md)
 
@@ -236,7 +236,7 @@
 
 [Artigo 93.º — Dispositivo de paragem na cabina dos ascensores](anexo/artigo-0093.md)
 
-[Artigo 94.º — Dispositivo de alarme dos ascensores](anexo/artigo-0094.md)
+[Artigo 94.º — Dispositivos de alarme dos ascensores](anexo/artigo-0094.md)
 
 [12 - Avisos e instruções](anexo/12-avisos-e-instrucoes.md)
 
@@ -256,7 +256,7 @@
 
 [Artigo 102.º — Inscrição no limitador de velocidade](anexo/artigo-0102.md)
 
-[Artigo 103.º — Identificação dos interruptores](anexo/artigo-0103.md)
+[Artigo 103.º — Identificação dos circuitos](anexo/artigo-0103.md)
 
 [Artigo 104.º — Identificação dos patamares](anexo/artigo-0104.md)
 
@@ -283,3 +283,5 @@
 [Artigo 111.º — Disposições aplicáveis aos elevadores existentes](anexo/artigo-0111.md)
 
 [Artigo 112.º — Disposições aplicáveis nas alterações e remodelações dos elevadores existentes](anexo/artigo-0112.md)
+
+[Artigo 113.º — Estabelecimento de elevadores em prédios antigos](anexo/artigo-0113.md)

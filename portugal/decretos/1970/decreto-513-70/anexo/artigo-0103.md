@@ -1,3 +1,5 @@
-###### Artigo 103.º — Identificação dos interruptores
+###### Artigo 103.º — Identificação dos circuitos
 
-O interruptor geral, previsto no artigo 88.º, e o interruptor do circuito de iluminação da cabina, previsto no n.º 3 do artigo 90.º, serão devidamente identificados.
+Os circuitos de saída do quadro da casa das máquinas referido no n.º 1 do artigo 88.º deverão ser devidamente identificados.
+
+> Alterado pelo/a Anexo REGULAMENTO DE SEGURANÇA DE ELEVADORES ELÉCTRICOS (Alterações) do/a [Decreto Regulamentar n.º 13/80 - Diário da República n.º 113/1980, Série I de 1980-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1980-473932), em vigor a partir de 1980-11-12

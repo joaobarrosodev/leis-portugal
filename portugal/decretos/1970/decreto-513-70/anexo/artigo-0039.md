@@ -8,12 +8,18 @@ b) Exceptuando os casos previstos no artigo 41.º, a cabina não poderá iniciar
 
 c) Admitir-se-á o desencravamento da porta, ou portas, do patamar de destino da cabina logo que a soleira da cabina entre na zona de desencravamento desse patamar;
 
-d) Nos monta-cargas em que a soleira da porta de patamar se encontre a, pelo menos, 0,60 m acima do pavimento admitir-se-á a saída da cabina do patamar com a porta desse patamar não encravada, mas o encravamento deverá ter lugar antes de a soleira da cabina sair da zona de desencravamento correspondente.
+d) Nos monta-cargas em que a soleira da porta de patamar se encontre a, pelo menos, 0,60 m acima do pavimento, admitir-se-á a saída da cabina do patamar com a porta desse patamar não encravada, mas o encravamento deverá ter lugar antes da soleira da cabina sair da zona de desencravamento correspondente.
 
-2. A zona de desencravamento terá a extensão máxima de 2 x 30 cm ou 2 x 17 cm, conforme as portas tiverem ou não, respectivamente, movimento automático.
+2 - A zona de desencravamento terá a extensão máxima de 2 x 30 cm, ou 2 x 17 cm, conforme as portas tiverem ou não, respectivamente, movimento automático.
 
 3. Os ferrolhos deverão ser instalados por forma que a gravidade não possa favorecer o desencravamento das portas.
 
-4. As portas de patamar deverão poder ser desencravadas do exterior por chave de tipo especial, que será conservada, devidamente identificada e bem visível, na casa das máquinas.
+4 - As portas de patamar deverão poder ser desencravadas do exterior por meio de chave de tipo especial, que será conservada na casa das máquinas devidamente identificada e em local visível, devendo observar-se o seguinte:
+
+a) O dispositivo de encravamento das portas de patamar deverá ser previsto por forma a que, após cessar uma acção de desencravamento de emergência, este não possa permanecer na posição de desencravamento sobre uma porta fechada;
+
+b) No caso de as portas de cabina e de patamar se deslocarem simultaneamente deverá existir um dispositivo (mola ou contrapeso) que assegure o fecho da última se, por qualquer razão, esta se encontrar aberta quando a cabina começar a sair da zona de desencravamento.
+
+> Alterado pelo/a Anexo REGULAMENTO DE SEGURANÇA DE ELEVADORES ELÉCTRICOS (Alterações) do/a [Decreto Regulamentar n.º 13/80 - Diário da República n.º 113/1980, Série I de 1980-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1980-473932), em vigor a partir de 1980-11-12
 
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 278/1970, 2º Suplemento, Série I de 1970-11-30](https://diariodarepublica.pt/dr/detalhe/rectificacao/1970-226208), em vigor a partir de 1970-11-30
