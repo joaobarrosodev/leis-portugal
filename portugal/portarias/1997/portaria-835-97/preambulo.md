@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º O n.º 1.º da [Portaria n.º 640-F4/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-f4-1994-276236), de 15 de Julho, passa a ter a seguinte redacção:
 
-«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Minde e Mira de Aire, municípios de Alcanena e Porto de Mós, com a área de 1876,78 ha.»
+«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Minde e Mira de Aire, municípios de Alcanena e Porto de Mós, com a área de 2761,25 ha.»
+
+> Alterado pelo/a [Portaria n.º 531/98](https://diariodarepublica.pt/dr/detalhe/portaria/531-1998-437460), publicado em 1998-08-17.
 
 É aditado à [Portaria n.º 640-F4/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-f4-1994-276236), de 15 de Julho, um n.º 1.º-A, com a seguinte redacção:
 
