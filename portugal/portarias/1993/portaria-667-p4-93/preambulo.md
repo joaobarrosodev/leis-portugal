@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Silvares, município do Fundo, com uma área de 1335 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Silvares, município do Fundão, com a área de 1319,50 ha.
+
+> Alterado pelo/a [Portaria n.º 518/97](https://diariodarepublica.pt/dr/detalhe/portaria/518-1997-149622), publicado em 1997-07-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 518/97](https://diariodarepublica.pt/dr/detalhe/portaria/518-1997-149622), publicado em 1997-07-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores de Silvares (registo no Instituto Florestal n.º 2.1183.92), com sede na Avenida do Brasil, Silvares, a Zona de Caça Associativa de Silvares (processo n.º 1315 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/00970098.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/07/167b00/36813681.pdf)
