@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — Comissões de estudo e prestação de serviços
+###### Artigo 24.º — Comissões de estudo e prestação de serviços
 
 1. Sob proposta dos presidentes das comissões especializadas da Assembleia da República e parecer favorável do conselho administrativo, poderão ser realizados estudos ou tarefas.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — Direcção-Geral de Serviços Parlamentares
+###### Artigo 6.º — Direcção-Geral de Serviços Parlamentares
 
 1. A Direcção-Geral de Serviços Parlamentares compreende:
 

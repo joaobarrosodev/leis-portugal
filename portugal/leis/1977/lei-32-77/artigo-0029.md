@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — Revogação
+###### Artigo 29.º — Revogação
 
 1. É revogado o [Decreto n.º 575/76](https://diariodarepublica.pt/dr/detalhe/decreto/575-1976-430579), de 21 de Julho.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — Receitas da Assembleia da República
+###### Artigo 13.º — Receitas da Assembleia da República
 
 1. Constituem receitas próprias da Assembleia da República, além das consignadas no respectivo orçamento, as transferências de saldos de anos findos e o produto das suas edições e publicações ou respectivos direitos de autor.
 

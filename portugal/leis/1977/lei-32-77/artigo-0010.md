@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — Gabinete do Presidente
+###### Artigo 10.º — Gabinete do Presidente
 
 1. Junto do Presidente da Assembleia da República funcionará um gabinete coordenado por um chefe de gabinete e dispondo de dois adjuntos e de dois secretários.
 

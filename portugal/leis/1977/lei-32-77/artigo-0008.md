@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — Organização interna dos serviços
+###### Artigo 8.º — Organização interna dos serviços
 
 1. A organização interna das direcções de serviços, divisões e secções dependerá de despacho do Presidente da Assembleia da República, nos termos do número seguinte.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — Secretário-geral da Assembleia da República
+###### Artigo 5.º — Secretário-geral da Assembleia da República
 
 1. O secretário-geral da Assembleia da República coordena e superintende as Direcções-Gerais de Serviços Parlamentares e de Serviços Técnicos, submetendo a despacho do Presidente da Assembleia da República todos os assuntos que careçam de resolução superior.
 

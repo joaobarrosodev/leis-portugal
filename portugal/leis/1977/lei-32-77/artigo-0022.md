@@ -1,4 +1,4 @@
-###### ARTIGO 22.º — Requisição de técnicos e gestores
+###### Artigo 22.º — Requisição de técnicos e gestores
 
 1. Em casos devidamente fundamentados, sob proposta das comissões especializadas da Assembleia da República, o secretário-geral procederá à requisição de técnicos e gestores de empresas públicas e nacionalizadas por período não superior a cinco dias.
 

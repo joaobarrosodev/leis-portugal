@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — Primeiro provimento
+###### Artigo 19.º — Primeiro provimento
 
 1. O primeiro provimento do pessoal do quadro da Assembleia da República dependerá de proposta do secretário-geral, nomeado nos termos do artigo anterior, obtido prévio parecer de uma comissão, a que presidirá, com voto de qualidade, e que terá como vogais o director-geral da Função Pública e dois representantes dos trabalhadores da Assembleia da República, por estes designados.
 

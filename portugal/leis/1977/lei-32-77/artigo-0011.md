@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — Reserva de propriedades
+###### Artigo 11.º — Reserva de propriedades
 
 1. A Assembleia da República é a única e exclusiva proprietária de toda a produção material resultante do seu funcionamento, sem prejuízo dos direitos de autor dos Deputados.
 

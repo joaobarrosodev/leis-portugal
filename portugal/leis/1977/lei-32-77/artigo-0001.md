@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — Sede da Assembleia
+###### Artigo 1.º — Sede da Assembleia
 
 1. A Assembleia da República, como Órgão de Soberania, disporá de instalações privativas, em que se incluem o património conhecido por Palácio de S. Bento, respectivas dependências e recheio, sem prejuízo do regime de património nacional.
 

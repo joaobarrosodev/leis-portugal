@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — Serviços da Assembleia
+###### Artigo 3.º — Serviços da Assembleia
 
 1. A Assembleia da República disporá, para funcionarem sob a superintendência do respectivo Presidente e nos termos da presente Lei, de serviços técnicos e administrativos próprios, conforme o organograma anexo.
 

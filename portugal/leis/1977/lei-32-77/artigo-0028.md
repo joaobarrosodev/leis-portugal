@@ -1,4 +1,4 @@
-###### ARTIGO 28.º — Execução da presente Lei
+###### Artigo 28.º — Execução da presente Lei
 
 1. As dúvidas surgidas na aplicação da presente Lei serão supridas por despacho interpretativo do Presidente da Assembleia da República, com parecer favorável do conselho administrativo.
 

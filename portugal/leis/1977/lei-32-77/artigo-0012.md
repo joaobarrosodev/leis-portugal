@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — Autonomia administrativa e financeira
+###### Artigo 12.º — Autonomia administrativa e financeira
 
 1. A Assembleia da República dispõe de autonomia administrativa e financeira e património próprio.
 
