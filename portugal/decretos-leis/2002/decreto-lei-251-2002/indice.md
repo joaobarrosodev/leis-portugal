@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Alto-comissário](artigo-0004.md)
 
+[Artigo 4.º-A — Centros de apoio ao imigrante](artigo-0004-a.md)
+
 [Artigo 5.º — Conselho Consultivo](artigo-0005.md)
 
 [Artigo 6.º — Funcionamento do Conselho Consultivo](artigo-0006.md)
@@ -31,3 +33,5 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

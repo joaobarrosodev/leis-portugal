@@ -14,7 +14,7 @@ d) Um representante de cada uma das três comunidades de imigrantes mais numeros
 
 e) Um representante das instituições particulares de solidariedade social (IPSS);
 
-f) Dois representantes das instituições que trabalhem com imigrantes;
+f) Dois representantes das instituições que trabalhem com imigrantes, designados pelo alto-comissário;
 
 g) Dois representantes das associações patronais e dois representantes das centrais sindicais com assento no Conselho Económico e Social;
 
@@ -22,17 +22,19 @@ h) Dois cidadãos de reconhecido mérito, designados pelo alto-comissário;
 
 i) Um representante do membro do Governo que tutela os assuntos relativos à emigração e comunidades portuguesas;
 
-j) Um representante do Ministro da Administração Interna;
+j) Um representante do Ministro de Estado, das Actividades Económicas e do Trabalho;
 
-l) Um representante do Ministro da Educação;
+l) Um representante do Ministro da Administração Interna;
 
-m) Um representante do Ministro da Segurança Social e do Trabalho;
+m) Um representante do Ministro da Educação;
 
-n) Um representante do Governo Regional dos Açores;
+n) Um representante do Ministro da Segurança Social, da Família e da Criança;
 
-o) Um representante do Governo Regional da Madeira;
+o) Um representante do Governo Regional dos Açores;
 
-p) Um representante da Associação Nacional de Municípios Portugueses.
+p) Um representante do Governo Regional da Madeira;
+
+q) Um representante da Associação Nacional de Municípios Portugueses.
 
 3 - As instituições, associações e comunidades representadas no Conselho Consultivo designam um membro efectivo e um suplente.
 
@@ -47,3 +49,5 @@ c) Participar na definição de medidas e acções que visem a melhoria das cond
 d) Participar na defesa dos direitos dos imigrantes com respeito pela sua identidade e cultura, formulando propostas com vista à sua promoção;
 
 e) Exercer outras competências que lhe sejam atribuídas por lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 27/2005 - Diário da República n.º 25/2005, Série I-A de 2005-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2005-618939), em vigor a partir de 2005-02-09
