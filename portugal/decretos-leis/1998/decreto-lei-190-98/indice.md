@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento do Serviço Radioeléctrico das Embarcações
 
 ### Capítulo I — Generalidades
@@ -139,3 +141,9 @@
 [Artigo 55.º — Sanções acessórias](anexo/artigo-0055.md)
 
 [Artigo 56.º — Comunicação das decisões](anexo/artigo-0056.md)
+
+[Anexo I — Certificado de aprovação de equipamento](anexo-i/anexo.md)
+
+[Anexo II — Ficha de Autorização Radioeléctrica](anexo-ii/anexo.md)
+
+[Anexo III — Licença de estação de embarcação](anexo-iii/anexo.md)

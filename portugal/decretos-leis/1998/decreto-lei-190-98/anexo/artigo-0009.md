@@ -16,6 +16,8 @@ e) Especificações técnicas elaboradas pela DGPNTM.
 
 3 - Para efeitos do processo de aprovação é ainda exigido que as inscrições ou os lembretes do equipamento radioeléctrico sejam escritos em português, espanhol, francês ou inglês.
 
-4 - No que se refere ao equipamento radioeléctrico para uso em embarcações de sobrevivência, as instruções de utilização devem ser escritas em português ou na língua comum a bordo, em caso de aprovação individual.
+4 - No que se refere ao equipamento radioeléctrico para uso em embarcações de sobrevivência, as instruções de utilização devem ser escritas em português ou na língua comum usada a bordo em caso de aprovação individual.
 
 5 - A DGPNTM publicará, por aviso, na 3.ª série do Diário da República as referências às normas e especificações utilizadas na aprovação do equipamento radioeléctrico.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13-H/98 - Diário da República n.º 200/1998, 2º Suplemento, Série I-A de 1998-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-h-1998-574715), em vigor a partir de 1998-08-31
