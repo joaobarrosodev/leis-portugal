@@ -40,7 +40,9 @@ K(índice 1) a K(índice 6): são os coeficientes definidos no artigo 5.º e a q
 
 Áreas industriais - 100$00/m2.
 
-2. Os valores do número anterior serão corrigidos, no início de cada ano, para aplicação a novos contratos, e de cinco em cinco anos, para os contratos existentes ou as suas prorrogações, de acordo com a evolução da média aritmética dos índices ponderados de salários e de materiais de construção publicados pelo Ministério das Obras Públicas, nos termos do artigo 8.º do [Decreto-Lei n.º 47945](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47945-1967-391026), de 16 de Setembro de 1967.
+2. Os valores do número anterior serão corrigidos no início de cada ano, para aplicação a novos contratos, e de cinco em cinco anos, para os contratos existentes ou suas prorrogações, de acordo com a evolução da média aritmética dos índices ponderados de salários e materiais de construção publicados entre os meses de Junho de 1973 e Junho do ano precedente pelo Ministério das Obras Públicas, nos termos do artigo 9.º do [Decreto-Lei n.º 273-B/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-b-1975-626600), de 3 de Junho de 1975.
+
+> Alterado pelo/a [Portaria n.º 535/77](https://diariodarepublica.pt/dr/detalhe/portaria/535-1977-256070), publicado em 1977-08-24.
 
 5.º São os seguintes os significados dos diversos coeficientes:
 
@@ -78,9 +80,11 @@ d) K(índice 4) = 0,8, para as áreas periféricas do novo centro urbano;
 
 lagoa de Santo André, até à distância de 500 m da linha de nível máximo da lagoa;
 
-e) K(índice 5) = 0,8, para contratos celebrados até 31 de Dezembro de 1975;
+e) K(índice 5) = 0,9, para contratos celebrados até 31 de Dezembro de 1980;
 
-= 1,0, para contratos posteriores;
+= 1,0, para contratos posteriores.
+
+> Alterado pelo/a [Portaria n.º 103/80](https://diariodarepublica.pt/dr/detalhe/portaria/103-1980-678212), publicado em 1980-03-13.
 
 f) K(índice 6) = 0,5, para actividades económicas e para habitação própria ou dos tipos económicos, durante o primeiro ano de vigência do contrato;
 
@@ -120,9 +124,11 @@ d) K(índice 4) = 1,0, a distância do porto superior a 4 km, medidos pela liga�
 
 = 2,0, a distância ao porto inferior a 4 km, para actividades de qualquer outra natureza;
 
-e) K(índice 5) = 0,8, para contratos celebrados durante a 1.ª fase dos investimentos públicos (até 31 de Dezembro de 1975);
+e) K(índice 5) = 0,9, para contratos celebrados durante a 1.ª fase dos investimentos públicos (até 31 de Dezembro de 1980);
 
-= 1,0, para contratos posteriores;
+= 1,0, para contratos posteriores.
+
+> Alterado pelo/a [Portaria n.º 103/80](https://diariodarepublica.pt/dr/detalhe/portaria/103-1980-678212), publicado em 1980-03-13.
 
 f) K(índice 6) = 0,5, nos primeiros três anos de duração do contrato;
 
