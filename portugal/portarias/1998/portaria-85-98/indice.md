@@ -136,6 +136,8 @@
 
 [Artigo 44.º — Transmissão da exploração](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0044.md)
 
+[Artigo 45.º](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0045.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
@@ -153,3 +155,7 @@
 [Anexo VIII — Desvios pouco significativos de áreas e ou animais](anexo-viii/anexo.md)
 
 [Anexo IX — Desvios significativos de áreas e ou animais](anexo-ix/anexo.md)
+
+[Anexo X](anexo-x/anexo.md)
+
+[Anexo XI](anexo-xi/anexo.md)
