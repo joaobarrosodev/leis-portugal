@@ -1,7 +1,5 @@
-###### Artigo 4.º — Lista nacional de sítios
+###### Artigo 4.º — Âmbito da Rede Natura 2000
 
-1 - Além dos sítios já aprovados pela Resolução de Conselho de Ministros n.º 142/97, de 28 de Agosto, compete ao ICN a elaboração de novas propostas de sítios a incluir na lista nacional de sítios, indicando os tipos de habitats naturais do anexo B-I e as espécies do anexo B-II que tais sítios incluem, de acordo com os critérios previstos no anexo B-III ao presente diploma, que dele faz parte integrante.
+A Rede Natura 2000 é uma rede ecológica de âmbito europeu que compreende as áreas classificadas como ZEC e as áreas classificadas como ZPE.
 
-2 - A inclusão na lista nacional dos sítios referidos no número anterior é aprovada por resolução do Conselho de Ministros.
-
-3 - Sempre que a evolução natural assim o justifique, a desclassificação de qualquer sítio constante da lista referida no n.º 1 reveste também a forma prevista no número anterior.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25

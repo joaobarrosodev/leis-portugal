@@ -1,11 +1,13 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - As disposições do presente diploma aplicam-se:
+1 - O presente diploma é aplicável:
 
-a) A todas as espécies de aves que ocorrem naturalmente no estado selvagem no território nacional, incluindo os seus ovos e ninhos;
+a) A todas as espécies de aves, incluindo as migratórias, que ocorrem naturalmente no estado selvagem no território europeu dos Estados membros da União Europeia, a todas as espécies de aves constantes dos anexos A-I, A-II, A-III e D do presente diploma e que dele fazem parte integrante, bem como aos ovos, ninhos e habitats de todas aquelas espécies;
 
 b) A todos os tipos de habitats naturais constantes do anexo B-I ao presente diploma e que dele faz parte integrante;
 
 c) Às espécies constantes dos anexos B-II, B-IV e B-V ao presente diploma e que dele fazem parte integrante.
 
-2 - Salvo nos casos expressamente previstos na lei, o presente diploma não se aplica às espécies aquícolas, com excepção das constantes nos anexos a este diploma, e às espécies cinegéticas, objecto de legislação própria em vigor.
+2 - O presente diploma não se aplica às espécies aquícolas, com excepção das constantes nos anexos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25

@@ -2,13 +2,13 @@
 
 1 - Compete ao ICN o processamento das contra-ordenações e a aplicação das coimas e das sanções acessórias nos seguintes casos:
 
-a) Na totalidade ou na parte dos sítios da lista nacional referida no n.º 1 do artigo 4.º e nos sítios de interesse comunitário e nas ZEC referidos, respectivamente, nos n.os 1 e 2 do artigo 5.º que se localizem dentro dos limites das áreas protegidas classificadas ao abrigo do Decreto-Lei n.º 19/93, de 23 de Janeiro, ou de legislação anterior ou das ZPE criadas ao abrigo do Decreto-Lei n.º 75/91, de 14 de Fevereiro;
+a) Na totalidade ou parte dos sítios da lista nacional de sítios, dos sítios de interesse comunitário ou das ZEC que se localizem dentro dos limites das áreas protegidas, classificadas ao abrigo do Decreto-Lei n.º 19/93, de 23 de Janeiro, ou de legislação anterior;
 
 b) Na totalidade ou na parte das ZPE criadas ao abrigo do presente diploma ou de legislação anterior que se localizem dentro dos limites das áreas protegidas classificadas ao abrigo do Decreto-Lei n.º 19/93, de 23 de Janeiro, ou de legislação anterior.
 
-2 - Compete às direcções regionais do ambiente o processamento das contra-ordenações e a aplicação das coimas e das sanções acessórias nos seguintes casos:
+2 - Compete às comissões de coordenação e desenvolvimento regional o processamento das contra-ordenações e a aplicação das coimas e das sanções acessórias nos seguintes casos:
 
-a) Nos sítios da lista nacional referida no n.º 1 do artigo 4.º, nos sítios de interesse comunitário e nas ZEC referidos, respectivamente, nos n.os 1 e 2 do artigo 5.º e nas ZPE não abrangidos pelas alíneas a) e b) do número anterior;
+a) Nos sítios da lista nacional de sítios, nos sítios de interesse comunitário e nas ZEC, bem como nas ZPE não abrangidos pelas alíneas a) e b) do número anterior;
 
 b) No remanescente do território nacional.
 
@@ -19,3 +19,5 @@ a) 60% para o Estado;
 b) 20% para a entidade autuante;
 
 c) 20% para a entidade que processa a contra-ordenação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25
