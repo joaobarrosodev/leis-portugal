@@ -1,41 +1,49 @@
 ## ANEXO — Instituto Superior de Gestão Bancária
 
-Curso de Organização e Sistemas de Informação
+Curso de Gestão e Sistemas de Informação
 
-1.º ciclo
+Grau de bacharel - 1.º ciclo
 
-Grau de bacharel
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
 
 QUADRO N.º 1
 
 1.º ano
 
-[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)
+
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
 
 QUADRO N.º 2
 
 2.º ano
 
-[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)
+
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
 
 QUADRO N.º 3
 
 3.º ano
 
-[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)
 
-2.º ciclo
+Grau de licenciado - 2.º ciclo
 
-Grau de licenciado
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
 
 QUADRO N.º 4
 
 1.º ano
 
-[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)
+
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
 
 QUADRO N.º 5
 
-2.º ano - 1.º semestre
+2.º ano
 
-[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)](https://files.diariodarepublica.pt/1s/1999/12/285b00/86928694.pdf)
+[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)](https://files.diariodarepublica.pt/1s/2005/03/063b00/27592761.pdf)
+
+> Alterado pelo/a [Portaria n.º 338/2005](https://diariodarepublica.pt/dr/detalhe/portaria/338-2005-564459), publicado em 2005-03-31.
