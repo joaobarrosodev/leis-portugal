@@ -13,3 +13,5 @@ c) Aquelas em que exerçam posições de controle, configuradas como se dispõe 
 d) Aquelas sobre as quais as pessoas referidas na alínea a) detenham poderes de direcção efectiva mercê de participações cruzadas ou sucessivas noutras empresas.
 
 3 - Mediante pedido da sociedade de factoring interessada, devidamente fundamentado, o Banco de Portugal poderá, em casos excepcionais, autorizar a realização de operações de factoring com empresas que detenham participações no capital social daquela sociedade superiores ao limite estabelecido no n.º 1 do presente artigo.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 171/95 - Diário da República n.º 164/1995, Série I-A de 1995-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1995-462031), em vigor a partir de 1995-07-23
