@@ -11,21 +11,3 @@ Tendo em conta o facto de a província ser accionista daquela empresa de utilida
 Nos termos do § 3.º do artigo 136.º da Constituição, por motivo de urgência;
 
 Usando da faculdade conferida pelo § 1.º do artigo 136.º da Constituição e de acordo com o § 2.º do mesmo artigo, o Governo decreta e eu promulgo, para valer como lei no ultramar, o seguinte:
-
-Artigo 1.º É autorizado o Governo de Macau a segurar ao Banco Nacional Ultramarino e ao Banco de Fomento Nacional, ou a qualquer deles, os riscos emergentes das garantias bancárias que vierem a ser prestadas e dos créditos documentários que vierem a ser abertos até ao montante total em capital de 4000 milhões de ienes, acrescidos dos juros e demais encargos que forem devidos, e, ainda, a assumir a responsabilidade por diferenças de câmbio que porventura se verificarem, tudo em consequência do contrato de adjudicação da central termoeléctrica de Coloane, a realizar, em regime de pagamentos diferidos, entre a Companhia de Electricidade de Macau, S. A. R. L. e a empresa japonesa Mitsubishi Corporation.
-
-Art. 2.º - 1. As operações financeiras a realizar pelos dois Bancos ou por qualquer deles, com contragarantia do Governo de Macau, serão as estipuladas no contrato a firmar entre a Companhia de Electricidade de Macau, S. A. R. L., e a Mitsubishi Corporation, respeitante à adjudicação a que se alude no artigo precedente.
-
-2. As condições do contrato a celebrar nos termos do número anterior ficam sujeitas à aprovação do Governador de Macau.
-
-Art. 3.º A província de Macau gozará de privilégio creditório sobre a Companhia de Electricidade de Macau, S. A. R. L., nos termos dos artigos 735.º, n.º 2, 747.º, n.º 1, alínea a), e 748.º, n.º 1, alínea a), do Código Civil, pelas quantias que despender para cumprimento das responsabilidades assumidas nos termos deste decreto.
-
-Marcello Caetano - Baltasar Leite Rebelo de Sousa.
-
-Promulgado em 9 de Janeiro de 1974.
-
-Publique-se.
-
-O Presidente da República, AMÉRICO DEUS RODRIGUES THOMAZ.
-
-Para ser publicado no Boletim Oficial de Macau. - B. Rebelo de Sousa.
