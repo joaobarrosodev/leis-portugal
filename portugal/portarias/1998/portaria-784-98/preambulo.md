@@ -10,7 +10,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º O n.º 1.º da [Portaria n.º 815/95](https://diariodarepublica.pt/dr/detalhe/portaria/815-1995-461269), de 13 de Julho, passa a ter a seguinte redacção:
 
-«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Duas Igrejas e Miranda do Douro, município de Miranda do Douro, com a área de 1871,3790 ha.»
+«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Duas Igrejas e Miranda do Douro, município de Miranda do Douro, com a área de 1853 ha.»
+
+> Alterado pelo/a [Portaria n.º 1092/99](https://diariodarepublica.pt/dr/detalhe/portaria/1092-1999-655316), publicado em 1999-12-17.
 
 2.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
@@ -20,4 +22,6 @@ Assinada em 1 de Setembro de 1998.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1998/09/217b00/48684869.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/1999/12/292b00/90379037.pdf)
+
+> Alterado pelo/a [Portaria n.º 1092/99](https://diariodarepublica.pt/dr/detalhe/portaria/1092-1999-655316), publicado em 1999-12-17.
