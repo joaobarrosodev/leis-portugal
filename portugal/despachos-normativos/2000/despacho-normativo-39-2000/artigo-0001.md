@@ -68,7 +68,7 @@ Os apoios a conceder correspondem a uma comparticipação do Estado de 75% do in
 
 Apresentação das candidaturas e decisão
 
-1 - As candidaturas entregues na DGPA até 1 de Março serão objecto de decisão até 31 de Maio e as entregues até 31 de Agosto serão decididas até 31 de Outubro do ano a que respeitam.
+1 - As candidaturas entregues na DGPA até 1 de Março, 31 de Agosto e 15 de Dezembro serão decididas respectivamente até 31 de Maio, 31 de Outubro e 31 de Dezembro do ano a que respeitam.
 
 2 - A decisão sobre as candidaturas é da competência do membro do Governo responsável pelo sector das pescas.
 
@@ -113,3 +113,5 @@ Incumprimento
 Disposições transitórias
 
 No ano 2000 todas as candidaturas deverão ser entregues até 31 de Agosto, devendo as mesmas ser objecto de decisão até 31 de Outubro.
+
+> Alterado pelo/a [Despacho Normativo n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-2000-660500), publicado em 2000-12-22.
