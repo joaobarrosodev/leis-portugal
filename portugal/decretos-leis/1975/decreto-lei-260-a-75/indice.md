@@ -33,3 +33,9 @@
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Mapa a que se refere o artigo 1.º do Decreto-Lei n.º 260-A/75, de 26 de Maio](anexo/anexo.md)
+
+[Anexo — Mapa a que se refere o artigo 1.º do Decreto-Lei n.º 260-A/75, de 26 de Maio](anexo-2/anexo.md)
