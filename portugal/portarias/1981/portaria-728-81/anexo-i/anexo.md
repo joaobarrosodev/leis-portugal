@@ -6,64 +6,88 @@ Literaturas Clássicas.
 
 2 - Duração normal do curso:
 
-Dois anos lectivos.
+2 anos lectivos.
 
-3 - Áreas e unidades de crédito necessárias à obtenção do curso:
+3 - Número total de unidades de crédito necessárias à obtenção do curso: 20.
 
-I - Comuns a todas as áreas de especialização:
+4 - Áreas científicas e unidades de crédito:
 
-a) Problemática de Literatura ... 6
+4.1 - Áreas científicas comuns a todas as áreas de especialização:
 
-b) Linguística ... 4
+4.1.1 - Obrigatória:
 
-c) Cultura ... 4
+Problemática da Licenciatura ... 6
 
-d) Filosofia ... 4
+4.1.2 - Optativas:
 
-e) História ... 4
+Metodologia Científica ... 4
 
-f) Metodologia Científica ... 4
+Linguística ... 4
 
-II - Área de especialização em Literatura Grega:
+Cultura ... 4
 
-a) Literatura Grega ... 5
+Filosofia ... 4
 
-b) Literatura Latina ... 5
+História ... 4
 
-c) Literaturas Modernas ... 5
+4.2 - Áreas científicas específicas de cada área de especialização:
 
-III - Área de especialização em Literatura Latina:
+4.2.1 - Área de especialização em Literatura Grega:
 
-a) Literatura Latina ... 5
+4.2.1.1 - Obrigatória:
 
-b) Literatura Grega ... 5
+Literatura Grega ... 6
 
-c) Literaturas Modernas ... 5
+4.2.1.2 - Optativas:
 
-IV - Área de especialização em Literaturas Comparadas:
+Literatura Grega ... 4
 
-a) Literaturas Modernas ... 5 unidades numa área e 5 noutra.
+Literatura Latina ... 4
 
-b) Literatura Grega ... 5 unidades numa área e 5 noutra.
+Literaturas Modernas ... 4
 
-c) Literatura Latina ... 5 unidades numa área e 5 noutra.
+4.2.2 - Área de especialização em Literatura Latina:
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4.2.2.1 - Obrigatória:
 
-a) Filologia Clássica;
+Literatura Latina ... 6
 
-b) Línguas e Literaturas Clássicas.
+4.2.2.2 - Optativas:
 
-5 - Especialidades a que se refere o n.º 10.º:
+Literatura Latina ... 4
 
-a) Área de especialização em Literatura Grega:
+Literatura Grega ... 4
 
-Literatura Grega;
+Literaturas Modernas ... 4
 
-b) Área de especialização em Literatura Latina:
+4.2.3 - Área de especialização em Literaturas Comparadas:
 
-Literatura Latina;
+4.2.3.1 - Obrigatórias:
 
-c) Área de especialização em Literaturas Comparadas:
+Literaturas Modernas ... 4
 
-A fixar caso a caso pelo conselho científico face ao plano de estudos do curso seguido por cada candidato.
+Literatura Grega ... 6
+
+Literatura Latina ... 6
+
+5 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+
+5.1 - Filosofia Clássica;
+
+5.2 - Línguas e Literaturas Clássicas (todas as variantes).
+
+6 - Especialidades a que se refere o n.º 10.º:
+
+6.1 - Área de especialização em Literatura Grega:
+
+Literatura Grega.
+
+6.2 - Área de especialização em Literatura Latina:
+
+Literatura Latina.
+
+6.3 - Área de especialização em Literaturas Comparadas:
+
+A fixar, caso a caso, pelo conselho científico face ao plano de estudos do curso seguido por cada candidato.
+
+> Alterado pelo/a [Portaria n.º 363/83](https://diariodarepublica.pt/dr/detalhe/portaria/363-1983-312443), publicado em 1983-04-02.
