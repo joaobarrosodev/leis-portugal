@@ -1,0 +1,9 @@
+###### Artigo 5.º — Os Estados-Membros podem autorizar, em derrogação do disposto no artigo 3.o,
+
+a) A certificação oficial e a comercialização das sementes de base que não satisfaçam as condições previstas no anexo II, no que respeita à faculdade germinativa; com esse fim são adoptadas todas as disposições úteis, para que o fornecedor garanta uma determinada faculdade germinativa que indicará, relativamente à comercialização, em etiqueta especial de que conste os seus nome e endereço e o número de referência do lote;
+
+b) No interesse de um aprovisionamento rápido de sementes, a certificação oficial ou a admissão oficial e a comercialização até ao primeiro destinatário comercial de sementes das categorias "sementes de base", "sementes certificadas" de qualquer natureza ou "sementes comerciais" em relação às quais não estiver terminado o exame oficial destinado a controlar o respeito das condições previstas no anexo II relativamente à faculdade germinativa. A certificação ou a admissão só é concedida mediante a apresentação de um relatório de análise provisória das sementes e na condição de que sejam indicados o nome e o endereço do primeiro destinatário; são adoptadas todas as disposições úteis para que o fornecedor garanta a faculdade germinativa verificada aquando da análise provisória; a indicação desta faculdade germinativa deve constar, relativamente à comercialização, de uma etiqueta especial de que conste o nome e o endereço do fornecedor e o número de referência do lote.
+
+Estas disposições não se aplicam às sementes importadas de países terceiros, salvo nos casos previstos no artigo 18.o no que respeita à reprodução fora da Comunidade.
+
+Os Estados-Membros que façam uso de qualquer das derrogações previstas nas alíneas a) e b) prestar-se-ão assistência administrativa mútua em matéria de controlo.
