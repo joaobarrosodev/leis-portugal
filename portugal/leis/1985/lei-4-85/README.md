@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-04-09 | Lei n.º 4/85 |
 | 1985-06-28 | Declaração |
+| 1987-07-01 | Lei n.º 16/87 |
