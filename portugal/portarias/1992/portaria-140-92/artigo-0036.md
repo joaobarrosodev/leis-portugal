@@ -6,4 +6,6 @@ a) Doença do beneficiário, seu cônjuge ou descendente a cargo que exija inter
 
 b) Deficiência ou invalidez do beneficiário, seu cônjuge ou descendente a cargo que obrigue a aquisição de próteses ou outros meios de apoio.
 
-2 - Para os efeitos do número anterior consideram-se a cargo do beneficiário os descentes que confiram direito ao abono de família.
+2 - Para os efeitos do número anterior consideram-se a cargo do beneficiário os descendentes que confiram direito ao abono de família.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 51/92 - Diário da República n.º 100/1992, 2º Suplemento, Série I-B de 1992-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/51-1992-515795), em vigor a partir de 1992-03-09

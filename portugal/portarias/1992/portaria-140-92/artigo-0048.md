@@ -2,16 +2,24 @@
 
 1 - O conselho consultivo é composto pelos seguintes elementos efectivos, cada um dos quais terá um substituto, nomeados por despacho do Secretário de Estado da Segurança Social:
 
-a) O presidente da direcção da Caixa de Previdência dos Profissionais de Espectáculos, que presidirá e dirigirá os trabalhos;
+a) O presidente da direcção da Caixa de Previdência dos Profissionais de Espectáculos, que presidirá;
 
 b) Um elemento a designar por cada um dos sindicatos representativos dos beneficiários activos do Fundo;
 
-c) Um elemento a designar pela Associação dos Reformados;
+c) Um elemento a designar pela Associação Nacional dos Profissionais de Banca dos Casinos;
 
-d) Um elemento a designar pelos trabalhadores que integram o grupo dos empregados de banca;
+d) Um elemento a designar pela Associação dos Reformados;
 
-e) Um elemento a designar pelos trabalhadores que integram o grupo dos auxiliares de banca;
+e) Um elemento a designar pelos trabalhadores que integram o grupo dos empregados de banca;
 
-f) Um elemento a designar pelos pensionistas.
+f) Um elemento a designar pelos trabalhadores que integram o grupo dos auxiliares de banca;
 
-2 - O conselho consultivo terá um vice-presidente, escolhido pelo próprio conselho de entre os seus membros, que substituirá o presidente nas suas faltas e impedimentos.
+g) Um elemento a designar pelos pensionistas.
+
+2 - Para os efeitos da alínea b) do número anterior, consideram-se representativos dos beneficiários activos do Fundo os sindicatos que contem entre os seus sócios pelo menos 10% dos referidos beneficiários.
+
+3 - O conselho consultivo terá um vice-presidente, escolhido pelo próprio conselho de entre os seus membros, o qual substituirá o presidente nas suas faltas e impedimentos.
+
+> Alterado pelo/a [Portaria n.º 96/93 - Diário da República n.º 20/1993, Série I-B de 1993-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/96-1993-602508), em vigor a partir de 1993-01-30
+
+> Retificado pelo/a [Declaração de Rectificação n.º 51/92 - Diário da República n.º 100/1992, 2º Suplemento, Série I-B de 1992-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/51-1992-515795), em vigor a partir de 1992-03-09
