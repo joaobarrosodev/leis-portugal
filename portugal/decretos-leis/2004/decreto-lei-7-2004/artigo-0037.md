@@ -1,0 +1,35 @@
+###### Artigo 37.º — Contra-ordenação
+
+1 - Constitui contra-ordenação sancionável com coima de (euro) 2500 a (euro) 50000 a prática dos seguintes actos pelos prestadores de serviços:
+
+a) A não disponibilização ou a prestação de informação aos destinatários regulada nos artigos 10.º, 13.º, 21.º, 22.º, n.º 6, e 28.º, n.º 1, do presente diploma;
+
+b) O envio de comunicações não solicitadas, com inobservância dos requisitos legais previstos no artigo 22.º;
+
+c) A não disponibilização aos destinatários, quando devido, de dispositivos de identificação e correcção de erros de introdução, tal como previsto no artigo 27.º;
+
+d) A omissão de pronto envio do aviso de recepção da ordem de encomenda previsto no artigo 29.º;
+
+e) A não comunicação dos termos contratuais, cláusulas gerais e avisos de recepção previstos no artigo 31.º, de modo que permita aos destinatários armazená-los e reproduzi-los;
+
+f) A não prestação de informações solicitadas pela entidade de supervisão.
+
+2 - Constitui contra-ordenação sancionável com coima de (euro) 5000 a (euro) 100000 a prática dos seguintes actos pelos prestadores de serviços:
+
+a) A desobediência a determinação da entidade de supervisão ou de outra entidade competente de identificar os destinatários dos serviços com quem tenham acordos de transmissão ou de armazenagem, tal como previsto na alínea b) do artigo 13.º;
+
+b) O não cumprimento de determinação do tribunal ou da autoridade competente de prevenir ou pôr termo a uma infracção nos termos da alínea c) do artigo 13.º;
+
+c) A omissão de informação à autoridade competente sobre actividades ilícitas de que tenham conhecimento, praticadas por via dos serviços que prestam, tal como previsto na alínea a) do artigo 13.º;
+
+d) A não remoção ou impedimento do acesso a informação que armazenem e cuja ilicitude manifesta seja do seu conhecimento, tal como previsto nos artigos 16.º e 17.º;
+
+e) A não remoção ou impedimento do acesso a informação que armazenem, se, nos termos do artigo 15.º, n.º 3, tiverem conhecimento que foi retirada da fonte, ou o acesso tornado impossível, ou ainda que um tribunal ou autoridade administrativa da origem ordenou essa remoção ou impossibilidade de acesso para ter exequibilidade imediata;
+
+f) A prática com reincidência das infracções previstas no n.º 1.
+
+3 - Constitui contra-ordenação sancionável com coima de (euro) 2500 a (euro) 100000 a prestação de serviços de associação de conteúdos, nas condições da alínea e) do n.º 2, quando os prestadores de serviços não impossibilitem a localização ou o acesso a informação ilícita.
+
+4 - A negligência é sancionável nos limites da coima aplicável às infracções previstas no n.º 1.
+
+5 - A prática da infracção por pessoa colectiva agrava em um terço os limites máximo e mínimo da coima.
