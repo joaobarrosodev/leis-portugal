@@ -1,43 +1,59 @@
-###### Artigo 3º
+###### Artigo 3.º
 
 Para efeitos de aplicação da presente directiva, a expressão «sociedade de um Estado-membro» designa qualquer sociedade:
 
 a) Que revista uma das formas enumeradas no anexo;
 
-b)
+b) Que, de acordo com a legislação fiscal de um Estado-membro, seja considerada como tendo o seu domicílio fiscal nesse Estado e, nos termos de uma convenção em matéria de dupla tributação celebrada com um Estado terceiro, não seja considerada como tendo domicílio fiscal fora da Comunidade;
 
-Que, de acordo com a legislação fiscal de um Estado-membro, seja considerada como tendo o seu domicílio fiscal nesse Estado e, nos termos de uma convenção em matéria de dupla tributação celebrada com um Estado terceiro, não seja considerada como tendo domicílio fiscal fora da Comunidade;
+c) Que, além disso, esteja sujeita, sem possibilidade de opção e sem deles se encontrar isenta, a um dos seguintes impostos:
 
-c)
+— impôt des sociétés/vennootschapsbelasting, na Bélgica,
 
-Que, além disso, esteja sujeita, sem possibilidade de opção e sem deles se encontrar isenta, a um dos seguintes impostos:
+— selskabsskat, na Dinamarca,
 
-- impôt des sociétés/vennootschapsbelasting, na Bél-
+— Körperschaftsteuer, na Alemanha,
 
-gica,
+— φόρος εισοδήματος νομικών ποσώπων κερδοσκοπικού χαρακτήρα, na Grécia,
 
-- selskabsskat, na Dinamarca,
+— impuesto sobre sociedades, em Espanha,
 
-- Koerperschaftsteuer, na Alemanha,
+— impôt sur les sociétés, em França,
 
-- foros eisodimatos nomikon posopon kerdokopikoy charaktira, na Grécia,
+— corporation tax, na Irlanda,
 
-- impuesto sobre sociedades, em Espanha
+— imposta sul reddito delle società, na Itália,
 
-- impôt sur les sociétés, em França,
+— impôt sur le revenu des collectivités, no Luxemburgo,
 
-- corporation tax, na Irlanda,
+— vennootschapsbelasting, nos Países Baixos,
 
-- imposta sul reddito delle persone giuridiche, na Itália,
+— imposto sobre o rendimento das pessoas colectivas, em Portugal,
 
-- impôt sur le revenu des collectivités, no Luxem-
+— corporation tax, no Reino Unido,
 
-burgo,
+— Körperschaftsteuer, na Áustria,
 
-- vennootschapsbelasting, nos Países Baixos,
+— yhteisöjen tulovero/inkomstskatten för samfund, na Finlândia,
 
-- imposto sobre o rendimento das pessoas colectivas, em Portugal,
+— statlig inkomstskatt, na Suécia,
 
-- corporation tax, no Reino Unido,
+— Daň z příjmů právnických osobna República Checa,
 
-ou a qualquer outro imposto que possa vir a substituir um destes impostos.
+— Tulumaksna Estónia,
+
+— Φόρος Εισοδήματος em Chipre,
+
+— uzņēmumu ienākuma nodoklisna Letónia,
+
+— Pelno mokestis na Lituânia,
+
+— Társasági adó na Hungria,
+
+— Taxxa fuq l-incomeem Malta,
+
+— Podatek dochodowy od osób prawnychna Polónia,
+
+— Davek od dobička pravnih osebna Eslovénia,
+
+— Daň z príjmov právnických osôbin Slovakia,

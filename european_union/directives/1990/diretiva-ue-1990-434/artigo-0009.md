@@ -1,3 +1,3 @@
-###### Artigo 9º
+###### Artigo 9.º
 
-Os artigos 4°, 5° e 6° são aplicáveis às entradas de activos.
+Os artigos 4.º, 5.º e 6.º são aplicáveis às entradas de activos.

@@ -1,11 +1,9 @@
-###### Artigo 11º
+###### Artigo 11.º
 
-1. Qualquer Estado-membro poderá recusar aplicar, no todo ou em parte, o disposto nos títulos II, III e IV ou retirar o
+1. Os Estados-Membros podem recusar aplicar ou retirar o benefício de todas ou parte das disposições dos títulos II, III, IV e IV-B se for evidente que a fusão, cisão, cisão parcial, entrada de activos, permuta de acções ou transferência da sede de uma SE ou SCE:
 
-benefício de tais disposições sempre que a operação de fusão, de cisão, de entrada de activos ou de permuta de acções:
+a) Tem como principal objectivo, ou como um dos principais objectivos, a fraude ou evasão fiscais; o facto de uma das operações referidas no artigo 1.º não ser executada por razões comerciais válidas como a reestruturação ou racionalização das actividades das sociedades que participam na operação pode constituir uma presunção de que a operação tem como principal objectivo ou como um dos principais objectivos a fraude ou evasão fiscais;
 
-a) Tenha como principal objectivo ou como um dos principais objectivos a fraude ou a evasão fiscais; o facto de uma das operações referidas no artigo 1° não ser realizada por razões económicas válidas, tais como a reestruturação ou a racionalização das actividades das sociedades que participam na operação, pode constituir presunção de que essa operação tem como principal objectivo ou como um dos principais objectivos a fraude ou a evasão fiscais;
+b) Terá por resultado que uma sociedade, quer participe ou não na operação, deixará de preencher as condições necessárias para a representação dos trabalhadores nos órgãos da sociedade de acordo com as disposições que estavam em vigor antes da referida operação.
 
-b) Tenha como resultado que uma sociedade, quer participe ou não na operação, deixe de preencher as condições requeridas para a representação dos trabalhadores nos órgãos sociais nos moldes aplicáveis antes da operação em causa.
-
-2. O disposto na alínea b) do no. 1 aplicar-se-á enquanto e na medida em que nenhuma regulamentação comunitária que inclua disposições equivalentes em matéria de representação dos trabalhadores nos órgãos sociais seja aplicável às sociedades que são objecto da presente directiva.
+2. O disposto na alínea b) do n.º 1 aplicar-se-á enquanto e na medida em que nenhuma regulamentação comunitária que inclua disposições equivalentes em matéria de representação dos trabalhadores nos órgãos sociais seja aplicável às sociedades que são objecto da presente directiva.
