@@ -2,13 +2,13 @@
 
 BASE XIX
 
-O Ministério das Obras Públicas é autorizado a comparticipar na construção, promovida pelas autarquias locais ou pelos organismos corporativos, de casas destinadas aos professores do ensino primário nas localidades rurais em que se reconheça a necessidade de providências especiais para assegurar o seu alojamento.
+(Revogada.)
 
-As casas a construir subordinar-se-ão a projectos aprovados pelo Ministério das Obras Públicas que assegurará a fiscalização necessária.
+> Revogado pelo/a [Decreto-Lei n.º 49070](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49070-1969-199871), publicado em 1969-06-20.
 
 BASE XX
 
-A construção das casas a que se refere a base anterior poderá beneficiar de subsídios do Estado, não reembolsáveis, até ao máximo de 18000$00 por habitação, incluindo mobiliário essencial. Estes subsídios serão satisfeitos pelas dotações a inscrever para tal fim no orçamento da Direcção-Geral dos Edifícios e Monumentos Nacionais.
+(Revogada.)
 
 BASE XXI
 
