@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+Em derrogação ao n.o 1, segundo e terceiro travessões, do artigo 1.o, os Estados-Membros devem também autorizar as importações de remessas de espécimes do género Bombus spp. que se limitem a uma única colónia constituída, no máximo, por 200 espécimes adultos do género Bombus spp. por contentor, acompanhados de um certificado sanitário conforme ao modelo previsto no anexo II e que respeitem as garantias estabelecidas nesse modelo. Neste caso, e em derrogação aos n.os 2 e 3 do artigo 1.o, bastará destruir o contentor e todo o material que acompanha os bombos provenientes do país terceiro de origem, durante ou imediatamente após o termo do tempo de vida da colónia.
