@@ -1,69 +1,105 @@
 #### PARTE C
 
-AC — Ilha da Ascensão
+| AC | — | Ilha da Ascensão |
+| --- | --- | --- |
 
-AE — Emirados Árabes Unidos
+| AE | — | Emirados Árabes Unidos |
+| --- | --- | --- |
 
-AG — Antígua e Barbuda
+| AG | — | Antígua e Barbuda |
+| --- | --- | --- |
 
-AN — Antilhas Holandesas
+| AN | — | Antilhas Holandesas |
+| --- | --- | --- |
 
-AU — Austrália
+| AU | — | Austrália |
+| --- | --- | --- |
 
-AW — Aruba
+| AW | — | Aruba |
+| --- | --- | --- |
 
-BB — Barbados
+| BB | — | Barbados |
+| --- | --- | --- |
 
-BH — Barém
+| BH | — | Barém |
+| --- | --- | --- |
 
-BM — Bermudas
+| BM | — | Bermudas |
+| --- | --- | --- |
 
-CA — Canadá
+| CA | — | Canadá |
+| --- | --- | --- |
 
-CL — Chile
+| CL | — | Chile |
+| --- | --- | --- |
 
-FJ — Fiji
+| FJ | — | Fiji |
+| --- | --- | --- |
 
-FK — Ilhas Falkland
+| FK | — | Ilhas Falkland |
+| --- | --- | --- |
 
-HK — Hong Kong
+| HK | — | Hong Kong |
+| --- | --- | --- |
 
-HR — Croácia
+| HR | — | Croácia |
+| --- | --- | --- |
 
-JM — Jamaica
+| JM | — | Jamaica |
+| --- | --- | --- |
 
-JP — Japão
+| JP | — | Japão |
+| --- | --- | --- |
 
-KN — Saint Kitts e Nevis
+| KN | — | São Cristóvão e Nevis |
+| --- | --- | --- |
 
-KY — Ilhas Caimão
+| KY | — | Ilhas Caimão |
+| --- | --- | --- |
 
-MS — Monserrate
+| MS | — | Monserrate |
+| --- | --- | --- |
 
-MU — Maurícia
+| MU | — | Maurícia |
+| --- | --- | --- |
 
-NC — Nova Caledónia
+| NC | — | Nova Caledónia |
+| --- | --- | --- |
 
-NZ — Nova Zelândia
+| NZ | — | Nova Zelândia |
+| --- | --- | --- |
 
-PF — Polinésia Francesa
+| PF | — | Polinésia Francesa |
+| --- | --- | --- |
 
-PM — São Pedro e Miquelon
+| PM | — | São Pedro e Miquelon |
+| --- | --- | --- |
 
-RU — Federação da Rússia
+| RU | — | Rússia |
+| --- | --- | --- |
 
-SG — Singapura
+| SG | — | Singapura |
+| --- | --- | --- |
 
-SH — Santa Helena
+| SH | — | Santa Helena |
+| --- | --- | --- |
 
-US — Estados Unidos da América
+| TW | — | Taiwan |
+| --- | --- | --- |
 
-VC — São Vicente e Granadinas
+| US | — | Estados Unidos da América |
+| --- | --- | --- |
 
-VU — Vanuatu
+| VC | — | São Vicente e Granadinas |
+| --- | --- | --- |
 
-WF — Wallis e Futuna
+| VU | — | Vanuatu |
+| --- | --- | --- |
 
-YT — Mayotte
+| WF | — | Wallis e Futuna |
+| --- | --- | --- |
+
+| YT | — | Mayotte |
+| --- | --- | --- |
 
 ---
