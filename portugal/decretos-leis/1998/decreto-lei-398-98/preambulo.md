@@ -15,19 +15,3 @@ São paradigmáticos destes desígnios os seguintes princípios: a consagração
 Tratam-se de exemplos, entre bastantes outros possíveis, de que a presente lei não é a mera reprodução de disposições já existentes mas introduz uma nova filosofia na actividade tributária, assente numa cooperação mais estreita e sólida entre a administração tributária e o contribuinte, ou seja, num contrato de tipo novo, fruto de uma moderna concepção da fiscalidade.
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 41/98, de 4 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
-
-> Rectificado pelo/a [Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-b-1999-188698), em vigor a partir de 1999-01-01
-
-> Alterado pelo/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31
-
-> Alterado pelo/a Artigo 103.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
-
-> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
-
-> Alterado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
-
-> Alterado pelo/a Artigo 14.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
-
-> Alterado pelo/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, Suplemento n.º 1, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
-
-> Alterado pelo/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05
