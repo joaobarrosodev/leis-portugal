@@ -13,3 +13,5 @@
 [Artigo 5.º — Regulamentação](artigo-0005.md)
 
 [Artigo 6.º — Efeitos financeiros](artigo-0006.md)
+
+[Assinatura](assinatura.md)

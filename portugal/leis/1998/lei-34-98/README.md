@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-07-18 | Lei n.º 34/98 |
+| 1998-10-12 | Declaração de Rectificação n.º 17/98 |
