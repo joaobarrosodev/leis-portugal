@@ -8,4 +8,6 @@ b) Negociação particular.
 
 2 - A modalidade de alienação dos imóveis a prosseguir é fixada pelo despacho previsto no artigo 5.º
 
-3 - A alienação de imóveis a favor de outras pessoas colectivas de direito público ou de entidades particulares de interesse público pode fazer-se mediante cessão a título definitivo, tendo em conta, para efeitos de determinação da contrapartida, a utilização do imóvel para actividades de interesse público, podendo ser dispensada a avaliação do imóvel nos termos da portaria a que se refere o n.º 2 do artigo 6.º
+3 - A alienação de imóveis a favor de outras pessoas colectivas de direito público ou de entidades particulares de interesse público pode fazer-se mediante cessão a título definitivo, tendo em conta, para efeitos de determinação da contrapartida, a utilização do imóvel para actividades de interesse público, podendo ser dispensada a avaliação do imóvel nos termos do decreto-lei a que se refere o n.º 1 do artigo 6.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 131/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/131-1999-532440), em vigor a partir de 1999-09-02

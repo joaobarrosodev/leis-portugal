@@ -1,9 +1,9 @@
 ###### Artigo 6.º — Alienação
 
-1 - A alienação efectua-se através da celebração de negócio jurídico oneroso, tendo em conta a avaliação do imóvel em causa, sem prejuízo do disposto no n.º 3 do artigo 7.º
+1 - Os critérios gerais de alienação e o respectivo processo são regulados por decreto-lei.
 
-2 - O processo e critérios gerais de alienação são regulados por portaria conjunta dos Ministros da Defesa Nacional e das Finanças.
+2 - A alienação efectua-se por negócio jurídico oneroso tendo em conta a avaliação do imóvel em causa, sem prejuízo do disposto no n.º 3 do artigo 7.º, com outorga do Estado, do Ministro da Defesa Nacional.
 
-3 - Compete ao Ministro da Defesa Nacional proceder à alienação dos imóveis do domínio privado do Estado que lhe estejam afectos, bem como definir os termos e condições em que a mesma deverá ser promovida.
+3 - A decisão de alienação tem de ser ratificada pelo Conselho de Ministros.
 
-4 - Para efeitos do disposto no número anterior, pode ser contratada entidade legalmente habilitada para o exercício da actividade de promoção ou mediação imobiliária.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 131/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/131-1999-532440), em vigor a partir de 1999-09-02
