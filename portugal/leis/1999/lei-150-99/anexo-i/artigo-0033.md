@@ -1,3 +1,5 @@
-###### Artigo 32.º — Juros compensatórios e indemnizatórios
+###### Artigo 32.º — Matérias não reguladas
 
-À anulação oficiosa do imposto do selo e outras matérias não reguladas na presente lei aplica-se a Lei Geral Tributária e, subsidiariamente, o disposto no Código do IRC.
+Às matérias não reguladas no presente Código aplica-se a lei geral tributária e, subsidiariamente, o disposto no Código do IRC.
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01

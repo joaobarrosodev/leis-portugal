@@ -60,7 +60,7 @@
 
 [Artigo 16.º — Forma de pagamento](anexo-i/artigo-0016.md)
 
-[Artigo 17.º — Prazo e local do pagamento](anexo-i/artigo-0017.md)
+[Artigo 17.º — Prazo, local de pagamento, caducidade e juros compensatórios](anexo-i/artigo-0017.md)
 
 ### Capítulo VI — Obrigações acessórias e fiscalização
 
@@ -106,7 +106,7 @@
 
 [Artigo 31.º — Garantias dos contribuintes](anexo-i/artigo-0032.md)
 
-[Artigo 32.º — Juros compensatórios e indemnizatórios](anexo-i/artigo-0033.md)
+[Artigo 32.º — Matérias não reguladas](anexo-i/artigo-0033.md)
 
 [Artigo 33.º — Restituição do imposto](anexo-i/artigo-0034.md)
 
