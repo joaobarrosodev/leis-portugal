@@ -9,3 +9,5 @@
 4 - Na falta de médicos veterinários classificadores de carcaças do matadouro em número suficiente, serão requisitados pelo director da comissão de gestão ou director técnico-administrativo à delegação da JNPP em cuja área funcione o matadouro, a qual, se necessário, poderá, por sua vez, requisitá-los ao serviço de comércio de carnes ou a outra delegação da JNPP.
 
 5 - O classificador de cuja decisão for interposto recurso não pode fazer parte da junta de recurso, salvo como presidente da mesma, mas pode estar presente para prestar esclarecimentos, por sua iniciativa ou por solicitação da junta de recurso, e para, querendo, sustentar a sua decisão.
+
+> Revogado pelo/a [Portaria n.º 764/83 - Diário da República n.º 161/1983, Série I de 1983-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/764-1983-453780), em vigor a partir de 1983-07-20

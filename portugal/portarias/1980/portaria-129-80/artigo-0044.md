@@ -9,3 +9,5 @@
 4 - O requerimento deve ser entregue e o depósito efectuado na secretaria em que se realizam os registos nos termos dos n.os 2 e 3 do artigo 3.º, devendo a secretaria passar ao requerente um documento comprovativo do depósito e da hora exacta da entrega do requerimento e dar conhecimento à entidade requerida, ainda que por via telefónica, no mais curto espaço de tempo possível, sem exceder o prazo de meia hora.
 
 5 - Enquanto não vigorar diploma legal que disponha diferentemente, os depósitos dos recursos de reclassificação serão iguais aos depósitos dos recursos de reinspecção sanitária fixados na Portaria n.º 84/75, de 14 de Fevereiro.
+
+> Revogado pelo/a [Portaria n.º 764/83 - Diário da República n.º 161/1983, Série I de 1983-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/764-1983-453780), em vigor a partir de 1983-07-20
