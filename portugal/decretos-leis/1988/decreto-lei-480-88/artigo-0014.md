@@ -18,7 +18,7 @@ g) A [Portaria n.º 34/88](https://diariodarepublica.pt/dr/detalhe/portaria/34-1
 
 h) O [Decreto-Lei n.º 261/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1988-372626), de 23 de Julho.
 
-2 - A revogação das normas a que se refere o número anterior não prejudica o disposto no artigo 13.º do presente diploma.
+2 - A revogação das normas a que se refere o número anterior não prejudica o disposto no artigo 12.º do presente diploma.
 
 Visto e aprovado em Conselho de Ministros de 3 de Novembro de 1988. - Aníbal António Cavaco Silva - Miguel José Ribeiro Cadilhe - Roberto Artur da Luz Carneiro - Maria Leonor Couceiro Pizarro Beleza de Mendonça Tavares.
 
@@ -31,3 +31,5 @@ O Presidente da República, MÁRIO SOARES.
 Referendado em 13 de Dezembro de 1988.
 
 O Primeiro-Ministro, Aníbal António Cavaco Silva.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-199615), publicado em 1988-12-31.
