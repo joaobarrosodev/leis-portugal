@@ -6,13 +6,11 @@ Nos termos da alínea g) do artigo 202.º da Constituição, e do n.º 1 do arti
 
 1 - Constituem receita dos concessionários das salas de jogo do bingo fora dos casinos as seguintes percentagens da receita bruta da venda dos cartões:
 
-a) No caso de salas concessionadas a pessoas colectivas públicas e de utilidade pública - 33%;
+a) (Revogada.)
 
-b) No caso de salas concessionadas a empresas do sector turístico:
+b) (Revogada.)
 
-i) 33%, até ao montante de 250000 contos;
-
-ii) 22%, na parte da receita que exceda aquele valor.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 179/96](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/179-1996-179552), publicado em 1996-10-31.
 
 2 - As importâncias referidas no número anterior encontram-se expressas em escudos com poder aquisitivo referido ao ano de 1995 e serão actualizadas com efeitos a partir do dia 1 de Março de cada ano, tendo em conta o índice médio de preços no consumidor, no continente, excluindo a habitação, publicado pelo Instituto Nacional de Estatística, arredondando-se para a dezena de contos imediatamente inferior.
 
