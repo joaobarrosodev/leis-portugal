@@ -134,7 +134,9 @@ a) Investimento em activo fixo corpóreo, incluindo terrenos, até 10% do custo 
 
 b) Investimento em activo fixo incorpóreo e despesas com aquisição de software para a gestão, incluindo as aplicações administrativo-contabilísticas, estando limitado apenas às despesas com aquisições de serviços relativas a estudos e assistência técnica relacionadas com o projecto.
 
-2 - Não poderão ser apoiadas despesas com aquisições de veículos ligeiros de passageiros.
+2 - Não poderão ser apoiadas despesas com aquisições de veículos automóveis.
+
+> Alterado pelo/a [Decreto-Lei n.º 19/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1994-496132), publicado em 1994-01-25.
 
 3 - Não poderão ser apoiadas despesas com aquisições de equipamentos usados, a não ser em condições excepcionais, devidamente fundamentadas pelo promotor do projecto.
 
