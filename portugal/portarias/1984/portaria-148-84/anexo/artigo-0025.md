@@ -4,6 +4,8 @@ Para efeitos do presente contrato de concessão, as obras novas a realizar pela 
 
 a) Obras de electrificação rural, destinadas ao fornecimento de energia eléctrica aos aglomerados populacionais rurais existentes - a inventariar pela câmara - que ainda não disponham de rede de distribuição em baixa tensão;
 
-b) Obras de electrificação de novas zonas habitacionais, destinadas ao fornecimento de energia eléctrica às novas áreas urbanizadas, por iniciativa municipal ou particular ou resultantes da recuperação de zonas de construção clandestinas;
+b) Obras de electrificação de novas zonas habitacionais, destinadas ao fornecimento de energia eléctrica às novas áreas urbanizadas, por iniciativa municipal ou particular, ou resultantes da recuperação de zonas de construção clandestinas;
 
 c) Obras de expansão das redes de distribuição existentes, destinadas ao fornecimento de energia eléctrica às instalações de utilização surgidas pelo natural desenvolvimento dos aglomerados populacionais.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 126/1984, 2º Suplemento, Série I de 1984-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-607283), em vigor a partir de 1984-05-31

@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Contrato tipo de concessão de uma distribuição de energia eléctrica em baixa tensão
+
 ### Capítulo I — Objecto e âmbito da concessão
 
 [Artigo 1.º — Objecto da concessão](anexo/artigo-0001.md)
@@ -19,6 +23,12 @@
 [Artigo 7.º — Instalações não abrangidas pela concessão](anexo/artigo-0007.md)
 
 [Artigo 8.º — Afectação do património da câmara à concessão (casos em que a câmara afecte à concessão o respectivo património existente na distribuição à data do início da concessão ou da integração na EDP).](anexo/artigo-0008.md)
+
+[Artigo 8.º — Transferência do património da câmara para a EDP (casos em que a câmara transfira o respectivo património existente na distribuição à data do início da concessão ou da integração na EDP).](anexo/artigo-0008-2.md)
+
+[Artigo 8.º — Património propriedade da EDP (casos em que a câmara tinha concedido a distribuição a algumas das empresas nacionalizadas em 16 de Abril de 1975).](anexo/artigo-0008-3.md)
+
+[Artigo 8.º — Afectação de parte do património da câmara à concessão e transferência para a EDP da parte restante (casos em que a câmara afecte à concessão apenas uma parte do respectivo património existente na distribuição à data do início da concessão ou da integração na EDP e transfira para a EDP a parte restante).](anexo/artigo-0008-4.md)
 
 [Artigo 9.º — Características técnicas da distribuição](anexo/artigo-0009.md)
 
@@ -51,6 +61,12 @@
 ### Capítulo IV — Encargos da concessão e isenção de taxas municipais
 
 [Artigo 21.º — Renda a pagar pela EDP (casos em que a câmara afecte à concessão o respectivo património existente na distribuição à data do início da concessão ou da integração na EDP).](anexo/artigo-0021.md)
+
+[Artigo 21.º — Contingente gratuito de energia a fornecer pela EDP (casos em que a câmara transfira o património existente na distribuição à data do início da concessão ou da integração na EDP).](anexo/artigo-0021-2.md)
+
+[Artigo 21.º — Contingente gratuito de energia a fornecer pela EDP (casos em que a câmara tinha concedido a distribuição a alguma das empresas nacionalizadas em 16 de Abril de 1975).](anexo/artigo-0021-3.md)
+
+[Artigo 21.º — Renda a pagar pela EDP (casos em que a câmara afecte à concessão apenas uma parte do respectivo património existente na distribuição à data do início da concessão ou da integração na EDP e transfira para a EDP a parte restante).](anexo/artigo-0021-4.md)
 
 [Artigo 22.º — Isenção de taxas municipais](anexo/artigo-0022.md)
 
