@@ -1,0 +1,5 @@
+###### Artigo 8.º — Designação das empresas
+
+1. Os Estados-Membros poderão designar uma ou mais empresas para garantir a prestação do serviço universal, como indicado nos artigos 4.o, 5.o, 6.o e 7.o e, se aplicável, no n.o 2 do artigo 9.o, por forma a que o território nacional seja coberto na sua totalidade. Os Estados-Membros podem designar diferentes empresas, ou conjuntos de empresas, para fornecerem diferentes elementos do serviço universal e/ou para cobrir diferentes partes do território nacional.
+
+2. Quando designarem as empresas com obrigações de serviço universal numa parte ou na totalidade do território nacional, os Estados-Membros devem utilizar um mecanismo de designação eficaz, objectivo, transparente e não discriminatório, em que nenhuma empresa esteja a priori excluída da possibilidade de ser designada. Esses métodos de designação devem assegurar a oferta do serviço universal de modo economicamente eficiente e podem ser utilizados como meio para determinar o custo líquido da obrigação de serviço universal nos termos do artigo 12.o

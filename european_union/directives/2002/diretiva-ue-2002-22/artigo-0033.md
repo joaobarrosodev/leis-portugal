@@ -1,0 +1,5 @@
+###### Artigo 33.º — Consulta às partes interessadas
+
+1. Os Estados-Membros garantirão que as autoridades reguladoras nacionais tenham em conta as opiniões dos utilizadores finais e dos consumidores (incluindo, em particular, os utilizadores com deficiência), bem como dos fabricantes e das empresas que fornecem redes e/ou serviços de comunicações electrónicas sobre questões relacionadas com os direitos dos utilizadores finais e dos consumidores no que respeita aos serviços de comunicações electrónicas disponíveis ao público, sobretudo quando têm um impacto significativo no mercado.
+
+2. Sempre que tal seja oportuno, as partes interessadas poderão promover, sob a orientação das autoridades reguladoras nacionais, a criação de mecanismos que envolvam consumidores, grupos de utilizadores e prestadores de serviços, tendo em vista aumentar a qualidade geral da prestação de serviços, designadamente através da elaboração de códigos de conduta e normas operacionais, bem como do controlo da respectiva aplicação.
