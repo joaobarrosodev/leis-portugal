@@ -55,3 +55,5 @@
 [Artigo 21.º — Transferências de verbas](artigo-0021.md)
 
 [Artigo 22.º — Actividades não transferidas](artigo-0022.md)
+
+[Assinatura](assinatura.md)
