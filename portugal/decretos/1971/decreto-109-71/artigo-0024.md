@@ -1,36 +1,6 @@
-### CAPÍTULO III — Da Comissão Administrativa
+###### Artigo 24.º
 
-Art. 20.º - 1. A Comissão Administrativa superintende na administração económica dos portos e na execução de todas as determinações do Governo da província e nas deliberações do Conselho Geral e é constituída pelos seguintes membros:
-
-a) O director dos Portos, que actuará como presidente;
-
-b) O capitão dos Portos;
-
-c) O director da Alfândega de S. Vicente;
-
-d) Um delegado dos Serviços de Fazenda e Contabilidade do Concelho de S. Vicente.
-
-2. Quando a Comissão Administrativa se tenha de ocupar de assuntos jurídicos, ser-lhe-á agregado o delegado do procurador da República da Comarca de Barlavento.
-
-No caso de se lhe pedir parecer jurídico sobre qualquer assunto que não possa ser dado em sessão e exija estudo e preparação em gabinete, tal trabalho deve ser remunerado pela forma prevista no Regulamento da Junta e, na falta deste, por despacho do governador da província.
-
-3. Nas suas faltas, ausências ou impedimentos, os vogais da Comissão Administrativa serão substituídos pelos seus substitutos legais nos serviços a que pertençam e o presidente será substituído, em primeiro lugar, pelo subdirector dos Portos; em segundo lugar, pelo capitão dos Portos, e, em terceiro lugar, pelo director da Alfândega de S. Vicente.
-
-4. Servirá de secretário da Comissão Administrativa, sem voto, o chefe da Secção Administrativa da Junta Autónoma, a quem compete lavrar as actas das sessões.
-
-Art. 21.º - 1. A Comissão Administrativa reúne em sessão ordinária uma vez por semana e extraordinàriamente sempre que o seu presidente a convoque.
-
-2. As sessões não serão públicas.
-
-3. Todas as deliberações serão tomadas por maioria de votos dos membros presentes à sessão, tendo o presidente, em caso de empate, voto de qualidade.
-
-4. De cada sessão será lavrada acta, que será submetida à aprovação da Comissão Administrativa na sessão seguinte e que será assinada por todos os membros que tenham estado presentes à sessão.
-
-Art. 22.º Os membros da Comissão Administrativa receberão gratificações por sessão a que assistam, que serão fixadas pelo governador da província mediante proposta do Conselho Geral.
-
-Art. 23.º Os membros da Comissão Administrativa que tiverem votado a favor de deliberações ilegais são civil e criminalmente responsáveis pelas transgressões das leis e regulamentos, pela aplicação de dinheiros diversa daquela que o orçamento estipular e pela alteração de planos de obras sem a sanção superior.
-
-Art. 24.º - 1. Compete à Comissão Administrativa:
+1. Compete à Comissão Administrativa:
 
 a) Elaborar e submeter à consideração do Governo da província:
 
@@ -89,15 +59,3 @@ j) Promover a elaboração de estudos e planos de exploração, apetrechamento o
 2. Na elaboração de regulamentos e tarifas portuárias deverá ter-se em conta, especialmente no que se refere ao Porto Grande da ilha de S. Vicente, a situação de concorrência que exista em relação aos portos situados na mesma zona atlântica.
 
 3. Em caso de urgência tal que não permita aguardar a reunião extraordinária do Conselho Geral, a Comissão Administrativa poderá praticar qualquer acto da competência daquele Conselho, submetendo-o, contudo, à sua ratificação na primeira sessão a seguir à prática desse acto.
-
-Art. 25.º Compete ao presidente da Comissão Administrativa:
-
-a) Dirigir os trabalhos das sessões;
-
-b) Convocar extraordinàriamente a Comissão Administrativa sempre que o julgue necessário ou quando lhe for solicitado pelos vogais;
-
-c) Despachar a correspondência dirigida à Comissão Administrativa;
-
-d) Outorgar nos actos de contratos em que a Junta Autónoma é parte;
-
-e) Representar a Junta Autónoma em juízo ou fora dele.
