@@ -1,0 +1,5 @@
+###### Artigo 4.º
+
+De quatro em quatro anos, a Comissão apresentará ao Conselho um relatório e, eventualmente, uma proposta sobre as taxas do imposto especial de consumo previstas na presente directiva e a estrutura dos impostos especiais de consumo definida no artigo 16.o da Directiva 95/59/CE do Conselho ([6](http://publications.europa.eu/resource/cellar/735ed7b9-7d30-401a-930b-f5ec74786c26.0018.02/DOC_1#E0006)), de 27 de Novembro de 1995, relativa aos impostos que incidem sobre o consumo de tabacos manufacturados, com excepção dos impostos sobre o volume de negócios. O Conselho analisará esse relatório e essa proposta e, deliberando por unanimidade, após consulta ao Parlamento Europeu, tomará as medidas necessárias. O relatório da Comissão e a análise do Conselho devem ter em conta o bom funcionamento do mercado interno, o valor real dos níveis do imposto especial de consumo previstos no artigo 2.o, calculado apenas em função da inflação, e os objectivos gerais do Tratado.
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992L0079:PT:NOT)

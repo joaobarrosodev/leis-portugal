@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 1. Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas para dar cumprimento à presente directiva, o mais tardar, em 31 de Dezembro de 1992. Do facto informarão imediatamente a Comissão.
 

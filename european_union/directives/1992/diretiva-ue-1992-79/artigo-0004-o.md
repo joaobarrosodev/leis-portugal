@@ -1,3 +1,0 @@
-###### Artigo 4o
-
-De dois em dois anos e pela primeira vez em 31 de Dezembro de 1994, o mais tardar, o Conselho analisará, com base num relatório e, sempre que se justifique, sob proposta da Comissão, as taxas do imposto especial mínimo global fixado no artigo 2o e no no 2 do artigo 3o, bem como a estrutura dos impostos especiais de consumo definida no artigo 10oB da Directiva 72/464/CEE e, deliberando por unanimidade, após consulta ao Parlamento Europeu, tomará as medidas necessárias. O relatório da Comissão e a análise do Conselho tomarão em conta o bom funcionamento do mercado interno e os objectivos gerais do Tratado.
