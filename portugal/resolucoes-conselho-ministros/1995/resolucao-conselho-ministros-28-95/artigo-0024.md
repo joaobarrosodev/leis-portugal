@@ -4,7 +4,7 @@ As zonas de ocupação turística regem-se pelo [Decreto Regulamentar n.º 11/91
 
 1 - Os estabelecimentos hoteleiros classificados nos grupos 1 (hotéis), 4 (estalagens) e 6 (hotéis-apartamentos) do artigo 12.º do [Decreto-Lei n.º 328/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1986-221697), de 30 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 149/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-1988-285370), de 27 de Abril, devem respeitar os seguintes requisitos:
 
-a) Densidade populacional: < habitantes/ha;
+a) Densidade populacional: < 100 habitantes/ha;
 
 b) Coeficiente de ocupação do solo (COS):
 
@@ -83,3 +83,5 @@ Um carro por apartamento;
 Um carro por cada 50 m2 de área total de construção relativamente a empreendimentos para comércio ou serviços;
 
 Dois carros por fogo relativamente a moradias unifamiliares.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 85/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/85-1997-351701), publicado em 1997-06-02.
