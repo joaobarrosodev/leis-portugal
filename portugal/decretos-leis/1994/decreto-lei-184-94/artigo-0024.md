@@ -1,0 +1,9 @@
+###### Artigo 24.º — Natureza do apoio financeiro
+
+1 - O apoio financeiro a conceder aos projectos abrangidos no presente subcapítulo assume a forma de subvenção financeira a fundo perdido, bonificação de juros ou bonificação das rendas de contratos de locação financeira.
+
+2 - O montante e as condições do apoio financeiro serão definidos, caso a caso, por despacho conjunto dos Ministros do Planeamento e da Administração do Território e do Comércio e Turismo, sob parecer da comissão de avaliação.
+
+SUBCAPÍTULO IV
+
+Projectos especiais
