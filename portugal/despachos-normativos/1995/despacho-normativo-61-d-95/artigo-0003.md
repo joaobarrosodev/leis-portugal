@@ -4,7 +4,7 @@
 
 a) Encontrar-se legalmente constituído à data da apresentação da candidatura;
 
-b) Possuir ao seu serviço menos de 250 trabalhadores no final do mês anterior ao da apresentação da candidatura;
+b) (Eliminada;)
 
 c) Possuir os meios financeiros adequados ao desenvolvimento da sua actividade e à implementação do projecto, os quais deverão reflectir uma situação financeira equilibrada, cumprindo, nomeadamente, o seguinte indicador: cobertura do activo líquido pelos capitais próprios, acrescidos, quando necessário, de suprimentos ou de empréstimos de accionistas superior a 20%.
 
@@ -35,3 +35,5 @@ c) Possuir a estrutura organizacional e os recursos humanos qualificados que con
 d) Não ter sido apoiado, cumulativamente, em mais de 60000 contos no âmbito do presente Regime;
 
 3 - As empresas cujo acto de constituição se tenha verificado nos 60 dias úteis anteriores à data da candidatura apenas estão obrigadas ao cumprimento do disposto na alínea a) do n.º 2, devendo, contudo, comprovar que já requereram a inscrição na conservatória do registo comercial competente, sem prejuízo da oportuna comprovação do preenchimento das restantes condições.
+
+> Alterado pelo/a Artigo 3.º do/a [Despacho Normativo n.º 63/99 - Diário da República n.º 273/1999, Série I-B de 1999-11-23](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1999-642740), em vigor a partir de 1999-11-28
