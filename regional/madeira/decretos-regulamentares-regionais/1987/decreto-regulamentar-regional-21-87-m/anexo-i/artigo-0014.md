@@ -7,3 +7,7 @@
 3 - Sem prejuízo do disposto no n.º 2 do artigo 10.º deste Regulamento, poderão os requerentes, em caso de não concordância com as novas condições ou prazos estabelecidos, desistir do pedido efectuado.
 
 4 - O Secretário Regional do Plano poderá, a pedido do titular da licença, alterar quaisquer condições, quando tal se mostre comprovadamente necessário.
+
+5 - As entidades licenciadas para o exercício de actividades no sector de serviços internacionais devem dar início àquele exercício no prazo de seis meses a contar da data do despacho que autorizou o mesmo, devendo tal obrigação constar do texto da licença que o titulariza, sob pena de caducidade daqueles despacho e licença.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2004/M - Diário da República n.º 58/2004, Série I-B de 2004-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2004-554395), em vigor a partir de 2004-03-10
