@@ -1,0 +1,7 @@
+###### Artigo 4.º — Certificação das entidades de manutenção
+
+1. As entidades envolvidas na manutenção de aeronaves de grandes dimensões ou de aeronaves utilizadas no transporte aéreo comercial, bem como dos componentes destinados a instalação nas mesmas, serão aprovadas em conformidade com as disposições constantes do anexo II.
+
+2. Os certificados de manutenção emitidos ou reconhecidos por um Estado-Membro em conformidade com os requisitos e procedimentos da JAA e válidos em data anterior à da entrada em vigor do presente regulamento serão considerados como tendo sido emitidos em conformidade com o presente regulamento. Para este efeito, em derrogação do disposto no anexo II (145.B.50.2), as constatações de nível 2 relacionadas com as diferenças existentes entre o JAR 145 e o anexo II podem ser concluídas num prazo de um ano. Os certificados de aptidão para serviço e os certificados de homologação emitidos por uma entidade aprovada ao abrigo dos requisitos JAA durante esse período de um ano serão considerados como tendo sido emitidos em conformidade com o presente regulamento.
+
+3. O pessoal qualificado para realizar e/ou controlar os ensaios de aeronavegabilidade permanente e de não destrutibilidade das estruturas e/ou dos componentes de aeronaves, em conformidade com qualquer norma reconhecida por um Estado-Membro em data anterior à da entrada em vigor do presente regulamento e que confere uma qualificação de nível equivalente, poderá continuar a realizar e/ou controlar esses ensaios.
