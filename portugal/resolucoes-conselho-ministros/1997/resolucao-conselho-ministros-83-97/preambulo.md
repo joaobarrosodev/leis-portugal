@@ -26,7 +26,9 @@ Normalização de contas ... 250
 
 2.5 - A compensação financeira atribuída à CIPRL - Agência Lusa de Informação justifica-se pela natureza de serviço público da sua actividade e enquadra-se no contrato-programa celebrado entre o Estado e a Lusa;
 
-2.6 - O apoio atribuído à TAP - Transportes Aéreos Portugueses, S. A., destina-se a ressarcir a empresa pelo prejuízo suportado em 1996 nas ligações aéreas regulares entre o continente e as Regiões Autónomas, entre estas e entre o Funchal e Porto Santo, equivalente ao produto do número efectivamente transportado de residentes, estudantes e membros da comitiva de equipas desportivas das Regiões Autónomas em viagens ao continente, pelo diferencial entre a tarifa normal que a empresa praticou para outros passageiros e as tarifas que para os supracitados passageiros foram administrativamente fixadas para aqueles percursos, nos termos do n.º 2 do artigo 2.º do Decreto-Lei n.º 311/91, de 17 de Agosto;
+2.6 - O apoio atribuído à TAP - Transportes Aéreos Portugueses, S. A., destina-se a ressarcir a empresa pelos prejuízos suportados em 1996 nos serviços aéreos abragidos pelos convénios de serviço público assinados em 29 de Dezembro de 1995, estabelecidos em conformidade com o Regulamento CEE n.º [2408/92](http://data.europa.eu/eli/reg/1992/2408/oj?locale=pt), do Conselho, de 23 de Julho.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1997-649089), publicado em 1997-09-15.
 
 2.7 - A compensação atribuída ao Serviço Açoreano de Transportes, E. P. - SATA Air Açores justifica-se pelas obrigações de serviço público decorrentes do encaminhamento dos passageiros beneficiários das tarifas especiais e transportados até ou a partir dos aeroportos de entrada e saída dos Açores;
 
@@ -48,7 +50,9 @@ Normalização de contas ... 250
 
 6.4 - As indemnizações compensatórias pressupõem a observância das condições de prestação do serviço público que as justificam;
 
-6.5 - No caso específico do apoio atribuído à TAP - Transportes Aéreos Portugueses, S. A., a verba a entregar deve ser objecto de rigorosa verificação prévia pela Inspecção-Geral de Finanças;
+6.5 - No caso específico do apoio atribuído à TAP - Transportes Aéreos Portugueses, S. A., a verba será disponibilizada pela Direcção-Geral do Tesouro de um só vez, mediante aferição prévia do montante devido, a efectuar pela Inspecção-Geral de Finanças.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1997-649089), publicado em 1997-09-15.
 
 6.6 - Relativamente ao subsídio atribuído à BRISA - Auto-Estradas de Portugal, S. A., e atendendo à sua finalidade específica, deverá a Direcção-Geral do Tesouro disponibilizar o respectivo montante, de uma só vez, em data próxima do vencimento da obrigação a que respeita;
 
