@@ -102,6 +102,10 @@ c) Documento comprovativo do cumprimento das obrigações fiscais;
 
 d) Uma fotografia.
 
+e) Identidade das pessoas que poderão, ao serviço do transportador, utilizar o mercado, bem como os respectivos cartões de sanidade e uma fotografia de cada um.
+
+> Aditado pelo/a [Portaria n.º 371/79](https://diariodarepublica.pt/dr/detalhe/portaria/371-1979-381306), publicado em 1979-07-26.
+
 J) Vendedores ambulantes:
 
 a) Requerimento, dirigido ao director-geral do Comércio Alimentar, conforme modelo a fornecer pelos serviços e no qual será aposto um selo fiscal de 10$00;
