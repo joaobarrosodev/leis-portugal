@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Atribuições](artigo-0003.md)
 
-[Artigo 4.º — Competências](artigo-0004.md)
+[Artigo 4 — Competências](artigo-0004.md)
 
 [Artigo 5.º — Reconhecimento](artigo-0005.md)
 
@@ -27,3 +27,5 @@
 [Artigo 12.º — Uso indevido da denominação](artigo-0012.md)
 
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
+
+[Assinatura](assinatura.md)
