@@ -78,17 +78,25 @@ Altura máxima da rede - 2 m;
 
 Malhagem mínima no pano central (miúdo) - 100 mm.
 
-10 - Tresmalho do sável
+10 - Tresmalho de deriva
 
 Descrição: rede de emalhar de três panos (tresmalho) de deriva.
 
-Características:
+Características do tresmalho de sável:
 
 Comprimento máximo da rede - 50 m;
 
 Altura máxima da rede - 1,5 m;
 
-Malhagem mínima no pano central (miúdo) - 100 mm.
+Malhagem mínima do pano central (miúdo) - 100 mm.
+
+Características do tresmalho de lampreia:
+
+Comprimento máximo da rede - 80 m;
+
+Altura máxima da rede - 3 m;
+
+Malhagem mínima do pano central (miúdo) - 70 mm.
 
 11 - Xaqueira
 
@@ -103,3 +111,23 @@ Abertura mínima dos anzóis - 8 mm;
 Número máximo de aparelhos por embarcação - 2;
 
 Número máximo de anzóis por embarcação - 100.
+
+12 - Berbigoeiro
+
+Descrição: travessa de ferro com dentes, tendo a meio uma vara para servir de cabo e ligado a um arco, onde entralha o saco da rede.
+
+Características:
+
+Comprimento máximo da travessa - 130 cm;
+
+Número máximo de dentes - 30;
+
+Comprimento máximo dos dentes - 15 cm;
+
+Comprimento máximo da vara - 800 cm;
+
+Diâmetro máximo do saco - 100 cm;
+
+Malhagem mínima do saco - 3,5 cm.
+
+> Alterado pelo/a [Portaria n.º 17-A/99 - Diário da República n.º 9/1999, 1º Suplemento, Série I-B de 1999-01-12](https://diariodarepublica.pt/dr/detalhe/portaria/17-a-1999-213796), em vigor a partir de 1999-01-13

@@ -18,7 +18,9 @@ d) Estacada para a captura de lampreia;
 
 e) Redes de tresmalho de deriva:
 
-Tresmalho do sável (para a captura do sável);
+Tresmalho de sável (para a captura de sável);
+
+Tresmalho de lampreia (para a captura de lampreia;
 
 f) Rapeta, peneira ou peneiro (para a captura de meixão);
 
@@ -30,6 +32,10 @@ i) Cana de pesca e linha de mão;
 
 j) Minhocada, resulho ou romilhão (para a captura de enguia);
 
-l) Mugeira (para a captura de tainha).
+l) Mugeira (para a captura de tainha);
+
+m) Berbigoeiro (para a captura de berbigão).
 
 3 - A descrição e características das artes referidas no número anterior constam do anexo I.
+
+> Alterado pelo/a [Portaria n.º 17-A/99 - Diário da República n.º 9/1999, 1º Suplemento, Série I-B de 1999-01-12](https://diariodarepublica.pt/dr/detalhe/portaria/17-a-1999-213796), em vigor a partir de 1999-01-13

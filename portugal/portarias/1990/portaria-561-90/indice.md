@@ -28,11 +28,19 @@
 
 [Artigo 8.º — Pesca do sável com tresmalho](artigo-0008.md)
 
+[Artigo 8.º-A — Pesca de lampreia com tresmalho](artigo-0008-a.md)
+
+[Artigo 8.º-B — Condicionamento específico](artigo-0008-b.md)
+
 [Artigo 9.º — Condicionamento ao uso de redes de estacada](artigo-0009.md)
 
 [Artigo 10.º — Turnos de pesca](artigo-0010.md)
 
+[Artigo 10.º-A — Turnos de pesca com tresmalho de lampreia](artigo-0010-a.md)
+
 [Artigo 11.º — Funcionamento dos turnos](artigo-0011.md)
+
+[Artigo 11.º-A — Funcionamento dos turnos de tresmalho de lampreia](artigo-0011-a.md)
 
 [Artigo 12.º — Pesca e transporte de salmonídeos](artigo-0012.md)
 
