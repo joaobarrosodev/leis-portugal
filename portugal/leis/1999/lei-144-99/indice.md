@@ -396,6 +396,12 @@
 
 [Artigo 160.º — Produtos, objectos e instrumentos do crime](artigo-0160.md)
 
+[Artigo 160.º-A — Entregas controladas ou vigiadas](artigo-0160-a.md)
+
+[Artigo 160.º-B — Acções encobertas](artigo-0160-b.md)
+
+[Artigo 160.º-C — Intercepção de telecomunicações](artigo-0160-c.md)
+
 [Artigo 161.º — Informações sobre o direito aplicável](artigo-0161.md)
 
 [Artigo 162.º — Informações constantes do registo criminal](artigo-0162.md)
@@ -411,3 +417,5 @@
 [Artigo 166.º — Norma revogatória](artigo-0166.md)
 
 [Artigo 167.º — Entrada em vigor](artigo-0167.md)
+
+[Assinatura](assinatura.md)

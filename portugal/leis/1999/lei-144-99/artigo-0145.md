@@ -20,14 +20,18 @@ f) As informações sobre o direito português ou estrangeiro e as relativas aos
 
 4 - No âmbito do auxílio, mediante autorização do Ministro da Justiça ou em conformidade com o previsto em acordo, tratado ou convenção de que Portugal seja parte, pode haver comunicação directa de simples informações relativas a assuntos de carácter penal entre autoridades portuguesas e estrangeiras que actuem como auxiliares das autoridades judiciárias.
 
-5 - O Ministro da Justiça pode autorizar a deslocação com vista à participação de autoridades judiciárias e de órgãos de polícia criminal estrangeiros em actos de carácter processual penal que devam realizar-se em território português.
+5 - O Ministro da Justiça pode autorizar a deslocação de autoridades judiciárias e de órgãos de polícia criminal estrangeiros, com vista à participação em actos de investigação criminal que devam realizar-se em território português, inclusivamente no âmbito da formação de equipas de investigação criminal conjuntas, compostas por elementos nacionais e estrangeiros.
 
-6 - A participação referida no número anterior é admitida exclusivamente a título de coadjuvação da autoridade judiciária ou de polícia criminal portuguesas competentes para o acto, onde a sua presença e direcção é sempre obrigatória, observando-se as disposições da lei processual penal, e sob condição de reciprocidade, de tudo se fazendo referência nos autos.
+6 - Depende de autorização do Ministro da Justiça a constituição de equipas de investigação criminal conjuntas quando esta constituição não for já regulada pelas disposições de acordos, tratados ou convenções internacionais.
 
-7 - O disposto no artigo 29.º é extensivo às diligências da competência das autoridades de polícia criminal, realizadas nas condições e dentro dos limites definidos pelo Código de Processo Penal.
+7 - A participação referida no n.º 5 é admitida a título de coadjuvação das autoridades judiciárias ou de polícia criminal portuguesas ou estrangeiras competentes para o acto, sendo a presença e direcção das autoridades portuguesas sempre obrigatória, observando-se as disposições da lei processual penal, e, sob condição de reciprocidade, de tudo se fazendo referência nos autos.
 
-8 - A competência a que se refere o n.º 5 pode ser delegada na Autoridade Central ou, quando a deslocação respeitar exclusivamente a autoridade ou órgão de polícia criminal, no director-geral da Polícia Judiciária.
+8 - O disposto no artigo 29.º é extensivo às diligências da competência das autoridades de polícia criminal, realizadas nas condições e dentro dos limites definidos pelo Código de Processo Penal.
 
-9 - O disposto no n.º 5 é correspondentemente aplicável aos pedidos de auxílio formulados por Portugal.
+9 - A competência a que se refere o n.º 5 pode ser delegada na autoridade central ou, quando a deslocação respeitar exclusivamente a autoridade ou órgão de polícia criminal, no director nacional da Polícia Judiciária.
 
-10 - O disposto neste artigo não prejudica a aplicação de disposições mais favoráveis de acordos, tratados ou convenções de que Portugal seja parte.
+10 - O disposto no n.º 5 é correspondentemente aplicável aos pedidos de auxílio formulados por Portugal.
+
+11 - O disposto neste artigo não prejudica a aplicação de disposições mais favoráveis de acordos, tratados ou convenções de que Portugal seja parte.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 104/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei/104-2001-515637), em vigor a partir de 2001-08-30
