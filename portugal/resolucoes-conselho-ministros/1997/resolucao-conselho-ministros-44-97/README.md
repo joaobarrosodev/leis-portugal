@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-03-21 | Resolução do Conselho de Ministros n.º 44/97 |
+| 1998-11-21 | Resolução do Conselho de Ministros n.º 132/98 |
