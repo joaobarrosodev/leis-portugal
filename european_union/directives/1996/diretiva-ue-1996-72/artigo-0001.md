@@ -1,51 +1,37 @@
-###### Artigo 1º
+###### Artigo 1.º
 
 As Directivas 66/400/CEE, 66/401/CEE, 66/402/CEE, 66/403/CEE, 69/208/CEE e 70/458/CEE são alteradas do seguinte modo:
 
-1. Na Directiva 66/400/CEE, a abreviatura «CEE» é substituída pela abreviatura «CE» nos:
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0054:PT:NOT) —————
 
-- nº l ponto G, do artigo 2º,
-
-- nºs 1, 2 e 3 do artigo 10º,
-
-- nº 1 do artigo 11º,
-
-- nºs 1 e 2 do artigo 11º A,
-
-- artigo 11º B,
-
-- nº 1, segundo travessão, do artigo 14º,
-
-- nº 1 do ponto I da parte A e título e nº 1 da parte B do anexo III.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0072:PT:NOT)
 
 2. Na Directiva 66/401/CEE, a abreviatura «CEE» é substituída pela abreviatura «CE» nos:
 
-- nº 1, alíneas F e G, do artigo 2º,
+— n.o 1, alíneas F e G, do artigo 2.o,
 
-- nºs 1, 2 e 3 artigo 9º,
+— n.os 1, 2 e 3 artigo 9.o,
 
-- nº 1 do artigo 10º,
+— n.o 1 do artigo 10.o,
 
-- nºs 1 e 2 do artigo 10º A,
+— n.os 1 e 2 do artigo 10.o A,
 
-- artigo 10º B,
+— artigo 10.o B,
 
-- nº 3 do artigo 13º,
+— n.o 3 do artigo 13.o,
 
-- nº 1, terceiro travessão, do artigo 14º,
+— n.o 1, terceiro travessão, do artigo 14.o,
 
-- nº 1 da alínea a) do ponto I da parte A do anexo IV, e nº 1 da alínea b) do ponto I da parte A do anexo IV;
+— n.o 1 da alínea a) do ponto I da parte A do anexo IV, e n.o 1 da alínea b) do ponto I da parte A do anexo IV;
 
-- título da parte B do anexo IV, nº 1 da alínea a) da parte B do anexo IV, nº 1 da alínea b) da parte B do anexo IV e nºs 1, 3, 4, 5, 6 e 7 da alínea c) da parte B do anexo IV.
+— título da parte B do anexo IV, n.o 1 da alínea a) da parte B do anexo IV, n.o 1 da alínea b) da parte B do anexo IV e n.os 1, 3, 4, 5, 6 e 7 da alínea c) da parte B do anexo IV.
 
-3. Na Directiva 66/402/CEE, a abreviatura «CEE» no nº 1, alínea a), da parte A do anexo IV é substituída pela abreviatura «CE».
+3. Na Directiva 66/402/CEE, a abreviatura «CEE» no n.o 1, alínea a), da parte A do anexo IV é substituída pela abreviatura «CE».
 
-4. Na Directiva 66/403/CEE, a abreviatura «CEE», no nº 1 da parte A do anexo III é substituída pela abreviatura «CE».
+[▼M3](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0056:PT:NOT) —————
 
-5. Na Directiva 69/208/CEE, a abreviatura «CEE» no nº 1 da alínea a) da parte A do anexo IV e nº 1 da alínea b) da parte A do anexo IV é substituída pela abreviatura «CE».
+[▼M4](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0057:PT:NOT) —————
 
-6. Na Directiva 70/458/CEE, a abreviatura «CEE» é substituída pela abreviatura «CE» nos:
+[▼M2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0055:PT:NOT) —————
 
-- nº 1 do artigo 25º,
-
-- nº 1 da alínea a) da parte A do anexo IV e nº 1 da alínea a) da parte B do anexo IV.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0072:PT:NOT)
