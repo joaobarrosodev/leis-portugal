@@ -15,3 +15,7 @@
 [Artigo 6.º](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
+
+[Assinatura](assinatura.md)
+
+[Modelos dos impressos referentes aos pedidos de restituição de IVA](modelos-dos-impressos-referentes-aos-pedidos-de-restituicao/anexo.md)
