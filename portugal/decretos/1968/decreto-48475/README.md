@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-07-08 | Decreto n.º 48475 |
+| 1973-01-04 | leis-portugal (ato por identificar) |
