@@ -108,6 +108,8 @@ i) Máquinas de barbear, incluindo as de pilhas;
 
 j) Aparelhos para aquecimento de casas e usos semelhantes, incluindo os climatizadores.
 
+Compreendem-se as partes, peças e acessórios das referidas máquinas e aparelhos, quando sejam reconhecidos como exclusiva ou principalmente a eles destinados.
+
 23. Marfim e suas obras.
 
 24. Metais preciosos, salvo a prata e suas ligas.
@@ -156,6 +158,12 @@ Compreendem-se nesta verba as partes, peças e acessórios dos reboques ou veíc
 
 38. Rendas, bordados, galões e guarnições, em peça, em tiras ou em aplicações.
 
+Exceptuam-se desta verba as rendas e bordados regionais portugueses e, bem assim, as roupas populares com aplicação dos artigos indicados nesta verba.
+
 39. Tapeçarias, tapetes e tecidos feitos à mão; tapeçarias em peça ou em obra género Gobelins, Flandres, Aubusson, Beauvais e semelhantes.
 
+Exceptuam-se desta verba os tapetes regionais portugueses, feitos à mão.
+
 40. Tecidos em peça ou em obra, de seda natural, de vigonho, de pêlo de camelo, de alpaca, de iaque, de caxemira ou de cabra mohair.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 240/1974, Série I de 1974-10-15](https://diariodarepublica.pt/dr/detalhe/rectificacao/1974-472112), em vigor a partir de 1974-10-15

@@ -122,7 +122,7 @@ Não estão abrangidas por esta isenção: as frutas enlatadas; as cristalizadas
 
 g) Outros produtos de origem vegetal, da pesca, da piscicultura, da avicultura, de cunicultura, da apicultura e da caça que não tenham sofrido transformação.
 
-Incluem-se, porém, nesta alínea as farinhas, féculas e sêmolas para alimentação de crianças; as sopas e caldos concentrados e sintéticos; as conservas simples de sardinhas, atum, cavala, carapau, anchovas e as de moluscos, salvo ostras e caracóis.
+Incluem-se nesta alínea as ramas de açúcar e o açúcar refinado e granulado; o bacalhau; o arroz branqueado e glaceado; as farinhas, féculas e sêmolas para alimentação de crianças; as sopas e caldos concentrados e sintéticos; as conservas simples de sardinhas, atum, cavala, carapau, anchovas e as de moluscos, salvo ostras e caracóis.
 
 São excluídos da isenção:
 
@@ -181,3 +181,5 @@ São, pelo contrário, incluídos nas isenções desta verba os alimentos já co
 36. Utensílios e alfaias agrícolas, motocultivadores, tractores e outras máquinas e aparelhos, exclusiva ou principalmente destinados à agricultura, pecuária e silvicultura.
 
 Compreendem-se nesta verba as partes, peças e acessórios, desde que sejam reconhecíveis como exclusiva ou principalmente destinados aos bens nela referidos, com exclusão, porém, dos protectores, pneumáticos e câmaras-de-ar.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 240/1974, Série I de 1974-10-15](https://diariodarepublica.pt/dr/detalhe/rectificacao/1974-472112), em vigor a partir de 1974-10-15

@@ -84,8 +84,10 @@
 
 [Anexo — Imposto de transacções](anexo-2/anexo.md)
 
+[Parte — LISTA A](anexo-2/parte.md)
+
 [Parte — LISTA B](anexo-2/parte-2.md)
 
-[Parte — LISTA A](anexo-2/parte.md)
+[Parte — LISTA C](anexo-2/parte-3.md)
 
 [Assinatura](anexo-2/assinatura.md)

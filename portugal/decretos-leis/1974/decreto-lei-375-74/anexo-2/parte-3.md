@@ -1,0 +1,39 @@
+## Parte — LISTA C
+
+Transacções sujeitas à taxa de 15%
+
+1. Alcatifas.
+
+2. Aquecedores de água, compreendendo os de imersão.
+
+3. Artefactos totalmente de prata, sem pérolas naturais ou de cultura, pedras preciosas naturais sintéticas ou reconstituídas.
+
+4. Artigos pneumáticos para recreio ou desportos náuticos.
+
+5. Brinquedos, jogos e artigos semelhantes, eléctricos ou de pilhas.
+
+6. Bebidas de qualquer natureza, contidas em garrafas, botijas, garrafões, frascos ou outros recipientes, com exclusão da cerveja, dos vinhos comuns ou de pasto engarrafados ou engarrafonados de preço não superior a 20$00 por litro e das bebidas incluídas nas verbas n.º 30 da lista A e n.º 13 da lista B.
+
+7. Cacau em pó e preparados alimentares que contenham cacau ou chocolate; chocolates de qualquer natureza e seus compostos, tais como bombons, paus, pastilhas, granulados, com recheios de frutos, cremes, etc., e ainda os produtos cobertos ou recheados de chocolate.
+
+8. Conservas de aves e de caça; pastas de fígado e semelhantes; cogumelos comestíveis, trufas, túberas, alcachofras e conservas de espargos.
+
+9. Crustáceos e ostras.
+
+10. Joalharia de imitação e de fantasia, incluindo imitações de pérolas, de gemas, de pedras preciosas e de artigos similares.
+
+11. Objectos de porcelana não incluídos nas verbas n.os 17, 21 e 30 da lista B e artefactos de grés fino.
+
+Exceptuam-se o material isolador e os artefactos para usos químicos e usos técnicos.
+
+12. Papel para forrar paredes.
+
+13. Papel para vitrais.
+
+14. Prata.
+
+15. Produtos de confeitaria de todos os tipos, tais como rebuçados, caramelos, pastilhas elásticas ou outras, confeitos, amêndoas, granjeia, drops; frutas cristalizadas, caldeadas ou cobertas; doces, geleias, marmeladas, compotas, purés e pastas de frutas; frutas secas cobertas com açúcar ou salgadas; tâmaras recheadas e produtos similares.
+
+Compreendem-se ainda nesta verba os produtos de pastelaria e doçaria, tais como bolachas, biscoitos, gelados, sorvetes e outros produtos que sejam edulcorados, salvo as farinhas, féculas e sêmolas para alimentação de crianças referidas na alínea g) da verba n.º 30 da lista A e as bolachas dos tipos Maria e Torrada.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 240/1974, Série I de 1974-10-15](https://diariodarepublica.pt/dr/detalhe/rectificacao/1974-472112), em vigor a partir de 1974-10-15
