@@ -1,0 +1,13 @@
+###### Artigo 40.º — Departamento de Sistemas e Comunicações
+
+Ao Departamento de Sistemas e Comunicações compete:
+
+a) Participar na elaboração do plano director de informática e realizar os estudos relativos à tomada de decisões quanto ao apetrechamento do SEF em material e suportes lógicos, bem como os necessários à implantação e optimização da comunicação de dados e os que visem a adopção de metodologias, normas de procedimentos e programas-produto;
+
+b) Implantar e manter os suportes adoptados, bem como gerir os sistemas informáticos e de comunicações, nomeadamente os relativos ao NSIS e à BADEP;
+
+c) Estabelecer ligação com os fornecedores dos equipamentos instalados, com vista à obtenção de informações técnicas, correcção de anomalias e apoio especializado no domínio dos suportes lógicos;
+
+d) Apoiar o pessoal técnico de informática do SEF ou dos seus utentes nas matérias relativas a sistemas, teleprocessamento, normalização e métodos, bem como participar nas actividades de formação e informação no âmbito da informática, seja no exercício de monitoragem, seja na redacção de textos, manuais e monografias;
+
+e) Exercer consultadoria técnica, planear e efectuar auditorias técnicas na área de informática e encarregar-se dos projectos de desenvolvimento e ou de investigação próprios das áreas referidas na alínea anterior ou que lhe sejam expressamente cometidos.

@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 252/2000
+
+Aprova a estrutura orgânica e define as atribuições do Serviço de Estrangeiros e Fronteiras
+
+- Identificador: `pt:dre:541806:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-74890934)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2000/decreto-lei-252-2000.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2000-10-16 | Decreto-Lei n.º 252/2000 |
