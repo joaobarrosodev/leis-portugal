@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Composição e designação)
+###### Artigo 24.º — (Composição e designação)
 
 1 - As comissões de recenseamento compõem-se de cinco membros, um dos quais será o presidente, todos designados pelo presidente da câmara ou da comissão administrativa municipal, de entre personalidades que se identifiquem com o programa do Movimento das Forças Armadas.
 

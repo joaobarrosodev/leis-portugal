@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Incapacidades eleitorais)
+###### Artigo 3.º — (Incapacidades eleitorais)
 
 Não são eleitores:
 

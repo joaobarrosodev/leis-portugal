@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Local do recenseamento)
+###### Artigo 20.º — (Local do recenseamento)
 
 1 - Os eleitores residentes no território eleitoral serão inscritos na freguesia da sua residência habitual.
 

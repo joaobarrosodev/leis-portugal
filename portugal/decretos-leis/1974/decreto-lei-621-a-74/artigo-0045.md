@@ -1,4 +1,4 @@
-###### ARTIGO 45.º — (Circunstâncias agravantes gerais)
+###### Artigo 45.º — (Circunstâncias agravantes gerais)
 
 Para além das previstas na lei penal comum, constituem circunstâncias agravantes gerais dos ilícitos relativos ao recenseamento eleitoral:
 

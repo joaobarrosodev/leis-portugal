@@ -1,4 +1,4 @@
-###### ARTIGO 42.º — (Presunção de capacidade eleitoral)
+###### Artigo 42.º — (Presunção de capacidade eleitoral)
 
 1 - A inscrição de um cidadão no caderno de recenseamento, definitivo ou suplementar, implica a presunção de que ele tem capacidade eleitoral.
 

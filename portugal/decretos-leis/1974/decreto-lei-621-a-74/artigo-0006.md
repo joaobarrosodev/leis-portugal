@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Inelegibilidades gerais)
+###### Artigo 6.º — (Inelegibilidades gerais)
 
 São inelegíveis para a Assembleia Constituinte:
 

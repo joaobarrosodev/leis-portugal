@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Capacidade eleitoral passiva)
+###### Artigo 5.º — (Capacidade eleitoral passiva)
 
 1 - São elegíveis para a Assembleia Constituinte todos os cidadãos eleitores maiores de 21 anos, salvo o disposto nos artigos seguintes.
 

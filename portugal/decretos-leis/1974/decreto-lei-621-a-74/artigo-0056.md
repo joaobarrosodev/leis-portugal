@@ -1,4 +1,4 @@
-###### ARTIGO 56.º — (Falsificação de cadernos de recenseamento)
+###### Artigo 56.º — (Falsificação de cadernos de recenseamento)
 
 1 - Aquele que, por qualquer modo, viciar, substituir, suprimir, destruir ou compuser falsamente os cadernos de recenseamento será punido com a prisão maior de dois a oito anos e multa de 10000$00 a 100000$00.
 

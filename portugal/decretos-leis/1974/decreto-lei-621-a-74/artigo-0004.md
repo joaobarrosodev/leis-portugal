@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Portugueses residentes no estrangeiro)
+###### Artigo 4.º — (Portugueses residentes no estrangeiro)
 
 Os cidadãos portugueses residentes no estrangeiro são eleitores desde que preencham alguma das condições seguintes:
 

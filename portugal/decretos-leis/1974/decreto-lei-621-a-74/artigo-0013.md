@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Regalias e direitos)
+###### Artigo 13.º — (Regalias e direitos)
 
 1 - Os Deputados à Assembleia Constituinte:
 

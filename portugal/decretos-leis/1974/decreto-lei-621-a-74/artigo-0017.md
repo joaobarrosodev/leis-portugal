@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Oficiosidade e obrigatoriedade)
+###### Artigo 17.º — (Oficiosidade e obrigatoriedade)
 
 1 - A inscrição dos eleitores no recenseamento será feita oficiosamente pelas comissões de recenseamento.
 

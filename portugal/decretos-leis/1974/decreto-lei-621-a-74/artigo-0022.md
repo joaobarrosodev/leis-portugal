@@ -1,4 +1,4 @@
-###### ARTIGO 22.º — (Teor da inscrição)
+###### Artigo 22.º — (Teor da inscrição)
 
 1 - A inscrição dos eleitores deverá ser feita pelo seu nome completo, filiação, data e local do nascimento e morada, com a indicação do lugar e da rua, número e andar do prédio.
 

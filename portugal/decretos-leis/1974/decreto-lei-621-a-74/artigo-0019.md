@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Organização do recenseamento)
+###### Artigo 19.º — (Organização do recenseamento)
 
 1 - O recenseamento eleitoral será organizado por freguesias.
 

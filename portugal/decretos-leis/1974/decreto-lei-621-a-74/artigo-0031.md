@@ -1,4 +1,4 @@
-###### ARTIGO 31.º — (Processo de inscrição)
+###### Artigo 31.º — (Processo de inscrição)
 
 1 - Cada eleitor deverá ser inscrito nos cadernos do recenseamento mediante o preenchimento e a apresentação de um verbete individual, de modelo anexo a este diploma.
 

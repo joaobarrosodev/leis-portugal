@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Imunidades dos Deputados)
+###### Artigo 12.º — (Imunidades dos Deputados)
 
 1 - Os Deputados à Assembleia Constituinte não respondem civil, criminal ou disciplinarmente pelos votos e opiniões que emitirem no exercício das suas funções.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — (Anúncio do recenseamento)
+###### Artigo 29.º — (Anúncio do recenseamento)
 
 Imediatamente após a publicação da presente lei:
 

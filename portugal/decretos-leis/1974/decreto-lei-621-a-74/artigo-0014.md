@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Perda do mandato)
+###### Artigo 14.º — (Perda do mandato)
 
 1 - Perdem o mandato os Deputados à Assembleia Constituinte que:
 

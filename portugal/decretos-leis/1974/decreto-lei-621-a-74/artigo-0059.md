@@ -1,4 +1,4 @@
-###### ARTIGO 59.º — (Entrada em vigor)
+###### Artigo 59.º — (Entrada em vigor)
 
 Este diploma entra imediatamente em vigor.
 

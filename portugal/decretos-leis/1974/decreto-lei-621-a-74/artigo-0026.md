@@ -1,4 +1,4 @@
-###### ARTIGO 26.º — (Funcionamento)
+###### Artigo 26.º — (Funcionamento)
 
 1 - As comissões de recenseamento funcionarão na sede das juntas de freguesia ou em local por elas previamente anunciado, em todos os dias, durante o período de inscrição, das 19 às 23 horas, e aos sábados, domingos e feriados, das 9 às 12 horas e 30 minutos e das 15 às 20 horas.
 

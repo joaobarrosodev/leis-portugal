@@ -1,4 +1,4 @@
-###### ARTIGO 52.º — (Obstrução à inscrição)
+###### Artigo 52.º — (Obstrução à inscrição)
 
 1 - Aquele que no território eleitoral, no intuito de impedir a sua inscrição no recenseamento eleitoral, recusar o preenchimento ou a assinatura do verbete ou a aposição nele da impressão digital será punido com prisão até seis meses e multa de 1000$00 a 5000$00.
 
