@@ -1,0 +1,3 @@
+###### Artigo 63.º — Interdição de utilização
+
+O director-geral do Turismo é competente para determinar a interdição temporária da utilização de partes individualizadas, instalações ou equipamentos das casas de natureza que, sem prejuízo das competências atribuídas às autoridades de saúde pelo Decreto-Lei n.º 336/93, de 29 de Setembro, nessa matéria, pelo seu deficiente estado de conservação ou pela falta de cumprimento do disposto no presente diploma e nos regulamentos a que se refere o n.º 3 do artigo 2.º, sejam susceptíveis de pôr em perigo a saúde pública ou a segurança dos utentes, ouvidas as autoridades de saúde pública com competência territorial.
