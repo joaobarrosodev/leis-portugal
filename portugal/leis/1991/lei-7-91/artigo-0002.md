@@ -24,7 +24,7 @@ j) Fixar a pena de multa para os funcionários municipais encarregados de fiscal
 
 l) Fixar a pena de suspensão para os funcionários municipais encarregados de fiscalizar as obras sujeitas a licenciamento municipal que prestarem informações falsas ou erradas às câmaras municipais sobre as infracções às disposições legais relativas a loteamentos urbanos e obras de urbanização de que tiverem conhecimento no exercício das suas funções;
 
-m) Integração no domínio público municipal das áreas cedidas pelos loteadores para espaços verdes, equipamentos públicos e arruamentos, não podendo tais parcelas ser afectas a fim distinto do previto no alvará de loteamento;
+m) Integração no domínio público municipal das áreas cedidas pelos loteadores para espaços verdes, equipamentos públicos e arruamentos, não podendo tais parcelas ser afectas a fim distinto do previsto no alvará de loteamento;
 
 n) Possibilidade de os moradores ou grupos de moradores das zonas loteadas e urbanizadas poderem gerir as áreas classificadas como zonas verdes e integradas no domínio público municipal, através da celebração com as câmaras municipais de acordos de cooperação, contratos de prestação de serviços ou contratos administrativos de concessão de uso privativo do domínio público municipal;
 
@@ -35,3 +35,5 @@ p) Estipular os montantes das coimas correspondentes aos ilícitos de mera orden
 2 - A caracterização das penas referidas nas alíneas j) e l) do número anterior será a constante do Decreto-Lei n.º 24/84, de 16 de Janeiro.
 
 3 - São revogados os n.os 3 e 4 do artigo 10.º do Decreto-lei n.º 77/84, de 8 de Março, em matéria de operações de loteamento.
+
+> Retificado pelo/a [Rectificação n.º 11/91 - Diário da República n.º 120/1991, Série I-A de 1991-05-25](https://diariodarepublica.pt/dr/detalhe/rectificacao/11-1991-631200), em vigor a partir de 1991-05-25
