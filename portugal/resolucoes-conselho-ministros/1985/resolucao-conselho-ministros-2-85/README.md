@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-01-12 | Resolução do Conselho de Ministros n.º 2/85 |
+| 1985-03-19 | Resolução do Conselho de Ministros n.º 13/85 |
