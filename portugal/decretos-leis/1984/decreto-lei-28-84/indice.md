@@ -96,6 +96,12 @@
 
 [Artigo 41.º — (Ofensa à reputação económica)](artigo-0041.md)
 
+[Artigo 41.º-A — Corrupção activa com prejuízo do comércio internacional](artigo-0041-a.md)
+
+[Artigo 41.º-B — Corrupção passiva no sector privado](artigo-0041-b.md)
+
+[Artigo 41.º-C — Corrupção activa no sector privado](artigo-0041-c.md)
+
 #### Secção III — Do processo
 
 [Artigo 42.º — (Forma de processo)](artigo-0042.md)
