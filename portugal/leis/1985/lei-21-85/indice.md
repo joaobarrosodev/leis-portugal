@@ -4,6 +4,8 @@
 
 ### Capítulo I — DISPOSIÇÕES GERAIS
 
+[Anexo — Mapa](anexo-i/anexo.md)
+
 [Artigo 1.º — (Âmbito de aplicação)](artigo-0001.md)
 
 [Artigo 2.º — (Composição da magistratura judicial)](artigo-0002.md)
@@ -16,9 +18,9 @@
 
 [Artigo 6.º — (Inamovibilidade)](artigo-0006.md)
 
-### Capítulo II — DEVERES, INCOMPATIBILIDADES, DIREITOS E REGALIAS DOS MAGISTRADOS JUDICIAIS
-
 [Artigo 7.º — (Garantias de imparcialidade)](artigo-0007.md)
+
+### Capítulo II — DEVERES, INCOMPATIBILIDADES, DIREITOS E REGALIAS DOS MAGISTRADOS JUDICIAIS
 
 [Artigo 8.º — (Domicílio necessário)](artigo-0008.md)
 
@@ -48,9 +50,9 @@
 
 [Artigo 21.º — (Distribuição de publicações oficiais)](artigo-0021.md)
 
-[Artigo 22.º — (Remunerações)](artigo-0022.md)
+[Artigo 22.º — Componentes do sistema retributivo](artigo-0022.md)
 
-[Artigo 23.º — (Participação emolumentar)](artigo-0023.md)
+[Artigo 23.º — Remuneração base e suplementos](artigo-0023.md)
 
 [Artigo 24.º — (Subsídio de fixação)](artigo-0024.md)
 
@@ -66,11 +68,11 @@
 
 [Artigo 30.º — (Responsabilidade pelo pagamento da contraprestação)](artigo-0030.md)
 
-### Capítulo III — CLASSIFICAÇÕES
-
 [Artigo 31.º — (Responsabilidade pelo mobiliário)](artigo-0031.md)
 
 [Artigo 32.º — (Disposições subsidiárias)](artigo-0032.md)
+
+### Capítulo III — CLASSIFICAÇÕES
 
 [Artigo 33.º — (Classificação de juízes de direito)](artigo-0033.md)
 
@@ -106,8 +108,6 @@
 
 #### Secção III — Nomeação de juízes das relações
 
-#### Secção IV — Nomeação de juízes do Supremo Tribunal de Justiça
-
 [Artigo 46.º — (Modo de provimento)](artigo-0046.md)
 
 [Artigo 47.º — (Concurso e graduação)](artigo-0047.md)
@@ -116,7 +116,7 @@
 
 [Artigo 49.º — (Regime subsidiário)](artigo-0049.md)
 
-#### Secção V — Comissões de serviço
+#### Secção IV — Nomeação de juízes do Supremo Tribunal de Justiça
 
 [Artigo 50.º — (Modo de provimento)](artigo-0050.md)
 
@@ -124,7 +124,7 @@
 
 [Artigo 52.º — (Graduação e provimento de vagas)](artigo-0052.md)
 
-#### Secção VI — Posse
+#### Secção V — Comissões de serviço
 
 [Artigo 53.º — (Autorizações para comissões de serviço)](artigo-0053.md)
 
@@ -138,11 +138,11 @@
 
 [Artigo 58.º — (Contagem do tempo em comissão de serviço)](artigo-0058.md)
 
+#### Secção VI — Posse
+
 [Artigo 59.º — (Requisitos da posse)](artigo-0059.md)
 
 [Artigo 60.º — (Falta de posse)](artigo-0060.md)
-
-### Capítulo V — APOSENTAÇÃO, CESSAÇÃO E SUSPENSÃO DE FUNÇÕES
 
 [Artigo 61.º — (Competência para conferir posse)](artigo-0061.md)
 
@@ -150,9 +150,9 @@
 
 [Artigo 63.º — (Magistrados em comissão)](artigo-0063.md)
 
-#### Secção I — Aposentação
+### Capítulo V — APOSENTAÇÃO, CESSAÇÃO E SUSPENSÃO DE FUNÇÕES
 
-### Capítulo VI — ANTIGUIDADE
+#### Secção I — Aposentação
 
 [Artigo 64.º — (Aposentação a requerimento)](artigo-0064.md)
 
@@ -172,7 +172,7 @@
 
 [Artigo 71.º — (Suspensão de funções)](artigo-0071.md)
 
-### Capítulo VII — DISPONIBILIDADE
+### Capítulo VI — ANTIGUIDADE
 
 [Artigo 72.º — (Antiguidade na categoria)](artigo-0072.md)
 
@@ -190,6 +190,8 @@
 
 [Artigo 79.º — (Correcção oficiosa de erros materiais)](artigo-0079.md)
 
+### Capítulo VII — DISPONIBILIDADE
+
 [Artigo 80.º — (Disponibilidade)](artigo-0080.md)
 
 ### Capítulo VIII — PROCEDIMENTO DISCIPLINAR
@@ -202,13 +204,11 @@
 
 [Artigo 83.º — (Autonomia da jurisdição disciplinar)](artigo-0083.md)
 
+[Artigo 84.º — (Sujeição à jurisdição disciplinar)](artigo-0084.md)
+
 #### Secção II — Das penas
 
-#### Secção III — Processo disciplinar
-
-##### Subsecção I — Normas processuais
-
-[Artigo 84.º — (Sujeição à jurisdição disciplinar)](artigo-0084.md)
+##### Subsecção I — Espécies de penas
 
 [Artigo 85.º — (Escala de penas)](artigo-0085.md)
 
@@ -222,7 +222,7 @@
 
 [Artigo 90.º — (Penas de aposentação compulsiva e de demissão)](artigo-0090.md)
 
-##### Subsecção II — Abandono do lugar
+##### Subsecção II — Aplicação das penas
 
 [Artigo 91.º — (Pena de advertência)](artigo-0091.md)
 
@@ -244,6 +244,8 @@
 
 [Artigo 100.º — (Substituição de penas aplicadas a aposentados)](artigo-0100.md)
 
+##### Subsecção III — Efeitos das penas
+
 [Artigo 101.º — (Efeitos das penas)](artigo-0101.md)
 
 [Artigo 102.º — (Pena de multa)](artigo-0102.md)
@@ -260,9 +262,11 @@
 
 [Artigo 108.º — (Promoção de magistrados arguidos)](artigo-0108.md)
 
-#### Secção IV — Revisão de decisões disciplinares
-
 [Artigo 109.º — (Prescrição das penas)](artigo-0109.md)
+
+#### Secção III — Processo disciplinar
+
+##### Subsecção I — Normas processuais
 
 [Artigo 110.º — (Processo disciplinar)](artigo-0110.md)
 
@@ -294,11 +298,13 @@
 
 [Artigo 124.º — (Nulidades e irregularidades)](artigo-0124.md)
 
+##### Subsecção II — Abandono do lugar
+
 [Artigo 125.º — (Auto por abandono)](artigo-0125.md)
 
 [Artigo 126.º — (Presunção de intenção de abandono)](artigo-0126.md)
 
-#### Secção V — Direito subsidiário
+#### Secção IV — Revisão de decisões disciplinares
 
 [Artigo 127.º — (Revisão)](artigo-0127.md)
 
@@ -308,7 +314,11 @@
 
 [Artigo 130.º — (Procedência da revisão)](artigo-0130.md)
 
+#### Secção V — Direito subsidiário
+
 [Artigo 131.º — (Direito subsidiário)](artigo-0131.md)
+
+### Capítulo IX — INQUÉRITOS E SINDICÂNCIAS
 
 [Artigo 132.º — (Inquéritos e sindicâncias)](artigo-0132.md)
 
@@ -318,7 +328,9 @@
 
 [Artigo 135.º — (Conversão em processo disciplinar)](artigo-0135.md)
 
-### Capítulo IX — INQUÉRITOS E SINDICÂNCIAS
+### Capítulo X — CONSELHO SUPERIOR DA MAGISTRATURA
+
+#### Secção I — Estrutura e organização do Conselho Superior da Magistratura
 
 [Artigo 136.º — (Definição)](artigo-0136.md)
 
@@ -370,23 +382,33 @@
 
 [Artigo 159.º — (Distribuição de processos)](artigo-0159.md)
 
+#### Secção III — Serviços de inspecção
+
 [Artigo 160.º — (Estrutura)](artigo-0160.md)
 
 [Artigo 161.º — (Competência)](artigo-0161.md)
 
 [Artigo 162.º — (Inspectores e secretários de inspecção)](artigo-0162.md)
 
+#### Secção IV — Secretaria do Conselho Superior da Magistratura
+
 [Artigo 163.º — (Pessoal)](artigo-0163.md)
 
-### Capítulo X — CONSELHO SUPERIOR DA MAGISTRATURA
+### Capítulo XI — RECLAMAÇÕES E RECURSOS
+
+#### Secção I — Princípios gerais
 
 [Artigo 164.º — (Disposição geral)](artigo-0164.md)
+
+#### Secção II — Reclamações
 
 [Artigo 165.º — (Conselho permanente)](artigo-0165.md)
 
 [Artigo 166.º — (Presidente)](artigo-0166.md)
 
 [Artigo 167.º — (Prazo)](artigo-0167.md)
+
+#### Secção III — Recursos
 
 [Artigo 168.º — (Recursos)](artigo-0168.md)
 
@@ -410,9 +432,11 @@
 
 [Artigo 178.º — (Lei subsidiária)](artigo-0178.md)
 
+#### Secção IV — Custas e preparos
+
 [Artigo 179.º — (Custas e preparos)](artigo-0179.md)
 
-### Capítulo XI — RECLAMAÇÕES E RECURSOS
+### Capítulo XII — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 [Artigo 180.º — (Antiguidade)](artigo-0180.md)
 
@@ -433,3 +457,5 @@
 [Artigo 188.º — (Integração definitiva na magistratura)](artigo-0188.md)
 
 [Artigo 189.º — (Entrada em vigor)](artigo-0189.md)
+
+[Assinatura](assinatura.md)
