@@ -54,6 +54,8 @@ Póvoa de Varzim ... PV
 
 Quarteira ... Q
 
+Régua ... RE
+
 Ribeira Grande ... RG
 
 S. Martinho do Porto ... SM
@@ -91,5 +93,7 @@ Vila Franca do Campo ... VF
 Vila da Praia da Vitória ... VV
 
 Vila Real de Santo António ... VR
+
+> Alterado pelo/a [Portaria n.º 32/90 - Diário da República n.º 13/1990, Série I de 1990-01-16](https://diariodarepublica.pt/dr/detalhe/portaria/32-1990-333559), em vigor a partir de 1990-01-21
 
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29
