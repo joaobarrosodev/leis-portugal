@@ -362,6 +362,10 @@
 
 [Artigo 145.º — Princípio e âmbito](artigo-0145.md)
 
+[Artigo 145.º-A — Equipas de investigação criminal conjuntas](artigo-0145-a.md)
+
+[Artigo 145.º-B — Responsabilidade civil dos membros das equipas de investigação criminal conjuntas](artigo-0145-b.md)
+
 [Artigo 146.º — Direito aplicável](artigo-0146.md)
 
 [Artigo 147.º — Medidas de coacção](artigo-0147.md)
