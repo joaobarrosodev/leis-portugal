@@ -1,3 +1,5 @@
 ###### Artigo 60.º — (Regime de alerta)
 
-A Direcção Regional de Saúde definirá, em conjunto com os conselhos de administração dos centros de saúde, as situações em que se recorrerá ao regime de alerta.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 6/90/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-1990-332945), publicado em 1990-02-24.
