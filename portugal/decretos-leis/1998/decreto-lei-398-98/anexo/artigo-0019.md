@@ -10,10 +10,10 @@ b) Para as pessoas colectivas, o local da sede ou direcção efectiva ou, na fal
 
 3 - É ineficaz a mudança de domicílio enquanto não for comunicada à administração tributária.
 
-4 - Os sujeitos passivos residentes no estrangeiro, bem como os que, embora residentes no território nacional, se ausentem deste por período superior a seis meses, devem, para efeitos tributários, designar um representante com residência em território nacional.
+4 - Os sujeitos passivos residentes no estrangeiro, bem como os que, embora residentes no território nacional, se ausentem deste por período superior a seis meses, bem como as pessoas colectivas e outras entidades legalmente equiparadas que cessem a actividade, devem, para efeitos tributários, designar um representante com residência em território nacional.
 
 5 - Independentemente das sanções aplicáveis, depende da designação de representante nos termos do número anterior o exercício dos direitos dos sujeitos passivos nele referidos perante a administração tributária, incluindo os de reclamação, recurso ou impugnação.
 
 6 - A administração tributária poderá rectificar oficiosamente o domicílio fiscal dos sujeitos passivos se tal decorrer dos elementos ao seu dispor.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 44/2022 - Diário da República n.º 131/2022, Série I de 2022-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2022-185838981) Determina que o disposto no n.º 14 do presente artigo produz efeitos a partir de 1 de janeiro de 2023.
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

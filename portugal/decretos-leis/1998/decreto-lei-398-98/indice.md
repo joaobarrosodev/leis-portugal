@@ -180,6 +180,8 @@
 
 [Artigo 63.º-B — Acesso a informações e documentos bancários](anexo/artigo-0063-b.md)
 
+[Artigo 63.º-C — Contas bancárias exclusivamente afectas à actividade empresarial](anexo/artigo-0063-c.md)
+
 [Artigo 64.º — Confidencialidade](anexo/artigo-0064.md)
 
 [Artigo 64.º-A — Garantias especiais de confidencialidade](anexo/artigo-0064-a.md)

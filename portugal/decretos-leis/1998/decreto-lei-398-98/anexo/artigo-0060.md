@@ -8,7 +8,7 @@ b) Direito de audição antes do indeferimento total ou parcial dos pedidos, rec
 
 c) Direito de audição antes da revogação de qualquer benefício ou acto administrativo em matéria fiscal;
 
-d) Direito de audição antes da decisão de aplicação de métodos indirectos;
+d) Direito de audição antes da decisão de aplicação de métodos indirectos, quando não haja lugar a relatório de inspecção;
 
 e) Direito de audição antes da conclusão do relatório da inspecção tributária.
 
@@ -23,5 +23,7 @@ e) Direito de audição antes da conclusão do relatório da inspecção tribut�
 6 - O prazo do exercício oralmente ou por escrito do direito de audição, não pode ser inferior a 8 nem superior a 15 dias.
 
 7 - Os elementos novos suscitados na audição dos contribuintes são tidos obrigatoriamente em conta na fundamentação da decisão.
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, Suplemento n.º 1, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
