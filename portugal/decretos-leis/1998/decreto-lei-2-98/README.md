@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-01-03 | Decreto-Lei n.º 2/98 |
 | 1998-01-31 | Declaração de Rectificação n.º 1-A/98 |
+| 2001-10-01 | Decreto-Lei n.º 265-A/2001 |

@@ -6,4 +6,6 @@ a) Tenha sofrido danos que afectem gravemente as suas condições de segurança;
 
 b) Cujo valor de reparação seja superior a 70% do valor venal do veículo à data do sinistro.
 
-2 - Com a comunicação referida no n.º 2 do artigo anterior devem as companhias de seguros remeter à Conservatória do Registo Automóvel e à Direcção-Geral de Viação, respectivamente, o título de registo de propriedade e o livrete do veículo.
+2 - Com a comunicação referida no n.º 2 do artigo anterior devem as companhias de seguros remeter à Conservatória do Registo Automóvel e à Direcção-Geral de Viação, respectivamente, o título de registo de propriedade e o documento de identificação do veículo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 265-A/2001 - Diário da República n.º 226/2001, 1º Suplemento, Série I-A de 2001-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-a-2001-245683), em vigor a partir de 2001-10-01
