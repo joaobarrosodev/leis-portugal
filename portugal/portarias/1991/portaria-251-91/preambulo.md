@@ -6,7 +6,9 @@ Ouvido o membro do Governo responsável pela área do turismo e o Conselho Nacio
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Fica sujeita ao regime cinegético especial a propriedade constante da planta anexa, denominada «Herdade do Outeiro», situada na freguesia de Brotas, concelho de Mora, com uma área de 939,90 ha.
+1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominadas «Herdades do Outeiro e Vale Mouro», sitas na freguesia de Brotas, concelho de Mora, com uma área de 939,90 ha.
+
+> Alterado pelo/a [Portaria n.º 1173/91](https://diariodarepublica.pt/dr/detalhe/portaria/1173-1991-316889), publicado em 1991-11-18.
 
 2.º Nesta área, até ao dia 31 de Maio de 2011, é concessionada à Sociedade Agro-Cinegética da Herdade do Outeiro, Lda., a exploração de uma zona de caça turística (processo n.º 516 da Direcção-Geral das Florestas).
 
