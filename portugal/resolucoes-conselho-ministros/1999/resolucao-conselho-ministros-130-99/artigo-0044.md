@@ -1,0 +1,3 @@
+###### Artigo 44.º — Áreas a ceder ao município
+
+Nas operações de loteamento a realizar nas áreas urbanas, áreas urbanizáveis e áreas industriais serão aplicados os critérios decorrentes do disposto no artigo 16.º do [Decreto-Lei n.º 448/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1991-308715), de 29 de Novembro, na redacção dada pelas Leis n.os [25/92](https://diariodarepublica.pt/dr/detalhe/lei/25-1992-241193), de 31 de Agosto, e [26/96](https://diariodarepublica.pt/dr/detalhe/lei/26-1996-407290), de 1 de Agosto, e na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro.
