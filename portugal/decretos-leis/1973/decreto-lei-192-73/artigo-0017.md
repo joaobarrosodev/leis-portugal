@@ -1,6 +1,6 @@
-### CAPÍTULO III — Dos magistrados do Ministério Público
+###### Artigo 17.º
 
-Art. 17.º Compete aos agentes do Ministério Público junto dos Tribunais Municipais de Lisboa e do Porto:
+Compete aos agentes do Ministério Público junto dos Tribunais Municipais de Lisboa e do Porto:
 
 a) Representar o Estado e a Câmara Municipal;
 
@@ -39,19 +39,3 @@ r) Consultar o superior hierárquico sobre dúvidas relacionadas com o exercíci
 s) Promover tudo o que importe à boa ordem e celeridade dos serviços;
 
 t) Exercer as demais funções que lhes sejam cometidas por lei.
-
-Art. 18.º As funções de agente do Ministério Público junto dos Tribunais Municipais de Lisboa e do Porto são exercidas por delegados do procurador da República de 3.ª ou de 2.ª classe, nomeados pelo Ministro do Interior, ouvido o Ministro da Justiça.
-
-Art. 19.º - 1. Os magistrados do Ministério Público são hierarquicamente dependentes do procurador da República junto da respectiva Relação e prestam o compromisso de honra e tomam posse perante o presidente da câmara municipal.
-
-2. Os mesmos magistrados receberão do presidente da respectiva câmara municipal as instruções necessárias à defesa dos interesses municipais.
-
-Art. 20.º - 1. Nas suas faltas ou impedimentos os agentes do Ministério Público substituem-se mutuamente, se houver mais do que um.
-
-2. Havendo só um, ou faltando ou estando impedidos todos simultaneamente, serão substituídos por quem o procurador da República junto da respectiva Relação designar.
-
-Art. 21.º Os magistrados do Ministério Público em serviço nestes Tribunais estão sujeitos à disciplina e classificação do Conselho Superior do Ministério Público, nos termos do Estatuto Judiciário.
-
-Art. 22.º O agentes do Ministério Público junto dos Tribunais Municipais de Lisboa e do Porto têm o mesmo tratamento, honras e direitos dos magistrados que ocupem correspondentes lugares nos tribunais ordinários e percebem o vencimento e emolumentos a que têm direito os delegados do procurador da República de 1.ª classe das comarcas de Lisboa e do Porto.
-
-Art. 23.º Em tudo quanto não vem especialmente regulado neste capítulo é extensivo aos magistrados do Ministério Público, com as adaptações que se mostrem necessárias, o disposto nos artigos 3.º n.º 2, 12.º n.os 2 e 3, e 16.º
