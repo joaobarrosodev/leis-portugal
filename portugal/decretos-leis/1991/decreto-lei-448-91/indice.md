@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
+
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
@@ -24,9 +26,13 @@
 
 ### Capítulo II — Do processo de licenciamento em área abrangida por plano municipal de ordenamento do território
 
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
+
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 #### Secção I — Operações de loteamento
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
 
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
@@ -56,6 +62,8 @@
 
 #### Secção II — Obras de urbanização
 
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
+
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 20.º — Pedido de licenciamento](artigo-0020.md)
@@ -75,6 +83,8 @@
 [Artigo 27.º — Caducidade da deliberação](artigo-0027.md)
 
 #### Secção III — Alvará
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
 
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
@@ -104,6 +114,8 @@
 
 ### Capítulo III — Do processo de licenciamento em área não abrangida por plano municipal de ordenamento do território
 
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
+
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 40.º — Princípio geral](artigo-0040.md)
@@ -119,6 +131,8 @@
 [Artigo 45.º — Terrenos para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos](artigo-0045.md)
 
 ### Capítulo IV — Disposições cautelares
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
 
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
@@ -142,6 +156,8 @@
 
 ### Capítulo V — Fiscalização e sanções
 
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
+
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 55.º — Competência para fiscalizar](artigo-0055.md)
@@ -163,6 +179,8 @@
 [Artigo 63.º — Execução de ordem de embargo, demolição e reposição do terreno](artigo-0063.md)
 
 ### Capítulo VI — Disposições gerais
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Lei n.º 13/2000 - Diário da República n.º 166/2000, Série I-A de 2000-07-20](https://diariodarepublica.pt/dr/detalhe/lei/13-2000-321281), em vigor a partir de 2000-07-21
 
 > Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
