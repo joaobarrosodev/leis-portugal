@@ -1,6 +1,4 @@
-## TÍTULO VIII MARCAS COMUNITÁRIAS COLECTIVAS — Artigo 64º
-
-Marcas comunitárias colectivas
+###### Artigo 64º — Marcas comunitárias colectivas
 
 1. Podem constituir marcas comunitárias colectivas as marcas comunitárias assim designadas aquando do seu depósito e próprias para distinguir os produtos ou os serviços dos membros da associação que delas é titular dos de outras empresas. Podem depositar marcas comunitárias colectivas as associações de fabricantes, de produtores, de prestadores de serviços ou de comerciantes que, nos termos da legislação que lhes seja aplicável, tenham capacidade, em seu próprio nome, para serem titulares de direitos e obrigações de qualquer natureza, para celebrar contratos ou realizar outros actos jurídicos e para comparecer em juízo, ou ainda as pessoas colectivas de direito público.
 

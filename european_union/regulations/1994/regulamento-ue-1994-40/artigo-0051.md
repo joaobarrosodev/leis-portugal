@@ -2,7 +2,7 @@
 
 1. A nulidade da marca comunitária é declarada na sequência de pedido apresentado ao instituto ou de pedido reconvencional numa acção de contrafacção:
 
-a) Sempre que a marca comunitária tenha sido registada contrariamente ao disposto no artigo 5º ou no artigo 7º;
+a) Sempre que a marca comunitária tenha sido registada contrariamente ao disposto no artigo 7.º;
 
 b) Sempre que o titular da marca não tenha agido de boa fé no acto de depósito do pedido de marca.
 

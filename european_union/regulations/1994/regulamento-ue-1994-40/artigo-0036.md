@@ -4,7 +4,7 @@
 
 a) Se o pedido de marca comunitária preenche as condições para que lhe seja concedida uma data de depósito nos termos do artigo 27º;
 
-b) Se o pedido de marca comunitária preenche as condições previstas no regulamento de execução;
+b) Se o pedido de marca comunitária preenche as condições previstas no presente regulamento e no regulamento de execução.
 
 c) Se as taxas de classificação, quando aplicáveis, foram foram pagas no prazo estipulado.
 

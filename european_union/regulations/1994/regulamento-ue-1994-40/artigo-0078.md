@@ -4,11 +4,11 @@
 
 2. O requerimento deve ser apresentado por escrito num prazo de dois meses a contar da cessação do impedimento. O acto não cumprido deve sê-lo nesse mesmo prazo. O requerimento só é admissível no prazo de um ano a contar do termo do prazo não observado. Em caso de não apresentação do pedido de renovação do registo ou de falta de pagamento das taxas de renovação, o prazo suplementar de seis meses previsto no terceiro período do nº 3 do artigo 47º será deduzido de um período de um ano.
 
-3. O requerimento deve ser fundamentado e indicar os factos e as justificações invocadas em seu apoio, só sendo considerado apresentado após pagamento da taxa de restitutio in integrum.
+3. O requerimento deve ser fundamentado e indicar os factos e as justificações invocadas em seu apoio, só sendo considerado apresentado após pagamento da taxa de *restitutio in integrum*.
 
 4. A instância competente para deliberar sobre o acto não cumprido decidirá do requerimento.
 
-5. O disposto no presente artigo não é aplicável aos prazos previstos no nº 2 do presente artigo, no nº 1 do artigo 29º e no nº 1 do artigo 42º
+5. O disposto no presente artigo não é aplicável aos prazos previstos no n.º 2 do presente artigo, nos n.^os^ 1 e 3 do artigo 42.º e no artigo 78.ºA
 
 6. Quando o requerente ou o titular de uma marca comunitária for reinvestido nos seus direitos, não poderá invocá-los contra um terceiro que, de boa fé, tenha comercializado produtos ou prestado serviços sob um sinal idêntico ou semelhante à marca comunitária durante o período compreendido entre a perda do direito sobre o pedido ou sobre a marca comunitária e a publicação da menção da reinstituição desse direito.
 

@@ -1,5 +1,5 @@
-###### Artigo 40º — Publicação do pedido
+###### Artigo 40.º — Publicação do pedido
 
-1. Se as condições a satisfazer pelo pedido de marca comunitária se encontrarem preenchidas, e se tiver expirado o prazo referido no nº 6 do artigo 39º, o pedido será publicado, desde que não seja recusado nos termos dos artigos 37º e 38º
+1. Se as condições a satisfazer pelo pedido de marca comunitária se encontrarem preenchidas e o prazo referido no n.º 7 do artigo 39.º tiver expirado, o pedido será publicado, desde que não tenha sido recusado nos termos do artigo 38.º
 
-2. Se o pedido for recusado nos termos dos artigos 37º e 38º, após publicação, a decisão de recusa será publicada quando for definitiva.
+2. Se, após a publicação, o pedido for recusado nos termos do artigo 38.º, a decisão de recusa será publicada quando for definitiva.

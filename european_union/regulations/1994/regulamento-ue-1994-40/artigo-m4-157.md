@@ -1,18 +1,12 @@
-## TÍTULO XIII DISPOSIÇÕES FINAIS — Artigo 140º
-
-Disposições comunitárias de execução
+###### Artigo [►M4](http://publications.europa.eu/resource/celex/32003R1992) 157.º ◄ — Disposições comunitárias de execução
 
 1. As regras de execução do presente regulamento são fixadas por um regulamento de execução.
 
 2. Para além das taxas previstas nos artigos anteriores, serão cobradas taxas, segundo as regras de execuão fixadas no regulamento de execução, nos casos a seguir enumerados:
 
-1. Modificação da representação de uma marca comunitária;
-
 2. Pagamento tardio da taxa de registo;
 
 3. Emissão de uma cópia do certificado de registo;
-
-4. Registo da transmissão de uma marca comunitária;
 
 5. Registo de uma licença ou de outro direito sobre uma marca comunitária;
 
@@ -34,4 +28,4 @@ Disposições comunitárias de execução
 
 14. Verificação da fixação das custas a pagar.
 
-3. O regulamento de execução e o regulamento processual das câmaras de recurso serão adoptados segundo o procedimento previsto no artigo 141º
+3. O regulamento de execução e o regulamento processual das câmaras de recurso serão adoptados segundo o procedimento previsto no artigo [**►M4**](http://publications.europa.eu/resource/celex/32003R1992) 158.º **◄**

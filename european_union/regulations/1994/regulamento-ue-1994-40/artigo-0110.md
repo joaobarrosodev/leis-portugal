@@ -1,6 +1,6 @@
 ###### Artigo 110º — Condições de forma da transformação
 
-1. O serviço central da propriedade industrial a que o requerimento é transmitido decidirá sobre a sua admissibilidade.
+1. Qualquer serviço central da propriedade industrial a que o requerimento de transformação seja transmitido pode obter junto do Instituto todas as informações adicionais relativas ao requerimento susceptíveis de lhe permitir tomar uma decisão quanto à marca nacional resultante da transformação.
 
 2. O pedido ou a marca comunitária transmitidos nos termos do artigo 109º, não podem, quanto à forma, ser sujeitos pela lei nacional a condições diferentes das previstas no presente regulamento ou no regulamento de execução, nem a condições suplementares.
 

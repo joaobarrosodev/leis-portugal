@@ -16,13 +16,15 @@ ii) Marcas registadas num Estado-membro ou, no que se refere à Bélgica, ao Lux
 
 iii) Marcas que tenham sido objecto de registo internacional com efeitos num Estado-membro;
 
+iv) marcas que tenham sido objecto de registo internacional com efeitos na Comunidade;
+
 b) Os pedidos de marcas referidas na alínea a), sob reserva do respectivo registo;
 
 c) As marcas que, à data do depósito do pedido de marca comunitária ou, se aplicável, à data de prioridade invocada em apoio do pedido de marca comunitária, sejam notoriamente conhecidas num Estado-membro, na acepção do artigo 6º bis da Convenção de Paris.
 
 3. Após oposição do titular da marca, será igualmente recusado o registo de uma marca que tenha sido pedido por um agente ou por um representante do titular da marca, em seu próprio nome e sem o consentimento do titular, a menos que esse agente ou representante justifique a sua actuação.
 
-4. Após oposição do titular de uma marca não registada ou de outro sinal utilizado na vida comercial cujo alcance não seja apenas local, será recusado o pedido de registo da marca quando e na medida em que, segundo o direito do Estado-membro aplicável a esse sinal:
+4. Após oposição do titular de uma marca não registada ou de outro sinal utilizado na vida comercial cujo alcance não seja apenas local, será recusado o pedido de registo da marca quando e na medida em que, segundo a legislação comunitária ou o direito do Estado-Membro aplicável a esse sinal:
 
 a) Tenham sido adquiridos direitos sobre esse sinal antes da data de depósito do pedido de marca comunitária ou, se for caso disso, antes da data de prioridade invocada em apoio do pedido de marca comunitária;
 

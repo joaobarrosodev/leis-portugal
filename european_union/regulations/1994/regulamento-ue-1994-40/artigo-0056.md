@@ -10,4 +10,4 @@
 
 5. Se do exame do pedido de extinção ou de anulação resultar que o registo da marca deveria ter sido recusado em relação à totalidade ou parte dos produtos ou serviços para que esta foi registada, os direitos do titular da marca comunitária serão considerados extintos ou será declarada a nulidade da marca para os produtos ou serviços em causa. Caso contrário, o pedido de extinção ou de nulidade será rejeitado.
 
-6. A decisão de perda dos direitos do titular da marca comunitária ou de nulidade da marca será inscrita no registo, logo que seja definitiva.
+6. A decisão do Instituto relativa ao pedido de extinção ou de nulidade da marca será objecto de uma menção inscrita no registo, logo que seja definitiva.

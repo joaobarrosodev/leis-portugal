@@ -1,6 +1,4 @@
-## TÍTULO I DISPOSIÇÕES GERAIS — Artigo 1º
-
-Marca comunitária
+###### Artigo 1º — Marca comunitária
 
 1. São designadas «marcas comunitárias» as marcas de produtos ou serviços registadas nas condições e de acordo com as regras previstas no presente regulamento.
 

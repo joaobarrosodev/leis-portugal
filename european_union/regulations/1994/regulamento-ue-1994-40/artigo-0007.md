@@ -26,6 +26,10 @@ h) De marcas que, na falta de autorização das entidades competentes, devam ser
 
 i) De marcas que incluam emblemas, insígnias ou escudos que não os abrangidos pelo artigo 6º ter da Convenção de Paris e que apresentem um interesse público particular, a não ser que as entidades competentes tenham autorizado o respectivo registo.
 
+j) De marcas de vinhos que contenham ou consistam em indicações geográficas que identifiquem vinhos, ou de marcas de bebidas espirituosas que contenham ou consistam em indicações geográficas que identifiquem bebidas espirituosas, em relação a vinhos ou bebidas espirituosas que não tenham essa origem;
+
+k) De marcas que contenham ou que sejam compostas por uma denominação de origem ou por uma indicação geográfica registada nos termos do Regulamento (CEE) n.º 2081/92, quando corresponderem a uma das situações referidas no artigo 13.º do referido regulamento e disserem respeito ao mesmo tipo de produtos, desde que o pedido de registo da marca seja apresentado posteriormente à data de depósito do pedido de registo da denominação de origem ou da indicação geográfica na Comissão.
+
 2. O nº 1 é aplicável mesmo que os motivos de recusa apenas existam numa parte da Comunidade.
 
 3. As alíneas b), c) e d) do nº 1 não são aplicáveis se, na sequência da utilização da marca, esta tiver adquirido um carácter distintivo para os produtos ou serviços para os quais foi pedido o registo.

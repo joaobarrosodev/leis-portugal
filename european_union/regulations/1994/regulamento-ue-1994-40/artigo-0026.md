@@ -12,4 +12,4 @@ d) A reprodução da marca;
 
 2. O pedido de marca comunitária dá lugar ao pagamento de uma taxa de depósito e, eventualmente, de uma ou mais taxas de classificação.
 
-3. O pedido de marca comunitária deve preencher as condições previstas no regulamento de execução referido no artigo 140º
+3. O pedido de marca comunitária deve preencher as condições previstas no regulamento de execução referido no artigo [**►M4**](http://publications.europa.eu/resource/celex/32003R1992) 157.º **◄**

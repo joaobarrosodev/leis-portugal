@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-01-14 | Regulamento (CE) nº 40/94 do Conselho, de 20 de Dezembro de 1993 |
+| 2004-12-27 | REGULAMENTO (CE) N o 3288/94 e mais 5 atos |

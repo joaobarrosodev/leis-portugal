@@ -1,0 +1,5 @@
+###### Artigo 147.º — Publicação
+
+1. O Instituto publicará a data de registo de uma marca que designe a Comunidade Europeia nos termos do n.º 4 do artigo 3.º do Protocolo de Madrid, ou a data da extensão posterior à Comunidade Europeia nos termos do n.º 2 do artigo 3.º *ter* desse mesmo protocolo, a língua de depósito do pedido internacional e a segunda língua indicada pelo depositante, bem como o número do registo internacional e a data de publicação desse registo no boletim editado pela secretaria internacional, uma reprodução da marca e os números das classes de bens ou serviços a proteger.
+
+2. Se não tiver sido notificada qualquer recusa de protecção de um registo internacional que designe a Comunidade Europeia nos termos dos n.^os^ 1 e 2 do artigo 5.º do Protocolo de Madrid, ou, em caso de recusa, se esta tiver sido retirada, o Instituto publicará esse facto juntamente com o número do registo internacional e, se for caso disso, a data de publicação desse registo no boletim editado pela secretaria internacional.

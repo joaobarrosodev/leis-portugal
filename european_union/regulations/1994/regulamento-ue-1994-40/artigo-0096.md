@@ -8,7 +8,7 @@
 
 4. O tribunal de marcas comunitárias em que tenha sido apresentado um pedido reconvencional de extinção ou de nulidade de uma marca comunitária comunicará ao instituto a data em que esse pedido reconvencional foi apresentado. O instituto inscreverá esse facto no Registo de Marcas Comunitárias.
 
-5. São aplicáveis as disposições dos nºs 3, 4, 5 e 6 do artigo 56º
+5. É aplicável o disposto nos n.^os^ 2 a 5 do artigo 56.º
 
 6. Sempre que um tribunal de marcas comunitárias tenha proferido uma decisão transitada em julgado sobre um pedido reconvencional de extinção ou de nulidade de uma marca comunitária, será enviada ao instituto uma cópia da sua decisão. Qualquer parte pode pedir informações quanto a esse envio. O instituto inscreverá no Registo de Marcas Comunitárias a menção da decisão, nas condições previstas no regulamento de execução.
 

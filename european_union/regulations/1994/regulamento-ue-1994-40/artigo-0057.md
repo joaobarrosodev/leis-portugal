@@ -1,6 +1,4 @@
-## TÍTULO VII PROCESSO DE RECURSO — Artigo 57º
-
-Decisões susceptíveis de recurso
+###### Artigo 57º — Decisões susceptíveis de recurso
 
 1. As decisões dos examinadores das divisões de oposição, da Divisão Jurídica e de Administração de Marcas e das divisões de anulação são susceptíveis de recurso. O recurso tem efeito suspensivo.
 
