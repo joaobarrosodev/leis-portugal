@@ -49,3 +49,13 @@
 [Artigo 23.º — Fogos construídos no âmbito de CDHs](artigo-0023.md)
 
 [Artigo 24.º — Legislação a revogar](artigo-0024.md)
+
+[Assinatura](assinatura.md)
+
+[Tabela I — (a que se refere o artigo 4.º, n.º 1)](tabela-i/anexo.md)
+
+[Tabela II — (a que se refere o artigo 8.º, n.º 3, alínea b, do número 2)](tabela-ii/anexo.md)
+
+[Tabela III — (a que se refere o artigo 8.º, n.º 3, alínea b)](tabela-iii/anexo.md)
+
+[Modelos de declarações — (a que se refere o n.º 5 do artigo 8.º)](modelos-de-declaracoes/anexo.md)
