@@ -5,3 +5,7 @@
 2 - O processo de emissão dos certificados de admissibilidade e dos cartões de identificação será accionado directamente pela CRC através dos meios informáticos adequados.
 
 3 - Accionado o competente mecanismo do Registo Nacional de Pessoas Colectivas, será emitido pela CRC um cartão de identificação provisório, contendo a especificação prevista no n.º 1.
+
+4 - As sociedades licenciadas para operar no âmbito institucional da zona franca da Madeira gozam da faculdade de uso de palavras ou de parte de palavras estrangeiras ou de feição estrangeira na composição das suas firmas ou denominações.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 225/95 - Diário da República n.º 208/1995, Série I-A de 1995-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1995-551196), em vigor a partir de 1995-09-13
