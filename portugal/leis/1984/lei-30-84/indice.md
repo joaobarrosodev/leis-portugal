@@ -16,13 +16,11 @@
 
 [Artigo 6.º — (Exclusividade)](artigo-0006.md)
 
-[Artigo 13.º — (Orgânica)](artigo-0007.md)
-
 ### Capítulo II — Fiscalização
 
 [Artigo 7.º — (Conselho de Fiscalização)](artigo-0008.md)
 
-[Artigo 8.º — (Competência)](artigo-0009.md)
+[Artigo 8.º — Competência](artigo-0009.md)
 
 [Artigo 9.º — (Posse e renúncia)](artigo-0010.md)
 
@@ -36,11 +34,13 @@
 
 #### Secção I — Estrutura, natureza e dependência
 
+[Artigo 13.º — (Orgânica)](artigo-0007.md)
+
 [Artigo 14.º — (Natureza)](artigo-0014.md)
 
 [Artigo 15.º — (Dependência orgânica)](artigo-0015.md)
 
-[Artigo 16.º — (Autonomia administrativa)](artigo-0016.md)
+[Artigo 16.º — Autonomia administrativa e financeira](artigo-0016.md)
 
 #### Secção II — Competência do Primeiro-Ministro
 
@@ -50,13 +50,13 @@
 
 [Artigo 18.º — (Conselho Superior de Informações)](artigo-0018.md)
 
-[Artigo 19.º — (Serviço de Informações Estratégicas de Defesa)](artigo-0019.md)
+[Artigo 19.º — Serviço de Informações Estratégicas de Defesa e Militares](artigo-0019.md)
 
-[Artigo 20.º — (Serviço de Informações Militares)](artigo-0020.md)
+[Artigo 20.º — Serviço de Informações de Segurança](artigo-0020.md)
 
-[Artigo 21.º — (Serviço de Informações de Segurança)](artigo-0021.md)
+[Artigo 21.º — Comissão Técnica](artigo-0021.md)
 
-[Artigo 22.º — (Comissão Técnica)](artigo-0022.md)
+[Artigo 22.º — Secretário-geral da Comissão Técnica](artigo-0022.md)
 
 ### Capítulo IV — Uso da informática
 
@@ -80,6 +80,12 @@
 
 [Artigo 31.º — (Incapacidades)](artigo-0031.md)
 
-[Artigo 32.º — (Reestruturação)](artigo-0032.md)
+### Capítulo VI — Disposições finais e transitórias
 
-[Artigo 33.º — (Regulamentação)](artigo-0033.md)
+> Revogado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26
+
+[Artigo 32.º — Segredo de Estado](artigo-0032.md)
+
+[Artigo 33.º — Prestação de depoimento ou de declarações](artigo-0033.md)
+
+[Assinatura](assinatura.md)
