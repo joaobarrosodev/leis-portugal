@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-01-13 | Resolução do Conselho de Ministros n.º 3-B/96 |
+| 1996-07-20 | Resolução do Conselho de Ministros n.º 108-A/96 |
