@@ -4,9 +4,13 @@ Determino o seguinte:
 
 1 - O montante da ajuda à criação de serviços de gestão é fixado, nos termos dos n.os 1 e 2 do artigo 38.º do [Decreto-Lei n.º 81/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-1991-487700), de 19 de Fevereiro, em:
 
-a) 36000 ECU, quando o técnico a contratar possua a qualificação prevista no n.º 9;
+a) 42550 ECU, quando o técnico a contratar possua a qualificação prevista no n.º 9;
 
-b) 27000 ECU, nos casos referidos no n.º 11.
+> Alterado pelo/a [Despacho Normativo n.º 247/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/247-1994-264749), publicado em 1994-04-18.
+
+b) 31910 ECU, nos casos referidos no n.º 11.
+
+> Alterado pelo/a [Despacho Normativo n.º 247/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/247-1994-264749), publicado em 1994-04-18.
 
 2 - Quando, nos termos do n.º 3 do artigo 37.º do [Decreto-Lei n.º 81/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-1991-487700), de 19 de Fevereiro, as associações requeiram o alargamento da ajuda, o acréscimo de subsídio a pagar nesse ano é calculado da seguinte forma:
 
