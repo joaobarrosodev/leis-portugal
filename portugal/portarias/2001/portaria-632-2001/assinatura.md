@@ -1,0 +1,1 @@
+A Ministra do Planeamento, Elisa Maria da Costa Guimarães Ferreira, em 1 de Junho de 2001. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, em 6 de Junho de 2001.
