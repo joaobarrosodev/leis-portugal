@@ -1,13 +1,17 @@
-###### Artigo 2.º — Taxas gerais de imposto
+###### Artigo 2.º — Taxas
 
 1 - É a seguinte a tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68.º do CIRS:
 
 (ver tabela no documento original)
 
-2 - O quantitativo do rendimento colectável, quando superior a (euro) 4100,12, é dividido em duas partes: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra, igual ao excedente, à qual se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento colectável, quando superior a (euro) 4266, é dividido em duas partes: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra, igual ao excedente, à qual se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
 
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 30-A/2003/M - Diário da República n.º 301/2003, 8º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/30-a-2003-673601), em vigor a partir de 2004-01-01
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 1-A/2003/M - Diário da República n.º 2/2003, 1º Suplemento, Série I-A de 2003-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-a-2003-394489), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 29-A/2001/M - Diário da República n.º 293/2001, 1º Suplemento, Série I-A de 2001-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-a-2001-478047), em vigor a partir de 2002-01-01
