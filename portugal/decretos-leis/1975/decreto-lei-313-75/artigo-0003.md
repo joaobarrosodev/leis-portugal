@@ -7,3 +7,7 @@ a) Cursos previstos nos n.os 1 e 2 do artigo 2.º do Decreto-Lei n.º 38231, de 
 b) Cursos equivalentes previstos no artigo 222.º do citado decreto-lei;
 
 c) Curso de contabilista referido no n.º 1 da alínea c) do artigo 41.º do Decreto n.º 42632, de 4 de Novembro de 1959.
+
+d) Curso de contabilista a que se refere o Decreto n.º 20328, de 21 de Setembro de 1931, quando ministrado no Instituto Profissional dos Pupilos dos Exércitos de Terra e Mar.
+
+> Alterado pelo/a [Decreto-Lei n.º 340/79 - Diário da República n.º 196/1979, Série I de 1979-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1979-378679), em vigor a partir de 1979-08-30
