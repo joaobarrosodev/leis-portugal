@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Zona de aplicação](artigo-0002.md)
 
-[Artigo 3.º — Classificação de pesca](artigo-0003.md)
+[Artigo 3.º — Classificação da pesca](artigo-0003.md)
 
 ### Capítulo II — Pesca comercial
 

@@ -23,3 +23,5 @@ Assinada em 3 de Julho de 1990.
 Pelo Ministro da Agricultura, Pescas e Alimentação, Jorge Manuel de Oliveira Godinho, Secretário de Estado das Pescas.
 
 Regulamento da Pesca no Rio Douro
+
+> Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), produz efeitos a partir de 1990-09-17

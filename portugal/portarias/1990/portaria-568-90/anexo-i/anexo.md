@@ -24,7 +24,7 @@ Malhagem mínima do pano central (miúdo) - 100 mm.
 
 3 - Bicheiro
 
-Descrição: gancho, sem farpa na extremidade, datado de um cabo.
+Descrição: gancho, sem farpa na extremidade, dotado de um cabo.
 
 4 - Camaroeiro
 
@@ -149,3 +149,5 @@ Comprimento máximo da rede - 140 m;
 Altura máxima da rede - 2 m;
 
 Malhagem mínima do pano central (miúdo) - 100 mm.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), produz efeitos a partir de 1990-09-17
