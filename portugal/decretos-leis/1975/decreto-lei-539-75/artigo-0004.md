@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Encargos)
+###### Artigo 4.º — (Encargos)
 
 1. O Estado assumirá os encargos resultantes da execução do disposto neste diploma que excedam o montante das rendas que eram pagas pelas famílias desalojadas nas casas a demolir, importâncias estas que continuarão a ser da responsabilidade das mesmas.
 

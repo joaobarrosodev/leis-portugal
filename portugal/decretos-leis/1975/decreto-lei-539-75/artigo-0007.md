@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Entrada em vigor)
+###### Artigo 7.º — (Entrada em vigor)
 
 Este diploma entra em vigor imediatamente.
 

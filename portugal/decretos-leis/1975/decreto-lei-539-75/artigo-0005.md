@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Condições de utilização)
+###### Artigo 5.º — (Condições de utilização)
 
 1. As habitações alugadas nos termos dos artigos anteriores destinam-se à utilização exclusiva das famílias desalojadas.
 
