@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Regime sancionatório](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Prescrições para os planos portuários de recepção e gestão dos resíduos](anexo-i/anexo.md)
 
 ## Anexo II — (ver modelo no documento original)
