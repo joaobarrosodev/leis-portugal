@@ -1,0 +1,39 @@
+## ANEXO 14.º — (referente ao capítulo IV)
+
+Ficha de informações n.º ... relativa à homologação CE como componente de fontes luminosas a utilizar em luzes homologadas
+
+(Directiva n.º [76/761/CEE](http://data.europa.eu/eli/dir/1976/761/oj?locale=pt), com a última redacção que lhe foi dada pela Directiva n.º .../.../CE)
+
+As seguintes informações, se aplicáveis, devem ser fornecidas em triplicado e incluir um índice. Se houver desenhos, devem ser fornecidos à escala adequada e com pormenor suficiente, em formato A4 ou dobrados nesse formato. Se houver fotografias, estas devem ter o pormenor suficiente.
+
+No caso de os sistemas, componentes ou unidades técnicas possuírem controlos electrónicos, fornecer as informações relevantes relacionadas com o desempenho.
+
+0 - Generalidades:
+
+0.1 - Marca (firma do fabricante): ...
+
+0.2 - Tipo: ...
+
+0.5 - Nome e morada do fabricante: ...
+
+0.7 - No caso de componentes e unidades técnicas, localização e método de fixação da marca de homologação CE: ...
+
+0.8 - Morada(s) da(s) linha(s) de montagem: ...
+
+1 - Descrição do dispositivo:
+
+1.1 - Categoria do dispositivo: ...
+
+1.2 - Cor da luz emitida: ...
+
+1.3 - Tensão nominal: ...
+
+1.4 - Potência nominal: ...
+
+1.5 - Breve descrição técnica: ...
+
+1.6 - Desenho(s) com pormenor suficiente que permita(m) a identificação do tipo: ...
+
+1.7 - No caso de fontes luminosas de descarga num gás, identificação do balastro: ...
+
+Data, ficheiro.

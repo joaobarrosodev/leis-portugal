@@ -1,0 +1,5 @@
+###### Artigo 65.º — Marca de homologação CE
+
+1 - Para cada tipo de luz de nevoeiro da retaguarda, de luzes indicadoras de mudança de direcção, de luzes de estacionamento, de faróis com função de máximos e ou médios e fontes luminosas, de luzes de nevoeiro da frente, dos dispositivos de iluminação da chapa de matrícula da retaguarda, de luzes delimitadoras de presença da frente, da retaguarda e de travagem, de luzes de marcha atrás e dos reflectores que homologarem de acordo com o artigo 64.º do presente Regulamento, os Estados membros devem atribuir ao fabricante uma marca de homologação CE enquanto componente conforme com o modelo indicado nos anexos 3.º, 7.º, 11.º, 17.º, 29.º, 33.º, 37.º, 43.º e 47.º do presente Regulamento.
+
+2 - Os Estados membros devem tomar todas as disposições necessárias para impedir a utilização de marcas que possam criar confusões entre os dispositivos de iluminação e sinalização luminosa, cujo tipo tenha sido homologado por força do artigo 1.º e outros dispositivos.

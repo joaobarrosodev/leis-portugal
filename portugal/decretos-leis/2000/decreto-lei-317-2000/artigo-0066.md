@@ -1,0 +1,3 @@
+###### Artigo 66.º — Conformidade com o tipo homologado
+
+A Direcção-Geral de Viação não pode proibir a colocação no mercado de luzes de nevoeiro da retaguarda, de luzes indicadoras de mudança de direcção, de luzes de estacionamento, de faróis com função de máximos e ou médios e fontes luminosas, de luzes de nevoeiro da frente, dos dispositivos de iluminação da chapa de matrícula da retaguarda, de luzes delimitadoras de presença da frente, da retaguarda e de travagem, de luzes de marcha atrás e de reflectores por motivos relacionados com a sua construção ou o seu funcionamento, se estas apresentarem a marca de homologação CE.
