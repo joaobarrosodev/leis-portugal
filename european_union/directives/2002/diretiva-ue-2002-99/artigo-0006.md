@@ -1,0 +1,11 @@
+###### Artigo 6.º — Controlos veterinários oficiais
+
+1. Na pendência da aprovação dos regulamentos do Parlamento Europeu e do Conselho que estabelecem regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal e regras sobre os controlos aplicáveis aos alimentos destinados à alimentação humana e do gado, os Estados-Membros providenciam para que as respectivas autoridades competentes efectuem controlos sanitários oficiais com vista a garantir o cumprimento da presente directiva, das suas regras de execução e de eventuais medidas de salvaguarda aplicáveis a produtos de origem animal. Regra geral, as inspecções devem ser efectuadas sem aviso prévio e os controlos devem ser realizados de acordo com o disposto na Directiva 89/662/CEE.
+
+2. Na pendência da aprovação dos regulamentos do Parlamento Europeu e do Conselho que estabelecem regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal e regras sobre os controlos aplicáveis aos alimentos destinados à alimentação humana e do gado, sempre que forem constatadas infracções às regras sanitárias, os Estados-Membros tomam as medidas necessárias para pôr cobro a essas situações, de acordo com o disposto na Directiva 89/662/CEE.
+
+3. Na medida do necessário à aplicação uniforme da presente directiva e em cooperação com as autoridades competentes dos Estados-Membros, os peritos da Comissão podem efectuar controlos no local, incluindo auditorias. Os Estados-Membros em cujo território sejam efectuados controlos devem prestar toda a assistência necessária aos peritos para o desempenho das suas funções. A Comissão deve informar a autoridade competente dos resultados dos controlos efectuados.
+
+Se, durante uma auditoria ou inspecção da Comissão, for identificado um risco grave em termos de saúde animal, o Estado-Membro em questão deve tomar imediatamente todas as medidas necessárias para salvaguardar a saúde animal. Se não forem tomadas medidas, ou caso sejam consideradas insuficientes, a Comissão, nos termos do n.o 2 do artigo 12.o, tomará as medidas necessárias para salvaguardar a saúde animal e informará desse facto os Estados-Membros.
+
+4. As regras de execução do presente artigo, nomeadamente as que se destinam a regulamentar o regime de colaboração com as autoridades nacionais, serão aprovadas nos termos do n.o 2 do artigo 12.o
