@@ -4,7 +4,7 @@
 
 a) O tabaco manufacturado objecto de expedição para outro Estado membro da Comunidade ou de exportação;
 
-b) O tabaco manufacturando fornecido como provisões de bordo, nos termos e limites fixados no presente artigo;
+b) O tabaco manufacturado fornecido como provisões de bordo, nos termos e limites fixados no presente artigo;
 
 c) O tabaco manufacturado destinado à venda nas lojas francas, nos termos da legislação especial aplicável;
 
@@ -37,3 +37,5 @@ d) Que o tabaco fornecido seja conservado em compartimento selado pela autoridad
 4 - A violação das condições fixadas no n.º 2 determina a liquidação do imposto à entidade requisitante e a suspensão dos fornecimentos aos infractores entre três meses e dois anos, aplicável pelo Ministro das Finanças, sem prejuízo de outras sanções previstas na lei.
 
 5 - Considera-se que a detenção de tabaco visa fins comerciais quando se mostre verificado o condicionalismo previsto nos n.os 2 e 3 do artigo 8.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 233/93 - Diário da República n.º 280/1993, 3º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/233-1993-428840), em vigor a partir de 1993-11-30

@@ -4,7 +4,7 @@ de 25 de Setembro
 
 O presente diploma estabelece o novo regime fiscal dos tabacos manufacturados, transpondo para a ordem jurídica interna as Directivas do Conselho n.os <a href="eurlex.asp?ano=1992&id=392L0078" title="Link para Directiva da Comunidade Europeia">92/78/CEE</a>, <a href="eurlex.asp?ano=1992&id=392L0079" title="Link para Directiva da Comunidade Europeia">92/79/CEE</a> e <a href="eurlex.asp?ano=1992&id=392L0080" title="Link para Directiva da Comunidade Europeia">92/80/CEE</a>, de 19 de Outubro, as quais procederam à harmonização fiscal comunitária da estrutura e das taxas do imposto de consumo sobre os tabacos manufacturados.
 
-Por outro lado, transfere-se para a Direcção-Geral das Alfândegas (DGAIEC) a competência da administração integral do imposto de consumo sobre os tabacos manufacturados, actualmente cometida à Inspecção-Geral de Finanças (IGF), com as necessárias adaptações na organização destes serviços.
+Por outro lado, transfere-se para a Direcção-Geral das Alfândegas (DGA) a competência da administração integral do imposto de consumo sobre os tabacos manufacturados, actualmente cometida à Inspecção-Geral de Finanças (IGF), com as necessárias adaptações na organização destes serviços.
 
 As especificidades das Regiões Autónomas dos Açores e da Madeira, devidas ao fenómeno da ultraperifericidade, foram salvaguardadas ao consagrar-se uma fiscalidade mais reduzida para os cigarros, relativamente à praticada no continente.
 

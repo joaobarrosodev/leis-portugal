@@ -191,3 +191,5 @@
 [Artigo 67.º — Revogação do direito anterior](artigo-0067.md)
 
 [Artigo 68.º — Entrada em vigor](artigo-0068.md)
+
+[Assinatura](assinatura.md)
