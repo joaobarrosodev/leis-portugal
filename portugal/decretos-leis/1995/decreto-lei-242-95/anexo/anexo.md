@@ -1,23 +1,17 @@
-## ANEXO — Normas Eurocontrol referidas no artigo 3.º
+## ANEXO — Lista dos domínios a que são aplicáveis as normas Eurocontrol referidas no artigo 3.º
 
-Sistemas de comunicação
+a) Comunicações.
 
-ADEXP (formato de mensagem ATS).
+b) Navegação.
 
-OLDI (intercâmbio de dados).
+c) Vigilância.
 
-ASTERIX (formato de mensagem radar).
+d) Sistemas de tratamento de dados.
 
-Intercâmbio de dados de voo-interface (parte I).
+e) Procedimentos para a gestão do espaço aéreo e para a gestão do tráfego aéreo.
 
-Sistemas de navegação
+f) Regras de trabalho e requisitos operacionais para a gestão do tráfego aéreo.
 
-RNAV.
+g) Recursos humanos.
 
-Rastreio de infra-estruturas de navegação (WGS-84).
-
-Sistemas de vigilância
-
-Vigilância radar.
-
-Avaliação de sensores radar.
+> Alterado pelo/a [Decreto-Lei n.º 32/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-1998-232134), publicado em 1998-02-13.
