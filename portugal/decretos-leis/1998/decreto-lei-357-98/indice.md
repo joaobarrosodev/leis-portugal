@@ -4,13 +4,13 @@
 
 ### CAPÍTULO I — Direcções de finanças de Lisboa e Porto
 
-[Artigo 1.º — Direcções de finanças de Lisboa: divisão geográfica e denominação](artigo-0001.md)
+[Artigo 1.º — Direcção de Finanças de Lisboa](artigo-0001.md)
 
 [Artigo 2.º — Competências](artigo-0002.md)
 
 [Artigo 3.º — Delegação de competências](artigo-0003.md)
 
-[Artigo 4.º — Estrutura orgânica das direcções de finanças de Lisboa e Porto](artigo-0004.md)
+[Artigo 4.º — Estrutura orgânica](artigo-0004.md)
 
 [Artigo 5.º — Serviços operativos](artigo-0005.md)
 

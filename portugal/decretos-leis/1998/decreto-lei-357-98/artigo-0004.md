@@ -1,6 +1,6 @@
-###### Artigo 4.º — Estrutura orgânica das direcções de finanças de Lisboa e Porto
+###### Artigo 4.º — Estrutura orgânica
 
-1 - A 1.ª e a 2.ª Direcções de Finanças de Lisboa e a Direcção de Finanças do Porto dispõem de serviços operativos e de serviços de apoio técnico e administrativo.
+1 - A Direcção de Finanças de Lisboa e a Direcção de Finanças do Porto dispõem de serviços operativos e de serviços de apoio técnico e administrativo.
 
 2 - Os serviços operativos distribuem-se pelas seguintes áreas funcionais:
 
@@ -15,3 +15,5 @@ c) Inspecção tributária.
 a) Apoio técnico;
 
 b) Apoio administrativo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 262/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153), publicado em 2002-11-25.
