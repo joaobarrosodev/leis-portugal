@@ -18,7 +18,9 @@ N.º 55, secção J, com a área de 11,8250 ha;
 
 N.º 23, secção J2, com a área de 8,3250 ha,
 
-que se encontram no interior da zona concessionada, requereu a mesma, ao abrigo do disposto no artigo 28.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134), de 27 de Agosto, a agregação daqueles prédios à zona de caça associativa, por impossibilidade de dar cumprimento ao determinado no artigo 21.º da mesma lei.
+que se encontram no interior da zona concessionada, requereu a mesma, ao abrigo do disposto no artigo 28.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134), de 27 de Agosto, a agregação daqueles prédios à zona de caça turística, por impossibilidade de dar cumprimento ao determinado no artigo 21.º da mesma lei.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-528459), publicado em 1990-06-30.
 
 Verificando-se que os prédios rústicos em causa estão nas condições definidas nos n.os 1 e 2 do artigo 28.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134) de 27 de Agosto:
 
@@ -28,7 +30,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 2.º É rectificada a área desta concessão, que passa a ser de 3432,6350 ha.
 
-3.º Esta área, até 31 de Maio de 2001, é concessionada à TECNOCAÇA, Criação e Gestão dos Recursos Cinegéticos, Lda.
+3.º Esta área, 29 de Setembro de 1996, é concessionada à TECNOCAÇA, Criação e Gestão dos Recursos Cinegéticos, Lda.
+
+> Alterado pelo/a [Portaria n.º 588/99](https://diariodarepublica.pt/dr/detalhe/portaria/588-1999-344946), publicado em 1999-08-02.
 
 4.º A planta anexa à [Portaria n.º 855/89](https://diariodarepublica.pt/dr/detalhe/portaria/855-1989-548450), de 29 de Setembro, é substituída pela planta anexa a este diploma.
 
