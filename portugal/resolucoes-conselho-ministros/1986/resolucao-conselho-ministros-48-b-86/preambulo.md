@@ -26,7 +26,7 @@ A elevada qualificação dos técnicos que hão-de levar a cabo as orientações
 
 Naturalmente que a adesão de Portugal à CEE implica a adopção de um conjunto de regras e procedimentos que terão de ser introduzidos no sistema de acordo com a prática comunitária.
 
-2 - São, desde já, nomeados por urgente conveniência de serviço, nos termos do n.º 2 do artigo 3.º do Decreto-Lei n.º 146-C/80, de 22 de Maio, os seguintes elementos:
+2 - São, desde já, nomeados, por urgente conveniência de serviço, nos termos do n.º 2 do artigo 3.º do Decreto-Lei n.º 146-C/80, de 22 de Maio, os seguintes elementos:
 
 Doutor Manuel José Vilares, que presidirá;
 
@@ -53,3 +53,5 @@ b) Até final de Fevereiro do mesmo ano, o Governo deverá analisar o conteúdo 
 9 - O apoio técnico e administrativo necessário ao funcionamento da Comissão será assegurado pelo Instituto Nacional de Estatística, sem prejuízo da faculdade de requisição de pessoal de outros organismos da Administração ou de empresas públicas.
 
 10 - Os encargos decorrentes da execução da presente resolução serão suportados por verbas inscritas no orçamento do Instituto Nacional de Estatística.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 220/1986, 1º Suplemento, Série I de 1986-09-24](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-683991), em vigor a partir de 1986-09-24

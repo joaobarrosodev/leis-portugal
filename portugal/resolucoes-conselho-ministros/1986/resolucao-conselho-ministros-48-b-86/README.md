@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-06-25 | Resolução do Conselho de Ministros n.º 48-B/86 |
+| 1986-09-24 | Declaração |
