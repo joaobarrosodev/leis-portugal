@@ -2,26 +2,18 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1](artigo-0001.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 2](artigo-0002.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 3](artigo-0003.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 4](artigo-0004.md)
+[Artigo 6.º](artigo-0006.md)
 
-[artigo 3: — -a disposição sob a forma de dois travessões,](artigo-0003-2.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 5](artigo-0005.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 6](artigo-0006.md)
+[Artigo 9.º](artigo-0009.md)
 
-[artigo 3: — -a disposição sob a forma de dois travessões,](artigo-0003-3.md)
-
-[Artigo 7](artigo-0007.md)
-
-[Artigo 8](artigo-0008.md)
-
-[Artigo 9](artigo-0009.md)
-
-[Artigo 10](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)

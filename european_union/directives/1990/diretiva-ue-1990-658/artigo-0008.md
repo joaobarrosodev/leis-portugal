@@ -1,3 +1,3 @@
-###### Artigo 8
+###### Artigo 8.º
 
-É revogado o artigo 6 da Directiva 85/384/CEE.
+É revogado o artigo 6.o da Directiva 85/384/CEE.

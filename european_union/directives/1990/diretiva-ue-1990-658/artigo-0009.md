@@ -1,4 +1,4 @@
-###### Artigo 9
+###### Artigo 9.º
 
 Os Estados-membros tomarão as medidas necessárias para darem cumprimento à presente directiva, o mais tardar até 1 de Julho de 1991. Desse facto informarão imediatamente a Comissão.
 
