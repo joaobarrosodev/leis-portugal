@@ -1,6 +1,6 @@
 ###### Artigo 3.º — (Funcionamento)
 
-1 - O conselho administrativo reunir-se-á, ordinariamente, 2 vezes por mês e, extraordinariamente, quando o seu presidente o julgar necessário.
+1 - O conselho administrativo reunir-se-á ordinariamente de 2 em 2 meses e extraordinariamente quando o seu presidente o julgar necessário.
 
 2 - As deliberações são tomadas por maioria de votos dos membros presentes, tendo o presidente voto de qualidade.
 
@@ -9,3 +9,7 @@
 4 - As reuniões serão secretariadas pelo director de serviços de gestão económica e financeira do Gabinete de Gestão Financeira.
 
 5 - O conselho administrativo elaborará o seu regulamento interno.
+
+6 - O apoio técnico e administrativo do conselho será assegurado pela Secretaria-Geral do Ministério da Justiça ou pelo Gabinete de Gestão Financeira, conforme for proposto pelo conselho e aprovado pelo Ministro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-02

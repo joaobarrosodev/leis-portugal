@@ -2,12 +2,12 @@
 
 Compete ao conselho administrativo:
 
-a) Deliberar sobre tudo que interesse à administração dos cofres e não seja, por lei ou determinação superior, excluído da sua competência;
+a) Dar parecer sobre a política geral de actuação do Gabinete de Gestão Financeira do Ministério da Justiça definida pelo Ministro e fiscalizar a mesma actuação;
 
-b) Submeter a despacho do Ministro da Justiça, com a sua informação, os assuntos que careçam de resolução superior;
+b) Pronunciar-se sobre os orçamentos e contas de gerência elaborados pelo Gabinete de Gestão Financeira, submetendo-os à aprovação do Ministro da Justiça;
 
-e) Expedir as instruções convenientes à boa execução dos serviços dos cofres por todas as entidades a quem cabe a arrecadação das suas receitas e a satisfação dos respectivos encargos;
+c) Apreciar e dar parecer sobre o plano financeiro e sobre o relatório anual de actividades do Gabinete de Gestão Financeira;
 
-d) Autorizar, dentro dos limites previstos no Decreto-Lei n.º 211/79 e legislação complementar, as despesas do Gabinete de Gestão Financeira do Ministério da Justiça;
+d) Propor, fundamentalmente, ao Ministro da Justiça as providências que repute adequadas em matéria de gestão financeira.
 
-e) Submeter, para aprovação do Ministro da Justiça, os orçamentos e as contas de cada gerência do Cofre dos Conservadores, Notários e Funcionários de Justiça e do Cofre Geral dos Tribunais.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-02
