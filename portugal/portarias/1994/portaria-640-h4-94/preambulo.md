@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Agricultura e do Ambiente e Recursos Naturais, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia da Malcata, município do Sabugal, com uma área de 2400 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Malcata, município do Sabugal, com uma área de 1968 ha.
+
+> Alterado pelo/a [Portaria n.º 1472/95](https://diariodarepublica.pt/dr/detalhe/portaria/1472-1995-643357), publicado em 1995-12-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caça e Pesca Malcatense (registo no Instituto Florestal n.º 2.1234.92), com sede no Largo do Rossio, Malcata, Sabugal, a zona de caça associativa da Malcata (processo n.º 1547 do Instituto Florestal).
 
