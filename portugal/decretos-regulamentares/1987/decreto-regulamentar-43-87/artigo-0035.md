@@ -11,3 +11,5 @@ b) Intervalo mínimo entre os dentes de 2 cm para a pesca da amêijoa branca e d
 3 - No caso de utilização de grelha a distância entre as barras não deverá ser inferior a 2 cm.
 
 4 - A ganchorra não poderá ter qualquer dispositivo em forma de lâmina na parte inferior da armação metálica.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/90 - Diário da República n.º 210/1990, Série I de 1990-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-1990-557856), em vigor a partir de 1990-09-16

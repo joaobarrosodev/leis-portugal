@@ -2,6 +2,10 @@
 
 (ver documento original)
 
+> Nota: [Artigo 4.º, Decreto Regulamentar n.º 28/90 - Diário da República n.º 210/1990, Série I de 1990-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-1990-557856) elimina os anexos II e III ao presente diploma.
+
 > Nota: [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239634) retifica o presente anexo, nos seguintes termos: No mapa do anexo I, nas 3.ª e 4.ª colunas, onde se lê «espécies alvo» deve ler-se «espécies-alvo». No mapa do anexo I, onde se lê «Lagostim (Nephrops norvevegicus)» deve ler-se «Lagostim (Nephrops norvegicus)». No mapa do anexo I, onde se lê «Gamba (Parapeneaus longirostris)» deve ler-se «Gamba (Parapenaeus longirostris)». O mapa do anexo III deve ser substituído pelo que se junta em anexo. No mapa do anexo IV, na coluna das espécies, onde se lê «Rodavalho» deve ler-se «Rodovalho». O mapa do anexo V deve ser substituído pelo que se junta em anexo. No mapa do anexo VI, onde se lê «(a) Tamanho a determinar nos termos do artigo 48.º, n.º 10, do Decreto-Lei n.º 278/87» deve ler-se «(a) Tamanho a determinar nos termos do artigo 48.º, n.º 10, do presente decreto regulamentar
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 28/90 - Diário da República n.º 210/1990, Série I de 1990-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-1990-557856), em vigor a partir de 1990-09-16
 
 > Alterado pelo/a Anexo I do/a [Decreto Regulamentar n.º 3/89 - Diário da República n.º 24/1989, Série I de 1989-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965), em vigor a partir de 1989-02-02

@@ -1,5 +1,5 @@
 ###### Artigo 11.º — Dimensões das redes
 
-O comprimento máximo medido na cortiçada e a altura máxima da rede de cerco são determinados em função da tonelagem de arqueação bruta (TAB) de cada embarcação, conforme a seguir se estabelece:
+As dimensões das redes de cercar para bordo, bem como o processo para a sua medição, são fixadas por portaria do Ministro da Agricultura, Pescas e Alimentação.
 
-(ver documento original)
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 28/90 - Diário da República n.º 210/1990, Série I de 1990-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-1990-557856), em vigor a partir de 1990-09-16

@@ -88,7 +88,7 @@
 
 [Artigo 33.º — Definição da arte](artigo-0033.md)
 
-[Artigo 34.º — Área de pesca](artigo-0034.md)
+[Artigo 34.º — Regime do exercício da pesca com ganchorra](artigo-0034.md)
 
 [Artigo 35.º — Características e dimensões da ganchorra](artigo-0035.md)
 
@@ -114,7 +114,7 @@
 
 [Artigo 44.º — Caracterização da sinalização das artes](artigo-0044.md)
 
-[Artigo 45.º — Identificação das artes e outros instrumentos de pesca](artigo-0045.md)
+[Artigo 45.º — Identificação das artes e apetrechos de pesca](artigo-0045.md)
 
 [Artigo 46.º — Assinalamento das fases da faina da pesca](artigo-0046.md)
 
@@ -129,6 +129,8 @@
 [Artigo 50.º — Determinação do vazio da malha](artigo-0050.md)
 
 [Artigo 51.º — Operações de transformação](artigo-0051.md)
+
+[Artigo 51.º-A — Outros condicionalismos ao exercício da pesca](artigo-0051-a.md)
 
 ## Título III — Da pesca em águas interiores não oceânicas
 
