@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1926-11-22 | Decreto n.º 12704 |
+| 1927-05-23 | Decreto n.º 13657 |
