@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-08-31 | Decreto n.º 47875 |
+| 1969-01-24 | leis-portugal (ato por identificar) |
