@@ -1,3 +1,5 @@
 ###### Artigo 66.º — Incompatibilidades em geral
 
-A profissão de revisor é incompatível com qualquer outra que possa implicar a diminuição da independência, do prestígio ou da dignidade da mesma ou ofenda outros princípios de ética e deontologia profissional.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

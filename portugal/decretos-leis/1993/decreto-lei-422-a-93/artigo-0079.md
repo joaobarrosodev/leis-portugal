@@ -1,3 +1,5 @@
 ###### Artigo 79.º — Prescrições
 
-O procedimento disciplinar prescreve no prazo de três anos, mas, se as infracções também constituírem crimes, prescreve no mesmo prazo que o procedimento criminal, caso este seja superior àquele.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

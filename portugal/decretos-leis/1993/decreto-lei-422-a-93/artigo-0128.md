@@ -1,3 +1,5 @@
 ###### Artigo 128.º — Inscrição de estrangeiros
 
-Sem prejuízo do disposto no título V, é admitida a inscrição de estrangeiros que preencham os requisitos exigidos no artigo anterior desde que o Estado respectivo admita portugueses a exercerem profissão correspondente à de revisor em igualdade de condições com os seus nacionais, reconhecidas de harmonia com o legalmente estabelecido.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

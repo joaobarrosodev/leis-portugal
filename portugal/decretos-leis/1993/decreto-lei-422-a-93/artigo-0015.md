@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Continuação do desempenho dos cargos sociais
 
-Os membros dos órgãos anteriormente eleitos mantêm-se em exercício até tomarem posse os novos membros que irão suceder-lhes.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 34.º — Definição genérica de revisão legal
 
-A reisão legal de empresas ou de outras entidades consiste no exame das contas, em ordem à sua certificação legal nos termos do disposto no artigo 37.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,15 +1,5 @@
 ###### Artigo 7.º — Órgãos
 
-São órgãos da Câmara:
+(Revogado.)
 
-a) A assembleia geral;
-
-b) O conselho geral;
-
-c) O conselho directivo;
-
-d) O conselho de inscrição;
-
-e) O conselho disciplinar;
-
-f) O conselho fiscal.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

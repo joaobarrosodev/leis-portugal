@@ -1,9 +1,5 @@
 ###### Artigo 12.º — Assembleias gerais extraordinárias
 
-A assembleia geral extraordinária reunirá, por determinação do presidente:
+(Revogado.)
 
-a) Sempre que os conselhos geral, directivo, de inscrição, disciplinar ou fiscal o julguem necessário;
-
-b) Quando o requeira um décimo dos revisores no pleno gozo dos seus direitos;
-
-c) Sempre que se tornar necessário discutir e votar orçamentos suplementares.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 107.º — Incompatibilidade específica dos sócios
 
-Os sócios não poderão exercer a título individual as funções contempladas neste diploma, com excepção do exercício de docência em matérias que integram o programa de exame para revisor.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

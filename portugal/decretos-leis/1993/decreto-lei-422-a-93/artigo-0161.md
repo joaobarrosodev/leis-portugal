@@ -1,5 +1,5 @@
 ###### Artigo 161.º — Órgãos da Câmara
 
-1 - Os órgãos da Câmara que se encontrem em exercício à data da entrada em vigor deste diploma cessam funções quando tomarem posse os membros eleitos em conformidade com as suas disposições.
+(Revogado.)
 
-2 - A eleição realizar-se-á no prazo de seis meses após a aprovação do novo regulamento eleitoral.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 133.º — Periodicidade
 
-O exame será realizado, pelo menos, uma vez por ano, entre Abril e Novembro de cada ano, em data a marcar pelo conselho directivo ou, quando este o não promova, pelo conselho de inscrição.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

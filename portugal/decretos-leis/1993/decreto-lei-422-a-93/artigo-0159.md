@@ -1,3 +1,5 @@
 ###### Artigo 159.º — Remissões para disposições revogadas
 
-Quando disposições legais ou contratuais remeterem para preceitos legais revogados por esta lei, entende-se que a remissão valerá para as correspondentes disposições desta, salvo se a interpretação daquelas impuser solução diferente.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

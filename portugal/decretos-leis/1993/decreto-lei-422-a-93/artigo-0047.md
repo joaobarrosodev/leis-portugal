@@ -1,7 +1,5 @@
 ###### Artigo 47.º — Fornecimento de elementos por sociedades de revisores
 
-A pedido das empresas ou outras entidades com as quais existam contratos de prestação de serviços, a sociedade de revisores fornecerá gratuitamente:
+(Revogado.)
 
-a) Cópia fiel e actualizada dos respectivos estatutos;
-
-b) Certidão passada pela Câmara comprovativa de que se encontra em plena capacidade de exercício profissional.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

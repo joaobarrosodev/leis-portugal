@@ -1,9 +1,5 @@
 ###### Artigo 135.º — Inscrição na lista
 
-1 - O requerimento de inscrição como revisor é dirigido ao conselho de inscrição, no prazo de três anos após a aprovação no exame.
+(Revogado.)
 
-2 - O requerimento será acompanhado dos seguintes documentos:
-
-a) Certificado do registo criminal e fotocópia do bilhete de identidade;
-
-b) Declaração, sob compromisso de honra, de o requerente não estar abrangido por qualquer incompatibilidade absoluta, e, caso esteja, requerimento de pedido de suspensão voluntária nos termos do artigo 138.º
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

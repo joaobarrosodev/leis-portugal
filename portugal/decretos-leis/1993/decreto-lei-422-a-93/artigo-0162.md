@@ -1,3 +1,5 @@
 ###### Artigo 162.º — Comissão de inscrição e auditor jurídico
 
-A comissão de inscrição e o auditor jurídico da Câmara manter-se-ão em funções até à tomada de posse dos membros eleitos do conselho de inscrição e do conselho disciplinar, respectivamente, em conformidade com as disposições deste diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

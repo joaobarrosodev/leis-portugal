@@ -1,5 +1,5 @@
 ###### Artigo 22.º — Funcionamento
 
-1 - O conselho directivo só poderá deliberar com a presença do presidente ou do vice-presidente e de dois, pelo menos, dos seus vogais.
+(Revogado.)
 
-2 - O conselho directivo reunirá obrigatoriamente todas as quinzenas e sempre que o seu presidente o convocar.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

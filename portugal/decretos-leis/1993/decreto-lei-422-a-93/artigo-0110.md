@@ -1,7 +1,5 @@
 ###### Artigo 110.º — Responsabilidade civil dos sócios
 
-1 - Os sócios respondem civil e solidariamente com as sociedades de revisores pela responsabilidade emergente dos actos de serviço em que intervierem respeitantes a qualquer empresa ou outra entidade.
+(Revogado.)
 
-2 - A responsabilidade a que se refere o número anterior deve ser garantida por seguro nos termos do artigo 63.º
-
-3 - O seguro que tenha sido efectuado pessoalmente pelo sócio deverá ser transferido para a sociedade de revisores, desde que esta delibere nesse sentido e nos termos dessa deliberação.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

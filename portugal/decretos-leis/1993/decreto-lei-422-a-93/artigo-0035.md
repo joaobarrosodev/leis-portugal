@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Sujeição a revisão legal
 
-Estão sujeitas a revisão legal as empresas ou outras entidades previstas nas disposições legais em vigor.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

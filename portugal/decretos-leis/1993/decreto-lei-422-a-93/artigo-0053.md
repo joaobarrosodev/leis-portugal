@@ -1,5 +1,5 @@
 ###### Artigo 53.º — Deveres em geral
 
-1 - Os revisores devem contribuir para o prestígio da profissão, desempenhando com zelo e competência as suas funções e evitando qualquer actuação contrária à dignidade das mesmas.
+(Revogado.)
 
-2 - Com vista à actualização permanente e reciclagem dos seus conhecimentos, os revisores deverão frequentar cursos de formação profissional a promover pela Câmara ou por esta reconhecidos.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

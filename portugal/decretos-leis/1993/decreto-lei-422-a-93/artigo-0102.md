@@ -1,5 +1,5 @@
 ###### Artigo 102.º — Distribuição dos lucros
 
-1 - Os estatutos poderão determinar que a distribuição dos lucros seja feita na proporção das quotas dos sócios ou diversamente.
+(Revogado.)
 
-2 - No silêncio dos estatutos, efectuar-se-á a repartição dos lucros em partes iguais.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,5 +1,5 @@
 ###### Artigo 152.º — Prova de aptidão
 
-1 - A prova de aptidão é efectuada nos termos do regulamento do exame, em língua portuguesa, e incide obrigatoriamente sobre as matérias jurídicas que integram o programa do exame para revisor.
+(Revogado.)
 
-2 - A prova de aptidão é composta por uma parte escrita e uma parte oral, a efectuar perante um júri de exame.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 156.º — Sociedades de estrangeiros
 
-Os estrangeiros que tenham adquirido em Portugal a qualificação de revisores poderão constituir sociedades de revisores nos termos deste diploma em igualdade de condições com os nacionais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

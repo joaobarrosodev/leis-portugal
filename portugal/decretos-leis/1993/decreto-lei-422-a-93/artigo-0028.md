@@ -1,11 +1,5 @@
 ###### Artigo 28.º — Conselho disciplinar
 
-1 - O conselho disciplinar é constituído por um presidente e quatro vogais.
+(Revogado.)
 
-2 - Conjuntamente com os membros efectivos devem ser eleitos dois suplentes, que os substituirão por ordem de antiguidade:
-
-a) Em caso de impedimento permanente;
-
-b) Em caso de vacatura do cargo.
-
-3 - Considera-se impedimento permanente a falta não justificada a duas reuniões consecutivas do conselho disciplinar.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

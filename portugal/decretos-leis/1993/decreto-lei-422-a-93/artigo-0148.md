@@ -24,6 +24,8 @@ No Reino Unido: chartered accountant;
 
 Na Espanha: auditor de cuentas.
 
-2 - O revisor referido no número anterior deve usar o seu título expresso na língua portuguesa e na língua do Estado membro de proveniência, com indicação do organismo profissional a que pertence.
+2 - (Revogado.)
 
-3 - Pode ser exigida ao revisor comunitário a exibição do título comprovativo do seu direito a exercer a profissão no Estado membro de proveniência.
+3 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

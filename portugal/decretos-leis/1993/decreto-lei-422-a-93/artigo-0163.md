@@ -1,6 +1,8 @@
 ###### Artigo 163.º — Regularização de situações existentes
 
-As situações existentes à data da entrada em vigor deste diploma que contrariem o que nele se dispõe deverão ser regularizadas no prazo de três anos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.
 
 Visto e aprovado em Conselho de Ministros de 23 de Setembro de 1993. - Aníbal António Cavaco Silva - Jorge Braga de Macedo - José Manuel Cardoso Borges Soeiro - António Fernando Couto dos Santos.
 

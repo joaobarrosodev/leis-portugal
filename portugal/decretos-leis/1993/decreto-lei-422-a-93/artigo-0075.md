@@ -1,3 +1,5 @@
 ###### Artigo 75.º — Recurso
 
-Em caso de absolvição, pode recorrer o conselho directivo nos termos do disposto no n.º 3 do artigo 8.º; em caso de condenação, podem recorrer, nos mesmos termos, o conselho directivo e o arguido.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

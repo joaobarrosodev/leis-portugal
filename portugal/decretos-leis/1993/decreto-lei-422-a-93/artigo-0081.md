@@ -1,3 +1,5 @@
 ###### Artigo 81.º — Revisão
 
-O conselho disciplinar pode conceder a revisão da decisão disciplinar, quando se tiverem produzido novos factos ou outras provas susceptíveis de modificarem a apreciação anteriormente feita, e, concedida a revisão, determinar que o processo lhe seja novamente submetido, para seguir perante ele os seus trâmites, sem prejuízo dos recursos a que houver lugar, nos termos legais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

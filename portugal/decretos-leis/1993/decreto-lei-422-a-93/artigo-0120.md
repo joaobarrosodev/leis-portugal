@@ -1,3 +1,5 @@
 ###### Artigo 120.º — Suspensão dos direitos sociais
 
-Ficará impedido do exercício dos seus direitos sociais, enquanto durar qualquer das respectivas situações e sem prejuízo do disposto no artigo seguinte, o sócio suspenso nos termos do artigo 139.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

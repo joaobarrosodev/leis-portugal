@@ -1,3 +1,5 @@
 ###### Artigo 84.º — Publicidade das decisões
 
-O tribunal pode ordenar a publicação das decisões absolutórias, nos termos previstos no artigo 378.º do Código de Processo Penal.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 49.º — Comunicação do início e da cessação de contratos
 
-Os revisores devem comunicar à Câmara, no prazo de 30 dias, o início e a cessação de todos os contratos de prestação de serviços relativos ao exercício de funções de revisão legal.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

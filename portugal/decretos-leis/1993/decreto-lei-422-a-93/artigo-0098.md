@@ -1,7 +1,5 @@
 ###### Artigo 98.º — Administração
 
-1 - A administração da sociedade só poderá ser confiada a sócios.
+(Revogado.)
 
-2 - Todos os sócios são administradores, salvo disposição expressa dos estatutos em contrário.
-
-3 - Fica incapacitado para exercer a administração da sociedade o sócio revisor que se encontre em qualquer das situações previstas no artigo 139.º
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

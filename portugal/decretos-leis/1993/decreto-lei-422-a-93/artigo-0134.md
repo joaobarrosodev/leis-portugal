@@ -1,5 +1,5 @@
 ###### Artigo 134.º — Regime do exame
 
-1 - O exame a que se referem os artigos anteriores constará de provas escritas e orais, a efectuar perante um júri.
+(Revogado.)
 
-2 - A composição e nomeação do júri, bem como as matérias, os trâmites e, em geral, a regulamentação do exame, serão fixados no regulamento do exame.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

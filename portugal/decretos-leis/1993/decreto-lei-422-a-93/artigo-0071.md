@@ -1,3 +1,5 @@
 ###### Artigo 71.º — Responsabilidade disciplinar
 
-Comete infracção disciplinar o revisor que, por acção ou omissão, violar, dolosa ou culposamente, algum dos deveres estabelecidos no presente diploma ou em outros normativos aplicáveis, bem como os decorrentes das suas funções.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 149.º — Modo de prestação de serviços
 
-A prestação de serviços profissionais em Portugal por revisores comunitários é livre, ressalvados os termos do presente diploma e da demais legislação portuguesa aplicável aos revisores nacionais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

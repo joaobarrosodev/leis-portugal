@@ -1,7 +1,5 @@
 ###### Artigo 76.º — Destino e pagamento das multas
 
-1 - O produto das multas reverte para a Câmara.
+(Revogado.)
 
-2 - As multas devem ser pagas no prazo de 30 dias a contar da notificação da decisão condenatória.
-
-3 - Na falta de pagamento voluntário, proceder-se-á à cobrança coerciva nos tribunais comuns, constituindo título executivo a decisão condenatória.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

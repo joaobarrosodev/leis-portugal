@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Deliberações
 
-1 - As deliberações dos órgãos da Câmara serão tomadas por maioria simples.
+(Revogado.)
 
-2 - Em todos os órgãos o presidente ou quem o substitua dispõe de voto de qualidade.
-
-3 - Das deliberações dos órgãos da Câmara cabe recurso contencioso, nos termos da lei, para os tribunais administrativos.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

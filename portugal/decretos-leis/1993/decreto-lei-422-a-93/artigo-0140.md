@@ -1,5 +1,5 @@
 ###### Artigo 140.º — Regime
 
-1 - O revisor na situação de suspensão de exercício não pode, durante o período de suspensão, invocar perante terceiros a qualidade de revisor, encontrando-se consequentemente inibido de exercer quaisquer das funções de interesse público contempladas neste diploma.
+(Revogado.)
 
-2 - A situação de suspensão não liberta o revisor da disciplina legal e profissional, na parte aplicável.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

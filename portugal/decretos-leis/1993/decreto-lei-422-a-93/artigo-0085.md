@@ -1,5 +1,5 @@
 ###### Artigo 85.º — Natureza jurídica e regime supletivo
 
-1 - As sociedades de revisores revestem a natureza de sociedades civis, dotadas de personalidade jurídica.
+(Revogado.)
 
-2 - Na falta de disposições especiais observar-se-á o regime jurídico estabelecido para as sociedades civis.
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

@@ -1,3 +1,5 @@
 ###### Artigo 113.º — Forma de cessão e da amortização
 
-A cessão e a amortização de quotas deverão ser efectuadas por escritura pública.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

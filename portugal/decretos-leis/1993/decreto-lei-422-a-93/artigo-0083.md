@@ -1,3 +1,5 @@
 ###### Artigo 83.º — Factos passíveis de serem considerados infracção penal
 
-Quando os factos forem passíveis de serem considerados infracção penal, dar-se-á obrigatoriamente parte dela, nos termos do artigo 242.º do Código de Processo Penal, ao agente do Ministério Público que for competente para a promoção da acção penal.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.

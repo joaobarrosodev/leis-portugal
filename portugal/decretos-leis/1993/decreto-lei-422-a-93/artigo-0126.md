@@ -1,3 +1,5 @@
 ###### Artigo 126.º — Obrigatoriedade de inscrição
 
-Os revisores e as sociedades de revisores só poderão exercer as funções respectivas depois de inscritos em lista designada «lista dos revisores oficiais de contas», elaborada pelo conselho de inscrição.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 487/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1999-684397), publicado em 1999-11-16.
