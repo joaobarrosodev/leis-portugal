@@ -92,8 +92,10 @@
 
 ### Capítulo IX — Violação da lei
 
-[Artigo 37.º — Coimas](artigo-0037.md)
+[Artigo 37.º — Contra-ordenações](artigo-0037.md)
 
 ### Capítulo X — Entrada em vigor
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
