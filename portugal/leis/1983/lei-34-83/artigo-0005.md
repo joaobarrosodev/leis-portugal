@@ -26,28 +26,30 @@ De mais de 2 t até 5 t:
 
 600$00 por tonelada ou fracção;
 
-300$00 por cada H. P. ou fracção;
+300$00 por cada 10 H. P. ou fracção;
 
 De mais de 5 t até 10 t:
 
 800$00 por tonelada ou fracção;
 
-400$00 por cada H. P. ou fracção;
+400$00 por cada 10 H. P ou fracção;
 
 De mais de 10 t até 20 t:
 
 1000$00 por tonelada ou fracção;
 
-500$00 por cada H. P. ou fracção;
+500$00 por cada 10 H. P. ou fracção;
 
 De mais de 20 t até 50 t:
 
 1200$00 por tonelada ou fracção;
 
-600$00 por cada H. P. ou fracção;
+600$00 por cada 10 H. P. ou fracção;
 
 De mais de 50 t:
 
 1400$00 por tonelada ou fracção;
 
-700$00 por cada H. P. ou fracção.
+700$00 por cada 10 H. P. ou fracção.
+
+> Alterado pelo/a ARTIGO ÚNICO do/a [Decreto-Lei n.º 94/84 - Diário da República n.º 72/1984, Série I de 1984-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1984-661905), em vigor a partir de 1984-03-31
