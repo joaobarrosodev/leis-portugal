@@ -4,7 +4,9 @@
 
 Transporte do tetranitrometano e de soluções de matérias comburentes em veículos-cisternas ou em contentores-cisternas.
 
-2 - O tetranitrometano, as soluções de cloratos ou de percloratos (com excepção dos de amónio) e as soluções de cloritos de sódio ou de potássio podem ser transportados em veículos-cisternas ou em contentores-cisternas, cujos reservatórios, de estanquidade absoluta, deverão ser de chapa de aço com uma espessura mínima de 3 mm; para as soluções de cloratos (com excepção dos de amónio) as cisternas poderão ser de matérias plásticas reforçadas.
+2 - O tetranitrometano, o clorato de sódio pulverulento no estado seco, as soluções de cloratos ou de percloratos (com excepção dos de amónio) e as soluções de cloritos de sódio ou de potássio podem ser transportados em veículos-cisternas ou em contentores-cisternas, cujos reservatórios deverão ser de estanquidade absoluta e construídos de chapa de aço capaz de resistir a uma pressão manométrica mínima de 4 kg/cm2; para as soluções de cloratos (com excepção dos de amónio), as cisternas poderão também ser de matérias plásticas reforçadas; o nitrato de amónio, em soluções aquosas concentradas e quentes, não contendo mais de 0,02% de substâncias combustíveis e não ultrapassando uma concentração de 93%, pode também ser transportado em veículos-cisternas, cujos reservatórios sejam construídos de aço austenítico e estejam envolvidos por uma protecção calorífuga de natureza inorgânica e isenta de matéria combustível.
+
+> Alterado pelo/a [Portaria n.º 346/84](https://diariodarepublica.pt/dr/detalhe/portaria/346-1984-386401), publicado em 1984-06-07.
 
 Não aceitação para transporte com resíduos de comburentes
 
