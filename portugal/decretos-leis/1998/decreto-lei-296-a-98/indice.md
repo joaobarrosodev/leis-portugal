@@ -115,3 +115,5 @@
 [Artigo 45.º — Aplicação](artigo-0045.md)
 
 [Artigo 46.º — Cessação de vigência](artigo-0046.md)
+
+[Assinatura](assinatura.md)
