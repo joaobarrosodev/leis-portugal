@@ -74,6 +74,8 @@ Difenoxina - ácido-1-(3-ciano-3,3-difenilpropil)-4-fenilisonipecótico.
 
 Diidrocodeína - 6-hidroxi-3-metoxi-17-metil-4,5-epoximorfinano.
 
+Diidroetorfina-7,8-diidro-7-a-[1-(R)-hidroxi-1-metilbutil]-6,14-enab-etanotetraidrooripavina.
+
 Di-hidromorfina - 3,6-di-hidroxi-4,5-epoxi-17-metilmorfinano.
 
 Dimefeptanol - 6-dimetilamino-4,4-difenil-3-heptanol.
@@ -214,6 +216,10 @@ Racemoramida - (mais ou menos)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-b
 
 Racemorfano - (mais ou menos)-3-hidroxi-N-metilmorfinano.
 
+Remifentanilo-1-(2-metoxicarboniletil)-4-(fenilpropionilamino)
+
+piperidina-4-carboxilato de metilo.
+
 Sufentanil - N-{4-metoximetil-1-[2-(2-(tienil)-etil]-4-piperidil}-propionanilida.
 
 Tabecão - 3-metoxi-4,5-epoxi-6-acetoxi-17-metilmorfinano; acetidil-hidrocodeínona.
@@ -233,5 +239,7 @@ Os ésteres e os éteres das substâncias inscritas na presente tabela em todas 
 Os sais das substâncias inscritas na presente tabela, incluindo os sais dos ésteres e éteres e isómeros mencionados anteriormente sempre que as formas desses sais sejam possíveis.
 
 (nota *) O dextrometorfano (+)-3-metoxi-N-metilmorfinano e o dextrorfano (+)-3-hidroxi-N-metilmorfineno estão especificamente excluídos desta tabela.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2000-580787), em vigor a partir de 2000-09-02
 
 > Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21

@@ -36,6 +36,8 @@ MMDA - (mais ou menos)-5-metoxi-3,4-metilenodioxi-(alfa) metilfeniletilamina.
 
 Para-hexilo - 3-hexilo-1-hidroxi-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo (b,d) pirano.
 
+4-MTA (p-metiltioanfetamina ou 4-metiltioanfetamina).
+
 PMA - 4 (alfa)-metoxi-metilfeniletilamina.
 
 Psilocibina - fosfatodiidrogenado de 3-(2-dimetilaminoetil)-4-indolilo.
@@ -51,5 +53,7 @@ Tenociclidina, TCP - 1-[1-(2-tienil) ciclo-hexil] piperidina.
 TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2000-580787), em vigor a partir de 2000-09-02
 
 > Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21
