@@ -29,3 +29,7 @@
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 14.º](artigo-0014.md)
+
+[Assinatura](assinatura.md)
+
+[Tabela a que se refere o n.º 3 do artigo 1.º](tabela-a-que-se-refere-o-n-o-3-do-artigo-1-o/anexo.md)

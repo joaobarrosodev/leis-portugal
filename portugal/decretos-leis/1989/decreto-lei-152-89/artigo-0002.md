@@ -8,10 +8,12 @@ O interior pode utilizar-se, sem modificação da estrutura, tanto para o transp
 
 Bancos escamoteáveis ou amovíveis e vidros laterais, porta traseira e acabamentos interiores idênticos ou semelhantes aos dos veículos automóveis para o transporte de pessoas;
 
-2) Veículos automóveis ligeiros de mercadorias - veículos de cabina simples ou dupla de lotação até seis lugares, incluindo o do condutor, de caixa aberta ou châssis-cabina e os veículos de caixa fechada de lotação até três lugares, incluindo o do condutor, que não sejam considerados veículos automóveis ligeiros de uso misto, nos termos do número anterior e desde que dotados das seguintes características:
+2) Veículos automóveis ligeiros de mercadorias - os veículos de cabina simples ou dupla de lotação até sete lugares, incluindo o do condutor, de caixa aberta ou châssis-cabina e os veículos de caixa fechada de lotação até três lugares, incluindo o do condutor, que não sejam considerados veículos automóveis ligeiros de uso misto, nos termos do número anterior e desde que dotados das seguintes características:
 
 Antepara inamovível que separe totalmente o espaço destinado ao condutor e passageiros do destinado às mercadorias, devendo a caixa de carga ter um estrado contínuo;
 
 Não poderão apresentar mais de uma porta do lado esquerdo;
 
 Os painéis laterais poderão ser providos de vidros fixos na zona imediatamente a seguir ao espaço destinado ao condutor e passageiros, em extensão que não ultrapasse metade do comprimento útil da caixa de carga.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 148/1989, 1º Suplemento, Série I de 1989-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-322079), em vigor a partir de 1989-06-30
