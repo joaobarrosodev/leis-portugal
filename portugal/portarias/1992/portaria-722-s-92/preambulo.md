@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Calendário, Cavalões, Vilarinho das Cambas, Gondifelos e Outiz, município de Vila Nova de Famalicão, com uma área de 1765 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Calendário, Cavalões, Vilarinho das Cambas, Gondifelos e Outiz, município de Vila Nova de Famalicão, com a área de 1748 ha.
+
+> Alterado pelo/a [Portaria n.º 516/97](https://diariodarepublica.pt/dr/detalhe/portaria/516-1997-149620), publicado em 1997-07-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 516/97](https://diariodarepublica.pt/dr/detalhe/portaria/516-1997-149620), publicado em 1997-07-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores e Pescadores de Vila Nova de Famalicão (registo na Direcção-Geral das Florestas n.º 1.424.89), com sede na Rua de Adriano Pinto Bastos, 52, 1.º, Vila Nova de Famalicão, a zona de caça associativa de Famalicão (processo n.º 1125 da Direcção-Geral das Florestas).
 
