@@ -2,7 +2,9 @@ de 16 de Setembro
 
 Sob proposta da Escola Superior de Hotelaria e Turismo do Estoril;
 
-Ao abrigo do disposto no [Decreto-Lei n.º 374/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1991-287978), de 8 de Outubro, conjugado com a [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, [Decreto-Lei n.º 260/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1985-183425), de 30 de Setembro, e ainda com o capítulo III do [Decreto-Lei n.º 316/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), de 2 de Julho:
+Ao abrigo do disposto no [Decreto-Lei n.º 374/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1991-287978), de 8 de Outubro, conjugado com a [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, [Decreto-Lei n.º 260/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1995-575733), de 30 de Setembro, e ainda com o capítulo III do [Decreto-Lei n.º 316/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), de 2 de Julho:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 14-L/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-l-1996-516524), publicado em 1996-09-30.
 
 Manda o Governo, pelos Ministros da Economia e da Educação, o seguinte:
 
