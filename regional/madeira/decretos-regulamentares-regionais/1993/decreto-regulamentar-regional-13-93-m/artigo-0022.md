@@ -25,3 +25,5 @@ h) Pessoal auxiliar.
 4 - O recrutamento para a categoria de fiel de armazém faz-se, mediante concurso, de entre indivíduos possuidores do curso geral do ensino secundário ou equivalente.
 
 5 - Sem prejuízo dos demais requisitos exigidos na lei, o provimento nas restantes categorias de ingresso do grupo de pessoal auxiliar faz-se, mediante concurso, de entre indivíduos possuidores da escolaridade obrigatória.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 19/99/M - Diário da República n.º 279/1999, Série I-B de 1999-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-1999-639916), em vigor a partir de 1999-12-01

@@ -10,6 +10,8 @@
 
 [Capítulo II — Órgãos, serviços e suas competências](capitulo-ii.md)
 
+[Artigo 3.º — Órgãos e serviços](artigo-0003.md)
+
 #### Secção I — Do director
 
 [Artigo 4.º — Competências](artigo-0004.md)
@@ -42,7 +44,9 @@
 
 [Artigo 16.º — Regulamento](artigo-0016.md)
 
-#### Secção IV — Repartição de Serviços Administrativos
+#### Secção IV — Departamento de serviços administrativos
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 19/99/M - Diário da República n.º 279/1999, Série I-B de 1999-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-1999-639916), em vigor a partir de 1999-12-01
 
 [Artigo 17.º — Natureza e competências](artigo-0017.md)
 
@@ -66,6 +70,8 @@
 
 [Artigo 22.º — Quadro](artigo-0022.md)
 
+[Artigo 22.º-A — Chefes de departamento](artigo-0022-a.md)
+
 [Artigo 23.º — Transporte e ajudas de custo](artigo-0023.md)
 
 #### Secção II — Corpo de Vigilantes da Natureza
@@ -76,11 +82,19 @@
 
 [Artigo 25.º — Transição do pessoal afecto ao PNM em regime de instalação](artigo-0025.md)
 
+[Artigo 25.º-A — Chefes de repartição](artigo-0025-a.md)
+
 [Artigo 26.º — Legislação complementar](artigo-0026.md)
 
 [Artigo 27.º — Legislação subsidiária](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Anexo I](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)
+
+[Anexo III](anexo-iii/anexo.md)
 
 ### Capítulo I — Objecto e âmbito de aplicação
 
