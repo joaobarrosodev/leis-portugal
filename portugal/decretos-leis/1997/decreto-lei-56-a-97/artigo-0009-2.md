@@ -16,7 +16,7 @@ b) Estratégia de aproveitamento de sinergias inerentes ao desenvolvimento globa
 
 c) Investimentos previstos, sua caracterização, calendarização e meios financeiros a utilizar para o efeito;
 
-d) Demonstração da dimensão, experiência, capacidade financeira e capacidade técnica do concorrente em termos de gestão industrial, de reados empreendimentos e de organização comercial;
+d) Demonstração da dimensão, experiência, capacidade financeira e capacidade técnica do concorrente em termos de gestão industrial, de realização dos empreendimentos e de organização comercial;
 
 e) Desenvolvimento, em orientações quer de grupo, quer de mercado, de actividades nas áreas complementares (serviços) onde a QUIMIGAL presentemente detém participações;
 
@@ -31,3 +31,5 @@ h) Política de recursos humanos a adoptar, tendo igualmente em conta os encargo
 4 - A apresentação da proposta envolve, para cada concorrente individual ou para cada uma das entidades que integrem um agrupamento, o compromisso de que dispõe dos meios financeiros adequados à concretização da operação.
 
 5 - Os documentos mencionados nas alíneas a) e b) do n.º 1 constituem a oferta a que se refere o n.º 2 do artigo 12.º
+
+> Alterado pelo/a [Declaração de Rectificação n.º 6-E/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-e-1997-306913), publicado em 1997-03-31.
