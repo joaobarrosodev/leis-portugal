@@ -6,4 +6,6 @@
 
 3 - A denúncia contém, na medida possível, a indicação dos elementos referidos nas alíneas do n.º 1 do artigo 243.º
 
-4 - O denunciante pode declarar, na denúncia, que deseja constituir-se assistente. Tratando-se de crime cujo procedimento depende de acusação particular, a declaração é obrigatória.
+4 - O denunciante pode declarar, na denúncia, que deseja constituir-se assistente. Tratando-se de crime cujo procedimento depende de acusação particular, a declaração é obrigatória, devendo, neste caso, a autoridade judiciária ou o órgão de polícia criminal a quem a denúncia for feita verbalmente advertir o denunciante da obrigatoriedade de constituição de assistente e dos procedimentos a observar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

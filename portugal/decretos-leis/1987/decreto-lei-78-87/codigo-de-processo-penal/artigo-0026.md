@@ -1,9 +1,5 @@
 ###### Artigo 26.º — (Limites à conexão)
 
-A conexão não opera entre processos que sejam e processos que não sejam da competência:
+A conexão não opera entre processos que sejam e processos que não sejam da competência de tribunais de menores.
 
-a) De tribunais militares;
-
-b) De tribunais de menores;
-
-c) Do Supremo Tribunal de Justiça ou das relações, sempre que funcionarem em 1.ª instância e se se tratar de hipótese cabida no artigo 24.º, n.º 1, alíneas b) e c).
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

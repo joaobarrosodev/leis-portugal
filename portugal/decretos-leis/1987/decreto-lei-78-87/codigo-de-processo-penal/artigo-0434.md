@@ -1,7 +1,5 @@
-###### Artigo 434.º — (Renúncia a alegações orais)
+###### Artigo 434.º — Poderes de cognição
 
-1 - No requerimento de interposição do recurso, o recorrente pode requerer que as alegações sejam produzidas por escrito.
+Sem prejuízo do disposto no artigo 410.º, n.os 2 e 3, o recurso interposto para o Supremo Tribunal de Justiça visa exclusivamente o reexame de matéria de direito.
 
-2 - Se não houver oposição do recorrido e o recurso dever prosseguir, o relator, no exame preliminar, fixa o prazo em que recorrente e recorrido devem produzir alegações, não podendo, relativamente a cada um, exceder quinze dias.
-
-3 - No mesmo despacho o relator enuncia as questões que merecerem exame especial.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

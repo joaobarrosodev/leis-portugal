@@ -1,6 +1,6 @@
 ###### Artigo 389.º — (Tramitação)
 
-1 - Se o Ministério Público não estiver presente no início da audiência e nem ele nem o substituto legal puderem comparecer de imediato, o tribunal nomeia pessoa idónea.
+1 - Se o Ministério Público não estiver presente no início da audiência e não puder comparecer de imediato, o tribunal procede à sua substituição pelo substituto legal.
 
 2 - Logo que dê início à audiência, o tribunal avisa, sob pena de nulidade, quem tiver legitimidade para recorrer da sentença de que pode requerer a documentação dos actos de audiência, a efectuar por súmula.
 
@@ -13,3 +13,5 @@
 6 - Finda a produção da prova, a palavra é concedida, por uma só vez, ao Ministério Público, aos representantes do assistente e das partes civis e ao defensor, os quais podem usar dela por um máximo de 30 minutos, improrrogáveis.
 
 7 - A sentença pode ser proferida verbalmente e ditada para a acta.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

@@ -8,7 +8,7 @@ b) Exercer as demais atribuições conferidas por lei.
 
 2 - Compete às secções criminais das relações, em matéria penal:
 
-a) Julgar processos por crimes cometidos por juízes de direito, procuradores da República e delegados do procurador da República;
+a) Julgar processos por crimes cometidos por juízes de direito, procuradores da República e procuradores-adjuntos;
 
 b) Praticar os actos jurisdicionais relativos ao inquérito, dirigir a instrução, presidir ao debate instrutório e proferir despacho de pronúncia ou não pronúncia nos processos referidos na alínea anterior;
 
@@ -21,5 +21,7 @@ e) Julgar os processos judiciais de extradição;
 f) Julgar os processos de revisão e confirmação de sentença penal estrangeira;
 
 g) Exercer as demais atribuições conferidas por lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 387-E/87 - Diário da República n.º 298/1987, 2º Suplemento, Série I de 1987-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-e-1987-670286), em vigor a partir de 1988-01-01

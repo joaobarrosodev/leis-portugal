@@ -6,4 +6,6 @@
 
 3 - Quando a competência para a instrução pertencer ao Supremo Tribunal de Justiça ou à relação, o instrutor é designado, por sorteio, de entre os juízes da secção e fica impedido de intervir nos subsequentes actos do processo.
 
-4 - O juiz investiga autonomamente o caso submetido a instrução, tendo em conta a indicação, constante do requerimento da abertura de instrução, a que se refere a parte final do n.º 3 do artigo anterior.
+4 - O juiz investiga autonomamente o caso submetido em instrução, tendo em conta a indicação, constante do requerimento da abertura de instrução, a que se refere o n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -8,4 +8,6 @@
 
 a) O arguido que houver recebido indemnização é condenado a restituí-la; e
 
-b) Ao assistente são restituídos o imposto de justiça e as custas que houver pago.
+b) Ao assistente são restituídas as custas que houver pago.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

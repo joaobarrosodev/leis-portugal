@@ -6,8 +6,16 @@ a) Pelo arguido, relativamente a factos pelos quais o Ministério Público ou o 
 
 b) Pelo assistente, se o procedimento não depender de acusação particular, relativamente a factos pelos quais o Ministério Público não tiver deduzido acusação.
 
-2 - O requerimento só pode ser rejeitado por extemporâneo, por incompetência do juiz ou por inadmissibilidade legal da instrução.
+2 - O requerimento não está sujeito a formalidades especiais, mas deve conter, em súmula, as razões de facto e de direito, de discordância relativamente à acusação ou não acusação, bem como, sempre que disso for caso, a indicação dos actos de instrução que o requerente pretende que o juiz leve a cabo, dos meios de prova que não tenham sido considerados no inquérito e dos factos que, através de uns e de outros, se espera provar, sendo ainda aplicável ao requerimento do assistente o disposto no artigo 283.º, n.º 3, alíneas b) e c). Não podem ser indicadas mais de 20 testemunhas.
 
-3 - O requerimento não está sujeito a formalidades especiais, mas deve conter, em súmula, as razões, de facto e de direito, de discordância relativamente à acusação ou não acusação, bem como, sempre que disso for caso, a indicação dos actos de instrução que o requerente desejaria que o juiz levasse a cabo, dos meios de prova que não tenham sido considerados no inquérito e dos factos que, através de uns e de outros, se espera provar.
+3 - O requerimento só pode ser rejeitado por extemporâneo, por incompetência do juiz ou por inadmissibilidade legal da instrução.
+
+4 - No despacho de abertura de instrução o juiz nomeia defensor ao arguido que não tenha advogado constituído nem defensor nomeado.
+
+5 - O despacho de abertura de instrução é notificado ao Ministério Público, ao assistente, ao arguido e ao seu defensor.
+
+6 - É aplicável o disposto no artigo 113.º, n.º 10.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

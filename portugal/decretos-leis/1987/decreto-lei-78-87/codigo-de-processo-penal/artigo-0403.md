@@ -10,6 +10,10 @@ b) Em caso de concurso de crimes, a cada um dos crimes;
 
 c) Em caso de unidade criminosa, à questão da culpabilidade, relativamente àquela que se referir à questão da determinação da sanção;
 
-d) Dentro da questão da determinação da sanção, a cada uma das penas ou medidas de segurança.
+d) Em caso de comparticipação criminosa, a cada um dos arguidos, sem prejuízo do disposto no artigo 402.º, n.º 2, alíneas a) e c);
+
+e) Dentro da questão da determinação da sanção, a cada uma das penas ou medidas de segurança.
 
 3 - A limitação do recurso a uma parte da decisão não prejudica o dever de retirar da procedência daquele as consequências legalmente impostas relativamente a toda a decisão recorrida.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -4,10 +4,12 @@
 
 2 - O relator comunica imediatamente aos tribunais em conflito a denúncia recebida e fixa-lhes prazo para resposta, não superior a oito dias.
 
-3 - Juntamente com as respostas são transmitidas as cópias e os elementos a que se refere o n.º 1 do artigo anterior.
+3 - Juntamente com a comunicação são transmitidas as cópias e elementos a que se refere o n.º 1 do artigo anterior.
 
 4 - Terminado o prazo para recepção das respostas, são notificados o arguido e o assistente para, em cinco dias, alegarem; pelo mesmo tempo e para igual efeito vão os autos com vista ao Ministério Público. Seguidamente, e depois de recolhidas as informações e as provas que reputar necessárias, o tribunal competente resolve o conflito.
 
 5 - A decisão é imediatamente comunicada aos tribunais em conflito e ao Ministério Público junto deles e notificada ao arguido e ao assistente.
 
 6 - É correspondentemente aplicável o disposto no artigo 33.º, n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

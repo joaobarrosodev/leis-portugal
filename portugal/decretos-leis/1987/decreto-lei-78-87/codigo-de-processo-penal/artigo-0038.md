@@ -1,6 +1,6 @@
 ###### Artigo 38.º — (Apreciação e decisão)
 
-1 - Cabe ao plenário das secções criminais do Supremo Tribunal de Justiça decidir do pedido de atribuição de competência que lhe seja dirigido pelo tribunal obstruído, pelo Ministério Público, pelo arguido, pelo assistente ou pelas partes civis. O pedido é logo acompanhado dos elementos relevantes para a decisão.
+1 - Cabe às secções criminais do Supremo Tribunal de Justiça decidir do pedido de atribuição de competência que lhe seja dirigido pelo tribunal obstruído, pelo Ministério Público, pelo arguido, pelo assistente ou pelas partes civis. O pedido é logo acompanhado dos elementos relevantes para a decisão.
 
 2 - É correspondentemente aplicável o disposto no artigo 36.º, n.os 4 e 5, bem como no artigo 33.º, n.º 3.
 
@@ -9,3 +9,5 @@
 4 - Se o pedido for deferido, o tribunal designado declara se e em que medida os actos processuais já praticados conservam eficácia ou devem ser repetidos perante ele.
 
 5 - Se o pedido do arguido, do assistente ou das partes civis for considerado manifestamente infundado, o requerente é condenado ao pagamento de uma soma entre seis e vinte UCs.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

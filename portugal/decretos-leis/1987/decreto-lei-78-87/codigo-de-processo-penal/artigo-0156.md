@@ -6,4 +6,6 @@
 
 3 - Se os peritos carecerem de quaisquer diligências ou esclarecimentos, requerem que essas diligências se pratiquem ou esses esclarecimentos lhes sejam fornecidos, para tanto lhes podendo ser mostrados quaisquer actos ou documentos do processo.
 
-4 - Os elementos que ao perito forem comunicados para cabal exercício da sua função não podem ser utilizados para prova do facto ou de quem foi o seu agente.
+4 - Os elementos de que o perito tome conhecimento no exercício das suas funções só podem ser utilizados dentro do objecto e das finalidades da perícia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

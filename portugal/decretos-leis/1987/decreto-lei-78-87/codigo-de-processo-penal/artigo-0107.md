@@ -10,4 +10,8 @@
 
 5 - Independentemente do justo impedimento, pode o acto ser praticado, no prazo, nos termos e com as mesmas consequências que em processo civil, com as necessárias adaptações.
 
+6 - Quando o procedimento se revelar de excepcional complexidade, nos termos do artigo 215.º, n.º 3, parte final, o juiz, a requerimento do assistente, do arguido ou das partes civis, pode prorrogar os prazos previstos nos artigos 78.º, 287.º e 315.º, até ao limite máximo de 20 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

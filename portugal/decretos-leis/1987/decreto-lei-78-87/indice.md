@@ -88,19 +88,19 @@
 
 [Artigo 22.º — (Crime cometido no estrangeiro)](codigo-de-processo-penal/artigo-0022.md)
 
-[Artigo 23.º — (Processo respeitante a magistrado ou seus parentes)](codigo-de-processo-penal/artigo-0023.md)
+[Artigo 23.º — Processo respeitante a magistrado](codigo-de-processo-penal/artigo-0023.md)
 
 #### Secção III — Competência por conexão
 
 [Artigo 24.º — (Casos de conexão)](codigo-de-processo-penal/artigo-0024.md)
 
-[Artigo 25.º — (Conexão de processos da competência de tribunal de competência genérica e de tribunal de competência especializada)](codigo-de-processo-penal/artigo-0025.md)
+[Artigo 25.º — Conexão de processos da competência de tribunais com sede na mesma comarca](codigo-de-processo-penal/artigo-0025.md)
 
 [Artigo 26.º — (Limites à conexão)](codigo-de-processo-penal/artigo-0026.md)
 
 [Artigo 27.º — (Competência material e funcional determinada pela conexão)](codigo-de-processo-penal/artigo-0027.md)
 
-[Artigo 28.º — (Competência territorial determinada pela conexão)](codigo-de-processo-penal/artigo-0028.md)
+[Artigo 28.º — Competência determinada pela conexão](codigo-de-processo-penal/artigo-0028.md)
 
 [Artigo 29.º — (Unidade e apensação dos processso)](codigo-de-processo-penal/artigo-0029.md)
 
@@ -226,6 +226,8 @@
 
 [Artigo 82.º — (Liquidação em execução de sentença e reenvio para os tribunais civis)](codigo-de-processo-penal/artigo-0082.md)
 
+[Artigo 82.º-A — Reparação da vítima em casos especiais](codigo-de-processo-penal/artigo-0082-a.md)
+
 [Artigo 83.º — (Exequibilidade provisória)](codigo-de-processo-penal/artigo-0083.md)
 
 [Artigo 84.º — (Caso julgado)](codigo-de-processo-penal/artigo-0084.md)
@@ -242,7 +244,7 @@
 
 [Artigo 88.º — (Meios de comunicação social)](codigo-de-processo-penal/artigo-0088.md)
 
-[Artigo 89.º — (Consulta de auto e obtenção de certidão por sujeitos processuais)](codigo-de-processo-penal/artigo-0089.md)
+[Artigo 89.º — Consulta de auto e obtenção de certidão e informação por sujeitos processuais](codigo-de-processo-penal/artigo-0089.md)
 
 [Artigo 90.º — (Consulta de auto e obtenção de certidão por outras pessoas)](codigo-de-processo-penal/artigo-0090.md)
 
@@ -252,7 +254,7 @@
 
 [Artigo 92.º — (Língua dos actos e nomeação de intérprete)](codigo-de-processo-penal/artigo-0092.md)
 
-[Artigo 93.º — (Participação de surdo, mudo ou surdo-mudo)](codigo-de-processo-penal/artigo-0093.md)
+[Artigo 93.º — Participação de surdo, deficiente auditivo ou de mudo](codigo-de-processo-penal/artigo-0093.md)
 
 [Artigo 94.º — (Forma escrita dos actos)](codigo-de-processo-penal/artigo-0094.md)
 
@@ -358,7 +360,7 @@
 
 [Artigo 138.º — (Regras da inquirição)](codigo-de-processo-penal/artigo-0138.md)
 
-[Artigo 139.º — (Imunidades e prerrogativas)](codigo-de-processo-penal/artigo-0139.md)
+[Artigo 139.º — Imunidades, prerrogativas e medidas especiais de protecção](codigo-de-processo-penal/artigo-0139.md)
 
 ### Capítulo II — Das declarações do arguido, do assistente e das partes civis
 
@@ -464,13 +466,13 @@
 
 [Artigo 181.º — (Apreensão em estabelecimento bancário)](codigo-de-processo-penal/artigo-0181.md)
 
-[Artigo 182.º — (Segredo profissional e de Estado)](codigo-de-processo-penal/artigo-0182.md)
+[Artigo 182.º — Segredo profissional ou de funcionário e segredo de Estado](codigo-de-processo-penal/artigo-0182.md)
 
 [Artigo 183.º — (Cópias e certidões)](codigo-de-processo-penal/artigo-0183.md)
 
 [Artigo 184.º — (Aposição e levantamento de selos)](codigo-de-processo-penal/artigo-0184.md)
 
-[Artigo 185.º — (Apreensão de coisas perecíveis ou perigosas)](codigo-de-processo-penal/artigo-0185.md)
+[Artigo 185.º — Apreensão de coisas perecíveis, perigosas ou deterioráveis](codigo-de-processo-penal/artigo-0185.md)
 
 [Artigo 186.º — (Restituição dos objectos apreendidos)](codigo-de-processo-penal/artigo-0186.md)
 
@@ -530,9 +532,9 @@
 
 [Artigo 208.º — (Quebra da caução)](codigo-de-processo-penal/artigo-0208.md)
 
-[Artigo 209.º — (Aplicação da prisão preventiva em certos crimes)](codigo-de-processo-penal/artigo-0209.md)
+[Artigo 209.º — Dificuldades de aplicação ou de execução de uma medida de coacção](codigo-de-processo-penal/artigo-0209.md)
 
-[Artigo 210.º — (Inêxito das diligências para aplicação de uma medida de coacção)](codigo-de-processo-penal/artigo-0210.md)
+[Artigo 210.º — Inêxito das diligências para aplicação da prisão preventiva](codigo-de-processo-penal/artigo-0210.md)
 
 [Artigo 211.º — (Suspensão da execução da prisão preventiva)](codigo-de-processo-penal/artigo-0211.md)
 
@@ -578,7 +580,9 @@
 
 [Artigo 228.º — (Arresto preventivo)](codigo-de-processo-penal/artigo-0228.md)
 
-## Livro V — Relações com autoridades estrangeiras
+## Livro V — Relações com autoridades estrangeiras e entidades judiciárias internacionais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 ## Título I — Disposições gerais
 
@@ -590,7 +594,7 @@
 
 [Artigo 232.º — (Recusa do cumprimento de rogatórias)](codigo-de-processo-penal/artigo-0232.md)
 
-[Artigo 233.º — (Extradição)](codigo-de-processo-penal/artigo-0233.md)
+[Artigo 233.º — Cooperação com entidades judiciárias internacionais](codigo-de-processo-penal/artigo-0233.md)
 
 ## Título II — Da revisão e confirmação de sentença penal estrangeira
 
@@ -688,7 +692,7 @@
 
 [Artigo 271.º — (Declarações para memória futura)](codigo-de-processo-penal/artigo-0271.md)
 
-[Artigo 272.º — (Comunicação ao arguido)](codigo-de-processo-penal/artigo-0272.md)
+[Artigo 272.º — Primeiro interrogatório e comunicações ao arguido](codigo-de-processo-penal/artigo-0272.md)
 
 [Artigo 273.º — (Mandado de comparência, notificação e detenção)](codigo-de-processo-penal/artigo-0273.md)
 
@@ -776,7 +780,7 @@
 
 [Artigo 309.º — (Nulidade da decisão instrutória)](codigo-de-processo-penal/artigo-0309.md)
 
-[Artigo 310.º — (Recurso da decisão instrutória)](codigo-de-processo-penal/artigo-0310.md)
+[Artigo 310.º — Recursos](codigo-de-processo-penal/artigo-0310.md)
 
 ## Livro VII — Do julgamento
 
@@ -832,13 +836,13 @@
 
 [Artigo 332.º — (Presença do arguido)](codigo-de-processo-penal/artigo-0332.md)
 
-[Artigo 333.º — (Falta do arguido)](codigo-de-processo-penal/artigo-0333.md)
+[Artigo 333.º — Falta e julgamento na ausência do arguido notificado para a audiência](codigo-de-processo-penal/artigo-0333.md)
 
-[Artigo 334.º — (Audiência na ausência do arguido)](codigo-de-processo-penal/artigo-0334.md)
+[Artigo 334.º — Audiência na ausência do arguido em casos especiais e de notificação edital](codigo-de-processo-penal/artigo-0334.md)
 
-[Artigo 335.º — (Notificação por editais e anúncios)](codigo-de-processo-penal/artigo-0335.md)
+[Artigo 335.º — Declaração de contumácia](codigo-de-processo-penal/artigo-0335.md)
 
-[Artigo 336.º — (Declaração de contumácia. Caducidade)](codigo-de-processo-penal/artigo-0336.md)
+[Artigo 336.º — Caducidade da declaração de contumácia](codigo-de-processo-penal/artigo-0336.md)
 
 [Artigo 337.º — (Efeitos e notificação da contumácia)](codigo-de-processo-penal/artigo-0337.md)
 
@@ -898,7 +902,7 @@
 
 [Artigo 363.º — (Documentação de declarações orais - Princípio geral)](codigo-de-processo-penal/artigo-0363.md)
 
-[Artigo 364.º — (Audiência perante tribunal singular)](codigo-de-processo-penal/artigo-0364.md)
+[Artigo 364.º — Audiência perante tribunal singular ou na ausência do arguido](codigo-de-processo-penal/artigo-0364.md)
 
 ## Título III — Da sentença
 
@@ -918,7 +922,7 @@
 
 [Artigo 372.º — (Elaboração e assinatura da sentença)](codigo-de-processo-penal/artigo-0372.md)
 
-[Artigo 373.º — (Casos de especial complexidade)](codigo-de-processo-penal/artigo-0373.md)
+[Artigo 373.º — Leitura da sentença](codigo-de-processo-penal/artigo-0373.md)
 
 [Artigo 374.º — (Requisitos da sentença)](codigo-de-processo-penal/artigo-0374.md)
 
@@ -933,6 +937,8 @@
 [Artigo 379.º — (Nulidade da sentença)](codigo-de-processo-penal/artigo-0379.md)
 
 [Artigo 380.º — (Correcção da sentença)](codigo-de-processo-penal/artigo-0380.md)
+
+[Artigo 380.º-A — Recurso e novo julgamento em caso de julgamento na ausência](codigo-de-processo-penal/artigo-0380-a.md)
 
 ## Livro VIII — Dos processos especiais
 
@@ -960,21 +966,37 @@
 
 [Artigo 391.º — (Recorribilidade)](codigo-de-processo-penal/artigo-0391.md)
 
-## Título II — Do processo sumaríssimo
+## Título II — Do processo abreviado
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
+
+[Artigo 391.º-A — Quando tem lugar](codigo-de-processo-penal/artigo-0391-a.md)
+
+[Artigo 391.º-B — Acusação](codigo-de-processo-penal/artigo-0391-b.md)
+
+[Artigo 391.º-C — Debate instrutório](codigo-de-processo-penal/artigo-0391-c.md)
+
+[Artigo 391.º-D — Saneamento do processo](codigo-de-processo-penal/artigo-0391-d.md)
+
+[Artigo 391.º-E — Julgamento](codigo-de-processo-penal/artigo-0391-e.md)
+
+## Título III — Do processo sumaríssimo
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 [Artigo 392.º — (Quando tem lugar)](codigo-de-processo-penal/artigo-0392.md)
 
-[Artigo 393.º — (Assistente e partes civis)](codigo-de-processo-penal/artigo-0393.md)
+[Artigo 393.º — Partes civis](codigo-de-processo-penal/artigo-0393.md)
 
 [Artigo 394.º — (Requerimento)](codigo-de-processo-penal/artigo-0394.md)
 
-[Artigo 395.º — (Arquivamento ou suspensão do processo)](codigo-de-processo-penal/artigo-0395.md)
+[Artigo 395.º — Rejeição do requerimento](codigo-de-processo-penal/artigo-0395.md)
 
-[Artigo 396.º — (Audiência e condenação)](codigo-de-processo-penal/artigo-0396.md)
+[Artigo 396.º — Notificação e oposição do arguido](codigo-de-processo-penal/artigo-0396.md)
 
-[Artigo 397.º — (Comparência do arguido)](codigo-de-processo-penal/artigo-0397.md)
+[Artigo 397.º — Decisão](codigo-de-processo-penal/artigo-0397.md)
 
-[Artigo 398.º — (Reenvio do processo para outra forma)](codigo-de-processo-penal/artigo-0398.md)
+[Artigo 398.º — Prosseguimento do processo](codigo-de-processo-penal/artigo-0398.md)
 
 ## Livro IX — Dos recursos
 
@@ -1010,11 +1032,11 @@
 
 [Artigo 411.º — (Interposição e notificação do recurso)](codigo-de-processo-penal/artigo-0411.md)
 
-[Artigo 412.º — (Motivação do recurso)](codigo-de-processo-penal/artigo-0412.md)
+[Artigo 412.º — Motivação do recurso e conclusões](codigo-de-processo-penal/artigo-0412.md)
 
 [Artigo 413.º — (Resposta)](codigo-de-processo-penal/artigo-0413.md)
 
-[Artigo 414.º — (Sustentação ou reparação da decisão e expedição do recurso)](codigo-de-processo-penal/artigo-0414.md)
+[Artigo 414.º — Admissão do recurso](codigo-de-processo-penal/artigo-0414.md)
 
 [Artigo 415.º — (Desistência)](codigo-de-processo-penal/artigo-0415.md)
 
@@ -1040,29 +1062,31 @@
 
 [Artigo 426.º — (Reenvio do processo para novo julgamento)](codigo-de-processo-penal/artigo-0426.md)
 
+[Artigo 426.º-A — Competência para o novo julgamento](codigo-de-processo-penal/artigo-0426-a.md)
+
 ### Capítulo III — Do recurso perante as relações
 
 [Artigo 427.º — (Recurso para a relação)](codigo-de-processo-penal/artigo-0427.md)
 
-[Artigo 428.º — (Poderes de cognição)](codigo-de-processo-penal/artigo-0428.md)
+[Artigo 428.º — Poderes de cognição](codigo-de-processo-penal/artigo-0428.md)
 
 [Artigo 429.º — (Composição do tribunal em audiência)](codigo-de-processo-penal/artigo-0429.md)
 
 [Artigo 430.º — (Renovação da prova)](codigo-de-processo-penal/artigo-0430.md)
 
-[Artigo 431.º — (Reenvio)](codigo-de-processo-penal/artigo-0431.md)
+[Artigo 431.º — Modificabilidade da decisão recorrida](codigo-de-processo-penal/artigo-0431.md)
 
 ### Capítulo IV — Do recurso perante o Supremo Tribunal de Justiça
 
-[Artigo 432.º — (Recurso para o Supremo Tribunal de Justiça)](codigo-de-processo-penal/artigo-0432.md)
+[Artigo 432.º — Recurso para o Supremo Tribunal de Justiça](codigo-de-processo-penal/artigo-0432.md)
 
-[Artigo 433.º — (Poderes de cognição)](codigo-de-processo-penal/artigo-0433.md)
+[Artigo 433.º — Outros casos de recurso](codigo-de-processo-penal/artigo-0433.md)
 
-[Artigo 434.º — (Renúncia a alegações orais)](codigo-de-processo-penal/artigo-0434.md)
+[Artigo 434.º — Poderes de cognição](codigo-de-processo-penal/artigo-0434.md)
 
 [Artigo 435.º — (Audiência)](codigo-de-processo-penal/artigo-0435.md)
 
-[Artigo 436.º — (Reenvio)](codigo-de-processo-penal/artigo-0436.md)
+[Artigo 436.º — Alteração da composição do tribunal](codigo-de-processo-penal/artigo-0436.md)
 
 ## Título II — Dos recursos extraordinários
 
@@ -1086,7 +1110,7 @@
 
 [Artigo 445.º — (Eficácia da decisão)](codigo-de-processo-penal/artigo-0445.md)
 
-[Artigo 446.º — (Recurso de decisão proferida contra jurisprudência obrigatória)](codigo-de-processo-penal/artigo-0446.md)
+[Artigo 446.º — Recurso de decisão proferida contra jurisprudência fixada pelo Supremo Tribunal de Justiça](codigo-de-processo-penal/artigo-0446.md)
 
 [Artigo 447.º — (Recursos no interesse da unidade do direito)](codigo-de-processo-penal/artigo-0447.md)
 
@@ -1204,7 +1228,7 @@
 
 [Artigo 494.º — Plano individual de readaptação social](codigo-de-processo-penal/artigo-0494.md)
 
-[Artigo 495.º — Revogação da suspensão da pena](codigo-de-processo-penal/artigo-0495.md)
+[Artigo 495.º — Falta de cumprimento das condições de suspensão](codigo-de-processo-penal/artigo-0495.md)
 
 ### Capítulo III — Da execução da prestação de trabalho a favor da comunidade e da admoestação
 
@@ -1214,7 +1238,7 @@
 
 [Artigo 497.º — Admoestação](codigo-de-processo-penal/artigo-0497.md)
 
-[Artigo 498.º — Suspensão provisória, revogação, extinção e substituição](codigo-de-processo-penal/artigo-0498.md)
+[Artigo 498.º — Suspensão provisória, revogação, extinção, substituição e modificação da execução](codigo-de-processo-penal/artigo-0498.md)
 
 ### Capítulo IV — Da execução das penas acessórias
 
@@ -1254,13 +1278,11 @@
 
 [Artigo 508.º — Medidas de segurança não privativas da liberdade](codigo-de-processo-penal/artigo-0508.md)
 
-[Artigo 509.º — (Suspensão, revogação da suspensão e reexame de medidas de segurança)](codigo-de-processo-penal/artigo-0509.md)
-
 ## Título V — Da execução da pena relativamente indeterminada
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
-[Artigo 509.º — Execução da pena relativamente indeterminada](codigo-de-processo-penal/artigo-0509-2.md)
+[Artigo 509.º — Execução da pena relativamente indeterminada](codigo-de-processo-penal/artigo-0509.md)
 
 ## Título VI — Da execução de bens e destino das multas
 
@@ -1270,11 +1292,13 @@
 
 [Artigo 512.º — (Destino das multas)](codigo-de-processo-penal/artigo-0512.md)
 
-## Livro XI — Da responsabilidade por imposto de justiça e por custas
+## Livro XI — Da responsabilidade por custas
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 [Artigo 513.º — (Responsabilidade do arguido por imposto de justiça)](codigo-de-processo-penal/artigo-0513.md)
 
-[Artigo 514.º — (Responsabilidade do arguido por custas)](codigo-de-processo-penal/artigo-0514.md)
+[Artigo 514.º — Responsabilidade do arguido por encargos](codigo-de-processo-penal/artigo-0514.md)
 
 [Artigo 515.º — (Responsabilidade do assistente por imposto de justiça)](codigo-de-processo-penal/artigo-0515.md)
 
@@ -1282,7 +1306,7 @@
 
 [Artigo 517.º — (Casos de isenção do assistente)](codigo-de-processo-penal/artigo-0517.md)
 
-[Artigo 518.º — (Responsabilidade do assistente por custas)](codigo-de-processo-penal/artigo-0518.md)
+[Artigo 518.º — Responsabilidade do assistente por encargos](codigo-de-processo-penal/artigo-0518.md)
 
 [Artigo 519.º — (Imposto devido pela constituição de assistente)](codigo-de-processo-penal/artigo-0519.md)
 
@@ -1290,8 +1314,8 @@
 
 [Artigo 521.º — Dispensa da pena](codigo-de-processo-penal/artigo-0521.md)
 
-[Artigo 522.º — (Revogação do regime de prova)](codigo-de-processo-penal/artigo-0522.md)
+[Artigo 522.º — Isenções](codigo-de-processo-penal/artigo-0522.md)
 
-[Artigo 523.º — (Isenções)](codigo-de-processo-penal/artigo-0523.md)
+[Artigo 523.º — Custas no pedido cível](codigo-de-processo-penal/artigo-0523.md)
 
 [Artigo 524.º — (Disposições subsidiárias)](codigo-de-processo-penal/artigo-0524.md)

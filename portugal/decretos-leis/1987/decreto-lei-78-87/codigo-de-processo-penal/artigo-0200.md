@@ -2,7 +2,7 @@
 
 1 - Se houver fortes indícios de prática de crime doloso punível com pena de prisão de máximo superior a três anos, o juiz pode impor ao arguido, cumulativa ou separadamente, as obrigações de:
 
-a) Não permanecer, ou não permanecer sem autorização, na área de uma determinada povoação, freguesia ou concelho onde o crime tenha sido cometido ou onde residam os ofendidos seus familiares ou outras pessoas sobre as quais possam ser cometidos novos crimes;
+a) Não permanecer, ou não permanecer sem autorização, na área de uma determinada povoação, freguesia ou concelho ou na residência onde o crime tenha sido cometido ou onde habitem os ofendidos seus familiares ou outras pessoas sobre as quais possam ser cometidos novos crimes;
 
 b) Não se ausentar para o estrangeiro, ou não se ausentar sem autorização;
 
@@ -15,3 +15,5 @@ d) Não contactar com determinadas pessoas ou não frequentar certos lugares ou 
 3 - A proibição de o arguido se ausentar para o estrangeiro implica a entrega à guarda do tribunal do passaporte que possuir e a comunicação às autoridades competentes, com vista à não concessão ou não renovação de passaporte e ao controle das fronteiras.
 
 4 - A aplicação das medidas previstas neste artigo é cumulável com a da medida contida no artigo 198.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

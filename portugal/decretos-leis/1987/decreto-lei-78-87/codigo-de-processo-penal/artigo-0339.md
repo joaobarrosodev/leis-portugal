@@ -5,3 +5,7 @@
 2 - Em seguida o presidente dá a palavra, pela ordem indicada, ao Ministério Público, aos advogados do assistente, do lesado e do responsável civil e ao defensor, para que cada um deles indique, se assim o desejar, sumariamente e no prazo de dez minutos, os factos que se propõe provar.
 
 3 - O presidente regula activamente as exposições referidas no número anterior, com vista a evitar divagações, repetições ou interrupções, bem como a que elas se transformem em alegações preliminares.
+
+4 - Sem prejuízo do regime aplicável à alteração dos factos, a discussão da causa tem por objecto os factos alegados pela acusação e pela defesa e os que resultarem da prova produzida em audiência, bem como todas as soluções jurídicas pertinentes, independentemente da qualificação jurídica dos factos resultante da acusação ou da pronúncia, tendo em vista as finalidades a que se referem os artigos 368.º e 369.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -1,5 +1,5 @@
-###### Artigo 393.º — (Assistente e partes civis)
+###### Artigo 393.º — Partes civis
 
-1 - Não é permitida, em processo sumaríssimo, a intervenção de assistente, sem prejuízo do dever do Ministério Público de ouvir, antes de formular o requerimento, as pessoas que como tal se pudessem constituir ou se achem já constituídas.
+Não é permitida, em processo sumaríssimo, a intervenção de partes civis.
 
-2 - Não é igualmente permitida a intervenção de partes civis.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

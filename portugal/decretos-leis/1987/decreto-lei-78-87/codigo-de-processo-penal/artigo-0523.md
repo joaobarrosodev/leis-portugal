@@ -1,5 +1,5 @@
-###### Artigo 523.º — (Isenções)
+###### Artigo 523.º — Custas no pedido cível
 
-1 - O Ministério Público está isento de imposto de justiça e de custas.
+À responsabilidade por custas relativas ao pedido de indemnização civil são aplicáveis as normas do processo civil.
 
-2 - Os arguidos presos gozam de isenção de imposto de justiça pela interposição de recurso em 1.ª instância e de imposto inicial na instância superior; gozam ainda de isenção nos incidentes que requererem ou a que fizerem oposição. O benefício da isenção não aproveita, porém, aos arguidos que recuperarem a liberdade, ainda que sob caução já prestada, pelo simples facto de interposição do recurso.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -12,4 +12,8 @@ d) For levantado auto de notícia que dê uma pessoa como agente de um crime e a
 
 2 - A constituição de arguido opera-se através da comunicação, oral ou por escrito, feita ao visado por uma autoridade judiciária ou um órgão de polícia criminal, de que a partir desse momento aquele deve considerar-se arguido num processo penal e da indicação e, se necessário, explicação dos direitos e deveres processuais referidos no artigo 61.º que por essa razão passam a caber-lhe.
 
-3 - A omissão ou violação das formalidades previstas nos números anteriores implica que as declarações prestadas pela pessoa visada não podem ser utilizadas como prova contra ela.
+3 - A constituição de arguido implica a entrega, sempre que possível no próprio acto, de documento de que constem a identificação do processo e do defensor, se este tiver sido nomeado, e os direitos e deveres processuais referidos no artigo 61.º
+
+4 - A omissão ou violação das formalidades previstas nos números anteriores implica que as declarações prestadas pela pessoa visada não podem ser utilizadas como prova contra ela.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

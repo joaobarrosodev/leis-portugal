@@ -1,9 +1,11 @@
 ###### Artigo 390.º — (Reenvio do processo para a forma comum)
 
-A todo o momento em que o tribunal considerar inadmissível ou inconveniente a tramitação do processo sob forma sumária, tendo em vista, nomeadamente:
+Sempre que se verificar:
 
-a) A inadmissibilidade legal, no caso, do processo sumário;
+a) A inadmissibilidade, no caso, do processo sumário; ou
 
-b) A complexidade da causa; ou
+b) A necessidade, para a descoberta da verdade, de diligências de prova que não possam previsivelmente realizar-se no prazo máximo de 30 dias após a detenção;
 
-c) A necessidade, para a descoberta da verdade, de diligências de prova que não poderão previsivelmente realizar-se no prazo máximo de cinco dias após a detenção; decide, por despacho irrecorrível, a tramitação do processo sob forma comum, com a consequente remessa dos autos, para esse efeito, ao Ministério Público.
+o tribunal, por despacho irrecorrível, remete os autos ao Ministério Público para tramitação sob outra forma processual.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

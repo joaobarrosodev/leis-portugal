@@ -10,4 +10,10 @@ b) O recurso do despacho de pronúncia, sem prejuízo do disposto no artigo 310.
 
 a) Os recursos interpostos de decisões que condenarem ao pagamento de quaisquer importâncias, nos termos deste Código, se o recorrente depositar o seu valor;
 
-b) O recurso do despacho que julgar quebrada a caução.
+b) O recurso do despacho que julgar quebrada a caução;
+
+c) O recurso de despacho que ordene a execução da prisão, em caso de não cumprimento de pena não privativa da liberdade;
+
+d) O recurso de despacho que considere sem efeito, por falta de pagamento de taxa de justiça, o recurso da decisão final condenatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -6,12 +6,10 @@ a) Relatório dos serviços técnicos prisionais sobre a execução da pena e o 
 
 b) Parecer fundamentado sobre a concessão de liberdade condicional, elaborado pelo director de estabelecimento.
 
-2 - No mesmo prazo, os serviços de reinserção social enviam ao tribunal de execução das penas:
+2 - No mesmo prazo, os serviços de reinserção social enviam ao tribunal de execução das penas relatório contendo uma análise dos efeitos da pena na personalidade do delinquente, do seu enquadramento familiar e profissional e da sua capacidade e vontade de se readaptar à vida social, bem como outros elementos com interesse para a decisão sobre a liberdade condicional.
 
-a) Relatório contendo uma análise dos efeitos da pena na personalidade do delinquente, do seu enquadramento familiar e profissional e da sua capacidade e vontade de se readaptar à vida social; e
+3 - Oficiosamente ou a requerimento do Ministério Público ou do condenado, o tribunal solicita quaisquer outros relatórios ou documentos ou realiza diligências que se afigurem com interesse para a decisão sobre a liberdade condicional, nomeadamente a elaboração de um plano individual de readaptação pelos serviços de reinserção social. O pedido de elaboração do plano é obrigatório sempre que o condenado se encontre preso há mais de cinco anos.
 
-b) Plano individual de readaptação sempre que o condenado se encontre preso há mais de cinco anos.
-
-3 - Oficiosamente ou a requerimento do Ministério Público ou do condenado, o tribunal solicita quaisquer outros relatórios ou documentos ou realiza diligências que se afigurem com interesse para a decisão sobre a liberdade condicional, nomeadamente a realização de um plano individual de readaptação fora do caso previsto na alínea b) do número anterior.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

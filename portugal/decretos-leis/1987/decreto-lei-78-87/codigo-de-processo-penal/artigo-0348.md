@@ -11,3 +11,7 @@
 5 - Os juízes e os jurados podem, a qualquer momento, formular à testemunha as perguntas que entenderem necessárias para esclarecimento do depoimento prestado e para boa decisão da causa.
 
 6 - Mediante autorização do presidente, podem as testemunhas indicadas por um co-arguido ser inquiridas pelo defensor de outro co-arguido.
+
+7 - É correspondentemente aplicável o disposto no artigo 345.º, n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -1,3 +1,7 @@
-###### Artigo 522.º — (Revogação do regime de prova)
+###### Artigo 522.º — Isenções
 
-O condenado a quem for revogado o regime de prova paga metade do imposto de justiça que tiver sido fixado na decisão que decretou o regime e as custas que forem devidas.
+1 - O Ministério Público está isento de custas.
+
+2 - Os arguidos presos gozam de isenção de taxa de justiça pela interposição de recurso em 1.ª instância; gozam ainda de isenção nos incidentes que requererem ou a que fizerem oposição.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

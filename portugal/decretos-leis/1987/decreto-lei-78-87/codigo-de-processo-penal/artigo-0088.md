@@ -4,10 +4,12 @@
 
 2 - Não é, porém, autorizada, sob pena de desobediência simples:
 
-a) A reprodução de peças processuais ou de documentos incorporados em processos pendentes, salvo se tiverem sido obtidos mediante certidão solicitada com menção do fim a que se destina, ou se para tal tiver havido autorização expressa da autoridade judiciária que presidir à fase em que se encontra o processo no momento da publicação;
+a) A reprodução de peças processuais ou de documentos incorporados no processo, até à sentença de 1.ª instância, salvo se tiverem sido obtidos mediante certidão solicitada com menção do fim a que se destina, ou se para tal tiver havido autorização expressa da autoridade judiciária que presidir à fase do processo no momento da publicação;
 
-b) A transmissão de imagens ou de tomadas de som relativas à prática de qualquer acto processual, nomeadamente da audiência, salvo se a autoridade judiciária referida na alínea anterior, por despacho, a autorizar;
+b) A transmissão ou registo de imagens ou de tomadas de som relativas à prática de qualquer acto processual, nomeadamente da audiência, salvo se a autoridade judiciária referida na alínea anterior, por despacho, a autorizar; não pode, porém, ser autorizada a transmissão ou registo de imagens ou tomada de som relativas a pessoa que a tal se opuser;
 
 c) A publicação, por qualquer meio, da identidade de vítimas de crimes sexuais, contra a honra ou contra a reserva da vida privada, antes da audiência, ou mesmo depois, se o ofendido for menor de 16 anos.
 
 3 - Até à decisão sobre a publicidade da audiência não é ainda autorizada, sob pena de desobediência simples, a narração de actos processuais anteriores àquela quando o juiz, oficiosamente ou a requerimento, a tiver proibido com fundamento nos factos ou circunstâncias referidos no n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

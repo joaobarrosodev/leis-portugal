@@ -18,4 +18,6 @@ c) Mandar proceder a inquérito, em prazo que não pode exceder quinze dias, sob
 
 d) Propor ou determinar as medidas disciplinares, de gestão, de organização ou de racionalização de métodos que a situação justificar.
 
-6 - A decisão é imediatamente comunicada ao tribunal ou à entidade que tiverem o processo a seu cargo. É-o igualmente às entidades com jurisdição disciplinar sobre os responsáveis por atrasos que se tenham verificado.
+6 - A decisão é notificada ao requerente e imediatamente comunicada ao tribunal ou à entidade que tiver o processo a seu cargo. É-o igualmente às entidades com jurisdição disciplinar sobre os responsáveis por atrasos que se tenham verificado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

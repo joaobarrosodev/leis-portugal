@@ -12,4 +12,8 @@
 
 6 - As quantias arbitradas valem como custas do processo.
 
+7 - A secretaria, oficiosamente ou sob a direcção do presidente, procede a todas as diligências necessárias à localização e notificação das pessoas referidas no n.º 1, podendo, sempre que for indispensável, solicitar a colaboração de outras entidades.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 343/93 - Diário da República n.º 231/1993, Série I-A de 1993-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1993-646302), em vigor a partir de 1993-10-31

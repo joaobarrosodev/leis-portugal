@@ -6,12 +6,16 @@ a) De despachos de mero expediente;
 
 b De decisões que ordenam actos dependentes da livre resolução do tribunal;
 
-c) De decisões proferidas em processo sumaríssimo;
+c) De acórdãos proferidos, em recurso, pelas relações, que não ponham termo à causa;
 
-d) De acórdãos das relações em recursos interpostos de decisões proferidas em primeira instância;
+d) De acórdãos absolutórios proferidos, em recurso, pelas relações, que confirmem decisão de 1.ª instância;
 
-e) Nos demais casos previstos na lei.
+e) De acórdãos proferidos, em recurso, pelas relações, em processo por crime a que seja aplicável pena de multa ou pena de prisão não superior a cinco anos, mesmo em caso de concurso de infracções, ou em que o Ministério Público tenha usado da faculdade prevista no artigo 16.º, n.º 3;
 
-2 - Sem prejuízo do disposto nos artigos 427.º e 432.º o recurso da parte da sentença relativa à indemnização civil é admissível desde que a decisão impugnada seja desfavorável para o recorrente em valor superior a metade da alçada do tribunal recorrido.
+f) De acórdãos condenatórios proferidos, em recurso, pelas relações, que confirmem decisão de 1.ª instância, em processo por crime a que seja aplicável pena de prisão não superior a oito anos, mesmo em caso de concurso de infracções;
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 595/2018 - Diário da República n.º 238/2018, Série I de 2018-12-11](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/595-2018-117343902) Declarada, com força obrigatória geral, a inconstitucionalidade da norma que estabelece a irrecorribilidade do acórdão da Relação que, inovadoramente face à absolvição ocorrida em 1.ª instância, condena os arguidos em pena de prisão efetiva não superior a cinco anos, constante do artigo 400.º, n.º 1, alínea e), do Código de Processo Penal, na redação da Lei n.º 20/2013, de 21 de fevereiro, por violação do artigo 32.º, n.º 1, conjugado com o artigo 18.º, n.º 2 da Constituição.
+g) [Anterior alínea e).]
+
+2 - Sem prejuízo do disposto nos artigos 427.º e 432.º, o recurso da parte da sentença relativa à indemnização civil só é admissível desde que o valor do pedido seja superior à alçada do tribunal recorrido e a decisão impugnada seja desfavorável para o recorrente em valor superior a metade desta alçada.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

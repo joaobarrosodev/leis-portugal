@@ -4,6 +4,6 @@
 
 2 - É correspondentemente aplicável ao despacho referido no número anterior o disposto no artigo 283.º, n.os 2, 3 e 4, sem prejuízo do disposto na segunda parte do n.º 1 do artigo anterior.
 
-3 - No despacho referido no n.º 1 o juiz começa por decidir todas as questões prévias ou incidentais de que possa conhecer.
+3 - No despacho referido no n.º 1 o juiz começa por decidir das nulidades e outras questões prévias ou incidentais de que possa conhecer.
 
-4 - No despacho de pronúncia o juiz pode solicitar a elaboração de relatório social ou a actualização do que se encontre já no processo, a apresentar até ao momento de determinação da sanção, se o considerar conveniente em vista do julgamento posterior.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -2,10 +2,8 @@
 
 1 - Interposto recurso de decisão final somente pelo arguido, pelo Ministério Público, no exclusivo interesse daquele, ou pelo arguido e pelo Ministério Público no exclusivo interesse do primeiro, o tribunal superior não pode modificar, na sua espécie ou medida, as sanções constantes da decisão recorrida, em prejuízo de qualquer dos arguidos, ainda que não recorrentes.
 
-2 - A proibição estabelecida no número anterior não se aplica:
+2 - A proibição estabelecida no número anterior não se aplica à agravação da pena de multa, se a situação económica e financeira do arguido tiver entretanto melhorado de forma sensível.
 
-a) À agravação da pena de multa, se a situação económica e financeira do arguido tiver entre tanto melhorado de forma sensível;
-
-b) À aplicação de medida de segurança de internamento, se o tribunal superior a considerar aplicável nos termos do artigo 91.º do Código Penal.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

@@ -1,3 +1,5 @@
-###### Artigo 518.º — (Responsabilidade do assistente por custas)
+###### Artigo 518.º — Responsabilidade do assistente por encargos
 
-Quando o procedimento depender de acusação particular, o assistente condenado em imposto paga também as custas a que a sua actividade houver dado lugar.
+Quando o procedimento depender de acusação particular, o assistente condenado em taxa paga também os encargos a que a sua actividade houver dado lugar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -8,6 +8,8 @@ a) Proceder a exames dos vestígios do crime, em especial às diligências previ
 
 b) Colher informações das pessoas que facilitem a descoberta dos agentes do crime e a sua reconstituição.
 
-c) Tornar medidas cautelares relativamente a objectos susceptíveis de apreensão.
+c) Proceder a apreensões no decurso de revistas ou buscas ou em caso de urgência ou perigo na demora, bem como adoptar as medidas cautelares necessárias à conservação ou manutenção dos objectos apreendidos.
 
 3 - Mesmo após a intervenção da autoridade judiciária, cabe aos órgãos de polícia criminal assegurar novos meios de prova de que tiverem conhecimento, sem prejuízo de deverem dar deles notícia imediata àquela autoridade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -2,6 +2,8 @@
 
 1 - Se, por fundadas razões o assistente, uma parte civil, uma testemunha, um perito ou um consultor técnico se encontrarem impossibilitados de comparecer na audiência, pode o presidente ordenar, oficiosamente ou a requerimento, que lhes sejam tomadas declarações no lugar em que se encontrarem, em dia e hora que lhes comunicará.
 
-2 - É correspondentemente aplicável o disposto nos n.os 2, 3 e 5 do artigo anterior.
+2 - É correspondentemente aplicável o disposto nos n.os 2, 3 e 7 do artigo anterior.
 
 3 - A tomada de declarações processa-se com observância das formalidades estabelecidas para a audiência, salvo no que respeita à publicidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
