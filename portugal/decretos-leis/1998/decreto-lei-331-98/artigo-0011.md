@@ -1,5 +1,5 @@
 ###### Artigo 11.º — Cessação das comissões de serviço
 
-1 - Com a entrada em vigor do presente diploma cessam as comissões de serviço do pessoal dirigente da DGPNTM e dos membros dos conselhos directivos do ITP e do INPP.
+(Revogado.)
 
-2 - Sem prejuízo do disposto no número anterior, e até à nomeação de dirigentes pelo conselho de administração do IMP, os restantes dirigentes dos organismos extintos mantêm-se no exercício das respectivas funções, com poderes de gestão corrente.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

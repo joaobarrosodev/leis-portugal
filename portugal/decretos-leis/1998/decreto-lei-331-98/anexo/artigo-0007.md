@@ -1,11 +1,5 @@
 ###### Artigo 7.º — Órgãos do IMP
 
-São órgãos do IMP:
+(Revogado.)
 
-a) O conselho de administração;
-
-b) O presidente do conselho de administração;
-
-c) O conselho consultivo;
-
-d) A comissão de fiscalização.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

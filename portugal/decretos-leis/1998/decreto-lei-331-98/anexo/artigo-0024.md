@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Regime subsidiário
 
-Em tudo o que não se encontre expressamente previsto nos presentes Estatutos é aplicável ao IMP o regime financeiro dos organismos da Administração Pública dotados de autonomia administrativa e financeira.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

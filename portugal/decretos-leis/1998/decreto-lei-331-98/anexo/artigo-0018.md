@@ -1,11 +1,5 @@
 ###### Artigo 18.º — Mobilidade
 
-1 - Os trabalhadores do IMP podem, qualquer que seja a natureza do seu vínculo, desempenhar funções noutras entidades, em regime de comissão de serviço, destacamento ou requisição, nos termos da lei.
+(Revogado.)
 
-2 - A requisição no IMP é suspensa durante o exercício transitório de funções noutras entidades por parte dos funcionários vinculados ao quadro especial transitório, nos termos do número anterior, sendo automaticamente retomada no termo do exercício das referidas funções.
-
-3 - Os funcionários e agentes da Administração Pública, assim como os trabalhadores de empresas públicas ou privadas e das sociedades de capitais públicos, podem exercer funções no IMP em regime de destacamento, requisição ou comissão de serviço.
-
-4 - As funções desempenhadas nos termos dos números anteriores efectuam-se com garantia do lugar de origem e sem prejuízo de quaisquer direitos, sendo, designadamente, tais funções consideradas, para efeitos de contagem de tempo de serviço, como tendo sido exercidas no lugar de origem.
-
-5 - Para efeitos do disposto no n.º 1, considera-se como remuneração do lugar de origem a auferida no IMP.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

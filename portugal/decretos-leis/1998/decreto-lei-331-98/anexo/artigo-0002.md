@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Regime
 
-O IMP rege-se pelo presente diploma e pelos seus regulamentos internos, bem como por quaisquer outras normas legais aplicáveis aos institutos públicos dotados de autonomia administrativa e financeira.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

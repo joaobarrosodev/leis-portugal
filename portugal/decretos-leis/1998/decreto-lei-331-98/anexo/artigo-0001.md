@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Natureza e sede
 
-1 - O Instituto Marítimo-Portuário, adiante designado IMP, é uma pessoa colectiva de direito público dotada de autonomia administrativa e financeira e de património próprio.
+(Revogado.)
 
-2 - O IMP tem a sua sede em Lisboa, podendo instalar delegações ou serviços em qualquer ponto do território nacional.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

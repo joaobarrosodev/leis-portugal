@@ -1,5 +1,5 @@
 ###### Artigo 15.º — Regime contratual
 
-1 - O pessoal do IMP está sujeito ao regime jurídico do contrato individual de trabalho, com as especialidades previstas nos presentes Estatutos e seus regulamentos.
+(Revogado.)
 
-2 - As condições de prestação e de disciplina do trabalho são definidas em regulamento próprio do IMP, com observância das disposições legais imperativas do regime do contrato individual de trabalho, bem como das disposições constantes de instrumentos de regulamentação colectiva de trabalho.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

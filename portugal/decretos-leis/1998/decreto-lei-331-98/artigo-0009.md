@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Encargos com aposentações do INPP
 
-1 - O fundo de aposentações do INPP, criado pelo [Decreto-Lei n.º 188/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1989-609829), de 3 de Junho, passa para a responsabilidade do IMP, sem prejuízo de os encargos com este fundo serem repartidos pelas outras entidades que venham a suceder nas atribuições dos departamentos locais do INPP, nos termos a fixar por despacho do ministro da tutela.
+(Revogado.)
 
-2 - As actuais responsabilidades do INPP por encargos com pensões pagas pela Caixa Geral de Aposentações são transferidos para o IMP, sem prejuízo do disposto no número anterior.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

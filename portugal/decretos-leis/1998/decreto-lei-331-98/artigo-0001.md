@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Criação, natureza e regime
 
-1 - É criado o Instituto Marítimo-Portuário (IMP), instituto público dotado de personalidade jurídica, autonomia administrativa e financeira e património próprio, que fica sujeito à tutela e superintendência do Ministro do Equipamento, do Planeamento e da Administração do Território.
+(Revogado.)
 
-2 - O IMP rege-se pelo presente decreto-lei e pelos respectivos Estatutos anexos ao presente diploma, do qual fazem parte integrante.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.
