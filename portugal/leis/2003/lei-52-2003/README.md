@@ -1,0 +1,16 @@
+# Lei n.º 52/2003
+
+Lei de combate ao terrorismo (em cumprimento da Decisão Quadro n.º 2002/475/JAI, do Conselho, de 13 de Junho) - décima
+
+- Identificador: `pt:dre:656128:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2003-34568575)
+- Registo no leis-portugal: `data/portugal/leis/2003/lei-52-2003.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2003-08-22 | Lei n.º 52/2003 |
