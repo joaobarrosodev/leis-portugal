@@ -54,6 +54,8 @@
 
 [Artigo 23.º — Legislação revogada](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Estatutos da PARPÚBLICA - Participações Públicas (SGPS), S. A.
 
 ### Capítulo I — Denominação, sede, duração e objecto social
@@ -241,6 +243,10 @@
 ### Capítulo VII — Disposições gerais e finais
 
 [Artigo 20.º — Caução e remuneração](anexo-v/artigo-0020.md)
+
+[Artigo 21.º — Duração do mandato](anexo-v/artigo-0021.md)
+
+[Artigo 22.º — Dissolução e liquidação](anexo-v/artigo-0022.md)
 
 ## Anexo VI — Estatutos da SAGESECUR - Sociedade de Titularização de Créditos, S. A.
 
