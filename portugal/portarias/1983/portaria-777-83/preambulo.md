@@ -18,7 +18,9 @@ O disposto na presente portaria aplica-se ao ramo de Psicologia Social do curso 
 
 (Áreas científicas e unidades de crédito)
 
-1 - As áreas científicas e as unidades de crédito que integram o plano de estudos do curso no ramo de Psicologia Social distribuem-se da seguinte forma:
+As áreas científicas e as unidades de crédito que integram o plano de estudos do curso no ramo de Psicologia Social distribuem-se da seguinte forma:
+
+> Alterado pelo/a [Portaria n.º 318/87](https://diariodarepublica.pt/dr/detalhe/portaria/318-1987-666118), publicado em 1987-04-16.
 
 I) Áreas científicas obrigatórias:
 
@@ -30,27 +32,33 @@ c) Biologia ... 6
 
 d) Ciências Sociais ... 3
 
-e) Matemática e Estatística ... 15
+e) Ciências da Educação ... 2
 
-f) Psicoterapia e Aconselhamento ... 3
+f) Matemática e Estatística ... 15
 
-g) Orientação Escolar e Profissional ... 3
+g) Psicologia Social ... 21
 
-h) Psicologia Social ... 18
+> Alterado pelo/a [Portaria n.º 318/87](https://diariodarepublica.pt/dr/detalhe/portaria/318-1987-666118), publicado em 1987-04-16.
 
 II) Áreas científicas optativas:
 
-a) Psicologia ... 14
+a) Psicologia ... 12
 
-b) Biologia ... 14
+b) Biologia ... 12
 
-c) Ciências da Educação ... 14
+c) Ciências Sociais ... 12
 
-d) Matemática e Estatística ... 14
+d) Ciências da Educação ... 12
+
+e) Matemática e Estatística ... 12
+
+> Alterado pelo/a [Portaria n.º 318/87](https://diariodarepublica.pt/dr/detalhe/portaria/318-1987-666118), publicado em 1987-04-16.
 
 III) Estágio ... 10
 
-Total ... 143
+Total ... 140
+
+> Alterado pelo/a [Portaria n.º 318/87](https://diariodarepublica.pt/dr/detalhe/portaria/318-1987-666118), publicado em 1987-04-16.
 
 3.º
 
