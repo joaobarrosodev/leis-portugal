@@ -20,6 +20,8 @@ c) Da data da recepção dos pareceres, autorizações ou aprovações emitidos 
 
 4 - O prazo referido no n.º 2 é reduzido para 45 dias se estiver em vigor a deliberação que incidiu sobre o pedido de informação prévia e o projecto com ela se conformar.
 
-5 - No caso de aprovação, a câmara municipal fixa, em função da complexidade da obra, o prazo, entre 30 e 180 dias, para o requerente apresentar os projectos referidos nas alíneas b) a h) do n.º 2 do artigo 15.º, quando exigíveis.
+5 - (Revogado).
 
-6 - A falta de apresentação dos projectos no prazo fixado implica a caducidade da aprovação do projecto de arquitectura e o arquivamento oficioso do processo.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01

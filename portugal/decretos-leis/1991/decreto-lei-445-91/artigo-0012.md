@@ -4,4 +4,6 @@
 
 2 - No caso de deliberação desfavorável, a câmara municipal indica, sempre que possível, os termos em que a mesma pode ser revista, por forma a serem cumpridas as normas estabelecidas, designadamente as constantes do plano de pormenor ou do alvará de loteamento, válido nos termos da lei.
 
-3 - A deliberação da câmara municipal é constitutiva de direitos.
+3 - A deliberação da câmara municipal é constitutiva de direitos, e da respectiva notificação deve constar obrigatoriamente a indicação das entidades cujos pareceres, autorizações ou aprovações, bem como a respectiva natureza, condicionem a licença a emitir e dos prazos legais para a respectiva emissão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01

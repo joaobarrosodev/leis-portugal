@@ -1,28 +1,22 @@
-###### Artigo 30.º — Alteração ao uso fixado em alvará de licença de utilização
+###### Artigo 30.º — Alteração ao uso fixado na licença de utilização
 
 1 - A alteração ao uso fixado em licença de utilização carece de aprovação pela câmara municipal e pelas demais entidades a que alude o artigo 48.º nas situações aí previstas, dando origem à emissão de nova licença de utilização.
 
-2 - Quando a alteração ao uso implique a realização de obras sujeitas a licenciamento, a emissão de novo alvará de licença de utilização obedece ao processo de licenciamento previsto nos artigos 10.º a 29.º
+2 - A emissão de nova licença é feita mediante requerimento do interessado e obedece ao regime previsto nos artigos 10.º a 29.º quando haja lugar à realização de obras sujeitas a licenciamento.
 
-3 - Quando não haja lugar à execução de obras, a emissão de novo alvará de licença depende de requerimento do interessado que especifique:
+3 - Quando haja lugar à realização de obras não sujeitas a licenciamento ou quando a alteração ao uso não implique a realização de obras, a emissão de nova licença é precedida de vistoria municipal, destinada a verificar se o edifício ou a fracção reúne os requisitos legais e regulamentares para a utilização pretendida.
 
-a) A identificação do prédio ou fracção cujo uso se pretende alterar;
+4 - O requerimento do interessado, na situação prevista no número anterior, deve mencionar o uso pretendido e ser acompanhado dos seguintes elementos:
 
-b) O número do anterior alvará de licença de utilização e o uso nele previsto;
+a) Planta do edifício ou da fracção, com identificação do respectivo prédio;
 
-c) O uso pretendido.
+b) Documento comprovativo da legitimidade do requerente para requerer a alteração pretendida;
 
-4 - O requerimento referido no número anterior deve ser acompanhado de:
-
-a) Documento comprovativo da legitimidade do requerente para requerer a alteração pretendida;
-
-b) Planta do edifício ou da fracção cujo uso se pretende alterar;
-
-c) Cópia do alvará de licença de utilização anterior.
+c) Cópia do anterior alvará de licença de utilização, quando exigível, ou identificação do mesmo, com o número e a data da emissão.
 
 5 - Caso o novo uso careça de aprovação da administração central, a câmara municipal promove a consulta às entidades que, nos termos da lei, se devam pronunciar.
 
-6 - A emissão do novo alvará de licença de utilização é precedida de vistoria municipal, destinada a verificar se a edificação ou fracção reúne os requisitos legais e regulamentares para a utilização pretendida.
+6 - À emissão da nova licença e respectivo alvará aplica-se o disposto no artigo 26.º
 
 7 - O novo alvará de licença de utilização é emitido nos 20 dias posteriores à realização da vistoria a que se refere o número anterior.
 
@@ -34,4 +28,8 @@ b) Não tenham sido pagas as taxas devidas;
 
 c) O auto de vistoria conclua em sentido desfavorável.
 
-9 - Na ausência ou recusa injustificada de emissão do novo alvará, aplica-se o disposto nos n.os 5, 6 e 7 do artigo 21.º
+9 - Na ausência ou recusa injustificada de emissão do novo alvará, aplica-se o disposto aos n.os 8 e 9 do artigo 26.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 29/92 - Diário da República n.º 205/1992, Série I-A de 1992-09-05](https://diariodarepublica.pt/dr/detalhe/lei/29-1992-235289), em vigor a partir de 1991-09-10

@@ -1,23 +1,15 @@
 ###### Artigo 21.º — Alvará de licença de construção
 
-1 - A câmara municipal emite o alvará de licença de construção no prazo de 30 dias a contar do requerimento do interessado e desde que se mostrem pagas ou depositadas em instituição bancária, à ordem da câmara municipal, as taxas e demais quantias devidas nos termos da lei.
+1 - O requerente deve, no prazo de um ano a contar da data da notificação da deliberação referida no artigo anterior, apresentar os elementos identificados em portaria conjunta dos Ministros do Planeamento e da Administração do Território e das Obras Públicas, Transportes e Comunicações para efeitos da emissão do alvará de licença de construção, da qual é condição de eficácia.
 
-2 - O requerimento deve ser acompanhado de:
+2 - A competência para a admissão do alvará de licença de construção é do presidente da câmara, com a faculdade de delegação nos vereadores ou nos directores de serviço, emissão que deve ter lugar no prazo de 30 dias a contar da apresentação dos elementos referidos no número anterior e desde que se mostrem pagas as taxas devidas nos termos da lei.
 
-a) Apólice de seguro de construção que cubra a responsabilidade civil por danos causados na execução da obra e, nomeadamente, os danos decorrentes do incumprimento ou de cumprimento defeituoso do projecto, nos termos a definir em decreto regulamentar;
+3 - Em caso de recusa do recebimento das taxas devidas, o requerente, para os efeitos previstos no número anterior, pode depositá-las em instituição de crédito, à ordem da câmara municipal, ou provar que se encontra garantido o seu pagamento mediante caução ou seguro-caução de montante calculado nos termos do regulamento referido do n.º 2 do artigo 68.º, quando a câmara municipal não tenha procedido à liquidação das mesmas.
 
-b) Apólice de seguro que cubra a responsabilidade pela reparação dos danos emergentes de acidentes de trabalho, nos termos previstos na Lei n.º 2127, de 3 de Agosto de 1965;
+4 - A recusa de emissão do alvará só pode basear-se na inexistência ou na caducidade da licença ou no incumprimento das formalidades previstas nos números anteriores.
 
-c) Alvará de industrial de construção civil correspondente ao valor total da obra projectada, nos termos previstos no Decreto-Lei n.º 100/88, de 23 de Março.
+5 - No caso de execução faseada da obra, nos termos do disposto no n.º 4 do artigo 17.º-A, é aplicável ao licenciamento de cada fase o disposto nos números anteriores.
 
-3 - No caso de execução faseada da obra, nos termos do disposto no n.º 6 do artigo 15.º, é aplicável ao licenciamento de cada fase o previsto nos números anteriores.
+6 - O alvará de licença de construção é título bastante para instruir os pedidos de ligação das redes de saneamento, de abastecimento de água, gás e electricidade e de telecomunicações, podendo os requerentes optar, mediante autorização das entidades fornecedoras, pela realização das obras indispensáveis à sua concretização nas condições regulamentares e técnicas definidas por aquelas entidades.
 
-4 - A recusa de emissão do alvará só pode basear-se na inexistência ou caducidade do licenciamento ou no incumprimento dos trâmites e formalidades referidos nos n.os 1 e 2.
-
-5 - Se houver falta ou recusa injustificada de emissão do alvará de licença de construção, o interessado pode promover em tribunal, nos termos do artigo 62.º, o reconhecimento dos direitos a titular.
-
-6 - Quando o interessado tenha obtido em tribunal o reconhecimento dos direitos, a emissão do correspondente alvará de licença de construção constitui dever de execução de sentença.
-
-7 - Cumprido o disposto no número anterior, o alvará de licença de construção deve ser emitido no prazo de 45 dias a contar do trânsito em julgado da sentença, sem o que o interessado poderá, imediatamente, solicitar ao tribunal a declaração dos actos e operações em que a execução deve consistir, seguindo-se os demais termos do respectivo processo.
-
-8 - Em caso de emissão de alvará em execução de sentença, o interessado apresenta os documentos referidos no n.º 2 nos 15 dias posteriores ao trânsito em julgado da sentença, caso ainda não o tenha feito aquando da entrega do requerimento a que se refere o n.º 1.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01

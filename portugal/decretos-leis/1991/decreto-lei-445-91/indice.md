@@ -20,7 +20,7 @@
 
 [Artigo 8.º — Publicitação dos pedidos de licenciamento de obras](artigo-0008.md)
 
-[Artigo 9.º — Publicitação da licença de construção](artigo-0009.md)
+[Artigo 9.º — Publicitação do alvará de licença de construção](artigo-0009.md)
 
 ### Capítulo II — Processo de licenciamento
 
@@ -46,31 +46,33 @@
 
 [Artigo 17.º — Apreciação do projecto de arquitectura](artigo-0017.md)
 
-[Artigo 18.º — Consultas no âmbito dos projectos das especialidades](artigo-0018.md)
+[Artigo 17.º-A — Apresentação dos projectos das especialidades](artigo-0017-a.md)
 
-[Artigo 19.º — Deliberação final](artigo-0019.md)
+[Artigo 18.º — Escavações](artigo-0018.md)
 
-[Artigo 20.º — Caducidade da deliberação](artigo-0020.md)
+[Artigo 19.º — Consultas no âmbito dos projectos das especialidades](artigo-0019.md)
+
+[Artigo 20.º — Licença de construção](artigo-0020.md)
 
 [Artigo 21.º — Alvará de licença de construção](artigo-0021.md)
 
 [Artigo 22.º — Especificações do alvará de licença de construção](artigo-0022.md)
 
-[Artigo 23.º — Caducidade do alvará](artigo-0023.md)
+[Artigo 23.º — Caducidade da licença de construção](artigo-0023.md)
 
 [Artigo 24.º — Fiscalização da obra](artigo-0024.md)
 
 [Artigo 25.º — Livro de obra](artigo-0025.md)
 
-[Artigo 26.º — Alvará de licença de utilização](artigo-0026.md)
+[Artigo 26.º — Licença e alvará de utilização](artigo-0026.md)
 
 [Artigo 27.º — Vistoria](artigo-0027.md)
 
 [Artigo 28.º — Especificações do alvará de licença de utilização](artigo-0028.md)
 
-[Artigo 29.º — Alterações ao projecto](artigo-0029.md)
+[Artigo 29.º — Alterações durante a execução da obra](artigo-0029.md)
 
-[Artigo 30.º — Alteração ao uso fixado em alvará de licença de utilização](artigo-0030.md)
+[Artigo 30.º — Alteração ao uso fixado na licença de utilização](artigo-0030.md)
 
 #### Secção II — Em área abrangida por plano de urbanização
 
@@ -132,11 +134,17 @@
 
 [Artigo 50.º — Licença de funcionamento](artigo-0050.md)
 
+#### Secção VI — Licenciamento de obras de demolição
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01
+
+[Artigo 50.º-A — Demolições](artigo-0050-a.md)
+
 ### Capítulo III — Fiscalização e sanções
 
 [Artigo 51.º — Competência para fiscalizar](artigo-0051.md)
 
-[Artigo 52.º — Nulidade do licenciamento](artigo-0052.md)
+[Artigo 52.º — Invalidade do licenciamento](artigo-0052.md)
 
 [Artigo 53.º — Participação](artigo-0053.md)
 
@@ -145,6 +153,8 @@
 [Artigo 55.º — Sanções acessórias](artigo-0055.md)
 
 [Artigo 56.º — Responsabilidade dos funcionários e agentes da Administração Pública](artigo-0056.md)
+
+[Artigo 56.º-A — Falsas declarações ou informações dos técnicos e dos autores de projectos](artigo-0056-a.md)
 
 [Artigo 57.º — Embargo](artigo-0057.md)
 
@@ -158,7 +168,9 @@
 
 [Artigo 61.º — Actos tácitos](artigo-0061.md)
 
-[Artigo 62.º — Reconhecimento de direitos em caso de deferimento tácito](artigo-0062.md)
+[Artigo 61.º-A — Promoção das consultas](artigo-0061-a.md)
+
+[Artigo 62.º — Intimação judicial para um comportamento](artigo-0062.md)
 
 [Artigo 63.º — Indeferimento](artigo-0063.md)
 
@@ -168,20 +180,30 @@
 
 [Artigo 66.º — Relação das disposições legais referentes à construção](artigo-0066.md)
 
-[Artigo 67.º — Qualificação dos técnicos autores de projectos](artigo-0067.md)
+[Artigo 67.º — Qualificação dos técnicos](artigo-0067.md)
+
+[Artigo 67.º-A — Identificação dos técnicos autores dos projectos de arquitectura e do técnico responsável pela direcção técnica da obra](artigo-0067-a.md)
 
 [Artigo 68.º — Taxas](artigo-0068.md)
+
+[Artigo 68.º-A — Regulamentos municipais](artigo-0068-a.md)
+
+[Artigo 68.º-B — Competência para a verificação do cumprimento do Regulamento de Segurança contra Incêndios em Edifícios de Habitação.](artigo-0068-b.md)
 
 [Artigo 69.º — Regime das notificações e comunicações](artigo-0069.md)
 
 [Artigo 70.º — Responsabilidade civil](artigo-0070.md)
 
-[Artigo 71.º — Estatística dos alvarás](artigo-0071.md)
+[Artigo 71.º — Elementos estatísticos](artigo-0071.md)
 
 [Artigo 72.º — Regime transitório](artigo-0072.md)
 
 [Artigo 73.º — Revogação](artigo-0073.md)
 
+[Artigo 73.º-A — Edifícios inacabados](artigo-0073-a.md)
+
 [Artigo 74.º — Regiões Autónomas](artigo-0074.md)
 
 [Artigo 75.º — Entrada em vigor](artigo-0075.md)
+
+[Assinatura](assinatura.md)

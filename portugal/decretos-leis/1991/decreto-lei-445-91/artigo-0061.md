@@ -1,7 +1,7 @@
 ###### Artigo 61.º — Actos tácitos
 
-1 - A falta de deliberação, aprovação ou autorização nos prazos fixados no presente diploma vale como deferimento, salvo o disposto no número seguinte.
+1 - A falta de decisão, aprovação ou autorização nos prazos fixados no presente diploma corresponde ao deferimento tácito da respectiva pretensão.
 
-2 - Quando o processo de licenciamento não esteja instruído com os pareceres vinculativos, autorizações ou aprovações exigidos por lei, a falta de deliberação final da câmara municipal sobre o pedido dentro dos prazos fixados vale como indeferimento.
+2 - A falta de decisão sobre quaisquer reclamações ou recursos graciosos que tenham por objecto actos praticados nos procedimentos previstos no presente diploma corresponde ao seu deferimento tácito.
 
-3 - A falta de decisão sobre quaisquer reclamações ou recursos graciosos que tenham por objecto actos realizados no processo vale como deferimento.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01

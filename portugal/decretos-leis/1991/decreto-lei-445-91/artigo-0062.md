@@ -1,19 +1,29 @@
-###### Artigo 62.º — Reconhecimento de direitos em caso de deferimento tácito
+###### Artigo 62.º — Intimação judicial para um comportamento
 
-1 - A câmara municipal, a requerimento do interessado, pode reconhecer a existência de deferimento tácito e os respectivos direitos constituídos.
+1 - Nos casos de deferimento, expresso ou tácito, de pedidos de licenciamento, perante recusa injustificada ou falta de emissão do alvará respectivo, pode o interessado pedir ao tribunal administrativo do círculo a intimação da autoridade competente para proceder à referida emissão.
 
-2 - O reconhecimento dos direitos constituídos em caso de deferimento tácito do pedido de licenciamento de obras e de utilização de edifícios pode igualmente ser obtido através de acção proposta nos tribunais administrativos de círculo.
+2 - É condição do conhecimento do pedido de intimação referido no número anterior o pagamento ou o depósito das taxas devidas, nos termos do disposto nos n.os 2 e 3 do artigo 21.º ou dos n.os 7 e 8 do artigo 26.º
 
-3 - Proposta a acção de reconhecimento de direitos referida no número anterior, a cuja petição devem ser juntos todos os elementos de prova de que o autor disponha, o juiz ordena a citação da câmara municipal para responder, no prazo de 15 dias, e, seguidamente, ouvido o Ministério Público e concluídas as diligências que se mostrem necessárias, profere sentença.
+3 - O requerimento de intimação deve ser instruído com os seguintes documentos:
 
-4 - As acções de reconhecimento de direitos reguladas no número anterior têm carácter urgente.
+a) Cópia do requerimento para a prática do acto devido;
 
-5 - Quando o interessado tenha obtido em tribunal o reconhecimento dos direitos conferidos pelo licenciamento de obras ou de utilização de edifícios, a emissão do correspondente alvará constitui dever de execução de sentença.
+b) Cópia da notificação do deferimento expresso, quando a ele tenha havido lugar;
 
-6 - Nas acções de reconhecimento de direitos previstos no presente artigo em tudo o que nele não está expressamente regulado é aplicável o disposto nos artigos 6.º, 69.º, 70.º e 115.º do Decreto-Lei n.º 267/85, de 16 de Julho, com excepção do n.º 2 do artigo 69.º
+c) Cópia do pedido de licenciamento e dos elementos referidos no n.º 1 do artigo 15.º, no caso de deferimento tácito.
 
-7 - O disposto no presente artigo é também aplicável às acções em que se requeira o reconhecimento do direito à emissão do alvará, nos casos em que, havendo deferimento dos pedidos de licenciamento de obras e de utilização de edifícios, a câmara municipal se recuse a emitir o competente alvará.
+4 - Ao pedido de intimação referido no n.º 1 aplica-se o disposto no artigo 6.º, n.os 1 e 2 do artigo 87.º, n.os 1, 3 e 4 do artigo 88.º e artigo 115.º do Decreto-Lei n.º 267/85, de 16 de Julho.
 
-8 - Não é admissível invocar causa legítima de inexecução das sentenças que reconheçam os direitos a que se referem os n.os 2 e 7.
+5 - O recurso da decisão que haja intimado à emissão de alvará tem efeito suspensivo.
 
-9 - As acções previstas no presente artigo devem ser propostas no prazo de seis meses a contar do conhecimento do facto que lhe serve de fundamento, sob pena de caducidade, e a sua propositura suspende o decurso dos prazos de caducidade das deliberações camarárias.
+6 - O efeito meramente devolutivo do recurso pode, porém, ser requerido pelo recorrido, ou concedido oficiosamente pelo tribunal, caso do recurso resultem indícios da ilegalidade da sua interposição ou de improcedência do mesmo, devendo o juiz relator decidir esta questão, quando a ela houver lugar, no prazo de 10 dias.
+
+7 - Há lugar à responsabilidade civil, nos termos dos artigos 90.º e 91.º do Decreto-Lei n.º 100/84, de 31 de Março, quando a autoridade competente não cumpra espontaneamente a sentença que haja intimado à emissão do alvará.
+
+8 - A certidão da sentença transitada em julgado que haja intimado à emissão do alvará substitui, para todos os efeitos previstos no presente diploma, nomeadamente para os pedidos de ligação das redes de saneamento, de abastecimento e de telecomunicações, o alvará não emitido.
+
+9 - As associações representativas dos industriais de construção civil e obras públicas e dos promotores imobiliários têm legitimidade processual para intentar, em nome dos seus associados, os pedidos de intimação previstos no presente artigo.
+
+10 - Os pedidos de intimação previstos no presente artigo devem ser propostos no prazo de seis meses a contar do conhecimento do facto que lhes serve de fundamento, sob pena de caducidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01

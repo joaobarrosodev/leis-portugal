@@ -1,5 +1,7 @@
 ###### Artigo 45.º — Disposições aplicáveis
 
-1 - Ao licenciamento municipal em área não abrangida por plano municipal de ordenamento do território ou alvará de loteamento é aplicável o previsto nos artigos 14.º, 16.º e 18.º a 30.º, em matéria de requerimento, saneamento e apreciação liminar, consultas no âmbito dos projectos das especialidades, deliberação final, caducidade da deliberação, alvará de licença de construção, especificações do alvará de licença de construção, caducidade do alvará, fiscalização da obra, livro de obra, alvará de licença de utilização, vistoria, especificações do alvará de licença de utilização, alterações ao projecto e alterações ao uso fixado em alvará de licença de utilização.
+1 - Ao pedido de licenciamento relativo a obra situada em área não abrangida por plano municipal de ordenamento do território ou alvará de loteamento é aplicável o disposto nos artigos 14.º, 16.º e 17.º-A a 30.º
 
 2 - É ainda aplicável o disposto no artigo 35.º em matéria de consultas, com excepção do prazo previsto no n.º 4, que é alargado para 60 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01
