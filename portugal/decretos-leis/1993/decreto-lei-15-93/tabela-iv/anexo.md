@@ -124,7 +124,11 @@ Triazolam - 8-cloro-6-(2-clorofenil)-1-metil-4H-[1,2,4] triazol [4,3-(alfa)] [1,
 
 Vinilbital - ácido 5-(1-metilbutil)-5 vinilbarbitúrico.
 
+zolpidem {N, N, 6-trimetil-2-(ró)-tolilimidazol [1,2-(alfa)] piridina-3-acetamida}
+
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2004 - Diário da República n.º 110/2004, Série I-A de 2004-05-11](https://diariodarepublica.pt/dr/detalhe/lei/17-2004-264356), em vigor a partir de 2004-05-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 69/2001 - Diário da República n.º 47/2001, Série I-A de 2001-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2001-385468), em vigor a partir de 2001-02-25
 

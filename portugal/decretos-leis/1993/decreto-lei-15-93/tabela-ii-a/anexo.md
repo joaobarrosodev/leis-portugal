@@ -58,7 +58,11 @@ Tenociclidina, TCP - 1-[1-(2-tienil) ciclo-hexil] piperidina.
 
 TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 
+2C-B (4-bromo-2,5-dimetoxifenetilamina), GHB ((gama)-ácido hidroxibutírico)
+
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2004 - Diário da República n.º 110/2004, Série I-A de 2004-05-11](https://diariodarepublica.pt/dr/detalhe/lei/17-2004-264356), em vigor a partir de 2004-05-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/47-2003-656131), em vigor a partir de 2003-08-23
 

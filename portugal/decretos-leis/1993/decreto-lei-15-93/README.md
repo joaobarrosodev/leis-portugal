@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-01-16 | Lei n.º 3/2003 |
 | 2003-08-23 | Lei n.º 47/2003 |
 | 2004-04-01 | Lei n.º 11/2004 |
+| 2004-05-12 | Lei n.º 17/2004 |
