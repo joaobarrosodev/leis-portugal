@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-04-09 | Directiva 83/129/CEE do Conselho, de 28 de Março de 1983 |
+| 1989-06-15 | leis-portugal (ato por identificar) |
