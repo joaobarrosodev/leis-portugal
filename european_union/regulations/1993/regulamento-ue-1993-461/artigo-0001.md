@@ -1,0 +1,7 @@
+###### Artigo 1°
+
+1. O preço de mercado a estabelecer com base na grelha comunitária de classificação das carcaças de ovinos, referido no n° 1 do artigo 7° do Regulamento (CEE) n° 2137/92, será o preço pago ao fornecedor pelos borregos de origem comunitária, à entrada do matadouro, sem o IVA. Este preço é expresso por 100 quilogramas de peso de carcaça, apresentada conforme a apresentação de referência mencionada no artigo 2° do referido regulamento, pesada e classificada no gancho do matadouro.
+
+2. O peso a tomar em consideração será o da carcaça, a quente, corrigido de forma a ter em conta a perda de peso durante a refrigeração. Os Estados-membros informarão a Comissão dos factores de correcção que utilizarem.
+
+3. No caso de a apresentação da carcaça, após pesagem e classificação no gancho, diferir da apresentação de referência, o seu peso será ajustado pelos Estados-membros, mediante a utilização de factores de correcção, tal como previsto no artigo 2° do Regulamento (CEE) n° 2137/92. Os Estados-membros notificarão a Comissão dos factores de correcção utilizados. Todavia, relativamente às categorias A e B referidas no anexo III do mesmo regulamento, os Estados-membros podem comunicar os preços, por 100 quilogramas, para a apresentação corrente destas carcaças. Nesse caso, os Estados-membros informarão a Comissão das diferenças entre essa apresentação e a apresentação de referência.

@@ -1,0 +1,7 @@
+###### Artigo 2°
+
+1. Os Estados-membros cuja produção de carne de ovino exceda 200 toneladas por ano comunicarão à Comissão, antes de 15 de Março de 1993, a lista confidencial dos matadouros e/ou outros estabelecimentos participantes no estabelecimento dos preços de acordo com a grelha comunitária, a seguir designados estabelecimentos participantes, acompanhada de uma indicação da produção anual aproximada desses matadouros e/ou estabelecimentos participantes.
+
+2. A partir de 8 de Abril de 1993, o mais tardar, os Estados-membros referidos no n° 1 comunicarão à Comissão, o mais tardar às quintas-feiras, e relativamente a todos os matadouros e/ou estabelecimentos participantes, o preço médio em moeda nacional de cada qualidade de borrego da grelha comunitária, registado durante a semana anterior àquela em que é dada a informação, com indicação da importância relativa a de cada qualidade. No entanto, se uma qualidade representar menos de 1 % do total, não é necessário comunicar o seu preço. Os Estados-membros comunicarão igualmente à Comissão o preço médio, numa base ponderal, de todos os borregos classificados em cada grelha utilizada para efeitos da comunicação de preços.
+
+Todavia, os Estados-membros podem subdividir os preços comunicados por classes de conformação a camada de gordura previstas no anexo, numa base ponderal. O termo « qualidade » é definido como a combinação das classes de conformação e de camada de gordura.
