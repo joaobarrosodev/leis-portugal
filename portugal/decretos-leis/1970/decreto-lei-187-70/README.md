@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1970-04-30 | Decreto-Lei n.º 187/70 |
 | 1980-01-05 | Decreto-Lei n.º 524/79 |
+| 1987-12-02 | Decreto-Lei n.º 366/87 |
