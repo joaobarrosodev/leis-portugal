@@ -1,0 +1,5 @@
+###### Artigo 5.º — Transferência de património edificado para os municípios
+
+1 - O Instituto de Gestão e Alienação do Património Habitacional do Estado (IGAPHE) pode, sem exigir qualquer contrapartida e sem sujeição às formalidades previstas no artigo 3.º, transferir para os municípios, empresas municipais ou de capital maioritariamente municipal, ou para instituições particulares de solidariedade social ou para pessoas colectivas de utilidade pública administrativa, desde que prossigam fins assistenciais e demonstrem capacidade para gerir os agrupamentos habitacionais ou bairros a transferir, a propriedade de prédios ou suas fracções que constituem agrupamentos habitacionais ou bairros, incluindo os espaços existentes de uso público, equipamentos, arruamentos e restantes infra-estruturas, bem como os direitos e obrigações a estes relativos e aos fogos em regime de propriedade resolúvel.
+
+2 - A transferência do património referida no número anterior efectua-se por auto de cessão de bens, o qual constituirá título bastante de prova para todos os efeitos legais, incluindo os de registo.
