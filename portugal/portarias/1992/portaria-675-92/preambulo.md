@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia e município de Arruda dos Vinhos, com uma área de 2374 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Arruda dos Vinhos, com a área de 2085,0233 ha.
+
+> Alterado pelo/a [Portaria n.º 857/97](https://diariodarepublica.pt/dr/detalhe/portaria/857-1997-644511), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 857/97](https://diariodarepublica.pt/dr/detalhe/portaria/857-1997-644511), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores de Arruda dos Vinhos (registo na Direcção-Geral das Florestas n.º 3.889.91), com sede no Casal do Telheiro, Arruda dos Vinhos, a zona de caça associativa de Arruda dos Vinhos (processo n.º 993 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 16 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/156b00/32433243.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/47974797.pdf)
