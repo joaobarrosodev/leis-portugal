@@ -4,6 +4,8 @@
 
 2 - A gravidade da situação financeira da empresa referida no número anterior afere-se, nomeadamente, pela viabilidade económico-financeira da mesma, pela fiabilidade das garantias de que dispõe, pela evolução da sua situação líquida, bem como pelas disponibilidades necessárias ao exercício da sua actividade corrente.
 
-3 - Em caso de revogação da autorização, é aplicável o disposto no artigo 20.º
+3 - À revogação da autorização prevista no n.º 1 aplica-se, nomeadamente, o disposto no artigo 20.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -14,6 +14,8 @@ e) Ser revogada pelas autoridades do país da sede da empresa a autorização de
 
 f) A sucursal violar as leis ou os regulamentos que disciplinam a sua actividade, por modo a pôr em risco os interesses dos segurados ou as condições normais de funcionamento do mercado segurador.
 
-2 - À revogação da autorização das sucursais a que se refere a presente secção aplica-se o disposto nos n.os 2, 3, 4 e 6 do artigo 20.º
+2 -  À revogação da autorização das sucursais a que se refere a presente secção aplica-se, com as devidas adaptações, o previsto para a revogação da autorização das empresas de seguros com sede em Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

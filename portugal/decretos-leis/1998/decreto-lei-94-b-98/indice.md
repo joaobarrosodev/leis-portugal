@@ -312,6 +312,36 @@
 
 [Artigo 120.º — Designação de comissão de fiscalização](artigo-0120.md)
 
+[Artigo 120.º-A — Publicidade](artigo-0120-a.md)
+
+##### Subsecção I — Dimensão transfronteiras
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
+
+[Artigo 120.º-B — Âmbito](artigo-0120-b.md)
+
+[Artigo 120.º-C — Lei aplicável](artigo-0120-c.md)
+
+[Artigo 120.º-D — Produção de efeitos](artigo-0120-d.md)
+
+[Artigo 120.º-E — Delimitação da decisão administrativa relativa ao saneamento](artigo-0120-e.md)
+
+[Artigo 120.º-F — Informação às autoridades de supervisão dos demais Estados membros](artigo-0120-f.md)
+
+[Artigo 120.º-G — Publicação](artigo-0120-g.md)
+
+[Artigo 120.º-H — Empresas de seguros com sede nos demais Estados membros](artigo-0120-h.md)
+
+[Artigo 120.º-I — Informação relativa ao saneamento de empresa de seguros com sede noutro Estado membro](artigo-0120-i.md)
+
+[Artigo 120.º-J — Remissão](artigo-0120-j.md)
+
+##### Subsecção II — Sucursais em Portugal de empresas de seguros com sede fora do território da Comunidade Europeia
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
+
+[Artigo 120.º-L — Regime](artigo-0120-l.md)
+
 [Artigo 121.º — Regimes gerais de recuperação de empresas e falência](artigo-0121.md)
 
 [Artigo 122.º — Aplicação de sanções](artigo-0122.md)
