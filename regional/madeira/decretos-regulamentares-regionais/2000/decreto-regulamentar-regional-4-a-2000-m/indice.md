@@ -14,4 +14,20 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I
+
+[Mapa I — Serviços dependentes do Secretário Regional](mapa-i/anexo.md)
+
+[Mapa II — Direcção Regional de Obras Públicas](mapa-ii/anexo.md)
+
+[Mapa III — Direcção Regional do Ambiente](mapa-iii/anexo.md)
+
+[Mapa IV — Direcção Regional de Saneamento Básico](mapa-iv/anexo.md)
+
+[Mapa V — Direcção Regional de Estradas](mapa-v/anexo.md)
+
+[Mapa VI — Direcção Regional de Urbanismo](mapa-vi/anexo.md)
+
+[Mapa VII — Quadro do pessoal afecto ao Sistema Regional de Gestão e Abastecimento de Água da Região Autónoma da Madeira](mapa-vii/anexo.md)
