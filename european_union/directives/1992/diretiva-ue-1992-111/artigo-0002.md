@@ -1,0 +1,7 @@
+###### Artigo 2.º
+
+1. A partir de 1 de Janeiro de 1993, e por um período de dois anos que não pode ser prorrogado, o Reino da Espanha e a República Italiana são autorizados a aplicar disposições em derrogação do princípio da dedução imediata previsto no n.o 2, primeiro parágrafo, do artigo 18.o Essas disposições não poderão ter como efeito atrasar em mais de um mês o momento em que, após a constituição do direito à dedução, este pode ser exercido por força do n.o 1 do artigo 18.o
+
+Todavia, em relação aos sujeitos passivos que apresentem as declarações previstas no n.o 4 do artigo 22.o para períodos fiscais trimestrais, o Reino de Espanha e a República Italiana são autorizados a prever que o direito à dedução já constituído, que, em aplicação do n.o 1 do artigo 18.o, poderia ser exercido durante um dado trimestre, apenas seja exercido no trimestre seguinte. Esta disposição só se aplica desde que o Reino de Espanha e a República Italiana autorizem estes sujeitos passivos a optar pela apresentação de declarações mensais.
+
+2. Em derrogação ao n.o 10, terceiro parágrafo, do artigo 15.o, a República Portuguesa, a República Francesa, o Reino dos Países Baixos e a República Federal da Alemanha são autorizados a revogar, o mais tardar em 1 de Outubro de 1993, o procedimento de reembolso nos casos em que este é proibido pela presente directiva, para os contratos celebrados após 31 de Dezembro de 1992.
