@@ -488,8 +488,4 @@
 
 [Artigo 181.º — Taxas](anexo/artigo-0181.md)
 
-[1 Nota geral](anexo/1-nota-geral.md)
-
-[2 Nota](anexo/2-nota.md)
-
-[3 Nota](anexo/3-nota.md)
+[Assinatura](anexo/assinatura.md)
