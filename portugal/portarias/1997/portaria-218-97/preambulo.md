@@ -28,7 +28,13 @@ d) Projecto do contrato;
 
 e) Cálculo do acréscimo das dotações de carga que se torne necessário à execução do contrato.
 
-6.º As empresas que, em 31 de Dezembro de 1996, detinham veículos licenciados com tonelagem superior a 90% da dotação de carga atribuída podem, através de requerimento fundamentado, pedir aumentos suplementares de dotação de carga que sejam necessários para o licenciamento de novos veículos.
+6.º As empresas de transporte público rodoviário de mercadorias, já detentoras de dotação de carga, podem, através de requerimento devidamente fundamentado, pedir aumentos suplementares de dotações de carga, nos seguintes casos:
+
+a) Quando sejam necessários para o licenciamento de novos veículos;
+
+b) Quando sejam necessários para o licenciamento, em âmbito nacional, de veículos já licenciados para o transporte internacional e que não se encontram plenamente utilizados.
+
+> Alterado pelo/a [Portaria n.º 817/97](https://diariodarepublica.pt/dr/detalhe/portaria/817-1997-643712), publicado em 1997-09-05.
 
 Ministério do Equipamento, do Planeamento e da Administração do Território.
 
