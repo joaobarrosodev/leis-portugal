@@ -1,0 +1,3 @@
+###### Artigo 9.º — Referência às directivas
+
+A adopção de regras técnicas pela legislação nacional deve fazer referência à Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0034" title="Link para Directiva da Comunidade Europeia">98/34/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Junho, com as alterações introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0048" title="Link para Directiva da Comunidade Europeia">98/48/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Julho.
