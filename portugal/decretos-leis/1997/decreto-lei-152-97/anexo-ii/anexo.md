@@ -10,7 +10,7 @@ i) Lagos, cursos de água e afluentes de lagos/albufeiras/baías fechadas cujas 
 
 ii) Estuários, baías e outras águas costeiras cujas águas têm uma fraca renovação ou que recebem grandes quantidades de nutrientes. As descargas de pequenas aglomerações têm geralmente pouca importância nessas zonas, mas, no caso de grandes aglomerações, deve proceder-se à remoção do fósforo e ou azoto, excepto se se demonstrar que a remoção não terá qualquer efeito no nível de eutrofização;
 
-b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  <a href="eurlex.asp?ano=1975&id=375L0440" title="  Link para Directiva da Comunidade Europeia">75/440/CEE</`��,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
+b) Águas doces de superfície destinadas à captação de água potável cujo teor em nitratos possa exceder a concentração de nitrato estabelecida nas disposições pertinentes da Directiva n.º  <a href="eurlex.asp?ano=1975&id=375L0440" title="  Link para Directiva da Comunidade Europeia!�75/440/CEE</`������������,  de 16 de Julho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável, se não forem tomadas medidas de protecção;
 
 c) Zonas em que é necessário outro tratamento para além do previsto no artigo 5.º para cumprir o disposto nas directivas do Conselho.
 
@@ -26,7 +26,13 @@ Lista de identificação
 
 Zonas sensíveis - Águas doces superficiais e estuários
 
-(ver documento original)
+(ver quadro no documento original)
+
+MAPA
+
+Zonas sensíveis e respectivas bacias hidrográficas
+
+(ver mapa no documento original)
 
 Zonas menos sensíveis - águas costeiras
 
@@ -35,5 +41,7 @@ Zonas menos sensíveis - águas costeiras
 2 - Todas as águas costeiras dos arquipélagos dos Açores e da Madeira.
 
 (ver mapa no documento original)
+
+> Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 172/2001 - Diário da República n.º 122/2001, Série I-A de 2001-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2001-332415), em vigor a partir de 2001-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 261/99 - Diário da República n.º 156/1999, Série I-A de 1999-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1999-374613), em vigor a partir de 1999-07-12
