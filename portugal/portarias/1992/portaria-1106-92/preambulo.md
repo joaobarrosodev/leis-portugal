@@ -8,7 +8,9 @@ Ao abrigo do disposto nos artigos 15.º e 16.º do Decreto-Lei n.º 348/88, de 3
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º É autorizada a importação de batata-semente da variedade Kennebec originária do Canadá durante o período de 1 de Novembro a 31 de Dezembro de 1992, último dia de entrada na Comunidade.
+1.º É autorizada a importação de batata-semente de variedade Kennebec originária do Canadá, durante o período de 1 de Novembro de 1992 a 31 de Março de 1993.
+
+> Alterado pelo/a [Portaria n.º 229/93](https://diariodarepublica.pt/dr/detalhe/portaria/229-1993-657636), publicado em 1993-02-25.
 
 2.º As condições fitossanitárias a que deve obedecer a batata-semente importada nos termos do número anterior são as que constam da Decisão da Comissão n.º [89/599/CEE](http://data.europa.eu/eli/dec/1989/599/oj?locale=pt), de 9 de Novembro de 1989.
 
