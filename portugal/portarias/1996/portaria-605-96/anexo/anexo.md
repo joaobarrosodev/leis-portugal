@@ -14,7 +14,11 @@ As soldas devem ser bem banhadas ou corridas e estar dentro dos toques legais.
 
 1.3 - Matéria-prima:
 
-A matéria-prima a utilizar deve ter um toque legal.
+a) A matéria-prima a utilizar deve ter um toque legal;
+
+b) Na fabricação de artefactos em ouro é factor determinante a utilização de ouro de toque 800(por mil).
+
+> Alterado pelo/a [Portaria n.º 1034/99](https://diariodarepublica.pt/dr/detalhe/portaria/1034-1999-642971), publicado em 1999-11-24.
 
 2 - Critérios específicos:
 
@@ -51,3 +55,34 @@ Estabilidade - quando colocado numa superfície dura plana, o objecto deve mante
 Gotejar - bicos ou goteiras abertas devem verter sem escorrer ou derramar;
 
 Isolamento térmico das asas - as asas dos objectos destinados a conter líquidos quentes devem ser isoladas termicamente, se for caso disso, de acordo com a sua funcionalidade.
+
+
+2.3 - Malhas manuais:
+
+a) Conceito de malha manual. - Cadeias formadas por elos de ouro, de prata, ou de platina, encadeados entre si e soldados manualmente;
+
+b) Operações manuais. - As malhas manuais devem ser feitas totalmente à mão, com excepção dos seus terminais, da trefilagem e da laminagem;
+
+c) Soldaduras. - Sem prejuízo do estabelecido no n.º 1.2, as soldas a aplicar nas malhas devem ser da tonalidade da peça.
+
+2.4 - Bolsas de malha:
+
+a) Conceito de bolsa de malha. - Saco constituído por uma rede resultante do entrelaçamento e soldadura de argolas de fio de ouro, prata ou platina, usado nomeadamente para o transporte de moedas;
+
+b) Operações manuais. - As bolsas de malha devem ser feitas totalmente à mão, com excepção dos seus bocais, da trefilagem e da laminagem;
+
+c) Soldaduras. - Sem prejuízo do disposto no n.º 1.2, as soldas a aplicar nas bolsas de malha devem ser da tonalidade da peça.
+
+2.5 - Ocos cobertos:
+
+a) Conceito de ocos cobertos. - Peças ocas, de ouro, prata ou platina, na superfície das quais são aplicados elementos de fios torcidos, ou lisos, ou granitos, devidamente soldados, que cubram pelo menos 50% da sua superfície;
+
+b) Operações manuais. - Os ocos cobertos devem ser feitos à mão, com excepção da laminagem, da trefilagem e do cadeado onde eles forem enfiados, se o cobrirem na totalidade.
+
+2.6 - Chapas cobertas:
+
+a) Conceito de chapas cobertas. - Peças em chapa de ouro, prata ou platina, sobre as quais são aplicados elementos de fio torcido, ou liso ou granitos, devidamente soldados, que cubram pelo menos 50% da sua superfície;
+
+b) Operações manuais. - As chapas cobertas devem ser feitas à mão, com excepção da laminagem e da trefilagem.
+
+> Aditado pelo/a [Portaria n.º 1034/99](https://diariodarepublica.pt/dr/detalhe/portaria/1034-1999-642971), publicado em 1999-11-24.

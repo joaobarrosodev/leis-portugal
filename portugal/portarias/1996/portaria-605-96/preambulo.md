@@ -6,7 +6,9 @@ Para aplicação daquele sistema importa definir os critérios gerais e específ
 
 Assim, ao abrigo do n.º 3 do artigo 5.º do [Decreto-Lei n.º 204/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1996-226421):
 
-Manda o Governo, pelo Ministro da Economia, que sejam aprovados os critérios gerais e específicos a observar na atribuição do direito ao uso do certificado de artesanato para as filigranas e pratas cinzeladas, anexos ao presente diploma e que dele fazem parte integrante.
+Manda o Governo, pelo Ministro da Economia, que sejam aprovados os critérios gerais e específicos a observar na atribuição do direito ao uso do certificado de artesanato para as filigranas, pratas cinzeladas, malhas manuais, bolsas de malha, ocos cobertos e chapas cobertas, anexos ao presente diploma e que dele fazem parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1034/99](https://diariodarepublica.pt/dr/detalhe/portaria/1034-1999-642971), publicado em 1999-11-24.
 
 Ministério da Economia.
 
