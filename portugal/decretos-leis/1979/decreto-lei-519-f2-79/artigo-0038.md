@@ -4,9 +4,11 @@
 
 2 - Os adjuntos dos conservadores e notários podem ser designados substitutos de conservadores ou notários, na ausência dos mesmos, por despacho do director-geral dos Registos e do Notariado.
 
-3 - Os adjuntos dos conservadores e notários, enquanto se mantiverem nesta situação, têm direito a um vencimento correspondente à letra F do Decreto-Lei n.º 204-A/79, de 3 de Julho, sem prejuízo do disposto no artigo 56.º do presente diploma.
+3 - Os adjuntos dos conservadores e notários, enquanto se mantiverem nesta situação, têm direito a um vencimento correspondente à letra E da tabela geral de vencimentos da função pública, sem prejuízo do disposto no artigo 56.º do presente diploma.
 
 4 - Os adjuntos dos conservadores e notários e os adjuntos estagiários que não se apresentarem aos primeiros concursos de habilitação realizados após a sua colocação referida no n.º 1 ou o termo do estágio cessam o seu vínculo com a Administração e ficam obrigados a restituir ao Cofre dos Conservadores, Notários e Funcionários de Justiça os vencimentos que hajam auferido, nos termos a fixar em regulamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/89 - Diário da República n.º 44/1989, Série I de 1989-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-1989-612412), em vigor a partir de 1989-02-27, produz efeitos a partir de 1989-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 297/87 - Diário da República n.º 174/1987, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-1987-417220), em vigor a partir de 1987-08-05
 
