@@ -6,7 +6,9 @@ Assim, determina-se que:
 
 1 - Todos os pedidos de empréstimo formulados às caixas de crédito agrícola mútuo pelos seus associados são, pelas referidas cooperativas de crédito, submetidos à apreciação prévia dos serviços e organismos regionais do Ministério da Agricultura e Pescas ou dos governos das regiões autónomas, que prestarão parecer técnico-económico sobre as operações, enviando-os às respectivas caixas agrícolas.
 
-2 - O disposto no número anterior aplica-se apenas quando o valor do empréstimo for superior a 200 contos ou quando da sua concessão resulte para o mutuário débito global que ultrapasse aquele limite.
+2 - O disposto no número anterior aplica-se apenas quando o valor do empréstimo for superior a 750 contos, ou quando da sua concessão resulte para o mutuário débito global que ultrapasse aquele limite.
+
+> Alterado pelo/a [Despacho Normativo n.º 292/80](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1980-463982), publicado em 1980-09-01.
 
 3 - As caixas de crédito agrícola mútuo comunicarão aos respectivos serviços ou organismos, emitentes dos pareceres, as operações que hajam sido autorizadas, a fim de que aqueles serviços ou organismos acompanhem, no possível, através dos seus técnicos, o crédito concedido e, bem assim, as operações que hajam sido recusadas, para que sejam igualmente do conhecimento dos mesmos serviços ou organismos que prestaram os pareceres.
 
