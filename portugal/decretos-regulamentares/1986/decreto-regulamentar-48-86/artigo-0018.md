@@ -1,6 +1,6 @@
 ###### Artigo 18.º — (Entrada em vigor)
 
-O presente diploma entra em vigor no primeiro dia do mês seguinte ao da sua publicação.
+(Revogado.)
 
 Eurico Silva Teixeira de Melo - Miguel José Ribeiro Cadilhe - Luís Francisco Valente de Oliveira.
 
