@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-01-31 | Declaração de Rectificação n.º 4-A/97 |
 | 1998-12-02 | Decreto-Lei n.º 380/98 |
 | 1999-10-24 | Decreto-Lei n.º 375-A/99 |
+| 2000-05-01 | Decreto-Lei n.º 64-A/2000 |

@@ -24,8 +24,10 @@ i) O contrato-promessa de alienação ou oneração de coisas imóveis ou móvei
 
 j) As divisões de coisa comum e as partilhas de patrimónios hereditários, societários ou outros patrimónios comuns de que façam parte coisas imóveis.
 
-l) O arrendamento para comércio, indústria ou profissão liberal e os arrendamentos sujeitos a registo;
+l) (Revogada).
 
-m) O trespasse e a locação de estabelecimento comercial e industrial.
+m) (Revogada).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64-A/2000 - Diário da República n.º 95/2000, Suplemento n.º 1, Série I-A de 2000-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2000-583855), em vigor a partir de 2000-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12
