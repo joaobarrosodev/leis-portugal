@@ -4,6 +4,8 @@
 
 ### Capítulo I — Do imposto de consumo sobre o tabaco
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -46,6 +48,8 @@
 
 ### Capítulo II — Regime aduaneiro
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
+
 [Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º](artigo-0022.md)
@@ -70,11 +74,15 @@
 
 ### Capítulo III — Regime de exploração
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
+
 [Artigo 32.º](artigo-0032.md)
 
 [Artigo 33.º](artigo-0033.md)
 
 ### Capítulo IV — Comercialização
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
 
 [Artigo 34.º](artigo-0034.md)
 
@@ -87,6 +95,8 @@
 [Artigo 38.º](artigo-0038.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
 
 [Artigo 39.º](artigo-0039.md)
 
@@ -120,7 +130,7 @@
 
 [Assinatura](assinatura.md)
 
-[MAPA N.º 1 — Imposto de consumo sobre os cigarros de fabrico nacional e importados](anexo-mapa-n-o-1/anexo.md)
+[Anexo MAPA N.º 1 — Imposto de consumo sobre os cigarros de fabrico nacional e importados](anexo-mapa-n-o-1/anexo.md)
 
 [MAPA N.º 2 — Taxa de imposto de consumo - Tabaco picado](mapa-n-o-2/anexo.md)
 

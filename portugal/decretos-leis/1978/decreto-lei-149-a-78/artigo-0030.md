@@ -10,4 +10,6 @@
 
 5 - Compete à entidade referida no número anterior fixar as formalidades a observar no fornecimento de estampilhas e seu registo, bem como a forma e o prazo de garantia do imposto de consumo correspondente ao tabaco a importar e determinar a conversão em receita do Estado da garantia prestada quando tiver sido excedido o respectivo prazo.
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 444/86 - Diário da República n.º 300/1986, 13º Suplemento, Série I de 1986-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/444-1986-627236), em vigor a partir de 1987-01-05
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 34/84 - Diário da República n.º 20/1984, Série I de 1984-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1984-660883), em vigor a partir de 1984-01-29
