@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Pagamento das operações de compra
 
-1 - Cada operação de compra origina uma única transferência automática de fundos entre a conta do apostador-comprador e a conta do Departamento de Jogos da SCML, independentemente do número de ordens de compra emitidas durante a operação.
+(Revogado.)
 
-2 - Em caso de insuficiência de saldo disponível na conta do comprador-apostador, o sistema informático não aceitará a aposta/ordem de compra, que se considera como não efectuada.
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.

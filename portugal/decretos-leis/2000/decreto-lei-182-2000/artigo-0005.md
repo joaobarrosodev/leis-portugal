@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Pagamento de prémios
 
-O pagamento dos prémios correspondentes às apostas efectuadas através dos terminais da rede MB é automaticamente creditado na conta dos apostadores através da qual foi feita a aposta, sem necessidade de qualquer outro procedimento por parte do apostador.
+(Revogado.)
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 282/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2003-468985), publicado em 2003-11-08.
