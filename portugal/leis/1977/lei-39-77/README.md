@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-06-17 | Lei n.º 39/77 |
+| 1983-02-28 | Decreto-Lei n.º 119-F/83 |
