@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Modelo de relatório de inspecção na estrada, incluindo uma lista dos pontos a controlar](anexo-i/anexo.md)
 
 [Anexo II — Regras dos ensaios e ou controlos relativos aos dispositivos de travagem e às emissões de escape](anexo-ii/anexo.md)
