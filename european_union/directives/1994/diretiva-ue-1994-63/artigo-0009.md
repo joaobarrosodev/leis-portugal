@@ -1,0 +1,3 @@
+###### Artigo 9º
+
+Controlo periódico e elaboração dos relatórios Os relatórios sobre a aplicação da presente directiva serão elaborados nos termos do procedimento constante do artigo 5º da Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente (1). A Comissão será convidada a acompanhar o seu primeiro relatório, quando for adequado, de propostas de alteração da directiva incluindo, em especial, a extensão do seu âmbito de aplicação, de forma a abranger o controlo de vapor e os sistemas de recuperação nos equipamentos de carga e nos navios.
