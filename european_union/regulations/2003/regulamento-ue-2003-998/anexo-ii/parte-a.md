@@ -1,13 +1,9 @@
-### PARTE A
+#### PARTE A
 
-| IE | - | Irlanda |
-| --- | --- | --- |
+IE — Irlanda
 
-|  | - | Malta |
-| --- | --- | --- |
+MT — Malta
 
-| SE | - | Suécia |
-| --- | --- | --- |
+SE — Suécia
 
-| UK | - | Reino Unido |
-| --- | --- | --- |
+UK — Reino Unido

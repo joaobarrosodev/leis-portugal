@@ -1,90 +1,67 @@
-### PARTE C
+#### PARTE C
 
-| AC | - | Ilha da Ascensão |
-| --- | --- | --- |
+AC — Ilha da Ascensão
 
-| AG | - | Antígua e Barbuda |
-| --- | --- | --- |
+AE — Emirados Árabes Unidos
 
-| AN | - | Antilhas Holandesas |
-| --- | --- | --- |
+AG — Antígua e Barbuda
 
-| AU | - | Austrália |
-| --- | --- | --- |
+AN — Antilhas Holandesas
 
-| AW | - | Aruba |
-| --- | --- | --- |
+AU — Austrália
 
-| BB | - | Barbados |
-| --- | --- | --- |
+AW — Aruba
 
-| BH | - | Barém |
-| --- | --- | --- |
+BB — Barbados
 
-| BM | - | Bermudas |
-| --- | --- | --- |
+BH — Barém
 
-| CA | - | Canadá |
-| --- | --- | --- |
+BM — Bermudas
 
-| FJ | - | Fiji |
-| --- | --- | --- |
+CA — Canadá
 
-| FK | - | Ilhas Falkland |
-| --- | --- | --- |
+CL — Chile
 
-| HR | - | Croácia |
-| --- | --- | --- |
+FJ — Fiji
 
-| JM | - | Jamaica |
-| --- | --- | --- |
+FK — Ilhas Falkland
 
-| JP | - | Japão |
-| --- | --- | --- |
+HK — Hong Kong
 
-| KN | - | Saint Kitts e Nevis |
-| --- | --- | --- |
+HR — Croácia
 
-| KY | - | Ilhas Caimão |
-| --- | --- | --- |
+JM — Jamaica
 
-| MS | - | Monserrate |
-| --- | --- | --- |
+JP — Japão
 
-| MU | - | Maurícia |
-| --- | --- | --- |
+KN — Saint Kitts e Nevis
 
-| NC | - | Nova Caledónia |
-| --- | --- | --- |
+KY — Ilhas Caimão
 
-| NZ | - | Nova Zelândia |
-| --- | --- | --- |
+MS — Monserrate
 
-| PF | - | Polinésia Francesa |
-| --- | --- | --- |
+MU — Maurícia
 
-| PM | - | São Pedro e Miquelon |
-| --- | --- | --- |
+NC — Nova Caledónia
 
-| SG | - | Singapura |
-| --- | --- | --- |
+NZ — Nova Zelândia
 
-| SH | - | Santa Helena |
-| --- | --- | --- |
+PF — Polinésia Francesa
 
-| US | - | Estados Unidos da América |
-| --- | --- | --- |
+PM — São Pedro e Miquelon
 
-| VC | - | São Vicente e Granadinas |
-| --- | --- | --- |
+SG — Singapura
 
-| VU | - | Vanuatu |
-| --- | --- | --- |
+SH — Santa Helena
 
-| WF | - | Wallis e Futuna |
-| --- | --- | --- |
+US — Estados Unidos da América
 
-| YT | - | Mayotte |
-| --- | --- | --- |
+VC — São Vicente e Granadinas
+
+VU — Vanuatu
+
+WF — Wallis e Futuna
+
+YT — Mayotte
 
 ---
