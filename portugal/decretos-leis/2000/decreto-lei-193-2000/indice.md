@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista dos corantes alimentares autorizados](anexo-i/anexo.md)
 
 [Anexo II — Géneros alimentícios que não podem conter corantes, excepto nos casos especificamente previstos nos anexos III, IV ou V](anexo-ii/anexo.md)
@@ -35,3 +37,7 @@
 [Parte 2](anexo-v/parte-2.md)
 
 ## Anexo VI
+
+[A — Especificações gerais para lacas de alumínio preparadas a partir de corantes](anexo-vi/a.md)
+
+[B — Critérios de pureza específicos](anexo-vi/b.md)
