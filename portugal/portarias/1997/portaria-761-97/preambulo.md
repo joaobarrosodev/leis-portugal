@@ -10,7 +10,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É revogada a [Portaria n.º 231/97](https://diariodarepublica.pt/dr/detalhe/portaria/231-1997-526659), de 3 de Abril.
 
-2.º São repristinadas as Portarias n.os 853/86 e [235/89](https://diariodarepublica.pt/dr/detalhe/portaria/235-1989-614674), respectivamente de 9 de Novembro e de 29 de Março.
+2.º São repristinadas as Portarias n.os 853/85 e [235/89](https://diariodarepublica.pt/dr/detalhe/portaria/235-1989-614674), respectivamente de 9 de Novembro e de 29 de Março.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 15-L/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-l-1997-468790), publicado em 1997-09-30.
 
 3.º A presente portaria entra imediatamente em vigor.
 
