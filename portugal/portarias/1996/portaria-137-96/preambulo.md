@@ -6,7 +6,9 @@ Considerando a Portaria n.º 980/95, de 16 de Agosto, que aprova o Regulamento d
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do n.º 5) do artigo 2.º do regulamento anexo à Portaria n.º 980/95, de 16 de Agosto, o seguinte:
 
-1.º Para o corrente ano, o rendimento de referência válido para o território continental é fixado em 1917000$00.
+1.º Para o corrente ano, o rendimento de referência válido para o território continental é fixado em 1852941$00.
+
+> Alterado pelo/a [Portaria n.º 455/97](https://diariodarepublica.pt/dr/detalhe/portaria/455-1997-155652), publicado em 1997-07-10.
 
 2.º O presente diploma produz efeitos desde 1 de Janeiro de 1996.
 
