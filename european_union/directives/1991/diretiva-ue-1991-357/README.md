@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-07-17 | Directiva 91/357/CEE da Comissão, de 13 de Junho de 1991 |
+| 2003-11-06 | leis-portugal (ato por identificar) |
