@@ -232,6 +232,8 @@ Nestes termos, usando da competência que em mim foi delegada pelo [Despacho Nor
 
 27.1 - Sem prejuízo do disposto no número seguinte, o regime preceituado neste diploma entrará em vigor no prazo de 15 dias, contado da data da sua publicação.
 
-27.2 - Este regime é de aplicação imediata aos processos pendentes, qualquer que seja o seu estado, a partir de 15 de Agosto de 1982.
+27.2 - Este regime é de aplicação imediata aos processos pendentes, qualquer que seja o seu estado, a partir de 31 de Agosto de 1983.
+
+> Alterado pelo/a [Despacho Normativo n.º 36/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-1983-308551), publicado em 1983-01-29.
 
 Ministério da Administração Interna, 20 de Janeiro de 1982. - O Secretário de Estado da Administração Interna, Carlos Manuel de Sousa Encarnação.
