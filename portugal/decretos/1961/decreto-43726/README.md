@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-06-08 | Decreto n.º 43726 |
+| 1975-02-04 | leis-portugal (ato por identificar) |
