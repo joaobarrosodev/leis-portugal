@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Lei de protecção de crianças e jovens em perigo
 
 ### Capítulo I — Disposições gerais
@@ -110,6 +112,8 @@
 
 [Artigo 38.º — Competência para aplicação das medidas](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção](anexo/artigo-0038-a.md)
+
 #### Secção II — Medidas no meio natural de vida
 
 [Artigo 39.º — Apoio junto dos pais](anexo/artigo-0039.md)
@@ -171,6 +175,8 @@
 [Artigo 61.º — Duração das medidas de colocação](anexo/artigo-0061.md)
 
 [Artigo 62.º — Revisão das medidas](anexo/artigo-0062.md)
+
+[Artigo 62.º-A — Medida de confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção](anexo/artigo-0062-a.md)
 
 [Artigo 63.º — Cessação das medidas](anexo/artigo-0063.md)
 

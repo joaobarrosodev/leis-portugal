@@ -14,10 +14,12 @@ c) A continuação ou a prorrogação da execução da medida;
 
 d) A verificação das condições de execução da medida;
 
-e) A comunicação à segurança social da verificação dos requisitos da adopção.
+e) (Revogada).
 
 4 - É decidida a cessação da medida sempre que a sua continuação se mostre desnecessária.
 
 5 - As decisões tomadas na revisão constituem parte integrante dos acordos de promoção e protecção ou da decisão judicial.
 
 6 - As medidas provisórias são obrigatoriamente revistas no prazo máximo de seis meses após a sua aplicação.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22

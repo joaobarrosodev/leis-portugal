@@ -11,3 +11,7 @@
 5 - Pode ainda consultar o processo, directamente ou através de advogado, quem manifeste interesse legítimo, quando autorizado e nas condições estabelecidas em despacho do presidente da comissão de protecção ou do juiz, conforme o caso.
 
 6 - Os processos das comissões de protecção são destruídos quando a criança ou jovem atinjam a maioridade ou, no caso da alínea d) do n.º 1 do artigo 63.º os 21 anos.
+
+7 - Em caso de aplicação da medida de promoção e protecção prevista na alínea d) do n.º 1 do artigo 35.º, deve ser respeitado o segredo de identidade relativo aos adoptantes e aos pais biológicos do adoptado, nos termos previstos no artigo 1985.º do Código Civil e no artigo 173.º-B da Organização Tutelar de Menores.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22

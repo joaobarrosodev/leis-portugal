@@ -2,7 +2,7 @@
 
 A intervenção judicial tem lugar quando:
 
-a) Não esteja instalada comissão de protecção de crianças e jovens com competência no município ou na freguesia da respectiva área de residência;
+a) Não esteja instalada comissão de protecção de crianças e jovens com competência no município ou na freguesia da respectiva área da residência ou a comissão não tenha competência, nos termos da lei, para aplicar a medida de promoção e protecção adequada;
 
 b) Não seja prestado ou seja retirado o consentimento necessário à intervenção da comissão de protecção ou quando o acordo de promoção de direitos e de protecção seja reiteradamente não cumprido;
 
@@ -15,3 +15,5 @@ e) Decorridos seis meses após o conhecimento da situação pela comissão de pr
 f) O Ministério Público considere que a decisão da comissão de protecção é ilegal ou inadequada à promoção dos direitos ou à protecção da criança ou do jovem;
 
 g) O tribunal decida a apensação do processo da comissão de protecção ao processo judicial, nos termos do n.º 2 do artigo 81.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22
