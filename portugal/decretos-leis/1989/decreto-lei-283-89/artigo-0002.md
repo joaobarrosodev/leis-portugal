@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Regime
 
-1 - A gestão do ICP rege-se pelo disposto nos presentes Estatutos e, subsidiariamente, pelo regime jurídico das empresas públicas.
+(Revogado.)
 
-2 - Os actos e contratos do ICP não estão sujeitos a visto do Tribunal de Contas, sendo, no entanto, obrigatória a apresentação do relatório e contas de gerência para efeitos de julgamento.
+> Alterado pelo/a [Decreto-Lei n.º 100/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1998-175780), publicado em 1998-04-21.

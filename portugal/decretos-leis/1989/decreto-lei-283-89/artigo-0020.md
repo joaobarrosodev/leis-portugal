@@ -1,3 +1,5 @@
-###### Artigo 20.º — Normas aplicáveis
+###### Artigo 20.º — Gestão patrimonial e financeira
 
-A gestão patrimonial e financeira do ICP, incluindo a organização da sua contabilidade, rege-se pelas normas aplicáveis às empresas públicas.
+(Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 100/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1998-175780), publicado em 1998-04-21.
