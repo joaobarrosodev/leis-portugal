@@ -6,6 +6,8 @@
 
 — em conformidade com as restantes disposições regulamentares aplicáveis ao abrigo do Tratado
 
+e pode entrar em serviço.
+
 2. A verificação do subsistema abrange as seguintes fases:
 
 — concepção global,

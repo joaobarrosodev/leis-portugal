@@ -1,0 +1,3 @@
+### 2.4.4. Controlo
+
+Os comboios devem estar equipados de um aparelho de registo. Os dados recolhidos por este aparelho e o tratamento das informações devem ser harmonizados.
