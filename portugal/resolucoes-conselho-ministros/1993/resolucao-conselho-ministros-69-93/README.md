@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-11-26 | Resolução do Conselho de Ministros n.º 69/93 |
+| 1993-11-30 | Declaração de Rectificação n.º 252/93 |

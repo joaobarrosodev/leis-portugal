@@ -1,3 +1,5 @@
+> Alterado pelo/a [Declaração de Rectificação n.º 252/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/252-1993-661527), publicado em 1993-11-30.
+
 A [Resolução do Conselho de Ministros n.º 51/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-1993-346729), de 13 de Junho, institui o Programa Nacional de Ciência e Tecnologias do Espaço, cujos objectivos são o desenvolvimento das capacidades nacionais científicas, tenológicas e industriais no domínio aeroespacial, a coordenação dos aspectos multidisciplinadores, a promoção da adequada articulação entre o sistema científico e tecnológico, o aparelho produtivo e a rede comercial e ainda o enquadramento e articulação com os objectivos dos programas espaciais internacionais.
 
 Desde logo ficou definido que a criação da estrutura de missão que concretizaria os trabalhos tendentes à prossecução dos objectivos enunciados seria realizada por resolução do Conselho de Ministros, o mesmo acontecedendo com o modo de prestação de apoio logístico e administrativo necessário.
