@@ -14,8 +14,8 @@ e) Indicação de o casamento se ter celebrado com ou sem convenção antenupcia
 
 f) Declaração, prestada pelos nubentes, de que realizam o casamento por sua livre vontade;
 
-g) Indicação de o casamento se ter celebrado com ou sem convenção antenupcial e a menção do respectivo auto ou escritura com a indicação do regime de bens estipulado e, se for imperativo, da menção dessa circunstância;
+g) Apelidos adoptados por qualquer dos nubentes;
 
-h) Apelidos adoptados por qualquer dos nubentes;
+h) Nome completo e residência habitual das testemunhas.
 
-i) Nome completo e residência habitual das testemunhas.
+> Rectificado pelo/a [Declaração de Rectificação n.º 96/95 - Diário da República n.º 175/1995, 2º Suplemento, Série I-A de 1995-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-1995-259770), em vigor a partir de 1995-07-31

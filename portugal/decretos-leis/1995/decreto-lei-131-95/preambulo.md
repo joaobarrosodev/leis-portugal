@@ -50,6 +50,4 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 3/95, de 20 de Fevereiro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737) As alterações introduzidas pela Lei n.º 103/2009, por força do dispoto no n.º 2 do artigo 33.º, entram em vigor no dia seguinte à publicação do Decreto-Lei n.º 121/2010 que procede à regulamentação do regime jurídico do apadrinhamento civil.
-
-> Nota: [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936) A entrada em vigor da Lei n.º 29/2009 de 29 de Junho é alterada para o dia 18 de julho de 2010 pela Lei n.º 1/2010.
+> Alterado pelo/a [Declaração de Rectificação n.º 96/95 - Diário da República n.º 175/1995, 2º Suplemento, Série I-A de 1995-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-1995-259770), em vigor a partir de 1995-07-31
