@@ -204,15 +204,15 @@
 
 ##### Subsecção II — Revalidação
 
-[Artigo 73.º — Casos de revalidação](anexo/artigo-0073.md)
+[Artigo 73.º — Casos de revalidação notarial](anexo/artigo-0073.md)
 
-[Artigo 74.º — Tribunal competente e partes legítimas para a acção](anexo/artigo-0074.md)
+[Artigo 74.º — Formulação do pedido](anexo/artigo-0074.md)
 
-[Artigo 75.º — Petição](anexo/artigo-0075.md)
+[Artigo 75.º — Conteúdo do pedido](anexo/artigo-0075.md)
 
-[Artigo 76.º — Citação](anexo/artigo-0076.md)
+[Artigo 76.º — Notificação e audição dos interessados](anexo/artigo-0076.md)
 
-[Artigo 77.º — Execução da sentença](anexo/artigo-0077.md)
+[Artigo 77.º — Execução e averbamento da decisão](anexo/artigo-0077.md)
 
 [Artigo 78.º — Recurso](anexo/artigo-0078.md)
 
