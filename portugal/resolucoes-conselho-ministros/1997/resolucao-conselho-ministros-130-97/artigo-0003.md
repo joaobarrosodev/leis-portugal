@@ -1,0 +1,3 @@
+###### Artigo 3.º — Entidades beneficiárias
+
+Os beneficiários deste Regime são empresas com menos de 50 trabalhadores, do sector do turismo, incluídas na secção H da CAE - Rev. 2, aprovada pelo [Decreto-Lei n.º 182/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1993-275862), de 14 de Maio.
