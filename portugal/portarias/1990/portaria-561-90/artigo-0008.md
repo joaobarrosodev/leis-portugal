@@ -1,7 +1,9 @@
 ###### Artigo 8.º — Pesca do sável com tresmalho
 
-1 - Só é permitida a utilização do tresmalho de sável do pôr ao nascer do Sol, durante o período compreendido entre os 45 minutos anteriores e os 45 minutos posteriores à hora da maré.
+1 - Só é permitida a utilização de tresmalho de sável do pôr ao nascer do Sol.
 
-2 - A utilização desta arte só é permitida a jusante da linha norte-sul que passa pelo clube náutico, em Viana do Castelo, sem prejuízo do disposto na alínea d) do n.º 1 do artigo 7.º
+2 - A utilização desta arte apenas é permitida entre a linha norte-sul que passa pelo cais da Barca do Porto (estrada de acesso ao restaurante «Quinta de São Miguel», em Serraleis) e a linha norte-sul que passa pela estradinha do Deão.
 
-3 - Não poderá ser superior a 12 o número de tresmalhos a pescar em simultâneo, sendo apenas autorizado o uso de um por embarcação.
+1 - A utilização de tresmalho de lampreia apenas é permitida a montante da linha que passa pela marina nova e é paralela à Ponte Velha.
+
+> Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22

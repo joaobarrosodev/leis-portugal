@@ -1,13 +1,13 @@
 ###### Artigo 12.º-A — Pesca de moluscos bivalves
 
-A pesca de moluscos bivalves, por motivos biológicos, fica sujeita, sem prejuízo das disposições do presente Regulamento que lhe sejam aplicáveis, aos seguintes condicionalismos:
+São fixados os seguintes limites máximos de capturas por dia e ou por semana e por embarcação:
 
-a) É fixado o limite máximo diário de captura, por espécie, de:
+a) 20 kg/dia de amêijoa-boa (Venerupis decussata);
 
-20 kg de amêijoa-boa (Ruditapes decussatus);
+b) 20 kg/dia de amêijoa-macha (Venerupis pulastra);
 
-20 kg de amêijoa-macha (Venerupis pulastra);
+c) 300 kg/dia de berbigão (Cerastoderma edule), até um máximo de 1200 kg por semana.
 
-b) Sem prejuízo do disposto na alínea anterior, é fixada, para cada embarcação, uma captura máxima diária de 100 kg de bivalves.
+> Alterado pelo/a [Portaria n.º 80/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/80-2004-607078), em vigor a partir de 2004-01-22
 
 > Aditado pelo/a [Portaria n.º 38-B/2001 - Diário da República n.º 14/2001, 2º Suplemento, Série I-B de 2001-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/38-b-2001-431465), em vigor a partir de 2001-01-22

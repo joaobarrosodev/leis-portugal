@@ -26,6 +26,8 @@
 
 #### Secção III — Outros condicionamentos ao exercício da pesca
 
+[Artigo 12.º-A — Pesca de moluscos bivalves](artigo-0012-a.md)
+
 [Artigo 8.º — Pesca do sável com tresmalho](artigo-0008.md)
 
 [Artigo 8.º-A — Pesca de lampreia com tresmalho](artigo-0008-a.md)
@@ -43,8 +45,6 @@
 [Artigo 11.º-A — Funcionamento dos turnos de tresmalho de lampreia](artigo-0011-a.md)
 
 [Artigo 12.º — Pesca e transporte de salmonídeos](artigo-0012.md)
-
-[Artigo 12.º-A — Pesca de moluscos bivalves](artigo-0012-a.md)
 
 [Artigo 13.º — Períodos de defeso](artigo-0013.md)
 
