@@ -16,7 +16,9 @@ Modelo 1 - para uso dos membros dos Gabinetes do Ministro e do Secretário de Es
 
 Modelo 2 - para uso do restante pessoal dos serviços do Ministério da Defesa Nacional (anexo II).
 
-2.º Os portadores do cartão modelo 1 têm livre acesso aos serviços, unidades, estabelecimentos ou quaisquer lugares em que tenham de exercer as suas funções.
+2.º Os portadores do cartão modelo 1 têm livre acesso aos serviços, unidades, estabelecimentos ou quaisquer lugares em que tenham de exercer as suas funções, sem prejuízo da observância de especiais regras de identificação e segurança que neles se encontrem em vigor.
+
+> Alterado pelo/a [Portaria n.º 904/2003](https://diariodarepublica.pt/dr/detalhe/portaria/904-2003-633280), publicado em 2003-08-28.
 
 3.º Os cartões são de cor branca, com escudo dourado e letras de cor azul, tendo uma faixa diagonal com as cores verde e vermelha no canto superior esquerdo e contendo o modelo 1 a menção «livre trânsito» em letras maiúsculas de cor vermelha.
 
