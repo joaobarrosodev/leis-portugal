@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-03-14 | Decreto Legislativo Regional n.º 3/84/M |
+| 1985-03-12 | leis-portugal (ato por identificar) |
