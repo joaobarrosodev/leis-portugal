@@ -1,53 +1,53 @@
 ## ANEXO I — Ramo de produção industrial
 
-1 - Áreas científicas do curso:
+Licenciatura em Engenharia de Produção Industrial
 
-a) Engenharia Industrial;
+1 - Área científica do curso:
 
-b) Engenharia Mecânica;
+Engenharia Industrial.
 
-c) Engenharia Química.
+> Alterado pelo/a [Portaria n.º 586/88](https://diariodarepublica.pt/dr/detalhe/portaria/586-1988-379724), publicado em 1988-08-25.
 
 2 - Duração normal do curso:
 
-5 anos.
+Cinco anos lectivos.
 
-3 - Número total de unidades de crédito necessário à concessão do grau:
+3 - Número total mínimo de unidades de crédito necessário a concessão do grau:
 
-170.
+165.
+
+> Alterado pelo/a [Portaria n.º 586/88](https://diariodarepublica.pt/dr/detalhe/portaria/586-1988-379724), publicado em 1988-08-25.
 
 4 - Áreas científicas e distribuição das unidades de crédito:
 
 4.1 - Áreas científicas obrigatórias:
 
-a) Engenharia Industrial ... 35,0
+a) Engenharia Industrial ... 36
 
-b) Engenharia Mecânica ... 23,5
+b) Engenharia Mecânica ... 13.5
 
-c) Engenharia Química ... 13,5
+c) Engenharia Química ... 6
 
-d) Ciências da Engenharia ... 21,0
+d) Ciências da Engenharia ... 15.5
 
-e) Matemática ... 28,5
+e) Matemática ... 29
 
-f) Física ... 12,0
+f) Física ... 12
 
-g) Química ... 8,0
+g) Química ... 8
 
-h) Ciências Humanas e Sociais ... 9,0
+h) Ciências Humanas e Sociais ... 9
 
-4.2 - Áreas científicas opcionais:
+4.2 - Conjunto das áreas científicas optativas:
 
-a) Engenharia Industrial ... 19,5
+a) Engenharia Industrial ... 36
 
-b) Engenharia Mecânica ... 19,5
+b) Engenharia Mecânica ... 36
 
-c) Engenharia Química ... 19,5
+c) Engenharia Química ... 36
 
-d) Ciências da Engenharia ... 19,5
+d) Ciências da Engenharia ... 36
 
-5 - Condições para a inscrição no ramo:
+e) Ciências Humanas e Sociais ... 36
 
-a) 4 semestres lectivos de inscrição no curso;
-
-b) Obtenção de 65 unidades de crédito.
+> Alterado pelo/a [Portaria n.º 586/88](https://diariodarepublica.pt/dr/detalhe/portaria/586-1988-379724), publicado em 1988-08-25.
