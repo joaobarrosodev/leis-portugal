@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-07-18 | Lei n.º 5/89 |
 | 1990-07-29 | Lei n.º 18/90 |
 | 1991-07-25 | Lei n.º 31/91 |
+| 1993-12-01 | Lei n.º 72/93 |

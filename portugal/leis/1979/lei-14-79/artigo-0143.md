@@ -7,3 +7,5 @@
 3 - Em ambos os casos responderão solidariamente pelo pagamento das multas os membros dos órgãos centrais dos partidos.
 
 4 - Aquele que, tendo feito quaisquer despesas de candidatura e campanha eleitoral, as não comunique ao partido em causa até quinze dias sobre o da eleição, para efeitos do cumprimento do n.º 2 do artigo 75.º, será punido com prisão até seis meses e multa de 5000$00 a 50000$00.
+
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-12-01

@@ -7,3 +7,5 @@
 3 - Se a Comissão Nacional de Eleições verificar qualquer irregularidade nas contas, deve notificar o partido político para apresentar, no prazo de quinze dias, novas contas regularizadas. Sobre as novas contas deve a Comissão pronunciar-se no prazo de quinze dias.
 
 4 - Se o partido político não prestar contas no prazo fixado no n.º 1, não apresentar novas contas regularizadas nos termos e no prazo do n.º 3 ou se a Comissão Nacional de Eleições concluir que houve infracção ao disposto nos artigos 75.º a 77.º, deverá fazer a respectiva participação à entidade competente.
+
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-12-01
