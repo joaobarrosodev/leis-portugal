@@ -40,17 +40,19 @@
 
 [Artigo 13.º-A — Faltas para assistência a deficientes](artigo-0013-a.md)
 
-[Artigo 14.º — Licença especial para assistência a filhos](artigo-0014.md)
+[Artigo 14.º — Licença especial](artigo-0014.md)
 
 [Artigo 14.º-A — Licença especial para a assistência a deficientes e a doentes crónicos](artigo-0014-a.md)
 
 [Artigo 15.º — Trabalho em tempo parcial e horário flexível](artigo-0015.md)
 
+[Artigo 15.º-A — Reinserção profissional](artigo-0015-a.md)
+
 [Artigo 16.º — Protecção da segurança e saúde](artigo-0016.md)
 
 [Artigo 17.º — Dispensa de trabalho nocturno](artigo-0017.md)
 
-[Artigo 18.º — Regime das licenças, faltas e dispensas](artigo-0018.md)
+[Artigo 18.º — Regimes das licenças, faltas e dispensas](artigo-0018.md)
 
 [Artigo 18.º-A — Proibição de despedimento](artigo-0018-a.md)
 
