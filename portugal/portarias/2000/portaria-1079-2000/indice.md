@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## REGULAMENTO DO REGIME DE APOIO À TRANSFORMAÇÃO E COMERCIALIZAÇÃO DOS PRODUTOS DA PESCA E DA AQUICULTURA
+
 [Artigo 1.º — Objecto](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0001.md)
 
 [Artigo 2.º — Âmbito e objectivos](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0002.md)
@@ -27,6 +31,8 @@
 [Artigo 12.º — Despesas não elegíveis](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0012.md)
 
 [Artigo 13.º — Natureza e montantes dos apoios](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0013.md)
+
+[Artigo 13.º-A — Instalações colectivas](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0013-a.md)
 
 [Artigo 14.º — Candidaturas](regulamento-do-regime-de-apoio-a-transformacao-e-comercializ/artigo-0014.md)
 
