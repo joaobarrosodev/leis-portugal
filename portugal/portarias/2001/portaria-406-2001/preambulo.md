@@ -56,9 +56,11 @@ A conclusão com aproveitamento de todas as unidades curriculares que integram o
 
 Número máximo de alunos
 
-1 - O número de novos alunos a admitir anualmente não pode exceder 75.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 100.
 
-2 - A frequência global do curso não pode exceder 300 alunos.
+2 - A frequência global do curso não pode exceder 400 alunos.
+
+> Alterado pelo/a [Portaria n.º 1476/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1476-2004-219690), publicado em 2004-12-22.
 
 8.º
 
