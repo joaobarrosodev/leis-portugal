@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Areias, Paio Mendes e Águas Belas, município de Ferreira do Zêzere, com uma área de 1003 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Areias, Paio Mendes e Águas Belas, município de Ferreira do Zêzere, com a área de 798,0345 ha.
+
+> Alterado pelo/a [Portaria n.º 641/97](https://diariodarepublica.pt/dr/detalhe/portaria/641-1997-204223), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 641/97](https://diariodarepublica.pt/dr/detalhe/portaria/641-1997-204223), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação Recreativa de Caçadores do Freixial (registo no Instituto Florestal n.º 3.987.91), com sede no Freixial, Ferreira do Zêzere, a zona de caça associativa de Freixial (processo n.º 1567 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 8 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/151b00/35093510.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41344134.pdf)
