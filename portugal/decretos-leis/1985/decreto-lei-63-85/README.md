@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-09-22 | Lei n.º 16/2008 e mais 1 ato |
 | 1991-09-08 | Lei n.º 114/91 |
 | 1997-12-01 | Decreto-Lei n.º 332/97 |
+| 2004-09-23 | Lei n.º 50/2004 |

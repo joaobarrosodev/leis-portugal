@@ -192,7 +192,7 @@
 
 [Artigo 67.º — (Fruição e utilização)](anexo/artigo-0067.md)
 
-[Artigo 68.º — (Formas de utilização)](anexo/artigo-0068.md)
+[Artigo 68.º — Formas de utilização](anexo/artigo-0068.md)
 
 [Artigo 69.º — (Autor incapaz)](anexo/artigo-0069.md)
 
@@ -436,19 +436,19 @@
 
 ## Título III — Dos direitos conexos
 
-[Artigo 176.º — (Noção)](anexo/artigo-0176.md)
+[Artigo 176.º — Noção](anexo/artigo-0176.md)
 
 [Artigo 177.º — (Ressalva dos direitos dos autores)](anexo/artigo-0177.md)
 
-[Artigo 178.º — (Poder de impedir)](anexo/artigo-0178.md)
+[Artigo 178.º — Poder de autorizar ou proibir](anexo/artigo-0178.md)
 
 [Artigo 179.º — Autorização para radiodifundir](anexo/artigo-0179.md)
 
-[Artigo 180.º — (Identificação)](anexo/artigo-0180.md)
+[Artigo 180.º — Identificação](anexo/artigo-0180.md)
 
 [Artigo 181.º — (Representação dos artistas)](anexo/artigo-0181.md)
 
-[Artigo 182.º — (Utilizações ilícitas)](anexo/artigo-0182.md)
+[Artigo 182.º — Utilizações ilícitas](anexo/artigo-0182.md)
 
 [Artigo 183.º — Duração dos direitos conexos](anexo/artigo-0183.md)
 
@@ -458,11 +458,11 @@
 
 [Artigo 186.º — Duração](anexo/artigo-0186.md)
 
-[Artigo 187.º — (Direitos dos organismos de radiodifusão)](anexo/artigo-0187.md)
+[Artigo 187.º — Direitos dos organismos de radiodifusão](anexo/artigo-0187.md)
 
 [Artigo 188.º — Duração](anexo/artigo-0188.md)
 
-[Artigo 189.º — (Utilizações livres)](anexo/artigo-0189.md)
+[Artigo 189.º — Utilizações livres](anexo/artigo-0189.md)
 
 [Artigo 190.º — Requisitos da protecção](anexo/artigo-0190.md)
 
@@ -524,8 +524,34 @@
 
 [Artigo 216.º — (Nome literário ou artístico)](anexo/artigo-0216.md)
 
-[Artigo 217.º — (Litígios)](anexo/artigo-0217.md)
+## Título VI — Protecção das medidas de carácter tecnológico e das informações para a gestão electrónica dos direitos
 
-[Artigo 218.º — Regime das entidades de gestão colectiva do direito de autor e direitos conexos](anexo/artigo-0218.md)
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 50/2004 - Diário da República n.º 199/2004, Série I-A de 2004-08-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), em vigor a partir de 2004-09-23, produz efeitos a partir de 2002-12-22
+
+[Artigo 217.º — Protecção das medidas tecnológicas](anexo/artigo-0217.md)
+
+[Artigo 218.º — Tutela penal](anexo/artigo-0218.md)
+
+[Artigo 219.º — Actos preparatórios](anexo/artigo-0219.md)
+
+[Artigo 220.º — Extensão aos acordos](anexo/artigo-0220.md)
+
+[Artigo 221.º — Limitações à protecção das medidas tecnológicas](anexo/artigo-0221.md)
+
+[Artigo 222.º — Excepção](anexo/artigo-0222.md)
+
+[Artigo 223.º — Informação para a gestão electrónica de direitos](anexo/artigo-0223.md)
+
+[Artigo 224.º — Tutela penal](anexo/artigo-0224.md)
+
+[Artigo 225.º — Apreensão e perda de coisas](anexo/artigo-0225.md)
+
+[Artigo 226.º — Responsabilidade civil](anexo/artigo-0226.md)
+
+[Artigo 227.º — Procedimentos cautelares](anexo/artigo-0227.md)
+
+[Artigo 228.º — Tutela por outras disposições legais](anexo/artigo-0228.md)
+
+[Artigo 229.º — Litígios](anexo/artigo-0229.md)
 
 [Assinatura](anexo/assinatura.md)
