@@ -1,0 +1,9 @@
+###### Artigo 2º
+
+Para efeitos da presente directiva, entende-se por:
+
+1. Animal, qualquer animal (incluindo os peixes, répteis e anfíbios) criado ou mantido para produção de géneros alimentícios, lã, pele com ou sem pêlo, ou para outros fins agro-pecuários.
+
+2. Proprietário ou detentor, qualquer pessoa, singular ou colectiva, responsável ou que tenha a seu cargo animais a título permanente ou temporário.
+
+3. Autoridade competente, a autoridade competente na acepção do nº 6 do artigo 2º da Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (9).
