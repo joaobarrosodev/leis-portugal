@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Monsanto e Alcafozes, município de Idanha-a-Nova, com uma área de 1458,2425 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Monsanto e Alcafozes, município de Idanha-a-Nova, com a área de 1381,2850 ha.
+
+> Alterado pelo/a [Portaria n.º 616/97](https://diariodarepublica.pt/dr/detalhe/portaria/616-1997-204219), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 616/97](https://diariodarepublica.pt/dr/detalhe/portaria/616-1997-204219), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada até 15 de Julho de 2004 à Associação de Caça e Pesca de Alcafozes (registo no Instituto Florestal n.º 2.842.91), com sede na Rua do Dr. António Lopes, 29, Idanha-a-Nova, a zona de caça associativa de Alcafozes (processo n.º 1134 do Instituto Florestal).
 
