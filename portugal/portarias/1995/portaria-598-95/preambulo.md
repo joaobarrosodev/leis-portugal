@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Ventosa, município de Torres Vedras, com uma área de 1824 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Ventosa, município de Torres Vedras, com a área de 1290,6360 ha.
+
+> Alterado pelo/a [Portaria n.º 864/97](https://diariodarepublica.pt/dr/detalhe/portaria/864-1997-644499), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 864/97](https://diariodarepublica.pt/dr/detalhe/portaria/864-1997-644499), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada pelo período de 12 anos à Associação de Caçadores da Freguesia de São Mamede da Ventosa (registo no Instituto Florestal n.º 3.1386.93), com sede em São Mamede, Torres Vedras, a zona de caça associativa da Freguesia de São Mamede da Ventosa (processo n.º 1721 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 22 de Maio de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/06/139b00/39563956.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48024803.pdf)
