@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Reuniões do Conselho Regional)
+###### Artigo 9.º — (Reuniões do Conselho Regional)
 
 1 - As reuniões do Conselho Regional são ordinárias e extraordinárias.
 

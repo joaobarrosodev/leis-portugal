@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Transferência do património)
+###### Artigo 20.º — (Transferência do património)
 
 1 - A partir da entrada em vigor deste diploma, consideram-se transferidos para a Comissão Regional, independentemente de qualquer formalidade, todos os direitos e obrigações dos órgãos locais de turismo abrangidos na área da Região.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Do presidente da Comissão Regional)
+###### Artigo 5.º — (Do presidente da Comissão Regional)
 
 1 - O presidente da Comissão Regional será nomeado pelo Ministro do Comércio e Turismo, ouvido o Conselho Regional.
 

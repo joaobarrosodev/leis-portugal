@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Receitas)
+###### Artigo 14.º — (Receitas)
 
 Constituem receitas da Comissão Regional de Turismo:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Comissões de serviço e requisições)
+###### Artigo 16.º — (Comissões de serviço e requisições)
 
 1 - Os cargos de presidente ou vogal da comissão executiva, bem como os lugares do quadro da Comissão Regional, poderão ser exercidos, em comissão de serviço, por funcionários dos serviços do Estado e seus institutos públicos ou das autarquias locais, pelo prazo de três anos, renovável, podendo a todo o tempo ser dada como finda a comissão de serviço.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Pessoal e serviços)
+###### Artigo 15.º — (Pessoal e serviços)
 
 1 - O quadro de pessoal da Comissão Regional de Turismo será aprovado ou actualizado mediante portaria do Ministro do Comércio e Turismo, sob proposta da comissão executiva.
 

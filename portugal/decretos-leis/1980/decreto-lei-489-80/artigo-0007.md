@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Do Conselho Regional)
+###### Artigo 7.º — (Do Conselho Regional)
 
 1 - O Conselho Regional tem a seguinte composição:
 
@@ -20,7 +20,7 @@ h) O delegado distrital de Saúde de Viseu;
 
 i) Um representante de cada uma das câmaras municipais que integram a Região;
 
-j) Um representante da Comissão de Coordenação do Centro;
+j) Um representante da Comissão de Coordenação Regional do Norte;
 
 l) Um representante das associações da indústria hoteleira e similares, residente na área da Região;
 
@@ -37,3 +37,5 @@ n) Representantes dos sindicatos dos trabalhadores da indústria hoteleira, das 
 5 - Por cada reunião a que assistirem, os vogais do Conselho Regional poderão ter direito a senhas de presença, de montante a fixar pelo Conselho, nos termos legais.
 
 6 - Por decisão do Conselho Regional, os seus vogais poderão ter igualmente direito a abono para transportes e ajudas de custo, nos termos estabelecidos para os funcionários públicos de categoria correspondente à letra E.
+
+> Alterado pelo/a [Decreto-Lei n.º 317/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1981-567933), publicado em 1981-11-27.

@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Da comissão executiva)
+###### Artigo 12.º — (Da comissão executiva)
 
 1 - A comissão executiva é constituída pelo presidente da Comissão Regional, que presidirá, e por cinco vogais.
 

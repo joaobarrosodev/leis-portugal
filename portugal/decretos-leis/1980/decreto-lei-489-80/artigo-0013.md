@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Competência da comissão executiva)
+###### Artigo 13.º — (Competência da comissão executiva)
 
 1 - Compete à comissão executiva:
 

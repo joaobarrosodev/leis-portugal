@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Competência da Comissão Regional)
+###### Artigo 4.º — (Competência da Comissão Regional)
 
 À Comissão Regional de Turismo competirá, em conformidade com a política de turismo definida no plano nacional, designadamente:
 

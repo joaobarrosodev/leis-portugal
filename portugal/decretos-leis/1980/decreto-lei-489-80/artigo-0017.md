@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Fiscalização)
+###### Artigo 17.º — (Fiscalização)
 
 1 - O pessoal de fiscalização do quadro da Comissão Regional de Turismo tem direito de entrada e permanência, pelo tempo necessário ao exercício das suas funções, em quaisquer locais sujeitos a fiscalização.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Área da Região de Turismo)
+###### Artigo 1.º — (Área da Região de Turismo)
 
 1 - É criada a Região de Turismo do Douro Sul, dotada de personalidade jurídica, abrangendo a área dos seguintes municípios:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Competência do Conselho Regional)
+###### Artigo 8.º — (Competência do Conselho Regional)
 
 1 - Compete ao Conselho Regional de Turismo:
 
