@@ -1,0 +1,3 @@
+###### Artigo 13.º — Estatuto
+
+As condições e o quantitativo das gratificações dos membros do júri das extracções são fixados por despacho conjunto da tutela e do Ministro das Finanças, sob proposta da direcção.

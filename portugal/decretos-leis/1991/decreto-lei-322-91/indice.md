@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Estatutos da Santa Casa da Misericórdia de Lisboa
 
 ### Capítulo I — Disposições gerais
@@ -103,3 +105,75 @@
 [Artigo 40.º — Cessão das comissões de serviço](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0040.md)
 
 [Artigo 41.º — Fiscalização](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0041.md)
+
+[Artigo 42.º — Transição de pessoal](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0042.md)
+
+[Artigo 43.º — Pessoal docente da Escola Superior de Saúde de Alcoitão](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0043.md)
+
+## Anexo I — Regulamento do Departamento de Gestão Imobiliária e Património
+
+[Artigo 1.º — Denominação, natureza e fins](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Regime](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Atribuições](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Direcção](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Competência](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Funcionamento](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Mapa de pessoal](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Receitas e despesas](anexo-i/artigo-0008.md)
+
+[Artigo 9.º — Gestão patrimonial e financeira](anexo-i/artigo-0009.md)
+
+## Anexo II — Regulamento do Departamento de Jogos
+
+[Artigo 1.º — Denominação, natureza e fins](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Regime](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Atribuições](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Enunciação](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Composição](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Competência](anexo-ii/artigo-0006.md)
+
+[Artigo 7.º — Funcionamento](anexo-ii/artigo-0007.md)
+
+[Artigo 8.º — Composição](anexo-ii/artigo-0008.md)
+
+[Artigo 9.º — Estatuto](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Competência](anexo-ii/artigo-0010.md)
+
+[Artigo 11.º — Funcionamento](anexo-ii/artigo-0011.md)
+
+[Artigo 12.º — Composição](anexo-ii/artigo-0012.md)
+
+[Artigo 13.º — Estatuto](anexo-ii/artigo-0013.md)
+
+[Artigo 14.º — Competência](anexo-ii/artigo-0014.md)
+
+[Artigo 15.º — Funcionamento](anexo-ii/artigo-0015.md)
+
+[Artigo 16.º — Composição](anexo-ii/artigo-0016.md)
+
+[Artigo 17.º — Estatuto](anexo-ii/artigo-0017.md)
+
+[Artigo 18.º — Competência](anexo-ii/artigo-0018.md)
+
+[Artigo 19.º — Funcionamento](anexo-ii/artigo-0019.md)
+
+[Artigo 20.º — Horário de trabalho](anexo-ii/artigo-0020.md)
+
+[Artigo 21.º — Mapa](anexo-ii/artigo-0021.md)
+
+[Artigo 22.º — Receitas e despesas](anexo-ii/artigo-0022.md)
+
+[Artigo 23.º — Gestão financeira](anexo-ii/artigo-0023.md)

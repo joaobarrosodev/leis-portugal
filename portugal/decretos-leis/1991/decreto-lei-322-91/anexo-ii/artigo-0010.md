@@ -1,0 +1,9 @@
+###### Artigo 10.º — Competência
+
+Compete ao júri dos concursos:
+
+a) Receber e guardar os microfilmes em cofre, cuja fechadura funcionará pela acção conjunta de três chaves diferentes, e lavrar acta desta operação;
+
+b) Proceder, através dos microfilmes de matrizes, ao reconhecimento dos direitos a prémio, em função do número de acertos verificados nas apostas inscritas naquelas matrizes e dos dígitos nas mesmas matrizes pré-impressos;
+
+c) Superintender nos sorteios que decorrerem das normas regulamentares, dos quais deverá ser elaborada a respectiva acta.

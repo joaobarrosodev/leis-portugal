@@ -1,7 +1,3 @@
-Decreto-Lei n.º 322/91
-
-de 26 de Agosto
-
 A importância da Santa Casa da Misericórdia de Lisboa, na sua múltipla perspectiva - histórica, social, patrimonial e económica -, deve exigir da Administração uma atenção particular e permanente que a defenda de desvirtuações e inoperâncias.
 
 Assim, importa, por um lado, articular, em termos actuais, os seus valores seculares, inspirados na «fidelidade inalterável à tradição cristã do seu espírito original», e a projecção histórica da sua própria vida e do todo das instituições congéneres com a realidade do combate às chagas sociais de cada dia. Por outro lado, há que garantir em plenidade a mesma coerente articulação desses valores e princípios com a necessidade de dispor e gerir instrumentos adequados à produção dos necessários recursos.

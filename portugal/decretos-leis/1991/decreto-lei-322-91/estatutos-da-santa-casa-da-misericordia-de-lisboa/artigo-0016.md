@@ -24,6 +24,10 @@ j) Praticar todos os actos necessários à conservação e administração do pa
 
 l) Exercer, nos termos da lei civil, a tutela dos menores confiados à Misericórdia de Lisboa e promover a sua adopção ou autorizar a sua colocação em meios familiares ou outros adequados que os queiram receber;
 
-m) Exercer os demais poderes que lhe forem atribuídos pela lei e pelos presentes Estatutos.
+m) Exercer as funções de tutor ou curador de pessoas apoiadas pela Misericórdia de Lisboa, interditas ou inabilitadas, para que seja designado nos termos da lei, bem como a representação das pessoas, nomeadamente os idosos que se revelem incapazes de reger a sua pessoa e bens;
+
+n) Exercer os demais poderes que lhe forem atribuídos pela lei e pelos presentes Estatutos.
 
 2 - O provedor pode delegar no vice-provedor ou nos adjuntos as competências previstas no número anterior e em qualquer funcionário ou mandatário a representação a que se refere a alínea c) do mesmo número.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 469/99 - Diário da República n.º 259/1999, Série I-A de 1999-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/469-1999-693589), em vigor a partir de 1999-12-01
