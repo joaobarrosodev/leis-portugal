@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definição de FC
 
-O factor de correcção para o mercado português (FC) assume o valor de 17$80 por litro para a gasolina sem chumbo IO 95 e de 2$00 por litro para o gasóleo rodoviário.
+O factor de correcção para o mercado português (FC) assume o valor de 28$80 por litro para a gasolina sem chumbo IO 95 e de 2$00 por litro para o gasóleo rodoviário.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 182-A/2000 - Diário da República n.º 76/2000, 1º Suplemento, Série I-B de 2000-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/182-a-2000-391585), em vigor a partir de 2000-03-30
 
 > Alterado pelo/a 1.º do/a [Portaria n.º 150-B/2000 - Diário da República n.º 62/2000, 2º Suplemento, Série I-B de 2000-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/150-b-2000-561236), em vigor a partir de 2000-03-16
 
