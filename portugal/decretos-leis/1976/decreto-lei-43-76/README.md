@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-05-21 | Decreto-Lei n.º 203/87 |
 | 1990-07-15 | Decreto-Lei n.º 224/90 |
 | 1991-05-22 | Decreto-Lei n.º 183/91 |
+| 1993-07-27 | Decreto-Lei n.º 259/93 |
