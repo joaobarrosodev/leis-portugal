@@ -138,7 +138,9 @@ Destina-se a ministrar a instrução militar complementar, com especial incidên
 
 3) Cursos de formação de primeiros-cabos e soldados;
 
-4) Tirocínios e estágios de adaptação às funções próprias das diferentes especialidades, onde se inclui, para os mecânicos de material terrestre, a condução de viaturas automóveis militares.
+4) Tirocínios e estágios de adaptação às funções próprias das diferentes especialidades, onde se inclui, para os mecânicos de material terrestre, a condução de viaturas automóveis militares e a operação e manutenção do material dos serviços de incêndios.
+
+> Alterado pelo/a [Portaria n.º 127/76](https://diariodarepublica.pt/dr/detalhe/portaria/127-1976-507462), publicado em 1976-03-08.
 
 2. Nos casos em que tal se justifique, a preparação técnica pode ser também ministrada em conjunto com a preparação militar geral.
 
