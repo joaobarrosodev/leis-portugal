@@ -20,6 +20,10 @@ c) Ciências Jurídico-Políticas;
 
 d) Ciências Jurídicas.
 
+e) Direito das Comunidades Europeias.
+
+> Aditado pelo/a [Portaria n.º 326/87](https://diariodarepublica.pt/dr/detalhe/portaria/326-1987-665897), publicado em 1987-04-21.
+
 2.º
 
 (Organização do curso)
