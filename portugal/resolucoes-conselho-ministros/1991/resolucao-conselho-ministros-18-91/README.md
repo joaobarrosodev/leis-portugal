@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-05-31 | Resolução do Conselho de Ministros n.º 18/91 |
+| 1992-11-18 | Resolução do Conselho de Ministros n.º 39/92 |

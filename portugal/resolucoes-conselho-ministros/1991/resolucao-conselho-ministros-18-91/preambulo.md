@@ -70,7 +70,9 @@ e) Pronunciar-se quanto ao alargamento do INFOCID a outras áreas temáticas de 
 
 f) Fomentar a cooperação com outras entidades que coexistam no plano de informação ao cidadão.
 
-5.1 - É órgão executivo do INFOCID o secretário-geral da Presidência do Conselho de Ministros, que será apoiado em tal função por uma equipa de projecto, cuja constituição e estatuto será objecto de despacho conjunto do membro do Governo responsável pela modernização administrativa e do Ministro das Finanças.
+5.1 - É órgão executivo do INFOCID o Secretariado para a Modernização Administrativa.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 39/92](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-1992-585017), publicado em 1992-11-13.
 
 5.2 - Compete ao órgão executivo:
 
