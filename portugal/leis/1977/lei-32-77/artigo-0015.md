@@ -1,5 +1,11 @@
-###### ARTIGO 15.º — Pessoal de apoio aos Deputados
+###### Artigo 15.º — Pessoal de apoio aos deputados
 
-1. Cada grupo parlamentar disporá de um chefe de gabinete, um adjunto, um secretário e um escriturário-dactilógrafo e ainda, por cada grupo de 30 Deputados eleitos e em funções ou resto igual ou superior a 15, de mais um adjunto e de um secretário.
+1 - Cada grupo parlamentar disporá de 1 chefe de gabinete, 1 adjunto, 1 secretário e 2 escriturários-dactilógrafos e, ainda, por cada grupo de 20 deputados eleitos e em função de resto igual ou superior a 10, de mais 1 adjunto, 1 secretário e 1 escriturário-dactilógrafo.
 
-2. A nomeação do pessoal referido no número anterior cabe à direcção do respectivo grupo parlamentar, sendo-lhe aplicável o regime em vigor para os gabinetes ministeriais, designadamente quanto a remuneração.
+2 - Os agrupamentos parlamentares constituídos nos termos do Regimento disporão de 1 chefe de gabinete, 1 adjunto, 1 secretário e 1 escriturário-dactilógrafo.
+
+3 - Os partidos não constituídos em grupo parlamentar disporão de 1 adjunto.
+
+4 - A nomeação do pessoal referido nos números anteriores cabe à direcção do respectivo grupo parlamentar, agrupamento parlamentar ou partido, sendo-lhe aplicável o regime em vigor para os gabinetes ministeriais, designadamente quanto à remuneração.
+
+> Alterado pelo/a [Lei n.º 5/83](https://diariodarepublica.pt/dr/detalhe/lei/5-1983-454305), publicado em 1983-07-27.
