@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-10-06 | Resolução do Conselho de Ministros n.º 96-A/95 |
 | 1998-09-24 | leis-portugal (ato por identificar) |
+| 1999-09-20 | Resolução do Conselho de Ministros n.º 104/99 |
