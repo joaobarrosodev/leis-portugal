@@ -20,7 +20,9 @@ a) As entidades beneficiárias de apoios financeiros plurianuais, mediante a cel
 
 b) As entidades beneficiárias de apoios financeiros ao abrigo do [Despacho Normativo n.º 23/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2000-281594), de 3 de Maio, ou que tenham sido beneficiárias da prorrogação a que se refere o n.º 4.º da [Portaria n.º 1056/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1056-2002-171684), de 20 de Agosto, e cujo vínculo contratual termine em 31 de Dezembro de 2003;
 
-c) As entidades beneficiárias de apoios a programas anuais e a festivais ao abrigo dos regulamentos aprovados pela [Portaria n.º 1056/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1056-2002-171684), desde que tenham sido objecto de apoio financeiro estatal por um período mínimo de cinco anos.
+c) As entidades beneficiárias de apoios a programas anuais e a festivais ao abrigo dos regulamentos aprovados pela [Portaria n.º 1056/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1056-2002-171684).
+
+> Retificado pelo/a [Declaração de Rectificação n.º 8/2004](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2004-241016), publicado em 2004-01-12.
 
 3.º A solicitação de renovação deve ser acompanhada do plano de actividades e do orçamento para o ano seguinte, bem como de relatório detalhado da execução da actividade desenvolvida no corrente ano até à data de entrada em vigor do presente diploma.
 
