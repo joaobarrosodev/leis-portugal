@@ -51,3 +51,5 @@ d) Embarcações equipadas com radiogoniómetro:
 2. As embarcações de menos de 300 t de arqueação bruta que possuam instalação radiotelefónica são dispensadas dos documentos indicados nos n.os 1), 2) e 3) da alínea c) do número anterior.
 
 3. Os certificados e outros documentos referidos neste artigo estão sujeitos às disposições do R. S. R. E.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 190/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1998-485058), em vigor a partir de 1998-08-09
