@@ -11,21 +11,3 @@ Impõe-se, então, por razões de elementar justiça, que seja salvaguardada a s
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-Artigo 1.º - 1 - O disposto no [Decreto-Lei n.º 296/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-1991-674062), de 16 de Agosto, é aplicável aos técnicos de serviço social titulares de licenciatura em Serviço Social ou em Política Social conferida pelo Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa.
-
-2 - Os funcionários integrados na carreira técnica que, estando habilitados com qualquer das licenciaturas referidas no número anterior, desempenhem funções na área de serviço social em serviços ou organismos que tenham atribuições naquele domínio e ou cujos quadros de pessoal prevejam a área funcional de serviço social relativamente àquela carreira transitam para a carreira de técnico superior de serviço social, nos termos de [Decreto-Lei n.º 296/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-1991-674062), de 16 de Agosto.
-
-Art. 2.º O presente diploma reporta os seus efeitos a de 1 de Setembro de 1991 no tocante às transições resultantes da aplicação do artigo 3.º do [Decreto-Lei n.º 296/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-1991-674062), de 16 de Agosto, ficando o processamento dos vencimentos dependente da prévia alteração dos quadros de pessoal.
-
-Visto e aprovado em Conselho de Ministros de 14 de Abril de 1994. - Joaquim Fernando Nogueira - Eduardo de Almeida Catroga.
-
-Promulgado em 4 de Maio de 1994.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 5 de Maio de 1994.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
