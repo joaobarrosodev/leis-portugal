@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-03-18 | Decreto-Lei n.º 111/91 |
 | 1991-04-30 | Declaração de Rectificação n.º 64/91 |
+| 2004-08-24 | Decreto-Lei n.º 208/2004 |
