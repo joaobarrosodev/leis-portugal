@@ -14,9 +14,11 @@ e) Pela perda da coisa locada;
 
 f) No caso de expropriação por utilidade pública, a não ser que a expropriação se compadeça com a subsistência do contrato.
 
-2. No caso previsto na alínea c) do número precedente, manter-se-á a posição do locatário, com actualização de renda nos termos legais, se assim for requerido.
+2 - No arrendamento urbano, o contrato não caduca pela verificação dos factos previstos na alínea c) do número anterior se o inquilino, no prazo de 180 dias após o seu conhecimento, comunicar ao senhorio, por notificação judicial, que pretende manter a sua posição contratual.
 
-3. O locatário que pretenda exercer o direito que lhe confere o número anterior deverá notificar judicialmente o locador no prazo de cento e oitenta dias, contados do conhecimento do facto determinante da caducidade.
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 46/85 - Diário da República n.º 217/1985, Série I de 1985-09-20](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), em vigor a partir de 1985-09-21
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 328/81 - Diário da República n.º 279/1981, Série I de 1981-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1981-567884)
 
 > Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 

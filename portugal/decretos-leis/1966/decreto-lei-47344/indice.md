@@ -1394,6 +1394,8 @@
 
 [Artigo 559.º — (Taxa de juro)](anexo/artigo-0559.md)
 
+[Artigo 559.º-A — (Juros usurários)](anexo/artigo-0559-a.md)
+
 [Artigo 560.º — (Anatocismo)](anexo/artigo-0560.md)
 
 [Artigo 561.º — (Autonomia do crédito de juros)](anexo/artigo-0561.md)
@@ -2012,7 +2014,7 @@
 
 [Artigo 810.º — (Cláusula penal)](anexo/artigo-0810.md)
 
-[Artigo 811.º — (Funcionamento da cláusula penal)](anexo/artigo-0811.md)
+[Artigo 811.º — (Funcionamento de cláusula penal)](anexo/artigo-0811.md)
 
 [Artigo 812.º — (Redução equitativa da cláusula penal)](anexo/artigo-0812.md)
 
@@ -2057,6 +2059,8 @@
 [Artigo 828.º — (Prestação de facto fungível)](anexo/artigo-0828.md)
 
 [Artigo 829.º — (Prestação de facto negativo)](anexo/artigo-0829.md)
+
+[Artigo 829.º-A — (Sanção pecuniária compulsória)](anexo/artigo-0829-a.md)
 
 [Artigo 830.º — (Contrato-promessa)](anexo/artigo-0830.md)
 

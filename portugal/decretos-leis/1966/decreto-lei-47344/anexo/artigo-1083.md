@@ -8,8 +8,10 @@ a) Os arrendamentos de prédios do Estado;
 
 b) Os arrendamentos para habitação, por curtos períodos, em praias, termas ou outros lugares de vilegiatura, ou para outros fins especiais transitórios;
 
-c) Os arrendamentos de casa habitada pelo senhorio, feitos por período correspondente à ausência temporária deste, até ao máximo de um ano;
+c) O arrendamento de casa habitada pelo senhorio, por período correspondente à ausência temporária deste, e os subarrendamentos totais feitos por período correspondentes à ausência temporária do arrendatário, nos termos da alínea b) do n.º 2 do artigo 1093.º e com a autorização escrita do senhorio.
 
 d) Os arrendamentos sujeitos a legislação especial.
 
 3. Aos arrendamentos referidos nas alíneas a), b) e c) do número anterior são aplicáveis as disposições das secções I a VI e as contidas nos artigos 1084.º a 1092.º, 1101.º a 1103.º e 1107.º a 1111.º; aos referidos na alínea d) são aplicáveis igualmente as disposições daquelas secções, e também as desta, que não estejam, umas ou outras, em oposição com o regime especial desses arrendamentos.
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 46/85 - Diário da República n.º 217/1985, Série I de 1985-09-20](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), em vigor a partir de 1985-09-21
