@@ -1,6 +1,8 @@
 ## ANEXO I — Instituto Politécnico de Leiria
 
-Escola Superior de Educação de Leiria
+Escola Superior de Educação
+
+> Alterado pelo/a [Portaria n.º 691/2003](https://diariodarepublica.pt/dr/detalhe/portaria/691-2003-651746), publicado em 2003-07-30.
 
 Curso de Turismo
 
@@ -10,26 +12,30 @@ QUADRO N.º 1
 
 1.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)
+
+> Alterado pelo/a [Portaria n.º 691/2003](https://diariodarepublica.pt/dr/detalhe/portaria/691-2003-651746), publicado em 2003-07-30.
 
 QUADRO N.º 2
 
 2.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)
 
-Opção de Operador Turístico
+> Alterado pelo/a [Portaria n.º 691/2003](https://diariodarepublica.pt/dr/detalhe/portaria/691-2003-651746), publicado em 2003-07-30.
 
 QUADRO N.º 3
 
 3.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)
 
-Opção de Turismo e Ambiente
+2.º ciclo - Grau de licenciado
 
 QUADRO N.º 4
 
-3.º ano
+1.º ano
 
-[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)](https://files.diariodarepublica.pt/1s/2002/04/092b00/39293932.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)](https://files.diariodarepublica.pt/1s/2003/07/174b00/45024503.pdf)
+
+> Alterado pelo/a [Portaria n.º 691/2003](https://diariodarepublica.pt/dr/detalhe/portaria/691-2003-651746), publicado em 2003-07-30.
