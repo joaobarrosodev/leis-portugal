@@ -24,7 +24,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Educação, aprovar o
 
 (Âmbito)
 
-O disposto na presente portaria aplica-se aos alunos que, sem terem obtido aprovação em disciplinas de Grego ou Latim no ensino secundário, se matricularam e inscreveram na Faculdade de Letras da Universidade de Lisboa em qualquer das variantes do curso de licenciatura em Línguas e Literaturas Clássicas e nas variantes do curso de licenciatura em Línguas e Literaturas Modernas com disciplinas de Latim no plano de estudos.
+O disposto na presente portaria aplica-se aos alunos que, sem terem obtido aprovação em disciplinas de Grego ou Latim no ensino secundário, se matricularem e inscreverem na Faculdade de Letras da Universidade de Lisboa em qualquer das variantes do curso de licenciatura em Línguas e Literaturas Clássicas e nas variantes do curso de licenciatura em Línguas e Literaturas Modernas com disciplinas de Latim no plano de estudos.
+
+> Alterado pelo/a [Portaria n.º 971/83](https://diariodarepublica.pt/dr/detalhe/portaria/971-1983-443746), publicado em 1983-11-11.
 
 2.º
 
