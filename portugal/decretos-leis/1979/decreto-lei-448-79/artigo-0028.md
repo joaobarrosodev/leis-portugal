@@ -8,4 +8,6 @@
 
 4 - O preceituado nos números anteriores é extensível, durante o prazo de cinco anos, aos que, tendo terminado o prazo de assistentes sem efectuarem o doutoramento, tenham permanecido vinculados à escola na docência ou investigação em regime de tempo integral.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 48/85 - Diário da República n.º 48/1985, Série I de 1985-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1985-327146), em vigor a partir de 1985-03-04
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01
