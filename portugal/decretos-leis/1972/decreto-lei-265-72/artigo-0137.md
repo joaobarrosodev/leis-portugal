@@ -6,8 +6,10 @@
 
 a) De tráfego local;
 
-b) De pesca, com excepção da longínqua;
+b) De pesca, com excepção das de pesca do largo;
 
 c) Rebocadores e embarcações auxiliares locais e costeiros;
 
 d) Quaisquer outras embarcações que não possuam aparelhos de carga e descarga.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19

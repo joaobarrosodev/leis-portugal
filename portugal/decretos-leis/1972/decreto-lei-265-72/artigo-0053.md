@@ -15,3 +15,5 @@ a) Antes do registo das embarcações, quando devam ser feitas durante a constru
 b) Em prazo a fixar, caso por caso, por despacho do Ministro da Marinha, quando se trate de embarcações já construídas.
 
 6. A montagem de equipamento antimagnético e as características do mesmo equipamento regulam-se por legislação própria naquilo em que não contrariar o disposto neste diploma.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 150/88 - Diário da República n.º 98/1988, Série I de 1988-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1988-285373), em vigor a partir de 1988-05-28

@@ -16,10 +16,12 @@ e) Possui o exemplar do C. I. S. e está provida dos meios necessários para a e
 
 a) De tráfego local;
 
-b) De pesca, com excepção das de pesca do alto e longínqua;
+b) De pesca, com excepção das de pesca do largo;
 
 c) Rebocadores e embarcações auxiliares locais ou costeiros.
 
 3. O desembaraço da autoridade marítima para embarcações desprovidas de propulsão no exercício da actividade de cabotagem, longo curso ou do alto depende de autorização do Ministro da Marinha para o exercício de tal actividade.
 
 4. Quando qualquer auto por infracção a este Regulamento ou outros regulamentos aplicáveis na área de jurisdição marítima estiver pendente de fixação de multa, o capitão do porto, oficiosamente ou a solicitação de outra autoridade, poderá não permitir o desembaraço da embarcação de cuja tripulação faça parte o presumível infractor sem que seja prestada garantia bancária ou qualquer outra garantia ou caução julgada idónea pelo pagamento do máximo da multa, adicionais e prováveis indemnizações, que possam ser considerados créditos do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19

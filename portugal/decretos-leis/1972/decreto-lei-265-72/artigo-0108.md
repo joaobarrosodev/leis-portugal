@@ -12,7 +12,7 @@ b) Pesca:
 
 2) Costeira - C;
 
-3) Do alto - A;
+3) Do largo - N;
 
 4) Longínqua - N;
 
@@ -35,3 +35,5 @@ d) Auxiliares:
 e) Estado - EST.
 
 2. As embarcações utilizadas na pesca de cetáceos usam a letra B em vez da letra indicativa da área em que podem operar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19
