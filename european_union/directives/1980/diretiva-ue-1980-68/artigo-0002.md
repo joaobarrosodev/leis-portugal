@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2
 
 A presente directiva não se aplica:
 

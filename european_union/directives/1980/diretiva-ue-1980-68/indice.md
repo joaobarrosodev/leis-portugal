@@ -4,7 +4,7 @@
 
 [Artigo 1o](artigo-0001-o.md)
 
-[Artigo 2o](artigo-0002-o.md)
+[Artigo 2](artigo-0002.md)
 
 [Artigo 3o](artigo-0003-o.md)
 
@@ -32,7 +32,7 @@
 
 [Artigo 15o](artigo-0015-o.md)
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 16o — ▼M1](artigo-0016-o.md)
 
 [Artigo 17o](artigo-0017-o.md)
 
