@@ -9,3 +9,5 @@
 4 - O curso de Canto visa a aquisição de um nível de domínio geral das técnicas vocais, simultaneamente com um aprofundamento da formação musical ao nível dos restantes cursos complementares.
 
 5 - O curso de Dança visa a formação profissional de bailarinos, através de um domínio avançado das técnicas de execução e de uma formação cultural e artística correspondente.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 74/2004 - Diário da República n.º 73/2004, Série I-A de 2004-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), em vigor a partir de 2004-03-31
