@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 1. Em caso de perturbação grave do mercado de transportes nacionais devido à liberalização da cabotagem, os Estados-membros poderão solicitar à Comissão a adopção de medidas de salvaguarda.
 

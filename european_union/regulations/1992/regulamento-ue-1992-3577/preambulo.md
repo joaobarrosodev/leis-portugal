@@ -1,20 +1,34 @@
-**Regulamento (CEE) nº 3577/92 do Conselho, de 7 de Dezembro de 1992, relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados-membros (cabotagem marítima)** *Jornal Oficial nº L 364 de 12/12/1992 p. 0007 - 0010 Edição especial finlandesa: Capítulo 6 Fascículo 3 p. 0203 Edição especial sueca: Capítulo 6 Fascículo 3 p. 0203*
+1992R3577 — PT — 01.01.1993 — 000.001
 
-REGULAMENTO (CEE) No 3577/92 DO CONSELHO de 7 de Dezembro de 1992 relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados-membros (cabotagem marítima)
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577:PT:NOT) [REGULAMENTO (CEE) N.o 3577/92 DO CONSELHO de 7 de Dezembro de 1992 relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados-membros (cabotagem marítima)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577:PT:NOT) (JO L 364, 12.12.1992, p.7)
+
+Rectificado por:
+
+[►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577R(02):PT:NOT) [Rectificação, JO L 187, 1.7.1998, p. 56 (3577/92)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577R(02):PT:NOT)
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992R3577:PT:NOT)
+
+REGULAMENTO (CEE) N.o 3577/92 DO CONSELHO
+
+de 7 de Dezembro de 1992
+
+relativo à aplicação do princípio da livre prestação de serviços aos transportes marítimos internos nos Estados-membros (cabotagem marítima)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o no 2 do seu artigo 84o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o n.o 2 do seu artigo 84.o,
 
-Tendo em conta a proposta alterada da Comissão (1),
+Tendo em conta a proposta alterada da Comissão ([1](http://publications.europa.eu/resource/cellar/be1235c6-b576-43ae-b7d4-9dd275a6166b.0005.02/DOC_1#E0001)),
 
-Tendo em conta os pareceres do Parlamento Europeu (2),
+Tendo em conta os pareceres do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/be1235c6-b576-43ae-b7d4-9dd275a6166b.0005.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/be1235c6-b576-43ae-b7d4-9dd275a6166b.0005.02/DOC_1#E0003)),
 
 Considerando que, em 12 de Junho de 1992, o Parlamento Europeu adoptou a resolução sobre a liberalização da cabotagem marítima e respectivas consequências económicas e sociais;
 
-Considerando que, nos termos do artigo 61o do Tratado, a livre prestação de serviços em matéria de transportes marítimos é regulada pelas disposições constantes do título relativo aos transportes;
+Considerando que, nos termos do artigo 61.o do Tratado, a livre prestação de serviços em matéria de transportes marítimos é regulada pelas disposições constantes do título relativo aos transportes;
 
 Considerando que é necessário, para a realização do mercado interno, abolir as restrições à prestação de serviços de transportes marítimos; que o mercado interno compreende um espaço no qual a livre circulação das mercadorias, das pessoas, dos serviços e dos capitais é assegurada;
 
