@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-02-07 | Resolução da Assembleia Regional n.º 3/87/M |
+| 1987-04-30 | Declaração |
