@@ -1,0 +1,31 @@
+###### Artigo 3.º — Corte ou arranque
+
+1 - O corte ou arranque de sobreiros e azinheiras, em povoamento ou isolados, carece de autorização, nos termos do presente artigo.
+
+2 - Exceptuam-se do disposto no n.º 1 os cortes em desbaste de acordo com o previsto no plano de gestão florestal aprovado pela Direcção-Geral das Florestas, caso em que apenas é necessário comunicar previamente, com antecedência mínima de 30 dias, o início da sua execução à direcção regional de agricultura competente, que notificará os serviços do Ministério do Ambiente e do Ordenamento do Território no prazo de 5 dias quando ocorram em áreas classificadas.
+
+3 - O corte ou arranque de sobreiros e azinheiras em povoamentos pode ser autorizado nos seguintes casos:
+
+a) Em desbaste, sempre com vista à melhoria produtiva dos povoamentos e caso não exista um plano de gestão florestal aprovado pela Direcção-Geral das Florestas;
+
+b) Em cortes de conversão nas condições admitidas no n.º 2 do artigo 2.º;
+
+c) Por razões fitossanitárias, nos casos em que as características de uma praga ou doença o justifiquem.
+
+4 - As autorizações de corte ou arranque previstas no número anterior competem:
+
+a) À Direcção-Geral das Florestas, nos casos previstos nas alíneas b) e c), após parecer da direcção regional de agricultura competente, sem prejuízo da apresentação das declarações de imprescindível utilidade pública ou de relevante e sustentável interesse para a economia local, quando a natureza das conversões as exija;
+
+b) Às direcções regionais de agricultura, nos casos previstos na alínea a).
+
+5 - Nas situações em que a densidade do arvoredo não atinja os valores mínimos estabelecidos na alínea q) do artigo 1.º, o corte ou arranque de sobreiros ou azinheiras carece apenas de autorização da direcção regional de agricultura competente.
+
+6 - Os cortes necessários aos empreendimentos agrícolas a que se refere a alínea b) do n.º 2 do artigo 2.º só podem ser autorizados quando reúnam, cumulativamente, as seguintes condições:
+
+a) A área sujeita a corte não ultrapassar o menor valor entre 10% da superfície da exploração ocupada por sobreiros ou azinheiras ou 20 ha, limite este que deve contabilizar cortes anteriores realizados após Janeiro de 1997 e manter-se válido no caso de transmissão ou divisão da propriedade;
+
+b) Verificar-se uma correcta gestão e um bom estado vegetativo e sanitário da restante área ocupada por qualquer das espécies.
+
+7 - As áreas sujeitas a corte a que se refere o número anterior não podem ser desafectadas do uso agrícola durante 25 anos.
+
+8 - A Direcção-Geral das Florestas e as direcções regionais de agricultura podem, desde que de forma devidamente fundamentada, alterar o critério e a intensidade dos cortes ou arranques ou adiar a sua execução.
