@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-07-29 | Portaria n.º 317-B/96 |
+| 1998-06-30 | Portaria n.º 525-B/96 e mais 1 ato |
