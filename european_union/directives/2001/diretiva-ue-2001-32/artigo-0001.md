@@ -15,3 +15,5 @@ No caso do ponto 2 da alínea b) do anexo, relativamente à Irlanda, à Itália 
 No caso do ponto 1 da alínea d) do anexo, essa zona na Lituânia é reconhecida até 31 de Março de 2006.
 
 No caso do ponto 3 da alínea d) do anexo, essa zona em Malta é reconhecida até 31 de Março de 2006.
+
+No caso do ponto 2 da alínea b) do anexo, essa zona na Estónia é reconhecida até 31 de Março de 2007.
