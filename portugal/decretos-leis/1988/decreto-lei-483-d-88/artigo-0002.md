@@ -10,8 +10,12 @@ c) Disponham de contabilidade actualizada e regulamento organizado de acordo com
 
 d) Façam prova de que não são devedoras ao Estado e à Segurança Social de quaisquer impostos, quotizações ou contribuições, bem como de outras importâncias, ou que o seu pagamento está assegurado mediante o cumprimento de acordos que para o efeito tenham sido celebrados nos termos legais;
 
-e) Comprovem ter requerido o registo para efeitos do cadastro industrial ou que se comprometam a requerê-lo no prazo de 30 dias.
+e) Comprovem ter requerido o registo para efeitos do cadastro industrial ou que se comprometam a requerê-lo no prazo de 30 dias;
+
+f) Comprovem possuir a respectiva licença de laboração.
 
 2 - As condições referidas no número anterior deverão também, sempre que aplicáveis, ser respeitadas por outros promotores de projectos de investimento.
 
-3 - São dispensadas do cumprimento do disposto nas alíneas b), c), d) e e) do n.º 1 deste artigo as empresas cujo acto de constituição se tenha verificado nos 90 dias anteriores à candidatura.
+3 - São dispensadas do cumprimento do disposto nas alíneas b), c), d), e) e f) do n.º 1 as empresas cujo acto de constituição se tenha verificado nos 90 dias anteriores à candidatura.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 179/91 - Diário da República n.º 110/1991, Série I-A de 1991-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950), em vigor a partir de 1991-05-19

@@ -14,6 +14,8 @@ d) Instituto Português da Qualidade (IPQ);
 
 e) Direcção-Geral da Qualidade do Ambiente (DGQA);
 
-f) Instituto de Apoio à Transformação e Comercialização dos Produtos Agro-Alimentares (IAPA);
+f) Direcção-Geral dos Mercados Agrícolas e da Indústria Agro-Alimentar;
 
 g) Instituto Português de Conservas e Pescado (IPCP).
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 179/91 - Diário da República n.º 110/1991, Série I-A de 1991-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950), em vigor a partir de 1991-05-19

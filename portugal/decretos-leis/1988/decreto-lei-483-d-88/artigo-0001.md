@@ -6,16 +6,16 @@
 
 3 - O Sistema abrange os projectos de investimento que se integrem nos sectores de actividade incluídos nas divisões 2 e 3 da classificação das actividades económicas portuguesas (CAE) revisão 1, 1973.
 
-4 - Até à criação de um sistema de incentivos específico, o Sistema abrange igualmente os projectos de investimento de empresas produtoras de aplicações informáticas para utilização na indústria.
-
-5 - São susceptíveis de apoio no âmbito do Sistema:
+4 - São susceptíveis de apoio no âmbito do Sistema:
 
 a) Os projectos de investimento em aquisição e desenvolvimento de tecnologia, referidos no subcapítulo I;
 
-b) Os projectos de investimento em inovação e modernização referidos no subcapítulo II;
+b) Os projectos de investimento em inovação e modernização, referidos no subcapítulo II;
 
-c) Os projectos de investimento em gestão da qualidade e protecção do ambiente referidos no subcapítulo III;
+c) Os projectos de investimento em gestão da qualidade, do design industrial e da protecção do ambiente, referidos no subcapítulo III;
 
 d) Investimentos de carácter pontual em equipamento, nos termos do subcapítulo IV.
 
-6 - Poderão ser objecto de tratamento preferencial, nos termos a definir por regulamento, os projectos que se enquadrem em programas sectoriais a estabelecer por portarias conjuntas dos Ministros das Finanças e da Indústria e Energia, no âmbito do subprograma de apoio a sectores específicos integrado no Programa de Incentivo ao Investimento Produtivo.
+5 - Poderão ser objecto de tratamento preferencial, nos termos a definir por regulamento próprio, os projectos que se enquadrem em programas sectoriais a estabelecer por portarias conjuntas dos Ministros das Finanças e da Indústria e Energia, no âmbito do subprograma de apoio a sectores específicos integrado no Programa de Incentivos ao Investimento Produtivo.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 179/91 - Diário da República n.º 110/1991, Série I-A de 1991-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950), em vigor a partir de 1991-05-19
