@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Duas Igrejas e Miranda do Douro, município de Miranda do Douro, com uma área de 1980 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Duas Igrejas e Miranda do Douro, município de Miranda do Douro, com a área de 1871,3790 ha.
+
+> Alterado pelo/a [Portaria n.º 784/98](https://diariodarepublica.pt/dr/detalhe/portaria/784-1998-241457), publicado em 1998-09-19.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca de Miranda do Douro (registo no Instituto Florestal n.º 1.024.87), com sede em Miranda do Douro, a zona de caça associativa de Miranda do Douro (processo n.º 1767 do Instituto Florestal).
 
