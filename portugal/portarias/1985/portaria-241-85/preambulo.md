@@ -34,7 +34,13 @@ x = direitos aduaneiros e demais imposições.
 
 5.º Para efeitos do cálculo referido no artigo anterior, a junta Nacional dos Produtos Pecuários determinará mensalmente o preço arbitrado de cada um dos produtos constantes do anexo I, tendo em conta as condições normais nos mercados nacional e internacional, nos termos do n.º 2 do artigo 4.º do [Decreto-Lei n.º 115-G/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-g-1985-477173), de 18 de Abril.
 
-6.º Os direitos compensadores a que se refere a presente portaria serão cobrados pelas alfândegas que procederem ao despacho de importação e constituem receita do Fundo de Abastecimento.
+6.º - 1 - Os direitos compensadores a que se refere a presente portaria serão cobrados pelas alfândegas que procederem ao despacho de importação e constituem receita do Fundo de Abastecimento.
+
+2 - Na importação de produtos constantes do anexo I à presente portaria que se destinem a transformação e posterior exportação previamente contratada, o importador poderá ser dispensado do pagamento dos direitos compensadores, mediante apresentação da respectiva garantia bancária, a qual só será liberada após prova da efectivação da exportação.
+
+3 - A dispensa de pagamento dos direitos compensadores prevista no número antecedente dependerá de parecer favorável da Junta Nacional dos Produtos Pecuários, a qual definirá, para cada operação em concreto, a relação da transformação.
+
+> Alterado pelo/a [Portaria n.º 512/85](https://diariodarepublica.pt/dr/detalhe/portaria/512-1985-180007), publicado em 1985-07-27.
 
 7.º O presente diploma entrará em vigor, relativamente a cada produto ou grupo de produtos constantes do anexo I, no dia 1 do mês seguinte à primeira publicação no Diário da República do aviso a que se refere o n.º 3.º
 
