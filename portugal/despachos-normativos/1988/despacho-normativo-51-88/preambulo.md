@@ -18,7 +18,9 @@ Ao abrigo do disposto no n.º 4 do artigo 16.º do [Decreto-Lei n.º 503/85](htt
 
 9 - No caso de mais de um concorrente oferecer o mesmo direito de compensação, a quantidade a adjudicar será rateada proporcionalmente às quantidades propostas, ficando o concorrente com o direito previsto na parte final do número seguinte.
 
-10 - Se, para respeitar o limite da quantidade do contingente posto a concurso, resultar a atribuição a um concorrente de uma quantidade inferior em mais de 10% à constante da sua proposta, este poderá, no prazo de 24 horas, requerer a retirada da mesma, sendo a respectiva caução libertada.
+10 - Se, para respeitar o limite da quantidade do contingente posto a concurso, resultar a atribuição a um concorrente de uma quantidade inferior em mais de 50% à constante da sua proposta, este poderá, no prazo de 24 horas, requerer a retirada da mesma, sendo a respectiva caução libertada.
+
+> Alterado pelo/a [Despacho Normativo n.º 165/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/165-1990-565254), publicado em 1990-12-07.
 
 11 - Os resultados do concurso estarão disponíveis na DGCE nas 24 horas seguintes ao termo do prazo para entrega das declarações a que se refere o n.º 2.
 
