@@ -1,0 +1,3 @@
+###### Artigo 10º
+
+Por acordo entre a autoridade requerente e a autoridade requerida e segundo as regras fixadas por esta última, agentes devidamente autorizados pela autoridade requerente podem recolher, nos serviços onde exercem funções as autoridades administrativas do Estado-membro em que a autoridade requerida tem a sua sede, informações relativas à aplicação das regulamentações aduaneira e agrícola de que a autoridade requerente tenha necessidade e que resultem da documentação a que os agentes desses serviços podem ter acesso. Aqueles agentes estão autorizados a tirar cópias da referida documentação.
