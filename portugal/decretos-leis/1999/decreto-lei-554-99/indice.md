@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Reclamação](artigo-0013.md)
 
-[Artigo 14.º — Contra-ordenações e coimas](artigo-0014.md)
+[Artigo 14.º — Contra-ordenações](artigo-0014.md)
 
 [Artigo 15.º — Regulamentação](artigo-0015.md)
 

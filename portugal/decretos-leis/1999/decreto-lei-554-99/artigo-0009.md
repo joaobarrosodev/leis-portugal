@@ -12,10 +12,12 @@ b) Nos serviços competentes da Direcção-Geral de Viação, para o completo es
 
 Tipo 3 - deficiência muito grave que implica a paralisação do veículo ou permite somente a sua deslocação até ao local de reparação, devendo esta ser confirmada em posterior inspecção.
 
-2 - Por portaria do Ministro da Administração Interna são fixados os quadros relativos à classificação das deficiências previstas no número anterior.
+2 - Por portaria do Ministro da Administração Interna são fixados os quadros relativos à classificação das deficiências previstas no número anterior, bem como as condições de não aprovação, de acordo com as observações e verificações previstas nos anexos IV e V.
 
 3 - Sempre que, nos termos do presente artigo, sejam observadas deficiências no veículo, devem os inspectores delas dar conhecimento ao seu apresentante, anotando-as devidamente na ficha.
 
 4 - Na classificação das deficiências observadas, os inspectores devem actuar de acordo com os procedimentos ou instruções técnicas aprovados nos termos da alínea d) do n.º 4 do artigo 5.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109/2004 - Diário da República n.º 111/2004, Série I-A de 2004-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2004-264287), em vigor a partir de 2004-05-17
 
 > Retificado pelo/a [Declaração de Rectificação n.º 5-C/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2000-462383), produz efeitos a partir de 1999-12-17
