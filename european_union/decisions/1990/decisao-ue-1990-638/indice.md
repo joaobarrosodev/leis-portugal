@@ -2,10 +2,12 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1°](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2°](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
-[ANEXO I](anexo-i/anexo.md)
+[ANEXO I — Critérios a ter em conta nos programas de erradicação](anexo-i/anexo.md)
 
-[ANEXO II](anexo-ii/anexo.md)
+[ANEXO II — Critérios a ter em conta nos programas de vigilância](anexo-ii/anexo.md)
+
+[ANEXO III — Critérios a adoptar nos programas de luta contra a raiva](anexo-iii/anexo.md)
