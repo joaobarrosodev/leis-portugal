@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de São Pedro da Cadeira, município de Torres Vedras, com uma área de 1847 ha.
+1.º Constituem terrenos ordenados os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Pedro da Cadeira, município de Torres Vedras, com uma área de 1758,3286 ha.
+
+> Alterado pelo/a [Portaria n.º 1071/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1071-2002-172311), publicado em 2002-08-21.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 944/97](https://diariodarepublica.pt/dr/detalhe/portaria/944-1997-650316), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube Desportivo de Caça e Pesca de São Pedro da Cadeira (registo na Direcção-Geral das Florestas n.º 3.1005.91), com sede em Escaravilheira, São Pedro da Cadeira, Torres Vedras, a zona de caça associativa de São Pedro da Cadeira (processo n.º 1001 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,6 @@ Assinada em 16 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/156b00/32633263.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2002/08/192b00/59295930.pdf)
+
+> Alterado pelo/a [Portaria n.º 939/94](https://diariodarepublica.pt/dr/detalhe/portaria/939-1994-626259), publicado em 1994-10-24.
