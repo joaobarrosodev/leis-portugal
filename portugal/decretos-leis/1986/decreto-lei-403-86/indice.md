@@ -114,7 +114,7 @@
 
 [Artigo 44.º — Cancelamento do registo provisório](anexo/artigo-0044.md)
 
-[Artigo 45.º — Anotação de apresentação](anexo/artigo-0045.md)
+[Artigo 45.º — Anotação da apresentação](anexo/artigo-0045.md)
 
 [Artigo 46.º — Rejeição da apresentação](anexo/artigo-0046.md)
 

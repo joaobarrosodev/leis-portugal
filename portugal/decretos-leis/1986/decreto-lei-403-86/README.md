@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1988-01-20 | Decreto-Lei n.º 7/88 |
 | 1990-01-01 | Decreto-Lei n.º 216/94 e mais 1 ato |
 | 1993-02-17 | Decreto-Lei n.º 31/93 |
+| 1993-09-29 | Decreto-Lei n.º 267/93 |
