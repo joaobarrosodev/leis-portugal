@@ -4,22 +4,10 @@
 
 2 - São eliminadas as referências ao Núcleo de Fiscalização de Tabacos (NUFT), às delegações nas fábricas de tabaco e aos chefes de delegação constantes do n.º 1 do artigo 20.º, da alínea b) do n.º 1 do artigo 23.º, do n.º 4 do artigo 25.º, da alínea f) do artigo 29.º e do n.º 1 do artigo 34.º do Decreto-Lei n.º 353/89, de 16 de Outubro.
 
-3 - O artigo 8.º do Decreto-Lei n.º 353/89, de 16 de Outubro, passa a ter a seguinte redacção:
+3 - (Revogado.)
 
-Artigo 8.º
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
 
-Inspecção de serviços tributários
-
-...
-
-a) ...
-
-b) ...
-
-c) Inspeccionar os serviços ou departamentos da Direcção-Geral das Alfândegas que administrem impostos especiais sobre o consumo;
-
-d) Inspeccionar, por determinação superior, outros serviços da Direcção-Geral das Contribuições e Impostos, da Direcção-Geral do Tesouro e da Direcção-Geral das Alfândegas;
-
-e) Realizar inquéritos e sindicâncias aos serviços referidos nas alíneas a) e b), bem como instaurar e instruir processos disciplinares ao respectivo pessoal, em relação a infracções verificadas no decurso das suas acções.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16

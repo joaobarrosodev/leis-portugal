@@ -4,13 +4,25 @@
 
 ## Título I — Imposto de consumo sobre o tabaco
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 ### Capítulo I — Incidência
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 #### Secção I — Âmbito de aplicação
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -20,17 +32,29 @@
 
 #### Secção II — Facto gerador e exigibilidade
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 3.º — Facto gerador e exigibilidade](artigo-0003.md)
 
 #### Secção III — Sujeitos passivos
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 4.º — Sujeitos passivos](artigo-0004.md)
 
 ### Capítulo II — Isenções
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -39,6 +63,10 @@
 [Artigo 6.º — Reembolsos](artigo-0006.md)
 
 ### Capítulo III — Estrutura e taxas
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -52,9 +80,17 @@
 
 ### Capítulo IV — Liquidação e pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 #### Secção I — Liquidação
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -68,6 +104,10 @@
 
 #### Secção II — Pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 15.º — Pagamento do imposto](artigo-0015.md)
@@ -76,9 +116,17 @@
 
 ### Capítulo V — Fiscalização
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 #### Secção I — Produção e transformação de tabaco manufacturado
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -92,6 +140,10 @@
 
 #### Secção II — Armazenagem
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 21.º — Entrepostos fiscais de armazenagem](artigo-0021.md)
@@ -104,11 +156,19 @@
 
 #### Secção III — Operadores registados e representantes fiscais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 25.º — Autorização dos operadores registados ou dos representantes fiscais](artigo-0025.md)
 
 #### Secção IV — Autorizações e revogações
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -118,6 +178,10 @@
 
 #### Secção V — Apuramento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 28.º — Varejos](artigo-0028.md)
@@ -126,6 +190,10 @@
 
 #### Secção VI — Garantias
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 30.º — Entrepostos fiscais e operadores](artigo-0030.md)
@@ -133,6 +201,10 @@
 [Artigo 31.º — Conteúdo e alterações das garantias](artigo-0031.md)
 
 #### Secção VII — Condicionamentos da circulação interna dos produtos de tabaco em curso de transformação e do tabaco manufacturado
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -146,6 +218,10 @@
 
 #### Secção VIII — Outras obrigações dos agentes económicos
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 36.º — Obrigações de informação das empresas tabaqueiras](artigo-0036.md)
@@ -153,6 +229,10 @@
 [Artigo 37.º — Obrigação de prestação de informações](artigo-0037.md)
 
 ## Título II — Regime aduaneiro
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -168,15 +248,27 @@
 
 ## Título III — Regime de exploração da indústria
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 43.º — Proibição do exercício da indústria tabaqueira fora do recinto das fábricas](artigo-0043.md)
 
 ## Título IV — Regime de comercialização
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 ### Capítulo I — Condições a preencher pelos produtos
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -200,11 +292,19 @@
 
 ### Capítulo II — Preço de venda ao público
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 53.º — Fixação do preço](artigo-0053.md)
 
 ## Título V — Regime especial do tabaco em situação irregular
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
@@ -224,6 +324,10 @@
 
 ## Título VI — Infracções fiscais aduaneiras
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 [Artigo 61.º — Crimes fiscais](artigo-0061.md)
@@ -233,6 +337,10 @@
 [Artigo 61.º-B — Direito subsidiário](artigo-0061-b.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
 
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 

@@ -14,6 +14,10 @@ b) Elevar a taxa do elemento ad valorem do imposto que incide sobre os cigarros 
 
 c) Elevar a taxa reduzida do elemento ad valorem do imposto sobre os cigarros fabricados e consumidos nas Regiões Autónomas dos Açores e da Madeira prevista no artigo 9.º do Decreto-Lei n.º 325/93, de 25 de Setembro, até ao limite de 35%.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 566/99 - Diário da República n.º 296/1999, Série I-A de 1999-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/566-1999-662084), em vigor a partir de 2000-01-01
+
+> Reposto em Vigor pelo/a Artigo 1.º do/a [Decreto-Lei n.º 363-A/98 - Diário da República n.º 268/1998, 1º Suplemento, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-a-1998-475167), em vigor a partir de 1998-08-16
+
 > Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 249/98 - Diário da República n.º 184/1998, Série I-A de 1998-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), em vigor a partir de 1998-08-16
 
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, 2º Suplemento, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
