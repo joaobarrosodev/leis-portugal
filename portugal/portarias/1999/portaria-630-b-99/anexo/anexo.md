@@ -52,6 +52,10 @@ Engenharia Industrial ... 20
 
 Engenharia Informática ... 20
 
+Engenharia das Tecnologias da Informação - 20.
+
+> Aditado pelo/a [Portaria n.º 1006/99](https://diariodarepublica.pt/dr/detalhe/portaria/1006-1999-682832), publicado em 1999-11-12.
+
 Instituto Politécnico do Cávado e do Ave:
 
 Escola Superior de Gestão de Barcelos:
