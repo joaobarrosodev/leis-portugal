@@ -4,6 +4,10 @@
 
 2 - Após o pagamento deverá o arguido remeter ao Banco de Portugal, no prazo de oito dias úteis, os duplicados das guias, a fim de serem juntos ao respectivo processo.
 
-3 - O valor das coimas reverte integralmente para o Estado salvo nos casos previstos no número seguinte.
+3 - O valor das coimas reverte integralmente para o Estado, salvo nos casos previstos nos números seguintes.
 
 4 - Reverte para o Fundo de Garantia de Depósitos referido no artigo 154.º o valor das coimas em que forem condenadas as instituições de crédito.
+
+5 - Reverte para o Sistema de Indemnização aos Investidores o valor das coimas em que forem condenadas as empresas de investimento que sejam participantes daquele Sistema.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27

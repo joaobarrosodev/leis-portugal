@@ -14,6 +14,10 @@ e) Se se verificarem irregularidades graves na administração, organização co
 
 f) Se a sociedade não puder honrar os seus compromissos, em especial quanto à segurança dos fundos que lhe tiverem sido confiados;
 
-g) Se a sociedade violar as leis ou os regulamentos que disciplinam a sua actividade, ou não observar as determinações do Banco de Portugal, por modo a pôr em risco os interesses dos investidoras e demais credores ou as condições normais de funcionamento do mercado monetário, financeiro ou cambial.
+g) Se a sociedade violar as leis ou os regulamentos que disciplinam a sua actividade, ou não observar as determinações do Banco de Portugal, por modo a pôr em risco os interesses dos investidoras e demais credores ou as condições normais de funcionamento do mercado monetário, financeiro ou cambial;
+
+h) Se a sociedade não cumprir as obrigações decorrentes da sua participação no Sistema de Indemnização aos Investidores.
 
 2 - A revogação da autorização implica dissolução e liquidação da sociedade.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27

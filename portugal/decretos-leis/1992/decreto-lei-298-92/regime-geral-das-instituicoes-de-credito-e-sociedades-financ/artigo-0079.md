@@ -8,8 +8,10 @@ a) Ao Banco de Portugal, no âmbito das suas atribuições;
 
 b) À Comissão do Mercado de Valores Mobiliários, no âmbito das suas atribuições;
 
-c) Ao Fundo de Garantia de Depósitos, no âmbito das suas atribuições;
+c) Ao Fundo de Garantia de Depósitos e ao Sistema de Indemnização aos Investidores, no âmbito das respectivas atribuições;
 
 d) Nos termos previstos na lei penal e de processo penal;
 
 e) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27

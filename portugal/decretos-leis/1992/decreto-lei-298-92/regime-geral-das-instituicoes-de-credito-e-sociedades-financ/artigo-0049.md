@@ -12,6 +12,10 @@ d) Montante dos fundos próprios da instituição de crédito;
 
 e) Rácio de solvabilidade da instituição de crédito;
 
-f) Descrição pormenorizada do sistema de garantia de depósitos de que a instituição de crédito participe e que assegure a protecção dos depositantes da sucursal.
+f) Descrição pormenorizada do sistema de garantia de depósitos de que a instituição de crédito participe e que assegure a protecção dos depositantes da sucursal;
+
+g) Descrição pormenorizada do Sistema de Indemnização aos Investidores de que a instituição de crédito participe e que assegure a protecção dos investidores clientes da sucursal.
 
 2 - A gerência da sucursal deve ser confiada a uma direcção com o mínimo de dois gerentes, com poderes bastantes para tratar e resolver definitivamente, no País, todos os assuntos que respeitem à sua actividade.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27
