@@ -14,8 +14,10 @@ Aparelho propulsor com qualquer número de motores, sendo a potência total efec
 
 350 c. v. (257 kW) ou mais, no caso de embarcações com mais de 6 m de comprimento fora a fora;
 
-O valor resultante da aplicação da fórmula 65 x L - 300 (c. v.) ou 65 kW x L - 300 x 0,7355 (kW), sendo L o comprimento fora a fora em metros, no caso de embarcações com mais de 10 m de comprimento fora a fora;
+O valor resultante da aplicação da fórmula 65 x L - 300 (c. v.) ou (65 x L - 300) x 0,7355 (kW), sendo L o comprimento fora a fora em metros, no caso de embarcações com mais de 10 m de comprimento fora a fora;
 
 b) Potência efectiva - a potência máxima que os fabricantes de motores a utilizar neste tipo de embarcações fizerem constar da respectiva documentação e especificações técnicas, em resultado das provas efectuadas nos motores em bancos de ensaios.
 
 2 - São igualmente consideradas EAV aquelas embarcações que, pela sua estrutura, característica do seu sistema de propulsão ou relação peso-potência efectiva, se diferenciem claramente das restantes embarcações e sejam susceptíveis de representar um perigo para a navegação.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 178/93 - Diário da República n.º 230/1993, 2º Suplemento, Série I-A de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/178-1993-316883), em vigor a partir de 1993-09-30
