@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-12-11 | Directiva 91/630/CEE do Conselho, de 19 de Novembro de 1991 |
+| 2003-06-05 | DIRECTIVA 2001/88/CE DO CONSELHO de 23 de Outubro de 2001 e mais 2 atos |
