@@ -58,7 +58,7 @@ Article IX
 
 Le présent accord aura une validité de cinq ans renouvelable par tacite reconduction et chaque Partie contractante peut le dénoncer à tout moment à condition d'en aviser l'autre Partie par voie diplomatique avec un préavis de trente jours.
 
-Fait a Tunis le 31 juin 1995, en trois exemplaires en langues arabe, portugaise et française. En cas de divergence, le texte en langue française prévaudra.
+Fait a Tunis le 31 Juillet 1995, en trois exemplaires en langues arabe, portugaise et française. En cas de divergence, le texte en langue française prévaudra.
 
 Pour la République Tunisienne:
 
@@ -67,3 +67,5 @@ Habib Ben y Ahia.
 Pour la République Portugaise:
 
 José Manuel Durão Barroso.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 15-B/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-b-1996-321498), publicado em 1996-10-31.
