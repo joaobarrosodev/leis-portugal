@@ -6,7 +6,9 @@ No cap. 03, div. 04, subdiv. 01, C. F. 3.02.0, C. E. 02.02.08, na coluna das anu
 
 No cap. 03, div. 06, subdiv. 01, C. F. 3.02.0, C. E. 02.03.07, na coluna de anulações, onde se lê «90» deve ler-se «60».
 
-No cap. 03, onde se lê «div. 02, subdiv. -» deve ler-se «div. -, subdiv. 03».
+No cap. 03, onde se lê «div. 02, subdiv. -» deve ler-se «div. -, subdiv. 02».
+
+> Alterado pelo/a [Declaração de Rectificação n.º 172/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/172-1991-521587), publicado em 1991-07-31.
 
 No cap. 03, onde se lê «div. 02, subdiv. 03» deve ler-se «div. 10, subdiv. 03».
 
