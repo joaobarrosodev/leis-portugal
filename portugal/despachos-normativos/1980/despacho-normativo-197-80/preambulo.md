@@ -1,0 +1,5 @@
+Neste momento os instrumentos normativos existentes na área da criação e manutenção de postos de trabalho repartem-se, com certa rigidez, por cada uma daquelas subáreas. Entretanto, a experiência vem demonstrando que se torna necessário não só proceder a algumas adaptações - já previsíveis, desde o início, ao atribuir-se carácter experimental a alguns instrumentos normativos -, mas também preencher as lacunas mais significativas.
+
+De entre estas lacunas destacam-se as situações de reconversão e reorganização de empresas, bem como de transferências colectivas de trabalhadores para outras empresas. Nalguns casos estas situações integram-se em processos mistos de manutenção e criação de empregos: manutenção, porque não se eleva, em geral, o nível de emprego; criação, porque só através do aparecimento de empregos de substituição se consegue manter ou reduzir a diminuição daquele nível.
+
+Com vista a apoiar as iniciativas que visem a defesa do emprego nas situações acabadas de referir, determina-se o seguinte:
