@@ -1,3 +1,5 @@
 ###### Artigo 26.º — Uso e porte de arma de defesa
 
-Os dirigentes, o pessoal técnico superior de inspecção e os motoristas gozam do direito de possuir e usar arma de defesa com dispensa da respectiva licença, nos termos da lei geral aplicável.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

@@ -1,5 +1,5 @@
 ###### Artigo 8.º — Serviço de Inspecção dos Serviços e Organismos Oficiais
 
-1 - O SISOO realiza, na sua área de actuação, as acções necessárias ao exercício das atribuições a que se refere o artigo 3.º
+(Revogado.)
 
-2 - O SISOO compreende o pessoal das várias carreiras e categorias que lhe for afectado por despacho do inspector-geral.
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

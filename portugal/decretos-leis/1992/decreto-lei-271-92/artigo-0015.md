@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Questionário das inspecções ordinárias
 
-As inspecções ordinárias obedecem a questionários sistemáticos, que deverão abranger os aspectos essenciais à averiguação da legalidade, da eficácia e da regularidade financeira do funcionamento dos serviços e instituições inspeccionados.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

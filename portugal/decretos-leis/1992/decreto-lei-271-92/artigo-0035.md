@@ -1,5 +1,5 @@
 ###### Artigo 35.º — Transição da carreira de técnico superior de inspecção
 
-1 - A transição do pessoal actualmente provido na carreira técnica superior de inspecção faz-se, de acordo com o mapa constante do anexo III ao presente diploma e que dele faz parte integrante, para as correspondentes categorias neste definidas.
+(Revogado.)
 
-2 - Releva, para todos os efeitos legais, como prestado nas novas categorias o tempo de serviço contado nas categorias anteriores.
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

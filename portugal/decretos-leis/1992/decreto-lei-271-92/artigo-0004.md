@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Direcção
 
-1 - A IGSS é dirigida por um inspector-geral, coadjuvado por um subinspector-geral.
+(Revogado.)
 
-2 - O inspector-geral e o subinspector-geral são equiparados, respectivamente, a director-geral e a subdirector-geral.
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

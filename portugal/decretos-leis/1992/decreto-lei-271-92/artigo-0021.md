@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Distribuição do pessoal
 
-A distribuição do pessoal pelos serviços da IGSS é feita por despacho do inspector-geral.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

@@ -1,5 +1,5 @@
 ###### Artigo 30.º — Sigilo profissional
 
-1 - Além dos deveres gerais inerentes ao exercício de funções públicas, todos os funcionários ou agentes da IGSS ficam sujeitos a guardar sigilo profissional em todas as matérias e assuntos que se relacionem com o serviço.
+(Revogado.)
 
-2 - Ficam igualmente abrangidos pelo sigilo profissional todos os funcionários e agentes chamados a colaborar em acções a executar por pessoal da IGSS.
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.

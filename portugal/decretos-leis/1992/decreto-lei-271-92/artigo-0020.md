@@ -1,5 +1,5 @@
 ###### Artigo 20.º — Quadro de pessoal
 
-1 - A IGSS dispõe do quadro de pessoal que for estabelecido por portaria conjunta dos Ministros das Finanças e do Emprego e da Segurança Social.
+(Revogado.)
 
-2 - O conteúdo funcional das carreira técnica superior e técnica de inspecção, bem como das carreira técnico-profissionais, é o constante do anexo I a este diploma, dele fazendo parte integrante.
+> Revogado pelo/a [Decreto-Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2001-371872), publicado em 2001-03-06.
