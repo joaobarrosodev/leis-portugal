@@ -1,0 +1,13 @@
+###### Artigo 54.º — Causas de extinção
+
+A responsabilidade disciplinar extingue-se por:
+
+a) Prescrição do procedimento disciplinar;
+
+b) Prescrição da pena;
+
+c) Cumprimento da pena;
+
+d) Morte do infractor;
+
+e) Amnistia.
