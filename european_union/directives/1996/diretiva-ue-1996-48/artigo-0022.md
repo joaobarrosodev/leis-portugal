@@ -1,0 +1,3 @@
+###### Artigo 22º
+
+Qualquer decisão tomada em aplicação da presente directiva e relativa à avaliação da conformidade ou da aptidão para a utilização de componentes de interoperabilidade e à verificação de subsistemas integrados no sistema ferroviário transeuropeu de alta velocidade, bem como às decisões tomadas em aplicação dos artigos 11º, 12º, 17º e 19º, deve ser fundamentada de modo preciso. Tal decisão deve ser notificada ao interessado o mais rapidamente possível e especificar as vias de recurso permitidas pela legislação em vigor no Estado-membro em questão, bem como os prazos dentro dos quais os recursos devem ser interpostos.
