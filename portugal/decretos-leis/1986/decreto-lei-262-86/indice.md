@@ -270,7 +270,7 @@
 
 [Artigo 108.º — (Efeitos da oposição)](anexo/artigo-0108.md)
 
-[Artigo 109.º — (Credores obrigacionistas)](anexo/artigo-0109.md)
+[Artigo 109.º — Credores obrigacionistas](anexo/artigo-0109.md)
 
 [Artigo 110.º — (Portadores de outros títulos)](anexo/artigo-0110.md)
 
@@ -724,7 +724,7 @@
 
 [Artigo 294.º — Direito aos lucros do exercício](anexo/artigo-0294.md)
 
-[Artigo 295.º — (Reserva legal)](anexo/artigo-0295.md)
+[Artigo 295.º — Reserva legal](anexo/artigo-0295.md)
 
 [Artigo 296.º — (Utilização da reserva legal)](anexo/artigo-0296.md)
 
@@ -768,9 +768,9 @@
 
 [Artigo 313.º — (Oferta pública como forma obrigatória de aquisição)](anexo/artigo-0313.md)
 
-[Artigo 314.º — (Acções contadas como de um oferente)](anexo/artigo-0314.md)
+[Artigo 314.º — Acções cotadas como de um oferente](anexo/artigo-0314.md)
 
-[Artigo 315.º — (Ofertas públicas de aquisição de obrigações convertíveis)](anexo/artigo-0315.md)
+[Artigo 315.º — Ofertas públicas de aquisição de obrigações convertíveis ou obrigações com direito de subscrição de acções](anexo/artigo-0315.md)
 
 #### Secção III — Acções próprias
 
@@ -907,6 +907,10 @@
 [Artigo 371.º — Emissão de acções para conversão de obrigações](anexo/artigo-0371.md)
 
 [Artigo 372.º — (Concordata com credores e dissolução da sociedade)](anexo/artigo-0372.md)
+
+[Artigo 372.º-A — Obrigações com direito de subscrição de acções](anexo/artigo-0372-a.md)
+
+[Artigo 372.º-B — Regime](anexo/artigo-0372-b.md)
 
 ### Capítulo V — Deliberações dos accionistas
 
