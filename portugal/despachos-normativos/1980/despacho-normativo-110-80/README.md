@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-04-01 | Despacho Normativo n.º 110/80 |
+| 1982-04-27 | leis-portugal (ato por identificar) |
