@@ -1,0 +1,16 @@
+# Lei n.º 5/2002
+
+Estabelece medidas de combate à criminalidade organizada e económico-financeira e procede à segunda alteração à Lei
+
+- Identificador: `pt:dre:583017:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-67572408)
+- Registo no leis-portugal: `data/portugal/leis/2002/lei-5-2002.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2002-01-10 | leis-portugal (ato por identificar) |
