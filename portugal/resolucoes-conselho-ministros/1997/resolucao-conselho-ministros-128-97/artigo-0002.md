@@ -20,17 +20,19 @@ ii) Implementação de metodologias de gestão de projectos, desde a concepção
 
 b) Qualidade:
 
-i) Implementação de sistemas de controlo da qualidade em frentes de obra, de materiais e de processos construtivos;
+i) Qualidade na empresa:
 
-ii) Criação de serviços pós-venda;
+Certificação de sistemas de garantia de qualidade;
 
-iii) Implementação de metodologias de controlo de qualidade, desde a concepção até ao produto final;
+Implementação de sistemas de garantia/gestão de qualidade;
 
-iv) Implementação de sistemas de garantia/gestão da qualidade;
+ii) Melhorias de qualidade:
 
-v) Certificação dos produtos;
+Certificação dos produtos;
 
-vi) Certificação de sistemas de garantia da qualidade da empresa;
+Implementação de sistemas de controlo de qualidade em frentes de obra, de
+
+materiais e de processos;
 
 c) Inovação:
 
@@ -50,6 +52,8 @@ e) Mercados:
 
 i) Estudos de mercado;
 
+ii) Criação de serviços pós-venda;
+
 f) Higiene e segurança:
 
 i) Concepção e aplicação de sistemas de prevenção e segurança de acidentes no trabalho;
@@ -58,4 +62,6 @@ ii) Aplicação de melhores condições de higiene e salubridade no trabalho;
 
 g) Formação profissional nas áreas da empresa referidas neste número.
 
-4 - Entende-se por rede de cooperação uma empresa pertencente a um conjunto de empresas sem relações de propriedade entre si, para as quais desenvolve, com sinergias acrescidas, actividades comuns.
+4 - As redes de cooperação podem ser constituídas através de sociedades, comerciais ou cooperativas, de agrupamentos complementares de empresas de consórcios ou sob quaisquer outras formas de cooperação em direito permitidas desde que entre os entes envolvidos não existam relações de pertença e visem desenvolver actividades de interesse estratégico comum.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 76/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-1998-486932), publicado em 1998-07-03.
