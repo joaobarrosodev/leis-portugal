@@ -16,6 +16,14 @@ Plano de estudos
 
 É aprovado o plano de estudos do curso bietápico de licenciatura em Comércio Internacional do Instituto Superior de Contabilidade e Administração do Porto, criado pela [Portaria n.º 413-E/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-e-1998-429593), de 17 de Julho, alterada pela [Portaria n.º 680-C/98](https://diariodarepublica.pt/dr/detalhe/portaria/680-c-1998-273991), de 31 de Agosto, nos regimes diurno e nocturno, nos termos dos anexos à presente portaria.
 
+1.º-A
+
+Normas especiais
+
+Ao curso aplica-se o disposto na alínea b2) do n.º 1 do artigo 13.º e no n.º 1 do artigo 26.º do Regulamento Geral dos Cursos Bietápicos de Licenciatura das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho.
+
+> Aditado pelo/a [Portaria n.º 1147/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2000-598701), publicado em 2000-12-04.
+
 2.º
 
 Norma revogatória
