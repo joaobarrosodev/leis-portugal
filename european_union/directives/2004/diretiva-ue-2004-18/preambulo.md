@@ -4,17 +4,15 @@ relativa à coordenação dos processos de adjudicação dos contratos de emprei
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 47.º e os seus artigos 55.º e 95.º,
 
-Tendo em conta a proposta da Comissão [([^1])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr1-L_2004134PT.01011401-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3009)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr2-L_2004134PT.01011401-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3010)),
 
-Tendo em conta o parecer do Comité das Regiões [([^3])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr3-L_2004134PT.01011401-E0003),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3011)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^4])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr4-L_2004134PT.01011401-E0004), tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 9 de Dezembro de 2003,
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3012)), tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 9 de Dezembro de 2003,
 
-Considerando o seguinte:
-
-(1) Sendo necessárias novas alterações às Directivas 92/50/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação dos processos de adjudicação de contratos públicos de serviços [([^5])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr5-L_2004134PT.01011401-E0005), 93/36/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de adjudicação dos contratos públicos de fornecimento [([^6])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr6-L_2004134PT.01011401-E0006), e 93/37/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de adjudicação de empreitadas de obras públicas [([^7])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr7-L_2004134PT.01011401-E0007), para responder às exigências de simplificação e modernização formuladas, quer pelas entidades adjudicantes quer pelos operadores económicos, no âmbito das reacções ao Livro Verde adoptado pela Comissão em 27 de Novembro de 1996, é conveniente, por razões de clareza, proceder à sua reformulação num só texto. A presente directiva baseia-se na jurisprudência do Tribunal de Justiça, nomeadamente naquela relativa aos critérios de adjudicação, que explica quais as possibilidades de as entidades adjudicantes satisfazerem as necessidades dos públicos em causa, incluindo no domínio ambiental e/ou social, desde que aqueles critérios estejam ligados ao objecto do contrato, não confiram à entidade adjudicante liberdade de escolha ilimitada, sejam expressamente indicados e respeitem os princípios fundamentais referidos no considerando (2).
+(1) Sendo necessárias novas alterações às Directivas 92/50/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação dos processos de adjudicação de contratos públicos de serviços ([^5^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3013)), 93/36/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de adjudicação dos contratos públicos de fornecimento ([^6^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3014)), e 93/37/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de adjudicação de empreitadas de obras públicas ([^7^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3015)), para responder às exigências de simplificação e modernização formuladas, quer pelas entidades adjudicantes quer pelos operadores económicos, no âmbito das reacções ao Livro Verde adoptado pela Comissão em 27 de Novembro de 1996, é conveniente, por razões de clareza, proceder à sua reformulação num só texto. A presente directiva baseia-se na jurisprudência do Tribunal de Justiça, nomeadamente naquela relativa aos critérios de adjudicação, que explica quais as possibilidades de as entidades adjudicantes satisfazerem as necessidades dos públicos em causa, incluindo no domínio ambiental e/ou social, desde que aqueles critérios estejam ligados ao objecto do contrato, não confiram à entidade adjudicante liberdade de escolha ilimitada, sejam expressamente indicados e respeitem os princípios fundamentais referidos no considerando (2).
 
 (2) A concretização da livre circulação de mercadorias em matéria de contratos públicos de fornecimento e a concretização da liberdade de estabelecimento e da livre prestação de serviços em matéria de contratos públicos de serviços e de contratos de empreitada de obras públicas, no que se refere aos contratos celebrados nos Estados-Membros por conta do Estado, das autarquias locais e regionais e de outros organismos de direito público exigem, conjuntamente com a eliminação das restrições, a aplicação de disposições em matéria de coordenação dos procedimentos nacionais para a adjudicação dos contratos públicos que se baseiam nas regras que regem essas três liberdades e nos princípios delas resultantes, tais como o princípio da igualdade de tratamento, de que o princípio da não discriminação não é mais do que uma expressão particular, e os princípios do reconhecimento mútuo, da proporcionalidade e da transparência, bem como na concorrência efectiva para a adjudicação dos contratos públicos. A adjudicação de contratos celebrados nos Estados-Membros por conta do Estado, das autarquias locais e regionais e de outros organismos de direito público deve respeitar os princípios do Tratado, nomeadamente os princípios da livre circulação de mercadorias, da liberdade de estabelecimento e da livre prestação de serviços, assim como os princípios deles resultantes, tais como os princípios da igualdade de tratamento, da não-discriminação, do reconhecimento mútuo, da proporcionalidade e da transparência. Todavia, no que se refere aos contratos públicos que ultrapassem um determinado valor, é aconselhável estabelecer disposições que instituam uma coordenação comunitária dos procedimentos nacionais para a adjudicação dos contratos públicos que se baseiem nesses princípios por forma a garantir os seus efeitos e a abertura à concorrência dos contratos públicos. Por conseguinte, tais disposições de coordenação devem ser interpretadas em conformidade com as regras e princípios atrás referidos, bem como com as restantes regras do Tratado.
 
@@ -26,7 +24,7 @@ Considerando o seguinte:
 
 (6) Nenhuma disposição da presente directiva deverá impedir a imposição ou a aplicação das medidas necessárias à protecção da ordem, da moralidade e da segurança públicas, da saúde e da vida humana e animal ou à preservação da vida vegetal, especialmente do ponto de vista do desenvolvimento sustentável, desde que tais medidas estejam em conformidade com o Tratado.
 
-(7) A Decisão 94/800/CE do Conselho, de 22 de Dezembro de 1994, relativa à celebração, em nome da Comunidade Europeia e em relação às matérias da sua competência, dos acordos resultantes das negociações multilaterais do Uruguay Round (1986-1994) [([^8])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr8-L_2004134PT.01011401-E0008), aprovou, nomeadamente, o Acordo OMC sobre Contratos Públicos, a seguir denominado «Acordo», que tem por objectivo estabelecer um quadro multilateral de direitos e obrigações equilibrados em matéria de contratos públicos, tendo em vista a liberalização e expansão do comércio mundial. Tendo em conta os direitos e compromissos internacionais decorrentes para a Comunidade da aceitação do acordo, o regime aplicável aos proponentes e aos produtos dos países terceiros signatários é o definido pelo acordo. Este Acordo não produz efeitos directos. Assim, as entidades adjudicantes abrangidas pelo acordo que dêem cumprimento à presente directiva e a apliquem aos operadores económicos dos países terceiros signatários, deverão respeitar esse acordo. Estas disposições de coordenação deverão igualmente garantir aos operadores económicos da Comunidade condições de participação nos contratos públicos tão favoráveis quanto as concedidas aos operadores económicos dos países terceiros signatários do acordo.
+(7) A Decisão 94/800/CE do Conselho, de 22 de Dezembro de 1994, relativa à celebração, em nome da Comunidade Europeia e em relação às matérias da sua competência, dos acordos resultantes das negociações multilaterais do Uruguay Round (1986-1994) ([^8^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3016)), aprovou, nomeadamente, o Acordo OMC sobre Contratos Públicos, a seguir denominado «Acordo», que tem por objectivo estabelecer um quadro multilateral de direitos e obrigações equilibrados em matéria de contratos públicos, tendo em vista a liberalização e expansão do comércio mundial. Tendo em conta os direitos e compromissos internacionais decorrentes para a Comunidade da aceitação do acordo, o regime aplicável aos proponentes e aos produtos dos países terceiros signatários é o definido pelo acordo. Este Acordo não produz efeitos directos. Assim, as entidades adjudicantes abrangidas pelo acordo que dêem cumprimento à presente directiva e a apliquem aos operadores económicos dos países terceiros signatários, deverão respeitar esse acordo. Estas disposições de coordenação deverão igualmente garantir aos operadores económicos da Comunidade condições de participação nos contratos públicos tão favoráveis quanto as concedidas aos operadores económicos dos países terceiros signatários do acordo.
 
 (8) Antes da abertura de um processo de adjudicação de um contrato, as entidades adjudicantes podem, recorrendo a um «diálogo técnico», solicitar ou aceitar pareceres que possam ser utilizados para a elaboração do caderno de encargos, na condição de que esses pareceres não tenham por efeito impedir a concorrência.
 
@@ -52,9 +50,9 @@ Considerando o seguinte:
 
 (19) No que diz respeito aos contratos públicos de serviços, a aplicação integral da presente directiva deve limitar-se, por um período transitório, aos contratos em relação aos quais as disposições da directiva permitam a plena concretização do potencial de crescimento do comércio transfronteiras. Os contratos relativos a outros serviços devem ser sujeitos a um controlo durante esse período transitório, até que seja tomada uma decisão quanto à aplicação integral da presente directiva. Convém, a este respeito, definir o mecanismo de realização desse controlo. Esse mecanismo deve, simultaneamente, permitir que os interessados tenham acesso às informações pertinentes na matéria.
 
-(20) Os contratos públicos adjudicados pelas entidades adjudicantes nos sectores da água, da energia, dos transportes e dos serviços postais que se inscrevem no âmbito destas actividades são abrangidos pela Directiva 2003/17/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação de contratos públicos nos sectores da água, da energia, dos transportes e dos serviços postais [([^9])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr9-L_2004134PT.01011401-E0009). Todavia, os contratos adjudicados pelas entidades adjudicantes no âmbito das suas actividades de exploração de serviços de transportes marítimos, costeiros ou fluviais devem enquadrar-se no âmbito de aplicação da presente directiva.
+(20) Os contratos públicos adjudicados pelas entidades adjudicantes nos sectores da água, da energia, dos transportes e dos serviços postais que se inscrevem no âmbito destas actividades são abrangidos pela Directiva 2003/17/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação de contratos públicos nos sectores da água, da energia, dos transportes e dos serviços postais ([^9^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3017)). Todavia, os contratos adjudicados pelas entidades adjudicantes no âmbito das suas actividades de exploração de serviços de transportes marítimos, costeiros ou fluviais devem enquadrar-se no âmbito de aplicação da presente directiva.
 
-(21) Atendendo à situação de concorrência efectiva no que respeita aos contratos no sector das telecomunicações, na sequência da aplicação da regulamentação comunitária tendente a liberalizar este sector, é conveniente excluir do âmbito de aplicação da presente directiva os contratos públicos neste domínio, desde que tenham por objecto principal permitir às entidades adjudicantes exercer certas actividades neste sector. Essas actividades são as definidas nos artigos 1.º, 2.º e 8.º da Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações [([^10])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr10-L_2004134PT.01011401-E0010), de forma que a presente directiva não é aplicável aos contratos que foram excluídos do âmbito da Directiva 93/38/CEE nos termos do seu artigo 8.º
+(21) Atendendo à situação de concorrência efectiva no que respeita aos contratos no sector das telecomunicações, na sequência da aplicação da regulamentação comunitária tendente a liberalizar este sector, é conveniente excluir do âmbito de aplicação da presente directiva os contratos públicos neste domínio, desde que tenham por objecto principal permitir às entidades adjudicantes exercer certas actividades neste sector. Essas actividades são as definidas nos artigos 1.º, 2.º e 8.º da Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações ([^10^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3018)), de forma que a presente directiva não é aplicável aos contratos que foram excluídos do âmbito da Directiva 93/38/CEE nos termos do seu artigo 8.º
 
 (22) Importa prever os casos em que as medidas de coordenação dos procedimentos podem não ser aplicadas por razões de segurança ou segredo de Estado, ou devido à aplicabilidade de regras específicas de adjudicação de contratos, decorrentes de acordos internacionais, relacionadas com o estacionamento de tropas ou que sejam próprias de organizações internacionais.
 
@@ -80,13 +78,13 @@ Considerando o seguinte:
 
 (33) As condições de execução dos contratos serão compatíveis com a presente directiva desde que tais condições não sejam directa ou indirectamente discriminatórias e venham indicadas no anúncio de concurso ou no caderno de encargos. Podem, nomeadamente, ter por objectivo fomentar a formação profissional prática, o emprego de pessoas com dificuldades especiais de inserção, a luta contra o desemprego ou a protecção do ambiente. A título de exemplo, poderão citar-se, entre outras, as obrigações — aplicáveis à execução do contrato — de recrutamento de desempregados de longa duração ou de pôr em prática acções de formação para os desempregados ou jovens, de respeitar, na sua substância, as disposições das convenções fundamentais da Organização Internacional do Trabalho, caso não tenham sido implementadas no direito nacional, ou de recrutamento de um número de pessoas deficientes superior ao exigido pela legislação nacional.
 
-(34) As leis, regulamentações e convenções colectivas, tanto nacionais como comunitárias, em vigor em matéria de condições de trabalho e de segurança do trabalho aplicam-se durante a execução de um contrato público, desde que tais regras e a respectiva aplicação sejam conformes com o direito comunitário. Em situações transfronteiras, em que os trabalhadores de um Estado-Membro prestam serviços noutro Estado-Membro para a realização de um contrato público, a Directiva 96/71/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1996, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços [([^11])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr11-L_2004134PT.01011401-E0011), enuncia as condições mínimas que devem ser respeitadas no país de acolhimento relativamente aos trabalhadores destacados. Se a legislação nacional contiver disposições nesse sentido, o incumprimento dessas obrigações poderá ser considerado como falta grave ou como uma infracção que afecta a moralidade profissional do operador económico em questão, passível de acarretar a exclusão desse operador do processo de adjudicação de um contrato público.
+(34) As leis, regulamentações e convenções colectivas, tanto nacionais como comunitárias, em vigor em matéria de condições de trabalho e de segurança do trabalho aplicam-se durante a execução de um contrato público, desde que tais regras e a respectiva aplicação sejam conformes com o direito comunitário. Em situações transfronteiras, em que os trabalhadores de um Estado-Membro prestam serviços noutro Estado-Membro para a realização de um contrato público, a Directiva 96/71/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1996, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços ([^11^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3019)), enuncia as condições mínimas que devem ser respeitadas no país de acolhimento relativamente aos trabalhadores destacados. Se a legislação nacional contiver disposições nesse sentido, o incumprimento dessas obrigações poderá ser considerado como falta grave ou como uma infracção que afecta a moralidade profissional do operador económico em questão, passível de acarretar a exclusão desse operador do processo de adjudicação de um contrato público.
 
 (35) Tendo em conta as novas tecnologias da informação e das comunicações, bem como a simplificação que podem implicar em termos de publicidade dos contratos e de eficácia e transparência dos processos de adjudicação, importa colocar a utilização de meios electrónicos em igualdade de circunstâncias com a utilização dos meios clássicos de comunicação e de intercâmbio de informações. Tanto quanto possível, o meio e a tecnologia escolhidos devem ser compatíveis com as tecnologias utilizadas nos outros Estados-Membros.
 
-(36) O desenvolvimento de uma concorrência efectiva no domínio dos contratos públicos exige que seja dada publicidade a nível comunitário aos anúncios de contratos elaborados pelas entidades adjudicantes dos Estados-Membros. As informações contidas nesses anúncios devem permitir aos operadores económicos da Comunidade apreciar se os contratos propostos lhes interessam. Para esse efeito, convém dar-lhes conhecimento suficiente do objecto do contrato e das respectivas condições. Importa, pois, assegurar uma melhor visibilidade dos anúncios publicados através de instrumentos adequados, tais como os formulários normalizados de anúncio de concurso e o Vocabulário Comum para os Contratos Públicos (*Common Procurement Vocabulary,* CPV), previsto pelo Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr12-L_2004134PT.01011401-E0012) como a nomenclatura de referência para os contratos públicos. Nos concursos limitados, a publicidade deve ter a particular finalidade de permitir aos fornecedores dos Estados-Membros manifestarem o seu interesse nos contratos, solicitando às entidades adjudicantes um convite para apresentar propostas nas condições exigidas.
+(36) O desenvolvimento de uma concorrência efectiva no domínio dos contratos públicos exige que seja dada publicidade a nível comunitário aos anúncios de contratos elaborados pelas entidades adjudicantes dos Estados-Membros. As informações contidas nesses anúncios devem permitir aos operadores económicos da Comunidade apreciar se os contratos propostos lhes interessam. Para esse efeito, convém dar-lhes conhecimento suficiente do objecto do contrato e das respectivas condições. Importa, pois, assegurar uma melhor visibilidade dos anúncios publicados através de instrumentos adequados, tais como os formulários normalizados de anúncio de concurso e o Vocabulário Comum para os Contratos Públicos (*Common Procurement Vocabulary,* CPV), previsto pelo Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3020)) como a nomenclatura de referência para os contratos públicos. Nos concursos limitados, a publicidade deve ter a particular finalidade de permitir aos fornecedores dos Estados-Membros manifestarem o seu interesse nos contratos, solicitando às entidades adjudicantes um convite para apresentar propostas nas condições exigidas.
 
-(37) A Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro comunitário para as assinaturas electrónicas [([^13])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr13-L_2004134PT.01011401-E0013), e a Directiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos jurídicos do comércio electrónico no mercado interno (directiva sobre o comércio electrónico) [([^14])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr14-L_2004134PT.01011401-E0014), devem ser aplicáveis, no contexto da presente directiva, às transmissões de informações por meios electrónicos. Os procedimentos aplicáveis à adjudicação dos contratos públicos e as regras aplicáveis aos concursos de serviços exigem um grau de segurança e confidencialidade superior ao fixado naquelas directivas. Por conseguinte, os dispositivos utilizados para a recepção electrónica das propostas, dos pedidos de participação e dos planos e projectos devem satisfazer requisitos adicionais específicos. Para o efeito, a utilização de assinaturas electrónicas, e em particular de assinaturas electrónicas avançadas, deverá, na medida do possível, ser incentivada. Por outro lado, a existência de regimes de acreditação voluntária pode constituir um quadro favorável à melhoria do nível do serviço de certificação prestado para esses dispositivos.
+(37) A Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro comunitário para as assinaturas electrónicas ([^13^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3021)), e a Directiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos jurídicos do comércio electrónico no mercado interno (directiva sobre o comércio electrónico) ([^14^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3022)), devem ser aplicáveis, no contexto da presente directiva, às transmissões de informações por meios electrónicos. Os procedimentos aplicáveis à adjudicação dos contratos públicos e as regras aplicáveis aos concursos de serviços exigem um grau de segurança e confidencialidade superior ao fixado naquelas directivas. Por conseguinte, os dispositivos utilizados para a recepção electrónica das propostas, dos pedidos de participação e dos planos e projectos devem satisfazer requisitos adicionais específicos. Para o efeito, a utilização de assinaturas electrónicas, e em particular de assinaturas electrónicas avançadas, deverá, na medida do possível, ser incentivada. Por outro lado, a existência de regimes de acreditação voluntária pode constituir um quadro favorável à melhoria do nível do serviço de certificação prestado para esses dispositivos.
 
 (38) A utilização de meios electrónicos permite economizar tempo. Por isso, são de prever reduções nos prazos mínimos em caso de utilização desses meios, na condição, porém, de que os mesmos sejam compatíveis com as modalidades de transmissão específicas previstas a nível comunitário.
 
@@ -98,9 +96,9 @@ Considerando o seguinte:
 
 (42) As regras comunitárias em matéria de reconhecimento mútuo de diplomas, certificados ou outros títulos de qualificação formal são aplicáveis sempre que for necessário fazer prova de uma determinada qualificação para poder participar num processo de adjudicação ou num concurso para trabalhos de concepção.
 
-(43) É necessário evitar a adjudicação de contratos públicos a operadores económicos que tenham participado numa organização criminosa ou que tenham sido condenados por corrupção ou fraude lesivas dos interesses financeiros das Comunidades Europeias ou por branqueamento de capitais. Sempre que adequado, entidades adjudicantes deverão solicitar aos candidatos/proponentes os documentos apropriados e poderão, sempre que tenham dúvidas quanto à situação pessoal desses candidatos/proponentes, pedir a cooperação das autoridades competentes do Estado-Membro do candidato/proponente. A exclusão de tais operadores económicos deverá ter lugar logo que as entidades adjudicantes tenham conhecimento do trânsito em julgado de uma sentença de condenação pela prática dessas infracções, proferida nos termos da lei nacional. Se o direito nacional contiver disposições nesse sentido, o incumprimento da legislação ambiental ou da legislação em matéria de contratos públicos em caso de acordo ilegal sancionado por uma sentença transitada em julgado ou por uma decisão com efeitos equivalentes, pode ser considerado uma infracção que afecta a honorabilidade profissional do operador económico em questão ou uma falta grave. O incumprimento das disposições nacionais aprovadas em aplicação das Directivas 2000/78/CE [([^15])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr15-L_2004134PT.01011401-E0015) e 76/207/CEE [([^16])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr16-L_2004134PT.01011401-E0016) do Conselho em matéria de igualdade de tratamento dos trabalhadores sancionado por uma sentença transitada em julgado ou por uma decisão com efeitos equivalentes, pode ser considerado uma infracção que afecta a honorabilidade profissional do operador económico em questão ou uma falta grave.
+(43) É necessário evitar a adjudicação de contratos públicos a operadores económicos que tenham participado numa organização criminosa ou que tenham sido condenados por corrupção ou fraude lesivas dos interesses financeiros das Comunidades Europeias ou por branqueamento de capitais. Sempre que adequado, entidades adjudicantes deverão solicitar aos candidatos/proponentes os documentos apropriados e poderão, sempre que tenham dúvidas quanto à situação pessoal desses candidatos/proponentes, pedir a cooperação das autoridades competentes do Estado-Membro do candidato/proponente. A exclusão de tais operadores económicos deverá ter lugar logo que as entidades adjudicantes tenham conhecimento do trânsito em julgado de uma sentença de condenação pela prática dessas infracções, proferida nos termos da lei nacional. Se o direito nacional contiver disposições nesse sentido, o incumprimento da legislação ambiental ou da legislação em matéria de contratos públicos em caso de acordo ilegal sancionado por uma sentença transitada em julgado ou por uma decisão com efeitos equivalentes, pode ser considerado uma infracção que afecta a honorabilidade profissional do operador económico em questão ou uma falta grave. O incumprimento das disposições nacionais aprovadas em aplicação das Directivas 2000/78/CE ([^15^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3023)) e 76/207/CEE ([^16^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3024)) do Conselho em matéria de igualdade de tratamento dos trabalhadores sancionado por uma sentença transitada em julgado ou por uma decisão com efeitos equivalentes, pode ser considerado uma infracção que afecta a honorabilidade profissional do operador económico em questão ou uma falta grave.
 
-(44) Nos casos adequados em que a natureza dos trabalhos e/ou dos serviços justifique a aplicação de medidas ou de sistemas de gestão ambiental durante a execução do contrato público, essa aplicação poderá ser requerida. Os sistemas de gestão ambiental, independentemente do seu registo nos termos dos instrumentos comunitários como o Regulamento (CE) n.º 761/2001 [([^17])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr17-L_2004134PT.01011401-E0017) (EMAS), poderão demonstrar a habilitação técnica do operador económico para a realização do contrato. Além disso, a descrição das medidas aplicadas pelo operador económico para garantir o mesmo nível de protecção do ambiente deverá ser aceite como meio de prova alternativo aos sistemas de gestão ambiental registados.
+(44) Nos casos adequados em que a natureza dos trabalhos e/ou dos serviços justifique a aplicação de medidas ou de sistemas de gestão ambiental durante a execução do contrato público, essa aplicação poderá ser requerida. Os sistemas de gestão ambiental, independentemente do seu registo nos termos dos instrumentos comunitários como o Regulamento (CE) n.º 761/2001 ([^17^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3025)) (EMAS), poderão demonstrar a habilitação técnica do operador económico para a realização do contrato. Além disso, a descrição das medidas aplicadas pelo operador económico para garantir o mesmo nível de protecção do ambiente deverá ser aceite como meio de prova alternativo aos sistemas de gestão ambiental registados.
 
 (45) A presente directiva prevê a possibilidade de os Estados-Membros elaborarem listas oficiais de empreiteiros, fornecedores ou prestadores de serviços ou de instituírem um certificado emitido por organismos públicos ou privados, bem como os efeitos dessa inscrição ou desse certificado, no âmbito de um processo de adjudicação de contratos públicos noutro Estado-Membro. No que respeita às listas oficiais de operadores económicos autorizados, há que ter em conta a jurisprudência do Tribunal de Justiça no caso em que um operador económico, que faz parte de um grupo, se sirva das capacidades económicas, financeiras ou técnicas de outras sociedades do grupo, para apoiar o seu pedido de inscrição. Neste caso, compete ao operador económico provar que disporá efectivamente desses meios durante todo o prazo de validade da inscrição. Tendo em vista essa inscrição, um Estado-Membro pode desde logo determinar níveis de exigência a atingir e, nomeadamente, caso esse operador se sirva da capacidade financeira de outra sociedade do grupo, o compromisso, eventualmente solidário, desta última sociedade.
 
@@ -110,428 +108,161 @@ Considerando o seguinte:
 
 (48) Determinadas condições técnicas e, nomeadamente, as relativas aos anúncios e aos relatórios estatísticos, bem como à nomenclatura utilizada e às condições de referência a essa nomenclatura, carecem de ser adaptadas e modificadas em função da evolução das necessidades técnicas. As listas das entidades adjudicantes que constam dos anexos necessitam igualmente de ser actualizadas. É, pois, oportuno prever um processo de adopção rápido e flexível para este efeito.
 
-(49) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CEE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^18])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr18-L_2004134PT.01011401-E0018).
+(49) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CEE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^18^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3026)).
 
-(50) O Regulamento (CEE, Euratom) n.º 1182/71 do Conselho, de 3 de Junho de 1971, relativo à determinação das regras aplicáveis aos prazos, às datas e aos termos [([^19])](http://publications.europa.eu/resource/cellar/62c3ce1d-831c-4074-bba1-fbfdc28947cc.0010.05/DOC_1#ntr19-L_2004134PT.01011401-E0019), aplica-se ao cálculo dos prazos visados na presente directiva.
+(50) O Regulamento (CEE, Euratom) n.º 1182/71 do Conselho, de 3 de Junho de 1971, relativo à determinação das regras aplicáveis aos prazos, às datas e aos termos ([^19^](http://publications.europa.eu/resource/cellar/9507d742-46fc-49e5-92db-774557a310a9.0010.03/DOC_1#E3027)), aplica-se ao cálculo dos prazos visados na presente directiva.
 
 (51) A presente directiva não afecta as obrigações dos Estados-Membros relativas aos prazos de transposição e de aplicação das Directivas 92/50/CEE, 93/36/CEE e 93/37/CEE, indicados no anexo XI,
 
 ADOPTARAM A PRESENTE DIRECTIVA:
 
-| Artigo 1.º | — Definições |  |
-| --- | --- | --- |
-| — | Definições |  |
-
-| Artigo 2.º | — Princípios de adjudicação dos contratos |  |
-| --- | --- | --- |
-| — | Princípios de adjudicação dos contratos |  |
-
-| Artigo 3.º | — Concessão de direitos especiais ou exclusivos: cláusula de não discriminação |  |
-| --- | --- | --- |
-| — | Concessão de direitos especiais ou exclusivos: cláusula de não discriminação |  |
-
-| Artigo 4.º | — Operadores económicos |  |
-| --- | --- | --- |
-| — | Operadores económicos |  |
-
-| Artigo 5.º | — Condições relativas aos acordos celebrados no âmbito da Organização Mundial do Comércio |  |
-| --- | --- | --- |
-| — | Condições relativas aos acordos celebrados no âmbito da Organização Mundial do Comércio |  |
-
-| Artigo 6.º | — Confidencialidade |  |
-| --- | --- | --- |
-| — | Confidencialidade |  |
-
-| Artigo 7.º | — Montantes dos limiares para contratos públicos |  |
-| --- | --- | --- |
-| — | Montantes dos limiares para contratos públicos |  |
-
-| Artigo 8.º | — Contratos subsidiados em mais de 50 % pelas entidades adjudicantes |  |
-| --- | --- | --- |
-| — | Contratos subsidiados em mais de 50 % pelas entidades adjudicantes |  |
-
-| Artigo 9.º | — Métodos de cálculo do valor estimado dos contratos públicos, dos acordos-quadro e dos sistemas de aquisição dinâmicos |  |
-| --- | --- | --- |
-| — | Métodos de cálculo do valor estimado dos contratos públicos, dos acordos-quadro e dos sistemas de aquisição dinâmicos |  |
-
-| Artigo 10.º | — Contratos no domínio da defesa |  |
-| --- | --- | --- |
-| — | Contratos no domínio da defesa |  |
-
-| Artigo 11.º | — Contratos públicos e acordos-quadro celebrados pelas centrais de compras |  |
-| --- | --- | --- |
-| — | Contratos públicos e acordos-quadro celebrados pelas centrais de compras |  |
-
-| Artigo 12.º | — Contratos adjudicados nos sectores da água, da energia, dos transportes e dos serviços postais |  |
-| --- | --- | --- |
-| — | Contratos adjudicados nos sectores da água, da energia, dos transportes e dos serviços postais |  |
-
-| Artigo 13.º | — Exclusões específicas no domínio das telecomunicações |  |
-| --- | --- | --- |
-| — | Exclusões específicas no domínio das telecomunicações |  |
-
-| Artigo 14.º | — Contratos secretos ou que exigem medidas de segurança especiais |  |
-| --- | --- | --- |
-| — | Contratos secretos ou que exigem medidas de segurança especiais |  |
-
-| Artigo 15.º | — Contratos adjudicados ao abrigo de regras internacionais |  |
-| --- | --- | --- |
-| — | Contratos adjudicados ao abrigo de regras internacionais |  |
-
-| Artigo 16.º | — Exclusões específicas |  |
-| --- | --- | --- |
-| — | Exclusões específicas |  |
-
-| Artigo 17.º | — Concessões de serviços |  |
-| --- | --- | --- |
-| — | Concessões de serviços |  |
-
-| Artigo 18.º | — Contratos de serviços adjudicados com base num direito exclusivo |  |
-| --- | --- | --- |
-| — | Contratos de serviços adjudicados com base num direito exclusivo |  |
-
-| Artigo 19.º | — Contratos reservados |  |
-| --- | --- | --- |
-| — | Contratos reservados |  |
-
-| Artigo 20.º | — Contratos de serviços mencionados no Anexo II A |  |
-| --- | --- | --- |
-| — | Contratos de serviços mencionados no Anexo II A |  |
-
-| Artigo 21.º | — Contratos de serviços mencionados no Anexo II B |  |
-| --- | --- | --- |
-| — | Contratos de serviços mencionados no Anexo II B |  |
-
-| Artigo 22.º | — Contratos mistos que incluam serviços mencionados no Anexo II A e serviços mencionados no Anexo II B |  |
-| --- | --- | --- |
-| — | Contratos mistos que incluam serviços mencionados no Anexo II A e serviços mencionados no Anexo II B |  |
-
-| Artigo 23.º | — Especificações técnicas |  |
-| --- | --- | --- |
-| — | Especificações técnicas |  |
-
-| Artigo 24.º | — Variantes |  |
-| --- | --- | --- |
-| — | Variantes |  |
-
-| Artigo 25.º | — Subcontratação |  |
-| --- | --- | --- |
-| — | Subcontratação |  |
-
-| Artigo 26.º | — Condições de execução do contrato |  |
-| --- | --- | --- |
-| — | Condições de execução do contrato |  |
-
-| Artigo 27.º | — Obrigações relativas à fiscalidade, à protecção do ambiente e às disposições em matéria de protecção e condições de trabalho |  |
-| --- | --- | --- |
-| — | Obrigações relativas à fiscalidade, à protecção do ambiente e às disposições em matéria de protecção e condições de trabalho |  |
-
-| Artigo 28.º | — Utilização de concursos públicos, concursos limitados, procedimentos por negociação e diálogo concorrencial |  |
-| --- | --- | --- |
-| — | Utilização de concursos públicos, concursos limitados, procedimentos por negociação e diálogo concorrencial |  |
-
-| Artigo 29.º | — Diálogo concorrencial |  |
-| --- | --- | --- |
-| — | Diálogo concorrencial |  |
-
-| Artigo 30.º | — Casos que justificam o recurso ao procedimento por negociação com publicação de anúncio de concurso |  |
-| --- | --- | --- |
-| — | Casos que justificam o recurso ao procedimento por negociação com publicação de anúncio de concurso |  |
-
-| Artigo 31.º | — Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso |  |
-| --- | --- | --- |
-| — | Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso |  |
-
-| Artigo 32.º | — Acordos-quadro |  |
-| --- | --- | --- |
-| — | Acordos-quadro |  |
-
-| Artigo 33.º | — Sistemas de aquisição dinâmicos |  |
-| --- | --- | --- |
-| — | Sistemas de aquisição dinâmicos |  |
-
-| Artigo 34.º | — Contratos de empreitada de obras públicas: regras particulares respeitantes à construção de habitações sociais |  |
-| --- | --- | --- |
-| — | Contratos de empreitada de obras públicas: regras particulares respeitantes à construção de habitações sociais |  |
-
-| Artigo 35.º | — Anúncios |  |
-| --- | --- | --- |
-| — | Anúncios |  |
-
-| Artigo 36.º | — Redacção e modalidades de publicação dos anúncios |  |
-| --- | --- | --- |
-| — | Redacção e modalidades de publicação dos anúncios |  |
-
-| Artigo 37.º | — Publicação não obrigatória |  |
-| --- | --- | --- |
-| — | Publicação não obrigatória |  |
-
-| Artigo 38.º | — Prazos de recepção dos pedidos de participação e de recepção das propostas |  |
-| --- | --- | --- |
-| — | Prazos de recepção dos pedidos de participação e de recepção das propostas |  |
-
-| Artigo 39.º | — Concursos públicos: cadernos de encargos, documentos e informações complementares |  |
-| --- | --- | --- |
-| — | Concursos públicos: cadernos de encargos, documentos e informações complementares |  |
-
-| Artigo 40.º | — Convites para apresentação de propostas, participação no diálogo ou negociação |  |
-| --- | --- | --- |
-| — | Convites para apresentação de propostas, participação no diálogo ou negociação |  |
-
-| Artigo 41.º | — Informação dos candidatos e dos proponentes |  |
-| --- | --- | --- |
-| — | Informação dos candidatos e dos proponentes |  |
-
-| Artigo 42.º | — Regras aplicáveis às comunicações |  |
-| --- | --- | --- |
-| — | Regras aplicáveis às comunicações |  |
-
-| Artigo 43.º | — Conteúdo dos relatórios |  |
-| --- | --- | --- |
-| — | Conteúdo dos relatórios |  |
-
-| Artigo 44.º | — Verificação da aptidão, selecção dos participantes e adjudicação dos contratos |  |
-| --- | --- | --- |
-| — | Verificação da aptidão, selecção dos participantes e adjudicação dos contratos |  |
-
-| Artigo 45.º | — Situação pessoal do candidato ou do proponente |  |
-| --- | --- | --- |
-| — | Situação pessoal do candidato ou do proponente |  |
-
-| Artigo 46.º | — Habilitação para o exercício da actividade profissional |  |
-| --- | --- | --- |
-| — | Habilitação para o exercício da actividade profissional |  |
-
-| Artigo 47.º | — Capacidade económica e financeira |  |
-| --- | --- | --- |
-| — | Capacidade económica e financeira |  |
-
-| Artigo 48.º | — Capacidade técnica e/ou profissional |  |
-| --- | --- | --- |
-| — | Capacidade técnica e/ou profissional |  |
-
-| Artigo 49.º | — Normas de garantia de qualidade |  |
-| --- | --- | --- |
-| — | Normas de garantia de qualidade |  |
-
-| Artigo 50.º | — Normas de gestão ambiental |  |
-| --- | --- | --- |
-| — | Normas de gestão ambiental |  |
-
-| Artigo 51.º | — Documentação e informações complementares |  |
-| --- | --- | --- |
-| — | Documentação e informações complementares |  |
-
-| Artigo 52.º | — Listas oficiais de operadores económicos aprovados e certificação por organismos de direito público ou privado |  |
-| --- | --- | --- |
-| — | Listas oficiais de operadores económicos aprovados e certificação por organismos de direito público ou privado |  |
-
-| Artigo 53.º | — Critérios de adjudicação |  |
-| --- | --- | --- |
-| — | Critérios de adjudicação |  |
-
-| Artigo 54.º | — Utilização de leilões electrónicos |  |
-| --- | --- | --- |
-| — | Utilização de leilões electrónicos |  |
-
-| Artigo 55.º | — Propostas anormalmente baixas |  |
-| --- | --- | --- |
-| — | Propostas anormalmente baixas |  |
-
-| Artigo 56.º | — Âmbito de aplicação |  |
-| --- | --- | --- |
-| — | Âmbito de aplicação |  |
-
-| Artigo 57.º | — Exclusões do âmbito de aplicação |  |
-| --- | --- | --- |
-| — | Exclusões do âmbito de aplicação |  |
-
-| Artigo 58.º | — Publicação dos anúncios relativos às concessões de obras públicas |  |
-| --- | --- | --- |
-| — | Publicação dos anúncios relativos às concessões de obras públicas |  |
-
-| Artigo 59.º | — Prazos |  |
-| --- | --- | --- |
-| — | Prazos |  |
-
-| Artigo 60.º | — Subcontratação |  |
-| --- | --- | --- |
-| — | Subcontratação |  |
-
-| Artigo 61.º | — Adjudicação de obras complementares ao concessionário |  |
-| --- | --- | --- |
-| — | Adjudicação de obras complementares ao concessionário |  |
-
-| Artigo 62.º | — Regras aplicáveis |  |
-| --- | --- | --- |
-| — | Regras aplicáveis |  |
-
-| Artigo 63.º | — Regras de publicidade: limiar e excepções |  |
-| --- | --- | --- |
-| — | Regras de publicidade: limiar e excepções |  |
-
-| Artigo 64.º | — Publicação do anúncio |  |
-| --- | --- | --- |
-| — | Publicação do anúncio |  |
-
-| Artigo 65.º | — Prazos de recepção dos pedidos de participação e das propostas |  |
-| --- | --- | --- |
-| — | Prazos de recepção dos pedidos de participação e das propostas |  |
-
-| Artigo 66.º | — Disposições gerais |  |
-| --- | --- | --- |
-| — | Disposições gerais |  |
-
-| Artigo 67.º | — Âmbito de aplicação |  |
-| --- | --- | --- |
-| — | Âmbito de aplicação |  |
-
-| Artigo 68.º | — Exclusões do âmbito de aplicação |  |
-| --- | --- | --- |
-| — | Exclusões do âmbito de aplicação |  |
-
-| Artigo 69.º | — Anúncios |  |
-| --- | --- | --- |
-| — | Anúncios |  |
-
-| Artigo 70.º | — Redacção e modalidades de publicação dos anúncios relativos a concursos para trabalhos de concepção |  |
-| --- | --- | --- |
-| — | Redacção e modalidades de publicação dos anúncios relativos a concursos para trabalhos de concepção |  |
-
-| Artigo 71.º | — Meios de comunicação |  |
-| --- | --- | --- |
-| — | Meios de comunicação |  |
-
-| Artigo 72.º | — Selecção dos concorrentes |  |
-| --- | --- | --- |
-| — | Selecção dos concorrentes |  |
-
-| Artigo 73.º | — Composição do júri |  |
-| --- | --- | --- |
-| — | Composição do júri |  |
-
-| Artigo 74.º | — Decisões do júri |  |
-| --- | --- | --- |
-| — | Decisões do júri |  |
-
-| Artigo 75.º | — Obrigações estatísticas |  |
-| --- | --- | --- |
-| — | Obrigações estatísticas |  |
-
-| Artigo 76.º | — Conteúdo do relatório estatístico |  |
-| --- | --- | --- |
-| — | Conteúdo do relatório estatístico |  |
-
-| Artigo 77.º | — Comité Consultivo |  |
-| --- | --- | --- |
-| — | Comité Consultivo |  |
-
-| Artigo 78.º | — Revisão dos limiares |  |
-| --- | --- | --- |
-| — | Revisão dos limiares |  |
-
-| Artigo 79.º | — Modificações |  |
-| --- | --- | --- |
-| — | Modificações |  |
-
-| Artigo 80.º | — Execução |  |
-| --- | --- | --- |
-| — | Execução |  |
-
-| Artigo 81º | — Mecanismo de acompanhamento |  |
-| --- | --- | --- |
-| — | Mecanismo de acompanhamento |  |
-
-| Artigo 82.º | — Revogações |  |
-| --- | --- | --- |
-| — | Revogações |  |
-
-| Artigo 83.º | — Entrada em vigor |  |
-| --- | --- | --- |
-| — | Entrada em vigor |  |
-
-| Artigo 84.º | — Destinatários |  |
-| --- | --- | --- |
-| — | Destinatários |  |
-
-| Anexo I | — Lista das actividades referidas na alínea b) do n.º 2 do artigo 1.º |  |
-| --- | --- | --- |
-| — | Lista das actividades referidas na alínea b) do n.º 2 do artigo 1.º |  |
-
-| Anexo II | — Serviços referidos na alínea d) do n.º 2 do artigo 1.º |  |
-| --- | --- | --- |
-| — | Serviços referidos na alínea d) do n.º 2 do artigo 1.º |  |
-
-| Anexo II A |  |  |
-| --- | --- | --- |
-
-| Anexo II B |  |  |
-| --- | --- | --- |
-
-| Anexo III | — Lista dos organismos e das categorias de organismos de direito público a que se refere o segundo parágrafo do n.º 9 do artigo 1.º |  |
-| --- | --- | --- |
-| — | Lista dos organismos e das categorias de organismos de direito público a que se refere o segundo parágrafo do n.º 9 do artigo 1.º |  |
-
-| Anexo IV | — Autoridades governamentais centrais |  |
-| --- | --- | --- |
-| — | Autoridades governamentais centrais |  |
-
-| Anexo V | — Lista dos produtos a que se refere o artigo 7.º, relativamente aos contratos celebrados por entidades adjudicantes no domínio da defesa |  |
-| --- | --- | --- |
-| — | Lista dos produtos a que se refere o artigo 7.º, relativamente aos contratos celebrados por entidades adjudicantes no domínio da defesa |  |
-
-| Anexo VI | — Definição de determinadas especificações técnicas |  |
-| --- | --- | --- |
-| — | Definição de determinadas especificações técnicas |  |
-
-| Anexo VII | — Informações que devem constar dos anúncios |  |
-| --- | --- | --- |
-| — | Informações que devem constar dos anúncios |  |
-
-| Anexo VII A | — Informações que devem constar dos anúncios de concurso |  |
-| --- | --- | --- |
-| — | Informações que devem constar dos anúncios de concurso |  |
-
-| Anexo VII B | — Informações que devem constar dos anúncios para as concessões de obras públicas |  |
-| --- | --- | --- |
-| — | Informações que devem constar dos anúncios para as concessões de obras públicas |  |
-
-| Anexo VII C | — Informações que devem constar dos anúncios de concurso do concessionário de obras públicas que não seja uma entidade adjudicante |  |
-| --- | --- | --- |
-| — | Informações que devem constar dos anúncios de concurso do concessionário de obras públicas que não seja uma entidade adjudicante |  |
-
-| Anexo VII D | — Informações que devem constar dos anúncios para os concursos de serviços |  |
-| --- | --- | --- |
-| — | Informações que devem constar dos anúncios para os concursos de serviços |  |
-
-| Anexo VIII | — Características relativas à publicação |  |
-| --- | --- | --- |
-| — | Características relativas à publicação |  |
-
-| Anexo IX | — Registos |  |
-| --- | --- | --- |
-| — | Registos |  |
-
-| Anexo IX A | — Contratos de empreitada de obras públicas |  |
-| --- | --- | --- |
-| — | Contratos de empreitada de obras públicas |  |
-
-| Anexo IX B | — Contratos públicos de fornecimento |  |
-| --- | --- | --- |
-| — | Contratos públicos de fornecimento |  |
-
-| Anexo IX C | — Contratos públicos de serviços |  |
-| --- | --- | --- |
-| — | Contratos públicos de serviços |  |
-
-| Anexo X | — Exigências relativas aos dispositivos de recepção electrónica de propostas, de pedidos de participação ou de planos e projectos nos concursos para trabalhos de concepção |  |
-| --- | --- | --- |
-| — | Exigências relativas aos dispositivos de recepção electrónica de propostas, de pedidos de participação ou de planos e projectos nos concursos para trabalhos de concepção |  |
-
-| Anexo XI | — Prazos de transposição e de apicação |  |
-| --- | --- | --- |
-| — | Prazos de transposição e de apicação |  |
-
-| Anexo XII | — Quadro de correspondência |  |
-| --- | --- | --- |
-| — | Quadro de correspondência |  |
+| ÍNDICE |  |
+| --- | --- |
+| TÍTULO I |  |
+| Definições e princípios gerais |  |
+| Artigo 1.º | — Definições |
+| Artigo 2.º | — Princípios de adjudicação dos contratos |
+| Artigo 3.º | — Concessão de direitos especiais ou exclusivos: cláusula de não discriminação |
+| TÍTULO II |  |
+| Regras aplicáveis aos contratos públicos |  |
+| CAPÍTULO I |  |
+| Disposições gerais |  |
+| Artigo 4.º | — Operadores económicos |
+| Artigo 5.º | — Condições relativas aos acordos celebrados no âmbito da Organização Mundial do Comércio |
+| Artigo 6.º | — Confidencialidade |
+| CAPÍTULO II |  |
+| Âmbito de aplicação |  |
+| SECÇÃO 1 — Limiares |  |
+| Artigo 7.º | — Montantes dos limiares para contratos públicos |
+| Artigo 8.º | — Contratos subsidiados em mais de 50 % pelas entidades adjudicantes |
+| Artigo 9.º | — Métodos de cálculo do valor estimado dos contratos públicos, dos acordos-quadro e dos sistemas de aquisição dinâmicos |
+| SECÇÃO 2 — Situações específicas |  |
+| Artigo 10.º | — Contratos no domínio da defesa |
+| Artigo 11.º | — Contratos públicos e acordos-quadro celebrados pelas centrais de compras |
+| Secção 3 — Contratos excluídos |  |
+| Artigo 12.º | — Contratos adjudicados nos sectores da água, da energia, dos transportes e dos serviços postais |
+| Artigo 13.º | — Exclusões específicas no domínio das telecomunicações |
+| Artigo 14.º | — Contratos secretos ou que exigem medidas de segurança especiais |
+| Artigo 15.º | — Contratos adjudicados ao abrigo de regras internacionais |
+| Artigo 16.º | — Exclusões específicas |
+| Artigo 17.º | — Concessões de serviços |
+| Artigo 18.º | — Contratos de serviços adjudicados com base num direito exclusivo |
+| SECÇÃO 4 — Regime especial |  |
+| Artigo 19.º | — Contratos reservados |
+| CAPÍTULO III |  |
+| Regimes aplicáveis aos contratos públicos de serviços |  |
+| Artigo 20.º | — Contratos de serviços mencionados no Anexo II A |
+| Artigo 21.º | — Contratos de serviços mencionados no Anexo II B |
+| Artigo 22.º | — Contratos mistos que incluam serviços mencionados no Anexo II A e serviços mencionados no Anexo II B |
+| CAPÍTULO IV |  |
+| Regras específicas relativas ao caderno de encargos e aos documentos do concurso |  |
+| Artigo 23.º | — Especificações técnicas |
+| Artigo 24.º | — Variantes |
+| Artigo 25.º | — Subcontratação |
+| Artigo 26.º | — Condições de execução do contrato |
+| Artigo 27.º | — Obrigações relativas à fiscalidade, à protecção do ambiente e às disposições em matéria de protecção e condições de trabalho |
+| CAPÍTULO V |  |
+| Procedimentos |  |
+| Artigo 28.º | — Utilização de concursos públicos, concursos limitados, procedimentos por negociação e diálogo concorrencial |
+| Artigo 29.º | — Diálogo concorrencial |
+| Artigo 30.º | — Casos que justificam o recurso ao procedimento por negociação com publicação de anúncio de concurso |
+| Artigo 31.º | — Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso |
+| Artigo 32.º | — Acordos-quadro |
+| Artigo 33.º | — Sistemas de aquisição dinâmicos |
+| Artigo 34.º | — Contratos de empreitada de obras públicas: regras particulares respeitantes à construção de habitações sociais |
+| CAPÍTULO VI |  |
+| Regras de publicidade e de transparência |  |
+| SECÇÃO 1 — Publicação dos anúncios |  |
+| Artigo 35.º | — Anúncios |
+| Artigo 36.º | — Redacção e modalidades de publicação dos anúncios |
+| Artigo 37.º | — Publicação não obrigatória |
+| SECÇÃO 2 — Prazos |  |
+| Artigo 38.º | — Prazos de recepção dos pedidos de participação e de recepção das propostas |
+| Artigo 39.º | — Concursos públicos: cadernos de encargos, documentos e informações complementares |
+| SECÇÃO 3 — Conteúdo e meios de transmissão das informações |  |
+| Artigo 40.º | — Convites para apresentação de propostas, participação no diálogo ou negociação |
+| Artigo 41.º | — Informação dos candidatos e dos proponentes |
+| SECÇÃO 4 — Comunicações |  |
+| Artigo 42.º | — Regras aplicáveis às comunicações |
+| SECÇÃO 5 — Relatórios |  |
+| Artigo 43.º | — Conteúdo dos relatórios |
+| CAPÍTULO VII |  |
+| Evolução do processo |  |
+| SECÇÃO 1 — Disposições gerais |  |
+| Artigo 44.º | — Verificação da aptidão, selecção dos participantes e adjudicação dos contratos |
+| SECÇÃO 2 — Critérios de selecção qualitativa |  |
+| Artigo 45.º | — Situação pessoal do candidato ou do proponente |
+| Artigo 46.º | — Habilitação para o exercício da actividade profissional |
+| Artigo 47.º | — Capacidade económica e financeira |
+| Artigo 48.º | — Capacidade técnica e/ou profissional |
+| Artigo 49.º | — Normas de garantia de qualidade |
+| Artigo 50.º | — Normas de gestão ambiental |
+| Artigo 51.º | — Documentação e informações complementares |
+| Artigo 52.º | — Listas oficiais de operadores económicos aprovados e certificação por organismos de direito público ou privado |
+| SECÇÃO 3 — Adjudicação do contrato |  |
+| Artigo 53.º | — Critérios de adjudicação |
+| Artigo 54.º | — Utilização de leilões electrónicos |
+| Artigo 55.º | — Propostas anormalmente baixas |
+| TÍTULO III |  |
+| Regras no domínio das concessões de obras públicas |  |
+| CAPÍTULO I |  |
+| Regras aplicáveis às concessões de obras públicas |  |
+| Artigo 56.º | — Âmbito de aplicação |
+| Artigo 57.º | — Exclusões do âmbito de aplicação |
+| Artigo 58.º | — Publicação dos anúncios relativos às concessões de obras públicas |
+| Artigo 59.º | — Prazos |
+| Artigo 60.º | — Subcontratação |
+| Artigo 61.º | — Adjudicação de obras complementares ao concessionário |
+| CAPÍTULO II |  |
+| Regras aplicáveis aos contratos celebrados por concessionários que sejam entidades adjudicantes |  |
+| Artigo 62.º | — Regras aplicáveis |
+| CAPÍTULO III |  |
+| Regras aplicáveis aos contratos celebrados por concessionários que não sejam entidades adjudicantes |  |
+| Artigo 63.º | — Regras de publicidade: limiar e excepções |
+| Artigo 64.º | — Publicação do anúncio |
+| Artigo 65.º | — Prazos de recepção dos pedidos de participação e das propostas |
+| TÍTULO IV |  |
+| Regras aplicáveis aos concursos para trabalhos de concepção no domínio dos serviços |  |
+| Artigo 66.º | — Disposições gerais |
+| Artigo 67.º | — Âmbito de aplicação |
+| Artigo 68.º | — Exclusões do âmbito de aplicação |
+| Artigo 69.º | — Anúncios |
+| Artigo 70.º | — Redacção e modalidades de publicação dos anúncios relativos a concursos para trabalhos de concepção |
+| Artigo 71.º | — Meios de comunicação |
+| Artigo 72.º | — Selecção dos concorrentes |
+| Artigo 73.º | — Composição do júri |
+| Artigo 74.º | — Decisões do júri |
+| TÍTULO IV |  |
+| Obrigações estatísticas, competência de execução e disposições finais |  |
+| Artigo 75.º | — Obrigações estatísticas |
+| Artigo 76.º | — Conteúdo do relatório estatístico |
+| Artigo 77.º | — Comité Consultivo |
+| Artigo 78.º | — Revisão dos limiares |
+| Artigo 79.º | — Modificações |
+| Artigo 80.º | — Execução |
+| Artigo 81º | — Mecanismo de acompanhamento |
+| Artigo 82.º | — Revogações |
+| Artigo 83.º | — Entrada em vigor |
+| Artigo 84.º | — Destinatários |
+| ANEXOS |  |
+| Anexo I | — Lista das actividades referidas na alínea b) do n.º 2 do artigo 1.º |
+| Anexo II | — Serviços referidos na alínea d) do n.º 2 do artigo 1.º |
+| Anexo II A |  |
+| Anexo II B |  |
+| Anexo III | — Lista dos organismos e das categorias de organismos de direito público a que se refere o segundo parágrafo do n.º 9 do artigo 1.º |
+| Anexo IV | — Autoridades governamentais centrais |
+| Anexo V | — Lista dos produtos a que se refere o artigo 7.º, relativamente aos contratos celebrados por entidades adjudicantes no domínio da defesa |
+| Anexo VI | — Definição de determinadas especificações técnicas |
+| Anexo VII | — Informações que devem constar dos anúncios |
+| Anexo VII A | — Informações que devem constar dos anúncios de concurso |
+| Anexo VII B | — Informações que devem constar dos anúncios para as concessões de obras públicas |
+| Anexo VII C | — Informações que devem constar dos anúncios de concurso do concessionário de obras públicas que não seja uma entidade adjudicante |
+| Anexo VII D | — Informações que devem constar dos anúncios para os concursos de serviços |
+| Anexo VIII | — Características relativas à publicação |
+| Anexo IX | — Registos |
+| Anexo IX A | — Contratos de empreitada de obras públicas |
+| Anexo IX B | — Contratos públicos de fornecimento |
+| Anexo IX C | — Contratos públicos de serviços |
+| Anexo X | — Exigências relativas aos dispositivos de recepção electrónica de propostas, de pedidos de participação ou de planos e projectos nos concursos para trabalhos de concepção |
+| Anexo XI | — Prazos de transposição e de apicação |
+| Anexo XII | — Quadro de correspondência |

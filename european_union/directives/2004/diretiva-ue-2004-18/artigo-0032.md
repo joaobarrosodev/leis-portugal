@@ -22,7 +22,7 @@ A atribuição dos contratos baseados em acordos-quadro celebrados com vários o
 
 — quer nos termos estipulados no acordo-quadro, sem reabertura de concurso,
 
-— quer, quando nem todos os termos se encontrem estipulados no acordo-quadro, após reabertura de concurso entre as partes com base nos mesmos termos, se necessário precisando-os, e, se for caso disso, noutros termos indicados no caderno de encargos do acordo-quadro, recorrendo ao seguinte procedimento: a) Para cada contrato a adjudicar, as entidades adjudicantes consultarão por escrito os operadores económicos susceptíveis de executar o objecto do contrato; b) As entidades adjudicantes fixarão um prazo suficiente para a apresentação das propostas relativas a cada contrato específico, tendo em conta elementos como a complexidade do objecto do contrato e o tempo necessário para o envio das propostas; c) As propostas serão apresentadas por escrito e o respectivo conteúdo deve permanecer confidencial até ao termo do prazo de resposta previsto; d) As entidades adjudicantes atribuirão cada contrato ao proponente que tiver apresentado a melhor proposta com base nos critérios de adjudicação previstos no caderno de encargos do acordo-quadro.
+— quer, quando nem todos os termos se encontrem estipulados no acordo-quadro, após reabertura de concurso entre as partes com base nos mesmos termos, se necessário precisando-os, e, se for caso disso, noutros termos indicados no caderno de encargos do acordo-quadro, recorrendo ao seguinte procedimento:
 
 a) Para cada contrato a adjudicar, as entidades adjudicantes consultarão por escrito os operadores económicos susceptíveis de executar o objecto do contrato;
 

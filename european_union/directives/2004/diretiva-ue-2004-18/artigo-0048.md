@@ -4,11 +4,9 @@
 
 2. A capacidade técnica dos operadores económicos pode ser comprovada por um ou mais dos meios a seguir indicados, de acordo com a natureza, a quantidade ou a importância e a finalidade das obras, dos produtos ou dos serviços:
 
-a) i) Apresentação da lista das obras executadas nos últimos cinco anos, acompanhada de certificados de boa execução das obras mais importantes. Esses certificados devem indicar o montante, a data e o local de execução das obras e referir se foram efectuadas segundo as regras da arte e devidamente concluídas; se necessário, os certificados serão enviados directamente à entidade adjudicante pela autoridade competente; ii) Lista dos principais fornecimentos ou serviços efectuados durante os três últimos anos, com indicação dos montantes, datas e destinatários, públicos ou privados. Os fornecimentos e as prestações de serviços serão provadas: — quando o destinatário tiver sido uma entidade adjudicante, por meio de certificados emitidos ou visados pela entidade competente, — quando o destinatário tiver sido um adquirente privado, por declaração reconhecida do adquirente ou, na sua falta, por simples declaração do operador económico;
-
 i) Apresentação da lista das obras executadas nos últimos cinco anos, acompanhada de certificados de boa execução das obras mais importantes. Esses certificados devem indicar o montante, a data e o local de execução das obras e referir se foram efectuadas segundo as regras da arte e devidamente concluídas; se necessário, os certificados serão enviados directamente à entidade adjudicante pela autoridade competente;
 
-ii) Lista dos principais fornecimentos ou serviços efectuados durante os três últimos anos, com indicação dos montantes, datas e destinatários, públicos ou privados. Os fornecimentos e as prestações de serviços serão provadas: — quando o destinatário tiver sido uma entidade adjudicante, por meio de certificados emitidos ou visados pela entidade competente, — quando o destinatário tiver sido um adquirente privado, por declaração reconhecida do adquirente ou, na sua falta, por simples declaração do operador económico;
+ii) Lista dos principais fornecimentos ou serviços efectuados durante os três últimos anos, com indicação dos montantes, datas e destinatários, públicos ou privados. Os fornecimentos e as prestações de serviços serão provadas:
 
 — quando o destinatário tiver sido uma entidade adjudicante, por meio de certificados emitidos ou visados pela entidade competente,
 
@@ -30,7 +28,7 @@ h) Declaração das ferramentas, material, instalações ou equipamento industri
 
 i) Indicação da parte do contrato que o prestador de serviços tenciona eventualmente subcontratar;
 
-j) Relativamente aos produtos a fornecer: i) Amostras, descrições e/ou fotografias, cuja autenticidade deve poder ser comprovada a pedido da entidade adjudicante; ii) Certificados emitidos por institutos ou serviços oficiais de controlo da qualidade com competência reconhecida, que atestem a conformidade dos produtos, claramente identificada por referência a especificações ou normas.
+j) Relativamente aos produtos a fornecer:
 
 i) Amostras, descrições e/ou fotografias, cuja autenticidade deve poder ser comprovada a pedido da entidade adjudicante;
 

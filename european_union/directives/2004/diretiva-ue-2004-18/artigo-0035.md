@@ -2,7 +2,7 @@
 
 1. As entidades adjudicantes darão a conhecer por meio de um anúncio de pré-informação, publicado pela Comissão ou por elas próprias no seu «perfil de adquirente» tal como previsto na alínea b) do ponto 2 do anexo VIII:
 
-a) Quanto aos fornecimentos, o valor total estimado dos contratos ou dos acordos-quadro, por grupos de produtos, que tencionam celebrar durante os doze meses seguintes e cujo valor total estimado, tendo em conta os artigos 7.º e 9.º, seja igual ou superior a 750 000 euros; Os grupos de produtos devem ser estabelecidos pelas entidades adjudicantes mediante referência às posições do CPV;
+a) Quanto aos fornecimentos, o valor total estimado dos contratos ou dos acordos-quadro, por grupos de produtos, que tencionam celebrar durante os doze meses seguintes e cujo valor total estimado, tendo em conta os artigos 7.º e 9.º, seja igual ou superior a 750 000 euros;
 
 b) Quanto aos serviços, o valor total estimado dos contratos ou dos acordos-quadro, para cada categoria de serviços enumerada no anexo II A que tencionam celebrar durante os doze meses subsequentes, quando esse valor total estimado, tendo em conta os artigos 7.º e 9.º, for igual ou superior a 750 000 euros;
 

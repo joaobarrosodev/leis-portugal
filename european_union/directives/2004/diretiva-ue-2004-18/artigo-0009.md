@@ -10,11 +10,9 @@ Sempre que a entidade adjudicante preveja prémios ou pagamentos a candidatos ou
 
 4. Para os contratos de empreitada de obras públicas, o cálculo do valor estimado deve ter em conta o custo da obra e o valor total estimado dos fornecimentos necessários à execução da obra e postos à disposição do empreiteiro pelas entidades adjudicantes.
 
-5. a) Sempre que uma obra prevista ou um projecto de aquisição de serviços possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes. Sempre que o valor cumulado dos lotes for igual ou superior ao limiar estabelecido no artigo 7.º, a presente directiva aplica-se à adjudicação de cada lote. Todavia, as entidades adjudicantes podem derrogar esta aplicação — para lotes cujo valor estimado, sem IVA, seja inferior a 80 000 euros, no caso dos serviços, e a 1 milhão de euros, no caso das empreitadas de obras — desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes; b) Sempre que uma proposta para a aquisição de fornecimentos similares possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes para a aplicação das alíneas a) e b) do artigo 7.º Sempre que o valor cumulado dos lotes seja igual ou superior ao limiar estabelecido no artigo 7.º, a presente directiva aplica-se à adjudicação de cada lote. Contudo, as entidades adjudicantes podem derrogar esta aplicação para lotes cujo valor estimado, sem IVA, seja inferior a 80 000 euros, desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes.
+a) Sempre que uma obra prevista ou um projecto de aquisição de serviços possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes.
 
-a) Sempre que uma obra prevista ou um projecto de aquisição de serviços possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes. Sempre que o valor cumulado dos lotes for igual ou superior ao limiar estabelecido no artigo 7.º, a presente directiva aplica-se à adjudicação de cada lote. Todavia, as entidades adjudicantes podem derrogar esta aplicação — para lotes cujo valor estimado, sem IVA, seja inferior a 80 000 euros, no caso dos serviços, e a 1 milhão de euros, no caso das empreitadas de obras — desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes;
-
-b) Sempre que uma proposta para a aquisição de fornecimentos similares possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes para a aplicação das alíneas a) e b) do artigo 7.º Sempre que o valor cumulado dos lotes seja igual ou superior ao limiar estabelecido no artigo 7.º, a presente directiva aplica-se à adjudicação de cada lote. Contudo, as entidades adjudicantes podem derrogar esta aplicação para lotes cujo valor estimado, sem IVA, seja inferior a 80 000 euros, desde que o valor cumulado desses lotes não exceda 20% do valor cumulado da totalidade dos lotes.
+b) Sempre que uma proposta para a aquisição de fornecimentos similares possa ocasionar a adjudicação simultânea de contratos por lotes separados, deve ser tido em conta o valor total estimado da totalidade desses lotes para a aplicação das alíneas a) e b) do artigo 7.º
 
 6. No tocante aos contratos públicos de fornecimento que tenham por objecto a locação financeira, a locação ou a locação-venda de produtos, o valor a tomar como base para o cálculo do valor estimado do contrato é o seguinte:
 
@@ -32,7 +30,7 @@ O método de cálculo do valor estimado de um contrato público não pode ser es
 
 8. No tocante aos contratos públicos de serviços, é o seguinte o valor a tomar como base para o cálculo do valor estimado do contrato:
 
-a) Para os seguintes tipos de serviços: i) serviços de seguros: o prémio a pagar e outras formas de remuneração; ii) serviços bancários e outros serviços financeiros: os honorários, as comissões, os juros e outras formas de remuneração; iii) contratos relativos a trabalhos de concepção: os honorários, as comissões a pagar e outras formas de remuneração;
+a) Para os seguintes tipos de serviços:
 
 i) serviços de seguros: o prémio a pagar e outras formas de remuneração;
 
@@ -40,7 +38,7 @@ ii) serviços bancários e outros serviços financeiros: os honorários, as comi
 
 iii) contratos relativos a trabalhos de concepção: os honorários, as comissões a pagar e outras formas de remuneração;
 
-b) Para os contratos de serviços que não indiquem um preço total: i) nos contratos de duração determinada, caso esta seja igual ou inferior a 48 meses: o valor total estimado para todo o período de vigência; ii) nos contratos de duração indeterminada ou superior a 48 meses: o valor mensal multiplicado por 48.
+b) Para os contratos de serviços que não indiquem um preço total:
 
 i) nos contratos de duração determinada, caso esta seja igual ou inferior a 48 meses: o valor total estimado para todo o período de vigência;
 

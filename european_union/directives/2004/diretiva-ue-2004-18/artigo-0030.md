@@ -2,7 +2,7 @@
 
 1. As entidades adjudicantes podem celebrar os seus contratos públicos recorrendo a um procedimento por negociação, com publicação prévia de um anúncio, nos seguintes casos:
 
-a) Em presença de propostas irregulares ou inaceitáveis à luz de disposições nacionais compatíveis com o disposto nos artigos 4.º, 24.º, 25.º e 27.º e no capítulo VII, apresentadas no âmbito de um concurso público ou limitado ou de um diálogo concorrencial, desde que as condições iniciais do contrato não sejam substancialmente alteradas. As entidades adjudicantes podem não publicar um anúncio de concurso se incluírem no procedimento por negociação todos os proponentes, e exclusivamente os proponentes, que satisfaçam os critérios referidos nos artigos 45.º a 52.º e que, no concurso público ou limitado ou no diálogo concorrencial anterior, tenham apresentado propostas que correspondam aos requisitos formais do procedimento de adjudicação;
+a) Em presença de propostas irregulares ou inaceitáveis à luz de disposições nacionais compatíveis com o disposto nos artigos 4.º, 24.º, 25.º e 27.º e no capítulo VII, apresentadas no âmbito de um concurso público ou limitado ou de um diálogo concorrencial, desde que as condições iniciais do contrato não sejam substancialmente alteradas.
 
 b) A título excepcional, quando se trate de obras, produtos ou serviços que, pela sua natureza ou condicionalismos, não permitam a fixação prévia e global dos preços;
 
