@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto e âmbito
+
+O presente regulamento tem por objectivo estabelecer regras equitativas em matéria de comércio transfronteiriço de electricidade, aumentando, por conseguinte, a concorrência no mercado interno da electricidade, e tendo em conta as especificidades dos mercados nacionais e regionais, o que implicará a criação de um mecanismo de compensação para os fluxos transfronteiriços de electricidade e o estabelecimento de princípios harmonizados no que se refere às tarifas para o transporte transfronteiriço e à atribuição das capacidades disponíveis de interligação entre as redes de transporte nacionais.
