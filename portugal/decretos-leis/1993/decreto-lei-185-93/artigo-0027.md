@@ -1,5 +1,5 @@
-###### Artigo 27.º — Acompanhamento do processo
+###### Artigo 27.º — Comunicação da decisão
 
-1 - O organismo central, directamente ou através do organismo de segurança social da área de residência do candidato, deve acompanhar os ulteriores termos do processo, em colaboração com os serviços competentes do país de origem do adoptando.
+O organismo de segurança social enviará cópia autenticada da decisão de adopção à autoridade central, que, por sua vez, a remeterá à autoridade central ou à entidade competente do país de residência do adoptando.
 
-2 - É aplicável, com as necessárias adaptações, o disposto no artigo 22.º
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

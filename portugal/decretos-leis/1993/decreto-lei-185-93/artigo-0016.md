@@ -1,7 +1,13 @@
-###### Artigo 16.º — Princípio da subsidiariedade
+###### Artigo 16.º — Requisitos da colocação
 
-1 - Quando se mostrar viável a adopção em Portugal, não é permitida a colocação de menor com vista à sua adopção no estrangeiro.
+A colocação do menor no estrangeiro, nos termos e para os efeitos previstos no artigo 15.º, só poderá ser deferida:
 
-2 - Para efeitos do disposto no número anterior, considera-se viável a adopção em Portugal quando, à data do pedido de confiança judicial, existam candidatos aqui residentes cuja pretensão se apresente com probabilidade de vir a proceder em tempo útil para o menor.
+a) Se for prestado consentimento ou se verificarem as condições que justificam a sua dispensa, nos termos da lei portuguesa;
 
-3 - Não é aplicável o disposto no n.º 1 se o menor for da nacionalidade do candidato a adoptante, se for filho do cônjuge deste ou se o interesse do menor aconselhar a adopção no estrangeiro.
+b) Se os serviços competentes segundo a lei do Estado da residência dos candidatos a adoptantes reconhecerem estes como idóneos e a adopção do menor em causa como possível no respectivo país;
+
+c) Se estiver previsto um período de convivência entre o menor e o candidato a adoptante suficiente para avaliar da conveniência da constituição do vínculo;
+
+d) Se houver indícios de que a futura adopção apresenta vantagens reais para o adoptando e se funda em motivos legítimos e for razoável supor que entre adoptante e adoptando virá a estabelecer-se um vínculo semelhante ao da filiação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

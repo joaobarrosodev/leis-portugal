@@ -1,3 +1,9 @@
-###### Artigo 26.º — Transmissão da candidatura
+###### Artigo 26.º — Acompanhamento do processo
 
-Se for reconhecida ao candidato aptidão para a adopção transnacional, deve o organismo de segurança social transmitir a candidatura e o estudo referidos no artigo anterior ao organismo central que, por sua vez, os deverá transmitir ao organismo central do Estado ou Estados de residência do adoptando.
+1 - O organismo de segurança social da área de residência do candidato deverá acompanhar a situação do menor no período de pré-adopção, nos termos referidos no artigo 9.º, mantendo informada a autoridade central sobre a respectiva evolução.
+
+2 - A autoridade central prestará à entidade competente do país de residência do menor as informações relativas ao acompanhamento da situação.
+
+3 - Nas fases ulteriores do processo é aplicável, com as necessárias adaptações, o disposto nos artigos 9.º, 10.º e 20.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

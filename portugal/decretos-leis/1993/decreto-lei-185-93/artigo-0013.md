@@ -1,3 +1,7 @@
-###### Artigo 13.º — Comunicações do tribunal
+###### Artigo 13.º — Adopção de filho do cônjuge do adoptante
 
-O tribunal deve comunicar ao organismo de segurança social o consentimento prévio e remeter cópia da parte decisória das sentenças proferidas nos processos de confiança judicial do menor, de adopção e seus incidentes.
+1 - Se o adoptando for filho do cônjuge do adoptante, à comunicação prevista no n.º 1 do artigo 6.º seguir-se-á o período de pré-adopção, que não excederá três meses, sendo correspondentemente aplicável o disposto no artigo 9.º
+
+2 - À adopção prevista no número anterior não é aplicável o disposto no n.º 2 do artigo 10.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

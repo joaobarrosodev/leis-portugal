@@ -1,7 +1,7 @@
-###### Artigo 5.º — Estudo da situação do menor
+###### Artigo 5.º — Candidato a adoptante
 
-1 - O estudo da situação do menor deverá incidir, nomeadamente, sobre a saúde e o desenvolvimento do adoptando e a sua situação familiar e jurídica.
+1 - Quem pretender adoptar deve comunicar essa intenção ao organismo de segurança social da área da sua residência.
 
-2 - O estudo referido no número anterior será realizado com a brevidade que o interesse do menor e as circunstâncias do caso permitirem.
+2 - O organismo de segurança social emite e entrega ao candidato a adoptante certificado da comunicação e do respectivo registo.
 
-3 - Estando o menor em situação de ser adoptado e não se mostrando provável e sua adopção em Portugal em tempo útil, o organismo de segurança social informará o organismo central, no prazo de 14 dias, para os fins previstos no capítulo IV deste diploma.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

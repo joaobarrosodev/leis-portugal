@@ -1,5 +1,5 @@
-###### Artigo 21.º — Acompanhamento da situação
+###### Artigo 21.º — Comunicação da decisão
 
-1 - Deferida a confiança judicial do menor para sua colocação no estrangeiro, o organismo de segurança social que tiver elaborado o estudo referido no artigo anterior acompanhará a evolução da situação, designadamente através de contactos regulares com os serviços estrangeiros competentes na área do local onde o menor se encontre colocado.
+A autoridade central providenciará para que, decretada a adopção no estrangeiro, lhe seja remetida cópia da decisão, que comunicará ao tribunal que tiver decidido a confiança judicial do menor.
 
-3 - O organismo de segurança social deve enviar ao tribunal que tiver decidido a confiança judicial do menor cópia das informações prestadas pelos serviços estrangeiros, acompanhada das observações que entender convenientes.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

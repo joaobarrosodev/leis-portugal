@@ -1,9 +1,7 @@
-###### Artigo 19.º — Apreciação e encaminhamento da pretensão
+###### Artigo 19.º — Confiança judicial
 
-1 - O organismo que receber a pretensão deve, no prazo de sete dias, apreciá-la liminarmente, aceitando-a, rejeitando-a ou convidando a completá-la ou aperfeiçoá-la, e comunicará essa apreciação aos requerentes.
+1 - Caso se conclua pela viabilidade da adopção, o organismo de segurança social enviará cópia do relatório ao Ministério Público e providenciará para que seja requerida a confiança judicial.
 
-2 - O organismo de segurança social deve comunicar, no prazo de sete dias, ao organismo central a pretensão que lhe seja dirigida e a apreciação que dela fizer.
+2 - Para efeitos do disposto no número anterior, as autoridades centrais dos dois Estados ou a autoridade central e a entidade competente que apresenta a pretensão deverão desenvolver as medidas necessárias com vista à obtenção de autorização de saída do Estado de origem e de entrada e permanência no Estado de acolhimento.
 
-3 - O organismo central que receba pretensão de adopção deve encaminhá-la para um ou vários organismos de segurança social, conforme as circunstâncias e as informações de que dispuser ou entretanto colher.
-
-4 - No caso de a pretensão ser encaminhada para vários organismos de segurança social, devem estes articular as suas diligências por forma a evitar a duplicação de processos relativos ao mesmo adoptante, competindo ao organismo central assegurar essa articulação.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

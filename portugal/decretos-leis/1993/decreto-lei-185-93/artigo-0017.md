@@ -1,11 +1,9 @@
-###### Artigo 17.º — Requisitos da colocação
+###### Artigo 17.º — Manifestação e apreciação da vontade de adoptar
 
-1 - A confiança judicial do menor, nos termos e para os efeitos previstos no artigo 15.º, só poderá ser deferida:
+1 - A manifestação da vontade de adoptar deve ser dirigida directamente à autoridade central portuguesa pela autoridade central ou outros serviços competentes do país de residência dos candidatos, ou ainda por intermédio de entidade autorizada, quer em Portugal, quer no país da residência dos candidatos, a exercer actividade mediadora nesta matéria.
 
-a) Se for prestado consentimento, quando exigido pela lei portuguesa, ou se verificarem as condições que, nos termos da mesma lei, justificam a sua dispensa;
+2 - Recebida a pretensão de adoptar, a autoridade central procede à sua apreciação, no prazo de 10 dias, aceitando-a, rejeitando-a ou convidando a completá-la ou aperfeiçoá-la, e comunica a decisão à entidade que haja remetido a pretensão.
 
-b) Se os serviços competentes segundo a lei da residência dos candidatos a adoptantes reconhecerem estes como idóneos e a adopção do menor em causa como possível no respectivo país;
+3 - A pretensão deve ser instruída com os documentos que forem necessários à demonstração de que os candidatos reúnem os requisitos previstos no artigo anterior.
 
-c) Se estiver previsto um período de conveniência entre o menor e o candidato a adoptante suficiente para avaliar da convivência da constitução do vínculo;
-
-d) Se houver indícios de que a futura adopção apresenta vantagens reais para o adoptando e se funda em motivos legítimos e for razoável supor que entre adoptante e adoptando virá a estabelecer-se um vínculo semelhante ao da filiação.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08

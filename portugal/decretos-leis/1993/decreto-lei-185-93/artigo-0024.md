@@ -1,5 +1,5 @@
-###### Artigo 24.º — Revisão da decisão
+###### Artigo 24.º — Transmissão da candidatura
 
-1 - O Ministério Público tem legitimidade para requerer a revisão da decisão estrangeira que decrete a adopção de menor nacional, devendo fazê-lo sempre que a mesma não tenha sido requerida pelos adoptantes no prazo de três meses contados da data do trânsito em julgado.
+Se for reconhecida ao candidato aptidão para a adopção internacional, o organismo de segurança social transmite a candidatura e o estudo referidos no artigo anterior à autoridade central, que, por sua vez, os transmitirá à autoridade central ou a outros serviços competentes do país de residência do adoptando, ou ainda à entidade autorizada, quer em Portugal, quer no país de residência dos candidatos, a exercer actividade mediadora nesta matéria.
 
-2 - Para os efeitos do disposto no número anterior, o organismo central remeterá ao magistrado do Ministério Público junto do tribunal competente para a conceder todos os elementos necessários à revisão.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08
