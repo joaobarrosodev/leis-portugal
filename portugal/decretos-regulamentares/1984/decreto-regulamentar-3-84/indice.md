@@ -37,3 +37,9 @@
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo 1 — Modelo a que se refere o n.º 1 do artigo 12.º do Decreto Regulamentar n.º 3/84, de 12 de Janeiro](anexo-1/anexo.md)
+
+[Anexo 2 — Modelo a que se refere o n.º 3 do Decreto Regulamentar n.º 3/84, de 12 de Janeiro](anexo-2/anexo.md)
