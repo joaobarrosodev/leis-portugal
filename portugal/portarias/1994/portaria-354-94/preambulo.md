@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Prazeres de Aljubarrota, município de Alcobaça, com uma área de 1728 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Prazeres de Aljubarrota, município de Alcobaça, com a área de 1374 ha.
+
+> Alterado pelo/a [Portaria n.º 975/97](https://diariodarepublica.pt/dr/detalhe/portaria/975-1997-654145), publicado em 1997-09-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 975/97](https://diariodarepublica.pt/dr/detalhe/portaria/975-1997-654145), publicado em 1997-09-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores das Freguesias de Aljubarrota (registo no Instituto Florestal n.º 3.1209.92), com sede no Largo do Pelourinho, Alcobaça, a zona de caça associativa da freguesia de Prazeres de Aljubarrota (processo n.º 1389 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 16 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/131b00/29612962.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/219b00/52025202.pdf)
