@@ -103,3 +103,5 @@
 [Artigo 41.º — Regulamentação](artigo-0041.md)
 
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
+
+[Assinatura](assinatura.md)
