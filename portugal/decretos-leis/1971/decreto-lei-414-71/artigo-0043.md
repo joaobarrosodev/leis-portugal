@@ -1,8 +1,6 @@
-### CAPÍTULO III — Provimento dos lugares e regime de serviço
+###### Artigo 43.º
 
-Art. 42.º O provimento dos lugares das carreiras é feito de harmonia com o disposto no Decreto-Lei n.º 414/71, de 27 de Setembro, salvo quanto à conversão em definitivo do referente aos lugares da carreira médica hospitalar não pertencentes aos quadros permanentes, caso em que os contratos terão a duração que for fixada no respectivo regulamento para cada um dos graus.
-
-Art. 43.º - 1. Os lugares das carreiras são, em princípio, exercidos em regime de tempo completo.
+1. Os lugares das carreiras são, em princípio, exercidos em regime de tempo completo.
 
 2. Entende-se por tempo completo um mínimo de seis horas diárias de trabalho, dividido em dois períodos não inferiores a duas horas.
 

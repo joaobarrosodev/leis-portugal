@@ -1,6 +1,6 @@
-#### SECÇÃO XIII — Condições exigíveis para o ingresso e acesso
+###### Artigo 39.º
 
-Art. 39.º - 1. Os cursos especiais exigíveis para o ingresso ou acesso nas carreiras, nos termos do presente diploma, são os referidos nos números seguintes.
+1. Os cursos especiais exigíveis para o ingresso ou acesso nas carreiras, nos termos do presente diploma, são os referidos nos números seguintes.
 
 2. Os cursos de saúde pública referidos nos n.os 3 a 6 e nas alíneas b) e c) do n.º 7 do artigo 6.º, no n.º 4 do artigo 8.º e nas alíneas b) do n.º 1 e a) do n.º 2 do artigo 10.º serão, no geral, com a duração de, pelo menos, um ano, ou de especialização, a este equiparado, e o intensivo, com a duração de, pelo menos, três meses.
 
@@ -28,12 +28,8 @@ Art. 39.º - 1. Os cursos especiais exigíveis para o ingresso ou acesso nas car
 
 14. O curso especial de preparadores referido no n.º 1 do artigo 37.º é professado no Instituto Nacional de Saúde.
 
-15. O curso referido no n.º 1 do artigo 38.º é professado no Instituto Nacional de Saúde ou nos centros de saúde distritais.
+15. O curso de técnicos auxiliares sanitários referido nos n.os 1 e 3 do artigo anterior é professado no Instituto Nacional de Saúde.
 
-16. O curso referido na alínea b) do n.º 2 e no n.º 3 do artigo 38.º é professado no Instituto Nacional de Saúde.
+16. O disposto no presente artigo não prejudica a possibilidade de o Ministro determinar que os cursos dependentes do Ministério da Saúde e Assistência se realizem em estabelecimentos diferentes dos enumerados, quando essa medida se mostre conveniente para assegurar a melhor prestação do ensino.
 
-17. O disposto no presente artigo não prejudica a possibilidade de o Ministro determinar que os cursos dependentes do Ministério da Saúde e Assistência se realizem em estabelecimentos diferentes dos enumerados, quando essa medida se mostre conveniente para assegurar a melhor prestação do ensino.
-
-Art. 40.º Os médicos com habilitações pós-licenciatura obtidas no estrangeiro e devidamente reconhecidas pela Direcção-Geral dos Hospitais podem ser admitidos, consoante essas habilitações, aos concursos para qualquer grau da carreira hospitalar por despacho ministerial, sob proposta do director do hospital a que respeite o ingresso, com parecer favorável da Comissão Médica dos Hospitais Gerais.
-
-Art. 41.º Os indivíduos com preparação profissional adquirida em serviços nacionais ou estrangeiros e devidamente reconhecida, consoante os casos, pelas Direcções-Gerais de Saúde, dos Hospitais ou da Assistência Social, podem ser admitidos aos concursos para os graus das carreiras correspondentes às habilitações que possuam, mediante despacho ministerial, ouvida a direcção-geral competente.
+> Alterado pelo/a [Decreto Regulamentar n.º 18/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/18-1977-140353), publicado em 1977-03-07.
