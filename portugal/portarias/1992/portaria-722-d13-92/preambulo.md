@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Brenha e Quiaios, município da Figueira da Foz, com uma área de 1987,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Brenha e Quiaios, município da Figueira da Foz, com a área de 539 ha.
+
+> Alterado pelo/a [Portaria n.º 794/98](https://diariodarepublica.pt/dr/detalhe/portaria/794-1998-241660), publicado em 1998-09-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 643/97](https://diariodarepublica.pt/dr/detalhe/portaria/643-1997-204209), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de doze anos, ao Clube de Caçadores Os Caceirenses (registo na Direcção-Geral das Florestas n.º 2.493.89), com sede em Caceira, Figueira da Foz, a zona de caça associativa de Brenha e Quiaios (processo n.º 1247 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02410242.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/09/219b00/49274928.pdf)
