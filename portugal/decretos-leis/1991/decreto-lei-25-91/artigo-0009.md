@@ -4,8 +4,12 @@
 
 a) Emissão de obrigações, de prazo não inferior a dois anos, até ao limite fixado no Código das Sociedades Comerciais;
 
-b) Financiamentos, por prazo não inferior a dois anos, concedidos por instituições de crédito ou parabancárias, até ao dobro dos fundos próprios da SDR;
+b) Financiamentos, por prazo não inferior a dois anos, concedidos por instituições de crédito ou sociedades financeiras, até ao dobro dos fundos próprios da SDR;
 
 c) Crédito, na modalidade de conta corrente, por prazo inferior a dois anos, concedido por instituições de crédito, até ao limite máximo de 15% dos fundos próprios da SDR.
 
+d) Emissão de títulos de dívida de curto prazo regulados pelo Decreto-Lei n.º 181/92, de 22 de Agosto, com observância do limite fixado às sociedades comerciais.
+
 2 - O montante de crédito não utilizado nos termos da alínea c) do número anterior poderá acrescer ao limite fixado na alínea b) do mesmo número.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247/94 - Diário da República n.º 232/1994, Série I-A de 1994-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1994-620702), em vigor a partir de 1994-10-12

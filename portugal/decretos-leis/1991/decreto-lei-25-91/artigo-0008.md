@@ -18,4 +18,6 @@ g) Apoiar as autarquias locais que explorem serviços de interesse público, loc
 
 h) Celebrar contratos de prestação de serviços com entidades promotores de empreendimentos ou responsáveis pela implementação de programas de carácter regional;
 
-i) Proceder à gestão técnica, administrativa e financeira das intervenções operacionais incluídas no quadro comunitário de apoio (QCA) para as intervenções estruturais comunitárias no território português, mediante a celebração de contratos-programa com o Estado, conforme o disposto no artigo 22.º do Decreto-Lei n.º 121-B/90, de 12 de Abril.
+i) Proceder à gestão técnica, administrativa e financeira das intervenções operacionais incluídas no quadro comunitário de apoio (QCA) para as intervenções estruturais comunitárias no território português, mediante a celebração de contratos-programa com o Estado, conforme o disposto no artigo 31.º do Decreto-Lei n.º 99/94, de 19 de Abril.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247/94 - Diário da República n.º 232/1994, Série I-A de 1994-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1994-620702), em vigor a partir de 1994-10-12

@@ -14,14 +14,20 @@ e) Prestar garantias bancárias que assegurem o cumprimento de obrigações assu
 
 f) Adquirir obrigações e outros títulos de dívida negociáveis.
 
+g) Gerir fundos de capital de risco.
+
 2 - Na realização das operações a que se referem os números anteriores devem as SDR contribuir para a prossecução das orientações da política de desenvolvimento regional e ponderar as prioridades definidas no âmbito dessa política para a área geográfica em causa.
 
-3 - No prazo de três anos, contados a partir da data da sua constituição, as SDR deverão ter um mínimo equivalente a 75% dos fundos próprios aplicado em participações de capital social e obrigações convertíveis em acções em prazo não superior a um ano.
+3 - No fim do terceiro exercício completo posterior à sua constituição, as SDR deverão ter um mínimo equivalente a 60% dos fundos próprios aplicados em participações de capital social e obrigações convertíveis em acções em prazo não superior a um ano.
 
-4 - Em cada momento, pelo menos, 75% das participações das SDR noutras sociedades não poderão ter estado na sua titularidade, seguida ou interpoladamente, por um período superior a 12 anos.
+4 - Nos casos de reforço do capital, realizado em dinheiro, o prazo previsto no número anterior renova-se até ao fim do segundo exercício seguinte, quanto ao montante do aumento.
 
-5 - O saldo das operações referidas nas alíneas b), c), d), e) e f) do n.º 1 não poderá ultrapassar em qualquer momento o montante equivalente a duas vezes e meia os fundos próprios da SDR.
+5 - Em cada momento, pelo menos, 75% das participações das SDR noutras sociedades não poderão ter estado na sua titularidade, seguida ou interpoladamente, por um período superior a 12 anos.
 
-6 - Exceptuam-se do limite fixado no número anterior as obrigações convertíveis em acções.
+6 - O saldo das operações referidas nas alíneas b), c), d), e) e f) do n.º 1 não poderá ultrapassar em qualquer momento o montante equivalente a duas vezes e meia os fundos próprios da SDR.
 
-7 - São aplicáveis às SDR os limites à concentração de riscos em uma só entidade estabelecidos para as instituições de crédito.
+7 - Exceptuam-se do limite fixado no número anterior as obrigações convertíveis em acções.
+
+8 - São aplicáveis às SDR os limites à concentração de riscos em uma só entidade estabelecidos para as instituições de crédito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247/94 - Diário da República n.º 232/1994, Série I-A de 1994-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1994-620702), em vigor a partir de 1994-10-12

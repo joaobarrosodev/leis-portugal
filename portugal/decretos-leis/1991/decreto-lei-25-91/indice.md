@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Forma e capital social](artigo-0002.md)
 
-[Artigo 3.º — Autorização](artigo-0003.md)
+[Artigo 3.º — Instrução do pedido de autorização](artigo-0003.md)
 
 [Artigo 4.º — Âmbito territorial](artigo-0004.md)
 
@@ -26,11 +26,11 @@
 
 [Artigo 12.º — Operações vedadas às sociedades em cujo capital participem SDR](artigo-0012.md)
 
-[Artigo 13.º — Reserva legal](artigo-0013.md)
+[Artigo 13.º — Operações cambiais](artigo-0013.md)
 
 [Artigo 14.º — Conselho consultivo](artigo-0014.md)
 
-[Artigo 15.º — Supervisão](artigo-0015.md)
+[Artigo 15.º — Regiões Autónomas](artigo-0015.md)
 
 [Artigo 16.º — Contabilidade](artigo-0016.md)
 
@@ -39,3 +39,5 @@
 [Artigo 18.º — Regime jurídico](artigo-0018.md)
 
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
+
+[Assinatura](assinatura.md)
