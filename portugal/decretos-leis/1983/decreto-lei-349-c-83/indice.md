@@ -8,6 +8,10 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+[MEMÓRIA JUSTIFICATIVA](memoria-justificativa/anexo.md)
+
 [REGULAMENTO DE ESTRUTURAS DE BETÃO ARMADO E PRÉ-ESFORÇADO](regulamento-de-estruturas-de-betao-armado-e-pre-esforcado/anexo.md)
 
 ### Capítulo I — Generalidades

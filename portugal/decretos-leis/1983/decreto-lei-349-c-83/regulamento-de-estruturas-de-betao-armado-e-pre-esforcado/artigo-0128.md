@@ -11,3 +11,5 @@ Vãos extremos ... 2,5
 Vãos intermédios ... 3,0
 
 Vigas em consola ... 1,0
+
+> Retificado pelo/a [Declaração - Diário da República n.º 227/1984, 1º Suplemento, Série I de 1984-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-308132), em vigor a partir de 1984-09-29

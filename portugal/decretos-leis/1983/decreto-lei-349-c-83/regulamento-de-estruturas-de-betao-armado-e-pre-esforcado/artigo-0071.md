@@ -11,3 +11,5 @@ A limitação da tensão de compressão visa obviar a eventual fendilhação lon
 É de notar, no entanto, que a verificação desta tensão máxima só será condicionante em casos particulares, tais como fases de aplicação do pré-esforço ou secções flectidas fortemente armadas.
 
 C - Deformação
+
+> Retificado pelo/a [Declaração - Diário da República n.º 227/1984, 1º Suplemento, Série I de 1984-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-308132), em vigor a partir de 1984-09-29
