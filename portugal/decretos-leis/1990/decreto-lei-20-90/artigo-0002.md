@@ -1,0 +1,17 @@
+###### Artigo 2.º
+
+O Serviço de Administração do IVA procederá igualmente à restituição do IVA correspondente às aquisições de bens e serviços relacionados com a construção, manutenção e conservação de imóveis utilizados total ou principalmente na prossecução dos fins estatutários das instituições particulares de solidariedade social, desde que constantes de facturas de valor não interior a 200000$00, com exclusão do IVA.
+
+> Nota: [Artigo 239.º, Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2017. 2. A partir de 1 de janeiro de 2018, este artigo encontra-se integralmente revogado.
+
+> Nota: [Artigo 7.º, Lei n.º 159-C/2015 - Diário da República n.º 254/2015, 2º Suplemento, Série I de 2015-12-30](https://diariodarepublica.pt/dr/detalhe/lei/159-c-2015-73000149) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2016. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
+> Nota: [Artigo 228.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2015. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
+> Nota: [Artigo 225.º, Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2014. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
+> Nota: [Artigo 251.º, Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2013. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
+> Nota: [Artigo 179.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) 1. As alíneas a) e b) do n.º 1 do presente artigo são repristinadas, durante o ano de 2012. 2. As alíneas c), d) e e) bem como o n.º 2 do presente artigo mantêm-se revogados.
+
+> Nota: [Artigo 130.º, Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) O direito à restituição de um montante equivalente ao IVA suportado pelas instituições particulares de solidariedade social e pela Santa Casa da Misericórdia de Lisboa relativo às operações previstas nas alíneas a) e b) do n.º 1 do presente artigo, mantém-se em vigor no que respeita às operações que se encontrem em curso em 31 de Dezembro de 2010, bem como às que no âmbito de programas, medidas, projectos e acções objecto de co-financiamento público com suporte no Quadro de Referência Estratégico Nacional, no Programa de Investimentos e Despesas de Desenvolvimento da Administração Central ou nas receitas provenientes dos jogos sociais, estejam naquela data a decorrer, já contratualizadas ou com decisão de aprovação da candidatura.

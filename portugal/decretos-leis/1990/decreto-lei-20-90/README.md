@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 20/90
+
+Prevê a restituição de IVA à Igreja Católica e às instituições particulares de solidariedade social
+
+- Identificador: `pt:dre:333523:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-939754116)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1990/decreto-lei-20-90.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1990-01-13 | Decreto-Lei n.º 20/90 |
