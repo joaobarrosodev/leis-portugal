@@ -153,3 +153,5 @@ Sublinhe-se por último, quanto ao direito transitório, que na sua plena compre
 Foi ouvido o Conselho Nacional do Mercado de Valores Mobiliários e, individualmente, cada uma das entidades aí representadas, designadamente: Banco de Portugal, Comissão do Mercado de Valores Mobiliários, Instituto de Gestão do Crédito Público, Associação Portuguesa de Bancos, Associação Portuguesa das Sociedades de Corretagem e Financeiras de Corretagem, Associação da Bolsa de Valores de Lisboa, Associação da Bolsa de Derivados do Porto, Associação Portuguesa de Seguradoras e Associação Portuguesa de Fundos de Investimento Mobiliário.
 
 Assim, no uso da autorização legislativa concedida pela Lei n.º 106/99, de 26 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01

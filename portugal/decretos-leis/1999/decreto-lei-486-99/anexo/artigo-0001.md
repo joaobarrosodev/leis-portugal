@@ -12,6 +12,8 @@ d) As unidades de participação em instituições de investimento colectivo;
 
 e) Os direitos à subscrição, à aquisição ou à alienação de valores mobiliários referidos nas alíneas anteriores, que tenham sido emitidos de modo autónomo;
 
-f) Os direitos destacados dos valores mobiliários referidos nas alíneas anteriores a) a d), desde que o destaque abranja toda a emissão ou série ou esteja previsto no acto de emissão.
+f) Os direitos destacados dos valores mobiliários referidos nas alíneas a) a d), desde que o destaque abranja toda a emissão ou série ou esteja previsto no acto de emissão.
 
 2 - Por regulamento da Comissão do Mercado de Valores Mobiliários, neste Código abreviadamente designada CMVM, ou, tratando-se de valores mobiliários de natureza monetária, por aviso do Banco de Portugal, podem ser reconhecidos como valores mobiliários outros documentos representantivos de situações jurídicas homogéneas que visem, directa ou indirectamente, o financiamento de entidades públicas ou privadas e que sejam emitidos para distribuição junto do público, em circunstâncias que assegurem os interesses dos potenciais adquirentes.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01

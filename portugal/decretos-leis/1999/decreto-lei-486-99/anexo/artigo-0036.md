@@ -16,7 +16,7 @@ b) Definir as contribuições obrigatórias;
 
 c) Executar as decisões de indemnização a suportar pelo fundo de garantia.
 
-3 - O regulamento do fundo é aprovado pela CMVM e define, designadamente:
+4 - O regulamento do fundo é aprovado pela CMVM e define, designadamente:
 
 a) O montante mínimo do património do fundo;
 
@@ -24,4 +24,6 @@ b) O processo de reclamação e decisão;
 
 c) O limite máximo das indemnizações.
 
-4 - A sociedade gestora do fundo e os titulares dos respectivos órgãos estão sujeitos a registo na CMVM.
+5 - A sociedade gestora do fundo e os titulares dos respectivos órgãos estão sujeitos a registo na CMVM.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01

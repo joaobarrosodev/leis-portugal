@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Revogação](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DOS VALORES MOBILIÁRIOS
 
 ## Título I — Disposições gerais
@@ -542,10 +544,6 @@
 
 [Artigo 201.º — Regras do mercado e códigos deontológicos](anexo/artigo-0201.md)
 
-### Capítulo II — Bolsas
-
-#### Secção I — Mercados de bolsa em geral
-
 [Artigo 202.º — Informação ao público](anexo/artigo-0202.md)
 
 [Artigo 203.º — Membros](anexo/artigo-0203.md)
@@ -568,6 +566,10 @@
 
 [Artigo 212.º — Regulamentos da CMVM](anexo/artigo-0212.md)
 
+### Capítulo II — Bolsas
+
+#### Secção I — Mercados de bolsa em geral
+
 [Artigo 213.º — Noção](anexo/artigo-0213.md)
 
 [Artigo 214.º — Mercados de bolsa](anexo/artigo-0214.md)
@@ -576,13 +578,13 @@
 
 [Artigo 216.º — Admissão dos membros da bolsa](anexo/artigo-0216.md)
 
-#### Secção II — Operações de bolsa
-
 [Artigo 217.º — Funções dos membros da bolsa](anexo/artigo-0217.md)
 
 [Artigo 218.º — Deveres dos membros da bolsa](anexo/artigo-0218.md)
 
 [Artigo 219.º — Sessões de bolsa](anexo/artigo-0219.md)
+
+#### Secção II — Operações de bolsa
 
 [Artigo 220.º — Sistemas de negociação](anexo/artigo-0220.md)
 
@@ -592,11 +594,17 @@
 
 [Artigo 223.º — Publicações da bolsa](anexo/artigo-0223.md)
 
+#### Secção III — Operações a contado
+
 [Artigo 224.º — Noção](anexo/artigo-0224.md)
 
 [Artigo 225.º — Cotação](anexo/artigo-0225.md)
 
 [Artigo 226.º — Direitos inerentes](anexo/artigo-0226.md)
+
+#### Secção IV — Admissão à negociação em mercado de bolsa a contado
+
+##### Subsecção I — Requisitos e efeitos da admissão
 
 [Artigo 227.º — Requisitos gerais](anexo/artigo-0227.md)
 
@@ -610,11 +618,15 @@
 
 [Artigo 232.º — Efeitos da admissão à negociação](anexo/artigo-0232.md)
 
+##### Subsecção II — Processo de admissão
+
 [Artigo 233.º — Pedido de admissão](anexo/artigo-0233.md)
 
 [Artigo 234.º — Decisão de admissão](anexo/artigo-0234.md)
 
 [Artigo 235.º — Recusa de admissão](anexo/artigo-0235.md)
+
+##### Subsecção III — Prospecto
 
 [Artigo 236.º — Exigibilidade](anexo/artigo-0236.md)
 
@@ -632,6 +644,8 @@
 
 [Artigo 243.º — Responsabilidade pelo conteúdo do prospecto](anexo/artigo-0243.md)
 
+#### Secção V — Informação relativa a valores mobiliários admitidos à negociação
+
 [Artigo 244.º — Regras gerais](anexo/artigo-0244.md)
 
 [Artigo 245.º — Relatório e contas anuais](anexo/artigo-0245.md)
@@ -648,6 +662,8 @@
 
 [Artigo 251.º — Responsabilidade civil](anexo/artigo-0251.md)
 
+#### Secção VI — Operações a prazo
+
 [Artigo 252.º — Admissibilidade](anexo/artigo-0252.md)
 
 [Artigo 253.º — Futuros](anexo/artigo-0253.md)
@@ -659,10 +675,6 @@
 [Artigo 256.º — Empréstimo](anexo/artigo-0256.md)
 
 [Artigo 257.º — Cláusulas contratuais gerais](anexo/artigo-0257.md)
-
-## Título V — Sistemas de liquidação
-
-### Capítulo I — Disposições gerais
 
 [Artigo 258.º — Objecto](anexo/artigo-0258.md)
 
@@ -680,9 +692,9 @@
 
 [Artigo 265.º — Gestão de operações fora de bolsa](anexo/artigo-0265.md)
 
-### Capítulo II — Operações
+## Título V — Sistemas de liquidação
 
-#### Secção I — Disposições gerais
+### Capítulo I — Disposições gerais
 
 [Artigo 266.º — Âmbito](anexo/artigo-0266.md)
 
@@ -700,7 +712,9 @@
 
 [Artigo 273.º — Regulamentação](anexo/artigo-0273.md)
 
-#### Secção II — Liquidação de operações de bolsa
+### Capítulo II — Operações
+
+#### Secção I — Disposições gerais
 
 [Artigo 274.º — Ordens de transferência](anexo/artigo-0274.md)
 
@@ -709,6 +723,8 @@
 [Artigo 276.º — Compensação](anexo/artigo-0276.md)
 
 [Artigo 277.º — Invalidade dos negócios subjacentes](anexo/artigo-0277.md)
+
+#### Secção II — Liquidação de operações de bolsa
 
 [Artigo 278.º — Princípios](anexo/artigo-0278.md)
 
@@ -720,6 +736,8 @@
 
 [Artigo 282.º — Responsabilidade civil](anexo/artigo-0282.md)
 
+### Capítulo III — Insolvência dos participantes
+
 [Artigo 283.º — Ordens de transferência e compensação](anexo/artigo-0283.md)
 
 [Artigo 284.º — Garantias](anexo/artigo-0284.md)
@@ -728,11 +746,15 @@
 
 [Artigo 286.º — Notificações](anexo/artigo-0286.md)
 
+### Capítulo IV — Gestão
+
 [Artigo 287.º — Regime](anexo/artigo-0287.md)
 
 [Artigo 288.º — Responsabilidade civil](anexo/artigo-0288.md)
 
-## Título V — Intermediação
+## Título VI — Intermediação
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01
 
 ### Capítulo I — Disposições gerais
 
@@ -798,9 +820,9 @@
 
 [Artigo 316.º — Regulamentos internos](anexo/artigo-0316.md)
 
-#### Secção IV — Regulamentação
-
 [Artigo 317.º — Dever de comunicação pelos auditores](anexo/artigo-0317.md)
+
+#### Secção IV — Regulamentação
 
 [Artigo 318.º — Organização dos intermediários financeiros](anexo/artigo-0318.md)
 
@@ -836,13 +858,13 @@
 
 [Artigo 331.º — Responsabilidade perante os ordenadores](anexo/artigo-0331.md)
 
+#### Secção III — Gestão de carteira
+
 [Artigo 332.º — Conteúdo](anexo/artigo-0332.md)
 
 [Artigo 333.º — Composição da carteira](anexo/artigo-0333.md)
 
 [Artigo 334.º — Ordens vinculativas](anexo/artigo-0334.md)
-
-#### Secção III — Gestão de carteira
 
 [Artigo 335.º — Forma e padronização](anexo/artigo-0335.md)
 
@@ -867,6 +889,8 @@
 [Artigo 343.º — Conteúdo](anexo/artigo-0343.md)
 
 [Artigo 344.º — Forma e padronização](anexo/artigo-0344.md)
+
+#### Secção VI — Consultoria para investimento
 
 [Artigo 345.º — Deveres do consultor](anexo/artigo-0345.md)
 

@@ -16,4 +16,6 @@ b) Elementos correspondentes à certificação legal de contas, se esta não for
 
 4 - Se o relatório e contas anuais não derem uma imagem exacta do património, da situação financeira e dos resultados da sociedade, pode a CMVM ordenar a publicação de informações complementares.
 
-5 - Os documentos que integram o relatório e as contas anuais são enviados à CMVM e à bolsa logo que sejam colocados à disposição dos accionistas.
+5 - Os documentos que integram o relatório e as contas anuais são enviados à CMVM e à entidade gestora da bolsa logo que sejam colocados à disposição dos accionistas.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2003-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 102.º — Transmissão de valores mobiliários titulados nominativos
 
-1 - Os valores mobiliários titulados nominativos transmitem-se por declaração de transmissão, escrita no título, a favor do transmissário, seguida de registo junto do emitente ou junto de intermediário financeiro que a represente.
+1 - Os valores mobiliários titulados nominativos transmitem-se por declaração de transmissão, escrita no título, a favor do transmissário, seguida de registo junto do emitente ou junto de intermediário financeiro que o representa.
 
 2 - A declaração de transmissão entre vivos é efectuada:
 
@@ -23,3 +23,5 @@ b) Nos restantes casos, pelo cabeça-de-casal ou pelo notário que lavrou a escr
 6 - Os registos junto do emitente, relativos aos títulos nominativos, são gratuitos.
 
 7 - O emitente não pode, para qualquer efeito, opor ao interessado a falta de realização de um registo que devesse ter efectuado nos termos dos números anteriores.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01
