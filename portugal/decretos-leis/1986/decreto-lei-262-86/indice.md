@@ -1224,36 +1224,84 @@
 
 [Artigo 508.º — (Convenção de atribuição de lucros)](anexo/artigo-0508.md)
 
-## Título VII — Disposições finais e transitórias
+## Título VII — Disposições penais
 
-[Artigo 509.º — (Cláusulas contratuais não permitidas)](anexo/artigo-0530.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21
 
-[Artigo 510.º — (Voto plural)](anexo/artigo-0531.md)
+[Artigo 509.º — Falta de cobrança de entradas de capital](anexo/artigo-0509.md)
 
-[Artigo 511.º — (Firmas e denominações)](anexo/artigo-0532.md)
+[Artigo 510.º — Aquisição ilícita de quotas ou acções](anexo/artigo-0510.md)
 
-[Artigo 512.º — (Capital mínimo)](anexo/artigo-0533.md)
+[Artigo 511.º — Amortização de quota não liberada](anexo/artigo-0511.md)
 
-[Artigo 513.º — (Irregularidade por falta de escritura ou de registo)](anexo/artigo-0534.md)
+[Artigo 512.º — Amortização lícita de quota dada em penhor ou que seja objecto de usufruto](anexo/artigo-0512.md)
 
-[Artigo 514.º — (Pessoas colectivas em órgãos de administração ou fiscalização)](anexo/artigo-0535.md)
+[Artigo 513.º — Outras infracções às regras da amortização de quotas ou acções](anexo/artigo-0513.md)
 
-[Artigo 515.º — (Sociedades de revisores oficiais de contas exercendo funções de conselho fiscal)](anexo/artigo-0536.md)
+[Artigo 514.º — Distribuição ilícita de bens da sociedade](anexo/artigo-0514.md)
 
-[Artigo 516.º — (Distribuição antecipada de lucros)](anexo/artigo-0537.md)
+[Artigo 515.º — Irregularidade na convocação de assembleias sociais](anexo/artigo-0515.md)
 
-[Artigo 517.º — (Quotas amortizadas - Acções próprias)](anexo/artigo-0538.md)
+[Artigo 516.º — Perturbação de assembleia social](anexo/artigo-0516.md)
 
-[Artigo 518.º — (Publicidade de participações)](anexo/artigo-0539.md)
+[Artigo 517.º — Participação fraudulenta em assembleia social](anexo/artigo-0517.md)
 
-[Artigo 519.º — (Participações recíprocas)](anexo/artigo-0540.md)
+[Artigo 518.º — Recusa ilícita de informações](anexo/artigo-0518.md)
 
-[Artigo 520.º — (Aquisições tendentes ao domínio total)](anexo/artigo-0541.md)
+[Artigo 519.º — Informações falsas](anexo/artigo-0519.md)
 
-[Artigo 521.º — (Relatórios)](anexo/artigo-0542.md)
+[Artigo 520.º — Convocatória enganosa](anexo/artigo-0520.md)
 
-[Artigo 522.º — (Depósitos de entradas)](anexo/artigo-0543.md)
+[Artigo 521.º — Recusa ilícita de lavrar acta](anexo/artigo-0521.md)
 
-[Artigo 523.º — (Perda de metade do capital)](anexo/artigo-0544.md)
+[Artigo 522.º — Impedimento de fiscalização](anexo/artigo-0522.md)
 
-[Artigo 524.º — (Equiparação ao Estado)](anexo/artigo-0545.md)
+[Artigo 523.º — Violação do dever de propor dissolução da sociedade ou redução do capital](anexo/artigo-0523.md)
+
+[Artigo 524.º — Abuso de informações](anexo/artigo-0524.md)
+
+[Artigo 525.º — Manipulação fraudulenta de cotações de títulos](anexo/artigo-0525.md)
+
+[Artigo 526.º — Irregularidades na emissão de títulos](anexo/artigo-0526.md)
+
+[Artigo 527.º — Princípios comuns](anexo/artigo-0527.md)
+
+[Artigo 528.º — Ilícitos de mera ordenação social](anexo/artigo-0528.md)
+
+[Artigo 529.º — Legislação subsidiária](anexo/artigo-0529.md)
+
+## Título VIII — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21
+
+[Artigo 530.º — (Cláusulas contratuais não permitidas)](anexo/artigo-0530.md)
+
+[Artigo 531.º — (Voto plural)](anexo/artigo-0531.md)
+
+[Artigo 532.º — (Firmas e denominações)](anexo/artigo-0532.md)
+
+[Artigo 533.º — (Capital mínimo)](anexo/artigo-0533.md)
+
+[Artigo 534.º — (Irregularidade por falta de escritura ou de registo)](anexo/artigo-0534.md)
+
+[Artigo 535.º — (Pessoas colectivas em órgãos de administração ou fiscalização)](anexo/artigo-0535.md)
+
+[Artigo 536.º — (Sociedades de revisores oficiais de contas exercendo funções de conselho fiscal)](anexo/artigo-0536.md)
+
+[Artigo 537.º — (Distribuição antecipada de lucros)](anexo/artigo-0537.md)
+
+[Artigo 538.º — (Quotas amortizadas - Acções próprias)](anexo/artigo-0538.md)
+
+[Artigo 539.º — (Publicidade de participações)](anexo/artigo-0539.md)
+
+[Artigo 540.º — (Participações recíprocas)](anexo/artigo-0540.md)
+
+[Artigo 541.º — (Aquisições tendentes ao domínio total)](anexo/artigo-0541.md)
+
+[Artigo 542.º — (Relatórios)](anexo/artigo-0542.md)
+
+[Artigo 543.º — (Depósitos de entradas)](anexo/artigo-0543.md)
+
+[Artigo 544.º — (Perda de metade do capital)](anexo/artigo-0544.md)
+
+[Artigo 545.º — (Equiparação ao Estado)](anexo/artigo-0545.md)
