@@ -51,3 +51,5 @@ k) Quantidade de acções a realizar e ou do número de agricultores a atingir;
 l) As despesas elegíveis, respectivos custos máximos e estrutura de custos de cada acção a realizar.
 
 7 - A minuta do caderno de encargos é objecto de homologação pelo Ministro da Agricultura, do Desenvolvimento Rural a das Pescas.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 978/2004 - Diário da República n.º 181/2004, Série I-B de 2004-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/978-2004-514999), em vigor a partir de 2004-08-08.
