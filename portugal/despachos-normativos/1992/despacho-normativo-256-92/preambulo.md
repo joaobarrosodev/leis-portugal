@@ -1,4 +1,6 @@
-Considerando que em 21 de Maio de 1992 cessou a comissão de serviço do engenheiro Manuel Teles Ferreira Gonçalves, à data director de serviços do Instituto Geográfico e Cadastral;
+Considerando que em 21 de Maio de 1992 cessou a comissão de serviço do engenheiro Carlos Manuel Teles Ferreira Gonçalves, à data director de serviços do Instituto Geográfico e Cadastral;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 19/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-1993-580647), publicado em 1993-01-30.
 
 Considerando o disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, e nos n.os 4 e 5 do mesmo artigo e diploma:
 

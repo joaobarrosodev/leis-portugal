@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-31 | Despacho Normativo n.º 256/92 |
+| 1993-01-30 | Declaração de Rectificação n.º 19/93 |
