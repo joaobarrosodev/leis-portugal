@@ -86,6 +86,8 @@
 
 [Artigo 36.º — Matrícula e inscrição](artigo-0036.md)
 
+[Artigo 36.º-A — Matrícula e inscrição dos estudantes residentes nas Regiões Autónomas dos Açores e da Madeira](artigo-0036-a.md)
+
 [Artigo 37.º — Ficha individual](artigo-0037.md)
 
 [Artigo 38.º — Permuta](artigo-0038.md)
