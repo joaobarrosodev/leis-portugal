@@ -8,9 +8,9 @@ A CES, a UNICE e o CEEP pedem à Comissão que submeta o presente acordo-quadro 
 
 I. CONSIDERAÇÕES GERAIS
 
-1. Tendo em conta o Acordo relativo à política social anexo ao protocolo relativo à política social anexo ao Tratado que institui a Comunidade Europeia, nomeadamente o nº 4 do artigo 3º e o nº 2 do artigo 4º;
+1. Tendo em conta o Acordo relativo à política social anexo ao protocolo relativo à política social anexo ao Tratado que institui a Comunidade Europeia, nomeadamente o no 4 do artigo 3o e o no 2 do artigo 4o;
 
-2. Considerando que o nº 2 do artigo 4º do Acordo relativo à política social prevê que os acordos celebrados ao nível comunitário sejam aplicados a pedido conjunto das partes signatárias, com base numa decisão adoptada pelo Conselho, sob proposta da Comissão;
+2. Considerando que o no 2 do artigo 4o do Acordo relativo à política social prevê que os acordos celebrados ao nível comunitário sejam aplicados a pedido conjunto das partes signatárias, com base numa decisão adoptada pelo Conselho, sob proposta da Comissão;
 
 3. Considerando que a Comissão anunciou a sua intenção de propor uma medida comunitária sobre a conciliação entre vida profissional e vida familiar;
 
@@ -46,9 +46,9 @@ Cláusula 1: Objecto e âmbito de aplicação
 
 Cláusula 2: Licença parental
 
-1. Por força do presente acordo, e sob reserva do nº 2 da presente cláusula, é concedido aos trabalhadores de ambos os sexos um direito individual à licença parental, com fundamento no nascimento ou na adopção de um filho, para dele poderem cuidar durante pelo menos três meses até uma determinada idade, que poderá ir até aos oito anos de idade, a definir pelos Estados-membros e/ou pelos parceiros sociais.
+1. Por força do presente acordo, e sob reserva do no 2 da presente cláusula, é concedido aos trabalhadores de ambos os sexos um direito individual à licença parental, com fundamento no nascimento ou na adopção de um filho, para dele poderem cuidar durante pelo menos três meses até uma determinada idade, que poderá ir até aos oito anos de idade, a definir pelos Estados-membros e/ou pelos parceiros sociais.
 
-2. Para promover a igualdade de oportunidades e de tratamento entre homens e mulheres, as partes signatárias do presente acordo consideram que o direito à licença parental previsto no nº 1 deve, em princípio, ser concedido numa base não transferível.
+2. Para promover a igualdade de oportunidades e de tratamento entre homens e mulheres, as partes signatárias do presente acordo consideram que o direito à licença parental previsto no no 1 deve, em princípio, ser concedido numa base não transferível.
 
 3. As condições de acesso e as regras de execução da licença parental serão definidas na lei e/ou nas convenções colectivas dos Estados-membros, no respeito das prescrições mínimas do presente acordo. Os Estados-membros e/ou os parceiros sociais podem, designadamente:
 
@@ -88,7 +88,7 @@ Cláusula 4: Disposições finais
 
 3. O presente acordo não prejudica o direito dos parceiros sociais de celebrarem, ao nível adequado, nomeadamente a nível europeu, acordos que adaptem e/ou complementem as suas disposições, para ter em consideração circunstâncias particulares.
 
-4. Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à decisão do Conselho o mais tardar dois anos após a sua adopção ou assegurarão que os parceiros sociais (1) ponham em vigor as disposições necessárias, mediante acordo, antes do termo daquele período. Se for necessário por motivo de dificuldades especiais ou de uma aplicação mediante convenção colectiva, os Estados-membros podem dispor, no máximo, de um ano suplementar para dar cumprimento à presente decisão.
+4. Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à decisão do Conselho o mais tardar dois anos após a sua adopção ou assegurarão que os parceiros sociais ([4](http://publications.europa.eu/resource/cellar/40580161-1fc8-4a84-ac05-9faacc8e8ecc.0018.02/DOC_1#E0004)) ponham em vigor as disposições necessárias, mediante acordo, antes do termo daquele período. Se for necessário por motivo de dificuldades especiais ou de uma aplicação mediante convenção colectiva, os Estados-membros podem dispor, no máximo, de um ano suplementar para dar cumprimento à presente decisão.
 
 5. A prevenção e o tratamento de litígios e reclamações resultantes da aplicação do presente acordo serão efectuados nos termos da legislação, das convenções colectivas e das práticas nacionais.
 
@@ -110,7 +110,9 @@ CES
 
 Boulevard Émile Jacqmain 155
 
-B-1210 BruxellesAntonio Castellano AUYANET
+B-1210 Bruxelles
+
+Antonio Castellano AUYANET
 
 Presidente do CEEP
 
@@ -122,7 +124,9 @@ CEEP
 
 Rue de la Charité 15
 
-B-1040 BruxellesFrançois PERIGOT
+B-1040 Bruxelles
+
+François PERIGOT
 
 Presidente da UNICE
 
@@ -135,3 +139,11 @@ UNICE
 Rue Joseph II 40
 
 B-1040 Bruxelles
+
+([1](http://publications.europa.eu/resource/cellar/40580161-1fc8-4a84-ac05-9faacc8e8ecc.0018.02/DOC_1#src.E0001)) JO no C 333 de 9. 12. 1983, p.6.
+
+([2](http://publications.europa.eu/resource/cellar/40580161-1fc8-4a84-ac05-9faacc8e8ecc.0018.02/DOC_1#src.E0002)) JO no C 316 de 27. 11. 1984, p. 7.
+
+([3](http://publications.europa.eu/resource/cellar/40580161-1fc8-4a84-ac05-9faacc8e8ecc.0018.02/DOC_1#src.E0003)) JO no C 368 de 23. 12. 1994, p. 6.
+
+([4](http://publications.europa.eu/resource/cellar/40580161-1fc8-4a84-ac05-9faacc8e8ecc.0018.02/DOC_1#src.E0004)) Na acepção do no 4 do artigo 2o do acordo relativo à política social.

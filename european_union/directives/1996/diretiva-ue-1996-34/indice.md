@@ -2,10 +2,10 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1º — Aplicação do Acordo-quadro](artigo-0001.md)
+[Artigo 1o — Aplicação do Acordo-quadro](artigo-0001-o.md)
 
-[Artigo 2º — Disposições finais](artigo-0002.md)
+[Artigo 2o — Disposições finais](artigo-0002-o.md)
 
-[Artigo 3º](artigo-0003.md)
+[Artigo 3o](artigo-0003-o.md)
 
 [ANEXO — ACORDO-QUADRO SOBRE A LICENÇA PARENTAL](anexo/anexo.md)
