@@ -150,7 +150,7 @@
 
 [Artigo 51.º — Proibição de comercialização](artigo-0051.md)
 
-[Artigo 52.º — Embalagens miniatura](artigo-0052.md)
+[Artigo 52.º — Promoção de vendas](artigo-0052.md)
 
 ### Capítulo II — Preço de venda ao público
 
@@ -174,7 +174,9 @@
 
 ## Título VI — Infracções fiscais aduaneiras
 
-[Artigo 61.º — Contra-ordenações fiscais aduaneiras](artigo-0061.md)
+[Artigo 61.º — Contrabando qualificado](artigo-0061.md)
+
+[Artigo 61.º-A — Contra-ordenações fiscais aduaneiras](artigo-0061-a.md)
 
 ## Título VII — Disposições finais e transitórias
 

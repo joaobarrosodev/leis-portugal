@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-09-25 | Decreto-Lei n.º 325/93 |
 | 1993-11-30 | Declaração de Rectificação n.º 233/93 |
 | 1994-03-08 | Decreto-Lei n.º 75/94 |
+| 1994-08-28 | Decreto-Lei n.º 221/94 |
