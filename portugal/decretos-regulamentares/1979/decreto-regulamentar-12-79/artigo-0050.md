@@ -4,7 +4,7 @@
 
 a) Técnicos de 2.ª classe mediante provas de selecção de entre licenciados com curso superior adequado ao exercício das funções inerentes às especialidades previstas no mapa III anexo ao presente decreto;
 
-b) Técnicos de 1.ª classe, de entre os de 1.ª classe com, pelo menos, três anos de serviço na categoria e média de classificação de serviço não inferior a 14 ou a Bom no último triénio;
+b) Técnicos de 1.ª classe, de entre os de 2.ª classe com, pelo menos, três anos de serviço na categoria e média de classificação de serviço não inferior a 14 ou a Bom no último triénio;
 
 c) Técnicos principais, mediante provas de selecção de entre os de 1.ª classe com, pelo menos, três anos de serviço na categoria, sendo as nomeações efectuadas segundo graduação estabelecida com base no disposto nos n.os 1 a 3 do artigo 70.º;
 

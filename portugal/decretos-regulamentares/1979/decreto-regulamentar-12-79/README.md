@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-04-16 | Decreto Regulamentar n.º 12/79 |
+| 1980-08-20 | Decreto-Lei n.º 500/79 e mais 2 atos |

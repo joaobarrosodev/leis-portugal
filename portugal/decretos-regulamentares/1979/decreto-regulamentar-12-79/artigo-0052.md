@@ -30,4 +30,4 @@ m) Operadores de offset de 2.ª classe, mediante concurso de provas práticas de
 
 n) Operadores de offset de 1.ª classe, de entre os de 2.ª classe com, pelo menos, três anos de serviço na categoria e média de classificação de serviço não inferior a 12 ou a Suficiente no último triénio;
 
-o) Chefes de oficinas de impressão, mediante concurso de provas práticas de entre operadores de offset de 1.ª classe com, pelo menos, três anos de serviço na categoria, sendo a graduação, para efeitos de promoção, estabelecida com base no disposto nos n.os 1 a 3 do artigo 70.º
+o) Chefe de oficinas de impressão, mediante concurso de provas práticas de entre operadores de offset de 1.ª classe com, pelo menos, três anos de serviço na categoria, sendo a graduação, para efeitos de promoção, estabelecida com base no disposto nos n.os 1 a 3 do artigo 70.º

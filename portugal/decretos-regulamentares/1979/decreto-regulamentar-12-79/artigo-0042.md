@@ -8,7 +8,7 @@ b) Técnicos de contencioso tributário de 1.ª classe, de entre os de 2.ª clas
 
 c) Peritos de contencioso tributário de 2.ª classe, mediante provas de selecção de entre técnicos de contencioso tributário de 1.ª classe com, pelo menos, dois anos de serviço na categoria, sendo as nomeações efectuadas segundo a graduação estabelecida com base nos n.os 1 a 3 do artigo 70.º;
 
-d) Peritos de contencioso tributário de 1.ª classe, de entre os de 2.ª classe com, pelo menos, três anos de serviço na categoria e aprovação no curso v indicado no mapa II anexo ao presente decreto, sendo as nomeações efectuadas segundo a graduação estabelecida nos termos dos n.os 1 a 3 do artigo 70.º.
+d) Peritos de contencioso tributário de 1.ª classe, de entre os de 2.ª classe com, pelo menos, três anos de serviço na categoria e aprovação no curso VI indicado no mapa II anexo ao presente decreto, sendo as nomeações efectuadas segundo a graduação estabelecida nos termos dos n.os 1 a 3 do artigo 70.º.
 
 2 - Os prazos previstos nas alíneas b) e d) do número anterior serão reduzidos de um ano desde que, reunindo as restantes condições, os funcionários tenham obtido nota não inferior a 14, respectivamente, no curso de promoção para a categoria de técnico de contencioso tributário de 2.ª classe e no curso de promoção para a categoria de perito de contencioso tributário de 2.ª classe e possuam classificação de serviço não inferior a 14 ou a Bom no último ano.
 

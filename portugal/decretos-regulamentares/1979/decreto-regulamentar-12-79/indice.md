@@ -186,7 +186,7 @@
 
 [Artigo 62.º — (Chefia dos serviços das direcções distritais de finanças)](artigo-0062.md)
 
-[Artigo 63.º — (Nomeação do pessoal dirigente dos serviços locais)](artigo-0063.md)
+[Artigo 63.º — Nomeação do pessoal dirigente dos serviços locais](artigo-0063.md)
 
 #### SECÇÃO IV — Provas de selecção
 
@@ -272,7 +272,7 @@
 
 [Artigo 95.º — (Serviço externo)](artigo-0095.md)
 
-#### SECÇÃO III — Das substituições
+#### SECÇÃO VI — Das substituições
 
 [Artigo 96.º — (Substituições do pessoal dirigente)](artigo-0096.md)
 
@@ -306,7 +306,7 @@
 
 [Artigo 108.º — (Aspirantes de finanças)](artigo-0108.md)
 
-[Artigo 109.º — (Secretários de finanças de 3.ª classe)](artigo-0109.md)
+[Artigo 109.º — Secretários de finanças de 3.ª classe](artigo-0109.md)
 
 [Artigo 110.º — (Secretário de finanças de 2.ª classe)](artigo-0110.md)
 

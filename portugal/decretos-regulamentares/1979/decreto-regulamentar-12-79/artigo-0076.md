@@ -8,7 +8,7 @@ b) Propor ao Ministro das Finanças e do Plano as medidas de carácter legislati
 
 c) Definir, ouvido o parecer do Conselho de Administração Fiscal, as políticas a que deverá subordinar-se a gestão dos serviços da Direcção-Geral e promover as medidas necessárias ao seu bom funcionamento;
 
-d) Submeter à apreciação do Conselho de Administração Fiscal os programas de actividades elaborados em conformidade com as políticas definidas e orientar, coordenar e controlar a actuação dos serviços da administração tributária, determinando as medidas que se imponham ao cabal desempenho das missões dos referidos serviços;
+d) Submeter à apreciação do Conselho de Administração Fiscal os programas de actividades elaborados em conformidade com as políticas definidas e orientar, coordenar e controlar a actuação dos serviços da Administração Tributária, determinando as medidas que se imponham ao cabal desempenho das missões dos referidos serviços;
 
 e) Representar a Direcção-Geral nas relações externas;
 

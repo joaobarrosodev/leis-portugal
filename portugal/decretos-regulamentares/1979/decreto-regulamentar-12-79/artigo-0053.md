@@ -16,4 +16,4 @@ f) Correspondentes de informática principais, mediante provas de selecção de 
 
 2 - Durante os primeiros seis meses após a nomeação, os funcionários nomeados para as categorias mencionadas nas alíneas a), d) e e) do número anterior consideram-se na situação de estagiários, sendo exonerados ou regressando aos lugares de origem, conforme os casos desde que não revelem aptidões para o exercício dos respectivos lugares.
 
-3 - Os liquidadores tributários que forem nomeados correspondentes de informática principais, nos termos da alínea e) do número anterior, exercerão o lugar em comissão de serviço sendo-lhes contado o tempo de serviço prestado no mesmo para efeitos de prestação de provas a que possam concorrer os liquidadores tributários de 1.ª classe.
+3 - Os liquidadores tributários que forem nomeados correspondentes de informática principais, nos termos da alínea f) do n.º 1, exercerão o lugar em comissão de serviço sendo-lhes contado o tempo de serviço prestado no mesmo para efeitos de prestação de provas a que possam concorrer os liquidadores tributários de 1.ª classe.

@@ -1,6 +1,6 @@
 ###### Artigo 13.º — (Núcleo de Informática; atribuições)
 
-O núcleo de informática é um serviço de apoio instrumental, cuja acção se enquadra no domínio do tratamento automático de informações, ao qual incumbe:
+O Núcleo de Informática é um serviço de apoio instrumental, cuja acção se enquadra no domínio do tratamento automático de informações, ao qual incumbe:
 
 a) Cooperar com os serviços do Instituto de Informática e outros serviços congéneres nas fases de levantamento e estudo prévio, bem como na implantação de novas aplicações informáticas;
 

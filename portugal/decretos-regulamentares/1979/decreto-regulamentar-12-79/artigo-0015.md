@@ -10,7 +10,7 @@ c) Registar e microfilmar a correspondência e outra documentação dirigida à 
 
 d) Prestar apoio administrativo ao Conselho de Administração Fiscal e aos subdirectores-gerais.
 
-2 - O pessoal de apoio ao director-geral é orientado por um secretário coadjuvado por funcionários pertencentes ao quadro técnico da administração fiscal ou ao quadro do pessoal administrativo.
+2 - O pessoal de apoio ao director-geral é orientado por um secretário coadjuvado por funcionários pertencentes ao quadro técnico de administração fiscal ou ao quadro do pessoal administrativo.
 
 3 - O secretário do director-geral é escolhido por este de entre os funcionários da Direcção-Geral e exercerá o cargo em comissão de serviço, mantendo o direito ao lugar de origem e às respectivas regalias.
 
