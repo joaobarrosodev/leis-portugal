@@ -6,4 +6,6 @@
 
 3 - Obtido o grau a que se refere o número anterior, o contrato passará ao regime de prorrogação previsto no artigo 26.º do Estatuto da Carreira Docente Universitária, sendo o interessado provido, nos termos da legislação vigente, como assistente da instituição ou estabelecimento em que for ministrado o ensino da respectiva disciplina, ainda que supranumerário, e, neste caso, em lugar a extinguir com a cessação do contrato de docente.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 246/89 - Diário da República n.º 179/1989, Série I de 1989-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1989-618876), em vigor a partir de 1989-08-10
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 294/85 - Diário da República n.º 168/1985, Série I de 1985-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262), em vigor a partir de 1985-07-29
