@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades dos Pernes, Taipinhas e Taberneiras», sitos na freguesia de Amieira, concelho de Portel, com uma área de 1452,7050 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade dos Pernes», «Taipinhas» e «Teberneiras», sitos na freguesia de Amieira, concelho de Portel, com uma área de 1222,50 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1165/91](https://diariodarepublica.pt/dr/detalhe/portaria/1165-1991-316765), publicado em 1991-11-13.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à SECIFAM - Sociedade de Exploração Cinegética Família Murteira, Lda., com o número de pessoa colectiva 971390681 e sede na Rua de D. Manuel da Conceição Santos, 15, Évora, a zona de caça turística da Herdade de Pernes e anexas (processo n.º 771 da Direcção-Geral das Florestas).
 
@@ -28,4 +30,4 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b02/00870087.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/11/261b00/58125812.pdf)
