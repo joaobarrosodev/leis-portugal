@@ -22,4 +22,6 @@ Tabela anexa
 
 Taxas a pagar pela designação dos delegados técnicos tauromáquicos
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/10/244b00/63906390.pdf)
+[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2003/04/079b00/21992199.pdf)
+
+> Alterado pelo/a [Portaria n.º 289/2003](https://diariodarepublica.pt/dr/detalhe/portaria/289-2003-232879), publicado em 2003-04-03.
