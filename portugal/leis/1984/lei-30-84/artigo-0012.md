@@ -1,4 +1,4 @@
-###### Artigo 11.º — (Deveres)
+###### Artigo 12.º — (Deveres)
 
 1 - Constituem especiais deveres dos membros do Conselho de Fiscalização:
 
@@ -9,3 +9,5 @@ b) Contribuir, pelo seu zelo, a sua dedicação e o seu exemplo, para a boa apli
 c) Guardar o sigilo previsto no artigo 28.º
 
 2 - O dever de sigilo referido no número anterior mantém-se após a cessação dos respectivos mandatos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652)

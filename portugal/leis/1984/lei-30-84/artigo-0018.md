@@ -4,30 +4,32 @@
 
 2 - O Conselho Superior de Informações é presidido pelo Primeiro-Ministro e tem a seguinte composição:
 
-a) Os vice-primeiros-ministros, se os houver;
+a) Os Vice-Primeiros-Ministros, se os houver;
 
-b) Os ministros de Estado e da Presidência, se os houver;
+b) Os Ministros de Estado e da Presidência, se os houver, e o membro do Governo que seja titular da delegação de competências referida no n.º 2 do artigo 15.º;
 
-c) Os Ministros da Defesa Nacional, da Administração Interna, da Justiça, dos Negócios Estrangeiros, das Finanças e os Ministros da República para as Regiões Autónomas dos Açores e da Madeira;
+c) Os Ministros da Defesa Nacional, da Administração Interna, da Justiça, dos Negócios Estrangeiros e das Finanças;
 
 d) Os Presidentes dos Governos Regionais dos Açores e da Madeira;
 
 e) O Chefe do Estado-Maior-General das Forças Armadas;
 
-f) O director do Serviço de Informações Estratégicas de Defesa e Militares;
+f) O Secretário-Geral do Sistema de Informações da República;
 
-g) O director do Serviço de Informações de Segurança;
+g) Dois deputados designados pela Assembleia da República por maioria de dois terços dos deputados presentes, desde que superior à maioria absoluta dos deputados em efectividade de funções.
 
-h) O secretário-geral da Comissão Técnica;
+3 - Além das entidades previstas no número anterior, o Primeiro-Ministro pode determinar a presença de outras entidades sempre que o considerar relevante face à natureza dos assuntos a tratar.
 
-3 - O Conselho Superior de Informações funciona na Presidência do Conselho de Ministros e reúne mediante convocação do Primeiro-Ministro.
+4 - O Conselho Superior de Informações funciona na Presidência do Conselho de Ministros e reúne mediante convocação do Primeiro-Ministro.
 
-4 - Compete ao Conselho Superior de Informações:
+5 - Compete ao Conselho Superior de Informações:
 
 a) Aconselhar e coadjuvar o Primeiro-Ministro na coordenação dos serviços de informações;
 
 b) Pronunciar-se sobre todos os assuntos que lhe forem submetidos em matéria de informações pelo Primeiro-Ministro ou, com autorização deste, por qualquer dos seus membros;
 
 c) Propor a orientação das actividades a desenvolver pelos serviços de informações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 2004-11-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26

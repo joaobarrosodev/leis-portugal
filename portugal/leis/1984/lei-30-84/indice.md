@@ -4,7 +4,7 @@
 
 ### Capítulo I — Princípios gerais
 
-[Artigo 1.º — (Objectivo)](artigo-0001.md)
+[Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — (Finalidades)](artigo-0002.md)
 
@@ -16,25 +16,27 @@
 
 [Artigo 6.º — (Exclusividade)](artigo-0006.md)
 
+[Artigo 7.º — (Orgânica)](artigo-0007.md)
+
 ### Capítulo II — Fiscalização
 
-[Artigo 7.º — (Conselho de Fiscalização)](artigo-0008.md)
+[Artigo 8.º — Conselho de Fiscalização do Sistema de Informações da República Portuguesa](artigo-0008.md)
 
-[Artigo 8.º — Competência](artigo-0009.md)
+[Artigo 9.º — Competência](artigo-0009.md)
 
-[Artigo 9.º — (Posse e renúncia)](artigo-0010.md)
+[Artigo 10.º — (Posse e renúncia)](artigo-0010.md)
 
-[Artigo 10.º — (Imunidades)](artigo-0011.md)
+[Artigo 11.º — (Imunidades)](artigo-0011.md)
 
-[Artigo 11.º — (Deveres)](artigo-0012.md)
+[Artigo 12.º — (Deveres)](artigo-0012.md)
 
-[Artigo 12.º — (Direitos e regalias)](artigo-0013.md)
+[Artigo 13.º — (Direitos e regalias)](artigo-0013.md)
 
 ### Capítulo III — Orgânica do sistema
 
-#### Secção I — Estrutura, natureza e dependência
+#### Secção I — Natureza e dependência
 
-[Artigo 13.º — (Orgânica)](artigo-0007.md)
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 2004-11-11
 
 [Artigo 14.º — (Natureza)](artigo-0014.md)
 
@@ -50,13 +52,13 @@
 
 [Artigo 18.º — (Conselho Superior de Informações)](artigo-0018.md)
 
-[Artigo 19.º — Serviço de Informações Estratégicas de Defesa e Militares](artigo-0019.md)
+[Artigo 19.º — Secretário-Geral do Sistema de Informações da República Portuguesa](artigo-0019.md)
 
-[Artigo 20.º — Serviço de Informações de Segurança](artigo-0020.md)
+[Artigo 20.º — Serviço de Informações Estratégicas de Defesa](artigo-0020.md)
 
-[Artigo 21.º — Comissão Técnica](artigo-0021.md)
+[Artigo 21.º — Serviço de Informações de Segurança](artigo-0021.md)
 
-[Artigo 22.º — Secretário-geral da Comissão Técnica](artigo-0022.md)
+[Artigo 22.º — Directores dos serviços de informações](artigo-0022.md)
 
 ### Capítulo IV — Uso da informática
 
@@ -66,7 +68,7 @@
 
 [Artigo 25.º — (Acesso de funcionários e agentes)](artigo-0025.md)
 
-[Artigo 26.º — (Fiscalização dos dados)](artigo-0026.md)
+[Artigo 26.º — Comissão de Fiscalização de Dados do Sistema de Informações da República Portuguesa](artigo-0026.md)
 
 [Artigo 27.º — (Cancelamento e rectificação de dados)](artigo-0027.md)
 
@@ -80,12 +82,18 @@
 
 [Artigo 31.º — (Incapacidades)](artigo-0031.md)
 
-### Capítulo VI — Disposições finais e transitórias
-
-> Revogado pelo/a Artigo 1.º do/a [Lei n.º 4/95 - Diário da República n.º 44/1995, Série I-A de 1995-02-21](https://diariodarepublica.pt/dr/detalhe/lei/4-1995-187112), em vigor a partir de 1995-02-26
-
 [Artigo 32.º — Segredo de Estado](artigo-0032.md)
 
 [Artigo 33.º — Prestação de depoimento ou de declarações](artigo-0033.md)
+
+### Capítulo VI — Disposições finais
+
+> Aditado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652), em vigor a partir de 2004-11-11
+
+[Artigo 34.º — Informações militares](artigo-0034.md)
+
+[Artigo 35.º — Estruturas comuns](artigo-0035.md)
+
+[Artigo 36.º — Relações do Conselho de Fiscalização com a Assembleia da República](artigo-0036.md)
 
 [Assinatura](assinatura.md)
