@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-12-07 | Decreto-Lei n.º 44785 |
+| 1963-02-18 | leis-portugal (ato por identificar) |
