@@ -20,7 +20,7 @@ Composição: 3 juízos.
 
 Áreas de jurisdição:
 
-a) Comarcas de Almada, Barreiro, Cascais, Lisboa, Loures, Seixal, Sintra e Vila Franca de Xira;
+a) Comarcas de Almada, Barreiro, Cascais, Lisboa, Loures, Oeiras, Seixal, Sintra e Vila Franca de Xira;
 
 b) Comarcas do distrito judicial de Lisboa, exceptuadas as pertencentes aos círculos judiciais do Funchal e de Ponta Delgada (n.º 6 do artigo 63.º da Lei n.º 82/77, de 6 de Dezembro).
 
@@ -1903,5 +1903,7 @@ Quadro de juízes: 1 por juízo.
 Vouzela:
 
 Quadro de juízes: 1.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 247/1978, Série I de 1978-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-327833), em vigor a partir de 1978-10-26
 
 > Retificado pelo/a [Declaração - Diário da República n.º 229/1978, Série I de 1978-10-04](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-329039), em vigor a partir de 1978-10-04
