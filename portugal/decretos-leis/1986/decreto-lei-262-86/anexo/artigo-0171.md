@@ -1,5 +1,9 @@
-###### Artigo 171.º — (Menções em actos externos)
+###### Artigo 171.º — Menções em actos externos
 
 1 - Sem prejuízo de outras menções exigidas por leis especiais, em todos os contratos, correspondência, publicações, anúncios e de um modo geral em toda a sua actividade externa, as sociedades devem indicar claramente, além da firma, o tipo, a sede, a conservatória do registo comercial onde se encontrem matriculadas, o seu número de matrícula nessa conservatória e, sendo caso disso, a menção de que a sociedade se encontra em liquidação.
 
 2 - As sociedades por quotas, anónimas e em comandita por acções devem ainda indicar o capital social e, bem assim, o montante do capital realizado, se for diverso.
+
+3 - O disposto no n.º 1 é aplicável às sucursais de sociedades com sede no estrangeiro, devendo estas, para além dos elementos aí referidos, indicar ainda a conservatória do registo comercial onde se encontram matriculadas e o respectivo número de matrícula nessa conservatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 225/92 - Diário da República n.º 243/1992, Série I-A de 1992-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1992-221357), em vigor a partir de 1992-10-26

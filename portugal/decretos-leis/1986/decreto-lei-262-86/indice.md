@@ -172,7 +172,7 @@
 
 [Artigo 65.º — (Dever de relatar a gestão e apresentar contas)](anexo/artigo-0065.md)
 
-[Artigo 66.º — Relatório da gestão](anexo/artigo-0066.md)
+[Artigo 66.º — Relatório de gestão](anexo/artigo-0066.md)
 
 [Artigo 67.º — (Falta de apresentação das contas e de deliberação sobre elas)](anexo/artigo-0067.md)
 
@@ -404,7 +404,7 @@
 
 [Artigo 170.º — (Eficácia de actos para com a sociedade)](anexo/artigo-0170.md)
 
-[Artigo 171.º — (Menções em actos externos)](anexo/artigo-0171.md)
+[Artigo 171.º — Menções em actos externos](anexo/artigo-0171.md)
 
 ### Capítulo XV — Fiscalização pelo Ministério Público
 
