@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-06-29 | Regulamento (CEE) nº 1911/91 do Conselho, de 26 de Junho de 1991 |
+| 2001-01-01 | leis-portugal (ato por identificar) |
