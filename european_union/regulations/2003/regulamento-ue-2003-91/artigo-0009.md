@@ -1,0 +1,3 @@
+###### Artigo 9.º — Relatório
+
+Após três anos de recolha de dados, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a experiência adquirida no trabalho realizado ao abrigo do presente regulamento, eventualmente acompanhado das propostas adequadas. Esse relatório deve incluir os resultados da avaliação de qualidade mencionada no artigo 8.o, avaliar o impacto que tem sobre a qualidade das estatísticas relativas ao transporte ferroviário a aplicação ao presente regulamento das disposições em matéria de confidencialidade das estatísticas previstas no Regulamento (CE) n.o 322/97 e avaliar igualmente as vantagens da existência de estatísticas neste domínio, os custos inerentes à sua produção e o ónus que representam para as empresas.

@@ -1,0 +1,45 @@
+**Regulamento (CE) n.° 91/2003 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativo às estatísticas dos transportes ferroviários** *Jornal Oficial nº L 014 de 21/01/2003 p. 0001 - 0015*
+
+Regulamento (CE) n.o 91/2003 do Parlamento Europeu e do Conselho
+
+de 16 de Dezembro de 2002
+
+relativo às estatísticas dos transportes ferroviários
+
+O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 285.o,
+
+Tendo em conta a proposta da Comissão(1),
+
+Tendo em conta o parecer do Comité Económico e Social(2),
+
+Após consulta ao Comité das Regiões,
+
+Deliberando nos termos do artigo 251.o do Tratado(3),
+
+Considerando o seguinte:
+
+(1) Os caminhos-de-ferro constituem uma parte importante das redes de transporte comunitárias.
+
+(2) A Comissão necessita de estatísticas sobre transportes ferroviários de mercadorias e de passageiros para acompanhar e desenvolver a política comum de transportes, bem como a componente dos transportes das políticas regionais e das redes transeuropeias.
+
+(3) A Comissão necessita de estatísticas sobre segurança ferroviária para poder preparar e acompanhar as acções comunitárias no domínio da segurança dos transportes.
+
+(4) As estatísticas comunitárias sobre transportes ferroviários são também necessárias para cumprir as medidas de acompanhamento previstas no artigo 10.oB da Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários(4).
+
+(5) As estatísticas comunitárias sobre todos os modos de transporte devem ser recolhidas de acordo com conceitos e padrões comuns, no intuito de atingir a máxima comparabilidade entre modos de transporte.
+
+(6) A reestruturação do sector ferroviário nos termos da Directiva 91/440/CEE, bem como as alterações do tipo de informação requerida pela Comissão e por outros utilizadores de estatísticas comunitárias sobre transportes ferroviários, tornam obsoletas as disposições da Directiva 80/1177/CEE, de 4 de Dezembro de 1980, relativa ao registo estatístico dos transportes ferroviários de mercadorias no âmbito de uma estatística regional(5), no que respeita à recolha de estatísticas por determinadas administrações das principais redes de caminhos-de-ferro.
+
+(7) A coexistência de empresas ferroviárias públicas e privadas em actividade num mercado comercial de transportes ferroviários exige uma definição explícita da informação estatística que deverá ser fornecida por todas as empresas ferroviárias e difundida pelo Eurostat.
+
+(8) De acordo com o princípio da subsidiariedade previsto no artigo 5.o do Tratado, a criação de normas estatísticas comuns que permitam obter dados harmonizados é uma acção que só poderá ser realizada com eficácia a nível comunitário. Essas normas serão aplicadas em cada Estado-Membro sob o controlo dos organismos e instituições responsáveis pela elaboração de estatísticas oficiais.
+
+(9) O Regulamento (CE) n.o 322/97 do Conselho, de 17 de Fevereiro de 1997, relativo às estatísticas comunitárias(6), proporciona um quadro de referência para as disposições do presente regulamento.
+
+(10) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(7).
+
+(11) O Comité do Programa Estatístico, criado pela Decisão 89/382/CEE, Euratom, de 19 de Junho de 1989, que cria o Comité do Programa Estatístico das Comunidades Europeias(8), foi consultado pela Comissão nos termos do artigo 3.o da referida decisão,
+
+ADOPTARAM O PRESENTE REGULAMENTO:
