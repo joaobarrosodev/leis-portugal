@@ -14,7 +14,9 @@
 
 a) Na primeira volta cada militar só vota para os lugares correspondentes ao seu posto ou grupo de postos, ou de especialidades, em conformidade com a composição de cada conselho definida no n.º 4;
 
-b) Para a segunda volta apenas são elegíveis os militares mais votados na primeira volta, incluídos no quádruplo do número de lugares a preencher; os oficiais votam para todos os lugares destinados a oficiais e os sargentos votam para todos os lugares destinados a sargentos.
+b) Para a segunda volta apenas são elegíveis os militares mais votados na primeira volta, incluídos no quádruplo do número de lugares a preencher, considerando, porém, sempre que aplicável, os casos particulares referidos nos n.os 27, § único, e 29; os oficiais votam para todos os lugares destinados a oficiais e os sargentos votam para todos os lugares destinados a sargentos.
+
+> Alterado pelo/a [Portaria n.º 159/79](https://diariodarepublica.pt/dr/detalhe/portaria/159-1979-382584), publicado em 1979-04-11.
 
 19 - Compete às direcções ou chefias das armas e serviços a organização das respectivas eleições, para o que nomearão comissões.
 
