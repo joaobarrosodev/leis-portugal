@@ -1,3 +1,5 @@
 ###### Artigo 12.º — Destino das coimas
 
-O produto das coimas tem o destino estabelecido no artigo 4.º do Decreto-Lei n.º 491/85, de 26 de Novembro, na redacção dada pelo Decreto-Lei n.º 255/89, de 10 de Agosto.
+(Revogado.)
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 113/99](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), publicado em 1999-08-03.
