@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 28-A/96
+
+Regulamenta a Lei n.º 7/96, de 29 de Fevereiro, sobre o órgão de soberania Presidente da República
+
+- Identificador: `pt:dre:314395:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-114857725)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1996/decreto-lei-28-a-96.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1996-04-04 | Decreto-Lei n.º 28-A/96 |
