@@ -1,0 +1,3 @@
+### ERITREIA
+
+Todos os tipos

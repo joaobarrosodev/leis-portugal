@@ -1,0 +1,3 @@
+### CAZAQUISTÃO
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### BELIZE:
+
+Todos os tipos

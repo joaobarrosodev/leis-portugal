@@ -1,0 +1,3 @@
+### GANA
+
+Todos os tipos

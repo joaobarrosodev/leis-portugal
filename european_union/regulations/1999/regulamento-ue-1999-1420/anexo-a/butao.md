@@ -1,0 +1,3 @@
+### BUTÃO:
+
+Todos os tipos

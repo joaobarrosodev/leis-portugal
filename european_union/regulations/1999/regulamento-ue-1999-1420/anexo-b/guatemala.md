@@ -1,0 +1,3 @@
+### GUATEMALA
+
+Todos os tipos

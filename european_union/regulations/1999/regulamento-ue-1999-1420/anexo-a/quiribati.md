@@ -1,0 +1,3 @@
+### QUIRIBATI
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### BARBADOS:
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### BOLÍVIA:
+
+Todos os tipos

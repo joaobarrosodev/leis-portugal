@@ -1,0 +1,3 @@
+### ARUBA:
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### LÍBIA
+
+Todos os tipos

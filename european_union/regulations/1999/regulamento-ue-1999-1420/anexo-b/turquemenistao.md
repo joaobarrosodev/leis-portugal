@@ -1,0 +1,3 @@
+### TURQUEMENISTÃO
+
+Todos os tipos

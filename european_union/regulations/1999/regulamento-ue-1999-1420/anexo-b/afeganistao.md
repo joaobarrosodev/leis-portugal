@@ -1,0 +1,3 @@
+### AFEGANISTÃO
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### BOTSUANA:
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### SENEGAL
+
+Todos os tipos

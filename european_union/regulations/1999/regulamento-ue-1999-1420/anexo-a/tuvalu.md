@@ -1,0 +1,3 @@
+### TUVALU
+
+Todos os tipos

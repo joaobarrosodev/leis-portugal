@@ -1,0 +1,3 @@
+### BAAMAS:
+
+Todos os tipos

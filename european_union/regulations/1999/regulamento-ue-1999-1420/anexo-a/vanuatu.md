@@ -1,0 +1,3 @@
+### VANUATU
+
+Todos os tipos

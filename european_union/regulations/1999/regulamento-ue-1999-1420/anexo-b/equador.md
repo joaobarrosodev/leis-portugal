@@ -1,0 +1,3 @@
+### EQUADOR
+
+Todos os tipos

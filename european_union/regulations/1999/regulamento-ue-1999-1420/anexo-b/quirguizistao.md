@@ -1,0 +1,3 @@
+### QUIRGUIZISTÃO
+
+Todos os tipos

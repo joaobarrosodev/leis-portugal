@@ -1,0 +1,3 @@
+### BARÉM
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### HAITI
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### PANAMÁ
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### ANDORRA:
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### AZERBAIJÃO
+
+Todos os tipos

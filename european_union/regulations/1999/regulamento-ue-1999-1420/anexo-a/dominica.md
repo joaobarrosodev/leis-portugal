@@ -1,0 +1,3 @@
+### DOMÍNICA:
+
+Todos os tipos

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-01 | Regulamento (CE) n° 1420/1999 do Conselho, de 29 de Abril de 1999 |
+| 2005-02-11 | M1 e mais 6 atos |

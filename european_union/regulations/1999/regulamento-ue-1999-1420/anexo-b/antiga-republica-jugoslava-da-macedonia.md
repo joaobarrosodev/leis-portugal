@@ -1,0 +1,3 @@
+### ANTIGA REPÚBLICA JUGOSLAVA DA MACEDÓNIA
+
+Todos os tipos

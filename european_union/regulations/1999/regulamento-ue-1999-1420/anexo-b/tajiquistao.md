@@ -1,0 +1,3 @@
+### TAJIQUISTÃO
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### LESOTO
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### USBEQUISTÃO
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### SUAZILÂNDIA
+
+Todos os tipos

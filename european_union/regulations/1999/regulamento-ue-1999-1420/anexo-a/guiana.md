@@ -1,0 +1,3 @@
+### GUIANA
+
+Todos os tipos

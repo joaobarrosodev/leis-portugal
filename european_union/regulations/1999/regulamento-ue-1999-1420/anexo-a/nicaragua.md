@@ -1,0 +1,3 @@
+### NICARÁGUA
+
+Todos os tipos

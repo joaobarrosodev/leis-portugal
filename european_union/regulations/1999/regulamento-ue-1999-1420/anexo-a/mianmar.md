@@ -1,0 +1,3 @@
+### MIANMAR
+
+Todos os tipos

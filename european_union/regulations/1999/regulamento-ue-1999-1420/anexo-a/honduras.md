@@ -1,0 +1,3 @@
+### HONDURAS
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### CATAR
+
+Todos os tipos

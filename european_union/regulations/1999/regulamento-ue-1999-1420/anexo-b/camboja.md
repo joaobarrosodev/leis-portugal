@@ -1,0 +1,3 @@
+### CAMBOJA
+
+Todos os tipos

@@ -1,0 +1,3 @@
+### MONGÓLIA
+
+Todos os tipos

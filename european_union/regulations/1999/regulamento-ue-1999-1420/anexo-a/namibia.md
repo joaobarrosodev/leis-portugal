@@ -1,0 +1,3 @@
+### NAMÍBIA
+
+Todos os tipos
