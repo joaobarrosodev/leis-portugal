@@ -1,0 +1,3 @@
+###### Artigo 5.º — Condições relativas aos acordos celebrados no âmbito da Organização Mundial do Comércio
+
+Para efeitos da adjudicação de contratos públicos pelas entidades adjudicantes, os Estados-Membros aplicam, nas suas relações, condições tão favoráveis quanto as que concederem aos operadores económicos de países terceiros em aplicação do Acordo sobre Contratos Públicos, celebrado no âmbito das negociações multilaterais do Uruguay Round (a seguir designado por «acordo»). Para o efeito, os Estados-Membros consultar-se-ão sobre as medidas a tomar em aplicação do acordo, no âmbito do Comité Consultivo para os Contratos Públicos a que se refere o artigo 77.º

@@ -1,0 +1,29 @@
+###### Artigo 33.º — Sistemas de aquisição dinâmicos
+
+1. Os Estados-Membros podem prever a possibilidade de as entidades adjudicantes recorrerem a sistemas de aquisição dinâmicos.
+
+2. Para realizar um sistema de aquisição dinâmico, as entidades adjudicantes devem seguir as regras do concurso público em todas as suas fases, até à adjudicação dos contratos a atribuir no âmbito desse sistema. Todos os proponentes que satisfaçam os critérios de selecção e tenham apresentado uma proposta indicativa conforme com o caderno de encargos e com os eventuais documentos complementares serão admitidos no sistema; as propostas indicativas podem ser melhoradas a qualquer momento, desde que se mantenham em conformidade com o caderno de encargos. Para a realização do sistema e para a adjudicação dos contratos no âmbito do mesmo, as entidades adjudicantes utilizarão exclusivamente meios electrónicos conformes com os n.^os^ 2 a 5 do artigo 42.º
+
+3. Para efeitos de implementação do sistema de aquisição dinâmico, as entidades adjudicantes:
+
+a) Publicarão um anúncio de concurso, especificando que se trata de um sistema de aquisição dinâmico;
+
+b) Especificarão no caderno de encargos, nomeadamente, a natureza das compras previstas no âmbito deste sistema, bem como todas as informações necessárias sobre o sistema de aquisição, o equipamento electrónico utilizado e as modalidades e especificações técnicas de conexão;
+
+c) Facultarão, a partir da data de publicação do anúncio e até à caducidade do sistema, acesso livre, directo e completo, por meios electrónicos, ao caderno de encargos e a todos os documentos complementares e indicarão no anúncio o endereço na Internet em que a documentação está disponível.
+
+4. As entidades adjudicantes devem conceder aos operadores económicos, ao longo de toda a duração do sistema de aquisição dinâmico, a possibilidade de apresentarem uma proposta indicativa a fim de serem admitidos no sistema nas condições previstas no n.º 2. As entidades adjudicantes concluirão a avaliação no prazo máximo de 15 dias a contar da data da apresentação da proposta indicativa. Contudo, podem prorrogar o período de avaliação se, entretanto, não tiver sido aberto concurso.
+
+As entidades adjudicantes informarão o mais rapidamente possível os proponentes visados no primeiro parágrafo da sua admissão no sistema de aquisição dinâmico ou da rejeição da sua proposta indicativa.
+
+5. Cada contrato específico deve ser sujeito a concorrência. Antes de procederem à abertura do concurso, as entidades adjudicantes publicarão um anúncio de concurso simplificado, convidando todos os operadores económicos interessados a apresentar uma proposta indicativa, em conformidade com o n.º 4, num prazo nunca inferior a 15 dias a contar da data de envio do anúncio de concurso simplificado. As entidades adjudicantes não procederão à colocação em concorrência sem antes terem concluído a avaliação de todas as propostas indicativas introduzidas dentro daquele prazo.
+
+6. As entidades adjudicantes convidarão todos os proponentes admitidos no sistema a apresentar uma proposta para cada contrato específico a adjudicar no âmbito do sistema. Para o efeito, fixarão um prazo suficiente para a apresentação das propostas.
+
+As entidades adjudicantes adjudicarão o contrato ao proponente que tiver apresentado a melhor proposta com base nos critérios de adjudicação previstos no anúncio de concurso utilizado para a realização do sistema de aquisição dinâmico. Estes critérios podem, se for caso disso, ser pormenorizados no convite referido no primeiro parágrafo.
+
+7. A duração de um sistema de aquisição dinâmico não pode ser superior a quatro anos, salvo em casos excepcionais devidamente justificados.
+
+As entidades adjudicantes não podem recorrer a estes sistemas de modo a impedir, restringir ou falsear a concorrência.
+
+Não podem ser cobradas despesas de processo aos operadores económicos interessados ou às partes no sistema.

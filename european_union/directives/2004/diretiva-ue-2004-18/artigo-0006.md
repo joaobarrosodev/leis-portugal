@@ -1,0 +1,3 @@
+###### Artigo 6.º — Confidencialidade
+
+Sem prejuízo do disposto na presente directiva, nomedamente no que se refere às obrigações relativas à publicidade de contratos adjudicados e à informação dos candidatos e dos proponentes previstas no n.º 4 do artigo 35.º e no artigo 41.º, e nos termos do direito nacional a que está sujeita a entidade adjudicante, esta nâo deve divulgar as informações que lhe tenham sido comunicadas pelos operadors económicos que estes tiverem indicado serem confidenciais. Estas informações incluem, nomeadamente, os segredos técnicos ou comerciais e os aspectos confidenciais das propostas.

@@ -1,0 +1,3 @@
+###### Artigo 49.º — Normas de garantia de qualidade
+
+Caso exijam a apresentação de certificados emitidos por organismos independentes que atestem que o operador económico satisfaz determinadas normas de garantia de qualidade, as entidades adjudicantes devem remeter para sistemas de garantia de qualidade baseados em séries de normas europeias pertinentes e certificados por organismos que estejam em conformidade com as séries de normas europeias em matéria de certificação. As entidades adjudicantes reconhecerão os certificados equivalentes de organismos reconhecidos estabelecidos noutros Estados-Membros e aceitarão ainda outras provas de medidas equivalentes de garantia da qualidade apresentadas pelos operadores económicos.
