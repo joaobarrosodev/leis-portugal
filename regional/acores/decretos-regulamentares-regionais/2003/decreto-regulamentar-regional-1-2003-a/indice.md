@@ -173,3 +173,5 @@
 [Artigo 68.º — Actualizações](artigo-0068.md)
 
 [Artigo 69.º — Entrada em vigor](artigo-0069.md)
+
+[Assinatura](assinatura.md)

@@ -1,5 +1,7 @@
 ###### Artigo 36.º — Indeferimento liminar
 
-1 - O serviço instrutor proporá o indeferimento liminar do processo sempre que da verificação referida no artigo 19.º resulte a ininteligibilidade do pedido ou a violação de algum dos requisitos de elegibilidade das pessoas ou das habitações para efeitos de acesso aos apoios ora regulamentados.
+1 - O serviço instrutor proporá o indeferimento liminar do processo sempre que da reverificação formal e da verificação material resulte a ininteligibilidade do pedido ou a violação de algum dos requisitos de elegibilidade das pessoas ou das habitações para efeitos do acesso aos apoios ora regulamentados.
 
 2 - O indeferimento será notificado ao candidato no prazo de oito dias contado da data da prática do acto de audiência prévia ou do termo do prazo para a sua prática.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 7/2004/A - Diário da República n.º 73/2004, Série I-B de 2004-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2004-210650), em vigor a partir de 2004-03-27

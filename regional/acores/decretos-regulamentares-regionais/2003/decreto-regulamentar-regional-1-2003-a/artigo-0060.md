@@ -4,4 +4,4 @@
 
 2 - A situação prevista no número anterior poderá ser extensiva às autarquias locais, bem como a instituições particulares de solidariedade social ou outras pessoas colectivas de utilidade pública que prossigam fins assistenciais.
 
-3 - Sempre que se verifique que os beneficiários não têm capacidade, assumida ou reconhecida, para gerir adequadamente os apoios concedidos, poderão celebrar-se protocolos com as entidades referidas no n.º 4 do artigo 11.º do diploma ora regulamentado.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 7/2004/A - Diário da República n.º 73/2004, Série I-B de 2004-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2004-210650), em vigor a partir de 2004-03-27
