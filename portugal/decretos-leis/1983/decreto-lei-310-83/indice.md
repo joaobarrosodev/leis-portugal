@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+### I - Do ensino vocacional da música e da dança
+
 #### Secção I — Estrutura e objectivos
 
 [Artigo 1.º](artigo-0001.md)
@@ -45,6 +47,8 @@
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
+
+### II - Do ensino superior da música, da dança, do teatro e do cinema
 
 #### Secção I — Reconversão do Conservatório Nacional
 
@@ -103,3 +107,15 @@
 [Artigo 41.º](artigo-0041.md)
 
 [Artigo 42.º](artigo-0042.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA I — Quadro transitório do pessoal docente do Conservatório Nacional](mapa-i/anexo.md)
+
+[MAPA II — Quadro transitório do pessoal docente do Conservatório de Música do Porto](mapa-ii/anexo.md)
+
+[MAPA III — Quadro transitório do pessoal docente do Instituto Gregoriano de Lisboa](mapa-iii/anexo.md)
+
+[MAPA IV — Quadro transitório do pessoal docente do Conservatório de Música da Madeira](mapa-iv/anexo.md)
+
+[MAPA V — Quadro transitório do pessoal docente da Escola de Música de Calouste Gulbenkian](mapa-v/anexo.md)
