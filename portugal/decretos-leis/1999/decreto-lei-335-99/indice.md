@@ -63,3 +63,7 @@
 [Artigo 23.º — Certificação da natureza agrícola](artigo-0023.md)
 
 [Artigo 24.º — Revogação](artigo-0024.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Mapa a que se refere o artigo 11.º](anexo/anexo.md)
