@@ -8,7 +8,7 @@ b) No caso da alínea c), bem como no do artigo 31.º, do pagamento nos 15 dias 
 
 c) Da regularização da situação tributária do infractor dentro do prazo previsto nas alíneas anteriores;
 
-d) De não ser aplicável sanção acessória.
+d) (Revogada).
 
 2 - Em caso de incumprimento do disposto no número anterior, é de imediato instaurado processo contra-ordenacional.
 
@@ -17,3 +17,5 @@ d) De não ser aplicável sanção acessória.
 4 - Sempre que nos casos das alíneas a) e b) do n.º 1 do artigo 29.º a regularização da situação tributária do agente não dependa de tributo a liquidar pelos serviços, vale como pedido de redução a entrega da prestação tributária ou do documento ou declaração em falta.
 
 5 - Se, nas circunstâncias do número anterior, o pagamento das coimas com redução não for efectuado ao mesmo tempo que a entrega da prestação tributária ou do documento ou declaração em falta, o contribuinte é notificado para o efectuar no prazo de 15 dias, sob pena de ser levantado auto de notícia e instaurado processo contra-ordenacional.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, Suplemento n.º 2, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
