@@ -1,0 +1,9 @@
+###### Artigo 14.º
+
+Se for requerida a amortização antes de decorridos dez anos sobre a emissão, o valor de cada certificado será calculado de harmonia com a tabela A anexa a este decreto.
+
+Se se optar pela conversão dos certificados de aforro em renda vitalícia, nos termos do artigo 12.º, o seu valor será calculado de harmonia com a tabela B.
+
+§ único. As tabelas a que se refere o corpo deste artigo e o limite fixado no artigo 16.º poderão ser alterados por simples portaria do Ministro das Finanças, mas tais alterações não produzirão efeito em relação a certificados já emitidos.
+
+> Nota: [Artigo 1.º, Decreto-Lei n.º 48214 - Diário do Governo n.º 18/1968, Série I de 1968-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48214-1968-233142) Os certificados de aforro emitidos ou a emitir, ao abrigo do presente artigo, poderão ser reembolsados ou convertidos em renda vitalícia por valor inferior, igual ou superior ao seu valor facial, conforme o tempo que tenha decorrido desde a data de aquisição até à de reembolso ou conversão em renda vitalícia; A partir de 1 de Outubro de 1968, o valor de amortização destes certificados de aforro , em caso de reembolso ou de conversão em renda vitalícia, será calculado de harmonia com a tabela anexa ao Decreto-Lei n.º 48214, a qual abrange um período de dez anos e substituirá a referida no artigo 1.º do Decreto-Lei n.º 45643, de 7 de Abril de 1964.
