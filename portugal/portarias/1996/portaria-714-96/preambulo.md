@@ -46,11 +46,15 @@ Manda o Governo, pelo Ministro da Cultura, o seguinte:
 
 2.4 - Por receitas brutas a gerar pelo filme beneficiado devem entender-se todas aquelas que o produtor fizer com a comercialização do filme, seja para exibição em sala de cinema seja por venda em suporte vídeo;
 
-2.5 - No final do período de reembolso, seja ele de cinco anos ou inferior, caso entretanto o capital mutuado não se encontre totalmente liquidado, a dívida remanescente considerar-se-á extinta para todos os efeitos legais e contratuais, designadamente para a libertação do penhor eventualmente constituído sobre o negativo do filme;
+2.5 - No final do período do reembolso estabelecido, seja ele de cinco anos ou inferior, caso entretanto o capital mutuado não se encontre totalmente liquidado, a dívida remanescente será objecto de renegociação, caso a caso, entre o IPACA e os produtores com vista à sua extinção, após homologação do Ministro da Cultura.
+
+> Alterado pelo/a [Portaria n.º 175/97](https://diariodarepublica.pt/dr/detalhe/portaria/175-1997-515241), publicado em 1997-03-10.
 
 2.6 - Os montantes das dívidas a considerar no âmbito dos acordos escritos a celebrar não terão em conta os juros, legais ou contratuais, vencidos ou vincendos;
 
-2.7 - Anualmente e até a dívida se encontrar totalmente liquidada ou o prazo de reembolso chegar ao seu termo, ficará o produtor obrigado a enviar ao IPACA, no limite até 31 de Maio, uma listagem, certificada por um revisor oficial de contas ou por um técnico de contas, com as receitas de cada filme objecto do acordo, discriminando o valor por cada distribuidor, exibidor, operador de televisão ou qualquer outra pessoa ou entidade que proceda à comercialização do filme, quer seja nacional ou estrangeira;
+2.7 - Anualmente e até a dívida se encontrar totalmente liquidada ou o prazo do reembolso chegar ao seu termo, ficará o produtor obrigado a enviar ao IPACA, no limite até 31 de Maio, uma listagem, certificada por um revisor oficial de contas, com as receitas de cada filme objecto de acordo, discriminando o valor por cada distribuidor, exibidor, operador de televisão ou qualquer outra pessoa ou entidade que proceda à comercialização do filme, quer seja nacional ou estrangeira.
+
+> Alterado pelo/a [Portaria n.º 175/97](https://diariodarepublica.pt/dr/detalhe/portaria/175-1997-515241), publicado em 1997-03-10.
 
 2.8 - O IPACA será autorizado pelo produtor a solicitar às diversas pessoas ou entidades que procedam à comercialização do filme os comprovativos dos pagamentos a este efectuados.
 
