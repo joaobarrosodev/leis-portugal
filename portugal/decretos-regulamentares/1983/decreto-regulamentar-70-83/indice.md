@@ -95,3 +95,7 @@
 [Artigo 37.º — Recrutamento de pessoal](artigo-0037.md)
 
 [Artigo 38.º — Transferência de competências](artigo-0038.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo a que se refere o artigo 30.º — Quadro do pessoal dirigente](anexo-a-que-se-refere-o-artigo-30-o/anexo.md)
