@@ -54,4 +54,4 @@ c) Normas desenvolvidas por um organismo de normalização europeu reconhecido, 
 
 9.º Mantém-se em vigor a Portaria n.º 1155/91, de 7 de Novembro, que aprova as normas D2-MAC.
 
-> Nota: [Artigo 127.º, Lei n.º 5/2004 - Diário da República n.º 34/2004, Série I-A de 2004-02-10](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061) mantém em vigor a presente Portaria.
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 192/2000 - Diário da República n.º 190/2000, Série I-A de 2000-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2000-324969), em vigor a partir de 2000-08-23
