@@ -52,6 +52,8 @@
 
 [Artigo 20.º — Provas para ingresso em cada par estabelecimento/curso](artigo-0020.md)
 
+[Artigo 20.º-A — Substituição das provas](artigo-0020-a.md)
+
 [Artigo 21.º — Competências da CNAES em matéria de provas de ingresso](artigo-0021.md)
 
 #### Secção III — Pré-requisitos
@@ -115,5 +117,7 @@
 [Artigo 45.º — Aplicação](artigo-0045.md)
 
 [Artigo 46.º — Cessação de vigência](artigo-0046.md)
+
+[Artigo 47.º — Disposição transitória](artigo-0047.md)
 
 [Assinatura](assinatura.md)

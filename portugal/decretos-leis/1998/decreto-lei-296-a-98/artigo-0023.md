@@ -10,4 +10,6 @@ c) Homologar os regulamentos de realização dos pré-requisitos;
 
 d) Fixar as normas para a sua certificação;
 
-e) Fixar o respectivo calendário geral de regulamentação, realização e certificação, em articulação com os departamentos competentes do Ministério da Educação.
+e) Fixar o respectivo calendário geral de regulamentação, realização e certificação em articulação com a Direcção-Geral do Ensino Superior e com os serviços competentes do Ministério da Educação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2003 - Diário da República n.º 32/2003, Série I-A de 2003-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), em vigor a partir de 2003-02-12
