@@ -1,0 +1,11 @@
+###### Artigo 13.º — Isenções
+
+Ficam isentos de emolumentos os seguintes processos:
+
+a) Contas dos serviços e organismos extintos cujos saldos hajam sido entregues ao Estado;
+
+b) Parecer sobre a Conta Geral do Estado, incluindo a da segurança social;
+
+c) Pareceres sobre as contas das Regiões Autónomas.
+
+> Nota: [Artigo 2.º, Lei n.º 139/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/139-1999-532454) As alterações constantes no presente artigo aplicam-se aos processos pendentes no Tribunal de Contas, bem como àqueles que derem entrada ou forem iniciados após a sua entrada em vigor.
