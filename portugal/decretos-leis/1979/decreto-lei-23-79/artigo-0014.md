@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Situações especiais dos funcionários)
+###### Artigo 14.º — (Situações especiais dos funcionários)
 
 Quando as necessidades de serviço imperiosamente o exijam, poderá o Instituto, por despacho ministerial, sob proposta do conselho directivo, recorrer às seguintes situações especiais:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Pessoal técnico-profissional)
+###### Artigo 10.º — (Pessoal técnico-profissional)
 
 1 - O ingresso na carreira de desenhador efectuar-se-á pela categoria mais baixa, mediante concurso documental, de entre indivíduos com a habilitação equivalente ao curso geral dos liceus, adequada ao desempenho das funções, nomeadamente o curso técnico de desenho.
 

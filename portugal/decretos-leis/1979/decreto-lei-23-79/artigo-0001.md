@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Classificação do pessoal)
+###### Artigo 1.º — (Classificação do pessoal)
 
 O pessoal do Instituto de Gestão Financeira da Segurança Social, adiante designado por Instituto, agrupa-se de harmonia com a classificação seguinte:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Pessoal oriundo das instituições de previdência)
+###### Artigo 18.º — (Pessoal oriundo das instituições de previdência)
 
 1 - O pessoal que transitar das instituições de previdência será abrangido pelo estatuto da função pública, sendo-lhe contados, para todos os efeitos, incluindo a aposentação e diuturnidades, a respectiva antiguidade na Previdência e o eventual tempo de prestação de serviço na função pública.
 

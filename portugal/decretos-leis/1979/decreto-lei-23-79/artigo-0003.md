@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Provimento do pessoal)
+###### Artigo 3.º — (Provimento do pessoal)
 
 1 - O provimento do pessoal dos quadros do Instituto será feito por nomeação, salvos os casos de provimento por contrato, nos termos da lei geral.
 

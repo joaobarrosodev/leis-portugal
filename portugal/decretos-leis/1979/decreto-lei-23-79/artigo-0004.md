@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Admissão de pessoal)
+###### Artigo 4.º — (Admissão de pessoal)
 
 O provimento nos lugares de ingresso far-se-á segundo a seguinte ordem de prioridades:
 

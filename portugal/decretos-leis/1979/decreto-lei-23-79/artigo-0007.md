@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Pessoal técnico superior)
+###### Artigo 7.º — (Pessoal técnico superior)
 
 1 - O ingresso na carreira de pessoal técnico superior será efectuado pela categoria mais baixa, mediante concurso de prestação de provas práticas, de entre indivíduos habilitados com licenciatura adequada ao desempenho das funções.
 

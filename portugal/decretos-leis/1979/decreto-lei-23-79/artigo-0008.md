@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Pessoal técnico)
+###### Artigo 8.º — (Pessoal técnico)
 
 1 - O ingresso na carreira de pessoal técnico efectuar-se-á pela categoria mais baixa, mediante concurso de prestação de provas práticas, de entre indivíduos habilitados com curso superior equivalente a bacharelato e adequado ao desempenho das funções.
 

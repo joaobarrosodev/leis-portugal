@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Pessoal administrativo)
+###### Artigo 11.º — (Pessoal administrativo)
 
 O pessoal administrativo será recrutado da seguinte forma:
 
