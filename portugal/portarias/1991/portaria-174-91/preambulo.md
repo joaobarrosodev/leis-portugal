@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados na freguesia de Triana, concelho de Alenquer, com uma área total de 2811,8750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Triana, município de Alenquer, com a área de 2214,0252 ha.
+
+> Alterado pelo/a [Portaria n.º 879/97](https://diariodarepublica.pt/dr/detalhe/portaria/879-1997-644505), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 879/97](https://diariodarepublica.pt/dr/detalhe/portaria/879-1997-644505), publicado em 1997-09-10.
 
 2.º Nesta área, até ao dia 31 de Maio de 2003 é concessionada ao Clube de Caçadores do Concelho de Alenquer (registo na Direcção-Geral das Florestas n.º 3.482.89) a exploração de uma zona de caça associativa (processo n.º 549 da Direcção-Geral das Florestas).
 
@@ -28,4 +34,4 @@ Assinada em 19 de Fevereiro de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/03/050b00/10651065.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48134814.pdf)
