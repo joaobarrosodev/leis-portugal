@@ -6,4 +6,8 @@ a) Agir com diligência, por forma a contribuir para o cumprimento da obrigaçã
 
 b) Abster-se de fornecer produtos quanto aos quais sabe ou deveria ter previsto, com base em elementos de informação na sua posse e como profissional, que não cumprem a obrigação geral de segurança;
 
-c) Participar no controlo de segurança dos produtos colocados no mercado, nos limites das respectivas actividades, especialmente mediante a transmissão de informações sobre os riscos apresentados pelos produtos e a colaboração em quaisquer acções desenvolvidas para os evitar.
+c) Participar no controlo de segurança dos produtos colocados no mercado, nos limites das respectivas actividades, especialmente mediante a transmissão de informações sobre os riscos apresentados pelos produtos e a colaboração em quaisquer acções desenvolvidas para os evitar;
+
+d) Desencadear as acções que se revelem adequadas para a eliminação de tais riscos, nomeadamente a retirada do produto do mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 16/2000 - Diário da República n.º 50/2000, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2000-421023), em vigor a partir de 2000-03-01

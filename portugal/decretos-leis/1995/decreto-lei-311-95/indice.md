@@ -32,10 +32,12 @@
 
 [Artigo 15.º — Informação reservada](artigo-0015.md)
 
-[Artigo 16.º — Apoios e encargos](artigo-0016.md)
+[Artigo 16.º — Apoios, secretariado executivo e encargos](artigo-0016.md)
 
 [Artigo 17.º — Remissão](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Disposição transitória](artigo-0019.md)
+
+[Assinatura](assinatura.md)
