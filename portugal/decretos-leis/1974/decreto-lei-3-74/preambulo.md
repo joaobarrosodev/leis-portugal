@@ -14,8 +14,10 @@ Nestes termos:
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
 
-> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117/92 - Diário da República n.º 141/1992, Suplemento n.º 1, Série I-A de 1992-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1992-437210), em vigor a partir de 1993-01-01
+> Alterado pelo/a [Lei n.º 61/79 - Diário da República n.º 216/1979, Série I de 1979-09-18](https://diariodarepublica.pt/dr/detalhe/lei/61-1979-369838), em vigor a partir de 1979-09-23
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 58/84 - Diário da República n.º 44/1984, Série I de 1984-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498), em vigor a partir de 1984-05-21
 
-> Alterado pelo/a [Lei n.º 61/79 - Diário da República n.º 216/1979, Série I de 1979-09-18](https://diariodarepublica.pt/dr/detalhe/lei/61-1979-369838), em vigor a partir de 1979-09-23
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 117/92 - Diário da República n.º 141/1992, Suplemento n.º 1, Série I-A de 1992-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1992-437210), em vigor a partir de 1993-01-01
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 376/97 - Diário da República n.º 296/1997, Série I-A de 1997-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1997-421633), em vigor a partir de 1999-02-28

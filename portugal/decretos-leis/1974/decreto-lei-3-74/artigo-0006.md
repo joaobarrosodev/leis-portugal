@@ -16,4 +16,6 @@
 
 8 - Quando se trate de aguardentes agrícolas produzidas por cooperativas e por elas entregues aos respectivos sócios para consumo próprio, o documento de aquisição poderá funcionar como guia de trânsito, desde que contenha menção adequada do destino do produto.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 376/97 - Diário da República n.º 296/1997, Série I-A de 1997-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1997-421633), em vigor a partir de 1999-02-28
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 58/84 - Diário da República n.º 44/1984, Série I de 1984-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498), em vigor a partir de 1984-05-21
