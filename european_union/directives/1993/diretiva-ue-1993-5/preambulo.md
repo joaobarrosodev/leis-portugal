@@ -1,22 +1,39 @@
-**Directiva 93/5/CEE do Conselho, de 25 de Fevereiro de 1993, relativa à assistência dos Estados-membros à Comissão e à sua cooperação na análise científica de questões relacionadas com os produtos alimentares** *Jornal Oficial nº L 052 de 04/03/1993 p. 0018 - 0021 Edição especial finlandesa: Capítulo 15 Fascículo 12 p. 0087 Edição especial sueca: Capítulo 15 Fascículo 12 p. 0087*
+1993L0005 — PT — 20.11.2003 — 001.001
 
-DIRECTIVA 93/5/CEE DO CONSELHO de 25 de Fevereiro de 1993 relativa à assistência dos Estados-membros à Comissão e à sua cooperação na análise científica de questões relacionadas com os produtos alimentares
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31993L0005:PT:NOT) [DIRECTIVA 93/5/CEE DO CONSELHO de 25 de Fevereiro de 1993 relativa à assistência dos Estados-membros à Comissão e à sua cooperação na análise científica de questões relacionadas com os produtos alimentares](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31993L0005:PT:NOT) (JO L 052, 4.3.1993, p.18)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R1882:PT:NOT) | [Regulamento (CE) n.o 1882/2003 do Parlamento Europeu e do Conselho de 29 de Setembro de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R1882:PT:NOT) | L 284 | 1 | 31.10.2003 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31993L0005:PT:NOT)
+
+DIRECTIVA 93/5/CEE DO CONSELHO
+
+de 25 de Fevereiro de 1993
+
+relativa à assistência dos Estados-membros à Comissão e à sua cooperação na análise científica de questões relacionadas com os produtos alimentares
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100oA,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.oA,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/d8297a08-38b1-40bf-a8cb-c1e7a7c63c87.0018.02/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/d8297a08-38b1-40bf-a8cb-c1e7a7c63c87.0018.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/d8297a08-38b1-40bf-a8cb-c1e7a7c63c87.0018.02/DOC_1#E0003)),
 
 Considerando que a realização e o bom funcionamento do mercado interno no domínio dos produtos alimentares exigem a análise de questões científicas relativas aos produtos alimentares, especialmente quando tais questões dizem respeito à saúde humana;
 
 Considerando que os consumidores têm direito a uma política alimentar comunitária que promova a inocuidade dos alimentos, sobretudo no que se refere aos aspectos nutricional, microbiológico e toxicológico;
 
-Considerando que a Comissão instituiu, pela Decisão 74/234/CEE (4), um comité científico da alimentação humana para a assistir na prossecução desse objectivo;
+Considerando que a Comissão instituiu, pela Decisão 74/234/CEE ([4](http://publications.europa.eu/resource/cellar/d8297a08-38b1-40bf-a8cb-c1e7a7c63c87.0018.02/DOC_1#E0004)), um comité científico da alimentação humana para a assistir na prossecução desse objectivo;
 
 Considerando que actualmente a consulta do referido comité é exigida, por razões de saúde pública, por diversas directivas, nomeadamente as que dizem respeito a alimentos dietéticos, materiais e objectos destinados a entrar em contacto com géneros alimentícios, aditivos, aromatizantes e solventes de extracção;
 

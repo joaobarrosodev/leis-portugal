@@ -1,6 +1,6 @@
-###### Artigo 2o
+###### Artigo 2.º
 
-Cada um dos Estados-membros designará a autoridade ou organismo encarregado da cooperação com a Comissão e da repartição das tarefas a que se refere o artigo 3o entre as instituições apropriadas no seu território e disso informará a Comissão.
+Cada um dos Estados-membros designará a autoridade ou organismo encarregado da cooperação com a Comissão e da repartição das tarefas a que se refere o artigo 3.o entre as instituições apropriadas no seu território e disso informará a Comissão.
 
 A Comissão publicará no Jornal Oficial das Comunidades Europeias a lista das autoridades designadas referidas no parágrafo anterior e procederá à sua actualização.
 
