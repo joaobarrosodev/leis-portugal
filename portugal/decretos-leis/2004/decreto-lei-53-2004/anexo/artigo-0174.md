@@ -4,10 +4,12 @@
 
 2 - Anteriormente à venda dos bens, o saldo estimado reconhecido como crédito comum é atendido nos rateios que se efectuarem entre os credores comuns, devendo continuar, porém, depositadas as quantias que pelos rateios lhe correspondam até à confirmação do saldo efectivo, sendo o levantamento autorizado na medida do que se vier a apurar.
 
-3 - O pagamento de crédito pelo qual o insolvente não responda pessoalmente:
+3 - O pagamento de dívida de terceiro não exigível:
 
-a) Não tem lugar, se a dívida não for exigível, na hipótese prevista na primeira parte do n.º 4 do artigo 164.º ou se o respectivo titular renunciar à garantia;
+a) Não tem lugar, na hipótese prevista na primeira parte do n.º 5 do artigo 164.º ou se o respectivo titular renunciar à garantia;
 
 b) Não pode exceder o montante da dívida, actualizado para a data do pagamento por aplicação do n.º 2 do artigo 91.º;
 
 c) Importa sub-rogação nos direitos do credor, na proporção da quantia paga relativamente ao montante da dívida, actualizado nos mesmos termos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -20,10 +20,12 @@ i) Tributárias;
 
 ii) De contribuições e quotizações para a segurança social;
 
-iii) Créditos emergentes de contrato de trabalho, ou da violação ou cessação deste contrato;
+iii) Dívidas emergentes de contrato de trabalho, ou da violação ou cessação deste contrato;
 
 iv) Rendas de qualquer tipo de locação, incluindo financeira, prestações do preço da compra ou de empréstimo garantido pela respectiva hipoteca, relativamente a local em que o devedor realize a sua actividade ou tenha a sua sede ou residência;
 
 h) Sendo o devedor uma das entidades referidas no n.º 2 do artigo 3.º, manifesta superioridade do passivo sobre o activo segundo o último balanço aprovado, ou atraso superior a nove meses na aprovação e depósito das contas, se a tanto estiver legalmente obrigado.
 
 2 - O disposto no número anterior não prejudica a possibilidade de representação das entidades públicas nos termos do artigo 13.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -1,6 +1,6 @@
 ###### Artigo 102.º — Princípio geral quanto a negócios ainda não cumpridos
 
-1 - Sem prejuízo do disposto nos artigos seguintes, em qualquer contrato bilateral em que, à data da declaração de insolvência, não haja ainda total cumprimento tanto pelo insolvente como pela outra parte, o cumprimento fica suspenso até que o administrador da insolvência declare optar pela execução ou recusar o cumprimento.
+1 - Sem prejuízo do disposto nos artigos seguintes, em qualquer contrato bilateral em que, à data da declaração de insolvência, não haja ainda total cumprimento nem pelo insolvente nem pela outra parte, o cumprimento fica suspenso até que o administrador da insolvência declare optar pela execução ou recusar o cumprimento.
 
 2 - A outra parte pode, contudo, fixar um prazo razoável ao administrador da insolvência para este exercer a sua opção, findo o qual se considera que recusa o cumprimento.
 
@@ -23,3 +23,5 @@ iii) Constitui crédito sobre a insolvência;
 e) Qualquer das partes pode declarar a compensação das obrigações referidas nas alíneas c) e d) com a aludida na alínea b), até à concorrência dos respectivos montantes.
 
 4 - A opção pela execução é abusiva se o cumprimento pontual das obrigações contratuais por parte da massa insolvente for manifestamente improvável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -1,6 +1,6 @@
 ###### Artigo 212.º — Quórum
 
-1 - A proposta de plano de insolvência considera-se aprovada se, estando presentes ou representados na reunião credores cujos créditos constituam, pelo menos, um terço do total dos créditos com direito de voto, segundo a sentença de verificação e graduação de créditos, recolher mais de dois terços da totalidade dos votos emitidos, não se considerando como tal as abstenções.
+1 - A proposta de plano de insolvência considera-se aprovada se, estando presentes ou representados na reunião credores cujos créditos constituam, pelo menos, um terço do total dos créditos com direito de voto, recolher mais de dois terços da totalidade dos votos emitidos e mais de metade dos votos emitidos correspondentes a créditos não subordinados, não se considerando como tal as abstenções.
 
 2 - Não conferem direito de voto:
 
@@ -11,3 +11,5 @@ b) Os créditos subordinados de determinado grau, se o plano decretar o perdão 
 3 - Cessa o disposto na alínea a) do número anterior, se, por aplicação desse preceito, em conjugação com o da alínea b), todos os créditos resultassem privados do direito de voto.
 
 4 - Considera-se, designadamente, que o plano de insolvência atribui um valor aos sócios de uma sociedade comercial se esta houver de continuar a exploração da empresa e o plano não contemplar uma redução a zero do respectivo capital.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -26,6 +26,8 @@ a) Juntar documento comprovativo dos poderes dos administradores que o represent
 
 b) Justificar a não apresentação ou a não conformidade de algum dos documentos exigidos no n.º 1;
 
-c) Oferecer todos os meios de prova de que disponha, ficando obrigado a apresentar as testemunhas arroladas, cujo número não pode exceder os limites previstos no artigo 789.º do Código de Processo Civil.
+c) (Revogada).
 
 3 - Sem prejuízo de apresentação posterior, nos termos do disposto nos artigos 223.º e seguintes, a petição apresentada pelo devedor pode ser acompanhada de um plano de insolvência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

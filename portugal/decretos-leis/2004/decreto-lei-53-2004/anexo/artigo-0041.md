@@ -4,6 +4,8 @@
 
 2 - Não havendo motivo para indeferimento liminar, é ordenada a notificação do administrador da insolvência e da parte contrária para contestarem, querendo, no prazo de cinco dias.
 
-3 - Aplica-se à petição e às contestações o disposto na alínea c) do n.º 2 do artigo 24.º
+3 - Aplica-se à petição e às contestações o disposto no n.º 2 do artigo 25.º
 
 4 - Após a contestação e depois de produzidas, no prazo máximo de 10 dias, as provas que se devam realizar antecipadamente, procede-se à audiência de julgamento, dentro dos 5 dias imediatos, nos termos do disposto no n.º 1 do presente artigo e nos n.os 5 a 8 do artigo 35.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

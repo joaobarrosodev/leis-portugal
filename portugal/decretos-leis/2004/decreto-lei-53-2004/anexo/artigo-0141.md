@@ -2,7 +2,7 @@
 
 1 - As disposições relativas à reclamação e verificação de créditos são igualmente aplicáveis:
 
-a) À reclamação e verificação do direito de restituição, a seus donos, dos bens apreendidos para a massa insolvente, mas de que o insolvente fosse mero possuidor em nome alheio;
+a) A reclamação não é objecto de notificações, e obedece ao disposto nos n.os 1 e 5 do artigo 134.º;
 
 b) À reclamação e verificação do direito que tenha o cônjuge a separar da massa insolvente os seus bens próprios e a sua meação nos bens comuns;
 
@@ -21,3 +21,5 @@ c) Na audiência, as provas são produzidas segundo a ordem por que tiverem sido
 4 - Quando a reclamação verse sobre mercadorias ou outras coisas móveis, o reclamante deve provar a identidade das que lhe pertençam, salvo se forem fungíveis.
 
 5 - Se as mercadorias enviadas ao insolvente a título de consignação ou comissão estiverem vendidas a crédito, pode o comitente reclamar o preço devido pelo comprador, a fim de o poder receber deste.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -8,6 +8,8 @@
 
 4 - A proposta prevista no número anterior só é eficaz se for acompanhada, como caução, de um cheque visado à ordem da massa falida, no valor de 20% do montante da proposta, aplicando-se, com as devidas adaptações, o disposto nos artigos 897.º e 898.º do Código de Processo Civil.
 
-5 - Se o bem tiver sido dado em garantia de dívida de terceiro ainda não exigível pela qual o insolvente não responda pessoalmente, a alienação terá lugar com essa oneração, excepto se tal prejudicar a satisfação de crédito, com garantia prevalecente, já exigível ou relativamente ao qual se verifique aquela responsabilidade pessoal.
+5 - Se o bem tiver sido dado em garantia de dívida de terceiro ainda não exigível pela qual o insolvente não responda pessoalmente, a alienação pode ter lugar com essa oneração, excepto se tal prejudicar a satisfação de crédito, com garantia prevalecente, já exigível ou relativamente ao qual se verifique aquela responsabilidade pessoal.
 
 6 - À venda de imóvel, ou de fracção de imóvel, em que tenha sido feita, ou esteja em curso de edificação, uma construção urbana, é aplicável o disposto no n.º 6 do artigo 905.º do Código de Processo Civil, não só quando tenha lugar por negociação particular como quando assuma a forma de venda directa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

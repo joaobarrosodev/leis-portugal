@@ -18,7 +18,7 @@ g) Decreta a apreensão, para imediata entrega ao administrador da insolvência,
 
 h) Ordena a entrega ao Ministério Público, para os devidos efeitos, dos elementos que indiciem a prática de infracção penal;
 
-i) Indica a data e a hora da respectiva prolação;
+i) Declara aberto o incidente da qualificação da insolvência, com carácter pleno ou limitado, sem prejuízo do disposto no artigo 187.º;
 
 j) Designa prazo, até 30 dias, para a reclamação de créditos;
 
@@ -27,3 +27,5 @@ l) Adverte os credores de que devem comunicar prontamente ao administrador da in
 m) Adverte os devedores do insolvente de que as prestações a que estejam obrigados deverão ser feitas ao administrador da insolvência e não ao próprio insolvente;
 
 n) Designa dia e hora, entre os 45 e os 75 dias subsequentes, para a realização da reunião da assembleia de credores aludida no artigo 156.º, neste Código designada assembleia de apreciação do relatório.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

@@ -2,7 +2,7 @@
 
 1 - Têm o direito de participar na assembleia de credores todos os credores da insolvência, bem como os titulares dos direitos referidos no n.º 2 do artigo 95.º, que, nos termos dessa disposição, não possam ser exercidos no processo.
 
-2 - Ao direito de participação na assembleia dos titulares de créditos subordinados é aplicável, com as necessárias adaptações, o disposto nos n.os 1 e 5 do artigo seguinte.
+2 - Ao direito de participação na assembleia dos titulares de créditos subordinados é aplicável, com as necessárias adaptações, o disposto nos n.os 1 e 4 do artigo seguinte.
 
 3 - Os credores podem fazer-se representar por mandatário com poderes especiais para o efeito.
 
@@ -11,3 +11,5 @@
 5 - O administrador da insolvência, os membros da comissão de credores e o devedor e os seus administradores têm o direito e o dever de participar.
 
 6 - É ainda facultada a participação na assembleia, até três representantes, da comissão de trabalhadores ou, na falta desta, de até três representantes de trabalhadores por estes designados, bem como do Ministério Público.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

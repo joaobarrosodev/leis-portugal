@@ -20,4 +20,6 @@ h) Actos a título oneroso realizados pelo insolvente dentro do ano anterior à 
 
 i) Reembolso de suprimentos, quando tenha lugar dentro do mesmo período referido na alínea anterior.
 
-2 - O disposto no número anterior cede perante normais legais que excepcionalmente exijam sempre a má fé ou a verificação de outros requisitos.
+2 - O disposto no número anterior cede perante normas legais que excepcionalmente exijam sempre a má fé ou a verificação de outros requisitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

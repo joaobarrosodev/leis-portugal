@@ -2,7 +2,7 @@
 
 1 - É considerado em situação de insolvência o devedor que se encontre impossibilitado de cumprir as suas obrigações vencidas.
 
-2 - As pessoas colectivas e os patrimónios autónomos por cujas dívidas nenhuma pessoa singular responda pessoal e ilimitadamente, por forma directa ou indirecta, são também consideradas insolventes quando o seu passivo seja manifestamente superior ao activo, avaliados segundo as normas contabilísticas aplicáveis.
+2 - As pessoas colectivas e os patrimónios autónomos por cujas dívidas nenhuma pessoa singular responda pessoal e ilimitadamente, por forma directa ou indirecta, são também considerados insolventes quando o seu passivo seja manifestamente superior ao activo, avaliados segundo as normas contabilísticas aplicáveis.
 
 3 - Cessa o disposto no número anterior, quando o activo seja superior ao passivo, avaliados em conformidade com as seguintes regras:
 
@@ -13,3 +13,5 @@ b) Quando o devedor seja titular de uma empresa, a valorização baseia-se numa 
 c) Não se incluem no passivo dívidas que apenas hajam de ser pagas à custa de fundos distribuíveis ou do activo restante depois de satisfeitos ou acautelados os direitos dos demais credores do devedor.
 
 4 - Equipara-se à situação de insolvência actual a que seja meramente iminente, no caso de apresentação pelo devedor à insolvência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

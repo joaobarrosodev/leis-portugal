@@ -14,4 +14,6 @@ c) As acções contra os responsáveis legais pelas dívidas do insolvente.
 
 4 - Toda a acção dirigida contra o administrador da insolvência com a finalidade prevista na alínea b) do n.º 2 apenas pode ser intentada por administrador que lhe suceda.
 
-5 - As acções referidas nos n.os 2 e 3 correm por apenso ao processo de insolvência.
+5 - As acções referidas nos n.os 2 a 4 correm por apenso ao processo de insolvência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

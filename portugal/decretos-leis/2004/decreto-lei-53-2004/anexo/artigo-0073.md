@@ -2,7 +2,7 @@
 
 1 - Os créditos conferem um voto por cada euro ou fracção se já estiverem reconhecidos por decisão definitiva proferida no apenso de verificação e graduação de créditos ou em acção de verificação ulterior, ou se, cumulativamente:
 
-a) O credor já os tiver reclamado no processo, ou, se não estiver já esgotado o prazo fixado na sentença para as reclamações de crédito, os reclamar na própria assembleia, para efeito apenas da participação na reunião;
+a) O credor já os tiver reclamado no processo, ou, se não estiver já esgotado o prazo fixado na sentença para as reclamações de créditos, os reclamar na própria assembleia, para efeito apenas da participação na reunião;
 
 b) Não forem objecto de impugnação na assembleia por parte do administrador da insolvência ou de algum credor com direito de voto.
 
@@ -17,3 +17,5 @@ b) Não forem objecto de impugnação na assembleia por parte do administrador d
 6 - Não é em caso algum motivo de invalidade das deliberações tomadas pela assembleia a comprovação ulterior de que aos credores competia efectivamente um número de votos diferente do que lhes foi conferido.
 
 7 - Sem prejuízo do que, quanto ao mais, se dispõe nos números anteriores, os créditos com garantias reais pelos quais o devedor não responda pessoalmente conferem um voto por cada euro do seu montante, ou do valor do bem dado em garantia, se este for inferior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

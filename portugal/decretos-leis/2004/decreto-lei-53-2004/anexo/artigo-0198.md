@@ -30,6 +30,8 @@ b) A medida não acarrete desvalorização das participações que os sócios co
 
 a) Do plano de insolvência faça parte igualmente um aumento de capital da sociedade destinado, no todo ou em parte, a não sócios;
 
-b) Tais medidas pudessem, segundo a lei e o pacto da sociedade, ser deliberadas em assembleia geral dos sócios, e de que do aumento decorra para o conjunto dos credores e terceiros participantes a maioria para esse efeito legal ou estatutariamente estabelecida.
+b) Tais medidas pudessem, segundo a lei e o pacto da sociedade, ser deliberadas em assembleia geral dos sócios, e que do aumento decorra para o conjunto dos credores e terceiros participantes a maioria para esse efeito legal ou estatutariamente estabelecida.
 
 6 - As medidas previstas nas alíneas f) e g) do n.º 2 pressupõem o pagamento aos sócios excluídos da contrapartida adequada, caso as partes sociais não sejam destituídas de qualquer valor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

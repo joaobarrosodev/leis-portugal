@@ -1,6 +1,6 @@
 ###### Artigo 134.º — Meios de prova, cópias e dispensa de notificação
 
-1 - Às impugnações e às respostas é aplicável o disposto na alínea c) do n.º 2 do artigo 24.º
+1 - Às impugnações e às respostas é aplicável o disposto no n.º 2 do artigo 25.º
 
 2 - São apenas oferecidos pelo requerente ou, no caso de apresentação em suporte digital, extraídos pela secretaria dois duplicados dos articulados e dos documentos que os acompanhem, um dos quais se destina ao arquivo do tribunal, ficando o outro na secretaria judicial, para consulta dos interessados.
 
@@ -9,3 +9,5 @@
 4 - As impugnações apenas serão objecto de notificação aos titulares de créditos a que respeitem, se estes não forem os próprios impugnantes.
 
 5 - Durante o prazo para impugnações e respostas, o processo é mantido na secretaria judicial para exame e consulta dos interessados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15
