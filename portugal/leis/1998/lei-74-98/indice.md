@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Diplomas dos órgãos de governo próprio das Regiões Autónomas](artigo-0016.md)
 
-[Artigo 17.º — Macau](artigo-0017.md)
+[Artigo 17.º — Registo da distribuição](artigo-0017.md)
 
-[Artigo 18.º — Registo da distribuição](artigo-0018.md)
+[Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)

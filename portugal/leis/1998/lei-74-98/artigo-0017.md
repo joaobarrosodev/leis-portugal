@@ -1,5 +1,7 @@
-###### Artigo 17.º — Macau
+###### Artigo 17.º — Registo da distribuição
 
-1 - Os actos emanados dos órgãos de soberania da República que hajam de ter aplicação em Macau, de acordo com a Constituição e o estatuto do território, contêm a menção de que devem ser publicados no Boletim Oficial e aí serão obrigatoriamente inseridos, mantendo, porém, a data da publicação no Diário da República.
+1 - A versão electrónica do Diário da República inclui um registo de acesso livre e gratuito, do qual constam as datas da sua efectiva distribuição.
 
-2 - Tratando-se de actos destinados a produzir efeitos apenas em Macau, consideram-se em vigor nesse território no 5.º dia posterior à publicação no Boletim Oficial de Macau, ainda que não tenham decorrido os 30 dias previstos no n.º 3 do artigo 2.º
+2 - O registo faz prova para todos os efeitos legais e deve abranger as edições do Diário da República desde 25 de Abril de 1974.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2009-01-29, produz efeitos a partir de 2005-01-29

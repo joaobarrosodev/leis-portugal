@@ -4,21 +4,21 @@
 
 a) Decretos-leis previstos na alínea a) do n.º 1 do artigo 198.º da Constituição:
 
-«Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta [(se for caso disso), para valer como lei geral da República,] o seguinte:
+'Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-(Segue-se o texto.)»
+(Segue-se o texto.)'
 
 b) Decretos-leis previstos na alínea b) do n.º 1 do artigo 198.º da Constituição:
 
-«No uso da autorização legislativa concedida pelo artigo ... da Lei n.º.../..., de ... de ..., e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta [(se for caso disso), para valer como lei geral da República,] o seguinte:
+'No uso da autorização legislativa concedida pelo artigo ... da Lei n.º .../..., de ... de ..., e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-(Segue-se o texto.)»
+(Segue-se o texto.)'
 
 c) Decretos-leis previstos na alínea c) do n.º 1 do artigo 198.º da Constituição:
 
-«No desenvolvimento do regime jurídico estabelecido pela Lei (ou Decreto-Lei) n.º.../..., de ... de ..., e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta [(se for caso disso), para valer como lei geral da República,] o seguinte:
+'No desenvolvimento do regime jurídico estabelecido pela Lei (ou Decreto-Lei) n.º .../..., de ... de ..., e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-(Segue-se o texto.)»
+(Segue-se o texto.)'
 
 d) Decretos-leis previstos no n.º 2 do artigo 198.º da Constituição:
 
@@ -27,3 +27,5 @@ d) Decretos-leis previstos no n.º 2 do artigo 198.º da Constituição:
 (Segue-se o texto.)»
 
 2 - Após o texto seguem-se, sucessivamente, a data de aprovação em Conselho de Ministros, a assinatura do Primeiro-Ministro e dos ministros competentes, a data da promulgação, a ordem de publicação e a assinatura do Presidente da República, a data da referenda e a assinatura do Primeiro-Ministro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2005-01-29

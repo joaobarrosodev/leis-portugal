@@ -2,9 +2,9 @@
 
 1 - As leis da Assembleia da República obedecem ao formulário seguinte:
 
-«A Assembleia da República decreta, nos termos da alínea ... do artigo 161.º da Constituição, [(se for caso disso) para valer como lei geral da República,] o seguinte:
+'A Assembleia da República decreta, nos termos da alínea ... do artigo 161.º da Constituição, o seguinte:
 
-(Segue-se o texto.)»
+(Segue-se o texto.)'
 
 2 - Tratando-se de lei constitucional ou orgânica, deve mencionar-se expressamente o termo correspondente, na parte final da fórmula.
 
@@ -23,3 +23,5 @@
 6 - Após o texto das resoluções seguem-se, sucessivamente, a data da aprovação e a assinatura do Presidente da Assembleia da República.
 
 7 - Tratando-se de uma resolução de aprovação de um acordo internacional em forma simplificada, à assinatura do Presidente da Assembleia da República seguem-se a ordem de publicação, a assinatura do Presidente da República, com a menção da respectiva data, a data da referenda e a assinatura do Primeiro-Ministro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2005-01-29

@@ -6,12 +6,12 @@
 
 3 - As leis constitucionais e as leis orgânicas declaram expressamente a sua natureza, na fórmula do diploma correspondente.
 
-4 - As leis e os decretos-leis cuja razão de ser envolva a sua aplicação a todo o território nacional devem decretá-lo, incluindo, na parte final da fórmula, a expressão «para valer como lei geral da República».
+4 - Tratando-se de diploma de transposição de directiva comunitária, deve ser indicada expressamente a directiva a transpor.
 
-5 - Tratando-se de diploma de transposição de directiva comunitária, deve ser indicada expressamente a directiva a transpor.
+5 - Os regulamentos devem indicar expressamente as leis que visam regulamentar ou que definem a competência subjectiva e objectiva para a sua emissão.
 
-6 - Os regulamentos devem indicar expressamente as leis que visam regulamentar ou que definem a competência subjectiva e objectiva para a sua emissão.
+6 - Após o texto de cada diploma, deverão constar a data da sua aprovação e de outros actos complementares, constitucional ou legalmente exigidos, bem como a assinatura das entidades competentes, nos termos da Constituição ou da lei.
 
-7 - Após o texto de cada diploma, deverão constar a data da sua aprovação e de outros actos complementares, constitucional ou legalmente exigidos, bem como a assinatura das entidades competentes, nos termos da Constituição ou da lei.
+7 - Sempre que o presente diploma se refere a ministros competentes, deve entender-se que são abrangidos aqueles cujos departamentos tenham, em razão da matéria, interferência na execução do acto.
 
-8 - Sempre que o presente diploma se refere a ministros competentes, deve entender-se que são abrangidos aqueles cujos departamentos tenham, em razão da matéria, interferência na execução do acto.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2005-01-29

@@ -18,7 +18,7 @@ g) Resoluções da Assembleia da República;
 
 h) Resoluções do Conselho de Ministros;
 
-i) Resoluções das Assembleias Legislativas Regionais;
+i) Resoluções das Assembleias Legislativas das Regiões Autónomas;
 
 j) Decisões de tribunais;
 
@@ -28,7 +28,7 @@ m) Decretos regulamentares;
 
 n) Decretos regulamentares regionais;
 
-o) Decretos dos Ministros da República para as Regiões Autónomas;
+o) Decretos dos Representantes da República para as Regiões Autónomas;
 
 p) Portarias;
 
@@ -41,3 +41,5 @@ s) Avisos;
 t) Declarações.
 
 2 - As decisões de tribunais têm numeração distinta para cada um deles.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2005-01-29
