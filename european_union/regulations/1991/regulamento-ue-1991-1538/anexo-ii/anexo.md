@@ -1,0 +1,3 @@
+## ANEXO II — ARTIGO 9 - MÉTODOS DE REFRIGERAÇÃO
+
+E F D DK ESP GR I NL P 1. Air chilling Refroidissement à l'air Luftkuehlung Luftkoeling Refrigeración por aire Psyxi me aera Raffreddamento ad aria Luchtkoeling Refrigeração por ventilação 2. Air spray chilling Refroidissement par aspersion ventilée Luft-Sprueh-Kuehlung Luftspraykoeling Refrigeración por aspersión ventilada Psyxi me psekasmo Raffreddamento per aspersione e ventilazione Lucht-sproeikoeling Refrigeração por aspersão e ventilação 3. Immersion chilling Refroidissement par immersion Gegenstrom- Tauchkuehlung Neddypningskoeling Refrigeración por immersión Psyxi me vythisi Raffreddamento per immersione Dompelkoeling Refrigeração por imersão
