@@ -4,4 +4,6 @@
 
 2 - Nos casos referidos no número anterior, são elegíveis as despesas efectuadas após a data de apresentação da candidatura.
 
-3 - Quando se trate de projectos que não tenham sido objecto de candidatura, podem ser consideradas as despesas efectuadas entre 19 de Novembro de 1999 e a entrada em vigor do presente Regulamento, desde que os beneficiários apresentem as candidaturas, de acordo com o presente regime de ajudas, até 31 de Outubro do corrente ano.
+3 - Quando se trate de projectos que não tenham sido objecto de candidatura, podem ser consideradas as despesas efectuadas após 19 de Novembro de 1999, desde que os beneficiários apresentem as candidaturas, de acordo com o presente regime de ajudas, até 31 de Outubro do corrente ano.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-L/2000 - Diário da República n.º 227/2000, 2º Suplemento, Série I-B de 2000-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-l-2000-569898), produz efeitos a partir de 2000-08-06

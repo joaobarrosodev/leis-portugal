@@ -12,4 +12,6 @@ d) Comunidades locais detentoras de terrenos baldios, através dos respectivos �
 
 e) Organismos da administração local;
 
-f) Outras pessoas singulares ou colectivas de direito privado.
+f) Outras pessoas singulares e colectivas de direito privado cujo objecto esteja ligado ao sector florestal.
+
+> Alterado pelo/a [Portaria n.º 1292/2003 - Diário da República n.º 267/2003, Série I-B de 2003-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/1292-2003-445745), em vigor a partir de 2003-11-23
