@@ -1,10 +1,14 @@
 ###### Artigo 1.º
 
-Às empresas que, de 1 de Janeiro de 1999 até 31 de Dezembro de 2002, se reorganizarem em resultado de actos de concentração ou de acordos de cooperação poderão ser concedidos os seguintes benefícios:
+1 - Às empresas que até 31 de Dezembro de 2004 se reorganizarem em resultado de actos de concentração ou de acordos de cooperação podem ser concedidos os seguintes benefícios:
 
 a) Isenção de sisa relativa à transmissão de imóveis necessários à concentração ou à cooperação;
 
-b) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos pela prática de todos os actos inseridos no processo de reorganização.
+b) Isenção de imposto do selo relativamente à transmissão de imóveis ou à constituição, aumento de capital ou do activo de uma sociedade de capitais necessários à concentração ou à cooperação.
+
+2 - O regime previsto no presente diploma é aplicável aos actos de concentração ou acordos de cooperação que envolvam empresas com sede, direcção efectiva ou domicílio em território português, noutro Estado da União Europeia ou, ainda, num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, com excepção das entidades domiciliadas em território sujeito a um regime fiscal privilegiado definido por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 40.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 44.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
