@@ -1,7 +1,5 @@
-###### Artigo 21.º — Disposições transitórias
+###### Artigo 21.º — Data limite para apresentação de candidaturas
 
-1 - No ano de 1994 os processos de candidatura referidos no artigo 17.º serão apresentados até 15 de Setembro.
+A data limite para apresentação de candidaturas ao presente Regime é 30 de Junho de 1999.
 
-2 - Os processos de candidatura apresentados desde o dia 1 de Janeiro de 1994 são enquadrados no presente Regime.
-
-3 - Os processos de candidatura apresentados até 31 de Dezembro de 1993 e transitados para o ano económico seguinte por despacho do Ministro do Mar são abrangidos pelas disposições contidas no presente Regime.
+> Alterado pelo/a 1.º do/a [Portaria n.º 428/98 - Diário da República n.º 170/1998, Série I-B de 1998-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/428-1998-428622), em vigor a partir de 1998-07-30

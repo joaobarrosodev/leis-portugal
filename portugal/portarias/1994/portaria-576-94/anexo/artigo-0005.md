@@ -1,6 +1,6 @@
-###### Artigo 5.º — Critérios de selecção
+###### Artigo 5.º — Critérios de prioridade
 
-Para efeitos de concessão de apoio aos projectos de novas construções, será dada prioridade às candidaturas que satisfaçam as seguintes condições:
+Para efeitos de concessão de apoio aos projectos de novas construções, será dada prioridade às candidaturas que satisfaçam uma ou mais das seguintes condições:
 
 a) Garantam a necessária compatibilidade com as oportunidades de pesca disponíveis;
 
@@ -13,3 +13,5 @@ d) Adoptem adequadas condições de segurança, de higiene e de qualidade no tra
 e) Demonstrem baixos custos de exploração, designadamente de energia e manutenção;
 
 f) Apresentem como contrapartida embarcações com mais idade.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 428/98 - Diário da República n.º 170/1998, Série I-B de 1998-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/428-1998-428622), em vigor a partir de 1998-07-30
