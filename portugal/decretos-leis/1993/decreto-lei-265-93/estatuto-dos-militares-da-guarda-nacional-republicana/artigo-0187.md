@@ -1,0 +1,9 @@
+###### Artigo 187.º — Recurso hierárquico
+
+1 - Quando a reclamação, apresentada nos termos do artigo anterior, não for, no todo ou em parte, atendida, assiste ao reclamante o direito de recurso hierárquico para o chefe imediato daquele que proferiu o acto administrativo em causa, no prazo de 15 dias, contados a partir da data de notificação pessoal ou da publicação oficial da decisão proferida sobre a reclamação.
+
+2 - Não sendo proferida decisão sobre a reclamação no prazo de 15 dias a contar da respectiva apresentação, a mesma é indeferida tacitamente, cabendo recurso hierárquico nos termos do n.º 1 do artigo seguinte.
+
+3 - O recurso hierárquico deve ser decidido no prazo de 15 dias, a contar da data em que o mesmo for recebido pela entidade competente.
+
+4 - Se, no prazo referido no número anterior, não for proferida decisão expressa, o recurso é tacitamente indeferido, cabendo recurso hierárquico para o chefe imediato, até esgotar todos os níveis da hierarquia.
