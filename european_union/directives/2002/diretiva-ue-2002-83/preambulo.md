@@ -1,5 +1,10 @@
-| 19.12.2002 | PT | Jornal Oficial das Comunidades Europeias | L 345/1 |
-| --- | --- | --- | --- |
+> 2002L0083 — PT — 01.05.2004 — 001.001
+
+> Este documento constitui um instrumento de documentação e não vincula as instituições
+
+**Alterado por:**
+
+- [►M1](http://publications.europa.eu/resource/celex/32004L0066) — [DIRECTIVA 2004/66/CE DO CONSELHO de 26 de Abril de 2004](http://publications.europa.eu/resource/celex/32004L0066) — L 168 — 35 — 1.5.2004
 
 DIRECTIVA 2002/83/CE DO PARLAMENTO EUROPEU E DO CONSELHO
 
@@ -9,17 +14,15 @@ relativa aos seguros de vida
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 47.o e o artigo 55.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 47.º e o artigo 55.º,
 
-Tendo em conta a proposta da Comissão[(1)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr1-L_2002345PT.01000101-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social[(2)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr2-L_2002345PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.o do Tratado[(3)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr3-L_2002345PT.01000101-E0003),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A primeira Directiva 79/267/CEE do Conselho, de 5 de Março de 1979, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo de vida e ao seu exercício[(4)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr4-L_2002345PT.01000101-E0004), a segunda Directiva 90/619/CEE do Conselho, de 8 de Novembro de 1990, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo de vida, que fixa as disposições destinadas a facilitar o exercício efectivo da livre prestação de serviços e altera a Directiva 79/267/CEE[(5)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr5-L_2002345PT.01000101-E0005) e a Directiva 92/96/CEE do Conselho, de 10 de Novembro de 1992, que estabelece a coordenação das disposições legislativas, regulamentares e administrativas relativas ao seguro directo de vida, e que altera as Directivas 79/267/CEE e 90/619/CEE (terceira directiva sobre o seguro de vida)[(6)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr6-L_2002345PT.01000101-E0006) foram por diversas vezes alteradas de modo substancial. É conveniente, por uma questão de clareza, e na ocasião de novas alterações, proceder à reformulação das referidas directivas.
+(1) A primeira Directiva 79/267/CEE do Conselho, de 5 de Março de 1979, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo de vida e ao seu exercício ([^4^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0004)), a segunda Directiva 90/619/CEE do Conselho, de 8 de Novembro de 1990, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo de vida, que fixa as disposições destinadas a facilitar o exercício efectivo da livre prestação de serviços e altera a Directiva 79/267/CEE ([^5^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0005)) e a Directiva 92/96/CEE do Conselho, de 10 de Novembro de 1992, que estabelece a coordenação das disposições legislativas, regulamentares e administrativas relativas ao seguro directo de vida, e que altera as Directivas 79/267/CEE e 90/619/CEE (terceira directiva sobre o seguro de vida) ([^6^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0006)) foram por diversas vezes alteradas de modo substancial. É conveniente, por uma questão de clareza, e na ocasião de novas alterações, proceder à reformulação das referidas directivas.
 
 (2) Para facilitar o acesso às actividades de seguro de vida e o seu exercício, é necessário eliminar certas divergências existentes entre as legislações nacionais em matéria de fiscalização. Para atingir esse objectivo, sem contudo deixar de garantir, em todos os Estados-Membros, uma protecção adequada dos segurados e dos beneficiários, convém coordenar as disposições relativas às garantias financeiras exigidas às empresas de seguros de vida.
 
@@ -29,7 +32,7 @@ Considerando o seguinte:
 
 (5) A presente directiva constitui, por conseguinte, um passo importante no sentido da fusão dos mercados nacionais num mercado único integrado e essa fase deve ser completada por outros instrumentos comunitários para garantir a todos os tomadores de seguros a possibilidade de recorrer a qualquer seguradora que tenha a sua sede social na Comunidade e nela exerça a sua actividade em regime de estabelecimento ou em regime de livre prestação, garantindo-lhes simultaneamente uma protecção adequada.
 
-(6) A presente directiva inscreve-se no quadro legislativo comunitário no domínio do seguro de vida que inclui, nomeadamente, a Directiva 91/674/CEE do Conselho, de 19 de Dezembro de 1991, relativa às contas anuais e às contas consolidadas das empresas de seguros[(7)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr7-L_2002345PT.01000101-E0007).
+(6) A presente directiva inscreve-se no quadro legislativo comunitário no domínio do seguro de vida que inclui, nomeadamente, a Directiva 91/674/CEE do Conselho, de 19 de Dezembro de 1991, relativa às contas anuais e às contas consolidadas das empresas de seguros ([^7^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0007)).
 
 (7) O processo adoptado consiste em realizar a harmonização fundamental, necessária e suficiente para alcançar um reconhecimento mútuo das autorizações e dos sistemas de supervisão prudencial, de modo a permitir a concessão de uma autorização única, válida em toda a Comunidade e a aplicação do princípio da supervisão pelo Estado-Membro de origem.
 
@@ -81,23 +84,23 @@ Considerando o seguinte:
 
 (31) As disposições relativas à transferência de carteiras devem ser adaptadas ao regime jurídico de autorização única previsto na presente directiva.
 
-(32) Não se deve permitir às empresas constituídas após as datas referidas no n.o 3 do artigo 18.o a acumulação de actividades de seguro de vida e de seguro não vida. Quanto às empresas que já praticavam essa acumulação nas datas referidas no n.o 3 do artigo 18.o, deverá conceder-se aos Estados-Membros a possibilidade de as autorizarem a continuar a praticá-la, desde que adoptem uma gestão distinta para cada uma das suas actividades, a fim de que os interesses respectivos dos seus segurados no ramo «vida» e no ramo «não vida» sejam salvaguardados e para que as obrigações financeiras mínimas decorrentes de cada uma das actividades não sejam suportadas pela outra actividade. No que se refere a essas mesmas empresas actualmente existentes que praticam a acumulação, deverá, igualmente, conceder-se aos Estados-Membros a possibilidade de exigirem que essas empresas estabelecidas no seu território cessem essa prática. Por outro lado, as empresas especializadas devem ser sujeitas a uma fiscalização especial, sempre que uma empresa de seguros não vida pertença ao mesmo grupo financeiro que uma empresa de seguros de vida.
+(32) Não se deve permitir às empresas constituídas após as datas referidas no n.º 3 do artigo 18.º a acumulação de actividades de seguro de vida e de seguro não vida. Quanto às empresas que já praticavam essa acumulação nas datas referidas no n.º 3 do artigo 18.º, deverá conceder-se aos Estados-Membros a possibilidade de as autorizarem a continuar a praticá-la, desde que adoptem uma gestão distinta para cada uma das suas actividades, a fim de que os interesses respectivos dos seus segurados no ramo «vida» e no ramo «não vida» sejam salvaguardados e para que as obrigações financeiras mínimas decorrentes de cada uma das actividades não sejam suportadas pela outra actividade. No que se refere a essas mesmas empresas actualmente existentes que praticam a acumulação, deverá, igualmente, conceder-se aos Estados-Membros a possibilidade de exigirem que essas empresas estabelecidas no seu território cessem essa prática. Por outro lado, as empresas especializadas devem ser sujeitas a uma fiscalização especial, sempre que uma empresa de seguros não vida pertença ao mesmo grupo financeiro que uma empresa de seguros de vida.
 
 (33) Nenhuma disposição da presente directiva impede uma empresa multiramos de se cindir em duas, praticando uma o seguro de vida e a outra o seguro não vida. Para realizar esta cisão nas melhores condições possíveis é desejável permitir que os Estados-Membros prevejam, na observância das disposições de direito comunitário em matéria de concorrência, um regime fiscal apropriado, respeitante nomeadamente às mais-valias que essa separação possa suscitar.
 
-(34) Os Estados-Membros que o desejem devem ter a possibilidade de conceder a uma mesma empresa autorizações para os ramos a que se refere o anexo I e para as operações de seguros incluídas nos ramos 1 e 2 do anexo da Directiva 73/239/CEE do Conselho, de 24 de Julho de 1973, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo não vida e ao seu exercício[(8)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr8-L_2002345PT.01000101-E0008). No entanto, essa faculdade pode ficar sujeita a determinadas condições em matéria de cumprimento das normas contabilísticas e das regras de liquidação.
+(34) Os Estados-Membros que o desejem devem ter a possibilidade de conceder a uma mesma empresa autorizações para os ramos a que se refere o anexo I e para as operações de seguros incluídas nos ramos 1 e 2 do anexo da Directiva 73/239/CEE do Conselho, de 24 de Julho de 1973, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao acesso à actividade de seguro directo não vida e ao seu exercício ([^8^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0008)). No entanto, essa faculdade pode ficar sujeita a determinadas condições em matéria de cumprimento das normas contabilísticas e das regras de liquidação.
 
 (35) Para a protecção dos segurados, é necessário que todas as empresas de seguros constituam provisões técnicas suficientes. O cálculo dessas provisões baseia-se essencialmente em princípios actuariais. Convém coordenar estes princípios para facilitar o reconhecimento mútuo das disposições prudenciais aplicáveis nos diferentes Estados-Membros.
 
 (36) Por uma questão de prudência, é conveniente proceder a uma coordenação mínima das regras respeitantes à limitação da taxa de juro utilizada para o cálculo das provisões técnicas e para tal e atendendo ao facto de todos os métodos actualmente existentes serem igualmente correctos, prudenciais e equivalentes, afigura-se adequado conferir aos Estados-Membros a possibilidade de escolherem livremente o método a utilizar.
 
-(37) Importa coordenar as regras relativas ao cálculo das provisões técnicas com as regras relativas à diversificação, localização e congruência dos activos representativos, a fim de facilitar o reconhecimento mútuo das disposições dos Estados-Membros. Essa coordenação deve ter em conta a liberalização dos movimentos de capitais prevista no artigo 56.o do Tratado, bem como os trabalhos da Comunidade destinados à realização da união económica e monetária.
+(37) Importa coordenar as regras relativas ao cálculo das provisões técnicas com as regras relativas à diversificação, localização e congruência dos activos representativos, a fim de facilitar o reconhecimento mútuo das disposições dos Estados-Membros. Essa coordenação deve ter em conta a liberalização dos movimentos de capitais prevista no artigo 56.º do Tratado, bem como os trabalhos da Comunidade destinados à realização da união económica e monetária.
 
-(38) O Estado-Membro de origem não pode exigir às empresas de seguros que coloquem os activos representativos das suas provisões técnicas em determinadas categorias de activos, porque essas exigências seriam incompatíveis com a liberalização dos movimentos de capitais prevista no artigo 56.o do Tratado.
+(38) O Estado-Membro de origem não pode exigir às empresas de seguros que coloquem os activos representativos das suas provisões técnicas em determinadas categorias de activos, porque essas exigências seriam incompatíveis com a liberalização dos movimentos de capitais prevista no artigo 56.º do Tratado.
 
 (39) É necessário que as empresas de seguros disponham, para além de provisões técnicas, incluindo as matemáticas, suficientes para fazerem face aos compromissos assumidos, de uma reserva complementar, denominada margem de solvência, representada pelo património livre e, mediante acordo da autoridade competente, por outros elementos implícitos do seu património, que servem de resguardo contra flutuações económicas desfavoráveis. Este requisito é um elemento importante do sistema de supervisão prudencial para a protecção das pessoas seguradas e dos tomadores de seguros. Para garantir que as obrigações impostas nesta matéria sejam determinadas em função de critérios objectivos, colocando em pé de igualdade a concorrência entre empresas do mesmo nível, convém prever que esta margem de solvência esteja em relação com o volume global dos compromissos assumidos pela empresa e com a natureza e a gravidade dos riscos inerentes às diferentes actividades abrangidas pela presente directiva. A margem deve ser diferente consoante se tratar de riscos de investimento, de riscos de mortalidade ou de meros riscos de gestão. Essa margem deve, pois, ser determinada em função das provisões matemáticas e de capitais em risco cobertos pela empresa, de prémios ou quotizações recebidos, e em função unicamente das, provisões como, ainda, em função dos fundos das tontinas.
 
-(40) A Directiva 92/96/CEE prevê uma definição provisória de um mercado regulamentado, até à aprovação da directiva relativa aos serviços de investimento no domínio dos valores mobiliários que harmonizará esse conceito a nível da Comunidade. A Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários[(9)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr9-L_2002345PT.01000101-E0009), prevê uma definição de mercado regulamentado, excluindo, no entanto, do seu âmbito de aplicação as actividades de seguros de vida. Convém aplicar o conceito de mercado regulamentado também às actividades de seguros de vida.
+(40) A Directiva 92/96/CEE prevê uma definição provisória de um mercado regulamentado, até à aprovação da directiva relativa aos serviços de investimento no domínio dos valores mobiliários que harmonizará esse conceito a nível da Comunidade. A Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^9^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0009)), prevê uma definição de mercado regulamentado, excluindo, no entanto, do seu âmbito de aplicação as actividades de seguros de vida. Convém aplicar o conceito de mercado regulamentado também às actividades de seguros de vida.
 
 (41) A lista dos elementos susceptíveis de serem utilizados na constituição da margem de solvência exigida pela presente directiva deve tomar em consideração os novos instrumentos financeiros e as facilidades concedidas às outras instituições financeiras para a constituição dos respectivos fundos próprios. Em face da evolução verificada no mercado quanto à natureza do resseguro contratado pelas seguradoras primárias, as autoridades competentes devem dispor de poderes para diminuir em certas circunstâncias a redução do requisito em matéria de margem de solvência. A fim de melhorar a qualidade da margem de solvência, a possibilidade de incluir lucros futuros na margem de solvência disponível deve ser limitada, ficando subordinada a determinadas condições e sendo suprimida depois de 2009.
 
@@ -135,15 +138,15 @@ Considerando o seguinte:
 
 (58) Convém prever a celebração de acordos de reciprocidade com um ou vários países terceiros, a fim de permitir a flexibilização destas condições especiais, atendendo, no entanto, ao princípio de que as agências e as sucursais destas empresas não devem ter um tratamento mais favorável do que as empresas da Comunidade.
 
-(59) Torna-se necessário prever um procedimento flexível que permita avaliar a reciprocidade com países terceiros numa base comunitária. O objectivo deste procedimento não é fechar os mercados financeiros da Comunidade, mas, como a Comunidade se propõe manter os seus mercados financeiros abertos ao resto do mundo, assegurar a liberalização dos mercados financeiros globais noutros países terceiros. Para o efeito, a presente directiva prevê procedimentos de negociação com países terceiros ou, em último caso, a possibilidade de tomar medidas, que consistirão em suspender novos pedidos de autorização ou em limitar novas autorizações pelo processo de regulamentação previsto no artigo 5.o da Decisão 1999/468/CE do Conselho[(10)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr10-L_2002345PT.01000101-E0010).
+(59) Torna-se necessário prever um procedimento flexível que permita avaliar a reciprocidade com países terceiros numa base comunitária. O objectivo deste procedimento não é fechar os mercados financeiros da Comunidade, mas, como a Comunidade se propõe manter os seus mercados financeiros abertos ao resto do mundo, assegurar a liberalização dos mercados financeiros globais noutros países terceiros. Para o efeito, a presente directiva prevê procedimentos de negociação com países terceiros ou, em último caso, a possibilidade de tomar medidas, que consistirão em suspender novos pedidos de autorização ou em limitar novas autorizações pelo processo de regulamentação previsto no artigo 5.º da Decisão 1999/468/CE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0010)).
 
 (60) A presente directiva deve prever disposições relativas às provas de honorabilidade e de inexistência de falência.
 
 (61) A fim de clarificar o regime jurídico aplicável às actividades de seguros de vida abrangidas pela presente directiva, é conveniente adaptar algumas disposições das Directivas 79/267/CEE, 90/619/CEE e 92/96/CEE. Para esse efeito, é conveniente adaptar algumas disposições relativas ao estabelecimento da margem de solvência e aos direitos adquiridos pelas sucursais de empresas de seguros constituídas antes de 1 de Julho de 1994. É, também, conveniente determinar o conteúdo do programa de actividades das sucursais das empresas de seguros de países terceiros estabelecidas na Comunidade.
 
-(62) Pode vir a ser necessário introduzir periodicamente alterações técnicas às regras de execução previstas na presente directiva, de modo a ter em conta a evolução futura no sector dos seguros. A Comissão procederá a essas alterações, sempre que necessário, após ter consultado o Comité de Seguros criado pela Directiva 91/675/CEE do Conselho[(11)](http://publications.europa.eu/resource/cellar/3c3a1f86-1504-435e-bb3c-b525b971221b.0010.05/DOC_1#ntr11-L_2002345PT.01000101-E0011), no âmbito dos poderes de execução conferidos à Comissão pelas disposições do Tratado. Essas medidas, de carácter geral nos termos do artigo 2.o da Decisão 1999/468/CE, devem ser aprovadas pelo processo de regulamentação previsto no artigo 5.o da referida decisão.
+(62) Pode vir a ser necessário introduzir periodicamente alterações técnicas às regras de execução previstas na presente directiva, de modo a ter em conta a evolução futura no sector dos seguros. A Comissão procederá a essas alterações, sempre que necessário, após ter consultado o Comité de Seguros criado pela Directiva 91/675/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0011)), no âmbito dos poderes de execução conferidos à Comissão pelas disposições do Tratado. Essas medidas, de carácter geral nos termos do artigo 2.º da Decisão 1999/468/CE, devem ser aprovadas pelo processo de regulamentação previsto no artigo 5.º da referida decisão.
 
-(63) Nos termos do artigo 15.o do Tratado, é conveniente ter em conta a amplitude do esforço de certas economias que apresentam diferenças de desenvolvimento. Por conseguinte, certos Estados-Membros devem poder adoptar um regime transitório que permita uma aplicação gradual da presente directiva.
+(63) Nos termos do artigo 15.º do Tratado, é conveniente ter em conta a amplitude do esforço de certas economias que apresentam diferenças de desenvolvimento. Por conseguinte, certos Estados-Membros devem poder adoptar um regime transitório que permita uma aplicação gradual da presente directiva.
 
 (64) As Directivas 79/267/CEE e 90/619/CEE concedem uma derrogação especial às empresas já constituídas à data de aprovação destas directivas. Essas empresas modificaram posteriormente a sua estrutura. Por conseguinte, essa norma derrogatória deixou de se justificar.
 
@@ -151,287 +154,100 @@ Considerando o seguinte:
 
 ADOPTARAM A PRESENTE DIRECTIVA:
 
-| TÍTULO I | DEFINIÇÕES E ÂMBITO DE APLICAÇÃO | 10 |
-| --- | --- | --- |
-
-| Artigo 1.o | Definições | 10 |
-| --- | --- | --- |
-
-| Artigo 2.o | Âmbito de aplicação | 11 |
-| --- | --- | --- |
-
-| Artigo 3.o | Actividades e organismos não abrangidos | 11 |
-| --- | --- | --- |
-
-| TÍTULO II | ACESSO À ACTIVIDADE DE SEGURO DE VIDA | 12 |
-| --- | --- | --- |
-
-| Artigo 4.o | Princípio de autorização | 12 |
-| --- | --- | --- |
-
-| Artigo 5.o | Âmbito da autorização | 12 |
-| --- | --- | --- |
-
-| Artigo 6.o | Condições de obtenção da autorização | 12 |
-| --- | --- | --- |
-
-| Artigo 7.o | Programa de actividades | 13 |
-| --- | --- | --- |
-
-| Artigo 8.o | Accionistas e associados qualificados | 14 |
-| --- | --- | --- |
-
-| Artigo 9.o | Recusa de autorização | 14 |
-| --- | --- | --- |
-
-| TÍTULO III | CONDIÇÕES DE EXERCÍCIO DA ACTIVIDADE DE SEGUROS | 14 |
-| --- | --- | --- |
-
-| Capítulo 1 | Princípios e métodos da supervisão financeira | 14 |
-| --- | --- | --- |
-
-| Artigo 10.o | Autoridades competentes e objectivo da supervisão | 14 |
-| --- | --- | --- |
-
-| Artigo 11.o | Supervisão das sucursais estabelecidas noutros Estados-Membros | 14 |
-| --- | --- | --- |
-
-| Artigo 12.o | Proibição de cessão obrigatória aos organismos públicos | 14 |
-| --- | --- | --- |
-
-| Artigo 13.o | Contabilidade, informações prudenciais e estatísticas – poder de fiscalização | 14 |
-| --- | --- | --- |
-
-| Artigo 14.o | Transferência de carteira | 15 |
-| --- | --- | --- |
-
-| Artigo 15.o | Participação qualificada | 15 |
-| --- | --- | --- |
-
-| Artigo 16.o | Sigilo profissional | 16 |
-| --- | --- | --- |
-
-| Artigo 17.o | Função dos auditores | 18 |
-| --- | --- | --- |
-
-| Artigo 18.o | Prática simultânea de seguro de vida e de não vida | 18 |
-| --- | --- | --- |
-
-| Artigo 19.o | Gestão separada dos seguros de vida e não vida | 19 |
-| --- | --- | --- |
-
-| Capítulo 2 | Regras relativas às provisões técnicas è à sua representação | 19 |
-| --- | --- | --- |
-
-| Artigo 20.o | Constituição de provisões | 19 |
-| --- | --- | --- |
-
-| Artigo 21.o | Prémios dos novos contratos | 21 |
-| --- | --- | --- |
-
-| Artigo 22.o | Activos representativos das provisões técnicas | 21 |
-| --- | --- | --- |
-
-| Artigo 23.o | Categorias de activos admitidos | 21 |
-| --- | --- | --- |
-
-| Artigo 24.o | Regras de diversificação dos investimentos | 22 |
-| --- | --- | --- |
-
-| Artigo 25.o | Contratos ligados ao OICVM ou a um índice de acções | 23 |
-| --- | --- | --- |
-
-| Artigo 26.o | Regras de congruência | 24 |
-| --- | --- | --- |
-
-| Capítulo 3 | Regras relativas à margem de solvência e aos fundos de garantia | 24 |
-| --- | --- | --- |
-
-| Artigo 27.o | Margem de solvência disponível | 24 |
-| --- | --- | --- |
-
-| Artigo 28.o | Margem de solvência exigível | 25 |
-| --- | --- | --- |
-
-| Artigo 29.o | Fundo de garantia | 26 |
-| --- | --- | --- |
-
-| Artigo 30.o | Revisão do montante do fundo de garantia | 26 |
-| --- | --- | --- |
-
-| Artigo 31.o | Activos não utilizados para a cobertura das provisões técnicas | 26 |
-| --- | --- | --- |
-
-| Capítulo 4 | Direito dos contratos e das condições de seguros | 27 |
-| --- | --- | --- |
-
-| Artigo 32.o | Lei aplicável | 27 |
-| --- | --- | --- |
-
-| Artigo 33.o | Interesse geral | 27 |
-| --- | --- | --- |
-
-| Artigo 34.o | Regras relativas às condições de seguros e de tarifas | 27 |
-| --- | --- | --- |
-
-| Artigo 35.o | Período de renúncia | 27 |
-| --- | --- | --- |
-
-| Artigo 36.o | Informação ao tomador | 27 |
-| --- | --- | --- |
-
-| Capítulo 5 | Empresas de seguros em dificuldade ou em situação irregular | 28 |
-| --- | --- | --- |
-
-| Artigo 37.o | Empresa de seguros em dificuldade | 28 |
-| --- | --- | --- |
-
-| Artigo 38.o | Plano de recuperação financeira | 28 |
-| --- | --- | --- |
-
-| Artigo 39.o | Revogação da autorização | 29 |
-| --- | --- | --- |
-
-| TÍTULO IV | DISPOSIÇÕES RELATIVAS AO DIREITO DE ESTABELECIMENTO E À LIVRE PRESTAÇÃO DE | 29 |
-| --- | --- | --- |
-
-| Artigo 40.o | Condições para o estabelecimento de uma sucursal | 29 |
-| --- | --- | --- |
-
-| Artigo 41.o | Livre prestação de serviços: notificação prévia ao Estado-Membro de origem | 30 |
-| --- | --- | --- |
-
-| Artigo 42.o | Livre prestação de serviços: notificação pelo Estado-Membro de origem | 30 |
-| --- | --- | --- |
-
-| Artigo 43.o | Livre prestação de serviços: alteração da natureza das | 30 |
-| --- | --- | --- |
-
-| Artigo 44.o | Idioma | 30 |
-| --- | --- | --- |
-
-| Artigo 45.o | Regras relativas às condições de seguros e de tarifas | 30 |
-| --- | --- | --- |
-
-| Artigo 46.o | Incumprimento das normas legais pelas empresas de seguros | 30 |
-| --- | --- | --- |
-
-| Artigo 47.o | Publicidade | 31 |
-| --- | --- | --- |
-
-| Artigo 48.o | Liquidação | 31 |
-| --- | --- | --- |
-
-| Artigo 49.o | Informações estatísticas sobre actividades transfronteiriças | 31 |
-| --- | --- | --- |
-
-| Artigo 50.o | Imposto sobre os prémios | 31 |
-| --- | --- | --- |
-
-| TÍTULO V | REGRAS APLICÁVEIS ÀS AGÊNCIAS OU SUCURSAIS ESTABELECIDAS NO INTERIOR DA COMUNIDADE E DE EMPRESAS, DE SEDE SOCIAL FORA DA COMUNIDADE | 32 |
-| --- | --- | --- |
-
-| Artigo 51.o | Princípios e condições de autorização | 32 |
-| --- | --- | --- |
-
-| Artigo 52.o | Disposições aplicáveis às sucursais das empresas de países terceiros | 32 |
-| --- | --- | --- |
-
-| Artigo 53.o | Transferência de carteira | 33 |
-| --- | --- | --- |
-
-| Artigo 54.o | Constituição de provisões técnicas | 33 |
-| --- | --- | --- |
-
-| Artigo 55.o | Margem de solvência e fundos de garantia | 33 |
-| --- | --- | --- |
-
-| Artigo 56.o | Facilidades para empresas autorizadas em vários Estados-Membros | 34 |
-| --- | --- | --- |
-
-| Artigo 57.o | Acordos com países terceiros | 34 |
-| --- | --- | --- |
-
-| TÍTULO VI | REGRAS APLICÁVEIS ÀS FILIAIS DE UMA EMPRESA-MÃE SUJEITA À ORDEM JURÍDICA DE UM PAÍS TERCEIRO E À AQUISIÇÃO DE PARTICIPAÇÕES POR ESSA EMPRESA-MÃE | 34 |
-| --- | --- | --- |
-
-| Artigo 58.o | Informação dos Estados-Membros à Comissão | 34 |
-| --- | --- | --- |
-
-| Artigo 59.o | Tratamento dado por países terceiros a empresas de seguros comunitárias | 34 |
-| --- | --- | --- |
-
-| TÍTULO VII | DISPOSIÇÕES TRANSITÓRIAS E DIVERSAS | 35 |
-| --- | --- | --- |
-
-| Artigo 60.o | Derrogações e supressão de medidas restritivas | 35 |
-| --- | --- | --- |
-
-| Artigo 61.o | Prova de honorabilidade | 35 |
-| --- | --- | --- |
-
-| TÍTULO VIII | DISPOSIÇÕES FINAIS | 36 |
-| --- | --- | --- |
-
-| Artigo 62.o | Cooperação entre os Estados-Membros e a Comissão | 36 |
-| --- | --- | --- |
-
-| Artigo 63.o | Relatório sobre o desenvolvimento do mercado em livre prestação de serviços | 36 |
-| --- | --- | --- |
-
-| Artigo 64.o | Adaptação técnica | 36 |
-| --- | --- | --- |
-
-| Artigo 65.o | Procedimento do comité | 36 |
-| --- | --- | --- |
-
-| Artigo 66.o | Direitos adquiridos pelas sucursais e empresas de seguros existentes | 36 |
-| --- | --- | --- |
-
-| Artigo 67.o | Recurso judicial | 37 |
-| --- | --- | --- |
-
-| Artigo 68.o | Revisão dos montantes em ecus | 37 |
-| --- | --- | --- |
-
-| Artigo 69.o | Aplicação de novas medidas | 37 |
-| --- | --- | --- |
-
-| Artigo 70.o | Notificação da Comissão | 37 |
-| --- | --- | --- |
-
-| Artigo 71.o | Período transitório para o n.### 6 do artigo 3.### e para os artigos 27.o, 28..o, 29..o,30..o e 38..o. | 37 |
-| --- | --- | --- |
-
-| Artigo 72.o | Directivas revogadas e suas correlações com a presente directiva | 37 |
-| --- | --- | --- |
-
-| Artigo 73.o | Entrada em vigor | 38 |
-| --- | --- | --- |
-
-| Artigo 74.o | Destinatários | 38 |
-| --- | --- | --- |
-
-| Anexo I | Classificação por ramo | 39 |
-| --- | --- | --- |
-
-| Anexo II | Regras de congruência | 39 |
-| --- | --- | --- |
-
-| Anexo III | Informação ao tomador | 40 |
-| --- | --- | --- |
-
-| Anexo IV |  | 41 |
-| --- | --- | --- |
-
-| Anexo V |  | 45 |
-| --- | --- | --- |
-
-| Parte A | Directivas revogadas com as respectivas alterações (referidas no artigo 72.o) | 45 |
-| --- | --- | --- |
-
-| Parte B | Prazos de transposição (referidos no artigo 72.o) | 45 |
-| --- | --- | --- |
-
-| Anexo VI | Quadro de correspondência | 46 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| TÍTULO I | DEFINIÇÕES E ÂMBITO DE APLICAÇÃO |
+| Artigo 1.º | Definições |
+| Artigo 2.º | Âmbito de aplicação |
+| Artigo 3.º | Actividades e organismos não abrangidos |
+| TÍTULO II | ACESSO À ACTIVIDADE DE SEGURO DE VIDA |
+| Artigo 4.º | Princípio de autorização |
+| Artigo 5.º | Âmbito da autorização |
+| Artigo 6.º | Condições de obtenção da autorização |
+| Artigo 7.º | Programa de actividades |
+| Artigo 8.º | Accionistas e associados qualificados |
+| Artigo 9.º | Recusa de autorização |
+| TÍTULO III | CONDIÇÕES DE EXERCÍCIO DA ACTIVIDADE DE SEGUROS |
+| Capítulo 1 | **Princípios e métodos da supervisão financeira** |
+| Artigo 10.º | Autoridades competentes e objectivo da supervisão |
+| Artigo 11.º | Supervisão das sucursais estabelecidas noutros Estados-Membros |
+| Artigo 12.º | Proibição de cessão obrigatória aos organismos públicos |
+| Artigo 13.º | Contabilidade, informações prudenciais e estatísticas – poder de fiscalização |
+| Artigo 14.º | Transferência de carteira |
+| Artigo 15.º | Participação qualificada |
+| Artigo 16.º | Sigilo profissional |
+| Artigo 17.º | Função dos auditores |
+| Artigo 18.º | Prática simultânea de seguro de vida e de não vida |
+| Artigo 19.º | Gestão separada dos seguros de vida e não vida |
+| Capítulo 2 | **Regras relativas às provisões técnicas è à sua representação** |
+| Artigo 20.º | Constituição de provisões |
+| Artigo 21.º | Prémios dos novos contratos |
+| Artigo 22.º | Activos representativos das provisões técnicas |
+| Artigo 23.º | Categorias de activos admitidos |
+| Artigo 24.º | Regras de diversificação dos investimentos |
+| Artigo 25.º | Contratos ligados ao OICVM ou a um índice de acções |
+| Artigo 26.º | Regras de congruência |
+| Capítulo 3 | **Regras relativas à margem de solvência e aos fundos de garantia** |
+| Artigo 27.º | Margem de solvência disponível |
+| Artigo 28.º | Margem de solvência exigível |
+| Artigo 29.º | Fundo de garantia |
+| Artigo 30.º | Revisão do montante do fundo de garantia |
+| Artigo 31.º | Activos não utilizados para a cobertura das provisões técnicas |
+| Capítulo 4 | **Direito dos contratos e das condições de seguros** |
+| Artigo 32.º | Lei aplicável |
+| Artigo 33.º | Interesse geral |
+| Artigo 34.º | Regras relativas às condições de seguros e de tarifas |
+| Artigo 35.º | Período de renúncia |
+| Artigo 36.º | Informação ao tomador |
+| Capítulo 5 | **Empresas de seguros em dificuldade ou em situação irregular** |
+| Artigo 37.º | Empresa de seguros em dificuldade |
+| Artigo 38.º | Plano de recuperação financeira |
+| Artigo 39.º | Revogação da autorização |
+| TÍTULO IV | DISPOSIÇÕES RELATIVAS AO DIREITO DE ESTABELECIMENTO E À LIVRE PRESTAÇÃO DE |
+| Artigo 40.º | Condições para o estabelecimento de uma sucursal |
+| Artigo 41.º | Livre prestação de serviços: notificação prévia ao Estado-Membro de origem |
+| Artigo 42.º | Livre prestação de serviços: notificação pelo Estado-Membro de origem |
+| Artigo 43.º | Livre prestação de serviços: alteração da natureza das |
+| Artigo 44.º | Idioma |
+| Artigo 45.º | Regras relativas às condições de seguros e de tarifas |
+| Artigo 46.º | Incumprimento das normas legais pelas empresas de seguros |
+| Artigo 47.º | Publicidade |
+| Artigo 48.º | Liquidação |
+| Artigo 49.º | Informações estatísticas sobre actividades transfronteiriças |
+| Artigo 50.º | Imposto sobre os prémios |
+| TÍTULO V | REGRAS APLICÁVEIS ÀS AGÊNCIAS OU SUCURSAIS ESTABELECIDAS NO INTERIOR DA COMUNIDADE E DE EMPRESAS, DE SEDE SOCIAL FORA DA COMUNIDADE |
+| Artigo 51.º | Princípios e condições de autorização |
+| Artigo 52.º | Disposições aplicáveis às sucursais das empresas de países terceiros |
+| Artigo 53.º | Transferência de carteira |
+| Artigo 54.º | Constituição de provisões técnicas |
+| Artigo 55.º | Margem de solvência e fundos de garantia |
+| Artigo 56.º | Facilidades para empresas autorizadas em vários Estados-Membros |
+| Artigo 57.º | Acordos com países terceiros |
+| TÍTULO VI | REGRAS APLICÁVEIS ÀS FILIAIS DE UMA EMPRESA-MÃE SUJEITA À ORDEM JURÍDICA DE UM PAÍS TERCEIRO E À AQUISIÇÃO DE PARTICIPAÇÕES POR ESSA EMPRESA-MÃE |
+| Artigo 58.º | Informação dos Estados-Membros à Comissão |
+| Artigo 59.º | Tratamento dado por países terceiros a empresas de seguros comunitárias |
+| TÍTULO VII | DISPOSIÇÕES TRANSITÓRIAS E DIVERSAS |
+| Artigo 60.º | Derrogações e supressão de medidas restritivas |
+| Artigo 61.º | Prova de honorabilidade |
+| TÍTULO VIII | DISPOSIÇÕES FINAIS |
+| Artigo 62.º | Cooperação entre os Estados-Membros e a Comissão |
+| Artigo 63.º | Relatório sobre o desenvolvimento do mercado em livre prestação de serviços |
+| Artigo 64.º | Adaptação técnica |
+| Artigo 65.º | Procedimento do comité |
+| Artigo 66.º | Direitos adquiridos pelas sucursais e empresas de seguros existentes |
+| Artigo 67.º | Recurso judicial |
+| Artigo 68.º | Revisão dos montantes em ecus |
+| Artigo 69.º | Aplicação de novas medidas |
+| Artigo 70.º | Notificação da Comissão |
+| Artigo 71.º | Período transitório para o n.### 6 do artigo 3.### e para os artigos 27.º, 28..º, 29..º,30..º e 38..º. |
+| Artigo 72.º | Directivas revogadas e suas correlações com a presente directiva |
+| Artigo 73.º | Entrada em vigor |
+| Artigo 74.º | Destinatários |
+| Anexo I | Classificação por ramo |
+| Anexo II | Regras de congruência |
+| Anexo III | Informação ao tomador |
+| Anexo IV |  |
+| Anexo V |  |
+| Parte A | Directivas revogadas com as respectivas alterações (referidas no artigo 72.º) |
+| Parte B | Prazos de transposição (referidos no artigo 72.º) |
+| Anexo VI | Quadro de correspondência |

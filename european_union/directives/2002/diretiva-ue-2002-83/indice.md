@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-## TÍTULO I — DEFINIÇÕES E ÂMBITO DE APLICAÇÃO
+## TÍTULO I
+
+### DEFINIÇÕES E ÂMBITO DE APLICAÇÃO
 
 [Artigo 1.º — Definições](artigo-0001.md)
 
@@ -10,7 +12,9 @@
 
 [Artigo 3.º — Actividades e organismos não abrangidos](artigo-0003.md)
 
-## TÍTULO II — ACESSO À ACTIVIDADE DE SEGURO DE VIDA
+## TÍTULO II
+
+### ACESSO À ACTIVIDADE DE SEGURO DE VIDA
 
 [Artigo 4.º — Princípio de autorização](artigo-0004.md)
 
@@ -24,9 +28,13 @@
 
 [Artigo 9.º — Recusa de autorização](artigo-0009.md)
 
-## TÍTULO III — CONDIÇÕES DE EXERCÍCIO DA ACTIVIDADE DE SEGUROS
+## TÍTULO III
 
-### CAPÍTULO 1 — PRINCÍPIOS E MÉTODOS DA SUPERVISÃO FINANCEIRA
+### CONDIÇÕES DE EXERCÍCIO DA ACTIVIDADE DE SEGUROS
+
+## CAPÍTULO 1
+
+### PRINCÍPIOS E MÉTODOS DA SUPERVISÃO FINANCEIRA
 
 [Artigo 10.º — Autoridades competentes e objectivo da supervisão](artigo-0010.md)
 
@@ -48,7 +56,9 @@
 
 [Artigo 19.º — Gestão separada dos seguros de vida e não vida](artigo-0019.md)
 
-### CAPÍTULO 2 — REGRAS RELATIVAS ÀS PROVISÕES TÉCNICAS E À SUA REPRESENTAÇÃO
+## CAPÍTULO 2
+
+### REGRAS RELATIVAS ÀS PROVISÕES TÉCNICAS E À SUA REPRESENTAÇÃO
 
 [Artigo 20.º — Constituição de provisões técnicas](artigo-0020.md)
 
@@ -64,7 +74,9 @@
 
 [Artigo 26.º — Regras de congruência](artigo-0026.md)
 
-### CAPÍTULO 3 — REGRAS RELATIVAS À MARGEM DE SOLVÊNCIA E AOS FUNDOS DE GARANTIA
+## CAPÍTULO 3
+
+### REGRAS RELATIVAS À MARGEM DE SOLVÊNCIA E AOS FUNDOS DE GARANTIA
 
 [Artigo 27.º — Margem de solvência disponível](artigo-0027.md)
 
@@ -76,7 +88,9 @@
 
 [Artigo 31.º — Activos não utilizados para a cobertura das provisões técnicas](artigo-0031.md)
 
-### CAPÍTULO 4 — DIREITO DOS CONTRATOS E DAS CONDIÇÕES DE SEGUROS
+## CAPÍTULO 4
+
+### DIREITO DOS CONTRATOS E DAS CONDIÇÕES DE SEGUROS
 
 [Artigo 32.º — Lei aplicável](artigo-0032.md)
 
@@ -88,7 +102,9 @@
 
 [Artigo 36.º — Informação ao tomador](artigo-0036.md)
 
-### CAPÍTULO 5 — EMPRESAS DE SEGUROS EM DIFICULDADE OU EM SITUAÇÃO IRREGULAR
+## CAPÍTULO 5
+
+### EMPRESAS DE SEGUROS EM DIFICULDADE OU EM SITUAÇÃO IRREGULAR
 
 [Artigo 37.º — Empresa de seguros em dificuldade](artigo-0037.md)
 
@@ -96,7 +112,9 @@
 
 [Artigo 39.º — Revogação da autorização](artigo-0039.md)
 
-## TÍTULO IV — DISPOSIÇÕES RELATIVAS AO DIREITO DE ESTABELECIMENTO E À LIVRE PRESTAÇÃO DE SERVIÇOS
+## TÍTULO IV
+
+### DISPOSIÇÕES RELATIVAS AO DIREITO DE ESTABELECIMENTO E À LIVRE PRESTAÇÃO DE SERVIÇOS
 
 [Artigo 40.º — Condições para o estabelecimento de uma sucursal](artigo-0040.md)
 
@@ -120,7 +138,9 @@
 
 [Artigo 50.º — Imposto sobre os prémios](artigo-0050.md)
 
-## TÍTULO V — REGRAS APLICÁVEIS ÀS AGÊNCIAS OU SUCURSAIS ESTABELECIDAS NO INTERIOR DA COMUNIDADE, DE EMPRESAS COM SEDE SOCIAL E FORA DA COMUNIDADE
+## TÍTULO V
+
+### REGRAS APLICÁVEIS ÀS AGÊNCIAS OU SUCURSAIS ESTABELECIDAS NO INTERIOR DA COMUNIDADE, DE EMPRESAS COM SEDE SOCIAL E FORA DA COMUNIDADE
 
 [Artigo 51.º — Princípios e condições de autorização](artigo-0051.md)
 
@@ -136,19 +156,25 @@
 
 [Artigo 57.º — Acordos com países terceiros](artigo-0057.md)
 
-## TÍTULO VI — REGRAS APLICÁVEIS ÀS FILIAIS DE UMA EMPRESA-MÃE SUJEITA À ORDEM JURÍDICA DE UM PAÍS TERCEIRO E À AQUISIÇÃO DE PARTICIPAÇÕES POR ESSA EMPRESA-MÃE
+## TÍTULO VI
+
+### REGRAS APLICÁVEIS ÀS FILIAIS DE UMA EMPRESA-MÃE SUJEITA À ORDEM JURÍDICA DE UM PAÍS TERCEIRO E À AQUISIÇÃO DE PARTICIPAÇÕES POR ESSA EMPRESA-MÃE
 
 [Artigo 58.º — Informação dos Estados-Membros à Comissão](artigo-0058.md)
 
 [Artigo 59.º — Tratamento dado por países terceiros a empresas de seguros comunitárias](artigo-0059.md)
 
-## TÍTULO VII — DISPOSIÇÕES TRANSITÓRIAS E DIVERSAS
+## TÍTULO VII
+
+### DISPOSIÇÕES TRANSITÓRIAS E DIVERSAS
 
 [Artigo 60.º — Derrogações e supressão de medidas restritivas](artigo-0060.md)
 
 [Artigo 61.º — Prova de honorabilidade](artigo-0061.md)
 
-## TÍTULO VIII — DISPOSIÇÕES FINAIS
+## TÍTULO VIII
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 62.º — Cooperação entre os Estados-Membros e a Comissão](artigo-0062.md)
 
@@ -168,7 +194,7 @@
 
 [Artigo 70.º — Notificação da Comissão](artigo-0070.md)
 
-[Artigo 71.º — Período transitório para o n.o 6 do artigo 3.o e para os artigos 27.o, 28.o, 29.o, 30.o e 38.o](artigo-0071.md)
+[Artigo 71.º — Período transitório para o n.º 6 do artigo 3.º e para os artigos 27.º, 28.º, 29.º, 30.º e 38.º](artigo-0071.md)
 
 [Artigo 72.º — Directivas revogadas e suas correlações com a presente directiva](artigo-0072.md)
 
@@ -176,16 +202,70 @@
 
 [Artigo 74.º — Destinatários](artigo-0074.md)
 
-[ANEXO I — Classificação por ramo](anexo-i/anexo.md)
+[A. Antes da celebração do contrato](a-antes-da-celebracao-do-contrato.md)
 
-[ANEXO II — Regras de congruência](anexo-ii/anexo.md)
+[B. Durante a vigência do contrato](b-durante-a-vigencia-do-contrato.md)
 
-[ANEXO III — Informação ao tomador](anexo-iii/anexo.md)
+[1. Sigilo profissional](1-sigilo-profissional.md)
 
-[ANEXO IV](anexo-iv/anexo.md)
+[2. Actividades e organismos não abrangidos pela presente directiva](2-actividades-e-organismos-nao-abrangidos-pela-presente-dire.md)
 
-[ANEXO V — Parte A](anexo-v/anexo.md)
+### 3. Até 1 de Janeiro de 2004, os Estados-Membros devem aplicar as disposições seguintes:
 
-[Parte B — Prazos de transposição](anexo-v/parte-b.md)
+[A. Margem de solvência](a-margem-de-solvencia.md)
 
-[ANEXO VI — Quadro de correspondência](anexo-vi/anexo.md)
+[B. Margem de solvência mínima](b-margem-de-solvencia-minima.md)
+
+[C. Fundos de garantia](c-fundos-de-garantia.md)
+
+### Parte A
+
+### Directivas revogadas e respectivas alterações sucessivas (referidas no artigo 72.º)
+
+[Directiva 79/267/CEE do Conselho](directiva-79-267-cee-do-conselho.md)
+
+[Segunda Directiva 90/619/CEE do Conselho](segunda-directiva-90-619-cee-do-conselho.md)
+
+[Terceira Directiva 92/96/CEE do Conselho](terceira-directiva-92-96-cee-do-conselho.md)
+
+### Parte B
+
+### Prazos de transposição
+
+[(referidos no artigo 72.º)](referidos-no-artigo-72-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0002)) JO C 123 de 25.4.2001, p. 24.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Março de 2001 (JO C 343 de 5.12.2001, p. 202), posição comum do Conselho de 27 de Maio de 2002 (JO C 170 E de 16.7.2002, p. 45), e decisão do Parlamento Europeu de 25 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0004)) JO L 63 de 13.3.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/12/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 11).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0005)) JO L 330 de 29.11.1990, p. 50. Directiva alterada pela Directiva 92/96/CEE (JO L 360 de 9.12.1992, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0006)) JO L 360 de 9.12.1992, p. 1. Directiva alterada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0007)) JO L 374 de 31.12.1991, p. 7.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0008)) JO L 228 de 16.8.1973, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2002/13/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 17).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0009)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0011)) JO L 374 de 31.12.1991, p. 32.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0012)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0013)) JO L 184 de 6.7.2001, p. 1.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0014)) JO L 126 de 12.5.1984, p. 20.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0015)) JO L 222 de 14.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE (JO L 283 de 27.10.2001, p. 28).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0016)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2001/108/CE do Parlamento Europeu e do Conselho (JO L 41 de 13.2.2002, p. 35).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#src.E0017)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).

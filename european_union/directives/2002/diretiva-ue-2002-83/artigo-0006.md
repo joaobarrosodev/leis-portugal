@@ -2,13 +2,17 @@
 
 1. O Estado-Membro de origem exige que as empresas de seguros que solicitem a autorização:
 
-a) Adoptem uma das seguintes formas: — no que diz respeito ao Reino da Bélgica: «société anonyme/naamloze vennootschap», «société en commandite par actions/commanditaire vennootschap op aandelen», «association d'assurance mutuelle/onderlinge verzekeringsvereniging», «société coopérative/coöperatieve vennootschap», — no que diz respeito ao Reino da Dinamarca: «aktieselskaber», «gensidige selskaber», «pensionskasser omfattet af lov om forsikringsvirksomhed (tværgäende pensionskasser)», — no que diz respeito à República Federal da Alemanha: «Aktiengesellschaft», «Versicherungsverein auf Gegenseitigkeit», «Öffentlich-rechtliches Wettbewerbsversicherungsunternehmen», — no que diz respeito à República Francesa: «société anonyme, société d'assurance mutuelle», «institution de prévoyance régie par le code de la sécurité sociale», «institution de prévoyance régie par le code rural ainsi que mutuelles régies par le code de la mutualité», — no que diz respeito à Irlanda: «incorporated companies limited by shares or by guarantee or unlimited», «societies registered under the Industrial and Provident Societies Acts», «societies registered under the Friendly Societies Acts», — no que diz respeito à República Italiana: «società per azioni», «società cooperativa», «mutua di assicurazione», — no que diz respeito ao Grão-Ducado do Luxemburgo: «société anonyme», «société en commandite par actions», «association d'assurances mutuelles», «société coopérative», — no que diz respeito ao Reino dos Países Baixos: «naamloze vennootschap», «onderlinge waarborgmaatschappij», — no que diz respeito ao Reino Unido: «incorporated companies limited by shares or by guarantee or unlimited», «societies registered under the industrial and Provident Societies Acts», «societies registered or incorporated under the Friendly Societies Acts», «the association of underwriters known as Lloyd's», — no que diz respeito à República Helénica: «ανώνυμη εταιρία», — no que diz respeito ao Reino de Espanha: «sociedad anónima», «sociedad mutua», «sociedad cooperativa», — no que diz respeito à República Portuguesa: «sociedade anónima», «mútua de seguros», — no que diz respeito à República da Áustria: «Aktiengesellschaft, Versicherungsverein auf Gegenseitigkeit», — no que diz respeito à República da Finlândia: «keskinäinen vakuutusosyhtiö/ömsesidigt försäkringsbolag», «vakuutusosakeyhtiö/försäkringsbolag», vakuutusyhdistys/försäkringsförening, — no que diz respeito ao Reino da Suécia: «försäkringsaktiebolag», «ömsesidiga försäkringsbolag», «understödsföreningar» Uma empresa de seguros pode igualmente adoptar a forma de sociedade europeia, quando esta tiver sido criada. Por outro lado, os Estados-Membros podem criar, se necessário, empresas de direito público, desde que tenham por objectivo fazer operações de seguros em condições equivalentes às das empresas de direito privado;
+a) Adoptem uma das seguintes formas:
 
 — no que diz respeito ao Reino da Bélgica: «société anonyme/naamloze vennootschap», «société en commandite par actions/commanditaire vennootschap op aandelen», «association d'assurance mutuelle/onderlinge verzekeringsvereniging», «société coopérative/coöperatieve vennootschap»,
+
+— no que diz respeito à República Checa: «akciová společnost», «družstvo»,
 
 — no que diz respeito ao Reino da Dinamarca: «aktieselskaber», «gensidige selskaber», «pensionskasser omfattet af lov om forsikringsvirksomhed (tværgäende pensionskasser)»,
 
 — no que diz respeito à República Federal da Alemanha: «Aktiengesellschaft», «Versicherungsverein auf Gegenseitigkeit», «Öffentlich-rechtliches Wettbewerbsversicherungsunternehmen»,
+
+— no que diz respeito à República da Estónia: «aktsiaselts»,
 
 — no que diz respeito à República Francesa: «société anonyme, société d'assurance mutuelle», «institution de prévoyance régie par le code de la sécurité sociale», «institution de prévoyance régie par le code rural ainsi que mutuelles régies par le code de la mutualité»,
 
@@ -16,7 +20,17 @@ a) Adoptem uma das seguintes formas: — no que diz respeito ao Reino da Bélgic
 
 — no que diz respeito à República Italiana: «società per azioni», «società cooperativa», «mutua di assicurazione»,
 
+— no que diz respeito à República de Chipre: «Εταιρεία περιορισμένης ευθύνης με μετοχές ή εταιρεία περιορισμένης ευθύνης με εγγύηση»,
+
+— no que diz respeito à República da Letónia: «apdrošināšanas akciju sabiedrība», «savstarpējās apdrošināšanas kooperatīvā biedrība»,
+
+— no que diz respeito à República da Lituânia: «akcinės bendrovės», «uždarosios akcinės bendrovės»,
+
 — no que diz respeito ao Grão-Ducado do Luxemburgo: «société anonyme», «société en commandite par actions», «association d'assurances mutuelles», «société coopérative»,
+
+— no que diz respeito à República da Hungria: «biztosító részvénytársaság», «biztosító szövetkezet», «biztosító egyesület», «külföldi székhelyű biztosító magyarországi fióktelepe»,
+
+— no que diz respeito à República de Malta: «kumpanija pubblika», «kumpanija privata», «fergħa», «Korp ta’ l- Assikurazzjoni Rikonnoxxut»,
 
 — no que diz respeito ao Reino dos Países Baixos: «naamloze vennootschap», «onderlinge waarborgmaatschappij»,
 
@@ -28,7 +42,13 @@ a) Adoptem uma das seguintes formas: — no que diz respeito ao Reino da Bélgic
 
 — no que diz respeito à República Portuguesa: «sociedade anónima», «mútua de seguros»,
 
+— no que diz respeito à República da Polónia: «spółka akcyjna», «towarzystwo ubezpieczeń wzajemnych»,
+
 — no que diz respeito à República da Áustria: «Aktiengesellschaft, Versicherungsverein auf Gegenseitigkeit»,
+
+— no que diz respeito à República da Eslovénia: «delniška družba», «družba za vzajemno zavarovanje»,
+
+— no que diz respeito à República Eslovaca: «akciová spoločnost»,
 
 — no que diz respeito à República da Finlândia: «keskinäinen vakuutusosyhtiö/ömsesidigt försäkringsbolag», «vakuutusosakeyhtiö/försäkringsbolag», vakuutusyhdistys/försäkringsförening,
 
@@ -36,9 +56,9 @@ a) Adoptem uma das seguintes formas: — no que diz respeito ao Reino da Bélgic
 
 b) Limitem o seu objecto social às actividades previstas na presente directiva e às operações que delas directamente decorrem, com exclusão de qualquer outra actividade comercial;
 
-c) Apresentem um programa de actividades de acordo com o disposto no artigo 7.o;
+c) Apresentem um programa de actividades de acordo com o disposto no artigo 7.º;
 
-d) Disponham de um fundo de garantia no valor mínimo previsto no n.o 2 do artigo 29.o;
+d) Disponham de um fundo de garantia no valor mínimo previsto no n.º 2 do artigo 29.º;
 
 e) Sejam dirigidas de forma efectiva por pessoas que preencham as necessárias condições de idoneidade e de qualificação ou experiência profissionais.
 
@@ -50,9 +70,9 @@ As autoridades competentes exigirão que as empresas de seguros lhes prestem as 
 
 3. Os Estados-Membros exigirão que a administração central das empresas de seguros se situe no mesmo Estado-Membro que a respectiva sede estatutária.
 
-4. A empresa de seguros que solicitar a autorização para a extensão das suas actividades a outros ramos ou para a extensão de uma autorização que abrange apenas uma parte dos riscos englobados num ramo deve apresentar um programa de actividades de acordo com o disposto no artigo 7.o
+4. A empresa de seguros que solicitar a autorização para a extensão das suas actividades a outros ramos ou para a extensão de uma autorização que abrange apenas uma parte dos riscos englobados num ramo deve apresentar um programa de actividades de acordo com o disposto no artigo 7.º
 
-Além disso, a empresa deve provar que dispõe da margem de solvência prevista no artigo 28.o e do fundo de garantia previsto nos n.os 1 e 2 do artigo 29.o
+Além disso, a empresa deve provar que dispõe da margem de solvência prevista no artigo 28.º e do fundo de garantia previsto nos n.^os^ 1 e 2 do artigo 29.º
 
 5. Os Estados-Membros não podem adoptar disposições que exijam a aprovação prévia ou a comunicação sistemática dos termos gerais e especiais das apólices de seguros, das tarifas, das bases técnicas, utilizadas nomeadamente para o cálculo das tarifas e das provisões técnicas e dos formulários e outros impressos que a empresa tenciona utilizar nas suas relações com os tomadores de seguros.
 
@@ -62,4 +82,4 @@ A presente directiva não obsta a que os Estados-Membros mantenham ou introduzam
 
 O mais tardar até 1 de Julho de 1999, a Comissão apresentará ao Conselho um relatório sobre a aplicação do presente número.
 
-6. As normas previstas nos n.os 1 a 5 não podem determinar que o pedido de autorização seja analisado em função das necessidades económicas do mercado.
+6. As normas previstas nos n.^os^ 1 a 5 não podem determinar que o pedido de autorização seja analisado em função das necessidades económicas do mercado.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-19 | Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002 |
+| 2004-05-01 | DIRECTIVA 2004/66/CE DO CONSELHO de 26 de Abril de 2004 |

@@ -8,11 +8,11 @@
 
 Esses poderes e meios devem dar às autoridades competentes a possibilidade de:
 
-a) Se informarem pormenorizadamente sobre a situação da empresa de seguros e o conjunto das suas actividades, designadamente: — recolhendo informações ou exigindo a apresentação dos documentos relativos à actividade seguradora, — procedendo a verificações in loco, nas instalações da empresa de seguros;
+a) Se informarem pormenorizadamente sobre a situação da empresa de seguros e o conjunto das suas actividades, designadamente:
 
 — recolhendo informações ou exigindo a apresentação dos documentos relativos à actividade seguradora,
 
-— procedendo a verificações in loco, nas instalações da empresa de seguros;
+— procedendo a verificações *in loco*, nas instalações da empresa de seguros;
 
 b) Tomarem, relativamente à empresa de seguros, aos seus dirigentes responsáveis ou às pessoas que a controlam, todas as medidas adequadas e necessárias não só para garantir que as actividades da empresa observem as disposições legislativas, regulamentares e administrativas que a empresa é obrigada a respeitar nos diversos Estados-Membros, e nomeadamente o programa de actividades, na medida em que este seja obrigatório, mas também para evitar ou eliminar qualquer irregularidade que possa prejudicar os interesses dos segurados;
 
