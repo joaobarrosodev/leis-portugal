@@ -14,13 +14,17 @@ Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
 1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas a aprontar, sustentar e empregar as forças que constituirão o contingente nacional para Timor (CNT) e que, no âmbito da UNTAET-PKF, executam uma operação de apoio à manutenção da paz e segurança no território de Timor Leste na transição para a sua independência, nos termos dos números seguintes.
 
-2.º O CNT/UNTAET-PKF é constituído basicamente por elementos para o QG da UNTAET-PKF e pelo comando e QG do sector central e por elementos dos três ramos das Forças Armadas que integram as várias componentes da UNTAET-PKF, no total máximo de 800 efectivos.
+2.º O CNT/UNTAET-PKF é constituído basicamente por elementos para o QG da UNTAET-PKF e pelo comando e QG do sector central e por elementos dos três ramos das Forças Armadas que integram as várias componentes da UNTAET-PKF, no total máximo de 1000 efectivos.
+
+> Alterado pelo/a [Portaria n.º 458/2001](https://diariodarepublica.pt/dr/detalhe/portaria/458-2001-316166), publicado em 2001-05-08.
 
 3.º O CNT/UNTAET-PKF ficará sob a dependência operacional do comandante da UNTAET-PKF, com poderes de subdelegação.
 
 4.º Temporariamente, e em avaliação permanente, poderão ser utilizados outros meios dos três ramos das Forças Armadas para apoio e sustentação do CNT/UNTAET-PKF.
 
-5.º O CNT é estabelecido, previsivelmente, até 31 de Janeiro de 2001.
+5.º O CNT é estabelecido, previsivelmente, até 31 de Janeiro de 2002.
+
+> Alterado pelo/a [Portaria n.º 458/2001](https://diariodarepublica.pt/dr/detalhe/portaria/458-2001-316166), publicado em 2001-05-08.
 
 6.º De acordo com o n.º 5.º da portaria n.º 87/99 (2.ª série), de 30 de Dezembro, publicada no Diário da República, 2.ª série, de 28 de Janeiro de 1999, os militares que integrem o CNT/UNTAET-PKF desempenham funções em país de classe C.
 
