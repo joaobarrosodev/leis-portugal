@@ -17,3 +17,5 @@ A experiência existente determina que seja dado sentido prático à realizaçã
 Assim:
 
 No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 8/94, de 26 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 2/95 - Diário da República n.º 26/1995, 1º Suplemento, Série I-A de 1995-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-1995-276223), em vigor a partir de 1995-01-31

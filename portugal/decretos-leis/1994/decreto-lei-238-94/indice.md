@@ -18,4 +18,6 @@
 
 [Artigo 8.º — Revogações](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Unidades de medida legais referidas no artigo 1.º](anexo/anexo.md)
