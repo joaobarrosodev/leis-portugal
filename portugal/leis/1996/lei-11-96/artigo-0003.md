@@ -7,3 +7,5 @@
 3 - Poderão ainda exercer o mandato em regime de meio tempo os presidentes das juntas de freguesia com mais de 1000 eleitores desde que o encargo anual com a respectiva remuneração, nos termos do artigo 5.º, não ultrapasse 10% do valor total geral da receita constante da conta de gerência do ano anterior nem do inscrito no orçamento em vigor.
 
 4 - Poderão ainda exercer o mandato em regime de tempo inteiro os presidentes das juntas de freguesia com mais de 1500 eleitores desde que o encargo anual com a respectiva remuneração, nos termos do artigo 5.º, não ultrapasse 10% do valor total da receita constante da conta de gerência do ano anterior nem do inscrito no orçamento em vigor.
+
+> Revogado pelo/a Artigo 100.º do/a [Lei n.º 169/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), em vigor a partir de 1999-10-18
