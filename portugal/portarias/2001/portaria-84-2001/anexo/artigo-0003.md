@@ -16,6 +16,8 @@ b) A exploração cumprir as normas comunitárias relativas ao ambiente, higiene
 
 c) Os danos serem confirmados pela direcção regional de agricultura competente.
 
-4 - A execução dos projectos de investimento pode ter início após a data da confirmação a que se refere a alínea c) do número anterior.
+4 - A execução dos projectos poderá ter início antes da data de confirmação a que se refere a alínea c) do número anterior.
+
+> Alterado pelo/a [Portaria n.º 906/2003 - Diário da República n.º 198/2003, Série I-B de 2003-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/906-2003-633163), em vigor a partir de 2003-09-05
 
 > Alterado pelo/a [Portaria n.º 647/2002 - Diário da República n.º 135/2002, Série I-B de 2002-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/647-2002-146964), em vigor a partir de 2002-06-19
