@@ -1,0 +1,43 @@
+###### Artigo 85.º — Conteúdo material
+
+O plano director municipal define um modelo de organização municipal do território nomeadamente estabelecendo:
+
+a) A caracterização económica, social e biofísica, incluindo da estrutura fundiária da área de intervenção;
+
+b) A definição e caracterização da área de intervenção identificando as redes urbana, viária, de transportes e de equipamentos de educação, de saúde, de abastecimento público e de segurança, bem como os sistemas de telecomunicações, de abastecimento de energia, de captação, de tratamento e abastecimento de água, de drenagem e tratamento de efluentes e de recolha, depósito e tratamento de resíduos;
+
+c) A definição dos sistemas de protecção dos valores e recursos naturais, culturais, agrícolas e florestais, identificando a estrutura ecológica municipal;
+
+d) Os objectivos prosseguidos, os meios disponíveis e as acções propostas;
+
+e) A referenciação espacial dos usos e das actividades nomeadamente através da definição das classes e categorias de espaços;
+
+f) A identificação das áreas e a definição de estratégias de localização, distribuição e desenvolvimento das actividades industriais, turísticas, comerciais e de serviços;
+
+g) A definição de estratégias para o espaço rural, identificando aptidões, potencialidades e referências aos usos múltiplos possíveis;
+
+h) A identificação e a delimitação dos perímetros urbanos, com a definição do sistema urbano municipal;
+
+i) A definição de programas na área habitacional;
+
+j) A especificação qualitativa e quantitativa dos índices, indicadores e parâmetros de referência, urbanísticos ou de ordenamento, a estabelecer em plano de urbanização e plano de pormenor, bem como os de natureza supletiva aplicáveis na ausência destes;
+
+l) A definição de unidades operativas de planeamento e gestão, para efeitos de programação da execução do plano, estabelecendo para cada uma das mesmas os respectivos objectivos, bem como os termos de referência para a necessária elaboração de planos de urbanização e de pormenor;
+
+m) A programação da execução das opções de ordenamento estabelecidas;
+
+n) A identificação de condicionantes, designadamente reservas e zonas de protecção, bem como das necessárias à concretização dos planos de protecção civil de carácter permanente;
+
+o) As condições de actuação sobre áreas críticas, situações de emergência ou de excepção, bem como sobre áreas degradadas em geral;
+
+p) As condições de reconversão das áreas urbanas de génese ilegal;
+
+q) A identificação das áreas de interesse público para efeitos de expropriação, bem como a definição das respectivas regras de gestão;
+
+r) Os critérios para a definição das áreas de cedência, bem como a definição das respectivas regras de gestão;
+
+s) Os critérios de perequação compensatória de benefícios e encargos decorrentes da gestão urbanística a concretizar nos instrumentos de planeamento previstos nas unidades operativas de planeamento e gestão;
+
+t) A articulação do modelo de organização municipal do território com a disciplina consagrada nos demais instrumentos de gestão territorial aplicáveis;
+
+u) O prazo de vigência e as condições de revisão.

@@ -1,0 +1,5 @@
+###### Artigo 16.º — Redes de acessibilidades
+
+1 - As redes rodoviária e ferroviária nacionais, as estradas regionais, os portos e aeroportos, bem como a respectiva articulação com as redes locais de acessibilidades, são identificados nos instrumentos de gestão territorial.
+
+2 - Para efeitos do disposto no número anterior, as entidades responsáveis pelos vários âmbitos de intervenção devem estabelecer procedimentos de informação permanentes que garantam a coerência das opções definidas pelo programa nacional da política de ordenamento do território, pelos planos regionais e planos intermunicipais de ordenamento do território, pelos planos sectoriais relevantes e pelos planos municipais de ordenamento do território.

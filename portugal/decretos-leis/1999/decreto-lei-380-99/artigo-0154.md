@@ -1,0 +1,9 @@
+###### Artigo 154.º — Outros planos
+
+1 - Todos os instrumentos de natureza legal ou regulamentar com incidência territorial actualmente existentes continuam em vigor até à respectiva adequação ao sistema de gestão territorial estabelecido neste diploma, nos termos previstos nos números seguintes.
+
+2 - Compete às comissões de coordenação regional a identificação no prazo de um ano das normas directamente vinculativas dos particulares a integrar em plano especial ou em plano municipal de ordenamento do território.
+
+3 - O Governo e as câmaras municipais devem promover, nos 180 dias subsequentes à identificação referida no número anterior, a correspondente alteração dos planos especiais e dos planos municipais de ordenamento do território.
+
+4 - Os instrumentos com incidência territorial não abrangidos pelo disposto nos n.os 2 e 3 continuarão em vigor com a natureza de planos sectoriais.
