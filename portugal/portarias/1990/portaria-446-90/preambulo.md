@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominadas «Corte Pão e Água e Outras», situadas nas freguesias de São João dos Caldeireiros e de Alcaria Ruiva, ambas do concelho de Mértola, com uma área de 1270,5550 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de São João de Caldeireiros e Alcaria Ruiva, município de Mértola, com uma área 1290,93 ha.
+
+> Alterado pelo/a [Portaria n.º 974/95](https://diariodarepublica.pt/dr/detalhe/portaria/974-1995-477669), publicado em 1995-08-11.
 
 2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada à Sociedade S. Ciro, Administração e Iniciativas Financeiras, S. A., a exploração de uma zona de caça turística (processo n.º 271 da Direcção-Geral das Florestas).
 
@@ -28,4 +30,4 @@ Assinada em 28 de Maio de 1990.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/06/13700/25512551.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/08/185b00/50335033.pdf)
