@@ -1,0 +1,21 @@
+Decreto-Lei n.º 237/2000
+
+de 26 de Setembro
+
+Atendendo à importância crescente da produção e comercialização das plantas ornamentais e à implementação do mercado único, foram adoptadas na União Europeia as Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0682" title="Link para Directiva da Comunidade Europeia">91/682/CEE</a>, do Conselho, de 19 de Dezembro, <a href="eurlex.asp?ano=1993&id=393L0049" title="Link para Directiva da Comunidade Europeia">93/49/CEE</a>, de 23 de Junho, <a href="eurlex.asp?ano=1993&id=393L0063" title="Link para Directiva da Comunidade Europeia">93/63/CEE</a>, de 6 de Julho, e <a href="eurlex.asp?ano=1993&id=393L0078" title="Link para Directiva da Comunidade Europeia">93/78/CEE</a>, de 21 de Setembro, todas da Comissão, as quais foram transpostas para o direito interno através do Decreto-Lei n.º 277/91, de 8 de Agosto, da Portaria n.º 105/96, de 8 de Abril, e do Despacho Normativo n.º 17/96, de 27 de Abril.
+
+Tendo em vista a consolidação do mercado interno e considerando-se necessário ultrapassar dificuldades de interpretação daquelas directivas pelos diversos Estados membros que pudessem restringir a circulação na União Europeia de forma livre e harmonizada dos materiais de propagação de plantas ornamentais, foi adoptada a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a>, do Conselho, de 20 de Julho.
+
+A Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a> apresenta divergências com o disposto no Decreto-Lei n.º 277/91, de 8 de Agosto, que serviu de suporte legal às legislações específicas dos diversos materiais de propagação, devendo ser revogada a parte deste diploma relativa às plantas ornamentais.
+
+Tomando ainda em consideração que, em consequência da evolução científica e técnica, é possível proceder à modificação genética de organismos vegetais, há que salvaguardar o definido na Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0220" title="Link para Directiva da Comunidade Europeia">90/220/CEE</a>, de 23 de Abril, relativa à libertação deliberada no ambiente de materiais de propagação vegetativa de organismos geneticamente modificados, criando legislação que fixe as condições em que estes materiais podem ser comercializados.
+
+Sendo essencial assegurar a conservação dos recursos genéticos das plantas, é necessário criar legislação no âmbito dos materiais de propagação de plantas ornamentais para efeito de conservação de espécies ou grupos de plantas ameaçados de erosão genética, bem como fixar as condições em que podem ser comercializados os materiais de propagação de plantas ornamentais que venham a ser, eventualmente, destinados à produção biológica.
+
+Foram ouvidos os órgãos de governo próprios das Regiões Autónomas.
+
+Assim:
+
+Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880) As referências constantes do Decreto-Lei n.º 237/2000, de 26 de setembro, à «Direção-Geral de Proteção das Culturas (DGPC)», ao «diretor-geral de proteção das culturas», aos «diretores regionais de agricultura», às «direções regionais de agricultura» e ao «Centro Nacional de Variedades Protegidas (CENARVE)», consideram-se efetuadas, respetivamente, à «Direção-Geral de Alimentação e Veterinária (DGAV)», ao «diretor-geral de Alimentação e Veterinária», aos «diretores regionais de agricultura e pescas», às «direções regionais de agricultura e pescas (DRAP)» e à «DGAV» As referências constantes do Decreto-Lei n.º 237/2000, de 26 de setembro, ao Decreto-Lei n.º 14/99, de 12 de janeiro, consideram-se efetuadas ao Decreto-Lei n.º 154/2005, de 6 de setembro, na sua redação atual, que atualizou o regime fitossanitário que criou e definiu as medidas de proteção fitossanitária destinadas a evitar a introdução e a dispersão no território nacional e comunitário, incluindo nas zonas protegidas, de organismos prejudiciais aos vegetais e aos produtos vegetais, qualquer que seja a sua origem ou proveniência.
