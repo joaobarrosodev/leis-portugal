@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de Arpezol, Arapouco, Pinhal e Carrasqueira», sitos na freguesia de Santiago, concelho de Setúbal, com uma área de 1331,19 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de Arpezol, Arapouco, Pinhal e Carrasqueira», sitos na freguesia de Santiago, concelho de Alcácer do Sal, com uma área de 1331,19 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 961/91](https://diariodarepublica.pt/dr/detalhe/portaria/961-1991-301606), publicado em 1991-09-20.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à PROCAÇA - Promoções e Serviços Cinegéticos, Lda., com o número de pessoa colectiva 501800689 e sede na Rua de Filipe Folque, 50, 3.º, direito, Lisboa, a zona de caça turística de Arapouco e anexas (processo n.º 808 da Direcção-Geral das Florestas).
 
