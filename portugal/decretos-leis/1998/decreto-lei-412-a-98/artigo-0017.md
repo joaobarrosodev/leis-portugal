@@ -16,7 +16,7 @@ b) Os do 3.º escalão transitam para o 2.º escalão;
 
 c) Os do 4.º escalão transitam para o 3.º escalão.
 
-3 - A transição dos funcionários providos nas categorias das carreiras de conselheiro de consumo, técnico-adjunto de informação de tráfego de aeródromo, agente de informação de tráfego de aeródromo, monitor de museus e assistente de conservador de museus faz-se, com as devidas adaptações, de acordo com as regras previstas no Decreto-Lei n.º 404-A/98, de 18 de Dezembro, designadamente no n.º 2 do artigo 23.º, para as correspondentes carreiras técnico-profissionais, níveis 4 e 3.
+3 - A transição dos funcionários providos nas categorias das carreiras de conselheiro de consumo, técnico-adjunto de informação de tráfego de aeródromo, agente de informação de tráfego de aeródromo, monitor de museus e assistente de conservador de museus faz-se, com as devidas adaptações, de acordo com as regras previstas no Decreto-Lei n.º 404-A/98, de 18 de Dezembro, designadamente no n.º 2 do artigo 20.º, para as correspondentes carreiras técnico-profissionais, níveis 4 e 3.
 
 4 - A transição dos fiscais municipais faz-se de acordo com as seguintes regras:
 
@@ -31,3 +31,5 @@ a) Os dos 1.º, 2.º e 3.º escalões transitam para o 2.º escalão;
 b) Os do 4.º escalão transitam para o 3.º escalão;
 
 c) Os dos 5.º e 6.º escalões transitam para o 4.º escalão.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-E/99 - Diário da República n.º 49/1999, 2º Suplemento, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-e-1999-188701), produz efeitos a partir de 1998-12-31

@@ -3,3 +3,5 @@
 (ver quadro no documento original)
 
 > Nota: [Declaração de Rectificação n.º 7-E/99 - Diário da República n.º 49/1999, 2º Suplemento, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-e-1999-188701) No presente anexo, nos escalões correspondentes aos assistentes de conservador de museus de 1.ª classe e de 2.ª classe, onde se lê «215 - 225 - 230 - 245 - 260» e «190 - 200 - 215 - 220 - 240» deve ler-se «215 - 220 - 230 - 245 - 260» e «190 - 200 - 210 - 220 - 240».
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-E/99 - Diário da República n.º 49/1999, 2º Suplemento, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-e-1999-188701), produz efeitos a partir de 1998-12-31
