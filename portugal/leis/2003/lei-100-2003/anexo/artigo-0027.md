@@ -8,10 +8,12 @@ a) Evitar entrar em combate ou entregar ao inimigo ou abandonar a força ou inst
 
 b) Desviar da sua missão ou destino qualquer força militar que comande, pilote ou conduza;
 
-c) Arriar a bandeira nacional sem ordem do comandante, dando assim a entender que força respectiva se rendeu;
+c) Arriar a bandeira nacional sem ordem do comandante, dando assim a entender que a força respectiva se rendeu;
 
 d) Prestar a outros militares nacionais informações erradas acerca das operações;
 
 o agente é punido com pena de prisão de 15 a 25 anos.
 
 3 - Se os fins referidos nos números anteriores não forem atingidos ou o prejuízo for pouco significativo, a pena pode ser especialmente atenuada.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274)

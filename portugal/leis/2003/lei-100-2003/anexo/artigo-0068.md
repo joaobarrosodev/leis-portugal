@@ -8,4 +8,6 @@ b) Em tempo de paz, com pena de prisão de 1 mês a 1 ano, se a sentinela fizer 
 
 2 - Aquele que, injustificadamente, desarmar sentinela ou a ofender, no corpo ou na saúde, é punido com pena de prisão de 1 a 4 anos.
 
-3 - É aplicável o disposto no n.º 2 do artigo 53.º e no artigo 54.º
+3 - É aplicável o disposto no n.º 2 do artigo 51.º e no artigo 52.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274)

@@ -2,4 +2,6 @@
 
 1 - O militar que, aproveitando-se do temor suscitado pela guerra, exigir a outrem, em proveito próprio, quaisquer bens é punido com pena de prisão de 1 mês a 6 anos, se pena mais grave não for aplicável.
 
-2 - São correspondentemente aplicáveis os n.os 2 e 3 do artigo 51.º
+2 - São correspondentemente aplicáveis os n.os 2 e 3 do artigo 53.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274)

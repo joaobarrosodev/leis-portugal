@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DE JUSTIÇA MILITAR
 
 ## Livro I — Dos crimes

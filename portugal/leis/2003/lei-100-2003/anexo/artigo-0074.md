@@ -6,7 +6,7 @@ a) Em tempo de guerra, com pena de prisão de 5 a 12 anos;
 
 b) Em tempo de paz, com pena de prisão de 1 a 4 anos.
 
-2 - Os sargentos e os praças que cometam o crime de deserção são condenados:
+2 - Os sargentos e as praças que cometam o crime de deserção são condenados:
 
 a) Em tempo de guerra, com pena de prisão de 2 a 8 anos;
 
@@ -17,3 +17,5 @@ b) Em tempo de paz, com pena de prisão de 1 a 4 anos.
 4 - O disposto no n.º 2 e no número anterior é correspondentemente aplicável aos militarizados.
 
 5 - Se a deserção for cometida por negligência, é aplicada a pena de prisão de 1 mês a 1 ano.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 2/2004 - Diário da República n.º 2/2004, Série I-A de 2004-01-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2004-240274)
