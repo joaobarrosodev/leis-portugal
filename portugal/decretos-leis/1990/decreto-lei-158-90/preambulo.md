@@ -11,37 +11,3 @@ Este decreto-lei tem por objectivo fixar a instância processual competente, def
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-Artigo 1.º - 1 - Sempre que as entidades obrigadas à restituição de qualquer quantia recebida no âmbito das comparticipações do Fundo Social Europeu e do Estado Português não cumpram a sua obrigação no prazo estipulado, será a mesma realizada através de execução fiscal.
-
-2 - O pedido de execução fiscal referido no número anterior, a promover pelo Ministério Público em representação do Estado Português, é instruído com os seguintes documentos, que servirão de título executivo para todos os efeitos legais:
-
-a) Cópia da notificação da decisão de aprovação do apoio financeiro em causa e da declaração da respectiva aceitação ou documento equivalente;
-
-b) Cópia das autorizações de pagamento emitidas pelo Departamento para os Assuntos do Fundo Social Europeu (DAFSE);
-
-c) Cópia do despacho do director-geral do DAFSE que determinou a restituição;
-
-d) Cópia da notificação à entidade do despacho referido na alínea anterior.
-
-Art. 2.º Os créditos do DAFSE resultantes da não utilização ou aplicação indevida dos subsídios concedidos pelo Fundo Social Europeu e pelo Estado Português gozam das seguintes garantias especiais:
-
-a) Privilégio mobiliário geral, graduando-se logo após os créditos referidos na alínea a) do n.º 1 do artigo 747.º do Código Civil;
-
-b) Privilégio imobiliário, graduando-se logo após os créditos referidos no artigo 748.º do Código Civil;
-
-c) Hipoteca legal, graduando-se nos mesmos termos dos créditos referidos na alínea a) do artigo 705.º do Código Civil.
-
-Art. 3.º O presente diploma aplica-se às reposições pendentes no momento da sua entrada em vigor.
-
-Visto e aprovado em Conselho de Ministros de 29 de Março de 1990. - Aníbal António Cavaco Silva - Luís Miguel Couceiro Pizarro Beleza - Álvaro José Brilhante Laborinho Lúcio - José Albino da Silva Peneda.
-
-Promulgado em 4 de Maio de 1990.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 8 de Maio de 1990.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-05-17 | Decreto-Lei n.º 158/90 |
+| 1991-07-11 | leis-portugal (ato por identificar) |
