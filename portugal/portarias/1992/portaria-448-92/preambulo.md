@@ -90,15 +90,17 @@ Marinheiro de 2.ª classe;
 
 Ajudante de motorista;
 
+Motorista prático de 3.ª classe;
+
+Motorista prático de 2.ª classe.
+
 2) Nível III:
 
 Mecânico de bordo;
 
-Motorista prático de 3.ª classe;
+Motorista prático de 1.ª classe.
 
-Motorista prático de 2.ª classe;
-
-Motorista prático de 1.ª classe;
+> Alterado pelo/a [Declaração de Rectificação n.º 139/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/139-1992-159143), publicado em 1992-08-31.
 
 d) Subárea dos transportes rodoviários:
 
