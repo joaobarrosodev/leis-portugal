@@ -1,9 +1,9 @@
 ###### Artigo 4.º
 
-1 - As licenças para exploração da indústria de transportes aéreos não regulares só serão concedidas a empresas nacionais que reúnam cumulativamente os seguintes requisitos:
+As licenças para exploração da indústria de transportes aéreos não regulares só serão concedidas a empresas que reúnam cumulativamente os seguintes requisitos:
 
-Idoneidade moral, comercial e técnica;
+a) Idoneidade e eficácia comerciais;
 
-Capacidade técnica e financeira adequada.
+b) Capacidade técnica e financeira adequada.
 
-2 - Para os efeitos do presente diploma são havidas por nacionais as empresas que reúnam os requisitos impostos no artigo 20.º do Decreto-Lei n.º 46312, de 28 de Agosto de 1965.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 169/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1988-374831), em vigor a partir de 1988-05-19

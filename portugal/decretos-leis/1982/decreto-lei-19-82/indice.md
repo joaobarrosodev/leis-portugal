@@ -85,3 +85,5 @@
 [Artigo 41.º](artigo-0041.md)
 
 [Artigo 42.º](artigo-0042.md)
+
+[Assinatura](assinatura.md)
