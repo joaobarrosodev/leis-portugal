@@ -4,6 +4,8 @@
 
 2 - Os adjuntos auferem 90% da remuneração global mínima de conservador ou notário de 3.ª classe em lugar da mesma classe e têm direito aos emolumentos previstos no artigo 137.º, n.º 1, do Decreto Regulamentar n.º 55/80, de 8 de Outubro.
 
-3 - Os adjuntos têm a competência que lhes for especificamente delegada por despacho do conservador ou notário, o qual deve ser comunicado ao director-geral.
+3 - Os adjuntos executam o serviço que lhes for distribuído pelo respectivo conservador ou notário, sob cuja direcção actuam.
 
-4 - O delegado deve mencionar sempre essa qualidade nos actos que pratique por delegação.
+4 - Não podem constituir objecto da distribuição referida no número anterior as decisões dos processos que, nos termos do Código do Registo Civil, são da exclusiva competência do conservador.
+
+> Alterado pelo/a [Decreto-Lei n.º 238/98 - Diário da República n.º 179/1998, Série I-A de 1998-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1998-431468), em vigor a partir de 1998-08-10
