@@ -6,9 +6,11 @@ Manda o Governo, pelo Ministro do Comércio e Turismo, o seguinte:
 
 1.º São excluídos do regime de preços declarados a que se refere o [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro, bem como do n.º 1.º da [Portaria n.º 628/88](https://diariodarepublica.pt/dr/detalhe/portaria/628-1988-370246), de 9 de Setembro, os bens enquadrados nos desdobramentos da Classificação das Actividades Económicas (CAE, revisão de 1973):
 
-3117.1.0 - Produção de azeite.
+3115.1.0 - Produção de azeite.
 
-3117.2.0 - Refinação de azeite.
+3115.2.0 - Refinação de azeite.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 10/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-1991-444265), publicado em 1991-01-31.
 
 ex 3115.3.0 - Produção e refinação de óleos alimentares.
 
