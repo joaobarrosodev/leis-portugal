@@ -22,6 +22,16 @@ b) O grau de bacharel em Ensino Primário,
 
 ministrando, em consequência, os respectivos cursos.
 
+1.º-A
+
+Curso de Educadores de Infância
+
+1 - O curso de Educadores de Infância poderá ser ministrado em Vila Real e em Chaves.
+
+2 - À transferência de alunos entre as duas cidades onde a Universidade ministre o curso aplicam-se, com as necessárias adaptações, as regras do regime de transferência.
+
+> Aditado pelo/a [Portaria n.º 566/87](https://diariodarepublica.pt/dr/detalhe/portaria/566-1987-420194), publicado em 1987-07-07.
+
 2.º
 
 (Planos de estudos)
