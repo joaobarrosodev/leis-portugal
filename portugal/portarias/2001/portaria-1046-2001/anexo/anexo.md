@@ -102,9 +102,11 @@ Instituto Politécnico de Coimbra:
 
 Escola Superior Agrária de Coimbra:
 
-Engenharia Agro-Pecuária ... 2
+Engenharia Agro-Pecuária ... 5
 
-Engenharia Alimentar ... 2
+Engenharia Alimentar ... 4
+
+> Alterado pelo/a [Portaria n.º 1421/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1421-2001-577349), publicado em 2001-12-12.
 
 Engenharia do Ambiente ... 4
 
