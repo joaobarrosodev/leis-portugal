@@ -10,4 +10,4 @@ ii) na melhoria da qualidade e da segurança dos produtos pescados e conservados
 
 iii) melhoria das condições de trabalho e segurança,
 
-iv) a aquisição de dispositivos acústicos de dissuasão para os fins do Regulamento (CE) n.º 812/2004 do Conselho, de 26 de Abril de 2004, que estabelece medidas relativas às capturas acidentais de cetáceos no exercício das actividades de pesca ([^20^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#E1006)).
+iv) a aquisição de dispositivos acústicos de dissuasão para os fins do Regulamento (CE) n.º 812/2004 do Conselho, de 26 de Abril de 2004, que estabelece medidas relativas às capturas acidentais de cetáceos no exercício das actividades de pesca ([^20^](http://publications.europa.eu/resource/cellar/9ba7f2a8-5ca2-4d2c-b0ba-c80286eacbca.0016.03/DOC_1#E1006)).
