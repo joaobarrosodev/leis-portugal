@@ -1,7 +1,3 @@
-Decreto-Lei n.º 185/2002
-
-de 20 de Agosto
-
 Constitui uma das prioridades do Governo o aprofundamento das experiências inovadoras de gestão de natureza empresarial e de mobilização do investimento não público no sistema de saúde, fazendo participar crescentemente os sectores privado e social nos diferentes modelos e formas contratuais, com vista a obter uma progressiva racionalização das funções financiamento e contratação e da função prestação de cuidados de saúde.
 
 Por outro lado, assume particular destaque para a reforma da saúde o estabelecimento, no âmbito do Serviço Nacional de Saúde, de parcerias público/privado através da concessão da gestão de unidades prestadoras de cuidados a entidades privadas ou de natureza social ou pelo investimento conjunto entre estas entidades e o Estado, segundo princípios de eficiência, responsabilização, contratualização e de demonstração de benefícios para o serviço público de saúde.

@@ -30,7 +30,7 @@
 
 [Artigo 11.º — Prazo](artigo-0011.md)
 
-[Artigo 12.º — Competências dos Ministros das Finanças e da Saúde](artigo-0012.md)
+[Artigo 12.º — Competências do Ministro da Saúde](artigo-0012.md)
 
 [Artigo 13.º — Procedimento prévio à contratação](artigo-0013.md)
 
@@ -95,3 +95,5 @@
 [Artigo 38.º — Aquisição de bens e contratação de serviços](artigo-0038.md)
 
 [Artigo 39.º — Revogação](artigo-0039.md)
+
+[Assinatura](assinatura.md)
