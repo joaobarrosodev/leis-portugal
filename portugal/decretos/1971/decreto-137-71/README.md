@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-04-09 | Decreto n.º 137/71 |
+| 1980-12-01 | Decreto-Lei n.º 521/80 |

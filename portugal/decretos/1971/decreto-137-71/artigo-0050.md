@@ -1,3 +1,7 @@
 ###### Artigo 50.º
 
-Os indivíduos aprovados nos cursos e instruções referidos neste capítulo são obrigatòriamente inscritos como protectores subscritores do I. S. N., com todos os deveres e direitos consignados por este Regulamento, a partir da data do respectivo diploma de habilitação.
+1 - Os indivíduos habilitados com o curso de nadadores-salvadores, nos termos da alínea a) do n.º 2 do artigo 46.º, são obrigatoriamente inscritos como protectores subscritores do ISN, com todos os direitos e deveres consignados neste Regulamento.
+
+2 - Só poderão ser contratados para o serviço de banhos e salvamentos das concessões balneares os nadadores-salvadores que não tenham quotas em atraso por liquidar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 521/80 - Diário da República n.º 256/1980, Série I de 1980-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/521-1980-457579), em vigor a partir de 1980-12-01

@@ -151,3 +151,5 @@
 [Artigo 55.º](artigo-0055.md)
 
 [Artigo 56.º](artigo-0056.md)
+
+[Assinatura](assinatura.md)
