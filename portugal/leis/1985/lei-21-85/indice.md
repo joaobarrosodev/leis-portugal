@@ -24,7 +24,7 @@
 
 [Artigo 8.º — (Domicílio necessário)](artigo-0008.md)
 
-[Artigo 9.º — (Ausência)](artigo-0009.md)
+[Artigo 9.º — Ausência](artigo-0009.md)
 
 [Artigo 10.º — (Faltas)](artigo-0010.md)
 
@@ -56,7 +56,7 @@
 
 [Artigo 23.º — Remuneração base e suplementos](artigo-0023.md)
 
-[Artigo 23.º-A — Compensação por serviço de turno](artigo-0023-a.md)
+[Artigo 23.º-A — Suplemento remuneratório pela execução de serviço urgente](artigo-0023-a.md)
 
 [Artigo 24.º — (Subsídio de fixação)](artigo-0024.md)
 
