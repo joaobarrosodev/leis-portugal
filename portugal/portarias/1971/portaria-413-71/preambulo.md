@@ -4,17 +4,19 @@ Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos 
 
 1.º Contratar com a empresa Construtora do Tâmega, Lda., com sede em Amarante, a empreitada da construção da barragem e órgãos de segurança e utilização da albufeira de Massingir, por quantia não superior a 708478315$00, com o seguinte escalonamento:
 
-1971 ... 30000000$00
+1971 ... 100000000$00
 
-1972 ... 220000000$00
+1972 ... 175000000$00
 
-1973 ... 200000000$00
+1973 ... 175000000$00
 
 1974 ... 175000000$00
 
-1975 ... 70000000$00
+1975 ... 65000000$00
 
-1976 ... 13478315$00
+1976 ... 18478315$00
+
+> Alterado pelo/a [Portaria n.º 656/71](https://diariodarepublica.pt/dr/detalhe/portaria/656-1971-631870), publicado em 1971-11-29.
 
 ... 708478315$00
 
