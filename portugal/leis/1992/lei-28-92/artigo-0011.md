@@ -10,6 +10,8 @@ O articulado da proposta do decreto legislativo regional deve conter:
 
 4) A indicação do limite dos avales a conceder pelo Governo Regional durante o exercício orçamental;
 
-5) O montante de empréstimos a conceder e de outras operações activas a realizar pela Região, incluindo os fundos e serviços autónomos;
+5 - O montante de empréstimos a conceder e de outras operações activas a realizar pela Região, incluindo os fundos e serviços autónomos, desde que não sejam dívida flutuante.
 
 6) Todas as outras medidas que se revelem indispensáveis à correcta gestão orçamental da Região para o ano económico a que o Orçamento se destina.
+
+> Alterado pelo/a [Lei n.º 30-C/92](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), publicado em 1992-12-28.
