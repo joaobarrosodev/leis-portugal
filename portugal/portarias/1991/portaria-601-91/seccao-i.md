@@ -32,6 +32,16 @@ c) Adensamento de olivais, com excepção dos destinados à produção de azeite
 
 3) Mecanização das operações culturais, especialmente as respeitantes à colheita e limpeza da azeitona.
 
+4) Implementação de cinco regiões demarcadas para a produção de azeite, através de:
+
+a) Elaboração de estudos técnicos;
+
+b) Tipificação e análise do azeite;
+
+c) Divulgação e promoção das respectivas zonas.
+
+> Aditado pelo/a [Portaria n.º 996/92](https://diariodarepublica.pt/dr/detalhe/portaria/996-1992-221158), publicado em 1992-10-22.
+
 4.º
 
 Âmbito territorial
@@ -47,3 +57,15 @@ c) O adensamento de olivais na área da DRA do Alentejo;
 d) O arranque de olivais em todo o território nacional;
 
 e) A mecanização das operações culturais em todas as DRA, com excepção das áreas das DRA do Algarve e de Entre Douro e Minho.
+
+f) A implementação das seguintes regiões demarcadas:
+
+i)Duas regiões demarcadas na área de intervenção da Direcção Regional de Agricultura do Alentejo;
+
+ii) Uma região demarcada na área de intervenção da Direcção Regional de Agricultura do Ribatejo e Oeste;
+
+iii) Uma região demarcada na área de intervenção da Direcção Regional de Agricultura da Beira Interior;
+
+iv) Uma região demarcada na área de intervenção da Direcção Regional de Agricultura de Trás-os-Montes.
+
+> Aditado pelo/a [Portaria n.º 996/92](https://diariodarepublica.pt/dr/detalhe/portaria/996-1992-221158), publicado em 1992-10-22.
