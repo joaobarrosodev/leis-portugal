@@ -10,6 +10,14 @@ a) Oficiais:
 
 1) Quadros permanentes:
 
+Marinha (M);
+
+Engenheiros navais (EN);
+
+Administração naval (AN);
+
+> Aditado pelo/a [Portaria n.º 656/94](https://diariodarepublica.pt/dr/detalhe/portaria/656-1994-299471), publicado em 1994-07-19.
+
 Médicos navais (MN);
 
 Farmacêuticos navais (FN);
