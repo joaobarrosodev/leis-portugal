@@ -2,7 +2,9 @@ Considerando que, em 19 de Novembro de 1990, cessou a comissão de serviço da l
 
 Considerando o disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, e nos n.os 4 e 5 do mesmo artigo e diploma, determina-se:
 
-1 - É criado no quadro de pessoal do Instituto Nacional de Intervenção e Garantia Agrícola, aprovado pela [Portaria n.º 745/89](https://diariodarepublica.pt/dr/detalhe/portaria/745-1989-618302), de 30 de Agosto, um lugar de assessor principal na carreira técnica superior, a extinguir quando vagar.
+1 - É criado no quadro de pessoal do Instituto Nacional de Intervenção e Garantia Agrícola, constante da [Portaria n.º 1227/90](https://diariodarepublica.pt/dr/detalhe/portaria/1227-1990-563588), de 21 de Dezembro, um lugar de assessor principal na carreira técnica superior, a extinguir quando vagar.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 160/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/160-1991-245126), publicado em 1991-06-29.
 
 2 - A criação do lugar referido no número anterior produz efeitos desde 19 de Novembro de 1990.
 
