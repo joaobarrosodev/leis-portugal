@@ -4,9 +4,11 @@ Ao abrigo do disposto no n.º 3 do artigo 1.º do [Decreto-Lei n.º 75-Q/77](htt
 
 a) Margens do importador/armazenista:
 
-Para batata-semente importada, 15% sobre o preço CIF liner terms mais os encargos até ao armazém, não excedendo 335$00;
+Para batata-semente importada, 15% sobre o preço CIF liner tarms mais os encargos até ao armazém, não excedendo 335$00;
 
-Para batata-semente nacional, 15% sobre o preço da venda pelas cooperativas de produtores de batata-semente mais os encargos do transporte até ao armazém, não excedendo 145$00;
+Para batata-semente nacional, 15% sobre o preço de venda pelas cooperativas de produtores de batata-semente, para a produzida no continente, ou sobre o preço no cais de desembarque, no continente, para a produzida na Região Autónoma dos Açores, mais os encargos de transporte até ao armazém, não excedendo 145$00.
+
+> Alterado pelo/a [Despacho Normativo n.º 17/86](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-1986-193793), publicado em 1986-02-24.
 
 b) Margem do retalhista - 120$00.
 
