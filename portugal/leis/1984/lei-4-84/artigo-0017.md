@@ -1,9 +1,15 @@
-###### Artigo 17.º — (Tarefas desaconselháveis)
+###### Artigo 17.º — Dispensa de trabalho nocturno
 
-1 - Durante a gravidez, e até 3 meses após o parto, a trabalhadora tem o direito de não desempenhar tarefas clinicamente desaconselháveis, designadamente tarefas violentas ou consistentes na manipulação de produtos perigosos ou tóxicos ou a exposição a condições ambienciais nocivas para a sua saúde, sem prejuízo de não poder recusar-se ao desempenho de tarefas diferentes das habituais, desde que não desaconselháveis.
+1 - As trabalhadoras são dispensadas de prestar trabalho nocturno:
 
-2 - Durante o período de comprovada amamentação e até 1 ano, a trabalhadora tem direito a não desempenhar tarefas que a exponham à absorção de substâncias nocivas excretáveis no leite materno.
+a) Durante um período de 112 dias antes e depois do parto, dos quais pelo menos metade antes da data presumível do parto;
 
-3 - Os competentes serviços centrais do sector de saúde publicarão e sujeitarão a revisão periódica a lista de produtos perigosos ou tóxicos, bem como as condições ambienciais nocivas para a saúde referidas no número anterior.
+b) Durante o restante período da gravidez, se for apresentado certificado médico que ateste que tal é necessário para a sua saúde ou para a do nascituro;
 
-4 - A trabalhadora grávida é dispensada do cumprimento de obrigações legais e deveres funcionais que impliquem risco para o nascituro.
+c) Durante todo o tempo que durar a amamentação, se for apresentado certificado médico que ateste que tal é necessário para a sua saúde ou para a da criança.
+
+2 - Às trabalhadoras dispensadas da prestação de trabalho nocturno será atribuído, sempre que possível, um horário de trabalho diurno compatível.
+
+3 - As trabalhadoras serão dispensadas do trabalho sempre que não seja possível aplicar o disposto no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/95 - Diário da República n.º 134/1995, Série I-A de 1995-06-09](https://diariodarepublica.pt/dr/detalhe/lei/17-1995-517786), em vigor a partir de 1995-06-14

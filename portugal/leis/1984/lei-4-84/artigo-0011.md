@@ -1,3 +1,13 @@
-###### Artigo 11.º — (Adopção)
+###### Artigo 11.º — Adopção
 
-Após a declaração para efeitos de adopção de menor de 3 anos feita nos termos do artigo 1.º do Decreto-Lei n.º 274/80, de 13 de Agosto, o trabalhador ou a trabalhadora que pretende adoptar tem direito a faltar ao trabalho durante 60 dias, para acompanhamento da criança.
+1 - Em caso de adopção de menor de 3 anos, o candidato a adoptante tem direito a 60 dias consecutivos de licença para acompanhamento do menor, com início a partir da confiança judicial ou administrativa a que se referem os diplomas legais que disciplinam o regime jurídico da adopção.
+
+2 - Quando a confiança administrativa consistir na confirmação da permanência do menor a cargo do adoptante, este tem direito a licença, desde que a data em que o menor ficou de facto a seu cargo tenha ocorrido há menos de 60 dias, e até à data em que estes se completem.
+
+3 - Se ambos os cônjuges forem trabalhadores, o direito referido nos números anteriores só pode ser exercido por um dos membros do casal candidato a adoptante.
+
+4 - O disposto nos n.os 1 e 2 não se aplica se o menor for filho do cônjuge do candidato a adoptante ou se já se encontrar a seu cargo há mais de 60 dias.
+
+5 - Aos casos de adopção é aplicável, com as devidas adaptações, o n.º 3 do artigo 9.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/95 - Diário da República n.º 134/1995, Série I-A de 1995-06-09](https://diariodarepublica.pt/dr/detalhe/lei/17-1995-517786), em vigor a partir de 1995-06-14

@@ -1,13 +1,13 @@
-###### Artigo 9.º — (Direito da mulher à dispensa de trabalho)
+###### Artigo 9.º — Licença por maternidade
 
-1 - As mulheres abrangidas pelo disposto no presente capítulo têm direito a uma licença por maternidade de 90 dias, 60 dos quais necessariamente a seguir ao parto, podendo os restantes 30 ser gozados, total ou parcialmente, antes ou depois do parto.
+1 - A mulher trabalhadora tem direito a uma licença por maternidade de 98 dias consecutivos, 60 dos quais necessariamente a seguir ao parto, podendo os restantes ser gozados, total ou parcialmente, antes ou depois do parto.
 
-2 - A título excepcional, por incapacidade física e psíquica da mãe, devidamente comprovada por atestado médico e enquanto esta se mantiver, os últimos 30 ou 60 dias de licença de maternidade não imediatamente subsequentes ao parto poderão ser gozados pelo pai.
+2 - Em caso de situação de risco clínico que imponha o internamento hospitalar, o período de licença anterior ao parto pode ser acrescido de um período até 30 dias, sem prejuízo do direito aos 60 dias de licença a seguir ao parto.
 
-3 - Em caso de situações de risco clínico que imponha o internamento hospitalar, o período de licença anterior ao parto poderá ser acrescido de mais 30 dias, sem prejuízo do direito aos 60 dias de licença a seguir ao parto.
+3 - Em caso de internamento hospitalar da mãe ou da criança durante o período de licença a seguir ao parto, este período será interrompido, a pedido daquela, pelo tempo de duração do internamento.
 
-4 - Em caso de internamento hospitalar da mãe ou da criança durante o período de licença a seguir ao parto, poderá este período ser interrompido, a pedido daquela, pelo tempo de duração do internamento.
+4 - Em caso de aborto, a mulher tem direito a licença com a duração mínima de 14 dias e máxima de 30 dias.
 
-5 - O período de licença a seguir ao parto de nado-morto, ou aborto, terá a duração mínima de 10 dias e máxima de 30, graduada de acordo com prescrição médica, devidamente documentada, em função das condições de saúde da mãe.
+5 - É obrigatório o gozo de, pelo menos, 14 dias de licença por maternidade.
 
-6 - Em caso de morte de nado-vivo durante o período de licença a seguir ao parto, o mesmo período é reduzido até 10 dias após o falecimento, com a garantia de um período global mínimo de 30 dias a seguir ao parto.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/95 - Diário da República n.º 134/1995, Série I-A de 1995-06-09](https://diariodarepublica.pt/dr/detalhe/lei/17-1995-517786), em vigor a partir de 1995-06-14

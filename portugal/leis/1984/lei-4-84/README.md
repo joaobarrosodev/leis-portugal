@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-04-05 | Lei n.º 4/84 |
+| 1995-06-14 | Lei n.º 17/95 |
