@@ -1,0 +1,3 @@
+###### Artigo 10.º — Relatório e contas anuais
+
+Os Estados-Membros exigem que todas as instituições situadas no seu território elaborem relatórios e contas anuais que tenham em conta todos os planos de pensões por ela geridos e, quando aplicável, relatórios e contas anuais para cada plano de pensões. Os relatórios e contas anuais devem dar uma imagem fiel do activo, das responsabilidades e da situação financeira da instituição. As contas anuais e a informação contida nos relatórios devem ser coerentes, globais, apresentadas de forma imparcial e devidamente aprovadas por pessoas autorizadas, nos termos da legislação nacional.

@@ -1,0 +1,3 @@
+###### Artigo 3.º — Aplicação às instituições que gerem regimes de segurança social
+
+As instituições de realização de planos de pensões profissionais que gerem igualmente planos de pensões obrigatórios associados a um vínculo laboral, considerados como parte integrante dos regimes de segurança social abrangidos pelos Regulamentos (CEE) n.o 1408/71 e (CEE) n.o 574/72 são abrangidas pela presente directiva na parte relativa à gestão de planos de pensões profissionais não obrigatórios. Nesse caso, as responsabilidades e os activos correspondentes devem ser autonomizados e não podem ser transferidos para os planos de pensões obrigatórios que são considerados como regimes de segurança social, ou vice-versa.

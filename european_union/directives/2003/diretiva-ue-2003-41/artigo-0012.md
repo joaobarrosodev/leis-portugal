@@ -1,0 +1,3 @@
+###### Artigo 12.º — Declaração de princípios em matéria de política de investimento
+
+Os Estados-Membros asseguram que todas as instituições situadas no seu território preparem e, pelo menos de três em três anos, revejam uma declaração escrita de princípios em matéria de política de investimento. Essa declaração deve ser imediatamente revista, na sequência de eventuais alterações significativas na política de investimento. Os Estados-Membros devem providenciar para que essa declaração contenha, pelo menos, matérias como os métodos de avaliação do risco de investimento, as técnicas aplicáveis à gestão do risco e a estratégia seguida em matéria de afectação de activos, atendendo à natureza e duração das responsabilidades relativas a pensões.
