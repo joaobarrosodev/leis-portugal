@@ -36,9 +36,9 @@
 
 [Artigo 13.º — Direcção de Serviços de Apoio às Estruturas](artigo-0013.md)
 
-[Artigo 14.º](artigo-0014.md)
+[Artigo 13.º-A — Direcção de Serviços de Vitivinicultura](artigo-0013-a.md)
 
-[Divisão de Protecção à Produção Vegetal](divisao-de-proteccao-a-producao-vegetal.md)
+[Artigo 14.º — Divisão de Protecção à Produção Vegetal](artigo-0014.md)
 
 [Artigo 15.º — Serviços operativos de âmbito local](artigo-0015.md)
 
