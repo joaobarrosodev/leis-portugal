@@ -11,3 +11,7 @@ a) À aquisição de solos para reserva de urbanização;
 b) À aquisição de solos para cedência em direito de superfície, pagável em prestações periódicas;
 
 c) À infra-estruturação de solos a ceder em direito de superfície, pagável, de igual modo, em prestações periódicas.
+
+4 - As importâncias referentes às parcelas de juros vencidas de exigibilidade diferida serão imediatamente capitalizadas, repercutindo-se nas prestações seguintes.
+
+> Alterado pelo/a [Decreto-Lei n.º 393/84 - Diário da República n.º 297/1984, Série I de 1984-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1984-396515), em vigor a partir de 1984-12-31

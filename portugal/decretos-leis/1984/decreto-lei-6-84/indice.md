@@ -17,3 +17,5 @@
 [Artigo 7.º — (Garantia)](artigo-0007.md)
 
 [Artigo 8.º — (Regiões autónomas)](artigo-0008.md)
+
+[Assinatura](assinatura.md)
