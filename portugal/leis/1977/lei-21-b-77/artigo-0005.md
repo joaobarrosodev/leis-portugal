@@ -1,4 +1,4 @@
-###### ARTIGO 5.º
+###### Artigo 5.º
 
 1. Para o efeito de beneficiarem da isenção estabelecida no artigo anterior, as contas de depósito expressas em escudos de que forem titulares emigrantes ou equiparados, mas com domicílio em Portugal, podem ser regularizadas desde que os mesmos titulares mantenham a qualidade de emigrantes ou equiparados.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 2.º
+###### Artigo 2.º
 
 O artigo 7.º do [Decreto-Lei n.º 540/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/540-1976-431455) passa a ter a seguinte redacção:
 

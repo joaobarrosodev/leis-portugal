@@ -1,4 +1,4 @@
-###### ARTIGO 9.º
+###### Artigo 9.º
 
 1. Tratando-se de aquisições pelo sistema de poupança-crédito, a alteração introduzida no artigo 7.º do [Decreto-Lei n.º 540/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/540-1976-431455) é somente aplicável às que forem realizadas com empréstimos concedidos a partir da entrada em vigor desta lei.
 
