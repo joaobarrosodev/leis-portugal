@@ -10,8 +10,10 @@ a) Pelo conhecimento pessoal do conservador;
 
 b) Pela exibição dos respectivos bilhetes de identidade;
 
-c) Pela exibição do passaporte ou documento equivalente, se os nubentes forem estrangeiros não residentes em Portugal há mais de seis meses.
+c) Pela exibição do título ou autorização de residência, do passaporte ou documento equivalente, se os nubentes forem estrangeiros.
 
 4 - Considera-se celebrado na presença do funcionário do registo civil o casamento realizado perante quem, não tendo competência funcional para o acto, exerça publicamente as respectivas funções, salvo se ambos os nubentes conheciam, no momento da celebração, a falta daquela competência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2001-516053), em vigor a partir de 2001-09-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01
