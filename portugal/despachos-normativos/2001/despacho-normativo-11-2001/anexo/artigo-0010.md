@@ -14,7 +14,7 @@ e) Trabalhos e equipamentos de embelezamento e de manutenção, nomeadamente arr
 
 f) Aquisição de viaturas ou veículos automóveis;
 
-g) Aquisição de telemóveis, material de escritório e mobiliário;
+g) Aquisição de equipamentos móveis de comunicações, material e mobiliário de escritório;
 
 h) Equipamentos e sistemas informáticos exclusivamente destinados ao apoio administrativo e contabilístico;
 
@@ -35,3 +35,5 @@ p) Investimentos não comprovados documentalmente e insusceptíveis de verifica�
 q) Imposto sobre o valor acrescentado (IVA) recuperável pelo beneficiário;
 
 r) Despesas realizadas e pagas antes de 22 de Dezembro de 1999.
+
+> Alterado pelo/a [Despacho Normativo n.º 5/2003 - Diário da República n.º 41/2003, Série I-B de 2003-02-18](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2003-189092), em vigor a partir de 2003-02-19
