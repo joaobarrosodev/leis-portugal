@@ -1,6 +1,6 @@
-###### Artigo 46.º — Suspensão e interrupção do prazo de caducidade
+###### Artigo 46.º — Suspensão do prazo de caducidade
 
-1 - O prazo de caducidade suspende-se com a notificação ao contribuinte, nos termos legais, de início de acção de inspecção externa, cessando, no entanto, esse efeito, contando-se o prazo desde o seu início, caso a duração da inspecção externa tenha ultrapassado o prazo de seis meses após a notificação.
+1 - O prazo de caducidade suspende-se com a notificação ao contribuinte, nos termos legais, da ordem de serviço ou despacho no início da acção de inspecção externa, cessando, no entanto, esse efeito, contando-se o prazo do seu início, caso a duração da inspecção externa tenha ultrapassado o prazo de seis meses após a notificação.
 
 2 - O prazo de caducidade suspende-se ainda:
 
@@ -12,13 +12,9 @@ c) Em caso de benefícios fiscais de natureza condicionada, desde a apresentaç�
 
 d) Em caso de o direito à liquidação resultar de reclamação ou impugnação, a partir da sua apresentação até à decisão.
 
-3 - Em caso de aplicação de sanções da perda de benefícios fiscais de qualquer natureza, o prazo de caducidade suspende-se desde o início do respectivo procedimento criminal fiscal ou contra-ordenacional até ao trânsito em julgado da decisão final.
+3 - (Eliminado).
 
-4 - O prazo de caducidade referido no n.º 5 do artigo anterior interrompe-se:
-
-a) Com a notificação das correcções aos elementos declarados pelo contribuinte que sejam susceptíveis de recurso hierárquico com efeito suspensivo da liquidação;
-
-b) Com a notificação da decisão de fixação da matéria colectável com recurso a métodos indirectos.
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05
 

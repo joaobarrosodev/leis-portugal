@@ -1,4 +1,4 @@
-###### Artigo 91.º — Pedido de revisão da matéria tributável
+###### Artigo 91.º — Pedido de revisão da matéria colectável
 
 1 - O sujeito passivo pode, salvo nos casos de aplicação do regime simplificado de tributação em que não sejam efectuadas correcções com base noutro método indirecto, solicitar a revisão da matéria tributável fixada por métodos indirectos em requerimento fundamentado dirigido ao órgão da administração tributária da área do seu domicílio fiscal, a apresentar no prazo de 30 dias contados a partir da data da notificação da decisão e contendo a indicação do perito que o representa.
 
@@ -32,9 +32,11 @@ c) Tendo sido deduzida impugnação judicial, esta ser considerada improcedente.
 
 13 - Os processos de revisão serão distribuídos pelos peritos de acordo com a data de entrada e a ordem das listas referidas no n.º 11, salvo impedimento ou outra circunstância devidamente fundamentada pela entidade referida no n.º 1.
 
-14 - As correcções meramente aritméticas da matéria tributável resultantes de imposição legal ou que possam ser objecto, de acordo com as leis tributárias, de recurso hierárquico com efeito suspensivo da liquidação e as questões de direito, salvo quando referidas aos pressupostos da determinação indirecta da matéria colectável, não estão abrangidas pelo disposto neste artigo.
+14 - As correcções meramente aritméticas da matéria tributável resultantes de imposição legal e as questões de direito, salvo quando referidas aos pressupostos de determinação indirecta da matéria tributável, não estão abrangidas pelo disposto neste artigo.
 
 15 - É autuado um único procedimento de revisão em caso de reclamação de matéria tributável apurada na mesma acção de inspecção, ainda que respeitante a mais de um exercício ou tributo.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
 
