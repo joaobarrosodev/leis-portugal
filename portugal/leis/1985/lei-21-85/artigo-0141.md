@@ -1,13 +1,11 @@
 ###### Artigo 141.º — (Organização de listas)
 
-1 - A eleição dos vogais a que se referem a alínea c) do n.º 1 e o n.º 2 do artigo 137.º efectua-se mediante listas elaboradas por organizações sindicais de magistrados judiciais e de funcionários de justiça, respectivamente, ou por um mínimo de vinte eleitores.
+1 - A eleição dos vogais a que se refere a alínea c) do n.º 1 do artigo 137.º efectua-se mediante listas elaboradas por um mínimo de 20 eleitores.
 
-2 - As listas incluem um suplente em relação a cada candidato efectivo e são organizadas pela seguinte forma:
-
-a) Na eleição de magistrados judiciais haverá em cada lista um juiz do Supremo Tribunal de Justiça, dois juízes da relação e um juiz de direito de cada distrito judicial;
-
-b) Na eleição de funcionários de justiça haverá em cada lista pelo menos um candidato de cada distrito judicial.
+2 - As listas incluem um suplente em relação a cada candidato efectivo, havendo em cada lista um juiz do Supremo Tribunal de Justiça, dois juízes da Relação e um juiz de direito de cada distrito judicial.
 
 3 - Não pode haver candidatos por mais de uma lista.
 
 4 - Na falta de candidaturas, a eleição realiza-se sobre listas elaboradas pelo Conselho Superior da Magistratura.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

@@ -1,6 +1,6 @@
 ###### Artigo 43.º — (Condições de transferência)
 
-1 - Os juízes de direito podem ser transferidos a seu pedido quando decorridos dois anos ou um ano sobre a data da posse no cargo anterior, consoante a precedente colocação tenha ou não sido pedida.
+1 - Os juízes de direito podem ser transferidos a seu pedido quando decorridos dois anos ou um ano sobre a data da deliberação que os tenha nomeado para o cargo anterior, consoante a precedente colocação tenha ou não sido pedida.
 
 2 - A transferência a pedido de comarcas ou lugares de ingresso para comarcas ou lugares de primeiro acesso só pode fazer-se decorridos cinco anos sobre a data da primeira nomeação.
 
@@ -11,3 +11,5 @@
 5 - Os juízes de direito com mais de cinco anos de serviço efectivo não podem requerer a sua colocação em comarcas ou lugares de ingresso, se já colocados em comarcas ou lugares de primeiro acesso, nem numas ou noutras, se colocados em comarcas ou lugares de acesso final.
 
 6 - Sem prejuízo do disposto nos números anteriores e de direitos de terceiros, são autorizadas permutas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

@@ -28,17 +28,19 @@
 
 [Artigo 10.º — (Faltas)](artigo-0010.md)
 
+[Artigo 10.º-A — Dispensa de serviço](artigo-0010-a.md)
+
 [Artigo 11.º — (Proibição de actividade política)](artigo-0011.md)
 
 [Artigo 12.º — (Dever de sigilo)](artigo-0012.md)
 
 [Artigo 13.º — (Incompatibilidades)](artigo-0013.md)
 
-[Artigo 14.º — (Magistrados na situação de licença ilimitada)](artigo-0014.md)
+[Artigo 14.º — Magistrados na situação de licença de longa duração](artigo-0014.md)
 
-[Artigo 15.º — (Prisão preventiva)](artigo-0015.md)
+[Artigo 15.º — Foro próprio](artigo-0015.md)
 
-[Artigo 16.º — (Tribunal e processo)](artigo-0016.md)
+[Artigo 16.º — Prisão preventiva e busca domiciliária](artigo-0016.md)
 
 [Artigo 17.º — (Direitos especiais)](artigo-0017.md)
 
@@ -53,6 +55,8 @@
 [Artigo 22.º — Componentes do sistema retributivo](artigo-0022.md)
 
 [Artigo 23.º — Remuneração base e suplementos](artigo-0023.md)
+
+[Artigo 23.º-A — Compensação por serviço de turno](artigo-0023-a.md)
 
 [Artigo 24.º — (Subsídio de fixação)](artigo-0024.md)
 
@@ -104,7 +108,7 @@
 
 [Artigo 44.º — (Colocação e preferências)](artigo-0044.md)
 
-[Artigo 45.º — (Nomeação para tribunais colectivos)](artigo-0045.md)
+[Artigo 45.º — Nomeação dos magistrados judiciais para o tribunal de círculo](artigo-0045.md)
 
 #### Secção III — Nomeação de juízes das relações
 

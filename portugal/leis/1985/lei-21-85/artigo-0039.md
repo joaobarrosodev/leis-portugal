@@ -4,4 +4,8 @@
 
 2 - Os requerimentos são registados na secretaria do Conselho e caducam com a apresentação de novo requerimento.
 
-3 - São considerados em cada movimento os requerimentos entrados até aos dias 15 de Fevereiro, 15 de Junho e 15 de Novembro, ou até vinte dias antes da reunião do Conselho, conforme se trate dos movimentos referidos no n.º 1 ou no n.º 2 do artigo 38.º
+3 - São considerados em cada movimento os requerimentos entrados até ao dia 15 de Junho, ou até 20 dias antes da reunião do Conselho, conforme se trate do movimento referido no n.º 1 ou no n.º 2 do artigo 38.º
+
+4 - Os requerimentos de desistência são atendidos desde que dêem entrada na secretaria do Conselho Superior da Magistratura até 15 dias antes da reunião do Conselho.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

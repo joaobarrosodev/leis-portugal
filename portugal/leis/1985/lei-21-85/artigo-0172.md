@@ -4,8 +4,10 @@
 
 2 - O requerimento deve ser instruído com o Diário da República em que tiver sido publicado o acto recorrido ou, na falta de publicação, com documento comprovativo do referido acto e demais documentos probatórios.
 
-3 - Quando o recurso for interposto de actos de indeferimento tácito, o requerimento é instruído com cópia da pretensão e certidão comprovativa de a mesma não ter sido objecto de deliberação ou decisão.
+3 - Quando o recurso for interposto de actos de indeferimento tácito, o requerimento é instruído com cópia da pretensão.
 
 4 - Se, por motivo justificado, não tiver sido possível obter os documentos dentro do prazo legal, pode ser requerido prazo para a sua ulterior apresentação.
 
 5 - O requerimento deve ser acompanhado de duplicados destinados à entidade recorrida e aos interessados referidos no n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

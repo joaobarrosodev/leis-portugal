@@ -2,7 +2,7 @@
 
 1 - Com a antecedência mínima de noventa dias relativamente à data previsível de abertura de vagas ou nos oito dias posteriores à ocorrência destas, o Conselho Superior da Magistratura, por aviso publicado no Diário da República, declara aberto concurso curricular de acesso ao Supremo Tribunal de Justiça.
 
-2 - São concorrentes necessários os juízes da Relação que se encontrem no terço superior da lista de antiguidade e não declarem renunciar ao acesso.
+2 - São concorrentes necessários os juízes da Relação que se encontrem no quadro superior da lista de antiguidade e não declarem renunciar ao acesso.
 
 3 - São concorrentes voluntários:
 
@@ -15,3 +15,5 @@ b) Os juristas que o requeiram, de reconhecido mérito e idoneidade cívica, com
 5 - No mesmo prazo, a Procuradoria-Geral da República envia ao Conselho Superior da Magistratura os elementos curriculares dos magistrados do Ministério Público que se encontrem na situação a que se refere a alínea a) do n.º 3.
 
 6 - Os concorrentes que sejam juristas de reconhecido mérito cessarão, com a apresentação do seu requerimento, qualquer actividade político-partidária de carácter público.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

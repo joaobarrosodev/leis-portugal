@@ -1,13 +1,13 @@
 ###### Artigo 48.º — (Distribuição de vagas)
 
-1 - As vagas são preenchidas na proporção de duas por mérito e uma por antiguidade.
+1 - As vagas são preenchidas, na proporção de 2 para 1, por concorrentes classificados respectivamente com Muito bom ou Bom com distinção.
 
-2 - No provimento das vagas procede-se sucessivamente pela seguinte forma:
+2 - No provimento das vagas procede-se, sucessivamente, pela seguinte forma:
 
-a) As duas primeiras vagas são preenchidas por mérito pelos juízes de direito mais antigos classificados com Muito bom ou Bom com distinção;
+a) As duas primeiras vagas são preenchidas pelos juízes de direito mais antigos classificados com Muito bom;
 
-b) A terceira vaga é preenchida por antiguidade, pelo juiz de direito mais antigo.
+b) A terceira vaga é preenchida pelo juiz de direito mais antigo classificado com Bom com distinção.
 
-3 - Quando recaia sobre o magistrado a quem a nomeação competisse simultaneamente por antiguidade e por mérito, a imputação da vaga faz-se a este último título.
+3 - Não havendo, em número suficiente, concorrentes classificados com Muito bom, as respectivas vagas são preenchidas por magistrados classificados com Bom com distinção, e vice-versa.
 
-4 - Não havendo entre os concorrentes magistrados nas condições referidas na alínea a) do n.º 2, as vagas são preenchidas nos termos da alínea b) do mesmo número.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10
