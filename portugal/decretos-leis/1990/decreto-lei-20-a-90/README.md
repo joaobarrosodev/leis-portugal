@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-11-29 | Decreto-Lei n.º 394/93 |
 | 1995-01-01 | Lei n.º 39-B/94 |
 | 1995-06-19 | Decreto-Lei n.º 140/95 |
+| 1998-01-01 | Lei n.º 127-B/97 |

@@ -20,12 +20,16 @@ c) A falta de pedido de liquidação do imposto que deva ter lugar em prazo post
 
 d) A alienação de quaisquer bens ou o pedido de levantamento, registo, depósito ou pagamento de valores ou títulos que devam ser precedidos do pagamento de imposto;
 
-e) A falta de liquidação, do pagamento ou da entrega nos cofres do Estado do imposto que recaia autonomamente sobre documentos, livros, papéis e actos.
+e) A falta de liquidação, do pagamento ou da entrega nos cofres do Estado do imposto que recaia autonomamente sobre documentos, livros, papéis e actos;
+
+f) A falta de pagamento, total ou parcial, da prestação tributária devida a título de pagamento por conta do imposto devido a final.
 
 7 - O pagamento do imposto por forma diferente da legalmente prevista é punível com coima entre 5000$00 e 250000$00.
 
 8 - Se a conduta for praticada com negligência, os limites referidos no número anterior reduzem-se para metade.
 
 9 - As coimas a que se referem os números anteriores são também aplicáveis em qualquer caso de não entrega, dolosa ou negligente, da prestação tributária que, embora não tenha sido deduzida, o devesse ser nos termos da lei.
+
+> Alterado pelo/a Artigo 49.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, 2º Suplemento, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01
