@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-12-03 | Decreto-Lei n.º 317/95 |
 | 1998-09-15 | Lei n.º 59/98 |
 | 2000-06-01 | Lei n.º 7/2000 |
+| 2001-01-01 | Lei n.º 30-E/2000 e mais 1 ato |

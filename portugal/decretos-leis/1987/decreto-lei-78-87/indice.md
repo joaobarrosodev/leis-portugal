@@ -374,7 +374,7 @@
 
 [Artigo 144.º — (Outros interrogatórios)](codigo-de-processo-penal/artigo-0144.md)
 
-[Artigo 145.º — (Declarações do assistente e das partes civis)](codigo-de-processo-penal/artigo-0145.md)
+[Artigo 145.º — Declarações e notificações do assistente e das partes civis](codigo-de-processo-penal/artigo-0145.md)
 
 ### Capítulo III — Da prova por acareação
 
@@ -413,6 +413,8 @@
 [Artigo 159.º — (Perícia médico-legal e psiquiátrica)](codigo-de-processo-penal/artigo-0159.md)
 
 [Artigo 160.º — (Perícia sobre a personalidade)](codigo-de-processo-penal/artigo-0160.md)
+
+[Artigo 160.º-A](codigo-de-processo-penal/artigo-0160-a.md)
 
 [Artigo 161.º — (Destruição de objectos)](codigo-de-processo-penal/artigo-0161.md)
 
