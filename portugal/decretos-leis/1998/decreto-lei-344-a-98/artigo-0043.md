@@ -1,0 +1,3 @@
+###### Artigo 43.º — Sinalização de noite suplementar de embarcações cujas amarras podem representar um perigo para a navegação
+
+As embarcações cujas âncoras estão mergulhadas de tal maneira que possam representar um perigo para a navegação devem trazer, além das luzes prescritas pelas outras disposições do presente Regulamento e por outras disposições aplicáveis, uma segunda luz normal, branca, colocada a cerca de 1 m abaixo da luz prescrita na alínea a) do n.º 1 do artigo 39.º, ou da luz de vante prescrita na alínea b) do n.º 1 do mesmo artigo, sendo que, caso existam equipamentos flutuantes a trabalhar, cada uma das âncoras deve estar assinalada por uma bóia com luz normal, branca.
