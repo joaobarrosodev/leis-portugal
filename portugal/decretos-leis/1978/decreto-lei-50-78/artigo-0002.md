@@ -12,6 +12,10 @@ d) Veículos de carga - os que se destinam exclusivamente ao transporte de carga
 
 e) Veículos especiais - os que se caracterizam por possuírem determinados requisitos técnicos ou por se destinarem a serviços de certa especificidade.
 
-2 - Uma comissão constituída por elementos dos Ministérios da Indústria e Tecnologia, do Comércio e Turismo e das Finanças definirá, para cada ano, as características de preço, cilindrada e potência das viaturas a adquirir, de acordo com a classificação constante neste artigo.
+2 - Uma comissão constituída por elementos dos Ministérios das Finanças, dos Negócios Estrangeiros, da Indústria e Energia e do Comércio e Turismo proporá, para cada ano, as marcas e modelos das viaturas a adquirir, bem como as entidades fornecedoras seleccionadas, de acordo com a classificação constante deste artigo e com o sistema que for definido, mediante portaria do Ministro das Finanças, relativamente à aquisição de veículos pelo Estado.
 
-3 - O Ministro da Indústria e Tecnologia nomeará por despacho, a publicar no prazo de trinta dias, a comissão referida no número anterior.
+3 - Quando se trate de adquirir veículos para as Forças Armadas e para as forças de segurança, a comissão prevista no número anterior deve também integrar representantes dos Ministérios da Defesa Nacional e da Administração Interna.
+
+4 - A comissão referida no n.º 2 será nomeada por despacho conjunto dos ministros respectivos, a publicar no prazo de 30 dias.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 206/88 - Diário da República n.º 137/1988, Série I de 1988-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1988-372204), em vigor a partir de 1988-06-21
