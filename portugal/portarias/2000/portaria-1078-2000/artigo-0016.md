@@ -2,7 +2,7 @@
 
 Sem prejuízo das obrigações previstas no artigo 8.º do Decreto-Lei n.º 224/2000, de 9 de Setembro, constituem obrigações dos promotores:
 
-a) Iniciar a execução dos projectos no prazo máximo de 180 dias a contar da data da outorga do contrato referido no artigo 14.º e completar essa execução no prazo máximo de dois anos a contar da mesma data;
+a) Iniciar a execução dos projectos no prazo máximo de 180 dias a contar da data da outorga do contrato referido no artigo 14.º e completar essa execução no prazo fixado nesse contrato;
 
 b) Constituir garantias nas condições que vierem a ser definidas na decisão de aprovação dos projectos;
 
@@ -27,3 +27,5 @@ l) Nos investimentos com apoios reembolsáveis enviar ao IFADAP, até 30 de Junh
 m) Cancelar o registo da embarcação oferecida como contrapartida até à data de registo da nova embarcação;
 
 n) Contabilizar os apoios recebidos nos termos da legislação aplicável.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 506/2003 - Diário da República n.º 145/2003, Série I-B de 2003-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/506-2003-693789), em vigor a partir de 2003-06-27

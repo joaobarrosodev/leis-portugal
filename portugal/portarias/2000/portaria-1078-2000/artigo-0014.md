@@ -10,8 +10,10 @@
 
 5 - A primeira prestação dos apoios só será paga após a realização de 25% do investimento total.
 
-6 - O apoio será pago proporcionalmente à realização do investimento total e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 20% desse apoio.
+6 - O apoio será pago proporcionalmente à realização do investimento total e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 10% desse apoio.
 
 7 - O subsídio reembolsável será libertado após o pagamento do subsídio a fundo perdido.
 
 8 - Poderão contratualmente ser estabelecidos mecanismos de adiantamento do apoio, mediante a constituição de garantias a favor do IFADAP.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 506/2003 - Diário da República n.º 145/2003, Série I-B de 2003-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/506-2003-693789), em vigor a partir de 2003-06-27

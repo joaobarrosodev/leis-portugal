@@ -28,4 +28,8 @@ b) Projectos localizados nas restantes regiões do continente.
 
 AF = 0,4 AT + 0,6 AS.
 
+6 - A decisão final sobre as candidaturas seleccionadas está sujeita às dotações máximas dos apoios financeiros a conceder em cada trimestre.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 506/2003 - Diário da República n.º 145/2003, Série I-B de 2003-06-26](https://diariodarepublica.pt/dr/detalhe/portaria/506-2003-693789), em vigor a partir de 2003-06-27
+
 > Alterado pelo/a [Portaria n.º 56-G/2001 - Diário da República n.º 24/2001, 2º Suplemento, Série I-B de 2001-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/56-g-2001-163808), em vigor a partir de 2001-02-03
