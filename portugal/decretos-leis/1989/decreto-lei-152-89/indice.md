@@ -32,6 +32,10 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[Artigo 15.º](artigo-0015.md)
+
 [Assinatura](assinatura.md)
 
-[Tabela a que se refere o n.º 3 do artigo 1.º](tabela-a-que-se-refere-o-n-o-3-do-artigo-1-o/anexo.md)
+[Tabela I — Imposto automóvel](parte-tabela-i.md)
+
+[Tabela II](tabela-ii/anexo.md)
