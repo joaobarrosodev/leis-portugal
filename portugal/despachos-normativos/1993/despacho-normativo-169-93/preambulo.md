@@ -10,7 +10,9 @@ Assim:
 
 Ao abrigo da alínea d) do artigo 5.º do [Decreto-Lei n.º 106-H/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-h-1992-410289), de 1 de Junho, bem como do artigo 1.º e da alínea a) do artigo 2.º do [Decreto-Lei n.º 102/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1980-442304), de 9 de Maio, determina-se o seguinte:
 
-1 - É revogado o [Despacho Normativo n.º 191/92](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/191-1992-225801), de 14 de Julho.
+1 - É revogado o [Despacho Normativo n.º 121/92](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/121-1992-300259), de 14 de Julho.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 193/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/193-1993-451190), publicado em 1993-09-30.
 
 2 - O presente despacho normativo produz efeitos desde 12 de Fevereiro de 1993.
 
