@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-11-09 | Decreto-Lei n.º 392/89 |
 | 1998-11-08 | Decreto-Lei n.º 334/98 |
+| 1999-03-08 | Resolução da Assembleia da República n.º 15/99 |
