@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Montalvão, município de Nisa, com uma área de 597,6350 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Montalvão, município de Nisa, com a área de 516,1850 ha.
+
+> Alterado pelo/a [Portaria n.º 750/97](https://diariodarepublica.pt/dr/detalhe/portaria/750-1997-194610), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 750/97](https://diariodarepublica.pt/dr/detalhe/portaria/750-1997-194610), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube Amadores de Caça de Pé da Serra (registo na Direcção-Geral das Florestas n.º 4.734.90), com sede no Pé da Serra, Nisa, a zona de caça associativa das Herdades de Frágua, Couto dos Merujos e outras (processo n.º 1021 da Direcção-Geral das Florestas).
 
