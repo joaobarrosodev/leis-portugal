@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-05-18 | Decreto Regulamentar Regional n.º 13/79/A |
+| 2002-06-01 | leis-portugal (ato por identificar) |
