@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-12-02 | Decreto-Lei n.º 380/98 |
 | 1999-10-24 | Decreto-Lei n.º 375-A/99 |
 | 2000-05-01 | Decreto-Lei n.º 64-A/2000 |
+| 2001-09-04 | Decreto-Lei n.º 237/2001 |
