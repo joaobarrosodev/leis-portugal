@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1976-11-05 | Decreto-Lei n.º 794/76 |
 | 1977-01-28 | Rectificação |
 | 1980-08-20 | Decreto-Lei n.º 313/80 |
+| 1985-03-01 | Decreto-Lei n.º 400/84 |
