@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-09-15 | Lei n.º 56/79 |
+| 1982-07-04 | Acórdão n.º 39/84 e mais 1 ato |
