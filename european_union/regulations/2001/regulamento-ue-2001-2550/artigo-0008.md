@@ -1,0 +1,3 @@
+###### Artigo 8.º — Inventário dos produtores de ovinos que comercializam leite ou produtos lácteos de ovelha
+
+Os Estados-Membros procederão anualmente, até ao trigésimo dia do período de retenção, ao estabelecimento de um inventário dos produtores de ovinos que comercializam leite ou produtos lácteos de ovelha. Este inventário será estabelecido com base nas declarações dos produtores referidas no n.o 1 do artigo 2.o Além disso, os Estados-Membros terão em conta, no estabelecimento deste inventário, o resultado dos controlos realizados e qualquer outra fonte de informação de que a autoridade competente disponha, nomeadamente os dados obtidos dos transformadores ou distribuidores quanto à comercialização do leite e dos produtos lácteos de ovelha pelos produtores.

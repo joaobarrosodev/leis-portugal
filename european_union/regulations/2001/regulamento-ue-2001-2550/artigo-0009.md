@@ -1,0 +1,5 @@
+###### Artigo 9.º — Comunicações
+
+1. Os Estados-Membros comunicarão anualmente à Comissão, o mais tardar em 31 de Julho, os dados relativos aos pedidos de prémio apresentados para o ano em curso. Para o efeito, utilizarão os formulários cujo modelo consta do anexo II. Os Estados-Membros comunicarão também, até 31 de Julho, os dados relativos aos prémios pagos no ano anterior, utilizando o formulário constante do anexo III, e até 31 de Outubro, as eventuais alterações à lista das zonas geográficas que praticam a transumância, referidas no n.o 2 do artigo 5.o do Regulamento (CE) n.o 2529/2001 e no artigo 5.o do presente regulamento. Os dados serão, mediante pedido, colocados à disposição das instituições nacionais encarregadas da elaboração das estatísticas oficiais no sector das carnes de ovino e caprino.
+
+2. Em caso de alteração dos dados de notificação obrigatória, nomeadamente na sequência de controlos, correcções ou melhoria de valores anteriores, será comunicada à Comissão uma actualização no prazo de um mês a contar da alteração.
