@@ -120,7 +120,7 @@
 
 [Assinatura](assinatura.md)
 
-[MAPA N.º 1 — Taxas do imposto - Cigarros](anexo-mapa-n-o-1/anexo.md)
+[MAPA N.º 1 — Classes de imposto de consumo para cigarros por unidade de venda](anexo-mapa-n-o-1/anexo.md)
 
 [MAPA N.º 2 — Taxa de imposto de consumo - Tabaco picado](mapa-n-o-2/anexo.md)
 
