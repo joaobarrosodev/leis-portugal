@@ -15,3 +15,5 @@
 [6.º — Norma derrogatória](6.md)
 
 [7.º — Entrada em vigor](7.md)
+
+[Assinatura](assinatura.md)
