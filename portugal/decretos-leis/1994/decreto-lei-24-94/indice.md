@@ -81,3 +81,5 @@
 [Artigo 33.º — Cessação do regime de instalação](artigo-0033.md)
 
 [Artigo 34.º — Norma revogatória](artigo-0034.md)
+
+[Assinatura](assinatura.md)
