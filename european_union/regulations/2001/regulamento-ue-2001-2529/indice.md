@@ -14,43 +14,9 @@
 
 ### PAGAMENTOS DIRECTOS
 
-[Artigo 3.º](artigo-0003.md)
-
-## Secção 1
-
-### Prémio por ovelha e por cabra
-
-[Artigo 4.º](artigo-0004.md)
-
-## Secção 2
-
-### Prémio complementar
-
-[Artigo 5.º](artigo-0005.md)
-
-## Secção 3
-
-### Disposições comuns
-
-[Artigo 6.º](artigo-0006.md)
-
-[Artigo 7.º](artigo-0007.md)
-
-## Secção 4
-
-### Limites individuais
-
-[Artigo 8.º](artigo-0008.md)
-
-[Artigo 9.º](artigo-0009.md)
-
-[Artigo 10.º](artigo-0010.md)
-
 ## CAPÍTULO II
 
 ### PAGAMENTOS COMPLEMENTARES
-
-[Artigo 11.º](artigo-0011.md)
 
 [Artigo 11.º-A](artigo-0011-a.md)
 
@@ -114,28 +80,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0001)) JO C 213 E de 31.7.2001, p. 275.
+> ([^1^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0001)) JO C 213 E de 31.7.2001, p. 275.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0002)) Parecer emitido em 25 de Outubro de 2001 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0002)) Parecer emitido em 25 de Outubro de 2001 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0003)) Parecer emitido em 17 de Outubro de 2001 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0003)) Parecer emitido em 17 de Outubro de 2001 (ainda não publicado no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0004)) JO L 275 de 18.10.1980, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0004)) JO L 275 de 18.10.1980, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0005)) JO L 375 de 23.12.1989, p. 4. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1266/95 (JO L 123 de 3.6.1995, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0005)) JO L 375 de 23.12.1989, p. 4. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1266/95 (JO L 123 de 3.6.1995, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0006)) JO L 132 de 23.5.1990, p. 17. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 193/98 (JO L 20 de 27.1.1998, p. 18).
+> ([^6^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0006)) JO L 132 de 23.5.1990, p. 17. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 193/98 (JO L 20 de 27.1.1998, p. 18).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0007)) JO L 337 de 4.12.1990, p. 7. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2825/2000 (JO L 328 de 23.12.2000, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0007)) JO L 337 de 4.12.1990, p. 7. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2825/2000 (JO L 328 de 23.12.2000, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0008)) JO L 41 de 14.2.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2536/97 (JO L 347 de 18.12.1997, p. 6).
+> ([^8^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0008)) JO L 41 de 14.2.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2536/97 (JO L 347 de 18.12.1997, p. 6).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0009)) JO L 312 de 20.11.1998, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1669/2000 (JO L 193 de 29.7.2000, p. 8).
+> ([^9^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0009)) JO L 312 de 20.11.1998, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1669/2000 (JO L 193 de 29.7.2000, p. 8).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0010)) JO L 160 de 26.6.1999, p. 80.
+> ([^10^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0010)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
+> ([^11^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0012)) JO L 160 de 26.6.1999, p. 103.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/bacaa298-072f-4a21-9b62-2ef747a2992f.0010.03/DOC_1#src.E0013)) JO L 355 de 5.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 495/2001 (JO L 72 de 14.3.2001, p. 6).
+> ([^12^](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#src.E0012)) JO L 160 de 26.6.1999, p. 103.
