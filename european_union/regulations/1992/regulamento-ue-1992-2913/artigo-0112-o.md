@@ -1,0 +1,7 @@
+###### Artigo 112o.
+
+1. Sempre que se verifique a constituição de uma dívida aduaneira em relação a uma mercadoria de importação e que o valor aduaneiro dessa mercadoria se baseie num preço efectivamente pago ou a pagar que inclua despesas de armazenagem e de conservação das mercadorias durante a sua permanência no entreposto, essas despesas não devem ser incluídas no valor aduaneiro, desde que sejam distintas do preço efectivamente pago ou a pagar pela mercadoria.
+
+2. Sempre que a referida mercadoria tenha sido sujeita a manipulações usuais na acepção do artigo 109o., a natureza, o valor aduaneiro e a quantidade a tomar em consideração para a determinação do montante dos direitos de importação serão, a pedido do declarante, os que deveriam ser tomados em consideração em relação a essa mercadoria no momento previsto no artigo 214o., se não tivesse sido sujeita às referidas manipulações. No entanto, poderão ser adoptadas derrogações a esta disposição, de acordo com o procedimento do comité.
+
+3. Sempre que, em conformidade com o artigo 76o., a mercadoria de importação for introduzida em livre prática sem apresentação à alfândega e antes da entrega da respectiva declaração e sempre que os elementos de tributação referentes a essa mercadoria tenham sido reconhecidos ou admitidos aquando da sua sujeição ao regime de entreposto aduaneiro, esses elementos são os elementos a considerar, em conformidade com o artigo 214o., sem prejuízo de um controlo posterior na acepção do artigo 78o.
