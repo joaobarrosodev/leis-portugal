@@ -8,6 +8,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — Regulamento da Pesca no Rio Sado
+
 ### Capítulo I — Generalidades
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
@@ -28,7 +30,7 @@
 
 [Artigo 6.º — Embarcações autorizadas](anexo/artigo-0006.md)
 
-[Artigo 7.º — Condicionamentos ao exercício da pesca](anexo/artigo-0007.md)
+[Artigo 7 — Condicionamentos ao exercício da pesca](anexo/artigo-0007.md)
 
 [Artigo 8.º — Períodos de defeso](anexo/artigo-0008.md)
 

@@ -22,19 +22,15 @@ Abertura mínima do anzol - 8 mm.
 
 3 - Branqueira
 
-Descrição: rede de emalhar de três panos (tresmalho) fundeada.
+Descrição: rede de emalhar de três panos (tresmalho) fixa-basculante.
 
 Características:
 
-Comprimento máximo da rede - 40 m;
+Comprimento máximo da rede - 150 m;
 
 Altura máxima da rede - 1 m;
 
-Malhagem mínima do pano central (miúdo) - 100 mm;
-
-Número máximo de redes por caçada - 15;
-
-Número máximo de casadas por embarcação - 1.
+Malhagem mínima do pano central (miúdo) - 65 mm.
 
 4 - Cana de pesca e linha de mão
 
@@ -82,8 +78,10 @@ Comprimento máximo da rede - 250 m;
 
 Altura máxima da rede - 1 m;
 
-Malhagem mínima do pano central (no miúdo) - 100 m.
+Malhagem mínima do pano central (no miúdo) - 80 mm.
 
 8 - Toneira ou taloeira
 
 Descrição: peso de chumbo de forma fusiforme, tendo na extremidade superior um furo para amarrar a linha e na parte inferior uma coroa de anzóis.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 514/96 - Diário da República n.º 224/1996, Série I-B de 1996-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/514-1996-214544), em vigor a partir de 1996-10-01.

@@ -1,4 +1,4 @@
-###### Artigo 7.º — Condicionamentos ao exercício da pesca
+###### Artigo 7 — Condicionamentos ao exercício da pesca
 
 1 - O exercício da pesca na zona está sujeito aos seguintes condicionamentos:
 
@@ -22,7 +22,7 @@ i) De acordo com a legislação comunitária, é proibida a pesca com armas de f
 
 j) Não é permitido iscar nem engodar com ovas de peixe;
 
-l) Não é permitida a construção de pesqueiras e a colocação dentro de água de redes, aparelhos ou quaisquer outros dispositivos destinados a encaminhar os espécimes para espaços donde não possam sair, que os forcem a passar por um canal, esteiro ou vala ou que os impeçam de circular livremente, tais como barragens, paliçadas ou outros obstáculos;
+l) Não é permitida a construção de pesqueiras e a colocação dentro de água de redes, aparelhos ou quaisquer outros dispositivos destinados a encaminhar os espécimes para espaços donde não possam sair, que os forcem a passar por um canal, esteiro ou vala ou que os impeçam de circular livremente, tais como ramagens, paliçadas ou outros obstáculos;
 
 m) Não é permitido o exercício da pesca em áreas consideradas como abrigos, desovadeiras, viveiros de criação, zonas de estabulação e zonas de reprodução, como tal classificadas e identificadas pela autoridade marítima, de acordo com os dados científicos disponíveis;
 
@@ -49,3 +49,5 @@ a) É proibida a pesca nos seguintes locais:
 8) Em zonas balneares, durante a respectiva época, a menos de 200 m da linha da praia.
 
 3 - Em caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea h) do n.º 1, bem como no caso de abandono de artes na água, deverá, desses factos, ser dado conhecimento imediato à Capitania do Porto.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), com efeitos a partir de 1990-09-17.
