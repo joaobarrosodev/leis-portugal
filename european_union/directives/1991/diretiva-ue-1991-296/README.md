@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-06-12 | Directiva 91/296/CEE do Conselho, de 31 de Maio de 1991 |
+| 2003-08-04 | leis-portugal (ato por identificar) |
