@@ -20,6 +20,8 @@
 
 ### Capítulo III — Dos centros de exames
 
+[Artigo 6.º-A — Revogação de autorizações](artigo-0006-a.md)
+
 [Artigo 7.º — Provas e processos de exame](artigo-0007.md)
 
 [Artigo 8.º — Requisitos](artigo-0008.md)
@@ -74,9 +76,9 @@
 
 ### Capítulo VII — Das contra-ordenações
 
-[Artigo 30.º — Associações](artigo-0030.md)
+[Artigo 30.º — Contra-ordenações](artigo-0030.md)
 
-[Artigo 31.º — Responsáveis dos centros](artigo-0031.md)
+[Artigo 31.º — Responsabilidade das associações e dos responsáveis dos centros](artigo-0031.md)
 
 [Artigo 32.º — Examinadores de condução](artigo-0032.md)
 
@@ -94,10 +96,12 @@
 
 [Artigo 39.º — Tentativa e negligência](artigo-0039.md)
 
-[Artigo 40.º — Competências processuais](artigo-0040.md)
+[Artigo 40.º — Processos de contra-ordenação](artigo-0040.md)
 
 [Artigo 41.º — Regiões Autónomas](artigo-0041.md)
 
 ### Capítulo VIII — Disposições finais
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
+
+[Assinatura](assinatura.md)

@@ -1,7 +1,7 @@
-###### Artigo 40.º — Competências processuais
+###### Artigo 40.º — Processos de contra-ordenação
 
-1 - A DGV é a entidade competente para a instrução dos processos contra-ordenacionais instaurados no âmbito de aplicação do presente diploma.
+1 - É aplicável ao processo contra-ordenacional previsto no presente diploma, com as necessárias adaptações, o disposto no Código da Estrada, quanto ao processamento das contra-ordenações rodoviárias.
 
-2 - Compete ao director-geral de Viação a aplicação das coimas e sanções previstas no presente diploma.
+2 - Compete ao director-geral de Viação a aplicação das coimas pelas contra-ordenações previstas no presente diploma.
 
-3 - Exclui-se do disposto no número anterior a aplicação das sanções previstas nos artigos 36.º e 37.º, que cabem ao Ministro das Obras Públicas, Transportes e Comunicações, mediante proposta do director-geral de Viação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 343/97 - Diário da República n.º 281/1997, Série I-A de 1997-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1997-402724), em vigor a partir de 1997-12-06
