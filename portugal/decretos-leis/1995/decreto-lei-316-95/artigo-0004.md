@@ -1,0 +1,33 @@
+###### Artigo 4.º — [...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+a) Tomar as providências necessárias para manter ou repor a ordem, a segurança e a tranquilidade públicas, requisitando, quando necessária, a intervenção das forças de segurança, aos comandantes da PSP e da GNR, instaladas no distrito;
+
+b) Conceder as autorizações ou licenças previstas na lei para o exercício de actividades, tendo sempre em conta a segurança dos cidadãos, a prevenção de riscos ou de perigos vários que àquelas sejam inerentes;
+
+c) Assegurar a observância das leis e regulamentos e garantir a execução dos actos administrativos e das decisões judiciais;
+
+d) Propor ao Ministro da Administração Interna a elaboração dos regulamentos necessários à execução das leis que estabelecem o modo de exercício das suas competências;
+
+4 - ...
+
+5 - ...
+
+a) ...
+
+b) ...
+
+c) ...
+
+d) ...
+
+e) ...
+
+f) Aplicar as medidas de polícia e as sanções contra-ordenacionais previstas na lei.
+
+6 - O governador civil pode delegar no todo ou em parte a competência prevista na alínea b) do n.º 1 nos comandantes do comando de polícia, de divisão, de secção ou de esquadra da PSP ou de brigada, de grupo, de destacamento territorial ou de posto da GNR.
