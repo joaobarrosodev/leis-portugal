@@ -1,6 +1,6 @@
-### CAPÍTULO V — Pessoal
+###### Artigo 25.º
 
-Art. 25.º - 1 - Sem prejuízo do disposto nos números seguintes, as relações entre a sociedade e o pessoal ao seu serviço regem-se pelo regime do contrato individual de trabalho ou pela lei civil e pelo disposto nestes Estatutos.
+1 - Sem prejuízo do disposto nos números seguintes, as relações entre a sociedade e o pessoal ao seu serviço regem-se pelo regime do contrato individual de trabalho ou pela lei civil e pelo disposto nestes Estatutos.
 
 2 - Ressalvado o disposto no número anterior, os trabalhadores oriundos da extinta Emissora Nacional de Radiodifusão e do quadro geral de adidos mantêm a natureza vitalícia do respectivo vínculo à função pública, naquilo que é inerente à natureza do provimento.
 
