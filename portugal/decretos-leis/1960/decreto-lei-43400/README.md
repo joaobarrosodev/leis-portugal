@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-12-15 | Decreto-Lei n.º 43400 |
+| 1973-02-24 | Decreto-Lei n.º 58/73 |
