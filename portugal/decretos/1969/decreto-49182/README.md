@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-08-11 | Decreto n.º 49182 |
+| 1974-01-07 | leis-portugal (ato por identificar) |
