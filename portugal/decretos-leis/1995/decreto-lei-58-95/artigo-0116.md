@@ -10,6 +10,8 @@
 
 5 - No presente diploma, as medidas relativas a menores cumpridas ou executadas em instituição referem-se às medidas previstas nas alíneas i) a l) do artigo 18.º do [Decreto-Lei n.º 314/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823), de 27 de Outubro.
 
-6 - Os inquéritos e a observação referidos no [Decreto-Lei n.º 314/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823), de 27 de Outubro, excepto os previstos no processo de adopção, traduzir-se-ão nos relatórios e informações que integram os diagnósticos e prognósticos referidos na alínea a) do artigo 6.º, na alínea a) do n.º 1 do artigo 8.º e no n.º 3 do artigo 71.º do presente diploma, competindo ao Instituto definir os serviços desconcentrados ou outros em que, concretamente, devam ser realizados.
+6 - Os inquéritos e a observação referidos no [Decreto-Lei n.º 314/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823), de 27 de Outubro, excepto os referidos no processo de adopção, traduzir-se-ão nos relatórios e informações previstos na alínea a) do artigo 6.º, na alínea a) do n.º 1 do artigo 8.º e no n.º 3 do artigo 71.º do presente diploma, competindo ao Instituto definir os serviços desconcentrados ou outros em que, concretamente, devam ser realizados.
 
 7 - O regime de transição previsto no n.º 1 do artigo 121.º do [Decreto-Lei n.º 314/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823), de 27 de Outubro, que visa assegurar a transição do acolhimento institucional a tempo integral para a vida social, pelo enquadramento progressivo do menor nas condições comuns de vida e de trabalho, será cumprido em unidade residencial que se revele adequada.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

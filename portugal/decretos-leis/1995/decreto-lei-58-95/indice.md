@@ -8,7 +8,7 @@
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
-[Artigo 2.º — Objectivo](artigo-0002.md)
+[Artigo 2.º — Objectivos](artigo-0002.md)
 
 [Artigo 3.º — Atribuições](artigo-0003.md)
 
@@ -96,23 +96,23 @@
 
 [Artigo 38.º — Serviços centrais](artigo-0038.md)
 
-[Artigo 39.º — Departamento de Finanças e Património](artigo-0039.md)
+[Artigo 39.º — Departamento de Gestão Financeira e Patrimonial](artigo-0039.md)
 
-[Artigo 40.º — Departamento de Pessoal](artigo-0040.md)
+[Artigo 40.º — Departamento de Gestão de Recursos Humanos](artigo-0040.md)
 
-[Artigo 41.º — Departamento de Coordenação Técnica](artigo-0041.md)
+[Artigo 41.º — Departamento de Coordenação da Actividade Técnico-Operativa](artigo-0041.md)
 
-[Artigo 42.º — Departamento de Coordenação da Gestão dos Colégios](artigo-0042.md)
+[Artigo 42.º — Departamento de Coordenação dos Serviços de Execução das Medidas Tutelares de Internamento](artigo-0042.md)
 
-[Artigo 43.º — Departamento de Prevenção e Acção Comunitária](artigo-0043.md)
+[Artigo 43.º — Departamento de Desenvolvimento e Cooperação](artigo-0043.md)
 
-[Artigo 44.º — Departamento de Estudos, Relações Internacionais e Informação](artigo-0044.md)
+[Artigo 44.º — Departamento de Organização e Informática](artigo-0044.md)
 
-[Artigo 45.º — Departamento de Formação](artigo-0045.md)
+[Artigo 45.º — Auditoria e Inspecção](artigo-0045.md)
 
-[Artigo 46.º — Departamento de Auditoria e Inspecção](artigo-0046.md)
+[Artigo 46.º — Gabinete Jurídico](artigo-0046.md)
 
-[Artigo 47.º — Gabinete de Informática](artigo-0047.md)
+[Artigo 47.º — Gabinete de Imprensa e Relações Públicas](artigo-0047.md)
 
 #### SECÇÃO II — Dos serviços desconcentrados
 

@@ -12,13 +12,13 @@ d) Convocar e presidir às reuniões do conselho geral e do conselho de gestão;
 
 e) Autorizar os acordos de cooperação e os contratos-programa, os contratos de seguro e outros previstos no presente diploma;
 
-f) Autorizar a concessão de apoios financeiros a destinatários e famílias;
+f) Determinar a realização de auditorias internas;
 
-g) Determinar a realização de auditorias internas;
+g) Submeter a despacho do Ministro da Justiça os assuntos que requeiram a sua apreciação;
 
-h) Submeter a despacho do Ministro da Justiça os assuntos que requeiram a sua apreciação;
+h) Representar o Instituto em juízo ou fora dele;
 
-i) Representar o Instituto em juízo ou fora dele;
+i) Representar o Ministério da Justiça no conselho de administração do Centro Protocolar de Formação Profissional para o Sector da Justiça;
 
 j) Exercer os demais poderes que, por lei ou por delegação, lhe sejam conferidos.
 
@@ -31,3 +31,5 @@ j) Exercer os demais poderes que, por lei ou por delegação, lhe sejam conferid
 5 - Considera-se desde já delegada nos delegados regionais a competência para a aplicação das penas disciplinares até à inactividade, inclusive.
 
 6 - Os cargos de presidente e de vice-presidente são, para todos os efeitos, equiparados aos de director-geral e subdirector-geral, respectivamente.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

@@ -1,5 +1,7 @@
-###### Artigo 2.º — Objectivo
+###### Artigo 2.º — Objectivos
 
-1 - O Instituto é o órgão auxiliar da administração da justiça que tem como missão assegurar a intervenção social com o objectivo de proteger os direitos e interesses dos menores, prevenir a marginalização social e a delinquência, contribuindo para uma vida jurídica e socialmente integrada de menores, jovens e adultos.
+1 - O Instituto é o órgão auxiliar da administração da justiça que tem como objectivos a reintegração social de delinquentes, imputáveis e inimputáveis, e o apoio à protecção judiciária de menores.
 
-2 - A intervenção social de justiça assegurada pelo Instituto é desenvolvida através de assessoria técnica aos tribunais, de apoio a crianças, jovens e adultos e da articulação interinstitucional e cooperação comunitária.
+2 - O Instituto pode ainda prosseguir finalidades de prevenção criminal mediante acções especificamente orientadas para a limitação da possibilidade de cometimento de crimes e que contribuam simultaneamente para o desenvolvimento social.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

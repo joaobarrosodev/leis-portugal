@@ -6,4 +6,6 @@
 
 3 - Os colégios desenvolvem as suas actividades segundo uma orientação de abertura à comunidade em que o colégio se insere e em articulação com os demais serviços do Instituto, nomeadamente com as equipas de reinserção social actuantes no meio de origem ou no meio de inserção social dos menores.
 
-4 - A dinâmica pedagógica e a organização e funcionamento dos colégios é fixada através do regulamento de orientação pedagógica e de organização e funcionamento aprovado por despacho do presidente.
+4 - A dinâmica pedagógica e a organização e funcionamento dos colégios é fixada através de regulamento de orientação pedagógica e de organização e funcionamento, a aprovar por diploma próprio.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

@@ -30,7 +30,7 @@ n) Aprovar, nos termos legais, os projectos de alteração orçamental e autoriz
 
 o) Aprovar as minutas dos acordos de cooperação, dos contratos-programa ou outros;
 
-p) Autorizar a concessão de apoios financeiros a outras entidades;
+p) Autorizar a concessão de apoios financeiros a destinatários e suas famílias e a outras entidades;
 
 q) Autorizar, nos termos legais, a constituição de fundos de maneio;
 
@@ -47,3 +47,5 @@ v) Aprovar a realização de obras.
 2 - O conselho de gestão pode delegar no presidente ou noutros dirigentes, bem como nos coordenadores de equipas e chefias, algumas das suas competências, fixando-lhes os respectivos limites.
 
 3 - O conselho de gestão obriga-se mediante a assinatura de dois dos seus membros.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

@@ -1,21 +1,17 @@
-###### Artigo 47.º — Gabinete de Informática
+###### Artigo 47.º — Gabinete de Imprensa e Relações Públicas
 
-1 - Ao Gabinete de Informática (GI) compete:
+1 - Ao Gabinete de Imprensa e Relações Públicas compete prestar apoio aos órgãos do Instituto em matéria de relações públicas e, em especial, de relações com os órgãos de comunicação social.
 
-a) Definir e caracterizar os sistemas de informação do Instituto e propor a sua reorganização quando necessário;
+2 - Ao Gabinete de Imprensa e Relações Públicas compete, designadamente:
 
-b) Planear e propor a automatização de sistemas de informação, procedendo aos estudos técnicos necessários, nomeadamente os de oportunidade, económico-financeiros e de caracterização e adequação de equipamentos ou serviços a adquirir;
+a) Propor e participar no desenvolvimento de suportes de informação e sensibilização de agentes comunitários e da comunidade em geral sobre a actividade desenvolvida pelo Instituto;
 
-c) Assegurar a gestão global do sistema de equipamentos informáticos;
+b) Desenvolver actividades que assegurem a promoção e a manutenção de uma imagem adequada das actividades do Instituto junto da opinião pública;
 
-d) Conceber e desenvolver aplicações informáticas;
+c) Assegurar os contactos com os órgãos de comunicação social, em estreita articulação com os mecanismos de coordenação do Ministério da Justiça para este sector;
 
-e) Apoiar os demais serviços do Instituto na exploração de aplicações informáticas;
+d) Apresentar propostas sobre a estratégia de divulgação e distribuição externa das publicações da responsabilidade do Instituto;
 
-f) Explorar as aplicações informáticas da sua directa responsabilidade, transmitindo aos órgãos e serviços competentes os resultados obtidos;
+e) Assegurar actividades relacionadas com a recepção e encaminhamento de utentes e visitantes de serviços do Instituto.
 
-g) Dar apoio técnico a acções de reorganização e racionalização administrativa;
-
-h) Desenvolver projectos de conservação de massas documentais, nomeadamente com utilização de técnicas micrográficas.
-
-2 - O GI organiza-se, sempre que necessário, por projectos.
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

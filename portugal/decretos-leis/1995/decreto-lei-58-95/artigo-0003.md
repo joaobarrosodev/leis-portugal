@@ -8,7 +8,7 @@ b) Contribuir, no âmbito do seu objectivo e atribuições, para a elaboração 
 
 c) Promover a investigação técnica e estudos no âmbito das respectivas atribuições;
 
-d) Assegurar o apoio técnico aos tribunais na tomada de decisões, designadamente no âmbito das jurisdições de família e de menores e da jurisdição penal;
+d) Assegurar o apoio técnico aos tribunais na tomada de decisões no âmbito das jurisdições de família e de menores e da jurisdição penal, nos termos do presente diploma;
 
 e) Intervir na execução de medidas judiciais aplicadas a menores em articulação, sempre que necessário, com outras entidades públicas e particulares;
 
@@ -18,7 +18,7 @@ g) Intervir na execução da prisão preventiva e das penas de prisão e medidas
 
 h) Intervir, nos termos da legislação aplicável, na instrução de processos de indulto;
 
-i) Assegurar apoio psicológico e social a crianças, jovens e adultos intervenientes em processos judiciais, em articulação com as competentes entidades públicas e particulares;
+i) Assegurar o apoio a crianças, jovens e adultos intervenientes em processos judiciais, em articulação com as competentes entidades públicas e particulares;
 
 j) Desenvolver acções de prevenção da marginalidade e delinquência, preferencialmente em articulação com outras entidades públicas e particulares;
 
@@ -29,3 +29,5 @@ m) Contribuir para a articulação entre o sistema de administração da justiç
 n) Assegurar, no âmbito do seu objectivo e atribuições, a articulação com entidades similares estrangeiras e organizações internacionais;
 
 o) Prosseguir outras atribuições que lhe sejam conferidas por lei.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.

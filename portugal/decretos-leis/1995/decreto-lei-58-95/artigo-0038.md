@@ -2,22 +2,26 @@
 
 1 - Os serviços centrais do Instituto compreendem:
 
-a) O Departamento de Finanças e Património;
+a) O Departamento de Gestão Financeira e Patrimonial;
 
-b) O Departamento de Pessoal;
+b) O Departamento de Gestão de Recursos Humanos;
 
-c) O Departamento de Coordenação Técnica;
+c) O Departamento de Coordenação da Actividade Técnico-Operativa;
 
-d) O Departamento de Coordenação da Gestão dos Colégios;
+d) O Departamento de Coordenação dos Serviços de Execução das Medidas Tutelares de Internamento;
 
-e) O Departamento de Prevenção e Acção Comunitária;
+e) O Departamento de Desenvolvimento e Cooperação;
 
-f) O Departamento de Estudos, Relações Internacionais e Informação;
+f) O Departamento de Organização e Informática.
 
-g) O Departamento de Formação;
+2 - Os serviços centrais compreendem ainda as seguintes unidades funcionais:
 
-h) O Departamento de Auditoria e Inspecção;
+a) Auditoria e Inspecção;
 
-i) O Gabinete de Informática.
+b) Gabinete Jurídico;
 
-2 - Os dirigentes dos serviços referidos no número anterior são, para todos os efeitos, equiparados a director de serviços.
+c) Gabinete de Imprensa e Relações Públicas.
+
+3 - Os serviços referidos no n.º 1 são dirigidos por directores, equiparados, para todos os efeitos, a directores de serviços.
+
+> Alterado pelo/a [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), publicado em 1999-12-15.
