@@ -4,4 +4,6 @@
 
 2 - O mandado de comparência é notificado ao interessado com pelo menos três dias de antecedência, salvo em caso de urgência devidamente fundamentado, em que pode ser deixado ao notificando apenas o tempo necessário à comparência.
 
-3 - É correspondentemente aplicável o disposto no artigo 116.º, n.º 3.
+3 - É correspondentemente aplicável o disposto no artigo 116.º, n.º 2.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 75/1987, 1º Suplemento, Série I de 1987-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-523426), em vigor a partir de 1987-02-17

@@ -16,4 +16,6 @@ b) Com a notificação a que alude o n.º 1 do artigo 396.º do Código de Proce
 
 c) Havendo lugar a julgamento, nos termos da alínea anterior, aplicam-se-lhe, com as necessárias modificações, as disposições dos artigos 385.º, 389.º, 390.º e 391.º
 
-3 - Não à lugar à constituição de assistente nem à dedução de pedido cível no processo penal.
+3 - Não há lugar à constituição de assistente nem à dedução de pedido cível no processo penal.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 75/1987, 1º Suplemento, Série I de 1987-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-523426), em vigor a partir de 1987-02-17

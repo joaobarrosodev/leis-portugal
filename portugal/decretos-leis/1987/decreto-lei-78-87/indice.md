@@ -16,6 +16,20 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
+## CÓDIGO DE PROCESSO PENAL
+
+[I](codigo-de-processo-penal/i.md)
+
+[II](codigo-de-processo-penal/ii.md)
+
+[III](codigo-de-processo-penal/iii.md)
+
+[IV](codigo-de-processo-penal/iv.md)
+
+## Disposições preliminares e gerais
+
 [Artigo 1.º — (Definições legais)](codigo-de-processo-penal/artigo-0001.md)
 
 [Artigo 2.º — (Legalidade do processo)](codigo-de-processo-penal/artigo-0002.md)
@@ -31,6 +45,8 @@
 [Artigo 7.º — (Suficiência do processo penal)](codigo-de-processo-penal/artigo-0007.md)
 
 ## Parte I
+
+## Livro I — Dos sujeitos do processo
 
 ## Título I — Do juiz e do tribunal
 
@@ -166,6 +182,16 @@
 
 [Artigo 62.º — (Defensor)](codigo-de-processo-penal/artigo-0062.md)
 
+[Artigo 63.º — (Direitos do defensor)](codigo-de-processo-penal/artigo-0063.md)
+
+[Artigo 64.º — (Obrigatoriedade de assistência)](codigo-de-processo-penal/artigo-0064.md)
+
+[Artigo 65.º — (Assistência a vários arguidos)](codigo-de-processo-penal/artigo-0065.md)
+
+[Artigo 66.º — (Defensor nomeado)](codigo-de-processo-penal/artigo-0066.md)
+
+[Artigo 67.º — (Substituição de defensor)](codigo-de-processo-penal/artigo-0067.md)
+
 ## Título IV — Do assistente
 
 [Artigo 68.º — (Assistente)](codigo-de-processo-penal/artigo-0068.md)
@@ -203,6 +229,8 @@
 [Artigo 83.º — (Exequibilidade provisória)](codigo-de-processo-penal/artigo-0083.md)
 
 [Artigo 84.º — (Caso julgado)](codigo-de-processo-penal/artigo-0084.md)
+
+## Livro II — Dos actos processuais
 
 ## Título I — Disposições gerais
 
@@ -274,6 +302,10 @@
 
 [Artigo 115.º — (Dificuldades em efectuar notificação ou cumprir mandado)](codigo-de-processo-penal/artigo-0115.md)
 
+[Artigo 116.º — (Falta injustificada de comparecimento)](codigo-de-processo-penal/artigo-0116.md)
+
+[Artigo 117.º — (Justificação da falta de comparecimento)](codigo-de-processo-penal/artigo-0117.md)
+
 ## Título V — Das nulidades
 
 [Artigo 118.º — (Princípio da legalidade)](codigo-de-processo-penal/artigo-0118.md)
@@ -287,6 +319,8 @@
 [Artigo 122.º — (Efeitos da declaração de nulidade)](codigo-de-processo-penal/artigo-0122.md)
 
 [Artigo 123.º — (Irregularidades)](codigo-de-processo-penal/artigo-0123.md)
+
+## Livro III — Da prova
 
 ## Título I — Disposições gerais
 
@@ -327,6 +361,8 @@
 [Artigo 139.º — (Imunidades e prerrogativas)](codigo-de-processo-penal/artigo-0139.md)
 
 ### Capítulo II — Das declarações do arguido, do assistente e das partes civis
+
+[Artigo 140.º — (Declarações do arguido: regras gerais)](codigo-de-processo-penal/artigo-0140.md)
 
 [Artigo 141.º — (Primeiro interrogatório judicial de arguido detido)](codigo-de-processo-penal/artigo-0141.md)
 
@@ -448,6 +484,8 @@
 
 [Artigo 190.º — (Extensão)](codigo-de-processo-penal/artigo-0190.md)
 
+## Livro IV — Das medidas de coacção e de garantia patrimonial
+
 ## Título I — Disposições gerais
 
 [Artigo 191.º — (Princípio da legalidade)](codigo-de-processo-penal/artigo-0191.md)
@@ -504,6 +542,16 @@
 
 [Artigo 213.º — (Reexame dos pressupostos da prisão preventiva)](codigo-de-processo-penal/artigo-0213.md)
 
+[Artigo 214.º — (Extinção das medidas)](codigo-de-processo-penal/artigo-0214.md)
+
+[Artigo 215.º — (Prazos de duração máxima da prisão preventiva)](codigo-de-processo-penal/artigo-0215.md)
+
+[Artigo 216.º — (Suspensão do decurso dos prazos de duração máxima da prisão preventiva)](codigo-de-processo-penal/artigo-0216.md)
+
+[Artigo 217.º — (Libertação do arguido sujeito a prisão preventiva)](codigo-de-processo-penal/artigo-0217.md)
+
+[Artigo 218.º — (Prazos de duração máxima de outras medidas de coacção)](codigo-de-processo-penal/artigo-0218.md)
+
 ### Capítulo IV — Dos modos de impugnação
 
 [Artigo 219.º — (Recurso)](codigo-de-processo-penal/artigo-0219.md)
@@ -529,6 +577,8 @@
 [Artigo 227.º — (Caução económica)](codigo-de-processo-penal/artigo-0227.md)
 
 [Artigo 228.º — (Arresto preventivo)](codigo-de-processo-penal/artigo-0228.md)
+
+## Livro V — Relações com autoridades estrangeiras
 
 ## Título I — Disposições gerais
 
@@ -559,6 +609,8 @@
 [Artigo 240.º — (Procedimento)](codigo-de-processo-penal/artigo-0240.md)
 
 ## Parte II
+
+## Livro VI — Das fases preliminares
 
 ## Título I — Disposições gerais
 
@@ -1096,19 +1148,21 @@
 
 [Artigo 473.º — (Contumácia)](codigo-de-processo-penal/artigo-0473.md)
 
+## Título II — Da execução da pena de prisão
+
+### Capítulo I — Da prisão
+
 [Artigo 474.º — (Entrada no estabelecimento prisional)](codigo-de-processo-penal/artigo-0474.md)
 
 [Artigo 475.º — (Contagem do tempo de prisão)](codigo-de-processo-penal/artigo-0475.md)
 
 [Artigo 476.º — (Momento de libertação)](codigo-de-processo-penal/artigo-0476.md)
 
-## Título II — Da execução da pena de prisão
-
-### Capítulo I — Da prisão
-
 [Artigo 477.º — (Mandado de libertação)](codigo-de-processo-penal/artigo-0477.md)
 
 [Artigo 478.º — (Comunicações dos directores de estabelecimentos prisionais)](codigo-de-processo-penal/artigo-0478.md)
+
+### Capítulo II — Da liberdade condicional
 
 [Artigo 479.º — (Início do processo de liberdade condicional)](codigo-de-processo-penal/artigo-0479.md)
 
@@ -1120,31 +1174,31 @@
 
 [Artigo 483.º — (Renovação da instância)](codigo-de-processo-penal/artigo-0483.md)
 
-### Capítulo II — Da liberdade condicional
-
 [Artigo 484.º — (Legislação subsidiária)](codigo-de-processo-penal/artigo-0484.md)
+
+### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
 
 [Artigo 485.º — (Conteúdo da decisão e início do cumprimento)](codigo-de-processo-penal/artigo-0485.md)
 
 [Artigo 486.º — (Execução, faltas e termo do cumprimento)](codigo-de-processo-penal/artigo-0486.md)
 
-### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
+## Título III — Da execução das penas não privativas de liberdade
+
+### Capítulo I — Da execução da pena de multa
 
 [Artigo 487.º — (Prazo de pagamento)](codigo-de-processo-penal/artigo-0487.md)
 
 [Artigo 488.º — (Execução patrimonial)](codigo-de-processo-penal/artigo-0488.md)
 
-## Título III — Da execução das penas não privativas de liberdade
-
-### Capítulo I — Da execução da pena de multa
-
 [Artigo 489.º — (Dias de trabalho em substituição de multa)](codigo-de-processo-penal/artigo-0489.md)
+
+### Capítulo II — Da execução da pena suspensa
 
 [Artigo 490.º — (Modificação dos deveres impostos)](codigo-de-processo-penal/artigo-0490.md)
 
 [Artigo 491.º — (Revogação da suspensão e extinção da pena)](codigo-de-processo-penal/artigo-0491.md)
 
-### Capítulo II — Da execução da pena suspensa
+### Capítulo III — Da execução do regime de prova
 
 [Artigo 492.º — (Decisão e plano individual de readaptação)](codigo-de-processo-penal/artigo-0492.md)
 
@@ -1154,21 +1208,21 @@
 
 [Artigo 495.º — (Advertência e prorrogação do regime de prova)](codigo-de-processo-penal/artigo-0495.md)
 
-### Capítulo III — Da execução do regime de prova
-
 [Artigo 496.º — (Revogação do regime de prova)](codigo-de-processo-penal/artigo-0496.md)
 
 [Artigo 497.º — (Extinção do regime de prova)](codigo-de-processo-penal/artigo-0497.md)
 
+### Capítulo IV — Da execução da prestação de trabalho a favor da comunidade
+
 [Artigo 498.º — (Tramitação)](codigo-de-processo-penal/artigo-0498.md)
 
-### Capítulo IV — Da execução da prestação de trabalho a favor da comunidade
+### Capítulo V — Da execução das penas acessórias
 
 [Artigo 499.º — (Decisão e trâmites)](codigo-de-processo-penal/artigo-0499.md)
 
-[Artigo 500.º — (Decisões sobre o internamento)](codigo-de-processo-penal/artigo-0500.md)
-
 ## Título IV — Da execução das medidas de segurança
+
+[Artigo 500.º — (Decisões sobre o internamento)](codigo-de-processo-penal/artigo-0500.md)
 
 [Artigo 501.º — (Processo individual)](codigo-de-processo-penal/artigo-0501.md)
 

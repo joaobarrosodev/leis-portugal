@@ -1,6 +1,6 @@
 ###### Artigo 1.º — (Definições legais)
 
-Para efeitos do disposto no presente Código considera-se:
+1 - Para efeitos do disposto no presente Código considera-se:
 
 a) Crime: o conjunto de pressupostos de que depende a aplicação ao agente de uma pena ou de uma medida de segurança criminais;
 
@@ -23,3 +23,5 @@ h) Unidade de conta processual penal (UC): quantia em dinheiro equivalente a um 
 a) Integrarem os crimes previstos nos artigos 287.º, 288.º ou 289.º do Código Penal; ou
 
 b) Dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a cinco anos.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 75/1987, 1º Suplemento, Série I de 1987-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-523426), em vigor a partir de 1987-02-17
