@@ -4,7 +4,9 @@ Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diari
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal da Direcção Regional de Agricultura do Algarve, constante do anexo IV à [Portaria n.º 826/93](https://diariodarepublica.pt/dr/detalhe/portaria/826-1993-626995), de 8 de Setembro, um lugar de assessor principal da carreira de técnico superior, a extinguir quando vagar.
+1 - É criado no quadro de pessoal da Direcção Regional de Agricultura da Beira Litoral, constante do anexo IV à [Portaria n.º 826/93](https://diariodarepublica.pt/dr/detalhe/portaria/826-1993-626995), de 8 de Setembro, um lugar de assessor principal da carreira de técnico superior, a extinguir quando vagar.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 195/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/195-1994-533185), publicado em 1994-10-31.
 
 2 - A criação do lugar referido no número anterior produz efeitos desde o dia 7 de Abril de 1993, considerando-se tais efeitos como reportados ao anterior quadro da Direcção Regional de Agricultura da Beira Litoral até à entrada em vigor da portaria referida no n.º 1.
 
