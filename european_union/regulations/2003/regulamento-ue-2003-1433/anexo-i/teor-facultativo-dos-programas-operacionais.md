@@ -4,15 +4,15 @@
 
 2. Com um máximo de 10 anos por acção, despesas específicas relativas:
 
-a) Ao modo de produção biológico, integrado ou experimental ([^13^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0013));
+a) Ao modo de produção biológico, integrado ou experimental ([^13^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0013));
 
-b) A matérias orgânicas fitossanitárias ([^14^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0014));
+b) A matérias orgânicas fitossanitárias ([^14^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0014));
 
-c) A medidas ambientais, incluindo as despesas geradas pela gestão ambiental de embalagens ([^15^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0015));
+c) A medidas ambientais, incluindo as despesas geradas pela gestão ambiental de embalagens ([^15^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0015));
 
-d) A medidas de melhoria da qualidade (incluindo sementes, micélio e plantas certificados).
+d) A medidas de melhoria da qualidade, incluindo o micélio e plantas certificados e as sementes das categorias «sementes de base» e «sementes certificadas», conforme definidas pela Directiva 2002/55/CE do Conselho ([^16^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0023)).
 
-3. Despesas gerais especificamente relacionadas com o fundo ou programa operacional ([^16^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0016)) através do pagamento de um montante forfetário igual a 2 % do fundo operacional aprovado, até um montante máximo de 180 000 euros ([^17^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0017)). Os 2 % são constituídos por 1 % de ajuda comunitária e 1 % proveniente da organização de produtores.
+3. Despesas gerais especificamente relacionadas com o fundo ou programa operacional ([^17^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0016)) através do pagamento de um montante forfetário igual a 2 % do fundo operacional aprovado, até um montante máximo de 180 000 euros ([^18^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0017)). Os 2 % são constituídos por 1 % de ajuda comunitária e 1 % proveniente da organização de produtores.
 
 4. Despesas com pessoal (incluindo os encargos salariais, se forem suportados pela organização de produtores) decorrentes de medidas:
 
@@ -28,7 +28,7 @@ b) Destinadas a melhorar o grau de comercialização.
 
 8. Promoção genérica e/ou promoção de rótulos de qualidade. As denominações geográficas apenas serão autorizadas:
 
-a) Se forem denominações de origem protegidas ou indicações geográficas protegidas abrangidas pelo Regulamento (CEE) n.º 2081/92 ([^19^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0019)) ou
+a) Se forem denominações de origem protegidas ou indicações geográficas protegidas abrangidas pelo Regulamento (CEE) n.º 2081/92 ([^20^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0019)) ou
 
 b) Se, em todos os casos em que não é aplicável o disposto na alínea a), essas denominações geográficas forem secundárias em relação à mensagem principal.
 
@@ -36,9 +36,9 @@ b) Se, em todos os casos em que não é aplicável o disposto na alínea a), ess
 
 10. Despesas jurídicas e administrativas de fusões ou aquisições de organizações de produtores, bem como despesas jurídicas e administrativas relacionadas com a criação de organizações de produtores transnacionais ou associações transnacionais de organizações de produtores; estudos de exequibilidade e propostas patrocinadas neste âmbito pelas organizações de produtores.
 
-11. Equipamento em segunda mão que obedeça às condições estabelecidas na regra n.º 4 do Regulamento (CE) n.º 1685/2000 ([^20^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0020)).
+11. Equipamento em segunda mão que obedeça às condições estabelecidas na regra n.º 4 do Regulamento (CE) n.º 1685/2000 ([^21^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0020)).
 
-12. Aquisição de terrenos sem construção necessária para efectuar um investimento previsto no programa, nas condições estabelecidas no ponto 1, alíneas a) a c) do ponto 1.1 e ponto 1.2, da regra n.º 5 do Regulamento (CE) n.º 1685/2000 ([^21^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0021)).
+12. Aquisição de terrenos sem construção necessária para efectuar um investimento previsto no programa, nas condições estabelecidas no ponto 1, alíneas a) a c) do ponto 1.1 e ponto 1.2, da regra n.º 5 do Regulamento (CE) n.º 1685/2000 ([^22^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0021)).
 
 13. Locação financeira, dentro dos limites do valor líquido de mercado da mercadoria e nas condições estabelecidas no ponto 3 da regra n.º 10 do Regulamento (CE) n.º 1685/2000.
 

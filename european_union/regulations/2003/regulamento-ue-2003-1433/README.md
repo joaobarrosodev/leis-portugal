@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-08-12 | Regulamento (CE) n.° 1433/2003 da Comissão, de 11 de Agosto de 2003 |
 | 2003-09-11 | REGULAMENTO (CE) N. o 1582/2003 |
+| 2004-10-23 | REGULAMENTO (CE) N. o 1813/2004 |
