@@ -60,7 +60,7 @@ c) Modelo n.º 5, em triplicado, no mês de Janeiro, tratando-se de contribuinte
 
 Art. 56.º ...
 
-§ único. Os contribuintes sem contabilidade regularmente organizada que disponham de filiais, sucursais, agências, delegações, qualquer outra forma de representação permanente ou de instalações comerciais ou industriais, quer situadas no concelho ou bairro do estabelecimento principal ou da sede quer em concelhos ou bairros diferentes, apresentarão no mês de Fevereiro, na repartição de finanças da área da sede do estabelecimento principal ou na do domicílio, na falta daqueles, a declaração modelo n.º 4, em duplicado, no primeiro caso, e em triplicado, no segundo, mas somente em relação às actividades aí exercidas.
+§ único. Os contribuintes sem contabilidade regularmente organizada que disponham de filiais, sucursais, agências, delegações, qualquer outra forma de representação permanente ou de instalações comerciais ou industriais, quer situadas no concelho ou bairro do estabelecimento principal ou da sede quer em concelhos ou bairros diferentes, apresentarão no mês de Fevereiro, na repartição de finanças da área da sede, do estabelecimento principal ou na do domicílio, na falta daqueles, a declaração modelo n.º 4, em duplicado, no primeiro caso, e em triplicado, no segundo, mas somente em relação às actividades aí exercidas.
 
 Tratando-se de contribuintes do grupo C, as referidas declarações serão apresentadas no mês de Janeiro.
 
@@ -114,7 +114,7 @@ Art. 95.º Não se procederá a qualquer liquidação, ainda que adicional, quan
 
 Art. 102.º ...
 
-§ 1.º Nos casos de cessação total da actividade dos contribuintes do grupo A a que não seja aplicável o corpo deste artigo, bem como nos de cessação total da actividade dos contribuintes dos grupos B e C, de omissão ao lançamento e de liquidação adicional, o contribuinte será notificado pela forma prevista no § 3.º do artigo 70.º para pagar a contribuição ou satisfazer a diferença dentro de 15 dias.
+§ 1.º Nos casos de cessação total da actividade dos contribuintes do grupo A a que não seja aplicável o corpo deste artigo, bem como nos de cessação total da actividade dos contribuintes dos grupos B e C, de omissão ao lançamento e de liquidação adicional, o contribuinte será notificado pela forma prevista no § 4.º do artigo 70.º para pagar a contribuição ou satisfazer a diferença dentro de 15 dias.
 
 § 2.º ...
 
@@ -171,3 +171,5 @@ a) A falta das declarações referidas nos artigos 45.º e 55.º, quando devesse
 b) ...
 
 § 3.º ...
+
+> Retificado pelo/a [Declaração - Diário da República n.º 75/1985, 3º Suplemento, Série I de 1985-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-649293), em vigor a partir de 1985-03-30
