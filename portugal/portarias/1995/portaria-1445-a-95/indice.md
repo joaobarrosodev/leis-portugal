@@ -164,6 +164,10 @@
 
 [Artigo 90.º](artigo-0090.md)
 
+[Artigo 90.º-A](artigo-0090-a.md)
+
+[Artigo 90.º-B](artigo-0090-b.md)
+
 [Artigo 91.º](artigo-0091.md)
 
 [Artigo 92.º](artigo-0092.md)

@@ -15,3 +15,5 @@ b) Abotoadura, com a distância do botão superior à gola de 0,030 m;
 c) Canhões, com a altura de 0,075 m.
 
 5 - Destina-se a ser utilizada pelo sargento-ajudante, primeiro-sargento e segundo-sargento da classe da taifa.
+
+> Revogado pelo/a [Portaria n.º 1425/2004 - Diário da República n.º 277/2004, Série I-B de 2004-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/1425-2004-534414), em vigor a partir de 2004-11-30
