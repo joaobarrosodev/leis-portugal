@@ -87,3 +87,5 @@
 [Artigo 35.º — Regulamentação](artigo-0035.md)
 
 [Artigo 36.º — Norma revogatória](artigo-0036.md)
+
+[Assinatura](assinatura.md)

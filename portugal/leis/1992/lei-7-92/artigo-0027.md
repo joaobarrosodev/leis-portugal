@@ -1,9 +1,9 @@
 ###### Artigo 27.º — Recursos
 
-1 - Da deliberação da Comissão Nacional cabe recurso, a interpor pelo declarante nos 20 dias subsequentes à data em que foi notificado da mesma, para o competente tribunal administrativo de círculo.
+1 - Da deliberação da Comissão Nacional cabe recurso contencioso, com efeito suspensivo das obrigações militares, a interpor nos termos gerais, no prazo de 20 dias, para o tribunal administrativo de círculo.
 
-2 - Aos recursos previstos no número anterior é aplicável o disposto na lei quanto à tramitação dos processos urgentes.
+2 - O recurso tem a natureza de processo urgente, para todos os efeitos e em qualquer instância.
 
-3 - O recuso tem o efeito suspensivo estabelecido no n.º 1 do artigo 22.º quanto ao cumprimento das obrigações militares.
+3 - O processo de recurso é isento de quaisquer taxas, custas e emolumentos, salvo quando o interessado for condenado como litigante de má fé, caso em que será responsável pelas custas do processo calculadas nos termos gerais.
 
-4 - O processo de recurso é isento de quaisquer taxas, custas e emolumentos, salvo quando for manifesto que o interessado agiu de má fé, caso em que será condenado como litigante de má fé e nas custas do processo calculadas nos termos gerais.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 138/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/138-1999-532452), em vigor a partir de 1999-09-02

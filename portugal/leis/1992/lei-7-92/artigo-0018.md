@@ -10,7 +10,7 @@ a) A identificação completa do declarante, com indicação do número e data d
 
 b) A formulação das razões de ordem religiosa, moral, humanística ou filosófica que fundamentam a objecção e a referência a comportamentos do declarante demonstrativos da sua coerência com aquelas razões;
 
-c) A indicação da situação militar do declante;
+c) Certificado do registo criminal do declarante;
 
 d) A declaração expressa da disponibilidade do declarante para cumprir o serviço cívico alternativo;
 
@@ -29,3 +29,5 @@ c) Certidão de registo criminal do declarante;
 d) Outros documentos que o declarante considere relevantes.
 
 5 - A falsidade das declarações previstas na alínea a) do n.º 4 é punível nos termos do n.º 1 do artigo 402.º do Código Penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 138/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/138-1999-532452), em vigor a partir de 1999-09-02
