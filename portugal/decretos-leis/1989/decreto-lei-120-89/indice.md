@@ -18,4 +18,6 @@
 
 [Artigo 8.º — Providências orçamentais](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo II — Conteúdo funcional das carreiras de:](anexo-ii/anexo.md)
