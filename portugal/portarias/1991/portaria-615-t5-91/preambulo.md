@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade da Fonte Coberta», sito na freguesia de Nossa Senhora de Machede, concelho de Évora, com uma área de 1339,5120 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominadas «Herdade da Fonte Coberta» e «Herdade de Vale Melhorado de Baixo» e outras, sitas na freguesia de Nossa Senhora de Machede, concelho de Évora, com uma área de 1339,5120 ha.
+
+> Alterado pelo/a [Portaria n.º 1172/91](https://diariodarepublica.pt/dr/detalhe/portaria/1172-1991-316887), publicado em 1991-11-18.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à SALTUS - Sociedade Alentejana de Caça e Turismo Rural, S. A., com o número de pessoa colectiva 971173974 e sede na Rua de João de Deus, 1, Évora, a zona de caça turística do Vale Melhorado (processo n.º 800 da Direcção-Geral das Florestas).
 
