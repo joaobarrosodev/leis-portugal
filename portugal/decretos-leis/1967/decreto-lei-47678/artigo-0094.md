@@ -1,5 +1,5 @@
-###### Artigo 94.º — (Lançamento dos averbamentos)
+###### Artigo 94.º — Lançamento dos averbamentos
 
-1. O averbamento é lançado à margem não só dos assentos originais, e dos duplicados a que se refere o artigo 67.º, mas também dos extractos ou dos duplicados paroquiais.
+Os averbamentos são lançados à margem dos assentos originais.
 
-2. Se o livro de extractos já não se encontrar na conservatória respectiva, o conservador deve comunicar à conservatória que o detenha o facto averbado à margem dos originais, observando o disposto no artigo 98.º
+> Alterado pelo/a [Decreto-Lei n.º 49054](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49054-1969-200812), publicado em 1969-06-12.

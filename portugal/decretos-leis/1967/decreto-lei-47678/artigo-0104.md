@@ -1,5 +1,5 @@
-###### Artigo 104.º — (Averbamento de actos registados na própria conservatória)
+###### Artigo 104.º — Averbamento de actos registados na própria conservatória
 
-1. Quando o acto que deve ser averbado conste do livro da própria conservatória, não são necessárias certidões ou boletins para a realização do averbamento, bastando que o funcionário, ao exará-lo, lance as necessárias cotas de referência.
+Quando o acto que deve ser averbado conste de livro da própria conservatória, não são necessárias certidões ou boletins para a realização do averbamento, bastando que o funcionário, ao exará-lo, lance as necessárias cotas de referência.
 
-2. Exceptuam-se do disposto no número anterior os averbamentos a extractos, que serão sempre exarados em face do respectivo boletim.
+> Alterado pelo/a [Decreto-Lei n.º 49054](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49054-1969-200812), publicado em 1969-06-12.
