@@ -8,6 +8,8 @@ a) De cada lado, junto à orla inferior, uma ranhura vertical e uma lingueta, pa
 
 b) Do lado de fora da perna, juntas, uma à orla superior, outra à orla inferior, duas presilhas com fivela que o ajustam e fecham.
 
-3 - Os polainitos devem abraçar os extremos inferiores das calças por forma que, fechados, as respectivas orlas laterais vindas da frente para trás se sobreponham às opostas.
+3 - Os polainitos devem abraçar os extremos inferiores das calças por forma a que, fechados, as respectivas orlas laterais vindas da frente para trás se sobreponham às opostas.
 
 4 - Destinam-se a ser utilizados por todos os militares.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 3-C/96 - Diário da República n.º 51/1996, 3º Suplemento, Série I-B de 1996-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-1996-559874), em vigor a partir de 1995-12-05

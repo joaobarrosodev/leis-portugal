@@ -631,3 +631,5 @@
 [Artigo 299.º](artigo-0299.md)
 
 [Artigo 300.º](artigo-0300.md)
+
+[Anexo — Anexo A ao Regulamento de Uniformes dos Militares da Marinha](anexo/anexo.md)
