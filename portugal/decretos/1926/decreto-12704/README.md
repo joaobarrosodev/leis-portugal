@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1927-05-23 | Decreto n.º 13657 |
 | 1928-03-07 | Decreto n.º 15122 |
 | 1930-09-27 | Decreto n.º 18883 |
+| 1930-10-31 | Rectificação |

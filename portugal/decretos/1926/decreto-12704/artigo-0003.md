@@ -10,7 +10,7 @@ As disciplinas professadas na Escola Militar agrupar-se hão em cadeiras pela se
 
 4.ª cadeira. — Organização dos exércitos. Organização militar portuguesa. Estratégia, geografia e história militar.
 
-5.ª cadeira (em dois anos). — Balística externa e resistência das bôcas de fogo.
+5.ª cadeira (em dois anos). — Balística interna e resistência das bôcas de fogo.
 
 6.ª cadeira (em dois anos). — Balística externa e suas aplicações. Meteorologia.
 
@@ -59,6 +59,8 @@ As disciplinas professadas na Escola Militar agrupar-se hão em cadeiras pela se
 28.ª cadeira. — Estradas. Caminhos de ferro.
 
 § único. O Govêrno, sob proposta fundamentada do conselho de instrução da Escola Militar, poderá modificar a distribuição das disciplinas pelas cadeiras ou criar nestas rubricas novas.
+
+> Retificado pelo/a [Rectificação - Diário do Govêrno n.º 254/1930, Série I de 1930-10-31](https://diariodarepublica.pt/dr/detalhe/rectificacao/1930-658385), em vigor a partir de 1930-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto n.º 18883 - Diário do Govêrno n.º 225/1930, Série I de 1930-09-27](https://diariodarepublica.pt/dr/detalhe/decreto/18883-1930-657436), em vigor a partir de 1930-09-27
 
