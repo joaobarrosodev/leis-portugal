@@ -1,16 +1,8 @@
 ### CAPÍTULO I — Fins e forma de cooperação
 
-I
+I - (Revogada.)
 
-(Objectivos e forma de cooperação)
-
-1 - A cooperação entre os centros regionais de segurança social e as instituições privadas de solidariedade social tem por objectivos fundamentais contribuir para a concessão, por estas, de prestações sociais, designadamente em serviços de acção social e familiar e em equipamento social, bem como facilitar a expressão do dever moral de solidariedade e de justiça, própria das mesmas instituições.
-
-2 - As prestações podem abranger, de harmonia com os fins próprios de cada uma das instituições, actividades de protecção à infância e juventude, à família, comunidade e população activa, aos idosos e aos deficientes, bem como outras acções cuja inclusão seja autorizada por despacho do Ministro dos Assuntos Sociais.
-
-3 - A cooperação entre os centros regionais de segurança social e as instituições será estabelecida mediante acordos expressos, nos termos das presentes normas.
-
-4 - Pela concessão de prestações de segurança social, efectuadas nos termos dos acordos celebrados, a instituição receberá mensalmente do centro regional, se diferente periodicidade não for estabelecida, uma comparticipação financeira calculada de harmonia com as regras definidas em despacho do Ministro dos Assuntos Sociais.
+> Alterado pelo/a [Despacho Normativo n.º 12/88](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-1988-285935), publicado em 1988-03-12.
 
 II
 
