@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma tem por objecto definir, nos termos do artigo 14.º do Regulamento (CEE) n.º 3094/86, as medidas nacionais de conservação dos recursos biológicos aplicáveis ao exercício da pesca em águas sob soberania e jurisdição portuguesas, sem auxílio de embarcações ou por embarcações nacionais ou estrangeiras afretadas por pessoas singulares ou colectivas nacionais, bem como estabelecer, relativamente àquelas embarcações, as áreas de operação e os respectivos requisitos e características para a actividade desenvolvida nas referidas águas ou fora delas e ainda regulamentar o regime de autorização e licenciamento do exercício da pesca, da actividade das embarcações e da utilização das artes de pesca.
