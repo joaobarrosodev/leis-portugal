@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-02-28 | Decreto Legislativo Regional n.º 6/2000/M |
+| 2001-05-11 | Decreto Legislativo Regional n.º 13/2001/M |
