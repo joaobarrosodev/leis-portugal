@@ -94,7 +94,7 @@
 
 [Artigo 34.º — Comunicação das decisões judiciais para efeito de registo](artigo-0034.md)
 
-### Capítulo VII — Normas de conflitos
+### Capítulo VII — Disposições finais e transitórias
 
 [Artigo 35.º — Serviço de registo](artigo-0035.md)
 
