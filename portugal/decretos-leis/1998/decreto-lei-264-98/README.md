@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 264/98
+
+Transpõe para a ordem jurídica as Directivas n.os 94/60/CE, 96/55/CE, 97/10/CE e 97/16/CE, que estabeleceram limitações
+
+- Identificador: `pt:dre:444694:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-206847004)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1998/decreto-lei-264-98.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-08-19 | Decreto-Lei n.º 264/98 |
