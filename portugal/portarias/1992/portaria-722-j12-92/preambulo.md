@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Nave e Ruivós, município do Sabugal, com uma área de 1998 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria, que dela faz parte integrante, sitos nas freguesias de Nave e Ruivós, município do Sabugal, com uma área de 1991,50 ha.
+
+> Alterado pelo/a [Portaria n.º 167/2000](https://diariodarepublica.pt/dr/detalhe/portaria/167-2000-515067), publicado em 2000-03-18.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Tiro da Nave (registo na Direcção-Geral das Florestas n.º 2.623.90), com sede na Nave (sitio da Devesinha), Soito, a zona de caça associativa de Nave e Ruivós (processo n.º 1237 da Direcção-Geral das Florestas).
 
@@ -30,4 +32,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02280229.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2000/03/066b00/10651065.pdf)
