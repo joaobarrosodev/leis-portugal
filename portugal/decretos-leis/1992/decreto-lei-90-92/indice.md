@@ -26,7 +26,7 @@
 
 [Artigo 12.º — Secretário-geral](artigo-0012.md)
 
-[Artigo 13.º — Repartição de Administração Geral](artigo-0013.md)
+[Artigo 13.º — Serviços](artigo-0013.md)
 
 [Artigo 14.º — Pessoal](artigo-0014.md)
 
@@ -42,6 +42,10 @@
 
 [Artigo 20.º — Dotações e encargos orçamentais](artigo-0020.md)
 
+[Artigo 20.º-A — Receitas próprias](artigo-0020-a.md)
+
 [Artigo 21.º — Membros do Conselho Nacional do Plano e do Conselho Permanente de Concertação Social](artigo-0021.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)
