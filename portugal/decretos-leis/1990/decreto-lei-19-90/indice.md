@@ -15,3 +15,5 @@
 [Artigo 6.º — Fiscalização](artigo-0006.md)
 
 [Artigo 7.º — Licenças emitidas](artigo-0007.md)
+
+[Assinatura](assinatura.md)
