@@ -8,10 +8,14 @@
 
 4 - O disposto nos dois números anteriores não obsta a que se considere regularmente proposta a acção quando na petição tenha sido indicado como parte demandada o órgão que praticou o acto impugnado ou perante o qual tinha sido formulada a pretensão do interessado, considerando-se, nesse caso, a acção proposta contra a pessoa colectiva de direito público ou, no caso do Estado, contra o ministério a que o órgão pertence.
 
-5 - Havendo cumulação de pedidos, deduzidos contra diferentes pessoas colectivas ou ministérios, devem ser demandadas às pessoas colectivas ou aos ministérios contra quem sejam movidas as pretensões formuladas.
+5 - Havendo cumulação de pedidos, deduzidos contra diferentes pessoas colectivas ou Ministérios, devem ser demandados as pessoas colectivas ou os Ministérios contra quem sejam dirigidas as pretensões formuladas.
 
 6 - Nos processos respeitantes a litígios entre órgãos da mesma pessoa colectiva, a acção é proposta contra o órgão cuja conduta deu origem ao litígio.
 
 7 - Podem ser demandados particulares ou concessionários, no âmbito de relações jurídico-administrativas que os envolvam com entidades públicas ou com outros particulares.
 
-8 - Sem prejuízo da aplicação subsidiária, quando tal se justifique, do disposto na lei processual civil em matéria de intervenção de terceiros, quando a satisfação de uma ou mais pretensões deduzidas contra a Administração exija a colaboração de outra ou outras entidades, para além daquela contra à qual é dirigido o pedido principal, cabe a esta última promover a respectiva intervenção no processo.
+8 - Sem prejuízo da aplicação subsidiária, quando tal se justifique, do disposto na lei processual civil em matéria de intervenção de terceiros, quando a satisfação de uma ou mais pretensões deduzidas contra a Administração exija a colaboração de outra ou outras entidades, para além daquela contra a qual é dirigido, o pedido principal, cabe a esta última promover a respectiva intervenção no processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 17/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2002-303132), em vigor a partir de 2003-02-22

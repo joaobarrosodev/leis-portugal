@@ -8,6 +8,8 @@
 
 4 - Na falta de cumprimento do previsto no n.º 1, sem justificação aceitável, pode o juiz ou relator determinar a aplicação de sanções pecuniárias compulsórias, nos termos do artigo 169.º, sem prejuízo do apuramento da responsabilidade civil, disciplinar e criminal a que haja lugar.
 
-5 - A falta do envio do processo administrativo não obsta ao prosseguimento da causa e determina que os factos alegados pelo recorrente se considerem provados, se aquela falta tiver tornado a prova impossível ou de considerável dificuldade.
+5 - A falta do envio do processo administrativo não obsta ao prosseguimento da causa e determina que os factos alegados pelo autor se considerem provados, se aquela falta tiver tornado a prova impossível ou de considerável dificuldade.
 
 6 - Da junção aos autos do processo administrativo é dado conhecimento a todos os intervenientes no processo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

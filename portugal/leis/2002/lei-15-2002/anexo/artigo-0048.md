@@ -8,7 +8,7 @@
 
 4 - Ao processo ou processos seleccionados segundo o disposto no n.º 1 é aplicável o disposto neste Código para os processos urgentes e no seu julgamento intervêm todos os juízes do tribunal ou da secção.
 
-5 - Quando no processo seleccionado seja emitida pronúncia transitada em julgado, as partes são imediatamente notificadas da sentença, podendo o autor optar por:
+5 - Quando, no processo seleccionado, seja emitida pronúncia transitada em julgado e seja de entender que a mesma solução pode ser aplicada aos processos que tenham ficado suspensos, por estes não apresentarem qualquer especificidade em relação àquele, as partes nos processos suspensos são imediatamente notificadas da sentença, podendo o autor nesses processos optar, no prazo de 30 dias, por:
 
 a) Desistir do seu próprio processo;
 
@@ -16,8 +16,10 @@ b) Requerer ao tribunal a extensão ao seu caso dos efeitos da sentença proferi
 
 c) Requerer a continuação do seu próprio processo;
 
-d) Recorrer da sentença, no prazo de 30 dias, no caso de ela ter sido proferida em primeira instância.
+d) Recorrer da sentença, se ela tiver sido proferida em primeira instância.
 
-6 - Quando seja apresentado o requerimento a que se refere a alínea b) do número anterior, seguem-se os trâmites do processo de execução das sentenças de anulação de actos administrativos previstos nos artigos 177.º a 179.º
+6 - Quando seja apresentado o requerimento a que se refere a alínea b) do número anterior, seguem-se, com as devidas adaptações, os trâmites previstos nos artigos 177.º a 179.º
 
 7 - Se o recurso previsto na alínea d) do n.º 5 vier a ser julgado procedente, pode o autor exercer a faculdade prevista na alínea b) do mesmo número, sendo também neste caso aplicável o disposto no número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

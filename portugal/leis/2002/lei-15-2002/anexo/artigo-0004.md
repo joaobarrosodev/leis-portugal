@@ -22,4 +22,10 @@ f) O pedido de condenação da Administração à reparação de danos causados 
 
 g) Qualquer pedido relacionado com questões de interpretação, validade ou execução de contratos com a impugnação de actos administrativos praticados no âmbito da relação contratual.
 
-3 - A cumulação de impugnações de actos administrativos rege-se pelo disposto no artigo 47.º
+3 - Havendo cumulação sem que entre os pedidos exista a conexão exigida no n.º 1, o juiz notifica o autor ou autores para, no prazo de 10 dias, indicarem o pedido que pretendem ver apreciado no processo, sob cominação de, não o fazendo, haver absolvição da instância quanto a todos os pedidos.
+
+4 - No caso de absolvição da instância por ilegal cumulação de impugnações, podem ser apresentadas novas petições, no prazo de um mês a contar do trânsito em julgado, considerando-se estas apresentadas na data de entrada da primeira, para efeitos da tempestividade da sua apresentação.
+
+5 - A cumulação de impugnações de actos administrativos rege-se pelo disposto no artigo 47.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

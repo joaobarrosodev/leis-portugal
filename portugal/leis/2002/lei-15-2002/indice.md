@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DE PROCESSO NOS TRIBUNAIS ADMINISTRATIVOS
 
 ## Título I — Parte geral
@@ -112,8 +114,6 @@
 
 ## Título II — Da acção administrativa comum
 
-### Capítulo I — Disposições gerais
-
 [Artigo 37.º — Objecto](anexo/artigo-0037.md)
 
 [Artigo 38.º — Acto administrativo inimpugnável](anexo/artigo-0038.md)
@@ -132,6 +132,10 @@
 
 [Artigo 45.º — Modificação objectiva da instância](anexo/artigo-0045.md)
 
+## Título III — Da acção administrativa especial
+
+### Capítulo I — Disposições gerais
+
 [Artigo 46.º — Objecto](anexo/artigo-0046.md)
 
 [Artigo 47.º — Cumulação de pedidos](anexo/artigo-0047.md)
@@ -143,6 +147,8 @@
 ### Capítulo II — Disposições particulares
 
 #### Secção I — Impugnação de actos administrativos
+
+[Artigo 50.º — Objecto e efeitos da impugnação](anexo/artigo-0050.md)
 
 ##### Subsecção I — Do acto administrativo impugnável
 
@@ -256,13 +262,13 @@
 
 [Artigo 96.º — Diferimento do acórdão](anexo/artigo-0096.md)
 
-## Título III — Da acção administrativa especial
+## Título IV — Dos processos urgentes
 
 ### Capítulo I — Das impugnações urgentes
 
-[Artigo 97.º — Âmbito](anexo/artigo-0097.md)
-
 #### Secção I — Contencioso eleitoral
+
+[Artigo 97.º — Âmbito](anexo/artigo-0097.md)
 
 [Artigo 98.º — Pressupostos](anexo/artigo-0098.md)
 
@@ -299,8 +305,6 @@
 [Artigo 110.º — Tramitação](anexo/artigo-0110.md)
 
 [Artigo 111.º — Situações de especial urgência](anexo/artigo-0111.md)
-
-## Título IV — Dos processos urgentes
 
 ## Título V — Dos processos cautelares
 
@@ -396,11 +400,11 @@
 
 [Artigo 151.º — Revista per saltum para o Supremo Tribunal Administrativo](anexo/artigo-0151.md)
 
-### Capítulo III — Recurso de revisão
-
 [Artigo 152.º — Recurso para uniformização de jurisprudência](anexo/artigo-0152.md)
 
 [Artigo 153.º — Relator por vencimento](anexo/artigo-0153.md)
+
+### Capítulo III — Recurso de revisão
 
 [Artigo 154.º — Objecto](anexo/artigo-0154.md)
 
@@ -491,3 +495,5 @@
 [Artigo 190.º — Prazo para os actos judiciais](anexo/artigo-0190.md)
 
 [Artigo 191.º — Recurso contencioso de anulação](anexo/artigo-0191.md)
+
+[Artigo 192.º — Extensão da aplicabilidade](anexo/artigo-0192.md)

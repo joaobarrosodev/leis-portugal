@@ -6,4 +6,6 @@
 
 3 - Na hipótese prevista no número anterior, a entidade demandada beneficia de um prazo suplementar de 15 dias para apresentar a contestação e enviar o processo administrativo, quando exista.
 
-4 - Quando esteja em causa um pedido de declaração da ilegalidade de uma norma, a citação da entidade demandada depende de prévio despacho judicial, podendo ser dispensada se aquela entidade já tiver sido ouvida noutro processo sobre a mesma questão jurídica.
+4 - (Eliminado).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

@@ -6,8 +6,10 @@
 
 3 - Quando o novo articulado se funde na junção ao processo de elementos até aí desconhecidos ou aos quais não tinha sido possível o acesso, ele deve ser oferecido nos 10 dias posteriores à notificação da junção dos referidos elementos.
 
-4 - Recebido o articulado, são as outras partes notificadas para responder no prazo de 10 dias.
+4 - Recebido o articulado, são as outras partes notificadas pela secretaria para responder no prazo de 10 dias.
 
 5 - As provas são oferecidas com o articulado e com a resposta e os factos articulados que interessem à decisão da causa são incluídos na base instrutória.
 
 6 - Se a base instrutória já estiver elaborada, os factos articulados são aditados, sem possibilidade de reclamação contra o aditamento, cabendo recurso do despacho que o ordene, que sobe com o recurso da decisão final.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

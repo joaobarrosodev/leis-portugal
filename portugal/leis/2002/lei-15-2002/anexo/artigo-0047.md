@@ -20,4 +20,8 @@ a) Que se encontrem entre si colocados numa relação de prejudicialidade ou de 
 
 b) Cuja validade possa ser verificada com base na apreciação das mesmas circunstâncias de facto e dos mesmos fundamentos de direito.
 
-5 - No caso de absolvição da instância por ilegal cumulação de impugnações, podem ser apresentadas novas petições, no prazo de um mês a contar do trânsito em julgado, considerando-se estas apresentadas na data de entrada da primeira para efeitos da tempestividade da sua apresentação.
+5 - Havendo cumulação, sem que entre os pedidos exista a conexão exigida no número anterior, o juiz notifica o autor ou autores para, no prazo de 10 dias, indicarem o pedido que pretendem ver apreciado no processo, sob cominação de, não o fazendo, haver absolvição da instância quanto a todos os pedidos.
+
+6 - No caso de absolvição da instância por ilegal cumulação de impugnações, podem ser apresentadas novas petições, no prazo de um mês a contar do trânsito em julgado, considerando-se estas apresentadas na data de entrada da primeira para efeitos da tempestividade da sua apresentação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

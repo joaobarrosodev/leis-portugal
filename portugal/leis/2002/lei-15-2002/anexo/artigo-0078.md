@@ -1,6 +1,6 @@
 ###### Artigo 78.º — Requisitos da petição inicial
 
-1 - A instância constitui-se com a propositura da acção e esta considera-se proposta logo que a petição inicial seja recebida na secretaria do tribunal ao qual é dirigida.
+1 - A instância constitui-se com a propositura da acção e esta considera-se proposta com a recepção da petição inicial na secretaria do tribunal ao qual é dirigida ou com a remessa da mesma, nos termos em que esta é admitida na lei processual civil.
 
 2 - Na petição, deduzida por forma articulada, deve o autor:
 
@@ -33,3 +33,5 @@ m) Identificar os documentos que acompanham a petição.
 4 - O autor pode requerer, na petição, a dispensa da produção de qualquer prova, bem como da apresentação de alegações.
 
 5 - É estabelecido, por portaria do Ministro da Justiça, o modelo a que devem obedecer os articulados no que se refere à indicação das menções que deles devam constar.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

@@ -2,7 +2,7 @@
 
 1 - Havendo justo receio de vir a tornar-se impossível ou muito difícil o depoimento de certas pessoas ou a verificação de certos factos por meio de prova pericial ou por inspecção, pode o depoimento, o arbitramento ou a inspecção realizar-se antes de intentado o processo.
 
-2 - O requerimento, a apresentar com tantos duplicados quantas as pessoas a citar ou notificar, deve justificar sumariamente a necessidade da antecipação de prova, mencionar com precisão os factos sobre que esta hão-de recair, especificar os meios de prova a produzir, identificar as pessoas que hão-de ser ouvidas, se for caso disso, e indicar, com a possível concretização, o pedido e os fundamentos da causa a propor, bem como a pessoa ou o órgão em relação aos quais se pretende fazer uso da prova.
+2 - O requerimento, a apresentar com tantos duplicados quantas as pessoas a citar ou notificar, deve justificar sumariamente a necessidade da antecipação de prova, mencionar com precisão os factos sobre que esta há-de recair, especificar os meios de prova a produzir, identificar as pessoas que hão-de ser ouvidas, se for caso disso, e indicar, com a possível concretização, o pedido e os fundamentos da causa a propor, bem como a pessoa ou o órgão em relação aos quais se pretende fazer uso da prova.
 
 3 - A pessoa ou o órgão referido é notificado para intervir nos actos de preparação e produção de prova ou para deduzir oposição no prazo de três dias.
 
@@ -11,3 +11,5 @@
 5 - Se a causa principal vier a correr noutro tribunal, para aí é remetido o apenso, ficando o juiz da acção com exclusiva competência para os termos subsequentes à remessa.
 
 6 - O disposto nos n.os 1 a 4 é aplicável, com as necessárias adaptações, aos pedidos de antecipação de prova em processo já intentado.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 17/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2002-303132), em vigor a partir de 2003-02-22

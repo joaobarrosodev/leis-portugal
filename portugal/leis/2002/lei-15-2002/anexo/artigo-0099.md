@@ -8,10 +8,12 @@
 
 a) Cinco dias para a contestação e para as alegações;
 
-b) Cinco dias para a decisão do juiz ou do relator, ou para este submeter o processo a julgamento;
+b) Cinco dias para a decisão do juiz ou relator, ou para este submeter o processo a julgamento;
 
 c) Três dias para os restantes casos.
 
 4 - Nos processos da competência de tribunal superior são extraídas cópias das peças oferecidas pelos intervenientes, em número igual ao dos juízes-adjuntos, para serem desde logo entregues a estes, por termo nos autos ou por protocolo.
 
 5 - No caso previsto no número anterior, quando o processo não seja decidido pelo relator, é julgado, independentemente de vistos, na primeira sessão que tenha lugar após o despacho referido na alínea b) do n.º 3.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

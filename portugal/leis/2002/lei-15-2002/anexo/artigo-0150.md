@@ -8,4 +8,6 @@
 
 4 - O erro na apreciação das provas e na fixação dos factos materiais da causa não pode ser objecto de revista, salvo havendo ofensa de uma disposição expressa de lei que exija certa espécie de prova para a existência do facto ou que fixe a força de determinado meio de prova.
 
-5 - A decisão quanto à questão de saber se, no caso concreto, se preenchem os pressupostos do n.º 1 compete ao Supremo Tribunal Administrativo, devendo ser objecto de apreciação preliminar sumária, a cargo da formação de três juízes à qual caiba o julgamento da revista.
+5 - A decisão quanto à questão de saber se, no caso concreto, se preenchem os pressupostos do n.º 1 compete ao Supremo Tribunal Administrativo, devendo ser objecto de apreciação preliminar sumária, a cargo de uma formação constituída por três juízes de entre os mais antigos da Secção de Contencioso Administrativo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

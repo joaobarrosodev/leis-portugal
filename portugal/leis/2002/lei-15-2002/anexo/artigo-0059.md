@@ -4,7 +4,7 @@
 
 2 - O disposto no número anterior não impede a impugnação, se a execução do acto for desencadeada sem que a notificação tenha tido lugar.
 
-3 - O prazo para a impugnação por quaisquer outros interessados começa a correr a partir do seguinte facto que primeiro se verifique:
+3 - O prazo para a impugnação por quaisquer outros interessados dos actos que não tenham de ser obrigatoriamente publicados começa a correr a partir do seguinte facto que primeiro se verifique:
 
 a) Notificação;
 
@@ -21,3 +21,5 @@ c) Conhecimento do acto ou da sua execução.
 7 - O Ministério Público pode impugnar o acto em momento anterior ao da publicação obrigatória, caso tenha sido entretanto desencadeada a sua execução.
 
 8 - A rectificação do acto administrativo ou da sua notificação ou publicação não determina o início de novo prazo, salvo quando diga respeito à indicação do autor, do sentido ou dos fundamentos da decisão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

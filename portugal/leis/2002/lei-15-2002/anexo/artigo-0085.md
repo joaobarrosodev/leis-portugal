@@ -8,4 +8,6 @@
 
 4 - Nos processos impugnatórios, o Ministério Público pode ainda suscitar quaisquer questões que determinem a nulidade ou inexistência do acto impugnado.
 
-5 - Os poderes de intervenção previstos nos números anteriores podem ser exercidos até 10 dias após a notificação da junção do processo administrativo aos autos ou, não tendo esta lugar, da apresentação das contestações, disso sendo, de imediato, notificadas as partes.
+5 - Os poderes de intervenção previstos nos números anteriores podem ser exercidos até 10 dias após a notificação da junção do processo administrativo aos autos ou, não havendo lugar a esta, da apresentação das contestações, disso sendo, de imediato, notificadas as partes.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

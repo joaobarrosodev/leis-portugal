@@ -10,12 +10,12 @@ c) Quando, estando em causa a adopção de uma providência antecipatória, haja
 
 2 - Nas situações previstas nas alíneas b) e c) do número anterior, a adopção da providência ou das providências será recusada quando, devidamente ponderados os interesses públicos e privados, em presença, os danos que resultariam da sua concessão se mostrem superiores àqueles que podem resultar da sua recusa, sem que possam ser evitados ou atenuados pela adopção de outras providências.
 
-3 - As providências cautelares a adoptar devem limitar-se ao necessário para evitar a lesão dos interesses defendidos pelo requerente.
+3 - As providências cautelares a adoptar devem limitar-se ao necessário para evitar a lesão dos interesses defendidos pelo requerente, podendo o tribunal, ouvidas as partes, adoptar outra ou outras providências, em cumulação ou em substituição daquela ou daquelas que tenham sido concretamente requeridas, quando tal se revele adequado a evitar a lesão desses interesses e seja menos gravoso para os demais interesses, públicos ou privados, em presença.
 
-4 - O tribunal pode, ouvidas as partes, adoptar outra ou outras providências, em cumulação ou em substituição daquela ou daquelas que tenham sido concretamente requeridas quando tal se revele adequado a evitar ou a atenuar a lesão dos interesses defendidos pelo requerente e seja menos gravoso para os demais interesses, públicos ou privados, em presença.
+4 - Se os potenciais prejuízos para os interesses, públicos ou privados, em conflito com os do requerente forem integralmente reparáveis mediante indemnização pecuniária, o tribunal pode, para efeitos do disposto no número anterior, impor ao requerente a prestação de garantia por uma das formas previstas na lei tributária.
 
-5 - No caso de os prejuízos para o interesse público ou para terceiros serem integralmente reparáveis mediante indemnização pecuniária, as providências destinadas a evitar ou a atenuar a lesão podem consubstanciar-se na prestação de garantia por uma das formas previstas na lei tributária.
+5 - Na falta de contestação da autoridade requerida ou da alegação de que a adopção das providências cautelares pedidas prejudica o interesse público, o tribunal julga verificada a inexistência de tal lesão, salvo quando esta seja manifesta ou ostensiva.
 
-6 - Na falta de contestação da autoridade requerida ou da alegação de que a adopção das providências cautelares pedidas causa grave lesão ao interesse público, o tribunal julga verificada a inexistência de tal lesão, salvo quando ela seja manifesta ou ostensiva.
+6 - Quando no processo principal esteja apenas em causa o pagamento da quantia certa, sem natureza sancionatória, as providências cautelares são adoptadas, independentemente da verificação dos requisitos previstos no n.º 1, se tiver sido prestada garantia por uma das formas previstas na lei tributária.
 
-7 - Quando no processo principal esteja apenas em causa o pagamento da quantia certa, sem natureza sancionatória, as providências cautelares são adoptadas, independentemente da verificação dos requisitos previstos no n.º 1, se tiver sido prestada garantia por uma das formas previstas na lei tributária.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2003 - Diário da República n.º 42/2003, Suplemento n.º 1, Série I-A de 2003-02-19](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2003-476347), em vigor a partir de 2004-01-01

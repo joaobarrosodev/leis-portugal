@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Outras regras de competência territorial
 
-1 - Os processos respeitantes à prática ou omisso de normas e actos administrativos das Regiões Autónomas, das autarquias locais e demais entidades de âmbito local, das pessoas colectivas de utilidade pública e de concessionários são intentados no tribunal da área da sede da entidade demandada.
+1 - Os processos respeitantes à prática ou omissão de normas e actos administrativos das Regiões Autónomas, das autarquias locais e demais entidades de âmbito local, das pessoas colectivas de utilidade pública e de concessionários são intentados no tribunal da área da sede da entidade demandada.
 
 2 - Os processos respeitantes à prática ou omissão de normas e actos administrativos dos governadores civis e assembleias distritais são intentados no tribunal da área na qual se encontram sediados estes órgãos.
 
@@ -13,3 +13,5 @@
 6 - Os pedidos dirigidos à adopção de providências cautelares são julgados pelo tribunal competente para decidir a causa principal.
 
 7 - Os pedidos de produção antecipada de prova são deduzidos no tribunal em que a prova tenha de ser efectuada ou da área em que se situe o tribunal de comarca a que a diligência deva ser deprecada.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 17/2002 - Diário da República n.º 81/2002, Série I-A de 2002-04-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2002-303132), em vigor a partir de 2003-02-22
