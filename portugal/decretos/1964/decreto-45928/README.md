@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-09-16 | Decreto n.º 45928 |
+| 1966-04-26 | leis-portugal (ato por identificar) |
