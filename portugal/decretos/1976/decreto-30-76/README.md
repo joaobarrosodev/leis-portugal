@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-01-16 | Decreto n.º 30/76 |
+| 1995-08-31 | Decreto n.º 33/95 |

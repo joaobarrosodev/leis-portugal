@@ -10,4 +10,6 @@ b) Os trabalhadores assalariados das empresas de transportes que têm a sede no 
 
 c) Os trabalhadores assalariados de um serviço oficial enviados de uma das Partes para a outra estão sujeitos às disposições legais da Parte donde foram enviados;
 
-d) As alíneas a) e b) aplicam-se a todos os trabalhadores assalariados qualquer que seja a sua nacionalidade.
+d) As alíneas a) a c) aplicam-se a todos os trabalhadores assalariados qualquer que seja a sua nacionalidade.
+
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.

@@ -1,11 +1,9 @@
 ###### ARTIGO 9.º
 
-A admissão no seguro de doença português é regulada nos termos seguintes:
+Para efeitos de aquisição do direito às prestações de doença ou maternidade previstas na legislação portuguesa, aplicam-se as disposições seguintes se o interessado, qualquer que seja a sua nacionalidade, tiver cumprido um período de quotizações nos termos dessa legislação, após a última entrada em Portugal:
 
-a) O nacional de uma das Partes Contratantes que transfira a sua residência da Suíça para Portugal tem direito, bem como os seus familiares, às prestações dos seguros de doença e maternidade previstas pela legislação portuguesa, desde que:
+a) Os períodos de inscrição cumpridos numa caixa de doença suíça reconhecida antes da transferência de residência são considerados como períodos cumpridos ao abrigo da legislação portuguesa, desde que não se sobreponham e que não tenham passado mais de três meses entre a cessação da inscrição na caixa de doença suíça e a sujeição obrigatória à segurança social portuguesa;
 
-Tenha estado inscrito numa caixa de doença suíça reconhecida antes da transferência de residência;
+b) No caso das prestações de maternidade, a alínea anterior só se aplica se a segurada tiver efectuado quotizações nos termos da legislação portuguesa durante os três últimos meses anteriores à data em que essas prestações são consideradas.
 
-Tenha estado sujeito obrigatoriamente ao regime português de previdência social dentro dos três meses contados da data a partir da qual deixe de estar inscrito na caixa suíça;
-
-b) Os períodos de inscrição cumpridos numa caixa de doença suíça reconhecida são tomados em consideração para a abertura do direito às prestações, exigindo-se, todavia, no que respeita às prestações de maternidade, que a segurada tenha estado inscrita desde há três meses no regime português de previdência social.
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.

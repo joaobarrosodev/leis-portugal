@@ -16,13 +16,19 @@
 
 [ARTIGO 5.º](artigo-0005.md)
 
+[Artigo 5.º-A](artigo-0005-a.md)
+
 [ARTIGO 6.º](artigo-0006.md)
 
 [ARTIGO 7.º](artigo-0007.md)
 
+[Artigo 7.º-A](artigo-0007-a.md)
+
 ## TÍTULO III — Disposições particulares
 
-### CAPÍTULO I — Seguro de doença
+### CAPÍTULO I — Seguro de doença e de maternidade
+
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.
 
 #### SECÇÃO A — Aplicação da legislação suíça
 
@@ -62,7 +68,7 @@
 
 #### SECÇÃO B — Aplicação da legislação portuguesa
 
-[ARTIGO 19.º](artigo-0019.md)
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.
 
 [ARTIGO 20.º](artigo-0020.md)
 
@@ -82,7 +88,9 @@
 
 [ARTIGO 27.º](artigo-0027.md)
 
-### CAPÍTULO V — Abono de família
+### CAPÍTULO V — Prestações familiares
+
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.
 
 #### SECÇÃO A — Aplicação da legislação suíça
 

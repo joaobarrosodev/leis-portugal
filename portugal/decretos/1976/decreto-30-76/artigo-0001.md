@@ -2,29 +2,29 @@
 
 1. A presente Convenção aplica-se:
 
-A - Na Suíça:
+A) Na Suíça:
 
-a) À Legislação federal sobre o seguro de velhice e sobrevivência;
+a) À legislação federal sobre o seguro de velhice e sobrevivência;
 
 b) À legislação federal sobre o seguro de invalidez;
 
 c) À legislação federal sobre o seguro em caso de acidentes profissionais e não profissionais e de doenças profissionais;
 
-d) À legislação federal sobre o abono de família dos trabalhadores agrícolas e dos pequenos agricultores;
+d) À legislação federal sobre o abono de família para a agricultura;
 
 e) À legislação federal sobre o seguro de doença, unicamente no que respeita ao capítulo I do título III e aos títulos IV e V da presente Convenção.
 
-B - Em Portugal, às legislações relativas a:
+B) Em Portugal, às legislações relativas:
 
-a) Regimes gerais dos seguros de invalidez, velhice e morte-sobrevivência relativos tanto aos trabalhadores assalariados como aos trabalhadores autónomos;
+a) Ao regime geral de segurança social relativo às prestações no caso das eventualidades de doença, maternidade, doenças profissionais, invalidez, velhice, morte e encargos familiares, incluindo as prestações previstas no regime do seguro social voluntário;
 
-b) Acidentes de trabalho e doenças profissionais;
+b) Ao regime de reparação de danos resultantes de acidentes de trabalho;
 
-c) Prestações familiares;
+c) Aos regimes especiais em favor de determinadas categorias de trabalhadores no que respeita às prestações referidas na alínea a);
 
-d) Regime geral dos seguros de doença e maternidade, unicamente no que respeita ao capítulo I do título III e aos títulos IV e V da presente Convenção;
+d) Aos serviços oficiais de saúde.
 
-e) Regimes especiais de previdência social estabelecidos para certas categorias, na medida em que digam respeito às eventualidades enumeradas nas alíneas anteriores.
+> Alterado pelo/a [Decreto n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto/33-1995-548466), publicado em 1995-08-31.
 
 2. A presente Convenção é igualmente aplicável a todos os actos legislativos ou regulamentares que codifiquem, modifiquem ou completem as legislações enumeradas no n.º 1 do presente artigo.
 
