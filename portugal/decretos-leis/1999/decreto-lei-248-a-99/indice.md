@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Objecto, tipo e prazos da concessão
@@ -72,7 +74,7 @@
 
 [Base XXIV — Concepção, projecto e construção](anexo/base-xxiv.md)
 
-[Base XXV — Programa de execução das Auto-Estradas](anexo/base-xxv.md)
+[Base XXV — Programa de execução de auto-estradas](anexo/base-xxv.md)
 
 [Base XXVI — Disposições gerais relativas a estudos e projectos](anexo/base-xxvi.md)
 
