@@ -6,24 +6,20 @@ Nestas condições:
 
 Manda o Governo da República Portuguesa, pelo Ministro da Marinha:
 
-1.º Criar o Comando de Segurança e Defesa do Edifício do Ministério da Marinha (C. S. D. M.).
+1.º (Revogado.)
 
-2.º O C. S. D. M. é uma unidade da Armada comandada por um capitão-de-mar-e-guerra, que fica directamente subordinado ao comandante naval do Continente.
+> Revogado pelo/a [Portaria n.º 225/79](https://diariodarepublica.pt/dr/detalhe/portaria/225-1979-383209), publicado em 1979-05-10.
 
-3.º Compete, essencialmente, ao comandante do C. S. D. M.:
+2.º (Revogado.)
 
-a) Superintender na segurança e defesa do edifício do Ministério da Marinha;
+> Alterado pelo/a [Portaria n.º 472/74](https://diariodarepublica.pt/dr/detalhe/portaria/472-1974-475918), publicado em 1974-07-19.
 
-b) Velar pela ordem e disciplina no mesmo edifício nas áreas da sua jurisdição;
+3.º (Revogado.)
 
-c) Superintender nas actividades comuns aos organismos situados naquele edifício, bem como na manutenção e conservação das instalações onde têm lugar aquelas actividades;
+4.º (Revogado.)
 
-d) Orientar superiormente a acção das rondas ou, quando determinado, de quaisquer forças da Armada em serviço na cidade.
+5.º (Revogado.)
 
-4.º O comandante do C. S. D. M. manterá as ligações necessárias ao cumprimento da sua missão com todos os organismos situados no edifício do Ministério da Marinha.
-
-5.º A estrutura e jurisdição do C. S. D. M. serão fixadas por despacho do Ministro da Marinha.
-
-6.º O disposto nesta portaria entra em vigor em data a fixar por despacho do Ministro da Marinha.
+6.º (Revogado.)
 
 O Ministro da Marinha, Manuel Pereira Crespo.
