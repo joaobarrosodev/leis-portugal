@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Vidigal» e anexas, sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo, com uma área de 574,15 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2117, à Sociedade Turística de Caça Quatro Montes, Lda., pessoa colectiva n.º 971888876, com sede na Rua de Álvaro Castelões, 6, Montemor-o-Novo, a zona de caça turística da Herdade do Vidigal e anexas (processo n.º 1098 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2007, à Sociedade Turística de Caça Quatro Montes, Lda., pessoa colectiva n.º 971888876, com sede na Rua de Álvaro Castelões, 6, Montemor-o-Novo, a zona de caça turística da Herdade do Vidigal e anexas (processo n.º 1098 do Instituto Florestal).
+
+> Alterado pelo/a [Portaria n.º 267/2000](https://diariodarepublica.pt/dr/detalhe/portaria/267-2000-274236), publicado em 2000-05-17.
 
 3.º A Sociedade Turística de Caça Quatro Montes, Lda., como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
