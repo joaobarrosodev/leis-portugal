@@ -14,63 +14,47 @@ Manda o Governo, pelos Ministros da Defesa Nacional e da Educação e pela Secre
 
 1.º É criada a Comissão Portuguesa de História Militar (CPHM), que funcionará na dependência do Ministro da Defesa Nacional.
 
-2.º A Comissão tem por fim promover, estimular e coordenar a investigação histórica militar, com vista, designadamente, à representação e participação de Portugal na Comissão Internacional de História Militar (CIHM) e à promoção e divulgação dos resultados dos seus trabalhos.
+2.º (Revogado.)
 
-3.º A CPHM integra individualidades de reconhecida competência científica no domínio da história militar, assim como investigadores directa ou indirectamente relacionados com aquele ramo da ciência.
+> Revogado pelo/a [Decreto-Lei n.º 59/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1998-197526), publicado em 1998-03-17, com efeitos a partir de 1998-03-22.
 
-4.º São órgãos da CPHM:
+3.º (Revogado.)
 
-a) A presidência;
+4.º (Revogado.)
 
-b) O conselho consultivo.
+> Alterado pelo/a [Portaria n.º 551/90](https://diariodarepublica.pt/dr/detalhe/portaria/551-1990-575754), publicado em 1990-07-17.
 
-5.º Constituem atribuições da presidência:
+5.º (Revogado.)
 
-a) Definir as acções e a orientação a adoptar nas actividades da CPHM;
+6.º (Revogado.)
 
-b) Dirigir e acompanhar a execução dos programas aprovados;
+7.º (Revogado.)
 
-c) Elaborar os programas e relatórios anuais das actividades da Comissão;
+8.º (Revogado.)
 
-d) Assegurar a ligação da CPHM com a CIHM e com os outros organismos cuja colaboração seja tida por conveniente.
+9.º (Revogado.)
 
-6.º A presidência é constituída por quatro membros, em representação da Academia Portuguesa da História e dos três ramos das forças armadas, sendo um deles o presidente.
+10.º (Revogado.)
 
-7.º A designação dos elementos referidos no número anterior é feita nos seguintes termos:
+> Alterado pelo/a [Portaria n.º 551/90](https://diariodarepublica.pt/dr/detalhe/portaria/551-1990-575754), publicado em 1990-07-17.
 
-a) O representante da Academia Portuguesa da História, por despacho da Secretária de Estado da Cultura, ouvido o presidente daquela Academia;
+11.º (Revogado.)
 
-b) Os representantes dos ramos das forças armadas, por despacho do Ministro da Defesa Nacional, ouvidos os respectivos Chefes de Estado-Maior.
+> Alterado pelo/a [Portaria n.º 551/90](https://diariodarepublica.pt/dr/detalhe/portaria/551-1990-575754), publicado em 1990-07-17.
 
-8.º O presidente será proposto pelos indigitados e nomeado por despacho conjunto dos Ministros da Defesa Nacional e da Educação e da Secretária de Estado da Cultura.
+12.º (Revogado.)
 
-9.º Compete, em especial, ao presidente:
+> Alterado pelo/a [Portaria n.º 551/90](https://diariodarepublica.pt/dr/detalhe/portaria/551-1990-575754), publicado em 1990-07-17.
 
-a) Coordenar a actividade da presidência;
+13.º (Revogado.)
 
-b) Convocar e dirigir as reuniões do conselho consultivo;
+> Alterado pelo/a [Portaria n.º 551/90](https://diariodarepublica.pt/dr/detalhe/portaria/551-1990-575754), publicado em 1990-07-17.
 
-c) Representar a Comissão em todas as suas actividades.
+14.º (Revogado.)
 
-10.º A presidência será coadjuvada no exercício das novas funções por um secretário-geral, a nomear pelo Ministro da Defesa Nacional, ao qual compete, designadamente, apoiar os trabalhos da CPHM, de acordo com as normas definidas no seu regimento, e elaborar as actas das reuniões da presidência e do conselho consultivo.
+15.º (Revogado.)
 
-11.º O conselho consultivo é constituído por doze vogais, escolhidos de entre personalidades que, pelas suas funções ou aptidões, tenham afinidades com a ciência da história militar, sendo seis designados pelo Ministro da Defesa Nacional, três pelo Ministro da Educação e três pela Secretária de Estado da Cultura.
-
-12.º Constituem atribuições do conselho consultivo:
-
-a) Aprovar as acções e a orientação a adoptar nas actividades da CPHM;
-
-b) Designar os representantes nacionais nos trabalhos da CPHM;
-
-c) Pronunciar-se sobre assuntos que requeiram parecer de nível científico e se relacionem com os objectivos da CPHM.
-
-13.º O Ministro da Defesa Nacional poderá designar personalidades de reconhecido mérito para desenvolvimento de estudos científicos ou para efeitos de representação especializada relacionados com os objectivos da CPHM, por sua iniciativa ou sob proposta do Ministro da Educação ou da Secretária de Estado da Cultura.
-
-14.º O apoio técnico e administrativo necessário ao funcionamento da CPHM será assegurado pelo Ministério da Defesa Nacional.
-
-15.º As despesas da Comissão serão cobertas pelas dotações do orçamento do Ministério da Defesa Nacional, Gabinete do Ministro.
-
-16.º O regimento interno da CPHM será elaborado pela presidência e aprovado por despacho do Ministro da Defesa Nacional.
+16.º (Revogado.)
 
 Presidência do Conselho de Ministros e Ministérios da Defesa Nacional e da Educação.
 
