@@ -68,9 +68,11 @@ f) Assentando o desenvolvimento rural principalmente na iniciativa e responsabil
 
 5.º - 1. A Missão será dirigida por um chefe, nomeado pelo Ministro do Ultramar, ouvido o Governo da província, de entre indivíduos habilitados com um curso superior, de preferência de feição agrária, possuindo formação e experiência adequadas ao exercício do cargo.
 
-2. O chefe será coadjuvado por um subchefe, que o substituirá nas suas faltas e impedimentos.
+2. O chefe será coadjuvado por dois adjuntos de missão, que o substituirão nas suas faltas e impedimentos e em todas as funções para que por ele sejam designados.
 
-3. O chefe e subchefe da Missão terão a categoria da letra D.
+3. O chefe e adjuntos de missão terão a categoria da letra D.
+
+> Alterado pelo/a [Portaria n.º 802/72](https://diariodarepublica.pt/dr/detalhe/portaria/802-1972-665145), publicado em 1972-12-30.
 
 6.º Sob o ponto de vista da sua administração financeira, a Missão constituirá um serviço especial com autonomia administrativa, sendo a sua sustentação assegurada através de verbas destinadas a extensão rural, em rubrica adoptada de plano de fomento ou por meios financeiros imputados aos seus objectivos, quer no orçamento da província, quer em orçamentos privativos de serviços e entidades interessadas no desenvolvimento rural.
 
