@@ -2,11 +2,13 @@
 
 I
 
-Ordenados dos governadores civis
+Ordenados dos governadores civis e vice-governadores civis
 
 (ver documento original)
 
-Os governadores civis dos distritos de Lisboa e Pôrto têm direito a 6.000$00 anuais para despesas de representação.
+Os governadores e vice-governadores civis dos distritos de Lisboa e do Porto e os dos outros distritos do continente têm direito aos subsídios mensais de 5000$00 e 3000$00, respectivamente, para despesas de representação.
+
+Quando o exercício do cargo obrigue o governador civil, o vice-governador civil ou ambos a mudança de residência, e esta não seja facultada em edifício público, abonar-se-á o subsídio mensal de habitação de 5000$00. O direito ao subsídio será reconhecido por despacho do Ministro da Administração Interna.
 
 Ordenados e subsídios para despesas de representação dos presidentes das câmaras municipais
 
@@ -76,7 +78,15 @@ Serviços de incêndios
 
 Ministério do Interior, 31 de Dezembro de 1940. - O Ministro do Interior, Mário Pais de Sousa.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 530/74 - Diário do Governo n.º 235/1974, Série I de 1974-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/530-1974-472892) O n.º I da tabela A (ordenados e quadros) anexa ao Código Administrativo passa a ter a redacção seguinte: I Ordenados dos governadores civis e vice-governadores civis a) Governadores civis: Lisboa e Porto ... 16600$00 Outros distritos do continente ... 15000$00 b) Vice-governadores civis: Lisboa e Porto ... 15000$00 Outros distritos do continente ... 14000$00
+
+> Nota: [Artigo 1.º, Decreto-Lei n.º 130/70 - Diário do Governo n.º 71/1970, Série I de 1970-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1970-229149) Dada nova redação à alínea A) do capítulo IV, pelo Decreto-Lei n.º 130/70, de 25 de março: 1.ª categoria: ... 3.ª classe: ... Chefes de secretaria das câmaras municipais dos concelhos urbanos de 1.ª ordem, habilitados com concurso para a 1.ª categoria ou providos nos termos do artigo 488.º-A do Código Administrativo Chefes de secretaria das juntas distritais com sede em Lisboa e Porto, habilitados com concurso para a 1.ª categoria ou providos nos termos do artigo 488.º-A do Código Administrativo ... 2.ª categoria: 1.ª classe: Chefes de secretaria das câmaras municipais dos concelhos urbanos de 1.ª ordem, não habilitados com concurso para a 1.ª categoria nem providos nos termos do artigo 488.º-A do Código Administrativo ... ... Chefes de secretaria das juntas distritais com sede em Lisboa e Porto, não habilitados com concurso para a 1.ª categoria nem providos nos termos do artigo 488.º-A do Código Administrativo, e das demais juntas distritais ...
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 48755 - Diário do Governo n.º 291/1968, Série I de 1968-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48755-1968-261964) Dada nova redação ao capítulo V da tabela A: Veterinários municipais: ... Fixos Nos concelhos de 1.ª ordem ... 3600$00 Nos concelhos de 2.ª ordem ... 3000$00 Nos concelhos de 3.ª ordem ... 2700$00
+
 > Nota: [Artigo 2.º, Decreto-Lei n.º 35466 - Diário do Governo n.º 17/1946, Série I de 1946-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35466-1946-309962) O quadro do pessoal maior das administrações dos bairros, fixado na tabela A anexa ao Código Administrativo, passa a ser constituído por um secretário, dois aspirantes e três escriturários de 2.ª classe.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 530/74 - Diário do Governo n.º 235/1974, Série I de 1974-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/530-1974-472892)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41060 - Diário do Governo n.º 81/1957, Série I de 1957-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41060-1957-651556)
 

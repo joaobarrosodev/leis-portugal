@@ -30,6 +30,10 @@ Compete ao governador civil:
 
 14.º Conceder licenças aos presidentes das câmaras municipais do distrito.
 
+15.º Exercer os poderes da competência originária do Ministro da Administração Interna que nele forem delegados.
+
 § único. Compete aos governadores civis convocar a reunião constitutiva do conselho do distrito e da junta distrital.
+
+> Alterado pelo/a [Decreto-Lei n.º 491/74 - Diário do Governo n.º 226/1974, Série I de 1974-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/491-1974-473343)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

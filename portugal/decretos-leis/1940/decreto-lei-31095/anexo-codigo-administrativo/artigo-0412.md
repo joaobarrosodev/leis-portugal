@@ -7,3 +7,5 @@ O governador civil não poderá ser, sem prévia autorização do Govêrno, dema
 § 2.º A autorização será concedida por despacho ou denegada em portaria, publicados na fôlha oficial dentro de trinta dias a contar daquele em que o respectivo pedido der entrada no Ministério do Interior. Não sendo denegada neste prazo, entender-se-á concedida para todos os efeitos.
 
 § 3.º Concedida a autorização exigida neste artigo, o governador civil fica desde logo suspenso do exercício das suas funções.
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 74/75 - Diário do Governo n.º 44/1975, Série I de 1975-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1975-160128), em vigor a partir de 1975-02-21
