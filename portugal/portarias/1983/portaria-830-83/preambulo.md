@@ -8,7 +8,9 @@ Considerando que o processo de identificação através do pedido sistemático d
 
 Manda o Governo da República Portuguesa, pelo Secretário de Estado do Orçamento, o seguinte:
 
-1.º É criado o cartão para uso dos negociantes que despacham por conta própria, despachantes oficiais, despachantes privativos, ajudantes de despachante, agentes aduaneiros e praticantes de despachante, de modelo anexo a esta portaria.
+1.º É criado o cartão para identificação dos empregados dos donos ou consignatários das mercadorias, bem como dos seus representantes que não sejam despachantes oficiais, de modelo anexo a esta portaria.
+
+> Alterado pelo/a [Portaria n.º 855/2001](https://diariodarepublica.pt/dr/detalhe/portaria/855-2001-372809), publicado em 2001-07-27.
 
 2.º Os cartões, emitidos pela Direcção-Geral das Alfândegas, serão de cor branca e terão as dimensões de 85 mm x 60 mm.
 
