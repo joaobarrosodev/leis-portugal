@@ -12,7 +12,13 @@
 
 [Artigo 5.º — Relações entre a concessionária e os municípios utilizadores](artigo-0005.md)
 
+[Artigo 6.º — Gestão dos sistemas multimunicipais de tratamento de resíduos sólidos](artigo-0006.md)
+
+[Assinatura](assinatura.md)
+
 ## Anexo — Bases do contrato de concessão da exploração e gestão dos sistemas municipais de tratamento de resíduos sólidos urbanos
+
+### I — Disposições e princípios gerais
 
 [Base I — Conteúdo](anexo/base-i.md)
 
@@ -23,6 +29,8 @@
 [Base IV — Prazo](anexo/base-iv.md)
 
 [Base V — Princípios aplicáveis às relações com os utilizadores](anexo/base-v.md)
+
+## II — Dos bens e meios afectos à concessação
 
 [Base VI — Estabelecimento da concessão](anexo/base-vi.md)
 
@@ -36,11 +44,15 @@
 
 [Base XI — Manutenção dos bens e meios afectos à concessão](anexo/base-xi.md)
 
+## III — Condições financeiras
+
 [Base XII — Financiamento](anexo/base-xii.md)
 
 [Base XIII — Critérios para a fixação das tarifas](anexo/base-xiii.md)
 
 [Base XIV — Fixação e revisão das tarifas](anexo/base-xiv.md)
+
+## IV — Exploração da concessão
 
 [Base XV — Poderes do concedente](anexo/base-xv.md)
 
@@ -60,6 +72,8 @@
 
 [Base XXIII — Caução referente à exploração](anexo/base-xxiii.md)
 
+## V — Construção de infra-estruturas
+
 [Base XXIV — Utilização do domínio público](anexo/base-xxiv.md)
 
 [Base XXV — Servidões e expropriações](anexo/base-xxv.md)
@@ -72,9 +86,13 @@
 
 [Base XXIX — Dispensa de licenciamento](anexo/base-xxix.md)
 
+## VI — Secções
+
 [Base XXX — Multas contratuais](anexo/base-xxx.md)
 
 [Base XXXI — Sequestro](anexo/base-xxxi.md)
+
+## VII — Modificação e extinção da concessão
 
 [Base XXXII — Trespasse da concessão](anexo/base-xxxii.md)
 
@@ -87,5 +105,7 @@
 [Base XXXVI — Termo do prazo de concessão](anexo/base-xxxvi.md)
 
 [Base XXXVII — Resgate da concessão](anexo/base-xxxvii.md)
+
+## VIII — Contencioso
 
 [Base XXXVIII — Arbitragem](anexo/base-xxxviii.md)
