@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-08-27 | Decreto-Lei n.º 48546 |
+| 1976-07-28 | Decreto-Lei n.º 634/76 |

@@ -56,17 +56,9 @@ c) Em terceiro lugar, no caso de igualdade de valorização profissional, segund
 
 7. O Ministro da Educação Nacional poderá sempre determinar a cessação, no fim do ano escolar, do exercício dos professores.
 
-Art. 2.º - 1. Quando a carência de pessoal docente o justifique, pode o Ministro da Educação Nacional autorizar:
+Art. 2.º - (Revogado.)
 
-a) Um professor incumbido de regência num lugar do ciclo elementar a reger noutro lugar do mesmo ciclo;
-
-b) Um professor incumbido de regência num lugar do ciclo complementar a reger noutro lugar do ciclo elementar.
-
-2. A acumulação de regências far-se-á em regime de desdobramento, no mesmo estabelecimento de ensino ou em estabelecimentos que não distarem entre si mais de 10 km.
-
-3. A Direcção-Geral do Ensino Primário estudará o horário dos estabelecimentos de ensino que houverem de funcionar nas condições previstas neste artigo, para efeito de apreciação e aprovação ministeriais.
-
-4. O professor, do quadro geral ou dos quadros de agregados, que se encontrar nas condições previstas no presente artigo perceberá a remuneração que lhe pertencer, nos termos gerais, pela regência do ciclo elementar ou pela regência do ciclo complementar, conforme se verificar a hipótese da alínea a) ou a hipótese da alínea b) do n.º 1, como se não houvera acumulação; e, pelo facto desta, perceberá ainda, em qualquer dos casos, uma gratificação mensal, a abonar durante dez meses, igual à gratificação de professor agregado.
+> Alterado pelo/a [Decreto-Lei n.º 634/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/634-1976-430867), publicado em 1976-07-28.
 
 Art. 3.º - 1. Para ocorrer às necessidades do ensino organizar-se-á anualmente, em cada distrito escolar, uma lista dos professores agregados que quiserem prestar serviço no ciclo complementar a título eventual.
 
