@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-03-30 | Resolução da Assembleia da República n.º 31-A/2004 |
+| 2004-05-26 | Aviso n.º 106/2004 |

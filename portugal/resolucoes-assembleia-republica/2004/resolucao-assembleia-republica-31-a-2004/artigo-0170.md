@@ -27334,7 +27334,9 @@ PRAZOS
 
 Prazo mínimo geral
 
-1. Sem prejuízo do disposto nos pontos 3 e 4, as entidades concederão um prazo mínimo de 40 dias entre a data de publicação do anúncio de previsão do contrato e a data-limite de apresentação das propostas.
+1. Sem prejuízo do disposto nos pontos 2 e 3, as entidades concederão um prazo mínimo de 40 dias entre a data de publicação do anúncio de previsão do contrato e a data-limite de apresentação das propostas.
+
+> Alterado pelo/a [Aviso n.º 106/2004](https://diariodarepublica.pt/dr/detalhe/aviso/106-2004-251826), publicado em 2004-05-26.
 
 Prazos em caso de recurso ao processo de concurso limitado
 
