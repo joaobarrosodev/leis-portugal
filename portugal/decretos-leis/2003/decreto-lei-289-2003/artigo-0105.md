@@ -19,3 +19,7 @@ b) Suspensão da licença de piloto até três meses, no caso das contra-ordena�
 7 - No caso da contra-ordenação prevista na alínea ll) do n.º 1 do artigo anterior, em simultâneo com a aplicação da coima correspondente, o INAC pode aplicar a sanção acessória de suspensão da licença de piloto pelo período máximo de seis meses, quando haja violação do n.º 8 do artigo 89.º
 
 8 - No caso da contra-ordenação prevista na alínea ii) do n.º 2 do artigo anterior, em simultâneo com a aplicação da coima correspondente, o INAC pode aplicar a sanção acessória de suspensão da licença de piloto pelo período máximo de seis meses, quando haja violação das alíneas l), m), n), o), p) e q) do n.º 1 do artigo 65.º
+
+9 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24

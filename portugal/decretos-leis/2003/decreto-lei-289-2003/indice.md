@@ -90,6 +90,8 @@
 
 ### Capítulo V — Instrumentos e equipamentos
 
+[Artigo 40.º — Disposições gerais](artigo-0040.md)
+
 #### Secção I — Requisitos gerais
 
 [Artigo 41.º — Primeiros socorros](artigo-0041.md)
@@ -159,6 +161,12 @@
 ### Capítulo VII — Pessoal
 
 #### Secção I — Tripulação técnica de voo
+
+[Artigo 69.º — Disposições gerais](artigo-0069.md)
+
+[Artigo 70.º — Deveres da tripulação](artigo-0070.md)
+
+[Artigo 71.º — Tempos de serviço de voo e de repouso](artigo-0071.md)
 
 [Artigo 72.º — Composição](artigo-0072.md)
 
@@ -253,5 +261,7 @@
 [Artigo 107.º — Normas técnicas](artigo-0107.md)
 
 [Artigo 108.º — Entrada em vigor](artigo-0108.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (normas técnicas JAR-OPS a que se refere o artigo 107.º)](anexo/anexo.md)
