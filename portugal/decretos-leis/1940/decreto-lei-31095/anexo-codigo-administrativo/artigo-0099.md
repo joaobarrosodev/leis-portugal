@@ -32,6 +32,8 @@ Nos concelhos de Lisboa e Porto dependem de deliberação tomada em reunião da 
 
 15.º A organização interna dos serviços municipais.
 
-§ único. Nas posturas e regulamentos policiais poderá ser cominada a pena de multa até 2.500$00.
+§ único. Nas posturas e regulamentos policiais poderá ser cominada a pena de multa até 10000$00.
+
+> Alterado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 77/74 - Diário do Governo n.º 52/1974, Série I de 1974-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1974-412775)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)

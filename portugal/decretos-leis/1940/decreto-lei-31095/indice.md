@@ -1288,7 +1288,7 @@
 
 [Artigo 484.º](anexo-codigo-administrativo/artigo-0484.md)
 
-[Artigo 485.º — Só podem ser admitidos aos concursos de habilitação para promoção:](anexo-codigo-administrativo/artigo-0485.md)
+[Artigo 485.º](anexo-codigo-administrativo/artigo-0485.md)
 
 [Artigo 486.º](anexo-codigo-administrativo/artigo-0486.md)
 
