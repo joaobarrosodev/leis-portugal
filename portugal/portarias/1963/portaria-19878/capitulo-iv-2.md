@@ -18,15 +18,29 @@ Art. 50.º No caso de as mercadorias estacionarem sobre veículos, a taxa incidi
 
 Art. 51.º Pela ocupação temporária dos terrenos marginais livres com mercadorias classificadas como carga geral cobra-se:
 
-Por período de quinze dias e por metro quadrado, $20.
+Por metro quadrado e por período de oito dias - $50.
 
-Art. 52.º Pela ocupação temporária, a descoberto, das obras fluviais ou marítimas e terraplenos da Junta com mercadorias classificadas como carga geral cobra-se:
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
 
-Por período de 24 horas e por metro quadrado, $10.
+Art. 52.º Pela ocupação temporária, a descoberto, das obras fluviais ou marítimas e terraplenos da Junta com mercadorias classificadas como carga geral cobram-se, por cada período indivisível de vinte e quatro horas e por metro quadrado, as taxas seguintes:
 
-Art. 53.º Pela ocupação temporária dos armazéns da Junta com mercadorias classificadas como carga geral cobra-se:
+Nos primeiros dez períodos - $30.
 
-Por período de 24 horas e por metro cúbico, $20.
+Do 11.º ao 30.º período - 1$00.
+
+A partir do 31.º período - 2$00.
+
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
+
+Art. 53.º Pela ocupação temporária dos armazéns da Junta com mercadorias classificadas como carga geral cobram-se, por cada período indivisível de vinte e quatro horas e por metro cúbico, as taxas seguintes:
+
+Nos primeiros dez períodos - $60.
+
+Do 11.º ao 30.º período - 2$00.
+
+A partir do 31.º período - 4$00.
+
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
 
 Art. 54.º Pela ocupação temporária dos armazéns da Junta com tambores metálicos, cascos ou pipas contendo mercadorias classificadas como cargas geral cobra-se:
 

@@ -16,7 +16,9 @@ Art. 28.º Nenhuma embarcação poderá acostar nas obras marítimas da área de
 
 Art. 29.º Toda a embarcação que acoste aos cais, pontes-cais, estacadas, duques-de-alba, rampas, empedrados ou quaisquer outras obras na área de jurisdição da Junta está sujeita ao pagamento da taxa de acostagem.
 
-Art. 30.º A taxa de acostagem, por cada período de 24 horas e por tonelada de arqueação bruta, é de $25.
+Art. 30.º A taxa de acostagem, por cada período indivisível de vinte e quatro horas e por tonelada de arqueação bruta, será obtida pela expressão t = 0,30 T, em que t é igual ao valor da taxa em escudos e T é igual à tonelagem de arqueação bruta, como é definida no § 5.º do artigo 5.º
+
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
 
 § 1.º Gozam de uma redução de 50 por cento:
 

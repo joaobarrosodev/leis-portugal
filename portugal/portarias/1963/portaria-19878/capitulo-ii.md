@@ -1,28 +1,28 @@
 ### CAPÍTULO II — Entrada e estacionamento nos portos
 
-Art. 21.º Todas as embarcações que entrarem ou estacionarem nos portos ficam sujeitas ao pagamento de uma taxa, denominada «taxa de entrada e estacionamento no porto», que se aplica às de propulsão mecânica por períodos de 10 dias e às de vela por períodos de 30 dias, pela forma seguinte:
+Art. 21.º Todas as embarcações que entrarem e estacionarem nos portos ficam sujeitas ao pagamento de uma taxa, denominada «taxa de entrada e estacionamento no porto», pela forma seguinte:
 
-Por tonelada de arqueação bruta:
+Por tonelada de arqueação bruta e por períodos de vinte e quatro horas - $30.
 
-Embarcações que provenham de portos nacionais, $20.
+Embarcações construídas nos portos sob jurisdição da Junta ou que nestes sejam sujeitas a grandes reparações ou fabricos, quando em flutuação:
 
-Embarcações que provenham de portos estrangeiros, $40.
+Por tonelada de arqueação bruta e por períodos de vinte e quatro horas - $03.
 
-Embarcações construídas nos portos sob jurisdição da Junta ou que nestes sejam sujeitas a grandes reparações ou fabricos, quando em flutuação, $20.
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
 
 § 1.º Para aplicação da taxa de entrada e estacionamento no porto, a contagem do tempo começa e termina, respectivamente, quando as embarcações entram e saem a barra, conforme as horas fornecidas pela capitania do porto, descontando-se o tempo de demora havido por motivo de mau tempo, nevoeiro ou qualquer outro de força maior, se, entretanto, não se houver realizado qualquer operação comercial.
 
 § 2.º Os navios à vela com motor auxiliar empregados na pesca do bacalhau são considerados, para efeito deste artigo, como navios de propulsão mecânica.
 
-§ 3.º Têm redução de 50 por cento nas taxas de estacionamento:
+§ 3.º Têm redução de 50% nas taxas de estacionamento:
 
-a) Os navios cujo estacionamento seja inferior a 1/10 dos períodos fixados no corpo deste artigo;
+a) Os navios de pesca do bacalhau pertencentes a empresas que tenham instalações de secagem na zona de jurisdição da Junta;
 
-b) Os navios de pesca de bacalhau pertencentes a empresas que tenham instalações de secagem na zona de jurisdição da Junta;
+b) As empresas de navegação mercante que tenham enviado ao porto um mínimo de seis navios no ano e a partir desse mínimo;
 
-c) As empresas de navegação mercante que tenham enviado ao porto um mínimo de seis navios no ano e a partir desse mínimo;
+c) As embarcações estrangeiras desarmadas, durante o período fixado pelo director dos portos.
 
-d) As embarcações estrangeiras desarmadas, durante o período fixado pelo director dos portos.
+> Alterado pelo/a [Portaria n.º 100/79](https://diariodarepublica.pt/dr/detalhe/portaria/100-1979-393599), publicado em 1979-03-01.
 
 Art. 22.º São isentos do pagamento da taxa de entrada e estacionamento nos portos:
 
