@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 422/89
+
+Reformula a Lei do Jogo
+
+- Identificador: `pt:dre:550804:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-67109378)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1989/decreto-lei-422-89.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1989-12-02 | Decreto-Lei n.º 422/89 |
