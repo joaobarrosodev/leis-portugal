@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-04-21 | Decreto Regional n.º 6/77/M |
+| 1986-06-28 | Decreto Legislativo Regional n.º 11/86/M |

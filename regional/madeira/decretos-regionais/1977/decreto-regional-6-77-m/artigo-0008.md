@@ -10,4 +10,10 @@ c) Os decretos, resoluções e moções da Assembleia Regional;
 
 d) Os decretos regulamentares e as resoluções do Governo Regional;
 
-e) As portarias que contenham disposições genéricas e os despachos normativos.
+e) As portarias que contenham disposições genéricas e os despachos normativos;
+
+f) Os actos constitutivos das associações, fundações e sociedades civis e comerciais e suas alterações;
+
+g) Os demais actos determinados por portaria do Governo Regional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/86/M - Diário da República n.º 145/1986, Série I de 1986-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1986-228596), em vigor a partir de 1986-06-28
