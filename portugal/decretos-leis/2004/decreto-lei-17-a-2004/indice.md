@@ -97,3 +97,7 @@
 [Artigo 36.º — Norma revogatória](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Normas técnicas do JAR-FCL a que se referem os artigos 11º a 14º, 17º a 19º, 22º, 24º e 35º.](anexo-i/anexo.md)

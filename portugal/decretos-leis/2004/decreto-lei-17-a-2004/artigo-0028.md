@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Contra-ordenações
 
-1 - Constituem contra-ordenações muito graves, punidas com a coima mínima de (euro) 750 e máxima de (euro) 1870, em caso de negligência, e mínima de (euro) 1870 e máxima de (euro) 3740, em caso de dolo, quando praticadas por pessoas singulares, e com a coima mínima de (euro) 5000 e máxima de (euro) 22445, em caso de negligência, e mínima de (euro) 15000 e máxima de (euro) 44890, em caso de dolo, quando praticadas por pessoas colectivas, as infracções previstas nas alíneas seguintes:
+1 - Para efeitos da aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações muito graves:
 
 a) Exercer as competências de piloto, técnico de voo, técnico de certificação de manutenção de aeronaves, instrutor, monitor, formador, examinador ou aluno, sem possuir a respectiva licença, qualificação ou autorização e, quando exigido, certificado de aptidão médica;
 
@@ -42,7 +42,7 @@ t) Permitir que alguém exerça as competências descritas no presente diploma, 
 
 u) Permitir que alguém voe na qualidade de aluno sem a competente autorização e certificado médico de aptidão e sem o acompanhamento de um instrutor.
 
-2 - Constituem contra-ordenações graves, punidas com a coima mínima de (euro) 600 e máxima de (euro) 1300, em caso de negligência, e mínima de (euro) 1300 e máxima de (euro) 3000, em caso de dolo, quando praticadas por pessoas singulares, e com a coima mínima de (euro) 3800 e máxima de (euro) 10000, em caso de negligência, e mínima de (euro) 12000 e máxima de (euro) 35000, em caso de dolo, quando praticadas por pessoas colectivas, as infracções previstas nas alíneas seguintes:
+2 - Para efeitos da aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações graves:
 
 a) Exercer as funções de piloto, técnico de voo, técnico de certificação de manutenção de aeronaves, instrutor, monitor, formador, examinador ou aluno, por quem possui a respectiva licença, qualificação, autorização e certificado médico de aptidão, sem que tal licença, qualificação, autorização ou certificado se encontrem válidos;
 
@@ -52,7 +52,7 @@ c) Ministrar formação teórica e instrução, por organizações certificadas 
 
 d) A emissão de declarações ou outros documentos falsos, bem como a falsificação de registos de formação ou de provas efectuadas por organizações de formação.
 
-3 - Constituem contra-ordenações leves, punidas com a coima mínima de (euro) 350 e máxima de (euro) 750, em caso de negligência, e mínima de (euro) 750 e máxima de (euro) 2250, em caso de dolo, quando praticadas por pessoas singulares, e com a coima mínima de (euro) 2500 e máxima de (euro) 5000, em caso de negligência, e mínima de (euro) 5000 e máxima de (euro) 10000, em caso de dolo, quando praticadas por pessoas colectivas, as infracções previstas nas alíneas seguintes:
+3 - Para efeitos da aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações leves:
 
 a) Exercer as competências de piloto, técnico de voo, técnico de certificação de manutenção de aeronaves, instrutor, monitor, formador, examinador ou aluno, sem que a respectiva licença tenha sido apresentada ao INAC e reemitida nos termos do n.º 4 do artigo 3.º;
 
@@ -66,6 +66,8 @@ e) O não fornecimento ao INAC dos documentos e informações que lhe forem exig
 
 f) A não conservação adequada dos registos individuais de formação ministrada por organizações de formação, em violação do disposto no n.º 6 do artigo 25.º, no n.º 10 do artigo 26.º e no n.º 10 do artigo 27.º
 
-4 - A tentativa e a negligência são puníveis.
+4 - (Revogado.)
 
-5 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
