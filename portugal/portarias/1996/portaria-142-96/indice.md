@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## REGULAMENTO DO PROGRAMA OCUPAÇÃO DE TEMPOS LIVRES (OTL)
+
 [Artigo 1.º — Objecto](regulamento-do-programa-ocupacao-de-tempos-livres-otl/artigo-0001.md)
 
 [Artigo 2.º — Áreas de ocupação](regulamento-do-programa-ocupacao-de-tempos-livres-otl/artigo-0002.md)
