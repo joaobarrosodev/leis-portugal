@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-05-25 | Decreto Regulamentar Regional n.º 13/93/M |
 | 1999-12-01 | Decreto Regulamentar Regional n.º 19/99/M |
+| 2003-05-03 | Decreto Regulamentar Regional n.º 13/2003/M |
