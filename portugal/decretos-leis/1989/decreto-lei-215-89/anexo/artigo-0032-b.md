@@ -1,9 +1,11 @@
 ###### Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado
 
-1 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes aplicados na aquisição de acções em ofertas públicas de venda realizadas pelo Estado, com limite de 120 contos por sujeito passivo não casado ou 240 contos por ambos os cônjuges não separados judicialmente de pessoas e bens.
+1 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização, com limite de 126 contos por sujeito passivo não casado ou 252 contos por ambos os cônjuges não separados judicialmente de pessoas e bens.
 
-2 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 30% dos montantes aplicados na aquisição de acções em ofertas públicas de venda realizadas pelo Estado, com limite de 180 contos por sujeito passivo não casado ou 360 contos por ambos os cônjuges não separados judicialmente de pessoas e bens, quando a aquisição seja efectuada pelos próprios trabalhadores da empresa objecto de privatização.
+2 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 30% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização, com limite de 189 contos por sujeito passivo não casado ou 378 contos por ambos os cônjuges não separados judicialmente de pessoas e bens, quando a aquisição seja efectuada pelos próprios trabalhadores da empresa objecto de privatização.
 
 3 - Os benefícios previstos nos números anteriores não são acumuláveis quando se trate das mesmas acções.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 187/92 - Diário da República n.º 195/1992, Série I-A de 1992-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1992-260592), em vigor a partir de 1992-08-30

@@ -88,6 +88,8 @@
 
 [Artigo 20.º — Fundos de pensões e equiparáveis](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Contribuições das entidades patronais para regimes de segurança social](anexo/artigo-0020-a.md)
+
 [Artigo 21.º — Fundos de poupança-reforma](anexo/artigo-0021.md)
 
 [Artigo 22.º — Caixas de crédito agrícola mútuo](anexo/artigo-0022.md)
@@ -114,13 +116,13 @@
 
 [Artigo 30.º-B — Fundos de garantia](anexo/artigo-0030-b.md)
 
-[Artigo 30.º-C — Empresas portuguesas no estrangeiro](anexo/artigo-0030-c.md)
+[Artigo 30.º-C — Lucros imputáveis a actividades exercidas em Macau](anexo/artigo-0030-c.md)
 
 [Artigo 30.º-D — Empresas armadoras da marinha mercante nacional](anexo/artigo-0030-d.md)
 
 [Artigo 31.º — Acções admitidas à negociação dos mercados de bolsa](anexo/artigo-0031.md)
 
-[Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
+[Artigo 32.º — Acções adquiridas no âmbito das privatizações](anexo/artigo-0032.md)
 
 [Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
 
@@ -142,7 +144,7 @@
 
 [Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
 
-[Artigo 39.º — Conta «Poupança-reformados»](anexo/artigo-0039.md)
+[Artigo 39.º — Conta poupança-reformados](anexo/artigo-0039.md)
 
 [Artigo 40.º — Contas poupança-emigrante e outras](anexo/artigo-0040.md)
 
@@ -172,7 +174,7 @@
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
-[Artigo 49.º-A — Grandes projectos de investimento](anexo/artigo-0049-a.md)
+[Artigo 49.º-A — Benefícios fiscais em regime contratual](anexo/artigo-0049-a.md)
 
 [Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
 
@@ -182,14 +184,14 @@
 
 [Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
 
-[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos destinados a habitação](anexo/artigo-0052.md)
+[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados à habitação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
 
-[Artigo 54.º — Prédios adquiridos através do sistema «poupança-emigrante»](anexo/artigo-0054.md)
+[Artigo 54.º — Prédios adquiridos ou construídos através do sistema poupança-emigrante](anexo/artigo-0054.md)
 
 [Artigo 55.º — Prédios de reduzido valor patrimonial](anexo/artigo-0055.md)
 
-[Artigo 56.º — Fundos de investimento imobiliário](anexo/artigo-0056.md)
+[Artigo 56.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma](anexo/artigo-0056.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)

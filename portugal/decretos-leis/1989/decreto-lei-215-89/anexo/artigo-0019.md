@@ -30,7 +30,7 @@ c) Tratando-se de outros rendimentos, há lugar a tributação nos termos mencio
 
 9 - As sociedades gestoras dos fundos de investimento são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
 
-10 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes aplicados durante o ano na aquisição de certificados em fundos de investimento mobiliário, com o limite máximo de 120 contos por sujeito passivo não casado ou 240 contos por ambos os cônjuges não separados judicialmente de pessoas e bens, desde que as acções cotadas representem mais de 40% do valor da carteira do fundo e os certificados sejam detidos pelos titulares pelo menos durante dois anos e estejam depositados numa instituição de crédito.
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1994-01-01
 

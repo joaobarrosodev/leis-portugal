@@ -1,4 +1,4 @@
-###### Artigo 49.º-A — Grandes projectos de investimento
+###### Artigo 49.º-A — Benefícios fiscais em regime contratual
 
 1 - Aos projectos de investimento em unidades produtivas, realizados até final de 1995, de valor global igual ou superior a 5 milhões de contos, de especial interesse para a economia nacional, contribuindo para o reforço relevante da inovação nas unidades produtivas e para a acelerada modernização da economia nacional, poderão ser concedidos benefícios fiscais no âmbito do IRC, sisa, contribuição autárquica e imposto do selo, em regime contratual.
 
@@ -13,6 +13,8 @@ a) Visem a reconversão, modernização e fusão ou concentração de empresas q
 b) Tenham em vista a internacionalização das empresas portuguesas.
 
 5 - O regime de aplicação dos benefícios fiscais previstos no número anterior será definido em decreto-lei.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 

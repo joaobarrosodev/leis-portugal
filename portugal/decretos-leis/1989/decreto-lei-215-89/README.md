@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-12-25 | Lei n.º 75/93 |
 | 1994-02-13 | Decreto-Lei n.º 37/94 |
 | 1994-07-23 | Lei n.º 24/94 |
+| 1995-01-01 | Lei n.º 39-B/94 |
