@@ -1,3 +1,5 @@
-###### Artigo 8º
+###### Artigo 8.º
 
-A Comissão assegurará a gestão da ajuda tendo em conta o procedimento definido no artigo 9º As orientações gerais a que será sujeita a ajuda e os programas sectoriais serão adoptadas segundo o mesmo procedimento.
+A Comissão assegurará a gestão da ajuda tendo em conta o procedimento definido no artigo 9.º As orientações gerais a que será sujeita a ajuda e os programas sectoriais serão adoptadas segundo o mesmo procedimento.
+
+A Comissão pode, dentro dos limites estabelecidos no artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, relativo ao regulamento financeiro aplicável ao orçamento Geral das Comunidades Europeias ([^5^](http://publications.europa.eu/resource/cellar/de201832-8b63-4a86-9b35-3b2d011d77e6.0017.03/DOC_1#E0008)), decidir confiar tarefas inerentes ao poder público, e nomeadamente tarefas ligadas à execução do orçamento, aos organismos enumerados no n.º 2 do artigo 54.º desse regulamento. Aos organismos definidos na alínea c) do n.º 2 do artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002 podem ser confiadas tarefas inerentes ao poder público se esses organismos forem reconhecidos a nível internacional, observarem os sistemas de gestão e controlo internacionalmente aceites e forem supervisionados por uma autoridade pública.

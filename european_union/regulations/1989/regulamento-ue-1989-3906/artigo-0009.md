@@ -1,9 +1,9 @@
-###### Artigo 9º
+###### Artigo 9.º
 
-1. É criado junto da Comissão um comité consultivo da ajuda à reestruturação económica da Polónia e da Hungria, composto por representantes dos Estados-membros e presidido pelo representante da Comissão. Participará nos trabalhos do comité um observador do Banco Europeu de Investimento, quando os assuntos lhe digam respeito.
+1. A Comissão é assistida pelo Comité de Ajuda à Reestruturação Económica dos Países referidos no artigo 1.º Um observador do Banco Europeu de Investimento participará nos trabalhos do comité quando este debata questões que lhe digam respeito.
 
-2. O representante da Comissão submeterá à apreciação do Comité um projecto das medidas a tomar. O Comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no seio do Comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no mesmo artigo. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE ([^6^](http://publications.europa.eu/resource/cellar/de201832-8b63-4a86-9b35-3b2d011d77e6.0017.03/DOC_1#E0005)).
 
-3. A Comissão adoptará medidas que são imediatamente aplicáveis. Todavia, se tais medidas não forem conformes ao parecer emitido pelo Comité, serão imediatamente comunicadas pela Comissão ao Conselho. Neste caso, a Comissão difere a aplicação das medidas que aprovou por um prazo de seis semanas.
+O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de seis semanas.
 
-O Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto no primeiro parágrafo.
+3. O comité aprovará o seu regulamento interno.

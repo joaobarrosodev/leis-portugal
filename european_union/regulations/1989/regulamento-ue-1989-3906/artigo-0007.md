@@ -1,7 +1,5 @@
-###### Artigo 7º
+###### Artigo 7.º
 
-1. No tocante às intervenções superiores a 50 000 ecus relativamente às quais a Comunidade seja a única fonte de ajuda externa, a participação em concursos públicos, adjudicações, contratos de direito público e contratos em geral será aberta, em igualdade de condições, a todas as pessoas singulares e colectivas dos Estados-membros, da Polónia e da Hungria.
+1. A participação em concursos e contratos estará aberta, em igualdade de condições, a todas as pessoas singulares e colectivas dos Estados-Membros abrangidas pelo âmbito de aplicação dos Tratados, dos países candidatos à adesão à União Europeia e dos países beneficiários de ajuda ao abrigo do Regulamento (CE) n.º 2666/2000 do Conselho, de 5 de Dezembro de 2000, relativo à ajuda à Albânia, à Bósnia-Herzegovina, à Croácia, à República Federativa da Jugoslávia e à antiga República jugoslava da Macedónia ([^4^](http://publications.europa.eu/resource/cellar/de201832-8b63-4a86-9b35-3b2d011d77e6.0017.03/DOC_1#E0004)). A entidade adjudicante pode, em casos devidamente fundamentados e após exame caso a caso, autorizar a participação de pessoas singulares e colectivas de países terceiros em concursos e contratos.
 
-2. O disposto no número anterior é igualmente aplicável aos co-financiamentos.
-
-3. Todavia, em caso de co-financiamento, a participação de países terceiros em concursos públicos, adjudicações, contratos de direito público, e contratos em geral só pode ser autorizada pela Comissão após exame caso a caso.
+2. Os fornecimentos devem, dentro do âmbito de aplicação dos Tratados, ser originários dos Estados-Membros, dos países candidatos à adesão à União Europeia ou dos países que beneficiam de ajuda ao abrigo do Regulamento (CE) n.º 2666/2000. Em casos devidamente fundamentados e após exame caso a caso, a entidade adjudicante pode derrogar a esta disposição.
