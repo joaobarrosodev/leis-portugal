@@ -1,0 +1,3 @@
+###### Artigo 23.º — Menções tradicionais complementares
+
+Para efeitos do ponto 1, quinto travessão da alínea b), da parte B do anexo VII do Regulamento (CE) n.o 1493/1999, entende-se por "menção tradicional complementar" um termo tradicionalmente utilizado para designar os vinhos referidos no presente título nos Estados-Membros produtores que se refira, nomeadamente, a um método de produção, de elaboração, de envelhecimento, ou à qualidade, à cor ou ao tipo de lugar ou a um acontecimento histórico ligado à história do vinho em questão e que seja definido na legislação dos Estados-Membros produtores para efeitos da designação dos vinhos em questão produzidos no seu território.

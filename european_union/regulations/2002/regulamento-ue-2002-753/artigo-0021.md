@@ -1,0 +1,3 @@
+###### Artigo 21.º — Distinções, medalhas
+
+Para efeitos do ponto 1, terceiro travessão da alínea b), da parte B do anexo VII do Regulamento (CE) n.o 1493/1999, podem constar, da rotulagem dos vinhos de mesa com indicação geográfica ou dos vqprd, distinções ou medalhas, desde que tenham sido concedidas ao lote de vinhos premiados em questão no âmbito de concursos permitidos pelos Estados-Membros ou países terceiros, na sequência de processos objectivos que garantam a ausência de qualquer tipo de discriminação. Os Estados-Membros e países terceiros comunicarão à Comissão a lista dos concursos permitidos. A Comissão assegurará, por todos os meios adequados, a publicidade dessas listas.

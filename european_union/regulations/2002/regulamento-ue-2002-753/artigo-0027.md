@@ -1,0 +1,3 @@
+###### Artigo 27.º — Disposições complementares dos Estados-Membros produtores
+
+As regras do presente título no que diz respeito a certas menções facultativas são aplicáveis sem prejuízo da possibilidade de os Estados-Membros produtores, prevista na parte B, ponto 4, do anexo VII do Regulamento (CE) n.o 1493/1999, tornarem obrigatórias essas indicações, de as proibir ou de limitar a sua utilização, relativamente aos vinhos obtidos nos respectivos territórios. Ao limitar a utilização dessas menções facultativas, os Estados-Membros produtores podem impor condições mais rigorosas do que as previstas no presente título.
