@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-09-15 | Lei n.º 59/98 |
 | 2000-06-01 | Lei n.º 7/2000 |
 | 2001-01-01 | Lei n.º 30-E/2000 e mais 1 ato |
+| 2003-08-27 | Lei n.º 52/2003 |

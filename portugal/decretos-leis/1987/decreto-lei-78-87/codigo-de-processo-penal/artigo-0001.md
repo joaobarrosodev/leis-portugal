@@ -20,9 +20,11 @@ h) Informação dos serviços de reinserção social: resposta a solicitações 
 
 2 - Para efeitos do disposto no presente Código, apenas podem considerar-se como casos de terrorismo, criminalidade violenta ou altamente organizada as condutas que:
 
-a) Integrarem os crimes previstos nos artigos 299.º, 300.º ou 301.º do Código Penal; ou
+a) a) Integrarem os crimes previstos no artigo 299.º do Código Penal e nos artigos 2.º e 3.º da Lei n.º 52/2003, de 22 de agosto, ou
 
 b) Dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a cinco anos.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 52/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/52-2003-656128), em vigor a partir de 2003-08-27
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
