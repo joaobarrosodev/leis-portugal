@@ -1,0 +1,7 @@
+###### Artigo 6.º
+
+1. No âmbito da supervisão multilateral prevista no n.o 3 do artigo 103.o, o Conselho acompanhará a aplicação dos programas de estabilidade com base nas informações fornecidas pêlos Estados-membros participantes e nas avaliações da Comissão e do comité previsto no artigo 109.oC, nomeadamente com o objectivo de identificar qualquer desvio significativo, efectivo ou previsível, da situação orçamental em relação ao objectivo a médio prazo, ou em relação à respectiva trajectória de ajustamento, tal como previsto no programa relativo ao excedente/défice orçamental.
+
+2. Se identificar um desvio significativo da situação orçamental em relação ao objectivo orçamental de médio prazo, ou em relação à respectiva trajectória de ajustamento, o Conselho, a fim de lançar um alerta rápido para evitar a ocorrência de um défice excessivo, apresentará, nos termos do n.o 4 do artigo 103.o, urna recomendação ao Estado-membro em causa para que esse tome as medidas de ajustamento necessárias.
+
+3. Se, posteriormente, na sua actividade de acompanhamento, o Conselho considerar que persiste ou se agravou o desvio da situação orçamental em relação ao objectivo orçamental de médio prazo, ou em relação à respectiva trajectória de ajustamento, o Conselho apresentará então, nos termos do n.o 4 do artigo 103.o, uma recomendação ao Estado-membro em causa para que este tome imediatamente medidas correctivas, podendo, nos termos daquele artigo, tornar pública a sua recomendação.
