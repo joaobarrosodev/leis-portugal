@@ -16,7 +16,9 @@ Manda o Governo, pelo Ministro das Finanças, nos termos do artigo 4.º do [Decr
 
 2.º Para cumprimento do disposto no número anterior, o montante da dedução a efectuar será o resultante da aplicação a todas as remunerações sujeitas a IRS e relevantes para o cálculo da pensão da expressão (V + Ra) - IRSa, em que V corresponde à remuneração base, Ra é a média das demais remunerações auferidas nos últimos dois anos e IRSa corresponde ao imposto sobre o rendimento das pessoas singulares relativamente à remuneração base e remunerações acessórias projectadas anualmente, considerando-se para o efeito o modelo respeitante à situação de não casado, sem filhos - com deduções mínimas.
 
-3.º Depois de calculado o valor da pensão, nos termos da fórmula consagrada no Estatuto da Aposentação ou na legislação aplicável a cada caso, será aquele valor acrescido da compensação adequada, de acordo com o anexo II ao [Decreto-Lei n.º 487/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1988-401883), de 30 de Dezembro, constituindo o somatório obtido o montante da pensão.
+3.º Depois de aplicada a fórmula de cálculo consagrada no Estatuto da Aposentação ou na legislação aplicável a cada caso, será o valor resultante ajustado de forma que a pensão mantenha o valor líquido de IRS - categoria H -, considerando-se para o efeito o modelo referido na parte final do número anterior.
+
+> Alterado pelo/a [Portaria n.º 639/90](https://diariodarepublica.pt/dr/detalhe/portaria/639-1990-573477), publicado em 1990-08-08.
 
 Ministério das Finanças.
 
