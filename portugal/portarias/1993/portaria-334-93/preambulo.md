@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Além da Ribeira, município de Tomar, com uma área de 1237 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Além da Ribeira, município de Tomar, com a área de 719,9123 ha.
+
+> Alterado pelo/a [Portaria n.º 952/97](https://diariodarepublica.pt/dr/detalhe/portaria/952-1997-650307), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 952/97](https://diariodarepublica.pt/dr/detalhe/portaria/952-1997-650307), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 15 anos, ao Clube de Caçadores A Lura de Além da Ribeira (registo na Direcção-Geral das Florestas n.º 3.1028.91), com sede em Vale Venteiro, Além da Ribeira, Tomar, a zona de caça associativa da freguesia de Além da Ribeira (processo n.º 1283 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 3 de Março de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/03/067b00/14131413.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48944895.pdf)
