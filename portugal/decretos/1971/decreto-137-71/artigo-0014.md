@@ -31,3 +31,5 @@ INSTITUTO DE SOCORROS A NÁUFRAGOS
 6. O material de socorros sanitários será confiado ao médico da Casa dos Pescadores, ao da corporação de bombeiros, ao do partido municipal ou a qualquer outro que se preste a esse benemérito serviço.
 
 7. Os postos de praias de banhos são da responsabilidade dos concessionários, nos termos do disposto no Regulamento de Assistência aos Banhistas nas Praias.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

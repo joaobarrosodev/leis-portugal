@@ -21,3 +21,5 @@ h) Informar as propostas relativas a subsídios, pensões e recompensas relacion
 i) Estudar as causas dos sinistros marítimos e propor medidas para lhes restringir o número.
 
 2. O chefe do S. S. E. é um oficial superior da classe de marinha, que pode desempenhar as funções em acumulação com outras que exerça nos organismos do Ministério da Marinha.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

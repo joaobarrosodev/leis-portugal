@@ -19,3 +19,5 @@ g) Promover anualmente a informação necessária à prevenção de acidentes na
 2. A assistência nas praias regula-se por disposições próprias, nomeadamente o Regulamento de Assistência aos Banhistas nas Praias, promulgado pelo Decreto n.º 42305, de 5 de Junho de 1959, e alterado pelo Decreto n.º 49007, de 13 de Maio de 1969.
 
 3. O chefe do serviço de assistência nas praias é um oficial superior da classe de marinha, que pode desempenhar as funções em acumulação com outras que exerça nos organismos do Ministério da Marinha.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

@@ -12,4 +12,6 @@ b) Quando propostos por corporações de bombeiros ou outras associações ou so
 
 4 - À instrução referida no número anterior podem ser admitidos os indivíduos habilitados com o curso de nadadores-salvadores.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 521/80 - Diário da República n.º 256/1980, Série I de 1980-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/521-1980-457579), em vigor a partir de 1980-12-01

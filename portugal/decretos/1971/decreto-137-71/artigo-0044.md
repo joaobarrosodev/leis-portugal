@@ -47,3 +47,5 @@ b) Para os pais e mães: quando faleçam;
 c) Para os filhos, filhas, irmãos e irmãs: quando faleçam ou atinjam as idades estabelecidas no n.º 1.
 
 5. Os limites de idade referidos no n.º 1 não são de considerar quando os filhos, filhas, irmãos e irmãs se encontrem incapazes de angariar meios de subsistência pelo seu trabalho, devidamente comprovado por atestado médico visado pela autoridade marítima.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

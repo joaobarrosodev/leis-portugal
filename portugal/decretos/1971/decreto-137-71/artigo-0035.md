@@ -17,3 +17,5 @@ Medalha de cobre.
 6. Os indivíduos agraciados com pelo menos três medalhas de ouro usarão, em substituição de uma delas, uma insígnia de ouro, idêntica à da medalha e com o dobro do tamanho, suspensa de fita pendente do pescoço. A fita é idêntica à da medalha, mas com o dobro da largura.
 
 7. O direito ao uso da medalha e da insígnia referida no número anterior é concedido através do respectivo diploma de concessão, do modelo anexo a este Regulamento, assinado pelo director do Instituto.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

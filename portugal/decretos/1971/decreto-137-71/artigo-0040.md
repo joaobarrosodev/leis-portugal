@@ -15,3 +15,5 @@ Medalha de cobre.
 5. A medalha de cobre será concedida aos protectores doadores, aos subscritores com quinze anos consecutivos de pagamento de quotas mensais e aos indivíduos que tenham prestado ao Instituto serviços considerados como importantes.
 
 6. O direito ao uso da medalha é concedido através do respectivo diploma de concessão, do modelo anexo a este Regulamento, assinado pelo director do Instituto.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

@@ -13,3 +13,5 @@ b) Prestar contas da sua gerência ao Tribunal de Contas;
 c) Apreciar os processos de concessão dos subsídios, pensões e prémios pecuniários referidos no artigo 1.º do Decreto-Lei n.º 41279, com a redacção que lhe foi imposta pelo Decreto-Lei n.º 455/70, e fixar os respectivos quantitativos.
 
 4. O conselho administrativo dispõe de secretaria própria.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27

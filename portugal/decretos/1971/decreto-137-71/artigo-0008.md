@@ -19,3 +19,5 @@ g) Elaborar os programas de reparações e beneficiações periódicas de materi
 2. O serviço de material é chefiado por um oficial superior da classe dos engenheiros maquinistas navais dos quadros do activo ou reserva.
 
 3. Na dependência do chefe do serviço de material funcionam as oficinas do I. S. N., que incluem secções de construção naval, de reparações, de mecânica e de pintura.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 349/85 - Diário da República n.º 195/1985, Série I de 1985-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1985-181190), em vigor a partir de 1985-08-27
