@@ -1,7 +1,11 @@
-###### Artigo 24º
+###### Artigo 24.º
 
-Até 21 de Dezembro de 1992, ou o mais tardar 12 meses depois da data em que os Estados-membros deverão dar comprimento à Directiva 90/423/CEE, e a fim de permitir uma aplicação progressiva do regime de controlo previsto na presente directiva, os Estados-membros podem, em derrogação do no. 1 do artigo 5º;
+Até 31 de Dezembro de 1992 e a fim de permitir uma aplicação progressiva do regime de controlo previsto na presente directiva, os Estados-membros podem efectuar durante o transporte:
 
-- manter o controlo documental durante o transporte aos animais e produtos referidos nos anexos A e B, a fim de se assegurar da observância dos requisitos específicos previstos na regulamentação comunitária ou nacional,
+— um controlo documental dos animais e produtos a que se referem os anexos A e B ou importados de países terceiros,
 
-- efectuar um controlo documental durante o transporte dos animais e produtos importados provenientes de países terceiros de que sejam destinatários.
+— controlos veterinários, por sondagem e de natureza não discriminatória, dos animais e produtos a que se refere o anexo B.
+
+[▼M8](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992L0060:PT:NOT) —————
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0425:PT:NOT)

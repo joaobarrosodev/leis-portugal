@@ -1,23 +1,15 @@
-###### Artigo 7º
+###### Artigo 7.º
 
-1. Os Estados-membros assegurarão que, por ocasião dos controlos efectuados nos locais por onde podem ser introduzidos no território da Comunidade animais ou produtos referidos no artigo 1º provenientes de países terceiros, tais como portos, aeroportos e postos de fronteira com países terceiros, sejam tomadas as seguintes medidas:
+1. Os Estados-membros assegurarão que, aquando dos controlos dos animais ou produtos referidos no artigo 1.o provenientes de países terceiros, efectuados nos locais onde podem ser introduzidos nos territórios a que se refere o anexo I da Directiva 90/675/CEE, tais como portos, aeroportos e postos de inspecção fronteiriços com países terceiros, sejam tomadas as seguintes medidas:
 
-a) Deve proceder-se à verificação dos certificados ou outros documentos que acompanhem os animais ou produtos;
+a) Deverá proceder-se a uma verificação dos certificados ou documentos que acompanham os animais ou os produtos;
 
-b) Os animais ou produtos importados provenientes de países terceiros devem ser encaminhados, sob controlo aduaneiro, para os postos de inspecção, para aí serem efectuados os controlos veterinários.
+b) Os animais e produtos comunitários serão sujeitos às regras de controlo previstas no artigo 5.o;
 
-Os animais ou produtos referidos no anexo A só podem ser objecto de desalfandegamento se esses controlos permitirem garantir a sua conformidade com a regulamentação comunitária;
+c) Os produtos dos países terceiros serão sujeitos às regras previstas na Directiva 90/675/CEE;
 
-c) Os animais e produtos de origem comunitária ficarão sujeitos às regras de controlo previstas no artigo 5º
+d) Os animais de países terceiros serão sujeitos às regras previstas na Directiva 91/496/CEE.
 
-2. Os animais ou produtos referidos no anexo B ou aqueles que sejam objecto de importações com base em normas nacionais de polícia sanitária devem dar entrada directa no território da Comunidade num dos postos de inspecção do Estado-membro que pretender proceder à sua importação e ser aí inspeccionados em conformidade com o disposto no no. 1, alínea b).
+2. No entanto, a partir de [►M8](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992L0060:PT:NOT) 1 de Julho de 1992 ◄ e em derrogação ao n.o 1, todos os animais ou produtos transportados por meios de transporte que assegurem ligações regulares e directas entre dois pontos geográficos da Comunidade ficarão sujeitos às regras de controlo previstas no artigo 5.o
 
-Os Estados-membros que procederem a importações provenientes dos países terceiros com base nas regras nacionais de polícia sanitária deverão informar a Comissão e os outros
-
-Estados-membros - e, nomeadamente, os Estados-membros de trânsito - da existência de tais importações e das exigências a que elas estão sujeitas.
-
-Os Estados-membros destinatários proibirão a reexpedição, a partir do seu território, dos animais que aí não tenham estado durante os períodos previstos nas regulamentações comunitárias específicas ou dos produtos referidos no segundo parágrafo, excepto quando se destinarem, sem trânsito, a outro Estado-membro que utilize a mesma faculdade.
-
-Todavia, enquanto se aguarda regulamentação comunitária, os referidos animais ou produtos podem dar entrada no território de outro Estado-membro não referido no segundo parágrafo, após acordo prévio dado, em geral, por este outro Estado-membro, ou, eventualmente, por um Estado-membro de trânsito, sobre as modalidades de controlo. Informam a Comissão e os outros Estados-membros reunidos no Comité Veterinário Permanente sobre o recurso a essa derrogação e sobre as modalidades de controlo acordadas.
-
-3. No entanto, a partir de 1 de Janeiro de 1993, e em derrogação ao no. 1, todos os animais ou produtos transportados por meios de transporte que assegurem ligações regulares e directas entre dois pontos geográficos da Comunidade ficarão sujeitos às regras de controlo previstas no artigo 5º
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0425:PT:NOT)

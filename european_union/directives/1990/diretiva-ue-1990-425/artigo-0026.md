@@ -1,9 +1,13 @@
-###### Artigo 26º
+###### Artigo 26.º
 
 Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento:
 
-ii) Ao artigo 10º e ao artigo 9º da Directiva 89/662/CEE, dois meses após a data de notificação da presente directiva;
+i) Ao artigo 10.o e ao artigo 9.o da Directiva 89/662/CEE, dois meses após a data de notificação da presente directiva;
 
-ii) Às restantes disposições da presente directiva, numa data a fixar por ocasião da decisão a adoptar antes de 31 de Dezembro de 1990, data essa que não poderá ser posterior a 31 de Dezembro de 1991.
+[▼M6](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0496:PT:NOT)
 
-Todavia, a República Heléncia dispõe de um prazo suplementar de um ano para dar cumprimento a estas restantes disposições.
+as outras disposições da presente directiva, em 1 de Julho de 1992.
+
+[▼M6](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0496:PT:NOT) —————
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0425:PT:NOT)

@@ -1,7 +1,9 @@
-###### Artigo 22º
+###### Artigo 22.º
 
-1. Os Estados-membros apresentarão à Comissão, antes de 1 de Outubro de 1991, um programa que especifique as medidas nacionais que tencionam pôr em prática para realizar os objectivos previstos na presente directiva, especialmente no que se refere à frequência dos controlos.
+1. Os Estados-membros comunicarão à Comissão, segundo um modelo harmonizado, as informações essenciais relativas aos controlos efectuados ao abrigo da presente directiva.
 
-2. A Comissão examinará os programas enviados pelos Estados-membros de acordo com o no. 1.
+2. A Comissão examinará as informações referidas no n.o 1 no âmbito do Comité veterinário permanente. A Comissão pode, de acordo com o procedimento previsto no artigo 18.o, adoptar as medidas adequadas.
 
-3. Anualmente e pela primeira vez em 1992, a Comissão apresentará aos Estados-membros uma recomendação relativa a um programa de controlos para o ano seguinte, sobre a qual o Comité Veterinário Permanente terá previamente emitido parecer. Esta recomendação poderá ser sujeita a adaptações posteriores.
+3. As modalidades de aplicação do presente artigo, nomeadamente a periodicidade da comunicação das informações, o modelo a adoptar e a natureza dessas informações, serão estabelecidas de acordo com o procedimento previsto no artigo 18.o
+
+[▼M6](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0496:PT:NOT)

@@ -1,5 +1,9 @@
-###### Artigo 23º
+###### Artigo 23.º
 
-1. Até 1 de Janeiro de 1991, o Conselho, deliberando por maioria qualificada sob proposta da Comissão, decidirá das regras e princípios gerais a aplicar aos controlos das importações, provenientes de países terceiros, de animais e produtos abrangidos pela presente directiva. Serão também fixados antes dessa data os postos de controlo nas fronteiras externas e os requisitos a que esses postos deverão responder.
+Com base num relatório acompanhado de eventuais propostas sobre as quais deliberará por maioria qualificada, o Conselho reanalisará:
 
-2. Até 1 de Janeiro de 1993, o Conselho procederá a uma reanálise das disposições da presente directiva, em especial do artigo 10º e do no. 2, alínea a), do artigo 5º, com base num relatório da Comissão sobre a experiência adquirida, acompanhado de eventuais propostas, sobre as quais se pronunciará por maioria qualificada.
+— as disposições do artigo 10.o e do n.o 2, alínea a), do artigo 5.o, antes de 1 de Janeiro de 1993,
+
+— as outras disposições, antes de 1 de Janeiro de 1996.
+
+[▼M8](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31992L0060:PT:NOT)
