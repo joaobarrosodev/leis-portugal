@@ -14,8 +14,8 @@ a) Formação e orientação científica ou tecnológica de investigadores, doce
 
 b) Orientação de dissertações de mestrado ou de doutoramento.
 
-6 - O dirigente máximo da instituição procede à nomeação definitiva na sequência de deliberação favorável tomada por maioria simples dos investigadores e professores da instituição com provimento definitivo em categoria igual ou superior à dos interessados.
+6 - No prazo máximo de cinco dias úteis após deliberação favorável tomada por maioria simples dos investigadores da instituição, com provimento definitivo em categoria igual ou superior à dos interessados, o dirigente máximo da instituição procede à nomeação definitiva.
 
 7 - Do despacho que negue a nomeação definitiva cabe recurso contencioso, a interpor nos termos gerais.
 
-> Nota: [Artigo 3.º, Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977) O presente artigo mantém-se em vigor, com as necessárias adaptações, até à integral conclusão dos procedimentos e dos contratos vigentes na data de 2025-05-28.
+> Alterado pelo/a Artigo único do/a [Lei n.º 157/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/157-1999-570560), em vigor a partir de 1999-09-19

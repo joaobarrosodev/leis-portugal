@@ -188,4 +188,6 @@
 
 [Artigo 71.º — Entrada em vigor](artigo-0071.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo N.º 1](anexo-n-o-1/anexo.md)

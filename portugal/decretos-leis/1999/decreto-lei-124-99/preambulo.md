@@ -34,4 +34,6 @@ Assim:
 
 No uso da autorização legislativa concedida pelo artigo 9.º da Lei n.º 127-B/97, de 20 de Dezembro, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
-> Nota: [Artigo 3.º, Lei n.º 55/2025 - Diário da República n.º 81/2025, Série I de 2025-04-28](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977) Mantêm-se em vigor, até à sua integral conclusão, os procedimentos concursais abertos ao abrigo do presente diploma.
+> Alterado pelo/a [Lei n.º 157/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/157-1999-570560), em vigor a partir de 1999-09-19
+
+> Alterado pelo/a [Decreto-Lei n.º 373/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1999-569881), em vigor a partir de 1999-09-23
