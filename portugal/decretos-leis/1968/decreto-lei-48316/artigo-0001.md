@@ -24,7 +24,7 @@ Art. 16.º As transmissões de que tratam os n.os 3.º, 8.º e 9.º, 12.º, alí
 
 5.º Que a adquirente não efectuou a arborização de todo o terreno adquirido para esse fim, dentro do prazo de quatro anos contados da data da aquisição e, em qualquer caso, desde que tenha dado aos terrenos ou parte deles outra aplicação dentro do prazo de dez anos contados daquela data ou, no caso de arrendamento, dentro do prazo de duração do respectivo contrato;
 
-6.º Que todos os bens não tiveram o destino que condicionou a isenção, dentro do prazo de quatro anos contados da aquisição, salva prorrogação requerida mais de seis meses antes do termo desse prazo e a conceder pela forma prevista no artigo 15.º-A;
+6.º Que todos os bens não tiveram o destino que condicionou a isenção, dentro do prazo de quatro anos contados da aquisição, salvo prorrogação requerida até seis meses antes do termo desse prazo e a conceder pela forma prevista no artigo 15.º-A;
 
 7.º Que as casas foram alienadas por título oneroso dentro dos dez anos seguintes à sua transmissão.
 
@@ -49,3 +49,5 @@ Da mesma forma se procederá tratando-se de terrenos em que se explorem pedreira
 § 5.º ...
 
 ...
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 127/1968, Série I de 1968-05-28](https://diariodarepublica.pt/dr/detalhe/rectificacao/1968-271225), em vigor a partir de 1968-05-28
