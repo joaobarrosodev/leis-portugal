@@ -1,0 +1,7 @@
+###### Artigo 68.º — Elaboração das contas anuais e consolidadas
+
+1. A SCE fica sujeita, no que diz respeito à elaboração das contas anuais e, se for caso disso, das contas consolidadas, incluindo o relatório de gestão que as acompanha, à sua fiscalização e à sua publicidade, às disposições da legislação do Estado-Membro da sua sede, adoptadas em execução das Directivas 78/660/CEE e 83/349/CEE. Todavia, os Estados-Membros podem prever alterações às disposições nacionais de aplicação destas directivas para ter em conta as especificidades das cooperativas.
+
+2. Quando uma SCE não estiver sujeita, pela legislação do Estado-Membro em que a SCE tem a sua sede, a uma obrigação de publicidade análoga à prevista no artigo 3.o da Directiva 68/151/CEE, a SCE deve, pelo menos, manter os documentos relativos às contas anuais à disposição do público na sua sede. Deve ser possível obter uma cópia desses documentos mediante pedido. O preço exigido por essa cópia não pode exceder o seu custo administrativo.
+
+3. A SCE deve elaborar as suas contas anuais e, se for caso disso, as suas contas consolidadas, na moeda nacional. Uma SCE cuja sede esteja situada fora da zona euro pode também exprimir as suas contas anuais e, se for caso disso, as suas contas consolidadas, em euros. Neste caso, do anexo às contas devem constar as bases de conversão utilizadas para exprimir em euros os elementos contidos nas contas que estejam ou tenham estado originalmente expressos noutra moeda.
