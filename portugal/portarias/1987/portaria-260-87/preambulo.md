@@ -8,7 +8,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Agricultura, Pescas e
 
 Indirectamente, a melhoria de dotações permitirá a utilização de tecnologias adequadas na produção agrícola com recurso acrescido dos factores de produção (sementes seleccionadas, adubos, máquinas agrícolas, etc.).
 
-2.º O programa tem a duração de dez anos e dispõe de orçamento aprovado para uma primeira fase de três anos.
+2.º O Programa cobre todo o território continental e tem uma duração de dez anos, dispondo de orçamento aprovado até 1991.
+
+> Alterado pelo/a [Portaria n.º 180/89](https://diariodarepublica.pt/dr/detalhe/portaria/180-1989-612821), publicado em 1989-03-04.
 
 3.º Os principais trabalhos a realizar são:
 
@@ -26,6 +28,12 @@ Limpeza e ou correcção de pequenas linhas de água;
 
 Trabalhos de drenagem;
 
+Construção e reparação de pequenas barragens;
+
+Instalação de contadores.
+
+> Aditado pelo/a [Portaria n.º 180/89](https://diariodarepublica.pt/dr/detalhe/portaria/180-1989-612821), publicado em 1989-03-04.
+
 2) No domínio da extensão rural:
 
 Divulgação de novas técnicas culturais;
@@ -34,11 +42,15 @@ Introdução de novas culturas.
 
 4.º Os beneficiários serão os agricultores dos regadios tradicionais, que se organizarão constituindo juntas de agricultores ou cooperativas de rega.
 
-5.º Os projectos de investimento para beneficiação dos regadios tradicionais são suportados em 75% pelas Comunidades Europeias e em 25% pelo Estado Português nas zonas desfavorecidas delimitadas ao abrigo da Directiva n.º [75/268/CEE](http://data.europa.eu/eli/dir/1975/268/oj?locale=pt). Nas restantes zonas são suportados em 60% pelas Comunidades Europeias e em 20% pelo Estado Português.
+5.º Os projectos de investimento para beneficiação dos regadios tradicionais são subsidiados em 90% do seu custo.
+
+> Alterado pelo/a [Portaria n.º 180/89](https://diariodarepublica.pt/dr/detalhe/portaria/180-1989-612821), publicado em 1989-03-04.
 
 6.º Sempre que haja lugar à comparticipação dos agricultores, nos termos referidos no número anterior, a disponibilidade dessa comparticipação deverá ser assegurada previamente à execução dos projectos.
 
-7.º A implementação deste programa será levada a cabo, na primeira fase, nas áreas das Direcções Regionais de Agricultura de Entre Douro e Minho, Trás-os-Montes, Beira Litoral, Beira Interior e Ribatejo e Oeste.
+7.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 180/89](https://diariodarepublica.pt/dr/detalhe/portaria/180-1989-612821), publicado em 1989-03-04.
 
 8.º A sua execução é da responsabilidade das direcções regionais de agricultura (DRA). A Direcção-Geral de Hidráulica e Engenharia Agrícola (DGHEA) será a entidade coordenadora, podendo prestar apoio técnico na sua execução, quando solicitada pelas DRA.
 
