@@ -3658,7 +3658,11 @@
 
 ## Título IV — Da enfiteuse
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1491.º — (Noção)](anexo/artigo-1491.md)
 
@@ -3674,13 +3678,19 @@
 
 ### Capítulo II — Constituição da enfiteuse
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
+
 [Artigo 1497.º — (Princípio geral)](anexo/artigo-1497.md)
 
 [Artigo 1498.º — (Constituição por usucapião)](anexo/artigo-1498.md)
 
 ### Capítulo III — Direitos e encargos do senhorio e do enfiteuta
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1499.º — (Direitos do senhorio)](anexo/artigo-1499.md)
 
@@ -3689,6 +3699,8 @@
 [Artigo 1501.º — (Direitos do enfiteuta)](anexo/artigo-1501.md)
 
 #### Secção II — Pagamento do foro
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1502.º — (Fixação do foro)](anexo/artigo-1502.md)
 
@@ -3701,6 +3713,8 @@
 [Artigo 1506.º — (Solidariedade dos senhorios e dos enfiteutas)](anexo/artigo-1506.md)
 
 #### Secção III — Outros direitos e encargos
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1507.º — (Direito de preferência)](anexo/artigo-1507.md)
 
@@ -3716,6 +3730,8 @@
 
 ### Capítulo IV — Extinção da enfiteuse
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
+
 [Artigo 1513.º — (Casos de extinção)](anexo/artigo-1513.md)
 
 [Artigo 1514.º — (Expropriação por utilidade pública)](anexo/artigo-1514.md)
@@ -3723,6 +3739,8 @@
 [Artigo 1515.º — (Extinção pela falta de pagamento do foro)](anexo/artigo-1515.md)
 
 ### Capítulo V — Disposições transitórias
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1516.º — (Actualização dos foros em dinheiro)](anexo/artigo-1516.md)
 
@@ -4090,7 +4108,7 @@
 
 [Artigo 1655.º — (Remessa do duplicado ou certidão do assento)](anexo/artigo-1655.md)
 
-[Artigo 1656.º — (Dispensa de remessa do duplicado)](anexo/artigo-1656.md)
+[Artigo 1656.º — (Dispensa da remessa de duplicado)](anexo/artigo-1656.md)
 
 [Artigo 1657.º — (Recusa da transcrição)](anexo/artigo-1657.md)
 
@@ -4414,7 +4432,7 @@
 
 #### Secção II — Divórcio
 
-[Artigo 1792.º — (Carácter litigioso)](anexo/artigo-1792.md)
+[Artigo 1792.º — (Divórcio litigioso e por mútuo consentimento)](anexo/artigo-1792.md)
 
 [Artigo 1793.º — (Conversão da separação em divórcio)](anexo/artigo-1793.md)
 

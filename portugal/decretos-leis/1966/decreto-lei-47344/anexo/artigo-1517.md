@@ -5,3 +5,5 @@
 2. O valor do laudémio para efeitos do número anterior é calculado deduzindo-se do valor do prédio a importância correspondente a vinte prestações anuais e dividindo-se o resto pela taxa mais um.
 
 3. A taxa é de quarentena, quando por outro modo se não ache determinada no respectivo título.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16

@@ -6,4 +6,10 @@
 
 3. Sendo declarado nulo o casamento católico, o prazo conta-se a partir do registo da sentença proferida pelos tribunais eclesiásticos; no caso de divórcio ou anulação do casamento civil, o prazo conta-se a partir do trânsito em julgado da respectiva sentença.
 
-4. Cessa o impedimento do prazo internupcial, se o casamento se tiver dissolvido por conversão da separação judicial de pessoas e bens em divórcio, salvo se não tiverem decorrido desde a separação os prazos referidos nos números anteriores.
+4. Cessa o impedimento do prazo internupcial se o casamento se tiver dissolvido por conversão da separação judicial de pessoas e bens em divórcio, salvo se não tiverem decorrido desde a separação os prazos referidos nos números anteriores, e ainda quando o divórcio houver sido decretado com fundamento nos factos previstos nas alíneas f) e h) do artigo 1778.º
+
+> Rectificado pelo/a [Rectificação - Diário do Governo n.º 236/1975, Série I de 1975-10-11](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-311824)
+
+> Rectificado pelo/a [Rectificação - Diário do Governo n.º 141/1975, Série I de 1975-06-21](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-337053)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 261/75 - Diário do Governo n.º 122/1975, Série I de 1975-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1975-335965)
