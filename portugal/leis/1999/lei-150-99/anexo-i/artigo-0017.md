@@ -4,6 +4,8 @@
 
 2 - Nos documentos, títulos e livros sujeitos a imposto são mencionados o valor do imposto e a data da liquidação.
 
-3 - Sempre que o imposto deva ser liquidado pelos serviços da administração fiscal, o contribuinte será notificado para efectuar o seu pagamento no prazo de 30 dias, no serviço local da área a que pertença o serviço liquidador.
+3 - Sempre que o imposto deva ser liquidado pelos serviços da administração fiscal e o quantitativo da liquidação não seja inferior a 2000$00, o contribuinte será notificado para efectuar o seu pagamento no prazo de 30 dias, no serviço local da área a que pertença o serviço liquidador.
 
 4 - Tratando-se de imposto devido por operações de crédito ou garantias prestadas por um conjunto de instituições de crédito ou de sociedades financeiras, a liquidação do imposto pode ser efectuada globalmente por qualquer daquelas entidades, sem prejuízo da responsabilidade, nos termos gerais, de cada uma delas em caso de incumprimento.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01

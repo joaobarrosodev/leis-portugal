@@ -32,6 +32,8 @@ m) Nas procurações e subestabelecimentos, ao procurado e ao subestabelecido;
 
 n) No reporte, ao primeiro alienante;
 
-o) Nos seguros, ao segurado e ao mediador;
+o) Nos seguros, ao tomador, e, na actividade de mediação, ao mediador;
 
-p) Em quaisquer outros actos e operações, ao requerente, ao requisitante, ao beneficiário ou ao destinatário dos mesmos.
+p) Em quaisquer outros actos, contratos e operações, ao requerente, ao requisitante, ao primeiro signatário, ao beneficiário ou ao destinatário dos mesmos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01

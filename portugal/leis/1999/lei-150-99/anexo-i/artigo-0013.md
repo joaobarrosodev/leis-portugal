@@ -4,7 +4,7 @@ Para efeitos das obrigações previstas no presente capítulo, a obrigação tri
 
 a) Nos actos e contratos, no momento da assinatura pelos outorgantes;
 
-b) Nas apólices de seguros, no momento do vencimento do respectivo prémio;
+b) Nas apólices de seguros, no momento da cobrança dos prémios;
 
 c) Nos cheques editados por instituições de crédito domiciliadas em território nacional, no momento da recepção de cada impressão;
 
@@ -27,3 +27,5 @@ l) Sem prejuízo do disposto na alínea seguinte, nos restantes casos, na data d
 m) Nos empréstimos efectuados pelos sócios às sociedades em que seja estipulado prazo não inferior a um ano e sejam reembolsados antes desse prazo, no momento do reembolso;
 
 n) Em caso de actos, contratos, documentos, títulos, livros, papéis e outros factos previstos na Tabela anexa ao presente Código em que não intervenham a qualquer título pessoas colectivas ou pessoas singulares no exercício de actividade de comércio, indústria ou prestação de serviços, quando forem apresentados perante qualquer entidade pública.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01

@@ -32,6 +32,8 @@ o) O crédito concedido por meio de «conta poupança-ordenado», na parte em qu
 
 p) Os actos, contratos e operações em que as instituições comunitárias ou o Banco Europeu de Investimentos sejam intervenientes ou destinatárias;
 
-q) Os jogos organizados por institutos de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem exclusiva ou predominantemente fins de caridade, assistência ou beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades.
+q) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem única e exclusiva ou predominantemente fins de caridade, assistência ou beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades.
 
-2 - O disposto nas alíneas f) e g) não se aplica quando qualquer dos intervenientes não tenha sede ou direcção efectiva no território nacional.
+2 - O disposto nas alíneas g) e h) não se aplica quando qualquer dos intervenientes não tenha sede ou direcção efectiva no território nacional.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01

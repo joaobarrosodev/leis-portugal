@@ -20,11 +20,11 @@
 
 10 - Garantias das obrigações, qualquer que seja a sua natureza ou forma, designadamente o aval, a caução, a garantia bancária autónoma, a fiança, a hipoteca, o penhor e o seguro-caução, salvo quando materialmente acessórias de contratos especialmente tributados na presente Tabela e sejam constituídas simultaneamente com a obrigação garantida, ainda que em instrumento ou título diferente - sobre o respectivo valor, em função do prazo, considerando-se sempre como nova operação a segunda prorrogação ou a prorrogação não automática efectuada após o 30.º dia anterior ao termo do prazo de contrato:
 
-10.1 - Garantias de prazo até um ano - por cada mês ou fracção ... 0,04%
+10.1 - Garantias de prazo inferior a um ano - por cada mês ou fracção ... 0,04%
 
-10.2 - Garantias de prazo superior a um ano ... 0,5%
+10.2 - Garantias de prazo igual ou superior a um ano ... 0,5%
 
-10.3 - Garantias de prazo superior a cinco anos ... 0,6%
+10.3 - Garantias de prazo igual ou superior a cinco anos ... 0,6%
 
 11 - Jogo:
 
@@ -132,17 +132,17 @@
 
 17.1 - Pela utilização de crédito, sob a forma de fundos, mercadorias e outros valores, em virtude da concessão de crédito a qualquer título, incluindo a cessão de créditos, o factoring e as operações de tesouraria quando envolvam qualquer tipo de financiamento ao cessionário, aderente, ou devedor, considerando-se, sempre, como nova concessão de crédito a segunda prorrogação do prazo do contrato ou a prorrogação não automática do seu prazo efectuada após o 30.º dia anterior ao termo do seu prazo - sobre o respectivo valor, em função do prazo:
 
-17.1.1 - Crédito de prazo até um ano - por cada mês ou fracção ... 0,04%
+17.1.1 - Crédito de prazo inferior a um ano - por cada mês ou fracção ... 0,04%
 
 17.1.2 - Crédito de prazo igual ou superior a um ano ... 0,5%
 
 1.7.1.3 - Crédito de prazo igual ou superior a cinco anos ... 0,6%
 
-17.1.4 - Crédito utilizado sob a forma de conta corrente, descoberto bancário ou qualquer outra forma em que o prazo de utilização não seja determinado ou determinável, sobre a média mensal da dívida obtida através da soma dos saldos apurados diariamente, durante o mês, divididos pelos dias em que se verificam ... 0,4%
+17.1.4 - Crédito utilizado sob a forma de conta corrente, descoberto bancário ou qualquer outra forma em que o prazo de utilização não seja determinado ou determinável, sobre a média mensal obtida através da soma dos saldos em dívida apurados diariamente, durante o mês, divididos por 30 ... 0,04%
 
 17.2 - Operações realizadas por ou com intermediação de instituições de crédito, sociedades financeiras ou outras entidades a elas legalmente equiparadas e quaisquer outras instituições financeiras, sobre o valor cobrado:
 
-17.2.1 - Juros por, designadamente, desconto de letras e bilhetes do Tesouro, por empréstimos, por contas de crédito e por créditos em liquidação, com excepção dos que comprovadamente sejam resultantes das operações mencionadas nas alíneas h) e i) do artigo 6.º do Código do Imposto do Selo ... 4%
+17.2.1 - Juros por, designadamente, desconto de letras e bilhetes do Tesouro, por empréstimos, por contas de crédito e por créditos em liquidação ... 4%.
 
 17.2.2 - Prémios e juros por letras tomadas, de letras a receber por conta alheia, de saques emitidos sobre praças nacionais ou de quaisquer transferências ... 4%
 
@@ -191,3 +191,5 @@
 24 - Títulos de dívida pública emitidos por governos estrangeiros, com exclusão dos títulos de dívida pública emitidos por Estados membros da União Europeia, quando existentes ou postos à venda no território nacional - sobre o valor nominal ... 0,9%
 
 25 - Vales de correio e telegráficos, com excepção dos chamados «de serviço» - por cada um ... 10$00
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01

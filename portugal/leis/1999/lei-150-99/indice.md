@@ -6,13 +6,15 @@
 
 [Artigo 2.º — Abolição das estampilhas fiscais](artigo-0002.md)
 
-[Artigo 3.º — Regime transitório](artigo-0003.md)
+[Artigo 3.º — Imposto do selo](artigo-0003.md)
 
 [Artigo 4.º — Serviços locais](artigo-0004.md)
 
 [Artigo 5.º — Prazo de prescrição](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo I — CÓDIGO DO IMPOSTO DO SELO
 
@@ -34,9 +36,9 @@
 
 [Artigo 7.º — Menção da isenção](anexo-i/artigo-0007.md)
 
-[Artigo 8.º — Valor tributável](anexo-i/artigo-0008.md)
-
 ### Capítulo III — Valor tributável
+
+[Artigo 8.º — Valor tributável](anexo-i/artigo-0008.md)
 
 [Artigo 9.º — Valor representado em moeda estrangeira](anexo-i/artigo-0009.md)
 
@@ -60,7 +62,9 @@
 
 [Artigo 17.º — Prazo e local do pagamento](anexo-i/artigo-0017.md)
 
-### Capítulo V — Obrigações acessórias e fiscalização
+### Capítulo VI — Obrigações acessórias e fiscalização
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
 #### Secção I — Obrigações declarativas e contabilísticas
 
@@ -88,13 +92,17 @@
 
 [Artigo 28.º — Processo individual](anexo-i/artigo-0028.md)
 
-### Capítulo VI — Disposições diversas
+### Capítulo VII — Disposições diversas
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
 [Artigo 29.º — Cheques](anexo-i/artigo-0029.md)
 
 [Artigo 30.º — Letras e livranças](anexo-i/artigo-0030.md)
 
-### Capítulo VII — Garantias dos contribuintes
+### Capítulo VIII — Garantias dos contribuintes
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
 [Artigo 31.º — Garantias dos contribuintes](anexo-i/artigo-0032.md)
 
@@ -104,7 +112,9 @@
 
 [Artigo 34.º — Compensação do imposto](anexo-i/artigo-0035.md)
 
-### Capítulo VII — Disposições diversas
+### Capítulo IX — Disposições diversas
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
 [Artigo 35.º — Assinatura de documentos](anexo-i/artigo-0036.md)
 
