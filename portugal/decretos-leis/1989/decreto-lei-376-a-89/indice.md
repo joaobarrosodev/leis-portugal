@@ -10,9 +10,13 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Regime Jurídico das Infracções Fiscais Aduaneiras
 
 ## Parte I — Princípios gerais
+
+### Capítulo I — Disposições gerais comuns
 
 [Artigo 1.º — Âmbito de aplicação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0001.md)
 
@@ -36,15 +40,27 @@
 
 [Artigo 11.º — Pagamento em prestações](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0011.md)
 
+### Capítulo II — Disposições aplicáveis aos crimes fiscais aduaneiros
+
 [Artigo 12.º — Montante das penas de multa](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0012.md)
 
 [Artigo 13.º — Demissão](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0013.md)
 
 [Artigo 14.º — Interdição do exercício de certas actividades](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0014.md)
 
+[Artigo 14.º-A — Privação temporária do direito de participar em feiras, mercados, leilões ou arrematações de mercadorias](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0014-a.md)
+
+[Artigo 14.º-B — Privação do direito a receber subsídios ou subvenções](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0014-b.md)
+
+[Artigo 14.º-C — Suspensão de benefícios fiscais ou inibição de os obter](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0014-c.md)
+
 [Artigo 15.º — Medidas de segurança](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0015.md)
 
 [Artigo 16.º — Cassação de licenças ou concessões e suspensão de autorizações](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0016.md)
+
+[Artigo 16.º-A — Encerramento de estabelecimentos ou de depósitos](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0016-a.md)
+
+### Capítulo III — Disposições aplicáveis às contra-ordenações fiscais aduaneiras
 
 [Artigo 17.º — Determinação da medida das coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0017.md)
 
@@ -55,6 +71,8 @@
 [Artigo 20.º — Da prescrição do procedimento e das coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0020.md)
 
 ## Parte II — Das infracções fiscais aduaneiras em especial
+
+### Capítulo I — Dos crimes fiscais aduaneiros
 
 [Artigo 21.º — Contrabando de importação e de exportação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0021.md)
 
@@ -83,6 +101,8 @@
 [Artigo 33.º — Auxílio material](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0033.md)
 
 [Artigo 34.º — Associações criminosas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0034.md)
+
+### Capítulo II — Das contra-ordenações fiscais aduaneiras
 
 [Artigo 35.º — Descaminho](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0035.md)
 
@@ -116,6 +136,8 @@
 
 ## Parte IV — Do processo
 
+### Capítulo I — Das provas e da notícia da infracção
+
 [Artigo 49.º — Fiscalização e acções preventivas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0049.md)
 
 [Artigo 50.º — Da notícia da infracção](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0050.md)
@@ -128,6 +150,8 @@
 
 [Artigo 54.º — Outras formas de depósito](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0054.md)
 
+### Capítulo II — Dos actos no processo criminal
+
 [Artigo 55.º — Delegação e requisição de actos processuais](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0055.md)
 
 [Artigo 56.º — Efectivação da responsabilidade civil](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0056.md)
@@ -136,9 +160,13 @@
 
 [Artigo 58.º — Requisitos do despacho de pronúncia e da sentença](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0058.md)
 
+### Capítulo III — Dos actos e competências no processo contra-ordenacional
+
 [Artigo 59.º — Dispensa de instrução e de inquérito em processo de contra-ordenação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0059.md)
 
 [Artigo 60.º — Entidades competentes para aplicar coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0060.md)
+
+### Capítulo IV — Da divisão da multa e da coima
 
 [Artigo 61.º — Distribuição da multa e da coima](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0061.md)
 
@@ -147,6 +175,8 @@
 [Artigo 63.º — Redução](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0063.md)
 
 [Artigo 64.º — Limite da participação nas coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0064.md)
+
+### Capítulo V — Do pagamento voluntário, das custas e da execução
 
 [Artigo 65.º — Pagamento voluntário](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0065.md)
 
