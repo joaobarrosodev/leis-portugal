@@ -42,17 +42,17 @@ c) Em instalações próprias de associações de cidadãos portugueses e seus d
 
 3 - Da escrituração escolar
 
-3.1 - Em todos os cursos cujo funcionamento não esteja integrado no horário escolar normal das escolas oficiais ou oficializadas dos diferentes países é obrigatória a existência e preenchimento dos seguintes livros de escrituração escolar:
+3.1 - Em todos os cursos de ensino básico português no estrangeiro é obrigatório a existência e preenchimento dos seguintes livros de escrituração escolar:
 
 a) Livro A - de matrícula, frequência e seus resultados;
 
-b) Livro B - diário de frequência;
+b) Livro B - diário da frequência;
 
-c) Livro C - registo das visitas respeitantes aos serviços de orientação pedagógica e inspecção;
+c) Livro E - registo de correspondência expedida;
 
-d) Livro E - da correspondência expedida;
+d) Arquivo de correspondência recebida;
 
-e) Arquivo de toda a correspondência recebida.
+> Alterado pelo/a [Portaria n.º 600/79](https://diariodarepublica.pt/dr/detalhe/portaria/600-1979-367628), publicado em 1979-11-20.
 
 3.2 - Os livros referidos no número anterior serão elaborados pelo Ministério da Educação e Investigação Científica, ouvidos os coordenadores, nos países em que existam, tendo as características específicas e apropriadas aos condicionalismos do ensino nos diferentes países.
 
@@ -78,7 +78,9 @@ e) Arquivo de toda a correspondência recebida.
 
 6.2 - A assembleia eleitoral, para cumprimento do disposto no número anterior, será convocada pela autoridade consular ou pelo seu substituto legal.
 
-6.3 - As convocatórias mencionarão as normas práticas do processo eleitoral, locais de afixação dos nomes dos candidatos, local, data e hora do início da assembleia eleitoral, devendo ser enviadas, pelo correio, a todos os docentes da área consular, com antecedência de quinze dias em relação àquela data.
+6.3 - As convocatórias mencionarão as normas práticas do processo eleitoral, locais de afixação dos nomes dos candidatos, local, data e hora do início da assembleia eleitoral, devendo ser enviadas, pelo correio, a todos os docentes da área consular, com antecedência de trinta dias em relação àquela data.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-448940), publicado em 1978-01-27.
 
 6.4 - As candidaturas deverão ser subscritas pelos candidatos e por um número mínimo de 15% dos docentes em exercício na área consular.
 
@@ -154,9 +156,9 @@ f) Responsabilizar-se pela divulgação e afixação de legislação e regulamen
 
 g) Coordenar a elaboração de estatísticas referentes a matrículas, frequência, aproveitamento escolar dos alunos, faltas de assiduidade do pessoal docente ou de outras que se venham a achar pertinentes;
 
-h) Coordenar a intervenção periódica do material didáctico atribuído aos diferentes cursos da sua área e sempre que ocorra substituição do respectivo docente;
+h) Coordenar a distribuição periódica do material didáctico atribuído aos diferentes cursos da sua área e sempre que ocorra substituição do respectivo docente;
 
-i) Interferir directamente junto dos docentes, sempre que necessário, no sentido de impedir que sejam ultrapassados os prazos fixados pelos serviços de coordenação, onde existam, ou pela autoridade consular na devolução do material didáctico ou de apoio cultural requisitado àquelas entidades;
+i) Intervir directamente junto dos docentes, sempre que necessário, no sentido de impedir que sejam ultrapassados os prazos fixados pelos serviços de coordenação, onde existam, ou pela autoridade consular na devolução do material didáctico ou de apoio cultural requisitado àquelas entidades;
 
 j) Supervisar e coordenar a distribuição do material referido no n.º 3 desta portaria, bem como da documentação destinada ao funcionamento dos cursos, responsabilizando-se pela execução das acções tidas por necessárias para a tornar eficaz.
 
