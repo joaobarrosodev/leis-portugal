@@ -1,11 +1,5 @@
 ###### Artigo 12.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima:
+Constitui contra-ordenação grave a violação dos artigos 6.º, 9.º e 10.º
 
-a) De 30000$00 a 50000$00, por cada trabalhador abrangido, sem prejuízo do limite máximo fixado na lei geral, a violação da obrigação de fornecer equipamento adequado;
-
-b) De 50000$00 a 200000$00, a violação dos deveres de informação e de consulta previstos nos artigos 9.º e 10.º;
-
-c) De 100000$00 a 500000$00, a violação do dever de formação previsto na alínea d) do artigo 6.º
-
-2 - Metade do produto das coimas reverte para o Fundo de Garantia e Actualização de Pensões, destinando-se a outra metade à entidade que as aplica, em conformidade com o disposto no artigo 4.º do Decreto-Lei n.º 491/85, de 26 de Novembro, na redacção dada pelo Decreto-Lei n.º 255/89, de 10 de Agosto.
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 113/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), em vigor a partir de 1999-12-01

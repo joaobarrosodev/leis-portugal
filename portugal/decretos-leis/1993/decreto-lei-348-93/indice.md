@@ -25,3 +25,5 @@
 [Artigo 11.º — Fiscalização](artigo-0011.md)
 
 [Artigo 12.º — Contra-ordenações](artigo-0012.md)
+
+[Assinatura](assinatura.md)
