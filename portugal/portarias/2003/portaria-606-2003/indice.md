@@ -130,6 +130,8 @@
 
 [Artigo 57.º — Permuta](artigo-0057.md)
 
+[Artigo 57.º-A — Recolocação institucional](artigo-0057-a.md)
+
 [Artigo 58.º — Matrículas e inscrições múltiplas](artigo-0058.md)
 
 ### CAPÍTULO VIII — Disposições comuns
