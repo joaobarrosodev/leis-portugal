@@ -5,3 +5,5 @@ As Directivas n.os <a href="eurlex.asp?ano=1995&id=395L0002" title="Link para Di
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 274/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2000-621962), em vigor a partir de 2000-11-14

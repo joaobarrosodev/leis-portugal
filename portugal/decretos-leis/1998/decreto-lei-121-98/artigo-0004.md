@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Aditivos alimentares utilizados nos géneros alimentícios
 
-1 - Apenas podem ser utilizadas nos géneros alimentícios, para os fins referidos no artigo 2.º, as substâncias constantes dos anexos I, III, IV e V ao presente diploma, do qual constituem parte integrante.
+1 - Apenas as substâncias enumeradas nos anexos I, III, IV e V podem ser utilizadas nos géneros alimentícios para os fins mencionados nos n.os 1 e 2 do artigo 2.º
 
-2 - Os aditivos alimentares constantes do anexo I são autorizados nos géneros alimentícios para os fins referidos no artigo 2.º, salvo nos géneros alimentícios previstos no anexo II ao presente diploma, do qual constitui parte integrante, de acordo com o princípio quantum satis.
+2 - Os aditivos alimentares constantes do anexo I são autorizados nos géneros alimentícios para os fins mencionados nos n.os 1 e 2 do artigo 2.º, salvo nos géneros alimentícios previstos no anexo II, de acordo com o princípio quantum satis.
 
 3 - Excepto nos casos especificamente previstos, o disposto no número anterior não se aplica aos seguintes géneros alimentícios:
 
@@ -14,7 +14,7 @@ c) Óleos e gorduras de origem animal ou vegetal não emulsionados;
 
 d) Manteiga;
 
-e) Leite pasteurizado e esterilizado, incluindo a esterilização UHT, e às natas, sejam magras, gordas ou meio gordas;
+e) Leite inteiro, desnatado ou parcialmente desnatado, pasteurizado e esterilizado, incluindo o leite UHT e natas inteiras pasteurizadas;
 
 f) Produtos lácteos não aromatizados, fermentados com fermentos vivos;
 
@@ -26,7 +26,7 @@ i) Chá em folhas não aromatizado;
 
 j) Açúcares;
 
-l) Massas alimentícias secas;
+l) Massas alimentícias secas, com excepção das massas alimentícias isentas de glúten e ou destinadas a dietas hipoproteicas, nos termos do Decreto-Lei n.º 227/99, de 22 de Junho;
 
 m) Leitelho natural não aromatizado (com excepção do leitelho esterilizado);
 
@@ -35,5 +35,7 @@ n) Alimentos para lactentes e crianças de tenra idade, incluindo os alimentos p
 o) Géneros alimentícios enumerados no anexo II, que apenas podem conter os aditivos indicados nesse anexo e nos anexos III e IV e nas condições neles especificadas.
 
 4 - Os aditivos enumerados nos anexos III e IV apenas podem ser utilizados nos géneros alimentícios indicados nesses anexos e nas condições aí especificadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 274/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2000-621962), em vigor a partir de 2000-11-14
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 363/98 - Diário da República n.º 268/1998, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-1998-230699), em vigor a partir de 1998-11-24
