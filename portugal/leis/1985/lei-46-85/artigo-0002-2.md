@@ -1,9 +1,0 @@
-###### Artigo 2.º
-
-1 - ...
-
-a) Ter o inquilino 65 ou mais anos de idade ou independentemente desta, estar na situação de reforma antecipada por motivo de doença ou invalidez absoluta, ou, não beneficiando de pensão de reforma, se encontrar incapacitado para o trabalho por invalidez;
-
-b) ...
-
-2 - ...

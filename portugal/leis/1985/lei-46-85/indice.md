@@ -98,21 +98,9 @@
 
 [Artigo 40.º — (Alteração de preceitos do Código Civil)](artigo-0040.md)
 
-[Artigo 1051.º](artigo-1051.md)
-
-[Artigo 1083.º](artigo-1083.md)
-
-[Artigo 1106.º — (Obras no prédio)](artigo-1106.md)
-
-[Artigo 1111.º](artigo-1111.md)
-
 [Artigo 41.º — (Alteração à Lei n.º 55/79)](artigo-0041.md)
 
-[Artigo 2.º](artigo-0002-2.md)
-
 [Artigo 42.º — (Alteração à Lei n.º 2088)](artigo-0042.md)
-
-[Artigo 5.º](artigo-0005-2.md)
 
 [Artigo 43.º — (Rendas a fixar ao abrigo do artigo 7.º da Lei n.º 2088)](artigo-0043.md)
 
