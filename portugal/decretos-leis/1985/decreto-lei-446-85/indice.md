@@ -1,0 +1,81 @@
+# Decreto-Lei n.º 446/85
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — (Cláusulas contratuais gerais)](artigo-0001.md)
+
+[Artigo 2.º — (Forma, extensão, conteúdo e autoria)](artigo-0002.md)
+
+[Artigo 3.º — (Excepções)](artigo-0003.md)
+
+### Capítulo II — Inclusão de cláusulas contratuais gerais em contratos singulares
+
+[Artigo 4.º — (Inclusão em contratos singulares)](artigo-0004.md)
+
+[Artigo 5.º — (Comunicação)](artigo-0005.md)
+
+[Artigo 6.º — (Dever de informação)](artigo-0006.md)
+
+[Artigo 7.º — (Cláusulas prevalentes)](artigo-0007.md)
+
+[Artigo 8.º — (Cláusulas excluídas dos contratos singulares)](artigo-0008.md)
+
+[Artigo 9.º — (Subsistência dos contratos singulares)](artigo-0009.md)
+
+### Capítulo III — Interpretação e integração das cláusulas contratuais gerais
+
+[Artigo 10.º — (Princípio geral)](artigo-0010.md)
+
+[Artigo 11.º — (Cláusulas ambíguas)](artigo-0011.md)
+
+### Capítulo IV — Nulidade das cláusulas contratuais gerais
+
+[Artigo 12.º — (Cláusulas proibidas)](artigo-0012.md)
+
+[Artigo 13.º — (Subsistência dos contratos singulares)](artigo-0013.md)
+
+[Artigo 14.º — (Redução)](artigo-0014.md)
+
+### Capítulo V — Cláusulas contratuais gerais proibidas
+
+#### Secção II — Relações com consumidores finais
+
+[Artigo 20.º — (Âmbito das proibições)](artigo-0020.md)
+
+[Artigo 21.º — (Cláusulas absolutamente proibidas)](artigo-0021.md)
+
+[Artigo 22.º — (Cláusulas relativamente proibidas)](artigo-0022.md)
+
+[Artigo 23.º — (Declaração de nulidade)](artigo-0023.md)
+
+### Capítulo VI — Disposições processuais
+
+[Artigo 24.º — (Acção inibitória)](artigo-0024.md)
+
+[Artigo 25.º — (Legitimidade activa)](artigo-0025.md)
+
+[Artigo 26.º — (Legitimidade passiva)](artigo-0026.md)
+
+[Artigo 27.º — (Tribunal competente)](artigo-0027.md)
+
+[Artigo 28.º — (Forma de processo e isenções)](artigo-0028.md)
+
+[Artigo 29.º — (Parte decisória da sentença)](artigo-0029.md)
+
+[Artigo 30.º — (Proibição provisória)](artigo-0030.md)
+
+[Artigo 31.º — (Consequências da proibição definitiva)](artigo-0031.md)
+
+[Artigo 32.º — (Sanção pecuniária compulsória)](artigo-0032.md)
+
+[Artigo 33.º — (Aplicação no espaço)](artigo-0033.md)
+
+[Artigo 34.º — (Aplicação no tempo)](artigo-0034.md)
+
+### Capítulo VII — Normas de conflitos
+
+[Artigo 35.º — (Direito ressalvado)](artigo-0035.md)
+
+[Artigo 36.º — (Vigência)](artigo-0036.md)
