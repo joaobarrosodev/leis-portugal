@@ -4,10 +4,12 @@
 
 2 - Determina também a nulidade do acto a incapacidade ou a inabilidade dos intervenientes acidentais.
 
-3 - O acto nulo por violação das regras de competência em razão do lugar, por falta do requisito previsto na alínea c) do n.º 1 do artigo anterior ou por incapacidade ou inabilidade de algum interveniente acidental pode ser sanado por resolução do conselho técnico da Direcção-Geral dos Registos e do Notariado, nas seguintes situações:
+3 - O acto nulo por violação das regras de competência em razão do lugar, por falta do requisito previsto na alínea c) do n.º 1 do artigo anterior ou por incapacidade ou inabilidade de algum interveniente acidental pode ser sanado por decisão do respectivo notário, nas seguintes situações:
 
 a) Quando for apresentada declaração, passada pelo notário competente, comprovativa da sua ausência na data em causa e as partes justificarem, por escrito, o carácter urgente da celebração do acto;
 
 b) Quando as partes declararem, por forma autêntica, que as palavras inutilizadas, quaisquer que elas fossem, não podiam alterar os elementos essenciais ou o conteúdo substancial do acto;
 
 c) Quando o vício se referir apenas a um dos abonadores ou a uma das testemunhas e possa considerar-se suprido pela idoneidade do outro interveniente.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01

@@ -1,7 +1,9 @@
 ###### Artigo 78.º — Recurso
 
-1 - Da sentença cabe recurso, com efeito suspensivo, para o Tribunal da Relação e, nos termos gerais das leis de processo, para o Supremo Tribunal de Justiça.
+1 - Qualquer interessado pode recorrer da decisão do notário para o tribunal de 1.ª instância competente na área da circunscrição a que pertence o cartório em que o processo se encontra pendente.
 
-2 - Têm legitimidade para interpor recurso as partes, o notário e o Ministério Público.
+2 - O prazo para a interposição do recurso, que é processado e julgado como o de agravo em matéria cível e tem efeito suspensivo, é o do artigo 685.º do Código de Processo Civil.
 
-3 - O recurso é processado e julgado como o de agravo em matéria cível.
+3 - Caso a decisão do juiz não coincida com a decisão recorrida, o notário, qualquer interessado e o Ministério Público podem recorrer da sentença proferida para o tribunal da Relação.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
