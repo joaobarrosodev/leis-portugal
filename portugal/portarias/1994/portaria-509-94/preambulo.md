@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Sapataria, município de Sobral de Monte Agraço, com uma área de 1436,6750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Sapataria, município de Sobral de Monte Agraço, com a área de 481,4335 ha.
+
+> Alterado pelo/a [Portaria n.º 956/97](https://diariodarepublica.pt/dr/detalhe/portaria/956-1997-650311), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 956/97](https://diariodarepublica.pt/dr/detalhe/portaria/956-1997-650311), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça, Pesca e Natureza de Sapataria (registo no Instituto Florestal n.º 3.1196.92), com sede em Sapataria, Sobral de Monte Agraço, a zona de caça associativa da freguesia de Sapataria (processo n.º 1324 do Instituto Florestal).
 
@@ -30,4 +36,6 @@ Assinada em 17 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/155b00/36293630.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48974898.pdf)
+
+> Alterado pelo/a [Portaria n.º 1008/95](https://diariodarepublica.pt/dr/detalhe/portaria/1008-1995-434776), publicado em 1995-08-19.
