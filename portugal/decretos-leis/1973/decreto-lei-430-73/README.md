@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1973-08-25 | Decreto-Lei n.º 430/73 |
 | 1989-01-01 | Decreto-Lei n.º 442-B/88 |
 | 2000-05-01 | Decreto-Lei n.º 36/2000 |
+| 2002-01-01 | Decreto-Lei n.º 323/2001 |
