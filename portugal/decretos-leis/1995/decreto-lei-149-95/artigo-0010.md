@@ -4,7 +4,7 @@
 
 a) Pagar as rendas;
 
-b) Pagar, em caso de locação de fracção autónoma, as despesas correntes necessárias à função das partes comuns de edifício e aos serviços de interesse comum;
+b) Pagar, em caso de locação de fracção autónoma, as despesas correntes necessárias à fruição das partes comuns de edifício e aos serviços de interesse comum;
 
 c) Facultar ao locador o exame do bem locado;
 
@@ -37,5 +37,7 @@ d) Onerar, total ou parcialmente, o seu direito, mediante autorização expressa
 e) Exercer, na locação de fracção autónoma, os direitos próprios do locador, com excepção dos que, pela sua natureza, somente por aquele possam ser exercidos;
 
 f) Adquirir o bem locado, findo o contrato, pelo preço estipulado.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 17-B/97 - Diário da República n.º 253/1997, 3º Suplemento, Série I-A de 1997-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-b-1997-437844), produz efeitos a partir de 1997-10-07
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 265/97 - Diário da República n.º 228/1997, Série I-A de 1997-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1997-661566), em vigor a partir de 1997-10-07

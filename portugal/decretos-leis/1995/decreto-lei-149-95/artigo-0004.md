@@ -11,3 +11,5 @@
 5 - Entre o vencimento de cada renda não pode mediar mais de um ano.
 
 6 - O valor de cada renda não pode ser inferior ao valor dos juros correspondentes ao período a que a renda respeite.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 285/2001 - Diário da República n.º 255/2001, Série I-A de 2001-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2001-589335), em vigor a partir de 2001-11-08
