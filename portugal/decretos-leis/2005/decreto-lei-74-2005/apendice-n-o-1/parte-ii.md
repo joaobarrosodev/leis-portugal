@@ -1,0 +1,3 @@
+## Parte II — Aplicabilidade das directivas específicas aos veículos destinados a utilizações específicas
+
+(ver quadro no documento original)

@@ -1,0 +1,15 @@
+## Parte II — Resultados dos ensaios
+
+(a preencher pelas entidades competentes em matéria de homologação CE e a anexar à ficha de homologação CE do tractor)
+
+1 - Resultados dos ensaios relativos ao nível sonoro (externo). Número da directiva de base e da última redacção que lhe foi dada, aplicável à homologação CE. No caso de uma directiva com duas ou mais fases de aplicação, indicar igualmente a fase de aplicação: ...
+
+(ver documento original)
+
+2 - Resultados dos ensaios relativos às emissões de gases de escape. - Número da directiva de base e da última redacção que lhe foi dada, aplicável à homologação CE. No caso de uma directiva com duas ou mais fases de aplicação, indicar igualmente a fase de aplicação: ...
+
+(ver documento original)
+
+3 - Resultados dos ensaios relativos ao nível sonoro à altura dos ouvidos dos condutores. - Número da directiva de base e da última redacção que lhe foi dada, aplicável à homologação CE. No caso de uma directiva com duas ou mais fases de aplicação, indicar igualmente a fase de aplicação: ...
+
+(ver documento original)

@@ -1,0 +1,83 @@
+# Decreto-Lei n.º 74/2005
+
+[Diploma](preambulo.md)
+
+#### Secção I — Do âmbito de aplicação e das definições
+
+[Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
+#### Secção II — Do pedido e do processo de homologação CE
+
+[Artigo 3.º — Pedido de homologação CE](anexo/artigo-0003.md)
+
+[Artigo 4.º — Processo de homologação CE](anexo/artigo-0004.md)
+
+#### Secção III — Das alterações das homologações CE, do certificado de conformidade e marca de homologação
+
+[Artigo 5.º — Alterações das homologações CE](anexo/artigo-0005.md)
+
+[Artigo 6.º — Certificado de conformidade e marca de homologação](anexo/artigo-0006.md)
+
+#### Secção IV — Da matrícula, venda e entrada em circulação e das isenções
+
+[Artigo 7.º — Matrícula, venda e entrada em circulação](anexo/artigo-0007.md)
+
+[Artigo 8.º — Isenções](anexo/artigo-0008.md)
+
+#### Secção V — Dos veículos produzidos em pequenas séries e dos veículos de fim de série
+
+[Artigo 9.º — Veículos produzidos em pequenas séries](anexo/artigo-0009.md)
+
+[Artigo 10.º — Veículos de fim de série](anexo/artigo-0010.md)
+
+#### Secção VI — Da incompatibilidade de veículos, sistemas, componentes ou unidades técnicas e da equivalência das homologações CE
+
+[Artigo 11.º — Incompatibilidade de veículos, sistemas, componentes ou unidades técnicas](anexo/artigo-0011.md)
+
+[Artigo 12.º — Equivalência das homologações CE](anexo/artigo-0012.md)
+
+#### Secção VII — Da conformidade da produção e da não conformidade com o modelo homologado
+
+[Artigo 13.º — Medidas relativas à conformidade da produção](anexo/artigo-0013.md)
+
+[Artigo 14.º — Obrigação de informação](anexo/artigo-0014.md)
+
+[Artigo 15.º — Cláusulas de salvaguarda](anexo/artigo-0015.md)
+
+[Artigo 16.º — Não conformidade com o modelo homologado](anexo/artigo-0016.md)
+
+[Artigo 17.º — Verificação da não conformidade](anexo/artigo-0017.md)
+
+#### Secção VIII — Da notificação das decisões e recursos e da notificação das entidades competentes em matéria de homologação CE e serviços técnicos
+
+[Artigo 18.º — Notificação das decisões e recursos](anexo/artigo-0018.md)
+
+[Artigo 19.º — Notificação das entidades competentes em matéria de homologação CE e dos serviços técnicos](anexo/artigo-0019.md)
+
+[Parte I](anexo-i-ver-nota-3/parte-i.md)
+
+[Parte II](anexo-i-ver-nota-3/parte-ii.md)
+
+[Parte III — Números de homologação CE decorrentes de directivas específicas](anexo-i-ver-nota-3/parte-iii.md)
+
+[Parte I — Lista de directivas específicas](anexo-ii/parte-i.md)
+
+[Parte II-A](anexo-ii/parte-ii-a.md)
+
+[Parte II-B](anexo-ii/parte-ii-b.md)
+
+[Parte II-C](anexo-ii/parte-ii-c.md)
+
+[Parte I — Definição dos veículos destinados a utilizações específicas e lista de requisitos a cumprir para efeitos da respectiva homologação CE](apendice-n-o-1/parte-i.md)
+
+[Parte II — Aplicabilidade das directivas específicas aos veículos destinados a utilizações específicas](apendice-n-o-1/parte-ii.md)
+
+[Parte I — Modelo [formato máximo: A4 (210 mm x 297 mm) ou desdobrável de formato A4]](apendice-n-o-2/parte-i.md)
+
+[Parte II — Resultados dos ensaios](apendice-n-o-2/parte-ii.md)
+
+[Parte I — Modelos normalizados [formato máximo: A4 (210 mm x 297 mm) ou desdobrável de formato A4]](anexo-iii/parte-i.md)
+
+[Parte II — Modelos normalizados [formato máximo: A4 (210 mm x 297 mm) ou desdobrável de formato A4]](anexo-iii/parte-ii.md)
