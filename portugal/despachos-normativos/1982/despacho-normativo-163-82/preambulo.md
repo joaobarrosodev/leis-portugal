@@ -36,4 +36,8 @@ Nova estação de eléctricos.
 
 6 - A empresa deverá apresentar ao Ministro de Estado e das Finanças e do Plano e ao Ministro da Habitação, Obras Públicas e Transportes, no prazo de 30 dias, a contar da data da publicação do presente despacho, os instrumentos previsionais de gestão para 1982 actualizados de acordo com as alterações decorrentes dos números anteriores.
 
+7 - É atribuída à Companhia Carris de Ferro de Lisboa, S. A. R. L., uma dotação de 300 milhões de escudos para financiamento parcial da despesa de investimento referida no n.º 1.
+
+> Aditado pelo/a [Despacho Normativo n.º 292/82](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1982-318149), publicado em 1982-12-30.
+
 Ministérios das Finanças e do Plano e da Habitação, Obras Públicas e Transportes, 31 de Maio de 1982. - O Ministro de Estado e das Finanças e do Plano, João Maurício Fernandes Salgueiro. - O Ministro da Habitação, Obras Públicas e Transportes, José Carlos Pinto Soromenho Viana Baptista.
