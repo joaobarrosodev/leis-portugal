@@ -136,4 +136,6 @@
 
 [Artigo 54.º — Vigência e produção de efeitos](artigo-0054.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo S — Mapa I a que se refere o artigo 34.º](anexo-s/anexo.md)
