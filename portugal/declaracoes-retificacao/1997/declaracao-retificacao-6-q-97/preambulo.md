@@ -6,9 +6,9 @@ No n.º 1.º, onde se lê:
 
 deve ler-se:
 
-«Art. 16.º - 1 - ... ...
+«Art. 6.º - 1 - ... ...
 
-2 - Emissão de novo boletim de qualquer dos referidos no número anterior ... 500$00
+2 - Pelo assento de transcrição de qualquer acto lavrado nos termos do n.º 4 do artigo 6.º ... 2000$00
 
 3 - ... ...
 
@@ -18,7 +18,13 @@ deve ler-se:
 
 6 - ... ...
 
-7 - ... ...»
+7 - ... ...
+
+Art. 16.º - 1 - ... ...
+
+2 - Emissão de novo boletim de qualquer dos actos referidos no número anterior ... 500$00»
+
+> Alterado pelo/a [Declaração de Rectificação n.º 10-H/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-h-1997-583796), publicado em 1997-05-31.
 
 Na nota d) das instruções aos assentos de nascimento, onde se lê «Se o declarante foi o pai ou a mãe, menciona-se apenas esta qualidade.» deve ler-se «Se o declarante for o pai ou a mãe, menciona-se apenas esta qualidade.».
 
