@@ -10,8 +10,10 @@ b) Os navios de passageiros novos das classes B, C e D devem satisfazer os requi
 
 a) Os navios de passageiros novos de comprimento igual ou superior a 24 m devem satisfazer o disposto na Convenção Internacional das Linhas de Carga de 1966;
 
-b) Aos navios de passageiros novos de comprimento inferior a 24 m devem aplicar-se, no que diz respeito ao comprimento e à classe, critérios que garantam um nível de segurança equivalente ao dos critérios da Convenção Internacional das Linhas de Carga de 1966;
+b) Aos navios de passageiros novos de comprimento inferior a 24 m devem aplicar-se critérios que, atendendo ao comprimento e à classe do navio, garantam um nível de segurança equivalente ao dos critérios da Convenção Internacional das Linhas de Carga, de 1966;
 
 c) Não obstante o disposto nas alíneas a) e b), os navios de passageiros novos da classe D estão isentos do cumprimento relativo à altura mínima de proa estabelecida na Convenção Internacional das Linhas de Carga de 1966;
 
 d) Os navios de passageiros novos das classes A, B, C e D devem ter um convés corrido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2003 - Diário da República n.º 187/2003, Série I-A de 2003-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2003-659920), em vigor a partir de 2003-08-19

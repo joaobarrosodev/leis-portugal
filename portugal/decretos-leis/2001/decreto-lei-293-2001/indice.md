@@ -45,3 +45,7 @@
 [Artigo 21.º — Infracções](artigo-0021.md)
 
 [Artigo 22.º — Disposições transitórias](artigo-0022.md)
+
+[Assinatura](assinatura.md)
+
+## ANEXO
