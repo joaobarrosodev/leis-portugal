@@ -13,3 +13,5 @@ Nos termos do n.º 5 do artigo 28.º do Decreto-Lei n.º 294/90, de 21 de Setemb
 4 - Os encargos resultantes da atribuição dos galardões são suportados pelo orçamento do Instituto Português do Sangue.
 
 Ministério da Saúde.
+
+> Alterado pelo/a [Portaria n.º 365/97 - Diário da República n.º 126/1997, Série I-B de 1997-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/365-1997-351704), em vigor a partir de 1997-06-07
