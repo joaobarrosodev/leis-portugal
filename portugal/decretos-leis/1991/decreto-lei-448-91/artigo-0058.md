@@ -24,7 +24,7 @@ i) A falta dos registos no livro de obra do estado de execução das obras de ur
 
 j) A ausência do número do alvará nos anúncios ou em quaisquer outras formas de publicidade à alienação de lotes de terreno, de edifícios ou fracções autónomas neles construídos;
 
-l) A não remessa da cópia do alvará, ou das plantas a que se refere o n.º 2 do artigo 29.º, no prazo de 30 dias a contar da data da sua emissão, à respectiva comissão de coordenação regional;
+l) [Revogada];
 
 m) A não comunicação à câmara municipal e ao Instituto Geográfico e Cadastral dos negócios jurídicos de que resulte o fraccionamento ou a divisão de prédios rústicos no prazo de 30 dias a contar da data da sua celebração.
 
@@ -53,3 +53,5 @@ a) 40% para a entidade competente para a aplicação da coima, constituindo rece
 b) 60% para o Estado.
 
 13 - No caso de o processo de contra-ordenação ser da responsabilidade da câmara municipal, o produto das coimas reverte integralmente para ela.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 302/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-1994-571175), em vigor a partir de 1994-12-24

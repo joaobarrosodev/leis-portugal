@@ -1,7 +1,11 @@
 ###### Artigo 34.º — Estatística dos alvarás
 
-1 - O titular do alvará remete, no prazo de 30 dias a contar da data da sua emissão, cópia do alvará e dos seus aditamentos para a respectiva comissão de coordenação regional, a qual será obrigatoriamente acompanhada das plantas a que se refere o n.º 2 do artigo 29.º
+1 - O conservador do registo predial remeterá mensalmente à comissão de coordenação regional, até ao dia 15 de cada mês, cópia, entregue pelo respectivo titular, dos alvarás de loteamento e respectivos anexos cujas requisições de registo tenham sido solicitadas no mês anterior.
 
-2 - A comissão de coordenação regional envia mensalmente para o Instituto Nacional de Estatística informação sobre todos os alvarás emitidos e cancelados, para efeitos de actualização da informação estatística referente à construção de edifícios e aos recenseamentos da habitação.
+2 - A falta de entrega dos documentos referidos no número anterior determina a realização do registo como provisório.
 
-3 - Os suportes a utilizar na prestação de informação ao Instituto Nacional de Estatística são fixados por este Instituto após auscultação das entidades envolvidas.
+3 - A comissão de coordenação regional envia mensalmente para o Instituto Nacional de Estatística informação sobre todos os alvarás emitidos e cancelados, para efeitos de actualização da informação estatística referente à construção de edifícios e aos recenseamentos da habitação.
+
+4 - Os suportes a utilizar na prestação de informação ao Instituto Nacional de Estatística são fixados por este Instituto após auscultação das entidades envolvidas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 302/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-1994-571175), em vigor a partir de 1994-12-24

@@ -5,3 +5,7 @@
 2 - Na primeira transmissão de imóveis construídos nos lotes ou de fracções autónomas desses imóveis não se podem celebrar escrituras públicas sem que seja exibida, perante o notário, certidão, emitida pela câmara municipal, comprovativa da recepção provisória das obras de urbanização ou certidão, emitida pela câmara municipal, comprovativa de que a caução a que se refere o artigo 24.º é suficiente para garantir a boa execução das obras de urbanização.
 
 3 - Caso as obras de urbanização sejam realizadas nos termos do artigo 47.º, as escrituras referidas no número anterior podem ser celebradas mediante a exibição de certidão, emitida pela câmara municipal, comprovativa da conclusão de tais obras, devidamente executadas em conformidade com os projectos aprovados.
+
+4 - A exibição das certidões referidas nos n.os 2 e 3 é dispensada sempre que o alvará de loteamento tenha sido emitido ao abrigo dos Decretos-Leis n.os 289/73, de 6 de Junho, e 400/84, de 31 de Dezembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/92 - Diário da República n.º 200/1992, Série I-A de 1992-08-31](https://diariodarepublica.pt/dr/detalhe/lei/25-1992-241193), em vigor a partir de 1992-03-28
