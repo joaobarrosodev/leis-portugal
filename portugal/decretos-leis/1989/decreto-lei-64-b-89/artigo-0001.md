@@ -18,6 +18,8 @@ d) Indicação do número de trabalhadores a abranger pelas medidas de redução
 
 e) Indicação do prazo de aplicação das medidas.
 
+f) Áreas da formação a frequentar pelos trabalhadores durante o período de redução ou suspensão do trabalho, sendo caso disso.
+
 2 - Na falta das entidades referidas no n.º 1, a entidade empregadora comunicará, por escrito, a cada um dos trabalhadores que possam vir a ser abrangidos, a intenção de reduzir ou suspender a prestação de trabalho, podendo estes designar, de entre eles, no prazo de sete dias úteis contados da data da expedição daquela comunicação, uma comissão representativa com o máximo de três ou cinco elementos, consoante as medidas abranjam até vinte ou mais trabalhadores.
 
 3 - No caso previsto no número anterior, a entidade empregadora enviará à comissão nele designada os documentos referidos no n.º 1.
@@ -70,8 +72,10 @@ d) Admissão de trabalhadores para funções susceptíveis de serem desempenhada
 
 Artigo 21.º
 
-Sanções
+Contra-ordenações
 
-1 - Em caso de violação do disposto nas alíneas a) e c) do n.º 1 e no n.º 2 do artigo 10.º, bem como das obrigações fixadas nos artigos 14.º, 15.º e 16.º ou no acordo a que se refere o n.º 1 do artigo 15.º, a entidade empregadora incorre em multa, que pode variar entre 50000$00 e 5000000$00, a aplicar pela Inspecção do Trabalho, revertendo o respectivo montante para a Segurança Social.
+Constitui contra-ordenação grave a violação do artigo 9.º, quando a falta de pagamento do subsídio de Natal se prolongue por mais de 30 dias, das alíneas a), c) e d) do n.º 1 e do n.º 2 do artigo 10.º, bem como a redução dos períodos normais de trabalho ou a suspensão dos contratos de trabalho com violação de regras de procedimento referidas nos artigos 14.º e 15.º.
 
-2 - A aplicação ou o pagamento da multa não dispensa a entidade contraventora do cumprimento das obrigações decorrentes das disposições violadas, nomeadamente o restabelecimento da prestação de trabalho nos casos previstos no artigo 17.º
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 137/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/137-1999-532448), em vigor a partir de 1999-09-02
+
+> Alterado pelo/a Artigo 20.º do/a [Lei n.º 118/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061), em vigor a partir de 2000-01-01
