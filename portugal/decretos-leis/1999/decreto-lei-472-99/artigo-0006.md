@@ -8,7 +8,7 @@ Quando, por facto imputável ao sujeito passivo, for retardada a liquidação de
 
 Artigo 14.º
 
-Só poderão ser efectuadas ou corrigidas liquidações, ainda que adicionais, nos prazos e termos previstos nos artigos 45.º e 46.º da lei geral tributária, contando-se o respectivo prazo a partir da data em que tiver sido emitido o alvará de licença de construção ou da obra.
+Só poderão ser efectuadas ou corrigidas liquidações, ainda que adicionais, nos prazos e termos previstos nos artigos 45.º e 46.º da lei geral tributária, contando-se o respectivo prazo a partir da data em que tiver sido emitido o alvará de licença de construção ou de obra.
 
 Artigo 23.º
 
@@ -72,7 +72,7 @@ Artigo 26.º
 
 2 - ...
 
-3 - São devidos juros indemnizatórios nos termos do artigo 43.º da lei geral tributária e são liquidados e pagos nos termos do Código de Procedimento e de Processo Tributário.
+3 - São devidos juros indemnizatórios nos termos do artigo 43.º da lei geral tributária e são liquidados e pagos nos termos do Código de Processo Tributário.
 
 Artigo 27.º
 

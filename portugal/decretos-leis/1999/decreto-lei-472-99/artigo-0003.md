@@ -78,7 +78,7 @@ Artigo 75.º
 
 1 - Das decisões a que se referem o n.º 3 do artigo 34.º, o n.º 8 do artigo 40.º, o n.º 3 do artigo 53.º, o n.º 5 do artigo 55.º, o artigo 56.º, o n.º 4 do artigo 58.º, o n.º 4 do artigo 60.º e o n.º 5 do artigo 63.º poderá o sujeito passivo recorrer hierarquicamente, nos termos do Código de Processo Tributário.
 
-2 - Aos recursos hierárquicos referidos no número anterior aplica-se o disposto na lei geral tributária, tendo sempre efeito suspensivo quando respeitarem às decisões referidas no artigo 56.º e no n.º 1 do artigo 58.º
+2 - Aos recursos hierárquicos referidos no número anterior aplica-se o disposto na lei geral tributária, tendo sempre efeito suspensivo quando respeitarem às decisões referidas no artigo 56.º e no n.º 4 do artigo 58.º
 
 3 - (Anterior n.º 2.)
 
@@ -98,7 +98,7 @@ Artigo 78.º
 
 Artigo 82.º
 
-1 - Sem prejuízo do disposto no artigo 84.º, o chefe de repartição de finanças procederá à rectificação das declarações dos sujeitos passivos quando fundamentalmente considere que nelas figure um imposto inferior ou uma dedução superior aos devidos, liquidando-se adicionalmente a diferença.
+1 - Sem prejuízo do disposto no artigo 84.º, o chefe de repartição de finanças procederá à rectificação das declarações dos sujeitos passivos quando fundamentalmente considere que nelas figura um imposto inferior ou uma dedução superior aos devidos, liquidando-se adicionalmente a diferença.
 
 2 - ...
 

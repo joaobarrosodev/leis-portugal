@@ -4,7 +4,7 @@
 
 «Artigo 21.º
 
-Caducidade do direito à liquidação
+Caducidade do direito à liquidação e revisão oficiosa
 
 1 - Só poderão ser efectuadas ou corrigidas liquidações, ainda que adicionais, nos prazos e termos previstos nos artigos 45.º e 46.º da lei geral tributária.
 

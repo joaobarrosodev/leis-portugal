@@ -68,7 +68,7 @@ Artigo 155.º
 
 § 1.º ...
 
-§ 2.º São devidos juros indemnizatórios nos termos do artigo 43.º da lei geral tributária e são liquidados e pagos nos termos do Código de Procedimento e de Processo Tributário.
+§ 2.º São devidos juros indemnizatórios nos termos do artigo 43.º da lei geral tributária e são liquidados e pagos nos termos do Código de Processo Tributário.
 
 Artigo 179.º
 

@@ -54,7 +54,7 @@ Aplicação de métodos indirectos
 
 1 - A aplicação de métodos indirectos efectuar-se-á nos casos e condições previstos nos artigos 87.º a 89.º da lei geral tributária.
 
-2 - O atraso na execução dos livros e registos contabilísticos, bem como a sua não exibição imediata, só darão lugar à aplicação de métodos indirectos após o decurso do prazo fixado para a sua regularização ou apresentação sem que se mostre cumprida a obrigação.
+2 - O atraso na execução dos livros e registos contabilísticos, bem como a sua não exibição imediata, só darão lugar à aplicação de métodos indirectos após o decurso do prazo fixado para a sua regularização ou apresentação, sem que se mostre cumprida a obrigação.
 
 3 - (Actual n.º 4.)
 
@@ -104,7 +104,7 @@ Artigo 80.º
 
 [...]
 
-1 - Sempre que, por facto imputável ao sujeito passivo, for retardada a liquidação de parte ou da totalidade do imposto devido ou a entrega do imposto a pagar antecipadamente ou a reter no âmbito da substituição tributária ou obtido reembolso indevido, acrescerão ao montante do imposto juros compensatórios à taxa e nos termos previstos no artigo 35.º da lei geral tributária.
+1 - Sempre que, por facto imputável ao sujeito passivo, for retardada a liquidação de parte ou da totalidade do imposto devido ou a entrega do imposto a pagar antecipadamente, ou retido ou a reter no âmbito da substituição tributária ou obtido reembolso indevido, acrescerão ao montante do imposto juros compensatórios à taxa e nos termos previstos no artigo 35.º da lei geral tributária.
 
 2 - Serão igualmente devidos juros compensatórios nos termos do número anterior pela entrega fora do prazo ou pela falta de entrega, total ou parcial, do pagamento especial por conta.
 
@@ -134,7 +134,7 @@ d) ...
 
 e) ...
 
-2 - Não se procederá à anulação quando o seu quantitativo seja inferior a 2000$00 ou, no caso de o imposto já tiver sido pago, tenha decorrido o prazo de revisão oficiosa do acto tributário previsto no artigo 78.º da lei geral tributária.
+2 - Não se procederá à anulação quando o seu quantitativo seja inferior a 2000$00 ou, no caso do imposto já tiver sido pago, tenha decorrido o prazo de revisão oficiosa do acto tributário previsto no artigo 78.º da lei geral tributária.
 
 Artigo 82.º
 
