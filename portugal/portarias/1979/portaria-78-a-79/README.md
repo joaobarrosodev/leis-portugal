@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-02-12 | Portaria n.º 78-A/79 |
+| 1979-02-13 | Portaria n.º 81-A/79 e mais 1 ato |
