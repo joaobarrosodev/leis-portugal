@@ -1,0 +1,5 @@
+###### Artigo 4o
+
+Quanto aos produtos que contenham outros géneros alimentares e com uma percentagem mínima de carne ou de produto à base de carne aplicar-se-á o disposto no Capítulo IV do Anexo A da Directiva 77/99/CEE; todavia, para aplicação do ponto 22, a autoridade competente decide dos períodos em que o controlo será efectuado. Para este efeito, a autoridade competente tem em conta períodos em que a carne fresca ou o produto à base de carne e os produtos que contêm outros géneros alimentares e cuja percentagem de carne ou de produto à base de carne seja mínima, são introduzidos, armazenados, manuseados e preparados nos estabelecimentos e o controlo só incide sobre a parte do estabelecimento que é objecto da aprovação prevista pela presente directiva.
+
+O produtor deve declarar à autoridade competente os períodos em que a carne fresca ou produtos à base de carne e produtos que contêm outros géneros alimentares com uma percentagem mínima de carne ou de produto à base de carne são introduzidos, armazenados, manuseados e preparados no seu estabelecimento.
