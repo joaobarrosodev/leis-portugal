@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros podem, nas condições definidas no anexo III, tomar medidas de incentivo aos investimentos materiais nos seguintes domínios:
 
-a) Equipamento fixo ou móvel destinado à protecção ou desenvolvimento dos recursos aquáticos, com excepção do repovoamento;
+a) Obras destinadas à protecção e desenvolvimento de recursos aquáticos, incluindo os recursos de água doce, com excepção do repovoamento;
 
 b) Aquicultura;
 

@@ -4,7 +4,7 @@
 
 a) Pode ser concedida ajuda pública à renovação de navios de pesca até 31 de Dezembro de 2004;
 
-b) Só pode ser concedida ajuda pública à renovação de navios de pesca a navios com uma arqueação bruta inferior a 400 toneladas;
+b) Só pode ser concedida ajuda pública à renovação de navios de pesca a navios com uma arqueação bruta inferior a [**►C2**](http://publications.europa.eu/resource/celex/32002R2369R%2802%29) 400 GT**◄**;
 
 c) Pode ser concedidas ajuda pública ao equipamento dos navios de pesca, incluindo à utilização de técnicas de pesca mais selectivas e de Sistemas de Monitorização de Navios, ou à modernização dos navios de pesca, desde que:
 

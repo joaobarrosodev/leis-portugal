@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Acções desenvolvidas pelos profissionais
 
-1. Os Estados-Membros podem incentivar a constituição e facilitar o funcionamento das organizações de produtores reconhecidas em conformidade com o disposto no Regulamento (CE) n.o 3759/92:
+1. Os Estados-Membros podem incentivar a constituição e facilitar o funcionamento das organizações de produtores reconhecidas em conformidade com o disposto no Regulamento (CE) n.º 3759/92:
 
 a) Pode ser concedida uma ajuda às organizações de produtores constituídas após 1 de Janeiro de 2000, nos três anos seguintes à data do reconhecimento. O montante da ajuda concedido no primeiro, segundo e terceiro anos deve estar contido dentro dos seguintes limites:
 
@@ -8,7 +8,7 @@ i) 3 %, 2 % e 1 %, respectivamente, do valor da produção comercializada no âm
 
 ii) 60 %, 40 % e 20 %, respectivamente, das despesas de gestão da organização de produtores;
 
-b) Sem prejuízo das ajudas referidas na alínea a), pode ser concedida uma ajuda às organizações de produtores que tenham obtido o reconhecimento específico referido no n.o 1 do artigo 7.oA do Regulamento (CEE) n.o 3759/92 nos três anos seguintes à data do reconhecimento específico, a fim de facilitar a execução do seu plano de melhoramento da qualidade. O montante da ajuda nos primeiro, segundo e terceiro anos não poderá exceder 60 %, 50 % e 40 %, respectivamente, das despesas efectuadas pela organização para a execução do plano;
+b) Sem prejuízo das ajudas referidas na alínea a), pode ser concedida uma ajuda às organizações de produtores que tenham obtido o reconhecimento específico referido no n.º 1 do artigo 7.ºA do Regulamento (CEE) n.º 3759/92 nos três anos seguintes à data do reconhecimento específico, a fim de facilitar a execução do seu plano de melhoramento da qualidade. O montante da ajuda nos primeiro, segundo e terceiro anos não poderá exceder 60 %, 50 % e 40 %, respectivamente, das despesas efectuadas pela organização para a execução do plano;
 
 c) As ajudas referidas nas alíneas a) e b) serão pagas aos beneficiários finais no ano seguinte ao ano para o qual foi concedida a ajuda e, o mais tardar, até 31 de Dezembro de 2008.
 
@@ -42,8 +42,8 @@ l) Concepção e aplicação de sistemas de melhoramento e de controlo da qualid
 
 m) Criação de valor acrescentado nos produtos (nomeadamente, pela experimentação, pela inovação, pela adição de valor aos subprodutos e co-produtos);
 
-n) Melhoria do conhecimento e transparência na produção e no mercado.
+n) Melhoria do conhecimento e transparência na produção e no mercado, incluindo as estatísticas e a análise económica.
 
 As despesas relacionadas com o processo normal de produção nas empresas não são elegíveis ao abrigo do presente número.
 
-4. As regras de execução do presente artigo serão adoptadas pela Comissão de acordo com o processo estabelecido no n.o 2 do artigo 23.o
+4. As regras de execução do presente artigo serão adoptadas pela Comissão de acordo com o processo estabelecido no n.º 2 do artigo 23.º

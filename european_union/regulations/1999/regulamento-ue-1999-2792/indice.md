@@ -82,7 +82,7 @@
 
 ### CONDIÇÕES ESPECIAIS E CRITÉRIOS DE INTERVENÇÃO
 
-### 1. Execução de medidas de ajustamento relativas às actividades da frota de pesca (título II)
+### 1. Execução de medidas relativas às actividades da frota de pesca (título II)
 
 [1.0. Idade dos navios](anexo-iii/1-0-idade-dos-navios.md)
 
@@ -122,42 +122,50 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0001)) JO C 16 de 21.1.1999, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0001)) JO C 16 de 21.1.1999, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 325.
+> ([^2^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 325.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0003)) JO C 209 de 22.7.1999, p. 10.
+> ([^3^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0003)) JO C 209 de 22.7.1999, p. 10.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0005)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0005)) JO L 389 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1181/98 (JO L 164 de 9.6.1998, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0006)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2846/98 (JO L 358 de 31.12.1998, p. 5).
+> ([^6^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0006)) JO L 261 de 20.10.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2846/98 (JO L 358 de 31.12.1998, p. 5).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0007)) JO L 161 de 26.6.1999, p. 54.
+> ([^7^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0007)) JO L 161 de 26.6.1999, p. 54.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0008)) JO L 388 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3318/94 (JO L 350 de 31.12.1994, p. 15).
+> ([^8^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0008)) JO L 388 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3318/94 (JO L 350 de 31.12.1994, p. 15).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (Rectificação JO L 269 de 19.10.1999, p. 45).
+> ([^9^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (Rectificação JO L 269 de 19.10.1999, p. 45).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0010)) JO L 312 de 20.11.1998, p. 19.
+> ([^10^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0010)) JO L 312 de 20.11.1998, p. 19.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0011)) JO L 358 de 31.12.2002, p. 59.
+> ([^11^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0011)) JO L 358 de 31.12.2002, p. 59.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0014)) JO L 274 de 25.9.1986, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
+> ([^12^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0014)) JO L 274 de 25.9.1986, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3259/94 (JO L 339 de 29.12.1994, p. 11).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0015)) Regulamento (CEE) n.º 2908/83 do Conselho, de 4 de Outubro de 1983, que diz respeito a uma acção comum de reestruturação, de modernização e de desenvolvimento do sector da pesca e do desenvolvimento do sector da aquicultura (JO L 290 de 22.10.1983,.º. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3733/85 (JO L 361 de 31.12.1985, p. 78).
+> ([^13^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0015)) Regulamento (CEE) n.º 2908/83 do Conselho, de 4 de Outubro de 1983, que diz respeito a uma acção comum de reestruturação, de modernização e de desenvolvimento do sector da pesca e do desenvolvimento do sector da aquicultura (JO L 290 de 22.10.1983,.º. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3733/85 (JO L 361 de 31.12.1985, p. 78).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0016)) Regulamento (CEE) n.º 4028/86 do Conselho, de 18 de Dezembro de 1986, relativo a acções comunitárias para o melhoramento e a adaptação das estruturas do sector da pesca e da aquicultura (JO L 376 de 31.12.1986, p. 7). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3946/92 (JO L 401 de 31.12.1992, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0016)) Regulamento (CEE) n.º 4028/86 do Conselho, de 18 de Dezembro de 1986, relativo a acções comunitárias para o melhoramento e a adaptação das estruturas do sector da pesca e da aquicultura (JO L 376 de 31.12.1986, p. 7). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3946/92 (JO L 401 de 31.12.1992, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0017)) JO L 266 de 1.10.1998, p. 27. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 839/2002 ( JO L 134 de 22.5.2002, p. 5).
+> ([^15^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0017)) JO L 266 de 1.10.1998, p. 27. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 839/2002 ( JO L 134 de 22.5.2002, p. 5).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0018)) JO L 208 de 27.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1068/87 (JO L 156 de 13.6.1997, p. 10).
+> ([^16^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0018)) JO L 208 de 27.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1068/87 (JO L 156 de 13.6.1997, p. 10).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0019)) JO L 358 de 31.12.2002, p. 57.
+> ([^17^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E1005)) JO L 260 de 6.8.2004, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0020)) Regulamento (CEE) n.º 3140/82 do Conselho, de 22 de Novembro de 1982, relativo à concessão e ao financiamento das ajudas concedidas pelos Estados-Membros às organizações de produtores no sector dos produtos da pesca (JO L 331 de 26.11.1982, p. 7).
+> ([^18^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0019)) JO L 358 de 31.12.2002, p. 57.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0021)) Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente (JO L 175 de 5.7.1985, p. 40). Directiva com a última redacção que lhe foi dada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
+> ([^19^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0020)) Regulamento (CEE) n.º 3140/82 do Conselho, de 22 de Novembro de 1982, relativo à concessão e ao financiamento das ajudas concedidas pelos Estados-Membros às organizações de produtores no sector dos produtos da pesca (JO L 331 de 26.11.1982, p. 7).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#src.E0022)) JO L 107 de 30.4.1996, p. 4.
+> ([^20^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E1006)) JO L 150 de 30.4.2004, p. 12.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E1007)) JO L 175 de 5.7.1985, p. 40. Directiva com a última redacção que lhe foi dada pela Directiva 2003/35/CE do Parlamento Europeu e do Conselho (JO L 156 de 25.6.2003, p. 17).
+
+> ([^22^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E1008)) JO L 114 de 24.4.2001, p. 1. Regulamento alterado pelo Acto de Adesão de 2003.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E1009)) JO L 358 de 31.12.2002, p. 59.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#src.E0022)) JO L 107 de 30.4.1996, p. 4.

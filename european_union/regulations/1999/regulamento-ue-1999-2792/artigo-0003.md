@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Disposições comuns
 
-1. A programação definida na alínea a) do artigo 9.º do Regulamento (CE) n.º 1260/1999 deve dar cumprimento aos objectivos da política comum das pescas nomeadamente ao disposto no capítulo III do Regulamento (CE) n.º 2371/2002. Para o efeito, a programação será revista sempre que necessário, nomeadamente em relação à aplicação das limitações do esforço de pesca decididas ao abrigo do artigo 5.º do Regulamento (CE) n.º 2370/2002.
+1. A programação definida na alínea a) do artigo 9.º do Regulamento (CE) n.º 1260/1999 deve dar cumprimento aos objectivos da política comum das pescas nomeadamente ao disposto no capítulo III do Regulamento (CE) n.º 2371/2002. Para o efeito, a programação será revista sempre que necessário, nomeadamente em relação à aplicação das limitações do esforço de pesca decididas ao abrigo do artigo 5.º do [**►C2**](http://publications.europa.eu/resource/celex/32002R2369R%2802%29) Regulamento (CE) n.º 2371/2002**◄**.
 
 A programação deve abranger todas as matérias referidas nos títulos II, III e IV.
 

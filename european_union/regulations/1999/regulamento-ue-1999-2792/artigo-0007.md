@@ -20,7 +20,7 @@ iii) A transferência conduzir a uma redução do esforço de pesca para os recu
 
 iv) Se o país terceiro para o qual o navio deva ser transferido não for parte contratante ou cooperante em organizações regionais de pesca relevantes, esse país não ter sido identificado pelas referidas organizações como país que permite o exercício da pesca de uma forma que comprometa a eficácia das medidas internacionais de conservação. A Comissão deve publicar regularmente uma lista dos países em causa na série C do *Jornal Oficial das Comunidades Europeias*;
 
-c) afectação definitiva dos navios de pesca a fins lucrativos diferentes da pesca.
+c) Reafectação definitiva dos navios de pesca a fins não lucrativos diferentes da pesca.
 
 5. As ajudas públicas à cessação definitiva, pagas aos beneficiários, não excederão os seguintes montantes:
 
@@ -32,8 +32,8 @@ ii) navios com 16 a 29 anos: tabelas dos quadros 1 e 2, diminuídas de 1,5 % por
 
 iii) navios com 30 anos ou mais; tabelas dos quadros 1 e 2, diminuídas de 22,5 %;
 
-b) Prémios à transferência definitiva no âmbito de uma empresa mista: os montantes referidos no n.º 3 do artigo 8.º; todavia, não poderá ser concedida ajuda pública a navios com uma arqueação inferior a 20 GRT ou 22 GT, ou com 30 anos ou mais;
+b) Prémios à transferência definitiva no âmbito de uma empresa mista: os montantes referidos no n.º 3 do artigo 8.º; todavia, não poderá ser concedida ajuda pública a navios com uma arqueação inferior a [**►C2**](http://publications.europa.eu/resource/celex/32002R2369R%2802%29) 20 TAB**◄** ou 22 GT, ou com 30 anos ou mais;
 
-c) Prémios a outra transferência definitiva para um país terceiro: os montantes máximos dos prémios de demolição referidos na alínea a), menos 70 %. Contudo, não pode ser concedida ajuda pública a navios com uma arqueação inferior a 20 GRT ou 22 GT, ou com 30 anos ou mais;
+c) Prémios a outra transferência definitiva para um país terceiro: os montantes máximos dos prémios de demolição referidos na alínea a), menos 70 %. Contudo, não pode ser concedida ajuda pública a navios com uma arqueação inferior a [**►C2**](http://publications.europa.eu/resource/celex/32002R2369R%2802%29) 20 TAB**◄** ou 22 GT, ou com 30 anos ou mais;
 
 d) Prémios à afectação permanente do navio de pesca para fins não lucrativos diferentes da pesca: os montantes dos prémios ao demolição referidos na alínea a).

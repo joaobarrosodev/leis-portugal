@@ -1,6 +1,6 @@
 ### 1.4. Equipamento e modernização dos navios de pesca (artigo 9.º)
 
-a) Os navios devem estar registados no ficheiro comunitário dos navios de pesca há, pelo menos, cinco anos, à excepção do equipamento nos Sistemas de Monitorização de Navios. Qualquer alteração nas suas características deve ser introduzida nesse ficheiro e a medição dos navios deve ser efectuada de acordo com as disposições comunitárias, aquando dos trabalhos de modernização;
+a) Os navios devem ter estado registados no registo de navios de pescas da Comunidade durante pelo menos cinco anos, excepto no que diz respeito ao equipamento em sistemas de monitorização no navio ou aos dispositivos acústicos de dissuasão. As alterações às características dos navios devem ser comunicadas a esse registo e os navios devem ser medidos em conformidade com as disposições comunitárias quando são modernizados;
 
 b) Os investimentos devem incidir:
 
@@ -8,4 +8,6 @@ i) na racionalização das operações de pesca através da utilização a bordo
 
 ii) na melhoria da qualidade e da segurança dos produtos pescados e conservados a bordo, através da utilização de técnicas de pesca mais selectivas e de melhores técnicas de conservação das capturas e da aplicação das disposições sanitárias legislativas e regulamentares,
 
-iii) na melhoria das condições de trabalho e de segurança.
+iii) melhoria das condições de trabalho e segurança,
+
+iv) a aquisição de dispositivos acústicos de dissuasão para os fins do Regulamento (CE) n.º 812/2004 do Conselho, de 26 de Abril de 2004, que estabelece medidas relativas às capturas acidentais de cetáceos no exercício das actividades de pesca ([^20^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#E1006)).

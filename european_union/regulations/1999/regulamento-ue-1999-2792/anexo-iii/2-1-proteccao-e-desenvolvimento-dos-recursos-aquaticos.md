@@ -1,6 +1,6 @@
 ### 2.1. Protecção e desenvolvimento dos recursos aquáticos
 
-As despesas elegíveis para contribuição do IFOP dizem respeito exclusivamente à instalação de elementos fixos ou móveis destinados a proteger e desenvolver recursos aquáticos e ao acompanhamento científico dos projectos; estes últimos devem,
+[**►M4**](http://publications.europa.eu/resource/celex/32004R1421) As despesas elegíveis para contribuição do IFOP dizem respeito à instalação de elementos fixos ou móveis destinados a proteger e desenvolver recursos aquáticos, à reabilitação de rios e lagos, incluindo zonas de reprodução, à facilitação da migração em ambos os sentidos da corrente para as espécies migradoras e ao acompanhamento científico dos projectos**◄**; estes últimos devem,
 
 a) Apresentar interesse colectivo;
 

@@ -6,7 +6,7 @@ São revogados, com efeitos a partir de 1 de Janeiro de 2000:
 
 — os n.^os^ 1, 2 e 3 do artigo 7.º e o artigo 7.ºB do Regulamento (CEE) n.º 3759/92,
 
-— o Regulamento (CEE) n.º 3140/82 ([^18^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#E0020)).
+— o Regulamento (CEE) n.º 3140/82 ([^19^](http://publications.europa.eu/resource/cellar/bff188b5-7aa5-4575-85c7-d13042e5b33e.0010.03/DOC_1#E0020)).
 
 Contudo, as disposições revogadas permanecerão aplicáveis às ajudas, acções e projectos aprovados até 31 de Dezembro de 1999.
 

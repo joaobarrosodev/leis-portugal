@@ -14,7 +14,7 @@ c) Demonstração de que as ajudas públicas são necessárias atendendo aos obj
 
 d) No respeitante à frota:
 
-i) indicadores sobre a evolução da frota relativamente aos objectivos dos planos de recuperação ou de gestão plurianuais,
+i) indicadores sobre a evolução da frota relativamente aos objectivos dos planos de recuperação ou de gestão,
 
 ii) técnicas e artes de pesca a privilegiar em caso de reorientação das actividades de pesca;
 

@@ -26,15 +26,17 @@ i) o navio de pesca ter um comprimento total de fora a fora entre 7 e 24 metros,
 
 ii) a transferência de propriedade não ocorrer no seio da mesma família, até ao segundo grau.
 
+e) No caso em que um plano de recuperação seja aprovado pelo Conselho ou em que medidas especiais ou de emergência sejam aprovadas pela Comissão ou por um ou mais Estados-Membros, os montantes máximos da ajuda referida nas alíneas b) e c) podem ser aumentados de 20 %. Além disso, o requisito de que o navio onde os membros da tripulação estiveram empregados tenha interrompido permanentemente as suas actividades, fixado na alínea b), não se aplicará.
+
 4. A autoridade de gestão tomará as disposições necessárias, em especial através de mecanismos de controlo adequados, para assegurar que:
 
 a) Os beneficiários da medida referida na alínea a) do n.º 3 abandonem definitivamente a profissão de pescador;
 
 b) O mesmo pescador não possa beneficiar de mais de uma das medidas referidas no n.º 3;
 
-c) O prémio referido na alínea b) do n.º 3 seja reembolsado *pro rata temporis*, sempre que o beneficiário regresse à profissão de pescador num prazo inferior a um ano após o pagamento do prémio a seu favor;
+c) O prémio referido nas alíneas alíneas b) e e) do n.º 3 seja reembolsado *pro rata temporis*, sempre que o beneficiário regresse à profissão de pescador num prazo inferior a um ano após o pagamento do prémio;
 
-i) O prémio referido na subalínea i) da alínea c) do n.º 3 concedido para fins de reconversão seja reembolsado *pro rota temporis* sempre que o beneficiário regresse à profissão de pescador num prazo inferior a cinco anos após o pagamento do prémio a seu favor; e
+i) O prémio referido na subalínea i) da alínea c) do n.º 3 concedido para fins de reconversão seja reembolsado [**►C2**](http://publications.europa.eu/resource/celex/32002R2369R%2802%29) *pro rata temporis* **◄** sempre que o beneficiário regresse à profissão de pescador num prazo inferior a cinco anos após o pagamento do prémio a seu favor; e
 
 ii) que o prémio a título da diversificação referida na subalínea ii) da alínea c) do n.º 3 contribua para a redução do esforço de pesca exercido pelos navios de pesca em que os beneficiários exercem as suas actividades;
 
