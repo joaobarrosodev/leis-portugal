@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-09-23 | Decreto n.º 46548 |
+| 1975-12-31 | Decreto n.º 785/75 |
