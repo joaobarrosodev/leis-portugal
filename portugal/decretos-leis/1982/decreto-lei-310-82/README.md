@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1982-08-03 | Decreto-Lei n.º 310/82 |
 | 1986-01-25 | Decreto-Lei n.º 12-A/86 |
 | 1988-03-15 | Decreto-Lei n.º 90/88 |
+| 1992-07-09 | Decreto-Lei n.º 128/92 |

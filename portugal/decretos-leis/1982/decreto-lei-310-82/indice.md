@@ -40,7 +40,7 @@
 
 [Artigo 17.º — (Perfil profissional do médico de saúde pública)](artigo-0017.md)
 
-[Artigo 18.º — (Graus)](artigo-0018.md)
+[Artigo 18.º — Graus](artigo-0018.md)
 
 [Artigo 19.º — (Formação do médico de saúde pública)](artigo-0019.md)
 
@@ -66,7 +66,7 @@
 
 [Artigo 27.º — (Denominação dos lugares e cargos)](artigo-0027.md)
 
-[Artigo 28.º — (Cargos e correspondentes habilitações de carreira)](artigo-0028.md)
+[Artigo 28.º — Cargos e correspondentes habilitações de carreira](artigo-0028.md)
 
 [Artigo 29.º — (Funções)](artigo-0029.md)
 
@@ -115,3 +115,9 @@
 [Artigo 45.º — (Interpretação)](artigo-0045.md)
 
 [Assinatura](assinatura.md)
+
+[QUADRO I](quadro-i/anexo.md)
+
+[QUADRO II](quadro-ii/anexo.md)
+
+[QUADRO III](quadro-iii/anexo.md)

@@ -24,11 +24,11 @@ a) 20 horas semanais;
 
 b) 24 horas semanais.
 
-7 - Os médicos da carreira que o desejarem, sob proposta do respectivo serviço e parecer favorável da direcção médica, podem optar pelo regime de dedicação exclusiva.
+7 - (Revogado.)
 
-8 - O número de médicos em regime de dedicação exclusiva em cada estabelecimento não poderá ser superior a 10% do total dos médicos do respectivo quadro, excepto mediante autorização conseguida ao estabelecimento por despacho do Ministro dos Assuntos Sociais.
+8 - (Revogado.)
 
-9 - A autorização do regime de dedicação exclusiva depende da aprovação pela direcção médica de um plano anual no domínio do desenvolvimento profissional ou de serviço, apresentado pelo candidato com o parecer favorável do serviço.
+9 - (Revogado.)
 
 10 - As prestações de trabalho dos médicos nos regimes dos n.os 2 e 3 podem ser distribuídas por mais de um estabelecimento oficial de saúde, desde que tais prestações de trabalho estejam previstas apenas num dos quadros.
 
@@ -41,3 +41,5 @@ b) 24 horas semanais.
 14 - Aos médicos do quadro a quem seja exigida permanente disponibilidade de atendimento será aplicado o regime de disponibilidade permanente, sob proposta da direcção médica e autorização do conselho de gerência, que o fará cessar assim que considere superada a circunstância que o motivou, sem prejuízo de os interessados poderem optar pela remuneração que usufruíam quando solicitados para este regime.
 
 15 - Os médicos integrados nos lugares dos quadros da carreira hospitalar, em regime de tempo complento, ou tempo completo prolongado, poderão, mediante protocolo de acordo com o conselho de gerência respectivo, utilizar o equipamento e instalações hospitalares para atendimento de doentes privados ou convencionados.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 150/89 - Diário da República n.º 105/1989, Série I de 1989-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1989-611728)
