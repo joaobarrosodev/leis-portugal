@@ -38,7 +38,7 @@
 
 [Artigo 12.º — Círculos eleitorais](artigo-0012.md)
 
-[Artigo 13.º — Número e distribuição de deputados](artigo-0013.md)
+[Artigo 13.º — (Número e distribuição de deputados)](artigo-0013.md)
 
 ### Capítulo II — Regime da eleição
 

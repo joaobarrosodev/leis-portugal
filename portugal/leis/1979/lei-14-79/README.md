@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-07-21 | Lei n.º 14-A/85 |
 | 1988-03-02 | Decreto-Lei n.º 55/88 |
 | 1989-07-18 | Lei n.º 5/89 |
+| 1990-07-29 | Lei n.º 18/90 |
