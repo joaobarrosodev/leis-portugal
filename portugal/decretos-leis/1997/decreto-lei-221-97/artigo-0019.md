@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Regime transitório
 
-Os encargos resultantes da execução do presente decreto-lei são satisfeitos no ano corrente por força das dotações para o Ministério do Ambiente.
+(Revogado.)
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), publicado em 2004-06-03.

@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Entrada em funcionamento
 
-1 - O presidente do Conselho, após a tomada de posse, deverá adoptar as providências necessárias à rápida constituição e entrada em funcionamento do Conselho.
+(Revogado.)
 
-2 - O Conselho deverá estar constituído no prazo de 90 dias a contar da entrada em vigor do presente decreto-lei e entrar em funcionamento nos 90 dias subsequentes, desde que estejam designados mais de metade dos seus membros.
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), publicado em 2004-06-03.
