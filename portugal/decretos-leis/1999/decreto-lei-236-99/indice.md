@@ -24,6 +24,8 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Artigo 9.º-A](artigo-0009-a.md)
+
 ### Capítulo III — Da Marinha
 
 [Artigo 10.º](artigo-0010.md)
@@ -780,15 +782,15 @@
 
 [Artigo 290.º — Condições de admissão](anexo/artigo-0290.md)
 
-[Artigo 291.º — Candidatura](anexo/artigo-0291.md)
-
-[Artigo 292.º — Designação e identificação dos militares](anexo/artigo-0292.md)
-
 [Artigo 293.º — Instrução militar](anexo/artigo-0293.md)
 
 [Artigo 294.º — Postos dos militares em instrução](anexo/artigo-0294.md)
 
+[Artigo 291.º — Candidatura](anexo/artigo-0291.md)
+
 [Artigo 295.º — Funções](anexo/artigo-0295.md)
+
+[Artigo 292.º — Designação e identificação dos militares](anexo/artigo-0292.md)
 
 [Artigo 296.º — Ingresso na categoria](anexo/artigo-0296.md)
 
@@ -812,14 +814,6 @@
 
 [Artigo 304.º — Postos](anexo/artigo-0304.md)
 
-[Artigo 305.º — Postos](anexo-iii/artigo-0305.md)
-
-[Artigo 306.º — Cursos de promoção](anexo-iii/artigo-0306.md)
-
-[Artigo 307.º — Reclassificação e mudança de categoria](anexo-iii/artigo-0307.md)
-
-[Artigo 308.º — Licença registada](anexo-iii/artigo-0308.md)
-
 ## Título III — Do regime de voluntariado
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
@@ -839,3 +833,11 @@
 [Anexo II — (a que se refere o artigo 228.º, n.º 2, do Estatuto)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o artigo 271.º, n.º 2, do Estatuto)](anexo-iii/anexo.md)
+
+[Artigo 305.º — Postos](anexo-iii/artigo-0305.md)
+
+[Artigo 306.º — Cursos de promoção](anexo-iii/artigo-0306.md)
+
+[Artigo 307.º — Reclassificação e mudança de categoria](anexo-iii/artigo-0307.md)
+
+[Artigo 308.º — Licença registada](anexo-iii/artigo-0308.md)
