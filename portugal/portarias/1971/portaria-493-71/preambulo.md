@@ -6,7 +6,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Saúde e Assistência
 
 1.º Ao provimento, exercício e remunerações dos lugares do quadro da sede e delegações do Instituto de Assistência Psiquiátrica passam a aplicar-se, a partir de 1 de Outubro de 1971, as regras das carreiras hospitalares, com as adaptações constantes da presente portaria.
 
-2.º Para efeito da aplicação das regras das carreiras hospitalares, os lugares do quadro do Instituto serão equiparados aos lugares correspondentes dos hospitais centrais.
+2.º Para efeito da aplicação das regras das carreiras hospitalares, os lugares dos quadros do Instituto de Assistência Psiquiátrica e suas delegações são, para efeito da aplicação da carreira de administração hospitalar, equiparados aos dos hospitais centrais com mais de 700 camas, e, para efeito de aplicação da carreira médica, o director do Instituto e delegados serão equiparados, respectivamente, a director e a director clínico de hospital com mais de 500 camas.
+
+> Alterado pelo/a [Portaria n.º 313/83](https://diariodarepublica.pt/dr/detalhe/portaria/313-1983-312590), publicado em 1983-03-26.
 
 3.º Os lugares da carreira de administração regem-se pelo disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 498/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1970-147443), de 24 de Outubro.
 
