@@ -1,0 +1,3 @@
+###### Artigo 10º — Medidas aplicáveis em caso de ultrapassagem dos limiares de alerta
+
+Quando são excedidos os limiares de alerta, os Estados-membros garantirão que são tomadas as medidas necessárias para informar o público (por exemplo, através da rádio, televisão ou imprensa). Os Estados-membros enviarão igualmente à Comissão, a título provisório, informações relativas aos níveis registados e à duração do episódio ou episódios de poluição no prazo máximo de três meses após a sua ocorrência. A lista das informações mínimas a divulgar ao público deverá ser elaborada conjuntamente com os limiares de alerta.
