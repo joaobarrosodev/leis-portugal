@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-10-26 | Decreto-Lei n.º 555/73 |
+| 2001-03-30 | leis-portugal (ato por identificar) |
