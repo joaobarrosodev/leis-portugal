@@ -44,9 +44,13 @@ l) Apoiar o normal desenvolvimento do ensino particular e cooperativo de âmbito
 
 m) Definir e promover sistemas de orientação escolar e profissional;
 
-n) Colaborar na definição de prioridades para a educação física e desporto escolar e coordenar as actividades neste domínio;
+n) (Revogada.)
 
-o) Coordenar a elaboração das provas de exame e de aferição e verificar o normal processo de avaliação dos alunos do ensino secundário;
+> Revogado pelo/a [Decreto-Lei n.º 165/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1996-241670), publicado em 1996-09-05, com efeitos a partir de 1996-09-10.
+
+o) (Revogada.)
+
+> Alterado pelo/a [Decreto-Lei n.º 229/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-1997-641995), publicado em 1997-08-30.
 
 p) Conceber e coordenar um sistema de educação recorrente de adultos, ao nível do ensino secundário;
 
