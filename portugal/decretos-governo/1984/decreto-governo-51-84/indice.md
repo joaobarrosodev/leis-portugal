@@ -21,3 +21,7 @@
 [Artigo 9.º](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
