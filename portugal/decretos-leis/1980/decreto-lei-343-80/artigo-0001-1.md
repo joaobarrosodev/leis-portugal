@@ -16,31 +16,15 @@ c) As indemnizações por expropriações não expressamente referidas no n.º 2
 
 6 - O disposto nas alíneas a) e b) do n.º 4 não impede a mobilização, por qualquer das formas previstas nos artigos 29.º e seguintes, dos títulos entregues em pagamento das indemnizações devidas pelas nacionalizações nele referidas.
 
-Art. 14.º O valor de cada acção ou parte de capital, para efeitos de indemnização definitiva, será determinado, relativamente a cada empresa, por despacho do Ministro das Finanças e do Plano, de acordo com o preceituado no [Decreto-Lei n.º 528/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/528-1976-431430), de 7 de Julho, em tudo o que não contrarie o disposto na presente lei.
+Art. 14.º (Revogado.)
 
 Art. 15.º O valor da indemnização definitiva devida pela nacionalização e expropriação de prédios ao abrigo da legislação sobre reforma agrária será fixado por despacho conjunto dos Ministros das Finanças e do Plano e da Agricultura e Pescas, de acordo com os princípios e regras a definir pelo Governo, nos termos do n.º 2 do artigo 37.º
 
-Art. 16.º - 1 - Sem prejuízo do recurso para outras instâncias competentes, a resolução de quaisquer litígios relativos à titularidade do direito à indemnização e à sua fixação, liquidação e efectivação poderá ser feita por comissões arbitrais.
+Art. 16.º (Revogado.)
 
-2 - As comissões arbitrais serão constituídas a requerimento dos titulares de direito à indemnização, dirigido ao Ministro das Finanças e do Plano, de acordo com os seguintes princípios:
+Art. 22.º - 1 - As misericórdias e outras instituições privadas de solidariedade social, as fundações e as cooperativas, bem como as congregações e associações religiosas, terão direito a receber indemnizações nos termos correspondentes à classe I, desde que provem a titularidade efectiva dos títulos ou bens à data da nacionalização, expropriação ou ocupação.
 
-a) Só pode haver uma comissão arbitral para os ex-sócios ou accionistas de uma mesma empresa nacionalizada;
-
-b) Só pode haver uma comissão arbitral para os comproprietários de um mesmo bem nacionalizado ou expropriado.
-
-3 - Cada comissão arbitral será constituída por três membros, sendo um representante do Governo, outro da parte litigante e o terceiro, que presidirá, um árbitro escolhido por mútuo acordo entre os dois primeiros.
-
-4 - O Governo designará o seu representante no prazo de trinta dias a contar da solicitação de constituição da comissão arbitral, devendo esta emitir a sua decisão no prazo máximo de sessenta dias após a sua entrada em funcionamento.
-
-5 - O Ministro das Finanças e do Plano fixará, por despacho, os emolumentos devidos ao árbitro presidente, os quais serão satisfeitos pelo litigante.
-
-6 - As decisões das comissões arbitrais terão validade após homologação, por despacho do Ministro das Finanças e do Plano, publicado na 2.ª série do Diário da República.
-
-7 - Dos despachos que recaiam sobre decisões das comissões arbitrais cabe recurso para o Supremo Tribunal Administrativo.
-
-8 - Os requerimentos visando a criação de comissões arbitrais só terão efeito se forem enviados ao Ministro das Finanças e do Plano no prazo de trinta dias a contar da data do despacho ou acto que seja causa de litígio.
-
-Art. 22.º - 1 - As misericórdias e outras instituições privadas de solidariedade social, as fundações e as cooperativas terão direito a receber indemnizações nos termos correspondentes à classe I, desde que provem a titularidade efectiva dos títulos ou bens à data da nacionalização, expropriação ou ocupação.
+> Alterado pelo/a [Lei n.º 36/81](https://diariodarepublica.pt/dr/detalhe/lei/36-1981-577899), publicado em 1981-08-31.
 
 2 - O disposto no número anterior poderá também ser aplicado, por despacho do Ministro das Finanças e do Plano, aos institutos públicos.
 
@@ -62,7 +46,9 @@ Art. 29.º - 1 - Para os efeitos da mobilização prevista no presente capítulo
 
 2 - ...
 
-3 - Para além do que se dispõe no n.º 5 do presente artigo e nos artigos 31.º, n.º 2, e 34.º, n.º 3, exceptuam-se ainda do disposto no n.º 1 as operações realizadas ao abrigo dos artigos 30.º e 35.º, para as quais poderão ser fixadas, pelo Governo, taxas mais favoráveis, tendo em conta, respectivamente, as necessidades orçamentais e a política habitacional.
+3 - Para além do que se dispõe no n.º 5 do presente artigo e nos artigos 31.º, n.º 2, 32.º, n.os 3 e 4, 33.º, n.os 3 e 4, e 34.º, n.º 3, exceptuam-se ainda do disposto no n.º 1 as operações realizadas ao abrigo dos artigos 30.º e 35.º, para as quais poderão ser fixadas, pelo Governo, taxas mais favoráveis, tendo em conta, respectivamente, as necessidades orçamentais e a política habitacional.
+
+> Alterado pelo/a [Lei n.º 36/81](https://diariodarepublica.pt/dr/detalhe/lei/36-1981-577899), publicado em 1981-08-31.
 
 4 - ...
 
@@ -70,34 +56,10 @@ Art. 29.º - 1 - Para os efeitos da mobilização prevista no presente capítulo
 
 Art. 31.º - 1 - Os titulares do direito à indemnização poderão também utilizar os títulos representativos desse direito para dação em pagamento de dívidas, contraídas antes da nacionalização ou expropriação, do titular do crédito à Caixa Geral de Aposentações ou outras instituições de previdência, ao Fundo de Desemprego ou a instituições de crédito.
 
-2 - A mobilização prevista no número anterior poderá efectuar-se imediatamente pelo valor nominal dos títulos.
+2 - Os titulares do direito à indemnização pela nacionalização ou expropriação de prédios ao abrigo da legislação sobre reforma agrária poderão também utilizar os títulos representativos desse direito para dação em pagamento de dívidas contraídas antes da nacionalização ou expropriação e relativas à actividade agrícola exercida nos prédios nacionalizados ou expropriados, provenientes de empréstimos concedidos ao titular pelo Ministério da Agricultura e Pescas ou por serviços nele integrados, por caixas de crédito agrícola mútuo, por empresas públicas ou por quaisquer instituições nacionalizadas.
 
-Art. 33.º - 1 - ...
+3 - A mobilização prevista nos números anteriores poderá efectuar-se imediatamente pelo valor nominal dos títulos.
 
-2 - Poderão ainda ser abrangidos igualmente para o efeito do disposto no n.º 1 os investimentos integráveis em contratos de desenvolvimento para a exportação, em contratos de viabilização ou em qualquer outra forma de intervenção contratual do Estado ou de entidade pública para o efeito por ele designada.
+> Alterado pelo/a [Lei n.º 36/81](https://diariodarepublica.pt/dr/detalhe/lei/36-1981-577899), publicado em 1981-08-31.
 
-3 - A mobilização dos títulos representativos do direito à indemnização, para efeitos dos investimentos referidos nos n.os 1 e 2, será regulamentada por portaria no prazo de noventa dias a contar da publicação do presente diploma.
-
-4 - O saneamento financeiro a considerar, ainda para o efeito do disposto no n.º 1, deverá ser acompanhado directa ou indirectamente pelo Estado, em condições a regular pelo Governo através de decreto-lei.
-
-5 - Para os efeitos do n.º 1, os titulares dos créditos a mobilizar deverão apresentar em qualquer instituição de crédito um projecto detalhado de investimento, acompanhado de estudos de natureza técnica, económica e financeira, cuja viabilidade deve ser expressamente reconhecida pela instituição de crédito.
-
-Art. 34.º - 1 - Em conformidade com a definição legal dos sectores vedados à iniciativa privada, e quando for de interesse para a economia nacional, poderá ser proposta, pelo Estado ou pelos indemnizados, a mobilização dos títulos representativos do direito à indemnização por troca com participação do Estado ou do sector público empresarial em sociedades privadas, podendo ser dada preferência:
-
-a) Aos indemnizados que sejam accionistas ou sócios das sociedades privadas de que se pretenda alienar partes de capital pertencentes ao sector público;
-
-b) Aos indemnizados que, na data da nacionalização, fossem accionistas ou sócios de empresas nacionalizadas, quando estas, naquela mesma data, detivessem partes de capital nas sociedades privadas em que haja participações do sector público cuja troca por títulos representativos do direito à indemnização se admita.
-
-2 - Serão fixadas por portaria dos Ministros das Finanças e do Plano e da tutela das empresas públicas proprietárias das participações as condições em que estas podem ser objecto de troca pelos títulos representativos do direito à indemnização.
-
-3 - A mobilização prevista no n.º 1 poderá efectuar-se imediatamente pelo valor nominal dos títulos.
-
-Art. 36.º Serão fixadas por portaria do Ministro das Finanças e do Plano as restantes condições a que deverão obedecer as diversas formas de mobilização dos títulos representativos do direito às indemnizações previstas nos artigos anteriores.
-
-Visto e aprovado em Conselho de Ministros de 6 de Agosto de 1980. - Francisco Sá Carneiro.
-
-Promulgado em 24 de Agosto de 1980.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
+> Revogado pelo/a [Decreto-Lei n.º 332/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-1991-304536), publicado em 1991-09-06, com efeitos a partir de 1991-09-11.
