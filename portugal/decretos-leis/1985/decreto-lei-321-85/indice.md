@@ -2,13 +2,13 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — (Emissão de títulos de participação)](artigo-0001.md)
+[Artigo 1.º — Emissão de títulos de participação](artigo-0001.md)
 
 [Artigo 2.º — (Designações)](artigo-0002.md)
 
 [Artigo 3.º — (Remuneração)](artigo-0003.md)
 
-[Artigo 4.º — (Reembolso)](artigo-0004.md)
+[Artigo 4.º — Reembolso](artigo-0004.md)
 
 [Artigo 5.º — (Equiparação de juro a capitais próprios)](artigo-0005.md)
 
