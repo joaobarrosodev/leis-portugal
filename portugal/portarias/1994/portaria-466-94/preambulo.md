@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Salir de Matos, município das Caldas da Rainha, com uma área de 1858,8750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Salir de Matos, município das Caldas da Rainha, com uma área de 1833,8750 ha.
+
+> Alterado pelo/a [Portaria n.º 956/94](https://diariodarepublica.pt/dr/detalhe/portaria/956-1994-624806), publicado em 1994-10-26.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Salir de Matos (registo no Instituto Florestal n.º 3.1224.92), com sede em Salir de Matos, Caldas da Rainha, a zona de caça associativa da freguesia de Salir de Matos (processo n.º 1537 do Instituto Florestal).
 
