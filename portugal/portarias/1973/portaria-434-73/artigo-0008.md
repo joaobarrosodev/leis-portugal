@@ -8,4 +8,6 @@
 
 4. No caso de o antigo superficiário assim o requerer, a comissão poderá fixar sumariamente um valor provisório para indemnização, do qual serão logo devidos dois terços.
 
-5. O pagamento pelo G. A. S. da indemnização de que trata este artigo poderá, ser feito em prestações distribuídas por um prazo máximo de cinco anos, pagando então o G. A. S. um juro anual de 6% sobre es quantias cujo pagamento seja diferido.
+5 - O pagamento pelo GAS da indemnização de que trata este artigo poderá ser feito em prestações distribuídas por um prazo máximo de 5 anos, pagando então o GAS um juro anual igual à taxa básica de desconto do Banco de Portugal acrescido de 1%.
+
+> Alterado pelo/a [Portaria n.º 489/83](https://diariodarepublica.pt/dr/detalhe/portaria/489-1983-311600), publicado em 1983-04-28.

@@ -6,8 +6,8 @@
 
 3. A prestação anual será paga, na sede do G. A. S., nos primeiros trinta dias do ano a que respeite; ou, 3-A. A prestação anual será paga em duodécimos, na sede do G. A. S., nos primeiros oito dias de cada mês.
 
-4. Pela mora no cumprimento vencer-se-ão juros à taxa anual de 12%; ou,
+4 - Pela mora no cumprimento vencer-se-ão juros à taxa anual igual à taxa básica de desconto do Banco de Portugal acrescida de 1%.
 
-4-A. Pela mora no cumprimento vencer-se-ão juros à taxa de 1% por cada mês ou fracção.
+> Alterado pelo/a [Portaria n.º 489/83](https://diariodarepublica.pt/dr/detalhe/portaria/489-1983-311600), publicado em 1983-04-28.
 
 5. O superficiário poderá antecipar, total ou parcialmente, o pagamento das prestações em dívida, não se aplicando então às prestações antecipadas o disposto no n.º 2 do presente artigo, salvo se a antecipação se fizer dentro do prazo de um ano antes da data em que se deva proceder à revisão do preço, nos termos do mesmo número.
