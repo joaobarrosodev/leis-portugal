@@ -34,7 +34,7 @@
 
 [Artigo 14.º — Data em que se consideram efectuados os pagamentos](artigo-0014.md)
 
-[Artigo 15.º — Pagamentos com meios não regularizados](artigo-0015.md)
+[Artigo 15.º — Pagamentos irregulares](artigo-0015.md)
 
 [Artigo 16.º — Pagamentos nas instituições de crédito, CTT e tesourarias](artigo-0016.md)
 
