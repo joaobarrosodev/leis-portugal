@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-06-06 | Decreto Regulamentar Regional n.º 11/89/M |
+| 1996-03-15 | leis-portugal (ato por identificar) |
