@@ -22,9 +22,9 @@ c) Curso de arte e tecnologias da comunicação audiovisual;
 
 d) Curso tecnológico de design de equipamento.
 
-2.º
+2.º - (Revogado.)
 
-Os cursos criados pela presente portaria são ministrados por unidades capitalizáveis, de acordo com os planos de estudo que constam dos mapas I, II, III e IV anexos ao presente diploma e que dele fazem parte integrante.
+> Alterado pelo/a [Portaria n.º 536/2004](https://diariodarepublica.pt/dr/detalhe/portaria/536-2004-270438), publicado em 2004-05-20.
 
 3.º
 
