@@ -1,7 +1,9 @@
 ###### Artigo 11.º — Seguro de responsabilidade civil
 
-1 - A entidade responsável pelos equipamentos desportivos deve celebrar um seguro de responsabilidade civil por danos causados aos utilizadores em virtude de deficientes condições de instalação e manutenção dos equipamentos desportivos.
+1 - A entidade responsável pelos equipamentos desportivos deve celebrar um contrato de seguro de responsabilidade civil que abranja o ressarcimento de danos causados aos utilizadores, designadamente em virtude de deficientes condições de instalação e manutenção dos referidos equipamentos.
 
-2 - O valor mínimo obrigatório do seguro referido no número anterior é fixado por portaria conjunta do Ministro das Finanças e do membro do Governo responsável pela área dos desportos.
+2 - As condições do contrato de seguro referido no número anterior e o valor mínimo do respectivo capital são fixados em portaria conjunta do Ministro das Finanças e do membro do Governo responsável pela área dos desportos.
 
 3 - Sem prejuízo do disposto no artigo 3.º do presente diploma, nos casos em que os equipamentos desportivos se encontrem instalados em estabelecimentos de educação e ensino, aplica-se o disposto no regulamento do seguro escolar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2004 - Diário da República n.º 88/2004, Série I-A de 2004-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2004-220753), em vigor a partir de 2004-04-15
