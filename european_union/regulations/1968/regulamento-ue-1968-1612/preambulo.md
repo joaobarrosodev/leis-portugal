@@ -1,20 +1,20 @@
-**Regulamento (CEE) nº 1612/68 do Conselho, de 15 de Outubro de 1968, relativo à livre circulação dos trabalhadores na Comunidade** *Jornal Oficial nº L 257 de 19/10/1968 p. 0002 - 0012 Edição especial finlandesa: Capítulo 5 Fascículo 1 p. 0033 Edição especial dinamarquesa: Série I Capítulo 1968(II) p. 0467 Edição especial sueca: Capítulo 5 Fascículo 1 p. 0033 Edição especial inglesa: Série I Capítulo 1968(II) p. 0475 Edição especial grega: Capítulo 05 Fascículo 1 p. 0033 Edição especial espanhola: Capítulo 05 Fascículo 1 p. 0077 Edição especial portuguesa: Capítulo 05 Fascículo 1 p. 0077*
+de 15 de Outubro de 1968
 
-REGULAMENTO (CEE) No 1612/68 DO CONSELHO de 15 de Outubro de 1968 relativo à livre circulação dos trabalhadores na Comunidade
+relativo à livre circulação dos trabalhadores na Comunidade
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 49o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 49.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu (1),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#E0002)),
 
 Considerando que a livre circulação dos trabalhadores deve ficar assegurada, na Comunidade, o mais tardar no termo do período de transição; que a realização deste objectivo implica a abolição entre os trabalhadores dos Estados-membros de toda e qualquer discriminação em razão da nacionalidade, no que diz respeito ao emprego, à remuneração e demais condições de trabalho, bem como o direito daqueles trabalhadores se deslocarem livremente na Comunidade para exercerem uma actividade assalariada, sem prejuízo das limitações justificadas por razões de ordem pública, segurança pública e saúde pública;
 
-Considerando que, em consequência nomeadamente da aceleração ocorrida no estabelecimento da união aduaneira, e a fim de se garantir a realização simultânea dos fundamentos essenciais da Comunidade, á conveniente adoptar as disposições que permitam atingir os objectivos fixados nos artigos 48o e 49o do Tratado no domínio da livre circulação e aperfeiçoar as medidas tomadas sucessivamente no âmbito do Regulamento no 15 relativo às primeiras medidas para a realização da livre circulação dos trabalhadores na Comunidade (3) e do Regulamento no 38/64/CEE do Conselho, de 25 de Março de 1964, relativo à livre circulação dos trabalhadores na Comunidade (4);
+Considerando que, em consequência nomeadamente da aceleração ocorrida no estabelecimento da união aduaneira, e a fim de se garantir a realização simultânea dos fundamentos essenciais da Comunidade, á conveniente adoptar as disposições que permitam atingir os objectivos fixados nos artigos 48.º e 49.º do Tratado no domínio da livre circulação e aperfeiçoar as medidas tomadas sucessivamente no âmbito do Regulamento n.º 15 relativo às primeiras medidas para a realização da livre circulação dos trabalhadores na Comunidade ([^3^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#E0003)) e do Regulamento n.º 38/64/CEE do Conselho, de 25 de Março de 1964, relativo à livre circulação dos trabalhadores na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#E0004));
 
 Considerando que a livre circulação constitui para os trabalhadores e para as suas famílias um direito fundamental; que a mobilidade da mão-de-obra na Comunidade deve ser para o trabalhador um dos meios de garantir a possibilidade de melhorar as suas condições de vida e de trabalho e de facilitar a sua promoção social, contribuindo simultaneamente para a satisfação das necessidades decorrentes da economia dos Estados-membros; que á conveniente afirmar o direito de todos os trabalhadores dos Estados-membros de exercerem a actividade de sua escolha na Comunidade;
 
@@ -28,6 +28,6 @@ Considerando que é necessário reforçar os mecanismos de contacto e compensaç
 
 Considerando que existem laços estreitos entre a livre circulação dos trabalhadores, o emprego e a formação profissional na medida em que esta tende a colocar os trabalhadores em condições de responder a ofertas de emprego concretas, feitas noutras regiões da Comunidade; que estes laços obrigam a estudar os problemas relacionados com esta matéria já não isoladamente, mas nas suas relações de interdependência, tendo também em conta os problemas de emprego a nível regional e que se torna, portanto, necessário orientar os esforços dos Estados-membros para o estabelecimento de uma coordenação comunitária da sua política de emprego;
 
-Considerando que o Conselho, por Decisão de 15 de Outubro de 1968 (5), tornou aplicáveis aos departamentos franceses ultramarinos os artigos 48o e 49o do Tratado, bem como as disposições adoptadas em sua execução,
+Considerando que o Conselho, por Decisão de 15 de Outubro de 1968 ([^5^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#E0005)), tornou aplicáveis aos departamentos franceses ultramarinos os artigos 48.º e 49.º do Tratado, bem como as disposições adoptadas em sua execução,
 
 ADOPTOU O PRESENTE REGULAMENTO:

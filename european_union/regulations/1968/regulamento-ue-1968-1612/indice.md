@@ -2,130 +2,170 @@
 
 [preambulo](preambulo.md)
 
-## PARTE I — DO EMPREGO E DA FAMÍLIA DOS TRABALHADORES
+## PARTE I
 
-## TÍTULO I — Do acesso ao emprego
+### DO EMPREGO E DA FAMÍLIA DOS TRABALHADORES
 
-[Artigo 1o](artigo-0001-o.md)
+## TÍTULO I
 
-[Artigo 2o](artigo-0002-o.md)
+### Do acesso ao emprego
 
-[Artigo 3o](artigo-0003-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 4o](artigo-0004-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 5o](artigo-0005-o.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 6o](artigo-0006-o.md)
+[Artigo 4.º](artigo-0004.md)
 
-## TÍTULO II — Do exercício do emprego e da igualdade de tratamento
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 7o](artigo-0007-o.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 8o](artigo-0008-o.md)
+## TÍTULO II
 
-[Artigo 9o](artigo-0009-o.md)
+### Do exercício do emprego e da igualdade de tratamento
 
-## TÍTULO III — Da família dos trabalhadores
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 10o](artigo-0010-o.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 11o](artigo-0011-o.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 12o](artigo-0012-o.md)
+## TÍTULO III
 
-## PARTE II — DO CONTACTO E COMPENSAÇÃO DAS OFERTAS E PEDIDOS DE EMPREGO
+### Da família dos trabalhadores
 
-## TÍTULO I — Da colaboração entre os Estados-membros e com a Comissão
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 13o](artigo-0013-o.md)
+## PARTE II
 
-[Artigo 14o](artigo-0014-o.md)
+### DO CONTACTO E COMPENSAÇÃO DAS OFERTAS E PEDIDOS DE EMPREGO
 
-## TÍTULO II — Do mecanismo de compensação
+## TÍTULO I
 
-[Artigo 15o](artigo-0015-o.md)
+### Da colaboração entre os Estados-membros e com a Comissão
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 18o](artigo-0018-o.md)
+## TÍTULO II
 
-## TÍTULO III — Das medidas reguladoras do equilíbrio no mercado de trabalho
+### Do mecanismo de compensação
 
-[Artigo 19o](artigo-0019-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 20o](artigo-0020-o.md)
+[Artigo 16.º](artigo-0016.md)
 
-## TÍTULO IV — Do Gabinete Europeu de Coordenação
+[Artigo 17.º](artigo-0017.md)
 
-[Artigo 21o](artigo-0021-o.md)
+[Artigo 18.º](artigo-0018.md)
 
-[Artigo 22o](artigo-0022-o.md)
+## TÍTULO III
 
-[Artigo 23o](artigo-0023-o.md)
+### Das medidas reguladoras do equilíbrio no mercado de trabalho
 
-[PARTE III](parte-iii.md)
+[Artigo 19.º](artigo-0019.md)
 
-## TÍTULO I — Do Comité Consultivo
+## TÍTULO IV
 
-[Artigo 24o](artigo-0024-o.md)
+### Do Gabinete Europeu de Coordenação
 
-[Artigo 25o — Ao Comité Consultivo cabe nomeadamente,](artigo-0025-o.md)
+[Artigo 21.º](artigo-0021.md)
 
-[Artigo 26o](artigo-0026-o.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Artigo 27o](artigo-0027-o.md)
+[Artigo 23.º](artigo-0023.md)
 
-[Artigo 28o](artigo-0028-o.md)
+## PARTE III
 
-[Artigo 29o](artigo-0029-o.md)
+### DOS ORGANISMOS ENCARREGADOS DE ASSEGURAR UMA ESTREITA COLABORAÇÃO ENTRE OS ESTADOS-MEMBROS EM MATÉRIA DE LIVRE CIRCULAÇÃO E DE EMPREGO DOS TRABALHADORES
 
-[Artigo 30o](artigo-0030-o.md)
+## TÍTULO I
 
-[Artigo 31o](artigo-0031-o.md)
+### Do Comité Consultivo
 
-## TÍTULO II — Do Comité Técnico
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 32o](artigo-0032-o.md)
+[Artigo 25.º](artigo-0025.md)
 
-[Artigo 33o](artigo-0033-o.md)
+[Artigo 26.º](artigo-0026.md)
 
-[Artigo 34o](artigo-0034-o.md)
+[Artigo 27.º](artigo-0027.md)
 
-[Artigo 35o](artigo-0035-o.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 36o](artigo-0036-o.md)
+[Artigo 29.º](artigo-0029.md)
 
-[Artigo 37o](artigo-0037-o.md)
+[Artigo 30.º](artigo-0030.md)
 
-## PARTE IV — DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+[Artigo 31.º](artigo-0031.md)
 
-## TÍTULO I — Disposições transitórias
+## TÍTULO II
 
-[Artigo 38o](artigo-0038-o.md)
+### Do Comité Técnico
 
-[Artigo 39o](artigo-0039-o.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 40o](artigo-0040-o.md)
+[Artigo 33.º](artigo-0033.md)
 
-[Artigo 41o](artigo-0041-o.md)
+[Artigo 34.º](artigo-0034.md)
 
-## TÍTULO II — Disposições finais
+[Artigo 35.º](artigo-0035.md)
 
-[Artigo 42o](artigo-0042-o.md)
+[Artigo 36.º](artigo-0036.md)
 
-[Artigo 43o](artigo-0043-o.md)
+[Artigo 37.º](artigo-0037.md)
 
-[Artigo 44o](artigo-0044-o.md)
+## PARTE IV
 
-[Artigo 45o](artigo-0045-o.md)
+### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
-[Artigo 46o](artigo-0046-o.md)
+## TÍTULO I
 
-[Artigo 47o](artigo-0047-o.md)
+### Disposições transitórias
 
-[Artigo 48o](artigo-0048-o.md)
+[Artigo 38.º](artigo-0038.md)
 
-[ANEXO](anexo/anexo.md)
+[Artigo 39.º](artigo-0039.md)
+
+[Artigo 40.º](artigo-0040.md)
+
+[Artigo 41.º](artigo-0041.md)
+
+## TÍTULO II
+
+### Disposições finais
+
+[Artigo 42.º](artigo-0042.md)
+
+[Artigo 43.º](artigo-0043.md)
+
+[Artigo 44.º](artigo-0044.md)
+
+[Artigo 45.º](artigo-0045.md)
+
+[Artigo 46.º](artigo-0046.md)
+
+[Artigo 47.º](artigo-0047.md)
+
+[Artigo 48.º](artigo-0048.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0001)) JO n.º 268 de 6. 11. 1967, p. 9.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0002)) JO n.º 298 de 7. 12. 1967, p. 10.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0003)) JO n.º 57 de 26. 8. 1961, p. 1073/61.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0004)) JO n.º 62 de 17. 4. 1964, p. 965/64.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0005)) JO n.º L 257 de 19. 10. 1968, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0006)) JO n.º 159 de 2. 11. 1963, p. 2661/63.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0007)) JO n.º L 257 de 19. 10. 1968, p. 13.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/f0a68ebf-7e90-4168-a1c0-85ca7d44d980.0018.03/DOC_1#src.E0008)) JO n.º 62 de 17. 4. 1964, p. 981/64.
