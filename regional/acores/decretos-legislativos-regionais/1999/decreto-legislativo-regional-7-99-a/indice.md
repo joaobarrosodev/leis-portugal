@@ -8,7 +8,7 @@
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
-[Artigo 2.º — Atribuições genéricas](artigo-0002.md)
+[Artigo 2.º — Atribuições](artigo-0002.md)
 
 [Artigo 3.º — Atribuições específicas](artigo-0003.md)
 
@@ -46,7 +46,7 @@
 
 [Artigo 16.º — Disponibilidade permanente nas situações de emergência](artigo-0016.md)
 
-[Artigo 17.º — Colaboração de militares](artigo-0017.md)
+[Artigo 17.º — Colaboração de militares e elementos das forças de segurança](artigo-0017.md)
 
 [Artigo 18.º — Requisição de pessoal pertencente a organizações de beneficência](artigo-0018.md)
 
