@@ -1,0 +1,17 @@
+###### Artigo 96.º — Introdução fraudulenta no consumo
+
+1 - Quem, com intenção de se subtrair ao pagamento dos impostos especiais sobre o álcool e as bebidas alcoólicas, produtos petrolíferos ou tabaco:
+
+a) Introduzir no consumo produtos tributáveis sem o cumprimento das formalidades legalmente exigidas;
+
+b) Produzir, receber, armazenar, expedir, transportar, detiver ou consumir produtos tributáveis, em regime suspensivo, sem o cumprimento das formalidades legalmente exigidas;
+
+c) Receber, armazenar, expedir, transportar, detiver ou consumir produtos tributáveis, já introduzidos no consumo noutro Estado membro, sem o cumprimento das formalidades legalmente exigidas;
+
+d) Introduzir no consumo, detiver ou consumir produtos tributáveis com violação das normas nacionais ou comunitárias aplicáveis em matéria de marcação, coloração, desnaturação ou selagem;
+
+e) Introduzir no consumo, detiver ou consumir produtos tributáveis destinados a consumo noutra parcela do território nacional ou com fiscalidade diferenciada;
+
+é punido com pena de prisão até três anos ou com pena de multa até 360 dias, se o valor da prestação tributária em falta for superior a (euro) 7500 ou, não havendo lugar a prestação tributária, se os produtos objecto da infracção forem de valor líquido de imposto superior a (euro) 25000.
+
+2 - A tentativa é punível.
