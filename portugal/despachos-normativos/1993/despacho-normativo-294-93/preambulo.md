@@ -1,4 +1,6 @@
-Considerando que o assessor do quadro permanente da Direcção-Geral de Viação Dr. Eugénio da Costa Fonseca cessou, em 29 de Maio de 1993, as funções de director de serviço que vinha exercendo na referida Direcção-Geral desde 14 de Fevereiro de 1980;
+Considerando que o assessor do quadro permanente da Direcção-Geral de Viação Dr. António Eugênio da Costa Fonseca cessou, em 29 de Maio de 1993, as funções de director de serviço que vinha exercendo na referida Direcção-Geral desde 14 de Fevereiro de 1980;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 208/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/208-1993-664518), publicado em 1993-10-30.
 
 Considerando que, desde 21 de Abril de 1977, o referido assessor desempenhou, sem interrupção, cargos dirigentes e que, naquela data, era titular da categoria de técnico superior principal com antiguidade reportada a 6 de Dezembro de 1974;
 
