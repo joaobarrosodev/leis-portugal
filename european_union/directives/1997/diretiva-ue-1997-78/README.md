@@ -1,0 +1,16 @@
+# Directiva 97/78/CE do Conselho de 18 de Dezembro de 1997
+
+Directiva 97/78/CE do Conselho de 18 de Dezembro de 1997 que fixa os princípios relativos à organização dos controlos
+
+- Identificador: `eu:celex:31997L0078:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A01997L0078-20191214)
+- Registo no leis-portugal: `data/european_union/directives/1997/diretiva-ue-1997-78.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-01-30 | Directiva 97/78/CE do Conselho de 18 de Dezembro de 1997 |
