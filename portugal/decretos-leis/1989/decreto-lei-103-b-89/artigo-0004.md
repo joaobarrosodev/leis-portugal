@@ -9,3 +9,5 @@
 4 - As verbas referidas nos termos do número anterior serão transferidas mensalmente para a EDP.
 
 5 - A retenção prevista no n.º 3 reporta-se a 1 de Abril, incide sobre os montantes previstos no mesmo dispositivo e efectiva-se a partir de 1 de Julho, redistribuindo-se pelo 2.º semestre os valores correspondentes aos nove meses.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, 2º Suplemento, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
