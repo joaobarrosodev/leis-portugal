@@ -1,6 +1,6 @@
 ###### Artigo 47.º — Beneficiários e condições de acesso
 
-1 - Podem beneficiar de indemnizações compensatórias os agricultores a título principal que residam, ou tenham a sua sede, em região desfavorecida e explorem, pelo menos, 2 ha de superfície agrícola útil.
+1 - Podem beneficiar de indemnizações compensatórias os agricultores a título principal que residam, ou tenham a sua sede, em região desfavorecida e explorem, pelo menos, 2 ha de superfície agrícola útil ou, até 31 de Dezembro de 1997, 1 ha de superfície agrícola útil.
 
 2 - Para efeitos de atribuição de ajudas, os beneficiários devem comprometer-se a manter a actividade agrícola e ou pecuária durante pelo menos cinco anos a contar do primeiro pagamento de uma indemnização compensatória.
 
@@ -33,3 +33,5 @@ d) Passe a receber uma pensão de reforma ou de invalidez;
 e) Cesse a actividade agrícola ao abrigo do Regulamento (CEE) n.º 2079/92, do Conselho, de 30 de Junho.
 
 10 - Em caso de divergência entre as áreas e ou animais declarados e os efectivamente controlados, as penalizações a aplicar são as previstas no Regulamento (CEE) n.º 3887/92, da Comissão, de 23 de Dezembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10-H/98 - Diário da República n.º 125/1998, 3º Suplemento, Série I-B de 1998-05-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-h-1998-248869), em vigor a partir de 1998-05-30
