@@ -30,7 +30,13 @@ c) Para os automóveis antigos de que trata a alínea d) - 2000 km de percurso e
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1978/06/14800/11681173.pdf)
 
-5.º - É fixado em 50$00, a título de reembolso do custo do papel e impressão, o preço dos títulos de isenção modelo n.º 1 e dos dísticos modelos n.os 2 e 7.
+5.º A título de reembolso do custo do papel e impressão, são fixados:
+
+a) Em 60$00, o preço dos títulos de isenção modelo n.º 1 e dos dísticos modelos n.os 2 e 7;
+
+b) Em 2$50, o preço das declarações modelo n.º 11.
+
+> Alterado pelo/a [Portaria n.º 448/79](https://diariodarepublica.pt/dr/detalhe/portaria/448-1979-378767), publicado em 1979-08-22.
 
 6.º - 1 - Em conformidade com o disposto no artigo 2.º do [Decreto-Lei n.º 143/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-1978-426138), de 12 de Junho, são aprovados os impressos modelos n.os 1 a 11, que ficam fazendo parte do Regulamento do Imposto sobre Veículos, aprovado pelo mesmo decreto-lei, e da presente portaria.
 
