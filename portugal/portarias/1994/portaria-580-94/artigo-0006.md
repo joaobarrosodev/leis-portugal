@@ -15,3 +15,7 @@ e) Investimentos ligados, a título principal, à comercialização ou transform
 f) Material de duração média inferior a um ano;
 
 g) Imposto sobre o valor acrescentado (IVA) recuperável pelo beneficiário.
+
+h) Os trabalhos iniciados antes da apresentação da candidatura.
+
+> Alterado pelo/a [Portaria n.º 429/98](https://diariodarepublica.pt/dr/detalhe/portaria/429-1998-428625), publicado em 1998-07-25.
