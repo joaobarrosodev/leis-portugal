@@ -894,7 +894,7 @@
 
 [Artigo 350.º — Deliberação](anexo/artigo-0350.md)
 
-[Artigo 351.º — (Registo)](anexo/artigo-0351.md)
+[Artigo 351.º — Registo](anexo/artigo-0351.md)
 
 [Artigo 352.º — Títulos de obrigações](anexo/artigo-0352.md)
 
