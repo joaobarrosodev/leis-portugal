@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 319-A/76
+
+Regulamenta a eleição do Presidente da República
+
+- Identificador: `pt:dre:655916:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1976-34568075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1976/decreto-lei-319-a-76.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1976-05-03 | Decreto-Lei n.º 319-A/76 |
