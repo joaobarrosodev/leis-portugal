@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 28/2004
+
+Estabelece o novo regime jurídico de protecção social na eventualidade doença, no âmbito do subsistema previdencial
+
+- Identificador: `pt:dre:592342:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34545075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2004/decreto-lei-28-2004.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2004-02-04 | Decreto-Lei n.º 28/2004 |
