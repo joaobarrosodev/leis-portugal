@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Santo Isidoro, município de Mafra, com uma área de 1926,0820 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Santo Isodoro, município de Mafra, com a área de 1055,1377 ha.
+
+> Alterado pelo/a [Portaria n.º 957/97](https://diariodarepublica.pt/dr/detalhe/portaria/957-1997-650312), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 957/97](https://diariodarepublica.pt/dr/detalhe/portaria/957-1997-650312), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores da Freguesia de Santo Isidoro (registo no Instituto Florestal n.º 3.1199.92), com sede na Avenida das Laranjeiras, Mafra, a zona de caça associativa de Santo Isidoro (processo n.º 1361 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 5 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/162b02/00190019.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48984899.pdf)
