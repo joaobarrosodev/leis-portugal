@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Vidais e Landal, município das Caldas da Rainha, com uma área de 2978,4375 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Vidais e Landal, município das Caldas da Rainha, com a área de 2584,4375 ha.
+
+> Alterado pelo/a [Portaria n.º 752/97](https://diariodarepublica.pt/dr/detalhe/portaria/752-1997-194612), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 752/97](https://diariodarepublica.pt/dr/detalhe/portaria/752-1997-194612), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores de Caldas da Rainha (registo no Instituto Florestal n.º 3.125.87), com sede na Avenida da Independência Nacional, 19, 7.º, esquerdo, Caldas da Rainha, a zona de caça associativa das freguesias de Vidais e Landal (processo n.º 1474 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01020103.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/198b00/44814482.pdf)
