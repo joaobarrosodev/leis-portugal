@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-09-18 | Lei n.º 169/99 |
+| 2002-01-16 | Lei n.º 5-A/2002 |

@@ -16,29 +16,33 @@ f) Deliberar sobre a constituição de delegações, comissões ou grupos de tra
 
 g) Solicitar e receber informação, através da mesa, sobre assuntos de interesse para a freguesia e sobre a execução de deliberações anteriores, a pedido de qualquer membro em qualquer momento;
 
-h) Estabelecer as normas gerais de administração do património da freguesia ou sob sua jurisdição;
+h) Apreciar a recusa, por acção ou omissão, de quaisquer informações e documentos, por parte da junta de freguesia ou dos seus membros, que obstem à realização de acções de acompanhamento e fiscalização;
 
-i) Deliberar sobre a administração das águas públicas que por lei estejam sob jurisdição da freguesia;
+i) Estabelecer as normas gerais de administração do património da freguesia ou sob sua jurisdição;
 
-j) Aceitar doações, legados e heranças a benefício de inventário;
+j) Deliberar sobre a administração das águas públicas que por lei estejam sob jurisdição da freguesia;
 
-l) Discutir, a pedido de quaisquer dos titulares do direito de oposição, o relatório a que se refere o Estatuto do Direito de Oposição;
+l) Aceitar doações, legados e heranças a benefício de inventário;
 
-m) Conhecer e tomar posição sobre os relatórios definitivos, resultantes de acções tutelares ou de auditorias executadas sobre a actividade dos órgãos e serviços da freguesia;
+m) Discutir, a pedido de quaisquer dos titulares do direito de oposição, o relatório a que se refere o Estatuto do Direito de Oposição;
 
-n) Apreciar, em cada uma das sessões ordinárias, uma informação escrita do presidente da junta acerca da actividade por si ou pela junta exercida, no âmbito da competência própria ou delegada, bem como da situação financeira da freguesia, informação essa que deve ser enviada ao presidente da mesa da assembleia, com a antecedência de cinco dias sobre a data de início da sessão;
+n) Conhecer e tomar posição sobre os relatórios definitivos, resultantes de acções tutelares ou de auditorias executadas sobre a actividade dos órgãos e serviços da freguesia;
 
-o) Votar moções de censura à junta de freguesia, em avaliação da acção desenvolvida pela mesma ou por qualquer dos seus membros;
+o) Apreciar, em cada uma das sessões ordinárias, uma informação escrita do presidente da junta acerca da actividade por si ou pela junta exercida, no âmbito da competência própria ou delegada, bem como da situação financeira da freguesia, informação essa que deve ser enviada ao presidente da mesa da assembleia, com a antecedência de cinco dias sobre a data de início da sessão;
 
-p) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a freguesia, por sua iniciativa ou por solicitação da junta;
+p) Votar moções de censura à junta de freguesia, em avaliação da acção desenvolvida pela mesma ou por qualquer dos seus membros, no âmbito do exercício das respectivas competências;
 
-q) Exercer os demais poderes conferidos por lei.
+q) Aprovar referendos locais, sob proposta, quer de membros da assembleia, quer da junta, quer da câmara municipal, quer dos cidadãos eleitores, nos termos da lei;
+
+r) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a freguesia, por sua iniciativa ou por solicitação da junta;
+
+s) Exercer os demais poderes conferidos por lei.
 
 2 - Compete ainda à assembleia de freguesia, sob proposta da junta:
 
 a) Aprovar as opções do plano, a proposta de orçamento e as suas revisões;
 
-b) Apreciar e votar o relatório de actividades e os documentos de prestação de contas;
+b) Apreciar o inventário de todos os bens, direitos e obrigações patrimoniais e respectiva avaliação, bem como apreciar e votar os documentos de prestação de contas;
 
 c) Autorizar a junta a contrair empréstimos de curto prazo e a proceder a aberturas de crédito, nos termos da lei;
 
@@ -50,9 +54,9 @@ f) Autorizar a freguesia a associar-se com outras, nos termos da lei;
 
 g) Autorizar a freguesia a estabelecer formas de cooperação com entidades públicas ou privadas, no âmbito das suas atribuições;
 
-h) Deliberar, nos casos previstos nos n.os 3 e 4 do artigo 27.º, sobre o exercício de funções a tempo inteiro ou a meio tempo do presidente da junta;
+h) Verificar a conformidade dos requisitos previstos no n.º 3 do artigo 27.º sobre o exercício de funções a meio tempo ou a tempo inteiro do presidente da junta;
 
-i) Autorizar expressamente a aquisição, alienação ou oneração de bens imóveis de valor superior a 200 vezes o índice 100 das carreiras do regime geral do sistema remuneratório da função pública, fixando as respectivas condições gerais, que podem incluir, nomeadamente, a hasta pública;
+i) Autorizar expressamente a aquisição, alienação ou oneração de bens imóveis de valor superior ao limite fixado para a junta de freguesia, fixando as respectivas condições gerais, que podem incluir, nomeadamente, a hasta pública;
 
 j) Aprovar posturas e regulamentos;
 
@@ -70,8 +74,10 @@ q) Estabelecer, após parecer da Comissão de Heráldica da Associação dos Arq
 
 3 - A acção de fiscalização mencionada na alínea e) do n.º 1 consiste numa apreciação casuística, posterior à respectiva prática, dos actos da junta de freguesia.
 
-4 - Não podem ser alteradas, mas apenas aprovadas ou rejeitadas pela assembleia de freguesia, as propostas apresentadas pela junta e referidas nas alíneas a), b), i) e n) do n.º 2, devendo a rejeição ser devidamente fundamentada, sem prejuízo de a junta poder vir a acolher, no todo ou em parte, sugestões feitas pela assembleia.
+4 - Não podem ser alteradas, mas apenas aprovadas ou rejeitadas, as propostas apresentadas pela junta e referidas nas alíneas a), i) e n) do n.º 2, bem como os documentos submetidos a apreciação, referidos na alínea b) do mesmo número, devendo a rejeição ser devidamente fundamentada, sem prejuízo de a junta poder vir a acolher, no todo ou em parte, sugestões feitas pela assembleia.
 
-5 - As deliberações previstas nas alíneas o) do n.º 1 e h) do n.º 2 só são eficazes quando tomadas por maioria absoluta dos membros em efectividade de funções, não podendo ser apresentada nova proposta sobre a mesma matéria no ano em que a deliberação tenha ocorrido, quando a mesma tenha sido recusada ou não tenha reunido condições de eficácia.
+5 - A deliberação prevista na alínea p) do n.º 1 só é eficaz quando tomada por maioria absoluta dos membros em efectividade de funções, não podendo ser apresentada nova proposta sobre a mesma matéria no ano em que a deliberação tenha ocorrido, quando a mesma tenha sido recusada ou não tenha reunido condições de eficácia.
 
 6 - A assembleia de freguesia, no exercício das respectivas competências, é apoiada administrativamente, sempre que necessário, por funcionários dos serviços da autarquia, se existirem, designados pelo respectivo órgão executivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16

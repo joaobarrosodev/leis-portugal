@@ -28,7 +28,9 @@
 
 [Artigo 9.º — Primeira reunião](artigo-0009.md)
 
-[Artigo 10.º — Mesa](artigo-0010.md)
+[Artigo 10.º — Composição da mesa](artigo-0010.md)
+
+[Artigo 10.º-A — Competências da mesa](artigo-0010-a.md)
 
 [Artigo 11.º — Alteração da composição](artigo-0011.md)
 
@@ -110,7 +112,11 @@
 
 [Artigo 45.º — Primeira reunião](artigo-0045.md)
 
-[Artigo 46.º — Mesa](artigo-0046.md)
+[Artigo 46.º — Composição da mesa](artigo-0046.md)
+
+[Artigo 46.º-A — Competências da mesa](artigo-0046-a.md)
+
+[Artigo 46.º-B — Grupos municipais](artigo-0046-b.md)
 
 [Artigo 47.º — Alteração da composição da assembleia](artigo-0047.md)
 
@@ -123,6 +129,8 @@
 [Artigo 51.º — Participação de eleitores](artigo-0051.md)
 
 [Artigo 52.º — Duração das sessões](artigo-0052.md)
+
+[Artigo 52.º-A — Instalação e funcionamento](artigo-0052-a.md)
 
 [Artigo 53.º — Competências](artigo-0053.md)
 
@@ -222,6 +230,10 @@
 
 [Artigo 99.º — Impossibilidade de realização de eleições intercalares](artigo-0099.md)
 
+[Artigo 99.º-A — Prazos](artigo-0099-a.md)
+
+[Artigo 99.º-B — Regiões Autónomas](artigo-0099-b.md)
+
 ### Capítulo VI — Disposições finais e transitórias
 
 [Artigo 100.º — Norma revogatória](artigo-0100.md)
@@ -229,3 +241,5 @@
 [Artigo 101.º — Produção de efeitos](artigo-0101.md)
 
 [Artigo 102.º — Entrada em vigor](artigo-0102.md)
+
+[Assinatura](assinatura.md)

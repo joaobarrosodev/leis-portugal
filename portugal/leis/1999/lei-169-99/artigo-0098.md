@@ -5,3 +5,5 @@
 2 - As certidões referidas no número anterior são passadas no prazo de oito dias pela comissão recenseadora respectiva e estão isentas de quaisquer taxas, emolumentos e do imposto do selo.
 
 3 - A apresentação do pedido das certidões deve ser acompanhada de uma lista contendo as assinaturas, bem como dos bilhetes de identidade, dos cidadãos que pretendem requerer a convocação da sessão extraordinária.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16

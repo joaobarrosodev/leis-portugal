@@ -2,4 +2,6 @@
 
 1 - A assembleia municipal tem anualmente cinco sessões ordinárias, em Fevereiro, Abril, Junho, Setembro e Novembro ou Dezembro, que são convocadas por edital e por carta com aviso de recepção ou através de protocolo com, pelo menos, oito dias de antecedência.
 
-2 - A segunda e a quinta sessões destinam-se, respectivamente, à apreciação do relatório e documentos de prestação de contas e à aprovação das opções do plano e da proposta do orçamento, salvo o disposto no artigo 88.º
+2 - A segunda e a quinta sessões destinam-se, respectivamente, à apreciação do inventário de todos os bens, direitos e obrigações patrimoniais e respectiva avaliação e ainda à apreciação e votação dos documentos de prestação de contas, bem como à aprovação das opções do plano e da proposta do orçamento, salvo o disposto no artigo 88.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16
