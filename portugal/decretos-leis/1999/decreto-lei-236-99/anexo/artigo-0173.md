@@ -1,4 +1,4 @@
-###### Artigo 174.º — Adido ao quadro
+###### Artigo 173.º — Adido ao quadro
 
 1 - Considera-se adido ao quadro o militar no activo que se encontre em comissão especial, inactividade temporária ou licença ilimitada.
 
@@ -33,3 +33,5 @@ n) Seja considerado desertor, prisioneiro de guerra ou desaparecido;
 o) Quando colocado nessa situação por expressa disposição legal.
 
 3 - O militar adido ao quadro não é contado nos efectivos do respectivo quadro especial.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

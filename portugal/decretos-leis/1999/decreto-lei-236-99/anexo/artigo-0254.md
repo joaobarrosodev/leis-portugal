@@ -1,4 +1,4 @@
-###### Artigo 255.º — Condições especiais de promoção dos oficiais engenheiros e de recursos humanos e financeiros
+###### Artigo 254.º — Condições especiais de promoção dos oficiais engenheiros e de recursos humanos e financeiros
 
 1 - As condições especiais de promoção dos oficiais engenheiros e de recursos humanos e financeiros, para além das mencionadas no artigo 218.º, são as previstas no presente artigo, de acordo com os respectivos postos.
 
@@ -31,3 +31,5 @@ b) Para os oficiais médicos, ter obtido o grau de consultor.
 a) Ter exercido durante um ano, no posto de coronel ou no de tenente-coronel, com reconhecida competência funções de comando, direcção ou chefia;
 
 b) Ter frequentado, com aproveitamento, o curso superior de guerra aérea.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

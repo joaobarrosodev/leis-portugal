@@ -1,4 +1,4 @@
-###### Artigo 286.º — Cargos e funções
+###### Artigo 285.º — Cargos e funções
 
 1 - Às praças da Armada incumbe, em geral, o exercício de funções de natureza executiva nos comandos, forças, unidades, serviços e demais organismos da Marinha, de acordo com as respectivas classes e postos, o exercício de funções que à Marinha respeita nos quartéis-generais ou estados-maiores de comandos de forças conjuntas ou combinadas e noutros departamentos de Estado e, em especial:
 
@@ -25,3 +25,5 @@ j) Efectuar as tarefas de arrumação, limpeza e pequenas conservações que lhe
 2 - Aos cabos poderão ainda ser cometidas funções relativas à condução de pessoal e ao controlo de execução.
 
 3 - Os cargos e funções de cada posto são os previstos nos regulamentos internos e na estrutura orgânica onde as praças estiverem colocadas.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -92,7 +92,7 @@
 
 [Artigo 4.º — Serviço efectivo nos QP](anexo/artigo-0004.md)
 
-[Artigo 5.º — Serviço efectivo em RC](anexo/artigo-0005.md)
+[Artigo 5.º — Serviço efectivo em RC e RV](anexo/artigo-0005.md)
 
 [Artigo 6.º — Serviço efectivo por convocação ou mobilização](anexo/artigo-0006.md)
 
@@ -330,7 +330,7 @@
 
 [Artigo 104.º — Reclamação](anexo/artigo-0104.md)
 
-[Artigo 105.º — Recurso hierárquico](anexo/artigo-0105.md)
+[Artigo 105 — Recurso hierárquico](anexo/artigo-0105.md)
 
 [Artigo 106.º — Recurso contencioso](anexo/artigo-0106.md)
 
@@ -378,45 +378,43 @@
 
 [Artigo 122.º — Pensão de reforma](anexo/artigo-0122.md)
 
-[Artigo 123.º — Situação especial de reforma](anexo/artigo-0123.md)
+[Artigo 123.º — Assistência à família](anexo/artigo-0123.md)
 
-[Artigo 124.º — Assistência à família](anexo/artigo-0124-2.md)
-
-[Artigo 125.º — Uso e porte de arma](anexo/artigo-0124.md)
+[Artigo 124.º — Uso e porte de arma](anexo/artigo-0124.md)
 
 ### Capítulo III — Carreira militar
 
-[Artigo 126.º — Princípios](anexo/artigo-0125.md)
+[Artigo 125.º — Princípios](anexo/artigo-0125.md)
 
-[Artigo 127.º — Desenvolvimento da carreira](anexo/artigo-0126.md)
+[Artigo 126.º — Desenvolvimento da carreira](anexo/artigo-0126.md)
 
-[Artigo 128.º — Condicionamentos](anexo/artigo-0127.md)
+[Artigo 127.º — Condicionamentos](anexo/artigo-0127.md)
 
-[Artigo 129.º — Designação das categorias](anexo/artigo-0128.md)
+[Artigo 128.º — Designação das categorias](anexo/artigo-0128.md)
 
-[Artigo 130.º — Categoria de oficiais](anexo/artigo-0129.md)
+[Artigo 129.º — Categoria de oficiais](anexo/artigo-0129.md)
 
-[Artigo 131.º — Categoria de sargentos](anexo/artigo-0130.md)
+[Artigo 130.º — Categoria de sargentos](anexo/artigo-0130.md)
 
-[Artigo 132.º — Categoria de praças](anexo/artigo-0131.md)
+[Artigo 131.º — Categoria de praças](anexo/artigo-0131.md)
 
-[Artigo 133.º — Recrutamento](anexo/artigo-0132.md)
+[Artigo 132.º — Recrutamento](anexo/artigo-0132.md)
 
 ### Capítulo IV — Nomeações e colocações
 
-[Artigo 134.º — Colocação de militares](anexo/artigo-0133.md)
+[Artigo 133.º — Colocação de militares](anexo/artigo-0133.md)
 
-[Artigo 135.º — Modalidades de nomeação](anexo/artigo-0134.md)
+[Artigo 134.º — Modalidades de nomeação](anexo/artigo-0134.md)
 
-[Artigo 136.º — Nomeação por escolha](anexo/artigo-0135.md)
+[Artigo 135.º — Nomeação por escolha](anexo/artigo-0135.md)
 
-[Artigo 137.º — Nomeação por oferecimento](anexo/artigo-0136.md)
+[Artigo 136.º — Nomeação por oferecimento](anexo/artigo-0136.md)
 
-[Artigo 138.º — Nomeação por imposição](anexo/artigo-0137.md)
+[Artigo 137.º — Nomeação por imposição](anexo/artigo-0137.md)
 
-[Artigo 139.º — Diligência](anexo/artigo-0138.md)
+[Artigo 138.º — Diligência](anexo/artigo-0138.md)
 
-[Artigo 140.º — Regras de nomeação e colocação](anexo/artigo-0139.md)
+[Artigo 139.º — Regras de nomeação e colocação](anexo/artigo-0139.md)
 
 ### Capítulo V — Situações e efectivos
 
@@ -424,163 +422,163 @@
 
 ##### Subsecção I — Disposições gerais
 
-[Artigo 141.º — Situações](anexo/artigo-0140.md)
+[Artigo 140.º — Situações](anexo/artigo-0140.md)
 
-[Artigo 142.º — Activo](anexo/artigo-0141.md)
+[Artigo 141.º — Activo](anexo/artigo-0141.md)
 
-[Artigo 143.º — Reserva](anexo/artigo-0142.md)
+[Artigo 142.º — Reserva](anexo/artigo-0142.md)
 
-[Artigo 144.º — Reforma](anexo/artigo-0143.md)
+[Artigo 143.º — Reforma](anexo/artigo-0143.md)
 
 ##### Subsecção II — Activo
 
-[Artigo 145.º — Situações em relação à prestação de serviço](anexo/artigo-0144.md)
+[Artigo 144.º — Situações em relação à prestação de serviço](anexo/artigo-0144.md)
 
-[Artigo 146.º — Comissão normal](anexo/artigo-0145.md)
+[Artigo 145.º — Comissão normal](anexo/artigo-0145.md)
 
-[Artigo 147.º — Comissão especial](anexo/artigo-0146.md)
+[Artigo 146.º — Comissão especial](anexo/artigo-0146.md)
 
-[Artigo 148.º — Inactividade temporária](anexo/artigo-0147.md)
+[Artigo 147.º — Inactividade temporária](anexo/artigo-0147.md)
 
-[Artigo 149.º — Efeitos da inactividade temporária](anexo/artigo-0148.md)
+[Artigo 148.º — Efeitos da inactividade temporária](anexo/artigo-0148.md)
 
-[Artigo 150.º — Licença sem vencimento](anexo/artigo-0149.md)
+[Artigo 149.º — Licença sem vencimento](anexo/artigo-0149.md)
 
-[Artigo 151.º — Situações quanto à efectividade de serviço](anexo/artigo-0150.md)
+[Artigo 150.º — Situações quanto à efectividade de serviço](anexo/artigo-0150.md)
 
-[Artigo 152.º — Regresso à situação do activo](anexo/artigo-0151.md)
+[Artigo 151.º — Regresso à situação do activo](anexo/artigo-0151.md)
 
 ##### Subsecção III — Reserva
 
 [Artigo 152.º — Condições de passagem à reserva](anexo/artigo-0152.md)
 
-[Artigo 154.º — Limites de idade](anexo/artigo-0153.md)
+[Artigo 153.º — Limites de idade](anexo/artigo-0153.md)
 
-[Artigo 155.º — Outras condições de passagem à reserva](anexo/artigo-0154.md)
+[Artigo 154.º — Outras condições de passagem à reserva](anexo/artigo-0154.md)
 
-[Artigo 156.º — Prestação de serviço efectivo por militares na reserva](anexo/artigo-0155.md)
+[Artigo 155.º — Prestação de serviço efectivo por militares na reserva](anexo/artigo-0155.md)
 
-[Artigo 157.º — Estado de sítio ou guerra](anexo/artigo-0156.md)
+[Artigo 156.º — Estado de sítio ou guerra](anexo/artigo-0156.md)
 
-[Artigo 158.º — Data de transição para a reserva](anexo/artigo-0157.md)
+[Artigo 157.º — Data de transição para a reserva](anexo/artigo-0157.md)
 
-[Artigo 159.º — Suspensão da transição para a reserva](anexo/artigo-0158.md)
+[Artigo 158.º — Suspensão da transição para a reserva](anexo/artigo-0158.md)
 
 ##### Subsecção IV — Reforma
 
-[Artigo 160.º — Reforma](anexo/artigo-0159.md)
+[Artigo 159.º — Reforma](anexo/artigo-0159.md)
 
-[Artigo 161.º — Reforma extraordinária](anexo/artigo-0160.md)
+[Artigo 160.º — Reforma extraordinária](anexo/artigo-0160.md)
 
-[Artigo 162.º — Prestação de serviço na reforma](anexo/artigo-0161.md)
+[Artigo 161.º — Prestação de serviço na reforma](anexo/artigo-0161.md)
 
-[Artigo 163.º — Data de transição para a reforma](anexo/artigo-0162.md)
+[Artigo 162.º — Data de transição para a reforma](anexo/artigo-0162.md)
 
 #### Secção II — Efectivos
 
 ##### Subsecção I — Quadros
 
-[Artigo 164.º — Quadro de pessoal](anexo/artigo-0163.md)
+[Artigo 163.º — Quadro de pessoal](anexo/artigo-0163.md)
 
-[Artigo 165.º — Quadros especiais](anexo/artigo-0164.md)
+[Artigo 164.º — Quadros especiais](anexo/artigo-0164.md)
 
-[Artigo 166.º — Preenchimento de lugares](anexo/artigo-0165.md)
+[Artigo 165.º — Preenchimento de lugares](anexo/artigo-0165.md)
 
-[Artigo 167.º — Quadros especiais das áreas de saúde](anexo/artigo-0166.md)
+[Artigo 166.º — Quadros especiais das áreas de saúde](anexo/artigo-0166.md)
 
-[Artigo 168.º — Ingresso](anexo/artigo-0167.md)
+[Artigo 167.º — Ingresso](anexo/artigo-0167.md)
 
-[Artigo 169.º — Data de ingresso](anexo/artigo-0168.md)
+[Artigo 168.º — Data de ingresso](anexo/artigo-0168.md)
 
-[Artigo 170.º — Transferência de quadro especial](anexo/artigo-0169.md)
+[Artigo 169.º — Transferência de quadro especial](anexo/artigo-0169.md)
 
-[Artigo 171.º — Abate aos QP](anexo/artigo-0170.md)
+[Artigo 170.º — Abate aos QP](anexo/artigo-0170.md)
 
 ##### Subsecção II — Situações em relação ao quadro especial
 
-[Artigo 172.º — Situações](anexo/artigo-0171.md)
+[Artigo 171.º — Situações](anexo/artigo-0171.md)
 
-[Artigo 173.º — Militar no quadro](anexo/artigo-0172.md)
+[Artigo 172.º — Militar no quadro](anexo/artigo-0172.md)
 
-[Artigo 174.º — Adido ao quadro](anexo/artigo-0173.md)
+[Artigo 173.º — Adido ao quadro](anexo/artigo-0173.md)
 
-[Artigo 175.º — Supranumerário](anexo/artigo-0174.md)
+[Artigo 174.º — Supranumerário](anexo/artigo-0174.md)
 
 ### Capítulo VI — Antiguidade e tempo de serviço
 
-[Artigo 176.º — Data da antiguidade](anexo/artigo-0175.md)
+[Artigo 175.º — Data da antiguidade](anexo/artigo-0175.md)
 
-[Artigo 177.º — Listas de antiguidade](anexo/artigo-0176.md)
+[Artigo 176.º — Listas de antiguidade](anexo/artigo-0176.md)
 
-[Artigo 178.º — Inscrição na lista de antiguidade](anexo/artigo-0177.md)
+[Artigo 177.º — Inscrição na lista de antiguidade](anexo/artigo-0177.md)
 
-[Artigo 179.º — Alteração na antiguidade](anexo/artigo-0178.md)
+[Artigo 178.º — Alteração na antiguidade](anexo/artigo-0178.md)
 
-[Artigo 180.º — Antiguidade por transferência de quadro especial](anexo/artigo-0179.md)
+[Artigo 179.º — Antiguidade por transferência de quadro especial](anexo/artigo-0179.md)
 
-[Artigo 181.º — Antiguidade relativa](anexo/artigo-0180.md)
+[Artigo 180.º — Antiguidade relativa](anexo/artigo-0180.md)
 
-[Artigo 182.º — Antiguidade para efeitos de promoção](anexo/artigo-0181.md)
+[Artigo 181.º — Antiguidade para efeitos de promoção](anexo/artigo-0181.md)
 
-[Artigo 183.º — Tempo de serviço efectivo](anexo/artigo-0182.md)
+[Artigo 182.º — Tempo de serviço efectivo](anexo/artigo-0182.md)
 
 ### Capítulo VII — Promoções e graduações
 
-[Artigo 184.º — Promoções](anexo/artigo-0183.md)
+[Artigo 183.º — Promoções](anexo/artigo-0183.md)
 
-[Artigo 185.º — Listas de promoção](anexo/artigo-0184.md)
+[Artigo 184.º — Listas de promoção](anexo/artigo-0184.md)
 
-[Artigo 186.º — Não satisfação das condições gerais de promoção](anexo/artigo-0185.md)
+[Artigo 185.º — Não satisfação das condições gerais de promoção](anexo/artigo-0185.md)
 
-[Artigo 187.º — Verificação da condição física e psíquica](anexo/artigo-0186.md)
+[Artigo 186.º — Verificação da condição física e psíquica](anexo/artigo-0186.md)
 
-[Artigo 188.º — Satisfação das condições especiais de promoção](anexo/artigo-0187.md)
+[Artigo 187.º — Satisfação das condições especiais de promoção](anexo/artigo-0187.md)
 
-[Artigo 189.º — Dispensa das condições especiais de promoção](anexo/artigo-0188.md)
+[Artigo 188.º — Dispensa das condições especiais de promoção](anexo/artigo-0188.md)
 
-[Artigo 190.º — Exclusão da promoção](anexo/artigo-0189.md)
+[Artigo 189.º — Exclusão da promoção](anexo/artigo-0189.md)
 
-[Artigo 191.º — Promoção de militares na reserva e na reforma](anexo/artigo-0190.md)
+[Artigo 190.º — Promoção de militares na reserva e na reforma](anexo/artigo-0190.md)
 
-[Artigo 192.º — Promoção de adidos](anexo/artigo-0191.md)
+[Artigo 191.º — Promoção de adidos](anexo/artigo-0191.md)
 
-[Artigo 193.º — Promoção de supranumerários](anexo/artigo-0192.md)
+[Artigo 192.º — Promoção de supranumerários](anexo/artigo-0192.md)
 
-[Artigo 194.º — Verificação das condições gerais de promoção](anexo/artigo-0193.md)
+[Artigo 193.º — Verificação das condições gerais de promoção](anexo/artigo-0193.md)
 
-[Artigo 195.º — Cessação de graduação](anexo/artigo-0194.md)
+[Artigo 194.º — Cessação de graduação](anexo/artigo-0194.md)
 
 ### Capítulo VIII — Ensino e formação militar
 
-[Artigo 196.º — Cursos, tirocínios ou estágios](anexo/artigo-0195.md)
+[Artigo 195.º — Cursos, tirocínios ou estágios](anexo/artigo-0195.md)
 
-[Artigo 197.º — Nomeação para os cursos de promoção](anexo/artigo-0196.md)
+[Artigo 196.º — Nomeação para os cursos de promoção](anexo/artigo-0196.md)
 
-[Artigo 198.º — Adiamento, suspensão ou desistência da frequência de cursos de promoção](anexo/artigo-0197.md)
+[Artigo 197.º — Adiamento, suspensão ou desistência da frequência de cursos de promoção](anexo/artigo-0197.md)
 
-[Artigo 199.º — Nomeação para os cursos de especialização ou qualificação](anexo/artigo-0198.md)
+[Artigo 198.º — Nomeação para os cursos de especialização ou qualificação](anexo/artigo-0198.md)
 
-[Artigo 200.º — Falta de aproveitamento em cursos, tirocínios ou estágios](anexo/artigo-0199.md)
+[Artigo 199.º — Falta de aproveitamento em cursos, tirocínios ou estágios](anexo/artigo-0199.md)
 
 ### Capítulo IX — Avaliação
 
-[Artigo 201.º — Finalidade](anexo/artigo-0200.md)
+[Artigo 200.º — Finalidade](anexo/artigo-0200.md)
 
-[Artigo 202.º — Avaliações periódicas](anexo/artigo-0201.md)
+[Artigo 201.º — Avaliações periódicas](anexo/artigo-0201.md)
 
-[Artigo 203.º — Avaliações extraordinárias](anexo/artigo-0202.md)
+[Artigo 202.º — Avaliações extraordinárias](anexo/artigo-0202.md)
 
-[Artigo 204.º — Juntas médicas](anexo/artigo-0203.md)
+[Artigo 203.º — Juntas médicas](anexo/artigo-0203.md)
 
 ### Capítulo X — Licenças
 
-[Artigo 205.º — Licença registada](anexo/artigo-0204.md)
+[Artigo 204.º — Licença registada](anexo/artigo-0204.md)
 
-[Artigo 206.º — Outros tipos de licenças](anexo/artigo-0205.md)
+[Artigo 205.º — Outros tipos de licenças](anexo/artigo-0205.md)
 
-[Artigo 207.º — Licença ilimitada](anexo/artigo-0206.md)
+[Artigo 206.º — Licença ilimitada](anexo/artigo-0206.md)
 
-[Artigo 208.º — Licença para estudos](anexo/artigo-0207.md)
+[Artigo 207.º — Licença para estudos](anexo/artigo-0207.md)
 
 ## Título II — Oficiais
 
@@ -588,189 +586,253 @@
 
 #### Secção I — Chefias militares
 
-[Artigo 209.º — Chefe do Estado-Maior-General das Forças Armadas](anexo/artigo-0208.md)
+[Artigo 208.º — Chefe do Estado-Maior-General das Forças Armadas](anexo/artigo-0208.md)
 
-[Artigo 210.º — Chefia do estado-maior do ramo](anexo/artigo-0209.md)
+[Artigo 209.º — Chefia do estado-maior do ramo](anexo/artigo-0209.md)
 
-[Artigo 211.º — Presidente do Supremo Tribunal Militar](anexo/artigo-0210.md)
+[Artigo 210.º — Presidente do Supremo Tribunal Militar](anexo/artigo-0210.md)
 
-[Artigo 212.º — Comandante-chefe e comandante operacional](anexo/artigo-0211.md)
+[Artigo 211.º — Comandante-chefe e comandante operacional](anexo/artigo-0211.md)
 
-[Artigo 213.º — Almirante da Armada e marechal](anexo/artigo-0212.md)
+[Artigo 212.º — Almirante da Armada e marechal](anexo/artigo-0212.md)
 
 #### Secção II — Ingresso e promoção na categoria
 
-[Artigo 214.º — Ingresso na categoria](anexo/artigo-0213.md)
+[Artigo 213.º — Ingresso na categoria](anexo/artigo-0213.md)
 
-[Artigo 215.º — Promoção a oficial general e de oficiais generais](anexo/artigo-0214.md)
+[Artigo 214.º — Promoção a oficial general e de oficiais generais](anexo/artigo-0214.md)
 
-[Artigo 216.º — Graduação no posto de comodoro ou brigadeiro-general](anexo/artigo-0215.md)
+[Artigo 215.º — Graduação no posto de comodoro ou brigadeiro-general](anexo/artigo-0215.md)
 
-[Artigo 217.º — Promoções](anexo/artigo-0216.md)
+[Artigo 216.º — Promoções](anexo/artigo-0216.md)
 
-[Artigo 218.º — Tempos mínimos](anexo/artigo-0217.md)
+[Artigo 217.º — Tempos mínimos](anexo/artigo-0217.md)
 
-[Artigo 219.º — Cursos de promoção](anexo/artigo-0218.md)
+[Artigo 218.º — Cursos de promoção](anexo/artigo-0218.md)
 
-[Artigo 220.º — Suspensão da transição para a reserva](anexo/artigo-0219.md)
+[Artigo 219.º — Suspensão da transição para a reserva](anexo/artigo-0219.md)
 
-[Artigo 221.º — Situação especial de transição para a reserva](anexo/artigo-0220.md)
+[Artigo 220.º — Situação especial de transição para a reserva](anexo/artigo-0220.md)
 
 ### Capítulo II — Da Marinha
 
-[Artigo 222.º — Classes e postos](anexo/artigo-0221.md)
+[Artigo 221.º — Classes e postos](anexo/artigo-0221.md)
 
-[Artigo 223.º — Ingresso nas classes](anexo/artigo-0222.md)
+[Artigo 222.º — Ingresso nas classes](anexo/artigo-0222.md)
 
-[Artigo 224.º — Subclasses e ramos](anexo/artigo-0223.md)
+[Artigo 223.º — Subclasses e ramos](anexo/artigo-0223.md)
 
-[Artigo 225.º — Caracterização funcional das classes](anexo/artigo-0224.md)
+[Artigo 224.º — Caracterização funcional das classes](anexo/artigo-0224.md)
 
-[Artigo 226.º — Cargos e funções](anexo/artigo-0225.md)
+[Artigo 225.º — Cargos e funções](anexo/artigo-0225.md)
 
-[Artigo 227.º — Comissão normal](anexo/artigo-0226.md)
+[Artigo 226.º — Comissão normal](anexo/artigo-0226.md)
 
-[Artigo 228.º — Condições especiais de promoção](anexo/artigo-0227.md)
+[Artigo 227.º — Condições especiais de promoção](anexo/artigo-0227.md)
 
-[Artigo 229.º — Tirocínios de embarque](anexo/artigo-0228.md)
+[Artigo 228.º — Tirocínios de embarque](anexo/artigo-0228.md)
 
-[Artigo 230.º — Contagem de tirocínios](anexo/artigo-0229.md)
+[Artigo 229.º — Contagem de tirocínios](anexo/artigo-0229.md)
 
-[Artigo 231.º — Dispensa de tirocínios](anexo/artigo-0230.md)
+[Artigo 230.º — Dispensa de tirocínios](anexo/artigo-0230.md)
 
-[Artigo 232.º — Formação militar](anexo/artigo-0231.md)
+[Artigo 231.º — Formação militar](anexo/artigo-0231.md)
 
-[Artigo 233.º — Cursos para ingresso na categoria](anexo/artigo-0232.md)
+[Artigo 232.º — Cursos para ingresso na categoria](anexo/artigo-0232.md)
 
-[Artigo 234.º — Cursos de promoção](anexo/artigo-0233.md)
+[Artigo 233.º — Cursos de promoção](anexo/artigo-0233.md)
 
-[Artigo 235.º — Cursos](anexo/artigo-0234.md)
+[Artigo 234.º — Cursos](anexo/artigo-0234.md)
 
 ### Capítulo III — Do Exército
 
-[Artigo 236.º — Corpo de oficiais generais, armas e serviços](anexo/artigo-0235.md)
+[Artigo 235.º — Corpo de oficiais generais, armas e serviços](anexo/artigo-0235.md)
 
-[Artigo 237.º — Ingresso nas armas e serviços](anexo/artigo-0236.md)
+[Artigo 236.º — Ingresso nas armas e serviços](anexo/artigo-0236.md)
 
-[Artigo 238.º — Cargos e funções](anexo/artigo-0237.md)
+[Artigo 237.º — Cargos e funções](anexo/artigo-0237.md)
 
-[Artigo 239.º — Promoção a tenente](anexo/artigo-0238.md)
+[Artigo 238.º — Promoção a tenente](anexo/artigo-0238.md)
 
-[Artigo 240.º — Promoção a capitão](anexo/artigo-0239.md)
+[Artigo 239.º — Promoção a capitão](anexo/artigo-0239.md)
 
-[Artigo 241.º — Promoção a major](anexo/artigo-0240.md)
+[Artigo 240.º — Promoção a major](anexo/artigo-0240.md)
 
-[Artigo 242.º — Promoção a tenente-coronel](anexo/artigo-0241.md)
+[Artigo 241.º — Promoção a tenente-coronel](anexo/artigo-0241.md)
 
-[Artigo 243.º — Promoção a coronel](anexo/artigo-0242.md)
+[Artigo 242.º — Promoção a coronel](anexo/artigo-0242.md)
 
-[Artigo 244.º — Promoção a major-general](anexo/artigo-0243.md)
+[Artigo 243.º — Promoção a major-general](anexo/artigo-0243.md)
 
-[Artigo 245.º — Cursos e tirocínios](anexo/artigo-0244.md)
+[Artigo 244.º — Cursos e tirocínios](anexo/artigo-0244.md)
 
-[Artigo 246.º — Cursos de promoção](anexo/artigo-0245.md)
+[Artigo 245.º — Cursos de promoção](anexo/artigo-0245.md)
 
-[Artigo 247.º — Designação de coronel tirocinado](anexo/artigo-0246.md)
+[Artigo 246.º — Designação de coronel tirocinado](anexo/artigo-0246.md)
 
 ### Capítulo IV — Da Força Aérea
 
-[Artigo 248.º — Especialidades, grupos de especialidades e postos](anexo/artigo-0247.md)
+[Artigo 247.º — Especialidades, grupos de especialidades e postos](anexo/artigo-0247.md)
 
-[Artigo 249.º — Ingresso no quadro especial de pilotos aviadores](anexo/artigo-0248.md)
+[Artigo 248.º — Ingresso no quadro especial de pilotos aviadores](anexo/artigo-0248.md)
 
-[Artigo 250.º — Ingresso nos quadros especiais de engenheiros e de recursos humanos e financeiros](anexo/artigo-0249.md)
+[Artigo 249.º — Ingresso nos quadros especiais de engenheiros e de recursos humanos e financeiros](anexo/artigo-0249.md)
 
-[Artigo 251.º — Ingresso nos quadros especiais de técnicos](anexo/artigo-0250.md)
+[Artigo 250.º — Ingresso nos quadros especiais de técnicos](anexo/artigo-0250.md)
 
-[Artigo 252.º — Caracterização funcional dos quadros especiais](anexo/artigo-0251.md)
+[Artigo 251.º — Caracterização funcional dos quadros especiais](anexo/artigo-0251.md)
 
-[Artigo 253.º — Cargos e funções](anexo/artigo-0252.md)
+[Artigo 252.º — Cargos e funções](anexo/artigo-0252.md)
 
-[Artigo 254.º — Condições especiais de promoção dos oficiais pilotos aviadores](anexo/artigo-0253.md)
+[Artigo 253.º — Condições especiais de promoção dos oficiais pilotos aviadores](anexo/artigo-0253.md)
 
-[Artigo 255.º — Condições especiais de promoção dos oficiais engenheiros e de recursos humanos e financeiros](anexo/artigo-0254.md)
+[Artigo 254.º — Condições especiais de promoção dos oficiais engenheiros e de recursos humanos e financeiros](anexo/artigo-0254.md)
 
-[Artigo 256.º — Condições especiais de promoção dos oficiais técnicos](anexo/artigo-0255.md)
+[Artigo 255.º — Condições especiais de promoção dos oficiais técnicos](anexo/artigo-0255.md)
 
-[Artigo 257.º — Treino mínimo de voo](anexo/artigo-0256.md)
+[Artigo 256.º — Treino mínimo de voo](anexo/artigo-0256.md)
 
-[Artigo 258.º — Obtenção das condições especiais de promoção](anexo/artigo-0257.md)
+[Artigo 257.º — Obtenção das condições especiais de promoção](anexo/artigo-0257.md)
 
-[Artigo 259.º — Cursos, tirocínios ou estágios](anexo/artigo-0258.md)
+[Artigo 258.º — Cursos, tirocínios ou estágios](anexo/artigo-0258.md)
 
-[Artigo 260.º — Cursos de promoção](anexo/artigo-0259.md)
+[Artigo 259.º — Cursos de promoção](anexo/artigo-0259.md)
 
 ## Título III — Sargentos
 
 ### Capítulo I — Parte comum
 
-[Artigo 261.º — Ingresso na categoria](anexo/artigo-0260.md)
+[Artigo 260.º — Ingresso na categoria](anexo/artigo-0260.md)
 
-[Artigo 262.º — Alimentação da categoria](anexo/artigo-0261.md)
+[Artigo 261.º — Alimentação da categoria](anexo/artigo-0261.md)
 
-[Artigo 263.º — Modalidades de promoção](anexo/artigo-0262.md)
+[Artigo 262.º — Modalidades de promoção](anexo/artigo-0262.md)
 
-[Artigo 264.º — Tempos mínimos](anexo/artigo-0263.md)
+[Artigo 263.º — Tempos mínimos](anexo/artigo-0263.md)
 
-[Artigo 265.º — Curso de promoção](anexo/artigo-0264.md)
+[Artigo 264.º — Curso de promoção](anexo/artigo-0264.md)
 
-[Artigo 266.º — Admissão a cursos ou tirocínios](anexo/artigo-0265.md)
+[Artigo 265.º — Admissão a cursos ou tirocínios](anexo/artigo-0265.md)
 
 ### Capítulo II — Da Marinha
 
-[Artigo 267.º — Classes e postos](anexo/artigo-0266.md)
+[Artigo 266.º — Classes e postos](anexo/artigo-0266.md)
 
-[Artigo 268.º — Subclasses e ramos](anexo/artigo-0267.md)
+[Artigo 267.º — Subclasses e ramos](anexo/artigo-0267.md)
 
-[Artigo 269.º — Caracterização funcional das classes](anexo/artigo-0268.md)
+[Artigo 268.º — Caracterização funcional das classes](anexo/artigo-0268.md)
 
-[Artigo 270.º — Cargos e conteúdos funcionais](anexo/artigo-0269.md)
+[Artigo 269.º — Cargos e conteúdos funcionais](anexo/artigo-0269.md)
 
-[Artigo 271.º — Condições especiais de promoção](anexo/artigo-0270.md)
+[Artigo 270.º — Condições especiais de promoção](anexo/artigo-0270.md)
 
-[Artigo 272.º — Formação militar](anexo/artigo-0271.md)
+[Artigo 271.º — Formação militar](anexo/artigo-0271.md)
 
 ### Capítulo III — Do Exército
 
-[Artigo 273.º — Armas e serviços](anexo/artigo-0272.md)
+[Artigo 272.º — Armas e serviços](anexo/artigo-0272.md)
 
-[Artigo 274.º — Cargos e funções](anexo/artigo-0273.md)
+[Artigo 273.º — Cargos e funções](anexo/artigo-0273.md)
 
-[Artigo 275.º — Condições especiais de promoção](anexo/artigo-0274.md)
+[Artigo 274.º — Condições especiais de promoção](anexo/artigo-0274.md)
 
-[Artigo 276.º — Cursos, tirocínios e estágios](anexo/artigo-0275.md)
+[Artigo 275.º — Cursos, tirocínios e estágios](anexo/artigo-0275.md)
 
 ### Capítulo IV — Da Força Aérea
 
-[Artigo 277.º — Especialidades, grupos de especialidades e postos](anexo/artigo-0276.md)
+[Artigo 276.º — Especialidades, grupos de especialidades e postos](anexo/artigo-0276.md)
 
-[Artigo 278.º — Caracterização funcional dos quadros especiais](anexo/artigo-0277.md)
+[Artigo 277.º — Caracterização funcional dos quadros especiais](anexo/artigo-0277.md)
 
-[Artigo 279.º — Cargos e funções](anexo/artigo-0278.md)
+[Artigo 278.º — Cargos e funções](anexo/artigo-0278.md)
 
-[Artigo 280.º — Condições especiais de promoção](anexo/artigo-0279.md)
+[Artigo 279.º — Condições especiais de promoção](anexo/artigo-0279.md)
 
-[Artigo 281.º — Cursos](anexo/artigo-0280.md)
+[Artigo 280.º — Cursos](anexo/artigo-0280.md)
 
 ## Título IV — Praças da Marinha
 
-[Artigo 282.º — Classes e postos](anexo/artigo-0281.md)
+[Artigo 281.º — Classes e postos](anexo/artigo-0281.md)
 
-[Artigo 283.º — Ingresso na categoria](anexo/artigo-0282.md)
+[Artigo 282.º — Ingresso na categoria](anexo/artigo-0282.md)
 
-[Artigo 284.º — Subclasses e ramos](anexo/artigo-0283.md)
+[Artigo 283.º — Subclasses e ramos](anexo/artigo-0283.md)
 
-[Artigo 285.º — Caracterização funcional das classes](anexo/artigo-0284.md)
+[Artigo 284.º — Caracterização funcional das classes](anexo/artigo-0284.md)
 
-[Artigo 286.º — Cargos e funções](anexo/artigo-0285.md)
+[Artigo 285.º — Cargos e funções](anexo/artigo-0285.md)
 
-[Artigo 287.º — Promoções](anexo/artigo-0286.md)
+[Artigo 286.º — Promoções](anexo/artigo-0286.md)
 
-[Artigo 288.º — Condições especiais de promoção](anexo/artigo-0287.md)
+[Artigo 287.º — Condições especiais de promoção](anexo/artigo-0287.md)
 
-[Artigo 289.º — Formação militar](anexo/artigo-0288.md)
+[Artigo 288.º — Formação militar](anexo/artigo-0288.md)
 
-[Artigo 290.º — Admissão a cursos de sargentos](anexo/artigo-0289.md)
+[Artigo 289.º — Ingresso em categorias superiores](anexo/artigo-0289.md)
+
+## Livro III — Dos regimes de contrato e de voluntariado
+
+> Aditado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.
+
+## Título I — Parte comum
+
+> Aditado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.
+
+[Artigo 290.º — Condições de admissão](anexo/artigo-0290.md)
+
+[Artigo 291.º — Candidatura](anexo/artigo-0291.md)
+
+[Artigo 292.º — Designação e identificação dos militares](anexo/artigo-0292.md)
+
+[Artigo 293.º — Instrução militar](anexo/artigo-0293.md)
+
+[Artigo 294.º — Postos dos militares em instrução](anexo/artigo-0294.md)
+
+[Artigo 295.º — Funções](anexo/artigo-0295.md)
+
+[Artigo 296.º — Ingresso na categoria](anexo/artigo-0296.md)
+
+[Artigo 297.º — Antiguidade relativa](anexo/artigo-0297.md)
+
+[Artigo 298.º — Avaliação do mérito](anexo/artigo-0298.md)
+
+[Artigo 299.º — Condições gerais de promoção](anexo/artigo-0299.md)
+
+[Artigo 300.º — Cessação](anexo/artigo-0300.md)
+
+[Artigo 301.º — Casos especiais](anexo/artigo-0301.md)
+
+[Artigo 302.º — Admissão nos quadros permanentes](anexo/artigo-0302.md)
+
+## Título II — Do regime de contrato
+
+> Aditado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.
+
+[Artigo 303.º — Início da prestação de serviço](anexo/artigo-0303.md)
+
+[Artigo 304.º — Postos](anexo/artigo-0304.md)
+
+[Artigo 305.º — Postos](anexo-iii/artigo-0305.md)
+
+[Artigo 306.º — Cursos de promoção](anexo-iii/artigo-0306.md)
+
+[Artigo 307.º — Reclassificação e mudança de categoria](anexo-iii/artigo-0307.md)
+
+[Artigo 308.º — Licença registada](anexo-iii/artigo-0308.md)
+
+## Título III — Do regime de voluntariado
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
+
+[Artigo 309.º — Início da prestação de serviço](anexo/artigo-0309.md)
+
+[Artigo 310.º — Licença de férias](anexo/artigo-0310.md)
+
+[Artigo 311.º — Postos](anexo/artigo-0311.md)
+
+[Artigo 312.º — Condições especiais de promoção](anexo/artigo-0312.md)
+
+[Artigo 313.º — Licença registada](anexo/artigo-0313.md)
 
 [Anexo I — (a que se refere o artigo 28.º do Estatuto)](anexo-i/anexo.md)
 

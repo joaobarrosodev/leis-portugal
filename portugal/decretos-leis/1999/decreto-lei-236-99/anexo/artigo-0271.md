@@ -1,4 +1,4 @@
-###### Artigo 272.º — Formação militar
+###### Artigo 271.º — Formação militar
 
 1 - A preparação básica e complementar dos sargentos, efectuada essencialmente através de acções de investimento, de evolução e de ajustamento, desenvolve-se através das actividades enunciadas no artigo 232.º
 
@@ -13,3 +13,5 @@ c) Cursos de aperfeiçoamento;
 d) Cursos de actualização.
 
 3 - Os sargentos podem ser nomeados para frequentar cursos em estabelecimentos de ensino, civis ou militares, nacionais ou estrangeiros.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

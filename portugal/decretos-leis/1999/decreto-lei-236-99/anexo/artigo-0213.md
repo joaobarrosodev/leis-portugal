@@ -1,4 +1,4 @@
-###### Artigo 214.º — Ingresso na categoria
+###### Artigo 213.º — Ingresso na categoria
 
 1 - O ingresso na categoria de oficiais faz-se por habilitação com curso adequado, nos postos de guarda-marinha, subtenente ou alferes e de segundo-tenente ou tenente, consoante os ramos e quadros especiais.
 
@@ -7,3 +7,5 @@
 a) Cinco anos, para licenciatura ou equivalente;
 
 b) Três anos, para bacharelato ou equivalente.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

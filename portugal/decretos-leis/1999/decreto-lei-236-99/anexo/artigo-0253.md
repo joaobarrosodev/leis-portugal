@@ -1,4 +1,4 @@
-###### Artigo 254.º — Condições especiais de promoção dos oficiais pilotos aviadores
+###### Artigo 253.º — Condições especiais de promoção dos oficiais pilotos aviadores
 
 1 - As condições especiais de promoção dos oficiais pilotos aviadores, para além das mencionadas no artigo 218.º, são as previstas no presente artigo, de acordo com os respectivos postos.
 
@@ -41,3 +41,5 @@ c) Ter averbado um mínimo de quatrocentas horas de voo como oficial superior, n
 a) Ter exercido, no posto de coronel ou no de tenente-coronel, com reconhecida competência, pelo menos durante um ano, o comando de unidade de escalão base ou de outro órgão de categoria equivalente ou superior;
 
 b) Ter frequentado, com aproveitamento, o curso superior de guerra aérea.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

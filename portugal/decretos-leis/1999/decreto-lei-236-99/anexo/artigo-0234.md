@@ -1,4 +1,4 @@
-###### Artigo 235.º — Cursos
+###### Artigo 234.º — Cursos
 
 1 - Os cursos em que se traduzem as acções ou actividades referidas nos artigos anteriores são, em regra, ministrados nos estabelecimentos de ensino da Marinha ou em unidades ou serviços para esse fim designados.
 
@@ -7,3 +7,5 @@
 3 - Aos cursos frequentados nas condições estabelecidas no número anterior podem ser atribuídas equivalências aos ministrados nos estabelecimentos de ensino da Marinha, de acordo com a legislação em vigor.
 
 4 - Aos cursos de pós-graduação aplica-se o disposto no artigo 199.º do presente Estatuto.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -1,4 +1,4 @@
-###### Artigo 285.º — Caracterização funcional das classes
+###### Artigo 284.º — Caracterização funcional das classes
 
 Às praças das classes seguidamente indicadas incumbe, genericamente:
 
@@ -23,3 +23,5 @@ i) Manobra e serviços: exercer funções no âmbito da execução e direcção 
 j) Taifa: exercer funções no âmbito da execução e direcção de todas as tarefas relacionadas com o serviço do rancho, designadamente ao nível da preparação das mesas para refeição, serviço de mesa e de bar, culinária de sala, confecção de refeições tipo corrente, confecção de pão e pastelaria;
 
 l) Técnicos de armamento: exercer funções no âmbito da execução e direcção das operações de conservação e manutenção dos sistemas de armas nas vertentes mecânica, eléctrica e hidráulica; execução e direcção das operações de manuseamento e conservação de munições, paióis, pólvoras e explosivos e de utilização de equipamentos e sensores que se destinam à condução da navegação e governo do navio.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

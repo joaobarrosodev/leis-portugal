@@ -1,4 +1,4 @@
-###### Artigo 225.º — Caracterização funcional das classes
+###### Artigo 224.º — Caracterização funcional das classes
 
 Aos oficiais das classes a seguir indicadas incumbe especialmente:
 
@@ -19,3 +19,5 @@ g) Classe do serviço técnico: direcção, inspecção e execução de activida
 h) Classe de técnicos de saúde: direcção, inspecção e execução de actividades relacionadas com a prestação de serviços na área de saúde nos comandos, forças, unidades, serviços, hospitais e postos médicos, exercício de funções nas juntas médicas da Armada e noutros organismos que no âmbito da saúde requeiram conhecimentos técnico-profissionais da classe, bem como participar em trabalhos no âmbito de pedagogia aplicada ao pessoal prestando serviço ou que se destine a prestar serviço nesta área;
 
 i) Classe de músicos: chefia e inspecção da banda da Armada; exercício de funções relativas às actividades específicas da banda da Armada e outros agrupamentos de natureza musical oficialmente organizados no âmbito da Marinha; exercício de outras funções que requeiram conhecimentos técnico-profissionais e artísticos próprios da classe.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

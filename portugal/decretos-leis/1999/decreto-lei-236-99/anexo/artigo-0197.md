@@ -1,4 +1,4 @@
-###### Artigo 198.º — Adiamento, suspensão ou desistência da frequência de cursos de promoção
+###### Artigo 197.º — Adiamento, suspensão ou desistência da frequência de cursos de promoção
 
 1 - O CEM de cada ramo pode adiar ou suspender a frequência de curso de promoção nos seguintes casos:
 
@@ -13,3 +13,5 @@ c) Por uma só vez, a requerimento do interessado, por motivos de ordem pessoal.
 3 - O militar a quem seja concedido o adiamento ou a suspensão da frequência de curso de promoção ao abrigo da alínea c) do n.º 1 fica preterido, se entretanto lhe competir a promoção, devendo ser nomeado para o curso seguinte.
 
 4 - O militar pode desistir da frequência de curso de promoção, não podendo ser novamente nomeado.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

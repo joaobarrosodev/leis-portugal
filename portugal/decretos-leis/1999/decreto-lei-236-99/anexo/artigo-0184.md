@@ -1,4 +1,4 @@
-###### Artigo 185.º — Listas de promoção
+###### Artigo 184.º — Listas de promoção
 
 1 - Designa-se por lista de promoção a relação anual ordenada por posto e quadro especial, de acordo com a modalidade de promoção estabelecida para acesso ao posto imediato, dos militares que até 31 de Dezembro de cada ano reúnam as condições de promoção.
 
@@ -15,3 +15,5 @@
 7 - O CEM de cada ramo pode, quando o entender conveniente, determinar a redução para seis meses do prazo de validade da lista de promoção, alterando-se, em conformidade, a data de publicação da lista subsequente.
 
 8 - O disposto nos números anteriores não se aplica às promoções a oficial general e de oficial general, as quais se processam nos termos da LDNFA.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

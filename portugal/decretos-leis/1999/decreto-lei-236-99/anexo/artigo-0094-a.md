@@ -12,4 +12,6 @@
 
 6 - As faltas por conta do período de férias não afectam o direito ao período complementar de férias, desde que a não reduzam a menos de 15 dias.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

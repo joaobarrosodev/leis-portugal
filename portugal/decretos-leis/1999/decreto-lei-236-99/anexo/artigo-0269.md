@@ -1,4 +1,4 @@
-###### Artigo 270.º — Cargos e conteúdos funcionais
+###### Artigo 269.º — Cargos e conteúdos funcionais
 
 1 - Aos sargentos da Armada incumbe, designadamente, o exercício de funções nos comandos, forças, unidades, serviços e organismos da Marinha, de acordo com as respectivas classes e postos, bem como o exercício de funções que à Marinha respeitam nos quartéis-generais ou estados-maiores de comandos de forças conjuntas ou combinadas e noutros departamentos do Estado.
 
@@ -15,3 +15,5 @@ b) Sargento-chefe: funções ligadas ao planeamento, organização, direcção, 
 c) Sargento-ajudante: funções ligadas à organização, coordenação e controlo, nos sectores do pessoal e do material;
 
 d) Primeiro-sargento e segundo-sargento: funções de chefia e comando de secções de unidades navais ou unidades de fuzileiros ou de mergulhadores.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

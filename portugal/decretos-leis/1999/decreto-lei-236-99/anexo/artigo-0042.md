@@ -10,6 +10,8 @@
 
 5 - Os efectivos dos comandos, unidades, estabelecimentos e órgãos militares não integrados nos ramos são fixados por decreto-lei, sob proposta do CCEM.
 
-6 - Os efectivos em RC são fixados, para cada ramo, por decreto regulamentar, sob proposta do CCEM.
+6 - Os efectivos em RC e RV são fixados, para cada ramo, por decreto regulamentar, sob proposta do CCEM.
 
 7 - Os efectivos a convocar ou mobilizar são fixados de acordo com as disposições previstas na LSM e demais legislação aplicável.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.

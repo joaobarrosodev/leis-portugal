@@ -1,4 +1,4 @@
-###### Artigo 171.º — Abate aos QP
+###### Artigo 170.º — Abate aos QP
 
 1 - É abatido aos QP, ficando sujeito às obrigações decorrentes da LSM, o militar que:
 
@@ -24,4 +24,4 @@ b) Quatro anos, para a categoria de praças.
 
 3 - Na fixação da indemnização a que se refere a alínea c) do n.º 1 devem ser tidos em consideração, designadamente, a duração e os custos dos cursos de formação e subsequentes acções de qualificação e actualização, na perspectiva de utilização efectiva do militar em funções próprias do quadro especial e do posto decorrentes da formação adquirida.
 
-> Nota: [Artigo 2.º, Decreto-Lei n.º 310/2007 - Diário da República n.º 175/2007, Série I de 2007-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2007-640149) A alteração ao presente artigo produzida pelo Decreto-Lei n.º 310/2007, de 11 de setembro só se aplica aos militares cuja data de ingresso no quadro especial de pilotos aviadores seja posterior a 16 de setembro de 2007.
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

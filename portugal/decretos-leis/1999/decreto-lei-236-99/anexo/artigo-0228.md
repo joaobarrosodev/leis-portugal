@@ -1,4 +1,4 @@
-###### Artigo 229.º — Tirocínios de embarque
+###### Artigo 228.º — Tirocínios de embarque
 
 1 - Os tirocínios de embarque são constituídos por:
 
@@ -15,3 +15,5 @@ c) Tempo de exercício de funções específicas.
 4 - Conta-se por tempo de navegação o que for realizado no mar e aquele que, efectuado dentro de barras, rios ou portos fechados, corresponda a navegação preliminar ou complementar da navegação no mar.
 
 5 - Conta-se por tempo de voo o período que medeia entre o levantamento do helicóptero do solo ou do navio, até que volte a tocá-los, considerando-se para este efeito uma hora de tempo de voo como equivalente a quatro horas de tempo de navegação.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

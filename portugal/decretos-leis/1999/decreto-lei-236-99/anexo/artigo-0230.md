@@ -1,7 +1,9 @@
-###### Artigo 231.º — Dispensa de tirocínios
+###### Artigo 230.º — Dispensa de tirocínios
 
 1 - O CEMA pode dispensar dos tirocínios de embarque ou em terra, num só posto, qualquer oficial que, por conveniência excepcional do serviço, esteja impedido de os realizar.
 
 2 - Aos oficiais subalternos com formação específica nas áreas de mergulhadores, hidrografia e informática que prestem ou tenham prestado serviço, respectivamente, em unidades de mergulhadores-sapadores, no Instituto Hidrográfico ou em áreas funcionais de informática da Marinha, o tempo de embarque exigido para promoção ao posto imediato pode ser reduzido até metade e substituído por tempo de serviço naquelas unidades e organismos.
 
 3 - Aos oficiais subalternos com formação específica nas áreas de mergulhadores, hidrografia e informática que tenham prestado pelo menos um ano de serviço, respectivamente, em unidades de mergulhadores-sapadores, no Instituto Hidrográfico ou em áreas funcionais de informática da Marinha, o tempo de navegação exigido para promoção ao posto imediato é reduzido para metade.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -1,4 +1,4 @@
-###### Artigo 166.º — Preenchimento de lugares
+###### Artigo 165.º — Preenchimento de lugares
 
 1 - Os lugares dos quadros especiais, quando não preenchidos pelos efectivos legalmente aprovados, constituem vacatura nos mesmos quadros.
 
@@ -9,3 +9,5 @@
 4 - Quando ocorram vacaturas em lugares correspondentes a determinado posto e as mesmas não puderem ser preenchidas por não haver militares que reúnam as respectivas condições de promoção, efectuam-se as promoções nos postos hierarquicamente inferiores como se tivessem sido efectuados aqueles movimentos.
 
 5 - O efectivo fixado para o posto mais elevado para o qual se efectuou o movimento ao abrigo do número anterior é transitoriamente aumentado no quantitativo de militares promovidos nestas condições.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

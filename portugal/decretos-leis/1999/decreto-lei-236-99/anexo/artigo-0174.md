@@ -1,4 +1,4 @@
-###### Artigo 175.º — Supranumerário
+###### Artigo 174.º — Supranumerário
 
 1 - Considera-se supranumerário o militar no activo que, não estando na situação de adido, não possa ocupar vaga no quadro especial a que pertence por falta de vacatura no seu posto.
 
@@ -21,3 +21,5 @@ g) Outras circunstâncias previstas na lei.
 3 - O militar supranumerário preenche obrigatoriamente a primeira vaga que ocorra no respectivo quadro especial e no seu posto, pela ordem cronológica da sua colocação naquela situação, ressalvados os casos especiais previstos na lei.
 
 4 - Quando do antecedente não existam supranumerários e se verifique no mesmo dia uma vacatura e uma situação de supranumerário, este ocupa aquela vacatura.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

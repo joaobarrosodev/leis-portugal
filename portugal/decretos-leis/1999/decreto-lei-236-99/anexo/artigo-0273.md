@@ -1,4 +1,4 @@
-###### Artigo 274.º — Cargos e funções
+###### Artigo 273.º — Cargos e funções
 
 1 - Aos sargentos do Exército, de acordo com as respectivas armas e serviços, incumbe, genericamente, o exercício de funções nos comandos, forças, unidades, serviços e organismos do Exército e em forças conjuntas ou combinadas e quartéis-generais dos respectivos comandos, bem como na estrutura de outros organismos e departamentos, nacionais e internacionais, exteriores ao Exército.
 
@@ -13,3 +13,5 @@ c) Sargento-ajudante: adjunto de comandante de subunidade ou órgão de escalão
 d) Primeiro-sargento: comando de subunidades elementares ou órgãos de escalão secção; adjunto do comandante de pelotão; auxiliar do adjunto do comandante de companhia; exercício de funções no âmbito do serviço interno da unidade e de tarefas especializadas em órgãos de estado-maior nos serviços técnicos e na instrução de quadros e de tropas;
 
 e) Segundo-sargento: comando de subunidades elementares ou órgãos de escalão secção; eventualmente auxiliar do adjunto do comandante de companhia; exercício de funções no âmbito do serviço interno da unidade e nos órgãos de serviços técnicos, administrativos, logísticos e na situação de quadros e tropas.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

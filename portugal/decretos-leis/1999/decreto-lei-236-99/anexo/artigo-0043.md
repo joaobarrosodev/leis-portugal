@@ -12,4 +12,8 @@ b) Fora da efectividade de serviço.
 
 a) No cumprimento de penas a que a legislação penal ou disciplinar atribuam esse efeito;
 
-b) De licença registada.
+b) Nas situações de ausência ilegítima ou de deserção;
+
+c) De licença registada.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.

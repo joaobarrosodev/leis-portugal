@@ -1,4 +1,4 @@
-###### Artigo 275.º — Condições especiais de promoção
+###### Artigo 274.º — Condições especiais de promoção
 
 1 - É condição especial de promoção ao posto de primeiro-sargento ter cumprido o tempo mínimo de permanência referido na alínea a) do artigo 264.º, nas unidades, escolas, centros de instrução e nos órgãos técnicos dos serviços.
 
@@ -11,3 +11,5 @@ b) Ter prestado, no mínimo, dois anos de serviço efectivo em unidades, escolas
 3 - É condição especial de promoção ao posto de sargento-chefe, para além dos tempos mínimos de permanência estabelecidos no artigo 264.º, a frequência, com aproveitamento, do curso de promoção a sargento-chefe.
 
 4 - É condição especial de promoção ao posto de sargento-mor, para além dos tempos mínimos de permanência referidos no artigo 264.º, o exercício, como sargento-chefe, pelo menos durante um ano seguido, de funções de adjunto de comandante de batalhão ou órgão de escalão equivalente ou de chefia em actividades técnicas.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

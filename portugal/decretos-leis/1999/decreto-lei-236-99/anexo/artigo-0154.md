@@ -1,4 +1,4 @@
-###### Artigo 155.º — Outras condições de passagem à reserva
+###### Artigo 154.º — Outras condições de passagem à reserva
 
 1 - Transita para a situação de reserva o militar no activo que, no respectivo posto, complete o seguinte tempo de permanência na subcategoria ou posto:
 
@@ -11,3 +11,5 @@ c) Oito anos em contra-almirante ou major-general, em capitão-de-mar-e-guerra o
 d) Oito anos em sargento-mor.
 
 2 - Transita ainda para a situação de reserva o militar que seja excluído da promoção ao posto imediato nos termos do disposto no n.º 2 do artigo 186.º e no artigo 190.º do presente Estatuto.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

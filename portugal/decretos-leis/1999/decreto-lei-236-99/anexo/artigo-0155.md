@@ -1,4 +1,4 @@
-###### Artigo 156.º — Prestação de serviço efectivo por militares na reserva
+###### Artigo 155.º — Prestação de serviço efectivo por militares na reserva
 
 1 - O militar na situação de reserva na efectividade de serviço desempenha cargos ou funções inerentes ao seu posto compatíveis com o seu estado físico e psíquico, não lhe podendo, em regra, ser cometidas funções de comando e direcção.
 
@@ -17,3 +17,5 @@ c) A requerimento do próprio, mediante despacho favorável do CEM do ramo.
 5 - O militar na reserva pode ser nomeado para frequentar cursos ou estágios de actualização.
 
 6 - Os efectivos e as condições em que os militares na situação de reserva podem prestar serviço efectivo são definidos em portaria do MDN, sob proposta do CCEM.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

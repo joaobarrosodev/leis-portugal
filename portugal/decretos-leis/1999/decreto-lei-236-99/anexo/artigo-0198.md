@@ -1,4 +1,4 @@
-###### Artigo 199.º — Nomeação para os cursos de especialização ou qualificação
+###### Artigo 198.º — Nomeação para os cursos de especialização ou qualificação
 
 1 - A realização e os requisitos dos cursos de especialização e de qualificação são publicados em ordem de serviço, com uma antecedência mínima de 60 dias.
 
@@ -9,3 +9,5 @@ a) Voluntariado, preferência e aptidões manifestadas pelos militares candidato
 b) Currículo do militar e das funções que desempenhe ou venha a desempenhar.
 
 3 - O militar habilitado com curso de especialização ou qualificação só pode deixar o serviço efectivo após o período mínimo previamente fixado pelo CEM de cada ramo, que pode, em alternativa e a pedido do interessado, fixar uma indemnização ao Estado, tendo em consideração, em qualquer dos casos, a natureza desse curso, o seu custo, condições de ingresso, duração, estabelecimento de ensino, nacional ou estrangeiro, em que tenha sido ministrado e a expectativa da utilização efectiva do militar decorrente da formação adquirida.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

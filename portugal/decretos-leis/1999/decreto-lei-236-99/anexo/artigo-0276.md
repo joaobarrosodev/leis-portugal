@@ -1,4 +1,4 @@
-###### Artigo 277.º — Especialidades, grupos de especialidades e postos
+###### Artigo 276.º — Especialidades, grupos de especialidades e postos
 
 1 - Os sargentos dos QP da Força Aérea distribuem-se por especialidades, grupos de especialidades e postos, a que correspondem as áreas funcionais e quadros especiais que se indicam:
 
@@ -19,3 +19,5 @@ Quadro especial de amanuenses - amanuenses (AMA): primeiro-sargento e segundo-sa
 2 - Quadro especial de banda e fanfarras - músicos (MUS) e clarins (CLAR): sargento-mor, sargento-chefe, sargento-ajudante, primeiro-sargento e segundo-sargento.
 
 3 - As vagas, dentro de cada quadro especial, podem ser comuns ou específicas das diferentes especialidades que o integram.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

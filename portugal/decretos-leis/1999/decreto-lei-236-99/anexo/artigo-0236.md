@@ -1,4 +1,4 @@
-###### Artigo 237.º — Ingresso nas armas e serviços
+###### Artigo 236.º — Ingresso nas armas e serviços
 
 1 - O ingresso nas diferentes armas e serviços do Exército faz-se no posto de alferes de entre alunos que obtenham a licenciatura na Academia Militar, ordenados por cursos e, dentro de cada curso, pelas classificações nele obtidas.
 
@@ -13,3 +13,5 @@ a) Obtenham o bacharelato na Escola Superior Politécnica do Exército (ESPE), o
 b) Possuam curso com o grau de bacharelato ou equivalente e completem o respectivo curso ou tirocínio para oficial, ordenados consoante a média ponderada das classificações obtidas no bacharelato ou equivalente e no curso de formação ou tirocínio.
 
 5 - O processo de admissão aos cursos ou tirocínios para ingresso nos quadros mencionados nos n.os 2 e 4 é regulado por diploma próprio.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

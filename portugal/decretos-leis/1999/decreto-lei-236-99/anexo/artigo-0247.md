@@ -1,4 +1,4 @@
-###### Artigo 248.º — Especialidades, grupos de especialidades e postos
+###### Artigo 247.º — Especialidades, grupos de especialidades e postos
 
 1 - Os oficiais dos QP da Força Aérea distribuem-se por especialidades, grupos de especialidades e postos, a que correspondem as áreas funcionais de desempenho e quadros especiais que se indicam:
 
@@ -16,7 +16,7 @@ Quadro especial de técnicos de manutenção - técnicos de manutenção de mate
 
 c) Área de apoio:
 
-Quadro especial de recursos humanos e financeiros - médicos (MED), administração aeronáutica (ADMAER) e juristas (JUR): major-general, coronel, tenente-coronel, major, capitão, tenente e alferes;
+Quadro especial de recursos humanos e financeiros médicos (MED), administração aeronáutica (ADMAER), juristas (JUR) e psicólogos (PSI): major-general, coronel, tenente-coronel, major, capitão, tenente e alferes;
 
 Quadro especial de técnicos de apoio - técnicos de abastecimento (TABST), de informática (TINF), de pessoal e apoio administrativo (TPAA) e de saúde (TS) e polícia aérea (PA): coronel, tenente-coronel, major, capitão, tenente e alferes;
 
@@ -27,3 +27,5 @@ Quadro especial de chefes de banda de música - chefes de banda de música (CHBM
 3 - As vagas, dentro de cada quadro especial, podem ser comuns ou específicas das diferentes especialidades que o integram.
 
 4 - Os oficiais dos QP da Força Aérea podem ser graduados no posto de brigadeiro-general em conformidade com o conjugadamente disposto no n.º 4 do artigo 130.º e no artigo 216.º do presente Estatuto.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.

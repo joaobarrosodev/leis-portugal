@@ -1,4 +1,4 @@
-###### Artigo 222.º — Classes e postos
+###### Artigo 221.º — Classes e postos
 
 1 - Os oficiais da Armada distribuem-se pelas seguintes classes e postos:
 
@@ -23,3 +23,5 @@ i) Músicos (MUS): capitão-de-fragata, capitão-tenente, primeiro-tenente, segu
 2 - A distribuição prevista no número anterior não prejudica o disposto no n.º 3 do artigo 215.º do presente Estatuto.
 
 3 - Os oficiais da Armada podem ser graduados no posto de comodoro, em conformidade com o conjugadamente disposto no n.º 4 do artigo 130.º e no artigo 216.º deste Estatuto.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

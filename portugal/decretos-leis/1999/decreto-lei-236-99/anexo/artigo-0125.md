@@ -1,4 +1,4 @@
-###### Artigo 126.º — Princípios
+###### Artigo 125.º — Princípios
 
 O desenvolvimento da carreira militar orienta-se pelos seguintes princípios:
 
@@ -17,3 +17,5 @@ f) Da flexibilidade - adaptação atempada à inovação e às transformações 
 g) Da mobilidade - faculdade de compatibilizar os interesses da instituição militar com as vontades e interesses individuais;
 
 h) Da credibilidade - transparência dos métodos e critérios a aplicar.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

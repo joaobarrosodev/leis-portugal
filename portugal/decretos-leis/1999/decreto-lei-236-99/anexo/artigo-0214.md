@@ -1,4 +1,4 @@
-###### Artigo 215.º — Promoção a oficial general e de oficiais generais
+###### Artigo 214.º — Promoção a oficial general e de oficiais generais
 
 1 - As promoções a oficial general e de oficiais generais realizam-se por escolha de entre os oficiais que satisfaçam as condições gerais e especiais para acesso aos postos, de acordo com o disposto na LDNFA.
 
@@ -7,3 +7,5 @@
 3 - São promovidos ao posto de vice-almirante ou de tenente-general os contra-almirantes ou majores-generais, independentemente do quadro especial a que pertencem, que forem nomeados para o desempenho de cargos a que corresponda o exercício de funções de direcção ou chefia em estruturas de coordenação de actividades funcionais comuns aos ramos das Forças Armadas, nas áreas do ensino, da saúde, da administração e da logística.
 
 4 - A antiguidade no novo posto reporta-se à data, respectivamente, da deliberação do CCEM, no caso previsto no n.º 1, e do diploma de nomeação que é simultaneamente de promoção, nos casos previstos nos n.os 2 e 3.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -1,4 +1,4 @@
-###### Artigo 105.º — Recurso hierárquico
+###### Artigo 105 — Recurso hierárquico
 
 1 - O recurso hierárquico é necessário ou facultativo, consoante o acto a impugnar seja ou não insusceptível de recurso contencioso.
 
@@ -9,3 +9,7 @@
 4 - O recurso hierárquico deve ser decidido no prazo de 30 dias a contar da data em que o mesmo for recebido pela entidade competente para dele conhecer, prorrogável até ao máximo de 60 dias, em casos devidamente fundamentados.
 
 5 - Se, no prazo referido no número anterior, não for proferida decisão expressa, o recurso é considerado tacitamente indeferido.
+
+6 - Das decisões do CEMGFA e dos CEM dos ramos não cabe recurso hierárquico.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), em vigor a partir de 2003-09-04, com efeitos a partir de 2000-11-19.

@@ -1,4 +1,4 @@
-###### Artigo 236.º — Corpo de oficiais generais, armas e serviços
+###### Artigo 235.º — Corpo de oficiais generais, armas e serviços
 
 1 - Os oficiais dos QP do Exército distribuem-se pelo corpo de oficiais generais, armas e serviços e pelos seguintes quadros especiais e postos:
 
@@ -19,3 +19,5 @@ b) Ao posto de major-general, pelos oficiais provenientes dos quadros de materia
 3 - Os oficiais dos QP do Exército podem ser graduados no posto de brigadeiro-general em conformidade com o conjugadamente disposto no n.º 4 do artigo 130.º e no artigo 216.º do presente Estatuto.
 
 4 - Para efeitos do disposto no presente Estatuto as armas são infantaria, artilharia, cavalaria, engenharia e transmissões.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

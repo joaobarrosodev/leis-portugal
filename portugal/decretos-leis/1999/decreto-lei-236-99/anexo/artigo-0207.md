@@ -1,4 +1,4 @@
-###### Artigo 208.º — Licença para estudos
+###### Artigo 207.º — Licença para estudos
 
 1 - Aos militares no activo e na efectividade de serviço pode ser concedida licença para estudos destinada à frequência de cursos, estágios ou disciplinas, em estabelecimentos de ensino nacionais ou estrangeiros, com interesse para as Forças Armadas e para a valorização profissional e técnica do militar.
 
@@ -11,3 +11,5 @@
 5 - A licença para estudos não implica a perda de remunerações.
 
 6 - A licença para estudos conta como tempo de serviço efectivo, mas sem os aumentos de tempo previstos no n.º 3 do artigo 46.º ou outros estabelecidos em legislação especial.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

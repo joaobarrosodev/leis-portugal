@@ -1,4 +1,4 @@
-###### Artigo 271.º — Condições especiais de promoção
+###### Artigo 270.º — Condições especiais de promoção
 
 1 - As condições especiais de promoção compreendem:
 
@@ -13,3 +13,5 @@ d) Outras condições de natureza específica das classes.
 2 - As condições especiais de promoção para os diversos postos e classes, para além das fixadas no artigo 264.º, constam do anexo III ao presente Estatuto, do qual faz parte integrante.
 
 3 - Aos sargentos é aplicável, com as necessárias adaptações, o disposto nos artigos 229.º, 230 e 231.º do presente Estatuto.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

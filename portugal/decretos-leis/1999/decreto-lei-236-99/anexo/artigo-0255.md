@@ -1,4 +1,4 @@
-###### Artigo 256.º — Condições especiais de promoção dos oficiais técnicos
+###### Artigo 255.º — Condições especiais de promoção dos oficiais técnicos
 
 1 - As condições especiais de promoção dos oficiais técnicos, para além das mencionadas no artigo 218.º, são as previstas no presente artigo, de acordo com os respectivos postos.
 
@@ -31,3 +31,5 @@ b) Para a especialidade de navegador, ter averbado duzentas e cinquenta horas de
 a) Ter prestado durante quatro anos, como oficial superior, serviço efectivo, em unidades de base, órgãos de comando, de direcção ou outros de categoria equivalente ou superior, com reconhecida competência, no exercício de funções de comando ou chefia, salvo se necessidades da Força Aérea impuserem o exercício de outras funções essenciais, mormente as relativas à formação, que requeiram conhecimentos próprios da especialidade;
 
 b) Para a especialidade de navegador, ter averbado quatrocentas horas de voo como oficial superior, no exercício de funções próprias da especialidade.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

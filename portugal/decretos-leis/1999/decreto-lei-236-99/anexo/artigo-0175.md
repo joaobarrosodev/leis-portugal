@@ -1,4 +1,4 @@
-###### Artigo 176.º — Data da antiguidade
+###### Artigo 175.º — Data da antiguidade
 
 1 - A data da antiguidade no posto corresponde:
 
@@ -15,3 +15,5 @@ d) À data que lhe teria sido atribuída, se não tivesse estado na situação d
 3 - A data de abertura de vacatura por incapacidade física ou psíquica de um militar é a da homologação do parecer da junta de saúde pelo CEM respectivo.
 
 4 - A data da antiguidade do militar a quem seja alterada a colocação na lista de antiguidade do seu posto por efeito do n.º 1 do artigo 54.º é a do militar do seu quadro especial que, na nova posição, lhe fique imediatamente a seguir na ordem descendente, salvo se outra data for indicada no diploma que determina a alteração.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -1,4 +1,4 @@
-###### Artigo 279.º — Cargos e funções
+###### Artigo 278.º — Cargos e funções
 
 1 - Aos sargentos da Força Aérea incumbe, de uma maneira geral, o desempenho de funções nos comandos, forças, serviços, unidades e outros órgãos da Força Aérea, de acordo com as respectivas especialidades e postos, bem como o exercício de funções que respeitam à Força Aérea no âmbito das Forças Armadas, em quartéis-generais de comando de forças conjuntas ou combinadas e ainda noutros departamentos do Estado.
 
@@ -11,5 +11,7 @@ b) Sargento-chefe - chefe de secção técnico-admistrativo; chefe de secretaria
 c) Sargento-ajudante - chefe de equipa; chefe de secretaria de unidade de escalão esquadra ou equivalente; execução avançada de funções técnicas da sua especialidade; funções de instrução; outras funções de natureza equivalente;
 
 d) Primeiro-sargento e segundo-sargento - comandante de unidade de escalão secção de forças especiais; coordenador das actividades desenvolvidas no âmbito da sua especialidade pelo pessoal de si dependente; execução de funções técnicas de sua especialidade; funções de instrução; outras funções de natureza equivalente.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

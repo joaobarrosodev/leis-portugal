@@ -1,4 +1,4 @@
-###### Artigo 207.º — Licença ilimitada
+###### Artigo 206.º — Licença ilimitada
 
 1 - A licença ilimitada pode ser concedida pelo CEM do ramo respectivo, por um período não inferior a um ano, ao militar que:
 
@@ -21,3 +21,5 @@ b) Em estado de sítio ou de guerra, ao militar na situação de reserva.
 6 - O militar no activo pode manter-se na situação de licença ilimitada pelo período máximo de 10 anos, seguidos ou interpolados, após o que transita para a reserva ou, se a ela não tiver direito, é abatido aos QP.
 
 7 - O militar na situação de licença ilimitada não tem direito a qualquer remuneração e não pode ser promovido enquanto se mantiver nesta situação.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

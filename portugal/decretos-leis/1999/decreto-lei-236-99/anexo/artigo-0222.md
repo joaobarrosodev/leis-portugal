@@ -1,4 +1,4 @@
-###### Artigo 223.º — Ingresso nas classes
+###### Artigo 222.º — Ingresso nas classes
 
 1 - O ingresso nas classes de marinha, engenheiros navais, administração naval e fuzileiros faz-se no posto de guarda-marinha de entre os alunos da Escola Naval, licenciados em Ciências Militares com os cursos respectivos.
 
@@ -11,3 +11,5 @@
 a) Que obtenham o bacharelato na Escola Superior de Tecnologias Navais (ESTNA), ordenados por cursos e, dentro de cada curso, pelas classificações nele obtidas;
 
 b) Que, possuindo o grau de bacharelato ou equivalente em áreas correspondentes a um dos ramos da classe, concluam com aproveitamento o curso militar complementar de oficiais da Escola Superior de Tecnologias Navais.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

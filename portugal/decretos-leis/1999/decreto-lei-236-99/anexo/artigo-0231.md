@@ -1,4 +1,4 @@
-###### Artigo 232.º — Formação militar
+###### Artigo 231.º — Formação militar
 
 1 - A preparação básica e complementar dos oficiais realiza-se essencialmente através de acções de investimento, de evolução e de ajustamento, a concretizar mediante adequadas actividades de educação e treino.
 
@@ -27,3 +27,5 @@ b) Refrescamento - têm por finalidade a reposição de níveis de proficiência
 c) Informação/orientação - têm por finalidade a familiarização com uma organização, posto ou instrumento de trabalho, actividade, tarefa, técnica ou processo;
 
 d) Conversão parcial - têm por finalidade a substituição parcial por aptidões utilizáveis de competências previamente adquiridas que, por qualquer motivo, deixaram de ter aplicação útil.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

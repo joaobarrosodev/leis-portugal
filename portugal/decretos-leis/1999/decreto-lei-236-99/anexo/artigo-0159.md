@@ -1,4 +1,4 @@
-###### Artigo 160.º — Reforma
+###### Artigo 159.º — Reforma
 
 1 - O militar passa à situação de reforma sempre que:
 
@@ -17,3 +17,5 @@ b) Opte pela colocação nesta situação quando se verifiquem as circunstância
 c) Seja abrangido por outras condições estabelecidas na lei.
 
 3 - No caso de militar abrangido pelo artigo 155.º, que transite para a situação de reserva com idade inferior ao limite de idade estabelecido no artigo 154.º, o tempo de permanência fora da efectividade de serviço, a que se refere a alínea b) do n.º 1, é contado a partir da data em que o militar atingir aquele limite de idade.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

@@ -1,4 +1,4 @@
-###### Artigo 269.º — Caracterização funcional das classes
+###### Artigo 268.º — Caracterização funcional das classes
 
 De acordo com a classe a que pertencem, incumbe, genericamente, aos sargentos:
 
@@ -25,3 +25,5 @@ j) Manobra e serviços: exercer funções no âmbito da direcção e controlo da
 l) Taifa: exercer funções no âmbito da direcção, controlo e execução de todas as tarefas relacionadas com o serviço do rancho, designadamente ao nível da organização das ementas, obtenção de géneros alimentícios e sua conservação, confecção de refeições e sua distribuição, controlo de espaços, mobiliário e palamenta e da escrituração dos movimentos de materiais e financeiros inerentes;
 
 m) Técnicos de armamento: exercer funções no âmbito da direcção, controlo e execução das operações de conservação e manutenção dos sistemas de armas nas vertentes mecânica, eléctrica e hidráulica; direcção e controlo das operações de manuseamento e conservação de munições, paióis, pólvoras e explosivos, e de utilização de equipamentos e sensores que se destinam à condução da navegação e governo do navio.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)

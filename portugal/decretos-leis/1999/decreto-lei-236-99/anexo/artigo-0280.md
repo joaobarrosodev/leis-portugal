@@ -1,4 +1,4 @@
-###### Artigo 281.º — Cursos
+###### Artigo 280.º — Cursos
 
 1 - Os sargentos recebem preparação cultural, técnica e profissional-militar, essencialmente pela frequência de:
 
@@ -15,3 +15,5 @@ e) Cursos de actualização.
 2 - O curso de formação inicial destina-se a ministrar preparação adequada ao ingresso no QP de sargentos e ao exercício de funções correspondentes aos respectivos quadros especiais.
 
 3 - O curso de promoção a sargento-chefe (CPSCH) visa aprofundar os conhecimentos técnicos e militares necessários à coordenação e controlo da execução, bem como, no âmbito do sistema de avaliação de mérito, exercer papel selectivo para a promoção aos postos de sargento-chefe e sargento-mor.
+
+> Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
