@@ -36,7 +36,7 @@ Art. 329.º ...
 
 Art. 330.º ...
 
-§ 1.º Tratando-se de contribuintes nas condições da alínea a) do artigo 323.º, com sede ou centro administrativo nas províncias ultramarinas ou no estrangeiro, a declaração deverá ser apresentada na repartição de finanças do concelho ou bairro em cuja área esteja situado o estabelecimento principal e neste deve ser centralizada a escrituração das operações realizadas em todos os estabelecimentos ou instalações da empresa.
+§ 1.º Tratando-se de contribuintes com sede ou centro administrativo nas províncias ultramarinas ou no estrangeiro, a declaração deverá ser apresentada na repartição de finanças do concelho ou bairro em cuja área esteja situado o estabelecimento principal e neste deve ser centralizada a escrituração das operações realizadas em todos os estabelecimentos ou instalações da empresa quando os contribuintes estejam nas condições da alínea a) do artigo 323.º
 
 § 2.º ...
 
@@ -104,7 +104,7 @@ b) Havendo dolo, com multa igual ao dobro do imposto liquidado, no mínimo de 10
 
 2.º Se o infractor estiver isento de imposto, será punido com multa de 100$00 a 5000$00.
 
-§ 2.º As infracções verificadas pela inobservância das disposições legais quanto à escrita e contabilidade dos contribuintes abrangidos pela alínea a) do artigo 323.º serão punidas de harmonia com o que se prescreve nos artigos 144.º, 145.º, 147.º, 160.º e 161.º do capítulo IX do Código da Contribuição Industrial, aplicáveis aos contribuintes do grupo A.
+§ 2.º As infracções verificadas pela inobservância das disposições legais quanto à escrita e contabilidade dos contribuintes abrangidos pela alínea a) do artigo 323.º serão punidas de harmonia com as disposições dos artigos 144.º, 145.º, 147.º, 160.º e 161.º do capítulo IX do Código da Contribuição Industrial, aplicáveis aos contribuintes do grupo A.
 
 ...
 
@@ -117,3 +117,5 @@ Art. 379.º ...
 § 3.º ...
 
 § 4.º Dos preços referidos neste artigo serão escolhidos os relativos ao período de maior intensidade de venda dos produtos para formação das médias previstas no § 1.º do artigo 71.º a aplicar nas avaliações directas.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 153/1965, Série I de 1965-07-12](https://diariodarepublica.pt/dr/detalhe/rectificacao/1965-292165), em vigor a partir de 1965-07-12

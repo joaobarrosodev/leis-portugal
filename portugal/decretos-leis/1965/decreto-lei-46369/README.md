@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-06-07 | Decreto-Lei n.º 46369 |
+| 1965-07-12 | Rectificação |

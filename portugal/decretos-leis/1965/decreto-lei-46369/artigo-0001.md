@@ -28,13 +28,13 @@ Art. 78.º ...
 
 ...
 
-Art. 88.º Quando o imposto não tiver sido liquidado sobre o valor resultante de avaliação, o director de finanças distrital poderá ainda promovê-lo, com as limitações do artigo 79.º deste código, no prazo de dois anos contados da data da notificação da liquidação definitiva.
+Art. 88.º Quando o imposto não tiver sido liquidado sobre o valor resultante de avaliação, o director de finanças distrital poderá ainda promovê-la, com as limitações do artigo 79.º deste código, no prazo de dois anos contados da data da notificação da liquidação definitiva.
 
 O director de finanças também poderá promover, nos mesmos termos, a avaliação do encargo de alimentos.
 
 ...
 
-Art. 94.º Em matéria de incompatibilidade, escusas e formas de avaliação, e em tudo o mais que não for prejudicado pelas disposições deste diploma, observar-se-ão os preceitos do Código da Contribuição Predial e do Imposto sobre a Indústria Agrícola, devendo recorrer-se, nos casos omissos, ao Código de Processo Civil.
+Art. 94.º Em matéria de incompatibilidades, escusas e formas de avaliação, e em tudo o mais que não for prejudicado pelas disposições deste diploma, observar-se-ão os preceitos do Código da Contribuição Predial e do Imposto sobre a Indústria Agrícola, devendo recorrer-se, nos casos omissos, ao Código de Processo Civil.
 
 § 1.º As avaliações de prédios terão por fim determinar o seu valor a partir do rendimento colectável definido nos termos dos artigos 36.º e 125.º do Código da Contribuição Predial e do Imposto sobre a Indústria Agrícola.
 
@@ -46,11 +46,13 @@ No entanto, nas avaliações de prédios urbanos arrendados não será considera
 
 § 4.º A avaliação de terrenos considerados para construção basear-se-á no valor venal de cada metro quadrado.
 
-§ 5.º O contribuinte poderá livremente desistir da avaliação antes de concluída a inspecção dos bens, mas, depois disso, só com anuência da Fazenda.
+§ 5.º O contribuinte poderá livremente desistir da avaliação antes de concluída a inspecção dos bens; mas, depois disso, só com anuência da Fazenda.
 
 ...
 
-Art. 96.º Pode ainda o director de finanças distrital promover segunda avaliação, dentro do prazo de dois anos igualmente contados da data da notificação do contribuinte, quando não se conformar com o resultado da primeira.
+Art. 96.º
+
+§ único. Pode ainda o director de finanças distrital promover segunda avaliação, dentro do prazo de dois anos igualmente contados da data da notificação do contribuinte, quando não se conformar com o resultado da primeira.
 
 Art. 97.º O valor fixado em avaliação não é susceptível de impugnação contenciosa.
 
@@ -94,7 +96,7 @@ Art. 148.º ...
 
 Art. 150.º Os contribuintes e as pessoas solidária ou subsidiàriamente responsáveis pelo pagamento da sisa ou do imposto poderão reclamar contra a respectiva liquidação, ou impugná-la, com os fundamentos e nos termos estabelecidos no Código de Processo das Contribuições e Impostos.
 
-§ único. São para este efeito considerados contribuintes não só os obrigados ao imposto, como também os que, por força das disposições deste código, os possam suportar efectivamente.
+§ único. São para este efeito considerados contribuintes não só os obrigados ao imposto, como também os que, por força das disposições deste código o possam suportar efectivamente.
 
 Art. 151.º Os prazos para as reclamações e para as impugnações judiciais, quando se invocar, como prova de um dos fundamentos alegados, documento ou sentença superveniente à cobrança eventual ou à abertura dos cofres, sendo virtual, contar-se-ão desde a data em que se tornar possível obter o documento ou transitar a sentença em julgado.
 
@@ -116,7 +118,7 @@ Os prazos para deduzir a reclamação ordinária ou a impugnação judicial com 
 
 Art. 155.º Anulada a liquidação, quer oficiosamente, quer por decisão da entidade ou tribunal competente, com trânsito em julgado, processar-se-á imediatamente o respectivo título de anulação, para ser pago a dinheiro ou abatido em pagamento de imposto de igual natureza arrecadado por cobrança virtual.
 
-§ 2.º Contar-se-ão juros de 4 por cento ao ano a favor do contribuinte sempre que, estando paga a sisa ou o imposto, a Fazenda seja convencida, em processo gracioso ou judicial, de que na liquidação houve erro de facto imputável aos serviços.
+§ 1.º Contar-se-ão juros de 4 por cento ao ano a favor do contribuinte sempre que, estando paga a sisa ou o imposto, a Fazenda seja convencida, em processo gracioso ou judicial, de que na liquidação houve erro de facto imputável aos serviços.
 
 § 2.º Os juros serão contados dia a dia desde a data do pagamento da sisa ou do imposto até à data do processamento do título de anulação e acrescidos à importância deste.
 
@@ -154,7 +156,7 @@ Art. 180.º A sisa e o imposto sobre as sucessões e doações prescrevem nos te
 
 § 1.º Se forem entregues ao ausente quaisquer bens por cuja aquisição não se tenha ainda liquidado imposto, o prazo de prescrição contar-se-á a partir do ano seguinte ao da entrega.
 
-§ 2.º Sendo desconhecida a quota de co-herdeiro alheador, para efeitos do artigo 52.º, ou suspendendo-se o processo de liquidação, nos termos dos artigos 84.º e 85.º, ao prazo de prescrição acrescerá o tempo por que o desconhecimento ou a suspensão tiverem durado.
+§ 2.º Sendo desconhecida a quota do co-herdeiro alheador, para efeitos do artigo 52.º, ou suspendendo-se o processo de liquidação, nos termos dos artigos 84.º e 85.º, ao prazo de prescrição acrescerá o tempo por que o desconhecimento ou a suspensão tiverem durado.
 
 ...
 
@@ -205,3 +207,5 @@ g) Data do vencimento dos juros das obrigações, da aprovação das contas de g
 Art. 187.º ...
 
 § único. São aplicáveis às penas previstas neste artigo o disposto nos artigos 169.º, 170.º, 171.º, 173.º e 174.º deste código.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 153/1965, Série I de 1965-07-12](https://diariodarepublica.pt/dr/detalhe/rectificacao/1965-292165), em vigor a partir de 1965-07-12
