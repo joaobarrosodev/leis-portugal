@@ -1,0 +1,16 @@
+# Portaria n.º 786/2004
+
+Estabelece os requisitos essenciais para a obtenção de alvará e de licença pelas entidades que requerem autorização
+
+- Identificador: `pt:dre:528390:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2004-214958157)
+- Registo no leis-portugal: `data/portugal/portarias/2004/portaria-786-2004.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2004-07-09 | Portaria n.º 786/2004 |
