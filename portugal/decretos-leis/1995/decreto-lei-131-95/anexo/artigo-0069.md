@@ -6,9 +6,9 @@ a) O casamento, sua dissolução, declaração de inexistência ou nulidade, anu
 
 b) O estabelecimento da filiação;
 
-c) A declaração de que o registado na ocasião do nascimento não beneficiou da posse de estado de filho relativamente a ambos os cônjuges;
+c) (Revogada.)
 
-d) A paternidade do marido da mãe, quando não afastada nos termos legais;
+d) (Revogada.)
 
 e) O casamento dos pais, entre si, posterior ao registo de nascimento do filho;
 
@@ -31,5 +31,9 @@ n) Em geral, todos os factos jurídicos que modifiquem os elementos de identific
 2 - A perfilhação dependente de assentimento só é averbada quando este for prestado.
 
 3 - Os factos referidos na alínea h) do n.º 1 são averbados aos assentos de nascimento dos filhos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 20-AS/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-as-2001-203233), em vigor a partir de 1995-09-15
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01
