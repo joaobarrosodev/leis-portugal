@@ -20,4 +20,4 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Artigo 11.º, Decreto-Lei n.º 243/99 - Diário da República n.º 148/1999, Série I-A de 1999-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-1999-392037) Mantêm a sua validade as normas e regulamentos em vigor no âmbito das Juntas Autónomas do Porto da Figueira da Foz e dos Portos do Centro, bem como no âmbito do INPP, em tudo quanto não contrarie o presente diploma e os Estatutos anexos
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 334/98 - Diário da República n.º 254/1998, Série I-A de 1998-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1998-223010), em vigor a partir de 1998-11-08
