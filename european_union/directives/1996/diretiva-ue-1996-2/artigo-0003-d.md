@@ -1,0 +1,7 @@
+###### Artigo 3ºD
+
+Sem prejuízo da futura harmonização das regras nacionais de interconexão no contexto da ORA, os Estados-membros assegurarão a autorização da interconexão directa entre sistemas de comunicações móveis, bem como entre sistemas móveis de comunicações e redes fixas de telecomunicações. Para o efeito, serão suprimidas as restrições relativas à interconexão. Os Estados-membros assegurarão que os operadores de sistemas de comunicações móveis para o público têm o direito de interconectar-se com a rede pública de telecomunicações. Para este efeito, os Estados-membros garantirão o acesso ao número necessário de pontos de interconexão à rede pública de telecomunicações nas licenças para serviços móveis. Os Estados-membros garantirão que as interfaces técnicas oferecidas nesses pontos de interconexão são as interfaces disponíveis menos restritivas, no que diz respeito à funcionalidade dos serviços móveis.
+
+Os Estados-membros assegurarão que as condições de interconexão com a rede pública de telecomunicações dos organismos de telecomunicações se baseiem em critérios objectivos, transparentes e não discriminatórios, e sejam compatíveis com o princípio da proporcionalidade. Assegurarão, em caso de recurso, que as autoridades reguladoras nacionais tenham pleno acesso aos acordos de interconexão e que a Comissão possa dispor de tais informações, caso o solicite. ».
+
+4. No primeiro trecho do artigo 4º a expressão « redes de telecomunicações » é substituída pela expressão « redes públicas fixas de telecomunicações ».
