@@ -1,0 +1,39 @@
+# Lei n.º 1/2005
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
+
+[Artigo 2.º — Fins dos sistemas](artigo-0002.md)
+
+### Capítulo II — Câmaras fixas
+
+[Artigo 3.º — Autorização de instalação](artigo-0003.md)
+
+[Artigo 4.º — Condições de instalação](artigo-0004.md)
+
+[Artigo 5.º — Pedido de autorização](artigo-0005.md)
+
+### Capítulo III — Câmaras portáteis
+
+[Artigo 6.º — Utilização de câmaras portáteis](artigo-0006.md)
+
+### Capítulo IV — Utilização, conservação e registo
+
+[Artigo 7.º — Princípios de utilização das câmaras de vídeo](artigo-0007.md)
+
+[Artigo 8.º — Aspectos procedimentais](artigo-0008.md)
+
+[Artigo 9.º — Conservação das gravações](artigo-0009.md)
+
+[Artigo 10.º — Direitos dos interessados](artigo-0010.md)
+
+[Artigo 11.º — Infracções](artigo-0011.md)
+
+[Artigo 12.º — Registo dos sistemas](artigo-0012.md)
+
+### Capítulo V — Disposição transitória
+
+[Artigo 13.º — Disposição transitória](artigo-0013.md)
