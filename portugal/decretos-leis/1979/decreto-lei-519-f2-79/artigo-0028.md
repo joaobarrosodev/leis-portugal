@@ -6,9 +6,9 @@
 
 3 - O número de funcionários de cada classe é igual ao número de lugares da mesma classe.
 
-4 - O conservador da Conservatória dos Registos Centrais faz parte do quadro de 1.ª classe do registo civil.
+4 - (Revogados).
 
-5 - Os conservadores-adjuntos dos registos centrais ingressam no quadro do registo civil, se a ele ainda não pertencerem, quando providos definitivamente nos termos dos n.os 3 e 4 do artigo 34.º
+5 - (Revogados).
 
 6 - Os conservadores dos arquivos centrais e os conservadores auxiliares da Conservatória dos Registos Centrais fazem parte do quadro de conservadores do registo civil.
 
@@ -17,6 +17,8 @@
 8 - Os funcionários providos em serviços anexados nos termos do artigo 15.º são colocados simultaneamente nos quadros a que pertençam os lugares que ocupam, enquanto durar a acumulação das respectivas funções.
 
 9 - Para efeitos de antiguidade na classe, o serviço dos funcionários a que se refere o número anterior é contado separadamente em cada um dos serviços.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 300/93 - Diário da República n.º 204/1993, Série I-A de 1993-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943), em vigor a partir de 1993-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 449/80 - Diário da República n.º 232/1980, Série I de 1980-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/449-1980-462182), em vigor a partir de 1980-10-12
 
