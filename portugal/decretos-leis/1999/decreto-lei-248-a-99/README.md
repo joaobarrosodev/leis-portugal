@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 248-A/99
+
+Atribui ao consórcio AENOR - Auto-Estradas do Norte, S. A., a concessão da concepção, projecto, construção, financiamento,
+
+- Identificador: `pt:dre:574110:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-168458279)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1999/decreto-lei-248-a-99.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1999-07-06 | Decreto-Lei n.º 248-A/99 |
