@@ -1,0 +1,11 @@
+###### Artigo 1º — Objectivo no âmbito de aplicação
+
+1. A presente directiva, que é a décima-quarta directiva especial na acepção do nº 1 do artigo 16º da Directiva 89/391/CEE, estabelece prescrições mínimas em matéria de protecção dos trabalhadores contra os riscos para a sua segurança e saúde resultantes ou susceptíveis de resultar dos efeitos de agentes químicos presentes no local de trabalho ou decorrentes de qualquer actividade profissional que envolva agentes químicos.
+
+2. As prescrições da presente directiva são aplicáveis sempre que estejam presentes ou possam estar presentes no local de trabalho agentes químicos perigosos, sem prejuízo das disposições relativas aos agentes químicos a que se aplicam medidas de protecção contra radiações por força das directivas adoptadas ao abrigo do Tratado que institui a Comunidade Europeia da Energia Atómica.
+
+3. No que se refere aos agentes cancerígenos no trabalho, são aplicáveis as disposições da presente directiva, sem prejuízo de disposições mais rigorosas e/ou específicas previstas na Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho (sexta directiva especial na acepção do nº 1 do artigo 16º da Directiva 89/391/CEE (15).
+
+4. A Directiva 89/391/CEE é plenamente aplicável a todo o domínio referido no presente artigo, sem prejuízo de disposições mais rigorosas e/ou específicas previstas na presente directiva.
+
+5. No que diz respeito ao transporte de mercadorias perigosas, são aplicáveis as disposições da presente directiva sem prejuízo de disposições mais rigorosas e/ou específicas previstas nas Directivas 94/55/CEE (16), e 96/49/CE (17), nas disposições dos Códigos IMDG, IBC e IGC definidas no artigo 2º da Directiva 93/75/CEE (18), nas disposições de Acordo europeu relativo ao transporte internacional de mercadorias perigosas por via navegável interior e do regulamento para o transporte de matérias perigosas no Reno, incorporadas na legislação comunitária e nas instruções técnicas para a segurança do transporte de mercadorias perigosas adoptadas, à data de entrada em vigor da presente directiva, pela Organização da Aviação Civil Internacional.
