@@ -1,0 +1,5 @@
+###### Artigo 88.º
+
+São bancos de investimento as sociedades anónimas constituídas nas condições previstas no artigo 10.º do presente diploma que, nos termos do artigo 6.º, exercem, por objecto exclusivo e com fins lucrativos, funções bancárias e financeiras, nomeadamente a emissão de empréstimos por obrigações e a recepção de fundos por meio de depósitos a prazo superior a um ano e outras operações devidamente autorizadas e, bem assim, a colocação dos capitais próprios ou alheios, por sua conta e risco, em participações no capital de empresas, em operações activas de crédito a médio e longo prazos e em outras que a lei expressamente lhes não proíba, podendo ainda prestar os serviços de colocação e administração de capitais e outros análogos que interessem a actividade económica das províncias ultramarinas em que se encontrem instalados e lhes não sejam legalmente vedados.
+
+§ único. Para a constituição de bancos de investimento aplicar-se-á o disposto no artigo 12.º do presente diploma.

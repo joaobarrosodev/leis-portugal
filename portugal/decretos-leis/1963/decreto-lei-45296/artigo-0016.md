@@ -1,0 +1,3 @@
+###### Artigo 16.º
+
+Serão aplicadas ao processo de liquidação de instituições de crédito domiciliadas nas províncias ultramarinas as normas estabelecidas pelo [Decreto-Lei n.º 30689](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30689-1940-192786), de 27 de Agosto de 1940, entendendo-se que os poderes conferidos neste diploma ao Ministro das Finanças no caso de instituições domiciliadas no continente e ilhas adjacentes caberão ao Ministro do Ultramar e que à intervenção da Inspecção-Geral de Crédito e Seguros se substituirá a da inspecção de crédito e seguros ou do comércio bancário da respectiva província.
