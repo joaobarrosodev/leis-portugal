@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-09-28 | Decreto-Lei n.º 265-A/2001 |
+| 2002-01-07 | Lei n.º 1/2002 e mais 1 ato |

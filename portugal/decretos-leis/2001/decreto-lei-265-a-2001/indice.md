@@ -28,6 +28,10 @@
 
 [Artigo 5.º — Sinalização](artigo-0005-2.md)
 
+[Artigo 5.º-A — Comissão de acompanhamento e avaliação](artigo-0005-a.md)
+
+[Artigo 5.º-B — Suspensão de normas](artigo-0005-b.md)
+
 [Artigo 6.º — Sinais](artigo-0006-2.md)
 
 [Artigo 7.º — Hierarquia entre prescrições](artigo-0007.md)
