@@ -10,6 +10,8 @@ Determina-se o seguinte:
 
 2 - O lugar criado nos termos do número anterior será extinto quando vagar.
 
-3 - A criação do lugar previsto no presente diploma produz efeitos desde 3 de Junho de 1991.
+3 - A criação do lugar previsto no presente diploma produz efeitos desde 8 de Agosto de 1991.
+
+> Alterado pelo/a [Despacho Normativo n.º 145/93](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/145-1993-389392), publicado em 1993-07-10.
 
 Ministérios da Administração Interna e das Finanças, 6 de Fevereiro de 1992. - Pelo Ministro da Administração Interna, Carlos Alberto Silva de Almeida e Loureiro, Secretário de Estado da Administração Interna. - Pelo Ministro das Finanças, Maria Manuela Dias Ferreira Leite, Secretária de Estado Adjunta e do Orçamento.
