@@ -1,0 +1,5 @@
+## ANEXO IV — LÂMPADAS-PADRAO PARA LUZES DE NEVOEIRO DA FRENTE
+
+"" ID="1">D> ID="2">29 max.> ID="3">36 max.> ID="4">41 max.> ID="5">10 max."> ID="1">b> ID="2">46 max.> ID="3">50 max.> ID="4">45 max.> ID="5">49 max."> ID="1">c> ID="2">21,5 ± 0,15> ID="3">30 ± 0,15> ID="4">28,5 ± 0,15> ID="5">25 ± 0,15"> ID="1">d1> ID="2" ASSV="2">± 0,2> ID="3" ASSV="2">± 0,2> ID="4" ASSV="2">± 0,2> ID="5">± 0,2"> ID="1">d2> ID="5">± 0,25"> ID="1">f> ID="2">6 à 7,5> ID="3">(1) 4 à 7> ID="4">5 ± 1> ID="5">5,5 ± 0,5"> ID="1">v> ID="2">90 ° ± 3 °> ID="3">90 ° ± 3 °> ID="4"" ID="5""" ID="1">Tensão de ensaio> ID="2">13,2 V> ID="3">13,5 V> ID="4">13,2 V> ID="5">13,2 V"> ID="1">Potência à tensão de ensaio> ID="2">55,5 W ± 10 %> ID="3">35 W ± 10 %> ID="4">45 W ± 10 %> ID="5">62 W ± 7,5 %"> ID="1">Fluxo luminoso para o ensaio das luzes de nevoeiro da frente> ID="2">800 lm> ID="3">540 lm> ID="4">650 lm> ID="5">1 150 lm"">
+
+(1) A extremidade do filamenté deve estar, em relação ao eixo de referência da lâmpada, à cota 2,5 ± 0,2.
