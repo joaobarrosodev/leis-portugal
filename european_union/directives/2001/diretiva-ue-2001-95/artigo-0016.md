@@ -1,0 +1,7 @@
+###### Artigo 16.º
+
+1. As informações de que disponham as autoridades dos Estados-Membros ou a Comissão sobre os riscos que determinados produtos representam para a saúde e segurança dos consumidores deverão, em princípio, ser facultadas ao público, em conformidade com as exigências de transparência, sem prejuízo das restrições necessárias às actividades de fiscalização e de inquérito. O público deverá ter acesso, em especial, às informações relativas à identificação dos produtos, à natureza do risco e às medidas tomadas.
+
+Todavia, os Estados-Membros e a Comissão deverão tomar as providências necessárias para impor aos seus funcionários e agentes a obrigação de não divulgarem as informações colhidas para efeitos da aplicação da presente directiva que, pela sua natureza, estejam abrangidas pelo segredo profissional em casos devidamente justificados, com excepção das informações relativas às características de segurança de um determinado produto cuja divulgação se imponha, se as circunstâncias assim o exigirem, para a protecção da saúde e segurança dos consumidores.
+
+2. A protecção do segredo profissional não impede a divulgação às autoridades competentes de informações pertinentes para assegurar a eficácia das actividades de fiscalização e vigilância do mercado. As autoridades que receberem as informações sujeitas ao segredo profissional encarregar-se-ão da respectiva protecção.
