@@ -38,7 +38,7 @@
 
 [Artigo 14.º — (Natureza)](artigo-0014.md)
 
-[Artigo 15.º — (Dependência orgânica)](artigo-0015.md)
+[Artigo 15.º — Dependência e processo de nomeação](artigo-0015.md)
 
 [Artigo 16.º — Autonomia administrativa e financeira](artigo-0016.md)
 
