@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS MÉDICOS
 
 ### Capítulo I — Da denominação, sede e âmbito
@@ -283,3 +285,5 @@
 [Artigo 104.º](anexo/artigo-0104.md)
 
 [Artigo 105.º](anexo/artigo-0105.md)
+
+[Assinatura](anexo/assinatura.md)
