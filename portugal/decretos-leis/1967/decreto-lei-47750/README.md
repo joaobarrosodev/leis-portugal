@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-06-06 | Decreto-Lei n.º 47750 |
+| 1967-11-02 | leis-portugal (ato por identificar) |
