@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São Simão, município de Nisa, com uma área de 918,8425 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São Simão, município de Nisa, com a área de 917,1050 ha.
+
+> Alterado pelo/a [Portaria n.º 733/97](https://diariodarepublica.pt/dr/detalhe/portaria/733-1997-193418), publicado em 1997-08-25.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 733/97](https://diariodarepublica.pt/dr/detalhe/portaria/733-1997-193418), publicado em 1997-08-25.
 
 2.º Pelo presente diploma é concessionada, até 23 de Junho de 2004, ao Clube Amadores de Caça de Pé da Serra (registo no Instituto Florestal n.º 4.734.90), com sede em Pé da Serra, Nisa, a zona de caça associativa de Pé da Serra (processo n.º 899 do Instituto Florestal).
 
