@@ -20,9 +20,11 @@ Considerando que a Comissão das Comunidades Europeias decidiu dar o seu acordo 
 
 Manda o Governo, pelos Ministros do Planeamento e da Administração do Território, da Indústria e Energia, do Emprego e da Segurança Social e do Comércio e Turismo, ao abrigo do disposto no n.º 8.º do regulamento aprovado pela [Portaria n.º 976/87](https://diariodarepublica.pt/dr/detalhe/portaria/976-1987-410875), de 31 de Dezembro, e no n.º 10.º do regulamento aprovado pela [Portaria n.º 36-A/88](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-1988-183652), de 18 de Janeiro, o seguinte:
 
-1.º Os Municípios de Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal passam a beneficiar das percentagens previstas na alínea a) do n.º 2 do n.º 5.º do regulamento aprovado pela [Portaria n.º 976/87](https://diariodarepublica.pt/dr/detalhe/portaria/976-1987-410875), de 31 de Dezembro.
+1.º - (Revogado.)
 
-2.º As zonas de modulação relativas à componente de emprego, definidas no anexo III do regulamento aprovado pela [Portaria n.º 976/87](https://diariodarepublica.pt/dr/detalhe/portaria/976-1987-410875), de 31 de Dezembro, são alteradas do seguinte modo: os Municípios de Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal, que figuram na zona 1, transitam para a zona 3.
+2.º - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 215/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1992-225816), publicado em 1992-10-13.
 
 3.º As zonas de modulação relativas às componentes regionais e de emprego, definidas, respectivamente, nos anexos III e IV do regulamento aprovado pela [Portaria n.º 36-A/88](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-1988-183652), de 18 de Janeiro, são alteradas nos seguintes termos: os Municípios de Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal, que figuram nas zonas 1 dos anexos III e IV, transitam para as zonas 3 dos mesmos anexos.
 
