@@ -65,3 +65,7 @@
 [Artigo 26.º — Regulamentação: plano de ordenamento e regulamento interno](artigo-0026.md)
 
 [Artigo 27.º — Legislação revogada](artigo-0027.md)
+
+[Assinatura](assinatura.md)
+
+[Mapa — Limites do Parque Natural da Ria Formosa e da sua zona de proteção](mapa/anexo.md)
