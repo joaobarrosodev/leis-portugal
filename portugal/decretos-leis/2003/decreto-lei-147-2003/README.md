@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 147/2003
+
+Aprova o regime de bens em circulação objecto de transacções entre sujeitos passivos de IVA, nomeadamente quanto
+
+- Identificador: `pt:dre:667554:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-114116775)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2003/decreto-lei-147-2003.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2003-07-11 | Decreto-Lei n.º 147/2003 |
