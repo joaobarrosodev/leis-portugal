@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Nave da Silva e Carriçal», «Petisca», «Serra da Murrachinha» e outros, sitos na freguesia de Monfortinho, município de Castelo Branco, com uma área de 510,34 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados 'Nave da Silva e Carriçal', 'Petisca', 'Serra da Murrachinha' e outros, sitos na freguesia de Monfortinho, município de Idanha-a-Nova, com uma área de 510,34 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 347/99](https://diariodarepublica.pt/dr/detalhe/portaria/347-1999-322513), publicado em 1999-05-14.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube dos Hs Caçadores (registo na Direcção-Geral das Florestas n.º 3.1115.92), com sede na Avenida do Almirante Gago Coutinho, 168, Lisboa, a zona de caça associativa da Herdade da Nave da Silva e outras (processo n.º 1240 da Direcção-Geral das Florestas).
 
@@ -30,4 +32,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00440044.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1999/05/112b00/25682568.pdf)
