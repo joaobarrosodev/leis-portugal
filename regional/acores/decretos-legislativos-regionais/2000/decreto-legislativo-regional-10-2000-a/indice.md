@@ -7,3 +7,5 @@
 [Artigo 2.º — Regime](artigo-0002.md)
 
 [Artigo 3.º — Produção de efeitos](artigo-0003.md)
+
+[Artigo 4.º — Vigência](artigo-0004.md)
