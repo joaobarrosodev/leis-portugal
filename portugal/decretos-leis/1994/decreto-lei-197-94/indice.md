@@ -20,4 +20,6 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Lista de matadouros a que se refere o n.º 2 do artigo 3.º](anexo/anexo.md)
