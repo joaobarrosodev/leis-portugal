@@ -1,25 +1,18 @@
-| 30.11.2001 | PT | Jornal Oficial das Comunidades Europeias | L 313/9 |
-| --- | --- | --- | --- |
-
-REGULAMENTO (CE) N.o 2318/2001 DA COMISSÃO
-
 de 29 de Novembro de 2001
 
-que estabelece as regras de execução do Regulamento (CE) n.o 104/2000 do Conselho no respeitante ao reconhecimento das organizações de produtores no sector da pesca e da aquicultura
+[**►M1**](http://publications.europa.eu/resource/celex/32004R1767) que estabelece as regras de execução do Regulamento (CE) n.º 104/2000 do Conselho no respeitante ao reconhecimento das organizações de produtores e associações de organizações de produtores no sector da pesca e da aquicultura**◄**
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.o 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura[(1)](http://publications.europa.eu/resource/cellar/4f821e75-a37a-4215-92d1-313ee8be5239.0010.05/DOC_1#ntr1-L_2001313PT.01000901-E0001), alterado pelo Regulamento (CE) n.o 939/2001 da Comissão[(2)](http://publications.europa.eu/resource/cellar/4f821e75-a37a-4215-92d1-313ee8be5239.0010.05/DOC_1#ntr2-L_2001313PT.01000901-E0002), e, nomeadamente, o n.o 4 do seu artigo 5.o e o n.o 7 do seu artigo 6.o,
+Tendo em conta o Regulamento (CE) n.º 104/2000 do Conselho, de 17 de Dezembro de 1999, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^1^](http://publications.europa.eu/resource/cellar/bc8a8b17-853b-4b7d-a827-4056ec82cb7d.0018.03/DOC_1#E0001)), alterado pelo Regulamento (CE) n.º 939/2001 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/bc8a8b17-853b-4b7d-a827-4056ec82cb7d.0018.03/DOC_1#E0002)), e, nomeadamente, o n.º 4 do seu artigo 5.º e o n.º 7 do seu artigo 6.º,
 
-Considerando o seguinte:
-
-(1) O Regulamento (CE) n.o 2939/94 da Comissão, de 2 de Dezembro de 1994, que estabelece normas de execução do Regulamento (CEE) n.o 105/76 do Conselho relativo ao reconhecimento das organizações de produtores no sector das pescas[(3)](http://publications.europa.eu/resource/cellar/4f821e75-a37a-4215-92d1-313ee8be5239.0010.05/DOC_1#ntr3-L_2001313PT.01000901-E0003), alterado pelo Regulamento (CE) n.o 1762/96[(4)](http://publications.europa.eu/resource/cellar/4f821e75-a37a-4215-92d1-313ee8be5239.0010.05/DOC_1#ntr4-L_2001313PT.01000901-E0004), necessita de adaptações importantes que justificam a sua revogação e substituição.
+(1) O Regulamento (CE) n.º 2939/94 da Comissão, de 2 de Dezembro de 1994, que estabelece normas de execução do Regulamento (CEE) n.º 105/76 do Conselho relativo ao reconhecimento das organizações de produtores no sector das pescas ([^3^](http://publications.europa.eu/resource/cellar/bc8a8b17-853b-4b7d-a827-4056ec82cb7d.0018.03/DOC_1#E0003)), alterado pelo Regulamento (CE) n.º 1762/96 ([^4^](http://publications.europa.eu/resource/cellar/bc8a8b17-853b-4b7d-a827-4056ec82cb7d.0018.03/DOC_1#E0004)), necessita de adaptações importantes que justificam a sua revogação e substituição.
 
 (2) Devem ser estabelecidos os termos e processo de reconhecimento e de revogação de reconhecimento das organizações de produtores, a fim de assegurar a aplicação uniforme das regras que regem a organização comum de mercado no sector dos produtos da pesca e da aquicultura.
 
-(3) Em conformidade com o n.o 2 do artigo 5.o do Regulamento (CE) n.o 104/2000, para serem reconhecidas, as organizações de produtores devem ser suficientemente activas em termos económicos. É conveniente estabelecer os requisitos para que esta condição se possa considerar satisfeita.
+(3) Em conformidade com o n.º 2 do artigo 5.º do Regulamento (CE) n.º 104/2000, para serem reconhecidas, as organizações de produtores devem ser suficientemente activas em termos económicos. É conveniente estabelecer os requisitos para que esta condição se possa considerar satisfeita.
 
 (4) É, também, necessário precisar as condições de reconhecimento de uma associação de organizações de produtores.
 

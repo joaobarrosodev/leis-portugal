@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-11-30 | Regulamento (CE) n.° 2318/2001 da Comissão, de 29 de Novembro de 2001 |
+| 2004-10-21 | REGULAMENTO (CE) N. o 1767/2004 |
