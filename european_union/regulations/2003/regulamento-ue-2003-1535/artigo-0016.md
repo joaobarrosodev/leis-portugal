@@ -1,0 +1,3 @@
+###### Artigo 16.º — Comunicações relativas às misturas de frutos e aos molhos preparados
+
+Se um transformador pretender fabricar misturas de frutos ou molhos preparados - referidos nos pontos 3 e 15 do artigo 2.o - comunicará às autoridades competentes dos Estados-Membros, antes do início de cada campanha, a composição dos produtos a fabricar, com especificação do peso líquido de cada componente. A composição pode ser alterada depois de iniciada a campanha em causa. As alterações serão comunicadas previamente, no prazo fixado pelo Estado-Membro onde o transformador tiver a sua sede, às autoridades competentes dos Estados-Membros.
