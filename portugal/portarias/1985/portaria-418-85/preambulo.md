@@ -10,7 +10,9 @@ Manda o Governo da República Portuguesa, pelos Ministros das Finanças e do Pla
 
 1.º O quadro de pessoal da Direcção-Geral de Geologia e Minas, aprovado pelo [Decreto Regulamentar n.º 46/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/46-1983-451864), de 8 de Junho, é aumentado do lugar constante do mapa anexo ao presente diploma, a extinguir quando vagar.
 
-2.º Esta portaria produz efeitos a partir do dia imediato ao da sua publicação.
+2.º Este diploma produz efeitos a partir de 1 de Maio de 1984.
+
+> Alterado pelo/a [Portaria n.º 841/85](https://diariodarepublica.pt/dr/detalhe/portaria/841-1985-171551), publicado em 1985-11-08.
 
 Presidência do Conselho de Ministros e Ministérios das Finanças e do Plano e da Indústria e Energia.
 
