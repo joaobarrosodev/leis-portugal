@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-12-23 | Decreto-Lei n.º 480/88 |
+| 1990-03-25 | Decreto-Lei n.º 100/90 e mais 1 ato |
