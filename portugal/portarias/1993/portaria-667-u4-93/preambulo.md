@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Talhas, município de Macedo de Cavaleiros, com uma área de 1826,25 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Talhas, município de Macedo de Cavaleiros, com a área de 1817,05 ha.
+
+> Alterado pelo/a [Portaria n.º 751/97](https://diariodarepublica.pt/dr/detalhe/portaria/751-1997-194611), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 751/97](https://diariodarepublica.pt/dr/detalhe/portaria/751-1997-194611), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 15 anos, à Associação de Caça e Pesca de Talhas (registo no Instituto Florestal n.º 1.1176.92), com sede em Talhas, Macedo de Cavaleiros, a zona de caça associativa de Talhas (processo n.º 1326 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01010101.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/198b00/44814481.pdf)
