@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Balazar, município da Póvoa de Varzim, com uma área de 504,6875 ha, e na freguesia de Fradelos, município de Vila Nova de Famalicão, com uma área de 1462,3125 ha, perfazendo uma área de 1967 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Balazar e Fradelos, municípios da Póvoa de Varzim e Vila Nova de Famalicão, com a área de 1537 ha.
+
+> Alterado pelo/a [Portaria n.º 623/97](https://diariodarepublica.pt/dr/detalhe/portaria/623-1997-204194), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 623/97](https://diariodarepublica.pt/dr/detalhe/portaria/623-1997-204194), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores de Além d'Ave (registo na Direcção-Geral das Florestas n.º 1.983.91), com sede em Fradelos, Vila Nova de Famalicão, a zona de caça associativa do Além d'Ave (processo n.º 1012 da Direcção-Geral das Florestas).
 
