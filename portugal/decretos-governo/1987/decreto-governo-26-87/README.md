@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-07-15 | Decreto do Governo n.º 26/87 |
+| 1987-09-16 | leis-portugal (ato por identificar) |
