@@ -1,0 +1,7 @@
+###### Artigo 7.º — Revisão de obrigações anteriores em matéria de acesso e interligação
+
+1. Os Estados-Membros manterão todas as obrigações relativas ao acesso e interligação, impostas a empresas que fornecem redes de comunicações públicas e/ou serviços que estejam em vigor antes da data de entrada em vigor da presente directiva ao abrigo dos artigos 4.o, 6.o, 7.o, 8.o, 11.o, 12.o e 14.o da Directiva 97/33/CE, do artigo 16.o da Directiva 98/10/CE e dos artigos 7.o e 8.o da Directiva 92/44/CE, até que essas obrigações sejam revistas e uma decisão seja tomada em conformidade com o disposto no n.o 3.
+
+2. A Comissão indicará os mercados relevantes no que diz respeito às obrigações referidas no n.o 1, na recomendação inicial sobre mercados relevantes de produtos e serviços e na decisão que identifica os mercados transnacionais, a aprovar em conformidade com o estabelecido no artigo 15.o da Directiva 2002/21/CE (directiva-quadro).
+
+3. Os Estados-Membros assegurarão que, logo que possível após a entrada em vigor da presente directiva, e depois periodicamente, as autoridades reguladoras nacionais efectuem uma análise do mercado, em conformidade com o artigo 16.o da Directiva 2002/21/CE (directiva-quadro), a fim de determinar a manutenção, alteração ou supressão dessas obrigações. As partes afectadas por essa alteração ou supressão de obrigações serão informadas do facto com antecedência adequada.

@@ -1,0 +1,5 @@
+###### Artigo 1.º — Âmbito e objectivo
+
+1. No quadro estabelecido pela Directiva 2002/21/CE (directiva-quadro), a presente directiva harmoniza o modo como os Estados-Membros regulamentam o acesso e a interligação das redes de comunicações electrónicas e recursos conexos. A presente directiva tem por objectivo estabelecer um quadro regulamentar, conforme com os princípios do mercado interno, aplicável às relações entre fornecedores de redes e serviços, que conduza a uma concorrência sustentável e a uma interoperabilidade dos serviços de comunicações electrónicas, e beneficie os consumidores.
+
+2. A presente directiva fixa os direitos e obrigações dos operadores e das empresas que desejem a interligação e/ou o acesso às suas redes ou recursos conexos. Define ainda objectivos para as autoridades reguladoras nacionais, no que diz respeito ao acesso e interligação e estabelece procedimentos para garantir que as obrigações impostas pelas autoridades reguladoras nacionais sejam revistas e, se necessário, suprimidas, uma vez atingidos os objectivos desejados. Na presente directiva, o termo "acesso" não se refere ao acesso por parte dos utilizadores finais.

@@ -1,0 +1,7 @@
+###### Artigo 4.º — Direitos e obrigações das empresas
+
+1. Os operadores das redes de comunicações públicas têm o direito e, quando solicitados por outras empresas autorizadas para o efeito, a obrigação, de negociar a interligação entre si com vista à prestação dos serviços de comunicações electrónicas acessíveis ao público, de modo a garantir a oferta e interoperabilidade de serviços em toda a Comunidade. Os operadores oferecerão o acesso e a interligação a outras empresas nos termos e nas condições compatíveis com as obrigações impostas pela autoridade reguladora nacional nos termos dos artigos 5.o, 6.o, 7.o e 8.o
+
+2. As redes públicas de comunicações electrónicas estabelecidas para a distribuição de serviços de televisão digital terão capacidade para distribuir serviços e programas de televisão em ecrã largo. Os operadores de redes que recebem e redistribuem serviços ou programas de televisão de ecrã largo manterão esse mesmo formato.
+
+3. Sem prejuízo do disposto no artigo 11.o da Directiva 2002/20/CE (directiva autorização) os Estados-Membros exigirão que as empresas que adquirem informações de outra empresa antes, durante ou após o processo de negociação de acordos de acesso ou interligação, utilizem essas informações exclusivamente para os fins com que foram fornecidas e respeitem sempre a confidencialidade das informações transmitidas ou armazenadas. As informações recebidas não serão transmitidas a outras partes, em especial outros departamentos, filiais ou empresas associadas, que com elas possam obter vantagens concorrenciais.
