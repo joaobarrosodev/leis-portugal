@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-12-11 | Portaria n.º 23053 |
+| 1973-03-20 | Portaria n.º 195/73 |

@@ -10,7 +10,15 @@ Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos 
 
 3.º Compete igualmente ao governador-geral designar os organismos ou entidades que poderão colaborar na organização dos cursos, bem como tomar quaisquer outras medidas que possam contribuir para a eficiência dos mesmos.
 
-4.º Ao pessoal docente serão atribuídas as gratificações previstas no § 4.º do artigo 16.º do [Decreto n.º 47235](https://diariodarepublica.pt/dr/detalhe/decreto/47235-1966-478211), de 3 de Outubro de 1966.
+4.º Ao pessoal docente serão atribuídas as seguintes gratificações mensais:
+
+Pessoal com categoria superior à letra H, inclusive ... 4000$00
+
+Pessoal com categorias compreendidas entre as letras I e L, inclusive ... 2000$00
+
+Outro pessoal ... 1000$00
+
+> Alterado pelo/a [Portaria n.º 195/73](https://diariodarepublica.pt/dr/detalhe/portaria/195-1973-684215), publicado em 1973-03-20.
 
 Ministério do Ultramar, 11 de Dezembro de 1967. - O Ministro do Ultramar, Joaquim Moreira da Silva Cunha.
 
