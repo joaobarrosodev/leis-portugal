@@ -38,4 +38,6 @@ MAPA II
 
 Anexo a que se refere o n.º 2.º da Portaria n.º 247-A/94, de 20 de Abril
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/04/092b01/00020007.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/05/101b00/24562458.pdf)
+
+> Alterado pelo/a [Portaria n.º 383/95](https://diariodarepublica.pt/dr/detalhe/portaria/383-1995-513264), publicado em 1995-05-02.
