@@ -4,7 +4,7 @@
 
 2 - É aplicável à isenção prevista no número anterior o disposto no n.º 2 do artigo 51.º
 
-3 - Ficam igualmente isentos, nos termos da tabela a que se refere o n.º 5, os prédios ou parte de prédios construídos de novo, ampliados, melhorados ou adquiridos a título oneroso na parte destinada a arrendamento para habitação, desde que reunidas as condições referidas na parte final do n.º 1.
+3 - Ficam igualmente isentos, nos termos da tabela a que se refere o n.º 5, os prédios ou parte de prédios construídos de novo, ampliados, melhorados ou adquiridos a título oneroso, quando se trate da primeira transmissão, na parte destinada a arrendamento para habitação, desde que reunidas as condições referidas na parte final do n.º 1, iniciando-se o período de isenção a partir da data da celebração do primeiro contrato de arrendamento.
 
 4 - Tratando-se de prédios ampliados ou melhorados nos casos previstos nos n.os 1 e 3, a isenção aproveitará apenas ao valor tributável correspondente ao acréscimo resultante das ampliações ou melhoramentos efectuados, tendo em conta para a determinação dos respectivos limites e período de isenção a totalidade do valor tributável do prédio, após o aumento derivado de tais ampliações ou melhoramentos.
 
@@ -13,6 +13,10 @@
 (ver tabela no documento original)
 
 6 - Para efeitos de concessão e cessação, da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º e, no caso previsto no n.º 1 do presente artigo, se a afectação a residência permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo nele previsto, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da verificação de tais pressupostos, cessando, todavia, no ano em que findaria se a afectação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, da ampliação, melhoramentos ou aquisição a título oneroso.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 

@@ -1,10 +1,14 @@
 ###### Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado
 
-1 - Para efeitos de IRS são dedutíveis à colecta, nos termos e condições previstos no artigo 80.º do respectivo Código, 5% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização realizadas até ao final do ano 2002, com o limite de 32500$00 por sujeito passivo não casado ou 65000$00 por ambos os cônjuges não separados judicialmente de pessoas e bens.
+1 - Para efeitos de IRS, são dedutíveis à colecta, nos termos e condições previstos no artigo 80.º do respectivo Código, 5% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização realizadas até ao final do ano 2002, com o limite de 33150$00 por sujeito passivo não casado ou 66300$00 por ambos os cônjuges não separados judicialmente de pessoas e bens.
 
-2 - Para efeitos de IRS, são dedutíveis à colecta, nos termos e condições previstos no artigo 80.º do respectivo Código, 7,5% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização realizadas até ao final do ano 2002, com o limite de 49000$00 por sujeito passivo não casado ou 98000$00 por ambos os cônjuges não separados judicialmente de pessoas e bens, quando a aquisição seja efectuada pelos próprios trabalhadores da empresa objecto de privatização.
+2 - Para efeitos de IRS, são dedutíveis à colecta, nos termos e condições previstos no artigo 80.º do respectivo Código, 7,5% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização realizadas até ao final do ano 2002, com o limite de 50000$00 por sujeito passivo não casado ou 100000$00 por ambos os cônjuges não separados judicialmente de pessoas e bens, quando a aquisição seja efectuada pelos próprios trabalhadores da empresa objecto de privatização.
 
 3 - Os benefícios previstos nos números anteriores não são acumuláveis quando se trate das mesmas acções.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 

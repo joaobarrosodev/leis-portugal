@@ -24,6 +24,8 @@ j) As associações de bolsa, as associações prestadoras de serviços especial
 
 l) Os prédios ou parte de prédios cedidos gratuitamente pelos respectivos proprietários ou usufrutuários a entidades públicas não sujeitas a contribuição autárquica enumeradas no artigo 9.º do respectivo Código, ou a entidades referidas nas alíneas anteriores, para o prosseguimento directo dos respectivos fins.
 
+m) Sociedades de capitais exclusivamente públicos relativamente aos prédios cedidos a qualquer título ao Estado ou a outras entidades públicas, no exercício de uma actividade de interesse público.
+
 2 - As isenções a que se refere o número anterior iniciam-se:
 
 a) Relativamente às situações previstas nas alíneas a) a d) e g) a j), no ano, inclusive, em que o prédio ou parte do prédio for destinado aos fins nelas referidos;
@@ -41,6 +43,10 @@ c) No caso previsto na alínea l), no ano, inclusive, em que se verificar a ced�
 6 - Nas situações abrangidas pelo número anterior, se o pedido for apresentado para além do prazo referido, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da sua apresentação.
 
 7 - Os benefícios constantes das alíneas b) a l) do n.º 1 cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários ou usufrutuários dar cumprimento ao disposto no n.º 1 do artigo 14.º do Código da Contribuição Autárquica.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 

@@ -2,21 +2,25 @@
 
 1 - Ficam isentos de tributação em IRS os rendimentos das categorias A, B e H auferidos por titulares deficientes, nos termos seguintes:
 
-a) Em 50%, com o limite de 2512 contos, os rendimentos das categorias A e B;
+a) Em 50%, com o limite de 2563 contos, os rendimentos das categorias A e B;
 
 b) Em 30%, os rendimentos da categoria H, com os seguintes limites:
 
-1) De 1418 contos para os deficientes em geral;
+1) De 1447 contos para os deficientes em geral;
 
-2) De 1886 contos para os deficientes das Forças Armadas abrangidos pelos Decretos-Leis n.os 43/76, de 20 de Janeiro, e 314/90, de 13 de Outubro.
+2) De 1924 contos para os deficientes das Forças Armadas abrangidos pelos Decretos-Leis n.os 43/76, de 20 de Janeiro, e 314/90, de 13 de Outubro.
 
-2 - São dedutíveis à colecta do IRS 30% da totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependentes deficientes, bem como 25% da totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários.
+2 - São dedutíveis à colecta do IRS 30% da totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependentes deficientes, bem como 25% da totalidade dos prémios de seguros de vida que garantam exclusivamente os riscos de morte, invalidez ou reforma por velhice, neste último caso desde que o benefício seja garantido após os 55 anos de idade e cinco anos de duração do contrato, e em que aqueles figurem como primeiros beneficiários, nos termos e condições estabelecidos na alínea a) do n.º 1 do artigo 80.º-I do Código do IRS.
 
 3 - Os deficientes poderão possuir uma conta de depósito bancário a qual se aplicará o regime jurídico e fiscal da «Conta poupança-reformados».
 
 4 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
 
 5 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
