@@ -2,7 +2,7 @@
 
 A contribuição predial respeitante a prédios urbanos de habitação desocupados fica sujeita às seguintes regras:
 
-1.ª Os prédios inabitáveis ou destinados a demolição para edificação de novas construções e que se mantenham nessa situação por tempo superior a um ano serão sujeitos, por proposta da câmara municipal, ouvida a Secretaria de Estado de Habitação e Urbanismo, ao regime estabelecido no artigo anterior.
+1.ª [Revogada.]
 
 2.ª Os prédios construídos de novo e destinados a arrendamento ficam sujeitos a tributação, salvo nos casos em que exista lei especial em contrário, nos termos seguintes:
 
@@ -15,5 +15,7 @@ b) A partir da data da ocupação, se esta for anterior a qualquer dos prazos pr
 4.ª A sujeição a contribuição predial urbana dos prédios construídos de novo e destinados a venda começará depois de decorridos seis meses após a construção, se outro prazo não for estabelecido por lei, ou se a não alienação não for imputável ao proprietário.
 
 5.ª [Revogada.]
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 4/81 - Diário da República n.º 95/1981, 1º Suplemento, Série I de 1981-04-24](https://diariodarepublica.pt/dr/detalhe/lei/4-1981-667768), produz efeitos a partir de 1974-08-25
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 445/74 - Diário do Governo n.º 213/1974, Série I de 1974-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1974-473731), em vigor a partir de 1974-09-17

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1974-10-15 | Rectificação |
 | 1975-01-04 | Decreto-Lei n.º 756/74 |
 | 1975-07-01 | Decreto-Lei n.º 209/75 |
+| 1983-06-06 | Decreto-Lei n.º 235-F/83 |

@@ -11,3 +11,5 @@
 5. A tributação estabelecida no número anterior cessará igualmente nos casos em que o proprietário conceda à câmara municipal a promoção da venda do terreno em hasta pública, podendo esta cobrar, no caso de a venda se realizar, a taxa de 10% sobre o valor da transacção; no caso de a praça ficar deserta, restabelece-se o direito da tributação, salvo se o proprietário declarar novo valor para efeitos de nova praça e dos n.os 2 e seguintes.
 
 6. A câmara municipal poderá usar do direito de expropriação pelo valor declarado, ou usar do direito de preferência, por esse valor, em qualquer caso de alienação que não seja em hasta pública por ela realizada.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 4/81 - Diário da República n.º 95/1981, 1º Suplemento, Série I de 1981-04-24](https://diariodarepublica.pt/dr/detalhe/lei/4-1981-667768), produz efeitos a partir de 1974-08-25
