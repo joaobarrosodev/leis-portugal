@@ -1,4 +1,4 @@
-###### ARTIGO 26.º — Pessoal administrativo e auxiliar
+###### Artigo 26.º — Pessoal administrativo e auxiliar
 
 1. O provimento dos lugares do pessoal administrativo é feito nos termos dos números seguintes.
 

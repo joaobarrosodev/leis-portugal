@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — Serviços
+###### Artigo 16.º — Serviços
 
 1. Para o exercício da sua competência, a Direcção dos Serviços Técnicos da Previdência compreende:
 

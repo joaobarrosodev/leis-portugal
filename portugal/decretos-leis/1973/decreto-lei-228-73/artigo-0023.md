@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — Condições de provimento
+###### Artigo 23.º — Condições de provimento
 
 1. O provimento dos cargos não abrangidos pelo disposto nos números seguintes será feito de acordo com as normas gerais em vigor.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — Competência
+###### Artigo 7.º — Competência
 
 1. A Inspecção da Previdência Social destina-se a verificar o cumprimento das leis e regulamentos nas instituições de previdência social dependentes do Ministério das Corporações e Previdência Social, fiscalizar a actividade administrativa e financeira daquelas instituições, bem como propor as medidas adequadas para melhoria do seu funcionamento, procedendo, para o efeito:
 

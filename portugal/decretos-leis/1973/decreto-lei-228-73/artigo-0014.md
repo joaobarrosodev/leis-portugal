@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — 3.ª Repartição (Serviços Financeiros)
+###### Artigo 14.º — 3.ª Repartição (Serviços Financeiros)
 
 1. Compete à 3.ª Repartição:
 

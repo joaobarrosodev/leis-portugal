@@ -1,4 +1,4 @@
-###### ARTIGO 28.º — Provimento por integração
+###### Artigo 28.º — Provimento por integração
 
 1. O primeiro provimento dos lugares constantes do mapa anexo será feito directamente, tanto quanto possível em lugares idênticos ou de categoria equivalente, com dispensa de concurso, tempo de serviço e limite de idade máximo para a admissão em lugares de acesso, de entre os servidores da antiga Direcção-Geral da Previdência e Habitações Económicas que não hajam transitado para os lugares constantes do mapa anexo ao [Decreto-Lei n.º 587/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/587-1972-665127), de 30 de Dezembro, respeitando-se, porém, para o efeito, as habilitações legais (designadamente curso superior), a aptidão e a antiguidade.
 

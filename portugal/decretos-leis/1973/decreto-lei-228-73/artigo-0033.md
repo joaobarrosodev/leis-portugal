@@ -1,4 +1,4 @@
-###### ARTIGO 33.º — Entrada em vigor
+###### Artigo 33.º — Entrada em vigor
 
 O presente diploma entra imediatamente em vigor, e no que respeita à situação dos funcionários referidos no n.º 4 do artigo 2.º do [Decreto-Lei n.º 587/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/587-1972-665127), de 30 de Dezembro, retrotraem-se a 1 de Março do corrente ano os respectivos efeitos relativamente a vencimentos, aposentação, tempo de serviço e concessão de benefícios através da Assistência na Doença aos Servidores Civis do Estado (A. D. S. E.).
 

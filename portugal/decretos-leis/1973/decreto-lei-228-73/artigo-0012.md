@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — 1.ª Repartição (Pessoal)
+###### Artigo 12.º — 1.ª Repartição (Pessoal)
 
 1. Compete à 1.ª Repartição:
 

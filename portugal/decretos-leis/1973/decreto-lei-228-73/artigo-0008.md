@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — Pessoal
+###### Artigo 8.º — Pessoal
 
 1. A Inspecção da Previdência Social é dirigida por um inspector superior, coadjuvado por inspectores-adjuntos, inspectores de 1.ª e 2.ª classes e subinspectores.
 

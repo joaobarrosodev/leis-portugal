@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — Competência
+###### Artigo 5.º — Competência
 
 Aos Serviços Actuariais compete efectuar os estudos de natureza actuarial e estatística que a resolução dos problemas do seguro social ou que a orientação e assistência técnica a prestar às instituições de previdência social imponham, designadamente:
 

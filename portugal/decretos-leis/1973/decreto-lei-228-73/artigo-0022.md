@@ -1,4 +1,4 @@
-###### ARTIGO 22.º — Concursos
+###### Artigo 22.º — Concursos
 
 1. Nos concursos de promoção com prestação de provas atender-se-á não só aos resultados das provas prestadas, mas também à classificação de serviço e à antiguidade, conforme critérios previamente aprovados por despacho do Ministro das Corporações e Previdência Social.
 

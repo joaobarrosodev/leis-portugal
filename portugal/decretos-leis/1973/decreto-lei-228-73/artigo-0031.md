@@ -1,4 +1,4 @@
-###### ARTIGO 31.º — Revogações
+###### Artigo 31.º — Revogações
 
 São revogadas as disposições contidas nos seguintes diplomas legais:
 

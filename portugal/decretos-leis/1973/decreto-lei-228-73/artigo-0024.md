@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — Pessoal de direcção
+###### Artigo 24.º — Pessoal de direcção
 
 1. O preenchimento dos lugares do pessoal de direcção é feito segundo as normas de provimento constantes dos números seguintes, sem prejuízo do disposto no n.º 2 do artigo 23.º
 

@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — Competência
+###### Artigo 15.º — Competência
 
 Compete à Direcção dos Serviços Técnicos da Previdência, em especial:
 

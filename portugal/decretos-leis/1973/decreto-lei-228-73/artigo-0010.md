@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — Competência
+###### Artigo 10.º — Competência
 
 1. Compete à Direcção dos Serviços de Administração da Previdência, em especial:
 

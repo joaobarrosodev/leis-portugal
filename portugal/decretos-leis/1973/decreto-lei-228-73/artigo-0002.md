@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — Atribuições
+###### Artigo 2.º — Atribuições
 
 1. A Direcção-Geral da Previdência tem como atribuições, em geral, orientar as instituições de previdência social dependentes do Ministério das Corporações e Previdência Social, coordenar a sua actuação e fiscalizar a execução das respectivas actividades
 

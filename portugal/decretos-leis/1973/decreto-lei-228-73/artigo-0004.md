@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — Serviços da Direcção-Geral
+###### Artigo 4.º — Serviços da Direcção-Geral
 
 A Direcção-Geral da Previdência compreende:
 

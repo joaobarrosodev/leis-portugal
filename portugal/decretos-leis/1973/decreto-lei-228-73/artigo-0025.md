@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — Pessoal técnico
+###### Artigo 25.º — Pessoal técnico
 
 1. No provimento dos lugares do pessoal técnico, subdividido em grupo I (serviços actuariais), grupo II (serviços de inspecção) e grupo III (serviços técnicos) observar-se-á o disposto nos números seguintes.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — 2.ª Repartição (Prestações)
+###### Artigo 13.º — 2.ª Repartição (Prestações)
 
 1. Compete à 2.ª Repartição:
 

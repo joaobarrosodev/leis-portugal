@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — Serviços
+###### Artigo 11.º — Serviços
 
 Para o exercício da sua competência, a Direcção dos Serviços de Administração da Previdência compreende:
 
