@@ -20,7 +20,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado do Comérci
 
 1.º Os pesticidas de uso agrícola constantes dos quadros anexos a este diploma estão sujeitos ao regime de preços máximos e ainda ao regime especial de margens mínimas de comercialização fixadas.
 
-2.º Os pesticidas de uso agrícola submetidos ao regime de preços controlados estão ainda sujeitos ao regime de margens de comercialização fixadas, a que se refere a alínea e) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 329-A/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-a-1974-560231), de 10 de Julho.
+2.º Os pesticidas de uso agrícola não referidos no número anterior estão sujeitos ao regime de margens de comercialização fixadas.
+
+> Alterado pelo/a [Portaria n.º 417/77](https://diariodarepublica.pt/dr/detalhe/portaria/417-1977-250445), publicado em 1977-07-11.
 
 3.º - 1. Os preços máximos de venda à porta da fábrica ou armazém do importador, bem como os preços máximos de venda ao consumidor, no continente e ilhas adjacentes, de herbicidas e fungicidas, com excepção do enxofre em pó, são os constantes do quadro I, anexo a esta portaria.
 
@@ -38,7 +40,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado do Comérci
 
 5.º Os preços máximos de venda ao consumidor poderão ser onerados com os encargos financeiros resultantes das vendas a prazo.
 
-6.º Nas vendas dos pesticidas de uso agrícola submetidos ao regime de preços controlados são ainda aplicáveis as margens de comercialização de 25%, calculadas sobre o preço de venda à porta da fábrica ou armazém do importador, e mínima de 15% para o retalhista, calculada sobre a mesma base.
+6.º Nas vendas de pesticidas de uso agrícola referidos no n.º 2 é aplicável a margem de comercialização de 25%, calculada sobre o preço de venda à porta da fábrica ou armazém do importador, e mínima de 15% para o retalhista, calculada sobre a mesma base.
+
+> Alterado pelo/a [Portaria n.º 417/77](https://diariodarepublica.pt/dr/detalhe/portaria/417-1977-250445), publicado em 1977-07-11.
 
 7.º As dúvidas suscitadas na aplicação da presente portaria serão resolvidas por despacho do Secretário de Estado do Comércio Interno.
 
