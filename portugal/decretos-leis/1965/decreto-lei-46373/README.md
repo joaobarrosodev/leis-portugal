@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-06-09 | Decreto-Lei n.º 46373 |
+| 1987-01-06 | Decreto-Lei n.º 506/71 e mais 9 atos |

@@ -16,13 +16,25 @@ Art. 5.º Ficam isentos do imposto:
 
 7.º As instituições de previdência definidas na base III da [Lei n.º 2115](https://diariodarepublica.pt/dr/detalhe/lei/2115-1962-164986), de 18 de Junho de 1962.
 
-§ único. A isenção do imposto pelos ganhos a que respeita o n.º 4.º do artigo 1.º, quando sejam accionistas as entidades referidas nos n.os 2.º a 6.º deste artigo, só terá lugar relativamente às acções averbadas em seu nome ou registadas a seu favor nos termos do Código do Imposto Complementar à data em que for feita a participação a que se refere o artigo 23.º
+8.º As pessoas sujeitas ao imposto sobre o rendimento do petróleo.
 
-Art. 6.º Ficam também isentas do imposto, mas só pelos ganhos a que respeita o n.º 4.º do artigo 1.º, as sociedades cuja actividade consista na mera gestão de uma carteira de títulos e que tenham capital superior a 50000 contos, sendo-lhes aplicável o disposto no § único do artigo anterior.
+> Aditado pelo/a [Decreto-Lei n.º 625/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/625-1971-165993), publicado em 1971-12-31.
 
-Art. 7.º O Ministro das Finanças, ouvido o Ministro da Economia, poderá isentar, total ou parcialmente, do imposto devido por força do n.º 2.º do artigo 1.º os contribuintes que subscreverem acordos tendentes à reorganização industrial do respectivo sector, nos termos e para os efeitos da [Lei n.º 2005](https://diariodarepublica.pt/dr/detalhe/lei/2005-1945-614081), de 14 de Março de 1945, designadamente nos casos previstos nas alíneas a), b) e d) da base VII do mesmo diploma.
+§ único. A isenção do imposto pelos ganhos a que respeita o n.º 4.º do artigo 1.º, quando se trate das entidades referidas nos n.os 2.º a 8.º deste artigo, só terá lugar relativamente àquelas que, até à data da celebração da escritura do aumento de capital, apresentem à sociedade uma declaração do seu direito à isenção, indicando na mesma o preceito legal que a concede e, sendo caso disso, o despacho mencionado no artigo 9.º
 
-Art. 8.º O Ministro das Finanças poderá ordenar a restituição do imposto pago pelos ganhos a que respeita o n.º 4.º do artigo 1.º quando se provar que mais de 10 por cento das acções emitidas com reserva de preferência não foram subscritas no prazo fixado.
+> Alterado pelo/a [Decreto-Lei n.º 625/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/625-1971-165993), publicado em 1971-12-31.
+
+Art. 6.º Ficam também isentas do imposto, mas só pelos ganhos a que respeita o n.º 4.º do artigo 1.º, as sociedades cuja actividade consista na mera gestão de uma carteira de títulos e que tenham capital superior a 100000 contos, sendo-lhes aplicável o disposto no § único do artigo anterior.
+
+> Alterado pelo/a [Decreto-Lei n.º 542/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/542-1971-632018), publicado em 1971-12-06.
+
+Art. 7.º Poderá ser concedida isenção do imposto de mais-valias nos termos da [Lei n.º 3/72](https://diariodarepublica.pt/dr/detalhe/lei/3-1972-681856), de 27 de Maio, e demais legislação posterior ao Código.
+
+§ único. Na falta de disposição em contrário, a isenção será concedida pelo Ministro das Finanças.
+
+> Alterado pelo/a [Decreto-Lei n.º 626/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/626-1976-430854), publicado em 1976-07-28.
+
+> Alterado pelo/a [Decreto-Lei n.º 626/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/626-1976-430854), publicado em 1976-07-28.
 
 Art. 9.º Na hipótese do n.º 3.º do artigo 5.º, a mera aprovação dos estatutos não confere só por si isenção deste imposto, devendo cada caso ser submetido à apreciação do Ministro das Finanças, que, ouvida a Direcção-Geral das Contribuições e Impostos, e conforme as circunstâncias, definirá em despacho publicado no Diário do Governo a amplitude da respectiva isenção.
 

@@ -2,13 +2,25 @@
 
 Art. 46.º As transgressões ao disposto no presente diploma serão punidas nos termos dos artigos seguintes, devendo a graduação das penas, quando a isso houver lugar, fazer-se de harmonia com a gravidade da culpa, a importância do imposto a pagar e as demais circunstâncias do caso.
 
-Art. 47.º A falta da declaração exigida no artigo 22.º será punida com multa de 50$00 a 2000$00.
+Art. 46.º-A. A falta de apresentação das participações exigidas pelos artigos 18.º e 23.º antes de efectuadas as transmissões, os trespasses ou as escrituras de aumento de capital ou, no caso previsto no § 1.º do artigo 18.º, dentro do prazo nele estabelecido, será punida com multa igual ao imposto devido, com o mínimo de 500$00.
 
-§ único. Sendo a falta cometida por contribuinte isento de contribuição industrial, a multa será de 500$00 a 50000$00, salvo tratando-se de entidade que, se não beneficiasse de isenção, seria tributada pelo grupo C.
+§ único. Não sendo devido imposto aplicar-se-á sempre o mínimo da multa.
+
+> Aditado pelo/a [Decreto-Lei n.º 626/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/626-1976-430854), publicado em 1976-07-28.
+
+Art. 47.º A falta das declarações exigidas no corpo do artigo 21.º será punida com multa de 200$00 a 40000$00 e a falta da declaração a que se refere o artigo 22.º-A com a multa de 400$00 a 100000$00.
+
+> Alterado pelo/a [Decreto-Lei n.º 36/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1982-600531), publicado em 1982-02-05.
+
+§ único. Sendo a falta cometida por contribuinte isento de contribuição industrial ou de imposto sobre a indústria agrícola, a multa será de 1000$00 a 100000$00, salvo tratando-se de entidade que, se não beneficiasse da isenção de contribuição industrial, seria tributada pelo grupo C.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1987-599757), publicado em 1987-01-06.
 
 Art. 48.º Por qualquer indicação inexacta ou omissão nas participações ou declarações exigidas no presente diploma, donde resulte falta de liquidação de imposto ou liquidação inferior à devida, será paga multa de 100$00 a 20000$00, havendo simples negligência, e multa igual ao dobro do imposto que deixou de ser liquidado, no mínimo de 500$00, havendo dolo.
 
-§ único. Se as inexactidões ou omissões respeitarem aos elementos exigidos pelos artigos 20.º e 21.º, serão punidas nos termos das disposições do Código da Contribuição Industrial aplicáveis a idênticas faltas cometidas nas declarações em que tais elementos devem figurar.
+§ único. As inexactidões ou omissões respeitantes a elementos exigidos pelo artigo 20.º e a inobservância do disposto no § único do artigo 21.º serão punidas nos termos das disposições do CCI ou do CCPIIA, aplicáveis a idênticas faltas cometidas nas respectivas declarações em que tais elementos devem figurar.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1987-599757), publicado em 1987-01-06.
 
 Art. 49.º A inobservância do disposto no § único do artigo 33.º será punida com multa de 10$00 a 10000$00, relativamente a cada sócio.
 
@@ -42,9 +54,7 @@ Art. 57.º As multas serão impostas mediante processo de transgressão.
 
 Art. 58.º Só poderá ser instaurado processo de transgressão, para aplicação das multas cominadas neste diploma, dentro de cinco anos contados da data em que a infracção foi cometida ou transitou em julgado a sentença que anulou o acto simulado.
 
-§ 1.º Ainda que extinto o procedimento para aplicação da multa, levantar-se-á auto para exigência do imposto devido, relativamente aos últimos cinco anos.
-
-§ 2.º Se o processo de transgressão estiver parado durante cinco anos, ficará extinto o procedimento para a aplicação da multa, prosseguindo, no entanto, para arrecadação do imposto devido.
+> Alterado pelo/a [Decreto-Lei n.º 506/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/506-1971-631782), publicado em 1971-11-20.
 
 Art. 59.º Sobre as multas fixadas neste diploma não incidirá nenhum adicional.
 
