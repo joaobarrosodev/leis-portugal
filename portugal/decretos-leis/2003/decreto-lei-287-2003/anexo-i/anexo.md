@@ -47,3 +47,5 @@ A luta contra a fraude e evasão fiscal foi igualmente um dos objectivos da refo
 Outra medida importante desta reforma é a do reforço dos poderes tributários dos municípios, nomeadamente através do alargamento do intervalo de fixação das taxas e dos novos poderes de determinar alguns benefícios fiscais, no âmbito das políticas urbanística, cultural, de desenvolvimento e de combate à desertificação.
 
 Daí advirá certamente uma maior responsabilização das autarquias perante as populações, e uma maior exigência dos munícipes para com os seus autarcas, num domínio, como é o caso da fiscalidade, onde se projecta com maior nobreza o exercício dos direitos e dos deveres da cidadania.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 4/2004 - Diário da República n.º 7/2004, Série I-A de 2004-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2004-241187), em vigor a partir de 2003-12-01

@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Coeficiente de localização
 
-1 - O coeficiente de localização (CI) varia entre 0,4 e 2, podendo, em situações de habitação dispersa em meio rural, ser reduzido para 0,35 e em zonas de elevado valor de mercado imobiliário ser elevado até 3.
+1 - O coeficiente de localização (CL) varia entre 0,4 e 2, podendo, em situações de habitação dispersa em meio rural, ser reduzido para 0,35 e em zonas de elevado valor de mercado imobiliário ser elevado até 3.
 
 2 - Os coeficientes a aplicar em cada zona homogénea do município podem variar conforme se trate de edifícios destinados a habitação, comércio, indústria ou serviços.
 
@@ -15,3 +15,5 @@ c) Serviços de transportes públicos;
 d) Localização em zonas de elevado valor de mercado imobiliário.
 
 4 - O zonamento consiste na determinação das zonas homogéneas a que se aplicam os diferentes coeficientes de localização do município e as percentagens a que se refere o n.º 2 do artigo 45.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 4/2004 - Diário da República n.º 7/2004, Série I-A de 2004-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2004-241187), em vigor a partir de 2003-12-01

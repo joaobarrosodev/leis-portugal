@@ -10,4 +10,6 @@
 
 5 - Nas zonas de cadastro diferido aplicam-se, com as devidas adaptações, as regras seguidas para a avaliação de base não cadastral.
 
-6 - A distribuição parcelar é efectuada pelo perito referido no artigo 55.º
+6 - A distribuição parcelar é efectuada pelo perito referido no artigo 56.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 4/2004 - Diário da República n.º 7/2004, Série I-A de 2004-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2004-241187), em vigor a partir de 2003-12-01

@@ -74,6 +74,8 @@
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Código do Imposto Municipal sobre Imóveis](anexo-i/anexo.md)
 
 ### Capítulo I — Incidência
@@ -239,6 +241,10 @@
 [Artigo 63.º — Perito local](anexo-i/artigo-0063.md)
 
 [Artigo 64.º — Competências do perito local](anexo-i/artigo-0064.md)
+
+[Artigo 65.º — Perito regional](anexo-i/artigo-0065.md)
+
+[Artigo 66.º — Competências do perito regional](anexo-i/artigo-0066.md)
 
 #### Secção III — Disposições comuns
 
@@ -680,6 +686,8 @@
 
 [Artigo 50.º — Restituição do imposto](anexo-iii/artigo-0050.md)
 
+[Artigo 51.º — Compensação do imposto](anexo-iii/artigo-0051.md)
+
 ### Capítulo VIII — Fiscalização
 
 #### Secção I — Regras gerais
@@ -729,3 +737,5 @@
 [Artigo 69.º — Envio pelo correio](anexo-iii/artigo-0069.md)
 
 [Artigo 70.º — Direito de preferência](anexo-iii/artigo-0070.md)
+
+[Tabela Geral do Imposto do Selo](tabela-geral-do-imposto-do-selo/anexo.md)
