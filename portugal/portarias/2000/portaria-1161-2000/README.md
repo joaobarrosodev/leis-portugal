@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-07 | pt:dre:584462:por |
+| 2002-07-08 | Portaria n.º 788/2002 |

@@ -35,3 +35,5 @@
 [Artigo 15.º — Pagamento das ajudas](anexo/artigo-0015.md)
 
 [Artigo 16.º — Execução do projecto](anexo/artigo-0016.md)
+
+[Artigo 17.º — Pagamento de ajudas do QCA II](anexo/artigo-0017.md)
