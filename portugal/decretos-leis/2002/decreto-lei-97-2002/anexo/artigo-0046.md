@@ -22,6 +22,8 @@ i) Três representantes das associações de defesa do consumidor com representa
 
 j) Um representante do Instituto do Consumidor.
 
+l) Um representante da Associação Nacional de Municípios Portugueses.
+
 2 - O conselho tarifário integra ainda:
 
 a) Um representante das empresas do sistema eléctrico da Região Autónoma dos Açores;

@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Revogação de legislação](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos da Entidade Reguladora dos Serviços Energéticos
 
 ### Capítulo I — Disposições gerais
@@ -40,15 +42,13 @@
 
 [Artigo 8.º — Competências em relação ao SEP](anexo/artigo-0008.md)
 
-#### Secção II — Competências relativamente ao sector do gás natural
-
 [Artigo 9.º — Competências em relação ao Sistema Eléctrico não Vinculado](anexo/artigo-0009.md)
 
 [Artigo 10.º — Competências comuns aos dois subsistemas do sector eléctrico](anexo/artigo-0010.md)
 
-#### Secção III — Competências comuns
-
 [Artigo 11.º — Processamento de contra-ordenações e aplicação de coimas e sanções acessórias](anexo/artigo-0011.md)
+
+#### Secção II — Competências relativamente ao sector do gás natural
 
 [Artigo 12.º — Competências genéricas](anexo/artigo-0012.md)
 
@@ -63,6 +63,8 @@
 [Artigo 17.º — Acesso às redes, às interligações e às instalações de armazenamento](anexo/artigo-0017.md)
 
 [Artigo 18.º — Competência sancionatória](anexo/artigo-0018.md)
+
+#### Secção III — Competências comuns
 
 [Artigo 19.º — Competência consultiva](anexo/artigo-0019.md)
 
@@ -102,7 +104,7 @@
 
 [Artigo 34.º — Representação da ERSE](anexo/artigo-0034.md)
 
-#### Secção III — Conselho consultivo
+#### Secção II — Fiscal único
 
 [Artigo 35.º — Função](anexo/artigo-0035.md)
 
@@ -114,7 +116,7 @@
 
 [Artigo 39.º — Cooperação dos órgãos e serviços da ERSE](anexo/artigo-0039.md)
 
-#### Secção IV — Conselho tarifário
+#### Secção III — Conselho consultivo
 
 [Artigo 40.º — Função](anexo/artigo-0040.md)
 
@@ -125,6 +127,8 @@
 [Artigo 43.º — Competência](anexo/artigo-0043.md)
 
 [Artigo 44.º — Funcionamento](anexo/artigo-0044.md)
+
+#### Secção IV — Conselho tarifário
 
 [Artigo 45.º — Função](anexo/artigo-0045.md)
 
