@@ -1,8 +1,8 @@
 ###### Artigo 5.º — Programas de actividades das organizações de operadores oleícolas
 
-1. Os programas de actividades elegíveis para financiamento comunitário ao abrigo do n.º 1 do artigo 4.ºA do Regulamento (CE) n.º 1638/98 serão constituídos por actividades referidas no artigo 4.º do presente regulamento e realizar-se-ão entre 1 de Novembro de 2002 e 31 de Outubro de 2004.
+1. Os programas de actividades elegíveis para financiamento comunitário ao abrigo do n.º 1 do artigo 4.ºA do Regulamento (CE) n.º 1638/98 serão constituídos por actividades referidas no artigo 4.º do presente regulamento e realizar-se-ão, no que respeita aos programas de actividades que cubram as campanhas de comercialização de 2002/2003 e 2003/2004, entre 1 de Novembro de 2002 e 31 de Outubro de 2004 e, no que respeita aos programas de actividades que cubram a campanha de comercialização de 2004/2005, entre 1 de Novembro de 2004 e 31 de Outubro de 2005.
 
-2. Cada organização de operadores oleícolas aprovada ao abrigo do presente regulamento pode apresentar, até uma data a determinar pelo Estado-Membro, mas o mais tardar em [**►M2**](http://publications.europa.eu/resource/celex/32003R0631) 31 de Maio de 2003**◄**, um pedido de financiamento comunitário respeitante a um único programa de actividades.
+2. [**►M3**](http://publications.europa.eu/resource/celex/32004R1331) Qualquer organização de operadores oleícolas aprovada ao abrigo do presente regulamento ou que tenha apresentado um pedido de aprovação, pode apresentar, até uma data a determinar pelo Estado-Membro, mas o mais tardar em 31 de Maio de 2003, no que respeita aos programas de actividade que cubram as campanhas de comercialização de 2002/2003 e 2003/2004, ou 30 de Setembro de 2004, no que respeita aos programas de actividades que cubram a campanha de comercialização de 2004/2005, um pedido de financiamento comunitário respeitante a um único programa de actividades por período.**◄**
 
 Esse pedido compreenderá os seguintes elementos:
 

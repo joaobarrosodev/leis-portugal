@@ -18,7 +18,7 @@ O Estado-Membro terá em conta a repartição dos pedidos pelos tipos de organiz
 
 2. O Estado-Membro excluirá do processo de selecção os programas de actividades incompletos ou que contenham informações inexactas, ou que contemplem uma das actividades não-elegíveis referidas no n.º 5 do artigo 4.º
 
-3. O mais tardar em [**►M2**](http://publications.europa.eu/resource/celex/32003R0631) 31 de Julho de 2003**◄**, o Estado-Membro aprova os programas de actividades aos quais concede o financiamento nacional correspondente. O Estado-Membro informará do facto as organizações de operadores oleícolas em causa.
+3. [**►M3**](http://publications.europa.eu/resource/celex/32004R1331) O mais tardar em 31 de Julho de 2003, no que respeita aos programas de actividades que cubram as campanhas de comercialização de 2002/2003 e 2003/2004, ou em 31 de Outubro de 2004, no que respeita aos programas de actividades que cubram a campanha de comercialização de 2004/2005, o Estado-Membro aprova os programas de actividades aos quais concede o financiamento nacional correspondente. O Estado-Membro informará do facto as organizações de operadores oleícolas em causa.**◄**
 
 A aprovação definitiva de um programa de actividades pode ficar subordinada à introdução das alterações consideradas pertinentes pelo Estado-Membro.
 
