@@ -1,6 +1,6 @@
 ###### Artigo 420.º — Competência do fiscal único e do conselho fiscal
 
-1 - Compete ao conselho fiscal:
+1 - Compete ao fiscal único ou ao conselho fiscal:
 
 a) Fiscalizar a administração da sociedade;
 
@@ -20,8 +20,10 @@ h) Convocar a assembleia geral, quando o presidente da respectiva mesa o não fa
 
 i) Cumprir as demais atribuições constantes da lei ou do contrato de sociedade.
 
-2 - O fiscal único ou qualquer membro do conselho fiscal, quando este exista, deve proceder, conjunta ou separadamente e em qualquer época do ano, a todos os actos de verificação e inspecção que considere convenientes para cumprimento das suas obrigações de fiscalização.
+2 - O fiscal único ou qualquer membro do conselho fiscal, quando este exista devem proceder, conjunta ou separadamente e em qualquer época do ano, a todos os actos de verificação e inspecção que considere convenientes para cumprimento das suas obrigações de fiscalização.
 
 3 - O revisor oficial de contas membro do conselho fiscal tem, especialmente e sem prejuízo da actuação dos outros membros, o dever de proceder a todos os exames e verificações necessários à revisão e certificação legais das contas, nos termos previstos em lei especial, e bem assim os outros deveres especiais que esta lei lhe imponha.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 5-A/97 - Diário da República n.º 50/1997, 2º Suplemento, Série I-A de 1997-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-a-1997-574701), em vigor a partir de 1997-01-05
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
