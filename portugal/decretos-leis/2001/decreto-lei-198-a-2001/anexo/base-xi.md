@@ -4,8 +4,8 @@
 
 a) Os planos e relatórios de actividade e financeiros plurianuais para um período de, pelo menos, três anos e suas eventuais alterações;
 
-b) Os orçamentos anuais de exploração, de investimento e financeiros, bem como as respectivas actualizações que impliquem redução de resultados previsionais, acréscimo de despesas ou de necessidade de financiamento;
+b) Os orçamentos anuais de exploração, de investimento e financeiros, bem como as respectivas actualizações que impliquem redução de resultados previsionais, acréscimo de despesas ou de necessidade de financiamento.
 
-c) As áreas de intervenção, bem como os projectos de recuperação ambiental.
+2 - Os poderes do concedente referidos nas presentes bases, bem como quaisquer outros com eles relacionados que lhe sejam conferidos por lei, são exercidos conjuntamente pelos membros do Governo responsáveis pelas áreas da economia, das finanças e do ambiente.
 
-2 - Os poderes do concedente referidos nas presentes bases, bem como quaisquer outros com eles relacionados que lhe sejam conferidos por lei, são exercidos conjuntamente pelos Ministros da Economia e do Ambiente e do Ordenamento do Território, com a faculdade de delegação na Comissão de Acompanhamento da Concessão referida na base seguinte.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/2005 - Diário da República n.º 48/2005, Série I-A de 2005-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2005-591772), em vigor a partir de 2005-03-14
