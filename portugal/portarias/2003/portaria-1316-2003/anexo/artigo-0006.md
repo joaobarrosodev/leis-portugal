@@ -2,7 +2,7 @@
 
 1 - São liminarmente excluídas as candidaturas entregues extemporaneamente e que não sejam apresentadas através de formulário redigido em português e entregues em seis exemplares.
 
-2 - Os candidatos cujas candidaturas não estejam instruídas com os documentos a que se referem as alíneas a), d), e), m) e n) do n.º 1 do artigo anterior são obrigatoriamente notificados dos elementos em falta, devendo apresentá-los no prazo máximo de cinco dias úteis, findo o qual as candidaturas serão liminarmente excluídas.
+2 - Os candidatos cujas candidaturas não estejam instruídas com os documentos a que se referem as alíneas a), d), m) e n) do n.º 2 do artigo anterior são obrigatoriamente notificados dos elementos em falta, devendo apresentá-los no prazo máximo de cinco dias úteis, findo o qual as candidaturas serão liminarmente excluídas.
 
 3 - As candidaturas cujos candidatos não reúnam as condições de acesso definidas no artigo 3.º são igualmente excluídas.
 

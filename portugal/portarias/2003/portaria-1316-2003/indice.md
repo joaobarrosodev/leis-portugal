@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Verificação das candidaturas](anexo/artigo-0006.md)
 
-[Artigo 7.º — Número de produções ou programações](anexo/artigo-0007.md)
+[Artigo 7.º — Número de produções ou criações](anexo/artigo-0007.md)
 
 [Artigo 8.º — Comissões de apreciação](anexo/artigo-0008.md)
 
