@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-02-27 | Decreto Regulamentar Regional n.º 9/96/A |
 | 1998-11-08 | Decreto Regulamentar Regional n.º 27/98/A |
 | 2001-09-08 | Decreto Regulamentar Regional n.º 10/2001/A |
+| 2004-09-11 | Decreto Regulamentar Regional n.º 35/2004/A |
