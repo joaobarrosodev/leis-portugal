@@ -8,6 +8,8 @@ b) O mais tardar no momento em que o navio largue do porto anterior, se a duraç
 
 c) Se não for conhecido o porto de escala ou se tiver sido alterado durante a viagem, logo que a informação seja conhecida.
 
-2 - A autoridade portuária garante a transmissão, sem demora, das referidas informações ao IPTM, por via electrónica.
+2 - A autoridade portuária garante a transmissão, sem demora, das informações referidas no número anterior ao IPTM e à autoridade marítima, pela via mais adequada, designadamente por telecópia e ou via electrónica.
 
 3 - Os navios provenientes de um porto fora da Comunidade que se dirijam a um porto nacional e que transportem mercadorias perigosas ou poluentes devem cumprir as obrigações de notificação previstas no artigo 12.º
+
+> Alterado pelo/a [Decreto-Lei n.º 236/2004 - Diário da República n.º 295/2004, Série I-A de 2004-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2004-218364), em vigor a partir de 2004-12-23

@@ -12,4 +12,6 @@ d) Qualquer mancha de poluição ou deriva de contentores ou embalagens observad
 
 2 - A informação transmitida em aplicação do número anterior deve conter, pelo menos, o nome e a posição do navio, o porto de partida, o porto de destino e o endereço onde se podem obter informações sobre as mercadorias perigosas ou poluentes transportadas a bordo, os elementos relativos ao incidente e todas as informações pertinentes referidas na resolução A.851(20)] da OMI.
 
-3 - O centro costeiro geograficamente competente garante a transmissão, sem demora, da informação mencionada neste artigo ao IPTM, à DGAM e ao MRCC/MRSC, por via electrónica, e este garante a sua disponibilidade às demais entidades competentes.
+3 - O centro costeiro geograficamente competente garante a transmissão, sem demora, da informação mencionada neste artigo ao IPTM, à DGAM e ao MRCC/MRSC, pela via mais adequada, designadamente por telecópia e ou via electrónica, e este garante a sua disponibilidade às demais entidades competentes.
+
+> Alterado pelo/a [Decreto-Lei n.º 236/2004 - Diário da República n.º 295/2004, Série I-A de 2004-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2004-218364), em vigor a partir de 2004-12-23
