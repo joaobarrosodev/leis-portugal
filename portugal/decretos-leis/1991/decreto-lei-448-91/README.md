@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-08-06 | Lei n.º 26/96 |
 | 2000-04-14 | Decreto-Lei n.º 555/99 |
 | 2000-07-21 | Lei n.º 13/2000 |
+| 2001-10-02 | Lei n.º 30-A/2000 |
