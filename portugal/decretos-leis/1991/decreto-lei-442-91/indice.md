@@ -238,7 +238,7 @@
 
 [Artigo 89.º — Solicitação de provas aos interessados](anexo/artigo-0089.md)
 
-[Artigo 90.º — Formação da prestação de informações ou da apresentação de provas](anexo/artigo-0090.md)
+[Artigo 90.º — Forma da prestação de informações ou da apresentação de provas](anexo/artigo-0090.md)
 
 [Artigo 91.º — Falta de prestação de provas](anexo/artigo-0091.md)
 

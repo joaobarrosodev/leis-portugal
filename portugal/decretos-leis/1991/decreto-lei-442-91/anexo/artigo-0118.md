@@ -4,4 +4,6 @@
 
 2 - Os interessados devem dirigir por escrito as suas sugestões ao órgão com competência regulamentar, dentro do prazo de 30 dias contados da data da publicação do projecto de regulamento.
 
-3 - No preâmbulo do regulamento dar-se-á menção de que o respectivo projecto foi objecto de apreciação pública, quando tenha sido o caso.
+3 - No preâmbulo do regulamento far-se-á menção de que o respectivo projecto foi objecto de apreciação pública, quando tenha sido o caso.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/92 - Diário da República n.º 51/1992, 3º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), em vigor a partir de 1992-02-29, produz efeitos a partir de 1992-02-29

@@ -6,4 +6,6 @@
 
 3 - Os interessados podem impugnar administrativa e contenciosamente os actos ou operações de execução que excedam os limites do acto exequendo.
 
-4 - São também susceptíveis de impugnação contenciosa os actos de operações de execução arguidos de ilegalidade, desde que esta não seja consequência da ilegalidade do acto exequendo.
+4 - São também susceptíveis de impugnação contenciosa os actos e operações de execução arguidos de ilegalidade, desde que esta não seja consequência da ilegalidade do acto exequendo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/92 - Diário da República n.º 51/1992, 3º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), em vigor a partir de 1992-02-29, produz efeitos a partir de 1992-02-29

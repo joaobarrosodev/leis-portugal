@@ -1,5 +1,7 @@
 ###### Artigo 29.º — Irrenunciabilidade e inalienabilidade
 
-1 - A competência é definida por lei ou por regulamento e é irrenunciável, sem prejuízo do disposto quanto à delegação de poderes e à substituição.
+1 - A competência é definida por lei ou por regulamento, e é irrenunciável e inalienável, sem prejuízo.
 
 2 - É nulo todo o acto ou contrato que tenha por objecto a renúncia à titularidade ou ao exercício da competência conferida aos órgãos administrativos, sem prejuízo da delegação de poderes e figuras afins.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/92 - Diário da República n.º 51/1992, 3º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), em vigor a partir de 1992-02-29, produz efeitos a partir de 1992-02-29
