@@ -7,3 +7,5 @@
 3 - Os averbamentos previstos nos números anteriores serão feitos no livro de registo e no duplicado a que se refere o n.º 2 do artigo 337.º, para o efeito apresentado, devolvendo-se este ao possuidor dos títulos.
 
 4 - Ao beneficiário do ónus ou encargo será entregue, no caso previsto no n.º 1, documento comprovativo do registo deste ónus ou encargo, segundo modelo oficialmente aprovado, apondo-se nesse documento nota do respectivo cancelamento logo que a ele houver lugar e o documento para tanto for apresentado.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01

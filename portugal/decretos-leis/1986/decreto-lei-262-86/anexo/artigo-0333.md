@@ -7,3 +7,5 @@
 3 - Para os efeitos do n.º 1, as assinaturas dos declarantes podem ser abonadas pela instituição de crédito.
 
 4 - Quando for obrigatório o regime de registo ou de depósito, as acções não poderão ser entregues pela instituição depositária aos respectivos titulares antes da devolução pela sociedade emitente do duplicado da declaração referida no n.º 1, cujo número e data deverão ser anotados no documento de levantamento.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01

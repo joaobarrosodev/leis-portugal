@@ -8,4 +8,6 @@
 
 4 - Para as acções ao portador em regime de depósito a declaração é feita pelo transmitente em escrito dirigido à instância depositária, com a assinatura reconhecida por notário e contendo instruções para ser efectuado, na mesma ou noutra instituição, o depósito em nome do aquirente.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

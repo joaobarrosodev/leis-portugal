@@ -32,6 +32,8 @@ h) O montante da entrada a efectuar na altura da subscrição, o prazo e o modo 
 
 8 - Aos promotores não pode ser atribuída outra vantagem além da reserva de uma percentagem não superior a um décimo dos lucros líquidos da sociedade, por tempo não excedente a um terço da duração desta e nunca superior a cinco anos, a qual não poderá ser paga sem se acharem aprovadas as contas anuais.
 
-9 - Por portaria dos Ministros das Finanças e da Justiça poderão ser regulamentados os programas de oferta de acções à subscrição e quaisquer outros documentos que, em relação com subscrições, sejam destinados ao público.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

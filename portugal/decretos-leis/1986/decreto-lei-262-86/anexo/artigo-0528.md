@@ -6,7 +6,7 @@
 
 3 - A sociedade que, estando a isso legalmente obrigada, não mantiver livro de registo de acções nos termos da legislação aplicável, ou não cumprir pontualmente as disposições legais sobre registo e depósito de acções, será punida com coima de 100000$00 a 10000000$00.
 
-4 - O accionista que, estando a isso legalmente obrigado, não cumprir as disposições legais sobre registo e depósito de acções será punido com coima de 5000$00 a 200000$00.
+4 - (Revogado).
 
 5 - Aquele que estiver legalmente obrigado às comunicações previstas nos artigos 447.º e 448.º deste Código e as não fizer nos prazos e formas da lei será punido com coima de 5000$00 a 200000$00, e, se for membro de órgão de administração ou de fiscalização, com coima de 10000$00 a 300000$00.
 
@@ -15,6 +15,8 @@
 7 - Na graduação da pena serão tidos em conta os valores do capital e do volume de negócios das sociedades, os valores das acções a que diga respeito a infracção e a condição económica pessoal dos infractores.
 
 8 - A organização do processo e a decisão sobre aplicação da coima caberão ao conservador do registo comercial territorialmente competente na área da sede da sociedade.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08
 

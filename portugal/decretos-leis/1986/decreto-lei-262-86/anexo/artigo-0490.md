@@ -12,4 +12,8 @@
 
 6 - Na falta da oferta ou sendo esta considerada insatisfatória, o sócio livre pode requerer ao tribunal que declare as acções ou quotas como adquiridas pela sociedade dominante desde a proposição da acção, fixe o seu valor em dinheiro e condene a sociedade dominante a pagar-lho. A acção deve ser proposta nos 30 dias seguintes ao termo do prazo referido no número anterior ou à recepção da oferta, conforme for o caso.
 
+7 - A aquisição tendente ao domínio total de sociedade com o capital aberto ao investimento do público rege-se pelo disposto no Código dos Valores Mobiliários.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
+
 > Rectificado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05

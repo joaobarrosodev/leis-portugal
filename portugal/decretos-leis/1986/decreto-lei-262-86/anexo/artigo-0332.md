@@ -9,3 +9,5 @@
 4 - A constituição ou extinção de ónus ou encargos sobre as acções depositadas deverão ser comunicadas à instituição depositária com a documentação comprovativa. Para a constituição de penhor, equipara-se à entrega do título ao credor a recepção pela instituição depositária da comunicação feita pelo titular das acções ou feita pelo credor, com autorização escrita daquele titular.
 
 5 - A cobrança dos rendimentos das acções depositadas será feita pela instituição depositária.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01

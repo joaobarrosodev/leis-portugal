@@ -13,3 +13,5 @@
 6 - No caso previsto no n.º 3, o original da declaração ficará arquivado na sociedade.
 
 7 - Quando as acções nominativas sejam transmitidas por qualquer acto judicial, a declaração de transmissão será escrita pelo chefe da competente secção do tribunal, que aporá o respectivo selo branco.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01

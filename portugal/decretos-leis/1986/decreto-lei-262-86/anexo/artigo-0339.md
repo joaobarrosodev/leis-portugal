@@ -13,3 +13,5 @@ b) Tratando-se de acções ao portador em regime de depósito, promover a transf
 3 - Determinados os respectivos titulares, devem estes, conforme se trate de acções depositadas ou de acções registadas, transferir para conta própria as acções que lhes houverem sido atribuídas, ou promover o seu registo, mediante a apresentação dos documentos que certifiquem a sua titularidade e o pagamento do imposto sobre as sucessões e doações, ou que este está assegurado, quando devido.
 
 5 - O disposto no número precedente aplica-se à transmissão de acções depositadas ou registadas, quando fiquem imediatamente determinados os respectivos titulares, mas o prazo a observar é de um ano a contar da transmissão.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
