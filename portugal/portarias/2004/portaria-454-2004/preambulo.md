@@ -6,7 +6,9 @@ Ouvidos os Conselhos Cinegéticos Municipais de Meda e Trancoso:
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por dois períodos iguais, à Associação de Caça e Pesca da Freguesia de Moreira de Rei, com o número de pessoa colectiva 506111422 e sede em Moreira de Rei, 6402-506 Moreira de Rei, a zona de caça associativa de Moreira de Rei II (processo n.º 3624-DGF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Carvalhal e Casteição, município de Meda, com a área de 273 ha, e na freguesia de Moreira de Rei, município de Trancoso, com a área de 1546 ha, perfazendo o total de 1819 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, à Associação de Caça e Pesca da Freguesia de Moreira de Rei, com o número de pessoa colectiva 506111422, com sede em Moreira de Rei, 6420-506 Moreira de Rei, a zona de caça associativa de Moreira de Rei II (processo n.º 3624-DGF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Carvalhal e Casteição, município de Meda, com a área de 273 ha, e na freguesia de Moreira de Rei, município, de Trancoso, com a área de 1546 ha, perfazendo um total de 1819 ha.
+
+> Alterado pelo/a [Portaria n.º 920/2004](https://diariodarepublica.pt/dr/detalhe/portaria/920-2004-506977), publicado em 2004-07-26.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
