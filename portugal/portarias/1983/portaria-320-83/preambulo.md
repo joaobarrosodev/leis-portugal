@@ -14,7 +14,9 @@ Considerando finalmente que se torna urgente e inadiável o preenchimento daquel
 
 Manda o Governo da República Portuguesa, pelos Ministros da Cultura e Coordenação Científica e da Reforma Administrativa, o seguinte:
 
-1.º Alargar, a título excepcional, a área de recrutamento para os lugares de director dos Palácios Nacionais da Ajuda, Mafra, Pena, Queluz e Sintra e do Arquivo Histórico do Ministério das Finanças de entre qualquer das categorias de conservador ou de técnico superior, desde que habilitados com licenciatura adequada e curriculum vitae que demonstre possuir a qualificação técnica e experiência necessárias ao desempenho daquelas funções.
+1.º Alargar, a título excepcional, a área de recrutamento para os lugares de director dos Palácios Nacionais da Ajuda, Mafra, Pena, Queluz e Sintra e do Arquivo Histórico do Ministério das Finanças de entre qualquer das categorias de conservador ou de entre indivíduos vinculados à função pública, desde que habilitados com licenciatura adequada e curriculum vitae que demonstre possuírem a qualificação técnica e a experiência necessárias ao desempenho daquelas funções.
+
+> Alterado pelo/a [Portaria n.º 943/84](https://diariodarepublica.pt/dr/detalhe/portaria/943-1984-396343), publicado em 1984-12-20.
 
 2.º Autorizar o preenchimento dos lugares de director do Museu Nacional de Literatura e do Museu de Évora de entre indivíduos, vinculados ou não à função pública, desde que habilitados com licenciatura e reconhecida competência, comprovada curricularmente.
 
