@@ -1,10 +1,12 @@
-###### Artigo 40.º — Contas poupança-emigrante e outras
+###### Artigo 40.º — Conta emigrante
 
-1 - A taxa de IRS incidente sobre os juros de depósitos a prazo produzidos por «Conta poupança-emigrante», «Conta de emigrante em moeda estrangeira» e «Contas acessíveis a residentes», neste último caso desde que tenham sido ou venham a ser alimentadas em fluxos monetários provenientes do exterior, devidamente comprovados, é de 62,5% da taxa a que se refere a alínea a) do n.º 3 do artigo 74.º do Código do IRS.
+1 - A taxa de IRS incidente sobre os juros de depósitos a prazo produzidos por conta emigrante é de 60% da taxa a que se refere a alínea a) do n.º 3 do artigo 74.º do Código do IRS.
 
 2 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
 
-3 - Ficam isentos do imposto sobre as sucessões e doações as transmissões por morte a favor dos legítimos herdeiros, os saldos e certificados de depósito, à data da abertura da herança do titular da «conta poupança-emigrante», constituídas ao abrigo do Decreto-Lei n.º 140-A/86, de 14 de Junho, com o limite da «conta poupança-reformados».
+3 - Ficam isentos do imposto sobre as sucessões e doações as transmissões por morte a favor dos legítimos herdeiros, os saldos e os certificados de depósito, à data da abertura da herança do titular da conta emigrante, constituídas nos termos legais, com o limite das contas poupança-reformados.
+
+> Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 

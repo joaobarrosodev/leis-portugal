@@ -1,18 +1,20 @@
 ###### Artigo 49.º-A — Benefícios fiscais em regime contratual
 
-1 - Aos projectos de investimento em unidades produtivas, realizados até final de 1996, de valor global igual ou superior a 5 milhões de contos, de especial interesse para a economia nacional, contribuindo para o reforço relevante da inovação das unidades produtivas e para a acelerada modernização da economia nacional, poderão ser concedidos benefícios fiscais no âmbito de IRC, sisa, contribuição autárquica e imposto do selo, em regime contratual.
+1 - Aos projectos de investimento em unidades produtivas, realizados até final de 1998, de valor global igual ou superior a 5 milhões de contos, de especial interesse para a economia nacional, contribuindo para o reforço relevante da inovação das unidades produtivas e para a acelerada modernização da economia nacional, poderão ser concedidos benefícios fiscais em sede de IRC, sisa, contribuição autárquica e imposto do selo, em regime contratual.
 
 2 - A concessão dos incentivos ficará subordinada à celebração de um contrato entre o Estado e a entidade promotova do projecto, a aprovar pelo Governo, mediante resolução do Conselho de Ministros, no qual serão fixados os objectivos, as metas, os incentivos a conceder e as penalizações para o caso de incumprimento.
 
 3 - A concessão de incentivos nos termos dos números anteriores será objecto de proposta do Ministro das Finanças.
 
-4 - Os benefícios fiscais estabelecidos no n.º 1 poderão igualmente ser concedidos, em regime contratual, a projectos de investimento, realizados até final de 1996, ainda que o seu valor global não seja superior a 5 milhões de contos, que tenham os seguintes objectivos:
+4 - Os benefícios fiscais estabelecidos no n.º 1 poderão igualmente ser concedidos, em regime contratual, a projectos de investimento, realizados até final de 1998, ainda que o seu valor global não seja superior a 5 milhões de contos, que tenham os seguintes objectivos:
 
 a) Visem a reconversão, modernização e fusão ou concentração de empresas que se localizem em regiões afectadas pelo impacte económico e social de sectores declarados em reestruturação;
 
 b) Tenham em vista a internacionalização das empresas portuguesas.
 
 5 - O regime de aplicação dos benefícios fiscais previstos no número anterior será definido em decreto-lei.
+
+> Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 92-A/95 - Diário da República n.º 298/1995, Suplemento n.º 1, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/lei/92-a-1995-621765), em vigor a partir de 1996-01-02
 

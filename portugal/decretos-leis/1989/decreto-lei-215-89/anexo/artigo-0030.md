@@ -7,3 +7,5 @@
 3 - Para efeitos do disposto no n.º 1 deste artigo, o reinvestimento deverá ter lugar no próprio exercício em que se deu a alienação ou nos seis meses seguintes a esta.
 
 4 - O disposto neste artigo é igualmente aplicável aos estabelecimentos estáveis de entidades não residentes que exerçam em Portugal a actividade seguradora.
+
+> Revogado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
