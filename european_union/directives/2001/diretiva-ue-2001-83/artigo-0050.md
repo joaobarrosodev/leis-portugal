@@ -1,0 +1,7 @@
+###### Artigo 50.º
+
+1. Quem exercer num Estado-Membro as actividades da pessoa referida no artigo 48.o à data do começo de aplicação da Directiva 75/319/CEE nesse Estado, sem satisfazer ao disposto no artigo 49.o, pode continuar a exercer essas actividades nesse Estado.
+
+2. O titular de um diploma, certificado ou outro título que comprove um ciclo de formação universitária ou ciclo de formação reconhecido como equivalente pelo Estado-Membro em causa numa disciplina científica que o habilite a exercer as actividades da pessoa referida no artigo 48.o em conformidade com a legislação desse Estado, pode, sempre que tenha começado a sua formação antes de 21 de Maio de 1975, ser onsiderado qualificado para assumir nesse Estado o cargo da pessoa referida no artigo 48.o na condição de ter exercido previamente, antes de 21 de Maio de 1985, durante pelo menos dois anos, em uma ou várias empresas titulares de uma autorização de fabrico, actividades de fiscalização da produção e/ou actividades de análise qualitativa e quantitativa das substâncias activas, assim como de ensaios e verificações necessários para assegurar a qualidade dos medicamentos sob a autoridade directa de uma pessoa referida no artigo 48.o
+
+Sempre que o interessado haja adquirido a experiência prática prevista no primeiro parágrafo antes de 21 de Maio de 1965, é exigido um ano suplementar de experiência prática que preencha as condições referidas no primeiro parágrafo e tenha sido efectuada imediatamente antes do exercício dessas actividades.

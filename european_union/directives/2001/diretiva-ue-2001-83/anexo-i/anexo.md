@@ -1,0 +1,13 @@
+## ANEXO I — NORMAS E PROTOCOLOS ANALÍTICOS, TÓXICO-FARMACOLÓGICOS E CLÍNICOS EM MATÉRIA DE ENSAIOS DE MEDICAMENTOS
+
+INTRODUÇÃO
+
+Os elementos e documentos apensos aos pedidos de autorização de introdução no mercado, nos termos do artigo 8.o e do n.o 1 do artigo 10.o, devem ser apresentados em quatro partes, em conformidade com os requisitos constantes do presente anexo e atendendo às directrizes publicadas pela Comissão no volume 2 das Regras que regem os produtos farmacêuticos na Comunidade Europeia (Informações aos requerentes de autorizações de comercialização de medicamentos para uso humano nos Estados-Membros da Comunidade Europeia).
+
+Ao constituírem o processo de pedido de autorização de introdução no mercado, os requerentes devem atender às directrizes comunitárias relativas à qualidade, segurança e eficácia dos medicamentos publicadas pela Comissão no volume 3 das Regras que regem os produtos farmacêuticos na Comunidade Europeia e nos seus suplementos: Directrizes quanto à qualidade, segurança e eficácia dos medicamentos para uso humano.
+
+Dos pedidos devem constar todas as informações relevantes para a avaliação do medicamento em questão, independentemente de lhe serem ou não favoráveis. Devem nomeadamente ser fornecidos todos os elementos pertinentes respeitantes a qualquer teste ou ensaio fármaco-toxicológico ou clínico do medicamento incompleto ou interrompido. Além disso, por forma a monitorar a avaliação risco/benefício após a concessão da autorização de introdução no mercado, devem ser enviadas às autoridades competentes quaisquer alterações dos dados constantes do processo, novas informações que não constem do pedido original e todos os relatórios de farmacovigilância.
+
+O presente anexo inclui pontos de carácter geral, cujas disposições se aplicam a todas as categorias de medicamentos, bem como disposições especiais adicionais, relativas aos medicamentos radiofarmacêuticos ou aos medicamentos biológicos tais como os medicamentos imunológicos, os medicamentos derivados do sangue ou plasma humanos. Os requisitos específicos adicionais aplicáveis aos medicamentos biológicos são-no também aos medicamentos obtidos através dos processos constantes da parte A e do primeiro travessão da parte B do anexo do Regulamento (CEE) n.o 2309/93.
+
+Os Estados-Membros devem assegurar que todos os testes em animais decorram em conformidade com a Directiva 86/609/CEE do Conselho, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à protecção dos animais utilizados para fins experimentais e outros fins científicos(1).
