@@ -20,7 +20,9 @@ i) 31 de Maio de cada ano, quando se trate da polinização do meloeiro e do gir
 
 ii) 30 de Abril de cada ano, para as restantes culturas;
 
-c) No caso das acções 1.3, 2.1 e 4.1 a 6.1, até 30 de Abril de cada ano.
+c) No caso das acções 1.3, 2.1 e 5.1 a 6.1, até 30 de Abril de cada ano.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 4/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-1993-580657), publicado em 1993-01-30.
 
 2 - ...
 
