@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1962-04-05 | Decreto-Lei n.º 44258 |
 | 1963-05-18 | Decreto-Lei n.º 45027 |
 | 1975-11-23 | Decreto-Lei n.º 650/75 |
+| 1982-02-13 | Decreto-Lei n.º 43/82 |
