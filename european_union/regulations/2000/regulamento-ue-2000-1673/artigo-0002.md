@@ -16,24 +16,20 @@ b) No caso de o agricultor conservar a propriedade da palha que manda transforma
 
 a) No que respeita às fibras longas de linho:
 
-- 100 euros para a campanha de comercialização 2001/2002,
+— 100 euros para a campanha de comercialização 2001/2002,
 
-- 160 euros para as campanhas de comercialização 2002/2003, 2003/2004, 2004/2005 e 2005/2006,
+— 160 euros para as campanhas de comercialização 2002/2003, 2003/2004, 2004/2005 e 2005/2006,
 
-- 200 euros a partir da campanha de comercialização 2006/2007;
+— 200 euros a partir da campanha de comercialização 2006/2007;
 
 b) No que respeita às fibras curtas de linho e às fibras de cânhamo, contendo no máximo 7,5 % de impurezas e de cana: 90 euros para as campanhas de comercialização 2001/2002 a 2005/2006.
 
-Todavia, para as campanhas de 2001/2002 a 2003/2004, o Estado-Membro pode, em função dos mercados tradicionais, decidir conceder igualmente a ajuda:
+— para fibras curtas de linho que contenham uma percentagem de impurezas e de cana compreendida entre 7,5 % e 15 %,
 
-- para fibras curtas de linho que contenham uma percentagem de impurezas e de cana compreendida entre 7,5 % e 15 %,
+— para fibras de cânhamo que contenham uma percentagem de impurezas e de cana compreendida entre 7,5 % e 25 %.
 
-- para fibras de cânhamo que contenham uma percentagem de impurezas e de cana compreendida entre 7,5 % e 25 %.
+4. As quantidades de fibras elegíveis para ajuda são limitadas em função das superfícies que tenham sido objecto de um dos contratos ou do compromisso referidos no n.º 1.
 
-Nestes casos, o Estado-Membro concede a ajuda para uma quantidade que, no máximo, equivale, com base em 7,5 % de impurezas e de cana, à quantidade produzida.
-
-4. As quantidades de fibras elegíveis para ajuda são limitadas em função das superfícies que tenham sido objecto de um dos contratos ou do compromisso referidos no n.o 1.
-
-Os limites referidos no primeiro parágrafo são fixados pelos Estados-Membros de modo a respeitar as quantidades nacionais garantidas referidas no artigo 3.o
+Os limites referidos no primeiro parágrafo são fixados pelos Estados-Membros de modo a respeitar as quantidades nacionais garantidas referidas no artigo 3.º
 
 5. A pedido do primeiro transformador aprovado, é pago um adiantamento sobre a ajuda em função das quantidades de fibras obtidas.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-07-29 | Regulamento (CE) n° 1673/2000 do Conselho, de 27 de Julho de 2000 |
+| 2004-05-01 | REGULAMENTO (CE) N. o 651/2002 e mais 2 atos |
