@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-03-04 | Decreto Regulamentar Regional n.º 10/92/A |
+| 1996-06-14 | Decreto Regulamentar Regional n.º 24/96/A |
