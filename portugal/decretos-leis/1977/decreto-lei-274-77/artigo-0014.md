@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Contra-ordenações e coimas
 
-Constitui contra-ordenação, passível de coima de 250000$00 a 3000000$00, a oferta ou a realização de transporte aéreo não regular numa das seguintes condições:
+1 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação muito grave a oferta ou a realização de transporte aéreo não regular numa das seguintes condições::
 
 a) Por entidade não autorizada a fazê-lo, nos termos do presente diploma;
 
@@ -10,8 +10,14 @@ c) Sem subordinação aos limites da respectiva autorização;
 
 d) Em desconformidade com os elementos que constam do pedido de autorização;
 
-e) Se a respectiva publicidade for feita com desrespeito pelos requisitos estabelecidos para a categoria do voo em causa;
+e) Se for efectuado o reembolso ao utente do voo da totalidade ou de parte do preço autorizado relativamente ao transporte ou correspondente ao alojamento no estabelecimento hoteleiro no local de destino ou a quaisquer outros serviços incluídos no preço global da viagem, sempre que nesses voos o respectivo preço abranja não só o transporte aéreo mas também acomodação e outros serviços.
 
-f) Se for efectuado o reembolso ao utente do voo da totalidade ou de parte do preço autorizado relativamente ao transporte ou correspondente ao alojamento no estabelecimento hoteleiro no local de destino ou a quaisquer outros serviços incluídos no preço global da viagem, sempre que nesses voos o respectivo preço abranja não só o transporte aéreo mas também acomodação e outros serviços.
+f) (Revogada.)
+
+2 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação grave a oferta ou a realização de transporte aéreo não regular, se a respectiva publicidade for feita com desrespeito pelos requisitos estabelecidos para a categoria do voo em causa.
+
+3 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/88 - Diário da República n.º 138/1988, Série I de 1988-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-1988-371780), em vigor a partir de 1988-06-22
