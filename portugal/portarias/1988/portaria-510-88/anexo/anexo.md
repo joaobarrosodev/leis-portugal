@@ -8,9 +8,11 @@ Física Aplicada - Óptica.
 
 Cinco anos lectivos.
 
-3 - Número total de unidades de crédito necessário à concessão do grau:
+3 - Número total mínimo de unidades de crédito necessário à concessão do grau:
 
-154 unidades de crédito.
+155.
+
+> Alterado pelo/a [Portaria n.º 946/89](https://diariodarepublica.pt/dr/detalhe/portaria/946-1989-549412), publicado em 1989-10-21.
 
 4 - Áreas científicas e distribuição das unidades de crédito:
 
@@ -18,18 +20,22 @@ Cinco anos lectivos.
 
 a) Física ... 32
 
-b) Matemática e Informática ... 27
+b) Matemática e Informática ... 31
 
-c) Química ... 16
+c) Química ... 12
 
-d) Óptica ... 32
+d) Óptica ... 20
+
+> Alterado pelo/a [Portaria n.º 946/89](https://diariodarepublica.pt/dr/detalhe/portaria/946-1989-549412), publicado em 1989-10-21.
 
 e) Gestão ... 2
 
 4.2 - Conjunto das áreas científicas optativas:
 
-a) Física ... 15
+a) Física ... 28
 
-b) Óptica ... 15
+b) Óptica ... 8
+
+> Alterado pelo/a [Portaria n.º 946/89](https://diariodarepublica.pt/dr/detalhe/portaria/946-1989-549412), publicado em 1989-10-21.
 
 4.3 - Estágio ... 30

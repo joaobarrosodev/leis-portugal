@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-07-29 | Portaria n.º 510/88 |
+| 1989-10-26 | Portaria n.º 946/89 e mais 1 ato |
