@@ -56,7 +56,7 @@
 
 [Artigo 15.º — (Duração)](anexo/artigo-0015.md)
 
-[Artigo 16.º — (Vantagens, indemnizações e retribuições)](anexo/artigo-0016.md)
+[Artigo 16.º — Vantagens, indemnizações e retribuições](anexo/artigo-0016.md)
 
 [Artigo 17.º — (Acordos parassociais)](anexo/artigo-0017.md)
 
@@ -106,7 +106,7 @@
 
 #### Secção III — Regime da sociedade antes do registo. Invalidade do contrato
 
-[Artigo 36.º — (Relações anteriores à escritura pública)](anexo/artigo-0036.md)
+[Artigo 36.º — Relações anteriores à escritura pública](anexo/artigo-0036.md)
 
 [Artigo 37.º — (Relações entre os sócios antes do registo)](anexo/artigo-0037.md)
 
@@ -154,7 +154,7 @@
 
 [Artigo 58.º — (Deliberações anuláveis)](anexo/artigo-0058.md)
 
-[Artigo 59.º — (Acção de anulação)](anexo/artigo-0059.md)
+[Artigo 59.º — Acção de anulação](anexo/artigo-0059.md)
 
 [Artigo 60.º — (Disposições comuns às acções de nulidade e de anulação)](anexo/artigo-0060.md)
 
@@ -162,7 +162,7 @@
 
 [Artigo 62.º — (Renovação da deliberação)](anexo/artigo-0062.md)
 
-[Artigo 63.º — (Actas)](anexo/artigo-0063.md)
+[Artigo 63.º — Actas](anexo/artigo-0063.md)
 
 ### Capítulo V — Administração
 
@@ -172,13 +172,13 @@
 
 [Artigo 65.º — (Dever de relatar a gestão e apresentar contas)](anexo/artigo-0065.md)
 
-[Artigo 66.º — (Relatório de gestão)](anexo/artigo-0066.md)
+[Artigo 66.º — Relatório da gestão](anexo/artigo-0066.md)
 
 [Artigo 67.º — (Falta de apresentação das contas e de deliberação sobre elas)](anexo/artigo-0067.md)
 
 [Artigo 68.º — (Recusa de aprovação das contas)](anexo/artigo-0068.md)
 
-[Artigo 69.º — (Regime especial de invalidade de deliberações)](anexo/artigo-0069.md)
+[Artigo 69.º — Regime especial de invalidade das deliberações](anexo/artigo-0069.md)
 
 [Artigo 70.º — (Depósitos)](anexo/artigo-0070.md)
 
@@ -226,15 +226,15 @@
 
 [Artigo 88.º — (Eficácia interna do aumento de capital)](anexo/artigo-0088.md)
 
-[Artigo 89.º — (Entradas e aquisição de bens)](anexo/artigo-0089.md)
+[Artigo 89.º — Entradas e aquisição de bens](anexo/artigo-0089.md)
 
-[Artigo 90.º — (Fiscalização)](anexo/artigo-0090.md)
+[Artigo 90.º — Fiscalização](anexo/artigo-0090.md)
 
 [Artigo 91.º — (Aumento por incorporação de reservas)](anexo/artigo-0091.md)
 
 [Artigo 92.º — (Aumento das participações dos sócios)](anexo/artigo-0092.md)
 
-[Artigo 93.º — (Fiscalização)](anexo/artigo-0093.md)
+[Artigo 93.º — Fiscalização](anexo/artigo-0093.md)
 
 #### Secção III — Redução do capital
 
@@ -278,7 +278,7 @@
 
 [Artigo 112.º — (Efeitos do registo)](anexo/artigo-0112.md)
 
-[Artigo 113.º — (Condição do termo)](anexo/artigo-0113.md)
+[Artigo 113.º — (Condição ou termo)](anexo/artigo-0113.md)
 
 [Artigo 114.º — (Responsabilidade emergente da fusão)](anexo/artigo-0114.md)
 
@@ -306,7 +306,7 @@
 
 [Artigo 125.º — (Redução do capital da sociedade a cindir)](anexo/artigo-0125.md)
 
-[Artigo 126.º — (Cisão-dissolução. Extensão)](anexo/artigo-0126.md)
+[Artigo 126.º — Cisão-dissolução. Extensão](anexo/artigo-0126.md)
 
 [Artigo 127.º — (Participação na nova sociedade)](anexo/artigo-0127.md)
 
@@ -342,7 +342,7 @@
 
 [Artigo 141.º — (Casos de dissolução imediata)](anexo/artigo-0141.md)
 
-[Artigo 142.º — (Casos de dissolução por sentença ou deliberação)](anexo/artigo-0142.md)
+[Artigo 142.º — Causas de dissolução por sentença ou deliberação](anexo/artigo-0142.md)
 
 [Artigo 143.º — (Redução dos sócios a número inferior ao mínimo legal)](anexo/artigo-0143.md)
 
@@ -454,11 +454,11 @@
 
 [Artigo 190.º — (Direito de voto)](anexo/artigo-0190.md)
 
-[Artigo 191.º — (Composição e funcionamento da gerência)](anexo/artigo-0191.md)
+[Artigo 191.º — Composição da gerência](anexo/artigo-0191.md)
 
-[Artigo 192.º — (Competência dos gerentes)](anexo/artigo-0192.md)
+[Artigo 192.º — Competência dos gerentes](anexo/artigo-0192.md)
 
-[Artigo 193.º — (Destituição de gerentes)](anexo/artigo-0193.md)
+[Artigo 193.º — Funcionamento da gerência](anexo/artigo-0193.md)
 
 ### Capítulo III — Alterações do contrato
 
@@ -488,7 +488,7 @@
 
 #### Secção I — Obrigação de entrada
 
-[Artigo 202.º — (Entradas)](anexo/artigo-0202.md)
+[Artigo 202.º — Entradas](anexo/artigo-0202.md)
 
 [Artigo 203.º — (Tempo das entradas)](anexo/artigo-0203.md)
 
@@ -502,9 +502,11 @@
 
 [Artigo 208.º — (Aplicação das quantias obtidas na venda da quota)](anexo/artigo-0208.md)
 
-#### Secção II — Obrigações e prestações acessórias
+#### Secção II — Obrigações de prestações acessórias
 
-[Artigo 209.º — (Obrigações e prestações acessórias)](anexo/artigo-0209.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
+
+[Artigo 209.º — (Obrigações de prestações acessórias)](anexo/artigo-0209.md)
 
 #### Secção III — Prestações suplementares
 
@@ -526,7 +528,7 @@
 
 #### Secção V — Direito aos lucros
 
-[Artigo 217.º — (Direito aos lucros do exercício)](anexo/artigo-0217.md)
+[Artigo 217.º — Direito aos lucros do exercício](anexo/artigo-0217.md)
 
 [Artigo 218.º — (Reserva legal)](anexo/artigo-0218.md)
 
@@ -534,7 +536,7 @@
 
 #### Secção I — Unidade, montante e divisão da quota
 
-[Artigo 219.º — (Unidade e montante da quota)](anexo/artigo-0219.md)
+[Artigo 219.º — Unidade e montante da quota](anexo/artigo-0219.md)
 
 [Artigo 220.º — (Aquisição de quotas próprias)](anexo/artigo-0220.md)
 
@@ -604,13 +606,13 @@
 
 [Artigo 246.º — (Competência dos sócios)](anexo/artigo-0246.md)
 
-[Artigo 247.º — (Formas de deliberação)](anexo/artigo-0247.md)
+[Artigo 247.º — Formas de deliberação](anexo/artigo-0247.md)
 
-[Artigo 248.º — (Assembleias gerais)](anexo/artigo-0248.md)
+[Artigo 248.º — Assembleias gerais](anexo/artigo-0248.md)
 
 [Artigo 249.º — (Representação em deliberação de sócios)](anexo/artigo-0249.md)
 
-[Artigo 250.º — (Votos)](anexo/artigo-0250.md)
+[Artigo 250.º — Votos](anexo/artigo-0250.md)
 
 [Artigo 251.º — (Impedimento de voto)](anexo/artigo-0251.md)
 
@@ -632,7 +634,7 @@
 
 [Artigo 259.º — (Competência da gerência)](anexo/artigo-0259.md)
 
-[Artigo 260.º — (Vinculação da sociedade)](anexo/artigo-0260.md)
+[Artigo 260.º — Vinculação da sociedade](anexo/artigo-0260.md)
 
 [Artigo 261.º — (Funcionamento da gerência plural)](anexo/artigo-0261.md)
 
@@ -676,7 +678,7 @@
 
 [Artigo 276.º — (Valor nominal do capital e das acções)](anexo/artigo-0276.md)
 
-[Artigo 277.º — (Entradas)](anexo/artigo-0277.md)
+[Artigo 277.º — Entradas](anexo/artigo-0277.md)
 
 [Artigo 278.º — (Estrutura da administração e da fiscalização)](anexo/artigo-0278.md)
 
@@ -696,7 +698,7 @@
 
 #### Secção I — Obrigação de entrada
 
-[Artigo 285.º — (Realização das entradas)](anexo/artigo-0285.md)
+[Artigo 285.º — Realização das entradas](anexo/artigo-0285.md)
 
 [Artigo 286.º — (Responsabilidade dos antecessores)](anexo/artigo-0286.md)
 
@@ -706,9 +708,9 @@
 
 #### Secção III — Direito à informação
 
-[Artigo 288.º — (Direito mínimo à informação)](anexo/artigo-0288.md)
+[Artigo 288.º — Direito mínimo à informação](anexo/artigo-0288.md)
 
-[Artigo 289.º — (Informações preparatórias da assembleia geral)](anexo/artigo-0289.md)
+[Artigo 289.º — Informações preparatórias da assembleia geral](anexo/artigo-0289.md)
 
 [Artigo 290.º — (Informações em assembleia geral)](anexo/artigo-0290.md)
 
@@ -720,13 +722,13 @@
 
 #### Secção IV — Direito aos lucros
 
-[Artigo 294.º — (Lucro obrigatoriamente distribuído)](anexo/artigo-0294.md)
+[Artigo 294.º — Direito aos lucros do exercício](anexo/artigo-0294.md)
 
 [Artigo 295.º — (Reserva legal)](anexo/artigo-0295.md)
 
 [Artigo 296.º — (Utilização da reserva legal)](anexo/artigo-0296.md)
 
-[Artigo 297.º — (Distribuição de lucros no decurso do exercício)](anexo/artigo-0297.md)
+[Artigo 297.º — Adiantamentos sobre lucros no decurso do exercício](anexo/artigo-0297.md)
 
 ### Capítulo III — Acções
 
@@ -744,9 +746,9 @@
 
 [Artigo 303.º — (Contitularidade da acção)](anexo/artigo-0303.md)
 
-[Artigo 304.º — (Títulos provisórios e emissão dos títulos definitivos)](anexo/artigo-0304.md)
+[Artigo 304.º — Títulos provisórios e emissão de títulos definitivos](anexo/artigo-0304.md)
 
-[Artigo 305.º — (Livro de registo de acções)](anexo/artigo-0305.md)
+[Artigo 305.º — Livro de registo de acções](anexo/artigo-0305.md)
 
 #### Secção II — Oferta pública de aquisição de acções
 
@@ -774,7 +776,7 @@
 
 [Artigo 316.º — (Subscrição. Intervenção de terceiros)](anexo/artigo-0316.md)
 
-[Artigo 317.º — (Casos de aquisição lícita de acções próprias)](anexo/artigo-0317.md)
+[Artigo 317.º — Casos de aquisição lícita de acções próprias](anexo/artigo-0317.md)
 
 [Artigo 318.º — (Acções próprias não liberadas)](anexo/artigo-0318.md)
 
@@ -784,7 +786,7 @@
 
 [Artigo 321.º — (Igualdade de tratamento dos accionistas)](anexo/artigo-0321.md)
 
-[Artigo 322.º — (Empréstimos e garantias para aquisição de acções próprias)](anexo/artigo-0322.md)
+[Artigo 322.º — Empréstimos e garantias para aquisição de acções próprias](anexo/artigo-0322.md)
 
 [Artigo 323.º — (Tempo de detenção das acções)](anexo/artigo-0323.md)
 
@@ -802,7 +804,7 @@
 
 ##### Subsecção II — Limitações à transmissão
 
-[Artigo 328.º — (Limitações à transmissão de acções)](anexo/artigo-0328.md)
+[Artigo 328.º — Limitações à transmissão de acções](anexo/artigo-0328.md)
 
 [Artigo 329.º — (Concessão e recusa do consentimento)](anexo/artigo-0329.md)
 
@@ -854,15 +856,15 @@
 
 #### Secção I — Obrigações em geral
 
-[Artigo 348.º — (Emissão de obrigações)](anexo/artigo-0348.md)
+[Artigo 348.º — Emissão de obrigações](anexo/artigo-0348.md)
 
 [Artigo 349.º — (Limite de emissão de obrigações)](anexo/artigo-0349.md)
 
-[Artigo 350.º — (Contrato e deliberação)](anexo/artigo-0350.md)
+[Artigo 350.º — Deliberação](anexo/artigo-0350.md)
 
 [Artigo 351.º — (Registo)](anexo/artigo-0351.md)
 
-[Artigo 352.º — (Títulos de obrigações)](anexo/artigo-0352.md)
+[Artigo 352.º — Títulos de obrigações](anexo/artigo-0352.md)
 
 [Artigo 353.º — (Subscrição pública incompleta)](anexo/artigo-0353.md)
 
@@ -874,13 +876,13 @@
 
 [Artigo 357.º — (Representante comum dos obrigacionistas)](anexo/artigo-0357.md)
 
-[Artigo 358.º — (Designação e destituição do representante comum)](anexo/artigo-0358.md)
+[Artigo 358.º — Designação e destituição do representante comum](anexo/artigo-0358.md)
 
 [Artigo 359.º — (Atribuições e responsabilidade do representante comum)](anexo/artigo-0359.md)
 
 #### Secção II — Modalidades de obrigações
 
-[Artigo 360.º — (Modalidades de obrigações)](anexo/artigo-0360.md)
+[Artigo 360.º — Modalidades de obrigações](anexo/artigo-0360.md)
 
 [Artigo 361.º — (Juro suplementar ou prémio de reembolso)](anexo/artigo-0361.md)
 
@@ -900,9 +902,9 @@
 
 [Artigo 369.º — (Atribuição de juros e de dividendos)](anexo/artigo-0369.md)
 
-[Artigo 370.º — (Escritura e registo do aumento de capital)](anexo/artigo-0370.md)
+[Artigo 370.º — Escritura e registo do aumento do capital](anexo/artigo-0370.md)
 
-[Artigo 371.º — (Emissão de acções para conversão de obrigações)](anexo/artigo-0371.md)
+[Artigo 371.º — Emissão de acções para conversão de obrigações](anexo/artigo-0371.md)
 
 [Artigo 372.º — (Concordata com credores e dissolução da sociedade)](anexo/artigo-0372.md)
 
@@ -912,7 +914,7 @@
 
 [Artigo 374.º — (Mesa da assembleia geral)](anexo/artigo-0374.md)
 
-[Artigo 375.º — (Assembleias gerais de accionistas)](anexo/artigo-0375.md)
+[Artigo 375.º — Assembleias gerais de accionistas](anexo/artigo-0375.md)
 
 [Artigo 376.º — (Assembleia geral anual)](anexo/artigo-0376.md)
 
@@ -924,19 +926,19 @@
 
 [Artigo 380.º — (Representação de accionistas)](anexo/artigo-0380.md)
 
-[Artigo 381.º — (Período de representação)](anexo/artigo-0381.md)
+[Artigo 381.º — (Pedido de representação)](anexo/artigo-0381.md)
 
 [Artigo 382.º — (Lista de presenças)](anexo/artigo-0382.md)
 
 [Artigo 383.º — (Quórum)](anexo/artigo-0383.md)
 
-[Artigo 384.º — (Votos)](anexo/artigo-0384.md)
+[Artigo 384.º — Votos](anexo/artigo-0384.md)
 
 [Artigo 385.º — (Unidade de voto)](anexo/artigo-0385.md)
 
 [Artigo 386.º — (Maioria)](anexo/artigo-0386.md)
 
-[Artigo 387.º — (Suspensão da sessão)](anexo/artigo-0387.md)
+[Artigo 387.º — Suspensão da sessão](anexo/artigo-0387.md)
 
 [Artigo 388.º — (Actas)](anexo/artigo-0388.md)
 
@@ -976,7 +978,7 @@
 
 [Artigo 404.º — (Renúncia)](anexo/artigo-0404.md)
 
-[Artigo 405.º — (Competência do conselho de administração)](anexo/artigo-0405.md)
+[Artigo 405.º — Competência do conselho de administração](anexo/artigo-0405.md)
 
 [Artigo 406.º — (Poderes de gestão)](anexo/artigo-0406.md)
 
@@ -984,7 +986,7 @@
 
 [Artigo 408.º — (Representação)](anexo/artigo-0408.md)
 
-[Artigo 409.º — (Âmbito da vinculação da sociedade)](anexo/artigo-0409.md)
+[Artigo 409.º — Vinculação da sociedade](anexo/artigo-0409.md)
 
 [Artigo 410.º — (Reuniões e deliberações do conselho)](anexo/artigo-0410.md)
 
@@ -996,11 +998,11 @@
 
 [Artigo 413.º — (Composição do órgão de fiscalização)](anexo/artigo-0413.md)
 
-[Artigo 414.º — (Requisitos e incompatibilidades)](anexo/artigo-0414.md)
+[Artigo 414.º — Requisitos e incompatibilidades](anexo/artigo-0414.md)
 
-[Artigo 415.º — (Designação e substituição)](anexo/artigo-0415.md)
+[Artigo 415.º — Designação e substituição](anexo/artigo-0415.md)
 
-[Artigo 416.º — (Nomeação oficiosa do revisor oficial de contas)](anexo/artigo-0416.md)
+[Artigo 416.º — Nomeação do revisor oficial de contas](anexo/artigo-0416.md)
 
 [Artigo 417.º — (Nomeação judicial a requerimento da administração ou de accionistas)](anexo/artigo-0417.md)
 
@@ -1022,7 +1024,7 @@
 
 [Artigo 424.º — (Composição da direcção)](anexo/artigo-0424.md)
 
-[Artigo 425.º — (Designação)](anexo/artigo-0425.md)
+[Artigo 425.º — Designação](anexo/artigo-0425.md)
 
 [Artigo 426.º — (Nomeação judicial)](anexo/artigo-0426.md)
 
@@ -1112,7 +1114,7 @@
 
 ### Capítulo X — Dissolução da sociedade
 
-[Artigo 464.º — (Dissolução)](anexo/artigo-0464.md)
+[Artigo 464.º — Dissolução](anexo/artigo-0464.md)
 
 ## Título V — Sociedades em comandita
 
@@ -1132,7 +1134,7 @@
 
 [Artigo 471.º — (Destituição de sócios gerentes)](anexo/artigo-0471.md)
 
-[Artigo 472.º — (Deliberação dos sócios)](anexo/artigo-0472.md)
+[Artigo 472.º — (Deliberações dos sócios)](anexo/artigo-0472.md)
 
 [Artigo 473.º — (Dissolução)](anexo/artigo-0473.md)
 
@@ -1178,7 +1180,7 @@
 
 #### Secção I — Grupos constituídos por domínio total
 
-[Artigo 488.º — (Domínio total inicial)](anexo/artigo-0488.md)
+[Artigo 488.º — Domínio total inicial](anexo/artigo-0488.md)
 
 [Artigo 489.º — (Domínio total superveniente)](anexo/artigo-0489.md)
 
