@@ -18,7 +18,9 @@ Prazo máximo das operações - Quinze anos.
 
 Plano de reembolso - Prestações semestrais, iguais e sucessivas, com três anos de carência no máximo.
 
-Comissão - 1,5% ao ano.
+Comissão - 3% ao ano.
+
+> Alterado pelo/a [Portaria n.º 646/83](https://diariodarepublica.pt/dr/detalhe/portaria/646-1983-451782), publicado em 1983-06-06.
 
 Garantias - Garantia real e ou pessoal, a decidir pela Parempresa.
 
