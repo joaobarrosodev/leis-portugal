@@ -1,13 +1,11 @@
-###### Artigo 166.º — Processo de confiança judicial
+###### Artigo 166.º — Guarda provisória
 
-1 - Requerida a confiança judicial do menor, serão citados, para contestar os pais, o Ministério Público, quando não tiver sido requerente, e, sendo caso disso, os parentes ou o tutor referidos no n.º 2 do artigo 1978.º do Código Civil.
+1 - Requerida a confiança judicial, o tribunal, ouvido o Ministério Público e o organismo de segurança social da área da residência do menor, quando não forem requerentes, poderá atribuir a guarda provisória do menor ao candidato à adopção, sempre que, face aos elementos dos autos, for de concluir pela probabilidade séria de procedência da acção.
 
-2 - São aplicáveis, com as necessárias adaptações, as disposições constantes do n.º 2 do artigo 195.º e dos artigos 196.º a 198.º; não havendo contestação, findo o prazo para apresentação desta, o juiz procede às diligências que entender necessárias e, em seguida, decide.
+2 - Ordenada a citação edital, o juiz deverá decidir sobre a guarda provisória, caso esta se justifique.
 
-3 - A confiança judicial não será decidida sem prévia audição do organismo de segurança social da área da residência do menor.
+3 - Antes de proferir decisão, o tribunal ordena as diligências que entender por convenientes, devendo averiguar da existência de processo instaurado nos termos do artigo 19.º
 
-4 - O tribunal fará à conservatória do registo civil onde esteja lavrado o assento do nascimento do menor, cuja confiança tenha sido requerida ou decidida, as comunicações necessárias à preservação do segredo de identidade previsto no artigo 1985.º do Código Civil.
-
-5 - Requerida a adopção do menor, o incidente será apensado ao processo de adopção.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22

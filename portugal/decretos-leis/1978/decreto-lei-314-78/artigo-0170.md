@@ -1,10 +1,14 @@
-###### Artigo 170.º — Carácter secreto
+###### Artigo 170.º — Diligências subsequentes
 
-1 - O processo de adopção e os respectivos procedimentos preliminares, incluindo os de natureza administrativa, têm carácter secreto.
+1 - Junto o inquérito, o juiz, com a assistência do Ministério Público, ouve o adoptante e as pessoas cujo consentimento a lei exija e ainda o não tenham prestado.
 
-2 - Por motivos ponderosos e nas condições e com os limites a fixar, pode o tribunal, a requerimento de quem invoque interesse legítimo e ouvido o Ministério Público, se não for o requerente, consentir na consulta dos processos referidos no número anterior e na extracção de certidões; se não existir processo judicial, o requerimento deve ser dirigido ao tribunal competente em matéria de família ou de família e de menores da área da sede do organismo de segurança social.
+2 - Independentemente do disposto na alínea a) do n.º 1 do artigo 1981.º do Código Civil, o adoptando, tendo em atenção a sua idade e grau de maturidade, deverá ser ouvido pelo juiz.
 
-3 - A violação do segredo dos processos referidos no n.º 1 e a utilização de certidões para fim diverso do expressamente alegado constituem crime a que corresponde a pena de prisão até um ano ou de multa até 120 dias.
+3 - A audição das pessoas referidas nos números anteriores é feita separadamente e por forma a salvaguardar o segredo de identidade.
+
+4 - O juiz deve esclarecer as pessoas de cujo consentimento a adopção depende sobre o significado e os efeitos do acto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22
 

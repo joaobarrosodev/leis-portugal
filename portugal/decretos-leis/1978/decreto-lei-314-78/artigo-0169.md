@@ -1,7 +1,7 @@
-###### Artigo 169.º — Consentimento prévio
+###### Artigo 169.º — Inquérito
 
-1 - Para os efeitos previstos no n.º 2 do artigo 1982.º do Código Civil, os pais ou o Ministério Público requererão ao tribunal da área da residência do menor ou de qualquer dos pais a designação de dia para prestarem o consentimento, que o juiz deve receber no mais curto prazo possível.
+Se o inquérito previsto no n.º 2 do artigo 1973.º do Código Civil não acompanhar a petição, o tribunal solicita-o ao organismo de segurança social competente, que o deverá remeter no prazo máximo de 15 dias, prorrogável por igual período, em caso devidamente justificado.
 
-2 - Requerida a adopção, o incidente referido no número anterior será apensado ao respectivo processo.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22

@@ -1,5 +1,9 @@
-###### Artigo 167.º — (Suprimento transitório do poder paternal)
+###### Artigo 167.º — Suprimento do exercício do poder paternal
 
-1 - Na sentença que declarar um menor em estado de abandono, o tribunal designará um tutor provisório, que exercerá funções até ser decretada a adopção ou instituída tutela.
+1 - Na sentença que decida a confiança judicial, o tribunal designa curador provisório ao menor, o qual exercerá funções até ser decretada a adopção ou instituída a tutela.
 
-2 - O tutor provisório será de preferência a pessoa a cuja guarda o menor se encontrar, o director do estabelecimento que tiver requerido a declaração ou pessoa dos respectivos serviços por aquele indicada.
+2 - O curador provisório será a pessoa a quem o menor tiver sido confiado; em caso de confiança, a instituição será, de preferência, quem tenha um contacto mais directo com o menor.
+
+3 - Se o menor for confiado a uma instituição, a curadoria provisória do menor pode, a requerimento do organismo de segurança social, ser transferida para o candidato a adoptante logo que seleccionado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-13

@@ -1,10 +1,10 @@
-###### Artigo 168.º — (Pedido de entrega pelos progenitores)
+###### Artigo 168.º — Petição inicial
 
-1 - Decorrido um ano sobre a declaração do estado de abandono, pode qualquer dos progenitores requerer ao tribunal a entrega do menor, se ele não se encontrar confiado a alguém que pretenda adoptá-lo.
+1 - Na petição para adopção, o requerente deve alegar os factos tendentes a demonstrar os requisitos gerais previstos no n.º 1 do artigo 1974.º do Código Civil, bem como as demais condições necessárias à constituição do vínculo.
 
-2 - O pedido é deduzido no processo em que foi declarado o estado de abandono, podendo o juiz, antes de decidir, realizar as diligências que tiver por convenientes.
+2 - Sem prejuízo do disposto no n.º 2 do artigo 1985.º do Código Civil, com a petição são oferecidos todos os meios de prova, nomeadamente certidões de cópia integral do registo de nascimento do adoptando e do adoptante e certificado comprovativo das diligências relativas à prévia intervenção dos organismos previstos na lei.
 
-3 - Decretada a entrega, fica sem efeito a declaração do estado de abandono.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-13
 
 > Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22
 
