@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-05-13 | Lei n.º 133/99 e mais 1 ato |
 | 1999-09-06 | Lei n.º 133/99 |
 | 1999-09-19 | Lei n.º 166/99 |
+| 2003-09-23 | Lei n.º 31/2003 |

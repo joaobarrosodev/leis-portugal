@@ -466,6 +466,8 @@
 
 [Artigo 173.º-F — Prejudicialidade](artigo-0173-f.md)
 
+[Artigo 173.º-G — Apensação](artigo-0173-g.md)
+
 #### Secção II — Regulação do exercício do poder paternal e resolução de questões a este respeitantes
 
 [Artigo 174.º — (Homologação do acordo)](artigo-0174.md)
