@@ -14,7 +14,11 @@ c) Incentivar a permanente actualização profissional dos engenheiros e outros 
 
 d) Elaborar conclusões e recomendações visando a definição de critérios orientadores dos problemas revelados mais prementes nos domínios da engenharia e da arquitectura no ultramar.
 
-2.º Nas Jornadas poderão participar engenheiros com as especialidades de civil, electrotecnia, mecânica, construção naval, minas, químico-industrial, engenheiros geógrafos engenheiros militares, arquitectos e diplomados com curso superior que exerçam actividade nos domínios da geologia, geofísica, hidrografia e meteorologia.
+2.º Nas Jornadas poderão participar engenheiros, arquitectos e outros diplomados com cursos superiores que exerçam actividade nos domínios da engenharia, arquitectura, geologia, geofísica, hidrologia e meteorologia.
+
+§ único. Poderão também participar, mediante autorização dos respectivos reitores, os alunos finalistas de cursos superiores dos domínios mencionados no corpo do artigo, das Universidades dos territórios onde se realizem as Jornadas.
+
+> Alterado pelo/a [Portaria n.º 121/70](https://diariodarepublica.pt/dr/detalhe/portaria/121-1970-228055), publicado em 1970-02-27.
 
 3.º Para a organização das Jornadas serão constituídas, por despacho do respectivo governador-geral, comissões permanentes em Angola e Moçambique, devendo estar nelas representados os Estudos Gerais Universitários e outras entidades públicas e privadas mais directamente interessadas nos objectivos das Jornadas.
 
