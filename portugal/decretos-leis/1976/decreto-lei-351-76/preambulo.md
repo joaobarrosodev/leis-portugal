@@ -9,17 +9,3 @@ Qualquer destes últimos diplomas foi tomado extensível aos militares da Guarda
 Justo é, portanto, que também as disposições do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028) se tornem extensíveis àqueles elementos.
 
 Usando da faculdade conferida pelo artigo 3.º, n.º 1, alínea 3), da Lei Constitucional n.º 6/75, de 26 de Março, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º As disposições do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro, são extensíveis aos militares da Guarda Nacional Republicana, da Guarda Fiscal e da Polícia de Segurança Pública, e bem assim aos comissários e agentes desta Polícia.
-
-Art. 2.º - 1. As juntas de saúde e juntas extraordinárias de recurso referidas no artigo 6.º do [Decreto-Lei n.º 46/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1976-506021) são substituídas pelas juntas de saúde ou juntas de recurso da corporação a que pertença o interessado.
-
-2. O despacho referido no n.º 4 do artigo 6.º será proferido pelo comandante-geral da corporação a que o interessado esteja vinculado.
-
-José Baptista Pinheiro de Azevedo - Vasco Fernando Leote de Almeida e Costa.
-
-Promulgado em 3 de Maio de 1976.
-
-Publique-se.
-
-O Presidente da República, FRANCISCO DA COSTA GOMES.

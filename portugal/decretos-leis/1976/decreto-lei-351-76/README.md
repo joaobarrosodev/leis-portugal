@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-05-13 | Decreto-Lei n.º 351/76 |
+| 1976-07-08 | leis-portugal (ato por identificar) |
