@@ -38,7 +38,7 @@ c) Tratando-se de outros rendimentos, há lugar a tributação nos termos mencio
 
 13 - Os rendimentos dos fundos de fundos, constituídos de acordo com a legislação nacional, têm o seguinte regime fiscal:
 
-a) Os rendimentos respeitantes a unidades de participação estão isentos de IRC, não sendo aplicável o disposto no n.º 4 deste artigo;
+a) Os rendimentos respeitantes a unidades de participação em fundos constituídos de acordo com a legislação nacional estão isentos de IRC, não sendo aplicável o disposto no n.º 4 deste artigo;
 
 b) Tratando-se de rendimentos não compreendidos na alínea a), aplicar-se-á um regime fiscal idêntico ao estabelecido para os rendimentos dos fundos de investimento.
 
@@ -49,6 +49,8 @@ a) Os rendimentos obtidos por sujeitos passivos de IRS que detenham tais unidade
 b) Os rendimentos de que sejam titulares sujeitos passivos de IRS ou de IRC não abrangidos pela alínea a), residentes em território português ou que sejam imputáveis a um estabelecimento estável de entidade não residente situado nesse território, não estão sujeitos a retenção na fonte, contando apenas por 40% do seu quantitativo para fins de IRS ou de IRC;
 
 c) Aos rendimentos previstos nas alíneas a) e b) anteriores não é aplicável o disposto na última parte do n.º 3 e no n.º 4 deste artigo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 5-E/97 - Diário da República n.º 50/1997, Suplemento n.º 2, Série I-A de 1997-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-e-1997-574705), em vigor a partir de 1997-02-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/97 - Diário da República n.º 19/1997, Série I-A de 1997-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1997-581227), em vigor a partir de 1997-01-24
 

@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Declaração de Rectificação n.º 5-E/97 - Diário da República n.º 50/1997, Suplemento n.º 2, Série I-A de 1997-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-e-1997-574705), em vigor a partir de 1997-02-28
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/97 - Diário da República n.º 19/1997, Série I-A de 1997-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1997-581227), em vigor a partir de 1997-01-24
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 257-B/96 - Diário da República n.º 302/1996, Suplemento n.º 1, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-b-1996-276219), em vigor a partir de 1997-01-01
