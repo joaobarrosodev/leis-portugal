@@ -5,3 +5,5 @@
 2 - Para efeitos do número anterior, deve ser posto à disposição dos trabalhadores em causa vestuário de protecção e equipamento individual de protecção respiratória, para serem usados durante a exposição anormal, devendo esta ser limitada ao estritamente necessário para cada trabalhador e não ter carácter permanente.
 
 3 - Devem ser tomadas as medidas adequadas para que as zonas onde decorrem as actividades referidas no n.º 1 se encontrem claramente delimitadas e assinaladas e se impeça o acesso de pessoas não autorizadas a esses locais.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23

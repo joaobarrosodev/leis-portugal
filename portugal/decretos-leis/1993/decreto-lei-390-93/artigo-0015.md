@@ -6,4 +6,6 @@
 
 3 - Constitui contra-ordenação leve a violação do n.º 6 do artigo 11.º
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23
+
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 113/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), em vigor a partir de 1999-12-01

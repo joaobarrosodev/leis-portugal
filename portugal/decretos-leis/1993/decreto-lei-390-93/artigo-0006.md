@@ -9,3 +9,5 @@ b) As quantidades de substâncias ou de preparações fabricadas ou utilizadas q
 c) O número de trabalhadores expostos, bem como a natureza, o grau e o tempo de exposição e todos os elementos resultantes da avaliação de risco;
 
 d) As medidas de prevenção tomadas, colectivas e individuais.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23

@@ -31,3 +31,5 @@ j) Instalação de dispositivos para situações de emergência susceptíveis de
 l) Meios que permitam a armazenagem, o manuseamento e o transporte sem risco, nomeadamente pela utilização de recipientes herméticos e rotulados de forma correcta e visível;
 
 m) Meios seguros de recolha, armazenagem e evacuação dos resíduos pelos trabalhadores, incluindo a utilização de recipientes herméticos e rotulados de forma correcta, de modo a não constituírem fonte de contaminação dos locais de trabalho e dos trabalhadores, e dando cumprimento às disposições legais sobre resíduos e protecção do ambiente.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23

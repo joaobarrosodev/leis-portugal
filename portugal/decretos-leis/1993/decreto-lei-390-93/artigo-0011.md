@@ -19,3 +19,5 @@ d) Às regras de prevenção de acidentes e às medidas a tomar pelos trabalhado
 5 - O registo deve ser mantido durante, pelo menos, 40 anos após a cessação da exposição.
 
 6 - Da informação contida neste registo deve ser dado conhecimento aos trabalhadores interessados e às autoridades responsáveis em matéria de segurança e saúde no local de trabalho.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23

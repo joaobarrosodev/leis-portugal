@@ -9,3 +9,5 @@ b) Arrumar correctamente os equipamentos de protecção individual em local dete
 c) Providenciar a existência de instalações sanitárias e de higiene apropriadas;
 
 d) Impedir que os trabalhadores comam, bebam e fumem em zonas de trabalho onde se verifique risco de contaminação por agentes cancerígenos.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23

@@ -33,3 +33,5 @@ b) Às informações sobre exposições anormais provocadas por acontecimentos i
 8 - Os trabalhadores têm acesso aos resultados da vigilância médica que lhes digam respeito, podendo, tal como o empregador, solicitar a revisão desses resultados.
 
 9 - O médico notificará a autoridade responsável de todos os casos de cancro identificados como resultantes da exposição a um agente cancerígeno durante o trabalho.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 301/2000 - Diário da República n.º 267/2000, Série I-A de 2000-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), em vigor a partir de 2000-11-23
