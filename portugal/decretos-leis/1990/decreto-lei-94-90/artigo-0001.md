@@ -40,7 +40,7 @@ p) ...
 
 q) ...
 
-r) Ministro do Ambiente e dos Recursos Naturais.
+r) Ministro do Ambiente e Recursos Naturais.
 
 Art. 3.º - 1 - ...
 
@@ -174,11 +174,11 @@ Art. 22.º - 1 - ...
 
 3 - ...
 
-4 - O Ministro da Saúde e o Ministro do Ambiente e dos Recursos Naturais exercem conjuntamente a tutela sobre o Conselho de Prevenção do Tabagismo.
+4 - O Ministro da Saúde e o Ministro do do Ambiente e Recursos Naturais exercem conjuntamente a tutela sobre o Conselho de Prevenção do Tabagismo.
 
-5 - O Ministro da Defesa Nacional e o Ministro do Ambiente e dos Recursos Naturais exercem conjuntamente a tutela sobre a Comissão Nacional contra a Poluição do Mar.
+5 - O Ministro da Defesa Nacional e o Ministro do do Ambiente e Recursos Naturais exercem conjuntamente a tutela sobre a Comissão Nacional contra a Poluição do Mar.
 
-6 - O Ministro do Planeamento e da Administração do Território e o Ministro do Ambiente e dos Recursos Naturais exercem conjuntamente a tutela sobre as comissões de coordenação regional, em matérias ligadas ao ambiente e recursos naturais, até à estruturação orgânica do Ministério do Ambiente e dos Recursos Naturais.
+6 - O Ministro do Planeamento e da Administração do Território e o Ministro do do Ambiente e Recursos Naturais exercem conjuntamente a tutela sobre as comissões de coordenação regional, em matérias ligadas ao ambiente e recursos naturais, até à estruturação orgânica do Ministério do do Ambiente e Recursos Naturais.
 
 Art. 24.º - 1 - O Conselho de Ministros é constituído pelo Primeiro-Ministro e pelos ministros.
 
@@ -188,7 +188,7 @@ Art. 24.º - 1 - O Conselho de Ministros é constituído pelo Primeiro-Ministro 
 
 4 - ...
 
-Art. 25.º - 1 - É criado o Conselho de Ministros para os Assuntos Económicos, de que fazem parte o Primeiro-Ministro, o Ministro da Presidência, o Ministro dos Assuntos Parlamentares, o Ministro das Finanças, o Ministro do Planeamento e da Administração do Território, o Ministro dos Negócios Estrangeiros, o Ministro da Agricultura, Pescas e Alimentação, o Ministro da Indústria e Energia, o Ministro das Obras Públicas, Transportes e Comunicações, o Ministro do Emprego e da Segurança Social, o Ministro do Comércio e Turismo e o Ministro do Ambiente e dos Recursos Naturais.
+Art. 25.º - 1 - É criado o Conselho de Ministros para os Assuntos Económicos, de que fazem parte o Primeiro-Ministro, o Ministro da Presidência, o Ministro dos Assuntos Parlamentares, o Ministro das Finanças, o Ministro do Planeamento e da Administração do Território, o Ministro dos Negócios Estrangeiros, o Ministro da Agricultura, Pescas e Alimentação, o Ministro da Indústria e Energia, o Ministro das Obras Públicas, Transportes e Comunicações, o Ministro do Emprego e da Segurança Social, o Ministro do Comércio e Turismo e o Ministro do do Ambiente e Recursos Naturais.
 
 2 - ...
 
@@ -198,8 +198,10 @@ Art. 28.º - 1 - ...
 
 2 - ...
 
-3 - A Secretaria-Geral, o Gabinete de Estudos e Planeamento da Administração do Território e a Auditoria Jurídica do Ministério do Planeamento e da Administração do Território asseguram, até à entrada em vigor do diploma que estabeleça a estrutura orgânica do novo Ministério do Ambiente e dos Recursos Naturais, o respectivo apoio técnico-administrativo, ficando, durante esse período transitório, na dependência conjunta dos respectivos ministros.
+3 - A Secretaria-Geral, o Gabinete de Estudos e Planeamento da Administração do Território e a Auditoria Jurídica do Ministério do Planeamento e da Administração do Território asseguram, até à entrada em vigor do diploma que estabeleça a estrutura orgânica do novo Ministério do do Ambiente e Recursos Naturais, o respectivo apoio técnico-administrativo, ficando, durante esse período transitório, na dependência conjunta dos respectivos ministros.
 
-4 - O pessoal do quadro único do Ministério do Planeamento e da Administração do Território afecto aos serviços que passaram a integrar o Ministério do Ambiente e dos Recursos Naturais mantém-se nos mesmos serviços, sem perda de quaisquer direitos.
+4 - O pessoal do quadro único do Ministério do Planeamento e da Administração do Território afecto aos serviços que passaram a integrar o Ministério do do Ambiente e Recursos Naturais mantém-se nos mesmos serviços, sem perda de quaisquer direitos.
 
-Art. 31.º O Conselho Superior de Obras Públicas e Transportes detém as competências para se pronunciar sobre os problemas técnicos e económicos do Ministério do Planeamento e da Administração do Território, do Ministério da Educação, do Ministério das Obras Públicas, Transportes e Comunicações, do Ministério da Saúde e do Ministério do Ambiente e dos Recursos Naturais, nos termos do disposto no Decreto-Lei n.º 488/71, de 9 de Novembro, que os respectivos ministros lhe submeterem.»
+Art. 31.º O Conselho Superior de Obras Públicas e Transportes detém as competências para se pronunciar sobre os problemas técnicos e económicos do Ministério do Planeamento e da Administração do Território, do Ministério da Educação, do Ministério das Obras Públicas, Transportes e Comunicações, do Ministério da Saúde e do Ministério dodo Ambiente e Recursos Naturais, nos termos do disposto no Decreto-Lei n.º 488/71, de 9 de Novembro, que os respectivos ministros lhe submeterem.»
+
+> Retificado pelo/a [Declaração - Diário da República n.º 99/1990, 2º Suplemento, Série I de 1990-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-182449), em vigor a partir de 1990-04-30
