@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-03-22 | Decreto Legislativo Regional n.º 3/95/A |
+| 1995-06-30 | Declaração de Rectificação n.º 77/95 |
