@@ -1,10 +1,10 @@
-### CAPÍTULO D — Importação de embriões e óvulos de bovinos
+### Importação de embriões e óvulos de bovinos
 
 A. As importações de embriões/óvulos de bovinos provenientes de países ou regiões classificados na categoria 2 ficam sujeitas à apresentação de um certificado zoossanitário internacional que ateste que:
 
 1. foi proibida a alimentação de ruminantes com proteínas provenientes de mamíferos, e a proibição efectivamente aplicada;
 
-2. os embriões/óvulos foram colhidos, processados e armazenados em conformidade com o disposto nos anexos A e B da Directiva 89/556/CEE(1).
+2. os embriões/óvulos foram colhidos, processados e armazenados em conformidade com o disposto nos anexos A e B da Directiva 89/556/CEE ([^31^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0032)).
 
 B. As importações de embriões/óvulos de bovinos provenientes de países ou regiões classificados na categoria 3 ficarão sujeitas à apresentação de um certificado zoossanitário internacional que ateste que:
 

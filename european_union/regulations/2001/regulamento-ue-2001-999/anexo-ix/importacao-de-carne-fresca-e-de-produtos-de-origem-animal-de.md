@@ -1,4 +1,4 @@
-### CAPÍTULO C — Importação de carne fresca e de produtos de origem animal de espécies bovinas
+### Importação de carne fresca e de produtos de origem animal de espécies bovinas
 
 A. As importações de carne fresca (com ou sem osso) e de produtos de origem animal de espécies bovinas provenientes de países ou de regiões classificadas na categoria 2 ficarão sujeitas à apresentação de um certificado sanitário internacional que ateste que foi proibida a alimentação de ruminantes com proteínas provenientes de mamíferos, e a proibição efectivamente aplicada.
 
@@ -16,7 +16,7 @@ C. As importações de carne fresca (com ou sem osso) e de produtos de origem an
 
 D. As importações de carne fresca e de produtos à base de carne de bovinos provenientes de países ou regiões classificados na categoria 5 não estão autorizadas, à excepção dos produtos de origem animal enumerados no ponto I do anexo VIII, capítulo C. Estas importações estão sujeitas à apresentação de um certificado zoossanitário internacional que ateste que:
 
-1. as condições previstas no n.o 2 do artigo 16.o e as referidas nos pontos II ou III do anexo VIII, capítulo C estão preenchidas;
+1. as condições previstas no n.º 2 do artigo 16.º e as referidas nos pontos II ou III do anexo VIII, capítulo C estão preenchidas;
 
 2. os produtos à base de carne destinados à exportação para a Comunidade não contêm nem são derivados de qualquer produto referido no capítulo F, nem de matérias de risco especificadas tal como definidas no anexo V;
 
@@ -28,9 +28,9 @@ a) estão identificados através de um sistema de identificação permanente que
 
 b) não constituem progenitura de fêmeas com EEB, suspeita ou confirmada, e
 
-- nasceram após a data em que foi efectivamente aplicada a proibição de alimentar os animais de criação com proteínas provenientes de mamíferos; ou
+— nasceram após a data em que foi efectivamente aplicada a proibição de alimentar os animais de criação com proteínas provenientes de mamíferos; ou
 
-- nasceram, foram criados e permaneceram em efectivos em que não foi confirmado nenhum caso de EEB pelo menos durante os sete anos anteriores.
+— nasceram, foram criados e permaneceram em efectivos em que não foi confirmado nenhum caso de EEB pelo menos durante os sete anos anteriores.
 
 5. foi proibida a alimentação dos animais de criação com proteínas provenientes de mamíferos e a proibição efectivamente aplicada;
 
@@ -39,5 +39,3 @@ b) não constituem progenitura de fêmeas com EEB, suspeita ou confirmada, e
 a) se se tratar de fêmeas, a sua última progenitura nascida nos dois anos anteriores ou no período a seguir às primeiras manifestações clínicas da doença;
 
 b) todos os bovinos da mesma coorte
-
-são mortos e completamente destruídos se ainda estiverem em vida no país ou região em questão.

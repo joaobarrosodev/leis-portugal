@@ -1,8 +1,6 @@
-## ANEXO VI
+### NORMAS RELATIVAS A CERTOS PRODUTOS DE ORIGEM ANIMAL DERIVADOS DE PRODUTOS PROVENIENTES DE RUMINANTES OU QUE CONTENHAM MATÉRIAS PROVENIENTES DE RUMINANTES
 
-NORMAS RELATIVAS A CERTOS PRODUTOS DE ORIGEM ANIMAL DERIVADOS DE PRODUTOS PROVENIENTES DE RUMINANTES OU QUE CONTENHAM MATÉRIAS PROVENIENTES DE RUMINANTES
-
-É proibida a utilização de matérias provenientes de ruminantes, nos termos do n.o 1 do artigo 9.o, na produção dos produtos de origem animal que se seguem:
+É proibida a utilização de matérias provenientes de ruminantes, nos termos do n.º 1 do artigo 9.º, na produção dos produtos de origem animal que se seguem:
 
 a) carnes separadas mecanicamente;
 

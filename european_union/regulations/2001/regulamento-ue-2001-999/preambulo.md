@@ -1,30 +1,24 @@
-**Regulamento (CE) n.° 999/2001 do Parlamento Europeu e do Conselho, de 22 de Maio de 2001, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis** *Jornal Oficial nº L 147 de 31/05/2001 p. 0001 - 0040*
-
-Regulamento (CE) n.o 999/2001 do Parlamento Europeu e do Conselho
-
 de 22 de Maio de 2001
 
 que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, a alínea b) do n.o 4, do seu artigo 152.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, a alínea b) do n.º 4, do seu artigo 152.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0002)),
 
 Após consulta do Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0003)),
 
 (1) Sabe-se há já muitos anos que várias encefalopatias espongiformes transmissíveis (EET) distintas ocorrem separadamente no ser humano e nos animais. A encefalopatia espongiforme bovina (EEB) foi inicialmente identificada nos bovinos, em 1986 e nos anos seguintes verificou-se a sua ocorrência noutras espécies animais. Em 1996 foi descrita uma nova variante da doença de Creutzfeldt-Jakob (nv-DCJ) e continuam a acumular-se provas da semelhança do agente da EEB com o do responsável pela nova variante de Creutzfeldt-Jakob.
 
 (2) A partir de 1990, a Comunidade adoptou uma série de medidas com vista à protecção da saúde humana e animal em relação ao risco de EEB. Tais medidas basearam-se nas disposições de salvaguarda das directivas relativas às medidas de polícia sanitária. Dada a dimensão do risco que determinadas EET representam para a saúde humana e animal, justifica-se adoptar regras específicas com vista à sua prevenção, controlo e erradicação.
 
-(3) O presente regulamento diz directamente respeito à saúde pública e é relevante para o funcionamento do mercado interno; abrange os produtos incluídos no anexo I do Tratado, bem como produtos nele não incluídos. Por conseguinte, convém utilizar como fundamento jurídico a alínea b) do n.o 4 do artigo 152.o do Tratado.
+(3) O presente regulamento diz directamente respeito à saúde pública e é relevante para o funcionamento do mercado interno; abrange os produtos incluídos no anexo I do Tratado, bem como produtos nele não incluídos. Por conseguinte, convém utilizar como fundamento jurídico a alínea b) do n.º 4 do artigo 152.º do Tratado.
 
 (4) A Comissão obteve pareceres científicos sobre vários aspectos das EET, nomeadamente do Comité Científico Director e do Comité Científico das Medidas Veterinárias relacionadas com a Saúde Pública. Alguns desses pareceres referem-se às medidas de redução do risco potencial, para o ser humano e os animais, resultante da exposição a produtos provenientes de animais infectados.
 
@@ -32,7 +26,7 @@ Considerando o seguinte:
 
 (6) Deve ser prevista a possibilidade de adopção pela Comissão de medidas de salvaguarda, quando a autoridade competente de um Estado-Membro ou de um país terceiro não tenha dado resposta adequada aos riscos decorrentes de uma EET.
 
-(7) Deve ser criado um processo de determinação do estatuto epidemiológico dos Estados-Membros, dos países terceiros ou de uma das suas regiões, adiante designados "países ou regiões", em relação à EEB, com base na avaliação do risco de introdução inicial, de propagação e de exposição do ser humano, através do recurso às informações disponíveis. Os Estados-Membros e países terceiros que optem por não solicitar a determinação do respectivo estatuto serão classificados numa categoria pela Comissão, com base em todas as informações de que esta dispuser.
+(7) Deve ser criado um processo de determinação do estatuto epidemiológico dos Estados-Membros, dos países terceiros ou de uma das suas regiões, adiante designados «países ou regiões», em relação à EEB, com base na avaliação do risco de introdução inicial, de propagação e de exposição do ser humano, através do recurso às informações disponíveis. Os Estados-Membros e países terceiros que optem por não solicitar a determinação do respectivo estatuto serão classificados numa categoria pela Comissão, com base em todas as informações de que esta dispuser.
 
 (8) Os Estados-Membros devem criar programas de formação das pessoas envolvidas na prevenção e controlo das EET, bem como de veterinários, exploradores agrícolas e pessoas que se dedicam ao transporte, comercialização e abate de animais de criação.
 
@@ -62,10 +56,10 @@ Considerando o seguinte:
 
 (21) Há que prever as medidas transitórias necessárias, nomeadamente, à regulamentação da utilização das matérias de risco especificadas no contexto do presente regulamento.
 
-(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(4).
+(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0004)).
 
 (23) Para a execução do presente regulamento, devem ser estabelecidos processos que prevejam a cooperação estreita e eficaz entre a Comissão e os Estados-Membros, no âmbito do Comité Veterinário Permanente, do Comité Permanente dos Alimentos para Animais e do Comité Permanente dos Géneros Alimentícios.
 
-(24) As disposições de aplicação do presente regulamento devem ser aprovadas pelo procedimento de regulamentação previsto no artigo 5.o da Decisão 1999/468/CE, dado que constituem medidas de alcance geral na acepção do artigo 2.o da referida decisão,
+(24) As disposições de aplicação do presente regulamento devem ser aprovadas pelo procedimento de regulamentação previsto no artigo 5.º da Decisão 1999/468/CE, dado que constituem medidas de alcance geral na acepção do artigo 2.º da referida decisão,
 
 ADOPTARAM O PRESENTE REGULAMENTO:

@@ -6,9 +6,9 @@ a) EET: todas as encefalopatias espongiformes transmissíveis, com excepção da
 
 b) Introdução no mercado: qualquer operação cujo objectivo seja fornecer a terceiros, na Comunidade, animais vivos ou produtos de origem animal abrangidos pelo presente regulamento para efeitos de venda ou de qualquer outra forma de transferência para terceiros, a título gratuito ou oneroso, ou de armazenagem com vista ao fornecimento a terceiros;
 
-c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE(5) ou 90/425/CEE(6), ou que contenha tal produto derivado;
+c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE ([^5^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0005)) ou 90/425/CEE ([^6^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0006)), ou que contenha tal produto derivado;
 
-d) Produtos de base: matérias-primas e quaisquer outros produtos de origem animal a partir dos quais, ou através dos quais, são produzidos os produtos referidos no n.o 2, alíneas a) e b), do artigo 1.o;
+d) Produtos de base: matérias-primas e quaisquer outros produtos de origem animal a partir dos quais, ou através dos quais, são produzidos os produtos referidos no n.º 2, alíneas a) e b), do artigo 1.º;
 
 e) Autoridade competente: a autoridade central de um Estado-Membro encarregada de assegurar a observância do presente regulamento, ou qualquer autoridade em quem aquela tenha delegado essa competência, nomeadamente no que se refere ao controlo dos alimentos para animais; inclui, se disso for caso, a autoridade correspondente de um país terceiro;
 
@@ -16,7 +16,7 @@ f) Categoria: uma das categorias de classificação constantes do anexo II, cap�
 
 g) Matérias de risco especificadas: os tecidos especificados no anexo V; salvo indicação em contrário, não estão incluídos na definição os produtos que contenham ou que sejam derivados desses tecidos;
 
-h) Animal suspeito de infecção por EET: os animais vivos, abatidos ou mortos que manifestem ou tenham manifestado perturbações neurológicas ou comportamentais ou uma deterioração progressiva do seu estado geral associada a uma doença do sistema nervoso central e em relação aos quais as informações recolhidas com base num exame clínico, na resposta ao tratamento, no exame post mortem ou nos resultados de análises laboratoriais ante ou post mortem não permitam fazer outro diagnóstico. São igualmente suspeitos de infecção por encefalopatia espongiforme bovina (EEB) os bovinos que apresentem resultados positivos num teste rápido específico da EEB;
+h) Animal suspeito de infecção por EET: os animais vivos, abatidos ou mortos que manifestem ou tenham manifestado perturbações neurológicas ou comportamentais ou uma deterioração progressiva do seu estado geral associada a uma doença do sistema nervoso central e em relação aos quais as informações recolhidas com base num exame clínico, na resposta ao tratamento, no exame *post mortem* ou nos resultados de análises laboratoriais *ante* ou *post mortem* não permitam fazer outro diagnóstico. São igualmente suspeitos de infecção por encefalopatia espongiforme bovina (EEB) os bovinos que apresentem resultados positivos num teste rápido específico da EEB;
 
 i) Exploração: qualquer local em que os animais abrangidos pelo presente regulamento sejam alojados, mantidos, criados, tratados, ou exibidos em público;
 
@@ -26,8 +26,8 @@ k) Fertilizantes: substâncias que contenham produtos de origem animal, aplicada
 
 l) Testes rápidos: os testes referidos no anexo X, capítulo C, ponto 4, cujos resultados sejam conhecidos no prazo de 24 horas;
 
-m) Testes alternativos: os testes referidos no n.o 2 do artigo 8.o, utilizados em substituição da retirada das matérias de risco especificadas.
+m) Testes alternativos: os testes referidos no n.º 2 do artigo 8.º, utilizados em substituição da retirada das matérias de risco especificadas.
 
 2. As definições específicas previstas no anexo I são igualmente aplicáveis.
 
-3. Quando os termos do presente regulamento não se encontrem definidos no n.o 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.o 1760/2000(7) e das Directivas 64/432/CEE(8), 89/662/CEE, 90/425/CEE e 91/68/CEE(9) ou elaboradas nos termos destas.
+3. Quando os termos do presente regulamento não se encontrem definidos no n.º 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.º 1760/2000 ([^7^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0007)) e das Directivas 64/432/CEE ([^8^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0008)), 89/662/CEE, 90/425/CEE e 91/68/CEE ([^9^](http://publications.europa.eu/resource/cellar/c8dc54ff-4ec8-4b3f-a8d0-599d03387487.0010.03/DOC_1#E0009)) ou elaboradas nos termos destas.
