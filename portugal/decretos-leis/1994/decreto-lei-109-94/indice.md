@@ -207,3 +207,5 @@
 [Artigo 84.º — Zona imersa profunda](artigo-0084.md)
 
 [Artigo 85.º — Norma revogatória](artigo-0085.md)
+
+[Assinatura](assinatura.md)

@@ -12,7 +12,7 @@ iii) Para as produções anuais superiores a 500000 t aplica-se uma taxa de 9% s
 
 b) Campos de petróleo localizados na área imersa do território e na plataforma continental até à batimétrica dos 200 m:
 
-i) As produções anuais até 500000 t ficam isentos;
+i) As produções anuais até 500000 t ficam isentas;
 
 ii) Para as produções anuais superiores a 500000 t aplica-se uma taxa única de 10% sobre a parte da produção excedente àquele valor;
 
@@ -23,3 +23,5 @@ c) Os campos de petróleo localizados na plataforma continental para além da ba
 3 - O valor da produção tributável é calculado em função dos preços médios praticados no mercado livre para petróleo de qualidade comparável.
 
 4 - A produção de gás natural e do condensado a ele associado não é tributável nos termos deste artigo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 64/94 - Diário da República n.º 126/1994, 2º Suplemento, Série I-A de 1994-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1994-468804), em vigor a partir de 1994-05-31

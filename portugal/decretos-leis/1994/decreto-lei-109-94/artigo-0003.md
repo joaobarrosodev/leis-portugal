@@ -6,7 +6,7 @@ a) Petróleo - toda a concentração ou mistura natural de hidrocarbonetos líqu
 
 b) Campo de petróleo - uma ou mais acumulações comerciais de hidrocarbonetos líquidos ou gasosos, adjacentes ou sobrepostas, confinadas a uma única estrutura geológica;
 
-c) Lote - unidade básica de área das concessões, com 6? de longitude e 5? de latitude, excepto quando intersectada pela linha da costa, linha de fronteira territorial ou linha exterior da plataforma continental correspondente à batimétrica que definia o limite de explorabilidade económica, ou ainda pelos limites dos lotes remanescentes após as restituições de áreas previstas, nomeadamente no artigo 36.º, casos em que tais linhas passam a integrar também os limites do lote;
+c) Lote - unidade básica de área das concessões, com 6' de longitude e 5' de latitude, excepto quando intersectada pela linha da costa, linha de fronteira territorial ou linha exterior da plataforma continental correspondente à batimétrica que defina o limite de explorabilidade económica, ou ainda pelos limites dos lotes remanescentes após as restituições de áreas previstas, nomeadamente no artigo 36.º, casos em que tais linhas passam a integrar também os limites do lote;
 
 d) Bloco de concessão - um ou mais lotes contíguos da área das concessões com um lado comum entre eles;
 
@@ -15,3 +15,5 @@ e) Bloco petrolífero - a área da concessão, dentro de cujos limites se projec
 f) Área de concessão - a área objecto de um contrato de concessão em qualquer momento da sua vigência, podendo ser constituída por um ou mais blocos;
 
 g) Sondagem de pesquisa - sondagem cujo objectivo é o de descobrir e avaliar uma ou mais acumulações de petróleo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 64/94 - Diário da República n.º 126/1994, 2º Suplemento, Série I-A de 1994-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1994-468804), em vigor a partir de 1994-05-31
