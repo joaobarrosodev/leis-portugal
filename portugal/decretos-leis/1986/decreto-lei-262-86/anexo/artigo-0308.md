@@ -13,3 +13,5 @@
 6 - Depois da publicação do anúncio, o oferente pode modificar, uma só vez, a natureza e o montante da contrapartida oferecida, contanto que não tenham ainda decorrido dois terços do período da oferta.
 
 7 - O período da oferta pode variar entre 30 e 40 dias, contados da publicação do anúncio, mas, tendo a oferta sido modificada nos termos previstos na lei, o prazo inicialmente fixado é acrescido de mais um terço.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 261/95 - Diário da República n.º 229/1995, Série I-A de 1995-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1995-575133), em vigor a partir de 1995-10-08

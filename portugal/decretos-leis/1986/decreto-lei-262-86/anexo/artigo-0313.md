@@ -13,3 +13,5 @@ c) O oferente já possuir acções da sociedade visada que lhe assegurem o domí
 3 - A violação do disposto no n.º 1 deste artigo impede durante cinco anos o exercício dos direitos inerentes às acções adquiridas, mas não a exigência das respectivas obrigações, sem embargo de os alienantes poderem exigir dos adquirentes indemnização dos prejuízos sofridos.
 
 4 - A comissão directiva da Bolsa pode dispensar a oferta pública quando verifique que a compra ou troca não tem intuitos especulativos e o número de acções a adquirir, em si mesmo, não justifica a oferta ou quando não seja relevante o aumento da influência do accionista na sociedade.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 261/95 - Diário da República n.º 229/1995, Série I-A de 1995-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1995-575133), em vigor a partir de 1995-10-08

@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-07-07 | Declaração de Rectificação n.º 24/92 e mais 2 atos |
 | 1992-10-26 | Decreto-Lei n.º 225/92 |
 | 1993-01-31 | Decreto-Lei n.º 20/93 |
+| 1995-10-08 | Decreto-Lei n.º 261/95 |

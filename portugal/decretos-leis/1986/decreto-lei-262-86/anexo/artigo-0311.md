@@ -9,3 +9,5 @@
 4 - Aos institutos de crédito intervenientes na oferta pública, aos membros dos seus órgãos de administração e fiscalização, à sociedade visada e aos membros dos seus órgãos de administração e fiscalização, às sociedades que estejam em relação de domínio ou de grupo com a sociedade visada e aos membros dos seus órgãos de administração e fiscalização é vedado adquirir por compra ou troca acções da sociedade visada ou de outras sociedades que com ela se encontrem em relação de domínio ou de grupo, a partir do momento em que tiveram conhecimento da oferta e até ao encerramento desta.
 
 5 - A violação do disposto nos números anteriores impede, durante cinco anos, o exercício dos direitos inerentes às acções assim adquiridas, mas não a exigência das respectivas obrigações, sem embargo de os alienantes poderem exigir dos adquirentes indemnização dos prejuízos sofridos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 261/95 - Diário da República n.º 229/1995, Série I-A de 1995-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1995-575133), em vigor a partir de 1995-10-08
