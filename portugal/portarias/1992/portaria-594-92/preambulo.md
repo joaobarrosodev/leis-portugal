@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Grijó de Valbenfeito e Vilar do Monte, concelho de Macedo de Cavaleiros, com uma área de 1602,50 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Tuizelo e Santalha, município de Vinhais, com a área de 1596,7000 ha.
+
+> Alterado pelo/a [Portaria n.º 727/97](https://diariodarepublica.pt/dr/detalhe/portaria/727-1997-195835), publicado em 1997-08-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 727/97](https://diariodarepublica.pt/dr/detalhe/portaria/727-1997-195835), publicado em 1997-08-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Grijó (registo na Direcção-Geral das Florestas n.º 1.933.91), com sede em Macedo de Cavaleiros, a zona de caça associativa de Grijó de Valbenfeito (processo n.º 864 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 12 de Maio de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/146b00/30533053.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/193b00/43774377.pdf)
