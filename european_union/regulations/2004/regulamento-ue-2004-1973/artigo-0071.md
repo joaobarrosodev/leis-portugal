@@ -1,0 +1,5 @@
+###### Artigo 71.º — Zonas elegíveis para o prémio por cabra
+
+Os critérios referidos no n.º 2 do artigo 113.º do Regulamento (CE) n.º 1782/2003 encontram-se reunidos nas zonas enumeradas no anexo X.
+
+No entanto, os Estados-Membros verificarão regularmente se esses critérios continuam a ser respeitados em todas as zonas enumeradas no anexo X situadas nos respectivos territórios. Na sequência dessa verificação, os Estados-Membros informarão, se for caso disso, a Comissão da necessidade de alterar o anexo X antes de 31 de Julho do ano que precede o ano relativamente ao qual a alteração se aplica. Essas informações incluirão nomeadamente as zonas ou partes de zonas enumeradas no anexo X que deixaram de obedecer aos critérios referidos no n.º 2 do artigo 113.º do Regulamento (CE) n.º 1782/2003, bem como as zonas que tenham deixado de obedecer a esses critérios mas não constem ainda do anexo X. Relativamente a essas novas zonas potenciais, os Estados-Membros justificarão pormenorizadamente à Comissão as suas propostas.
