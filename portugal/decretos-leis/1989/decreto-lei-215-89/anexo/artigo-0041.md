@@ -48,9 +48,11 @@ a) Os rendimentos previstos, respectivamente, no artigo 17.º do Código do IRS 
 
 b) Todos os rendimentos decorrentes da prestação de serviços a pessoas singulares ou colectivas residentes em território português bem como a estabelecimentos estáveis de entidades não residentes, localizados nesse território, excepto tratando-se de entidades instaladas nas zonas francas.
 
-11 - São isentos de imposto do selo os documentos, livros, papéis, contratos, operações, actos e produtos previstos na Tabela Geral do Imposto do Selo respeitantes a entidades licenciadas nas zonas francas da Madeira e da ilha de Santa Maria, salvo quando tenham por intervenientes ou destinatários entidades residentes no território nacional, exceptuadas as zonas francas, ou estabelecimentos estáveis de entidades não residentes que naquele se situem.
+11 - São isentos de imposto do selo os documentos, livros, papéis, contratos, operações, actos e produtos previstos na Tabela Geral do Imposto do Selo respeitantes a entidades licenciadas nas zonas francas da Madeira e da ilha de Santa Maria, bem como às empresas concessionárias da exploração das mesmas zonas francas, salvo quando tenham por intervenientes ou destinatárias entidades residentes no território nacional, exceptuadas as zonas francas, ou estabelecimentos estáveis de entidades não residentes que naquele se situem.
 
 12 - Às empresas concessionárias das zonas francas, aos respectivos sócios ou titulares e aos actos e operações por elas praticados conexos com o seu objecto, aplica-se o regime fiscal previsto nos n.os 2, 4 e 5, beneficiando ainda, as primeiras, de isenção de IRC até 31 de Dezembro de 2017.
+
+> Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 37/94 - Diário da República n.º 32/1994, Série I-A de 1994-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1994-521446), em vigor a partir de 1994-02-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 84/93 - Diário da República n.º 65/1993, Série I-A de 1993-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1993-634689), em vigor a partir de 1993-01-01
 
