@@ -528,7 +528,11 @@ Comunicação Social ... 4
 
 Escola Superior de Saúde de Setúbal: ... Vagas
 
-Fisioterapia ... 10
+Fisioterapia - 10;
+
+Fisioterapia (no âmbito do protocolo firmado, em 7 de Setembro de 2004, entre a Secretaria Regional dos Assuntos Sociais da Região Autónoma da Madeira e o Instituto Politécnico de Setúbal) - 40.
+
+> Alterado pelo/a [Portaria n.º 1373/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1373-2004-566008), publicado em 2004-10-28.
 
 Escola Superior de Tecnologia do Barreiro: ... Vagas
 
