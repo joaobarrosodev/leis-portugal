@@ -6,6 +6,10 @@ a) As aquisições intracomunitárias de bens efectuadas no território nacional
 
 b) As aquisições intracomunitárias de meios de transporte novos efectuadas no território nacional, a título oneroso, por um sujeito passivo, ainda que se encontre abrangido pelo disposto no n.º 1 do artigo 5.º, ou por um particular;
 
-c) As operações assimiladas a aquisições intracomunitárias de bens previstas no n.º 1 do artigo 4.º;
+c) As aquisições intracomunitárias de bens sujeitos a impostos especiais de consumo, exigíveis em conformidade com o disposto no Decreto-Lei n.º 52/93, de 26 de Fevereiro, efectuadas no território nacional, a título oneroso, por um sujeito passivo que se encontre abrangido pelo disposto no n.º 1 do artigo 5.º;
 
-d) As transmissões de meios de transporte novos efectuadas a título oneroso, por qualquer pessoa, expedidos ou transportados pelo vendedor, pelo adquirente ou por conta destes, a partir do território nacional, com destino a um adquirente estabelecido ou domiciliado noutro Estado membro.
+d) As operações assimiladas a aquisições intracomunitárias de bens previstas no n.º 1 do artigo 4.º;
+
+e) As transmissões de meios de transporte novos efectuadas a título oneroso, por qualquer pessoa, expedidos ou transportados pelo vendedor, pelo adquirente ou por conta destes, a partir do território nacional, com destino a um adquirente estabelecido ou domiciliado noutro Estado membro.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19

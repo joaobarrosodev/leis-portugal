@@ -7,3 +7,7 @@
 3 - Os sujeitos passivos referidos nas alíneas b) e c) do n.º 1 do artigo 2.º e os particulares que efectuem aquisições intracomunitárias de meios de transporte novos deverão entregar na tesouraria da Fazenda Pública competente o correspondente imposto antes de procederem ao respectivo registo, licença ou matrícula.
 
 4 - Não obstante o disposto no número anterior, os particulares deverão pagar o imposto devido pelas aquisições intracomunitárias de veículos automóveis sujeitos a imposto automóvel junto das entidades competentes para a cobrança deste imposto.
+
+5 - Os sujeitos passivos abrangidos pelo disposto no n.º 1 do artigo 5.º que efectuem aquisições intracomunitárias de bens sujeitos a impostos especiais de consumo deverão pagar o imposto devido junto das entidades competentes para a cobrança daqueles impostos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19
