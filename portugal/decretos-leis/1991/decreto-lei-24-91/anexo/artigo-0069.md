@@ -22,6 +22,8 @@ c) A verificação dos factos previstos nos n.os 2 e 3 do artigo 79.º e 8 do ar
 
 8 - As sanções só poderão ser aplicadas mediante processo escrito e com audição prévia da associada.
 
-9 - O produto da aplicação das sanções de natureza pecuniária reverte a favor do Fundo de Garantia do Crédito Agrícola Mútuo.
+9 - O produto da aplicação das sanções de natureza pecuniária reverte integralmente a favor do Fundo de Garantia do Crédito Agrícola Mútuo independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17
