@@ -8,9 +8,11 @@ Manda o Governo da República Portuguesa, pelo Ministro da Habitação e Obras P
 
 1 - As taxas de portagem a cobrar pela concessionária Brisa - Auto-Estradas de Portugal, S. A. R. L., no lanço Fogueteiro-Palmela, da Auto-Estrada do Sul, são as seguintes, de acordo com as classes dos veículos:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1978/07/15301/00010001.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1978/10/24200/22242224.pdf)
 
-2 - No caso de a exploração se efectuar com cobrança automática das portagens dos veículos automóveis ligeiros de passageiros, aos veículos das classes A e B serão aplicadas as taxas correspondentes à classe C.
+2 - No caso de a exploração se efectuar com cobrança automática das portagens dos veículos automóveis de passageiros, aos veículos da classe B serão aplicadas as taxas correspondentes à classe C.
+
+> Alterado pelo/a [Portaria n.º 631/78](https://diariodarepublica.pt/dr/detalhe/portaria/631-1978-328043), publicado em 1978-10-20.
 
 3 - As taxas de portagem são estabelecidas a título provisório e poderão ser revistas, face aos estudos económicos a realizar posteriormente e ao consignado no texto definitivo do contrato de concessão ainda em revisão.
 
