@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-11-28 | Decreto n.º 44064 |
+| 1968-07-29 | leis-portugal (ato por identificar) |
