@@ -54,7 +54,7 @@
 
 [Artigo 20.º — Montante das coimas](artigo-0020.md)
 
-[Artigo 21.º — Destino do montante das coimas](artigo-0021.md)
+[Artigo 21.º — Destino da receita das coimas](artigo-0021.md)
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
@@ -91,3 +91,5 @@
 [Artigo 35.º — Revogação de legislação anterior](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)

@@ -11,5 +11,3 @@ Nestes termos:
 Ouvidos os órgãos de governo próprio das regiões autónomas:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-> Nota: [Artigo 47.º, Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982) São eliminadas todas as referências a «culturas de espécies marinhas» constantes do Decreto-Lei n.º 278/87, de 7 de julho
