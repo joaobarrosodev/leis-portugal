@@ -32,6 +32,10 @@ i) Um representante da Guarda Nacional Republicana e um representante da Políci
 
 j) Um representante das associações de pais.
 
+l) Um representante da Santa Casa da Misericórdia de Ponte de Lima.
+
+> Aditado pelo/a [Portaria n.º 730/97](https://diariodarepublica.pt/dr/detalhe/portaria/730-1997-193408), publicado em 1997-08-25.
+
 3.º A Comissão de Protecção poderá deliberar que dela façam parte outros membros, nas situações previstas no artigo 14.º do [Decreto-Lei n.º 189/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1991-639490), de 17 de Maio.
 
 4.º Nos 30 dias seguintes à publicação da presente portaria, as entidades que integram a Comissão de Protecção indicarão o seu representante e respectivo substituto ao competente procurador da República no círculo judicial de Viana do Castelo, ao presidente da Câmara Municipal de Ponte de Lima e ao presidente do Instituto de Reinserção Social.
