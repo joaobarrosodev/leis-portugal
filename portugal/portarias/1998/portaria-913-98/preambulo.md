@@ -52,6 +52,14 @@ Número máximo de alunos
 
 2 - O número de novos alunos a admitir anualmente não pode exceder 20.
 
+5.º-A
+
+Duração
+
+O curso de especialização tem a duração de dois semestres lectivos.
+
+> Aditado pelo/a [Portaria n.º 328/2003](https://diariodarepublica.pt/dr/detalhe/portaria/328-2003-239778), publicado em 2003-04-22.
+
 6.º
 
 Plano de estudos
