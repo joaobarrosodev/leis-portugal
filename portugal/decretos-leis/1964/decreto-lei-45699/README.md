@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-04-30 | Decreto-Lei n.º 45699 |
+| 1975-06-19 | leis-portugal (ato por identificar) |
