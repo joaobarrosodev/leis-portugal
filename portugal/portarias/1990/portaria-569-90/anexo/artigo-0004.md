@@ -1,4 +1,4 @@
-###### Artigo 4.º — Artes de pesca autorizadas
+###### Artigo 4 — Artes de pesca autorizadas
 
 1 - A pesca comercial na zona só pode ser exercida por meio de artes que estejam autorizadas e sejam licenciadas nos termos dos artigos 74.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho.
 
@@ -24,13 +24,15 @@ Saval (para a captura de sável);
 
 f) Amostra, corrico ou corripo;
 
-g) Cana de pesca e linha de mão;
+g) Cana de pesca e linha de mão, toneira e piteira;
 
 h) Arrasto de vara (para a captura de camarão);
 
 i) Rede de emalhar de um pano, fundeada ou de deriva.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 892/2000 - Diário da República n.º 224/2000, Série I-B de 2000-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/892-2000-561250), em vigor a partir de 2000-10-02.
 
 > Alterado pelo/a [Portaria n.º 900/95 - Diário da República n.º 163/1995, Série I-B de 1995-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/900-1995-462385), em vigor a partir de 1995-07-22.
 

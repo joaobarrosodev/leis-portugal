@@ -44,6 +44,18 @@ Número máximo de anzóis - 3;
 
 Abertura mínima dos anzóis - 8 mm.
 
+4-A - Toneira:
+
+Descrição: é constituída por um lastro com forma fusiforme, tendo na extremidade inferior uma coroa de anzóis sem barbela e, na extremidade superior, está ligada a uma linha, destinando-se à captura de chocos e lulas.
+
+Número máximo de toneiras por pescador - 2.
+
+4-B - Piteira:
+
+Descrição: é constituída por uma pequena haste de madeira, geralmente com espessura de 1 cm e comprimento de 25 cm, tendo na extremidade inferior até um máximo de nove anzóis, com barbela, e na extremidade superior está ligada a uma linha, destinando-se à captura de polvo.
+
+Número máximo de piteiras por pescador - 2
+
 5 - Covos
 
 Descrição: arte fixa do tipo armadilha, desmontável e normalmente de forma cilíndrica, constituída por rede entralhada em arcos ou aros metálicos e possuindo duas aberturas, uma em cada base.
@@ -125,6 +137,8 @@ Número máximo de redes por caçada - 15;
 Número de caçadas por embarcação - 1.
 
 (nota a) Esta rede, com as mesmas características, pode ser utilizada na modalidade de deriva, nos termos do artigo 19.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 892/2000 - Diário da República n.º 224/2000, Série I-B de 2000-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/892-2000-561250), em vigor a partir de 2000-10-02.
 
 > Alterado pelo/a [Portaria n.º 900/95 - Diário da República n.º 163/1995, Série I-B de 1995-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/900-1995-462385), em vigor a partir de 1995-07-22.
 

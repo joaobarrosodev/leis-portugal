@@ -22,7 +22,7 @@
 
 #### Secção I — Exercício da pesca
 
-[Artigo 4.º — Artes de pesca autorizadas](anexo/artigo-0004.md)
+[Artigo 4 — Artes de pesca autorizadas](anexo/artigo-0004.md)
 
 #### Secção II — Exercício da pesca
 
