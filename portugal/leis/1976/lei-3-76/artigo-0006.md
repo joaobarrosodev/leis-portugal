@@ -24,4 +24,6 @@ h) Assentos.
 
 4. Haverá, igualmente, numeração própria para os diplomas de cada uma das regiões autónomas, identificada pelas letras A (Açores) e M (Madeira) a seguir à indicação do ano e distinguindo os decretos regionais e os decretos regulamentares regionais.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 3/83 - Diário da República n.º 8/1983, Série I de 1983-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1983-540470), em vigor a partir de 1983-01-16
+
 > Alterado pelo/a ARTIGO ÚNICO do/a [Lei n.º 8/77 - Diário da República n.º 26/1977, Série I de 1977-02-01](https://diariodarepublica.pt/dr/detalhe/lei/8-1977-138535), em vigor a partir de 1977-02-06

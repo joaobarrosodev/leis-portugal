@@ -27,3 +27,5 @@
 13. Os diplomas emanados dos Órgãos de Soberania da República que hajam de ter aplicação no território de Macau conterão a menção de que devem ser publicados no Boletim Oficial e aí serão obrigatoriamente inseridos, mantendo, porém, a data da publicação do Diário da República.
 
 14. Entende-se por Ministros competentes, para o efeito do presente artigo, os Vice-Primeiros-Ministros e os Ministros sem pasta, se os houver, bem como os Ministros cujos departamentos tenham interferência na execução do diploma.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 3/83 - Diário da República n.º 8/1983, Série I de 1983-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1983-540470), em vigor a partir de 1983-01-16

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-09-10 | Lei n.º 3/76 |
 | 1977-02-06 | Lei n.º 8/77 |
+| 1983-01-16 | Decreto-Lei n.º 3/83 |
