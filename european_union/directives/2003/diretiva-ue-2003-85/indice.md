@@ -2,19 +2,27 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO I — OBJECTO, AMBITO DE APLICAÇÃO E DEFINIÇÕES
+## CAPÍTULO I
+
+### OBJECTO, AMBITO DE APLICAÇÃO E DEFINIÇÕES
 
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-### CAPÍTULO II — LUTA CONTRA OS FOCOS DE FEBRE AFTOSA
+## CAPÍTULO II
 
-#### SECÇÃO 1 — NOTIFICAÇÃO DA FEBRE AFTOSA
+### LUTA CONTRA OS FOCOS DE FEBRE AFTOSA
+
+## SECÇÃO 1
+
+### NOTIFICAÇÃO DA FEBRE AFTOSA
 
 [Artigo 3.º — Notificação da febre aftosa](artigo-0003.md)
 
-#### SECÇÃO 2 — MEDIDAS EM CASO DE SUSPEITA DE UM FOCO DE FEBRE AFTOSA
+## SECÇÃO 2
+
+### MEDIDAS EM CASO DE SUSPEITA DE UM FOCO DE FEBRE AFTOSA
 
 [Artigo 4.º — Medidas em caso de suspeita de um foco de febre aftosa](artigo-0004.md)
 
@@ -28,27 +36,33 @@
 
 [Artigo 9.º — Manutenção das medidas](artigo-0009.md)
 
-#### SECÇÃO 3 — MEDIDAS EM CASO DE CONFIRMAÇÃO
+## SECÇÃO 3
+
+### MEDIDAS EM CASO DE CONFIRMAÇÃO
 
 [Artigo 10.º — Medidas em caso de confirmação de um foco de febre aftosa](artigo-0010.md)
 
 [Artigo 11.º — Limpeza e desinfecção](artigo-0011.md)
 
-[Artigo 12.º](artigo-0012.md)
+[Artigo 12.º — Rastreio e tratamento dos produtos e substâncias derivados de animais presentes num foco de febre aftosa, ou que tenham estado em contacto com esses animais](artigo-0012.md)
 
 [Artigo 13.º — Inquérito epidemiológico](artigo-0013.md)
 
 [Artigo 14.º — Medidas adicionais em caso de confirmação de focos de febre aftosa](artigo-0014.md)
 
-#### SECÇÃO 4 — MEDIDAS A APLICAR EM CASOS ESPECIAIS
+## SECÇÃO 4
 
-[Artigo 15.º](artigo-0015.md)
+### MEDIDAS A APLICAR EM CASOS ESPECIAIS
+
+[Artigo 15.º — Medidas a aplicar caso surja um foco de febre aftosa nas imediações ou dentro de determinados locais específicos onde sejam mantidos de forma temporária ou permanente animais de espécies sensíveis](artigo-0015.md)
 
 [Artigo 16.º — Medidas a aplicar nos matadouros, postos de inspecção fronteiriços e meios de transporte](artigo-0016.md)
 
 [Artigo 17.º — Análise das medidas](artigo-0017.md)
 
-#### SECÇÃO 5 — EXPLORAÇÕES COM VÁRIAS UNIDADES DE PRODUÇÃO EPIDEMIOLÓGICAS E EXPLORAÇÕES DE CONTACTO
+## SECÇÃO 5
+
+### EXPLORAÇÕES COM VÁRIAS UNIDADES DE PRODUÇÃO EPIDEMIOLÓGICAS E EXPLORAÇÕES DE CONTACTO
 
 [Artigo 18.º — Explorações com várias unidades de produção epidemiológicas](artigo-0018.md)
 
@@ -56,7 +70,9 @@
 
 [Artigo 20.º — Medidas de coordenação](artigo-0020.md)
 
-#### SECÇÃO 6 — ZONAS DE PROTECÇÃO E DE VIGILÂNCIA
+## SECÇÃO 6
+
+### ZONAS DE PROTECÇÃO E DE VIGILÂNCIA
 
 [Artigo 21.º — Estabelecimento de zonas de protecção e de vigilância](artigo-0021.md)
 
@@ -94,7 +110,7 @@
 
 [Artigo 38.º — Deslocações de animais de espécies sensíveis dentro da zona de vigilância](artigo-0038.md)
 
-[Artigo 39.º](artigo-0039.md)
+[Artigo 39.º — Medidas aplicáveis à carne fresca de animais de espécies sensíveis originários da zona de vigilância e aos produtos cárneos fabricados a partir dessa carne](artigo-0039.md)
 
 [Artigo 40.º — Medidas aplicáveis ao leite e aos produtos lácteos provenientes de animais de espécies sensíveis, produzidos na zona de vigilância](artigo-0040.md)
 
@@ -106,7 +122,9 @@
 
 [Artigo 44.º — Levantamento das medidas na zona de vigilância](artigo-0044.md)
 
-#### SECÇÃO 7 — REGIONALIZAÇÃO, CONTROLO DAS DESLOCAÇÕES E IDENTIFICAÇÃO
+## SECÇÃO 7
+
+### REGIONALIZAÇÃO, CONTROLO DAS DESLOCAÇÕES E IDENTIFICAÇÃO
 
 [Artigo 45.º — Regionalização](artigo-0045.md)
 
@@ -116,7 +134,9 @@
 
 [Artigo 48.º — Controlo das deslocações em caso de foco de febre aftosa](artigo-0048.md)
 
-#### SECÇÃO 8 — VACINAÇÃO
+## SECÇÃO 8
+
+### VACINAÇÃO
 
 [Artigo 49.º — Utilização, fabrico, venda e controlos das vacinas contra a febre aftosa](artigo-0049.md)
 
@@ -128,17 +148,19 @@
 
 [Artigo 53.º — Vacinação de supressão](artigo-0053.md)
 
-[Artigo 54.º](artigo-0054.md)
+[Artigo 54.º — Medidas aplicáveis na zona de vacinação durante o períodoque vai do início da vacinação de emergência até 30 dias, pelo menos, após a sua conclusão (Fase 1)](artigo-0054.md)
 
-[Artigo 55.º](artigo-0055.md)
+[Artigo 55.º — Medidas aplicáveis à zona de vacinação durante o período que vai do início da vacinação de emergência até à conclusão do levantamento e da classificação das explorações (Fase 2)](artigo-0055.md)
 
 [Artigo 56.º — Levantamento clínico e serológico na zona de vacinação (Fase 2-A)](artigo-0056.md)
 
 [Artigo 57.º — Classificação dos efectivos na zona de vacinação (Fase 2-B)](artigo-0057.md)
 
-[Artigo 58.º](artigo-0058.md)
+[Artigo 58.º — Medidas aplicáveis na zona de vacinação após a conclusão do levantamento e da classificação das explorações até ao restabelecimento do estatuto de indemne de febre aftosa e de infecção pela febre aftosa (Fase 3)](artigo-0058.md)
 
-#### SECÇÃO 9 — RESTABELECIMENTO DO ESTATUTO DE INDEMNE DE FEBRE AFTOSA E DE INFECÇÃO PELA FEBRE AFTOSA
+## SECÇÃO 9
+
+### RESTABELECIMENTO DO ESTATUTO DE INDEMNE DE FEBRE AFTOSA E DE INFECÇÃO PELA FEBRE AFTOSA
 
 [Artigo 59.º — Restabelecimento do estatuto de indemne de febre aftosa e de infecção pela febre aftosa](artigo-0059.md)
 
@@ -152,9 +174,13 @@
 
 [Artigo 64.º — Deslocações de animais vacinados de espécies sensíveis após o restabelecimento do estatuto de indemne de febre aftosa e de infecção pela febre aftosa](artigo-0064.md)
 
-### CAPÍTULO III — MEDIDAS PREVENTIVAS
+## CAPÍTULO III
 
-#### SECÇÃO 10 — LABORATÓRIOS E ESTABELECIMENTOS QUE MANIPULAM O VÍRUS DA FEBRE AFTOSA
+### MEDIDAS PREVENTIVAS
+
+## SECÇÃO 10
+
+### LABORATÓRIOS E ESTABELECIMENTOS QUE MANIPULAM O VÍRUS DA FEBRE AFTOSA
 
 [Artigo 65.º — Laboratórios e estabelecimentos que manipulam o vírus vivo da febre aftosa](artigo-0065.md)
 
@@ -166,31 +192,39 @@
 
 [Artigo 69.º — Laboratório comunitário de referência](artigo-0069.md)
 
-[Artigo 70.º](artigo-0070.md)
+[Artigo 70.º — Normas de segurança, directrizes em matéria de vigilância e código de conduta dos laboratórios e estabelecimentos acreditados que manipulam o vírus vivo da febre aftosa](artigo-0070.md)
 
-#### SECÇÃO 11 — DIAGNÓSTICO DA FEBRE AFTOSA
+## SECÇÃO 11
+
+### DIAGNÓSTICO DA FEBRE AFTOSA
 
 [Artigo 71.º — Normas e testes para o diagnóstico da febre aftosa e para o diagnóstico diferencial de outras doenças vesiculosas](artigo-0071.md)
 
-#### SECÇÃO 12 — PLANOS DE EMERGÊNCIA E EXERCÍCIOS DE ALERTA EM TEMPO REAL
+## SECÇÃO 12
+
+### PLANOS DE EMERGÊNCIA E EXERCÍCIOS DE ALERTA EM TEMPO REAL
 
 [Artigo 72.º — Planos de emergência](artigo-0072.md)
 
 [Artigo 73.º — Exercícios de alerta em tempo real](artigo-0073.md)
 
-#### SECÇÃO 13 — CENTROS DE LUTA E GRUPOS DE PERITOS
+## SECÇÃO 13
 
-[Artigo 74.º — Centros nacionais/centrais de luta contra a doença - funções e obrigações](artigo-0074.md)
+### CENTROS DE LUTA E GRUPOS DE PERITOS
 
-[Artigo 75.º — Centros nacionais/centrais de luta contra a doença - requisitos técnicos](artigo-0075.md)
+[Artigo 74.º — Centros nacionais/centrais de luta contra a doença — funções e obrigações](artigo-0074.md)
 
-[Artigo 76.º — Centros locais de luta contra a doença - criação, funções e obrigações](artigo-0076.md)
+[Artigo 75.º — Centros nacionais/centrais de luta contra a doença — requisitos técnicos](artigo-0075.md)
 
-[Artigo 77.º — Centros locais de luta contra a doença - requisitos técnicos](artigo-0077.md)
+[Artigo 76.º — Centros locais de luta contra a doença — criação, funções e obrigações](artigo-0076.md)
+
+[Artigo 77.º — Centros locais de luta contra a doença — requisitos técnicos](artigo-0077.md)
 
 [Artigo 78.º — Grupo de peritos](artigo-0078.md)
 
-#### SECÇÃO 14 — BANCOS DE ANTIGÉNIOS E VACINAS
+## SECÇÃO 14
+
+### BANCOS DE ANTIGÉNIOS E VACINAS
 
 [Artigo 79.º — Bancos nacionais de antigénios e vacinas](artigo-0079.md)
 
@@ -204,11 +238,15 @@
 
 [Artigo 84.º — Testes das vacinas da febre aftosa](artigo-0084.md)
 
-#### SECÇÃO 15 — FEBRE AFTOSA NOUTRAS ESPÉCIES
+## SECÇÃO 15
+
+### FEBRE AFTOSA NOUTRAS ESPÉCIES
 
 [Artigo 85.º — Medidas adicionais de prevenção e de luta contra a febre aftosa](artigo-0085.md)
 
-### CAPÍTULO IV — MEDIDAS DE EXECUÇÃO
+## CAPÍTULO IV
+
+### MEDIDAS DE EXECUÇÃO
 
 [Artigo 86.º — Sanções](artigo-0086.md)
 
@@ -218,7 +256,9 @@
 
 [Artigo 89.º — Procedimento do comité](artigo-0089.md)
 
-### CAPÍTULO V — DISPOSIÇÕES TRANSITORIAS E FINAIS
+## CAPÍTULO V
+
+### DISPOSIÇÕES TRANSITORIAS E FINAIS
 
 [Artigo 90.º — Alteração da Directiva 92/46/CEE](artigo-0090.md)
 
@@ -232,66 +272,214 @@
 
 [Artigo 95.º — Destinatários](artigo-0095.md)
 
-[ANEXO I — DEFINIÇÃO DE FOCO](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — NOTIFICAÇÃO DA DOENÇA E OUTROS DADOS EPIDEMIOLÓGICOS QUE DEVEM SER FORNECIDOS PELO ESTADO-MEMBRO EM CASO DE CONFIRMAÇÃO DA FEBRE AFTOSA](anexo-ii/anexo.md)
+[DEFINIÇÃO DE FOCO](anexo-i/definicao-de-foco.md)
 
-[ANEXO III — LEVANTAMENTO](anexo-iii/anexo.md)
+## ANEXO II
 
-[ANEXO IV — PRINCÍPIOS E PROCEDIMENTOS DE LIMPEZA E DESINFECÇÃO](anexo-iv/anexo.md)
+[NOTIFICAÇÃO DA DOENÇA E OUTROS DADOS EPIDEMIOLÓGICOS QUE DEVEM SER FORNECIDOS PELO ESTADO-MEMBRO EM CASO DE CONFIRMAÇÃO DA FEBRE AFTOSA](anexo-ii/notificacao-da-doenca-e-outros-dados-epidemiologicos-que-dev.md)
 
-[ANEXO V — REPOVOAMENTO DAS EXPLORAÇÕES](anexo-v/anexo.md)
+## ANEXO III
 
-[ANEXO VI — RESTRIÇÕES DAS DESLOCAÇÕES DE EQUÍDEOS](anexo-vi/anexo.md)
+### LEVANTAMENTO
 
-## ANEXO VII — TRATAMENTO DOS PRODUTOS PARA ASSEGURAR A DESTRUIÇÃO DO VÍRUS DA FEBRE AFTOSA
+[1. Exame clínico](anexo-iii/1-exame-clinico.md)
 
-[PARTE A — Produtos de origem animal](anexo-vii/parte-a.md)
+### 2. Procedimentos de amostragem
 
-[PARTE B — Produtos que não sejam de origem animal](anexo-vii/parte-b.md)
+[2.1. Disposições gerais](anexo-iii/2-1-disposicoes-gerais.md)
 
-[ANEXO VIII — PARTE A](anexo-viii/anexo.md)
+[2.2. Amostragem nas explorações](anexo-iii/2-2-amostragem-nas-exploracoes.md)
 
-[PARTE B — Medidas adicionais aplicáveis à produção de carne fresca de animais de espécies sensíveis originários da zona de vigilância](anexo-viii/parte-b.md)
+[2.3. Amostragem nas zonas de protecção](anexo-iii/2-3-amostragem-nas-zonas-de-proteccao.md)
 
-## ANEXO IX — TRATAMENTO DO LEITE PARA ASSEGURAR A DESTRUIÇÃO DO VÍRUS DA FEBRE AFTOSA
+[2.4. Amostragem nas zonas de vigilância](anexo-iii/2-4-amostragem-nas-zonas-de-vigilancia.md)
 
-[PARTE A — Leite e produtos lácteos destinados ao consumo humano](anexo-ix/parte-a.md)
+[2.5. Amostragem para fins de monitorização](anexo-iii/2-5-amostragem-para-fins-de-monitorizacao.md)
 
-[PARTE B — Leite e produtos lácteos não destinados ao consumo humano e leite e produtos lácteos destinados ao consumo animal](anexo-ix/parte-b.md)
+## ANEXO IV
 
-[ANEXO X — CRITÉRIOS PARA A DECISÃO DE RECORRER À VACINAÇÃO DE PROTECÇÃO E ORIENTAÇÕES PARA OS PROGRAMAS DE VACINAÇÃO DE EMERGÊNCIA](anexo-x/anexo.md)
+### PRINCÍPIOS E PROCEDIMENTOS DE LIMPEZA E DESINFECÇÃO
 
-[ANEXO XI — PARTE A](anexo-xi/anexo.md)
+[1. Princípios de carácter geral e procedimentos](anexo-iv/1-principios-de-caracter-geral-e-procedimentos.md)
 
-## PARTE B — Laboratórios autorizados a manipular o vírus vivo da febre aftosa para a produção de vacinas
+### 2. Disposições especiais relativas à limpeza e desinfecção das explorações infectadas
 
->POSIÇÃO NUMA TABELA>
+[2.1. Limpeza e desinfecção preliminares](anexo-iv/2-1-limpeza-e-desinfeccao-preliminares.md)
 
-[ANEXO XII — NORMAS DE BIOSSEGURANÇA APLICÁVEIS AOS LABORATÓRIOS E ESTABELECIMENTOS QUE MANIPULAM O VÍRUS DA FEBRE AFTOSA](anexo-xii/anexo.md)
+[2.2. Limpeza e desinfecção finais](anexo-iv/2-2-limpeza-e-desinfeccao-finais.md)
 
-[ANEXO XIII — TESTES E NORMAS DE DIAGNÓSTICO DA FEBRE AFTOSA E DE DIAGNÓSTICO DIFERENCIAL DE OUTRAS DOENÇAS VIRAIS VESICULOSAS](anexo-xiii/anexo.md)
+[3. Desinfecção do material de cama, do estrume e do chorume contaminados](anexo-iv/3-desinfeccao-do-material-de-cama-do-estrume-e-do-chorume-co.md)
 
-[PARTE A — Testes de diagnóstico](anexo-xiii/parte-a.md)
+[4. Casos especiais](anexo-iv/4-casos-especiais.md)
 
-[PARTE B — Normas](anexo-xiii/parte-b.md)
+## ANEXO V
 
-[ANEXO XIV — BANCO COMUNITÁRIO DE ANTIGÉNIOS E VACINAS](anexo-xiv/anexo.md)
+### REPOVOAMENTO DAS EXPLORAÇÕES
 
-[ANEXO XV — FUNÇÕES E OBRIGAÇÕES DOS LABORATÓRIOS NACIONAIS](anexo-xv/anexo.md)
+[1. Princípios gerais](anexo-v/1-principios-gerais.md)
 
-[ANEXO XVI — FUNÇÕES E OBRIGAÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA PARA A FEBRE AFTOSA](anexo-xvi/anexo.md)
+### 2. Alargamento das medidas e derrogações
 
-[ANEXO XVII — CRITÉRIOS E REQUISITOS APLICÁVEIS AOS PLANOS DE EMERGÊNCIA](anexo-xvii/anexo.md)
+[2.1. A autoridade competente pode requerer:](anexo-v/2-1-a-autoridade-competente-pode-requerer.md)
 
-[ANEXO XVIII — PARTE A](anexo-xviii/anexo.md)
+[3. Repovoamento em ligação com a vacinação de emergência](anexo-v/3-repovoamento-em-ligacao-com-a-vacinacao-de-emergencia.md)
 
-[PARTE B — Planos de erradicação da febre aftosa em animais selvagens](anexo-xviii/parte-b.md)
+## ANEXO VI
 
-## ANEXO XIX — PRAZOS DE TRANSPOSIÇÃO PARA A LEGISLAÇÃO NACIONAL
+### RESTRIÇÕES DAS DESLOCAÇÕES DE EQUÍDEOS
 
->POSIÇÃO NUMA TABELA>
+[1. Medidas mínimas](anexo-vi/1-medidas-minimas.md)
 
-## ANEXO XX — QUADRO DE CORRESPONDENCIA
+### 2. Medidas adicionais recomendadas
 
->POSIÇÃO NUMA TABELA>
+[2.1. Medidas aplicáveis durante o período de imobilização:](anexo-vi/2-1-medidas-aplicaveis-durante-o-periodo-de-imobilizacao.md)
+
+[2.2. Controlos dos equídeos relativamente às zonas de protecção e de vigilância](anexo-vi/2-2-controlos-dos-equideos-relativamente-as-zonas-de-protecc.md)
+
+## ANEXO VII
+
+### TRATAMENTO DOS PRODUTOS PARA ASSEGURAR A DESTRUIÇÃO DO VÍRUS DA FEBRE AFTOSA
+
+### PARTE A
+
+[Produtos de origem animal](anexo-vii/produtos-de-origem-animal.md)
+
+### PARTE B
+
+[Produtos que não sejam de origem animal](anexo-vii/produtos-que-nao-sejam-de-origem-animal.md)
+
+## ANEXO VIII
+
+### PARTE A
+
+### Tratamento da carne fresca
+
+[1. Carne fresca desossada:](anexo-viii/1-carne-fresca-desossada.md)
+
+[2. Miudezas aparadas:](anexo-viii/2-miudezas-aparadas.md)
+
+[3. Maturação:](anexo-viii/3-maturacao.md)
+
+### PARTE B
+
+[Medidas adicionais aplicáveis à produção de carne fresca de animais de espécies sensíveis originários da zona de vigilância](anexo-viii/medidas-adicionais-aplicaveis-a-producao-de-carne-fresca-de.md)
+
+## ANEXO IX
+
+### TRATAMENTO DO LEITE PARA ASSEGURAR A DESTRUIÇÃO DO VÍRUS DA FEBRE AFTOSA
+
+### PARTE A
+
+[Leite e produtos lácteos destinados ao consumo humano](anexo-ix/leite-e-produtos-lacteos-destinados-ao-consumo-humano.md)
+
+### PARTE B
+
+[Leite e produtos lácteos não destinados ao consumo humano e leite e produtos lácteos destinados ao consumo animal](anexo-ix/leite-e-produtos-lacteos-nao-destinados-ao-consumo-humano-e.md)
+
+## ANEXO X
+
+### CRITÉRIOS PARA A DECISÃO DE RECORRER À VACINAÇÃO DE PROTECÇÃO E ORIENTAÇÕES PARA OS PROGRAMAS DE VACINAÇÃO DE EMERGÊNCIA
+
+[1. Critérios para a decisão de recorrer à vacinação de protecção (^46^)](anexo-x/1-criterios-para-a-decisao-de-recorrer-a-vacinacao-de-protec.md)
+
+[2. Critérios adicionais para a decisão de introduzir a vacinação de emergência](anexo-x/2-criterios-adicionais-para-a-decisao-de-introduzir-a-vacina.md)
+
+[3. Definição de zona com elevada densidade pecuária](anexo-x/3-definicao-de-zona-com-elevada-densidade-pecuaria.md)
+
+## ANEXO XI
+
+### PARTE A
+
+[Laboratórios nacionais autorizados a manipular o vírus vivo da febre aftosa](anexo-xi/laboratorios-nacionais-autorizados-a-manipular-o-virus-vivo.md)
+
+### PARTE B
+
+[Laboratórios autorizados a manipular o vírus vivo da febre aftosa para a produção de vacinas](anexo-xi/laboratorios-autorizados-a-manipular-o-virus-vivo-da-febre-a.md)
+
+## ANEXO XII
+
+[NORMAS DE BIOSSEGURANÇA APLICÁVEIS AOS LABORATÓRIOS E ESTABELECIMENTOS QUE MANIPULAM O VÍRUS DA FEBRE AFTOSA](anexo-xii/normas-de-biosseguranca-aplicaveis-aos-laboratorios-e-estabe.md)
+
+## ANEXO XIII
+
+[TESTES E NORMAS DE DIAGNÓSTICO DA FEBRE AFTOSA E DE DIAGNÓSTICO DIFERENCIAL DE OUTRAS DOENÇAS VIRAIS VESICULOSAS](anexo-xiii/testes-e-normas-de-diagnostico-da-febre-aftosa-e-de-diagnost.md)
+
+### PARTE A
+
+### Testes de diagnóstico
+
+[1. Procedimentos recomendados](anexo-xiii/1-procedimentos-recomendados.md)
+
+[2. Procedimentos alternativos](anexo-xiii/2-procedimentos-alternativos.md)
+
+[3. Normas e controlo da qualidade](anexo-xiii/3-normas-e-controlo-da-qualidade.md)
+
+[4. Procedimentos de adopção e revisão dos testes e normas de diagnóstico das doenças virais vesiculosas](anexo-xiii/4-procedimentos-de-adopcao-e-revisao-dos-testes-e-normas-de.md)
+
+[5. Procedimento de observância](anexo-xiii/5-procedimento-de-observancia.md)
+
+[6. Selecção e transporte de amostras](anexo-xiii/6-seleccao-e-transporte-de-amostras.md)
+
+### PARTE B
+
+[Normas](anexo-xiii/normas.md)
+
+### 1. Febre aftosa
+
+[1.1. Pesquisa do antigénio](anexo-xiii/1-1-pesquisa-do-antigenio.md)
+
+[1.2. Isolamento do vírus](anexo-xiii/1-2-isolamento-do-virus.md)
+
+[1.3. Métodos de detecção do ácido nucleico](anexo-xiii/1-3-metodos-de-deteccao-do-acido-nucleico.md)
+
+[1.4. Pesquisa de anticorpos (proteínas estruturais)](anexo-xiii/1-4-pesquisa-de-anticorpos-proteinas-estruturais.md)
+
+[1.5. Pesquisa de anticorpos (proteínas não estruturais)](anexo-xiii/1-5-pesquisa-de-anticorpos-proteinas-nao-estruturais.md)
+
+[2. Doença vesiculosa do porco](anexo-xiii/2-doenca-vesiculosa-do-porco.md)
+
+[3. Outras doenças vesiculosas](anexo-xiii/3-outras-doencas-vesiculosas.md)
+
+## ANEXO XIV
+
+[BANCO COMUNITÁRIO DE ANTIGÉNIOS E VACINAS](anexo-xiv/banco-comunitario-de-antigenios-e-vacinas.md)
+
+## ANEXO XV
+
+[FUNÇÕES E OBRIGAÇÕES DOS LABORATÓRIOS NACIONAIS](anexo-xv/funcoes-e-obrigacoes-dos-laboratorios-nacionais.md)
+
+## ANEXO XVI
+
+[FUNÇÕES E OBRIGAÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA PARA A FEBRE AFTOSA](anexo-xvi/funcoes-e-obrigacoes-do-laboratorio-comunitario-de-referenci.md)
+
+[1. Assegurar a ligação entre os laboratórios nacionais dos Estados-Membros e fornecer métodos optimizados de diagnóstico da febre aftosa nos efectivos pecuários e de diagnóstico diferencial de outras doenças virais vesiculosas, se necessário, a cada Estado-Membro, especificamente através do seguinte:](anexo-xvi/1-assegurar-a-ligacao-entre-os-laboratorios-nacionais-dos-es.md)
+
+[2. Apoiar os laboratórios nacionais, designadamente através do seguinte:](anexo-xvi/2-apoiar-os-laboratorios-nacionais-designadamente-atraves-do.md)
+
+[3. Fornecer informações e formação complementar, nomeadamente através de:](anexo-xvi/3-fornecer-informacoes-e-formacao-complementar-nomeadamente.md)
+
+## ANEXO XVII
+
+[CRITÉRIOS E REQUISITOS APLICÁVEIS AOS PLANOS DE EMERGÊNCIA](anexo-xvii/criterios-e-requisitos-aplicaveis-aos-planos-de-emergencia.md)
+
+## ANEXO XVIII
+
+### PARTE A
+
+[Medidas em caso de confirmação da presença de febre aftosa em animais selvagens](anexo-xviii/medidas-em-caso-de-confirmacao-da-presenca-de-febre-aftosa-e.md)
+
+### PARTE B
+
+[Planos de erradicação da febre aftosa em animais selvagens](anexo-xviii/planos-de-erradicacao-da-febre-aftosa-em-animais-selvagens.md)
+
+## ANEXO XIX
+
+[PRAZOS DE TRANSPOSIÇÃO PARA A LEGISLAÇÃO NACIONAL](anexo-xix/prazos-de-transposicao-para-a-legislacao-nacional.md)
+
+## ANEXO XX
+
+[QUADRO DE CORRESPONDENCIA](anexo-xx/quadro-de-correspondencia.md)
+
+[Notas](anexo-xx/notas.md)
