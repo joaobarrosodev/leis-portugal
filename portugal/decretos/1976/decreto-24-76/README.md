@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-01-15 | Decreto n.º 24/76 |
+| 1976-04-15 | leis-portugal (ato por identificar) |
