@@ -8,7 +8,9 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguin
 
 2.º A taxa base é a taxa anual nominal, convertível semestralmente, equivalente à taxa anual média efectiva das 12 últimas colocações de bilhetes do Tesouro, de qualquer prazo, ponderada pelos respectivos montantes, reportada ao último dia útil do mês anterior ao do início do trimestre a que respeitar o juro, arredondada para 1/16 de ponto percentual superior.
 
-3.º A taxa referida no n.º 1.º será abatida de 56,25 pontos base.
+3.º A taxa referida no n.º 1.º será abatida de 6%.
+
+> Alterado pelo/a [Portaria n.º 194-A/96](https://diariodarepublica.pt/dr/detalhe/portaria/194-a-1996-628025), publicado em 1996-05-31.
 
 4.º A presente portaria aplicar-se-á a partir de 1 de Janeiro de 1996.
 
