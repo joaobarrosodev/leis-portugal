@@ -1,4 +1,14 @@
-**Regulamento (CE) n° 1256/1999 do Conselho de 17 de Maio de 1999 que altera o Regulamento (CEE) n° 3950/92 do Conselho que institui uma imposição suplementar no sector do leite e dos produtos lácteos** *Jornal Oficial nº L 160 de 26/06/1999 p. 0073 - 0079*
+1999R1256 — PT — 27.06.1999 — 000.001
+
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31999R1256:PT:NOT) [REGULAMENTO (CE) N.o 1256/1999 DO CONSELHO de 17 de Maio de 1999 que altera o Regulamento (CEE) n.o 3950/92 do Conselho que institui uma imposição suplementar no sector do leite e dos produtos lácteos](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31999R1256:PT:NOT) (JO L 160, 26.6.1999, p.73)
+
+Rectificado por:
+
+[►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31999R1256R(01):PT:NOT) [Rectificação, JO L 002, 5.1.2000, p. 78 (1256/99)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31999R1256R(01):PT:NOT)
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31999R1256:PT:NOT)
 
 REGULAMENTO (CE) N.o 1256/1999 DO CONSELHO
 
@@ -10,17 +20,17 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 37.o,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu(2),
+Tendo em conta o parecer do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Ecnómico e Social(3),
+Tendo em conta o parecer do Comité Ecnómico e Social ([3](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité das Regiões(4),
+Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0004)),
 
-Tendo em conta o parecer do Tribunal de Contas(5),
+Tendo em conta o parecer do Tribunal de Contas ([5](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0005)),
 
-(1) Considerando que, nos termos do Regulamento (CEE) n.o 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos(6), o regime de imposição suplementar, instituído no sector a partir de 2 de Abril de 1984, foi prorrogado por mais sete períodos de 12 meses; que esse regime tinha por objectivo reduzir o desequilíbrio entre a oferta e a procura no mercado do leite e dos produtos lácteos e os consequentes excedentes estruturais; que o regime continua a ser necessário para reforçar o equilíbrio do mercado; que deve, por conseguinte, ser aplicável durante oito novos períodos consecutivos de 12 meses, com início em 1 de Abril de 2000;
+(1) Considerando que, nos termos do Regulamento (CEE) n.o 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos ([6](http://publications.europa.eu/resource/cellar/b6acb26d-35da-4923-8abd-725093e77b17.0010.02/DOC_1#E0006)), o regime de imposição suplementar, instituído no sector a partir de 2 de Abril de 1984, foi prorrogado por mais sete períodos de 12 meses; que esse regime tinha por objectivo reduzir o desequilíbrio entre a oferta e a procura no mercado do leite e dos produtos lácteos e os consequentes excedentes estruturais; que o regime continua a ser necessário para reforçar o equilíbrio do mercado; que deve, por conseguinte, ser aplicável durante oito novos períodos consecutivos de 12 meses, com início em 1 de Abril de 2000;
 
 (2) Considerando que o nível de apoio dos preços do sector do leite sofrerá uma redução gradual de 15 %, no total, ao longo de três campanhas de comercialização, a partir de 1 de Julho de 2005; que os efeitos desta medida sobre o consumo interno e as exportações de leite e produtos lácteos justifica um aumento bem equilibrado da quantidade de referência total de leite na Comunidade na sequência das respectivas reduções dos preços, por um lado, e tendo em vista certos problemas estruturais numa fase inicial, por outro;
 

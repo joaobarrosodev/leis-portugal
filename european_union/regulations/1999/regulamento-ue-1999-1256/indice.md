@@ -10,8 +10,6 @@
 
 [Artigo 4.º](artigo-0004.md)
 
-## ANEXO I — "Quantidades de referência totais aplicáveis de 1 de Abril de 1999 a 31 de Março de 2000
+[ANEXO I — Quantidades de referência totais aplicáveis de 1 de Abril de 1999 a 31 de Março de 2000](anexo-i/anexo.md)
 
->POSIÇÃO NUMA TABELA>"
-
-[ANEXO II — "ANEXO](anexo-ii/anexo.md)
+[ANEXO II](anexo-ii/anexo.md)

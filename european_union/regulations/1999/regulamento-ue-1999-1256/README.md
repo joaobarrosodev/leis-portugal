@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-26 | Regulamento (CE) n° 1256/1999 do Conselho de 17 de Maio de 1999 |
+| 1999-06-27 | leis-portugal (ato por identificar) |
