@@ -194,7 +194,7 @@
 
 [Artigo 70.º-A — Voto antecipado](artigo-0070-a.md)
 
-[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes.](artigo-0070-b.md)
+[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva.](artigo-0070-b.md)
 
 [Artigo 70.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-c.md)
 
