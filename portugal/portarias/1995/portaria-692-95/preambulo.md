@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Romeira e Azoia de Baixo, município de Santarém, com uma área de 542,0430 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Romeira e Azoia de Baixo, município de Santarém, com a área de 520,6396 ha.
+
+> Alterado pelo/a [Portaria n.º 630/97](https://diariodarepublica.pt/dr/detalhe/portaria/630-1997-204189), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 630/97](https://diariodarepublica.pt/dr/detalhe/portaria/630-1997-204189), publicado em 1997-08-08.
 
 2.º - 1 - Pelo presente diploma é concessionada, até 27 de Junho de 2003, à Associação de Caçadores de Azoia de Baixo (registo no Instituto Florestal n.º 3.720.90), com sede na Sociedade Cultural e Recreativa Alexandre Herculano, Azoia de Baixo, Santarém, a zona de caça associativa de Azoia de Baixo (processo n.º 655 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 13 de Junho de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/06/149b00/41994199.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41254126.pdf)
