@@ -8,77 +8,35 @@ Ao abrigo do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 45835](https
 
 Manda o Governo da República Portuguesa, pelos Secretários de Estado das Pescas e do Comércio, o seguinte:
 
-1.º Os tipos comerciais de bacalhau salgado seco são unicamente os seguintes:
+1.º - (Revogado.)
 
-a) Especial - peixes com mais de 3 kg;
+> Revogado pelo/a [Portaria n.º 355/87](https://diariodarepublica.pt/dr/detalhe/portaria/355-1987-665756), publicado em 1987-04-29, com efeitos a partir de 1987-05-04.
 
-b) Graúdo - peixes de 2 kg a 3 kg;
+2.º - (Revogado.)
 
-c) Crescido - peixes de 1 kg a 2 kg;
+3.º - (Revogado.)
 
-d) Corrente - peixes de 0,5 kg a 1 kg;
+4.º - (Revogado.)
 
-e) Miúdo - peixes até 0,5 kg;
+> Alterado pelo/a [Portaria n.º 811/85](https://diariodarepublica.pt/dr/detalhe/portaria/811-1985-177850), publicado em 1985-10-26.
 
-f) Sortido grande - peixes partidos, amputados ou com ligeiros defeitos de preparação ou conservação e com peso superior a 1 kg;
+5.º - (Revogado.)
 
-g) Sortido pequeno - igual à alínea f), para peixes com peso inferior a 1 kg.
+6.º - (Revogado.)
 
-2.º Os tipos comerciais das espécies afins do bacalhau, subdivididos em três grupos:
+> Alterado pelo/a [Portaria n.º 995/89](https://diariodarepublica.pt/dr/detalhe/portaria/995-1989-549812), publicado em 1989-11-16.
 
-1) Lingue, zarbo ou alecrim;
+7.º - (Revogado.)
 
-2) Escamudo ou abrótea;
-
-3) Outras espécies a definir, caso a caso, pela Comissão Reguladora do Comércio de Bacalhau;
-
-são unicamente os seguintes:
-
-a) Grande - peixes com mais de 2 kg;
-
-b) Médio - peixes de 1 kg a 2 kg;
-
-c) Pequeno - peixes de 0,5 kg a 1 kg;
-
-d) Sortido - peixes até 0,5 kg e peixes partidos, amputados ou com ligeiros defeitos de preparação ou conservação.
-
-3.º O Secretário de Estado do Comércio poderá autorizar, por despacho normativo, sob proposta da Comissão Reguladora do Comércio de Bacalhau, a apresentação, no comércio, de tipos comerciais diferentes dos referidos nos números anteriores para bacalhau salgado seco ou espécies afins, fraccionados.
-
-4.º - 1 - O bacalhau salgado seco e as espécies afins só podem ser vendidos pelos produtores, pela Comissão Reguladora do Comércio de Bacalhau e pelos armazenistas, quando devidamente embalados, nos termos seguintes:
-
-a) Grupo I - Embalagens de peixes inteiros:
-
-Sacos de juta ou polipropileno de 60 kg;
-
-Caixas de cartão de 25 kg;
-
-b) Grupo II - Embalagens que contenham:
-
-Um peixe inteiro ou meio peixe cortado longitudinalmente;
-
-Postas provenientes de um único peixe ou meio peixe, que, uma vez juntas, permitam reconstituir o peixe inteiro ou meio peixe cortado longitudinalmente.
-
-2 - É proibida, por qualquer dos agentes económicos que intervenham no circuito de comercialização, a alteração, divisão ou fraccionamento das embalagens referidas na alínea b) do n.º 1, bem como de todas as outras embalagens que venham a ser autorizadas nos termos do disposto no n.º 4 deste número.
-
-3 - As embalagens a que se refere a alínea b) do n.º 1 devem ser previamente aprovadas pela Comissão Reguladora do Comércio de Bacalhau.
-
-4 - A Comissão Reguladora do Comércio de Bacalhau poderá autorizar, mediante aprovação prévia, a apresentação, no comércio, de embalagens com composição diferente das referidas na alínea b) do n.º 1.
-
-5.º A Comissão Reguladora do Comércio de Bacalhau expedirá as instruções necessárias à execução do disposto nos números anteriores.
-
-6.º O bacalhau salgado seco e as espécies afins, nacionais ou importados, ficam sujeitos ao regime de margens de comercialização fixado e a que se refere a alínea e) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 329-A/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-a-1974-560231), de 10 de Julho.
-
-7.º As margens máximas de comercialização do bacalhau salgado seco e espécies afins, nacionais ou importados, a que se refere o número anterior são as seguintes:
-
-a) No armazenista: margem de 8%, calculada sobre o preço de aquisição no armazém do produtor;
-
-b) Retalhista: margem de 13%, calculada sobre o preço de aquisição à porta do retalhista.
+> Alterado pelo/a [Portaria n.º 995/89](https://diariodarepublica.pt/dr/detalhe/portaria/995-1989-549812), publicado em 1989-11-16.
 
 8.º - 1 - Para efeitos da presente portaria, considera-se a Comissão Reguladora do Comércio de Bacalhau equiparada ao produtor.
 
 2 - A margem do armazenista engloba as despesas de transporte e distribuição, bem como todos os demais encargos inerentes à respectiva comercialização.
 
-9.º Qualquer que seja o número de agentes intervenientes no circuito de comercialização, não é permitida a utilização de margens que, no seu conjunto, ultrapassem os limites fixados no n.º 7.º
+9.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 995/89](https://diariodarepublica.pt/dr/detalhe/portaria/995-1989-549812), publicado em 1989-11-16.
 
 10.º Os preços de venda ao público de todos os tipos comerciais de bacalhau salgado seco e espécies afins poderão ser agravados, sempre que os produtos sejam embalados, nos termos da alínea b) do n.º 1 do do n.º 4.º, com as despesas efectivamente realizadas com as operações de embalagem e corte até ao máximo de 5$00 para a operação de embalagem e 6$00 para a operação de corte, por quilograma.
 
