@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — Competência do Governo Provisório
+###### Artigo 3.º — Competência do Governo Provisório
 
 1. Compete ao Governo Provisório:
 
@@ -12,4 +12,6 @@
 
 5) Superintender no conjunto da administração pública.
 
-2. Os actos do Governo Provisório que envolvam aumento de despesas ou diminuição de receitas serão sempre referendados pelo Ministro do Planeamento e Coordenação Económica e pelo Ministro das Finanças.
+2. Os actos do Governo Provisório que envolvam aumento de despesas ou diminuição de receitas serão sempre referendados pelo Ministro para o Planeamento e Coordenação Económica e pelo Ministro das Finanças.
+
+> Retificado pelo/a [Rectificação](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-336492), publicado em 1975-07-25.
