@@ -16,7 +16,9 @@ a) Análise e Organização do Ensino;
 
 b) Ensino das Ciências da Natureza;
 
-c) Ensino da Língua Portuguesa;
+c) Ensino da Língua e da Literatura Portuguesas;
+
+> Alterado pelo/a [Portaria n.º 244/88](https://diariodarepublica.pt/dr/detalhe/portaria/244-1988-285165), publicado em 1988-04-19.
 
 d) Administração Escolar;
 
@@ -86,7 +88,9 @@ c) Até três individualidades nomeadas pelo Ministro da Educação e Cultura.
 
 1 - Os candidatos à matrícula no curso serão seleccionados pelo conselho científico tendo em consideração os seguintes critérios:
 
-a) Classificação da licenciatura a que se refere o n.º 5.º ou de outros graus já obtidos pelo candidato;
+a) Classificação da licenciatura a que se refere o n.º 6.º ou de outros graus já obtidos pelo candidato;
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-148784), publicado em 1986-09-30.
 
 b) Currículo académico, científico e técnico;
 
@@ -94,7 +98,7 @@ c) Experiência docente.
 
 2 - O conselho científico poderá submeter os candidatos à matrícula a provas académicas de selecção para avaliação do nível daqueles nas áreas científicas de base correspondentes ao curso, bem como determinar a obrigatoriedade de frequência com aproveitamento de determinadas disciplinas do elenco de licenciatura ou outras como condição prévia para a candidatura à matrícula do curso.
 
-3 - Os candidatos a que se refere o n.º 3 do n.º 6.º só serão considerados após a selecção dos candidatos a que se referem os n.os 1 e 2 do mesmo número.
+3 - Os candidatos a que se refere o n.º 2 do n.º 6.º só serão considerados após a selecção dos candidatos a que se refere o n.º 1 do mesmo número.
 
 4 - A selecção a que se refere o presente número será feita pelo conselho científico, de cuja decisão não cabe recurso, salvo se arguida de vício de forma.
 

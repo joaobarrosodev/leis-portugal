@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-07-26 | Portaria n.º 405/86 |
+| 1988-04-24 | Portaria n.º 244/88 e mais 1 ato |

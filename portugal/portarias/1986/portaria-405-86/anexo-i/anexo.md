@@ -32,10 +32,10 @@ IV) Sociologia da Educação ... 6
 
 Total ... 22
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4 - Licenciaturas a que se refere o n.º 1 do n.º 6.º:
 
 Todas as licenciaturas pelas universidades portuguesas que sejam habilitação própria para a docência no ensino básico ou no ensino secundário.
 
-5 - Especialidades a que se refere o n.º 10.º:
+5 - Especialidades a que se refere o n.º 11.º:
 
 Desenvolvimento Curricular.

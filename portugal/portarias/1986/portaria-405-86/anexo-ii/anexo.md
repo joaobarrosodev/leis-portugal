@@ -36,7 +36,7 @@ IV) Sociologia da Educação ... 2
 
 Total ... 24,5
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4 - Licenciaturas a que se refere o n.º 1 do n.º 6.º:
 
 a) Biologia (ramos de especialização científica e de formação educacional);
 
@@ -52,6 +52,6 @@ f) Geologia (ramos de especialização científica e de formação educacional);
 
 g) Química (ramos de especialização científica e de formação educacional).
 
-5 - Especialidades a que se refere o n.º 10.º:
+5 - Especialidades a que se refere o n.º 11.º:
 
 Metodologia do Ensino das Ciências.

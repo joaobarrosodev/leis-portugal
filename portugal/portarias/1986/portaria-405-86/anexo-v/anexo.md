@@ -32,13 +32,13 @@ V) Tecnologia Educativa ... 4
 
 Total ... 22
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4 - Licenciaturas a que se refere o n.º 1 do n.º 6.º:
 
 a) Filosofia;
 
 b) Ciências Histórico-Filosóficas.
 
-5 - Especialidades a que se refere o n.º 10.º:
+5 - Especialidades a que se refere o n.º 11.º:
 
 a) Filosofia da Educação;
 

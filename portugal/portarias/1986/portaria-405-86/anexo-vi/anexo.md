@@ -34,7 +34,7 @@ VI) Sociologia da Educação ... 3
 
 Total ... 23
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4 - Licenciaturas a que se refere o n.º 1 do n.º 6.º:
 
 a) Informática;
 
@@ -60,7 +60,7 @@ k) Ciências Geológicas;
 
 l) Ciências Físico-Químicas.
 
-5 - Especialidades a que se refere o n.º 10.º:
+5 - Especialidades a que se refere o n.º 11.º:
 
 a) Metodologia do Ensino da Matemática;
 

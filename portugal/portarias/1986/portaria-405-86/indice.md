@@ -6,7 +6,7 @@
 
 [ANEXO II — Mestrado em Educação na área de especialização em ensino das Ciências da Natureza](anexo-ii/anexo.md)
 
-[ANEXO III — Mestrado em Educação na área de especialização em ensino da Língua Portuguesa](anexo-iii/anexo.md)
+[ANEXO III — Mestrado em Educação na área de especialização em Ensino da Língua e da Literatura Portuguesas](anexo-iii/anexo.md)
 
 [ANEXO IV — Mestrado em Educação no área de especialização em Administração Escolar](anexo-iv/anexo.md)
 
