@@ -178,7 +178,7 @@
 
 ##### Subsecção IV — Equiparações
 
-[Artigo 66.º — Consideram-se equiparados, para todos os efeitos:](artigo-0066.md)
+[Artigo 66.º — Equiparação a director de serviços e a chefe de divisão](artigo-0066.md)
 
 #### Secção III — Do pessoal integrado em carreiras
 
