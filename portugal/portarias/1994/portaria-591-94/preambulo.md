@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Cachopo, município de Tavira, com uma área de 1499 ha, e que constituem a zona de caça social de Alcaria Alta (processo n.º 1629 do Instituto Florestal).
+1.º Ficam sujeitos ao regime ordenado os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Cachopo, município de Tavira, com uma área de 850 ha, e que constituem a zona de caça social de Alcaria Alta (processo n.º 1629-DGF).
+
+> Alterado pelo/a [Portaria n.º 1383/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1383-2002-431602), publicado em 2002-10-23.
 
 2.º Esta zona de caça social é concessionada por um período de nove anos e a entidade gestora é o Instituto Florestal.
 
@@ -28,4 +30,4 @@ Assinada em 4 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/160b00/37703771.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2002/10/245b00/68896889.pdf)
