@@ -4,7 +4,9 @@ Considerando o disposto na alínea a) do n.º 2 e nos n.os 4 e 5 do artigo 18.º
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal da Direcção-Geral dos Serviços de Gestão e Organização, aprovado pela [Portaria n.º 110/93](https://diariodarepublica.pt/dr/detalhe/portaria/110-1993-599877), de 30 de Janeiro, um lugar de assessor principal, a extinguir quando vagar.
+1 - É criado no quadro de pessoal da Direcção-Geral dos Serviços de Gestão e Organização, aprovado pela [Portaria n.º 110/93](https://diariodarepublica.pt/dr/detalhe/portaria/110-1993-599877), de 30 de Janeiro, um lugar de assessor principal da carreira de técnico superior, a extinguir quando vagar.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 158/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/158-1993-285682), publicado em 1993-08-31.
 
 2 - A criação do lugar referido no número anterior produz efeitos desde 10 de Junho de 1992, considerando-se tais efeitos como reportados ao quadro da ex-Direcção-Geral dos Serviços Centrais até à entrada em vigor da portaria referida no número anterior.
 
