@@ -2,122 +2,60 @@
 
 [preambulo](preambulo.md)
 
-[CAPÍTULO I Âmbito de aplicação — Artigo 1º](capitulo-i-ambito-de-aplicacao.md)
+## CAPÍTULO I
 
-[Artigo 2º](artigo-0002.md)
+### Âmbito de aplicação
 
-[Artigo 3º](artigo-0003.md)
+[Artigo 1.º](artigo-0001.md)
 
-[CAPÍTULO II Derrogações, restrições e isenções — Artigo 4º](capitulo-ii-derrogacoes-restricoes-e-isencoes.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 5º](artigo-0005.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 6º](artigo-0006.md)
+## CAPÍTULO II
 
-[Artigo 7º](artigo-0007.md)
+### Derrogações, restrições e isenções
 
-[CAPÍTULO III Disposições finais — Artigo 8º](capitulo-iii-disposicoes-finais.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 9º](artigo-0009.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 10º](artigo-0010.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 11º](artigo-0011.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 12º](artigo-0012.md)
+## CAPÍTULO III
 
-## Parte 1 — DISPOSIÇÕES GERAIS
+### Disposições finais
 
-[CAPÍTULO 1.1 — Âmbito de aplicação e aplicabilidade](capitulo-1-1.md)
+[Artigo 8.º](artigo-0008.md)
 
-[CAPÍTULO 1.2 — Definições e unidades de medida](capitulo-1-2.md)
+[Artigo 9.º](artigo-0009.md)
 
-[CAPÍTULO 1.3 — Formação das pessoas intervenientes no transporte de mercadorias perigosas](capitulo-1-3.md)
+[Artigo 10.º](artigo-0010.md)
 
-[CAPÍTULO 1.4 — Obrigações de segurança dos intervenientes](capitulo-1-4.md)
+[Artigo 11.º](artigo-0011.md)
 
-[CAPÍTULO 1.5 — Derrogações](capitulo-1-5.md)
+[Artigo 12.º](artigo-0012.md)
 
-[CAPÍTULO 1.6 — Medidas transitórias](capitulo-1-6.md)
+[ANEXO](anexo/anexo.md)
 
-[CAPÍTULO 1.7 — Prescrições gerais relativas à classe 7](capitulo-1-7.md)
+## Notas
 
-[CAPÍTULO 1.8 — Medidas de controlo e de apoio ao cumprimento das prescrições de segurança](capitulo-1-8.md)
+> ([^1^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0001)) JO L 235 de 17.9.1996, p. 25.
 
-[CAPÍTULO 1.9 — Restrições ao transporte estabelecidas pelas autoridades competentes](capitulo-1-9.md)
+> ([^2^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0002)) JO L 335 de 24.12.1996, p. 45.
 
-## Parte 2 — CLASSIFICAÇÃO
+> ([^3^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0003)) JO n.º C 389 de 31. 12. 1994, p. 15 e proposta alterada enviada em 3 de Outubro de 1995 (ainda não publicada no Jornal Oficial).
 
-[CAPÍTULO 2.1 — Disposições gerais](capitulo-2-1.md)
+> ([^4^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0004)) JO n.º C 236 de 11. 9. 1995, p. 36.
 
-[CAPÍTULO 2.2 — Disposições particulares para as diversas classes](capitulo-2-2.md)
+> ([^5^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0005)) Parecer do Parlamento Europeu emitido em 13 de Julho de 1995 (JO n.º C 249 de 25. 9. 1995, p. 138), posição comum do Conselho de 8 de Dezembro de 1995 (JO n.º C 356 de 30. 12. 1995, p. 34) e decisão do Parlamento Europeu de 16 de Abril de 1996 (JO n.º C 141 de 13. 5. 1996, p. 51).
 
-[CAPÍTULO 2.3 — Métodos de ensaio](capitulo-2-3.md)
+> ([^6^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0006)) JO n.º L 117 de 8. 5. 1990, p. 1. Directiva alterada pela Directiva 94/51/CE da Comissão (JO n.º L 297 de 18. 11. 1994, p. 29).
 
-## Parte 3 — LISTA DAS MERCADORIAS PERIGOSAS, DISPOSIÇÕES ESPECIAIS E ISENÇÕES RELATIVAS AO TRANSPORTE DE MERCADORIAS PERIGOSAS EMBALADAS EM QUANTIDADES LIMITADAS
+> ([^7^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0007)) JO n.º L 117 de 8. 5. 1990, p. 15. Directiva alterada pela Directiva 94/15/CE da Comissão (JO n.º L 103 de 22. 4. 1994, p. 20).
 
-[CAPÍTULO 3.1 — Generalidades](capitulo-3-1.md)
+> ([^8^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0008)) JO n.º L 374 de 31. 12. 1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 95/30/CE da Comissão (JO n.º L 155 de 6. 7. 1995, p. 41).
 
-[CAPÍTULO 3.2 — Lista das mercadorias perigosas](capitulo-3-2.md)
-
-[CAPÍTULO 3.3 — Disposições especiais aplicáveis a uma matéria ou objecto particulares](capitulo-3-3.md)
-
-[CAPÍTULO 3.4 — Isenções relativas ao transporte de mercadorias perigosas embaladas em quantidades limitadas](capitulo-3-4.md)
-
-[Parte 4](parte-4.md)
-
-[CAPÍTULO 4.1 — Utilização das embalagens, dos grandes recipientes para granel (GRG) e das grandes embalagens](capitulo-4-1.md)
-
-[CAPÍTULO 4.2 — Utilização das cisternas móveis](capitulo-4-2.md)
-
-[CAPÍTULO 4.3](capitulo-4-3.md)
-
-[CAPÍTULO 4.4 — Utilização dos contentores-cisterna com reservatórios de matéria plástica reforçada com fibras](capitulo-4-4.md)
-
-## Parte 5 — PROCEDIMENTOS DE EXPEDIÇÃO
-
-[CAPÍTULO 5.1 — Aplicação e disposições gerais](capitulo-5-1.md)
-
-[CAPÍTULO 5.2 — Marcação e etiquetagem](capitulo-5-2.md)
-
-[CAPÍTULO 5.3 — Sinalização e painéis laranja](capitulo-5-3.md)
-
-[CAPÍTULO 5.4 — Documentação](capitulo-5-4.md)
-
-[CAPÍTULO 5.5 — Disposições especiais](capitulo-5-5.md)
-
-[Parte 6](parte-6.md)
-
-[CAPÍTULO 6.1 — Prescrições relativas à construção das embalagens e aos ensaios a que devem ser submetidas](capitulo-6-1.md)
-
-[CAPÍTULO 6.2](capitulo-6-2.md)
-
-[CAPÍTULO 6.3 — Prescrições relativas à construção das embalagens para as matérias da classe 6.2 e aos ensaios a que devem ser submetidas](capitulo-6-3.md)
-
-[CAPÍTULO 6.4](capitulo-6-4.md)
-
-[CAPÍTULO 6.5 — Prescrições relativas à construção dos grandes recipientes para granel (GRG) e aos ensaios a que devem ser submetidos](capitulo-6-5.md)
-
-[CAPÍTULO 6.6 — Prescrições relativas à construção das grandes embalagens e aos ensaios a que devem ser submetidas](capitulo-6-6.md)
-
-[CAPÍTULO 6.7 — Prescrições relativas à concepção e construção das cisternas móveis e às inspecções e ensaios a que devem ser submetidas](capitulo-6-7.md)
-
-[CAPÍTULO 6.8](capitulo-6-8.md)
-
-[CAPÍTULO 6.9](capitulo-6-9.md)
-
-## Parte 7 — DISPOSIÇÕES RELATIVAS ÀS CONDIÇÕES DE TRANSPORTE, CARGA, DESCARGA E MANUSEAMENTO
-
-[CAPÍTULO 7.1 — Disposições gerais](capitulo-7-1.md)
-
-[CAPÍTULO 7.2 — Disposições relativas ao transporte em volumes](capitulo-7-2.md)
-
-[CAPÍTULO 7.3 — Disposições relativas ao transporte a granel](capitulo-7-3.md)
-
-[CAPÍTULO 7.4](capitulo-7-4.md)
-
-[CAPÍTULO 7.5 — Disposições relativas à carga, à descarga e ao manuseamento](capitulo-7-5.md)
-
-[CAPÍTULO 7.6 — Disposições relativas à expedição em encomendas expresso](capitulo-7-6.md)
-
-[CAPÍTULO 7.7 — Transporte de volumes de mão e de bagagem](capitulo-7-7.md)
+> ([^9^](http://publications.europa.eu/resource/cellar/7b552a6b-38f6-495a-9621-786fc10f5f8f.0010.03/DOC_1#src.E0009)) JO L 319 de 12.12.1994, p. 7, com a última redacção que lhe foi dada pela Directiva 2000/61/do Parlamento Europeu e do Conselho (JO L 279 de 1.11.2000, p. 40).
