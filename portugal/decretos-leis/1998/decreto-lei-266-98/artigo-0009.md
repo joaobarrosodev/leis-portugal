@@ -1,3 +1,5 @@
 ###### Artigo 9.º — Colaboração dos serviços públicos
 
-Os serviços da Administração Pública com competência nas áreas relativas à prevenção da toxicodependência e ao combate à droga deverão prestar ao coordenador nacional a colaboração por ele solicitada e cooperar no desenvolvimento das suas iniciativas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

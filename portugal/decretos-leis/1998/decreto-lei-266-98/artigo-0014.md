@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Delegação de competências
 
-Todas as competências cometidas ao Primeiro-Ministro pelo presente diploma são delegáveis, com a faculdade de subdelegação, nos termos da lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

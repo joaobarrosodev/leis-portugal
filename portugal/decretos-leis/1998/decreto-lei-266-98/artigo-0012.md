@@ -1,15 +1,5 @@
 ###### Artigo 12.º — Receitas do projecto VIDA
 
-As receitas do Projecto VIDA são:
+(Revogado.)
 
-a) As dotações que lhe forem atribuídas pelo Orçamento do Estado;
-
-b) As verbas provenientes do JOKER, nos termos da lei;
-
-c) O produto da venda de quaisquer publicações e outros materiais;
-
-d) O produto de cobranças por serviços prestados;
-
-e) As comparticipações, subsídios ou patrocínios que lhe sejam concedidos;
-
-f) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou a outro título.
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

@@ -1,7 +1,5 @@
 ###### Artigo 3.º — Instrumentos de planeamento do Projecto VIDA
 
-O Projecto VIDA desenvolve a sua actividade, em cumprimento das orientações estratégicas definidas pelo Governo, através dos seguintes instrumentos de planeamento:
+(Revogado.)
 
-a) O plano anual de desenvolvimento do Projecto VIDA;
-
-b) Os planos de actividades dos organismos públicos competentes nas áreas da prevenção, tratamento e reinserção social de toxicodependentes.
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

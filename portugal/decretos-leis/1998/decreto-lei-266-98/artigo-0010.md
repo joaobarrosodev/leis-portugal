@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Serviço de apoio do Projecto VIDA
 
-O Projecto VIDA dispõe, para o desenvolvimento das suas actividades, de um serviço de apoio técnico constituído por pessoal a recrutar por recurso aos instrumentos de mobilidade previstos na lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

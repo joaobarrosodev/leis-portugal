@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Apoio administrativo
 
-O apoio logístico e administrativo ao Projecto VIDA, nomeadamente no que se refere à afectação de recursos humanos e à execução orçamental, é assegurado pela Secretaria-Geral da Presidência do Conselho de Ministros.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

@@ -1,11 +1,5 @@
 ###### Artigo 4.º — Órgãos de coordenação, acompanhamento e consulta
 
-1 - São órgãos de coordenação do Projecto VIDA:
+(Revogado.)
 
-a) A comissão interministerial;
-
-b) O coordenador nacional do Projecto VIDA.
-
-2 - O órgão de acompanhamento do Projecto VIDA é a comissão técnica de acompanhamento.
-
-3 - O conselho nacional da toxicodependência é o órgão de consulta do Primeiro-Ministro em matéria de toxicodependência.
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.

@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma define a natureza e as finalidades do Programa de Prevenção da Toxicodependência - Projecto VIDA, adiante abreviadamente designado por Projecto VIDA, e estabelece a respectiva estrutura de coordenação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 90/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2000-274382), publicado em 2000-05-18.
