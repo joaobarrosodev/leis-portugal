@@ -2,7 +2,7 @@
 
 1 - O arrendamento rural, além do terreno e vegetação permanente de natureza não florestal, abrange ainda as construções destinadas habitualmente aos fins próprios da exploração normal dos prédios locados e também à habitação do arrendatário.
 
-2 - Salvo cláusula expressa em caso contrário, não se considera compreendido no arrendamento:
+2 - Salvo cláusula expressa em contrário, não se considera compreendido no arrendamento:
 
 a) O arvoredo existente em terrenos destinados a corte de matos;
 
@@ -13,3 +13,5 @@ c) A cortiça produzida por sobreiros existentes nos prédios locados;
 d) Quaisquer outros produtos e coisas que, existindo nos prédios locados, não satisfaçam os fins referidos no número anterior.
 
 3 - A presente lei não se aplica a arrendamentos para fins florestais, os quais são objecto de legislação especial.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 277/1988, 4º Suplemento, Série I de 1988-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-519064), em vigor a partir de 1988-11-30

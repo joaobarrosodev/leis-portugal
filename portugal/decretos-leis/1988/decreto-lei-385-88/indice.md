@@ -81,3 +81,5 @@
 [Artigo 39.º — Definições](artigo-0039.md)
 
 [Artigo 40.º — Disposições revogatórias](artigo-0040.md)
+
+[Assinatura](assinatura.md)

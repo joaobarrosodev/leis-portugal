@@ -17,3 +17,5 @@ A redução a escrito de todos os contratos de arrendamento, a regra geral de fi
 Finalmente, destaca-se a possibilidade de alargamento do prazo até 25 anos para protecção dos investimentos, a proibição do subarrendamento e o novo regime de denúncia em que se privilegia a exploração directa.
 
 Assim, no uso da autorização legislativa concedida pela Lei n.º 76/88, de 24 de Junho, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração - Diário da República n.º 277/1988, 4º Suplemento, Série I de 1988-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-519064), em vigor a partir de 1988-11-30
