@@ -6,6 +6,8 @@
 
 3 - As representações dos departamentos que integram a Comissão Nacional serão asseguradas por 1 vogal efectivo e por 1 vogal suplente, designados de entre o pessoal dirigente de cada organismo.
 
-4 - Os ministérios que integram os organismos mencionados na alínea a) do artigo 4.º indicarão os seus representantes na Comissão no prazo de 15 dias a contar da data da publicação do presente diploma no Diário da República.
+4 - Os ministérios que integram os organismos mencionados no artigo 4.º indicarão os seus representantes na Comissão no prazo de 15 dias a contar da data da publicação do presente diploma no Diário da República.
 
 5 - A Comissão Nacional apresentará no prazo de 60 dias o seu regulamento interno, que será submetido à aprovação do Ministro do Equipamento Social.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1984, 3º Suplemento, Série I de 1984-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-146018), em vigor a partir de 1984-01-31
