@@ -6,6 +6,8 @@
 
 ## Anexo — Regulamento de Aplicação do Regime de Apoio às Medidas Previstas na Iniciativa Comunitária Pesca
 
+[Anexo — Anexo A QUE SE REFERE O ARTIGO 2.º](anexo-2/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo-2/artigo-0001.md)
