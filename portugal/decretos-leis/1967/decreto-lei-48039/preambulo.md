@@ -43,31 +43,3 @@ Efectivamente, sendo da ordem de 46000 o número dos actuais pensionistas da Cai
 Nestes termos:
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º As actuais pensões de aposentação, reforma e invalidez, bem como as que vierem a ser calculadas com base nas remunerações presentemente em vigor, serão acrescidas, a título transitório, de um subsídio eventual de custo de vida, de harmonia com os escalões e taxas seguintes:
-
-I) Pensões mensais até 1150$00 - 20 por cento;
-
-II) Pensões mensais superiores a 1150$00 e até 2400$00 - 17 por cento;
-
-III) Pensões mensais superiores a 2400$00 - 15 por cento.
-
-§ único. Quando, pela aplicação das taxas do segundo e terceiro escalões, a soma da pensão e do subsídio resultar inferior ao limite global máximo correspondente ao escalão imediatamente anterior, será o respectivo subsídio acrescido da importância necessária para perfazer aquele limite.
-
-Art. 2.º Não haverá lugar ao abono eventual de custo de vida quando no cálculo das pensões operem remunerações melhoradas posteriormente a 1 de Janeiro de 1968. Se, porém, a pensão assim fixada resultar inferior à soma da que corresponderia à anterior remuneração e do respectivo subsídio, será abonada, a título de subsídio, a diferença que se verificar.
-
-Art. 3.º O subsídio resultante da aplicação das taxas referidas no artigo 1.º, que será arredondado para escudos por excesso, é inalienável e impenhorável, sendo isento de todos e quaisquer descontos, salvo do imposto do selo.
-
-Art. 4.º São exceptuadas do disposto no artigo 1.º as pensões que constituem encargo, no todo ou em parte, dos corpos administrativos, as dos conservadores, notários e funcionários de justiça e as dos funcionários dos correios, telégrafos e telefones, em relação às quais o preceituado no presente diploma somente entrará em execução depois de publicada portaria de autorização, respectivamente, pelos Ministros do Interior, da Justiça e das Comunicações.
-
-Art. 5.º O preceituado neste diploma é aplicável às pensões de reserva abonadas aos militares que não se encontrem na efectividade de serviço, sem prejuízo do que legalmente se encontre estabelecido sobre o seu limite.
-
-Art. 6.º As dúvidas que se suscitarem na interpretação e aplicação do presente diploma serão resolvidas, mediante prévio parecer da Caixa Geral de Aposentações, por despacho do Ministro das Finanças.
-
-Art. 7.º O presente decreto-lei entra em vigor em 1 de Janeiro de 1968.
-
-Publique-se e cumpra-se como nele se contém.
-
-Paços do Governo da República, 17 de Novembro de 1967. - AMÉRICO DEUS RODRIGUES THOMAZ - António de Oliveira Salazar - António Jorge Martins da Mota Veiga - Manuel Gomes de Araújo - Alfredo Rodrigues dos Santos Júnior - Mário Júlio de Almeida Costa - Ulisses Cruz de Aguiar Cortês - Joaquim da Luz Cunha - Fernando Quintanilha Mendonça Dias - Alberto Marciano Gorjão Franco Nogueira - José Albino Machado Vaz - Joaquim Moreira da Silva Cunha - Inocêncio Galvão Teles - José Gonçalo da Cunha Sottomayor Correia de Oliveira - Carlos Gomes da Silva Ribeiro - José João Gonçalves de Proença - Francisco Pereira Neto de Carvalho.
-
-Para ser presente à Assembleia Nacional.
