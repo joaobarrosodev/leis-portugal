@@ -1,4 +1,4 @@
-###### ARTIGO 51.º
+###### Artigo 51.º
 
 1. A E. P. U. L. goza de isenção de contribuições, impostos, taxas, custas judiciais, emolumentos, licenças administrativas e demais imposições de que beneficia a C. M. L, nos mesmos termos desta.
 

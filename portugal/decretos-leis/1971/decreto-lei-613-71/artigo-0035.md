@@ -1,4 +1,4 @@
-###### ARTIGO 35.º
+###### Artigo 35.º
 
 Constituem receitas da E. P. U. L.:
 

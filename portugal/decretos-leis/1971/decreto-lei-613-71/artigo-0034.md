@@ -1,4 +1,4 @@
-###### ARTIGO 34.º
+###### Artigo 34.º
 
 1. A E. P. U. L. organizará em cada ano económico um orçamento ordinário e os orçamentos suplementares que entenda necessários à sua gestão financeira.
 

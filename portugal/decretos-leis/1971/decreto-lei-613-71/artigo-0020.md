@@ -1,4 +1,4 @@
-###### ARTIGO 20.º
+###### Artigo 20.º
 
 1. O conselho de administração e o conselho fiscal só podem deliberar quando esteja presente a maioria dos respectivos membros.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 18.º
+###### Artigo 18.º
 
 1. Às reuniões do conselho de administração assistirá sempre um membro do conselho fiscal, o qual terá voto nos casos expressamente previstos no presente estatuto e regulamentos da Empresa.
 

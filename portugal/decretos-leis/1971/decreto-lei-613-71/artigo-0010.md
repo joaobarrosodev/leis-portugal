@@ -1,4 +1,4 @@
-###### ARTIGO 10.º
+###### Artigo 10.º
 
 1. Compete ao conselho de administração praticar todos os actos necessários à gestão da Empresa, designadamente:
 

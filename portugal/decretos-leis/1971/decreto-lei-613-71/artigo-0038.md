@@ -1,4 +1,4 @@
-###### ARTIGO 38.º
+###### Artigo 38.º
 
 1. A E. P. U. L. poderá fazer as provisões e reservas consentidas por lei às empresas comerciais, sendo obrigatórias, porém, as reservas seguintes:
 

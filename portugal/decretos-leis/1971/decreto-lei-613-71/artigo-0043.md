@@ -1,4 +1,4 @@
-###### ARTIGO 43.º
+###### Artigo 43.º
 
 1. As disponibilidades em numerário sem aplicação imediata serão depositadas à ordem ou a prazo na Caixa Geral de Depósitos.
 

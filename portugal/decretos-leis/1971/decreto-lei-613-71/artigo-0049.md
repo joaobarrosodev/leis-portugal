@@ -1,4 +1,4 @@
-###### ARTIGO 49.º
+###### Artigo 49.º
 
 1. A E. P. U. L. reger-se-á pelo disposto no presente estatuto na organização dos seus serviços e nos regulamentos a ela relativos.
 

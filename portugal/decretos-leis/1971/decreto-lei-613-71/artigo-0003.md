@@ -1,4 +1,4 @@
-###### ARTIGO 3.º
+###### Artigo 3.º
 
 1. Constituem atribuições da E. P. U. L.:
 

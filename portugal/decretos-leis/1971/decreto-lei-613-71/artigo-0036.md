@@ -1,4 +1,4 @@
-###### ARTIGO 36.º
+###### Artigo 36.º
 
 1. A E. P. U. L. pode contrair empréstimos a curto, médio e longo prazos em estabelecimentos bancários ou mediante a emissão de obrigações.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 26.º
+###### Artigo 26.º
 
 1. As remunerações do pessoal são fixadas pelo conselho de administração, com parecer favorável do conselho fiscal, e carecem de homologação do Ministro do Interior.
 

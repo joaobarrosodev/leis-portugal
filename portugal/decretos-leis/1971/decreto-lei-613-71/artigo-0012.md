@@ -1,4 +1,4 @@
-###### ARTIGO 12.º
+###### Artigo 12.º
 
 Compete ao presidente do conselho de administração:
 

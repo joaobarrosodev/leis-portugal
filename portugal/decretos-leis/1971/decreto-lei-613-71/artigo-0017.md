@@ -1,4 +1,4 @@
-###### ARTIGO 17.º
+###### Artigo 17.º
 
 Compete ao conselho fiscal:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 44.º
+###### Artigo 44.º
 
 Carecem de aprovação da C. M. L.:
 

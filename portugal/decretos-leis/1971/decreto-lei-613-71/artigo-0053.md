@@ -1,4 +1,4 @@
-###### ARTIGO 53.º
+###### Artigo 53.º
 
 1. A E. P. U. L. conservará em arquivo, pelo prazo de vinte anos, os elementos da sua escrita principal e a correspondência; os restantes documentos e elementos de escrita poderão ser inutilizados, mediante autorização do conselho de administração, depois de decorridos cinco anos sobre a sua entrada ou elaboração na Empresa.
 

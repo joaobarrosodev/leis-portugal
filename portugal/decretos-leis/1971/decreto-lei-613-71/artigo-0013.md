@@ -1,4 +1,4 @@
-###### ARTIGO 13.º
+###### Artigo 13.º
 
 Compete ao administrador-delegado:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 41.º
+###### Artigo 41.º
 
 1. As contas de gerência da E. P. U. L. estão sujeitas a julgamento do Tribunal de Contas.
 

@@ -1,3 +1,3 @@
-###### ARTIGO 15.º
+###### Artigo 15.º
 
 Os membros do conselho fiscal recebem uma gratificação mensal.

@@ -1,4 +1,4 @@
-###### ARTIGO 40.º
+###### Artigo 40.º
 
 1. Quando a conta de ganhos e perdas de um exercício encerre com lucros, o conselho de administração levará à reserva geral 5 por cento, pelo menos, e atribuirá à C. M. L. 20 por cento, a título de participação nos lucros da Empresa, dispondo do remanescente nos termos indicados nos números seguintes.
 

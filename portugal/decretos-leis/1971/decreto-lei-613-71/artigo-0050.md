@@ -1,4 +1,4 @@
-###### ARTIGO 50.º
+###### Artigo 50.º
 
 1. A C. M. L. transmitirá à E. P. U. L. os bens municipais existentes nas áreas de cuja urbanização ou renovação urbana for por ela encarregada e que sejam necessários para o efeito.
 

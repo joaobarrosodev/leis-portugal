@@ -1,4 +1,4 @@
-###### ARTIGO 29.º
+###### Artigo 29.º
 
 1. O pessoal será admitido conforme as necessidades da Empresa, dentro das respectivas dotações orçamentais.
 

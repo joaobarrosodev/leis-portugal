@@ -1,4 +1,4 @@
-###### ARTIGO 14.º
+###### Artigo 14.º
 
 1. O conselho fiscal é constituído por um presidente e dois vogais, nomeados pelo período de cinco anos, renovável.
 

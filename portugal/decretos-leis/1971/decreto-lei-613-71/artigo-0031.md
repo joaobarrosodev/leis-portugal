@@ -1,4 +1,4 @@
-###### ARTIGO 31.º
+###### Artigo 31.º
 
 A gestão financeira e patrimonial da E. P. U. L. basear-se-á nos seguintes documentos:
 

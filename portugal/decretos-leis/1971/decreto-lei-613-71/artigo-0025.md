@@ -1,4 +1,4 @@
-###### ARTIGO 25.º
+###### Artigo 25.º
 
 1. O pessoal da E. P. U. L. será contratado ou assalariado e ficará sujeito ao regime do contrato individual de trabalho, com as adaptações exigidas pelas características da Empresa que forem definidas em decreto regulamentar referendado pelos Ministros do Interior e das Corporações e Previdência Social.
 
