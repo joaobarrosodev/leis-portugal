@@ -1,0 +1,5 @@
+###### Artigo 1.º — (Âmbito de aplicação)
+
+1 - O presente Regulamento aplica-se ao fabrico, armazenagem, comércio e emprego dos produtos explosivos mencionados no anexo I e ao comércio e armazenagem das matérias perigosas susceptíveis de reagir ou de se decompor com carácter explosivo, indicadas no anexo II.
+
+2 - Por comércio de produtos explosivos ou de matérias perigosas entende-se o conjunto de operações relacionadas com a sua venda, importação ou exportação.

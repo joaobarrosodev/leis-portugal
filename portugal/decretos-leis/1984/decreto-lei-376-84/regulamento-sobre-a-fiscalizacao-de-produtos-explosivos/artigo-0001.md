@@ -1,0 +1,3 @@
+###### Artigo 1.º — (Âmbito de aplicação)
+
+O presente Regulamento aplica-se à fiscalização dos produtos explosivos mencionados no anexo I e das matérias perigosas, susceptíveis de reagir ou de se decompor com carácter explosivo, indicadas no anexo II.
