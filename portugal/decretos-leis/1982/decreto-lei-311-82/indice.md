@@ -19,3 +19,5 @@
 [Artigo 8.º — (Benefícios relativos a juros de obrigações)](artigo-0008.md)
 
 [Artigo 9.º — (Benefícios em matéria de imposto do selo)](artigo-0009.md)
+
+[Assinatura](assinatura.md)
