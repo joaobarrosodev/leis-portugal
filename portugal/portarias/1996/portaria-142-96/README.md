@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-05-04 | Portaria n.º 142/96 |
 | 1996-08-04 | Portaria n.º 318/96 |
+| 1996-12-23 | Portaria n.º 745-J/96 |

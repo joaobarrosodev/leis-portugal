@@ -14,4 +14,6 @@ b) A um seguro de acidentes pessoais.
 
 5 - O pedido de tempo previsto no número anterior poderá excepcionalmente ser alargado até quatro semanas, mediante despacho fundamentado da comissão executiva do Instituto Português da Juventude.
 
+> Revogado pelo/a [Portaria n.º 745-J/96 - Diário da República n.º 292/1996, 2º Suplemento, Série I-B de 1996-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/745-j-1996-584814), em vigor a partir de 1996-12-23
+
 > Alterado pelo/a [Portaria n.º 318/96 - Diário da República n.º 175/1996, Série I-B de 1996-07-30](https://diariodarepublica.pt/dr/detalhe/portaria/318-1996-408520), em vigor a partir de 1996-08-04

@@ -6,6 +6,8 @@
 
 ## REGULAMENTO DO PROGRAMA OCUPAÇÃO DE TEMPOS LIVRES (OTL)
 
+> Revogado pelo/a [Portaria n.º 745-J/96 - Diário da República n.º 292/1996, 2º Suplemento, Série I-B de 1996-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/745-j-1996-584814), em vigor a partir de 1996-12-23
+
 [Artigo 1.º — Objecto](regulamento-do-programa-ocupacao-de-tempos-livres-otl/artigo-0001.md)
 
 [Artigo 2.º — Áreas de ocupação](regulamento-do-programa-ocupacao-de-tempos-livres-otl/artigo-0002.md)
