@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 240-A/89
+
+Institui a Fundação de Serralves e aprova os respectivos estatutos
+
+- Identificador: `pt:dre:175573:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-175816937)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1989/decreto-lei-240-a-89.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1989-07-27 | Decreto-Lei n.º 240-A/89 |
