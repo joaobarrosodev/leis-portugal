@@ -16,7 +16,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Agricultura, Pescas e
 
 2 - São elegíveis para as comissões regionais os caçadores que sejam titulares de carta de caçador válida, não se encontrando interditos do direito de caçar.
 
-3.º - 1 - Para efeitos de elaboração de cadernos eleitorais, os clubes e associações de caçadores legalmente existentes enviarão, até ao dia 8 de Janeiro de 1987, para a sede da Direcção-Geral das Florestas o original ou fotocópia da folha do Diário da República em que foi publicado o acto da sua constituição.
+3.º - 1 - Para efeitos de elaboração de cadernos eleitorais, os clubes e associações de caçadores legalmente existentes enviarão, até ao dia 28 de Janeiro de 1987, para a sede da Direcção-Geral das Florestas o original ou fotocópia da folha do Diário da República em que foi publicado o acto da sua constituição.
+
+> Alterado pelo/a [Portaria n.º 26/87](https://diariodarepublica.pt/dr/detalhe/portaria/26-1987-663524), publicado em 1987-01-14.
 
 2 - A Direcção-Geral das Florestas deve elaborar um caderno eleitoral por cada região cinegética, do qual, até 9 de Feveeriro de 1987, dará conhecimento público por edital afixado na sede, em Lisboa, e nos serviços regionais dela dependentes.
 
