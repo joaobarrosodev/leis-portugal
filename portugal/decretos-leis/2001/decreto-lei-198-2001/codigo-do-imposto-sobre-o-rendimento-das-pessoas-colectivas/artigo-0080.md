@@ -1,6 +1,6 @@
 ###### Artigo 80.º — Taxas
 
-1 - A taxa do IRC é de 32%, excepto nos casos previstos nos números seguintes.
+1 - A taxa do IRC é de 30%, excepto nos casos previstos nos números seguintes.
 
 2 - Tratando-se de rendimentos de entidades que não tenham sede nem direcção efectiva em território português e aí não possuam estabelecimento estável ao qual os mesmos sejam imputáveis, a taxa do IRC é de 25%, excepto relativamente aos seguintes rendimentos:
 
@@ -8,12 +8,14 @@ a) Rendimentos provenientes da propriedade intelectual ou industrial, da presta�
 
 b) Rendimentos derivados do uso ou da concessão do uso de equipamento agrícola, industrial, comercial ou científico, em que a taxa é de 15%;
 
-c) Rendimentos dos títulos de dívida e outros rendimentos de aplicação de capitais, exceptuados os lucros colocados à disposição por entidades sujeitas a IRC, em que a taxa é de 20%;
+c) Rendimentos dos títulos de dívida e outros rendimentos de aplicação de capitais, exceptuados os lucros colocados à disposição por entidades sujeitas a IRC e o valor atribuído aos associados em resultado da partilha que, nos termos do artigo 75.º, seja considerado como tal, em que a taxa é de 20%;
 
-d) Prémios de lotarias, rifas, apostas mútuas, jogo do loto ou do bingo, bem como importâncias ou prémios atribuídos em sorteios ou concursos, em que a taxa é de 35%;
+d) Prémios de rifas, totoloto, jogo de loto, bem como importâncias ou prémios atribuídos em quaisquer sorteios ou concursos, em que a taxa é de 35%;
 
 e) Comissões por intermediação na celebração de quaisquer contratos e rendimentos de prestações de serviços referidos no n.º 7) da alínea c) do n.º 3 do artigo 4.º, em que a taxa é de 15%.
 
 3 - Relativamente aos sujeitos passivos abrangidos pelo regime simplificado previsto no artigo 53.º, a taxa aplicável é de 20%.
 
 4 - Relativamente ao rendimento global de entidades com sede ou direcção efectiva em território português que não exerçam, a título principal, actividades de natureza comercial, industrial ou agrícola, a taxa é de 20%.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

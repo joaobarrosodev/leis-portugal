@@ -18,7 +18,7 @@ a) Estejam inactivas há mais de um ano ou tenham sido dissolvidas;
 
 b) Tenha sido contra elas instaurado processo especial de recuperação ou de falência em que haja sido proferido despacho de prosseguimento da acção;
 
-c) Registem prejuízos fiscais nos três exercícios anteriores ao do início da aplicação do regime, salvo se a participação já for detida pela sociedade dominante há mais de dois anos;
+c) Registem prejuízos fiscais nos três exercícios anteriores ao do início da aplicação do regime, salvo, no caso das sociedades dominadas, se a participação já for detida pela sociedade dominante há mais de dois anos;
 
 d) Estejam sujeitas a uma taxa de IRC inferior à taxa normal mais elevada e não renunciem à sua aplicação;
 
@@ -38,7 +38,7 @@ g) Não assumam a forma jurídica de sociedade por quotas, sociedade anónima ou
 
 a) Deixe de se verificar algum dos requisitos referidos nos n.os 2 e 3, sem prejuízo do disposto nas alíneas d) e e);
 
-b) Se verifique alguma das situações previstas no n.º 4;
+b) Se verifique alguma das situações previstas no n.º 4 e a respectiva sociedade não seja excluída do grupo ao qual o regime está a ser ou pretende ser aplicado;
 
 c) O lucro tributável de qualquer das sociedades do grupo seja determinado com recurso à aplicação de métodos indirectos;
 
@@ -46,10 +46,12 @@ d) Ocorram alterações na composição do grupo, designadamente com a entrada d
 
 e) Ocorra a saída de sociedades do grupo por alienação da participação ou por incumprimento das demais condições, ou outras alterações na composição do grupo motivadas nomeadamente por fusões ou cisões, sempre que a sociedade dominante não opte pela continuidade do regime em relação às demais sociedades do grupo, mediante o envio da respectiva comunicação nos termos e prazo previstos no n.º 7.
 
-9 - Quando não seja renovada a opção pelo regime especial de tributação dos grupos de sociedades, bem como quando a cessação do regime resulte de algum dos factos previstos nas alíneas d) e e) do número anterior, os efeitos da cessação reportam-se ao final do exercício em que tais factos se verificam.
+9 - Quando não seja renovada a opção pelo regime especial de tributação dos grupos de sociedades, bem como quando a cessação do regime resulte de algum dos factos previstos nas alíneas d) e e) do número anterior, os efeitos da cessação reportam-se, respectivamente, ao final do exercício anterior àquele em que deveria ser comunicada a renovação, ao final do exercício anterior àquele em que deveria ser efectuada a inclusão de novas sociedades nos termos da alínea d) do número anterior, ou ao final do exercício em que se verificam os factos previstos na alínea e) do número anterior.
 
 10 - Quando a cessação do regime resulte de algum dos factos previstos nas alíneas a), b) e c) do n.º 8, os seus efeitos produzem-se no final do exercício anterior ao da verificação daqueles factos.
 
 11 - Sempre que for dada continuidade à aplicação do regime após alterações verificadas na composição do grupo, nomeadamente por entradas ou saídas de sociedades, a contagem do período de validade da opção inicial não é interrompida.
 
 12 - As entidades públicas empresariais, que satisfaçam os requisitos relativos à qualidade de sociedade dominante exigidos pelo presente artigo, podem optar pela aplicação deste regime ao respectivo grupo.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

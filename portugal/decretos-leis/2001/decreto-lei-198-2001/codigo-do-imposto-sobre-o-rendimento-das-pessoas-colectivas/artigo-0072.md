@@ -10,12 +10,14 @@ b) Declarações comprovativas, confirmadas e autenticadas pelas autoridades fis
 
 3 - Para efeitos do disposto no artigo 71.º, os sócios da sociedade adquirida devem integrar no processo de documentação fiscal, a que se refere o artigo 121.º, os seguintes elementos:
 
-a) Declaração donde conste descrição da operação de permuta de acções, data em que se realizou, identificação das entidades intervenientes, número e valor nominal das acções entregues e das acções recebidas, valor por que se encontravam registadas na contabilidade as acções entregues, quantia em dinheiro eventualmente recebida, resultado que seria integrado na base tributável se não fosse aplicado o regime previsto no artigo 71.º e demonstração do seu cálculo;
+a) Declaração donde conste descrição da operação de permuta de partes sociais, data em que se realizou, identificação das entidades intervenientes, número e valor nominal das partes sociais entregues e das partes sociais recebidas, valor por que se encontravam registadas na contabilidade as partes sociais entregues, quantia em dinheiro eventualmente recebida, resultado que seria integrado na base tributável se não fosse aplicado o regime previsto no artigo 71.º e demonstração do seu cálculo;
 
 b) Declaração da sociedade adquirente de como, em resultado de permuta de acções, ficou a deter a maioria dos direitos de voto da sociedade adquirida;
 
 c) Se for caso disso, declaração comprovativa, confirmada e autenticada pelas respectivas autoridades fiscais de outro Estado membro da União Europeia de que são residentes as entidades intervenientes na operação, de que se encontram verificados os condicionalismos de que a Directiva n.º 90/434/CEE, de 23 de Julho, faz depender a sua aplicação e ou de que o sócio é residente desse Estado.
 
 4 - Para efeitos do artigo 70.º, os sócios das sociedades fundidas ou cindidas devem integrar no processo de documentação fiscal, a que se refere o artigo 121.º, uma declaração donde conste a data, identificação da operação realizada e das entidades intervenientes, número e valor nominal das partes sociais entregues e recebidas, valor por que se encontravam registadas na contabilidade as partes sociais entregues e respectivas datas de aquisição, quantia em dinheiro eventualmente recebida, nível percentual da participação detida antes e após a operação de fusão.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12

@@ -474,7 +474,7 @@
 
 ##### Subsecção VII — Dedução de lucros anteriormente tributados
 
-[Artigo 46.º — Eliminação da dupla tributação económica de lucros distribuídos](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0046.md)
+[Artigo 46.º — Dupla tributação económica](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0046.md)
 
 ##### Subsecção VIII — Dedução de prejuízos
 
@@ -567,6 +567,12 @@
 [Artigo 78.º — Instrumentos financeiros derivados - Regras gerais](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0078.md)
 
 [Artigo 79.º — Swaps](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0079.md)
+
+##### Subsecção VIII — Empresas de seguros
+
+> Aditado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
+
+[Artigo 79.º-A — Carteiras de investimento das empresas de seguros](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0079-a.md)
 
 ### Capítulo IV — Taxas
 

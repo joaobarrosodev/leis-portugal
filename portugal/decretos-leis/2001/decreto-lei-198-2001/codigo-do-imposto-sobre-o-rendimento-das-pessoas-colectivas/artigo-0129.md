@@ -8,4 +8,6 @@
 
 4 - Quando o recurso for desatendido em mais de 25% do total dos valores contestados, pode o Ministro das Finanças fixar, a título de custas, um agravamento graduado conforme as circunstâncias, mas nunca superior a 5% da colecta adicional, que é liquidado nos termos do Código de Procedimento e de Processo Tributário.
 
-5 - Sempre que o contribuinte utilize o recurso previsto neste artigo, não pode, em relação à matéria recorrida, socorrer-se dos meios de defesa previstos no artigo anterior.
+5 - Sempre que o contribuinte utilize o recurso previsto neste artigo, não pode, em relação à matéria recorrida, socorrer-se dos meios de defesa previstos no artigo anterior, quanto ao acto de liquidação adicional consequente.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

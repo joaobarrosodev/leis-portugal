@@ -6,7 +6,7 @@ a) Transferência efectuada por sociedade residente em território português e 
 
 b) Transferência de estabelecimentos estáveis situados em território português de sociedades residentes de Estados membros da União Europeia, na condição de, quando a sociedade beneficiária for residente do mesmo ou de outro Estado membro, os elementos patrimoniais afectos a esses estabelecimentos continuarem afectos a estabelecimento estável situado naquele território e concorrerem para a determinação do lucro que lhe for imputável;
 
-c) Transferência de estabelecimentos estáveis situados no território de outros Estados membros da União Europeia realizada por sociedades residentes em território português em favor de sociedades residentes naquele território.
+c) Transferência de estabelecimentos estáveis situados no território de outros Estados membros da União Europeia realizada por sociedades residentes em território português em favor de sociedades residentes neste território.
 
 2 - Sempre que, por motivo de fusão, cisão ou entrada de activos, nas condições referidas nos números anteriores, seja transferido para uma sociedade residente de outro Estado membro um estabelecimento estável situado fora do território português de uma sociedade aqui residente, não se aplica em relação a esse estabelecimento estável o regime especial previsto neste artigo, mas a sociedade residente pode deduzir o imposto que, na falta das disposições da Directiva n.º 90/434/CEE, de 23 de Julho, seria aplicável no Estado em que está situado esse estabelecimento estável, sendo essa dedução feita do mesmo modo e pelo mesmo montante a que haveria lugar se aquele imposto tivesse sido efectivamente liquidado e pago.
 
@@ -31,5 +31,7 @@ c) As provisões que foram transferidas têm, para efeitos fiscais, o regime que
 7 - Sempre que, no projecto de fusão ou cisão, seja fixada uma data a partir da qual as operações das sociedades a fundir ou a cindir são consideradas, do ponto de vista contabilístico, como efectuadas por conta da sociedade beneficiária, a mesma data é considerada relevante para efeitos fiscais desde que se situe num período de tributação coincidente com aquele em que se situe a data da produção de efeitos jurídicos da operação em causa.
 
 8 - Quando seja aplicável o disposto no número anterior, os resultados realizados pelas sociedades a fundir ou a cindir durante o período decorrido entre a data fixada no projecto e a data da produção de efeitos jurídicos da operação são transferidos para efeitos de serem incluídos no lucro tributável da sociedade beneficiária respeitante ao mesmo período de tributação em que seriam considerados por aquelas sociedades.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12

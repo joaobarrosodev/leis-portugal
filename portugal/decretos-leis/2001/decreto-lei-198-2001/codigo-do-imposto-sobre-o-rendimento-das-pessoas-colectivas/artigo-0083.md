@@ -10,11 +10,11 @@ c) Na falta de liquidação nos termos das alíneas anteriores, a mesma tem por 
 
 2 - Ao montante apurado nos termos do número anterior são efectuadas as seguintes deduções, pela ordem indicada:
 
-a) A relativa à dupla tributação económica de lucros distribuídos;
+a) (Eliminada.)
 
 b) A correspondente à dupla tributação internacional;
 
-c) A correspondente à colecta da contribuição autárquica;
+c) (Eliminada.)
 
 d) A relativa a benefícios fiscais;
 
@@ -22,20 +22,22 @@ e) A relativa ao pagamento especial por conta a que se refere o artigo 98.º;
 
 f) A relativa a retenções na fonte não susceptíveis de compensação ou reembolso nos termos da legislação aplicável.
 
-3 - Nos casos em que seja aplicável o regime simplificado de determinação do lucro tributável não há lugar às deduções previstas nas alíneas a), b) e c) do número anterior.
+3 - Nos casos em que seja aplicável o regime simplificado de determinação do lucro tributável não há lugar à dedução prevista na alínea b) do número anterior.
 
-4 - Ao montante apurado nos termos do n.º 1, relativamente às entidades mencionadas no n.º 4 do artigo 112.º, apenas são de efectuar as deduções relativas à colecta da contribuição autárquica e às retenções na fonte quando estas tenham a natureza de imposto por conta do IRC.
+4 - Ao montante apurado nos termos do n.º 1, relativamente às entidades mencionadas no n.º 4 do artigo 112.º, apenas é de efectuar a dedução relativa às retenções na fonte quando estas tenham a natureza de imposto por conta do IRC.
 
-5 - As deduções referidas no n.º 2 respeitantes a entidades a que seja aplicável o regime de transparência fiscal estabelecido no artigo 6.º são imputadas aos respectivos sócios ou membros nos termos estabelecidos no n.º 3 desse artigo e efectuadas ao montante apurado com base na matéria colectável que tenha tido em consideração a imputação prevista no mesmo artigo.
+5 - As deduções referidas no n.º 2 respeitantes a entidades a que seja aplicável o regime de transparência fiscal estabelecido no artigo 6.º são imputadas aos respectivos sócios ou membros nos termos estabelecidos no n.º 3 desse artigo e deduzidas ao montante apurado com base na matéria colectável que tenha tido em consideração a imputação prevista no mesmo artigo.
 
 6 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, as deduções referidas no n.º 2 relativas a cada uma das sociedades são efectuadas no montante apurado relativamente ao grupo, nos termos do n.º 1.
 
-7 - Das deduções efectuadasnos termos das alíneas a) a e) do n.º 2 não pode resultar valor negativo.
+7 - Das deduções efectuadas nos termos das alíneas b), d) e e) do n.º 2 não pode resultar valor negativo.
 
 8 - Ao montante apurado nos termos das alíneas b) e c) do n.º 1 apenas são feitas as deduções de que a administração fiscal tenha conhecimento e que possam ser efectuadas nos termos dos n.os 2 a 4.
 
 9 - Nos casos em que seja aplicável o disposto na alínea b) do n.º 2 do artigo 73.º, são efectuadas anualmente liquidações com base na matéria colectável determinada com carácter provisório, devendo, face à liquidação correspondente à matéria colectável respeitante a todo o período de liquidação, cobrar-se ou anular-se a diferença apurada.
 
 10 - A liquidação prevista no n.º 1 pode ser corrigida, se for caso disso, dentro do prazo a que se refere o artigo 93.º, cobrando-se ou anulando-se então as diferenças apuradas.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a [Declaração de Rectificação n.º 14-C/2001 - Diário da República n.º 176/2001, 3º Suplemento, Série I-A de 2001-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-c-2001-168629), em vigor a partir de 2001-07-08

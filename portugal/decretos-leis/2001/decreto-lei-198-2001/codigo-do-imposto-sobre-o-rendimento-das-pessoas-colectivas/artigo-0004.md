@@ -8,7 +8,7 @@
 
 a) Rendimentos relativos a imóveis situados no território português, incluindo os ganhos resultantes da sua transmissão onerosa;
 
-b) Ganhos resultantes da transmissão onerosa de partes representativas do capital de entidades com sede ou direcção efectiva em território português ou de outros valores mobiliários emitidos por entidades que aí tenham sede ou direcção efectiva, ou ainda de partes de capital ou outros valores mobiliários quando, não se verificando essas condições, o pagamento dos respectivos rendimentos seja imputável a estabelecimento estável situado no mesmo território;
+b) Ganhos resultantes da transmissão onerosa de partes representativas do capital de entidades com sede ou direcção efectiva em território português, inluindo a sua remição e amortização com redução de capital e, bem assim, o valor atribuído aos associados em resultado da partilha que, nos termos do artigo 75.º do Código do IRC, seja considerado como mais-valia, ou de outros valores mobiliários emitidos por entidades que aí tenham sede ou direcção efectiva, ou ainda de partes de capital ou outros valores mobiliários quando, não se verificando essas condições, o pagamento dos respectivos rendimentos seja imputável a estabelecimento estável situado no mesmo território;
 
 c) Rendimentos a seguir mencionados cujo devedor tenha residência, sede ou direcção efectiva em território português ou cujo pagamento seja imputável a um estabelecimento estável nele situado:
 
@@ -20,14 +20,18 @@ c) Rendimentos a seguir mencionados cujo devedor tenha residência, sede ou dire
 
 4) Remunerações auferidas na qualidade de membros de órgãos estatutários de pessoas colectivas e outras entidades;
 
-5) Prémios de jogo, lotarias, rifas e apostas mútuas, bem como importâncias ou prémios atribuídos em quaisquer sorteios ou concursos;
+5) Prémios de jogo, lotarias, rifas, totoloto e apostas mútuas, bem como importâncias ou prémios atribuídos em quaisquer sorteios ou concursos;
 
 6) Rendimentos provenientes da intermediação na celebração de quaisquer contratos;
 
 7) Rendimentos derivados de outras prestações de serviços realizados ou utilizados em território português, com excepção dos relativos a transportes, comunicações e actividades financeiras;
+
+8) Rendimentos provenientes de operações relativas a instrumentos financeiros derivados;
 
 d) Rendimentos derivados do exercício em território português da actividade de profissionais de espectáculos ou desportistas, excepto quando seja feita prova de que estes não controlam directa ou indirectamente a entidade que obtém o rendimento.
 
 4 - Não se consideram obtidos em território português os rendimentos enumerados na alínea c) do número anterior quando os mesmos constituam encargo de estabelecimento estável situado fora desse território relativo à actividade exercida por seu intermédio e, bem assim, quando não se verificarem essas condições, os rendimentos referidos no n.º 7) da mesma alínea, quando os serviços de que derivam, sendo realizados integralmente fora do território português, não respeitem a bens situados nesse território nem estejam relacionados com estudos, projectos, apoio técnico ou à gestão, serviços de contabilidade ou auditoria e serviços de consultoria, organização, investigação e desenvolvimento em qualquer domínio.
 
 5 - Para efeitos do disposto neste Código, o território português compreende também as zonas onde, em conformidade com a legislação portuguesa e o direito internacional, a República Portuguesa tem direitos soberanos relativamente à prospecção, pesquisa e exploração dos recursos naturais do leito do mar, do seu subsolo e das águas sobrejacentes.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

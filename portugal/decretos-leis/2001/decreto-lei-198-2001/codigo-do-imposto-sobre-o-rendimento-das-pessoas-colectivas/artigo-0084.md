@@ -7,3 +7,5 @@
 3 - Nos casos de valores atribuídos em virtude de partilha nos termos do artigo 75.º a dedução referida no número anterior é aplicável à diferença que, nos termos daquele artigo, seja considerada como rendimento de aplicação de capitais.
 
 4 - O regime de crédito de imposto previsto neste artigo aplica-se, com as necessárias adaptações, relativamente aos rendimentos que o associado aufira da associação em participação, tendo os rendimentos distribuídos sido efectivamente tributados, e da associação à quota.
+
+> Revogado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

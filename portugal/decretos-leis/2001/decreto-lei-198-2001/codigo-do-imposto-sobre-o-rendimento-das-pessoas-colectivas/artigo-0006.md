@@ -14,8 +14,10 @@ c) Sociedades de simples administração de bens, cuja maioria do capital social
 
 4 - Para efeitos do disposto no n.º 1, considera-se:
 
-a) Sociedade de profissionais - a sociedade constituída para o exercício de uma actividade profissional constante da lista a que alude o artigo 151.º do Código do IRS, em que todos os sócios sejam profissionais dessa actividade;
+a) Sociedade de profissionais - a sociedade constituída para o exercício de uma actividade profissional especificamente prevista na lista de actividades a que alude o artigo 151.º do Código do IRS, na qual todos os sócios pessoas singulares sejam profissionais dessa actividade;
 
 b) Sociedade de simples administração de bens - a sociedade que limita a sua actividade à administração de bens ou valores mantidos como reserva ou para fruição ou à compra de prédios para a habitação dos seus sócios, bem como aquela que conjuntamente exerça outras actividades e cujos proveitos relativos a esses bens, valores ou prédios atinjam, na média dos últimos três anos, mais de 50% da média, durante o mesmo período, da totalidade dos seus proveitos;
 
 c) Grupo familiar - o grupo constituído por pessoas unidas por vínculo conjugal ou de adopção e bem assim de parentesco ou afinidade na linha recta ou colateral até ao 4.º grau, inclusive.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -10,6 +10,8 @@ c) Terminada a aplicação do regime relativamente a uma sociedade do grupo, nã
 
 d) Quando houver continuidade de aplicação do regime após a saída de uma ou mais sociedades do grupo, extingue-se o direito à dedução da quota-parte dos prejuízos fiscais respeitantes àquelas sociedades.
 
-2 - Quando, durante a aplicação do regime, haja lugar a fusões entre sociedades do grupo, os prejuízos das sociedades fundidas verificados em exercícios anteriores ao do início do regime podem ser deduzidos ao lucro tributável do grupo até ao limite do lucro tributável da nova sociedade ou da sociedade incorporante, desde que seja obtida a autorização prevista no n.º 5 do artigo 67.º
+2 - Quando, durante a aplicação do regime, haja lugar a fusões entre sociedades do grupo ou uma sociedade incorpore uma ou mais sociedades não pertencentes ao grupo, os prejuízos das sociedades fundidas verificados em exercícios anteriores ao do início do regime podem ser deduzidos ao lucro tributável do grupo até ao limite do lucro tributável da nova sociedade ou da sociedade incorporante, desde que seja obtida a autorização prevista no artigo 69.º
 
 3 - Na dedução dos prejuízos fiscais devem ser primeiramente deduzidos os apurados há mais tempo.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -10,9 +10,9 @@
 
 5 - Nos casos previstos no número anterior, a declaração deve ser apresentada, em duplicado, ou enviada:
 
-a) Relativamente a rendimentos derivados de imóveis, exceptuados os ganhos resultantes da sua transmissão onerosa, até ao último dia útil do mês de Maio do ano seguinte àquele a que os mesmos respeitam ou até ao último dia útil do prazo de 30 dias a contar da data em que tiver cessado a obtenção dos rendimentos;
+a) Relativamente a rendimentos derivados de imóveis, exceptuados os ganhos resultantes da sua transmissão onerosa, a ganhos mencionados na alínea b) do n.º 3 do artigo 4.º, e a rendimentos mencionados no n.º 8) da alínea c) do n.º 3 do artigo 4.º do Código do IRC, até ao último dia útil do mês de Maio do ano seguinte àquele a que os mesmos respeitam ou até ao último dia útil do prazo de 30 dias a contar da data em que tiver cessado a obtenção dos rendimentos;
 
-b) Relativamente a ganhos resultantes da transmissão onerosa de imóveis e aos ganhos mencionados na alínea b) do n.º 3 do artigo 4.º, até ao último dia útil do prazo de 30 dias a contar da data da transmissão.
+b) Relativamente a ganhos resultantes da transmissão onerosa de imóveis, até ao último dia útil do prazo de 30 dias a contar da data da transmissão.
 
 6 - Quando for aplicável o regime especial de tributação dos grupos de sociedades:
 
@@ -25,3 +25,5 @@ b) Cada uma das sociedades do grupo, incluindo a sociedade dominante, deve apres
 8 - A correcção a que se refere o n.º 7 do artigo 46.º deve ser efectuada através de entrega ou envio da declaração de substituição, no prazo de 60 dias a contar da data da verificação do facto que a determinou, relativa a cada um dos exercícios em que já tenha decorrido o prazo de apresentação ou envio da declaração periódica de rendimentos.
 
 9 - Os elementos constantes das declarações periódicas devem, sempre que for caso disso, concordar exactamente com os obtidos na contabilidade ou nos registos de escrituração, consoante o caso.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

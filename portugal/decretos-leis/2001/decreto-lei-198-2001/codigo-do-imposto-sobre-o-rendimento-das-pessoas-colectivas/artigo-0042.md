@@ -4,7 +4,7 @@
 
 a) O IRC e quaisquer outros impostos que directa ou indirectamente incidam sobre os lucros;
 
-b) A colecta da contribuição autárquica que for dedutível nos termos do artigo 86.º;
+b) (Eliminada.)
 
 c) Os impostos e quaisquer outros encargos que incidam sobre terceiros que a empresa não esteja legalmente autorizada a suportar;
 
@@ -22,6 +22,8 @@ i) As despesas com combustíveis na parte em que o sujeito passivo não faça pr
 
 j) Os juros e outras formas de remuneração de suprimentos e empréstimos feitos pelos sócios à sociedade, na parte em que excedam o valor correspondente à taxa de referência Euribor a 12 meses do dia da constituição da dívida ou outra taxa definida por portaria do Ministro das Finanças que utilize aquela taxa como indexante.
 
-2 - Tratando-se de sociedades de profissionais sujeitas ao regime de transparência fiscal, é ainda aplicável aos encargos relacionados com a utilização de viaturas ligeiras de passageiros ou mistas a limitação constante da alínea a) do n.º 1 do artigo 33.º do Código do IRS.
+2 - (Eliminada.)
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 85/2001 - Diário da República n.º 180/2001, Série I-A de 2001-08-04](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), em vigor a partir de 2001-08-09

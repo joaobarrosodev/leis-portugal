@@ -2,9 +2,9 @@
 
 1 - Os pagamentos por conta são calculados com base no imposto liquidado nos termos do n.º 1 do artigo 83.º relativamente ao exercício imediatamente anterior àquele em que se devam efectuar esses pagamentos, líquido da dedução a que se refere a alínea f) do n.º 2 do mesmo artigo.
 
-2 - Os pagamentos por conta dos contribuintes cujo volume de negócios seja igual ou inferior a 100000000$00 ((euro) 498797,90) correspondem a 75% do montante do imposto referido no número anterior, repartido por três montantes iguais, arredondados, por excesso, para o milhar de escudos.
+2 - Os pagamentos por conta dos contribuintes cujo volume de négócios do exercício imediatamente anterior àquele em que se devam efectuar esses pagaemntos seja igual ou inferior a (euro) 498797,90 correspondem a 75% do montante do imposto referido no número anterior, repartido por três montantes iguais, arredondados, por excesso, para euros.
 
-3 - Os pagamentos por conta dos contribuintes com volume de negócios superior a 100000000$00 ((euro) 498797,90) correspondem a 85% do montante do imposto referido no n.º 1, repartido por três montantes iguais, arredondados, por excesso, para o milhar de escudos.
+3 - Os pagamentos por conta dos contribuinte cujo volume de négócios do exercício imediatamente anterior àquele em que se devam efecutar esses pagamentos seja superior a (euro) 498797,90 correspondem a 85% do montante do imposto referido no n.º 1, repartido por três montantes iguais, arredondados, por excesso, para euros.
 
 4 - No caso referido na alínea d) do n.º 4 do artigo 8.º, o imposto a ter em conta para efeitos do disposto no n.º 1 é o que corresponderia a um período de 12 meses, calculado proporcionalmente ao imposto relativo ao período aí mencionado.
 
@@ -17,3 +17,5 @@
 a) Os pagamentos por conta a efectuar após a ocorrência do facto determinante da cessação do regime são efectuados por cada uma das sociedades do grupo e calculados da forma indicada no número anterior;
 
 b) Os pagamentos por conta já efectuados pela sociedade dominante à data da ocorrência da cessação do regime são tomados em consideração para efeito do cálculo da diferença que tiver a pagar ou que deva ser-lhe reembolsada nos termos do artigo 96.º
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -8,6 +8,8 @@ a) Essa diferença, quando positiva, é considerada como rendimento de aplicaç�
 
 b) Essa diferença, quando negativa, é considerada como menos-valia, sendo dedutível apenas quando as partes sociais tenham permanecido na titularidade do sujeito passivo durante os três anos imediatamente anteriores à data da dissolução.
 
-3 - Verificando-se as condições previstas no artigo 46.º, a diferença considerada como rendimento de aplicação de capitais nos termos da alínea a) do número anterior é deduzida para efeitos de determinação do lucro tributável.
+3 - À diferença considerada como rendimento de aplicação de capitais nos termos da alínea a) do número anterior, é aplicável, consoante o caso, o disposto nos n.os 1 ou 7 do artigo 46.º
 
 4 - Relativamente aos sócios de sociedades abrangidas pelo regime de transparência fiscal, nos termos do artigo 6.º, ao valor que lhes for atribuído em virtude da partilha é ainda abatida a parte do resultado de liquidação que, para efeitos de tributação, lhes tenha sido já imputada, assim como a parte que lhes corresponder nos lucros retidos na sociedade nos exercícios em que esta tenha estado sujeita àquele regime.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -4,7 +4,7 @@
 
 2 - A taxa referida no número anterior é elevada para 70% nos casos em que tais despesas sejam efectuadas por sujeitos passivos total ou parcialmente isentos, ou que não exerçam, a título principal, actividades de natureza comercial, industrial ou agrícola.
 
-3 - São tributados autonomamente, à taxa correspondente a 20% da taxa normal mais elevada, os encargos dedutíveis relativos a despesas de representação e os relacionados com viaturas ligeiras de passageiros, motos e motociclos, efectuados ou suportados por sujeitos passivos não isentos e que exerçam, a título principal, actividade de natureza comercial, industrial ou agrícola.
+3 - São tributados autonomamente, à taxa correspondente a 20% da taxa normal mais elevada, os encargos dedutíveis relativos a despesas de representação e os relacionados com viaturas ligeiras de passageiros ou mistas, motos e motociclos, efectuados ou suportados por sujeitos passivos não isentos subjectivamente e que exerçam, a título principal, actividade de natureza comercial, industrial ou agrícola.
 
 4 - Consideram-se encargos relacionados com viaturas ligeiras de passageiros, motos e motociclos, nomeadamente, as reintegrações, rendas ou alugueres, seguros, despesas com manutenção e conservação, combustíveis e impostos incidentes sobre a sua posse ou utilização.
 
@@ -15,3 +15,5 @@
 7 - São sujeitas ao regime dos n.os 1 ou 2, consoante os casos, sendo as taxas aplicáveis, respectivamente, 35% ou 55%, as despesas correspondentes a importâncias pagas ou devidas, a qualquer título, a pessoas singulares ou colectivas residentes fora do território português e aí submetidas a um regime fiscal claramente mais favorável, tal como definido nos termos do Código, salvo se o sujeito passivo puder provar que tais encargos correspondem a operações efectivamente realizadas e não têm um carácter anormal ou um montante exagerado.
 
 8 - Excluem-se do disposto no n.º 3 os sujeitos passivos a que seja aplicado o regime previsto no artigo 53.º
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -16,6 +16,8 @@ f) Rendimentos referidos na alínea d) do n.º 3 do artigo 4.º obtidos por enti
 
 g) Rendimentos provenientes da intermediação na celebração de quaisquer contratos e rendimentos de outras prestações de serviços realizados ou utilizados em território português, com excepção dos relativos a transportes, comunicações e actividades financeiras.
 
+h) Rendimentos referidos no n.º 4 do artigo 101.º do Código do IRS, nas condições aí previstas.
+
 2 - Para efeitos do disposto no número anterior, consideram-se obtidos em território português os rendimentos mencionados no n.º 3 do artigo 4.º, exceptuados os referidos no n.º 4 do mesmo artigo.
 
 3 - As retenções na fonte têm a natureza de imposto por conta, excepto nos seguintes casos em que têm carácter definitivo:
@@ -31,3 +33,5 @@ b) Quando, não se tratando de rendimentos prediais, o titular dos rendimentos s
 6 - A obrigação de efectuar a retenção na fonte de IRC ocorre na data que estiver estabelecida para obrigação idêntica no Código do IRS ou, na sua falta, na data da colocação à disposição dos rendimentos, devendo as importâncias retidas ser entregues ao Estado até ao dia 20 do mês seguinte àquele em que foram deduzidas e essa entrega ser feita nos termos estabelecidos no Código do IRS ou em legislação complementar.
 
 7 - A retenção na fonte a que se refere a alínea f) do n.º 1 tem lugar sempre que o titular dos rendimentos aí mencionados não faça prova junto da entidade devedora dos mesmos, antes da sua colocação à disposição, de que não é controlado directa ou indirectamente pelos profissionais de espectáculos ou desportistas.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
