@@ -12,6 +12,22 @@ Manda o Governo, pelo Ministro da Educação, o seguinte:
 
 Curso superior de Serviço Social.
 
+2.º-A
+
+Unidades curriculares de opção
+
+O elenco de unidades curriculares de opção a oferecer é fixado pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+2.º-B
+
+Duração do ano e semestre lectivos
+
+1 - O número de semanas lectivas efectivas de cada ano lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 30.
+
+2 - O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
+
+> Aditado pelo/a [Portaria n.º 1290/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1290-2002-647536), publicado em 2002-09-23.
+
 3.º Ao curso referido no número anterior são reconhecidos os efeitos correspondentes aos da titularidade do grau de licenciatura do ensino superior público.
 
 4.º As habilitações mínimas que permitem o ingresso no curso atrás referido são as exigidas para o mesmo ou similares cursos do ensino público, sem prejuízo de outros requisitos que sejam estabelecidos no regulamento interno do Instituto Superior de Serviço Social de Lisboa, ora reconhecido.
