@@ -1,21 +1,21 @@
 ###### Artigo 135.º — Valor das taxas
 
-1 - A taxa de tráfego a que se refere a alínea b) do artigo 25.º deste Regulamento tem os seguintes valores, consoante as mercadorias movimentadas sobre que incide:
+A taxa de tráfego, a que se refere a alínea b) do artigo 25.º deste Regulamento, tem os seguintes valores, consoante as mercadorias movimentadas sobre que incide, por cada tonelada indivisível:
 
-a) Generalidade das mercadorias, por tonelada indivisível - 1$00;
+a) Granéis sólidos ... 10$00
 
-b) Líquidos a granel, por cada tonelada indivisível - 3$00;
+b) Granéis líquidos ... 10$00
 
-c) Combustíveis líquidos a granel para consumo das embarcações, por cada abastecimento e por metro cúbico ou fracção:
+c) Mercadoria contentorizada e taxas de contentores ... 40$00
 
-Pelos primeiros 50 m3 - 10$00/m3;
+d) Mercadorias em paletes, excluindo madeira ... 50$00
 
-No excedente a 50 m3 e até 100 m3 - 7$50/m3;
+e) Pedras, em atados ... 12$00
 
-Além de 100 m3 - 5$00/m3;
+f) Madeira, em descarga ... 50$00
 
-d) Automóveis e veículos motorizados de capacidade de carga até 500 kg - 50$00 por unidade;
+g) Madeira, em carga ... 12$00
 
-e) Camiões ou camionetas e veículos com capacidade de carga superior a 500 kg - 100$00 por unidade.
+h) Outras mercadorias ... 60$00
 
-2 - O mínimo cobrável é 10$00.
+> Alterado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

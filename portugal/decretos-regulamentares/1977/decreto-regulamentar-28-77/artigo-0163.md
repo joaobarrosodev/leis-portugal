@@ -1,3 +1,5 @@
 ###### Artigo 163.º — Taxas a aplicar em serviço extraordinário
 
-Fora do horário normal e aos domingos e feriados, as taxas referidas nos artigos 159.º e 162.º serão acrescidas dos adicionais que constam do artigo 46.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

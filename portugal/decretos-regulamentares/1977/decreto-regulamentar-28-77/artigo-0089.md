@@ -1,6 +1,6 @@
 ###### Artigo 89.º — Avenças
 
-A taxa de acostagem das embarcações nacionais de tráfego local, de pesca e rebocadores poderá ser substituída por uma avença anual, semestral ou trimestral, mediante o pagamento da seguinte tabela:
+A taxa de estacionamento/acostagem das embarcações nacionais de tráfego local, de pesca e rebocadores poderá ser substituída por uma avença anual, semestral ou trimestral, mediante o pagamento da seguinte tabela:
 
 a) Até 50 t de arqueação bruta:
 
@@ -25,3 +25,5 @@ Anual ... 6000$00
 Semestral ... 3000$00
 
 Trimestral ... 1500$00
+
+> Alterado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

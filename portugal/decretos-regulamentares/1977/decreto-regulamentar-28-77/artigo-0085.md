@@ -1,3 +1,5 @@
 ###### Artigo 85.º — Embarcações inactivas
 
-As embarcações fundeadas ou amarradas a bóias, que estejam inactivas, e as que se encontrem em construção ou reparação pagarão nos primeiros cento e oitenta dias de estadia 50% das taxas respectivas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

@@ -1,9 +1,5 @@
 ###### Artigo 90.º — Isenções
 
-São isentos de taxas de acostagem:
+(Revogado.)
 
-a) Os navios da Armada portuguesa e das estrangeiras em visita oficial ou de nações que concedam igual regalia;
-
-b) As embarcações à vela e a remos até 2 t de arqueação bruta, inclusive;
-
-c) As embarcações de qualquer natureza pertencentes a clubes ou associações nacionais de desporto.
+> Revogado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

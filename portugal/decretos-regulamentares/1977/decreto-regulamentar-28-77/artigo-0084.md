@@ -1,15 +1,15 @@
 ###### Artigo 84.º — Isenções
 
-São isentos do pagamento da taxa de estacionamento no porto:
+São isentos de pagamento de taxas de estacionamento/acostagem:
 
-a) Os navios da Armada portuguesa e estrangeira em visita oficial ou de nações que concedam igual regalia;
+a) Os navios da Armada portuguesa e os de armadas estrangeiras quando em visita oficial e ainda os de nações que concedam igual regalia;
 
-b) Os navios encarregados de missões científicas;
+b) As embarcações à vela e a remos até 2 tAB, inclusive;
 
-c) Os navios-hospitais;
+c) As embarcações de qualquer natureza pertencentes a clubes ou associações nacionais de desporto;
 
-d) As embarcações de tráfego local e de pesca até 200 tAB;
+d) Os navios e demais material flutuante pertencentes à alfândega, capitania do porto, Polícia Marítima, administrações e juntas portuárias e Instituto de Socorros a Náufragos;
 
-e) As embarcações desportivas e as de recreio;
+e) Navios-hospitais.
 
-f) As embarcações arribadas e os navios para desembarcar náufragos, feridos, doentes ou tripulantes, unicamente pelo tempo em que se mantiver a causa da sua entrada no porto.
+> Alterado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.

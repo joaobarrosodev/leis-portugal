@@ -1,5 +1,5 @@
-###### Artigo 182.º — Taxas das pesagens obrigatórias
+###### Artigo 182.º — Taxas de pesagens obrigatórias
 
-1 - Por cada pesagem obrigatória efectuada nas condições referidas no artigo anterior cobrar-se-á, dentro do horário normal de trabalho, a taxa única de 5$00.
+Por cada pesagem obrigatória efectuada nas condições referidas no artigo anterior cobrar-se-á, dentro do horário normal de trabalho, a taxa única de 6$50.
 
-2 - Por cada pesagem obrigatória efectuada fora do horário normal de trabalho cobrar-se-á a taxa única de 10$00.
+> Alterado pelo/a [Decreto Regulamentar n.º 97/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/97-1982-379560), publicado em 1982-12-17.
