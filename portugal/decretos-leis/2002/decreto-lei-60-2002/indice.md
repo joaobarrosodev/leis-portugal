@@ -62,7 +62,7 @@
 
 #### Secção V — Das entidades colocadoras e da subcontratação
 
-[Artigo 17.º — Entidades colocadoras](anexo/artigo-0017.md)
+[Artigo 17.º — Entidades comercializadoras](anexo/artigo-0017.md)
 
 [Artigo 18.º — Subcontratação](anexo/artigo-0018.md)
 
@@ -88,6 +88,8 @@
 
 [Artigo 25.º — Activo do fundo](anexo/artigo-0025.md)
 
+[Artigo 25.º-A — Participações em sociedades imobiliárias](anexo/artigo-0025-a.md)
+
 [Artigo 26.º — Actividades e operações permitidas](anexo/artigo-0026.md)
 
 [Artigo 27.º — Operações vedadas](anexo/artigo-0027.md)
@@ -106,7 +108,7 @@
 
 #### Secção IV — Das vicissitudes dos fundos
 
-[Artigo 33.º — Fusão e transformação de fundos](anexo/artigo-0033.md)
+[Artigo 33.º — Fusão, cisão e transformação](anexo/artigo-0033.md)
 
 [Artigo 34.º — Liquidação](anexo/artigo-0034.md)
 
@@ -128,7 +130,7 @@
 
 [Artigo 41.º — Administração](anexo/artigo-0041.md)
 
-[Artigo 42.º — Oferta pública e particular](anexo/artigo-0042.md)
+[Artigo 42.º — Oferta pública ou particular](anexo/artigo-0042.md)
 
 [Artigo 43.º — Duração do fundo](anexo/artigo-0043.md)
 
@@ -140,9 +142,11 @@
 
 [Artigo 47.º — Liquidação](anexo/artigo-0047.md)
 
-[Artigo 48.º — Fundos de investimento objecto de subscrição particular](anexo/artigo-0048.md)
+[Artigo 48.º — Fundos de investimento fechados de subscrição particular](anexo/artigo-0048.md)
 
-### Capítulo V — Dos fundos de investimento imobiliário mistos
+### Capítulo V — Das entidades comercializadoras e da subcontratação
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12
 
 [Artigo 49.º — Regime aplicável](anexo/artigo-0049.md)
 
@@ -156,7 +160,7 @@
 
 [Artigo 54.º — Suspensão das subscrições e resgates](anexo/artigo-0054.md)
 
-[Artigo 55.º — Composição do património](anexo/artigo-0055.md)
+[Artigo 55.º — Composição do património dos fundos de investimento mistos](anexo/artigo-0055.md)
 
 [Artigo 56.º — Outras disposições](anexo/artigo-0056.md)
 

@@ -1,9 +1,19 @@
-###### Artigo 17.º — Entidades colocadoras
+###### Artigo 17.º — Entidades comercializadoras
 
-1 - Tendo em vista a colocação das unidades de participação junto do público, a sociedade gestora pode recorrer aos serviços de entidades colocadoras autorizadas pela CMVM e identificadas no regulamento de gestão.
+1 - As unidades de participação de fundos de investimento são colocadas pelas entidades comercializadoras.
 
-2 - As entidades colocadoras referidas no número anterior exercem essa actividade por conta da sociedade gestora, de acordo com o contrato celebrado entre as mesmas, cujos termos, incluindo a indicação dos serviços relacionados com a subscrição que se comprometam a prestar e a correspondente remuneração, devem ser submetidos à aprovação da CMVM.
+2 - Podem ser entidades comercializadoras de unidades de participação:
 
-3 - No exercício da sua actividade, as entidades colocadoras respondem solidariamente com a sociedade gestora, perante os participantes, pelos prejuízos causados pelos seus actos e omissões.
+a) As entidades gestoras;
 
-4 - A CMVM pode definir, por regulamento, regras sobre as condições a que devem estar sujeitas as entidades colocadoras, no que se refere aos respectivos meios materiais e humanos, organização e funcionamento, tendo em vista a protecção dos interesses dos investidores.
+b) Os depositários;
+
+c) Os intermediários financeiros registados ou autorizados junto da CMVM para o exercício das actividades de colocação em ofertas públicas de distribuição ou de recepção e transmissão de ordens por conta de outrem;
+
+d) Outras entidades como tal previstas em regulamento da CMVM.
+
+3 - As relações entre a entidade gestora e as entidades comercializadoras regem-se por contrato escrito, sujeito a aprovação da CMVM.
+
+4 - As entidades comercializadoras respondem, solidariamente com a entidade gestora, perante os participantes, pelos danos causados no exercício da sua actividade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12

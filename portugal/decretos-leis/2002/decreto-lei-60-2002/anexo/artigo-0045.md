@@ -12,10 +12,12 @@ d) O aumento e redução do capital do fundo de investimento;
 
 e) A prorrogação da duração do fundo de investimento;
 
-f) A substituição da sociedade gestora;
+f) A substituição da entidade gestora, excepto quando se verifique, ao abrigo do disposto na alínea b) do n.º 6 do artigo 31.º do regime jurídico dos organismos de investimento colectivo, aprovado pelo Decreto-Lei n.º 252/2003, de 17 de Outubro, a transferência dos poderes de administração dos fundos de investimento imobiliário e da estrutura humana, material e técnica da sociedade gestora de fundos de investimento imobiliário para uma sociedade gestora de fundos de investimento mobiliário integrada no mesmo grupo financeiro;
 
 g) A liquidação do fundo de investimento nos termos previstos no artigo 47.º
 
 2 - Em caso algum, a assembleia pode pronunciar-se sobre decisões concretas de investimento ou aprovar orientações ou recomendações sobre esta matéria que não se limitem ao exercício da competência referida na alínea b) do número anterior.
 
 3 - O regulamento de gestão deve definir as regras de convocação e funcionamento e as competências da assembleia, aplicando-se, na sua falta ou insuficiência, o disposto na lei para as sociedades anónimas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12
