@@ -29,3 +29,13 @@
 [Artigo 13.º — (Legislação revogada)](artigo-0013.md)
 
 [Artigo 14.º — (Entrada em vigor)](artigo-0014.md)
+
+[Assinatura](assinatura.md)
+
+[QUADRO I](quadro-i/anexo.md)
+
+[QUADRO II — Ingredientes alimentares que necessitam de ser mencionados na denominação de venda](quadro-ii/anexo.md)
+
+[QUADRO III — Ingredientes alimentares que não necessitam de ser mencionados na denominação de venda](quadro-iii/anexo.md)
+
+[QUADRO IV](quadro-iv/anexo.md)
