@@ -2,7 +2,7 @@
 
 1 - São criados a medalha de dador de sangue, o diploma e o distintivo para galardoar a dedicação inerente à dádiva benévola de sangue.
 
-2 - A medalha de dador de sangue compreende os graus de medalha dourada, medalha prateada e medalha cobreada e será concedida pelo director do IPS nos seguintes casos:
+2 -A medalha de dador de sangue compreende os graus de medalha dourada, medalha prateada e medalha cobreada e será concedida pelo Ministro da Saúde nos seguintes casos:
 
 a) A medalha dourada será concedida aos dadores que tenham completado 60 dádivas benévolas de sangue;
 
@@ -15,3 +15,5 @@ c) A medalha cobreada aos dadores que hajam completado 20 dádivas.
 4 - O distintivo de dador de sangue será concedido pelo director do IPS aos dadores benévolos a partir da quinta doação, bem como aos indivíduos que se tenham evidenciado por actividades que estimulem a doação de sangue.
 
 5 - Os modelos dos galardões referidos nos números anteriores serão fixados por portaria do Ministro da Saúde.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 87/97 - Diário da República n.º 91/1997, Série I-A de 1997-04-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-1997-469585), em vigor a partir de 1997-04-23
