@@ -12,6 +12,8 @@
 
 [Artigo 2.º — Instalação](artigo-0002.md)
 
+[Artigo 2.º-A — Proibição de instalação](artigo-0002-a.md)
+
 [Artigo 3.º — Regime aplicável](artigo-0003.md)
 
 #### Secção II — Pedido de informação prévia
