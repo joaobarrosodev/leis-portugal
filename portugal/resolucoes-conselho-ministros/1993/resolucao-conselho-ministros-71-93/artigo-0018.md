@@ -14,7 +14,7 @@
 
 7 - No caso previsto no número anterior, bem como quando um concorrente não apresente nova proposta, mantém-se válido, para todos os efeitos, o valor apresentado imediatamente antes pelo mesmo concorrente.
 
-8 - Em qualquer dos casos previstos nos n.os 5 e 6 não poderá o concorrente em causa proceder a nova revisão do valor oferecido.
+8 - Em qualquer dos casos previstos nos n.os 5, 6 e 7 não poderá o concorrente em causa proceder a nova revisão do valor oferecido.
 
 9 - As revisões da oferta serão feitas nos termos do modelo indicado no anexo IV e apresentadas ao júri em sobrescrito fechado.
 
@@ -23,3 +23,5 @@
 a) Os concorrentes ainda envolvidos no processo de revisão não apresentem nova proposta que iguale ou ultrapasse a maior apresentada até ao momento por dado concorrente;
 
 b) Todos os concorrentes ainda envolvidos no processo de revisão não apresentem, durante um lance completo, ofertas de valor superior à última por eles apresentada, tendo-se verificado no lance imediatamente anterior uma situação de igualdade entre eles, procedendo-se, neste caso, a um sorteio para ordenação dos concorrentes em situação de igualdade.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 255/93 - Diário da República n.º 300/1993, 1º Suplemento, Série I-B de 1993-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/255-1993-415414), em vigor a partir de 1993-12-27.

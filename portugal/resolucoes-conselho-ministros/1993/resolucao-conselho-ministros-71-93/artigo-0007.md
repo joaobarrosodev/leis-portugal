@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Documentos à disposição dos interessados
 
-1 - Os interessados que o pretendam poderão obter gratuitamente, na sede social da AGA, sita em Lisboa, na Rua de Castilho, 14-C, 5.º, após a data de publicação do presente caderno de encargos e até cinco dias úteis do termo do prazo para a entrega das propostas, os seguintes documentos relativos àquela sociedade:
+1 - Os interessados que o pretendam poderão obter gratuitamente, na sede social da AGA, sita em Lisboa, na Rua de Castilho, 14-C, 5.º, após a data de publicação do presente caderno de encargos e até cinco dias úteis antes do termo do prazo para a entrega das propostas, os seguintes documentos relativos àquela sociedade:
 
 a) Um folheto informativo;
 
@@ -21,3 +21,5 @@ f) Composição dos órgãos sociais.
 4 - As entidades que, nos termos do n.º 2, tomem conhecimento da documentação aí referida ficam obrigadas a sigilo quanto ao que dela constar.
 
 5 - A sociedade pode ser visitada pelos interessados em qualquer dia útil, das 10 às 13 e das 15 às 18 horas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 255/93 - Diário da República n.º 300/1993, 1º Suplemento, Série I-B de 1993-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/255-1993-415414), em vigor a partir de 1993-12-27.

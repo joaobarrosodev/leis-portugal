@@ -56,7 +56,7 @@
 
 [Artigo 22.º — Pagamento](artigo-0022.md)
 
-[Artigo 23.º — Caução de obrigações](artigo-0023.md)
+[Artigo 23.º — Caução definitiva](artigo-0023.md)
 
 [Artigo 24.º — Homologação do resultado](artigo-0024.md)
 
