@@ -22,7 +22,7 @@
 
 [Artigo 9.º — Modificações do preço](artigo-0009.md)
 
-[Artigo 10.º — Catálogos](artigo-0010.md)
+[Artigo 10.º — Informação de preços](artigo-0010.md)
 
 [Artigo 11.º — Publicidade](artigo-0011.md)
 
@@ -40,7 +40,7 @@
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 
-[Artigo 17.º — Grupo técnico de acompanhamento](artigo-0017.md)
+[Artigo 17.º — Avaliação](artigo-0017.md)
 
 [Artigo 18.º — Contra-ordenações](artigo-0018.md)
 
@@ -53,3 +53,5 @@
 [Artigo 21.º — Entrada em vigor](anexo-18-o-b/artigo-0021.md)
 
 [Artigo 22.º — Revisão](anexo-18-o-b/artigo-0022.md)
+
+[Assinatura](anexo-18-o-b/assinatura.md)

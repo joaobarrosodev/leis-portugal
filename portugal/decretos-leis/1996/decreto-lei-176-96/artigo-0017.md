@@ -1,5 +1,5 @@
-###### Artigo 17.º — Grupo técnico de acompanhamento
+###### Artigo 17.º — Avaliação
 
-1 - Independentemente do disposto no artigo anterior, será criado um grupo técnico composto por representantes das associações de editores, livreiros, importadores, distribuidores, consumidores e do Ministério da Cultura, que procederá ao acompanhamento e avaliação da execução do presente diploma.
+O Instituto Português do Livro e das Bibliotecas deverá proceder ao acompanhamento regular da aplicação do presente diploma, em ordem a permitir avaliar os seus efeitos, culturais e económicos, no sector editorial e livreiro e a suscitar a produção de propostas de medidas, quando necessário, tendentes a corrigir e a melhorar o comércio do livro.
 
-2 - O Ministro da Cultura fixará, por despacho, a composição do grupo técnico referido no número anterior, ouvidas as associações interessadas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 216/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2000-580794), em vigor a partir de 2000-09-07
