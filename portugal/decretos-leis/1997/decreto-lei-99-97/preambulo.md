@@ -9,3 +9,5 @@ Assim:
 Nos termos do disposto no n.º 1 do artigo 16.º do Decreto-Lei n.º 74/96, de 18 de Junho, e no n.º 2 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/97 - Diário da República n.º 247/1997, Série I-A de 1997-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1997-671935), em vigor a partir de 1997-11-23
+
+> Alterado pelo/a [Decreto-Lei n.º 166/2000 - Diário da República n.º 180/2000, Série I-A de 2000-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2000-335901), em vigor a partir de 2000-08-10
