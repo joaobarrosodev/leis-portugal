@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-06-30 | Decreto-Lei n.º 45783 |
+| 1970-03-18 | leis-portugal (ato por identificar) |
