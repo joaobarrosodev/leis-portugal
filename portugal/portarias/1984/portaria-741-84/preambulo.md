@@ -2,7 +2,7 @@ Portaria n.º 741/84
 
 de 21 de Setembro
 
-Considerando que, nos termos do disposto na Portaria n.º 996/83, de 28 de Novembro, somente as promoções aos postos mais elevados que possam ser alcançados por um oficial de determinado quadro se processem por escolha;
+Considerando que, nos termos do disposto na Portaria n.º 996/83, de 28 de Novembro, as promoções aos postos de major, tenente-coronel e coronel são por escolha e antiguidade, excepto nos casos em que esse posto corresponda ao mais elevado de determinado quadro, em que a promoção será somente por escolha;
 
 Tornando-se necessário alterar em conformidade a Portaria n.º 576/77, de 15 de Setembro, que regulamenta o sistema de promoções dos oficiais do Exército;
 
@@ -11,5 +11,3 @@ Convindo, ainda, actualizar a designação dos quadros referidos no n.º 5 da me
 Nos termos do disposto na alínea e) do n.º 2 do artigo 44.º da Lei n.º 29/82, de 11 de Dezembro;
 
 Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, o seguinte:
-
-> Retificado pelo/a [Declaração - Diário da República n.º 227/1984, 1º Suplemento, Série I de 1984-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-308143), em vigor a partir de 1984-09-29
