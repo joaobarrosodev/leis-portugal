@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-01-01 | Lei n.º 52-C/96 |
 | 1999-01-01 | Lei n.º 87-B/98 |
 | 2001-01-01 | Lei n.º 30-G/2000 e mais 1 ato |
+| 2002-01-01 | Decreto-Lei n.º 323/2001 |
