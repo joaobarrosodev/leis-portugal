@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-03-08 | Decreto n.º 43527 |
+| 1973-09-13 | leis-portugal (ato por identificar) |
