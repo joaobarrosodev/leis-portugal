@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-02-27 | Decreto Legislativo Regional n.º 1/84/M |
+| 1984-03-31 | Declaração |
