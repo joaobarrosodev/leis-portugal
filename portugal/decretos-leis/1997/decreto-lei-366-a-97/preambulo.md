@@ -29,5 +29,3 @@ Foi ouvida a Associação Nacional de Municípios Portugueses.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 3.º, Decreto-Lei n.º 48/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2015-66953313) As alterações introduzidas pelo Decreto-Lei n.º 48/2015, de 10 de abril, aplicam-se aos requerimentos apresentados pelos interessados, nos termos do n.º 3 do artigo 8.º da Portaria n.º 29-B/98, de 15 de janeiro, com vista à concessão de licença para a gestão de um sistema integrado de resíduos de embalagens, que, à data da entrada em vigor do presente decreto-lei, não tenham sido objeto de decisão final.
