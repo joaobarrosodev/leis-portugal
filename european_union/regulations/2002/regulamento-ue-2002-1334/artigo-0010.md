@@ -1,0 +1,7 @@
+###### Artigo 10.º — Controlo e sanções
+
+1. O Estado-Membro verificará a observância das condições de concessão do financiamento comunitário, nomeadamente no tocante ao respeito das condições de aprovação, à execução dos programas de actividades aprovados, às despesas efectivamente realizadas e à participação financeira dos operadores oleícolas em causa. Para o efeito, porá em prática um plano de controlo aplicado a uma amostra determinada por análise de riscos, composta por, pelo menos, 30 % das organizações de produtores oleícolas e pela totalidade das outras organizações de operadores oleícolas beneficiárias de financiamento comunitário a título do presente regulamento.
+
+2. O Estado-Membro designará ou, se for caso disso, estabelecerá o regime de sanções aplicável às irregularidades conexas com o presente regulamento. Essas sanções devem ser efectivas, proporcionadas e dissuasoras e comportar, para os casos mais graves, a retirada da aprovação e penalidades financeiras de montante pelo menos duplo do financiamento comunitário abrangido pela irregularidade.
+
+3. No âmbito do controlo a que se refere o n.o 1, serão constituídos processos individualizados por organização de operadores oleícolas objecto de controlo. Serão incluídos nesses processos os comprovativos das verificações e do controlo efectuados e, se for caso disso, indicadas as anomalias detectadas e as sanções aplicadas.
