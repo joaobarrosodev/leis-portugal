@@ -13,3 +13,5 @@ c) Técnico de fazenda principal, de entre técnicos de fazenda de 1.ª classe, 
 d) Técnico de fazenda de 1.ª classe, de entre técnicos de fazenda de 2.ª classe, com, pelo menos, três anos de serviço na categoria, classificados, no mínimo, de Bom;
 
 e) Técnico de fazenda de 2.ª classe, de entre indivíduos habilitados com curso superior que não confira grau de licenciatura considerado adequado e que sejam aprovados em estágio, com classificação não inferior a Bom (14 valores).
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 419/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1999-667351), em vigor a partir de 1999-10-26
