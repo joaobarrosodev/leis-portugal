@@ -1,0 +1,27 @@
+###### Artigo 22.º — Divisão de Prevenção, Formação e Sensibilização
+
+À DPFS compete, designadamente:
+
+a) Promover e incentivar acções de divulgação da matéria de protecção civil junto da população, com vista à adopção de normas de procedimento convenientes à sua autoprotecção em caso de acidente grave, catástrofe ou calamidade e orientar e prestar apoio técnico aos delegados e corpos de bombeiros na execução daquelas acções;
+
+b) Apoiar as campanhas ou acções de sensibilização;
+
+c) Elaborar a proposta do plano anual de formação, ouvidos os demais dirigentes do serviço;
+
+d) Promover e apoiar a formação, em matéria de protecção civil;
+
+e) Assegurar ou promover, directamente ou através de acordos de cooperação com entidades acreditadas, a formação dos elementos dos corpos de bombeiros e dos tripulantes de ambulância;
+
+f) Promover formas de articulação com os serviços de saúde;
+
+g) Elaborar ou promover os programas das matérias de protecção civil a incluir nos programas dos vários graus de ensino;
+
+h) Elaborar ou promover os textos para apoio ao exercício das competências referidas nas alíneas anteriores;
+
+i) Instruir os processos de formação do pessoal do SRPCBA, bem como coordenar e apoiar os processos de candidatura ao Fundo Social Europeu;
+
+j) Coordenar e gerir o material de áudio-visual do SRPCBA;
+
+k) Assegurar o funcionamento de um centro de documentação responsável pela organização, actualização e conservação do património documental e bibliográfico do SRPCBA, nas áreas das suas competências;
+
+l) Colaborar na execução das suas competências com os outros serviços do SRPCBA.
