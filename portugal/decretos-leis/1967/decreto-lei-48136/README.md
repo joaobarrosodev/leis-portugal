@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-12-20 | Decreto-Lei n.º 48136 |
+| 1974-02-15 | leis-portugal (ato por identificar) |
