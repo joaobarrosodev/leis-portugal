@@ -6,4 +6,8 @@
 
 3 - Nos créditos a médio e a longo prazos, qualquer que seja a forma da respectiva titulação, a cobrança dos juros será efectuada no termo de cada período semestral ou anual, consoante haja sido acordado pelas partes.
 
-4 - Não podem ser capitalizados juros correspondentes a um período inferior a um ano, salvo convenção entre as partes posterior ao vencimento, e, neste caso, nunca por período inferior a três meses.
+4 - Não podem ser capitalizados juros correspondentes a período inferior a um ano, excepto se houver convenção entre as partes e os juros não corresponderem a um período inferior a três meses.
+
+5 - O disposto no número anterior prevalece sobre quaisquer disposições, legais ou regulamentares, de carácter especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 83/86 - Diário da República n.º 103/1986, Série I de 1986-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-1986-227446), em vigor a partir de 1986-06-05
