@@ -5,3 +5,7 @@
 2 - O cumprimento da pena de suspensão tem início a partir do dia da respectiva notificação.
 
 3 - Se à data do início da suspensão estiver suspensa ou cancelada a inscrição do arguido, o cumprimento da pena de suspensão tem início a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da inscrição, ou a reinscrição, ou a partir do termo da execução da data em que termina a execução da anterior pena de suspensão.
+
+4 - Quando, na pendência de processo disciplinar ou de cumprimento de pena de suspensão, o despachante oficial pedir o cancelamento da cédula ou a suspensão da inscrição na CDO, só poderá exercer a actividade de representação perante a alfândega, sob qualquer forma, após a conclusão do processo ou o cumprimento da pena de suspensão aplicada.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 73/2001 - Diário da República n.º 48/2001, Série I-A de 2001-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2001-385026), em vigor a partir de 2001-03-03

@@ -1,6 +1,6 @@
 ###### Artigo 61.º — Deveres sociais e deontológicos
 
-Constituem deveres sociais e deontológicos do despachante oficial:
+1 - Constituem deveres sociais e deontológicos do despachante oficial:
 
 a) Desempenhar os cargos para que seja designado pelos órgãos da CDO, salvo escusa justificada;
 
@@ -25,3 +25,9 @@ j) Apor na conta ou documento de natureza similar e por cada serviço prestado o
 l) Comunicar à CDO, no prazo de 30 dias, qualquer mudança do domicílio profissional, bem como qualquer outra ocorrência relevante no seu estatuto profissional;
 
 m) Comunicar à CDO, para efeitos de participação ao Ministério Público, quaisquer factos detectados no exercício das suas funções que constituam crime público.
+
+2 - Todas as quantias devidas à CDO, designadamente por quotas, vinhetas, taxas, multas ou por quaisquer serviços, serão pagas nos prazos concedidos para o efeito, que não poderão ser inferiores a 15 dias, cabendo ao respectivo tesoureiro notificar o despachante oficial, por carta registada com aviso de recepção, para proceder ao seu pagamento.
+
+3 - Na falta de pagamento voluntário, será suspensa a inscrição do despachante oficial pelo período que durar o incumprimento, comunicando-se-lhe esta decisão, devendo o tesoureiro extrair a respectiva certidão de dívida, a qual constitui título executivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 73/2001 - Diário da República n.º 48/2001, Série I-A de 2001-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2001-385026), em vigor a partir de 2001-03-03

@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Revogação](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA CÂMARA DOS DESPACHANTES OFICIAIS
 
 ### Capítulo I — Disposições gerais
