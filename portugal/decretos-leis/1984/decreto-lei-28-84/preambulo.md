@@ -109,3 +109,5 @@ Assim:
 No uso da autorização legislativa conferida pelos artigos 1.º, alínea a), 2.º e 4.º, alínea a), da Lei n.º 12/83, de 24 de Agosto, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
 > Alterado pelo/a [Declaração - Diário da República n.º 77/1984, Suplemento n.º 2, Série I de 1984-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-631459), em vigor a partir de 1984-03-31
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 143/2001 - Diário da República n.º 97/2001, Série I-A de 2001-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2001-165020), em vigor a partir de 2001-05-26
