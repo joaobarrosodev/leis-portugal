@@ -1,0 +1,77 @@
+### CAPÍTULO III — Disposições financeiras
+
+XVIII
+
+Princípios de gestão económico-financeira
+
+1 - O Centro adoptará uma organização financeira e contabilística do tipo empresarial, tomando como referencial o Plano Oficial de Contabilidade e aplicando a legislação referente às empresas públicas para amortizações, reintegrações e reavaliações do activo.
+
+2 - O Centro implementará um sistema de contabilidade analítica que permita o apuramento do custo da formação, por especialidade e ou formando.
+
+3 - O Instituto, por um lado, e o segundo outorgante do protocolo, por outro, pagarão a comparticipação financeira que lhes competir para a cobertura das actividades do Centro, de acordo com as necessidades deste, devidamente comprovadas.
+
+4 - Para efeitos do disposto no número anterior o Centro elaborará mensalmente o orçamento de tesouraria, subdividido em despesas de funcionamento e capital, que enviará ao Instituto e ao segundo outorgante.
+
+XIX
+
+Instrumentos de gestão provisional e de controle de gestão
+
+A gestão do Centro será disciplinada pelos seguintes instrumentos:
+
+a) Planos de actividades e financeiros plurianuais;
+
+b) Plano de actividades e orçamentos anuais, individualizando, pelo menos, as despesas de funcionamento e as despesas de capital, financiamento e cambial e as suas actualizações;
+
+c) Relatórios trimestrais de controle orçamental abrangendo os aspectos financeiros e técnicos.
+
+XX
+
+Planos de actividades e financeiros plurianuais
+
+1 - Os planos de actividades plurianuais estabelecerão a estratégia a seguir pelo Centro, sendo reformulados sempre que as circunstâncias o justifiquem.
+
+2 - Os planos financeiros plurianuais incluirão o programa de investimento e respectiva(s) fonte(s) de financiamento.
+
+XXI
+
+Plano de actividades e orçamentos anuais e relatórios de controle orçamental
+
+1 - O Centro preparará, por cada ano económico, o plano de actividades e os orçamentos anuais, os quais deverão ser completados com os desdobramentos necessários para permitir a descentralização de responsabilidades e adequado controle, bem como a apreciação de indicadores respeitantes aos resultados atingidos pelas acções de formação implementadas.
+
+2 - As propostas de planos de actividades e os orçamentos anuais deverão enviados aos outorgantes até 31 de Maio do ano anterior, devendo os mesmos dar a sua aprovação de princípio no prazo de 90 dias.
+
+3 - O plano de actividades e o orçamento, acompanhados do parecer da comissão de fiscalização, serão aprovados em definitivo no prazo de 30 dias após a aprovação do plano e do orçamento do IEFP.
+
+4 - Os relatórios de controle orçamental devem ser apresentados ao conselho de administração do Centro no prazo de quinze dias após o término do período a que se referem e remetidos aos outorgantes nos quinze dias subsequentes.
+
+XXII
+
+Documentos de prestação de contas
+
+1 - Anualmente, com referência a 31 de Dezembro, serão elaborados os documentos de prestação de contas, que compreenderão:
+
+a) Relatório do conselho de administração sobre as actividades e situação do Centro;
+
+b) Balanço analítico;
+
+c) Demonstração de resultados;
+
+d) Outros indicadores significativos das actividades do Centro directamente relacionados com os programas de formação realizados durante o exercício.
+
+3 - Os elementos de prestação de contas deverão ser enviados, para parecer, à comissão de fiscalização até fins de Fevereiro do ano seguinte e enviados pelo conselho de administração do Centro à comissão executiva do IEFP até 31 de Março.
+
+4 - Os saldos apurados no fim do exercício transitarão para o ano seguinte.
+
+XXIII
+
+Receitas e despesas
+
+1 - As despesas com instalações e equipamento do Centro poderão ser suportadas até 100% pelo IEFP.
+
+2 - A cobertura das despesas de funcionamento do Centro, a suportar pelo IEFP, não poderá exceder 95%, competindo ao segundo outorgante assumir a restante comparticipação.
+
+3 - Para as acções de formado profissional a desenvolver no Centro e que o IEFP considere elegíveis para a apresentação ao Fundo Social Europeu ou de interesse nacional a comparticipação do IEFP será de molde a cobrir a totalidade das despesas de funcionamento co-financiadas por aquele Fundo comunitário, deduzidas eventuais receitas das acções.
+
+4 - As importâncias pagas pelas entidades referidas na cláusula III a título de inscrição nos cursos integram a comparticipação do segundo outorgante.
+
+5 - As receita provenientes da venda de produtos ou da prestação de serviços constituem receitas do Centro, que serão deduzidas na devida proporção da comparticipação dos outorgantes referida no n.º 2.
