@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-08-17 | Decreto-Lei n.º 44513 |
+| 1963-06-29 | leis-portugal (ato por identificar) |
