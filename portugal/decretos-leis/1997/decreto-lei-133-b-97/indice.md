@@ -52,7 +52,7 @@
 
 [Artigo 18.º — Condições de atribuição](artigo-0018.md)
 
-[Artigo 19.º — Limites etários do subsídio familiar a crianças e jovens](artigo-0019.md)
+[Artigo 19.º — Limites etários do subsidio familiar a crianças e jovens](artigo-0019.md)
 
 [Artigo 20.º — Equiparação de cursos](artigo-0020.md)
 
@@ -207,3 +207,5 @@
 [Artigo 79.º — Norma transitória](artigo-0079.md)
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
+
+[Assinatura](assinatura.md)
