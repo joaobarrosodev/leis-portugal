@@ -26,8 +26,10 @@ b) 15% dos emolumentos pessoais, cobrados nos termos dos artigos 2.º, 3.º, 4.�
 
 c) 50% do valor das multas ou coimas cobradas em processos de infracção fiscal, nos termos do artigo 61.º do Decreto-Lei n.º 376-A/89, de 25 de Outubro;
 
-d) 10% dos montantes retidos nos termos do n.º 3 do artigo 2.º da Decisão do Conselho n.º <a href="eurlex.asp?ano=1988&id=388D0376" title="Link para Decisão da Comunidade Europeia">88/376/CEE</a>, EURATOM, de 24 de Junho, a título de despesas de cobrança de direitos aduaneiros e niveladores agrícolas comunitários.
+d) 4% dos montantes retidos nos termos do n.º 3 do artigo 2.º da Decisão do Conselho n.º 2000/597/CE, EURATOM, de 29 de Setembro, a título de despesas de cobrança de direitos aduaneiros e niveladores agrícolas comunitários.
 
 9 - Sempre que, em qualquer ano, as receitas previstas nas alíneas b) e d) do número anterior sejam inferiores a 35% dos custos do suplemento, serão transferidas verbas para o fundo de estabilização até repor aquela percentagem, podendo, designadamente, para o efeito ser elevadas as percentagens previstas nas alíneas b) e d).
 
 10 - A percentagem prevista na alínea b) do n.º 8 pode ser elevada na medida em que se revelar indispensável para cobrir os custos dos subsídios de deslocação a incorporar no Orçamento do Estado a partir de 1991.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2003 - Diário da República n.º 29/2003, Série I-A de 2003-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2003-209587), em vigor a partir de 2003-02-09

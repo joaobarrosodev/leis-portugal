@@ -25,3 +25,5 @@
 [Artigo 11.º — Legislação subsidiária](artigo-0011.md)
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)
