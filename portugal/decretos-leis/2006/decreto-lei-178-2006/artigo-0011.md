@@ -1,0 +1,3 @@
+###### Artigo 11.º — Autoridade Nacional dos Resíduos
+
+Compete ao organismo com atribuições na área dos resíduos tutelado pelo ministério responsável pela área do ambiente, enquanto Autoridade Nacional dos Resíduos, doravante designada ANR, assegurar e acompanhar a implementação de uma estratégia nacional para os resíduos, mediante o exercício de competências próprias de licenciamento, da emissão de normas técnicas aplicáveis às operações de gestão de resíduos, do desempenho de tarefas de acompanhamento das actividades de gestão de resíduos, de uniformização dos procedimentos de licenciamento e dos assuntos internacionais e comunitários no domínio dos resíduos.
