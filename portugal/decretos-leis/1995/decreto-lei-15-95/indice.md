@@ -4,29 +4,11 @@
 
 ### Capítulo I — Dos agentes da propriedade industrial
 
-#### Secção I — Disposições gerais
-
 [Artigo 1.º — Agentes oficiais da propriedade industrial](artigo-0001.md)
-
-[Artigo 1.º-A — Forma e tramitação dos pedidos](artigo-0001-a.md)
-
-[Artigo 1.º-B — Princípio da cooperação](artigo-0001-b.md)
-
-#### Secção II — Aquisição da qualidade de agente oficial da propriedade industrial
 
 [Artigo 2.º — Condições de acesso](artigo-0002.md)
 
 [Artigo 3.º — Exame de prestação de provas](artigo-0003.md)
-
-#### Secção III — Reconhecimento das qualificações profissionais
-
-[Artigo 3.º-A — Liberdade de estabelecimento em Portugal](artigo-0003-a.md)
-
-[Artigo 3.º-B — Liberdade de prestação de serviços](artigo-0003-b.md)
-
-#### Secção IV — Exercício da actividade dos agentes oficiais da propriedade industrial
-
-[Artigo 3.º-C — Uso de título profissional e exercício de actividade](artigo-0003-c.md)
 
 [Artigo 4.º — Júri do exame](artigo-0004.md)
 
@@ -85,3 +67,5 @@
 [Artigo 30.º — Boletim](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
