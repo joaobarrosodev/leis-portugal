@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-05-18 | Directiva 2001/25/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001 |
+| 2005-03-29 | DIRECTIVA 2002/84/CE e mais 2 atos |
