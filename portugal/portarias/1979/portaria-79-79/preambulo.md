@@ -24,7 +24,9 @@ a) Actualização do conhecimento das existências de suínos a nível nacional;
 
 b) Registo obrigatório das explorações suínas, sem qualquer limitação quanto ao número de animais;
 
-c) Declaração periódica, em Janeiro e Julho, do número de animais existentes nas explorações registadas;
+c) Declaração periódica, em Abril e Dezembro, do número de animais existentes nas explorações registadas.
+
+> Alterado pelo/a [Portaria n.º 146/80](https://diariodarepublica.pt/dr/detalhe/portaria/146-1980-677625), publicado em 1980-03-31.
 
 d) Licenciamento das explorações suínas de tipo industrial, com defesa sanitária;
 
