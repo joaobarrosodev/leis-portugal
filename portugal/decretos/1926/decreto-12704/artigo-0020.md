@@ -2,61 +2,45 @@
 
 As condições de admissão ao concurso a que se refere o artigo anterior serão as seguintes:
 
-A) Para os cursos de infantaria e cavalaria:
+A) Para os cursos de cavalaria e infantaria
 
-1.ª Não ter completado 21 anos de idade no dia 20 de Outubro do ano em que pretenda matricular-se;
+1.º Não ter completado vinte e dois anos de idade até o dia 20 de Outubro do ano em que pretenda matricular-se;
 
-2.ª Ter bom comportamento militar e civil;
+2.º Ter bom comportamento militar e civil;
 
-3.ª Possuir o curso de sciências dos liceus ou do Colégio Militar;
+3.º Possuir o curso completo de sciências dos liceus ou do Colégio Militar;
 
-4.ª Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades, ou nas equivalentes professadas no Instituto Superior Técnico:
+4.º Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades:
 
 a) Álgebra superior, geometria analítica e trigonometria esférica;
 
 b) Curso geral de física;
 
-c) Desenho rigoroso.
+c) Desenho rigoroso;
 
-5.ª Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército.
+ou nas seguintes, professadas no Instituto Superior Técnico:
 
-B) Para o curso de artilharia:
+a) Matemáticas gerais;
 
-1.ª Não ter completado 24 anos de idade no dia 20 de Outubro do ano em que pretenda matricular-se;
+b) Física industrial (1.ª e 2.ª partes);
 
-2.ª Ter bom comportamento militar e civil;
+c) Desenho de construção civil;
 
-3.ª Possuir o curso de sciências dos liceus ou Colégio Militar;
+5.º Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército;
 
-4.ª Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades, ou nas equivalentes professadas no Instituto Superior Técnico:
+6.º Ter altura não inferior a 1 m,58.
 
-a) Álgebra superior, geometria analítica e trigonometria esférica;
+B) Curso de artilharia
 
-b) Geometria descritiva e estereotomia;
+1.º Não ter completado vinte e quatro anos de idade até o dia 20 de Outubro do ano em que pretenda matricular-se;
 
-c) Curso geral de física;
+2.º Ter bom comportamento militar e civil;
 
-d) Desenho rigoroso;
+3.º Possuir o curso completo de sciências dos liceus ou do Colégio Militar;
 
-e) Cálculo infinitesimal;
+4.º Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades:
 
-f) Curso geral de química;
-
-g) Desenho de máquinas.
-
-5.ª Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército.
-
-C) Para o curso de engenharia militar:
-
-1.ª Não ter completado 24 anos de idade no dia 20 de Outubro do ano em que pretenda matricular-se;
-
-2.ª Ter bom comportamento militar e civil;
-
-3.ª Possuir o curso de sciências dos liceus ou do Colégio Militar;
-
-4.ª Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades, ou nas equivalentes professadas no Instituto Superior Técnico:
-
-a) Álgebra superior, geometria analítica e trigonometria esférica;
+a) Álgebra superior, geometria analítica, trigonometria esférica;
 
 b) Geometria descritiva e estereotomia;
 
@@ -64,98 +48,144 @@ c) Curso geral de física;
 
 d) Desenho rigoroso;
 
-e) Cálculo infinitesimal;
+e) Desenho de máquinas;
 
-f) Curso geral de química;
+f) Cálculo infinitesimal;
 
-g) Curso geral de mineralogia e geologia;
+g) Curso geral de química;
 
-h) Desenho de máquinas;
+ou nas seguintes, professadas no Instituto Superior Técnico:
+
+a) Matemáticas gerais;
+
+b) Geometria descritiva (1.ª e 2.ª partes);
+
+c) Física industrial (1.ª e 2.ª partes);
+
+d) Desenho de construção civil;
+
+e) Desenho de máquinas;
+
+f) Cálculo diferencial, integral e das variações;
+
+g) Química geral;
+
+5.º Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército;
+
+6.º Ter altura não inferior a 1 m,58.
+
+C) Para o curso de engenharia militar
+
+1.º Não ter completado vinte e quatro anos de idade até o dia 20 de Outubro do ano em que pretenda matricular se;
+
+2.º Ter bom comportamento militar e civil;
+
+3.º Possuir o curso completo de sciências dos liceus ou do Colégio Militar;
+
+4.º Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades:
+
+a) Álgebra superior, geometria analítica e trigonometria esférica;
+
+b) Geometria descritiva e estereotomia;
+
+c) Curso geral de física;
+
+d) Curso de termodinâmica;
+
+e) Desenho rigoroso;
+
+f) Desenho de máquinas;
+
+g) Cálculo infinitesimal;
+
+h) Curso geral de química;
+
+i) Curso geral de mineralogia e geologia;
+
+j) Mecânica racional;
+
+k) Análise química (1.ª parte);
+
+l) Economia política;
+
+ou nas seguintes professadas no Instituto Superior Técnico:
+
+a) Matemáticas gerais;
+
+b) Geometria descritiva (1.ª e 2.ª partes);
+
+c) Física industrial (1.ª e 2.ª partes);
+
+d) Desenho de construção civil;
+
+e) Desenho de máquinas;
+
+f) Cálculo diferencial, integral e das variações;
+
+g) Química geral;
+
+h) Química inorgânica, orgânica e elementos de análise;
 
 i) Mecânica racional;
 
-j) Acústica, óptica e calor;
+j) Economia política. Estatística. Direito industrial;
 
-k) Análise química pura e aplicada;
+k) Noções de mineralogia e geologia;
 
-l) Economia política.
+5.º Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército;
 
-5.ª Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército.
+6.º Ter altura não inferior a 1 m,58.
 
-D) Para o curso de administração militar:
+D) Para o curso de administração militar
 
-1.ª Não ter completado 22 anos de idade no dia 20 de Outubro do ano em que pretenda matricular-se;
+1.º Não ter completado vinte e dois anos de idade no dia 20 de Outubro do ano em que pretenda matricular-se;
 
-2.ª Ter bom comportamento militar e civil;
+2.º Ter bom comportamento militar e civil;
 
-3.ª Possuir o 5.º ano do curso dos liceus, ou habilitação equivalente do Instituto Profissional dos Pupilos do Exército;
+3.º Possuir qualquer dos cursos professados no Instituto Superior de Comércio ou os cursos geral e médio de comércio do Instituto Profissional dos Pupilos do Exército ou os cursos geral e médio de comércio (com excepção da língua alemã) de qualquer dos institutos comerciais, que se compõem das seguintes disciplinas e cursos práticos:
 
-4.ª Possuir qualquer dos cursos professados no Instituto Superior de Comércio ou os cursos geral e médio de comércio de qualquer dos institutos comerciais ou do Instituto Profissional dos Pupilos do Exército, que se compõem das seguintes disciplinas e cursos práticos:
+A) Curso geral do comércio
 
-A) Curso geral de comércio:
+a) Matemáticas elementares. Matemáticas gerais;
 
-a) Matemáticas elementares;
+b) Física geral (1.ª e 2.ª partes);
 
-b) Física geral (1.ª parte);
-
-c) Química geral. Elementos de análise química (1.ª parte);
+c) Química geral (1.ª e 2.ª partes);
 
 d) Tecnologia;
 
-e) Inglês;
+e) Mineralogia e geologia;
 
-f) Matemáticas gerais;
+f) Geografia e história económicas gerais. Geografia e história económicas de Portugal e colónias;
 
-g) Física geral (2.ª parte);
+g) Língua inglesa;
 
-h) Química geral. Elementos de análise química (2.ª parte);
+h) Cursos práticos da língua francesa, dactilografia, estenografia e caligrafia.
 
-i) Geografia e história, económicas (1.ª parte);
+B)Curso médio do comércio
 
-j) Mineralogia e geologia;
+a) Análise química;
 
-k) Inglês e dos cursos práticos de francês, caligrafia, dactilografia e estenografia;
+b) Matérias primas. Mercadorias;
 
-B) Curso médio de comércio:
+c) Higiene;
 
-l) Análise química;
+d) Direito político, administrativo e civil. Direito comercial e marítimo;
 
-m) Geografia e história, económicas (2.ª parte);
+e) Sciência económica;
 
-n) Contabilidade geral;
+f) Cálculo comercial. Operações financeiras. Seguros;
 
-o) Aritmética comercial;
+g) Contabilidade geral. Contabilidade aplicada;
 
-p) Direito político, administrativo e civil;
+h) Cursos práticos de língua francesa e inglesa. Laboratório de análise química e laboratório de matérias primas e mercadorias. Prática de aritmética comercial e de contabilidade geral. Prática de álgebra financeira e de contabilidade aplicada. Escritório comercial;
 
-q) Matérias primas e mercadorias;
+4.º Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército;
 
-r) Sciência económica;
+5.º Ter altura não inferior a 1 m,58.
 
-a) Contabilidade aplicada;
+§ único (transitório). Até o concurso de admissão de 1933, inclusive, poderão os candidatos à matrícula no curso de engenharia militar e no curso complementar de artilharia instruir os seus requerimentos com as certidões de aprovação nas disciplinas, professadas em qualquer das Universidades, que eram exigidas pelo decreto n.º 12704, com as rectificações do decreto n.º 13657, de 25 de Outubro de 1926.
 
-t) Álgebra financeira;
-
-u) Direito comercial e marítimo;
-
-v) Higiene e dos cursos práticos de francês, inglês, escritório comercial, laboratórios químico e de matérias primas e higiene.
-
-5.ª Ser aprovado por uma junta de inspecção, que verificará se o candidato possui as qualidades necessárias para o exercício da carreira de oficial do exército.
-
-E) Para o curso complementar de artilharia:
-
-1.ª Possuir o curso da arma de artilharia da Escola Militar;
-
-2.ª Ter aprovação nas seguintes disciplinas, professadas em qualquer das Universidades, ou nas equivalentes professadas no Instituto Superior Técnico:
-
-a) Mecânica racional;
-
-b) Química orgânica;
-
-c) Curso geral de mineralogia e geologia.
-
-3.ª Ter pôsto não superior a capitão;
-
-4.ª Ter exemplar comportamento e boas informações dos comandantes sob cujas ordens tenha servido, especialmente pelo que se refere à sua competência técnica.
+> Alterado pelo/a Artigo 1.º do/a [Decreto n.º 18883 - Diário do Govêrno n.º 225/1930, Série I de 1930-09-27](https://diariodarepublica.pt/dr/detalhe/decreto/18883-1930-657436), em vigor a partir de 1930-09-27
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto n.º 13657 - Diário do Govêrno n.º 105/1927, Série I de 1927-05-23](https://diariodarepublica.pt/dr/detalhe/decreto/13657-1927-687398), em vigor a partir de 1927-05-23

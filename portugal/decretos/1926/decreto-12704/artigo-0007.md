@@ -2,6 +2,6 @@
 
 Para verificar se os alunos possuem os conhecimentos constantes dos respectivos programas, haverá, anualmente e por cada cadeira, exames.
 
-§ 1.º Para os alunos que, nessa primeira época e em qualquer cadeira, não tenham obtido aprovação, haverá uma segunda época de exames.
+§ 1.º Haverá uma segunda época de exames, apenas para os alunos que na primeira época não tenham obtido aprovação em uma ou duas das cadeiras do ano do respectivo curso.
 
-§ 2.º Não poderão ser admitidos a exame, na segunda época, os alunos que, na primeira época, não tenham obtido aprovação na maioria das cadeiras do respectivo ano do curso.
+> Alterado pelo/a Artigo 1.º do/a [Decreto n.º 18883 - Diário do Govêrno n.º 225/1930, Série I de 1930-09-27](https://diariodarepublica.pt/dr/detalhe/decreto/18883-1930-657436), em vigor a partir de 1930-09-27
