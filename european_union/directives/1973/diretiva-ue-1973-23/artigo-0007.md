@@ -1,0 +1,3 @@
+###### Artigo 7º
+
+Sempre que não existam as normas harmonizadas, nos termos do artigo 5º, ou as regras de segurança publicadas nos termos do artigo 6º, e tendo em vista a colocação no mercado referida no artigo 2º, ou a livre circulação referida no artigo 3º, os Estados-membros tomarão todas as medidas necessárias para que as respectivas entidades adminstrativas competentes considerem, igualmente, que o material eléctrico, fabricado de acordo com as regras de segurança contidas nas normas aplicadas pelo Estado-membro em que o material foi produzido, respeita o disposto no artigo 2º, desde que fique garantida uma segurança equivalente à que é requerida no seu próprio território.
