@@ -19,3 +19,5 @@
 [Artigo 8.º — Programas de formação dos assistentes de investigação](artigo-0008.md)
 
 [Artigo 9.º — Programa de formação dos estagiários de investigação](artigo-0009.md)
+
+[Assinatura](assinatura.md)

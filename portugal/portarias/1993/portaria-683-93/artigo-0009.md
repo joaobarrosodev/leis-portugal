@@ -14,4 +14,6 @@ e) Elaboração de um relatório circunstanciado das actividades realizadas no p
 
 f) Elaboração de um trabalho síntese sobre um tema à sua escolha relacionado com a actividade desenvolvida, que será discutido nas respectivas provas de acesso à categoria de assistente de investigação.
 
-2 - Os estagiários de investigação poderão ainda frequentar cursos de pós-graduação e colaboração no ensino e na investigação universitários, bem como prosseguir outras actividades devidamente autorizadas.
+2 - Os estagiários de investigação poderão ainda frequentar cursos de pós-graduação e colaborar no ensino e na investigação universitários, bem como prosseguir outras actividades devidamente autorizadas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 187/93 - Diário da República n.º 230/1993, 3º Suplemento, Série I-B de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/187-1993-451201), em vigor a partir de 1993-09-30

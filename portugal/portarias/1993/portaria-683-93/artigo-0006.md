@@ -4,7 +4,7 @@ Constituem, entre outras, atribuições da comissão coordenadora as competênci
 
 a) Designar os orientadores dos assistentes e estagiários de investigação, ouvidos os responsáveis pelos projectos em que aqueles se integram;
 
-b) Propor ao director-geral a composição dos júris dos concursos abertos, nos termos do artigo 20.º do Decreto-Lei n.º 219/92;
+b) Propor ao presidente do conselho directivo a composição dos júris dos concursos abertos, nos termos do artigo 20.º do Decreto-Lei n.º 219/92;
 
 c) Deliberar sobre a prova a que se refere o n.º 5 do artigo 17.º do Decreto-Lei n.º 219/92, nos termos das orientações gerais definidas pelo plenário;
 
@@ -25,3 +25,5 @@ j) Promover a coordenação das actividades de formação do pessoal da CI e as 
 l) Designar os orientadores de doutoramento e de mestrado relativos aos técnicos superiores, ou vidos os responsáveis dos sectores em que estes se integram;
 
 m) Aprovar os temas de doutoramento e de mestrado relativos aos técnicos superiores, ouvidos os responsáveis dos sectores em que estes se integram.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 187/93 - Diário da República n.º 230/1993, 3º Suplemento, Série I-B de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/187-1993-451201), em vigor a partir de 1993-09-30
