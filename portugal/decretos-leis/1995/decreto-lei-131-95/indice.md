@@ -102,7 +102,7 @@
 
 [Artigo 36.º — Correspondência expedida e recebida](anexo/artigo-0036.md)
 
-[Artigo 37.º — Destruição de documentos](anexo/artigo-0037.md)
+[Artigo 37.º — Destruição de livros e documentos](anexo/artigo-0037.md)
 
 [Artigo 38.º — Remessa de livros e documentos a outros arquivos](anexo/artigo-0038.md)
 
