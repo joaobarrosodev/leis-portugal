@@ -2,7 +2,7 @@
 
 1 - O presente diploma é aplicável aos professores do ensino particular e cooperativo que reúnam os requisitos de habilitações e tempo de serviço previstos no [Decreto-Lei n.º 18/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-1988-506397), de 21 de Janeiro, e as demais condições de ingresso no quadro com nomeação provisória estabelecidas naquele decreto-lei.
 
-2 - Para efeito do disposto no número anterior, os docentes pelo mesmo abrangidos são integrados em listas de âmbito distrital por grupo, subgrupo, disciplina ou especialidade, a elaborar pela DGEBS, que, para o efeito, os ordenará de acordo com os princípios definidos no artigo 2.º deste decreto-lei.
+2 - Para efeito do disposto no número anterior, os docentes pelo mesmo abrangidos são integrados em listas de âmbito distrital, por grupo, subgrupo, disciplina ou especialidade, a elaborar pela Direcção-Geral da Administração Educativa, que, para o efeito, os ordenará de acordo com os princípios definidos no artigo 2.º deste diploma.
 
 3 - Serão chamados para a profissionalização em serviço os docentes que, de acordo com a sua graduação na docência, calculada nos termos do artigo 8.º do [Decreto-Lei n.º 18/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-1988-506397), de 21 de Janeiro, o seriam também caso constassem da lista a que se refere o artigo 2.º do presente diploma.
 
@@ -16,6 +16,8 @@
 
 8 - O não cumprimento do disposto no número anterior, excepto no caso de acordo entre as partes, determina a impossibilidade de os professores exercerem funções docentes em qualquer escola particular e cooperativa ou oficial durante o período de tempo em que deveria vigorar o contrato de prestação de serviço nos termos do número anterior.
 
-9 - Sempre que não se verifique o cumprimento do contrato, mesmo no caso da sua rescisão por mútuo acordo, a escola comunicará o facto, por escrito e no prazo de quinze dias, à DGEBS.
+9 - Sempre que se verifique o não cumprimento do contrato, mesmo no caso da sua rescisão por mútuo acordo, a escola comunicará o facto, por escrito e no prazo de 15 dias, à Direcção-Geral da Administração Educativa.
 
 10 - Em tudo o mais aplica-se à profissionalização em serviço no ensino particular e cooperativo o disposto neste diploma relativamente à profissionalização em serviço no ensino oficial.
+
+> Alterado pelo/a [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), publicado em 2000-07-06.
