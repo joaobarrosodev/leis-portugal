@@ -20,9 +20,11 @@ Autorização de funcionamento
 
 Número máximo de alunos
 
-1 - O número de novos alunos a admitir anualmente não pode exceder 50.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 75.
 
-2 - A frequência global do curso não pode exceder 300 alunos.
+2 - A frequência global do curso não pode exceder 450 alunos.
+
+> Alterado pelo/a [Portaria n.º 1391/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1391-2004-548666), publicado em 2004-11-10.
 
 3.º
 
