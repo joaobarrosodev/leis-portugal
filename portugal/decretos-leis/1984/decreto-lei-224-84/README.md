@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-10-20 | Decreto-Lei n.º 375-A/99 |
 | 2000-01-10 | Decreto-Lei n.º 533/99 |
 | 2002-01-01 | Decreto-Lei n.º 323/2001 e mais 3 atos |
+| 2002-01-15 | Declaração de Rectificação n.º 3-C/2002 e mais 1 ato |
