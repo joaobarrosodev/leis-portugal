@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-04-01 | Decreto Regulamentar Regional n.º 8/87/A |
+| 1988-06-18 | leis-portugal (ato por identificar) |
