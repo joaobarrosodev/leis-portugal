@@ -13,3 +13,5 @@ c) Apresentar documento que certifique a formalização de um seguro de responsa
 3 - Às pessoas colectivas apenas se aplica o disposto nas alíneas a) e b) do número anterior.
 
 4 - A licença deve ser renovada todos os anos.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

@@ -12,4 +12,6 @@ d) Os terrários de animais perigosos para as pessoas e outros animais devem pod
 
 e) No caso de animais venenosos, não deve ser mantida mais de uma espécie por recipiente sendo que, em certos casos, por razões de segurança, não se deve alojar mais de um animal por recipiente;
 
-f) As dimensões mínimas a levar em consideração no alojamento de répteis devem ser as que se discriminam no anexo V ao presente diploma, que dele faz parte integrante.
+f) As dimensões dos alojamentos de répteis devem obedecer aos parâmetros mínimos adequados à espécie, nomeadamente os constantes do anexo V ao presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

@@ -4,8 +4,10 @@
 
 2 - O maneio deve ser feito por pessoal que possua formação teórica e prática específica ou sob a supervisão de uma pessoa competente para o efeito.
 
-3 - Todos os animais devem ser alvo de inspecção diária, sendo de imediato prestados os primeiros cuidados aos que tiverem sinais que levem a suspeitar estarem doentes, lesionados e com alterações comportamentais.
+3 - Todos os animais devem ser alvo de inspecção diária, sendo de imediato prestados os primeiros cuidados aos que tiverem sinais que levem a suspeitar estarem doentes, lesionados ou com alterações comportamentais.
 
 4 - O manuseamento dos animais deve ser feito de forma a não lhes causar quaisquer dores, sofrimento ou distúrbios desnecessários.
 
 5 - Quando houver necessidade de recorrer a meios de contenção, não devem estes causar ferimentos, dores ou angústia desnecessária aos animais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

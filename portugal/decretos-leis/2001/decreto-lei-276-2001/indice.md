@@ -8,15 +8,19 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Licenças de alojamento](artigo-0003.md)
+[Artigo 3.º — Licença de funcionamento](artigo-0003.md)
 
-[Artigo 4.º — Assessoria técnica médico-veterinária](artigo-0004.md)
+[Artigo 3.º-A — Suspensão ou cancelamento da licença de funcionamento](artigo-0003-a.md)
+
+[Artigo 4.º — Assessoria técnica e assistência médico-veterinária](artigo-0004.md)
 
 [Artigo 5.º — Manutenção de registos de alojamentos](artigo-0005.md)
 
 ### Capítulo II — Normas gerais de detenção, alojamento, maneio, intervenções cirúrgicas, captura e abate
 
 [Artigo 6.º — Dever especial de cuidado do detentor](artigo-0006.md)
+
+[Artigo 6.º-A — Abandono](artigo-0006-a.md)
 
 [Artigo 7.º — Princípios básicos para o bem-estar dos animais](artigo-0007.md)
 
@@ -90,7 +94,7 @@
 
 [Artigo 40.º — Âmbito](artigo-0040.md)
 
-[Artigo 41.º — Instalações individualizadas para machos e fêmeas](artigo-0041.md)
+[Artigo 41.º — Instalações](artigo-0041.md)
 
 [Artigo 42.º — Outras disposições](artigo-0042.md)
 
@@ -130,9 +134,11 @@
 
 [Artigo 57.º — Abate compulsivo](artigo-0057.md)
 
-[Artigo 58.º — Disposições gerais](artigo-0058.md)
-
 ### Capítulo VIII — Normas para a detenção e o alojamento de animais selvagens ou de animais potencialmente perigosos
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22
+
+[Artigo 58.º — Disposições gerais](artigo-0058.md)
 
 [Artigo 59.º — Licença de detenção de animais selvagens ou de animais potencialmente perigosos](artigo-0059.md)
 
@@ -168,11 +174,13 @@
 
 [Artigo 71.º — Afectação do produto das coimas](artigo-0071.md)
 
-### Capítulo XI — Disposições finais
-
 [Artigo 72.º — Competências das Regiões Autónomas dos Açores e da Madeira](artigo-0072.md)
 
+### Capítulo XI — Disposições finais
+
 [Artigo 73.º — Taxas](artigo-0073.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Temperatura ambiente/humidade relativa Animais alojados em gaiolas ou jaulas ou em recintos interiores](anexo-i/anexo.md)
 

@@ -1,12 +1,10 @@
-###### Artigo 3.º — Licenças de alojamento
+###### Artigo 3.º — Licença de funcionamento
 
-1 - Os alojamentos de animais de companhia para hospedagem sem fins lucrativos, com fins comerciais e com fins higiénicos carecem de licença de utilização, a emitir pela câmara municipal da área, nos termos do disposto no Decreto-Lei n.º 370/99, de 18 de Setembro.
+1 - Os alojamentos para hospedagem sem fins lucrativos, com fins comerciais, com excepção dos destinados exclusivamente à venda, e os centros de recolha carecem de licença de funcionamento a emitir pelo director-geral de Veterinária, sob parecer da DRA da área de localização e do médico veterinário municipal, no caso dos centros de recolha.
 
-2 - Exceptuam-se do disposto no número anterior os centros de recolha, os alojamentos de reprodução e os de criação, os centros de treino e os alojamentos para hospedagem com fins médico-veterinários, os quais carecem de licença de funcionamento, a emitir pela DGV, sob parecer da DRA e do médico veterinário municipal da área.
+2 - Para os efeitos do disposto no número anterior, deve ser apresentado um requerimento, na DRA da área da localização, de onde constem a identificação do detentor, a indicação do fim a que se destina o alojamento, as espécies animais de companhia a alojar e a indicação do médico veterinário que é responsável pelo alojamento.
 
-3 - Para os efeitos referidos no n.º 2, deve ser apresentado um requerimento, na DRA da área, onde conste a identificação do detentor, a indicação do fim a que se destina o alojamento, as espécies de animais de companhia a alojar e a indicação do médico veterinário que é responsável pelo alojamento.
-
-4 - Com o requerimento devem ser entregues os seguintes documentos:
+3 - Com o requerimento devem ser entregues os seguintes documentos:
 
 a) Planta de localização e licença de construção e ou licença de utilização, sempre que aplicável, emitida pela câmara municipal da área;
 
@@ -28,16 +26,18 @@ i) A prova de inscrição no registo comercial, sempre que aplicável;
 
 j) Certificado de capacidade do treinador, no caso dos centros de treino.
 
-5 - Após análise dos documentos referidos no número anterior a DRA emite o seu parecer e envia o processo à DGV para decisão.
+4 - Após análise dos documentos referidos no número anterior, a DRA emite o seu parecer, no prazo máximo de 60 dias, e envia o processo à DGV para decisão.
 
-6 - As licenças referidas no n.º 2 são emitidas nas seguintes condições:
+5 - A licença é concedida quando os alojamentos cumpram as disposições do presente diploma, podendo, para o efeito, a autoridade competente determinar a realização de alterações nos mesmos, em prazo a fixar.
 
-a) As licenças têm a validade de cinco anos a contar da data de emissão;
+6 - A DGV notifica, no prazo de 60 dias, a decisão que vier a proferir ao interessado, à DRA e à câmara municipal.
 
-b) No prazo de 60 dias antes do termo de validade das licenças referidas na alínea anterior, deve o interessado solicitar a sua renovação, fazendo-as acompanhar de um novo parecer do médico veterinário municipal da área, nos termos do disposto na alínea b) do n.º 4, sem o que esta caducará.
+7 - A licença tem a validade de cinco anos a contar da data da sua emissão.
 
-7 - A DGV comunica à DRA e esta à câmara municipal os licenciamentos referidos no n.º 2 deste artigo, bem como o número de autorização atribuído.
+8 - No prazo de 60 dias antes do termo de validade da licença, deve o interessado solicitar a sua renovação, em requerimento dirigido ao director-geral de Veterinária, sem o que a mesma caducará.
 
-8 - A DGV mantém a nível nacional um registo dos alojamentos a que se refere o n.º 2.
+9 - A licença deve ser colocada à entrada do alojamento, em local visível para o público.
 
-9 - Os alojamentos dos animais de companhia referidos no n.º 2 já existentes à data de entrada em vigor deste diploma carecem de licença de funcionamento nos termos do disposto nos números anteriores, a qual deve ser requerida no prazo de 90 dias a partir da data da publicação deste diploma.
+10 - Os alojamentos referidos no n.º 1 já em funcionamento à data de entrada em vigor do presente diploma devem requerer a licença de funcionamento no prazo de 180 dias a contar da sua publicação, sem o que serão encerrados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

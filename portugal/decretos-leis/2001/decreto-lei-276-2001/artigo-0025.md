@@ -8,4 +8,6 @@
 
 4 - Os alojamentos referidos ao abrigo deste capítulo devem possuir área de recreio coberta e descoberta com estruturas e objectos que permitam enriquecer o meio ambiente, nomeadamente prateleiras, poleiros, ninhos, esconderijos e material para entretenimento dos animais conforme as espécies e o seu grau de desenvolvimento, consoante se trate de adultos, jovens ou fêmeas com ninhadas.
 
-5 - Os alojamentos referidos neste capítulo devem obedecer aos parâmetros mínimos previstos no anexo I ao presente diploma, do qual faz parte integrante.
+5 - Os alojamentos referidos neste capítulo devem obedecer aos parâmetros mínimos adequados à espécie, nomeadamente os constantes do anexo I ao presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

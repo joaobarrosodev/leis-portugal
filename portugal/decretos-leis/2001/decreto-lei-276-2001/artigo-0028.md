@@ -12,7 +12,7 @@
 
 6 - O público, nas lojas de venda de animais, não pode ter acesso a todos os lados das gaiolas.
 
-7 - Para além das condições acima referidas, as gaiolas para pássaros cantores, pombos e papagaios devem ser pelo menos quatro vezes mais compridas e duas vezes mais altas que o comprimento total da ave e, pelo menos, uma vez e meia mais largas que a medida da envergadura, sendo que em caso de alojamento em casais ou em grupo, a largura das gaiolas deve ser de pelo menos o dobro da envergadura da ave.
+7 - Para além das condições acima referidas, as gaiolas para pássaros cantores e pombos devem ser pelo menos quatro vezes mais compridas e duas vezes mais altas que o comprimento total da ave e, pelo menos, uma vez e meia mais largas que a medida da envergadura, sendo que, em caso de alojamento em casais ou em grupo, a largura das gaiolas deve ser de pelo menos o dobro da envergadura da ave.
 
 8 - Nas gaiolas onde se faça o alojamento de aves em grupo é necessário instalar vários poleiros (mínimo de três), em diferentes alturas e de tal forma que os animais sejam pouco incomodados no seu voo e que possam utilizar de forma adequada o espaço que têm à sua disposição.
 
@@ -32,4 +32,6 @@ c) A alimentação a fornecer a estes animais tem de ser o mais diversificada po
 
 d) Dever-se-á, também, enriquecer o ambiente dos alojamentos destes animais, colocando objectos com substrato de madeira, nomeadamente ramos, troncos, poleiros, vegetação e outros objectos de diversão, tais como bolas, em material inócuo para os animais.
 
-13 - As dimensões mínimas para o alojamento de certas aves constam do anexo IV ao presente diploma, que dele faz parte integrante.
+13 - As dimensões para o alojamento de aves devem obedecer aos parâmetros mínimos adequados à espécie, nomeadamente os constantes do anexo IV ao presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

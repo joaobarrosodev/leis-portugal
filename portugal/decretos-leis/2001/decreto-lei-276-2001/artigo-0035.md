@@ -8,6 +8,8 @@
 
 a) Cumprir os requisitos hígio-sanitários em vigor;
 
-b) Os animais devem ter idade superior a seis semanas;
+b) Os animais devem ter idade superior a 8 semanas;
 
 c) A sua permanência nos locais não deve ultrapassar o limite máximo de 15 dias, contados a partir da data em que neles deram entrada, prazo após o qual os animais deverão ser retirados para o seu alojamento de origem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22

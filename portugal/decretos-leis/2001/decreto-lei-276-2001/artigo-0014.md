@@ -6,10 +6,12 @@
 
 3 - As instalações devem possuir uma boa capacidade de drenagem das águas sujas e os animais não devem poder ter acesso a tubos de drenagem de águas residuais.
 
-4 - Os detergentes e demais material de limpeza ou de desinfecção não devem ser tóxicos.
+4 - Os detergentes e demais material de limpeza ou de desinfecção devem ser aplicados em concentrações que não sejam tóxicas para as espécies alojadas.
 
 5 - O lixo deve ser removido das instalações de forma a salvaguardar quaisquer riscos para a saúde pública.
 
 6 - Deve existir um plano seguro e eficaz para o controlo de animais infestantes.
 
 7 - Devem ser observadas rigorosas medidas de higiene em todos os espaços e utensílios usados na prestação de cuidados médico-veterinários e todo o material não reutilizável deve ser eliminado de forma adequada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22
