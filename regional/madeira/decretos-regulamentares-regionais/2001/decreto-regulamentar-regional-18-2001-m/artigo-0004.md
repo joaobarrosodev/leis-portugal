@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Apresentação das candidaturas
 
-1 - As candidaturas à linha de crédito deverão ser entregues na Secretaria Regional do Plano e Finanças.
+As candidaturas à linha de crédito consideram-se automaticamente formalizadas mediante a apresentação no Instituto de Gestão dos Fundos Comunitários das pré-candidaturas ou das candidaturas dos projectos a financiar pelo III Quadro Comunitário de Apoio.
 
-2 - Do processo de candidatura deverá constar a listagem dos projectos de investimento a financiar, o custo global, a respectiva programação financeira e o valor total dos empréstimos a contrair.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 2/2002/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2002-235295), publicado em 2002-01-22.
