@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO EMOLUMENTAR DOS REGISTOS E NOTARIADO
 
 ### Capítulo I — Princípios e normas gerais de interpretação

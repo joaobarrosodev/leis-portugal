@@ -47,3 +47,7 @@ Finalmente, tendo em consideração que o princípio básico adoptado é o princ
 Assim:
 
 No uso da autorização legislativa concedida ao Governo pelo n.º 2 do artigo 10.º da Lei n.º 85/2001, de 4 de Agosto, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 76.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 315/2002 - Diário da República n.º 299/2002, Série I-A de 2002-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2002-404747), em vigor a partir de 2002-09-01
