@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Validade dos concursos
 
-Mantém-se a validade dos concursos de pessoal, abertos à data da publicação do presente diploma, para os lugares do quadro da DGI, dentro do respectivo prazo de validade e das disponibilidades orçamentais.
+(Revogado.)
 
 Presidência do Conselho de Ministros, 4 de Janeiro de 1993.
 
