@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1973-01-28 | Portaria n.º 44/73 |
 | 1979-11-27 | Portaria n.º 607/79 |
 | 1981-10-08 | Portaria n.º 886/81 |
+| 1984-08-23 | Portaria n.º 611/84 |
