@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+A missão permanente terá a competência que lhe for fixada por despacho do Ministro dos Negócios Estrangeiros e será regulada, na parte aplicável, pelas disposições relativas ao funcionamento das missões diplomáticas no estrangeiro e, nomeadamente, em tudo que não for contrário às disposições do presente diploma legal, pelos artigos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 38728](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38728-1952-599562), de 24 de Abril de 1952, com a redacção dada ao corpo do artigo 4.º pelo [Decreto-Lei n.º 39504](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39504-1953-650356), de 31 de Dezembro de 1953.
