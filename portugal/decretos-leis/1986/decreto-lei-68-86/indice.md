@@ -67,3 +67,5 @@
 [Artigo 27.º — (Comunicação extemporânea de correcção extraordinária)](artigo-0027.md)
 
 [Artigo 28.º — (Pagamento integral das rendas)](artigo-0028.md)
+
+[Assinatura](assinatura.md)

@@ -4,7 +4,7 @@
 
 a) Agregado familiar - as pessoas referidas na alínea a) do n.º 1 do artigo 1109.º do Código Civil, bem como a pessoa que viva com o arrendatário, não casado ou separado judicialmente de pessoas e bens, em condições análogas às dos cônjuges, desde que a convivência seja em economia comum e há mais de um ano, salvo, quanto a esta restrição temporal, se se tratar de descendente ou adoptado;
 
-b) Rendimento mensal bruto - o quantitativo que resultar da divisão por doze da soma dos rendimentos ilíquidos, auferidos por todos os elementos do agregado familiar no ano civil anterior à data de início da apresentação de candidaturas ao subsídio, referida no n.º 1 do artigo 12.º;
+b)  Rendimento mensal bruto - o quantitativo que resultar da divisão por doze da soma dos rendimentos ilíquidos efectivamente recebidos por todos os elementos do agregado familiar no ano civil anterior à data de início da apresentação de candidaturas ao subsídio referido no n.º 1 do artigo 12.º;
 
 c) Renda - o quantitativo devido mensalmente ao senhorio, pelo uso do fogo para fins habitacionais, referente ao ano civil a que o subsídio respeite;
 
@@ -31,3 +31,5 @@ Rendimentos da aplicação de capitais;
 Rendimentos resultantes do exercício da actividade comercial ou industrial;
 
 Quaisquer outros subsídios, exceptuando as prestações familiares.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 21/86 - Diário da República n.º 174/1986, Série I de 1986-07-31](https://diariodarepublica.pt/dr/detalhe/lei/21-1986-218677), em vigor a partir de 1986-08-05
