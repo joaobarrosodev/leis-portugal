@@ -8,6 +8,8 @@ Pré-reforma:
 
 Prestações que recebe o trabalhador com 55 anos ou mais - para os mineiros de fundo a partir dos 48 anos - como complemento das prestações por desemprego ou das prestações adquiridas por força das quotizações para o regime de pensão, destinadas a garantir-lhe um rendimento até à idade da reforma;
 
+Prestações que recebe o trabalhador com 50 anos ou mais, abrangido pela cessação definitiva da produção de aço, como complemento das prestações adquiridas por força das quotizações para o regime de pensão, destinadas a garantir-lhe um rendimento até à idade de reforma.
+
 Quotizações necessárias para que o trabalhador mantenha os seus direitos à pensão;
 
 Indemnização por cessação de contrato:
@@ -70,7 +72,7 @@ a) O auxílio da CECA contribui para o financiamento das seguintes despesas:
 
 Indemnização compensatória por perda de salário (mesmas indemnizações do que para a mutação interna - v. § 3);
 
-Indemnização por cessação de contrato: quantia única que o trabalhador recebe quando abandona definitivamente a indústria, aceitando o despedimento, quer no âmbito de um despedimento involuntário, quer no âmbito do termo de um contrato, qualificado como «cessação por mútuo acordo»;
+Indemnização por cessação de contrato: quantia única que o trabalhador recebe quando abandona definitivamente a empresa, aceitando o despedimento, quer no âmbito de um despedimento involuntário, quer no âmbito do termo de um contrato, qualificado como 'cessação por mútuo acordo'.
 
 Indemnização de mobilidade geográfica (mesmas indemnizações do que para a mutação interna - v. § 3);
 
@@ -103,3 +105,5 @@ Entende-se por região de fraca capacidade económica as regiões (nível NUTS I
 O período durante o qual a CECA poderá contribuir para o pagamento destes auxílios é, no máximo, de 12 meses.
 
 A prestação total paga pela CECA a título da formação profissional não pode exceder um montante médio de 4000 ECU por pessoa.
+
+> Alterado pelo/a [Decreto n.º 6/2002](https://diariodarepublica.pt/dr/detalhe/decreto/6-2002-300580), publicado em 2002-03-25.
