@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-06-18 | Decreto-Lei n.º 48438 |
+| 1968-11-02 | leis-portugal (ato por identificar) |
