@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados na freguesia de Perais, concelho de Vila Velha de Ródão, com uma área total de 2000 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Perais, município de Vila Velha de Ródão, com a área de 1716,4650 ha.
+
+> Alterado pelo/a [Portaria n.º 870/97](https://diariodarepublica.pt/dr/detalhe/portaria/870-1997-644491), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 870/97](https://diariodarepublica.pt/dr/detalhe/portaria/870-1997-644491), publicado em 1997-09-10.
 
 2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada ao Grupo Desportivo, Recreativo e Cultural de Monte Fidalgo (registo na Direcção-Geral das Florestas n.º 2.280.88) a exploração de uma zona de caça associativa (processo n.º 213 da Direcção-Geral das Florestas).
 
