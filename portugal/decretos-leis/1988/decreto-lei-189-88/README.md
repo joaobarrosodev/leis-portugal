@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-03-19 | Decreto-Lei n.º 56/97 |
 | 1999-05-23 | Decreto-Lei n.º 168/99 |
 | 2002-01-03 | Decreto-Lei n.º 339-C/2001 |
+| 2005-02-17 | Decreto-Lei n.º 33-A/2005 |
