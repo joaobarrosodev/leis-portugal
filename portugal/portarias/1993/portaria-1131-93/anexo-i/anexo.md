@@ -48,6 +48,12 @@ f) Ao género de embalagem apropriado ao transporte dos EPI;
 
 g) Ao significado da marcação, quando existia (v. n.º 2.12).
 
+h) Às referências dos diplomas aplicados em conformidade com o n.º 5 do artigo 3.º-C do Decreto-Lei n.º 128/93, de 22 de Abril, com a redacção que lhe foi dada pelo n.º 2 do artigo 5.º do Decreto-Lei n.º 139/95, de 14 de Junho, se for o caso;
+
+i) Ao nome, morada e número de identificação dos organismos que intervêm na fase de concepção dos EPI.
+
+> Aditado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
+
 O manual de informações deve ser redigido de forma precisa, compreensível e, pelo menos, na língua oficial do Estado membro destinatário.
 
 2 - Exigências suplementares comuns a vários géneros ou tipos de EPI:
@@ -78,7 +84,9 @@ No caso de se considerar que do envelhecimento imputável à utilização perió
 
 Quando tiverem sistemas de fixação e de extracção destinados a mantê-los ou retirá-los do utilizador, devem poder ser manobrados fácil e rapidamente.
 
-2.8 - EPI para intervenção em situações de grande perigo. - O manual de informações entregue pelo fabricante com os EPI para intervenção em situações de grande perigo deve incluir, em especial, dados destinados ao uso de pessoas competentes, treinadas e qualificadas para os interpretar e os fazer aplicar pelo utilizador.
+2.8 - EPI para intervenção em situações de grande perigo. - O manual de informações entregue pelo fabricante com os EPI para intervenção em situações de grande perigo, referidas no n.º 2.1 do anexo II da presente portaria, deve incluir, em especial, dados destinados ao uso de pessoas competentes, treinadas e qualificadas para os interpretar e os fazer aplicar pelo utilizador.
+
+> Alterado pelo/a [Portaria n.º 695/97](https://diariodarepublica.pt/dr/detalhe/portaria/695-1997-195211), publicado em 1997-08-19.
 
 Para além disso, deve descrever o procedimento a utilizar para verificar no utilizador equipado se o seu EPI está correctamente ajustado e apto a funcionar.
 
@@ -127,6 +135,10 @@ O valor eficaz das acelerações transmitidas ao utilizador por essas vibraçõe
 3.3 - Protecção contra as agressões físicas (atrito, picadas, cortes, incisões). - Os materiais constitutivos e outros componentes dos EPI destinados à protecção de todo ou parte do corpo contra agressões mecânicas superficiais como o atrito, picadas, cortes ou incisões devem ser escolhidos ou concebidos e colocados de modo que estes tipos de EPI possuam uma resistência à abrasão, à perfuração e ao corte por golpes (v. também n.º 3.1) adequada às condições previsíveis de utilização.
 
 3.4 - Prevenção do afogamento (coletes de salvação, braçadeiras e fatos de salvação). - Os EPI podem apresentar uma flutuabilidade intrínseca total ou parcial, ou ainda obtida por insuflação bucal ou efectuada por meio de um gás libertado automática ou manualmente.
+
+Os EPI destinados à prevenção do afogamento devem poder trazer à superfície tão rapidamente quanto possível, sem prejudicar a saúde do utilizador eventualmente esgotado ou sem sentidos, mergulhado num meio líquido, e fazê-lo flutuar numa posição que lhe permita respirar enquanto aguarda socorro.
+
+> Aditado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 Nas condições previsíveis de emprego:
 
@@ -190,7 +202,9 @@ O fabricante deve indicar, em especial, no manual de instruções relativo a cad
 
 3.8 - Protecção contra choques eléctricos. - Os EPI destinados a proteger o corpo, no todo ou em parte, contra os efeitos da corrente eléctrica devem possuir um grau de isolamento adequado aos valores de tensão aos quais o utilizador é susceptível de ficar exposto nas condições previsíveis mais desfavoráveis.
 
-Para este efeito, os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos, e colocados de modo que a corrente de fuga média através da cobertura de protecção, em condições de ensaio que utilizem tensões semelhantes às susceptíveis de serem encontradas in situ, seja tão fraca quanto possível e, em qualquer caso, inferior a um valor convencional máximo admissível correlacionado com o limiar de tolerância.
+Para este efeito, os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos, e colocados de modo que a corrente de fuga, medida através da cobertura de protecção, em condições de ensaio que utilizem tensões semelhantes às susceptíveis de serem encontradas in situ, seja tão fraca quanto possível e, em qualquer caso, inferior a um valor convencional máximo admissível correlacionado com o limiar de tolerância.
+
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 Os tipos de EPI destinados exclusivamente aos trabalhos ou manobras em instalações eléctricas sob tensão ou susceptíveis de ficarem sob tensão devem ostentar, tal como a sua embalagem, uma marcação que indique, nomeadamente, a classe de protecção e ou a tensão de utilização respectiva, o número de série e a data de fabriço; os EPI devem, além disso, incluir, no exterior da cobertura de protecção, um espaço reservado a marcação posterior da data de entrada em serviço e as dos ensaios ou controlos a efectuar periodicamente.
 

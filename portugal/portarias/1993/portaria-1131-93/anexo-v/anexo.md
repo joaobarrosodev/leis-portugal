@@ -1,19 +1,17 @@
 ## ANEXO V
 
-1 - Marca de conformidade CE:
+1 - Marcação CE de conformidade:
 
-1.2 - A marca de conformidade CE consiste no símbolo abaixo representado (ver nota 1), devendo os seus diferentes elementos ter sensivelmente a mesma dimensão vertical, que não pode ser inferior a 5 mm.
+1.2 - A marcação CE de conformidade é constituída pelas iniciais CE de acordo com o seguinte grafismo:
 
-1.3 - A marca CE deve ser aposta pelo fabricante em cada EPI na embalagem, de modo visível, legível e indelével ao longo do seu tempo de vida previsível.
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/04/085b00/07620763.pdf)
 
-A marca CE é constituída pela sigla CE, seguida dos dois últimos algarismos do ano durante o qual foi aposta e, no caso de ter havido lugar a exame CE de tipo, acrescentada do número distintivo atribuído ao organismo que efectuou esse exame.
+1.3 - No caso de redução ou de ampliação da marcação CE, devem ser respeitadas as proporções resultantes do grafismo graduado acima indicado.
 
-1.4 - É proibido apor aos EPI marcas ou inscrições susceptíveis de serem confundidas com a marca CE.
+1.4 - Os diferentes elementos de marcação CE devem ter sensivelmente a mesma dimensão vertical, que não pode ser inferior a 5 mm, podendo ser prevista uma derrogação a esta dimensão mínima para os EPI de pequena dimensão.
 
-1.5 - A exigência de aposição da marca CE não se aplica a componentes não indispensáveis ao bom funcionamento dos EPI em que sejam incorporados.
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/11/258b00/61896194.pdf)
+> Alterado pelo/a [Portaria n.º 695/97](https://diariodarepublica.pt/dr/detalhe/portaria/695-1997-195211), publicado em 1997-08-19.
 
-(nota 1) Os algarismos indicados a título de exemplo são os correspondentes ao 1.º ano de aplicação do decreto-lei.
-
-Quando for caso disso, à marca será acrescentado o número distintivo atribuído pela Comissão das Comunidades Europeias, nos termos do n.º 1 do artigo 9.º da Directiva [89/686/CEE](http://data.europa.eu/eli/dir/1989/686/oj?locale=pt), ao organismo que tenha efectuado o exame CE de tipo.
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
