@@ -1,3 +1,5 @@
 ###### Artigo 1.º
 
-O Gabinete de Gestão Financeira do Ministério da Justiça é um órgão de apoio do mesmo Ministério em matéria de administração financeira das receitas do Cofre Geral dos Tribunais e do Cofre dos Conservadores, Notários e Funcionários de Justiça.
+O Gabinete de Gestão Financeira do Ministério da Justiça é o órgão do mesmo Ministério ao qual, na dependência do Ministro e com a fiscalização de um conselho administrativo, cabe administrar as receitas do Cofre Geral dos Tribunais, do Cofre Geral dos Conservadores, Notários e Funcionários de Justiça e dos Serviços Sociais do Ministério da Justiça, além das outras receitas próprias dos serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/85 - Diário da República n.º 122/1985, Série I de 1985-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1985-151914), em vigor a partir de 1985-06-03
