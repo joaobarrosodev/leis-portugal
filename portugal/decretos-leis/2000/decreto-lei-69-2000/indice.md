@@ -116,6 +116,8 @@
 
 [Artigo 46.º — Revogações e entrada em vigor](artigo-0046.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Projectos abrangidos pelo n.º 2 do artigo 1.º](anexo-i/anexo.md)
 
 [Anexo II — Projectos abrangidos pelo n.º 2 do artigo 1.º](anexo-ii/anexo.md)

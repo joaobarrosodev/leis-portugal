@@ -26,7 +26,7 @@ h) «Definição do âmbito do EIA» - fase preliminar e facultativa do procedim
 
 i) «Estudo de impacte ambiental» ou «EIA» - documento elaborado pelo proponente no âmbito do procedimento de AIA, que contém uma descrição sumária do projecto, a identificação e avaliação dos impactes prováveis, positivos e negativos, que a realização do projecto poderá ter no ambiente, a evolução previsível da situação de facto sem a realização do projecto, as medidas de gestão ambiental destinadas a evitar, minimizar ou compensar os impactes negativos esperados e um resumo não técnico destas informações;
 
-j) «Impacte ambiental» - conjunto das alterações favoráveis e desfavoráveis produzidas em parâmetros ambientais e sociais, num determinado período de tempo e numa determinada área (situação de referência), resultantes da realização de um projecto, comparadas com a situação que ocorreria, nesse período de tempo e nessa área, se esse projecto não viesse a ter lugar;
+j) «Impacte ambiental» - conjunto das alterações favoráveis e desfavoráveis produzidas em parâmetros ambientais e sociais, num determinado período de tempo e numa determinada área, resultantes da realização de um projecto, comparadas com a situação que ocorreria, nesse período de tempo e nessa área, se esse projecto não viesse a ter lugar;
 
 k) «Interessados» - cidadãos no gozo dos seus direitos civis e políticos, com residência, principal ou secundária, no concelho ou concelhos limítrofes da localização do projecto, bem como as suas organizações representativas, organizações não governamentais de ambiente e, ainda, quaisquer outras entidades cujas atribuições ou estatutos o justifiquem, salvo quando aquelas sejam consultadas no âmbito do procedimento de AIA;
 
@@ -41,3 +41,5 @@ o) «Projecto» - concepção e realização de obras de construção ou de outr
 p) «Proponente» - pessoa individual ou colectiva, pública ou privada, que formula um pedido de autorização ou de licenciamento de um projecto;
 
 q) «Resumo não técnico» - documento que integra o EIA, de suporte à participação pública, que descreve, de forma coerente e sintética, numa linguagem e com uma apresentação acessível à generalidade do público, as informações constantes do respectivo EIA.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-D/2000 - Diário da República n.º 149/2000, 1º Suplemento, Série I-A de 2000-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-d-2000-665958), produz efeitos a partir de 2000-05-08

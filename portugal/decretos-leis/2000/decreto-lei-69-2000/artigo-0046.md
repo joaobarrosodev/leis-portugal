@@ -4,4 +4,6 @@
 
 2 - A Portaria n.º 590/97, de 5 de Agosto, é revogada com a entrada em vigor do diploma mencionado no n.º 2 do artigo 45.º
 
-3 - O presente regime não se aplica aos projectos cujo EIA, até à data da entrada em vigor do presente diploma, tenha dado entrada nos competentes serviços do Ministério do Ambiente e do Ordenamento do Território, para avaliação do respectivo impacte ambiental.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 74/2001 - Diário da República n.º 48/2001, Série I-A de 2001-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2001-385025), em vigor a partir de 2001-03-03

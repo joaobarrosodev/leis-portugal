@@ -12,7 +12,7 @@ d) Um representante do Instituto Português do Património Arquitectónico (IPPA
 
 e) Um representante da DRA ou das DRA territorialmente competentes na área de localização do projecto a licenciar ou autorizar, desde que não se encontrem representadas nos termos da alínea a);
 
-f) Técnicos especializados, em número não inferior a dois, no caso de projectos constantes do anexo I.
+f) Técnicos especializados, em número não inferior a dois no caso de projectos constantes do anexo I.
 
 2 - Os técnicos especializados a que se refere a alínea f) do número anterior são designados pela Autoridade de AIA, podendo estar integrados nos serviços do Estado, de modo a garantir a interdisciplinaridade da comissão em função da natureza do projecto a avaliar e dos seus potenciais impactes.
 
@@ -33,3 +33,5 @@ d) Proceder à verificação da conformidade legal e à apreciação técnica do
 e) Elaborar o parecer técnico final do procedimento de AIA;
 
 f) Analisar e dar parecer sobre o relatório mencionado no artigo 28.º, n.º 1.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-D/2000 - Diário da República n.º 149/2000, 1º Suplemento, Série I-A de 2000-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-d-2000-665958), produz efeitos a partir de 2000-05-08
