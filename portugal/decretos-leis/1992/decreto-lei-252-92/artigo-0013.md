@@ -1,13 +1,25 @@
 ###### Artigo 13.º — Definição e composição
 
-1 - O conselho consultivo é um órgão de consulta do governador civil, que deverá reunir sempre que este entenda conveniente.
+1 - O conselho coordenador é um órgão de consulta do governador civil que reúne obrigatoriamente uma vez em cada trimestre, e sempre que o governador civil o convoque.
 
-2 - São membros do conselho consultivo:
+2 - São membros do conselho coordenador:
 
 a) O governador civil, que preside;
 
 b) O vice-governador civil, quando existir;
 
-c) Os responsáveis pelos serviços desconcentrados do Estado localizados na área do distrito, incluindo os das forças de segurança e o chefe da delegação distrital de protecção civil.
+c) Os responsáveis pelos serviços desconcentrados de âmbito distrital que exercem competências na área do distrito;
 
-3 - O governador civil solicitará ao ministro responsável por cada serviço a indicação do representante respectivo, sendo essa solicitação, quanto às forças de segurança, dirigida ao comando respectivo ou, nos casos em que tal não seja possível, ao ministro da tutela.
+d) Os responsáveis máximos das forças de segurança da área do distrito;
+
+e) O chefe da delegação distrital da protecção civil.
+
+3 - Para efeitos dos números anteriores, e tendo em conta a matéria a analisar, o governador civil pode:
+
+a) Convidar outras entidades representativas no distrito;
+
+b) Limitar a convocação dos representantes às áreas sectoriais a abordar.
+
+4 - A convocação para cada reunião do conselho coordenador será dirigida directamente pelo governador civil ao representante dos serviços indicados no n.º 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/2001 - Diário da República n.º 178/2001, Série I-A de 2001-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2001-379708), em vigor a partir de 2001-09-01

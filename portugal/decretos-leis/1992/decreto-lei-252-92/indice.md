@@ -2,17 +2,31 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Disposições gerais
+### Capítulo I — Do governador civil
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/2001 - Diário da República n.º 178/2001, Série I-A de 2001-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2001-379708), em vigor a partir de 2001-09-01
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Definição](artigo-0002.md)
+[Artigo 2.º — Missão](artigo-0002.md)
 
 [Artigo 3.º — Nomeação e exoneração](artigo-0003.md)
 
 ### Capítulo II — Das competências
 
-[Artigo 4.º — Competências do governador civil](artigo-0004.md)
+[Artigo 4.º — Competências](artigo-0004.md)
+
+[Artigo 4.º-A — Competências como representante do Governo](artigo-0004-a.md)
+
+[Artigo 4.º-B — Competências na aproximação entre o cidadão e a Administração](artigo-0004-b.md)
+
+[Artigo 4.º-C — Competências no exercício de poderes de tutela](artigo-0004-c.md)
+
+[Artigo 4.º-D — Competências no exercício de funções de segurança e de polícia](artigo-0004-d.md)
+
+[Artigo 4.º-E — Competências no âmbito da protecção e socorro](artigo-0004-e.md)
+
+[Artigo 4.º-F — Outras competências](artigo-0004-f.md)
 
 [Artigo 5.º — Vice-governador civil](artigo-0005.md)
 
@@ -20,7 +34,7 @@
 
 [Artigo 6.º — Recursos](artigo-0006.md)
 
-[Artigo 7.º — Contra-ordenações](artigo-0007.md)
+[Artigo 7.º — Desobediência](artigo-0007.md)
 
 [Artigo 8.º — Urgência](artigo-0008.md)
 
@@ -34,7 +48,9 @@
 
 [Artigo 12.º — Regime jurídico do pessoal](artigo-0012.md)
 
-### Capítulo V — Conselho consultivo
+### Capítulo V — Conselho coordenador da administração central de âmbito distrital
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 213/2001 - Diário da República n.º 178/2001, Série I-A de 2001-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2001-379708), em vigor a partir de 2001-09-01
 
 [Artigo 13.º — Definição e composição](artigo-0013.md)
 
@@ -79,3 +95,5 @@
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
