@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-01 | pt:dre:636251:por |
+| 2001-05-08 | Portaria n.º 448-B/2001 |

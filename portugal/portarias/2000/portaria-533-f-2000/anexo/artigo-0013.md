@@ -4,7 +4,7 @@
 
 2 - São recusadas as candidaturas que não reúnam as condições estabelecidas neste Regulamento e as que não tenham cobertura orçamental assegurada.
 
-3 - Consideram-se prioritárias as seguintes candidaturas:
+3 - Para efeitos de decisão os projectos são hierarquizados por ordem decrescente de acordo com os seguintes tipos:
 
 a) Projectos que agrupem áreas cuja dimensão individual seja inferior à dimensão necessária para inscrição no Catálogo Nacional de Materiais de Base;
 
@@ -17,3 +17,5 @@ d) Projectos que visem a modernização de viveiros que nunca tenham sido object
 e) Projectos relativos à introdução de medidas de higiene e segurança no trabalho e de controlo ambiental;
 
 f) Projectos apresentados por associações e cooperativas de produtores florestais e por órgãos de administração de baldios, não enquadráveis nas prioridades atrás estabelecidas.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 448-B/2001 - Diário da República n.º 102/2001, 1º Suplemento, Série I-B de 2001-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/448-b-2001-531187), em vigor a partir de 2001-05-08

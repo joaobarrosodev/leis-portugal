@@ -4,4 +4,6 @@
 
 2 - Nos casos referidos no número anterior, são elegíveis as despesas efectuadas após a data de apresentação da candidatura.
 
-3 - No que se refere a projectos ainda não apresentados, podem ser consideradas as despesas realizadas entre 19 de Novembro de 1999 e a data de entrada em vigor deste Regulamento, desde que as respectivas candidaturas sejam apresentadas até 31 de Outubro do corrente ano.
+3 - No que se refere a projectos ainda não apresentados, podem ser consideradas as despesas realizadas após 19 de Novembro de 1999, desde que as respectivas candidaturas sejam apresentadas até 31 de Outubro do corrente ano.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-G/2000 - Diário da República n.º 227/2000, 2º Suplemento, Série I-B de 2000-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-g-2000-569894), produz efeitos a partir de 2000-08-06
