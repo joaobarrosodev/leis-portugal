@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-07-29 | Resolução do Conselho de Ministros n.º 125-B/97 |
+| 1997-08-30 | Declaração de Rectificação n.º 14-O/97 |

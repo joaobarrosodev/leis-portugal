@@ -3,3 +3,5 @@
 [Diploma](preambulo.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo — Ficha técnica](anexo/anexo.md)
