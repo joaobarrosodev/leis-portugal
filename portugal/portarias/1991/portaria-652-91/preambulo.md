@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Aroeira» e «Pau Queimado», sitos na freguesia de Santo Estêvão, concelho de Benavente, com uma área de 1465,3750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Companhia Imobiliária da Aroeira, S. A., com o número de pessoa colectiva 502368772 e sede no Largo de Duarte Lopes, 2, 1.º, Benavente, a zona de caça turística da Herdade da Aroeira (processo n.º 728 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Companhia Imobiliária da Herdade da Aroeira, S. A., com o número de pessoa colectiva 502368772 e sede no Largo de Duarte Lopes, 2, 1.º, Benavente, a zona de caça turística da Herdade da Aroeira (processo n.º 728 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 960/91](https://diariodarepublica.pt/dr/detalhe/portaria/960-1991-301605), publicado em 1991-09-20.
 
 3.º A Companhia Imobiliária da Aroeira, S. A., como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
