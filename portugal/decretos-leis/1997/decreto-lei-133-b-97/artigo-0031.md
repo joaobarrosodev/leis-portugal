@@ -2,13 +2,15 @@
 
 1 - O montante do subsídio familiar a crianças e jovens é determinado em função do nível de rendimentos do agregado familiar de que o titular do direito à prestação é dependente, do número de titulares com direito à mesma e da respectiva idade.
 
-2 - Para efeito da determinação do montante do subsídio familiar a crianças e jovens são estabelecidos os seguintes escalões de rendimentos, indexados ao valor da remuneração mínima mensal garantida à generalidade dos trabalhadores, em vigor à data a que se reportam os rendimentos apurados:
+2 - Para efeitos de determinação do montante do subsídio familiar a crianças e jovens, são estabelecidos os seguintes escalões de rendimentos, indexados ao valor da remuneração mínima mensal garantida à generalidade dos trabalhadores, em vigor à data a que se reportam os rendimentos apurados:
 
 1.º escalão - rendimentos iguais ou inferiores a 1,5;
 
-2.º escalão - rendimentos superiores a 1,5 e iguais ou inferiores a 8;
+2.º escalão - rendimentos superiores a 1,5 e iguais ou inferiores a 4;
 
-3.º escalão - rendimentos superiores a 8.
+3.º escalão - rendimentos superiores a 4 e iguais ou inferiores a 8;
+
+4.º escalão - rendimentos superiores a 8.
 
 3 - A indexação referida no número anterior reporta-se ao valor anual da remuneração mínima, o que integra os montantes dos subsídios de férias e de Natal.
 
@@ -17,3 +19,5 @@
 5 - Os montantes do subsídio familiar podem ser majorados a partir do 3.º descendente do beneficiário com direito à prestação.
 
 6 - Aos montantes do subsídio familiar acresce, sendo caso disso, a bonificação por deficiência, nos termos do artigo seguinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 250/2001 - Diário da República n.º 220/2001, Série I-A de 2001-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2001-611565), em vigor a partir de 2001-09-26, produz efeitos a partir de 2001-09-01
