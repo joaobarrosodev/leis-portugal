@@ -40,7 +40,7 @@ Regime transitório das categorias C e D
 
 3 - Durante os primeiros cinco anos de aplicação do IRS os rendimentos da categoria D serão considerados apenas em 40% do seu valor.
 
-4 - Durante os cinco anos a que se refere o número anterior não constituem rendimentos sujeitos a tributação os resultantes de actividade agrícola, silvícola ou pecuária, com proveitos inferiores a 3000 contos, ou exercida em prédios rústicos cujo valor patrimonial total, para efeitos de contribuição autárquica, seja inferior a 1500 contos.
+4 - Durante os cinco anos a que se refere o número anterior não constituem rendimentos sujeitos a tributação os resultantes de actividade agrícola, silvícola ou pecuária com proveitos inferiores a 3000 contos e exercida em prédios rústicos cujo valor patrimonial total, para efeitos de contribuição autárquica, seja inferior a 1500 contos
 
 5 - Os sujeitos passivos que beneficiem do regime previsto no número anterior ficam dispensados do cumprimento das obrigações estabelecidas no Código do IRS, para os titulares de rendimentos da categoria D.
 
@@ -71,3 +71,5 @@ b) Rendimentos respeitantes ao exercício de 1990 - 25%;
 c) Rendimentos respeitantes ao exercício de 1991 - 31%.
 
 3 - Considera-se que um sujeito passivo de IRC exerce a título predominante actividades agrícolas, silvícolas ou pecuárias nas condições referidas nos números anteriores quando os proveitos respeitantes às mesmas representem, no exercício em causa, pelo menos 60% do total dos proveitos do sujeito passivo.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 99/1990, 2º Suplemento, Série I de 1990-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-182462), em vigor a partir de 1990-04-30
