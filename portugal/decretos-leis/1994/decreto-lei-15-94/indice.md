@@ -59,3 +59,5 @@
 [Artigo 23.º — Cooperação entre os serviços de busca e salvamento](artigo-0023.md)
 
 [Artigo 24.º — Disposição transitória](artigo-0024.md)
+
+[Assinatura](assinatura.md)
