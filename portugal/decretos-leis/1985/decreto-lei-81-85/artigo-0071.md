@@ -14,7 +14,7 @@ e) O Decreto-Lei n.º 391/72, de 13 de Outubro;
 
 f) O Decreto-Lei n.º 807/74, de 31 de Dezembro;
 
-g) O Decreto-Lei n.º 174-B/75, de 1 de Abril;
+g) O Decreto n.º 174-B/75, de 1 de Abril;
 
 h) O Decreto-Lei n.º 560/76, de 16 de Julho;
 
@@ -25,3 +25,5 @@ j) O Decreto Regulamentar n.º 46/80, de 12 de Setembro;
 l) O Decreto-Lei n.º 251/83, de 11 de Junho;
 
 m) O n.º 2 do artigo 22.º do Decreto-Lei n.º 4/82, de 11 de Janeiro.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 125/1985, 1º Suplemento, Série I de 1985-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-495129), em vigor a partir de 1985-05-31

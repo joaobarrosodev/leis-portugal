@@ -4,4 +4,6 @@
 
 2 - A falta de pagamento de contribuições devidas pelo beneficiário a que não corresponda a situação de equivalência determina a perda das prestações que se vencerem desde o início do mês seguinte àquele em que deviam ter sido pagas até o início do mês seguinte ao da regularização da situação contributiva.
 
-2 - A dívida de contribuições do beneficiário não prejudica, porém, a atribuição do direito ao subsídio por morte, à pensão de sobrevivência e ao subsídio de funeral por falecimento do mesmo beneficiário, casos em que o montante das contribuições em dívida será deduzido no quantitativo destas prestações.
+3 - A dívida de contribuições do beneficiário não prejudica, porém, a atribuição do direito ao subsídio por morte, à pensão de sobrevivência e ao subsídio de funeral por falecimento do mesmo beneficiário, casos em que o montante das contribuições em dívida será deduzido no quantitativo destas prestações.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 125/1985, 1º Suplemento, Série I de 1985-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-495129), em vigor a partir de 1985-05-31

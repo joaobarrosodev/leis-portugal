@@ -24,7 +24,9 @@
 
 [Artigo 7.º — (Trabalhadores independentes abrangidos)](artigo-0007.md)
 
-#### Secção IV — Enquadramento no regime geral de segurança social das actividades agrícolas
+#### Secção IV — Enquadramento no regime especial de segurança social das actividades agrícolas
+
+> Retificado pelo/a [Declaração - Diário da República n.º 125/1985, 1º Suplemento, Série I de 1985-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-495129), em vigor a partir de 1985-05-31
 
 [Artigo 8.º — (Trabalhadores abrangidos)](artigo-0008.md)
 
@@ -36,7 +38,7 @@
 
 #### Secção I — Da inscrição
 
-[Artigo 11.º — (Integração de regime especial de previdência)](artigo-0011.md)
+[Artigo 11.º — (Integração do regime especial de previdência)](artigo-0011.md)
 
 [Artigo 12.º — (Obrigatoriedade de inscrição)](artigo-0012.md)
 
@@ -46,7 +48,7 @@
 
 [Artigo 15.º — (Inscrição oficiosa)](artigo-0015.md)
 
-[Artigo 16.º — (Nulidade de inscrição)](artigo-0016.md)
+[Artigo 16.º — (Nulidade da inscrição)](artigo-0016.md)
 
 [Artigo 17.º — (Inscrição automática)](artigo-0017.md)
 
@@ -187,3 +189,5 @@
 [Artigo 71.º — (Revogação)](artigo-0071.md)
 
 [Artigo 72.º — (Entrada em vigor)](artigo-0072.md)
+
+[Assinatura](assinatura.md)

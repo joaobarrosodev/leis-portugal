@@ -4,4 +4,6 @@
 
 2 - A assinatura da entidade patronal responsabiliza-a pelas declarações do beneficiário a ela referentes que constem da folha-guia, na parte em que sejam coincidentes com as suas declarações emitidas nos termos do número anterior.
 
-3 - Sempre que por razões devidamente justificadas pelo beneficiário não esteja aposta a assinatura da entidade patronal e esta não tenho pago as respectivas contribuições, deverão os serviços proceder, de imediato, às necessárias averiguações.
+3 - Sempre que por razões devidamente justificadas pelo beneficiário não esteja aposta a assinatura da entidade patronal e esta não tenha pago as respectivas contribuições, deverão os serviços proceder, de imediato, às necessárias averiguações.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 125/1985, 1º Suplemento, Série I de 1985-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-495129), em vigor a partir de 1985-05-31
