@@ -71,3 +71,5 @@
 [Artigo 34.º — Pessoal dos registos e do notariado](artigo-0034.md)
 
 [Artigo 35.º — Produção de efeitos](artigo-0035.md)
+
+[Assinatura](assinatura.md)
