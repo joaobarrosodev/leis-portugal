@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo II](anexo-ii/anexo.md)
 
 [Anexo III](anexo-iii/anexo.md)
