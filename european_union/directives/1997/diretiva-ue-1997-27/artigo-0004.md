@@ -1,0 +1,3 @@
+###### Artigo 4
+
+Quando os Estados-membros concederem homologações nacionais, matricularem ou permitirem a entrada em serviço ou circulação de veículos homologados nos termos da presente directiva, atribuir-lhes-ão massas admissíveis para efeitos de matrícula/circulação nacional de acordo com as massas máximas autorizadas pertinentes aplicáveis a nível nacional. Para a determinação dessas massas admissíveis para efeitos de matrícula/circulação, nenhum Estado-membro se poderá recusar a aplicar o procedimento previsto no anexo IV da presente directiva, na medida em que isso lhe tenha sido solicitado pelo fabricante.

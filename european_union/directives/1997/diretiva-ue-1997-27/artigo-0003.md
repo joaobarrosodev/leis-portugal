@@ -1,0 +1,3 @@
+###### Artigo 3º
+
+Os Estados-membros poderão, todavia, recusar-se a conceder a homologação nacional de um modelo de veículo, recusar ou proibir a sua venda, matrícula, entrada em serviço ou circulação, considerar que o certificado de conformidade desse veículo não é válido na acepção do nº 1 do artigo 7º da Directiva 70/156/CEE, ou reservar o veículo em causa para o transporte de cargas indivisíveis, se, tendo sido homologado de acordo com a presente directiva, o modelo de veículo em questão tiver beneficiado da derrogação prevista no artigo 7º e se a derrogação concedida estiver em conflito com os requisitos nacionais em vigor nesses Estados-membros.
