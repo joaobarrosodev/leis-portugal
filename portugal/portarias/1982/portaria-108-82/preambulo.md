@@ -98,39 +98,65 @@ f) Matemática Aplicada e Estatística.
 
 1 - As unidades de crédito necessárias à obtenção do curso na área de especialização em Hidráulica são assim distribuídas:
 
-Hidrodinâmica ... 3
+a) Áreas científicas obrigatórias:
 
-Hidrologia e Processos Geomorfológicos ... 6
+I) Hidrodinâmica ... 6
 
-Engenharia de Sistemas Hidráulicos ... 5
+II) Hidrologia e Processos Geomorfológicos ... 6
 
-Matemática Aplicada e Estatística ... 9
+III) Engenharia de Sistemas Hidráulicos ... 6
 
-Áreas científicas opcionais ... 7
+IV) Matemática Aplicada e Estatística ... 6
+
+b) Áreas científicas opcionais:
+
+I) Hidrodinâmica ... 6
+
+II) Hidrologia e Processos Geomorfológicos ... 6
+
+III) Engenharia de Sistemas Hidráulicos ... 6
+
+IV) Matemática Aplicada e Estatística ... 6
 
 Total ... 30
 
 2 - As unidades de crédito necessárias à obtenção do curso na área de especialização em Recursos Hídricos são assim distribuídas:
 
-Hidrologia e Processos Geomorfológicos ... 3
+a) Áreas científicas obrigatórias:
 
-Modelação e Optimização de Hidrossistemas ... 3
+I) Hidrologia e Processos Geomorfológicos ... 6
 
-Planeamento e Gestão de Recursos Hídricos ... 7
+II) Matemática Aplicada e Estatística ... 6
 
-Engenharia de Sistemas Hidráulicos ... 3
+III) Modelação em Recursos Hídricos ... 6
 
-Matemática Aplicada e Estatística ... 9
+IV) Planeamento e Gestão de Recursos Hídricos ... 3
 
-Áreas científicas opcionais ... 5
+V) Engenharia de Sistemas Hidráulicos ... 3
+
+b) Áreas científicas opcionais:
+
+I) Hidrologia e Processos Geomorfológicos ... 6
+
+II) Matemática Aplicada e Estatística ... 6
+
+III) Modelação em Recursos Hídricos ... 6
+
+IV) Planeamento e Gestão de Recursos Hídricos ... 6
+
+V) Engenharia de Sistemas Hidráulicos ... 6
 
 Total ... 30
+
+> Alterado pelo/a [Portaria n.º 360/86](https://diariodarepublica.pt/dr/detalhe/portaria/360-1986-228214), publicado em 1986-07-10.
 
 8.º
 
 (Duração normal)
 
-A duração normal do curso é de 1 ano lectivo.
+A duração normal do curso é de três semestres lectivos.
+
+> Alterado pelo/a [Portaria n.º 360/86](https://diariodarepublica.pt/dr/detalhe/portaria/360-1986-228214), publicado em 1986-07-10.
 
 9.º
 
