@@ -117,3 +117,25 @@
 [Artigo 52.º](artigo-0052.md)
 
 [Artigo 53.º](artigo-0053.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA N.º 1 — Taxas do imposto - Cigarros](anexo-mapa-n-o-1/anexo.md)
+
+[MAPA N.º 2 — Taxa de imposto de consumo - Tabaco picado](mapa-n-o-2/anexo.md)
+
+[MAPA N.º 3 — Taxas de imposto de consumo - Charutos e cigarrilhas](mapa-n-o-3/anexo.md)
+
+[MAPA N.º 4 — Taxas de imposto de consumo - Rapé](mapa-n-o-4/anexo.md)
+
+[MAPA N.º 5 — Taxas de imposto de consumo - Cigarros (Açores)](mapa-n-o-5/anexo.md)
+
+[MAPA N.º 6 — Taxa de imposto de consumo - Tabaco picado (Açores)](mapa-n-o-6/anexo.md)
+
+[MAPA N.º 7 — Taxas de imposto de consumo - Charutos e cigarrilhas (Açores)](mapa-n-o-7/anexo.md)
+
+[MAPA N.º 8 — Taxas de imposto de consumo - Cigarros (Madeira)](mapa-n-o-8/anexo.md)
+
+[MAPA N.º 9 — Taxas de imposto de consumo - Tabaco picado (Madeira)](mapa-n-o-9/anexo.md)
+
+[Assinatura](mapa-n-o-9/assinatura.md)
