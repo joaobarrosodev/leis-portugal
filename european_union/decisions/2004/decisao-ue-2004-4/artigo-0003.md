@@ -1,0 +1,3 @@
+###### Artigo 3.º
+
+As disposições do artigo 2.o deixarão de se aplicar logo que a Comissão tenha, de acordo com os pontos 2 ou 3 do anexo da presente decisão, notificado os Estados-Membros da confirmação da sexta intercepção de Pseudomonas solanacearum (Smith) Smith em lotes de batatas introduzidos na Comunidade, em conformidade com a presente decisão, durante a campanha de importação de 2003/2004 e que se tenha verificado que as intercepções revelam que o método de identificação das "zonas indemnes" no Egipto ou os procedimentos de acompanhamento oficial no Egipto não foram suficientes para evitar o risco de introdução de Pseudomonas solanacearum (Smith) Smith na Comunidade.
