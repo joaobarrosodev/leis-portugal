@@ -1,0 +1,5 @@
+###### Artigo 7.º — Aplicação e acesso aos relatórios finais da revisão da avaliação de substâncias activas
+
+1 - Na concessão de autorizações de colocação no mercado e na aplicação dos princípios uniformes, enunciados em anexo ao Decreto-Lei n.º 94/98, de 15 de Abril, aditado pelo Decreto-Lei n.º 341/98, de 4 de Novembro, são tidas em conta as conclusões da versão final do relatório de revisão da avaliação de cada substância activa referida no presente diploma, nomeadamente os seus apêndices I e II, elaborado no Comité Permanente da Cadeia Alimentar e da Saúde Animal da Comissão Europeia, cujas datas estão indicadas na coluna «Condições específicas» do anexo I ao Decreto-Lei n.º 94/98, de 15 de Abril.
+
+2 - Salvo no que respeita às informações confidenciais, na acepção do artigo 14.º do Decreto-Lei n.º 94/98, de 15 de Abril, o acesso das partes interessadas aos relatórios de revisão da avaliação referidos no número anterior, é feito mediante pedido específico, sob a forma de requerimento, dirigido ao director-geral de Protecção das Culturas.
