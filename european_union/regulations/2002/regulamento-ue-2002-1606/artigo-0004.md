@@ -1,0 +1,3 @@
+###### Artigo 4.º — Contas consolidadas das sociedades cujos títulos são negociados publicamente
+
+Em relação a cada exercício financeiro com início em ou depois de 1 de Janeiro de 2005, as sociedades regidas pela legislação de um Estado-Membro devem elaborar as suas contas consolidadas em conformidade com as normas internacionais de contabilidade, adoptadas nos termos do n.o 2 do artigo 6.o, se, à data do balanço e contas, os seus valores mobiliários estiverem admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na acepção do n.o 13 do artigo 1.o da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários(9).
