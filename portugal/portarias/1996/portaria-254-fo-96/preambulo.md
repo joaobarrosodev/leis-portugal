@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Alcoentre, município da Azambuja, com uma área de 948,14 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Alcoentre, município de Azambuja, com a área de 906,1946 ha.
+
+> Alterado pelo/a [Portaria n.º 631/97](https://diariodarepublica.pt/dr/detalhe/portaria/631-1997-204190), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 631/97](https://diariodarepublica.pt/dr/detalhe/portaria/631-1997-204190), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, à Associação de Caçadores do Concelho da Azambuja (registo no Instituto Florestal n.º 3.707.90), com sede na Rua de Vítor Cordon, 77, Azambuja, a zona de caça associativa da freguesia de Alcoentre (processo n.º 1197 do Instituto Florestal).
 
@@ -38,4 +44,4 @@ Assinada em 11 de Julho de 1996.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/07/162b04/01080109.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41264127.pdf)
