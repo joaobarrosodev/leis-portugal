@@ -10,7 +10,9 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento R
 
 1.º Pela presente portaria é renovada, por um período de seis anos, a concessão da zona de caça turística das Herdades de Baixo e outras (processo n.º 259-DGF), abrangendo vários prédios rústicos sitos nas freguesias de Lavre e Nossa Senhora do Bispo, município de Montemor-o-Novo, com uma área de 1797 ha.
 
-2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º do diploma atrás citado, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto atrás referido e à verificação da conformidade da obra com o projecto aprovado.
+2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º do diploma atrás citado, parecer favorável.
+
+> Alterado pelo/a [Portaria n.º 18/2003](https://diariodarepublica.pt/dr/detalhe/portaria/18-2003-481737), publicado em 2003-01-09.
 
 3.º A presente portaria produz efeitos a partir do dia 5 de Outubro de 2002.
 
