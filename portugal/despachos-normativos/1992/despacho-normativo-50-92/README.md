@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-04-13 | Despacho Normativo n.º 50/92 |
+| 1992-12-31 | Despacho Normativo n.º 259/92 e mais 1 ato |

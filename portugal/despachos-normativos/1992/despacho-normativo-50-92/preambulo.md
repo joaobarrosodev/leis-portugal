@@ -10,7 +10,9 @@ Nestes termos, e para efeitos do n.º 2 do artigo 8.º do [Decreto-Lei n.º 75-A
 
 2 - Não ficam sujeitas aos critérios e metodologia de aplicação previstos no anexo as candidaturas que envolvam processos de cooperação e de concentração de empresas previstos nas alíneas c) e d) do artigo 4.º do [Decreto-Lei n.º 75-A/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-a-1991-537851), cujos processos se revestem de prioridade.
 
-3 - As candidaturas são reconhecidas como elegíveis quando o indicador de relevância global, definido naquele anexo, alcançar um valor igual ou superior a 50 pontos.
+3 - As candidaturas são reconhecidas como elegíveis quando o indicador de relevância global, definido naquele anexo, alcançar um valor igual ou superior a 65 pontos.
+
+> Alterado pelo/a [Despacho Normativo n.º 259/92](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/259-1992-238024), publicado em 1992-12-31.
 
 4 - O presente despacho entra em vigor a partir da data da sua publicação, sendo aplicável aos processos de candidatura em fase de instrução técnica, bem como aos processos em apreciação pela Direcção-Geral do Desenvolvimento Regional (DGDR) e pela Direcção-Geral do Comércio Interno (DGCI).
 
