@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-06-13 | Portaria n.º 486/87 |
 | 1990-03-31 | Declaração |
 | 1991-11-01 | Portaria n.º 1046/91 |
+| 1992-05-12 | Decreto-Lei n.º 80/92 |

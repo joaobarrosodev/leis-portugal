@@ -136,7 +136,7 @@
 
 [Artigo 39.º — (Representação)](codigo-do-registo-predial/artigo-0039.md)
 
-[Artigo 40.º — (Representação de incapazes)](codigo-do-registo-predial/artigo-0040.md)
+[Artigo 40.º — (Casos especiais)](codigo-do-registo-predial/artigo-0040.md)
 
 ### Capítulo II — Pedido de registo
 
