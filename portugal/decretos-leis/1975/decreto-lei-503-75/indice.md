@@ -44,7 +44,7 @@
 
 [Artigo 15.º — (Modalidades das qualificações)](artigo-0015.md)
 
-[Artigo 16.º — (Concessão das qualidades)](artigo-0016.md)
+[Artigo 16.º — (Concessão das qualificações)](artigo-0016.md)
 
 [Artigo 17.º — (Caducidade das qualificações)](artigo-0017.md)
 
@@ -99,3 +99,7 @@
 [Artigo 38.º — (Legislação revogada)](artigo-0038.md)
 
 [Artigo 39.º — (Entrada em vigor deste diploma)](artigo-0039.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

@@ -4,7 +4,7 @@
 
 a) Aos actuais servidores da Direcção-Geral da Aeronáutica Civil que nesta prestam serviço, a qualquer título, nas categorias a seguir enumeradas:
 
-Inspectores de contrôle;
+Inspectores de contrôle do tráfego aéreo;
 
 Oficiais de circulação aérea principal;
 
@@ -19,3 +19,5 @@ Chefe de centro de contrôle regional;
 Controlador de tráfego aéreo de 1.ª e 2.ª classes.
 
 2. A concessão das licenças ao pessoal a que se refere a alínea do número anterior deverá ter lugar no prazo máximo de sessenta dias a contar da data da publicação deste decreto-lei.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 39/1976, Série I de 1976-02-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-506813), produz efeitos a partir de 1975-09-14

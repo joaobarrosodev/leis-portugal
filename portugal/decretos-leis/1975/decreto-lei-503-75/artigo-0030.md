@@ -2,7 +2,7 @@
 
 1. Em relação ao actual pessoal dos serviços do tráfego aéreo a seguir indicado que não se integre nas novas categorias nos termos do n.º 1 do artigo antecedente, observar-se-á o seguinte:
 
-a) Os actuais inspectores de contrôle manterão a mesma categoria, com o vencimento correspondente à letra E;
+a)  Os actuais inspectores de contrôle do tráfego aéreo manterão a mesma categoria, com o vencimento correspondente à letra E;
 
 b) Os actuais oficiais de circulação aérea principal serão integrados na categoria de inspectores de contrôle, com o vencimento referido na alínea anterior;
 
@@ -13,3 +13,5 @@ d) Os actuais assistentes de controlador do tráfego aéreo manterão a mesma ca
 2. As atribuições do pessoal referido no número antecedente são as que lhe estejam cometidas à data da publicação deste diploma.
 
 3. A distribuição do mesmo pessoal constará dos mapas a que se refere o artigo 3.º, podendo estes ser revistos nos termos do artigo 4.º, ambos deste diploma.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 39/1976, Série I de 1976-02-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-506813), produz efeitos a partir de 1975-09-14

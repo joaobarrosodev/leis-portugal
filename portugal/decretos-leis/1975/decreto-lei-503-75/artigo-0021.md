@@ -8,7 +8,7 @@ b) Desempenhar outras tarefas que lhe sejam atribuídas dentro do âmbito dos se
 
 2. Independentemente do disposto no número antecedente, compete ao mesmo funcionário, de acordo com as qualificações obtidas, as atribuições específicas seguintes:
 
-a) Qualificação de contrôle de aeródromo ou aeródromos correspondentes à qualificação de que é detentor;
+a) Qualificação de contrôle de aeródromo: executar ou supervisionar a execução do serviço de contrôle de aeródromo ou aeródromos correspondente à qualificação de que é detentor;
 
 b) Qualificação de contrôle de aproximação: executar ou supervisionar a execução de serviço de contrôle de aproximação para o aeródromo ou aeródromos correspondentes à qualificação de que é detentor, no interior do espaço aéreo colocado pela autoridade competente sob contrôle do órgão, assegurando o contrôle de aproximação;
 
@@ -17,3 +17,5 @@ c) Qualificação de contrôle regional: executar ou supervisionar a execução 
 d) Qualificações de contrôle de radar: executar ou supervisionar a execução do serviço de contrôle correspondente à sua qualificação.
 
 3. Para o desempenho das atribuições enumeradas nas alíneas a), b) e c) do número antecedente, o controlador do tráfego aéreo deverá tomar conhecimento de todas as informações úteis recentes.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 39/1976, Série I de 1976-02-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-506813), produz efeitos a partir de 1975-09-14
