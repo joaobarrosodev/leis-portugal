@@ -51,3 +51,5 @@ o) Um representante do Comité Olímpico Português;
 p) Quatro representantes das associações de pais, sendo um por área abrangida por cada direcção regional de educação;
 
 q) Quatro representantes das associações de estudantes do ensino secundário, eleitos pelas mesmas, sendo um por cada área abrangida por cada direcção regional de educação.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 165/96 - Diário da República n.º 206/1996, Série I-A de 1996-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1996-241670), em vigor a partir de 1996-09-10
