@@ -1,0 +1,11 @@
+## Anexo — Tamanhos mínimos
+
+(ver quadro no documento original)
+
+> Nota: [Portaria n.º 402/2002 - Diário da República n.º 91/2002, Série I-B de 2002-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/402-2002-291810) Altera o presente anexo, nos seguintes termos: São alterados os tamanhos mínimos definidos para a solha avessa (Pleuronectes platessa), que passa de 220 mm para 270 mm, a corvina legítima (Argyrosomus regius), que passa de 600 mm para 420 mm, e a lagosta (Palinurus spp.), que passa a ser de 95 mm.
+
+> Nota: [Declaração de Rectificação n.º 3-C/2001 - Diário da República n.º 26/2001, 3º Suplemento, Série I-B de 2001-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-2001-274035) Retifica o presente anexo, nos seguintes termos: Onde se lê «Badejo (Merlangius merlangius)» deve ler-se «Badejo (Merlangius merlangus)
+
+> Alterado pelo/a [Portaria n.º 402/2002 - Diário da República n.º 91/2002, Série I-B de 2002-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/402-2002-291810), em vigor a partir de 2002-04-23
+
+> Retificado pelo/a [Declaração de Rectificação n.º 3-C/2001 - Diário da República n.º 26/2001, 3º Suplemento, Série I-B de 2001-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-2001-274035), produz efeitos a partir de 2001-01-20
