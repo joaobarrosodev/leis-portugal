@@ -134,4 +134,6 @@
 
 [Artigo 51.º — Centros electroprodutores existentes](artigo-0051.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 1 do artigo 27.º)](anexo/anexo.md)
