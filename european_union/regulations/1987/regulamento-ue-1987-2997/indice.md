@@ -2,10 +2,10 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1º](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2º](artigo-0002.md)
+[Artigo 2.º — ▼M1](artigo-0002.md)
 
-[Artigo 3º](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
 
 [ANEXO — Ajuda concedida aos produtores de lúpulo para a colheita de 1986](anexo/anexo.md)

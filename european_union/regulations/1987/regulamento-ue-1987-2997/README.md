@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-10-07 | Regulamento (CEE) nº 2997/87 do Conselho de 22 de Setembro de 1987 |
+| 1995-01-01 | leis-portugal (ato por identificar) |
