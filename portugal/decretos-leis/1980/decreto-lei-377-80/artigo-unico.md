@@ -10,7 +10,7 @@ Art. 4.º - 1 - ...
 
 2 - O proprietário, armador, capitão, mestre, patrão ou arrais de embarcação retida incorre na perda, a favor do Estado, de todos os instrumentos de pesca utilizados e não autorizados, de todo o pescado existente a bordo e numa pena de multa, a graduar conforme as circunstâncias, e de acordo com a arqueação bruta da embarcação, segundo o escalão seguinte:
 
-a) Até 20 t, 10000$00 a 500000$00;
+a) Até 20 t, 100000$00 a 500000$00;
 
 b) De 21 t a 50 t, 200000$00 a 1000000$00;
 
@@ -57,5 +57,7 @@ Art. 17.º Transitada em julgado a sentença condenatória e não pagas voluntar
 Art. 18.º O produto da venda dos bens liquidados que exceda o necessário para o pagamento das quantias em dívida prescreverá a favor do Estado se não for requerido o seu levantamento no prazo de um ano, contado a partir da data em que transitou em julgado a decisão que julgou extinta a execução.
 
 Art. 21.º Os depósitos à ordem do capitão do porto serão feitos na Caixa Geral de Depósitos, ou sua delegação, e, na falta de uma outra, na Tesouraria da Fazenda Pública ou na delegação desta.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 225/81 - Diário da República n.º 162/1981, Série I de 1981-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1981-579739), em vigor a partir de 1981-07-18
 
 > Retificado pelo/a [Declaração - Diário da República n.º 236/1980, Série I de 1980-10-11](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-462225), em vigor a partir de 1980-10-11

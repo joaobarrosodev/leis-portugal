@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1980-09-12 | Decreto-Lei n.º 377/80 |
 | 1980-10-11 | leis-portugal (ato por identificar) |
+| 1981-07-18 | Decreto-Lei n.º 225/81 |
