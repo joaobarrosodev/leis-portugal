@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-06-07 | Portaria n.º 357/94 |
+| 1994-11-17 | Portaria n.º 994/94 |

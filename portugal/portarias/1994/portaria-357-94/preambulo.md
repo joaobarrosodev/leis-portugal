@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido o parec
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Bela Palha», «Tourega» e «Chotas», sitos na freguesia de Vimieiro, município de Arraiolos, com uma área de 1328,20 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Bela Palha», «Tourega» e «Chotas», sitos na freguesia de Vimieiro, município de Arraiolos, com uma área de 1263,20 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 994/94](https://diariodarepublica.pt/dr/detalhe/portaria/994-1994-534049), publicado em 1994-11-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Sociedade Agrícola Rodrigo da Silveira e Filhos, Lda., com o número de pessoa colectiva 502792877 e sede na Herdade do Monte Novo, Vimieiro, Arraiolos, a zona de caça turística de Bela Palha e Tourega (processo n.º 1427 do Instituto Florestal).
 
