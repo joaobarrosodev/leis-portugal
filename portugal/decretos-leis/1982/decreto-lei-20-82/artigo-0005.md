@@ -27,3 +27,5 @@ c) Compreende:
 5 - Os órgãos de apoio geral são dirigidos por um brigadeiro ou contra-almirante com a designação de comandante dos órgãos de apoio geral (COAG).
 
 6 - O pessoal militar para serviço do EMGFA é requisitado aos ramos de acordo com o posto, a capacidade e a competência para as funções a desempenhar.
+
+> Revogado pelo/a Artigo 74.º do/a [Lei n.º 29/82 - Diário da República n.º 285/1982, Série I de 1982-12-11](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), em vigor a partir de 1982-12-16

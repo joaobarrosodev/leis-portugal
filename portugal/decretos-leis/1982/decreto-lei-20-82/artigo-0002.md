@@ -45,3 +45,5 @@ i) Propor o estabelecimento de restrições ao exercício do direito de propried
 4 - O CEMGFA é responsável pela difusão das decisões do CCEM.
 
 5 - O CEMGFA será substituído nos seus impedimentos ou ausências pelo oficial general mais antigo de entre o Vice-Chefe do Estado-Maior-General das Forças Armadas (VCEMGFA) e os CEMs.
+
+> Revogado pelo/a Artigo 74.º do/a [Lei n.º 29/82 - Diário da República n.º 285/1982, Série I de 1982-12-11](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), em vigor a partir de 1982-12-16
