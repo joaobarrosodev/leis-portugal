@@ -21,3 +21,5 @@ Exigindo que a Ordem dos Médicos, agora renovada, exerça a sua actividade com 
 Assim, o Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
 > Alterado pelo/a [Declaração - Diário da República n.º 174/1977, Série I de 1977-07-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-251407), em vigor a partir de 1977-07-29
+
+> Alterado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12

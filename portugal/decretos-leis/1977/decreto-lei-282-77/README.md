@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1977-07-05 | Decreto-Lei n.º 282/77 |
 | 1977-07-29 | Declaração |
+| 1977-09-12 | Declaração |

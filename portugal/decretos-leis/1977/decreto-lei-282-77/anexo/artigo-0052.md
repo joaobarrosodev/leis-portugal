@@ -12,6 +12,8 @@ d) Presidir às reuniões do Conselho Nacional Executivo, com voto de qualidade;
 
 e) Presidir ao Conselho Nacional de Disciplina;
 
-f) Escolher o assessor jurídico do Conselho Nacional de Disciplina, nos termos do n.º 2 do artigo 72.º;
+f) Escolher o assessor jurídico do Conselho Nacional de Disciplina, nos termos do n.º 2 do artigo 68.º;
 
 g) Presidir ao Conselho Fiscal Nacional.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12

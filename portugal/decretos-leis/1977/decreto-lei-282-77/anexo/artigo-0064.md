@@ -34,4 +34,6 @@ p) Assegurar, com a colaboração dos conselhos regionais, a publicação perió
 
 q) Coordenar as relações da Ordem dos Médicos com os meios de comunicação social através de um gabinete de relações públicas;
 
-r) Apreciar e decidir os casos duvidosos e apreciar os casos omissos do Estatuto e regulamentos da Ordem dos Médicos para efeitos do disposto no artigo 102.º
+r) Apreciar e decidir os casos duvidosos e apreciar os casos omissos do Estatuto e regulamentos da Ordem dos Médicos para efeitos do disposto no artigo 101.º
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12

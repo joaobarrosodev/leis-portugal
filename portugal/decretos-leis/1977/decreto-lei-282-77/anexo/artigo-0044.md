@@ -12,7 +12,7 @@ d) Admitir ou recusar, fundamentando, os pedidos de inscrição dos médicos;
 
 e) Dirigir e coordenar a actividade da Ordem a nível regional, de acordo com os princípios definidos no presente Estatuto;
 
-f) Promover a eleição de delegado nos locais de trabalho;
+f) Promover a eleição de delegados nos locais de trabalho;
 
 g) Elaborar e apresentar anualmente à assembleia regional o relatório, contas e orçamento regionais;
 
@@ -31,3 +31,5 @@ n) Elaborar os regulamentos internos necessários à boa organização da Ordem 
 o) Requerer ao presidente da Ordem a convocação do plenário dos conselhos regionais;
 
 p) Contratar, por período não superior ao seu mandato, um consultor jurídico, que chefiará o serviço de contencioso.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 211/1977, Série I de 1977-09-12](https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970), em vigor a partir de 1977-09-12
