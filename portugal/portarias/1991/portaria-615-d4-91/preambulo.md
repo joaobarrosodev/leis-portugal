@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São João das Lampas, concelho de Sintra, com uma área de 1165 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de São João das Lampas, município de Sintra, com a área de 1077,2251 ha.
+
+> Alterado pelo/a [Portaria n.º 605/97](https://diariodarepublica.pt/dr/detalhe/portaria/605-1997-204445), publicado em 1997-08-07.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 605/97](https://diariodarepublica.pt/dr/detalhe/portaria/605-1997-204445), publicado em 1997-08-07.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à ARCA - Associação Recreativa de Caçadores de Assafora (registo na Direcção-Geral das Florestas n.º 3.837.91), com sede em Assafora, São João das Lampas, Sintra, a zona de caça associativa de São João das Lampas (processo n.º 838 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b02/00820082.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/181b00/40844084.pdf)
