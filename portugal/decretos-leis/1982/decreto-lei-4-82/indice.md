@@ -83,3 +83,5 @@
 [Artigo 34.º — (Aplicação às regiões autónomas)](artigo-0034.md)
 
 [Artigo 35.º — (Vigência)](artigo-0035.md)
+
+[Assinatura](assinatura.md)
