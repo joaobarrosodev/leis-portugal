@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1988-07-01 | Lei n.º 77/88 |
 | 1992-08-11 | Resolução da Assembleia da República n.º 24/92 |
 | 1993-09-01 | Lei n.º 59/93 |
+| 1993-11-30 | Lei n.º 72/93 |
