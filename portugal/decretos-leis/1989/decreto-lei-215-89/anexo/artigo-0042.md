@@ -8,7 +8,7 @@
 
 4 - Tratando-se de prédios ampliados ou melhorados nos casos previstos nos n.os 1 e 3, a isenção aproveita apenas ao valor tributável correspondente ao acréscimo resultante das ampliações ou melhoramentos efectuados, tendo em conta para a determinação dos respectivos limite e período de isenção a totalidade do valor tributável do prédio, após o aumento derivado de tais ampliações ou melhoramentos.
 
-5 - Para efeitos do disposto nos n.os 2 e 3, o período de isenção a conceder será o determinado em conformidade com a seguinte tabela:
+5 - Para efeitos do disposto nos n.os 1 e 3, o período de isenção a conceder será o determinado em conformidade com a seguinte tabela:
 
 (ver tabela no documento original)
 
@@ -16,7 +16,9 @@
 
 7 - Para efeitos do disposto no presente artigo, considera-se ter havido afectação dos prédios ou partes de prédios à habitação própria e permanente do sujeito passivo ou do seu agregado familiar, se aí se fixar o respectivo domicílio fiscal.
 
-8 - O disposto no n.º 3 não é aplicável quando os prédios ou parte de prédios tiverem sido construídos de novo, ampliados, melhorados ou adquiridos a título oneroso por entidades que tenham o domicílio em país, território ou região, sujeito a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças, excepto se o valor anual da renda contratada for igual ou superior ao montante correspondente a um 1/15 do valor patrimonial do prédio arrendado.
+8 - O disposto no n.º 3 não é aplicável quando os prédios ou parte de prédios tiverem sido construídos de novo, ampliados, melhorados ou adquiridos a título oneroso por entidades que tenham o domicílio em país, território ou região, sujeito a um regime fiscal claramente mais favorável, constante da lista aprovada por portaria do Ministro das Finanças, excepto se o valor anual da renda contratada for igual ou superior ao montante correspondente a 1/15 do valor patrimonial do prédio arrendado.
+
+> Alterado pelo/a Artigo 25.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, Suplemento n.º 1, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

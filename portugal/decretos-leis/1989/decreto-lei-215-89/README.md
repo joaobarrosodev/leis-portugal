@@ -53,3 +53,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-07-08 | Decreto-Lei n.º 198/2001 |
 | 2001-08-09 | Lei n.º 85/2001 |
 | 2002-01-01 | Lei n.º 109-B/2001 |
+| 2002-06-05 | Lei n.º 16-A/2002 |
