@@ -4,7 +4,7 @@
 
 2 - O contrato de sociedade pode:
 
-a) Fazer corresponder um só voto a um certo número de acções, contanto que sejam abrangidas todas as acções emitidas pela sociedade e fique cabendo um voto, pelo menos, a cada 100000$00 de capital;
+a) Fazer corresponder um só voto a um certo número de acções, contanto que sejam abrangidas todas as acções emitidas pela sociedade e fique cabendo um voto, pelo menos, a cada 1000 euros de capital;
 
 b) Estabelecer que não sejam contados votos acima de certo número, quando emitidos por um só accionista, em nome próprio ou também como representante de outro.
 
@@ -27,5 +27,7 @@ d) Qualquer relação, estabelecida ou a estabelecer, entre a sociedade e o acci
 7 - O disposto no número anterior não pode ser preterido pelo contrato de sociedade.
 
 8 - A forma de exercício do voto pode ser determinada pelo contrato, por deliberação dos sócios ou por decisão do presidente da assembleia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -4,7 +4,7 @@
 
 a) Seja efectuada, directamente ou por interposta pessoa, a um fundador da sociedade ou a pessoa que desta se torne sócio no período referido na alínea c);
 
-b) O contravalor dos bens adquiridos à mesma pessoa durante o período referido na alínea c) exceda 2% ou 10% do capital social, consoante este for igual ou superior a 10000 contos, ou inferior a esta importância, no momento do contrato donde a aquisição resulte;
+b) O contravalor dos bens adquiridos à mesma pessoa durante o período referido na alínea c) exceda 2% ou 10% do capital social, consoante este for igual ou superior a 50000 euros, ou inferior a esta importância, no momento do contrato donde a aquisição resulte;
 
 c) O contrato de que provém a aquisição seja concluído antes da celebração do contrato de sociedade, simultaneamente com este ou dos dois anos seguintes à escritura do contrato de sociedade ou de aumento de capital.
 
@@ -15,3 +15,5 @@ c) O contrato de que provém a aquisição seja concluído antes da celebração
 4 - Os contratos donde procedam as aquisições previstas no n.º 1 devem ser reduzido a escrito, sob pena de nulidade.
 
 5 - São ineficazes as aquisições de bens previstas no n.º 1 quando os respectivos contratos não forem aprovados pela assembleia geral.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11

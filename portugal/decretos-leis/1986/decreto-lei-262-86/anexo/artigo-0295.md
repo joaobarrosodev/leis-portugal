@@ -20,4 +20,8 @@ c) Quanto à troca de obrigações com direito de subscrição de acções ou de
 
 d) Quanto às entradas em espécie, na diferença para mais entre o valor atribuído aos bens em que a entrada consiste e o valor nominal das acções correspondentes.
 
+4 - Por portaria dos Ministros das Finanças e da Justiça podem ser dispensadas, no todo ou em parte, do regime estabelecido no n.º 2, as reservas constituídas pelos valores referidos na alínea a) daquele número.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 229-B/88 - Diário da República n.º 152/1988, 1º Suplemento, Série I de 1988-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-b-1988-644322), em vigor a partir de 1988-07-09

@@ -4,9 +4,9 @@
 
 2 - As sociedades que não tiverem conselho fiscal devem designar um revisor oficial de contas para proceder à revisão legal desde que, durante dois anos consecutivos, sejam ultrapassados dois dos três seguintes limites:
 
-a) Total do balanço: 140000 contos;
+a) Total do balanço: 1500000 euros;
 
-b) Total das vendas líquidas e outros proveitos: 280000 contos;
+b) Total das vendas líquidas e outros proveitos: 3000000 euros;
 
 c) Número de trabalhadores empregados em média durante o exercício: 50.
 
@@ -19,3 +19,5 @@ c) Número de trabalhadores empregados em média durante o exercício: 50.
 6 - Ao exame pelo revisor e ao relatório deste aplica-se o disposto a esse respeito quanto a sociedades anónimas, conforme tenham ou não conselho fiscal.
 
 7 - Os montantes e o número referidos nas três alíneas do n.º 2 podem ser modificados por portaria dos Ministros das Finanças e da Justiça.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
