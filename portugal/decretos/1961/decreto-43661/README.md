@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-05-04 | Decreto n.º 43661 |
+| 1969-10-08 | leis-portugal (ato por identificar) |
