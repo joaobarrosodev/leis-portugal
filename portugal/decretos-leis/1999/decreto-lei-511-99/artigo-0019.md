@@ -1,0 +1,15 @@
+###### Artigo 19.º — Passagem à aposentação
+
+1 - A aposentação do pessoal com funções policiais rege-se pela legislação aplicável aos funcionários e agentes da Administração Pública, pelas normas constantes do presente Estatuto e demais legislação aplicável.
+
+2 - Transita para a situação de aposentação o pessoal, no activo ou em pré-aposentação, que se encontre em qualquer das seguintes situações:
+
+a) Atinja o limite de idade fixado na lei;
+
+b) Seja colocado nessa situação por motivos disciplinares;
+
+c) Seja considerado incapaz para todo o serviço pela Junta Superior de Saúde, desde que tenha prestado, pelo menos, cinco anos de serviço;
+
+d) Reúna as condições estabelecidas na lei para a aposentação extraordinária.
+
+3 - Transita igualmente para a situação de aposentação o pessoal que se encontre nas situações descritas no artigo 1.º do [Decreto-Lei n.º 170/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-1994-305583), de 24 de Junho, com as consequências decorrentes do artigo 2.º do mesmo diploma legal.
