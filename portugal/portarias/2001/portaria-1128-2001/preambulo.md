@@ -42,7 +42,9 @@ h) Educação Especial e Reabilitação.
 
 Duração
 
-1 - O curso tem a duração de cinco anos.
+1 - O curso tem a duração de quatro anos.
+
+> Alterado pelo/a [Portaria n.º 1544/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1544-2002-405322), publicado em 2002-12-24.
 
 2 - O número de semanas lectivas efectivas de cada ano lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 30.
 
