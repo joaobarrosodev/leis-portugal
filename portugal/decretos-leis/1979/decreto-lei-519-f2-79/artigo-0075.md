@@ -7,3 +7,7 @@
 3 - O destacamento de conservadores ou notários dentro da mesma localidade ou para localidade próxima pode ser determinado em regime de acumulação.
 
 4 - O tempo de serviço prestado no lugar para que o funcionário seja destacado vale para todos os efeitos legais como sendo prestado no lugar de origem.
+
+5 - O destacamento a que se refere o n.º 1 pode efectuar-se independentemente da espécie da repartição quando o interesse do serviço o justifique e desde que haja anuência dos responsáveis dos respectivos serviços.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 312/90 - Diário da República n.º 228/1990, Série I de 1990-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1990-554583), em vigor a partir de 1990-10-05

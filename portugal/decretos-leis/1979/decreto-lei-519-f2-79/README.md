@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1988-03-06 | Decreto-Lei n.º 66/88 |
 | 1989-02-27 | Declaração e mais 1 ato |
 | 1990-03-22 | Decreto-Lei n.º 92/90 |
+| 1990-10-05 | Decreto-Lei n.º 312/90 |
