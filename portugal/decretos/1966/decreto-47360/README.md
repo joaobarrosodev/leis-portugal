@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-12-02 | Decreto n.º 47360 |
+| 1974-09-20 | Decreto n.º 442/73 e mais 1 ato |
