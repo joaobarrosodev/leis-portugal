@@ -6,13 +6,13 @@ O apoio dirá unicamente respeito a produtos destinados ao consumo humano.
 
 2. São elegíveis para apoio os regimes de qualidade comunitários previstos nos regulamentos e disposições seguintes:
 
-a) Regulamento (CEE) n.o 2081/92 do Conselho, de 14 de Julho de 1992, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios(11),
+a) Regulamento (CEE) n.o 2081/92 do Conselho, de 14 de Julho de 1992, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([11](http://publications.europa.eu/resource/cellar/3c33428f-38c6-4cb1-b472-8bbe5f08543b.0010.02/DOC_1#E0011)),
 
-b) Regulamento (CEE) n.o 2082/92 do Conselho, de 14 de Julho de 1992, relativo aos certificados de especificidade dos produtos agrícolas e dos géneros alimentícios(12),
+b) Regulamento (CEE) n.o 2082/92 do Conselho, de 14 de Julho de 1992, relativo aos certificados de especificidade dos produtos agrícolas e dos géneros alimentícios ([12](http://publications.europa.eu/resource/cellar/3c33428f-38c6-4cb1-b472-8bbe5f08543b.0010.02/DOC_1#E0012)),
 
-c) Regulamento (CEE) n.o 2092/91 do Conselho, de 27 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios(13),
+c) Regulamento (CEE) n.o 2092/91 do Conselho, de 27 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios ([13](http://publications.europa.eu/resource/cellar/3c33428f-38c6-4cb1-b472-8bbe5f08543b.0010.02/DOC_1#E0013)),
 
-d) Título VI 'Vinhos de qualidade produzidos em regiões determinadas' do Regulamento (CE) n.o 1493/1999, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola(14).
+d) Título VI “Vinhos de qualidade produzidos em regiões determinadas” do Regulamento (CE) n.o 1493/1999, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola ([14](http://publications.europa.eu/resource/cellar/3c33428f-38c6-4cb1-b472-8bbe5f08543b.0010.02/DOC_1#E0014)).
 
 3. São elegíveis para apoio os regimes de qualidade dos alimentos, aprovados pelos Estados-Membros, que respeitem os critérios enunciados nas alíneas a) a e):
 

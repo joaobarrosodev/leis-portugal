@@ -28,4 +28,4 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-[ANEXO — "ANEXO](anexo/anexo.md)
+[ANEXO](anexo/anexo.md)

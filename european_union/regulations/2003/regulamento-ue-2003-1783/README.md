@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-10-21 | Regulamento (CE) n.° 1783/2003 do Conselho, de 29 de Setembro de 2003 |
+| 2003-10-28 | leis-portugal (ato por identificar) |
