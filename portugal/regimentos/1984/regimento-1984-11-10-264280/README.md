@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-11-10 | Regimento |
+| 2001-04-26 | Declaração de Rectificação n.º 13/2001 e mais 1 ato |

@@ -2,8 +2,6 @@
 
 [Diploma](preambulo.md)
 
-## REGIMENTO DO CONSELHO DE ESTADO
-
 ### Capítulo I — Natureza e composição
 
 [Artigo 1.º — (Definição)](artigo-0001.md)
@@ -47,3 +45,5 @@
 [Artigo 17.º — (Publicação dos pareceres)](artigo-0017.md)
 
 [Artigo 18.º — (Publicação da entrada em vigor)](artigo-0018.md)
+
+[Assinatura](assinatura.md)
