@@ -1,12 +1,6 @@
-### CAPÍTULO I — Denominação, duração, sede e objecto
+###### Artigo 3.º
 
-Artigo 1.º A sociedade adopta a forma de sociedade anónima e a denominação de INDEP - Indústrias e Participações de Defesa, S. A., podendo ser designada, de forma abreviada, apenas por INDEP, S. A.
-
-Art. 2.º - 1 - A sociedade é constituída por tempo indeterminado e a sua sede é na cidade de Lisboa.
-
-2 - Por deliberação do conselho de administração, a sociedade pode mudar a sua sede e ainda criar ou extinguir, em qualquer ponto do território nacional ou fora dele, agências, delegações ou quaisquer outras formas de representação.
-
-Art. 3.º - 1 - A sociedade tem por objecto principal:
+1 - A sociedade tem por objecto principal:
 
 a) O estudo, desenvolvimento, produção, ensaio e reparação industrial de materiais e equipamentos militares, designadamente armamento;
 
