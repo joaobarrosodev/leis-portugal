@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-07-19 | Portaria n.º 21407 |
+| 1981-02-03 | leis-portugal (ato por identificar) |
