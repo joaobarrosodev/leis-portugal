@@ -1,0 +1,3 @@
+###### Artigo 88.º — Procedimento de adopção de medidas epidemiológicas ad hoc
+
+Sempre que, ao executar as medidas previstas na presente directiva, um Estado-Membro determine que uma medida não está adaptada à situação epidemiológica, ou caso o vírus da febre aftosa esteja, aparentemente, a propagar-se, apesar das medidas tomadas nos termos da presente directiva, pode ser adoptada numa base ad hoc, nos termos do n.o 3 do artigo 89.o, uma decisão que autorize o Estado-Membro a aplicar medidas alternativas com efeito epidemiológico equivalente durante um período limitado adequado à situação epidemiológica.
