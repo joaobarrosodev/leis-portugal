@@ -42,7 +42,9 @@ i) Não são permitidas culturas anuais;
 
 ii) A instalação de novas culturas arbóreas e arbustivas ou pastagens apenas é permitida nas situações que os serviços regionais do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas venham a considerar tecnicamente adequadas;
 
-b) Quando valor do IQFP for de 5:
+b) Com excepção das parcelas armadas em socalcos ou terraços, quando o valor do IQFP for de 5:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 15-H/2002](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-h-2002-459454), publicado em 2002-03-30.
 
 i) Não são permitidas culturas anuais nem a instalação de novas pastagens;
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-02-28 | Declaração de Rectificação n.º 8-M/2002 |
+| 2002-03-30 | Declaração de Rectificação n.º 15-H/2002 |
