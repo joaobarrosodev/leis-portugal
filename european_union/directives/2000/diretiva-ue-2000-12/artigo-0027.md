@@ -1,0 +1,3 @@
+###### Artigo 27.º — Competências do Estado-Membro de acolhimento
+
+Até posterior coordenação, o Estado-Membro de acolhimento continua encarregado, em colaboração com a autoridade competente do Estado-Membro de origem, da supervisão da liquidez das sucursais das instituições de crédito. Sem prejuízo das medidas necessárias ao reforço do sistema monetário europeu, o Estado-Membro de acolhimento conservará a inteira responsabilidade pelas medidas resultantes da execução da sua política monetária. Estas medidas não podem prever um tratamento discriminatório ou restritivo pelo facto de a instituição de crédito ter sido autorizada noutro Estado-Membro.

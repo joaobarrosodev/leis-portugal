@@ -1,0 +1,5 @@
+###### Artigo 46.º — Organismos administrativos e empresas com fins não lucrativos
+
+Para efeitos do n.o 1, alínea b), do artigo 43.o, as autoridades competentes podem incluir no conceito de "administração regional e autoridade local" organismos administrativos com fins não lucrativos, responsáveis perante as administrações regionais ou as autoridades locais e empresas com fins não lucrativos, pertencentes a administrações centrais, administrações regionais ou autoridades locais ou autoridades que, na opinião da autoridade competente, garantam as mesmas responsabilidades que as administrações regionais e as autoridades locais.
+
+As autoridades competentes podem ainda incluir no conceito de "administração regional e autoridade local" as igrejas e as comunidades religiosas que assumam a forma de pessoa colectiva de direito público, desde que estas cobrem impostos em conformidade com legislação que lhes confira esse direito. No entanto, neste caso, não se aplica a possibilidade prevista no artigo 44.o

@@ -1,0 +1,7 @@
+###### Artigo 45.º — Outras ponderações
+
+1. Sem prejuízo do n.o 1 do artigo 44.o, os Estados-Membros podem aplicar um coeficiente de ponderação de 20 % aos elementos do activo que se encontrem garantidos, a contento das autoridades competentes, por uma garantia sob a forma de títulos emitidos pelas administrações regionais ou locais da zona A, por depósitos junto de instituições de crédito da zona A, com excepção da instituição mutuante, ou por certificados de depósito ou instrumentos similares emitidos por essas instituições de crédito.
+
+2. Os Estados-Membros podem aplicar uma ponderação de 10 % aos créditos sobre as instituições especializadas nos mercados interbancários e da dívida pública no Estado-Membro de origem da sede, sujeitas a uma estreita supervisão das autoridades competentes, sempre que os referidos elementos do activo se encontrem total e completamente garantidos, a contento das autoridades competentes do Estado-Membro de origem, por uma combinação dos elementos do activo referidos no n.o 1, alíneas a) e b), do artigo 43.o, reconhecida por aquelas autoridades como garantia adequada.
+
+3. Os Estados-Membros notificarão a Comissão das disposições adoptadas em aplicação dos n.os 1 e 2 e dos motivos que justificam estas disposições. A Comissão transmitirá estas informações aos Estados-Membros. A Comissão procederá periodicamente à análise das implicações das referidas disposições, a fim de garantir que estas não dêem origem a distorções de concorrência.
