@@ -12,7 +12,9 @@ Manda o Governo da República Portuguesa, pelo Ministro das Finanças, o seguint
 
 2 - Sempre que no país de acolhimento não possa ser obtido algum dos documentos anteriormente referidos deve exigir-se a certificação desse facto pela respectiva autoridade consular portuguesa e ainda a certificação, pela mesma autoridade, de que o interessado exerce determinada actividade remunerada há mais de seis meses no mesmo país e de que aí reside também há mais de seis meses.
 
-3 - A qualidade de emigrante poderá ser certificada pelo Instituto de Apoio à Emigração e Comunidades Portuguesas quando no país onde reside ou donde procede o emigrante não exista autoridade consular portuguesa.
+3 - A qualidade de emigrante poderá ser certificada pelo Instituto de Apoio à Emigração e Comunidades Portuguesas ou pelos serviços de emigração das Regiões Autónomas dos Açores e da Madeira quando no país onde reside ou donde procede o emigrante não exista autoridade consular portuguesa.
+
+> Alterado pelo/a [Portaria n.º 440/88](https://diariodarepublica.pt/dr/detalhe/portaria/440-1988-373397), publicado em 1988-07-07.
 
 4 - ...
 
