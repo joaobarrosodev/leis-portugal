@@ -1,8 +1,8 @@
 ###### Artigo 7.º — Contrato de concessão de incentivos financeiros
 
-1 - A concessão de incentivos financeiros é formalizada através de contrato, cujos modelos para cada tipo de operação serão previamente homologados pelo Ministro da Indústria e Energia, a celebrar entre a entidade competente nos termos das alíneas a) e b) do n.º 1 do artigo 5.º e o promotor, do qual constarão, para além do montante das comparticipações financeiras concedidas, os objectivos da operação, as condições acordadas com o beneficiário e as garantias prestadas por este, quando exigidas por aquela entidade em função da operação em causa.
+1 - A concessão de incentivos financeiros é formalizada nos termos definidos no artigo 10.º do [Decreto-Lei n.º 195/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1994-299449), de 19 de Julho, devendo no respectivo contrato constar, nomeadamente, o custo do projecto, as aplicações relevantes para efeitos do cálculo do incentivo, o montante deste, os objectivos da operação, as condições acordadas com o beneficiário e as garantias prestadas por este, quando exigidas pelo organismo gestor.
 
-2 - O contrato referido no n.º 1 deve ser assinado no prazo de 120 dias após a comunicação referida no n.º 7 do artigo 6.º, sob pena de caducidade da candidatura, salvo se o atraso não for imputável ao promotor.
+2 - O contrato referido no número anterior deve ser assinado nos prazos que forem definidos nos despachos previstos no artigo 17.º
 
 3 - O contrato de concessão de incentivos financeiros poderá ser objecto de renegociação no caso de alteração das condições de mercado ou financeiras que justifiquem uma interrupção da operação, uma alteração do calendário da sua realização ou uma modificação das condições de exploração.
 
@@ -16,6 +16,8 @@ b) Não cumprimento atempado das obrigações fiscais relativas à operação em
 
 c) Prestação de informações falsas sobre a situação do proponente ou viciação de dados fornecidos nas fases de candidatura e realização das operações.
 
-6 - A rescisão do contrato implicará a restituição dos incentivos concedidos, sendo o promotor obrigado, no prazo de 60 dias a contar da notificação, a repor as importâncias recebidas, acrescidas de juros calculados à taxa máxima aplicável a operações activas de prazo correspondente praticada pelas instituições de crédito.
+6 - A rescisão do contrato implica a restituição dos incentivos recebidos por parte do promotor, no prazo de 40 dias contados desde a data da sua notificação, acrescidos de juro à taxa indicada no contrato de concessão dos incentivos.
 
 7 - A medida referida no número anterior não prejudica a eventual responsabilidade civil, penal ou fiscal do promotor.
+
+> Alterado pelo/a [Decreto-Lei n.º 35/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1995-198139), publicado em 1995-02-11.

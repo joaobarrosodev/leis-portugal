@@ -1,11 +1,15 @@
 ###### Artigo 3.º — Natureza do incentivo
 
-1 - O incentivo a conceder por este Sistema assume a forma de comparticipação financeira directa ao investimento.
+1 - Os incentivos a conceder no presente Sistema assumem, nos termos definidos no artigo 9.º do [Decreto-Lei n.º 195/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1994-299449), de 19 de Julho, as formas de:
 
-2 - Esta comparticipação é fixada de acordo com as disponibilidades orçamentais nacionais e dos fundos comunitários, atendendo às seguintes componentes:
+a) Subsídios a fundo perdido;
 
-a) Energética - consoante o tipo de operação e podendo variar com o seu interesse técnico e económico;
+b) Subsídios reembolsáveis.
 
-b) Regional - conforme a localização da instalação ou actividade a que respeita a candidatura e desde que esta seja enquadrável no Programa VALOREN.
+2 - A comparticipação é fixada de acordo com as disponibilidades orçamentais nacionais e dos fundos comunitários, atendendo ao disposto nos n.º 4, 5 e 6 do artigo 9.º do [Decreto-Lei n.º 195/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1994-299449), de 19 de Julho, à qual acresce uma componente regional, no caso de operações localizadas nos municípios incluídos nas regiões consideradas mais desfavorecidas, para efeito do SIR - Sistema de Incentivos Regionais, criado pela Resolução n.º 67/94, de 11 de Agosto.
 
-3 - A comparticipação financeira será determinada em conformidade com as regras e critérios a estabelecer na portaria a que se refere o artigo 17.º
+3 - A comparticipação financeira referida no número anterior, nos vários domínios de intervenção do presente Sistema, será determinada em conformidade com as regras e critérios definidos nos despachos previstos no artigo 17.º
+
+4 - Para projectos considerados excelentes e que tenham sido incentivados mediante a atribuição de um subsídio reembolsável, poderá haver um prémio de realização que consistirá na transformação total ou parcial do subsídio reembolsável em subsídio a fundo perdido, mediante regras a definir nos despachos referidos no artigo 17.º
+
+> Alterado pelo/a [Decreto-Lei n.º 35/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1995-198139), publicado em 1995-02-11.

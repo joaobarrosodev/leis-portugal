@@ -38,7 +38,7 @@
 
 [Artigo 14.º — Outras obrigações legais](artigo-0014.md)
 
-[Artigo 15.º — Concorrência de incentivos](artigo-0015.md)
+[Artigo 15.º — Concorrência e acumulação de incentivos](artigo-0015.md)
 
 [Artigo 16.º — Aplicação às Regiões Autónomas dos Açores e da Madeira](artigo-0016.md)
 

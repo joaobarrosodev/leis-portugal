@@ -4,21 +4,17 @@
 
 Incentivos à Utilização Racional de Energia de Base Regional, adiante designado por Sistema.
 
-2 - O Sistema abrange as operações tipificadas nas alíneas seguintes, desenvolvidas em todos os sectores de actividade, à excepção dos consumidores domésticos:
+2 - O Sistema abrange as operações que forem tipificadas em despacho, nos termos previstos no artigo 17.º, e relativas aos vários domínios de intervenção a seguir indicados, cobrindo todos os sectores de actividade, à excepção dos consumidores domésticos:
 
-a) Projectos de investimento nas áreas da conservação e economia de energia e em combustíveis, incluindo alterações em processos e equipamentos de produção, quando o objectivo for o da redução dos consumos específicos de energia ou do seu custo, e que não caibam nas alíneas b) e c);
+a) Aproveitamento do potencial endógeno por utilização de fontes renováveis, designadamente solar, biomassa, biogás, mini-hídrica, geotermia de baixa entalpia e aproveitamento de resíduos, apoiando projectos que, nomeadamente, substituam utilizações de combustíveis fósseis importados;
 
-b) Projectos de investimento nas áreas da produção de energia e de combustíveis a partir de recursos renováveis ou de resíduos ou subprodutos insusceptíveis de utilização mais racional ou, ainda, utilizando técnicas de produção combinada de calor e energia eléctrica, incluindo os sistemas necessários à sua utilização, conducentes a um menor consumo de energia primária;
+b) Utilização racional de energia na generalidade da actividade social e produtiva, designadamente na indústria, apoiando projectos de empresas ou entidades que, contribuindo para a modernização tecnológica do País, visem, nomeadamente, a substituição de equipamentos utilizadores de energia por meios mais eficientes ou o consumo de derivados de petróleo pelo consumo de outros combustíveis, a introdução de sistemas de gestão da energia nas empresas, a implantação de sistemas de recuperação de energia nos processos industriais ou a realização de instalações de produção combinada de calor e electricidade;
 
-c) Projectos de investimento na área da substituição do consumo de produtos derivados do petróleo por outras fontes de energia primária não consideradas na alínea anterior, contribuindo assim para uma maior segurança do abastecimento energético do País;
+c) Utilização racional de energia nos transportes, apoiando projectos de empresas que realizem o transporte rodoviário de mercadorias e passageiros e que, nomeadamente, concretizem a realização de auditorias energéticas e de planos de racionalização dos consumos ou utilizem sistemas de gestão da energia através de equipamento embarcado ou de equipamentos informáticos ou oficinais;
 
-d) Projectos de demonstração e projectos piloto no quadro de desenvolvimento de novas formas de produção e utilização de energia;
+d) Utilização racional de energia nos edifícios, apoiando projectos que utilizem ou substituam materiais, tecnologias, processos construtivos e sistemas ou equipamentos consumidores de energia que proporcionem às construções a que se aplicam um desempenho energético de particular eficiência;
 
-e) Projectos de construção e experimentação, incluindo a fase de concepção, de protótipos ou de instalações experimentais no quadro da investigação e desenvolvimento de novas formas de produção e utilização da energia;
-
-f) Auditorias energéticas e planos de racionalização em qualquer empresa ou instalação e que correspondam aos previstos no Regulamento de Gestão do Consumo de Energia, definido no Decreto-Lei n.º 58/82, de 26 de Fevereiro, e regulamentado pela Portaria n.º 359/82, de 7 de Abril;
-
-g) Estudos de viabilidade técnico-económica e estudos de incidência sobre o ambiente referentes aos projectos de investimentos referidos nas alíneas a), b) e c), assim como estudos visando objectivamente a criação e promoção de sistemas de gestão da energia nas instalações consumidoras.
+e) Demonstração de novas formas de produção e utilização de energia, apoiando projectos de demonstração e projectos piloto, no quadro de desenvolvimento de novas formas de produção, conversão e utilização de energia.
 
 3 - O Sistema tem por objectivos:
 
@@ -29,3 +25,5 @@ b) Incentivar e dinamizar a produção de energia a partir de recursos renováve
 c) Incentivar a substituição do petróleo bruto e derivados por outros combustíveis, por forma a garantir uma diversificação de fontes energéticas de que resulte uma maior segurança de abastecimento para o País;
 
 d) Contribuir para o desenvolvimento integrado das regiões através do aproveitamento dos recursos energéticos próprios, com as consequentes criação de emprego e melhoria do nível tecnológico local.
+
+> Alterado pelo/a [Decreto-Lei n.º 35/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1995-198139), publicado em 1995-02-11.

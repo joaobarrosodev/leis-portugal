@@ -1,35 +1,13 @@
 ###### Artigo 2.º — Condições de acesso
 
-1 - Os promotores das operações candidatas a este Sistema podem beneficiar dos incentivos nele previstos, desde que:
+1 - Os promotores e as operações candidatos ao presente Sistema podem beneficiar dos incentivos nele previstos desde que cumpram as condições estabelecidas nos despachos referidos no artigo 17.º
 
-a) Constituam entidades privadas ou públicas, singulares ou colectivas, com actividade legal ou fiscalmente definida, quer sejam os directos beneficiários das operações, quer constituam a entidade que, num sistema de financiamento por terceiros, assuma a responsabilidade de realização e financiamento da operação;
+2 - Quando a operação for realizada segundo o sistema de financiamento por terceiros, o promotor que assume a responsabilidade de realização e financiamento da operação deverá satisfazer as condições de acesso que seriam exigidas a um promotor que fosse o directo beneficiário do investimento.
 
-b) Possuam capacidade técnica e de gestão apropriada e cumpram, no caso de a ele estarem sujeitos, o Regulamento de Gestão do Consumo de Energia;
+3 - As operações elegíveis não podem ter sido iniciadas à data da apresentação da respectiva candidatura, com exclusão da aquisição de terrenos e sem prejuízo do disposto no número seguinte.
 
-c) Demonstrem que possuem, ou venham a possuir, no caso de novas entidades ou actividades, uma situação de viabilidade económica e financeira, sempre que tal seja aplicável de acordo com o estatuto do proponente;
+4 - No caso de candidaturas cuja única operação elegível seja constituída por estudos, auditorias ou planos de racionalização, aquelas só serão aceites se estes forem iniciados e adjudicados depois da comunicação ao promotor da decisão sobre a concessão de incentivos.
 
-d) Comprovem que dispõem de contabilidade adequada às análises requeridas para apreciação e acompanhamento do projecto ou se comprometam a organizá-la, no caso de entidades cujo acto de constituição se tenha verificado nos 90 dias anteriores à apresentação da candidatura;
+5 - Os promotores das operações candidatas ao presente Sistema deverão comprovar documentalmente, no momento da celebração dos contratos de concessão dos incentivos, que as suas situações contributivas perante o Estado e a segurança social se encontram regularizadas.
 
-e) Comprovem não serem devedores ao Estado de quaisquer contribuições, impostos ou quotizações ou que o seu pagamento está assegurado, de acordo com o n.º 6;
-
-f) Tenham concluído todas as operações objecto de anteriores contratos de concessão de incentivos com a mesma natureza e fins do presente Sistema, assinados há mais de dois anos à data da candidatura em apreciação.
-
-2 - As operações candidatas deverão enquadrar-se nas orientações da política energética e satisfazer as seguintes condições:
-
-a) Para os projectos previstos nas alíneas a), b) e c) do n.º 2 do artigo 1.º, apresentarem índices de rentabilidade económica justificativos da sua realização, nomeadamente a taxa interna de rentabilidade e o período de recuperação associados ao projecto de investimento em causa;
-
-b) Para todas as operações, à excepção das previstas na alínea e) do n.º 2 do artigo 1.º, apresentarem viabilidade técnica suficiente;
-
-c) Para os projectos apresentados ao abrigo das alíneas a) a e) do n.º 2 do artigo 1.º, disporem de adequada cobertura financeira;
-
-d) Para os estudos previstos nas alíneas f) e g) do n.º 2 do artigo 1.º, as empresas ou instalações beneficiárias apresentarem um nível e condições de consumo de energia suficientemente justificativos das acções a empreender;
-
-e) Para as operações previstas nas alíneas a) a e) do n.º 2 do artigo 1.º, a sua realização não se ter iniciado à data de apresentação da candidatura, com exclusão da aquisição de terrenos, exceptuando os casos previstos no n.º 2 do artigo 18.º
-
-3 - As operações relativas a infra-estruturas públicas ou propostas por entidades públicas ou equiparadas só terão acesso ao Sistema se não puderem, para o mesmo efeito, recorrer directamente ao FEDER - Fundo Europeu de Desenvolvimento Regional ou a qualquer dos seus programas específicos, nomeadamente o Programa VALOREN, instituído pelo Regulamento (CEE) n.º [3301/86](http://data.europa.eu/eli/reg/1986/3301/oj?locale=pt) do Conselho, de 27 de Outubro de 1986.
-
-4 - Quando, de acordo com a alínea a) do n.º 1, o promotor não for o directo beneficiário da operação, este último também deve satisfazer as mesmas condições de acesso.
-
-5 - Os estudos previstos nas alíneas f) e g) do n.º 2 do artigo 1.º não podem ser iniciados nem adjudicados antes da comunicação ao promotor da decisão sobre a concessão de incentivos.
-
-6 - A condição referida na alínea e) do n.º 1 deve ser comprovada documentalmente no momento da eventual preparação dos contratos de concessão dos incentivos.
+> Alterado pelo/a [Decreto-Lei n.º 35/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1995-198139), publicado em 1995-02-11.
