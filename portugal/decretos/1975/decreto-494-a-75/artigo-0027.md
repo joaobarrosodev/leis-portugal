@@ -10,7 +10,7 @@ c) Chefe de secretaria, de entre indivíduos diplomados com curso superior adequ
 
 d) Chefe de contabilidade e tesoureiro de 1.ª, de entre indivíduos diplomados com curso superior ou pelos institutos comerciais, adequados ao exercício das respectivas funções, ou de entre contabilistas de 1.ª ou tesoureiros de 2.ª, com, pelo menos, três anos de bom e efectivo serviço na categoria;
 
-e) Técnicos auxiliares principais, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe, de entre indivíduos diplomados com curso superior ou pelos institutos comerciais e industriais, adequados ao exercício das funções de técnicos auxiliares principais ou de entre, respectivamente, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe e técnicos auxiliares de 3.ª classe, com, pelo menos, três anos de bom e efectivo serviço na categoria e as habilitações referidas neste diploma;
+e) Técnicos auxiliares principais, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe, de entre indivíduos diplomados com o curso superior adequado ou pelos institutos comerciais e industriais ou com qualificação profissional resultante da frequência do estágio especializado previsto no n.º 3 deste artigo ou de entre, respectivamente, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe e técnicos auxiliares de 3.ª classe com, pelo menos, três anos de bom e efectivo serviço na categoria e as habilitações referidas neste diploma;
 
 f) Adjunto do chefe de secretaria, primeiros e segundos-oficiais, de entre diplomados com curso superior adequado ou pelos institutos comerciais para os lugares de adjunto do chefe de secretaria ou de entre, respectivamente, primeiros, segundos e terceiros-oficiais, com, pelo menos, três anos de bom e efectivo serviço na categoria;
 
@@ -42,10 +42,14 @@ s) Contínuos, de entre indivíduos com escolaridade obrigatória.
 
 2. Os escriturários-dactilógrafos e telefonistas que ingressem na categoria de terceiro-oficial sem a habilitação do curso geral dos liceus ou equiparado não poderão ascender a categoria superior à de segundo-oficial enquanto não possuírem as mesmas habilitações.
 
-3. O ingresso na categoria de técnico auxiliar de 3.ª classe será precedido de um estágio remunerado, que obedecerá a normas a estabelecer pela comissão de gestão e a aprovar pelo Ministro da Defesa Nacional.
+3. O ingresso nas categorias de técnico auxiliar de 1.ª, 2.ª e 3.ª classes será precedido de um estágio remunerado, que obedecerá a normas a estabelecer pela comissão de gestão e a aprovar pelo Ministro da Defesa Nacional.
 
 4. Os funcionários da carreira de pessoal administrativo e técnico até à letra L, inclusive, e com, pelo menos, seis meses na categoria podem transitar, a seu pedido e mediante parecer favorável da comissão de gestão, de uma para outra carreira, para lugar de igual categoria, excepto os terceiros-oficiais, que poderão apenas transitar para técnicos auxiliares de 3.ª
 
 5. Os funcionários da carreira de pessoal administrativo, para transitarem para a carreira de pessoal técnico, nos termos do número anterior, deverão frequentar, com aproveitamento, o estágio referido em 3.
 
 6. Os montadores de telecomunicações de 1.ª poderão transitar para a carreira de pessoal técnico, na categoria de técnico auxiliar de 1.ª classe, desde que possuam seis meses na categoria, habilitações equivalentes à dos técnicos auxiliares de 3.ª classe, incluindo o estágio, e ainda o parecer favorável da comissão de gestão.
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 77/1976, 2º Suplemento, Série I de 1976-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-281824), em vigor a partir de 1975-09-10
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 34/1976, 2º Suplemento, Série I de 1976-02-10](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-183176), em vigor a partir de 1975-09-10

@@ -10,6 +10,8 @@
 
 ### Capítulo II — Dos órgãos e serviços do SNA
 
+[Artigo 3.º — Dos órgãos e serviços do SNA](artigo-0003.md)
+
 #### Secção I — Dos órgãos
 
 ##### Subsecção I — Do Conselho Coordenador
@@ -117,3 +119,7 @@
 [Artigo 43.º](artigo-0043.md)
 
 [Artigo 44.º](artigo-0044.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Quadro de pessoal do SNA](anexo/anexo.md)
