@@ -1,0 +1,9 @@
+###### Artigo 35.º — Designação das autoridades dos Estados-Membros responsáveis em matéria de concorrência
+
+1. Os Estados-Membros devem designar a autoridade ou autoridades em matéria de concorrência responsáveis pela aplicação dos artigos 81.o e 82.o do Tratado de forma a que sejam efectivamente respeitadas as disposições do presente regulamento. As medidas necessárias a conferir às referidas autoridades competência para aplicarem estes artigos devem ser tomadas antes de 1 de Maio de 2004. As autoridades designadas podem incluir os tribunais.
+
+2. Sempre que a aplicação do direito comunitário da concorrência for confiada às autoridades administrativas e judiciais nacionais, os Estados-Membros podem atribuir a essas autoridades outras competências e funções, tanto administrativas como judiciais.
+
+3. Os efeitos previstos no n.o 6 do artigo 11.o são aplicáveis às autoridades designadas pelos Estados-Membros, incluindo os tribunais que exercem funções de preparação e aprovação dos tipos de decisões previstos no artigo 5.o Os efeitos previstos no n.o 6 do artigo 11.o não são extensíveis a tribunais que actuem como instâncias de recurso relativamente aos tipos de decisão previstos no artigo 5.o
+
+4. Não obstante o n.o 3 e na observância do disposto no presente número, nos Estados-Membros em que, com vista à aprovação de determinados tipos de decisão previstos no artigo 5.o, uma autoridade intente uma acção perante uma autoridade judicial autónoma e diferente da autoridade competente para a instrução, os efeitos previstos no n.o 6 do artigo 11.o são limitados à autoridade de instrução do processo, a qual deverá desistir do pedido apresentado perante a autoridade judicial a partir do momento em que a Comissão dê início a um processo, devendo esta desistência pôr efectivamente um termo ao processo nacional.

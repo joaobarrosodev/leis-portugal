@@ -1,0 +1,5 @@
+###### Artigo 13.º — Suspensão ou arquivamento do processo
+
+1. Caso as autoridades responsáveis em matéria de concorrência de dois ou mais Estados-Membros tenham recebido uma denúncia ou tenham oficiosamente dado início a um processo nos termos dos artigos 81.o ou 82.o do Tratado contra o mesmo acordo, decisão de associação ou prática, a instrução do processo por parte de uma autoridade constitui, para as restantes autoridades, motivo suficiente para suspenderem a respectiva tramitação ou rejeitarem a denúncia. A Comissão pode igualmente rejeitar uma denúncia com o fundamento de que uma autoridade responsável em matéria de concorrência de um Estado-Membro está já a instruir o processo.
+
+2. Se for apresentada a uma autoridade de um Estado-Membro responsável em matéria de concorrência ou à Comissão uma denúncia contra um acordo, uma decisão de uma associação ou uma prática que já está a ser instruída por outra autoridade responsável em matéria de concorrência, tal denúncia pode ser rejeitada.

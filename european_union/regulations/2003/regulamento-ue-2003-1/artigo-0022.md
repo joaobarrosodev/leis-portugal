@@ -1,0 +1,7 @@
+###### Artigo 22.º — Investigações efectuadas pelas autoridades dos Estados-Membros responsáveis em matéria de concorrência
+
+1. A autoridade de um Estado-Membro responsável em matéria de concorrência pode proceder, no seu território, a qualquer inspecção ou outra medida de inquérito em aplicação da respectiva legislação nacional em nome e por conta da autoridade de outro Estado-Membro responsável em matéria de concorrência a fim de determinar a existência de uma infracção aos artigos 81.o ou 82.o do Tratado. Qualquer intercâmbio ou utilização das informações obtidas devem ser realizados nos termos do artigo 12.o do presente regulamento.
+
+2. A pedido da Comissão, as autoridades dos Estados-Membros responsáveis em matéria de concorrência procedem às inspecções que a Comissão considerar necessárias nos termos do n.o 1 do artigo 20.o ou que tenha ordenado mediante decisão tomada nos termos do n.o 4 do artigo 20.o Os funcionários das autoridades dos Estados-Membros responsáveis em matéria de concorrência incumbidos de proceder às inspecções e os agentes por elas mandatadosexercem os seus poderes nos termos da respectiva legislação nacional.
+
+A pedido da Comissão ou da autoridade responsável em matéria de concorrência do Estado-Membro em cujo território se deve efectuar a inspecção, os funcionários e outros acompanhantes mandatados pela Comissão podem prestar assistência aos agentes da autoridade em causa.

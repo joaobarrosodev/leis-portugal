@@ -1,0 +1,5 @@
+###### Artigo 7.º — Verificação e cessação da infracção
+
+1. Se, na sequência de uma denúncia ou oficiosamente, a Comissão verificar uma infracção ao disposto nos artigos 81.o ou 82.o do Tratado, pode, mediante decisão, obrigar as empresas e associações de empresas em causa a porem termo a essa infracção. Para o efeito, a Comissão pode impor-lhes soluções de conduta ou de carácter estrutural proporcionadas à infracção cometida e necessárias para pôr efectivamente termo à infracção. As soluções de carácter estrutural só podem ser impostas quando não houver qualquer solução de conduta igualmente eficaz ou quando qualquer solução de conduta igualmente eficaz for mais onerosa para a empresa do que a solução de carácter estrutural. Quando exista um interesse legítimo, a Comissão pode também declarar verificada a existência de uma infracção que já tenha cessado.
+
+2. Estão habilitados a apresentar uma denúncia na acepção do n.o 1 as pessoas singulares ou colectivas que invoquem um interesse legítimo, bem como os Estados-Membros.
