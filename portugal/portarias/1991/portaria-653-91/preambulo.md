@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Rio Maior, Malaqueijo, Arruda de Pisões, Ribeira de São João, Azambujeira e São João da Ribeira, concelho de Rio Maior, com uma área de 2997 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria, e que dela faz parte integrante, sitos nas freguesias de Rio Maior, Malaqueijo, Arruda de Pisões, Ribeira de São João, Azambujeira e São João da Ribeira, município de Rio Maior, com a área de 2560,2728 ha.
+
+> Alterado pelo/a [Portaria n.º 721/97](https://diariodarepublica.pt/dr/detalhe/portaria/721-1997-195845), publicado em 1997-08-22.
+
+1.º-A. Exceptuam-se do número anterior as áreas não submetidos ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 721/97](https://diariodarepublica.pt/dr/detalhe/portaria/721-1997-195845), publicado em 1997-08-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 15 anos, ao Clube de Caçadores do Concelho de Rio Maior (registo na Direcção-Geral das Florestas n.º 3.136.88), com sede na Rua de Aires de Sá, Rio Maior, a zona de caça associativa (processo n.º 671 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 20 de Junho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/158b00/35603561.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/193b00/43724373.pdf)
