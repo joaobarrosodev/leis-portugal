@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias do Bogalhal, Valbom e Santa Eufémia, município de Pinhel, com uma área 1737 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Bogalhal, Valbom e Santa Eufémia, município de Pinhel, com a área de 1621 ha.
+
+> Alterado pelo/a [Portaria n.º 511/97](https://diariodarepublica.pt/dr/detalhe/portaria/511-1997-149609), publicado em 1997-07-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 511/97](https://diariodarepublica.pt/dr/detalhe/portaria/511-1997-149609), publicado em 1997-07-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caça e Pesca Bogalhal (registo na Direcção-Geral das Florestas n.º 2.1071.91), com sede em Bogalhal, Pinhel, à zona de caça associativa do Bogalhal I (processo n.º 1026 da Direcção-Geral das Florestas).
 
