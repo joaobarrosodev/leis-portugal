@@ -62,6 +62,14 @@ Regulamentação
 
 Ao curso bietápico de licenciatura cujo funcionamento é autorizado pela presente portaria aplica-se o Regulamento Geral dos Cursos Bietápicos de Licenciatura das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho.
 
+8.º-A
+
+Normas especiais
+
+Ao curso aplica-se o disposto na alínea b2) do n.º 1 do artigo 13.º do Regulamento Geral dos Cursos Bietápicos de Licenciatura das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho.
+
+> Aditado pelo/a [Portaria n.º 1542/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1542-2002-405320), publicado em 2002-12-24.
+
 9.º
 
 Início de funcionamento do curso
