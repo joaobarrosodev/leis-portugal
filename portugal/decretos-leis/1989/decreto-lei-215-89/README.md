@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-07-01 | Decreto-Lei n.º 215/89 |
 | 1989-10-31 | Declaração e mais 1 ato |
 | 1989-12-05 | Decreto-Lei n.º 416/89 |
+| 1990-02-22 | Lei n.º 4/90 |

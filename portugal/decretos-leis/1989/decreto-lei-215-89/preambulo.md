@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Lei n.º 4/90 - Diário da República n.º 41/1990, Série I de 1990-02-17](https://diariodarepublica.pt/dr/detalhe/lei/4-1990-332881), em vigor a partir de 1990-02-22
+
 > Alterado pelo/a [Decreto-Lei n.º 416/89 - Diário da República n.º 276/1989, Série I de 1989-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/416-1989-550816), em vigor a partir de 1989-12-05
 
 > Alterado pelo/a [Declaração - Diário da República n.º 251/1989, Suplemento n.º 2, Série I de 1989-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-505235), em vigor a partir de 1989-10-31
