@@ -8,6 +8,16 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Estatuto das Regiões Vitivinícolas de Alenquer, Arruda e Torres Vedras
+
+[Artigo 1.º — Denominações protegidas](anexo/artigo-0001.md)
+
+[Artigo 2.º — Delimitação da região e sub-regiões de produção](anexo/artigo-0002.md)
+
+[Artigo 3.º — Solos](anexo/artigo-0003.md)
+
 [Artigo 4.º — Castas](anexo/artigo-0004.md)
 
 [Artigo 5.º — Práticas culturais](anexo/artigo-0005.md)

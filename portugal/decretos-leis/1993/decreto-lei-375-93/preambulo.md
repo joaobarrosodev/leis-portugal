@@ -7,3 +7,5 @@ Na elaboração do presente diploma participaram o Instituto da Vinha e do Vinho
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 8/85, de 4 de Junho, e nos termos das alíneas a) e c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 116/99 - Diário da República n.º 87/1999, Série I-A de 1999-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1999-544612), em vigor a partir de 1999-04-19
