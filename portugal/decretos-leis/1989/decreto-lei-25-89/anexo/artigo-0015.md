@@ -1,0 +1,11 @@
+###### Artigo 15.º
+
+1 - O conselho de administração fixará as datas ou a periodicidade das suas reuniões ordinárias e reunirá extraordinariamente sempre que convocado pelo respectivo presidente, o qual poderá proceder a tal convocação por sua iniciativa ou a requerimento de dois administradores ou do conselho fiscal.
+
+2 - O conselho de administração só poderá funcionar estando presentes ou representados a maioria dos seus membros, sendo as suas deliberações tomadas por maioria dos votos expressos.
+
+3 - Os membros do conselho de administração poderão fazer-se representar nas reuniões por outro membro do conselho, designado por simples carta mandadeira dirigida a quem presidir à reunião.
+
+4 - Os membros do conselho de administração que não possam estar presentes à reunião poderão, em casos de deliberações consideradas urgentes pelo respectivo presidente, expressar o seu voto por carta dirigida ao presidente.
+
+5 - As deliberações do conselho de administração constarão sempre de acta, que consignará os votos de vencido.

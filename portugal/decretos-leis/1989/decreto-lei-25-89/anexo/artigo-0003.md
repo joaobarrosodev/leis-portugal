@@ -1,12 +1,6 @@
-### CAPÍTULO I — Denominação, duração, sede e objecto
+###### Artigo 3.º
 
-Artigo 1.º A sociedade adopta a forma de sociedade anónima e a denominação de QUIMIGAL - Química de Portugal, S. A.
-
-Art. 2.º - 1 - A sociedade tem duração por tempo indeterminado e sede social em Lisboa, na Avenida do Infante Santo, 2.
-
-2 - Por deliberação do conselho de administração a sociedade poderá criar e manter em qualquer ponto do território nacional, ou fora dele, agências, sucursais, delegações ou qualquer outra forma de representação.
-
-Art. 3.º - 1 - A QUIMIGAL - Química de Portugal, S. A., tem por objecto principal a exploração, quer directamente, quer através das suas participações detidas em outras empresas ou organizações, de industrias químicas em geral e actividades delas derivadas ou com elas relacionadas.
+1 - A QUIMIGAL - Química de Portugal, S. A., tem por objecto principal a exploração, quer directamente, quer através das suas participações detidas em outras empresas ou organizações, de industrias químicas em geral e actividades delas derivadas ou com elas relacionadas.
 
 2 - Estão contidas neste objecto principal, entre outras:
 

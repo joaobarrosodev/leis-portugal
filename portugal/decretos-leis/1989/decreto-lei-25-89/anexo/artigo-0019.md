@@ -1,6 +1,6 @@
-### CAPÍTULO IV — Aplicação dos resultados
+###### Artigo 19.º
 
-Art. 19.º - Os resultados positivos do exercício, devidamente aprovados, terão a seguinte aplicação:
+Os resultados positivos do exercício, devidamente aprovados, terão a seguinte aplicação:
 
 a) Um mínimo de 10% para constituição de reserva legal até atingir o montante exigível;
 
