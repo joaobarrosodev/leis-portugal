@@ -34,7 +34,9 @@ A presente portaria tem por objectivo definir as metodologias e estabelecer os m
 
 Âmbito pessoal
 
-Podem ser submetidos a exame de revisão, para confirmação da subsistência de incapacidade permanente, no âmbito do programa referido no n.º 10.º, os titulares de pensões de invalidez dos regimes de segurança social.
+Podem ser submetidos a exame de revisão, para confirmação da subsistência de incapacidade permanente, no âmbito do programa referido no n.º 1.º, os titulares de pensões de invalidez dos regimes de segurança social.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 82/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/82-1993-425568), publicado em 1993-04-30.
 
 3.º
 
@@ -88,7 +90,9 @@ A falta de comparência do pensionista de invalidez ao exame de revisão de inca
 
 Actuação das instituições de segurança social
 
-1 - Na comunicação da cessação das prestações de invalidez, nos termos do n.º 3 do n.º 4.º, o Centro Nacional de Pensões informará os beneficiários das condições em que podem ter direito às prestações de desemprego, ao abrigo do disposto no [Decreto-Lei n.º 79-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-a-1989-632907), de 13 de Março.
+1 - Na comunicação da cessação das prestações de invalidez, nos termos do n.º 2 do n.º 6.º, o Centro Nacional de Pensões informará os beneficiários das condições em que podem ter direito às prestações de desemprego, ao abrigo do disposto no [Decreto-Lei n.º 79-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-a-1989-632907), de 13 de Março.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 82/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/82-1993-425568), publicado em 1993-04-30.
 
 2 - Os centros regionais de segurança social asseguram o acompanhamento da situação dos ex-pensionistas de invalidez, tendo em vista a concessão dos apoios sociais de que tiverem necessidade.
 
