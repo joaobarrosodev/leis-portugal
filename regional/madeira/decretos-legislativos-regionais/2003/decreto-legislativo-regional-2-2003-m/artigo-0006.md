@@ -1,0 +1,3 @@
+###### Artigo 6.º — Família de acolhimento
+
+Sem prejuízo do disposto no artigo anterior, esgotadas as possibilidades de acolhimento pela família biológica, os serviços devem promover a inserção do utente junto de uma terceira família de acolhimento, aplicando-se o regime previsto no [Decreto-Lei n.º 391/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1991-288067), de 10 de Outubro, ou no [Decreto-Lei n.º 190/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1992-240826), de 3 de Setembro, consoante se trate, respectivamente, de idosos, adultos com deficiência ou de crianças e jovens.
