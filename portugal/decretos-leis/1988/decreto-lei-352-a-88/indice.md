@@ -85,3 +85,5 @@
 [Artigo 33.º — Foro supletivo](artigo-0033.md)
 
 [Artigo 34.º — Segurança Social](artigo-0034.md)
+
+[Assinatura](assinatura.md)

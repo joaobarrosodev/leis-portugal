@@ -1,5 +1,5 @@
 ###### Artigo 15.º — Autorização
 
-1 - A constituição e funcionamento das entidades referidas no n.º 1 do artigo 13.º dependem de autorização do Governo Regional da Madeira.
+A constituição e funcionamento das sociedades e sucursais de trust off-shore depende da autorização do Governo Regional da Madeira.
 
-2 - A constituição e funcionamento de sociedades ou sucursais com actividades financeiras exteriores previstas no n.º 2 do artigo 13.º dependem de autorização do Ministro das Finanças, ouvido o Governo Regional da Madeira e o Banco de Portugal.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 264/90 - Diário da República n.º 201/1990, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-1990-556796), em vigor a partir de 1990-09-05

@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Revogação da autorização
 
-1 - A autorização a que se refere o n.º 1 do artigo 15.º pode ser revogada pelo Governo Regional da Madeira, cabendo recurso para o Supremo Tribunal Administrativo, nos termos gerais.
+A autorização pode ser revogada pelo Governo Regional da Madeira, cabendo recurso para o Supremo Tribunal Administrativo, nos termos gerais.
 
-2 - Tratando-se de sociedades ou sucursais com actividades financeiras, a autorização pode ser revogada nos termos e condições constantes do artigo 10.º do Decreto-Lei n.º 163/86, de 26 de Junho, na redacção que lhe foi dada pelo Decreto-Lei n.º 197/88, de 31 de Maio, e pelas causas enumeradas no artigo 9.º do mesmo diploma, com as necessárias adaptações.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 264/90 - Diário da República n.º 201/1990, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-1990-556796), em vigor a partir de 1990-09-05
