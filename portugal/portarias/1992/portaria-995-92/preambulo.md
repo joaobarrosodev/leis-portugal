@@ -14,7 +14,9 @@ Manda o Governo, pelos Ministros das Finanças e das Obras Públicas, Transporte
 
 2.º A presente portaria é aplicável aos concursos cujos anúncios forem publicados entre o dia da sua entrada em vigor e o dia 31 de Agosto de 1993.
 
-3.º A presente portaria entra em vigor no dia 1 de Setembro de 1992.
+3.º A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 188/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/188-1992-627598), publicado em 1992-10-31.
 
 Ministérios das Finanças e das Obras Públicas, Transportes e Comunicações.
 
