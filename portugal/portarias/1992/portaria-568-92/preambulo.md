@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Dois Portos, município de Torres Vedras, com uma área de 2920 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Dois Portos, município de Torres Vedras, com a área de 2575,83 ha.
+
+> Alterado pelo/a [Portaria n.º 917/97](https://diariodarepublica.pt/dr/detalhe/portaria/917-1997-650083), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 917/97](https://diariodarepublica.pt/dr/detalhe/portaria/917-1997-650083), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Freguesia de Dois Portos (registo da Direcção-Geral das Florestas n.º 3.1012.91), com sede na Rua de Hermínio Duarte Ferreira, Dois Portos, Runa, a zona de caça associativa de Dois Portos (processo n.º 907 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 3 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/145b00/30313032.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48494849.pdf)
