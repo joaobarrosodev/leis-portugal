@@ -1,0 +1,81 @@
+###### Artigo 14.º
+
+1. Serão indicadas nos registos as seguintes operações:
+
+- o aumento do título alcoométrico,
+
+- a acidificação,
+
+- a desacidificação,
+
+- a edulcoração,
+
+- o lote,
+
+- o engarrafamento,
+
+- a destilação,
+
+- a elaboração de vinhos espumantes, de vinhos espumosos gaseificados, de vinhos frisantes e de vinhos frisantes gaseificados,
+
+- a elaboração de vinhos licorosos,
+
+- a elaboração de mosto de uvas concentrado, rectificado ou não,
+
+- o tratamento por carvões de uso enológico,
+
+- o tratamento com ferrocianeto de potássio,
+
+- a elaboração de vinhos aguardentados,
+
+- os outros casos de adição de álcool,
+
+- a transformação num produto de outra categoria, nomeadamente em vinho aromatizado,
+
+- o tratamento por electrodiálise.
+
+Sempre que uma empresa estiver autorizada a manter registos simplificados, referidos no n.o 1, segundo parágrafo, do artigo 12.o, a instância competente pode permitir que o duplicado das declarações referidas no anexo V, ponto G.5 do Regulamento (CE) n.o 1493/1999, feitas nos termos dos artigos 22.o a 29o do Regulamento (CE) n.o 1622/2000 da Comissão(16), seja equivalente às indicações nos registos relativas às operações de aumento do título alcoométrico, de acidificação e de desacidificação.
+
+2. Para cada uma das operações referidas no n.o 1, serão mencionados nos registos que não sejam os referidos no n.o 3:
+
+- a operação efectuada e a sua data,
+
+- a natureza e as quantidades dos produtos utilizados,
+
+- a quantidade de produto obtida por essa operação,
+
+- a quantidade de produto utilizada para aumentar o título alcoométrico, a acidificação, a desacidificação, a edulcoração e a aguardentação,
+
+- a designação dos produtos, antes e após essa operação, em conformidade com as normas comunitárias ou nacionais aplicáveis,
+
+- a marcação dos recipientes em que os produtos inscritos nos registos estavam contidos antes da operação e em que estão contidos depois desta,
+
+- quando se tratar de um engarrafamento, o número de garrafas enchidas e a sua capacidade,
+
+- quando se tratar de um engarrafamento por encomenda, o nome e o endereço do engarrafador.
+
+Sempre que um produto mude de categoria na sequência de uma transformação que não resulte de uma das operações referidas no primeiro parágrafo do n.o 1, nomeadamente em caso de fermentação dos mostos de uvas, serão mencionadas nos registos as quantidades e a natureza do produto obtido após essa transformação.
+
+Para a elaboração dos vinhos aguardentados, devem, além disso, ser mencionadas nos registos as informações previstas no n.o 2, alínea a), do artigo 68.o e no n.o 2, alínea e), do artigo 70.o do Regulamento (CE) n.o 1623/2000.
+
+3. No que diz respeito à elaboração dos vinhos espumantes, os registos de vinhos de base devem mencionar, para cada um dos vinhos de base preparados:
+
+- a data de preparação,
+
+- a data de engarrafamento, para os vinhos espumantes de qualidade e os vinhos espumantes de qualidade produzidos em regiões determinadas (veqprd),
+
+- o volume do vinho de base, bem como a indicação de cada um dos seus componentes, o seu volume e os seus títulos alcoométricos adquiridos e em potência,
+
+- cada uma das práticas referidas no artigo 24.o do Regulamento (CE) n.o 1622/2000,
+
+- o volume do licor de tiragem utilizado,
+
+- o volume do licor de expedição,
+
+- o número de garrafas obtidas, especificando, se for caso disso, o tipo de vinho espumante expresso por um termo relativo ao seu teor em açúcar residual, desde que essa designação seja mencionada no rótulo.
+
+4. No que diz respeito à elaboração dos vinhos licorosos, os registos devem mencionar em relação a cada lote de vinho licoroso em preparação:
+
+- a data da adição de um dos produtos referidos no ponto 14, alínea b) da letra B, do anexo I do Regulamento (CE) n.o 1493/1999,
+
+- a natureza e o volume do produto adicionado.
