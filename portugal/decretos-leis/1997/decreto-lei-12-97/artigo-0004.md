@@ -15,3 +15,5 @@ b) No dia subsequente à data de caducidade do anterior documento comprovativo, 
 c) Nos termos do disposto no artigo 10.º do presente diploma.
 
 5 - No caso de embarcações registadas no Registo Internacional de Navios da Madeira (MAR) a referida taxa é cobrada nos termos do artigo 5.º deste diploma.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15

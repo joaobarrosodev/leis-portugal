@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de valores da taxa de farolagem e balizagem](anexo-i/anexo.md)
 
 [Anexo II — Modelo do documento comprovativo de pagamento da taxa](anexo-ii/anexo.md)

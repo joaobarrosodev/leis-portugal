@@ -2,8 +2,6 @@
 
 (ver documento original)
 
-> Nota: [Portaria n.º 63/2019 - Diário da República n.º 34/2019, Série I de 2019-02-18](https://diariodarepublica.pt/dr/detalhe/portaria/63-2019-119674806) actualiza o valor anual da taxa de farolagem e balizagem.
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 200/98 - Diário da República n.º 157/1998, Série I-A de 1998-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1998-485049), em vigor a partir de 1998-07-15
 
-> Nota: [Portaria n.º 494/2002 - Diário da República n.º 98/2002, Série I-B de 2002-04-27](https://diariodarepublica.pt/dr/detalhe/portaria/494-2002-288214) actualiza o valor anual da taxa de farolagem e balizagem.
-
-> Nota: [Portaria n.º 135/2000 - Diário da República n.º 59/2000, Série I-B de 2000-03-10](https://diariodarepublica.pt/dr/detalhe/portaria/135-2000-407959) actualiza o valor anual da taxa de farolagem e balizagem.
+> Retificado pelo/a [Declaração de Rectificação n.º 6-B/97 - Diário da República n.º 75/1997, 1º Suplemento, Série I-A de 1997-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-b-1997-306910), em vigor a partir de 1997-01-17
