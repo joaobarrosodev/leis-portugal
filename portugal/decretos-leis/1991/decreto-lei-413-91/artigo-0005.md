@@ -6,6 +6,8 @@
 
 3 - O tempo de serviço prestado antes da regularização releva para efeitos de progressão e promoção na carreira, bem como para efeitos de aposentação ou sobrevivência, mediante o pagamento dos respectivos descontos.
 
-4 - Ao pessoal provido nos termos do presente diploma apenas são requeridas, para efeitos de promoção nas respectivas carreiras, as habilitações legais exigíveis no momento em que se efectuou o provimento nos termos previstos no artigo 1.º
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 489/99 - Diário da República n.º 268/1999, Série I-A de 1999-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/489-1999-684063), em vigor a partir de 1999-11-22
 
 > Alterado pelo/a [Decreto-Lei n.º 70/98 - Diário da República n.º 72/1998, Série I-A de 1998-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-1998-197751), em vigor a partir de 1998-03-31
