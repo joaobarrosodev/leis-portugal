@@ -68,11 +68,17 @@ Na sequência do despacho referido no n.º 4 do n.º 2.º, e após a consolidaç
 
 a) No ano lectivo de 1991-1992, os do 1.º ano do 1.º ciclo do ensino básico;
 
-b) No ano lectivo de 1992-1993, os do 2.º ano do 1.º ciclo do ensino básico, os do 1.º ano do 2.º e 3.º ciclos do ensino básico, bem como os do 1.º ano do ensino secundário;
+b) No ano lectivo de 1992-1993, os do 2.º ano do 1.º ciclo do ensino básico e os do 1.º ano dos 2.º e 3.º ciclos do ensino básico;
 
-c) No ano lectivo de 1993-1994, os do 3.º ano do 1.º ciclo do ensino básico, os do 2.º ano do 2.º e 3.º ciclos do ensino básico, bem como os do 2.º ano do ensino secundário;
+c) No ano lectivo de 1993-1994, os do 3.º ano do 1.º ciclo do ensino básico e os do 2.º ano dos 2.º e 3.º ciclos do ensino básico, bem como os do 1.º ano do ensino secundário;
 
-d) No ano lectivo de 1994-1995, os do 4.º ano do 1.º ciclo do ensino básico, os do 3.º ano do 3.º ciclo do ensino básico, bem como os do 3.º ano do ensino secundário.
+d) No ano lectivo de 1994-1995, os do 4.º ano do 1.º ciclo do ensino básico, os do 3.º ano do 3.º ciclo do ensino básico, bem como os do 2.º ano do ensino secundário;
+
+> Alterado pelo/a [Portaria n.º 459/92](https://diariodarepublica.pt/dr/detalhe/portaria/459-1992-516894), publicado em 1992-06-01.
+
+e) No ano lectivo de 1995-1996, os do 3.º ano do ensino secundário.
+
+> Aditado pelo/a [Portaria n.º 459/92](https://diariodarepublica.pt/dr/detalhe/portaria/459-1992-516894), publicado em 1992-06-01.
 
 III
 
