@@ -6,6 +6,10 @@
 
 3 - Nos demais casos de contagem de tempo, as quotas que não hajam sido pagas ou que tenham sido restituídas pela Caixa serão liquidadas, sem juros, com base na remuneração do cargo do subscritor à data da entrada do seu requerimento e na taxa então vigente.
 
+4 - Para efeitos de contagem de tempo de reforma, os trabalhadores bancários no activo poderão proceder, a seu pedido, a descontos para a Caixa Geral de Aposentações respeitantes ao período em que prestaram serviço militar, aos quais será aplicada uma taxa de 2%, por motivo de tais deduções prestacionais não lhes conferirem a aquisição de quaisquer direitos em matéria de aposentação e sobrevivência no âmbito da Caixa Geral de Aposentações.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, 1º Suplemento, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209)
+
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, 1º Suplemento, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

@@ -12,4 +12,8 @@ b) A média mensal das demais remunerações percebidas pelo subscritor nos dois
 
 4 - As remunerações percebidas a título de participações emolumentares, qualquer que seja a sua natureza, são em todos os casos consideradas para a aposentação, nos termos do disposto da alínea b) do n.º 1.
 
+5 - Nos casos em que a média das remunerações previstas na alínea b) do n.º 1, adicionada da remuneração estabelecida na alínea a) do mesmo número, exceda a remuneração base legalmente fixada para o cargo de Primeiro-Ministro, será a remuneração mensal relevante reduzida até ao limite daquela.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, 1º Suplemento, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209)
+
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, 1º Suplemento, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
