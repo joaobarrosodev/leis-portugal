@@ -6,4 +6,6 @@
 
 3 - Não poderão ser criados novos municípios sedeados nos distritos de Lisboa, Porto e Setúbal enquanto não for definida a delimitação das áreas urbanas referidas no artigo 238.º, n.º 3, da Constituição.
 
-4 - A criação de novos municípios só poderá efectivar-se após a criação das regiões administrativas, nos termos dos artigos 250.º, 256.º e seguintes da Constituição.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo Único do/a [Lei n.º 124/97 - Diário da República n.º 275/1997, Série I-A de 1997-11-27](https://diariodarepublica.pt/dr/detalhe/lei/124-1997-406494), em vigor a partir de 1997-12-02
