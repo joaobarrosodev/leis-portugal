@@ -34,7 +34,7 @@
 
 ### Capítulo IV — Regime de crédito jovem bonificado
 
-[Artigo 13.º — (Acesso)](artigo-0013.md)
+[Artigo 13.º — Acesso](artigo-0013.md)
 
 [Artigo 14.º — (Instituições de crédito competentes)](artigo-0014.md)
 
