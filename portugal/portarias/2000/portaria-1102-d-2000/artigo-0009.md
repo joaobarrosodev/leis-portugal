@@ -8,14 +8,18 @@ b) Construídas com dois aros metálicos circulares e pano de rede, sendo utiliz
 
 2 - A pesca de navalheira (Necora puber e Liocarcinus spp.) e do polvo (Octopus vulgaris e Eledone spp.) é permitida com a classe de malhagem de 8 mm a 29 mm, desde que sejam utilizadas armadilhas construídas em arame, designadas por «boscas», com diâmetro máximo de 40 cm e altura máxima de 20 cm.
 
-3 - Só podem ser licenciadas com as armadilhas referidas nos números anteriores as embarcações de pesca registadas na frota local, nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz, não podendo, durante a viagem em que operem com cada uma das artes referidas:
+3 - Só podem ser licenciadas com as armadilhas referidas nos números anteriores as embarcações de pesca, registadas na frota local, nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz, não podendo, durante a viagem em que operem com cada uma das mencionadas artes:
 
-a) Utilizar nem ter a bordo qualquer outra arte;
+a) Utilizar nem ter a bordo qualquer outra arte, nomeadamente outro tipo de armadilhas;
 
-b) Calar e manter a bordo mais de 100 e 250 armadilhas, respectivamente, na pesca de camarão-branco-legítimo, de navalheira e do polvo.
+b) Calar e manter a bordo mais de 100 e 250 armadilhas, respectivamente, na pesca de camarão-branco-legítimo, e de navalheira e polvo.
 
 4 - A pesca de camarão-branco-legítimo, com as armadilhas referidas no n.º 1, só pode ser exercida:
 
 a) Por embarcações que não disponham cumulativamente de licenças de pesca para arrasto de vara ou «sombreiras»;
 
 b) Durante o período de 1 de Outubro a 31 de Março.
+
+> Alterado pelo/a [Portaria n.º 419-A/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2001-468397), em vigor a partir de 2001-04-23
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-AH/2000 - Diário da República n.º 300/2000, 6º Suplemento, Série I-B de 2000-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-ah-2000-188555), em vigor a partir de 2000-11-27

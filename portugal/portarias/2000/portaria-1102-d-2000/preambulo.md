@@ -26,6 +26,4 @@ d) Portaria n.º 184/2000, de 31 de Março.
 
 REGULAMENTO DA PESCA POR ARTE DE ARMADILHA
 
-> Nota: [Portaria n.º 389/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/389-2002-303378) Durante o ano 2002, as embarcações licenciadas para a captura de camarão-branco-legítimo com armadilhas de gaiola com as características definidas no artigo 9.º da Portaria n.º 1102-D/2000, de 22 de Novembro, poderão exercer a pesca de 1 de Abril a 15 de Maio.
-
 > Nota: [Portaria n.º 419-A/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2001-468397) Durante o ano de 2001, as embarcações licenciadas para a captura de camarão-branco-legítimo com armadilhas de gaiola com as características definidas no artigo 9.º da Portaria n.º 1102-D/2000, de 22 de Novembro, poderão exercer a pesca de 1 de Abril a 15 de Maio.

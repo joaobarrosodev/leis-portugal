@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Pesca da lagosta e do lavagante](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
