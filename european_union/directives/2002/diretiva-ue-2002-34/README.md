@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-04-18 | Vigésima-Sexta Directiva 2002/34/CE da Comissão, de 15 de Abril de 2002 |
+| 2002-04-21 | leis-portugal (ato por identificar) |
