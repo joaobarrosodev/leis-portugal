@@ -124,7 +124,7 @@
 
 [Artigo 38.º — Apresentação das candidaturas](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0038.md)
 
-[Artigo 39.º — Prazos](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0039.md)
+[Artigo 39.º — Confirmação ou rectificação das declarações](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0039.md)
 
 [Artigo 40.º — Contratação e pagamento das ajudas](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0040.md)
 
