@@ -10,11 +10,15 @@
 
 [Artigo 3.º — Natureza do incentivo](artigo-0003.md)
 
+### Subcapítulo I — Projectos de investimento em aquisição e desenvolvimento de tecnologia
+
 [Artigo 4.º — Tipos de projectos](artigo-0004.md)
 
 [Artigo 5.º — Condições específicas de acesso](artigo-0005.md)
 
 [Artigo 6.º — Aplicações relevantes](artigo-0006.md)
+
+### Subcapítulo II — Projectos de investimento em inovação e modernização
 
 [Artigo 7.º — Tipos de projectos](artigo-0007.md)
 
@@ -22,11 +26,15 @@
 
 [Artigo 9.º — Aplicações relevantes](artigo-0009.md)
 
+### Subcapítulo III — Projectos de investimento em gestão da qualidade e protecção do ambiente
+
 [Artigo 10.º — Tipos de projectos](artigo-0010.md)
 
 [Artigo 11.º — Condições específicas de acesso](artigo-0011.md)
 
 [Artigo 12.º — Aplicações relevantes](artigo-0012.md)
+
+### Subcapítulo IV — Investimentos pontuais em equipamento
 
 [Artigo 13.º — Tipos de projectos](artigo-0013.md)
 
