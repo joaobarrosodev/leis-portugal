@@ -5,3 +5,5 @@
 2. Os contribuintes que relativamente ao ano de 1975 não tenham a sua escrita organizada de forma a fornecerem os elementos exigidos no quadro 12 da declaração e no quadro 8 do anexo A são dispensados do seu preenchimento, devendo, em tal caso, juntar, além dos documentos referidos nos artigos 45.º e 46.º ou 47.º do Código, mapas do balanço e da conta de resultados do exercício ou de ganhos e perdas e, se necessário ao esclarecimento dela, da conta ou contas de exploração.
 
 3. Enquanto a nova declaração modelo n.º 2 não for adaptada para utilização pelas instituições de crédito e sociedades de seguros, é aplicável a estes contribuintes o disposto no número anterior.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 183/1976, Série I de 1976-08-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-429993), produz efeitos a partir de 1976-06-30

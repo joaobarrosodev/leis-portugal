@@ -22,4 +22,6 @@ Art. 162.º-A. Para efeitos deste Código, o conceito de estabelecimento estáve
 
 Art. 163.º-A. As pessoas singulares ou colectivas que beneficiem de isenção temporária de contribuição industrial ficam sujeitas ao cumprimento das obrigações estabelecidas neste Código para os contribuintes não isentos.
 
-§ único. Exceptuam-se do disposto no corpo deste artigo as pessoas que beneficiem da isenção estabelecida no n.º 3 do artigo 18.º
+§ único. Exceptuam-se do disposto no corpo deste artigo as pessoas que beneficiem da isenção estabelecida no n.º 3.º do artigo 18.º
+
+> Retificado pelo/a [Declaração - Diário da República n.º 183/1976, Série I de 1976-08-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-429993), em vigor a partir de 1976-08-06

@@ -23,3 +23,7 @@
 [Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
+
+[Assinatura](assinatura.md)
+
+[Declaração modelo n.º 2 e seus anexos A e B](declaracao-modelo-n-o-2-e-seus-anexos-a-e-b/anexo.md)

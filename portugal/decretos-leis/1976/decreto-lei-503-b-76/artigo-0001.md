@@ -158,7 +158,7 @@ Art. 44.º Os lucros levados a reservas e que dentro dos três exercícios segui
 
 § 2.º A dedução será escalonada pelo período de três anos referido neste artigo, mas a parte que não possa deduzir-se num determinado ano, por insuficiência de matéria colectável, será deduzida nos anos seguintes desde, que não ultrapasse o último dos exercícios anteriormente referidos.
 
-§ 3.º O requerimento referido no parágrafo primeiro será apresentado na repartição de finanças competente, para a liquidação da contribuição industrial, no mês de Janeiro do ano seguinte ao da conclusão do investimento, importando a sua entrega posteriormente a esse prazo a perda da dedução relativa aos anos que decorrerem até ao fim daquele em que o requerimento tiver sido apresentado.
+§ 3.º O requerimento referido no parágrafo primeiro será apresentado na repartição de finanças competente para a liquidação da contribuição industrial, no mês de Janeiro do ano seguinte ao da conclusão do investimento, importando a sua entrega posteriormente a esse prazo a perda da dedução relativa aos anos que decorrerem até ao fim daquele em que o requerimento tiver sido apresentado.
 
 § 4.º Para efeito do disposto neste artigo, a conclusão do investimento é referida à data em que as instalações ou os novos equipamentos comecem a ser utilizados.
 
@@ -258,7 +258,7 @@ c) Se o entenderem conveniente, os elementos mencionados nas alíneas a) e b) do
 
 4.º Quaisquer outros elementos reputados de interesse à justa determinação do lucro tributável e ao esclarecimento do balanço e da conta de resultados do exercício ou de ganhos e perdas, mormente se ela não contiver as contas necessárias a uma análise conveniente dos proveitos ou ganhos e dos custos ou perdas referidos nos artigos 23.º e seguintes.
 
-§ 1.º Os contribuintes que exerçam actividades de ramos diferentes em estabelecimentos separados deverão juntar às declarações a que se refere o corpo deste artigo nota discriminativa, conforme o modelo n.º 4;
+§ 1.º Os contribuintes que exerçam actividades de ramos diferentes em estabelecimentos separados deverão juntar às declarações a que se refere o corpo deste artigo nota discriminativa, conforme o modelo n.º 4.
 
 § 2.º Os documentos mencionados neste artigo consideram-se parte integrante das declarações.
 
@@ -290,7 +290,7 @@ a) Tratando-se de contribuintes do grupo A, pelo próprio contribuinte, na decla
 
 b) Tratando-se de contribuintes dos grupos B ou C, pela repartição de finanças em que deva ser apresentada a declaração a que se referem os artigos 55.º ou 60.º
 
-...
+§ único ...
 
 Art. 85.º A contribuição relativa aos grupos A e B será objecto de liquidação provisória nos termos seguintes:
 
@@ -298,9 +298,9 @@ a) Tratando-se de contribuição industrial, grupo A:
 
 1.º Quando a liquidação deva ser feita pelo contribuinte nos termos da primeira parte da alínea a) do artigo anterior, será efectuada na declaração modelo n.º 2 e terá por base os elementos que dela constem, excepto tratando-se de sociedades de seguros tributadas pelo processo especial previsto no § 1.º do artigo 27.º, hipótese em que a liquidação incidirá sobre 50% da matéria colectável do ano mais próximo que se encontre determinada;
 
-2.º Na falta de apresentação da declaração até ao termo do último dos prazos referidos na alínea a) do artigo 84.º, a liquidação será efectuada até 20 de Junho do ano seguinte àquele a que respeita e terá por base a totalidade da matéria colectável do ano mais próximo que se encontre determinada.
+2.º Na falta de apresentação da declaração até ao termo do último dos prazos referidos na alínea a) do artigo 84.º, a liquidação será efectuada até 20 de Julho do ano seguinte àquele a que respeita e terá por base a totalidade da matéria colectável do ano mais próximo que se encontre determinada.
 
-b) Tratando-se da contribuição industrial, grupo B, a liquidação será efectuada até 15 de Dezembro do próprio ano a que respeita e terá por base a importância correspondente a 50% do lucro tributável do ano anterior.
+b) Tratando-se de contribuição industrial, grupo B, a liquidação será efectuada até 15 de Dezembro do próprio ano a que respeita e terá por base a importância correspondente a 50% do lucro tributável do ano anterior.
 
 § único ...
 
@@ -368,7 +368,7 @@ Art. 101.º-A. A anulação referida no § único do artigo 85.º será efectuad
 
 § 2.º ...
 
-Art. 102.º No caso de cessão total da actividade, a contribuição industrial, grupo A, será paga no dia da apresentação da declaração, quando esta se efectue no prazo legal ou nos quinze dias seguintes ao seu termo, mediante conhecimento de cobrança modelo n.º 10, processado em triplicado pelos contribuintes, sendo aplicável, na falta de pagamento no dia indicado, o disposto no § 4.º do artigo 101.º
+Art. 102.º No caso de cessação total da actividade, a contribuição industrial, grupo A, será paga no dia da apresentação da declaração, quando esta se efectue no prazo legal ou nos quinze dias seguintes ao seu termo, mediante conhecimento de cobrança modelo n.º 10, processado em triplicado pelos contribuintes, sendo aplicável, na falta de pagamento no dia indicado, o disposto no § 4.º do artigo 101.º
 
 § 1.º Nos casos de cessação total da actividade dos contribuintes do grupo A, a que não seja aplicável o corpo deste artigo, bem como nos de cessação total da actividade dos contribuintes dos grupos B e C, de omissão ao lançamento e de liquidação adicional, o contribuinte será notificado pela forma prevista no § 3 do artigo 70.º para pagar a contribuição ou satisfazer a diferença dentro de quinze dias.
 
@@ -504,7 +504,7 @@ Art. 144.º Incorrem na multa de 20000$00 a 500000$00 os contribuintes do grupo 
 
 Art. 146.º A inobservância pelos contribuintes do grupo B do disposto nos artigos 133.º ou 134.º será punida com multa de 300$00 a 30000$00.
 
-Art. 147.º A recusa de exibição da escrita, dos livros exigidos pelo artigo 133.º ou dos documentos com uma e outros relacionados, a sua ocultação, destruição, inutilização, falsificação ou viciação serão punidas com multa de 20000$00 a 500000$00 ou de 5000$00 a 100000$00, consoante se trate de contribuintes dos grupos A ou B, na qual incorrerão, solidariamente entre si, o contribuinte, os directores, administradores, gerentes, membros do conselho fiscal, liquidatários, administradores da massa falida e técnicos de contas que foram responsáveis, sem prejuízo do procedimento criminal que no caso couber.
+Art. 147.º A recusa de exibição da escrita, dos livros exigidos pelo artigo 133.º ou dos documentos com uma e outros relacionados, a sua ocultação, destruição, inutilização, falsificação ou viciação serão punidas com multa de 20000$00 a 500000$00 ou de 5000$00 a 100000$00, consoante se trate de contribuintes dos grupos A ou B, na qual incorrerão, solidariamente com o contribuinte, os directores, administradores, gerentes, membros do conselho fiscal, liquidatários, administradores da massa falida e técnico de contas, que forem responsáveis, sem prejuízo do procedimento criminal que no caso couber.
 
 § 1.º Considera-se recusada a exibição da escrita, dos livros do artigo 133.º e dos documentos com uma e outros relacionados que não sejam postos à disposição dos funcionários competentes, de harmonia com o disposto no artigo 134.º-A.
 
@@ -523,3 +523,5 @@ Art. 162.º As sociedades com sede no estrangeiro ou nos territórios sob admini
 ...
 
 Art. 164.º As repartições de finanças deverão devolver sempre, com recibo, um dos exemplares das declarações, notas ou relações que lhes forem remetidas em duplicado, salvo tratando-se da declaração modelo n.º 2, caso em que será devolvido o original do conhecimento modelo n.º 10 ou o recibo modelo n.º 11, conforme o caso.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 183/1976, Série I de 1976-08-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-429993), produz efeitos a partir de 1976-06-30
