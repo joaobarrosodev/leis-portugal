@@ -5,3 +5,5 @@
 2 - A direcção dos grupos personalizados de centros de saúde cabe a três directores de centros de saúde, um dos quais preside, nomeados por despacho do Ministro da Saúde.
 
 3 - O exercício dos cargos de direcção referidos no número anterior não dá lugar a qualquer remuneração suplementar.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 157/99 - Diário da República n.º 108/1999, Série I-A de 1999-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), em vigor a partir de 1999-07-09
