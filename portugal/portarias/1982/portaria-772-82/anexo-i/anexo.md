@@ -10,11 +10,15 @@ História Moderna.
 
 3 - Áreas obrigatórias e unidades de crédito necessárias à obtenção do curso:
 
-a) História de Portugal ... 8
+História de Portugal (séculos XIV a XVIII):
 
-b) História do Brasil ... 4
+a) A crise dos fins do século XIV e os primórdios da expansão ... 4
 
-c) Demografia Histórica ... 4
+b) História rural de Portugal no século XVIII ... 8
+
+c) Sociabilidade camponesa ... 4
+
+> Alterado pelo/a [Portaria n.º 408/84](https://diariodarepublica.pt/dr/detalhe/portaria/408-1984-387276), publicado em 1984-06-23.
 
 Total ... 16
 
