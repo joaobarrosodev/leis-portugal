@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-07-28 | Regulamento (CE) nº 1638/98 do Conselho de 20 de Julho de 1998 |
+| 2004-05-01 | REGULAMENTO (CE) N. o 1513/2001 e mais 1 ato |
