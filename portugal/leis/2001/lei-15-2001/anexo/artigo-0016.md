@@ -1,12 +1,12 @@
 ###### Artigo 16.º — Penas acessórias aplicáveis aos crimes tributários
 
-São aplicáveis aos agentes dos crimes tributários as seguintes penas acessórias:
+São aplicáveis, cumulativamente, aos agentes dos crimes tributários as seguintes penas acessórias:
 
 a) Interdição temporária do exercício de certas actividades ou profissões;
 
 b) Privação do direito a receber subsídios ou subvenções concedidos por entidades ou serviços públicos;
 
-c) Suspensão de benefícios concedidos unilateralmente pela administração tributária, franquias aduaneiras e benefícios concedidos pela administração da segurança social ou inibição de os obter;
+c) Perda de benefícios fiscais concedidos, ainda que de forma automática, franquias aduaneiras e benefícios concedidos pela administração da segurança social ou inibição de os obter;
 
 d) Privação temporária do direito de participar em feiras, mercados, leilões ou arrematações e concursos de obras públicas, de fornecimento de bens ou serviços e de concessão, promovidos por entidades ou serviços públicos ou por instituições particulares de solidariedade social comparticipadas pelo orçamento da segurança social;
 
@@ -19,3 +19,5 @@ g) Publicação da sentença condenatória a expensas do agente da infracção;
 h) Dissolução da pessoa colectiva;
 
 i) Perda de mercadorias, meios de transporte e outros instrumentos do crime.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05
