@@ -2,9 +2,11 @@
 
 1 - Ficam isentas de IRS as pessoas deslocadas no estrangeiro ao abrigo de acordos de cooperação, relativamente aos rendimentos auferidos no âmbito do respectivo acordo.
 
-2 - O Ministro das Finanças pode, a requerimento das empresas interessadas, ou registo, conceder isenção de IRS relativamente aos rendimentos auferidos por pessoas deslocadas no estrangeiro ao serviço daquelas, ao abrigo de contratos celebrados com entidades estrangeiras, desde que sejam demonstradas as vantagens desses contratos para o interesse nacional.
+2 - O Ministro das Finanças pode, a requerimento das entidades interessadas, ou registo, conceder isenção de IRS relativamente aos rendimentos auferidos por pessoas deslocadas no estrangeiro ao serviço daquelas, ao abrigo de contratos celebrados com entidades estrangeiras, desde que sejam demonstradas as vantagens desses contratos para o interesse nacional.
 
 3 - O disposto nos números anteriores não prejudica o englobamento dos rendimentos isentos, para efeitos do disposto no artigo 72.º do Código do IRS e determinação da taxa aplicável ao restante rendimento colectável.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 75/93 - Diário da República n.º 295/1993, Suplemento n.º 1, Série I-A de 1993-12-20](https://diariodarepublica.pt/dr/detalhe/lei/75-1993-311209), em vigor a partir de 1993-12-25
 

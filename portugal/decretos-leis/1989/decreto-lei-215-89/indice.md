@@ -186,7 +186,7 @@
 
 [Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
 
-[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados à habitação](anexo/artigo-0052.md)
+[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
 

@@ -1,8 +1,10 @@
 ###### Artigo 39.º — Conta poupança-reformados
 
-1 - Beneficiam de isenção de IRS os juros das «Contas poupança-reformados» constituídas nos termos legais, na parte cujo saldo não ultrapasse 1680 contos.
+1 - Beneficiam de isenção de IRS os juros das contas poupança-reformados constituídas nos termos legais, na parte cujo saldo não ultrapasse 1739 contos.
 
 2 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 

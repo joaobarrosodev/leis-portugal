@@ -1,4 +1,4 @@
-###### Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados à habitação
+###### Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação
 
 1 - Ficam isentos de contribuição autárquica, nos termos da tabela a que se refere o n.º 5, os prédios ou parte de prédios urbanos habitacionais construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados à habitação própria permanente do sujeito passivo ou do seu agregado familiar e sejam efectivamente afectos a tal fim, no prazo de seis meses após a aquisição ou a conclusão da construção, da ampliação ou dos melhoramentos, salvo por motivo não imputável ao beneficiário, devendo o pedido de isenção ser a apresentado pelos sujeitos passivos até ao termo dos 90 dias subsequentes àquele prazo.
 
@@ -13,6 +13,8 @@
 (ver documento original)
 
 6 - Para efeitos de concessão e cessação, da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º e, no caso previsto no n.º 1 do presente artigo, se a afectação a residência permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo nele previsto, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da verificação de tais pressupostos, cessando, todavia, no ano em que findaria se a afectação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, da ampliação, melhoramentos ou aquisição a título oneroso.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
