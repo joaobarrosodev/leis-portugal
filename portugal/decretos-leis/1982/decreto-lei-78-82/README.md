@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-03-09 | Decreto-Lei n.º 78/82 |
+| 1990-01-31 | leis-portugal (ato por identificar) |
