@@ -17,3 +17,5 @@ b) Na parcela restante se observe a área da unidade de cultura fixada pela lei 
 4 - O condicionamento da construção, bem como o ónus do não fraccionamento, previstos nos n.os 2 e 3, devem ser inscritos no registo predial sobre as parcelas resultantes do destaque, sem o que não pode ser licenciada qualquer edificação nessas parcelas.
 
 5 - Havendo plano de urbanização ou plano de pormenor, o destaque do qual não resultem mais de duas parcelas ficará dispensado do regime de licenciamento previsto no presente diploma, obedecendo unicamente às condições previstas no plano, sendo documento bastante para fazer prova do facto, para efeitos de registo predial, certidão emitida pela câmara municipal.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

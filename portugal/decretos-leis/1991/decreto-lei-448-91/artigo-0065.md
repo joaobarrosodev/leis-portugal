@@ -5,3 +5,5 @@
 2 - A aprovação dos projectos de obras de urbanização promovidas pelo Estado ou por entidades concessionárias de serviço público é precedida de audição da respectiva câmara municipal, que dispõe do prazo de 30 dias para se pronunciar.
 
 3 - Às operações de loteamento previstas no presente artigo aplica-se, com as necessárias adaptações, o regime fixado nos n.os 3 e 4 do artigo anterior.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

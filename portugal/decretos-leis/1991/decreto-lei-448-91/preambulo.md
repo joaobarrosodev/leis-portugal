@@ -38,4 +38,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 7/91, de 15 de Março, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo Decreta o seguinte:
 
+> Nota: [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) A vigência do Decreto-Lei n.º 555/99, de 16 de Dezembro, esteve suspensa até ao dia 31 de Dezembro de 2000, inclusive, por força do artigo 1.º da Lei n.º 13/2000, de 20 de julho, tendo sido repristinada a legislação referida no artigo 129.º do diploma e a respectiva regulamentação, que passou a aplicar-se aos processos em curso, durante aquele período.
+
 > Retificado pelo/a [Declaração de Rectificação n.º 23/92 - Diário da República n.º 76/1992, 1º Suplemento, Série I-A de 1992-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-1992-334957), em vigor a partir de 1992-03-31
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

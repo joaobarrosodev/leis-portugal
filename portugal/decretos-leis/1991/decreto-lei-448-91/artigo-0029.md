@@ -23,3 +23,5 @@ h) Montante da caução prestada e identificação do respectivo título.
 3 - As condições estabelecidas no alvará vinculam a câmara municipal e o proprietário do prédio e ainda, desde que constantes do registo predial, os adquirentes dos lotes.
 
 4 - Os alvarás obedecem a um modelo tipo a aprovar por portaria do Ministro do Planeamento e da Administração do Território.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

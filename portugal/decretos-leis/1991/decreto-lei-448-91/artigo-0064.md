@@ -15,3 +15,5 @@ b) Ao órgão deliberativo da respectiva autaquia, sob proposta do órgão execu
 5 - O disposto nos números anteriores não dispensa os pareceres, aprovações e autorizações que forem legalmente exigidos.
 
 6 - A aprovação das operações de loteamento e das obras de urbanização prevista na alínea b) do n.º 1 está sujeita a parecer da respectiva comissão de coordenação regional, aplicando-se, com as necessárias adaptações, o disposto no artigo 43.º
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

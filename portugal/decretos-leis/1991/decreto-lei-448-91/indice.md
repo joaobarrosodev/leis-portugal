@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Processo de licenciamento](artigo-0002.md)
@@ -22,7 +24,11 @@
 
 ### Capítulo II — Do processo de licenciamento em área abrangida por plano municipal de ordenamento do território
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 #### Secção I — Operações de loteamento
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 8.º — Princípio geral](artigo-0008.md)
 
@@ -50,6 +56,8 @@
 
 #### Secção II — Obras de urbanização
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 [Artigo 20.º — Pedido de licenciamento](artigo-0020.md)
 
 [Artigo 21.º — Saneamento e instrução do processo](artigo-0021.md)
@@ -67,6 +75,8 @@
 [Artigo 27.º — Caducidade da deliberação](artigo-0027.md)
 
 #### Secção III — Alvará
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 28.º — Princípio geral](artigo-0028.md)
 
@@ -94,6 +104,8 @@
 
 ### Capítulo III — Do processo de licenciamento em área não abrangida por plano municipal de ordenamento do território
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 [Artigo 40.º — Princípio geral](artigo-0040.md)
 
 [Artigo 41.º — Área urbana](artigo-0041.md)
@@ -107,6 +119,8 @@
 [Artigo 45.º — Terrenos para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos](artigo-0045.md)
 
 ### Capítulo IV — Disposições cautelares
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 46.º — Correcções dos trabalhos efectuados](artigo-0046.md)
 
@@ -128,6 +142,8 @@
 
 ### Capítulo V — Fiscalização e sanções
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 [Artigo 55.º — Competência para fiscalizar](artigo-0055.md)
 
 [Artigo 56.º — Invalidade do licenciamento](artigo-0056.md)
@@ -147,6 +163,8 @@
 [Artigo 63.º — Execução de ordem de embargo, demolição e reposição do terreno](artigo-0063.md)
 
 ### Capítulo VI — Disposições gerais
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
 
 [Artigo 64.º — Operações de loteamento e obras de urbanização promovidas pelas autarquias locais](artigo-0064.md)
 

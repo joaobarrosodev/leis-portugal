@@ -4,4 +4,6 @@
 
 2 - Para efeitos do disposto no n.º 5 do artigo anterior, o presidente da câmara municipal requer ao conservador do registo predial competente o cancelamento parcial do registo do alvará, nos termos da alínea f) do n.º 2 do artigo 101.º do Código do Registo Predial.
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 334/95 - Diário da República n.º 298/1995, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1995-645280), em vigor a partir de 1996-01-02

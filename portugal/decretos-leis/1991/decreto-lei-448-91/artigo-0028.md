@@ -5,3 +5,5 @@
 2 - Quando a operação do loteamento exige a realização de obras de urbanização, o licenciamento é titulado por um único alvará.
 
 3 - Admitida a execução por fases, o alvará abrange apenas a 1.ª fase das obras de urbanização, implicando cada fase subsequente um aditamento ao alvará.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

@@ -6,4 +6,6 @@
 
 3 - Os espaços verdes e de utilização colectiva, infra-estruturas viárias e equipamentos de natureza privada constituem partes comuns dos edifícios a construir nos lotes resultantes da operação de loteamento e regem-se pelo disposto nos artigos 1420.º a 1438.º do Código Civil.
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/92 - Diário da República n.º 200/1992, Série I-A de 1992-08-31](https://diariodarepublica.pt/dr/detalhe/lei/25-1992-241193), em vigor a partir de 1992-03-28

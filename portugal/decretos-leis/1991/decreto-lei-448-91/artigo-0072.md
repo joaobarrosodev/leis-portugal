@@ -1,3 +1,5 @@
 ###### Artigo 72.º — Alvarás anteriores
 
 As alterações aos alvarás emitidos ao abrigo da legislação agora revogada e dos Decretos-Leis n.os 46673, de 29 de Novembro de 1965, e 289/73, de 6 de Junho, regem-se pelo disposto no presente diploma.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

@@ -11,3 +11,5 @@ b) Se prestarem informações falsas ou erradas às câmaras municipais sobre as
 3 - A caracterização das penas referidas no número anterior é a constante do Decreto-Lei n.º 24/84, de 16 de Janeiro.
 
 4 - O disposto no presente artigo não prejudica a aplicação do estipulado no Decreto-Lei n.º 24/84, de 16 de Janeiro, em matéria de outras infracções disciplinares praticadas pelos funcionários referidos no n.º 1.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14

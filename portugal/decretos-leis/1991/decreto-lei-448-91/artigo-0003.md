@@ -21,3 +21,5 @@ h) Áreas de construção prioritária - as áreas a que se refere o n.º 3 do a
 i) Servidão administrativa - o encargo imposto pela lei sobre certo prédio em proveito da utilidade pública de uma coisa;
 
 j) Restrições de utilidade pública - as limitações ao direito de propriedade que visam a realização de interesses públicos abstractos.
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 555/99 - Diário da República n.º 291/1999, Série I-A de 1999-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), em vigor a partir de 2000-04-14
