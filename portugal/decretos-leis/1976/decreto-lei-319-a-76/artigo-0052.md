@@ -1,6 +1,6 @@
 ###### Artigo 52.º — (Direito de antena)
 
-1. Os candidatos os representantes por si designados terão direito de acesso, para propaganda eleitoral, às estações de televisão e rádio, tanto públicas como privadas, e quanto a estas, desde que as mesmas tenham feito a declaração prevista no artigo 54.º
+1. Os candidatos ou representantes por si designados terão direito de acesso, para propaganda eleitoral, às estações de televisão e rádio, tanto públicas como privadas, e quanto a estas, desde que as mesmas tenham feito a declaração prevista no artigo 54.º
 
 2. Durante o período da campanha eleitoral, as estações de rádio e televisão reservarão às candidaturas os seguintes tempos de emissão:
 
@@ -17,5 +17,7 @@ c) Os emissores regionais da Radiodifusão Portuguesa - trinta minutos diários;
 d) As estações privadas (onda média e de frequência modulada), ligadas a todos os seus emissores, quando os tiverem - noventa minutos diários, dos quais sessenta entre as 20 e as 24 horas.
 
 3. Até vinte e quatro horas antes da abertura da campanha, as estações devem indicar à Comissão Nacional das Eleições o horário previsto para as emissões.
+
+> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05

@@ -1,3 +1,5 @@
 ###### Artigo 131.º — (Receitas ilícitas das candidaturas)
 
-Os candidatos ou os mandatários de listas propostas à eleição que infringirem o disposto no artigo 67.º serão punidos com prisão até dois anos e multa de 20000$00 a 100000$00.
+Os candidatos ou  mandatários das candidaturas propostas à eleição que infringirem o disposto no artigo 67.º serão punidos com prisão até dois anos e multa de 20000$00 a 100000$00.
+
+> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)

@@ -6,8 +6,10 @@
 
 a) No qual tenha sido assinalado mais de um quadrado ou quando haja dúvidas sobre qual o quadrado assinalado;
 
-b) No qual tenha sido assinalado o quadrado correspondente a uma lista que tenha desistido das eleições;
+b) No qual tenha sido assinalado o quadrado correspondente a uma candidatura que tenha desistido das eleições;
 
 c) No qual tenha sido feito qualquer corte, desenho ou rasuras ou quando tenha sido escrita qualquer palavra.
 
 3. Não será considerado voto nulo o do boletim de voto no qual a cruz, embora não sendo perfeitamente desenhada ou excedendo os limites do quadrado, assinale inequivocamente a vontade do eleitor.
+
+> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)

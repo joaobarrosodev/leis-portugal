@@ -6,8 +6,10 @@
 
 3. Os nomes dos membros da mesa constarão de edital afixado, no prazo de quarenta e oito horas, à porta da sede da junta de freguesia, e contra a escolha poderá qualquer eleitor reclamar perante o presidente da câmara ou da comissão administrativa municipal nos dois dias seguintes, com fundamento em preterição dos requisitos fixados na presente lei.
 
-4. Aquela autoridade decidirá a reclamação em vinte e quatro horas e, se a atender, procederá imediatamente a nova designação através de sorteio efectuado no edifício da câmara municipal ou da administração de bairro e na presença dos delegados das listas concorrentes à eleição na secção de voto em causa.
+4. Aquela autoridade decidirá a reclamação em vinte e quatro horas e, se a atender, procederá imediatamente a nova designação através de sorteio efectuado no edifício da câmara municipal ou da administração de bairro e na presença dos delegados das candidaturas concorrentes à eleição na secção de voto em causa.
 
 5. Até cinco dias antes do dia da eleição, o presidente da câmara ou da comissão administrativa municipal lavrará o alvará de nomeação dos membros das mesas das assembleias eleitorais e participará as nomeações ao governador civil e às juntas de freguesia competentes.
 
 6. Para os efeitos dos números anteriores deste artigo, nos concelhos onde existirem bairros administrativos a competência atribuída ao presidente da câmara ou da comissão administrativa municipal caberá aos administradores de bairro respectivos.
+
+> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)

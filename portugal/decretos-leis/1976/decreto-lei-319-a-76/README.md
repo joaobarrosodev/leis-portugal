@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-05-03 | Decreto-Lei n.º 319-A/76 |
 | 1976-06-05 | Decreto-Lei n.º 445-A/76 |
+| 1976-06-09 | Decreto-Lei n.º 456-A/76 |

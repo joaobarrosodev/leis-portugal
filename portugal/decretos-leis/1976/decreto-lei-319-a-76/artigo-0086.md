@@ -8,8 +8,10 @@
 
 4. A impressão dos boletins de voto ficará a cargo do Estado, através da Imprensa Nacional-Casa da Moeda.
 
-5. O governador civil remeterá a cada presidente da câmara e comissão administrativa municipal ou, nos concelhos onde existirem bairros administrativos, ao administrador do bairro os boletins de voto para que estes cumpram o preceituado no n.º 2 do artigo 46.º
+5. O governador civil remeterá a cada presidente da câmara e comissão administrativa municipal ou, nos concelhos onde existirem bairros administrativos, ao administrador do bairro os boletins de voto para que estes cumpram o preceituado no n.º 2 do artigo 43.º
 
 6. O número de boletins de voto remetidos, em sobrescrito fechado e lacrado, será igual ao número de eleitores inscritos na assembleia ou secção de voto mais 20%.
 
 7. O presidente da câmara ou da comissão administrativa municipal ou, nos concelhos onde existirem bairros administrativos, o administrador de bairro e os presidentes das assembleias ou secções de voto prestarão contas ao governador civil dos boletins de voto que receberam, devendo os presidentes das assembleias ou secções de voto devolver-lhe, no dia seguinte ao da eleição, os boletins não utilizados e os boletins deteriorados ou inutilizados pelos eleitores.
+
+> Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)
