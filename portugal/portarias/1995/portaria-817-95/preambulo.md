@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Casas Brancas do Outeiro e do Meio», «Pucícaros Novos», «Pucícaros de Baixo» e outros, sitos na freguesia de Pavia, município de Mora, com uma área de 1201 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores de Casa Branca (registo no Instituto Florestal n.º 4.199.87), com sede em Volta do Vale, Couço, Coruche, a zona de caça associativa da Herdade de Casas Brancas e outras (processo n.º 1759 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 14 anos, à Associação de Caçadores de Casa Branca (registo no Instituto Florestal n.º 4.199.87), com sede em Volta do Vale, Couço, Coruche, a zona de caça associativa da Herdade de Casas Brancas e outras (processo n.º 1759 do Instituto Florestal).
+
+> Alterado pelo/a [Portaria n.º 62/96](https://diariodarepublica.pt/dr/detalhe/portaria/62-1996-621767), publicado em 1996-02-28.
 
 3.º A Associação de Caçadores de Casa Branca, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
