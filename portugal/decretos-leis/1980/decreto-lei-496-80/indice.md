@@ -51,3 +51,5 @@
 [Artigo 20.º](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
+
+[Assinatura](assinatura.md)

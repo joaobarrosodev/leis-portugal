@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-10-20 | Decreto-Lei n.º 496/80 |
+| 1980-12-20 | Declaração |
