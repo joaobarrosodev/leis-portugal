@@ -26,6 +26,8 @@ l) Reconhecer os certificados académicos e técnicos estrangeiros referentes à
 
 m) Realizar os demais actos inerentes às obrigações do registo.
 
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 321/2003 - Diário da República n.º 295/2003, Série I-A de 2003-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-2003-423922), em vigor a partir de 2003-12-28
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 331/99 - Diário da República n.º 194/1999, Série I-A de 1999-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/331-1999-434012), em vigor a partir de 1999-08-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 393/93 - Diário da República n.º 274/1993, Série I-A de 1993-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1993-674418), em vigor a partir de 1993-11-28
