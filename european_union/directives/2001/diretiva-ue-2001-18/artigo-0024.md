@@ -1,0 +1,5 @@
+###### Artigo 24.º — Informação do público
+
+1. Sem prejuízo do disposto no artigo 25.o, a Comissão, imediatamente após a recepção de uma notificação em conformidade com o n.o 1 do artigo 13.o, deve colocar à disposição do público o resumo referido no n.o 2, alínea h), do artigo 13.o A Comissão deve facultar igualmente ao público os relatórios de avaliação no caso referido no n.o 3, alínea a), do artigo 14.o O público pode apresentar à Comissão os seus comentários no prazo de 30 dias. A Comissão deve distribuir imediatamente esses comentários a todas as autoridades competentes.
+
+2. Sem prejuízo do disposto no artigo 25.o, devem ser facultados ao público os relatórios de avaliação e os pareceres do(s) comité(s) consultado(s) relativamente a todos os OGM que tenham recebido uma autorização por escrito para colocação no mercado ou cuja colocação no mercado como produtos ou num determinado produto tenha sido recusada ao abrigo da presente directiva. Para cada produto devem ser claramente especificados o ou os OGM nele contidos, bem como a ou as utilizações a que se destinam.

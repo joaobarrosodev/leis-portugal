@@ -1,0 +1,5 @@
+###### Artigo 26.º — Rotulagem dos OGM referidos no n.o 4, segundo parágrafo, do artigo 2.o
+
+1. Os OGM disponibilizados para as operações referidas no n.o 4, segundo parágrafo, do artigo 2.o devem ser submetidos a requisitos adequados em matéria de rotulagem, em conformidade com as partes pertinentes do anexo IV, de forma a indicar claramente, num rótulo ou num documento de acompanhamento, a presença de organismos geneticamente modificados. Para o efeito, as palavras "Este produto contém organismos geneticamente modificados" devem constar do rótulo ou de um documento de acompanhamento.
+
+2. As condições de implementação das disposições previstas no n.o 1 devem ser determinadas nos termos do n.o 2 do artigo 30.o, sem duplicar as disposições em matéria de rotulagem previstas na legislação comunitária existente, nem criar incoerências com estas. Para o efeito devem igualmente ser tomadas em conta, conforme adequado, as disposições em matéria de rotulagem estabelecidas pelos Estados-Membros em conformidade com a legislação comunitária.
