@@ -4,7 +4,7 @@
 
 a) Executar as tarefas de natureza administrativa inerentes à gestão do pessoal em serviço no CCA;
 
-b) Receber, registar, expedir processar e arquivar a correspondência do CCA e executar os trabalhos de dactilografia e reprodução de documentos necessários ao seu funcionamento;
+b) Receber, registar, expedir, processar e arquivar a correspondência do CCA e executar os trabalhos de dactilografia e reprodução de documentos necessários ao seu funcionamento;
 
 c) Coordenar a utilização das viaturas atribuídas ao CCA;
 
@@ -19,3 +19,5 @@ g) Elaborar, manter e assegurar a execução de normas para a prevenção e comb
 h) Executar, de acordo com as suas capacidades, as acções de manutenção, conservação e reparação das instalações do CCA e efectuar a sua limpeza.
 
 2 - O Serviço de Apoio Geral é chefiado por um oficial, em regime de acumulação com outras funções no CCA.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 239/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/239-1994-355905), publicado em 1994-11-30.
