@@ -1,4 +1,4 @@
-###### ARTIGO 52.º — (Biblioteca)
+###### Artigo 52.º — (Biblioteca)
 
 Compete à Biblioteca:
 

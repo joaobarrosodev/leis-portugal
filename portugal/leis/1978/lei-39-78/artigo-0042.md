@@ -1,4 +1,4 @@
-###### ARTIGO 42.º — (Competência)
+###### Artigo 42.º — (Competência)
 
 1 - Os auditores jurídicos exercem funções de consulta jurídica a solicitação dos membros do Governo ou chefes dos departamentos junto dos quais funcionem.
 

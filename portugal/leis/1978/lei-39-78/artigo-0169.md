@@ -1,4 +1,4 @@
-###### ARTIGO 169.º — (Promoção de magistrados arguidos)
+###### Artigo 169.º — (Promoção de magistrados arguidos)
 
 1 - Durante a pendência de processo criminal ou disciplinar, os magistrados podem ser graduados para promoção, mas esta suspende-se quanto a eles, reservando-se a respectiva vaga até decisão final.
 

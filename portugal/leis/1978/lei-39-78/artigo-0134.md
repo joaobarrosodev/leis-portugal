@@ -1,4 +1,4 @@
-###### ARTIGO 134.º — (Cessação de funções)
+###### Artigo 134.º — (Cessação de funções)
 
 Os magistrados do Ministério Público cessam funções:
 

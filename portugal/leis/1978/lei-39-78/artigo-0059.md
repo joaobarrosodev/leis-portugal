@@ -1,4 +1,4 @@
-###### ARTIGO 59.º — (Agentes do Ministério Público)
+###### Artigo 59.º — (Agentes do Ministério Público)
 
 São agentes do Ministério Público:
 

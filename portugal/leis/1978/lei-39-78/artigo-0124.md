@@ -1,4 +1,4 @@
-###### ARTIGO 124.º — (Magistrados auxiliares)
+###### Artigo 124.º — (Magistrados auxiliares)
 
 1 - Fundado em razões ponderosas de serviço, o Conselho Superior do Ministério Público pode destacar temporariamente para os tribunais e serviços os magistrados auxiliares que se mostrem necessários.
 

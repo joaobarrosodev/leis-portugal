@@ -1,4 +1,4 @@
-###### ARTIGO 113.º
+###### Artigo 113.º
 
 (Procuradores-gerais-adjuntos no Supremo Tribunal de Justiça, na Comissão Constitucional, no Supremo Tribunal Administrativo, no Tribunal de Contas e nos distritos judiciais.)
 

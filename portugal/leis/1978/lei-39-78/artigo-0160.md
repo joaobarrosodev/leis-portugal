@@ -1,4 +1,4 @@
-###### ARTIGO 160.º — (Pena de advertência)
+###### Artigo 160.º — (Pena de advertência)
 
 1 - A pena de advertência não produz qualquer efeito na promoção.
 

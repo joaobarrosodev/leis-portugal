@@ -1,4 +1,4 @@
-###### ARTIGO 101.º — (Critérios de classificação)
+###### Artigo 101.º — (Critérios de classificação)
 
 1 - Na classificação deve atender-se ao modo como os magistrados desempenham a função, à sua preparação técnica e à sua categoria intelectual e idoneidade cívica.
 

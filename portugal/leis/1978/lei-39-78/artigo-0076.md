@@ -1,4 +1,4 @@
-###### ARTIGO 76.º — (Incompatibilidades)
+###### Artigo 76.º — (Incompatibilidades)
 
 1 - É incompatível com o desempenho do cargo de magistrado do Ministério Público o exercício de qualquer outra função pública ou privada remunerada.
 

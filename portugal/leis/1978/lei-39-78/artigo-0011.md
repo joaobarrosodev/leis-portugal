@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Coadjuvação e substituição)
+###### Artigo 11.º — (Coadjuvação e substituição)
 
 1 - O procurador-geral da República é coadjuvado e substituído por um vice-procurador-geral da República.
 

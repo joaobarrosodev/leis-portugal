@@ -1,4 +1,4 @@
-###### ARTIGO 202.º — (Procedência de revisão)
+###### Artigo 202.º — (Procedência de revisão)
 
 1 - Se o pedido de revisão for julgado procedente, revogar-se-á ou alterar-se-á a decisão proferida no processo revisto.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 96.º — (Férias e licenças)
+###### Artigo 96.º — (Férias e licenças)
 
 1 - Os magistrados do Ministério Público gozam as suas férias durante o período de férias judiciais.
 

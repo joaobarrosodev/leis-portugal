@@ -1,4 +1,4 @@
-###### ARTIGO 153.º — (Escala de penas)
+###### Artigo 153.º — (Escala de penas)
 
 1 - Os magistrados do Ministério Público estão sujeitos às seguintes penas:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 71.º — (Estatuto)
+###### Artigo 71.º — (Estatuto)
 
 1 - Os magistrados do Ministério Público são responsáveis e hierarquicamente subordinados.
 

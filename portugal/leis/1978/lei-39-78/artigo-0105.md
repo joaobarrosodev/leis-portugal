@@ -1,4 +1,4 @@
-###### ARTIGO 105.º — (Requisitos para ingresso na magistratura do Ministério Público)
+###### Artigo 105.º — (Requisitos para ingresso na magistratura do Ministério Público)
 
 1 - São requisitos para ingresso na magistratura do Ministério Público:
 

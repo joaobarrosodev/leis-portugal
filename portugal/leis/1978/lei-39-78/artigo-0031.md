@@ -1,4 +1,4 @@
-###### ARTIGO 31.º — (Composição)
+###### Artigo 31.º — (Composição)
 
 1 - Junto do Conselho Superior do Ministério Público funciona a Inspecção do Ministério Público.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Intervenção acessória)
+###### Artigo 6.º — (Intervenção acessória)
 
 1 - Quando o Ministério Público intervier acessoriamente, zelará os interesses que lhe são confiados, promovendo o que tiver por conveniente.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 39.º — (Valor dos pareceres)
+###### Artigo 39.º — (Valor dos pareceres)
 
 1 - O procurador-geral da República pode determinar, no uso da competência que lhe é atribuída pelo n.º 2 do artigo 10.º, que a doutrina dos pareceres do Conselho Consultivo seja seguida e sustentada por todos os magistrados e agentes do Ministério Público.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 63.º — (Delegados do procurador da República)
+###### Artigo 63.º — (Delegados do procurador da República)
 
 1 - Os delegados do procurador da República exercem funções em comarcas ou grupos de comarcas, segundo o quadro constante das leis de organização judiciária.
 

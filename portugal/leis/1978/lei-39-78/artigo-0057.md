@@ -1,4 +1,4 @@
-###### ARTIGO 57.º — (Provimentos)
+###### Artigo 57.º — (Provimentos)
 
 1 - Com ressalva do lugar de chefe de repartição, que será provido entre chefes de secção com mais de três anos de bom e efectivo serviço, e dos que pela sua natureza pressupõem habilitação especial, e sem prejuízo das habilitações mínimas fixadas na lei geral, o pessoal dirigente e técnico de categoria igual ou superior à letra H é nomeado de entre licenciados em Direito.
 

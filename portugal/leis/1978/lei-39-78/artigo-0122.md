@@ -1,4 +1,4 @@
-###### ARTIGO 122.º — (Colocação em tribunais de competência especializada ou em comarcas e lugares de ingresso)
+###### Artigo 122.º — (Colocação em tribunais de competência especializada ou em comarcas e lugares de ingresso)
 
 1 - No provimento de lugares em tribunais de competência especializada atender-se-á, de preferência, à formação especializada dos concorrentes.
 

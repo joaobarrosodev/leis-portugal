@@ -1,4 +1,4 @@
-###### ARTIGO 61.º — (Procuradores da República)
+###### Artigo 61.º — (Procuradores da República)
 
 1 - Na sede de cada círculo judicial e com competência na respectiva área exerce funções um procurador da República.
 

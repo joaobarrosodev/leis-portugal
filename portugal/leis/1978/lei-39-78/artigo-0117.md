@@ -1,4 +1,4 @@
-###### ARTIGO 117.º — (Nomeação e exoneração do procurador-geral da República)
+###### Artigo 117.º — (Nomeação e exoneração do procurador-geral da República)
 
 1 - O procurador-geral da República é nomeado e exonerado nos termos da Constituição.
 

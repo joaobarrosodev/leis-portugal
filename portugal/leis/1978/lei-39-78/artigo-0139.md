@@ -1,4 +1,4 @@
-###### ARTIGO 139.º — (Contagem da antiguidade)
+###### Artigo 139.º — (Contagem da antiguidade)
 
 1 - Quando vários magistrados forem nomeados ou promovidos por deliberação publicada na mesma data, observar-se-á o seguinte:
 

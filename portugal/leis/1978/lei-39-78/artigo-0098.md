@@ -1,4 +1,4 @@
-###### ARTIGO 98.º — (Direitos especiais)
+###### Artigo 98.º — (Direitos especiais)
 
 1 - Os magistrados do Ministério Público têm especialmente direito:
 

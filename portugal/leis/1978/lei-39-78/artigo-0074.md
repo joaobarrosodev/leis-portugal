@@ -1,4 +1,4 @@
-###### ARTIGO 74.º — (Limite aos poderes directivos)
+###### Artigo 74.º — (Limite aos poderes directivos)
 
 1 - Os magistrados do Ministério Público devem recusar o cumprimento de directivas, ordens e instruções ilegais e podem recusá-lo com fundamento em grave violação da sua consciência jurídica.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 223.º — (Agentes do Ministério Público dos tribunais do trabalho em comissão de serviço)
+###### Artigo 223.º — (Agentes do Ministério Público dos tribunais do trabalho em comissão de serviço)
 
 1 - Com a entrada em vigor desta lei são dadas por findas as comissões de serviço em que se encontrem os agentes do Ministério Público nos tribunais do trabalho.
 

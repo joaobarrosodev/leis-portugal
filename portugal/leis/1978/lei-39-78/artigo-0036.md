@@ -1,4 +1,4 @@
-###### ARTIGO 36.º — (Prazo de elaboração dos pareceres)
+###### Artigo 36.º — (Prazo de elaboração dos pareceres)
 
 1 - Os pareceres são elaborados dentro de trinta dias, salvo se, pela sua extensão ou complexidade, for indispensável maior prazo, devendo, nesta hipótese, comunicar-se previamente à entidade consulente a provável demora.
 

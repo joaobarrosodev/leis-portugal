@@ -1,4 +1,4 @@
-###### ARTIGO 158.º — (Penas de aposentação compulsiva e de demissão)
+###### Artigo 158.º — (Penas de aposentação compulsiva e de demissão)
 
 1 - A pena de aposentação compulsiva consiste na imposição da aposentação com direito à pensão fixada por lei.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 47.º — (Serviços Administrativos)
+###### Artigo 47.º — (Serviços Administrativos)
 
 Os Serviços Administrativos constituem uma repartição e compreendem as seguintes secções:
 

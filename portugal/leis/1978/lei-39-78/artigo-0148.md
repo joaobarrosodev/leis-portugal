@@ -1,4 +1,4 @@
-###### ARTIGO 148.º — (Prescrição)
+###### Artigo 148.º — (Prescrição)
 
 1 - O procedimento disciplinar prescreve passados cinco anos, contados da data em que a infracção se tiver consumado.
 

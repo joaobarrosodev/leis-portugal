@@ -1,4 +1,4 @@
-###### ARTIGO 230.º — (Entrada em vigor)
+###### Artigo 230.º — (Entrada em vigor)
 
 Esta lei entra em vigor:
 

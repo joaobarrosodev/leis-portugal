@@ -1,4 +1,4 @@
-###### ARTIGO 190.º — (Notificação do arguido)
+###### Artigo 190.º — (Notificação do arguido)
 
 1 - Será entregue ao arguido, ou remetida pelo correio, sob registo e com aviso de recepção, cópia da acusação, fixando-se um prazo entre dez e vinte dias para apresentação da defesa.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 137.º — (Tempo de serviço que se conta para a antiguidade)
+###### Artigo 137.º — (Tempo de serviço que se conta para a antiguidade)
 
 Para efeito de antiguidade, não é descontado:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 224.º — (Magistrados oriundos do ultramar)
+###### Artigo 224.º — (Magistrados oriundos do ultramar)
 
 1 - A antiguidade relativa dos magistrados oriundos do extinto quadro do ultramar e a dos demais magistrados do Ministério Público contam-se desde a data do ingresso na magistratura, ficando os primeiros à esquerda dos magistrados não provenientes daquele quadro que tenham igual ou superior antiguidade e não hajam sofrido preterição de promoção.
 

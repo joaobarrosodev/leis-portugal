@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Data das eleições)
+###### Artigo 17.º — (Data das eleições)
 
 1 - As eleições têm lugar dentro dos trinta dias anteriores à cessação dos cargos ou nos primeiros sessenta posteriores à ocorrência de vacatura.
 

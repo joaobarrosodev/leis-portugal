@@ -1,4 +1,4 @@
-###### ARTIGO 126.º — (Prazo das comissões de serviço)
+###### Artigo 126.º — (Prazo das comissões de serviço)
 
 1 - Na falta de disposição especial, as comissões de serviço têm a duração de três anos e são renováveis.
 

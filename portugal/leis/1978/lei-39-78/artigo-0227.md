@@ -1,4 +1,4 @@
-###### ARTIGO 227.º — (Vencimentos e subsídios)
+###### Artigo 227.º — (Vencimentos e subsídios)
 
 1 - A partir de 1 de Janeiro de 1978 estabelecem-se os seguintes vencimentos e subsídios para os magistrados do Ministério Público:
 

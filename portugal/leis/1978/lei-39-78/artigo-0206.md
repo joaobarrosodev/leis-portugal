@@ -1,3 +1,3 @@
-###### ARTIGO 206.º — (Conversão em processo disciplinar)
+###### Artigo 206.º — (Conversão em processo disciplinar)
 
 Se se apurar a existência de infracção, o processo de inquérito ou de sindicância constitui a parte instrutória do processo disciplinar.

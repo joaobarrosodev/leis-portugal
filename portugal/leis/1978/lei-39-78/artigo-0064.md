@@ -1,4 +1,4 @@
-###### ARTIGO 64.º — (Substituição dos delegados do procurador da República)
+###### Artigo 64.º — (Substituição dos delegados do procurador da República)
 
 1 - Sem prejuízo do disposto no artigo anterior, os delegados do procurador da República são substituídos, nas suas faltas e impedimentos, pelo notário do município sede do tribunal.
 

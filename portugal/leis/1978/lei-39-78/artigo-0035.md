@@ -1,4 +1,4 @@
-###### ARTIGO 35.º — (Funcionamento)
+###### Artigo 35.º — (Funcionamento)
 
 1 - A distribuição de pareceres faz-se por sorteio, segundo a ordem de antiguidade dos procuradores-gerais-adjuntos a ela admitidos.
 

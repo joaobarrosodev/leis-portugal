@@ -1,4 +1,4 @@
-###### ARTIGO 121.º — (Transferências)
+###### Artigo 121.º — (Transferências)
 
 1 - Os magistrados do Ministério Público são transferidos a pedido, por conveniência de serviço ou em resultado de decisão disciplinar.
 

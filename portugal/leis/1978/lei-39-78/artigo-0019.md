@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Comissão de eleições)
+###### Artigo 19.º — (Comissão de eleições)
 
 1 - A fiscalização da regularidade dos actos eleitorais e o apuramento final da votação competem a uma comissão de eleições.
 

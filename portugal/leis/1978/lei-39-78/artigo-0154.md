@@ -1,4 +1,4 @@
-###### ARTIGO 154.º — (Penas de advertência e censura)
+###### Artigo 154.º — (Penas de advertência e censura)
 
 1 - As penas de advertência consistem em mero reparo pela irregularidade praticada.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 43.º — (Estrutura)
+###### Artigo 43.º — (Estrutura)
 
 1 - A secretaria da Procuradoria-Geral da República é um departamento de planeamento, coordenação e apoio técnico-administrativo.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 46.º — (Competência do secretário)
+###### Artigo 46.º — (Competência do secretário)
 
 1 - Compete ao secretário da Procuradoria-Geral da República superintender em todos os serviços da secretaria, com observância do regulamento interno a que se refere a alínea b) do artigo 24.º
 

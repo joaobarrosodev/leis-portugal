@@ -1,4 +1,4 @@
-###### ARTIGO 168.º — (Efeitos especiais das penas)
+###### Artigo 168.º — (Efeitos especiais das penas)
 
 1 - A pena referida na alínea g) do n.º 1 do artigo 153.º implica incapacidade de acesso a cargos nos tribunais superiores e Procuradoria-Geral da República.
 

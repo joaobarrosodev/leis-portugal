@@ -1,4 +1,4 @@
-###### ARTIGO 120.º — (Preparação dos movimentos)
+###### Artigo 120.º — (Preparação dos movimentos)
 
 1 - Os magistrados que por nomeação, transferência, promoção, termo de comissão ou regresso à efectividade pretendam ser providos em qualquer cargo enviarão os seus requerimentos à Procuradoria-Geral da República.
 

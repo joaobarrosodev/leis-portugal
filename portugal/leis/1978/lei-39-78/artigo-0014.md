@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Composição)
+###### Artigo 14.º — (Composição)
 
 1 - A Procuradoria-Geral da República exerce a sua competência disciplinar e de gestão dos quadros do Ministério Público por intermédio do Conselho Superior do Ministério Público.
 

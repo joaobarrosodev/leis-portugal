@@ -1,3 +1,3 @@
-###### ARTIGO 79.º — (Dever de sigilo)
+###### Artigo 79.º — (Dever de sigilo)
 
 Os magistrados do Ministério Público não podem fazer declarações relativas a processos nem emitir opiniões que versem assuntos de natureza confidencial ou reservada.

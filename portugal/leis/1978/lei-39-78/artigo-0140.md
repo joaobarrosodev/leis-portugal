@@ -1,4 +1,4 @@
-###### ARTIGO 140.º — (Lista de antiguidade)
+###### Artigo 140.º — (Lista de antiguidade)
 
 1 - A lista de antiguidade dos magistrados do Ministério Público é publicada anualmente no Boletim Oficial do Ministério da Justiça.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 217.º — (Vagas em lugares das categorias superiores)
+###### Artigo 217.º — (Vagas em lugares das categorias superiores)
 
 1 - As vagas que não tenha sido possível prover nos termos do artigo 211.º, podem ser preenchidas, até 31 de Dezembro de 1980, por magistrados judiciais, magistrados do Ministério Público, conservadores, notários e advogados, segundo a indicada ordem de precedência.
 

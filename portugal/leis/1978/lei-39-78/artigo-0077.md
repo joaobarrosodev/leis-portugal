@@ -1,4 +1,4 @@
-###### ARTIGO 77.º — (Actividades políticas)
+###### Artigo 77.º — (Actividades políticas)
 
 1 - É vedado aos magistrados do Ministério Público em efectividade o exercício de actividades político-partidárias de carácter público.
 

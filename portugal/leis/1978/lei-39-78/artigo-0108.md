@@ -1,4 +1,4 @@
-###### ARTIGO 108.º — (Condição geral de acesso)
+###### Artigo 108.º — (Condição geral de acesso)
 
 1 - É condição geral de acesso às categorias superiores da magistratura do Ministério Público a classificação de serviço não inferior a Bom.
 

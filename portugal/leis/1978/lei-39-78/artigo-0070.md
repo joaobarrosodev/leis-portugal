@@ -1,4 +1,4 @@
-###### ARTIGO 70.º — (Paralelismo em relação à magistratura judicial)
+###### Artigo 70.º — (Paralelismo em relação à magistratura judicial)
 
 1 - A magistratura do Ministério Público é paralela à magistratura judicial e dela independente.
 

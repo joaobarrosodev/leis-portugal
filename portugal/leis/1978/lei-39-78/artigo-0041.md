@@ -1,4 +1,4 @@
-###### ARTIGO 41.º — (Auditores Jurídicos)
+###### Artigo 41.º — (Auditores Jurídicos)
 
 1 - Junto de cada Ministério ou departamento equivalente pode haver um procurador-geral-adjunto com a categoria de auditor jurídico.
 

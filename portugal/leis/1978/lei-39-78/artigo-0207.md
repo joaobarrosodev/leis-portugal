@@ -1,4 +1,4 @@
-###### ARTIGO 207.º — (Secretarias e funcionários)
+###### Artigo 207.º — (Secretarias e funcionários)
 
 1 - Enquanto não forem criados serviços privativos do Ministério Público, os magistrados do Ministério Público são coadjuvados, nos tribunais, pelos funcionários das respectivas repartições e secretarias.
 

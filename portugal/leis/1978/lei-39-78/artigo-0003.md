@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Competência)
+###### Artigo 3.º — (Competência)
 
 1 - Compete especialmente ao Ministério Público:
 

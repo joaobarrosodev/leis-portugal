@@ -1,4 +1,4 @@
-###### ARTIGO 208.º — (Recrutamento e formação de delegados do procurador da República)
+###### Artigo 208.º — (Recrutamento e formação de delegados do procurador da República)
 
 1 - Até à entrada em funcionamento do Centro de Estudos Judiciários, o recrutamento e formação de delegados do procurador da República são regulados pelo [Decreto-Lei n.º 102/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1977-350351), de 21 de Março, e normas complementares, com a ressalva constante do número seguinte.
 

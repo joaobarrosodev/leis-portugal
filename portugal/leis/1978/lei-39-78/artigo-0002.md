@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Estatuto)
+###### Artigo 2.º — (Estatuto)
 
 1 - O Ministério Público goza de autonomia em relação aos demais órgãos do poder central, regional e local, nos termos da presente lei.
 

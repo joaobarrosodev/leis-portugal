@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — (Funcionamento)
+###### Artigo 25.º — (Funcionamento)
 
 1 - O Conselho Superior do Ministério Público funciona em plenário e por intermédio de uma secção disciplinar.
 

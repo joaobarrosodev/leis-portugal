@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Intervenção principal e acessória)
+###### Artigo 5.º — (Intervenção principal e acessória)
 
 1 - O Ministério Público tem intervenção principal nos processos:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 114.º — (Procuradores-gerais-adjuntos que compõem o Conselho Consultivo)
+###### Artigo 114.º — (Procuradores-gerais-adjuntos que compõem o Conselho Consultivo)
 
 1 - Os procuradores-gerais-adjuntos que compõem o Conselho Consultivo da Procuradoria-Geral da República são recrutados de entre magistrados judiciais ou do Ministério Público ou de entre outros juristas, não podendo estes exceder um terço do número total de membros.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 214.º — (Conselho Superior do Ministério Público)
+###### Artigo 214.º — (Conselho Superior do Ministério Público)
 
 1 - Em resultado da reformulação de categorias operada pela presente lei, observar-se-ão as seguintes alterações na estrutura do Conselho Superior do Ministério Público:
 

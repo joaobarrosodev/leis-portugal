@@ -1,4 +1,4 @@
-###### ARTIGO 53.º — (Gabinete de Relações Públicas e de Informação)
+###### Artigo 53.º — (Gabinete de Relações Públicas e de Informação)
 
 1 - Compete ao Gabinete de Relações Públicas e de Informação:
 

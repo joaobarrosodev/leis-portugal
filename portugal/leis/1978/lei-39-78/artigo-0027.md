@@ -1,4 +1,4 @@
-###### ARTIGO 27.º — (Distribuição de processos)
+###### Artigo 27.º — (Distribuição de processos)
 
 1 - Os processos são distribuídos por sorteio pelos membros do Conselho de categoria igual ou superior à dos interessados.
 

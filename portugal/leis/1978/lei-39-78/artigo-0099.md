@@ -1,3 +1,3 @@
-###### ARTIGO 99.º — (Disposições subsidiárias)
+###### Artigo 99.º — (Disposições subsidiárias)
 
 É aplicável, subsidiariamente, aos magistrados do Ministério Público, quanto a incompatibilidades, deveres e direitos, o regime vigente para a função pública.

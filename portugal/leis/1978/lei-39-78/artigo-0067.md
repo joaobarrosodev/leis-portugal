@@ -1,4 +1,4 @@
-###### ARTIGO 67.º — (Representação especial do Ministério Público)
+###### Artigo 67.º — (Representação especial do Ministério Público)
 
 1 - Em caso de conflito de interesses entre entidades ou pessoas que o Ministério Público deva representar, o procurador da República solicitará à Ordem dos Advogados a indicação de um advogado para representar uma das partes.
 

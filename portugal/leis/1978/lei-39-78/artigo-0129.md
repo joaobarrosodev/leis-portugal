@@ -1,4 +1,4 @@
-###### ARTIGO 129.º — (Entidade que confere a posse)
+###### Artigo 129.º — (Entidade que confere a posse)
 
 1 - Os magistrados do Ministério Público tomam posse:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 203.º — (Inquéritos e sindicâncias)
+###### Artigo 203.º — (Inquéritos e sindicâncias)
 
 1 - Os inquéritos têm por finalidade a averiguação de factos determinados.
 

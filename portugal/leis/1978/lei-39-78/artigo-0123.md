@@ -1,4 +1,4 @@
-###### ARTIGO 123.º — (Preferências)
+###### Artigo 123.º — (Preferências)
 
 1 - Sem prejuízo do disposto no artigo anterior, constituem factores atendíveis nas colocações a classificação de serviço, a antiguidade e a situação pessoal e familiar dos requerentes.
 

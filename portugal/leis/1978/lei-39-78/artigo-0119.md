@@ -1,4 +1,4 @@
-###### ARTIGO 119.º — (Movimentos)
+###### Artigo 119.º — (Movimentos)
 
 1 - A colocação de magistrados do Ministério Público deve fazer-se com o mínimo de prejuízo para o serviço e para a vida pessoal e familiar dos interessados.
 

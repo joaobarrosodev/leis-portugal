@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Representação do Ministério Público)
+###### Artigo 4.º — (Representação do Ministério Público)
 
 1 - O Ministério Público é representado junto dos tribunais judiciais:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 95.º — (Responsabilidade pelo mobiliário)
+###### Artigo 95.º — (Responsabilidade pelo mobiliário)
 
 1 - Logo que o magistrado vá habitar a casa, receberá, por inventário, de um representante da câmara municipal ou do delegado dos serviços sociais do Ministério da Justiça o mobiliário e demais equipamento existente, procedendo-se pela mesma forma quando a deixar; no acto registar-se-ão as anomalias verificadas.
 

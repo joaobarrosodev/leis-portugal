@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Estrutura)
+###### Artigo 7.º — (Estrutura)
 
 1 - A Procuradoria-Geral da República é o órgão superior do Ministério Público.
 

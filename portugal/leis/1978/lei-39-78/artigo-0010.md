@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Competência)
+###### Artigo 10.º — (Competência)
 
 1 - Compete ao procurador-geral da República presidir à Procuradoria-Geral da República e representar o Ministério Público no Supremo Tribunal de Justiça, na Comissão Constitucional, no Supremo Tribunal Administrativo e no Tribunal de Contas.
 

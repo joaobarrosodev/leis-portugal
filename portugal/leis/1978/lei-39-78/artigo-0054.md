@@ -1,4 +1,4 @@
-###### ARTIGO 54.º — (Deveres das entidades públicas e privadas)
+###### Artigo 54.º — (Deveres das entidades públicas e privadas)
 
 1 - As empresas jornalísticas, as empresas editoriais e entidades equiparadas enviarão gratuitamente ao Gabinete de Relações Públicas e de Informação um exemplar de todas as suas publicações periódicas, exceptuadas as de carácter exclusivamente técnico.
 

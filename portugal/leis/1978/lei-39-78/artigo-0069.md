@@ -1,4 +1,4 @@
-###### ARTIGO 69.º — (Âmbito da lei)
+###### Artigo 69.º — (Âmbito da lei)
 
 1 - Os magistrados do Ministério Público estão sujeitos às disposições desta lei, qualquer que seja a situação em que se encontrem.
 

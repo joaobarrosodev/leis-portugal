@@ -1,4 +1,4 @@
-###### ARTIGO 26.º — (Secção disciplinar)
+###### Artigo 26.º — (Secção disciplinar)
 
 1 - As matérias relativas ao exercício da acção disciplinar são da competência da secção prevista no n.º 1 do artigo anterior.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 138.º — (Tempo de serviço que se não conta para a antiguidade)
+###### Artigo 138.º — (Tempo de serviço que se não conta para a antiguidade)
 
 Não conta, para efeito de antiguidade:
 

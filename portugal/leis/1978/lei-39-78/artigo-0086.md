@@ -1,4 +1,4 @@
-###### ARTIGO 86.º — (Foro e processo especial)
+###### Artigo 86.º — (Foro e processo especial)
 
 1 - Os magistrados do Ministério Público têm direito a foro e processo especial nas causas criminais e nas acções de responsabilidade civil por causa do exercício das suas funções.
 

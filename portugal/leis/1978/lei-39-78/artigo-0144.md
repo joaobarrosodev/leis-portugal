@@ -1,4 +1,4 @@
-###### ARTIGO 144.º — (Disponibilidade)
+###### Artigo 144.º — (Disponibilidade)
 
 1 - Consideram-se na situação de disponibilidade os magistrados do Ministério Público que aguardem colocação em vaga da sua categoria:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 222.º — (Transferência e acesso dos magistrados dos tribunais do trabalho)
+###### Artigo 222.º — (Transferência e acesso dos magistrados dos tribunais do trabalho)
 
 2 - Quando não se encontrem habilitados com concurso ou estágio de ingresso na magistratura do Ministério Público, os agentes do Ministério Público nos tribunais do trabalho podem ser transferidos para tribunais de diferente natureza após a frequência, com aproveitamento, de curso de qualificação a organizar pelo Centro de Estudos Judiciários.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 51.º — (Serviços de Documentação e Apoio Técnico)
+###### Artigo 51.º — (Serviços de Documentação e Apoio Técnico)
 
 1 - Os Serviços de Documentação e Apoio Técnico constituem uma divisão e compete-lhes:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 103.º — (Periodicidade das classificações)
+###### Artigo 103.º — (Periodicidade das classificações)
 
 1 - Os procuradores da República e delegados do procurador da República são classificados pelo menos de três em três anos.
 

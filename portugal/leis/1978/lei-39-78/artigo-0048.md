@@ -1,4 +1,4 @@
-###### ARTIGO 48.º — (Secção de Expediente e Arquivo)
+###### Artigo 48.º — (Secção de Expediente e Arquivo)
 
 1 - Compete à Secção de Expediente e Arquivo:
 

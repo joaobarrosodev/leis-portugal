@@ -1,4 +1,4 @@
-###### ARTIGO 93.º — (Direito a casa mobilada)
+###### Artigo 93.º — (Direito a casa mobilada)
 
 1 - Os magistrados do Ministério Público têm direito a casa mobilada para sua habitação, na sede do tribunal ou serviço, fornecida pelo Estado, mediante o pagamento de renda que não deve exceder um oitavo dos vencimentos orçamentados.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 107.º — (Primeira nomeação e acesso)
+###### Artigo 107.º — (Primeira nomeação e acesso)
 
 1 - Sem prejuízo do disposto no artigo 114.º, a primeira nomeação para a magistratura do Ministério Público realiza-se na categoria de delegado do procurador da República para comarcas ou lugares de ingresso; as leis de organização judiciária estabelecerão o regime de fixação das comarcas e dos lugares de ingresso.
 

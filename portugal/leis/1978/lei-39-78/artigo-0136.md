@@ -1,4 +1,4 @@
-###### ARTIGO 136.º — (Antiguidade no quadro e na categoria)
+###### Artigo 136.º — (Antiguidade no quadro e na categoria)
 
 1 - A antiguidade dos magistrados do Ministério Público no quadro e na categoria conta-se desde a data da publicação do provimento no Diário da República.
 

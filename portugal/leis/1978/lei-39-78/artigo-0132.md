@@ -1,4 +1,4 @@
-###### ARTIGO 132.º — (Aposentação)
+###### Artigo 132.º — (Aposentação)
 
 1 - A aposentação dos magistrados do Ministério Público rege-se pelas disposições legais que regulam a aposentação na função pública.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 50.º — (Secção de Quadros do Ministério Público)
+###### Artigo 50.º — (Secção de Quadros do Ministério Público)
 
 Compete à Secção de Quadros do Ministério Público:
 

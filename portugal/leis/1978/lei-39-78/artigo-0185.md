@@ -1,4 +1,4 @@
-###### ARTIGO 185.º — (Carácter confidencial do processo disciplinar)
+###### Artigo 185.º — (Carácter confidencial do processo disciplinar)
 
 1 - O processo disciplinar é de natureza confidencial.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Competência)
+###### Artigo 24.º — (Competência)
 
 Compete ao Conselho Superior do Ministério Público:
 

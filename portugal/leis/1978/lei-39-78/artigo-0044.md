@@ -1,4 +1,4 @@
-###### ARTIGO 44.º — (Competência)
+###### Artigo 44.º — (Competência)
 
 Compete à secretaria da Procuradoria-Geral da República:
 

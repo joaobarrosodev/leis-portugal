@@ -1,4 +1,4 @@
-###### ARTIGO 33.º — (Composição)
+###### Artigo 33.º — (Composição)
 
 1 - A Procuradoria-Geral da República exerce funções consultivas por intermédio do seu Conselho Consultivo.
 

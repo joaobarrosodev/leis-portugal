@@ -1,4 +1,4 @@
-###### ARTIGO 34.º — (Competência)
+###### Artigo 34.º — (Competência)
 
 Compete ao Conselho Consultivo da Procuradoria-Geral da República:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Competência)
+###### Artigo 8.º — (Competência)
 
 Compete à Procuradoria-Geral da República:
 

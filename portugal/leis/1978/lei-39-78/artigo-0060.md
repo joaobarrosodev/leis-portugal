@@ -1,4 +1,4 @@
-###### ARTIGO 60.º — (Procuradores-gerais-adjuntos)
+###### Artigo 60.º — (Procuradores-gerais-adjuntos)
 
 1 - Na sede de cada distrito judicial há um procurador-geral-adjunto.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 178.º — (Acumulação de infracções)
+###### Artigo 178.º — (Acumulação de infracções)
 
 1 - Verifica-se a acumulação de infracções quando o magistrado comete uma infracção antes de se tornar irrecorrível a condenação por infracção anterior.
 

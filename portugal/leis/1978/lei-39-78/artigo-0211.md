@@ -1,4 +1,4 @@
-###### ARTIGO 211.º — (Primeiro provimento em lugares das categorias superiores)
+###### Artigo 211.º — (Primeiro provimento em lugares das categorias superiores)
 
 1 - Sem prejuízo dos requisitos previstos nos artigos 105.º a 115.º, o primeiro provimento em lugares das categorias superiores da magistratura do Ministério Público faz-se de entre magistrados judiciais e magistrados do Ministério Público nos termos seguintes:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 196.º — (Nulidade e irregularidades)
+###### Artigo 196.º — (Nulidade e irregularidades)
 
 1 - Constitui nulidade insuprível a falta de audiência do arguido.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 55.º — (Livros)
+###### Artigo 55.º — (Livros)
 
 É obrigatória a existência dos seguintes livros:
 

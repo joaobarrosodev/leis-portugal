@@ -1,4 +1,4 @@
-###### ARTIGO 62.º — (Substituição nas funções)
+###### Artigo 62.º — (Substituição nas funções)
 
 1 - Os procuradores da República podem actuar pessoalmente ou fazer-se substituir por magistrados com a categoria de delegados do procurador da República.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 193.º — (Defesa do arguido)
+###### Artigo 193.º — (Defesa do arguido)
 
 1 - Com a defesa, o arguido pode indicar testemunhas, juntar ou requerer quaisquer diligências.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 221.º — (Agentes do Ministério Público nos tribunais do trabalho)
+###### Artigo 221.º — (Agentes do Ministério Público nos tribunais do trabalho)
 
 1 - Os agentes do Ministério Público nos tribunais do trabalho são integrados na magistratura do Ministério Público com a categoria de delegado do procurador da República e consideram-se colocados nos tribunais em que exercem funções.
 

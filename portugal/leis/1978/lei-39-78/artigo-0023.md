@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — (Exercício dos cargos)
+###### Artigo 23.º — (Exercício dos cargos)
 
 1 - O cargo dos membros eleitos é exercido por três anos e não é imediatamente renovável.
 

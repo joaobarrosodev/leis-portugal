@@ -1,4 +1,4 @@
-###### ARTIGO 200.º — (Processo)
+###### Artigo 200.º — (Processo)
 
 1 - A revisão é requerida ao Conselho Superior do Ministério Público pelo interessado.
 

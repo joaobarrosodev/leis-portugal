@@ -1,4 +1,4 @@
-###### ARTIGO 97.º — (Turnos de férias)
+###### Artigo 97.º — (Turnos de férias)
 
 1 - Para os assuntos urgentes, os procuradores da República organizarão, nas férias judiciais, um serviço de turnos em que participam os delegados do círculo ou comarca respectivos.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 82.º — (Faltas)
+###### Artigo 82.º — (Faltas)
 
 1 - Quando ocorra motivo imperioso, os magistrados do Ministério Público podem ausentar-se, mediante autorização do superior hierárquico imediato, por número de dias que não exceda três em cada mês e dez em cada ano.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 37.º — (Reuniões)
+###### Artigo 37.º — (Reuniões)
 
 1 - O Conselho Consultivo reúne ordinariamente uma vez por quinzena e extraordinariamente quando for convocado pelo procurador-geral da República.
 

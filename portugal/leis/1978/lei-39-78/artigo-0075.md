@@ -1,4 +1,4 @@
-###### ARTIGO 75.º — (Poderes do Ministro da Justiça)
+###### Artigo 75.º — (Poderes do Ministro da Justiça)
 
 1 - O Ministro da Justiça tem poderes directivos e de vigilância sobre os órgãos e agentes do Ministério Público, nos termos do número seguinte.
 

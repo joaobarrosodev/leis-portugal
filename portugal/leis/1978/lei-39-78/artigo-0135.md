@@ -1,4 +1,4 @@
-###### ARTIGO 135.º — (Suspensão de funções)
+###### Artigo 135.º — (Suspensão de funções)
 
 Os magistrados do Ministério Público suspendem as respectivas funções:
 

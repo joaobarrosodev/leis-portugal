@@ -1,4 +1,4 @@
-###### ARTIGO 164.º — (Pena de suspensão)
+###### Artigo 164.º — (Pena de suspensão)
 
 A pena de suspensão implica:
 
