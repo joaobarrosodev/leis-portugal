@@ -1,4 +1,4 @@
-###### ARTIGO 6.º
+###### Artigo 6.º
 
 A presente lei entra em vigor 5 dias após a sua publicação.
 
