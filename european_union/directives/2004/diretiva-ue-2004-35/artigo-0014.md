@@ -1,0 +1,5 @@
+###### Artigo 14.º — Garantia financeira
+
+1. Os Estados-Membros devem tomar medidas destinadas a incentivar o desenvolvimento, pelos operadores económicos e financeiros devidos, de instrumentos e mercados de garantias financeiras, incluindo mecanismos financeiros em caso de insolvência, a fim de permitir que os operadores utilizem garantias financeiras para cobrir as responsabilidades que para eles decorrem da presente directiva.
+
+2. Antes de 30 de Abril de 2010, a Comissão apresentará um relatório sobre a eficácia da presente directiva em termos de reparação efectiva dos danos ambientais, assim como sobre a disponibilidade a custos razoáveis e sobre as condições dos seguros e outros tipos de garantia financeira para as actividades abrangidas pelo Anexo III.O relatório abordará também, em relação à garantia financeira, os seguintes aspectos: uma abordagem gradual, um limite máximo para a garantia e a exclusão das actividades de baixo risco. Em função desse relatório, e de uma avaliação de impacto alargada, incluindo uma análise custos/benefícios, a Comissão apresentará, se adequado propostas sobre um sistema harmonizado de garantias financeiras obrigatórias.
