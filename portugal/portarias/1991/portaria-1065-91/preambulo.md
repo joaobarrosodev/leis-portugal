@@ -6,7 +6,9 @@ Assim, com fundamento no disposto no artigo 37.º do [Decreto-Lei n.º 274-A/88]
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º É proibido o exercício da caça na área do concelho de Ferreira do Zêzere e da freguesia de São Pedro de Tomar, concelho de Tomar.
+1.º É proibido o exercício da caça na área da freguesia de São Pedro de Tomar, concelho de Tomar, e nas áreas atingidas por incêndios no corrente ano do concelho de Ferreira do Zêzere.
+
+> Alterado pelo/a [Portaria n.º 36/92](https://diariodarepublica.pt/dr/detalhe/portaria/36-1992-144248), publicado em 1992-01-20.
 
 2.º É proibida a caça à lebre em todos os concelhos do distrito de Lisboa e nos concelhos de Alcobaça, Bombarral, Caldas da Rainha, Nazaré, Óbidos e Peniche, do distrito de Leiria.
 
