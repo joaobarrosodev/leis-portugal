@@ -28,4 +28,6 @@ m) O director do Museu Nacional de Arqueologia;
 
 n) O director do Museu de Marinha.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 85/94 - Diário da República n.º 75/1994, Série I-A de 1994-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1994-258991), em vigor a partir de 1994-04-04

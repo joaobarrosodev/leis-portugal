@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 1.º — Património cultural subaquático](artigo-0001.md)
 
 [Artigo 2.º — Propriedade do Estado](artigo-0002.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo II — Achados fortuitos
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 10.º — Achado fortuito](artigo-0010.md)
 
 [Artigo 11.º — Auto de achado fortuito](artigo-0011.md)
@@ -34,7 +38,11 @@
 
 ### Capítulo III — Trabalhos arqueológicos subaquáticos
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 14.º — Objectivos](artigo-0014.md)
 
@@ -52,6 +60,8 @@
 
 #### Secção II — Candidaturas
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 21.º — Início do procedimento](artigo-0021.md)
 
 [Artigo 22.º — Requerimento](artigo-0022.md)
@@ -59,6 +69,8 @@
 [Artigo 23.º — Anúncio público](artigo-0023.md)
 
 #### Secção III — Instrução do procedimento
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 > Retificado pelo/a [Declaração de Rectificação n.º 177/93 - Diário da República n.º 230/1993, 2º Suplemento, Série I-A de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/177-1993-316882), produz efeitos a partir de 1993-09-20
 
@@ -82,11 +94,15 @@
 
 #### Secção IV — Acto público de concurso
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 33.º — Acto público de concurso](artigo-0033.md)
 
 [Artigo 34.º — Deliberações, reclamações e recursos](artigo-0034.md)
 
 #### Secção V — Apreciação das propostas
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 35.º — Critérios de apreciação](artigo-0035.md)
 
@@ -96,6 +112,8 @@
 
 #### Secção VI — Contrato
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 38.º — Minuta](artigo-0038.md)
 
 [Artigo 39.º — Elementos do contrato](artigo-0039.md)
@@ -103,6 +121,8 @@
 [Artigo 40.º — Formalidades do contrato](artigo-0040.md)
 
 #### Secção VII — Execução dos trabalhos arqueológicos subaquáticos
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 41.º — Início dos trabalhos](artigo-0041.md)
 
@@ -118,9 +138,13 @@
 
 #### Secção VIII — Tratamento, conservação e armazenagem
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 47.º — Princípios sobre tratamento, conservação e armazenagem](artigo-0047.md)
 
 #### Secção IX — Fiscalização dos trabalhos arqueológicos subaquáticos
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 48.º — Princípios gerais](artigo-0048.md)
 
@@ -130,6 +154,8 @@
 
 #### Secção X — Suspensão, rescisão e renovação das concessões
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 51.º — Suspensão](artigo-0051.md)
 
 [Artigo 52.º — Rescisão](artigo-0052.md)
@@ -137,6 +163,8 @@
 [Artigo 53.º — Renovação](artigo-0053.md)
 
 #### Secção XI — Taxas e caução
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 54.º — Taxas](artigo-0054.md)
 
@@ -146,7 +174,11 @@
 
 ### Capítulo IV — Remunerações
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 #### Secção I — Remuneração e avaliação
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 57.º — Direitos do achador e do concessionário](artigo-0057.md)
 
@@ -158,6 +190,8 @@
 
 #### Secção II — Propriedade do achador ou do concessionário
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 61.º — Propriedade do achador ou do concessionário](artigo-0061.md)
 
 [Artigo 62.º — Requerimento sobre a propriedade](artigo-0062.md)
@@ -168,6 +202,8 @@
 
 #### Secção III — Comissão arbitral
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 65.º — Discordância sobre a avaliação](artigo-0065.md)
 
 [Artigo 66.º — Comissão arbitral](artigo-0066.md)
@@ -177,6 +213,8 @@
 [Artigo 68.º — Prazo dos pagamentos](artigo-0068.md)
 
 ### Capítulo V — Comissão do Património Cultural Subaquático
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 69.º — Composição da Comissão](artigo-0069.md)
 
@@ -194,6 +232,8 @@
 
 ### Capítulo VI — Responsabilidade contra-ordenacional
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
+
 [Artigo 76.º — Competência](artigo-0076.md)
 
 [Artigo 77.º — Coimas](artigo-0077.md)
@@ -205,6 +245,8 @@
 [Artigo 80.º — Sanções acessórias](artigo-0080.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 164/97 - Diário da República n.º 146/1997, Série I-A de 1997-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1997-162668), em vigor a partir de 1997-07-02
 
 [Artigo 81.º — Regulamento dos Trabalhos Arqueológicos Subaquáticos](artigo-0081.md)
 
