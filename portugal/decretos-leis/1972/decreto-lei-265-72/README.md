@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-08-06 | Decreto-Lei n.º 249/90 |
 | 1994-09-24 | Decreto-Lei n.º 237/94 |
 | 1995-02-13 | Decreto-Lei n.º 26/95 |
+| 1998-08-09 | Decreto-Lei n.º 190/98 e mais 1 ato |
