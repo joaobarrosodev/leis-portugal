@@ -26,29 +26,15 @@ Diploma de estudos superiores especializados
 
 O modelo de diploma de estudos superiores especializados conferido pelo Instituto Politécnico de Santarém, através das suas Escolas Superiores Agrária, de Educação e de Gestão, é o constante do anexo III à presente portaria.
 
-4.º
+4.º - (Revogado.)
 
-Carta de curso do grau de bacharel - Escola Superior de Tecnologia de Tomar
+5.º - (Revogado.)
 
-O modelo de carta de curso do grau de bacharel conferido pelo Instituto Politécnico de Santarém, através da sua Escola Superior de Tecnologia de Tomar, é o constante do anexo IV à presente portaria.
+6.º - (Revogado.)
 
-5.º
+7.º - (Revogado.)
 
-Carta de curso do grau de licenciado - Escola Superior de Tecnologia de Tomar
-
-O modelo de carta de curso do grau de licenciado conferido pelo Instituto Politécnico de Santarém, através da sua Escola Superior de Tecnologia de Tomar, é o constante do anexo V à presente portaria.
-
-6.º
-
-Diploma de estudos superiores especializados - Escola Superior de Tecnologia de Tomar
-
-O modelo de diploma de estudos superiores especializados conferido pelo Instituto Politécnico de Santarém, através da sua Escola Superior de Tecnologia de Tomar, é o constante do anexo VI à presente portaria.
-
-7.º
-
-Texto bilingue
-
-As cartas de curso e diploma a que se referem os n.os 4.º a 6.º terão num lado o texto em latim e no outro lado o texto em português, devendo a forma gráfica de ambos os textos revestir-se de igual dignidade.
+> Alterado pelo/a [Portaria n.º 537/98](https://diariodarepublica.pt/dr/detalhe/portaria/537-1998-437457), publicado em 1998-08-17.
 
 Ministério da Educação.
 
