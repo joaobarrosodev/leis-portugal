@@ -363,3 +363,5 @@
 [Artigo 152.º](artigo-0152.md)
 
 [Artigo 153.º](artigo-0153.md)
+
+[Assinatura](assinatura.md)

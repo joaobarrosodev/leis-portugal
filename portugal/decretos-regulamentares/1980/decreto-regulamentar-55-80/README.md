@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-10-08 | Decreto Regulamentar n.º 55/80 |
+| 1983-01-17 | Decreto Regulamentar n.º 1/83 |
