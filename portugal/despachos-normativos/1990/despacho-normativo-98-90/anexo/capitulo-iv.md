@@ -44,21 +44,43 @@ Despesas com:
 
 Contratação de serviços de técnicos;
 
-Deslocações/técnico;
-
-Transporte dos meios de suporte.
-
-1.2.2 - Jornadas de qualidade sectoriais:
-
-Despesas com:
-
-Contratação de serviços de técnicos;
-
-Deslocações/técnico;
+Transporte e estadia/técnico;
 
 Transporte dos meios de suporte;
 
-Produção e edição de brochuras.
+Aluguer e transporte de equipamentos de apoio;
+
+Divulgação de resultados da acção;
+
+Produção e edição de documentação de apoio.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
+
+1.2.2 - Jornadas de qualidade sectoriais e regionais:
+
+Despesas com:
+
+Divulgação da acção;
+
+Apoio administrativo à acção, incluindo transporte e estadia de pessoal;
+
+Contratação de serviços de técnicos;
+
+Transporte e estadia/técnico;
+
+Transporte dos meios de suporte;
+
+Aluguer e transporte de equipamentos de apoio;
+
+Aluguer de salas e despesas conexas;
+
+Produção e edição de brochuras;
+
+Produção e edição de documentação de apoio;
+
+Divulgação de resultados da acção.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 1.2.3 - Missões de informação nas indústrias:
 
@@ -66,21 +88,27 @@ Despesas com:
 
 Contratação de serviços de técnicos;
 
-Deslocações/técnico;
+Transporte e estadia/técnico;
 
-Transporte dos meios de suporte.
+Transporte dos meios de suporte;
+
+Aluguer e transporte de equipamentos de apoio.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 1.2.4 - Divulgação da qualidade em feiras e exposições:
 
 Despesas com:
 
-Transporte e estada de pessoal;
+Divulgação da acção;
+
+Apoio administrativo à acção, incluindo transporte e estadia de pessoal;
 
 Transporte dos meios de suporte;
 
 Aluguer de espaços e montagem de stand.
 
-Só são comparticipados os custos não cobertos por receitas.
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 1.2.5 - Produção de brochuras sectoriais no âmbito da qualidade:
 
@@ -144,27 +172,43 @@ Despesas de acções relativas:
 
 Despesas com:
 
+Divulgação da acção;
+
+Apoio administrativo à acção, incluindo transporte e estadia de pessoal;
+
 Contratação de serviços de técnicos;
 
-Deslocações de técnicos;
+Transporte e estadia/técnicos;
 
-Transporte de meios de suporte;
+Transporte dos meios de suporte;
 
-Realização e edição de brochuras sectoriais;
+Aluguer e transporte de equipamentos de apoio.
 
-Aluguer de salas e despesas conexas.
+Aluguer de salas e despesas conexas;
+
+Produção e edição de brochuras;
+
+Produção e edição da documentação de apoio;
+
+Divulgação de resultados da acção.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 2.2.2 - Realização de exposições com debate:
 
 Despesas com:
 
-Transportes e estada de pessoal;
+Divulgação da acção;
 
-Transporte de materiais;
+Apoio administrativo à acção, incluindo transporte e estadia de pessoal;
 
-Aluguer de espaços e montagem de stands.
+Aluguer e transporte de equipamentos de apoio;
 
-Só são comparticipados os custos não cobertos por receitas.
+Aluguer de espaços e montagem de stand;
+
+Divulgação de resultados da acção.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 2.2.3 - Produção de brochuras sectoriais no âmbito do design:
 

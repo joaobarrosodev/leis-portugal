@@ -46,17 +46,23 @@ c) Deverá ser apresentado um plano global de acção que inclua o programa a re
 
 d) O limite máximo das comparticipações é de 800 contos por jornada.
 
-2.2 - Jornadas de qualidade sectoriais:
+2.2 - Jornadas de qualidade sectoriais e regionais:
 
-a) Estas acções, semelhantes às anteriores e com a participação de técnicos especialistas, destinam-se a empresas de um determinado sector focando questões de qualidade que especificamente lhes respeitem. A metodologia a utilizar consiste no alerta dos empresários para os riscos e custos da não qualidade e na informação dos meios de superação dessa situação, nomeadamente de métodos, técnicas, sistemas de controlo, formação, etc.;
+a) Estas acções, semelhantes às anteriores e com a participação de técnicos especialistas, destinam-se a empresas de um dado sector ou de determinada região, focando questões de qualidade que especificamente lhes respeitem. A metodologia a utilizar consiste, designadamente, no alerta dos empresários para os riscos e custos da não qualidade e na informação dos meios de superação dessa situação, nomeadamente de métodos, técnicas, sistemas de controlo, formação, etc.;
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 b) A entidade beneficiária poderá promover a realização de brochuras sectoriais para distribuir nas jornadas, ficando obrigada a disponibilizar até 20% das publicações ao IPQ, para apoio à realização de outras acções no âmbito da campanha;
 
-c) Será considerado critério preferencial o previsto na alínea anterior e a apresentação pela mesma entidade de candidatura às acções para a realização de vídeos sectoriais, se a acção for seleccionada;
+c) Será considerado critério preferencial o previsto na alínea anterior e a apresentação, pela mesma entidade, de candidatura à acção para a realização de vídeos sectoriais, se o projecto for seleccionado;
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 d) O promotor deverá indicar fundamentadamente no projecto quais os meios de suporte que pretende utilizar e, após a aprovação da candidatura, poderá solicitar ao IPQ o acesso aos meios de suporte gerais da campanha já disponíveis;
 
-e) O projecto deverá apresentar um plano global de acção que contemple um conjunto significativo de empresas de um determinado sector;
+e) O projecto deverá apresentar um plano global de acção que contemple um conjunto significativo de empresas de um dado sector ou região;
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 f) O limite máximo das comparticipações e de 1000 contos por jornada e de 1000 contos por edição de brochura.
 
@@ -92,7 +98,9 @@ c) O limite máximo de comparticipação por realização é de 500 contos.
 
 2.5 - Produção de brochuras sectoriais no âmbito da qualidade:
 
-a) Esta acção visa a efectuação de meios de suporte da campanha, pelo que até 20% das brochuras deverão ser disponibilizadas ao IPQ, para apoio à realização de outras acções no âmbito da campanha, nomeadamente as jornadas de qualidade sectoriais;
+a) Esta acção visa a efectuação de meios de suporte da campanha, pelo que até 20% das brochuras deverão ser disponibilizadas ao IPQ, para apoio à realização de outras acções no âmbito da campanha, nomeadamente as jornadas da qualidade sectoriais e regionais;
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 b) Deverá ser promovida uma adequada utilização e distribuição das brochuras pelas entidades potencialmente interessadas;
 

@@ -44,7 +44,9 @@ b) O promotor deverá indicar fundamentadamente no projecto quais os meios de su
 
 c) Será considerado critério preferencial a apresentação de candidatura para a realização de brochuras sectoriais;
 
-d) O projecto deverá apresentar um plano global de acção que contemple um conjunto representativo de empresas de um determinado sector;
+d) O projecto deverá apresentar um plano global de acção que contemple um conjunto representativo de empresas de um determinado sector ou região;
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 e) O limite máximo das comparticipações é de 1000 contos por sessão e de 1000 contos por edição de brochura.
 

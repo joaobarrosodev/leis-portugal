@@ -8,9 +8,11 @@ Poder-se-ão candidatar as associações empresariais, profissionais e sociais.
 
 Os projectos apresentados pelos promotores serão submetidos a apreciação, nos termos previstos no artigo 19.º do Regulamento anexo ao [Despacho Normativo n.º 31/89](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1989-614639), de 31 de Março.
 
-3 - Candidaturas submetidas a concurso anual:
+3 - Acção submetida a concurso anual:
 
-3.1 - Os projectos a seleccionar em 1990 deverão ser apresentados até 31 de Outubro do corrente ano.
+3.1 - Os projectos a seleccionar em 1990, no âmbito da acção 2.6.1 - Produção e divulgação de vídeos sobre a qualidade nos sectores - do capítulo II, deverão ser apresentados até 31 de Dezembro do corrente ano.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 3.2 - O processo de apreciação far-se-á nos termos previstos no n.º 2 do presente capítulo, sendo os projectos hierarquizados de acordo com o seu mérito, interesse, impacte da iniciativa e enquadramento nas exigências do respectivo plano director da campanha.
 
@@ -30,7 +32,9 @@ Para a execução dos objectivos dos projectos, o promotor poderá ter acesso ao
 
 7 - Comparticipação:
 
-A comparticipação máxima a atribuir de acordo com os montantes elegíveis por acção é de 100%, a graduar de acordo com o mérito, interesse e impacte da iniciativa e seu enquadramento no plano director de campanha.
+A comparticipação máxima a atribuir de acordo com os montantes elegíveis por acção é de 100%, a graduar de acordo com o mérito, interesse e impacte da iniciativa e seu enquadramento no plano director da campanha: nas aplicações relevantes de todas as acções só são comparticipados custos não cobertos por receitas.
+
+> Alterado pelo/a [Despacho Normativo n.º 141/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1990-564441), publicado em 1990-11-14.
 
 8 - Articulação das submedidas:
 
