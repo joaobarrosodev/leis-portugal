@@ -26,7 +26,9 @@ O Ministro da Saúde concede a... a medalha... de dador benévolo de sangue, nos
 
 O Ministro da Saúde, ...
 
-O modelo de certificado de atribuição de medalhas a dadores tem as dimensões de 240 mm/355 mm, com esquadria inferior a negro, e em relevo, no medalhão central, o cunho da medalha do dador.»
+O modelo de certificado de atribuição de medalhas a dadores tem as dimensões de 240 mm/355 mm, com esquadria interior a dourado, e em relevo, no medalhão central, o cunho da medalha do dador.»
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-E/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-e-1997-403285), publicado em 1997-06-30.
 
 Ministério da Saúde.
 
