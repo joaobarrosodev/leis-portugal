@@ -12,7 +12,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Educação e das Univ
 
 2.º O regime de precedências abrangerá igualmente o regime de transição de ano curricular, sem prejuízo de o número máximo de disciplinas a que se refere o n.º 1 do artigo único do [Decreto n.º 46646](https://diariodarepublica.pt/dr/detalhe/decreto/46646-1965-512431), de 16 de Novembro de 1965, não poder ser excedido, embora possa ser condicionado ao ano curricular a que as disciplinas devam pertencer ou assumir o valor zero.
 
-3.º O regime fixado nos termos deste número vigorará para as inscrições a realizar no ano lectivo de 1981-1982, do 2.º ao 6.º anos do curso de licenciatura em Medicina Dentária.
+3.º O regime fixado pela presente portaria vigorará para as inscrições a realizar no ano lectivo de 1981-1982 e subsequentes, do 2.º ao 6.º anos do curso de licenciatura em Medicina Dentária.
+
+> Alterado pelo/a [Portaria n.º 818/82](https://diariodarepublica.pt/dr/detalhe/portaria/818-1982-396690), publicado em 1982-08-28.
 
 4.º (transitório) Até à cessação do regime de instalação caberá à comissão instaladora a competência atribuída pelo n.º 1 aos conselhos científico e pedagógico.
 
