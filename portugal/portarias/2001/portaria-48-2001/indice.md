@@ -4,6 +4,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — REGULAMENTO DE APLICAÇÃO DA ACÇÃO N.º 7, «VALORIZAÇÃO DO AMBIENTE E DO PATRIMÓNIO RURAL»
+
 ### Capítulo I — Enquadramento
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
