@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Fixação de contingentes](artigo-0013.md)
 
-[Artigo 14.º — Concursos para a atribuição de licenças de táxi](artigo-0014.md)
+[Artigo 14.º — Preenchimento dos lugares no contingente](artigo-0014.md)
 
 ### Capítulo IV — Organização do mercado
 
@@ -87,6 +87,8 @@
 [Artigo 35.º — Modelos das licenças](artigo-0035.md)
 
 [Artigo 36.º — Afectação de receitas](artigo-0036.md)
+
+[Artigo 36.º-A — Dever de comunicação](artigo-0036-a.md)
 
 [Artigo 37.º — Caducidade das licenças](artigo-0037.md)
 
