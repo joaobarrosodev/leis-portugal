@@ -42,17 +42,29 @@ Bovinicultura de leite;
 
 Pecuária em regime extensivo.
 
-3 - Para efeitos do número anterior, entende-se por prioritários os projectos relativos a:
+3 - Para efeitos do número anterior, entendem-se por prioritários os projectos relativos a:
 
-a) Investimentos em infra-estruturas e equipamento de rega, desde que os respectivos montantes correspondam a, pelo menos, 50% do investimento global a considerar;
+> Alterado pelo/a [Despacho Normativo n.º 55/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1997-643718), publicado em 1997-09-05.
 
-b) Actividades vegetais:
+a) Investimentos a efectuar nas áreas geográficas de intervenção dos Programas de Desenvolvimento do Douro/Vale do Côa, Norte Alentejano e Margens do Guadiana, previstos na medida «Acções piloto de valorização do potencial endógeno» do Subprograma Acções Específicas de Reequílibrio, do Programa de Promoção do Potencial de Desenvolvimento Regional;
+
+> Aditado pelo/a [Despacho Normativo n.º 55/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1997-643718), publicado em 1997-09-05.
+
+b) Investimentos em infra-estruturas e equipamento de rega, desde que os respectivos montantes correspondam a, pelo menos, 50% do investimento global a considerar;
+
+> Alterado pelo/a [Despacho Normativo n.º 55/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1997-643718), publicado em 1997-09-05.
+
+c) Actividades vegetais:
+
+> Alterado pelo/a [Despacho Normativo n.º 55/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1997-643718), publicado em 1997-09-05.
 
 i) Investimentos directos nas referidas actividades, como plantações, construções e equipamentos específicos, sistemas de regas, desde que os respectivos montantes correspondam a, pelo menos, 50% do investimento global a considerar;
 
 ii) Outros tipos de investimento não directos ou específicos, mas que tenham uma relação específica com as actividades indicadas, desde que estas tenham um peso importante nas actividades de exploração (pelo menos 50% das receitas globais);
 
-c) Actividades animais:
+d) Actividades animais:
+
+> Alterado pelo/a [Despacho Normativo n.º 55/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/55-1997-643718), publicado em 1997-09-05.
 
 i) No sector da bovinicultura de leite, os investimentos que contribuam para a melhoria da qualidade do leite, como é o caso de salas individuais de ordenha, salas de leite, sistema de ordenha e refrigeração, ou visem aumentos de efectivos resultantes da atribuição de quotas suplementares e desde que os respectivos montantes correspondam a, pelo menos, 50% do investimento global a considerar;
 
