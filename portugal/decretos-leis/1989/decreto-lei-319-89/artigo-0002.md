@@ -17,3 +17,7 @@ d) Organizar estágios e visitas de estudo, no País ou no estrangeiro, para o p
 e) Promover conferências, colóquios e outras iniciativas similares, com a participação de especialistas portugueses ou estrangeiros;
 
 f) Organizar e administrar o Centro de Documentação Histórica dos Serviços Prisionais.
+
+4 - Ao Centro cabe igualmente conceber, programar e executar acções de formação destinadas aos reclusos, nomeadamente nas áreas de informática, técnicas administrativas e de educação física e animação desportiva.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 257/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1999-374615), publicado em 1999-07-07.
