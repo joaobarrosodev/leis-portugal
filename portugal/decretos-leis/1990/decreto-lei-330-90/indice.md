@@ -22,7 +22,7 @@
 
 [Artigo 4.º — Conceito de actividade publicitária](anexo/artigo-0004.md)
 
-[Artigo 5.º — Anunciante, agência de publicidade, suporte publicitário e destinatário](anexo/artigo-0005.md)
+[Artigo 5.º — Anunciante, profissional, agência de publicidade, suporte publicitário e destinatário](anexo/artigo-0005.md)
 
 ### Capítulo II — Regime geral da publicidade
 
@@ -60,7 +60,7 @@
 
 [Artigo 19.º — Tratamentos e medicamentos](anexo/artigo-0019.md)
 
-[Artigo 20.º — Publicidade em estabelecimentos de ensino](anexo/artigo-0020.md)
+[Artigo 20.º — Publicidade em estabelecimentos de ensino ou destinada a menores](anexo/artigo-0020.md)
 
 [Artigo 21.º — Jogos de fortuna ou azar](anexo/artigo-0021.md)
 
@@ -68,15 +68,21 @@
 
 [Artigo 22.º-A — Veículos automóveis](anexo/artigo-0022-a.md)
 
+[Artigo 22.º-B — Produtos e serviços milagrosos](anexo/artigo-0022-b.md)
+
 #### Secção IV — Formas especiais de publicidade
 
-[Artigo 23.º — Publicidade domiciliária](anexo/artigo-0023.md)
+[Artigo 23.º — Publicidade domiciliária e por correspondência](anexo/artigo-0023.md)
 
 [Artigo 24.º — Patrocínio](anexo/artigo-0024.md)
 
-### Capítulo III — Publicidade na televisão
+### Capítulo III — Publicidade na televisão e televenda
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)
 
 [Artigo 25.º — Inserção da publicidade na televisão](anexo/artigo-0025.md)
+
+[Artigo 25.º-A — Televenda](anexo/artigo-0025-a.md)
 
 [Artigo 26.º — Tempo reservado à publicidade](anexo/artigo-0026.md)
 

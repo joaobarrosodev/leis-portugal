@@ -6,8 +6,10 @@ a) Incitar directamente os menores, explorando a sua inexperiência ou credulida
 
 b) Incitar directamente os menores a persuadirem os seus pais ou terceiros a comprarem os produtos ou serviços em questão;
 
-c) Conter elementos susceptíveis de fazerem perigar a sua integridade física ou moral, designadamente pelo incitamento à violência;
+c) Conter elementos susceptíveis de fazerem perigar a sua integridade física ou moral, bem como a sua saúde ou segurança, nomeadamente através de cenas de pornografia ou do incitamento à violência;
 
 d) Explorar a confiança especial que os menores depositam nos seus pais, tutores ou professores.
 
 2 - Os menores só podem ser intervenientes principais nas mensagens publicitárias em que se verifique existir uma relação directa entre eles e o produto ou serviço veiculado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)

@@ -13,3 +13,7 @@ d) Encerramento temporário das instalações ou estabelecimentos onde se verifi
 2 - As sanções acessórias previstas nas alíneas b), c) e d) do número anterior só podem ser aplicadas em caso de dolo na prática das correspondentes infracções.
 
 3 - As sanções acessórias previstas nas alíneas c) e d) do n.º 1 têm a duração máxima de dois anos.
+
+4 - Em casos graves ou socialmente relevantes pode a entidade competente para decidir da aplicação da coima ou das sanções acessórias determinar a publicidade da punição por contra-ordenação, a expensas do infractor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)
