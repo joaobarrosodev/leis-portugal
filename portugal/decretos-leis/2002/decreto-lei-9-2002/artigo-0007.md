@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Contra-ordenações
 
-1 - A violação do disposto no n.º 1 do artigo 2.º constitui contra-ordenação punível com a seguintes coimas:
+1 - A violação do disposto nos n.os 1 e 3 do artigo 2.º constitui contra-ordenação punível com a seguintes coimas:
 
 a) De (euro) 498,80 a (euro) 3740,98, se o infractor for uma pessoa singular;
 
@@ -25,3 +25,5 @@ c) 10% para a entidade fiscalizadora;
 d) 10% para a entidade que instrui o processo.
 
 5 - Nas Regiões Autónomas dos Açores e da Madeira as competências cometidas à Comissão de Aplicação de Coimas em Matéria Económicas são exercidas pelos correspondentes organismos das administrações regionais com idênticas funções e competências, constituindo receitas das Regiões Autónomas o produto das coimas aí cobradas.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 3-A/2002 - Diário da República n.º 26/2002, Suplemento n.º 3, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-a-2002-145053), em vigor a partir de 2002-02-01

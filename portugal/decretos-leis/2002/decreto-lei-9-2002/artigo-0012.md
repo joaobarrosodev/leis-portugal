@@ -36,7 +36,7 @@ c) A violação do disposto no n.º 5 do artigo 5.º
 
 4 - A contra-ordenação prevista na alínea c) do n.º 1 é punível com coima de (euro) 249,40 a (euro) 2493,99, no caso de se tratar de pessoa singular, e de (euro) 1246,99 a (euro) 14963,94, no caso de se tratar de pessoa colectiva.
 
-5 - Nos casos previstos nas alíneas a) e e) do n.º 1 a tentativa é punível.
+5 - Nos casos previstos nas alíneas a) e c) do n.º 1 a tentativa é punível.
 
 6 - (Anterior n.º 5.)
 
@@ -55,3 +55,5 @@ b) ...
 a) ...
 
 b) ...»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 3-A/2002 - Diário da República n.º 26/2002, Suplemento n.º 3, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-a-2002-145053), em vigor a partir de 2002-02-01

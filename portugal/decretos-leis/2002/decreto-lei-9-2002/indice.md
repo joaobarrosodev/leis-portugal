@@ -31,3 +31,5 @@
 [Artigo 14.º — Delimitação de perímetros nas Regiões Autónomas](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
