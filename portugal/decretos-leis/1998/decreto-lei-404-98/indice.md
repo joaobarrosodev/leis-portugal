@@ -96,7 +96,7 @@
 
 [Artigo 10.º — Vinculação da empresa](anexo-i/artigo-0010.md)
 
-[Artigo 11.º — Comissão de fiscalização](anexo-i/artigo-0011.md)
+[Artigo 11.º — Conselho fiscal](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Competência e funcionamento](anexo-i/artigo-0012.md)
 
@@ -132,7 +132,7 @@
 
 [Artigo 25.º — Agrupamento](anexo-i/artigo-0025.md)
 
-[Artigo 26.º — Fusão, cisão e liquidação](anexo-i/artigo-0026.md)
+[Artigo 26.º — Transformação, fusão, cisão ou extinção](anexo-i/artigo-0026.md)
 
 ### Capítulo VI — Disposições finais
 

@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Competência
 
-1 - Ao conselho de administração compete, em geral, o exercício de todos os poderes necessários para assegurar a gestão e o desenvolvimento da empresa e a administração dos bens afectos à actividade da NAV, E. P., sem prejuízo dos poderes da tutela.
+1 - Ao conselho de administração compete, em geral, o exercício de todos os direitos e o cumprimento de todos os deveres previstos na lei comercial para os conselhos de administração das sociedades anónimas, sem prejuízo dos poderes da tutela.
 
 2 - Compete em especial ao conselho de administração:
 
@@ -8,9 +8,9 @@ a) Elaborar e propor os objectivos, estratégias e políticas de gestão da empr
 
 b) Elaborar os planos de actividades e os planos de investimentos e financeiros anuais e plurianuais e os orçamentos anuais, submetendo-os à aprovação do Ministro das Finanças e do ministro da tutela;
 
-c) Elaborar e remeter ao órgão de fiscalização, até 15 de Setembro de cada ano, o orçamento anual de exploração da empresa, a enviar, juntamente com o parecer do referido órgão, até 31 de Outubro, ao Ministro das Finanças e ao ministro da tutela para aprovação;
+c) Elaborar e remeter ao órgão de fiscalização, até 15 de Outubro de cada ano, os projectos de planos de actividades e de orçamento anual de exploração da empresa, a enviar, juntamente com o parecer do referido órgão, até 30 de Novembro, ao Ministro das Finanças e ao ministro da tutela para aprovação;
 
-d) Apresentar ao Ministro das Finanças e ao ministro da tutela, até 31 de Março de cada ano, os documentos de prestação de contas anuais, acompanhados do parecer da comissão de fiscalização, com referência a 31 de Dezembro do ano anterior;
+d) Apresentar à Inspecção-Geral de Finanças os documentos de prestação de contas anuais elaborados com referência a 31 de Dezembro do ano anterior, acompanhados do parecer do órgão de fiscalização, nos prazos previstos na lei comercial para a disponibilização pelas sociedades anónimas das contas aos accionistas;
 
 e) Gerir a actividade da empresa e praticar as operações relativas à prossecução do seu objecto;
 
@@ -43,3 +43,5 @@ s) Assegurar, relativamente às actividades exercidas pela empresa, a participa�
 3 - O conselho de administração necessita de parecer favorável da comissão de fiscalização para obrigar a empresa, por empréstimo ou outra forma de financiamento, interno ou externo, por prazo superior a 10 anos.
 
 4 - A competência do conselho de administração para a prática de actos administrativos define-se de acordo com as regras de direito público.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2003 - Diário da República n.º 90/2003, Série I-A de 2003-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2003-239590), em vigor a partir de 2003-04-17
