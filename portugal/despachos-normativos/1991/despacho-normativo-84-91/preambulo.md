@@ -18,7 +18,9 @@ c) Um representante da Associação dos Jovens Agricultores de Portugal (AJAP).
 
 4 - A decisão a que se refere o número anterior deverá ser devidamente fundamentada, caso seja desfavorável ao agricultor.
 
-5 - Quando a decisão seja desfavorável ao agricultor, este não poderá tornar a apresentar-se às provas de avaliação antes de decorrido um ano.
+5 - O jovem agricultor que tenha obtido uma decisão desfavorável poderá requerer a prestação de segunda prova, que não deverá realizar-se antes de decorridos 90 dias a contar daquela decisão, não lhe sendo permitido submeter-se a nova avaliação.
+
+> Alterado pelo/a [Despacho Normativo n.º 58/92](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-1992-498686), publicado em 1992-04-30.
 
 6 - A Direcção-Geral do Planeamento e Agricultura estabelecerá os critérios e parâmetros referenciais que permitam uma identidade de procedimentos ao nível das várias regiões.
 
