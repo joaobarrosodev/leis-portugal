@@ -94,6 +94,10 @@ Regras de classificação da Lloyd's Register of Shipping;
 
 Regras de classificação da American Bureau of Shipping;
 
+Regras de classificação da RINAVE - Registo Internacional Naval.
+
+> Aditado pelo/a [Portaria n.º 1410/95](https://diariodarepublica.pt/dr/detalhe/portaria/1410-1995-692459), publicado em 1995-11-23.
+
 g) Máquinas principais e auxiliares:
 
 Funcionamento e manutenção de motores diesel marítimos;

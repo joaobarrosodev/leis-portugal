@@ -20,6 +20,10 @@ b) Exame ou teste a realizar na ENIDH;
 
 c) Período de embarque extralotação.
 
+d) Período de embarque em função inferior à correspondente ao certificado de que é titular, apenas para oficiais maquinistas.
+
+> Aditado pelo/a [Portaria n.º 1410/95](https://diariodarepublica.pt/dr/detalhe/portaria/1410-1995-692459), publicado em 1995-11-23.
+
 2.º A modalidade referida na alínea c) do número anterior só pode ser utilizada pelos oficiais de pilotagem e de máquinas.
 
 3.º As modalidades de reciclagem estabelecidas no n.º 1.º destinam-se a capacitar os oficiais da marinha mercante que não exerceram a bordo as funções para que estão titulados, no mínimo, durante 12 meses nos últimos cinco anos.
@@ -91,6 +95,10 @@ Equipamentos electrónicos de navegação (vinte horas).
 20.º Findo o embarque, o comandante da embarcação onde aquele se efectuou registará no documento referido no número anterior a sua realização e funções em que o mesmo se processou.
 
 21.º A validade do embarque a que se referem os números anteriores caduca se o oficial não assumir efectivamente a função para que o habilita o certificado de que é titular no prazo máximo de 60 dias.
+
+22.º O período de embarque previsto na alínea d) do n.º 1.º tem a duração mínima de três meses, aplicando-se os procedimentos constantes dos n.os 17.º a 21.º anteriores.
+
+> Aditado pelo/a [Portaria n.º 1410/95](https://diariodarepublica.pt/dr/detalhe/portaria/1410-1995-692459), publicado em 1995-11-23.
 
 Ministério do Mar.
 
