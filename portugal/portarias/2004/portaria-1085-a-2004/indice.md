@@ -24,9 +24,9 @@
 
 [Artigo 7.º — Rendimento líquido completo do agregado familiar](artigo-0007.md)
 
-[Artigo 8.º — Dedução relevante para efeitos de protecção jurídica](artigo-0008.md)
+[Artigo 8.º — Cálculo do valor do rendimento relevante para efeitos de protecção jurídica](artigo-0008.md)
 
-[Artigo 9.º — Fórmula de cálculo do valor do rendimento relevante para efeitos de protecção jurídica](artigo-0009.md)
+[Artigo 9.º — Cálculo do valor do rendimento relevante para efeitos de protecção jurídica](artigo-0009.md)
 
 [Artigo 10.º — Cálculo da renda financeira implícita](artigo-0010.md)
 
@@ -56,10 +56,12 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela a que se refere o n.º 2 do artigo 8.º](anexo-i/anexo.md)
 
 [Anexo II — Tabela a que se refere o n.º 3 do artigo 8.º](anexo-ii/anexo.md)
 
-[Anexo III — Fórmula a que se refere o n.º 1 do artigo 9.º](anexo-iii/anexo.md)
+[Anexo III — Fórmula a que se refere o artigo 9.º](anexo-iii/anexo.md)
 
 [Anexo IV — Tabela a que se refere o artigo 12.º](anexo-iv/anexo.md)
