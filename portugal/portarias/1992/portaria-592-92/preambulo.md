@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Ventozelo, município de Mogadouro, com uma área de 1971,8750 ha.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Fariseus - Associação de Caça e Pesca (registo na Direcção-Geral das Florestas n.º 1.668.90), com sede na Quinta do Ventozelo, Ervedosa, São João da Pesqueira, a zona de caça associativa de Ventozelo (processo n.º 863 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Farizeus - Associação de Caça e Pesca de Ventozelo (registo na Direcção-Geral das Florestas n.º 1.936.91), com sede em Ventozelo, Mogadouro, a zona de caça associativa de Ventozelo (processo n.º 863 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Declaração de Rectificação n.º 142/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/142-1992-159146), publicado em 1992-08-31.
 
 3.º A Fariseus - Associação de Caça e Pesca, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
