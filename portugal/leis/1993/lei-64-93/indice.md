@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Titulares de cargos políticos](artigo-0002.md)
+[Artigo 2.º — Extensão da aplicação](artigo-0002.md)
 
 [Artigo 3.º — Titulares de altos cargos públicos](artigo-0003.md)
 
@@ -15,6 +15,8 @@
 [Artigo 6.º — Autarcas](artigo-0006.md)
 
 [Artigo 7.º — Regime geral e excepções](artigo-0007.md)
+
+[Artigo 7.º-A — Registo de interesses](artigo-0007-a.md)
 
 [Artigo 8.º — Impedimentos aplicáveis a sociedades](artigo-0008.md)
 

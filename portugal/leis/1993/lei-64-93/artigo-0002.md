@@ -1,19 +1,5 @@
-###### Artigo 2.º — Titulares de cargos políticos
+###### Artigo 2.º — Extensão da aplicação
 
-Para efeitos da presente lei, são considerados titulares de cargos políticos:
+O regime constante do presente diploma é ainda aplicável aos titulares de altos cargos públicos.
 
-a) O Presidente da República;
-
-b) O Primeiro-Ministro e mais membros do Governo;
-
-c) Os Ministros da República para as Regiões Autónomas;
-
-d) O membro do Governo Regional;
-
-e) O Provedor de Justiça;
-
-f) O Governador e o Secretário-Adjunto do Governo de Macau;
-
-g) O governador e o vice-governador civil;
-
-h) O presidente e o vereador a tempo inteiro das câmaras municipais.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 28/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626), em vigor a partir de 1995-08-19
