@@ -20,9 +20,11 @@ O curso desdobra-se nos seguintes ramos:
 
 a) Produção industrial;
 
-b) Engenharia mecânica;
+b) (Revogada.)
 
-c) Engenharia química.
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 317-A/86](https://diariodarepublica.pt/dr/detalhe/portaria/317-a-1986-621743), publicado em 1986-06-24.
 
 3.º
 
