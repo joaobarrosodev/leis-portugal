@@ -1,6 +1,8 @@
 de 12 de Julho
 
-De acordo com os princípios adoptados na elaboração das anteriores cartas da Reserva Agrícola Nacional relativas à área de intervenção da Direcção Regional de Agricultura da Beira Litoral, procede-se agora à aprovação da carta da reserva Agrícola de Almeirim.
+De acordo com os princípios adoptados na elaboração das anteriores cartas da Reserva Agrícola Nacional relativas à área de intervenção da Direcção Regional de Agricultura do Ribatejo e Oeste, procede-se agora à aprovação da carta da reserva Agrícola de Almeirim.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 219/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/219-1991-682203), publicado em 1991-09-30.
 
 Assim, ao abrigo do disposto no artigo 5.º do [Decreto-Lei n.º 196/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1989-620361), de 14 de Junho:
 
@@ -12,7 +14,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 3.º A partir do momento da entrada em vigor do presente regulamento caducam todos os certificados de classificação de solos já emitidos.
 
-4.º Os pareceres favoráveis emitidos pela Comissão Regional da Reserva Agrícola de Entre Douro e Minho até à entrada em vigor do presente regulamento carecem da confirmação do mesmo órgão.
+4.º Os pareceres favoráveis emitidos pela Comissão Regional da Reserva Agrícola do Ribatejo e Oeste até à entrada em vigor do presente regulamento carecem da confirmação do mesmo órgão.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 219/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/219-1991-682203), publicado em 1991-09-30.
 
 5.º A confirmação a que se refere o número anterior deve ser requerida pelo interessado e não depende do pagamento de qualquer taxa.
 
