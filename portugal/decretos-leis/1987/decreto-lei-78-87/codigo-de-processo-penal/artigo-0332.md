@@ -1,6 +1,6 @@
 ###### Artigo 332.º — (Presença do arguido)
 
-1 - É obrigatória a presença do arguido na audiência, sem prejuízo do disposto nos artigos 333.º, n.º 2, e 334.º, n.os 1, 2 e 3.
+1 - É obrigatória a presença do arguido na audiência, sem prejuízo do disposto nos artigos 333.º, n.os 1 e 2, e 334.º, n.os 1 e 2.
 
 2 - O arguido que deva responder perante determinado tribunal, segundo as normas gerais da competência, e estiver preso em comarca diferente pela prática de outro crime, é requisitado à entidade que o tiver à sua ordem.
 
@@ -15,5 +15,7 @@
 7 - Nos casos previstos nos n.os 5 e 6 deste artigo, bem como no do artigo 325.º n.º 4, voltando o arguido à sala de audiência é, sob pena de nulidade, resumidamente instruído pelo presidente do que se tiver passado na sua ausência.
 
 8 - É correspondentemente aplicável o disposto nos artigos 116.º, n.os 1 e 2, e 254.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

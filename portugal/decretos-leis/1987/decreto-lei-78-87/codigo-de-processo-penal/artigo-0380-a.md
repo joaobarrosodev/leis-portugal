@@ -20,4 +20,6 @@ d) No caso previsto na alínea anterior, a sentença proferida na ausência do a
 
 e) É correspondentemente aplicável o disposto nos artigos 116.º, n.os 1 e 2, e 254.º
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15
