@@ -1,0 +1,11 @@
+###### Artigo 3.º — Dever de reconversão
+
+1 - A reconversão urbanística do solo e a legalização das construções integradas em AUGI constituem dever dos respectivos proprietários ou comproprietários.
+
+2 - O dever de reconversão inclui o dever de conformar os prédios que integram a AUGI com o alvará de loteamento ou com o plano de pormenor de reconversão, nos termos e prazos a estabelecer pela câmara municipal.
+
+3 - O dever de reconversão inclui ainda o dever de comparticipar nas despesas de reconversão, nos termos fixados na presente lei.
+
+4 - Os encargos com a operação de reconversão impendem sobre os titulares dos prédios abrangidos pela AUGI, sem prejuízo do direito de regresso sobre aqueles de quem hajam adquirido, quanto às importâncias em dívida no momento da sua aquisição, salvo no caso de renúncia expressa.
+
+5 - A câmara municipal tem a faculdade de suspender a ligação às redes de infra-estruturas já em funcionamento que sirvam as construções dos proprietários e comproprietários que violem o seu dever de reconversão.
