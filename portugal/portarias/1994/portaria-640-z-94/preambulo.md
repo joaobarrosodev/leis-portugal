@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Santa Catarina e Carvalhal Benfeito, município das Caldas da Rainha, com uma área de 2996,6687 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Santa Catarina e Carvalhal Benfeito, município das Caldas da Rainha, com uma área de 1494,5671 ha.
+
+> Alterado pelo/a [Portaria n.º 964/99](https://diariodarepublica.pt/dr/detalhe/portaria/964-1999-692057), publicado em 1999-10-30.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1133/97](https://diariodarepublica.pt/dr/detalhe/portaria/1133-1997-685019), publicado em 1997-11-07.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2005, à Associação de Caçadores de Santa Catarina (registo no Instituto Florestal n.º 3.1232.92), com sede em Santa Catarina, Caldas da Rainha, a zona de caça associativa da freguesia de Santa Catarina (processo n.º 1509 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 5 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/162b02/00270028.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1999/10/254b00/73877387.pdf)
