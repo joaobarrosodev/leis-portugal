@@ -8,7 +8,7 @@ a) Gabinete do Secretário Regional;
 
 b) Direcção Regional de Inovação e Gestão Educativa;
 
-c) Direcção Regional de Educação Especial;
+c) Direcção Regional de Educação Especial e Reabilitação;
 
 d) Direcção Regional de Formação Profissional;
 

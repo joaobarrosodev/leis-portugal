@@ -38,7 +38,7 @@
 
 ##### SUBSECÇÃO IV
 
-[Artigo 11.º](artigo-0011.md)
+[Artigo 11.º — Órgãos de apoio logístico](artigo-0011.md)
 
 ### CAPÍTULO III — Pessoal
 
