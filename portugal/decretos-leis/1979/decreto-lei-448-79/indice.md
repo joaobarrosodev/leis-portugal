@@ -10,13 +10,13 @@
 
 [Artigo 3.º — (Pessoal especialmente contratado)](artigo-0003.md)
 
-[Artigo 4.º — (Monitores)](artigo-0004.md)
+[Artigo 4.º — (Funções dos docentes universitários)](artigo-0004.md)
 
 [Artigo 5.º — (Funções dos professores)](artigo-0005.md)
 
 [Artigo 6.º — (Coordenação e distribuição do serviço docente dos professores)](artigo-0006.md)
 
-[Artigo 7.º — (Funções dos assistentes e assistentes estagiários)](artigo-0007.md)
+[Artigo 7.º — (Funções dos assistentes)](artigo-0007.md)
 
 [Artigo 8.º — (Funções do pessoal especialmente contratado)](artigo-0008.md)
 
@@ -62,11 +62,11 @@
 
 [Artigo 24.º — (Obrigação decorrente da nomeação definitiva)](artigo-0024.md)
 
-[Artigo 25.º — (Provimento e recondução de professores auxiliares)](artigo-0025.md)
+[Artigo 25.º — (Provimento e nomeação de professores auxiliares)](artigo-0025.md)
 
-[Artigo 26.º — (Provimento de assistente)](artigo-0026.md)
+[Artigo 26.º — (Provimento de assistentes)](artigo-0026.md)
 
-[Artigo 27.º — (Dispensa do serviço docente para efeitos de preparação de doutoramento)](artigo-0027.md)
+[Artigo 27.º — (Dispensa do serviço docente dos assistentes)](artigo-0027.md)
 
 [Artigo 28.º — (Colocação noutras funções públicas)](artigo-0028.md)
 
@@ -166,9 +166,9 @@
 
 [Artigo 69.º — (Regime de tempo parcial)](artigo-0069.md)
 
-[Artigo 70.º — (Programas de investigação, de extensão e de planeamento universitário)](artigo-0070.md)
+[Artigo 70.º — (Dedicação exclusiva)](artigo-0070.md)
 
-[Artigo 71.º — (Serviço de aulas e de assistência a alunos)](artigo-0071.md)
+[Artigo 71.º — (Serviço docente)](artigo-0071.md)
 
 [Artigo 72.º — (Serviço docente nocturno)](artigo-0072.md)
 
@@ -180,7 +180,7 @@
 
 [Artigo 76.º — (Férias e licenças)](artigo-0076.md)
 
-[Artigo 77.º — (Férias sabáticas)](artigo-0077.md)
+[Artigo 77.º — (Dispensa do serviço docente dos professores)](artigo-0077.md)
 
 [Artigo 78.º — (Leccionação por mais de um professor)](artigo-0078.md)
 
@@ -204,13 +204,17 @@
 
 ### Capítulo VII — Disposições finais e transitórias
 
-[Artigo 87.º — (Professores catedráticos e extraordinários)](artigo-0087.md)
+[Artigo 87.º — (Professores catedráticos)](artigo-0087.md)
 
-[Artigo 88.º — (Professores agregados)](artigo-0088.md)
+[Artigo 88.º — (Professores associados)](artigo-0088.md)
 
-[Artigo 89.º — (Professores de cadeiras e cursos anexos)](artigo-0089.md)
+[Artigo 89.º — (Professores auxiliares)](artigo-0089.md)
 
-[Artigo 90.º — (Professores auxiliares e equiparados com doutoramento)](artigo-0090.md)
+[Artigo 90.º — (Apreciação curricular)](artigo-0090.md)
+
+[Artigo 90.º-A — (Não efectivação de apreciações curriculares)](artigo-0090-a.md)
+
+[Artigo 90.º-B — (Quadros)](artigo-0090-b.md)
 
 [Artigo 91.º — (Assistentes)](artigo-0091.md)
 
@@ -247,3 +251,7 @@
 [Artigo 107.º — (Dúvidas)](artigo-0107.md)
 
 [Artigo 108.º — (Entrada em vigor)](artigo-0108.md)
+
+[Assinatura](assinatura.md)
+
+[Tabela anexa a que se refere o n.º 1 do artigo 74.º do Decreto-Lei n.º 448/79](tabela-anexa-a-que-se-refere-o-n-o-1-do-artigo-74-o-do-decre.md)

@@ -6,13 +6,11 @@ a) Reger disciplinas dos cursos de licenciatura, disciplinas em cursos de pós-g
 
 b) Dirigir as respectivas aulas práticas ou teórico-práticas, bem como trabalhos de laboratório ou de campo, não lhe sendo, no entanto, normalmente exigido serviço docente em aulas ou trabalhos dessa natureza;
 
-c) Supervisar a actividade pedagógica e científica dos professores associados, dos professores auxiliares e dos assistentes da respectiva disciplina e, quando para tal for designado, coordenar aquela actividade a nível do respectivo grupo de disciplinas ou departamento;
+c) Coordenar, com os restantes professores do seu grupo ou departamento, os programas, o estudo e a aplicação de métodos de ensino e investigação relativos às disciplinas desse grupo ou departamento;
 
-d) Coordenar, com os restantes professores do seu grupo ou departamento, os programas, o estudo e a aplicação de métodos de ensino e investigação relativos às disciplinas desse grupo ou departamento;
+d) Dirigir e realizar trabalhos de investigação;
 
-e) Dirigir e realizar trabalhos de investigação;
-
-f) Substituir, nas suas faltas ou impedimentos, os restantes professores catedráticos do seu grupo.
+e) Substituir, nas suas faltas ou impedimentos, os restantes professores catedráticos do seu grupo.
 
 2 - Ao professor associado é atribuída a função de coadjuvar os professores catedráticos, competindo-lhe, além disso, nomeadamente:
 
@@ -25,3 +23,5 @@ c) Orientar e realizar trabalhos de investigação, segundo as linhas gerais pre
 d) Colaborar com os professores catedráticos do seu grupo na coordenação prevista na alínea d) do número anterior.
 
 3 - Ao professor auxiliar cabe, para além do exercício das atribuições constantes do n.º 1 do artigo 7.º, reger disciplinas dos cursos de licenciatura e dos cursos de pós-graduação, podendo igualmente ser-lhe distribuído serviço idêntico ao dos professores associados, caso conte cinco anos de efectivo serviço como docente universitário e as condições de serviço o permitam.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01

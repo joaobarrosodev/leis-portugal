@@ -22,10 +22,16 @@ i) Docência ou investigação no estrangeiro, em missão oficial ou, por tempo 
 
 j) Funções directivas em institutos de investigação nacionais ou estrangeiros, quando, respectivamente, em comissão de serviço, requisição ou destacamento, ou em missão oficial ou com autorização do Ministro da Educação;
 
-l) Prestação de serviço na Direcção-Geral do Ensino Superior, nos termos do artigo 16.º do Decreto-Lei n.º 581/73, de 5 de Novembro.
+l) Prestação de serviço na Direcção-Geral do Ensino Superior, nos termos do artigo 16.º do Decreto-Lei n.º 581/73, de 5 de Novembro;
+
+m) Presidente de câmara municipal e vereador a tempo inteiro;
+
+n) Governador civil e adjunto.
 
 2 - O tempo de serviço prestado nas situações constantes do número anterior suspende, a requerimento dos interessados, a contagem dos prazos previstos neste diploma para a apresentação de relatórios curriculares pelos professores das categorias mencionadas no artigo 2.º, bem como a dos prazos dos contratos de professores convidados, assistentes, assistentes estagiários e assistentes convidados.
 
 3 - Quando os cargos ou funções referidos no n.º 1 forem desempenhados nos regimes de comissão de serviço, destacamento ou requisição, os docentes gozarão da faculdade de optar pelas remunerações correspondentes ao respectivo lugar de origem.
 
 4 - O afastamento do serviço docente, em resultado do exercício de cargos ou funções diversos dos previstos no n.º 1, implica, quando superior a um ano, a abertura de vaga, ficando o docente, desde que para tal previamente autorizado, na situação de supranumerário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01

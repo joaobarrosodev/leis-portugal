@@ -4,4 +4,6 @@
 
 2 - O conselho científico remeterá, nos oito dias seguintes, ao Ministério da Educação um relatório final, instruído com as demais peças do processo, que dê conta dos fundamentos da decisão proferida.
 
-3 - Se a decisão for favorável, o relatório referido no n.º 2 do artigo anterior será publicado no Diário da República, juntamente com o despacho de nomeação.
+3 - Se a decisão for favorável, as conclusões do relatório referido no n.º 2 do artigo anterior serão publicadas no Diário da República, juntamente com o despacho de nomeação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01
