@@ -12,6 +12,10 @@
 
 6 - O presente diploma aplica-se aos direitos obrigacionais de habitação turística constituídos ao abrigo do disposto no Decreto-Lei n.º 130/89, de 18 de Abril, salvo o disposto no n.º 1 do artigo 47.º
 
-7 - Todos os contratos relativos a direitos reais de habitação periódica e a direitos de habitação turística em empreendimentos turísticos sitos em Portugal, por períodos de tempo limitados em cada ano, ficam sujeitos às disposições do presente diploma, qualquer que seja o lugar e a forma da sua celebração.
+7 - As disposições do presente diploma aplicam-se a todos os contratos, por períodos de tempo limitados em cada ano, relativos a direitos reais de habitação periódica e a direitos de habitação turística em empreendimentos que tenham por objecto imóveis sitos em Portugal ou em qualquer outro Estado-Membro da União Europeia.
+
+8 - No caso de os contratos respeitarem a direitos reais de habitação periódica e a direitos de habitação turística em empreendimentos turísticos sitos no território de outro Estado-Membro da Comunidade Europeia, por períodos de tempo limitados em cada ano, aplicam-se as disposições correspondentes desse Estado-Membro qualquer que seja o lugar e a forma da sua celebração e a lei escolhida pelas partes para regular o contrato.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

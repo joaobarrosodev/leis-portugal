@@ -44,12 +44,14 @@ m) A indicação das garantias prestadas para cumprir o disposto nos artigos 15.
 
 3 - Os elementos previstos no número anterior fazem parte integrante do contrato e completam os elementos previstos no n.º 1, devendo o adquirente declarar por escrito ter recebido aquele documento e compreendido o seu teor.
 
-4 - O certificado predial e o documento complementar devem estar redigidos de forma clara e precisa, com caracteres facilmente legíveis, em português, devendo ser entregue pelo vendedor ao adquirente uma tradução, efectuada nos termos da lei notarial, para, de entre as línguas oficiais da União Europeia, a ou uma das línguas do Estado membro de residência do adquirente ou, se este assim o preferir, a ou uma das línguas do Estado membro de que ele é nacional.
+4 - O certificado predial e o documento complementar devem estar redigidos de forma clara e precisa, com caracteres facilmente legíveis, em português, devendo ser entregue pelo vendedor ao adquirente uma tradução, certificada nos termos legais, na ou numa das línguas do Estado-Membro de residência do adquirente ou na ou numa das línguas do Estado-Membro de que este é nacional, à escolha do adquirente, acompanhada de uma tradução do contrato na língua do Estado em que se situe o imóvel.
 
 5 - No espaço do certificado predial imediatamente anterior ao destinado a assinaturas deve constar a menção de que nos contratos de alienação do direito real de habitação periódica o adquirente pode resolver o contrato, sem indicar o motivo e sem quaisquer encargos, no prazo de 10 dias úteis a contar da data em que lhe for entregue o certificado predial, salvo se a aquisição tiver sido precedida de contrato-promessa.
 
 6 - No espaço previsto no número anterior, o adquirente deve ainda declarar ter recebido a tradução do certificado e do documento complementar, que constitui parte integrante do contrato para todos os efeitos legais.
 
 7 - O modelo do certificado predial é aprovado por despacho conjunto dos Ministros da Economia e da Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23
