@@ -40,11 +40,9 @@ Otorrinolaringologia;
 
 Departamento de ortopedia, que integra os serviços e áreas funcionais:
 
-Ortopedia:
+Ortopedia;
 
-Serviço 5;
-
-Serviço 9;
+Traumatologia;
 
 Vertebromedular;
 
@@ -75,3 +73,5 @@ Serviço de imagiologia;
 Serviço de imuno-hemoterapia;
 
 Serviço de medicina física e reabilitação.
+
+> Alterado pelo/a [Portaria n.º 986/2000](https://diariodarepublica.pt/dr/detalhe/portaria/986-2000-540856), publicado em 2000-10-13.
