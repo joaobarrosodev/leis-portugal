@@ -39,3 +39,5 @@
 [Artigo 13.º — Despesas de funcionamento](artigo-0013.md)
 
 [Artigo 14.º — Instalação](artigo-0014.md)
+
+[Assinatura](assinatura.md)
