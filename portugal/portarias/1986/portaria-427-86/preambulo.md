@@ -34,6 +34,18 @@ são os constantes dos anexos dos anexos I, II e III à presente portaria.
 
 4 - O regulamento a que se refere o n.º 3 será sujeito a homologação da comissão instaladora do Instituto.
 
+2.º-A
+
+Disciplinas de opção
+
+1 - O número mínimo de alunos necessário ao funcionamento de cada disciplina que integre o plano de estudos como disciplina de opção é de 10.
+
+2 - Exceptuam-se do disposto no n.º 1 os casos em que o docente assegure a docência da disciplina para além do número máximo de horas a que é obrigado por lei.
+
+3 - O regime do presente número aplica-se igualmente aos conjuntos de disciplinas inscritos em alternativa no plano de estudos, sem prejuízo de ser assegurado sempre o funcionamento de um deles.
+
+> Aditado pelo/a [Portaria n.º 676/90](https://diariodarepublica.pt/dr/detalhe/portaria/676-1990-573561), publicado em 1990-08-17.
+
 3.º
 
 (Precedências e regime de transição de ano)
@@ -68,4 +80,6 @@ Assinada em 26 de Junho de 1986.
 
 Pelo Ministro da Educação e Cultura, Fernando Nunes Ferreira Real, Secretário de Estado do Ensino Superior.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1986/08/18000/19571962.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1987/11/26500/40224023.pdf)
+
+> Alterado pelo/a [Portaria n.º 883/87](https://diariodarepublica.pt/dr/detalhe/portaria/883-1987-496736), publicado em 1987-11-17.
