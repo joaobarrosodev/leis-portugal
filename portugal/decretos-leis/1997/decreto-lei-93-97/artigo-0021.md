@@ -16,4 +16,6 @@ c) Técnico-prática.
 
 5 - A componente de formação correspondente à formação técnico-prática promoverá a aprendizagem das matérias de natureza marítima respeitantes aos níveis dos diversos cursos ministrados na EPMC.
 
-6 - Os cursos ministrados na EPMC, bem como os respectivos planos curriculares e conteúdos programáticos, são aprovados por portaria conjunta dos Ministros da Educação, para a Qualificação e o Emprego e da Agricultura, do Desenvolvimento Rural e das Pescas, mediante proposta fundamentada do director da EPMC, ouvido o conselho pedagógico.
+6 - Os cursos ministrados na EPMC, bem como os respectivos planos curriculares e conteúdos programáticos, são aprovados por portaria conjunta dos Ministros do Equipamento, do Planeamento e da Administração do Território, da Educação, para a Qualificação e o Emprego e da Agricultura, do Desenvolvimento Rural e das Pescas, mediante proposta fundamentada do director da EPMC, ouvido o conselho pedagógico.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 302/97 - Diário da República n.º 255/1997, Série I-A de 1997-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-1997-675649), em vigor a partir de 1997-11-09
