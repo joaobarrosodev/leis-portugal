@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-05-15 | Resolução n.º 149/79 |
+| 1979-07-12 | Resolução n.º 202/79 |
