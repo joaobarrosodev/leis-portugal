@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-06-05 | Lei n.º 15/2001 |
 | 2002-01-01 | Lei n.º 109-B/2001 |
 | 2002-11-05 | Decreto-Lei n.º 229/2002 |
+| 2003-01-01 | Lei n.º 32-B/2002 |
