@@ -12,4 +12,6 @@ d) Colaborar com todas as instituições educativas do País, através de inform
 
 e) Planear e acompanhar a execução dos investimentos do Plano no que se refere a equipamentos e elaborar relatórios respeitantes a essa execução.
 
-2 - Na dependência do GEP funcionam a Divisão de Equipamento Educativo e Apoio Económico (DEEAE), a Divisão de Informação e Estatística da Educação (DIEE), a Divisão de Estudos e Planeamento (DEP) e a Repartição Administrativa de Apoio aos Estudos e Planeamento (RAAEP).
+2 - Na dependência do GEP, funcionam a Divisão de Equipamento Educativo e Apoio Económico (DEEAE), a Divisão de Informação e Estatística da Educação (DIEE), a Divisão de Estudos e Planeamento (DEP) e o Departamento Administrativo de Apoio aos Estudos e Planeamento (DAAEP).
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 12/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2000-515272), publicado em 2000-03-21.

@@ -24,4 +24,6 @@ h) Promover e realizar acções de formação na área da sua competência a tod
 
 3 - O director pode, nos termos da lei, delegar competências em titulares de cargos de direcção e chefia.
 
-4 - Na dependência do GGCO funcionam a Divisão de Gestão Orçamental (DGO), a Divisão de Acção Social Escolar (DASE), a Repartição Administrativa e de Processamento de Abonos (RAPA) e a Repartição de Contabilidade (RC).
+4 - Na dependência do GGCO funcionam a Divisão de Gestão Orçamental (DGO), a Divisão de Acção Social Escolar (DASE), o Departamento Administrativo e de Processamento de Abonos (DAPA) e o Departamento de Contabilidade (DC).
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 12/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2000-515272), publicado em 2000-03-21.

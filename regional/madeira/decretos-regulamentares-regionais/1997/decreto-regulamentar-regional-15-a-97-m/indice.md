@@ -70,11 +70,11 @@
 
 [Artigo 16.º — Atribuições](artigo-0016.md)
 
-##### SUBSECÇÃO III — Repartição Administrativa e de Processamento de Abonos
+##### SUBSECÇÃO III — Departamento Administrativo e de Processamento de Abonos
 
 [Artigo 17.º — Estrutura e atribuições](artigo-0017.md)
 
-##### SUBSECÇÃO IV — Repartição de Contabilidade
+##### SUBSECÇÃO IV — Departamento de Contabilidade
 
 [Artigo 18.º — Estrutura e atribuições](artigo-0018.md)
 
@@ -100,7 +100,7 @@
 
 [Artigo 22.º — Atribuições](artigo-0022.md)
 
-##### SUBSECÇÃO V — Repartição Administrativa de Apoio aos Estudos e Planeamento
+##### SUBSECÇÃO V — Departamento Administrativo de Apoio aos Estudos e Planeamento
 
 [Artigo 23.º — Atribuições](artigo-0023.md)
 
@@ -114,11 +114,11 @@
 
 ### CAPÍTULO IV — Órgãos de apoio logístico
 
-#### SECÇÃO I — Repartição dos Serviços Administrativos
+#### SECÇÃO I — Departamento dos Serviços Administrativos
 
 [Artigo 26.º — Atribuições](artigo-0026.md)
 
-#### SECÇÃO II — Repartição de Aquisições e Manutenção
+#### SECÇÃO II — Departamento de Aquisições e Manutenção
 
 [Artigo 27.º — Atribuições](artigo-0027.md)
 
@@ -127,5 +127,7 @@
 [Artigo 28.º — Quadro de pessoal](artigo-0028.md)
 
 [Artigo 29.º — Transição de pessoal](artigo-0029.md)
+
+[Artigo 29.º-A — Regras de transição para chefe de departamento](artigo-0029-a.md)
 
 [Artigo 30.º — Concursos e estágios pendentes](artigo-0030.md)
