@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1976-06-09 | Decreto-Lei n.º 456-A/76 |
 | 1976-06-25 | Decreto-Lei n.º 495-A/76 |
 | 1985-11-27 | Declaração e mais 1 ato |
+| 1988-03-02 | Decreto-Lei n.º 55/88 |

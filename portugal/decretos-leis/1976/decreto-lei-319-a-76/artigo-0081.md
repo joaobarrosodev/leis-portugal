@@ -12,4 +12,8 @@
 
 6 - No caso de nova votação, nos termos dos n.os 2 e 3, não se aplica o disposto na parte final do n.º 3 do artigo 35.º e no artigo 85.º e os membros das mesas podem ser nomeados pelo governador civil.
 
+7 - Se tiver revelado impossível a repetição da votação prevista nos n.os 2 e 3 por quaisquer das causas previstas no n.º 1, proceder-se-á à realização do apuramento definitivo sem ter em conta a votação em falta.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 289/1985, Série I de 1985-12-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-171090), em vigor a partir de 1985-11-27
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27
