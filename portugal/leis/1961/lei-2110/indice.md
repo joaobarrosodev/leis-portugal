@@ -2,11 +2,17 @@
 
 [Diploma](preambulo.md)
 
+## Regulamento Geral das Estradas e Caminhos Municipais
+
 ### Capítulo I — Organização dos serviços
+
+#### Secção 1.ª — Disposições gerais
 
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
+
+#### Secção 2.ª — Serviço de conservação
 
 [Artigo 3.º](artigo-0003.md)
 
@@ -16,7 +22,11 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+#### Secção 3.ª — Quadro do pessoal
+
 [Artigo 7.º](artigo-0007.md)
+
+#### Secção 4.ª — Provimento
 
 [Artigo 8.º](artigo-0008.md)
 
@@ -24,9 +34,13 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+#### Secção 5.ª — Salários
+
 [Artigo 11.º](artigo-0011.md)
 
 [Artigo 12.º](artigo-0012.md)
+
+#### Secção 6.ª — Atribuições e competência
 
 [Artigo 13.º](artigo-0013.md)
 
@@ -44,6 +58,8 @@
 
 [Artigo 20.º](artigo-0020.md)
 
+#### Secção 7.ª — Distintivos e uniformes
+
 [Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º](artigo-0022.md)
@@ -51,6 +67,8 @@
 [Artigo 23.º](artigo-0023.md)
 
 ### Capítulo II — Demarcação, sinalização, balizagem e arborização das vias municipais
+
+#### Secção 1.ª — Demarcação
 
 [Artigo 24.º](artigo-0024.md)
 
@@ -60,15 +78,21 @@
 
 [Artigo 27.º](artigo-0027.md)
 
+#### Secção 2.ª — Sinalização
+
 [Artigo 28.º](artigo-0028.md)
 
 [Artigo 29.º](artigo-0029.md)
+
+#### Secção 3.ª — Balizagem e protecção
 
 [Artigo 30.º](artigo-0030.md)
 
 [Artigo 31.º](artigo-0031.md)
 
 [Artigo 32.º](artigo-0032.md)
+
+#### Secção 4.ª — Arborização
 
 [Artigo 33.º](artigo-0033.md)
 
@@ -80,9 +104,13 @@
 
 [Artigo 37.º](artigo-0037.md)
 
+#### Secção 5.ª — Cadastro das vias municipais
+
 [Artigo 38.º](artigo-0038.md)
 
 ### Capítulo III — Disposições relativas à policia das vias municipais
+
+#### Secção 1.ª — Deveres do público em relação à polícia das estradas e caminhos municipais
 
 [Artigo 39.º](artigo-0039.md)
 
@@ -91,6 +119,8 @@
 [Artigo 41.º](artigo-0041.md)
 
 [Artigo 42.º](artigo-0042.md)
+
+#### Secção 2.ª — Direitos e deveres dos proprietários confinantes com as estradas e caminhos municipais em relação ao seu policiamento
 
 [Artigo 43.º](artigo-0043.md)
 
@@ -164,6 +194,8 @@
 
 [Artigo 78.º](artigo-0078.md)
 
+#### Secção 3.ª — Disposições relativas ao licenciamento de obras a realizar nas proximidades das vias municipais
+
 [Artigo 79.º](artigo-0079.md)
 
 [Artigo 80.º](artigo-0080.md)
@@ -231,3 +263,7 @@
 [Artigo 109.º](artigo-0109.md)
 
 [Artigo 110.º](artigo-0110.md)
+
+[Anexo](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)
