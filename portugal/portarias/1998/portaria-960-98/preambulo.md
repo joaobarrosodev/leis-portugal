@@ -52,6 +52,10 @@ b) Até 25% das vagas fixadas nos termos do artigo 12.º do [Decreto-Lei n.º 25
 
 2 - A decisão a que se refere o número anterior é divulgada através do edital a que se refere o n.º 3 do artigo 13.º
 
+3 - Os limites a que se refere o n.º 1 podem, em situações devidamente fundamentadas, ser aumentados por despacho do Ministro da Educação exarado sobre proposta do órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Aditado pelo/a [Portaria n.º 467/99](https://diariodarepublica.pt/dr/detalhe/portaria/467-1999-393594), publicado em 1999-06-26.
+
 3.º
 
 Entrada em vigor
