@@ -19,3 +19,7 @@ No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 41/98
 > Rectificado pelo/a [Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-b-1999-188698), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31
+
+> Alterado pelo/a Artigo 103.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

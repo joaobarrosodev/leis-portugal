@@ -1,6 +1,6 @@
-###### Artigo 91.º — Pedido de revisão da matéria colectável
+###### Artigo 91.º — Pedido de revisão da matéria tributável
 
-1 - O sujeito passivo pode, salvo em caso de aplicação de regime simplificado de tributação, solicitar a revisão da matéria tributável fixada por métodos indirectos em requerimento fundamentado dirigido ao órgão da administração tributária da área do seu domicílio fiscal, a apresentar no prazo de 30 dias contados a partir da data da notificação da decisão e contendo a indicação do perito que o representa.
+1 - O sujeito passivo pode, salvo nos casos de aplicação do regime simplificado de tributação em que não sejam efectuadas correcções com base noutro método indirecto, solicitar a revisão da matéria tributável fixada por métodos indirectos em requerimento fundamentado dirigido ao órgão da administração tributária da área do seu domicílio fiscal, a apresentar no prazo de 30 dias contados a partir da data da notificação da decisão e contendo a indicação do perito que o representa.
 
 2 - O pedido referido no número anterior tem efeito suspensivo da liquidação do tributo.
 
@@ -35,5 +35,7 @@ c) Tendo sido deduzida impugnação judicial, esta ser considerada improcedente.
 14 - As correcções meramente aritméticas da matéria tributável resultantes de imposição legal ou que possam ser objecto, de acordo com as leis tributárias, de recurso hierárquico com efeito suspensivo da liquidação e as questões de direito, salvo quando referidas aos pressupostos da determinação indirecta da matéria colectável, não estão abrangidas pelo disposto neste artigo.
 
 15 - É autuado um único procedimento de revisão em caso de reclamação de matéria tributável apurada na mesma acção de inspecção, ainda que respeitante a mais de um exercício ou tributo.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo único do/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31

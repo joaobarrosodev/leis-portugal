@@ -16,4 +16,10 @@ f) Os custos presumidos em função das condições concretas do exercício da a
 
 g) A matéria tributável do ano ou anos mais próximos que se encontre determinada pela administração tributária.
 
+h) O valor de mercado dos bens ou serviços tributados;
+
+i) Uma relação congruente e justificada entre os factos apurados e a situação concreta do contribuinte.
+
 2 - No caso de a matéria tributável se afastar significativamente para menos, sem razão justificada, dos indicadores objectivos de actividade de base técnico-científica, a sua determinação efectua-se de acordo com esses indicadores.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
