@@ -32,6 +32,8 @@
 
 15 - Outras acções necessárias à execução das obras.
 
-16 - Despesas com IVA, desde que o proponente comprove não o recuperar.
+16 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1199/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1199-2003-481372), em vigor a partir de 2003-10-18.
 
 > Alterado pelo/a Artigo 10.º do/a [Portaria n.º 1103-B/2001 - Diário da República n.º 215/2001, 2º Suplemento, Série I-B de 2001-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), em vigor a partir de 2001-09-20.

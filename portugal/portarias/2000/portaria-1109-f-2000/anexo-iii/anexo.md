@@ -26,6 +26,8 @@ vii) Equipamentos necessários ao funcionamento e manutenção das obras;
 
 viii) Acções minimizadoras de impacte ambiental;
 
+ix) Reorganização predial;
+
 d) Constituição de associações de beneficiários;
 
 e) Fotografia aérea, ortofotocartografia e cadastro geométrico;
@@ -42,4 +44,6 @@ a) Estudos de ordenamento do espaço rural;
 
 b) Apoio técnico, acompanhamento, fiscalização e avaliação.
 
-3 - Despesas com IVA, desde que o proponente comprove não o recuperar.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1199/2003 - Diário da República n.º 237/2003, Série I-B de 2003-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1199-2003-481372), em vigor a partir de 2003-10-18.
