@@ -1,12 +1,8 @@
 ###### Artigo 54.º — Revogação do direito anterior
 
-1 - São revogados:
+(Revogado.)
 
-a) O [Decreto-Lei n.º 513-Z/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/513-z-1979-147386), de 27 de Dezembro, com excepção do artigo 53.º, que se mantém até à entrada em vigor do novo regime remuneratório a que se refere o n.º 2 do artigo 35.º;
-
-b) O [Decreto-Lei n.º 94/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1987-662500), de 2 de Março, exceptuando o disposto no n.º 4 do artigo 3.º e no n.º 2 do artigo 9.º
-
-2 - Quando disposições legais ou regulamentares remeterem para preceitos do [Decreto-Lei n.º 513-Z/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/513-z-1979-147386), de 27 de Dezembro, entende-se que a remissão valerá para as correspondentes disposições do presente diploma, salvo se a interpretação daquelas impuser solução diferente.
+> Revogado pelo/a [Decreto-Lei n.º 249/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1998-438072), publicado em 1998-08-11.
 
 Visto e aprovado em Conselho de Ministros de 20 de Julho de 1989. - Aníbal António Cavaco Silva - Miguel José Ribeiro Cadilhe.
 
@@ -25,3 +21,15 @@ Quadro do pessoal
 Mapa a que se refere o n.º 1 do artigo 27.º
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1989/10/23800/45164528.pdf)
+
+Alteração ao quadro do pessoal (Portaria n.º 1173/92):
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/12/294b00/58895890.pdf)
+
+Alteração ao quadro de pessoal (Despacho Normativo n.º 716/94):
+
+É criado no quadro de pessoal da Inspecção-Geral de Finanças, constante do mapa anexo ao [Decreto-Lei n.º 353/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1989-549019), de 16 de Outubro, na parte referente à inspecção do sector empresarial do Estado, um lugar de inspector de finanças superior, a extinguir quando vagar.
+
+> Alterado pelo/a [Despacho Normativo n.º 716/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/716-1994-618564), publicado em 1994-10-14.
+
+> Alterado pelo/a [Portaria n.º 1173/92](https://diariodarepublica.pt/dr/detalhe/portaria/1173-1992-624267), publicado em 1992-12-22.

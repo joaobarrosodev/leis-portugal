@@ -80,6 +80,8 @@
 
 [Artigo 35.º — Remunerações](artigo-0035.md)
 
+[Artigo 35.º-A — Remunerações dos dirigentes](artigo-0035-a.md)
+
 [Artigo 36.º — Direitos e prerrogativas](artigo-0036.md)
 
 [Artigo 37.º — Dever de sigilo](artigo-0037.md)
