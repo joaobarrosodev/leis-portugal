@@ -23,3 +23,7 @@
 [Artigo 10.º — Fundo de Estabilização Financeira da Segurança Social](artigo-0010.md)
 
 [Artigo 11.º — Produção de efeitos](artigo-0011.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
