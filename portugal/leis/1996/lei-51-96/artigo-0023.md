@@ -1,0 +1,9 @@
+###### Artigo 23.º — Transmissão dos títulos de capital
+
+1 - Os títulos de capital só são transmissíveis mediante autorização da direcção ou, se os estatutos da cooperativa o impuserem, da assembleia geral, sob condição de o adquirente ou o sucessor já ser cooperador ou, reunindo as condições exigidas, solicitar a sua admissão.
+
+2 - A transmissão inter vivos opera-se por endosso do título a transmitir, assinado pelo transmitente, pelo adquirente e por quem obrigar a cooperativa, sendo averbada no livro de registo.
+
+3 - A transmissão mortis causa opera-se por apresentação do documento comprovativo da qualidade de herdeiro ou de legatário e é averbada, em nome do titular, no livro de registo e nos títulos, que deverão ser assinados por quem obriga a cooperativa e pelo herdeiro ou legatário.
+
+4 - Não podendo operar-se a transmissão mortis causa, os sucessores têm direito a receber o montante dos títulos do autor da sucessão, segundo o valor nominal, corrigido em função da quota-parte dos excedentes ou dos prejuízos e das reservas não obrigatórias.

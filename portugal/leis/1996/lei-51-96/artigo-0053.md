@@ -1,0 +1,5 @@
+###### Artigo 53.º — Voto por representação
+
+1 - É admitido o voto por representação, devendo o mandato, apenas atribuível a outro cooperador ou a familiar maior do mandante que com ele coabite, constar de documento escrito dirigido ao presidente da mesa da assembleia geral, com a assinatura do mandante reconhecida nos termos legais.
+
+2 - Cada cooperador só poderá representar um outro membro da cooperativa, salvo se os estatutos previrem número superior.
