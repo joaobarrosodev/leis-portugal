@@ -19,3 +19,5 @@ g) Quando o autor ou o cúmplice do crime sejam profissionais aduaneiros livres;
 h) Quando em águas territoriais tiver havido transbordo de mercadorias contrabandeadas;
 
 i) Quando a mercadoria contrabandeada estiver tipificada no anexo I à Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

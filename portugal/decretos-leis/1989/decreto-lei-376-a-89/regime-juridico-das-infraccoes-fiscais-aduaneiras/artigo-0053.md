@@ -7,3 +7,5 @@
 3 - As operações de venda são realizadas pelas estâncias aduaneiras, nos termos das leis aplicáveis, sendo o produto da venda depositado à ordem do processo respectivo.
 
 4 - Se a decisão final não decretar a perda, será entregue ao lesado o produto da venda.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

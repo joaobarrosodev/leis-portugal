@@ -11,3 +11,5 @@ b) Pelo produto da arrematação das mercadorias apreendidas e dos meios de tran
 c) Pelo produto da arrematação das mercadorias e bens que tiverem nas alfândegas ou em qualquer local sujeito à acção fiscal, ou de que sejam recebedores ou consignatários.
 
 3 - Se o resultado obtido nos termos do artigo anterior não atingir a importância das quantias devidas, feita a distribuição da quantia que se tiver executado, será o processo remetido ao tribunal tributário de 1.ª instância competente para a realização da execução, que seguirá a forma do processo de execução fiscal previsto no Código de Processo das Contribuições e Impostos.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

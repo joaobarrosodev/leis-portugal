@@ -5,3 +5,5 @@
 2 - Fazendo-se prova de que a mercadoria é originária do território aduaneiro ou já se encontrava nacionalizada, fica afastada a possibilidade de punição com base no disposto no número anterior, sem prejuízo das aplicações da sanção contra-ordenacional que ao caso couber.
 
 3 - A tentativa é punível.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

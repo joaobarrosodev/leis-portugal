@@ -11,3 +11,5 @@ b) Os elementos suficientes para a determinação dos agentes da infracção e d
 3 - Em tal caso, os agentes e os responsáveis civis são notificados para, querendo, e no prazo de 10 dias, contestarem o auto de notícia ou a participação.
 
 4 - Junta a contestação, a entidade competente valorará a prova produzida, decidindo se a mesma afasta ou não o valor probatório do auto de notícia ou da participação e, em conformidade, absolverá ou condenará o arguido.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

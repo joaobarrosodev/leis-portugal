@@ -7,3 +7,5 @@
 3 - A apreensão a que haja lugar por força do disposto na parte final do número anterior poderá ser substituída por caução de montante equivalente ao valor do meio de transporte.
 
 4 - Para efeitos do disposto no n.º 2, entende-se por transportador público a empresa habilitada a explorar a actividade de prestação de serviços de transportes, com ou sem carácter de regularidade e destinados a satisfazer, mediante remuneração, as necessidades dos utentes.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

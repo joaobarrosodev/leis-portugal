@@ -33,3 +33,5 @@ d) Os comandantes das Regiões Autónomas da Madeira e dos Açores e os comandan
 6 - A investigação e instrução dos processos por contra-ordenação, quando deva ter lugar, pode ser delegada nas autoridades policiais e nos agentes de fiscalização, que, uma vez concluídos os processos, os remeterão à entidade competente para a decisão.
 
 7 - Das decisões proferidas nos processos por contra-ordenação cabe recurso para o tribunal fiscal aduaneiro territorialmente competente, segundo as regras do n.º 5.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

@@ -18,4 +18,6 @@
 
 9 - Quando o objecto da contra-ordenação consistir em veículos automóveis ou for um meio de transporte utilizado na prática da infracção que possa ser reexportado por excesso de prazo de permanência no território aduaneiro, a autoridade competente passará ao responsável uma guia em duplicado a fim de que este se apresente no prazo de 10 dias na estância aduaneira por onde pretender sair e aí entregar a guia que, depois de autenticada com o visto da saída, será devolvida pela estância aduaneira à autoridade que a tenha passado, devendo o responsável, se pretender proceder à respectiva importação, fazer prova no processo, no prazo de dois meses, de haver iniciado o despacho respectivo na alfândega.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 98/94 - Diário da República n.º 90/1994, Série I-A de 1994-04-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1994-263935), em vigor a partir de 1994-06-01

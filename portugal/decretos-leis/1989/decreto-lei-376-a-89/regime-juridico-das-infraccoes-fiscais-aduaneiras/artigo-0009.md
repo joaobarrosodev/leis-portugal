@@ -11,3 +11,5 @@
 5 - Dentro do prazo referido no número anterior podem os interessados declarar por escrito que abandonam as mercadorias a favor da Fazenda Nacional ou solicitar a sua reexportação.
 
 6 - A obrigação de pagamento da prestação tributária aduaneira prescreve decorridos 20 anos contados da data da decisão a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

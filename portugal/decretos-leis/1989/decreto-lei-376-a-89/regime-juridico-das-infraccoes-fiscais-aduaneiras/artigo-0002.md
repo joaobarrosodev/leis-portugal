@@ -23,3 +23,5 @@ h) Suspeito: toda a pessoa relativamente à qual exista indício de que cometeu 
 a) As mercadorias consideram-se em circulação desde a entrada no País ou saída do local de produção até entrarem na posse do consumidor final, não se considerando na posse deste as mercadorias existentes em explorações agrícolas, estabelecimentos comerciais ou industriais ou suas dependências, quando se destinem a comércio;
 
 b) Os meios de transporte, terrestres, fluviais, marítimos e aéreos, consideram-se em circulação sempre que não se encontrem, respectivamente, aparcados em garagens exclusivamente privadas, ancorados, atracados ou fundeados nos locais para o efeito designados pelas autoridades competentes e estacionados nos hangares dos aeroportos internacionais ou nacionais, quando devidamente autorizados.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

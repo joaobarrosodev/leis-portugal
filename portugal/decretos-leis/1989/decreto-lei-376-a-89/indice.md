@@ -18,6 +18,8 @@
 
 ### Capítulo I — Disposições gerais comuns
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 1.º — Âmbito de aplicação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0001.md)
 
 [Artigo 2.º — Definições](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0002.md)
@@ -42,6 +44,8 @@
 
 ### Capítulo II — Disposições aplicáveis aos crimes fiscais aduaneiros
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 12.º — Montante das penas de multa](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0012.md)
 
 [Artigo 13.º — Demissão](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0013.md)
@@ -62,6 +66,8 @@
 
 ### Capítulo III — Disposições aplicáveis às contra-ordenações fiscais aduaneiras
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 17.º — Determinação da medida das coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0017.md)
 
 [Artigo 18.º — Sanções acessórias](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0018.md)
@@ -72,7 +78,11 @@
 
 ## Parte II — Das infracções fiscais aduaneiras em especial
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 ### Capítulo I — Dos crimes fiscais aduaneiros
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 21.º — Contrabando de importação e de exportação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0021.md)
 
@@ -104,6 +114,8 @@
 
 ### Capítulo II — Das contra-ordenações fiscais aduaneiras
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 35.º — Descaminho](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0035.md)
 
 [Artigo 36.º — Fraude na obtenção de benefícios](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0036.md)
@@ -119,6 +131,8 @@
 [Artigo 41.º — Outras contra-ordenações](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0041.md)
 
 ## Parte III — Da apreensão, da perda e do arresto
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 42.º — Da apreensão](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0042.md)
 
@@ -138,6 +152,8 @@
 
 ### Capítulo I — Das provas e da notícia da infracção
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 49.º — Fiscalização e acções preventivas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0049.md)
 
 [Artigo 50.º — Da notícia da infracção](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0050.md)
@@ -152,6 +168,8 @@
 
 ### Capítulo II — Dos actos no processo criminal
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 55.º — Delegação e requisição de actos processuais](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0055.md)
 
 [Artigo 56.º — Efectivação da responsabilidade civil](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0056.md)
@@ -161,6 +179,8 @@
 [Artigo 58.º — Requisitos do despacho de pronúncia e da sentença](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0058.md)
 
 ### Capítulo III — Dos actos e competências no processo contra-ordenacional
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 59.º — Dispensa de instrução e de inquérito em processo de contra-ordenação](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0059.md)
 
@@ -177,6 +197,8 @@
 [Artigo 64.º — Limite da participação nas coimas](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0064.md)
 
 ### Capítulo V — Do pagamento voluntário, das custas e da execução
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 65.º — Pagamento voluntário](regime-juridico-das-infraccoes-fiscais-aduaneiras/artigo-0065.md)
 

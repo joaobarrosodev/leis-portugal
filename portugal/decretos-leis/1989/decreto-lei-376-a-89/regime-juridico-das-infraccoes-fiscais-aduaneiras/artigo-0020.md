@@ -11,3 +11,5 @@ b) Um ano, nos restantes casos.
 3 - A prescrição da coima envolve a prescrição da sanção acessória que ainda não tiver sido executada.
 
 4 - A contagem do prazo de prescrição, do procedimento ou das coimas e as circunstâncias em que os mesmos se suspendem ou interrompem são reguladas pelo disposto no Decreto-Lei n.º 433/82, de 27 de Outubro.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

@@ -11,3 +11,5 @@
 5 - O gado referido no n.º 3 deste artigo que não reúna condições para abate poderá, mediante parecer da autoridade veterinária e por decisão do tribunal, trantando-se de crimes, ou das entidades competentes, em caso de contra-ordenação, ser vendido nos termos da lei aplicável.
 
 6 - O produto líquido de venda das mercadorias a que se referem os n.os 3, 4 e 5 do presente artigo será depositado na Caixa Geral de Depósitos, à ordem do referido processo.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

@@ -11,3 +11,5 @@
 5 - Se a infracção fiscal aduaneira for cometida pelos representantes constituídos de qualquer pessoa colectiva ou entidade equiparada e no exercício dessa representação, serão essas pessoas ou entidades solidariamente responsáveis com eles pelo pagamento das multas, coimas, direitos e demais imposições aduaneiras.
 
 6 - No caso previsto no número anterior, se a pessoa colectiva ou entidade equiparada em causa já não existir quando se instaurar o processo, responderão solidariamente pelas multas, coimas, direitos e demais imposições aduaneiras os indivíduos que dela faziam parte.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

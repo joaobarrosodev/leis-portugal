@@ -9,3 +9,5 @@
 4 - Se as mercadorias não tiverem sido apreendidas, o agente responderá pelo quantitativo equivalente ao seu valor de mercado, salvo quando o mesmo não se possa determinar, caso em que o agente pagará uma importância a fixar pelo tribunal entre 3000$00 e 3000000$00.
 
 5 - Sem prejuízo dos casos em que por lei é vedada, os interessados poderão requerer a reversão das mercadorias sujeitas a perda a favor da Fazenda Nacional, desde que, satisfeitas a multa e demais quantias em dívida no processo, paguem uma importância igual ao seu valor.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
