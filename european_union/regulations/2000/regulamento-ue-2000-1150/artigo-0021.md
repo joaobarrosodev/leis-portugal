@@ -2,11 +2,11 @@
 
 1. O comité procederá ao exame das questões relativas à aplicação do presente regulamento evocadas pelo seu presidente, quer por sua iniciativa quer a pedido do representante de um Estado-Membro, designadamente no que diz respeito:
 
-a) Às informações e comunicações previstas no n.o 1, alínea b), do artigo 4.o, nos artigos 6.o e 7.o e no n.o 3 do artigo 17.o;
+a) Às informações e comunicações previstas no n.º 1, alínea b), do artigo 4.º, nos artigos 6.º e 7.º e no n.º 3 do artigo 17.º;
 
-b) Aos casos de força maior referidos no n.o 2 do artigo 17.o;
+b) Aos casos de força maior referidos no n.º 2 do artigo 17.º;
 
-c) Aos controlos e exames previstos no n.o 2 do artigo 18.o
+c) Aos controlos e verificações previstos nos n.^os^ 2 e 3 do artigo 18.º
 
 Além disso, o comité analisará as previsões dos recursos próprios.
 

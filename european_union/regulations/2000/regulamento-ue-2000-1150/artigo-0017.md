@@ -1,11 +1,29 @@
 ###### Artigo 17.º
 
-1. Os Estados-Membros devem tomar todas as medidas necessárias para que os montantes correspondentes aos direitos apurados nos termos do artigo 2.o sejam colocados à disposição da Comissão nas condições fixadas pelo presente regulamento.
+1. Os Estados-Membros devem tomar todas as medidas necessárias para que os montantes correspondentes aos direitos apurados nos termos do artigo 2.º sejam colocados à disposição da Comissão nas condições fixadas pelo presente regulamento.
 
-2. Os Estados-Membros só serão dispensados de colocar à disposição da Comissão os montantes correspondentes aos direitos apurados se não tiver sido possível efectuar a respectiva cobrança por motivos de força maior. Por outro lado, em casos específicos, os Estados-Membros podem não colocar esses montantes à disposição da Comissão quando, após análise aprofundada de todos os dados relevantes do caso em questão, se verificar que lhes é absolutamente impossível proceder à cobrança por motivos alheios à sua vontade. Tais casos devem ser mencionados ao relatório previsto no n.o 3, desde que os respectivos montantes ultrapassem 10 000 euros, convertidos em moeda, nacional ao câmbio do primeiro dia útil do mês de Outubro do ano civil anterior; esse relatório deve incluir a indicação dos motivos que impediram o Estado-Membro de colocar à disposição os montantes em causa. A Comissão disporá de um prazo de seis meses para, se for caso disso, comunicar as suas observações do Estado-Membro em causa.
+2. Os Estados-Membros serão dispensados de pôr à disposição da Comissão os montantes correspondentes aos direitos apurados que se verifique serem incobráveis:
 
-3. Os Estados-Membros comunicarão à Comissão, num relatório anual, a actividade e os resultados dos seus controlos, bem como os dados globais e as questões de princípio relativos aos problemas mais importantes levantados, nomeadamente no plano contencioso, pela aplicação do presente regulamento. Esse relatório será transmitido à Comissão antes de 30 de Abril do ano seguinte ao exercício em causa.
+a) Por razões de força maior; ou
 
-O modelo do relatório, bem como as suas alterações devidamente justificadas, será definido pela Comissão após consulta do comité referido no artigo 20.o Se for caso disso, serão previstos prazos adequados de aplicação.
+b) Por outras razões que não lhes sejam imputáveis.
 
-Antes de 30 de Junho do ano que segue o exercício referido na segunda frase do primeiro parágrafo, a Comissão transmitirá ao Parlamento Europeu e ao Conselho um relatório em que apresentará a síntese das comunicações dos Estados-Membros a título do presente artigo e do n.o 5 do artigo 6.o
+Os montantes de direitos apurados serão declarados incobráveis por decisão da autoridade administrativa competente que verifica a impossibilidade de cobrança.
+
+Os montantes de direitos apurados serão considerados incobráveis o mais tardar após um período de cinco anos a contar da data em que o montante foi apurado nos termos do artigo 2.º ou, em caso de recurso administrativo ou judicial, da data da decisão definitiva, da sua notificação ou da sua publicação.
+
+Em caso de pagamento escalonado, o período máximo de cinco anos correrá a partir do último pagamento efectivo, na medida em que este não tenha saldado a dívida.
+
+Os montantes declarados ou considerados incobráveis serão retirados definitivamente da contabilidade separada referida no n.º 3, alínea b), do artigo 6.º Serão mencionados em anexo ao extracto trimestral referido na alínea b) do n.º 4 do mesmo artigo bem como, se for caso disso, no extracto trimestral referido no n.º 5 desse artigo.
+
+3. No prazo de três meses a contar da decisão administrativa a que se refere o n.º 2 ou do termo dos períodos a que se refere o mesmo número, os Estados-Membros comunicarão à Comissão os elementos de informação relativos aos casos de aplicação do referido n.º 2 na medida em que o montante dos direitos apurados ultrapasse 50 000 euros.
+
+Este prazo pode ser alargado por até três anos pelos Estados-Membros relativamente aos casos de direitos apurados declarados incobráveis ou considerados incobráveis antes de 1 de Julho de 2006.
+
+Esta comunicação, que será efectuada conforme o modelo estabelecido pela Comissão após consulta do comité referido no artigo 20.º, deve permitir à Comissão apreciar as razões, referidas nas alíneas a) e b) do n.º 2, que impediram o Estado-Membro em questão de pôr à disposição o montante em causa, bem como as medidas tomadas por este último para garantir a cobrança.
+
+4. A Comissão dispõe de seis meses, a contar da recepção do relatório previsto no n.º 3, para enviar os seus comentários ao Estado-Membro em questão.
+
+Quando a Comissão considerar necessário solicitar informações complementares, o prazo de seis meses contar-se-á a partir da data de recepção das informações complementares solicitadas.
+
+5. Os Estados-Membros comunicarão à Comissão, num relatório anual, a actividade e os resultados dos seus controlos, bem como os dados globais e as questões de princípio relativas aos problemas mais importantes levantados, nomeadamente no plano contencioso, pela aplicação do presente regulamento. Esse relatório será transmitido à Comissão antes de 1 de Março do ano seguinte ao exercício em causa. A síntese das comunicações dos Estados-Membros efectuadas nos termos do presente artigo será reproduzida no relatório da Comissão a que se refere o n.º 5 do artigo 280.º do Tratado. O modelo do relatório, bem como as suas alterações devidamente justificadas, será elaborado pela Comissão após consulta do comité referido no artigo 20.º. Se for caso disso, serão previstos prazos adequados de aplicação.

@@ -1,3 +1,11 @@
 ###### Artigo 11.º
 
-Qualquer atraso nos lançamentos na conta referida no n.o 1 do artigo 9.o implicará o pagamento, pelo Estado-Membro em causa, de um juro a uma taxa igual à taxa de juro aplicada, na data do vencimento, no mercado monetário desse Estado-Membro, aos financiamentos a curto prazo, acrescida de dois pontos. Essa taxa aumentará 0,25 pontos por cada mês de atraso. A taxa assim aumentada aplicar-se-á durante todo o período de atraso.
+1. Qualquer atraso nos lançamentos na conta referida no n.º 1 do artigo 9.º implicará o pagamento, pelo Estado-Membro em causa, de juros de mora.
+
+2. Relativamente aos Estados-Membros da União Económica e Monetária, a taxa de juro será igual à taxa de juro aplicada, no primeiro dia do mês do vencimento, pelo Banco Central Europeu às suas operações principais de refinanciamento, tal como publicada no *Jornal Oficial da União Europeia*, série C, acrescida de dois pontos percentuais.
+
+Essa taxa aumentará 0,25 pontos percentuais por cada mês de atraso e aplicar-se-á durante todo o período de atraso.
+
+3. Relativamente aos Estados-Membros que não participam da União Económica e Monetária, a taxa será igual à taxa aplicada no primeiro dia do mês do vencimento em questão pelos Bancos Centrais respectivos às suas operações principais de refinanciamento, acrescida de dois pontos percentuais, ou, relativamente aos Estados-Membros para os quais não se dispõe de taxa do Banco Central, será igual à taxa mais equivalente aplicada no primeiro dia do mês em questão no mercado monetário desses Estados-Membros, acrescida de dois pontos percentuais. Essa taxa aumentará 0,25 pontos percentuais por cada mês de atraso e aplicar-se-á durante todo o período do atraso.
+
+4. Para o pagamento do juro referido no n.º 1, aplicar-se-ão, com as necessárias alterações, os n.^os^ 2 e 3 do artigo 9.º

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-05-31 | Regulamento (CE, Euratom) n.o 1150/2000 do Conselho, de 22 de Maio de 2000 |
+| 2004-11-28 | Regulamento (CE, Euratom) n. o 2028/2004 |
