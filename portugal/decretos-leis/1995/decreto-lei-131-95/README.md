@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-06-06 | Decreto-Lei n.º 131/95 |
 | 1995-07-31 | Decreto-Lei n.º 324/2007 e mais 1 ato |
 | 1997-03-31 | Declaração de Rectificação n.º 6-C/97 |
+| 1998-05-09 | Decreto-Lei n.º 120/98 |

@@ -50,6 +50,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 3/95, de 20 de Fevereiro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-09
+
 > Alterado pelo/a [Declaração de Rectificação n.º 6-C/97 - Diário da República n.º 75/1997, 1º Suplemento, Série I-A de 1997-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-c-1997-306911), em vigor a partir de 1997-03-31
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01
