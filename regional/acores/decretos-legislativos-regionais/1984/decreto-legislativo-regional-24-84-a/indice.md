@@ -35,3 +35,5 @@
 [Artigo 12.º — (Comissão técnica)](artigo-0012.md)
 
 [Artigo 13.º — (Infracções)](artigo-0013.md)
+
+[Assinatura](assinatura.md)
