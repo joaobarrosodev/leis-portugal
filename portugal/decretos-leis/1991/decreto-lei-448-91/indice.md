@@ -158,9 +158,11 @@
 
 [Artigo 67.º-A — Promoção das consultas](artigo-0067-a.md)
 
-[Artigo 68.º — Intimação judicial para um comportamento](artigo-0068.md)
+[Artigo 68.º — Acção para o reconhecimento de direitos](artigo-0068.md)
 
 [Artigo 68.º-A — Regulamentos municipais](artigo-0068-a.md)
+
+[Artigo 68.º-B — Regulamentos municipais](artigo-0068-b.md)
 
 [Artigo 69.º — Apoio técnico](artigo-0069.md)
 

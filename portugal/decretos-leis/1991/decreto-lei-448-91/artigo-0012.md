@@ -8,7 +8,7 @@ a) Da data em que o requerente tenha corrigido o requerimento ou juntado as cóp
 
 b) Da data da recepção do requerimento quando não ocorra nenhuma das situações previstas na alínea anterior.
 
-3 - No prazo máximo de 10 dias a contar da data de recepção do processo, as entidades consultadas podem solicitar à câmara municipal, por uma única vez, a apresentação de outros elementos que considerem indispensáveis à apreciação do pedido.
+3 - No prazo máximo de 10 dias a contar da data da recepção do processo, as entidades consultadas podem solicitar à câmara municipal, por uma única vez, a apresentação de elementos de instrução obrigatória do pedido que esta não lhes tenha remetido.
 
 4 - A câmara municipal notifica o requerente, no prazo de cinco dias a contar da recepção da solicitação, para fornecer os elementos adicionais em prazo não inferior a 10 dias, a fixar em função da natureza e complexidade dos elementos a juntar.
 
@@ -23,5 +23,7 @@ b) Da data da recepção do requerimento quando não ocorra nenhuma das situaç�
 9 - Durante o período de validade da deliberação que incidiu sobre o pedido de informação prévia, não é necessário consultar as entidades que nesse âmbito se tenham pronunciado, desde que o projecto com ela se conforme.
 
 10 - Quando o requerente faça acompanhar o requerimento referido no artigo 9.º dos pareceres, autorizações ou aprovações a que alude o n.º 1, fica dispensada a consulta às respectivas entidades.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/96 - Diário da República n.º 177/1996, Série I-A de 1996-08-01](https://diariodarepublica.pt/dr/detalhe/lei/26-1996-407290), em vigor a partir de 1996-08-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 334/95 - Diário da República n.º 298/1995, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1995-645280), em vigor a partir de 1996-01-02

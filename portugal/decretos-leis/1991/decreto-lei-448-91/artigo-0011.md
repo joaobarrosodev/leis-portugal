@@ -12,6 +12,8 @@
 
 6 - Na ausência do despacho previsto nos n.os 2 e 3, considera-se o pedido de licenciamento correctamente instruído.
 
-7 - O presidente da câmara pode delegar no vereador responsável pela área do urbanismo o exercício da competência prevista neste artigo.
+7 - O presidente da câmara pode delegar nos vereadores ou nos dirigentes dos serviços o exercício da competência prevista no presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/96 - Diário da República n.º 177/1996, Série I-A de 1996-08-01](https://diariodarepublica.pt/dr/detalhe/lei/26-1996-407290), em vigor a partir de 1996-08-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 334/95 - Diário da República n.º 298/1995, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1995-645280), em vigor a partir de 1996-01-02

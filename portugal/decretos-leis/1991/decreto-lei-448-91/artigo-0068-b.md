@@ -1,0 +1,7 @@
+###### Artigo 68.º-B — Regulamentos municipais
+
+1 - Os regulamentos municipais que tenham por objecto a fixação de regras relativas à construção, fiscalização e taxas de operações de loteamento e de obras de urbanização, com excepção dos previstos no Decreto-Lei n.º 69/90, de 2 de Março, são obrigatoriamente submetidos a inquérito público, pelo prazo de 30 dias, antes da sua aprovação pelos órgãos municipais competentes.
+
+2 - Os regulamentos a que se refere o n.º 1 são publicados no Diário da República.
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 26/96 - Diário da República n.º 177/1996, Série I-A de 1996-08-01](https://diariodarepublica.pt/dr/detalhe/lei/26-1996-407290), em vigor a partir de 1996-08-06
