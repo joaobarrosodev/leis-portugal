@@ -74,9 +74,11 @@ Art. 18.º Nesta entrevista, o júri, tendo em conta as provas já prestadas pel
 
 Art. 19.º Findas as entrevistas, o júri reunirá e escolherá de entre os candidatos os que considere aptos para o exercício do serviço diplomático, graduando-os em mérito relativo. A respectiva lista será transcrita em edital, assinado pelo presidente do júri, para sua imediata afixação em lugar conveniente do Ministério e posterior publicação no Diário da República.
 
-Art. 20 - 1 - Os candidatos considerados aptos serão chamados, segundo a ordem por que forem graduados, para preencherem as vagas existentes e as que venham a abrir-se no período de um ano, a contar da publicação no Diário da República da lista referida no artigo anterior.
+Art. 20.º - 1 - Os candidatos considerados aptos serão chamados, segundo a ordem por que forem graduados, para preencherem as vagas existentes e as que venham a abrir-se no período de três anos a contar da publicação no Diário da República da lista referida no artigo anterior.
 
-2 - No fim desse período de um ano, o concurso prescreve, não tendo os candidatos considerados aptos e que até então não hajam sido chamados por inexistência de vagas, qualquer direito à ocupação das que posteriormente se vierem a dar.
+2 - No fim desse período de três anos o concurso prescreve, não tendo os candidatos considerados aptos e que até então não hajam sido chamados por inexistência de vagas qualquer direito à ocupação das que posteriormente se vierem a dar.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 27/81](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/27-1981-579303), publicado em 1981-06-17.
 
 3 - Os candidatos não admitidos não terão quaisquer direitos emergentes do concurso.
 
