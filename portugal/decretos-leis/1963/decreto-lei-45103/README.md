@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1965-06-12 | Decreto-Lei n.º 46369 |
 | 1967-04-20 | Decreto-Lei n.º 47642 |
 | 1968-04-10 | Decreto-Lei n.º 48316 |
+| 1970-01-04 | Decreto-Lei n.º 49483 |

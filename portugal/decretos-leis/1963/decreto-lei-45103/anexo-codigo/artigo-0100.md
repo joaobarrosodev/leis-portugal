@@ -1,13 +1,19 @@
 ###### Artigo 100.º
 
-Os conhecimentos de cobrança serão entregues anualmente nas tesourarias da Fazenda Pública, nos prazos seguintes:
+Os conhecimentos de cobranças serão entregues anualmente nas tesourarias da Fazenda Pública, nos prazos seguintes:
 
-a) Até 15 de Dezembro, os que respeitarem à liquidação provisória de que trata o artigo 85.º;
+a) Até 20 de Junho, os que respeitarem à liquidação provisória da contribuição industrial, grupo A;
 
-b) Até 15 de Setembro, os referentes à correcção da liquidação provisória ou à liquidação prevista no artigo 86.º;
+b) Até 15 de Dezembro, os que respeitarem à liquidação provisória da contribuição industrial, grupo B;
 
-c) Até 20 de Março, os relativos à contribuição industrial grupo C.
+c) Até 15 de Setembro, os referentes à correcção da liquidação provisória ou à liquidação prevista no artigo 86.º;
+
+d) Até 20 de Março, os relativos à contribuição industrial, grupo C.
 
 § 1.º O tesoureiro da Fazenda Pública deverá expedir, até ao dia 25 de cada um dos meses indicados nas alíneas anteriores, os avisos para pagamento à boca do cofre.
 
 § 2.º Independentemente da expedição dos avisos, o tesoureiro anunciará previamente a abertura do cofre em editais expostos na tesouraria e na repartição de finanças e promoverá a divulgação do conteúdo desses editais através da imprensa.
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 49483 - Diário do Governo n.º 303/1969, Série I de 1969-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49483-1969-213067) As alterações feitas pelo Decreto-Lei n.º 49483, de 30 de dezembro, ao presente artigo, aplicar-se-ão à contribuição industrial do ano de 1969 e seguintes.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 49483 - Diário do Governo n.º 303/1969, Série I de 1969-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49483-1969-213067), em vigor a partir de 1970-01-04.
