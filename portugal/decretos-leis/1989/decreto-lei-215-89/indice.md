@@ -1,0 +1,151 @@
+# Decreto-Lei n.º 215/89
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Aprovação e entrada em vigor](artigo-0001.md)
+
+[Artigo 2.º — Regime transitório geral](artigo-0002.md)
+
+[Artigo 3.º — Procedimentos no regime transitório](artigo-0003.md)
+
+[Artigo 4.º — Obrigações emitidas em 1989](artigo-0004.md)
+
+[Artigo 5.º — Obrigações - imposto sobre as sucessões e doações por avença](artigo-0005.md)
+
+[Artigo 6.º — Crédito fiscal por investimento nos casos de falta ou insuficiência de colecta](artigo-0006.md)
+
+[Artigo 7.º — Crédito fiscal por investimento - investimento concluído em 1988 ou iniciado até 31 de Dezembro de 1988 e concluído em 1989](artigo-0007.md)
+
+[Artigo 8.º — Crédito fiscal por investimento - investimento iniciado até 31 de Dezembro de 1988 e em curso em 31 de Dezembro de 1989](artigo-0008.md)
+
+[Artigo 9.º — Retenção na fonte em casos de isenção total ou parcial](artigo-0009.md)
+
+[Artigo 10.º — Dispensa de retenção na fonte e retenção a título definitivo](artigo-0010.md)
+
+[Artigo 11.º — Alterações ao Código do IRS](artigo-0011.md)
+
+[Artigo 12.º — Alterações ao Código do IRC](artigo-0012.md)
+
+[Artigo 13.º — Regulamentação do Estatuto](artigo-0013.md)
+
+## Anexo — ESTATUTO DOS BENEFÍCIOS FISCAIS
+
+## Parte I — Das disposições gerais
+
+[Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
+
+[Artigo 2.º — Conceito de benefício fiscal e de despesa fiscal e respectivo controlo](anexo/artigo-0002.md)
+
+[Artigo 3.º — Desagravamentos fiscais que não são benefícios fiscais](anexo/artigo-0003.md)
+
+[Artigo 4.º — Benefícios fiscais automáticos e dependentes de reconhecimento](anexo/artigo-0004.md)
+
+[Artigo 5.º — Carácter genérico dos benefícios fiscais; respeito pela livre concorrência](anexo/artigo-0005.md)
+
+[Artigo 6.º — Fiscalização](anexo/artigo-0006.md)
+
+[Artigo 7.º — Sanções impeditivas, suspensivas ou extintas estranhas aos benefícios fiscais](anexo/artigo-0007.md)
+
+[Artigo 8.º — Declaração pelos interessados da cessação dos pressupostos dos benefícios fiscais](anexo/artigo-0008.md)
+
+[Artigo 9.º — Interpretação e integração das lacunas da lei](anexo/artigo-0009.md)
+
+[Artigo 10.º — Aplicação no tempo das normas sobre benefícios fiscais](anexo/artigo-0010.md)
+
+[Artigo 11.º — Constituição do direito aos benefícios fiscais](anexo/artigo-0011.md)
+
+[Artigo 12.º — Extinção dos benefícios fiscais](anexo/artigo-0012.md)
+
+[Artigo 13.º — Transmissão dos benefícios fiscais](anexo/artigo-0013.md)
+
+[Artigo 14.º — O princípio da iniciativa dos interessados](anexo/artigo-0014.md)
+
+[Artigo 15.º — Reconhecimento dos benefícios não controlados pela Administração](anexo/artigo-0015.md)
+
+## Parte II — Dos benefícios fiscais nos impostos sobre o rendimento
+
+### Capítulo I — Do sistema financeiro e mercado de capitais
+
+[Artigo 16.º — Pedido de reconhecimento autónomo, fiscalização e recursos](anexo/artigo-0016.md)
+
+[Artigo 17.º — Definição e efeitos da consulta prévia](anexo/artigo-0017.md)
+
+[Artigo 18.º — Mais-valias e menos-valias - reinvestimento dos valores de realização](anexo/artigo-0018.md)
+
+[Artigo 19.º — Fundos de investimento](anexo/artigo-0019.md)
+
+### Capítulo II — Das zonas francas
+
+[Artigo 20.º — Fundos de pensões e equiparáveis](anexo/artigo-0020.md)
+
+[Artigo 21.º — Fundos de poupança-reforma](anexo/artigo-0021.md)
+
+[Artigo 22.º — Caixas de crédito agrícola mútuo](anexo/artigo-0022.md)
+
+[Artigo 23.º — Sociedades de capital de risco](anexo/artigo-0023.md)
+
+[Artigo 24.º — Sociedades de desenvolvimento regional](anexo/artigo-0024.md)
+
+[Artigo 25.º — Sociedades de fomento empresarial](anexo/artigo-0025.md)
+
+[Artigo 26.º — Sociedades de gestão e investimento imobiliário](anexo/artigo-0026.md)
+
+[Artigo 27.º — Bancos de investimento e sociedades de investimento](anexo/artigo-0027.md)
+
+[Artigo 28.º — Sociedades financeiras de corretagem](anexo/artigo-0028.md)
+
+[Artigo 29.º — Clubes de investidores](anexo/artigo-0029.md)
+
+[Artigo 30.º — Empresas de seguros](anexo/artigo-0030.md)
+
+[Artigo 31.º — Acções cotadas em bolsa](anexo/artigo-0031.md)
+
+[Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
+
+[Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
+
+[Artigo 34.º — Mais-valias de acções](anexo/artigo-0034.md)
+
+[Artigo 35.º — Transformação de sociedades por quotas em sociedades anónimas](anexo/artigo-0035.md)
+
+[Artigo 36.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0036.md)
+
+[Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
+
+[Artigo 38.º — «Conta poupança-habitação»](anexo/artigo-0038.md)
+
+[Artigo 39.º — «Conta poupança-reformados»](anexo/artigo-0039.md)
+
+[Artigo 40.º — «Contas poupança-emigrantes» e outras](anexo/artigo-0040.md)
+
+[Artigo 41.º — Zona franca da Madeira e zona franca da ilha de Santa Maria](anexo/artigo-0041.md)
+
+[Artigo 42.º — Isenção do pessoal das missões diplomáticas e consulares e das organizações estrangeiras ou internacionais](anexo/artigo-0042.md)
+
+[Artigo 43.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0043.md)
+
+[Artigo 44.º — Deficientes](anexo/artigo-0044.md)
+
+[Artigo 45.º — Propriedade artística e literária](anexo/artigo-0045.md)
+
+[Artigo 46.º — Acordos de cooperação](anexo/artigo-0046.md)
+
+[Artigo 47.º — Estabelecimentos de ensino particular](anexo/artigo-0047.md)
+
+[Artigo 48.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0048.md)
+
+[Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
+
+[Artigo 50.º — Isenções](anexo/artigo-0050.md)
+
+[Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
+
+[Artigo 52.º — Prédios urbanos ampliados, melhorados ou adquiridos destinados à habitação](anexo/artigo-0052.md)
+
+[Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
+
+[Artigo 54.º — Prédios adquiridos através do sistema «poupança-emigrante»](anexo/artigo-0054.md)
+
+[Artigo 55.º — Famílias de baixos níveis de rendimento](anexo/artigo-0055.md)
+
+## Parte III — Dos benefícios fiscais na contribuição autárquica

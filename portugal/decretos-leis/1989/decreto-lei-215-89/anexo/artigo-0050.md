@@ -1,0 +1,37 @@
+###### Artigo 50.º — Isenções
+
+1 - Estão isentos de contribuição autárquica:
+
+a) Os Estados estrangeiros, quanto aos prédios destinados às respectivas representações diplomáticas ou consulares, quando haja reciprocidade;
+
+b) As instituições de segurança social e, bem assim, as instituições de previdência referidas no artigo 79.º da Lei n.º 28/84, de 14 de Agosto, quanto aos prédios ou partes de prédios destinados directamente à realização dos seus fins;
+
+c) As associações ou organizações de qualquer religião ou culto às quais seja reconhecida personalidade jurídica, quanto aos templos ou edifícios exclusivamente destinados ao culto ou à realização de fins não económicos com este directamente relacionados;
+
+d) Os partidos políticos, as associações sindicais e as associações de agricultores, de comerciantes, de industriais e de profissionais independentes, quanto aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+
+e) As pessoas colectivas de utilidade pública administrativa e as de mera utilidade pública, em relação aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+
+f) As instituições particulares de solidariedade social e as pessoas colectivas a elas legalmente equiparadas, em relação aos prédios ou parte de prédios destinados directamente à realização dos seus fins, salvo no que respeita às misericórdias, caso em que o benefício abrange quaisquer imóveis de que sejam proprietárias;
+
+g) As entidades licenciadas ou que venham a ser licenciadas para operar no âmbito institucional na zona franca da Madeira e da zona franca da ilha de Santa Maria, relativamente aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+
+h) Os estabelecimentos de ensino particular integrados no sistema educativo, quanto aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+
+i) As associações desportivas e as associações juvenis legalmente constituídas, em relação aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+
+j) Os prédios ou parte de prédios cedidos gratuitamente pelos respectivos proprietários ou usufrutuários a entidades públicas não sujeitas a contribuição autárquica enumeradas no artigo 9.º do respectivo Código, ou a entidades referidas nas alíneas anteriores, para o prosseguimento directo dos respectivos fins.
+
+2 - As isenções a que se refere o número anterior iniciam-se:
+
+a) Nas situações previstas nas alíneas a) a i), no ano, inclusive, em que o prédio ou parte do prédio for destinado aos fins nelas referidos ou, no caso das misericórdias, a partir do ano, inclusive, em que se constitua o seu direito de propriedade;
+
+b) No caso previsto na alínea j), no ano, inclusive, em que se verificar a cedência.
+
+3 - A isenção a que se refere a alínea a) do n.º 1 será reconhecida por despacho do Ministro das Finanças, a requerimento das entidades interessadas.
+
+4 - Nos restantes casos previstos neste artigo, a isenção será reconhecida pelo director-geral das Contribuições e Impostos, a requerimento devidamente documentado, que deverá ser apresentado pelos sujeitos passivos na repartição de finanças da área da situação do prédio, no prazo de 90 dias contados da verificação do facto determinante da isenção, salvo quanto às misericórdias, caso em que o direito à isenção será reconhecido oficiosamente, sempre que se verifique a inscrição na matriz em seu nome.
+
+5 - Nas situações abrangidas pela primeira parte do número anterior, se o pedido for apresentado para além do prazo referido, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da sua apresentação.
+
+6 - Os benefícios constantes das alíneas b) a j) do n.º 1 cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários ou usufrutuários dar cumprimento ao disposto no n.º 1 do artigo 14.º do Código da CA.
