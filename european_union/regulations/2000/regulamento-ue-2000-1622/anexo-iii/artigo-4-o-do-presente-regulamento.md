@@ -12,31 +12,41 @@ Clairette B
 
 Colombard B
 
+Csaba gyöngye B
+
+Cserszegi fűszeres B
+
 Freisa N
 
 Gamay N
 
-Gewuerztraminer Rs
+Gewürztraminer Rs
 
 Girò N
 
-Γλυκααρύτα (Glykerythra)
+Γλυκερίθρα (Glykerythra)
 
 Huxelrebe
+
+Irsai Olivér B
 
 Macabeu B
 
 Malvasia (todos)
 
-Mauzac branco et *rosé*
+Mauzac blanc and rosé
 
 Monica N
 
-Μοσχοοεσσλααρο (Moschofilero)
+Μοσχοφίλερο (Moschofilero)
 
-Mueller-Thurgau B
+Müller-Thurgau B
 
 Moscatel (todos)
+
+Nektár
+
+Pálava B
 
 Parellada B
 
@@ -48,8 +58,10 @@ Poulsard
 
 Prosecco
 
-Ροαεσστης (Roditis)
+Ροδίτης (Roditis)
 
 Scheurebe
 
 Torbato
+
+Zefír B

@@ -5,3 +5,5 @@
 Μαυροδάφνη Πατρών (Mavrodafne de Patras), Μαυροδάφνη Κεφαλληνίας (Mavrodafne de Cefalonia), Σητεία (Sitia), Σαντορίνη (Santorini), Δαφνές (Dafnis), Νεμέα (Nemeia).
 
 Pineau des Charentes ou pineau charentais, floc de Gascogne, macvin du Jura.
+
+Κουμανδαρία (Commandaria).

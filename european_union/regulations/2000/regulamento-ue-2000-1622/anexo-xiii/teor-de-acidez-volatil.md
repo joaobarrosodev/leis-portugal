@@ -48,7 +48,13 @@ b) *No que diz respeito aos vinhos franceses:*
 
 — L'Etoile, seguido da menção «vin de paille»,
 
-— Hermitage, seguido da menção «vin de paille»;
+— Hermitage, seguido da menção «vin de paille»,
+
+— Chaume-Premier cru des Coteaux du Layon,
+
+— Graves supérieurs,
+
+— Saussignac;
 
 — Vin de pays de Franche-Comté,
 
@@ -78,7 +84,17 @@ b) *No que diz respeito aos vinhos franceses:*
 
 — Vin de pays des côtes de Thau,
 
-— Vin de pays des coteaux de Murviel;
+— Vin de pays des coteaux de Murviel,
+
+— Vin de pays du Jardin de la France, excepto no caso dos vinhos produzidos na zona com direito à designação controlada de origem e nas zonas plantadas com a casta Chenin, nos departamentos de Maine-et-Loire e Indre-et-Loire,
+
+— Vin de pays Portes de Méditerranée,
+
+— Vin de pays des comtés rhodaniens,
+
+— Vin de pays des côtes de Thongue,
+
+— Vin de pays de la Côte Vermeille;
 
 — Banyuls,
 
@@ -116,7 +132,9 @@ b) *No que diz respeito aos vinhos franceses:*
 
 — Rivesaltes rancio,
 
-— Vin de Frontigan;
+— Vin de Frontigan,
+
+— Muscat du Cap Corse;
 
 c) *No que diz respeito aos vinhos italianos:*
 
@@ -134,34 +152,104 @@ c) *No que diz respeito aos vinhos italianos:*
 
 d) *No que diz respeito aos vinhos austríacos:*
 
-— em 30 miliequivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pelas menções «Beerenauslese» ou «Eiswein»,
+— em 30 mili-equivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pelas menções «Beerenauslese» ou «Eiswein», com excepção dos vinhos designados pela menção «Eiswein» provenientes da vindima de 2003,
 
-— em 40 miliequivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pelas menções «Ausbruch», «Trockenbeerenauslese» ou «Strohwein»;
+— em 40 mili-equivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pelas menções «Ausbruch», «Trockenbeerenauslese» ou «Strohwein», bem como para os vinhos designados pela menção «Eiswein» provenientes da vindima de 2003;
 
 e) *No que diz respeito aos vinhos originários do Reino Unido:*
 
 f) *No que diz respeito aos vinhos originários de Espanha:*
 
+— em 25 mili-equivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pela menção «vendimia tardía»,
+
+— em 35 mili-equivalentes por litro para os vqprd de uvas sobre amadurecidas com direito à denominação de origem «Ribeiro»;
+
 g) *No que diz respeito aos vinhos originários do Canadá:*
 
-g) *No que diz respeito aos vinhos húngaros:*
+h) *No que diz respeito aos vinhos húngaros:*
 
-25 miliequivalentes por litro para os seguintes vqprd:
+em 25 mili-equivalentes por litro para os seguintes vqprd:
 
-— «Tokaji máslás»,
+— Tokaji máslás,
 
-— «Tokaji fordítás»,
+— Tokaji fordítás,
 
-— «Aszúbor»,
+— aszúbor,
 
-— «Töppedt szőlőből készült bor»,
+— töppedt szőlőből készült bor,
 
-— «Tokaji édes szamorodni».
+— Tokaji szamorodni,
 
-35 miliequivalentes por litro para os seguintes v.q.p.r.d.:
+— késői szüretelésű bor,
 
-— «Tokaji aszú»,
+— válogatott szüretelésű bor;
 
-— «Tokaji aszúeszencia»,
+em 35 mili-equivalentes por litro para os seguintes vqprd:
 
-— «Tokaji eszencia».
+— Tokaji aszú,
+
+— Tokaji aszúeszencia,
+
+— Tokaji eszencia;
+
+i) *No que diz respeito aos vinhos checos:*
+
+em 30 mili-equivalentes por litro para os vqprd designados pelas menções «výběr z bobulí» e «ledové víno»,
+
+em 35 mili-equivalentes por litro para os vqprd designados pelas menções «slámové víno» e «výběr z cibéb»;
+
+j) *No que diz respeito aos vinhos gregos:*
+
+em 30 mili-equivalentes por litro para os seguintes vqprd com um título alcoométrico volúmico total igual ou superior a 13 % vol e um teor de açúcares residuais de pelo menos 45 g/l:
+
+— Samos (Σάμος),
+
+— Rhodes (Ρόδος),
+
+— Patras (Πάτρα),
+
+— Rio Patron (Ρίο Πατρών),
+
+— Cephalonie (Κεφαλονιά),
+
+— Limnos (Λήμνος),
+
+— Sitia (Σητεία),
+
+— Santorini (Σαντορίνη),
+
+— Nemea (Νεμέα),
+
+— Daphnes (Δαφνές);
+
+k) *No que diz respeito aos vinhos cipriotas:*
+
+em 25 mili-equivalentes por litro para os vlqprd «Κουμανδαρία» (Commandaria);
+
+l) *No que diz respeito aos vinhos eslovacos:*
+
+em 25 mili-equivalentes por litro para os seguintes vqprd:
+
+— tokajské samorodné;
+
+em 35 mili-equivalentes por litro para:
+
+— tokajský výber;
+
+m) *No que diz respeito aos vinhos eslovenos:*
+
+em 30 mili-equivalentes por litro para os seguintes vqprd:
+
+— vrhunsko vino ZGP — jagodni izbor,
+
+— vrhunsko vino ZGP — ledeno vino;
+
+em 35 mili-equivalentes por litro para os seguintes vqprd:
+
+— vrhunsko vino ZGP — suhi jagodni izbor;
+
+n) *No que diz respeito aos vinhos luxemburgueses:*
+
+— em 25 mili-equivalentes por litro para os vqprd luxemburgueses que reúnam as condições para poderem ser designados pela menção «vendanges tardives»,
+
+— em 30 mili-equivalentes por litro para os vqprd luxemburgueses que reúnam as condições para poderem ser designados pelas menções «vin de paille» e «vin de glace».

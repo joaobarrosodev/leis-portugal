@@ -11,3 +11,5 @@ Málaga Vino dulce
 Montilla-Moriles Vino generoso de licor
 
 Aleatico di Gradoli, Giro di Cagliari, Malvasia delle Lipari, Malvasia di Cagliari, Moscato passito di Pantelleria.
+
+Κουμανδαρία (Commandaria).
