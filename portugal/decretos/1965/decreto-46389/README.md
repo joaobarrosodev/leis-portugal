@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-06-14 | Decreto n.º 46389 |
+| 1973-05-16 | leis-portugal (ato por identificar) |
