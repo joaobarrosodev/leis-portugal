@@ -1,3 +1,0 @@
-###### Artigo 16o
-
-A Comissão criará, sob os seus auspícios, um comité científico, técnico e económico das pescas. Esse comité será consultado periodicamente e elaborará um relatório anual sobre a situação dos recursos haliêuticos e a evolução das actividades de pesca, tendo em conta os aspectos biológicos e técnicos. O comité deverá apresentar relatórios sobre as implicações económicas da situação dos recursos haliêuticos e relatórios anuais sobre os trabalhos realizados e os trabalhos necessários, no âmbito do disposto na alínea a) do artigo 41o do Tratado, em matéria de investigação científica e técnica no sector da pesca e da aquicultura.
