@@ -1,4 +1,4 @@
-###### Artigo 31.º
+###### Artigo 37.º
 
 1 - A Assembleia funciona em reuniões plenárias e em comissões.
 

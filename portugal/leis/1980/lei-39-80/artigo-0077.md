@@ -1,4 +1,4 @@
-###### Artigo 50.º
+###### Artigo 63.º
 
 1 - Os departamentos regionais denominam-se Secretarias Regionais e são dirigidos por um Secretário Regional, sem prejuízo do n.º 2 do artigo 48.º
 

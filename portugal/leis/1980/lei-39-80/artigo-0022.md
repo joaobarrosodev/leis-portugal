@@ -1,4 +1,4 @@
-###### Artigo 90.º
+###### Artigo 104.º
 
 1 - Os bens do domínio público situados no arquipélago, pertencentes ao Estado, bem como aos antigos distritos autónomos, integram o domínio público da Região.
 

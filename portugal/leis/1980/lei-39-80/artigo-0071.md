@@ -1,4 +1,4 @@
-###### Artigo 33.º
+###### Artigo 40.º
 
 1 - A Assembleia Regional considera-se constituída em reunião plenária achando-se presente a maioria do número legal dos seus membros.
 

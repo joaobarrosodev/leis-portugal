@@ -1,4 +1,4 @@
-###### Artigo 75.º
+###### Artigo 88.º
 
 1 - Haverá quadros regionais de funcionalismo nos diversos departamentos dependentes do Governo Regional, e quadros únicos interdepartamentais nos serviços, funções e categorias em que tal seja conveniente.
 

@@ -1,4 +1,4 @@
-###### Artigo 46.º
+###### Artigo 59.º
 
 1 - A orientação geral do Governo Regional será definida em Conselho.
 

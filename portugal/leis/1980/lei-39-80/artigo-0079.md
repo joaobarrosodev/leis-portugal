@@ -1,4 +1,4 @@
-###### Artigo 48.º
+###### Artigo 61.º
 
 1 - O Presidente do Governo Regional representa o mesmo, coordena o exercício das funções deste e convoca e dirige as respectivas reuniões.
 

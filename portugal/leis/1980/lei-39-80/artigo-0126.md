@@ -1,4 +1,4 @@
-###### Artigo 73.º
+###### Artigo 86.º
 
 1 - A organização administrativa regional deve reger-se pelos princípios da descentralização e da desconcentração de serviços.
 

@@ -1,4 +1,4 @@
-###### Artigo 66.º
+###### Artigo 81.º
 
 Compete ao Conselho de Ilha:
 

@@ -1,11 +1,19 @@
-###### Artigo 41.º
+###### Artigo 48.º
 
 1 - Implicam a demissão do Governo Regional:
 
-a) A rejeição do seu Programa pela Assembleia Regional;
+a) O início de nova legislatura;
 
-b) A não aprovação de uma moção de confiança;
+b) A aceitação pelo Ministro da República do pedido de exoneração apresentado pelo Presidente do Governo Regional;
 
-c) A aprovação, no decurso da mesma sessão legislativa, de duas moções de censura com, pelo menos, trinta dias de intervalo.
+c) A morte ou impossibilidade física duradoura do Presidente do Governo Regional;
+
+d) A rejeição do programa do Governo;
+
+e) A não aprovação de uma moção de confiança;
+
+f) A aprovação de uma moção de censura por maioria absoluta dos deputados em efectividade de funções.
 
 2 - Em caso de demissão, os membros do Governo cessante permanecerão em funções até à posse do novo Governo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31

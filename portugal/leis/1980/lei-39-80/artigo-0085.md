@@ -1,4 +1,4 @@
-###### Artigo 40.º
+###### Artigo 47.º
 
 1 - Por iniciativa de, pelo menos, um quarto dos seus membros em efectividade de funções, poderá a Assembleia Regional votar moções de censura ao Governo Regional sobre a execução do seu Programa ou assunto relevante de interesse regional.
 

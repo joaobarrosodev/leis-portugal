@@ -1,4 +1,4 @@
-###### Artigo 34.º
+###### Artigo 41.º
 
 1 - As comissões consideram-se em condições de funcionar com a presença da maioria do número regimental dos seus membros.
 

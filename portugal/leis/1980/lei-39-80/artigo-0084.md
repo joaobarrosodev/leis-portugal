@@ -1,3 +1,5 @@
-###### Artigo 62.º
+###### Artigo 46.º
 
-A participação nas negociações de tratados e acordos internacionais que digam respeito à Região realizar-se-á através de representação efectiva na delegação nacional que negociar o tratado ou acordo, bem como nas respectivas comissões de execução ou fiscalização.
+1 - O Governo Regional pode solicitar, por uma ou mais vezes, à Assembleia Regional a aprovação de um voto de confiança sobre qualquer assunto de relevante interesse para a Região ou sobre a sua actuação.
+
+2 - A recusa de aprovação de propostas de decreto regional apresentadas pelo Governo não envolve, de per si, recusa de confiança.

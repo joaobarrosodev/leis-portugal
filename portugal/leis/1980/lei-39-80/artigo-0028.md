@@ -1,13 +1,9 @@
-###### Artigo 23.º
+###### Artigo 16.º
 
-1 - Perdem o mandato os Deputados que:
+1 - Os Deputados são eleitos por listas apresentadas pelos partidos políticos, isoladamente ou em coligação, concorrentes em cada círculo eleitoral, e contendo um número de candidatos efectivos igual ao dos mandatos atribuídos ao respectivo círculo, além de suplentes em número não superior a cinco.
 
-a) Incorrerem em qualquer das incapacidades ou incompatibilidades previstas na Lei Eleitoral;
+2 - As listas podem integrar cidadãos não inscritos nos respectivos partidos.
 
-b) Sem motivo justificado, não tomarem assento na Assembleia até à décima reunião, ou deixarem de comparecer a dez reuniões consecutivas do Plenário ou das Comissões ou derem quinze faltas interpoladas na mesma sessão legislativa;
+3 - Ninguém pode ser candidato por mais de um círculo eleitoral ou figurar em mais de uma lista.
 
-c) Se inscreverem, candidatarem ou assumirem funções em partido diverso daquele pelo qual foram apresentados ao sufrágio;
-
-d) Forem judicialmente condenados por participação em organizações de ideologia fascista.
-
-2 - A perda do mandato será declarada pelo Presidente da Assembleia, ouvida a Mesa, sem prejuízo do direito de recurso para o Plenário.
+4 - No apuramento dos resultados aplicar-se-á, dentro de cada círculo, o sistema de representação proporcional e o método da média mais alta de Hondt. Os mandatos que couberem a cada lista serão conferidos aos respectivos candidatos pela ordem de precedência indicada na declaração de candidatura.
