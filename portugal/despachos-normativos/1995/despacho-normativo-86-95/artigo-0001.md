@@ -17,3 +17,7 @@ Pequenos projectos de modernização empresarial, do Regime de Apoio a PME de Me
 b) Regime de Apoio a Entidades de Assistência Técnica, do Sistema de Incentivos a Serviços de Apoio à Indústria;
 
 c) Projectos mobilizadores para o desenvolvimento tecnológico.
+
+4 - São susceptíveis de apoio no âmbito do PRODIBETA os pequenos projectos de modernização empresarial, do Regime de Apoio a PME de Menor Dimensão, localizados nas regiões abrangidas pelo Sistema de Incentivos Regionais (SIR), criado pelo [Decreto-Lei n.º 193/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1994-299446), de 19 de Julho, e pelo Sistema de Incentivos ao Desenvolvimento Empresarial da Região Autónoma da Madeira (SIDERAM), criado pelo [Decreto Legislativo Regional n.º 2/96/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1996-620079), de 13 de Fevereiro.
+
+> Alterado pelo/a [Despacho Normativo n.º 25/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1999-321948), publicado em 1999-05-12.
