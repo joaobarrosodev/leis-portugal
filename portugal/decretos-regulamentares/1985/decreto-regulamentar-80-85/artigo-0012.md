@@ -1,0 +1,3 @@
+###### Artigo 12.º — Regimes equiparados ao regime não contributivo
+
+As pensões e prestações equivalentes de nula ou reduzida base contributiva a cargo do Centro Nacional de Pensões, designadamente as respeitantes à extinta Caixa de Previdência da Câmara dos Despachantes Oficiais, às extintas Caixa de Previdência do Pessoal da Casa Agrícola Santos Jorge, Associação de Socorros Mútuos na Inabilidade, Caixa da Marinha Mercante (antigas associações) e ao extinto Grémio dos Industriais de Fósforos, bem como as pensões atribuídas por aplicação dos regulamentos especiais da Caixa de Previdência dos Profissionais de Espectáculos, são actualizadas para o valor fixado no artigo 10.º
