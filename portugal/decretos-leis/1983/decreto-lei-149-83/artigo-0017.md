@@ -1,5 +1,5 @@
 ###### Artigo 17.º
 
-1 - Os emolumentos a cobrar por certidões, cópias e fotocópias são os constantes das tabelas oficiais estabelecidas para os registos civil e do notariado.
+O preço dos bens e serviços prestados pelos arquivos distritais serão remunerados segundo critérios e tabelas a aprovar por despacho conjunto dos Ministros das Finanças e da Cultura, sob proposta do Instituto dos Arquivos Nacionais/Torre do Tombo.
 
-2 - Quando haja lugar a busca por falta de elementos de informação do requerente, os emolumentos a cobrar serão acrescidos da taxa de 50% sobre o valor dos documentos referidos no número anterior.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 248/2003 - Diário da República n.º 233/2003, Série I-A de 2003-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2003-482575), em vigor a partir de 2003-10-13

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1983-04-05 | Decreto-Lei n.º 149/83 |
 | 1985-07-01 | Decreto-Lei n.º 206/85 |
+| 2003-10-13 | Decreto-Lei n.º 248/2003 |
