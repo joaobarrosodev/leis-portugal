@@ -4,17 +4,21 @@ Art. 6.º O Comando-Geral da Polícia de Segurança Pública é constituído por
 
 § único. O comandante-geral é coadjuvado por um 2.º comandante-geral. Junto deste e na sua dependência directa haverá uma inspecção técnica e de instrução e um gabinete de estudos, o qual inclui uma secção de contencioso, a biblioteca e um serviço de relações públicas.
 
-Art. 7.º A inspecção administrativa assegura a inspecção dos serviços administrativos do Comando-Geral e dos diferentes comandos da corporação.
+Art. 7.º A Inspecção Administrativa assegura a inspecção dos Serviços Administrativos do Comando-Geral, dos diferentes comandos e dos Serviços Sociais.
+
+> Alterado pelo/a [Decreto-Lei n.º 467/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/467-1974-473286), publicado em 1974-09-20.
 
 Art. 8. À secretaria-geral incumbe dar andamento aos assuntos relativos à entrada e expediente de toda a correspondência, publicação da ordem de serviço do Comando-Geral, organização do ficheiro sobre legislação e do copiador geral, às apresentações e marchas do pessoal, à organização do arquivo do Comando-Geral e ainda outros serviços não especificados de que for encarregada pelo mesmo Comando.
 
 § único. A secretaria-geral é chefiada por um comandante de secção ou comissário-chefe, nomeado pelo comandante-geral.
 
-Art. 9.º Incumbem às repartições do Comando-Geral as funções seguintes:
+Art. 9.º - 1. Incumbem às repartições do Comando-Geral as funções seguintes:
 
-1.º À 1.ª Repartição - dar andamento aos assuntos respeitantes ao pessoal, aos serviços de justiça, aos serviços sociais, e bem assim assegurar o movimento e escrituração dos solípedes, bovídeos e canídeos pertencentes à corporação. A 1.ª Repartição tem duas secções, às quais incumbe:
+À 1.ª Repartição - dar andamento aos assuntos respeitantes ao pessoal, aos Serviços de Justiça e assegurar o movimento e escrituração dos solípedes, bovídeos e canídeos pertencentes à corporação. A 1.ª Repartição tem duas secções, às quais incumbe:
 
-a) 1.ª Secção (Administração do pessoal e serviços) - todos os assuntos relativos ao movimento e escrituração do pessoal, informações e ficheiro geral do mesmo; os assuntos respeitantes ao moral e bem-estar do pessoal, tais como assistência religiosa, actividades recreativas, coordenação com a Cruz Vermelha Portuguesa e Movimento Nacional Feminino e contactos com os serviços de saúde; os assuntos relativos ao serviço de justiça e aos serviços sociais da Polícia e ainda os funerais e o registo de sepulturas;
+a) 1.ª Secção (Administração do pessoal e serviços) - todos os assuntos relativos ao movimento e escrituração do pessoal, informações e ficheiro geral do mesmo;
+
+> Alterado pelo/a [Decreto-Lei n.º 467/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/467-1974-473286), publicado em 1974-09-20.
 
 b) 2.ª Secção (Registo e escrituração de animais) - todos os assuntos relativos ao movimento e escrituração dos solípedes, bovídeos e canídeos em carga ao património da corporação e ao ficheiro geral respectivo.
 
@@ -42,19 +46,19 @@ c) 3.ª Secção (Contratos) - o preenchimento das formalidades legais respeitan
 
 d) 4.ª Secção - o expediente e o arquivo.
 
-Art. 10.º O Comando-Geral tem seis serviços, aos quais incumbe:
+Art. 10.º O Comando-Geral tem cinco serviços, aos quais incumbe:
 
-1.º Serviços de material (S. M. G. A.) - a superintendência e responsabilidade da recepção, estudo, manutenção, distribuição e movimento de carga do material de guerra e de aquartelamento, e bem assim, como actividade complementar, a superintendência nas oficinas que não estejam a cargo de outros serviços;
+1.º Serviços de material (SMAG) - a superintendência e responsabilidade da recepção, estudo, manutenção, distribuição e movimento de carga do material de guerra e de aquartelamento, e bem assim, como actividade complementar, a superintendência nas oficinas que não estejam a cargo de outros serviços;
 
-2.º Serviço auto (S. A.) - a superintendência e responsabilidade da recepção, manutenção, distribuição e movimento de carga do material rolante e flutuante, a preparação dos respectivos condutores, mecânicos e ajudantes de mecânico para o serviço da corporação e ainda as oficinas de manutenção daquele material;
+2.º Serviço auto (SA) - a superintendência e responsabilidade da recepção, manutenção, distribuição e movimento de carga do material rolante e flutuante, a preparação dos respectivos condutores, mecânicos e ajudantes de mecânico para o serviço da corporação e ainda as oficinas de manutenção daquele material;
 
-3.º Serviço de transmissões e obras (S. T. O.) - o estabelecimento, exploração e conservação da rede telefónica e telegráfica; os assuntos relativos à conservação de quartéis e cadastro de imóveis directamente afectos à Polícia de Segurança Pública; o comando, produção, distribuição e fiscalização dos sistemas de cifra, bem como as oficinas de manutenção do material de transmissões e electrónico;
+3.º Serviço de transmissões e obras (STO) - o estabelecimento, exploração e conservação da rede telefónica e telegráfica; os assuntos relativos à conservação de quartéis e cadastro de imóveis directamente afectos à Polícia de Segurança Pública; o comando, produção, distribuição e fiscalização dos sistemas de cifra, bem como as oficinas de manutenção do material de transmissões e electrónico;
 
-4.º Serviço de saúde (S. S.) - a assistência ao pessoal e famílias, a preparação de ajudantes de enfermeiro e primeiros socorristas para o serviço da Polícia de Segurança Pública e ainda a assistência aos solípedes, bovídeos e canídeos da corporação;
+4.º Serviços de saúde (SS) - a assistência ao pessoal e famílias, a preparação de ajudantes de enfermeiro e primeiros socorristas para o serviço da Polícia de Segurança Pública e ainda a assistência aos solípedes, bovídeos e canídeos da corporação;
 
-5.º Serviço social - promover, moral e materialmente, a satisfação das necessidades de ordem social e de previdência dos componentes da Polícia de Segurança Pública de Angola e contribuir para a manutenção de um estado de espírito elevado do seu pessoal, podendo ter a seu cargo cantinas, barbearias, oficinas de alfaiataria, sapataria e outras que forem julgadas convenientes;
+5.º Serviços de justiça (SJ) - todos os assuntos relativos à justiça e disciplina.
 
-6.º Serviço de justiça (S. J.) - todos os assuntos relativos à justiça e disciplina.
+> Alterado pelo/a [Decreto-Lei n.º 467/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/467-1974-473286), publicado em 1974-09-20.
 
 Art. 11.º No Comando-Geral funcionará uma junta de inspecção de recrutamento, constituída por:
 
