@@ -104,7 +104,9 @@ Art. 4.º Os mapas III, IV, VI e VIII anexos à Reforma Aduaneira são substitu�
 
 Art. 5.º São considerados investidos na categoria de preparador os actuais manipuladores dos quadros do pessoal do laboratório.
 
-Art. 6.º É eliminado o artigo 500.º da Reforma Aduaneira.
+Art. 6.º É eliminado o artigo 501.º da Reforma Aduaneira.
+
+> Alterado pelo/a [Rectificação](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-421236), publicado em 1973-07-03.
 
 Art. 7.º Na satisfação dos encargos com pessoal resultantes da execução deste diploma poderão ser utilizadas as disponibilidades das verbas orçamentais consignadas ao pagamento do pessoal dos quadros aprovados da Direcção-Geral das Alfândegas.
 
