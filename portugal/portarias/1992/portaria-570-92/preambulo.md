@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Alcanede, município de Santarém, com uma área de 1870,75 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Alcanede, município de Santarém, com a área de 1099,9895 ha.
+
+> Alterado pelo/a [Portaria n.º 576/98](https://diariodarepublica.pt/dr/detalhe/portaria/576-1998-445322), publicado em 1998-08-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 576/98](https://diariodarepublica.pt/dr/detalhe/portaria/576-1998-445322), publicado em 1998-08-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores do Xartinho e Mata do Rei (registo da Direcção-Geral das Florestas n.º 3.704.90), com sede em Sítio do Xartinho, Alcanede, a zona de caça associativa do Xartinho e Mata do Rei (processo n.º 906 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Maio de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/145b00/30333033.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/08/193b00/42074208.pdf)
