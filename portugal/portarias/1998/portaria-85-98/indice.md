@@ -2,6 +2,20 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[3.º](3.md)
+
+[4.º](4.md)
+
+[5.º](5.md)
+
+[6.º](6.md)
+
+[7.º](7.md)
+
 [Assinatura](assinatura.md)
 
 ## REGULAMENTO DE APLICAÇÃO DO REGIME DE AJUDAS ÀS MEDIDAS AGRO-AMBIENTAIS
@@ -18,7 +32,9 @@
 
 [Artigo 5.º — Cobertura orçamental](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0005.md)
 
-### Capítulo II — Grupo I - diminuição dos efeitos poluentes na agricultura
+### Capítulo II — Grupo I - diminuição dos efeitos poluentes da agricultura
+
+> Retificado pelo/a [Declaração de Rectificação n.º 9-M/98 - Diário da República n.º 100/1998, 2º Suplemento, Série I-B de 1998-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-m-1998-668501), em vigor a partir de 1998-04-30
 
 #### Secção I — Disposições gerais
 
@@ -119,6 +135,8 @@
 [Artigo 43.º — Revogação por acordo](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0043.md)
 
 [Artigo 44.º — Transmissão da exploração](regulamento-de-aplicacao-do-regime-de-ajudas-as-medidas-agro/artigo-0044.md)
+
+[Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
 
