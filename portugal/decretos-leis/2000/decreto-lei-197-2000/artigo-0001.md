@@ -4,4 +4,4 @@
 
 2 - O presente decreto-lei não se aplica aos militares com patente de capitão-de-mar-e-guerra ou de coronel abrangidos pela Lei n.º 15/92, de 5 de Agosto, nem aos militares abrangidos pelo Decreto-Lei n.º 330/84, de 15 de Outubro.
 
-3 - O presente decreto-lei não se aplica ainda aos militares cuja situação militar tenha sido objecto de sentença transitada em julgado.
+> Alterado pelo/a [Lei n.º 29/2000 - Diário da República n.º 276/2000, Série I-A de 2000-11-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2000-599719), em vigor a partir de 2000-12-04
