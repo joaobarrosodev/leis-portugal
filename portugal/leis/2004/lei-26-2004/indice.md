@@ -1,0 +1,33 @@
+# Lei n.º 26/2004
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
+
+[Artigo 2.º — Modalidades](artigo-0002.md)
+
+[Artigo 3.º — Entidades beneficiárias](artigo-0003.md)
+
+[Artigo 4.º — Mecenas](artigo-0004.md)
+
+[Artigo 5.º — Acreditação](artigo-0005.md)
+
+[Artigo 6.º — Processo de acreditação](artigo-0006.md)
+
+[Artigo 7.º — Reconhecimento por despacho conjunto](artigo-0007.md)
+
+### Capítulo II — Incentivos fiscais
+
+[Artigo 8.º — Imposto sobre o rendimento das pessoas colectivas](artigo-0008.md)
+
+[Artigo 9.º — Imposto sobre o rendimento das pessoas singulares](artigo-0009.md)
+
+[Artigo 10.º — Imposto sobre o valor acrescentado](artigo-0010.md)
+
+[Artigo 11.º — Valor dos donativos em espécie](artigo-0011.md)
+
+### Capítulo III — Incentivos não fiscais
+
+[Artigo 12.º — Rede Nacional do Mecenato Científico](artigo-0012.md)
