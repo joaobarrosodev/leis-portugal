@@ -48,6 +48,10 @@ Instituto Português de Oncologia - Centro Regional de Oncologia de Coimbra.
 
 Instituto Português de Oncologia - Centro Regional de Oncologia do Porto.
 
+Instituto de Oftalmologia do Dr. Gama Pinto.
+
+> Aditado pelo/a [Declaração de Rectificação n.º 184/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/184-1994-533198), publicado em 1994-10-31.
+
 Serviços autónomos diversos
 
 Instituto de Genética Médica do Doutor Jacinto de Magalhães.
