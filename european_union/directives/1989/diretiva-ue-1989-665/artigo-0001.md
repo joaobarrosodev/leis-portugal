@@ -1,0 +1,7 @@
+###### Artigo 1º
+
+1. Os Estados-membros tomarão as medidas necessárias para garantir que, no que se refere aos processos de adjudicação de contratos de direito público abrangidos pelo âmbito de aplicação das Directivas 71/305/CEE e 77//62/CEE, as decisões tomadas pelas entidades adjudicantes possam ser objecto de recursos eficazes e, sobretudo, tão rápidos quanto possível, nas condições previstas nos artigos seguintes e, nomeadamente, no nº 7 do artigo 2º, com base em que essas decisões tenham violado o direito comunitário em matéria de contratos de direito público ou as normas nacionais que transpõem esse direito.
+
+2. Os Estados-membros velarão por que não exista qualquer discriminação entre as empresas que estejam em condições de invocar um prejuízo no âmbito de um processo de atribuição de um contrato devido à distinção feita na presente directiva entre as normas nacionais que transpõem o direito comunitário e as outras normas nacionais.
+
+3. Os Estados-membros garantirão que os processos de recurso sejam acessíveis, de acordo com as regras que os Estados-membros podem determinar, pelo menos a qualquer pessoa que esteja ou tenha estado interessada em obter um determinado contrato de fornecimento público ou de obras públicas e que tenha sido ou possa vir a ser lesada por uma alegada violação. Os Estados-membros podem em particular exigir que a pessoa que pretenda utilizar tal processo tenha informado previamente a entidade adjudicante da alegada violação e da sua intenção de interpor recurso.
