@@ -4,10 +4,12 @@
 
 2 - O prazo referido no número anterior é reduzido a um ano no caso de a estação difusora ser co-produtora da obra.
 
-3 - A distribuição ou exibição pública de videogramas que sejam cópia de obra cinematográfica só pode ter lugar decorrido um ano após a data do início da rspectiva exploração em sala.
+3 - A distribuição ou exibição pública de videogramas que sejam cópia de obra cinematográfica só pode ter lugar decorrido um ano após a data do início da respectiva exploração em sala.
 
 4 - Os prazos previstos nos números anteriores podem ser reduzidos aé metade, mediante acordo entre a estação televisiva ou o editor videográfico e os titulares dos direitos sobre a obra.
 
 5 - O disposto nos n.os 1 e 2 não obsta a que as obras cinematográficas não exibidas em sala sejam directamente exploradas no mercado televisivo.
 
 6 - A aplicação da hipótese prevista no número anterior aos filmes que tenham beneficiado de assistência financeira do IPC carece de acordo expresso deste.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 257/93 - Diário da República n.º 304/1993, 6º Suplemento, Série I-A de 1993-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/257-1993-430421)

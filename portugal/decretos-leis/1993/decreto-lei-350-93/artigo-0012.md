@@ -8,4 +8,6 @@ b) O sistema de apoio financeiro directo, que completa os contributos financeiro
 
 c) O sistema de apoio financeiro selectivo, que atende ao conteúdo da produção, às suas propostas estéticas, técnicas e artísticas.
 
-2 - Os sistemas de apoio financeiros referidos no número anterior são aplicados predominantemente a produções em suporte filme e que prioritariamente se destinem à exibição em salas de cinema.
+2 - Os sistemas de apoio financeiro referidos no número anterior são aplicados predominantemente a produções em suporte filme e que prioritariamente se destinem à exibição em salas de cinema.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 257/93 - Diário da República n.º 304/1993, 6º Suplemento, Série I-A de 1993-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/257-1993-430421), em vigor a partir de 1993-12-31

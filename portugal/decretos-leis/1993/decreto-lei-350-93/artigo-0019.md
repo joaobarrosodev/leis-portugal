@@ -4,4 +4,6 @@
 
 2 - A licença de distribuição tem por finalidade definir a classificação da obra e as advertências obrigatórias que devem ser incluídas na sua promoção junto do público.
 
-3 - Não estão sujeitas a visto as exibições com carácter excepcional de obras cinematográficas por entidades sem fins lucrativos e as levadas a efeito por instituições que tenham por objecto a divulgação do filme ou produção audiovisual como veículo de cultura.
+3 - Não estão sujeitas a licença de distribuição as exibições com carácter excepcional de obras cinematográficas por entidades sem fins lucrativos e as levadas a efeito por instituições que tenham por objecto a divulgação do filme ou produção audiovisual como veículo de cultura.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 257/93 - Diário da República n.º 304/1993, 6º Suplemento, Série I-A de 1993-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/257-1993-430421), em vigor a partir de 1993-12-31
