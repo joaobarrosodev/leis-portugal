@@ -37,3 +37,7 @@
 [Artigo 17.º — (Situações excepcionais)](artigo-0017.md)
 
 [Artigo 18.º — (Dúvidas)](artigo-0018.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Da TABELA I à TABELA IV](anexo/anexo.md)

@@ -24,8 +24,10 @@ c) Avaliação positiva pela comissão de avaliação, nos termos previstos nos 
 
 d) Apresentação e discussão de trabalho preparado para o efeito, o qual será considerado na avaliação a que se refere a alínea anterior.
 
-4 - Em casos excepcionais devidamente fundamentados, poderá ser considerado como exercício de funções de administração hospitalar, por despacho do Ministro dos Assuntos Sociais, com parecer favorável do Departamento de Recursos Humanos, o exercício de cargos dirigentes em serviços do Ministério dos Assuntos Sociais cujo conteúdo funcional corresponda especificamente à formação que decorre do currículo do curso de Administração Hospitalar.
+4 - (Revogado.)
 
-5 - O tempo de serviço prestado nos termos do número anterior, e para efeitos dos períodos referidos nas alíneas a) do n.º 1, b) do n.º 2 e b) do n.º 3 deste artigo, é considerado até ao limite de dois terços dos respectivos módulos.
+5 - (Revogado.)
 
 6 - A atribuição dos graus será feita por despacho do Ministro dos Assuntos Sociais, publicado no Diário da República, com efeitos a partir da data em que se verificaram as condições referidas na alínea b) do n.º 2 do artigo 7.º e nas alíneas a) do n.º 1 do artigo 8.º e b) dos n.os 2 e 3 do mesmo artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 178/87 - Diário da República n.º 91/1987, Série I de 1987-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1987-666320), em vigor a partir de 1987-04-25
