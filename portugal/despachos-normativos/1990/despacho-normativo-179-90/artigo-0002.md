@@ -6,7 +6,7 @@ a) Demonstrar que possuem capacidade técnico-científica, económica, financeir
 
 b) Comprovar que dispõem de contabilidade adequada às analises requeridas para apreciação e acompanhamento dos projectos;
 
-c) Comprovar que não são devedores ao Estado de quaisquer contribuições, impostos, quotizações e outras importâncias ou que o seu pagamento está assegurado, sendo dispensadas do cumprimento desta obrigação as entidades legalmente constituídas nos 90 dias anteriores à data de candidatura;
+c) Comprovar que não são devedores ao Estado e à Segurança Social de quaisquer contribuições, impostos, quotizações e outras importâncias ou que o seu pagamento está assegurado, sendo dispensadas do cumprimento desta obrigação as sociedades constituídas nos 90 dias anteriores à candidatura.
 
 d) Comprovar terem requerido o registo para efeitos do cadastro industrial ou comprometerem-se a requerê-lo no prazo de 30 dias, quando aplicável.
 
@@ -21,3 +21,5 @@ c) Apresentar financiamento adequado por forma a que o equilíbrio financeiro do
 d) Ter início após a data de apresentação da candidatura, com excepção da aquisição do terreno e da realização de estudos prévios.
 
 3 - Para os efeitos da alínea d) do número anterior, considera-se início do projecto a data da factura mais antiga relativa a pagamentos efectuados no âmbito do mesmo.
+
+> Alterado pelo/a [Despacho Normativo n.º 100/91](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/100-1991-609660), publicado em 1991-05-09.
