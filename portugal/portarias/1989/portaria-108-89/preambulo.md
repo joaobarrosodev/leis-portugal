@@ -168,9 +168,11 @@ b) Os estudantes inscritos no território de Macau [alínea i) do n.º 4.º], qu
 
 Data de realização da prova
 
-1 - A primeira chamada da prova terá lugar no dia 31 de Março de 1989.
+1 - A primeira chamada da prova terá lugar no dia 3 de Abril de 1989.
 
-2 - A segunda chamada da prova terá lugar no dia 3 de Abril de 1989.
+2 - A segunda chamada da prova terá lugar no dia 10 de Abril de 1989.
+
+> Alterado pelo/a [Portaria n.º 207-A/89](https://diariodarepublica.pt/dr/detalhe/portaria/207-a-1989-300386), publicado em 1989-03-11.
 
 12.º
 

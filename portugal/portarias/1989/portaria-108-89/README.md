@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-02-15 | Portaria n.º 108/89 |
+| 1989-03-11 | Portaria n.º 207-A/89 e mais 1 ato |
