@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 185/86
+
+Introduz alterações ao Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26
+
+- Identificador: `pt:dre:228204:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34446975)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1986/decreto-lei-185-86.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1986-07-14 | Decreto-Lei n.º 185/86 |
