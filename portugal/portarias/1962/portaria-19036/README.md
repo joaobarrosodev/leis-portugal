@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-02-17 | Portaria n.º 19036 |
+| 1965-03-01 | leis-portugal (ato por identificar) |

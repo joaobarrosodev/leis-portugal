@@ -1,6 +1,6 @@
-### CAPÍTULO III — Instrução
+###### Artigo 19.º
 
-Art. 19.º A instrução a ministrar na Escola compreende:
+A instrução a ministrar na Escola compreende:
 
 1.º A preparação e formação de todos os especialistas do serviço de material, com excepção dos que pertencem ao ramo eléctrico, radioeléctrico e electrónico, que continuam a ser formados na Escola Militar de Electromecânica;
 
