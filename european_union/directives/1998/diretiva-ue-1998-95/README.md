@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-02-01 | Directiva 98/95/CE do Conselho de 14 de Dezembro de 1998 |
+| 2002-08-09 | leis-portugal (ato por identificar) |
