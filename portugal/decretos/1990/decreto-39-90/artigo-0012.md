@@ -6,7 +6,7 @@ O Ministério do Emprego e da Segurança Social é a autoridade competente para 
 
 § 2 - Prazo e âmbito
 
-Os pedidos de auxílio deverão ser apresentados, o mais tardar, até 30 de Setembro do ano em curso.
+Os pedidos de auxílio deverão ser apresentados, o mais tardar, até 31 de Maio do ano em curso.
 
 Os pedidos de auxílio dizem respeito às medidas executadas entre 1 de Janeiro do ano precendente e 31 de Dezembro do ano em curso.
 
@@ -21,3 +21,5 @@ b) Os programas de encerramento, de redução de pessoal ou de mudança de activ
 c) O número de empregos suprimidos ou cuja supressão está prevista, bem como a sua distribuição anual e as medidas de readaptação tomadas ou previstas e também as autorizações administrativas nacionais necessárias à elegibilidade das medidas previstas na presente Convenção;
 
 d) O custo estimado do programa, por tipo de medidas e por ano de arranque, a contribuição estimada que incumbe às autoridades nacionais, bem como a contribuição pedida à CECA, até aos limites acima referidos.
+
+> Alterado pelo/a [Decreto n.º 11/95](https://diariodarepublica.pt/dr/detalhe/decreto/11-1995-515222), publicado em 1995-04-29.
