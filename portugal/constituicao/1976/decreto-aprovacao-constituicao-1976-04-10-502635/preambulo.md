@@ -8,6 +8,8 @@ A Assembleia Constituinte afirma a decisão do povo português de defender a ind
 
 A Assembleia Constituinte, reunida na sessão plenária de 2 de Abril de 1976, aprova e decreta a seguinte Constituição da República Portuguesa:
 
+> Alterado pelo/a [Lei Constitucional n.º 1/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2001-577358), em vigor a partir de 2001-12-17
+
 > Alterado pelo/a Artigo 198.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 
 > Alterado pelo/a [Lei Constitucional n.º 1/92 - Diário da República n.º 273/1992, Suplemento n.º 1, Série I-A de 1992-11-25](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1992-174316), em vigor a partir de 1992-11-30

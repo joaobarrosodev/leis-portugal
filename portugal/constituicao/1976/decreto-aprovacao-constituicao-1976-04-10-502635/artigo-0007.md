@@ -10,7 +10,11 @@
 
 5. Portugal empenha-se no reforço da identidade europeia e no fortalecimento da acção dos Estados europeus a favor da democracia, da paz, do progresso económico e da justiça nas relações entre os povos.
 
-6. Portugal pode, em condições de reciprocidade, com respeito pelo princípio da subsidiariedade e tendo em vista a realização da coesão económica e social, convencionar o exercício em comum dos poderes necessários à construção da união europeia.
+6. Portugal pode, em condições de reciprocidade, com respeito pelo princípio da subsidiariedade e tendo em vista a realização da coesão económica e social e de um espaço de liberdade, segurança e justiça, convencionar o exercício em comum ou em cooperação dos poderes necessários à construção da União Europeia.
+
+7. Portugal pode, tendo em vista a realização de uma justiça internacional que promova o respeito pelos direitos da pessoa humana e dos povos, aceitar a jurisdição do Tribunal Penal Internacional, nas condições de complementaridade e demais termos estabelecidos no Estatuto de Roma.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Constitucional n.º 1/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2001-577358), em vigor a partir de 2001-12-17
 
 > Alterado pelo/a Artigo 5.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 

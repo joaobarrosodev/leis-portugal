@@ -24,7 +24,7 @@
 
 [Artigo 10.º — (Sufrágio universal e partidos políticos)](artigo-0010.md)
 
-[Artigo 11.º — (Símbolos nacionais)](artigo-0011.md)
+[Artigo 11.º — (Símbolos nacionais e língua oficial)](artigo-0011.md)
 
 ## Parte I — Direitos e deveres fundamentais
 
