@@ -12,28 +12,32 @@ c) Havendo afastamento entre o local de trabalho e o local de residência do tra
 
 d) Pessoal operacional de vigilância, transporte e tratamento de sistemas electrónicos de segurança, designadamente quando se trate de guardas ou porteiros.
 
-3 - O disposto no número anterior é ainda aplicável a actividades caracterizadas pela necessidade de assegurar a continuidade do serviço ou de produção, nomeadamente recepção, tratamento ou cuidados de saúde em hospitais ou estabelecimentos semelhantes, instituições residenciais e prisões, incluindo os médicos em formação:
+3 - O disposto no número anterior é ainda aplicável a actividades caracterizadas pela necessidade de assegurar a continuidade do serviço ou de produção, nomeadamente:
 
-a) Portos ou aeroportos;
+a) Recepção, tratamento ou cuidados de saúde em hospitais ou estabelecimentos semelhantes, instituições residenciais e prisões, incluindo os médicos em formação;
 
-b) Imprensa, rádio, televisão, produção cinematográfica, correios, telecomunicações, serviço de ambulâncias, sapadores-bombeiros ou protecção civil;
+b) Portos ou aeroportos;
 
-c) Produção, transmissão e distribuição de gás, água, electricidade, recolha de lixo ou instalações de incineração;
+c) Imprensa, rádio, televisão, produção cinematográfica, correios, telecomunicações, serviço de ambulâncias, sapadores-bombeiros ou protecção civil;
 
-d) Indústrias em que o processo de trabalho não possa ser interrompido por motivos técnicos;
+d) Produção, transmissão e distribuição de gás, água, electricidade, recolha de lixo ou instalações de incineração;
 
-e) Investigação e desenvolvimento;
+e) Indústrias em que o processo de trabalho não possa ser interrompido por motivos técnicos;
 
-f) Agricultura;
+f) Investigação e desenvolvimento;
 
-g) Transporte de passageiros em serviços regulares de transporte urbano;
+g) Agricultura;
 
-h) Transporte ferroviário em relação a trabalhadores que prestem trabalho intermitente, em comboios ou aqueles cuja prestação esteja ligada à continuidade e regularidade do tráfego ferroviário;
+h) Transporte de passageiros em serviços regulares de transporte urbano;
 
-i) Havendo acréscimo previsível de actividade no turismo e nos serviços postais entre outras;
+i) Transporte ferroviário em relação a trabalhadores que prestem trabalho intermitente, em comboios ou aqueles cuja prestação esteja ligada à continuidade e regularidade do tráfego ferroviário;
 
-j) Caso fortuito ou motivo de força maior;
+j) Havendo acréscimo previsível de actividade no turismo e nos serviços postais entre outras;
 
-l) Em caso de acidente ou de risco de acidente iminente.
+l) Caso fortuito ou motivo de força maior;
+
+m) Em caso de acidente ou de risco de acidente iminente.
 
 4 - Salvo quando expressamente previsto em instrumento de regulamentação colectiva de trabalho, o período de referência apenas pode ser alterado durante a sua execução quando justificado por circunstâncias objectivas e o total de horas de trabalho prestadas for inferior ou igual às que teriam sido realizadas caso não vigorasse um regime de adaptabilidade, aplicando-se com as necessárias adaptações o disposto no n.º 4 do artigo 165.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 15/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2003-466830), em vigor a partir de 2003-12-01

@@ -44,6 +44,8 @@
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DO TRABALHO
 
 ## Livro I — Parte geral
