@@ -1,13 +1,9 @@
 ###### Artigo 20.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima por cada trabalhador em relação ao qual se verifique a infracção a violação das disposições seguintes:
+1 - Constitui contra-ordenação muito grave a violação dos n.os 1 e 4 do artigo 6.º, dos artigos 7.º, 8.º e 9.º, do n.º 1 do artigo 13.º, do artigo 14.º, dos n.os 1, 2 e 4 do artigo 15.º, se forem exigíveis medidas de nível de confinamento 3 ou 4, e do artigo 16.º se forem exigíveis medidas de nível de confinamento 3 ou 4.
 
-a) N.º 4 do artigo 18.º, coima de 25000$00 a 100000$00;
+2 - Constitui contra-ordenação grave a violação dos n.os 1, 3, 5 e 7 do artigo 5.º, do n.º 3 do artigo 6.º, do artigo 10.º, dos n.os 1 a 3 e 5 a 7 do artigo 11.º, dos n.os 1 e 3 do artigo 12.º, dos n.os 2 e 3 do artigo 13.º, dos n.os 1 a 3 do artigo 15.º, se forem exigíveis medidas de nível de confinamento 2, dos n.os 1 e 2 do artigo 16.º, se forem exigíveis medidas de nível de confinamento 2, do artigo 17.º, dos n.os 1 e 3 do artigo 18.º e dos n.os 1 a 5 do artigo 19.º
 
-b) Artigos 5.º, 6.º, 7.º, 8.º e 9.º, n.os 1, 2, e 3 do artigo 10.º e artigos 11.º, 12.º, 13.º, 14.º, 15.º, 16.º e 19.º, coima de 50000$00 a 150000$00;
+3 - Constitui contra-ordenação leve a violação do n.º 4 do artigo 18.º e do n.º 6 do artigo 19.º
 
-c) N.º 4 do artigo 10.º, artigo 17.º e n.os 1 e 3 do artigo 18.º, coima de 100000$00 a 250000$00.
-
-2 - Às contra-ordenações referidas no n.º 1 é aplicável o Decreto-Lei n.º 491/85, de 26 de Novembro.
-
-3 - Ao produto das coimas é aplicável o disposto nos n.os 5 e 6 do artigo 28.º do Decreto-Lei n.º 26/94, de 1 de Fevereiro.
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 113/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), em vigor a partir de 1999-12-01

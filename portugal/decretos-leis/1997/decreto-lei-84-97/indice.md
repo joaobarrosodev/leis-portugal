@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista indicativa de actividades](anexo-i/anexo.md)
 
 [Anexo II — Sinal indicativo de perigo biológico](anexo-ii/anexo.md)
