@@ -1,0 +1,3 @@
+###### Artigo 117.º
+
+Sempre que num posto consular não de carreira não existam ou se encontrem por qualquer motivo impedidos os substitutos a que se refere o n.º 6.º do artigo 115.º deste regulamento, deve o respectivo gerente designar para o substituir nas suas faltas ou impedimentos e para, em caso de necessidade, gerir interinamente o posto, pessoa de nacionalidade portuguesa ou estrangeira respeitável e suficientemente habilitada para desempenhar as suas funções. Esta designação não carece de ser superiormente confirmada, mas deve ser comunicada ao gerente do posto consular de carreira de que dependa o posto não de carreira, o qual, por intermédio da missão diplomática a que estiver subordinado, dela dará conhecimento à Secretaria de Estado.

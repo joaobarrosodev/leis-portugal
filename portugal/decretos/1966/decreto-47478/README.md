@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-12-31 | Decreto n.º 47478 |
+| 1990-09-29 | leis-portugal (ato por identificar) |
