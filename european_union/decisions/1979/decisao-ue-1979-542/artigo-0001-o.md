@@ -1,0 +1,3 @@
+###### Artigo 1o
+
+Sem prejuízo da Directiva 72/462/CEE e, nomeadamente, das medidas que deverão ser tomadas de acordo com o procedimento previsto no artigo 29o, bem como sem prejuízo das alterações ou aditamentos que possam ser introduzidos, de acordo com o procedimento previsto no artigo 30o, à lista que consta do anexo à presente directiva, tendo especialmente em vista limitar ou alargar a autorização de importação a determinadas categorias de animais e de carne fresca, ou ainda com vista a indicar, tanto no que se refere aos animais como à carne fresca, as partes de países de onde serão autorizadas as importações, os Estados-membros autorizarão a importação de animais e de carne fresca em conformidade com as indicações da referida lista.
