@@ -1,5 +1,5 @@
-###### ARTIGO 2.º
+###### Artigo 2.º
 
-1 - Os bilhetes do Tesouro serão amortizáveis em prazos determinados, não superiores a um ano, a fixar por decreto-lei.
+(Revogado.)
 
-2 - As restantes características dos bilhetes do Tesouro e as condições de acesso e funcionamento do respectivo mercado serão estabelecidas por decreto-lei.
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.

@@ -1,3 +1,5 @@
-###### ARTIGO 4.º
+###### Artigo 4.º
 
-A colocação dos bilhetes do Tesouro poderá efectuar-se sem emissão física de títulos, processando-se nesse caso de forma meramente escritural as respectivas transacções e contabilização em registos próprios.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.

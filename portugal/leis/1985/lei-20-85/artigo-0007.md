@@ -1,3 +1,5 @@
-###### ARTIGO 7.º
+###### Artigo 7.º
 
-Os bilhetes do Tesouro prescrevem no prazo de 2 anos, a contar da data do seu vencimento.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.

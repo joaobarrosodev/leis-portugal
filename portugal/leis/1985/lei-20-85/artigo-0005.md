@@ -1,3 +1,5 @@
-###### ARTIGO 5.º
+###### Artigo 5.º
 
-Os bilhetes do Tesouro não carecem de inscrição, registo ou assentamento e gozam dos privilégios e garantias reconhecidos aos restantes títulos de dívida pública.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.

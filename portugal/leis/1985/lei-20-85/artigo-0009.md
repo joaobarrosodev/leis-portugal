@@ -1,6 +1,8 @@
-###### ARTIGO 9.º
+###### Artigo 9.º
 
-Sem prejuízo do disposto no n.º 1 do artigo 3.º, fica o Governo autorizado desde já a emitir bilhetes do Tesouro, até ao montante máximo de 150 milhões de contos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.
 
 Aprovada em 8 de Julho de 1985.
 

@@ -1,5 +1,5 @@
-###### ARTIGO 3.º
+###### Artigo 3.º
 
-1 - O montante máximo de bilhetes do Tesouro em circulação será fixado pela Assembleia da República aquando da aprovação do Orçamento do Estado.
+(Revogado.)
 
-2 - Compete ao Ministro das Finanças e do Plano, ouvido o Banco de Portugal, definir as emissões de bilhetes do Tesouro, tendo presentes as condições do mercado e os objectivos da política monetária fixados pelo Governo.
+> Revogado pelo/a [Decreto-Lei n.º 279/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1998-241404), publicado em 1998-09-17.
