@@ -6,4 +6,6 @@
 
 3 - A criação de benefícios fiscais depende da clara definição dos seus objectivos e da prévia quantificação da despesa fiscal.
 
-4 - Os titulares de benefícios fiscais de qualquer natureza são sempre obrigados a revelar ou a autorizar a revelação à administração tributária dos pressupostos da sua concessão, ou a cumprir outras obrigações previstas na lei, sob pena de os referidos benefícios ficarem sem efeito.
+4 - Os titulares de benefícios fiscais de qualquer natureza são sempre obrigados a revelar ou a autorizar a revelação à administração tributária dos pressupostos da sua concessão, ou a cumprir outras obrigações previstas na lei ou no instrumento de reconhecimento do benefício, nomeadamente as relativas aos impostos sobre o rendimento, a despesa ou o património, ou às normas do sistema de segurança social, sob pena de os referidos benefícios ficarem sem efeito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05

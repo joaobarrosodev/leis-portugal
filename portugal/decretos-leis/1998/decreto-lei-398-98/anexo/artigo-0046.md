@@ -12,10 +12,14 @@ c) Em caso de benefícios fiscais de natureza condicionada, desde a apresentaç�
 
 d) Em caso de o direito à liquidação resultar de reclamação ou impugnação, a partir da sua apresentação até à decisão.
 
-3 - O prazo de caducidade referido no n.º 5 do artigo anterior interrompe-se:
+3 - Em caso de aplicação de sanções da perda de benefícios fiscais de qualquer natureza, o prazo de caducidade suspende-se desde o início do respectivo procedimento criminal fiscal ou contra-ordenacional até ao trânsito em julgado da decisão final.
+
+4 - O prazo de caducidade referido no n.º 5 do artigo anterior interrompe-se:
 
 a) Com a notificação das correcções aos elementos declarados pelo contribuinte que sejam susceptíveis de recurso hierárquico com efeito suspensivo da liquidação;
 
 b) Com a notificação da decisão de fixação da matéria colectável com recurso a métodos indirectos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

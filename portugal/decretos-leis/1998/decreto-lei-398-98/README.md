@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-01 | Declaração de Rectificação n.º 8/2001 e mais 1 ato |
 | 2001-07-05 | Lei n.º 15/2001 |
 | 2002-06-05 | Lei n.º 16-A/2002 |
+| 2002-11-05 | Decreto-Lei n.º 229/2002 |
