@@ -1,12 +1,12 @@
-###### Artigo 146.º — (Competência dos tribunais de família em matéria tutelar cível)
+###### Artigo 146.º — Competência dos tribunais de família e menores em matéria tutelar cível
 
-Compete aos tribunais de família, em matéria tutelar cível:
+Compete aos tribunais de família e menores, em matéria tutelar cível:
 
 a) Instaurar a tutela e a administração de bens;
 
 b) Nomear pessoa que haja de celebrar negócios em nome do menor e, bem assim, nomear curador geral que represente extrajudicialmente o menor sujeito ao poder paternal;
 
-c) Constituir o vínculo da adopção;
+c) Constituir o vínculo da adopção e decidir da confiança judicial do menor com vista à adopção;
 
 d) Regular o exercício do poder paternal e conhecer das questões a este respeitantes;
 
@@ -18,14 +18,12 @@ g) Autorizar o representante legal dos menores a praticar certos actos, confirma
 
 h) Decidir acerca da caução que os pais devam prestar a favor dos filhos menores;
 
-i) Suprir a autorização dos pais para o casamento de menores;
+i) Decretar a inibição, total ou parcial, e estabelecer limitações ao exercício do poder paternal;
 
-j) Decidir acerca da dispensa de impedimentos matrimoniais quando algum dos nubentes for menor;
+j) Proceder à averiguação oficiosa de maternidade ou de paternidade;
 
-l) Decretar a inibição, total ou parcial, e estabelecer limitações ao exercício do poder paternal;
-
-m) Proceder à averiguação oficiosa de maternidade ou de paternidade;
-
-n) Decidir, em caso de desacordo dos pais, sobre o nome e apelidos do menor;
+l) Decidir, em caso de desacordo dos pais, sobre o nome e apelidos do menor;
 
 o) Declarar a inexistência de posse de estado nos casos previstos no artigo 1833.º do Código Civil.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 133/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/133-1999-532453), em vigor a partir de 1999-09-06

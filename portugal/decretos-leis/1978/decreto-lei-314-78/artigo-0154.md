@@ -1,7 +1,13 @@
 ###### Artigo 154.º — (Competência por conexão)
 
-1 - Quando a providência for conexa com acção que se encontre a correr termos em tribunal de família, é este tribunal o competente para conhecer dela.
+1 - Se forem instaurados sucessivamente processo tutelar cível e processo de protecção ou tutelar educativo relativamente ao mesmo menor, é competente para conhecer de todos eles o tribunal do processo que tiver sido instaurado em primeiro lugar.
 
-2 - A incompetência territorial do tribunal de família não impede a observância do disposto no número anterior.
+2 - No caso previsto no número anterior os processos correm por apenso.
 
-3 - Nos casos previstos neste artigo a providência corre por apenso.
+3 - O disposto no n.º 1 não se aplica às providências tutelares cíveis relativas à adopção e à averiguação oficiosa da maternidade ou da paternidade, nem às que sejam da competência das conservatórias do registo civil ou às que digam respeito a mais que um menor.
+
+4 - Estando pendente acção de divórcio ou de separação judicial litigiosos, as providências tutelares cíveis relativas à regulação do exercício do poder paternal, à prestação de alimentos e à inibição do poder paternal correm por apenso àquela acção.
+
+5 - A incompetência territorial não impede a observância do disposto nos n.os 1 e 4.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 133/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/133-1999-532453), em vigor a partir de 1999-09-06

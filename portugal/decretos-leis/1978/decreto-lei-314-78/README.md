@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-08-22 | Decreto-Lei n.º 185/93 |
 | 1995-03-20 | Decreto-Lei n.º 48/95 |
 | 1998-05-13 | Lei n.º 133/99 e mais 1 ato |
+| 1999-09-06 | Lei n.º 133/99 |

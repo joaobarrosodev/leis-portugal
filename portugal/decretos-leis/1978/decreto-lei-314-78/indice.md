@@ -340,9 +340,19 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 146.º — (Competência dos tribunais de família em matéria tutelar cível)](artigo-0146.md)
+[Artigo 146.º — Competência dos tribunais de família e menores em matéria tutelar cível](artigo-0146.md)
 
-[Artigo 147.º — (Competência acessória dos tribunais de família em matéria tutelar cível)](artigo-0147.md)
+[Artigo 147.º — Competência acessória dos tribunais de família e menores em matéria tutelar cível](artigo-0147.md)
+
+[Artigo 147.º-A — Princípios orientadores](artigo-0147-a.md)
+
+[Artigo 147.º-B — Informações e inquéritos](artigo-0147-b.md)
+
+[Artigo 147.º-C — Assessoria técnica complementar](artigo-0147-c.md)
+
+[Artigo 147.º-D — Mediação](artigo-0147-d.md)
+
+[Artigo 147.º-E — Contraditório](artigo-0147-e.md)
 
 [Artigo 148.º — (Conjugação de decisões)](artigo-0148.md)
 
@@ -368,7 +378,9 @@
 
 [Artigo 159.º — (Recursos)](artigo-0159.md)
 
-[Artigo 160.º — (Disposições subsidiárias)](artigo-0160.md)
+[Artigo 160.º — Processos urgentes](artigo-0160.md)
+
+[Artigo 160.º-A — Dever de cooperação](artigo-0160-a.md)
 
 [Artigo 161.º — (Casos omissos)](artigo-0161.md)
 
