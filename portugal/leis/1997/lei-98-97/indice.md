@@ -118,7 +118,7 @@
 
 [Artigo 47.º — Fiscalização prévia: isenções](artigo-0047.md)
 
-[Artigo 48.º — Selectividade, flexibilização e substituição do controlo prévio](artigo-0048.md)
+[Artigo 48.º — Dispensa da fiscalização prévia](artigo-0048.md)
 
 #### Secção III — Da fiscalização concomitante
 
@@ -289,3 +289,5 @@
 [Artigo 114.º — Disposições transitórias](artigo-0114.md)
 
 [Artigo 115.º — Norma revogatória](artigo-0115.md)
+
+[Assinatura](assinatura.md)
