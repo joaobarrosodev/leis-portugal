@@ -82,8 +82,12 @@ b) Línguas e Literaturas Modernas (variantes com inglês).
 
 5 - Especialidades a que se refere o n.º 10.º:
 
-a) Literatura Inglesa;
+a) Cultura Inglesa;
 
-b) Literatura Norte-Americana;
+b) Literatura Inglesa;
 
-c) Linguística Inglesa.
+c) Literatura Norte-Americana;
+
+d) Linguística Inglesa.
+
+> Alterado pelo/a [Portaria n.º 1178/82](https://diariodarepublica.pt/dr/detalhe/portaria/1178-1982-380917), publicado em 1982-12-22.
