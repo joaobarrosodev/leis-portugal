@@ -12,7 +12,9 @@ Disposição comum
 
 Art. 61.º O cumprimento das obrigações impostas por este diploma será fiscalizado, em geral, e dentro dos limites da respectiva competência, por todas as autoridades, corpos administrativos, repartições públicas e pessoas colectivas de utilidade pública e, em especial, pela Direcção-Geral das Contribuições e Impostos.
 
-§ 1.º Os chefes de repartição da Direcção-Geral, os directores de finanças, os chefes dos serviços de prevenção e repressão e os chefes das secções de finanças poderão examinar os arquivos de repartições públicas, de pessoas colectivas de utilidade pública administrativa e organismos de coordenação económica e corporativos, bem como, eles próprios ou os seus representantes, os livros e documentos dos contribuintes, ou responsáveis, sejam ou não comerciantes, embora sempre com observância do disposto no § único do artigo 43.º do Código Comercial.
+§ 1.º Os agentes do Ministério Público das contribuições e impostos poderão examinar os arquivos de repartições públicas, de pessoas colectivas de utilidade pública administrativa e organismos de coordenação económica e corporativa, bem como, eles próprios ou os seus representantes, os livros e documentos dos contribuintes, ou responsáveis, sejam ou não comerciantes, embora sempre com observância do disposto no § único do artigo 43.º do Código Comercial.
+
+> Alterado pelo/a [Decreto-Lei n.º 45400](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45400-1963-432797), publicado em 1963-11-30.
 
 § 2.º A Direcção-Geral poderá solicitar à Inspecção-Geral de Finanças ou à Inspecção-Geral de Crédito e Seguros, conforme os casos, a realização de exames à escrita das pessoas ou entidades referidas no parágrafo anterior.
 

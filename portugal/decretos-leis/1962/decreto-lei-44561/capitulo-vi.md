@@ -2,7 +2,9 @@
 
 Art. 45.º Os conhecimentos de cobrança virtual serão entregues até 15 de Março ao tesoureiro da Fazenda Pública, que expedirá até ao dia 20 os avisos para pagamento à boca do cofre.
 
-§ único. Independentemente da expedição dos avisos, o tesoureiro anunciará prèviamente a abertura do cofre em editais expostos na tesouraria e na secção de finanças e promoverá a divulgação do conteúdo desses editais através da imprensa.
+§ único. Independentemente da expedição dos avisos, o tesoureiro anunciará prèviamente a abertura do cofre em editais expostos na tesouraria e na repartição de finanças e promoverá a divulgação do conteúdo desses editais através da imprensa.
+
+> Alterado pelo/a [Decreto-Lei n.º 45400](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45400-1963-432797), publicado em 1963-11-30.
 
 Art. 46.º O imposto liquidado nos termos da alínea b) do artigo 37.º deverá ser pago durante o mês de Abril.
 
