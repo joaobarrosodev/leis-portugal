@@ -14,7 +14,9 @@ Manda o Governo da República Portuguesa, pelo Ministro do Mar, o seguinte:
 
 2.º O curso a que se refere o número anterior destina-se a comandantes, oficiais de convés e de máquinas, bem como a marítimos da mestrança e marinhagem envolvidos em operações de carga e descarga a bordo de navios de gás liquefeito, e visa habilitá-los com os conhecimentos específicos necessários ao exercício das respectivas funções e sua responsabilização a bordo daqueles navios.
 
-3.º Poderá também ser permitida a frequência do curso a funcionários da Administração Pública ou a indivíduos por esta credenciados que exerçam a bordo do mesmo tipo de navios funções de inspecção relacionadas com a segurança.
+3.º Poderá também ser permitida a frequência do curso a funcionários da Administração Pública, indivíduos por esta credenciados que exerçam bordo do mesmo tipo de navios funções de inspecção relacionadas com a segurança ou ainda aos trabalhadores portuários a que se refere o [Decreto-Lei n.º 282-A/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-a-1984-579344), de 20 de Agosto, que no exercício da sua actividade profissional intervenham nas operações abrangidas pelo curso, os quais terão de ser para o efeito credenciados pelo Instituto do Trabalho Portuário.
+
+> Alterado pelo/a [Portaria n.º 24/85](https://diariodarepublica.pt/dr/detalhe/portaria/24-1985-622277), publicado em 1985-01-09.
 
 4.º O curso será ministrado pela Escola Náutica Infante D. Henrique, que utilizará monitores devidamente habilitados ou com reconhecida competência para o efeito, mediante aprovação prévia da estrutura e programação do curso pelo director-geral do Pessoal do Mar e Estudos Náuticos.
 
