@@ -6,7 +6,7 @@ a) Tratando-se de rendimentos, que não sejam mais-valias, obtidos em territóri
 
 b) Tratando-se de rendimentos obtidos fora do território português, que não sejam mais-valias, há lugar à tributação, autonomamente, à taxa de 20%, tratando-se de rendimentos de títulos de dívida e de rendimentos provenientes de fundos de investimentos, e à taxa de 25% nos restantes casos, incidente sobre o respectivo valor líquido obtido em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar;
 
-c) Tratando-se de mais-valias obtidas em território português ou fora dele, há lugar a tributação, autonomamente, nas condições em que se verificaria se desses rendimentos fossem titulares pessoas singulares residentes em território português, fazendo-se a tributação à taxa de 20% sobre a diferença positiva entre as mais-valias e as menos-valias obtidas em cada ano e sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar.
+c) Tratando-se de mais-valias, obtidas em território português ou fora dele, há lugar a tributação, autonomamente, nas mesmas condições em que se verificaria se desses rendimentos fossem titulares pessoas singulares residentes em território português, fazendo-se a tributação à taxa de 10% sobre a diferença positiva entre as mais-valias e as menos-valias obtidas em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar.
 
 2 - Os sujeitos passivos de IRS que sejam titulares de unidades de participação nos fundos referidos no n.º 1, fora do âmbito de uma actividade comercial, industrial ou agrícola, são isentos de IRS relativamente aos rendimentos respeitantes a unidades de participação nesses fundos, podendo, porém, os respectivos titulares, residentes em território português, englobá-los para efeitos desse imposto, caso em que o imposto retido ou devido nos termos do n.º 1 tem a natureza de imposto por conta, nos termos do artigo 78.º do Código do IRS.
 
@@ -49,6 +49,8 @@ a) Os rendimentos obtidos por sujeitos passivos de IRS que detenham tais unidade
 b) Os rendimentos de que sejam titulares sujeitos passivos de IRS ou IRC não abrangidos pela alínea a), residentes em território português ou que sejam imputáveis a um estabelecimento estável de entidade não residente situado nesse território, não estão sujeitos a retenção na fonte, contando apenas por 40% do seu quantitativo para fins de IRS ou de IRC;
 
 c) Aos rendimentos previstos nas alíneas a) e b) anteriores não é aplicável o disposto na última parte do n.º 3 e no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 228/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2002-425933), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
