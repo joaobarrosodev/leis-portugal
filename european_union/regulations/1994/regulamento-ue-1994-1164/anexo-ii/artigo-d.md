@@ -1,49 +1,47 @@
-###### Artigo D
+###### Artigo D — Pagamentos
 
-Pagamentos 1. O pagamento da contribuição financeira será efectuado em conformidade com as autorizações orçamentais e será feito à autoridade ou organismo designado para esse efeito no pedido apresentado pelo Estado-membro beneficiário em causa. Pode assumir a forma quer de adiantamentos quer de pagamentos intermédios ou de saldo, em função das despesas realmente efectuadas.
+1. O pagamento da contribuição financeira será efectuado em conformidade com as autorizações orçamentais e será feito à autoridade ou organismo designado para esse efeito no pedido apresentado pelo Estado-membro beneficiário em causa. [**►M2**](http://publications.europa.eu/resource/celex/31999R1265) O pagamento pode assumir a forma de pagamentos por conta, de pagamentos intermédios ou de pagamentos do saldo. Os pagamentos intermédios ou de saldo serão referentes às despesas efectivamente pagas, que devem ser justificadas por facturas pagas ou documentos contabilísticos de valor probatório equivalente.**◄**
 
-2. Quando as autorizações da contribuição comunitária assumirem a forma prevista no nº 2, alínea a), do artigo C, os pagamentos serão efectuados de acordo com as seguinte regras:
+2. Os pagamentos serão efectuados do seguinte modo:
 
-a) Na sequência da adopção da decisão que concede a contribuição comunitária, será pago um adiantamento, que pode atingir 50 % do montante da primeira fracção anual de autorização;
+a) Na sequência da adopção da decisão que concede a contribuição comunitária e, excepto em casos devidamente justificados, após assinatura dos contratos públicos, será efectuado um único pagamento por conta, de 20 % da contribuição do Fundo inicialmente concedida.
 
-b) Podem ser efectuados pagamentos intermédios, desde que o projecto progrida satisfatoriamente para a sua conclusão e tenham sido realizados, pelo menos, dois terços das despesas ligadas ao pagamento precedente.
+b) Podem ser efectuados pagamentos intermédios, desde que o projecto progrida satisfatoriamente para a sua conclusão, em reembolso de despesas certificadas e efectivamente pagas e sob as seguintes condições:
 
-Sob reserva do disposto na alínea c), nenhum destes pagamentos pode exceder 50 % do montante de cada fracção anual de autorização;
+— o Estado-Membro ter apresentado um pedido que ateste o adiantamento do projecto, em termos de indicadores físicos e financeiros, e a sua conformidade com a decisão de concessão da contribuição, incluindo, se for caso disso, as condições específicas associadas a essa contribuição,
 
-c) O montante cumulado dos pagamentos referidos nas alíneas a) e b), em relação ao conjunto das fracções, não pode exceder 80 % da contribuição total concedida. Em relação a projectos importantes e, em casos justificados, essa percentagem pode ir até 90 %;
+— ter sido dado seguimento às observações e recomendações das autoridades de controlo nacionais e/ou comunitárias, especialmente em matéria de correcção de irregularidades presumidas ou reais,
 
-d) O pagamento do saldo da contribuição comunitária será efectuado se:
+— terem sido indicados os principais problemas técnicos, financeiros e jurídicos ocorridos e as medidas tomadas para os corrigir,
 
-- o projecto, a fase de projecto ou o grupo de projectos tiver sido realizado em conformidade com os seus objectivos,
+— terem sido analisadas as diferenças em relação ao plano de financiamento inicial,
 
-- a autoridade ou organismo designado, referido no nº 1, apresentar à Comissão um pedido de pagamento nos seis meses seguintes à conclusão material do projecto, da fase de projecto ou do grupo de projectos,
+— terem sido indicadas as medidas tomadas para assegurar a publicidade do projecto.
 
-- for apresentado à Comissão o relatório final referido no nº 4 do artigo F,
+c) O montante total dos pagamentos referidos nas alíneas a) e b) não pode exceder 80 % da contribuição total concedida. Em relação a projectos importantes autorizados por fracções anuais e em casos justificados, essa percentagem pode ir até 90 %;
 
-- o Estado-membro enviar à Comissão uma declaração que confirme as informações fornecidas no pedido de pagamento e no relatório.
+d) O pagamento final do saldo da contribuição comunitária, calculado com base nas despesas certificadas e efectivamente pagas, será efectuado se:
 
-3. Quando a autorização assumir a forma prevista no nº 2, alínea b), do artigo C, os pagamentos serão efectuados de acordo com as seguintes regras:
+— o projecto, a fase de projecto ou o grupo de projectos tiver sido realizado de acordo com os seus objectivos,
 
-a) O adiantamento pago na sequência da decisão pode atingir 50 % do montante da contribuição ligado às despesas previstas para o primeiro ano, tal como indicadas no plano de financiamento aprovado pela Comissão;
+— a autoridade ou o organismo designado, referido no n.º 1, apresentar à Comissão um pedido de pagamento nos seis meses subsequentes à data indicada na decisão de concessão da contribuição para a conclusão dos trabalhos e dos pagamentos do projecto, da fase de projecto ou do grupo de projectos,
 
-b) Podem ser efectuados pagamentos intermédios, desde que o projecto progrida satisfatoriamente para a sua conclusão e tenham sido realizados, pelo menos, dois terços das despesas ligadas ao pagamento precedente e a totalidade das despesas ligadas aos pagamentos anteriores a este último.
+— for apresentado à Comissão o relatório final referido no n.º 4 do artigo F,
 
-Sob reserva do disposto na alínea c), cada um destes pagamentos pode atingir 50 % da contribuição ligada às despesas previstas para o ano em causa, tal como indicadas no plano de financiamento, inicial ou revisto, aprovado pela Comissão;
+— o Estado-Membro confirmar à Comissão as informações dadas no pedido de pagamento e no relatório,
 
-c) O montante cumulado dos pagamentos referidos nas alíneas a) e b) não pode exceder 80 % da contribuição total concedida;
+— o Estado-Membro tiver enviado à Comissão a declaração referida no n.º 1 do artigo 12.º,
 
-d) O pagamento do saldo da contribuição será efectuado se:
+— tiverem sido executadas todas as disposições em matéria de informação e publicidade adoptadas pela Comissão nos termos do n.º 3 do artigo 14.º
 
-- o projecto, a fase de projecto ou o grupo de projectos tiver sido realizado em conformidade com os seus objectivos,
+3. Se o relatório final previsto no n.º 2 não for apresentado à Comissão nos 18 meses subsequentes à data indicada na decisão de concessão da contribuição para a conclusão dos trabalhos e dos pagamentos, será anulada a parte da contribuição correspondente ao saldo do projecto.
 
-- a autoridade ou organismo designado, referido no nº 1, apresentar à Comissão um pedido de pagamento nos seis meses seguintes à conclusão material do projecto, da fase de projecto ou do grupo de projectos,
+4. Os Estados-membros designarão as autoridades competentes para emitir as declarações referidas na alínea d) do n.º 2
 
-- for apresentado à Comissão o relatório final referido no nº 4 do artigo F,
+4A. Os Estados-Membros assegurarão que os pedidos de pagamento sejam, regra geral, apresentados à Comissão três vezes por ano, o mais tardar até 1 de Março, 1 de Julho e 1 de Novembro.
 
-- o Estado-membro enviar à Comissão uma declaração que confirme as informações fornecidas no pedido de pagamento e no relatório.
+5. Os pagamentos serão feitos à autoridade ou organismo designado pelo Estado-membro, de modo geral, o mais tardar dois meses a contar da recepção de um pedido de pagamento admissível[**►M2**](http://publications.europa.eu/resource/celex/31999R1265), em função das disponibilidades orçamentais**◄**.
 
-4. Os Estados-membros designarão as autoridades competentes para emitir as declarações referidas na alínea d) do nº 2 e na alínea d) do nº 3.
+6. Em relação aos estudos e às outras medidas referidas no n.º 2 do artigo 3.º, a Comissão estabelecerá os procedimentos de pagamento adequados.
 
-5. Os pagamentos serão feitos à autoridade ou organismo designado pelo Estado-membro, de modo geral, o mais tardar dois meses a contar da recepção de um pedido de pagamento admissível.
-
-6. Em relação aos estudos e às outras medidas referidas no nº 2 do artigo 3º, a Comissão estabelecerá os procedimentos de pagamento adequados.
+7. A Comissão estabelecerá regras comuns de elegibilidade das despesas.

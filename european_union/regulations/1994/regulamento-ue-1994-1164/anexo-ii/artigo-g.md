@@ -1,9 +1,19 @@
-###### Artigo G
+###### Artigo G — Controlo
 
-Controlo 1. Antes de efectuar um controlo no local, a Comissão informará o Estado-membro interessado, de modo a obter todo o apoio necessário. O recurso da Comissão a eventuais controlos no local sem pré-aviso será regido por acordos concluídos em conformidade com as disposições do Regulamento Financeiro. Poderão participar nos controlos funcionários ou agentes do Estado-membro.
+1. Com base em acordos administrativos bilaterais, a Comissão e os Estados-Membros cooperarão para coordenar os plano, a metodologia e a realização dos controlos, a fim de maximizar o efeito útil dos controlos efectuados. A Comissão e os Estados-Membros procederão ao intercâmbio imediato dos resultados desses controlos. Pelo menos uma vez por ano, deverão ser analisados e avaliados os seguintes aspectos:
 
-A Comissão poderá solicitar ao Estado-membro em causa que efectue um controlo no local para verificar a regularidade do pedido de pagamento. Nesses controlos poderão participar funcionários ou agentes da Comissão, devendo fazê-lo se o Estado-membro em causa o solicitar.
+a) Resultados dos controlos efectuados pelo Estado-Membro e pela Comissão;
 
-A Comissão assegurar-se-á de que os controlos que efectue serão realizados de modo coordenado, a fim de evitar a repetição de controlos para o mesmo assunto e no mesmo período. O Estado-membro em causa e a Comissão transmitirão imediatamente um ao outro todas as informações adequadas quanto aos resultados dos controlos efectuados.
+b) Eventuais observações de outros órgãos ou instituições de controlo nacionais ou comunitários;
 
-2. Durante os três anos subsequentes ao último pagamento respeitante a um projecto, o organismo e as autoridades responsáveis manterão à disposição da Comissão todos os documentos comprovativos relativos às despesas referentes ao projecto.
+c) Impacto financeiro das irregularidades verificadas, medidas já tomadas ou ainda necessárias para as corrigir e, se for caso disso, alterações dos sistemas de gestão e de controlo.
+
+Após essa análise e avaliação e sem prejuízo das medidas a tomar sem demora pelo Estado-Membro ao abrigo do artigo H, a Comissão pode formular observações, nomeadamente quanto ao impacto financeiro das irregularidades eventualmente verificaddas. Essas observações serão comunicadas ao Estado-Membro e à autoridade designada do projecto em causa, e serão, se necessário, acompanhadas de pedidos de medidas correctivas, destinadas a obviar às insuficiências de gestão e a corrigir as irregularidades detectadas que ainda não tiverem sido corrigidas. O Estado-Membro tem a possibilidade de comentar as observações.
+
+Sempre que, na sequência ou na falta de comentários do Estado-Membro, a Comissão adoptar conclusões, aquele efetuará, no prazo fixado, as diligências necessárias para dar seguimento ao pedido desta e informa-la-á das medidas tomadas.
+
+2. Sem prjuízo do disposto no presente artigo, a Comissão pode suspender a totalidade ou parte de um pagamento intermédio, se verificar nas despesas em questão uma irregularidade grave. A Comissão informará o Estado-Membro em causa da acção empreendida e das suas razões.
+
+3. Salvo disposição em contrário dos acordos administrativos bilaterais e por um período de três anos subsequentes ao pagamento pela Comissão do saldo final relativo a um projecto, as autoridades responsáveis devem conservar (na forma de documentos originais ou de cópias autenticadas, em suportes de dados de aceitação generalizada) todos os elementos de prova relativos às despesas e aos controlos do projecto em causa.
+
+Esse prazo será suspenso em caso de processos judiciais ou mediante pedido fundamentado da Comissão.

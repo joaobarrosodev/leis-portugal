@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-05-25 | Regulamento (CE) nº 1164/94 do Conselho, de 16 de Maio de 1994 |
+| 2004-05-01 | REGULAMENTO (CE) N. o 1264/1999 e mais 2 atos |

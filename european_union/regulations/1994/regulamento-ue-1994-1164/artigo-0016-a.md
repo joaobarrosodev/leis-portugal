@@ -1,0 +1,15 @@
+###### Artigo 16.ºA — Disposições específicas na sequência da adesão à União Europeia de um novo Estado-Membro que beneficiou de ajuda de pré-adesão ao abrigo do Instrumento Estrutural de Pré-Adesão (ISPA)
+
+1. As medidas que, à data da adesão da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, da Polónia, da Eslovénia e da Eslováquia, tenham sido objecto de decisões da Comissão em matéria de assistência ao abrigo do Regulamento (CE) n.º 1267/1999, que cria um instrumento estrutural de pré-adesão ([^12^](http://publications.europa.eu/resource/cellar/e8c61be3-ee9f-47b2-8852-2207d1447934.0017.03/DOC_1#E0012)), e cuja execução não tenha sido completada até essa data, [**►C1**](http://publications.europa.eu/resource/celex/12003T0000R%2801%29) devem ser consideradas aprovadas pela Comissão nos termos do presente regulamento.**◄** Salvo disposição em contrário nos n.^os^ 2 a 5, aplicar-se-ão a essas medidas as disposições que regulam a aplicação de medidas aprovadas nos termos do presente regulamento.
+
+2. Qualquer processo de adjudicação relativo às medidas referidas no n.º 1 que, à data da adesão, já tenha sido objecto de publicação de um convite para apresentação de propostas no Jornal Oficial da União Europeia será executado segundo as regras previstas no respectivo anúncio. Não é aplicável o disposto no artigo 165.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao Orçamento Geral da União Europeia ([^13^](http://publications.europa.eu/resource/cellar/e8c61be3-ee9f-47b2-8852-2207d1447934.0017.03/DOC_1#E0013)).
+
+Qualquer processo de adjudicação referente às medidas referidas no n.º 1 que ainda não tenha sido objecto de publicação de um convite para apresentação de propostas no *Jornal Oficial da União Europeia* deve respeitar as regras e disposições previstas no artigo 8.º
+
+3. Em casos devidamente justificados, a Comissão pode decidir, a pedido do Estado-Membro interessado e apenas relativamente às prestações anuais ainda a autorizar no âmbito do orçamento geral, alterar a assistência comunitária a conceder, tendo em conta os critérios previstos no artigo 7.º. A alteração da assistência comunitária em nada prejudica a parte da medida já coberta por um empréstimo assinado com o BEI, o Banco Europeu para a Reconstrução e o Desenvolvimento ou outra instituição financeira internacional.
+
+Os pagamentos efectuados pela Comissão no âmbito de uma medida referida no n.º 1 devem ser imputados à dotação mais antiga em aberto, antes de mais nos termos do Regulamento (CE) n.º 1267/1999 e só depois nos termos do presente Regulamento.
+
+4. As regras relativas à elegibilidade da despesa nos termos do Regulamento (CE) n.º 1267/1999 continuam a ser aplicáveis às medidas referidas no n.º 1, excepto nos casos devidamente justificados a decidir pela Comissão a pedido do Estado-Membro interessado.
+
+5. Em casos excepcionais e devidamente justificados, a Comissão pode decidir autorizar derrogações específicas das regras aplicáveis nos termos do presente Regulamento às medidas referidas no n.º 1.
