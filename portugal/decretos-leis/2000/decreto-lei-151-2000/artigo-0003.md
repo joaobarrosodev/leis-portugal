@@ -2,17 +2,7 @@
 
 1 - O Ministério do Planeamento compreende serviços a nível central e regional e serviços sob tutela.
 
-2 - Constituem serviços centrais do Ministério do Planeamento:
-
-a) A Secretaria-Geral;
-
-b) A Auditoria Jurídica;
-
-c) O Gabinete de Assuntos Europeus e Relações Externas;
-
-d) A Direcção-Geral do Desenvolvimento Regional;
-
-e) O Departamento de Prospectiva e Planeamento.
+2 - (Revogado.)
 
 3 - Constituem serviços desconcentrados a nível regional:
 
@@ -31,3 +21,5 @@ e) A Comissão de Coordenação da Região do Algarve.
 5 - O Conselho Superior de Estatística é o órgão do Estado que superiormente orienta e coordena o Sistema Estatístico Nacional, estando a sua composição e funcionamento definidos pela [Lei n.º 6/89](https://diariodarepublica.pt/dr/detalhe/lei/6-1989-615214), de 15 de Abril, que estabelece as bases gerais do Sistema Estatístico Nacional.
 
 6 - O Observatório do QCA constitui uma sede de análise e avaliação da execução e dos resultados do QCA III, sendo o seu funcionamento interno e composição objecto de portaria do Ministro do Planeamento.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 47/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2005-608072), publicado em 2005-02-24.
