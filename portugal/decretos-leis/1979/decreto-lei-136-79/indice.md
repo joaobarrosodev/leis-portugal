@@ -87,3 +87,5 @@
 [Artigo 31.º — (Dúvidas)](artigo-0031.md)
 
 [Artigo 32.º — (Revogação da legislação)](artigo-0032.md)
+
+[Assinatura](assinatura.md)
