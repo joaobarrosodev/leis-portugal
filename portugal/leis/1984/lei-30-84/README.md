@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-09-05 | Lei n.º 30/84 |
 | 1995-02-26 | Lei Orgânica n.º 4/2004 e mais 1 ato |
 | 1996-05-05 | Lei n.º 15/96 |
+| 1997-07-23 | Lei n.º 75-A/97 |
