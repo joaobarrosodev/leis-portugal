@@ -1,0 +1,3 @@
+###### Artigo 12.º — Regulamentação
+
+Serão objecto de regulamentação, a aprovar por despacho do membro do Governo responsável pela Administração Pública, a definição dos formulários electrónicos de recolha de dados, bem como das normas de segurança a adoptar.
