@@ -4,7 +4,9 @@ Ministério da Educação Nacional, 23 de Julho de 1960. - Pelo Ministro da Educ
 
 Regulamento para a concessão do Prémio Marconi
 
-Artigo 1.º Será anualmente distribuído, tanto no Instituto Superior Técnico como na Faculdade de Engenharia da Universidade do Porto, um prémio de 5000$00, designado por «Prémio Marconi», oferecido pela Companhia Portuguesa Rádio Marconi.
+Artigo 1.º Será anualmente distribuído, tanto no Instituto Superior Técnico como na Faculdade de Engenharia da Universidade do Porto, um prémio de 10000$00, designado por «Prémio Marconi», oferecido pela Companhia Portuguesa Rádio Marconi.
+
+> Alterado pelo/a [Portaria n.º 20878](https://diariodarepublica.pt/dr/detalhe/portaria/20878-1964-536059), publicado em 1964-10-31.
 
 Art. 2.º Este prémio será atribuído ao licenciado em Engenharia Electrotécnica por cada um dos referidos estabelecimentos de ensino superior que tiver a maior classificação média nas cadeiras de Electrónica Aplicada (5.º ano), Telecomunicações I (5.º ano) e Telecomunicações II (6.º ano), desde que essa classificação média seja no mínimo igual a 16 valores e a informação final do seu curso não seja expressa por nota inferior a 14 valores (valorização arredondada nos termos da lei).
 

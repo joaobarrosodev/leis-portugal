@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-07-23 | Portaria n.º 17855 |
+| 1964-10-31 | Portaria n.º 20878 |
