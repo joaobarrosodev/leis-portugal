@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-05-08 | Portaria n.º 330-C/89 |
+| 1989-07-05 | Portaria n.º 491-A/89 |
