@@ -4,24 +4,30 @@
 
 2 - Os campistas devem ainda, em especial, cumprir as seguintes regras:
 
-a) Acatar dentro do parque a autoridade do responsável pelo seu funcionamento;
+a) Acatar dentro do parque de campismo a autoridade do responsável pelo seu funcionamento;
 
-b) Cumprir os preceitos de higiene adoptados no parque, especialmente os referentes ao destino do lixo e das águas sujas, à lavagem e secagem de roupas, à admissão de animais e à prevenção de doenças contagiosas;
+b) Cumprir as regras do regulamento interno do parque de campismo;
 
-c) Instalar o seu equipamento de modo a guardar a distância obrigatória de 2 m em relação ao dos outros campistas;
+c) Cumprir os preceitos de higiene adoptados no parque de campismo, especialmente os referentes ao destino do lixo e das águas sujas, à lavagem e secagem de roupas, à admissão de animais e à prevenção de doenças contagiosas;
 
-d) Abster-se de quaisquer actos susceptíveis de incomodar os demais campistas, designadamente de fazer ruído e de utilizar aparelhos receptores de radiodifusão durante o período que for fixado no regulamento interno do parque;
+d) Manter o respectivo espaço destinado a acampamento e os equipamentos nele instalados em bom estado de conservação, higiene e limpeza;
 
-e) Não acender fogo, salvo nos locais para tal destinados, e cumprir as demais regras de segurança contra riscos de incêndios em vigor no parque;
+e) Instalar o seu equipamento nos espaços destinados aos campistas, de modo a guardar a distância mínima de 2 m em relação aos dos outros campistas;
 
-f) Cumprir a sinalização do parque e as indicações do responsável pelo seu funcionamento no que respeita à circulação e ao estacionamento de veículos e à instalação do equipamento de campismo;
+f) Abster-se de quaisquer actos susceptíveis de incomodar os demais campistas, designadamente de fazer ruído e de utilizar aparelhos receptores de radiodifusão durante o período de silêncio que for fixado no regulamento interno do parque de campismo;
 
-g) Não introduzir pessoas no parque sem autorização do responsável pelo seu funcionamento;
+g) Não acender fogo, excepto quando forem utilizados equipamentos para cozinhar alimentos autorizados para o efeito pelo regulamento interno do parque de campismo, e cumprir as demais regras de segurança contra riscos de incêndio em vigor no mesmo;
 
-h) Abandonar o parque no fim do período previamente estabelecido para a sua estada;
+h) Cumprir a sinalização do parque de campismo e as indicações do responsável pelo seu funcionamento no que respeita à circulação e ao estacionamento de veículos e à instalação do equipamento de campismo;
 
-i) Pagar o preço dos serviços utilizados, de acordo com a tabela em vigor no parque;
+i) Não introduzir pessoas no parque de campismo sem autorização do responsável pelo seu funcionamento;
 
-j) Abster-se de limitar qualquer zona interior ou exterior à área que lhe for destinada para acampar, para além da sua instalação;
+j) Abandonar o parque de campismo no fim do período previamente estabelecido para a sua estada;
 
-l) Abster-se de implantar estruturas fixas ou proceder à pavimentação do solo.
+l) Pagar o preço dos serviços utilizados, de acordo com a tabela em vigor no parque de campismo;
+
+m) Não limitar qualquer zona interior ou exterior à área que lhe for destinada para acampar, para além da sua instalação;
+
+n) Não implantar estruturas fixas ou proceder à pavimentação do solo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 14/2002 - Diário da República n.º 60/2002, Série I-B de 2002-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2002-265518), em vigor a partir de 2002-03-13

@@ -1,4 +1,4 @@
-###### Artigo 28.º — Parques de campismo de quatro estrelas
+###### Artigo 28.º — Parques de campismo de 4 estrelas
 
 1 - Para que um parque de campismo público possa ser classificado de quatro estrelas deve situar-se em terreno muito arborizado e ajardinado e dispor ainda, além dos equipamentos referidos no n.º 1 do artigo 25.º, no n.º 1 do artigo 26.º e no n.º 1 do artigo anterior, de:
 
@@ -28,10 +28,14 @@ b) Lavatórios, dotados de água quente, na proporção de um para cada 10 campi
 
 c) Retretes, dotadas de descarga automática de água, na proporção de uma para cada 20 homens e uma para cada 15 senhoras, podendo até 25% das retretes dos homens ser substituídas por urinóis;
 
-d) Tomadas de corrente na proporção de uma para cada 30 campistas.
+d) Coberturas descartáveis para retretes e recipientes específicos para depositar material higiénico descartável;
+
+e) Tomadas de corrente na proporção de uma para cada 30 campistas.
 
 3 - Nos parques de campismo públicos de quatro estrelas devem existir cinco locais de distribuição de água canalizada por cada hectare de área destinada ao campismo.
 
 4 - A área útil destinada a cada campista é de 22 m2.
 
-5 - As piscinas devem ter equipamentos que garantam as características das águas e obedeçam aos parâmetros definidos pelo Decreto-Lei n.º 74/90, de 7 de Março, e pelo Decreto Regulamentar n.º 5/97, de 31 de Março.
+5 - As piscinas devem ter equipamentos que garantam as características das águas e obedeçam aos parâmetros definidos pelo Decreto-Lei n.º 236/98, de 1 de Agosto e respectivos regulamentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 14/2002 - Diário da República n.º 60/2002, Série I-B de 2002-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2002-265518), em vigor a partir de 2002-03-13

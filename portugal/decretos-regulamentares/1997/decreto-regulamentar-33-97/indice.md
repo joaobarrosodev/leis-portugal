@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Abastecimento de água](artigo-0006.md)
 
-[Artigo 7.º — Condição geral de instalação](artigo-0007.md)
+[Artigo 7.º — Condições gerais de instalação](artigo-0007.md)
 
 [Artigo 8.º — Instalações sanitárias](artigo-0008.md)
 
@@ -26,13 +26,13 @@
 
 [Artigo 11.º — Recipientes para o lixo](artigo-0011.md)
 
-[Artigo 12.º — Instalações de serviço para caravanas e auto-caravanas](artigo-0012.md)
+[Artigo 12.º — Instalações de serviço para caravanas e autocaravanas](artigo-0012.md)
 
 [Artigo 13.º — Instalações de alojamento](artigo-0013.md)
 
 ### Capítulo II — Requisitos de funcionamento
 
-[Artigo 14.º — Placa identificativa da classificação](artigo-0014.md)
+[Artigo 14.º — Placa identificativa da classificação e qualificação](artigo-0014.md)
 
 [Artigo 15.º — Capacidade dos parques](artigo-0015.md)
 
@@ -58,11 +58,11 @@
 
 [Artigo 25.º — Parques de campismo de uma estrela](artigo-0025.md)
 
-[Artigo 26.º — Parques de campismo de duas estrelas](artigo-0026.md)
+[Artigo 26.º — Parques de campismo de 2 estrelas](artigo-0026.md)
 
-[Artigo 27.º — Parques de campismo de três estrelas](artigo-0027.md)
+[Artigo 27.º — Parques de campismo de 3 estrelas](artigo-0027.md)
 
-[Artigo 28.º — Parques de campismo de quatro estrelas](artigo-0028.md)
+[Artigo 28.º — Parques de campismo de 4 estrelas](artigo-0028.md)
 
 ### Capítulo IV — Contra-ordenações
 
@@ -75,3 +75,5 @@
 [Artigo 31.º — Parques de campismo públicos existentes](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
