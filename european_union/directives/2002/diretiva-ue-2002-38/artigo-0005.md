@@ -1,0 +1,3 @@
+###### Artigo 5.º
+
+O Conselho, com base num relatório da Comissão, deve reexaminar as disposições do artigo 1.o da presente directiva antes de 30 de Junho de 2006 e aprovar, deliberando nos termos do artigo 93.o do Tratado, disposições relativas a um mecanismo electrónico apropriado, não discriminatório, para aplicar, declarar, cobrar e repartir as receitas fiscais ligadas aos serviços prestados por via electrónica tributados no lugar de consumo, ou prorrogar, se tal se afigurar necessário por razões de ordem prática, deliberando por unanimidade com base numa proposta da Comissão, o período a que se refere o artigo 4.o

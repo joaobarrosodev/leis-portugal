@@ -1,0 +1,11 @@
+###### Artigo 2.º
+
+O artigo 22.o, que consta do artigo 28.oH da Directiva 77/388/CEE, é alterado da seguinte forma:
+
+1. No n.o 1, a alínea a) passa a ter a seguinte redacção: "a) Os sujeitos passivos devem declarar o início, a alteração e a cessação da sua actividade na qualidade de sujeitos passivos. Os Estados-Membros autorizam e podem mesmo obrigar, segundo modalidades por eles determinadas, o sujeito passivo a efectuar essas declarações por via electrónica.".
+
+2. No n.o 4, a alínea a) passa a ter a seguinte redacção: "a) Os sujeitos passivos devem entregar uma declaração num prazo a fixar pelos Estados-Membros. Esse prazo não pode exceder em mais de dois meses o termo de cada período fiscal. Este período é fixado pelos Estados-Membros em um, dois ou três meses. No entanto, os Estados-Membros podem fixar períodos diferentes, desde que não excedam um ano. Os Estados-Membros devem autorizar, segundo modalidades por eles determinadas, o sujeito passivo a efectuar essas declarações por via electrónica e podem também exigir que sejam utilizados meios electrónicos.".
+
+3. No n.o 6, a alínea a) passa a ter a seguinte redacção: "a) Os Estados-Membros podem exigir a apresentação pelo sujeito passivo de uma declaração na qual constem todos os dados referidos no n.o 4, relativamente à totalidade das operações efectuadas no ano anterior. Esta declaração deve incluir todos os elementos necessários para efeitos de regularizações eventuais. Os Estados-Membros devem autorizar, segundo modalidades por eles determinadas, o sujeito passivo a efectuar essas declarações por via electrónica e podem também exigir que sejam utilizados meios electrónicos.".
+
+4. Na alínea b) do n.o 6, o segundo parágrafo passa a ter a seguinte redacção: "A declaração recapitulativa deve ser elaborada para cada trimestre civil dentro de um prazo e de acordo com normas a determinar pelos Estados-Membros, que devem tomar as medidas necessárias para assegurar que as disposições relativas à cooperação administrativa no domínio da tributação indirecta são cumpridas em todos os casos. Os Estados-Membros devem autorizar, segundo modalidades por eles determinadas, o sujeito passivo a fazer essas declarações por via electrónica e podem também exigir que sejam utilizados meios electrónicos.".
