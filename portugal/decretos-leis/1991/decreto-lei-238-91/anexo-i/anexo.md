@@ -80,7 +80,7 @@ c) Os valores contabilísticos das participações no capital das empresas compr
 
 d) As diferenças resultantes desta compensação deverão, na medida do possível, ser imputadas directamente às rubricas do balanço consolidado que tenham valores superiores ou inferiores aos seus valores contabilísticos.
 
-e) Qualquer remanescente que ainda subsista após aquela imputação deve ser inscrito no balanço consolidado na rubrica «Diferenças de consolidação», no activo, se for positivo, e no passivo, se for negativo.
+e) Qualquer remanescente que ainda subsista após aquela imputação deve ser inscrito no balanço consolidado na rubrica «Diferenças de consolidação», no activo, se for positivo, e no capital próprio, se for negativo.
 
 f) O disposto nas alíneas c) e e) não se aplica às partes de capital da empresa-mãe possuídas quer por ela própria, quer por uma outra empresa incluída na consolidação, as quais devem ser consideradas no balanço consolidado como acções (ou quotas) próprias.
 
@@ -102,7 +102,7 @@ d) São admitidas derrogações à alínea anterior em casos excepcionais, as qu
 
 13.4.3 - Impostos diferidos
 
-O balanço consolidado e a demonstração dos resultados consolidada devem incluir a diferença que aparecer aquando da consolidação entre os impostos imputáveis ao exercício e aos exercícios anteriores e os impostos já pagos ou a pagar referentes a esses exercícios, desde que seja provável que daí resulte, para uma empresa consolidada, um encargo efectivo num futuro possível.
+O balanço consolidado e a demonstração dos resultados consolidada devem incluir a diferença que aparecer aquando da consolidação entre os impostos imputáveis ao exercício e aos exercícios anteriores e os impostos já pagos ou a pagar referentes a esses exercícios, desde que seja provável que daí resulte, para uma empresa consolidada, encargo efectivo num futuro previsível.
 
 13.4.4 - Eliminações
 
@@ -154,7 +154,7 @@ f) Sempre que elementos do activo ou do passivo da empresa associada tenham sido
 
 g) Quando a diferença referida na alínea d) não puder ser relacionada com qualquer categoria de activos ou de passivos identificáveis da empresa associada, será tratada de acordo com o disposto na alínea e) do n.º 13.4.1.
 
-h) O valor contabilístico, quando se adopte o procedimento referido em d1), ou o que corresponde à proporção dos capitais próprios da empresa associada, quando se adopte o procedimento referido em d2), deve ser aumentado ou diminuído do valor de qualquer variação verificada durante o exercício, na proporção dos capitais próprios da empresa associada representada por esta participação; aquele valor deve ser reduzido do montante dos lucros distribuídos à participação.
+h) O valor contabilístico, quando se adopte o procedimento referido em d1), ou o que corresponde à proporção dos capitais próprios da empresa associada, quando se adopte o procedimento referido em d2), deve ser aumentado ou diminuído do valor de qualquer variação, verificada durante o exercício, da proporção dos capitais próprios da empresa associada representada por esta participação; aquele valor deve ser reduzido do montante dos lucros distribuídos à participação.
 
 i) A proporção do resultado da empresa associada atribuível a estas participações deve ser inscrita na demonstração consolidada dos resultados, na rubrica prevista para o efeito.
 
@@ -168,9 +168,9 @@ Quando as participações no capital das empresas associadas sejam materialmente
 
 13.7 - Disposições transitórias
 
-a) Nas primeiras demonstrações financeiras consolidadas e elaboradas de acordo com estas normas, por um conjunto de empresas entre as quais já existia, antes da aplicação do disposto no artigo 6.º do Decreto-Lei n.º 238/91, de 2 de Julho, uma das relações referidas no n.º 1 do artigo 1.º do mesmo diploma, devem ser tidos em conta, para efeitos do disposto na alínea c) do n.º 13.4.1 das normas de consolidação, os valores contabilísticos das partes de capital e a proporção dos capitais próprios que elas representam reportadas à data do início do exercício a que essas demonstrações se referem.
+a) Nas primeiras demonstrações financeiras consolidadas e elaboradas de acordo com estas normas, por um conjunto de empresas entre as quais já existia, antes da entrada em vigor do Decreto-Lei n.º 238/91, de 2 de Julho, uma das relações referidas no n.º 1 do artigo 1.º do mesmo diploma, devem ser tidos em conta, para efeitos do disposto na alínea c) do n.º 13.4.1 das normas de consolidação, os valores contabilísticos das partes de capital e a proporção dos capitais próprios que elas representam reportadas à data do início do exercício a que essas demonstrações se referem.
 
-b) A diferença resultante da compensação efectuada nos termos da alínea anterior deve ser apresentada nos capitais próprios, nas respectivas rubricas, à data da elaboração das primeiras demonstrações financeiras consolidadas.
+b) A diferença resultante da compensação efectuada nos termos da alínea anterior deve ser apresentada no capital próprio, na respectiva rubrica, à data da elaboração das primeiras demonstrações financeiras consolidadas.
 
 c) As disposições das alíneas anteriores aplicam-se, com as necessárias adaptações, à valorização das partes de capital ou à proporção dos capitais próprios que elas representam no capital de uma empresa associada de uma empresa compreendida na consolidação, tanto para efeitos da aplicação do método de equivalência patrimonial como do método de consolidação proporcional.
 
@@ -353,3 +353,5 @@ VII - Informações diversas
 50 - Outras informações consideradas relevantes para melhor compreensão da situação financeira e dos resultados do conjunto das empresas incluídas na consolidação.
 
 > Nota: [Declaração de Rectificação n.º 236-A/91 - Diário da República n.º 251/1991, 6º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/236-a-1991-198317) Retificado nos seguintes moldes: " No n.º 14.4, informação n.º 27, no quadro relativo a autorizações e provisões, nos títulos das colunas, onde se lê «Reavaliações», «Aumentos», «Alienações», «Transferências e abates» deve ler-se «Reforço», Regularizações». No n.º 14.4, informações n.os 44 e 45, nas rubrica «Outros proveitos e ganhos financeiros» e «Outros proveitos e ganhos extraordinários», devem suprimir-se os sinais «(mais ou menos)»."
+
+> Retificado pelo/a [Declaração de Rectificação n.º 236-A/91 - Diário da República n.º 251/1991, 6º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/236-a-1991-198317), produz efeitos a partir de 1991-01-01

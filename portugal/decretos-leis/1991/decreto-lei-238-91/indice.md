@@ -12,6 +12,14 @@
 
 [Artigo 5.º — Alterações ao Código das Sociedades Comerciais](artigo-0005.md)
 
+[Artigo 6.º — Alterações ao Código do Registo Comercial](artigo-0006.md)
+
+[Artigo 7.º — Alterações ao Plano Oficial de Contabilidade](artigo-0007.md)
+
+[Artigo 8.º — Produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — 13 - Normas da consolidação de contas](anexo-i/anexo.md)
 
 [Anexo II — 2.7 - Tratamento das ligações entre empresas](anexo-ii/anexo.md)

@@ -12,7 +12,7 @@ Empresas do grupo são as empresas que fazem parte de um conjunto compreendido p
 
 Empresas-mães são as que, por si só ou em conjunto com uma ou mais empresas, dominam ou controlam outra ou outras empresas.
 
-Empresas filiais são aquelas sobre a qual uma empresa (empresa-mãe) detém o poder de domínio ou de controlo.
+Empresas filiais são aquelas sobre as quais uma empresa (empresa-mãe) detém o poder de domínio ou de controlo.
 
 Quando uma empresa-mãe tiver filiais que, por sua vez, sejam empresas-mães de outras, estas serão também filiais da primeira.
 
@@ -36,13 +36,13 @@ Empresas associadas são aquelas sobre as quais uma empresa participante exerce 
 
 5.4.3.1 - Os investimentos financeiros representados por partes de capital em empresas filiais e associadas serão registados de acordo com um dos seguintes critérios:
 
-a) Pelo seu valor contabilístico (custo de aquisição), sem quaisquer alterações, devendo a sua adopção ser explicitamente referida na nota 1 do anexo ao balanço e à demonstração dos resultados;
+a) Pelo seu valor contabilístico (custo de aquisição), sem quaisquer alterações;
 
 b) Pelo método da equivalência patrimonial, sendo as participações inicialmente contabilizadas pelo custo de aquisição, o qual deve ser acrescido ou reduzido:
 
-1) Do valor correspondente à proporção nos resultados líquidos da empresa filial ou associada;
+b1) Do valor correspondente à proporção nos resultados líquidos da empresa filial ou associada;
 
-2) Do valor correspondente à proporção noutras variações nos capitais próprios da empresa filial ou associada.
+b2) Do valor correspondente à proporção noutras variações nos capitais próprios da empresa filial ou associada.
 
 O custo de aquisição alterado nos termos anteriores deve ser ainda reduzido dos lucros distribuídos à participação ou aumentado da correspondente cobertura de prejuízos que tenha sido deliberada.
 
@@ -134,7 +134,7 @@ A classe 5 - Capital, reservas e resultados transitados passa a ser constituída
 
 54 - Prémios de emissão de acções (quotas).
 
-55 - Ajustamentos de partes de capital em empresa do grupo e associadas.
+55 - Ajustamento de partes de capital em filiais e associadas.
 
 56 - Reservas de reavaliação.
 
@@ -164,7 +164,7 @@ Na lista de contas são introduzidas as seguintes alterações:
 
 1523 - Outras empresas.
 
-252 - Empresas interligadas:
+252 - Empresas de grupo:
 
 2521 - Empréstimos.
 
@@ -216,7 +216,7 @@ Na lista de contas são introduzidas as seguintes alterações:
 
 4133 - Outras empresas.
 
-434 - Trespasses *.
+434 - Trespasses.
 
 522 - Descontos e prémios *.
 
@@ -258,6 +258,8 @@ Na lista de contas são introduzidas as seguintes alterações:
 
 65 - Outros custos e perdas operacionais:
 
+67 - Provisões do exercício*
+
 681 - Juros suportados:
 
 6811 - Empréstimos bancários.
@@ -277,6 +279,8 @@ Na lista de contas são introduzidas as seguintes alterações:
 6818 - Outros juros.
 
 682 - Perdas em empresas do grupo e associadas *.
+
+6962 - Provisões.
 
 76 - Outros proveitos e ganhos operacionais *:
 
@@ -462,7 +466,7 @@ Excepcionalmente, esta conta também poderá registar regularizações não freq
 
 65 - Outros custos e perdas operacionais;
 
-67 - Provisões do exercício:
+67 - Provisões do exercício*
 
 Esta conta regista, de forma global, no final do período contabilístico, a variação positiva da estimativa dos riscos, em cada espécie de provisão, entre dois períodos contabilísticos consecutivos, que tiver características de custo operacional.
 
@@ -478,7 +482,7 @@ Esta conta regista, de forma global, no final do período contabilístico, a var
 
 6962 - Provisões:
 
-Esta conta regista, de forma global, no final do período contabilístico, a variação positiva da estimativa dos riscos, em cada espécie de provisão, entre dois períodos contabilísticos consecutivos, apenas quando deva considerar-se extraordinário.
+Esta conta regista, de forma global, no final do período contabilístico, a variação positiva da estimativa dos riscos, em cada espécie de provisão, entre dois períodos contabilísticos consecutivos, apenas quando deva considerar-se extraordinária.
 
 76 - Outros proveitos e ganhos operacionais:
 
@@ -499,3 +503,5 @@ Esta conta é debitada, por crédito da conta 25 «Accionistas» pelos dividendo
 No início do exercício seguinte, o seu saldo deverá ser transferido para a conta 59 «Resultados transitados».
 
 > Nota: [Declaração de Rectificação n.º 236-A/91 - Diário da República n.º 251/1991, 6º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/236-a-1991-198317) Retificado nos seguintes moldes: " No n.º 6, no modelo do balanço, nas contas 441/6, deve suprimir-se «X» na coluna relativa a «AP» nas imobilizações corpóreas. No n.º 6, no modelo do balanço - artigo 3.º do Decreto-Lei n.º 410/89 -, nas contas 11 a 14, deve suprimir-se «X» na coluna relativa a «AP» e alinhar a conta «Acréscimos e diferimentos com a linha «Provisões para riscos e encargos». No n.º 12 - Notas explicativas, no quadro relativo a contas de terceiros, na operação n.º 10, onde se lê «171» deve ler-se «271»."
+
+> Retificado pelo/a [Declaração de Rectificação n.º 236-A/91 - Diário da República n.º 251/1991, 6º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/236-a-1991-198317), produz efeitos a partir de 1991-01-01
