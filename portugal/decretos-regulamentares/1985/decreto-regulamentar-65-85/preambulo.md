@@ -13,19 +13,3 @@ Porque é necessário assegurar canais de comunicação eficazes entre aquela Ac
 Assim:
 
 O Governo decreta, nos termos da alínea c) do artigo 202.º da Constituição, o seguinte:
-
-Artigo 1.º A Academia Internacional da Cultura Portuguesa é declarada instituição de índole cultural, dependente do Ministério da Cultura através do Instituto Português do Património Cultural, e incluída na lista anexa ao [Decreto Regulamentar n.º 34/80](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1980-470228), de 2 de Agosto.
-
-Art. 2.º Os encargos resultantes da execução do presente diploma serão suportados, no corrente e no próximo ano económico, por conta das dotações orçamentais afectas ao Ministério da Cultura.
-
-Mário Soares - Rui Manuel Parente Chancerelle de Machete - José Manuel San-Bento de Menezes - Ernâni Rodrigues Lopes - António Antero Coimbra Martins.
-
-Promulgado em 27 de Setembro de 1985.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
-
-Referendado, em 30 de Setembro de 1985.
-
-O Primeiro-Ministro, Mário Soares.
