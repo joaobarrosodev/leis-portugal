@@ -1,5 +1,5 @@
 ###### Artigo 151.º
 
-1 - Aos ajudantes que em 1970 tinham mais de três anos de bom e efectivo serviço é garantido o acesso aos graus superiores da carreira respectiva com dispensa de outras habilitações além daquelas que eram exigidas pelo Decreto n.º 44064, de 28 de Novembro de 1961.
+Aos oficiais dos registos e do notariado que possuam as habilitações literárias que, ao tempo do seu ingresso, eram necessárias para provimento nos lugares de escriturário dos quadros dos serviços externos da Direcção-Geral dos Registos e do Notariado são garantidos o ingresso e o acesso a todos os graus da carreira de ajudante.
 
-2 - Aos escriturários notariais e de registo que se encontrem nas condições referidas no número anterior é garantido o acesso aos graus superiores da carreira de escriturário, independentemente das habilitações literárias que possuam, bem como o ingresso e acesso a todos os graus da carreira de ajudante.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 397/83 - Diário da República n.º 252/1983, Série I de 1983-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-1983-443686), em vigor a partir de 1983-11-07
