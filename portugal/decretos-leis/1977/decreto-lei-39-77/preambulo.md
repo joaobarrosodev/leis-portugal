@@ -11,17 +11,3 @@ Considerando que a desigualdade de condições resultante dessa opção prejudic
 Nestes termos:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-Artigo 1.º Os funcionários públicos e administrativos que forem designados como administradores por parte do Estado ou dos corpos administrativos junto de qualquer empresa mantêm os direitos adquiridos como beneficiários da Assistência na Doença aos Servidores Civis do Estado, sempre que optem pelo regime de aposentação do Estado e continuem, assim, a descontar as quotas devidas para a Caixa Geral de Aposentações.
-
-Art. 2.º Os encargos resultantes da opção a que se refere o artigo 1.º são liquidados e pagos nas mesmas condições e através das mesmas entidades que procediam a essa liquidação e pagamento na situação anterior à designação dos funcionários para o desempenho dos cargos referidos no mesmo artigo.
-
-Art. 3.º A qualidade de beneficiário da ADSE não se manterá, porém, quando o funcionário, em comissão de serviço, celebrar contrato com o IPE, como gestor público profissional, nos termos do artigo 14.º do [Decreto-Lei n.º 831/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/831-1976-406762), de 25 de Novembro.
-
-Mário Soares - Henrique Teixeira Queirós de Barros - Joaquim Jorge de Pinho Campinos - Henrique Medina Carreira.
-
-Promulgado em 19 de Janeiro de 1977.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
