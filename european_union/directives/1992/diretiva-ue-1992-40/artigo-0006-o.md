@@ -1,0 +1,3 @@
+###### Artigo 6o.
+
+No caso de uma exploração com dois ou mais bandos distintos, a autoridade competente pode, com base em critérios estabelecidos pela Comissão, de acordo com o processo previsto no artigo 21o., prever derrogações das exigências do no. 1 do artigo 5o., no que respeita aos bandos saudáveis de uma exploação infectada, desde que o veterinário oficial tenha confirmado que as operações aí efectuadas são tais que os bandos estão completamente separados no que diz respeito ao alojamento, ao tratamento e à alimentação, de tal modo que o vírus não pode propagar-se de um bando para outro.
