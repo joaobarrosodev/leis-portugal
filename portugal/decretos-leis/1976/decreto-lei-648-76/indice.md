@@ -37,3 +37,21 @@
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+[Artigo 21.º](artigo-0021.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+[Artigo 23.º](artigo-0023.md)
+
+[Artigo 24.º](artigo-0024.md)
+
+[Artigo 25.º](artigo-0025.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo Mapa a que se refere o n.º 1 do artigo 19.º do Decreto-Lei n.º 648/76, de 31 de Julho](anexo-mapa-a-que-se-refere-o-n-o-1-do-artigo-19-o-do-decreto/anexo.md)
