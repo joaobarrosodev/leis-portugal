@@ -34,7 +34,7 @@ c) Instituições particulares de solidariedade social - 8%;
 
 d) Instituto de Gestão Financeira da Segurança Social - 30%;
 
-e) Fundo de Fomendo do Desporto - 16%;
+e) Fomento de actividades desportivas - 16%;
 
 f) Fundo de Fomento Cultural - 4,5%;
 
@@ -45,6 +45,10 @@ h) Prevenção e reparação de situações de calamidade pública - 1,5%;
 i) Associações de bombeiros voluntários - 2%;
 
 j) Policiamento de espectáculos desportivos - 1,5%.
+
+> Nota: [Artigo 2.º, Decreto-Lei n.º 64/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1995-230523) É revogada a alínea b) do n.º 2 do presente artigo na parte em que diverge do disposto no Decreto-Lei n.º 64/95, de 7 de abril.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 258/97 - Diário da República n.º 226/1997, Série I-A de 1997-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-1997-658595), em vigor a partir de 1997-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 371/90 - Diário da República n.º 274/1990, Série I de 1990-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-1990-564811), em vigor a partir de 1990-12-02
 
