@@ -1,26 +1,20 @@
-**Regulamento (CE) n.° 1788/2003 do Conselho, de 29 de Setembro de 2003, que institui uma imposição no sector do leite e dos produtos lácteos** *Jornal Oficial nº L 270 de 21/10/2003 p. 0123 - 0136*
-
-Regulamento (CE) n.o 1788/2003 do Conselho
-
 de 29 de Setembro de 2003
 
 que institui uma imposição no sector do leite e dos produtos lácteos
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 37.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 37.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu(1),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0001)),
 
-Considerando o seguinte:
+(1) O Regulamento (CEE) n.º 856/84 do Conselho, de 31 de Março de 1984, que altera o Regulamento (CEE) n.º 804/68 que estabelece a organização comum de mercado no sector do leite e dos produtos lácteos ([^2^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0002)), instituiu, com efeitos a partir de 2 de Abril de 1984, um regime de imposição suplementar no referido sector. O regime foi prorrogado por diversas vezes, nomeadamente pelo Regulamento (CEE) n.º 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos ([^3^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0003)), e, pela última vez, até 31 de Março de 2008, pelo Regulamento (CE) n.º 1256/1999 do Conselho, de 17 de Maio de 1999, que altera o Regulamento (CEE) n.º 3950/92, que institui uma imposição suplementar no sector do leite e dos produtos lácteos ([^4^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0004)).
 
-(1) O Regulamento (CEE) n.o 856/84 do Conselho, de 31 de Março de 1984, que altera o Regulamento (CEE) n.o 804/68 que estabelece a organização comum de mercado no sector do leite e dos produtos lácteos(2), instituiu, com efeitos a partir de 2 de Abril de 1984, um regime de imposição suplementar no referido sector. O regime foi prorrogado por diversas vezes, nomeadamente pelo Regulamento (CEE) n.o 3950/92 do Conselho, de 28 de Dezembro de 1992, que institui uma imposição suplementar no sector do leite e dos produtos lácteos(3), e, pela última vez, até 31 de Março de 2008, pelo Regulamento (CE) n.o 1256/1999 do Conselho, de 17 de Maio de 1999, que altera o Regulamento (CEE) n.o 3950/92, que institui uma imposição suplementar no sector do leite e dos produtos lácteos(4).
+(2) Tanto para tirar proveito da experiência adquirida na matéria como por uma questão de simplificação e clareza, é conveniente revogar o Regulamento (CEE) n.º 3950/92 e reorganizar e clarificar as regras que regem o regime prorrogado.
 
-(2) Tanto para tirar proveito da experiência adquirida na matéria como por uma questão de simplificação e clareza, é conveniente revogar o Regulamento (CEE) n.o 3950/92 e reorganizar e clarificar as regras que regem o regime prorrogado.
-
-(3) O regime tem por principal objectivo reduzir o desequilíbrio entre a oferta e a procura de leite e de produtos lácteos e os consequentes excedentes estruturais, assegurando, deste modo, um maior equilíbrio do mercado. Por conseguinte, é conveniente prosseguir a sua aplicação por sete novos períodos de doze meses consecutivos, com início em 1 de Abril de 2008. Estes períodos virão na sequência dos períodos já previstos no Regulamento (CEE) n.o 3950/92.
+(3) O regime tem por principal objectivo reduzir o desequilíbrio entre a oferta e a procura de leite e de produtos lácteos e os consequentes excedentes estruturais, assegurando, deste modo, um maior equilíbrio do mercado. Por conseguinte, é conveniente prosseguir a sua aplicação por sete novos períodos de doze meses consecutivos, com início em 1 de Abril de 2008. Estes períodos virão na sequência dos períodos já previstos no Regulamento (CEE) n.º 3950/92.
 
 (4) Deve ser mantido o método adoptado em 1984, que consiste na aplicação de uma imposição sobre as quantidades de leite, recolhidas ou vendidas directamente, que excedam um determinado limiar de garantia. Este limiar de garantia é fixado para cada um dos Estados-Membros como quantidade total garantida para o leite com um teor de matéria gorda de referência.
 
@@ -28,9 +22,9 @@ Considerando o seguinte:
 
 (6) Os Estados-Membros devem pagar ao FEOGA (Secção Garantia) a imposição correspondente à superação da quantidade de referência nacional, reduzida de um montante forfetário de 1 % a fim de ter em conta os casos de falência ou de incapacidade definitiva de certos produtores de pagarem a sua contribuição para a imposição devida.
 
-(7) Os Estados-Membros devem dispor de um determinado prazo para a repartição da imposição devida entre os produtores e o pagamento da mesma ao FEOGA, Secção Garantia. Caso não possam respeitar o prazo previsto, convém assegurar que o FEOGA, Secção Garantia, disponha dos montantes devidos, deduzindo-os dos reembolsos mensais aos Estados-Membros. É necessário, por conseguinte, derrogar ao procedimento previsto no artigo 14.o do Regulamento (CE) n.o 2040/2000 do Conselho, de 26 de Setembro de 2000, relativo à disciplina orçamental(5).
+(7) Os Estados-Membros devem dispor de um determinado prazo para a repartição da imposição devida entre os produtores e o pagamento da mesma ao FEOGA, Secção Garantia. Caso não possam respeitar o prazo previsto, convém assegurar que o FEOGA, Secção Garantia, disponha dos montantes devidos, deduzindo-os dos reembolsos mensais aos Estados-Membros. É necessário, por conseguinte, derrogar ao procedimento previsto no artigo 14.º do Regulamento (CE) n.º 2040/2000 do Conselho, de 26 de Setembro de 2000, relativo à disciplina orçamental ([^5^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0005)).
 
-(8) O Regulamento (CEE) n.o 3950/92 estabelecia uma distinção entre entregas e vendas directas. A experiência demonstrou que a gestão deve ser simplificada, limitando as entregas directas ao leite gordo e excluindo todos os outros produtos lácteos. Assim, as vendas directas devem passar a incluir as vendas e cessões de leite directamente aos consumidores, bem como todas as vendas e cessões de outros produtos lácteos.
+(8) O Regulamento (CEE) n.º 3950/92 estabelecia uma distinção entre entregas e vendas directas. A experiência demonstrou que a gestão deve ser simplificada, limitando as entregas directas ao leite gordo e excluindo todos os outros produtos lácteos. Assim, as vendas directas devem passar a incluir as vendas e cessões de leite directamente aos consumidores, bem como todas as vendas e cessões de outros produtos lácteos.
 
 (9) As quantidades de referência individuais para as entregas devem ser acompanhadas de um teor representativo de matéria gorda em referência aos teores existentes e modificáveis, segundo regras a definir, consoante os produtores disponham ou não de quantidades de referência para entrega e/ou para venda directa à data de entrada em vigor do presente regulamento. Convém prever regras destinadas a assegurar que continue a ser mínima a diferença entre a média ponderada dos teores representativos individuais e o teor nacional de referência.
 
@@ -60,6 +54,6 @@ Considerando o seguinte:
 
 (22) O principal objectivo da imposição prevista no presente regulamento consiste na regularização e na estabilização do mercado dos produtos lácteos. Por conseguinte, é conveniente afectar as receitas resultantes da imposição ao financiamento das despesas no sector leiteiro.
 
-(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras do exercício das competências de execução atribuídas à Comissão(6),
+(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras do exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0006)),
 
 ADOPTOU O PRESENTE REGULAMENTO:

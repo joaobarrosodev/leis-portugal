@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO 1 — DISPOSIÇÕES GERAIS
+## CAPÍTULO 1
+
+### DISPOSIÇÕES GERAIS
 
 [Artigo 1.º — Objectivo](artigo-0001.md)
 
@@ -14,13 +16,17 @@
 
 [Artigo 5.º — Definições](artigo-0005.md)
 
-### CAPÍTULO 2 — ATRIBUIÇÃO DAS QUANTIDADES DE REFERÊNCIA
+## CAPÍTULO 2
+
+### ATRIBUIÇÃO DAS QUANTIDADES DE REFERÊNCIA
 
 [Artigo 6.º — Quantidades de referência individuais](artigo-0006.md)
 
 [Artigo 7.º — Atribuição de quantidades provenientes da reserva nacional](artigo-0007.md)
 
-### CAPÍTULO 3 — CÁLCULO DA IMPOSIÇÃO
+## CAPÍTULO 3
+
+### CÁLCULO DA IMPOSIÇÃO
 
 [Artigo 8.º — Gestão das quantidades de referência](artigo-0008.md)
 
@@ -32,7 +38,9 @@
 
 [Artigo 12.º — Imposição sobre as vendas directas](artigo-0012.md)
 
-### CAPÍTULO 4 — GESTÃO DA IMPOSIÇÃO
+## CAPÍTULO 4
+
+### GESTÃO DA IMPOSIÇÃO
 
 [Artigo 13.º — Montantes pagos em excesso ou não pagos](artigo-0013.md)
 
@@ -52,7 +60,9 @@
 
 [Artigo 21.º — Aprovação](artigo-0021.md)
 
-### CAPÍTULO 5 — DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+## CAPÍTULO 5
+
+### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
 [Artigo 22.º — Afectação da imposição](artigo-0022.md)
 
@@ -66,12 +76,34 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
-[ANEXO I — QUANTIDADES DE REFERÊNCIA](anexo-i/anexo.md)
+## ANEXO I
 
-## ANEXO II — TEOR DE REFERÊNCIA EM MATÉRIA GORDA
+[QUANTIDADES DE REFERÊNCIA](anexo-i/quantidades-de-referencia.md)
 
->POSIÇÃO NUMA TABELA>
+## ANEXO II
 
-## ANEXO III — TABELA DE CORRESPONDÊNCIA
+[TEOR DE REFERÊNCIA EM MATÉRIA GORDA](anexo-ii/teor-de-referencia-em-materia-gorda.md)
 
->POSIÇÃO NUMA TABELA>
+## ANEXO III
+
+[TABELA DE CORRESPONDÊNCIA](anexo-iii/tabela-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0002)) JO L 90 de 1.4.1984, p. 10.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0003)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2028/2002 (JO L 313 de 16.11.2002, p. 3).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 73.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0005)) JO L 244 de 29.9.2000, p. 27.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0008)) Ver página 1 do presente Jornal Oficial.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 48.
