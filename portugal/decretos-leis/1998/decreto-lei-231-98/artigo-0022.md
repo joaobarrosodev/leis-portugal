@@ -11,3 +11,5 @@ b) 25000000$00, se prestarem algum dos serviços previstos nas alíneas c) e d) 
 c) 50000000$00, se prestarem algum dos serviços previstos na alínea e) do artigo 2.º
 
 3 - As entidades de segurança privada devem possuir instalações e meios materiais e humanos adequados ao exercício da sua actividade, cujos requisitos mínimos são definidos por portaria do Ministro da Administração Interna.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22

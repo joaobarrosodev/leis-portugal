@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Serviços de segurança privada](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Pessoal e meios de segurança privada
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 #### Secção I — Pessoal de segurança privada
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
 
 [Artigo 7.º — Requisitos](artigo-0007.md)
 
@@ -29,6 +35,8 @@
 [Artigo 10.º — Elementos de uso obrigatório](artigo-0010.md)
 
 #### Secção II — Meios de segurança
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
 
 [Artigo 11.º — Instalações, meios de comunicação e de transporte](artigo-0011.md)
 
@@ -42,6 +50,8 @@
 
 #### Secção III — Deveres
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 [Artigo 16.º — Dever de colaboração](artigo-0016.md)
 
 [Artigo 17.º — Deveres especiais](artigo-0017.md)
@@ -50,11 +60,15 @@
 
 ### Capítulo III — Conselho de Segurança Privada
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 [Artigo 19.º — Natureza e composição](artigo-0019.md)
 
 [Artigo 20.º — Competência](artigo-0020.md)
 
 ### Capítulo IV — Autorização e emissão de alvará
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
 
 [Artigo 21.º — Alvará](artigo-0021.md)
 
@@ -74,11 +88,15 @@
 
 ### Capítulo V — Fiscalização
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 [Artigo 29.º — Entidades competentes](artigo-0029.md)
 
 [Artigo 30.º — Organização de ficheiros](artigo-0030.md)
 
 ### Capítulo VI — Disposições sancionatórias
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
 
 [Artigo 31.º — Contra-ordenações e coimas](artigo-0031.md)
 
@@ -89,6 +107,8 @@
 [Artigo 34.º — Legislação aplicável](artigo-0034.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
 
 [Artigo 35.º — Competência](artigo-0035.md)
 

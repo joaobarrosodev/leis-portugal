@@ -17,3 +17,5 @@ e) Pedido de registo das siglas e emblemas aos serviços competentes.
 3 - Demonstrada a satisfação dos requisitos previstos no n.º 1, o alvará será emitido no prazo de 30 dias.
 
 4 - A não emissão de alvará ou de licença, por causa imputável ao requerente, no prazo de 120 dias a contar da notificação a que se refere o n.º 1 do artigo 25.º determina a caducidade da autorização concedida.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22

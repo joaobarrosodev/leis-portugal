@@ -11,3 +11,5 @@ c) A suspensão, por um período não superior a dois anos, do alvará concedido
 d) A interdição do exercício de funções ou de prestação de serviços de segurança por período não superior a dois anos.
 
 2 - Se o facto constituir também crime, o agente é punido por este, sem prejuízo das sanções acessórias previstas para a contra-ordenação.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22

@@ -27,3 +27,5 @@ b) Ser aprovado em provas de conhecimentos e de capacidade física de conteúdo 
 3 - Para efeitos deste diploma considera-se pessoal de vigilância os trabalhadores de sociedades de segurança privada, a elas vinculados por contrato individual de trabalho, e os trabalhadores afectos a serviços de autoprotecção que exerçam as suas funções no âmbito da actividade de segurança privada definida no n.º 2 do artigo 1.º
 
 > Nota: [VI, Acórdão n.º 255/2002 - Diário da República n.º 155/2002, Série I-A de 2002-07-08](https://diariodarepublica.pt/dr/detalhe/acordao/255-2002-199450) declara a inconstitucionalidade, com força obrigatória geral, por violação do artigo 165.º, n.º 1, alínea b), da Constituição, das normas do n.º 1, alíneas a), b), c), d), e), f), g) e h), e do n.º 2, alíneas a) e b), do presente artigo, com efeitos a partir de 13 de abril de 2002.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22

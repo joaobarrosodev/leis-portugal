@@ -35,3 +35,5 @@ Foram ouvidas as associações representativas das empresas de segurança e dos 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição da República Portuguesa, o Governo decreta:
+
+> Nota: [Artigo 38.º, Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761) consultar a norma transitória constante do artigo 38.º do Decreto-Lei n.º 35/2004, de 21 de fevereiro.

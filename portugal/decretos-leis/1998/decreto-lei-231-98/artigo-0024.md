@@ -25,3 +25,5 @@ g) Modelo de uniforme a utilizar pelo pessoal de vigilância, no caso de pedido 
 5 - Os requerentes devem prestar as informações e apresentar os documentos complementares solicitados no prazo de 30 dias.
 
 6 - Concluída a instrução, o pedido será submetido ao Ministro da Administração Interna para decisão a proferir no prazo máximo de 30 dias.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22

@@ -52,4 +52,6 @@ d) De (euro) 498,80 a (euro) 3740,98 no caso das alíneas a) a d).
 
 7 - Nos casos de cumplicidade e de tentativa, bem como nas demais situações em que houver lugar à atenuação especial da sanção, os limites máximo e mínimo da coima são reduzidos para metade.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 94/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2002-303192), em vigor a partir de 2002-04-13

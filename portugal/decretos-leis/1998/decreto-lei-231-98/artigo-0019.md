@@ -28,4 +28,6 @@ i) Um representante do Conselho Nacional contra a Violência no Desporto, criado
 
 5 - A Secretaria-Geral do Ministério da Administração Interna presta o apoio técnico e administrativo necessário ao funcionamento do CSP.
 
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 35/2004 - Diário da República n.º 44/2004, Série I-A de 2004-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2004-569761), em vigor a partir de 2004-03-22
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 94/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2002-303192), em vigor a partir de 2002-04-13
