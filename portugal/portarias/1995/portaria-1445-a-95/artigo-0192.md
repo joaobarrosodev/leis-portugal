@@ -1,0 +1,3 @@
+###### Artigo 192.º
+
+O distintivo da boina para fuzileiros, conforme figura n.º 218, é de metal oxidado, de forma oval, com 0,050 m de altura e 0,040 m de largura; é constituído por duas espingardas de 0,035 m de comprimento, 0,025 m de cano, fazendo entre si um ângulo de 110º e cruzadas sobre uma âncora de 0,034 m de altura, com a haste vertical, tudo circundado por dois ramos de loureiro cujos extremos superiores tocam à direita e à esquerda um escudo de ponta redonda com bordadura, carregado de cinco quinas, com 0,010 m de altura e 0,009 m de largura, que encima o conjunto; a fixação à boina é conseguida por intermédio de dois parafusos, que se salientam da sua face posterior, e respectivas porcas.

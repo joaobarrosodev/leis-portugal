@@ -1,0 +1,5 @@
+###### Artigo 235.º
+
+- 1 - O impermeável preto, conforme figura n.º 251, é de tela de poliamida revestida a PVC maleável e tem a cor preta; de corte direito e rodado, sem cinto, com gola de colarinho e capuz fixo, abotoam-no à frente e a meio, a toda a altura, cinco botões de pressão, dos quais o superior, a descoberto, mantido normalmente desapertado e os quatro inferiores permanecem e actuam sob carcela; atrás, a meio, tem um rasgo vertical de 0,400 m, a partir da orla inferior, com dois botões de pressão que lhe limitam a abertura; as mangas nascem junto à gola e são ajustáveis aos pulsos por intermédio de presilhas e botões de pressão que as guarnecem nos punhos; tem ainda, no lado esquerdo do peito, uma platina vertical fixa, de 0,040 m de largo por 0,120 m de comprimento útil, que fecha com botão de pressão inserto no seu extremo superior, e, tanto à esquerda como à direita, logo abaixo da cinta, uma algibeira interior acessível do lado de fora através de uma abertura vertical; as costuras são vulcanizadas.
+
+2 - Destina-se a ser utilizado por todos os militares.
