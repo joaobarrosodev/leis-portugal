@@ -1,0 +1,3 @@
+###### Artigo 34.º — Disposições aplicáveis
+
+Ao pedido de licenciamento em área abrangida por plano de urbanização é aplicável o previsto nos artigos 14.º a 16.º e 18.º a 30.º, em matéria de requerimento, instrução do processo, saneamento e apreciação liminar, consultas no âmbito dos projectos das especialidades, deliberação final, caducidade da deliberação, alvará de licença de construção, especificações do alvará de licença de construção, caducidade do alvará, fiscalização da obra, livro de obra, alvará de licença de utilização, vistoria, especificações do alvará de licença de utilização, alterações ao projecto e alterações ao uso fixado em alvará de licença de utilização.
