@@ -72,6 +72,8 @@
 
 [Artigo 18.º — Pessoal](anexo/artigo-0018.md)
 
+[Artigo 18.º-A — Contrato de trabalho a termo certo](anexo/artigo-0018-a.md)
+
 [Artigo 19.º — Quadros de pessoal](anexo/artigo-0019.md)
 
 [Artigo 20.º — Incompatibilidades](anexo/artigo-0020.md)
