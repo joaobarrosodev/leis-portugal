@@ -4,10 +4,12 @@
 
 2 - O registo do início, alteração e cessação de actividade do comerciante individual, bem como da mudança da sua residência, só pode ser pedido pelo próprio ou seu representante.
 
-3 - Qualquer sócio ou outra pessoa com interesse pessoal no acto só pode pedir os actos de registo previstos nas alíneas a) e m) a s) do artigo 3.º e na alínea b) do artigo 10.º se os gerentes, administradores, liquidatários e demais representantes o não fizerem no prazo legal.
+3 - (Revogado).
 
 4 - Para o pedido de registo provisório do contrato de sociedade anónima com apelo a subscrição pública de acções só têm legitimidade os respectivos promotores.
 
 5 - O Ministério Público tem legitimidade para pedir os registos referidos nas alíneas h), i) e j) do artigo 9.º, bem como das acções por ele propostas e respectivas decisões finais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1993-648475), em vigor a partir de 1993-02-17
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 26/1987, 1º Suplemento, Série I de 1987-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-460388), em vigor a partir de 1987-02-05

@@ -26,7 +26,7 @@ l) A emissão de obrigações e a respectiva autorização;
 
 m) A designação e cessação de funções, por qualquer causa que não seja o decurso do tempo, dos membros dos órgãos de administração e de fiscalização das sociedades;
 
-n) A prestação de contas das sociedades anónimas e em comandita por acções, bem como das sociedades por quotas quando houver lugar a depósito;
+n) A prestação de contas das sociedades anónimas e sociedades em comandita por acções, bem como sociedades por quotas, quando houver lugar a depósito, e de contas consolidadas de sociedades obrigadas a prestá-las;
 
 o) A mudança da sede da sociedade;
 
@@ -41,6 +41,8 @@ s) O encerramento da liquidação ou o regresso à actividade da sociedade;
 t) A deliberação de manutenção do domínio total de uma sociedade por outra, em relação de grupo, bem como o termo dessa situação;
 
 u) O contrato de subordinação, suas modificações e seu termo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 238/91 - Diário da República n.º 149/1991, Série I-A de 1991-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1991-649958), produz efeitos a partir de 1991-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 349/89 - Diário da República n.º 236/1989, Série I de 1989-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1989-548986), em vigor a partir de 1990-01-01
 

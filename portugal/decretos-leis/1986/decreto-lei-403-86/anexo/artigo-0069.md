@@ -2,21 +2,35 @@
 
 1 - São registados por averbamento às inscrições a que respeitam os seguintes factos:
 
-a) O levantamento da inibição e a reabilitação do falido ou insolvente;
+a) A penhora, o arresto, o arrolamento e demais actos ou providências sobre créditos garantidos por penhor ou consignação de rendimentos;
 
-b) A mudança de residência do comerciante individual dentro da área de competência territorial da conservatória;
+b) A transmissão e o usufruto dos créditos referidos na alínea anterior;
 
-c) A deslocação da sede da pessoa colectiva ou do estabelecimento individual de responsabilidade limitada dentro da área de competência territorial da conservatória;
+c) A transmissão de quotas ou partes sociais por efeito de transferência global de patrimónios;
 
-d) A modificação, renúncia e revogação do mandato ou o seu substabelecimento;
+d) A transmissão e o usufruto do direito de algum ou alguns dos titulares de inscrição de bens integrados em herança indivisa ou património em liquidação, bem como a penhora, arresto, arrolamento, apreensão e demais actos ou providências sobre esse direito;
 
-e) A recondução ou cessação de funções de gerentes, administradores, directores, representantes e liquidatários;
+e) A cessão de posição contratual relativa à transferência de quotas ou partes sociais;
 
-f) A deliberação de aprovação do projecto de fusão e de cisão;
+f) O trespasse do usufruto de quotas ou partes sociais;
 
-g) O termo da situação de domínio total superveniente de grupo;
+g) A consignação judicial de rendimentos de quotas ou partes sociais objecto de inscrição de penhora;
 
-h) A emissão de cada série de obrigações.
+h) O levantamento da inibição e a reabilitação do falido ou insolvente;
+
+i) A mudança de residência do comerciante individual dentro da área de competência territorial da conservatória;
+
+j) A deslocação da sede da pessoa colectiva ou do estabelecimento individual de responsabilidade limitada dentro da área de competência territorial da conservatória;
+
+k) A modificação, renúncia e revogação do mandato ou o seu substabelecimento;
+
+l) A recondução ou cessação de funções de gerentes, administradores, directores, representantes e liquidatários;
+
+fm A deliberação de aprovação do projecto de fusão e de cisão;
+
+n) O termo da situação de domínio total superveniente de grupo;
+
+o) A emissão de cada série de obrigações.
 
 2 - São registados nos mesmos termos:
 
@@ -35,3 +49,5 @@ f) O cancelamento, total ou parcial, dos registos.
 3 - Podem ser feitos provisoriamente por dúvidas os averbamentos referidos no n.º 1.
 
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1993-648475), em vigor a partir de 1993-02-17

@@ -76,7 +76,7 @@
 
 [Artigo 26.º — Competência relativa às representações](anexo/artigo-0026.md)
 
-[Artigo 27.º — Mudança voluntária da sede da pessoa colectiva](anexo/artigo-0027.md)
+[Artigo 27.º — Mudança voluntária da sede de pessoa colectiva](anexo/artigo-0027.md)
 
 ### Capítulo III — Processo de registo
 
