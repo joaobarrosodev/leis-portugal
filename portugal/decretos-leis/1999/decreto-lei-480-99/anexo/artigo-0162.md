@@ -1,0 +1,5 @@
+###### Artigo 162.º — Forma dos processos
+
+1 - Os processos do contencioso das instituições de previdência, abono de família ou associações sindicais seguem os termos do processo comum previsto neste Código, salvo o disposto nos artigos seguintes.
+
+2 - Nos processos referidos no número anterior não há lugar a audiência preliminar.
