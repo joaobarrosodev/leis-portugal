@@ -1,0 +1,5 @@
+###### Artigo 16.º — Adenda ao prospecto
+
+1. Qualquer facto novo significativo, erro ou inexactidão importantes respeitantes à informação incluída no prospecto, que seja susceptível de influenciar a avaliação dos valores mobiliários e que ocorra ou seja detectado entre o momento em que o prospecto é aprovado e o encerramento definitivo da oferta pública ou, se for caso disso, o momento em que a negociação tem início, deve ser referido numa adenda ao prospecto. Esta adenda deve ser aprovada nas mesmas condições, no prazo máximo de sete dias úteis, e publicada, pelo menos, nos termos aplicados à publicação do prospecto inicial. O sumário, e quaisquer suas traduções, devem ser completados, se necessário, para ter em conta as novas informações incluídas na adenda.
+
+2. Os investidores que já tenham aceite adquirir ou subscrever os valores mobiliários antes de ser publicada a adenda devem ter o direito de revogar a sua aceitação durante um prazo não inferior a dois dias úteis após a publicação da adenda.

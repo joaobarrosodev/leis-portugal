@@ -1,0 +1,5 @@
+###### Artigo 23.º — Medidas cautelares
+
+1. Quando a autoridade competente do Estado-Membro de acolhimento verificar que foram cometidas irregularidades pelo emitente ou pelas instituições financeiras responsáveis pela oferta pública ou infracções às obrigações que recaem sobre os emitentes em virtude da admissão à negociação num mercado regulamentado dos seus valores mobiliários, esta deve dar conhecimento dos referidos factos à autoridade competente do Estado-Membro de origem.
+
+2. Se, não obstante as medidas tomadas pela autoridade competente do Estado-Membro de origem ou porque tais medidas se revelaram inadequadas, o emitente ou a instituição financeira responsável pela oferta pública continuar a infringir as disposições legais ou regulamentares aplicáveis, a autoridade competente do Estado-Membro de acolhimento, após informar a autoridade competente do Estado-Membro de origem, toma todas as medidas adequadas no intuito de proteger os investidores. A Comissão deve ser informada dessas medidas o mais rapidamente possível.
