@@ -10,6 +10,6 @@ c) Para fins de interesse público, quando requeridas pela autoridade competente
 
 d) Para trocas internacionais ou fins estatísticos do estado civil;
 
-e) Para instrução de processos por acidentes de trabalho, quando requisitados pelos tribunais, pelos sinistrados ou seus familiares;
+e) Para instrução de processos por acidentes de trabalho, quando requisitadas pelos tribunais, pelos sinistrados ou seus familiares;
 
 f) Para quaisquer outros fins, quando, por lei especial, sejam declaradas isentas.

@@ -22,7 +22,7 @@
 
 [Artigo 8.º — (Actos lavrados pelas autoridades estrangeiras)](artigo-0008.md)
 
-[Artigo 9.º — (Actos lavrados nas províncias ultramarinas)](artigo-0009.md)
+[Artigo 9.º — Actos lavrados no ultramar](artigo-0009.md)
 
 ### CAPÍTULO II — Órgãos do registo civil
 
@@ -32,7 +32,7 @@
 
 ### CAPÍTULO III — Regras de competência
 
-[Artigo 12.º — (Conservatória dos Registos Centrais)](artigo-0012.md)
+[Artigo 12.º — Conservatória dos Registos Centrais](artigo-0012.md)
 
 [Artigo 13.º — (Conservatórias do registo civil)](artigo-0013.md)
 
@@ -54,7 +54,7 @@
 
 [Artigo 20.º — (Livros diversos)](artigo-0020.md)
 
-[Artigo 21.º — (Livro Diário e de registo de emolumentos)](artigo-0021.md)
+[Artigo 21.º — Livro Diário e de registo de emolumentos](artigo-0021.md)
 
 [Artigo 22.º — (Livros de assentos)](artigo-0022.md)
 
@@ -64,7 +64,7 @@
 
 [Artigo 25.º — (Índice alfabético e verbetes onomásticos)](artigo-0025.md)
 
-[Artigo 26.º — (Livros de extractos)](artigo-0026.md)
+[Artigo 26.º — Livros de extractos](artigo-0026.md)
 
 [Artigo 27.º — (Livro de transcrição de assentos)](artigo-0027.md)
 
@@ -114,7 +114,7 @@
 
 [Artigo 47.º — (Destruição de documentos)](artigo-0047.md)
 
-[Artigo 48.º — (Extractos)](artigo-0048.md)
+[Artigo 48.º — Extractos](artigo-0048.md)
 
 [Artigo 49.º — (Livros com mais de cem anos)](artigo-0049.md)
 
@@ -140,7 +140,7 @@
 
 [Artigo 57.º — (Revogação da procuração)](artigo-0057.md)
 
-[Artigo 58.º — (Testemunhas abonatórias)](artigo-0058.md)
+[Artigo 58.º — Testemunhas abonatórias](artigo-0058.md)
 
 [Artigo 59.º — (Quem pode ser testemunha)](artigo-0059.md)
 
@@ -162,11 +162,11 @@
 
 [Artigo 65.º — (Assentos lavrados por inscrição)](artigo-0065.md)
 
-[Artigo 66.º — (Assentos lavrados por transcrição)](artigo-0066.md)
+[Artigo 66.º — Assentos lavrados por transcrição](artigo-0066.md)
 
 [Artigo 67.º — (Assentos consulares)](artigo-0067.md)
 
-[Artigo 68.º — (Requisitos gerais)](artigo-0068.md)
+[Artigo 68.º — Requisitos gerais](artigo-0068.md)
 
 [Artigo 69.º — (Menções especiais dos assentos por transcrição)](artigo-0069.md)
 
@@ -182,7 +182,7 @@
 
 [Artigo 75.º — (Feitura)](artigo-0075.md)
 
-[Artigo 76.º — (Intervenientes)](artigo-0076.md)
+[Artigo 76.º — Intervenientes](artigo-0076.md)
 
 [Artigo 77.º — (Assinatura)](artigo-0077.md)
 
@@ -222,13 +222,13 @@
 
 [Artigo 93.º — (Averbamentos aos assentos de emancipação)](artigo-0093.md)
 
-[Artigo 94.º — (Lançamento dos averbamentos)](artigo-0094.md)
+[Artigo 94.º — Lançamento dos averbamentos](artigo-0094.md)
 
 [Artigo 95.º — (Prazo)](artigo-0095.md)
 
-[Artigo 96.º — (Forma)](artigo-0096.md)
+[Artigo 96.º — Forma](artigo-0096.md)
 
-[Artigo 97.º — (Assinatura)](artigo-0097.md)
+[Artigo 97.º — Assinatura](artigo-0097.md)
 
 [Artigo 98.º — (Averbamento em conservatória distinta da que lavrou o registo)](artigo-0098.md)
 
@@ -242,7 +242,7 @@
 
 [Artigo 103.º — (Averbamento da dissolução, declaração de nulidade ou anulação do casamento e da interrupção da sociedade conjugal)](artigo-0103.md)
 
-[Artigo 104.º — (Averbamento de actos registados na própria conservatória)](artigo-0104.md)
+[Artigo 104.º — Averbamento de actos registados na própria conservatória](artigo-0104.md)
 
 [Artigo 105.º — (Averbamentos omissos)](artigo-0105.md)
 
@@ -278,11 +278,11 @@
 
 ##### SUBSECÇÃO III — Cancelamento do registo
 
-[Artigo 116.º — (Fundamentos)](artigo-0116.md)
+[Artigo 116.º — Fundamentos](artigo-0116.md)
 
 ##### SUBSECÇÃO IV — Rectificação do registo
 
-[Artigo 117.º — (Fundamentos)](artigo-0117.md)
+[Artigo 117.º — Fundamentos](artigo-0117.md)
 
 [Artigo 118.º — (Integração das rectificações no texto dos assentos)](artigo-0118.md)
 
@@ -376,7 +376,7 @@
 
 [Artigo 154.º — (Registo lavrado por assento)](artigo-0154.md)
 
-[Artigo 155.º — (Menções especiais dos assentos)](artigo-0155.md)
+[Artigo 155.º — Menções especiais dos assentos](artigo-0155.md)
 
 [Artigo 156.º — (Referências complementares)](artigo-0156.md)
 
@@ -406,7 +406,7 @@
 
 [Artigo 167.º — (Declaração para casamento)](artigo-0167.md)
 
-[Artigo 168.º — (Forma externa da declaração)](artigo-0168.md)
+[Artigo 168.º — Forma externa da declaração](artigo-0168.md)
 
 [Artigo 169.º — (Documentos)](artigo-0169.md)
 
@@ -416,7 +416,7 @@
 
 [Artigo 172.º — (Requisitos especiais das certidões de registo de nascimento)](artigo-0172.md)
 
-[Artigo 173.º — (Afixação de editais)](artigo-0173.md)
+[Artigo 173.º — Afixação de editais](artigo-0173.md)
 
 [Artigo 174.º — (Substituição da afixação do edital no local da residência)](artigo-0174.md)
 
@@ -554,11 +554,11 @@
 
 [Artigo 228.º — (Registo consular)](artigo-0228.md)
 
-[Artigo 229.º — (Processo preliminar)](artigo-0229.md)
+[Artigo 229.º — Processo preliminar](artigo-0229.md)
 
 [Artigo 230.º — (Remessa do duplicado)](artigo-0230.md)
 
-[Artigo 231.º — (Transcrição)](artigo-0231.md)
+[Artigo 231.º — Transcrição](artigo-0231.md)
 
 ##### SUBSECÇÃO VII — Efeitos do registo de casamento
 
@@ -598,7 +598,7 @@
 
 [Artigo 245.º — (Competência)](artigo-0245.md)
 
-[Artigo 246.º — (Menções especiais)](artigo-0246.md)
+[Artigo 246.º — Menções especiais](artigo-0246.md)
 
 [Artigo 247.º — (Óbito de pessoa desconhecida)](artigo-0247.md)
 
@@ -640,7 +640,7 @@
 
 ##### SUBSECÇÃO VII — Comunicações obrigatórias
 
-[Artigo 262.º — (Comunicação do óbito dos estrangeiros)](artigo-0262.md)
+[Artigo 262.º — Comunicação do óbito dos estrangeiros](artigo-0262.md)
 
 [Artigo 263.º — (Comunicações que os conservadores devem efectuar)](artigo-0263.md)
 
@@ -694,7 +694,7 @@
 
 [Artigo 281.º — (Registos irregulares)](artigo-0281.md)
 
-[Artigo 282.º — (Quem pode pedir certidões)](artigo-0282.md)
+[Artigo 282.º — Quem pode pedir certidões](artigo-0282.md)
 
 [Artigo 283.º — (Certidões requisitadas pelos párocos)](artigo-0283.md)
 
@@ -714,11 +714,11 @@
 
 [Artigo 291.º — (Aposição do selo branco)](artigo-0291.md)
 
-[Artigo 292.º — (Fotocópia de assento)](artigo-0292.md)
+[Artigo 292.º — Fotocópia de assento](artigo-0292.md)
 
 #### SECÇÃO II — Boletins
 
-[Artigo 293.º — (Obrigatoriedade da sua passagem)](artigo-0293.md)
+[Artigo 293.º — Obrigatoriedade da sua passagem](artigo-0293.md)
 
 [Artigo 294.º — (Forma e conteúdo)](artigo-0294.md)
 
@@ -726,13 +726,13 @@
 
 [Artigo 295.º — (Entrega)](artigo-0295.md)
 
-[Artigo 296.º — (Conteúdo)](artigo-0296.md)
+[Artigo 296.º — Conteúdo](artigo-0296.md)
 
 [Artigo 297.º — (Base da sua emissão)](artigo-0297.md)
 
 [Artigo 298.º — (Nascimentos registados antes de 14 de Abril de 1924)](artigo-0298.md)
 
-[Artigo 299.º — (Apresentação da cédula)](artigo-0299.md)
+[Artigo 299.º — Apresentação da cédula](artigo-0299.md)
 
 [Artigo 300.º — (Passagem de nova cédula)](artigo-0300.md)
 
@@ -764,7 +764,7 @@
 
 [Artigo 312.º — (Constituição de advogado)](artigo-0312.md)
 
-[Artigo 313.º — (Intervenção do Ministério Público)](artigo-0313.md)
+[Artigo 313.º — Intervenção do Ministério Público](artigo-0313.md)
 
 [Artigo 314.º — (Devolução dos processos à conservatória)](artigo-0314.md)
 
@@ -790,19 +790,19 @@
 
 [Artigo 323.º — (Admissibilidade de recurso)](artigo-0323.md)
 
-[Artigo 324.º — (Isenção de selos e emolumentos)](artigo-0324.md)
+[Artigo 324.º — Isenção de selos e emolumentos](artigo-0324.md)
 
 [Artigo 325.º — (Rectificação dos assentos do registo paroquial)](artigo-0325.md)
 
 ##### SUBSECÇÃO II — Processo de justificação administrativa
 
-[Artigo 326.º — (Domínio de aplicação)](artigo-0326.md)
+[Artigo 326.º — Domínio de aplicação](artigo-0326.md)
 
-[Artigo 327.º — (Documento a juntar à comunicação)](artigo-0327.md)
+[Artigo 327.º — Organização e instrução](artigo-0327.md)
 
-[Artigo 328.º — (Organização e informação do processo)](artigo-0328.md)
+[Artigo 328.º — Despacho final](artigo-0328.md)
 
-[Artigo 329.º — (Decisão final)](artigo-0329.md)
+[Artigo 329.º — Participação ao Ministério Público](artigo-0329.md)
 
 #### SECÇÃO III — Processos especiais
 
@@ -980,7 +980,7 @@
 
 [Artigo 401.º — (Registos consulares)](artigo-0401.md)
 
-[Artigo 402.º — (Modelos de livros e impressos em uso)](artigo-0402.md)
+[Artigo 402.º — Modelos de livros e impressos em uso](artigo-0402.md)
 
 ### CAPÍTULO VI — Disposições finais
 
@@ -1042,17 +1042,17 @@
 
 [Artigo 27.º — Pelo processo a que se refere o artigo 346.º ... 100$00](artigo-0027-2.md)
 
-[Artigo 28.º — Pelo processo a que se refere o artigo 316.º, quando instaurado a requerimento dos interessados ... 120$00](artigo-0028-2.md)
+[Artigo 28.º](artigo-0028-2.md)
 
 [Artigo 29.º](artigo-0029-2.md)
 
 [Artigo 30.º](artigo-0030-2.md)
 
-[Artigo 31.º — 1. Pela passagem de duplicados dos boletins referidos no n.º 3 do artigo 293.º ou de cédula pessoal ... 5$00](artigo-0031-2.md)
+[Artigo 31.º](artigo-0031-2.md)
 
 [Artigo 32.º](artigo-0032-2.md)
 
-[Artigo 33.º — 1. Pela requisição de qualquer certidão por intermédio de repartição do registo civil diversa da competente para a sua passagem e dos respectivos postos ... 5$00](artigo-0033-2.md)
+[Artigo 33.º](artigo-0033-2.md)
 
 [Artigo 34.º — 1. Pelo acto de casamento celebrado fora da repartição, exceptuando o casamento urgente ... 200$00](artigo-0034-2.md)
 
