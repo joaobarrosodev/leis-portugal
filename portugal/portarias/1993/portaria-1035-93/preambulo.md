@@ -48,11 +48,7 @@ Contingente da alínea a) do n.º 1 do n.º 6.º da [Portaria n.º 1074/91](http
 
 2 - As vagas eventualmente sobrantes desta operação não serão utilizáveis para qualquer fim.
 
-4.º
-
-Regime pós-laboral
-
-O curso a que se refere o n.º 1.º será ministrado exclusivamente em regime pós-laboral.
+> Alterado pelo/a [Portaria n.º 1270/93](https://diariodarepublica.pt/dr/detalhe/portaria/1270-1993-537414), publicado em 1993-12-15.
 
 Ministério da Educação.
 
