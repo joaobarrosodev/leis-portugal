@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Aplicações relevantes](artigo-0004.md)
 
-[Artigo 5.º — Montante dos incentivos e dos investimentos](artigo-0005.md)
+[Artigo 5.º — Montante dos incentivos](artigo-0005.md)
 
 [Artigo 6.º — Selecção das candidaturas](artigo-0006.md)
 

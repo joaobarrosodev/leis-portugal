@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Natureza dos incentivos
 
-O incentivo a conceder assume a forma de subvenção financeira a fundo perdido, determinada pela atribuição de um prémio ao abate, no caso previsto no n.º 2 do artigo 4.º, e pela aplicação de uma percentagem sobre despesas elegíveis, nos restantes casos.
+Os incentivos a conceder assumem a forma de subvenção financeira a fundo perdido, a definir nos termos do artigo 5.º
+
+> Alterado pelo/a [Decreto-Lei n.º 386/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/386-1998-222178), publicado em 1998-12-04.
