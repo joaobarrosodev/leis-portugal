@@ -1,20 +1,36 @@
-## ANEXO I — Literatura Novilatina em Portugal
+## ANEXO I — Literaturas Clássicas
+
+> Alterado pelo/a [Portaria n.º 810/83](https://diariodarepublica.pt/dr/detalhe/portaria/810-1983-454049), publicado em 1983-08-03.
 
 1 - Área científica do curso:
 
-Literatura Novilatina em Portugal.
+Literaturas Clássicas (Latina, Grega e Portuguesa).
 
-2 - Áreas e unidades de crédito necessárias à obtenção do curso:
+2 - Áreas e unidades de crédito necessárias à obtenção do grau:
 
-a) Literatura Novilatina em Portugal ... 8
+a) Obrigatórias:
 
-b) Literatura Latina ... 4
+I) Literatura Novilatina em Portugal ... 3
 
-c) Literatura Portuguesa Clássica ... 4
+II) Literatura Grega ... 3
 
-Total ... 16
+III) Literatura Latina ... 1,5
 
-3 - Licenciaturas a que se refere o n.º 6.º, n.º 1:
+IV) Literatura Portuguesa Clássica ... 1,5
+
+V) Literatura Latina Medieval ... 1,5
+
+b) Opcionais:
+
+I) Literatura Novilatina em Portugual ... 6
+
+II) Literatura Grega ... 6
+
+Total ... 16,5
+
+3 - Licenciaturas a que se refere o n.º 1 do n.º 6.º:
+
+> Alterado pelo/a [Portaria n.º 810/83](https://diariodarepublica.pt/dr/detalhe/portaria/810-1983-454049), publicado em 1983-08-03.
 
 a) Filologia Clássica;
 
@@ -22,4 +38,8 @@ b) Línguas e Literaturas Clássicas, variante de Estudos Clássicos e Portugues
 
 4 - Especialidades a que se refere o n.º 11.º:
 
-Literatura Latina.
+a) Literatura Latina;
+
+b) Literatura Grega.
+
+> Alterado pelo/a [Portaria n.º 810/83](https://diariodarepublica.pt/dr/detalhe/portaria/810-1983-454049), publicado em 1983-08-03.

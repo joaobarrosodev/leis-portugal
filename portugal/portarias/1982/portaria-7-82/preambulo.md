@@ -12,7 +12,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Educação e das Univ
 
 A Universidade de Coimbra, através da Faculdade de Letras, concede o grau de mestre em:
 
-a) Literatura Novilatina em Portugal;
+a) Literaturas Clássicas;
+
+> Alterado pelo/a [Portaria n.º 810/83](https://diariodarepublica.pt/dr/detalhe/portaria/810-1983-454049), publicado em 1983-08-03.
 
 b) Literatura Portuguesa;
 
