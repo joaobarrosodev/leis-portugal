@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-11-17 | Decreto-Lei n.º 44699 |
+| 1983-05-27 | Decreto-Lei n.º 227/83 |
