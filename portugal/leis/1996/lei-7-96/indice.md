@@ -63,3 +63,5 @@
 [Artigo 26.º — Presidente eleito](artigo-0026.md)
 
 [Artigo 27.º — Disposições finais](artigo-0027.md)
+
+[Assinatura](assinatura.md)
