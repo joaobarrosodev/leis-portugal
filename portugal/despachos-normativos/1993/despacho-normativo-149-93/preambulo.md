@@ -6,6 +6,8 @@ Determina-se o seguinte:
 
 1 - É criado no quadro da Direcção-Geral dos Serviços de Gestão e Organização, aprovado pela [Portaria n.º 110/93](https://diariodarepublica.pt/dr/detalhe/portaria/110-1993-599877), de 30 de Janeiro, um lugar de técnico superior principal da carreira de técnico superior de biblioteca e documentação, a extinguir quando vagar.
 
-2 - A criação do lugar referido no número anterior produz efeitos desde 10 de Junho de 1992, considerando-se tais efeitos como reportados ao quadro da ex-Biblioteca Nacional até à entrada em vigor da portaria referida no número anterior.
+2 - A criação do lugar referido no número anterior produz efeitos a partir de 1 de Abril de 1992, considerando-se tais efeitos como reportados ao quadro da ex-Biblioteca Nacional até à entrada em vigor da portaria referida no número anterior.
+
+> Alterado pelo/a [Despacho Normativo n.º 355/93](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/355-1993-690794), publicado em 1993-11-11.
 
 Presidência do Conselho de Ministros e Ministério das Finanças, 7 de Maio de 1993. - O Secretário de Estado da Cultura, Pedro Miguel Santana Lopes. - A Secretária de Estado Adjunta e do Orçamento, Maria Manuela Dias Ferreira Leite.
