@@ -8,7 +8,7 @@ a) Lavrar testamentos públicos, instrumentos de aprovação, depósito e abertu
 
 b) Lavrar outros instrumentos públicos nos livros de notas e fora deles;
 
-c) Exarar termos de autenticação em documentos particulares ou de simples reconhecimento da autoria da letra com que esses documentos estão escritos ou das assinaturas neles apostas;
+c) Exarar termos de autenticação em documentos particulares ou de reconhecimento da autoria da letra com que esses documentos estão escritos ou das assinaturas neles apostas;
 
 d) Passar certificados de vida e identidade e, bem assim, do desempenho de cargos públicos, de gerência ou de administração de pessoas colectivas;
 
@@ -22,16 +22,16 @@ h) Lavrar instrumentos para receber a declaração, com carácter solene ou sob 
 
 i) Lavrar instrumentos de actas de reuniões de órgãos sociais;
 
-j) Lavrar termos de abertura de sinal;
+j) Transmitir por telecópia, sob forma certificada, o teor dos instrumentos públicos, registos e outros documentos que se achem arquivados no cartório, a outros serviços públicos perante os quais tenham de fazer fé e receber os que lhe forem transmitidos, por esses serviços, nas mesmas condições;
 
-l) Transmitir por telecópia, sob forma certificada, o teor dos instrumentos públicos, registos e outros documentos que se achem arquivados no cartório, a outros serviços públicos perante os quais tenham de fazer fé e receber os que lhe forem transmitidos, por esses serviços, nas mesmas condições;
+l) Intervir nos actos jurídicos extrajudiciais a que os interessados pretendam dar garantias especiais de certeza ou de autenticidade;
 
-m) Intervir nos actos jurídicos extrajudiciais a que os interessados pretendam dar garantias especiais de certeza ou de autenticidade;
-
-n) Conservar os documentos que por lei devam ficar no arquivo notarial e os que lhe forem confiados com esse fim.
+m) Conservar os documentos que por lei devam ficar no arquivo notarial e os que lhe forem confiados com esse fim.
 
 3 - Salvo disposição legal em contrário, o notário pode praticar, dentro da área do concelho em que se encontra sediado o cartório notarial, todos os actos da sua competência que lhe sejam requisitados, ainda que respeitem a pessoas domiciliadas ou a bens situados fora dessa área.
 
 4 - A solicitação dos interessados, o notário pode requisitar por qualquer via, a outros serviços públicos, os documentos necessários à instrução dos actos da sua competência.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12

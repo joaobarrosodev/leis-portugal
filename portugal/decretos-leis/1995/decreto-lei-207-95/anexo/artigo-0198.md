@@ -1,6 +1,6 @@
 ###### Artigo 198.º — Selos dos livros
 
-1 - Os livros indicados nas alíneas a) a d), g) e h) do n.º 1 do artigo 7.º estão sujeitos ao imposto a que se refere o artigo 112 da Tabela Geral do Imposto do Selo.
+1 - Os livros indicados nas alíneas a) a c), f) e g) do n.º 1 do artigo 7.º estão sujeitos ao imposto a que se refere o artigo 112 da Tabela Geral do Imposto do Selo.
 
 2 - O imposto do selo dos livros de notas é liquidado e cobrado por cada lauda total ou parcialmente utilizada pela escrita dos actos, à medida que forem sendo lavrados, sendo o imposto devido pelo acto que ocupar a primeira linha de cada lauda.
 
@@ -11,6 +11,8 @@
 5 - É também da responsabilidade do cartório o selo devido pelas escrituras de rectificação de actos notariais por erro imputável aos serviços, bem como o selo das laudas por elas ocupadas.
 
 6 - Não é devido selo pelas laudas que contiverem os termos de abertura e de encerramento, se as linhas restantes não forem utilizadas para a escrita de qualquer acto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12
 

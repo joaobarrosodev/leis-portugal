@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Elaboração de fichas
 
-1 - Em cada cartório deve haver índices dos outorgantes e dos sinais, pelo sistema de fichas ou de verbetes onomásticos, que devem ser preenchidos diariamente.
+1 - Em cada cartório deve haver índices dos outorgantes, pelo sistema de fichas ou de verbetes onomásticos, que devem ser preenchidos diariamente.
 
 2 - Deve ser organizado um índice privativo de testamentos e de todos os actos que lhes respeitem.
 
@@ -11,3 +11,5 @@
 5 - A organização dos índices é extensiva aos documentos arquivados a pedido dos interessados, aos demais documentos registados no livro a que se refere a alínea b) do artigo 16.º e às procurações apresentadas para integrar ou instruir algum acto, quando os respectivos poderes não sejam limitados à prática do mesmo.
 
 6 - As fichas e os verbetes referidos nos números anteriores podem ser substituídos por registos informáticos, com excepção dos respeitantes ao índice privativo a que se refere o n.º 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25

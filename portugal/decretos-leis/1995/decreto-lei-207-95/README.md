@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-10-31 | Declaração de Rectificação n.º 130/95 |
 | 1996-05-12 | Decreto-Lei n.º 40/96 |
 | 1996-05-31 | Declaração de Rectificação n.º 10-A/96 |
+| 1996-12-25 | Decreto-Lei n.º 250/96 |

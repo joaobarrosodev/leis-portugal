@@ -6,7 +6,7 @@
 
 3 - É permitido o uso de algarismos e abreviaturas:
 
-a) Nos termos de abertura de sinal, reconhecimentos, averbamentos, extractos, registos e contas;
+a) Nos reconhecimentos, averbamentos, extractos, registos e contas;
 
 b) Na indicação da naturalidade e residência;
 
@@ -21,3 +21,5 @@ f) Na referenciação de diplomas legais e de documentos arquivados ou exibidos;
 g) Nas palavras usadas para designar títulos académicos ou honoríficos.
 
 4 - Os instrumentos, certificados, certidões e outros documentos análogos e, ainda, os termos de autenticação são lavrados sem espaços em branco, que devem ser inutilizados por meio de um traço horizontal, se alguma linha do acto não for inteiramente ocupada pelo texto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25

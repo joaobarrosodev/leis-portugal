@@ -1,9 +1,9 @@
 ###### Artigo 116.º — Procurações e substabelecimentos
 
-1 - As procurações que exijam intervenção notarial podem ser lavradas por instrumento público, por documento escrito e assinado pelo representado com reconhecimento presencial da letra e assinatura, por documento autenticado ou por documento assinado pelo representado com reconhecimento da assinatura.
+1 - As procurações que exijam intervenção notarial podem ser lavradas por instrumento público, por documento escrito e assinado pelo representado com reconhecimento presencial da letra e assinatura ou por documento autenticado.
 
-2 - As procurações com poderes gerais de administração civil ou de gerência comercial, para contrair obrigações cambiárias, para fins que envolvam confissão, desistência ou transacção em pleitos judiciais, ou a representação em actos que devam realizar-se por escritura pública ou outro modo autêntico ou para cuja prova seja exigido documento autêntico, devem ser conferidas por uma das três primeiras formas previstas no número anterior, sem prejuízo do disposto no número seguinte.
+2 - As procurações conferidas também no interesse de procurador ou de terceiro devem ser lavradas por instrumento público cujo original é arquivado no cartório notarial.
 
-3 - As procurações conferidas também no interesse de procurador ou de terceiro devem ser lavradas por instrumento público cujo original é arquivado no cartório notarial.
+3 - Os substabelecimentos revestem a forma exigida para as procurações.
 
-4 - Os substabelecimentos revestem a forma exigida para as procurações.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25

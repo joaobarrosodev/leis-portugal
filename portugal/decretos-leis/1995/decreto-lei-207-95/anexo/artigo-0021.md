@@ -2,7 +2,7 @@
 
 1 - Os livros devem ser encadernados antes de utilizados.
 
-2 - Os livros de notas e, bem assim, o livro a que se refere a alínea f) do n.º 1 do artigo 7.º podem ser formados por fascículos ou folhas soltas, os quais devem ser encadernados, depois de utilizados, em volume com o máximo de 150 folhas.
+2 - Os livros de notas e, bem assim, o livro a que se refere a alínea e) do n.º 1 do artigo 7.º podem ser formados por fascículos ou folhas soltas, os quais devem ser encadernados, depois de utilizados, em volume com o máximo de 150 folhas.
 
 3 - Nos livros formados por fascículos ou folhas soltas, os actos podem ser lavrados em papel sem pauta, marginado, observando-se o disposto no Regulamento Geral do Imposto do Selo e respectiva Tabela, quanto ao número de linhas de escrita.
 
@@ -11,3 +11,5 @@
 5 - O uso de livros de notas para escrituras diversas, formados por folhas soltas, apenas é permitido relativamente a um dos volumes desdobrados nos termos do n.º 2 do artigo 10.º, quando o notário esteja em exercício ou o autorizar, por escrito, para cada caso.
 
 6 - Além dos referidos nos números anteriores, outros livros podem ser submetidos a tratamento informático mediante despacho do director-geral dos Registos e do Notariado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/96 - Diário da República n.º 297/1996, Série I-A de 1996-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1996-145862), em vigor a partir de 1996-12-25
