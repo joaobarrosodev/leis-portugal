@@ -32,9 +32,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 2 - Em Janeiro e Fevereiro, a caça a estas espécies só é permitida pelos processos, nos locais e demais condições definidos em edital da DGF.
 
-7.º - 1 - A caça às perdizes, lebres e coelhos é permitida desde o dia 23 de Outubro até ao dia 31 de Dezembro.
+7.º - (Revogado.)
 
-2 - A caça de batida aos coelhos é permitida apenas nos locais, dias e demais condições definidos em edital da DGF.
+> Alterado pelo/a [Portaria n.º 647-A/88](https://diariodarepublica.pt/dr/detalhe/portaria/647-a-1988-305448), publicado em 1988-09-26.
 
 8.º - A caça ao javali é permitida:
 
