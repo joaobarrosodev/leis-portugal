@@ -79,3 +79,5 @@
 ### Capítulo V — Disposições finais e transitórias
 
 [Artigo 34.º — Revogação e entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
