@@ -110,21 +110,23 @@ Malhagem mínima (miúdo) - 80 mm;
 
 Número máximo de redes por caçada (por embarcação) - 15.
 
-10 - Rede de emalhar de um pano fundeada (ver nota a)
+10 - Rede de emalhar de um pano fundeada (ver nota a).
 
 Características:
 
 Comprimento máximo da rede - 50 m;
 
-Altura máxima da rede - 3 m;
+Altura máxima da rede - 4 m;
 
-Malhagem mínima - 60 mm;
+Malhagem mínima - 60 mm ou 120 mm;
 
 Número máximo de redes por caçada - 15;
 
 Número de caçadas por embarcação - 1.
 
 (nota a) Esta rede, com as mesmas características, pode ser utilizada na modalidade de deriva, nos termos do artigo 19.º
+
+> Alterado pelo/a [Portaria n.º 900/95 - Diário da República n.º 163/1995, Série I-B de 1995-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/900-1995-462385), em vigor a partir de 1995-07-22.
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 783/91 - Diário da República n.º 181/1991, Série I-B de 1991-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/783-1991-682253), em vigor a partir de 1991-08-13.
 

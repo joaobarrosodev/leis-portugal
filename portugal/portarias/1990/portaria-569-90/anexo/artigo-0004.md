@@ -28,8 +28,10 @@ g) Cana de pesca e linha de mão;
 
 h) Arrasto de vara (para a captura de camarão);
 
-i) Rede de emalhar de um pano, fundeada ou de deriva (para a captura de robalo e tainha).
+i) Rede de emalhar de um pano, fundeada ou de deriva.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a [Portaria n.º 900/95 - Diário da República n.º 163/1995, Série I-B de 1995-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/900-1995-462385), em vigor a partir de 1995-07-22.
 
 > Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), em vigor a partir de 1991-08-31.

@@ -52,11 +52,11 @@
 
 [Artigo 15.º — Pesca com arrasto de vara](anexo/artigo-0015.md)
 
-[Artigo 16.º — Condicionamentos ao exercício da pesca com arrasto de vara](anexo/artigo-0016.md)
+[Artigo 16.º — Condicionamento ao exercício da pesca com arrasto de vara](anexo/artigo-0016.md)
 
 [Artigo 17.º — Pesca com rede de emalhar de um pano fundeada](anexo/artigo-0017.md)
 
-[Artigo 18.º — Condicionamentos ao exercício da pesca com rede de emalhar fundeada de um pano](anexo/artigo-0018.md)
+[Artigo 18.º — Condicionamento ao exercício da pesca com rede de emalhar fundeada de um pano](anexo/artigo-0018.md)
 
 [Artigo 19.º — Redes de emalhar de um pano, de deriva](anexo/artigo-0019.md)
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-08-31 | leis-portugal (ato por identificar) |
 | 1991-08-13 | Portaria n.º 783/91 |
+| 1995-07-22 | Portaria n.º 900/95 |
