@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Pessoal dirigente)
+###### Artigo 3.º — (Pessoal dirigente)
 
 1 - Os cargos de presidente e vogal do conselho de direcção são equiparados, respectivamente, a director-geral e subdirector-geral.
 
@@ -16,8 +16,10 @@ b) Indivíduos possuidores de curso superior e experiência adequada.
 
 6 - Os lugares de chefe de delegação, equiparados a chefe de repartição, serão providos de entre:
 
-a) Técnicos de estatística principal ou de 1.ª classe com, pelo menos, três anos de bom e efectivo serviço na categoria;
+a) (Revogada.)
 
 b) Chefes de secção com o mínimo de três anos de bom e efectivo serviço na categoria;
 
 c) Indivíduos possuidores de curso superior e experiência adequada.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 63/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/63-1982-375264), publicado em 1982-09-27.

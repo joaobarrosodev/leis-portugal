@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Estrutura orgânica)
+###### Artigo 1.º — (Estrutura orgânica)
 
 São criadas nas direcções de serviços adiante nomeadas as secções de apoio e de execução técnica seguintes:
 

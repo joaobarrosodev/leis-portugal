@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Carreira de topógrafo)
+###### Artigo 6.º — (Carreira de topógrafo)
 
 1 - Os lugares de topógrafo principal e de 1.ª classe serão providos, mediante provas de selecção, de entre, respectivamente, topógrafos de 1.ª classe e de 2.ª classe com, pelo menos, três anos de bom e efectivo serviço na categoria.
 

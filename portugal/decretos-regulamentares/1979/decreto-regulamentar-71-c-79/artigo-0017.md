@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Primeiro provimento)
+###### Artigo 17.º — (Primeiro provimento)
 
 1 - Até 31 de Dezembro de 1979, o provimento dos lugares do quadro de pessoal anexo ao presente diploma poderá fazer-se de entre o pessoal que à data da entrada em vigor deste decreto se encontre vinculado a qualquer título ao Instituto Nacional de Estatística, sem prejuízo das habilitações estabelecidas, de acordo com as seguintes regras:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Carreira administrativa)
+###### Artigo 11.º — (Carreira administrativa)
 
 1 - Os lugares de primeiro-oficial e segundo-oficial serão providos de entre, respectivamente, segundos-oficiais habilitados com o curso geral do ensino secundário e terceiros-oficiais com, pelo menos, três anos de bom e efectivo serviço na categoria.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Chefe de secção)
+###### Artigo 5.º — (Chefe de secção)
 
 Os lugares de chefe de secção serão providos de entre:
 
