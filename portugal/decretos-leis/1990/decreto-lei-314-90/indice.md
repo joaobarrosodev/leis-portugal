@@ -11,3 +11,5 @@
 [Artigo 4.º — Direitos e regalias dos GDFAS](artigo-0004.md)
 
 [Artigo 5.º — Do uso do cartão de GDFAS](artigo-0005.md)
+
+[Assinatura](assinatura.md)
