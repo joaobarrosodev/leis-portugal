@@ -6,13 +6,13 @@ a) Técnicos de 1.ª classe, de entre indivíduos diplomados com curso superior 
 
 b) Técnicos de 2.ª classe, de entre indivíduos diplomados com curso superior adequado ao exercício das respectivas funções e de preferência entre técnicos auxiliares principais ou adjunto do chefe de secretaria, se nas condições anteriores; ou de técnicos auxiliares principais ou adjunto do chefe de secretaria, se não diplomados, mas com, pelo menos, cinco anos de bom e efectivo serviço na categoria e reconhecidas condições para o desempenho das funções;
 
-c) Chefe de secretaria, de entre indivíduos diplomados com curso superior adequado ao exercício das respectivas funções e de preferência entre o adjunto do chefe de secretaria nas condições anteriores ou, quando não diplomado, com, pelo menos, cinco anos de bom e efectivo serviço na categoria e reconhecidas condições para o desempenho das funções;
+c) Chefe de secretaria, de entre indivíduos diplomados com curso superior adequado ao exercício das respectivas funções ou de entre primeiros-oficiais com pelo menos três anos de bom e efectivo serviço na categoria;
 
 d) Chefe de contabilidade e tesoureiro de 1.ª, de entre indivíduos diplomados com curso superior ou pelos institutos comerciais, adequados ao exercício das respectivas funções, ou de entre contabilistas de 1.ª ou tesoureiros de 2.ª, com, pelo menos, três anos de bom e efectivo serviço na categoria;
 
 e) Técnicos auxiliares principais, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe, de entre indivíduos diplomados com o curso superior adequado ou pelos institutos comerciais e industriais ou com qualificação profissional resultante da frequência do estágio especializado previsto no n.º 3 deste artigo ou de entre, respectivamente, técnicos auxiliares de 1.ª classe, técnicos auxiliares de 2.ª classe e técnicos auxiliares de 3.ª classe com, pelo menos, três anos de bom e efectivo serviço na categoria e as habilitações referidas neste diploma;
 
-f) Adjunto do chefe de secretaria, primeiros e segundos-oficiais, de entre diplomados com curso superior adequado ou pelos institutos comerciais para os lugares de adjunto do chefe de secretaria ou de entre, respectivamente, primeiros, segundos e terceiros-oficiais, com, pelo menos, três anos de bom e efectivo serviço na categoria;
+f) Primeiros-oficiais e segundos-oficiais, de entre, respectivamente, segundos-oficiais e terceiros-oficiais com pelo menos três anos de bom e efectivo serviço na categoria;
 
 g) Contabilistas de 1.ª classe e tesoureiro de 2.ª classe, de entre os contabilistas de 2.ª classe, com, pelo menos, três anos de bom e efectivo serviço na categoria;
 
@@ -49,6 +49,8 @@ s) Contínuos, de entre indivíduos com escolaridade obrigatória.
 5. Os funcionários da carreira de pessoal administrativo, para transitarem para a carreira de pessoal técnico, nos termos do número anterior, deverão frequentar, com aproveitamento, o estágio referido em 3.
 
 6. Os montadores de telecomunicações de 1.ª poderão transitar para a carreira de pessoal técnico, na categoria de técnico auxiliar de 1.ª classe, desde que possuam seis meses na categoria, habilitações equivalentes à dos técnicos auxiliares de 3.ª classe, incluindo o estágio, e ainda o parecer favorável da comissão de gestão.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto n.º 85/80 - Diário da República n.º 217/1980, Série I de 1980-09-19](https://diariodarepublica.pt/dr/detalhe/decreto/85-1980-460777), em vigor a partir de 1980-09-24
 
 > Alterado pelo/a [Decreto n.º 14/79 - Diário da República n.º 34/1979, Série I de 1979-02-09](https://diariodarepublica.pt/dr/detalhe/decreto/14-1979-393224), em vigor a partir de 1979-02-14
 
