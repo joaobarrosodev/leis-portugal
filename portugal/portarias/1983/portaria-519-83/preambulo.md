@@ -44,7 +44,9 @@ Bairro de Tourão, Guarda, Sé, Guarda (1).
 
 Quinta do Pinheiro, Guarda, São Vicente, Guarda (2).
 
-Catraia de São Romão, São Romão, São Romão, Saia (2).
+Catraia de São Romão, São Romão, São Romão, Seia (2).
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1983-316328), publicado em 1983-06-30.
 
 Distrito de Leiria:
 
@@ -60,7 +62,9 @@ Casal do Rato, Paiã, Odivelas, Loures (3).
 
 Vale Grande, Famões, Odivelas, Loures (3).
 
-Bocal de Baixo, Ponte de Lousa, Santo Estêvão das Galés, Mafra (1).
+Bocal de Cima, Montemuro, Santo Estêvão das Galés, Mafra (1).
+
+> Alterado pelo/a [Portaria n.º 237/84](https://diariodarepublica.pt/dr/detalhe/portaria/237-1984-654570), publicado em 1984-04-14.
 
 Palmeiros, Morelena, Montelavar, Sintra (2).
 
