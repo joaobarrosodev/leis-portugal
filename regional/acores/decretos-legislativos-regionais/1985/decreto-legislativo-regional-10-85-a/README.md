@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-08-21 | Decreto Legislativo Regional n.º 10/85/A |
+| 1985-10-31 | Declaração |
