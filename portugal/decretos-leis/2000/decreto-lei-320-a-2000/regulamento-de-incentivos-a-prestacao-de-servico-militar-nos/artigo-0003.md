@@ -26,4 +26,6 @@ e) O cumprimento de missões que, por natureza ou modo de desenvolvimento, não 
 
 8 - A licença para prestação de provas de avaliação será cancelada a qualquer momento em caso de imperiosa necessidade decorrente das missões desenvolvidas pela unidade, força ou serviço a que o militar pertença no momento da prestação dessas provas.
 
-9 - Os militares em RC e RC requerem ao superior hierárquico competente as autorizações necessárias para a aplicação do Estatuto do Trabalhador-Estudante, assim como as autorizações necessárias ao acesso aos restantes incentivos constantes do presente Regulamento.
+9 - Os militares em RV e RC requerem ao superior hierárquico competente as autorizações necessárias para a aplicação do Estatuto do Trabalhador-Estudante, assim como as autorizações necessárias ao acesso aos restantes incentivos constantes do presente Regulamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-S/2000 - Diário da República n.º 300/2000, 5º Suplemento, Série I-A de 2000-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-s-2000-315511), produz efeitos a partir de 2000-11-19

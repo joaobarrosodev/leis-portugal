@@ -6,6 +6,4 @@
 
 3 - Os militares em RC e RV, iniciado o período nas fileiras, têm o direito, sem prejuízo para o serviço, de consultar as listas referidas no n.º 1, as quais devem estar disponíveis e permanentemente actualizadas em todas as unidades, estabelecimentos e órgãos militares nos quais prestem serviço militares em RC e RV.
 
-4 - Os ramos comunicarão pessoalmente as listas referidas no n.º 1 aos quais tenham direito de acesso à formação profissional e estejam no último ano do contrato, desde que este seja de duração igual ou superior a três anos.
-
-5 - A DGPRM comunicará pessoalmente as listas referidas no n.º 1 aos que tenham direito de acesso à formação profissional e tenham findado a prestação de serviço militar.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), em vigor a partir de 2004-05-26

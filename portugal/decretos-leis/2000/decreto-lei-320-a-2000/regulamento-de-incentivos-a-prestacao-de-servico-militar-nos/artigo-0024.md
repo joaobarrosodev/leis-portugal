@@ -1,45 +1,21 @@
-###### Artigo 24.º — Subsídio para pagamento de propinas do ensino
+###### Artigo 24.º — Procedimentos
 
-1 - Com efeitos após a cessação do contrato, os militares em RC têm direito a requerer subsídio para pagamento de propinas do ensino durante o número de anos igual ao do serviço efectivo, desde que este não tenha sido inferior a cinco.
+1 - O requerimento inicial de candidatura à concessão do subsídio para estudos superiores é apresentado na DGPRM até 31 de Maio, dele constando, obrigatoriamente, os seguintes dados relativos ao candidato:
 
-2 - A concessão do pagamento de propinas do ensino é conferida pelo período da duração dos estudos, o qual não será superior a cinco anos contados a partir do ano da matrícula inicial.
+a) Identificação completa, incluindo números de bilhete de identidade e de contribuinte fiscal, com referência ao código da repartição respectiva;
 
-3 - O requerimento a que se refere o n.º 1 é apresentado à DGPRM até 30 de Junho de cada ano, sendo a decisão tomada nos 30 dias seguintes.
+b) Morada de residência;
 
-4 - Perdem o direito de acesso ao subsídio para pagamento de propinas do ensino os que:
+c) Meios de contacto de que disponha, designadamente telefone e ou endereço electrónico.
 
-a) Beneficiaram dos incentivos previstos na secção II do capítulo III (Formação e certificação profissionais por instituições especializadas);
+2 - Os candidatos devem, ainda, instruir a sua candidatura com uma declaração, cujos termos são fixados por despacho do Ministro da Defesa Nacional, pela qual atestem, sob compromisso de honra, não se encontrarem abrangidos por nenhuma das situações previstas no n.º 4 do artigo anterior.
 
-b) Não concluíram, por motivo que lhes seja imputável com exclusão dos abrangidos pela LPMP, um curso ou estágio de formação profissional; ou
+3 - A decisão relativa à concessão do subsídio, bem como do escalonamento a que se refere o n.º 6 do artigo anterior, é obrigatoriamente comunicada aos interessados até 31 de Julho do ano em que haja sido apresentada a candidatura, devendo estes comprovar, sob pena de caducidade do pedido, a efectivação da respectiva matrícula até 30 de Outubro.
 
-c) Tendo-o concluído, não tiveram aproveitamento;
+4 - O subsídio para estudos superiores, uma vez concedido e sob pena de caducidade, é objecto de renovação semestral a efectuar pelos interessados junto da DGPRM, entre:
 
-d) Ingressarem na função pública por virtude dos incentivos do presente diploma;
+a) 1 e 15 de Março de cada ano, devendo ser documentalmente provada a manutenção da matrícula;
 
-e) Ingressarem nos QP das Forças Armadas ou de segurança por virtude dos incentivos do presente diploma.
+b) 1 e 15 de Outubro de cada ano, devendo ser documentalmente provado o aproveitamento escolar no ano lectivo cessante, bem como a renovação da respectiva matrícula para o ano lectivo seguinte.
 
-5 - Os estudos a financiar nos termos do presente artigo serão efectuados em estabelecimentos do ensino público português.
-
-6 - O Ministro da Defesa Nacional fixa anualmente a verba disponível para a atribuição de subsídio para pagamento de propinas do ensino.
-
-7 - Sendo os pedidos de valor superior à verba para o efeito disponível, serão escalonados de acordo com os seguintes critérios:
-
-a) Última classificação no nível anterior àquele para o qual é solicitada a bolsa;
-
-b) Melhor classificação de mérito;
-
-c) Mais tempo de serviço;
-
-d) Ter prestado serviço, durante maior período de tempo, em unidades de maior prontidão operacional ou exercido funções de maior exigência e desgaste, nos termos dos n.os 1 e 2 do artigo 18.º
-
-8 - Havendo escalonamento nos termos do número anterior, ele será comunicado aos requerentes.
-
-9 - O beneficiário do subsídio para pagamento de propinas do ensino deve comprovar, sob pena de caducidade do benefício:
-
-a) A efectivação da matrícula até 30 de Outubro, do ano inicial do benefício;
-
-b) A manutenção da matrícula no início de cada semestre lectivo;
-
-c) A efectivação de nova matrícula e o aproveitamento do ano anterior.
-
-> Nota: [Artigo 39.º, Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) As alterações produzidas pelo Lei n.º 55-A/2010 aplica-se aos subsídios concedidos após 2011-01-01.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), em vigor a partir de 2004-05-26

@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Vigência](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## REGULAMENTO DE INCENTIVOS À PRESTAÇÃO DE SERVIÇO MILITAR NOS REGIMES DE CONTRATO (RC) E DE VOLUNTARIADO (RV)
 
 ### Capítulo I — Disposição preambular
@@ -72,15 +74,15 @@
 
 [Artigo 22.º — Fardamento, alojamento, alimentação e transporte](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0022.md)
 
-[Artigo 23.º — Bolsa de estudos](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0023.md)
+[Artigo 23.º — Subsídios para estudos superiores](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0023.md)
 
-[Artigo 24.º — Subsídio para pagamento de propinas do ensino](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0024.md)
+[Artigo 24.º — Procedimentos](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0024.md)
 
 ### Capítulo V — Apoio à inserção no mercado de trabalho
 
-[Artigo 25.º — Direito ao subsídio de desemprego](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0025.md)
+[Artigo 25.º — Prestações de desemprego](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0025.md)
 
-[Artigo 26.º — Prestações de desemprego](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0026.md)
+[Artigo 26.º — Suspensão das prestações de desemprego](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0026.md)
 
 [Artigo 27.º — Apoio à criação do próprio emprego ou empresa](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0027.md)
 
@@ -94,7 +96,7 @@
 
 [Artigo 32.º — Apoio à inserção em actividades de cooperação técnico-militar com outros países](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0032.md)
 
-[Artigo 33.º — Admissão aos quadros permanentes das Forças Armadas](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0033.md)
+[Artigo 33.º — Admissão aos quadros de pessoal das Forças Armadas](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0033.md)
 
 [Artigo 34.º — Admissão aos quadros permanentes das forças de segurança](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0034.md)
 
@@ -108,7 +110,7 @@
 
 [Artigo 38.º — Assistência na doença](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0038.md)
 
-[Artigo 39.º — Prestações familiares](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0039.md)
+[Artigo 39.º — Encargos no âmbito do subsistema de protecção familiar e à maternidade e paternidade](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0039.md)
 
 [Artigo 40.º — Aposentação e reforma](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0040.md)
 
@@ -142,4 +144,4 @@
 
 [Artigo 52.º — Comunicações entre os organismos militares e os RC e RV](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0052.md)
 
-[Artigo 53.º — Prova do cumprimento do dever militar](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0053.md)
+[Artigo 53.º — Cumprimento dos incentivos](regulamento-de-incentivos-a-prestacao-de-servico-militar-nos/artigo-0053.md)

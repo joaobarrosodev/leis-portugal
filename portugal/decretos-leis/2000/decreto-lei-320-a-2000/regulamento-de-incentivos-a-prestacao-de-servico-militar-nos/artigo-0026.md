@@ -1,25 +1,5 @@
-###### Artigo 26.º — Prestações de desemprego
+###### Artigo 26.º — Suspensão das prestações de desemprego
 
-1 - Os cidadãos nas condições referidas no artigo anterior têm direito ao subsídio do desemprego por período idêntico ao da duração do serviço, desde que cumprido o prazo de garantia previsto no Decreto-Lei n.º 119/99.
+As prestações de desemprego concedidas ao abrigo do artigo anterior são suspensas, para além dos casos previstos no regime jurídico de referência, quando os beneficiários se encontrem a usufruir de subsídio para estudos concedido nos termos do presente diploma ou de qualquer outra prestação para estudos concedida ao abrigo de qualquer outro regime legal, desde que, em ambos os casos, o respectivo montante seja de valor igual ou superior à retribuição mínima mensal.
 
-2 - O período máximo de concessão das prestações de desemprego é de 30 meses.
-
-3 - O pagamento das prestações de desemprego, para além das situações previstas no regime de protecção do desemprego, é suspenso ainda nos seguintes casos:
-
-a) Atribuição de bolsa de estudos, nos termos do presente diploma ou noutros, desde que o seu valor seja igual ou superior ao salário mínimo nacional;
-
-b) Atribuição das prestações previstas no artigo 21.º
-
-4 - O direito às prestações de desemprego, para além das situações previstas no regime de protecção do desemprego, extingue-se ainda nos casos de ingresso:
-
-a) Nos QP das Forças Armadas;
-
-b) Nos QP das forças de segurança;
-
-c) Nos quadros de pessoal civil de qualquer ramo das Forças Armadas;
-
-d) Na função pública;
-
-e) Nos quadros de pessoal de qualquer empresa privada, nacional ou estrangeira.
-
-5 - O beneficiário de subsídio de desemprego, nos termos do presente diploma, compromete-se a aceitar o respectivo regime legal e designadamente a obrigação de procurar emprego.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), em vigor a partir de 2004-05-26
