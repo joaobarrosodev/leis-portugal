@@ -18,6 +18,16 @@ b) Ciências da Computação,
 
 ministrando, em consequência, os respectivos cursos.
 
+1.º-A
+
+Curso de Gestão Informática
+
+1 - O curso de Gestão Informática poderá ser ministrado na Guarda e em Seia.
+
+2 - À transferência de alunos entre as duas localidades onde a Escola Superior de Educação poderá ministrar o curso aplicam-se, com as necessárias adaptações, as regras do regime de transferência.
+
+> Aditado pelo/a [Portaria n.º 456/91](https://diariodarepublica.pt/dr/detalhe/portaria/456-1991-631238), publicado em 1991-05-28.
+
 2.º
 
 Ramos
