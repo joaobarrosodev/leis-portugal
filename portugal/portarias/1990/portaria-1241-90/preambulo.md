@@ -18,7 +18,9 @@ b) Por cada hectare a mais de:
 
 Acima de 5000 ha - 400$00.
 
-2 - Para a determinação do escalão da taxa atender-se-á à superfície total das zonas de caça turísticas pertencentes à mesma entidade gestora.
+2 - Para a determinação do escalão da taxa aplicável a zonas de caça turística contíguas e pertencentes à mesma entidade gestora, atender-se-á à superfície total das mesmas.
+
+> Alterado pelo/a [Portaria n.º 347/91](https://diariodarepublica.pt/dr/detalhe/portaria/347-1991-592754), publicado em 1991-04-19.
 
 2.º - 1 - A Direcção-Geral das Florestas notificará as entidades gestoras das zonas de caça turísticas do montante da taxa.
 
