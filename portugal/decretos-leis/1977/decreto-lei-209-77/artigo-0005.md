@@ -1,7 +1,5 @@
 ###### Artigo 5.º — (Alojamento individual)
 
-A ajuda para alojamento individual, limitada a aspectos não contemplados em programas para habitação de iniciativa do Comissariado ou de outros departamentos, tem por objectivos:
+(Revogado.)
 
-a) Contribuir para a primeira instalação do desalojado em casa própria ou arrendada;
-
-b) Promover a colocação de idosos e menores privados de agregado familiar próprio em casas particulares
+> Revogado pelo/a [Decreto-Lei n.º 401/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1978-324774), publicado em 1978-12-15.

@@ -1,3 +1,5 @@
 ###### Artigo 9.º — (Protecção complementar na saúde)
 
-A comparticipação nas despesas com a assistência médico-social, que normalmente ficam a cargo dos beneficiários, será assegurada, em casos especiais, mediante estudo individualizado da situação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 401/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1978-324774), publicado em 1978-12-15.

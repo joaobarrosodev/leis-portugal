@@ -1,6 +1,8 @@
 ###### Artigo 12.º — (Revisão)
 
-O presente diploma será revisto um ano após a sua entrada em vigor.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 401/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1978-324774), publicado em 1978-12-15.
 
 Visto e aprovado em Conselho de Ministros. - Mário Soares - Joaquim Jorge de Pinho Campinos.
 
