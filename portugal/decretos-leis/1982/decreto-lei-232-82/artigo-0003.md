@@ -16,4 +16,6 @@ f) Quanto à cessão de créditos, o valor nominal do crédito cedido;
 
 g) Quanto a prestações em géneros, o último preço oficial, ou, na falta deste, o preço médio dos últimos 3 anos, segundo a estiva camarária, se a houver;
 
-h) Quanto a bens ou actos cujo valor seja fixado em moeda estrangeira, o que lhes corresponder em moeda portuguesa, segundo a média do câmbio oficial do trimestre anterior.
+h) Quanto a bens ou actos cujo valor seja fixado em moeda estrangeira, o que lhe corresponder em moeda portuguesa, segundo o último câmbio oficial publicado.
+
+> Alterado pelo/a [Decreto-Lei n.º 397/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-1983-443686), publicado em 1983-11-02.

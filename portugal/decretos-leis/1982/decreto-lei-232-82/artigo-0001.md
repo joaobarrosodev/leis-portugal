@@ -6,7 +6,7 @@
 
 a) Nas permutas, a soma do valor dos bens permutados;
 
-b) Na dação em cumprimento, o das dívidas pagas, ou o dos bens dados em cumprimento, se for superior àquele;
+b) Na dação em cumprimento, o das dívidas pagas ou o dos bens dados em cumprimento, se for superior àquele;
 
 c) Nos de garantia, o do capital garantido;
 
@@ -16,9 +16,9 @@ e) Nos de constituição de sociedades, de modificação do respectivo pacto soc
 
 f) Nos de aumento de capital, com ou sem alteração de cláusulas do pacto que lhe respeitem, o do aumento;
 
-g) Nos de aumento de capital, com alteração parcial de cláusulas do pacto diversas da directamente pelo aumento, o valor deste ou o da modificação referida ao capital com que a sociedade ficar, conforme o que produzir maior emolumento;
+g) Nos de aumento de capital, com alteração parcial de cláusulas do pacto diversas da directamente determinada pelo aumento, o valor deste ou da modificação referida ao capital com que a sociedade ficar, conforme o que produzir maior emolumento;
 
-h) Nos de aumento de capital, com substituição total do pacto social, o do capital com que a sociedade ficar;
+h) Nos de aumento de capital com substituição total do pacto social, o do capital com que a sociedade ficar;
 
 i) Nos de redução de capital, com ou sem alteração de outras cláusulas do pacto, o da importância a que o capital ficar reduzido;
 
@@ -31,3 +31,5 @@ m) Nos de alteração do título constitutivo de propriedade horizontal que envo
 n) Nos de simples rectificação que envolva aumento de valor do acto rectificado, o da diferença entre o valor primitivo e o novo;
 
 o) Na liquidação ou partilha de bens sociais, ainda que feita simultaneamente com a dissolução, o dos bens do activo liquidado ou partilhado, ou o do capital social, se for superior.
+
+> Alterado pelo/a [Decreto-Lei n.º 397/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-1983-443686), publicado em 1983-11-02.
