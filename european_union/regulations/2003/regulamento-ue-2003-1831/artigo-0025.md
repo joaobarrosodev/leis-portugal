@@ -1,0 +1,5 @@
+###### Artigo 25.º — Medidas transitórias
+
+1. Os pedidos apresentados ao abrigo do artigo 4.o da Directiva 70/524/CEE antes da data de aplicação do presente regulamento devem ser tratados como pedidos ao abrigo do artigo 7.o do presente regulamento sempre que as observações iniciais, previstas no n.o 4 do artigo 4.o da Directiva 70/524/CEE, ainda não tiverem sido enviadas à Comissão. Qualquer Estado-Membro que tenha sido seleccionado como relator relativamente a um pedido nestas condições deve transmitir imediatamente o respectivo processo à Comissão. Não obstante o disposto no n.o 1 do artigo 23.o, esses pedidos continuarão a ser tratados nos termos do artigo 4.o da Directiva 70/524/CEE sempre que as observações iniciais, previstas no n.o 4 do artigo 4.o da Directiva 70/524/CEE, já tiverem sido enviadas à Comissão.
+
+2. As exigências de rotulagem previstas no capítulo III não são aplicáveis aos produtos que tenham sido legalmente fabricados e rotulados na Comunidade ou que tenham sido legalmente importados para a Comunidade e colocados em livre prática antes da data de aplicação do presente regulamento.
