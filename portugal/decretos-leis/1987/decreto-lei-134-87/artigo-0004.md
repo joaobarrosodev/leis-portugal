@@ -13,3 +13,5 @@
 6 - Os enfermeiros que à data da entrada em vigor do presente diploma se encontrem concursados para o grau imediatamente superior não poderão ser colocados em escalão inferior àquele de que beneficiariam se já tivessem sido providos, independentemente do seu lugar na lista de graduação e ordenação.
 
 7 - Ao disposto nos n.os 5 e 6 deste artigo aplica-se o princípio consignado no n.º 3 do artigo 2.º do presente diploma.
+
+> Revogado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 437/91 - Diário da República n.º 257/1991, Série I-A de 1991-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), em vigor a partir de 1992-01-01
