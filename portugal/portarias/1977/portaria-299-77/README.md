@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-05-25 | Portaria n.º 299/77 |
+| 1977-09-23 | Portaria n.º 617/77 e mais 1 ato |
