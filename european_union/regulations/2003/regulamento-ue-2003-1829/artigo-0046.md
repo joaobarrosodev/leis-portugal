@@ -1,0 +1,11 @@
+###### Artigo 46.º — Medidas transitórias respeitantes aos pedidos, rotulagem e notificações
+
+1. Os pedidos apresentados ao abrigo do artigo 4.o do Regulamento (CE) n.o 258/97 antes da data de aplicação do presente regulamento devem ser transformados em pedidos nos termos da secção 1 do capítulo II do presente regulamento, sempre que o relatório de avaliação inicial previsto no n.o 3 do artigo 6.o do Regulamento (CE) n.o 258/97 não tenha ainda sido enviado à Comissão, bem como em todos os casos em que seja exigido um relatório de avaliação complementar, de acordo com o disposto nos n.os 3 ou 4 do artigo 6.o do Regulamento (CE) n.o 258/97. Os outros pedidos apresentados nos termos do artigo 4.o do Regulamento (CE) n.o 258/97 antes da data de aplicação do presente regulamento devem ser tratados nos termos do Regulamento (CE) n.o 258/97, não obstante o disposto no artigo 38.o do presente regulamento.
+
+2. As exigências de rotulagem impostas no presente regulamento não são aplicáveis aos produtos cujo processo de fabrico tenha tido início antes da data de aplicação do presente regulamento, desde que os referidos produtos estejam rotulados em conformidade com a legislação que lhes era aplicável antes da data de aplicação do presente regulamento.
+
+3. As notificações relativas a produtos, incluindo a sua utilização como alimentos para animais, apresentadas ao abrigo do artigo 13.o da Directiva 2001/18/CE antes da data de aplicação do presente regulamento devem ser transformadas em pedidos nos termos da secção 1 do capítulo III do presente regulamento, sempre que não tenha sido ainda enviado à Comissão o relatório de avaliação previsto no artigo 14.o da Directiva 2001/18/CE.
+
+4. Os pedidos apresentados para os produtos referidos na alínea c) do n.o 1 do artigo 15.o do presente regulamento ao abrigo do artigo 7.o da Directiva 82/471/CEE antes da data de aplicação do presente regulamento devem ser transformados em pedidos nos termos da secção 1 do capítulo III do presente regulamento.
+
+5. Os pedidos apresentados para os produtos referidos no n.o 1 do artigo 15.o ao abrigo do artigo 4.o da Directiva 70/524/CEE antes da data de aplicação do presente regulamento devem ser completados por pedidos apresentados nos termos da secção 1 do capítulo III do presente regulamento.
