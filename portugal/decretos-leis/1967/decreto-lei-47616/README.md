@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-03-30 | Decreto-Lei n.º 47616 |
+| 1975-02-19 | leis-portugal (ato por identificar) |
