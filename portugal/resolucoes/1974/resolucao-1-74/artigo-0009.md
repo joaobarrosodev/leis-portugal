@@ -1,4 +1,4 @@
-###### ARTIGO 9.º
+###### Artigo 9.º
 
 1. Determinam a perda da qualidade de conselheiro de Estado os seguintes factos:
 

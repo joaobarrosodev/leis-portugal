@@ -1,4 +1,4 @@
-###### ARTIGO 26.º
+###### Artigo 26.º
 
 1. As deliberações do Conselho de Estado são tomadas à pluralidade absoluta de votos dos membros presentes.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 31.º
+###### Artigo 31.º
 
 Este Regimento será promulgado como resolução do Conselho de Estado e publicado no Diário do Governo.
 

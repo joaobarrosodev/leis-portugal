@@ -1,4 +1,4 @@
-###### ARTIGO 2.º
+###### Artigo 2.º
 
 Constituem o Conselho de Estado:
 

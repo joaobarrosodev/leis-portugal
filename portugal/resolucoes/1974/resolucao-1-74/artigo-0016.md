@@ -1,4 +1,4 @@
-###### ARTIGO 16.º
+###### Artigo 16.º
 
 1. A declaração de impossibilidade física do Presidente da República só pode ser feita pelo Conselho de Estado em reunião especialmente convocada para esse fim, pertencendo o direito de convocação ao membro da Junta de Salvação Nacional que estiver a desempenhar interinamente as funções de Presidente da República.
 

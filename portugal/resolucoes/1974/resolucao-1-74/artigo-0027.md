@@ -1,4 +1,4 @@
-###### ARTIGO 27.º
+###### Artigo 27.º
 
 1. De tudo o que ocorrer nas reuniões do Conselho de Estado será lavrada acta em livro especial, cujos termos de abertura e encerramento serão assinados pelo Presidente da República.
 

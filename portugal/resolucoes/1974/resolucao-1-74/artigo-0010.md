@@ -1,4 +1,4 @@
-###### ARTIGO 10.º
+###### Artigo 10.º
 
 Compete ao Conselho de Estado:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 13.º
+###### Artigo 13.º
 
 1. A função de vigiar pelo cumprimento das normas constitucionais será exercida por iniciativa de qualquer dos membros do Conselho de Estado.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 11.º
+###### Artigo 11.º
 
 1. A iniciativa do exercício dos poderes constituintes que competem ao Conselho de Estado pertence a qualquer dos membros do Conselho.
 

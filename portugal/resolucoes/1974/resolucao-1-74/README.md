@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1974-07-23 | Resolução n.º 1/74 |
+| 1974-11-28 | Resolução n.º 4/74 |

@@ -1,4 +1,4 @@
-###### ARTIGO 12.º
+###### Artigo 12.º
 
 1. Os diplomas do Governo Provisório que devem ser sancionados pelo Conselho de Estado não poderão ser promulgados pelo Presidente da República sem que a sanção tenha sido concedida, devendo mencionar-se nos textos publicados no Diário do Governo o facto de tais diplomas terem sido vistos e aprovados em Conselho de Estado.
 
