@@ -20,11 +20,13 @@ BASE III
 
 Trabalhadores estrangeiros
 
-1. Os trabalhadores estrangeiros que exerçam actividade em Portugal consideram-se, para os efeitos desta lei, equiparados aos trabalhadores portugueses, se a legislação do respectivo país conceder a estes tratamento igual ao concedido aos seus nacionais.
+1 - Os trabalhadores estrangeiros que exerçam actividade em Portugal são, para efeitos desta lei, equiparados aos trabalhadores portugueses.
 
-2. A reciprocidade estabelecida no número anterior é extensiva aos familiares do sinistrado em relação aos quais esta lei confira direito a reparação.
+2 - Os familiares dos trabalhadores estrangeiros referidos no número anterior beneficiam igualmente da protecção estabelecida nesta lei relativamente aos familiares do sinistrado.
 
-3. Os trabalhadores estrangeiros, vítimas de acidentes em Portugal ao serviço de empresa estrangeira e com direito a reparação reconhecido pelo seu país, ficam excluídos do âmbito desta lei.
+3 - Os trabalhadores estrangeiros vítimas de acidente em Portugal ao serviço de empresa estrangeira podem ficar excluídos do âmbito desta lei desde que exerçam uma actividade temporária ou intermitente e, por acordo entre Estados, se tenha convencionado a aplicação da legislação relativa à protecção das vítimas de acidente de trabalho em vigor no Estado de origem.
+
+> Alterado pelo/a [Lei n.º 22/92](https://diariodarepublica.pt/dr/detalhe/lei/22-1992-283348), publicado em 1992-08-14.
 
 BASE IV
 

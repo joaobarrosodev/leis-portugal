@@ -166,21 +166,21 @@ BASE XIX
 
 Pensões por morte
 
-1. Se do acidente resultar a morte, os familiares da vítima receberão as seguintes pensões anuais:
+1 - Se do acidente de trabalho ou da doença profissional resultar a morte, os familiares da vítima receberão as seguintes pensões anuais:
 
-a) Viúva, se tiver casado antes do acidente: 30 por cento da retribuição-base da vítima até perfazer 65 anos, e 40 por cento a partir desta idade ou no caso de doença física ou mental que afecte sensìvelmente a sua capacidade de trabalho;
+a) Cônjuge - 30% da remuneração base da vítima até perfazer a idade de reforma por velhice e 40% a partir daquela idade ou no caso de doença física ou mental que afecte sensivelmente a sua capacidade de trabalho;
 
-b) Viúvo, se tiver casado antes do acidente e estiver afectado de doença física ou mental que lhe reduza sensìvelmente a capacidade de trabalho, ou se for de idade superior a 65 anos à data da morte da mulher, enquanto se mantiver no estado de viuvez: 30 por cento da retribuição-base da vítima;
+b) Cônjuge divorciado ou separado judicialmente à data do acidente e com direito a alimentos - o valor da pensão estabelecida na alínea a) até ao limite do quantitativo dos alimentos judicialmente fixado;
 
-c) Cônjuge divorciado ou judicialmente separado à data do acidente, com direito a alimentos: a pensão estabelecida nas alíneas anteriores e nos mesmos termos, até ao limite do montante dos alimentos;
+c) Filhos, incluindo os nascituros, até perfazerem 18 ou 22 e 25 anos, enquanto frequentarem, respectivamente, o ensino secundário ou curso equiparado ou o ensino superior, e os afectados de doença física ou mental que os incapacite para o trabalho - 20% da retribuição base da vítima se for apenas um, 40% se forem dois, 50% se forem três ou mais, recebendo o dobro destes montantes, até ao limite de 80% da retribuição da vítima, se forem órfãos de pai e de mãe;
 
-d) Filhos legítimos ou perfilhados, incluindo os nascituros, nas condições da lei civil, até perfazerem 18 anos, ou 21 e 24 enquanto frequentarem, com aproveitamento, respectivamente, o ensino médio ou superior, e os afectados de doença física ou mental que os incapacite para o trabalho: 20 por cento da retribuição-base da vítima se for apenas um, 40 por cento se forem dois e 50 por cento se forem três ou mais, recebendo o dobro destes montantes, até ao limite de 80 por cento do salário da vítima, se forem órfãos de pai e mãe;
+d) Ascendentes e quaisquer parentes sucessíveis, estes até aos 18 ou 22 e 25 anos, enquanto frequentarem, respectivamente, o ensino secundário ou curso equiparado ou o ensino superior, ou sem limite de idade quando afectados de doença física ou mental que os incapacite sensivelmente para o trabalho, desde que a vítima contribuísse com regularidade para o seu sustento - a cada, 10% da retribuição base da vítima, não podendo o total das pensões exceder 30% desta.
 
-e) Ascendentes e quaisquer parentes sucessíveis até aos 18 anos, ou 21 e 24 enquanto frequentarem, com aproveitamento, respectivamente, o ensino médio ou superior, ou sem limite de idade quando afectados de doença física ou mental que os incapacite sensìvelmente para o trabalho, desde que a vítima contribuísse, com carácter de regularidade, para a sua alimentação: a cada um 10 por cento da retribuição-base da vítima, não podendo o total das pensões exceder 30 por cento.
+2 - Se não houver cônjuge ou filhos com direito a pensão, os parentes incluídos na alínea d) do número anterior e nas condições nele referidas receberão, cada um, 15% da retribuição base da vítima, até perfazerem a idade de reforma por velhice, e 20% a partir desta idade ou no caso de doença física ou mental que os incapacite sensivelmente para o trabalho, não podendo o total das pensões exceder 80% da remuneração base da vítima, para o que se procederá a rateio, se necessário.
 
-2. Se não houver cônjuge ou filhos com direito a pensão, os parentes incluídos na alínea e) do número anterior, e nas condições nela referidas, receberão, cada um, 15 por cento da retribuição-base da vítima, até perfazerem 65 anos, e 20 por cento a partir desta idade ou no caso de doença física ou mental que os incapacite sensìvelmente para o trabalho, não podendo o total das pensões exceder 80 por cento da retribuição-base da vítima, para o que se procederá a rateio, se necessário.
+3 - O cônjuge sobrevivo que contraia casamento tem direito a receber, por uma só vez, o triplo do valor da pensão anual.
 
-3. Se a viúva passar a segundas núpcias, receberá, por uma só vez, o triplo da pensão anual. Se tiver porte escandaloso, perderá o direito à pensão.
+> Alterado pelo/a [Lei n.º 22/92](https://diariodarepublica.pt/dr/detalhe/lei/22-1992-283348), publicado em 1992-08-14.
 
 4. Se por morte da vítima houver concorrência entre o cônjuge viúvo e divorciados, entre divorciados, ou entre estes e cônjuge separado judicialmente, será a pensão repartida em partes iguais por todos os que a ela teriam direito.
 
