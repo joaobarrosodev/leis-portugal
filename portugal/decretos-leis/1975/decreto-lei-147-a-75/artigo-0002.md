@@ -14,8 +14,10 @@
 
 7. Verificando-se irregularidades processuais, o corregedor mandará notificar imediatamente o mandatário da lista para as suprir no prazo de quarenta e oito horas.
 
-8. Não têm aplicação no caso concreto as formalidades previstas nos n.os 2 e 3 do artigo 29.º do Decreto-Lei n.º 621-C/74, e do que serão rejeitadas todas as listas das quais constem candidatos inelegíveis ou que não contenham o número total de candidatos.
+8. Não têm aplicação no caso concreto as formalidades previstas nos n.os 2 e 3 do artigo 29.º do Decreto-Lei n.º 621-C/74, pelo que serão rejeitadas todas as listas das quais constem candidatos inelegíveis ou que não contenham o número total de candidatos.
 
-9. O corregedor, no prazo de vinte e quatro horas após as quarenta e oito horas referidas no anterior n.º 6, fará afixar à porta do edifício do Tribunal a lista, quando admitida.
+9. O corregedor, no prazo de vinte e quatro horas após as quarenta e oito horas referidas no anterior n.º 7, fará afixar à porta do edifício do Tribunal a lista, quando admitida.
 
 10. A ordem, nos boletins de voto, do CDS, nos círculos em que concorrer às eleições, será aquela que nos sorteios já realizados haja cabido à frente CDS-PDC.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 72/1975, 4º Suplemento, Série I de 1975-03-26](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-366824), em vigor a partir de 1975-03-26
