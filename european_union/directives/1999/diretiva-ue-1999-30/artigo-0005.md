@@ -1,0 +1,17 @@
+###### Artigo 5.º — Partículas em suspensão
+
+1. Os Estados-membros adoptarão as medidas necessárias para garantir que as concentrações de PM10 no ar ambiente, avaliadas nos termos do artigo 7.o, não excedam os valores-limite estabelecidos na secção I do anexo III, a partir das datas nela fixadas.
+
+As margens de tolerância especificadas na secção I do anexo III cumprirão o disposto no artigo 8.o da Directiva 96/62/CE.
+
+2. Os Estados-membros garantirão que as estações de medição que fornecem os dados sobre as concentrações de PM2,5 estão instaladas e operacionais. O número e a localização das estações de medição de PM2,5 serão estabelecidos pelos Estados-membros, tendo em vista a obtenção de valores representativos das concentrações de PM2,5 no respectivo território. Sempre que possível, os seus pontos de amostragem serão instalados conjuntamente com os pontos de amostragem de PM10.
+
+Os Estados-membros enviarão anualmente à Comissão, o mais tardar nove meses após o final de cada ano, a média aritmética dos valores, a mediana, o percentil 98 e o valor da concentração máxima determinados a partir das medições de PM2,5 durante um período de 24 horas no decorrer desse ano. O percentil 98 será calculado nos termos do anexo I, secção 4, da Decisão 97/101/CE do Conselho, de 27 de Janeiro de 1997, que estabelece um intercâmbio recíproco de informações e de dados provenientes das redes e estações individuais que medem a poluição atmosférica nos Estados-membros(6).
+
+3. Os planos de acção estabelecidos para as concentrações de PM10 nos termos do artigo 8.o da Directiva 96/62/CE e as estratégias gerais a adoptar para a sua redução terão também como objectivo a redução das concentrações de PM2,5.
+
+4. Sempre que os valores-limite de PM10 indicados na secção I do anexo III forem excedidos em virtude de concentrações de PM10 no ar ambiente devidas a catástrofes naturais de que resultem concentrações significativamente superiores aos valores de base normais decorrentes de factores naturais, os Estados-membros informarão a Comissão, nos termos do n.o 1 do artigo 11.o da Directiva 96/62/CE, apresentando a justificação necessária para demonstrar que essas superações se devem a catástrofes naturais. Nesses casos, os Estados-membros só serão obrigados a aplicar planos de acção nos termos do n.o 3 do artigo 8.o da Directiva 96/62/CE quando os valores-limite estabelecidos na secção I do anexo III forem excedidos devido a outras causas que não catástrofes naturais.
+
+5. Os Estados-membros podem designar zonas ou aglomerações nas quais os valores-limite de PM10 referidos na secção I do anexo III são excedidos devido a essas concentrações no ar ambiente causadas pela ressuspensão de partículas em consequência da colocação de areia nas estradas durante o Inverno. Os Estados-membros enviarão à Comissão listas dessas zonas ou aglomerações juntamente com informações sobre concentrações e fontes de PM10 nas mesmas. Ao informarem a Comissão, nos termos do n.o 1 do artigo 11.o da Directiva 96/62/CE, os Estados-membros deverão fornecer a justificação necessária para demonstrar que as superações se devem a essas partículas em ressuspensão, e que foram tomadas as medidas possíveis para fazer baixar as concentrações.
+
+Nessas zonas ou aglomerações, os Estados-membros só executarão planos de acção nos termos do n.o 3 do artigo 8.o da Directiva 96/62/CE, quando os valores-limite estabelecidos na secção I do anexo III forem excedidos devido a níveis de PM10 que não resultem da colocação de areia nas estradas durante o Inverno.
