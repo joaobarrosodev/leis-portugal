@@ -20,10 +20,12 @@ h) Adequação do regime da decisão arbitral ao disposto no artigo 23.º da Lei
 
 i) Instituição de um sistema de arbitragem obrigatória quando, tendo-se frustrado a conciliação ou a mediação, as partes não acordem, no prazo de dois meses a contar do termo daqueles processos, em submeter o conflito a arbitragem voluntária;
 
-j) Possibilidade de a arbitragem obrigatória ser determinada por despacho do Ministro do Emprego e da Segurança Social mediante requerimento de qualquer das partes ou recomendação do Conselho Económico e Social, dispondo-se ainda que nos casos de empresas públicas ou de capitais exclusivamente públicos a arbitragem obrigatória só possa ser determinada mediante recomendação do Conselho Económico e Social;
+j) Possibilidade de a arbitragem obrigatória ser determinada por despacho do Ministro do Emprego e da Segurança Social mediante requerimento de qualquer das partes ou recomendação da Secção de Concertação do Conselho Económico e Social, dispondo-se ainda que nos casos de empresas públicas ou de capitais exclusivamente públicos a arbitragem obrigatória só possa ser determinada mediante recomendação da Secção de Concertação do Conselho Económico e Social;
 
 l) Estabelecimento das regras processuais relativas à nomeação dos árbitros, prevendo-se que a falta de designação pelas partes ou a falta de acordo quanto à nomeação do terceiro árbitro sejam supridas, em sede do Conselho Económico e Social, por via de sorteio de entre árbitros constantes de uma lista acordada pelas partes;
 
 m) Revogação dos preceitos do regime jurídico vigente relativos à possibilidade de determinação da autonomização do processo de negociação quanto às empresas públicas e de capitais exclusivamente públicos, bem como dos que se referem à exigência de autorização ou aprovação tutelar como requisito do depósito de convenções colectivas celebradas por essas empresas;
 
 n) Revogação do Decreto-Lei n.º 380/78, de 5 de Dezembro, do Decreto-Lei n.º 505/74, de 1 de Outubro, da Resolução do Conselho de Ministros n.º 163/80, de 9 de Maio, e dos n.os 3, 7 e 8 do artigo 36.º do Decreto-Lei n.º 519-C1/79, de 29 de Dezembro.
+
+> Retificado pelo/a [Rectificação n.º 8/92 - Diário da República n.º 197/1992, Série I-A de 1992-08-27](https://diariodarepublica.pt/dr/detalhe/rectificacao/8-1992-261131), em vigor a partir de 1992-08-27
