@@ -70,4 +70,8 @@ Forma e condições de aplicação da marca «Modelo conforme»
 
 7 - A execução da marca Modelo conforme com dimensão diferente da correspondente a H = 100 mm considerada no desenho de execução gráfica junto é feita mediante a alteração proporcional das cotas constantes do mesmo desenho.
 
+8 - Na execução da marca Modelo conforme em dimensões reduzidas, o organismo de certificação competente pode autorizar que sejam suprimidas as indicações «SNGQ» e «modelo conforme».
+
+> Aditado pelo/a [Portaria n.º 206/88](https://diariodarepublica.pt/dr/detalhe/portaria/206-1988-286307), publicado em 1988-03-31.
+
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1986/04/07600/07790780.pdf)
