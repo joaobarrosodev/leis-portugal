@@ -602,6 +602,8 @@
 
 [Artigo 227.º — Insolvência dolosa](codigo-penal/artigo-0227.md)
 
+[Artigo 227.º-A — Frustração de créditos](codigo-penal/artigo-0227-a.md)
+
 [Artigo 228.º — Insolvência negligente](codigo-penal/artigo-0228.md)
 
 [Artigo 229.º — Favorecimento de credores](codigo-penal/artigo-0229.md)

@@ -21,3 +21,5 @@ e) Que impliquem o emprego de energia nuclear, armas de fogo, substâncias ou en
 5 - Quem praticar actos preparatórios da constituição de grupo, organização ou associação terrorista é punido com pena de prisão de 1 a 8 anos.
 
 6 - É correspondentemente aplicável o disposto no n.º 4 do artigo 299.º
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 52/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/52-2003-656128), em vigor a partir de 2003-08-27
