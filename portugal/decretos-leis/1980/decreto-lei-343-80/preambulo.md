@@ -20,4 +20,6 @@ Nestes termos:
 
 O Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição e ao abrigo da autorização legislativa concedida pela [Lei n.º 32/80](https://diariodarepublica.pt/dr/detalhe/lei/32-1980-472087), de 28 de Julho, o seguinte:
 
-Artigo único. Os artigos 1.º, 14.º, 15.º, 16.º, 22.º, 23.º, 26.º, 29.º, 31.º, 33.º, 34.º e 36.º da [Lei n.º 80/77](https://diariodarepublica.pt/dr/detalhe/lei/80-1977-277309), de 26 de Outubro, passam a ter a seguinte redacção:
+Artigo único. Os artigos 1.º, 14.º, 15.º, 16.º, 22.º, 23.º, 26.º, 29.º, 31.º, 32.º, 33.º, 34.º e 36.º da [Lei n.º 80/77](https://diariodarepublica.pt/dr/detalhe/lei/80-1977-277309), de 26 de Outubro, passam a ter a seguinte redacção:
+
+> Alterado pelo/a [Lei n.º 36/81](https://diariodarepublica.pt/dr/detalhe/lei/36-1981-577899), publicado em 1981-08-31.
