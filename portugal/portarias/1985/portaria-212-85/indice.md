@@ -68,7 +68,7 @@
 
 [Artigo 27.º — Remuneração horária](artigo-0027.md)
 
-[Artigo 28.º — Remunerações por exercício de funções inerentes a diversas profissões ou categorias profissionais](artigo-0028.md)
+[Artigo 28.º — Remuneração por exercício de funções inerentes a diversas profissões ou categorias profissionais](artigo-0028.md)
 
 [Artigo 29.º — Retribuição especial para os trabalhadores isentos de horário de trabalho](artigo-0029.md)
 
@@ -96,7 +96,9 @@
 
 [Artigo 40.º — Trabalhadores-estudantes](artigo-0040.md)
 
-### Capítulo VIII — Cessação do contrato do trabalho
+### Capítulo VIII — Cessação do contrato de trabalho
+
+> Retificado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422601), produz efeitos a partir de 1985-04-22
 
 [Artigo 41.º — Cessação do contrato de trabalho](artigo-0041.md)
 

@@ -138,7 +138,7 @@ Acesso e carreira. - 1 - O engenheiro técnico agrário será admitido como enge
 
 2 - O engenheiro técnico agrário de 2.ª classe será promovido à categoria imediatamente superior, desde que complete 5 anos de bom e efectivo serviço naquela categoria.
 
-3 - Mediante proposta fundamentada em matéria e competência profissional, o engenheiro técnico agrário de 1.ª classe com, pelo menos, 5 anos de bom e efectivo serviço nesta categoria poderá ser promovido à categoria de principal.
+3 - Mediante proposta fundamentada em mérito e competência profissional, o engenheiro técnico agrário de 1.ª classe com, pelo menos, 5 anos de bom e efectivo serviço nesta categoria poderá ser promovido à categoria de principal.
 
 Fiel de armazém
 
@@ -275,3 +275,5 @@ a) Idade mínima de 18 anos;
 b) Experiência e habilitações profissionais adequadas.
 
 Carreira. - Mediante proposta fundamentada em mérito e competência profissional, o tractorista com, pelo menos, 5 anos de bom e efectivo serviço nesta categoria poderá ser promovido à categoria de tractorista principal.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422601), produz efeitos a partir de 1985-04-22
