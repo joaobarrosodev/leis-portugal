@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Mouriscas, município de Abrantes, com uma área de 1996 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Mouriscas, município de Abrantes, com uma área de 1991,6320 ha.
+
+> Alterado pelo/a [Portaria n.º 730/95](https://diariodarepublica.pt/dr/detalhe/portaria/730-1995-464180), publicado em 1995-07-07.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Mouriscas (registo no Instituto Florestal n.º 3.507.89), com sede em Mouriscas, Abrantes, a zona de caça associativa de Mouriscas (processo n.º 1587 do Instituto Florestal).
 
