@@ -10,7 +10,7 @@
 
 [Artigo 4.º — (Prorrogação de operações de crédito)](artigo-0004.md)
 
-[Artigo 5.º — (Juros compensatórios)](artigo-0005.md)
+[Artigo 5.º — Juros](artigo-0005.md)
 
 [Artigo 6.º — (Alteração de taxas)](artigo-0006.md)
 
