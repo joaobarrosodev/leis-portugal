@@ -8,6 +8,10 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Artigo 4.º](artigo-0004.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — Transferência da residência normal](anexo-i/anexo.md)
 
 [Anexo II — Instalação ou abandono de uma residência secundária](anexo-ii/anexo.md)
