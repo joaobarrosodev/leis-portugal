@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Gavião e Mestras», «Casão» e outras, sitos na freguesia de São Manços, concelho de Évora, com uma área de 1566,2325 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Gavião, Mestras e Casão» e outras, sitos na freguesia de São Manços concelho de Évora, com uma área de 1359,3750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1166/91](https://diariodarepublica.pt/dr/detalhe/portaria/1166-1991-316771), publicado em 1991-11-13.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à SECIFAM - Sociedade de Exploração Cinegética Família Murteira, Lda., com o número de pessoa colectiva n.º 971390681 e sede na Rua de D. Manuel da Conceição Santos, 15, Évora, a zona de caça turística das Herdades do Gavião-Mestras, Casão e Cume (processo n.º 715 da Direcção-Geral das Florestas).
 
@@ -28,4 +30,4 @@ Assinada em 25 de Junho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/160b00/35983599.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/11/261b00/58135813.pdf)
