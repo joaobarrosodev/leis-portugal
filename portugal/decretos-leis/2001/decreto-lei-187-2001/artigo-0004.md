@@ -8,4 +8,6 @@
 
 4 - Para o efeito da transmissão referida no n.º 1, é dispensado o acordo a que se refere o n.º 1 do artigo 148.º do Código das Sociedades Comerciais.
 
-5 - Sem prejuízo do disposto no n.º 1, o Estado, através da Direcção-Geral do Tesouro, poderá assumir, durante a liquidação e nos termos do número anterior, dívidas ou activos da sociedade, em casos devidamente fundamentados.
+5 - Sem prejuízo do disposto no n.º 1, o Estado, através da Direcção-Geral do Tesouro, transferirá para o património do Instituto Nacional de Intervenção e Garantia Agrícola (INGA) o património imobiliário remanescente das operações de liquidação levadas a cabo pela comissão liquidatária.
+
+> Alterado pelo/a [Decreto-Lei n.º 234/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2002-425929), publicado em 2002-11-02.
