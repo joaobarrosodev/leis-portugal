@@ -2,4 +2,6 @@
 
 - 1 - São revogados o Decreto-Lei n.º 172/81, de 24 de Junho, e o n.º 2 do artigo 13.º do Decreto-Lei n.º 481/77, de 15 de Novembro.
 
-2 - A revogação do Decreto-Lei n.º 172/81, de 24 de Junho, não prejudica a continuação em vigor do protocolo de acordo celebrado entre o Instituto de Ciências Biomédicas de Abel Salazar e o Hospital Geral de Santo António, a que se referem o n.º 2 e a alínea d) do n.º 3 do artigo 14.º daquele diploma.
+2 - Revogado
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 311/94 - Diário da República n.º 293/1994, Série I-A de 1994-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1994-571600), em vigor a partir de 1994-12-26
