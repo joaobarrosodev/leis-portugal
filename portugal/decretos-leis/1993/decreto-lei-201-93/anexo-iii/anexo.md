@@ -1,6 +1,6 @@
 ## Anexo III — Processo eleitoral nos CESFA
 
-1 - A eleição dos membros referidos na alínea b) do n.º 1 do artigo 3.º é feita por voto secreto e pessoal, no ano anterior ao da respectiva entrada em funções.
+1 - A eleição dos membros referidos na alínea b) do n.º 1 do artigo 3.º é feita por voto secreto e pessoal no ano da respectiva entrada em funções.
 
 2 - São eleitores todos os oficiais e sargentos dos quadros permanentes (QP), na situação do activo e na efectividade de serviço, que votam apenas para a eleição de membros do respectivo conselho de especialidades (CE).
 
@@ -51,3 +51,5 @@ Sargentos-mores, sargentos-chefes, sargentos-ajudantes e primeiro-sargentos de t
 8 - Os resultados eleitorais são publicados na Ordem de Serviço do Estado-Maior da Força Aérea.
 
 9 - A data da realização do acto eleitoral é fixada pelo CEMFA.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 175/93 - Diário da República n.º 230/1993, 2º Suplemento, Série I-A de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/175-1993-316880), em vigor a partir de 1993-09-30

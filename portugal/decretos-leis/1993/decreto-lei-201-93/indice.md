@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Composição dos conselhos de especialidades (CESFA)](anexo-i/anexo.md)
 
 [Anexo II — Regras de funcionamento dos conselhos de especialidades (CESFA)](anexo-ii/anexo.md)
