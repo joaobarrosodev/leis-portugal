@@ -15,3 +15,5 @@
 [Artigo 6.º — Instalações](artigo-0006.md)
 
 [Artigo 7.º — Transição](artigo-0007.md)
+
+[Assinatura](assinatura.md)
