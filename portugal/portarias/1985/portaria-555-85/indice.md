@@ -38,6 +38,14 @@
 
 [ARTIGO 15.º — (Divisão de Apoio Técnico)](artigo-0015.md)
 
+[Artigo 15.º-A](artigo-0015-a.md)
+
+[Divisão de Organização e Informática](divisao-de-organizacao-e-informatica.md)
+
+[Artigo 15.º-B](artigo-0015-b.md)
+
+[Divisão de Serviço Jurídico, de Contencioso e de Contra-Ordenações](divisao-de-servico-juridico-de-contencioso-e-de-contra-orden.md)
+
 [ARTIGO 16.º — (Centro de Relações Públicas e Documentação)](artigo-0016.md)
 
 [ARTIGO 17.º — (Serviço de Fiscalização)](artigo-0017.md)
