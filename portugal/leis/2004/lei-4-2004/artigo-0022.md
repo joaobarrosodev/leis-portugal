@@ -1,0 +1,7 @@
+###### Artigo 22.º — Estrutura matricial
+
+1 - A estrutura matricial é adoptada sempre que as áreas operativas do serviço possam desenvolver-se essencialmente por projectos, devendo agrupar-se por centros de competências ou de produto bem identificados, visando assegurar a constituição de equipas multidisciplinares com base na mobilidade funcional.
+
+2 - A constituição das equipas multidisciplinares e a designação das suas chefias, de entre efectivos do serviço, é da responsabilidade do respectivo dirigente máximo.
+
+3 - O estatuto remuneratório dos chefes de equipa consta do diploma de criação do serviço por equiparação ao estatuto remuneratório fixado para os directores de serviço ou chefes de divisão, sendo a dotação máxima de chefes de equipa fixada por portaria do membro do Governo respectivo.
