@@ -15,3 +15,5 @@ d) Número médio significativo de espectadores, por cada jogo ou prova realizad
 e) Percentagem média de autofinanciamento dos clubes ou sociedades com fins desportivos.
 
 3 - O requerimento deve ser submetido pelo presidente da federação ao Conselho Superior de Desporto nos 30 dias subsequentes à sua aprovação pela assembleia a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 303/99 - Diário da República n.º 182/1999, Série I-A de 1999-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1999-426156), em vigor a partir de 1999-08-07

@@ -19,3 +19,5 @@ f) Consagração das garantias de defesa do arguido, designadamente exigindo que
 g) Garantia de recurso, seja ou não obrigatória a instauração de processo disciplinar.
 
 3 - Se a infracção revestir carácter contra-ordenacional ou criminal, o órgão disciplinar competente deve dar conhecimento do facto às entidades competentes.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 112/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/112-1999-345127), em vigor a partir de 1999-08-08

@@ -5,3 +5,5 @@
 2 - Nos 30 dias subsequentes à recepção do requerimento, deve o Conselho Superior de Desporto decidir, fundamentadamente, sobre a admissão do pedido, cabendo-lhe, quando se verificar a sua admissão, solicitar à federação respectiva o envio, nos 60 dias subsequentes, dos elementos a que se refere o artigo 36.º
 
 3 - O disposto no número anterior é aplicável quando não seja cumprido o disposto no n.º 3 do artigo 36.º
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 303/99 - Diário da República n.º 182/1999, Série I-A de 1999-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1999-426156), em vigor a partir de 1999-08-07
