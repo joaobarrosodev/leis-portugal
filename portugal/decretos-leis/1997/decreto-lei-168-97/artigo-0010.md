@@ -1,5 +1,11 @@
-###### Artigo 10.º — Licença de utilização
+###### Artigo 10.º — Autorização do Serviço Nacional de Bombeiros
 
-1 - O funcionamento dos estabelecimentos de restauração e de bebidas depende apenas de licença de utilização para serviços de restauração ou de bebidas a emitir nos termos do disposto nos artigos seguintes, a qual constitui, relativamente a estes estabelecimentos, a licença prevista no artigo 26.º do Decreto-Lei n.º 445/91, de 20 de Novembro.
+1 - Carecem de autorização do Serviço Nacional de Bombeiros as obras previstas nas alíneas a) e b) do n.º 1 do artigo 6.º do Decreto-Lei n.º 555/99, de 16 de Dezembro.
 
-2 - A licença de utilização para serviços de restauração ou de bebidas destina-se a comprovar, para além da conformidade da obra concluída com o projecto aprovado, a adequação do estabelecimento ao uso previsto, bem como a observância das normas estabelecidas no regulamento a que se refere o n.º 4 do artigo 1.º, e ainda as relativas às condições sanitárias e à segurança contra riscos de incêndio.
+2 - Para efeito do disposto no número anterior, o interessado deve dirigir ao Serviço Nacional de Bombeiros um requerimento instruído nos termos da portaria referida no n.º 3 do artigo 6.º
+
+3 - A autorização a que se refere o n.º 1 deve ser emitida no prazo de 15 dias a contar da data da recepção da documentação, sob pena de o requerimento se entender tacitamente deferido.
+
+4 - O Serviço Nacional de Bombeiros deve dar conhecimento à câmara municipal das obras que autorize nos termos do n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12

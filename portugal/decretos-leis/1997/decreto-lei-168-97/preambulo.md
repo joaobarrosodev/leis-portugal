@@ -39,3 +39,5 @@ Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo
 > Alterado pelo/a [Decreto-Lei n.º 222/2000 - Diário da República n.º 209/2000, Série I-A de 2000-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2000-577710), em vigor a partir de 2000-09-14
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 9/2002 - Diário da República n.º 20/2002, Série I-A de 2002-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2002-239225), em vigor a partir de 2002-02-01
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12

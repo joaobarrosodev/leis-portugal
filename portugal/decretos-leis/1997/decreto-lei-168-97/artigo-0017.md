@@ -1,9 +1,11 @@
-###### Artigo 17.º — Alteração ao uso fixado em anterior licença de utilização
+###### Artigo 17.º — Alteração da utilização e concessão de licença ou autorização de utilização em edifícios sem anterior título de utilização
 
-1 - Se for requerida a alteração ao uso fixado em anterior licença de utilização de forma a permitir que o edifício, ou sua fracção, se destine à instalação de um dos estabelecimentos referidos no artigo 1.º, a licença de utilização para serviços de restauração ou de bebidas carece de parecer do Serviço Nacional de Bombeiros, a emitir nos termos do artigo 6.º, com as necessárias adaptações, ainda que tal alteração não implique a realização de obras ou implique apenas a realização de obras não sujeitas a licenciamento municipal.
+1 - Se for requerida a alteração ao uso fixado em anterior licença ou autorização de utilização para permitir que o edifício, ou sua fracção, se destine à instalação dos estabelecimentos referidos no artigo 1.º, a câmara municipal deve consultar o Serviço Nacional de Bombeiros e as autoridades de saúde nos termos previstos nos artigos 6.º e 9.º
 
-2 - Nos casos previstos no número anterior, o prazo para a realização da vistoria a que se refere o artigo 12.º conta-se da data do recebimento do parecer.
+2 - Quando as operações urbanísticas previstas no número anterior envolverem a realização das obras previstas na alínea b) do n.º 1 do artigo 6.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, os pareceres referidos no número anterior englobam a autorização prevista no artigo 10.º
 
-3 - Se a alteração referida no n.º 1 se destinar à instalação de um estabelecimento de bebidas ou de um estabelecimento de restauração que disponha de sala ou espaços destinados a dança, a respectiva licença de utilização carece ainda de parecer do governador civil do distrito em que o empreendimento se localiza, a emitir nos termos do artigo 7.º, com as necessárias adaptações, contando-se o prazo para a realização da vistoria prevista no artigo 12.º a partir da data do recebimento do último dos pareceres.
+3 - O prazo para a realização da vistoria prevista no artigo 12.º conta-se a partir da recepção dos pareceres referidos no n.º 1 ou do termo do prazo para a emissão dos mesmos.
 
-4 - A licença de utilização para serviços de restauração ou de bebidas referida no n.º 1 é exigida ainda que a anterior licença de utilização autorize a ocupação do local para comércio.
+4 - O prazo para deliberação sobre a concessão da licença ou autorização de utilização ou de alteração da utilização é o constante da alínea b) do n.º 1 do artigo 30.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, no caso de se tratar de procedimento de autorização, e o previsto na alínea d) do n.º 1 do artigo 23.º do mesmo diploma, no caso de se tratar de procedimento de licenciamento, a contar em ambos os casos a partir da data da realização da vistoria ou do termo do prazo para a sua realização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12

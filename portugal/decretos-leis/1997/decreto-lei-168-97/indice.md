@@ -4,7 +4,7 @@
 
 ### Capítulo I — Âmbito
 
-[Artigo 1.º — Estabelecimentos de restauração e de bebidas](artigo-0001.md)
+[Artigo 1.º — Estabelecimentos de restauração ou de bebidas](artigo-0001.md)
 
 ### Capítulo II — Instalação
 
@@ -22,7 +22,9 @@
 
 [Artigo 5.º — Prazo para a deliberação](artigo-0005.md)
 
-#### Secção III — Licenciamento da construção
+#### Secção III — Licenciamento ou autorização de operações urbanísticas
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
 
 [Artigo 6.º — Parecer do Serviço Nacional de Bombeiros](artigo-0006.md)
 
@@ -30,27 +32,29 @@
 
 [Artigo 8.º — Parecer da entidade competente no âmbito das instalações eléctricas](artigo-0008.md)
 
-[Artigo 9.º — Autorização do Serviço Nacional de Bombeiros](artigo-0009.md)
+[Artigo 9.º — Parecer das autoridades de saúde](artigo-0009.md)
 
-#### Secção IV — Licenciamento da utilização
+#### Secção IV — Licenciamento ou autorização da utilização
 
-[Artigo 10.º — Licença de utilização](artigo-0010.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
 
-[Artigo 11.º — Emissão da licença](artigo-0011.md)
+[Artigo 10.º — Autorização do Serviço Nacional de Bombeiros](artigo-0010.md)
+
+[Artigo 11.º — Licença ou autorização de utilização para serviços de restauração ou de bebidas](artigo-0011.md)
 
 [Artigo 12.º — Vistoria](artigo-0012.md)
 
-[Artigo 13.º — Prazo para a emissão e deferimento tácito](artigo-0013.md)
+[Artigo 13.º — Alvará de licença ou de autorização de utilização para serviços de restauração ou de bebidas](artigo-0013.md)
 
-[Artigo 14.º — Alvará de utilização para serviços de restauração ou de bebidas](artigo-0014.md)
+[Artigo 14.º — Funcionamento dos estabelecimentos de restauração ou de bebidas](artigo-0014.md)
 
 [Artigo 15.º — Especificações do alvará](artigo-0015.md)
 
-[Artigo 16.º — Intimação judicial para um comportamento](artigo-0016.md)
+[Artigo 16.º — Modelo de alvará de licença ou autorização de utilização para serviços de restauração e de bebidas](artigo-0016.md)
 
-[Artigo 17.º — Alteração ao uso fixado em anterior licença de utilização](artigo-0017.md)
+[Artigo 17.º — Alteração da utilização e concessão de licença ou autorização de utilização em edifícios sem anterior título de utilização](artigo-0017.md)
 
-[Artigo 18.º — Utilização de edifícios sem anterior licença de utilização](artigo-0018.md)
+[Artigo 18.º — Intimação judicial para a prática de acto legalmente devido](artigo-0018.md)
 
 [Artigo 19.º — Caducidade da licença de utilização para serviços de restauração ou de bebidas](artigo-0019.md)
 
@@ -74,7 +78,7 @@
 
 [Artigo 27.º — Referência à classificação](artigo-0027.md)
 
-[Artigo 28.º — Exploração de serviços de restauração e de bebidas](artigo-0028.md)
+[Artigo 28.º — Exploração de serviços de restauração ou de bebidas](artigo-0028.md)
 
 [Artigo 29.º — Exploração dos estabelecimentos](artigo-0029.md)
 
@@ -116,21 +120,21 @@
 
 [Artigo 46.º — Registo](artigo-0046.md)
 
-[Artigo 47.º — Estabelecimentos de restauração e de bebidas integrados em empreendimentos turísticos](artigo-0047.md)
+[Artigo 47.º — Estabelecimentos de restauração ou de bebidas integrados em empreendimentos turísticos](artigo-0047.md)
 
 [Artigo 48.º — Obras e benfeitorias](artigo-0048.md)
 
-[Artigo 49.º — Regime aplicável aos estabelecimentos de restauração e de bebidas existentes](artigo-0049.md)
+[Artigo 49.º — Regime aplicável aos estabelecimentos de restauração ou de bebidas existentes](artigo-0049.md)
 
-[Artigo 50.º — Licença de utilização para serviços de restauração ou de bebidas](artigo-0050.md)
+[Artigo 50.º — Alvará de licença ou de autorização de utilização para serviços de restauração ou de bebidas](artigo-0050.md)
 
 [Artigo 51.º — Autorização de abertura](artigo-0051.md)
 
-[Artigo 52.º — Processos pendentes respeitantes à construção de novos estabelecimentos de restauração e de bebidas](artigo-0052.md)
+[Artigo 52.º — Processos pendentes respeitantes à construção de novos estabelecimentos de restauração ou de bebidas](artigo-0052.md)
 
 [Artigo 53.º — Processos pendentes respeitantes à autorização de abertura de novos estabelecimentos](artigo-0053.md)
 
-[Artigo 54.º — Processos pendentes respeitantes a estabelecimentos de restauração e de bebidas existentes](artigo-0054.md)
+[Artigo 54.º — Processos pendentes respeitantes a estabelecimentos de restauração ou de bebidas existentes](artigo-0054.md)
 
 [Artigo 55.º — Regime relativo aos instrumentos de regulamentação colectiva de trabalho](artigo-0055.md)
 

@@ -1,5 +1,7 @@
-###### Artigo 18.º — Utilização de edifícios sem anterior licença de utilização
+###### Artigo 18.º — Intimação judicial para a prática de acto legalmente devido
 
-1 - Caso se pretenda utilizar, total ou parcialmente, edifícios que não possuam licença de utilização para neles se proceder à instalação e exploração de um dos estabelecimentos referidos no artigo 1.º, essa utilização carece de licença de utilização para serviços de restauração ou de bebidas, a qual é precedida de parecer do Serviço Nacional de Bombeiros, a emitir nos termos do artigo 6.º, com as necessárias adaptações, ainda que ela não implique a realização de obras ou implique apenas a realização de obras não sujeitas a licenciamento municipal.
+1 - Decorridos os prazos para a prática de qualquer acto especialmente regulado no presente diploma sem que o mesmo se mostre praticado, aplica-se aos estabelecimentos de restauração ou de bebidas, com as necessárias adaptações, o disposto nos artigos 111.º, 112.º e 113.º do Decreto-Lei n.º 555/99, de 16 de Dezembro.
 
-2 - Nos casos previstos no número anterior aplica-se o disposto nos n.os 2 e 3 do artigo 17.º
+2 - As associações patronais do sector do turismo que tenham personalidade jurídica podem intentar, em nome dos seus associados, os pedidos de intimação previstos no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12

@@ -1,9 +1,7 @@
-###### Artigo 16.º — Intimação judicial para um comportamento
+###### Artigo 16.º — Modelo de alvará de licença ou autorização de utilização para serviços de restauração e de bebidas
 
-1 - Nos casos previstos no n.º 5 do artigo 14.º deve o interessado, no prazo de três meses a contar do termo do prazo referido nos n.os 2 e 3 do mesmo artigo, pedir ao tribunal administrativo do círculo a intimação do presidente da câmara municipal para proceder à emissão do alvará de licença de utilização para serviços de restauração ou de bebidas, sob pena de encerramento do estabelecimento que tenha sido aberto nos termos daquele artigo.
+O modelo de alvará de licença ou de autorização de utilização para serviços de restauração ou de bebidas é aprovado por portaria conjunta dos membros do Governo responsáveis pelas áreas do ordenamento do território e do turismo.
 
-2 - Ao pedido de intimação referido no número anterior aplica-se, com as necessárias adaptações, o disposto nos n.os 2 a 8 do artigo 62.º do Decreto-Lei n.º 445/91, de 20 de Novembro, sem prejuízo de o presidente da câmara municipal ter obrigação de emitir o alvará de licença de utilização para serviços de restauração ou de bebidas.
-
-3 - As associações patronais do sector da restauração e bebidas que tenham personalidade jurídica podem intentar, em nome dos seus associados, os pedidos de intimação previstos no presente artigo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 139/99 - Diário da República n.º 96/1999, Série I-A de 1999-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827), em vigor a partir de 1999-04-25

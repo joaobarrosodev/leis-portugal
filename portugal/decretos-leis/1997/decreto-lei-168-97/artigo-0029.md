@@ -1,3 +1,7 @@
 ###### Artigo 29.º — Exploração dos estabelecimentos
 
-A exploração de cada estabelecimento deve ser realizada por uma única entidade.
+1 - A exploração de cada estabelecimento deve ser realizada por uma única entidade.
+
+2 - A unidade de exploração do estabelecimento não é impeditiva de a propriedade das várias fracções imobiliárias que o compõem pertencer a mais de uma pessoa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
