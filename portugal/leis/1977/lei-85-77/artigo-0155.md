@@ -1,7 +1,11 @@
-###### ARTIGO 155.º — (Secção disciplinar)
+###### Artigo 155.º — Funcionamento do conselho restrito
 
-1. As matérias relativas ao exercício da acção disciplinar são da competência da secção a que se refere o n.º 1 do artigo anterior.
+1 - As reuniões do conselho restrito têm lugar ordinariamente uma vez por mês, excepto em férias, e extraordinariamente em atenção à urgência dos assuntos, sempre que o seu presidente ou o seu substituto as convoque.
 
-2. Compõem a secção disciplinar o presidente do Supremo Tribunal de Justiça, que presidirá, oito membros do Conselho Superior da Magistratura eleitos pelos seus pares, em número proporcional à respectiva representação, de entre as categorias referidas nas alíneas c) do n.º 2 e b) a d) do artigo 140.º, bem como dois dos membros referidos na alínea a) do n.º 3 do mesmo artigo, estes em regime de alternância anual.
+2 - Para a validade das deliberações exige-se a presença mínima de seis ou cinco membros, consoante nelas tenham ou não de intervir funcionários de justiça. A proporção será de cinco e quatro membros relativamente às deliberações referidas no n.º 4 do artigo 152.º
 
-3. Não sendo possível a eleição ou havendo empate, o presidente do Conselho Superior da Magistratura designará os membros para as vagas não preenchidas, de harmonia com o disposto no número anterior.
+3 - As deliberações são tomadas à pluralidade de votos, cabendo ao presidente voto de qualidade.
+
+4 - O secretário assiste às reuniões, sem voto.
+
+> Alterado pelo/a [Decreto-Lei n.º 348/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), publicado em 1980-09-03.
