@@ -1,15 +1,21 @@
-###### Artigo 9.º — (Constituição e funcionamento)
+###### Artigo 9.º — Constituição e funcionamento
 
-1 - O conselho executivo é composto por 3 membros, sendo 2 designados pelo Primeiro-Ministro, ouvidos os Ministros dos Negócios Estrangeiros e das Finanças e do Plano, e o terceiro pelo Embaixador dos Estados Unidos da América em Portugal.
+1 - O conselho executivo é composto por um mínimo de três e um máximo de cinco membros, dos quais três serão eleitos pelo conselho directivo e os demais designados pelo Primeiro-Ministro.
 
-2 - A nomeação será feita por um período de 3 anos, sucessivamente renovável por iguais períodos.
+2 - Os membros do conselho executivo podem ser escolhidos de entre os membros do conselho directivo, sem prejuízo do disposto no n.º 4 do artigo 8.º
 
-3 - O conselho executivo terá um presidente, nomeado de entre os membros daquele conselho pelo conselho directivo.
+3 - O conselho executivo terá um presidente, nomeado pelo Primeiro-Ministro de entre os membros daquele conselho.
 
-4 - As deliberações do conselho executivo serão tomadas por maioria, gozando o presidente do direito de vetar as que considere contrárias aos interesses da Fundação.
+4 - O mandato dos membros do conselho executivo é de três anos, sem prejuízo, respectivamente, de eventual reeleição ou recondução por iguais períodos, salvo o disposto no número seguinte.
 
-5 - Quando o presidente exercer o direito referido no número anterior ficará a deliberação sujeita a ratificação do conselho directivo.
+5 - Os membros do conselho executivo que façam parte do conselho directivo cessam funções com o termo do seu mandato neste órgão nos termos do n.º 5 do artigo 8.º
 
-6 - O conselho executivo será responsável perante o conselho directivo.
+6 - As deliberações do conselho executivo são tomadas por maioria, tendo o presidente, além do seu voto, direito a voto de desempate.
 
-7 - As funções dos membros do conselho executivo serão remuneradas.
+7 - O presidente do conselho executivo pode, mediante declaração fundamentada, suspender a eficácia das deliberações que considere contrárias à lei, aos estatutos ou aos interesses da Fundação, ficando tais deliberações sujeitas, nesse caso, a apreciação e ratificação do conselho directivo.
+
+8 - O conselho executivo é responsável perante o conselho directivo.
+
+9 - As funções dos membros do conselho executivo serão remuneradas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/88 - Diário da República n.º 35/1988, Série I de 1988-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-1988-283163), em vigor a partir de 1988-02-16

@@ -1,12 +1,16 @@
-###### Artigo 8.º — (Constituição, competência e funcionamento)
+###### Artigo 8.º — Constituição, competência e funcionamento
 
-1 - O conselho directivo é composto por 3 membros, sendo 2 designados pelo Primeiro-Ministro, ouvidos os Ministros dos Negócios Estrangeiros e das Finanças e do Plano, e o terceiro o Embaixador dos Estados Unidos da América em Portugal ou um representante por este designado.
+1 - O conselho directivo é composto por um mínimo de sete e um máximo de nove membros.
 
-2 - O Primeiro-Ministro indicará, de entre os membros por si designados, aquele que presidirá ao conselho directivo.
+2 - Os membros do conselho directivo são designados pelo Primeiro-Ministro.
 
-3 - O conselho directivo reunirá ordinariamente uma vez por semestre e extraordinariamente sempre que convocado por qualquer dos seus membros ou a solicitação do conselho executivo.
+3 - Além dos membros designados pelo Primeiro-Ministro, são membros do conselho directivo o embaixador dos Estados Unidos da América, ou um representante por este designado, e outro indicado pelo mesmo embaixador.
 
-4 - Compete, em especial, ao conselho directivo:
+4 - O conselho directivo terá um presidente por ele eleito de entre os seus membros, o qual não pode fazer parte do conselho executivo.
+
+5 - O mandato dos membros do conselho directivo é de seis anos, sem prejuízo de eventual recondução por iguais períodos.
+
+6 - Compete, em especial, ao conselho directivo:
 
 a) Definir e estabelecer as políticas gerais de funcionamento da Fundação;
 
@@ -18,8 +22,14 @@ d) Discutir e aprovar o balanço anual e as contas de cada exercício, bem como 
 
 e) Decidir sobre quaisquer outras matérias que respeitem à actividade da Fundação.
 
-5 - As deliberações do conselho directivo serão tomadas por maioria.
+7 - O conselho directivo reunirá ordinariamente uma vez por semestre e extraordinariamente sempre que convocado pelo seu presidente, por sua iniciativa ou a pedido de, pelo menos, dois dos seus membros ou a solicitação do conselho executivo.
 
-6 - O conselho directivo poderá convocar, para assistir às suas reuniões, os membros do conselho executivo, os quais participarão nas discussões sem direito de voto, com vista a prestar os esclarecimentos que o conselho directivo considerar necessários.
+8 - Às reuniões do conselho directivo poderão assistir e participar todos os membros do conselho executivo, mesmo os que daquele não façam parte, embora, neste caso, sem direito a voto.
 
-7 - As funções dos membros do conselho directivo não serão remuneradas, podendo, no entanto, ser-lhos atribuídas subvenções de presença e ajudas de custo.
+9 - O conselho directivo só pode deliberar com a presença da maioria dos seus membros.
+
+10 - As deliberações do conselho directivo são tomadas por maioria de votos presentes, tendo o presidente, além do seu voto, direito a voto de desempate.
+
+11 - As funções dos membros do conselho directivo não são remuneradas, podendo, no entanto, ser-lhes atribuídas subvenções de presença e ajudas de custo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/88 - Diário da República n.º 35/1988, Série I de 1988-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-1988-283163), em vigor a partir de 1988-02-16

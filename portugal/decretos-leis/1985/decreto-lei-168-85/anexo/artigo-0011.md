@@ -1,5 +1,11 @@
-###### Artigo 11.º — (Vinculação da Fundação)
+###### Artigo 11.º — Vinculação da Fundação
 
-1 - A Fundação fica obrigada em quaisquer actos ou contratos pela assinatura conjunta de quaisquer dois dos membros do conselho executivo.
+A Fundação obriga-se:
 
-2 - O conselho executivo poderá constituir mandatários delegando-lhes quaisquer dos poderes da sua competência, ficando, nesse caso, a Fundação obrigada pela intervenção conjunta de um mandatário e de um membro do conselho executivo.
+a) Pelas assinaturas conjuntas de dois membros do conselho executivo;
+
+b) Pela assinatura de um membro do conselho executivo que para tal houver recebido delegação deste conselho;
+
+c) Pela assinatura de um mandatário legalmente constituído pelo conselho executivo, no âmbito dos poderes constantes da procuração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/88 - Diário da República n.º 35/1988, Série I de 1988-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-1988-283163), em vigor a partir de 1988-02-16

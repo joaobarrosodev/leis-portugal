@@ -18,6 +18,8 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, sede e fins
@@ -44,19 +46,19 @@
 
 #### Secção II — Conselho directivo
 
-[Artigo 8.º — (Constituição, competência e funcionamento)](anexo/artigo-0008.md)
+[Artigo 8.º — Constituição, competência e funcionamento](anexo/artigo-0008.md)
 
 #### Secção III — Conselho executivo
 
-[Artigo 9.º — (Constituição e funcionamento)](anexo/artigo-0009.md)
+[Artigo 9.º — Constituição e funcionamento](anexo/artigo-0009.md)
 
 [Artigo 10.º — (Competência)](anexo/artigo-0010.md)
 
-[Artigo 11.º — (Vinculação da Fundação)](anexo/artigo-0011.md)
+[Artigo 11.º — Vinculação da Fundação](anexo/artigo-0011.md)
 
 #### Secção IV — Conselho consultivo
 
-[Artigo 12.º — (Constituição e mandato)](anexo/artigo-0012.md)
+[Artigo 12.º — Constituição e mandato](anexo/artigo-0012.md)
 
 [Artigo 13.º — (Funcionamento e competência)](anexo/artigo-0013.md)
 
