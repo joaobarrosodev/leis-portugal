@@ -1,0 +1,3 @@
+###### Artigo 68.º — Subordinação legal
+
+O presente Regulamento conforma-se com o disposto no [Decreto Legislativo Regional n.º 28/2001/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2001-517192), de 28 de Agosto, na versão que resultou do [Decreto Legislativo Regional n.º 12/2002/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2002-205670), de 17 de Julho, que instituiu o serviço público de criação, instalação, gestão, exploração e promoção de parques empresariais, a respectiva concessão e a sociedade dela titular, a MPE - Madeira Parques Empresariais, Sociedade Gestora, S. A., mantendo-se inalteradas as condições jurídicas e materiais definidas por esse diploma legislativo.
