@@ -38,10 +38,12 @@ q) Prospecção e investigação aplicada às pescas.
 
 3 - A aplicação da MARIS pesca dos programas operacionais de âmbito regional desenvolve-se através dos seguintes domínios:
 
-a) Infra-estruturas e equipamentos colectivos de apoio ao desenvolvimento da aquicultura;
+a) Equipamentos de portos de pesca e infra-estruturas e equipamentos colectivos de apoio ao desenvolvimento da aquicultura;
 
 b) Qualidade e normalização dos produtos da pesca.
 
-4 - As medidas cujos objectivos sejam também concretizados através de entidades públicas ou que prossigam fins de interesse público são objecto de regulamento incluído no complemento de programação dos respectivos programas.
+4 - As medidas cujos objectivos sejam também concretizados através de entidades públicas ou que prossigam fins de interesse público regem-se pelo constante no complemento de programação dos respectivos programas.
 
 5 - Os domínios previstos nos n.os 2 e 3 são objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, com excepção do previsto na alínea j), que é objecto de portaria conjunta dos Ministros do Trabalho e da Solidariedade e da Agricultura, do Desenvolvimento Rural e das Pescas, quando estejam em causa medidas de pré-reforma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2003-553429), publicado em 2003-06-04.
