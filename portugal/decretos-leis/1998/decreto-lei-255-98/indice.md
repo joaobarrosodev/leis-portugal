@@ -44,4 +44,6 @@
 
 [Artigo 21.º — Efeitos para progressão na carreira](artigo-0021.md)
 
+[Artigo 21.º-A — Remissão](artigo-0021-a.md)
+
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
