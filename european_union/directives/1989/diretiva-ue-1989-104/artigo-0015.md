@@ -1,0 +1,5 @@
+###### Artigo 15.º — Disposições especiais relativas a marcas colectivas, marcas de garantia e marcas de certificação
+
+1. Sem prejuízo do artigo 4.º, os Estados-membros cuja legislação autorize o registo de marcas colectivas ou de marcas de garantia ou de certificação podem estipular que o registo dessas marcas seja recusado, ferido de caducidade ou declarado nulo, com base em motivos adicionais aos especificados nos artigos 3.º e 12.º, quando a função dessas marcas o exigir.
+
+2. Em derrogação do n.º 1, alínea c), do artigo 3.º, os Estados-membros podem estipular que os sinais ou indicações utilizados no comércio para designar a origem geográfica dos produtos ou serviços possam constituir marcas colectivas ou marcas de garantia ou certificação. Uma marca deste género não confere ao titular o direito de proibir a um terceiro que use no comércio esses sinais ou indicações, desde que esse uso se faça em conformidade com práticas honestas em matéria industrial ou comercial; nomeadamente, uma marca deste género não pode ser oposta a um terceiro habilitado a usar uma denominação geográfica.
