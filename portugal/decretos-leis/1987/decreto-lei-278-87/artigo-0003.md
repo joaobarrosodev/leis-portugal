@@ -1,5 +1,7 @@
-###### Artigo 3.º — Limites legais ao exercício da pesca marítima
+###### Artigo 3.º — Limites legais ao exercício da pesca
 
-1 - O exercício da pesca em águas sob soberania e jurisdição nacionais e por embarcações nacionais em águas não submetidas à soberania e jurisdição nacionais está sujeito aos regulamentos aplicáveis da Comunidade Económica Europeia e às disposições do presente diploma e seus regulamentos, bem como às dos acordos de que Portugal seja parte.
+1 - O exercício da pesca em águas sob soberania e jurisdição nacionais e por embarcações nacionais em águas não submetidas a soberania e jurisdição nacionais está sujeito aos regulamentos aplicáveis da Comunidade Europeia e às disposições do presente diploma e seus regulamentos, bem como às dos instrumentos internacionais a que Portugal esteja vinculado.
 
-2 - Sempre que os regulamentos da Comunidade Económica Europeia o permitam ou imponham ou quando a pesca é exercida em modalidades ou em águas não abrangidas no seu âmbito de aplicação, compete ao Governo, salvo disposição em contrário, estabelecer, por via de regulamentos adequados, condicionamentos ao exercício da pesca ou prever as condições e critérios para a sua aplicação, tendo em vista, nomeadamente, a conservação, gestão e exploração racional, fomento e valorização dos recursos, bem como a adequação da pesca aos níveis de produtividade dos recursos disponíveis.
+2 - Em qualquer caso, é sempre proibido manter a bordo, transportar, transbordar, desembarcar, armazenar, expor ou vender espécies marinhas cuja pesca não esteja autorizada ou cujos tamanhos ou pesos mínimos não se conformem com o legalmente estabelecido.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

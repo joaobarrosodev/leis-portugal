@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Venda antecipada dos bens apreendidos
 
-1 - Os objectos apreendidos nos termos do artigo anterior, logo que se tornem desnecessários para a investigação ou instrução, poderão ser vendidos por ordem da entidade competente para a mesma, observando-se o disposto nos artigos 884.º e seguintes do Código de Processo Civil, desde que haja, relativamente a eles:
+1 - Os objectos apreendidos nos termos do artigo anterior, logo que se tornem desnecessários para a investigação ou instrução, poderão ser vendidos por ordem da entidade competente para a mesma, observando-se o disposto nos artigos 902.º e seguintes do Código de Processo Civil, desde que haja, relativamente a eles:
 
 a) Risco de deterioração;
 
@@ -16,8 +16,6 @@ c) Requerimento do respectivo dono ou detentor para que estes sejam alienados.
 
 5 - Serão inutilizados os bens apreendidos, sempre que não seja possível aproveitá-los sem violação do disposto neste diploma.
 
-6 - Quando razões de economia nacional o justifiquem e não haja prejuízo para a saúde do consumidor, poderá ser determinado que os bens apreendidos não sejam inutilizados nos termos do número anterior e sejam aproveitados para os fins e nas condições a estabelecer:
+6 - Quando razões de economia nacional o justifiquem e não haja prejuízo para a saúde do consumidor, o membro do Governo que tiver a seu cargo o sector das pescas poderá determinar que os bens apreendidos sejam aproveitados para os fins e nas condições que estabelecer.
 
-a) Pelo Ministro da Agricultura, Pescas e Alimentação, quando os bens apreendidos forem embarcações, artes e instrumentos de pesca ou de culturas marinhas;
-
-b) Pelo membro do Governo que superintender na entidade que haja procedido à apreensão, nos restantes casos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

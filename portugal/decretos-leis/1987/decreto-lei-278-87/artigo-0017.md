@@ -1,3 +1,7 @@
-###### Artigo 17.º — Legislação subsidiária
+###### Artigo 17.º — Punibilidade da negligência e da tentativa
 
-Às contra-ordenações referidas no artigo anterior é aplicável, subsidiariamente, o regime geral das contra-ordenações constante do Decreto-Lei n.º 433/82, de 27 de Outubro, e, com as adaptações resultantes do disposto no presente diploma, o Decreto-Lei n.º 19/84, de 14 de Janeiro, sobre contra-ordenações marítimas, bem como o Decreto-Lei n.º 28/84, de 20 de Janeiro, relativo às infracções antieconómicas e contra a saúde pública.
+1 - A negligência é sempre punível.
+
+2 - A tentativa é punível nas contra-ordenações previstas no artigo 21.º-A, sendo os limites mínimos e máximos previstos no correspondente tipo legal reduzidos a metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

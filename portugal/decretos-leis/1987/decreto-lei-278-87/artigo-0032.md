@@ -1,7 +1,9 @@
-###### Artigo 32.º — Comunicação das decisões
+###### Artigo 32.º — Comunicação das decisões e registo individual dos arguidos
 
-1 - A autoridade que aplicar a decisão condenatória definitiva e os tribunais que julguem os recursos das decisões que aplicarem coimas deverão remeter à Direcção-Geral de Marinha, Direcção-Geral de Inspecção Económica e Direcção-Geral das Pescas, ou aos órgãos próprios das regiões autónomas com atribuições em matéria de pesca marítima e culturas marinhas, cópia das decisões finais proferidas nos processos instaurados pelas contra-ordenações.
+1 - A autoridade administrativa que aplicar a decisão definitiva e os tribunais que julguem os recursos das decisões que apliquem coimas devem remeter à Inspecção-Geral das Pescas cópia das decisões finais proferidas nos processos respectivos.
 
-2 - A Direcção-Geral das Pescas, a Direcção-Geral de Marinha e a Direcção-Geral de Inspecção Económica organizarão, cada uma delas, o cadastro de cada agente económico, por embarcação ou estabelecimento de culturas marinhas, no qual serão lançadas todas as sanções que lhes forem aplicadas.
+2 - A Inspecção-Geral das Pescas organiza o registo individual informatizado de cada arguido, sujeito a confidencialidade, no qual são lançadas todas as sanções que lhe forem aplicadas por infracções cometidas após a publicação deste diploma.
 
-3 - O tribunal competente pedirá oficiosamente o cadastro referido no número anterior antes da apreciação do recurso, se os autos ainda não o contiverem.
+3 - Nos processos em que deva ser apreciada a responsabilidade de qualquer arguido é sempre junta uma cópia dos registos que lhe digam respeito, podendo o interessado ter acesso ao seu registo sempre que o solicite.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

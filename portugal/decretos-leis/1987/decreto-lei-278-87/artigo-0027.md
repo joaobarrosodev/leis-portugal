@@ -1,5 +1,5 @@
-###### Artigo 27.º — Entidades competentes para a investigação e instrução de processos de contra-ordenações
+###### Artigo 27.º — Entidades competentes para a investigação e instrução
 
-1 - A investigação e instrução dos processos por contra-ordenações referidas no artigo 16.º são da responsabilidade das entidades competentes mencionadas no artigo 23.º para a aplicação das coimas e sanções acessórias.
+A investigação e instrução dos processos de contra-ordenações previstas neste diploma são da competência das entidades mencionadas no n.º 1 do artigo 15.º que levantarem o auto de notícia, no âmbito das atribuições que lhes estejam legalmente cometidas relativamente a inspecção, vigilância e polícia, sem prejuízo do disposto no n.º 2 do mesmo artigo.
 
-2 - Nos autos de notícia dos agentes dos órgãos, serviços e autoridades referidos no n.º 1 do artigo 15.º, por infracções que tenham presenciado, é dispensável a indicação de testemunhas, sempre que as circunstâncias do facto a tornem impossível, sem prejuízo de fazerem fé nos termos previstos na legislação processual penal.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

@@ -1,5 +1,5 @@
 ###### Artigo 6.º — Exercício da pesca por embarcações estrangeiras
 
-1 - Com excepção do previsto no número seguinte e sem prejuízo do disposto no Tratado que institui a Comunidade Económica Europeia e nos regulamentos que o aplicam, assim como no Tratado de Adesão de Portugal à Comunidade Económica Europeia, é proibido o exercício da pesca marítima por embarcações estrangeiras em águas sob soberania e jurisdição nacionais.
+É proibido o exercício da pesca por embarcações estrangeiras em águas sob soberania e jurisdição nacionais, salvo nas condições e dentro dos limites previstos na regulamentação comunitária.
 
-2 - Nas condições previstas no Tratado que institui a Comunidade Económica Europeia e nos regulamentos que o aplicam, bem como nos acordos internacionais celebrados pela Comunidade Económica Europeia e nos limites por eles estabelecidos, podem ser concedidas licenças de pesca a embarcações de Estados não membros da Comunidade Económica Europeia.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

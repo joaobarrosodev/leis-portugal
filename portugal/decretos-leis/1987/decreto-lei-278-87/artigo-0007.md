@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Regime da pesca sem fins comerciais
 
-A pesca sem fins comerciais com ou sem auxílio de embarcações pode ser exceptuada de todos ou de parte dos condicionamentos previstos no artigo 4.º deste diploma e seus regulamentos, desde que dela não resultem prejuízos para a pesca comercial, bem como para a conservação e gestão dos recursos pesqueiros explorados.
+O exercício da pesca apenas com fins lúdicos será regulado por diploma próprio, que assegurará que tais actividades não prejudiquem a pesca comercial e não comprometam a conservação e gestão dos recursos, podendo determinar a aplicação de todos ou parte dos condicionamentos previstos neste diploma e seus regulamentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

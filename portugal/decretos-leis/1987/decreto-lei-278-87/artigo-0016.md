@@ -1,7 +1,5 @@
-###### Artigo 16.º — Contra-ordenações em matéria de pesca e culturas marinhas
+###### Artigo 16.º — Legislação subsidiária
 
-1 - Constituem contra-ordenações os comportamentos, como tal tipificados no presente diploma e nos seus regulamentos, que infrinjam as suas disposições, bem como as dos regulamentos da Comunidade Económica Europeia e dos acordos de pesca de que Portugal seja parte.
+Em tudo o que não se encontrar especialmente regulado no presente diploma é aplicável o regime geral das contra-ordenações.
 
-2 - A negligência é sempre punível.
-
-3 - A tentativa é sempre punível, sendo os limites mínimo e máximo previstos no correspondente tipo legal de contra-ordenação reduzidos a metade.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02

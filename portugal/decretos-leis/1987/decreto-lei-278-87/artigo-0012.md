@@ -1,5 +1,5 @@
-###### Artigo 12.º — Concessão e licenciamento de terrenos do domínio público para culturas marinhas
+###### Artigo 12.º — Licenciamento
 
-1 - Sem prejuízo do disposto no artigo 34.º, a concessão e licenciamento do uso exclusivo de parcelas de terrenos do domínio público marítimo para fins de instalação e exploração dos estabelecimentos referidos no artigo anterior é da competência dos Ministros da Agricultura, Pescas e Alimentação e das Obras Públicas, Transportes e Comunicações.
+A exploração dos estabelecimentos de culturas marinhas e conexos está sujeita a licenciamento a conferir pelo director-geral das Pescas e Aquicultura.
 
-2 - As condições gerais da concessão e licenciamento do uso exclusivo de parcelas de terrenos do domínio público marítimo para fins de instalação e exploração de estabelecimentos de culturas marinhas, bem como os procedimentos administrativos para a sua obtenção, serão objecto de regulamento, a aprovar pelos Ministros da Agricultura, Pescas e Alimentação e das Obras Públicas, Transportes e Comunicações.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
