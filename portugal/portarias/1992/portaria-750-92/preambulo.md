@@ -20,7 +20,9 @@ e) As do Centro de Saúde Mental de Bragança, para o Hospital Distrital de Brag
 
 f) As do Centro de Saúde Mental de Castelo Branco, para o Hospital Distrital de Castelo Branco;
 
-g) As do Centro de Saúde Mental Infantil e Juvenil de Coimbra, para o Hospital Pediátrico de Celas;
+g) As do Centro de Saúde Mental Infantil e Juvenil de Coimbra, para o Centro Hospitalar de Coimbra;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 140/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/140-1992-159141), publicado em 1992-08-31.
 
 h) As do Centro de Saúde Mental da Covilhã, para o Hospital Distrital da Covilhã;
 
@@ -38,7 +40,9 @@ o) As do Centro de Saúde Mental Infantil e Juvenil de Lisboa, para o Hospital d
 
 p) As do Centro de Saúde Mental de Penafiel, prosseguidas no concelho de Amarante, bem como nas freguesias de Campelo, Covelas, Gestaçô, Gove, Loivos do Monte, Ovil, Santa Cruz do Douro, Teixeira, Teixeiró e Viariz, do concelho de Baião, nas freguesias de Folhada, Tabuado, Várzea de Ovelha e Aliviada, do concelho de Marco de Canaveses, nas freguesias de Borba de Godim, Caramos, Friande, Macieira da Lixa, Moure, Pinheiro, Pombeiro de Ribavizela, Refontoura, Sendim, Várzea e Vila Cova da Lixa, do concelho de Felgueiras, e nas freguesias de Agilde e Fervença, do concelho de Celorico de Basto, para o Hospital Distrital de Amarante;
 
-q) As do Centro de Saúde Mental de Penafiel, prosseguidas nos concelhos de Penafiel, Paredes e Lousada, bem como nas freguesias dos concelhos de Felgueiras, Baião e Marco de Canaveses não mencionadas na alínea anterior para o Hospital Distrital de Penafiel;
+q) As do Centro de Saúde Mental de Penafiel, prosseguidas nos concelhos de Penafiel, Paredes e Lousada, bem como nas freguesias dos concelhos de Felgueiras, Baião e Marco de Canaveses não mencionadas na alínea anterior para o Centro Hospitalar do Vale do Sousa;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 140/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/140-1992-159141), publicado em 1992-08-31.
 
 r) As do Centro de Saúde Mental de Portalegre para o Hospital Distrital de Portalegre;
 
@@ -50,7 +54,9 @@ u) As do Centro de Saúde Mental de Setúbal, para o Hospital Distrital de Setú
 
 v) As do Centro de Saúde Mental de Viana do Castelo, para o Hospital Distrital de Viana do Castelo;
 
-x) As do Centro de Saúde Mental de Vila Nova de Gaia, para o Hospital Distrital de Vila Nova de Gaia;
+x) As do Centro de Saúde Mental de Vila Nova de Gaia, para o Centro Hospitalar de Vila Nova de Gaia;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 140/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/140-1992-159141), publicado em 1992-08-31.
 
 z)As do Centro de Saúde Mental de Vila Real, para o Hospital Distrital de Vila Real;
 
