@@ -12,12 +12,14 @@ Manda o Governo, pelos Ministros da República para as Regiões Autónomas dos A
 
 3.º (Revogado.)
 
-4.º (Revogado.)
+4.º As margens máximas de comercialização da banana são as seguintes, por quilograma de peso líquido:
 
-a) (Revogado.)
+a) Para o grossista - 25$00;
 
-b) (Revogado.)
+b) Para o retalhista - 45$00.
 
 5.º Esta portaria entra em vigor em 1 de Julho de 1990.
 
 Gabinetes dos Ministros da República para as Regiões Autónomas dos Açores e da Madeira e Ministérios da Agricultura, Pescas e Alimentação e do Comércio e Turismo.
+
+> Alterado pelo/a [Portaria n.º 448-A/92 - Diário da República n.º 125/1992, 3º Suplemento, Série I-B de 1992-05-30](https://diariodarepublica.pt/dr/detalhe/portaria/448-a-1992-213437), em vigor a partir de 1992-06-01
