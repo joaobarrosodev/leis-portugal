@@ -18,6 +18,8 @@ ii) Construção de pontos de água, nos termos do anexo IV;
 
 iii) Beneficiação de estruturas de suporte de terras para prevenção da erosão, regularização dos recursos hídricos ou preservação da paisagem;
 
+iii) Beneficiação de outras infra-estruturas existentes, designadamente estruturas de suporte de terras, para prevenção da erosão, regularização dos recursos hídricos ou preservação da paisagem;
+
 c) Elaboração e acompanhamento da execução do projecto;
 
 d) Despesas com a constituição de garantias, quando exigidas no quadro da análise de risco, até ao limite de 2% do montante total das despesas elegíveis.
@@ -26,8 +28,10 @@ d) Despesas com a constituição de garantias, quando exigidas no quadro da aná
 
 3 - Os custos máximos das despesas elegíveis referidas nas alíneas a) e b) do n.º 1 são estabelecidos por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
-4 - Os custos máximos da despesa com a elaboração e acompanhamento da execução do projecto constam do anexo V até ao limite de 12% do custo total do projecto.
+4 - O custo máximo elegível com a elaboração e acompanhamento da execução do projecto é de 12% do custo total do projecto, até ao limite de (euro) 3242.
 
 5 - A ajuda à arborização com espécies de crescimento rápido a explorar em revoluções inferiores a 20 anos abrange apenas as ajudas ao investimento.
 
 6 - O total dos custos elegíveis respeitantes às infra-estruturas previstas na alínea b) do n.º 1 não pode ser superior a 15% das despesas elegíveis no âmbito das alíneas a) e c) do mesmo número.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1402/2002 - Diário da República n.º 250/2002, Série I-B de 2002-10-29](https://diariodarepublica.pt/dr/detalhe/portaria/1402-2002-425700), em vigor a partir de 2002-11-03.
