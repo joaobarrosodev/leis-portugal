@@ -1,6 +1,6 @@
-#### SECÇÃO II — Controlos na origem
+###### Artigo 3.º
 
-Art. 3.º - 1 - Sem prejuízo do disposto nos diplomas enumerados no anexo A e, no caso do anexo B, das normas de polícia sanitária do Estado membro de destino, apenas podem ser comercializados os animais e produtos animais que obedeçam às seguintes condições:
+1 - Sem prejuízo do disposto nos diplomas enumerados no anexo A e, no caso do anexo B, das normas de polícia sanitária do Estado membro de destino, apenas podem ser comercializados os animais e produtos animais que obedeçam às seguintes condições:
 
 a) Provenham de uma exploração, de um centro ou de um organismo que se encontre sujeito a controlos veterinários oficiais regulares, nos termos do n.º 6;
 
@@ -31,11 +31,3 @@ e) Sempre que um transporte tiver vários locais de destino, sejam agrupados em 
 6 - Sem prejuízo das tarefas de controlo atribuídas ao veterinário oficial pela regulamentação comunitária, a autoridade competente efectuará o controlo das explorações, dos mercados ou dos centros de concentração autorizados, dos centros e dos organismos, a fim de certificar que os animais ou produtos destinados ao comércio satisfazem as exigências comunitárias e, em especial, respeitam as condições previstas nas alíneas b) e c) do n.º 1, em matéria de identificação.
 
 7 - Sempre que existir uma suspeita fundamentada de que os requisitos referidos no número anterior não são cumpridos, a autoridade competente procederá às verificações necessárias e, se tal suspeita for confirmada, tomará as medidas adequadas, nomeadamente a colocação em sequestro da exploração, do centro ou do organismo em questão.
-
-Art. 4.º - 1 - Os detentores de animais e produtos referidos no artigo 1.º devem respeitar as exigências sanitárias e zootécnicas referidas no presente diploma em todas as fases da produção e da comercialização.
-
-2 - Os animais e os produtos referidos no anexo A devem ser controlados, do ponto de vista veterinário, de forma pelo menos tão cuidadosa como se fossem destinados ao mercado nacional, salvo derrogação específica prevista na regulamentação comunitária.
-
-3 - Os animais devem ser transportados em meios de transporte adequados que satisfaçam as normas de higiene.
-
-4 - No dia da emissão do certificado ou do documento de acompanhamento dos animais ou produtos, a autoridade competente comunicará à autoridade central competente do Estado membro de destino e à autoridade competente do local de destino, através do sistema informatizado previsto no artigo 20.º, as informações a especificar em conformidade com o processo comunitariamente previsto.
