@@ -86,7 +86,7 @@
 
 [Artigo 30.º — Âmbito da reapreciação](artigo-0030.md)
 
-[Artigo 31.º — Estudantes que realizaram duas chamadas de uma época da prova](artigo-0031.md)
+[Artigo 31.º — Estudantes que realizaram mais de uma chamada de uma época da prova](artigo-0031.md)
 
 [Artigo 32.º — Júri de reapreciação](artigo-0032.md)
 
