@@ -31,3 +31,5 @@ Educação escolar
 SUBSECÇÃO 1.ª
 
 Ensino básico
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 5/77 - Diário da República n.º 26/1977, Série I de 1977-02-01](https://diariodarepublica.pt/dr/detalhe/lei/5-1977-138532), em vigor a partir de 1977-02-06

@@ -2,7 +2,7 @@
 
 1. O sistema educativo abrange a educação pré-escolar, a educação escolar e a educação permanente.
 
-2. A educação pré-escolar tem por finalidade o desenvolvimento espiritual, afectivo e físico da criança, sem a sujeitar à disciplina e deveres próprios de uma aprendizagem escolar.
+2. (Revogado).
 
 3. A educação escolar tem por fins específicos:
 
@@ -19,3 +19,5 @@ A educação escolar é realizada através do sistema escolar, que compreende os
 SECÇÃO 2.ª
 
 Educação pré-escolar
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 5/77 - Diário da República n.º 26/1977, Série I de 1977-02-01](https://diariodarepublica.pt/dr/detalhe/lei/5-1977-138532), em vigor a partir de 1977-02-06
