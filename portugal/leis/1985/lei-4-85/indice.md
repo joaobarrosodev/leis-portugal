@@ -93,3 +93,5 @@
 [Artigo 32.º](artigo-0032.md)
 
 [Artigo 33.º — (Produção de efeitos)](artigo-0033.md)
+
+[Assinatura](assinatura.md)
