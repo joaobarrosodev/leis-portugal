@@ -10,7 +10,7 @@
 
 5 - A convocação é efectuada com antecedência não inferior a oito dias por carta registada e vale como desistência do pedido a não comparência injustificada do perito designado pelo contribuinte.
 
-6 - Em caso de falta injustificada do perito do contribuinte, o órgão da administração tributária marcará nova reunião para o 5.º dia subsequente, advertindo simultaneamente o perito do contribuinte que deverá justificar a falta à primeira reunião e que a não justificação da falta ou a não comparência à segunda reunião valem como desistência da reclamação.
+6 - Em caso de falta do perito do contribuinte, o órgão da administração tributária marcará nova reunião para o 5.º dia subsequente, advertindo simultaneamente o perito do contribuinte que deverá justificar a falta à primeira reunião e que a não justificação da falta ou a não comparência à segunda reunião valem como desistência da reclamação.
 
 7 - A falta do perito independente não obsta à realização das reuniões sem prejuízo de este poder apresentar por escrito as suas observações no prazo de cinco dias a seguir à reunião em que devia ter comparecido.
 
@@ -22,7 +22,7 @@ a) Provar-se que lhe é imputável a aplicação de métodos indirectos;
 
 b) A reclamação ser destituída de qualquer fundamento;
 
-c) Não ser deduzida impugnação judicial.
+c) Tendo sido deduzida impugnação judicial, esta ser considerada improcedente.
 
 10 - O agravamento referido no número anterior será aplicado pelo órgão da administração tributária referido no n.º 1 e exigido adicionalmente ao tributo a título de custas.
 
@@ -35,3 +35,5 @@ c) Não ser deduzida impugnação judicial.
 14 - As correcções meramente aritméticas da matéria tributável resultantes de imposição legal ou que possam ser objecto, de acordo com as leis tributárias, de recurso hierárquico com efeito suspensivo da liquidação e as questões de direito, salvo quando referidas aos pressupostos da determinação indirecta da matéria colectável, não estão abrangidas pelo disposto neste artigo.
 
 15 - É autuado um único procedimento de revisão em caso de reclamação de matéria tributável apurada na mesma acção de inspecção, ainda que respeitante a mais de um exercício ou tributo.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31

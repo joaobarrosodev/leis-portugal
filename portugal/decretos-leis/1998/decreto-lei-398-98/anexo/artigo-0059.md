@@ -30,8 +30,8 @@ l) A comunicação antecipada do início da inspecção da escrita, com a indica
 
 4 - A colaboração dos contribuintes com a administração tributária compreende o cumprimento das obrigações acessórias previstas na lei e a prestação dos esclarecimentos que esta lhes solicitar sobre a sua situação tributária, bem como sobre as relações económicas que mantenham com terceiros.
 
-5 - A publicação dos elementos referidos nas alíneas e), f) e i) do n.º 2 far-se-á no jornal oficial ou nos termos a definir por despacho do Ministro das Finanças.
+5 - A publicação dos elementos referidos nas alíneas e), f) e i) do n.º 3 far-se-á no jornal oficial ou nos termos a definir por despacho do Ministro das Finanças.
 
 6 - A administração tributária publica integralmente, até 31 de Março de cada ano, os códigos tributários devidamente actualizados.
 
-> Nota: [Artigo 3.º, Lei n.º 39/2018 - Diário da República n.º 152/2018, Série I de 2018-08-08](https://diariodarepublica.pt/dr/detalhe/lei/39-2018-115940704) Nos anos de 2018 e 2019, o prazo de antecedência mínima previsto na alínea o) do n.º 3 do artigo 59.º da LGT é de 90 dias.
+> Rectificado pelo/a [Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-b-1999-188698), em vigor a partir de 1999-01-01

@@ -12,10 +12,12 @@
 
 6 - Para efeitos do presente artigo, considera-se haver sempre retardamento da liquidação quando as declarações de imposto forem apresentadas fora dos prazos legais.
 
-7 - Os juros compensatórios só são devidos pelo prazo máximo de 180 dias no caso de erro do sujeito passivo evidenciado na declaração ou, em caso de falta apurada em acção de fiscalização, a partir dos 90 dias posteriores à sua conclusão.
+7 - Os juros compensatórios só são devidos pelo prazo máximo de 180 dias no caso de erro do sujeito passivo evidenciado na declaração ou, em caso de falta apurada em acção de fiscalização, até aos 90 dias posteriores à sua conclusão.
 
 8 - Os juros compensatórios integram-se na própria dívida do imposto, com a qual são conjuntamente liquidados.
 
 9 - A liquidação deve sempre evidenciar claramente o montante principal da prestação e os juros compensatórios, explicando com clareza o respectivo cálculo e distinguindo-os de outras prestações devidas.
 
 10 - A taxa dos juros compensatórios é equivalente à taxa dos juros legais fixados nos termos do n.º 1 do artigo 559.º do Código Civil.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 7-B/99 - Diário da República n.º 49/1999, Suplemento n.º 2, Série I-A de 1999-02-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-b-1999-188698), em vigor a partir de 1999-01-01

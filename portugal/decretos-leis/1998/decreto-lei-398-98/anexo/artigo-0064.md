@@ -1,6 +1,6 @@
 ###### Artigo 64.º — Confidencialidade
 
-1 - Os funcionários da administração tributária estão obrigados a guardar sigilo sobre os dados recolhidos sobre a situação tributária dos contribuintes e os elementos de natureza pessoal que obtenha no procedimento, nomeadamente os decorrentes do sigilo profissional ou qualquer outro dever legal de segredo legalmente regulado.
+1 - Os dirigentes, funcionários e agentes da administração tributária estão obrigados a guardar sigilo sobre os dados recolhidos sobre a situação tributária dos contribuintes e os elementos de natureza pessoal que obtenham no procedimento, nomeadamente os decorrentes do sigilo profissional ou qualquer outro dever de segredo legalmente regulado.
 
 2 - O dever de sigilo cessa em caso de:
 
@@ -17,3 +17,5 @@ d) Colaboração com a justiça nos termos do Código de Processo Civil e Códig
 4 - O dever de confidencialidade não prejudica o acesso do sujeito passivo aos dados sobre a situação tributária de outros sujeitos passivos que sejam comprovadamente necessários à fundamentação da reclamação, recurso ou impugnação judicial, desde que expurgados de quaisquer elementos susceptíveis de identificar a pessoa ou pessoas a que dizem respeito.
 
 5 - Não contende com o dever de confidencialidade a publicação de rendimentos declarados ou apurados por categorias de rendimentos, contribuintes, sectores de actividades ou outras, de acordo com listas que a administração tributária deverá organizar anualmente a fim de assegurar a transparência e publicidade.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31

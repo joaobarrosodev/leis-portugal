@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Aprovação da lei geral tributária](artigo-0001.md)
 
-[Artigo 2.º — Revisão de normas do Código de Processo Tributário](artigo-0002.md)
+[Artigo 2.º — Revogação de normas do Código de Processo Tributário](artigo-0002.md)
 
 [Artigo 3.º — Revisão da matéria tributável](artigo-0003.md)
 
@@ -13,6 +13,8 @@
 [Artigo 5.º — Prazos de prescrição e caducidade](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — Lei geral tributária
 
@@ -104,7 +106,7 @@
 
 [Artigo 37.º — Contratos fiscais](anexo/artigo-0037.md)
 
-[Artigo 38.º — Ineficácia dos negócios jurídicos](anexo/artigo-0038.md)
+[Artigo 38.º — Ineficácia de actos e negócios jurídicos](anexo/artigo-0038.md)
 
 [Artigo 39.º — Simulação dos negócios jurídicos](anexo/artigo-0039.md)
 
