@@ -1,5 +1,13 @@
 ###### Artigo 27.º — Colaboração de outras entidades
 
-O GSCOC, no exercício das suas atribuições, receberá todas as informações e toda a colaboração necessária das autoridades civis e militares.
+1 - O GSCOC, no exercício das suas atribuições, receberá todas as informações e toda a colaboração necessária das autoridades civis e militares.
 
 Disposições finais
+
+2 - Os serviços de identificação criminal facultam ao GSCOC a informação sobre a situação criminal dos indivíduos objectores de consciência, nos termos e para os efeitos previstos no artigo 14.º, n.º 1, alínea a), da Lei n.º 7/92, de 12 de Maio.
+
+3 - O GSCOC assegura o cumprimento do disposto no artigo 13.º, n.º 1, da Lei n.º 7/92, de 12 de Maio, mediante consulta aos registos das entidades com competência para a concessão de licenças de uso e porte de arma, das entidades cuja actividade envolva a detenção e uso de armas pelos seus funcionários ou que se dediquem ao fabrico, reparação ou comércio de armas e munições de qualquer natureza ou que se dediquem à investigação científica relacionada com essas actividades.
+
+4 - As entidades referidas no número anterior enviam anualmente ao GSCOC a listagem dos titulares de licenças de uso e porte de arma e dos funcionários que detenham e usem armas no exercício das suas funções ou que se dediquem ao fabrico, reparação ou comércio de armas e munições de qualquer natureza ou se dediquem à investigação científica relacionada com essas actividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-1999-534600), em vigor a partir de 1999-04-26
