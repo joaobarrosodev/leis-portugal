@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-01-23 | Decreto-Lei n.º 25/97 |
+| 1997-03-31 | leis-portugal (ato por identificar) |
