@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-04-24 | Decreto-Lei n.º 162/71 |
+| 1975-09-04 | Decreto-Lei n.º 598/74 e mais 1 ato |
