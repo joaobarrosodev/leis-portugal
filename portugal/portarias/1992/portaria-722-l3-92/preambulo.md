@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Estômbar, município de Lagoa, com uma área de 1130 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Estômbar, município de Lagoa, com a área de 495,74 ha.
+
+> Alterado pelo/a [Portaria n.º 939/97](https://diariodarepublica.pt/dr/detalhe/portaria/939-1997-650323), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 939/97](https://diariodarepublica.pt/dr/detalhe/portaria/939-1997-650323), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à DIANA - Associação de Caçadores do Estômbar (registo na Direcção-Geral das Florestas n.º 5.1072.88), com sede na Rua de Maria Doroteia, 5, Lagoa, a zona de caça associativa da Quinta do Quintão, Vale da Vela e outras (processo n.º 1066 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 7 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00740074.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48854885.pdf)
