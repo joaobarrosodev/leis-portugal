@@ -1,0 +1,25 @@
+Aprova o estatuto e orgânica da Inspecção Regional do Trabalho
+
+O [Decreto-Lei n.º 283/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1980-470819), de 14 de Agosto, efectivou a regionalização dos serviços da Inspecção do Trabalho, ao transferir para a Região as competências e atribuições que estavam cometidas ao Ministério do Trabalho.
+
+Por sua vez, o [Decreto Regional n.º 8/80/M](https://diariodarepublica.pt/dr/detalhe/decreto-regional/8-1980-471156), de 20 de Agosto, procedeu à criação da Inspecção Regional do Trabalho, tendo de imediato sido definido o âmbito, composição e competência deste departamento, ajustadas à realidade sócio-laboral existente na Região.
+
+Assim, a Inspecção Regional do Trabalho (IRT) é o serviço que na Região Autónoma da Madeira exerce as competências que, no território continental, estão cometidas à Inspecção-Geral do Trabalho (IGT).
+
+De acordo com as exigências impostas pelas Convenções n.os 81 e 129 da Organização Internacional do Trabalho, a orgânica consagrada no presente diploma garante a independência técnica e autonomia da IRT na decisão relativa ao controlo das condições de trabalho, posicionando-a, igualmente por imperativo do direito internacional a que o ordenamento jurídico português se acha vinculado, na directa dependência do membro do Governo Regional que tutela a área laboral.
+
+Nesse sentido, a actividade inspectiva é prosseguida por funcionários integrados numa carreira de regime especial, idêntica à da administração central, encontrando-se contemplados neste diploma os poderes, direitos e deveres respectivos.
+
+Por outro lado, as carreiras de regime geral da Administração Pública foram objecto de reestruturação operada pelo [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro. O pessoal técnico de inspecção da IRT insere-se em carreiras cujo desenvolvimento indiciário é o mesmo das do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (IDICT), criado pelo [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, conforme refere, designadamente, o anexo ao [Decreto Legislativo Regional n.º 23/99/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-1999-428651), de 26 de Agosto. Acontece que as carreiras do pessoal técnico de inspecção constantes do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), acabado de referir, vieram recentemente a ser reestruturadas pelo [Decreto Regulamentar n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2000-515273), de 21 de Março, de acordo com os princípios definidos no identificado [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076). Nesta conformidade, no âmbito da Administração Pública Regional Autónoma, torna-se necessário proceder por forma a equiparar as carreiras do pessoal técnico de inspecção da IRT às carreiras de regime especial integradas no grupo de pessoal técnico de inspecção da IGT.
+
+Na sequência da publicação do [Decreto Legislativo Regional n.º 23/99/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-1999-428651), de 26 de Agosto, é também necessário proceder à reorganização da área administrativa da IRT, dando execução ao estabelecido no [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, alterado pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
+
+Assim:
+
+Considerando que o acervo de funções cometidas aos inspectores do trabalho foi substancialmente alargado e diversificado em face do actual quadro normativo, pressupondo a criação dos instrumentos legais indispensáveis ao exercício da acção inspectiva;
+
+Considerando a necessidade de proceder aos ajustamentos decorrentes da entrada em vigor do novo regime jurídico das contra-ordenações laborais, aprovado pela [Lei n.º 116/99](https://diariodarepublica.pt/dr/detalhe/lei/116-1999-426747), de 4 de Agosto;
+
+Considerando a publicação do [Decreto-Lei n.º 102/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2000-291655), de 2 de Junho, diploma que aprovou o novo Estatuto da IGT:
+
+Ao abrigo dos artigos 227.º, n.º 1, alínea d), e 231.º, n.º 5, da Constituição da República Portuguesa, do artigo 69.º, alíneas c) e d), do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela [Lei n.º 13/91](https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666), de 5 de Junho, e revisto pela [Lei n.º 130/99](https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224), de 21 de Agosto, e pela [Lei n.º 12/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585), de 21 de Junho, e do [Decreto Legislativo Regional n.º 23/99/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-1999-428651), de 26 de Agosto, o Governo Regional da Madeira decreta o seguinte:
