@@ -542,6 +542,8 @@
 
 [Artigo 209.º — Depósito do certificado médico de morte fetal](anexo/artigo-0209.md)
 
+[Artigo 209.º-A — Dispensa de certificado médico de morte fetal](anexo/artigo-0209-a.md)
+
 ##### Subsecção VI — Comunicações obrigatórias
 
 [Artigo 210.º — Comunicações a efectuar pelo conservador](anexo/artigo-0210.md)
