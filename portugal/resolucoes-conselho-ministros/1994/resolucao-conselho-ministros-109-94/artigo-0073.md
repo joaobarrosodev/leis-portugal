@@ -8,4 +8,6 @@ a) Nas áreas a arborizar ou a rearborizar, os povoamentos incluirão preferenci
 
 b) Nas áreas a arborizar ou a rearborizar com dimensão igual ou superior a 50 ha, os povoamentos deverão ser sempre compartimentados.
 
-3 - O recreio passivo.
+3 - Actividades recreativas e turísticas.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 175/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/175-1997-668289), publicado em 1997-10-17.

@@ -1,8 +1,8 @@
 ###### Artigo 48.º — Estatuto de utilização
 
-1 - A implementação da Zona Industrial de Mirandela e da Zona Industrial da Formigosa, referidas nas alíneas a) e c) do artigo 45.º, decorrem de operações de loteamento industrial ou de plano de pormenor.
+1 - A implementação da Zona Industrial de Mirandela e respectiva zona de expansão e da Zona Industrial da Formigosa, referidas nas alíneas a) e c) do artigo 45.º, decorre de operações de loteamento ou de planos de pormenor ou de urbanização.
 
-2 - As operações de loteamento ou o plano de pormenor referidos no n.º 1 do presente artigo têm obrigatoriamente de incluir, sem prejuízo da legislação em vigor:
+2 - As operações de loteamento ou os planos referidos no n.º 1 do presente artigo têm obrigatoriamente de incluir, sem prejuízo da legislação em vigor:
 
 a) A definição de lotes industriais;
 
@@ -43,3 +43,7 @@ e) Caracterização dos efluentes líquidos, resíduos sólidos, poluentes atmos
 f) Soluções para o tratamento dos efluentes líquidos, resíduos sólidos, poluentes atmosféricos e fumos, de forma a adequá-los aos parâmetros permitidos pela legislação em vigor nessa matéria e à protecção do meio ambiente;
 
 g) Destino final dos efluentes líquidos e dos resíduos sólidos.
+
+4 - Com carácter de excepção e enquanto não existirem planos de urbanização e ou de pormenor para as Zonas Industriais referidas no artigo 45.º, poderá autorizar-se a construção de estabelecimentos industriais ou outras instalações complementares compatíveis, em parcelas isoladas no interior das referidas Zonas Industriais, desde que justificado o seu interesse municipal e satisfeito o estabelecido nos n.os 2 e 3 do artigo 49.º
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 175/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/175-1997-668289), publicado em 1997-10-17.

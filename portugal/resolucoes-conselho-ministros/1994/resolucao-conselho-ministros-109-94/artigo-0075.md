@@ -6,4 +6,6 @@
 
 3 - Os projectos de construção serão também acompanhados de estudo de impacte ambiental sempre que a dimensão, a natureza ou a área de incidência do projecto o aconselhe.
 
-4 - A edificabilidade estabelecida no artigo 74.º fica ainda sujeita à satisfação cumulativa dos condicionamentos referidos no artigo 65.º, excepto quando daí resultar em prejuízo do estabelecido nos n.os 1 e 2 do presente artigo.
+4 - A edificabilidade estabelecida no artigo 74.º fica ainda sujeita à satisfação cumulativa dos condicionamentos referidos nos artigos 65.º e 67.º e à satisfação de parâmetros de qualidade ao nível da arquitectura, do ambiente e do saneamento básico.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 175/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/175-1997-668289), publicado em 1997-10-17.

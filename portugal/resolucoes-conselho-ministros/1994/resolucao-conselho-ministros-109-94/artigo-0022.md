@@ -228,13 +228,13 @@ ch) Ponte de Vale Verde da Gestosa sobre o rio Tua - Vale Verde da Gestosa.
 
 ci) Capela da Casa Mesquita - Mascarenhas;
 
-cj) Freixedinho - Mirandela;
+cj) Freixedinha - Mirandela;
 
 cl) Aldeia do Romeu.
 
 5 - O regime de protecção no interior dos perímetros de protecção referidos nos n.os 3 e 4 do presente artigo obedecerá ao estabelecido, nos termos da lei, para os imóveis de interesse público.
 
-6 - São ainda identificados, e delimitados os respectivos perímetros de protecção na planta actualizada de condicionantes os seguintes valores histórico-arqueológicos:
+6 - São ainda identificados e delimitados os respectivos perímetros de protecção na planta actualizada de condicionantes dos seguintes valores histórico-arqueológicos:
 
 a) Santuário de Nossa Senhora do Monte - Aguieiras;
 
@@ -299,3 +299,5 @@ ag) Castro romanizado de Vale de Telhas - muralha - Vale de Telhas;
 ah) Povoado medieval da Quinta da Ponte;
 
 ai) Castro romanizado do Cabeço - Vale de Telhas.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 175/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/175-1997-668289), publicado em 1997-10-17.

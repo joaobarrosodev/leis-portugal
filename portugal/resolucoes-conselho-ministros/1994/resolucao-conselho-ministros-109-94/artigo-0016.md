@@ -44,6 +44,6 @@ d) Em todas as obras deverá ser impermeabilizada a menor área possível do pon
 
 5) Parques de campismo;
 
-6) Conjuntos turísticos, meios complementares de alojamento turístico, estabelecimentos hoteleiros e similares localizados na faixa de protecção às albufeiras, desde que não integrados em qualquer outro ecossistema da REN;
+6) Obras com finalidade agrícola ou florestal, nomeadamente tanques para rega, pequenas barragens e pontos de água contra incêndios.
 
-7) Obras com finalidade agrícola ou florestal, nomeadamente tanques para rega, pequenas barragens e pontos de água contra incêndios.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 175/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/175-1997-668289), publicado em 1997-10-17.
