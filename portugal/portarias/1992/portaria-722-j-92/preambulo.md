@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Cerdedo, município de Boticas, com uma área de 1973 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Cerdedo, município de Boticas, com a área de 1952,93 ha.
+
+> Alterado pelo/a [Portaria n.º 255/98](https://diariodarepublica.pt/dr/detalhe/portaria/255-1998-176324), publicado em 1998-04-24.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 255/98](https://diariodarepublica.pt/dr/detalhe/portaria/255-1998-176324), publicado em 1998-04-24.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Cerdedo (registo na Direcção-Geral das Florestas n.º 1.1043.91), com sede na Rua da Cruz da Pedra, 19, Braga, a zona de caça associativa de Cerdedo (processo n.º 1045 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 1 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00210022.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/04/096b00/18651865.pdf)
