@@ -1,6 +1,6 @@
 ###### Artigo 22.º — (Entrada em vigor)
 
-O presente decreto-lei entra em vigor no dia imediato ao da sua publicação.
+(Revogado.)
 
 Visto e aprovado em Conselho de Ministros de 26 de Dezembro de 1985. - Aníbal António Cavaco Silva - Mário Ferreira Bastos Raposo - João Maria Leitão de Oliveira Martins.
 

@@ -1,6 +1,6 @@
 ###### Artigo 10.º — (Comissões de avaliação)
 
-1 - Para as avaliações previstas nos artigos anteriores são competentes as comissões de avaliação constituídas nos termos do artigo 5.º do Decreto-Lei n.º 37021, de 21 de Agosto de 1948, com a redacção dada pelo Decreto-Lei n.º 37784, de 14 de Março de 1950.
+1 - Para as avaliações previstas nos artigos anteriores são competentes as comissões de avaliação constituídas nos termos do artigo 5.º do Decreto n.º 37021, de 21 de Agosto de 1948, com a redacção que lhe foi dada pelo Decreto Regulamentar n.º 1/86, de 2 de Janeiro.
 
 2 - As comissões de avaliação referidas no número anteiror serão ainda integradas por um representante do senhorio e um do arrendatário, indicados pelos mesmos ou pelas suas associações representativas.
 

@@ -6,7 +6,7 @@
 
 [Artigo 2.º — (Menções obrigatórias do contrato)](artigo-0002.md)
 
-[Artigo 3.º — (Iniciativa da actualização ou correcção)](artigo-0003.md)
+[Artigo 3.º — Iniciativa da actualização ou correcção](artigo-0003.md)
 
 [Artigo 4.º — (Valor dos fogos em renda condicionada)](artigo-0004.md)
 

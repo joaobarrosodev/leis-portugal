@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-01-23 | Decreto-Lei n.º 13/86 |
+| 1990-10-15 | Decreto-Lei n.º 9/88 e mais 2 atos |
