@@ -37,3 +37,5 @@
 [Artigo 17.º — Pessoal](artigo-0017.md)
 
 [Artigo 18.º — Representação das regiões administrativas](artigo-0018.md)
+
+[Assinatura](assinatura.md)

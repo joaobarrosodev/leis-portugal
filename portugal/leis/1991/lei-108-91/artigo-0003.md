@@ -36,9 +36,17 @@ q) Um representante das universidades, a designar pelo Conselho de Reitores;
 
 r) Um representante das associações de jovens empresários;
 
-s) Três personalidades de reconhecido mérito nos domínios económico e social, designadas pelo plenário.
+s) Dois representantes de organizações representativas da agricultura familiar e do mundo rural;
 
-2 - A designação deve ter em conta a relevância dos interesses representados.
+t) Um representante das associações representativas da área da igualdade de oportunidades para mulheres e homens;
+
+u) Dois representantes das organizações representativas do sector financeiro e segurador;
+
+v) Um representante das organizações representativas do sector do turismo;
+
+x) Cinco personalidades de reconhecido mérito nos domínios económico e social, designadas pelo plenário.
+
+2 - A designação deve ter em conta a relevância dos interesses representados, não podendo a mesma organização exercer a representação em mais de uma categoria.
 
 3 - O mandato dos membros do Conselho Económico e Social corresponde ao período de legislatura da Assembleia da República e cessa com a tomada de posse dos novos membros.
 
@@ -47,3 +55,5 @@ s) Três personalidades de reconhecido mérito nos domínios económico e social
 5 - Para cada um dos sectores representados haverá um número de suplentes igual ao dos respectivos representantes no Conselho.
 
 6 - Os representantes dos trabalhadores e dos empregadores referidos nas alíneas d) e e) do n.º 1 incluem obrigatoriamente os respectivos representantes na Comissão de Concertação Social.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 80/98 - Diário da República n.º 272/1998, Série I-A de 1998-11-24](https://diariodarepublica.pt/dr/detalhe/lei/80-1998-216511), em vigor a partir de 1998-11-25
