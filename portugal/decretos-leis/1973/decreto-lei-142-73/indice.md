@@ -116,13 +116,15 @@
 
 [Artigo 50.º — (Junta médica)](artigo-0050.md)
 
-[Artigo 51.º — (Competência para as resoluções)](artigo-0051.md)
+[Artigo 51.º — (Competência para resoluções)](artigo-0051.md)
 
 [Artigo 52.º — (Revisão das resoluções)](artigo-0052.md)
 
 [Artigo 53.º — (Revogação e rectificação das resoluções)](artigo-0053.md)
 
 [Artigo 54.º — (Recursos)](artigo-0054.md)
+
+[Artigo 54.º-A — Recurso hierárquico necessário](artigo-0054-a.md)
 
 [Artigo 55.º — (Interposição do recurso gracioso)](artigo-0055.md)
 
@@ -132,7 +134,7 @@
 
 [Artigo 58.º — (Custas do recurso)](artigo-0058.md)
 
-[Artigo 59.º — (Notificações. Indeferimento tácito)](artigo-0059.md)
+[Artigo 59.º — (Notificações)](artigo-0059.md)
 
 [Artigo 60.º — (Consulta do processo)](artigo-0060.md)
 
