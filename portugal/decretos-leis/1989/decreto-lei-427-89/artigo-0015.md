@@ -6,6 +6,8 @@
 
 a) Quando se trate de serviços em regime de instalação, salvo se o interessado já possuir nomeação definitiva;
 
-b) Quando se trate de pessoal médico em regime de internato geral ou complementar, docente e de investigação, nos termos dos respectivos estatutos;
+b) Quando se trate de pessoal médico em regime de internato geral ou complementar, de enfermagem, docente e de investigação, nos termos e condições dos respectivos estatutos, salvo se o interessado já possuir nomeação definitiva;
 
 c) Para frequência de estágio de ingresso na carreira, salvo se o interessado já possuir nomeação definitiva.
+
+> Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22

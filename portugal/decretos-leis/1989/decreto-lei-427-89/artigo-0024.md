@@ -2,10 +2,12 @@
 
 1 - A comissão de serviço extraordinária consiste na nomeação do funcionário para a prestação, por tempo determinado, do serviço legalmente considerado estágio de ingresso na carreira.
 
-2 - A comissão de serviço extraordinária é igualmente aplicável ao serviço prestado pelos funcionários nos serviços em regime de instalação.
+2 - A comissão de serviço extraordinária é igualmente aplicável ao pessoal que se encontre nas situações previstas nas alíneas a) e b) do n.º 2 do artigo 15.º, quando, sendo funcionário, já possua nomeação definitiva.
 
-3 - A comissão de serviço extraordinária tem a duração do estágio ou do regime de instalação, consoante os casos, e, no caso dos estagiários aprovados no estágio para os quais existam vagas, considera-se automaticamente prorrogada até à data da aceitação da nomeação.
+3 - A comissão de serviço extraordinária tem a duração do estágio, do regime de instalação ou das situações previstas na alínea b) do n.º 2 do artigo 15.º, consoante os casos, sendo prorrogada automaticamente até à data da aceitação da nomeação no caso dos estagiários aprovados no estágio para os quais existam vagas.
 
-4 - A comissão de serviço extraordinária para a realização do estágio não carece de autorização do dirigente do serviço de origem do nomeado.
+4 - A comissão de serviço extraordinária para a realização do estágio e para as situações previstas na alínea b) do n.º 2 do artigo 15.º não carece de autorização do serviço de origem do nomeado.
 
-5 - Durante a comissão de serviço extraordinária para a realização do estágio o nomeado tem direito à remuneração devida aos estagiários, com a faculdade de optar pela remuneração correspondente ao cargo de origem.
+5 - Durante a comissão de serviço extraordinária os nomeados têm direito, mediante a opção prevista no artigo 7.º do Decreto-Lei n.º 353-A/89, de 16 de Outubro, à remuneração correspondente ao cargo de origem.
+
+> Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22

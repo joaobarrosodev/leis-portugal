@@ -1,7 +1,13 @@
 ###### Artigo 21.º — Limites à celebração
 
-1 - A celebração de contratos de trabalho a termo certo não carece de autorização do Ministério das Finanças nos casos das alíneas a) e b) do n.º 2 do artigo 18.º
+1 - A celebração de contratos de trabalho a termo certo nas situações previstas nas alíneas c), d) e e) do n.º 2 do artigo 18.º depende da autorização do Ministro das Finanças e do membro do Governo que tiver a seu cargo a Administração Pública.
 
-2 - A celebração de contratos de trabalho a termo certo nos casos previstos no número anterior é objecto de comunicação ao Ministério das Finanças.
+2 - Nos casos das alíneas a) e b) do n.º 2 do artigo 18.º, a celebração dos respectivos contratos deve ser comunicada ao Ministro das Finanças e ao membro do Governo que tiver a seu cargo a Administração Pública.
 
-3 - Nos casos do n.º 1 e das alíneas c) e d) do n.º 2 do artigo 18.º, a contratação depende da anuência do Ministério das Finanças.
+3 - Os serviços deverão obrigatoriamente manter afixadas, nos locais de trabalho, listas actualizadas dos contratados, donde constem o nome, a função, a data de início e termo do contrato, os motivos da sua celebração e a respectiva remuneração.
+
+4 - As listas, objecto de afixação, reportadas a 30 de Junho e 31 de Dezembro de cada ano, deverão ser enviadas nos 15 dias úteis posteriores ao Ministro das Finanças e ao membro do Governo que tiver a seu cargo a Administração Pública e, desde que requeridas, às associações sindicais.
+
+5 - Os contratos de trabalho a termo certo consideram-se sempre celebrados por urgente conveniência de serviço.
+
+> Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22
