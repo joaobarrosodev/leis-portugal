@@ -1,4 +1,4 @@
-###### Artigo 2.º — (Factos sujeitos a registos)
+###### Artigo 2.º — (Factos sujeitos a registo)
 
 1 - Estão sujeitos a registo:
 
@@ -8,11 +8,11 @@ b) Os factos jurídicos que determinem a constituição ou a modificação da pr
 
 c) Os factos jurídicos confirmativos de convenções anuláveis ou resolúveis que tenham por objecto os direitos mencionados na alínea a);
 
-d) A autorização do loteamento para construção;
+d) A emissão do alvará de loteamento, seus aditamentos e alterações;
 
 e) A mera posse;
 
-f) A promessa de alienação ou oneração, os pactos de preferência e a disposição testamentária de preferência, se lhes tiver sido atribuída eficácia real;
+f) A promessa de alienação ou oneração, os pactos de preferência e a disposição testamentária de preferência, se lhes tiver sido atribuída eficácia real, bem como a cessão da posição contratual emergente desses factos;
 
 g) A cessão de bens aos credores;
 
@@ -47,3 +47,5 @@ v) A concessão em bens do domínio público e as suas transmissões, quando sob
 x) Os factos jurídicos que importem a extinção de direitos, ónus ou encargos registados.
 
 2 - O disposto na alínea a) do número anterior não abrange a comunicabilidade de bens resultante do regime matrimonial.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17

@@ -12,7 +12,7 @@ d) Na de promessa de alienação ou de oneração de bens: o prazo da promessa, 
 
 e) Na de pacto ou disposição testamentária de preferência: o contrato ou o testamento a que respeita, a duração da preferência e as demais condições especificadas no título respeitantes às prestações das partes;
 
-f) Na de autorização de loteamento: as condições fixadas;
+f) Na de emissão de alvará de loteamento: o número, a data e as respectivas especificações; nos aditamentos ao alvará: o número, a data, a fase a que correspondem e respectivas especificações; nas alterações ao alvará: o número, a data e as novas especificações;
 
 g) Na de acção: o pedido; e na de decisão judicial: a parte dispositiva;
 
@@ -49,5 +49,7 @@ x) Na de concessão: o conteúdo do direito, na parte especialmente regulada no 
 z) Na que tenha por base um contrato para pessoa a nomear: o prazo para a nomeação e, quando exista, a referência à estipulação que obste à produção dos efeitos do contrato.
 
 2 - As inscrições referidas na alínea s) do número anterior são feitas a favor, respectivamente, do Instituto de Seguros de Portugal e do juiz do tribunal do trabalho competente, e as referidas na alínea u) do mesmo número, a favor da entidade expropriante.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

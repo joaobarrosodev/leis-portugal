@@ -36,7 +36,7 @@
 
 [Artigo 1.º — (Fins do registo)](codigo-do-registo-predial/artigo-0001.md)
 
-[Artigo 2.º — (Factos sujeitos a registos)](codigo-do-registo-predial/artigo-0002.md)
+[Artigo 2.º — (Factos sujeitos a registo)](codigo-do-registo-predial/artigo-0002.md)
 
 [Artigo 3.º — (Acções e decisões sujeitas a registo)](codigo-do-registo-predial/artigo-0003.md)
 
@@ -216,7 +216,7 @@
 
 [Artigo 73.º — (Suprimento das deficiências)](codigo-do-registo-predial/artigo-0073.md)
 
-[Artigo 74.º — (Desistência)](codigo-do-registo-predial/artigo-0074.md)
+[Artigo 74.º — (Desistências)](codigo-do-registo-predial/artigo-0074.md)
 
 ## Título IV — Dos actos de registo
 
