@@ -54,9 +54,9 @@ BASE XXX
 
 Participação obrigatória das doenças profissionais
 
-1. As entidades patronais são obrigadas a participar aos tribunais do trabalho e à Inspecção do Trabalho todos os casos de doenças profissionais de que tenham conhecimento e de que sejam vítimas trabalhadores ao seu serviço. Igual obrigação recai sobre a instituição de seguro que cubra o risco.
+(Revogado.)
 
-2. A entidade patronal ou a instituição de seguro que infringir o disposto no número antecedente não poderá aproveitar da caducidade prevista no n.º 1 da base XXXVIII, sem prejuízo da sanção penal aplicável aos responsáveis.
+> Revogado pelo/a [Decreto-Lei n.º 2/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1982-553389), publicado em 1982-01-05.
 
 BASE XXXI
 
