@@ -85,5 +85,3 @@
 [Artigo 38.º](artigo-0038.md)
 
 [Artigo 39.º](artigo-0039.md)
-
-[Artigo 40.º](artigo-0040.md)
