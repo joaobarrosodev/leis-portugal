@@ -8,7 +8,11 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DE PROCESSO DO TRABALHO Disposições fundamentais
+
+[Artigo 1.º — Âmbito e integração do diploma](anexo/artigo-0001.md)
 
 ## Livro I — Do processo civil
 
@@ -156,11 +160,15 @@
 
 ### Capítulo I — Processo comum
 
+#### Secção I — Tentativa de conciliação
+
 [Artigo 51.º — Tentativa de conciliação](anexo/artigo-0051.md)
 
 [Artigo 52.º — Desnecessidade de homologação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Elementos do auto de tentativa de conciliação](anexo/artigo-0053.md)
+
+#### Secção II — Articulados
 
 [Artigo 54.º — Despacho liminar](anexo/artigo-0054.md)
 
@@ -176,9 +184,13 @@
 
 [Artigo 60.º — Resposta à contestação e articulados supervenientes](anexo/artigo-0060.md)
 
+#### Secção III — Saneamento do processo e audiência preliminar
+
 [Artigo 61.º — Suprimento de excepções dilatórias e convite ao aperfeiçoamento dos articulados](anexo/artigo-0061.md)
 
 [Artigo 62.º — Audiência preliminar](anexo/artigo-0062.md)
+
+#### Secção IV — Instrução
 
 [Artigo 63.º — Indicação das provas](anexo/artigo-0063.md)
 
@@ -190,6 +202,8 @@
 
 [Artigo 67.º — Inquirição por carta](anexo/artigo-0067.md)
 
+#### Secção V — Discussão e julgamento da causa
+
 [Artigo 68.º — Instrução, discussão e julgamento da causa](anexo/artigo-0068.md)
 
 [Artigo 69.º — Instrução, discussão e julgamento da causa por tribunal colectivo](anexo/artigo-0069.md)
@@ -199,6 +213,8 @@
 [Artigo 71.º — Consequências da não comparência das partes em julgamento](anexo/artigo-0071.md)
 
 [Artigo 72.º — Discussão e julgamento da matéria de facto](anexo/artigo-0072.md)
+
+#### Secção VI — Sentença
 
 [Artigo 73.º — Sentença](anexo/artigo-0073.md)
 
@@ -211,6 +227,8 @@
 [Artigo 77.º — Arguição de nulidades da sentença](anexo/artigo-0077.md)
 
 [Artigo 78.º — Caso julgado em situações especiais](anexo/artigo-0078.md)
+
+#### Secção VII — Recursos
 
 [Artigo 79.º — Decisões que admitem recurso](anexo/artigo-0079.md)
 
@@ -253,6 +271,10 @@
 [Artigo 95.º — Suspensão e extinção da execução](anexo/artigo-0095.md)
 
 [Artigo 96.º — Dispensa de publicação de anúncios](anexo/artigo-0096.md)
+
+### Capítulo II — Execução baseada em outros títulos
+
+[Artigo 97.º — Execução baseada em título diverso de sentença condenatória em quantia certa](anexo/artigo-0097.md)
 
 ### Capítulo III — Disposição final
 
@@ -488,6 +510,12 @@
 
 [Artigo 186.º — Valor do acórdão do Supremo Tribunal de Justiça](anexo/artigo-0186.md)
 
+## Livro II — Do processo penal
+
+## Título I — Da acção
+
+### Capítulo I — Acção penal
+
 [Artigo 187.º — Natureza e exercício da acção penal](anexo/artigo-0187.md)
 
 [Artigo 188.º — Intervenção do Ministério Público](anexo/artigo-0188.md)
@@ -498,13 +526,21 @@
 
 [Artigo 191.º — Pessoa colectiva e sociedade](anexo/artigo-0191.md)
 
+### Capítulo II — Acção cível em processo penal
+
 [Artigo 192.º — Acção](anexo/artigo-0192.md)
 
 [Artigo 193.º — Interrupção e suspensão da prescrição de obrigações pecuniárias](anexo/artigo-0193.md)
 
 [Artigo 194.º — Prazo de cumprimento de obrigações pecuniárias](anexo/artigo-0194.md)
 
+## Título II — Do processo
+
+### Capítulo I — Distribuição
+
 [Artigo 195.º — Espécies](anexo/artigo-0195.md)
+
+### Capítulo II — Instrução e julgamento
 
 [Artigo 196.º — Pagamento voluntário](anexo/artigo-0196.md)
 
@@ -515,17 +551,3 @@
 [Artigo 199.º — Recurso](anexo/artigo-0199.md)
 
 [Artigo 200.º — Regime supletivo](anexo/artigo-0200.md)
-
-## Livro II — Do processo penal
-
-## Título I — Da acção
-
-### Capítulo I — Acção penal
-
-### Capítulo II — Acção cível em processo penal
-
-## Título II — Do processo
-
-### Capítulo I — Distribuição
-
-### Capítulo II — Instrução e julgamento
