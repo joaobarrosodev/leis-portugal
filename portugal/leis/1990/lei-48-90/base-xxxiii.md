@@ -1,6 +1,6 @@
 ###### Base XXXIII — Financiamento
 
-1 - O Serviço Nacional de Saúde é financiado pelo Orçamento do Estado.
+1 - O Serviço Nacional de Saúde é financiado pelo Orçamento do Estado, através do pagamento dos actos e actividades efectivamente realizados segundo uma tabela de preços que consagra uma classificação dos mesmo actos, técnicas e serviços de saúde.
 
 2 - Os serviços e estabelecimentos do Serviço Nacional de Saúde podem cobrar as seguintes receitas, a inscrever nos seus orçamentos próprios:
 
@@ -17,3 +17,5 @@ e) O produto de rendimentos próprios;
 f) O produto de benemerências ou doações;
 
 g) O produto da efectivação de responsabilidade dos utentes por infracções às regras da organização e do funcionamento do sistema e por uso doloso dos serviços e do material de saúde.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 27/2002 - Diário da República n.º 258/2002, Série I-A de 2002-11-08](https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487), em vigor a partir de 2003-01-09

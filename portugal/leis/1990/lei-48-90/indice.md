@@ -68,7 +68,7 @@
 
 [Base XXX — Avaliação permanente](base-xxx.md)
 
-[Base XXXI — Estatuto dos profissionais de saúde do Serviço Nacional de Saúde](base-xxxi.md)
+[Base XXXI — Estatuto dos profissionais de saúde do Serviço NacionaI de Saúde](base-xxxi.md)
 
 [Base XXXII — Médicos](base-xxxii.md)
 
@@ -101,3 +101,5 @@
 [Base XLIV — Regime transitório](base-xliv.md)
 
 [Base XLV — Entrada em vigor](base-xlv.md)
+
+[Assinatura](assinatura.md)
