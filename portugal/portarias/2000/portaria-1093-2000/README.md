@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-11-16 | pt:dre:615867:por |
+| 2001-08-01 | Portaria n.º 866/2001 |

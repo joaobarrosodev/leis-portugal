@@ -8,6 +8,8 @@ a) Adequação do programa de acção aos objectivos propostos, dentro do domín
 
 b) Compatibilidade entre os objectivos propostos no projecto e as estratégias estabelecidas, nomeadamente no âmbito da Lei de Bases da Política Florestal e respectiva regulamentação, no Plano de Desenvolvimento Sustentável da Floresta Portuguesa, na legislação nacional e comunitária em vigor para a protecção das indicações geográficas e denominações de origem;
 
-c) Os projectos que incidam sobre testes de normas de gestão florestal sustentável, estabelecimento de sistemas de gestão florestal sustentável e respectiva certificação, deverão ser concordantes com o que estiver definido no âmbito do Sistema Português de Qualidade;
+c) Os projectos que incidam sobre testes de normas de gestão florestal sustentável e estabelecimento de sistemas de gestão florestal sustentável deverão ser concordantes com o que estiver definido no âmbito do sistema português de qualidade;
 
 d) A inexistência de sobreposição com outras iniciativas, tomando em conta os objectivos do projecto e o seu âmbito territorial.
+
+> Alterado pelo/a [Portaria n.º 866/2001 - Diário da República n.º 173/2001, Série I-B de 2001-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/866-2001-372819), em vigor a partir de 2001-08-01

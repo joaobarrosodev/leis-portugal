@@ -4,7 +4,7 @@ Podem ser concedidas ajudas aos seguintes investimentos:
 
 a) Produção e divulgação de conteúdos de informação destinados à promoção de produtos florestais como produtos renováveis e «amigos do ambiente» e à promoção de novas utilizações para as matérias-primas florestais;
 
-b) Recolha, tratamento e divulgação de informação sobre as cotações e produções de produtos florestais;
+b) Estudos e divulgação de informação sobre mercados e produções de produtos florestais;
 
 c) Identificação e divulgação dos agentes intervenientes nos mercados dos produtos florestais;
 
@@ -14,6 +14,8 @@ e) Teste de normas de gestão florestal sustentável;
 
 f) Elaboração de códigos de boas práticas florestais para sistemas florestais específicos e respectiva divulgação;
 
-g) Implementação de sistemas de gestão florestal sustentável e respectiva certificação;
+g) Implementação de sistemas de gestão florestal sustentável;
 
 h) Produção e divulgação de conteúdos de informação destinados à sensibilização para a gestão florestal sustentável.
+
+> Alterado pelo/a [Portaria n.º 866/2001 - Diário da República n.º 173/2001, Série I-B de 2001-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/866-2001-372819), em vigor a partir de 2001-08-01

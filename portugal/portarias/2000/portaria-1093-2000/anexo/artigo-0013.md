@@ -12,7 +12,7 @@
 
 a) Projectos que visem a promoção de produtos florestais como produtos renováveis e amigos do ambiente e de novas utilizações para as matérias-primas florestais;
 
-b) Projectos que visem o reconhecimento das denominações de origem ou das indicações geográficas dos produtos ou a elaboração e implementação de sistemas de gestão florestal sustentável;
+b) Projectos que visem a implementação das denominações de origem ou das indicações geográficas dos produtos ou a elaboração e implementação de sistemas de gestão florestal sustentável;
 
 c) Projectos que visem a melhoria da eficácia da comercialização de matérias-primas e produtos florestais;
 
@@ -27,3 +27,5 @@ b) Organizações interprofissionais florestais;
 c) Centros tecnológicos;
 
 d) Outros.
+
+> Alterado pelo/a [Portaria n.º 866/2001 - Diário da República n.º 173/2001, Série I-B de 2001-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/866-2001-372819), em vigor a partir de 2001-08-01
