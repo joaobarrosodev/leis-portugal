@@ -12,23 +12,23 @@ Dois anos lectivos.
 
 3.1 - A área de especialização em que é conferido o grau é definida pela dissertação.
 
-3.2 - Para qualquer área de especialização, as áreas e unidades de crédito necessárias à obtenção do curso são as seguintes:
+3.2 - Para qualquer área de especialização as áreas e unidades de crédito necessárias à obtenção do curso são as seguintes:
 
-a) Metodologia do Trabalho Filosófico ... 4
+a) História da Filosofia ... 16
 
-b) História da Filosofia ... 12
+b) Metafísica e Antropologia ... 16
 
-c) Metafísica e Antropologia ... 12
+c) Filosofia do Conhecimento e Epistemologia ... 16
 
-d) Filosofia do Conhecimento e Epistemologia ... 12
+d) Filosofia da Linguagem e Lógica ... 16
 
-e) Filosofia da Linguagem e Lógica ... 12
+e) Filosofia da Cultura ... 16
 
-f) Filosofia da Cultura ... 12
+f) Filosofia Social e Política ... 16
 
-g) Filosofia Social e Política ... 12
+g) Filosofia da Cultura em Portugal ...16
 
-h) Filosofia e Cultura em Portugal ... 12
+> Alterado pelo/a [Portaria n.º 324/87](https://diariodarepublica.pt/dr/detalhe/portaria/324-1987-665894), publicado em 1987-04-21.
 
 4 - Licenciatura a que se refere o n.º 1 do n.º 5.º:
 
