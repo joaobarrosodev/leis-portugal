@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Instituto de Informática
 
-1 - o Instituto de Informática (II) é o serviço do Ministério das Finanças cuja missão genérica consiste em contribuir para a eficácia do aparelho administrativo do Estado, em especial nos domínios correspondentes às funções do Ministério das Finanças, através da promoção, desenvolvimento, implementação e exploração de sistemas e tecnologias de informação, no quadro de uma perspectiva global de economia de recursos e de protecção ao investimento na Administração Pública.
+1 - O Instituto de Informática (II) é o serviço do Ministério das Finanças cuja missão genérica consiste em contribuir para a eficácia do aparelho administrativo do Estado, em especial nos domínios correspondentes às funções do Ministério das Finanças, através da promoção, desenvolvimento, implementação e exploração de sistemas e tecnologias de informação, no quadro de uma perspectiva global de economia de recursos e de protecção ao investimento na Administração Pública.
 
 2 - São, designadamente, atribuições do II:
 

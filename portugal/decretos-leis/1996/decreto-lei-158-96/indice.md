@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Órgãos de apoio](artigo-0006.md)
 
+[Artigo 6.º-A — Defensor do Contribuinte](artigo-0006-a.md)
+
 [Artigo 7.º — Auditor jurídico](artigo-0007.md)
 
 #### SECÇÃO II — Entidades sob tutela e superintendência
@@ -62,7 +64,7 @@
 
 [Artigo 23.º — Fundo de Regularização da Dívida Pública](artigo-0023.md)
 
-[Artigo 24.º — Fundo de Estabilização Aduaneiro](artigo-0024.md)
+[Artigo 24.º — Fundos de Estabilização Aduaneiro e Tributário](artigo-0024.md)
 
 ##### SUBSECÇÃO III — Órgãos de apoio
 
