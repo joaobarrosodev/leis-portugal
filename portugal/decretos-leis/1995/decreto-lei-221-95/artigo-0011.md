@@ -1,0 +1,3 @@
+###### Artigo 11.º — Fundo de fiscalização
+
+Por cada exame realizado em centro privado de exame, as associações autorizadas nos termos do artigo 2.º do [Decreto-Lei n.º 175/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-1991-611319), de 11 de Maio, obrigam-se a fazer reverter para o fundo a que se refere o artigo 3.º do [Decreto-Lei n.º 254/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1992-584257), de 20 de Novembro, importância igual à estabelecida regulamentarmente para cada acto de inspecção de veículo pesado, nos termos do disposto no n.º 2 deste último diploma legal.
