@@ -1,12 +1,8 @@
 ###### Artigo 7.º
 
-1 - Considera-se transmissão de bens efectuada a título oneroso, para além das previstas no artigo 3.º do Código do IVA, a entrega por um sujeito passivo de um bem móvel corpóreo produzido ou montado sob encomenda no território nacional, desde que se verifiquem simultaneamente as seguintes condições:
+1 - (Eliminado.)
 
-a) Os materiais utilizados tenham sido expedidos ou transportados pelo dono da obra ou por sua conta, a partir do Estado membro em que este se encontre registado para efeitos do IVA;
-
-b) O bem seja expedido ou transportado com destino ao dono da obra, para o Estado membro em que este se encontre registado para efeitos do IVA.
-
-2 - É ainda considerada transmissão de bens efectuada a título oneroso a transferência de bens móveis corpóreos expedidos ou transportados pelo sujeito passivo ou por sua conta, com destino a outro Estado membro, para as necessidades da sua empresa.
+2 - Considera-se transmissão de bens efectuada a título oneroso, para além das previstas no artigo 3.º do Código do IVA, a transferência de bens móveis corpóreos expedidos ou transportados pelo sujeito passivo ou por sua conta, com destino a outro Estado membro, para as necessidades da sua empresa.
 
 3 - Não são, no entanto, consideradas transmissões de bens nos termos do número anterior as seguintes operações:
 
@@ -16,14 +12,16 @@ b) Transferência de bens para serem objecto de transmissão a bordo de um navio
 
 c) Transferência de bens que consista em operações de exportação e operações assimiladas previstas no artigo 14.º do Código do IVA ou em transmissões isentas nos termos do artigo 14.º;
 
-d) Transferência de materiais para serem incorporados em bens móveis corpóreos montados ou produzidos sob encomenda noutro Estado membro cuja entrega ao sujeito passivo se considera uma aquisição intracomunitária de bens nos termos da alínea b) do n.º 1 do artigo 4.º;
+d) (Eliminada.)
 
-e) Transferência de bens para que sobre os mesmos sejam executados quaisquer trabalhos que consistam em prestações de serviços a efectuar ao sujeito passivo no Estado membro de chegada da expedição ou transporte dos bens;
+e) Transferência de bens para serem objecto de peritagens ou quaisquer trabalhos que consistam em prestações de serviços a efectuar ao sujeito passivo, materialmente executadas no Estado membro de chegada da expedição ou transporte dos bens, desde que, após a execução dos referidos trabalhos, os bens sejam reexpedidos para o território nacional com destino ao sujeito passivo;
 
 f) Transferência de bens para serem temporariamente utilizados em prestações de serviços a efectuar pelo sujeito passivo no Estado membro de chegada da expedição ou transporte dos bens;
 
 g) Transferência de bens para serem temporariamente utilizados pelo sujeito passivo, por um período que não exceda 24 meses, no território de outro Estado membro no interior do qual a importação do mesmo bem proveniente de um país terceiro, com vista a uma utilização temporária, beneficiaria do regime de importação temporária com isenção total de direitos.
 
 4 - Sempre que se deixe de verificar alguma das condições necessárias para poder beneficiar do disposto no número anterior, considera-se que os bens são transferidos para outro Estado membro nos termos do n.º 2 no momento em que a condição deixar de ser preenchida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206/96 - Diário da República n.º 249/1996, Série I-A de 1996-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1996-224581), em vigor a partir de 1996-10-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19
