@@ -1,0 +1,5 @@
+###### Artigo 9º
+
+Para garantir a coerência necessária à produção de estatísticas que preencham os respectivos requisitos de informação, a Comissão cooperará estreitamente com o Instituto Monetário Europeu, tendo na devida conta os princípios definidos no artigo 10º O Comité de estatísticas monetárias, financeiras e de balança de pagamentos será associado a esta cooperação, nos limites da sua competência.
+
+Embora o Instituto Monetário Europeu e os bancos centrais nacionais não participem na produção de estatísticas comunitárias, por analogia com o disposto no nº 2, alínea c), do artigo 3º, mediante acordo entre um banco central nacional e a autoridade comunitária nas respectivas esferas de competência e sem prejuízo das medidas acordadas a nível nacional entre o banco central nacional e a autoridade nacional, as autoridades nacionais e a autoridade comunitária poderão, na produção de estatísticas comunitárias, utilizar, directa ou indirectamente, dados produzidos por esse banco central.
