@@ -20,6 +20,12 @@ Manda o Governo, pelos Ministros das Finanças e do Equipamento, do Planeamento 
 
 4.º Para os municípios das Regiões Autónomas dos Açores e da Madeira é aplicado o coeficiente 1,35 aos preços máximos dos fogos por tipologia para a zona I.
 
+5.º Sem prejuízo do disposto nos números anteriores, a título excepcional e em casos devidamente fundamentados, poderá ainda ser admitida a aquisição de fogos pelos municípios cujos preços sejam superiores aos dos limites máximos fixados, mediante despacho conjunto de autorização dos Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território.
+
+6.º O excesso verificado entre o valor de aquisição dos fogos e os limites de preços máximos fixados na presente portaria não releva em caso algum para efeitos de determinação do montante das comparticipações e financiamentos a conceder ao abrigo do [Decreto-Lei n.º 226/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-1987-418827), de 6 de Junho, e do [Decreto-Lei n.º 197/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1995-484576), de 29 de Julho, devendo ser suportado na sua totalidade pelos municípios adquirentes.
+
+> Aditado pelo/a [Portaria n.º 523/96](https://diariodarepublica.pt/dr/detalhe/portaria/523-1996-213433), publicado em 1996-09-30.
+
 Ministérios das Finanças e do Equipamento, do Planeamento e da Administração do Território.
 
 Assinada em 17 de Julho de 1996.
