@@ -21,3 +21,5 @@ h) Coordenar a execução e assegurar a difusão do Boletim da Direcção-Geral 
 i) Promover a recolha e o tratamento da informação noticiosa difundida pelos órgãos de comunicação social com interesse para as actividades da DGA;
 
 j) Receber, analisar e encaminhar os pedidos de informação e esclarecimento formulados pelos utentes dos serviços.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

@@ -4,15 +4,23 @@
 
 ### Capítulo I — Da natureza e atribuições
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 1.º — (Natureza)](artigo-0001.md)
 
 [Artigo 2.º — (Atribuições)](artigo-0002.md)
 
 ### Capítulo II — Dos órgãos e serviços
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 #### Secção I — Da estrutura orgânica do sistema aduaneiro
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 ##### Subsecção I — Órgãos e serviços em geral
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 3.º — (Estrutura)](artigo-0003.md)
 
@@ -22,11 +30,15 @@
 
 ##### Subsecção II — Estrutura orgânica dos serviços centrais
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 6.º — (Estrutura orgânica)](artigo-0006.md)
 
 [Artigo 7.º — (Atribuições genéricas)](artigo-0007.md)
 
 ##### Subsecção III — Estrutura orgânica dos serviços regionais e periféricos
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 8.º — (Regiões aduaneiras)](artigo-0008.md)
 
@@ -36,7 +48,11 @@
 
 #### Secção II — Dos serviços centrais
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 ##### Subsecção I — Inspecção Aduaneira
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 11.º — (Natureza)](artigo-0011.md)
 
@@ -51,6 +67,8 @@
 [Artigo 16.º — (Colaboração de outras entidades)](artigo-0016.md)
 
 ##### Subsecção II — Serviços de apoio técnico
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 17.º — (Assessoria Jurídica - Atribuições)](artigo-0017.md)
 
@@ -74,6 +92,8 @@
 
 ##### Subsecção III — Serviços de apoio instrumental
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 23.º — (Divisão de Documentação e Informação - Atribuições)](artigo-0023.md)
 
 [Artigo 24.º — (Núcleo de Informática)](artigo-0024.md)
@@ -87,6 +107,8 @@
 [Artigo 28.º — (Secretarias e núcleos de apoio administrativo)](artigo-0028.md)
 
 ##### Subsecção IV — Serviços técnico-normativos
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 29.º — (Natureza e atribuições)](artigo-0029.md)
 
@@ -130,6 +152,8 @@
 
 #### Secção III — Do funcionamento
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 41.º — (Regras gerais)](artigo-0041.md)
 
 [Artigo 42.º — (Relações funcionais)](artigo-0042.md)
@@ -166,7 +190,11 @@
 
 #### Secção II — Pessoal dirigente e outro pessoal em cargos de direcção e chefia
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 ##### Subsecção I — Pessoal dirigente dos serviços centrais
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 56.º — (Director-geral)](artigo-0056.md)
 
@@ -182,17 +210,23 @@
 
 ##### Subsecção II — Pessoal de direcção e chefia das alfândegas
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 62.º — (Director de alfândega)](artigo-0062.md)
 
 [Artigo 63.º — (Subdirector de alfândega, chefe de serviço de despacho, chefe de serviço de fiscalização e chefe de serviço de contabilidade e pessoal.)](artigo-0063.md)
 
 ##### Subsecção III — Chefes de repartição e secção
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 [Artigo 64.º — (Chefes de repartição)](artigo-0064.md)
 
 [Artigo 65.º — (Chefes de secção)](artigo-0065.md)
 
 ##### Subsecção IV — Equiparações
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
 
 [Artigo 66.º — Equiparação a director de serviços e a chefe de divisão](artigo-0066.md)
 

@@ -13,3 +13,5 @@ c) Representar a DGA;
 d) Despachar todos os assuntos que caibam no âmbito das atribuições da DGA, submetendo a despacho ministerial aqueles que, por natureza ou disposição da lei, careçam de resolução superior.
 
 3 - O director-geral poderá delegar nos subdirectores-gerais, nos directores de serviço ou noutros funcionários que lhe estejam directamente subordinados o exercício da sua competência.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

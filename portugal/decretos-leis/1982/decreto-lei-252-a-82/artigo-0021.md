@@ -16,4 +16,6 @@ f) Estudar e propor a actualização de quadros de pessoal;
 
 g) Promover o estudo dos problemas humanos que afectem as relações de trabalho na DGA e propor as medidas adequadas à sua solução, numa perspectiva de correcta integração dos funcionários nos serviços.
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 49/88 - Diário da República n.º 39/1988, Série I de 1988-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-1988-283118), em vigor a partir de 1988-02-22

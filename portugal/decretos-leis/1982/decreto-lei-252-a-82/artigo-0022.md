@@ -11,3 +11,5 @@ c) Promover e assegurar a realização das acções de formação, tanto as nece
 d) Propor normas e instruções para a correcta execução das acções de formação programadas, assegurando as operações técnicas relacionadas com a sua execução, nomeadamente a definição de sistemas de avaliação de conhecimentos;
 
 e) Detectar as aspirações do pessoal em matéria de valorização e aperfeiçoamento profissional, promovendo periodicamente a realização de inquéritos de orientação.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

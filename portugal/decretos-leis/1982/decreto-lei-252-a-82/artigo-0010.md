@@ -5,3 +5,5 @@
 2 - As delegações aduaneiras são serviços periféricos implantados, em regra, dentro do perímetro urbano da cidade sede das regiões aduaneiras, às quais incumbe, essencialmente, executar os actos e operações de gestão, controle e fiscalização aduaneiros relativos a desalfandegação de mercadorias e meios de transporte.
 
 3 - Os postos fiscais estão agrupados em unidades militares dependentes do Comando-Geral da Guarda Fiscal, conforme legislação própria, aos quais incumbe, fundamentalmente, a vigilância e fiscalização dos edifícios aduaneiros e das zonas fiscais.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

@@ -27,3 +27,5 @@ k) Colaborar com outros departamentos do Estado na prossecução dos seus object
 l) Promover o esclarecimento dos utentes dos serviços, nomeadamente sobre o conteúdo e a interpretação da legislação aduaneira, de modo a facilitar o seu correcto cumprimento;
 
 m) Estudar e promover o aperfeiçoamento do sistema aduaneiro.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

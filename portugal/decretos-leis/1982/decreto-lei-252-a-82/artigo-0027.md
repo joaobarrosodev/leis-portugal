@@ -17,3 +17,5 @@ f) Assegurar o expediente necessário ao processamento e pagamento das remunera�
 g) Determinar os custos de cada unidade orgânica e estabelecer e manter uma estatística financeira necessária a um efectivo controle de gestão.
 
 2 - A Repartição de Orçamento e Contabilidade compreende as secções de orçamento e de contabilidade.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

@@ -17,3 +17,5 @@ f) A elaboração de propostas ou pareceres sobre projectos de diploma;
 g) Assegurar a participação da DGA em reuniões e nas actividades de organismos estrangeiros internacionais especializados no domínio aduaneiro;
 
 h) Desempenhar as funções executivas que, por razões de hierarquia, não caibam na competência dos serviços regionais e periféricos.
+
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30

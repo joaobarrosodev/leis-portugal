@@ -36,4 +36,6 @@ g) Propor e tomar as providências necessárias à segurança das instalações 
 
 5 - Incumbe às oficinas de reprografia a impressão ou reprodução de documentos, a impressão de manuais e de outros elementos destinados à formação e documentação dos funcionários e, em geral, de suportes de informação com interesse para as actividades da DGA.
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 > Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

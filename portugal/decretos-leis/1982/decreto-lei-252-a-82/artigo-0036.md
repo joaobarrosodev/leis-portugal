@@ -22,4 +22,6 @@ Situações de evasão e fraude fiscais, incidindo, nomeadamente, sobre a contab
 
 h) Cooperar com outros organismos nacionais, estrangeiros e internacionais em actividades de prevenção, investigação e repressão da evasão e fraude fiscais e, em particular, do tráfico ilícito de estupefacientes, armas, objectos de arte e antiguidades.
 
+> Revogado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 324/93 - Diário da República n.º 226/1993, Série I-A de 1993-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126), em vigor a partir de 1993-09-30
+
 > Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20
