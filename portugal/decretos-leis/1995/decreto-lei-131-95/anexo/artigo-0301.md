@@ -19,3 +19,5 @@ g) Para fins eclesiásticos, certidões de registo de baptismo, quando requisita
 h) Para instrução de processo de adopção;
 
 i) Para quaisquer outros fins, quando, por lei especial, sejam declaradas isentas.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
