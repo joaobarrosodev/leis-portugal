@@ -44,9 +44,9 @@
 
 [Artigo 12.º — (Efeitos das alterações de nacionalidade)](artigo-0012.md)
 
-### Capítulo VI — Disposições gerais
-
 [Artigo 13.º — (Efeitos da naturalização)](artigo-0013.md)
+
+### Capítulo VI — Disposições gerais
 
 [Artigo 14.º — (Efeitos do estabelecimento da filiação)](artigo-0014.md)
 
@@ -113,3 +113,5 @@
 [Artigo 39.º — (Regulamentação transitória)](artigo-0039.md)
 
 [Artigo 40.º — (Disposição revogatória)](artigo-0040.md)
+
+[Assinatura](assinatura.md)
