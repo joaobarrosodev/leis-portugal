@@ -12,4 +12,6 @@ d) Apoio à gestão florestal;
 
 e) Outros serviços técnicos especializados não directamente associados ao processo produtivo;
 
-f) Divulgação tecnológica, legislativa, comercial e organizacional.
+f) Divulgação técnica, legislativa, comercial e organizacional.
+
+> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
