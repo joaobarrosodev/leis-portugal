@@ -4,8 +4,10 @@
 
 2 - As deliberações do conselho fiscal são tomadas por maioria, devendo os membros que com elas não concordarem fazer inserir na acta os motivos da sua discordância.
 
-3 - O presidente do conselho fiscal tem voto de qualidade, em caso de empate nas deliberações.
+3 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas tem voto de qualidade, em caso de empate nas deliberações.
 
-4 - De cada reunião deve ser lavrada acta no livro respectivo, assinada por todos os que nela tenham participado.
+4 - De cada reunião deve ser lavrada a acta no livro respectivo ou nas folhas soltas, assinada por todos os que nela tenham participado.
 
 5 - Das actas deve constar sempre a menção dos membros presentes à reunião, bem como um resumo das verificações mais relevantes a que procedam o conselho fiscal ou qualquer dos seus membros e das deliberações tomadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05

@@ -26,7 +26,7 @@ i) Os ónus ou encargos incidentes sobre as acções em regime de registo;
 
 j) As acções preferenciais sem voto;
 
-l) As acções remíveis e as datas de remissão;
+l) As acções remíveis e as datas de remição;
 
 m) As acções amortizadas e os montantes das amortizações;
 
@@ -35,6 +35,8 @@ n) As acções de fruição.
 4 - O livro de registo de acções poderá ser substituído por um registo informático, nos termos a fixar por portaria dos Ministros das Finanças e da Justiça.
 
 5 - Ao registo informático previsto no número anterior aplica-se o disposto no n.º 3 do presente artigo.
+
+> Rectificado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
 > Alterado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239625), em vigor a partir de 1987-07-13
 

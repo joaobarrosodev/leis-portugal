@@ -10,10 +10,12 @@ b) A deliberação nos sócios viola o preceituado nos artigos 32.º e 33.º;
 
 c) A deliberação de distribuição de lucros de exercício ou de reservas se baseou em contas da sociedade aprovadas pelos sócios, mas enfermando de vícios cuja correcção implicaria a alteração das contas de modo que não seria licito deliberar a distribuição, nos termos dos artigos 32.º e 33.º
 
-3 - Os membros da administração que, por força do disposto no número anterior, tenham resolvido não efectuar distribuições deliberadas pela assembleia geral devem, nos oito dias seguintes à resolução tomada, requerer, em nome da sociedade, inquérito judicial para verificação dos factos previstos nalguma das alíneas do número anterior, salvo se entretanto a sociedade tiver sido citada para a acção de invalidade de deliberação por motivos coincidentes com os da dita resolução.
+3 - Os membros da administração que, por força do disposto no número anterior, tenham deliberado não efectuar distribuições deliberadas pela assembleia geral devem, nos oito dias seguintes à deliberação tomada, requerer, em nome da sociedade, inquérito judicial para verificação dos factos previstos nalguma das alíneas do número anterior, salvo se entretanto a sociedade tiver sido citada para a acção de invalidade de deliberação por motivos coincidentes com os da dita resolução.
 
 4 - Sem prejuízo do disposto no Código de Processo Civil sobre o procedimento cautelar de suspensão de deliberações sociais, a partir da citação da sociedade para a acção de invalidade de deliberação de aprovação do balanço ou de distribuição de reservas ou lucros de exercício não podem os membros da administração efectuar aquela distribuição com fundamento nessa deliberação.
 
 5 - Os autores da acção prevista no número anterior, em caso de improcedência desta e provando-se que litigaram temerariamente ou de má fé, serão solidariamente responsáveis pelos prejuízos que a demora daquela distribuição tenha causado aos outros sócios.
+
+> Rectificado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -1,6 +1,6 @@
-###### Artigo 421.º — (Poderes do conselho)
+###### Artigo 421.º — Poderes do fiscal único e dos membros do conselho fiscal
 
-1 - Para o desempenho das suas funções, podem os membros do conselho fiscal, conjunta ou separadamente:
+1 - Para o desempenho das suas funções, pode o fiscal único ou qualquer membro do conselho fiscal, conjunta ou separadamente:
 
 a) Obter da administração a apresentação, para exame e verificação, dos livros, registos e documentos da sociedade, bem como verificar os documentos de qualquer classe de valores, designadamente dinheiro, títulos e mercadorias;
 
@@ -11,3 +11,5 @@ c) Obter de terceiros que tenham realizado operações por conta da sociedade as
 d) Assistir às reuniões da administração, sempre que o entendam conveniente.
 
 2 - O disposto na alínea c) do n.º 1 não abrange a comunicação de documentos ou contratos detidos por terceiros, salvo se for judicialmente autorizada ou solicitada pelo revisor oficial de contas, no uso dos poderes que lhe são conferidos pela legislação que rege a sua actividade. Ao direito conferido pela mesma alínea não pode ser oposto segredo profissional que não pudesse ser também oposto à administração da sociedade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
