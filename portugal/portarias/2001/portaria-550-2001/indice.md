@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Preço da aposta](artigo-0004.md)
 
-[Artigo 5.º — Distribuição das receitas para prémios](artigo-0005.md)
+[Artigo 5.º — Distribuição da receita para prémios](artigo-0005.md)
 
 [Artigo 6.º — Registo e validação de apostas](artigo-0006.md)
 
