@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1956-08-02 | Decreto-Lei n.º 40722 |
+| 1976-06-10 | Decreto-Lei n.º 446/76 |
