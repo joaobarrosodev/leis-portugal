@@ -62,6 +62,8 @@
 
 [Artigo 30.º](artigo-0030.md)
 
+[Artigo 30.ºA](artigo-0030-a.md)
+
 [Artigo 31.º](artigo-0031.md)
 
 [Artigo 32.º](artigo-0032.md)
@@ -72,18 +74,68 @@
 
 [Artigo 35.º](artigo-0035.md)
 
-[ANEXO I — CONDIÇÕES RELATIVAS À CERTIFICAÇÃO](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — Peso máximo do lote: 20 toneladas](anexo-ii/anexo.md)
+### CONDIÇÕES RELATIVAS À CERTIFICAÇÃO
 
-[ANEXO III — MARCAÇÃO](anexo-iii/anexo.md)
+[A. Cultura](anexo-i/a-cultura.md)
 
-[ANEXO IV — RÓTULO E DOCUMENTO PREVISTOS NO CASO DE SEMENTES NÃO CERTIFICADAS DEFINITIVAMENTE E COLHIDAS NOUTRO ESTADO-MEMBRO](anexo-iv/anexo.md)
+[B. Sementes](anexo-i/b-sementes.md)
 
-[ANEXO V — PARTE A](anexo-v/anexo.md)
+[ANEXO II](anexo-ii/anexo.md)
 
-[PARTE B — LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL](anexo-v/parte-b.md)
+## ANEXO III
 
-## ANEXO VI — QUADRO DE CORRESPONDÊNCIA
+### MARCAÇÃO
 
->POSIÇÃO NUMA TABELA>
+### A. Rótulo oficial
+
+[I. Indicações prescritas](anexo-iii/i-indicacoes-prescritas.md)
+
+[II. Dimensões mínimas](anexo-iii/ii-dimensoes-minimas.md)
+
+### B. Rótulo do fornecedor ou inscrição na embalagem (pequena embalagen CE)
+
+[Indicações prescritas](anexo-iii/indicacoes-prescritas.md)
+
+## ANEXO IV
+
+### RÓTULO E DOCUMENTO PREVISTOS NO CASO DE SEMENTES NÃO CERTIFICADAS DEFINITIVAMENTE E COLHIDAS NOUTRO ESTADO-MEMBRO
+
+[A. Informações que devem contar do rótulo](anexo-iv/a-informacoes-que-devem-contar-do-rotulo.md)
+
+[B. Cor do rótulo](anexo-iv/b-cor-do-rotulo.md)
+
+[C. Informações que devem constar do documento](anexo-iv/c-informacoes-que-devem-constar-do-documento.md)
+
+## ANEXO V
+
+### PARTE A
+
+### DIRECTIVA REVOGADA E SUAS MODIFICAÇÕES SUCESSIVAS
+
+[(referidas no artigo 33.º)](anexo-v/referidas-no-artigo-33-o.md)
+
+### PARTE B
+
+### LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL
+
+[(referidos no artigo 33.º)](anexo-v/referidos-no-artigo-33-o.md)
+
+## ANEXO VI
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-vi/quadro-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0001)) Parecer emitido em 19 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2290/66. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0003)) Ver parte A do anexo V.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/9bbcd85c-a0f8-455d-bf04-6fe5d246efb5.0018.03/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.
