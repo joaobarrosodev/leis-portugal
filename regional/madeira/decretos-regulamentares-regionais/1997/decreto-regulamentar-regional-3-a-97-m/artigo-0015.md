@@ -1,3 +1,5 @@
-###### Artigo 15.º — Núcleo de Estudos e Planeamento
+###### Artigo 15.º — Gabinete de Documentação, Estudos e Planeamento
 
-O Núcleo de Estudos e Planeamento, abreviadamente designado por NEP, é dirigido por um chefe de divisão e corresponde a um órgão técnico de apoio directo ao Secretário Regional, com atribuições em matéria de estudos e planeamento, nos vários domínios de intervenção da SRAS.
+(Revogado.)
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 13/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2000-515268), publicado em 2000-03-21.

@@ -10,11 +10,11 @@ b) Gabinete para os Assuntos Parlamentares;
 
 c) Direcção de Serviços Técnicos e de Administração;
 
-d) Núcleo de Estudos e Planeamento;
+d) Gabinete de Documentação, Estudos e Planeamento;
 
-e) Departamento de Investigação e Garantia da Qualidade;
+e) Gabinete para a Qualidade e Investigação;
 
-f) Departamento de Avaliação e Desenvolvimento dos Recursos.
+f) Gabinete de Avaliação e Desenvolvimento de Recursos.
 
 1.2 - Órgãos da SRAS:
 
@@ -31,3 +31,5 @@ e) Centro Hospitalar do Funchal;
 f) Centro Regional de Saúde;
 
 g) Serviço Regional de Protecção Civil da Madeira;
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 13/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2000-515268), publicado em 2000-03-21.
