@@ -87,3 +87,5 @@ c) No período superior a dois anos, mas inferior ou igual a três anos - 25%.
 4 - Para efeitos de restituição do imposto, o requerente apresentará nas sedes das alfândegas, para além do comprovativo do pagamento do imposto, uma via da declaração de exportação do veículo com indicação da data de saída efectiva, a qual não poderá ter ocorrido há mais de 12 meses, comprovativo da entrada no País dos fundos destinados ao pagamento dos veículos exportados, bem como prova do cancelamento do respectivo livrete e título de registo de propriedade.
 
 5 - As sedes das alfândegas restituirão o montante do imposto no prazo de 60 dias contados da apresentação da documentação referida no número anterior.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 231/91 - Diário da República n.º 251/1991, 4º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/231-1991-198328), em vigor a partir de 1991-10-31
