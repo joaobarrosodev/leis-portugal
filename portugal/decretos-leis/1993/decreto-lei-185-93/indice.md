@@ -30,6 +30,12 @@
 
 [Artigo 11.º — Pessoal com formação adequada](artigo-0011.md)
 
+[Artigo 11.º-A — Responsável pelos processos de adopção](artigo-0011-a.md)
+
+[Artigo 11.º-B — Listas nacionais para a adopção](artigo-0011-b.md)
+
+[Artigo 11.º-C — Regras de procedimentos e de boas práticas](artigo-0011-c.md)
+
 [Artigo 12.º — Comunicações do tribunal](artigo-0012.md)
 
 [Artigo 13.º — Adopção de filho do cônjuge do adoptante](artigo-0013.md)
@@ -63,6 +69,8 @@
 [Artigo 25.º — Estudo de viabilidade](artigo-0025.md)
 
 [Artigo 26.º — Acompanhamento do processo](artigo-0026.md)
+
+[Artigo 26.º-A — Revisão de decisão estrangeira](artigo-0026-a.md)
 
 [Artigo 27.º — Comunicação da decisão](artigo-0027.md)
 

@@ -2,8 +2,12 @@
 
 1 - Durante o período de pré-adopção, a autoridade central acompanhará a evolução da situação, através de contactos regulares com a autoridade central do país de residência dos candidatos ou com a entidade competente para o efeito.
 
-2 - Sempre que do acompanhamento referido no artigo anterior se conclua que a situação não corresponde ao interesse do menor, serão tomadas as medidas necessárias à protecção do menor, pondo-se em prática um projecto de vida alternativo que salvaguarde aquele interesse.
+2 - Caso não esteja previsto no país de acolhimento um período de pré-adopção, o candidato a adoptante deverá permanecer em Portugal durante um período de tempo suficiente para avaliar da conveniência da constituição do vínculo.
 
-3 - A autoridade central remeterá cópia das informações prestadas ao organismo de segurança social e ao tribunal que tiver decidido a confiança judicial do menor.
+3 - Sempre que dos acompanhamentos referidos nos números anteriores se conclua que a situação não corresponde ao interesse do menor, serão tomadas as medidas necessárias à protecção do menor, pondo-se em prática um projecto de vida alternativo que salvaguarde aquele interesse.
+
+4 - A autoridade central remeterá cópia das informações prestadas ao organismo de segurança social e ao tribunal que tiver decidido a confiança judicial do menor.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22, produz efeitos a partir de 2003-09-22
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-06-08, produz efeitos a partir de 1998-06-08
