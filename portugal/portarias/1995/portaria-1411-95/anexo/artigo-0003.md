@@ -6,4 +6,6 @@
 
 3 - O documento de cobrança integra ainda uma linha destinada a leitura óptica, da qual deverão constar os elementos essenciais ao controlo da cobrança, conforme os anexos I, II, III e IV.
 
-4 - Quando o pagamento for efectuado por transferência electrónica de fundos ou em terminais de pagamento automático, o respectivo suporte informático deverá disponibilizar todos os elementos essenciais ao controlo da cobrança, servindo de recibo o comprovante emitido pelos referidos sistemas de pagamento, quando apresentado conjuntamente com o documento de cobrança, que ficará na posse da entidade pagadora.
+4 - Quando o pagamento for efectuado por transferência electrónica de fundos ou em terminais de pagamento automático, o respectivo suporte informático deverá disponibilizar todos os elementos essenciais ao controlo da cobrança, servindo de recibo o comprovante emitido pelos referidos sistemas de pagamento.
+
+> Alterado pelo/a [Portaria n.º 79/97](https://diariodarepublica.pt/dr/detalhe/portaria/79-1997-570112), publicado em 1997-02-03.
