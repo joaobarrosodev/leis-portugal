@@ -4,7 +4,7 @@
 
 a) Proceder à recolha, tratamento e divulgação dos dados reunidos nos diversos serviços da Administração Pública e organizações privadas com intervenção em matéria de droga e de toxicodependência, bem como assegurar a gestão das respectivas bases de dados;
 
-b) Estudar e desenvolver, em articulação com as instâncias competentes, metodologias de recolha e análise de dados e informação que sirvam de quadro de referência, nomeadamente para o previsto na alínea l) do artigo 29.º dos Estatutos, e que assegurem a qualidade da produção final e a comparabilidade dos mesmos;
+b) Estudar e desenvolver, em articulação com as instâncias competentes, metodologias de recolha e análise de dados e informação que sirvam de quadro de referência, nomeadamente para o previsto na alínea i) do artigo 27.º dos Estatutos, e que assegurem a qualidade da produção final e a comparabilidade dos mesmos;
 
 c) Proceder à recepção, tratamento e divulgação das informações previstas no artigo 12.º do [Decreto Regulamentar n.º 61/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1994-619306), de 12 de Outubro;
 
@@ -20,7 +20,7 @@ h) Apoiar a edição e divulgação das publicações do IDT;
 
 i) Desenvolver e apoiar a investigação científica sobre as drogas e as toxicodependências, por si ou através da celebração de protocolos, acordos de colaboração ou contratos com entidades, públicas ou privadas, designadamente com instituições universitárias;
 
-j) Estabelecer, em colaboração com os respectivos serviços centrais e regionais, metodologias e procedimentos de avaliação das iniciativas públicas e privadas nas áreas da prevenção, tratamento, redução de danos e reinserção, que sirvam de quadro de referência, nomeadamente para o previsto nas alíneas e) do artigo 24.º, a) do artigo 25.º e b), d), i) e l) do artigo 29.º dos Estatutos.
+j) Estabelecer, em colaboração com os respectivos serviços centrais e regionais, metodologias e procedimentos de avaliação das iniciativas públicas e privadas nas áreas da prevenção, do tratamento, da redução de danos e da reinserção que sirvam de quadro de referência, nomeadamente para o previsto nas alíneas e) do artigo 22.º, a) do n.º 1 do artigo 23.º e b), c), i) e j) do artigo 27.º dos Estatutos.
 
 2 - O ODT compreende os seguintes núcleos:
 
@@ -31,3 +31,5 @@ b) O Núcleo de Informação, Publicações e Documentação (NIPD), ao qual cab
 c) O Núcleo de Investigação (NI), ao qual cabe o exercício das competências previstas nas alíneas i) e j).
 
 3 - Cada um dos núcleos referidos no número anterior é dirigido por um responsável de núcleo.
+
+> Alterado pelo/a [Portaria n.º 1129/2003 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/1129-2003-2171638), publicado em 2003-08-28.
