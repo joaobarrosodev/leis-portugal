@@ -125,3 +125,5 @@
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
 
 [Artigo 49.º — Revogação](artigo-0049.md)
+
+[Assinatura](assinatura.md)
