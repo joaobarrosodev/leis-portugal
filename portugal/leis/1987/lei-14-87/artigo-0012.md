@@ -4,7 +4,7 @@
 
 2 - É constituída em Lisboa uma assembleia de apuramento intermédio dos resultados relativos à votação a que se refere o n.º 2 do artigo 3.º
 
-3 - O apuramento dos resultados gerais da eleição e a proclamação dos candidatos eleitos competem a uma assembleia de apuramento geral, que inicia os seus trabalhos às 9 horas do 10.º dia posterior ao da eleição, no edifício do Tribunal Constitucional.
+3 - O apuramento dos resultados gerais da eleição e a proclamação dos candidatos eleitos competem a uma assembleia de apuramento geral, que inicia os seus trabalhos às 9 horas do 15.º dia posterior ao da eleição, no edifício do Tribunal Constitucional.
 
 4 - A assembleia de apuramento geral tem a seguinte composição:
 
@@ -19,3 +19,5 @@ d) O secretário do Tribunal Constitucional, que secretaria, sem voto.
 5 - O sorteio previsto na alínea b) do n.º 4 efectua-se no Tribunal Constitucional, em dia e hora marcados pelo seu Presidente.
 
 6 - Ao apuramento geral da eleição para o Parlamento Europeu aplicam-se, com as necessárias adaptações, as disposições relativas ao apuramento geral da eleição para a Presidência da República.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 104/1987, Suplemento n.º 1, Série I de 1987-05-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-257615)
