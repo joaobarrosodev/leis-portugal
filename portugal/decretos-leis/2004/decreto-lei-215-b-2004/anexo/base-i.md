@@ -94,6 +94,8 @@ xx) «TMDA» - tráfego médio diário anual;
 
 zz) «VAL» - significa o valor actualizado líquido acumulado, apurado nos termos e para os efeitos do disposto na base X;
 
-aaa) «VAL Máximo» - significa o VAL a partir do qual, nos termos da base IX, se dá o termo da Concessão, (euro) 924531722.
+aaa) «VAL Máximo» - significa o VAL a partir do qual, nos termos da base X, se dá o termo da concessão, (euro) 924531722.
 
 2 - Os termos definidos no número anterior no singular poderão ser utilizados no plural e vice-versa, com a correspondente alteração do respectivo significado, salvo se do contexto resultar claramente o inverso.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 97/2004 - Diário da República n.º 261/2004, Série I-A de 2004-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/97-2004-547654), produz efeitos a partir de 2004-09-17

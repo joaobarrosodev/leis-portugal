@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Bases da Concessão
 
 ### Capítulo I — Disposições gerais
