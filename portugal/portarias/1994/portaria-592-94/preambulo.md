@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Pedrógão de São Pedro, município de Penamacor, com uma área de 1942 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Pedrógão de São Pedro, município de Penamacor, com a área de 1537,9350 ha.
+
+> Alterado pelo/a [Portaria n.º 1003/97](https://diariodarepublica.pt/dr/detalhe/portaria/1003-1997-659769), publicado em 1997-09-24.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1003/97](https://diariodarepublica.pt/dr/detalhe/portaria/1003-1997-659769), publicado em 1997-09-24.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caça e Pesca de Pedrógão de São Pedro (registo no Instituto Florestal n.º 2.1015.91), com sede em Pedrógão de São Pedro, Penamacor, a zona de caça associativa de Pedrógão de São Pedro (processo n.º 1590 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 1 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/160b00/37713772.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/221b00/52525253.pdf)
