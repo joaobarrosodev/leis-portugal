@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-04 | Decreto-Lei n.º 49040 |
+| 1994-04-04 | leis-portugal (ato por identificar) |
