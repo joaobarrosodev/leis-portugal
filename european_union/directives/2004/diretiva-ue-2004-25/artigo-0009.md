@@ -1,0 +1,15 @@
+###### Artigo 9.º — Deveres do órgão de administração da sociedade visada
+
+1. Os Estados-Membros asseguram o cumprimento das regras previstas nos n.º ^s^ 2 a 5.
+
+2. No período referido no segundo parágrafo, o órgão de administração da sociedade visada é obrigado a obter a autorização prévia da assembleia-geral de accionistas para o efeito antes de empreender qualquer acção susceptível de conduzir à frustração da oferta, exceptuando a procura de outras ofertas e, nomeadamente, antes de proceder a qualquer emissão de valores mobiliários susceptível de impedir de forma duradoura que o oferente assuma o controlo da sociedade visada.
+
+Esta autorização é obrigatória, pelo menos a partir do momento em que o órgão de administração da sociedade visada recebe as informações referidas no primeiro período do n.º 1 do artigo 6.º e enquanto o resultado da oferta não for tornado público ou a oferta não terminar. Os Estados-Membros podem impor a antecipação do momento a partir do qual esta autorização deva ser obtida, por exemplo, logo que o órgão de administração da sociedade visada tomar conhecimento da iminência da oferta.
+
+3. No que respeita às decisões que devam ser tomadas antes do início do período previsto no segundo parágrafo do n.º 2 e que não tenham sido ainda parcial ou totalmente aplicadas, a assembleia-geral de accionistas deve aprovar ou confirmar qualquer decisão que não se insira no quadro normal das actividades da sociedade e cuja aplicação seja susceptível de conduzir à frustração da oferta.
+
+4. Para efeitos de obtenção da autorização prévia, da aprovação ou da confirmação pelos titulares de valores mobiliários, a que se referem os n.º ^s^ 2 e 3, os Estados-Membros podem estabelecer regras que permitam a convocação de uma assembleia-geral de accionistas a curto prazo, na condição de esta assembleia não ocorrer num prazo inferior a duas semanas a contar da data da sua convocação.
+
+5. O órgão de administração da sociedade visada deve elaborar e tornar público um documento de que conste o seu parecer fundamentado sobre a oferta, nomeadamente quanto às repercussões da aplicação da oferta sobre os interesses da sociedade no seu conjunto, incluindo o emprego, e quanto aos planos estratégicos do oferente para a sociedade visada e as suas eventuais repercussões a nível do emprego e dos locais em que a sociedade exerça actividade enunciados no documento de oferta, em conformidade com a alínea i) do n.º 3 do artigo 6.º O órgão de administração da sociedade visada deve apresentar simultaneamente este parecer aos representantes dos trabalhadores da sociedade ou, na sua falta, aos próprios trabalhadores. Se o órgão de administração da sociedade visada receber em tempo oportuno um parecer distinto dos representantes dos trabalhadores quanto às repercussões a nível do emprego, este será apenso ao referido documento.
+
+6. Para os efeitos do n.º 2, sempre que a administração da sociedade obedeça a uma estrutura dualista, entende-se por órgão de administração o conselho de administração e a direcção da sociedade.
