@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1975-02-20 | Decreto-Lei n.º 67/75 |
 | 1975-04-30 | Lei n.º 6/2006 e mais 1 ato |
 | 1976-03-16 | Decreto-Lei n.º 195-A/76 |
+| 1977-07-21 | Decreto-Lei n.º 293/77 |

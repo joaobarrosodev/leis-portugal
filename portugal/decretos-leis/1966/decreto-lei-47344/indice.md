@@ -3658,9 +3658,13 @@
 
 ## Título IV — Da enfiteuse
 
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
+
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
@@ -3678,6 +3682,8 @@
 
 ### Capítulo II — Constituição da enfiteuse
 
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
+
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1497.º — (Princípio geral)](anexo/artigo-1497.md)
@@ -3686,9 +3692,13 @@
 
 ### Capítulo III — Direitos e encargos do senhorio e do enfiteuta
 
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
+
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
@@ -3699,6 +3709,8 @@
 [Artigo 1501.º — (Direitos do enfiteuta)](anexo/artigo-1501.md)
 
 #### Secção II — Pagamento do foro
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
@@ -3713,6 +3725,8 @@
 [Artigo 1506.º — (Solidariedade dos senhorios e dos enfiteutas)](anexo/artigo-1506.md)
 
 #### Secção III — Outros direitos e encargos
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
@@ -3730,6 +3744,8 @@
 
 ### Capítulo IV — Extinção da enfiteuse
 
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
+
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
 [Artigo 1513.º — (Casos de extinção)](anexo/artigo-1513.md)
@@ -3739,6 +3755,8 @@
 [Artigo 1515.º — (Extinção pela falta de pagamento do foro)](anexo/artigo-1515.md)
 
 ### Capítulo V — Disposições transitórias
+
+> Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 233/76 - Diário do Governo n.º 79/1976, Série I de 1976-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1976-500705)
 
 > Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 195-A/76 - Diário do Governo n.º 64/1976, 2º Suplemento, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-1976-415443), em vigor a partir de 1976-03-16
 
@@ -4436,7 +4454,7 @@
 
 [Artigo 1793.º — (Conversão da separação em divórcio)](anexo/artigo-1793.md)
 
-[Artigo 1794.º — (Decisão)](anexo/artigo-1794.md)
+[Artigo 1794.º — (Remissão)](anexo/artigo-1794.md)
 
 [Artigo 1795.º — (Remissão)](anexo/artigo-1795.md)
 
