@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE TARIFAS DAS JUNTAS AUTÓNOMAS DOS PORTOS
 
 ## Título I — Disposições gerais
@@ -406,6 +408,8 @@
 
 ## Título VI — Aluguer de material
 
+[Capítulo único](anexo/capitulo-unico.md)
+
 [Artigo 153.º — Aluguer de material de obras - Taxas](anexo/artigo-0153.md)
 
 [Artigo 154.º — Aluguer de material auxiliar de exploração - Taxas](anexo/artigo-0154.md)
@@ -419,6 +423,8 @@
 [Artigo 158.º — Aluguer para serviços estranhos à exploração portuária](anexo/artigo-0158.md)
 
 ## Título VII — Ocupações
+
+[Capítulo único](anexo/capitulo-unico-2.md)
 
 [Artigo 159.º — Regime de ocupação](anexo/artigo-0159.md)
 
@@ -481,3 +487,9 @@
 ### Capítulo IV — Impressos
 
 [Artigo 181.º — Taxas](anexo/artigo-0181.md)
+
+[1 Nota geral](anexo/1-nota-geral.md)
+
+[2 Nota](anexo/2-nota.md)
+
+[3 Nota](anexo/3-nota.md)
