@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 28/84
+
+Altera o regime em vigor em matéria de infracções antieconómicas e contra a saúde pública
+
+- Identificador: `pt:dre:659911:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1984-34569075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1984/decreto-lei-28-84.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1984-01-20 | Decreto-Lei n.º 28/84 |

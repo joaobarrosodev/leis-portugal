@@ -1,0 +1,3 @@
+###### Artigo 4.º — (Tentativa)
+
+Nos crimes previstos no presente diploma a tentativa é sempre punível.
