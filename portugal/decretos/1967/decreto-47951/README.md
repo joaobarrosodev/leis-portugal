@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-09-21 | Decreto n.º 47951 |
+| 1968-12-07 | Decreto n.º 48751 |

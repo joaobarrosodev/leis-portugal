@@ -6,6 +6,10 @@ Art. 199.º - 1. Transitam para a Escola Nacional de Saúde Pública e de Medici
 
 Art. 200.º Os assuntos do Instituto de Medicina Tropical que se encontravam pendentes à data de 31 de Dezembro do ano findo continuarão a ser tratados com a Escola Nacional de Saúde Pública e de Medicina Tropical.
 
+Art. 201.º (transitório). O pessoal que tem vindo a prestar serviço desde 1 de Janeiro de 1968 deverá ser abonado dos respectivos salários a partir daquela data.
+
+> Aditado pelo/a [Decreto n.º 48751](https://diariodarepublica.pt/dr/detalhe/decreto/48751-1968-262653), publicado em 1968-12-07.
+
 Publique-se e cumpra-se como nele se contém.
 
 Paços do Governo da República, 21 de Setembro de 1967. - AMÉRICO DEUS RODRIGUES THOMAZ - António de Oliveira Salazar - Joaquim Moreira da Silva Cunha - Francisco Pereira Neto de Carvalho.
