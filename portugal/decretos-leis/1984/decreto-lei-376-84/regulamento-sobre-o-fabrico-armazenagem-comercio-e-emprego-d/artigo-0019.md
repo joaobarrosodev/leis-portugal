@@ -1,6 +1,6 @@
 ###### Artigo 19.º — (Concessão da carta de estanqueiro)
 
-1 - Para a obtenção da carta de estanqueiro deverá o interessado dirigir um requerimento, com a assinatura reconhecida, ao presidente da Comissão dos Explosivos, indicando os produtos explosivos ou as matérias perigosas que pretende vender, a sua proveniência e as localizações dos estabelecimentos de venda e de armazenagem ou de carregamento de cartuchos de caça que possui, acompanhado de declarações das entidades fornecedoras, fabricantes e importadores, em que é proposto para venda dos produtos resultantes do seu fabrico ou das suas importações.
+1 - Para a obtenção da carta de estanqueiro deverá o interessado dirigir um requerimento, com a assinatura reconhecida, ao presidente da Comissão dos Explosivos, indicando os produtos explosivos ou as matérias perigosas que pretende vender, a sua proveniência e as localizações dos estabelecimentos de venda e de armazenagem ou de carregamento de cartuchos de caça que possui, acompanhado de declarações das entidades fornecedoras, fabricantes e importadores, em que é proposto para a venda dos produtos resultantes do seu fabrico ou das suas importações.
 
 2 - A Comissão dos Explosivos solicitará ao Comando-Geral da Polícia de Segurança Pública informação sobre a idoneidade do pretendente à carta de estanqueiro e parecer quanto à segurança de ordem pública que o estabelecimento de venda oferece.
 
@@ -13,3 +13,5 @@
 6 - Quando o pretendente à carta de estanqueiro não possua estabelecimento de armazenagem ou oficina de carregamento de cartuchos de caça, poderá solicitar o seu licenciamento no mesmo requerimento em que pede a concessão da carta de estanqueiro, desde que junte os documentos legalmente exigidos para a obtenção da licença para a sua instalação.
 
 7 - Exceptua-se do disposto no número anterior a instalação de paióis permanentes.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31

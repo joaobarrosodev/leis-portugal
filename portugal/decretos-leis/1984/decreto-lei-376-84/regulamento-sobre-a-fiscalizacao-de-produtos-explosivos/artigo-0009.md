@@ -14,10 +14,12 @@ e) Conceder licenças para a aquisição e emprego de explosivos ou de pólvora 
 
 f) Conceder autorizações para os transportes de produtos explosivos ou de matérias perigosas por estrada ou por caminho de ferro, fornecendo a respectiva escolta e providenciando, tanto quanto possível, que tais transportes não se efectuem em ocasiões de grande intensidade de tráfego ou por itinerários que obriguem à travessia de centros populacionais importantes ou de pontes de grande vão, ou à passagem na proximidade de órgãos sensíveis susceptíveis de explosão;
 
-g) Informar a Comissão dos Explosivos sobre a idoneidade das entidades que requerem o licenciamento de estabelecimentos de fabrico ou armazenagem, ou que venham a ser seus proprietários ou concessionários, ou a fazer parte das respectivas administrações, dos indivíduos propostos para o desempenho das funções de técnico responsável, dos novos concessionários de alvarás ou licenças e dos pretendentes à obtenção da carta de estanqueiro;
+g) Informar a Comissão dos Explosivos sobre a idoneidade das entidades que requerem o licenciamento de estabelecimentos de fabrico ou de armazenagem, ou que venham a ser seus proprietários ou concessionários, ou a fazer parte das respectivas administrações, dos indivíduos propostos para o desempenho das funções de técnico responsável, dos novos concessionários de alvarás ou licenças e dos pretendentes à obtenção da carta de estanqueiro;
 
 h) Fiscalizar os registos de entradas e saídas de produtos explosivos ou de matérias perigosas nas fábricas, oficinas, paióis, depósitos ou armazéns;
 
 i) Conceder licenças para o lançamento de foguetes ou a queima de quaisquer outros fogos-de-artifício, indicando os locais mais adequados para a sua execução;
 
 j) Prestar à Comissão dos Explosivos toda a cooperação que por esta lhe seja solicitada.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036)

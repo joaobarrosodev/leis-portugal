@@ -6,7 +6,7 @@
 
 a) A natureza e a quantidade dos produtos explosivos ou das matérias perigosas envolvidas no sinistro;
 
-b) O género de trabalhos que estavam a realizar;
+b) O género de trabalhos que se estavam a realizar;
 
 c) As causas a que se atribui o acidente;
 
@@ -21,3 +21,5 @@ d) As consequências, com indicação dos danos materiais e das vítimas que por
 6 - Nos sinistros ocorridos em minas ou em pedreiras, ou em quaisquer outras actividades de carácter civil em que se empreguem produtos explosivos ou matérias perigosas, o inspector chefe de delegação solicitará a colaboração dos serviços da Direcção-Geral de Geologia e Minas da área respectiva, ou das entidades oficiais ou particulares que superintendam naquelas actividades.
 
 7 - No caso de se averiguar ou presumir que o sinistro se relaciona com qualquer acto criminoso, os autos serão levantados em triplicado e enviado um exemplar ao Ministério Público.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036)

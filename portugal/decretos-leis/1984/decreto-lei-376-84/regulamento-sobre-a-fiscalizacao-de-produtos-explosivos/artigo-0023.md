@@ -4,4 +4,6 @@
 
 2 - Se a Comissão dos Explosivos concluir que houve dolo ou negligência do pessoal responsável, analisará a natureza das infracções cometidas e determinará quais as sanções a aplicar.
 
-3 - O estabelecimento onde se tenha dado um sinistro poderá ser mandado encerrar temporariamente, na sua totalidade ou em parte, se as condições em que ficou a isso o aconselharem; e para a sua reconstrução e introdução das alterações que porventura tiverem sido impostas, deverá o seu proprietário, concessionário ou dirigente administrativo enviar à Comissão dos Explosivos um requerimento, acompanhado do projecto correspondente.
+3 - O estabelecimento onde se tenha dado um sinistro poderá ser mandado encerrar temporariamente, na sua totalidade ou em parte, se as condições em que ficou a isso o aconselharem, e para a sua reconstrução e introdução das alterações que porventura tiverem sido impostas, deverá o seu proprietário, concessionário ou dirigente administrativo enviar à Comissão dos Explosivos um requerimento, acompanhado do projecto correspondente.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036)

@@ -10,4 +10,6 @@ c) Os pára-raios, os extintores de incêndio portáteis, os sistemas de alagame
 
 d) Os meios de transporte a utilizar no interior dos estabelecimentos devem permitir a movimentação dos produtos explosivos ou das matérias perigosas com a segurança indispensável, mesmo os mais sensíveis, não produzindo nestes trepidação, choques ou atritos ou a sua inflamação ou explosão;
 
-e) Os maquinismos e os aparelhos a utilizar, principalmente nos edifícios de fabrico, nos locais de experiências e nos laboratórios, devem estar ligados à terra, com vista a assegurar a sua protecção contra os perigos de electricidade estática.
+e) Os maquinismos e os aparelhos a utilizar, principalmente nos edifícios de fabrico, nos locais de experiências e nos laboratórios, devem estar ligados à terra, com vista a assegurar a sua protecção contra os perigos da electricidade estática.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31

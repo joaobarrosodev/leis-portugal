@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Regulamento sobre o Licenciamento dos Estabelecimentos de Fabrico e de Armazenagem de Produtos Explosivos
 
 ### Capítulo I — Disposições gerais
@@ -85,6 +87,14 @@
 [Anexo I — Produtos explosivos](anexo-i/anexo.md)
 
 [Anexo II — Matérias perigosas](anexo-ii/anexo.md)
+
+[TABELA A](tabela-a/anexo.md)
+
+[TABELA B](tabela-b/anexo.md)
+
+[TABELA C](tabela-c/anexo.md)
+
+## Regulamento sobre o Fabrico, Armazenagem, Comércio e Emprego de Produtos Explosivos
 
 ### Capítulo I — Disposições gerais
 
@@ -174,6 +184,16 @@
 
 [Artigo 40.º — (Entidades competentes para autorizar ou determinar a realização das destruições)](regulamento-sobre-o-fabrico-armazenagem-comercio-e-emprego-d/artigo-0040.md)
 
+[Anexo I — Produtos explosivos](anexo-i-2/anexo.md)
+
+[Anexo II — Matérias perigosas](anexo-ii-2/anexo.md)
+
+[TABELA A — Valor dos emolumentos a pagar em selos fiscais por cada carta de estanqueiro, averbamentos e 2.as vias (artigos 19.º e 24.º).](tabela-a-2/anexo.md)
+
+[TABELA B — Valor das importâncias a depositar pelos pretendentes à cédula de operador e a pagar aos examinadores (artigo 30.º)](tabela-b-2/anexo.md)
+
+## Regulamento sobre a Fiscalização de Produtos Explosivos
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — (Âmbito de aplicação)](regulamento-sobre-a-fiscalizacao-de-produtos-explosivos/artigo-0001.md)
@@ -243,3 +263,7 @@
 [Artigo 30.º — (Interposição de recurso)](regulamento-sobre-a-fiscalizacao-de-produtos-explosivos/artigo-0030.md)
 
 [Artigo 31.º — (Direitos subsidiários)](regulamento-sobre-a-fiscalizacao-de-produtos-explosivos/artigo-0031.md)
+
+[Anexo I — Produtos explosivos](anexo-i-3/anexo.md)
+
+[Anexo II — Matérias perigosas](anexo-ii-3/anexo.md)

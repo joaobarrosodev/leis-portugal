@@ -1,12 +1,12 @@
 ###### Artigo 20.º — (Licenciamento de paióis provisórios fixos)
 
-1 - Para obtenção de licenças para a instalação de paióis provisórios fixos, incluindo os respectivos paiolins fixos, a entidade interessada apresentará, na delegação da Comissão dos Explosivos da área em que pretende executar a sua construção ou adaptação de edifício existente, um requerimento, dirigido ao presidente da Comissão dos Explosivos, com a assinatura reconhecida por notário, mencionando, além da sua pretensão, o proprietário do local a utilizar, acompanhado dos seguintes documentos, com todas as folhas rubricadas:
+1 -Para a obtenção de licenças para a instalação de paióis provisórios fixos, incluindo os respectivos paiolins fixos, a entidade interessada apresentará, na delegação da Comissão dos Explosivos da área em que pretende executar a sua construção ou adaptação de edifício existente, um requerimento, dirigido ao presidente da Comissão dos Explosivos, com a assinatura reconhecida por notário, mencionando, além da sua pretensão, o proprietário do local a utilizar, acompanhado dos seguintes documentos, com todas as folhas rubricadas:
 
 a) Memória descritiva, em duplicado, onde se mencionem os elementos relativos à construção, a natureza dos materiais a empregar, a localização do paiol e do paiolim, o tempo que durará a sua construção, a natureza e a quantidade dos produtos explosivos a armazenar, o fim a que estes se destinam e o período de tempo previsto para a sua utilização;
 
 b) Plantas, alçados e cortes, em duplicado, na escala de 1:100 ou 1:50, do paiol e respectivo paiolim e da casa do guarda;
 
-c) Planta de localização, em duplicado, na escala de 1:2000, abrangendo o terreno circundante até uma distância de 500 m, em que se indiquem a localização do paiol, do paiolim e da casa do guarda, e os edifícios habitados, locais de reunião ou de trabalho, vias de comunicação, linhas aéreas condutoras de energia eléctrica, telegráficas e telefónicas e emissores de ondas hertzianas existentes naquele terreno.
+c) Planta de localização, em duplicado, na escala de 1:2000, abrangendo o terreno circundante até uma distância de 500 m, em que se indiquem a localização do paiol, do paiolim e da casa do guarda, e os edifícios habitados, locais de reunião ou de trabalho, vias de comunicação, linhas aéreas condutoras de energia eléctrica, telegráficas ou telefónicas e emissores de ondas hertzianas existentes naquele terreno.
 
 2 - O requerimento será ainda acompanhado de uma guia comprovativa de haver depositado na tesouraria da Fazenda Pública a importância correspondente, indicada na tabela A anexa a este regulamento, e de uma declaração do proprietário do local, com a assinatura reconhecida por notário, autorizando a sua utilização para a instalação do paiol provisório.
 
@@ -21,3 +21,5 @@ c) Planta de localização, em duplicado, na escala de 1:2000, abrangendo o terr
 7 - O prazo de 2 anos, concedido nos termos do n.º 4 deste artigo para o funcionamento dos paióis provisórios, poderá ser prorrogado por períodos máximos de 1 ano, até uma duração total de 4 anos consecutivos, desde que o interessado requeira, nesse sentido, justificando a razão do pedido, e apresente uma declaração, em papel selado, com a assinatura reconhecida por notário, por cada pedido de prorrogação formulado, em que afirme que o paiol se encontra em bom estado de conservação e em condições de satisfazer do ponto de vista de segurança.
 
 8 - As prorrogações autorizadas serão averbadas no documento da licença e seladas de acordo com o indicado na tabela C anexa a este Regulamento, devendo a sua concessão ser comunicada às entidades referidas no n.º 5 deste artigo.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31

@@ -6,4 +6,6 @@
 
 3 - Todos os edifícios de fabrico ou de armazenagem deverão ter afixadas, no seu interior e próximo da entrada, em posição bem visível, instruções sobre as condições de laboração ou de funcionamento e sobre as normas de segurança a observar, bem como a indicação da natureza e da quantidade máxima dos produtos explosivos ou das matérias perigosas que neles podem existir e os perigos que oferecem.
 
-4 - Com a finalidade de evitar a acumulação de detritos ou de poeiras, todos os edifícios de fabrico ou armazenagem devem ser limpos com frequência e cuidadosamente, para o que devem estar apetrechados com o necessário material de limpeza e dispor de água para lavagem.
+4 - Com a finalidade de evitar a acumulação de detritos ou de poeiras, todos os edifícios de fabrico ou de armazenagem devem ser limpos com frequência e cuidadosamente, para o que devem estar apetrechados com o necessário material de limpeza e dispor de água para lavagem.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31

@@ -2,7 +2,7 @@
 
 1 - O alvará ou a licença, concedidos para a instalação ou funcionamento de estabelecimentos de fabrico ou de armazenagem, caducam quando:
 
-a) O estabelecimento não iniciar a laboração ou ficar em condições de funcionamento nos prazos que lhe forem fixados;
+a) O estabelecimento não iniciar a laboração ou não ficar em condições de funcionamento nos prazos que lhe forem fixados;
 
 b) A laboração ou a utilização do estabelecimento se interromper por um período superior a 2 anos;
 
@@ -25,3 +25,5 @@ h) O concessionário tenha cometido transgressão dos preceitos regulamentares d
 4 - A decisão sobre a caducidade da licença compete ao presidente da Comissão dos Explosivos.
 
 5 - Aprovada a caducidade do alvará ou da licença, a Comissão dos Explosivos determinará ao seu detentor a entrega desse diploma para arquivo ou, quando for necessário, solicitará a sua apreensão à autoridade policial do concelho respectivo.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31

@@ -1,0 +1,3 @@
+## TABELA A — Valor dos emolumentos a pagar em selos fiscais por cada carta de estanqueiro, averbamentos e 2.as vias (artigos 19.º e 24.º).
+
+(ver documento original)

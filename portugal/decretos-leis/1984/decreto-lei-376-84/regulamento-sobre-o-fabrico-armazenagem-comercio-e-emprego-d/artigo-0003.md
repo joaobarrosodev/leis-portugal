@@ -6,6 +6,8 @@
 
 3 - As funções de técnico responsável pela laboração de uma oficina pirotécnica ou de fabrico de pólvora, de rastilho ou de munições de recreio, ou pelo funcionamento de um paiol permanente, podem ser desempenhadas por indivíduos que possuam, pelo menos, a escolaridade obrigatória correspondente ao tempo em que o interessado atingiu a maioridade.
 
-4 - A autorização para o desempenho das funções de técnico responsável só poderá ser concedida pela Comissão dos Explosivos aos indivíduos que tenham sido propostos pelos proprietários ou concessionários dos estabelecimentos em que irão exercer a sua actividade, que obtenham informação favorável do inspector chefe de delegação da Comissão dos Explosivos da área em que se encontra instalado o estabelecimento e que satisfaçam as condições indicadas nos números anteriores deste artigo.
+4 - A autorização para o desempenho das funções de técnico responsável só poderá ser concedida pela Comissão dos Explosivos aos indivíduos que tenham sido propostos pelos proprietários ou concessionários dos estabelecimentos em que irão exercer a sua actividade, que obtenham informação favorável do inspector chefe da delegação da Comissão dos Explosivos da área em que se encontra instalado o estabelecimento e que satisfaçam as condições indicadas nos números anteriores deste artigo.
 
 5 - Os técnicos responsáveis pela laboração de fábricas ou de oficinas de fabrico recebem, respectivamente, as designações de director técnico ou de gerente técnico.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 26/1985, 2º Suplemento, Série I de 1985-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-144036), em vigor a partir de 1985-01-31
