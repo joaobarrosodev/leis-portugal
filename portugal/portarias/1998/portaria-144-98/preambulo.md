@@ -8,31 +8,21 @@ Assim, ao abrigo do disposto no n.º 2 do artigo 8.º do [Decreto-Lei n.º 74/91
 
 Manda o Governo, pelo Ministro da Educação, o seguinte:
 
-1.º São criados na Escola Secundária Especializada de Ensino Artístico de Soares dos Reis os cursos de ensino recorrente a seguir indicados:
+1.º - (Revogado.)
 
-a) Curso Geral de Artes Visuais;
+> Revogado pelo/a [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), publicado em 2004-03-26, com efeitos a partir de 2004-03-31.
 
-b) Curso de Imagem e Comunicação;
+2.º - (Revogado.)
 
-c) Curso de Artes Gráficas;
+> Alterado pelo/a [Portaria n.º 535/2004](https://diariodarepublica.pt/dr/detalhe/portaria/535-2004-270437), publicado em 2004-05-20.
 
-d) Curso de Ourivesaria;
+3.º - (Revogado.)
 
-e) Curso de Cerâmica;
+4.º - (Revogado.)
 
-f) Curso de Equipamento;
+5.º - (Revogado.)
 
-g) Curso de Artes Têxteis.
-
-2.º Os cursos criados pela presente portaria são ministrados por unidades capitalizáveis, de acordo com os planos de estudo que constam dos mapas I, II, III, IV, V, VI e VII anexos ao presente diploma e que dele fazem parte integrante.
-
-3.º A conclusão com aproveitamento do curso referido na alínea a) do n.º 1.º da presente portaria confere um diploma de estudos secundários.
-
-4.º A conclusão com aproveitamento dos cursos referidos nas alíneas b), c), d), e), f) e g) do n.º 1.º confere um diploma de estudos secundários e qualificação profissional de nível III.
-
-5.º Os cursos agora criados funcionam em regime de experiência pedagógica, a implementar no ano lectivo de 1996-1997, devendo respeitar os princípios organizativos e pedagógicos previstos no Despacho n.º 273/ME/92, de 10 de Novembro, com as alterações introduzidas pelo Despacho n.º 41/SEED/94, de 14 de Junho.
-
-6.º A Escola Secundária Especializada de Ensino Artístico de Soares dos Reis elaborará um regulamento interno do funcionamento dos cursos a ser homologado pelo Departamento do Ensino Secundário.
+6.º - (Revogado.)
 
 Ministério da Educação.
 
