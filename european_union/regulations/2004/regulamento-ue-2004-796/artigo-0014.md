@@ -2,9 +2,13 @@
 
 1. As utilizações das superfícies referidas no n.º 2 do artigo 5.º e no artigo 51.º do Regulamento (CE) n.º 1782/2003, bem como no anexo V do mesmo regulamento, e ainda as superfícies utilizadas para a cultura de cânhamo destinado à produção de fibras, caso não devam ser declaradas nos termos do artigo 13.º do presente regulamento, serão declaradas numa rubrica separada do formulário de pedido único.
 
+Além disso, se um Estado-Membro fizer uso da possibilidade prevista no artigo 68.ºA do Regulamento (CE) n.º 1782/2003 para efectuar pagamentos aos agrupamentos de produtores reconhecidos a que se refere o segundo parágrafo do mesmo artigo, o agricultor declarará igualmente as parcelas agrícolas que utilizar no cultivo de lúpulo, numa rubrica separada do formulário de pedido único. Nesse caso, o agricultor indicará ainda no formulário de pedido único o agrupamento de produtores de que for membro.
+
 As utilizações de superfícies que não sejam abrangidas pelos regimes de ajudas previstos nos títulos III e IV do Regulamento (CE) n.º 1782/2003, nem estejam indicadas no anexo V do mesmo regulamento, serão declaradas numa ou mais rubricas «Outras utilizações».
 
 Os Estados-Membros podem determinar que o primeiro e segundo parágrafos não sejam aplicáveis sempre que as autoridades competentes disponham das informações em causa no quadro de outros sistemas de gestão e de controlo que garantam a compatibilidade com o sistema integrado, em conformidade com o artigo 26.º do Regulamento (CE) n.º 1782/2003.
+
+1A. Se, relativamente a um determinado ano, um agricultor não declarar todas as superfícies referidas no n.º 1 e a diferença entre a superfície total declarada no pedido único, por um lado, e a soma da superfície declarada com a superfície total das parcelas não declaradas, por outro, exceder 3 % da superfície declarada, o montante total dos pagamentos directos a esse agricultor relativamente ao ano em causa será reduzido numa percentagem que pode ir até 3 %, dependendo da gravidade da omissão.
 
 2. Em relação ao primeiro ano de aplicação do regime de pagamento único, os Estados-Membros podem derrogar do disposto nos artigos 12.º e 13.º caso os direitos ao pagamento ainda não estejam definitivamente estabelecidos na última data fixada para a apresentação do pedido único.
 

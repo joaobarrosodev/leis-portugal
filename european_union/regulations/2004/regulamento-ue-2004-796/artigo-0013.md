@@ -1,6 +1,6 @@
 ###### Artigo 13º — Requisitos especificamente aplicáveis ao pedido único
 
-1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE [([^16])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr16-L_2004141PT.01001801-E0016), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
+1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE ([^20^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0016)), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
 
 Caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os referidos rótulos ou documentos devem ser apresentados até 30 de Junho.
 
@@ -36,4 +36,6 @@ b) A indicação das espécies semeadas em cada parcela;
 
 c) A indicação da quantidade de semente certificada produzida, expressa em quintais com uma casa decimal; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a 15 de Junho do ano seguinte ao da colheita;
 
-d) Uma cópia dos documentos comprovativos de que as quantidades de sementes referidas foram oficialmente certificadas; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a 31 de Maio do ano seguinte ao da colheita.
+d) Uma cópia dos documentos comprovativos de que as quantidades de sementes referidas foram oficialmente certificadas; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a [**►M1**](http://publications.europa.eu/resource/celex/32005R0239) 15 de Junho**◄** do ano seguinte ao da colheita.
+
+9. No caso dos pedidos relativos à ajuda complementar ao lúpulo prevista no artigo 68.ºA do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma indicação das superfícies correspondentes.

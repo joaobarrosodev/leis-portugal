@@ -4,7 +4,7 @@
 
 a) No momento do carregamento, verificar-se-á se todos os bovinos são identificados por marcas auriculares. Além disso, pelo menos 10 % dos bovinos sujeitos a essa verificação serão individualmente controlados quanto à sua identificação;
 
-b) No momento da saída do território comunitário: — sempre que um selo aduaneiro oficial tenha sido aposto ao meio de transporte, verificar-se-á se o selo permanece inalterado. Se assim for, só será realizado um controlo por amostragem se existirem dúvidas quanto à regularidade do carregamento, — sempre que não tenha sido aposto um selo aduaneiro oficial ao meio de transporte ou quando um selo aduaneiro esteja danificado, pelo menos 50 % dos bovinos que tenham sido individualmente controlados no momento do carregamento serão novamente controlados.
+b) No momento da saída do território comunitário:
 
 — sempre que um selo aduaneiro oficial tenha sido aposto ao meio de transporte, verificar-se-á se o selo permanece inalterado. Se assim for, só será realizado um controlo por amostragem se existirem dúvidas quanto à regularidade do carregamento,
 

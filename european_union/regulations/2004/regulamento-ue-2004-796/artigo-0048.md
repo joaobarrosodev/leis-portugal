@@ -4,7 +4,7 @@
 
 O relatório deve dividir-se nas seguintes partes:
 
-a) Uma parte geral que contenha, nomeadamente, as seguintes informações: i) O agricultor seleccionado para o controlo *in loco*; ii) As pessoas presentes; iii) Se a visita foi anunciada ao agricultor e, em caso afirmativo, o período decorrido entre esse anúncio e o controlo;
+a) Uma parte geral que contenha, nomeadamente, as seguintes informações:
 
 i) O agricultor seleccionado para o controlo *in loco*;
 
@@ -12,7 +12,7 @@ ii) As pessoas presentes;
 
 iii) Se a visita foi anunciada ao agricultor e, em caso afirmativo, o período decorrido entre esse anúncio e o controlo;
 
-b) Uma parte que indique separadamente os controlos efectuados relativamente a cada um dos actos e normas e que contenha, nomeadamente, as seguintes informações: i) Os requisitos e normas submetidos ao controlo *in loco*; ii) A natureza e a extensão dos controlos efectuados; iii) As averiguações; iv) Os actos e normas relativamente aos quais foram detectados incumprimentos;
+b) Uma parte que indique separadamente os controlos efectuados relativamente a cada um dos actos e normas e que contenha, nomeadamente, as seguintes informações:
 
 i) Os requisitos e normas submetidos ao controlo *in loco*;
 
@@ -22,7 +22,7 @@ iii) As averiguações;
 
 iv) Os actos e normas relativamente aos quais foram detectados incumprimentos;
 
-c) Uma parte que contenha uma avaliação da importância do incumprimento relativamente a cada acto e/ou norma, com base nos critérios «gravidade», «extensão», «permanência» e «reiteração», em conformidade com o n.º 1 do artigo 7.º do Regulamento (CE) n.º 1782/2003, com uma indicação de quaisquer factores que possam levar a um aumento ou diminuição da redução a aplicar. Se as disposições relativas ao requisito ou norma em questão previrem uma margem de tolerância que permita suspender a actuação contra o incumprimento, o relatório deve conter indicação desse facto. O mesmo se aplica se o Estado-Membro conceder um período para o cumprimento de uma nova norma, conforme referido no n.º 3 do artigo 5.º do Regulamento (CE) nº 1257/1999 do Conselho, de 17 de Maio de 1999, relativo ao apoio do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA) ao desenvolvimento rural e que altera e revoga determinados regulamentos [([^19])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr19-L_2004141PT.01001801-E0019), ou um período para o cumprimento de normas mínimas pelos jovens agricultores, conforme referido no n.º 2 do artigo 4.º do Regulamento (CE) n.º 445/2002 da Comissão, de 26 de Fevereiro de 2002, que estabelece as regras de execução do Regulamento (CE) n.º 1257/1999 do Conselho relativo ao apoio do Fundo Europeu de Orientação e Garantia Agrícola (FEOGA) ao desenvolvimento rural [([^20])](http://publications.europa.eu/resource/cellar/b3b0963f-025f-4584-9eef-50f49fc3507d.0010.03/DOC_1#ntr20-L_2004141PT.01001801-E0020).
+c) Uma parte que contenha uma avaliação da importância do incumprimento relativamente a cada acto e/ou norma, com base nos critérios «gravidade», «extensão», «permanência» e «reiteração», em conformidade com o n.º 1 do artigo 7.º do Regulamento (CE) n.º 1782/2003, com uma indicação de quaisquer factores que possam levar a um aumento ou diminuição da redução a aplicar.
 
 2. O agricultor será informado dos incumprimentos detectados.
 

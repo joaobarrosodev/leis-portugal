@@ -6,10 +6,16 @@ No entanto, o organismo pagador pode, com base na avaliação apresentada pela a
 
 2. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a vários actos ou normas do mesmo domínio abrangido pela condicionalidade, esses casos serão, para efeitos da fixação da redução em conformidade com o n.º 1, considerados como um incumprimento.
 
-3. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a diferentes domínios abrangidos pela condicionalidade, o processo de fixação da redução estabelecido no n.º 1 será aplicado individualmente a cada incumprimento. As percentagens de reduções resultantes serão adicionadas. A redução máxima não excederá, porém, 5 % do montante global referido no n.º 1.
+3. Se tiver sido determinado mais do que um caso de incumprimento relativamente a diferentes domínios abrangidos pela condicionalidade, o processo de fixação da redução estabelecido no n.º 1 será aplicado individualmente a cada incumprimento.
+
+Todavia, o incumprimento de uma norma que seja igualmente um requisito será considerado um incumprimento.
+
+As percentagens de redução resultantes serão adicionadas. Todavia, a redução máxima não excederá, porém, 5 % do montante global referido no n.º 1.
 
 4. Sem prejuízo dos casos de incumprimento deliberado em conformidade com o artigo 67.º, quando tiverem sido determinados incumprimentos reiterados, a percentagem fixada em conformidade com o n.º 1 no que diz respeito ao primeiro incumprimento será, em relação à primeira reiteração, multiplicada por três. Para esse efeito, o organismo pagador determinará, no caso de essa percentagem ter sido fixada em conformidade com o n.º 2, qual a percentagem que teria sido aplicada ao primeiro incumprimento do requisito ou norma em questão.
 
 Caso se verifiquem subsequentemente reiterações, o resultado da redução calculada para a reiteração precedente será, em cada uma das vezes, multiplicado por três. A redução máxima não excederá, porém, 15 % do montante global referido no n.º 1.
 
-Quando for atingido o valor máximo de 15 %, a autoridade competente informará o agricultor em causa de que, se o mesmo incumprimento for determinado novamente, se considerará que o agricultor agiu deliberadamente, na acepção do artigo 67.º. Se for subsequentemente detectado um novo incumprimento, a percentagem de redução a aplicar será determinada pelo produto por três do resultado do produto anterior, se for caso disso, antes da aplicação da limitação a 15 % prevista na última frase do segundo parágrafo.
+Quando for atingido o valor máximo de 15 %, o organismo pagador informará o agricultor em causa de que, se o mesmo incumprimento for determinado novamente, se considerará que o agricultor agiu deliberadamente, nos termos do artigo 67.º. Se for subsequentemente detectado um novo incumprimento, a percentagem de redução a aplicar será determinada pelo produto por três do resultado do produto anterior, se for caso disso, antes da aplicação da limitação a 15 % prevista na última frase do segundo parágrafo.
+
+5. Se for determinada uma repetição de um incumprimento juntamente com outro incumprimento ou com a repetição de outro incumprimento, as percentagens de redução resultantes serão adicionadas. Sem prejuízo do terceiro parágrafo do n.º 4, a redução máxima não excederá, porém, 15 % do montante global referido no n.º 1.
