@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Actualização da remuneração mínima garantida](artigo-0009.md)
 
-[Artigo 10.º — Regime contra-ordenacional](artigo-0010.md)
+[Artigo 10.º — Contra-ordenações](artigo-0010.md)
 
 [Artigo 11.º — Disposições gerais e transitórias](artigo-0011.md)
 
