@@ -1,3 +1,5 @@
-###### ARTIGO 86.º — (Exercício do cargo)
+###### Artigo 86.º — (Exercício do cargo)
 
-Aos membros da assembleia distrital aplica-se, com as necessárias adaptações, o preceituado no artigo 47.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 5/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1991-693782), publicado em 1991-01-08.

@@ -1,5 +1,5 @@
-###### ARTIGO 84.º — (Periodicidade das sessões)
+###### Artigo 84.º — (Periodicidade das sessões)
 
-1. A assembleia distrital terá, anualmente, três sessões ordinárias, em Março, Julho e Dezembro.
+(Revogado.)
 
-2. A assembleia reunirá extraordinariamente por iniciativa do seu presidente ou a requerimento de um quarto dos seus membros, não podendo, neste caso, o presidente recusar a convocatória.
+> Revogado pelo/a [Decreto-Lei n.º 5/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1991-693782), publicado em 1991-01-08.

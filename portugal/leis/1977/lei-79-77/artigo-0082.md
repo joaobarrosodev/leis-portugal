@@ -1,5 +1,5 @@
-###### ARTIGO 82.º — (Órgãos)
+###### Artigo 82.º — (Órgãos)
 
-1. Enquanto não estiverem instituídas as regiões, subsistirá a divisão distrital.
+(Revogado.)
 
-2. Haverá em cada distrito uma assembleia distrital, com funções deliberativas, e um conselho distrital.
+> Revogado pelo/a [Decreto-Lei n.º 5/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1991-693782), publicado em 1991-01-08.

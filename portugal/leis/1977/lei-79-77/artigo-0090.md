@@ -1,5 +1,5 @@
-###### ARTIGO 90.º — (Reuniões)
+###### Artigo 90.º — (Reuniões)
 
-1. O conselho distrital reunirá por iniciativa do governador civil ou da assembleia distrital.
+(Revogado.)
 
-2. O conselho elaborará relatórios da sua actividade, que serão presentes à assembleia distrital nas suas reuniões ordinárias.
+> Revogado pelo/a [Decreto-Lei n.º 5/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1991-693782), publicado em 1991-01-08.

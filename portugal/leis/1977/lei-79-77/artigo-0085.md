@@ -1,3 +1,5 @@
-###### ARTIGO 85.º — (Duração das sessões)
+###### Artigo 85.º — (Duração das sessões)
 
-As sessões não poderão ter duração superior a três dias, salvo prorrogação deliberada pela assembleia, que, no entanto, não poderá exceder igual período.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 5/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1991-693782), publicado em 1991-01-08.
