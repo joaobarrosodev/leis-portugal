@@ -8,6 +8,12 @@ A taxa do imposto de comércio e indústria não poderá exceder 10 por cento da
 
 § 3.º Sobre o imposto de comércio e indústria incidirá um adicional, para o Estado, de 8 por cento, não sendo devido selo de conhecimento.
 
+§ 4.º As empresas que exerçam mais do que uma actividade passível de contribuição industrial e que beneficiem, em relação a qualquer delas, de isenção do imposto de comércio e indústria ou de taxa especial na liquidação deste imposto, deverão apresentar na secretaria da câmara, até 31 de Dezembro, declaração em que indiquem o rendimento total obtido no ano anterior e a respectiva discriminação pelas diferentes actividades exercidas, bem como cópias das declarações apresentadas nas repartições de finanças, para efeito de liquidação do imposto do Estado. O imposto será calculado com base na colecta da contribuição industrial e na declaração do contribuinte, corrigível esta com elementos fornecidos pela fiscalização, ou só nestes elementos, na falta de declaração.
+
+A falta da declaração será punida com multa de 500$00 a 5000$00.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 37573 - Diário do Governo n.º 216/1949, Série I de 1949-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37573-1949-265736)

@@ -66,7 +66,7 @@
 
 [Artigo 4.º](anexo-codigo-administrativo/artigo-0004.md)
 
-[Artigo 5.º — Os distritos podem ser de 1.ª, 2.ª e 3.ª ordem.](anexo-codigo-administrativo/artigo-0005.md)
+[Artigo 5.º — Os distritos podem ser de 1.ª e 2.ª ordem.](anexo-codigo-administrativo/artigo-0005.md)
 
 [Artigo 6.º](anexo-codigo-administrativo/artigo-0006.md)
 
@@ -1297,6 +1297,8 @@
 [Artigo 487.º](anexo-codigo-administrativo/artigo-0487.md)
 
 [Artigo 488.º](anexo-codigo-administrativo/artigo-0488.md)
+
+[Artigo 488.º-A](anexo-codigo-administrativo/artigo-0488-a.md)
 
 [Artigo 489.º](anexo-codigo-administrativo/artigo-0489.md)
 

@@ -20,6 +20,10 @@ e) Os inspectores ou subinspectores administrativos com mais de cinco anos de se
 
 § 4.º Aos concursos de provimento dos lugares de secretários de governos civis, chefes de secretarias, agentes do Ministério Público junto das auditorias e, bem assim, dos que envolvam exercício de funções de autoridade só podem ser admitidos candidatos do sexo masculino.
 
+§ 5.º Não poderão ser admitidos aos concursos de provimento de lugares de chefia os funcionários que tiverem habilitações inferiores ao 2.º ciclo dos liceus ou equivalente, bem como os que, embora com essas habilitações, tiverem menos de cinco anos de bom e efectivo serviço no quadro geral administrativo ou em quadros privativos, salvo se forem diplomados com curso superior.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 30/70 - Diário do Governo n.º 13/1970, Série I de 1970-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236), em vigor a partir de 1970-01-01
+
 > Alterado pelo/a [Decreto-Lei n.º 48430 - Diário do Governo n.º 140/1968, Série I de 1968-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48430-1968-272236)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

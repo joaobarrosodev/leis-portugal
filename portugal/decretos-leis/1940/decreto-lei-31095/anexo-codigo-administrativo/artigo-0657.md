@@ -7,3 +7,5 @@ O pessoal menor, especializado e operário é obrigado a prestar quarenta e oito
 § 2.º As horas extraordinárias de trabalho devidamente autorizado serão remuneradas àparte, nos termos das leis vigentes para os empregados ou operários.
 
 § 3.º O pessoal militarizado terá horário especial.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 30/70 - Diário do Governo n.º 13/1970, Série I de 1970-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236), em vigor a partir de 1970-01-01

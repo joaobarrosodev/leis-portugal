@@ -1,6 +1,6 @@
 ###### Artigo 99.º
 
-Nos concelhos de Lisboa e Pôrto dependem de deliberação tomada em reünião da câmara:
+Nos concelhos de Lisboa e Porto dependem de deliberação tomada em reunião da câmara:
 
 1.º A aprovação de posturas ou regulamentos policiais;
 
@@ -14,7 +14,7 @@ Nos concelhos de Lisboa e Pôrto dependem de deliberação tomada em reünião d
 
 6.º A aprovação do plano de urbanização e expansão;
 
-7.º A realização de obras públicas cujo valor exceda 3:000 contos;
+7.º A realização de obras públicas cujo valor exceda 7500 contos;
 
 8.º O pedido ao Govêrno da declaração da utilidade pública e urgência das expropriações;
 
@@ -33,3 +33,5 @@ Nos concelhos de Lisboa e Pôrto dependem de deliberação tomada em reünião d
 15.º A organização interna dos serviços municipais.
 
 § único. Nas posturas e regulamentos policiais poderá ser cominada a pena de multa até 2.500$00.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)

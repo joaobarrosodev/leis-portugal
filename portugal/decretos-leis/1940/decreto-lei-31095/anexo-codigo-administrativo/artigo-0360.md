@@ -4,7 +4,7 @@ As obras serão de preferência feitas por empreitada e, em todos os casos, prec
 
 § 1.º Poderão ser feitas por administração directa:
 
-1.º As obras municipais cujo valor não exceda 100 contos, as paroquiais cujo valor não exceda 20 contos e as distritais de valor inferior a 50 contos;
+1.º As obras municipais e distritais cujo valor não exceda 250 contos ou, em Lisboa e no Porto, 500 contos, e as paroquiais de valor inferior a 50 contos;
 
 2.º As obras de construção e grande reparação, quando haja extrema urgência;
 
@@ -14,8 +14,10 @@ As obras serão de preferência feitas por empreitada e, em todos os casos, prec
 
 5.º As obras para que o corpo administrativo disponha de materiais, direcção e mão de obra fornecida pelo seu pessoal ordinário, desde que não tenha de fazer novas aquisições ou admissões e os projectos sejam devidamente aprovados.
 
-§ 2.º As obras a que se refere o n.º 1.º, quando de valor superior a metade das importâncias nêle fixadas só poderão ser adjudicadas precedendo consulta a três empreiteiros, pelo menos.
+§ 2.º As obras a que se refere o n.º 1.º do § anterior, quando de valor superior a metade das importâncias nele fixadas e não realizadas por administração directa, só poderão ser adjudicadas mediante concurso limitado.
 
-§ 3.º Não poderão fazer-se desdobramentos de empreitadas que no conjunto atinjam verba superior à fixada no corpo dêste artigo.
+§ 3.º Não poderão fazer-se desdobramentos de trabalhos da mesma obra cujo valor, no conjunto, atinja verba superior à fixada no n.º 1.º do § 1.º deste artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

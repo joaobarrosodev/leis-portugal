@@ -1,10 +1,10 @@
 ###### Artigo 100.º
 
-Carecem da aprovação do Govêrno, para se tornarem executórias, as deliberações:
+Carecem de aprovação do Governo, para se tomarem executórias, as deliberações:
 
 1.º Que revistam a forma de postura ou regulamento relativo à polícia sanitária;
 
-2.º Que impliquem a realização de obras públicas cujo valor exceda 3:000 contos;
+2.º Que impliquem a realização de obras públicas cujo valor exceda 25000 contos;
 
 3.º Que concedam serviços públicos ou obras públicas de valor superior a 5:000 contos;
 
@@ -23,6 +23,8 @@ Carecem da aprovação do Govêrno, para se tornarem executórias, as deliberaç
 § 2.º Se dentro do prazo de trinta dias, contados da data da entrada no Ministério competente do processo devidamente organizado, não fôr publicada portaria concedendo ou negando a aprovação pedida, considerar-se-á aprovada a deliberação quanto à matéria dos n.os 1.º, 2.º, 3.º e 4.º
 
 § 3.º A aprovação tutelar pode ser concedida ou negada no todo ou em parte e sob condição suspensiva ou resolutiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 48890 - Diário do Governo n.º 53/1969, Série I de 1969-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48890-1969-525232)
 

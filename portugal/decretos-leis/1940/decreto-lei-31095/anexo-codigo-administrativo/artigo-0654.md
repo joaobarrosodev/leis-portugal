@@ -1,5 +1,5 @@
 ###### Artigo 654.º
 
-O prazo de duração dos contratos será de um ano, sucessivamente renovável por períodos de igual duração.
+Ao provimento por contrato aplica-se o disposto nos §§ 1.º e 2.º do artigo 469.º
 
-§ único. Consideram-se tàcitamente reconduzidos os contratados que não sejam avisados da denúncia três meses antes do têrmo do período de duração do contrato.
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 30/70 - Diário do Governo n.º 13/1970, Série I de 1970-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236), em vigor a partir de 1970-01-01

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1940-12-31 | Decreto-Lei n.º 31095 |
 | 1967-11-13 | Decreto-Lei n.º 47935 |
 | 1970-01-01 | Decreto-Lei n.º 30/70 |
+| 1972-01-01 | Decreto-Lei n.º 614/71 |
