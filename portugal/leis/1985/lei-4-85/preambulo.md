@@ -1,5 +1,7 @@
 A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 167.º, alínea g), e 169.º, n.º 2, da Constituição, o seguinte:
 
+> Alterado pelo/a [Lei n.º 26/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/26-1995-434629), em vigor a partir de 1995-10-27
+
 > Alterado pelo/a [Lei n.º 102/88 - Diário da República n.º 196/1988, Série I de 1988-08-25](https://diariodarepublica.pt/dr/detalhe/lei/102-1988-379726), em vigor a partir de 1988-10-18
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 16/87 - Diário da República n.º 125/1987, Série I de 1987-06-01](https://diariodarepublica.pt/dr/detalhe/lei/16-1987-421861), em vigor a partir de 1987-07-01
