@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-11-04 | Decreto-Lei n.º 48024 |
+| 1974-09-07 | leis-portugal (ato por identificar) |
