@@ -16,8 +16,10 @@ b) A cuidar dos doentes com oportunidade e de forma adequada à situação;
 
 c) A cumprir as orientações emitidas pelas ARS.
 
-3 - O SNS não pode celebrar contratos ou convenção com pessoas colectivas privadas que sejam titulares de casas de saúde, clínicas, laboratórios farmacêuticos e unidades de diagnóstico, tratamento e reabilitação em que qualquer profissional de saúde do SNS detenha, directa ou indirectamente, por si mesmo ou conjuntamente com o cônjuge, ascendentes ou descendentes, participação superior a 10% no respectivo capital ou exerça funções de gerência ou direcção.
+3 - (Revogado).
 
-4 - Os contratos ou convenções devem ser precedidos da realização de concurso público.
+4 - (Revogado).
 
-5 - As instituições e serviços integrantes do SNS não podem celebrar contratos com sociedades em que um seu funcionário exerça funções de gerência ou direcção ou detenha, directa ou indirectamente, por si mesmo ou conjuntamente com o cônjuge, ascendentes ou descendentes, participação superior a 10% no respectivo capital.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 97/98 - Diário da República n.º 91/1998, Série I-A de 1998-04-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1998-174849), em vigor a partir de 1998-04-23
