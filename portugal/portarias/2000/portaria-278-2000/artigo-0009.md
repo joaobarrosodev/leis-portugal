@@ -6,22 +6,22 @@
 
 a) Certidão do registo comercial da entidade produtora;
 
-b) Currículo dos autores;
+b) Declarações comprovativas da regular situação do requerente perante a administração fiscal e a segurança social;
 
 c) Currículo do produtor, quando for o caso;
 
-d) Sinopse desenvolvida;
+d) Currículo dos autores;
 
-e) Outros elementos considerados relevantes para a apreciação da candidatura;
+e) Conceito de produção com descrição das características do filme e sua aplicabilidade técnica e artística;
 
-f) Caracterização das personagens;
+f) Sinopse desenvolvida;
 
-g) Indicação das técnicas a utilizar;
+g) Registo da obra na Inspecção-Geral das Actividades Culturais (IGAC);
 
 h) Contratos celebrados com o autor e com o autor de obra preexistente, se for o caso, em conformidade com o disposto no Código do Direito de Autor e Direitos Conexos;
 
-i) Registo da sinopse na Inspecção-Geral das Actividades Culturais;
-
-j) Declarações comprovativas da regular situação do requerente perante a administração fiscal e a segurança social.
+i) Apresentação gráfica.
 
 3 - Não há lugar à apresentação dos documentos mencionados nas alíneas a) e c) do número anterior quando o pedido for apresentado pelo autor.
+
+> Alterado pelo/a [Portaria n.º 730-A/2004](https://diariodarepublica.pt/dr/detalhe/portaria/730-a-2004-230340), publicado em 2004-06-24.

@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Decisão](artigo-0013.md)
 
+[Artigo 13.º-A — Condições de atribuição do apoio financeiro](artigo-0013-a.md)
+
 [Artigo 14.º — Desistência do apoio financeiro](artigo-0014.md)
 
 [Artigo 15.º — Acordo de apoio financeiro](artigo-0015.md)
