@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Norma geral](artigo-0002.md)
 
-[Artigo 3.º — Desenvolvimento do calendário escolar](artigo-0003.md)
+[Artigo 3.º — Calendário escolar](artigo-0003.md)
 
 [Artigo 4.º — Matrículas, renovação de matrículas e transferências](artigo-0004.md)
 
