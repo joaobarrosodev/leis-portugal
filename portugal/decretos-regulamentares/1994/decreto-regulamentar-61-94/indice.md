@@ -237,3 +237,5 @@
 [Artigo 89.º — Gabinete do Combate à Droga do Ministério da Justiça](artigo-0089.md)
 
 [Artigo 90.º — Norma revogatória](artigo-0090.md)
+
+[Assinatura](assinatura.md)
