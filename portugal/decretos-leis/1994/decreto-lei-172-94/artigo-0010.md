@@ -6,4 +6,6 @@ ou a suplemento de residência
 
 2 - Durante o período de colocação do militar, o direito a alojamento ou a suplemento de residência caduca a partir do momento em que aquele deixe de dispor de residência habitual, em casa própria ou do seu cônjuge, desde que não separados judicialmente de pessoas e bens, ou por qualquer deles arrendada, em localidade distanciada de mais de 30 km do local onde foi colocado, mas nunca antes de decorridos dois anos desde o momento da aquisição do direito.
 
-3 - Em qualquer caso, o direito a suplemento de residência caduca decorridos cinco anos desde o dia em que o militar se apresenta para iniciar funções.
+3 - Em qualquer caso, o direito a suplemento de residência caduca decorridos cinco anos desde o dia em que o militar se apresenta para iniciar funções, mantendo-se ele colocado dentro dos limites do mesmo concelho ou em local distanciado destes limites menos de 30 km.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 60/95 - Diário da República n.º 83/1995, Série I-A de 1995-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1995-230519), em vigor a partir de 1995-04-12
