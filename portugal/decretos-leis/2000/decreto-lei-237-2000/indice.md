@@ -44,7 +44,7 @@
 
 [Artigo 14.º — Penalizações](artigo-0014.md)
 
-[Artigo 15.º — Ensaios e testes](artigo-0015.md)
+[Artigo 15.º — Ensaios comunitários](artigo-0015.md)
 
 [Artigo 16.º — Livre comercialização](artigo-0016.md)
 
@@ -71,3 +71,5 @@
 [Artigo 25.º — Normas regulamentares](artigo-0025.md)
 
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
+
+[Assinatura](anexo/assinatura.md)

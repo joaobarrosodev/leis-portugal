@@ -1,15 +1,25 @@
-###### Artigo 15.º — Ensaios e testes
+###### Artigo 15.º — Ensaios comunitários
 
-1 - A DGPC poderá efectuar testes ou ensaios nacionais em amostras de materiais de propagação em comercialização no País, com o objectivo de avaliar a conformidade deste material com o disposto no presente diploma e de harmonizar os métodos de controlo oficial.
+1 - Os ensaios e testes comparativos comunitários têm por objectivo harmonizar os métodos técnicos de análise dos materiais de propagação de plantas ornamentais e de verificar se estes cumprem as normas definidas no presente diploma e no respectivo regulamento técnico de aplicação, nomeadamente as de carácter fitossanitário.
 
-2 - Segundo procedimento comunitário adequado e com a mesma finalidade dos ensaios ou testes previstos no n.º 1, poderá ser decidido pela Comissão Europeia:
+2 - Os Estados membros devem realizar no País ensaios e eventualmente testes de controlo a posteriori em amostras daqueles materiais, para verificar se estes cumprem as normas definidas no presente diploma e no respectivo regulamento técnico de aplicação, nomeadamente as de carácter fitossanitário, podendo a Comissão organizar inspecções a estes ensaios, a efectuar por representantes dos Estados membros e da Comissão.
 
-a) Organizar inspecções aos ensaios previstos no n.º 1, a efectuar por representantes dos Estados membros e da Comissão Europeia;
+3 - Podem, também, ser efectuados na Comunidade, em Estados membros a designar pela Comissão, ensaios e testes comparativos comunitários para o controlo a posteriori de amostras daqueles materiais em comercialização no espaço comunitário, para verificar se estes cumprem as normas definidas no presente diploma e no respectivo regulamento técnico de aplicação, nomeadamente as de carácter fitossanitário.
 
-b) Realizar ensaios ou testes comunitários e organizar as inspecções destes ensaios, a efectuar por representantes dos Estados membros e da Comissão Europeia.
+4 - As amostras a submeter a ensaios e testes, para além das amostras dos lotes de materiais de propagação produzidos em cada Estado membro, podem também incluir amostras colhidas nos lotes de materiais:
 
-3 - Dos ensaios e testes referidos no n.º 2 são elaborados relatórios, que serão enviados à Comissão Europeia e apresentados ao Comité Permanente dos Materiais de Propagação de Plantas Ornamentais, segundo procedimento comunitário adequado.
+a) Provenientes de países terceiros;
 
-4 - Da presença de organismos nocivos abrangidos pelo Decreto-Lei n.º 14/99, de 12 de Janeiro, em plantas de amostras submetidas aos ensaios ou testes referidos no n.º 2, será notificado o Comité Fitossanitário Permanente da Comissão Europeia pela Comissão Europeia.
+b) Destinados ao modo de produção biológico;
 
-5 - Os ensaios e testes referidos nos n.os 1 e 2 poderão incidir igualmente sobre material de propagação proveniente de países terceiros.
+c) Destinados a contribuir para a preservação da diversidade genética.
+
+5 - Compete à Comissão tomar as medidas necessárias para a realização dos ensaios e testes, informar o Comité Permanente de Materiais de Propagação e Plantas Ornamentais das disposições técnicas sobre a sua realização e sobre a apresentação de resultados e, sempre que surjam problemas a nível fitossanitário, do facto dar conhecimento ao Comité Fitossanitário Permanente.
+
+6 - Dentro dos limites das dotações anuais estabelecidas pela autoridade orçamental, a Comunidade contribui financeiramente para a realização dos ensaios e testes referidos nos n.os 2 e 3.
+
+7 - O Comité Permanente de Materiais de Propagação e Plantas Ornamentais define quais os ensaios e testes que podem beneficiar de ajuda financeira e estabelece as normas pormenorizadas para a sua concessão.
+
+8 - Os ensaios e testes referidos n.os 2 e 3, se realizados no País, apenas podem ser executados pela DGPC ou por pessoas colectivas agindo sob a responsabilidade da DGPC.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2004 - Diário da República n.º 18/2004, Série I-A de 2004-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2004-608181), em vigor a partir de 2004-01-23
