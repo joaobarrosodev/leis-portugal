@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitas ao regime cinegético especial as propriedades integradas no totalidade da freguesia de Ribafria, concelho de Alenquer, com uma área total de 919,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Ribafria, município de Alenquer, com a área de 757,3510 ha.
+
+> Alterado pelo/a [Portaria n.º 595/97](https://diariodarepublica.pt/dr/detalhe/portaria/595-1997-142971), publicado em 1997-08-05.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 595/97](https://diariodarepublica.pt/dr/detalhe/portaria/595-1997-142971), publicado em 1997-08-05.
 
 2.º Nesta área, até ao dia 31 de Maio de 2003, é concessionada à Associação de Caçadores da Freguesia de Aldeia Gavinha (registo na Direcção-Geral das Florestas n.º 3.630.90) a exploração de uma zona de caça associativa (processo n.º 558 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Março de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/04/083b00/19451945.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/179b00/40664067.pdf)
