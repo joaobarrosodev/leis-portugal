@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-11-23 | Decreto-Lei n.º 48699 |
+| 1982-09-08 | Decreto-Lei n.º 217/76 e mais 1 ato |
