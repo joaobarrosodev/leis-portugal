@@ -10,6 +10,8 @@ Manda o Governo da República Portuguesa, pelos Ministros das Finanças e do Pla
 
 2.º Aquela empresa inscreverá nos seus orçamentos anuais as verbas necessárias ao pagamento das amortizações e juros do empréstimo.
 
-3.º Se, à data de celebração do contrato, tiverem sido legalmente alteradas as taxas de juro para empréstimo a prazo idêntico ao constante desta portaria (oito anos), ficará autorizada a empresa a celebrar o contrato, estipulando a taxa de juro que nessa data vigorar.
+3.º Se, à data da celebração do contrato, tiverem sido legalmente alteradas as taxas de juro para empréstimo a prazo idêntico ao constante desta portaria (10 anos), ficará autorizada a empresa a celebrar o contrato, estipulando a taxa de juro que nessa data vigorar.
+
+> Alterado pelo/a [Portaria n.º 148/82](https://diariodarepublica.pt/dr/detalhe/portaria/148-1982-601085), publicado em 1982-02-02.
 
 Ministérios das Finanças e do Plano e dos Transportes e Comunicações, 12 de Agosto de 1981. - Pelo Ministro das Finanças e do Plano, Mário Martins Adegas, Secretário de Estado do Tesouro. - Pelo Ministro dos Transportes e Comunicações, Carlos Alberto Paiva Parreira, Secretário de Estado das Comunicações.
