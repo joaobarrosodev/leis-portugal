@@ -10,9 +10,11 @@ Legenda nos painéis de sinalização
 
 Estes painéis devem ser tapados ou retirados logo que os veículos estejam descarregados; nos transportes internacionais abrangidos pelo ADR não têm qualquer legenda.
 
-Inscrição numérica nos painéis em veículos cisternas e em contentores-cisternas
+Inscrições numéricas nos painéis em veículos-cisternas e em contentores-cisternas
 
-3 - No caso de transportes em veículos-cisternas ou em contentores-cisternas de alguns produtos, como os peróxidos orgânicos líquidos, o fósforo branco ou amarelo, o sódio e o potássio, as soluções de cloratos de sódio, de potássio ou de cálcio e as soluções de clorito de sódio, os painéis referidos no número anterior deverão ter, em vez da legenda «Perigo de explosão», uma inscrição constituída por dois conjuntos de algarismos em conformidade com o constante no apêndice III, obrigatória quer nos transportes internos quer nos internacionais.
+3 - No caso de transportes em veículos-cisternas ou em contentores-cisternas de alguns produtos, como o tetranitrometano, o clorato de sódio sólido, os peróxidos orgânicos líquidos, o fósforo branco ou amarelo, o fósforo branco fundido, o sódio e o potássio, as soluções de cloratos de sódio, de potássio ou de cálcio, as soluções aquosas concentradas e quentes de nitrato de amónio e as soluções de clorito de sódio, os painéis referidos no número anterior deverão ter, em vez da legenda «Perigo de explosão», uma inscrição constituída por dois conjuntos de algarismos em conformidade com o constante no apêndice III, obrigatória quer nos transportes internos quer nos internacionais.
+
+> Alterado pelo/a [Portaria n.º 367/86](https://diariodarepublica.pt/dr/detalhe/portaria/367-1986-228002), publicado em 1986-07-17.
 
 Etiquetas nos veículos-cisternas, nos contentores-cisternas e nos restantes veículos
 

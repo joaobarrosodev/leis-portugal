@@ -10,4 +10,6 @@ Não aceitação para transporte de sais de amónio ou suas misturas, tetranitro
 
 Condições de aceitação para transporte
 
-4 - Só podem ser aceites para transporte os produtos explosivos das classes 1-a, 1-b ou 1-c e as matérias perigosas referidas no artigo 3.º, cujas designações estejam incluídas nos apêndices I e II; exceptuam-se desta norma as matérias comburentes que, embora não constando no apêndice II, podem ser admitidas ao transporte, desde que estejam incluídas nas designações genéricas mencionadas na alínea d) do n.º 1 do artigo 3.º e não estejam abrangidas pelo disposto nos n.os 1 e 2 anteriores.
+4 - Com excepção dos produtos explosivos classificados nos grupos de compatibilidade A, L ou K, cujo transporte terrestre é proibido, segundo o disposto no n.º 2 do artigo 2.º, só podem ser aceites para transporte os produtos explosivos das classes 1-a, 1-b ou 1-c e as matérias perigosas referidas no artigo 3.º cujas designações constem nos apêndices I e II; não são abrangidas por esta norma as matérias comburentes que, embora não se encontrando mencionadas no apêndice II; podem ser admitidas também ao transporte, desde que não estejam abrangidas pelo disposto nos n.os 1 e 2 deste artigo e estejam incluídas nas designações genéricas constantes da alínea f) do n.º 1 do artigo 3.º
+
+> Alterado pelo/a [Portaria n.º 367/86](https://diariodarepublica.pt/dr/detalhe/portaria/367-1986-228002), publicado em 1986-07-17.

@@ -4,40 +4,54 @@
 
 Classe 1-a - Substâncias explosivas:
 
-1.ª categoria - Pólvoras negras.
+1.ª categorias - Pólvoras negras.
 
-2.ª categoria - Pólvoras sem fumo.
+2.ª categoria - Pólvoras sem fumo e outras substâncias deflagrantes.
 
-3.ª categoria - Dinamites e explosivos análogos.
+3.ª categoria - Propergóis sólidos.
 
-4.ª categoria - Explosivos dificilmente inflamáveis.
+4.ª categoria - Explosivos para trabalhos de desmonte.
 
-5.ª categoria - Nitroceluloses humedecidas (com mais de 12,6% de azoto); nitroceluloses plastificadas (com menos de 12,6% de azoto e menos de 18% de plastificante).
+5.ª categoria - Explosivos dificilmente inflamáveis.
 
-6.ª categoria - Peróxidos orgânicos (não fleumatizados).
+6.ª categoria - Nitroglicerinas, nitroceluloses e análogos.
+
+7.ª categoria - Explosivos iniciadores.
 
 Classe 1-b - Objectos carregados de substâncias explosivas:
 
-1.ª categoria - Detonadores e análogos.
+1.ª categoria - Dispositivos de iniciação.
 
-2.ª categoria - Munições espoletadas.
+2.ª categoria - Cargas propulsoras.
 
 3.ª categoria - Munições não espoletadas.
 
-4.ª categoria - Objectos com fósforo ou com outras substâncias inflamáveis.
+4.ª categoria - Munições espoletadas.
 
-5.ª categoria - Mechas rápidas e cordões detonantes.
+5.ª categoria - Munições com propergol líquido ou com líquido ou gel inflamáveis.
 
-6.ª categoria - Objectos com pequena carga.
+6.ª categoria - Munições sem carga detonante.
 
-Classe 1-c - Artifícios pirotécnicos:
+7.ª categoria - Objectos pirofóricos, hidroactivos ou com líquidos hipergólicos.
 
-1.ª categoria - Inflamadores.
+Classe 1-c - Artifícios, pirotécnicos:
 
-2.ª categoria - Brinquedos pirotécnicos.
+1.ª categoria - Inflamadores (não detonantes).
 
-3.ª categoria - Fogos de artifício.
+2.ª categoria - Fogos de artifício.
 
-Peróxidos orgânicos não fleumatizados
+3.ª categoria - Artifícios de sinalização.
 
-2 - Sob a designação geral de peróxidos orgânicos (não fleumatizados) consideram-se os peróxidos que, no estado seco ou associados a pequenas quantidades de dissolvente ou de fleumatizante, são susceptíveis de originar reacções explosivas, normalmente do tipo detonante.
+4.ª categoria - Objectos para uso técnico.
+
+5.ª categoria - Munições iluminantes, incendiárias, fumígenas ou lacrimogéneas.
+
+6.ª categoria - Munições incendiárias ou fumígenas com fósforo brando.
+
+7.ª categoria - Munições tóxicas.
+
+Produtos explosivos não aceites para transporte
+
+2 - Os produtos explosivos da 7.ª categoria de cada uma das classes 1-a, 1-b ou 1-c não são aceites para transporte terrestre.
+
+> Alterado pelo/a [Portaria n.º 367/86](https://diariodarepublica.pt/dr/detalhe/portaria/367-1986-228002), publicado em 1986-07-17.

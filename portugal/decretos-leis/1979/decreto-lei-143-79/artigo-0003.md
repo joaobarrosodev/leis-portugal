@@ -4,15 +4,19 @@
 
 a) Os metais alcalinos, alcalino-terrosos ou suas ligas;
 
-b) Os metais em pó, como o alumínio, o zinco, o magnésio e o zircónio ou suas misturas;
+b) Os metais em pó, como o alumínio, o zinco, o magnésio, o níquel, o zircónio e o titânio ou suas misturas;
 
 c) O fósforo branco ou amarelo e o fósforo vermelho;
 
-d) As matérias comburentes, como os cloratos, os percloratos, os cloritos, os nitratos, os peróxidos e os permanganatos, de metais alcalinos ou alcalino-terrosos, os percloratos e os nitratos de amónio, ou suas misturas; o tetranitrometano e os nitritos inorgânicos;
+d) O carvão vegetal em pó e o enxofre;
 
-e) As nitroceluloses humedecidas (com menos de 12,6% de azoto) e as nitroceluloses plastificadas (com menos de 12,6% de azoto e com, pelo menos, 18% de plastificante);
+e) As nitroceluloses humedecidas (com menos de 12,6% de azoto), as nitroceluloses plastificadas (com menos de 12,6% de azoto e com, pelo menos, 18% de plastificante) e os nitroderivados mono e dinitrados (mononitrometano e mononitroetano; mononitronaftaleno, mononitrobenzeno e dinitrobenzeno comercial; mononitrotolueno e dinitrotolueno comercial);
 
-f) Os peróxidos orgânicos (fleumatizados).
+f) As matérias comburentes, como os cloratos, os percloratos, os cloritos, os nitratos, os peróxidos e os permanganatos, especialmente os de metais alcalinos ou alcalino-terrosos, os percloratos e os nitratos de amónio, ou suas misturas (entre as quais os adubos nitrados), o tetranitrometano e os nitritos inorgânicos;
+
+g) Os peróxidos orgânicos (fleumatizados).
+
+> Alterado pelo/a [Portaria n.º 367/86](https://diariodarepublica.pt/dr/detalhe/portaria/367-1986-228002), publicado em 1986-07-17.
 
 Peróxidos orgânicos fleumatizados
 
