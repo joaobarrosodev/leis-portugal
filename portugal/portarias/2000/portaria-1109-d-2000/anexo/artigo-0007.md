@@ -20,10 +20,12 @@ h) Cumpram, à data da apresentação da candidatura, as normas comunitárias re
 
 i) Assumam o compromisso de produzir os produtos objecto do projecto de acordo com as regras de produção constantes do respectivo caderno de especificações ou de documento equiparado, durante um período mínimo de cinco anos, obrigando-se também a indicar na rotulagem a menção valorizadora a que têm direito;
 
-j) Tenham concluído todos os projectos aprovados anteriormente no âmbito do presente Regulamento ou do Regulamento de Aplicação da Medida n.º 2 do Programa AGRO, bem como da Portaria n.º 193/98, de 23 de Março.
+j) Tenham concluído todos os projectos aprovados anteriormente no âmbito do presente capítulo ou do Regulamento de Aplicação da Medida n.º 2 do Programa AGRO.
 
 2 - O disposto na alínea b) do n.º 1 não se aplica às entidades que, até à data de apresentação da candidatura, não tenham desenvolvido qualquer actividade, ou esta se revele insuficiente a uma análise fundamentada da viabilidade económica, bem como aos empresários em nome individual sem contabilidade organizada, casos em que deve ser demonstrado que se encontra assegurado o financiamento nos termos previstos na alínea j) do n.º 1 do artigo 8.º
 
 3 - O disposto na alínea e) do n.º 1 não se aplica às entidades cujo acto de constituição tenha ocorrido nos 90 dias anteriores à apresentação da candidatura.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1051/2003 - Diário da República n.º 221/2003, Série I-B de 2003-09-24](https://diariodarepublica.pt/dr/detalhe/portaria/1051-2003-494066), em vigor a partir de 2003-09-29.
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 946-B/2001 - Diário da República n.º 177/2001, 2º Suplemento, Série I-B de 2001-08-01](https://diariodarepublica.pt/dr/detalhe/portaria/946-b-2001-289609), em vigor a partir de 2001-08-06.

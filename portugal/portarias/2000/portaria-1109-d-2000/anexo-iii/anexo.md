@@ -64,6 +64,10 @@ b) As despesas relativas à realização de acções de controlo e certificaçã
 
 c) As despesas relativas à alínea c), subalínea ii), do quadro anterior, em que o montante máximo elegível será majorado em 25% por cada produto de natureza diferente ou modo de produção diferenciado adicional envolvido na candidatura;
 
-d) As despesas relativas à alínea e) do quadro constante do n.º 2, em que o montante máximo elegível se aplica por produto de natureza diferente ou modo de produção diferenciado.
+d) As despesas relativas à alínea e) do quadro constante do n.º 2, em que o montante máximo elegível se aplica por produto de natureza diferente ou modo de produção diferenciado;
+
+e) As despesas relativas a acções para o reforço da capacidade de acesso aos mercados, quando promovidas pelos beneficiários referidos no n.º 2 do artigo 13.º, casos em que os montantes máximos para cada período de três anos, mencionados na alínea c) do quadro constante do número anterior, se aplicam às candidaturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1051/2003 - Diário da República n.º 221/2003, Série I-B de 2003-09-24](https://diariodarepublica.pt/dr/detalhe/portaria/1051-2003-494066), em vigor a partir de 2003-09-29.
 
 > Alterado pelo/a Anexo do/a [Portaria n.º 946-B/2001 - Diário da República n.º 177/2001, 2º Suplemento, Série I-B de 2001-08-01](https://diariodarepublica.pt/dr/detalhe/portaria/946-b-2001-289609), em vigor a partir de 2001-08-06.

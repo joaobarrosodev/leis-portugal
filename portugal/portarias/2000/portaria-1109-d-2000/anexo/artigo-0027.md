@@ -12,6 +12,8 @@ a) Tratando-se do exercício de actividades sujeitas a licenciamento industrial,
 
 b) Tratando-se de actividades não sujeitas a licenciamento industrial, ser detentor da licença de ocupação e, se for caso disso, da respectiva licença sanitária, devendo também ser detentor de comprovativo de que as instalações estão em conformidade com a legislação ambiental.
 
-5 - Poderá ser exigida a prestação de garantias a favor do IFADAP para segurança do reembolso das ajudas atribuídas.
+5 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento das ajudas, nos termos e condições previstos no artigo 52.º do Regulamento (CE) n.º 445/2002, da Comissão, de 26 de Fevereiro.
 
-6 - Poderão ser estabelecidos contratualmente mecanismos de adiantamento das ajudas.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1051/2003 - Diário da República n.º 221/2003, Série I-B de 2003-09-24](https://diariodarepublica.pt/dr/detalhe/portaria/1051-2003-494066), em vigor a partir de 2003-09-29.
