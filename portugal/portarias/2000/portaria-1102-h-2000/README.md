@@ -1,0 +1,16 @@
+# Portaria n.º 1102-H/2000
+
+Aprova o Regulamento da Pesca por Arte de Emalhar
+
+- Identificador: `pt:dre:284925:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-107716330)
+- Registo no leis-portugal: `data/portugal/portarias/2000/portaria-1102-h-2000.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2000-11-22 | Portaria n.º 1102-H/2000 |
