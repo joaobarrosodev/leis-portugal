@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1968-01-08 | Declaração |
 | 1968-12-08 | Decreto-Lei n.º 48725 |
 | 1982-11-29 | Decreto-Lei n.º 458-B/82 |
+| 1986-08-27 | Decreto-Lei n.º 254/86 |
