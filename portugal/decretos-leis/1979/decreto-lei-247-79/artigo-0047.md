@@ -8,8 +8,10 @@
 
 a) Técnicos de exploração estagiários que tenham obtido aproveitamento no respectivo Estágio;
 
-b) Mediante provas práticas de entre adjuntos de exploração com, pelo menos, três anos de funções e que tenham adquirido a licenciatura adequada.
+b) Mediante provas práticas de entre adjuntos de exploração com, pelo menos, 3 anos de funções e que tenham adquirido a licenciatura adequada, ou possuidores de carta de capitão da marinha mercante.
 
-4 - Os técnicos de exploração estagiários serão providos mediante provas práticas de entre indivíduos habilitados com a licenciatura adequada, sendo condição de preferência possuírem experiência ou formação complementar para as funções a que se destinam.
+4 - Os técnicos de exploração estagiários serão providos mediante provas práticas de entre indivíduos habilitados com a licenciatura adequada ou possuidores de carta de capitão da marinha mercante, sendo condição de preferência possuírem experiência ou formação complementar para as funções a que se destinam.
 
 5 - O estágio a que se refere o número anterior terá a duração de dois anos.
+
+> Alterado pelo/a [Decreto-Lei n.º 5/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1985-622289), publicado em 1985-01-07.
