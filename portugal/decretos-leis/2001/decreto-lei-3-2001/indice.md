@@ -96,6 +96,8 @@
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista das matérias referidas no artigo 7.º](anexo-i/anexo.md)
 
 [Anexo II — Organização do exame para obtenção de capacidade profissional](anexo-ii/anexo.md)

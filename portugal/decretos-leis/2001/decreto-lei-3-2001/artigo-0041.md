@@ -8,4 +8,6 @@ b) Os artigos 51.º e 52.º do Regulamento de Transportes em Automóveis, aprova
 
 c) A Portaria n.º 959/87, de 26 de Dezembro.
 
-2 - Até 31 de Dezembro de 2001 permanece em vigor o disposto na Portaria n.º 959/87, de 26 de Dezembro, na parte aplicável ao transporte de passageiros em veículos de mercadorias.
+2 - Até 31 de Dezembro de 2002 permanece em vigor o disposto na Portaria n.º 959/87, de 26 de Dezembro, na parte aplicável ao transporte de passageiros em veículos de mercadorias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/2002 - Diário da República n.º 85/2002, Série I-A de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2002-303390), em vigor a partir de 2002-04-16
