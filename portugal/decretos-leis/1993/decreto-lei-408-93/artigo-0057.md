@@ -4,7 +4,7 @@ São revogados pelo presente diploma:
 
 a) Os artigos 1.º a 15.º, 17.º a 26.º, 28.º, 29.º, 37.º e 39.º a 45.º do [Decreto-Lei n.º 363/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-1978-326736), de 28 de Novembro;
 
-b) Os artigos 1.º a 30.º, 32.º, 37.º, 38.º, 40.º, 43.º, 44.º, 46.º, 47.º, as alíneas a) e b) do n.º 1 do artigo 48.º, o artigo 49.º, as alíneas b) e d) do artigo 50.º e os artigos 51.º, 54.º a 66.º, 69.º, 70.º, 77.º a 79.º, 82.º, 89.º, 95.º, 98.º a 109.º e 111.º a 114.º do [Decreto Regulamentar n.º 42/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/42-1983-493271), de 20 de Maio;
+b) Os artigos 1.º a 30.º, 32.º, 37.º, 38.º, 40.º, 43.º, 44.º, 46.º, 47.º, as alíneas a) e b) do n.º 1 do artigo 48.º, o artigo 49.º, as alíneas b) e d) do artigo 50.º e os artigos 51.º, 54.º a 66.º, 69.º, 70.º, 77.º a 79.º, 82.º, 89.º, 95.º, 98.º a 104.º, 105.º, excepto o n.º 1, alínea a), 106.º a 109.º e 111.º a 114.º do [Decreto Regulamentar n.º 42/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/42-1983-493271), de 20 de Maio;
 
 c) Os artigos 1.º a 12.º, o n.º 2 do artigo 13.º e os artigos 14.º a 32.º e 41.º a 51.º do [Decreto Regulamentar n.º 54/80](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/54-1980-461617), de 30 de Setembro;
 
@@ -39,3 +39,15 @@ Mapa anexo a que se refere o n.º 4 do artigo 38.º
 Quadro de pessoal dirigente e chefia tributária da DGCI
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1993/12/290a00/69286943.pdf)
+
+Alteração ao quadro do pessoal dirigente e de chefia tributária da DGCI (Portaria n.º 225/95): são abatidos os lugares incluídos nos mapas I e II anexos à portaria:
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/03/073b00/16631665.pdf)
+
+Alteração ao quadro do pessoal dirigente e de chefia tributária da DGCI (Portaria n.º 515/95): são abatidos os lugares incluídos no mapa anexo à portaria:
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/05/126b00/34273428.pdf)
+
+> Alterado pelo/a [Portaria n.º 225/95](https://diariodarepublica.pt/dr/detalhe/portaria/225-1995-172965), publicado em 1995-03-27.
+
+> Alterado pelo/a [Portaria n.º 515/95](https://diariodarepublica.pt/dr/detalhe/portaria/515-1995-527389), publicado em 1995-05-31.

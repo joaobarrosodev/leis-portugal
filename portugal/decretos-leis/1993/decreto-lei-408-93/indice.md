@@ -64,9 +64,9 @@
 
 [Artigo 31.º — Serviço Regional de Informática do Norte](artigo-0031.md)
 
-[Artigo 32.º — Serviços distritais](artigo-0032.md)
+[Artigo 32.º — Direcções distritais de finanças e direcções de finanças](artigo-0032.md)
 
-[Artigo 33.º — Estrutura das direcções distritais de finanças](artigo-0033.md)
+[Artigo 33.º — Estrutura das direcções distritais de finanças e direcções de finanças](artigo-0033.md)
 
 [Artigo 34.º — Competências das divisões das direcções distritais de finanças](artigo-0034.md)
 
@@ -76,11 +76,11 @@
 
 [Artigo 37.º — Estrutura das repartições de finanças](artigo-0037.md)
 
-[Artigo 38.º — Quadro de pessoal](artigo-0038.md)
+[Artigo 38.º — Quadros de pessoal](artigo-0038.md)
 
-[Artigo 39.º — Directores distritais de finanças e directores de finanças](artigo-0039.md)
+[Artigo 39.º — Subdirectores-gerais e directores de serviços](artigo-0039.md)
 
-[Artigo 40.º — Directores de serviços](artigo-0040.md)
+[Artigo 40.º — Directores distritais de finanças e directores de finanças](artigo-0040.md)
 
 [Artigo 41.º — Chefes de divisão](artigo-0041.md)
 
@@ -111,16 +111,6 @@
 [Artigo 54.º — Pessoal dirigente](artigo-0054.md)
 
 [Artigo 55.º — Alterações de legislação](artigo-0055.md)
-
-[Artigo 4.º — Mobilidade](artigo-0004-2.md)
-
-[Artigo 9.º — Progressão](artigo-0009-2.md)
-
-[Artigo 10.º — Funções de coordenação](artigo-0010-2.md)
-
-[Artigo 52.º — Nomeação](artigo-0052-2.md)
-
-[Artigo 2.º — Funcionários das câmaras municipais](artigo-0002-2.md)
 
 [Artigo 56.º — Disposição transitória](artigo-0056.md)
 
