@@ -1,0 +1,5 @@
+###### Artigo 51.º — Medidas suplementares e assistência mútua entre Estados-Membros
+
+1. Os Estados-Membros tomarão as medidas suplementares necessárias para a correcta execução do presente Regulamento e prestar-se-ão a assistência mútua necessária para efeitos dos controlos previstos no presente Regulamento. A este respeito, os Estados-Membros, quando o presente Regulamento não previr reduções e exclusões adequadas, podem prever sanções nacionais adequadas contra produtores ou outros participantes na comercialização, tais como matadouros ou associações, implicados no processo de concessão de ajudas, a fim de assegurar o cumprimento das exigências de controlo, tais como o actual registo dos efectivos da exploração, ou a observância dos deveres de comunicação.
+
+2. Na medida do necessário ou das exigências previstas, os Estados-Membros prestar-se-ão assistência mútua para assegurar a eficácia dos controlos e a verificação da autenticidade dos documentos apresentados e/ou a exactidão dos dados comunicados.

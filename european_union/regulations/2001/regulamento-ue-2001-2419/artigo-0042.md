@@ -1,0 +1,3 @@
+###### Artigo 42.º — Declarações e certificados falsos emitidos por matadouros
+
+No que diz respeito às declarações ou certificados emitidos por matadouros em relação com o prémio ao abate nos termos do artigo 35.o do Regulamento (CE) n.o 2342/1999, se se verificar que um matadouro emitiu uma declaração ou um certificado falsos por negligência grave ou deliberadamente, o Estado-Membro aplicará as sanções nacionais adequadas. Se tais irregularidades forem verificadas uma segunda vez, será retirado ao matadouro em causa, pelo período de pelo menos um ano, o direito de emitir declarações ou certificados para efeitos do prémio.
