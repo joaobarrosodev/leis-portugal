@@ -1,11 +1,11 @@
-###### Artigo 6º
+###### Artigo 6.º
 
-1. A Comissão é assistida por um comité composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+1. A Comissão é assistida por um Comité.
 
-2. O representante da Comissão submete à apreciação do comité um projecto das medidas a tomar. O comité emite o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. O parecer é emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado que institui a Comunidade Económica Europeia, para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no seio do comité, os votos dos representantes dos Estados-membros serão sujeitos à ponderação definida no mesmo artigo. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.o e 7.o da Decisão 1999/468/CE ([3](http://publications.europa.eu/resource/cellar/35c13a7f-f45e-4e12-a869-c4875763fbd1.0018.02/DOC_1#E0003)), tendo-se em conta o disposto no seu artigo 8.o
 
-3. A Comissão adopta medidas que são imediatamente aplicáveis. Todavia, se tais medidas não forem conformes ao parecer emitido pelo comité, elas serão imediatamente comunicadas pela Comissão ao Conselho. Neste caso:
+O prazo previsto no n.o 3 do artigo 4.o da Decisão 1999/468/CE é de três meses.
 
-- a Comissão difere a aplicação das medidas que aprovou por um prazo que será fixado em cada acto a adoptar pelo Conselho, mas que não poderá em nenhum caso ultrapassar três meses a partir da data da comunicação,
+3. O Comité aprovará o seu regulamento interno.
 
-- o Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto no travessão anterior.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31989L0130:PT:NOT)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-02-21 | Directiva 89/130/CEE, Euratom do Conselho de 13 de Fevereiro de 1989 |
+| 2003-11-20 | leis-portugal (ato por identificar) |
