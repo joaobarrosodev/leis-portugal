@@ -13,3 +13,5 @@ b) Não pôde, sem que tal se possa imputar a culpa sua, participar no processo 
 4 - Antes da decisão, poderá o tribunal, com a concordância do representante do Ministério Público, revogar a ordem de apreensão sempre que se afigure que os custos do processo possam ser claramente desproporcionados.
 
 5 - Da decisão do tribunal cabe recurso para a relação, segundo os termos da presente lei, quando o valor do objecto exceda 50000$00.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1990-01-15

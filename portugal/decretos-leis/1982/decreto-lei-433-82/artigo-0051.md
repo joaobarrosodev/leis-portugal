@@ -1,7 +1,7 @@
-###### Artigo 51.º — (Processo de advertência)
+###### Artigo 51.º — Admoestação
 
-1 - Em caso de contra-ordenação ligeira poderão as autoridades administrativas competentes decidir-se por uma advertência acompanhada da exigência do pagamento de uma soma pecuniária nunca superior a 500$00.
+1 - Quando a reduzida gravidade da infracção e da culpa do agente o justifique, pode a entidade competente limitar-se a proferir uma admoestação.
 
-2 - Este processo só terá lugar quando o arguido, informado do direito de o recusar, com ele se conformar e se dispuser a pagar a respectiva soma pecuniária imediatamente ou no prazo de 5 dias.
+2 - A admoestação é proferida por escrito, não podendo o facto voltar a ser apreciado como contra-ordenação.
 
-3 - Nos casos referidos nos n.os 1 e 2 não pode o facto voltar a ser apreciado e sancionado como contra-ordenação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

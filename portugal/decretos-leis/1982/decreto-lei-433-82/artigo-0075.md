@@ -4,6 +4,8 @@
 
 2 - A decisão do recurso poderá:
 
-a) Alterar a decisão do tribunal recorrido sem qualquer vinculação aos termos e ao sentido da decisão recorrida;
+a) Alterar a decisão do tribunal recorrido sem qualquer vinculação aos termos e ao sentido da decisão recorrida, salvo o disposto no artigo 72.º-A;
 
 b) Anulá-la e devolver o processo ao tribunal recorrido.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

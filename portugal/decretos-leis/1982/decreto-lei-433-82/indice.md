@@ -52,25 +52,31 @@
 
 [Artigo 21.º — (Sanções acessórias)](artigo-0021.md)
 
-[Artigo 22.º — (Princípio da subsidiariedade da apreensão)](artigo-0022.md)
+[Artigo 21.º-A — Pressupostos da aplicação das sanções acessórias](artigo-0021-a.md)
 
-[Artigo 23.º — (Apreensão do valor)](artigo-0023.md)
+[Artigo 22.º — Perda de objectos perigosos](artigo-0022.md)
 
-[Artigo 24.º — (Efeitos de apreensão)](artigo-0024.md)
+[Artigo 23.º — Perda do valor](artigo-0023.md)
 
-[Artigo 25.º — (Apreensão independente de coima)](artigo-0025.md)
+[Artigo 24.º — Efeitos da perda](artigo-0024.md)
 
-[Artigo 26.º — (Indemnização)](artigo-0026.md)
+[Artigo 25.º — Perda independente de coima](artigo-0025.md)
+
+[Artigo 26.º — Objectos pertencentes a terceiro](artigo-0026.md)
 
 ### Capítulo IV — Prescrição
 
 [Artigo 27.º — (Prescrição do procedimento)](artigo-0027.md)
+
+[Artigo 27.º-A — Suspensão da prescrição](artigo-0027-a.md)
 
 [Artigo 28.º — (Interrupção da prescrição)](artigo-0028.md)
 
 [Artigo 29.º — (Prescrição da coima)](artigo-0029.md)
 
 [Artigo 30.º — (Suspensão da prescrição da coima)](artigo-0030.md)
+
+[Artigo 30.º-A — Interrupção da prescrição da coima](artigo-0030-a.md)
 
 [Artigo 31.º — (Prescrição das sanções acessórias)](artigo-0031.md)
 
@@ -92,7 +98,7 @@
 
 [Artigo 37.º — (Conflitos de competência)](artigo-0037.md)
 
-[Artigo 38.º — (Competência do Ministério Público e das entidades competentes para instrução criminal)](artigo-0038.md)
+[Artigo 38.º — Autoridades competentes em processo criminal](artigo-0038.md)
 
 [Artigo 39.º — (Competência do tribunal)](artigo-0039.md)
 
@@ -108,7 +114,7 @@
 
 [Artigo 44.º — (Testemunhas)](artigo-0044.md)
 
-[Artigo 45.º — (Exame dos autos)](artigo-0045.md)
+[Artigo 45.º — Consulta dos autos](artigo-0045.md)
 
 [Artigo 46.º — (Comunicação de decisões)](artigo-0046.md)
 
@@ -118,13 +124,15 @@
 
 [Artigo 48.º — (Da polícia e dos agentes de fiscalização)](artigo-0048.md)
 
+[Artigo 48.º-A — Apreensão de objectos](artigo-0048-a.md)
+
 [Artigo 49.º — (Identificação pelas autoridades administrativas e policiais)](artigo-0049.md)
 
-[Artigo 50.º — (Direito de audição do arguido)](artigo-0050.md)
+[Artigo 50.º — Direito de audição e defesa do arguido](artigo-0050.md)
 
 [Artigo 50.º-A — Pagamento voluntário](artigo-0050-a.md)
 
-[Artigo 51.º — (Processo de advertência)](artigo-0051.md)
+[Artigo 51.º — Admoestação](artigo-0051.md)
 
 [Artigo 52.º — (Deveres das testemunhas e peritos)](artigo-0052.md)
 
@@ -134,17 +142,17 @@
 
 [Artigo 55.º — (Recurso das medidas das autoridades administrativas)](artigo-0055.md)
 
-[Artigo 56.º — (Processo realizado pelas autoridades competentes para a instrução criminal)](artigo-0056.md)
+[Artigo 56.º — Processo realizado pelas autoridades competentes para o processo criminal](artigo-0056.md)
 
 [Artigo 57.º — (Extensão da acusação à contra-ordenação)](artigo-0057.md)
 
-[Artigo 58.º — (Decisão de aplicação da coima)](artigo-0058.md)
+[Artigo 58.º — Decisão condenatória](artigo-0058.md)
 
 ### Capítulo IV — Recurso e processo judiciais
 
 [Artigo 59.º — (Forma e prazo)](artigo-0059.md)
 
-[Artigo 60.º — (Renúncia ao recurso)](artigo-0060.md)
+[Artigo 60.º — Contagem do prazo para impugnação](artigo-0060.md)
 
 [Artigo 61.º — (Tribunal competente)](artigo-0061.md)
 
@@ -156,6 +164,8 @@
 
 [Artigo 65.º — (Marcação da audiência)](artigo-0065.md)
 
+[Artigo 65.º-A — Retirada da acusação](artigo-0065-a.md)
+
 [Artigo 66.º — (Direito aplicável)](artigo-0066.md)
 
 [Artigo 67.º — (Participação do arguido na audiência)](artigo-0067.md)
@@ -166,9 +176,11 @@
 
 [Artigo 70.º — (Participação das autoridades administrativas)](artigo-0070.md)
 
-[Artigo 71.º — (Retirada da acusação e do recurso)](artigo-0071.md)
+[Artigo 71.º — Retirada do recurso](artigo-0071.md)
 
 [Artigo 72.º — (Prova)](artigo-0072.md)
+
+[Artigo 72.º-A — Proibição da reformatio in pejus](artigo-0072-a.md)
 
 [Artigo 73.º — (Decisões judiciais que admitem recurso)](artigo-0073.md)
 
@@ -186,7 +198,7 @@
 
 ### Capítulo VI — Caso julgado e revisão
 
-[Artigo 79.º — (Alcance do caso julgado)](artigo-0079.md)
+[Artigo 79.º — Alcance da decisão definitiva e do caso julgado](artigo-0079.md)
 
 [Artigo 80.º — (Admissibilidade da revisão)](artigo-0080.md)
 
@@ -196,7 +208,7 @@
 
 ### Capítulo VII — Processos especiais
 
-[Artigo 83.º — (Processo de apreensão)](artigo-0083.md)
+[Artigo 83.º — Processo de apreensão](artigo-0083.md)
 
 [Artigo 84.º — (Processo autónomo de apreensão)](artigo-0084.md)
 
@@ -212,6 +224,8 @@
 
 [Artigo 89.º — (Da execução)](artigo-0089.md)
 
+[Artigo 89.º-A — Prestação de trabalho a favor da comunidade](artigo-0089-a.md)
+
 [Artigo 90.º — (Extinção e suspensão da execução)](artigo-0090.md)
 
 [Artigo 91.º — (Tramitação)](artigo-0091.md)
@@ -220,11 +234,11 @@
 
 [Artigo 92.º — (Princípios gerais)](artigo-0092.md)
 
-[Artigo 93.º — (Do imposto de justiça)](artigo-0093.md)
+[Artigo 93.º — Da taxa de justiça](artigo-0093.md)
 
 [Artigo 94.º — (Das custas)](artigo-0094.md)
 
-[Artigo 95.º — (Impugnação das custas)](artigo-0095.md)
+[Artigo 95.º — Impugnação das custas](artigo-0095.md)
 
 ### Capítulo X — Disposição final
 

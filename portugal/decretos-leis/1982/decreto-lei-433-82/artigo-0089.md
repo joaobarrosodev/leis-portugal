@@ -2,8 +2,10 @@
 
 1 - O não pagamento em conformidade com o disposto no artigo anterior dará lugar à execução, que será promovida, perante o tribunal competente, segundo o artigo 61.º, salvo quando a decisão que dá lugar à execução tiver sido proferida pela relação, caso em que a execução poderá também promover-se perante o tribunal da comarca do domicílio do executado.
 
-2 - A execução será promovida pelo representante do Ministério Público junto do tribunal competente e obedecerá aos termos da execução por custas, aplicando-se, devidamente adaptado, o disposto no artigo 640.º do Código de Processo Penal.
+2 - A execução é promovida pelo representante do Ministério Público junto do tribunal competente, aplicando-se, com as necessárias adaptações, o disposto no Código de Processo Penal sobre a execução da multa.
 
 3 - Quando a execução tiver por base uma decisão da autoridade administrativa, esta remeterá os autos ao representante do Ministério Público competente para promover a execução.
 
-4 - O disposto neste artigo aplica-se, com as devidas adaptações, à sanção pecuniária prevista no artigo 52.º, n.º 2, bem como às sanções acessórias que obriguem ao pagamento de uma importância pecuniária.
+4 - O disposto neste artigo aplica-se, com as necessárias adaptações, às sanções acessórias, salvo quanto aos termos da execução, aos quais é aplicável o disposto sobre a execução de penas acessórias em processo criminal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

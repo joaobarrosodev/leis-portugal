@@ -1,7 +1,5 @@
 ###### Artigo 69.º — (Participação do Ministério Público)
 
-1 - O Ministério Público não é obrigado a estar presente na audiência de julgamento.
+O Ministério Público deve estar presente na audiência de julgamento.
 
-2 - Se o juiz considerar conveniente a presença do Ministério Público, deverá comunicar-lho.
-
-3 - Se o Ministério Público não toma parte na audiência, não se torna necessário o seu consentimento para a retirada do recurso nos termos do artigo 71.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

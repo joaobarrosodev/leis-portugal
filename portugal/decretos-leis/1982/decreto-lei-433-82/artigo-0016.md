@@ -4,4 +4,6 @@
 
 2 - Cada comparticipante é punido segundo a sua culpa, independentemente da punição ou do grau de culpa dos outros comparticipantes.
 
-3 - Se a lei determinar que um facto em princípio qualificado como contra-ordenação deve ser considerado como crime devido a certas qualidades ou relações especiais do agente, só se aplicará a lei penal ao comparticipante ou comparticipantes que detenham essas qualidades ou relações especiais.
+3 - É aplicável ao cúmplice a coima fixada para o autor, especialmente atenuada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

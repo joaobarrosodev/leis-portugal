@@ -1,5 +1,5 @@
-###### Artigo 25.º — (Apreensão independente de coima)
+###### Artigo 25.º — Perda independente de coima
 
-1 - Se, por qualquer motivo, não puder haver procedimento contra uma pessoa ou contra ela não puder ser aplicada uma coima, poderá a apreensão dos objectos ou do valor substitutivo ser ordenada desde que se verifiquem os pressupostos da apreensão total ou parcial.
+A perda de objectos perigosos ou do respectivo valor pode ter lugar ainda que não possa haver procedimento contra o agente ou a este não seja aplicada uma coima.
 
-2 - O disposto no número anterior aplicar-se-á também nos casos em que a autoridade competente para o procedimento dele desista ou o juiz mande arquivar o processo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

@@ -12,6 +12,8 @@ c) O transporte de bens apreendidos;
 
 d) A indemnização das testemunhas.
 
-3 - As custas serão suportadas pelo arguido em caso de aplicação de uma coima pela autoridade administrativa, de desistência ou rejeição da impugnação judicial ou dos recursos, de despacho ou sentença condenatória.
+3 - As custas são suportadas pelo arguido em caso de aplicação de uma coima ou de uma sanção acessória, de desistência ou rejeição da impugnação judicial ou dos recursos de despacho ou sentença condenatória.
 
 4 - Nos demais casos, as custas serão suportadas pelo erário público.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1982-10-27 | Decreto-Lei n.º 433/82 |
 | 1990-01-15 | Decreto-Lei n.º 244/95 e mais 1 ato |
+| 1995-10-01 | Decreto-Lei n.º 244/95 |

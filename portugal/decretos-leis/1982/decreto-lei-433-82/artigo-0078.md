@@ -1,7 +1,9 @@
 ###### Artigo 78.º — (Processo relativo a crimes e contra-ordenações)
 
-1 - Se o mesmo processo versar sobre crimes e contra-ordenações, havendo infracções que devam apenas considerar-se como contra-ordenações, aplicar-se-ão, quanto a elas, os artigos 42.º a 45.º, 50.º e 70.º, n.os 1, alíneas a), b) e c), e 2.
+1 - Se o mesmo processo versar sobre crimes e contra-ordenações, havendo infracções que devam apenas considerar-se como contra-ordenações, aplicam-se, quanto a elas, os artigos 42.º, 43.º, 45.º, 58.º, n.os 1 e 3, 70.º e 83.º
 
 2 - Quando, nos casos previstos no número anterior, se interpuser simultaneamente recurso em relação a contra-ordenação e a crime, os recursos subirão juntos.
 
 3 - O recurso subirá nos termos do Código de Processo Penal, não se aplicando o disposto no artigo 66.º nem dependendo o recurso relativo à contra-ordenação dos pressupostos do artigo 73.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 244/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1995-563986), em vigor a partir de 1995-10-01
