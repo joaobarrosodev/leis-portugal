@@ -12,7 +12,7 @@ d) Infra-estruturas e equipamento de comunicações;
 
 e) Cultura, tempos livres e desporto;
 
-f) Educação e ensino;
+f) Educação, ensino e formação profissional;
 
 g) Juventude, através da criação de infra-estruturas necessárias para apoiar os jovens;
 
@@ -23,3 +23,7 @@ i) Habitação social;
 j) Promoção do desenvolvimento económico, incluindo infra-estruturas de apoio ao investimento produtivo;
 
 l) Construção, reconstrução ou grandes reparações de edifícios sede de municípios cujo investimento revista carácter urgente, tendo em vista assegurar a funcionalidade dos órgãos municipais e a dignidade do exercício do poder local.
+
+m) Saúde e Segurança Social.
+
+> Alterado pelo/a [Decreto-Lei n.º 157/90 - Diário da República n.º 113/1990, Série I de 1990-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1990-571445), em vigor a partir de 1990-05-22

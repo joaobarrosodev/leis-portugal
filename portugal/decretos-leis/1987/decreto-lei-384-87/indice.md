@@ -51,3 +51,5 @@
 [Artigo 19.º — Disposições finais](artigo-0019.md)
 
 [Artigo 20.º — Disposições transitórias](artigo-0020.md)
+
+[Assinatura](assinatura.md)
