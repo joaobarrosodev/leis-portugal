@@ -49,3 +49,5 @@ Corvina-legítima (Argyrosomus regius) - 60 cm (ver nota b).
 (nota c) Comprimento total do exemplar, incluindo o rostro.
 
 (nota d) Espécie protegida nos termos do anexo IV do Decreto Regulamentar n.º 43/87, de 17 de Julho.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 27/2001 - Diário da República n.º 12/2001, Série I-B de 2001-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/27-2001-337580), em vigor a partir de 2001-01-20.
