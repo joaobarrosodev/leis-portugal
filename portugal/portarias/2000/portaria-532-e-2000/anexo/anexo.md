@@ -116,6 +116,14 @@ Contabilidade e Auditoria - 10.
 
 Gestão de Empresas - 4.
 
+Instituto Superior de Engenharia de Coimbra:
+
+Engenharia Informática e de Sistemas - 1.
+
+Engenharia Mecânica, ramo Térmica - 1.
+
+> Aditado pelo/a [Portaria n.º 1063/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1063-2000-621712), publicado em 2000-11-03.
+
 Universidade do Algarve:
 
 Escola Superior de Educação de Faro:
@@ -308,7 +316,9 @@ Instrumento, área de Música Antiga - 2.
 
 Instrumento, área de Percussão - 1.
 
-Instrumento, área de Sopros - 4.
+Instrumento, área de Sopros - 5.
+
+> Alterado pelo/a [Portaria n.º 1063/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1063-2000-621712), publicado em 2000-11-03.
 
 Instrumento, área de Teatro - 20.
 
