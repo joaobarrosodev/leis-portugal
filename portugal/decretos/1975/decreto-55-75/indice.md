@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+## REGULAMENTO DO REGISTO DE AUTOMÓVEIS
+
+### Capítulo I — Livros, verbetes e arquivo
+
 #### Secção I — Livros e verbetes
 
 [Artigo 1.º — (Livro de serviços de registo)](regulamento-do-registo-de-automoveis/artigo-0001.md)
@@ -169,3 +173,5 @@
 [Artigo 66.º — (Transferência de selo dos livros de modelo antigo)](regulamento-do-registo-de-automoveis/artigo-0066.md)
 
 [Artigo 67.º — (Entrada em vigor)](regulamento-do-registo-de-automoveis/artigo-0067.md)
+
+[Assinatura](regulamento-do-registo-de-automoveis/assinatura.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-02-12 | Decreto n.º 55/75 |
+| 1975-03-14 | Decreto-Lei n.º 132-B/75 |
