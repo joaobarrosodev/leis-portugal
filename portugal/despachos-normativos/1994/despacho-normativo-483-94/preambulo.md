@@ -1,6 +1,8 @@
 Considerando que em 7 de Abril de 1993 cessou a comissão de serviço José Maria Azevedo Maia, à data chefe de zona agrária da Direcção Regional de Agricultura de Entre Douro e Minho;
 
-Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1989-610247), de 26 de Setembro, na redacção que lhe foi conferida pelo artigo 1.º daquele diploma:
+Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, na redacção que lhe foi conferida pelo artigo 1.º daquele diploma:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 121/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/121-1994-305597), publicado em 1994-08-31.
 
 Determina-se o seguinte:
 
