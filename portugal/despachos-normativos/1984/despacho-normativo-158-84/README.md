@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-10-19 | Despacho Normativo n.º 158/84 |
+| 1985-07-25 | Despacho Normativo n.º 61/85 |

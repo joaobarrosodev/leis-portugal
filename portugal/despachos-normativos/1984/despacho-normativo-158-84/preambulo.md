@@ -28,7 +28,9 @@ Trigo, centeio, triticale, cevada e aveia
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1984/10/24300/32463248.pdf)
 
-2.º O trigo mole do tipo I integra o cereal proveniente de semente certificada das variedades Campodoro, Ímpeto, Mara, Nazereno Strampelli, Anza, Caia, Tejo e Mira de searas devidamente verificadas pelos serviços regionais de agricultura ou pela EPAC.
+2.º O trigo mole do tipo I integra o cereal das variedades Campodoro, Ímpeto, Mara, Nazereno, Strampelli, Anza, Caia, Mira e Tejo de searas devidamente verificadas pelos serviços regionais de agricultura ou pela EPAC.
+
+> Alterado pelo/a [Despacho Normativo n.º 61/85](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1985-183614), publicado em 1985-07-20.
 
 O trigo mole do tipo II integra o cereal proveniente de todas as restantes variedades actualmente cultivadas.
 
