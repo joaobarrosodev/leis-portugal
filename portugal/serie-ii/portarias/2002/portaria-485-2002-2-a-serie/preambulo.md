@@ -144,7 +144,9 @@ a) Exercício das faculdades potestativas referidas nos n.os 7.º, n.º 3, e 8.�
 
 b) Violação das regras que disciplinam a comunicação, o acesso e a utilização previstas neste regulamento;
 
-c) Verificação de qualquer das condições suspensivas previstas no contrato de depósito e doação dos documentos que integram o arquivo do Prof. Doutor Marcello Caetano prometido celebrar.
+c) Verificação de qualquer das condições resolutivas previstas no contrato de depósito e doação dos documentos que integram o arquivo do Prof. Doutor Marcello Caetano prometido celebrar.
+
+> Alterado pelo/a [Portaria n.º 821/2003 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/821-2003-3434139), publicado em 2003-07-02.
 
 10.º O presente regulamento vigorará até 26 de Outubro de 2030 e não poderá ser alterado sem o acordo formal dos sucessores do Prof. Doutor Marcello Caetano.
 

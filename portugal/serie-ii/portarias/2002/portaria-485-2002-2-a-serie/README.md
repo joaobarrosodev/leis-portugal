@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-14 | Portaria n.º 485/2002 (2.ª série) |
+| 2003-07-02 | Portaria n.º 821/2003 (2.ª série) |
