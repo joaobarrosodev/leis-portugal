@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-10-09 | Decreto n.º 44620 |
+| 1968-06-11 | leis-portugal (ato por identificar) |
