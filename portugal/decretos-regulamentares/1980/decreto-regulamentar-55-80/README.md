@@ -1,0 +1,16 @@
+# Decreto Regulamentar n.º 55/80
+
+Aprova o Regulamento dos Serviços dos Registos e do Notariado
+
+- Identificador: `pt:dre:462214:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/1980-117480879)
+- Registo no leis-portugal: `data/portugal/decretos-regulamentares/1980/decreto-regulamentar-55-80.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1980-10-08 | Decreto Regulamentar n.º 55/80 |
