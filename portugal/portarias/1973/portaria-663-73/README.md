@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-10-04 | Portaria n.º 663/73 |
+| 1974-02-26 | leis-portugal (ato por identificar) |
