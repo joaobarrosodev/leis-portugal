@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 38382
+
+Aprova o Regulamento Geral das Edificações Urbanas - Revoga o Decreto de 14 de Fevereiro de 1903, os artigos 9.º
+
+- Identificador: `pt:dre:289214:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1951-120610500)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1951/decreto-lei-38382.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1951-08-07 | Decreto-Lei n.º 38382 |
