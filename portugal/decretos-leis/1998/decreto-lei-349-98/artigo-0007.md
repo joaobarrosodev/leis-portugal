@@ -2,7 +2,7 @@
 
 1 - A taxa de juro contratual aplicável será livremente negociada entre as partes.
 
-2 - Sem prejuízo de quaisquer outros regimes de amortização dos empréstimos, devem as instituições de crédito competentes apresentar aos interessados o regime de prestações progressivas e o regime de prestações constantes.
+2 - Sem prejuízo de quaisquer outros sistemas de amortização dos empréstimos, devem as instituições de crédito competentes apresentar aos interessados o sistema de prestações constantes.
 
 3 - O regime de amortização por prestações progressivas com capitalização parcial de juros caracteriza-se da seguinte forma:
 
@@ -27,3 +27,5 @@ b) No regime de amortização por prestações constantes, as prestações alter
 7 - Para efeitos do disposto no número anterior, só serão possíveis amortizações extraordinárias aos empréstimos desde que coincidentes com o fim de um período de vigência de taxa fixa e haja renovação com taxa fixa ou a partir dessa data, quando o mutuário passar ao regime de taxa variável.
 
 8 - Para os efeitos do disposto nos n.os 6 e 7 deste artigo, as instituições de crédito devem informar os mutuários, com a antecedência mínima de dois meses relativamente ao fim de vigência do período de taxa fixa, das modalidades de taxa de juro variável praticadas no âmbito do crédito à habitação, devendo simultaneamente remeter cópia dessa informação à Direcção-Geral do Tesouro ou, nas Regiões Autónomas, às respectivas entidades processadoras das bonificações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2000 - Diário da República n.º 288/2000, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2000-583436), em vigor a partir de 2001-04-14

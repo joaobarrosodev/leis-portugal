@@ -4,9 +4,9 @@ Para efeitos deste diploma considera-se:
 
 a) «Interessado», toda a pessoa que pretenda adquirir, construir e realizar obras de conservação ordinária, extraordinária e de beneficiação para habitação permanente, secundária ou para arrendamento ou adquirir terreno para construção de habitação própria permanente;
 
-b) «Agregado familiar», o conjunto de pessoas constituído pelos cônjuges ou por duas pessoas que vivam em condições análogas às dos cônjuges, nos termos do artigo 2020.º do Código Civil, e seus ascendentes e descendentes em 1.º grau, incluindo enteados e adoptados, desde que com eles vivam em regime de comunhão de mesa e habitação;
+b) 'Agregado familiar' o conjunto de pessoas constituído pelos cônjuges ou por duas pessoas que vivam em condições análogas às dos cônjuges, nos termos do artigo 2020.º do Código Civil, e seus ascendentes e descendentes em 1.º grau ou afins, desde que com eles vivam em regime de comunhão de mesa e habitação;
 
-c) Também como «agregado familiar» o conjunto constituído por pessoa solteira, viúva, divorciada ou separada judicialmente de pessoas e bens, seus ascendentes e descendentes do 1.º grau, incluindo enteados e adoptados, desde que igualmente com ela vivam em regime de comunhão de mesa e habitação;
+c) Também como 'agregado familiar', o conjunto constituído por pessoa solteira, viúva, divorciada ou separada judicialmente de pessoas e bens, seus ascendentes e descendentes do 1.º grau ou afins, desde que com ela vivam em comunhão de mesa e habitação;
 
 d) «Fogo», todo o imóvel que, obedecendo aos requisitos legais exigidos, se destina a habitação segundo o condicionalismo expresso neste decreto-lei;
 
@@ -23,3 +23,5 @@ i) «Taxa de esforço», a relação entre a prestação mensal relativa ao 1.º
 j) «Partes comuns dos edifícios habitacionais», as enunciadas no artigo 1421.º do Código Civil;
 
 l) «Obras de conservação ordinária, extraordinária ou de beneficiação», as como tal definidas no artigo 11.º do Regime do Arrendamento Urbano, aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de Outubro, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2000 - Diário da República n.º 288/2000, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2000-583436), em vigor a partir de 2001-04-14

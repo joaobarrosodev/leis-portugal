@@ -4,7 +4,7 @@
 
 2 - Em reforço da garantia prevista no número anterior, poderá ser constituído seguro de vida, do mutuário e cônjuge, de valor não inferior ao montante do empréstimo, ou outras garantias consideradas adequadas ao risco do empréstimo pela instituição de crédito mutuante.
 
-3 - A garantia hipotecária a que se refere o n.º 1 poderá ser substituída, parcial ou totalmente, por hipoteca de outro prédio ou por penhor de títulos cotados na bolsa de valores e, em casos excepcionais, por qualquer outra garantia considerada adequada ao risco do empréstimo pela instituição de crédito mutuante.
+3 - No regime geral de crédito, a garantia hipotecária a que se refere o n.º 1 pode ser substituída, parcial ou totalmente, por hipoteca de outro prédio ou por penhor de títulos cotados na bolsa de valores e, em casos excepcionais, por qualquer outra garantia considerada adequada ao risco do empréstimo pela instituição de crédito mutuante.
 
 4 - No caso do penhor dos títulos, observar-se-á o seguinte:
 
@@ -12,4 +12,4 @@ a) O valor dos títulos, dado pela sua cotação, não poderá ser inferior, em 
 
 b) O penhor poderá, no caso de não ser satisfeito o limite definido na alínea precedente, ser reforçado por hipoteca ou por entrega de novos títulos.
 
-5 - Nos casos em que o regime de amortização conduza ao aumento de saldo devedor do empréstimo, a hipoteca a que se alude no n.º 1 poderá ser registada pelo montante máximo que se prevê venha a atingir aquele saldo, sendo o registo gratuito na parte que exceder o capital mutuado.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2000 - Diário da República n.º 288/2000, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2000-583436), em vigor a partir de 2001-04-14

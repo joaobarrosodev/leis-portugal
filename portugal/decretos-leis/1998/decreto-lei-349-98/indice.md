@@ -22,7 +22,7 @@
 
 ### Capítulo III — Regime de crédito bonificado
 
-[Artigo 8.º — Acesso](artigo-0008.md)
+[Artigo 8.º — Acesso e permanência no regime bonificado](artigo-0008.md)
 
 [Artigo 9.º — Obras em partes comuns](artigo-0009.md)
 
@@ -30,7 +30,7 @@
 
 [Artigo 11.º — Condições do empréstimo](artigo-0011.md)
 
-[Artigo 12.º — Outras condições](artigo-0012.md)
+[Artigo 12.º — Alienação do imóvel](artigo-0012.md)
 
 [Artigo 13.º — Comprovação anual das condições de acesso](artigo-0013.md)
 
@@ -54,7 +54,9 @@
 
 [Artigo 21.º — Instrução dos pedidos](artigo-0021.md)
 
-### Capítulo VI — Disposições finais e transitórias
+### Capítulo VI — Regras complementares
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 320/2000 - Diário da República n.º 288/2000, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2000-583436), em vigor a partir de 2001-04-14
 
 [Artigo 22.º — Apreciação e decisão dos pedidos](artigo-0022.md)
 
@@ -73,6 +75,10 @@
 [Artigo 28.º — Mudança do regime de crédito e de instituição de crédito mutuante](artigo-0028.md)
 
 [Artigo 29.º — Amortização antecipada](artigo-0029.md)
+
+[Artigo 29.º-A — Falsas declarações](artigo-0029-a.md)
+
+[Artigo 29.º-B — Inscrição no registo predial](artigo-0029-b.md)
 
 [Artigo 30.º — Cumprimento](artigo-0030.md)
 
