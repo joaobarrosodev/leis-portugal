@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-09-10 | leis-portugal (ato por identificar) |
 | 1977-08-10 | Decreto Regulamentar n.º 48/77 |
+| 1979-02-14 | Decreto n.º 14/79 |

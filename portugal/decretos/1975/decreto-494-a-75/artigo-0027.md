@@ -26,7 +26,7 @@ k) Contabilistas de 2.ª classe, de entre indivíduos habilitados com o curso ge
 
 l) Montadores de telecomunicações de 3.ª classe, de entre indivíduos habilitados com os cursos de radiomontador, incluindo o ministrado na Escola Militar de Electromecânica, ou geral de electricidade, quando completado com o curso complementar de radiotécnico, ou de entre mecânico electricista de 1.ª classe, com, pelo menos, três anos de bom e efectivo serviço;
 
-m) Terceiro-oficial, de entre indivíduos com o curso geral dos liceus ou habilitações equivalentes e escriturários-dactilógrafos e telefonistas com o ciclo preparatório, com, pelo menos, seis anos de bom e efectivo serviço na categoria;
+m) Terceiro-oficial, de entre indivíduos que possuam a habilitação do curso geral dos liceus ou equiparado e escriturários-dactilógrafos do respectivo quadro desde que tenham pelo menos três anos de bom e efectivo serviço nessa categoria;
 
 n) Mecânico electricista de 1.ª, de entre mecânicos electricistas de 2.ª, com, pelo menos, três anos de bom e efectivo serviço na categoria;
 
@@ -49,6 +49,8 @@ s) Contínuos, de entre indivíduos com escolaridade obrigatória.
 5. Os funcionários da carreira de pessoal administrativo, para transitarem para a carreira de pessoal técnico, nos termos do número anterior, deverão frequentar, com aproveitamento, o estágio referido em 3.
 
 6. Os montadores de telecomunicações de 1.ª poderão transitar para a carreira de pessoal técnico, na categoria de técnico auxiliar de 1.ª classe, desde que possuam seis meses na categoria, habilitações equivalentes à dos técnicos auxiliares de 3.ª classe, incluindo o estágio, e ainda o parecer favorável da comissão de gestão.
+
+> Alterado pelo/a [Decreto n.º 14/79 - Diário da República n.º 34/1979, Série I de 1979-02-09](https://diariodarepublica.pt/dr/detalhe/decreto/14-1979-393224), em vigor a partir de 1979-02-14
 
 > Retificado pelo/a [Declaração - Diário do Governo n.º 77/1976, 2º Suplemento, Série I de 1976-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-281824), em vigor a partir de 1975-09-10
 
