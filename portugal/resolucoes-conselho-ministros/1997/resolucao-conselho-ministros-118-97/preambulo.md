@@ -34,7 +34,9 @@ Nos termos dos artigos 71.º e 72.º da [Lei n.º 52-C/96](https://diariodarepub
 
 11 - Na primeira data de vencimento de juros posterior em mais de 60 dias ao início da terceira fase da União Económica e Monetária (UEM), o montante nominal das obrigações, independentemente do consentimento dos portadores dos títulos, será redenominado para euros à taxa que, de entre as seguintes, se mostrar mais favorável para os investidores:
 
-a) Taxa de paridade central do escudo face ao ecu oficial, no mecanismo cambial do Sistema Monetário Europeu (SME), à data da primeira colocação do empréstimo;
+a) Taxa equivalente ao produto da taxa de paridade central do escudo no mecanismo cambial do Sistema Monetário Europeu, à data da primeira colocação do empréstimo, face à moeda que, naquela data, o IGCP tiver por mais conveniente em função das condições prospectivas do mercado, e da taxa estabelecida oficialmente para a conversão de tal moeda em euros;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 145-A/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/145-a-1997-212805), publicado em 1997-09-05.
 
 b) Taxa estabelecida oficialmente para a conversão do escudo em euros ou, no caso de esta não existir, a taxa resultante da média aritmética das cotações do escudo/euro fixadas diariamente pelo Banco de Portugal durante os cinco dias úteis que terminarem no segundo dia útil anterior à redenominação.
 
