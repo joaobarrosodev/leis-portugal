@@ -24,6 +24,8 @@
 
 [Artigo 5.º — Comissões técnicas](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Remunerações](anexo/artigo-0005-a.md)
+
 [Artigo 6.º — Secretariado](anexo/artigo-0006.md)
 
 [Artigo 7.º — Revisão](anexo/artigo-0007.md)
