@@ -48,9 +48,15 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo N.º 1 — Regulamento dos Meios de Salvação
 
 ## Parte I — Meios de salvação para as embarcações
+
+### Capítulo 1 — Embarcações de comércio
+
+### Subcapítulo 1 — Navios de carga registados no longo curso, na cabotagem ou na costeira internacional não abrangidos pela Convenção
 
 [Artigo 1.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0001.md)
 
@@ -64,6 +70,8 @@
 
 [Artigo 6.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0006.md)
 
+### Subcapítulo 2 — Navios de passageiros registados na costeira nacional ou no tráfego local efectuando viagens interilhas de cada Região Autónoma
+
 [Artigo 7.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0007.md)
 
 [Artigo 8.º — Libertadores automáticos das jangadas](anexo-n-o-1/artigo-0008.md)
@@ -75,6 +83,8 @@
 [Artigo 11.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0011.md)
 
 [Artigo 12.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0012.md)
+
+### Subcapítulo 3 — Navios de carga registados na costeira nacional ou no tráfego local efectuando viagens interilhas de cada Região Autónoma
 
 [Artigo 13.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0013.md)
 
@@ -88,17 +98,25 @@
 
 [Artigo 18.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0018.md)
 
+### Subcapítulo 4 — Navios de passageiros registados no tráfego local
+
 [Artigo 19.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0019.md)
 
 [Artigo 20.º — Meios de salvação individuais](anexo-n-o-1/artigo-0020.md)
 
 [Artigo 21.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0021.md)
 
+### Subcapítulo 5 — Navios de carga registados no tráfego local
+
 [Artigo 22.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0022.md)
 
 [Artigo 23.º — Meios de salvação individuais](anexo-n-o-1/artigo-0023.md)
 
 [Artigo 24.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0024.md)
+
+### Capítulo 2 — Rebocadores
+
+### Subcapítulo 1 — Rebocadores registados no alto com arqueação bruta inferior a 500
 
 [Artigo 25.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0025.md)
 
@@ -112,6 +130,8 @@
 
 [Artigo 30.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0030.md)
 
+### Subcapítulo 2 — Rebocadores registados na área de navegação costeira
+
 [Artigo 31.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0031.md)
 
 [Artigo 32.º — Libertadores automáticos das jangadas pneumáticas](anexo-n-o-1/artigo-0032.md)
@@ -122,15 +142,25 @@
 
 [Artigo 35.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0035.md)
 
+### Subcapítulo 3 — Rebocadores registados na área de navegação local
+
 [Artigo 36.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0036.md)
 
 [Artigo 37.º — Meios de salvação individuais](anexo-n-o-1/artigo-0037.md)
 
 [Artigo 38.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0038.md)
 
+[Capítulo 3 — Embarcações auxiliares](anexo-n-o-1/capitulo-3.md)
+
+### Subcapítulo 1 — Embarcações registadas no alto
+
 [Artigo 39.º — Requisitos obrigatórios](anexo-n-o-1/artigo-0039.md)
 
+### Subcapítulo 2 — Embarcações registadas na área de navegação costeira
+
 [Artigo 40.º — Requisitos obrigatórios](anexo-n-o-1/artigo-0040.md)
+
+### Subcapítulo 3 — Embarcações registadas na área de navegação local
 
 [Artigo 41.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0041.md)
 
@@ -138,13 +168,21 @@
 
 [Artigo 43.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0043.md)
 
+### Capítulo 4 — Embarcações registadas na actividade marítimo-turística
+
+### Subcapítulo 1 — Embarcações registadas no alto transportando mais de 12 passageiros
+
 [Artigo 44.º — Requisitos obrigatórios](anexo-n-o-1/artigo-0044.md)
+
+### Subcapítulo 2 — Embarcações registadas no alto transportando até 12 passageiros
 
 [Artigo 45.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0045.md)
 
 [Artigo 46.º — Meios de salvação individuais](anexo-n-o-1/artigo-0046.md)
 
 [Artigo 47.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0047.md)
+
+### Subcapítulo 3 — Embarcações registadas na área de navegação costeira
 
 [Artigo 48.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0048.md)
 
@@ -158,13 +196,21 @@
 
 [Artigo 53.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0053.md)
 
+### Subcapítulo 4 — Embarcações registadas na área de navegação local
+
 [Artigo 54.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0054.md)
 
 [Artigo 55.º — Meios de salvação individuais](anexo-n-o-1/artigo-0055.md)
 
 [Artigo 56.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0056.md)
 
+### Subcapítulo 5 — Embarcações registadas na área de navegação local
+
 [Artigo 57.º — Meios de salvação individuais](anexo-n-o-1/artigo-0057.md)
+
+### Capítulo 5 — Embarcações de pesca
+
+### Subcapítulo 1 — Embarcações registadas na pesca do largo
 
 [Artigo 58.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0058.md)
 
@@ -178,6 +224,8 @@
 
 [Artigo 63.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0063.md)
 
+### Subcapítulo 2 — Embarcações registadas na pesca costeira
+
 [Artigo 64.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0064.md)
 
 [Artigo 65.º — Libertadores automáticos das jangadas](anexo-n-o-1/artigo-0065.md)
@@ -188,6 +236,8 @@
 
 [Artigo 68.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0068.md)
 
+### Subcapítulo 3 — Embarcações registadas na pesca local
+
 [Artigo 69.º — Embarcações de sobrevivência](anexo-n-o-1/artigo-0069.md)
 
 [Artigo 70.º — Meios de salvação individuais](anexo-n-o-1/artigo-0070.md)
@@ -195,6 +245,10 @@
 [Artigo 71.º — Sinais visuais de socorro](anexo-n-o-1/artigo-0071.md)
 
 ## Parte II — Requisitos dos meios de salvação
+
+#### Secção I — Meios de salvação individuais
+
+### Capítulo 6 — Bóias de salvação
 
 [Artigo 72.º — Requisitos das bóias de salvação](anexo-n-o-1/artigo-0072.md)
 
@@ -204,11 +258,15 @@
 
 [Artigo 75.º — Retenidas flutuantes](anexo-n-o-1/artigo-0075.md)
 
+### Capítulo 7 — Coletes de salvação
+
 [Artigo 76.º — Requisitos dos coletes de salvação](anexo-n-o-1/artigo-0076.md)
 
 [Artigo 77.º — Coletes de salvação insufláveis](anexo-n-o-1/artigo-0077.md)
 
 [Artigo 78.º — Sinal luminoso para coletes de salvação](anexo-n-o-1/artigo-0078.md)
+
+### Capítulo 8 — Fatos de imersão hipotérmicos
 
 [Artigo 79.º — Requisitos dos fatos de imersão](anexo-n-o-1/artigo-0079.md)
 
@@ -216,13 +274,27 @@
 
 [Artigo 81.º — Requisitos de flutuabilidade](anexo-n-o-1/artigo-0081.md)
 
+### Capítulo 9 — Ajudas térmicas
+
 [Artigo 82.º — Material das ajudas térmicas](anexo-n-o-1/artigo-0082.md)
+
+#### Secção II — Sinais visuais de socorro
+
+### Capítulo 10 — Sinais de pára-quedas
 
 [Artigo 83.º — Características dos sinais de pára-quedas](anexo-n-o-1/artigo-0083.md)
 
+### Capítulo 11 — Fachos de mão
+
 [Artigo 84.º — Características dos fachos de mão](anexo-n-o-1/artigo-0084.md)
 
+### Capítulo 12 — Sinal de fumo flutuante
+
 [Artigo 85.º — Características do sinal de fumo flutuante](anexo-n-o-1/artigo-0085.md)
+
+#### Secção III — Embarcações de sobrevivência
+
+### Capítulo 13 — Requisitos para embarcações salva-vidas
 
 [Artigo 86.º — Construção das embarcações salva-vidas](anexo-n-o-1/artigo-0086.md)
 
@@ -242,7 +314,11 @@
 
 [Artigo 94.º — Marcações das embarcações salva-vidas](anexo-n-o-1/artigo-0094.md)
 
+### Capítulo 14 — Embarcações salva-vidas parcialmente cobertas
+
 [Artigo 95.º — Requisitos das embarcações salva-vidas parcialmente cobertas](anexo-n-o-1/artigo-0095.md)
+
+### Capítulo 15 — Embarcações salva-vidas inafundáveis parcialmente cobertas
 
 [Artigo 96.º — Requisitos de embarcações salva-vidas inafundáveis parcialmente cobertas](anexo-n-o-1/artigo-0096.md)
 
@@ -253,6 +329,8 @@
 [Artigo 99.º — Propulsão (motorização)](anexo-n-o-1/artigo-0099.md)
 
 [Artigo 100.º — Construção e defensas](anexo-n-o-1/artigo-0100.md)
+
+### Capítulo 16 — Embarcações salva-vidas completamente cobertas
 
 [Artigo 101.º — Requisitos das embarcações salva-vidas completamente cobertas](anexo-n-o-1/artigo-0101.md)
 
@@ -266,11 +344,17 @@
 
 [Artigo 106.º — Embarcações salva-vidas de queda livre](anexo-n-o-1/artigo-0106.md)
 
+### Capítulo 17 — Embarcações salva-vidas com sistema autónomo de fornecimento de ar
+
 [Artigo 107.º — Requisitos das embarcações salva-vidas com sistema autónomo de fornecimento de ar](anexo-n-o-1/artigo-0107.md)
+
+### Capítulo 18 — Protecção contra incêndio das embarcações salva-vidas
 
 [Artigo 108.º — Dispositivo de protecção contra incêndios](anexo-n-o-1/artigo-0108.md)
 
 [Artigo 109.º — Sistema de água pulverizada](anexo-n-o-1/artigo-0109.md)
+
+### Capítulo 19 — Requisitos gerais para jangadas
 
 [Artigo 110.º — Construção de jangadas](anexo-n-o-1/artigo-0110.md)
 
@@ -283,6 +367,8 @@
 [Artigo 114.º — Equipamento](anexo-n-o-1/artigo-0114.md)
 
 [Artigo 115.º — Sistema de libertação automática das jangadas. Cabo de disparo](anexo-n-o-1/artigo-0115.md)
+
+### Capítulo 20 — Jangadas pneumáticas
 
 [Artigo 116.º — Requisitos das jangadas pneumáticas](anexo-n-o-1/artigo-0116.md)
 
@@ -302,6 +388,8 @@
 
 [Artigo 124.º — Equipamento adicional das jangadas pneumáticas](anexo-n-o-1/artigo-0124.md)
 
+### Capítulo 21 — Jangadas rígidas
+
 [Artigo 125.º — Requisitos das jangadas rígidas](anexo-n-o-1/artigo-0125.md)
 
 [Artigo 126.º — Construção de jangadas rígidas](anexo-n-o-1/artigo-0126.md)
@@ -318,7 +406,11 @@
 
 [Artigo 132.º — Jangadas rígidas com dispositivo para colocação na água](anexo-n-o-1/artigo-0132.md)
 
+### Capítulo 22 — Jangadas pneumáticas de modelo simplificado
+
 [Artigo 133.º — Requisitos das jangadas pneumáticas de modelo simplificado](anexo-n-o-1/artigo-0133.md)
+
+### Capítulo 23 — Jangadas pneumáticas abertas reversíveis
 
 [Artigo 134.º — Generalidades](anexo-n-o-1/artigo-0134.md)
 
@@ -332,16 +424,56 @@
 
 [Artigo 139.º — Inscrições nas jangadas pneumáticas abertas reversíveis](anexo-n-o-1/artigo-0139.md)
 
+#### Secção IV — Embarcações de socorro
+
+### Capítulo 24 — Embarcações de socorro
+
 [Artigo 140.º — Requisitos gerais](anexo-n-o-1/artigo-0140.md)
 
 [Artigo 141.º — Equipamento das embarcações de socorro](anexo-n-o-1/artigo-0141.md)
 
 [Artigo 142.º — Requisitos adicionais para as embarcações de socorro pneumáticas](anexo-n-o-1/artigo-0142.md)
 
+#### Secção V — Colocação a bordo e na água das embarcações de sobrevivência e de socorro
+
+### Capítulo 25 — Colocação a bordo das embarcações de sobrevivência
+
 [Artigo 143.º — Colocação a bordo das embarcações de sobrevivência](anexo-n-o-1/artigo-0143.md)
+
+### Capítulo 26 — Colocação a bordo das embarcações de socorro
 
 [Artigo 144.º — Colocação a bordo das embarcações de socorro](anexo-n-o-1/artigo-0144.md)
 
+### Capítulo 27 — Dispositivos para colocação na água e para embarque das embarcações de sobrevivência ou de socorro
+
 [Artigo 145.º — Requisitos gerais](anexo-n-o-1/artigo-0145.md)
+
+[Artigo 146.º — Dispositivos de colocação na água usando cabos e um guincho](anexo-n-o-1/artigo-0146.md)
+
+[Artigo 147.º — Colocação na água por libertação automática](anexo-n-o-1/artigo-0147.md)
+
+[Artigo 148.º — Colocação na água por queda livre](anexo-n-o-1/artigo-0148.md)
+
+[Artigo 149.º — Desembarque por rampa de escorregamento](anexo-n-o-1/artigo-0149.md)
+
+[Artigo 150.º — Dispositivo de colocação na água para jangadas pneumáticas](anexo-n-o-1/artigo-0150.md)
+
+[Artigo 151.º — Escadas de embarque](anexo-n-o-1/artigo-0151.md)
+
+#### Secção VI — Outros meios de salvação
+
+> Aditado pelo/a [Declaração de Rectificação n.º 11-R/98 - Diário da República n.º 175/1998, 5º Suplemento, Série I-A de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255), em vigor a partir de 1998-08-09
+
+### Capítulo 28 — Aparelhos lança-cabos
+
+> Aditado pelo/a [Declaração de Rectificação n.º 11-R/98 - Diário da República n.º 175/1998, 5º Suplemento, Série I-A de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255), em vigor a partir de 1998-08-09
+
+[Artigo 152.º — Aparelho lança-cabos](anexo-n-o-1/artigo-0152.md)
+
+### Capítulo 29 — Balsas rígidas
+
+> Aditado pelo/a [Declaração de Rectificação n.º 11-R/98 - Diário da República n.º 175/1998, 5º Suplemento, Série I-A de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255), em vigor a partir de 1998-08-09
+
+[Artigo 153.º — Balsas rígidas](anexo-n-o-1/artigo-0153.md)
 
 [Anexo N.º 2 — Modelo de certificado de aprovação tipo e individual dos meios de salvação](anexo-n-o-2/anexo.md)
