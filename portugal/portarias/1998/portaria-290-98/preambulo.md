@@ -8,7 +8,9 @@ Considerando que, por força da referida alteração orgânica, se torna necess�
 
 Manda o Governo, pelo Ministro da Educação, ao abrigo do disposto na alínea c) do artigo 199.º da Constituição, o seguinte:
 
-1.º É aprovado o modelo, anexo a esta portaria, de cartões de identidade para uso pessoal dos funcionários integrados na carreira técnica superior de inspecção à educação.
+1.º É aprovado o modelo, anexo a esta portaria, de cartões de identidade para uso pessoal dos funcionários integrados na carreira técnica superior de inspecção da Inspecção-Geral da Educação.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 10-M/98](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-m-1998-248873), publicado em 1998-05-30.
 
 2.º Os cartões serão de cor branca, com faixa vertical, com as cores verde e vermelha no lado esquerdo.
 
