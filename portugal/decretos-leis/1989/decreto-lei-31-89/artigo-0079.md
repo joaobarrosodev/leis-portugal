@@ -38,4 +38,6 @@ q) Os objectos descritos no anexo II-A ao Regulamento (CEE) n.º <a href="eurlex
 
 r) Os objectos de colecção e obras de arte de carácter cultural que não se destinem a venda, importados por museus, galerias de arte e estabelecimentos similares pertencentes ao Estado, pessoas colectivas de direito público e outras entidades sem finalidade lucrativa, desde que tais objectos sejam importados a título gratuito ou, se importados a título oneroso, forem adquiridos a particulares ou instituições congéneres das que beneficiam da isenção;
 
-s) As publicações oficiais que constituam um meio de expressão da autoridade pública do país de exportação ou de organismos internacionais, de colectividades públicas e organismos de direito público estabelecidos no país de exportação, bem como os impressos distribuídos por ocasião de eleições para o Parlamento Europeu ou por ocasião de eleições nacionais organizadas a partir do país de origem pelas organizações políticas estrangeiras, oficialmente reconhecidas como tais por Portugal, desde que estas publicações e impressos tenham sido tributados no país de exportação e que a respectiva tributação não tenha dado lugar a reembolso do imposto por motivo da exportação.
+s) (Revogada).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 290/92 - Diário da República n.º 298/1992, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1992-621714), em vigor a partir de 1993-01-01
