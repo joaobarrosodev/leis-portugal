@@ -14,10 +14,12 @@ e) 60% das aplicações relevantes referidas na alínea b) do n.º 4 do artigo 8
 
 f) 60% das aplicações relevantes referidas na alínea c) do n.º 4 do artigo 8.º, até ao limite de 12000 contos.
 
-2 - As taxas de incentivo a que se referem as alíneas a), e) e f) do número anterior poderão ser majoradas em 5% sempre que as empresas provem possuir sistema de garantia de qualidade certificado pelo IPQ e ou recorram aos Serviços de Infra-Estruturas Tecnológicas apoiáveis no âmbito do SINFRAPEDIP para a realização das análises laboratoriais e ensaios.
+2 - As taxas de incentivo a que se referem as alíneas d), e) e f) do número anterior poderão ser majoradas em 5% sempre que as empresas provem possuir sistema de garantia de qualidade certificado pelo IPQ e ou recorram aos Serviços de Infra-Estruturas Tecnológicas apoiáveis no âmbito do SINFRAPEDIP para a realização das análises laboratoriais e ensaios.
 
 3 - O limite máximo de incentivo por promotor durante o período de vigência do Programa, no que se refere às alíneas d), e) e f) do n.º 1, é de 70000 contos.
 
 4 - O montante total do incentivo a conceder não poderá exceder dois terços do custo total do investimento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14-S/97 - Diário da República n.º 200/1997, 1º Suplemento, Série I-B de 1997-08-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-s-1997-402104), em vigor a partir de 1997-08-30
 
 > Alterado pelo/a [Despacho Normativo n.º 26/97 - Diário da República n.º 126/1997, Série I-B de 1997-06-02](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/26-1997-351702), em vigor a partir de 1997-06-07
