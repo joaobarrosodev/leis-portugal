@@ -104,7 +104,9 @@ a) Construção e aquisição de edifícios destinados ao exercício da activida
 
 b) Aquisição de equipamentos básicos e outras máquinas e instalações, incluindo o software integrado, ligados à actividade;
 
-c) Aquisição de material de carga e transporte directamente ligados à actividade;
+c) Aquisição de material de carga directamente ligado à actividade;
+
+> Alterado pelo/a [Decreto-Lei n.º 19/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1994-496132), publicado em 1994-01-25.
 
 d) Realização de estudos directamente ligados à elaboração do projecto, bem como ao desenvolvimento de processos ou produtos.
 
@@ -114,9 +116,9 @@ d) Realização de estudos directamente ligados à elaboração do projecto, bem
 
 a) Bens em estado de uso;
 
-b) Veículos de passageiros;
+b) Terrenos, sem prejuízo do disposto no número seguinte.
 
-c) Terrenos, sem prejuízo do disposto no número seguinte.
+> Alterado pelo/a [Decreto-Lei n.º 19/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1994-496132), publicado em 1994-01-25.
 
 4 - No caso de projectos que se integrem no sector da indústria extractiva, considera-se como aplicação relevante a aquisição de terrenos destinados à exploração de concessões mineiras, de águas de mesa e mineromedicinais, pedreiras, barreiros e areeiros.
 
@@ -163,6 +165,18 @@ Aplicação do Sistema
 3 - A comissão de selecção é integrada por um representante de cada um dos institutos públicos financiadores, cabendo à Fundação da Juventude, à ANJE e às instituições financeiras envolvidas funções consultivas sem direito de voto.
 
 4 - A coordenação financeira do Sistema, bem como o acompanhamento e avaliação dos projectos, e o controlo físico, financeiro e contabilístico dos investimentos cabem à Fundação da Juventude, sob orientação do membro do Governo responsável pela juventude.
+
+8.º-A
+
+1 - As comissões técnicas das Regiões Autónomas dos Açores e da Madeira são designadas pela comissão de selecção, mediante proposta dos respectivos Governos Regionais, ficando sediadas em local a designar por estes.
+
+2 - Os Governos Regionais dos Açores e da Madeira designarão o seu representante, com direito a voto, que participará na comissão de selecção sempre que estiverem em apreciação projectos a realizar nas respectivas Regiões Autónomas.
+
+3 - Os encargos decorrentes da aplicação do disposto nos números anteriores são suportados pelos orçamentos dos respectivos Governos Regionais.
+
+4 - O pagamento dos incentivos financeiros aos projectos a realizar nas Regiões Autónomas é efectuado pela Fundação da Juventude, mediante transferência para o órgão regional competente, que procederá ao pagamento à empresa promotora.
+
+> Aditado pelo/a [Portaria n.º 1241/93](https://diariodarepublica.pt/dr/detalhe/portaria/1241-1993-554077), publicado em 1993-12-06.
 
 9.º
 
