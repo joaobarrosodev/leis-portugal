@@ -4,7 +4,7 @@
 
 ### CAPÍTULO I — Disposições gerais
 
-[Artigo 1.º — Natureza](artigo-0001.md)
+[Artigo 1.º — Natureza e tutela](artigo-0001.md)
 
 [Artigo 2.º — Regime](artigo-0002.md)
 
@@ -54,7 +54,7 @@
 
 ### CAPÍTULO III — Gestão patrimonial e financeira
 
-[Artigo 20.º — Normas aplicáveis](artigo-0020.md)
+[Artigo 20.º — Gestão patrimonial e financeira](artigo-0020.md)
 
 [Artigo 21.º — Património](artigo-0021.md)
 
