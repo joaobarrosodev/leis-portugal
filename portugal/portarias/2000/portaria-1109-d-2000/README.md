@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-08-06 | leis-portugal (ato por identificar) |
+| 2002-04-16 | Portaria n.º 387/2002 |
