@@ -1,0 +1,5 @@
+###### Artigo 7.º — Imobilização de aeronaves
+
+1. Sempre que o incumprimento das normas de segurança internacionais represente claramente um risco para a segurança do voo, devem ser tomadas medidas pelo operador da aeronave para corrigir as deficiências antes do voo. Se a autoridade competente que tenha procedido à inspecção na plataforma de estacionamento não estiver segura de que serão tomadas medidas de correcção antes do voo, imobilizará a aeronave até que esse risco seja eliminado e informará imediatamente as autoridades competentes do operador em causa e do Estado de registo da aeronave.
+
+2. A autoridade competente do Estado-Membro que tenha procedido à inspecção pode, em coordenação com o Estado responsável pela exploração da aeronave em causa ou com o Estado de registo dessa aeronave, estabelecer as condições em que a aeronave poderá voar com destino a um aeroporto em que essas deficiências possam ser corrigidas. Se a deficiência afectar a validade do Certificado de Aeronavegabilidade da aeronave, a imobilização só poderá ser levantada se o operador obtiver licença do Estado ou Estados que irão ser sobrevoados durante esse voo.
