@@ -4,11 +4,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Terras aráveis»: as terras cultivadas destinadas à produção vegetal e as terras retiradas da produção, ou mantidas em boas condições agrícolas e ambientais nos termos do artigo 5.º do Regulamento (CE) n.º 1782/2003, independentemente de terem ou não estado ocupadas por estufas ou cobertas por estruturas fixas ou móveis;
 
-2) «Pastagens permanentes»: as terras ocupadas com erva ou outras forrageiras herbáceas, quer cultivadas (semeadas) quer naturais (espontâneas), que não tenham sido incluídas no sistema de rotação da exploração por um período igual ou superior a cinco anos, com excepção das terras sujeitas a regimes de retirada da produção nos termos do artigo 6.º do Regulamento (CE) n.º 1251/1999 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0055)), das terras sujeitas a regimes de retirada da produção nos termos do n.º 2 do artigo 54.º e do artigo 107.º do Regulamento (CE) n.º 1782/2003, das superfícies retiradas da produção em conformidade com o Regulamento (CEE) n.º 2078/92 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0056)) e das superfícies retiradas da produção em conformidade com os artigos 22.º, 23.º e 24.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0057));
+2) «Pastagens permanentes»: as terras ocupadas com erva ou outras forrageiras herbáceas, quer cultivadas (semeadas) quer naturais (espontâneas), que não tenham sido incluídas no sistema de rotação da exploração por um período igual ou superior a cinco anos, com excepção das terras sujeitas a regimes de retirada da produção nos termos do artigo 6.º do Regulamento (CE) n.º 1251/1999 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0055)), das terras sujeitas a regimes de retirada da produção nos termos do n.º 2 do artigo 54.º e do artigo 107.º do Regulamento (CE) n.º 1782/2003, das superfícies retiradas da produção em conformidade com o Regulamento (CEE) n.º 2078/92 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0056)) e das superfícies retiradas da produção em conformidade com os artigos 22.º, 23.º e 24.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0057));
 
 2A) «Erva ou outras forrageiras herbáceas»: todas as plantas herbáceas tradicionalmente presentes nas pastagens naturais ou normalmente incluídas nas misturas de sementes para pastagens ou prados no Estado-Membro em causa (sejam ou não utilizados para apascentar animais). Os Estados-Membros podem incluir plantas indicadas no Anexo IX do Regulamento (CE) n.º 1782/2003;
 
-3) «Regime de identificação e registo de bovinos»: o regime de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0006));
+3) «Regime de identificação e registo de bovinos»: o regime de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0006));
 
 4) «Marca auricular»: a marca auricular utilizada para identificar individualmente os animais referida na alínea a) do artigo 3.º e no artigo 4.º do Regulamento (CE) n.º 1760/2000;
 
@@ -16,7 +16,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6) «Passaporte do animal»: o passaporte do animal emitido em conformidade com a alínea c) do artigo 3.º e com o artigo 6.º do Regulamento (CE) n.º 1760/2000;
 
-7) «Registo»: o registo mantido pelos detentores de animais em conformidade com o artigo 4.º da Directiva 92/102/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0007)), com o artigo 5.º do Regulamento (CE) n.º 21/2004 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0008)), ou com a alínea d) do artigo 3.º e com o artigo 7.º do Regulamento (CE) n.º 1760/2000, respectivamente;
+7) «Registo»: o registo mantido pelos detentores de animais em conformidade com o artigo 4.º da Directiva 92/102/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0007)), com o artigo 5.º do Regulamento (CE) n.º 21/2004 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0008)), ou com a alínea d) do artigo 3.º e com o artigo 7.º do Regulamento (CE) n.º 1760/2000, respectivamente;
 
 8) «Elementos do regime de identificação e registo de bovinos»: os elementos referidos no artigo 3.º do Regulamento (CE) n.º 1760/2000;
 
@@ -44,13 +44,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 20) «Período de retenção»: o período durante o qual um animal objecto de um pedido de ajudas tem de ser mantido na exploração por força das seguintes disposições:
 
-a) Artigos 5.º e 9.º do Regulamento (CE) n.º 2342/1999 da Comissão, de 28 de Outubro de 1999, que estabelece normas de execução do Regulamento (CE) n.º 1254/1999 do Conselho, que estabelece a organização comum de mercado no sector da carne de bovino, no que respeita ao regime de prémios ([^12^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0009)), no respeitante ao prémio especial aos bovinos machos,
+a) Artigos 5.º e 9.º do Regulamento (CE) n.º 2342/1999 da Comissão, de 28 de Outubro de 1999, que estabelece normas de execução do Regulamento (CE) n.º 1254/1999 do Conselho, que estabelece a organização comum de mercado no sector da carne de bovino, no que respeita ao regime de prémios ([^12^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0009)), no respeitante ao prémio especial aos bovinos machos,
 
 b) Artigo 16.º do Regulamento (CE) n.º 2342/1999, no respeitante ao prémio por vaca em aleitamento,
 
 c) Artigo 37.º do Regulamento (CE) n.º 2342/1999, no respeitante ao prémio ao abate,
 
-d) N.º 3 do artigo 2.º do Regulamento (CE) n.º 2550/2001 da Comissão, de 21 de Dezembro de 2001, que estabelece normas de execução do Regulamento (CE) n.º 2529/2001 do Conselho, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino no que respeita ao regime de prémios e que altera o Regulamento (CE) n.º 2419/2001, no respeitante às ajudas pagas relativamente aos ovinos e caprinos; ([^13^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0010))
+d) N.º 3 do artigo 2.º do Regulamento (CE) n.º 2550/2001 da Comissão, de 21 de Dezembro de 2001, que estabelece normas de execução do Regulamento (CE) n.º 2529/2001 do Conselho, que estabelece a organização comum de mercado no sector das carnes de ovino e caprino no que respeita ao regime de prémios e que altera o Regulamento (CE) n.º 2419/2001, no respeitante às ajudas pagas relativamente aos ovinos e caprinos; ([^13^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0010))
 
 21) «Detentor de animais»: qualquer pessoa individual ou colectiva responsável por animais, a título permanente ou temporário, nomeadamente durante o transporte ou num mercado;
 
@@ -68,7 +68,7 @@ d) N.º 3 do artigo 2.º do Regulamento (CE) n.º 2550/2001 da Comissão, de 21 
 
 28) «Sistema geodésico nacional»: um sistema de coordenadas de referência que permite a medição normalizada e a identificação única das parcelas agrícolas em todo o Estado-Membro; no caso de serem utilizados diferentes sistemas de coordenadas, todos os sistemas de um mesmo Estado-Membro devem ser compatíveis;
 
-29) «Organismo pagador»: os serviços e organismos referidos no artigo 4.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/0bd78154-52f1-482f-9b57-767420ca56c4.0010.03/DOC_1#E0011));
+29) «Organismo pagador»: os serviços e organismos referidos no artigo 4.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0011));
 
 30) «Condicionalidade»: os requisitos legais de gestão e as boas condições agrícolas e ambientais, em conformidade com os artigos 4.º e 5.º do Regulamento (CE) n.º 1782/2003;
 

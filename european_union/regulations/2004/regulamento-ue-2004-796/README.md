@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-04-30 | Regulamento (CE) n.° 796/2004 da Comissão, de 21 de Abril de 2004 |
 | 2005-01-01 | REGULAMENTO (CE) N. o 239/2005 |
+| 2005-03-25 | REGULAMENTO (CE) N. o 436/2005 |
