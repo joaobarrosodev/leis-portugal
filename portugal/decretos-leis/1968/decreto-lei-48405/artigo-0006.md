@@ -4,12 +4,14 @@ As categorias de secretários de finanças de 1.ª, 2.ª e 3.ª classes constitu
 
 § 1.º (Revogado.)
 
-§ 2.º A reprovação em dois concursos obrigatórios de admissão à classe seguinte priva igualmente os secretários de finanças do exercício de funções de chefia na própria classe a que pertençam.
+§ 2.º (Revogado.)
 
 § 3.º Os funcionários que, para efeitos do disposto no § 1.º deste artigo, se sujeitem a exercer funções de chefia ou de subchefia em repartições de classe inferior à da sua categoria conservam o direito aos vencimentos correspondentes à categoria que lhes pertença no quadro.
 
 § 4.º É igualmente vedado o exercício de funções de chefia aos oficiais do quadro actual que, passando ao quadro dos secretários de finanças, não tenham feito concurso para secretários de finanças da respectiva classe com classificação igual ou superior a 12 valores, sem que se sujeitem a esse concurso e nele obtenham a classificação exigida.
 
 § 5.º Enquanto não se completar o primeiro curso para secretários de finanças de 3.ª classe, o recrutamento para esta categoria far-se-á nos termos da legislação actualmente em vigor, sem prejuízo da obrigatoriedade da frequência do respectivo curso até à nomeação pelos actuais aspirantes e aspirantes concursados.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/77 - Diário da República n.º 83/1977, Série I de 1977-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-1977-139919), em vigor a partir de 1977-04-14
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 715/75 - Diário do Governo n.º 293/1975, Série I de 1975-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/715-1975-310672), em vigor a partir de 1975-12-25
