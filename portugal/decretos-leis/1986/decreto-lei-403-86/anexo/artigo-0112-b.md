@@ -12,4 +12,8 @@
 
 6 - Tratando-se de projecto de fusão de sociedades, é competente para efectuar a nomeação uma das conservatórias onde estiver situada a sede de qualquer das sociedades envolvidas no processo.
 
+7 - O disposto nos números anteriores não é aplicável à designação de peritos independentes no âmbito dos processos de constituição ou transformação de sociedades anónimas europeias, prevista nas normas comunitárias correspondentes, a qual se rege pelo disposto na legislação nacional aprovada em execução dessas normas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 216/94 - Diário da República n.º 192/1994, Série I-A de 1994-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1994-218347), em vigor a partir de 1994-08-25

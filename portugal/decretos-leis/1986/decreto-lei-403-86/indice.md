@@ -74,6 +74,8 @@
 
 [Artigo 25.º — Competência relativa a pessoas colectivas](anexo/artigo-0025.md)
 
+[Artigo 25.º-A — Competência para o registo de fusão](anexo/artigo-0025-a.md)
+
 [Artigo 26.º — Competência relativa às representações](anexo/artigo-0026.md)
 
 [Artigo 27.º — Mudança voluntária da sede ou do estabelecimento](anexo/artigo-0027.md)
@@ -98,7 +100,7 @@
 
 [Artigo 35.º — Sociedades](anexo/artigo-0035.md)
 
-[Artigo 36.º — Cooperativas](anexo/artigo-0036.md)
+[Artigo 36.º — Sociedades anónimas europeias](anexo/artigo-0036.md)
 
 [Artigo 37.º — Empresas públicas](anexo/artigo-0037.md)
 
@@ -153,6 +155,8 @@
 [Artigo 61.º — Primeiro registo](anexo/artigo-0061.md)
 
 [Artigo 62.º — Elementos da matrícula](anexo/artigo-0062.md)
+
+[Artigo 62.º-A — Cancelamento da matrícula](anexo/artigo-0062-a.md)
 
 [Artigo 63.º — Inscrições](anexo/artigo-0063.md)
 

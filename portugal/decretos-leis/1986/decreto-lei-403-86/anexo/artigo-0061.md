@@ -4,7 +4,11 @@
 
 2 - O disposto no número anterior não é aplicável aos registos decorrentes do processo de insolvência, bem como aos de penhor, penhora, arresto e arrolamento de quotas de sociedades por quotas e penhor de partes de sociedades em nome colectivo e em comandita simples.
 
-3 - Do primeiro registo decorre a matrícula do comerciante individual, da pessoa colectiva ou do estabelecimento individual de responsabilidade limitada.
+3 - No caso de transferência da sede de sociedade anónima europeia para Portugal, o primeiro registo referente a essa sociedade é o da alteração dos estatutos decorrente de tal transferência, sem prejuízo do disposto no número anterior quanto aos registos decorrentes do processo de insolvência.
+
+4 - Do primeiro registo decorre a matrícula do comerciante individual, da pessoa colectiva ou do estabelecimento individual de responsabilidade limitada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
 
