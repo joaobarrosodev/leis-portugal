@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Código da Publicidade
 
 ### Capítulo I — Disposições gerais
@@ -64,6 +66,8 @@
 
 [Artigo 22.º — Cursos](anexo/artigo-0022.md)
 
+[Artigo 22.º-A — Veículos automóveis](anexo/artigo-0022-a.md)
+
 #### Secção IV — Formas especiais de publicidade
 
 [Artigo 23.º — Publicidade domiciliária](anexo/artigo-0023.md)
@@ -80,7 +84,7 @@
 
 #### Secção I — Publicidade de Estado
 
-[Artigo 27.º — Publicidade de Estado ou oficial](anexo/artigo-0027.md)
+[Artigo 27.º — Publicidade do Estado](anexo/artigo-0027.md)
 
 #### Secção II — Relações entre sujeitos da actividade publicitária
 
@@ -113,3 +117,5 @@
 [Artigo 39.º — Aplicação de sanções](anexo/artigo-0039.md)
 
 [Artigo 40.º — Regras especiais sobre competências](anexo/artigo-0040.md)
+
+[Artigo 41.º — Medidas cautelares](anexo/artigo-0041.md)

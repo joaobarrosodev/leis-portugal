@@ -13,3 +13,9 @@
 6 - Entre duas interrupções sucessivas do mesmo programa, para emissão de publicidade, deve mediar um período igual ou superior a 20 minutos.
 
 7 - A transmissão de obras áudio-visuais com duração programada superior a 45 minutos, designadamente longas metragens cinematográficas e filmes concebidos para a televisão, com excepção de séries, folhetins, programas de diversão e documentários, só pode ser interrompida uma vez por cada período completo de 45 minutos, sendo admitida outra interrupção se a duração programada da transmissão exceder em, pelo menos, 20 minutos dois ou mais períodos completos de 45 minutos.
+
+8 - As mensagens publicitárias isoladas só podem ser inseridas a título excepcional.
+
+9 - Entende-se por duração programada de um programa o tempo efectivo do mesmo, descontando o período dedicado às interrupções, publicitárias e outras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)

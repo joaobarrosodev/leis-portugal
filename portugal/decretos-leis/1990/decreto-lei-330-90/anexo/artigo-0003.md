@@ -1,11 +1,13 @@
 ###### Artigo 3.º — Conceito de publicidade
 
-1 - Considera-se publicidade, para efeitos do presente diploma, qualquer forma de comunicação feita no âmbito de uma actividade comercial, industrial, artesanal ou liberal, com o objectivo de promover o fornecimento de bens ou serviços, incluindo direitos e obrigações.
+1 - Considera-se publicidade, para efeitos do presente diploma, qualquer forma de comunicação feita por entidades de natureza pública ou privada, no âmbito de uma actividade comercial, industrial, artesanal ou liberal, com o objectivo directo ou indirecto de:
 
-2 - Considera-se também publicidade qualquer forma de comunicação que vise promover ideias, princípios, iniciativas ou instituições, sem prejuízo do disposto no número seguinte.
+a) Promover, com vista à sua comercialização ou alienação, quaisquer bens ou serviços;
 
-3 - Não se considera publicidade, para efeitos do presente diploma, a propaganda política.
+b) Promover ideias, princípios, iniciativas ou instituições.
 
-4 - A denominada «publicidade de Estado ou oficial», em qualquer das suas formas, é equiparada a publicidade para efeitos de sujeição ao disposto no presente diploma.
+2 - Considera-se, também, publicidade qualquer forma de comunicação da Administração Pública, não prevista no número anterior, que tenha por objectivo, directo ou indirecto, promover o fornecimento de bens ou serviços.
 
-5 - Para efeitos de presente diploma, considera-se publicidade de Estado ou oficial toda aquela que é feita por organismos e serviços da administração central e regional, bem como por institutos públicos nas modalidades de serviços personalizados e de fundos públicos.
+3 - Para efeitos do presente diploma, não se considera publicidade a propaganda política.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)

@@ -11,3 +11,5 @@ b) Exercer uma acção pedagógica, através de propostas ou recomendações, vi
 c) Dar parecer técnico consultivo sobre a aplicação do presente diploma e respectiva legislação complementar;
 
 d) Elaborar anualmente um relatório de actividades.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566), em vigor a partir de 1995-01-22

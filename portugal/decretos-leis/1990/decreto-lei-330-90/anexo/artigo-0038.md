@@ -1,3 +1,5 @@
 ###### Artigo 38.º — Instrução dos processos
 
-A instrução dos processos de contra-ordenação previstos no presente diploma compete ao Instituto Nacional da Defesa do Consumidor.
+A instrução dos processos pelas contra-ordenações previstas neste diploma compete à Inspecção-Geral das Actividades Económicas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)

@@ -18,4 +18,8 @@ f) Utilize linguagem obscena;
 
 g) Encorage comportamentos prejudiciais a protecção do ambiente.
 
+h) Tenha como objecto ideias de conteúdo sindical, político ou religioso.
+
 3 - Só é permitida a utilização de idiomas de outros países na mensagem publicitária quando esta tenha os estrangeiros por destinatários exclusivos ou principais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)

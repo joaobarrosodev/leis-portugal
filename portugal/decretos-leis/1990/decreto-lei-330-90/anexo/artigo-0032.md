@@ -35,3 +35,5 @@ Um representante designado pelas associações das agências de publicidade;
 f) Em representação das associações de defesa do consumidor:
 
 Dois representantes das organizações de consumidores a designar pelas mesmas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566), em vigor a partir de 1995-01-22

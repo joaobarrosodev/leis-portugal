@@ -1,9 +1,25 @@
 ###### Artigo 39.º — Aplicação de sanções
 
-1 - A aplicação das coimas e das sanções acessórias previstas no presente diploma compete a uma comissão constituída por um magistrado judicial designado pelo Conselho Superior da Magistratura, que preside, pelo director-geral da Comunicação Social e pelo director do Instituto Nacional da Defesa do Consumidor, sem prejuízo do disposto no número seguinte.
+1 - A aplicação das coimas previstas no presente diploma compete a uma comissão, constituída pelos seguintes membros:
 
-2 - Sempre que a comissão entender que, conjuntamente com a coima, é de aplicar algumas das sanções acessórias referidas nas alíneas b) a d) do n.º 1 do artigo 35.º, remeterá o respectivo processo, acompanhado de proposta fundamentada, aos membros do Governo que tenham a seu cargo a Direcção-Geral da Comunicação Social e o Instituto Nacional da Defesa do Consumidor, a quem compete, por despacho conjunto, decidir da respectiva aplicação.
+a) O presidente da comissão referida no n.º 2 do artigo 52.º do Decreto-Lei n.º 28/84, de 20 de Janeiro, que presidirá;
 
-3 - Exceptua-se do disposto nos números anteriores a aplicação de sanções aos operadores de televisão, a qual se rege pelo disposto na Lei n.º 58/90, de 7 de Setembro.
+b) O inspector-geral das Actividades Económicas;
 
-4 - As receitas das coimas revertem em 40% para o Instituto Nacional da Defesa do Consumidor e em 60% para o Estado.
+c) O director do Gabinete de Apoio à Imprensa;
+
+d) O presidente do Instituto do Consumidor.
+
+2 - À comissão mencionada nos números anteriores aplica-se, com as devidas adaptações, o Decreto-Lei n.º 214/84, de 3 de Julho, sendo apoiada pelos serviços nele referidos.
+
+3 - Sempre que a comissão entender que, conjuntamente com a coima, é de aplicar alguma das sanções acessórias referidas nas alíneas b) a d) do n.º 1 do artigo 35.º, remeterá o respectivo processo, acompanhado de proposta fundamentada, aos membros do Governo que tenham a seu cargo a tutela da comunicação social e da protecção do consumidor, aos quais compete, por despacho conjunto, decidir da respectiva aplicação.
+
+4 - As receitas das coimas revertem:
+
+a) Em 20% para a entidade autuante;
+
+b) Em 20% para a Inspecção-Geral das Actividades Económicas;
+
+c) Em 60% para o Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/95 - Diário da República n.º 14/1995, Série I-A de 1995-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1995-146566)
