@@ -1,0 +1,3 @@
+###### Artigo 5o
+
+Com a finalidade de determinar a situação económica e comercial em relação a um determinado produto, a Comissão pode pedir aos Estados-membros que lhe forneçam informações estatísticas sobre a evolução do mercado desse produto e que vigiem, para esse efeito, as exportações desse produto em conformidade com as respectivas legislações nacionais e de acordo com as regras a indicar pela Comissão. Os Estados-membros tomarão as medidas necessárias para darem seguimento aos pedidos da Comissão e comunicar-lhe-ao os elementos solicitados. A Comissão informará os outros Estados-membros.
