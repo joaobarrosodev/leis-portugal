@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-04-07 | Decreto n.º 48955 |
+| 1970-01-08 | leis-portugal (ato por identificar) |
