@@ -26,7 +26,9 @@ c) Incentivar a transformação e a comercialização de produtos certificados d
 
 Âmbito geográfico de aplicação
 
-O presente Programa aplica-se nas áreas geográficas de intervenção das Direcções Regionais de Agricultura do Alentejo e da Beira Interior, com excepção das zonas não indemnes de peste suína africana.
+O presente Programa aplica-se nas áreas geográficas de intervenção das Direcções Regionais de Agricultura do Algarve, do Alentejo, do Ribatejo e Oeste e da Beira Interior, com excepção das explorações não indemnes de peste suína africana.
+
+> Alterado pelo/a [Portaria n.º 1042/92](https://diariodarepublica.pt/dr/detalhe/portaria/1042-1992-216295), publicado em 1992-11-06.
 
 3.º
 
