@@ -7,3 +7,5 @@
 3 - Em cada dia só será permitido o uso de uma estacada.
 
 4 - Em cada semana só é permitido dispor a rede de estacada do pôr do Sol de domingo ao nascer do Sol de terça-feira e do pôr do Sol de quinta-feira ao nascer do Sol de sábado.
+
+> Revogado pelo/a [Portaria n.º 38-B/2001 - Diário da República n.º 14/2001, 2º Suplemento, Série I-B de 2001-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/38-b-2001-431465), em vigor a partir de 2001-01-22

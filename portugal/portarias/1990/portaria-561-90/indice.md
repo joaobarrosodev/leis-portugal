@@ -44,6 +44,8 @@
 
 [Artigo 12.º — Pesca e transporte de salmonídeos](artigo-0012.md)
 
+[Artigo 12.º-A — Pesca de moluscos bivalves](artigo-0012-a.md)
+
 [Artigo 13.º — Períodos de defeso](artigo-0013.md)
 
 [Artigo 14.º — Tamanhos mínimos](artigo-0014.md)

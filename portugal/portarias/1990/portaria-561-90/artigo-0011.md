@@ -11,3 +11,5 @@ b) Apenas poderão exercer a pesca com estacada os pescadores pertencentes ao tu
 c) Quando as condições atmosféricas ou quaisquer outras circunstâncias não permitam o exercício da pesca com estacada, o turno a que competir pescar nesse dia perde a vez;
 
 d) Cada turno não poderá exercer a actividade de pesca por período superior a 36 horas a partir da montagem da rede.
+
+> Revogado pelo/a [Portaria n.º 38-B/2001 - Diário da República n.º 14/2001, 2º Suplemento, Série I-B de 2001-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/38-b-2001-431465), em vigor a partir de 2001-01-22
