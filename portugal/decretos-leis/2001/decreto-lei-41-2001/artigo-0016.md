@@ -1,5 +1,11 @@
 ###### Artigo 16.º — Competência
 
-1 - O estatuto de artesão e o estatuto de unidade produtiva artesanal são reconhecidos, no quadro do processo de acreditação a regulamentar nos termos do artigo 21.º, por decisão da Comissão Nacional para a Promoção dos Ofícios e das Microempresas Artesanais, criada pela Resolução do Conselho de Ministros n.º 136/97, de 14 de Agosto, com a redacção que lhe foi dada pela Resolução do Conselho de Ministros n.º 4/2000, de 1 de Fevereiro.
+1 - O reconhecimento do estatuto de artesão e do estatuto de unidade produtiva artesanal é da competência da Comissão Nacional para a Promoção dos Ofícios e das Microempresas Artesanais.
 
-2 - Da decisão da Comissão cabe recurso para o Ministro do Trabalho e da Solidariedade.
+2 - O reconhecimento do estatuto de artesão e de unidade produtiva artesanal para a produção e preparação artesanal de bens alimentares está sujeito a parecer vinculativo dos serviços competentes do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas que, quando esteja em causa o reconhecimento de artesãos e de unidades produtivas artesanais que laborem produtos cujo nome é uma denominação de origem protegida, uma indicação geográfica protegida ou produtos abrangidos por modos de produção particulares, procedem à audição dos respectivos agrupamentos gestores ou equiparados.
+
+3 - O reconhecimento do estatuto de artesão e de unidade produtiva artesanal para o restauro de património cultural, móvel e integrado, está sujeito a parecer vinculativo do Instituto Português de Conservação e Restauro.
+
+4 - Da decisão da Comissão cabe recurso para o Ministro do Trabalho e da Solidariedade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 110/2002 - Diário da República n.º 89/2002, Série I-A de 2002-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2002-304327), em vigor a partir de 2002-04-17
