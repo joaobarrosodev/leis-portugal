@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-10-03 | Decreto Regulamentar Regional n.º 10/94/M |
+| 1998-03-22 | leis-portugal (ato por identificar) |
