@@ -15,3 +15,5 @@ Importa ainda referir que foram ouvidas as associações sindicais representativ
 Assim:
 
 Ao abrigo do disposto no n.º 1 da base XXXI da Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 240/93 - Diário da República n.º 158/1993, Série I-A de 1993-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-1993-375434), em vigor a partir de 1993-07-13

@@ -111,3 +111,7 @@
 [Artigo 39.º — Legislação subsidiária](artigo-0039.md)
 
 [Artigo 40.º — Legislação revogada](artigo-0040.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA ANEXO — Técnicos superiores de saúde](mapa-anexo/anexo.md)
