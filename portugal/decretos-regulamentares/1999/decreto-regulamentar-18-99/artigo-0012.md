@@ -6,6 +6,12 @@ a) A identificação do titular;
 
 b) A finalidade da actividade, iniciativa ou projecto de animação ambiental;
 
-c) O respectivo prazo, o qual não pode ser superior a cinco anos;
+c) A indicação dos dias da semana ou períodos do ano e os locais em que as actividades e serviços objecto da licença são interditos em consequência das normas em vigor na área protegida relativas ao seu ordenamento e à gestão de espécies e habitats;
 
-d) A indicação de obrigatoriedade de pagamento ou de isenção, total ou parcial, da respectiva taxa.
+d) O respectivo prazo, o qual não pode ser superior a cinco anos;
+
+e) O prazo para o pedido de renovação da licença;
+
+f) A indicação de obrigatoriedade de pagamento ou de isenção, total ou parcial, da respectiva taxa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 17/2003 - Diário da República n.º 235/2003, Série I-B de 2003-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/17-2003-481939), em vigor a partir de 2003-10-11

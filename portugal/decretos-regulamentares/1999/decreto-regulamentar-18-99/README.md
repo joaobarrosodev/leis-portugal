@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-08-27 | Decreto Regulamentar n.º 18/99 |
+| 2003-10-11 | Decreto Regulamentar n.º 17/2003 |
