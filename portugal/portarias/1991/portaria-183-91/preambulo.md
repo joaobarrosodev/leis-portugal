@@ -4,7 +4,9 @@ Considerando que as alterações geopolíticas verificadas na Europa Central faz
 
 Considerando que a evolução da procura turística austríaca aconselha a reestruturação dos serviços de promoção turística naquele país, actualmente dependentes do CTP na Alemanha;
 
-Ao abrigo do disposto o n.º 3 do artigo 3.º do [Decreto-Lei n.º 446/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1989-551256), de 30 de Dezembro:
+Ao abrigo do disposto no n.º 4 do artigo 1.º do [Decreto-Lei n.º 199/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-1983-451274), de 19 de Maio:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 86/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/86-1991-459578), publicado em 1991-04-30.
 
 Manda o Governo, pelos Ministros das Finanças, dos Negócios Estrangeiros e do Comércio e Turismo, o seguinte:
 
