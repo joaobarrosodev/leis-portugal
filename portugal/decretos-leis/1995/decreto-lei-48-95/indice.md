@@ -204,7 +204,7 @@
 
 [Artigo 68.º — Efeitos da proibição e da suspensão do exercício de função](codigo-penal/artigo-0068.md)
 
-[Artigo 69.º — Proibição de conduzir veículos motorizados](codigo-penal/artigo-0069.md)
+[Artigo 69.º — Proibição de conduzir veículos com motor](codigo-penal/artigo-0069.md)
 
 ### Capítulo IV — Escolha e medida da pena
 
@@ -296,7 +296,7 @@
 
 [Artigo 100.º — Interdição de actividades](codigo-penal/artigo-0100.md)
 
-[Artigo 101.º — Cassação da licença e interdição da concessão da licença de condução de veículo motorizado](codigo-penal/artigo-0101.md)
+[Artigo 101.º — Cassação do título e interdição da concessão do título de condução de veículo com motor](codigo-penal/artigo-0101.md)
 
 [Artigo 102.º — Aplicação de regras de conduta](codigo-penal/artigo-0102.md)
 
@@ -766,7 +766,7 @@
 
 [Artigo 291.º — Condução perigosa de veículo rodoviário](codigo-penal/artigo-0291.md)
 
-[Artigo 292.º — Condução de veículo em estado de embriaguez](codigo-penal/artigo-0292.md)
+[Artigo 292.º — Condução de veículo em estado de embriaguez ou sob a influência de estupefacientes ou substâncias psicotrópicas](codigo-penal/artigo-0292.md)
 
 [Artigo 293.º — Lançamento de projéctil contra veículo](codigo-penal/artigo-0293.md)
 

@@ -4,10 +4,12 @@
 
 a) Não estando em condições de o fazer com segurança, por se encontrar em estado de embriaguez ou sob influência de álcool, estupefacientes, substâncias psicotrópicas ou produtos com efeito análogo, ou por deficiência física ou psíquica ou fadiga excessiva; ou
 
-b) Violando grosseiramente as regras da circulação rodoviária;
+b) Violando grosseiramente as regras da circulação rodoviária relativas à prioridade, à obrigação de parar, à ultrapassagem, à mudança de direcção, à passagem de peões, à inversão do sentido de marcha em auto-estradas ou em estradas fora de povoações, à marcha atrás em auto-estradas ou em estradas fora de povoações, ao limite de velocidade ou à obrigatoriedade de circular na faixa de rodagem da direita;
 
 e criar deste modo perigo para a vida ou para a integridade física de outrem, ou para bens patrimoniais alheios de valor elevado, é punido com pena de prisão até 3 anos ou com pena de multa.
 
 2 - Se o perigo referido no número anterior for criado por negligência, o agente é punido com pena de prisão até 2 anos ou com pena de multa até 240 dias.
 
 3 - Se a conduta referida no n.º 1 for praticada por negligência, o agente é punido com pena de prisão até 1 ano ou com pena de multa até 120 dias.
+
+> Alterado pelo/a [Lei n.º 77/2001 - Diário da República n.º 161/2001, Série I-A de 2001-07-13](https://diariodarepublica.pt/dr/detalhe/lei/77-2001-388221), em vigor a partir de 2001-07-18

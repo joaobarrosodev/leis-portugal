@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-10-01 | Declaração de Rectificação n.º 73-A/95 |
 | 1998-09-07 | Lei n.º 65/98 |
 | 2000-06-01 | Lei n.º 7/2000 |
+| 2001-07-18 | Lei n.º 77/2001 |
