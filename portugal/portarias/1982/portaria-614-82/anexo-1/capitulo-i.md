@@ -1,5 +1,7 @@
 ### CAPÍTULO I — Disposições gerais
 
-1 - O presente Regulamento aplica-se à produção de semente de variedades de espécies agrícolas e hortícolas acondicionadas, etiquetadas e seladas conforme as directivas consideradas como exigências mínimas e que são objecto deste Regulamento.
+1 - (Revogado.)
 
-2 - A entidade responsável pela aplicação deste Regulamento é a Direcção-Geral de Protecção da Produção Agrícola (DGPPA), pela sua Direcção de Serviços de Controle de Qualidade de Sementes (DSCQS).
+> Revogado pelo/a [Portaria n.º 159/92](https://diariodarepublica.pt/dr/detalhe/portaria/159-1992-175318), publicado em 1992-03-12, com efeitos a partir de 1992-03-17.
+
+2 - (Revogado.)
