@@ -1,3 +1,5 @@
-###### ARTIGO 45.º — (Repetição de provas)
+###### Artigo 45.º — (Repetição de provas)
 
-As provas de selecção poderão ser repetidas uma vez, para melhoria de nota, desde que os funcionários tenham obtido aprovação nas mesmas e sem qualquer dispêndio para o Estado.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

@@ -1,3 +1,5 @@
-###### ARTIGO 103.º — (Resolução de dúvidas)
+###### Artigo 103.º — (Resolução de dúvidas)
 
-As dúvidas surgidas na aplicação do presente decreto-lei serão resolvidas por despacho do Ministro das Finanças e por despacho conjunto do Ministro das Finanças e do membro do Governo que tiver a seu cargo a Administração Pública, quando estiverem em causa matérias da competência deste último.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

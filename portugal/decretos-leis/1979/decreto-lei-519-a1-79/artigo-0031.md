@@ -1,3 +1,5 @@
-###### ARTIGO 31.º — (Promoções dos tesoureiros da Fazenda Pública)
+###### Artigo 31.º — (Promoções dos tesoureiros da Fazenda Pública)
 
-As promoções dos tesoureiros da Fazenda Pública só se efectuarão após a realização dos movimentos de transferências nos termos previstos no artigo anterior.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

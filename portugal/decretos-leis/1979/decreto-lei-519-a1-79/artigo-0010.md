@@ -1,5 +1,5 @@
-###### ARTIGO 10.º — (Horário)
+###### Artigo 10.º — (Horário)
 
-1 - Por razões de eficiência dos serviços, nomeadamente no que diz respeito ao encerramento de contas, abertura e fecho do cofre, ou melhor atendimento do público, poderá o horário de trabalho dos funcionários do quadro geral das tesourarias da Fazenda Pública ser fixado por despacho do Ministro das Finanças, sob proposta da Direcção-Geral do Tesouro, sem prejuízo do regime de horário de trabalho da função pública.
+(Revogado.)
 
-2 - Todas as horas de serviço extraordinárias prestadas para além do horário legalmente estabelecido serão remuneradas nos termos da lei geral.
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

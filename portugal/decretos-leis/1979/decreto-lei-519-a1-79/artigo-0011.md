@@ -1,9 +1,5 @@
-###### ARTIGO 11.º — (classificação de serviço)
+###### Artigo 11.º — (classificação de serviço)
 
-Os funcionários do quadro geral das tesourarias da Fazenda Pública serão objecto de classificação de serviço, nos termos que vierem a ser definidos em portaria a emanar do Ministério das Finanças, sob proposta da Direcção-Geral do Tesouro, de acordo com os critérios em vigor para a função pública em geral, sem prejuízo dos seguintes princípios:
+(Revogado.)
 
-a) Periodicidade da classificação de serviço;
-
-b) Conhecimento ao interessado;
-
-c) Garantia de recurso.
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

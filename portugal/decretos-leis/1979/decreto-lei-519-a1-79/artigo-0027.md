@@ -1,3 +1,5 @@
-###### ARTIGO 27.º — (Prorrogação dos prazos de posse)
+###### Artigo 27.º — (Prorrogação dos prazos de posse)
 
-Os prazos de posse referidos no artigo anterior podem ser prorrogados pelo director-geral do Tesouro quando seja alegado motivo justificado ou quando as exigências do serviço assim o aconselharem.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

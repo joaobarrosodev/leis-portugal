@@ -1,3 +1,5 @@
-###### ARTIGO 69.º — (Balanço semanal)
+###### Artigo 69.º — (Balanço semanal)
 
-O tesoureiro gerente deverá extrair semanalmente do livro Caixa as notas de fundo que permitam a verificação das contas, nesse período, e remetê-las às direcções de finanças distritais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

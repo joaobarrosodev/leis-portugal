@@ -1,3 +1,5 @@
-###### ARTIGO 97.º
+###### Artigo 97.º
 
-Serão aprovados por portaria do Ministro das Finanças, a publicar no prazo de trinta dias a partir da entrada em vigor do presente decreto-lei, os modelos dos impressos e livros de escrita necessários à execução do disposto neste diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

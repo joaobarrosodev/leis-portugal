@@ -1,3 +1,5 @@
-###### ARTIGO 57.º — (Serviço externo)
+###### Artigo 57.º — (Serviço externo)
 
-A prática de actos de serviço externo que por lei não seja da competência de outros funcionários incumbe, quando os não houver, aos tesoureiros-ajudantes a designar pelo tesoureiro gerente ou quem suas vezes fizer.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

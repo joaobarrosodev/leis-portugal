@@ -1,7 +1,5 @@
-###### ARTIGO 24.º — (Local da posse)
+###### Artigo 24.º — (Local da posse)
 
-1 - A posse será, por via de regra, dada pessoalmente e na tesouraria onde o funcionário for colocado.
+(Revogado.)
 
-2 - A posse poderá ser conferida por procuração mediante prévia autorização da Direcção-Geral do Tesouro.
-
-3 - Sempre que se mostre conveniente, a posse poderá ser conferida na Direcção-Geral do Tesouro ou na sede do distrito respectivo.
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

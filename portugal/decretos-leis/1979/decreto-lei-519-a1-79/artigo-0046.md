@@ -1,3 +1,5 @@
-###### ARTIGO 46.º — (Tesoureiros-ajudantes de 1.ª classe)
+###### Artigo 46.º — (Tesoureiros-ajudantes de 1.ª classe)
 
-O recrutamento para a categoria de tesoureiro-ajudante de 1.ª classe não depende da realização de provas de selecção, devendo, no entanto, a determinação do mérito dos candidatos, tendo em vista a respectiva graduação, fazer-se com base nos factores c) e d) referidos no n.º 1 do artigo 41.º, sendo excluídos os candidatos com média de classificação de serviço inferior a 12 valores ou a Suficiente no último triénio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

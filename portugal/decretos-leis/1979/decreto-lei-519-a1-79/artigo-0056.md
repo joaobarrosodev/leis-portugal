@@ -1,3 +1,5 @@
-###### ARTIGO 56.º — (Competência do restante pessoal)
+###### Artigo 56.º — (Competência do restante pessoal)
 
-Aos funcionários sem competência específica estabelecida no presente decreto-lei compete executar os serviços de que sejam encarregados pelos respectivos superiores hierárquicos, sem prejuízo da competência que lhes vier a ser atribuída por despacho do director-geral do Tesouro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

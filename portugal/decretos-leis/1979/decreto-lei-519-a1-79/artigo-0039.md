@@ -1,7 +1,5 @@
-###### ARTIGO 39.º — (Provas de selecção para tesoureiros-ajudantes principais e tesoureiros da Fazenda Pública de 3.ª, 2.ª e 1.ª classes)
+###### Artigo 39.º — (Provas de selecção para tesoureiros-ajudantes principais e tesoureiros da Fazenda Pública de 3.ª, 2.ª e 1.ª classes)
 
-As provas de selecção para recrutamento das categorias de tesoureiro-ajudante principal e de tesoureiro da Fazenda Pública de 3.ª, 2.ª e 1.ª classes são constituídas por:
+(Revogado.)
 
-a) Cursos previstos no artigo 40.º;
-
-b) Exames finais previstos no artigo 41.º
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

@@ -1,5 +1,5 @@
-###### ARTIGO 49.º — (Promoção dos funcionários licenciados)
+###### Artigo 49.º — (Promoção dos funcionários licenciados)
 
-1 - Podem candidatar-se às provas que visem a nomeação para a categoria de tesoureiro da Fazenda Pública de 2.ª classe os funcionários que possuam pelo menos a categoria de tesoureiro-ajudante de 1.ª classe, com classificação não inferior a 12 ou a Suficiente no último triénio, desde que sejam licenciados em Direito, Economia, Finanças ou Organização e Gestão de Empresas.
+(Revogado.)
 
-2 - Podem também candidatar-se às provas que visem a nomeação para a categoria de tesoureiro da Fazenda Pública de 1.ª classe os funcionários que possuam pelo menos a categoria de tesoureiro-ajudante principal, com classificação não inferior a 12 ou Suficiente no último triénio, desde que sejam licenciados em Direito, Economia, Finanças ou Organização e Gestão de Empresas.
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

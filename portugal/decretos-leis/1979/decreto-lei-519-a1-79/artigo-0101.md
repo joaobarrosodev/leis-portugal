@@ -1,3 +1,5 @@
-###### ARTIGO 101.º — (Fornecimento do «Diário da República» às tesourarias da Fazenda Pública)
+###### Artigo 101.º — (Fornecimento do «Diário da República» às tesourarias da Fazenda Pública)
 
-A partir da data da entrada em vigor do presente decreto-lei as tesourarias da Fazenda Pública passarão a receber o Diário da República referente à 1.ª e 2.ª séries.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.

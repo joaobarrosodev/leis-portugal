@@ -1,3 +1,5 @@
-###### ARTIGO 12.º — (Participação dos funcionários na gestão e organização dos serviços)
+###### Artigo 12.º — (Participação dos funcionários na gestão e organização dos serviços)
 
-Os funcionários do quadro geral das tesourarias da Fazenda Pública terão direito à participação na organização dos respectivos serviços, nos termos que vierem a ser definidos na lei geral, mas sempre de acordo com as limitações imperativas decorrentes do disposto no presente decreto-lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), publicado em 2004-12-18.
