@@ -82,9 +82,9 @@ i) Acompanhamento do processo até ao reembolso total pelos trabalhadores da emp
 
 j) Apresentação dos elementos de contabilidade e outros documentos que forem solicitados pelos serviços competentes da Secretaria de Estado da População e Emprego.
 
-12 - O montante do apoio será função das necessidades da empresa determinadas pelos serviços competentes da SEPE, não podendo ultrapassar, independentemente da sua forma, o seguinte limite máximo:
+12 - O montante do apoio será o equivalente ao subsídio de desemprego, por posto de trabalho a criar, durante dois anos, calculado com base no montante mensal mais elevado.
 
-O equivalente ao subsídio de desemprego, por posto de trabalho a criar, durante dois anos, calculado com base no montante mensal mais elevado.
+> Alterado pelo/a [Despacho Normativo n.º 156/80](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/156-1980-473913), publicado em 1980-05-13.
 
 13 - O montante do apoio de natureza técnica será calculado, caso a caso, pelos serviços da DGPE, tendo em conta, entre outros factores, o custo dos meios humanos e materiais utilizados.
 
