@@ -1,7 +1,7 @@
-###### Artigo 20.º — Comissão de auditoria
+###### Artigo 20.º — Realização de auditorias
 
-1 - As auditorias às ONGA e equiparadas realizam-se na respectiva sede social e são efectuadas por uma comissão, nomeada pelo presidente do IPAMB, ouvido o conselho directivo.
+1 - As auditorias às ONGA e equiparadas realizam-se na respectiva sede social e são efectuadas pelo Instituto do Ambiente.
 
-2 - A comissão é constituída por funcionários do IPAMB, por um representante do conselho directivo e, quando necessário, por peritos externos.
+2 - Para a realização das auditorias o Instituto do Ambiente pode recorrer a entidades externas que são sempre acompanhadas por um representante do Instituto.
 
-3 - No acto de nomeação da comissão referida no número anterior é designado, de entre os membros que a integram, um instrutor, a quem incumbe elaborar o relatório da auditoria.
+> Alterado pelo/a [Portaria n.º 71/2003 - Diário da República n.º 16/2003, Série I-B de 2003-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/71-2003-172725), em vigor a partir de 2003-01-25

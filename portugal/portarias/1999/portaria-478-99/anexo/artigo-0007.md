@@ -1,5 +1,5 @@
 ###### Artigo 7.º — Inscrição
 
-1 - A inscrição no Registo das ONGA e equiparadas é feita por despacho do presidente, após parecer do conselho directivo do IPAMB.
+A inscrição no Registo das ONGA e equiparadas é feita por decisão do presidente do Instituto do Ambiente.
 
-2 - O despacho do presidente do IPAMB deve ter em consideração o parecer do conselho directivo e, em caso da sua não adopção, incorporar na decisão as razões de facto e de direito que para tal forem determinantes.
+> Alterado pelo/a [Portaria n.º 71/2003 - Diário da República n.º 16/2003, Série I-B de 2003-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/71-2003-172725), em vigor a partir de 2003-01-25

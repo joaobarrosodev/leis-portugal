@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO REGISTO NACIONAL DAS ORGANIZAÇÕES NÃO GOVERNAMENTAIS DE AMBIENTE (ONGA) E EQUIPARADAS
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
@@ -52,7 +60,7 @@
 
 [Artigo 19.º — Auditorias](anexo/artigo-0019.md)
 
-[Artigo 20.º — Comissão de auditoria](anexo/artigo-0020.md)
+[Artigo 20.º — Realização de auditorias](anexo/artigo-0020.md)
 
 [Artigo 21.º — Notificação da auditoria](anexo/artigo-0021.md)
 
