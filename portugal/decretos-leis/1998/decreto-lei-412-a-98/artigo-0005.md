@@ -1,0 +1,3 @@
+###### Artigo 5.º — Chefe de secção
+
+O recrutamento para a categoria de chefe de secção faz-se de entre assistentes administrativos especialistas, tendo preferência, em igualdade de classificação, os candidatos habilitados com o curso de administração autárquica e que tenham frequentado, com aproveitamento, o curso de aperfeiçoamento profissional para chefe de secção, organizado pelo Centro de Estudos e Formação Autárquica.
