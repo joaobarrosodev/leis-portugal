@@ -20,19 +20,21 @@ III) Instrumentação e Tecnologia Aplicadas em Biologia ... 2
 
 b) Optativas:
 
-I) Biologia ... 12
+I) Biologia ... 8
 
-II) Bioquímica ... 12
+II) Bioquímica ... 8
 
-III) Biofísica ... 12
+III) Biofísica ... 8
 
 c) Seminário:
 
-I) Biologia ... 2
+I) Biologia ... 4
 
-II) Bioenergética ... 2
+II) Bioenergética ... 4
 
-Total ... 22
+Total ... 20
+
+> Alterado pelo/a [Portaria n.º 1016/82](https://diariodarepublica.pt/dr/detalhe/portaria/1016-1982-378302), publicado em 1982-11-03.
 
 4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
 
@@ -65,3 +67,5 @@ V) Fisiologia Vegetal;
 VI) Genética e Biologia Molecular;
 
 VII) Microbiologia.
+
+> Alterado pelo/a [Portaria n.º 92/88](https://diariodarepublica.pt/dr/detalhe/portaria/92-1988-282970), publicado em 1988-02-10.
