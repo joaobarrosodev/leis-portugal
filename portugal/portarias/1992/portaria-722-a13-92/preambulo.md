@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Alfaiates, município do Sabugal, com uma área de 1992 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Alfaiates, município do Sabugal, com a área de 1819 ha.
+
+> Alterado pelo/a [Portaria n.º 746/97](https://diariodarepublica.pt/dr/detalhe/portaria/746-1997-194605), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 746/97](https://diariodarepublica.pt/dr/detalhe/portaria/746-1997-194605), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Alfaiates (registo na Direcção-Geral das Florestas n.º 2.1065.91), com sede em Alfaiates, Sabugal, a zona de caça associativa de Alfaiates (processo n.º 1234 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02390239.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/198b00/44774477.pdf)
