@@ -1,0 +1,7 @@
+**Directiva 89/594/CEE do Conselho de 30 de Outubro de 1989 que altera as Directivas 75/362/CEE, 77/452/CEE, 78/686/CEE, 78/1026/CEE e 80/154/CEE, relativas ao reconhecimento mútuo dos diplomas, certificados e outros títulos de médico, enfermeiro responsável por cuidados gerais, dentista, veterinário e parteira, respectivamente, bem como as Directivas 75/363/CEE, 78/1027/CEE e 80/155/CEE, que têm por objectivo a coordenação das disposições legislativas, regulamentares e administrativas respeitantes às actividades de médico, de veterinário e de parteira** *Jornal Oficial nº L 341 de 23/11/1989 p. 0019 - 0029 Edição especial finlandesa: Capítulo 6 Fascículo 3 p. 0013 Edição especial sueca: Capítulo 6 Fascículo 3 p. 0013*
+
+DIRECTIVA DO CONSELHO de 30 de Outubro de 1989 que altera as Directivas 75/362/CEE, 77/452/CEE, 78/686/CEE, 78/1026/CEE e 80/154/CEE, relativas ao reconhecimento mútuo dos diplomas, certificados e outros títulos de médico, enfermeiro responsável por cuidados gerais, dentista, veterinário e parteira, respectivamente, bem como as Directivas 75/363/CEE, 78/1027/CEE e 80/155/CEE, que têm por objectivo a coordenação das disposições legislativas, regulamentares e administrativas respeitantes às actividades de médico, de veterinário e de parteira (89/594/CEE)
+
+O CONSELHO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 49º, 57º nº 1 e primeira a terceira frases do nº 2 e o seu

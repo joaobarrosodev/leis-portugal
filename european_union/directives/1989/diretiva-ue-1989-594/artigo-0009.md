@@ -1,0 +1,7 @@
+###### Artigo 9º
+
+1. Os Estados-membros que tenham revogado as disposições legislativas, regulamentares e administrativas relativas à emissão dos diplomas, certificados e outros títulos de neuropsiquiatria, de radiologia, de cirurgia cárdio-torácica, de cirurgia vascular, de cirurgia gastrintestinal, de hematologia biológica, de fisioterapia ou de medicina tropical e tomado medidas relativas a direitos adquiridos a favor dos seus próprios nacionais, reconhecerão aos nacionais dos outros Estados-membros o direito de beneficiar dessas mesmas medidas, desde que os diplomas, certificados e outros títulos de neuropsiquiatria, de radiologia, de cirurgia cárdio-torácica, de cirurgia vascular, de cirurgia gastrintestinal, de hematologia biológica, de fisioterapia ou de medicina tropical destes últimos reúnam as condições pertinentes referidas quer no nº 2 do artigo 9º da Directiva 75//362/CEE quer nos artigos 2º, 3º e 5º da Directiva 75/362/CEE quer nos artigos 2º, 3º e 5º da Directiva 75/363/CEE, e na medida em que estes diplomas, certificados e outros títulos tenham sido emitidos antes da data a partir da qual o Estado-membro de acolhimento deixou de emitir os seus diplomas, certificados ou outros títulos para a especialidade em causa.
+
+2. As datas em que os Estados-membros em causa revogaram as disposições legislativas, regulamentares e administrativas relativas aos diplomas, certificados e outros títulos referidos no nº 1 constam do anexo.
+
+3. Ficam revogados o no 4 do artigo 9º da Directiva 75/362/CEE e o artigo 15º da Directiva 82/76/CEE.
