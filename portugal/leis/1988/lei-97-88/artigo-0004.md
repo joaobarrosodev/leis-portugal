@@ -14,4 +14,8 @@ e) Não apresentar disposições, formatos ou cores que possam confundir-se com 
 
 f) Não prejudicar a circulação dos peões, designadamente dos deficientes.
 
-2 - É proibida, em qualquer caso, a realização de inscrições ou pinturas murais em monumentos nacionais, edifícios religiosos, sedes de órgão de soberania, de regiões autónomas ou de autarquias locais, tal como em sinais de trânsito, placas de sinalização rodoviárias, interior de quaisquer repartições ou edifícios públicos ou franqueados ao público, incluindo estabelecimentos comerciais e centros históricos como tal declarados ao abrigo da competente regulamentação urbanística.
+2 - É proibida a utilização, em qualquer caso, de materiais não biodegradáveis na afixação e inscrição de mensagens de publicidade e propaganda.
+
+3 - É proibida, em qualquer caso, a realização de inscrições ou pinturas murais em monumentos nacionais, edifícios religiosos, sedes de órgão de soberania, de regiões autónomas ou de autarquias locais, tal como em sinais de trânsito, placas de sinalização rodoviárias, interior de quaisquer repartições ou edifícios públicos ou franqueados ao público, incluindo estabelecimentos comerciais e centros históricos como tal declarados ao abrigo da competente regulamentação urbanística.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 23/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/23-2000-324144), em vigor a partir de 2001-08-28, produz efeitos a partir de 2001-01-01

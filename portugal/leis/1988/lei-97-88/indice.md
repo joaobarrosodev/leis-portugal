@@ -23,3 +23,5 @@
 [Artigo 10.º — Contra-ordenações](artigo-0010.md)
 
 [Artigo 11.º — Competência regulamentar](artigo-0011.md)
+
+[Assinatura](assinatura.md)
