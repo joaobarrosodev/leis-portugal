@@ -11,19 +11,3 @@ Ainda se aproveita o presente diploma para tornar extensiva a todas as associaç
 Nestes termos:
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º A amortização dos empréstimos concedidos ao abrigo da [Lei n.º 2017](https://diariodarepublica.pt/dr/detalhe/lei/2017-1946-154874), de 25 de Junho de 1946, e legislação complementar e destinados a arborizações florestais ou frutícolas terá início quando o arvoredo entrar em exploração.
-
-§ 1.º O capital do empréstimo vencerá juros a partir do ano imediatamente anterior ao início de amortização.
-
-§ 2.º A importância a amortizar, capital e juros, poderá ser dividida em fracções, até três, fixando-se para essas fracções períodos de amortização, no total máximo de 30 anos, e dividindo-se a importância a pagar em cada período em prestações anuais e iguais.
-
-Art. 2.º O limite de 20 contos estabelecido nos §§ 2.º e 3.º do artigo 10.º do [Decreto-Lei n.º 43355](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43355-1960-512991), de 24 de Novembro de 1960, passa a ser de 50 contos.
-
-Art. 3.º É aplicável a todas as associações agrícolas com estatutos aprovados pelo Secretário de Estado da Agricultura e sujeitas à fiscalização da repartição respectiva da Direcção-Geral dos Serviços Agrícolas o disposto no § 1.º do artigo 10.º do [Decreto-Lei n.º 43355](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43355-1960-512991), de 24 de Novembro de 1960.
-
-Publique- se e cumpra-se como nele se contém.
-
-Paços do Governo da República, 2 de Dezembro de 1963. - AMÉRICO DEUS RODRIGUES THOMAZ - António de Oliveira Salazar - José Gonçalo da Cunha Sottomayor Correia de Oliveira - Manuel Gomes de Araújo - Alfredo Rodrigues dos Santos Júnior - João de Matos Antunes Varela - António Manuel Pinto Barbosa - Joaquim da Luz Cunha - Fernando Quintanilha Mendonça Dias - Alberto Marciano Gorjão Franco Nogueira - Eduardo de Arantes e Oliveira - António Augusto Peixoto Correia - Inocêncio Galvão Teles - Luís Maria Teixeira Pinto - Carlos Gomes da Silva Ribeiro - José João Gonçalves de Proença - Luís Le Cocq de Albuquerque de Azevedo Coutinho.
-
-Para ser presente à Assembleia Nacional.
