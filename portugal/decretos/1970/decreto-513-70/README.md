@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1970-10-30 | Decreto n.º 513/70 |
 | 1970-11-30 | Rectificação |
 | 1980-11-12 | Decreto Regulamentar n.º 13/80 |
+| 1987-01-02 | Decreto-Lei n.º 404/86 |

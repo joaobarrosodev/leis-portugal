@@ -1,7 +1,9 @@
 ###### Artigo 2.º
 
-- 1. Os elevadores deverão ser vigiados e conservados por uma entidade especializada, reconhecida pela Direcção-Geral dos Serviços Eléctricos, que assumirá a responsabilidade criminal e civil, esta solidàriamente com o proprietário, pelos acidentes causados por deficiente conservação dos elevadores ou por o seu funcionamento não se conformar com as normas aplicáveis.
+1. Os elevadores deverão ser vigiados e conservados por uma entidade especializada, reconhecida pela Direcção-Geral dos Serviços Eléctricos, que assumirá a responsabilidade criminal e civil, esta solidàriamente com o proprietário, pelos acidentes causados por deficiente conservação dos elevadores ou por o seu funcionamento não se conformar com as normas aplicáveis.
 
-2. Poderão assumir a responsabilidade pela conservação de elevadores engenheiros electrotécnicos ou mecânicos, agentes técnicos de engenharia electro-mecânica, electricistas ou empresas qualificadas.
+2. (Revogado);
 
-3. A seu requerimento, a Direcção-Geral dos Serviços Eléctricos inscreverá em cadastro próprio as entidades que se mostrem idóneas para assumir a responsabilidade pela conservação de elevadores.
+3. (Revogado);
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 404/86 - Diário da República n.º 278/1986, Série I de 1986-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1986-221520), em vigor a partir de 1987-01-02
