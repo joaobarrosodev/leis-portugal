@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-09-12 | Decreto-Lei n.º 497/75 |
+| 1975-10-31 | Declaração |
