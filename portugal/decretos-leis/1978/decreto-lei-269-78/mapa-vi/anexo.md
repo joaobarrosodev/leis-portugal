@@ -758,15 +758,11 @@ Quadro de juízes: 1.
 
 Alfândega da Fé:
 
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Magistrado comum a Moncorvo.
+Quadro de juízes: 1.
 
 Alijó:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Murça.
+Quadro de juízes: 1.
 
 Almada:
 
@@ -776,21 +772,15 @@ Quadro de juízes: 1 por juízo.
 
 Almeida:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Figueira de Castelo Rodrigo.
+Quadro de juízes: 1.
 
 Almodôvar:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Ourique.
+Quadro de juízes: 1.
 
 Alvaiázere:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Ferreira do Zêzere.
+Quadro de juízes: 1.
 
 Amarante:
 
@@ -822,15 +812,11 @@ Quadro de juízes: 1.
 
 Arcos de Valdevez:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Ponte da Barca.
+Quadro de juízes: 1.
 
 Arganil:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Pampilhosa da Serra.
+Quadro de juízes: 1.
 
 Armamar:
 
@@ -852,15 +838,11 @@ Quadro de juízes: 1 por juízo.
 
 Avis:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Fronteira.
+Quadro de juízes: 1.
 
 Baião:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Mesão Frio.
+Quadro de juízes: 1.
 
 Barcelos:
 
@@ -890,9 +872,7 @@ Quadro de juízes: 1.
 
 Boticas:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vila Pouca de Aguiar.
+Quadro de juízes: 1.
 
 Braga:
 
@@ -922,9 +902,7 @@ Quadro de juízes: 1 por juízo.
 
 Caminha:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vila Nova de Cerveira.
+Quadro de juízes: 1.
 
 Cantanhede:
 
@@ -932,9 +910,7 @@ Quadro de juízes: 1.
 
 Carrazeda de Ansiães:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vila Flor.
+Quadro de juízes: 1.
 
 Cartaxo:
 
@@ -974,9 +950,7 @@ Quadro de juízes: 1.
 
 Castelo de Vide:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Nisa.
+Quadro de juízes: 1.
 
 Castro Daire:
 
@@ -984,15 +958,11 @@ Quadro de juízes: 1.
 
 Celorico de Basto:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Mondim de Basto.
+Quadro de juízes: 1.
 
 Celorico da Beira:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Fornos de Algodres.
+Quadro de juízes: 1.
 
 Chaves:
 
@@ -1000,9 +970,7 @@ Quadro de juízes: 1.
 
 Cinfães:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Resende.
+Quadro de juízes: 1.
 
 Coimbra:
 
@@ -1018,9 +986,7 @@ Quadro de juízes: 1.
 
 Condeixa-a-Nova:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Penela.
+Quadro de juízes: 1.
 
 Coruche:
 
@@ -1032,9 +998,7 @@ Quadro de juízes: 1.
 
 Cuba:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Portel.
+Quadro de juízes: 1.
 
 Elvas:
 
@@ -1082,15 +1046,11 @@ Quadro de juízes: 1.
 
 Ferreira do Zêzere:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Alvaiázere.
+Quadro de juízes: 1.
 
 Figueira de Castelo Rodrigo:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Almeida.
+Quadro de juízes: 1.
 
 Figueira da Foz:
 
@@ -1104,15 +1064,11 @@ Quadro de juízes: 1.
 
 Fornos de Algodres:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Celorico da Beira.
+Quadro de juízes: 1.
 
 Fronteira:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Avis.
+Quadro de juízes: 1.
 
 Funchal:
 
@@ -1158,9 +1114,7 @@ Quadro de juízes: 1.
 
 Idanha-a-Nova:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Penamacor.
+Quadro de juízes: 1.
 
 Ilha das flores:
 
@@ -1264,9 +1218,7 @@ Quadro de juízes: 1.
 
 Lousã:
 
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Magistrado comum a Penacova.
+Quadro de juízes: 1.
 
 Lousada:
 
@@ -1280,7 +1232,7 @@ Macau:
 
 Tribunal de competência genérica:
 
-Quadro de juízes: 1.
+Quadro de juízes: 2.
 
 Tribunal de Instrução Criminal:
 
@@ -1316,9 +1268,7 @@ Quadro de juízes: 1 por juízo.
 
 Meda:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vila Nova de Foz Côa.
+Quadro de juízes: 1.
 
 Melgaço:
 
@@ -1326,21 +1276,15 @@ Quadro de juízes: 1.
 
 Mértola:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Serpa.
+Quadro de juízes: 1.
 
 Mesão Frio:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Baião.
+Quadro de juízes: 1.
 
 Miranda do Douro:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vimioso.
+Quadro de juízes: 1.
 
 Mirandela
 
@@ -1364,21 +1308,15 @@ Quadro de juízes: 1.
 
 Monchique:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Silves.
+Quadro de juízes: 1.
 
 Moncorvo:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Alfândega da Fé.
+Quadro de juízes: 1.
 
 Mondim de Basto:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Celorico de Basto.
+Quadro de juízes: 1.
 
 Montalegre:
 
@@ -1402,21 +1340,15 @@ Quadro de juízes: 1.
 
 Murça:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Alijó.
+Quadro de juízes: 1.
 
 Nisa:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Castelo de Vide.
+Quadro de juízes: 1.
 
 Nordeste:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Povoação.
+Quadro de juízes: 1.
 
 Odemira:
 
@@ -1442,9 +1374,7 @@ Quadro de juízes: 1.
 
 Oleiros:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Sertã.
+Quadro de juízes: 1.
 
 Olhão:
 
@@ -1456,9 +1386,7 @@ Quadro de juízes: 1.
 
 Oliveira de Frades:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vouzela.
+Quadro de juízes: 1.
 
 Oliveira do Hospital:
 
@@ -1466,9 +1394,7 @@ Quadro de juízes: 1.
 
 Ourique:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Almodôvar.
+Quadro de juízes: 1.
 
 Ovar:
 
@@ -1482,9 +1408,7 @@ Quadro de juízes: 1.
 
 Pampilhosa da Serra:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Arganil.
+Quadro de juízes: 1.
 
 Paredes:
 
@@ -1494,15 +1418,11 @@ Quadro de juízes: 1 por juízo.
 
 Paredes de Coura:
 
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Magistrado comum a Valença.
+Quadro de juízes: 1.
 
 Penacova:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Lousã.
+Quadro de juízes: 1.
 
 Penafiel:
 
@@ -1510,15 +1430,11 @@ Quadro de juízes: 1.
 
 Penamacor:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Idanha-a-Nova.
+Quadro de juízes: 1.
 
 Penela:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Condeixa-a-Nova
+Quadro de juízes: 1.
 
 Peniche:
 
@@ -1530,9 +1446,7 @@ Quadro de juízes: 1.
 
 Pinhel:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Trancoso.
+Quadro de juízes: 1.
 
 Pombal:
 
@@ -1558,9 +1472,7 @@ Quadro de juízes: 1.
 
 Ponte da Barca:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Arcos de Valdevez.
+Quadro de juízes: 1.
 
 Ponte de Lima:
 
@@ -1576,9 +1488,7 @@ Quadro de juízes: 1.
 
 Portel:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Cuba.
+Quadro de juízes: 1.
 
 Portimão:
 
@@ -1624,21 +1534,15 @@ Quadro de juízes: 1.
 
 Porto Santo:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Santa Cruz.
+Quadro de juízes: 1.
 
 Povoação:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Nordeste.
+Quadro de juízes: 1.
 
 Póvoa de Lanhoso:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Vieira do Minho.
+Quadro de juízes: 1.
 
 Póvoa de Varzim:
 
@@ -1646,21 +1550,15 @@ Quadro de juízes: 1.
 
 Redondo:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Reguengos de Monsaraz.
+Quadro de juízes: 1.
 
 Reguengos de Monsaraz:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Redondo.
+Quadro de juízes: 1.
 
 Resende:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Cinfães.
+Quadro de juízes: 1.
 
 Ribeira Grande:
 
@@ -1672,9 +1570,7 @@ Quadro de juízes: 1.
 
 Sabrosa:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum ao 1.º juízo de Vila Real.
+Quadro de juízes: 1.
 
 Sabugal:
 
@@ -1686,9 +1582,7 @@ Quadro de juízes: 1.
 
 Santa Cruz:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Porto Santo.
+Quadro de juízes: 1.
 
 Santarém:
 
@@ -1718,9 +1612,7 @@ Quadro de juízes: 1.
 
 S. João da Pesqueira:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Tabuaço.
+Quadro de juízes: 1.
 
 S. Pedro do Sul:
 
@@ -1732,9 +1624,7 @@ Quadro de juízes: 1.
 
 Sátão:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum ao 1.º juízo de Viseu.
+Quadro de juízes: 1.
 
 Seia:
 
@@ -1746,15 +1636,11 @@ Quadro de juízes: 1.
 
 Serpa:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Mértola.
+Quadro de juízes: 1.
 
 Sertã:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Oleiros.
+Quadro de juízes: 1.
 
 Sesimbra:
 
@@ -1774,9 +1660,7 @@ Quadro de juízes: 1.
 
 Silves:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Monchique.
+Quadro de juízes: 1.
 
 Sintra:
 
@@ -1794,9 +1678,7 @@ Quadro de juízes: 1.
 
 Tabuaço:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a S. João da Pesqueira.
+Quadro de juízes: 1.
 
 Tavira:
 
@@ -1830,9 +1712,7 @@ Quadro de juízes: 1.
 
 Trancoso:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Pinhel.
+Quadro de juízes: 1.
 
 Vagos:
 
@@ -1844,9 +1724,7 @@ Quadro de juízes: 1.
 
 Valença:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Paredes de Coura.
+Quadro de juízes: 1.
 
 Valpaços.
 
@@ -1860,9 +1738,7 @@ Quadro de juízes: 1 por juízo.
 
 Vieira do Minho:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Póvoa de Lanhoso.
+Quadro de juízes: 1.
 
 Vila do Conde:
 
@@ -1878,9 +1754,7 @@ Quadro de juízes: 1 por juízo.
 
 Vila Flor:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Carrazeda de Ansiães.
+Quadro de juízes: 1.
 
 Vila Franca do Campo:
 
@@ -1894,9 +1768,7 @@ Quadro de juízes: 1 por juízo.
 
 Vila Nova de Cerveira:
 
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Magistrado comum a Caminha.
+Quadro de juízes: 1.
 
 Vila Nova de Famalicão:
 
@@ -1912,9 +1784,7 @@ Quadro de juízes: 1.
 
 Vila Nova de Foz Côa:
 
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Magistrado comum a Meda.
+Quadro de juízes: 1.
 
 Vila Nova de Gaia:
 
@@ -1928,9 +1798,7 @@ Quadro de juízes: 1.
 
 Vila Pouca de Aguiar:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Boticas.
+Quadro de juízes: 1.
 
 Vila da Praia da Vitória:
 
@@ -1958,9 +1826,7 @@ Quadro de juízes: 1.
 
 Vimioso:
 
-Quadro de juízes: 1 (ver nota a).
-
-(nota a) Magistrado comum a Miranda do Douro.
+Quadro de juízes: 1.
 
 Vinhais:
 
@@ -1976,9 +1842,9 @@ Quadro de juízes: 1 por juízo (ver nota a).
 
 Vouzela:
 
-Quadro de juízes: 1 (ver nota a).
+Quadro de juízes: 1.
 
-(nota a) Magistrado comum a Oliveira de Frades.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 519-X/79 - Diário da República n.º 299/1979, 1º Suplemento, Série I de 1979-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-x-1979-157030), em vigor a partir de 1979-12-30
 

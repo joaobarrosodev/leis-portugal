@@ -30,7 +30,7 @@
 
 [Artigo 14.º — (Competência do juiz do processo)](artigo-0014.md)
 
-[Artigo 15.º — (Tribunal Colectivo da Comarca de Macau)](artigo-0015.md)
+[Artigo 15.º — (Tribunal Colectivo da Comarca de Macau e Tribunal de Execução das Penas)](artigo-0015.md)
 
 [Artigo 16.º — (Alçada na comarca de Macau)](artigo-0016.md)
 
@@ -42,19 +42,19 @@
 
 [Artigo 20.º — (Juízes administradores)](artigo-0020.md)
 
-[Artigo 21.º — (Substituição do juiz de direito)](artigo-0021.md)
+[Artigo 21.º — (Substituição pelo juiz de direito)](artigo-0021.md)
 
 [Artigo 22.º — (Substituição do juiz de círculo)](artigo-0022.md)
 
 [Artigo 23.º — (Substituição de juízes em tribunais de competência específica)](artigo-0023.md)
 
-[Artigo 24.º — (Substituição de juízes de instrução)](artigo-0024.md)
+[Artigo 24.º — (Substituição dos juízes de instrução criminal)](artigo-0024.md)
 
-[Artigo 25.º — (Substituição de juízes em tribunais do trabalho)](artigo-0025.md)
+[Artigo 25.º — (Substituição dos juízes dos tribunais do trabalho)](artigo-0025.md)
 
-[Artigo 26.º — (Substituição de juízes em tribunais de menores)](artigo-0026.md)
+[Artigo 26.º — (Substituição dos juízes dos tribunais de menores)](artigo-0026.md)
 
-[Artigo 27.º — (Substituição de juízes em tribunais de execução das penas)](artigo-0027.md)
+[Artigo 27.º — (Substituição dos juízes nos tribunais de execução das penas)](artigo-0027.md)
 
 [Artigo 28.º — (Regime supletivo de substituição)](artigo-0028.md)
 
@@ -104,7 +104,7 @@
 
 [Artigo 51.º — (3.ª Secção do Supremo Tribunal Administrativo)](artigo-0051.md)
 
-[Artigo 52.º — (Equipamento, fundos e livros, processos e papéis da Comissão Arbitral de Assistência e do Tribunal de Recurso de Avaliações de Lisboa)](artigo-0052.md)
+[Artigo 52.º — (Equipamento, fundos e livros, processos e papéis da Comissão Arbitral de Assistência e do Tribunal de Recurso de Avaliações de Lisboa.)](artigo-0052.md)
 
 [Artigo 53.º — (Equipamento, fundos e livros, processos e papéis da Comissão Arbitral de Assistência e do Tribunal de Recurso de Avaliações do Porto)](artigo-0053.md)
 

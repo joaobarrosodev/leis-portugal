@@ -30,7 +30,7 @@ Comarca de Macau:
 
 1 procurador-geral-adjunto (ver nota a).
 
-1 delegado do procurador da República (ver nota a).
+2 delegados do procurador da República (ver nota a).
 
 (nota a) Nos termos do n.º 1 do artigo 306.º da Constituição da República e do artigo 52.º da Lei n.º 1/76, de 17 de Fevereiro.
 
@@ -52,7 +52,7 @@ Delegados do procurador da República
 
 Comarcas:
 
-Abrantes: 2 (1 magistrado comum a Mação).
+Abrantes: 2.
 
 Águeda: 2.
 
@@ -68,17 +68,17 @@ Alcobaça: 2.
 
 Alenquer: 1.
 
-Alfândega da Fé: 1 (magistrado comum a Moncorvo).
+Alfândega da Fé: 1.
 
-Alijó: 1 (magistrado comum a Murça).
+Alijó: 1.
 
 Almada: 4 (1 para o Tribunal do Trabalho).
 
-Almeida: 1 (magistrado comum a Figueira de Castelo Rodrigo).
+Almeida: 1.
 
-Almodôvar: 1 (magistrado comum a Ourique).
+Almodôvar: 1.
 
-Alvaiázere: 1 (magistrado comum a Ferreira do Zêzere).
+Alvaiázere: 1.
 
 Amarante: 1.
 
@@ -90,11 +90,11 @@ Angra do Heroísmo: 2 (1 para o Tribunal do Trabalho).
 
 Ansião: 1.
 
-Arcos de Valdevez: 1 (magistrado comum a Ponte da Barca).
+Arcos de Valdevez: 1.
 
-Arganil: 1 (magistrado comum a Pampilhosa da Serra).
+Arganil: 1.
 
-Armamar: 1 (magistrado comum a Moimenta da Beira).
+Armamar: 1.
 
 Arouca: 1.
 
@@ -102,9 +102,9 @@ Arraiolos: 1.
 
 Aveiro: 4 (1 para o Tribunal do Trabalho).
 
-Avis: 1 (magistrado comum a Fronteira).
+Avis: 1.
 
-Baião: 1 (magistrado comum a Mesão Frio).
+Baião: 1.
 
 Barcelos: 3 (1 para o Tribunal do Trabalho).
 
@@ -114,7 +114,7 @@ Beja: 2 (1 para o Tribunal do Trabalho).
 
 Benavente: 1.
 
-Boticas: 1 (magistrado comum a Chaves).
+Boticas: 1.
 
 Braga: 4 (1 para o Tribunal do Trabalho).
 
@@ -124,11 +124,11 @@ Cabeceiras de Basto: 1.
 
 Caldas da Rainha: 3 (1 para o Tribunal do Trabalho).
 
-Caminha: 1 (magistrado comum a Vila Nova de Cerveira).
+Caminha: 1.
 
 Cantanhede: 1.
 
-Carrazeda de Ansiães: 1 (magistrado comum a Vila Flor).
+Carrazeda de Ansiães: 1.
 
 Cartaxo: 1.
 
@@ -138,27 +138,27 @@ Castelo Branco: 2 (1 para o Tribunal do Trabalho).
 
 Castelo de Paiva: 1.
 
-Castelo de Vide: 1 (magistrado comum a Nisa).
+Castelo de Vide: 1.
 
 Castro Daire: 1.
 
-Celorico de Basto: 1 (magistrado comum a Mondim de Basto).
+Celorico de Basto: 1.
 
-Celorico da Beira: 1 (magistrado comum a Fornos de Algodres).
+Celorico da Beira: 1.
 
-Chaves 2 (1 magistrado comum a Boticas).
+Chaves 2.
 
-Cinfães: 1 (magistrado comum a Resende).
+Cinfães: 1.
 
 Coimbra: 6 (1 para o Tribunal do Trabalho).
 
-Condeixa-a-Nova: 1 (magistrado comum a Penela).
+Condeixa-a-Nova: 1.
 
 Coruche: 1.
 
 Covilhã: 2 (1 para o Tribunal do Trabalho).
 
-Cuba: 1 (magistrado comum a Portel).
+Cuba: 1.
 
 Elvas: 1.
 
@@ -180,17 +180,17 @@ Felgueiras: 1.
 
 Ferreira do Alentejo: 1.
 
-Ferreira do Zêzere: 1 (magistrado comum a Alvaiázere).
+Ferreira do Zêzere: 1.
 
-Figueira de Castelo Rodrigo: 1 (magistrado comum a Almeida).
+Figueira de Castelo Rodrigo: 1.
 
 Figueira da Foz: 3 (1 para o Tribunal do Trabalho).
 
 Figueiró dos Vinhos: 1.
 
-Fornos de Algodres: (magistrado comum a Celorico da Beira).
+Fornos de Algodres: 1.
 
-Fronteira: 1 (magistrado comum a Avis).
+Fronteira: 1.
 
 Funchal: 4 (1 para o Tribunal do Trabalho).
 
@@ -208,7 +208,7 @@ Guimarães: 4 (1 para o Tribunal do Trabalho).
 
 Horta: 1.
 
-Idanha-a-Nova: 1 (magistrado comum a Penamacor).
+Idanha-a-Nova: 1.
 
 Ilha das Flores: 1.
 
@@ -234,11 +234,11 @@ Loures: 4 (1 para o Tribunal do Trabalho).
 
 Lourinhã: 1.
 
-Lousã: 1 (magistrado comum a Penacova).
+Lousã: 1.
 
 Lousada: 1.
 
-Mação: 1 (magistrado comum a Abrantes).
+Mação: 1.
 
 Macedo de Cavaleiros: 1.
 
@@ -252,31 +252,31 @@ Marinha Grande: 1.
 
 Matosinhos: 5 (2 para o Tribunal do Trabalho).
 
-Meda: 1 (magistrado comum a Vila Nova de Foz Côa).
+Meda: 1.
 
 Melgaço: 1.
 
-Mértola: 1 (magistrado comum a Serpa).
+Mértola: 1.
 
-Mesão Frio: 1 (magistrado comum a Baião).
+Mesão Frio: 1.
 
-Miranda do Douro: 1 (magistrado comum a Vimioso).
+Miranda do Douro: 1.
 
 Mirandela: 1.
 
 Mogadouro: 1.
 
-Moimenta da Beira: 1 (magistrado comum a Armamar).
+Moimenta da Beira: 1.
 
 Moita: 1.
 
 Monção: 1.
 
-Monchique: 1 (magistrado comum a Silves).
+Monchique: 1.
 
-Moncorvo: 1 (magistrado comum a Alfândega da Fé).
+Moncorvo: 1.
 
-Mondim de Basto: 1 (magistrado comum a Celorico de Basto).
+Mondim de Basto: 1.
 
 Montalegre: 1.
 
@@ -288,51 +288,51 @@ Montijo: 1.
 
 Moura: 1.
 
-Murça: 1 (magistrado comum a Alijó).
+Murça: 1.
 
-Nisa: 1 (magistrado comum a Castelo de Vide).
+Nisa: 1.
 
-Nordeste: 1 (magistrado comum a Povoação).
+Nordeste: 1.
 
 Odemira: 1.
 
 Oeiras: 4 (1 para o Tribunal do Trabalho).
 
-Oleiros: 1 (magistrado comum a Sertã).
+Oleiros: 1.
 
 Olhão: 1.
 
 Oliveira de Azeméis: 2 (1 para o Tribunal do Trabalho).
 
-Oliveira de Frades: 1 (magistrado comum a Vouzela).
+Oliveira de Frades: 1.
 
-Oliveira do Hospital: 1 (magistrado comum a Tábua).
+Oliveira do Hospital: 1.
 
-Ourique: 1 (magistrado comum a Almodôvar).
+Ourique: 1.
 
 Ovar: 2.
 
 Paços de Ferreira: 1.
 
-Pampilhosa da Serra: 1 (magistrado comum a Arganil).
+Pampilhosa da Serra: 1.
 
 Paredes: 2.
 
-Paredes de Coura: 1 (magistrado comum a Valença).
+Paredes de Coura: 1.
 
-Penacova: 1 (magistrado comum a Lousã).
+Penacova: 1.
 
 Penafiel: 2 (1 para o Tribunal do Trabalho).
 
-Penamacor: 1 (magistrado comum a Idanha-a-Nova).
+Penamacor: 1.
 
-Penela: 1 (magistrado comum a Condeixa-a-Nova).
+Penela: 1.
 
 Peniche: 1.
 
 Peso da Régua: 1.
 
-Pinhel: 1 (magistrado comum a Trancoso).
+Pinhel: 1.
 
 Pombal: 2.
 
@@ -340,7 +340,7 @@ Ponta Delgada: 3 (1' para o Tribunal do Trabalho).
 
 Ponta do Sol: 1.
 
-Ponte da Barca: 1 (magistrado comum a Arcos de Valdevez).
+Ponte da Barca: 1.
 
 Ponte de Lima: 1.
 
@@ -348,7 +348,7 @@ Ponte de Sor: 1.
 
 Portalegre: 2 (1 para o Tribunal do Trabalho).
 
-Portel: 1 (magistrado comum Cuba).
+Portel: 1.
 
 Portimão: 2 (1 para o Tribunal do Trabalho).
 
@@ -356,31 +356,31 @@ Porto: 28 (9 para o Tribunal do Trabalho).
 
 Porto de Mós: 1.
 
-Porto Santo: 1 (magistrado comum a Santa Cruz).
+Porto Santo: 1.
 
-Povoação: 1 (magistrado comum a Nordeste).
+Povoação: 1.
 
-Póvoa de Lanhoso: 1 (magistrado comum a Vieira do Minho).
+Póvoa de Lanhoso: 1.
 
 Póvoa de Varzim: 1.
 
-Redondo: 1 (magistrado comum a Reguengos de Monsaraz).
+Redondo: 1.
 
-Reguengos de Monsaraz: 1 (magistrado comum a Redondo).
+Reguengos de Monsaraz: 1.
 
-Resende: 1 (magistrado comum a Cinfães).
+Resende: 1.
 
 Ribeira Grande: 1.
 
 Rio Maior: 1.
 
-Sabrosa: 1 (magistrado comum a Vila Real).
+Sabrosa: 1.
 
 Sabugal: 1.
 
 Santa Comba Dão: 1.
 
-Santa Cruz: 1 (magistrado comum a Porto Santo).
+Santa Cruz: 1.
 
 Santarém: 4 (1 para o Tribunal do Trabalho).
 
@@ -390,35 +390,35 @@ Santo Tirso: 3 (1 para o Tribunal do Trabalho).
 
 S. João da Madeira: 1.
 
-S. João da Pesqueira: 1 (magistrado comum a Tabuaço).
+S. João da Pesqueira: 1.
 
 S. Pedro do Sul: 1.
 
 S. Vicente: 1.
 
-Sátão: 1 (magistrado comum a Viseu).
+Sátão: 1.
 
 Seia: 1.
 
 Seixal: 1.
 
-Serpa: 1 (magistrado comum a Mértola).
+Serpa: 1.
 
-Sertã: 1 (magistrado comum a Oleiros).
+Sertã: 1.
 
 Sesimbra: 1.
 
 Setúbal: 5 (1 para o Tribunal do Trabalho).
 
-Silves: 1 (magistrado comum a Monchique).
+Silves: 1.
 
 Sintra: 5 (1 para o Tribunal do Trabalho).
 
 Soure: 1.
 
-Tábua: 1 (magistrado comum a Oliveira do Hospital).
+Tábua: 1.
 
-Tabuaço: 1 (magistrado comum a S. João da Pesqueira).
+Tabuaço: 1.
 
 Tavira: 1.
 
@@ -430,35 +430,35 @@ Torres Novas: 1.
 
 Torres Vedras: 3 (1 para o Tribunal do Trabalho).
 
-Trancoso: 1 (magistrado comum a Pinhel).
+Trancoso: 1.
 
 Vagos: 1.
 
 Vale de Cambra: 1.
 
-Valença: 1 (magistrado comum a Paredes de Coura).
+Valença: 1.
 
 Valpaços: 1.
 
 Viana do Castelo: 3 (1 para o Tribunal do Trabalho).
 
-Vieira do Minho: 1 (magistrado comum a Póvoa de Lanhoso).
+Vieira do Minho: 1.
 
 Vila do Conde: 2.
 
 Vila da Feira: 4 (1 para o Tribunal do Trabalho).
 
-Vila Flor: 1 (magistrado comum a Carrazeda de Ansiães).
+Vila Flor: 1.
 
 Vila Franca do Campo: 1.
 
 Vila Franca de Xira: 3 (1 para o Tribunal do Trabalho).
 
-Vila Nova de Cerveira: 1 (magistrado comum a Caminha).
+Vila Nova de Cerveira: 1.
 
 Vila Nova de Famalicão: 3 (1 para o Tribunal do Trabalho).
 
-Vila Nova de Foz Côa: 1 (magistrado comum a Meda).
+Vila Nova de Foz Côa: 1.
 
 Vila Nova de Gaia: 6 (2 para o Tribunal do Trabalho).
 
@@ -468,7 +468,7 @@ Vila Pouca de Aguiar: 1.
 
 Vila Praia da Vitória: 1.
 
-Vila Real: 3 (1 para o Tribunal do Trabalho; 1 magistrado comum a Sabrosa).
+Vila Real: 3 (1 para o Tribunal do Trabalho).
 
 Vila Real de Santo António: 1.
 
@@ -476,12 +476,14 @@ Vila Verde: 1.
 
 Vila Viçosa: 1.
 
-Vimioso: 1 (magistrado comum a Miranda do Douro).
+Vimioso: 1.
 
 Vinhais: 1.
 
-Viseu: 4 (1 para o Tribunal do Trabalho; 1 magistrado comum a Sátão).
+Viseu: 4 (1 para o Tribunal do Trabalho).
 
-Vouzela: 1 (magistrado comum a Oliveira de Frades).
+Vouzela: 1.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 519-X/79 - Diário da República n.º 299/1979, 1º Suplemento, Série I de 1979-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-x-1979-157030), em vigor a partir de 1979-12-30

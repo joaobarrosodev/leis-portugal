@@ -1,3 +1,11 @@
-###### Artigo 27.º — (Substituição de juízes em tribunais de execução das penas)
+###### Artigo 27.º — (Substituição dos juízes nos tribunais de execução das penas)
 
-Os juízes de tribunais de execução das penas que não possam ser substituídos de acordo com o disposto no artigo 21.º sê-lo-ão sucessivamente pelo juiz mais antigo do tribunal criminal, do tribunal de instrução criminal ou de outro tribunal da comarca onde o tribunal se encontre sediado.
+Os juízes dos tribunais de execução das penas que não possam ser substituídos de acordo com o disposto no artigo 21.º sê-lo-ão por designação do vice-presidente-adjunto do Conselho Superior da Magistratura e sucessivamente:
+
+a) Por um juiz do tribunal criminal;
+
+b) Por um juiz do tribunal de instrução criminal;
+
+c) Por um juiz de outro tribunal onde o tribunal de execução das penas se encontre sediado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08

@@ -4,4 +4,6 @@
 
 2 - As 1.ª e 2.ª Varas Cíveis da Comarca do Porto são convertidas, respectivamente, nos 8.º e 9.º Juízos Cíveis.
 
-3 - Até data a fixar pelo Conselho Superior da Magistratura, não posterior a 31 de Julho de 1980, os 8.º e 9.º Juízos Cíveis não entram na distribuição.
+3 - Até data a fixar pelo Conselho Superior da Magistratura, não posterior a 31 de Julho de 1981, os 8.º e 9.º Juízos Cíveis não entram na distribuição.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 348/80 - Diário da República n.º 203/1980, Série I de 1980-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), em vigor a partir de 1980-09-08
