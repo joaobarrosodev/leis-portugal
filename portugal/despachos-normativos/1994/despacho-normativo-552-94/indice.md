@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Entidades beneficiárias](artigo-0004.md)
 
-[Artigo 5.º — Condições de acesso do promotor](artigo-0005.md)
+[Artigo 5.º — Condições de acesso dos promotores](artigo-0005.md)
 
 [Artigo 6.º — Condições de acesso do projecto](artigo-0006.md)
 
