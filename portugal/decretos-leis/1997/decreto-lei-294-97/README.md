@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-10-24 | Decreto-Lei n.º 294/97 |
 | 1999-07-29 | Decreto-Lei n.º 287/99 |
 | 2001-12-19 | Decreto-Lei n.º 326/2001 |
+| 2002-12-27 | Decreto-Lei n.º 314-A/2002 |
