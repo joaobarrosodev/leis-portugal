@@ -1,0 +1,17 @@
+###### Artigo 32.º — Repartição Administrativa
+
+1 - À Repartição Administrativa (RA) compete assegurar as actividades previstas no n.º 1 do artigo 23.º
+
+2 - A RA compreende:
+
+a) A Secção de Expediente e Apoio, à qual compete assegurar as actividades previstas nas alíneas a) a c) e o) a q) do n.º 1 do artigo 23.º;
+
+b) A Secção de Aprovisionamento e Património, à qual compete assegurar as actividades previstas na alínea d) do n.º 1 do artigo 23.º;
+
+c) A Secção de Contabilidade, à qual compete assegurar as actividades previstas nas alíneas f) a n) do n.º 1 do artigo 23.º;
+
+d) A Secção de Administração de Pessoal, à qual compete assegurar as actividades previstas na alínea e) do n.º 1 do artigo 23.º;
+
+e) A Tesouraria, à qual compete assegurar as actividades previstas nas alíneas r) e s) do n.º 1 do artigo 23.º
+
+3 - A RA deve remeter mensalmente ao respectivo serviço regional os elementos relacionados com o desenvolvimento das actividades previstas nas alíneas f) e h) a j) do n.º 1 do artigo 23.º
