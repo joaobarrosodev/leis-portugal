@@ -46,13 +46,17 @@ Escola Superior de Tecnologia da Saúde do Porto:
 
 Análises Clínicas e Saúde Pública ... 8
 
-Anatomia Patológica, Citológica e Tanatológica ... 20
+Anatomia Patológica, Citológica e Tanatológica ... 25
+
+> Alterado pelo/a [Portaria n.º 1228/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2003-476528), publicado em 2003-10-20.
 
 Cardiopneumologia ... 6
 
 Farmácia ... 6
 
-Fisioterapia ... 10
+Fisioterapia ... 39
+
+> Alterado pelo/a [Portaria n.º 1228/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2003-476528), publicado em 2003-10-20.
 
 Medicina Nuclear ... 6
 
@@ -62,7 +66,9 @@ Radiologia ... 2
 
 Radioterapia ... 6
 
-Saúde Ambiental ... 3
+Saúde Ambiental ... 8
+
+> Alterado pelo/a [Portaria n.º 1228/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2003-476528), publicado em 2003-10-20.
 
 Terapêutica da Fala ... 10
 
