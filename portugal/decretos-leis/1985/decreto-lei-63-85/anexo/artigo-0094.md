@@ -1,4 +1,4 @@
-###### Artigo 94.º — (Provas)
+###### Artigo 94.º — Provas
 
 1 - O editor é obrigado a facultar ao autor um jogo de provas de granel, um jogo de provas de página e o projecto gráfico da capa. O autor deverá corrigir a composição daquelas e ser ouvido quanto a este, sendo obrigado, em condições normais, a restituir as provas no prazo de 20 dias e o projecto de capa no prazo de 5 dias.
 
@@ -8,6 +8,8 @@
 
 4 - O autor terá o direito de introduzir correcções de tipografia, cujos custos serão suportados pelo editor, tanto nos granéis, como nas provas de página.
 
-5 - Quanto a correcções, modificações ou aditamentos de texto que não se justifiquem por circunstâncias novas, o seu custo será suportado, salvo convenção em contrário, inteiramente pelo editor, se não exceder 5% do preço da impressão, e, acima desta percentagem, pelo autor.
+5 - Quanto a correcções, modificações ou aditamentos de texto que não se justifiquem por circunstâncias novas, o seu custo é suportado, salvo convenção em contrário, inteiramente pelo editor, senão exceder 5% do preço da composição, e, acima desta percentagem, pelo autor.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/91 - Diário da República n.º 202/1991, Série I-A de 1991-09-03](https://diariodarepublica.pt/dr/detalhe/lei/114-1991-305256), em vigor a partir de 1991-09-08
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
