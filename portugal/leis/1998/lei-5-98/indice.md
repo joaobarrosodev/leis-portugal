@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Lei Orgânica do Banco de Portugal](anexo/anexo.md)
 
 ### Capítulo I — Natureza, sede e atribuições
@@ -56,17 +58,15 @@
 
 #### Secção III — Exercício da supervisão
 
-#### Secção IV — Relações entre o Estado e o Banco
-
 [Artigo 17.º](anexo/artigo-0017.md)
 
-#### Secção V — Relações monetárias internacionais
-
-#### Secção VI — Operações do Banco
+#### Secção IV — Relações entre o Estado e o Banco
 
 [Artigo 18.º](anexo/artigo-0018.md)
 
 [Artigo 19.º](anexo/artigo-0019.md)
+
+#### Secção V — Relações monetárias internacionais
 
 [Artigo 20.º](anexo/artigo-0020.md)
 
@@ -75,6 +75,8 @@
 [Artigo 22.º](anexo/artigo-0022.md)
 
 [Artigo 23.º](anexo/artigo-0023.md)
+
+#### Secção VI — Operações do Banco
 
 [Artigo 24.º](anexo/artigo-0024.md)
 
