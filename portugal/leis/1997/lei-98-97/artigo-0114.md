@@ -28,4 +28,8 @@ g) Os contratos de trabalho a termo certo.
 
 5 - Para o ano de 1997, o montante referido no número anterior é fixado em 600 vezes o valor correspondente ao índice 100 da escala indiciária do regime geral da função pública, arredondado para a centena de contos imediatamente superior.
 
+6 - Todos os juízes auxiliares em funções em 31 de Dezembro de 2000 passam à situação de juízes além do quadro, aplicando-se-lhes o n.º 3 do artigo 23.º, sem prejuízo do direito ao provimento doutros candidatos melhor graduados.
+
+> Alterado pelo/a [Lei n.º 1/2001 - Diário da República n.º 3/2001, Série I-A de 2001-01-04](https://diariodarepublica.pt/dr/detalhe/lei/1-2001-235309), em vigor a partir de 1999-01-09
+
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

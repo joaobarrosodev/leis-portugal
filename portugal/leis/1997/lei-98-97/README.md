@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-08-26 | Lei n.º 98/97 |
 | 1999-01-01 | Lei n.º 20/2015 e mais 3 atos |
+| 2001-01-09 | Lei n.º 1/2001 |

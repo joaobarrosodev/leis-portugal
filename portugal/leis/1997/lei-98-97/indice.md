@@ -56,7 +56,7 @@
 
 [Artigo 22.º — Posse](artigo-0022.md)
 
-[Artigo 23.º — Recrutamento de juízes auxiliares](artigo-0023.md)
+[Artigo 23.º — Juízes além do quadro](artigo-0023.md)
 
 [Artigo 24.º — Prerrogativas](artigo-0024.md)
 
