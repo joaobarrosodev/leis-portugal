@@ -4,23 +4,25 @@
 
 a) Pagar as rendas;
 
-b) Facultar ao locador o exame do bem locado;
+b) Pagar, em caso de locação de fracção autónoma, as despesas correntes necessárias à função das partes comuns de edifício e aos serviços de interesse comum;
 
-c) Não aplicar o bem a fim diverso daquele a que ele se destina ou movê-lo para local diferente do contratualmente previsto, salvo autorização do locador;
+c) Facultar ao locador o exame do bem locado;
 
-d) Assegurar a conservação do bem e não fazer dele uma utilização imprudente;
+d) Não aplicar o bem a fim diverso daquele a que ele se destina ou movê-lo para local diferente do contratualmente previsto, salvo autorização do locador;
 
-e) Realizar as reparações, urgentes ou necessárias, bem como quaisquer obras ordenadas pela autoridade pública;
+e) Assegurar a conservação do bem e não fazer dele uma utilização imprudente;
 
-f) Não proporcionar a outrem o gozo total ou parcial do bem por meio da cessão onerosa ou gratuita da sua posição jurídica, sublocação ou comodato, excepto se a lei o permitir ou o locador a autorizar;
+f) Realizar as reparações, urgentes ou necessárias, bem como quaisquer obras ordenadas pela autoridade pública;
 
-g) Comunicar ao locador, dentro de 15 dias, a cedência do gozo do bem, nos termos da alínea anterior;
+g) Não proporcionar a outrem o gozo total ou parcial do bem por meio da cessão onerosa ou gratuita da sua posição jurídica, sublocação ou comodato, excepto se a lei o permitir ou o locador a autorizar;
 
-h) Avisar imediatamente o locador, sempre que tenha conhecimento de vícios no bem ou saiba que o ameaça algum perigo ou que terceiros se arrogam direitos em relação a ele, desde que o facto seja ignorado pelo locador;
+h) Comunicar ao locador, dentro de 15 dias, a cedência do gozo do bem, quando permitida ou autorizada nos termos da alínea anterior;
 
-i) Efectuar o seguro do bem locado, contra o risco da sua perda ou deterioração e dos danos por ela provocados;
+i) Avisar imediatamente o locador, sempre que tenha conhecimento de vícios no bem ou saiba que o ameaça algum perigo ou que terceiros se arrogam direitos em relação a ele, desde que o facto seja ignorado pelo locador;
 
-j) Restituir o bem locado, findo o contrato, em bom estado, salvo as deteriorações inerentes a uma utilização normal, quando não opte pela sua aquisição.
+j) Efectuar o seguro do bem locado, contra o risco da sua perda ou deterioração e dos danos por ela provocados;
+
+k) Restituir o bem locado, findo o contrato, em bom estado, salvo as deteriorações inerentes a uma utilização normal, quando não opte pela sua aquisição.
 
 2 - Para além dos direitos e deveres gerais previstos no regime da locação que não se mostrem incompatíveis com o presente diploma, assistem ao locatário financeiro, em especial, os seguintes direitos:
 
@@ -32,4 +34,8 @@ c) Usar das acções possessórias, mesmo contra o locador;
 
 d) Onerar, total ou parcialmente, o seu direito, mediante autorização expressa do locador;
 
-e) Adquirir o bem locado, findo o contrato, pelo preço estipulado.
+e) Exercer, na locação de fracção autónoma, os direitos próprios do locador, com excepção dos que, pela sua natureza, somente por aquele possam ser exercidos;
+
+f) Adquirir o bem locado, findo o contrato, pelo preço estipulado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 265/97 - Diário da República n.º 228/1997, Série I-A de 1997-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1997-661566), em vigor a partir de 1997-10-07

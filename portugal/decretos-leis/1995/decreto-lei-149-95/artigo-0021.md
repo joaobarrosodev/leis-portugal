@@ -6,14 +6,14 @@
 
 3 - O tribunal ouvirá o requerido sempre que a audiência não puser em risco sério o fim ou a eficácia da providência.
 
-4 - O tribunal ordenará a providência requerida se a prova produzida revelar a probabilidade séria da verificação dos requisitos referidos no n.º 2, podendo, no entanto, exigir que o locador preste caução adequada.
+4 - O tribunal ordenará a providência requerida se a prova produzida revelar a probabilidade séria da verificação dos requisitos referidos no n.º 1, podendo, no entanto, exigir que o locador preste caução adequada.
 
 5 - A caução pode consistir em depósito bancário à ordem do tribunal ou em qualquer outro meio legalmente admissível.
 
 6 - Decretada a providência e independentemente da interposição de recurso pelo locatário, o locador pode dispor do bem, nos termos previstos no artigo 7.º
 
-7 - No caso previsto no número anterior, o locatário tem direito a ser indemnizado dos prejuízos que sofrer se, por decisão transitada em julgado, a providência vier a ser julgada injustificada pelo tribunal ou caducar.
+7 - São subsidiariamente aplicáveis a esta providência as disposições gerais sobre providências cautelares, previstas no Código de Processo Civil, em tudo o que não estiver especialmente regulado no presente diploma.
 
-8 - São subsidiariamente aplicáveis a esta providência as disposições gerais sobre providências cautelares, previstas no Código de Processo Civil, em tudo o que não estiver especialmente regulado no presente diploma.
+8 - O disposto nos números anteriores é aplicável a todos os contratos de locação financeira, qualquer que seja o seu objecto
 
-9 - O disposto nos números anteriores não é aplicável aos contratos de locação financeira que tenham por objecto bens imóveis.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 265/97 - Diário da República n.º 228/1997, Série I-A de 1997-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1997-661566), em vigor a partir de 1997-10-07
