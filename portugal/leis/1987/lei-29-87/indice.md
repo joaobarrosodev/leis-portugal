@@ -26,7 +26,9 @@
 
 [Artigo 12.º — Subsídio de transporte](artigo-0012.md)
 
-[Artigo 13.º — Segurança social](artigo-0013.md)
+[Artigo 13.º — Segurança Social](artigo-0013.md)
+
+[Artigo 13.º-A — Exercício do direito de opção](artigo-0013-a.md)
 
 [Artigo 14.º — Férias](artigo-0014.md)
 
@@ -39,6 +41,8 @@
 [Artigo 18.º — Contagem de tempo de serviço e reforma antecipada](artigo-0018.md)
 
 [Artigo 18.º-A — Suspensão da reforma antecipada](artigo-0018-a.md)
+
+[Artigo 18.º-B — Termos da bonificação do tempo de serviço](artigo-0018-b.md)
 
 [Artigo 19.º — Subsídio de reintegração](anexo-18-o-d/artigo-0019.md)
 
