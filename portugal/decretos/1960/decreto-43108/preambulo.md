@@ -11,17 +11,3 @@ Mostrando-se necessários tais trabalhos, e visto o disposto na alínea l) do n.
 Ouvido o Conselho Ultramarino;
 
 Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
-
-Artigo 1.º É autorizado o conselho de administração dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique a contrair na Caixa Económica Postal da mesma província um empréstimo até ao montante de 132000000$00, destinado aos trabalhos mencionados no preâmbulo deste decreto.
-
-Art. 2.º Este empréstimo vencerá um juro de 2,5 por cento ao ano e será levantado da seguinte maneira: 44000000$00 em 1960 e 22000000$00 em cada um dos anos de 1961 a 1964.
-
-Art. 3.º Este empréstimo será amortizado no prazo de três anos, com início em 1962, por meio de prestações anuais e sucessivas, podendo, todavia, o governador-geral de Moçambique determinar a antecipação das amortizações sempre que o julgar conveniente.
-
-Art. 4.º Os encargos do empréstimo a que este diploma se refere constituem despesa obrigatória dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique, devendo anualmente ser inscrita no orçamento a verba necessária à sua liquidação.
-
-Publique-se e cumpra-se como nele se contém.
-
-Paços do Governo da República, 5 de Agosto de 1960. - AMÉRICO DEUS RODRIGUES THOMAZ - António de Oliveira Salazar - Vasco Lopes Alves.
-
-Para ser publicado no Boletim Oficial de Moçambique - Vasco Lopes Alves.
