@@ -1,4 +1,4 @@
-###### ARTIGO 66.º — (Responsabilidades dos funcionários encarregados do serviço de caixa)
+###### Artigo 66.º — (Responsabilidades dos funcionários encarregados do serviço de caixa)
 
 1 - Durante o período de serviço de caixa, os funcionários investidos respondem, perante o tesoureiro gerente, ou quem suas vezes fizer, pelos valores por si movimentados.
 
@@ -10,4 +10,4 @@
 
 5 - Sempre que em alguma caixa sejam apuradas diferenças para mais, o funcionário investido no serviço de caixa deverá depositar a importância sobrante, em rubrica especial de «Operações de tesouraria», à ordem do tesoureiro gerente, devendo tal facto constar do termo de apuramento de contas diárias.
 
-6 - As importâncias não reclamadas no prazo de um ano reverterão a favor do Fundo de Cauções.
+6 - (Revogado.)

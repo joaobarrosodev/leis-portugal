@@ -1,4 +1,4 @@
-###### ARTIGO 72.º — (Balanço por transição)
+###### Artigo 72.º — (Balanço por transição)
 
 1 - Sempre que se verifiquem as situações previstas no artigo 74.º do presente decreto-lei, deverá ser feito balanço de transição.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 59.º — (Clavicularidade)
+###### Artigo 59.º — (Clavicularidade)
 
 1 - São claviculários dos cofres das tesourarias da Fazenda Pública o tesoureiro gerente e os respectivos tesoureiro subgerente ou tesoureiro-adjunto, conforme o caso.
 

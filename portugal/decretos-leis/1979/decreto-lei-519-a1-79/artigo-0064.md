@@ -1,4 +1,4 @@
-###### ARTIGO 64.º — (Do serviço de caixa)
+###### Artigo 64.º — (Do serviço de caixa)
 
 1 - Em cada tesouraria da Fazenda Pública existirão, consoante as necessidades do serviço, caixas para pagamentos, recebimentos, venda e revenda de valores selados.
 

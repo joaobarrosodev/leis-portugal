@@ -1,4 +1,4 @@
-###### ARTIGO 60.º — (Abertura e fecho do cofre)
+###### Artigo 60.º — (Abertura e fecho do cofre)
 
 1 - Os claviculários procederão diariamente à abertura do cofre para retirarem os valores selados, os títulos de cobrança e os fundos necessários ao funcionamento de cada caixa, devendo, para o efeito, o respectivo tesoureiro gerente estabelecer conta corrente entre o cofre e cada uma das caixas.
 

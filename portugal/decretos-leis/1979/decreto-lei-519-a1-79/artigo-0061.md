@@ -1,4 +1,4 @@
-###### ARTIGO 61.º — (Das responsabilidades)
+###### Artigo 61.º — (Das responsabilidades)
 
 1 - O tesoureiro gerente responde directamente perante o Estado pelo conjunto dos valores que lhe são confiados.
 

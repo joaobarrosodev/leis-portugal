@@ -1,4 +1,4 @@
-###### ARTIGO 67.º — (Entrada nos cofres do Tesouro das quantias em dívida provenientes de alcances)
+###### Artigo 67.º — (Entrada nos cofres do Tesouro das quantias em dívida provenientes de alcances)
 
 1 - Os tesoureiros gerentes, sempre que se verifiquem alcances na tesouraria da Fazenda Pública cuja gerência lhes esteja confiada, deverão avisar, por escrito, os funcionários autores materiais dos alcances para entrarem, no prazo de cinco (dias úteis, nos respectivos cofres, com as importâncias em dívida, acrescidas dos juros de mora que ao caso couberem antes de se levantar auto de ocorrência para efeito de procedimento criminal e disciplinar a que haja lugar.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 74.º — (Termo de transição de valores)
+###### Artigo 74.º — (Termo de transição de valores)
 
 1 - A gerência das tesourarias da Fazenda Pública, em caso de promoção, transferência, suspensão, morte ou afastamento, por qualquer outro motivo, do tesoureiro gerente, é cometida ao tesoureiro subgerente ou ao tesoureiro-adjunto, mediante termo de transição de valores, salvo por licença para férias ou doença.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-12-29 | Decreto-Lei n.º 519-A1/79 |
+| 2004-12-23 | Decreto-Lei n.º 237/2004 e mais 3 atos |

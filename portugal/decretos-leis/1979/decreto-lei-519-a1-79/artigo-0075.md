@@ -1,4 +1,4 @@
-###### ARTIGO 75.º — (Mandato de gerência)
+###### Artigo 75.º — (Mandato de gerência)
 
 1 - O tesoureiro gerente, ou quem suas vezes fizer, poderá, sempre que o entenda necessário e se ausente da respectiva tesouraria em situação devidamente justificada, elaborar um termo de apuramento de valores existentes na tesouraria, assinado por si e pelo tesoureiro subgerente ou pelo tesoureiro-adjunto, consoante o caso, através do qual estes passam a praticar os actos relativos à gerência da tesouraria em nome do tesoureiro gerente, que, assim, lhes confere o mandato de gerência.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 51.º — (competência dos tesoureiros gerentes)
+###### Artigo 51.º — (competência dos tesoureiros gerentes)
 
 Aos tesoureiros gerentes compete assegurar o funcionamento dos serviços da respectiva tesouraria, designadamente:
 
@@ -10,11 +10,11 @@ b) O serviço de arrecadação e cobrança de outras receitas do Estado ou de ou
 
 c) O serviço de valores selados, designadamente a requisição aos estabelecimentos fornecedores, venda e revenda;
 
-d) O serviço de pagamento das despesas do Estado que lhe seja cometido por lei;
+d) (Revogada.)
 
-e) O serviço de pagamento de vales de correio e de arrecadação do produto da sua emissão, de acordo com a legislação em vigor e as instruções regulamentares;
+e) (Revogada.)
 
-f) O serviço de pagamento de juros, rendas e outras despesas a satisfazer da conta da Junta do Crédito Público, nas localidades fora das capitais de distrito, onde esta não tenha estabelecido sede ou delegações;
+f) (Revogada.)
 
 g) Providenciar para que o cofre da respectiva tesouraria esteja sempre habilitado com os fundos necessários à satisfação dos pagamentos legalmente autorizados;
 
@@ -24,27 +24,15 @@ i) Efectuar os depósitos em dinheiro e as passagens de fundos em dinheiro e em 
 
 j) O serviço de contabilidade da respectiva tesouraria, nos termos da lei em vigor;
 
-II) No âmbito da administração fiscal:
-
-a) O serviço de liquidação de juros de mora nas receitas virtuais e dos que tiverem de ser arrecadados adicionalmente, por motivo de erro de cálculo praticado na respectiva tesouraria;
-
-b) O serviço de liquidação da taxa de relaxe prevista no artigo 31.º do Código de Processo das Contribuições e Impostos;
-
-c) A assinatura dos títulos de cobrança, que pode ser delegada no tesoureiro subgerente, no tesoureiro-adjunto ou no tesoureiro-ajudante, nos termos definidos no artigo 55.º deste diploma, consoante os casos;
-
-d) Extracção e assinatura das certidões de relaxe de todos os títulos de cobrança que não forem pagos nos prazos legais, promovendo a sua entrega, juntamente com a respectiva relação, em duplicado, dentro dos prazos regulamentares, de que cobrará recibo. A assinatura das certidões de relaxe, que poderá ser feita de chancela, e a da respectiva relação serão autenticadas com o selo branco da tesouraria ou, na sua falta, com o carimbo privativo desta;
-
-e) O serviço de taxa militar;
-
-f) O serviço de divulgação, por editais e avisos, das cobranças a seu cargo e de acordo com a legislação em vigor;
+II) (Revogado.)
 
 III) No âmbito das funções de contrôle, fiscalização e apuramento de valores:
 
-a) Conferência prévia de todos os valores debitados e verificação das demais formalidades legais necessárias à realização da cobrança nos prazos previstos na lei;
+a) (Revogada.)
 
 b) Conferência prévia de todos os valores selados entrados e saídos na tesouraria e a sua devolução ou substituição, no caso de se encontrarem caducos ou deteriorados;
 
-c) Promover a efectivação das baixas nas relações índices de descarga da receita virtual, quanto aos conhecimentos que forem sendo cobrados e anulados, devendo, para esse efeito, ser-lhe entregue, no acto do respectivo débito, um duplicado de tais relações;
+c) (Revogada.)
 
 d) Elaboração do termo de apuramento de contas diárias, mediante prévia conferência dos valores movimentados, por cada caixa, assinado por si e por cada um dos funcionários encarregados do serviço de caixa;
 
@@ -77,3 +65,7 @@ e) Conferir posse aos funcionários da respectiva tesouraria, nos termos previst
 f) Dar imediato conhecimento à Direcção-Geral do Tesouro, através do seu superior hierárquico, das vagas que ocorrerem no quadro do pessoal contingentado à respectiva tesouraria;
 
 V) Quaisquer outras funções que lhe sejam cometidas por lei.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-681420), publicado em 1980-04-22.
+
+> Revogado pelo/a [Decreto-Lei n.º 275-A/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-1993-686384), publicado em 1993-08-09, com efeitos a partir de 1993-08-14.

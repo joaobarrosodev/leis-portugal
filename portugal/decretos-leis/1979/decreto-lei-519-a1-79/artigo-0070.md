@@ -1,4 +1,4 @@
-###### ARTIGO 70.º — (Balanço mensal)
+###### Artigo 70.º — (Balanço mensal)
 
 1 - Os tesoureiros gerentes deverão proceder mensalmente ao balanço da conta global de valores selados.
 
