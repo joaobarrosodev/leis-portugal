@@ -14,6 +14,8 @@
 
 [Artigo 5.º — (Sede)](artigo-0005.md)
 
+[Artigo 6.º — Órgãos](artigo-0006.md)
+
 ### Capítulo II — Órgãos e suas competências
 
 #### Secção I — Conselho directivo
@@ -40,9 +42,9 @@
 
 ### Capítulo III — Fiscalização
 
-[Artigo 16.º — (Entidade fiscalizadora)](artigo-0016.md)
+[Artigo 16.º — Composição e funcionamento](artigo-0016.md)
 
-[Artigo 17.º — (Atribuições)](artigo-0017.md)
+[Artigo 17.º — Competências da comissão de fiscalização](artigo-0017.md)
 
 ### Capítulo IV — Gestão
 
@@ -69,3 +71,5 @@
 [Artigo 26.º — (Integração no quadro)](artigo-0026.md)
 
 [Artigo 27.º — (Legislação revogada)](artigo-0027.md)
+
+[Assinatura](assinatura.md)

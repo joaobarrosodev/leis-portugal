@@ -1,7 +1,15 @@
-###### Artigo 16.º — (Entidade fiscalizadora)
+###### Artigo 16.º — Composição e funcionamento
 
-1 - A fiscalização do INH será assegurada por uma sociedade de revisores oficiais de contas, designada por despacho conjunto dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações.
+1 - A comissão de fiscalização do INH é composta por três membros, nomeados por despacho do Ministro das Finanças, sendo um presidente e dois vogais, um dos quais será obrigatoriamente revisor oficial de contas.
 
-2 - A sociedade de revisores oficiais de contas exercerá as suas funções por períodos de três anos, renováveis, mantendo-se no entanto em exercício de funções, mesmo findo o período do seu mandato, até à designação da que a deva substituir.
+2 - A comissão de fiscalização reúne ordinariamente uma vez por mês e extraordinariamente sempre que for convocada por um dos seus membros.
 
-3 - O exercício das funções de fiscalização será regulado por um contrato de prestação de serviços a celebrar entre o INH e a sociedade de revisores oficiais de contas.
+3 - Os membros da comissão de fiscalização têm direito a uma remuneração idêntica à que estiver fixada para as comissões de fiscalização das empresas públicas.
+
+4 - Constituem deveres dos membros da comissão de fiscalização:
+
+a) Exercer uma fiscalização conscienciosa e imparcial;
+
+b) Guardar sigilo dos factos de que tiverem conhecimento em razão das suas funções ou por causa delas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 460/88 - Diário da República n.º 287/1988, Série I de 1988-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1988-356701), em vigor a partir de 1988-12-15

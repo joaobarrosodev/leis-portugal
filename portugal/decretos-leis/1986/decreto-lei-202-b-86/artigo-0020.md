@@ -24,4 +24,8 @@ g) Contas de gerência anuais.
 
 5 - O orçamento será elaborado com base no programa anual de actividade, sem prejuízo dos desdobramentos internos que se mostrem necessários à conveniente descentralização de responsabilidades e adequado controle de gestão.
 
-6 - Sem prejuízo do cumprimento integral das normas que regem a contabilidade pública e para efeitos de controle de gestão, o INH procederá também à contabilização das suas operações com base no Plano Oficial de Contabilidade em vigor no sistema bancário, com as necessárias adaptações.
+6 - O INH procederá à contabilização das suas operações com base no Plano Oficial de Contabilidade em vigor no sistema bancário, com as necessárias adaptações.
+
+7 - Os actos e contratos realizados pelo INH não estão sujeitos a visto prévio do Tribunal de Contas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 460/88 - Diário da República n.º 287/1988, Série I de 1988-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1988-356701), em vigor a partir de 1988-12-15
