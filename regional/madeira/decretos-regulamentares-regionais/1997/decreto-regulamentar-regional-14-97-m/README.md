@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-07-23 | Decreto Regulamentar Regional n.º 14/97/M |
+| 1997-11-20 | Declaração de Rectificação n.º 19-A/97 |
