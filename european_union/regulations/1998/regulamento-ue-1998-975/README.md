@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-05-11 | Regulamento (CE) nº 975/98 do Conselho de 3 de Maio de 1998 |
+| 1999-01-01 | leis-portugal (ato por identificar) |
