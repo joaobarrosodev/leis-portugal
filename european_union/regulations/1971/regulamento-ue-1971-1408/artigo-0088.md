@@ -1,0 +1,3 @@
+###### Artigo 88° — Transferências de um Estado-membro para outro de quantias devidas em aplicação do presente regulamento
+
+Sem prejuízo do disposto no artigo 106° do Tratado, as transferências de quantias resultantes da aplicação do presente regulamento são efectuadas em conformidade com os acordos sobre esta matéria em vigor entre os Estados-membros interessados no momento da transferência. No caso de não existirem tais acordos entre dois Estados-membros, as autoridades competentes destes Estados ou as autoridades de que dependem os pagamentos internacionais, estabelecerão, de comum acordo, as medidas necessárias para efectuar essas transferências.

@@ -1,0 +1,5 @@
+###### Artigo 86°
+
+Pedidos, declarações ou recursos apresentados a uma autoridade, instituição ou órgão jurisdicional de um Estado-membro que não seja o Estado competente
+
+Os pedidos, declarações ou recursos que deveriam ser apresentados, em aplicação da legislação de um Estado-membro, num determinado prazo, a uma autoridade, instituição ou órgão jurisdicional deste Estado, são admissiveis se forem apresentados no mesmo prazo, a uma autoridade, instituição ou órgão jurisdicional correspondente de outro Estado-membro. Neste caso, a autoridade, instituição ou órgão jurisdicional ao qual tenha sido submetido o assunto, transmite imediatamente aqueles pedidos, declarações ou recursos, à autoridade, instituição ou órgão jurisdicional competente do primeiro Estado, quer directamente, quer por intermédio das autoridades competentes dos Estados-membros em causa. A data em que os pedidos, declarações ou recursos foram apresentados a uma autoridade, instituição ou órgão jurisdicional do segundo Estado, será considerada como da data de apresentação à autoridade, instituição ou órgão jurisdicional competente para decidir.

@@ -1,0 +1,3 @@
+###### Artigo 20° — Trabalhadores fronteiriços e membros da sua família - Regras especiais
+
+O trabalhador fronteiriço pode igualmente obter as prestações no território do Estado competente. Essas prestações serão concedidas pela instituição competente, nos termos da legislação desse Estado, como se o trabalhador nele residisse. Os membros da sua família podem beneficiar das prestações nas mesmas condições; todavia, o beneficio dessas prestações fica, salvo em caso de urgência, dependente de acordo entre os Estados interessados ou entre as autoridades competentes desses Estados ou, na sua falta, da autorização prévia da instituição competente.

@@ -1,0 +1,3 @@
+###### Artigo 27° — Pensões ou rendas devidas por força da legislação de vários Estados-membros, quando houver direito às prestações no país de residência
+
+O titular de pensões ou de rendas devidas por força das legislações de dois ou mais Estados-membros tenha direito às prestações em espécie ao abrigo da legislação do Estado-membro no território do qual resida, tendo em conta, se for caso disso, o disposto no artigo 18° e no Anexo V, bem como os membros da sua família beneficiarão dessas prestações por parte e a cargo da instituição do lugar de residência, como se o interessado fosse titular de uma pensão ou de uma renda devida ao abrigo unicamente da legislação deste ultimo Estado-membro.

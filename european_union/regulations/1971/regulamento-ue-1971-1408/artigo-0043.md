@@ -1,0 +1,7 @@
+###### Artigo 43° — Transformação das prestações de invalidez em prestações de velhice
+
+1. As prestações de invalidez são transformadas, se for caso disso, em prestações de velhice nas condições previstas pela legislação ou pelas legislações nos termos da qual ou das quais foram concedidas e em conformidade com as disposições do capítulo III.
+
+2. Qualquer instituição de um Estado-membro devedora de prestações de invalidez continua a conceder ão beneficiário de prestações de invalidez que tiver direito a prestações de velhice nos termos da legislação de outros Estados-membros, em conformidade com o disposto no artigo 49°, as prestações de invalidez que aquele beneficiário tem direito nos termos da legislação que é aplicada por aquela instituição, até ao momento em que o disposto no n° 1 se torne aplicável em relação a essa instituição.
+
+3. Todavia, se no caso previsto no n° 2, as prestações de invalidez tiverem sido concedidas em conformidade com o disposto no artigo 39°, a instituição que continua devedora destas prestações pode aplicar o disposto no n° 1, alínea a) do artigo 49°, como se o beneficiário das mesmas prestações preenchesse as condições exigidas pela legislação do Estado-membro interessado para ter direito às prestações de velhice, substituindo o montante teórico estabelecido no n° 2, alínea a) do artigo 46°, pelo montante das prestações de invalidez devidas pela mesma instituição.

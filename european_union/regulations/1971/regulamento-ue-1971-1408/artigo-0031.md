@@ -1,0 +1,3 @@
+###### Artigo 31° — Estada do titular e/ou dos membros da sua família num Estado que não seja aquele em que residem
+
+O titular de uma pensão ou de uma renda devida ao abrigo da legislação de um Estado-membro, ou de pensões ou de rendas devidas ao abrigo de dois ou mais Estados-membros, que tenha direito às prestações em espécie nos termos da legislação de um desses Estados-membros, bem como os membros da sua família beneficiarão destas prestações durante uma estada no território de um Estado-membro que não seja aquele em que residem. Estas prestações são concedidas pela instituição do lugar de estada, em conformidade com as disposições da legislação por ela aplicada, a cargo da instituição do lugar de residência do titular.

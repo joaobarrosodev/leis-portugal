@@ -1,0 +1,9 @@
+###### Artigo 28° — Pensões ou rendas devidas por força da legislação de um único ou de vários Estados, quando não houver direito às prestações no país de residência
+
+1. O titular de uma pensão ou de uma renda devida por força da legislação de um Estado-membro ou de pensões ou de rendas devidas ao abrigo das legislações de dois ou mais Estados-membros, que não tenha direito às prestações em espécie ao abrigo da legislação do Estado-membro em cujo território reside, beneficiará, no entanto, dessas prestações, para si próprio e para os membros da sua família, desde que a tal tivesse direito por força da legislação do Estado-membro ou de, pelo menos, um dos Estados-membros competentes em matéria de pensões, se residisse no território do Estado em causa, tendo em conta, se for caso disso, o disposto no artigo 18° e no Anexo V. As prestações serão concedidas pela instituição do lugar de residência, como se o interessado fosse titular de uma pensão ou de uma renda for força da legislação do Estado em cujo território reside e tivesse direito às prestações em espécie.
+
+2. Nos casos previstos no n° 1, o encargo das prestações em espécie cabe à instituição determinada em conformidade com as seguintes regras:
+
+a) Se o titular tiver direito às referidas prestações por força da legislação de um único Estado-membro, o encargo cabe à instituição competente desse Estado;
+
+b) Se o titular tiver direito às referidas prestações por força das legislações de dois ou mais Estados-membros, o encargo cabe à instituição competente do Estado-membro nos termos de cuja legislação o titular cumpriu o maior período de seguro; se a aplicação desta regra tiver por efeito a atribuição do encargo das prestações a várias instituições, o referido encargo cabe à instituição à qual o titular esteve sujeito em último lugar.

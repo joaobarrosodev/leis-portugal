@@ -1,0 +1,13 @@
+###### Artigo 25°
+
+1. O trabalhador em situação de desemprego ao qual se aplique o disposto nos n° 1 do artigo 69° ou no nos 1, alínea b), ii), segunda frase, do artigo 71, e que preencha as condições exigidas pela legislação do Estado competente para ter direito às prestações em espécie e pecuniárias, tendo em conta, quando necessário, o disposto no artigo 18°, beneficiará, durante o período previsto no n° 1, alínea c) do artigo 69°:
+
+a) Das prestações em espécie concedidas a cargo da instituição competente pela instituição do Estado-membro em que procura um emprego nos termos da legislação aplicada por esta última instituição, como se nela estivesse inscrito;
+
+b) Das prestações pecuniárias concedidas pela instituição competente nos termos da legislação por ela aplicada. Todavia, por acordo entre a instituição competente e a instituição competente e a instituição do Estado-membro em que o desempregado procura um emprego, as prestações podem ser concedidas por esta instituição, por conta da primeira, em conformidade com as disposições da legislação do Estado competente. As prestações de desemprego previstas no n° 1 do artigo 69° não serão concedidas durante o período em que forem recebidas prestações pecuniárias.
+
+2. O trabalhador em situação de desemprego completo ao qual se aplique o disposto no n° 1, alínea a), ii) ou alínea b), ii), primeira frase, do artigo 71°, beneficiará, das prestações em espécie e pecuniárias, nos termos da legislação do Estado-membro em cujo território resida, como se tivesse estado sujeito a esta legislação durante o seu último emprego, tendo em conta, se for caso disso, o disposto no artigo 18°, essas prestações estarão a cargo da instituição do país de residência.
+
+3. Se um desempregado preencher as condições exigidas pela legislação do Estado-membro ao qual cabe o encargo das prestações de desemprego para ter direito às prestações em espécie, tendo em conta, se for caso disso, o disposto no artigo 18°, os membros da sua família beneficiarão dessas prestações independentemente do Estado-membro em cujo território residam ou tenham estada. Essas prestações serão concedidas pela instituição do lugar de residência ou de estada, nos termos da legislação por ela aplicada, a cargo da instituição competente do Estado-membro ao qual cabe o encargo das prestações de desemprego.
+
+4. Sem prejuízo das disposições da legislação de um Estado-membro que permitam a concessão das prestações de doença durante um período superior o período pença durante um período superior o período previsto no n° 1 pode, em caso de força maior, ser prolongado pela instituição competente até ao limite pela legislação por ela aplicada.

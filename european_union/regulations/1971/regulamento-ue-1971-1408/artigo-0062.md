@@ -1,0 +1,5 @@
+###### Artigo 62° — Regime aplicável em caso de pluralidade de regimes no país de residência ou de estada - Período máximo das prestações
+
+1. Se a legislação do país de estada ou de residência estabelecer vários regimes de seguro, as disposições aplicáveis aos trabalhadores assalariados referidos no artigo 52° ou no n° 1 do artigo 55° são as do regime de que dependam os trabalhadores manuais da indústria do aço. Todavia, se a referida legislação estabelecer um regime especial para os trabalhadores das minas e das empresas similares, as disposições desse regime serão aplicáveis a esta categoria de trabalhadores, quando a instituição do lugar de estada ou de residência a que se dirigirem for competente para a aplicação do regime em causa.
+
+2. Se a legislação de um Estado-membro fixar um período máximo para a concessão das prestações, a instituição que aplica essa legislação pode ter em conta o período durante o qual as prestações já foram concedidas pela instituição de outro Estado-membro.

@@ -1,0 +1,15 @@
+###### Artigo 60°
+
+1. Em caso de agravamento de uma doença profissional, de que resulta para o trabalhador ter beneficiado ou beneficiar de uma indemnização nos termos da legislação de um Estado-membro, são aplicáveis as seguintes disposições:
+
+a) Se o trabalhador, desde que beneficia das prestações não tiver exercido, nos termos da legislação de outro Estado-membro, uma actividade profissional susceptível de provocar ou agravar a doença em causa, a instituição competente do primeiro Estado deve assumir o encargo das prestações, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada;
+
+b) Se o trabalhador, desde que beneficia das prestações, tiver exercido essa actividade nos termos da legislação de outro Estado-membro, a instituição competente do primeiro Estado-membro deve assumir o encargo das prestações, sem ter em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada. A instituição competente do segundo Estado-membro concederá ao trabalhador um suplemento igual à diferença entre o montante das prestações devidas depois do agravamento e o montante das prestações que teriam sido devidas antes do agravamento, em conformidade com as disposições da legislação por ela aplicada, como se a doença em causa tivesse ocorrido nos termos da legislação desse Estado;
+
+c) Se, no caso referido na alínea b), um trabalhador que sofrer de pneumoconiose esclerogénica ou de uma doença determinada nos termos do n° do segundo Estado-membro, a instituição competente do primeiro Estado-membro deve conceder as prestações, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada. Todavia, a instituição competente do segundo Estado-membro suportará o encargo da diferença entre o montante das prestações pecuniárias, incluindo as rendas, devidas pela instituição competente do primeiro Estado-membro, tendo em conta o agravamento, e o montante das prestações correspondentes que eram devidas antes do agravamento.
+
+2. Em caso de agravamento de uma doença profissional de que resulte a aplicação do disposto no n° 3, alínea c) do artigo 57° são aplicáveis as seguintes disposições:
+
+a) A instituição competente que concedeu as prestações nos termos do disposto no n° 1 do artigo 57°, deve concedê-las, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada;
+
+b) O encargo com as prestações pecuniárias, incluindo as rendas, continua a ser repartido entre as instituições que tiveram a seu cargo as prestações anteriores, nos termos do n° 3, alínea c) do artigo 57°. Todavia, se a vítima exerceu novamente uma actividade susceptível de provocar ou agravar a doença profissional em causa, quer nos termos da legislação de um dos Estados-membros em que já tivesse exercido uma actividade da mesma natureza, quer nos termos da legislação de outro Estado-membro, a instituição deste Estado suportará o encargo da diferença entre o montante das prestações devidas, tendo em conta o agravamento, e o montante das prestações que eram devidas antes do agravamento.
