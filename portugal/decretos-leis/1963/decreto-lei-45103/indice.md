@@ -160,6 +160,8 @@
 
 [Artigo 51.º](anexo-codigo/artigo-0051.md)
 
+[Artigo 51.º-A](anexo-codigo/artigo-0051-a.md)
+
 [Artigo 52.º](anexo-codigo/artigo-0052.md)
 
 [Artigo 53.º](anexo-codigo/artigo-0053.md)
@@ -267,6 +269,8 @@
 [Artigo 100.º](anexo-codigo/artigo-0100.md)
 
 [Artigo 101.º](anexo-codigo/artigo-0101.md)
+
+[Artigo 101.º-A](anexo-codigo/artigo-0101-a.md)
 
 [Artigo 102.º](anexo-codigo/artigo-0102.md)
 
