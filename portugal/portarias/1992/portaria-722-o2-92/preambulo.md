@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Almofala, Castro Daire, Cujó, São Joaninho e Monteiras, município de Castro Daire, com uma área de 2898 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Almofala, Castro Daire, Cujó, São Joaninho e Monteiras, município de Castro Daire, com a área de 2283 ha.
+
+> Alterado pelo/a [Portaria n.º 648/97](https://diariodarepublica.pt/dr/detalhe/portaria/648-1997-203464), publicado em 1997-08-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 648/97](https://diariodarepublica.pt/dr/detalhe/portaria/648-1997-203464), publicado em 1997-08-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça e Pesca de Castro Daire (registo na Direcção-Geral das Florestas n.º 2.826.90), com sede em Castro Daire, a zona de caça associativa de Castro Daire (processo n.º 1265 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00590059.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/184b00/41614162.pdf)
