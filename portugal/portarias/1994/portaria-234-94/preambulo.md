@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Asseiceira, Rio Maior e Arrouquelas, município de Rio Maior, com uma área de 1986,9250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos nas freguesias de Asseiceira, Rio Maior, e Arrouquelas, município de Rio Maior, com a área de 1133,8701 ha.
+
+> Alterado pelo/a [Portaria n.º 902/97](https://diariodarepublica.pt/dr/detalhe/portaria/902-1997-650080), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 902/97](https://diariodarepublica.pt/dr/detalhe/portaria/902-1997-650080), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, até 8 de Julho de 2006, ao Clube de Caçadores da Freguesia de Asseiceira (registo no Instituto Florestal n.º 3.136.88), com sede na Rua de Aires de Sá, Rio Maior, a zona de caça associativa da freguesia da Asseiceira (processo n.º 786 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 21 de Março de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/04/089b00/18171818.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48384838.pdf)
