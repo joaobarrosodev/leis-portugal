@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Administração Interna, o seguinte:
 
 2.º A área de responsabilidade do novo posto compreende as freguesias de Souselo, Espadanedo, Tarouquela, Moimenta, Travanca e Fornelos.
 
-3.º É alterada em conformidade a área de responsabilidade do posto de Lamego.
+3.º É alterada em conformidade a área de responsabilidade do posto de Cinfães.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 271/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/271-1991-402560), publicado em 1991-12-31.
 
 Ministério da Administração Interna.
 
