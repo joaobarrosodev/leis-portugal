@@ -10,9 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Moimenta da Beira e Paradinho, município de Moimenta da Beira, com uma área de 2928 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Moimenta da Beira, Paradinho e Cabaços, município de Moimenta da Beira, com uma área de 2928 ha.
 
-2.º Pelo presente diploma é concessionada, até 14 de Julho de 2005, ao Clube Desportivo de Caça e Pesca de Moimenta da Beira (registo no Instituto Florestal n.º 1.1333.93), com sede em Moimenta da Beira, a zona de caça associativa de São Miguel (processo n.º 1341 do Instituto Florestal).
+> Alterado pelo/a [Portaria n.º 232/96](https://diariodarepublica.pt/dr/detalhe/portaria/232-1996-427404), publicado em 1996-06-26.
+
+2.º Pelo presente diploma é concessionada, até 14 de Julho de 2008, ao Clube Desportivo de Caça e Pesca de Moimenta da Beira (registo no Instituto Florestal n.º 1.1333.93), com sede em Moimenta da Beira, a zona de caça associativa de São Miguel (processo n.º 1341 do Instituto Florestal).
+
+> Retificado pelo/a [Portaria n.º 564/2005](https://diariodarepublica.pt/dr/detalhe/portaria/564-2005-233734), publicado em 2005-06-30.
 
 3.º O Clube Desportivo de Caça e Pesca de Moimenta da Beira, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
@@ -36,4 +40,4 @@ Assinada em 4 de Julho de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/07/161b00/44954496.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/06/146b00/16341634.pdf)
