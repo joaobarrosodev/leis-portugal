@@ -1,8 +1,8 @@
 ###### Artigo 23.º-A — Suplemento remuneratório pela execução de serviço urgente
 
-1 - O suplemento remuneratório diário devido aos magistrados pela prestação de serviço nos tribunais de turno é equivalente a 42% do índice 100 da escala salarial do regime geral do funcionalismo público.
+O suplemento remuneratório diário devido aos magistrados pelo serviço urgente que deva ser executado aos sábados, nos feriados que recaiam em segunda-feira e no segundo dia feriado, em caso de feriados consecutivos, é pago nos termos da lei geral, calculando-se o valor da hora normal de trabalho com referência ao índice 100 da escala salarial.
 
-2 - A remuneração devida pela execução de serviço urgente aos sábados, domingos e feriados em tribunais com sede em comarcas não abrangidas por tribunais de turno é a fixada no número anterior.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/lei/44-1996-241228), em vigor a partir de 1996-09-04
 

@@ -12,6 +12,6 @@
 
 6 - Quando, em gozo de férias ao abrigo do disposto no número anterior, os magistrados tenham de deslocar-se à respectiva Região Autónoma para cumprirem o serviço de turno que lhes couber, as correspondentes despesas de deslocação ficam a cargo do Estado.
 
-7 - Os magistrados da comarca de Macau, decorridos dois anos de efectivo serviço, têm direito ao gozo de férias judiciais de Verão no continente ou nas regiões autónomas, acompanhados do respectivo agregado familiar, ficando as despesas de deslocação a cargo do Estado.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

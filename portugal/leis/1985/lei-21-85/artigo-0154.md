@@ -1,3 +1,7 @@
 ###### Artigo 154.º — (Competência do vice-presidente)
 
-Compete ao vice-presidente do Conselho Superior da Magistratura substituir o presidente nas suas faltas ou impedimentos e exercer as funções que lhe forem delegadas.
+1 - Compete ao vice-presidente do Conselho Superior da Magistratura substituir o presidente nas suas faltas ou impedimentos e exercer as funções que lhe forem delegadas.
+
+2 - O vice-presidente pode subdelegar nos vogais que exerçam funções em tempo integral as funções que lhe forem delegadas ou subdelegadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05

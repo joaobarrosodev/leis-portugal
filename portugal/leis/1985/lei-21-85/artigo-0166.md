@@ -1,3 +1,5 @@
 ###### Artigo 166.º — (Presidente)
 
-Das decisões do presidente ou do vice-presidente do Conselho Superior da Magistratura reclama-se para o plenário do Conselho.
+Das decisões do presidente, do vice-presidente ou dos vogais do Conselho Superior da Magistratura reclama-se para o plenário do Conselho.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05

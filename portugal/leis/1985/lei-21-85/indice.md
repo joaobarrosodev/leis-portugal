@@ -18,7 +18,7 @@
 
 [Artigo 6.º — (Inamovibilidade)](artigo-0006.md)
 
-[Artigo 7.º — (Garantias de imparcialidade)](artigo-0007.md)
+[Artigo 7.º — Impedimentos](artigo-0007.md)
 
 ### Capítulo II — DEVERES, INCOMPATIBILIDADES, DIREITOS E REGALIAS DOS MAGISTRADOS JUDICIAIS
 
@@ -32,15 +32,15 @@
 
 [Artigo 11.º — (Proibição de actividade política)](artigo-0011.md)
 
-[Artigo 12.º — (Dever de sigilo)](artigo-0012.md)
+[Artigo 12.º — Dever de reserva](artigo-0012.md)
 
 [Artigo 13.º — (Incompatibilidades)](artigo-0013.md)
 
-[Artigo 14.º — Magistrados na situação de licença de longa duração](artigo-0014.md)
+[Artigo 14.º — Magistrados na situação de licença sem vencimento de longa duração](artigo-0014.md)
 
 [Artigo 15.º — Foro próprio](artigo-0015.md)
 
-[Artigo 16.º — Prisão preventiva e busca domiciliária](artigo-0016.md)
+[Artigo 16.º — Prisão preventiva](artigo-0016.md)
 
 [Artigo 17.º — (Direitos especiais)](artigo-0017.md)
 
@@ -88,6 +88,8 @@
 
 [Artigo 37.º — (Elementos a considerar nas classificações)](artigo-0037.md)
 
+[Artigo 37.º-A — Classificação de juízes das Relações](artigo-0037-a.md)
+
 ### Capítulo IV — PROVIMENTOS
 
 #### Secção I — Disposições gerais
@@ -108,7 +110,9 @@
 
 [Artigo 44.º — (Colocação e preferências)](artigo-0044.md)
 
-[Artigo 45.º — Nomeação dos magistrados judiciais para o tribunal de círculo](artigo-0045.md)
+[Artigo 45.º — Nomeação para lugares de juiz de círculo](artigo-0045.md)
+
+[Artigo 45.º-A — Equiparação a juiz de círculo](artigo-0045-a.md)
 
 #### Secção III — Nomeação de juízes das relações
 
@@ -300,6 +304,8 @@
 
 [Artigo 123.º — (Notificação de decisão)](artigo-0123.md)
 
+[Artigo 123.º-A — Início da produção de efeitos das penas](artigo-0123-a.md)
+
 [Artigo 124.º — (Nulidades e irregularidades)](artigo-0124.md)
 
 ##### Subsecção II — Abandono do lugar
@@ -366,7 +372,11 @@
 
 [Artigo 149.º — (Competência)](artigo-0149.md)
 
+[Artigo 149.º-A — Relatório de actividades](artigo-0149-a.md)
+
 [Artigo 150.º — (Funcionamento)](artigo-0150.md)
+
+[Artigo 150.º-A — Assessores](artigo-0150-a.md)
 
 [Artigo 151.º — (Competência do plenário)](artigo-0151.md)
 
@@ -411,6 +421,8 @@
 [Artigo 166.º — (Presidente)](artigo-0166.md)
 
 [Artigo 167.º — (Prazo)](artigo-0167.md)
+
+[Artigo 167.º-A — Efeitos da reclamação](artigo-0167-a.md)
 
 #### Secção III — Recursos
 

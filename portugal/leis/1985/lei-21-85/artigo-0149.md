@@ -16,7 +16,7 @@ f) Aprovar o regulamento interno e a proposta de orçamento relativos ao Conselh
 
 g) Adoptar as providências necessárias à organização e boa execução do processo eleitoral;
 
-h) Alterar a distribuição de processos nos tribunais com mais de um juízo, a fim de assegurar a igualação e operacionalidade dos serviços;
+h) Alterar a distribuição de processos nos tribunais com mais de uma vara ou juízo, a fim de assegurar a igualação e operacionalidade dos serviços;
 
 i) Estabelecer prioridades no processamento de causas que se encontrem pendentes nos tribunais por período considerado excessivo, sem prejuízo dos restantes processos de carácter urgente;
 
@@ -25,5 +25,7 @@ j) Propor ao Ministro da Justiça as medidas adequadas, por forma a não tornar 
 l) Fixar o número e composição das secções do Supremo Tribunal de justiça e dos tribunais da relação;
 
 m) Exercer as demais funções conferidas por lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

@@ -8,14 +8,16 @@ b) Instaurar inquéritos e sindicâncias;
 
 c) Autorizar que magistrados se ausentem do serviço;
 
-d) Conceder a autorização a que se refere o n.º 3 do artigo 8.º;
+d) Conceder a autorização a que se refere o n.º 2 do artigo 8.º;
 
-e) Prorrogar o prazo para a posse e autorizar que esta seja tomada em lugar ou perante entidade diferente;
+e) Prorrogar o prazo para a posse e autorizar ou determinar que esta seja tomada em lugar ou perante entidade diferente;
 
 f) Indicar magistrados para participarem em grupos de trabalho;
 
 g) Resolver outros assuntos, nomeadamente de carácter urgente.
 
 2 - Pode ainda o Conselho Superior da Magistratura delegar nos Presidentes do Supremo Tribunal de Justiça e das relações a prática de actos próprios da sua competência, designadamente os relativos a licenças, faltas e férias, e bem assim a competência a que se refere a alínea l) do artigo 149.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10
