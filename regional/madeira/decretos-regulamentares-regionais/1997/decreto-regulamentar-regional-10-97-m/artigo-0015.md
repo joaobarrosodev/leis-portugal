@@ -1,0 +1,3 @@
+###### Artigo 15.º — Transição de pessoal
+
+A transição do pessoal do quadro da Direcção Regional das Comunidades Europeias e da Cooperação Externa para o quadro anexo ao presente diploma far-se-á pela aplicação deste diploma e elaboração da lista nominativa, aprovada pelo Secretário Regional, com dispensa de quaisquer outras formalidades legais, sempre que se tratar de pessoal com vínculo à Administração Pública e o provimento se processar em categoria igual ou equivalente à que detinha no respectivo quadro de origem; quando não se verifique coincidência de índice, o provimento far-se-á para o escalão cujo índice seja imediatamente superior na estrutura da categoria para o qual se processa a integração.
