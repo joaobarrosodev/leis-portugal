@@ -10,6 +10,8 @@ a) Os elementos completamente reintegrados na data da reavalização e já reava
 
 b) Os elementos de reduzido valor cujo custo de aquisição ou de produção tenha sido deduzido num só exercício, nos termos do artigo 31.º do Código do IRC.
 
-4 - A reavaliação deve constar do balanço referente ao termo do período em que se integra a data da avaliação ou, nos casos em que esta seja anterior a 1 de Janeiro de 1991, do balanço referente ao termo do exercício de 1991.
+4 - A reavaliação deve constar do balanço referente ao termo do período em que se integra a data da avaliação, sem prejuízo do disposto no n.º 2 do artigo 4.º
 
-5 - Se já se tiver procedido ao encerramento das contas à data da publicação deste diploma ou não puder efectuar-se a reavaliação em tempo útil, deverá esta constar do balanço referente ao termo do exercício de 1992.
+5 - Se já se tiver procedido ao encerramento das contas ou não puder efectuar-se a reavaliação em tempo útil, deverá então constar do balanço apurado, o mais tardar, no termo do exercício seguinte, sem prejuízo do disposto no n.º 2 do artigo 4.º
+
+> Alterado pelo/a [Decreto-Lei n.º 301/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-1994-562064), publicado em 1994-12-16.
