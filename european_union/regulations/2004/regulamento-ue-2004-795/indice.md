@@ -12,6 +12,10 @@
 
 [Artigo 3.º — Cálculo do valor unitário dos direitos ao pagamento](artigo-0003.md)
 
+[Artigo 3.ºA — Hectares determinados e animais verificados](artigo-0003-a.md)
+
+[Artigo 3ºB — Elegibilidade](artigo-0003-b.md)
+
 ## CAPÍTULO 2
 
 ### RESERVA NACIONAL
@@ -88,6 +92,8 @@
 
 [Artigo 23.º — Reconversão da produção](artigo-0023.md)
 
+[Artigo 23.ºA — Actos administrativos e decisões judiciais](artigo-0023-a.md)
+
 ## CAPÍTULO 4
 
 ### DISPOSIÇÕES ESPECÍFICAS
@@ -110,11 +116,15 @@
 
 [Artigo 28.º — Superfícies forrageiras](artigo-0028.md)
 
+[Artigo 28.ºA — Período de três meses previsto na alínea b) do artigo 51.º do Regulamento (CE) n.º 1782/2003](artigo-0028-a.md)
+
 [Artigo 29.º — Produção de cânhamo](artigo-0029.md)
 
 [Artigo 30.º — Direitos ao pagamento sujeitos a condições especiais](artigo-0030.md)
 
 [Artigo 31.º — Prémio aos produtos lácteos e pagamentos complementares](artigo-0031.md)
+
+[Artigo 31.ºA — Pagamentos para as carnes de bovino, ovino e caprino](artigo-0031-a.md)
 
 ## CAPÍTULO 5
 
@@ -166,9 +176,17 @@
 
 [Artigo 48.º — Execução do artigo 69.º do Regulamento (CEE) n.º 1782/2003](artigo-0048.md)
 
+## CAPÍTULO 6A
+
+### NOVOS ESTADOS-MEMBROS
+
+[Artigo 48.ºA — Aplicação nos novos Estados-Membros](artigo-0048-a.md)
+
 ## CAPÍTULO 7
 
 ### COMUNICAÇÕES
+
+[Artigo 48.ºB — Notificação das decisões](artigo-0048-b.md)
 
 [Artigo 49.º — Regionalização](artigo-0049.md)
 
@@ -180,18 +198,26 @@
 
 [Artigo 51.º — Entrada em vigor](artigo-0051.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc1-L_2004141PT.01000101-E0001) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nş 21/2004 ([JO L 5 de 9.1.2004, p. 8](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nş 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc2-L_2004141PT.01000101-E0002) [JO L 141 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_141_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc3-L_2004141PT.01000101-E0003) [JO L 38 de 12.2.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_038_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0107)) JO L 38 de 12.2.2000, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc4-L_2004141PT.01000101-E0004) [JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC)
+> ([^4^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0108)) JO L 160 du 26.6.1999, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc5-L_2004141PT.01000101-E0005) [JO L 355 de 5.12.1992, p. 32](http://publications.europa.eu/resource/oj/JOL_1992_355_R_TOC)
+> ([^5^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0104)) JO L 193 de 20.7.2002, p. 74
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc6-L_2004141PT.01000101-E0006) [JO L 204 de 11.8.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_204_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0106)) Ver página 1 do presente Jornal Oficial.;
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/7cf7cfa6-a303-4266-ada6-ab3a6460fd3b.0010.03/DOC_1#ntc7-L_2004141PT.01000101-E0007) [JO L 160 de 26.6.1999, p. 80](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0005)) JO L 355 de 5.12.1992, p. 32
+
+> ([^8^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 80.

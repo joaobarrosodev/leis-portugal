@@ -4,7 +4,7 @@
 
 a) Um agricultor tenha arrendado, até à última data para a apresentação de pedidos a título do regime de pagamento único durante o seu primeiro ano de aplicação, a sua exploração ou parte desta a outro agricultor;
 
-b) O contrato de arrendamento expire depois da última data para a apresentação de pedidos a título do regime de pagamento único, e
+b) O contrato de arrendamento expire depois da última data para a apresentação de pedidos a título do regime de pagamento único,
 
 c) O agricultor decida arrendar os seus direitos ao pagamento ao agricultor a quem tenha arrendado a sua exploração ou parte desta.
 
