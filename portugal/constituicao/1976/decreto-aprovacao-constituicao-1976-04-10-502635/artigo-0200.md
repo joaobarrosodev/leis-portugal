@@ -18,9 +18,11 @@ g) Propor ao Presidente da República a declaração da guerra ou a feitura da p
 
 h) Apresentar à Assembleia da República, nos termos da alínea d) do artigo 165.º, as contas do Estado e das demais entidades públicas que a lei determinar;
 
-i) Praticar os demais actos que lhe sejam cometidos pela Constituição ou pela lei.
+i) Apresentar, em tempo útil, à Assembleia da República, para efeitos do disposto na alínea f) do artigo 166.º, informação referente ao processo de construção da união europeia.
 
 2. A aprovação pelo Governo de tratados e de acordos internacionais reveste a forma de decreto.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei Constitucional n.º 1/92 - Diário da República n.º 273/1992, Suplemento n.º 1, Série I-A de 1992-11-25](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1992-174316), em vigor a partir de 1992-11-30
 
 > Alterado pelo/a Artigo 123.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

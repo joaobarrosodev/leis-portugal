@@ -36,7 +36,7 @@
 
 [Artigo 14.º — (Portugueses no estrangeiro)](artigo-0014.md)
 
-[Artigo 15.º — (Estrangeiros e apátridas)](artigo-0015.md)
+[Artigo 15.º — (Estrangeiros e apátridas, cidadãos europeus)](artigo-0015.md)
 
 [Artigo 16.º — (Âmbito e sentido dos direitos fundamentais)](artigo-0016.md)
 

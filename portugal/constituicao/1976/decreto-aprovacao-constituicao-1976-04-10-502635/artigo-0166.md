@@ -12,11 +12,13 @@ d) Apreciar o programa do Governo;
 
 e) Votar moções de confiança e de censura ao Governo;
 
-f) Pronunciar-se sobre a dissolução dos órgãos de governo próprio das regiões autónomas;
+f) Acompanhar e apreciar, nos termos da lei, a participação de Portugal no processo de construção da união europeia.
 
 g) Eleger, segundo o sistema de representação proporcional, cinco membros do Conselho de Estado, cinco membros da Alta Autoridade para a Comunicação Social e os membros do Conselho Superior do Ministério Público que lhe competir designar;
 
 h) Eleger, por maioria de dois terços dos Deputados presentes, desde que superior à maioria absoluta dos Deputados em efectividade de funções, dez juízes do Tribunal Constitucional, o Provedor de Justiça, o presidente do Conselho Económico e Social, sete vogais do Conselho Superior da Magistratura e os membros de outros órgãos constitucionais cuja designação seja cometida à Assembleia da República.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei Constitucional n.º 1/92 - Diário da República n.º 273/1992, Suplemento n.º 1, Série I-A de 1992-11-25](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1992-174316), em vigor a partir de 1992-11-30
 
 > Alterado pelo/a Artigo 111.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

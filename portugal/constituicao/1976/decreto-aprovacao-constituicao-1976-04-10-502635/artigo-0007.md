@@ -8,7 +8,11 @@
 
 4. Portugal mantém laços especiais de amizade e cooperação com os países de língua portuguesa.
 
-5. Portugal empenha-se no reforço da identidade europeia e no fortalecimento da acção dos Estados europeus a favor da paz, do progresso económico e da justiça nas relações entre os povos.
+5. Portugal empenha-se no reforço da identidade europeia e no fortalecimento da acção dos Estados europeus a favor da democracia, da paz, do progresso económico e da justiça nas relações entre os povos.
+
+6. Portugal pode, em condições de reciprocidade, com respeito pelo princípio da subsidiariedade e tendo em vista a realização da coesão económica e social, convencionar o exercício em comum dos poderes necessários a construção da união europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Constitucional n.º 1/92 - Diário da República n.º 273/1992, Suplemento n.º 1, Série I-A de 1992-11-25](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1992-174316), em vigor a partir de 1992-11-30
 
 > Alterado pelo/a Artigo 5.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 
