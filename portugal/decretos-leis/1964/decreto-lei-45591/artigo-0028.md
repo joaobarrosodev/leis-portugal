@@ -1,6 +1,6 @@
-#### SECÇÃO VI — Dos serviços administrativos
+###### Artigo 28.º
 
-Art. 28.º Os serviços administrativos compreendem:
+Os serviços administrativos compreendem:
 
 a) Secretaria;
 

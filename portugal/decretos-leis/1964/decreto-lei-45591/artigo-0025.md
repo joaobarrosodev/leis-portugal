@@ -1,8 +1,6 @@
-#### SECÇÃO IV — Dos serviços de enfermagem
+###### Artigo 25.º
 
-Art. 24.º Os serviços de enfermagem exercem a sua acção junto dos serviços clínicos e dos outros que lhes forem designados pela direcção.
-
-Art. 25.º Compete a estes serviços:
+Compete a estes serviços:
 
 a) Cuidar dos internados, de harmonia com os conhecimentos técnicos da profissão e os princípios da caridade cristã;
 
