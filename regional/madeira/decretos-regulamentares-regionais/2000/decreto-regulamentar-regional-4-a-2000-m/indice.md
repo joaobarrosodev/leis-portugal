@@ -18,6 +18,8 @@
 
 ## Anexo I
 
+> Revogado pelo/a Artigo 100.º do/a [Decreto Regulamentar Regional n.º 7/2001/M - Diário da República n.º 109/2001, Série I-B de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2001-314198), em vigor a partir de 2001-05-12
+
 [Mapa I — Serviços dependentes do Secretário Regional](mapa-i/anexo.md)
 
 [Mapa II — Direcção Regional de Obras Públicas](mapa-ii/anexo.md)
