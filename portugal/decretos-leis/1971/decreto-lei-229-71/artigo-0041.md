@@ -1,0 +1,3 @@
+###### Artigo 41.º
+
+Como caixa central de reserva da província, competirá ao fundo cambial, de modo especial, assegurar, quer as liquidações das operações cambiais requeridas pela economia da província, quer a regularidade dos pagamentos entre a mesma província e os outros territórios nacionais, exercendo tais funções em conformidade com a legislação e regulamentação cambial aplicável e os acordos de compensação e de pagamentos bilaterais ou multilaterais assinados pelo Estado ou pelo Banco de Portugal, por conta e ordem do Estado, e em conformidade com as disposições legais, regulamentares e contratuais aplicáveis aos pagamentos entre os territórios nacionais.

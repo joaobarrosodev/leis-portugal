@@ -1,0 +1,5 @@
+###### Artigo 1.º
+
+1. Nas províncias de Angola e Moçambique haverá uma inspecção provincial de crédito e seguros, que constituirá um serviço equiparado a direcção de serviço, com autonomia administrativa e financeira, em que se manterão integrados os serviços de fiscalização técnica da indústria seguradora, criados pelo [Decreto n.º 37076](https://diariodarepublica.pt/dr/detalhe/decreto/37076-1948-372792), de 29 de Setembro de 1948. Nas restantes províncias ultramarinas, o referido serviço, equiparado neste caso a repartição provincial, denominar-se-á «inspecção provincial do comércio bancário».
+
+2. As inspecções provinciais de crédito e seguros e do comércio bancário terão as atribuições estabelecidas no presente decreto-lei e na legislação que regulamentar, em relação às províncias ultramarinas, o sistema de crédito e a estrutura bancária, o exercício do comércio de câmbios e a intervenção e operações de pagamentos interterritoriais por parte de instituições de crédito ou auxiliares de crédito, a realização de operações cambiais e de pagamentos interterritoriais e o sistema de compensação e pagamentos interterritoriais no espaço português.

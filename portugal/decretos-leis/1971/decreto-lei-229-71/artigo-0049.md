@@ -1,0 +1,3 @@
+###### Artigo 49.º
+
+O orçamento das receitas de cada fundo cambial, bem como das receitas referidas no artigo 2.º do [Decreto n.º 37076](https://diariodarepublica.pt/dr/detalhe/decreto/37076-1948-372792) e nos artigos 14.º e 109.º do [Decreto-Lei n.º 45296](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45296-1963-687387) e das despesas que por essas receitas deverão ser suportadas, será elaborado, conforme o caso, pelo conselho administrativo da inspecção provincial de crédito e seguros ou pelo inspector provincial do comércio bancário e submetido a aprovação do governador da província até 20 de Novembro do ano anterior àquele a que respeitar.
