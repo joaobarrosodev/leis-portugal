@@ -12,7 +12,7 @@ d) Comprovar que dispõem de contabilidade organizada de acordo com as especific
 
 e) Comprovar que possuem ou virão a possuir sistemas de controlo adequados à análise e ao acompanhamento do projecto;
 
-f) Comprovar que têm a sua situação contributiva regularizada perante o Estado e a segurança social, bem como que têm a sua situação regularidada em relação ao Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI);
+f) Comprovar que têm a sua situação contributiva regularizada perante o Estado e a segurança social, bem como que têm a sua situação regularizada em relação ao Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI);
 
 g) Encontrar-se registados para efeitos do cadastro industrial ou comprometerem-se a requerê-lo no prazo de 20 dias úteis;
 
@@ -21,3 +21,5 @@ h) Ter licenciadas todas as unidades industriais pertencentes à empresa ou comp
 i) Ter direito legal à patente, ao modelo de utilidade, ao modelo ou desenho industrial ou à marca e, pretendendo, a protecção do Sistema de Propriedade Industrial;
 
 2 - As empresas cujo acto de constituição se tenha verificado nos 60 dias úteis anteriores à data da apresentação da candidatura apenas estão obrigadas ao cumprimento da condição prevista na alínea a) do número anterior, devendo, contudo, comprovar que já requereram a sua inscrição na conservatória do registo comercial competente, sem prejuízo da oportuna comprovação do preenchimento das restantes condições.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 159/94 - Diário da República n.º 227/1994, 3º Suplemento, Série I-B de 1994-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/159-1994-354308), em vigor a partir de 1994-09-30
