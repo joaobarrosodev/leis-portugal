@@ -38,6 +38,8 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 67/96 - Diário da República n.º 127/1996, Série I-A de 1996-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1996-444681), em vigor a partir de 1996-06-01
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 267/94 - Diário da República n.º 247/1994, Série I-A de 1994-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1994-624626), em vigor a partir de 1995-01-01
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 227/94 - Diário da República n.º 208/1994, Série I-A de 1994-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1994-657045), em vigor a partir de 1995-03-07
