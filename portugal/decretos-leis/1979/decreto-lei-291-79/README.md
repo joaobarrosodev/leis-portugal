@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1979-08-16 | Decreto-Lei n.º 291/79 |
 | 1979-08-30 | Declaração |
 | 1982-09-01 | Portaria n.º 797/82 |
+| 1984-02-01 | Portaria n.º 61/84 |
