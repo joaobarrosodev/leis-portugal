@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-02-04 | Portaria n.º 53-B/98 |
+| 2000-03-29 | Portaria n.º 604-B/99 e mais 1 ato |
