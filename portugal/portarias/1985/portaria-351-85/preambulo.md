@@ -30,23 +30,19 @@ A área científica do curso é a Hidráulica.
 
 As áreas científicas e as unidades de crédito necessárias à conclusão do curso distribuem-se da seguinte forma:
 
-I) Áreas científicas obrigatórias:
+Áreas científicas obrigatórias:
 
 a) Ciências Básicas ... 7,5
 
-b) Hidráulica Aplicada ... 8
+b) Hidráulica Aplicada ... 6,5
 
-c) Engenharia de Recursos Hídricos ... 3,5
+c) Engenharia de Recursos Hídricos ... 7
 
-d) Engenharia Marítima ... 3
+d) Engenharia Marítima ... 8
 
-II) Áreas científicas optativas:
+Total ... 29
 
-a) Engenharia Marítima ... 3,5
-
-b) Engenharia de Recursos Hídricos ... 3,5
-
-Total ... 25,5
+> Alterado pelo/a [Portaria n.º 345/87](https://diariodarepublica.pt/dr/detalhe/portaria/345-1987-665691), publicado em 1987-04-27.
 
 5.º
 
