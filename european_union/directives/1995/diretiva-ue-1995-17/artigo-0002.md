@@ -1,0 +1,3 @@
+###### Artigo 2º
+
+O fabricante, o seu mandatário ou a pessoa por conta de quem um produto cosmético é fabricado ou o responsável pela colocação no mercado de um produto cosmético importado que, por razões de segredo comercial, deseje a não inscrição de um ou de vários ingredientes de um produto cosmético na lista referida no nº 1, alínea g), do artigo 6º da Directiva 76/768/CEE apresentará para o efeito um pedido à autoridade competente referida no artigo 10º da presente directiva do Estado-membro do local de fabrico ou da primeira importação antes da colocação do produto no mercado comunitário.
