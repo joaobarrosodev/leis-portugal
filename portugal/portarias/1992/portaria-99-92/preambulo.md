@@ -96,9 +96,21 @@ Melhoria das condições de processamento e comercialização
 
 6.º
 
-Restantes específicas
+Restantes acções específicas
 
-1 - No caso das ajudas a conceder às acções específicas 1.3 a 6.1, o processo de candidatura inicia-se com a apresentação pelo interessado, junto dos serviços regionais de agricultura ou das circunscrições florestais competentes, de uma proposta, de acordo com formulário a fornecer por esses mesmos serviços, acompanhada de uma memória descritiva das acções a desenvolver, até 30 de Abril de cada ano.
+1 - No caso das ajudas a conceder às acções específicas 1.3 a 6.1, o processo de candidatura inicia-se com a apresentação pelo interessado, junto dos serviços regionais de agricultura ou das circunscrições florestais competentes, de uma proposta, de acordo com formulário a fornecer por esses mesmos serviços, acompanhada de uma memória descritiva das acções a desenvolver, a entregar:
+
+a) No caso da acção 4.1, até 31 de Março de cada ano;
+
+b) No caso da acção 3.1, 30 dias antes da data prevista para a instalação das colonias e até:
+
+i) 31 de Maio de cada ano, quando se trate da polinização do meloeiro e do girassol;
+
+ii) 30 de Abril de cada ano, para as restantes culturas;
+
+c) No caso das acções 1.3, 2.1 e 4.1 a 6.1, até 30 de Abril de cada ano.
+
+> Alterado pelo/a [Portaria n.º 1033/92](https://diariodarepublica.pt/dr/detalhe/portaria/1033-1992-216369), publicado em 1992-11-05.
 
 2 - A proposta deve, ainda, ser acompanhada de elementos comprovativos dos requisitos de acesso às ajudas e das declarações em que sejam assumidos os compromissos exigidos para a sua concessão.
 
