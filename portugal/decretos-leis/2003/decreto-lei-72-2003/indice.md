@@ -38,6 +38,8 @@
 
 [Artigo 15.º — Colocação no mercado de produtos que contenham ou sejam constituídos por OGM](artigo-0015.md)
 
+[Artigo 15.º-A — Medidas transitórias relativas à presença acidental ou tecnicamente inevitável de OGM](artigo-0015-a.md)
+
 [Artigo 16.º — Notificação](artigo-0016.md)
 
 [Artigo 17.º — Relatório de avaliação](artigo-0017.md)
@@ -59,6 +61,8 @@
 [Artigo 25.º — Competências da autoridade competente](artigo-0025.md)
 
 [Artigo 26.º — Rotulagem](artigo-0026.md)
+
+[Artigo 26.º-A — Medidas destinadas a evitar a presença acidental de OGM](artigo-0026-a.md)
 
 ### Capítulo IV — Disposições finais
 
@@ -86,9 +90,13 @@
 
 [Artigo 38.º — Afectação do produto das coimas](artigo-0038.md)
 
+[Artigo 38.º-A — Taxas](artigo-0038-a.md)
+
 [Artigo 39.º — Regiões Autónomas](artigo-0039.md)
 
 [Artigo 40.º — Revogação](artigo-0040.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo I-A — Técnicas referidas na alínea b) do artigo 2.º
 
