@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Entrada em vigor
 
-O presente diploma entra em vigor no dia seguinte ao da sua publicação
+(Revogado.)
 
 Aprovado em Conselho do Governo Regional de 13 de Janeiro de 1997.
 

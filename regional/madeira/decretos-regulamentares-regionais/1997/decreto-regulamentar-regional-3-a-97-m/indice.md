@@ -36,15 +36,19 @@
 
 [Artigo 14.º — Direcção de Serviços Técnicos e de Administração](artigo-0014.md)
 
-[Artigo 15.º — Núcleo de Estudos e Planeamento](artigo-0015.md)
+[Artigo 14.º-A — Departamento de Contabilidade e Pessoal](artigo-0014-a.md)
 
-[Artigo 16.º — Departamento de Investigação e Garantia da Qualidade](artigo-0016.md)
+[Artigo 14.º-B — Departamento de Assuntos Gerais e Coordenação](artigo-0014-b.md)
 
-[Artigo 17.º — Departamento de Avaliação e Desenvolvimento dos Recursos](artigo-0017.md)
+[Artigo 15.º — Gabinete de Documentação, Estudos e Planeamento](artigo-0015.md)
 
-[Artigo 18.º — Directores dos departamentos](artigo-0018.md)
+[Artigo 16.º — Gabinete para a Qualidade e Investigação](artigo-0016.md)
 
-[Artigo 19.º — Gestão dos departamentos](artigo-0019.md)
+[Artigo 17.º — Gabinete de Avaliação e Desenvolvimento de Recursos](artigo-0017.md)
+
+[Artigo 18.º — Directores dos gabinetes](artigo-0018.md)
+
+[Artigo 19.º — Gestão dos programas de saúde](artigo-0019.md)
 
 ### CAPÍTULO IV — Disposições transitórias
 
@@ -63,5 +67,11 @@
 ### CAPÍTULO VI — Disposições finais
 
 [Artigo 25.º — Revogação](artigo-0025.md)
+
+[Artigo 25.º-A — Do pessoal](artigo-0025-a.md)
+
+[Artigo 25.º-B — Transição dos chefes de repartição](artigo-0025-b.md)
+
+[Artigo 25.º-C — Transição para a carreira de coordenador](artigo-0025-c.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
