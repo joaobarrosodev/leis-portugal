@@ -60,7 +60,9 @@ a) Técnico de radiologia:
 
 b) Encarregado de câmara escura:
 
-1) Ter o curso de encarregado de câmara escura;
+1) Ter o curso de encarregado de câmara escura ou experiência comprovada da profissão;
+
+> Alterado pelo/a [Portaria n.º 499/76](https://diariodarepublica.pt/dr/detalhe/portaria/499-1976-429850), publicado em 1976-08-09.
 
 2) Não completar 35 anos de idade até ao dia 31 de Dezembro, inclusive, do ano em que for aberto o concurso.
 
