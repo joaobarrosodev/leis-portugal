@@ -4,13 +4,17 @@ I
 
 Denominação
 
-O centro agora criado adopta a designação de FORMINTER - Centro de Formação e de Inovação Tecnológica.
+O Centro agora criado adopta a designação de INOVINTER - Centro de Formação e de Inovação Tecnológica.
+
+> Alterado pelo/a [Portaria n.º 329/99](https://diariodarepublica.pt/dr/detalhe/portaria/329-1999-321950), publicado em 1999-05-12.
 
 II
 
 Natureza e atribuições
 
-1 - O FORMINTER - Centro de Formação e de Inovação Tecnológica, doravante designado por Centro, é um organismo dotado de personalidade jurídica de direito público, sem fins lucrativos, com autonomia administrativa e financeira e património próprio.
+1 - O INOVINTER - Centro de Formação e de Inovação Tecnológica, doravante designado por Centro, é um organismo dotado de personalidade jurídica de direito público, sem fins lucrativos, com autonomia administrativa e financeira com património próprio.
+
+> Alterado pelo/a [Portaria n.º 329/99](https://diariodarepublica.pt/dr/detalhe/portaria/329-1999-321950), publicado em 1999-05-12.
 
 2 - São atribuições do Centro promover actividades de formação profissional para valorização dos recursos humanos numa perspectiva transversal da actividade económica, quer se trate de seminários, estágios ou acções de formação profissional propriamente ditas, nas suas várias modalidades.
 

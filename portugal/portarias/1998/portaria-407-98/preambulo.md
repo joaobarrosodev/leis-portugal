@@ -12,7 +12,9 @@ Nestes termos, ao abrigo do disposto nos n.os 2 e 3 do artigo 10.º do Decreto-L
 
 Manda o Governo, pelo Ministro do Trabalho e da Solidariedade, o seguinte:
 
-1.º É homologado o protocolo que criou o FORMINTER - Centro de Formação e de Inovação Tecnológica, outorgado entre o Instituto do Emprego e Formação Profissional e a Confederação Geral dos Trabalhadores Portugueses - Intersindical Nacional.
+1.º É homologado o protocolo que criou o INOVINTER - Centro de Formação e de Inovação Tecnológica, outorgado entre o Instituto do Emprego e Formação Profissional e a Confederação Geral dos Trabalhadores Portugueses - Intersindical Nacional.
+
+> Alterado pelo/a [Portaria n.º 329/99](https://diariodarepublica.pt/dr/detalhe/portaria/329-1999-321950), publicado em 1999-05-12.
 
 2.º O texto do protocolo, devidamente enquadrado no regime do Decreto-Lei n.º 165/85, de 16 de Maio, é publicado em anexo a esta portaria.
 
