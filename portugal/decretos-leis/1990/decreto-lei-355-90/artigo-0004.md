@@ -24,6 +24,8 @@ d) O produto da venda de bens ou de publicações;
 
 e) Os juros de contas de depósito.
 
-2 - Todas as despesas da ESTIG, incluindo todos os encargos com remunerações do pessoal docente e não docente, recrutado sob qualquer forma, nos termos dos artigos anteriores, são integralmente cobertas pelas receitas previstas no número anterior.
+2 - (Revogado.)
 
-3 - É vedado à ESTIG contrair empréstimos.
+3 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 304/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-1994-571177), publicado em 1994-12-19.
