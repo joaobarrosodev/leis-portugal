@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-09-17 | Regulamento (CEE) nº 2364/75 da Comissão, de 15 de Setembro de 1975 |
+| 1986-01-01 | leis-portugal (ato por identificar) |

@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 Nos Estados-membros abaixo indicados as taxas de referência são as seguintes:
 
@@ -10,6 +10,10 @@ França: Taxa dos empréstimos para equipamento concedidos pelo «Crédit nation
 
 Itália: Taxa de referência fixada pelo Estado para o pagamento das bonificações de juro aos organismos de crédito.
 
-República Federal da Alemanha: Taxa dos empréstimos por dez anos (programa MI e MII) concedidos pelo «Kreditanstalt fuer Wiederaufbau».
+República Federal da Alemanha: Taxa dos empréstimos por dez anos (programa MI e MII) concedidos pelo «Kreditanstalt für Wiederaufbau».
 
 Reino Unido: Taxa de juro denominada «broad commercial rate».
+
+Grèce: Taux de référence fixé par le Νομισματική Επιτροπή.
+
+Espanha: Taxa do custo dos recursos do Instituto de Crédito Oficial (ICO).
