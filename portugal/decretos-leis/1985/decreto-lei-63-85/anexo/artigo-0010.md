@@ -1,7 +1,7 @@
-###### Artigo 10.º — (Conteúdo do direito de autor)
+###### Artigo 10.º — (Suportes da obra)
 
-1 - O direito de autor abrange direitos de carácter patrimonial e direitos de natureza sui generis, denominados direitos morais.
+1 - O direito de autor sobre a obra como coisa incorpórea é independente do direito de propriedade sobre as coisas materiais que sirvam de suporte à sua fixação ou comunicação.
 
-2 - No exercício dos direitos de carácter patrimonial o autor tem direito exclusivo de dispor da sua obra e de fruí-la e utilizá-la, ou autorizar a sua fruição ou utilização por terceiro, total ou parcialmente.
+2 - O fabricante e o adquirente dos suportes referidos no número anterior não gozam de quaisquer poderes compreendidos no direito de autor.
 
-3 - Independentemente dos direitos patrimoniais, e mesmo depois da cessão ou extinção destes, o autor goza de direitos morais sobre a sua obra, designadamente o direito de reivindicar a respectiva paternidade e assegurar a sua genuinidade e integridade.
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

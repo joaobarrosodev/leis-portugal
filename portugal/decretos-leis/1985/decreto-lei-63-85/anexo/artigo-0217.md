@@ -1,4 +1,4 @@
-###### Artigo 220.º — (Litígios)
+###### Artigo 217.º — (Litígios)
 
 A resolução de qualquer litígio que não incida sobre direitos indisponíveis, surgido na aplicação das disposições do presente Código, pode ser sujeita pelas partes a arbitragem, nos termos da lei geral.
 
@@ -15,3 +15,5 @@ Depósito de aditamento às listas das sociedades de autores ou entidades simila
 Pela desistência do acto de registo requerido depois de efectuada a respectiva apresentação no Diário ... 1000$00
 
 Cada certificado ... 1000$00
+
+> Alterado pelo/a Artigo 92.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

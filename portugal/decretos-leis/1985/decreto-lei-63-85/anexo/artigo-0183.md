@@ -1,3 +1,5 @@
-###### Artigo 189.º — (Duração)
+###### Artigo 183.º — (Duração)
 
-A protecção do artista subsistirá pelo período de 25 anos, contados do primeiro dia do ano subsequente àquele em que ocorreu o facto gerador da protecção.
+A protecção do artista subsiste pelo período de quarenta anos, contados do primeiro dia do ano subsequente àquele em que ocorreu o facto gerador da protecção.
+
+> Alterado pelo/a Artigo 75.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

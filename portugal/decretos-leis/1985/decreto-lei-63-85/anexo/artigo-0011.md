@@ -1,5 +1,5 @@
-###### Artigo 11.º — (Suportes da obra)
+###### Artigo 11.º — (Titularidade)
 
-1 - O direito de autor sobre obra literária ou artística como coisa incorpórea é independente do direito de propriedade sobre as coisas materiais que sirvam de suporte à sua fixação ou comunicação.
+O direito de autor pertence ao criador intelectual da obra, salvo disposição expressa em contrário.
 
-2 - O fabricante e o adquirente dos suportes referidos no número anterior não gozam de quaisquer poderes compreendidos no direito de autor.
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

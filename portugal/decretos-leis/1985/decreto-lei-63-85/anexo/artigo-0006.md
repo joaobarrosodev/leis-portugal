@@ -4,4 +4,6 @@
 
 2 - Não constitui publicação a utilização ou divulgação de uma obra que não importe a sua reprodução nos termos do número anterior.
 
-3 - Obra divulgada é a que foi licitamente trazida ao conhecimento do público por quaisquer meios, como sejam a publicação, a representação da obra dramática, dramático-musical ou cinematográfica, a execução de obra musical, a recitação pública de obra literária, a transmissão ou a radiodifusão, a construção de obra de arquitectura e a exposição de qualquer obra artística.
+3 - Obra divulgada é a que foi licitamente trazida ao conhecimento do público por quaisquer meios, como sejam a representação da obra dramática, dramático-musical ou cinematográfica, a execução de obra musical, a recitação pública de obra literária, a transmissão ou a radiodifusão, a construção de obra de arquitectura e a exposição de qualquer obra artística.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

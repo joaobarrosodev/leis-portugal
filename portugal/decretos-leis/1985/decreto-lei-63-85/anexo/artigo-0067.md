@@ -1,5 +1,7 @@
 ###### Artigo 67.º — (Fruição e utilização)
 
-1 - O autor tem, em exclusivo, o direito de fruir e utilizar, no todo ou em parte, a obra literária ou artística, no que se compreendem, nomeadamente, as faculdades de a divulgar, publicar e explorar economicamente por qualquer forma, directa ou indirectamente, nos limites da lei.
+1 - O autor tem o direito exclusivo de fruir e utilizar a obra, no todo ou em parte, a obra literária ou artística, no que se compreendem, nomeadamente, as faculdades de a divulgar, publicar e explorar economicamente por qualquer forma, directa ou indirectamente, nos limites da lei.
 
 2 - A garantia das vantagens patrimoniais resultantes dessa exploração constitui, do ponto de vista económico, o objecto fundamental da protecção legal.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

@@ -1,4 +1,4 @@
-###### Artigo 87.º — (Conteúdo)
+###### Artigo 86.º — (Conteúdo)
 
 1 - O contrato de edição deve mencionar o número de edições que abrange, o número de exemplares que cada edição compreenderá e o preço de venda ao público de cada exemplar.
 
@@ -13,3 +13,5 @@
 6 - Nos casos de o editor já ter vendido, total ou parcialmente, os exemplares a mais, ou de o titular do direito de autor não ter requerido a apreensão, o editor indemnizará este último por perdas e danos.
 
 7 - O autor tem o direito de fiscalizar, por si ou seu representante, o número de exemplares da edição. Para esse efeito pode, nos termos da lei, exigir exame à escrituração comercial do editor ou da empresa que produziu os exemplares, se esta não pertencer ao editor, ou recorrer a outro meio que não interfira com o fabrico da obra, como seja a aplicação da sua assinatura ou chancela em cada exemplar.
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

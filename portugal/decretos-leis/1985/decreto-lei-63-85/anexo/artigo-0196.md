@@ -1,17 +1,15 @@
-###### Artigo 202.º — (Contrafacção)
+###### Artigo 196.º — (Contrafacção)
 
-1 - Quem utilizar fraudulentamente como sendo criação ou execução sua obra ou prestação de artista que seja mera reprodução total ou parcial de obra ou execução alheias, divulgadas ou não divulgadas, ou por tal modo semelhante que não tenha individualidade própria, será punido com prisão até 1 ano e multa de 80 a 180 dias.
+1 - Comete o crime de contrafacção quem utilizar fraudulentamente, como sendo criação ou prestação sua, obra, prestação de artista, fonograma, videograma ou emissão de radiodifusão que seja mera reprodução total ou parcial de obra ou prestação alheia, divulgada ou não divulgada, ou por tal modo semelhante que não tenha individualidade própria.
 
-2 - Se o agente actuar com intenção de conseguir vantagem patrimonial, a pena será de prisão até 1 ano e multa de 100 a 250 dias.
+2 - Se a reprodução referida no número anterior representar apenas parte ou fracção da obra ou prestação, só essa parte ou fracção se considera como contrafacção.
 
-3 - Se a reprodução representar apenas parte ou fracção da obra ou criação produzida, só essa parte ou fracção se considera como contrafacção.
+3 - Para que haja contrafacção não é essencial que a reprodução seja feita pelo mesmo processo que o original, com as mesmas dimensões ou com o mesmo formato.
 
-4 - Para que haja contrafacção não é essencial que a reprodução seja feita pelo mesmo processo que o original, com as mesmas dimensões ou com o mesmo formato.
+4 - Não importam contrafacção:
 
-5 - Não importam contrafacção:
+a) A semelhança entre traduções, devidamente autorizadas, da mesma obra ou entre fotografias, desenhos, gravuras ou outra forma de representação do mesmo objecto, se, apesar das semelhanças decorrentes da identidade do objecto, cada uma das obras tiver individualidade própria;
 
-a) A semelhança entre traduções, devidamente autorizadas, da mesma obra, ou entre fotografias, desenhos, gravuras ou outras formas de representação do mesmo objecto, se, a despeito das semelhanças decorrentes de identidade de objecto, cada uma das obras tiver individualidade própria;
+b) A reprodução pela fotografia ou pela gravura efectuada só para o efeito de documentação da crítica artística.
 
-b) A reprodução pela fotografia ou pela gravura efectuada só para efeito de documentação da crítica artística.
-
-6 - O procedimento criminal depende de queixa.
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

@@ -1,11 +1,13 @@
-###### Artigo 47.º — (Cessão ou oneração parciais)
+###### Artigo 43.º — (Transmissão ou oneração parciais)
 
-1 - A cessão ou oneração parciais têm por mero objecto os modos de utilização designados no acto que as determina.
+1 - A transmissão ou oneração parciais têm por mero objecto os modos de utilização designados no acto que as determina.
 
-2 - Os contratos que tenham por objecto a cessão ou oneração parciais do direito de autor devem constar de documento escrito com reconhecimento notarial das assinaturas, sob pena de nulidade.
+2 - Os contratos que tenham por objecto a transmissão ou oneração parciais do direito de autor devem constar de documento escrito com reconhecimento notarial das assinaturas, sob pena de nulidade.
 
 3 - No título devem determinar-se as faculdades que são objecto de disposição e as condições de exercício, designadamente quanto ao tempo e quanto ao lugar, e, se o negócio for oneroso, quanto ao preço.
 
-4 - Se a cessão ou oneração forem transitórias e não se tiver estabelecido duração, presume-se que a vigência máxima é de 25 anos em geral e de 10 anos nos casos de obra fotográfica ou de arte aplicada.
+4 - Se a transmissão ou oneração forem transitórias e não se tiver estabelecido duração, presume-se que a vigência máxima é de 25 anos em geral e de 10 anos nos casos de obra fotográfica ou de arte aplicada.
 
 5 - O exclusivo outorgado caduca, porém, se, decorrido o prazo de 7 anos, a obra não tiver sido utilizada.
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

@@ -1,3 +1,5 @@
-###### Artigo 170.º — (Reprodução livre)
+###### Artigo 170.º — (Compensação suplementar)
 
-É livre a reprodução e comunicação pela imprensa, pelo cinema, pela radiodifusão ou por qualquer outro meio de obras literárias ou artísticas, quando a sua inclusão em relato de acontecimentos de actualidade for justificada pelo fim de informação prosseguido.
+O tradutor tem direito a uma compensação suplementar sempre que o editor, o empresário, o produtor ou qualquer outra entidade utilizar a tradução para além dos limites convencionados ou estabelecidos neste Código.
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

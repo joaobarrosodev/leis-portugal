@@ -1,21 +1,25 @@
-###### Artigo 196.º — (Requisitos da protecção)
+###### Artigo 190.º — (Requisitos da protecção)
 
 1 - O artista é protegido desde que se verifique uma das seguintes condições:
 
 a) Que seja de nacionalidade portuguesa;
 
-b) Que a execução ocorra em território português;
+b) Que a prestação ocorra em território português;
 
-c) Que a execução original seja fixada ou radiodifundida pela primeira vez em território português.
+c) Que a prestação original seja fixada ou radiodifundida pela primeira vez em território português.
 
 2 - Os fonogramas e os videogramas são protegidos desde que se verifique uma das seguintes condições:
 
-a) Que o fonograma ou videograma de produtor português tenha sido publicado pela primeira vez ou simultaneamente em Portugal, entendendo-se por simultânea a publicação que define o n.º 3 do artigo 33.º;
+a) Que o produtor seja de nacionalidade portuguesa ou tenha a sua sede em território português;
 
-b) Que a fixação dos sons ou dos sons e imagens tenha sido feita licitamente em Portugal.
+b) Que a fixação dos sons e imagens, separada ou cumulativamente, tenha sido feita licitamente em Portugal;
+
+c) Que o fonograma ou videograma tenha sido publicado pela primeira vez ou simultaneamente em Portugal, entendendo-se por simultânea a publicação definida no n.º 3 do artigo 65.º
 
 3 - As emissões de radiodifusão são protegidas desde que se verifique uma das seguintes condições:
 
 a) Que a sede do organismo esteja situada em território português;
 
 b) Que a emissão de radiodifusão tenha sido transmitida a partir de estação situada em território português.
+
+> Alterado pelo/a Artigo 77.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
