@@ -10,6 +10,10 @@ a) Navios de carga geral convencionais e navios mistos de passageiros e de carga
 
 b) Navios de passageiros, ferries, graneleiros, porta-contentores, navios-tanques, navios-frigoríficos e outros navios especializados: 7,5 por cento.
 
+c) Navios reavaliados ao abrigo do [Decreto-Lei n.º 430/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/430-1978-325309), de 27 de Dezembro: 5 por cento.
+
+> Aditado pelo/a [Portaria n.º 1031/80](https://diariodarepublica.pt/dr/detalhe/portaria/1031-1980-459179), publicado em 1980-12-03.
+
 2.º As taxas anuais mínimas de amortização dos navios adquiridos em estado de uso pelas referidas empresas, e das reconversões, serão estabelecidas por despacho, para cada caso, em função dos respectivos períodos de utilização esperada segundo critério análogo às percentagens estabelecidas na presente portaria para navios novos.
 
 3.º Para a fixação das taxas referidas no número anterior, as empresas apresentarão a despacho do Ministro da Marinha, no prazo de noventa dias a contar da data da presente portaria e em relação a cada um dos navios das suas frotas que hajam sido adquiridos em estado de uso, requerimento em que seja indicada, com os necessários elementos justificativos, a taxa que entendam corresponder ao critério definido no número anterior.
