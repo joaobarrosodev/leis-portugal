@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-05-21 | Decreto-Lei n.º 58/84 |
 | 1993-01-01 | Decreto-Lei n.º 117/92 |
 | 1999-02-28 | Decreto-Lei n.º 376/97 |
+| 2000-01-12 | Decreto-Lei n.º 178/99 |
