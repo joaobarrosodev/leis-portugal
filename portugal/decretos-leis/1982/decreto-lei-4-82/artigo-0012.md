@@ -8,6 +8,8 @@
 
 4 - Se o presidente da mesa não convocar a assembleia geral nos casos em que deve fazê-lo, a qualquer sócio é lícito efectuar a convocação.
 
-5 - A Junta poderá igualmente efectuar a convocação da assembleia se o presidente da mesa, devendo fazê-lo, a não convocar no prazo de 20 dias.
+5 -   (Revogado).
 
-6 - Poderão assistir às reuniões da assembleia, sem direito a voto, um ou mais representantes da Junta.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 246/90 - Diário da República n.º 172/1990, Série I de 1990-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1990-573113), em vigor a partir de 1990-08-01

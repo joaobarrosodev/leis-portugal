@@ -25,3 +25,5 @@ i) Outras receitas.
 3 - O Estado concorrerá para a construção de instalações das Casas do Povo e seu apetrechamento e para o financiamento das suas actividades.
 
 4 - As receitas referidas no número anterior são distribuídas através da Junta.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 246/90 - Diário da República n.º 172/1990, Série I de 1990-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1990-573113), em vigor a partir de 1990-08-01
