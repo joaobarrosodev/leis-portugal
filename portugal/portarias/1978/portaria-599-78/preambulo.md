@@ -66,7 +66,9 @@ b) Uma secção da Escola Secundária de Campos Melo, na Covilhã, em Aldeia do 
 
 13 - Em resultado do disposto no número anterior, aos quadros de pessoal administrativo e auxiliar da Escola Preparatória de Santiago do Cacém e da Escola Secundária de Campos Melo, na Covilhã, passam a ser os constantes do mapa n.º 3 anexo a esta portaria.
 
-14 - O primeiro-oficial e o escriturário-dactilógrafo providos no quadro da agora extinta Escola Secundária de Aldeia do Souto transita, independentemente de quaisquer formalidades legais, salvo visto do Tribunal de Contas, para idênticos lugares do quadro da Escola Secundária de Campos Melo, na Covilhã.
+14 - O primeiro-oficial e o escriturário-dactilógrafo providos no quadro da Escola Secundária de Aldeia do Souto aquando da sua extinção por este diploma transitam, independentemente de quaisquer formalidades legais, salvo anotação do Tribunal de Contas, para idênticos lugares do quadro da Escola Secundária de Campos Melo, na Covilhã, com efeitos a partir de 1 de Outubro de 1978.
+
+> Alterado pelo/a [Portaria n.º 344/80](https://diariodarepublica.pt/dr/detalhe/portaria/344-1980-473711), publicado em 1980-06-23.
 
 15 - O pessoal docente, administrativo e auxiliar não pertencente aos quadros da extinta Escola Secundária de Aldeia do Souto transita, em idênticas circunstâncias, para a Escola Secundária de Campos Melo, na Covilhã, respeitando-se, porém, no que se refere ao pessoal docente provisório, o disposto nos Decretos-Leis n.os [262/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1977-316748), de 23 de Junho, e [13/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1978-447962), de 14 de Janeiro.
 
