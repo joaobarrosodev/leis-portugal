@@ -10,4 +10,6 @@
 
 Elemento específico - 1452$00;
 
-Elemento ad valorem - 54%.
+Elementos ad valorem - 56%.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 75/94 - Diário da República n.º 55/1994, Série I-A de 1994-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-1994-275465), em vigor a partir de 1994-03-08

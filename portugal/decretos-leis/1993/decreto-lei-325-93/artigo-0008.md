@@ -8,10 +8,14 @@ Charutos ... 26,21
 
 Cigarrilhas ... 26,21
 
-Tabaco de corte fino destinado a cigarros de enrolar ... 26,21
+Tabaco de corte fino destinado a cigarros de enrolar ... 30
 
-Restantes tabacos de fumar ... 26,21
+Restantes tabacos de fumar ... 30
+
+Restantes tabacos de fumar ... 30
 
 Rapé ... 16,21
 
 Tabaco de mascar ... 16,21
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 75/94 - Diário da República n.º 55/1994, Série I-A de 1994-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-1994-275465), em vigor a partir de 1994-03-08
