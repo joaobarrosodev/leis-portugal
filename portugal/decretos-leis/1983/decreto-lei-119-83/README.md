@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 119/83
+
+Aprova o Estatuto das Instituições Particulares de Solidariedade Social
+
+- Identificador: `pt:dre:311401:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1983-165201113)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1983/decreto-lei-119-83.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1983-02-25 | Decreto-Lei n.º 119/83 |
