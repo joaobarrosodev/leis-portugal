@@ -1,0 +1,7 @@
+###### Artigo 44.º — Atribuição da reserva de eficiência
+
+1. Cada Estado-Membro, em estreita concertação com a Comissão, avaliará a título de cada objectivo, o mais tardar até 31 de Dezembro de 2003, a eficiência de cada um dos seus programas operacionais ou documentos únicos de programação com base num número reduzido de indicadores de acompanhamento que reflictam a eficácia, a gestão e a execução financeira e afiram os resultados intercalares pelos seus objectivos específicos iniciais.
+
+Esses indicadores serão definidos por cada Estado-Membro, em estreita concertação com a Comissão, tendo total ou parcialmente em conta uma lista referencial de indicadores proposta pela Comissão; serão quantificados nos vários relatórios de execução anuais existentes, bem como no relatório de avaliação intercalar. Os Estados-Membros são responsáveis pela sua aplicação.
+
+2. A meio do período, e o mais tardar até 31 de Março de 2004, a Comissão, em estreita concertação com os Estados-Membros em causa, com base em propostas de cada Estado-Membro, tendo em conta as suas especificidades institucionais e correspondente programação, atribuirá, a título de cada objectivo, as dotações de autorização referidas no n.o 5 do artigo 7.o aos programas operacionais ou aos documentos únicos de programação, ou aos seus eixos prioritários, que sejam considerados eficientes. Os programas operacionais ou os documentos únicos de programação serão adaptados nos termos dos artigos 14.o e 15.o
