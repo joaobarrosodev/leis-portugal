@@ -15,3 +15,7 @@
 [6.º](6.md)
 
 [7.º](7.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA ANEXO](mapa-anexo/anexo.md)

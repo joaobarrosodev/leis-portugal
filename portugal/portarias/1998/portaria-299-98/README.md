@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-05-18 | Portaria n.º 299/98 |
+| 1998-05-30 | Declaração de Rectificação n.º 10-N/98 |
