@@ -1,7 +1,7 @@
-###### Artigo 74.º — (Representantes das responsáveis)
+###### Artigo 74.º — Representantes das responsáveis
 
-1. As entidades seguradoras são obrigadas a ter nas localidades das sedes dos tribunais do trabalho um representante que possa receber, com validade, as citações, notificações, avisos e correspondência dos mesmos tribunais.
+1 - As entidades seguradoras são obrigadas a ter nas localidades das sedes dos tribunais do trabalho um representante que possa receber as citações, notificações, avisos e correspondência emanados dos mesmos tribunais.
 
-2. Não se considerará cumprida a obrigação imposta no número anterior, quando o representante tiver parentesco de consanguinidade ou afinidade em qualquer grau em linha recta ou até ao segundo grau de linha colateral com alguns dos magistrados ou funcionários daqueles tribunais.
+2 - Para efeitos do referido no número anterior, não podem exercer a representação os cônjuges e os parentes ou os afins, em qualquer grau da linha recta ou até ao 2.º grau da linha colateral, dos magistrados ou funcionários daqueles tribunais.
 
-3. Pode o Ministro das Corporações e Previdência Social, por despacho publicado no Boletim do I. N. T. P., tornar extensivo o disposto no n.º 1 às entidades a que se referem os artigos 68.º e 69.º
+> Alterado pelo/a [Decreto-Lei n.º 19/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1991-694039), publicado em 1991-01-10.
