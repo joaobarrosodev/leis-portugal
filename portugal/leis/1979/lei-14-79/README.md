@@ -1,0 +1,16 @@
+# Lei n.º 14/79
+
+Lei Eleitoral para a Assembleia da República
+
+- Identificador: `pt:dre:382590:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1979-34485975)
+- Registo no leis-portugal: `data/portugal/leis/1979/lei-14-79.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1974-05-21 | leis-portugal (ato por identificar) |
