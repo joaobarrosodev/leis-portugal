@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-04-18 | Lei n.º 2108 |
+| 1977-09-01 | Decreto-Lei n.º 360/77 |
