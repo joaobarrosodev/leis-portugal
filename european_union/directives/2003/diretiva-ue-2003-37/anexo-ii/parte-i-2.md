@@ -1,0 +1,21 @@
+## PARTE I — DEFINIÇÃO DOS VEÍCULOS DESTINADOS A UTILIZAÇÕES ESPECÍFICAS E LISTA DE REQUISITOS A CUMPRIR PARA EFEITOS DA RESPECTIVA HOMOLOGAÇÃO CE
+
+Devido à necessidade de trabalhar em situações especiais, existem os seguintes veículos destinados a utilizações específicas:
+
+1. Tractores T4
+
+1.1. T4.1 Tractores cavaleiros
+
+Tractores concebidos para trabalharem culturas altas em linha, como a vinha. Caracterizam-se por um quadro ou uma parte do quadro sobrelevado(a), de modo a que possam circular paralelamente às linhas de cultura com as rodas da esquerda e da direita de um e de outro lado de uma ou de várias linhas. São destinados a suportar ou a accionar alfaias que podem estar colocadas à frente, entre os eixos, atrás ou sobre uma plataforma. Quando o tractor está em posição de trabalho, a distância ao solo, medida no plano vertical das linhas de cultura, é superior a 1000 mm. Se o valor do quociente entre a altura do centro de gravidade do tractor(3) (medida em relação ao solo e utilizando pneumáticos que constituam o equipamento normal) e a média das vias mínimas do conjunto dos eixos for superior a 0,90, a velocidade máxima por construção não deve ultrapassar 30 km/h.
+
+1.2. T4.2 Tractores de grande largura
+
+Tractores que se caracterizam pelas suas dimensões importantes, mais especialmente destinados a trabalhar em grandes superfícies agrícolas.
+
+1.3. T4.3 Tractores de baixa distância ao solo
+
+Tractores agrícolas ou florestais com quatro rodas motoras, cujos equipamentos intermutáveis sejam destinados a utilização agrícola ou florestal, que se caracterizem por um quadro portador, disponham de uma ou mais tomadas de força, com uma massa tecnicamente admissível não superior a 10 toneladas e cuja relação entre a massa tecnicamente admissível e a massa máxima sem carga em ordem de marcha seja inferior a 2,5. Para além disso, o centro de gravidade destes tractores(4) (medido em relação ao solo e utilizando pneumáticos que constituam o equipamento normal) é inferior a 850 mm.
+
+2. Categoria C4
+
+C4.1 Tractores cavaleiros de lagartas: definidos por analogia com a categoria T4.
