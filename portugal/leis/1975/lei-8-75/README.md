@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-07-25 | Lei n.º 8/75 |
+| 1975-12-26 | leis-portugal (ato por identificar) |
