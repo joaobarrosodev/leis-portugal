@@ -10,7 +10,9 @@ Manda o Governo da República Portuguesa, pelos Ministros das Obras Públicas, T
 
 2.º A percentagem de aumento médio dos preços é fixada por despacho, nos termos da alínea b) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 415-A/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-a-1986-352316).
 
-3.º Nos serviços a táxi em automóveis de aluguer com distintivo e cor padrão será aplicada, a partir das 22 horas e até às 6 horas, uma tarifa de serviço nocturno. A mudança da tarifa será efectuada mesmo no decurso dos serviços que tenham o seu início antes das 22 horas ou o seu termo depois das 6 horas.
+3.º Nos serviços a táxi em automóveis de aluguer com distintivo e cor padrão será aplicada uma tarifa especial das 22 horas às 6 horas e aos sábados, domingos e feriados nacionais durante todo o dia. A mudança da tarifa será efectuada mesmo no decurso dos serviços que tenham o seu início antes das 22 horas ou o seu termo depois das 6 horas.
+
+> Alterado pelo/a [Portaria n.º 72/92](https://diariodarepublica.pt/dr/detalhe/portaria/72-1992-149830), publicado em 1992-02-01.
 
 4.º Os serviços ao quilómetro efectuados no período referido no número anterior serão agravados com uma sobretaxa de 20%.
 
