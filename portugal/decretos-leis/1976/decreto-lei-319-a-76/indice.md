@@ -84,7 +84,7 @@
 
 [Artigo 29.º — (Desistência de candidatura)](artigo-0029.md)
 
-[Artigo 30.º — (Morte de candidato)](artigo-0030.md)
+[Artigo 30.º — (Morte ou incapacidade)](artigo-0030.md)
 
 ### Capítulo III — Constituição das assembleias de voto
 
@@ -140,7 +140,7 @@
 
 [Artigo 53.º — (Distribuição dos tempos reservados)](artigo-0053.md)
 
-[Artigo 54.º — (Publicações de carácter jornalístico e estações privadas de rádio)](artigo-0054.md)
+[Artigo 54.º — (Publicações de carácter jornalístico)](artigo-0054.md)
 
 [Artigo 55.º — (Salas de espectáculos)](artigo-0055.md)
 
@@ -148,7 +148,7 @@
 
 [Artigo 57.º — (Utilização em comum ou troca)](artigo-0057.md)
 
-[Artigo 58.º — Limites à publicação e difusão da propaganda eleitoral)](artigo-0058.md)
+[Artigo 58.º — (Limites à publicação da propaganda eleitoral)](artigo-0058.md)
 
 [Artigo 59.º — (Edifícios públicos)](artigo-0059.md)
 
@@ -242,7 +242,7 @@
 
 #### Secção II — Apuramento distrital
 
-[Artigo 97.º — (Apuramento distrital do círculo)](artigo-0097.md)
+[Artigo 97.º — (Apuramento distrital)](artigo-0097.md)
 
 [Artigo 98.º — (Assembleia de apuramento distrital)](artigo-0098.md)
 
@@ -276,15 +276,27 @@
 
 [Artigo 112.º — (Certidão ou fotocópia do apuramento gera )](artigo-0112.md)
 
-#### Secção IV — Segunda votação
+#### Secção IV — Apuramento no caso de repetição de votação
 
-[Artigo 113.º — (Segunda votação)](artigo-0113.md)
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27
+
+[Artigo 112.º-A — (Apuramento no caso de repetição de votação)](artigo-0112-a.md)
+
+#### Secção V — Segundo sufrágio
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27
+
+[Artigo 113.º — (Segundo sufrágio)](artigo-0113.md)
+
+[Artigo 113.º-A — (Candidatos admitidos ao segundo sufrágio)](artigo-0113-a.md)
+
+[Artigo 113.º-B — (Assembleias de voto e delegados)](artigo-0113-b.md)
 
 ### Capítulo III — Contencioso eleitoral
 
-[Artigo 114.º — (Recurso contencioso)](artigo-0114.md)
+[Artigo 114.º — (Recurso)](artigo-0114.md)
 
-[Artigo 115.º — (Tribunal competente e prazos)](artigo-0115.md)
+[Artigo 115.º — (Tribunal competente, processo e prazo)](artigo-0115.md)
 
 [Artigo 116.º — (Nulidade das eleições)](artigo-0116.md)
 
@@ -389,6 +401,12 @@
 [Artigo 158.º — (Certidões)](artigo-0158.md)
 
 [Artigo 159.º — (Isenções)](artigo-0159.md)
+
+[Artigo 159.º-A — (Remissões)](artigo-0159-a.md)
+
+[Artigo 159.º-B — (Direito subsidiário)](artigo-0159-b.md)
+
+[Artigo 159.º-C — (Conservação de documentação eleitoral)](artigo-0159-c.md)
 
 [Artigo 160.º — (Entrada em vigor)](artigo-0160.md)
 
