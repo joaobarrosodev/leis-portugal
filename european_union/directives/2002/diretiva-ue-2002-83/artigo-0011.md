@@ -1,0 +1,3 @@
+###### Artigo 11.º — Supervisão das sucursais estabelecidas noutros Estados-Membros
+
+Os Estados-Membros da sucursal estabelecerão que, quando uma empresa de seguros autorizada noutro Estado-Membro exerça a sua actividade por intermédio de uma sucursal, as autoridades competentes do Estado-Membro de origem podem, depois de terem previamente informado do facto as autoridades competentes do Estado-Membro da sucursal, proceder, directamente ou por intermédio de pessoas que tenham mandatado para o efeito, à verificação in loco das informações necessárias para garantir a fiscalização financeira da empresa. As autoridades do Estado-Membro da sucursal podem participar na referida verificação.
