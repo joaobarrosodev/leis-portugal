@@ -1,8 +1,12 @@
-## ANEXO II — Exame CE
+## ANEXO II — Procedimentos de comprovação complementar
+
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 1 - Exame CE de tipo:
 
-1.1 - O exame CE de tipo é o procedimento pelo qual um organismo de qualificação reconhecida para o efeito no âmbito do Sistema Nacional de Gestão da Qualidade (SNGQ), a que se refere o Decreto-Lei n.º 165/83, de 27 de Abril, verifica se um modelo de EPI satisfaz as disposições que lhe são aplicáveis no âmbito do presente diploma.
+1.1 - O exame CE de tipo é o procedimento pelo qual um organismo de qualificação reconhecida para o efeito no âmbito do Sistema Português da Qualidade (SPQ), a que se refere o Decreto-Lei n.º 234/93, de 2 de Julho, verifica e certifica se um modelo de EPI satisfaz as disposições que lhe são aplicáveis no âmbito do presente diploma.
+
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 1.2 - O pedido de exame CE de tipo será apresentado pelo fabricante ou seu mandatário estabelecido na CEE, para o modelo considerado, a um único organismo, e incluirá:
 
@@ -78,7 +82,7 @@ Os EPI destinados a proteger contra as quedas de altura;
 
 Os EPI de protecção contra riscos eléctricos em trabalhos sob tensão perigosa ou os EPI utilizados como isolamento em trabalhos de alta tensão;
 
-Os capacetes e viseiras para utentes de motociclos e ciclomotores.
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 3 - Sistema de garantia da qualidade CE do produto final:
 
@@ -140,7 +144,9 @@ A documentação técnica;
 
 Os manuais da qualidade.
 
-b) O organismo previsto no n.º 1 procederá periodicamente a auditorias e fornecerá um relatório de cada auditório ao fabricante.
+b) O organismo previsto no n.º 1 procederá periodicamente a auditorias e fornecerá um relatório de cada auditoria ao fabricante.
+
+> Alterado pelo/a [Portaria n.º 109/96](https://diariodarepublica.pt/dr/detalhe/portaria/109-1996-555421), publicado em 1996-04-10.
 
 c) O organismo previsto no n.º 1 pode ainda efectuar visitas sem pré-aviso ao fabricante, das quais lhe fornecerá relatórios de visita e, se necessário, relatórios de auditoria.
 
