@@ -2,4 +2,6 @@
 
 1 - A assembleia geral é formada pelos accionistas.
 
-2 - Deverão participar nos trabalhos da assembleia geral, sem direito a voto, os membros da direcção e do conselho geral e o revisor oficial de contas.
+2 - Devem participar nos trabalhos da assembleia geral, sem direito a voto, o conselho de administração e o fiscal único.
+
+> Alterado pelo/a [Decreto-Lei n.º 64/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2003-232887), publicado em 2003-04-03.

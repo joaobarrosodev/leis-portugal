@@ -1,17 +1,11 @@
-###### Artigo 14.º — Competências
+###### Artigo 14.º — Funcionamento do conselho de administração
 
-Compete, designadamente, ao conselho geral:
+1 - O conselho de administração reúne ordinariamente uma vez por semana e extraordinariamente sempre que for convocado pelo presidente, por sua iniciativa ou mediante solicitação de dois dos seus membros.
 
-a) Designar o director que assumirá as funções de presidente e destituí-lo;
+2 - O conselho de administração só pode deliberar quando estiver presente a maioria dos seus membros.
 
-b) Nomear e destituir os directores;
+3 - As deliberações são tomadas por maioria absoluta dos votos expressos, gozando o presidente, ou quem o substituir, de voto de qualidade.
 
-c) Fiscalizar os actos da direcção;
+4 - As deliberações do conselho de administração são registadas em acta, assinada pelos membros presentes na reunião.
 
-d) Verificar, sempre que o entenda, a regularidade dos livros, registos contabilísticos e documentos que lhe servem de suporte, assim como a situação de quaisquer bens ou valores possuídos pela sociedade a qualquer título;
-
-e) Aprovar o relatório e as contas elaborados pela direcção;
-
-f) Elaborar anualmente um relatório sobre a sua actividade e apresentá-lo à assembleia geral;
-
-g) Convocar a assembleia geral, quando o entenda conveniente.
+> Alterado pelo/a [Decreto-Lei n.º 64/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2003-232887), publicado em 2003-04-03.
