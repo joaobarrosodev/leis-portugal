@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-06-23 | Decreto-Lei n.º 77/96 |
 | 1998-04-01 | Decreto-Lei n.º 53/98 |
 | 1998-04-23 | Decreto-Lei n.º 97/98 |
+| 1998-12-22 | Decreto-Lei n.º 401/98 |
