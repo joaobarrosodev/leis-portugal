@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 1 do artigo 4.º do Decreto-Lei n.º 88/93)](anexo/anexo.md)
 
 [Artigo 1.º — Forma e denominação](anexo/artigo-0001.md)
