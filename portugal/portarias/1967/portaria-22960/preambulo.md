@@ -4,9 +4,11 @@ Nestes termos, e para os efeitos do disposto no artigo 4.º do [Decreto-Lei n.º
 
 Manda o Governo da República Portuguesa, pelo Secretário de Estado da Agricultura:
 
-1.º É tornado obrigatório o registo, nas intendências de pecuária respectivas, das explorações suínas com mais de cinco animais e com qualquer número das que se dediquem à reprodução.
+1.º - (Revogado.)
 
-2.º Os proprietários dos suínos das explorações registadas ficam obrigados a indicar os efectivos que possuem referidos a 1 de Janeiro, 1 de Maio e 1 de Setembro de cada ano.
+2.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 111/76](https://diariodarepublica.pt/dr/detalhe/portaria/111-1976-507394), publicado em 1976-02-28.
 
 3.º Os impressos para registo das explorações suínas de que trata o n.º 1.º desta portaria, bem como os destinados a manifestar os efectivos suínos existentes nas datas indicadas no n.º 2.º, serão fornecidos gratuitamente pelas intendências de pecuária.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-10-14 | Portaria n.º 22960 |
+| 1976-02-28 | Portaria n.º 111/76 |
