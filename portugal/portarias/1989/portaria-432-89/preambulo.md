@@ -118,7 +118,9 @@ Uma apreciação global que fundamente a apresentação de uma proposta de certi
 
 10.3 - Os adultos que pretendam realizar a avaliação final deverão requerê-la ao respectivo director regional de educação, um mês antes da data da avaliação, em impresso próprio da Imprensa Nacional-Casa da Moeda, acompanhado de atestado de residência e de um postal ou sobrescrito selado endereçado ao próprio, mediante apresentação do bilhete de identidade ou outro documento identificativo, que será devolvido;
 
-10.4 - Os candidatos autopropostos portadores de deficiência poderão beneficiar de regime especial ou provas especiais, devendo, para o efeito, apresentar atestado médico comprovativo da deficiência, designadamente a que tenha procedido à formação do candidato;
+10.4 - Os candidatos autopropostos portadores de deficiência poderão beneficiar de regime especial ou provas especiais, devendo, para o efeito, apresentar atestado médico comprovativo da deficiência ou declaração passada por instituição idónea na área da deficiência, designadamente a que tenha procedido à formação do candidato.
+
+> Alterado pelo/a [Portaria n.º 508/90](https://diariodarepublica.pt/dr/detalhe/portaria/508-1990-575559), publicado em 1990-07-05.
 
 10.4.1 - O atestado ou declaração deverá ser entregue no acto de inscrição para a prestação de provas de avaliação final;
 
