@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-09-21 | Despacho Normativo n.º 297/79 |
+| 1979-10-16 | leis-portugal (ato por identificar) |
