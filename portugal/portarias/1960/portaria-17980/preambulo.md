@@ -88,7 +88,7 @@ Estado físico;
 
 Peso líquido das embalagens;
 
-Preço de venda ao público de cada embalagem;
+> Alterado pelo/a [Portaria n.º 806/84](https://diariodarepublica.pt/dr/detalhe/portaria/806-1984-399991), publicado em 1984-10-13.
 
 Modo de emprego;
 
