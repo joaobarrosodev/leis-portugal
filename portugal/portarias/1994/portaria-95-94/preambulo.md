@@ -45,3 +45,5 @@ r) Sociedades de garantia mútua — 500 mil contos.
 > Alterado pelo/a [Portaria n.º 847/97 (2.ª Série) - Diário da República n.º 248/1997, Série II de 1997-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/847-1997-2377009), em vigor a partir de 1997-10-30
 
 > Alterado pelo/a [Portaria n.º 102/2002 - Diário da República n.º 27/2002, Série I-B de 2002-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/102-2002-276453), em vigor a partir de 2002-02-06
+
+> Alterado pelo/a [Portaria n.º 866/2002 - Diário da República n.º 169/2002, Série I-B de 2002-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/866-2002-188490), em vigor a partir de 2002-07-29

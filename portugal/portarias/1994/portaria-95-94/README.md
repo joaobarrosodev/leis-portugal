@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-02-09 | Portaria n.º 95/94 |
 | 1997-10-30 | Portaria n.º 847/97 (2.ª Série) - 2.ª Série |
 | 2002-02-06 | Portaria n.º 102/2002 |
+| 2002-07-29 | Portaria n.º 866/2002 |
