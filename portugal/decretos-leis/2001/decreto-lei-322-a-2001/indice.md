@@ -1,0 +1,113 @@
+# Decreto-Lei n.º 322-A/2001
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Aprovação do Regulamento Emolumentar dos Registos e Notariado](artigo-0001.md)
+
+[Artigo 2.º — Norma revogatória](artigo-0002.md)
+
+[Artigo 3.º — Identificação civil](artigo-0003.md)
+
+[Artigo 4.º — Emolumentos pessoais](artigo-0004.md)
+
+[Artigo 5.º — Revisão](artigo-0005.md)
+
+[Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+## Anexo — REGULAMENTO EMOLUMENTAR DOS REGISTOS E NOTARIADO
+
+### Capítulo I — Princípios e normas gerais de interpretação
+
+[Artigo 1.º — Tributação emolumentar](anexo/artigo-0001.md)
+
+[Artigo 2.º — Incidência subjectiva](anexo/artigo-0002.md)
+
+[Artigo 3.º — Proporcionalidade](anexo/artigo-0003.md)
+
+[Artigo 4.º — Isenções e reduções emolumentares](anexo/artigo-0004.md)
+
+[Artigo 5.º — Normas de interpretação](anexo/artigo-0005.md)
+
+[Artigo 6.º — Publicidade](anexo/artigo-0006.md)
+
+### Capítulo II
+
+#### Secção I — Normas gerais de aplicação
+
+[Artigo 7.º — Actos com valor representado em moeda sem curso legal](anexo/artigo-0007.md)
+
+[Artigo 8.º — Preparos](anexo/artigo-0008.md)
+
+[Artigo 9.º — Emolumentos pessoais](anexo/artigo-0009.md)
+
+#### Secção II — Actos de registo civil e da nacionalidade
+
+[Artigo 10.º — Actos gratuitos](anexo/artigo-0010.md)
+
+#### Secção III — Actos notariais
+
+[Artigo 11.º — Unidade e pluralidade de actos](anexo/artigo-0011.md)
+
+[Artigo 12.º — Actos gratuitos](anexo/artigo-0012.md)
+
+#### Secção IV — Actos de registo predial
+
+[Artigo 13.º — Acto único relativo a diversos prédios](anexo/artigo-0013.md)
+
+[Artigo 14.º — Actos gratuitos](anexo/artigo-0014.md)
+
+#### Secção V — Actos de registo comercial
+
+[Artigo 15.º — Actos gratuitos](anexo/artigo-0015.md)
+
+#### Secção VI — Actos de registo de navios
+
+[Artigo 16.º — Actos gratuitos](anexo/artigo-0016.md)
+
+#### Secção VII — Actos de identificação civil
+
+[Artigo 17.º — Actos gratuitos](anexo/artigo-0017.md)
+
+### Capítulo III — Tabelamento dos actos
+
+#### Secção I — Registo civil e nacionalidade
+
+[Artigo 18.º — Emolumentos do registo civil e de nacionalidade](anexo/artigo-0018.md)
+
+[Artigo 19.º — Regras de distribuição de emolumentos](anexo/artigo-0019.md)
+
+#### Secção II — Notariado
+
+[Artigo 20.º — Emolumentos do notariado](anexo/artigo-0020.md)
+
+#### Secção III — Registo predial
+
+[Artigo 21.º — Emolumentos do registo predial](anexo/artigo-0021.md)
+
+#### Secção IV — Registo comercial
+
+[Artigo 22.º — Emolumentos do registo comercial](anexo/artigo-0022.md)
+
+#### Secção V — Registo Nacional de Pessoas Colectivas
+
+[Artigo 23.º — Emolumentos do Registo Nacional de Pessoas Colectivas](anexo/artigo-0023.md)
+
+#### Secção VI — Registo de navios
+
+[Artigo 24.º — Emolumentos do registo de navios](anexo/artigo-0024.md)
+
+#### Secção VII — Registo de automóveis
+
+[Artigo 25.º — Emolumentos do registo de automóveis](anexo/artigo-0025.md)
+
+#### Secção VIII — Identificação civil
+
+[Artigo 26.º — Emolumentos da identificação civil](anexo/artigo-0026.md)
+
+#### Secção IX — Emolumentos diversos
+
+[Artigo 27.º — Emolumentos comuns](anexo/artigo-0027.md)
+
+#### Secção X — Isenções ou reduções emolumentares
+
+[Artigo 28.º — Isenções ou reduções emolumentares](anexo/artigo-0028.md)
