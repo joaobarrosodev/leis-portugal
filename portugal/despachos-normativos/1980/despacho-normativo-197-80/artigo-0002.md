@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Campo de aplicação)
+###### Artigo 2.º — (Campo de aplicação)
 
 1 - Este regime destina-se, especialmente, aos casos em que uma empresa, diferente da que extingue os postos de trabalho, se dispõe a proporcionar emprego ao conjunto ou a uma parte dos trabalhadores atingidos.
 

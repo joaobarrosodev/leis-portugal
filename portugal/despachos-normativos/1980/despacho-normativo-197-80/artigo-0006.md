@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Disposições finais)
+###### Artigo 6.º — (Disposições finais)
 
 1 - Os pareceres e consensos referidos neste despacho normativo serão dispensáveis, sem prejuízo das comunicações às entidades e serviços visados, nas situações de particular urgência em que o atraso na tomada de decisões se reflicta gravemente na evolução dos problemas a resolver.
 

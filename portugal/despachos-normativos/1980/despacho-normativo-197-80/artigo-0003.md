@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Condições de acesso)
+###### Artigo 3.º — (Condições de acesso)
 
 1 - A concessão do apoio previsto neste despacho encontra-se dependente da verificação das seguintes condições prévias:
 

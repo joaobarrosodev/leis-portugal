@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Projecto de reemprego)
+###### Artigo 1.º — (Projecto de reemprego)
 
 1 - Para efeitos deste despacho normativo, considera-se projecto de reemprego o projecto de investimento, de reorganização, de utilização de capacidade produtiva, ou outros, de que resulte a possibilidade de reemprego de trabalhadores, cujos postos de trabalho se achem em vias de extinção ou mesmo extintos, sem prejuízo dos direitos decorrentes da antiguidade do trabalhador na empresa onde se encontrava, nem de outros direitos ajustados às condições vigentes na empresa que proporcione o reemprego.
 

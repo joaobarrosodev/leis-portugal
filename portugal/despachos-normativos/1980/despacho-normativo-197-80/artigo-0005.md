@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Processo administrativo)
+###### Artigo 5.º — (Processo administrativo)
 
 1 - Os pedidos de apoio são apresentados nos serviços de promoção do emprego do IEFP, que instruem e submetem a despacho o respectivo processo.
 
