@@ -7,3 +7,5 @@
 3 - O despacho que autorizar a venda fixará o respectivo preço e determinará o destino do tabaco, o qual poderá ser para consumo público ou recuperação nas fábricas.
 
 4 - Quando o tabaco for destinado a consumo público, o preço a fixar não poderá ser inferior à importância dos respectivos direitos e demais imposições.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 196/83 - Diário da República n.º 114/1983, Série I de 1983-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1983-451253), em vigor a partir de 1983-05-23
