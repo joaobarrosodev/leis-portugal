@@ -18,6 +18,12 @@
 
 ### Capítulo II — Projecto e produção
 
+[Artigo 7.º — Disposições genéricas](artigo-0007.md)
+
+[Artigo 8.º — Validade, revalidação e renovação dos certificados](artigo-0008.md)
+
+### Subcapítulo I — Projecto
+
 #### Secção I — Projecto de produtos e modificações ou reparações de produtos
 
 [Artigo 9.º — Requisitos](artigo-0009.md)
@@ -29,6 +35,8 @@
 [Artigo 11.º — Requisitos](artigo-0011.md)
 
 [Artigo 12.º — Competências](artigo-0012.md)
+
+### Subcapítulo II — Produção
 
 #### Secção I — Produção de produtos, peças, componentes e equipamentos
 
@@ -48,6 +56,8 @@
 
 [Artigo 18.º — Produtos, peças, componentes e equipamentos importados](artigo-0018.md)
 
+### Subcapítulo I — Certificação de tipo de produtos
+
 [Artigo 19.º — Requisitos](artigo-0019.md)
 
 [Artigo 20.º — Deveres do titular do certificado de tipo](artigo-0020.md)
@@ -55,6 +65,8 @@
 [Artigo 21.º — Inspecções e ensaios](artigo-0021.md)
 
 [Artigo 22.º — Validade do requerimento e do certificado de tipo](artigo-0022.md)
+
+### Subcapítulo II — Modificações e reparações
 
 [Artigo 23.º — Modificações ao projecto de tipo](artigo-0023.md)
 
@@ -70,7 +82,11 @@
 
 [Artigo 29.º — Conservação de documentação](artigo-0029.md)
 
+### Subcapítulo III — Aprovação de peças, componentes e equipamentos
+
 [Artigo 30.º — Requisitos](artigo-0030.md)
+
+### Subcapítulo IV — Autorizações para produção de componentes e equipamentos JTSO
 
 [Artigo 31.º — Requisitos](artigo-0031.md)
 
@@ -96,11 +112,15 @@
 
 [Artigo 40.º — Disposições genéricas](artigo-0040.md)
 
+### Subcapítulo I — Transporte aéreo comercial
+
 [Artigo 41.º — Validade, revalidação e renovação dos certificados de aprovação técnica](artigo-0041.md)
 
 [Artigo 42.º — Requisitos](artigo-0042.md)
 
 [Artigo 43.º — Competências](artigo-0043.md)
+
+### Subcapítulo II — Trabalho aéreo e aviação geral
 
 [Artigo 44.º — Requisitos](artigo-0044.md)
 
@@ -125,3 +145,5 @@
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
+
+[Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
 ###### Artigo 46.º — Contra-ordenações
 
-1 - São punidas com a coima mínima de (euro) 50 e máxima de (euro) 1870,50, em caso de negligência, e mínima de (euro) 500 e máxima de (euro) 3740, em caso de dolo, as infracções previstas nas alíneas seguintes:
+1 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações muito graves:
 
 a) Exercer as competências inerentes a uma organização de projecto ou produção, não sendo titular do respectivo certificado ou encontrando-se este suspenso;
 
@@ -26,7 +26,9 @@ l) Efectuar reparações em produtos, seus componentes ou equipamentos sem prév
 
 m) Emitir certificado de aptidão para serviço relativamente a um produto, peça, componente ou equipamento em violação das directivas de navegabilidade, emitidas pelo INAC, que lhes sejam aplicáveis à data da respectiva emissão.
 
-2 - São punidas com a coima mínima de (euro) 25 e máxima de (euro) 1247, em caso de negligência, e mínima de (euro) 250 e máxima de (euro) 2990, em caso de dolo, as infracções previstas nas alíneas seguintes:
+n) A violação, por parte da organização, dos procedimentos determinados no MOM.
+
+2 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações graves:
 
 a) Exercer as competências inerentes aos certificados de organizações de projecto, de produção e de manutenção que não se encontrem válidos;
 
@@ -42,7 +44,7 @@ f) Não cumprir o programa de manutenção aprovado pelo INAC;
 
 g) Utilizar informação técnica não actualizada ou não aprovada.
 
-3 - São punidas com a coima mínima de (euro) 15 e máxima de (euro) 750, em caso de negligência, e mínima de (euro) 150 e máxima de (euro) 2245, em caso de dolo, as infracções previstas nas alíneas seguintes:
+3 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações leves:
 
 a) O mau estado de conservação dos certificados, aprovações e autorizações;
 
@@ -50,12 +52,8 @@ b) Não exibir os certificados, aprovações e autorizações solicitados pelo I
 
 c) Não fornecer ao INAC ou às demais entidades previstas no presente diploma, após ter sido solicitada por qualquer meio, a documentação relativa à actividade exercida no âmbito dos certificados, aprovações ou autorizações de que sejam titulares.
 
-4 - Os montantes das coimas previstos nos números anteriores, quando aplicáveis às pessoas colectivas ou equiparadas, são os seguintes:
+4 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
 
-a) As infracções previstas no n.º 1 são puníveis com a coima mínima de (euro) 4998 e máxima de (euro) 22445, em caso de negligência, e mínima de (euro) 14964 e máxima de (euro) 44891, em caso de dolo;
+5 - (Revogado.)
 
-b) As infracções previstas no n.º 2 são puníveis com a coima mínima de (euro) 3740 e máxima de (euro) 14964, em caso de negligência, e mínima de (euro) 9975 e máxima de (euro) 34915, em caso de dolo;
-
-c) As infracções previstas no n.º 3 são puníveis com a coima mínima de (euro) 2495 e máxima de (euro) 7480, em caso de negligência, e mínima de (euro) 4988 e máxima de (euro) 9975, em caso de dolo.
-
-5 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
