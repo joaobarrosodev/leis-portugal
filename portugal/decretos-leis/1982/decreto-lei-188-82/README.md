@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-05-17 | Decreto-Lei n.º 188/82 |
+| 1988-09-25 | leis-portugal (ato por identificar) |
