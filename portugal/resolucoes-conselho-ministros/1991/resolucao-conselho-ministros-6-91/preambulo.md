@@ -24,9 +24,11 @@ Nos termos da alínea d) do artigo 202.º da Constituição, o Governo resolveu:
 
 a) O Ministro do Ambiente e Recursos Naturais, que preside;
 
-b) O secretário-geral do Ministério do Ambiente e Recursos Naturais, que é, por inerência de funções, o secretário da CCA;
+b) Um representante designado por cada um dos seguintes ministros: Ministro da Defesa Nacional, Ministro da Administração Interna, Ministro das Finanças, Ministro do Planeamento e da Administração do Território, Ministro da Justiça, Ministro dos Negócios Estrangeiros, Ministro da Agricultura, Ministro da Indústria e Energia, Ministro da Educação, Ministro das Obras Públicas, Transportes e Comunicações, Ministro da Saúde, Ministro do Emprego e da Segurança Social, Ministro do Comércio e Turismo, Ministro do Ambiente e Recursos Naturais, Ministro do Mar e Ministro Adjunto;
 
-c) Um representante designado por cada um dos seguintes ministros: Ministro da Defesa Nacional, Ministro das Finanças, Ministro do Planeamento e da Administração do Território, Ministro da Administração Interna, Ministro da Justiça, Ministro da Agricultura, Pescas e Alimentação, Ministro da Indústria e Energia, Ministro das Obras Públicas, Transportes e Comunicações, Ministro da Saúde e Ministro do Comércio e Turismo;
+c) O secretário-geral do Ministério do Ambiente e Recursos Naturais, que é, por inerência de funções, o secretário da CCA;
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 34/92](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/34-1992-239246), publicado em 1992-09-12.
 
 d) Um representante de cada uma das regiões autónomas, designado pelo respectivo governo regional.
 
