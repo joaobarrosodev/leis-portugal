@@ -1,0 +1,5 @@
+###### Artigo 17.º — Competências adicionais das autoridades competentes
+
+1. Na pendência de uma maior harmonização das regras sectoriais, os Estados-Membros zelam pela atribuição de competências às suas autoridades competentes que lhes permitam tomar quaisquer medidas de supervisão consideradas necessárias para impedir que as entidades regulamentadas de um conglomerado financeiro possam contornar as regras sectoriais.
+
+2. Sem prejuízo das disposições do seu direito penal, os Estados-Membros tomam medidas para que as sanções e as medidas destinadas a pôr cobro a infracções ou às causas de tais infracções possam ser impostas a companhias financeiras mistas ou aos seus gestores efectivos que infrinjam disposições legislativas, regulamentares ou administrativas aprovadas para aplicação das disposições da presente directiva. Em determinados casos, tais medidas podem requerer a intervenção dos tribunais. As autoridades competentes operam em estreita cooperação por forma a assegurar que essas sanções e medidas produzam os efeitos desejados.
