@@ -86,9 +86,11 @@ f) Instituições particulares de solidariedade social.
 
 10.1 - Os projectos têm a duração mínima de 12 meses e máxima de 24 meses.
 
-10.2 - O Programa pode, em regime de contratualização, atribuir um apoio técnico e financeiro aos projectos, em condições a determinar em regulamento a aprovar por despacho do Ministro da Presidência.
+10.2 - O Programa pode, em regime de contratualização, atribuir um apoio técnico e financeiro aos projectos, em condições a determinar em regulamento a aprovar por despacho do Ministro Adjunto do Primeiro-Ministro.
 
-11 - O Programa funciona na dependência do Ministro da Presidência.
+11 - O Programa funciona na dependência do Ministro Adjunto do Primeiro-Ministro.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-2005-624785), publicado em 2005-01-19.
 
 12 - O Programa é coordenado pelo alto-comissário para a Imigração e Minorias Étnicas, com faculdade de delegação no alto-comissário-adjunto.
 

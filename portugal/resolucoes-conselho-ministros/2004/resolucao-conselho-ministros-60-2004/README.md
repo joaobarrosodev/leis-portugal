@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-30 | Resolução do Conselho de Ministros n.º 60/2004 |
+| 2005-01-24 | Resolução do Conselho de Ministros n.º 15/2005 |
