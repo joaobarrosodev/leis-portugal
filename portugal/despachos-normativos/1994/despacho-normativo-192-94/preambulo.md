@@ -6,7 +6,9 @@ Considerando ainda o disposto no artigo 29.º do [Decreto-Lei n.º 260/93](https
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, um lugar de assessor principal, da carreira técnica superior, a extinguir quando vagar.
+1 - É criado no quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, um lugar de assessor principal da carreira técnica superior de serviço social, a extinguir quando vagar.
+
+> Alterado pelo/a [Despacho Normativo n.º 710/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/710-1994-619769), publicado em 1994-10-10.
 
 2 - A criação do lugar referido no número anterior produz efeitos a 26 de Outubro de 1993.
 
