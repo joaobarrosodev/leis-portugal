@@ -1,0 +1,3 @@
+###### ARTIGO 60.º — (Dispensa de concurso)
+
+O pessoal de enfermagem, auxiliar de consultório, os técnicos e auxiliares de medicina das Casas do Povo, das Casas dos Pescadores, bem como de estabelecimentos ou serviços hospitalares ou de saúde que prestem serviço a beneficiários das instituições de previdência em virtude de acordos de cooperação médico-social, podem ingressar directamente nos quadros do pessoal das caixas de previdência, por transferência dos serviços de acção médico-social para estas instituições findos aqueles acordos, sem dependência dos concursos previstos no artigo anterior.
