@@ -8,15 +8,13 @@
 
 [Artigo 2.º — Princípios orientadores](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
-
-[Divisão da estrutura orgânica](divisao-da-estrutura-organica.md)
+[Artigo 3.º — Divisão da estrutura orgânica](artigo-0003.md)
 
 ### CAPÍTULO II — Estrutura orgânica de execução global do QCA
 
 #### SECÇÃO I — Coordenação da execução global do QCA
 
-[Artigo 4.º — Comissão governamental](artigo-0004.md)
+[Artigo 4.º — Coordenação do QCA](artigo-0004.md)
 
 #### SECÇÃO II — Gestão global do QCA
 
@@ -58,62 +56,78 @@
 
 #### SECÇÃO V — Participação social no processo da execução global do QCA
 
-[Artigo 21.º — Participação do Conselho Económico e Social](artigo-0021.md)
+[Artigo 21.º — Natureza e modo de designação do supervisor](artigo-0021.md)
 
 ### CAPÍTULO III — Estrutura orgânica de execução das intervenções operacionais incluídas no QCA
 
 #### SECÇÃO I — Definição e classificação das intervenções operacionais
 
-[Artigo 22.º — Definição e classificação das intervenções operacionais](artigo-0022.md)
+[Artigo 22.º — Competências do supervisor do QCA](artigo-0022.md)
 
 #### SECÇÃO II — Gestão das intervenções operacionais
 
-[Artigo 23.º — Órgãos de gestão](artigo-0023.md)
+[Artigo 23.º — Dever de colaboração e informação](artigo-0023.md)
 
-[Artigo 24.º — Intervenções operacionais de iniciativa comunitária](artigo-0024.md)
+[Artigo 24.º — Secretariado](artigo-0024.md)
 
-[Artigo 25.º — Estatuto dos gestores](artigo-0025.md)
+[Artigo 25.º — Participação do Conselho Económico e Social](artigo-0025.md)
 
-[Artigo 26.º — Competência do gestor](artigo-0026.md)
+[Artigo 26.º — Definição e classificação das intervenções operacionais](artigo-0026.md)
 
-[Artigo 27.º — Composição das unidades de gestão](artigo-0027.md)
+[Artigo 27.º — Órgãos de gestão](artigo-0027.md)
 
-[Artigo 28.º — Competências das unidades de gestão](artigo-0028.md)
+[Artigo 28.º — Intervenções operacionais de iniciativa comunitária](artigo-0028.md)
 
-[Artigo 29.º — Apoio técnico](artigo-0029.md)
+[Artigo 29.º — Estatuto dos gestores](artigo-0029.md)
 
-[Artigo 30.º — Relatórios de execução das intervenções operacionais](artigo-0030.md)
+[Artigo 30.º — Competência do gestor](artigo-0030.md)
 
-[Artigo 31.º — Contratos-programas](artigo-0031.md)
+[Artigo 31.º — Composição das unidades de gestão](artigo-0031.md)
 
-[Artigo 32.º — Gestão financeira externa](artigo-0032.md)
+[Artigo 32.º — Competências das unidades de gestão](artigo-0032.md)
 
 #### SECÇÃO III — Acompanhamento das intervenções operacionais
 
-[Artigo 33.º — Órgão de acompanhamento](artigo-0033.md)
+[Artigo 33.º — Apoio técnico](artigo-0033.md)
 
-[Artigo 34.º — Composição da unidade de acompanhamento](artigo-0034.md)
+[Artigo 34.º — Relatórios de execução das intervenções operacionais](artigo-0034.md)
 
-[Artigo 35.º — Competência das unidades de acompanhamento](artigo-0035.md)
+[Artigo 35.º — Contratos-programas](artigo-0035.md)
 
 #### SECÇÃO IV — Controlo da execução das intervenções operacionais
 
-[Artigo 36.º — Objectivos de controlo](artigo-0036.md)
+[Artigo 36.º — Gestão financeira externa](artigo-0036.md)
 
-[Artigo 37.º — Órgãos de controlo](artigo-0037.md)
+[Artigo 37.º — Órgão de acompanhamento](artigo-0037.md)
 
 #### SECÇÃO V — Participação social no processo de execução das intervenções operacionais
 
-[Artigo 38.º — Órgãos consultivos](artigo-0038.md)
+[Artigo 38.º — Composição da unidade de acompanhamento](artigo-0038.md)
 
-[Artigo 39.º — Âmbito da participação consultiva](artigo-0039.md)
+[Artigo 39.º — Competência das unidades de acompanhamento](artigo-0039.md)
 
 ### CAPÍTULO IV — Disposições finais
 
-[Artigo 40.º — Sistemas de incentivos](artigo-0040.md)
+[Artigo 40.º — Objectivos de controlo](artigo-0040.md)
 
-[Artigo 41.º — Projectos do Fundo de Coesão](artigo-0041.md)
+[Artigo 41.º — Órgãos de controlo](artigo-0041.md)
 
-[Artigo 42.º — Estruturas de projecto](artigo-0042.md)
+[Artigo 42.º — Direitos e prerrogativas de controlo](artigo-0042.md)
 
-[Artigo 43.º — Publicidade](artigo-0043.md)
+[Artigo 43.º — Modalidades de articulação](artigo-0043.md)
+
+[Artigo 44.º — Órgãos consultivos](artigo-0044.md)
+
+[Artigo 45.º — Âmbito da participação consultiva](artigo-0045.md)
+
+[Artigo 46.º — Sistemas de incentivos](artigo-0046.md)
+
+[Artigo 47.º — Projectos do Fundo de Coesão](artigo-0047.md)
+
+[Artigo 48.º — Estruturas de projecto](artigo-0048.md)
+
+[Artigo 49.º — Publicidade](artigo-0049.md)
+
+[Artigo 50.º — Estatuto do presidente da comissão de gestão](artigo-0050.md)
+
+[Artigo 51.º — Relacionamento com o Tribunal de Contas](artigo-0051.md)
