@@ -42,28 +42,24 @@
 
 [Artigo 9.º — Convocação](anexo/artigo-0009.md)
 
-#### SECÇÃO II — Direcção
+#### SECÇÃO II — Conselho de administração
 
 [Artigo 10.º — Composição](anexo/artigo-0010.md)
 
-[Artigo 11.º — Competência](anexo/artigo-0011.md)
+[Artigo 11.º — Competência do conselho de administração](anexo/artigo-0011.md)
 
 [Artigo 12.º — Vinculação da sociedade](anexo/artigo-0012.md)
 
-#### SECÇÃO III — Conselho geral
+#### SECÇÃO III — Fiscal único
 
-[Artigo 13.º — Composição](anexo/artigo-0013.md)
+[Artigo 13.º — Competência do presidente do conselho de administração](anexo/artigo-0013.md)
 
-[Artigo 14.º — Competências](anexo/artigo-0014.md)
+[Artigo 14.º — Funcionamento do conselho de administração](anexo/artigo-0014.md)
 
-[Artigo 15.º — Funcionamento](anexo/artigo-0015.md)
+[Artigo 15.º — Fiscalização](anexo/artigo-0015.md)
 
-[Artigo 16.º — Remuneração](anexo/artigo-0016.md)
+[Artigo 16.º — Competência do fiscal único](anexo/artigo-0016.md)
 
-#### SECÇÃO III — Fiscalização da sociedade
-
-[Artigo 17.º — Revisor oficial de contas](anexo/artigo-0017.md)
+[Artigo 17.º — Dissolução e liquidação](anexo/artigo-0017.md)
 
 ### CAPÍTULO IV — Disposições finais
-
-[Artigo 18.º — Dissolução e liquidação](anexo/artigo-0018.md)
