@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-01-31 | Directiva 90/44/CEE do Conselho, de 22 de Janeiro de 1990 |
+| 1991-12-24 | leis-portugal (ato por identificar) |

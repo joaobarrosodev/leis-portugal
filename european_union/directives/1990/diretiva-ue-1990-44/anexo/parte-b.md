@@ -1,3 +1,15 @@
 ## PARTE B — Declaração dos constituintes analíticos
 
-1.2.3,4 // // // // Alimentos para animais // Constituintes analíticos e teores // Espécie animal ou categoria de animais 1.2.3.4 // // // Declarações obrigatórias nos termos do nº 1, alínea f), do artigo 5º // Declarações facultativas nos termos do nº 3, alínea k), do artigo 5º // // // // // (1) // (2) // (3) // (4) // // // // 1.2.3.4 // // // // // Alimentos completos // - Proteína bruta - Matéria gorda - Celulose bruta - Cinza total // Animais, com excepção dos animais de companhia, excluindo os cães e os gatos // Animais de companhia, com excepção dos cães e dos gatos // // - Lisina // Suínos // Animais, com excepção dos suínos // // - Metionina // Aves // Animais, com excepção das aves // // - Cistina - Treonina - Triptofano // // Todos os animais // // - Valor energético // // Aves (declaração segundo o método CEE) // // // // Suínos e ruminantes (declaração segundo o método oficial nacional) // // - Amido // // // // - Açúcares totais (sacarose) // // // // - Açúcares totais + amido // // // // - Cálcio // // Todos os animais // // - Sódio // // // // - Fósforo // // // // - Magnésio // // // // - Potássio // // // // // // // Alimentos complementares - Minerais // - Proteína bruta - Celulose bruta - Cinza total - Matéria gorda - Lisina // // Todos os animais // // - Metionina // // // // - Cistina // // // // - Treonina // // // // - Triptofano // // // // - Cálcio - Fósforo - Sódio // Todos os animais // // // - Magnésio // Ruminantes // Animais, com excepção dos ruminantes // // - Potássio // // Todos os animais // // // //
+([1](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0001)) JO n.o C 178 de 7. 7. 1988, p. 4, e
+
+JO n.o C 100 de 21. 4. 1989, p. 10.
+
+([2](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0002)) JO n.o C 12 de 16. 1. 1989, p. 382.
+
+([3](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0003)) JO n.o C 23 de 20. 1. 1989, p. 10.
+
+([4](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0004)) JO n.o L 86 de 6. 4. 1979, p. 30.
+
+([5](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0005)) JO n.o L 102 de 14. 4. 1987, p. 54.
+
+([6](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#src.E0006)) JO n.o L 213 de 21. 7. 1982, p. 27.

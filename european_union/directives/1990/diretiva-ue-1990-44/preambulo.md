@@ -1,6 +1,17 @@
-**Directiva 90/44/CEE do Conselho, de 22 de Janeiro de 1990, que altera a Directiva 79/373/CEE relativa à comercialização de alimentos compostos para animais** *Jornal Oficial nº L 027 de 31/01/1990 p. 0035 - 0044 Edição especial finlandesa: Capítulo 3 Fascículo 32 p. 0010 Edição especial sueca: Capítulo 3 Fascículo 32 p. 0010*
+1990L0044 — PT — 24.12.1991 — 001.001
 
-*****
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0044:PT:NOT) [DIRECTIVA DO CONSELHO de 22 de Janeiro de 1990 que altera a Directiva 79/373/CEE relativa à comercialização de alimentos compostos para animais (90/44/CEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0044:PT:NOT) (JO L 027, 31.1.1990, p.35)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0681:PT:NOT) | [Directiva do Conselho 91/681/CEE de 19 de Dezembro de 1991](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0681:PT:NOT) | L 376 | 20 | 31.12.1991 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31990L0044:PT:NOT)
 
 DIRECTIVA DO CONSELHO
 
@@ -12,15 +23,15 @@ que altera a Directiva 79/373/CEE relativa à comercialização de alimentos com
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43º,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.o,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0003)),
 
-Considerando que a Directiva 79/373/CEE (4), com a última redacção que lhe foi dada pela Directiva 87/235/CEE (5), estabelece as regras de comercialização dos alimentos compostos no interior da Comunidade;
+Considerando que a Directiva 79/373/CEE ([4](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0004)), com a última redacção que lhe foi dada pela Directiva 87/235/CEE ([5](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0005)), estabelece as regras de comercialização dos alimentos compostos no interior da Comunidade;
 
 Considerando que, nos termos da legislação comunitária actual, os Estados-membros podem derrogar, em certos casos, as regras comunitárias, nomeadamente no que diz respeito à rotulagem e à escolha dos ingredientes;
 
@@ -34,7 +45,7 @@ Considerando que a declaração dos ingredientes que entram na composição dos 
 
 Considerando que a determinação quantitativa dos ingredientes dos alimentos destinados aos animais de rendimento levanta actualmente, ao nível do controlo, dificuldades, devido, nomeadamente, à natureza dos produtos utilizados, à complexidade da mistura ou ao processo de fabrico dos alimentos;
 
-Considerando que, por conseguinte, há que, neste fase, tender, pelo menos no que diz respeito aos alimentos destinados aos animais de rendimento, para uma fórmula flexível de declaração que se limite à indicação dos componentes do alimento, sem qualquer menção da sua qualidade; que se verificou, além disso, ser necessário manter a possibilidade de criar categorias que permitam reagrupar, sob uma denominação comum, vários ingredientes: que, tendo já sido estabelecidas, pela Directiva 82/475/CEE da Comissão (6), categorias de ingredientes para os alimentos compostos destinados aos animais de companha, é conveniente adoptar disposições análogas para os outros alimentos;
+Considerando que, por conseguinte, há que, neste fase, tender, pelo menos no que diz respeito aos alimentos destinados aos animais de rendimento, para uma fórmula flexível de declaração que se limite à indicação dos componentes do alimento, sem qualquer menção da sua qualidade; que se verificou, além disso, ser necessário manter a possibilidade de criar categorias que permitam reagrupar, sob uma denominação comum, vários ingredientes: que, tendo já sido estabelecidas, pela Directiva 82/475/CEE da Comissão ([6](http://publications.europa.eu/resource/cellar/0aec421c-b49b-4050-a166-52069171c2da.0018.02/DOC_1#E0006)), categorias de ingredientes para os alimentos compostos destinados aos animais de companha, é conveniente adoptar disposições análogas para os outros alimentos;
 
 Considerando que é conveniente prever normas específicas para a rotulagem dos alimentos destinados aos animais de companhia, a fim de ter em conta a especificidade dessa categoria de alimentos;
 
