@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento de Aplicação da Medida de Apoio às Explorações Agrícolas
+
 ### Capítulo I — Disposições iniciais
 
 [Artigo 1.º](anexo/artigo-0001.md)
