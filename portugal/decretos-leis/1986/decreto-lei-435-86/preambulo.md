@@ -1,7 +1,3 @@
-Decreto-Lei n.º 435/86
-
-de 31 de Dezembro
-
 Considerando que o papel selado constitui apenas um símbolo da carga burocrática, já não se justificando o seu uso:
 
 Considerando também que determinados artigos da Tabela Geral do Imposto do Selo, exigindo pagamento por estampilha, podem ser eliminados face à reduzida contribuição para as receitas e aos desproporcionados incómodos que provocam junto do público:
