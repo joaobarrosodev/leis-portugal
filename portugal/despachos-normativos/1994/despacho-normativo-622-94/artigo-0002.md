@@ -62,6 +62,8 @@ Acção B - Formação e especialização de quadros;
 
 Acção C - Inserção de técnicos na indústria;
 
+Acção D - Desenvolvimento de metodologias de formação.
+
 2 - Têm igualmente carácter voluntarista iniciativas de promoção de acções no âmbito de:
 
 a) Redes de cooperação (medida 4.2, acção B);
@@ -71,3 +73,5 @@ b) Missões de produtividade e projectos de demonstração (medida 4.6);
 c) Estratégias de especialização e de mutação da estrutura produtiva (medida 4.8);
 
 3 - Poderão ser objecto de tratamento específico, nos termos a definir por despacho do Ministro da Indústria e Energia, os projectos desenvolvidos no âmbito de agregados industriais abrangidos por programas estratégicos integrados no quadro da política industrial.
+
+> Alterado pelo/a [Despacho Normativo n.º 51/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/51-1998-423618), publicado em 1998-07-15.
