@@ -32,4 +32,6 @@
 
 [Artigo 15.º](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Termo de caução](anexo/anexo.md)
