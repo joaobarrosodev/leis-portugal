@@ -1,0 +1,3 @@
+###### Artigo 5.º — Exigências aplicáveis às zonas e aglomerações cujos níveis de ozono satisfazem os objectivos a longo prazo
+
+Os Estados-Membros devem elaborar uma lista das zonas e aglomerações em que os níveis de ozono satisfazem os objectivos a longo prazo. Na medida em que factores como a natureza transfronteiriça da poluição do ozono e as condições meteorológicas o permitam, manterão os níveis de ozono nas zonas e aglomerações em causa aquém dos objectivos a longo prazo e conservarão, através de medidas proporcionadas, a melhor qualidade do ar ambiente compatível com o desenvolvimento sustentável e com um elevado nível de protecção ambiental e da saúde humana.
