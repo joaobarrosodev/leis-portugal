@@ -1,6 +1,6 @@
 ###### Artigo 109.º — Introdução irregular no consumo
 
-1 - Os factos descritos no artigo 96.º da presente lei, quando não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção, são puníveis com coima de (euro) 150 a (euro) 150000.
+1 - Os factos descritos no artigo 96.º da presente lei que não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção, ou, independentemente destes valores, sempre que forem praticados a título de negligência, são puníveis com coima de (euro) 150 a (euro) 150000.
 
 2 - A mesma coima é aplicável a quem:
 
@@ -37,3 +37,5 @@ p) Introduzir no consumo ou comercializar produtos com violação das regras de 
 3 - A tentativa é punível.
 
 4 - O montante da coima é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
+
+> Alterado pelo/a Artigo 45.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01

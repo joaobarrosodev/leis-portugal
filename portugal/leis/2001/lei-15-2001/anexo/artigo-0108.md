@@ -1,6 +1,6 @@
 ###### Artigo 108.º — Descaminho
 
-1 - Os factos descritos nos artigos 92.º, 93.º e 95.º da presente lei que não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção são puníveis com coima de (euro) 150 a (euro) 150000.
+1 - Os factos descritos nos artigos 92.º, 93.º e 95.º da presente lei que não constituam crime em razão do valor da prestação tributária ou da mercadoria objecto da infracção, ou, independentemente destes valores, sempre que forem praticados a título de negligência, são puníveis com coima de (euro) 150 a (euro) 150000.
 
 2 - Os meios de transporte utilizados na prática da contra-ordenação prevista no número anterior serão declarados perdidos a favor da Fazenda Nacional quando a mercadoria objecto da infracção consistir na parte de maior valor relativamente à restante mercadoria transportada e desde que esse valor exceda (euro) 3750, valendo, também nesses casos, as excepções consagradas nas alíneas a) e b) do n.º 1 do artigo 19.º
 
@@ -31,5 +31,7 @@ f) A permanência de veículo em território nacional para além dos prazos de a
 5 - A mesma coima é aplicável a infracções praticadas no âmbito dos regimes especiais de admissão ou importação, com quaisquer isenções, de bens destinados a fins sociais, culturais ou filantrópicos, quando forem afectos ou cedidos a terceiros, ao comércio ou a outros fins, em violação do respectivo regime.
 
 6 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 45.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
