@@ -6,4 +6,6 @@
 
 3 - Os concorrentes poderão apresentar-se a concurso individualmente ou em grupo, sem prejuízo, no caso de estrangeiros, do limite fixado no artigo 12.º e as suas ordens de compra deverão ser dadas para a totalidade do bloco.
 
-4 - O vencedor do concurso referido no número anterior obrigar-se-á a adquirir as acções incluídas na reserva para trabalhadores, pequenos subscritores e emigrantes, de que trata o artigo 3.º, que não sejam adquiridas por estes ao preço unitário por que tenham sido adquiridas e subscritas as acções que fazem parte do bloco.
+4 - O vencedor do concurso referido no número anterior obrigar-se-á a adquirir as acções incluídas na reserva para trabalhadores, pequenos subscritores e emigrantes, de que trata o artigo 3.º, que não sejam adquiridas por estes, ao preço unitário por que tenham sido adquiridas e subscritas as acções que fazem parte do bloco.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 107/91 - Diário da República n.º 124/1991, 1º Suplemento, Série I-A de 1991-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-1991-199408), em vigor a partir de 1991-05-31
