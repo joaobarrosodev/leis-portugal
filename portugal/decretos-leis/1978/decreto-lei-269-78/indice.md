@@ -26,7 +26,7 @@
 
 [Artigo 12.º — (Juízes de círculo)](artigo-0012.md)
 
-[Artigo 13.º — (Competência do juiz de círculo)](artigo-0013.md)
+[Artigo 13.º — (Competência dos juízes de círculo)](artigo-0013.md)
 
 [Artigo 14.º — (Competência do juiz do processo)](artigo-0014.md)
 
@@ -48,7 +48,7 @@
 
 [Artigo 23.º — (Substituição de juízes em tribunais de competência específica)](artigo-0023.md)
 
-[Artigo 24.º — (Substituição de juízes de instrução criminal)](artigo-0024.md)
+[Artigo 24.º — (Substituição de juízes de instrução)](artigo-0024.md)
 
 [Artigo 25.º — (Substituição de juízes em tribunais do trabalho)](artigo-0025.md)
 
@@ -74,7 +74,7 @@
 
 [Artigo 36.º — (Entrada em funcionamento de novos tribunais ou juízos)](artigo-0036.md)
 
-[Artigo 37.º — (Anexação de lugares)](artigo-0037.md)
+[Artigo 37.º — (Cumulação de lugares)](artigo-0037.md)
 
 [Artigo 38.º — (Preenchimento de lugares em tribunais superiores)](artigo-0038.md)
 
@@ -82,7 +82,7 @@
 
 [Artigo 40.º — (Tribunais de menores)](artigo-0040.md)
 
-[Artigo 41.º — (Juízos dos tribunais de família e dos Tribunais Tutelares Centrais de Menores de Lisboa e do Porto)](artigo-0041.md)
+[Artigo 41.º — (Juízos dos Tribunais de Família e dos Tribunais Tutelares Centrais de Menores de Lisboa e do Porto.)](artigo-0041.md)
 
 [Artigo 42.º — (Tribunal do Trabalho da Horta)](artigo-0042.md)
 
@@ -112,9 +112,9 @@
 
 [Artigo 55.º — (Turnos de férias e substituição de magistrados)](artigo-0055.md)
 
-[Artigo 56.º — (Instalação de tribunais)](artigo-0056.md)
+[Artigo 56.º — (Instalação dos tribunais)](artigo-0056.md)
 
-[Artigo 57.º — (Propriedade das casas de habitação de magistrados)](artigo-0057.md)
+[Artigo 57.º — (Propriedade das casas de habitação dos magistrados)](artigo-0057.md)
 
 [Artigo 58.º — (Casas de magistrados pertencentes a autarquias locais)](artigo-0058.md)
 

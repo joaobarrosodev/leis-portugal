@@ -8,7 +8,7 @@ Sede no Porto
 
 Composição: 2 juízos.
 
-Área de jurisdição: comarcas de Matosinhos, Porto e Vila Nova de Gaia.
+Área de jurisdição: Comarcas de Matosinhos, Porto e Vila Nova de Gaia.
 
 Quadro de juízes: 3 por juízo.
 
@@ -70,7 +70,7 @@ Sede em Lisboa
 
 Composição: 3 juízos.
 
-Área de jurisdição: distrito judicial de Lisboa.
+Área de jurisdição: Distrito judicial de Lisboa.
 
 Quadro de juízes: 1 por juízo.
 
@@ -80,7 +80,7 @@ Sede no Porto
 
 Composição: 2 juízos.
 
-Área de jurisdição: distrito judicial do Porto.
+Área de jurisdição: Distrito judicial do Porto.
 
 Quadro de juízes: 1 por juízo.
 
@@ -88,7 +88,7 @@ Tribunal de Execução das Penas de Coimbra
 
 Sede em Coimbra
 
-Área de jurisdição: distrito judicial de Coimbra.
+Área de jurisdição: Distrito judicial de Coimbra.
 
 Quadro de juízes: 1.
 
@@ -96,7 +96,7 @@ Tribunal de Execução das Penas de Évora
 
 Sede em Évora
 
-Área de jurisdição: distrito judicial de Évora.
+Área de jurisdição: Distrito judicial de Évora.
 
 Quadro de juízes: 1.
 
@@ -106,7 +106,7 @@ Tribunal de Instrução Criminal de Almada
 
 Sede em Almada
 
-Área de jurisdição: círculo judicial de Almada.
+Área de jurisdição: Círculo judicial de Almada.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -116,7 +116,7 @@ Tribunal de Instrução Criminal de Aveiro
 
 Sede em Aveiro
 
-Área de jurisdição: círculo judicial de Aveiro.
+Área de jurisdição: Círculo judicial de Aveiro.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -126,7 +126,9 @@ Tribunal de Instrução Criminal de Barcelos
 
 Sede em Barcelos
 
-Área de jurisdição: círculo judicial de Barcelos.Quadro de juízes: 1 (ver nota a).
+Área de jurisdição: Círculo judicial de Barcelos.
+
+Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
@@ -134,7 +136,7 @@ Tribunal de Instrução Criminal do Barreiro
 
 Sede no Barreiro
 
-Área de jurisdição: círculo judicial do Barreiro.
+Área de jurisdição: Círculo judicial do Barreiro.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -144,7 +146,7 @@ Tribunal de Instrução Criminal de Beja
 
 Sede em Beja
 
-Área de jurisdição: círculo judicial de Beja.
+Área de jurisdição: Círculo judicial de Beja.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -154,17 +156,17 @@ Tribunal de Instrução Criminal de Braga
 
 Sede em Braga
 
-Área de jurisdição: círculo judicial de Braga.
+Área de jurisdição: Círculo judicial de Braga.
 
 Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
-Tribunal de Instrução Criminal de Bragança
+Tribunal de Instrução criminal de Bragança
 
 Sede em Bragança
 
-Área de jurisdição: círculo judicial de Bragança.
+Área de jurisdição: Círculo judicial de Bragança.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -174,9 +176,9 @@ Tribunal de Instrução Criminal das Caldas da Rainha
 
 Sede nas Caldas da Rainha
 
-Área de jurisdição: círculo judicial das Caldas da Rainha.
+Área de jurisdição: Círculo judicial das Caldas da Rainha.
 
-Quadro de juízes: 1(ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
@@ -184,7 +186,7 @@ Tribunal de Instrução Criminal de Castelo Branco
 
 Sede em Castelo Branco
 
-Área de jurisdição: círculo judicial de Castelo Branco.
+Área de jurisdição: Círculo judicial de Castelo Branco.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -194,7 +196,7 @@ Tribunal de Instrução Criminal de Coimbra
 
 Sede em Coimbra
 
-Área de jurisdição: círculo judicial de Coimbra.
+Área de jurisdição: Círculo judicial de Coimbra.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -204,7 +206,7 @@ Tribunal de Instrução Criminal da Covilhã
 
 Sede na Covilhã
 
-Área de jurisdição: círculo judicial da Covilhã.
+Área de jurisdição: Círculo judicial da Covilhã.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -214,7 +216,7 @@ Tribunal de Instrução Criminal de Évora
 
 Sede em Évora
 
-Área de jurisdição: círculo judicial de Évora.
+Área de jurisdição: Círculo judicial de Évora.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -224,17 +226,17 @@ Tribunal de Instrução Criminal de Faro
 
 Sede em Faro
 
-Área de jurisdição: círculo judicial de Faro.
+Área de jurisdição: Círculo judicial de Faro.
 
 Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
-Tribunal de Instrução Criminal da Figueira da Foz
+Tribunal de instrução Criminal da Figueira da Foz
 
 Sede na Figueira da Foz
 
-Área de jurisdição: círculo judicial da Figueira da Foz.
+Área de jurisdição: Círculo judicial da Figueira da Foz.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -244,7 +246,7 @@ Tribunal de Instrução Criminal do Funchal
 
 Sede no Funchal
 
-Área de jurisdição: círculo judicial do Funchal.
+Área de jurisdição: Círculo judicial do Funchal.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -254,7 +256,7 @@ Tribunal de Instrução Criminal da Guarda
 
 Sede na Guarda
 
-Área de jurisdição: círculo judicial da Guarda.
+Área de jurisdição: Círculo judicial da Guarda.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -264,17 +266,17 @@ Tribunal de Instrução Criminal de Guimarães
 
 Sede em Guimarães
 
-Área de jurisdição: círculo judicial de Guimarães.
+Área de jurisdição: Círculo judicial de Guimarães.
 
 Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
-Tribunal de Instrução Criminal de Lamego
+Tribunal de instrução Criminal de Lamego
 
 Sede em Lamego
 
-Área de jurisdição: círculo judicial de Lamego.
+Área de jurisdição: Círculo judicial de Lamego.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -284,7 +286,7 @@ Tribunal de Instrução Criminal de Leiria
 
 Sede em Leiria
 
-Área de jurisdição: círculo judicial de Leiria.
+Área de jurisdição: Círculo judicial de Leiria.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -294,7 +296,7 @@ Tribunal de Instrução Criminal de Matosinhos
 
 Sede em Matosinhos
 
-Área de jurisdição: círculo judicial de Matosinhos.
+Área de jurisdição: Circulo judicial de Matosinhos.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -304,7 +306,7 @@ Tribunal de Instrução Criminal de Oliveira de Azeméis
 
 Sede em Oliveira de Azeméis
 
-Área de jurisdição: círculo judicial de Oliveira de Azeméis.
+Área de jurisdição: Círculo judicial de Oliveira de Azeméis.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -314,7 +316,7 @@ Tribunal de Instrução Criminal de Penafiel
 
 Sede em Penafiel
 
-Área de jurisdição: círculo judicial de Penafiel.
+Área de jurisdição: Círculo judicial de Penafiel.
 
 Quadro de juízes: 1(ver nota a).
 
@@ -324,7 +326,7 @@ Tribunal de Instrução Criminal de Ponta Delgada
 
 Sede em Ponta Delgada
 
-Área de jurisdição: comarcas de Nordeste, Ponta Delgada, Povoação, Ribeira Grande e Vila Franca do Campo.
+Área de jurisdição: Comarcas de Nordeste, Ponta Delgada, Povoação, Ribeira Grande e Vila Franca do Campo.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -334,7 +336,7 @@ Tribunal de Instrução Criminal de Portalegre
 
 Sede em Portalegre
 
-Área de jurisdição: círculo judicial de Portalegre.
+Área de jurisdição: Circulo judicial de Portalegre.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -344,7 +346,7 @@ Tribunal de Instrução Criminal de Portimão
 
 Sede em Portimão
 
-Área de jurisdição: círculo judicial de Portimão.
+Área de jurisdição: Círculo judicial de Portimão.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -354,7 +356,7 @@ Tribunal de Instrução Criminal de Santarém
 
 Sede em Santarém
 
-Área de jurisdição: círculo judicial de Santarém.
+Área de jurisdição: Círculo judicial de Santarém.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -364,9 +366,9 @@ Tribunal de Instrução Criminal de Santo Tirso
 
 Sede em Santo Tirso
 
-Área de jurisdição: círculo judicial de Santo Tirso.
+Área de jurisdição: Circulo judicial de Santo Tirso.
 
-Quadro de juízes: 1(ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
@@ -374,7 +376,7 @@ Tribunal de Instrução Criminal de Setúbal
 
 Sede em Setúbal
 
-Área de jurisdição: círculo judicial de Setúbal.
+Área de jurisdição: Círculo judicial de Setúbal.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -384,7 +386,7 @@ Tribunal de Instrução Criminal de Sintra
 
 Sede em Sintra
 
-Área de jurisdição: comarcas de Mafra e Sintra.
+Área de jurisdição: Comarcas de Mafra e Sintra.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -394,7 +396,7 @@ Tribunal de Instrução Criminal de Tomar
 
 Sede em Tomar
 
-Área de jurisdição: círculo judicial de Tomar.
+Área de jurisdição: Círculo judicial de Tomar.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -404,7 +406,7 @@ Tribunal de Instrução Criminal de Viana do Castelo
 
 Sede em Viana do Castelo
 
-Área de jurisdição: círculo judicial de Viana do Castelo.
+Área de jurisdição: Círculo judicial de Viana do Castelo.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -414,7 +416,7 @@ Tribunal de Instrução Criminal de Vila da Feira
 
 Sede em Vila da Feira
 
-Área de jurisdição: círculo judicial de Vila da Feira.
+Área de jurisdição: Círculo judicial de Vila da Feira.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -424,39 +426,39 @@ Tribunal de Instrução Criminal de Vila Franca de Xira
 
 Sede em Vila Franca de Xira
 
-Área de jurisdição: círculo judicial de Vila Franca de Xira.
-
-Quadro de juízes: 1(ver nota a).
-
-(nota a) Lugar de ingresso.
-
-Tribunal de Instrução Criminal de Vila Nova de Gaia
-
-Sede em Vila Nova de Gaia
-
-Composição: 2 juízos.
-
-Área de jurisdição: círculo judicial de Vila Nova de Gaia.
-
-Quadro de juízes: 1 por juízo (ver nota a).
-
-(nota a) Lugares de ingresso.
-
-Tribunal de Instrução Criminal de Vila Real
-
-Sede em Vila Real
-
-Área de jurisdição: círculo judicial de Vila Real.
+Área de jurisdição. Círculo judicial de Vila Franca de Xira.
 
 Quadro de juízes: 1 (ver nota a).
 
 (nota a) Lugar de ingresso.
 
-Tribunal de Instrução Criminal de Viseu
+Tribunal de Instrução criminal de Vila Nova de Gaia
+
+Sede em Vila Nova de Gaia
+
+Composição: 2 juízos.
+
+Área de jurisdição: Círculo judicial de Vila Nova de Gaia.
+
+Quadro de juízes: 1 por juízo (ver nota a).
+
+(nota a) Lugares de ingresso.
+
+Tribunal de Instrução criminal de Vila Real
+
+Sede em Vila Real
+
+Área de jurisdição: Círculo judicial de Vila Real.
+
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Lugar de ingresso.
+
+Tribunal de instrução criminal de Viseu
 
 Sede em Viseu
 
-Área de jurisdição: círculo judicial de Viseu.
+Área de jurisdição: Círculo judicial de Viseu.
 
 Quadro de juízes: 1 (ver nota a).
 
@@ -490,7 +492,7 @@ Tribunal do Trabalho de Almada
 
 Sede em Almada
 
-Área de jurisdição: círculo judicial de Almada.
+Área de jurisdição: Círculo judicial de Almada.
 
 Quadro de juízes: 1.
 
@@ -498,7 +500,7 @@ Tribunal do Trabalho de Aveiro
 
 Sede em Aveiro
 
-Área de jurisdição: círculo judicial de Aveiro.
+Área de jurisdição: Círculo judicial de Aveiro.
 
 Quadro de juízes: 1.
 
@@ -506,7 +508,7 @@ Tribunal do Trabalho de Barcelos
 
 Sede em Barcelos
 
-Área de jurisdição: círculo judicial de Barcelos.
+Área de jurisdição: Círculo judicial de Barcelos.
 
 Quadro de juízes: 1.
 
@@ -514,7 +516,7 @@ Tribunal do Trabalho do Barreiro
 
 Sede no Barreiro
 
-Área de jurisdição: círculo judicial do Barreiro.
+Área de jurisdição: Círculo judicial do Barreiro.
 
 Quadro de juízes: 1.
 
@@ -522,15 +524,15 @@ Tribunal do Trabalho de Bragança
 
 Sede em Bragança
 
-Área de jurisdição: comarcas de Bragança, Macedo de Cavaleiros e Mirandela.
+Área de jurisdição: Comarcas de Bragança, Macedo de Cavaleiros e Mirandela.
 
 Quadro de juízes: 1.
 
-Tribunal do Trabalho de Caldas da Rainha
+Tribunal do Trabalho das Caldas da Rainha
 
 Sede nas Caldas da Rainha
 
-Área de jurisdição: comarcas de Caldas da Rainha, Lourinhã, Peniche e Rio Maior.
+Área de jurisdição: Comarcas das Caldas da Rainha, Lourinhã, Peniche e Rio Maior.
 
 Quadro de juízes: 1.
 
@@ -538,7 +540,7 @@ Tribunal do Trabalho da Covilhã
 
 Sede na Covilhã
 
-Área de jurisdição: círculo judicial da Covilhã.
+Área de jurisdição: Círculo judicial da Covilhã.
 
 Quadro de juízes: 1.
 
@@ -546,7 +548,7 @@ Tribunal do Trabalho de Évora
 
 Sede em Évora
 
-Área de jurisdição: comarcas de Évora, Montemor-o-Novo e Redondo.
+Área de jurisdição: Comarcas de Évora, Montemor-o-Novo e Redondo.
 
 Quadro de juízes: 1.
 
@@ -554,15 +556,15 @@ Tribunal do Trabalho de Faro
 
 Sede em Faro
 
-Área de jurisdição: comarcas de Faro, Loulé, Olhão e Tavira.
+Área de jurisdição: Comarcas de Faro, Loulé, Olhão e Tavira.
 
 Quadro de juízes: 1.
 
-Tribunal do Trabalho de Figueira da Foz
+Tribunal do Trabalho da Figueira da Foz
 
 Sede na Figueira da Foz
 
-Área de jurisdição: comarcas de Cantanhede, Figueira da Foz, Montemor-o-Velho, Pombal e Soure.
+Área de jurisdição: Comarcas de Cantanhede, Figueira da Foz, Montemor-o-Velho, Pombal e Soure.
 
 Quadro de juízes: 1.
 
@@ -570,15 +572,15 @@ Tribunal do Trabalho do Funchal
 
 Sede no Funchal
 
-Área de jurisdição: comarcas do Funchal e Santa Cruz.
+Área de jurisdição: Comarcas do Funchal e Santa Cruz.
 
-Quadro de juízes 1.
+Quadro de juízes: 1.
 
 Tribunal do Trabalho de Guimarães
 
 Sede em Guimarães
 
-Área de jurisdição: comarcas de Fafe, Felgueiras e Guimarães.
+Área de jurisdição: Comarcas de Fafe, Felgueiras e Guimarães.
 
 Quadro de juízes: 1.
 
@@ -586,7 +588,7 @@ Tribunal do Trabalho de Lamego
 
 Sede em Lamego
 
-Área de jurisdição: comarcas de Armamar, Lamego e Peso da Régua.
+Área de jurisdição: Comarcas de Armamar, Lamego e Peso da Régua.
 
 Quadro de juízes: 1.
 
@@ -594,7 +596,7 @@ Tribunal do Trabalho de Leiria
 
 Sede em Leiria
 
-Área de jurisdição: círculo judicial de Leiria.
+Área de jurisdição: Círculo judicial de Leiria.
 
 Quadro de juízes: 1.
 
@@ -604,7 +606,7 @@ Sede em Matosinhos
 
 Composição: 2 juízos.
 
-Área de jurisdição: círculo judicial de Matosinhos.
+Área de jurisdição: Círculo judicial de Matosinhos.
 
 Quadro de juízes: 1 por juízo.
 
@@ -612,7 +614,7 @@ Tribunal do Trabalho de Oliveira de Azeméis
 
 Sede em Oliveira de Azeméis
 
-Área de jurisdição: comarcas de Estarreja, Oliveira de Azeméis, S. João da Madeira e Vale de Cambra.
+Área de jurisdição: Comarcas de Estarreja, Oliveira de Azeméis, S. João da Madeira e Vale de Cambra.
 
 Quadro de juízes: 1.
 
@@ -620,7 +622,7 @@ Tribunal do Trabalho de Penafiel
 
 Sede em Penafiel
 
-Área de jurisdição: círculo judicial de Penafiel.
+Área de jurisdição: Círculo judicial de Penafiel.
 
 Quadro de juízes: 1.
 
@@ -628,7 +630,7 @@ Tribunal do Trabalho de Portalegre
 
 Sede em Portalegre
 
-Área de jurisdição: comarcas de Elvas e Portalegre.
+Área de jurisdição: Comarcas de Elvas e Portalegre.
 
 Quadro de juízes: 1.
 
@@ -636,7 +638,7 @@ Tribunal do Trabalho de Portimão
 
 Sede em Portimão
 
-Área de jurisdição: comarcas de Albufeira, Lagos, Portimão e Silves.
+Área de jurisdição: Comarcas de Albufeira, Lagos, Portimão e Silves.
 
 Quadro de juízes: 1.
 
@@ -644,7 +646,7 @@ Tribunal do Trabalho de Santarém
 
 Sede em Santarém
 
-Área de jurisdição: círculo judicial de Santarém.
+Área de jurisdição: Círculo judicial de Santarém.
 
 Quadro de juízes: 1.
 
@@ -652,7 +654,7 @@ Tribunal do Trabalho de Sintra
 
 Sede em Sintra
 
-Área de jurisdição: comarcas de Mafra e Sintra.
+Área de jurisdição: Comarcas de Mafra e Sintra.
 
 Quadro de juízes: 1.
 
@@ -660,7 +662,7 @@ Tribunal do Trabalho de Tomar
 
 Sede em Tomar
 
-Área de jurisdição: comarcas de Tomar, Torres Novas e Vila Nova de Ourém.
+Área de jurisdição: Comarcas de Tomar, Torres Novas e Vila Nova de Ourém.
 
 Quadro de juízes: 1.
 
@@ -668,7 +670,7 @@ Tribunal do Trabalho de Viana do Castelo
 
 Sede em Viana do Castelo
 
-Área de jurisdição: comarcas de Arcos de Valdevez, Ponte de Lima e Viana do Castelo.
+Área de jurisdição: Comarcas de Arcos de Valdevez, Ponte de Lima e Viana do Castelo.
 
 Quadro de juízes: 1.
 
@@ -676,15 +678,15 @@ Tribunal do Trabalho de Vila da Feira
 
 Sede em Vila da Feira
 
-Área de jurisdição: comarcas de Ovar e Vila da Feira.
+Área de jurisdição: Comarcas de Ovar e Vila da Feira.
 
 Quadro de juízes: 1.
 
-Tribunal do Trabalho de Vila Franca de Xira
+Tribunal do Trabalho de Vila Franca de Xira.
 
 Sede em Vila Franca de Xira
 
-Área de jurisdição: círculo judicial de Vila Franca de Xira.
+Área de jurisdição: Círculo judicial de Vila Franca de Xira.
 
 Quadro de juízes: 1.
 
@@ -694,7 +696,7 @@ Sede em Vila Nova de Gaia
 
 Composição: 2 juízos.
 
-Área de jurisdição: círculo judicial de Vila Nova de Gaia.
+Área de jurisdição: Círculo judicial de Vila Nova de Gaia.
 
 Quadro de juízes: 1 por juízo.
 
@@ -702,7 +704,7 @@ Tribunal do Trabalho de Vila Real
 
 Sede em Vila Real
 
-Área de jurisdição: comarcas de Vila Pouca de Aguiar e Vila Real.
+Área de jurisdição: Comarcas de Vila Pouca de Aguiar e Vila Real
 
 Quadro de juízes: 1.
 
@@ -710,7 +712,7 @@ Tribunal do Trabalho de Viseu
 
 Sede em Viseu
 
-Área de jurisdição: comarcas de Mangualde, Tondela e Viseu.
+Área de jurisdição: Comarcas de Mangualde, Tondela e Viseu.
 
 Quadro de juízes: 1.
 
@@ -756,35 +758,39 @@ Quadro de juízes: 1.
 
 Alfândega da Fé:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1(ver nota a).
 
-(nota a) Lugar anexado a Moncorvo.
+(nota a) Magistrado comum a Moncorvo.
 
 Alijó:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Murça.
 
 Almada:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
 Quadro de juízes: 1 por juízo.
 
 Almeida:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Figueira de Castelo Rodrigo.
+(nota a) Magistrado comum a Figueira de Castelo Rodrigo.
 
-Almodôvar:Quadro de juízes (ver nota a).
+Almodôvar:
 
-(nota a) Lugar anexado a Ourique.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Ourique.
 
 Alvaiázere:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Ferreira do Zêzere.
+(nota a) Magistrado comum a Ferreira do Zêzere.
 
 Amarante:
 
@@ -816,11 +822,15 @@ Quadro de juízes: 1.
 
 Arcos de Valdevez:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Ponte da Barca.
 
 Arganil:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Pampilhosa da Serra.
 
 Armamar:
 
@@ -842,13 +852,15 @@ Quadro de juízes: 1 por juízo.
 
 Avis:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Fronteira.
+(nota a) Magistrado comum a Fronteira.
 
 Baião:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Mesão Frio.
 
 Barcelos:
 
@@ -878,15 +890,15 @@ Quadro de juízes: 1.
 
 Boticas:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Vila Pouca de Aguiar.
+(nota a) Magistrado comum a Vila Pouca de Aguiar.
 
 Braga:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
 Quadro de juízes: 1 por juízo.
 
@@ -906,11 +918,13 @@ Caldas da Rainha:
 
 Composição: 2 juízos.
 
-Quad o de juízes: 1 por juízo.
+Quadro de juízes: 1 por juízo.
 
 Caminha:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Vila Nova de Cerveira.
 
 Cantanhede:
 
@@ -918,9 +932,9 @@ Quadro de juízes: 1.
 
 Carrazeda de Ansiães:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Vila Flor.
+(nota a) Magistrado comum a Vila Flor.
 
 Cartaxo:
 
@@ -930,7 +944,7 @@ Cascais:
 
 Tribunal de competência genérica:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
 Quadro de juízes: 1 por juízo.
 
@@ -956,11 +970,13 @@ Quadro de juízes: 1.
 
 Castelo de Paiva:
 
-Quadro de juízes: 1
+Quadro de juízes: 1.
 
 Castelo de Vide:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Nisa.
 
 Castro Daire:
 
@@ -968,11 +984,15 @@ Quadro de juízes: 1.
 
 Celorico de Basto:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Mondim de Basto.
 
 Celorico da Beira:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Fornos de Algodres.
 
 Chaves:
 
@@ -980,7 +1000,9 @@ Quadro de juízes: 1.
 
 Cinfães:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Resende.
 
 Coimbra:
 
@@ -996,7 +1018,9 @@ Quadro de juízes: 1.
 
 Condeixa-a-Nova:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Penela.
 
 Coruche:
 
@@ -1008,7 +1032,9 @@ Quadro de juízes: 1.
 
 Cuba:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Portel.
 
 Elvas:
 
@@ -1056,11 +1082,15 @@ Quadro de juízes: 1.
 
 Ferreira do Zêzere:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Alvaiázere.
 
 Figueira de Castelo Rodrigo:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Almeida.
 
 Figueira da Foz:
 
@@ -1074,13 +1104,15 @@ Quadro de juízes: 1.
 
 Fornos de Algodres:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Celorico da Beira.
+(nota a) Magistrado comum a Celorico da Beira.
 
 Fronteira:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Avis.
 
 Funchal:
 
@@ -1104,7 +1136,7 @@ Grândola:
 
 Quadro de juízes: 1.
 
-Guarda.
+Guarda:
 
 Tribunal de competência genérica:
 
@@ -1116,7 +1148,7 @@ Quadro de juízes: 1.
 
 Guimarães:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
 Quadro de juízes: 1 por juízo.
 
@@ -1126,9 +1158,11 @@ Quadro de juízes: 1.
 
 Idanha-a-Nova:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
 
-Ilha das Flores:
+(nota a) Magistrado comum a Penamacor.
+
+Ilha das flores:
 
 Quadro de juízes: 1.
 
@@ -1172,15 +1206,15 @@ Quadro de juízes: 3 por juízo.
 
 Tribunal Criminal:
 
-Juízos criminais: composição: 4 juízos.
+Juízos criminais: Composição: 4 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Juízos correccionais: composição: 10 juízos.
+Juízos correccionais: Composição: 10 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Juízos de polícia: composição: 3 juízos.
+Juízos de polícia: Composição: 3 juízos.
 
 Quadro de juízes: 2 por juízo.
 
@@ -1200,7 +1234,9 @@ Tribunal do Trabalho:
 
 Composição: 15 juízos.
 
-Quadro de juízes: 1 por juízo.Loulé:
+Quadro de juízes: 1 por juízo.
+
+Loulé:
 
 Quadro de juízes: 1.
 
@@ -1228,7 +1264,9 @@ Quadro de juízes: 1.
 
 Lousã:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1(ver nota a).
+
+(nota a) Magistrado comum a Penacova.
 
 Lousada:
 
@@ -1254,7 +1292,7 @@ Macedo de Cavaleiros:
 
 Quadro de juízes: 1.
 
-Mafra.
+Mafra:
 
 Quadro de juízes: 1.
 
@@ -1278,7 +1316,9 @@ Quadro de juízes: 1 por juízo.
 
 Meda:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Vila Nova de Foz Côa.
 
 Melgaço:
 
@@ -1286,21 +1326,23 @@ Quadro de juízes: 1.
 
 Mértola:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Serpa.
+(nota a) Magistrado comum a Serpa.
 
 Mesão Frio:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Baião.
+(nota a) Magistrado comum a Baião.
 
 Miranda do Douro:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
 
-Mirandela:
+(nota a) Magistrado comum a Vimioso.
+
+Mirandela
 
 Quadro de juízes: 1.
 
@@ -1322,31 +1364,33 @@ Quadro de juízes: 1.
 
 Monchique:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Silves.
+(nota a) Magistrado comum a Silves.
 
 Moncorvo:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Alfândega da Fé.
 
 Mondim de Basto:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Celorico de Basto.
+(nota a) Magistrado comum a Celorico de Basto.
 
 Montalegre:
 
 Quadro de juízes: 1.
 
-Montemor-o-Novo.
+Montemor-o-Novo:
 
 Quadro de juízes: 1.
 
 Montemor-o-Velho:
 
-Quadro de juízes. 1.
+Quadro de juízes: 1.
 
 Montijo:
 
@@ -1358,21 +1402,21 @@ Quadro de juízes: 1.
 
 Murça:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Alijó.
+(nota a) Magistrado comum a Alijó.
 
 Nisa:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Castelo de Vide.
+(nota a) Magistrado comum a Castelo de Vide.
 
 Nordeste:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Povoação.
+(nota a) Magistrado comum a Povoação.
 
 Odemira:
 
@@ -1398,23 +1442,23 @@ Quadro de juízes: 1.
 
 Oleiros:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado à Sertã.
+(nota a) Magistrado comum a Sertã.
 
 Olhão:
 
 Quadro de juízes: 1.
 
-Oliveira de Azeméis:
+Oliveira de Azeméis.
 
 Quadro de juízes: 1.
 
 Oliveira de Frades:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Vouzela.
+(nota a) Magistrado comum a Vouzela.
 
 Oliveira do Hospital:
 
@@ -1422,7 +1466,9 @@ Quadro de juízes: 1.
 
 Ourique:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Almodôvar.
 
 Ovar:
 
@@ -1436,9 +1482,9 @@ Quadro de juízes: 1.
 
 Pampilhosa da Serra:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Arganil.
+(nota a) Magistrado comum a Arganil.
 
 Paredes:
 
@@ -1448,15 +1494,15 @@ Quadro de juízes: 1 por juízo.
 
 Paredes de Coura:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1(ver nota a).
 
-(nota a) Lugar anexado a Valença.
+(nota a) Magistrado comum a Valença.
 
 Penacova:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Lousã.
+(nota a) Magistrado comum a Lousã.
 
 Penafiel:
 
@@ -1464,15 +1510,15 @@ Quadro de juízes: 1.
 
 Penamacor:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Idanha-a-Nova.
+(nota a) Magistrado comum a Idanha-a-Nova.
 
 Penela:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Condeixa-a-Nova.
+(nota a) Magistrado comum a Condeixa-a-Nova
 
 Peniche:
 
@@ -1484,13 +1530,15 @@ Quadro de juízes: 1.
 
 Pinhel:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Trancoso.
 
 Pombal:
 
 Composição: 2 juízos.
 
-Quadro de juízes: 1 por juízo
+Quadro de juízes: 1 por juízo.
 
 Ponta Delgada:
 
@@ -1510,9 +1558,9 @@ Quadro de juízes: 1.
 
 Ponte da Barca:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Arcos de Valdevez.
+(nota a) Magistrado comum a Arcos de Valdevez.
 
 Ponte de Lima:
 
@@ -1528,9 +1576,9 @@ Quadro de juízes: 1.
 
 Portel:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Cuba.
+(nota a) Magistrado comum a Cuba.
 
 Portimão:
 
@@ -1546,19 +1594,19 @@ Quadro de juízes: 3 por juízo.
 
 Tribunal Criminal:
 
-Juízos criminais: composição: 2 juízos.
+Juízos criminais: Composição: 2 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Juízos correccionais: composição: 5 juízos.
+Juízos correccionais: Composição: 5 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Juízos de polícia: composição: 2 juízos.
+Juízos de polícia: Composição: 2 juízos.
 
 Quadro de juízes: 2 por juízo.
 
-Tribunal de Instrução Criminal:
+Tribunal de instrução Criminal:
 
 Composição: 3 juízos.
 
@@ -1576,17 +1624,21 @@ Quadro de juízes: 1.
 
 Porto Santo:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Santa Cruz.
+(nota a) Magistrado comum a Santa Cruz.
 
 Povoação:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Nordeste.
 
 Póvoa de Lanhoso:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Vieira do Minho.
 
 Póvoa de Varzim:
 
@@ -1594,19 +1646,21 @@ Quadro de juízes: 1.
 
 Redondo:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Reguengos de Monsaraz.
 
 Reguengos de Monsaraz:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Redondo.
+(nota a) Magistrado comum a Redondo.
 
 Resende:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Cinfães.
+(nota a) Magistrado comum a Cinfães.
 
 Ribeira Grande:
 
@@ -1618,9 +1672,9 @@ Quadro de juízes: 1.
 
 Sabrosa:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado ao 1.º Juízo de Vila Real.
+(nota a) Magistrado comum ao 1.º juízo de Vila Real.
 
 Sabugal:
 
@@ -1632,7 +1686,9 @@ Quadro de juízes: 1.
 
 Santa Cruz:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Porto Santo.
 
 Santarém:
 
@@ -1662,7 +1718,9 @@ Quadro de juízes: 1.
 
 S. João da Pesqueira:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Tabuaço.
 
 S. Pedro do Sul:
 
@@ -1674,9 +1732,9 @@ Quadro de juízes: 1.
 
 Sátão:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado ao 1.º Juízo de Viseu.
+(nota a) Magistrado comum ao 1.º juízo de Viseu.
 
 Seia:
 
@@ -1688,11 +1746,15 @@ Quadro de juízes: 1.
 
 Serpa:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Mértola.
 
 Sertã:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Oleiros.
 
 Sesimbra:
 
@@ -1712,7 +1774,9 @@ Quadro de juízes: 1.
 
 Silves:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Monchique.
 
 Sintra:
 
@@ -1730,9 +1794,9 @@ Quadro de juízes: 1.
 
 Tabuaço:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a S. João da Pesqueira.
+(nota a) Magistrado comum a S. João da Pesqueira.
 
 Tavira:
 
@@ -1766,9 +1830,9 @@ Quadro de juízes: 1.
 
 Trancoso:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Pinhel.
+(nota a) Magistrado comum a Pinhel.
 
 Vagos:
 
@@ -1780,9 +1844,11 @@ Quadro de juízes: 1.
 
 Valença:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
 
-Valpaços:
+(nota a) Magistrado comum a Paredes de Coura.
+
+Valpaços.
 
 Quadro de juízes: 1.
 
@@ -1794,9 +1860,9 @@ Quadro de juízes: 1 por juízo.
 
 Vieira do Minho:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Póvoa de Lanhoso.
+(nota a) Magistrado comum a Póvoa de Lanhoso.
 
 Vila do Conde:
 
@@ -1806,13 +1872,15 @@ Quadro de juízes: 1 por juízo.
 
 Vila da Feira:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
 Quadro de juízes: 1 por juízo.
 
 Vila Flor:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Carrazeda de Ansiães.
 
 Vila Franca do Campo:
 
@@ -1826,13 +1894,13 @@ Quadro de juízes: 1 por juízo.
 
 Vila Nova de Cerveira:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1(ver nota a).
 
-(nota a) Lugar anexado a Caminha.
+(nota a) Magistrado comum a Caminha.
 
 Vila Nova de Famalicão:
 
-Tribunal da competência genérica:
+Tribunal de competência genérica:
 
 Composição: 2 juízos.
 
@@ -1844,9 +1912,9 @@ Quadro de juízes: 1.
 
 Vila Nova de Foz Côa:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1(ver nota a).
 
-(nota a) Lugar anexado a Meda.
+(nota a) Magistrado comum a Meda.
 
 Vila Nova de Gaia:
 
@@ -1860,7 +1928,9 @@ Quadro de juízes: 1.
 
 Vila Pouca de Aguiar:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Boticas.
 
 Vila da Praia da Vitória:
 
@@ -1870,7 +1940,9 @@ Vila Real:
 
 Composição: 2 juízos.
 
-Quadro de juízes: 1 por juízo.
+Quadro de juízes: 1 por juízo (ver nota a).
+
+(nota a) Magistrado do 1.º juízo comum a Sabrosa.
 
 Vila Real de Santo António:
 
@@ -1886,9 +1958,9 @@ Quadro de juízes: 1.
 
 Vimioso:
 
-Quadro de juízes (ver nota a).
+Quadro de juízes: 1 (ver nota a).
 
-(nota a) Lugar anexado a Miranda do Douro.
+(nota a) Magistrado comum a Miranda do Douro.
 
 Vinhais:
 
@@ -1896,13 +1968,21 @@ Quadro de juízes: 1.
 
 Viseu:
 
-Composição: 3 juízos.
+Composição: 3 juízos:
 
-Quadro de juízes: 1 por juízo.
+Quadro de juízes: 1 por juízo (ver nota a).
+
+(nota a) Magistrado do 1.º juízo comum a Sátão.
 
 Vouzela:
 
-Quadro de juízes: 1.
+Quadro de juízes: 1 (ver nota a).
+
+(nota a) Magistrado comum a Oliveira de Frades.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 519-X/79 - Diário da República n.º 299/1979, 1º Suplemento, Série I de 1979-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-x-1979-157030), em vigor a partir de 1979-12-30
+
+> Alterado pelo/a Anexo do/a [Lei n.º 79/79 - Diário da República n.º 298/1979, 1º Suplemento, Série I de 1979-12-28](https://diariodarepublica.pt/dr/detalhe/lei/79-1979-509976), em vigor a partir de 1980-01-02
 
 > Retificado pelo/a [Declaração - Diário da República n.º 247/1978, Série I de 1978-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-327833), em vigor a partir de 1978-10-26
 
