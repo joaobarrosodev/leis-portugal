@@ -2,4 +2,6 @@
 
 1. A autorização para aquisição de embarcações de comércio caduca nos termos dos diplomas especiais que a regulam.
 
-2. A autorização para aquisição de embarcações mercantes que não sejam de comércio caduca nas condições fixadas por despacho ministerial.
+2. (Revogado.)
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 278/87 - Diário da República n.º 153/1987, Série I de 1987-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1987-420193), em vigor a partir de 1987-08-06

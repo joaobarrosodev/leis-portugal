@@ -13,3 +13,5 @@ b) Se verifique a necessidade de experimentar embarcações de tipos especiais o
 4. As embarcações afretadas por empresas de pesca nacionais ficam sujeitas às disposições legais aplicáveis às embarcações de pesca nacionais.
 
 5. Os produtos marinhos capturados pelas embarcações referidas nos números anteriores, bem como os resultantes produtos que sejam transformados a bordo dessas mesmas embarcações, são considerados inteiramente como de produção local.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 278/87 - Diário da República n.º 153/1987, Série I de 1987-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1987-420193), em vigor a partir de 1987-08-06

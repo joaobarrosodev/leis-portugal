@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-09-18 | Decreto Regulamentar n.º 72/84 |
 | 1985-01-21 | Decreto Regulamentar n.º 5/85 |
 | 1986-12-03 | Lei n.º 35/86 |
+| 1987-08-06 | Decreto-Lei n.º 278/87 |

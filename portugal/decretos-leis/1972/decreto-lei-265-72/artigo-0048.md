@@ -15,3 +15,5 @@ d) Períodos de defeso da pesca.
 a) As condições a que se refere o número anterior;
 
 b) Os requisitos especiais a que devem obedecer as artes e sistemas de captura de pescado e as embarcações cuja aquisição, modificação, construção ou equipamento seja apoiado pelo Fundo de Renovação e Apetrechamento da Indústria da Pesca ou beneficie de subsídios do Estado.
+
+> Revogado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 278/87 - Diário da República n.º 153/1987, Série I de 1987-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1987-420193), em vigor a partir de 1987-08-06
