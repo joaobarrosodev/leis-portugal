@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-12-28 | Portaria n.º 1110-L/89 |
+| 1989-12-30 | Declaração |
