@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-12-21 | Portaria n.º 767/77 |
+| 1978-01-31 | Portaria n.º 63-A/78 |

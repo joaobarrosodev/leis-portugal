@@ -6,7 +6,9 @@ Manda o Conselho da Revolução, pelo Chefe do Estado-Maior da Armada, ao abrigo
 
 1.º No mapa n.º 3 a que se refere o § único do artigo 146.º do Estatuto do Oficial da Armada é fixado em quatro anos o tempo de permanência no posto para a promoção ao posto de capitão-de-fragata de todas as classes do quadro dos oficiais do activo da Armada, com excepção das classes de oficiais técnicos e do serviço geral, esta em extinção.
 
-2.º No mapa anteriormente citado é eliminada a alínea b).
+2.º O estabelecido na alínea b) do mapa anteriormente citado não é aplicável aos oficiais abrangidos pelo disposto no n.º 1.º da presente portaria.
+
+> Alterado pelo/a [Portaria n.º 63-A/78](https://diariodarepublica.pt/dr/detalhe/portaria/63-a-1978-647324), publicado em 1978-01-31.
 
 3.º O disposto no n.º 1.º não é aplicável aos oficiais que, à data da publicação da presente portaria, completem, ou tenham completado, no posto de capitão-tenente o tempo de permanência até agora exigido.
 
