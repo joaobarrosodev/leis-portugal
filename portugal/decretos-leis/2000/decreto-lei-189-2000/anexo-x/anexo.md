@@ -2,10 +2,12 @@
 
 1 - A marcação «CE» de conformidade é constituída pelas iniciais «CE» com o seguinte grafismo:
 
-(ver grafismo no documento original)
+(ver modelo no documento original)
 
-2 - Em caso de redução ou ampliação da marcação, devem ser respeitadas as proporções resultantes do grafismo graduado reproduzido no n.º 1.
+2 - Em caso de redução ou ampliação da marcação, devem ser respeitadas as proporções respeitantes do grafismo graduado acima reproduzido.
 
 3 - Os diferentes elementos da marcação «CE» devem ter sensivelmente a mesma dimensão vertical, que não pode ser inferior a 5 mm.
 
 4 - Quando a marcação for aposta em dispositivos de dimensões reduzidas, pode ser dispensada a observância do limite previsto no número anterior.
+
+> Alterado pelo/a Anexo X do/a [Decreto-Lei n.º 311/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-2002-405479), em vigor a partir de 2002-12-25

@@ -6,6 +6,8 @@ a) Dados relativos ao registo dos fabricantes e dos dispositivos, de acordo com 
 
 b) Dados relativos aos certificados emitidos, modificados, completados, suspensos, retirados ou recusados, de acordo com os procedimentos previstos nos anexos III a VII;
 
-c) Dados obtidos de acordo com o processo de vigilância definido no artigo 18.º
+c) Dados obtidos de acordo com o processo de vigilância definido no artigo 17.º
 
 2 - Enquanto não estiver implementada a base de dados europeia, a notificação das informações previstas no número anterior é efectuada pelo fabricante ou pelo seu mandatário à autoridade competente, aquando da colocação dos produtos no mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 311/2002 - Diário da República n.º 294/2002, Série I-A de 2002-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-2002-405479), em vigor a partir de 2002-12-25

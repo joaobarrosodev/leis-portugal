@@ -72,6 +72,8 @@
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos essenciais](anexo-i/anexo.md)
 
 [Anexo II — Listas dos dispositivos referidos nas alíneas c) e d) do n.º 1 artigo 8.º](anexo-ii/anexo.md)
