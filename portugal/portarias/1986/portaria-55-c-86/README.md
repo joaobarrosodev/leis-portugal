@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-02-12 | Portaria n.º 55-C/86 |
+| 1993-10-12 | leis-portugal (ato por identificar) |
