@@ -22,6 +22,8 @@ Art. 115.º ...
 
 ...
 
-3.º Se os bens se transmitirem por arrematação e venda judicial ou administrativa, adjudicação, transacção e conciliação, assim como se houver de exigir-se o imposto pela diferença de taxas, nos termos do § 2.º do artigo 38.º e § único do artigo 39.º-A, a sisa deverá ser paga dentro de trinta dias, contados da assinatura do respectivo auto, da sentença que julgar a transacção ou da data em que a redução da taxa ficar sem efeito.
+3.º Se os bens se transmitirem por arrematação e venda judicial ou administrativa, adjudicação, transacção e conciliação, assim como se houver de exigir-se o imposto pela diferença de taxas, nos termos do § 2.º do artigo 38.º e § 1.º do artigo 39.º-A, a sisa deverá ser paga dentro de trinta dias, contados da assinatura do respectivo auto, da sentença que julgar a transacção ou da data em que a redução da taxa ficar sem efeito.
 
 E) Imposto do selo
+
+> Retificado pelo/a [Declaração - Diário do Governo n.º 22/1971, Série I de 1971-01-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1971-445920), em vigor a partir de 1971-01-27

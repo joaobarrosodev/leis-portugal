@@ -43,3 +43,9 @@
 [Artigo 20.º](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
+
+[Assinatura](assinatura.md)
+
+[LISTA C — Transacções sujeitas à taxa de 12 por cento](lista-c.md)
+
+[Assinatura](assinatura-2.md)
