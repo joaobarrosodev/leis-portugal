@@ -16,7 +16,15 @@
 
 33. Os lotes a aprovar no ensaio a que se refere o número anterior devem satisfazer as características seguintes:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1971/09/20700/12601262.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1983/02/02700/03270328.pdf)
+
+a) Por impurezas entende-se matéria inerte, grãos partidos ou descascados e sementes de outras espécies.
+
+b) As sementes de outras espécies não podem ultrapassar o limite máximo de 0,1%.
+
+c) Quando o cereal apresentar um teor de impurezas entre 6% e 15%, descontar-se-á, no peso, a percentagem que exceder os 6%.
+
+> Alterado pelo/a [Portaria n.º 122/83](https://diariodarepublica.pt/dr/detalhe/portaria/122-1983-308311), publicado em 1983-02-02.
 
 34. Sempre que se verifique reprovação ao ensaio preliminar, assiste ao produtor o direito de solicitar novo ensaio.
 
