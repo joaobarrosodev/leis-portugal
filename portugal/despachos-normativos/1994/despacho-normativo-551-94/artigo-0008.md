@@ -25,3 +25,17 @@ c) Ferramentas;
 d) Aquisição de serviços;
 
 e) Matérias-primas e componentes.
+
+4 - No que se refere à alínea h) do artigo 2.º:
+
+a) Taxas relativas à fase de pedido;
+
+b) Assistência técnica externa na organização dos dossiers, incluindo, nomeadamente:
+
+Honorários de consultadoria;
+
+Traduções;
+
+c) Análises laboratoriais e ensaios realizados no exterior da empresa, a efectuar por exigência das autoridades competentes em matéria de AIM.
+
+> Alterado pelo/a [Despacho Normativo n.º 26/97 - Diário da República n.º 126/1997, Série I-B de 1997-06-02](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/26-1997-351702), em vigor a partir de 1997-06-07

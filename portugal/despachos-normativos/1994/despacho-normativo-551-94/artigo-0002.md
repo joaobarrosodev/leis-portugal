@@ -15,3 +15,13 @@ e) A formulação de pedidos de registo de marcas quando destinadas a assinalar 
 f) A manutenção de patentes que tenham sido concedidas há menos de três anos relativamente à data da apresentação da candidatura;
 
 g) A concepção, estudo e execução de protótipos ou de instalações experimentais.
+
+h) No âmbito do apoio ao registo de medicamentos:
+
+Formulação de pedidos de AIM no estrangeiro junto das respectivas autoridades nacionais;
+
+Formulação de pedidos de AIM via procedimento comunitário centralizado;
+
+Formulação de pedidos de AIM via procedimento comunitário descentralizado.
+
+> Alterado pelo/a [Despacho Normativo n.º 26/97 - Diário da República n.º 126/1997, Série I-B de 1997-06-02](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/26-1997-351702), em vigor a partir de 1997-06-07

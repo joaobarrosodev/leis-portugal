@@ -22,11 +22,13 @@
 
 [Artigo 10.º — Apresentação das candidaturas](artigo-0010.md)
 
-[Artigo 11.º — Competência e prazo de apreciação](artigo-0011.md)
+[Artigo 11.º — Competência e prazos de apreciação](artigo-0011.md)
 
-[Artigo 12.º — Parecer do Instituto Nacional de Engenharia e Tecnologia Industrial](artigo-0012.md)
+[Artigo 12.º — Pareceres](artigo-0012.md)
 
 [Artigo 13.º — Condicionantes](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo A — Estrutura a que deverá presidir a elaboração do projecto, no caso de candidaturas no âmbito da alínea g) do artigo 2.º](anexo-a/anexo.md)
 
