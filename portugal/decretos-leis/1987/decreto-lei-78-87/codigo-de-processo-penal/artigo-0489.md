@@ -1,9 +1,9 @@
-###### Artigo 489.º — (Dias de trabalho em substituição de multa)
+###### Artigo 489.º — Prazo de pagamento
 
-1 - Se a multa dever ser substituída por dias de trabalho, o tribunal indaga:
+1 - A multa é paga após o trânsito em julgado da decisão que a impôs e pelo quantitativo nesta fixado, não podendo ser acrescida de quaisquer adicionais.
 
-a) Junto do condenado, das suas habilitações literárias e profissionais, da sua situação familiar e profissional e do tempo de que dispõe;
+2 - O prazo de pagamento é de 10 dias a contar da notificação para o efeito.
 
-b) Junto dos serviços de reinserção social, do possível local de trabalho e do salário respectivo.
+3 - O disposto no número anterior não se aplica no caso de o pagamento da multa ter sido diferido ou autorizado pelo sistema de prestações.
 
-2 - A decisão que substituir a multa por dias de trabalho indica o número de dias de trabalho correspondente aos dias de multa, calculado em função do vencimento base que corresponder à respectiva actividade.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

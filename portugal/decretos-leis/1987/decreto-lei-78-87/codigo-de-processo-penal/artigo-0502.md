@@ -1,7 +1,9 @@
-###### Artigo 502.º — (Processo no tribunal de execução de penas)
+###### Artigo 502.º — Comunicação da sentença a diversas entidades
 
-1 - No tribunal de execução de penas é organizado o processo de internamento para oportuna revisão da situação do internado, com base na cópia da sentença e demais elementos referidos no artigo 469.º, n.º 4.
+1 - O Ministério Público envia ao tribunal de execução das penas, aos serviços prisionais e de reinserção social e à instituição onde o internamento se efectuar, no prazo de cinco dias após o trânsito em julgado, cópia de sentença que aplicar medida de segurança privativa da liberdade.
 
-2 - Em despacho preliminar, o juiz conhece da utilidade e regularidade temporal do processo, com indicação das datas do início do internamento e da revisão obrigatória da situação do internado, remetendo cópia ao director do estabelecimento em que aquele se encontrar.
+2 - O Ministério Público indica expressamente a data calculada para o efeito previsto no artigo 93.º, n.os 2 e 3, do Código Penal e comunicará futuramente eventuais alterações que se verificarem na execução da medida de segurança.
 
-3 - No despacho referido no número anterior é nomeado defensor ao internado, se ele não tiver constituído; as notificações são feitas ao defensor.
+3 - Em caso de recurso da decisão que aplicar medida de segurança de internamento e de o arguido se encontrar privado da liberdade, o Ministério Público envia aos serviços prisionais cópia da decisão, com a indicação de que dela foi interposto recurso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

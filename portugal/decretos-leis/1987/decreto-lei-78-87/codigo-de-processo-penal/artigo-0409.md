@@ -6,4 +6,6 @@
 
 a) À agravação da pena de multa, se a situação económica e financeira do arguido tiver entre tanto melhorado de forma sensível;
 
-b) À aplicação de medida de segurança de internamento, se o tribunal superior a considerar aplicável nos termos dos artigos 91.º, 103.º ou 104.º do Código Penal.
+b) À aplicação de medida de segurança de internamento, se o tribunal superior a considerar aplicável nos termos do artigo 91.º do Código Penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

@@ -20,9 +20,11 @@ h) (Revogada).
 
 2 - Para efeitos do disposto no presente Código, apenas podem considerar-se como casos de terrorismo, criminalidade violenta ou altamente organizada as condutas que:
 
-a) Integrarem os crimes previstos nos artigos 287.º, 288.º ou 289.º do Código Penal; ou
+a) Integrarem os crimes previstos nos artigos 299.º, 300.º ou 301.º do Código Penal; ou
 
 b) Dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a cinco anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 212/89 - Diário da República n.º 148/1989, Série I de 1989-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-1989-620954), em vigor a partir de 1989-06-12
 

@@ -1,7 +1,7 @@
-###### Artigo 472.º — (Suspensão da execução)
+###### Artigo 472.º — Tramitação
 
-1 - Logo que for proferido despacho de pronúncia ou que designe o dia para o julgamento de magistrado, jurado, testemunha, perito ou funcionário de justiça por factos que possam ter determinado a condenação do arguido, o procurador-geral da República pode requerer ao Supremo Tribunal de Justiça que suspenda a execução da sentença até ser decidido o processo, juntando os documentos comprovativos.
+1 - Para o efeito do disposto no artigo 78.º, n.º 2, do Código Penal, o tribunal designa dia para a realização da audiência, ordenando, oficiosamente ou a requerimento, as diligências que se lhe afigurem necessárias para a decisão.
 
-2 - O Supremo Tribunal de Justiça decide, em plenário das secções criminais, se a execução da sentença deve ser suspensa e, em caso afirmativo, se deve ser aplicada medida de coacção ou de garantia patrimonial legalmente admissível no caso.
+2 - É obrigatória a presença do defensor e do Ministério Público, a quem são concedidos quinze minutos para alegações finais. O tribunal determina os casos em que o arguido deve estar presente.
 
-3 - É correspondentemente aplicável ao julgamento o disposto no artigo 455.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

@@ -1,9 +1,9 @@
-###### Artigo 498.º — (Tramitação)
+###### Artigo 498.º — Suspensão provisória, revogação, extinção e substituição
 
-1 - Se o arguido dever ser condenado à prestação de trabalho a favor da comunidade, o tribunal indaga das suas habilitações literárias e profissionais, bem como, junto dos serviços de reinserção social, da possibilidade de colocação daquele, do local de trabalho e do horário que lhe pode ser atribuído.
+1 - O tribunal pode solicitar parecer aos serviços de reinserção social para o efeito do disposto no artigo 59.º, n.º 1, do Código Penal.
 
-2 - Para efeito do disposto no número anterior, a sentença pode ser adiada pelo prazo máximo de um mês.
+2 - Finda a prestação de trabalho, ou sempre que no seu decurso se verificarem anomalias graves, os serviços de reinserção social enviam ao tribunal o relatório respectivo.
 
-3 - Transitada em julgado a condenação, os serviços de reinserção social procedem à colocação do condenado no posto de trabalho no prazo máximo de três meses.
+3 - São correspondentemente aplicáveis os n.os 2 e 3 do artigo 495.º
 
-4 - Finda a prestação do trabalho, ou sempre que durante ela se verificarem anomalias graves, os serviços de reinserção social enviam ao tribunal o relatório respectivo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

@@ -1,9 +1,11 @@
 ###### Artigo 14.º — (Competência do tribunal colectivo)
 
-1 - Compete ao tribunal colectivo, em matéria penal, julgar os processos que, não devendo ser julgados pelo tribunal do júri, respeitarem a crimes previstos no título II e no capítulo I do título V do livro II do Código Penal.
+1 - Compete ao tribunal colectivo, em matéria penal, julgar os processos que, não devendo ser julgados pelo tribunal do júri, respeitarem a crimes previstos no título III e no capítulo I do título V, do livro II do Código Penal.
 
-2 - Compete ainda ao tribunal colectivo julgar os processos que, não devendo ser julgados pelo tribunal singular, respeitarem a crimes:
+2 - Compete, ainda, ao tribunal colectivo julgar os processos que, não devendo ser julgados pelo tribunal singular, respeitarem a crimes:
 
 a) Dolosos ou agravados pelo resultado, quando for elemento do tipo a morte de uma pessoa; ou
 
-b) Cuja pena máxima, abstractamente aplicável, for superior a três anos de prisão.
+b) Cuja pena máxima, abstractamente aplicável, seja superior a cinco anos de prisão, mesmo quando, no caso de concurso de infracções, seja inferior o limite máximo correspondente a cada crime.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

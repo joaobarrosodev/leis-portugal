@@ -706,7 +706,7 @@
 
 [Artigo 279.º — (Reabertura do inquérito)](codigo-de-processo-penal/artigo-0279.md)
 
-[Artigo 280.º — (Arquivamento em caso de dispensa ou isenção da pena)](codigo-de-processo-penal/artigo-0280.md)
+[Artigo 280.º — Arquivamento em caso de dispensa da pena](codigo-de-processo-penal/artigo-0280.md)
 
 [Artigo 281.º — (Suspensão provisória do processo)](codigo-de-processo-penal/artigo-0281.md)
 
@@ -1138,111 +1138,131 @@
 
 [Artigo 468.º — (Decisões inexequíveis)](codigo-de-processo-penal/artigo-0468.md)
 
-[Artigo 469.º — (Competência para a promoção da execução)](codigo-de-processo-penal/artigo-0469.md)
+[Artigo 469.º — Promoção da execução](codigo-de-processo-penal/artigo-0469.md)
 
-[Artigo 470.º — (Onde corre a execução)](codigo-de-processo-penal/artigo-0470.md)
+[Artigo 470.º — Tribunal competente para a execução](codigo-de-processo-penal/artigo-0470.md)
 
-[Artigo 471.º — (Competência para questões incidentais)](codigo-de-processo-penal/artigo-0471.md)
+[Artigo 471.º — Conhecimento superveniente do concurso](codigo-de-processo-penal/artigo-0471.md)
 
-[Artigo 472.º — (Suspensão da execução)](codigo-de-processo-penal/artigo-0472.md)
+[Artigo 472.º — Tramitação](codigo-de-processo-penal/artigo-0472.md)
 
-[Artigo 473.º — (Contumácia)](codigo-de-processo-penal/artigo-0473.md)
+[Artigo 473.º — Suspensão da execução](codigo-de-processo-penal/artigo-0473.md)
+
+[Artigo 474.º — Competência para questões incidentais](codigo-de-processo-penal/artigo-0474.md)
+
+[Artigo 475.º — Extinção da execução](codigo-de-processo-penal/artigo-0475.md)
+
+[Artigo 476.º — Contumácia](codigo-de-processo-penal/artigo-0476.md)
 
 ## Título II — Da execução da pena de prisão
 
 ### Capítulo I — Da prisão
 
-[Artigo 474.º — (Entrada no estabelecimento prisional)](codigo-de-processo-penal/artigo-0474.md)
+[Artigo 477.º — Comunicação da sentença a diversas entidades](codigo-de-processo-penal/artigo-0477.md)
 
-[Artigo 475.º — (Contagem do tempo de prisão)](codigo-de-processo-penal/artigo-0475.md)
+[Artigo 478.º — Entrada no estabelecimento prisional](codigo-de-processo-penal/artigo-0478.md)
 
-[Artigo 476.º — (Momento de libertação)](codigo-de-processo-penal/artigo-0476.md)
+[Artigo 479.º — Contagem do tempo de prisão](codigo-de-processo-penal/artigo-0479.md)
 
-[Artigo 477.º — (Mandado de libertação)](codigo-de-processo-penal/artigo-0477.md)
+[Artigo 480.º — Mandado de libertação](codigo-de-processo-penal/artigo-0480.md)
 
-[Artigo 478.º — (Comunicações dos directores de estabelecimentos prisionais)](codigo-de-processo-penal/artigo-0478.md)
+[Artigo 481.º — Momento da libertação](codigo-de-processo-penal/artigo-0481.md)
+
+[Artigo 482.º — Comunicações dos directores de estabelecimentos prisionais](codigo-de-processo-penal/artigo-0482.md)
+
+[Artigo 483.º — Anomalia psíquica posterior](codigo-de-processo-penal/artigo-0483.md)
 
 ### Capítulo II — Da liberdade condicional
 
-[Artigo 479.º — (Início do processo de liberdade condicional)](codigo-de-processo-penal/artigo-0479.md)
+[Artigo 484.º — Início do processo da liberdade condicional](codigo-de-processo-penal/artigo-0484.md)
 
-[Artigo 480.º — (Elaboração e modificação do plano individual de readaptação)](codigo-de-processo-penal/artigo-0480.md)
+[Artigo 485.º — Decisão](codigo-de-processo-penal/artigo-0485.md)
 
-[Artigo 481.º — (Relatórios)](codigo-de-processo-penal/artigo-0481.md)
-
-[Artigo 482.º — (Sentença)](codigo-de-processo-penal/artigo-0482.md)
-
-[Artigo 483.º — (Renovação da instância)](codigo-de-processo-penal/artigo-0483.md)
-
-[Artigo 484.º — (Legislação subsidiária)](codigo-de-processo-penal/artigo-0484.md)
+[Artigo 486.º — Renovação da instância](codigo-de-processo-penal/artigo-0486.md)
 
 ### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
 
-[Artigo 485.º — (Conteúdo da decisão e início do cumprimento)](codigo-de-processo-penal/artigo-0485.md)
+[Artigo 487.º — Conteúdo da decisão e início do cumprimento](codigo-de-processo-penal/artigo-0487.md)
 
-[Artigo 486.º — (Execução, faltas e termo do cumprimento)](codigo-de-processo-penal/artigo-0486.md)
+[Artigo 488.º — Execução, faltas e termo do cumprimento](codigo-de-processo-penal/artigo-0488.md)
 
 ## Título III — Da execução das penas não privativas de liberdade
 
 ### Capítulo I — Da execução da pena de multa
 
-[Artigo 487.º — (Prazo de pagamento)](codigo-de-processo-penal/artigo-0487.md)
+[Artigo 489.º — Prazo de pagamento](codigo-de-processo-penal/artigo-0489.md)
 
-[Artigo 488.º — (Execução patrimonial)](codigo-de-processo-penal/artigo-0488.md)
+[Artigo 490.º — Substituição da multa por dias de trabalho](codigo-de-processo-penal/artigo-0490.md)
 
-[Artigo 489.º — (Dias de trabalho em substituição de multa)](codigo-de-processo-penal/artigo-0489.md)
+[Artigo 491.º — Não pagamento da multa](codigo-de-processo-penal/artigo-0491.md)
 
 ### Capítulo II — Da execução da pena suspensa
 
-[Artigo 490.º — (Modificação dos deveres impostos)](codigo-de-processo-penal/artigo-0490.md)
+[Artigo 492.º — Modificação dos deveres, regras de conduta e outras obrigações impostos](codigo-de-processo-penal/artigo-0492.md)
 
-[Artigo 491.º — (Revogação da suspensão e extinção da pena)](codigo-de-processo-penal/artigo-0491.md)
+[Artigo 493.º — Apresentação periódica e sujeição a tratamento médico ou a cura](codigo-de-processo-penal/artigo-0493.md)
 
-### Capítulo III — Da execução do regime de prova
+[Artigo 494.º — Plano individual de readaptação social](codigo-de-processo-penal/artigo-0494.md)
 
-[Artigo 492.º — (Decisão e plano individual de readaptação)](codigo-de-processo-penal/artigo-0492.md)
+[Artigo 495.º — Revogação da suspensão da pena](codigo-de-processo-penal/artigo-0495.md)
 
-[Artigo 493.º — (Internamento, caução de boa conduta e apresentação periódica)](codigo-de-processo-penal/artigo-0493.md)
+### Capítulo III — Da execução da prestação de trabalho a favor da comunidade e da admoestação
 
-[Artigo 494.º — (Relatório)](codigo-de-processo-penal/artigo-0494.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
-[Artigo 495.º — (Advertência e prorrogação do regime de prova)](codigo-de-processo-penal/artigo-0495.md)
+[Artigo 496.º — Prestação de trabalho a favor da comunidade](codigo-de-processo-penal/artigo-0496.md)
 
-[Artigo 496.º — (Revogação do regime de prova)](codigo-de-processo-penal/artigo-0496.md)
+[Artigo 497.º — Admoestação](codigo-de-processo-penal/artigo-0497.md)
 
-[Artigo 497.º — (Extinção do regime de prova)](codigo-de-processo-penal/artigo-0497.md)
+[Artigo 498.º — Suspensão provisória, revogação, extinção e substituição](codigo-de-processo-penal/artigo-0498.md)
 
-### Capítulo IV — Da execução da prestação de trabalho a favor da comunidade
+### Capítulo IV — Da execução das penas acessórias
 
-[Artigo 498.º — (Tramitação)](codigo-de-processo-penal/artigo-0498.md)
-
-### Capítulo V — Da execução das penas acessórias
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
 [Artigo 499.º — (Decisão e trâmites)](codigo-de-processo-penal/artigo-0499.md)
 
+[Artigo 500.º — Proibição de condução](codigo-de-processo-penal/artigo-0500.md)
+
 ## Título IV — Da execução das medidas de segurança
 
-[Artigo 500.º — (Decisões sobre o internamento)](codigo-de-processo-penal/artigo-0500.md)
+### Capítulo I — Da execução das medidas de segurança privativas da liberdade
 
-[Artigo 501.º — (Processo individual)](codigo-de-processo-penal/artigo-0501.md)
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
-[Artigo 502.º — (Processo no tribunal de execução de penas)](codigo-de-processo-penal/artigo-0502.md)
+[Artigo 501.º — Decisões sobre o internamento](codigo-de-processo-penal/artigo-0501.md)
 
-[Artigo 503.º — (Revisão obrigatória)](codigo-de-processo-penal/artigo-0503.md)
+[Artigo 502.º — Comunicação da sentença a diversas entidades](codigo-de-processo-penal/artigo-0502.md)
 
-[Artigo 504.º — (Libertação a título de ensaio ou de experiência)](codigo-de-processo-penal/artigo-0504.md)
+[Artigo 503.º — Processo individual](codigo-de-processo-penal/artigo-0503.md)
 
-[Artigo 505.º — (Assistência e vigilância)](codigo-de-processo-penal/artigo-0505.md)
+[Artigo 504.º — Revisão, prorrogação e reexame do internamento](codigo-de-processo-penal/artigo-0504.md)
+
+[Artigo 505.º — Revogação da liberdade para prova](codigo-de-processo-penal/artigo-0505.md)
 
 [Artigo 506.º — (Disposições aplicáveis)](codigo-de-processo-penal/artigo-0506.md)
 
-[Artigo 507.º — (Interdição de actividade profissional)](codigo-de-processo-penal/artigo-0507.md)
+### Capítulo II — Da execução de pena e da medida de segurança privativa de liberdade
 
-[Artigo 508.º — (Outras medidas de segurança)](codigo-de-processo-penal/artigo-0508.md)
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
+
+[Artigo 507.º — Execução da pena e da medida de segurança privativas da liberdade](codigo-de-processo-penal/artigo-0507.md)
+
+### Capítulo III — Da execução das medidas de segurança não privativas de liberdade
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
+
+[Artigo 508.º — Medidas de segurança não privativas da liberdade](codigo-de-processo-penal/artigo-0508.md)
 
 [Artigo 509.º — (Suspensão, revogação da suspensão e reexame de medidas de segurança)](codigo-de-processo-penal/artigo-0509.md)
 
-## Título V — Da execução de bens e destino das multas
+## Título V — Da execução da pena relativamente indeterminada
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
+
+[Artigo 509.º — Execução da pena relativamente indeterminada](codigo-de-processo-penal/artigo-0509-2.md)
+
+## Título VI — Da execução de bens e destino das multas
 
 [Artigo 510.º — (Lei aplicável)](codigo-de-processo-penal/artigo-0510.md)
 
@@ -1268,7 +1288,7 @@
 
 [Artigo 520.º — (Responsabilidade de outras pessoas)](codigo-de-processo-penal/artigo-0520.md)
 
-[Artigo 521.º — (Isenção da pena)](codigo-de-processo-penal/artigo-0521.md)
+[Artigo 521.º — Dispensa da pena](codigo-de-processo-penal/artigo-0521.md)
 
 [Artigo 522.º — (Revogação do regime de prova)](codigo-de-processo-penal/artigo-0522.md)
 

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-08-18 | Lei n.º 57/91 |
 | 1993-02-27 | Decreto-Lei n.º 423/91 |
 | 1993-10-31 | Decreto-Lei n.º 343/93 |
+| 1995-12-03 | Decreto-Lei n.º 317/95 |

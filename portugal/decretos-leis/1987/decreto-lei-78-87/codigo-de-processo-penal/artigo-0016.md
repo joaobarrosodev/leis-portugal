@@ -8,10 +8,12 @@ a) Previstos no capítulo II do título V do livro II do Código Penal;
 
 b) De emissão de cheque sem provisão; ou
 
-c) Cuja pena máxima, abstractamente aplicável, for igual ou inferior a três anos de prisão.
+c) Cuja pena máxima, abstractamente aplicável, seja igual ou inferior a cinco anos de prisão.
 
-3 - Compete ainda ao tribunal singular julgar os processos por crimes previstos no artigo 14.º, n.º 2, mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, ou em requerimento, quando for superveniente o conhecimento do concurso, entender que não deve ser aplicada, em concreto, pena de prisão superior a três anos ou medida de segurança de internamento por mais do que esse tempo.
+3 - Compete ainda ao tribunal singular julgar os processos por crimes previstos no artigo 14.º, n.º 2, mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, ou em requerimento, quando seja superveniente o conhecimento do concurso, entender que não deve ser aplicada, em concreto, pena de prisão superior a cinco anos.
 
-4 - No caso previsto no número anterior, o tribunal não pode aplicar pena de prisão ou medida de segurança de internamento superior a três anos.
+4 - No caso previsto no número anterior, o tribunal não pode aplicar pena de prisão superior a cinco anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 387-E/87 - Diário da República n.º 298/1987, 2º Suplemento, Série I de 1987-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-e-1987-670286), em vigor a partir de 1988-01-01

@@ -7,3 +7,7 @@
 3 - O requerimento referido no número anterior é apresentado no prazo de três dias, contado do termo do prazo legalmente fixado ou da cessação do impedimento.
 
 4 - A autoridade que defira a prática de acto fora do prazo procede, na medida do possível, à renovação dos actos aos quais o interessado teria o direito de assistir.
+
+5 - Independentemente do justo impedimento, pode o acto ser praticado, no prazo, nos termos e com as mesmas consequências que em processo civil, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

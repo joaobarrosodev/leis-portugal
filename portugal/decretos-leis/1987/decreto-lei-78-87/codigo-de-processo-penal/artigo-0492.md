@@ -1,7 +1,7 @@
-###### Artigo 492.º — (Decisão e plano individual de readaptação)
+###### Artigo 492.º — Modificação dos deveres, regras de conduta e outras obrigações impostos
 
-1 - A decisão que submeter o arguido a regime de prova contém o plano individual de readaptação sempre que o tribunal se encontrar habilitado, nesse momento, a organizá-lo.
+1 - A modificação dos deveres, regras de conduta e outras obrigações impostos ao condenado na sentença que tiver decretado a suspensão da execução da prisão é decidida por despacho, depois de recolhida prova das circunstâncias relevantes supervenientes ou de que o tribunal só posteriormente tiver tido conhecimento.
 
-2 - A decisão, uma vez transitada em julgado, é comunicada aos serviços de reinserção social.
+2 - O despacho é precedido de parecer do Ministério Público e de audição do condenado, e ainda dos serviços de reinserção social no caso de a suspensão ter sido acompanhada de regime de prova.
 
-3 - Quando a decisão não contiver o plano individual de readaptação, o técnico social designado pelos serviços de reinserção social contacta o condenado e organiza o plano no prazo de quinze dias, se no processo já existir relatório social, ou no prazo de 30 dias, se aquele ainda não existir, submetendo-o depois à homologação do tribunal.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
