@@ -27,3 +27,5 @@
 [Artigo 9.º — Sanções](artigo-0009.md)
 
 [Artigo 10.º — Associações zoófilas](artigo-0010.md)
+
+[Assinatura](assinatura.md)
