@@ -23,3 +23,7 @@
 [Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA ANEXO — Quadro de pessoal a que se refere o artigo 3.º](mapa-anexo/anexo.md)
