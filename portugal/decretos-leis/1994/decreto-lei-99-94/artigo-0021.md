@@ -1,5 +1,9 @@
-###### Artigo 21.º — Participação do Conselho Económico e Social
+###### Artigo 21.º — Natureza e modo de designação do supervisor
 
-1 - A participação social no processo da execução global do QCA é assegurada pelo Conselho Económico e Social, que, para além das atribuições e competências que lhe são cometidas em termos de apreciação do Plano de Desenvolvimento Regional e do QCA, apreciará os relatórios anuais e final de execução global do QCA previstos nas alíneas b) e c) do n.º 1 do artigo 9.º
+1 - O supervisor do QCA é um órgão de avaliação permanente da execução global do QCA.
 
-2 - O Conselho poderá ainda pronunciar-se sobre os relatórios anuais e final de execução de cada uma das grandes áreas de intervenção correspondentes às decisões comunitárias.
+2 - O supervisor do QCA é nomeado pelo Conselho de Ministros, mediante proposta conjunta dos Ministros das Finanças, do Equipamento, do Planeamento e da Administração do Território, da Agricultura, do Desenvolvimento Rural e das Pescas e do Trabalho e da Solidariedade.
+
+3 - O supervisor do QCA funciona junto do Ministro do Equipamento, do Planeamento e da Administração do Território, com estatuto de encarregado de missão, nos termos do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro.
+
+> Alterado pelo/a [Decreto-Lei n.º 208/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-1998-423674), publicado em 1998-07-14.

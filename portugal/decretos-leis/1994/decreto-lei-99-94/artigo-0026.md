@@ -1,21 +1,19 @@
-###### Artigo 26.º — Competência do gestor
+###### Artigo 26.º — Definição e classificação das intervenções operacionais
 
-1 - Aos gestores compete:
+1 - Qualificam-se como intervenções operacionais todos os conjuntos coerentes de acções plurianuais incluídos no QCA a desenvolver em território nacional.
 
-a) Propor a regulamentação e assegurar a organização dos processos de candidaturas de projectos ao financiamento pela intervenção operacional respectiva;
+2 - As intervenções operacionais podem ser:
 
-b) Assegurar o cumprimento por cada projecto ou acção das normas nacionais e comunitárias aplicáveis;
+a) De iniciativa comunitária;
 
-c) Assegurar que são cumpridas as condições necessárias de cobertura orçamental dos projectos;
+b) De âmbito nacional; e
 
-d) Nos termos que lhe forem delegados pelo membro do Governo referido no n.º 2 do artigo anterior, aprovar ou propor ao Governo a aprovação das candidaturas de projectos ao financiamento pela intervenção operacional respectiva, uma vez obtido o parecer da unidade de gestão correspondente;
+c) De âmbito regional.
 
-e) Apreciar da conformidade dos pedidos de pagamentos que sejam apresentados pelos executores dos projectos e efectuar, ou assegurar que sejam efectuados, os pagamentos aos beneficiários finais;
+3 - Consideram-se intervenções operacionais de iniciativa comunitária as que resultem de propostas da comissão europeia relativas a acções que se revistam de particular interesse para a Comunidade e que sejam financiadas por algum dos fundos comunitários.
 
-f) Assegurar que seja instituído um sistema de controlo adequado a uma verificação dos processos de candidaturas e de pagamentos conforme aos normativos aplicáveis;
+4 - Consideram-se intervenções operacionais de âmbito nacional as que sejam de iniciativa da administração central ou de empresas do sector público estadual.
 
-g) Elaborar o relatório de execução da intervenção operacional;
+5 - Consideram-se intervenções operacionais de âmbito regional as que incidam exclusivamente nas Regiões Autónomas dos Açores e da Madeira ou as que abranjam apenas parte do território do continente e maioritariamente acções de investimento de iniciativa municipal.
 
-h) Praticar ou propor ao Governo os demais actos necessários à regular e plena execução da intervenção operacional.
-
-2 - As competências dos gestores são exercidas sem prejuízo das competências que cabem aos diferentes serviços e organismos de cada ministério e em estreita colaboração com estes.
+> Alterado pelo/a [Decreto-Lei n.º 208/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-1998-423674), publicado em 1998-07-14.

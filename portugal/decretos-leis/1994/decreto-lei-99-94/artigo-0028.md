@@ -1,9 +1,7 @@
-###### Artigo 28.º — Competências das unidades de gestão
+###### Artigo 28.º — Intervenções operacionais de iniciativa comunitária
 
-Sem prejuízo dos poderes que lhe sejam conferidos no despacho da sua constituição, compete às unidades de gestão:
+1 - As intervenções operacionais de iniciativa comunitária são geridas sob a responsabilidade do membro do Governo responsável pela gestão nacional do fundo comunitário que contribuir mais significativamente para o seu financiamento.
 
-a) Popor aos membros do Governo com responsabilidades nos fundos comunitários envolvidos e responsáveis pelos respectivos sectores a aprovação do seu regulamento interno;
+2 - A gestão de componentes das intervenções operacionais referidas no número anterior poderá ser objecto de contratualização com ministérios que tutelem áreas ou sectores abrangidos.
 
-b) Dar parecer sobre os projectos de decisão dos gestores relativos a candidaturas de projectos ao financiamento pela intervenção operacional respectiva;
-
-c) Dar parecer sobre os projectos de relatório de execução das intervenções operacionais elaborados pelos gestores.
+> Alterado pelo/a [Decreto-Lei n.º 208/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-1998-423674), publicado em 1998-07-14.

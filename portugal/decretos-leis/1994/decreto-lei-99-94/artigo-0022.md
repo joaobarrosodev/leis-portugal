@@ -1,17 +1,19 @@
-###### Artigo 22.º — Definição e classificação das intervenções operacionais
+###### Artigo 22.º — Competências do supervisor do QCA
 
-1 - Qualificam-se como intervenções operacionais todos os conjuntos coerentes de acções plurianuais incluídos no QCA a desenvolver em território nacional.
+1 - Ao supervisor do QCA compete:
 
-2 - As intervenções operacionais podem ser:
+a) Coordenar o Observatório do QCA;
 
-a) De iniciativa comunitária;
+b) Coordenar a recolha e sistematização de informação sobre a execução do QCA e propor à comissão governamental de coordenação do QCA as medidas necessárias para uma execução mais eficiente do QCA;
 
-b) De âmbito nacional; e
+c) Coordenar a elaboração de relatórios e pareceres sobre a execução do QCA;
 
-c) De âmbito regional.
+d) Propor a realização de auditorias à gestão das intervenções operacionais incluídas no QCA e iniciativas comunitárias;
 
-3 - Consideram-se intervenções operacionais de iniciativa comunitária as que resultem de propostas da comissão europeia relativas a acções que se revistam de particular interesse para a Comunidade e que sejam financiadas por algum dos fundos comunitários.
+e) Solicitar a intervenção dos organismos de controlo do Sistema Nacional de Controlo do QCA.
 
-4 - Consideram-se intervenções operacionais de âmbito nacional as que sejam de iniciativa da administração central ou de empresas do sector público estadual.
+2 - O supervisor do QCA exerce as competências que lhe são atribuídas nas alíneas d) e e), sem prejuízo das competências dos órgãos de controlo previstos no artigo 41.º do presente diploma, no quadro do sistema nacional de controlo do QCA.
 
-5 - Consideram-se intervenções operacionais de âmbito regional as que incidam exclusivamente nas Regiões Autónomas dos Açores e da Madeira ou as que abranjam apenas parte do território do continente e maioritariamente acções de investimento de iniciativa municipal.
+3 - As competências atribuídas ao supervisor do QCA pelas alíneas b) e c) do n.º 1 deverão ser exercidas em articulação com a comissão de gestão dos fundos comunitários e com a comissão de acompanhamento do QCA.
+
+> Alterado pelo/a [Decreto-Lei n.º 208/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-1998-423674), publicado em 1998-07-14.

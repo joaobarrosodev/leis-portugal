@@ -1,15 +1,11 @@
-###### Artigo 43.º — Publicidade
+###### Artigo 43.º — Modalidades de articulação
 
-As acções que beneficiem da contribuição financeira das Comunidades Europeias serão objecto de medidas de informação e publicidade, cuja concretização é determinada por despacho dos membros do Governo responsáveis pelos fundos comunitários envolvidos.
+1 - As entidades responsáveis pela gestão, acompanhamento e avaliação globais do QCA, os interlocutores financeiros da Comissão Europeia e as entidades responsáveis pelo controlo de segundo nível e de primeiro nível devem remeter à IGF a informação relevante para o exercício do controlo financeiro de alto nível, nas condições a definir por portaria conjunta dos Ministros das Finanças, do Equipamento, do Planeamento e da Administração do Território, da Agricultura, do Desenvolvimento Rural e Pescas e do Trabalho e da Solidariedade.
 
-Visto e aprovado em Conselho de Ministros de 3 de Março de 1994. - Aníbal António Cavaco Silva - Mário Fernando de Campos Pinto - Artur Aurélio Teixeira Rodrigues Consolado - Eduardo de Almeida Catroga - Luís Francisco Valente de Oliveira - José Manuel Durão Barroso - Arlindo Marques da Cunha - Luís Fernando Mira Amaral - Maria Manuela Dias Ferreira Leite - Joaquim Martins Ferreira do Amaral - Adalberto Paulo da Fonseca Mendo - José Bernardo Veloso Falcão e Cunha - Fernando Manuel Barbosa Faria de Oliveira - Maria Teresa Pinto Basto Gouveia - Eduardo Eugénio Castro de Azevedo Soares.
+2 - Para os efeitos previstos no número anterior, a IGF pode aceder aos elementos de informação armazenados em suporte informático das entidades acima referidas.
 
-Promulgado em 31 de Março de 1994.
+3 - A IGF deve remeter às entidades responsáveis pelo controlo de segundo nível a informação recolhida nas reuniões da comissão de acompanhamento e da unidade de acompanhamento que seja relevante para o exercício daquele tipo de controlo.
 
-Publique-se.
+4 - No âmbito e para os fins visados no presente diploma, as entidades que, directa ou indirectamente, intervêm no processo de gestão e controlo das despesas financiadas pelos fundos comunitários têm o dever de colaborar com a IGF e com os organismos de controlo de segundo nível.
 
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 6 de Abril de 1994.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
+> Alterado pelo/a [Decreto-Lei n.º 208/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-1998-423674), publicado em 1998-07-14.
