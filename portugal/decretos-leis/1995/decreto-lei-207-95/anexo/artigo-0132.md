@@ -16,7 +16,7 @@ e) À identificação e regime matrimonial de bens dos intervenientes nos actos,
 
 f) Aos simples erros de cálculo ou de escrita revelados pelo contexto do acto.
 
-3 - Os interessados devem comprovar que foi paga a diferença de sisa, se esta for devida e, tratando-se de rectificação que envolva aumento de valor do acto, é feita nova conta, para pagamento dos emolumentos e do selo correspondentes ao acréscimo verificado.
+3 - Os interessados devem comprovar que foi paga a diferença do imposto municipal de sisa, se este for devido e, tratando-se de rectificaçãoque envolva aumento de valor do acto, é feita nova conta, para pagamento dos emolumentos e do selo correspondentes ao acréscimo verificado.
 
 4 - Os averbamentos a que se refere o n.º 2, tratando-se de actos exarados em livros transferidos para o Arquivo Nacional e para as bibliotecas do Estado e arquivos distritais, podem ser exarados em certidão de teor da escritura arquivada, a pedido dos interessados.
 
@@ -27,3 +27,5 @@ f) Aos simples erros de cálculo ou de escrita revelados pelo contexto do acto.
 7 - A omissão do dia, mês e ano ou do lugar em que o acto foi lavrado ou a inexactidão da sua data podem ser oficiosamente supridas ou rectificadas por averbamento se, pelo texto do instrumento ou pelos elementos existentes no cartório, for possível determinar a data ou o lugar da sua celebração.
 
 8 - Os averbamentos previstos neste artigo devem ser rubricados pelo próprio notário.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 130/95 - Diário da República n.º 252/1995, Suplemento n.º 2, Série I-A de 1995-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/130-1995-515871), em vigor a partir de 1995-10-31

@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DO NOTARIADO
 
 ## Título I — Da organização dos serviços notariais
@@ -135,6 +137,8 @@
 [Artigo 45.º — Utilização de documentos arquivados](anexo/artigo-0045.md)
 
 #### Secção II — Requisitos dos instrumentos notariais
+
+[Artigo 46.º — Formalidades comuns](anexo/artigo-0046.md)
 
 ##### Subsecção I
 

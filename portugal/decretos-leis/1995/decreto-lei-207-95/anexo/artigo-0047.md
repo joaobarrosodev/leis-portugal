@@ -4,7 +4,7 @@
 
 a) A menção do nome completo do cônjuge e do respectivo regime matrimonial de bens, se a pessoa a quem o acto respeitar for casada;
 
-b) A advertência de que o registo deve ser requerido no prazo de três meses, se respeitar a actos sujeitos a registo comercial obrigatório que não tenha sido promovido e dinamizado pelo notário no uso de competência atribuída por lei;
+b) A advertência de que o registo deve ser requerido no prazo de três meses, se respeitar a actos sujeitos a registo comercial obrigatório que não tenham sido promovidos e dinamizados pelo notário no uso de competência atribuída por lei;
 
 c) A advertência ao representante legal que intervém no acto, se algum dos beneficiários for incapaz ou equiparado, de que deve requerer o respectivo registo no prazo de três meses;
 
@@ -15,3 +15,5 @@ d) A advertência ao doador da obrigatoriedade de requerer o registo a favor do 
 3 - Nos instrumentos de constituição de estabelecimento individual de responsabilidade limitada ou de constituição de pessoa colectiva, de alteração dos respectivos estatutos que determine a modificação da firma, denominação ou objecto social deve ser mencionada a exibição de certificado comprovativo de admissibilidade da firma ou denominação ou da sua manutenção em relação ao novo objecto, com indicação da sua data.
 
 4 - O testamento público, a escritura de revogação de testamento e o instrumento de aprovação de testamento cerrado devem conter, como menção especial, a data de nascimento do testador e os nomes completos dos pais.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 130/95 - Diário da República n.º 252/1995, Suplemento n.º 2, Série I-A de 1995-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/130-1995-515871), em vigor a partir de 1995-10-31

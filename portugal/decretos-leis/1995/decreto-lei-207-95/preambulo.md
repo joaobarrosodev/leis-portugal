@@ -95,3 +95,5 @@ Por fim, eliminam-se do Código todas as referências às secretarias notariais,
 Assim:
 
 Ao abrigo da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 130/95 - Diário da República n.º 252/1995, Suplemento n.º 2, Série I-A de 1995-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/130-1995-515871), em vigor a partir de 1995-10-31
