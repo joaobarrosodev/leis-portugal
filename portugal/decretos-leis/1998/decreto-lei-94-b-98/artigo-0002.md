@@ -1,0 +1,65 @@
+###### Artigo 2.º — Definições
+
+1 - Para efeitos do presente diploma, considera-se:
+
+a) Estado membro, qualquer Estado que seja membro da Comunidade Europeia, bem como os Estados que são partes contratantes em acordos de associação com a Comunidade Europeia, regularmente ratificados ou aprovados pelo Estado Português, nos precisos termos desses acordos;
+
+b) Empresa de seguros, adiante também designada por seguradora ou resseguradora, qualquer empresa que tenha recebido uma autorização administrativa para o exercício da actividade seguradora e ou resseguradora;
+
+c) Sucursal, qualquer agência, sucursal, delegação ou outra forma local de representação de uma empresa de seguros, sendo como tal considerada qualquer presença permanente de uma empresa em território da Comunidade Europeia, mesmo que essa presença, não tendo assumido a forma de uma sucursal ou agência, se exerça através de um simples escritório gerido por pessoal da própria empresa, ou de uma pessoa independente mas mandatada para agir permanentemente em nome da empresa como o faria uma agência;
+
+d) Compromisso, qualquer compromisso que se concretize em alguma das formas de seguros ou de operações previstas no artigo 124.º;
+
+e) Estado membro de origem, o Estado membro onde se situa a sede social da empresa de seguros que cobre o risco ou que assume o compromisso;
+
+f) Estado membro da sucursal, o Estado membro onde se situa a sucursal que cobre o risco ou que assume o compromisso;
+
+g) Estado membro da prestação de serviços, o Estado membro em que se situa o risco ou o Estado membro do compromisso, sempre que o risco seja coberto ou o compromisso assumido por uma empresa de seguros ou uma sucursal situadas noutro Estado membro;
+
+h) Estado membro onde o risco se situa:
+
+i) O Estado membro onde se encontrem os bens, sempre que o seguro respeite quer a imóveis quer a imóveis e seu conteúdo, na medida em que este último estiver coberto pela mesma apólice de seguro;
+
+ii) O Estado membro em que o veículo se encontra matriculado, sempre que o seguro respeite a veículos de qualquer tipo;
+
+iii) O Estado membro em que o tomador tiver subscrito o contrato, no caso de um contrato de duração igual ou inferior a quatro meses relativo a riscos ocorridos durante uma viagem ou fora do seu domicílio habitual, qualquer que seja o ramo em questão;
+
+iv) O Estado membro onde o tomador tenha a sua residência habitual ou, se este for uma pessoa colectiva, o Estado membro onde se situa o respectivo estabelecimento a que o contrato se refere, nos casos não referidos nos números anteriores;
+
+i) Estado membro do compromisso, o Estado membro onde o tomador reside habitualmente ou, caso se trate de uma pessoa colectiva, o Estado membro onde está situado o estabelecimento da pessoa colectiva a que o contrato ou operação respeitam;
+
+j) Livre prestação de serviços, a operação pela qual uma empresa de seguros cobre ou assume, a partir da sua sede social ou de um estabelecimento situado no território de um Estado membro, um risco ou um compromisso situado ou assumido no território de um outro Estado membro;
+
+l) Autoridades competentes, as autoridades nacionais que exercem, por força da lei ou regulamentação, a supervisão das empresas de seguros;
+
+m) Mercado regulamentado, um mercado financeiro nacional funcionando regularmente e nas condições legalmente definidas ou um mercado situado noutro Estado membro ou num país terceiro, desde que satisfaça essas mesmas exigências e tenha sido reconhecido como tal pela entidade competente do Estado membro de origem, e os instrumentos financeiros nele negociados sejam de qualidade comparável à dos instrumentos negociados num mercado regulamentado nacional.
+
+2 - Para efeitos do disposto na alínea m) do número anterior, consideram-se condições legalmente definidas:
+
+a) As condições de funcionamento;
+
+b) As condições de acesso;
+
+c) As condições de admissão à cotação oficial de valores mobiliários numa bolsa de valores, quando for caso disso;
+
+d) As condições exigíveis para que os instrumentos financeiros possam ser efectivamente transaccionados nesse mercado, noutras circunstâncias que não as previstas na alínea anterior.
+
+3 - Para os efeitos do presente diploma, são considerados grandes riscos:
+
+a) Os riscos que respeitem aos ramos de seguro referidos nos n.os 4), 5), 6), 7), 11) e 12) do artigo 123.º;
+
+b) Os riscos que respeitem aos ramos de seguro referidos nos n.os 14) e 15) do artigo 123.º, sempre que o tomador exerça a título profissional uma actividade industrial, comercial ou liberal e o risco se reporte a essa actividade;
+
+c) Os riscos que respeitem aos ramos de seguro referidos nos n.os 3), 8), 9), 10), 13) e 16) do artigo 123.º, de acordo com o critério referido no número seguinte.
+
+4 - Os riscos referidos na alínea c) do número anterior só são considerados grandes riscos desde que, relativamente ao tomador, sejam excedidos dois dos seguintes valores:
+
+a) Total do balanço - contravalor em escudos de 6,2 milhões de ecus;
+
+b) Montante líquido do volume de negócios - contravalor em escudos de 12,8 milhões de ecus;
+
+c) Número médio de empregados durante o último exercício - 250.
+
+5 - No caso de o tomador estar integrado num conjunto de empresas para o qual sejam elaboradas contas consolidadas, os valores referidos no número anterior são aplicados com base nessas contas.
+
+6 - São considerados riscos de massa os riscos não abrangidos pelos n.os 3 e 4 do presente artigo.
