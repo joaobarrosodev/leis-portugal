@@ -10,12 +10,16 @@
 
 Boletim de registo das características da actividade e do estabelecimento industrial, segundo modelo dos organismos vinícolas ou da AGA;
 
-Documento comprovativo do licenciamento do estabelecimento industrial emitido pelo Ministério da Indústria e Energia;
+Documento comprovativo do licenciamento, emitido pelo Ministério da Indústria e Energia, para os estabelecimentos industriais de 1.ª e 2.ª classes incluídos na tabela anexa à portaria referida no n.º 2;
 
-Planta das instalações, mencionando a escala respectiva e indicando todo o vasilhame fixo e móvel existente, sua localização, numeração e respectivas capacidades em litros.
+Planta das instalações mencionando a escala respectiva e indicando todo o vasilhame fixo e móvel existente, sua localização, numeração e respectivas capacidades em litros.
+
+> Alterado pelo/a [Portaria n.º 283/85](https://diariodarepublica.pt/dr/detalhe/portaria/283-1985-152683), publicado em 1985-05-13.
 
 9 - Não carecem de apresentação da planta, assim como do pagamento da importância referidos no número anterior, os estabelecimentos industriais pertencentes ao grupo B(índice 2) que laborem produtos exclusivamente da sua própria produção.
 
-10 - A vistoria referida no n.º 5 tem um período de validade de 5 anos, findos os quais deverá ser novamente requerida.
+10 - A vistoria referida no n.º 8 tem um período de validade de 5 anos, findos os quais deverá ser novamente requerida.
+
+> Alterado pelo/a [Portaria n.º 283/85](https://diariodarepublica.pt/dr/detalhe/portaria/283-1985-152683), publicado em 1985-05-13.
 
 11 - O adquirente deverá identificar-se, para efeitos de registo, com o documento comprovativo de ter sido averbado o seu nome, pela entidade licenciadora, no estabelecimento industrial que veio à sua posse.

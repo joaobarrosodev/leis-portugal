@@ -12,10 +12,14 @@ d) Os grupos B(índice 1) e B(índice 2), que compreendem as destilarias de labo
 
 2 - Para efeitos de licenciamento dos estabelecimentos industriais de destilação, no que respeita a higiene, salubridade e segurança, de que trata o Regulamento de Instalação e Laboração dos Estabelecimentos Industriais, aprovado pelo [Decreto n.º 46924](https://diariodarepublica.pt/dr/detalhe/decreto/46924-1966-486318), de 28 de Março de 1966, deverão os grupos referidos no número anterior ser classificados nas seguintes rubricas, incluídas na tabela anexa à [Portaria n.º 24223](https://diariodarepublica.pt/dr/detalhe/portaria/24223-1969-405755), de 4 de Agosto de 1969:
 
-a) Os grupos A(índice 0) e A(índice 1) são incluídos no grupo 3131.1 da CAE;
+a) O grupo A(índice 0) é incluído no grupo 3131.1 da CAE;
 
-b) Os grupos A(índice 2), B(índice 1) e B(índice 2) são incluídos no grupo 3131.2 da CAE.
+b) Os grupos A(índice 1), A(índice 2), B(índice 1) e B(índice 2) são incluídos no grupo 3131.2 da CAE.
+
+> Alterado pelo/a [Portaria n.º 283/85](https://diariodarepublica.pt/dr/detalhe/portaria/283-1985-152683), publicado em 1985-05-13.
 
 3 - A instalação e o funcionamento dos estabelecimentos industriais de destilação e preparação de bebidas espirituosas deverão satisfazer os condicionalismos contidos no Regulamento indicado no número anterior e bem assim as demais prescrições adiante contidas nesta portaria, nos capítulos III e IV.
 
-4 - Os projectos de instalações de estabelecimentos incluídos na 1.ª classe dos grupos 3131.1 e 3131.2 deverão ser submetidos a prévio parecer da Administração-Geral do Açúcar e do Álcool (AGA), nos mesmos termos em que são submetidos à apreciação da Direcção-Geral de Saúde, conforme preceitua o artigo 7.º do referido Regulamento, aprovado pelo Decreto-Lei n.º 46924, de 28 de Março de 1966.
+4 - Os projectos de instalações de estabelecimentos incluídos na 1.ª classe dos grupos 3131.1 e 3131.2 deverão ser submetidos a prévio parecer dos organismos vinícolas e da Administração-Geral do Açúcar e do Álcool (AGA), conforme os casos.
+
+> Alterado pelo/a [Portaria n.º 283/85](https://diariodarepublica.pt/dr/detalhe/portaria/283-1985-152683), publicado em 1985-05-13.
