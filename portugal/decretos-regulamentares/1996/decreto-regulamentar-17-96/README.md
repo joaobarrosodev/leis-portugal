@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-12-20 | Decreto Regulamentar n.º 17/96 |
+| 1997-01-31 | Declaração de Rectificação n.º 4-J/97 |
