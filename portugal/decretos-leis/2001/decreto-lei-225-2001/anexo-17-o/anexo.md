@@ -1,0 +1,3 @@
+## ANEXO 17.º — Quadro que indica os requisitos mínimos relativos aos cintos de segurança e retractores
+
+[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)

@@ -1,0 +1,3 @@
+###### Artigo 1.º — Âmbito de aplicação
+
+O presente Regulamento aplica-se aos cintos de segurança e aos sistemas de retenção destinados a ser instalados nos veículos conformes com a definição constante do anexo II do Regulamento da Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas, aprovado pelo Decreto-Lei n.º 72/2000, de 6 de Maio, e a ser utilizados separadamente, como dispositivos individuais, pelos ocupantes dos bancos virados para a frente ou para a retaguarda, bem como aos sistemas de retenção para crianças destinados a instalação nos veículos das categorias M1 e N1.

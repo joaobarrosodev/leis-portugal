@@ -1,0 +1,63 @@
+## ANEXO 3.º
+
+Ficha de informações n.º ...
+
+[Nos termos do anexo I da Directiva n.º [70/156/CEE](https://data.europa.eu/eli/dir/1970/156/oj?locale=pt), do Conselho (ver nota *), relativa à homologação CE de um veículo no que diz respeito aos cintos de segurança e sistemas de retenção (Directiva n.º [77/541/CEE](https://data.europa.eu/eli/dir/1977/541/oj?locale=pt), com a última redacção que lhe foi dada pela Directiva n.º [2000/3/CE](https://data.europa.eu/eli/dir/2000/3/oj?locale=pt)).]
+
+As seguintes informações, se aplicáveis, devem ser fornecidas em triplicado e incluir um índice. Se houver desenhos, devem ser fornecidos à escala adequada e com pormenor suficiente, em formato A4 ou dobrados nesse formato. Se houver fotografias, estas devem ter o pormenor suficiente. No caso de os sistemas, componentes ou unidades técnicas possuírem controlos electrónicos, fornecer as informações relevantes relacionadas com o seu desempenho.
+
+0 - Generalidades:
+
+0.1 - Marca (firma do fabricante): ...
+
+0.2 - Modelo e designação(ões) comercial(ais) geral(ais): ...
+
+0.3 - Meios de identificação do modelo, se marcados no veículo (b): ...
+
+0.3.1 - Localização dessa marcação: ...
+
+0.4 - Categoria do veículo(c): ...
+
+0.5 - Nome e morada do fabricante: ...
+
+0.8 - Morada(s) da(s) linha(s) de montagem: ...
+
+1 - Constituição geral do veículo:
+
+1.1 - Fotografias e ou desenhos de um veículo representativo: ...
+
+9 - Carroçaria:
+
+9.10.3 - Bancos:
+
+9.10.3.1 - Número: ...
+
+9.10.3.2 - Localização e disposição: ...
+
+9.10.3.2.1 - Lugar(es) sentado(s) destinado(s) a utilização apenas com o veículo estacionário: ...
+
+9.10.3.4 - Características: no que diz respeito aos bancos não homologados como componentes, descrição e desenhos: ...
+
+9.10.3.4.1 - Dos bancos e respectivas fixações: ...
+
+9.10.3.4.2 - Do sistema de regulação: ...
+
+9.10.3.4.3 - Dos sistemas de deslocação e de bloqueamento: ...
+
+9.10.3.4.4 - Das fixações dos cintos de segurança, se incorporadas na estrutura do banco: ...
+
+9.12 - Cintos de segurança e ou outros sistemas de retenção: ...
+
+9.12.1 - Número e localização dos cintos de segurança e dos sistemas de retenção e bancos nos quais podem ser utilizados:
+
+[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)
+
+9.12.2 - Natureza e posição de sistemas de retenção adicionais (indicar: sim/não/opcional):
+
+[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)](https://files.diariodarepublica.pt/1s/2001/08/186a00/50945132.pdf)
+
+9.12.3 - Número e posição das fixações dos cintos de segurança e prova do cumprimento da Directiva n.º [76/115/CEE](https://data.europa.eu/eli/dir/1976/115/oj?locale=pt) (isto é, número de homologação CE ou relatório do ensaio): ...
+
+Data, processo.
+
+(nota *) Os números dos pontos e as notas de pé de página utilizados nesta ficha de informações correspondem aos do anexo I do Regulamento da Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas. Os pontos não relevantes para efeitos do presente Regulamento são omitidos.
