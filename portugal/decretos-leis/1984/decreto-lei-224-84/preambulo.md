@@ -38,6 +38,8 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a 6.º do/a [Portaria n.º 1046/91 - Diário da República n.º 235/1991, Série I-B de 1991-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/1046-1991-288404), em vigor a partir de 1991-11-01
+
 > Alterado pelo/a [Declaração - Diário da República n.º 76/1990, Suplemento n.º 1, Série I de 1990-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-575543), em vigor a partir de 1990-03-31
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/90 - Diário da República n.º 38/1990, Série I de 1990-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1990-334627), em vigor a partir de 1990-05-01
