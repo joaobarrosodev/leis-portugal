@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0394" title="Link para Directiva da Comunidade Europeia">90/394/CEE</a>, do Conselho, de 28 de Junho, alterada pelas Directivas n.os <a href="eurlex.asp?ano=1997&id=397L0042" title="Link para Directiva da Comunidade Europeia">97/42/CE</a>, do Conselho, de 27 de Junho, e <a href="eurlex.asp?ano=1999&id=399L0038" title="Link para Directiva da Comunidade Europeia">1999/38/CE</a>, do Conselho, de 29 de Abril, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho.
