@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Sobral da Lagoa, concelho de Óbidos, com uma área de 488 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Sobral da Lagoa, município de Óbidos, com a área de 402,8930 ha.
+
+> Alterado pelo/a [Portaria n.º 993-B/97](https://diariodarepublica.pt/dr/detalhe/portaria/993-b-1997-245277), publicado em 1997-09-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 993-B/97](https://diariodarepublica.pt/dr/detalhe/portaria/993-b-1997-245277), publicado em 1997-09-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 20 anos, ao Clube de Caçadores do Sobral da Lagoa (registo na Direcção-Geral das Florestas n.º 3.783.90), com sede em Sobral da lagoa, Óbidos, a zona de caça associativa da freguesia de Sobral da Lagoa (processo n.º 702 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 25 de Junho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/158b00/35453546.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/219b01/00020003.pdf)
