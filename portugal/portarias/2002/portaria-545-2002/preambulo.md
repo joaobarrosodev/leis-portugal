@@ -26,7 +26,9 @@ Manda o Governo, pelos Ministros das Obras Públicas, Transportes e Habitação 
 
 5.º A presente portaria produz efeitos a partir da data em que estejam efectivamente instalados e em funcionamento, em cada um dos referidos aeroportos, os respectivos sistemas de monitorização do ruído.
 
-6.º A presente portaria vigora até 14 de Maio de 2003, momento em que serão redefinidos os valores indicados no quadro anexo, no sentido de reduzir o número de movimentos aéreos a autorizar, podendo este prazo ser prorrogado.
+6.º A presente portaria vigora até 27 de Março de 2004.
+
+> Alterado pelo/a [Portaria n.º 1114/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1114-2003-483639), publicado em 2003-09-30.
 
 Em 13 de Maio de 2002.
 
