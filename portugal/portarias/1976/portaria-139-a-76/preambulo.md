@@ -8,13 +8,69 @@ Manda o Governo da República Portuguesa, pelo Ministro da Educação e Investig
 
 2 - O plano desses cursos será constituído pelas seguintes disciplinas e actividades:
 
-1.º ano - Português, História e Geografia de Portugal, Matemática, Ciências da Natureza e Prática Pedagógica (Educação Visual, Educação Musical e Exploração do Meio), cabendo a cada uma destas disciplinas três tempos lectivos semanais.
+1.º ano
 
-2.º ano - Pedagogia Geral, Introdução à Psicologia, Didáctica Geral e Prática Pedagógica, todas com três tempos lectivos semanais.
+Português, quatro horas.
 
-3.º ano - Estágio em exercício, supervisado pelos serviços de inspecção da Direcção de Serviços do Ensino Primário.
+História e Geografia de Portugal, três horas.
 
-Para os alunos referidos no n.º 2 do artigo 3.º do [Decreto-Lei n.º 111/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1976-506643), o plano do 3.º ano será constituído por um curso teórico-prático análogo ao previsto na alínea b) do n.º 2 do artigo 8.º do mesmo diploma.
+Matemática, quatro horas.
+
+Ciências da Natureza, três horas.
+
+Prática Pedagógica, doze horas:
+
+Oito horas a nível teórico:
+
+Educação Visual, duas horas;
+
+Educação Musical, duas horas;
+
+Educação Física, duas horas;
+
+Exploração do meio, duas horas;
+
+Quatro horas a nível prático:
+
+Três horas com intervenção em actividades das crianças e uma hora de coordenação.
+
+Total, vinte e seis horas.
+
+2.º ano
+
+Pedagogia Geral, quatro horas.
+
+Int. à Psicologia, quatro horas.
+
+Didáctica Geral, quatro horas.
+
+Português, três horas.
+
+Matemática, duas horas.
+
+Prática Pedagógica, nove horas:
+
+Cinco horas a nível teórico:
+
+Educação Visual, uma hora.
+
+Educação Musical, uma hora;
+
+Educação Física, uma hora;
+
+Exploração do meio, duas horas,
+
+Quatro horas a nível prático:
+
+Três horas com intervenção em actividades das crianças e uma hora de coordenação.
+
+Total, vinte e seis horas.
+
+3. ano
+
+Um currículo igual ao 3.º ano do curso geral.
+
+> Alterado pelo/a [Portaria n.º 697/79](https://diariodarepublica.pt/dr/detalhe/portaria/697-1979-365957), publicado em 1979-12-20.
 
 3 - Os programas de cada disciplina, a aprovar por despacho ministerial, terão em vista as exigências de cultura e prática pedagógica necessárias ao exercício da função docente do ensino primário.
 
@@ -34,7 +90,13 @@ c) Certidão de idade ou pública-forma do bilhete de identidade ou da cédula p
 
 8 - Os candidatos que transitem dos cursos intensivos ou que hajam frequentado os cursos especiais no ano anterior terão, para efeitos de matrícula, apenas de apresentar o respectivo boletim.
 
-9 - Será vedada a matrícula aos candidatos que não tenham obtido aproveitamento em dois anos lectivos consecutivos ou em três alternados.
+9 - 1 - São vedadas as matrículas aos candidatos que por duas vezes perderem a frequência do mesmo ano.
+
+2 - Os alunos abrangidos pelo disposto no número anterior poderão repetir a matrícula do ano em que, por duas vezes, perderem a frequência por excesso de faltas desde que estas tenham por base motivos que, pela sua imperiosidade, força maior e imponderabilidade, as possam justificar.
+
+3 - Compete ao director-geral do Ensino Básico considerar, caso a caso, como justificativos ou não os motivos que fundamentarem as faltas referidas no número anterior.
+
+> Alterado pelo/a [Portaria n.º 697/79](https://diariodarepublica.pt/dr/detalhe/portaria/697-1979-365957), publicado em 1979-12-20.
 
 10 - O Ministério da Educação e Investigação Científica fixará, anualmente, mediante despacho, a publicar no Diário do Governo, o número mínimo de alunos necessário para o funcionamento dos cursos especiais em cada escola do magistério primário.
 
@@ -42,13 +104,17 @@ c) Certidão de idade ou pública-forma do bilhete de identidade ou da cédula p
 
 12 - A falta de frequência além dos limites fixados para os cursos normais das escolas do magistério primário implica perda de ano.
 
-13 - No final do 2.º ano dos cursos especiais os alunos serão submetidos a um exame, que constará obrigatoriamente de provas escritas e orais, sobre as seguintes disciplinas: Pedagogia Geral, Introdução à Psicologia e Didáctica Geral.
+13 - (Revogado.)
+
+> Revogado pelo/a [Portaria n.º 451/76](https://diariodarepublica.pt/dr/detalhe/portaria/451-1976-430674), publicado em 1976-07-24.
 
 14 - Transitarão de ano os alunos que obtenham aproveitamento em todas as respectivas disciplinas, ou em todas menos uma, salvo se esta for a de Português.
 
 15 - A classificação de diploma será calculada de acordo com a seguinte fórmula:
 
-CD = (CA + CE)/3
+CD = (CA + 2CE)/3
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-431270), publicado em 1976-06-30.
 
 CD - Classificação de diploma;
 
@@ -60,7 +126,7 @@ A classificação académica é a média das médias obtidas no 2.º ano do curs
 
 16 - A classificação de diploma dos alunos referidos na alínea b) do n.º 2 do artigo 8.º do [Decreto-Lei n.º 111/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1976-506643) será calculada de acordo com a seguinte fórmula:
 
-CD = (CA + CP)/2
+CD = (CA + 2CP)/3
 
 CA - Classificação académica, correspondente à média das médias obtidas na parte teórica do curso;
 
@@ -68,6 +134,6 @@ CP - Classificação da parte prática do curso.
 
 17 - À classificação de diploma dos professores habilitados com os cursos especiais acrescerá a valorização correspondente ao tempo de serviço estabelecido na lei geral.
 
-18 - No presente ano escolar, o prazo de matrícula é de quinze dias, a contar da publicação desta portaria, podendo contudo a documentação referida nas alíneas a) a e) do n.º 5 ser apresentada até à afixação dos resultados finais do ano lectivo, sob cominação de, caso contrário, a matrícula ficar sem efeito.
+18 - No presente ano escolar, o prazo de matrícula é de quinze dias, a contar da publicação desta portaria, podendo contudo a documentação referida nas alíneas a) a e) do n.º 6 ser apresentada até à afixação dos resultados finais do ano lectivo, sob cominação de, caso contrário, a matrícula ficar sem efeito.
 
 Ministério da Educação e Investigação Científica, 26 de Fevereiro de 1976. - O Ministro da Educação e Investigação Científica, Vítor Manuel Rodrigues Alves.
