@@ -16,7 +16,9 @@ Manda o Governo da República Portuguesa, pelos Ministros do Ultramar e da Saúd
 
 2.º O recrutamento do pessoal para os períodos de prolongamento é feito mediante escalas a elaborar e a publicar em ordem de serviço.
 
-3.º Ao pessoal referido no n.º 1.º poderá ser atribuída pela mesa para a gerência das apostas mútuas desportivas uma remuneração mensal, que não excederá a terça parte do seu vencimento, sendo o encargo suportado pelas verbas inscritas no orçamento para pagamento do escrutínio das apostas premiadas.
+3.º Ao pessoal referido no n.º 1.º poderá ser atribuída pela mesa para a gerência das apostas mútuas desportivas uma remuneração mensal, que não excederá a terça parte do seu vencimento, sendo o encargo satisfeito em conta das dotações inscritas para o efeito nos orçamentos respectivos.
+
+> Alterado pelo/a [Portaria n.º 40/73](https://diariodarepublica.pt/dr/detalhe/portaria/40-1973-683604), publicado em 1973-01-22.
 
 4.º As faltas, mesmo justificadas, implicam um desconto equivalente a 20 por cento ou a 5 por cento da remuneração, consoante os funcionários constem ou não das escalas publicadas. Em caso de doença comprovada, o desconto é sempre de 5 por cento.
 
