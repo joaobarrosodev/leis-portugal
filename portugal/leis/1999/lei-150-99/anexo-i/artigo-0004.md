@@ -14,6 +14,8 @@ d) Os seguros efectuados noutros Estados membros da União Europeia, cujo risco 
 
 e) Os seguros efectuados fora da União Europeia, cujo risco objecto do seguro tenha lugar no território nacional.
 
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, 1º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
+
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
