@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-12-23 | Decreto-Lei n.º 415/93 |
+| 1997-10-20 | Decreto-Lei n.º 280/97 |
