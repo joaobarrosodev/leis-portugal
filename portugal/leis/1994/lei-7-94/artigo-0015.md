@@ -1,0 +1,13 @@
+###### Artigo 15.º — [...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - A contagem do prazo referido no número anterior suspende-se quando, dentro dos primeiros 15 dias, forem solicitados elementos adicionais em falta legalmente exigíveis.
+
+6 - A suspensão mantém-se até à satisfação do pedido, que só pode ser feito uma única vez.
