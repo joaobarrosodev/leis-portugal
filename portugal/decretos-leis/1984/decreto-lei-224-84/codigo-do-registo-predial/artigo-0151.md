@@ -2,10 +2,12 @@
 
 1 - No acto da apresentação deve ser cobrada, a título de preparo, a quantia provável do total da conta.
 
-2 - Nos casos previstos no n.º 2 do artigo 40.º, conjuntamente com o pedido de registo, o notário deve enviar ao conservador o montante do respectivo preparo.
+2 - Nos casos de doação previstos no artigo 40.º, incumbe ao representante do incapaz o pagamento da conta, com dispensa de preparo.
 
 3 - Sempre que o preparo venha a mostrar-se insuficiente, a conservatória avisará o interessado, por qualquer meio, para o completar no prazo de 2 dias.
 
 4 - Não sendo completado o preparo, é lançada como emolumento apenas a quantia recebida, registando-se a diferença quando for cobrada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/90 - Diário da República n.º 38/1990, Série I de 1990-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1990-334627), em vigor a partir de 1990-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 355/85 - Diário da República n.º 201/1985, Série I de 1985-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/355-1985-179344), em vigor a partir de 1985-10-01

@@ -1,9 +1,13 @@
 ###### Artigo 30.º — (Identificação dos prédios nos títulos)
 
-1 - Nos títulos respeitantes a factos sujeitos a registo, a identificação dos prédios não pode ser feita em contradição com a inscrição na matriz, nos termos do artigo 28.º, nem com a respectiva descrição, salvo se, quanto a esta, os interessados esclarecerem que a divergência resulta de alteração superveniente.
+1 - Nos títulos respeitantes a factos sujeitos a registo, a identificação dos prédios não pode ser feita em contradição com a inscrição na matriz, nos termos do artigo 28.º, nem com a respectiva descrição, salvo se, quanto a esta, os interessados esclarecerem que a divergência resulta de alteração superveniente ou que, tratando-se de matriz não cadastral, provém de simples erro de medição.
 
-2 - Os documentos comprovativos da descrição e do teor da inscrição matricial devem ter sido passados com antecedência não superior a 6 meses em relação à data do título.
+2 - No caso do erro previsto na última parte do número anterior, devem os interessados juntar a planta do prédio, assinada por todos os proprietários confinantes.
 
-3 - Se o prédio não estiver descrito, deve ser comprovada essa circunstância por certidão passada pela conservatória com antecedência não superior a 3 meses.
+3 - A assinatura de qualquer proprietário confinante pode ser suprida pela sua notificação judicial, desde que não seja deduzida oposição no prazo de 15 dias.
 
-4 - Se a participação para a inscrição na matriz ou o pedido da sua rectificação ou alteração não tiverem sido feitos pelo proprietário ou possuidor, deve o interessado, sendo terceiro, fazer prova de que deu conhecimento à repartição de finanças da omissão ou alteração ou do erro existente.
+4 - A oposição referida no número anterior é anotada à descrição mediante apresentação de requerimento do notificado.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 76/1990, Suplemento n.º 1, Série I de 1990-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-575543), em vigor a partir de 1990-03-31
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/90 - Diário da República n.º 38/1990, Série I de 1990-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1990-334627), em vigor a partir de 1990-05-01

@@ -14,6 +14,10 @@ d) As descrições previstas na segunda parte do n.º 2 do artigo 80.º, quando 
 
 e) As descrições de prédios cuja área seja totalmente dividida em lotes de terreno destinados à construção.
 
+f) As descrições dos prédios de cada proprietário submetidos a emparcelamento.
+
 3 - A inutilização de qualquer descrição é anotada com menção da sua causa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/90 - Diário da República n.º 38/1990, Série I de 1990-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1990-334627), em vigor a partir de 1990-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 355/85 - Diário da República n.º 201/1985, Série I de 1985-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/355-1985-179344), em vigor a partir de 1985-10-01

@@ -124,7 +124,7 @@
 
 [Artigo 34.º — (Princípio do tratado sucessivo)](codigo-do-registo-predial/artigo-0034.md)
 
-[Artigo 35.º — (Excepções)](codigo-do-registo-predial/artigo-0035.md)
+[Artigo 35.º — (Dispensa de inscrição intermédia)](codigo-do-registo-predial/artigo-0035.md)
 
 #### Secção II — Legitimidade e representação
 
@@ -176,9 +176,9 @@
 
 [Artigo 55.º — (Contrato para pessoa a nomear)](codigo-do-registo-predial/artigo-0055.md)
 
-[Artigo 56.º — (Cancelamento de hipotecas)](codigo-do-registo-predial/artigo-0056.md)
+[Artigo 56.º — (Cancelamento de hipoteca)](codigo-do-registo-predial/artigo-0056.md)
 
-[Artigo 57.º — (Créditos sujeitos a manifesto fiscal)](codigo-do-registo-predial/artigo-0057.md)
+[Artigo 57.º — (Cancelamento de hipoteca para garantia de pensões periódicas)](codigo-do-registo-predial/artigo-0057.md)
 
 [Artigo 58.º — (Cancelamento do registo de penhora e providências cautelares)](codigo-do-registo-predial/artigo-0058.md)
 
@@ -196,7 +196,7 @@
 
 [Artigo 64.º — (Senhas de apresentação)](codigo-do-registo-predial/artigo-0064.md)
 
-[Artigo 65.º — (Apresentações pelo correio)](codigo-do-registo-predial/artigo-0065.md)
+[Artigo 65.º — (Apresentação pelo correio)](codigo-do-registo-predial/artigo-0065.md)
 
 [Artigo 66.º — (Rejeição da apresentação)](codigo-do-registo-predial/artigo-0066.md)
 
@@ -388,27 +388,27 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 140.º — (Admissibilidade)](codigo-do-registo-predial/artigo-0140.md)
+[Artigo 140.º — (Reclamação)](codigo-do-registo-predial/artigo-0140.md)
 
-[Artigo 141.º — (Prazo)](codigo-do-registo-predial/artigo-0141.md)
+[Artigo 141.º — (Formalidades da reclamação)](codigo-do-registo-predial/artigo-0141.md)
 
-[Artigo 142.º — (Reparação da decisão)](codigo-do-registo-predial/artigo-0142.md)
+[Artigo 142.º — (Recurso hierárquico)](codigo-do-registo-predial/artigo-0142.md)
 
-[Artigo 143.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0143.md)
+[Artigo 143.º — (Apreciação do recurso hierárquico)](codigo-do-registo-predial/artigo-0143.md)
 
-[Artigo 144.º — (Registos pendentes)](codigo-do-registo-predial/artigo-0144.md)
+[Artigo 144.º — (Registos dependentes)](codigo-do-registo-predial/artigo-0144.md)
 
 ### Capítulo II — Recurso contencioso
 
-[Artigo 145.º — (Processamento)](codigo-do-registo-predial/artigo-0145.md)
+[Artigo 145.º — (Recurso contencioso)](codigo-do-registo-predial/artigo-0145.md)
 
-[Artigo 146.º — (Decisão)](codigo-do-registo-predial/artigo-0146.md)
+[Artigo 146.º — (Julgamento do recurso contencioso)](codigo-do-registo-predial/artigo-0146.md)
 
 [Artigo 147.º — (Recurso da sentença)](codigo-do-registo-predial/artigo-0147.md)
 
-[Artigo 148.º — (Comunicações oficiosas)](codigo-do-registo-predial/artigo-0148.md)
+[Artigo 148.º — (Valor do recurso e isenção)](codigo-do-registo-predial/artigo-0148.md)
 
-[Artigo 149.º — (Valor de recurso e isenções)](codigo-do-registo-predial/artigo-0149.md)
+[Artigo 149.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0149.md)
 
 ## Título VIII — Disposições diversas
 
