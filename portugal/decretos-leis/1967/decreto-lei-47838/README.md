@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-08-09 | Decreto-Lei n.º 47838 |
+| 2001-08-01 | leis-portugal (ato por identificar) |
