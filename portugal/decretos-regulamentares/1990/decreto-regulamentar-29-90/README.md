@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-09-14 | Decreto Regulamentar n.º 29/90 |
+| 1991-08-24 | leis-portugal (ato por identificar) |
