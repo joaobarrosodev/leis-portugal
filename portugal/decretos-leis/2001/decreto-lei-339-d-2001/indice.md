@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Enquadramento legal da Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E. P. E.
 
 [Artigo 1.º — Natureza](anexo-i/artigo-0001.md)
