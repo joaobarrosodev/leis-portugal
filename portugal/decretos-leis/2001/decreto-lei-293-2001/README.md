@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 293/2001
+
+Transpõe para a ordem jurídica interna a Directiva n.º 98/18/CE, do Conselho, de 17 de Março, que estabelece um conjunto
+
+- Identificador: `pt:dre:564377:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-108323928)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2001/decreto-lei-293-2001.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2001-11-20 | Decreto-Lei n.º 293/2001 |
