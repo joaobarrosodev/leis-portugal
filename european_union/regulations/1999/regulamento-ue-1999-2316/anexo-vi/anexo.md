@@ -1,0 +1,7 @@
+## ANEXO VI
+
+(Artigo 8.o)
+
+SUPERFÍCIES DE BASE
+
+>POSIÇÃO NUMA TABELA>

@@ -1,0 +1,5 @@
+## ANEXO VII
+
+(N.o 4 do artigo 10.o)
+
+>PIC FILE= "L_1999280PT.006002.EPS">
