@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-07-14 | Decreto Regional n.º 9/77/M |
+| 1979-08-28 | leis-portugal (ato por identificar) |
