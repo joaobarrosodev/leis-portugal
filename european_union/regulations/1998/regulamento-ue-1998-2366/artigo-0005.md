@@ -1,0 +1,29 @@
+###### Artigo 5º
+
+1. As novas plantações efectuadas entre 1 de Novembro de 1995 e 31 de Outubro de 1998 serão objecto, antes de 1 de Abril de 1999, de uma declaração com as informações referidas no artigo 2º ou, se for caso disso, as referências de uma declaração anterior que comporte a mesma informação. A referida declaração de novas plantações será acompanhada dos elementos considerados bastantes pelo Estado-membro comprovativos de que:
+
+- as plantações, ou parte delas, foram efectuadas até 1 de Maio de 1998, ou
+
+- as plantações foram efectuadas depois de 1 de Maio de 1998, mas antes de 1 de Novembro de 1998, e foram acompanhadas do arranque, durante esse período, de um número, especificado, de oliveiras em produção.
+
+Os elementos comprovativos podem ser facturas de venda de viveiros, guias de entrega de plantas ou qualquer outro documento reconhecido pelo Estado-membro.
+
+2. A partir de 1 de Novembro de 1998, os olivicultores em causa apresentarão uma declaração prévia da intenção de plantar, na qual mencionarão o número e a localização das oliveiras a plantar e, se for caso disso, o número e a localização das oliveiras a arrancar ou arrancadas e não substituídas depois de 1 de Maio de 1998.
+
+O mais tardar no final do segundo mês após a apresentação da declaração referida no primeiro parágrafo, o Estado-membro indicará ao interessado se, e relativamente a que número de oliveiras:
+
+- as plantações pretendidas são plantações de substituição de oliveiras arrancadas, não sendo, portanto, consideradas plantações de oliveiras suplementares na acepção do nº 2 do artigo 4º,
+
+- as plantações pretendidas são plantações de oliveiras suplementares integradas num programa aprovado em conformidade com o artigo 4º, podendo, portanto, beneficiar da ajuda depois de 31 de Outubro de 2001,
+
+- as plantações pretendidas são plantações de oliveiras suplementares insusceptíveis de estar na base de uma ajuda depois de 31 de Outubro de 2001.
+
+3. No âmbito da declaração de cultura referida no artigo 2º, a plantação de oliveiras será especificada com base na indicação:
+
+a) Da referência da declaração prévia mencionada no nº 2; e
+
+b) Se for caso disso:
+
+- do número de oliveiras em produção arrancadas que são substituídas, ou
+
+- do programa aprovado pela Comissão a título do qual a plantação em causa é efectuada.
