@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1962-09-16 | Decreto-Lei n.º 44564 |
 | 1971-06-02 | Decreto-Lei n.º 225/71 |
 | 1976-12-23 | Decreto-Lei n.º 855/76 |
+| 1979-09-06 | Decreto-Lei n.º 360/79 |
