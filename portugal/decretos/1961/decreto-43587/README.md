@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-04-08 | Decreto n.º 43587 |
+| 1976-01-27 | leis-portugal (ato por identificar) |
