@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Áreas sob jurisdição portuária](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Zona de Protecção Especial dos Estuários dos Rios Minho e Coura](anexo-i/anexo.md)
 
 [Anexo II — Zona de Protecção Especial da Serra do Gerês](anexo-ii/anexo.md)
