@@ -6,7 +6,11 @@ a) Isenção de sisa relativa à transmissão de imóveis necessários à concen
 
 b) Isenção de imposto do selo relativamente à transmissão de imóveis ou à constituição, aumento de capital ou do activo de uma sociedade de capitais necessários à concentração ou à cooperação.
 
+c) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos pela prática de todos os actos inseridos no processo de reorganização.
+
 2 - O regime previsto no presente diploma é aplicável aos actos de concentração ou acordos de cooperação que envolvam empresas com sede, direcção efectiva ou domicílio em território português, noutro Estado da União Europeia ou, ainda, num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, com excepção das entidades domiciliadas em território sujeito a um regime fiscal privilegiado definido por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 

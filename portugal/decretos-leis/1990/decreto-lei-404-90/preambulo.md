@@ -15,3 +15,5 @@ No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 52/90
 > Alterado pelo/a Artigo 87.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 76.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
+
+> Alterado pelo/a Artigo 72.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
