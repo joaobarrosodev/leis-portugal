@@ -12,18 +12,20 @@ Compete ao Conselho Técnico de Ourivesaria:
 
 5) Definir a nomenclatura das pedras preciosas e promover a todo o tempo a sua alteração, logo que esta se justifique, de acordo com o disposto no artigo 105.º deste diploma;
 
-6) Elaborar e aprovar os programas de exame de aptidão dos candidatos ao exercício das funções de avaliador oficial ou de ensaiador-fundidor;
+6) (Revogado).
 
-7) Habilitar, através de parecer fundamentado, especialmente no aspecto técnico, o conselho de administração da INCM a julgar definitivamente os recursos das decisões proferidas pelo chefe das contrastarias ou pelos chefes de contrastaria em processos de transgressão prevista e punível neste Regulamento ou em processos instaurados em consequência de erros praticados pelos avaliadores oficiais no exercício das suas funções;
+7) (Revogado).
 
 8) Prestar informações sobre a legitimidade dos pedidos de registo de modelos de artefactos de ourivesaria, dirigidos à Repartição da Propriedade Industrial, no tocante à originalidade da sua concepção, de acordo com as normas estabelecidas no respectivo Código;
 
-9) Propor medidas que, visando um adequado e actualizado apetrechamento humano e material das contrastarias, designadamente no domínio técnico, coloquem estas em situação de responderem com eficiência e segurança às solicitações exigidas pelas funções que obrigatoriamente lhes compete desempenhar;
+9) (Revogado).
 
 10) Estudar e emitir parecer sobre reclamações ou sugestões relacionadas com a indústria e comércio de ourivesaria ou acerca do funcionamento dos serviços de contrastaria ou ainda relativas a dúvidas suscitadas por interpretações controversas das disposições regulamentares, quando nesse sentido for solicitado pelo conselho de administração da INCM;
 
-11) Definir directrizes e propor soluções que, corrigindo eventuais deficiências de estrutura ou de organização, tenham em vista o aperfeiçoamento e a uniformidade de execução dos serviços de contrastaria;
+11) (Revogado).
 
-12) Escolher e aprovar os métodos de ensaio aplicáveis aos diversos tipos de trabalhos executados nas contrastarias, tendo sempre em consideração as recomendações das convenções ou acordos internacionais a que o Estado Português tenha aderido;
+12) (Revogado).
 
 13) Recomendar, junto dos organismos representativos dos sectores industrial e comercial dos ourives, as providências de cuja adopção julgue resultar valioso contributo ao aperfeiçoamento técnico e artístico da indústria de ourivesaria para, através dele, se criarem condições favoráveis de competição, crédito e expansão, tanto no mercado interno como externo, à ourivesaria portuguesa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

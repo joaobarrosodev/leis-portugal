@@ -1,6 +1,6 @@
 ###### Artigo 16.º
 
-1 - A concessão de matrícula de industrial de ourivesaria ou de relojoaria é da competência da administração da INCM, mediante parecer favorável do chefe da contrastaria respectiva, depois de ouvidos o Sindicato dos Oficiais de Ourives, Relojoeiros e Ofícios Correlativos e a Associação dos Industriais de Ourivesaria e Relojoaria, e recaindo o despacho em processo organizado e instruído, fundamentalmente, com as seguintes peças:
+1 - A concessão de matrícula de industrial de ourivesaria é da competência da administração da INCM, mediante parecer favorável do chefe da contrastaria respectiva, depois de ouvida a Associação dos Industriais de Ourivesaria, e recaindo o despacho em processo organizado e instruído, fundamentalmente, com as seguintes peças:
 
 a) Para industrial de ourivesaria:
 
@@ -20,12 +20,8 @@ a) Para industrial de ourivesaria:
 
 4) Aprovação, para efeitos de registo, do punção privativo destinado a marcar os artefactos de seu fabrico;
 
-b) Para industrial de relojoaria:
-
-1) Certidão ou documento equivalente da escritura de constituição da sociedade, quando o requerente seja pessoa colectiva;
-
-2) Autorização de laboração imediata da fábrica ou oficina, para os fins requeridos, dada pela respectiva circunscrição industrial;
-
-3) Aprovação, para efeito de registo, de um punção privativo destinado a marcar todos os relógios da sua produção.
+b) (Revogada).
 
 2 - Aos industriais de ourivesaria cuja actividade se circunscreva à execução, em oficina própria e de reduzida dimensão, de determinadas fases de fabrico ou de partes acessórias de artefactos de ourivesaria por conta de outros industriais devidamente matriculados a concessão de matrícula fica dependente apenas da comprovação, pela contrastaria respectiva, da actividade exercida pelo requerente e da junção de certidão ou documento equivalente da escritura de constituição da sociedade, quando se trate de pessoa colectiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

@@ -2,7 +2,7 @@
 
 Para marcar determinados artefactos ou assinalar certas circunstâncias, haverá nas contrastarias outros punções com os seguintes símbolos:
 
-1.º Um gafanhoto, para aplicar nas caixas de relógios que não sejam de metal precioso;
+1.º (Revogado).
 
 2.º Uma cabeça de velho, para aplicar em artefactos grandes com marcas de extintos contrastes municipais;
 
@@ -16,6 +16,8 @@ Para marcar determinados artefactos ou assinalar certas circunstâncias, haverá
 
 7.º Uma cabeça de pelicano, para aplicar nos artefactos de ourivesaria importados por entidades não matriculadas e em artefactos de que se desconheça o responsável pelo seu fabrico, como sejam, entre outros, os destinados a venda em leilões públicos e os que tenham feito parte de apreensões motivadas por falta de marca;
 
-8.º Uma cigarra, para marcar artefactos de ouro branco;
+8.º (Revogado).
 
-9.º Uma cabeça de galo, voltada para a esquerda, para aplicar nos artefactos incrustados de pedras compreendidas na nomenclatura oficial de pedras preciosas ou pérolas naturais, como garantia exclusiva de haverem sido pagos os emolumentos de joalharia correspondentes à espécie de metal do artefacto.
+9.º (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

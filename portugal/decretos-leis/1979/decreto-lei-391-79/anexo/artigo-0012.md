@@ -4,4 +4,6 @@
 
 2 - O uso do punção de fabrico ou equivalente é exclusivo da pessoa singular ou colectiva a favor de quem esteja registado ou de seus mandatários, sendo expressamente proibida a sua utilização ou reprodução por qualquer outra pessoa.
 
-3 - À violação desta proibição é aplicável a pena prevista no § 1.º do artigo 230.º do Código Penal ou equivalente.
+3 - À violação desta proibição é aplicável a pena prevista no artigo 269.º do Código Penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

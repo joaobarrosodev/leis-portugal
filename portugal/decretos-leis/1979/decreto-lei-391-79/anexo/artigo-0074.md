@@ -16,10 +16,12 @@ Os processos referidos no artigo anterior serão instaurados, instruídos e julg
 
 7.º O recurso é dirigido ao presidente do conselho de administração da INCM e apresentado na contrastaria recorrida dentro do prazo de dez dias, nele podendo o recorrente requerer a repetição de quaisquer exames, efectuados por dois funcionários técnicos não intervenientes no primeiro exame, designados pelo chefe de contrastaria, que presidirá, e com a assistência de dois peritos da escolha do recorrente, que terão de ser profissionais matriculados em qualquer contrastaria;
 
-8.º Os autos seguirão com vista às partes, recorrida e recorrente, se for caso disso, para produzirem, no prazo de dez dias, as alegações que tiverem por convenientes. Findo este prazo e ouvido o chefe das contrastarias, a administração da INCM mandará submeter o processo à apreciação do Conselho Técnico de Ourivesaria, para se pronunciar no prazo de dez dias, subindo de novo o recurso para julgamento definitivo;
+8.º Os autos seguirão com vista às partes, recorrida e recorrente, se for caso disso, para produzirem, no prazo de 10 dias, as alegações que tiverem por convenientes. Findo este prazo, subirá de novo o recurso para julgamento definitivo;
 
-9.º Nos processos em que se verifique o pagamento voluntário da multa e demais obrigações, impostos no despacho ou na decisão, haverá isenção de custas; naqueles em que haja interposição de recurso e este não tenha obtido provimento, são devidas custas na importância de 10% do total das multas aplicadas. Em ambos os casos há, porém, lugar ao pagamento do imposto do selo fixado para os processos fiscais e administrativos;
+9.º Nos processos em que se verifique o pagamento voluntário da multa e demais obrigações impostas no despacho ou na decisão haverá isenção de custas; naqueles em que haja interposição de recurso e este não tenha obtido provimento, são devidas custas na importância de 10% do total das multas aplicadas.
 
 10.º Quando o transgressor não satisfaça, dentro do prazo de dez dias, contado do recebimento da respectiva notificação, o pagamento das multas, custas e selos que lhe forem impostos, proceder-se-á à sua cobrança coerciva nos tribunais das contribuições e impostos, segundo o processo de execução fiscal;
 
 11.º Os funcionários autuantes e participantes são isentos de custas e selos, salvo se a sua actuação for julgada de má fé, caso em que lhe poderão ser aplicadas umas e outros no próprio processo, independentemente do procedimento disciplinar a que, porventura, haja lugar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21

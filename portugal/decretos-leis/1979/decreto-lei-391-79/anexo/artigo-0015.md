@@ -4,7 +4,7 @@
 
 a) Industrial de ourivesaria - Exercer, em fábrica ou oficina própria, instalada e equipada em obediência às condições legais em vigor, o fabrico de artefactos de ourivesaria, a exportação e a venda directa, a armazenistas ou mercadores, de produtos do seu fabrico e só destes, os quais, quando destinados a mercadores e em trânsito, deverão ser acompanhados da respectiva factura;
 
-b) Industrial de relojoaria - Exercer, em fábrica própria, devidamente instalada e equipada, o fabrico ou montagem de relógios de uso pessoal, ou de seus mecanismos, ou ainda de suas caixas de metal pobre ou de natureza não metálica; a importação de platinas, fornituras e caixas, em esboço ou acabadas, necessárias à montagem dos relógios ou dos mecanismos de sua produção; a exportação e a venda directa, a armazenistas ou mercadores de ourivesaria ou relojoaria, de produtos de seu fabrico e só destes, os quais carecem de ser acompanhados da respectiva factura quando destinados a mercadores e em trânsito;
+b) (Revogada).
 
 c) Armazenista de ourivesaria - Exportar e fornecer a retalhistas os artefactos de ourivesaria e relógios de uso pessoal que, para o efeito, haja adquirido a industriais ou tenha importado directamente;
 
@@ -26,7 +26,7 @@ g) Retalhista de relojoaria:
 
 h) Retalhista misto de ourivesaria - Expor e vender directamente ao público, em estabelecimento situado em localidade que não seja cidade ou onde não exista mais de um estabelecimento exclusivamente de ourivesaria ou, quando munido da licença especial, em feiras e mercados realizados fora das cidades de Lisboa e Porto, artefactos de ourivesaria, barras, medalhas comemorativas e moedas de metais preciosos e relógios de uso pessoal conjuntamente com quaisquer outros artigos cuja exposição e venda não esteja condicionada no presente Regulamento;
 
-i) Retalhista misto de relojoaria - Expor e vender directamente ao público, no próprio estabelecimento ou, quando munido da licença especial, em feiras e mercados realizados fora das cidades de Lisboa e Porto, relógios de uso pessoal com caixas de metal pobre ou de natureza não metálica, não contendo pérolas ou pedras preciosas como ornamento, conjuntamente com outros artigos não sujeitos a fiscalização das contrastarias;
+i) (Revogada).
 
 j) Retalhista com estabelecimento especial:
 
@@ -40,7 +40,7 @@ k) Casa de penhores - A par da sua função mutuária, expor e vender directamen
 
 l) Vendedor ambulante de ourivesaria - Exercer o comércio ambulante de artefactos de ourivesaria, relógios e medalhas comemorativas e moedas de metais preciosos, fora de cidades, onde não exista qualquer estabelecimento exclusivamente de ourivesaria e nas feiras e mercados realizados fora das cidades de Lisboa e Porto;
 
-m) Vendedor ambulante de relojoaria - Exercer unicamente o comércio ambulante de relógios providos de caixas que não sejam feitas de metal precioso, total ou parcialmente, e não estejam ornadas com pérolas ou pedras preciosas, em qualquer local, mesmo em feiras e mercados;
+m) (Revogada).
 
 n) Corretor de ourivesaria - Vender e promover vendas de artefactos de ourivesaria e relógios de uso pessoal a ou entre firmas devidamente matriculadas em qualquer das modalidades anteriores;
 
@@ -49,3 +49,5 @@ o) Ensaiador-fundidor de metais preciosos - Afinar, fundir e ensaiar barras ou l
 2 - É proibido o exercício de qualquer das actividades referidas no número anterior a quem não possua a respectiva matrícula ou não as circunscreva às limitações por ela definidas.
 
 3 - É permitida a compra e venda de barras, medalhas comemorativas e moedas de metais preciosos aos bancos e outros estabelecimentos de crédito, com dispensa de matrícula e licença.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1998-186542), em vigor a partir de 1998-03-21
