@@ -2,4 +2,6 @@
 
 1 - A avaliação a que se refere o n.º 2 do artigo 10.º compete a júris constituídos por despacho do Ministro da Educação, os quais ponderarão os diferentes factores nos termos do regulamento previsto no artigo anterior.
 
-2 - Cada um dos júris previstos será constituído por 3 professores, sendo, sempre que possível, 2 do ensino superior, 1 dos quais presidirá, e 1 do ensino preparatório ou secundário.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 426/86 - Diário da República n.º 297/1986, Série I de 1986-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/426-1986-210811), em vigor a partir de 1987-01-01

@@ -69,3 +69,7 @@
 [Artigo 25.º](artigo-0025.md)
 
 [Artigo 26.º](artigo-0026.md)
+
+[Assinatura](assinatura.md)
+
+[Quadro anexo ao Decreto-Lei n.º 311/84, desta data — Organização do curso de complemento de formação](quadro-anexo-ao-decreto-lei-n-o-311-84-desta-data/anexo.md)

@@ -20,6 +20,8 @@ b) Candidatos que, mediante requerimento individual fundamentado em justo impedi
 
 c) Professores efectivos de Trabalhos Manuais e do 12.º grupo que regressem ao ensino, após situação de licença ilimitada ou sem vencimento, até ao início daquela fase.
 
-5 - Realizar-se-á ainda uma 4.ª fase para os candidatos que completam a profissionalização após o início desta fase e ainda para os que, mediante requerimento individual fundamentado em justo impedimento de frequência das fases anteriores, sejam autorizados a frequentar o curso por despacho ministerial.
+5 - (Revogado.)
 
 6 - A programação de cada curso e o respectivo calendário relativamente a cada fase serão definidos por despacho ministerial.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 426/86 - Diário da República n.º 297/1986, Série I de 1986-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/426-1986-210811), em vigor a partir de 1987-01-01
