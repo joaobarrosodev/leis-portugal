@@ -8,4 +8,6 @@ Pelo que importa agora estabelecer os critérios objectivos segundo os quais ser
 
 Assim:
 
-Ao abrigo do disposto no artigo 19.º do Regulamento (CE) n.º [2529/2001](http://data.europa.eu/eli/reg/2001/2529/oj?locale=pt), do Conselho, de 19 de Dezembro, determina-se o seguinte:
+Ao abrigo do disposto no artigo 19.º do Regulamento (CE) n.º 2550/2001, da Comissão, de 21 de Dezembro, determina-se o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 26-B/2002](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-b-2002-303623), publicado em 2002-07-31.
