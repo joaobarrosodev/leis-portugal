@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-10-14 | Decreto-Lei n.º 389/85 |
 | 1987-01-01 | Decreto-Lei n.º 387/86 |
 | 1990-12-02 | Decreto-Lei n.º 371/90 |
+| 1992-10-30 | Decreto-Lei n.º 238/92 |
