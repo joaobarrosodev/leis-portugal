@@ -30,13 +30,9 @@ Manda o Governo, pelo Ministro da Indústria e Energia, que para a prestação d
 
 2.3 - Recipientes de 3.ª categoria - 6000$00.
 
-3 - Aprovação de modelo (garrafas de gás), nos termos das Portarias n.os [62-A/93](https://diariodarepublica.pt/dr/detalhe/portaria/62-a-1993-449958), [62-B/93](https://diariodarepublica.pt/dr/detalhe/portaria/62-b-1993-449959) e [62-C/93](https://diariodarepublica.pt/dr/detalhe/portaria/62-c-1993-449960), de 15 de Janeiro:
+3 - (Revogado.)
 
-3.1 - Abertura e instrução do processo e emissão do respectivo certificado, incluindo o certificado CE de tipo - 60000$00;
-
-3.2 - Aprovação de lotes (por garrafa) - 4$00;
-
-Num máximo, por lote - 2000$00.
+> Alterado pelo/a [Portaria n.º 410/98](https://diariodarepublica.pt/dr/detalhe/portaria/410-1998-423898), publicado em 1998-07-14.
 
 4 - Registo dos recipientes sob pressão - 2000$00.
 
