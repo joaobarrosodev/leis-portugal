@@ -76,7 +76,7 @@
 
 [Artigo 30.º — Direitos, deveres e incompatibilidades dos adjuntos de conservador e notário](artigo-0030.md)
 
-[Artigo 31.º — Destacamento](artigo-0031.md)
+[Artigo 31.º — Destacamento e transferência](artigo-0031.md)
 
 [Artigo 32.º — Reposições, obrigatoriedade de concorrer e dever de permanência na função](artigo-0032.md)
 
