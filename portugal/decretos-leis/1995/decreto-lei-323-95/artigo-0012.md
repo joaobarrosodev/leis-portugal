@@ -6,4 +6,6 @@
 
 3 - Sem prejuízo do limite global fixado nos termos do n.º 1, o montante dos empréstimos de poupança-emigrante não pode exceder o dobro do saldo ou dos saldos das contas-emigrante do mesmo titular.
 
-4 - A formalização de qualquer empréstimo deve ser comunicada pelas instituições mutuantes ao Banco de Portugal no prazo de cinco dias úteis, para efeitos de fiscalização do cumprimento do estabelecido no n.º 1, aplicando-se o disposto no artigo 16.º relativamente a quaisquer empréstimos que ultrapassem os limites estabelecidos no mesmo n.º 1.
+4 - A formalização dos empréstimos de poupança-emigrante deve ser comunicada ao Banco de Portugal pelas instituições mutuantes, para efeitos de fiscalização do cumprimento do limite estabelecido no n.º 1, nos termos definidos para a centralização de riscos de crédito, aplicando-se o disposto no artigo 16.º relativamente a quaisquer empréstimos que ultrapassem aquele limite.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 99/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2003-533474), em vigor a partir de 2003-05-18

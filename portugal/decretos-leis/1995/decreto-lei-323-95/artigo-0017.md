@@ -10,4 +10,6 @@
 
 5 - Sem prejuízo do disposto no número anterior, os saldos das contas relativos a valores provenientes do exterior podem, no mesmo prazo, ser transferidos para o crédito das contas-emigrante previstas no presente diploma, mantendo-se as condições anteriormente acordadas.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2003-533474), em vigor a partir de 2003-05-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/96 - Diário da República n.º 127/1996, Série I-A de 1996-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-1996-444688), em vigor a partir de 1996-06-05, produz efeitos a partir de 1995-12-04

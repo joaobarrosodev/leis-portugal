@@ -10,6 +10,8 @@ c) Os trabalhadores temporários que, pela legislação do país de acolhimento,
 
 d) Os portugueses trabalhadores do mar que se encontrem fora de Portugal ao serviço de barcos estrangeiros e que num período de 12 meses permaneçam no exercício dessa actividade pelo menos por 6 meses, consecutivos ou interpolados;
 
-e) Os cidadãos portugueses residentes no território de Macau por um período mínimo de seis meses e que ali exerçam funções públicas ou qualquer outra actividade remunerada;
+e) [Revogado]
 
 f) Os pensionistas e reformados que tenham sido emigrantes portugueses, bem como os respectivos cônjuges, ou que vivam em condições análogas às dos cônjuges, todos desde que aufiram pensões ou rendimentos similares pagos pelo país de imigração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2003 - Diário da República n.º 110/2003, Série I-A de 2003-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2003-533474), em vigor a partir de 2003-05-18
