@@ -10,72 +10,18 @@ Assim:
 
 Manda o Governo, pelo Ministro do Equipamento, do Planeamento e da Administração do Território, nos termos do disposto no n.º 1 do artigo 9.º do [Decreto-Lei n.º 207/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1992-233310), de 2 de Outubro, o seguinte:
 
-1.º A utilização de cada bloco de frequências atribuído para o acesso fixo via rádio fica sujeita ao pagamento de taxas anuais constantes do quadro seguinte:
+1.º (Revogado.)
 
-[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/1999/06/146b01/00020002.pdf)
+> Revogado pelo/a [Portaria n.º 1062/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1062-2004-625179), publicado em 2004-08-25, com efeitos a partir de 2004-01-01.
 
-Zona A: integra os concelhos das seguintes unidades de nível 3 da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS), estabelecida pelo [Decreto-Lei n.º 46/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1989-611345), de 15 de Fevereiro, na redacção dada pelo [Decreto-Lei n.º 163/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), de 13 de Maio:
+> Alterado pelo/a [Portaria n.º 149-B/2004](https://diariodarepublica.pt/dr/detalhe/portaria/149-b-2004-693832), publicado em 2004-02-12.
 
-Minho-Lima;
+2.º (Revogado.)
 
-Cávado;
+3.º (Revogado.)
 
-Ave;
+4.º (Revogado.)
 
-Tâmega;
-
-Entre Douro e Vouga;
-
-Douro;
-
-Alto Trás-os-Montes;
-
-Pinhal Interior Norte;
-
-Pinhal Interior Sul;
-
-Dão-Lafões;
-
-Baixo Alentejo;
-
-Região Autónoma dos Açores;
-
-Região Autónoma da Madeira.
-
-Zona B: integra os concelhos das seguintes unidades de nível 3 da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS), estabelecida pelo [Decreto-Lei n.º 46/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1989-611345), de 15 de Fevereiro, na redacção dada pelo [Decreto-Lei n.º 163/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), de 13 de Maio:
-
-Baixo Vouga;
-
-Baixo Mondego;
-
-Pinhal Litoral;
-
-Serra da Estrela;
-
-Beira Interior Norte;
-
-Beira Interior Sul;
-
-Cova da Beira;
-
-Oeste;
-
-Médio Tejo;
-
-Lezíria do Tejo;
-
-Alentejo Litoral;
-
-Alto Alentejo;
-
-Alentejo Central.
-
-2.º As taxas anuais fixadas nos termos do número anterior são pagas antecipadamente no mês de Janeiro, salvo se outra data for fixada pelo Instituto das Comunicações de Portugal (ICP).
-
-3.º Se a atribuição das frequências tiver início no decurso do ano civil, a taxa anual é devida apenas na quota-parte do número de meses que restam até ao final desse mesmo ano civil, considerando-se, para o efeito, toda a fracção de um mês como um mês completo.
-
-4.º As taxas previstas no n.º 1.º poderão ser revistas num prazo de dois anos.
-
-5.º As entidades licenciadas para a utilização de frequências para o acesso fixo via rádio ficam ainda sujeitas ao pagamento das demais taxas previstas para as radiocomunicações de uso público - serviço móvel terrestre -, constantes do tarifário dos serviços de radiocomunicações, nos termos do [Decreto-Lei n.º 207/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1992-233310), de 2 de Outubro.
+5.º (Revogado.)
 
 O Ministro do Equipamento, do Planeamento e da Administração do Território, João Cardona Gomes Cravinho, em 24 de Junho de 1999.
