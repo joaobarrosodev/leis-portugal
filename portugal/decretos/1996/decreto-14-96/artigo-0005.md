@@ -1,0 +1,3 @@
+###### Artigo 5.º — Compensação por perdas
+
+Os investidores de uma das Partes Contratantes que venham a sofrer perdas de investimentos no território da outra Parte Contratante em virtude de guerra ou outros conflitos armados, revolução, estado de emergência nacional e outros eventos considerados equivalentes pelo direito internacional não receberão dessa Parte Contratante tratamento menos favorável do que o concedido aos seus próprios investidores ou a investidores de terceiros Estados, consoante o que for mais provável, no que diz respeito à restituição, indemnizações ou outros factores pertinentes. As compensações daí resultantes deverão ser transferíveis livremente e sem demora em moeda convertível.
