@@ -14,6 +14,14 @@ Transferência
 
 O curso de bacharelato em Informática de Gestão, criado pela [Portaria n.º 547/90](https://diariodarepublica.pt/dr/detalhe/portaria/547-1990-575743), de 14 de Julho, na Escola Superior Agrária do Instituto Politécnico de Bragança, é transferido para a Escola Superior de Tecnologia e Gestão do mesmo Instituto.
 
+1.º-A
+
+Locais onde o curso é ministrado
+
+O curso pode ser ministrado em Bragança e em Mirandela.
+
+> Aditado pelo/a [Portaria n.º 369/96](https://diariodarepublica.pt/dr/detalhe/portaria/369-1996-406699), publicado em 1996-08-19.
+
 2.º
 
 Alteração
