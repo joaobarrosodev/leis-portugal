@@ -6,20 +6,44 @@ Geografia Física e Regional.
 
 2 - Duração normal do curso:
 
-Dois anos lectivos.
+2 anos lectivos.
 
-3 - Áreas e unidades de crédito necessárias à obtenção do curso:
+3 - Áreas científicas e unidades de crédito necessárias à obtenção do curso:
 
-a) Geomorfologia ... 6
+3.1 - Área de especialização em Geomorfologia:
 
-b) Climatologia ... 6
+Geomorfologia ... 12
 
-c) Geografia Regional ... 6
+Climatologia ... 3
 
-4 - Licenciatura a que se refere o n.º 1 do n.º 5.º:
+Geografia Regional ... 3
 
-a) Geografia.
+3.2 - Área de especialização em Climatologia:
 
-5 - Especialidade a que se refere o n.º 10.º:
+Climatologia ... 12
 
-a) Geografia Física.
+Geomorfologia ... 3
+
+Geografia Regional ... 3
+
+3.3 - Área de especialização em Geografia Regional:
+
+Geografia Regional ... 12
+
+Climatologia ... 3
+
+Geomorfologia ... 3
+
+4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+
+a) Geografia;
+
+b) Geologia.
+
+5 - Especialidades a que se refere o n.º 10.º:
+
+a) Geografia Física;
+
+b) Geografia Regional.
+
+> Alterado pelo/a [Portaria n.º 525/84](https://diariodarepublica.pt/dr/detalhe/portaria/525-1984-381725), publicado em 1984-07-28.

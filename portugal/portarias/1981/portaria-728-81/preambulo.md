@@ -58,7 +58,15 @@ VII) Filosofia e Cultura em Portugal;
 
 i) Geografia Humana e Planeamento Regional;
 
-j) Geografia Física e Regional.
+j) Geografia Física e Regional, com 3 áreas de especialização:
+
+a) Geomorfologia;
+
+b) Climatologia;
+
+c) Geografia Regional.
+
+> Alterado pelo/a [Portaria n.º 525/84](https://diariodarepublica.pt/dr/detalhe/portaria/525-1984-381725), publicado em 1984-07-28.
 
 2.º
 
