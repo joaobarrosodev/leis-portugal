@@ -10,7 +10,9 @@ Manda o Conselho da Revolução, pelo Chefe do Estado-Maior-General das Forças 
 
 (Alargamento do quadro do pessoal civil dos Serviços Sociais das Forças Armadas)
 
-O quadro do pessoal civil dos Serviços Sociais das Forças Armadas, aprovado pelo [Decreto-Lei n.º 225/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1976-501186), de 31 de Março, alterado pelo [Decreto-Lei n.º 307/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1977-251417), de 4 de Agosto, e pela [Portaria n.º 591/77](https://diariodarepublica.pt/dr/detalhe/portaria/591-1977-285931), de 19 de Setembro, é aumentado dos lugares constantes de mapa anexo ao presente diploma.
+O quadro de pessoal civil dos Serviços Sociais das Forças Armadas, aprovado pela [Portaria n.º 986/82](https://diariodarepublica.pt/dr/detalhe/portaria/986-1982-376188), de 20 de Outubro, é aumentado dos lugares constantes do mapa anexo ao presente diploma.
+
+> Alterado pelo/a [Portaria n.º 175/86](https://diariodarepublica.pt/dr/detalhe/portaria/175-1986-227429), publicado em 1986-05-03.
 
 2.º
 
