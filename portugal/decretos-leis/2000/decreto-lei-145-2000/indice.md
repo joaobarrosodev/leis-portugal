@@ -136,6 +136,8 @@
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ficha de informações](anexo-i/anexo.md)
 
 [Anexo II — Certificado de homologação](anexo-ii/anexo.md)
