@@ -6,7 +6,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Covelo do Gerês, município de Montalegre, com uma área de 730 ha.
+1.º - 1 - Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Covelo do Gerês, município de Montalegre, com uma área de 498,4375 ha.
+
+2 - Exceptuam-se os prédios delimitados na planta, que substitui a anexa à [Portaria n.º 754/95](https://diariodarepublica.pt/dr/detalhe/portaria/754-1995-465985).
+
+> Alterado pelo/a [Portaria n.º 647-E/96](https://diariodarepublica.pt/dr/detalhe/portaria/647-e-1996-253624), publicado em 1996-11-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores do Covelo do Gerês (registo no Instituto Florestal n.º 1.1327.93), com sede em Covelo do Gerês, Montalegre (processo n.º 1776 do Instituto Florestal).
 
@@ -30,4 +34,4 @@ Assinada em 28 de Junho de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/07/158b00/43674367.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/11/261b01/00040004.pdf)
