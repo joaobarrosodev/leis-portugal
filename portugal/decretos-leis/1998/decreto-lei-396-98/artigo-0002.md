@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Salvaguarda de interesses nacionais
 
-O exercício da actividade mencionada no artigo anterior está subordinado à salvaguarda dos interesses da defesa e da economia nacionais, à segurança e tranquilidade dos cidadãos e aos compromissos internacionais do Estado.
+A actividade de indústria de armamento é exercida em estrita subordinação à salvaguarda dos interesses da defesa e da economia nacionais, à segurança e tranquilidade dos cidadãos e aos compromissos internacionais do Estado.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 164/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/164-1999-570569), em vigor a partir de 1999-09-19

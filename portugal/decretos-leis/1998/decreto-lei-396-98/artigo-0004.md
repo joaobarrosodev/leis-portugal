@@ -6,8 +6,10 @@
 
 3 - O despacho de autorização é publicado no Diário da República.
 
-4 - O Ministro da Defesa Nacional pode delegar no Secretário de Estado da Defesa Nacional, com faculdade de subdelegação, a competência a que se refere o n.º 1 do presente artigo.
+4 - A competência a que se refere o n.º 1 só é delegável em membros do Governo.
 
 5 - A decisão de autorização para o acesso e exercício da actividade na indústria de armamento abrange a prática dos actos comerciais inerentes àquela actividade.
 
 6 - A celebração de escrituras públicas de constituição ou de alteração de estatutos de empresas que envolvam o exercício de indústria de armamento depende da autorização prevista no n.º 1 do presente artigo, sob pena de nulidade.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 164/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/164-1999-570569), em vigor a partir de 1999-09-19

@@ -8,4 +8,6 @@
 
 4 - Devem igualmente ser comunicados à DGAED os acordos parassociais entre sócios de empresas de indústria de armamento relativos ao exercício do direito de voto, sob pena de ineficácia.
 
-5 - O Ministro da Defesa Nacional pode delegar as competências previstas neste artigo no Secretário de Estado da Defesa Nacional, com faculdade de subdelegação.
+5 - As competências previstas no presente artigo só podem ser delegadas em membros do Governo.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 164/99 - Diário da República n.º 215/1999, Série I-A de 1999-09-14](https://diariodarepublica.pt/dr/detalhe/lei/164-1999-570569), em vigor a partir de 1999-09-19
