@@ -4,17 +4,19 @@
 
 2 - A Comissão Permanente de Concertação Social tem a seguinte composição:
 
-i) Seis membros do Governo, a designar por despacho do Primeiro-Ministro;
+i) Quatro membros do Governo, a designar por despacho do Primeiro-Ministro;
 
-ii) Três representantes, a nível de direcção, da Confederação Geral dos Trabalhadores Portugueses - Intersindical Nacional, um dos quais o seu coordenador;
+ii) Dois representantes, a nível de direcção, da Confederação Geral dos Trabalhadores Portugueses - Intersindical Nacional, um dos quais o seu secretário-geral;
 
-iii) Três representantes, a nível de direcção, da União Geral de Trabalhadores, um dos quais o seu secretário-geral;
+iii) Dois representantes, a nível de direcção, da União Geral de Trabalhadores, um dos quais o seu secretário-geral;
 
-iv) Dois representantes, a nível de direcção da Confederação dos Agricultores Portugueses, um dos quais o seu presidente;
+iv) O presidente da Confederação dos Agricultores Portugueses;
 
-v) Dois representantes, a nível de direcção, da Confederação do Comércio Português, um dos quais o seu presidente;
+v) O presidente da Confederação do Comércio e Serviços de Portugal;
 
-vi) Dois representantes, a nível de direcção, da Confederação da Indústria Portuguesa, um dos quais o seu presidente.
+vi) O presidente da Confederação da Indústria Portuguesa;
+
+vii) O presidente da Confederação do Turismo Português.
 
 3 - A Comissão Permanente de Concertação Social é presidida pelo Primeiro-Ministro ou por um ministro em quem ele delegar.
 
@@ -23,3 +25,5 @@ vi) Dois representantes, a nível de direcção, da Confederação da Indústria
 5 - Em matéria de concertação social, não carecem de aprovação pelo plenário as deliberações tomadas pela respectiva comissão especializada.
 
 6 - Compete à Comissão Permanente de Concertação Social aprovar o seu regulamento específico.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2003 - Diário da República n.º 116/2003, Série I-A de 2003-05-20](https://diariodarepublica.pt/dr/detalhe/lei/12-2003-531429)
