@@ -12,8 +12,10 @@ d) Cumpra as normas comunitárias relativas ao ambiente, higiene e bem-estar ani
 
 e) Não tenha beneficiado de ajudas no âmbito da medida n.º 1 do Programa AGRO.
 
-2 - Para candidaturas apresentadas até 31 de Dezembro de 2002, as condições referidas nas alíneas c) e d) do número anterior podem ser satisfeitas no prazo máximo de três anos a contar da data da celebração do contrato de atribuição de ajudas.
+2 - (Revogado.)
 
 3 - As condições previstas nas alíneas c), d) e e) do n.º 1 não se aplicam às candidaturas que recorram exclusivamente às ajudas previstas no capítulo III.
 
 4 - Ficam excluídas as explorações exclusivamente florestais.
+
+> Alterado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.

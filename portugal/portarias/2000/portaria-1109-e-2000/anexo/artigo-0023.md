@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Despesas já realizadas
 
-As despesas efectuadas a partir de 19 de Novembro de 1999 serão consideradas elegíveis, desde que os proponentes apresentem a respectiva candidatura no prazo de 60 dias contados a partir da data de entrada em vigor deste Regulamento.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480), publicado em 2003-10-13.
