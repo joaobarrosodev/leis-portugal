@@ -84,25 +84,25 @@
 
 #### SECÇÃO II — Carreiras de inspecção
 
-[Artigo 29.º — Pessoal técnico de inspecção](artigo-0029.md)
+[Artigo 29.º — Carreiras de inspector do trabalho](artigo-0029.md)
 
-[Artigo 30.º — Carreira de inspecção superior](artigo-0030.md)
+[Artigo 30.º — Carreira de inspector superior do trabalho](artigo-0030.md)
 
-[Artigo 31.º — Condições de ingresso e de acesso na carreira de inspecção superior](artigo-0031.md)
+[Artigo 31.º — Condições de ingresso e de acesso na carreira de inspector superior do trabalho](artigo-0031.md)
 
-[Artigo 32.º — Carreira de inspecção](artigo-0032.md)
+[Artigo 32.º — Carreira de inspector técnico do trabalho](artigo-0032.md)
 
-[Artigo 33.º — Condições de ingresso e acesso na carreira de inspecção](artigo-0033.md)
+[Artigo 33.º — Condições de acesso na carreira de inspector técnico do trabalho](artigo-0033.md)
 
-[Artigo 34.º — Admissão a estágio](artigo-0034.md)
+[Artigo 34.º — Carreira de inspector-adjunto do trabalho](artigo-0034.md)
 
-[Artigo 35.º — Conteúdo do exame médico](artigo-0035.md)
+[Artigo 35.º — Condições de acesso na carreira de inspector-adjunto do trabalho](artigo-0035.md)
 
-[Artigo 36.º — Regimes de estágio e do estagiário](artigo-0036.md)
+[Artigo 36.º — Estágio](artigo-0036.md)
 
 #### SECÇÃO III — Conteúdos funcionais
 
-[Artigo 37.º — Pessoal das carreiras de inspecção](artigo-0037.md)
+[Artigo 37.º — Conteúdo funcional](artigo-0037.md)
 
 [Artigo 38.º — Classificação de serviço](artigo-0038.md)
 
@@ -110,7 +110,7 @@
 
 [Artigo 39.º — Remunerações](artigo-0039.md)
 
-[Artigo 40.º — Suplemento mensal de risco](artigo-0040.md)
+[Artigo 40.º — Suplemento de função inspectiva](artigo-0040.md)
 
 [Artigo 41.º — Transportes](artigo-0041.md)
 

@@ -1,5 +1,7 @@
-###### Artigo 40.º — Suplemento mensal de risco
+###### Artigo 40.º — Suplemento de função inspectiva
 
-1 - Até ser dada execução ao disposto no artigo 12.º do [Decreto-Lei n.º 53-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-a-1998-438182), de 11 de Março, e sem prejuízo do preceituado no artigo 14.º, n.º 1, deste decreto-lei, o pessoal dirigente com competência inspectiva e o pessoal das carreiras de inspecção mantêm o direito a auferir o suplemento mensal de risco, no valor de 20% da respectiva remuneração base, criado pelo artigo 47.º do Estatuto da Inspecção Regional do Trabalho, aprovado em anexo ao [Decreto Regulamentar Regional n.º 19/97/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-1997-649480), de 17 de Setembro.
+1 - O pessoal das carreiras de inspecção e o pessoal dirigente ou equiparado nomeado para exercer funções de direcção sobre aquele pessoal têm direito a um suplemento de função inspectiva, para compensação dos ónus específicos inerentes ao seu exercício, no valor de 22,5% da respectiva remuneração de base.
 
-2 - Não tem direito ao suplemento mensal de risco o pessoal admitido em regime de estágio e durante o período em que o mesmo se mantiver.
+2 - O suplemento é abonado em 12 mensalidades e releva para os efeitos de aposentação, sendo considerado no cálculo da pensão pela forma prevista na alínea b) do n.º 1 do artigo 47.º do Estatuto da Aposentação.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 14/2002/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2002-635592), publicado em 2002-09-17.
