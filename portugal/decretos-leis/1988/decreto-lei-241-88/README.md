@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-07-07 | Decreto-Lei n.º 241/88 |
+| 1990-09-01 | Lei n.º 51/90 e mais 1 ato |

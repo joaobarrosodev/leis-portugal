@@ -34,7 +34,7 @@ Descrição dos limites
 
 16 - Estrada nacional n.º 268, desde a sua origem nas Alfambras até ao cruzamento com o caminho nas proximidades da Bordeira;
 
-17 - Caminho, desde o ponto anterior até a estrada nacional n.º 268, passando pela Vilariça e incluindo os aglomerados urbanos da Bordeira e da Vilariça;
+17 - Caminho, desde o ponto anterior até a estrada nacional n.º 268, passando pela Vilariça e incluindo os aglomerados urbanos da Bordeira e da Vilarinha;
 
 18 - Estrada nacional n.º 268, desde o ponto anterior até ao cruzamento com a estrada nacional n.º 125 em Vila do Bispo, incluindo o respectivo aglomerado urbano;
 
