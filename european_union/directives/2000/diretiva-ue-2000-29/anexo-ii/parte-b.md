@@ -1,0 +1,19 @@
+## PARTE B
+
+ORGANISMOS PREJUDICIAIS CUJAS INTRODUÇÃO E PROPAGAÇÃO EM CERTAS ZONAS PROTEGIDAS DEVEM SER PROIBIDAS QUANDO ESTIVEREM PRESENTES EM CERTOS VEGETAIS OU PRODUTOS VEGETAIS
+
+a) Insectos, ácaros e nemátodos, em qualquer fase de desenvolvimento
+
+>POSIÇÃO NUMA TABELA>
+
+b) Bactérias
+
+>POSIÇÃO NUMA TABELA>
+
+c) Fungos
+
+>POSIÇÃO NUMA TABELA>
+
+d) Vírus e organismos similares
+
+>POSIÇÃO NUMA TABELA>

@@ -1,0 +1,3 @@
+###### Artigo 22.º
+
+Em caso de aparecimento real ou de suspeita de aparecimento de organismos prejudiciais provocado pela sua introdução ou propagação na Comunidade, os Estados-Membros podem beneficiar de uma participação financeira por parte da Comunidade ao abrigo da "luta fitossanitária", nos termos dos artigos 23.o e 24.o, a fim de cobrir as despesas directamente relacionadas com as medidas necessárias, que foram tomadas ou estão previstas para lutar contra esses organismos prejudiciais com vista à sua erradicação ou, se esta não for possível, à sua contenção. Para o efeito, a Comissão propõe a inscrição das dotações adequadas no orçamento geral da União Europeia.
