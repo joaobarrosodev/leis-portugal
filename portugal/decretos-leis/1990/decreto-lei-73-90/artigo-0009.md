@@ -1,0 +1,37 @@
+###### Artigo 9.º — Regimes de trabalho
+
+1 - As modalidades de regime de trabalho dos médicos são as seguintes:
+
+a) Tempo completo;
+
+b) Dedicação exclusiva.
+
+2 - O trabalho em regime de tempo parcial poderá ser prestado nas situações e nos termos previstos na lei geral aplicável à função pública.
+
+3 - Ao regime de tempo completo e ao regime de dedicação exclusiva correspondem 35 horas de trabalho normal por semana, podendo os médicos das carreiras médicas hospitalar e de clínica geral em regime de dedicação exclusiva solicitar um horário de 42 horas de trabalho normal por semana.
+
+4 - O regime de dedicação exclusiva é incompatível com o desempenho de qualquer actividade profissional pública ou privada, incluindo o exercício de profissão liberal, sem prejuízo do disposto no Decreto-Lei n.º 312/84, de 26 de Setembro, ou o desempenho de funções docentes em escolas dependentes ou sob tutela do Ministério da Saúde, mediante autorização, nos termos da lei.
+
+5 - Os médicos em dedicação exclusiva devem apresentar no serviço ou estabelecimento onde exercem funções uma declaração de renúncia ao exercício das actividades incompatíveis.
+
+6 - O cumprimento do compromisso de renúncia referido no número anterior, bem como as consequências da sua violação, obedecerão ao disposto no Decreto-Lei n.º 1/83, de 3 de Janeiro, com as alterações decorrentes da aplicação do imposto sobre rendimentos das pessoas singulares (IRS).
+
+7 - Não envolve quebra de compromisso de renúncia a percepção de remunerações decorrentes de:
+
+a) Direitos de autor;
+
+b) Realização de conferências, palestras, cursos breves e outras actividades análogas;
+
+c) Actividades docentes previstas no n.º 4;
+
+d) Actividades privadas ou em regime de profissão liberal exercidas em instalações do respectivo serviço ou estabelecimento de saúde, nos termos do artigo 32.º deste diploma;
+
+e) Participação em órgãos consultivos de instituição com fins semelhantes àquela a que o médico pertença, desde que com a anuência prévia desta última e quando a forma de remuneração seja exclusivamente a de senhas de presença;
+
+f) Elaboração de estudos ou pareceres mandados executar por despacho do Ministro da Saúde ou no âmbito de comissões constituídas por sua nomeação;
+
+g) Actividades exercidas, quer no âmbito de contratos entre a instituição a que o médico pertence e outras entidades, públicas ou privadas, nacionais ou internacionais, quer no âmbito de projectos subsidiados por quaisquer dessas entidades, desde que se trate de actividades de responsabilidade da instituição e os encargos com as correspondentes remunerações sejam satisfeitos através de receitas provenientes dos referidos contratos ou subsídios, nos termos de regulamento aprovado pela própria instituição de saúde;
+
+h) Ajudas de custo;
+
+i) Despesas de deslocação.
