@@ -1,0 +1,16 @@
+# Portaria n.º 1223-A/91
+
+Define as regras aplicáveis à identificação dos processos crime
+
+- Identificador: `pt:dre:525984:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1991-162398012)
+- Registo no leis-portugal: `data/portugal/portarias/1991/portaria-1223-a-91.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1991-12-30 | Portaria n.º 1223-A/91 |
