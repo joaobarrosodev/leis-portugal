@@ -28,7 +28,7 @@ f) «Cerveja de fermentação láctica» - o produto correspondente à definiç�
 
 g) «Cerveja refermentada em garrafa» - o produto correspondente à definição do n.º 2.º que sofreu uma refermentação na garrafa, por adição de levedura apropriada e acondicionamento adequado.
 
-4.º As cervejas poderão ainda ser adicionadas de frutos, produtos hortícolas ou plantas aromáticas, ou dos respectivos sumos, concentrados ou extractos, até ao máximo de 10% em volume do produto final, bem como dos aromas legalmente autorizados.
+4.º As cervejas poderão ainda ser adicionadas de frutos, produtos hortícolas ou plantas aromatizadas, ou dos respectivos sumos, concentrados ou extractos, até ao máximo de 10% em volume do produto final, bem como dos aromas legalmente autorizados.
 
 5.º Sem prejuízo do disposto nos n.os 3.º e 4.º, as cervejas terão de apresentar as seguintes características:
 
@@ -96,4 +96,4 @@ h) O nome, a firma ou a denominação social e a morada do produtor, embalador, 
 
 Ministérios da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas.
 
-> Nota: [Artigo 8.º, Portaria n.º 91/2022 - Diário da República n.º 28/2022, Série I de 2022-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/91-2022-178859290) É permitida, durante um período de 18 meses a contar da data de entrada em vigor da presente portaria (2022-03-11), a comercialização de cerveja que cumpra os requisitos previstos na Portaria n.º 1/96, de 3 de janeiro.
+> Alterado pelo/a [Portaria n.º 180/96 - Diário da República n.º 125/1996, Série I-B de 1996-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/180-1996-445095), em vigor a partir de 1996-06-03
