@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-05-22 | Lei n.º 11/91 |
 | 1997-12-16 | Lei n.º 127/97 |
 | 1999-07-01 | Lei n.º 50/99 |
+| 2001-08-11 | Lei n.º 86/2001 |

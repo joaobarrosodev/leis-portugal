@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Regime de remunerações dos eleitos locais em regime de permanência](artigo-0007.md)
 
-[Artigo 8.º — Remunerações dos vereadores em regime de meio tempo](artigo-0008.md)
+[Artigo 8.º — Remunerações dos eleitos locais em regime de meio tempo](artigo-0008.md)
 
 [Artigo 9.º — Abonos aos titulares das juntas de freguesia](artigo-0009.md)
 
@@ -43,6 +43,10 @@
 [Artigo 18.º-A — Suspensão da reforma antecipada](artigo-0018-a.md)
 
 [Artigo 18.º-B — Termos da bonificação do tempo de serviço](artigo-0018-b.md)
+
+[Artigo 18.º-C — Aumento para efeitos de aposentação](artigo-0018-c.md)
+
+[Anexo 18.º-D — Bonificação de pensões](anexo-18-o-d/anexo.md)
 
 [Artigo 19.º — Subsídio de reintegração](anexo-18-o-d/artigo-0019.md)
 

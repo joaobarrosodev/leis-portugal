@@ -4,7 +4,9 @@
 
 a) Presidentes das câmaras municipais;
 
-b) Vereadores, em número e nas condições previstos na lei.
+b) Vereadores, em número e nas condições previstos na lei;
+
+c) Membros das juntas de freguesia em regime de tempo inteiro.
 
 2 - A câmara municipal poderá optar pela existência de vereadores em regime de meio tempo, correspondendo dois vereadores em regime de meio tempo a um vereador em regime de permanência.
 
@@ -23,3 +25,5 @@ d) Nas restantes freguesias: o presidente da junta, até 32 horas, e um membro, 
 5 - As entidades empregadoras dos eleitos locais referidos nos n.os 2, 3 e 4 do presente artigo têm direito à compensação dos encargos resultantes das dispensas.
 
 6 - Todas as entidades públicas e privadas estão sujeitas ao dever geral de cooperação para com os eleitos locais no exercício das suas funções.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 86/2001 - Diário da República n.º 185/2001, Série I-A de 2001-08-10](https://diariodarepublica.pt/dr/detalhe/lei/86-2001-522220), em vigor a partir de 2001-08-11
