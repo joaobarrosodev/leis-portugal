@@ -1,17 +1,51 @@
 ###### Artigo 48.º — Contrato de transmissão de direitos de habitação turística
 
-1 - Os contratos de transmissão de direitos de habitação turística são celebrados por escrito, em língua que o adquirente conheça, devendo a assinatura do alienante ser reconhecida notarialmente, salvo se este não intervier no exercício do comércio, caso em que se dispensa o referido reconhecimento.
+1 - Os contratos de transmissão de direitos de habitação turística são celebrados por escrito.
 
-2 - Os contratos a que se refere o número anterior ou os respectivos contratos-promessa devem mencionar, quando o alienante ou o promitente-alienante intervenham no exercício do comércio, sob pena de anulabilidade:
+2 - Aplica-se aos contratos de transmissão de direitos de habitação turística, com as necessárias adaptações, o disposto nos n.os 4 a 6 do artigo 11.º
 
-a) Os elementos a que se referem as alíneas a) a c), g) e j) a p) do n.º 2 do artigo 6.º;
+3 - Os contratos a que se refere o n.º 1, ou os respectivos contratos-promessa, devem mencionar, quando o vendedor ou o promitente-vendedor intervenham no exercício do comércio, sob pena de anulabilidade:
 
-b) Os elementos a que se referem as alíneas b), e), f) e g) do n.º 1 do artigo 13.º;
+a) Os elementos a que se referem as alíneas c), d), g) e p) a t) do n.º 2 do artigo 5.º;
+
+b) Os elementos a que se referem as alíneas a) a h) e j) do n.º 2 do artigo 11.º, com as necessárias adaptações;
 
 c) A indicação das garantias prestadas para cumprir o disposto no artigo 52.º;
 
 d) A indicação explícita de que o direito a que se refere o contrato não constitui um direito real;
 
-e) A indicação e enunciação, no espaço imediatamente anterior ao destinado a assinaturas, do direito de resolução previsto no artigo seguinte.
+e) A indicação e enunciação, no espaço imediatamente anterior ao destinado a assinaturas, do direito de resolução previsto no n.º 1 do artigo seguinte;
 
-3 - O cumprimento do disposto nas alíneas a) e b) do número anterior pode fazer-se mediante entrega ao adquirente ou ao promitente-adquirente de documento complementar, observando-se, com as necessárias adaptações, o disposto no n.º 2 do artigo 13.º e no artigo 14.º
+f) Se o vendedor não for o proprietário das casas ou empreendimentos previstos no artigo 45.º ou alguém que actue devidamente mandatado para o representar nos termos previstos no número seguinte, deve ainda juntar a autorização prevista nos números seguintes.
+
+4 - A comercialização de direitos de habitação turística por quem não seja proprietário das casas ou empreendimentos previstos no artigo 45.º, ou por quem actue devidamente mandatado para o efeito por mediação, agenciamento, cessão ou outras formas afins, depende de autorização a conceder pela Direcção-Geral do Turismo.
+
+5 - A concessão da autorização prevista no número anterior depende da observância pelos requerentes dos seguintes requisitos:
+
+a) Ser um estabelecimento individual de responsabilidade limitada, cooperativa ou sociedade comercial;
+
+b) Garantir o gozo pleno dos direitos de habitação turística objecto do contrato de transmissão durante o seu período de duração;
+
+c) Comprovação da idoneidade comercial dos titulares, administradores ou gerentes do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial.
+
+6 - Para efeitos do disposto na alínea c) do número anterior, não são consideradas comercialmente idóneas as pessoas relativamente às quais se verifique:
+
+a) A proibição legal do exercício do comércio;
+
+b) A inibição do exercício do comércio por ter sido declarada a sua falência ou insolvência enquanto não for levantada a inibição e decretada a sua reabilitação;
+
+c) Terem sido titulares, gerentes ou administradores de um estabelecimento individual de responsabilidade limitada, de uma cooperativa ou de uma sociedade comercial, punida com três ou mais coimas, desde que lhe tenha sido aplicada a sanção de interdição do exercício da actividade.
+
+7 - Para efeitos do disposto no n.º 4, o vendedor deve apresentar na Direcção-Geral do Turismo um requerimento instruído com os seguintes elementos:
+
+a) Certidão da escritura pública de constituição do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial;
+
+b) Certidão do registo comercial definitivo do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial;
+
+c) Certidão que ateste que o estabelecimento individual de responsabilidade limitada, a cooperativa ou a sociedade não é devedora ao Estado de quaisquer contribuições, impostos ou outras importâncias ou que o pagamento das mesmas está formalmente assegurado;
+
+d) Certidão que ateste que o estabelecimento individual de responsabilidade limitada, a cooperativa ou a sociedade tem a situação regularizada para com a segurança social;
+
+e) Cópia dos contratos celebrados entre o vendedor e o ou os proprietários das unidades de alojamento sujeitas ao regime dos direitos de habitação turística, que garantam o gozo pleno dos direitos objecto do contrato ou contrato-promessa de transmissão desses direitos, pelo período de duração neles previstos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

@@ -30,4 +30,4 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 18/93, de 14 de Junho, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Artigo 182.º, Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595) Aos processos de contraordenação pendentes até ao dia 28 de julho de 2021 (data da entrada em vigor do Decreto-Lei n.º 9/2021) aplica-se o regime que, em concreto, se afigure mais favorável ao arguido. A estes é igualmente aplicável a possibilidade de pagamento voluntário da coima nos termos previstos no artigo 47.º do RJCE, independentemente do montante máximo da coima aplicável.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

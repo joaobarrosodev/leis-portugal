@@ -2,22 +2,54 @@
 
 1 - Do certificado predial devem constar:
 
-a) A data e o cartório em que foi celebrada a escritura pública de constituição do direito real de habitação periódica;
+a) A data e o cartório notarial em que foi celebrada a escritura pública de constituição do direito real de habitação periódica;
 
-b) Os elementos do título constitutivo referidos nas alíneas a) e b) do n.º 2 do artigo 6.º;
+b) Os elementos do título de constituição do direito real de habitação periódica referidos nas alíneas a) a c) do n.º 2 do artigo 5.º;
 
 c) A identificação do titular do direito;
 
-d) A identificação da unidade de alojamento e a indicação do início e termo do período de utilização da mesma;
+d) A identificação da unidade de alojamento e o tipo e classificação do empreendimento turístico;
 
-e) A duração do direito;
+e) A capacidade máxima da unidade de alojamento;
 
-f) O valor relativo do direito de acordo com o disposto na alínea i) do n.º 2 do artigo 6.º;
+f) A indicação exacta do período durante o qual o direito objecto do contrato pode ser exercido e a duração do regime instituído;
 
-g) Os ónus ou encargos existentes.
+g) A indicação dos ónus ou encargos existentes.
 
-2 - O certificado predial mencionará a seguir aos elementos referidos no número anterior a existência do documento previsto pelo artigo 13.º, devendo ainda indicar que aqueles elementos são completados pelos constantes desse documento.
+2 - O certificado predial deve mencionar a seguir aos elementos previstos no número anterior a existência de um documento complementar que contenha os seguintes elementos:
 
-3 - No espaço do certificado imediatamente anterior ao destinado a assinaturas constará a menção de que nos contratos de alienação do direito real de habitação periódica em que o alienante intervenha no exercício do comércio ou tenha recorrido à mediação e o adquirente seja uma pessoa singular actuando fora do âmbito da sua actividade profissional, tem este o direito de resolver o contrato, no prazo de 14 dias a contar da data em que lhe for entregue o certificado predial, salvo se a aquisição tiver sido precedida de contrato-promessa.
+a) A menção das informações previstas no n.º 2 do artigo 9.º;
 
-4 - O modelo do certificado predial será aprovado por despacho conjunto dos Ministros da Justiça e do Comércio e Turismo.
+b) A data a partir da qual o adquirente pode exercer o direito objecto do contrato;
+
+c) O valor relativo do direito, de acordo com o disposto na alínea n) do n.º 2 do artigo 5.º;
+
+d) A indicação de que a aquisição do direito real de habitação periódica não acarreta quaisquer despesas, encargos ou obrigações para além dos estipulados no contrato;
+
+e) A indicação dos encargos legais obrigatórios, nomeadamente os impostos ou taxas que o adquirente tenha de suportar;
+
+f) O valor da prestação periódica devida pelo titular do direito real de habitação periódica;
+
+g) A possibilidade de participar ou não num sistema de troca e ou de revenda do direito real de habitação periódica, bem como os eventuais custos quando o sistema de troca e ou de revenda seja organizado pelo vendedor ou por terceiro por este designado, mencionando-se expressamente que a venda desse direito não é assegurada a um preço ou dentro de um período de tempo determinado;
+
+h) A descrição especificada dos móveis e utensílios que constituem o equipamento da unidade de alojamento a que se refere o direito;
+
+i) A declaração do proprietário do empreendimento turístico que ateste que este foi ou será construído de acordo com o regime jurídico da instalação e do funcionamento dos empreendimentos turísticos, aprovado pelo Decreto-Lei n.º 167/97, de 4 de Julho, e que obedece aos requisitos das instalações, classificação e funcionamento previstos nos regulamentos a que se refere o n.º 3 do artigo 1.º daquele diploma;
+
+j) A identificação da entidade responsável pela exploração e administração do empreendimento;
+
+l) Os mecanismos adoptados com vista à participação do adquirente na administração do empreendimento;
+
+m) A indicação das garantias prestadas para cumprir o disposto nos artigos 15.º e 31.º
+
+3 - Os elementos previstos no número anterior fazem parte integrante do contrato e completam os elementos previstos no n.º 1, devendo o adquirente declarar por escrito ter recebido aquele documento e compreendido o seu teor.
+
+4 - O certificado predial e o documento complementar devem estar redigidos de forma clara e precisa, com caracteres facilmente legíveis, em português, devendo ser entregue pelo vendedor ao adquirente uma tradução, efectuada nos termos da lei notarial, para, de entre as línguas oficiais da União Europeia, a ou uma das línguas do Estado membro de residência do adquirente ou, se este assim o preferir, a ou uma das línguas do Estado membro de que ele é nacional.
+
+5 - No espaço do certificado predial imediatamente anterior ao destinado a assinaturas deve constar a menção de que nos contratos de alienação do direito real de habitação periódica o adquirente pode resolver o contrato, sem indicar o motivo e sem quaisquer encargos, no prazo de 10 dias úteis a contar da data em que lhe for entregue o certificado predial, salvo se a aquisição tiver sido precedida de contrato-promessa.
+
+6 - No espaço previsto no número anterior, o adquirente deve ainda declarar ter recebido a tradução do certificado e do documento complementar, que constitui parte integrante do contrato para todos os efeitos legais.
+
+7 - O modelo do certificado predial é aprovado por despacho conjunto dos Ministros da Economia e da Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

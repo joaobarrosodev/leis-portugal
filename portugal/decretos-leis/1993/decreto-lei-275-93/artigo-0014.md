@@ -1,5 +1,5 @@
-###### Artigo 14.º — Inclusão no contrato de transmissão
+###### Artigo 14.º — Sinal ou antecipação do pagamento
 
-1 - O conteúdo do documento complementar integra o contrato de transmissão do direito real de habitação periódica, devendo o adquirente declarar por escrito ter recebido aquele documento e compreendido o seu teor.
+Antes do termo do prazo para o exercício do direito de resolução previsto no n.º 1 do artigo 16.º é proibido efectuar pagamentos ou receber qualquer quantia, como forma de pagamento, ou com qualquer outro objectivo directa ou indirectamente relacionado com o negócio jurídico a celebrar.
 
-2 - A falta de entrega atempada do documento complementar, a sua incompletude e a falta da declaração exigida pelo número anterior tornam o contrato anulável e são fundamento de responsabilidade do alienante.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23

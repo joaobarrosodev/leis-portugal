@@ -12,19 +12,19 @@
 
 [Artigo 3.º — Duração](artigo-0003.md)
 
-[Artigo 4.º — Titularidade](artigo-0004.md)
+[Artigo 4.º — Condições de exploração do empreendimento no regime de direito real de habitação periódica](artigo-0004.md)
 
-[Artigo 5.º — Condições de exploração do empreendimento no regime do direito real de habitação periódica](artigo-0005.md)
+[Artigo 5.º — Autorização pela Direcção-Geral do Turismo](artigo-0005.md)
 
 #### Secção II — Constituição
 
-[Artigo 6.º — Autorização pela Direcção-Geral do Turismo](artigo-0006.md)
+[Artigo 6.º — Constituição do direito real de habitação periódica](artigo-0006.md)
 
-[Artigo 7.º — Constituição do direito real de habitação periódica](artigo-0007.md)
+[Artigo 7.º — Modificação do título de constituição do direito real de habitação periódica](artigo-0007.md)
 
-[Artigo 8.º — Modificação do título constitutivo](artigo-0008.md)
+[Artigo 8.º — Registo](artigo-0008.md)
 
-[Artigo 9.º — Registo](artigo-0009.md)
+[Artigo 9.º — Documento informativo](artigo-0009.md)
 
 #### Secção III — Do certificado predial
 
@@ -38,7 +38,7 @@
 
 [Artigo 13.º — Documento complementar](artigo-0013.md)
 
-[Artigo 14.º — Inclusão no contrato de transmissão](artigo-0014.md)
+[Artigo 14.º — Sinal ou antecipação do pagamento](artigo-0014.md)
 
 [Artigo 15.º — Caução](artigo-0015.md)
 
@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Direito de resolução e caução](artigo-0019.md)
 
-[Artigo 20.º — Irrenunciabilidade](artigo-0020.md)
+[Artigo 20.º — Irrenunciabilidade e nulidade](artigo-0020.md)
 
 #### Secção V — Direitos e deveres dos titulares de direitos reais de habitação períodica
 
@@ -144,8 +144,12 @@
 
 [Artigo 59.º — Destino das coimas](artigo-0059.md)
 
-[Artigo 60.º — Aplicação no tempo](artigo-0060.md)
+### Capítulo IV — Disposições finais e transitórias
+
+[Artigo 60.º — Aplicação no tempo e no espaço](artigo-0060.md)
 
 [Artigo 61.º — Isenção de sisa](artigo-0061.md)
 
 [Artigo 62.º — Norma revogatória](artigo-0062.md)
+
+[Assinatura](assinatura.md)

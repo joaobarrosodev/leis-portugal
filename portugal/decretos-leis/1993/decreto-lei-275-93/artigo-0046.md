@@ -1,11 +1,17 @@
 ###### Artigo 46.º — Requisitos
 
-1 - Os direitos de habitação turística só podem constituir-se desde que os empreendimentos se encontrem em funcionamento e se verifiquem as condições previstas no artigo 5.º, estando a exploração nesse regime sujeita a autorização pela Direcção-Geral do Turismo.
+1 - Sem prejuízo do disposto no número seguinte, os direitos de habitação turística só podem constituir-se desde que os empreendimentos se encontrem em funcionamento e se verifiquem, com as necessárias adaptações, as condições previstas no artigo 4.º, estando a exploração nesse regime sujeita a autorização da Direcção-Geral do Turismo.
 
-2 - O pedido de autorização deve ser apresentado na Direcção-Geral do Turismo e instruído com o seguinte:
+2 - Quando uma mesma entidade ou grupo empresarial é simultaneamente proprietário e explorador de um hotel da mesma categoria ou de categoria superior à do empreendimento turístico onde se integram as unidades de alojamento sujeitas ao regime dos direitos de habitação turística e os dois empreendimentos se integrem no mesmo conjunto urbanístico, os quartos do hotel podem ser contabilizados para o efeito da percentagem prevista na alínea b) do n.º 1 do artigo 4.º, aplicável aos direitos de habitação turística, por força do disposto no número anterior.
 
-a) Documento que contenha os elementos previstos no n.º 2 do artigo 6.º, com as devidas adaptações;
+3 - O pedido de autorização deve ser apresentado na Direcção-Geral do Turismo e instruído com o seguinte:
 
-b) Cópia do documento que autoriza a abertura do empreendimento;
+a) Documento que contenha, com as necessárias adaptações, os elementos previstos no n.º 2 do artigo 5.º;
 
-c) Se o requerente não for o proprietário do empreendimento, documento que o legitime a constituir direitos de habitação turística.
+b) Cópia da licença de utilização turística do empreendimento turístico ou da licença de utilização para casas ou empreendimentos de turismo no espaço rural;
+
+c) Se o requerente não for o proprietário da casa ou empreendimento, previstos na alínea anterior, documento que o legitime a constituir direitos de habitação turística.
+
+4 - As unidades de alojamento das casas e empreendimentos previstos no n.º 1 do artigo anterior não se consideram retiradas da exploração de serviços de alojamento turístico pelo facto de se encontrarem sujeitas ao regime do direito de habitação turística.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23
