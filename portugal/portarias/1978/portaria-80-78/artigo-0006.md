@@ -27,3 +27,5 @@ g) Académicos jubilados.
 § 6.º Poderão ser eleitos académicos de mérito até dois académicos efectivos que hajam prestado altos serviços à arte portuguesa ou à Academia, os quais continuarão a preencher lugar no quadro de efectivos, a menos que sejam abrangidos pelo artigo 14.º
 
 § 7.º Os académicos efectivos ou correspondentes nacionais passam a académicos jubilados nas circunstâncias definidas pelo artigo 15.º
+
+> Alterado pelo/a [Portaria n.º 297/99 - Diário da República n.º 99/1999, Série I-B de 1999-04-28](https://diariodarepublica.pt/dr/detalhe/portaria/297-1999-531462), em vigor a partir de 1999-05-03
