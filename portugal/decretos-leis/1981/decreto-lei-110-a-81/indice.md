@@ -28,6 +28,8 @@
 
 [Artigo 7.º-B](artigo-0007-b.md)
 
+[Artigo 7.º-C](artigo-0007-c.md)
+
 ### Capítulo II — Remunerações acessórias
 
 [Artigo 8.º](artigo-0008.md)
