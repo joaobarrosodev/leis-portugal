@@ -13,3 +13,5 @@ De todas as operações referidas no artigo anterior será lavrada uma acta onde
 Das sentenças do auditor administrativo, que serão imediatamente comunicadas ao presidente da câmara ou administrador do bairro, não haverá recurso.
 
 § 5.º As sentenças dos auditores de que resulte qualquer modificação às decisões do presidente da câmara ou vereador seu delegado ou do administrador do bairro serão imediatamente comunicadas por aquelas autoridades aos presidentes das juntas de freguesia a que respeitem, a fim de lhes darem, cumprimento.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

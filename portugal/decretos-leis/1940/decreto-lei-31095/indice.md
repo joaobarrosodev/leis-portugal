@@ -96,11 +96,11 @@
 
 #### Secção I — Composição
 
-[Artigo 16.º — Compõem o conselho municipal:](anexo-codigo-administrativo/artigo-0016.md)
+[Artigo 16.º](anexo-codigo-administrativo/artigo-0016.md)
 
 [Artigo 17.º](anexo-codigo-administrativo/artigo-0017.md)
 
-[Artigo 18.º — Não podem ser eleitos ou por qualquer modo designados para fazer parte do conselho municipal:](anexo-codigo-administrativo/artigo-0018.md)
+[Artigo 18.º](anexo-codigo-administrativo/artigo-0018.md)
 
 [Artigo 19.º](anexo-codigo-administrativo/artigo-0019.md)
 
@@ -154,7 +154,7 @@
 
 [Artigo 40.º](anexo-codigo-administrativo/artigo-0040.md)
 
-[Artigo 41.º — Perdem o mandato os vereadores:](anexo-codigo-administrativo/artigo-0041.md)
+[Artigo 41.º](anexo-codigo-administrativo/artigo-0041.md)
 
 [Artigo 42.º](anexo-codigo-administrativo/artigo-0042.md)
 
@@ -764,7 +764,7 @@
 
 [Artigo 284.º](anexo-codigo-administrativo/artigo-0284.md)
 
-[Artigo 285.º — São órgãos da administração provincial:](anexo-codigo-administrativo/artigo-0285.md)
+[Artigo 285.º](anexo-codigo-administrativo/artigo-0285.md)
 
 [Artigo 286.º](anexo-codigo-administrativo/artigo-0286.md)
 
@@ -886,7 +886,7 @@
 
 [Artigo 330.º](anexo-codigo-administrativo/artigo-0330.md)
 
-[Artigo 331.º — nhar fielmente as funções que me são confiadas».](anexo-codigo-administrativo/artigo-0331.md)
+[Artigo 331.º](anexo-codigo-administrativo/artigo-0331.md)
 
 [Artigo 332.º](anexo-codigo-administrativo/artigo-0332.md)
 
@@ -990,11 +990,11 @@
 
 [Artigo 372.º](anexo-codigo-administrativo/artigo-0372.md)
 
-[Artigo 373.º — À inspecção a exercer pelo Ministério do Interior competirá:](anexo-codigo-administrativo/artigo-0373.md)
+[Artigo 373.º](anexo-codigo-administrativo/artigo-0373.md)
 
 [Artigo 374.º](anexo-codigo-administrativo/artigo-0374.md)
 
-[Artigo 375.º — Em matéria de inspecção administrativa, compete aos governadores civis:](anexo-codigo-administrativo/artigo-0375.md)
+[Artigo 375.º](anexo-codigo-administrativo/artigo-0375.md)
 
 [Artigo 376.º](anexo-codigo-administrativo/artigo-0376.md)
 

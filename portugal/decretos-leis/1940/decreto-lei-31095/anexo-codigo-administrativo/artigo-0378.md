@@ -15,3 +15,5 @@ Os corpos administrativos podem ser dissolvidos pelo Govêrno:
 6.º Quando não apresentem a julgamento, nos prazos legais, as respectivas contas, por facto que lhes seja imputável, apurado em inquérito.
 
 § único. Nos casos dos n.os 3.º e 4.º os corpos administrativos só podem ser dissolvidos depois de ouvidos por escrito.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

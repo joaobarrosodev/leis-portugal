@@ -15,3 +15,5 @@ São órgãos consultivos da administração municipal:
 6.º Outras comissões ou conselhos, permanentes ou transitórios, criados por deliberação da câmara e com a composição por esta determinada, para fins relativos ao exercício das atribuïções municipais.
 
 § único. As comissões ou conselhos consultivos instituídos pela câmara serão sempre presididos por um vereador nomeado pelo presidente, salvo em Lisboa e no Pôrto, onde a presidência poderá ser confiada a um director de serviços.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

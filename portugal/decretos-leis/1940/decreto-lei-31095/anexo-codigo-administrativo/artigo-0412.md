@@ -8,4 +8,6 @@ O governador civil não poderá ser, sem prévia autorização do Govêrno, dema
 
 § 3.º Concedida a autorização exigida neste artigo, o governador civil fica desde logo suspenso do exercício das suas funções.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 74/75 - Diário do Governo n.º 44/1975, Série I de 1975-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1975-160128), em vigor a partir de 1975-02-21

@@ -14,4 +14,6 @@ Estabelecido o regime de tutela, será a gerência dos interesses municipais, pa
 
 § 6.º Durante o período de tutela a competência do conselho municipal ou do distrito será exercida pelo governador civil, com recurso para o Ministro do Interior.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

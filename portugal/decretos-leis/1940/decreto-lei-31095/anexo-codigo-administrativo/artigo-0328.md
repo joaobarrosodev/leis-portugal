@@ -9,3 +9,5 @@ Os corpos administrativos constituem-se nas datas fixadas neste Código, entram 
 § 3.º Sempre que o magistrado instalador suscite a questão da validade da eleição de algum ou alguns vogais, submetê-la-á, após a constituïção do corpo administrativo, a julgamento dêste. Da deliberação tomada cabe recurso contencioso, que poderá ser interposto pelo referido magistrado administrativo ou pelo interessado, sem prejuízo dos recursos interpostos no processo eleitoral.
 
 § 4.º Se ao magistrado instalador parecer ilegal a eleição de todos ou da maioria dos vogais do corpo administrativo, continuarão em exercício os que serviam à data da eleição e será o processo eleitoral remetido, dentro de vinte e quatro horas, ao agente do Ministério Público junto da competente auditoria administrativa, a fim de, com promoção dêste magistrado, serem decididas pelo auditor, no prazo de trinta dias, as dúvidas suscitadas.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

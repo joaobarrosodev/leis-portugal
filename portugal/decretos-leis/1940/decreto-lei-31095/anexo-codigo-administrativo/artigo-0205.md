@@ -13,3 +13,5 @@ A inscrição no recenseamento terá lugar oficiosamente ou por via de requerime
 § 3.º Os requerimentos a que se refere o parágrafo anterior serão dirigidos ou apresentados ao presidente da junta de freguesia, indicando, além do nome, a idade, estado, profissão e morada das pessoas cuja inscrição se pretende e declarando ou confirmando a declaração, feita pelo recenseando, de que é sua intenção permanecer na freguesia.
 
 § 4.º Qualquer chefe de família poderá recorrer da inscrição, ou da falta desta, para o presidente da câmara e da decisão dêste para o auditor administrativo.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

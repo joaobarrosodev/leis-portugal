@@ -46,4 +46,6 @@ Para o desempenho das suas atribuïções, compete às juntas de freguesia:
 
 § 4.º São aplicáveis às juntas de freguesia as disposições dos artigos 53.º e 54.º, salvo, quanto ao primeiro, no que respeita à afixação dos regulamentos e posturas em todas as freguesias do concelho.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 77/74 - Diário do Governo n.º 52/1974, Série I de 1974-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1974-412775)

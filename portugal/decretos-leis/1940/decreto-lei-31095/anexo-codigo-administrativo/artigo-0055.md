@@ -34,6 +34,8 @@ Carecem de aprovação do conselho municipal, para se tornarem executórias, as 
 
 § 6.º Quanto à matéria dos §§ 1.º e 2.º, considerar-se á aprovada a deliberação se, dentro do prazo de trinta dias, contados da data da entrada do processo, devidamente organizado, no Ministério a que tenha sido solicitada a aprovação, não fôr publicada portaria concedendo-a ou negando-a.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 48890 - Diário do Governo n.º 53/1969, Série I de 1969-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48890-1969-525232)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 2102 - Diário do Governo n.º 57/1960, Série I de 1960-03-10](https://diariodarepublica.pt/dr/detalhe/lei/2102-1960-281861)

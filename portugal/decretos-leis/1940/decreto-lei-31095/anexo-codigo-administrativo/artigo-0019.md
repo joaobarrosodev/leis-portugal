@@ -13,3 +13,5 @@ As funções de vogal do conselho municipal são obrigatórias e gratuitas.
 § 2.º O pedido de escusa por motivo de idade deverá ser feito até vinte dias depois da data marcada para a posse.
 
 § 3.º O pedido de escusa por moléstia crónica poderá ser feito a todo o tempo, devendo ser instruído com atestado médico comprovativo.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

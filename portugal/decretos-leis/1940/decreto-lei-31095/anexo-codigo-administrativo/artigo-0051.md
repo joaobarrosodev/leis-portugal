@@ -97,3 +97,5 @@ Para o desempenho das suas atribuïções, compete às câmaras:
 § 4.º As deliberações definitivas sôbre obras de saneamento, abastecimento e distribuïção de águas, esgotos, construção, ampliação e remodelação de cemitérios e outras do carácter sanitário só podem ser tomadas precedendo parecer favorável do Conselho Superior de Higiene, que será pedido sôbre o respectivo projecto.
 
 § 5.º As deliberações definitivas sôbre obras de construção de matadouros e apetrechamento dêstes só podem ser tomadas precedendo aprovação dada ao respectivo projecto pela Direcção Geral dos Serviços Pecuários.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

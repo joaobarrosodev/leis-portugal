@@ -8,4 +8,6 @@ Depois de votarem as entidades a que se refere o artigo anterior, um dos secret�
 
 § 3.º Nos casos a que se refere o parágrafo anterior a admissão dos eleitores far-se-á até às 15 horas, ou, se o número de eleitores inscritos for superior a 1:000, até às 17 horas. Depois destas horas apenas podem votar os eleitores então presentes.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a [Decreto-Lei n.º 37994 - Diário do Governo n.º 203/1950, Série I de 1950-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37994-1950-487514)

@@ -35,3 +35,5 @@ Na sua função de orientar e coordenar a acção municipal e de executar as del
 § 1.º As câmaras poderão autorizar genèricamente os seus presidentes a representar o município em todos os pleitos que contra êle forem propostos e a constituir advogado; em qualquer caso, as deliberações sôbre a intervenção em juízo autorizam a representação em 1.ª instância e nos tribunais de recurso, até julgamento definitivo da questão.
 
 § 2.º O presidente da câmara pode delegar no chefe da secretaria a assinatura da correspondência de mero expediente.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

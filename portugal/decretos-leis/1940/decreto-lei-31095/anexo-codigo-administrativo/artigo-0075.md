@@ -10,6 +10,10 @@ As funções de presidente da câmara nos concelhos de Lisboa e Porto, nos de 1.
 
 § 4.º Aos vice-presidentes das câmaras que exerçam a presidência na vacatura da função ou durante impedimento de carácter permanente do presidente efectivo são aplicáveis as disposições deste artigo.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 44/77 - Diário da República n.º 143/1977, Série I de 1977-06-23](https://diariodarepublica.pt/dr/detalhe/lei/44-1977-250400)
+
 > Alterado pelo/a [Decreto-Lei n.º 47263 - Diário do Governo n.º 243/1966, Série I de 1966-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47263-1966-478402)
 
 > Alterado pelo/a [Decreto-Lei n.º 46233 - Diário do Governo n.º 64/1965, Série I de 1965-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46233-1965-238587)

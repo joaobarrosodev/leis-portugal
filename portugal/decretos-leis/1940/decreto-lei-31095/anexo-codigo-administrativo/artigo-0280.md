@@ -27,3 +27,5 @@ O regedor pode ser coadjuvado, no exercício das suas funções, por cabos de po
 § 9.º Os cabos de polícia são imediatamente subordinados ao cabo de ordens e ao regedor e dêles recebem instruções para a execução dos serviços de que forem incumbidos.
 
 § 10.º Os cabos de polícia podem ser suspensos pelo regedor ou pelo presidente da câmara municipal, mas só por êste podem ser demitidos e independentemente de processo disciplinar.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

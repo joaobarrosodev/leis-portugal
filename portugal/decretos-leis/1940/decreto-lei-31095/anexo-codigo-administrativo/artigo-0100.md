@@ -24,6 +24,8 @@ Carecem de aprovação do Governo, para se tomarem executórias, as deliberaçõ
 
 § 3.º A aprovação tutelar pode ser concedida ou negada no todo ou em parte e sob condição suspensiva ou resolutiva.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 48890 - Diário do Governo n.º 53/1969, Série I de 1969-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48890-1969-525232)

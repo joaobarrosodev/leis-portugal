@@ -5,3 +5,5 @@ Nas freguesias onde funcione uma única assemblea, logo que a votação seja enc
 § 1.º Nas freguesias onde a votação se tenha desdobrado por secções de voto, concluída em cada uma destas a contagem dos votos de cada lista e de cada candidato, as respectivas mesas, depois de lavrada acta, da qual constarão os actos essenciais ocorridos, reünir-se-ão na sede da junta de freguesia a fim de procederem ao apuramento da eleição.
 
 § 2.º A assemblea de apuramento das secções de voto reünir-se-á no próprio dia da eleição, sob a presidência do mais velho dos presidentes das respectivas mesas, que escolherá de entre os presentes um secretário e um escrutinador.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

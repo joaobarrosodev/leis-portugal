@@ -10,6 +10,10 @@
 
 § 4.º Os presidentes das câmaras que percebam ordenado têm direito a aposentação e são inscritos na Caixa Geral de Aposentações nas condições prescritas para os funcionários que exerçam cargos de comissão do Estado.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 44/77 - Diário da República n.º 143/1977, Série I de 1977-06-23](https://diariodarepublica.pt/dr/detalhe/lei/44-1977-250400)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39447 - Diário do Governo n.º 260/1953, Série I de 1953-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39447-1953-648771)
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 35927 - Diário do Governo n.º 248/1946, Série I de 1946-11-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35927-1946-149855)

@@ -7,3 +7,5 @@ Os corpos administrativos são obrigados a deliberar sôbre os assuntos da sua c
 § 2.º Se, interposto recurso contencioso, êste fôr julgado procedente, o auditor condenará solidàriamente, nas perdas e danos causados pela abstenção, os membros do corpo administrativo em exercício ao tempo do requerimento.
 
 § 3.º Para o efeito do disposto neste artigo os funcionários a quem seja presente qualquer requerimento sôbre que deva incidir deliberação dos corpos administrativos ou decisão dos respectivos presidentes são obrigados a passar recibo datado no duplicado ou cópia apresentado pelo requerente, sob pena de incorrerem em responsabilidade disciplinar.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

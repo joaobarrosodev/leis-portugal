@@ -6,4 +6,6 @@ Nos anos em que deva proceder-se à constituição da nova câmara municipal reu
 
 § 2.º Os poderes dos vogais da câmara municipal serão verificados pelo presidente e aquela dir-se-á constituída e poderá deliberar desde que esteja verificada a legitimidade dos poderes da maioria dos vogais nos concelhos de 1.ª e 2.ª ordem e de pelo menos um nos concelhos de 3.ª ordem.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

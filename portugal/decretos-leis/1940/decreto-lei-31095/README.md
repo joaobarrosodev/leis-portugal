@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1975-02-21 | Decreto-Lei n.º 74/75 |
 | 1975-03-28 | Decreto-Lei n.º 164/75 |
 | 1976-01-12 | Decreto-Lei n.º 8/76 |
+| 1977-11-23 | Lei n.º 79/77 |

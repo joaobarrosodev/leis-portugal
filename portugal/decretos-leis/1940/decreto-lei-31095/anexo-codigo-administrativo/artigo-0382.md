@@ -9,3 +9,5 @@ O Govêrno declarará sempre o regime de tutela se as irregularidades que derem 
 3.º Se os encargos com o pessoal excederem a percentagem das receitas ordinárias consentida por lei;
 
 4.º Se já tiver sido decretada outra dissolução dentro dos últimos quatro anos.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

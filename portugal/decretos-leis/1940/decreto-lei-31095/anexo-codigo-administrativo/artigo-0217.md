@@ -6,4 +6,6 @@ Uma cópia fiel do recenseamento, tendo, em listas separadas, as relações dos 
 
 § 2.º Durante o prazo de reclamação, podem os interessados ou qualquer chefe de família eleitor exigir que lhes seja passado documento comprovativo da inscrição deles próprios, ou de outros, no recenseamento. Tal documento será gratuito e devidamente assinado e autenticado, dele devendo ser extraído duplicado, para ficar arquivado na junta de freguesia.
 
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)

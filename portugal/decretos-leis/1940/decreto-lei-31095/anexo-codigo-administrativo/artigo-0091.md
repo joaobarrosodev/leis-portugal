@@ -7,3 +7,5 @@ A eleição far-se-á em lista completa e por escrutínio secreto.
 § 2.º As listas concorrentes serão apresentadas ao governador civil do distrito até cinco dias antes da eleição e subscritas por cinco eleitores, pelo menos.
 
 § 3.º Os funcionários públicos, civis ou militares, não poderão ser incluídos nas listas sem prévia autorização do Govêrno, pelo Ministro respectivo, e os seus nomes não poderão ser votados sem que, perante a mesa, se faça prova documental de que foi concedida essa autorização.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

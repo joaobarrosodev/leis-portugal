@@ -7,3 +7,5 @@ Nenhum membro pode escusar-se de votar sôbre assunto tratado em reünião a que
 § 2.º Os membros dos corpos administrativos podem justificar resumidamente o seu voto, salvo se a votação fôr por escrutínio secreto.
 
 § 3.º Os membros dos corpos administrativos que violem o disposto neste artigo são considerados como tendo faltado às respectivas reüniões sem motivo justificado.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

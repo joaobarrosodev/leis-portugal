@@ -7,3 +7,5 @@ O conselho municipal terá duas sessões ordinárias em cada ano, uma na primeir
 § 2.º Durante as sessões ordinárias celebrar-se-ão as reüniões que forem necessárias, devendo o presidente anunciar, no final de cada reünião, o dia e hora da seguinte.
 
 § 3.º A sessão ordinária de Fevereiro será consagrada especialmente à discussão do relatório da gerência municipal referente ao ano anterior; a sessão ordinária de Setembro à discussão do plano de actividade e bases do orçamento ordinário do ano seguinte.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24

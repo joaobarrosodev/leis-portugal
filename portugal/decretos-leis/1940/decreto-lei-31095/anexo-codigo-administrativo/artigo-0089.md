@@ -13,3 +13,5 @@ No dia e hora fixados para a eleição, o governador civil do distrito comparece
 § 5.º A nova convocação será feita pelo governador civil com vinte e quatro horas de antecedência, pelo menos, e pela forma estabelecida no artigo 88.º
 
 § 6.º Se depois da segunda convocação ainda não comparecer número de eleitores correspondente à maioria, não se realizará a eleição e o governador civil dará conhecimento do facto ao Ministro do Interior, para o efeito de ser decretado o regime de tutela.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 79/77 - Diário da República n.º 247/1977, Série I de 1977-10-25](https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277), em vigor a partir de 1977-11-24
