@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-03-21 | Decreto Regulamentar Regional n.º 5/81/M |
+| 1993-07-16 | leis-portugal (ato por identificar) |
