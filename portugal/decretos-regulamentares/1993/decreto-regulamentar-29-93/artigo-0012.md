@@ -14,10 +14,12 @@ e) Proceder ao levantamento e manter actualizado o registo quer dos equipamentos
 
 f) Propor planos anuais ou plurianuais de utilização das tecnologias de informação na DGEMN;
 
-g) Definir a configuração lógica mais adequada à correcta exploração de todos os recursos, tendo em conta situações reais de exploração;
+g) Definir a configuração lógica mais adequada à correcta exploração de todos os recursos, tendo em conta as situações reais de exploração;
 
 h) Propor regras técnicas de utilização dos recursos existentes, definindo técnicas e procedimentos a que devem obedecer as operações, quer em situações de normalidade quer de excepção;
 
 i) Definir os estatutos e mecanismos de acesso dos diversos utilizadores para uma correcta exploração do sistema.
 
 2 - O Gabinete é dirigido por um director de serviços.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 209/93 - Diário da República n.º 255/1993, 3º Suplemento, Série I-B de 1993-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/209-1993-664532), em vigor a partir de 1993-10-30

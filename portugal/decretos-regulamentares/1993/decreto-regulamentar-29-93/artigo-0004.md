@@ -36,7 +36,7 @@ c) A Secção Administrativa.
 
 3 - À Divisão de Estudos e Pesquisa cabe exercer as competências previstas nas alíneas a) a e) do n.º 1.
 
-4 - À Divisão de Projectos cabe exercer as competências constantes das alíneas f) a l) do n.º 1.
+4 - À Divisão de Projectos cabe exercer  as competências constantes das alíneas f) a m) do n.º 1.
 
 5 - À Secção Administrativa cabe:
 
@@ -47,3 +47,5 @@ b) Organizar e verificar administrativamente os programas de concursos e os cade
 c) Coordenar a obtenção de meios financeiros das entidades externas destinatárias dos estudos ou projectos ou neles interessadas;
 
 d) Controlar a execução administrativa do cumprimento dos contratos referentes a estudos e projectos e propor os respectivos pagamentos.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 209/93 - Diário da República n.º 255/1993, 3º Suplemento, Série I-B de 1993-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/209-1993-664532), em vigor a partir de 1993-10-30
