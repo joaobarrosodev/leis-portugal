@@ -1,0 +1,16 @@
+# Lei n.º 5/98
+
+Altera a Lei Orgânica do Banco de Portugal, tendo em vista a sua integração no Sistema Europeu de Bancos Centrais
+
+- Identificador: `pt:dre:225375:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1998-67284217)
+- Registo no leis-portugal: `data/portugal/leis/1998/lei-5-98.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-01-31 | Lei n.º 5/98 |

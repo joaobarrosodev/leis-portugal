@@ -1,0 +1,5 @@
+###### Artigo 52.º
+
+1 - Será elaborado anualmente um orçamento de exploração.
+
+2 - O orçamento de cada ano será comunicado ao Ministro das Finanças até 30 de Novembro do ano anterior.
