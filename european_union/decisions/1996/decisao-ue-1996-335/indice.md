@@ -1,0 +1,13 @@
+# eu:celex:31996D0335:por
+
+[preambulo](preambulo.md)
+
+[Artigo 1º](artigo-0001.md)
+
+[Artigo 2º](artigo-0002.md)
+
+[ANEXO — INVENTÁRIO DOS INGREDIENTES DOS PRODUTOS COSMÉTICOS DA COMUNIDADE EUROPEIA](anexo/anexo.md)
+
+[PARTE I — INGREDIENTES DOS PRODUTOS COSMÉTICOS, COM EXCEPÇÃO DAS MATÉRIAS-PRIMAS ODORÍFICAS E AROMÁTICAS](anexo/parte-i.md)
+
+[PARTE II — MATÉRIAS-PRIMAS ODORÍFICAS E AROMÁTICAS](anexo/parte-ii.md)
