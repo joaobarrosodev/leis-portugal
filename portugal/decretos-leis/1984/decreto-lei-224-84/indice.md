@@ -162,7 +162,7 @@
 
 [Artigo 47.º — (Aquisição e hipoteca antes de lavrado o contrato)](codigo-do-registo-predial/artigo-0047.md)
 
-[Artigo 48.º — (Aquisição por venda judicial)](codigo-do-registo-predial/artigo-0048.md)
+[Artigo 48.º — (Penhora e aquisição por venda em processo judicial)](codigo-do-registo-predial/artigo-0048.md)
 
 [Artigo 49.º — (Aquisição em comunhão hereditária)](codigo-do-registo-predial/artigo-0049.md)
 

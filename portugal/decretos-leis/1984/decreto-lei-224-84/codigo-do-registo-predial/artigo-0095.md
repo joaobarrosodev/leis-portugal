@@ -1,6 +1,6 @@
 ###### Artigo 95.º — (Requisitos especiais)
 
-1 - O extracto da inscrição deve ainda conter as seguintes menções especiais:
+1 - O extracto das inscrições deve ainda conter as seguintes menções especiais:
 
 a) Na de aquisição: a causa;
 
@@ -22,7 +22,7 @@ i) Na de eventual redução das doações: a indicação dos sujeitos da doaçã
 
 j) Na de cessão de bens aos credores: as obrigações dos cessionários especificadas no título, a causa, o montante global dos créditos, bem como o prazo e o preço convencionados para a venda, se tiverem sido fixados;
 
-l) Na de penhora, arresto ou apreensão de bens em processo de falência: a data destes factos e a quantia exequenda ou por que se promove o arresto; sendo estas inscrições provisórias nos termos da alínea n) do n.º 1 do artigo 92.º, a data a mencionar é a do despacho que ordenou as diligências e, sendo provisórias nos termos da alínea a) do n.º 2 do mesmo artigo, será ainda mencionado o nome, estado e residência do titular da inscrição;
+l) Na de penhora, arresto ou apreensão de bens em processo de falência: a data destes factos e a quantia exequenda ou por que se promove o arresto; sendo a inscrição provisória nos termos da alínea n) do n.º 1 do artigo 92.º, a data a mencionar é a da sentença que declarou a falência e, sendo provisória nos termos da alínea a) do n.º 2 do mesmo artigo, será ainda mencionado o nome, estado e residência do titular da inscrição;
 
 m) Na de arrolamento: as datas da diligência e do despacho; e nas de outros actos ou providências: o seu conteúdo e a data do negócio jurídico ou do respectivo despacho;
 
@@ -49,6 +49,8 @@ x) Na de concessão: o conteúdo do direito, na parte especialmente regulada no 
 z) Na que tenha por base um contrato para pessoa a nomear: o prazo para a nomeação e, quando exista, a referência à estipulação que obste à produção dos efeitos do contrato.
 
 2 - As inscrições referidas na alínea s) do número anterior são feitas a favor, respectivamente, do Instituto de Seguros de Portugal e do juiz do tribunal do trabalho competente, e as referidas na alínea u) do mesmo número, a favor da entidade expropriante.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 

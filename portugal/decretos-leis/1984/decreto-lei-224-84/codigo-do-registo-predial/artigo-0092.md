@@ -16,7 +16,7 @@ f) De negócio jurídico celebrado por gestor ou por procurador sem poderes sufi
 
 g) De aquisição, antes de titulado o contrato;
 
-h) De aquisição por venda judicial, antes de passado o título de transmissão;
+h) De aquisição por venda em processo judicial, antes de passado o título de transmissão;
 
 i) De hipoteca voluntária, antes de lavrado o título constitutivo;
 
@@ -26,7 +26,7 @@ l) De hipoteca judicial, antes de passada em julgado a sentença;
 
 m) Da hipoteca a que se refere o artigo 701.º do Código Civil, antes de passada em julgado a sentença que julgue procedente o pedido;
 
-n) De penhora, arresto ou apreensão em processo de falência, depois de ordenada a diligência, mas antes de esta ser efectuada;
+n) De apreensão em processo de falência, depois de proferida a sentença de declaração de falência, mas antes da efectiva apreensão;
 
 o) De arrolamento ou de outras providências cautelares, antes de passado em julgado o respectivo despacho.
 
@@ -51,6 +51,8 @@ d) As inscrições efectuadas na pendência de recurso hierárquico ou contencio
 7 - Sem prejuízo do disposto no artigo 149.º, as inscrições referidas na alínea d) do n.º 2 mantêm-se em vigor nos termos previstos no n.º 3.
 
 8 - As inscrições referidas na alínea c) do n.º 1 são convertidas oficiosamente na dependência do registo definitivo da constituição da propriedade horizontal.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
