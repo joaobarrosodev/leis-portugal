@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-10-20 | Decreto-Lei n.º 43973 |
+| 1975-10-03 | leis-portugal (ato por identificar) |

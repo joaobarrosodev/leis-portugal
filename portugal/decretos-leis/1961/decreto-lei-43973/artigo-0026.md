@@ -1,0 +1,7 @@
+###### Artigo 26.º
+
+Ficam expressamente revogadas as seguintes disposições: artigo 26.º do [Decreto-Lei n.º 33278](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33278-1943-405974), de 24 de Novembro de 1943; artigos 7.º, 8.º, 9.º e 12.º do [Decreto-Lei n.º 39288](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39288-1953-642202), de 21 de Junho de 1953; §§ 1.º e 2.º do artigo 3.º e artigo 6.º do [Decreto-Lei n.º 39978](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39978-1954-675629), de 20 de Dezembro de 1954; §§ 1.º, 2.º, 3.º e 4.º do artigo 2.º e §§ 2.º, 3.º e 4.º do artigo 3.º do [Decreto-Lei n.º 40552](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40552-1956-306225), de 12 de Março de 1956; [Decreto-Lei n.º 41211](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41211-1957-280033), de 2 de Agosto de 1957.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Outubro de 1961. - AMÉRICO DEUS RODRIGUES THOMAZ - António de Oliveira Salazar - José Gonçalo da Cunha Sottomayor Correia de Oliveira - Alfredo Rodrigues dos Santos Júnior - João de Matos Antunes Varela - António Manuel Pinto Barbosa - Mário José Pereira da Silva - Fernando Quintanilha Mendonça Dias - Alberto Marciano Gorjão Franco Nogueira - Eduardo de Arantes e Oliveira - Manuel Lopes de Almeida - José do Nascimento Ferreira Dias Júnior - Carlos Gomes da Silva Ribeiro - José João Gonçalves de Proença - Henrique de Miranda Vasconcelos Martins de Carvalho.
