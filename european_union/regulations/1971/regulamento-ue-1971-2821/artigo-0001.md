@@ -1,6 +1,6 @@
-###### Artigo 1
+###### Artigo 1.º
 
-1. Sem prejuízo da aplicação do Regulamento no 17, a Comissão pode declarar, por meio de regulamento e nos termos do no 3 do artigo 85o do Tratado, que o no 1 do artigo 85o não é aplicável a certas categorias de acordos entre empresas, de decisões de associações de empresas e de práticas concertadas que tenham por objecto:
+1. Sem prejuízo da aplicação do Regulamento n.o 17, a Comissão pode declarar, por meio de regulamento e nos termos do n.o 3 do artigo 85.o do Tratado, que o n.o 1 do artigo 85.o não é aplicável a certas categorias de acordos entre empresas, de decisões de associações de empresas e de práticas concertadas que tenham por objecto:
 
 a) A aplicação de normas e de tipos;
 
