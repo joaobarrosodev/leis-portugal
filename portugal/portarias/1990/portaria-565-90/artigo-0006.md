@@ -38,7 +38,7 @@ r) Não é permitido o exercício da pesca em áreas cujo nível das águas poss
 
 2 - O exercício da pesca na zona está também sujeito, por razões de segurança, aos seguintes condicionamentos:
 
-a) É proibida a utilização de redes a jusante do ponto de encontro do dique de protecção com a muralha do Vilheno;
+a) É proibida a utilização de redes a jusante do ponto de encontro entre a raiz do molhe norte da barra e a muralha do Vilheno;
 
 b) É proibida a pesca nos seguintes locais:
 
@@ -55,3 +55,5 @@ c) Não é permitido utilizar artes de deriva em condições de reduzida ou má 
 d) As artes de deriva devem ser recolhidas com a necessária antecedência, deixando livre o canal de navegação, sempre que as embarcações, pelo seu porte, não possam passar livremente, salvo quando se trate de embarcações de recreio, que deverão aguardar o fim do lanço.
 
 3 - No caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea l) do n.º 1, bem como no caso de abandono de artes na água, deverá desses factos ser dado conhecimento imediato à Capitania do Porto.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 81/2004 - Diário da República n.º 17/2004, Série I-B de 2004-01-21](https://diariodarepublica.pt/dr/detalhe/portaria/81-2004-606970), em vigor a partir de 2004-01-22

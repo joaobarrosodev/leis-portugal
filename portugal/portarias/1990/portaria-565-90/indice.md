@@ -34,9 +34,11 @@
 
 [Artigo 10.º-A — Condicionamentos ao uso de lampreeira](artigo-0010-a.md)
 
-[Artigo 11.º — Pesca e transporte de salmonídeos](artigo-0011.md)
+[Artigo 10.º-C — Pesca com galheiro](artigo-0010-c.md)
 
 [Artigo 10.º-B — Funcionamento dos turnos de lampreeira](artigo-0010-b.md)
+
+[Artigo 11.º — Pesca e transporte de salmonídeos](artigo-0011.md)
 
 [Artigo 12.º — Períodos de defeso](artigo-0012.md)
 
