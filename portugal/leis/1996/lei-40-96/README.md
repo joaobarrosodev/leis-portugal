@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-08-31 | Lei n.º 40/96 |
+| 1996-09-24 | Declaração de Rectificação n.º 14/96 |

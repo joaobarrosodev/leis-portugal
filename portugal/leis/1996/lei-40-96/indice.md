@@ -19,3 +19,5 @@
 [Artigo 8.º — Menção obrigatória](artigo-0008.md)
 
 [Artigo 9.º — Incumprimento](artigo-0009.md)
+
+[Assinatura](assinatura.md)
