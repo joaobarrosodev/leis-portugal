@@ -6,12 +6,14 @@ a) «Impostos especiais de consumo», o imposto especial sobre o álcool, o impo
 
 b) «Meios de transporte», as embarcações com comprimento superior a 7,5 m, as aeronaves com peso total na descolagem superior a 1550 kg, e os veículos terrestres a motor com cilindrada superior a 48 c. c. ou potência superior a 7,2 kW, destinados ao transporte de pessoas ou de mercadorias, que sejam sujeitos a registo, licença ou matrícula no território nacional, com excepção das embarcações e aeronaves mencionados nas alíneas d), e) e g) do n.º 1 do artigo 14.º do Código do IVA.
 
-2 - Não são considerados novos os meios de transportes mencionados na alínea b) do número anterior, desde que se verifiquem simultaneamente as seguintes condições:
+2 - Não são considerados os meios de transporte mencionados na alínea b) do número anterior, desde que se verifiquem simultaneamente as seguintes condições:
 
-a) A transmissão seja efectuada mais de três meses após a data da primeira utilização;
+a) A transmissão seja efectuada mais de três ou seis meses após a data da primeira utilização, tratando-se, respectivamente, de embarcações e aeronaves ou de veículos terrestres;
 
-b) O meio de transporte tenha percorrido mais de 3000 km, tratando-se de um veículo terrestre, navegado mais de cem horas, tratando-se de uma embarcação, ou voado mais de quarenta horas, tratando-se de uma aeronave.
+b) O meio de transporte tenha percorrido mais de 6000 km, tratando-se de um veículo terrestre, navegado mais de cem horas, tratando-se de uma embarcação, ou voado mais de quarenta horas, tratando-se de uma aeronave.
 
 3 - Para efeitos do disposto na alínea a) do número anterior, a data da primeira utilização será a constante do título de registo de propriedade ou documento equivalente, quando se trate de bens sujeitos a registo, licença ou matrícula, ou, na sua falta, a da factura ou documento equivalente emitidos aquando da aquisição pelo primeiro proprietário.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, 2º Suplemento, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 1/93 - Diário da República n.º 25/1993, 1º Suplemento, Série I-A de 1993-01-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-1993-302492), em vigor a partir de 1993-01-30
