@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 275/93
+
+Aprova o regime jurídico da habitação periódica. Revoga o Decreto-Lei n.º 130/89, de 18 de Abril
+
+- Identificador: `pt:dre:357148:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34482575)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1993/decreto-lei-275-93.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1993-08-05 | Decreto-Lei n.º 275/93 |
