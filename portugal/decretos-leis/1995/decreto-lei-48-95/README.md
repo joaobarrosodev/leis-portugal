@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 48/95
+
+Aprova o Código Penal
+
+- Identificador: `pt:dre:185720:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1995/decreto-lei-48-95.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1995-03-15 | Decreto-Lei n.º 48/95 |
