@@ -8,6 +8,16 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo I — REGULAMENTO DE TRABALHOS ARQUEOLÓGICOS
+
+[Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Definição de trabalhos arqueológicos](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Categorias de trabalhos arqueológicos](anexo-i/artigo-0003.md)
+
 [Artigo 4.º — Plano Nacional de Trabalhos Arqueológicos](anexo-i/artigo-0004.md)
 
 [Artigo 5.º — Pedidos de autorização para trabalhos arqueológicos](anexo-i/artigo-0005.md)
