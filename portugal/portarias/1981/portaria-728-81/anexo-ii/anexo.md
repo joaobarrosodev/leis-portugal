@@ -6,13 +6,17 @@ Linguística Portuguesa Histórica.
 
 2 - Duração normal do curso:
 
-Dois anos lectivos.
+2 anos lectivos.
 
-3 - Áreas e unidades de crédito necessárias à obtenção do curso:
+3 - Áreas científicas e unidades de crédito necessárias à obtenção do curso:
+
+> Alterado pelo/a [Portaria n.º 813/83](https://diariodarepublica.pt/dr/detalhe/portaria/813-1983-454052), publicado em 1983-08-03.
 
 I - Obrigatória:
 
-Linguística Portuguesa Descritiva ... 8
+Linguística Portuguesa Histórica ... 8
+
+> Alterado pelo/a [Portaria n.º 813/83](https://diariodarepublica.pt/dr/detalhe/portaria/813-1983-454052), publicado em 1983-08-03.
 
 II - Opcionais:
 
@@ -24,7 +28,9 @@ c) Linguística Geral ... 8
 
 d) Linguística Aplicada ... 8
 
-4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
+4 - Licenciaturas a que se refere o ponto 1 do n.º 5.º:
+
+> Alterado pelo/a [Portaria n.º 813/83](https://diariodarepublica.pt/dr/detalhe/portaria/813-1983-454052), publicado em 1983-08-03.
 
 a) Filologia Românica;
 
