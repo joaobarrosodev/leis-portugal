@@ -1,0 +1,3 @@
+###### Artigo 4º
+
+Quando, durante um controlo efectuado no âmbito de um dos procedimentos aduaneiros referidos no nº 1, alínea a), do artigo 1º, e antes da apresentação ou da aceitação de um pedido do titular do direito, a estância aduaneira tenha fundadas suspeitas de que a mercadoria é de contrafacção ou uma mercadoria-pirata, a autoridade aduaneira pode, de acordo com as regras em vigor no Estado-membro em causa, informar o titular do direito, se este for conhecido, do risco de infracção. Nesse caso, a autoridade aduaneira é autorizada a suspender o desalfandegamento ou a proceder à detenção da mercadoria em causa durante um prazo de três dias úteis, a fim de permitir que o titular do direito apresente um pedido de intervenção em conformidade com o artigo 3º
