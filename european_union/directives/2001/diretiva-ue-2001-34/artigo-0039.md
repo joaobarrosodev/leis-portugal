@@ -1,0 +1,7 @@
+###### Artigo 39.º
+
+1. Sempre que for apresentado um pedido de admissão à cotação oficial num ou váriosEstados-Membros e os valores mobiliários tenham sido objecto de um prospecto de oferta pública elaborado e aprovado em qualquer Estado-Membro, de acordo com os artigos 7.o, 8.o ou 12.o da Directiva 89/298/CEE, durante os três meses anteriores ao pedido de admissão, o prospecto de oferta pública será reconhecido, sob reserva da sua eventual tradução, como prospecto de admissão à cotação oficial no ou nos Estados-Membros em que tenha sido apresentado o pedido de admissão à cotação oficial, sem necessidade de obtenção de aprovação das autoridades competentes desse ou desses Estados-Membros e sem que estas últimas possam exigir a inserção de informações complementares no prospecto. No entanto, as autoridades competentes podem exigir a inserção no prospecto de informações específicas do mercado do país de admissão, relativas em especial ao regime fiscal dos rendimentos, aos organismos financeiros que assegurem ao emitente o serviço financeiro no país de admissão e ao modo de publicação dos anúncios destinados aos investidores.
+
+2. Os n.os 2 a 5 do artigo 38.o aplicam-se no caso referido no n.o 1 do presente artigo.
+
+3. O artigo 100.o é aplicável no que se refere a qualquer alteração surgida entre o momento em que o conteúdo do prospecto previsto no n.o 1 tiver sido aprovado e o momento em que a cotação oficial se torna efectiva.

@@ -1,0 +1,5 @@
+###### Artigo 32.º
+
+1. Sempre que o pedido de admissão à cotação oficial se referir a valores mobiliários emitidos, na sequência de uma operação de fusão mediante incorporação de uma sociedade ou mediante constituição de uma nova sociedade, de cisão de uma sociedade, de uma transferência da totalidade ou de uma parte do património de uma empresa, de uma oferta pública de troca ou como contrapartida de transferências que não sejam em dinheiro, os documentos que indicam os termos e condições destas operações, bem como, se for caso disso, o balanço de abertura, estabelecido ou não em pro forma, no caso de o emitente não ter ainda organizado contas anuais, devem, sem prejuízo da obrigação de publicar o prospecto, ser colocados à disposição do público para consulta na sede do emitente e junto dos organismos financeiros encarregados de assegurar o serviço financeiro daquele.
+
+2. Sempre que a operação referida no n.o 1 tiver ocorrido há mais de dois anos, as autoridades competentes podem dispensar da obrigação prevista nesse mesmo número.

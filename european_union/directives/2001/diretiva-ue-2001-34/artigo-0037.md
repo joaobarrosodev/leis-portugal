@@ -1,0 +1,3 @@
+###### Artigo 37.º
+
+Sempre que, para um mesmo valor mobiliário, forem apresentados, simultaneamente ou em datas aproximadas, pedidos de admissão à cotação oficial em bolsas situadas ou que funcionem em vários Estados-Membros, incluindo aquele onde está sediado estatutariamente o emitente, o prospecto será estabelecido no Estado onde está sediado estatutariamente o emitente, de acordo com as regras definidas na presente directiva, e aprovado pelas autoridades competentes desse Estado-Membro; se não estiver sediado num desses Estados-Membros, o emitente escolherá o Estado-Membro ao abrigo de cuja lei o prospecto deve ser estabelecido e aprovado.

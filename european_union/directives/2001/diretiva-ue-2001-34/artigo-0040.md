@@ -1,0 +1,5 @@
+###### Artigo 40.º
+
+1. Sempre que um pedido de admissão à cotação oficial relativo a valores mobiliários que dêem acesso ao capital social, imediatamente ou a prazo, for apresentado num ou mais Estados-Membros que não aquele em que se encontra sediado estatutariamente o emitente das acções às quais esses valores mobiliários dão direito, estando as acções desse emitente já admitidas à cotação oficial nesse Estado-Membro, as autoridades competentes do Estado-Membro de admissão apenas podem deliberar após terem consultado as do Estado-Membro da sede do emitente das acções em causa.
+
+2. Sempre que for apresentado um pedido de admissão à cotação oficial relativamente a um valor mobiliário já cotado num outro Estado-Membro há menos de seis meses, as autoridades competentes a quem o pedido é apresentado contactarão aquelas que já admitiram o valor mobiliário à cotação oficial e dispensarão, na medida do possível, o emitente desse valor mobiliário de elaborar um novo prospecto, sem prejuízo da eventual necessidade de actualizar, traduzir ou elaborar um suplemento correspondente às exigências próprias do Estado-Membro em questão.
