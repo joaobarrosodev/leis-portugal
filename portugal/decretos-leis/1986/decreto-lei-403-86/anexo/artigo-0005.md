@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Empresas públicas
 
-Estão sujeitos a registo os seguintes factos relativos a empresas públicas:
+1 - Estão sujeitos a registo os seguintes factos relativos a empresas públicas:
 
 a) A constituição da empresa pública;
 
@@ -11,3 +11,9 @@ c) A designação e cessação de funções, por qualquer causa que não seja o 
 d) O agrupamento, fusão, cisão e qualquer outra alteração dos estatutos;
 
 e) A extinção das empresas públicas, a designação e cessação de funções, anterior ao encerramento da liquidação, dos liquidatários, bem como o encerramento da liquidação.
+
+2 - A prestação de contas das empresas públicas fica sujeita a registo nos termos definidos paras as sociedades anónimas.
+
+3 - Para efeitos do artigo 42.º, a acta de aprovação é substituída pelo despacho ministerial de aprovação e a certificação legal das contas pelo parecer da Inspecção-Geral de Finanças.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 7/88 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-1988-283478), em vigor a partir de 1988-01-20
