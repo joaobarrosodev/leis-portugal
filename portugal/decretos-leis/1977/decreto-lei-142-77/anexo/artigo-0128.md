@@ -1,5 +1,7 @@
 ###### Artigo 128.º — (Execução da decisão)
 
-1. Decidido o recurso, o processo baixará à entidade recorrida para cumprimento da decisão do tribunal, nos seus precisos termos.
+1 - Decidido o recurso, o processo baixará à entidade recorrida, para, no prazo de dez dias, dar cumprimento à decisão do tribunal, nos seus precisos termos.
 
 2. O recorrente será sempre notificado da decisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/79 - Diário da República n.º 167/1979, Série I de 1979-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-1979-381980), em vigor a partir de 1979-07-26
