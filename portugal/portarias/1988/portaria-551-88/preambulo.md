@@ -12,11 +12,13 @@ Doze tradutores-intérpretes;
 
 Cinco secretários de 1.ª classe;
 
-Oito secretários de 2.ª classe;
+Oito secretários de 2.ª classe (ver nota 1);
 
-Dois secretários de 3.ª classe;
+Cinco secretários de 3.ª classe (ver nota 2);
 
-Um telefonista;
+Uma telefonista;
+
+> Alterado pelo/a [Portaria n.º 85/94](https://diariodarepublica.pt/dr/detalhe/portaria/85-1994-521632), publicado em 1994-02-07.
 
 Três motoristas;
 
@@ -27,6 +29,12 @@ Quatro contínuos;
 Um guarda;
 
 Quatro auxiliares de serviço.
+
+(nota 1) Três lugares a extinguir quando vagarem.
+
+(nota 2) Três lugares a preencher à medida que vagarem os três lugares de secretário de 2.ª classe.
+
+> Aditado pelo/a [Portaria n.º 85/94](https://diariodarepublica.pt/dr/detalhe/portaria/85-1994-521632), publicado em 1994-02-07.
 
 Ministérios das Finanças e dos Negócios Estrangeiros.
 
