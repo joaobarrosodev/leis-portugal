@@ -1,0 +1,3 @@
+###### Artigo 26.º
+
+Todas as decisões tomadas em aplicação da presente directiva que digam respeito à avaliação da conformidade ou da aptidão para utilização de componentes de interoperabilidade e à verificação dos subsistemas que constituem o sistema ferroviário transeuropeu convencional e as decisões tomadas em aplicação dos artigos 11.º, 12.º, 17.º e 19.º devem ser fundamentadas de modo preciso. Tais decisões devem ser notificadas ao interessado o mais rapidamente possível e especificar as vias de recurso permitidas pela legislação em vigor no Estado-Membro em questão, bem como os prazos dentro dos quais os recursos devem ser interpostos.

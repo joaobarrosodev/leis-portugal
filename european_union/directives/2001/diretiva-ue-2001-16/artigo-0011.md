@@ -1,0 +1,3 @@
+###### Artigo 11.º
+
+Quando um Estado-Membro ou a Comissão considerar que determinadas especificações europeias, directa ou indirectamente utilizadas para alcançar os objectivos da presente directiva, não satisfazem os requisitos essenciais, pode ser decidida, nos termos do n.º 2 do artigo 21.º, após consulta ao comité instituído pela Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade de informação, a alteração dessas especificações ou a sua retirada total ou parcial das publicações onde se encontram incluídas.
