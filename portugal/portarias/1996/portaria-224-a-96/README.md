@@ -47,3 +47,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-12-21 | Portaria n.º 1200-D/2000 |
 | 2001-01-04 | Portaria n.º 8-B/2001 |
 | 2001-01-18 | Portaria n.º 38-A/2001 |
+| 2001-02-01 | Portaria n.º 65-A/2001 |
