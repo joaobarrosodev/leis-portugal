@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Local de funcionamento](artigo-0010.md)
 
+[Artigo 10.º-A — Exame médico domiciliário](artigo-0010-a.md)
+
 ### Capítulo II — Meios técnicos de verificação e de assessoria à coordenação e apoio administrativo
 
 #### Secção I — Sistema de verificação de incapacidade temporária
@@ -241,3 +243,5 @@
 [Artigo 84.º — Revogação](artigo-0084.md)
 
 [Artigo 85.º — Inicio de vigência](artigo-0085.md)
+
+[Assinatura](assinatura.md)
