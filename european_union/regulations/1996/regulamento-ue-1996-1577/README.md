@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-08-16 | Regulamento (CE) nº 1577/96 do Conselho de 30 de Julho de 1996 |
+| 2003-10-28 | leis-portugal (ato por identificar) |
