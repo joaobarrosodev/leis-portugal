@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Carvoeira, São Domingos de Carmões e Dois Portos, município de Torres Vedras, com uma área de 1817,1555 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Carvoeira, São Domingos de Carmões e Dois Portos, município de Torres Vedras, com a área de 1579,0932 ha.
+
+> Alterado pelo/a [Portaria n.º 934/97](https://diariodarepublica.pt/dr/detalhe/portaria/934-1997-650334), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 934/97](https://diariodarepublica.pt/dr/detalhe/portaria/934-1997-650334), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada até 22 de Junho de 2004 ao Clube de Caça e Pescas da Freguesia de Carvoeira (registo no Instituto Florestal n.º 3.874.91), com sede em Carvoeira, Runa, a zona de caça associativa das freguesias de Carvoeira e São Domingos de Carmões (processo n.º 905 do Instituto Florestal).
 
@@ -38,4 +44,4 @@ Assinada em 10 de Julho de 1996.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/07/162b05/01280129.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48814881.pdf)
