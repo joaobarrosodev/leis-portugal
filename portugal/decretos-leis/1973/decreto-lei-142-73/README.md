@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 142/73
+
+Aprova o Estatuto das Pensões de Sobrevivência
+
+- Identificador: `pt:dre:236477:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1973-201658599)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1973/decreto-lei-142-73.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1973-03-31 | Decreto-Lei n.º 142/73 |
