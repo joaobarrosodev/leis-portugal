@@ -11,21 +11,3 @@ Considerando, porém, a necessidade de melhorar a competitividade da indústria 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-Artigo 1.º O prazo previsto no artigo único do [Decreto-Lei n.º 412/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1990-247050), de 31 de Dezembro, é prorrogado até 31 de Dezembro de 1993.
-
-Art. 2.º O adicional será reduzido para 4% em 1993 no que respeita aos fornecimentos em alta e média tensão e fornecimentos em baixa tensão (BT) a consumidores com potência contratada superior a 19,8 kVA.
-
-Art. 3.º O presente diploma reporta os seus efeitos a 1 de Janeiro de 1993.
-
-Visto e aprovado em Conselho de Ministros de 3 de Dezembro de 1992. - Aníbal António Cavaco Silva - Jorge Braga de Macedo - Luís Fernando Mira Amaral.
-
-Promulgado em 6 de Janeiro de 1993.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 8 de Janeiro de 1993.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
