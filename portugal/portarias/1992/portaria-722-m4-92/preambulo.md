@@ -6,9 +6,17 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Castrelos, município de Bragança, com uma área de 1930 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Castrelos, município de Bragança, com a área de 1911 ha.
 
-2.º Pelo presente diploma é concessionada, pelo período de nove anos, à Associação de Caça e Pesca do Baceiro (registo na Direcção-Geral das Florestas n.º 1.1077.92), com sede em Conlelas, Bragança, a zona de caça associativa do Baceiro (processo n.º 1071 da Direcção-Geral das Florestas).
+> Alterado pelo/a [Portaria n.º 846/97](https://diariodarepublica.pt/dr/detalhe/portaria/846-1997-642905), publicado em 1997-09-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 846/97](https://diariodarepublica.pt/dr/detalhe/portaria/846-1997-642905), publicado em 1997-09-06.
+
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca do Baceiro (registo na Direcção-Geral das Florestas n.º 1.1077.92), com sede em Conlelas, Bragança, a zona de caça associativa do Baceiro (processo n.º 1071 da Direcção-Geral das Florestas).
+
+> Revogado pelo/a [Portaria n.º 137/93](https://diariodarepublica.pt/dr/detalhe/portaria/137-1993-647682), publicado em 1993-02-06, com efeitos a partir de 1993-02-11.
 
 3.º A Associação de Caça e Pesca do Baceiro, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
@@ -30,4 +38,4 @@ Assinada em 1 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00920092.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/206b00/47244725.pdf)
