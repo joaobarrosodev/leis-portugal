@@ -16,6 +16,14 @@ Plano de estudos
 
 O plano de estudos do curso de bacharelato em Produção e Utilização de Cavalos, ministrado pela Escola Superior Agrária de Elvas, criado pela [Portaria n.º 495/99](https://diariodarepublica.pt/dr/detalhe/portaria/495-1999-368775), de 12 de Julho, é o fixado em anexo à presente portaria.
 
+1.º-A
+
+Trabalho de fim de curso
+
+A unidade curricular 'Trabalho de fim de curso' realiza-se nos termos fixados por regulamento a aprovar pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Aditado pelo/a [Portaria n.º 1313/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1313-2003-437424), publicado em 2003-11-27.
+
 2.º
 
 Ano e semestre lectivo
