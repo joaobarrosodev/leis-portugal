@@ -10,4 +10,6 @@
 
 5 - Se a nomeação a que se refere o número anterior for para quadro a que já tiverem pertencido, é-lhes ainda contado o tempo de serviço prestado nesse quadro.
 
-6 - Os actuais ajudantes principais e os primeiros-ajudantes licenciados em Direito que à data da entrada em vigor do presente diploma possuam cinco anos de bom e efectivo serviço na carreira de ajudante podem concorrer às vagas de conservador e notário com dispensa do processo de admissão.
+6 - Revogado.
+
+> Alterado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 206/97 - Diário da República n.º 185/1997, Série I-A de 1997-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586), em vigor a partir de 1997-08-17

@@ -7,3 +7,5 @@
 3 - Em caso de igualdade de classificação preferem, sucessivamente, os candidatos mais antigos na função pública e os mais velhos.
 
 4 - A DGRN determina a publicação no Diário da República, 2.ª série, de aviso a informar os candidatos do local ou locais onde podem consultar a pauta acima referida.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 206/97 - Diário da República n.º 185/1997, Série I-A de 1997-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586), em vigor a partir de 1997-08-17

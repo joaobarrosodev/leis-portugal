@@ -8,4 +8,6 @@
 
 4 - Os auditores dos registos e do notariado acima mencionados só podem ser admitidos ao concurso que se seguir àquele a que não compareceram.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 206/97 - Diário da República n.º 185/1997, Série I-A de 1997-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586), em vigor a partir de 1997-08-17
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/93 - Diário da República n.º 154/1993, Série I-A de 1993-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1993-373474), em vigor a partir de 1993-07-08

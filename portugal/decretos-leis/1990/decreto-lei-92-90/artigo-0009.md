@@ -17,3 +17,5 @@ e) Um vogal do Conselho Técnico do Notariado.
 3 - Se os testes de aptidão se destinarem ao curso de formação, o júri é constituído pelos membros referidos nas alíneas b) a e) do número anterior.
 
 4 - Os membros referidos na alínea a) do n.º 2 são designados pelos órgãos directivos da faculdade e os referidos nas alíneas c), d) e e) do mesmo número são nomeados pelo Ministro da Justiça.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 206/97 - Diário da República n.º 185/1997, Série I-A de 1997-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586), em vigor a partir de 1997-08-17

@@ -5,3 +5,5 @@
 2 - O relatório do formador é facultado ao auditor para, no prazo de oito dias, poder expor as suas razões, que são juntas ao referido relatório.
 
 3 - O director-geral, apreciado o relatório e documentos que o instruam, determina, mediante despacho, a cessação ou a continuação do estágio.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 206/97 - Diário da República n.º 185/1997, Série I-A de 1997-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586), em vigor a partir de 1997-08-17
