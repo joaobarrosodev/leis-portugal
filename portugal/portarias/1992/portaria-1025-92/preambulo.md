@@ -30,6 +30,8 @@ Factores acumulados resultantes da correcção extraordinária nos oito primeiro
 
 TABELA III
 
-Factores de correcção extraordinária a aplicar a partir de Janeiro de 1993, nos termos do n.º 4 do artigo 12.º da [Lei n.º 46/85](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), de 20 de Dezembro.
+Factores de correcção extraordinária a aplicar a partir de Janeiro de 1993, nos termos do n.º 4 do artigo 12.º da [Lei n.º 46/85](https://diariodarepublica.pt/dr/detalhe/lei/46-1985-177451), de 20 de Setembro.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 201/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/201-1992-668128), publicado em 1992-11-30.
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1992/10/252b01/00020003.pdf)
