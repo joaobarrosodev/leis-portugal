@@ -18,7 +18,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É estabelecido o método de cálculo do valor energético dos alimentos para cães e gatos com objectivos nutricionais específicos, constante do anexo à presente portaria, que dela faz parte integrante.
 
-2.º A presente portaria mantém-se em vigor até 30 de Junho de 1998.
+2.º A presente portaria mantém-se em vigor até 30 de Março de 2002.
+
+> Alterado pelo/a [Decreto-Lei n.º 131/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2000-319929), publicado em 2000-07-13.
 
 Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
 
