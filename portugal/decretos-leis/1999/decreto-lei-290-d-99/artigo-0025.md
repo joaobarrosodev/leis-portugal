@@ -1,23 +1,11 @@
-###### Artigo 25.º — Deveres da entidade certificadora
+###### Artigo 25.º — Protecção de dados
 
-Compete à entidade certificadora:
+1 - As entidades certificadoras só podem coligir dados pessoais necessários ao exercício das suas actividades e obtê-los directamente das pessoas interessadas na titularidade dos dados de criação e verificação de assinatura e respectivos certificados, ou de terceiros junto dos quais aquelas pessoas autorizem a sua colecta.
 
-a) Verificar rigorosamente a identidade dos requerentes de pares de chaves e respectivos certificados e, tratando-se de representantes de pessoas colectivas, os respectivos poderes de representação, bem como, quando aplicável, as qualidades específicas a que se refere a alínea i) do n.º 1 do artigo 30.º;
+2 - Os dados pessoais coligidos pela entidade certificadora não poderão ser utilizados para outra finalidade que não seja a de certificação, salvo se outro uso for consentido expressamente por lei ou pela pessoa interessada.
 
-b) Emitir os pares de chaves ou fornecer os meios técnicos necessários para a sua criação, bem como o certificado de assinatura com rigorosa observância do disposto neste diploma e nas normas regulamentares, zelando pela correspondência funcional das duas chaves de cada par e pela exactidão das informações constantes dos certificados;
+3 - As entidades certificadoras e a autoridade credenciadora respeitarão as normas legais vigentes sobre a protecção, tratamento e circulação dos dados pessoais e sobre a protecção da privacidade no sector das telecomunicações.
 
-c) Especificar no certificado de assinatura ou num certificado complementar, a pedido do requerente do par de chaves, a existência dos poderes de representação ou de outros títulos relativos à actividade profissional ou a outros cargos desempenhados;
+4 - As entidades certificadoras comunicarão à autoridade judiciária, sempre que esta o ordenar nos termos legalmente previstos, os dados relativos à identidade dos titulares de certificados que sejam emitidos com pseudónimo seguindo-se, no aplicável, o regime do artigo 182.º do Código de Processo Penal.
 
-d) Informar os requerentes, de modo completo e claro, sobre o processo de certificação e sobre os requisitos técnicos necessários para ter acesso ao mesmo;
-
-e) Cumprir as regras de segurança para tratamento de dados pessoais estabelecidas na legislação respectiva;
-
-f) Assegurar a publicidade das chaves públicas e respectivos certificados e prestar informação sobre eles a qualquer pessoa que deseje consultá-los, por meios informáticos e de telecomunicações adequados e expeditos;
-
-g) Abster-se de tomar conhecimento do conteúdo das chaves privadas, aceitar o seu depósito, conservá-las, reproduzi-las ou prestar quaisquer informações sobre as mesmas;
-
-h) Proceder à publicação imediata da revogação ou suspensão dos certificados, nos casos previstos no presente diploma;
-
-i) Conservar os certificados que emitir, por um período não inferior a 20 anos;
-
-j) Assegurar que a data e hora da emissão, suspensão e revogação dos certificados possam ser determinadas através de validação cronológica.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04

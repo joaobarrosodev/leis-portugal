@@ -1,3 +1,7 @@
-###### Artigo 39.º — Evolução tecnológica
+###### Artigo 39.º — Normas regulamentares
 
-A autoridade credenciadora acompanhará a evolução tecnológica em matéria de assinatura electrónica, podendo propor a aplicação do regime previsto no presente diploma para a assinatura digital a outras modalidades de assinatura electrónica que satisfaçam os requisitos de segurança e fiabilidade daquela.
+1 - A regulamentação do presente diploma, nomeadamente no que se refere às normas de carácter técnico e de segurança, constará de decreto regulamentar, a adoptar no prazo de 150 dias.
+
+2 - Os serviços e organismos da Administração Pública poderão emitir normas regulamentares relativas aos requisitos a que devem obedecer os documentos que recebam por via electrónica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04

@@ -16,11 +16,13 @@
 
 [Artigo 6.º — Comunicação de documentos electrónicos](artigo-0006.md)
 
-### Capítulo II — Assinaturas digitais
+### Capítulo II — Assinaturas electrónicas qualificadas
 
-[Artigo 7.º — Assinatura digital](artigo-0007.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04
 
-[Artigo 8.º — Obtenção das chaves e certificado](artigo-0008.md)
+[Artigo 7.º — Assinatura electrónica qualificada](artigo-0007.md)
+
+[Artigo 8.º — Obtenção dos dados de assinatura e certificado](artigo-0008.md)
 
 ### Capítulo III — Certificação
 
@@ -40,47 +42,47 @@
 
 [Artigo 15.º — Requisitos de idoneidade](artigo-0015.md)
 
-[Artigo 16.º — Auditor de segurança](artigo-0016.md)
+[Artigo 16.º — Seguro obrigatório de responsabilidade civil](artigo-0016.md)
 
-[Artigo 17.º — Seguro obrigatório de responsabilidade civil](artigo-0017.md)
+[Artigo 17.º — Decisão](artigo-0017.md)
 
-[Artigo 18.º — Decisão](artigo-0018.md)
+[Artigo 18.º — Recusa de credenciação](artigo-0018.md)
 
-[Artigo 19.º — Recusa de credenciação](artigo-0019.md)
+[Artigo 19.º — Caducidade da credenciação](artigo-0019.md)
 
-[Artigo 20.º — Caducidade da credenciação](artigo-0020.md)
+[Artigo 20.º — Revogação da credenciação](artigo-0020.md)
 
-[Artigo 21.º — Revogação da credenciação](artigo-0021.md)
+[Artigo 21.º — Anomalias nos órgãos de administração e fiscalização](artigo-0021.md)
 
-[Artigo 22.º — Anomalias nos órgãos de administração e fiscalização](artigo-0022.md)
+[Artigo 22.º — Comunicação de alterações](artigo-0022.md)
 
-[Artigo 23.º — Comunicação de alterações](artigo-0023.md)
+[Artigo 23.º — Registo de alterações](artigo-0023.md)
 
 #### Secção II — Exercício da actividade
 
-[Artigo 24.º — Registo](artigo-0024.md)
+[Artigo 24.º — Deveres da entidade certificadora que emite certificados qualificados](artigo-0024.md)
 
-[Artigo 25.º — Deveres da entidade certificadora](artigo-0025.md)
+[Artigo 25.º — Protecção de dados](artigo-0025.md)
 
-[Artigo 26.º — Protecção de dados](artigo-0026.md)
+[Artigo 26.º — Responsabilidade civil](artigo-0026.md)
 
-[Artigo 27.º — Responsabilidade civil](artigo-0027.md)
+[Artigo 27.º — Cessação da actividade](artigo-0027.md)
 
 #### Secção III — Certificados
 
-[Artigo 28.º — Cessação da actividade](artigo-0028.md)
+[Artigo 28.º — Emissão dos certificados qualificados](artigo-0028.md)
 
-[Artigo 29.º — Emissão das chaves e dos certificados](artigo-0029.md)
+[Artigo 29.º — Conteúdo dos certificados qualificados](artigo-0029.md)
 
-[Artigo 30.º — Conteúdo dos certificados](artigo-0030.md)
+[Artigo 30.º — Suspensão e revogação dos certificados qualificados](artigo-0030.md)
 
-[Artigo 31.º — Suspensão e revogação de certificados](artigo-0031.md)
+[Artigo 31.º — Obrigações do titular](artigo-0031.md)
 
 ### Capítulo IV — Fiscalização
 
-[Artigo 32.º — Obrigações do titular](artigo-0032.md)
+[Artigo 32.º — Deveres de informação das entidades certificadoras](artigo-0032.md)
 
-[Artigo 33.º — Deveres de informação das entidades certificadoras](artigo-0033.md)
+[Artigo 33.º — Auditor de segurança](artigo-0033.md)
 
 [Artigo 34.º — Revisores oficiais de contas e auditores externos](artigo-0034.md)
 
@@ -90,12 +92,14 @@
 
 ### Capítulo V — Disposições finais
 
-[Artigo 37.º — Certificados de outros países](artigo-0037.md)
+[Artigo 37.º — Organismos de certificação](artigo-0037.md)
 
-[Artigo 38.º — Normas regulamentares](artigo-0038.md)
+[Artigo 38.º — Certificados de outros Estados](artigo-0038.md)
 
-[Artigo 39.º — Evolução tecnológica](artigo-0039.md)
+[Artigo 39.º — Normas regulamentares](artigo-0039.md)
 
 [Artigo 40.º — Designação da autoridade credenciadora](artigo-0040.md)
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
+
+[Assinatura](assinatura.md)

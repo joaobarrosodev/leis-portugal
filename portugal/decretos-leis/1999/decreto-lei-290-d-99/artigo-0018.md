@@ -1,13 +1,13 @@
-###### Artigo 18.º — Decisão
+###### Artigo 18.º — Recusa de credenciação
 
-1 - A autoridade credenciadora poderá solicitar dos requerentes informações complementares e proceder, por si ou por quem para o efeito designar, às averiguações, inquirições e inspecções que entenda necessárias para a apreciação do pedido.
+1 - A credenciação é recusada sempre que:
 
-2 - A decisão sobre o pedido de credenciação deve ser notificada aos interessados no prazo de três meses a contar da recepção do pedido ou, se for o caso, a contar da recepção das informações complementares solicitadas ou da conclusão das diligências que entenda necessárias, não podendo no entanto exceder o prazo de seis meses sobre a data da recepção daquele.
+a) Quando a actividade de certificação não seja iniciada no prazo de 12 meses após a recepção da notificação da credenciação;
 
-3 - A falta de notificação nos prazos referidos no número anterior constitui presunção de indeferimento tácito do pedido.
+b) Quando, tratando-se de pessoa colectiva, esta seja dissolvida, sem prejuízo dos actos necessários à respectiva liquidação;
 
-4 - A autoridade credenciadora poderá incluir na credenciação condições adicionais desde que necessárias para assegurar o cumprimento das disposições legais e regulamentares aplicáveis ao exercício da actividade pela entidade certificadora.
+c) A autoridade credenciadora não considerar demonstrado algum dos requisitos enumerados nos artigos 12.º e seguintes.
 
-5 - A emissão da credenciação será acompanhada da emissão pela autoridade credenciadora do certificado das chaves a ser usado pela entidade certificadora na emissão de certificados.
+2 - A caducidade da credenciação é inscrita no registo a que se refere o n.º 2 do artigo 9.º e publicada na 2.ª série do Diário da República.
 
-6 - A decisão de credenciação será comunicada às autoridades fiscalizadoras dos Estados membros da União Europeia.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04

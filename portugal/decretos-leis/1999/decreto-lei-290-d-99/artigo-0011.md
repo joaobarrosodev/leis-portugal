@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Entidade competente para a credenciação
 
-A credenciação de entidades certificadoras para efeitos do presente diploma compete à entidade, a designar nos termos do artigo 40.º, adiante designada autoridade credenciadora.
+A credenciação de entidades certificadoras para efeitos do presente diploma compete à autoridade credenciadora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04

@@ -1,17 +1,27 @@
-###### Artigo 29.º — Emissão das chaves e dos certificados
+###### Artigo 29.º — Conteúdo dos certificados qualificados
 
-1 - A entidade certificadora, a pedido de uma pessoa singular ou colectiva interessada, cuja identidade e poderes de representação, quando existam, verificará por meio legalmente idóneo e seguro, emitirá a favor daquela um par de chaves, privada e pública, ou porá à disposição dessa pessoa, se esta o solicitar, os meios técnicos necessários para que ela crie o par de chaves.
+1 - O certificado qualificado deve conter, pelo menos, as seguintes informações:
 
-2 - A entidade certificadora emitirá, a pedido do titular do par de chaves, uma ou mais vias do certificado de assinatura e do certificado complementar.
+a) Nome ou denominação do titular da assinatura e outros elementos necessários para a sua identificação inequívoca e, quando existam poderes de representação, o nome do seu representante ou representantes habilitados, ou um pseudónimo distintivo do titular da assinatura, claramente mencionado como tal;
 
-3 - A entidade certificadora deve tomar medidas adequadas para impedir a falsificação ou alteração dos dados constantes dos certificados e assegurar o cumprimento das normas legais e regulamentares aplicáveis recorrendo a pessoal devidamente habilitado.
+b) Nome e assinatura electrónica qualificada da entidade certificadora, bem como a indicação do país onde se encontra estabelecida;
 
-4 - A entidade certificadora fornecerá aos titulares dos certificados as informações necessárias para a utilização correcta e segura das assinaturas digitais, nomeadamente as respeitantes:
+c) Dados de verificação de assinatura correspondentes aos dados de criação de assinatura detidos pelo titular;
 
-a) Às obrigações do titular do certificado e da entidade certificadora;
+d) Número de série do certificado;
 
-b) Ao procedimento de aposição e verificação de uma assinatura digital;
+e) [Anterior alínea e) do n.º 1 do artigo 30.º]
 
-c) À conveniência de os documentos aos quais foi aposta uma assinatura digital serem novamente assinados quando ocorrerem circunstâncias técnicas que o justifiquem.
+f) Identificadores de algoritmos utilizados na verificação de assinaturas do titular e da entidade certificadora;
 
-5 - A entidade certificadora organizará e manterá permanentemente actualizado um registo informático dos certificados emitidos, suspensos ou revogados, o qual estará acessível a qualquer pessoa para consulta, inclusivamente por meio de telecomunicações, e será protegido contra alterações não autorizadas.
+g) Indicação de o uso do certificado ser ou não restrito a determinados tipos de utilização, bem como eventuais limites do valor das transacções para as quais o certificado é válido;
+
+h) Limitações convencionais da responsabilidade da entidade certificadora, sem prejuízo do disposto no n.º 2 do artigo 26.º;
+
+i) Eventual referência a uma qualidade específica do titular da assinatura, em função da utilização a que o certificado estiver destinado.
+
+j) Indicação de que é emitido como certificado qualificado.
+
+2 - A pedido do titular podem ser incluídas no certificado de assinatura ou em certificado complementar informações relativas a poderes de representação conferidos ao titular por terceiro, à sua qualificação profissional ou a outros atributos, mediante fornecimento da respectiva prova, ou com a menção de se tratar de informações não confirmadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04

@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Pedido de credenciação
 
-1 - O pedido de credenciação de entidade certificadora de assinaturas digitais será instruído com os seguintes documentos:
+1 - O pedido de credenciação de entidade certificadora deve ser instruído com os seguintes documentos:
 
 a) Estatutos da pessoa colectiva e, tratando-se de sociedade, contrato de sociedade ou, tratando-se de pessoa singular, a respectiva identificação e domicílio;
 
@@ -12,7 +12,7 @@ d) Prova do substrato patrimonial e dos meios financeiros disponíveis e, design
 
 e) Descrição da organização interna e plano de segurança;
 
-f) Descrição dos recursos materiais e técnicos disponíveis, incluindo características e localização de todos os imóveis utilizados;
+f) Demonstração dos meios técnicos e humanos exigidos nos termos do diploma regulamentar a que se refere a alínea c) do n.º 1 do artigo 12.º, incluindo certificados de conformidade dos produtos de assinatura electrónica emitidos por organismo reconhecido de certificação acreditado nos termos previstos no artigo 37.º;
 
 g) Designação do auditor de segurança;
 
@@ -33,3 +33,13 @@ c) Declaração de compromisso, subscrita por todos os fundadores, de que no act
 3 - As declarações previstas na alínea c) do n.º 1 poderão ser entregues em momento posterior ao pedido, nos termos e prazo que a autoridade credenciadora fixar.
 
 4 - Consideram-se como participações significativas, para os efeitos do presente diploma, as que igualem ou excedam 10% do capital da sociedade anónima.
+
+5 - O pedido de renovação de credenciação deve ser instruído com os seguintes documentos:
+
+a) Programa geral da actividade prevista para os próximos três anos;
+
+b) Descrição geral das actividades exercidas nos últimos três anos e balanço e contas dos exercícios correspondentes;
+
+c) Declaração em como todos os elementos referidos no n.º 1 deste artigo e nos n.os 2 e 3 do artigo 32.º não sofreram alteração desde a sua apresentação à autoridade credenciadora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04
