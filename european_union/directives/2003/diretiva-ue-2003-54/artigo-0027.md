@@ -1,0 +1,7 @@
+###### Artigo 27.º — Processo de revisão
+
+Caso no relatório referido no n.o 3 do artigo 28.o a Comissão chegue à conclusão que, dada a eficácia com que a abertura da rede foi efectuada num Estado-Membro - dando origem a um acesso sem obstáculos, plenamente efectivo e não discriminatório -, determinadas obrigações impostas às empresas pela presente directiva (incluindo as obrigações em matéria de separação jurídica, no que se refere aos operadores das redes de distribuição) não são proporcionadas atendendo ao objectivo em vista, o Estado-Membro em questão pode apresentar à Comissão um pedido de isenção do requisito em causa.
+
+Este pedido deve ser notificado sem demora pelo Estado-Membro à Comissão, acompanhado de todas as informações necessárias para demonstrar que a conclusão alcançada no relatório - de que o acesso efectivo à rede está de facto assegurado - se manterá.
+
+No prazo de três meses a contar da recepção da referida notificação, a Comissão deve aprovar um parecer sobre o pedido do Estado-Membro interessado e, se for caso disso, apresentar propostas ao Parlamento Europeu e ao Conselho no sentido de alterar a disposições pertinentes da directiva. A Comissão pode propor, no âmbito das propostas de alteração da presente directiva, isentar o Estado-Membro interessado de requisitos específicos, na condição deste, caso seja necessário, implementar medidas igualmente eficazes.

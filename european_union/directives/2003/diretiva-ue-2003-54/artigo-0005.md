@@ -1,0 +1,3 @@
+###### Artigo 5.º — Normas técnicas
+
+Os Estados-Membros devem assegurar que sejam elaboradas e publicadas normas técnicas que estabeleçam os requisitos mínimos de concepção e funcionamento em matéria de ligação à rede das instalações de produção, redes de distribuição, equipamento de clientes ligados directamente, circuitos de interligação e linhas directas. Essas normas técnicas devem garantir a interoperabilidade das redes e ser objectivas e não discriminatórias. Devem ser notificadas à Comissão nos termos do artigo 8.o da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentos técnicos e das regras relativas aos serviços da sociedade da informação(11).
