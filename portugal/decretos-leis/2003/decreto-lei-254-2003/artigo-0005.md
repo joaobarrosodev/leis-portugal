@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Contra-ordenações
 
-1 - Comete uma contra-ordenação quem:
+1 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações muito graves:
 
 a) Entrar a bordo de uma aeronave civil em voo comercial sob a influência de bebida alcoólica, substância psicotrópica ou produto com efeito análogo e, nesse estado, comprometer a segurança da aeronave, seus ocupantes ou bens;
 
@@ -14,4 +14,6 @@ d) Utilizar telemóvel ou qualquer outro mecanismo electrónico a bordo de uma a
 
 3 - O disposto nas alíneas c) e d) do n.º 1 e no n.º 2 é obrigatoriamente comunicado aos passageiros no início de cada voo e, sempre que possível, aquando da aquisição do título de transporte.
 
-4 - A tentativa e a negligência são puníveis.
+4 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24
