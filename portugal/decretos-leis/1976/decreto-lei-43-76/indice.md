@@ -37,3 +37,11 @@
 [Artigo 17.º — Regalia concedida aos beneficiários da pensão de preço de sangue dos DFA](artigo-0017.md)
 
 [Artigo 18.º — Disposições finais](artigo-0018.md)
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+[Artigo 21.º](artigo-0021.md)
+
+[Assinatura](assinatura.md)

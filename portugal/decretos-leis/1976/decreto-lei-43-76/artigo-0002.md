@@ -10,6 +10,8 @@ b) É fixado em 30% o grau de incapacidade geral de ganho mínimo para o efeito 
 
 3. As «circunstâncias directamente relacionadas com o serviço de campanha» têm lugar no teatro de operações onde ocorram operações de guerra, guerrilha ou de contraguerrilha e envolvem os eventos directamente relacionados com a actividade operacional que pelas suas características impliquem perigo em circunstâncias de contacto possível com o inimigo e os eventos determinados no decurso de qualquer outra actividade de natureza operacional, ou em actividade directamente relacionada, que pelas suas características próprias possam implicar perigosidade.
 
-4. «O exercício de funções e deveres militares e por motivo do seu desempenho, em condições de que resulte, necessariamente, risco agravado equiparável ao definido nas situações previstas nos itens anteriores», engloba aqueles casos especiais, não previsíveis, que, pela sua índole, considerado o quadro de causalidade, circunstâncias e agentes em que se desenrole, seja identificável com o espírito desta lei.
+4. «O exercício de funções e deveres militares e por motivo do seu desempenho, em condições de que resulte, necessariamente, risco agravado equiparável ao definido nas situações previstas nos itens anteriores», engloba aqueles casos especiais, aí não previstos, que, pela sua índole, considerado o quadro de causalidade, circunstâncias e agentes em que se desenrole, seja identificável com o espírito desta lei.
 
 A qualificação destes casos compete ao Ministro da Defesa Nacional, após parecer da Procuradoria-Geral da República.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 148/1976, 2º Suplemento, Série I de 1976-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-230971), produz efeitos a partir de 1975-09-01

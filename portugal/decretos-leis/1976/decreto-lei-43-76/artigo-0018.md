@@ -14,8 +14,6 @@ c) Os considerados deficientes ao abrigo do disposto no Decreto-Lei n.º 210/73,
 
 3. Militares que venham a contrair deficiência em data ulterior à publicação deste decreto-lei e forem considerados DFA.
 
-A resolução genérica das dúvidas que este diploma venha a suscitar na sua aplicação compete ao Ministro da Defesa Nacional, em coordenação com o Chefe do Estado-Maior-General das Forças Armadas e/ou com o Ministro das Finanças, quando for caso disso.
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 64/1976, Série I de 1976-03-16](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-501634), produz efeitos a partir de 1975-09-01
 
-Todos os direitos, regalias e deveres dos DFA ficam definidos no presente decreto-lei, com expressa revogação do Decreto-Lei n.º 210/73, de 9 de Maio, excepto os seus artigos 1.º e 7.º
-
-O presente decreto-lei produzirá efeitos a partir de 1 de Setembro de 1975, data a partir da qual terão eficácia os direitos que reconhece aos DFA.
+> Retificado pelo/a [Declaração - Diário do Governo n.º 37/1976, Série I de 1976-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-506776), produz efeitos a partir de 1975-09-01
