@@ -8,7 +8,7 @@ b) Construídas com dois aros metálicos circulares e pano de rede, sendo utiliz
 
 2 - A pesca de navalheira (Necora puber e Liocarcinus spp.) e do polvo (Octopus vulgaris e Eledone spp.) é permitida com a classe de malhagem de 8 mm a 29 mm, desde que sejam utilizadas armadilhas construídas em arame, designadas por «boscas», com diâmetro máximo de 40 cm e altura máxima de 20 cm.
 
-3 - Só podem ser licenciadas com as armadilhas referidas nos números anteriores as embarcações de pesca, registadas na frota local, nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz, não podendo, durante a viagem em que operem com cada uma das mencionadas artes:
+3 - Só podem ser licenciadas com as armadilhas referidas nos números anteriores as embarcações de pesca registadas na frota local, nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz, não podendo, durante a viagem em que operem com cada uma das mencionadas artes:
 
 a) Utilizar nem ter a bordo qualquer outra arte, nomeadamente outro tipo de armadilhas;
 
@@ -19,6 +19,8 @@ b) Calar e manter a bordo mais de 100 e 250 armadilhas, respectivamente, na pesc
 a) Por embarcações que não disponham cumulativamente de licenças de pesca para arrasto de vara ou «sombreiras»;
 
 b) Durante o período de 1 de Outubro a 31 de Março.
+
+> Alterado pelo/a [Portaria n.º 389/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/389-2002-303378), em vigor a partir de 2002-04-19
 
 > Alterado pelo/a [Portaria n.º 419-A/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2001-468397), em vigor a partir de 2001-04-23
 
