@@ -6,8 +6,12 @@ Assim, de harmonia com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º
 
 Manda o Governo, pelos Ministros das Finanças e da Agricultura, do Desenvolvimento Rural e das Pescas, que seja autorizado o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas a alterar o referido contrato, com vista à repartição do montante global dos encargos pelos seguintes valores:
 
-2001 - 343 601 934$00/Euro 1 173 879,22;
+2001 - Euro 1 713 879,22;
 
-2002 - Euro 1 142 586,15.
+2002 - Euro 571 293,08;
+
+2003 - Euro 571 293,07.
+
+> Alterado pelo/a [Portaria n.º 232/2004 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/232-2004-3610844), publicado em 2004-02-18.
 
 27 de Dezembro de 2001. - O Ministro das Finanças, Guilherme d'Oliveira Martins. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.
