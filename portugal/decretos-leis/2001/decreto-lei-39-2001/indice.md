@@ -42,7 +42,7 @@
 
 [Artigo 20.º — Financiamento](artigo-0020.md)
 
-[Artigo 21.º — Isenções emolumentares](artigo-0021.md)
+[Artigo 21.º — Emolumentos](artigo-0021.md)
 
 [Artigo 22.º — Herança vaga](artigo-0022.md)
 
@@ -53,3 +53,5 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor e aplicação](artigo-0026.md)
+
+[Assinatura](assinatura.md)
