@@ -16,7 +16,7 @@ D - automóveis pesados de passageiros, a que pode ser atrelado reboque de peso 
 
 D + E - conjuntos de veículos compostos por veículo tractor da categoria D e reboque com peso bruto superior a 750 kg.
 
-2 - A carta de condução válida para a categoria A pode ser restrita à condução de veículos da subcategoria A1, correspondente a motociclos de cilindrada não superior a 125 cm3 ou de potência máxima até 11 kW.
+2 - A carta de condução válida para a categoria A pode ser restrita à condução de veículos da subcategoria A1, correspondente a motociclos de cilindrada não superior a 125 cm3 e de potência máxima até 11 kW.
 
 3 - Os titulares de carta de condução válida para veículos da categoria A consideram-se habilitados para a condução de ciclomotores ou de motociclos de cilindrada não superior a 50 cm3.
 
@@ -44,4 +44,6 @@ c) Outros tractores agrícolas ou florestais com ou sem reboque, máquinas agrí
 
 9 - Quem conduzir veículo de qualquer das categorias referidas no n.º 1 para a qual a respectiva carta de condução não confira habilitação é sancionado com coima de 40000$00 a 200000$00.
 
-10 - Quem, sendo titular de carta de condução válida para a categoria B, B + E ou C, conduzir veículo agrícola ou florestal ou máquina para o qual a categoria averbada não confira habilitação é sancionado com coima de 20000$00 a 100000$00.
+10 - Quem, sendo titular de carta de condução válida para a categoria B ou B + E, conduzir veículo agrícola ou florestal ou máquina para o qual a categoria averbada não confira habilitação é sancionado com coima de 20000$00 a 100000$00.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/98 - Diário da República n.º 26/1998, 1º Suplemento, Série I-A de 1998-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-1998-540375), em vigor a partir de 1998-01-31

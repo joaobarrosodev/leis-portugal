@@ -8,7 +8,7 @@ A Direcção-Geral de Viação deve assegurar a existência de um registo de inf
 
 Artigo 6.º
 
-1 - Sem prejuízo do disposto no artigo seguinte, os regulamentos previstos no Código da Estrada são aprovados por decreto regulamentar.
+1 - Sem prejuízo do disposto  no número seguinte, os regulamentos do Código da Estrada são aprovados por decreto regulamentar.
 
 2 - Exceptuam-se do disposto no número anterior:
 
@@ -21,3 +21,5 @@ c) O regulamento previsto no artigo 9.º, que é aprovado por portaria conjunta 
 d) O regulamento previsto no artigo 165.º, n.º 1, que é aprovado por portaria conjunta dos Ministros da Administração Interna, da Justiça e da Saúde.
 
 3 - Os regulamentos municipais que visem disciplinar o trânsito de veículos e peões nas vias sob jurisdição das autarquias só podem conter disposições susceptíveis de sinalização nos termos do Código da Estrada e legislação complementar.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/98 - Diário da República n.º 26/1998, 1º Suplemento, Série I-A de 1998-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-1998-540375), em vigor a partir de 1998-01-31

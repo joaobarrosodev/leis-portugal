@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 1.º](artigo-0001.md)
+
 [Artigo 2.º](artigo-0002.md)
 
 [Artigo 3.º](artigo-0003.md)
@@ -41,6 +43,10 @@
 [Artigo 20.º](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
+
+[Assinatura](assinatura.md)
+
+## ANEXO — CÓDIGO DA ESTRADA
 
 ## Título I — Disposições gerais
 
@@ -459,6 +465,16 @@
 [Artigo 151.º — Auto de notícia e de denúncia](anexo/artigo-0151.md)
 
 [Artigo 152.º — Identificação do condutor](anexo/artigo-0152.md)
+
+[Artigo 153.º — Cumprimento voluntário](anexo/artigo-0153.md)
+
+[Artigo 154.º — Infractores não domiciliados em Portugal](anexo/artigo-0154.md)
+
+[Artigo 155.º — Procedimento para aplicação das sanções](anexo/artigo-0155.md)
+
+[Artigo 156.º — Notificações](anexo/artigo-0156.md)
+
+[Artigo 157.º — Cumprimento da decisão](anexo/artigo-0157.md)
 
 #### Secção II — Procedimentos para a fiscalização da condução sob influência do álcool ou de substâncias estupefacientes ou psicotrópicas
 
