@@ -22,7 +22,7 @@
 
 [Artigo 8.º — (Serviços operativos)](artigo-0008.md)
 
-[Artigo 9.º — (Serviços de apoio)](artigo-0009.md)
+[Artigo 9.º — Serviços centrais de apoio](artigo-0009.md)
 
 [Artigo 10.º — (Conselho de administração fiscal)](artigo-0010.md)
 
@@ -105,3 +105,5 @@
 [Artigo 44.º — (Resolução de dúvidas)](artigo-0044.md)
 
 [Artigo 45.º — (Entrada em vigor)](artigo-0045.md)
+
+[Assinatura](assinatura.md)

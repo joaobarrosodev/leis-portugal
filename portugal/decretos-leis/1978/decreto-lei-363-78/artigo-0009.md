@@ -1,23 +1,23 @@
-###### Artigo 9.º — (Serviços de apoio)
+###### Artigo 9.º — Serviços centrais de apoio
 
 A nível central existirão ainda os seguintes serviços de apoio, directamente dependentes do director-geral:
-
-A) Serviços de apoio técnico:
 
 a) Centro de Estudos Fiscais;
 
 b) Consultadoria Jurídica;
 
-c) Direcção de Serviços de Gestão dos Recursos Humanos e de Organização;
+c) Direcção de Serviços de Gestão dos Recursos Humanos;
 
-d) Direcção de Serviços de Planeamento e Coordenação;
+d) Centro de Formação e Aperfeiçoamento Profissional;
 
-B) Serviços de apoio instrumental:
+e) Direcção de Serviços de Planeamento e Coordenação;
 
-a) Direcção de Serviços de Administração Geral;
+f) Serviço de Sistemas de Informação;
 
-b) Direcção de Serviços de Informações e Relações Públicas;
+g) Direcção de Serviços de Gestão Financeira e Patrimonial;
 
-c) Direcção de Serviços de Instalações;
+h) Direcção de Serviços de Informações e Relações Públicas;
 
-d) Núcleo de Informática.
+i) Direcção de Serviços de Instalações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 6/88 - Diário da República n.º 12/1988, Série I de 1988-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1988-283367), em vigor a partir de 1988-01-15
