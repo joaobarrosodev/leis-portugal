@@ -34,9 +34,9 @@
 
 [Artigo 13.º — Comunicações do tribunal](artigo-0013.md)
 
-### Capítulo IV — Colocação no estrangeiro de menores residentes em Portugal com vista à sua adopção
-
 [Artigo 14.º — Adopção de filho do cônjuge do adoptante](artigo-0014.md)
+
+### Capítulo IV — Colocação no estrangeiro de menores residentes em Portugal com vista à sua adopção
 
 [Artigo 15.º — Necessidade de prévia decisão judicial](artigo-0015.md)
 
@@ -54,11 +54,11 @@
 
 [Artigo 22.º — Reapreciação da situação](artigo-0022.md)
 
-### Capítulo V — Adopção por residentes em Portugal de menores residentes no estrangeiro
-
 [Artigo 23.º — Comunicação da decisão](artigo-0023.md)
 
 [Artigo 24.º — Revisão da decisão](artigo-0024.md)
+
+### Capítulo V — Adopção por residentes em Portugal de menores residentes no estrangeiro
 
 [Artigo 25.º — Candidatura](artigo-0025.md)
 
@@ -75,3 +75,5 @@
 [Artigo 30.º — Revogação de direito anterior](artigo-0030.md)
 
 [Artigo 31.º — Aplicação no tempo](artigo-0031.md)
+
+[Assinatura](assinatura.md)
