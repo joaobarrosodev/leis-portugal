@@ -4,15 +4,15 @@
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º — Regime obrigatório](artigo-0002.md)
+[Artigo 2.º — Regime de Alienação](artigo-0002.md)
 
-[Artigo 3.º — Casas de função](artigo-0003.md)
+[Artigo 3.º — Propriedade resolúvel e fogos de prefabricação ligeira](artigo-0003.md)
 
 [Artigo 4.º — Preço de venda dos fogos](artigo-0004.md)
 
 [Artigo 5.º — Valor actualizado do fogo](artigo-0005.md)
 
-[Artigo 6.º — Preço de venda dos terrenos para programas de habitação social](artigo-0006.md)
+[Artigo 6.º — Condições de alienação e preços de venda dos terrenos para programa de habitação de custos controlados Os terrenos afectos a programas de habitação de custos controlados podem ser vendidos em propriedade plena ou em direito de superfície a entidades públicas ou privadas, nas condições e pelos preços a definir em portaria conjunta dos Ministros das Obras Públicas, Transportes e Comunicações e do Emprego e da Segurança Social.](artigo-0006.md)
 
 [Artigo 7.º — Terrenos das autarquias locais](artigo-0007.md)
 
