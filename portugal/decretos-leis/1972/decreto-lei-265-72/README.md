@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-02-27 | Decreto-Lei n.º 55/89 |
 | 1990-01-21 | Portaria n.º 32/90 |
 | 1990-08-06 | Decreto-Lei n.º 249/90 |
+| 1994-09-24 | Decreto-Lei n.º 237/94 |
