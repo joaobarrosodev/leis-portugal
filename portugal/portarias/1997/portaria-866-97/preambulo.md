@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º O n.º 1.º da [Portaria n.º 640-T1/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-t1-1994-276409), de 15 de Julho, alterado pela [Portaria n.º 1002/95](https://diariodarepublica.pt/dr/detalhe/portaria/1002-1995-434668), de 19 de Agosto, passa a ter a seguinte redacção:
 
-«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia da Mata, município de Castelo Branco, com a área de 858,3701 ha.»
+«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia da Mata, município de Castelo Branco, com a área de 849,8536 ha.»
+
+> Alterado pelo/a [Portaria n.º 260/98](https://diariodarepublica.pt/dr/detalhe/portaria/260-1998-176317), publicado em 1998-04-24.
 
 É aditado à [Portaria n.º 640-T1/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-t1-1994-276409), de 15 de Julho, um n.º 1.º-A, com a seguinte redacção:
 
