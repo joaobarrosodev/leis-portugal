@@ -26,7 +26,9 @@ c) Um professor universitário de Química;
 
 d) Um professor universitário da área dos Explosivos;
 
-e) Um oficial da Armada em serviço no Laboratório de Explosivos da Marinha;
+e) Um oficial da Armada em serviço no Serviço de Armas Navais da Direcção de Navios;
+
+> Alterado pelo/a [Portaria n.º 382/95](https://diariodarepublica.pt/dr/detalhe/portaria/382-1995-513263), publicado em 1995-05-02.
 
 f) Um engenheiro da Direcção-Geral da Indústria, do Ministério da Indústria e Energia;
 
