@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-10-14 | Portaria n.º 610/72 |
+| 1975-06-21 | Portaria n.º 379/75 |

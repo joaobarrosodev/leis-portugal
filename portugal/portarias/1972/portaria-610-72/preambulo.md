@@ -136,7 +136,31 @@ Em relação a sulfatos, cloretos e ácido cítrico, aplicar-se-ão os limites c
 
 A) Vinhos generosos
 
-Mantêm-se as características actualmente em vigor, até que se proceda à sua revisão.
+a) Vinho do Porto:
+
+Em relação às características não especificadas, aplicar-se-ão os limites em vigor até que se proceda à sua revisão.
+
+Massa volúmica a 20ºC:
+
+Vinhos doces - superior a 1018;
+
+Vinhos meio secos - entre 1008 e 1018,5;
+
+Vinhos secos - inferior a 1008.
+
+Nas designações reforçativas:
+
+Vinhos muito doces ou lágrima - entre 1034 e 1048;
+
+Vinhos extra-secos - inferior a 998.
+
+Grau alcoólico volumétrico (teor alcoólico em volume a 20ºC) - compreendido entre 19º e 22º, salvo no referente ao vinho branco seco, que pode ter um mínimo de 16,5º, devendo em tal caso ser obrigatoriamente designado, quer nos rótulos, quer nos certificados de origem, como «Vinho do Porto - leve seco» e levar no rótulo a indicação do seu teor alcoólico.
+
+b) Outros vinhos generosos:
+
+Mantêm-se as características actualmente em vigor até que se proceda à sua revisão.
+
+> Alterado pelo/a [Portaria n.º 379/75](https://diariodarepublica.pt/dr/detalhe/portaria/379-1975-337046), publicado em 1975-06-21.
 
 B) Outros vinhos licorosos e abafados
 
