@@ -1,5 +1,7 @@
 ## Anexo II
 
+Preâmbulo
+
 Explicação dos títulos das colunas
 
 Nome da substância - o nome da substância é idêntico ao utilizado no anexo I do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas, aprovado pela Portaria n.º 732-A/96, de 11 de Dezembro, com as sucessivas alterações que lhe foram introduzidas. Sempre que possível, as substâncias perigosas são identificadas pelas designações EINECS (Inventário Europeu das Substâncias Químicas Existentes no Mercado) ou ELINCS (Lista Europeia das Substâncias Químicas Notificadas), respectivas. No caso das substâncias que não figuram no EINECS nem na ELINCS, utiliza-se uma designação química reconhecida internacionalmente (ISO ou IUPAC, por exemplo). Em alguns casos, é ainda incluído um nome vulgar.
@@ -61,6 +63,26 @@ Categoria 2
 10 - Pentaclorofenol, seus sais e ésteres
 
 (ver quadro no documento original)
+
+11 - Parafinas cloradas de cadeia curta
+
+(ver tabela no documento original)
+
+12 - Corantes azóicos
+
+Lista de aminas aromáticas:
+
+(ver tabela no documento original)
+
+Lista de corantes azóicos:
+
+(ver tabela no documento original)
+
+13 - Compostos de arsénio
+
+(ver tabela no documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 208/2003 - Diário da República n.º 213/2003, Série I-A de 2003-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2003-503818), em vigor a partir de 2003-09-16
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 238/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2002-424729), em vigor a partir de 2022-11-06, produz efeitos a partir de 2003-01-18
 
