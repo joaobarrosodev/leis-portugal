@@ -1,0 +1,7 @@
+###### Artigo 107.º — Resolução extrajudicial de conflitos
+
+1 - Sem prejuízo do recurso aos tribunais e às entidades responsáveis pela defesa e promoção dos direitos dos consumidores, designadamente o Instituto do Consumidor, os utilizadores finais podem submeter os conflitos surgidos com as empresas que oferecem redes e serviços de comunicações electrónicas aos mecanismos de arbitragem e mediação legalmente constituídos.
+
+2 - Compete à ARN fomentar o desenvolvimento de mecanismos de resolução extrajudicial de conflitos entre as empresas que oferecem redes e serviços de comunicações electrónicas e os utilizadores finais.
+
+3 - Para efeitos do disposto no número anterior, a ARN pode cooperar na criação dos referidos mecanismos ou estabelecer acordos com as entidades que já os tenham constituído, nomeadamente prevendo um sistema de informação periódica à ARN relativamente às queixas de consumidores que lhes tenham sido submetidas tendo em vista o exercício das suas competências de supervisão e fiscalização.

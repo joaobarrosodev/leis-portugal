@@ -1,0 +1,13 @@
+###### Artigo 116.º — Sanções pecuniárias compulsórias
+
+1 - Sem prejuízo de outras sanções aplicáveis, em caso de incumprimento de decisões da ARN que imponham sanções administrativas ou ordenem, no exercício dos poderes que legalmente lhe assistem, a adopção de comportamentos ou de medidas determinadas às empresas que oferecem redes e serviços de comunicações electrónicas, pode esta, quando tal se justifique, impor uma sanção pecuniária compulsória, nomeadamente nos casos referidos nas alíneas a), e), f), g), p), v), x), z), gg), mm), pp), rr), ss), tt), zz), aaa), ccc), fff), hhh), lll), nnn), sss), ttt) e vvv) do n.º 1 do artigo 113.º
+
+2 - A sanção pecuniária compulsória consiste na imposição à empresa que oferece redes ou serviços de comunicações electrónicas do pagamento de uma quantia pecuniária por cada dia de atraso que, para além do prazo fixado para o cumprimento da obrigação, se verifique.
+
+3 - A sanção a que se referem os números anteriores é fixada segundo critérios de razoabilidade e proporcionalidade, atendendo ao volume de negócios do infractor realizado no ano civil anterior e ao impacte negativo causado no mercado e nos utilizadores pelo incumprimento, podendo o seu montante diário oscilar entre (euro) 10000 e (euro) 100000.
+
+4 - Os montantes fixados nos termos do número anterior podem ser variáveis para cada dia de incumprimento no sentido crescente, não podendo ultrapassar o montante máximo de (euro) 3000000 e um período máximo de 30 dias.
+
+5 - O montante da sanção aplicada reverte para o Estado em 60% e para a ARN em 40%.
+
+6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para os tribunais de comércio, nos termos dos n.os 2 a 13 do artigo 13.º

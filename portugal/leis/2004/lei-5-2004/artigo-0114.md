@@ -1,0 +1,9 @@
+###### Artigo 114.º — Sanções acessórias
+
+Para além das coimas fixadas no artigo anterior, podem ainda ser aplicadas, sempre que a gravidade da infracção e a culpa do agente o justifique, as seguintes sanções acessórias:
+
+a) Perda a favor do Estado de objectos, equipamentos e dispositivos ilícitos, nas contra-ordenações previstas nas alíneas qqq) e rrr) do n.º 1 do artigo anterior;
+
+b) Interdição do exercício da respectiva actividade até ao máximo de dois anos, nas contra-ordenações previstas nas alíneas a), h), l), n), p), x) e z) do n.º 1 do artigo anterior;
+
+c) Privação do direito de participar em concursos ou arrematações promovidos no âmbito do presente diploma até ao máximo de dois anos, nas contra-ordenações previstas nas alíneas l), p), x) e z) do n.º 1 do artigo anterior.
