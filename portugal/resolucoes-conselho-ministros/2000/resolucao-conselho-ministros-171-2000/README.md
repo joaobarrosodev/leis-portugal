@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-09 | Resolução do Conselho de Ministros n.º 171/2000 |
+| 2002-12-29 | Resolução do Conselho de Ministros n.º 146/2002 |

@@ -756,17 +756,21 @@ Aprovar o plano de actividades da equipa técnica.
 
 O Grupo Coordenador será apoiado por uma equipa técnica, a qual, no início das suas funções, deverá preparar e submeter à aprovação do Grupo Coordenador um plano de actividades, especificando o respectivo esquema de funcionamento.
 
-À equipa técnica do Programa Foral competirá, em especial:
+À equipa técnica compete:
 
-A actualização de um «menu global de formação», que inclua a informação de formação autárquica em todas as regiões, incluindo listagens de cursos e respectivas entidades formadoras, o qual se deverá estruturar de acordo com as seis grandes áreas de formação do Programa Foral, conforme definido no n.º 5 deste documento;
+a) Assegurar a manutenção do sistema de informação do Programa a nível nacional e a produção de relatórios trimestrais sobre a sua evolução de forma a facultar ao Núcleo de Coordenação os elementos necessários ao acompanhamento e regulação estratégica do Programa;
 
-O encaminhamento de propostas de candidaturas para as DRAA, sempre que forem apresentadas iniciativas que envolvam mais de uma região;
+b) Desenvolver as actividades necessárias para estimular o aparecimento de propostas de formação que se integrem nos objectivos e no programa quadro de formação Foral;
 
-A disponibilização de informação, a nível global, sobre o Programa;
+c) Manter actualizado o quadro de necessidades de formação para a administração local através da acção continuada de identificação de novas necessidades de formação;
 
-A articulação da acção das DRAA, neste domínio, em todas as regiões;
+d) Promover a difusão de boas práticas de formação;
 
-A elaboração de relatórios globais de execução periódicos;
+e) Diagnosticar dificuldades e obstáculos que se levantam à operacionalidade e eficácia do Programa e propor ao Núcleo de Coordenação medidas adequadas à sua resolução;
+
+f) Operacionalizar as medidas e acções que venham a ser tomadas em sede do Núcleo de Coordenação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 146/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/146-2002-405317), publicado em 2002-12-24.
 
 No início das suas funções, a equipa técnica deverá preparar e submeter ao Grupo Coordenador um plano de actividades, especificando o respectivo esquema de funcionamento
 
