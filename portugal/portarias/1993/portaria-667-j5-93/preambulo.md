@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Uva, município do Vimioso, com uma área de 1995 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Uva, município de Vimioso, com uma área de 1956,3860 ha.
+
+> Alterado pelo/a [Portaria n.º 713/2003](https://diariodarepublica.pt/dr/detalhe/portaria/713-2003-652967), publicado em 2003-08-04.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Silva (registo no Instituto Florestal n.º 1.1074.92), com sede em Silva, Miranda do Douro, a zona de caça associativa de Uva (processo n.º 1375 do Instituto Florestal).
 
@@ -30,4 +32,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01110111.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2003/08/178b00/46124613.pdf)
