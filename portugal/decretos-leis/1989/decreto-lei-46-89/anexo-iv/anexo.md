@@ -108,7 +108,7 @@ V - Região Agrária do Ribatejo e Oeste; sede - Vila Franca de Xira
 
 9.ª Zona Agrária - Tomar; sede - Tomar (sete municípios; 1421 km2; 172000 habitantes): Alcanena, Entroncamento, Ferreira do Zêzere, Tomar, Torres Novas, Vila Nova da Barquinha e Vila Nova de Ourém.
 
-10.ª Zona Agrária - Abrantes; sede - Abrantes (quatro municípios; 1170 km2; 65000 habitantes): Abrantes, Constância, Gavião e Sardoal.
+10.ª Zona Agrária - Abrantes; sede - Abrantes (três municípios; 876 km2; 59080 habitantes): Abrantes, Constância e Sardoal.
 
 VI - Região Agrária do Alentejo; sede - Évora
 
@@ -116,7 +116,7 @@ VI - Região Agrária do Alentejo; sede - Évora
 
 2.ª Zona Agrária - Odemira; sede - Odemira (três municípios; 2979 km2; 76000 habitantes): Odemira, Santiago do Cacém e Sines.
 
-3.ª zona Agrária - Portalegre; sede - Portalegre (seis municípios; 2190 km2; 58000 habitantes): Alter do Chão, Castelo de Vide, Crato, Marvão, Nisa e Portalegre.
+3.ª Zona Agrária - Portalegre; sede - Portalegre (sete municípios; 2484 km2; 63920 habitantes): Alter do Chão, Castelo de Vide, Crato, Gavião, Marvão, Nisa e Portalegre.
 
 4.ª Zona Agrária - Elvas; sede - Elvas (cinco municípios; 1857 km2; 44000 habitantes): Arronches, Campo Maior, Elvas, Fronteira e Monforte.
 
@@ -147,5 +147,7 @@ VII - Região Agrária do Algarve; sede - Faro
 5.ª Zona Agrária - Alcoutim; sede - Alcoutim (um município; 965 km2; 10000 habitantes): Alcoutim, freguesia de Cachopo (do concelho de Tavira) e freguesias de Azinhal e Odeleite (do concelho de Castro Marim).
 
 (ver documento original)
+
+> Alterado pelo/a [Decreto-Lei n.º 317/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1999-423062), em vigor a partir de 1999-08-16
 
 > Alterado pelo/a [Decreto-Lei n.º 163/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), em vigor a partir de 1999-05-18

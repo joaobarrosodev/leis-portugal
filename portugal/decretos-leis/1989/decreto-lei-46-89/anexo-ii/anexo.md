@@ -48,7 +48,7 @@ Grande Lisboa (oito municípios; 1046 km2; 1899000 habitantes): Amadora, Cascais
 
 Península de Setúbal (nove municípios; 1529 km2; 661000 habitantes): Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal.
 
-Médio Tejo (onze municípios; 2591 km2; 237000 habitantes): Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Gavião, Sardoal, Tomar, Torres Novas, Vila Nova da Barquinha e Vila Nova de Ourém.
+Médio Tejo (dez municípios; 2297 km2; 230000 habitantes): Abrantes, Alcanena, Constância, Entroncamento, Ferreira do Zêzere, Sardoal, Tomar, Torres Novas, Vila Nova da Barquinha e Vila Nova de Ourém.
 
 Lezíria do Tejo (onze municípios; 4277 km2; 238000 habitantes): Azambuja, Almeirim, Alpiarça, Benavente, Cartaxo, Chamusca, Coruche, Golegã, Rio Maior, Salvaterra de Magos e Santarém.
 
@@ -56,7 +56,7 @@ Alentejo
 
 Alentejo Litoral (cinco municípios; 5264 km2; 113000 habitantes): Alcácer do Sal, Grândola, Odemira, Santiago do Cacém e Sines.
 
-Alto Alentejo (catorze municípios; 5935 km2; 133000 habitantes): Mora, Alter do Chão, Arronches, Avis, Campo Maior, Castelo de Vide, Crato, Elvas, Fronteira, Marvão, Monforte, Nisa, Ponte de Sor e Portalegre.
+Alto Alentejo (quinze municípios; 6229 km2; 140000 habitantes): Alter do Chão, Arronches, Avis, Campo Maior, Castelo de Vide, Crato, Elvas, Fronteira, Gavião, Marvão, Monforte, Mora, Nisa, Ponte de Sor e Portalegre.
 
 Alentejo Central (catorze municípios; 7228 km2; 177000 habitantes): Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mourão, Portel, Redondo, Reguengos de Monsaraz, Vendas Novas, Viana do Alentejo, Vila Viçosa e Sousel.
 
@@ -67,5 +67,7 @@ Algarve
 Algarve (dezasseis municípios; 4960 km2; 339000 habitantes): Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
 
 (ver documento original)
+
+> Alterado pelo/a [Decreto-Lei n.º 317/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1999-423062), em vigor a partir de 1999-08-16
 
 > Alterado pelo/a [Decreto-Lei n.º 163/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1999-321718), em vigor a partir de 1999-05-18
