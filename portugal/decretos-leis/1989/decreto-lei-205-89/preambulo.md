@@ -13,3 +13,5 @@ A gestão destes planos, pela sua configuração e natureza, é atribuída a ent
 Assim:
 
 No uso da autorização legislativa concedida pela alínea g) do artigo 4.º da Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 158/2002 - Diário da República n.º 150/2002, Série I-A de 2002-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2002-142700), em vigor a partir de 2002-07-03.

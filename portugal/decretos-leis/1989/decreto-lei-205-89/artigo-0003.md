@@ -16,4 +16,6 @@ e) Um máximo de 5% pode ser representado por acções de sociedades anónimas p
 
 3 - São mantidas as percentagens máximas legalmente fixadas para os fundos de investimento, para os fundos de pensões e para a representação das provisões matemáticas dos seguros do ramo «Vida», conforme os casos, quanto ao limite de títulos emitidos por uma só empresa.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 158/2002 - Diário da República n.º 150/2002, Série I-A de 2002-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2002-142700), em vigor a partir de 2002-07-03.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 145/90 - Diário da República n.º 104/1990, Série I de 1990-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-1990-571244), em vigor a partir de 1990-05-12.
