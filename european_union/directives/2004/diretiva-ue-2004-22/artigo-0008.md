@@ -1,0 +1,17 @@
+###### Artigo 8.º — Comercialização e colocação em serviço
+
+1. Os Estados-Membros não deverão impedir, por motivos abrangidos pela presente directiva, a comercialização e/ou a colocação em serviço de instrumentos de medição que ostentem a marcação "CE" e a marcação metrológica suplementar nos termos do artigo 7.o
+
+2. Os Estados-Membros tomarão todas as medidas adequadas para que os instrumentos de medição só possam ser comercializados e/ou colocados em serviço se cumprirem os requisitos da presente directiva.
+
+3. Um Estado-Membro pode exigir que um instrumento de medida obedeça às disposições que regem a colocação em serviço que sejam justificadas pelas condições climática locais. Nesse caso, o Estado-Membro deve escolher os limites de temperatura adequados - superior e inferior - no Quadro I do Anexo I, podendo ainda especificar as condições de humidade (condensação ou não condensação) e se o local a que o instrumento se destina a ser utilizado é aberto ou fechado.
+
+4. Sempre que sejam definidas diferentes classes de precisão para um instrumento de medida:
+
+a) O anexo específico relativo a esse instrumento pode indicar, sob o título "Colocação em serviço", a(s) class(es) de precisão a utilizar para aplicações específicas;
+
+b) Em todos os outros casos, os Estados-Membros podem fixar as classes de precisão a utilizar para aplicações específicas, dentro das classes definidas, desde que permitam a utilização de todas as classes no seu território.
+
+Nos casos previstos tanto na alínea a) como na alínea b), podem também ser usados instrumentos de medição pertencentes a classes de precisão mais elevadas, à escolha do proprietário.
+
+5. Os Estados-Membros não levantarão obstáculos, nomeadamente em feiras, exposições e demonstrações, à apresentação de instrumentos de medição que não estejam em conformidade com a presente directiva, desde que um letreiro visível indique claramente a sua não conformidade e a impossibilidade de serem comercializados e/ou colocados em serviço antes de serem tornados conformes.

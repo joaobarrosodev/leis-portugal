@@ -1,0 +1,3 @@
+###### Artigo 1.º — Âmbito
+
+A presente directiva é aplicável aos instrumentos e sistemas com funções de medição definidos nos anexos específicos relativos a contadores de água (MI-001), contadores de gás e instrumentos de conversão de volume (MI-002), contadores de energia eléctrica activa (MI-003), fluxímetros de calor (MI-004), sistemas de medição contínua e dinâmica de quantidades de líquidos com exclusão da água (MI-005), instrumentos de pesagem de funcionamento automático (MI-006), taxímetros (MI-007), medidas materializadas (MI-008), instrumentos de medição de dimensões (MI-009) e analisadores de gases de escape (MI-010).

@@ -1,0 +1,39 @@
+### CAPÍTULO V - Totalizadores contínuos
+
+1. Classes de precisão
+
+Estes instrumentos dividem-se nas três classes de precisão seguintes: 0,5, 1, 2.
+
+2. Intervalo de medição
+
+2.1. O fabricante deve especificar o intervalo de medição, a razão entre a carga líquida mínima na unidade de pesagem e a capacidade máxima, e a carga totalizada mínima.
+
+2.2. A carga totalizada mínima Σmin não deve ser inferior a:
+
+800 d para a classe 0,5,
+
+400 d para a classe 1,
+
+200 d para a classe 2,
+
+sendo d o valor de uma divisão da escala de totalização do dispositivo de totalização geral.
+
+3. EMA
+
+Quadro 8
+
+>POSIÇÃO NUMA TABELA>
+
+4. Velocidade da correia transportadora
+
+A velocidade da correia transportadora deve ser especificada pelo fabricante. Para instrumentos com velocidade fixa e instrumentos com um mecanismo de controlo manual da velocidade da correia transportadora, a velocidade não deve variar para além de 5 % do valor nominal. A velocidade do produto não deve ser diferente da velocidade da correia transportadora.
+
+5. Totalizador geral
+
+O totalizador geral não deve poder ser reposto em zero.
+
+6. Desempenho sob o efeito de factores de influência e de perturbações electromagnéticas
+
+6.1. O valor do EMA devido a factores de influência, para uma carga não inferior ao Σmin, deve ser igual a 0,7 vezes o valor adequado especificado no Quadro 8, arredondado para o valor da mais próxima divisão da escala de totalização (d).
+
+6.2. O valor crítico de variação devido a uma perturbação deve ser igual a 0,7 vezes o valor adequado especificado no Quadro 8, para uma carga igual a Σmin, para a classe do instrumento, arredondado por excesso para o valor da divisão (d) seguinte da escala de totalização.
