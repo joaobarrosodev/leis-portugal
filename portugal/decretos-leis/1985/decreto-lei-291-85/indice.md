@@ -2,7 +2,7 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º — (Noção e objecto)](artigo-0001.md)
+[Artigo 1.º — (Objecto)](artigo-0001.md)
 
 [Artigo 2.º — (Forma, capital social e outros requisitos das SGII)](artigo-0002.md)
 
@@ -16,7 +16,7 @@
 
 [Artigo 7.º — (Aquisições vedadas)](artigo-0007.md)
 
-[Artigo 8.º — (Limites de endividamento)](artigo-0008.md)
+[Artigo 8.º — (Contratos de arrendamento com opção de compra)](artigo-0008.md)
 
 [Artigo 9.º — (Aumentos de capital)](artigo-0009.md)
 
