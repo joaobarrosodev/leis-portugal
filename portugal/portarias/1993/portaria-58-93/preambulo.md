@@ -10,19 +10,23 @@ Nestes termos, ao abrigo do disposto no artigo 19.º do [Decreto-Lei n.º 549/77
 
 Manda o Governo, pelo Secretário de Estado da Segurança Social, o seguinte:
 
-1.º São integrados no Centro Regional de Segurança Social de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Faro, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarém, Setúbal, Viana do Castelo, Vila Real e Viseu os contribuintes, beneficiários e acções da Caixa de Previdência dos Profissionais de Espectáculos (adiante designada por Caixa), com efeitos reportados a 1 de Outubro de 1993.
+1.º São integrados nos Centros Regionais de Segurança Social do Norte, do Centro, de Lisboa e Vale do Tejo, do Alentejo e do Algarve os contribuintes, beneficiários e acções da Caixa de Previdência dos Profissionais de Espectáculos (adiante designada por Caixa), com efeitos reportados a 1 de Outubro de 1993.
 
-2.º A integração orgânica e funcional da Caixa e do respectivo pessoal no Centro Regional de Segurança Social de Lisboa terá igualmente lugar em 1 de Outubro de 1993.
+2.º A integração orgânica e funcional da Caixa e do respectivo pessoal no Centro Regional de Segurança Social de Lisboa e Vale do Tejo terá igualmente lugar em 1 de Outubro de 1993.
 
-3.º O património imobiliário e os equipamentos da Caixa, bem como as suas posições contratuais, tanto activas como passivas, consideram-se transferidos para a titularidade do Centro Regional de Segurança Social de Lisboa, com efeitos reportados à data da integração, de acordo com os artigos 2.º e 5.º do [Decreto-Lei n.º 515/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1979-365765), de 28 de Dezembro.
+3.º O património imobiliário e os equipamentos da Caixa, bem como as suas posições contratuais, tanto activas como passivas, consideram-se transferidos para a titularidade do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, com efeitos reportados à data da integração de acordo com os artigos 2.º e 5.º do [Decreto-Lei n.º 515/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1979-365765), de 28 de Dezembro.
+
+> Alterado pelo/a [Portaria n.º 871/93](https://diariodarepublica.pt/dr/detalhe/portaria/871-1993-660311), publicado em 1993-09-14.
 
 4.º Dentro do prazo estabelecido nos números anteriores, a Caixa e os centros regionais de segurança social envolvidos no proceso devem acordar sobre as acções necessárias à efectivação das diversas operações que a integração comporte, com o apoio da Direcção-Geral de Apoio Técnico à Gestão.
 
 5.º A gestão financeira do Fundo Especial da Segurança Social dos Profissionais de Espectáculos compete ao Instituto de Gestão Financeira da Segurança Social, nos termos do artigo 19.º do respectivo Regulamento constante da [Portaria n.º 770/83](https://diariodarepublica.pt/dr/detalhe/portaria/770-1983-453801), publicado no Diário da República, 1.ª série, n.º 165, de 20 de Julho de 1983.
 
-6.º A gestão administrativa do Fundo Especial de Segurança Social dos Profissionais de Banca dos Casinos, prevista nos termos do artigo 44.º do respectivo Regulamento constante da [Portaria n.º 140/92](https://diariodarepublica.pt/dr/detalhe/portaria/140-1992-168420), publicado no Diário da República, 1.ª série, n.º 53, de 4 de Março de 1992, transita para a competência do Instituto de Gestão Financeira da Segurança Social a partir da data referida no n.º 1.º da presente portaria.
+6.º A gestão financeira do Fundo Especial de Segurança Social dos Profissionais de Banca dos Casinos, prevista nos termos do artigo 44.º do respectivo Regulamento constante da [Portaria n.º 140/92](https://diariodarepublica.pt/dr/detalhe/portaria/140-1992-168420), publicado no Diário da República, 1.ª série, n.º 53, de 4 de Março de 1992, transita para a competência do Instituto de Gestão Financeira da Segurança Social a partir da data referida no n.º 1.º da presente portaria.
 
-7.º A gestão financeira das prestações dos fundos especiais a que se referem as normas anteriores deste diploma passará para os competentes centros regionais de segurança social.
+> Retificado pelo/a [Declaração de Rectificação n.º 12/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-1993-580653), publicado em 1993-01-30.
+
+7.º A gestão administrativa das prestações dos fundos especiais a que se referem as normas anteriores deste diploma passará para as competentes instituições de segurança social.
 
 8.º O disposto nos números anteriores não prejudica a eventual privatização dos fundos especiais, ao abrigo do artigo 120.º do Código das Associações Mutualistas, aprovado pelo [Decreto-Lei n.º 72/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1990-332432), de 3 de Março, caso em que a gestão incumbirá às instituições que para o efeito forem designadas.
 
