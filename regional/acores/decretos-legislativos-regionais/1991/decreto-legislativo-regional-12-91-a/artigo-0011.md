@@ -23,3 +23,5 @@ i) Dar parecer sobre projectos de investimentos públicos;
 j) Recolher e conservar todos os estudos, relatórios, projectos e outros documentos relacionados com a análise e desenvolvimento da Região, facultando a sua consulta às entidades interessadas desde que tal não constitua prejuízo para terceiros e para os objectivos que determinaram a respectiva elaboração;
 
 l) Preparar e acompanhar, em colaboração com os restantes departamentos governamentais, os programas operacionais e demais intervenções comunitárias relacionadas com os fundos estruturais da Comunidade, em matéria de desenvolvimento regional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02

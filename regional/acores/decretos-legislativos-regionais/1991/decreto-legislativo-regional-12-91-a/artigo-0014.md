@@ -8,4 +8,6 @@
 
 4 - Se a realização de eleições para os órgãos de Governo próprio da Região não permitir o cumprimento dos prazos legalmente estabelecidos, a proposta do Plano Regional deverá ser apresentada à Assembleia Legislativa Regional até ao 90.º dia após a data de aprovação do Programa do Governo.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 1/2001/A - Diário da República n.º 11/2001, Série I-A de 2001-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2001-341431), em vigor a partir de 2001-01-14

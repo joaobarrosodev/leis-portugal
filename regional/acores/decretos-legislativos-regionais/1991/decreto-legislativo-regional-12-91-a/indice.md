@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
+
 [Artigo 1.º — Definição e objectivo do Plano Regional](artigo-0001.md)
 
 [Artigo 2.º — Força jurídica](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 6.º — Audição de entidades](artigo-0006.md)
 
 ### Capítulo II — Orgânica regional de planeamento
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
 
 [Artigo 7.º — Competência política](artigo-0007.md)
 
@@ -34,15 +38,21 @@
 
 ### Capítulo III — Calendário do Plano Regional
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
+
 [Artigo 14.º — Apresentação do Plano Regional pelo Governo Regional](artigo-0014.md)
 
 [Artigo 15.º — Aprovação pela Assembleia Legislativa Regional](artigo-0015.md)
 
 ### Capítulo IV — Participação no Plano Nacional
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
+
 [Artigo 16.º — Representante no Conselho Económico e Social](artigo-0016.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 20/2002/A - Diário da República n.º 123/2002, Série I-A de 2002-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2002-153107), em vigor a partir de 2002-06-02
 
 [Artigo 17.º — Audição das autarquias locais](artigo-0017.md)
 
