@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-06-10 | Directiva 92/34/CEE do Conselho, de 28 de Abril de 1992 |
+| 2005-01-26 | M1 e mais 9 atos |

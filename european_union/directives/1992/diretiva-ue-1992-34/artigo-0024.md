@@ -1,4 +1,4 @@
-###### Artigo 24o.
+###### Artigo 24.º
 
 1. Os Estados-membros velarão por que o material de propagação e as fruteiras produzidos no seu território e destinados à comercialização satisfaçam as exigências previstas na presente directiva.
 
