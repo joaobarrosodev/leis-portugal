@@ -4474,6 +4474,8 @@
 
 [Artigo 1778.º — (Sentença)](anexo/artigo-1778.md)
 
+[Artigo 1778.º-A — Divórcio decretado pelo conservador](anexo/artigo-1778-a.md)
+
 ##### Subsecção III — Divórcio litigioso
 
 > Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
@@ -4636,7 +4638,7 @@
 
 [Artigo 1832.º — (Não indicação da paternidade do marido)](anexo/artigo-1832.md)
 
-[Artigo 1833.º — (Declaração judicial de inexistência de posse de estado)](anexo/artigo-1833.md)
+[Artigo 1833.º — Declaração de inexistência de posse de estado](anexo/artigo-1833.md)
 
 [Artigo 1834.º — (Dupla presunção de paternidade)](anexo/artigo-1834.md)
 
@@ -4785,6 +4787,8 @@
 [Artigo 1886.º — (Educação religiosa)](anexo/artigo-1886.md)
 
 [Artigo 1887.º — (Abandono do lar)](anexo/artigo-1887.md)
+
+[Artigo 1887.º-A — Convívio com irmãos e ascendentes](anexo/artigo-1887-a.md)
 
 ##### Subsecção III — Poder paternal relativamente aos bens dos filhos
 
