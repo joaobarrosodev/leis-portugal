@@ -1,0 +1,5 @@
+###### ARTIGO 178.º — (Interposição)
+
+1. A interposição do recurso faz-se por petição apresentada ou enviada à secretaria, assinada pelo recorrente ou pelo seu mandatário.
+
+2. O recurso considera-se interposto na data em que a petição dê entrada na secretaria.

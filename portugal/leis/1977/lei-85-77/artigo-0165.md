@@ -1,0 +1,7 @@
+###### ARTIGO 165.º — (Serviços administrativos)
+
+Os serviços administrativos constituem uma repartição e compreendem as seguintes secções:
+
+a) Expediente e arquivo;
+
+b) Quadros da magistratura judicial.

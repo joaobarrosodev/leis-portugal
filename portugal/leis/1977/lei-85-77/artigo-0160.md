@@ -1,0 +1,5 @@
+###### ARTIGO 160.º — (Estrutura)
+
+1. Junto do Conselho Superior da Magistratura funcionam os serviços de inspecção.
+
+2. Os serviços de inspecção são constituídos por inspectores judiciais e secretários de inspecção em número constante do quadro anexo.
