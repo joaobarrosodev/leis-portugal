@@ -1,0 +1,3 @@
+###### Artigo 108.º — Justificação da qualidade de trabalhador sazonal
+
+Para justificar a qualidade de trabalhador sazonal, o trabalhador assalariado referido na alínea c) do artigo 1.o do Regulamento deve apresentar o seu contrato de trabalho autenticado pelos serviços de emprego do Estado-membro em cujo território vai exercer ou exerceu a sua actividade. Se, neste Estado-membro, não tiver celebrado contrato de trabalho sazonal, a instituição do país de emprego passa, se necessário, no caso de pedido de prestações, um certificado, com base nas informações fornecidas pelo interessado, comprovativo da natureza sazonal do trabalho que este exerce ou exerceu.

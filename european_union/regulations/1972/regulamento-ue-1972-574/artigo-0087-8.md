@@ -1,0 +1,3 @@
+###### Artigo 87.º(8) — …
+
+Aplicação do artigo 74.o do Regulamento
