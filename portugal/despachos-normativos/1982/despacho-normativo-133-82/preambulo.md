@@ -16,7 +16,9 @@ Em bens do património da empresa:
 
 2 - No presente ano fica vedado à empresa lançar e financiar qualquer projecto de investimento, salvo quando sujeito a autorização específica do Ministro de Estado e das Finanças e do Plano e do Ministro da Habitação, Obras Públicas e Transportes.
 
-3 - É atribuída à CTM - Companhia de Transportes Marítimos, E. P., uma dotação para capital estatutário no montante de 1000 milhões de escudos, a realizar por conta da dotação de 17000 milhões de escudos inscrita no Orçamento Geral do Estado para 1982, que se destina ao saneamento da estrutura financeira da empresa.
+3 - É atribuída à CTM - Companhia de Transportes Marítimos uma dotação para capital estatutário no montante de 1300 milhões de escudos, a realizar por conta da dotação de 17 milhões de escudos inscrita no Orçamento Geral do Estado para 1982, que se destina ao saneamento da estrutura financeira da empresa.
+
+> Alterado pelo/a [Despacho Normativo n.º 292/82](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1982-318149), publicado em 1982-12-30.
 
 4 - É atribuído à CTM - Companhia Portuguesa de Transportes Marítimos, E. P., um subsídio não reembolsável no montante de 500 milhões de escudos, a realizar por conta da dotação de 11000 milhões de escudos inscrita no Orçamento Geral do Estado para 1982, que se destina a compensar a empresa durante o corrente ano pelas obrigações de serviço público que lhe são impostas pelo Estado ao abrigo do n.º 2 do artigo 25.º do [Decreto-Lei n.º 77/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1980-681989), de 16 de Abril.
 
