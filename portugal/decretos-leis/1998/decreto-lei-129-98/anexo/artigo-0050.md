@@ -16,6 +16,10 @@ c) Nos pedidos recebidos por telecópia, logo após a verificação da sua regul
 
 d) Nos pedidos recebidos pelo correio, logo após a abertura da correspondência e a verificação da regularidade formal de cada pedido e do respectivo meio de pagamento.
 
+e) Nos pedidos recebidos por transmissão electrónica de dados, logo após ter sido verificada a regularidade formal de cada pedido e do respectivo pagamento.
+
 5 - Os números de referência podem ser constituídos por séries diferentes, designadamente para os pedidos de reserva, para os pedidos apresentados directamente e para os pedidos recebidos pelo correio.
 
-6 - Em caso de data e hora coincidentes, presume-se terem prioridade cronológica os pedidos recebidos pelo correio sobre os pedidos de certificados apresentados directamente, estes sobre os pedidos recebidos por telecópia e finalmente estes sobre os pedidos de reserva.
+6 - Em caso de data e hora coincidentes, presume-se terem prioridade cronológica os pedidos recebidos pelo correio sobre os pedidos de certificados apresentados directamente, os pedidos de certificados apresentados directamente sobre os pedidos recebidos por telecópia, estes sobre os pedidos recebidos por transmissão electrónica de dados e, finalmente, estes últimos sobre os pedidos de reserva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 12/2001 - Diário da República n.º 21/2001, Série I-A de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2001-314224), em vigor a partir de 2001-01-26

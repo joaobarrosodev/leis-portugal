@@ -11,3 +11,5 @@ Foram ouvidos a Associação Sindical de Conservadores dos Registos, o Sindicato
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2001 - Diário da República n.º 21/2001, Série I-A de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2001-314224), em vigor a partir de 2001-01-26

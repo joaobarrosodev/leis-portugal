@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME DO REGISTO NACIONAL DE PESSOAS COLECTIVAS
 
 ## Título I — Disposições gerais
@@ -138,7 +140,7 @@
 
 [Artigo 45.º — Certificado de admissibilidade de firma ou denominação](anexo/artigo-0045.md)
 
-[Artigo 46.º — Pedido do certificado](anexo/artigo-0046.md)
+[Artigo 46.º — Pedido de certificado](anexo/artigo-0046.md)
 
 [Artigo 47.º — Informação sobre viabilidade de firma ou denominação](anexo/artigo-0047.md)
 
@@ -176,11 +178,15 @@
 
 ## Título IV — Direitos e garantias dos particulares
 
+### Capítulo I — Recurso hierárquico
+
 [Artigo 63.º — Admissibilidade](anexo/artigo-0063.md)
 
 [Artigo 64.º — Prazo de interposição](anexo/artigo-0064.md)
 
 [Artigo 65.º — Procedimento](anexo/artigo-0065.md)
+
+### Capítulo II — Recurso contencioso
 
 [Artigo 66.º — Admissibilidade](anexo/artigo-0066.md)
 

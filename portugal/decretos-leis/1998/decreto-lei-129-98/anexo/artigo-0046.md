@@ -1,4 +1,4 @@
-###### Artigo 46.º — Pedido do certificado
+###### Artigo 46.º — Pedido de certificado
 
 1 - Os certificados de admissibilidade de firma ou denominação, bem como os certificados negativos para efeitos de registo de nome de estabelecimento, são pedidos em impresso próprio, apresentado directamente nos serviços de recepção do RNPC ou ainda por correio, telecópia ou através da conservatória do registo comercial competente ou do cartório notarial em que é celebrado ou alterado o contrato de sociedade.
 
@@ -7,3 +7,7 @@
 3 - A apresentação do pedido de certificado pode ser precedida de pedido pessoal ou telefónico de reserva de firma ou denominação.
 
 4 - A apresentação dos pedidos por telecópia, bem como a reserva telefónica de firma ou denominação, está sujeita à celebração prévia de protocolo entre o RNPC e os serviços ou entidades interessados, por forma a garantir a autenticidade dos pedidos e a fixar a forma de pagamento dos emolumentos.
+
+5 - Os certificados de admissibilidade de firma ou denominação podem, ainda, ser pedidos por transmissão electrónica de dados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 12/2001 - Diário da República n.º 21/2001, Série I-A de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2001-314224), em vigor a partir de 2001-01-26
