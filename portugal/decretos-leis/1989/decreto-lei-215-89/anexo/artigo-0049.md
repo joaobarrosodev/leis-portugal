@@ -1,6 +1,8 @@
-###### Artigo 49.º — Partidos políticos
+###### Artigo 49.º — Comissões vitivinícolas regionais
 
-Os partidos políticos, não estão sujeitos ao IRC, sem prejuízo do disposto no n.º 1 do artigo 22.º do Decreto-Lei n.º 595/74, de 7 de Novembro.
+São isentos de IRC os rendimentos das comissões vitivinícolas regionais criadas nos termos da Lei n.º 8/85, de 4 de Junho, e legislação complementar, com excepção dos juros de depósito e outros rendimentos de capitais, que são tributados à taxa de 20%.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, Suplemento n.º 1, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-11-30
 

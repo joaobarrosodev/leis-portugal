@@ -1,10 +1,10 @@
-###### Artigo 31.º — Acções admitidas à negociação dos mercados de bolsa
+###### Artigo 31.º — Sociedades gestoras de participações sociais (SGPS) e sociedades de capital de risco (SCR)
 
-Até 31 de Dezembro de 2001, os dividendos distribuídos de acções admitidas à negociação dos mercados de bolsa contam para efeitos de IRS ou IRC pelos seguintes valores:
+1 - Às SGPS e às SCR é aplicável o disposto no n.º 1 do artigo 46.º do CIRC, sem dependência dos requisitos aí exigidos quanto à percentagem de participação e ao prazo em que esta tenha permanecido na sua titularidade.
 
-a) Exercício de 2000 - 60% do seu valor;
+2 - Às mais-valias e menos-valias obtidas pelas SGPS e SCR, mediante a venda ou troca das quotas ou acções de que sejam titulares, é aplicável o disposto no artigo 45.º do Código do IRC, sempre que o respectivo valor de realização seja reinvestido, total ou parcialmente, na aquisição de outras quotas, acções ou títulos emitidos pelo Estado, no prazo aí fixado.
 
-b) Exercício de 2001 - 80% do seu valor.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 

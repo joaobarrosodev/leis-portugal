@@ -32,9 +32,11 @@
 
 ## Anexo — ESTATUTO DOS BENEFÍCIOS FISCAIS
 
-## Parte I — Das disposições gerais
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-### Capítulo I — Princípios fundamentais
+## Parte I — Princípios gerais
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
@@ -62,158 +64,148 @@
 
 [Artigo 13.º — Transmissão dos benefícios fiscais](anexo/artigo-0013.md)
 
-### Capítulo II — Do processo
+## Parte II — Benefícios fiscais com carácter estrutural
 
-#### Secção I — Do reconhecimento dos benefícios fiscais
-
-[Artigo 14.º — O princípio da iniciativa dos interessados](anexo/artigo-0014.md)
-
-[Artigo 15.º — Reconhecimento dos benefícios não controlados pela Administração](anexo/artigo-0015.md)
-
-[Artigo 16.º — Pedido de reconhecimento autónomo, fiscalização e recursos](anexo/artigo-0016.md)
-
-#### Secção II — Do processo de consulta prévia
-
-[Artigo 17.º — Definição e efeitos da consulta prévia](anexo/artigo-0017.md)
-
-## Parte II — Dos benefícios fiscais
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
-### Capítulo I — Do sistema financeiro e mercado de capitais
+### Capítulo I — Benefícios de natureza social
 
-[Artigo 18.º — Mais-valias e menos-valias - Reinvestimento dos valores de realização](anexo/artigo-0018.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 19.º — Fundos de investimento](anexo/artigo-0019.md)
+[Artigo 14.º — Fundos de pensões e equiparáveis](anexo/artigo-0014.md)
 
-[Artigo 20.º — Fundos de pensões e equiparáveis](anexo/artigo-0020.md)
+[Artigo 15.º — Contribuições das entidades patronais para regimes de segurança social](anexo/artigo-0015.md)
 
-[Artigo 20.º-A — Contribuição das entidades patronais para regimes de segurança social](anexo/artigo-0020-a.md)
+[Artigo 16.º — Deficientes](anexo/artigo-0016.md)
+
+[Artigo 17.º — Criação de empregos para jovens](anexo/artigo-0017.md)
+
+### Capítulo II — Benefícios à poupança
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
+
+[Artigo 18.º — Conta poupança-habitação](anexo/artigo-0018.md)
+
+[Artigo 19.º — Conta poupança-reformados](anexo/artigo-0019.md)
+
+[Artigo 20.º — Conta-emigrante](anexo/artigo-0020.md)
 
 [Artigo 21.º — Fundos de poupança-reforma, poupança-educação e poupança-reforma/educação](anexo/artigo-0021.md)
 
-[Artigo 21.º-A — Planos de poupança em acções](anexo/artigo-0021-a.md)
+### Capítulo III — Benefícios ao sistema financeiro e mercado de capitais
 
-[Artigo 22.º — Aplicações por prazo superior a cinco anos](anexo/artigo-0022.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 22.º-A](anexo/artigo-0022-a.md)
+[Artigo 22.º — Fundos de investimento](anexo/artigo-0022.md)
 
-[Artigo 23.º — Sociedades de capital de risco](anexo/artigo-0023.md)
+[Artigo 23.º — Aplicações por prazo superior a cinco anos](anexo/artigo-0023.md)
 
-[Artigo 24.º — Sociedades de desenvolvimento regional](anexo/artigo-0024.md)
+[Artigo 24.º — Planos de poupança em acções](anexo/artigo-0024.md)
 
-[Artigo 25.º — Sociedades de fomento empresarial](anexo/artigo-0025.md)
+[Artigo 25.º — Mais-valias no âmbito do processo de privatização](anexo/artigo-0025.md)
 
-[Artigo 26.º — Sociedades de gestão e investimento imobiliário](anexo/artigo-0026.md)
+[Artigo 26.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0026.md)
 
-[Artigo 27.º — Sociedades de investimento](anexo/artigo-0027.md)
+[Artigo 27.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0027.md)
 
-[Artigo 28.º — Sociedades financeiras de corretagem](anexo/artigo-0028.md)
+[Artigo 28.º — Serviços financeiros de entidades públicas](anexo/artigo-0028.md)
 
-[Artigo 29.º — Clubes de investidores](anexo/artigo-0029.md)
+[Artigo 29.º — Swaps e empréstimos de instituições financeiras não residentes](anexo/artigo-0029.md)
 
-[Artigo 30.º — Empresas de seguros](anexo/artigo-0030.md)
+[Artigo 30.º — Depósitos de instituições de crédito não residentes](anexo/artigo-0030.md)
 
-[Artigo 30.º-A — Associações de bolsa, associações prestadoras de serviços especializados e associação nacional dos intermediários financeiros do mercado de balcão](anexo/artigo-0030-a.md)
+[Artigo 31.º — Sociedades gestoras de participações sociais (SGPS) e sociedades de capital de risco (SCR)](anexo/artigo-0031.md)
 
-[Artigo 30.º-B — Fundos de garantia](anexo/artigo-0030-b.md)
+[Artigo 32.º — Clubes de investidores](anexo/artigo-0032.md)
 
-[Artigo 30.º-C — Lucros imputáveis a actividades exercidas em Macau](anexo/artigo-0030-c.md)
+### Capítulo IV — Benefícios fiscais às zonas francas
 
-[Artigo 30.º-D — Empresas armadoras da marinha mercante nacional](anexo/artigo-0030-d.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 31.º — Acções admitidas à negociação dos mercados de bolsa](anexo/artigo-0031.md)
+[Artigo 33.º — Zona Franca da Madeira e Zona Franca da ilha de Santa Maria](anexo/artigo-0033.md)
 
-[Artigo 32.º — Acções adquiridas no âmbito das privatizações](anexo/artigo-0032.md)
+[Artigo 34.º — Regime especial da Zona Franca da Madeira](anexo/artigo-0034.md)
 
-[Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
+### Capítulo V — Benefícios fiscais em razão de relações internacionais
 
-[Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado](anexo/artigo-0032-b.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 32.º-C — Mais-valias no âmbito do processo de privatização](anexo/artigo-0032-c.md)
+[Artigo 35.º — Isenção do pessoal das missões diplomáticas e consulares e das organizações estrangeiras ou internacionais](anexo/artigo-0035.md)
 
-[Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
+[Artigo 36.º — Isenção do pessoal em missões de salvaguarda de paz](anexo/artigo-0036.md)
 
-[Artigo 34.º — Contratos de futuros e opções celebrados em bolsa de valores](anexo/artigo-0034.md)
+[Artigo 37.º — Acordos e relações de cooperação](anexo/artigo-0037.md)
 
-[Artigo 34.º-A — Operações de contrapartida](anexo/artigo-0034-a.md)
+[Artigo 38.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0038.md)
 
-[Artigo 35.º — Transformação de sociedades por quotas em sociedades anónimas e ofertas públicas de aquisição de acções](anexo/artigo-0035.md)
+### Capítulo VI — Benefícios fiscais ao investimento produtivo
 
-[Artigo 36.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0036.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 36.º-A — Swaps e empréstimos de instituições financeiras não residentes](anexo/artigo-0036-a.md)
+[Artigo 39.º — Benefícios fiscais ao investimento de natureza contratual](anexo/artigo-0039.md)
 
-[Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
+### Capítulo VII — Benefícios fiscais relativos a imóveis
 
-[Artigo 38.º — Conta poupança-habitação](anexo/artigo-0038.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 39.º — Contas poupança-reformados](anexo/artigo-0039.md)
+[Artigo 40.º — Isenções](anexo/artigo-0040.md)
 
-[Artigo 40.º — Contas poupança-emigrantes](anexo/artigo-0040.md)
+[Artigo 41.º — Casas de renda condicionada](anexo/artigo-0041.md)
 
-[Artigo 40.º-A — Depósitos de instituições de crédito não residentes](anexo/artigo-0040-a.md)
+[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0042.md)
 
-### Capítulo II — Das zonas francas
+[Artigo 43.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0043.md)
 
-[Artigo 41.º — Zona Franca da Madeira e Zona Franca da Ilha de Santa Maria](anexo/artigo-0041.md)
+[Artigo 44.º — Prédios adquiridos ou construídos através do sistema «poupança-emigrante»](anexo/artigo-0044.md)
 
-[Artigo 41.º-A — Regime especial da Zona Franca da Madeira](anexo/artigo-0041-a.md)
+[Artigo 45.º — Prédios de reduzido valor patrimonial](anexo/artigo-0045.md)
 
-### Capítulo III — Dos outros benefícios
+[Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma](anexo/artigo-0046.md)
 
-[Artigo 42.º — Isenção do pessoal das missões diplomáticas e consulares e das organizações estrangeiras ou internacionais](anexo/artigo-0042.md)
+[Artigo 47.º — Parques de estacionamento subterrâneos](anexo/artigo-0047.md)
 
-[Artigo 42.º-A — Isenção de pessoal em missões de salvaguarda de paz](anexo/artigo-0042-a.md)
+### Capítulo VIII — Outros benefícios
 
-[Artigo 43.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0043.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 44.º — Deficientes](anexo/artigo-0044.md)
+[Artigo 48.º — Empresas armadoras da marinha mercante nacional](anexo/artigo-0048.md)
 
-[Artigo 45.º — Propriedade intelectual](anexo/artigo-0045.md)
+[Artigo 49.º — Comissões vitivinícolas regionais](anexo/artigo-0049.md)
 
-[Artigo 46.º — Acordos e relações de cooperação](anexo/artigo-0046.md)
+[Artigo 50.º — Entidades gestoras de sistemas de embalagens e resíduos de embalagens](anexo/artigo-0050.md)
 
-[Artigo 47.º — Estabelecimentos de ensino particular](anexo/artigo-0047.md)
+[Artigo 51.º — Utilização de inventário permanente de existências](anexo/artigo-0051.md)
 
-[Artigo 47.º-A — Sociedades ou associações científicas internacionais](anexo/artigo-0047-a.md)
+[Artigo 52.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0052.md)
 
-[Artigo 47.º-B — Sociedades de agricultura de grupo](anexo/artigo-0047-b.md)
+[Artigo 53.º — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0053.md)
 
-[Artigo 48.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0048.md)
+[Artigo 54.º — Estabelecimentos de ensino particular](anexo/artigo-0054.md)
 
-[Artigo 48.º-A — Criação de emprego para jovens](anexo/artigo-0048-a.md)
+[Artigo 55.º — Sociedades ou associações científicas internacionais](anexo/artigo-0055.md)
 
-[Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
+[Artigo 56.º — Propriedade intelectual](anexo/artigo-0056.md)
 
-[Artigo 49.º-A — Incentivos fiscais ao investimento de natureza contratual](anexo/artigo-0049-a.md)
+## Parte III — Benefícios fiscais com carácter temporário
 
-[Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
-[Artigo 49.º-C — Utilização de inventário permanente de existências](anexo/artigo-0049-c.md)
+[Artigo 57.º — Obrigações - Imposto sobre as sucessões e doações por avença](anexo/artigo-0057.md)
 
-[Artigo 49.º-D — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0049-d.md)
+[Artigo 58.º — Acções admitidas à negociação dos mercados de bolsa](anexo/artigo-0058.md)
 
-[Artigo 49.º-E — Despesas com aconselhamento jurídico e patrocínio judiciário](anexo/artigo-0049-e.md)
+[Artigo 59.º — Acções adquiridas no âmbito das privatizações](anexo/artigo-0059.md)
 
-[Artigo 49.º-F — Entidades gestoras de sistemas de embalagem e resíduos de embalagens](anexo/artigo-0049-f.md)
+[Artigo 60.º — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado](anexo/artigo-0060.md)
 
-## Parte III — Dos benefícios fiscais na contribuição autárquica
+[Artigo 61.º — Sociedades de gestão e investimento imobiliário (SGII)](anexo/artigo-0061.md)
 
-[Artigo 50.º — Isenções](anexo/artigo-0050.md)
+[Artigo 62.º — Contratos de futuros e opções celebrados em bolsa de valores](anexo/artigo-0062.md)
 
-[Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
+[Artigo 63.º — Sociedades de agricultura de grupo](anexo/artigo-0063.md)
 
-[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados à habitação](anexo/artigo-0052.md)
-
-[Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
-
-[Artigo 54.º — Prédios adquiridos ou construídos através do sistema poupança-emigrante](anexo/artigo-0054.md)
-
-[Artigo 55.º — Prédios de reduzido valor patrimonial](anexo/artigo-0055.md)
-
-[Artigo 56.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma](anexo/artigo-0056.md)
-
-[Artigo 57.º — Parques de estacionamento subterrâneos](anexo/artigo-0057.md)
+[Artigo 64.º — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0064.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)

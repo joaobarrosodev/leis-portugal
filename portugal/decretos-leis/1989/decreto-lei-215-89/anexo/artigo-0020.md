@@ -1,10 +1,10 @@
-###### Artigo 20.º — Fundos de pensões e equiparáveis
+###### Artigo 20.º — Conta-emigrante
 
-1 - São isentos de IRC os rendimentos dos fundos de pensões e equiparáveis, constituídos de acordo com a legislação nacional.
+1 - A taxa do IRS incidente sobre os juros de depósitos a prazo produzidos por conta-emigrante é de 57,5% da taxa a que se refere a alínea a) do n.º 3 do artigo 71.º do Código do IRS.
 
-2 - São isentos de imposto municipal de sisa e do imposto sobre as sucessões e doações, por avença, os fundos de pensões e equiparáveis constituídos de acordo com a legislação nacional.
+2 - Ficam isentos do imposto sobre as sucessões e doações as transmissões por morte a favor dos legítimos herdeiros, os saldos e os certificados de depósito, à data da abertura da herança do titular da conta-emigrante, constituída nos termos legais, com o limite das contas poupança-reformados.
 
-3 - Ficam isentas do imposto sobre as sucessões e doações as transmissões por morte a favor do cônjuge sobrevivo e dos filhos ou adoptados, no caso de adopção plena, dos valores acumulados afectos a fundos de pensões resultantes de contribuições individuais dos participantes.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 

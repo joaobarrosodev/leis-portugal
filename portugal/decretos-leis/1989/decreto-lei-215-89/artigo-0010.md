@@ -8,6 +8,8 @@
 
 4 - Exceptua-se ainda do disposto no n.º 2 o Estado, actuando através da Direcção-Geral do Tesouro, relativamente aos rendimentos de capitais provenientes das aplicações financeiras que realize, caso em que estes rendimentos se encontram sujeitos a tributação, autonomamente, com dispensa de retenção na fonte de IRC, pela diferença, verificada em cada exercício, entre aqueles rendimentos de capitais e os juros devidos pela remuneração de contas no âmbito da prestação de serviços equiparados aos da actividade bancária, ao abrigo do artigo 2.º do Regime de Tesouraria do Estado, aprovado pelo Decreto-Lei n.º 191/99, de 5 de Junho, sendo o imposto entregue até 15 de Janeiro do ano seguinte, sem prejuízo da tributação destes últimos por retenção na fonte nos termos gerais.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
+
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01

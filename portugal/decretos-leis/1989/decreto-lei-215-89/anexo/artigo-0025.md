@@ -1,5 +1,7 @@
-###### Artigo 25.º — Sociedades de fomento empresarial
+###### Artigo 25.º — Mais-valias no âmbito do processo de privatização
 
-Às sociedades de fomento empresarial que venham a constituir-se até 31 de Dezembro de 1990 aplica-se, nos mesmos termos, o regime de benefícios fiscais estabelecido para as sociedades de capital de risco, mas valendo a isenção do IRC no ano da constituição e nos sete anos seguintes.
+Para efeito de apuramento do lucro tributável em IRC das empresas de capitais exclusivamente públicos, bem como das sociedades que com elas se encontram em relação de domínio, são excluídas da base tributável as mais-valias provenientes de operações de privatização ou de processos de reestruturação efectuados de acordo com orientações estratégicas no quadro de exercício da função accionista do Estado, e como tal reconhecidos por despacho do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Revogado pelo/a Artigo 10.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

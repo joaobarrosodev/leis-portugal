@@ -1,14 +1,8 @@
-###### Artigo 46.º — Acordos e relações de cooperação
+###### Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma
 
-1 - Ficam isentas de IRS as pessoas deslocadas no estrangeiro ao abrigo de acordos de cooperação, relativamente aos rendimentos auferidos no âmbito do respectivo acordo.
+Ficam isentos de contribuição autárquica os prédios integrados em fundos de investimento imobiliário e equiparáveis, em fundos de pensões constituídos de acordo com a legislação nacional e em fundos de poupança-reforma.
 
-2 - Ficam igualmente isentos de IRS os militares e elementos das forças de segurança deslocados no estrangeiro ao abrigo de acordos de cooperação técnico-militar celebrados pelo Estado Português e ao serviço deste, relativamente aos rendimentos auferidos no âmbito do respectivo acordo.
-
-3 - O Ministro das Finanças pode, a requerimento das entidades interessadas, ou registo, conceder isenção de IRS relativamente aos rendimentos auferidos por pessoas deslocadas no estrangeiro ao serviço daquelas, ao abrigo de contratos celebrados com entidades estrangeiras, desde que sejam demonstradas as vantagens desses contratos para o interesse nacional.
-
-4 - O disposto nos números anteriores não prejudica o englobamento dos rendimentos isentos, para efeitos do disposto no artigo 72.º do Código do IRS e determinação da taxa aplicável ao restante rendimento colectável.
-
-5 - A isenção a que se refere o n.º 3 é extensível, nas mesmas condições, a rendimentos auferidos por pessoas deslocadas no estrangeiro, desde que exerçam a sua actividade no âmbito de profissões constantes da lista anexa ao Código do IRS, líquidos dos encargos previstos no artigo 26.º do referido Código.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 

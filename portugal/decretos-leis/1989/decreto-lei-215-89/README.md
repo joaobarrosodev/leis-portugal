@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-01-01 | Lei n.º 3-B/2000 e mais 1 ato |
 | 2001-01-01 | Declaração de Rectificação n.º 7/2001 e mais 4 atos |
 | 2001-02-08 | Decreto-Lei n.º 28/2001 |
+| 2001-07-08 | Decreto-Lei n.º 198/2001 |

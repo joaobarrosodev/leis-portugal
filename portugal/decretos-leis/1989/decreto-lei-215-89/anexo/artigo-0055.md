@@ -1,8 +1,10 @@
-###### Artigo 55.º — Prédios de reduzido valor patrimonial
+###### Artigo 55.º — Sociedades ou associações científicas internacionais
 
-1 - Ficam isentos de contribuição autárquica os prédios rústicos e urbanos pertencentes a sujeitos passivos cujo rendimento bruto total do agregado familiar englobado para efeitos de IRS não seja superior ao dobro do salário mínimo nacional e cujo valor patrimonial global não exceda 1345 contos.
+1 - O Ministro das Finanças pode, a requerimento das interessadas e com base em informação fundamentada da Direcção-Geral dos Impostos, conceder isenção total ou parcial de IRC às sociedades ou associações científicas internacionais sem fim lucrativo que estabeleçam as suas sedes permanentes em Portugal.
 
-2 - As isenções a que se refere o número anterior serão reconhecidas pelo chefe da repartição de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, que deverá ser apresentado pelos sujeitos passivos até 30 de Junho do ano em que terá início a isenção solicitada.
+2 - A Direcção-Geral dos Impostos pode solicitar parecer aos serviços competentes do ministério da tutela com vista à elaboração da informação mencionada no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 
