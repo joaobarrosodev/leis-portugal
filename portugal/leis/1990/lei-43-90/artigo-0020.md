@@ -1,11 +1,11 @@
-###### Artigo 17.º — Publicação
+###### Artigo 17.º — Poderes da comissão
 
-1 - São publicadas na íntegra as petições:
+1 - A comissão pode ouvir os peticionantes, solicitar depoimentos de quaisquer cidadãos e requerer e obter informações e documentos de outros órgãos de soberania ou de quaisquer entidades públicas ou privadas, sem prejuízo do disposto na lei sobre segredo de Estado, segredo de justiça ou sigilo profissional, podendo solicitar à Administração Pública as diligências que se mostrem necessárias.
 
-a) Assinadas por um mínimo de 1000 cidadãos;
+2 - Após exame da questão suscitada pelo peticionante, a comissão poderá solicitar, sob proposta do relator, que as entidades competentes tomem posição sobre a matéria.
 
-b) Que o Presidente da Assembleia da República, sob proposta da Comissão de Petições, entender que devem ser publicadas.
+3 - O cumprimento do solicitado tem prioridade sobre quaisquer outros serviços da Administração Pública, devendo ser efectuado no prazo máximo de 20 dias.
 
-2 - São igualmente publicados os relatórios da Comissão de Petições relativos às petições referidas no n.º 1 ou que o Presidente da Assembleia da República, sob proposta daquela, entenda que devem ser publicados.
+4 - As solicitações previstas neste artigo devem referir a presente lei e transcrever o número anterior, bem como o artigo 19.º
 
-3 - Semestralmente, a Comissão de Petições relatará ao Plenário o sentido essencial das petições recebidas e das medidas sobre elas tomadas.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21

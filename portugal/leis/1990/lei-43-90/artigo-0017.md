@@ -1,11 +1,19 @@
 ###### Artigo 15.º — Tramitação
 
-1 - As petições dirigidas à Assembleia da República são endereçadas ao Presidente e apreciadas pela comissão especialmente constituída para o efeito.
+1 - As petições dirigidas à Assembleia da República são endereçadas ao Presidente da Assembleia da República e apreciadas pelas comissões competentes em razão da matéria ou por comissão especialmente constituída para o efeito, que poderá ouvir aquelas.
 
-2 - A Comissão de Petições pode ouvir as comissões competentes em razão da matéria.
+2 - A composição e o funcionamento da comissão ou comissões referidas no número anterior constam do Regimento da Assembleia da República.
 
-3 - As comissões podem ouvir os peticionantes, solicitar depoimentos de quaisquer cidadãos e requerer informações e documentos a outros órgãos de soberania ou a quaisquer serviços públicos e privados, sem prejuízo do disposto na lei sobre sigilo profissional ou segredo de Estado.
+3 - Recebida a petição, a comissão competente procede ao seu exame para verificar:
 
-4 - Findo o exame da petição, é elaborado relatório, devendo a Comissão de Petições enviar o relatório final ao Presidente da Assembleia da República, com proposta de providências que julgue adequadas, se for caso disso.
+a) Se ocorre algumas das causas legalmente previstas que determinem o seu indeferimento liminar;
 
-5 - Os prazos para apreciação de petições e sua prorrogação, a composição e o funcionamento da Comissão de Petições e respectivos poderes e deveres constam do Regimento da Assembleia da República.
+b) Se foram observados os requisitos mencionados nos n.os 2 e 4 do artigo 9.º
+
+4 - A comissão competente deve apreciar as petições no prazo prorrogável de 60 dias a contar da data da reunião a que se refere o número anterior.
+
+5 - Se ocorrer o caso previsto no n.º 5 do artigo 9.º, o prazo estabelecido no número anterior só começa a correr na data em que se mostrem supridas as deficiências verificadas.
+
+6 - Findo o exame da petição, é elaborado um relatório final, que deverá ser enviado ao Presidente da Assembleia da República com a proposta das providências que julgue adequadas, se for caso disso.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21

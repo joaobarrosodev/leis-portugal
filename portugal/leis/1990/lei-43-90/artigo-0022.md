@@ -1,9 +1,7 @@
-###### Artigo 18.º — Apreciação pelo Plenário
+###### Artigo 18.º — Diligência conciliadora
 
-1 - São apreciadas pelo Plenário as petições colectivamente apresentadas à Assembleia da República, subscritas por um número mínimo de 1000 assinaturas e que tenham sido admitidas pelas comissões.
+1 - Concluídos os procedimentos previstos no artigo 17.º, a comissão pode ainda realizar uma diligência conciliadora, desde que esta seja devidamente justificada.
 
-2 - As petições são enviadas ao Presidente, para agendamento, acompanhadas do relatório e dos elementos instrutórios, se os houver.
+2 - Havendo diligência conciliadora, o presidente da comissão convidará a entidade em causa no sentido de poder corrigir a situação ou reparar os efeitos que deram origem à petição.
 
-3 - A matéria constante da petição não é submetida a votação, mas, com base na mesma, qualquer deputado ou grupo parlamentar pode exercer o direito de iniciativa, nos termos regimentais, caso em que a mesma será apreciada nos termos do n.º 2.
-
-4 - Do que se passar será dado conhecimento ao primeiro signatário da petição, a quem será enviado um exemplar do número do Diário da Assembleia da República em que se mostre reproduzido o debate, a eventual apresentação de qualquer proposta com ele conexa e o resultado da respectiva votação.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21

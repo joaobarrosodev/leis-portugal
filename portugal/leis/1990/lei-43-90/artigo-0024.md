@@ -1,5 +1,15 @@
-###### Artigo 20.º — Entrada em vigor
+###### Artigo 20.º — Apreciação pelo Plenário
 
-A presente lei entra em vigor no 20.º dia posterior ao da sua publicação.
+1 - As petições são apreciadas em Plenário sempre que se verifique uma das condições seguintes:
 
-> Nota: [Artigo 4.º, Lei n.º 63/2020 - Diário da República n.º 211/2020, Série I de 2020-10-29](https://diariodarepublica.pt/dr/detalhe/lei/63-2020-146809939) O disposto na alínea a) do n.º 1 do presente artigo só se aplica às petições que derem entrada a partir do dia 30-10-2020.
+a) Sejam subscritas por mais de 4000 cidadãos;
+
+b) Seja elaborado relatório e parecer favorável à sua apreciação em Plenário, devidamente fundamentado, tendo em conta, em especial, o âmbito dos interesses em causa, a sua importância social, económica ou cultural e a gravidade da situação objecto da petição.
+
+2 - As petições que, nos termos do número anterior, estejam em condições de serem apreciadas pelo Plenário são enviadas ao Presidente da Assembleia da República, para agendamento, acompanhadas dos relatórios devidamente fundamentados e dos elementos instrutórios, se os houver.
+
+3 - A matéria constante da petição não é submetida à votação, mas, com base na mesma, qualquer Deputado ou grupo parlamentar pode exercer o direito de iniciativa, nos termos regimentais, e, aquando da apreciação desta, será avocada a petição.
+
+4 - Do que se passar será dado conhecimento ao primeiro signatário da petição, a quem será enviado um exemplar do número do Diário da Assembleia da República em que se mostre reproduzido o debate, a eventual apresentação de qualquer proposta com ele conexa e o resultado da respectiva votação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21
