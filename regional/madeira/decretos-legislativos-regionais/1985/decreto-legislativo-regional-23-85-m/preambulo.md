@@ -11,21 +11,3 @@ Esta transformação legislativa nacional, em matérias internacionalmente ligad
 Daí que se tivesse feito sentir a necessidade imperiosa de prorrogar os prazos de remição por mais 1 ano. Esta medida, que, devido aos fundamentos atrás expostos, assume um carácter de excepcionalidade, será a última prorrogação dos prazos de remição de colónia.
 
 Assim, nos termos da alínea b) do artigo 22.º do [Decreto-Lei n.º 318-D/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-d-1976-345536), de 30 de Abril, a Assembleia Regional aprova, para valer como lei, o seguinte:
-
-Artigo 1.º Os prazos de remição do [Decreto Legislativo Regional n.º 17/83/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-1983-444431), de 21 de Dezembro, passam a ser os seguintes:
-
-a) Até 31 de Dezembro de 1986 e até 31 de Dezembro de 1989, os contemplados na alínea a) do artigo 1.º, respectivamente;
-
-b) Até 31 de Dezembro de 1991, o contemplado na alínea b) do artigo 1.º
-
-Art. 2.º Fica revogada qualquer legislação em contrário.
-
-Art. 3.º O presente diploma entra em vigor no dia seguinte ao da sua publicação.
-
-Aprovado em sessão plenária em 17 de Dezembro de 1985.
-
-O Presidente da Assembleia Regional, Jorge Nélio Praxedes Ferraz Mendonça.
-
-Assinado em 23 de Dezembro de 1985.
-
-O Ministro da República para a Região Autónoma da Madeira, Lino Dias Miguel.
