@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -39,6 +41,8 @@
 [Artigo 13.º — Situação dos recintos com actividades perigosas](anexo/artigo-0013.md)
 
 ### Capítulo III — Disposições construtivas
+
+[Artigo 14.º — Critérios de segurança](anexo/artigo-0014.md)
 
 #### Secção I — Resistência mecânica dos elementos estruturais
 
@@ -250,6 +254,8 @@
 
 #### Secção V — Locais do tipo C1
 
+[Artigo 98.º — Campo de aplicação](anexo/artigo-0098.md)
+
 [Subsecção V — .1](anexo/subseccao-v.md)
 
 [Artigo 99.º — Constituição](anexo/artigo-0099.md)
@@ -342,6 +348,8 @@
 
 #### Secção VIII — Vias de evacuação
 
+[Artigo 135.º — Disposições comuns](anexo/artigo-0135.md)
+
 [Subsecção VIII — .1](anexo/subseccao-viii.md)
 
 [Artigo 136.º — Condições gerais](anexo/artigo-0136.md)
@@ -367,6 +375,8 @@
 [Artigo 145.º — Escadas mecânicas](anexo/artigo-0145.md)
 
 ### Capítulo V — Instalações técnicas
+
+[Artigo 146.º — Critérios de segurança](anexo/artigo-0146.md)
 
 #### Secção I — Instalações eléctricas
 

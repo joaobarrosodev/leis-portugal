@@ -49,3 +49,5 @@ c) A boca de aspiração de cada ligação será protegida com grelha em materia
 14 - As caixas de evacuação das águas de despejo dos tanques serão colocadas nas zonas mais profundas da soleira e devem ser protegidas por meio de grelhas de material inoxidável e solidamente fixadas por forma a evitar a sua remoção pelos utentes.
 
 15 - O dimensionamento dos equipamentos obedece às regras constantes dos anexo II e III ao presente diploma.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 65/97 - Diário da República n.º 75/1997, Série I-A de 1997-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-1997-527808), em vigor a partir de 1997-04-01
