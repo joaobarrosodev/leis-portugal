@@ -27,3 +27,5 @@ b) Outros equipamentos:
 Para serviço exclusivo do proprietário e para serviços prestados a terceiros: as taxas a fixar pelas comissões administrativas, caso por caso.
 
 6 - Os proprietários dos equipamentos a que alude o número anterior são responsáveis por quaisquer danos causados ao pessoal e aos bens das administrações portuárias ou de terceiros.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

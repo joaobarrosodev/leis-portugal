@@ -15,3 +15,5 @@ d) As que transportem e pretendam desembarcar ou embarcar gado vivo ou alimentos
 e) As embarcações porta-contentores, car-ferry e rol-on/rol-off que movimentem no porto mercadorias transportadas unicamente por sistemas especializados.
 
 3 - Quando o interesse do porto imponha uma solução diversa das previstas no número anterior, será o assunto resolvido, em última instância, pelo respectivo director.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

@@ -5,3 +5,5 @@
 2 - Feita a atracação da embarcação, fica a cargo do navio manter a sua segurança e vigiar os cabos de amarração.
 
 3 - As amarrações em terra serão feitas pelo pessoal das administrações portuárias, salvo nos casos em que seja permitida a execução dos serviços por pessoal estranho, mas de acordo com as prescrições dessas administrações.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14

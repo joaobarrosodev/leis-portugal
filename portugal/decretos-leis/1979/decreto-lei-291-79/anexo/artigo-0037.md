@@ -5,3 +5,5 @@
 2 - O material perdido ou inutilizado será pago às administrações portuárias ao preço do mercado, acrescido de 20%.
 
 3 - Os causadores dos estragos são, também, responsáveis pelo pagamento de indemnizações por desaproveitamento das obras e imobilização de equipamentos, pelo tempo que permanecerem inoperacionais.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 273/2000 - Diário da República n.º 259/2000, Série I-A de 2000-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964), em vigor a partir de 2000-11-14
