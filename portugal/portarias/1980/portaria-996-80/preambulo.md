@@ -102,7 +102,9 @@ deve ler-se:
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1980/11/26900/39273929.pdf)
 
-Os lugares de motorista de pesados de 1.ª ou de 2.ª que vagarem pela integração do pessoal que exerce esta função no mapa anexo IV a que se refere o n.º 2 do artigo 57.º do [Decreto-Lei n.º 361/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/361-1977-286520), de 1 de Setembro, acrescerão aos lugares de motorista de ligeiros de 1.ª ou de 2.ª
+Dos lugares de motorista de pesados de 1.ª classe ou de 2.ª classe que vagarem pela integração do pessoal que exerce esta função no âmbito do mapa anexo IV a que se refere o n.º 2 do artigo 57.º do [Decreto-Lei n.º 361/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/361-1977-286520), de 1 de Setembro, acrescerão 10 aos lugares de motorista de ligeiros de 1.ª classe ou de 2.ª classe, mantendo-se 1 em motorista de pesados de 1.ª classe ou de 2.ª classe.
+
+> Alterado pelo/a [Portaria n.º 888/82](https://diariodarepublica.pt/dr/detalhe/portaria/888-1982-375216), publicado em 1982-09-22.
 
 8.º No quadro anexo XI da [Portaria n.º 284/80](https://diariodarepublica.pt/dr/detalhe/portaria/284-1980-474529), Direcção-Geral das Indústrias Transformadoras Ligeiras, os lugares de adjunto administrativo e de secretária esteno-dactilógrafa serão extintos quando vagarem.
 
