@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Viseu:
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é criada a zona de caça municipal de Viseu (processo n.º 3181-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube dos Caçadores e Pescadores, com o número de pessoa colectiva 501734066, com sede na Praça de D. Duarte, 18, 1.º, Viseu.
+1.º Pela presente portaria é criada a zona de caça municipal de Viseu 1 (processo n.º 3181-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caçadores e Pescadores da Beira, com o número de pessoa colectiva 501734066, com sede na Praça de D. Duarte, 18, 1.º, 3500 Viseu.
+
+> Alterado pelo/a [Portaria n.º 1500/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1500-2002-406689), publicado em 2002-12-12.
 
 2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Calde, Cavernães, Cepões, Cota e Lordosa, município de Viseu, com uma área de 2699,2220 ha.
 
