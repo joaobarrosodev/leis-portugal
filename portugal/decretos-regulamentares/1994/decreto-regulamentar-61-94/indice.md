@@ -60,7 +60,7 @@
 
 [Artigo 23.º — Pedidos de importação e exportação](artigo-0023.md)
 
-[Artigo 24.º — Aviso à Direcção-Geral das Alfândegas](artigo-0024.md)
+[Artigo 24.º — Comunicações](artigo-0024.md)
 
 [Artigo 25.º — Exportação e expedição proibidas](artigo-0025.md)
 
