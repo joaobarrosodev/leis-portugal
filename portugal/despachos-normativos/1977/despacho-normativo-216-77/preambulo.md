@@ -12,7 +12,9 @@ Ao abrigo do disposto na alínea l) do artigo 3.º e no artigo 32.º do [Decreto
 
 2 - Os industriais e comerciantes de azeite não serão contemplados pela disposição constante do parágrafo anterior.
 
-3 - O Instituto do Azeite e Produtos Oleaginosos adquirirá o óleo de bagaço de azeitona cru que os extractores lhe proponham para venda até 30 de Junho de 1978 aos preços e nas condições estabelecidas na tabela II anexa.
+3 - O Instituto do Azeite e Produtos Oleaginosos adquirirá o óleo de bagaço de azeitona cru que os extractores lhe proponham para venda até 15 de Agosto de 1978 aos preços e nas condições estabelecidas na tabela II anexa.
+
+> Alterado pelo/a [Despacho Normativo n.º 183/78](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/183-1978-299849), publicado em 1978-08-14.
 
 4 - O preço estabelecido no número anterior resulta de bagaços adquiridos à produção ao preço mínimo de 1$80 por quilograma, nas condições da tabela III anexa.
 
