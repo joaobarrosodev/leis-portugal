@@ -1,0 +1,3 @@
+###### Artigo 4.º
+
+A documentação mencionada no artigo 3.º deve ser conservada pelos operadores durante três anos a contar do final do ano civil em que se realizou a operação. A documentação deve ser organizada, electronicamente ou em papel, de modo a estar prontamente disponível para efeitos de inspecção sempre que as autoridades competentes o solicitem. A documentação pode ser fornecida num suporte de imagem ou noutro suporte de dados desde que estes, caso sejam legíveis, correspondam à documentação em termos de forma e de conteúdo, se encontrem sempre disponíveis e possam ser prontamente consultados e analisados por meios automáticos.

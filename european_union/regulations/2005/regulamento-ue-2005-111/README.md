@@ -1,0 +1,16 @@
+# Regulamento (CE) n.° 111/2005 do Conselho, de 22 de Dezembro de 2004
+
+Regulamento (CE) n.° 111/2005 do Conselho, de 22 de Dezembro de 2004, que estabelece regras de controlo do comércio
+
+- Identificador: `eu:celex:32005R0111:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02005R0111-20260918)
+- Registo no leis-portugal: `data/european_union/regulations/2005/regulamento-ue-2005-111.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2005-01-26 | Regulamento (CE) n.° 111/2005 do Conselho, de 22 de Dezembro de 2004 |

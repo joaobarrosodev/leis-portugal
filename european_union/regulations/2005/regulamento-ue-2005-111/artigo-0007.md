@@ -1,0 +1,5 @@
+###### Artigo 7.º
+
+1. Os operadores estabelecidos na Comunidade que participem na importação, na exportação, ou em actividades intermédias que envolvam substâncias inventariadas constantes da categoria 2 do anexo, ou na exportação de substâncias inventariadas constantes da categoria 3 do anexo, com excepção dos despachantes oficiais e dos transportadores que actuem exclusivamente nessa qualidade, devem registar-se imediatamente e actualizar, sempre que necessário, os endereços das instalações em desempenham tais actividades. Esta obrigação deve ser cumprida junto da autoridade competente do Estado-Membro onde o operador se encontre estabelecido.
+
+2. Deverá recorrer-se ao procedimento de comitologia a fim de estabelecer as condições de isenção do controlo de certas categorias de operadores e de operadores envolvidos na exportação de quantidades reduzidas de substâncias inventariadas constantes da categoria 3. Estas condições deverão assegurar a minimização do risco de desvio de substâncias inventariadas.
