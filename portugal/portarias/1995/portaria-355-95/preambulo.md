@@ -26,17 +26,15 @@ Contingentes
 
 1 - As vagas fixadas nos termos do n.º 6.º da [Portaria n.º 239/94](https://diariodarepublica.pt/dr/detalhe/portaria/239-1994-266642), de 16 de Abril, distribuem-se pelos seguintes contingentes:
 
-a) Docentes de escolas superiores de enfermagem - 10%;
+a) Enfermeiros provenientes de serviços prestadores de cuidados do Ministério da Saúde - 75%;
 
-b) Enfermeiros de serviços prestadores de cuidados do Ministério da Saúde - 60%;
+b) Enfermeiros provenientes de instituições com que a Escola estabeleça protocolos - 5%;
 
-c) Enfermeiros de outros serviços dependentes do Ministério da Saúde - 15%;
+c) Outros enfermeiros - 20%.
 
-d) Outros enfermeiros - 10%;
+2 - As vagas eventualmente não utilizadas num dos contingentes revertem, se necessário, para qualquer outro contingente, de acordo com regras a fixar pelo órgão competente da Escola e a divulgar através do edital a que se refere o n.º 9.º da [Portaria n.º 239/94](https://diariodarepublica.pt/dr/detalhe/portaria/239-1994-266642).
 
-e) Enfermeiros de instituições com quem a Escola estabeleça protocolos - 5%.
-
-2 - As vagas eventualmente não utilizadas num dos contingentes revertem, se necessário, para qualquer outro contingente.
+> Alterado pelo/a [Portaria n.º 436/97](https://diariodarepublica.pt/dr/detalhe/portaria/436-1997-160519), publicado em 1997-07-01.
 
 Ministérios da Educação e da Saúde.
 
