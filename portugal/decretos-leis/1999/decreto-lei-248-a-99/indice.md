@@ -132,7 +132,7 @@
 
 [Base LI — Formas de pagamento das portagens](anexo/base-li.md)
 
-[Base LII — Não pagamento de portagens](anexo/base-lii.md)
+[Base LII — Não pagamento das portagens](anexo/base-lii.md)
 
 [Base LIII — Isenções de portagem](anexo/base-liii.md)
 
