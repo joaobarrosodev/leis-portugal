@@ -82,6 +82,16 @@ Lista de corantes azóicos:
 
 (ver tabela no documento original)
 
+16 - Nonilfenol e etoxilados de nonilfenol
+
+(ver quadro no documento original)
+
+17 - Cimento
+
+(ver quadro no documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2005-573912), em vigor a partir de 2005-03-19
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 123/2004 - Diário da República n.º 121/2004, Série I-A de 2004-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2004-252837), produz efeitos a partir de 2004-12-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 208/2003 - Diário da República n.º 213/2003, Série I-A de 2003-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2003-503818), em vigor a partir de 2003-09-16
