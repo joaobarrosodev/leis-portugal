@@ -1,0 +1,16 @@
+# Portaria n.º 1098/99
+
+Estabelece as tabelas salariais e outras remunerações específicas, o mapa de pessoal e a descrição de funções das
+
+- Identificador: `pt:dre:661753:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1999-1009146689)
+- Registo no leis-portugal: `data/portugal/portarias/1999/portaria-1098-99.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2000-06-28 | leis-portugal (ato por identificar) |
