@@ -72,11 +72,9 @@ Disciplinas de opção
 
 Estágios
 
-1 - A Escola organizará estágios com a seguinte duração:
+1 - A Escola organizará estágio ou estágios com duração total não inferior a 18 semanas.
 
-a) Para o curso ministrado em regime diurno, um estágio, com duração total não inferior a 33 semanas;
-
-b) Para o curso ministrado em regime nocturno, um estágio com duração total não inferior a 20 semanas.
+> Alterado pelo/a [Portaria n.º 939/92](https://diariodarepublica.pt/dr/detalhe/portaria/939-1992-232759), publicado em 1992-09-26.
 
 2 - Os estágios têm carácter escolar, sendo o seu objectivo a aproximação do aluno à realidade da futura actividade profissional.
 
