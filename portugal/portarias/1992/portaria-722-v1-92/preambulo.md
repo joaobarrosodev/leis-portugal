@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Silva, município de Miranda do Douro, com uma área de 1579,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Silva, município de Miranda do Douro, com uma área de 1475,94 ha.
+
+> Alterado pelo/a [Portaria n.º 791/2003](https://diariodarepublica.pt/dr/detalhe/portaria/791-2003-660088), publicado em 2003-08-13.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Silva (registo na Direcção-Geral das Florestas n.º 1.1074.92), com sede em Silva, Miranda do Douro, a zona de caça associativa da Abelheira (processo n.º 1199 da Direcção-Geral das Florestas).
 
@@ -30,4 +32,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00470047.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2003/08/186b00/49474948.pdf)
