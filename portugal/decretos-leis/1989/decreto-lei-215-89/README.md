@@ -41,3 +41,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-03-28 | Lei n.º 10-B/96 |
 | 1996-05-11 | Decreto-Lei n.º 37/96 |
 | 1996-11-13 | Decreto-Lei n.º 208/96 |
+| 1997-01-01 | Decreto-Lei n.º 257-B/96 e mais 1 ato |

@@ -132,7 +132,7 @@
 
 [Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
 
-[Artigo 34.º — Mais-valias de acções](anexo/artigo-0034.md)
+[Artigo 34.º — Contratos de futuros e opções celebrados em bolsa de valores](anexo/artigo-0034.md)
 
 [Artigo 34.º-A — Operações de contrapartida](anexo/artigo-0034-a.md)
 
@@ -140,15 +140,15 @@
 
 [Artigo 36.º — Empréstimos externos e rendas de locação de equipamentos importados](anexo/artigo-0036.md)
 
-[Artigo 36.º-A — Empréstimos de instituições financeiras não residentes](anexo/artigo-0036-a.md)
+[Artigo 36.º-A — Swaps e empréstimos de instituições financeiras não residentes](anexo/artigo-0036-a.md)
 
 [Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
 
 [Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
 
-[Artigo 39.º — Conta poupança-reformados](anexo/artigo-0039.md)
+[Artigo 39.º — Contas poupança-reformados](anexo/artigo-0039.md)
 
-[Artigo 40.º — Contas poupança-emigrante e outras](anexo/artigo-0040.md)
+[Artigo 40.º — Conta emigrante](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
@@ -159,6 +159,8 @@
 ### Capítulo III — Dos outros benefícios
 
 [Artigo 42.º — Isenção do pessoal das missões diplomáticas e consulares e das organizações estrangeiras ou internacionais](anexo/artigo-0042.md)
+
+[Artigo 42.º-A — Isenção de pessoal em missões de salvaguarda de paz](anexo/artigo-0042-a.md)
 
 [Artigo 43.º — Empreiteiros e arrematantes de obras e trabalhos das infra-estruturas comuns NATO](anexo/artigo-0043.md)
 
@@ -186,7 +188,7 @@
 
 [Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
 
-[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0052.md)
+[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados à habitação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
 
