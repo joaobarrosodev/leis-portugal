@@ -6,23 +6,23 @@ Introdução
 
 i) As informações fornecidas, juntamente com as relativas a uma ou mais preparações que contenham a substância activa, devem ser suficientes para permitir uma avaliação dos riscos, para o homem, associados à manipulação e utilização dos produtos fitofarmacêuticos que contenham a substância activa, bem como dos resultantes dos resíduos que permaneçam nos alimentos e na água. Além disso, as informações fornecidas devem ser suficientes para:
 
-- permitir uma decisão quanto à inclusão ou não de uma substância activa no anexo I,
+— permitir uma decisão quanto à inclusão ou não de uma substância activa no anexo I,
 
-- especificar as condições adequadas ou restrições a associar a uma eventual inclusão no anexo I,
+— especificar as condições adequadas ou restrições a associar a uma eventual inclusão no anexo I,
 
-- classificar a substância activa relativamente aos riscos,
+— classificar a substância activa relativamente aos riscos,
 
-- estabelecer uma ingestão diária aceitável (IDA) para o homem,
+— estabelecer uma ingestão diária aceitável (IDA) para o homem,
 
-- estabelecer o ou os níveis aceitáveis de exposição do operador (NAEO),
+— estabelecer o ou os níveis aceitáveis de exposição do operador (NAEO),
 
-- especificar os símbolos de risco, as indicações de perigo, as frases relativas à natureza dos riscos e os conselhos de prudência no que se refere à protecção do homem, dos animais e do ambiente, a incluir na embalagem (recipiente),
+— especificar os símbolos de risco, as indicações de perigo, as frases relativas à natureza dos riscos e os conselhos de prudência no que se refere à protecção do homem, dos animais e do ambiente, a incluir na embalagem (recipiente),
 
-- identificar as medidas de primeiros socorros, bem como as medidas adequadas de diagnóstico e tratamento a tomar em caso de envenenamento, no homem
+— identificar as medidas de primeiros socorros, bem como as medidas adequadas de diagnóstico e tratamento a tomar em caso de envenenamento, no homem
 
-e
+— e
 
-- permitir a avaliação da natureza e extensão dos riscos para o homem, os animais (espécies normalmente alimentadas e criadas ou consumidas pelo homem) e outras espécies não visadas de vertebrados.
+— permitir a avaliação da natureza e extensão dos riscos para o homem, os animais (espécies normalmente alimentadas e criadas ou consumidas pelo homem) e outras espécies não visadas de vertebrados.
 
 ii) É necessário investigar e relatar todos os efeitos potencialmente nocivos detectados no decurso dos estudos toxicológicos de rotina (incluindo efeitos em órgãos e sistemas específicos, tais como a imunotoxicidade e a neurotoxicidade) e realizar os estudos adicionais que possam ser necessários para identificar os mecanismos provavelmente implicados, determinar os níveis sem efeitos adversos observáveis (NSEAO) e avaliar a importância desses efeitos. Todos os dados biológicos disponíveis e as informações relevantes para a avaliação do perfil toxicológico da substância ensaiada devem ser comunicados.
 
@@ -46,11 +46,11 @@ Objectivo do ensaio:
 
 Os ensaios devem fornecer dados suficientes para permitir:
 
-- uma avaliação da taxa e extensão da absorção,
+— uma avaliação da taxa e extensão da absorção,
 
-- a distribuição nos tecidos e a taxa e extensão da excreção da substância ensaiada e dos metabolitos pertinentes,
+— a distribuição nos tecidos e a taxa e extensão da excreção da substância ensaiada e dos metabolitos pertinentes,
 
-- a identificação dos metabolitos e do esquema de metabolismo.
+— a identificação dos metabolitos e do esquema de metabolismo.
 
 O efeito de dose nestes parâmetros, bem como eventuais diferenças nos resultados obtidos com uma dose única ou com doses repetidas, devem também ser analisados.
 
@@ -60,21 +60,21 @@ Deve ser realizado um estudo toxicocinético de administração única em ratos 
 
 Método de ensaio
 
-Directiva 87/302/CEE da Comissão. de 18 de Novembro de 1987, que adapta ao progresso técnico, pela nona vez, a Directiva 67/548/CEE do Conselho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, rotulagem e embalagem das substâncias perigosas (1), parte B, toxicocinética.
+Directiva 87/302/CEE da Comissão. de 18 de Novembro de 1987, que adapta ao progresso técnico, pela nona vez, a Directiva 67/548/CEE do Conselho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, rotulagem e embalagem das substâncias perigosas ([3](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0003)), parte B, toxicocinética.
 
 5.2. Toxicidade aguda
 
 Os estudos, dados e informações a fornecer e a avaliar devem ser suficientes para permitir a identificação dos efeitos na sequência de uma exposição única à substância activa, e para determinar ou indicar, em particular:
 
-- a toxicidade da substância activa,
+— a toxicidade da substância activa,
 
-- a evolução e características dos efeitos, com informações pormenorizadas quanto às alterações de comportamento e eventuais alterações patológicas macroscópicas observadas no exame post mortem,
+— a evolução e características dos efeitos, com informações pormenorizadas quanto às alterações de comportamento e eventuais alterações patológicas macroscópicas observadas no exame post mortem,
 
-- sempre que possível, mecanismo da acção tóxica
+— sempre que possível, mecanismo da acção tóxica
 
-e
+— e
 
-- risco alternativo associado às diferentes vias de exposição.
+— risco [►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994L0079R(01):PT:NOT) relativo ◄ associado às diferentes vias de exposição.
 
 Embora deva ser dada especial atenção à avaliação dos níveis de toxicidade registados, a informação obtida deve também permitir a classificação da substância activa nos termos da Directiva 67/548/CEE do Conselho. As informações recolhidas durante os ensaios de toxicidade aguda têm um interesse particular para a avaliação dos riscos prováveis em caso de acidente.
 
@@ -86,13 +86,13 @@ A toxicidade aguda da substância activa por via oral deve sempre constar do rel
 
 Método de ensaio
 
-O ensaio deve ser efectuado em conformidade com o anexo da Directiva 92/69/CEE da Comissão, de 31 de Julho de 1992, que adapta ao progresso técnico, pela décima sétima vez, a Directiva 67/548/CEE do Conselho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, rotulagem e embalagem das substâncias perigosas (2), método B1 ou B1.A.
+O ensaio deve ser efectuado em conformidade com o anexo da Directiva 92/69/CEE da Comissão, de 31 de Julho de 1992, que adapta ao progresso técnico, pela décima sétima vez, a Directiva 67/548/CEE do Conselho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, rotulagem e embalagem das substâncias perigosas ([4](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0004)), método B1 ou B1.A.
 
 5.2.2. Cutânea
 
 Circunstâncias em que é exigido
 
-A toxicidade aguda da substância activa por via oral deve sempre constar do relatório.
+A toxicidade aguda da substância activa por [►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994L0079R(01):PT:NOT) via cutânea ◄ deve sempre constar do relatório.
 
 Método de ensaio
 
@@ -104,21 +104,21 @@ Circunstâncias em que é exigido
 
 A toxicidade por inalação da substância activa deve constar do relatório nos casos em que a substância activa:
 
-- seja um gás ou um gás liquefeito,
+— seja um gás ou um gás liquefeito,
 
-- seja destinada a ser utilizada como fumigante,
+— seja destinada a ser utilizada como fumigante,
 
-- seja destinada a ser incluída numa preparação fumigante, para aplicação em aerosol ou por vaporização,
+— seja destinada a ser incluída numa preparação fumigante, para aplicação em aerosol ou por vaporização,
 
-- seja destinada a ser aplicada com nebulizadores,
+— seja destinada a ser aplicada com nebulizadores,
 
-- tenha uma pressão de vapor superior a 1 × 10-2 Pa e seja destinada a ser incluída em preparações a utilizar em espaços fechados, tais como armazéns ou estufas,
+— tenha uma pressão de vapor superior a 1 × 10−2 Pa e seja destinada a ser incluída em preparações a utilizar em espaços fechados, tais como armazéns ou estufas,
 
-- seja destinada a ser utilizada na formulação de pós com uma proporção significativa de partículas de diâmetro < 50 µM (> 1 % em peso)
+— seja destinada a ser utilizada na formulação de pós com uma proporção significativa de partículas de diâmetro < 50 µm (> 1 % em peso)
 
-ou
+— ou
 
-- seja destinada a ser incluída em preparações cuja aplicação dê origem a uma proporção significativa de partículas ou gotículas de diâmetro < 50 µM (> 1 % em peso).
+— seja destinada a ser incluída em preparações cuja aplicação dê origem a uma proporção significativa de partículas ou gotículas de diâmetro < 50 µm (> 1 % em peso).
 
 Método de ensaio
 
@@ -172,23 +172,23 @@ Os estudos de toxicidade a curto prazo devem ser delineados de forma a fornecer 
 
 Os estudos, dados e informações a fornecer e analisar devem ser suficientes para permitir a identificação dos efeitos da exposição repetida à substância activa e, em particular, determinar ou indicar:
 
-- a relação entre a dose e os efeitos adversos,
+— a relação entre a dose e os efeitos adversos,
 
-- a toxicidade da substância activa, incluindo, sempre que possível, o NSEAO,
+— a toxicidade da substância activa, incluindo, sempre que possível, o NSEAO,
 
-- os órgãos alvo, se for caso disso,
+— os órgãos alvo, se for caso disso,
 
-- a evolução no tempo e as características do envenenamento, com informações completas quanto às alterações de comportamento e a eventuais alterações patológicas detectadas no exame post mortem,
+— a evolução no tempo e as características do envenenamento, com informações completas quanto às alterações de comportamento e a eventuais alterações patológicas detectadas no exame post mortem,
 
-- efeitos tóxicos específicos e alterações patológicas produzidas,
+— efeitos tóxicos específicos e alterações patológicas produzidas,
 
-- quando for relevante, a persistência e irreversibilidade de determinados efeitos tóxicos observados, após interrupção da administração,
+— quando for relevante, a persistência e irreversibilidade de determinados efeitos tóxicos observados, após interrupção da administração,
 
-- sempre que possível, o mecanismo da acção tóxica
+— sempre que possível, o mecanismo da acção tóxica
 
-e
+— e
 
-- o risco relativo decorrente das diversas vias de exposição.
+— o risco relativo decorrente das diversas vias de exposição.
 
 5.3.1. Estudo de toxicidade por via oral de 28 dias
 
@@ -204,7 +204,7 @@ O ensaio deve ser realizado em conformidade com o método B7 da Directiva 92/69/
 
 Circunstâncias em que é exigido
 
-A toxicidade a curto prazo (90 dias) da substância activa por via oral, quer no rato quer no cão, deve constar sempre do relatório. Sempre que se verifique que a sensibilidade do cão é significativamente maior, e que seja provável que esta informação possa ser útil na extrapolação dos resultados obtidos para o homem, deve ser realizado um estudo de toxicidade de 12 meses com caes, devendo os respectivos resultados constar do relatório.
+A toxicidade a curto prazo (90 dias) da substância activa por via oral, quer no rato quer no cão, deve constar sempre do relatório. Sempre que se verifique que a sensibilidade do cão é significativamente maior, e que seja provável que esta informação possa ser útil na extrapolação dos resultados obtidos para o homem, deve ser realizado um estudo de toxicidade de 12 meses com cães, devendo os respectivos resultados constar do relatório.
 
 Método de ensaio
 
@@ -216,17 +216,17 @@ Circunstâncias em que é exigido
 
 Para a avaliação da exposição do operador podem ser necessários estudos adicionais de absorção cutânea.
 
-Para as substâncias voláteis (pressão de vapor > 10-2 Pa), é necessário um parecer especializado para decidir se os estudos a curto prazo devem ser realizados com exposição oral ou por inalação.
+Para as substâncias voláteis (pressão de vapor > 10−2 Pa), é necessário um parecer especializado para decidir se os estudos a curto prazo devem ser realizados com exposição oral ou por inalação.
 
 Método de ensaio
 
-- Estudo de 28 dias, exposição cutânea: Directiva 92/69/CEE, método B9.
+— Estudo de 28 dias, exposição cutânea: Directiva 92/69/CEE, método B9.
 
-- Estudo de 90 dias, exposição cutânea: Directiva 87/302/CEE, parte B, estudo de toxicidade dérmica subcrónica.
+— Estudo de 90 dias, exposição cutânea: Directiva 87/302/CEE, parte B, estudo de toxicidade dérmica subcrónica.
 
-- Estudo de 28 dias, por inalação: Directiva 92/69/CEE, método B8.
+— Estudo de 28 dias, por inalação: Directiva 92/69/CEE, método B8.
 
-- Estudo de 90 dias, por inalação: Directiva 87/302/CEE, parte B, estudo de toxicidade subcrónica por inalação.
+— Estudo de 90 dias, por inalação: Directiva 87/302/CEE, parte B, estudo de toxicidade subcrónica por inalação.
 
 5.4. Teste de genotoxicidade
 
@@ -234,11 +234,11 @@ Objectivo do ensaio
 
 Estes estudos são importantes para:
 
-- a previsão do potencial genotóxico,
+— a previsão do potencial genotóxico,
 
-- a identificação precoce de substâncias cancerígenas genotóxicas,
+— a identificação precoce de substâncias cancerígenas genotóxicas,
 
-- o esclarecimento do mecanismo de acção de algumas substâncias cancerígenas.
+— o esclarecimento do mecanismo de acção de algumas substâncias cancerígenas.
 
 Para evitar artefactos devidos aos sistemas de ensaio, não devem ser utilizadas doses excessivamente tóxicas nos ensaios de mutagenia, quer in vitro quer in vivo. Este princípio deve ser considerado como uma orientação geral. É importante manter uma atitude flexível, dependendo a escolha dos ensaios a realizar em cada etapa da interpretação dos resultados obtidos na etapa anterior.
 
@@ -252,11 +252,11 @@ Método de ensaio
 
 São aceites os seguintes testes:
 
-- Directiva 92/69/CEE, método B14, teste de mutação reversa em Salmonella Typhimurium,
+— Directiva 92/69/CEE, método B14, teste de mutação reversa em Salmonella Typhimurium,
 
-- Directiva 92/69/CEE, método B10, teste citogenético in vitro em células de mamíferos,
+— Directiva 92/69/CEE, método B10, teste citogenético in vitro em células de mamíferos,
 
-- Directiva 87/302/CEE, parte B, teste de mutação génica com células de mamíferos in vitro.
+— Directiva 87/302/CEE, parte B, teste de mutação génica com células de mamíferos in vitro.
 
 5.4.2. Estudos in vivo em células somáticas
 
@@ -266,17 +266,17 @@ Se todos os resultados dos estudos in vitro forem negativos, os estudos a realiz
 
 Se o teste citogenético in vitro for positivo, deve fazer-se sempre um teste in vivo com células somáticas (análise da metafase em medula óssea de roedores ou teste do micronúcleo em roedores).
 
-Quando qualquer dos dois testes de mutação génica in vitro for positivo, deve efectuar-se um teste in vivo para detecção de síntese não programada de ADN, ou um teste das malhas ("spot-test") no ratinho.
+Quando qualquer dos dois testes de mutação génica in vitro for positivo, deve efectuar-se um teste in vivo para detecção de síntese não programada de ADN, ou um teste das malhas (“spot-test”) no ratinho.
 
 Método de ensaio
 
 São aceites os seguintes métodos de ensaio:
 
-- Directiva 92/69/CEE, método B12, teste de micronúcleo,
+— Directiva 92/69/CEE, método B12, teste de micronúcleo,
 
-- Directiva 87/302/CEE, parte B, teste das malhas ("spot-test") no ratinho,
+— Directiva 87/302/CEE, parte B, teste das malhas (“spot-test”) no ratinho,
 
-- Directiva 92/69/CEE, método B11, teste citogenético in vivo em medula óssea de mamíferos, análise cromossómica.
+— Directiva 92/69/CEE, método B11, teste citogenético in vivo em medula óssea de mamíferos, análise cromossómica.
 
 5.4.3. Estudos in vivo em células germinativas
 
@@ -290,29 +290,29 @@ Objectivo do ensaio
 
 Os estudos a longo prazo realizados e incluídos no relatório devem, juntamente com outras informações relevantes sobre a substância activa, ser suficientes para permitir a identificação dos efeitos decorrentes de uma exposição repetida à substância activa e, nomeadamente, para:
 
-- identificar os efeitos adversos resultantes da exposição à substância activa,
+— identificar os efeitos adversos resultantes da exposição à substância activa,
 
-- identificar os órgãos alvo, caso existam,
+— identificar os órgãos alvo, caso existam,
 
-- determinar a relação dose-resposta,
+— determinar a relação dose-resposta,
 
-- identificar alterações nos sinais tóxicos e manifestações observadas
+— identificar alterações nos sinais tóxicos e manifestações observadas
 
-e
+— e
 
-- determinar o NSEAO.
+— determinar o NSEAO.
 
 Da mesma forma, os estudos de carcinogenia devem, juntamente com outras informações pertinentes sobre a substância activa, ser suficientes para permitir a avaliação dos riscos para o homem em resultado de uma exposição repetida à substância activa, nomeadamente:
 
-- identificar os efeitos carcinogénicos resultantes da exposição à substância activa,
+— identificar os efeitos carcinogénicos resultantes da exposição à substância activa,
 
-- determinar a especificidade, ao nível da espécie e ao nível dos órgãos, dos tumores induzidos,
+— determinar a especificidade, ao nível da espécie e ao nível dos órgãos, dos tumores induzidos,
 
-- determinar a relação dose-resposta
+— determinar a relação dose-resposta
 
-e
+— e
 
-- para os agentes cancerígenos não genotóxicos, identificar a dose máxima que não induz qualquer efeito adverso (dose limiar).
+— para os agentes cancerígenos não genotóxicos, identificar a dose máxima que não induz qualquer efeito adverso (dose limiar).
 
 Circunstâncias em que é exigido
 
@@ -328,25 +328,25 @@ Quando for sugerido um mecanismo de carcinogenia não genotóxico, esta sugestã
 
 Embora os pontos de referência a utilizar para a determinação da resposta ao tratamento devam ser resultantes de um controlo concomitante, os dados de controlos históricos podem ser úteis para a interpretação de determinados estudos de carcinogenia. Caso sejam apresentados, os dados de controlos históricos devem referir-se a estudos contemporâneos realizados com a mesma espécie e estirpe, mantida em condições semelhantes. As informações a fornecer no que se refere aos dados de controlos históricos devem incluir:
 
-- a identificação da espécie e da estirpe, o nome do fornecedor e a identificação específica do estabelecimento, caso o fornecedor tenha mais do que uma localização geográfica,
+— a identificação da espécie e da estirpe, o nome do fornecedor e a identificação específica do estabelecimento, caso o fornecedor tenha mais do que uma localização geográfica,
 
-- o nome do laboratório e datas de realização do estudo,
+— o nome do laboratório e datas de realização do estudo,
 
-- a descrição das condições gerais em que os animais foram mantidos, incluindo o tipo ou marca dos alimentos e, sempre que possível, a quantidade consumida,
+— a descrição das condições gerais em que os animais foram mantidos, incluindo o tipo ou marca dos alimentos e, sempre que possível, a quantidade consumida,
 
-- a idade aproximada, em dias, dos animais de controlo no início do estudo e no momento do sacrifício ou morte,
+— a idade aproximada, em dias, dos animais de controlo no início do estudo e no momento do sacrifício ou morte,
 
-- a descrição do padrão de mortalidade observado no grupo de controlo, durante o estudo ou no seu termo, e outras observações pertinentes (por exemplo, doenças, infecções),
+— a descrição do padrão de mortalidade observado no grupo de controlo, durante o estudo ou no seu termo, e outras observações pertinentes (por exemplo, doenças, infecções),
 
-- o nome do laboratório e dos investigadores encarregues do exame e responsáveis pela colheita e interpretação dos dados patológicos do estudo
+— o nome do laboratório e dos investigadores encarregues do exame e responsáveis pela colheita e interpretação dos dados patológicos do estudo
 
-e
+— e
 
-- uma declaração da natureza dos tumores que possam ter sido combinados para produzir dados de incidência.
+— uma declaração da natureza dos tumores que possam ter sido combinados para produzir dados de incidência.
 
-As doses a testar, incluindo a mais elevada, devem ser seleccionadas com base nos resultados dos testes de curta duração, bem como nos dados referentes ao metabolismo e à toxicocinética, sempre que estes estejam disponíveis aquando da planificação dos estudos em questão. A dose máxima no estudo de carcinogenia deve provocar manifestações mínimas de toxicidade, tais como um ligeiro decréscimo (inferior a 10 %) da progressão do peso do corpo, sem provocar necrose dos tecidos nem saturação metabólica e sem alterar substancialmente o tempo de vida normal devido a efeitos diferentes dos tumores. Se for efectuado um estudo separado de toxicidade a longo prazo, a dose máxima deve provocar sinais inequívocos de toxicidade, sem provocar uma letalidade excessiva. Doses mais elevadas, causando toxicidade excessiva, não são consideradas relevantes para as avaliações previstas.
+As doses a testar, incluindo a mais elevada, devem ser seleccionadas com base nos resultados dos testes de curta duração, bem como nos dados referentes ao metabolismo e à toxicocinética, sempre que estes estejam disponíveis aquando da planificação dos estudos em questão. A dose máxima no estudo de carcinogenia deve provocar manifestações mínimas de toxicidade, tais como um ligeiro decréscimo (inferior a 10 %) da progressão do peso do corpo, sem provocar necrose dos tecidos nem saturação metabólica e sem alterar substancialmente o tempo de vida normal devido a efeitosdiferentes dos tumores. Se for efectuado um estudo separado de toxicidade a longo prazo, a dose máxima deve provocar sinais inequívocos de toxicidade, sem provocar uma letalidade excessiva. Doses mais elevadas, causando toxicidade excessiva, não são consideradas relevantes para as avaliações previstas.
 
-A incidência de tumores benignos e malignos não deve ser considerada em conjunto, nem na colheita de dados nem na elaboração dos relatórios, a não ser que existam provas inequívocas de que os tumores benignos se tornam malignos com o tempo. Da mesma forma, tumores distintos e não associados, quer benignos quer malignos, que ocorram no mesmo órgão, não devem ser considerados em conjunto no relatório. Para evitar equívocos, deve ser utilizada na classificação e registo dos tumores a terminologia da American Society of Toxicologic Pathologists (3) ou do Hannover Tumour Registry (RENI), por exemplo. O sistema utilizado deve ser indicado.
+A incidência de tumores benignos e malignos não deve ser considerada em conjunto, nem na colheita de dados nem na elaboração dos relatórios, a não ser que existam provas inequívocas de que os tumores benignos se tornam malignos com o tempo. Da mesma forma, tumores distintos e não associados, quer benignos quer malignos, que ocorram no mesmo órgão, não devem ser considerados em conjunto no relatório. Para evitar equívocos, deve ser utilizada na classificação e registo dos tumores a terminologia da American Society of Toxicologic Pathologists ([5](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0005)) ou do Hannover Tumour Registry (RENI), por exemplo. O sistema utilizado deve ser indicado.
 
 É essencial incluir no material biológico, seleccionado para exame histopatológico, material susceptível de fornecer informações adicionais sobre lesões identificadas durante o exame macroscópico. Sempre que estejam disponíveis e que possam ser úteis para elucidar o mecanimso de acção, devem ser utilizadas e constar do relatório técnicas histológicas especiais (de coloração), técnicas histoquímicas e observações ao microscópio electrónico.
 
@@ -358,25 +358,25 @@ Os estudos devem ser efectuados em conformidade com os seguintes métodos, const
 
 Os efeitos adversos no que diz respeito à reprodução dividem-se em duas categorias principais:
 
-- distúrbios da fertilidade masculina ou feminina
+— distúrbios da fertilidade masculina ou feminina
 
-e
+— e
 
-- repercussões no desenvolvimento normal da descendência (toxicidade para o desenvolvimento).
+— repercussões no desenvolvimento normal da descendência (toxicidade para o desenvolvimento).
 
 Devem ser estudados e mencionados no relatório os efeitos possíveis em todos os aspectos da fisiologia da reprodução, quer nos machos quer nas fêmeas, bem como possíveis efeitos ao nível de desenvolvimento pré-natal e pós-natal. Caso, em circunstâncias excepcionais, seja afirmado que os testes são desnecessários, essa afirmação deve ser devidamente fundamentada. Embora os pontos de referência a utilizar na determinação da resposta ao tratamento devam ser resultantes de um controlo concomitante, os dados de controlos históricos podem ser úteis para a interpretação de determinados estudos de reprodução. Os dados de controlos históricos apresentados devem referir-se a estudos contemporâneos realizados com a mesma espécie e estirpe, mantida em condições semelhantes. As informações a fornecer no que se refere aos dados de controlos históricos devem incluir:
 
-- a identificação da espécie e da estirpe, o nome do fornecedor e a identificação específica do estabelecimento, caso o fornecedor tenha mais do que uma localização geográfica,
+— a identificação da espécie e da estirpe, o nome do fornecedor e a identificação específica do estabelecimento, caso o fornecedor tenha mais do que uma localização geográfica,
 
-- o nome do laboratório e datas de realização do estudo,
+— o nome do laboratório e datas de realização do estudo,
 
-- a descrição das condições gerais em que os animais foram mantidos, incluindo o tipo ou marca dos alimentos e, sempre que possível, a quantidade consumida,
+— a descrição das condições gerais em que os animais foram mantidos, incluindo o tipo ou marca dos alimentos e, sempre que possível, a quantidade consumida,
 
-- a idade aproximada, em dias, dos animais de controlo no início do estudo e no momento do sacrifício ou morte,
+— a idade aproximada, em dias, dos animais de controlo no início do estudo e no momento do sacrifício ou morte,
 
-- a descrição do padrão de mortalidade observado no grupo de controlo, durante o estudo ou no seu termo, e outras observações pertinentes (por exemplo, doenças, infecções),
+— a descrição do padrão de mortalidade observado no grupo de controlo, durante o estudo ou no seu termo, e outras observações pertinentes (por exemplo, doenças, infecções),
 
-- o nome do laboratório e dos investigadores encarregues do exame e responsáveis pela colheita e interpretação dos dados toxicológicos do estudo.
+— o nome do laboratório e dos investigadores encarregues do exame e responsáveis pela colheita e interpretação dos dados toxicológicos do estudo.
 
 5.6.1. Estudos multigerações
 
@@ -384,17 +384,17 @@ Objectivos do ensaio
 
 Os estudos incluídos no relatório devem, juntamente com outras informações relevantes sobre a substância activa, ser suficientes para permitir a identificação dos efeitos, no que se refere à reprodução, decorrentes de uma exposição repetida à substância activa, nomeadamente:
 
-- identificar os efeitos directos e indirectos da exposição à substância activa na reprodução,
+— identificar os efeitos directos e indirectos da exposição à substância activa na reprodução,
 
-- identificar um eventual aumento dos efeitos tóxicos gerais (observado durante os testes de toxicidade crónica e a curto prazo),
+— identificar um eventual aumento dos efeitos tóxicos gerais (observado durante os testes de toxicidade crónica e a curto prazo),
 
-- determinar a relação dose-resposta,
+— determinar a relação dose-resposta,
 
-- identificar alterações nos sinais tóxicos e manifestações observadas
+— identificar alterações nos sinais tóxicos e manifestações observadas
 
-e
+— e
 
-- determinar o NSEAO.
+— determinar o NSEAO.
 
 Circunstâncias em que é exigido
 
@@ -402,29 +402,29 @@ O relatório deve sempre incluir um estudo da toxicidade para a reprodução em 
 
 Método de ensaio
 
-Os testes devem ser efectuados em conformidade com a parte B da Directiva 87/302/CEE - teste de toxicidade sobre a reprodução de duas gerações. Além disso, o relatório deve mencionar o peso dos órgãos reprodutivos.
+Os testes devem ser efectuados em conformidade com a parte B da Directiva 87/302/CEE — teste de toxicidade sobre a reprodução de duas gerações. Além disso, o relatório deve mencionar o peso dos órgãos reprodutivos.
 
 Estudos complementares
 
 Quando for necessário para uma melhor interpretação dos efeitos ao nível da reprodução, e caso não estejam disponíveis tais informações, poderá ser útil realizar os seguintes estudos complementares:
 
-- estudos independentes de machos e fêmeas,
+— estudos independentes de machos e fêmeas,
 
-- delineamentos com três níveis de dose,
+— delineamentos com três níveis de dose,
 
-- teste da dominância letal para a fertilidade dos machos,
+— teste da dominância letal para a fertilidade dos machos,
 
-- acasalamento de machos tratados com fêmeas não tratadas e vice-versa,
+— acasalamento de machos tratados com fêmeas não tratadas e vice-versa,
 
-- influência na espermatogénese,
+— influência na espermatogénese,
 
-- influência na oogénese,
+— influência na oogénese,
 
-- motilidade, mobilidade e morfologia dos espermatozóides
+— motilidade, mobilidade e morfologia dos espermatozóides
 
-e
+— e
 
-- estudo da actividade hormonal.
+— estudo da actividade hormonal.
 
 5.6.2. Estudos de toxicidade para o desenvolvimento
 
@@ -432,17 +432,17 @@ Objectivo dos ensaios
 
 Os estudos a incluir no relatório devem, juntamente com outras informações pertinentes sobre a substância activa, ser suficientes para permitir a avaliação dos efeitos de uma exposição repetida à substância activa no desenvolvimento embrionário e fetal, nomeadamente para:
 
-- identificar os efeitos directos e indirectos da exposição à substância activa no desenvolvimento embrionário e fetal,
+— identificar os efeitos directos e indirectos da exposição à substância activa no desenvolvimento embrionário e fetal,
 
-- identificar uma eventual toxicidade materna,
+— identificar uma eventual toxicidade materna,
 
-- determinar a relação entre as respostas observadas e a dose, tanto nas fêmeas progenitoras, como na descendência,
+— determinar a relação entre as respostas observadas e a dose, tanto nas fêmeas progenitoras, como na descendência,
 
-- identificar alterações dos sinais tóxicos e manifestações observadas
+— identificar alterações dos sinais tóxicos e manifestações observadas
 
-e
+— e
 
-- determinar o NSEAO.
+— determinar o NSEAO.
 
 Além disso, os ensaios fornecerão informações adicionais sobre um eventual aumento dos efeitos tóxicos gerais nas fêmeas grávidas.
 
@@ -456,7 +456,7 @@ Os testes de toxicidade para o desenvolvimento devem ser efectuados em ratos e e
 
 Método de ensaio
 
-Os testes devem ser efectuados em conformidade com a parte B da Directiva 87/302/CEE - teste de teratogénese - roedores e não roedores.
+Os testes devem ser efectuados em conformidade com a parte B da Directiva 87/302/CEE — teste de teratogénese — roedores e não roedores.
 
 5.7. Estudos de neurotoxicidade retardada
 
@@ -484,13 +484,13 @@ A necessidade de estudos complementares deve ser determinada caso a caso.
 
 Em certos casos pode ser necessário efectuar estudos complementares a fim de esclarecer os efeitos observados. Estes estudos podem incluir:
 
-- estudos de absorção, distribuição, excreção e metabolismo,
+— estudos de absorção, distribuição, excreção e metabolismo,
 
-- estudos do potencial neurotóxico,
+— estudos do potencial neurotóxico,
 
-- estudos do potencial imunotóxico,
+— estudos do potencial imunotóxico,
 
-- estudos com outras vias de administração.
+— estudos com outras vias de administração.
 
 A necessidade de estudos complementares deve ser determinada caso a caso, tomando em consideração os resultados dos estudos toxicológicos e de metabolismo já efectuados e as vias mais importantes de exposição.
 
@@ -498,7 +498,7 @@ Os estudos exigidos devem ser delineados individualmente, atendendo aos parâmet
 
 5.9. Dados clínicos
 
-Sem prejuízo do disposto no artigo 5º da Directiva 80/1107/CEE do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho (4), devem ser apresentados os dados práticos e informações disponíveis, pertinentes para o reconhecimento dos sintomas de envenenamento, bem como os relacionados com a eficácia das medidas de primeiros socorros e terapêuticas. Devem também ser fornecidas referências mais específicas a estudos farmacológicos com animais nos domínios da pesquisa de antídotos e da segurança. Quando for apropriado, devem ser aprofundados e incluídos no relatório dados quanto à eficiência de antagonistas potenciais.
+Sem prejuízo do disposto no artigo 5.o da Directiva 80/1107/CEE do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho ([6](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0006)), devem ser apresentados os dados práticos e informações disponíveis, pertinentes para o reconhecimento dos sintomas de envenenamento, bem como os relacionados com a eficácia das medidas de primeiros socorros e terapêuticas. Devem também ser fornecidas referências mais específicas a estudos farmacológicos com animais nos domínios da pesquisa de antídotos e da segurança. Quando for apropriado, devem ser aprofundados e incluídos no relatório dados quanto à eficiência de antagonistas potenciais.
 
 Os dados e informações pertinentes no que se refere aos efeitos da exposição no ser humano, sempre que estejam disponíveis e possuam a qualidade necessária, são particularmente importantes para confirmação da validade das extrapolações efectuadas e das conclusões alcançadas no que se refere aos órgãos alvo, às relações dose-resposta e à reversibilidade dos efeitos tóxicos. Esses dados podem ser obtidos na sequência de casos de exposição acidental ou por motivos profissionais.
 
@@ -516,7 +516,7 @@ Sempre que devidamente suportada por informação suficientemente pormenorizada,
 
 5.9.3. Observações relativas à exposição da população em geral e, ser for adequado, estudos epidemiológicos
 
-Os estudos epidemiológicos disponíveis são particularmente importantes e devem ser apresentados, desde que sejam acompanhados de informações relativas à intensidade e duração da exposição e tenham sido realizados em conformidade com normas reconhecidas (5).
+Os estudos epidemiológicos disponíveis são particularmente importantes e devem ser apresentados, desde que sejam acompanhados de informações relativas à intensidade e duração da exposição e tenham sido realizados em conformidade com normas reconhecidas ([7](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0007)).
 
 5.9.4. Diagnóstico de envenenamento (determinação da substância activa, metabolitos), sintomas específicos de envenenamento, testes clínicos
 
@@ -532,11 +532,11 @@ Deve ser feita uma descrição completa dos regimes terapêuticos a utilizar no 
 
 Caso sejam conhecidos, devem ser descritos os efeitos previsíveis do envenenamento e a respectiva duração, devendo ser mencionada a influência:
 
-- do tipo, intensidade e duração da exposição, ou da ingestão
+— do tipo, intensidade e duração da exposição, ou da ingestão
 
-e
+— e
 
-- de diferentes intervalos de tempo entre a exposição ou a ingestão e o início do tratamento.
+— de diferentes intervalos de tempo entre a exposição ou a ingestão e o início do tratamento.
 
 5.10. Resumo da toxicidade em mamíferos e avaliação global
 
@@ -547,5 +547,3 @@ Sempre que necessário, à luz das observações relativas ao perfil analítico 
 Com base numa avaliação dos dados de base, e nos critérios e normas pertinentes de decisão, os NSEAO propostos para cada um dos estudos devem ser justificados.
 
 Com base nestes dados, devem ser apresentadas propostas cientificamente fundamentadas para o estabelecimento da IDA e do(s) NAEO para a substância activa.»
-
-(1) JO nº L 133 de 30. 5. 1988, p. 1.(2) JO nº L 383 A de 29. 12. 1992, p. 1.(3) Standardized System of Nomenclature and Diagnostic Criteria - Guides for Toxicologic Pathology.(4) JO nº L 327 de 3. 12. 1980, p. 8.(5) "Guidelines for Good Epidemiology Practices for Occupational and Environmental Research", elaboradas pelo Chemical Manufacturers Association's Epidemiology Task Group no âmbito do Epidemiology Resource and Information Center (ERIC) Pilot Project, 1991.

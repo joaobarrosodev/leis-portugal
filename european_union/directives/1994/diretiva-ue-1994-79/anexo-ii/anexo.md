@@ -10,17 +10,17 @@ Dada a influência que as impurezas e outros constituintes podem ter no comporta
 
 Os estudos, dados e informações a fornecer e a avaliar devem ser suficientes para permitir a identificação dos efeitos decorrentes de uma exposição única à substância activa, e para determinar ou indicar, em particular:
 
-- a toxicidade do produto fitofarmacêutico,
+— a toxicidade do produto fitofarmacêutico,
 
-- a toxicidade do produto fitofarmacêutico relativamente à substância activa,
+— a toxicidade do produto fitofarmacêutico relativamente à substância activa,
 
-- a evolução e características dos efeitos, com informações pormenorizadas quanto às alterações de comportamento e eventuais alterações patológicas macroscópicas detectadas no exame post mortem,
+— a evolução e características dos efeitos, com informações pormenorizadas quanto às alterações de comportamento e eventuais alterações patológicas macroscópicas detectadas no exame post mortem,
 
-- mecanismo da acção tóxica, sempre que possível
+— mecanismo da acção tóxica, sempre que possível
 
-e
+— e
 
-- risco relativo associado às diferentes vias de exposição.
+— risco relativo associado às diferentes vias de exposição.
 
 Embora deva ser dada especial atenção à avaliação dos níveis de toxicidade registados, a informação obtida deve também permitir a classificação do produto fitofarmacêutico nos termos da Directiva 78/631/CEE do Conselho. As informações recolhidas durante os ensaios de toxicidade aguda têm um interesse particular para a avaliação dos riscos prováveis em caso de acidente.
 
@@ -28,7 +28,7 @@ Embora deva ser dada especial atenção à avaliação dos níveis de toxicidade
 
 Circunstâncias em que é exigido
 
-A toxicidade aguda por via oral deve ser sempre ensaiada, excepto nos casos em que o requerente possa justificar perante a autoridade competente o recurso ao nº 2 do artigo 3º da Directiva 78/631/CEE do Conselho.
+A toxicidade aguda por via oral deve ser sempre ensaiada, excepto nos casos em que o requerente possa justificar perante a autoridade competente o recurso ao n.o 2 do artigo 3.o da Directiva 78/631/CEE do Conselho.
 
 Método de ensaio
 
@@ -38,7 +38,7 @@ O ensaio deve ser efectuado em conformidade com o método B1 ou B1.A da Directiv
 
 Circunstâncias em que é exigido
 
-A toxicidade aguda por via cutânea deve ser sempre ensaiada, excepto nos casos em que o requerente possa justificar perante a autoridade competente o recurso ao nº 2 do artigo 3º da Directiva 78/631/CEE do Conselho.
+A toxicidade aguda por via cutânea deve ser sempre ensaiada, excepto nos casos em que o requerente possa justificar perante a autoridade competente o recurso ao n.o 2 do artigo 3.o da Directiva 78/631/CEE do Conselho.
 
 Método de ensaio
 
@@ -54,23 +54,23 @@ Circunstâncias em que é exigido
 
 O ensaio deve ser efectuado nos casos em que o produto fitofarmacêutico:
 
-- seja um gás ou um gás liquefeito,
+— seja um gás ou um gás liquefeito,
 
-- seja formulado como um produto gerador de fumos ou como fumigante,
+— seja formulado como um produto gerador de fumos ou como fumigante,
 
-- seja aplicado com um nebulizador,
+— seja aplicado com um nebulizador,
 
-- seja uma preparação aplicável por vaporização,
+— seja uma preparação aplicável por vaporização,
 
-- seja um aerosol,
+— seja um aerosol,
 
-- seja um pó que contenha uma proporção significativa de partículas de diâmetro < 50 µm (> 1 % em peso),
+— seja um pó que contenha uma proporção significativa de partículas de diâmetro < 50 µm (> 1 % em peso),
 
-- seja destinado a aplicações aéreas, se a exposição por inalação for pertinente,
+— seja destinado a aplicações aéreas, se a exposição por inalação for pertinente,
 
-- contenha uma substância activa com uma pressão de vapor superior a 1 × 10-2 Pa e seja destinada a ser utilizada em espaços fechados, tais como armazéns ou estufas,
+— contenha uma substância activa com uma pressão de vapor superior a 1 × 10−2 Pa e seja destinada a ser utilizada em espaços fechados, tais como armazéns ou estufas,
 
-- seja destinada a ser aplicada de forma a gerar uma proporção significativa de partículas ou gotículas de diâmetro inferior a 50 µm (> 1 % em peso).
+— seja destinada a ser aplicada de forma a gerar uma proporção significativa de partículas ou gotículas de diâmetro inferior a 50 µm (> 1 % em peso).
 
 Método de ensaio
 
@@ -132,15 +132,9 @@ Os riscos que incorrem aqueles que utilizam produtos fitofarmacêuticos dependem
 
 7.2.1.1. Estimativa da exposição do operador
 
-Objectivo da estimativa
-
 Deve ser feita uma estimativa, se possível baseada num modelo de cálculo adequado, que permita avaliar o nível de exposição provável do operador nas condições propostas de utilização.
 
-Circunstâncias em que é exigido
-
 Deve ser sempre feita uma estimativa da exposição do operador.
-
-Condições da estimativa
 
 Deve ser feita uma estimativa para cada tipo de método e de equipamento proposto para a aplicação do produto fitofarmacêutico, tendo em conta as exigências decorrentes da aplicação das disposições relativas à classificação e rotulagem constantes da Directiva 78/631/CEE para o manuseamento de produtos diluídos ou não diluídos, bem como os diversos tipos e dimensões de recipientes a utilizar, as operações de preparação da calda e de carregamento, a aplicação do produto fitofarmacêutico, as condições climáticas e as operações correntes de limpeza e manutenção do equipamento de aplicação.
 
@@ -150,27 +144,21 @@ Se for adequado, será feita uma segunda estimativa partindo do princípio de qu
 
 7.2.1.2. Determinação da exposição do operador
 
-Objectivo do ensaio
-
 O ensaio deve fornecer dados suficientes para permitir avaliar a exposição provável do operador nas condições de utilização propostas.
 
-Circunstâncias em que é exigido
+Devem ser apresentados dados relativos à exposição real, para a(s) via(s) pertinente(s), sempre que a avaliação dos riscos indicar que foi excedido um limite fixado por razões de saúde — por exemplo, caso os resultados da estimativa da exposição do operador prevista no ponto 7.2.1.1 indiquem que:
 
-Devem ser apresentados dados relativos à exposição real, para a(s) via(s) pertinente(s), sempre que a avaliação dos riscos indicar que foi excedido um limite fixado por razões de saúde - por exemplo, caso os resultados da estimativa da exposição do operador prevista no ponto 7.2.1.1 indiquem que:
+— [►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994L0079R(01):PT:NOT) o ou os níveis aceitáveis ◄ de exposição do operador (NAEO), estabelecido no âmbito da inclusão da ou das substâncias activas no anexo I
 
-- o nível aceitável de exposição do operador (NAEO), estabelecido no âmbito da inclusão da ou das substâncias activas no anexo I
+— e/ou
 
-e/ou
-
-- os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos da Directiva 80/1107/CEE do Conselho e da Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho (1)
+— os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos da Directiva 80/1107/CEE do Conselho e da Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho ([8](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0008))
 
 podem ser excedidos.
 
 Os dados relativos à exposição real devem também ser fornecidos quando não estejam disponíveis os modelos de cálculo ou dados necessários para a estimativa prevista no ponto 7.2.1.1.
 
 Caso a via cutânea seja a via de exposição mais importante, o teste de absorção cutânea ou o estudo de toxicidade cutânea subaguda podem, se não tiverem sido realizados anteriormente, constituir testes alternativos úteis para a obtenção de dados que permitam tornar mais precisa a estimativa prevista no ponto 7.2.1.1.
-
-Condições de ensaio
 
 O ensaio deve ser realizado em condições de exposição realistas, atendendo às condições de utilização propostas.
 
@@ -198,15 +186,9 @@ Após a aplicação de produtos fitofarmacêuticos, também o pessoal que trabal
 
 7.2.3.1. Estimativa da exposição dos trabalhadores
 
-Objectivo da estimativa
-
 A estimativa destina-se a avaliar, sempre que possível através de um modelo de cálculo adequado, o nível provável de exposição das pessoas estranhas, nas condições propostas de utilização.
 
-Circunstâncias em que é exigida
-
 Deve ser sempre efectuada uma estimativa da exposição dos trabalhadores.
-
-Condições da estimativa
 
 Deve ser feita uma estimativa da exposição dos trabalhadores para cada cultura e para cada operação a efectuar.
 
@@ -218,27 +200,21 @@ Se necessário, será feita ainda uma estimativa com base nos dados obtidos, rel
 
 7.2.3.2. Determinação da exposição dos trabalhadores
 
-Objectivo do ensaio
-
 O ensaio destina-se a fornecer dados suficientes para permitir uma avaliação do nível provável de exposição dos trabalhadores nas condições de utilização propostas.
 
-Circunstâncias em que é exigido
+Devem ser incluídos no relatório dados relativos à exposição real, pela(s) via(s) de exposição pertinentes, sempre que a avaliação dos riscos indicar que foi excedido um limite fixado por razõesde saúde — por exemplo, caso os resultados da estimativa da exposição dos trabalhadores prevista no ponto 7.2.3.1. indiquem que:
 
-Devem ser incluídos no relatório dados relativos à exposição real, pela(s) via(s) de exposição pertinentes, sempre que a avaliação dos riscos indicar que foi excedido um limite fixado por razões de saúde - por exemplo, caso os resultados da estimativa da exposição dos trabalhadores prevista no ponto 7.2.3.1. indiquem que:
+— [►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31994L0079R(01):PT:NOT) o ou os níveis aceitáveis ◄ de exposição do operador (NAEO), estabelecido no âmbito da inclusão das substância(s) activa(s) no anexo I
 
-- o nível aceitável de exposição do operador (NAEO), estabelecido no âmbito da inclusão das substância(s) activa(s) no anexo I
+— e/ou
 
-e/ou
-
-- os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos das Directivas 80/1107/CEE e 90/394/CEE do Conselho
+— os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos das Directivas 80/1107/CEE e 90/394/CEE do Conselho
 
 podem ser excedidos.
 
 Os dados relativos à exposição real devem também ser fornecidos quando não estejam disponíveis os modelos de cálculo ou dados necessários para a estimativa prevista no ponto 7.2.3.1.
 
 Caso a exposição cutânea seja a via de exposição mais importante, o teste de absorção cutânea, caso não esteja já disponível, pode constituir um teste alternativo útil para a obtenção de dados que permitam tornar mais precisa a estimativa prevista no ponto 7.2.3.1.
-
-Condições de ensaio
 
 O ensaio deve ser realizado em condições de exposição realistas, tendo em conta as condições de utilização propostas.
 
@@ -250,13 +226,13 @@ O ensaio destina-se a medir a absorção da substância activa e dos compostos c
 
 Circunstâncias em que é exigido
 
-O estudo deve ser realizado sempre que a exposição cutânea constitua uma via de exposição significativa e que a avaliação dos riscos indique que foi excedido um limite fixado por razões de saúde - por exemplo, caso os resultados da estimativa ou da determinação da exposição do operador, previstas nos pontos 7.2.1.1 e 7.2.1.2., sugiram que:
+O estudo deve ser realizado sempre que a exposição cutânea constitua uma via de exposição significativa e que a avaliação dos riscos indique que foi excedido um limite fixado por razões de saúde — por exemplo, caso os resultados da estimativa ou da determinação da exposição do operador, previstas nos pontos 7.2.1.1 e 7.2.1.2., sugiram que:
 
-- o ou os níveis aceitáveis de exposição do operador (NAEO), estabelecido(s) no âmbito da inclusão das substância(s) activa(s) no anexo I
+— o ou os níveis aceitáveis de exposição do operador (NAEO), estabelecido(s) no âmbito da inclusão das substância(s) activa(s) no anexo I
 
-e/ou
+— e/ou
 
-- os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos das Directivas 80/1107/CEE e 90/394/CEE do Conselho
+— os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos das Directivas 80/1107/CEE e 90/394/CEE do Conselho
 
 podem ser excedidos.
 
@@ -270,6 +246,22 @@ Devem ser utilizados os elementos adequados da norma de ensaio 417 da OCDE. Para
 
 7.4. Dados toxicológicos disponíveis relativos a substâncias inertes
 
-Deve ser apresentada cópia da notificação e ficha de segurança apresentadas para cada adjuvante, nos termos da Directiva 67/548/CEE e da Directiva 91/155/CEE da Comissão, de 5 de Março de 1991, que define e estabelece, nos termos do artigo 10º da Directiva 88/379/CEE do Conselho, as modalidades do sistema de informação específico relativo às preparações perigosas (2). Devem também ser apresentadas todas as outras informações disponíveis.
+Deve ser apresentada cópia da notificação e ficha de segurança apresentadas para cada adjuvante, nos termos da Directiva 67/548/CEE e da Directiva 91/155/CEE da Comissão, de 5 de Março de 1991, que define e estabelece, nos termos do artigo 10.o da Directiva 88/379/CEE do Conselho, as modalidades do sistema de informação específico relativo às preparações perigosas ([9](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#E0009)). Devem também ser apresentadas todas as outras informações disponíveis.»
 
-(1) JO nº L 196 de 26. 7. 1990, p. 1.(2) JO nº L 76 de 22. 3. 1991, p. 35.»
+([1](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0001)) JO n.o L 230 de 19. 8. 1991, p. 1.
+
+([2](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0002)) JO n.o L 227 de 1. 9. 1994, p. 31.
+
+([3](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0003)) JO n.o L 133 de 30. 5. 1988, p. 1.
+
+([4](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0004)) JO n.o L 383 A de 29. 12. 1992, p. 1.
+
+([5](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0005)) Standardized System of Nomenclature and Diagnostic Criteria — Guides for Toxicologic Pathology.
+
+([6](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0006)) JO n.o L 327 de 3. 12. 1980, p. 8.
+
+([7](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0007)) “Guidelines for Good Epidemiology Practices for Occupational and Environmental Research”, elaboradas pelo Chemical Manufacturers Association's Epidemiology Task Group no âmbito do Epidemiology Resource and Information Center (ERIC) Pilot Project, 1991.
+
+([8](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0008)) JO n.o L 196 de 26. 7. 1990, p. 1.
+
+([9](http://publications.europa.eu/resource/cellar/c30a8f16-f3de-4b1d-91af-c8b7babde0c5.0004.02/DOC_1#src.E0009)) JO n.o L 76 de 22. 3. 1991, p. 35.
