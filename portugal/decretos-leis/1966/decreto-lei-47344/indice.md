@@ -1862,7 +1862,7 @@
 
 [Artigo 750.º — (Privilégio mobiliário especial e direitos de terceiro)](anexo/artigo-0750.md)
 
-[Artigo 751.º — (Privilégio imobiliário e direitos de terceiro)](anexo/artigo-0751.md)
+[Artigo 751.º — Privilégio imobiliário especial e direitos de terceiro](anexo/artigo-0751.md)
 
 [Artigo 752.º — (Extinção)](anexo/artigo-0752.md)
 
@@ -2038,7 +2038,7 @@
 
 [Artigo 818.º — (Execução de bens de terceiro)](anexo/artigo-0818.md)
 
-[Artigo 819.º — (Disposição ou oneração dos bens penhorados)](anexo/artigo-0819.md)
+[Artigo 819.º — Disposição, oneração ou arrendamento dos bens penhorados](anexo/artigo-0819.md)
 
 [Artigo 820.º — (Penhora de créditos)](anexo/artigo-0820.md)
 
@@ -5024,6 +5024,8 @@
 
 [Artigo 1978.º — Confiança com vista a futura adopção](anexo/artigo-1978.md)
 
+[Artigo 1978.º-A — Efeitos da confiança judicial e da medida de promoção e protecção de confiança a pessoa seleccionada para a adopção ou a instituição com vista a futura adopção.](anexo/artigo-1978-a.md)
+
 ### Capítulo II — Adopção plena
 
 [Artigo 1979.º — (Quem pode adoptar plenamente)](anexo/artigo-1979.md)
@@ -5034,7 +5036,7 @@
 
 [Artigo 1982.º — (Forma e tempo do consentimento)](anexo/artigo-1982.md)
 
-[Artigo 1983.º — (Revogação e caducidade do consentimento)](anexo/artigo-1983.md)
+[Artigo 1983.º — Caducidade do consentimento](anexo/artigo-1983.md)
 
 [Artigo 1984.º — Audição obrigatória](anexo/artigo-1984.md)
 

@@ -1,10 +1,8 @@
-###### Artigo 1983.º — (Revogação e caducidade do consentimento)
+###### Artigo 1983.º — Caducidade do consentimento
 
-1 - O consentimento prestado nos termos do n.º 2 do artigo anterior poderá ser revogado no prazo de dois meses; decorrido este prazo só é revogável enquanto o menor não se encontrar acolhido por alguém que pretenda adoptá-lo.
+O consentimento caduca se, no prazo de três anos, o menor não tiver sido adoptado nem confiado mediante confiança administrativa, confiança judicial ou medida de promoção e protecção de confiança a pessoa ou a instituição com vista a futura adopção.
 
-2. A revogação será feita por termo no processo ou por documento autêntico ou autenticado junto ao mesmo.
-
-3 - O consentimento caduca se, no prazo de três anos, o menor não tiver sido adoptado nem confiado judicial ou administrativamente com vista a futura adopção.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 31/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109), em vigor a partir de 2003-09-22
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22
 
