@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1983-11-23 | Decreto-Lei n.º 409/83 |
 | 1984-01-31 | Declaração |
+| 1988-04-25 | Decreto-Lei n.º 131/88 |

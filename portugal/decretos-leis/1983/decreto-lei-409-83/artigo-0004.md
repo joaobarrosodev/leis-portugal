@@ -1,19 +1,5 @@
 ###### Artigo 4.º
 
-A Comissão Nacional será integrada por um representante de cada uma das seguintes entidades:
+A composição da Comissão Nacional é definida em portaria conjunta dos membros do Governo responsáveis pelas áreas do planeamento e da administração do território, negócios estrangeiros e obras públicas, transportes e comunicações e inclui obrigatoriamente representantes do Conselho Superior de Obras Públicas e Transportes, do Instituto Nacional de Habitação, do Instituto de Gestão e Alienação do Património Habitacional do Estado e do Laboratório Nacional de Engenharia Civil.
 
-Gabinete de Estudos e Planeamento do sector da Habitação e Obras Públicas;
-
-Laboratório Nacional de Engenharia Civil;
-
-Direcção-Geral do Planeamento Urbanístico;
-
-Gabinete de Estudos e Planeamento do sector de Transportes e Comunicações;
-
-Conselho Superior de Obras Públicas e Transportes;
-
-Departamento Central de Planeamento/Ministério das Finanças e do Plano;
-
-Direcção-Geral da Administração Regional e Local;
-
-Direcção-Geral do Ordenamento.
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 131/88 - Diário da República n.º 92/1988, Série I de 1988-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1988-285133), em vigor a partir de 1988-04-25
