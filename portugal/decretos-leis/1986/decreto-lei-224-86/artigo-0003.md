@@ -12,6 +12,10 @@
 
 6 - A comissão liquidatária apresentará contas anuais.
 
-7 - A conta final de liquidação será apresentada nos 60 dias posteriores ao seu encerramento, sendo elaborada em forma de conta corrente e acompanhada de todos os elementos comprovativos.
+7-O encerramento da liquidação da CRCB, para efeito da elaboração da conta final, deverá ser efectuado até 31 de Dezembro de 1998.
 
-8 - A conta final da liquidação será publicada no Diário da República.
+8 - A conta final de liquidação será apresentada nos 60 dias posteriores ao seu encerramento, sendo elaborada em forma de conta corrente e acompanhada de todos os elementos comprovativos.
+
+9 - A conta final da liquidação será publicada no Diário da República.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 28/99 - Diário da República n.º 24/1999, Série I-A de 1999-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1999-182835), em vigor a partir de 1999-01-30
