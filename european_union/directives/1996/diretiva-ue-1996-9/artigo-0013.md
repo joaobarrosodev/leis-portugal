@@ -1,0 +1,3 @@
+###### Artigo 13º — Aplicação de outras disposições legais
+
+O disposto na presente directiva não prejudica as disposições relativas nomeadamente ao direito de autor, aos direitos conexos ou a quaisquer outros direitos ou obrigações que subsistam sobre os dados, obras ou outros elementos incorporados numa base de dados, as patentes, marcas, desenhos e modelos, protecção dos tesouros nacionais, a legislação sobre acordos, as decisões ou prácticas concertadas entre empresas e concorrência desleal, o segredo comercial, a segurança, a confidencialidade, a protecção dos dados pessoais e da vida privada, o acesso aos documentos públicos ou o direito dos contratos.
