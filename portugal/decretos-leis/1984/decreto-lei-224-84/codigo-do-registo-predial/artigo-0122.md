@@ -1,5 +1,5 @@
-###### Artigo 122.º — (Deficiências dos títulos)
+###### Artigo 122.º — (Efeitos da rectificação)
 
-1 - As inexactidões provenientes de deficiências dos títulos só podem ser rectificadas com o consentimento de todos os interessados ou por decisão judicial, desde que as deficiências não sejam causa de nulidade.
+A rectificação do registo não prejudica os direitos adquiridos a título oneroso por terceiros de boa-fé, se o registo dos factos correspondentes for anterior ao registo da rectificação ou da pendência do respectivo processo.
 
-2 - A rectificação que não envolva prejuízo de titulares inscritos, desde que baseada em documento bastante, pode ser feita a requerimento de qualquer interessado.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
