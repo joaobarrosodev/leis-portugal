@@ -124,43 +124,45 @@ f) O interno deverá participar activamente nos programas de formação do servi
 
 Cirurgia do ouvido:
 
-Miringotomia com ou sem tubos de ventilação;
+Miringotomia com ou sem tubos de ventilação - 30;
 
-Mastoidectomias e timpanonastoidectomias;
+Mastoidectomias e timpanomastoidectomias - 10;
 
-Timpanoplastias;
+Timpanoplastias - 10;
 
-Estapedectomias/estapedotomias;
+Estapedectomias/estapedotomias - 2.
 
 Cirurgia de nariz e seios perinasais:
 
-Septoplastias;
+Septoplastias - 10;
 
-Rinoseptoplastias;
+Rinoseptoplastias - 2;
 
-Cirurgia de seios perinasais técnica convencional/microendoscópica;
+Cirurgia de seios perinasais, técnica convencional/microendoscópica - 10;
 
-Fracturas nasais;
+Fracturas nasais - 5.
 
 Cirurgia da laringe e traqueia:
 
-Traqueotomias;
+Traqueotomias - 8;
 
-Microcirurgia laríngea;
+Microcirurgia laríngea - 15;
 
-Cirurgia oncológica da laringe;
+Cirurgia oncológica da laringe - 2.
 
 Cirurgia oral, faringe e esófago:
 
-Adenoidectomia;
+Adenoidectomia - 30;
 
-Adenoamigdalectomia;
+Adenoamigdalectomia - 20;
 
-Amigdalectomia;
+Amigdalectomia - 10.
 
 Cirurgia do pescoço:
 
-Cirurgia cervical.
+Cirurgia cervical - 5.
+
+> Alterado pelo/a [Portaria n.º 153/2000](https://diariodarepublica.pt/dr/detalhe/portaria/153-2000-514775), publicado em 2000-03-16.
 
 12 - Avaliação dos estágios - a avaliação dos estágios formaliza-se anualmente, terminados os estágios de ORL ou de ORL e opcional.
 
