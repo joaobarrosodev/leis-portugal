@@ -6,4 +6,6 @@
 
 > Nota: [Declaração - Diário da República n.º 276/1985, 1º Suplemento, Série I de 1985-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-138121) retifica o presente anexo nos seguintes termos: No título «A - Antibióticos», na coluna «Descrição ou designação química», no n.º E 713, «Tilosina», onde se lê «C(índice 45)H(índice 77)O(índice 17)» deve ler-se «C(índice 45)H(índice 77)O(índice 17)N». No título «B - Antioxidantes», na coluna «Máximo», a primeira chaveta deve abranger os n.os E 312, E 311 e E 310 e a segunda os n.os E 320, E 321 e E 324. No título «K - Aglomerantes, antiespumantes e coagulantes», na coluna «Aditivos», no n.º E 559, onde se lê «aluminocilicatos hidratados» deve ler-se «aluminossilicatos hidratados».
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 440/89 - Diário da República n.º 296/1989, Série I de 1989-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/440-1989-551229), em vigor a partir de 1990-03-27
+
 > Alterado pelo/a 1.º do/a [Portaria n.º 521/86 - Diário da República n.º 211/1986, Série I de 1986-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/521-1986-221982), em vigor a partir de 1986-09-18
