@@ -80,7 +80,7 @@
 
 [Artigo 33.º](anexo/artigo-0033.md)
 
-[Artigo 34.º](anexo/artigo-0034.md)
+[Artigo 34.º — Sinalização de segurança](anexo/artigo-0034.md)
 
 [Artigo 35.º](anexo/artigo-0035.md)
 
@@ -88,7 +88,7 @@
 
 [Artigo 37.º](anexo/artigo-0037.md)
 
-[Artigo 38.º](anexo/artigo-0038.md)
+[Artigo 38.º — Seccionamento](anexo/artigo-0038.md)
 
 [Artigo 39.º](anexo/artigo-0039.md)
 
@@ -96,7 +96,7 @@
 
 [Artigo 41.º](anexo/artigo-0041.md)
 
-[Artigo 42.º](anexo/artigo-0042.md)
+[Artigo 42.º — Iluminação de emergência](anexo/artigo-0042.md)
 
 [Artigo 43.º](anexo/artigo-0043.md)
 
@@ -136,13 +136,13 @@
 
 [Artigo 61.º](anexo/artigo-0061.md)
 
-[Artigo 62.º](anexo/artigo-0062.md)
+[Artigo 62.º — Protecção contra curtos-circuitos](anexo/artigo-0062.md)
 
-[Artigo 63.º](anexo/artigo-0063.md)
+[Artigo 63.º — Resistência aos curtos-circuitos](anexo/artigo-0063.md)
 
-[Artigo 64.º](anexo/artigo-0064.md)
+[Artigo 64.º — Protecção contra sobrecargas](anexo/artigo-0064.md)
 
-[Artigo 65.º](anexo/artigo-0065.md)
+[Artigo 65.º — Protecção contra defeitos à terra ou à massa](anexo/artigo-0065.md)
 
 [Artigo 66.º](anexo/artigo-0066.md)
 
