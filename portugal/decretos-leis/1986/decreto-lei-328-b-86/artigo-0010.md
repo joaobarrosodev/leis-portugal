@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Condições do empréstimo
 
-1 - O montante do empréstimo não poderá ser superior a 90% do valor da habitação a adquirir, construir, beneficiar, recuperar ou ampliar, conforme avaliação feita pela instituição de crédito mutuante, ou do valor da transacção, se este for menor, nem a um montante do qual resulte uma primeira prestação que corresponda a uma taxa de esforço superior a um valor a fixar na portaria a que se refere o artigo 8.º, n.º 2.
+1 - O montante do empréstimo não poderá ser superior a 90% do valor da habitação a adquirir, construir, beneficiar, recuperar ou ampliar, conforme avaliação feita pela instituição de crédito mutuante, ou do valor da transacção, se este for menor, nem a um montante do qual resulte uma primeira prestação que corresponda a uma taxa de esforço superior a um valor a fixar por portaria dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações.
 
 2 - A taxa de juro contratual aplicável será livremente negociada entre as partes.
 
@@ -13,5 +13,7 @@
 6 - A bonificação de juro será reajustada em condições a fixar na portaria a que se refere o artigo 8.º, n.º 2, em função das variações do rendimento anual bruto e da dimensão do agregado familiar.
 
 7 - Os mutuários podem, em qualquer anuidade, no decurso do período de vida do empréstimo, optar pelo regime de prestações constantes ou progressivas, conforme o caso, competindo às instituições de crédito decidir sobre a sua oportunidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 150-B/91 - Diário da República n.º 93/1991, 1º Suplemento, Série I-A de 1991-04-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-b-1991-478049), em vigor a partir de 1991-04-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/89 - Diário da República n.º 152/1989, Série I de 1989-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-1989-619728), em vigor a partir de 1989-07-10
