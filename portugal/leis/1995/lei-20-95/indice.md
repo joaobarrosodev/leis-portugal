@@ -125,3 +125,5 @@
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
+
+[Assinatura](assinatura.md)
