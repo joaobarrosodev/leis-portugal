@@ -8,4 +8,8 @@
 
 4 - De igual modo não estão sujeitos às restrições dos n.os 1 e 2 do artigo os contratos de exportação de material com data anterior ao início da vigência do Decreto-Lei n.º 368-A/83, de 4 de Outubro.
 
+5 - Relativamente aos contratos de exportação a que se refere o número anterior, é fixada a data de 31 de Maio de 1984 como data limite para emissão de boletins de exportação de toros e estilhas de pinho, devendo as respectivas exportações decorrer durante o prazo de validade dos boletins emitidos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 157/84 - Diário da República n.º 114/1984, Série I de 1984-05-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1984-384048), em vigor a partir de 1984-05-18
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 9/84 - Diário da República n.º 5/1984, Série I de 1984-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1984-531819), em vigor a partir de 1984-01-07
