@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-07-16 | Decreto-Lei n.º 47102 |
+| 1971-11-19 | leis-portugal (ato por identificar) |
