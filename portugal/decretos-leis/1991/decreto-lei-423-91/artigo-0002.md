@@ -1,7 +1,13 @@
 ###### Artigo 2.º — Montante da indemnização
 
-1 - A indemnização por parte do Estado é restrita ao dano patrimonial resultante da lesão e será fixada em termos de equidade, tendo como limites máximos, por cada lesado, os estabelecidos nos n.os 1 e 2 do artigo 508.º do Código Civil para o caso de morte ou lesão de uma pessoa.
+1 - A indemnização por parte do Estado é restrita ao dano patrimonial resultante da lesão e será fixada em termos de equidade, tendo como limites máximos, por cada lesado, o montante correspondente ao dobro da alçada da relação, para os casos de morte ou lesão corporal grave.
 
-2 - Será tomada em consideração toda a importância recebida de outra fonte, nomeadamente do próprio deliquente ou da segurança social; todavia, com respeito a seguros privados de vida ou acidentes pessoais, só na medida em que a equidade o exija.
+2 - Nos casos de morte ou lesão de várias pessoas em consequência do mesmo facto, a indemnização por parte do Estado tem como limite máximo o montante correspondente ao dobro da alçada da relação para cada uma delas, com o máximo total do sêxtuplo da alçada da relação.
 
-3 - Nos casos a que se refere o n.º 3 do artigo 1.º, haverá igualmente lugar a uma indemnização por danos de coisas de considerável valor, dentro dos limites máximos estabelecidos no n.º 1 do artigo 508.º do Código Civil.
+3 - Se a indemnização for fixada sob a forma de renda anual, o limite máximo é de um quarto da alçada da relação por cada lesado, não podendo ultrapassar três quartos da alçada da relação quando sejam vários os lesados em virtude do mesmo facto.
+
+4 - Será tomada em consideração toda a importância recebida de outra fonte, nomeadamente do próprio deliquente ou da segurança social; todavia, com respeito a seguros privados de vida ou acidentes pessoais, só na medida em que a equidade o exija.
+
+5 - Nos casos a que se refere o n.º 3 do artigo 1.º, haverá igualmente lugar a uma indemnização por danos de coisas de considerável valor, tendo como limite máximo o montante correspondente à alçada da relação.
+
+> Alterado pelo/a [Decreto-Lei n.º 62/2004 - Diário da República n.º 69/2004, Série I-A de 2004-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2004-541268), em vigor a partir de 2004-03-27
