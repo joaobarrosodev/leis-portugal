@@ -1,0 +1,105 @@
+# Resolução da Assembleia da República n.º 20/2004
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Princípios gerais
+
+[Artigo 1.º — Unidades orgânicas](artigo-0002.md)
+
+[Artigo 2.º — Princípios de actuação, instrumentos e critérios de gestão](artigo-0003.md)
+
+### Capítulo II — Órgãos e serviços na dependência directa do Presidente da Assembleia da República
+
+#### Secção I — Secretário-geral
+
+[Artigo 3.º — Atribuições e competências](artigo-0004.md)
+
+[Artigo 4.º — Adjuntos do secretário-geral](artigo-0005.md)
+
+#### Secção II — Auditor jurídico
+
+[Artigo 5.º — Âmbito funcional](artigo-0006.md)
+
+### Capítulo III — Estrutura e organização dos serviços
+
+#### Secção I — Direcção de Serviços de Apoio Técnico e de Secretariado
+
+#### Secção II — Direcção de Serviços de Documentação, Informação e Comunicação
+
+[Artigo 7.º — Competência e estrutura](artigo-0008.md)
+
+[Artigo 8.º — Divisão de Apoio ao Plenário](artigo-0009.md)
+
+[Artigo 9.º — Divisão de Apoio às Comissões](artigo-0010.md)
+
+[Artigo 10.º — Divisão de Redacção e Apoio Audiovisual](artigo-0011.md)
+
+#### Secção III — Direcção de Serviços Administrativos e Financeiros
+
+[Artigo 11.º — Competências e estrutura](artigo-0013.md)
+
+[Artigo 12.º — Divisão de Informação Legislativa e Parlamentar](artigo-0014.md)
+
+[Artigo 14.º — Centro de Informação ao Cidadão e Relações Públicas](artigo-0014-2.md)
+
+[Artigo 15.º — Biblioteca](artigo-0015.md)
+
+[Artigo 16.º — Arquivo Histórico-Parlamentar](artigo-0016.md)
+
+[Artigo 13.º — Divisão de Edições](artigo-0017.md)
+
+[Artigo 27.º — Competências e funcionamento](artigo-0023.md)
+
+#### Secção IV — Gabinete de Relações Internacionais e Protocolo
+
+[Artigo 17.º — Competências e estrutura](artigo-0019.md)
+
+[Artigo 18.º — Divisão de Recursos Humanos e Administração](artigo-0020.md)
+
+[Artigo 19.º — Divisão de Gestão Financeira](artigo-0021.md)
+
+[Artigo 20.º — Divisão de Aprovisionamento e Património](artigo-0022.md)
+
+[Artigo 21.º — Competências e estrutura](artigo-0024.md)
+
+[Artigo 22.º — Divisão de Relações Internacionais](artigo-0025.md)
+
+[Artigo 23.º — Divisão de Protocolo](artigo-0026.md)
+
+#### Secção V — Centro de Informática
+
+[Artigo 24.º — Competências](artigo-0027.md)
+
+#### Secção VI — Centro de Formação Parlamentar e Interparlamentar
+
+#### Secção VIII — Gabinete Médico e de Enfermagem
+
+[Artigo 28.º — Orgânica e funcionamento](artigo-0032.md)
+
+### Capítulo IV — Disposições gerais
+
+[Artigo 29.º — Pessoal dirigente](artigo-0033.md)
+
+[Artigo 30.º — Estatuto do pessoal da Assembleia da República](artigo-0034.md)
+
+[Artigo 35.º — Estruturas de participação de deputados no acompanhamento da gestão da Assembleia da República](artigo-0035.md)
+
+[Artigo 36.º — Gestão integrada](artigo-0036.md)
+
+[Artigo 37.º — Níveis de decisão](artigo-0037.md)
+
+[Artigo 38.º — Intercâmbio com outros departamentos](artigo-0038.md)
+
+[Artigo 39.º — Comunicação interserviços](artigo-0039.md)
+
+[Artigo 40.º — Equipas de projecto](artigo-0040.md)
+
+[Artigo 41.º — Cartão de identidade](artigo-0040-2.md)
+
+[Artigo 43.º — Disposições transitórias](artigo-0041.md)
+
+[Artigo 44.º — Disposições finais](artigo-0042.md)
+
+[Anexo I — Quadro de pessoal da Assembleia da República](anexo-i/anexo.md)
+
+[Anexo II — Siglas dos órgãos e serviços](anexo-ii/anexo.md)
