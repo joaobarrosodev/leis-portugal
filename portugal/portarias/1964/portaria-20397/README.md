@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-02-27 | Portaria n.º 20397 |
+| 1964-05-07 | Portaria n.º 20575 |
