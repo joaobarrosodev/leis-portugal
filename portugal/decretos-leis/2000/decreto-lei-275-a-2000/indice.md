@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Competência em matéria de prevenção criminal](artigo-0004.md)
 
-[Artigo 5.º — Competências em matéria de investigação criminal](artigo-0005.md)
+[Artigo 5.º — Competência em matéria de investigação criminal](artigo-0005.md)
 
 [Artigo 6.º — Dever de cooperação](artigo-0006.md)
 
@@ -84,6 +84,8 @@
 
 [Artigo 33.º — Extensão de competências](artigo-0033.md)
 
+[Artigo 33.º-A — Unidade de Informação Financeira](artigo-0033-a.md)
+
 ##### Subsecção III — Departamentos centrais
 
 [Artigo 34.º — Direcção e composição](artigo-0034.md)
@@ -93,6 +95,8 @@
 [Artigo 36.º — Departamento Central de Informação Criminal e Polícia Técnica](artigo-0036.md)
 
 [Artigo 37.º — Departamento Central de Cooperação Internacional](artigo-0037.md)
+
+[Artigo 37.º-A — Departamento Central de Prevenção e Apoio Tecnológico](artigo-0037-a.md)
 
 ##### Subsecção IV — Departamentos de apoio
 

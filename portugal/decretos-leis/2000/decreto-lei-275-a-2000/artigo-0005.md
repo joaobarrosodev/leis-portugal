@@ -1,4 +1,4 @@
-###### Artigo 5.º — Competências em matéria de investigação criminal
+###### Artigo 5.º — Competência em matéria de investigação criminal
 
 1 - Constitui competência específica da Polícia Judiciária:
 
@@ -10,7 +10,7 @@ c) Assegurar os recursos nos domínios da centralização, tratamento, análise 
 
 2 - É da competência reservada da Polícia Judiciária a investigação dos seguintes crimes:
 
-a) Homicídio voluntário, desde que o agente não seja conhecido;
+a) Homicídio doloso e ofensas dolosas à integridade física de que venha a resultar a morte;
 
 b) Contra a liberdade e contra a autodeterminação sexual a que corresponda, em abstracto, pena superior a 5 anos de prisão, desde que o agente não seja conhecido, ou sempre que sejam expressamente referidos ofendidos menores de 16 anos ou outros incapazes;
 
@@ -70,4 +70,20 @@ cc) Conexos com os crimes referidos nas alíneas s) a z);
 
 dd) Ofensas, nas suas funções ou por causa delas, ao Presidente da República, ao Presidente da Assembleia da República, ao Primeiro-Ministro, aos presidentes dos tribunais superiores e ao Procurador-Geral da República.
 
-3 - A Polícia Judiciária pode ainda ter competência deferida nos termos do artigo 5.º da Lei n.º 21/2000, de 10 de Agosto.
+ee) Crimes tributários de valor superior a (euro) 500000, quando assumam especial complexidade, forma organizada ou carácter transnacional;
+
+ff) Tráfico de armas quando praticado de forma organizada.
+
+3 - Compete ainda à Polícia Judiciária, sem prejuízo das competências do Serviço de Estrangeiros e Fronteiras, a investigação dos seguintes crimes:
+
+a) Auxílio à imigração ilegal;
+
+b) Tráfico de pessoas, com o emprego de coacção grave, extorsão ou burla relativa a trabalho;
+
+c) Falsidade de testemunho, perícia, interpretação ou tradução, conexos com os crimes referidos nas alíneas a) e b).
+
+4 - A Polícia Judiciária pode ainda ter competência deferida nos termos do artigo 5.º da Lei n.º 21/2000, de 10 de Agosto.
+
+5 - Na investigação dos crimes a que se refere a alínea ee) do n.º 2, a Polícia Judiciária será assistida por um funcionário designado pela administração tributária, em função do tipo de crime em causa, nomeadamente para efeito do cumprimento do disposto no n.º 4 do artigo 42.º da Lei n.º 15/2001, de 5 de Junho.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2002 - Diário da República n.º 288/2002, Série I-A de 2002-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2002-406551), em vigor a partir de 2002-12-18

@@ -12,30 +12,36 @@ d) A Direcção Central de Investigação da Corrupção e Criminalidade Económ
 
 e) O Departamento Central de Informação Criminal e Polícia Técnica;
 
-f) O Departamento Central de Cooperação Internacional;
+g) A Unidade de Informação Financeira;
 
-g) O Laboratório de Polícia Científica;
+h) O Departamento Central de Prevenção e Apoio Tecnológico;
 
-h) O Departamento Disciplinar e de Inspecção;
+i) O Laboratório de Polícia Científica;
 
-i) O Departamento de Perícia Financeira e Contabilística;
+j) O Departamento Disciplinar e de Inspecção;
 
-j) O Departamento de Telecomunicações e Informática;
+l) O Departamento de Perícia Financeira e Contabilística;
 
-l) O Departamento de Relações Públicas e Documentação;
+m) O Departamento de Telecomunicações e Informática;
 
-m) O Departamento de Recursos Humanos;
+n) O Departamento de Relações Públicas e Documentação;
 
-n) O Departamento de Administração Financeira e Patrimonial;
+o) O Departamento de Recursos Humanos;
 
-o) O Departamento de Planeamento e Assessoria Técnica;
+p) O Departamento de Administração Financeira e Patrimonial;
 
-p) O Departamento de Armamento e Segurança;
+q) O Departamento de Planeamento e Assessoria Técnica;
 
-q) O conselho administrativo.
+r) O Departamento de Armamento e Segurança;
 
-2 - Junto do director nacional funcionam:
+s) O Conselho Administrativo.
 
-a) O Conselho Superior da Polícia Judiciária;
+2 - Funciona ainda na dependência da Directoria Nacional a Unidade de Informação Financeira.
+
+3 - Junto do director nacional funcionam:
+
+a) O Conselho Superior de Polícia Judiciária;
 
 b) O Conselho de Coordenação Operacional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2002 - Diário da República n.º 288/2002, Série I-A de 2002-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2002-406551), em vigor a partir de 2002-12-18

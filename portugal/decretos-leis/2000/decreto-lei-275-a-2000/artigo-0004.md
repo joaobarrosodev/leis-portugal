@@ -22,12 +22,14 @@ f) Promover e realizar acções destinadas a fomentar a prevenção geral e a re
 
 5 - As companhias de seguros devem comunicar ao departamento da Polícia Judiciária com jurisdição na área em que se situam, até ao dia 5 do mês seguinte àquele em que a regularização ou transacção se tenha efectuado, as existências ou as vendas de salvados de veículos automóveis, com indicação, conforme os casos, da identidade do comprador, do preço da venda e dos elementos identificadores do veículo a que respeitam.
 
-6 - Os objectos adquiridos pelos estabelecimentos e locais mencionados na alínea a) do n.º 1 não podem ser modificados ou alienados antes de decorridos 20 dias contados a partir da entrega das relações a que se referem os n.os 3 e 5.
+6 - Os objectos adquiridos pelos estabelecimentos e locais mencionados na alínea a) do n.º 1, com excepção dos veículos e acessórios, não podem ser modificados ou alienados antes de decorridos 20 dias contados a partir da entrega das relações a que se referem os n.os 3 e 5.
 
 7 - A violação do disposto nos n.os 3 a 6 constitui contra-ordenação punida com coima de (euro) 249,40 a (euro) 2493,99, cuja aplicação é da competência do director nacional, que determina a entidade da Polícia Judiciária a quem compete a respectiva investigação. A negligência é punível.
 
 8 - As acções a que se referem as alíneas b) a e) do n.º 1 são realizadas sem prejuízo das atribuições dos restantes órgãos de polícia criminal.
 
 9 - As acções realizadas no âmbito da prevenção criminal podem ser extractadas em expediente próprio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2002 - Diário da República n.º 288/2002, Série I-A de 2002-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2002-406551), em vigor a partir de 2002-12-18
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
