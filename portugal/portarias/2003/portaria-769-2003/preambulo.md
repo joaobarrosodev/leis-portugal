@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal de Oliveira de Azeméis (processo n.º 3333-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube Associativo de Caça e Pesca Loureirense, com o número de pessoa colectiva 504114140 e sede na Rua do Cónego Pires Valente, Loureiro, 3720 Oliveira de Azeméis.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Loureiro, Ul, Pinheiro da Bemposta, Macinhata da Seixa, Travanca, Santiago de Riba-Ul e Oliveira de Azeméis, município de Oliveira de Azeméis, com a área de 5350 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Loureiro, Ul, Pinheiro da Bemposta, Macinhata da Seixa, Travanca, Santiago de Riba-Ul, Madail, São Martinho de Gândara e Oliveira de Azeméis, município de Oliveira de Azeméis, com a área de 5350 ha.
+
+> Alterado pelo/a [Portaria n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/portaria/23-2004-241010), publicado em 2004-01-12.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
