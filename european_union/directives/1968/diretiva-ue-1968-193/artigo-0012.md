@@ -1,0 +1,7 @@
+###### Artigo 12º.
+
+1. Os Estados-membros zelarão por que os materiais de propagação de base e os materiais de propagação certificados, que tenham sido oficialmente certificados e cuja embalagem tenha sido fechada e marcada, em conformidade com a presente directiva, bem como os materiais de propagação standard cuja embalagem tenha sido fechada e marcada em conformidade com a presente directiva, só sejam submetidos a restrições de comercialização previstas pela presente directiva no que respeita às suas características, às disposições do exame, à marcação e ao fecho.
+
+2. Os Estados-membros poderão: a) Determinar, na medida em que as disposições tomadas pela Comissão em conformidade com o nº. 4, alínea b) do artigo 3º., não tenham entrado em vigor, que os materiais de propagação de certas espécies de vinha só possam ser comercializados a partir das datas determinadas se se tratar de materiais de propagação que tenham sido oficialmente certificados «materiais de propagação de base» ou «materiais de propagação certificados»;
+
+b) Limitar a comercialização dos materiais de propagação aos materiais de propagação das variedades incluídas numa lista nacional baseada nos valores culturais e de utilização para o seu território, até ao momento em que um catálogo comum das variedades possa ser utilizado; as condições de inscrição nessa lista serão, para as variedades provenientes de outros Estados-membros, as mesmas que para as variedades nacionais.
