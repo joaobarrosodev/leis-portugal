@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-06-06 | Decreto-Lei n.º 156/98 |
+| 2002-11-28 | Decreto-Lei n.º 268/2002 |

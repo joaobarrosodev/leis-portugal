@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — A - Características](anexo-i/anexo.md)
 
 [Anexo II — Condições das instalações de exploração das águas minerais naturais](anexo-ii/anexo.md)
