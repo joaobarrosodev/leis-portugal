@@ -12,10 +12,12 @@
 
 6. Se a instalação diferir do projecto aprovado e as alterações se relacionarem com a segurança da instalação ou colidirem com interesses de terceiros, deverá ser apresentado o projecto rectificativo, com antecedência necessária, para se proceder às formalidades previstas nos artigos 18.º e 19.º
 
-7. Os requerimentos de vistoria referentes a elevadores eléctricos, escadas e tapetes rolantes para transporte de pessoas ou semelhantes, endereçados à respectiva direcção de fiscalização eléctrica, serão acompanhados de peças escritas e desenhadas, indicando as características dos aparelhos e todas as disposições da sua montagem, bem como de uma declaração, passada pelo técnico responsável da entidade instaladora, em que expresse que a instalação está concluída e obedece aos regulamentos em vigor.
+7. (Revogado).
 
 8. Os pedidos de vistoria relativos a instalações de tubos de descarga de tensão em vazio superior a 1 kV deverão ser dirigidos pelos proprietários aos distribuidores públicos de energia em baixa tensão juntamente com os desenhos, em duplicado, mostrando a disposição e ligação dos tubos, acompanhados de uma declaração de responsabilidade pela execução dos trabalhos passada pelo técnico responsável da entidade instaladora.
 
 9. Recebidos os pedidos mencionados no número anterior, os distribuidores públicos de energia enviarão um exemplar dos desenhos à Direcção dos Serviços Radioeléctricos dos Correios e Telecomunicações de Portugal, que oportunamente procederá à vistoria, verificando se as instalações em causa produzem interferências na recepção radiotelegráfica, radiotelefónica ou de radiodifusão, procedendo de acordo com as disposições do Decreto n.º 35447, de 8 de Janeiro de 1946. A Direcção dos Serviços Radioeléctricos imporá ao instalador as cláusulas que julgue convenientes com conhecimento ao distribuidor e aplicará as penalidades correspondentes. No caso de não ser possível tecnicamente eliminar as interferências, ou se tal eliminação se tornar demasiado demorada com prejuízo da recepção radioeléctrica, a Direcção dos Serviços Radioeléctricos informará o distribuidor para mandar desligar a instalação perturbadora até ao cumprimento das cláusulas, dando do facto conhecimento à respectiva direcção de fiscalização eléctrica.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 131/87 - Diário da República n.º 63/1987, Série I de 1987-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), em vigor a partir de 1987-05-18
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

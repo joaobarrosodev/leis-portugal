@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1976-04-06 | Decreto-Lei n.º 229/76 |
 | 1976-06-10 | Decreto-Lei n.º 446/76 |
 | 1981-01-29 | Decreto-Lei n.º 517/80 |
+| 1987-05-18 | Decreto-Lei n.º 131/87 |
