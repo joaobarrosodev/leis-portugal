@@ -38,7 +38,9 @@ Chefe da Repartição do Pessoal do Corpo de Fuzileiros, que secretaria.
 
 6.º A relação dos militares indicados para transferência para a subclasse de equipagem é proposta pelo júri e, após aprovação do Chefe do Estado-Maior da Armada, é publicada na Ordem da DSP, 2.ª série, não menos de trinta dias antes da data a que essa transferência é referida.
 
-7.º (transitório) - A transferência referida a 1 de Outubro de 1977 será realizada em 1 de Junho de 1978.
+7.º (transitório) - A transferência referida a 1 de Outubro de 1977 será realizada em 15 de Julho de 1978.
+
+> Alterado pelo/a [Portaria n.º 291/78](https://diariodarepublica.pt/dr/detalhe/portaria/291-1978-294568), publicado em 1978-05-31.
 
 Estado-Maior da Armada, 31 de Janeiro de 1978. - O Chefe do Estado-Maior da Armada, Augusto Souto Silva Cruz, almirante.
 
