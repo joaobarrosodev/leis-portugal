@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-03-11 | Decreto do Presidente da República n.º 112/99 |
+| 1999-12-09 | Declaração de Rectificação n.º 21/99 |

@@ -10,6 +10,8 @@ Publique-se.
 
 O Presidente da República, JORGE SAMPAIO.
 
-Referendado em 3 de Fevereiro de 1999.
+Referendado em 3 de Março de 1999.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 21/99](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-1999-632040), publicado em 1999-12-09.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
