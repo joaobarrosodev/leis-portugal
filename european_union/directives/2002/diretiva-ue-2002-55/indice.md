@@ -108,20 +108,84 @@
 
 [Artigo 53.º](artigo-0053.md)
 
-[ANEXO I — CONDIÇÕES PARA A CERTIFICAÇÃO RELATIVA À CULTURA](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — CONDIÇÕES A QUE DEVEM CORRESPONDER AS SEMENTES](anexo-ii/anexo.md)
+[CONDIÇÕES PARA A CERTIFICAÇÃO RELATIVA À CULTURA](anexo-i/condicoes-para-a-certificacao-relativa-a-cultura.md)
 
-[ANEXO III — PESOS REFERIDOS NO N.o 2 DO ARTIGO 25.o](anexo-iii/anexo.md)
+## ANEXO II
 
-[ANEXO IV — ETIQUETA](anexo-iv/anexo.md)
+[CONDIÇÕES A QUE DEVEM CORRESPONDER AS SEMENTES](anexo-ii/condicoes-a-que-devem-corresponder-as-sementes.md)
 
-[ANEXO V — RÓTULO E DOCUMENTO PREVISTO NO CASO DE SEMENTES NÃO CERTIFICADAS DEFINITIVAMENTE E COLHIDAS NOUTRO ESTADO-MEMBRO](anexo-v/anexo.md)
+## ANEXO III
 
-[ANEXO VI — PARTE A](anexo-vi/anexo.md)
+[PESOS REFERIDOS NO N.º 2 DO ARTIGO 25.º](anexo-iii/pesos-referidos-no-n-o-2-do-artigo-25-o.md)
 
-[PARTE B — LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL](anexo-vi/parte-b.md)
+## ANEXO IV
 
-## ANEXO VII — QUADRO DE CORRESPONDÊNCIA
+### ETIQUETA
 
->POSIÇÃO NUMA TABELA>
+### A. Etiqueta oficial (sementes de base e sementes certificadas, excluindo as pequenas embalagens)
+
+[I. Indicações prescritas](anexo-iv/i-indicacoes-prescritas.md)
+
+[II. Dimensões mínimas](anexo-iv/ii-dimensoes-minimas.md)
+
+### B. Etiqueta do fornecedor ou inscrição na embalagem (sementes-tipo e pequenas embalagens da categoria «sementes certificadas»)
+
+[I. Indicações prescritas](anexo-iv/i-indicacoes-prescritas-2.md)
+
+[II. Dimensões mínimas da etiqueta (com exclusão das pequenas embalagens)](anexo-iv/ii-dimensoes-minimas-da-etiqueta-com-exclusao-das-pequenas-e.md)
+
+## ANEXO V
+
+### RÓTULO E DOCUMENTO PREVISTO NO CASO DE SEMENTES NÃO CERTIFICADAS DEFINITIVAMENTE E COLHIDAS NOUTRO ESTADO-MEMBRO
+
+[A. Informações que devem constar do rótulo](anexo-v/a-informacoes-que-devem-constar-do-rotulo.md)
+
+[B. Cor do rótulo](anexo-v/b-cor-do-rotulo.md)
+
+[C. Informações que devem constar do documento](anexo-v/c-informacoes-que-devem-constar-do-documento.md)
+
+## ANEXO VI
+
+### PARTE A
+
+### DIRECTIVA REVOGADA E SUAS ALTERAÇÕES SUCESSIVAS
+
+[(referidas no artigo 51.º)](anexo-vi/referidas-no-artigo-51-o.md)
+
+### PARTE B
+
+### LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL
+
+[(referidos no artigo 51.º)](anexo-vi/referidos-no-artigo-51-o.md)
+
+## ANEXO VII
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-vii/quadro-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0002)) JO L 225 de 12.10.1970, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0003)) Ver parte A do anexo VI.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0004)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE do Parlamento Europeu e do Conselho (JO L 106 de 17.4.2001, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0005)) JO L 43 de 14.2.1997, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0007)) JO L 268 de 18.10.2003, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0009)) JO L 227 de 1.9.1994, p. 1 Regulamento alterado pelo Regulamento (CE) n.º 2506/95 (JO L 258 de 28.10.1995, p. 3).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0010)) JO L 159 de 28.6.1994, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0011)) JO 125 de 11.7.1966, p. 2289/66.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#src.E0012)) Ver página 1 do presente Jornal Oficial.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-07-20 | Directiva 2002/55/CE do Conselho, de 13 de Junho de 2002 |
+| 2005-01-25 | DIRECTIVA 2003/61/CE DO CONSELHO de 18 de Junho de 2003 e mais 2 atos |

@@ -1,0 +1,79 @@
+### PESOS REFERIDOS NO N.º 2 DO ARTIGO 25.º
+
+1. Peso máximo de um lote de sementes: a) Sementes de *Phaseolus vulgaris, Pisum sativum* e *Vicia faba* 25 toneladas b) Sementes de dimensão não inferior à dos grãos de trigo, com excepção de *Phaseolus vulgaris, Pisum sativum* e *Vicia faba* 20 toneladas, c) Sementes de dimensão inferior à dos grãos de trigo 10 toneladas O peso máximo de um lote não pode ser excedido em mais de 5 %.
+
+a) Sementes de *Phaseolus vulgaris, Pisum sativum* e *Vicia faba* 25 toneladas
+
+b) Sementes de dimensão não inferior à dos grãos de trigo, com excepção de *Phaseolus vulgaris, Pisum sativum* e *Vicia faba* 20 toneladas,
+
+c) Sementes de dimensão inferior à dos grãos de trigo 10 toneladas
+
+2. Peso mínimo de uma amostra Espécie Peso (em g) Allium cepa 25 Allium porrum 20 Anthricus cerefolium 20 Apium graveolens 5 Asparagus officinalis 100 Beta vulgaris 100 Brassica oleracea 25 Brassica pekinensis 20 Brassica rapa 20 Capsicum annuum 40 Cichorium intybus (partim) *[chicória Witloof, (endívia), chicória com folhas largas (chicória italiana)]* 15 Cichorium intybus (partim) *(chicória para café)* 50 Cichorium endivia 15 Citrullus lanatus 250 Cucumis melo 100 Cucumis sativus 25 Cucurbita maxima 250 Cucurbita pepo 150 Cynara cardunculus 50 Daucus carota 10 Foeniculum vulgare 25 Lactuca sativa 10 Lycopersicon lycopersicum 20 Petroselinum crispum 10 Phaseolus coccineus 1 000 Phaseolus vulgaris 700 Pisum sativum 500 Raphanus sativus 50 Scorzonera hispanica 30 Solanum melongena 20 Spinacia oleracea 75 Valerianella locusta 20 Vicia faba 1 000 Para as variedades híbridas F-1 das espécies supracitadas, o peso mínimo da amostra pode ser reduzido até um quarto do peso fixado. Contudo, a amostra deve ter pelo menos um peso de 5 g e incluir pelo menos 400 sementes.
+
+Espécie Peso (em g)
+
+Allium cepa 25
+
+Allium porrum 20
+
+Anthricus cerefolium 20
+
+Apium graveolens 5
+
+Asparagus officinalis 100
+
+Beta vulgaris 100
+
+Brassica oleracea 25
+
+Brassica pekinensis 20
+
+Brassica rapa 20
+
+Capsicum annuum 40
+
+Cichorium intybus (partim) *[chicória Witloof, (endívia), chicória com folhas largas (chicória italiana)]* 15
+
+Cichorium intybus (partim) *(chicória para café)* 50
+
+Cichorium endivia 15
+
+Citrullus lanatus 250
+
+Cucumis melo 100
+
+Cucumis sativus 25
+
+Cucurbita maxima 250
+
+Cucurbita pepo 150
+
+Cynara cardunculus 50
+
+Daucus carota 10
+
+Foeniculum vulgare 25
+
+Lactuca sativa 10
+
+Lycopersicon lycopersicum 20
+
+Petroselinum crispum 10
+
+Phaseolus coccineus 1 000
+
+Phaseolus vulgaris 700
+
+Pisum sativum 500
+
+Raphanus sativus 50
+
+Scorzonera hispanica 30
+
+Solanum melongena 20
+
+Spinacia oleracea 75
+
+Valerianella locusta 20
+
+Vicia faba 1 000

@@ -1,7 +1,21 @@
 ###### Artigo 43.º
 
-1. Serão efectuadas experiências comunitárias comparativas no interior da Comunidade a fim de controlar a posteriori as amostras de sementes de base, com excepção das de variedades híbridas e sintéticas, bem como de sementes certificadas e de sementes-tipo de produtos hortícolas, colhidas por amostragem. O exame das condições que estas sementes deverão satisfazer poderá ser incluíndo no controlo a posteriori. A organização das experiências e os seus resultados serão submetidos à apreciação do comité referido no n.o 1 do artigo 46.o
+1. Devem ser efectuados na Comunidade ensaios e testes comparativos comunitários para o controlo ulterior de amostras de sementes de produtos hortícolas colocadas no mercado ao abrigo das disposições, compulsivas ou facultativas, da presente directiva, colhidas durante a amostragem. Os ensaios e testes comparativos podem incluir o seguinte:
 
-2. As experiências comparativas servirão para harmonizar os métodos técnicos de certificação e de controlos a posteriori a fim de obter a equivalência dos resultados. Preenchido esse objectivo, as experiências constarão de um relatório anual de actividade notificado confidencialmente aos Estados-Membros e à Comissão. A Comissão, nos termos do procedimento referido no n.o 2 do artigo 46.o, determinará a data em que o relatório é pela primeira vez elaborado.
+— sementes colhidas em países terceiros,
 
-3. As disposições necessárias à execução das experiências comparativas são adoptadas de acordo com o procedimento referido no n.o 2 do artigo 46.o As sementes de produtos hortícolas colhidas em países terceiros podem ser incluídas nas experiências comparativas.
+— sementes próprias para a agricultura biológica,
+
+— sementes comercializadas na perspectiva da conservação no próprio local e da utilização sustentável de recursos fitogenéticos.
+
+2. Estes ensaios e testes comparativos devem ser utilizados para harmonizar os métodos técnicos de certificação e verificar a observância das condições a que as sementes devem obedecer.
+
+3. A Comissão, deliberando nos termos do n.º 2 do artigo 46.º, toma as disposições necessárias para a realização dos ensaios e testes comparativos. A Comissão deve informar o comité referido no n.º 1 do artigo 46.º sobre as disposições técnicas relativas à realização dos ensaios e testes e respectivos resultados.
+
+4. A Comunidade pode contribuir financeiramente para a realização dos ensaios e testes referidos nos n.^os^ 1 e 2.
+
+A contribuição financeira não deve exceder as dotações anuais estabelecidas pela autoridade orçamental.
+
+5. Os ensaios e testes que podem beneficiar de apoio financeiro da Comunidade, bem como as normas pormenorizadas para a concessão da contribuição financeira, são estabelecidos nos termos do n.º 2 do artigo 46.º
+
+6. Os ensaios e testes previstos nos n.^os^ 1 e 2 apenas podem ser efectuados por autoridades estatais ou por pessoas colectivas agindo sob a responsabilidade do Estado.
