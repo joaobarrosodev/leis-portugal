@@ -8,4 +8,6 @@ b) Pelas receitas previstas no Decreto-Lei n.º 270/89, de 18 de Agosto, que sã
 
 2 - As verbas referidas no número anterior são entregues nos cofres do Estado, devendo as entidades depositantes remeter à Secretaria-Geral do Ministério da Administração Interna cópias das referidas guias.
 
-3 - As verbas a distribuir nos termos dos números anteriores serão enviadas pela Secretaria-Geral do Ministério da Administração Interna às federações respectivas, no fim de cada ano económico, competindo ao conselho técnico estabelecer os critérios de repartição.
+3 - As verbas a distribuir nos termos dos números anteriores serão enviadas pela Secretaria-Geral do Ministério da Administração Interna às federações respectivas, no fim de cada mês, competindo ao conselho técnico estabelecer os critérios de repartição.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 189/92 - Diário da República n.º 277/1992, 2º Suplemento, Série I-A de 1992-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/189-1992-300438), produz efeitos a partir de 1992-10-30
