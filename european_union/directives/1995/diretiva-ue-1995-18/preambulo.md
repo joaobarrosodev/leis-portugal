@@ -6,17 +6,17 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o seu artigo 75.º;
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/5c60944b-3253-489d-b967-fe1afef4c64f.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/5c60944b-3253-489d-b967-fe1afef4c64f.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189.º C do Tratado ([^3^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 189.º C do Tratado ([^3^](http://publications.europa.eu/resource/cellar/5c60944b-3253-489d-b967-fe1afef4c64f.0018.03/DOC_1#E0003)),
 
 Considerando que o mercado único deve constituir um espaço sem fronteiras internas em que seja garantida a livre circulação de mercadorias, pessoas, serviços e capitais;
 
 Considerando que o princípio da livre prestação de serviços se deve aplicar ao sector ferroviário, tendo em conta as características específicas desse sector;
 
-Considerando que a Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^4^](http://publications.europa.eu/resource/cellar/4540aef2-4145-4916-b0e6-cbdb277b0398.0010.03/DOC_1#E0004)) prevê que as empresas de transporte ferroviário e os agrupamentos internacionais dessas empresas gozem de determinados direitos de acesso ao tráfico internacional ferroviário nela previstos;
+Considerando que a Directiva 91/440/CEE do Conselho, de 29 de Julho de 1991, relativa ao desenvolvimento dos caminhos-de-ferro comunitários ([^4^](http://publications.europa.eu/resource/cellar/5c60944b-3253-489d-b967-fe1afef4c64f.0018.03/DOC_1#E0004)) prevê que as empresas de transporte ferroviário e os agrupamentos internacionais dessas empresas gozem de determinados direitos de acesso ao tráfico internacional ferroviário nela previstos;
 
 Considerando que, a fim de garantir uma aplicação uniforme e não discriminatória dos direitos de acesso às infra-estruturas ferroviárias em toda a Comunidade, é necessário criar uma licença a favor das empresas de transporte ferroviário que efectuem os serviços a que se refere o artigo 10.º da Directiva 91/440/CEE;
 

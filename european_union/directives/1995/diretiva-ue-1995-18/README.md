@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-06-27 | Directiva 95/18/CE do Conselho, de 19 de Junho de 1995 |
 | 2001-03-15 | DIRECTIVA 2001/13/CE |
+| 2004-04-30 | DIRECTIVA 2004/49/CE |
