@@ -74,7 +74,7 @@ c) Assegurar as ligações com o centro de processamento automático das informa
 
 a) Elaborar as propostas orçamentais;
 
-b) Propor, realizar e processar as despesas de acordo com o orçamento aprovado e o programa da actividade da Direcção-Geral e, bem assim, com observância das normas gerais referentes à contabilidade pública;
+b) Propor, realizar e processar as despesas de acordo com o orçamento aprovado e o programa de actividade da Direcção-Geral e, bem assim, com observância das normas gerais referentes à contabilidade pública;
 
 c) Processar o expediente relacionado com a conta de gerência;
 
@@ -93,3 +93,5 @@ c) Superintender na organização das consultas e concursos públicos, bem como 
 d) Gerir o material necessário aos serviços centrais e assegurar a distribuição, pelos serviços distritais e locais, de material que deva ser adquirido a nível central;
 
 e) Velar pela guarda e manutenção do material necessário ao funcionamento dos serviços centrais ou do que deva permanecer em depósito nos referidos serviços.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-383832), publicado em 1979-06-02.
