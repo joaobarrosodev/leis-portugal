@@ -90,7 +90,7 @@
 
 [Artigo 20.º-A — Contribuições das entidades patronais para regimes de segurança social](anexo/artigo-0020-a.md)
 
-[Artigo 21.º — Fundos de poupança-reforma](anexo/artigo-0021.md)
+[Artigo 21.º — Fundos de poupança-reforma, poupança-educação e poupança-reforma/educação](anexo/artigo-0021.md)
 
 [Artigo 21.º-A — Planos de poupança em acções](anexo/artigo-0021-a.md)
 
@@ -130,6 +130,8 @@
 
 [Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado](anexo/artigo-0032-b.md)
 
+[Artigo 32.º-C — Mais-valias no âmbito do processo de privatização](anexo/artigo-0032-c.md)
+
 [Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
 
 [Artigo 34.º — Contratos de futuros e opções celebrados em bolsa de valores](anexo/artigo-0034.md)
@@ -154,7 +156,9 @@
 
 ### Capítulo II — Das zonas francas
 
-[Artigo 41.º — Zona franca da Madeira e zona franca da ilha de Santa Maria](anexo/artigo-0041.md)
+[Artigo 41.º — Zona Franca da Madeira e Zona Franca da Ilha de Santa Maria](anexo/artigo-0041.md)
+
+[Artigo 41.º-A — Regime especial da Zona Franca da Madeira](anexo/artigo-0041-a.md)
 
 ### Capítulo III — Dos outros benefícios
 
@@ -174,9 +178,11 @@
 
 [Artigo 47.º-A — Sociedades ou associações científicas internacionais](anexo/artigo-0047-a.md)
 
+[Artigo 47.º-B — Sociedades de agricultura de grupo](anexo/artigo-0047-b.md)
+
 [Artigo 48.º — Colectividades desportivas, de cultura e recreio](anexo/artigo-0048.md)
 
-[Artigo 48.º-A — Criação de empregos para jovens](anexo/artigo-0048-a.md)
+[Artigo 48.º-A — Criação de emprego para jovens](anexo/artigo-0048-a.md)
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
@@ -189,6 +195,8 @@
 [Artigo 49.º-D — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0049-d.md)
 
 [Artigo 49.º-E — Energias renováveis e despesas com aconselhamento jurídico e patrocínio judiciário](anexo/artigo-0049-e.md)
+
+[Artigo 49.º-F — Entidades gestoras de sistemas de embalagem e resíduos de embalagens](anexo/artigo-0049-f.md)
 
 ## Parte III — Dos benefícios fiscais na contribuição autárquica
 

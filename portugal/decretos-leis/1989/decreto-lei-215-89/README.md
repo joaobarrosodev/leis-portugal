@@ -48,3 +48,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-02-15 | Decreto-Lei n.º 25/98 |
 | 1999-01-01 | Lei n.º 87-B/98 e mais 1 ato |
 | 2000-01-01 | Lei n.º 3-B/2000 e mais 1 ato |
+| 2001-01-01 | Declaração de Rectificação n.º 7/2001 e mais 4 atos |

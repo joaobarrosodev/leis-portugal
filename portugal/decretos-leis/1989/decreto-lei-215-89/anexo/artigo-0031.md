@@ -1,6 +1,12 @@
 ###### Artigo 31.º — Acções admitidas à negociação dos mercados de bolsa
 
-Os dividendos distribuídos de acções admitidas à negociação dos mercados de bolsa contam apenas, por 50% do seu quantitativo para fins de IRS ou IRC.
+Até 31 de Dezembro de 2001, os dividendos distribuídos de acções admitidas à negociação dos mercados de bolsa contam para efeitos de IRS ou IRC pelos seguintes valores:
+
+a) Exercício de 2000 - 60% do seu valor;
+
+b) Exercício de 2001 - 80% do seu valor.
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 3-B/2000 - Diário da República n.º 80/2000, Suplemento n.º 2, Série I-A de 2000-04-04](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2000-679669), em vigor a partir de 2000-01-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, Suplemento n.º 2, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
