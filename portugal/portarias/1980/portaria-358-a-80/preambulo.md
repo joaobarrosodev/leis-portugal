@@ -14,19 +14,25 @@ a) LA - V. M. Carnaxide - 585$00.
 
 Válido na Carris, Metropolitano de Lisboa e Viação Mecânica de Carnaxide.
 
-Título mensal para um número ilimitado de viagens, válido dentro da cidade de Lisboa para autocarros, eléctricos, elevadores e metropolitano e fora dela nos percursos do passe à linha da V. M. Carnaxide a que actualmente corresponde o preço de 340$00.
+Título mensal para um número ilimitado de viagens, válido dentro da cidade de Lisboa para autocarros, eléctricos, elevadores e Metropolitano e, fora dela, nos percursos do passe de linha da V. M. Carnaxide que afluem a Lisboa a que actualmente corresponde o preço de 340$00.
+
+> Alterado pelo/a [Portaria n.º 1107/80](https://diariodarepublica.pt/dr/detalhe/portaria/1107-1980-226674), publicado em 1980-12-31.
 
 b) LC - V. M. Carnaxide - 730$00.
 
 Válido na Carris, Metropolitano de Lisboa e Viação Mecânica de Carnaxide.
 
-Título mensal para um número ilimitado de viagens, válido em todos os percursos referidos na alínea anterior e ainda nos percursos do passe à linha da V. M. Carnaxide a que actualmente corresponde o preço de 500$00.
+Título mensal para um número ilimitado de viagens, válido em todos os percursos referidos na alínea anterior e ainda nos percursos dos passes de linha da V. M. Carnaxide que afluem a Lisboa a que actualmente correspondem os preços de 500$00 e de 625$00.
+
+> Alterado pelo/a [Portaria n.º 1107/80](https://diariodarepublica.pt/dr/detalhe/portaria/1107-1980-226674), publicado em 1980-12-31.
 
 c) LD - V. M. Carnaxide - 850$00.
 
 Válido na Carris, Metropolitano de Lisboa e Viação Mecânica de Carnaxide.
 
-Título mensal para um número ilimitado de viagens, válido em todos os percursos referidos na alínea anterior, nos percursos do passe à linha da V. M. Carnaxide a que actualmente corresponde o preço de 625$00, bem como nos percursos da mesma empresa entre Oeiras, Linda-a-Velha e Lisboa.
+Título mensal para um número ilimitado de viagens, válido dentro da cidade de Lisboa para autocarros, eléctricos, elevadores e Metropolitano e, fora dela, na rede geral da V. M. Carnaxide.
+
+> Alterado pelo/a [Portaria n.º 1107/80](https://diariodarepublica.pt/dr/detalhe/portaria/1107-1980-226674), publicado em 1980-12-31.
 
 d) LB - Barraqueiro - 650$00.
 
