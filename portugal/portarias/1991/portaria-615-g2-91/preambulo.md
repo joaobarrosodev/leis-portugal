@@ -10,7 +10,9 @@ Assim, ao abrigo do disposto no n.º 2 do artigo 15.º da [Lei n.º 30/86](https
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º É criada a reserva de caça, temporária e parcial, da Herdade dos Lameirões, Borrazeiros ou Cruzeiros Velhos, Metum ou Mutum e Courelas das Pernas, com a área total de 1410,45 ha, situadas na freguesia de Safara, concelho de Moura, conforme mapa anexo ao presente diploma, do qual faz parte integrante.
+1.º É criada a reserva de caça, temporária e parcial, da Herdade dos Lameirões, Borrazeiros ou Cruzeiros Velhos, Metum ou Mutum e Courelas das Pernas, com a área total de 1410,45 ha, situadas nas freguesias de Safara e Sobral da Adiça, concelho de Moura, conforme mapa anexo ao presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 192/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/192-1991-688438), publicado em 1991-08-31.
 
 2.º A reserva manter-se-á até entrada em vigor do decreto-lei que crie a respectiva zona nacional de caça.
 
