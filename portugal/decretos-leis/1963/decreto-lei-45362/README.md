@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-11-21 | Decreto-Lei n.º 45362 |
+| 1982-08-19 | leis-portugal (ato por identificar) |
