@@ -432,6 +432,10 @@
 
 [Artigo 162.º — Certificado de desempenho de cargos](anexo/artigo-0162.md)
 
+[Artigo 162.º-A — Certificados relativos a sociedades anónimas europeias](anexo/artigo-0162-a.md)
+
+[Artigo 162.º-B — Regras especiais relativas ao certificado para transferência de sede de sociedade anónima europeia](anexo/artigo-0162-b.md)
+
 [Artigo 163.º — Certificados de outros factos](anexo/artigo-0163.md)
 
 ##### Subsecção III — Certidões e públicas-formas
