@@ -14,8 +14,6 @@
 
 [Artigo 6.º — Consequências da identificação e notificação](artigo-0006.md)
 
-[Artigo 7.º — Apresentação de processos com vista à inclusão no anexo I, IA ou IB da directiva de substâncias activas de certos tipos de produtos](artigo-0007.md)
-
 [Artigo 8.º — Substâncias de base](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)

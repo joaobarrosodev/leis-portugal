@@ -1,6 +1,19 @@
-**Regulamento (CE) n.o 1896/2000 da Comissão, de 7 de Setembro de 2000, referente à primeira fase do programa referido no n.o 2 do artigo 16.o da Directiva 98/8/CE do Parlamento Europeu e do Conselho, relativa aos produtos biocidas (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 228 de 08/09/2000 p. 0006 - 0017*
+2000R1896 — PT — 14.12.2003 — 001.001
 
-Regulamento (CE) n.o 1896/2000 da Comissão
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R1896:PT:NOT) [REGULAMENTO (CE) N.o 1896/2000 DA COMISSÃO de 7 de Setembro de 2000 referente à primeira fase do programa referido no n.o 2 do artigo 16.o da Directiva 98/8/CE do Parlamento Europeu e do Conselho, relativa aos produtos biocidas (Texto relevante para efeitos do EEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R1896:PT:NOT) (JO L 228, 8.9.2000, p.6)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R2032:PT:NOT) | [Regulamento (CE) n.o 2032/2003 da Comissão de 4 de Novembro de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R2032:PT:NOT) | L 307 | 1 | 24.11.2003 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R1896:PT:NOT)
+
+REGULAMENTO (CE) N.o 1896/2000 DA COMISSÃO
 
 de 7 de Setembro de 2000
 
@@ -12,11 +25,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado(1) e, nomeadamente, o n.o 2 do seu artigo 16.o,
+Tendo em conta a Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([1](http://publications.europa.eu/resource/cellar/d9236e4a-35cb-4b66-bef4-56f86d39b906.0018.02/DOC_1#E0001)) e, nomeadamente, o n.o 2 do seu artigo 16.o,
 
-Considerando o seguinte:
-
-(1) De acordo com a Directiva 98/8/CE (a seguir denominada "a directiva"), deve ser iniciado um programa de trabalho destinado à análise de todas as substâncias activas dos produtos biocidas que já se encontravam no mercado em 14 de Maio de 2000 (a seguir denominadas "substâncias activas existentes").
+(1) De acordo com a Directiva 98/8/CE (a seguir denominada «a directiva»), deve ser iniciado um programa de trabalho destinado à análise de todas as substâncias activas dos produtos biocidas que já se encontravam no mercado em 14 de Maio de 2000 (a seguir denominadas «substâncias activas existentes»).
 
 (2) A primeira fase do programa de análise destina-se a permitir à Comissão identificar as substâncias activas existentes em produtos biocidas e especificar as que devem ser avaliadas para futura inclusão no anexo I, IA ou IB da directiva. Dado o número provavelmente elevado de substâncias activas existentes susceptíveis de inclusão, são necessárias algumas informações para estabelecer as prioridades para a fase seguinte do programa de análise, cujo início está previsto para 2002.
 

@@ -1,6 +1,6 @@
 ## ANEXO I — INFORMAÇÕES EXIGIDAS PARA A IDENTIFICAÇÃO EM CONFORMIDADE COM O ARTIGO 3.o OU PARA A DESIGNAÇÃO EM CONFORMIDADE COM O N.o 3 OU O N.o 4 DO ARTIGO 8.o
 
-1. Identidade do identificador(1), etc.:
+1. Identidade do identificador ([2](http://publications.europa.eu/resource/cellar/d9236e4a-35cb-4b66-bef4-56f86d39b906.0018.02/DOC_1#E0002)), etc.:
 
 1.1. Nome e endereço, etc., do identificador e estatuto de produtor, formulador ou Estado-Membro.
 
@@ -64,7 +64,7 @@ Tipo de produtos 8: Produtos de protecção da madeira
 
 8.01. Pré-tratamento industrial (impregnação sob pressão ou no vácuo e tratamento por imersão)
 
-8.02. Outros produtos de protecção da madeira
+8.02. OurtorsOutros produtos de protecção da madeira
 
 Tipo de produtos 9: Produtos de protecção das fibras, do couro, da borracha e dos materiais polimerizados
 
@@ -72,7 +72,7 @@ Tipo de produtos 9: Produtos de protecção das fibras, do couro, da borracha e 
 
 9.02. Produtos de protecção do papel
 
-9.03. Produtos de protecção da borracha e dos materiais polimerizados e outros produtos biocidas que façam parte do tipo de produtos 9
+9.03. Produtos de protecção da borracha e dos materiais polimerizados e outrossoutros produtos biocidas que façam parte do tipo de produtos 9
 
 Tipo de produtos 10: Produtos de protecção das obras de alvenaria
 
@@ -80,7 +80,7 @@ Tipo de produtos 11: Produtos de protecção dos líquidos utilizados nos sistem
 
 11.01. Produtos de protecção utilizados nos sistemas de circuito aberto
 
-11.02. Produtos de protecção utilizados nos sistemas de recirculação
+11.02. Produtos de protecção utilizados nos istemassistemas de recirculação
 
 Tipo de produtos 12: Produtos microbicidas
 
@@ -88,7 +88,7 @@ Tipo de produtos 12: Produtos microbicidas
 
 12.02. Produtos microbicidas utilizados para a extracção de petróleo
 
-12.03. Outros produtos microbicidas
+12.03. OutroOutros produtos microbicidas
 
 Tipo de produtos 13: Produtos de protecção dos fluidos utilizados na transformação dos metais
 
@@ -119,5 +119,3 @@ Tipo de produtos 21: Produtos anti-incrustantes
 Tipo de produtos 22: Fluidos utilizados para o embalsamento e a taxidermia
 
 Tipo de produtos 23: Combate de outros vertebrados
-
-(1) Em caso de identificação nos termos do artigo 5.o ou de designação nos termos do arigo 8.o, a identificação do Estado-Membro.

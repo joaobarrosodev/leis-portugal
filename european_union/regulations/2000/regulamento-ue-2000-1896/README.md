@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-08 | Regulamento (CE) n.o 1896/2000 da Comissão, de 7 de Setembro de 2000 |
+| 2003-12-14 | leis-portugal (ato por identificar) |

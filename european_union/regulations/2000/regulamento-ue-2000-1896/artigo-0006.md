@@ -29,3 +29,7 @@ Contudo, se a substância activa figurar na lista das substâncias activas exist
 a) Pedido de inclusão de uma substância activa não incluída na lista referida no n.o 1, alínea b);
 
 b) Pedido de inclusão de uma substância activa em tipos de produtos que não aqueles para os quais é incluída na lista referida no n.o 1, alínea b).
+
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R2032:PT:NOT) —————
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R1896:PT:NOT)
