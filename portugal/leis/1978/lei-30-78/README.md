@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-06-14 | Lei n.º 30/78 |
+| 1983-10-05 | leis-portugal (ato por identificar) |
