@@ -48,6 +48,10 @@
 
 [Artigo 17.º — Remissão](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Planeamento do procedimento legislativo](anexo/artigo-0017-a.md)
+
+[Artigo 17.º-B — Transposição de directivas comunitárias](anexo/artigo-0017-b.md)
+
 ### CAPÍTULO II — Da preparação de projectos
 
 #### SECÇÃO I — Elaboração de projectos
@@ -60,7 +64,9 @@
 
 ##### SUBSECÇÃO I — Pareceres
 
-[Artigo 20.º — Parecer da Ministra de Estado e das Finanças](anexo/artigo-0020.md)
+[Artigo 20.º — Parecer do Ministro de Estado e das Finanças](anexo/artigo-0020.md)
+
+[Artigo 20.º-A — Parecer do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas](anexo/artigo-0020-a.md)
 
 [Artigo 21.º — Prazo para a emissão de parecer](anexo/artigo-0021.md)
 
@@ -68,7 +74,7 @@
 
 [Artigo 22.º — Audição das Regiões Autónomas](anexo/artigo-0022.md)
 
-[Artigo 23.º — Audições previstas na lei](anexo/artigo-0023.md)
+[Artigo 23.º — Outras audições](anexo/artigo-0023.md)
 
 #### SECÇÃO III — Envio de projectos para circulação e agendamento
 

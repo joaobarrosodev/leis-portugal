@@ -1,8 +1,8 @@
-###### Artigo 20.º — Parecer da Ministra de Estado e das Finanças
+###### Artigo 20.º — Parecer do Ministro de Estado e das Finanças
 
-1 - Todos os actos do Governo que envolvam aumento de despesas ou diminuição de receitas serão obrigatoriamente aprovados pela Ministra de Estado e das Finanças.
+1 - Todos os actos do Governo que envolvam aumento de despesas ou diminuição de receitas serão obrigatoriamente aprovados pelo Ministro de Estado e das Finanças.
 
-2 - Carecem de parecer da Ministra de Estado e das Finanças os projectos de diploma que visem:
+2 - Carecem de parecer do Ministro de Estado e das Finanças os projectos de diploma que visem:
 
 a) A criação, organização ou extinção de serviços e organismos públicos;
 
@@ -38,4 +38,4 @@ q) Os mecanismos de audição e de participação no procedimento administrativo
 
 r) A racionalização e eficácia da organização e gestão públicas, designadamente quanto à autonomia de gestão.
 
-3 - Compete ao ministro proponente do projecto solicitar à Ministra de Estado e das Finanças a emissão de parecer, dando conhecimento ao Secretário de Estado da Presidência do Conselho de Ministros.
+3 - Compete ao ministro proponente do projecto solicitar ao Ministro de Estado e das Finanças a emissão de parecer, dando conhecimento ao Secretário de Estado da Presidência do Conselho de Ministros.

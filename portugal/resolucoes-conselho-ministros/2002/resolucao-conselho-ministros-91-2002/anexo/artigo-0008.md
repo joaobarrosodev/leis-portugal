@@ -4,4 +4,4 @@
 
 2 - De cada súmula existirão três exemplares autenticados, sendo um conservado no Gabinete do Primeiro-Ministro, outro no Gabinete do Ministro da Presidência e outro no Gabinete do Secretário de Estado da Presidência do Conselho de Ministros.
 
-3 - O acesso à súmula prevista nos números anteriores será facultada a qualquer membro do Conselho de Ministros que o solicite.
+3 - O acesso à súmula prevista nos números anteriores será facultado a qualquer membro do Conselho de Ministros que o solicite.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-05-03 | Resolução do Conselho de Ministros n.º 91/2002 |
+| 2003-05-07 | Resolução do Conselho de Ministros n.º 66/2003 e mais 1 ato |
