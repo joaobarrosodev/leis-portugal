@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-09-10 | Decreto-Lei n.º 44561 |
+| 1988-03-09 | Decreto-Lei n.º 45400 e mais 17 atos |
