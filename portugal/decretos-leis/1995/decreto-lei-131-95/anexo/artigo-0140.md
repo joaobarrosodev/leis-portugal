@@ -8,4 +8,6 @@
 
 4 - A cópia do edital, quando tenha de ser afixada no estrangeiro, é remetida ao competente agente diplomático ou consular português.
 
-5 - No rosto do edital e das cópias são anotadas e rubricadas pelo funcionário as datas do início e termo do prazo da afixação, juntando-se, em seguida, o edital ao processo ou remetendo-se as cópias à conservatória competente com os documentos oferecidos para prova dos impedimentos declarados.
+5 - No rosto do edital e das cópias são anotadas e rubricadas pelo funcionário as datas do início e termo da afixação, juntando-se, em seguida, o edital ao processo ou remetendo-se as cópias à conservatória competente com os documentos oferecidos para prova dos impedimentos declarados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

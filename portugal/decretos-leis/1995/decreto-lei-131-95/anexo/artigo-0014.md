@@ -10,10 +10,14 @@ c) Livro de assentos de casamento;
 
 d) Livro de assentos de óbito;
 
-e) Livro de assentos de morte fetal;
+e) Livro de assentos consulares;
 
 f) Livro de transcrição de assentos.
 
 2 - Os livros referidos no número anterior podem ser desdobrados, sempre que o movimento da conservatória o justifique.
 
-3 - São anuais os livros de assentos de nascimento, de casamento e de óbito.
+3 - O livro previsto na alínea e) do número anterior é desdobrado segundo a espécie dos assentos a que respeite.
+
+4 - São anuais os livros de assentos de nascimento, de casamento, de óbito e consulares.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

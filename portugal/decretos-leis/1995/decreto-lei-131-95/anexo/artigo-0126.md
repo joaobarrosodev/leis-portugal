@@ -2,7 +2,7 @@
 
 1 - Além dos requisitos gerais, o assento da declaração de maternidade deve conter os seguintes elementos:
 
-a) O nome completo, sexo, estado, data e local de nascimento e residência habitual do filho;
+a) O nome completo, sexo, estado, data do nascimento, naturalidade e residência habitual do filho;
 
 b) O nome completo, data de nascimento, estado, naturalidade, residência habitual e filiação da mãe;
 
@@ -14,4 +14,6 @@ d) A indicação da data do óbito do filho e a última residência habitual, no
 
 3 - Não sendo exibidos os documentos a que se refere o número anterior, devem ser apresentadas certidões de narrativa dos registos de nascimento da declarante e do filho, salvo se estes tiverem sido lavrados na própria conservatória.
 
-4 - À margem do assento é lançada cota de referência ao assento de nascimento do filho e, se este já for falecido, ao assento do seu óbito.
+4 - Na sequência do assento é lançada cota de referência ao assento de nascimento do filho e, se este já for falecido, ao assento do seu óbito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

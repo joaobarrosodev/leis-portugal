@@ -16,6 +16,8 @@ f) Declaração, prestada pelos nubentes, de que realizam o casamento por sua li
 
 g) Apelidos adoptados por qualquer dos nubentes;
 
-h) Nome completo e residência habitual das testemunhas.
+h) A menção à forma como foi verificada a identidade dos nubentes ou o nome completo e residência das testemunhas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 96/95 - Diário da República n.º 175/1995, 2º Suplemento, Série I-A de 1995-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-1995-259770), em vigor a partir de 1995-07-31

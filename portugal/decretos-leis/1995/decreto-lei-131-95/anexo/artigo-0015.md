@@ -18,4 +18,6 @@ f) Livro de transcrição das decisões sobre o estado e a capacidade civil, pro
 
 3 - Os demais livros podem ser desdobrados de harmonia com as necessidades do serviço.
 
-4 - É aplicável aos livros da Conservatória dos Registos Centrais o disposto no n.º 3 do artigo anterior.
+4 - É aplicável aos livros da Conservatória dos Registos Centrais o disposto no n.º 4 do artigo anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

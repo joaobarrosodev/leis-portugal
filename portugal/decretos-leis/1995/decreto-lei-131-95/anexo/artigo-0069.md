@@ -30,4 +30,6 @@ n) Em geral, todos os factos jurídicos que modifiquem os elementos de identific
 
 2 - A perfilhação dependente de assentimento só é averbada quando este for prestado.
 
-3 - Os factos referidos na alínea h) do n.º 1 são averbados aos assentos de nascimento dos pais e dos filhos.
+3 - Os factos referidos na alínea h) do n.º 1 são averbados aos assentos de nascimento dos filhos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

@@ -1,6 +1,6 @@
 ###### Artigo 77.º — Dúvidas sobre o assento
 
-1 - As dúvidas sobre a localização ou identificação do assento a que o facto constante do boletim deve ser averbado são esclarecidas por ofício, competindo às conservatórias emitente e receptora do boletim efectuar as diligências necessárias.
+1 - As dúvidas sobre a localização ou identificação do assento a que o facto deve ser averbado são esclarecidas por ofício, competindo às conservatórias emitente e receptora do respectivo boletim efectuar as diligências necessárias.
 
 2 - Se houver erro na feitura do assento ou omissão deste, deve ser instaurado o competente processo de justificação administrativa ou judicial, a fim de que o averbamento possa ser efectuado.
 
@@ -11,3 +11,5 @@
 5 - Não devem constituir obstáculo à realização do averbamento as divergências que não suscitem dúvidas sobre a identidade das pessoas a quem respeite o facto a averbar.
 
 6 - Esgotadas as diligências destinadas à feitura do averbamento devido, pode o conservador ordenar, por despacho fundamentado, o arquivamento do respectivo processo, comunicando o facto à outra conservatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

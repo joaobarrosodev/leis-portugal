@@ -12,4 +12,6 @@ d) Tratando-se de assento de casamento, não contiver a expressa menção de os 
 
 2 - O registo lavrado por averbamento só é considerado inexistente por falta de assinatura do funcionário se a falta não for sanável nos termos do artigo 74.º
 
-3 - A falta de assinatura do procurador, das testemunhas ou do intérprete não é causa de inexistência do registo, se do contexto constar a sua intervenção ou, tratando-se de assento de casamento, se a anulabilidade do acto celebrado, resultante da falta de intervenção das testemunhas, tiver sido sanada.
+3 - A falta de assinatura do procurador, das testemunhas ou do intérprete não é causa de inexistência do registo, se do contexto constar a sua intervenção ou, tratando-se de assento de casamento, se a anulabilidade do acto celebrado, resultante da falta de intervenção das testemunhas, quando obrigatória, tiver sido sanada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

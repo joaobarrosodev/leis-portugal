@@ -2,13 +2,13 @@
 
 1 - Além dos requisitos gerais, o assento deve conter os elementos seguintes:
 
-a) o nome próprio e os apelidos;
+a) O nome próprio e os apelidos;
 
 b) O sexo;
 
 c) A data do nascimento, incluindo, se possível, a hora exacta;
 
-d) A freguesia e o concelho do local do nascimento;
+d)  A freguesia e o concelho da naturalidade;
 
 e) O nome completo, a idade, o estado, a naturalidade e residência habitual dos pais;
 
@@ -21,3 +21,5 @@ g) As menções exigidas por lei em casos especiais.
 3 - O funcionário que receber a declaração deve averiguar a exactidão das declarações prestadas, em face dos documentos exibidos, dos registos em seu poder e das informações que lhe for possível obter.
 
 4 - A realização das averiguações necessárias não deve impedir que o assento seja lavrado em acto seguido à declaração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

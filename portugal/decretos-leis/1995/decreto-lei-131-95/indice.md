@@ -62,7 +62,7 @@
 
 [Artigo 18.º — Legalização dos livros de assentos](anexo/artigo-0018.md)
 
-[Artigo 19.º — Índice alfabético e verbetes onomásticos](anexo/artigo-0019.md)
+[Artigo 19.º — Verbetes onomásticos](anexo/artigo-0019.md)
 
 [Artigo 20.º — Encadernação dos livros de assentos](anexo/artigo-0020.md)
 
@@ -396,7 +396,7 @@
 
 [Artigo 153.º — Dia e hora](anexo/artigo-0153.md)
 
-[Artigo 154.º — Pessoas que devem intervir](anexo/artigo-0154.md)
+[Artigo 154.º — Intervenientes](anexo/artigo-0154.md)
 
 [Artigo 155.º — Solenidade](anexo/artigo-0155.md)
 
@@ -540,7 +540,7 @@
 
 ##### Subsecção V — Morte fetal
 
-[Artigo 209.º — Registo de morte fetal](anexo/artigo-0209.md)
+[Artigo 209.º — Depósito do certificado médico de morte fetal](anexo/artigo-0209.md)
 
 ##### Subsecção VI — Comunicações obrigatórias
 
@@ -670,7 +670,7 @@
 
 [Artigo 258.º — Petição](anexo/artigo-0258.md)
 
-[Artigo 259.º — Remessa à Conservatória dos Registos Centrais](anexo/artigo-0259.md)
+[Artigo 259.º — Remessa](anexo/artigo-0259.md)
 
 [Artigo 260.º — Termos posteriores](anexo/artigo-0260.md)
 
