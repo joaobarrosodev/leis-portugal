@@ -1,11 +1,11 @@
 ###### Artigo 8.º
 
-1 - A transgressão ou tentativa de transgressão ao disposto no artigo 1.º será punida com coima igual ao quíntuplo do valor recebido pelo vendedor da partida exportada ou, não sendo conhecido esse valor, o da sua estimativa pela Direcção-Geral de Florestas.
+A violação do disposto no n.º 1 do artigo 2.º constitui contra-ordenação punível com coimas nos termos seguintes:
 
-2 - A transgressão ao disposto no n.º 1 do artigo 2.º será punida com coimas nos termos seguintes:
+a) Coima a fixar entre o mínimo de 50000$00 e o máximo correspondente ao dobro do valor da mata, não podendo, porém, este exceder 10000000$00, para o vendedor;
 
-a) De montante aplicável ao vendedor e igual ao valor na mata do material lenhoso explorado, avaliado pelos serviços periféricos da Direcção-Geral de Florestas;
+b) O dobro dos valores mínimo e máximo referidos no número anterior, para o comprador;
 
-b) De montante igual ao dobro daquele valor, a pagar pelo comprador;
+c) Os mínimos e os máximos previstos nas alíneas anteriores são elevados para o quíntuplo, respectivamente, se o arguido for um empresário em nome individual ou pessoa colectiva em auto-abastecimento.
 
-c) De montante igual ao quíntuplo do mesmo valor, se a entidade transgressora for uma empresa industrial em auto-abastecimento.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/86 - Diário da República n.º 1/1986, Série I de 1986-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1986-616468), em vigor a partir de 1986-01-07
