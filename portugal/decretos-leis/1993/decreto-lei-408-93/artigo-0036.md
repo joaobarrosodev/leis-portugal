@@ -4,7 +4,7 @@
 
 a) Executar as operações e praticar os actos necessários ao apuramento da situação tributária dos contribuintes, nos casos previstos na lei;
 
-b) Exercer a actividade de justiça tributária, dentro da respectiva área fiscal;
+b) Exercer as actividades de inspecção e de justiça tributárias, no âmbito da respectiva área fiscal;
 
 c) Executar os serviços complementares de administração tributária ou outros, sob coordenação do respectivo serviço distrital;
 
@@ -18,6 +18,8 @@ d) Executar quaisquer outras tarefas que lhes forem cometidas por lei ou determi
 
 5 - As repartições de finanças são classificadas, por portaria do Ministro das Finanças, em três níveis, conforme o volume de serviço.
 
-6 - Nas repartições de finanças dos níveis I e II, o chefe de repartição de finanças pode ser coadjuvado por um a três adjuntos.
+6 - Nas repartições de finanças de nível I e II, o chefe de repartição de finanças pode ser coadjuvado, respectivamente, por um a quatro ou por um a três adjuntos.
 
 7 - Para efeitos do previsto no presente diploma e enquanto não for publicada a portaria a que se refere o n.º 5, as repartições de 1.ª, 2.ª e 3.ª classes correspondem, respectivamente, aos níveis I, II e III.
+
+> Alterado pelo/a [Decreto-Lei n.º 42/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-1997-559038), publicado em 1997-02-07.

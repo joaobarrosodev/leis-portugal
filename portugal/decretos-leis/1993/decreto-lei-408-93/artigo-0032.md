@@ -1,6 +1,6 @@
-###### Artigo 32.º — Serviços distritais
+###### Artigo 32.º — Direcções distritais de finanças e direcções de finanças
 
-1 - Por cada distrito e região autónoma a DGCI dispõe de uma direcção distrital de finanças, directamente dependente do director-geral, incumbindo-lhes:
+1 - A DGCI dispõe de uma direcção distrital de finanças em cada um dos distritos do continente, uma direcção de finanças na Região Autónoma da Madeira, situada no Funchal, e três direcções de finanças na Região Autónoma dos Açores, situadas em Angra do Heroísmo, Horta e Ponta Delgada, com as seguintes competências:
 
 a) Assegurar as funções de orientação e controlo da administração tributária na respectiva área de actuação e coordenar os respectivos serviços locais;
 
@@ -10,10 +10,18 @@ c) Praticar os actos de aplicação da lei tributária aos factos concretos nos 
 
 d) Executar quaisquer outras actividades que lhes sejam cometidas por lei ou decisão superior.
 
-2 - A Região Autónoma da Madeira e a Região Autónoma dos Açores dispõem, respectivamente, da Direcção Distrital de Finanças do Funchal e da Direcção Distrital de Finanças de Ponta Delgada.
+2 - As direcções de finanças situadas na Região Autónoma dos Açores dispõem da seguinte competência territorial:
 
-3 - Na Região Autónoma dos Açores, a DGCI poderá manter outras direcções distritais de finanças, sempre que tal se verifique necessário em função das características do arquipélago, por determinação do Ministro das Finanças e com base em protocolo com a administração regional ou local que fixe a correspondente compensação financeira, prevista na alínea a) do artigo 96.º do Estatuto Político-Administrativo da Região Autónoma dos Açores.
+a) Direcção de Finanças de Angra do Heroísmo: ilhas de Graciosa, São Jorge e Terceira;
 
-4 - As direcções distritais de finanças são dirigidas por directores distritais de finanças, os quais são coadjuvados, de acordo com o previsto no artigo seguinte, por directores de finanças.
+b) Direcção de Finanças da Horta: ilhas do Corvo, Faial, Flores e Pico;
 
-5 - Os directores a que se refere o número anterior são equiparados, para efeitos de regime de provimento e remuneratório, a director de serviços, com excepção dos directores distritais de Lisboa e Porto, que, para efeitos remuneratórios, são equiparados a subdirector-geral.
+c) Direcção de Finanças de Ponta Delgada: ilhas de Santa Maria e São Miguel.
+
+3 - As direcções distritais de finanças são dirigidas por directores distritais de finanças e as direcções de finanças das Regiões Autónomas por directores de finanças, equiparados, para todos os efeitos legais, aos directores distritais de finanças.
+
+4 - Os dirigentes referidos no número anterior dependem hierarquicamente do director-geral, sem prejuízo da dependência funcional dos subdirectores-gerais, e podem ser coadjuvados por directores de finanças.
+
+5 - Sem prejuízo das disposições do presente diploma que lhes sejam directamente aplicáveis, os directores distritais de finanças, directores das direcções de finanças das Regiões Autónomas e directores de finanças são equiparados a directores de serviços, com excepção dos directores distritais de finanças de Lisboa e do Porto, que, para efeitos remuneratórios, são equiparados a subdirectores-gerais.
+
+> Alterado pelo/a [Decreto-Lei n.º 42/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-1997-559038), publicado em 1997-02-07.

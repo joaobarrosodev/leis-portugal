@@ -1,6 +1,6 @@
-###### Artigo 33.º — Estrutura das direcções distritais de finanças
+###### Artigo 33.º — Estrutura das direcções distritais de finanças e direcções de finanças
 
-1 - As Direcções Distritais de Finanças de Beja, Bragança, Castelo Branco, Évora, Guarda, Portalegre, Viana do Castelo e Vila Real e das Regiões Autónomas dos Açores e da Madeira dispõem das seguintes unidades orgânicas:
+1 - As Direcções Distritais de Finanças de Beja, Bragança, Castelo Branco, Évora, Guarda, Portalegre, Viana do Castelo e Vila Real, bem como as direcções de finanças das Regiões Autónomas, dispõem das seguintes unidades orgânicas:
 
 a) Divisão de Tributação e de Justiça Tributária;
 
@@ -61,3 +61,5 @@ j) Repartição não Tributária.
 5 - Em todas as direcções distritais de finanças funcionará um centro de recolha de dados, que será coordenado por um funcionário a designar por despacho do director-geral.
 
 6 - As Repartições de Administração Geral das Direcções Distritais de Finanças do Porto e de Lisboa compreendem uma Secção de Pessoal e uma Secção de Administração.
+
+> Alterado pelo/a [Decreto-Lei n.º 42/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-1997-559038), publicado em 1997-02-07.
