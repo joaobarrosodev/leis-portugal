@@ -13,3 +13,5 @@
 [Base V](base-v.md)
 
 [Base VI](base-vi.md)
+
+[Assinatura](assinatura.md)
