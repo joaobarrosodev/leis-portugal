@@ -100,7 +100,7 @@
 
 [Artigo 22.º — Fundos de investimento](anexo/artigo-0022.md)
 
-[Artigo 23.º — Aplicações por prazo superior a cinco anos](anexo/artigo-0023.md)
+[Artigo 23.º — Aplicações a prazo](anexo/artigo-0023.md)
 
 [Artigo 24.º — Planos de poupança em acções](anexo/artigo-0024.md)
 

@@ -1,8 +1,12 @@
-###### Artigo 23.º — Aplicações por prazo superior a cinco anos
+###### Artigo 23.º — Aplicações a prazo
 
 1 - Os rendimentos de aplicações financeiras, nomeadamente obrigações, certificados de depósito e outros títulos de dívida, seguros e operações do ramo «Vida», emitidos por prazo superior a cinco anos, cujas características permitam a prova, e esta seja feita, de que não foram negociados, reembolsados, resgatados ou objecto de destaque de direitos autónomos, nem tenham, no referido período, sido objecto de qualquer distribuição de rendimentos, contam por 80% do seu quantitativo para efeitos de IRS.
 
-2 - Os requisitos referidos no número anterior apenas se consideram verificados quando se trate de aplicações financeiras nominativas, escriturais ou tituladas, que se encontrem registadas ou depositadas junto de intermediário financeiro, ou registadas ou depositadas junto da entidade emitente, pertencentes a pessoas singulares residentes em território português.
+2 - Os rendimentos das aplicações financeiras que observem os requisitos previstos no número anterior, quando emitidas por prazo superior a dois anos, contam em 90% do seu quantitativo para efeitos de IRS.
+
+3 - Os requisitos referidos no n.º 1 apenas se consideram verificados quando se trate de aplicações financeiras nominativas, escriturais ou tituladas, que se encontrem registadas ou depositadas junto de intermediário financeiro, ou registadas ou depositadas junto da entidade emitente, pertencentes a pessoas singulares residentes.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 85/2001 - Diário da República n.º 180/2001, Série I-A de 2001-08-04](https://diariodarepublica.pt/dr/detalhe/lei/85-2001-522865), em vigor a partir de 2001-08-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
