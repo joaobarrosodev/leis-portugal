@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia da Vermelha, município do Cadaval, com uma área de 670 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia da Vermelha, município do Cadaval, com a área de 538,6331 ha.
+
+> Alterado pelo/a [Portaria n.º 600/97](https://diariodarepublica.pt/dr/detalhe/portaria/600-1997-204058), publicado em 1997-08-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 600/97](https://diariodarepublica.pt/dr/detalhe/portaria/600-1997-204058), publicado em 1997-08-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Vermelha (registo no Instituto Florestal n.º 3.122.87), com sede na Vermelha, Cadaval, a zona de caça associativa da freguesia da Vermelha (processo n.º 1366 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 23 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/144b00/33353336.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/180b00/40724072.pdf)
