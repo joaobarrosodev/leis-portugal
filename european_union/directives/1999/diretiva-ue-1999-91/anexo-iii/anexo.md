@@ -1,0 +1,9 @@
+## ANEXO III
+
+São aditados os seguintes anexos IV, V e VI:
+
+"ANEXO IV
+
+PRODUTOS OBTIDOS POR FERMENTAÇÃO BACTERIANA
+
+>POSIÇÃO NUMA TABELA>
