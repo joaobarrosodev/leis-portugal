@@ -16,9 +16,11 @@ Os modelos de carta de curso dos graus de bacharel e de licenciado, bem como o d
 
 2.º
 
-Texto bilíngue
+Texto bilingue
 
-As cartas de curso e o diploma a que se refere o n.º 1.º terão num lado o texto em português e no outro o texto em latim, devendo a forma gráfica de ambos os textos revestir igual dignidade.
+As cartas de curso e o diploma a que se refere o n.º 1.º têm o texto em português ou, em opção, num lado o texto em português e no outro o texto em latim, devendo, neste caso, a forma gráfica de ambos os textos revestir igual dignidade.
+
+> Alterado pelo/a [Portaria n.º 377/2002](https://diariodarepublica.pt/dr/detalhe/portaria/377-2002-302550), publicado em 2002-04-08.
 
 3.º
 
