@@ -4,7 +4,7 @@ Os avaliadores oficiais são obrigados:
 
 1.º A passar certidões das avaliações que lhes forem pedidas ou ordenadas, sempre que solicitadas pela entidade interessada;
 
-2.º A prestar caução, nos termos da legislação aplicável e à ordem da administração da INCM, de importância a fixar por portaria;
+2.º (Revogado).
 
 3.º A possuir a aparelhagem necessária ao bom exercício da profissão;
 
@@ -13,3 +13,5 @@ Os avaliadores oficiais são obrigados:
 5.º A fornecer as informações, referentes ao comércio e indústria de metais preciosos, pedras e pérolas, solicitadas pelo chefe da contrastaria da área a que estiverem subordinados;
 
 6.º A proceder, por ordem do chefe da contrastaria da área respectiva e de acordo com as normas aprovadas pelas alfândegas, à conferência dos artefactos de ourivesaria cravados com pedras preciosas ou pérolas, para efeito de isenção de direitos, que se encontrem em regime de reimportação ou importação e exportação temporárias.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 75/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2004-210424), em vigor a partir de 2004-04-01

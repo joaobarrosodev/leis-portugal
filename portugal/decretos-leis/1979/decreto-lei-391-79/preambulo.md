@@ -17,3 +17,5 @@ O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Consti
 > Alterado pelo/a [Decreto-Lei n.º 171/99 - Diário da República n.º 116/1999, Série I-A de 1999-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-1999-323950), em vigor a partir de 1999-05-24
 
 > Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 365/99 - Diário da República n.º 218/1999, Série I-A de 1999-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/365-1999-570109), em vigor a partir de 1999-11-16
+
+> Alterado pelo/a [Decreto-Lei n.º 75/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2004-210424), em vigor a partir de 2004-04-01
