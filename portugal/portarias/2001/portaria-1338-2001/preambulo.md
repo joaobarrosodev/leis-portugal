@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal do concelho de Estremoz (2) (processo n.º 2733-DGF), pelo período de seis anos, e transferida a sua gestão para a Associação de Caçadores Cidade Branca do Alentejo, com o número de pessoa colectiva 504991280 e sede na Horta do Quiton, 7100-567 Estremoz.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Bento do Cortiço, município de Estremoz, com uma área de 1335 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Santa Vitória do Ameixial, município de Estremoz, com a área de 1233,4875 ha.
+
+> Alterado pelo/a [Portaria n.º 483/2004](https://diariodarepublica.pt/dr/detalhe/portaria/483-2004-302117), publicado em 2004-05-04.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
