@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-09-01 | Decreto n.º 45898 |
+| 1970-04-16 | leis-portugal (ato por identificar) |
