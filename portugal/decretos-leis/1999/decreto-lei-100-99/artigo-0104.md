@@ -1,0 +1,17 @@
+###### Artigo 104.º — Entidades e órgãos competentes na administração local
+
+1 - As competências que no presente diploma são cometidas ao membro ou membros do Governo são, na administração local, referidas aos seguintes órgãos e entidades:
+
+Presidente da câmara municipal, nos municípios;
+
+Presidente da assembleia distrital, nas assembleias distritais;
+
+Conselho de administração, nos serviços municipalizados;
+
+Conselho de administração, nas associações de municípios;
+
+Comissão administrativa, nas federações de municípios;
+
+Junta de freguesia, nas freguesias.
+
+2 - Exceptuam-se do disposto no n.º 1 as competências conferidas pelo n.º 2 do artigo 99.º e pelo n.º 2 do artigo 105.º aos membros do Governo neles mencionados.

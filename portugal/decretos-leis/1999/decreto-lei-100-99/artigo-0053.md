@@ -1,0 +1,7 @@
+###### Artigo 53.º — Tratamento ambulatório, realização de consultas médicas e exames complementares de diagnóstico do cônjuge, ascendentes, descendentes e equiparados
+
+1 - O disposto no artigo anterior é extensivo à assistência ao cônjuge ou equiparado, ascendentes, descendentes, adoptandos, adoptados e enteados, menores ou deficientes, em regime de tratamento ambulatório, quando comprovadamente o funcionário ou agente seja a pessoa mais adequada para o fazer.
+
+2 - As horas utilizadas são justificadas e convertidas através da respectiva soma em dias completos de faltas e produzem os efeitos das faltas para assistência a familiares.
+
+3 - O disposto nos números anteriores é aplicável, com as devidas adaptações, às situações de ausência para realização de consultas médicas e exames complementares de diagnóstico.
