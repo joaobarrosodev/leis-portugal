@@ -1,0 +1,3 @@
+###### Artigo 35º
+
+Os Estados-membros transmitirão anualmente à Comissão, antes de 1 de Junho, um relatório sobre a aplicação do presente regulamento durante o ano civil precedente, que incluirá, nomeadamente, uma avaliação dos meios técnicos e humanos utilizados e medidas susceptíveis de atenuar as carências verificadas. A Comissão elaborará, com base nos relatórios dos Estados-membros e nas suas próprias observações, um relatório anual e transmitirá a cada Estado-membro os elementos que lhe digam respeito. Depois de tomar devidamente em consideração as respostas dos Estados-membros, a Comissão publicará este relatório juntamente com as respostas dos Estados-membros e, eventualmente, propostas de medidas destinadas a atenuar as carências verificadas.
