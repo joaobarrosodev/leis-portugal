@@ -57,3 +57,5 @@
 [Artigo 27.º — Disposição transitória](artigo-0027.md)
 
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
+
+[Assinatura](assinatura.md)

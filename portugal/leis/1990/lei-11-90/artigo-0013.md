@@ -4,6 +4,8 @@
 
 2 - Nas reprivatizações realizadas através de concurso público, oferta na bolsa de valores ou subscrição pública nenhuma entidade, singular ou colectiva, poderá adquirir ou subscrever mais do que uma determinada percentagem do capital a reprivatizar, a definir também no diploma a que se refere o n.º 1 do artigo 4.º, sob pena, consoante for determinado, de venda coerciva das acções que excedam tal limite, perda de direito de voto conferido por essas acções ou ainda de nulidade.
 
-3 - O diploma que operar a transformação poderá ainda limitar o montante das acções a adquirir ou a subscrever pelo conjunto de entidades estrangeiras ou cujo capital seja detido maioritariamente por entidades estrangeiras, bem como fixar o valor máximo da respectiva participação no capital social e correspondente modo de controlo, sob pena de venda coerciva das acções que excedam tais limites, ou perda do direito de voto conferido por essas acções, ou ainda de nulidade de tais aquisições ou subscrições, nos termos que forem determinados.
+3 - [Revogado];
 
 4 - Para efeitos dos números anteriores, consideram-se como a mesma entidade duas ou mais entidades que tenham entre si relações de simples participação ou relações de participação recíprocas de valor superior a 50% do capital social de uma delas ou que sejam dominadas por um mesmo accionista.
+
+> Alterado pelo/a [Lei n.º 102/2003 - Diário da República n.º 265/2003, Série I-A de 2003-11-15](https://diariodarepublica.pt/dr/detalhe/lei/102-2003-446372), em vigor a partir de 2003-11-20
