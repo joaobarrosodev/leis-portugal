@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-07-19 | Portaria n.º 676/93 |
+| 1993-08-18 | Portaria n.º 736-E/93 |
