@@ -1,8 +1,8 @@
 ###### Artigo 7.º — Disposições finais e transitórias
 
-1 - O regime previsto nos n.os 1 a 4 do artigo 150.º entra em vigor no dia 1 de Janeiro de 2003, podendo as partes dele prevalecer-se desde o dia 1 de Janeiro de 2001.
+1 - (Revogado.)
 
-2 - A partir do dia 1 de Janeiro de 2003, os n.os 1 a 5 do artigo 152.º deixam de se aplicar aos articulados e às alegações e contra-alegações escritas.
+2 - (Revogado.)
 
 3 - O regime estabelecido no presente diploma é imediatamente aplicado aos processos pendentes em que a citação do réu ou de terceiros ainda não tenha sido efectuada ou ordenada.
 
@@ -17,3 +17,5 @@
 8 - O regime de direito probatório emergente da lei nova apenas é aplicável às provas que venham a ser requeridas ou oficiosamente ordenadas após a data da sua entrada em vigor.
 
 9 - A lei nova é imediatamente aplicável às causas de adiamentos das audiências.
+
+> Alterado pelo/a [Decreto-Lei n.º 324/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2003-424101), publicado em 2003-12-27.
