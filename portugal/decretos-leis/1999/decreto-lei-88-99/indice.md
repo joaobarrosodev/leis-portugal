@@ -31,3 +31,5 @@
 [Artigo 14.º — Supervisão e fiscalização](artigo-0014.md)
 
 [Artigo 15.º — Organizações já existentes](artigo-0015.md)
+
+[Assinatura](assinatura.md)
