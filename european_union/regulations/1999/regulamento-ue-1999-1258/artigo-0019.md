@@ -1,0 +1,3 @@
+###### Artigo 19.º
+
+A Comissão pode suprimir o primeiro período do n.o 2, segundo parágrafo, do artigo 7.o, nos termos do artigo 13.o, e se os fundos orçamentais atribuídos à secção Garantia do Fundo disponíveis perto do fim de um dado exercício orçamental permitiram ao Fundo financiar as despesas adicionais resultantes dessa supressão para esse exercício financeiro sempre que faça uso desta competência, a Comissão pode, nos termos do mesmo artigo, adiar para 1 de Novembro a data de início dos prazos de pagamento das acções que começam a correr entre 16 e 31 de Outubro inclusive, até 1 de Novembro.
