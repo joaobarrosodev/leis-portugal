@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 78/87
+
+Aprova o Código do Processo Penal. Revoga o Decreto-Lei n.º 16489, de 15 de Fevereiro de 1929
+
+- Identificador: `pt:dre:662562:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1987/decreto-lei-78-87.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1987-02-17 | leis-portugal (ato por identificar) |

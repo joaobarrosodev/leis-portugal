@@ -1,0 +1,5 @@
+###### Artigo 248.º — (Comunicação da notícia do crime)
+
+1 - Os órgãos de polícia criminal que tiverem notícia de um crime, por conhecimento próprio ou mediante denúncia, transmitem-na ao Ministério Público no mais curto prazo.
+
+2 - Em caso de urgência, a transmissão a que se refere o número anterior pode ser feita por qualquer meio de comunicação para o efeito disponível. A comunicação oral deve, porém, ser seguida de comunicação escrita.
