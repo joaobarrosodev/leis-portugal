@@ -18,7 +18,7 @@ Total ... 18
 
 a) Filologia Germânica;
 
-b) Línguas e Literaturas Modernas, variante de Estudos Ingleses.
+b) Línguas e Literaturas Modernas, variantes com estudos ingleses.
 
 4 - Especialidades a que se refere o n.º 11.º:
 
