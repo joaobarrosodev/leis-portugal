@@ -1,15 +1,7 @@
-###### Artigo 4º
+###### Artigo 4.º
 
 Os Estados-membros são os destinatários da presente directiva.
 
-Feito em Bruxelas, em 6 de Junho de 1997.
+([1](http://publications.europa.eu/resource/cellar/0db3f00d-516a-4095-bbd2-eb8000831aa1.0010.02/DOC_1#src.E0001)) JO n.o L 247 de 5. 10. 1993, p. 19.
 
-Pela Comissão
-
-Neil KINNOCK
-
-Membro da Comissão
-
-(1) JO nº L 247 de 5. 10. 1993, p. 19.
-
-(2) JO nº L 196 de 7. 8. 1996, p. 7.
+([2](http://publications.europa.eu/resource/cellar/0db3f00d-516a-4095-bbd2-eb8000831aa1.0010.02/DOC_1#src.E0002)) JO n.o L 196 de 7. 8. 1996, p. 7.
