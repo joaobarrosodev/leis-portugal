@@ -8,7 +8,9 @@ Cumpridos os preceitos legais, com fundamento no disposto no n.º 8 do artigo 44
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de seis anos, a concessão da zona de caça associativa de Casais da Serra Pequena, Pinhais e outras (processo n.º 433-DGF), abrangendo vários prédios rústicos sitos nas freguesias de Encarnação e Santo Isidoro, município de Mafra, com uma área de 266,6440 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça associativa de Casais da Serra Pequena, Pinhais e outras (processo n.º 433-DGF), abrangendo vários prédios rústicos sitos nas freguesias de Encarnação e Santo Isidoro, município de Mafra, com uma área de 266,6440 ha.
+
+> Alterado pelo/a [Portaria n.º 1506/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1506-2002-406502), publicado em 2002-12-14.
 
 2.º É revogada a [Portaria n.º 618/2002](https://diariodarepublica.pt/dr/detalhe/portaria/618-2002-145809), de 7 de Junho.
 
