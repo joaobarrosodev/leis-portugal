@@ -1,24 +1,18 @@
-**Directiva 2000/53/CE do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000, relativa aos veículos em fim de vida- Declarações da Comissão** *Jornal Oficial nº L 269 de 21/10/2000 p. 0034 - 0043*
-
-Directiva 2000/53/CE do Parlamento Europeu e do Conselho
-
 de 18 de Setembro de 2000
 
 relativa aos veículos em fim de vida
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 1 do seu artigo 175.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 1 do seu artigo 175.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0002)),
 
 Após consulta do Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado, em função do projecto comum aprovado pelo Comité de Conciliação em 23 de Maio de 2000(3),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado, em função do projecto comum aprovado pelo Comité de Conciliação em 23 de Maio de 2000 ([^3^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0003)),
 
 (1) As diferentes medidas nacionais relativas aos veículos em fim de vida devem ser harmonizadas, em primeiro lugar, para minimizar o impacto ambiental negativo daqueles veículos, contribuindo assim para a protecção, preservação e melhoria da qualidade do ambiente e para a poupança de energia e, em segundo lugar, para garantir o correcto funcionamento do mercado interno e evitar distorções de concorrência dentro da Comunidade.
 
@@ -36,7 +30,7 @@ Considerando o seguinte:
 
 (8) A presente directiva deve abranger veículos e veículos em fim de vida, incluindo os seus componentes e materiais, peças sobressalentes de substituição sem prejuízo dos níveis de segurança, das emissões para a atmosfera e do controlo de ruídos.
 
-(9) A presente directiva retoma, sempre que necessário, a terminologia de várias outras directivas, nomeadamente a Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas(4), a Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques(5), e a Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos(6).
+(9) A presente directiva retoma, sempre que necessário, a terminologia de várias outras directivas, nomeadamente a Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^4^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0004)), a Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação dos veículos a motor e seus reboques ([^5^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0005)), e a Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^6^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0006)).
 
 (10) Os veículos de época, ou seja, veículos históricos ou veículos com valor para colecção ou destinados a museus, conservados em condições razoáveis e compatíveis com o ambiente, em estado de circular ou desmontados em peças, não são abrangidos pela definição de resíduos da Directiva 75/442/CEE, nem pelo âmbito de aplicação da presente directiva.
 
@@ -78,7 +72,7 @@ Considerando o seguinte:
 
 (29) A adaptação dos requisitos relativos às instalações de tratamento e à utilização de substâncias perigosas ao progresso científico e técnico, bem como a adopção de normas mínimas para o certificado de destruição, os modelos da base de dados e as medidas de execução necessárias ao controlo da conformidade com os objectivos quantitativos, devem ser garantidas pela Comissão através de um processo de comité.
 
-(30) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(7).
+(30) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/a053f116-070b-466f-bb20-d21dca213677.0010.03/DOC_1#E0007)).
 
 (31) Os Estados-Membros podem aplicar o disposto na presente directiva antes da data nela prevista, desde que o façam nos termos do Tratado,
 
