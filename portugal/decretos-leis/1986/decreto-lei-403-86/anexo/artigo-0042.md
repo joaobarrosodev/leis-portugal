@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Prestação de contas
 
-1 - O registo da prestação de contas é feito com o depósito da acta de aprovação donde conste a aplicação dos resultados, acompanhada dos documentos seguintes:
+1 - O registo da prestação de contas consiste apenas na entrega, para fins de depósito, da acta de aprovação donde conste a aplicação dos resultados, acompanhada dos documentos seguintes:
 
 a) O relatório da gestão;
 
@@ -10,7 +10,7 @@ c) A certificação legal de contas;
 
 d) O parecer do órgão de fiscalização, quando exista.
 
-2 - O registo da prestação de contas consolidadas é feito com base nos documentos a seguir indicados e em declaração da qual conste que esses documentos foram presentes à sociedade consolidante:
+2 - O registo da prestação de contas consolidadas consiste apenas na entrega, para fins de depósito, dos documentos a seguir indicados e em declaração da qual conste que esses documentos foram presentes à sociedade consolidante:
 
 a) O relatório consolidado da gestão;
 
@@ -23,6 +23,10 @@ d) O parecer do órgão de fiscalização, quando exista.
 3 - Relativamente às empresas públicas, a acta de aprovação é substituída pelo despacho de aprovação do ministro da tutela e a certificação legal é substituída pelo parecer da Inspecção-Geral de Finanças.
 
 4 - As fotocópias dos documentos previstos nos números anteriores não carecem de autenticação.
+
+5 - O registo da prestação de contas não está sujeito a anotação no livro Diário, sendo entregue ao interessado fotocópia do impresso a que se refere o artigo 28.º, com nota do recebimento dos documentos apresentados.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 198/99 - Diário da República n.º 132/1999, Série I-A de 1999-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1999-311260), em vigor a partir de 1999-06-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 368/98 - Diário da República n.º 271/1998, Série I-A de 1998-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/368-1998-217934), em vigor a partir de 1998-11-28
 
