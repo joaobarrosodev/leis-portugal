@@ -2,8 +2,16 @@
 
 1 - Considera-se que a DIA é favorável se nada for comunicado à entidade licenciadora ou competente para a autorização no prazo de 140 dias, no caso de projectos constantes do anexo I, ou de 120 dias, no caso de projectos constantes do anexo II, contados a partir da data da recepção da documentação prevista no n.º 1 do artigo 13.º
 
-2 - No caso previsto no número anterior, a entidade competente para o licenciamento ou autorização do projecto deve ter em consideração o EIA apresentado pelo proponente.
+2 - No caso de projectos sujeitos a licenciamento industrial, o prazo referido no número anterior é de 120 dias, sem prejuízo do disposto nos n.os 3 e 4.
 
-3 - O prazo previsto no n.º 1 suspende-se durante o período em que o procedimento esteja parado por motivo imputável ao proponente, designadamente na situação prevista no n.º 4 do artigo 13.º
+3 - Sempre que, a requerimento do interessado, a instalação de um estabelecimento industrial seja considerada, mediante despacho dos ministros responsáveis pelas áreas da economia e do ambiente, como estruturante para a economia nacional, o prazo referido pode ser reduzido até 80 dias.
 
-4 - O prazo previsto no n.º 1 não se aplica na situação prevista no n.º 3 do artigo 33.º
+4 - No caso de estabelecimentos industriais a instalar em áreas de localização empresarial e na condição de a actividade industrial a desenvolver integrar o âmbito da DIA relativa à área de localização empresarial em causa, o prazo referido no n.º 1 poderá ser reduzido, até um mínimo de 80 dias, mediante despacho conjunto dos ministros responsáveis pelas áreas da economia e do ambiente.
+
+5 - No caso previsto no n.º 1, a entidade competente para o licenciamento ou autorização do projecto deve ter em consideração o EIA apresentado pelo proponente.
+
+6 - O prazo previsto no n.º 1 suspende-se durante o período em que o procedimento esteja parado por motivo imputável ao proponente, designadamente na situação prevista no n.º 4 do artigo 13.º
+
+7 - O prazo previsto no n.º 1 não se aplica na situação prevista no n.º 3 do artigo 33.º
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 69/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2003-226807), em vigor a partir de 2003-05-10
