@@ -9,3 +9,5 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 423/99 - Diário da República n.º 246/1999, Série I-A de 1999-10-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1999-667355), em vigor a partir de 1999-10-26

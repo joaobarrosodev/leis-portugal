@@ -19,3 +19,5 @@
 [Artigo 8.º — Disposições transitórias](artigo-0008.md)
 
 [Artigo 9.º — Revogações](artigo-0009.md)
+
+[Assinatura](assinatura.md)
