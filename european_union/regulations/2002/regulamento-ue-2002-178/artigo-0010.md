@@ -1,0 +1,3 @@
+###### Artigo 10.º — Informação dos cidadãos
+
+Sem prejuízo das disposições comunitárias e de direito nacional aplicáveis em matéria de acesso a documentos, sempre que existam motivos razoáveis para se suspeitar de que um género alimentício ou um alimento para animais pode apresentar um risco para a saúde humana ou animal, dependendo da natureza, da gravidade e da dimensão desse risco, as autoridades públicas tomarão medidas adequadas para informar a população da natureza do risco para a saúde, identificando em toda a medida do possível o género alimentício ou o alimento para animais ou o seu tipo, o risco que pode apresentar e as medidas tomadas ou que vão ser tomadas, para prevenir, reduzir ou eliminar esse risco.

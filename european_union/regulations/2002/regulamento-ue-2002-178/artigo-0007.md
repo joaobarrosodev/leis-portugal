@@ -1,0 +1,5 @@
+###### Artigo 7.º — Princípio da precaução
+
+1. Nos casos específicos em que, na sequência de uma avaliação das informações disponíveis, se identifique uma possibilidade de efeitos nocivos para a saúde, mas persistam incertezas a nível científico, podem ser adoptadas as medidas provisórias de gestão dos riscos necessárias para assegurar o elevado nível de protecção da saúde por que se optou na Comunidade, enquanto se aguardam outras informações científicas que permitam uma avaliação mais exaustiva dos riscos.
+
+2. As medidas adoptadas com base no n.o 1 devem ser proporcionadas e não devem impor mais restrições ao comércio do que as necessárias para se alcançar o elevado nível de protecção por que se optou na Comunidade, tendo em conta a viabilidade técnica e económica e outros factores considerados legítimos na matéria em questão. Tais medidas devem ser reexaminadas dentro de um prazo razoável, consoante a natureza do risco para a vida ou a saúde e o tipo de informação científica necessária para clarificar a incerteza científica e proceder a uma avaliação mais exaustiva do risco.
