@@ -6,7 +6,7 @@
 
 O montante total dos adiantamentos relativos a um determinado ano não pode exceder 90 % do montante da ajuda inicialmente aprovado para o programa operacional.
 
-3. O pagamento dos adiantamentos fica sujeito à constituição de uma garantia equivalente a 110 % do seu montante em conformidade com o Regulamento (CE) n.º 2220/85 ([^11^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0011)).
+3. O pagamento dos adiantamentos fica sujeito à constituição de uma garantia equivalente a 110 % do seu montante em conformidade com o Regulamento (CE) n.º 2220/85 ([^11^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#E0011)).
 
 Os Estados-Membros estabelecerão as regras necessárias para se assegurarem de que as contribuições financeiras para o fundo operacional foram cobradas em conformidade com o n.º 2 do artigo 5.º e o artigo 6.º e que os adiantamentos anteriores foram efectivamente gastos.
 

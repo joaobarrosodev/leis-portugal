@@ -8,7 +8,7 @@ b) O fundo operacional tiver sido provido sem ser em conformidade com o disposto
 
 c) O programa operacional tiver sido aplicado sem ser em conformidade com as condições para a sua aprovação pelo Estado-Membro em causa, sem prejuízo dos artigos 14.º e 15.º do presente regulamento.
 
-2. Sem prejuízo do n.º 4 do artigo 7.º do Regulamento (CE) n.º 1258/1999 ([^12^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0012)), caso, em conformidade com um programa operacional aprovado por um Estado-Membro, tenha sido aplicada uma medida subsequentemente considerada não elegível, esse Estado-Membro pode pagar a ajuda que é devida ou não efectuar a o reembolso da ajuda já paga, caso proceda dessa forma em casos análogos financiados pelo orçamento nacional e caso a organização de produtores não tenha agido negligentemente.
+2. Sem prejuízo do n.º 4 do artigo 7.º do Regulamento (CE) n.º 1258/1999 ([^12^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#E0012)), caso, em conformidade com um programa operacional aprovado por um Estado-Membro, tenha sido aplicada uma medida subsequentemente considerada não elegível, esse Estado-Membro pode pagar a ajuda que é devida ou não efectuar a o reembolso da ajuda já paga, caso proceda dessa forma em casos análogos financiados pelo orçamento nacional e caso a organização de produtores não tenha agido negligentemente.
 
 3. Quando for aplicável o disposto no n.º 1, será exigido ao beneficiário da ajuda/requerente:
 

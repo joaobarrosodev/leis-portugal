@@ -110,48 +110,48 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0001)) JO L 297 de 21.11.1996, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0001)) JO L 297 de 21.11.1996, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0002)) JO L 7 de 11.1.2003, p. 64.
+> ([^2^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0002)) JO L 7 de 11.1.2003, p. 64.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0003)) JO L 90 de 30.3.2001, p. 4.
+> ([^3^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0003)) JO L 90 de 30.3.2001, p. 4.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0004)) JO L 297 de 21.11.1996, p. 29.
+> ([^4^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0004)) JO L 297 de 21.11.1996, p. 29.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0005)) JO L 72 de 14.3.2002, p. 9.
+> ([^5^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0005)) JO L 72 de 14.3.2002, p. 9.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0006)) JO L 297 de 21.11.1996, p. 49.
+> ([^6^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0006)) JO L 297 de 21.11.1996, p. 49.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0007)) JO L 262 de 2.10.2001, p. 6.
+> ([^7^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0007)) JO L 262 de 2.10.2001, p. 6.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0008)) JO L 161 de 26.6.1999, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0008)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0009)) JO L 158 de 27.6.2003, p. 3.
+> ([^9^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0009)) JO L 158 de 27.6.2003, p. 3.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0010)) Ver página 18 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0010)) Ver página 18 do presente Jornal Oficial.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0011)) JO L 205 de 3.8.1985, p. 5.
+> ([^11^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0011)) JO L 205 de 3.8.1985, p. 5.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0012)) JO L 160 de 26.6.1999, p. 103.
+> ([^12^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0012)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0013)) A autoridade nacional competente estabelecerá critérios de elegibilidade aplicáveis à produção experimental que atendam ao grau de novidade do procedimento ou ao conceito ou risco em questão.
+> ([^13^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0013)) A autoridade nacional competente estabelecerá critérios de elegibilidade aplicáveis à produção experimental que atendam ao grau de novidade do procedimento ou ao conceito ou risco em questão.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0014)) Matérias orgânicas fitossanitárias (como feromonas e predadores), independentemente de serem usadas no modo de produção biológico, integrado ou convencional.
+> ([^14^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0014)) Matérias orgânicas fitossanitárias (como feromonas e predadores), independentemente de serem usadas no modo de produção biológico, integrado ou convencional.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0015)) A gestão ambiental das embalagens deve ser devidamente justificada e respeitar os requisitos do anexo II da Directiva 94/62/CE relativa a embalagens e resíduos de embalagens (JO L 365 de 31.12.1994, p. 10.)
+> ([^15^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0015)) A gestão ambiental das embalagens deve ser devidamente justificada e respeitar os requisitos do anexo II da Directiva 94/62/CE relativa a embalagens e resíduos de embalagens (JO L 365 de 31.12.1994, p. 10.)
 
-> ([^16^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0023)) JO L 193 de 20.7.2002, p. 33.
+> ([^16^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0023)) JO L 193 de 20.7.2002, p. 33.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0016)) Incluindo os custos de gestão e pessoal, os relatórios e os estudos de avaliação e os custos de manutenção e gestão das contas referidos no n.º 1, alínea b), do artigo 3.º
+> ([^17^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0016)) Incluindo os custos de gestão e pessoal, os relatórios e os estudos de avaliação e os custos de manutenção e gestão das contas referidos no n.º 1, alínea b), do artigo 3.º
 
-> ([^18^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0017)) Os Estados-Membros podem limitar o financiamento aos custos efectivos, devendo nesse caso definir os custos elegíveis.
+> ([^18^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0017)) Os Estados-Membros podem limitar o financiamento aos custos efectivos, devendo nesse caso definir os custos elegíveis.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0018)) Ver página 18 do presente Jornal Oficial.
+> ([^19^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0018)) Ver página 18 do presente Jornal Oficial.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0019)) JO L 27 de 30.1.1997, p. 50.
+> ([^20^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0019)) JO L 27 de 30.1.1997, p. 50.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0020)) JO L 242 de 27.9.2000, p. 18.
+> ([^21^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0020)) JO L 242 de 27.9.2000, p. 18.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0021)) A autoridade nacional competente pode estabelecer condições suplementares das previstas na regra n.º 5 do Regulamento (CE) n.º 1685/2000 no que respeita à aceitação deste tipo de despesas, por forma a evitar qualquer especulação; tais condições podem abranger, designadamente, a proibição da venda do investimento/dos terrenos durante um período mínimo e o estabelecimento de uma correlação máxima entre o valor dos terrenos e o valor do investimento.
+> ([^22^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0021)) A autoridade nacional competente pode estabelecer condições suplementares das previstas na regra n.º 5 do Regulamento (CE) n.º 1685/2000 no que respeita à aceitação deste tipo de despesas, por forma a evitar qualquer especulação; tais condições podem abranger, designadamente, a proibição da venda do investimento/dos terrenos durante um período mínimo e o estabelecimento de uma correlação máxima entre o valor dos terrenos e o valor do investimento.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#src.E0022)) JO L 242 de 27.9.2000, p. 18.
+> ([^23^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#src.E0022)) JO L 242 de 27.9.2000, p. 18.

@@ -10,4 +10,4 @@ c) À compensação comunitária de retirada, em conformidade com o n.º 3 do ar
 
 2. Os Estados-Membros assegurarão que os fundos operacionais sejam geridos de forma a permitir que as suas despesas e receitas sejam identificadas, controladas e certificadas anualmente por auditores externos.
 
-3. As despesas relacionadas com o fundo operacional podem ser executadas por uma filial de uma organização de produtores, na acepção do artigo 2.º do Regulamento (CE) n.º 1432/2003 ([^10^](http://publications.europa.eu/resource/cellar/a7e3a21f-10aa-4274-9e3c-6a3303078fa6.0010.03/DOC_1#E0010)).
+3. As despesas relacionadas com o fundo operacional podem ser executadas por uma filial de uma organização de produtores, na acepção do artigo 2.º do Regulamento (CE) n.º 1432/2003 ([^10^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#E0010)).
