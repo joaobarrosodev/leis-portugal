@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Prazo, local de pagamento, caducidade e juros compensatórios
 
-1 - O imposto é entregue pelas entidades a quem incumba essa obrigação nos serviços locais ou qualquer outro local autorizado nos termos da lei até ao final do mês seguinte àquele em que a obrigação tributária se tenha constituído.
+1 - O imposto é entregue pelas entidades a quem incumba essa obrigação nos serviços locais ou qualquer outro local autorizado nos termos da lei até ao dia 20 do mês seguinte àquele em que a obrigação tributária se tenha constituído.
 
 2 - Nos documentos, títulos e livros sujeitos a imposto são mencionados o valor do imposto e a data da liquidação.
 
@@ -15,6 +15,8 @@
 7 - Sempre que, por facto imputável ao sujeito passivo, for retardada a liquidação ou a entrega de parte ou da totalidade do imposto devido, acrescerão ao montante do imposto juros compensatórios, de harmonia com o artigo 35.º da lei geral tributária.
 
 8 - Os juros referidos no número anterior serão contados dia a dia, a partir do dia imediato ao termo do prazo para a entrega do imposto ou, tratando-se de retardamento da liquidação, a partir do dia em que o mesmo se iniciou, até à data em que for regularizada ou suprida a falta.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 160/2003 - Diário da República n.º 165/2003, Série I-A de 2003-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2003-670764), em vigor a partir de 2003-07-24
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
 
