@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Nomenclatura das Unidades Territoriais para Fins Estatísticos](artigo-0001.md)
+[Artigo 1.º — Nomenclatura de Unidades Territoriais para Fins Estatísticos](artigo-0001.md)
 
 [Artigo 2.º — Regiões e zonas agrárias](artigo-0002.md)
 
