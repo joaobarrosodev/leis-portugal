@@ -1,0 +1,161 @@
+### TABELA DE CORRESPONDÊNCIAS
+
+Presente regulamento Regulamento (CE) n.º 194/97
+
+— Artigo 1.º
+
+N.º 1 do artigo 1.º N.º 1, alínea a), do artigo 2.º
+
+N.º 1 do artigo 2.º N.º 1, alínea b), do artigo 2.º
+
+N.º 1 do artigo 2.º N.º 1, alínea c), do artigo 2.º
+
+N.º 1 do artigo 3.º N.º 2 do artigo 2.º
+
+N.º 1 do artigo 3.º N.º 3 do artigo 2.º
+
+N.º 2 do artigo 4.º N.º 4 do artigo 2.º
+
+N.º 3 do artigo 4.º N.º 5 do artigo 2.º
+
+N.º 2 do artigo 3.º Artigo 3.º, primeiro parágrafo
+
+N.º 3 do artigo 3.º Artigo 3.º, segundo parágrafo
+
+N.º 1 do artigo 5.º Artigo 3.º, terceiro parágrafo
+
+N.º 3 do artigo 1.º Artigo 4.º
+
+Anexo I, secção 1, «Nitratos» Anexo, I. contaminantes de origem agrícola, ponto 1, «Nitratos»
+
+Anexo I, secção 2, «Micotoxinas» Anexo, I. contaminantes de origem agrícola, ponto 2, «Micotoxinas»
+
+— Anexo, II. «Outros contaminantes»
+
+> ([^1^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0001)) JO L 37 de 13.2.1993, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0002)) JO L 31 de 1.2.1997, p. 48.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 17.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0004)) JO L 175 de 4.7.1991, p. 35.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0005)) JO L 139 de 2.6.1999, p. 29.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0006)) JO L 49 de 28.2.1996, p. 17.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0007)) JO L 124 de 18.5.1999, p. 8.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0008)) JO L 144 de 16.6.1993, p. 23.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0009)) JO L 37 de 13.2.1993, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0010)) Esta secção está já incluída no Regulamento (CE) n.º 194/97, sendo aqui repetida sem alterações.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0011)) Os teores máximos fixados para os espinafres frescos não se aplicam aos espinafres frescos destinados a transformação e transportados a granel directamente da exploração agrícola para a unidade transformadora.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0012)) Sob reserva de reexame antes de 1 de Janeiro de 2002, nos termos do n.º 1 do artigo 5.º.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0013)) JO L 207 de 15.8.1979, p. 26.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0014)) Na ausência de rotulagem adequada indicadora do método de produção, aplica-se o teor fixado para a alface de campo.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0015)) Os teores máximos são aplicáveis à parte comestível dos amendoins, dos frutos de casca rija e dos frutos secos destinada a ser consumida. Se forem analisados os frutos inteiros, ao calcular-se o teor de aflatoxina, deve pressupor-se que toda a contaminação se encontra na parte comestível.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0016)) JO L 201 de 17.7.1998, p. 93.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0017)) Os teores máximos devem ser reexaminados antes de 1 de Julho de 2001 em função da evolução dos conhecimentos científicos e tecnológicos.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0018)) Caso seja fixado qualquer teor específico até 1 de Julho de 2003, os teores fixados no ponto 2.1.2 do quadro aplicar-se-ão, após essa data, ao milho referido no presente ponto.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0019)) JO L 268 de 14.9.1992, p. 1.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0020)) JO L 122 de 16.5.2003, p. 1.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0021)) Ver página 14 do presente JO.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0022)) O teor máximo aplica-se ao produto proposto pronto para o consumo ou reconstituído de acordo com as instruções do fabricante.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0023)) JO L 121 de 29.7.1964, p. 2012/64.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0024)) JO L 243 de 11.10.1995, p. 7.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0025)) JO L 55 de 8.3.1971, p. 23.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0026)) JO L 24 de 30.1.1998, p. 31.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0027)) JO L 17 de 21.1.2000, p. 22.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0028)) JO L 350 de 14.12.1990, p. 71.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0029)) JO L 197 de 3.8.2000, p. 26.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0030)) JO L 244 de 30.9.1993, p. 23.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0031)) JO L 179 de 14.7.1999, p. 1.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0032)) JO L 149 de 14.6.1991, p. 1.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0033)) Indica-se o teor máximo para o produto líquido contendo 40 % de matéria seca, correspondente a um teor máximo de 0,05 mg/kg na matéria seca. É necessário ajustar o teor proporcionalmente, em função do conteúdo de matéria seca dos produtos.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0034)) Quando o peixe se destina a ser consumido inteiro, o teor máximo aplica-se ao peixe inteiro.
+
+> ([^35^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0035)) [**►C1**](http://publications.europa.eu/resource/celex/32002R0472R%2801%29) JO L 75 de 16.3.2002, p. 38.**◄**
+
+> ([^36^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0036)) Descritas no Regulamento (CE) n.º 1543/2001 da Comissão, de 27 de Julho de 2001, que estabelece a norma de comercialização aplicável às alfaces, às chicórias frisadas e às escarolas (JO L 203 de 28.7.2001, p. 9.).
+
+> ([^37^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0037)) JO L 209 de 6.8.2002, p. 5.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0038)) Limites superiores de concentração; as concentrações ditas «superiores» são calculadas considerando iguais ao limite de detecção todos os valores dos diferentes compostos afins inferiores a este limite.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0039)) Estes níveis máximos serão revistos pela primeira vez até 31 de Dezembro de 2004, o mais tadar, atendendo aos novos dados relativos à presença de dioxinas e de PCB sob a forma de dioxina, tendo especialmente em vista a inclusão dos PCB sob a forma de dioxina nos níveis a estabelecer e serão novamente, até 31 de Dezembro de 2006, o mais tadar, com o objectivo de reduzir significativamente os níveis máximos.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0040)) Os níveis máximos não se aplicam aos produtos alimentares que contenham < 1 % de godura.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0041)) Carne de bovinos, ovinos, suínos, aves de capoeira e caça de criação, tal como definida na alínea a) do artigo 2.º da Directiva 64/433/CEE do Conselho (JO 121 de 29.7.1964, p. 2012/64), com a última redacção que lhe foi dada pela Directiva 95/23/CE (JO L 243 de 11.10.1995, p. 7), no n.º 1 do artigo 2.º da Directiva 71/118/CEE do Conselho (JO L 55 de 8.3.1971, p. 23), com a última redacção que lhe foi dada pela Directiva 97/79/CE (JO L 24 de 30.1.1998, p. 31), e no n.º 2 do artigo 2.º da Directiva 91/495/CEE do Conselho (JO L 268 de 24.9.1991, p. 41), com a última redacção que lhe foi dada pela Directiva 94/65/CE (JO L 368 de 31.12.1994, p. 10), excluindo as miudezas comestíveis tal como definidas na alínea a) do artigo 2.º da Directiva 64/433/CEE e no n.º 5 do artigo 2.º da Directiva 71/118/CEE.
+
+> ([^42^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0042)) Parte comestível do peixe e dos produtos da pesca, conforme definida nas categorias a), b), c), e) e f) da lista constante do artigo 1.º do Regulamento (CE) n.º 104/2000 do Conselho (JO L 17 de 21.1.2000, p. 22). Os níveis máximos aplicam-se aos crustáceos, excluindo a carne escura do caranguejo, e os cefalópodes sem vísceras.[**►M12**](http://publications.europa.eu/resource/celex/32004R0684) Quando o peixe se destina a ser consumido inteiro, o teor máximo aplica-se ao peixe inteiro.**◄**
+
+> ([^43^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0043)) Leite [leite cru, leite destinado ao fabrico de produtos à base de leite, leite de consumo tratado termicamente, tal como definido pela Directiva 92/46/CEE do Conselho (JO L 268 de 14.9.1992, p. 1) com a última redacção que lhe foi dada pela Directiva 96/23/CE do Conselho (JO L 125 de 23.5.1996, p. 10)].
+
+> ([^44^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0044)) Ovos de galinha e ovoprodutos tal como definidos no artigo 2.º da Directiva 89/437/CEE do Conselho (JO L 212 de 22.7.1989,p. 87), com a última redacção que lhe foi dada pela Directiva 96/23/CE do Conselho (JO L 125 de 23.5.1996, p. 10).
+
+> ([^45^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0045)) Os ovos provenientes de criação ao ar livre ou semi-intensiva, tal como definidos no artigo 18.º do Regulamento (CEE) n.º 1274/91 da Comissão(JO L 121 de 16.5.1991. p. 11), com a última redacção que lhe foi dada pela Regulamento (CE) n.º 1651/2001 (JO L 220 de 15.8.2001, p. 5) devem respeitar o nível estabelecido a partir de [**►M12**](http://publications.europa.eu/resource/celex/32004R0684) 1 de Janeiro de 2005**◄**.
+
+> ([^46^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0046)) Os sumos de fruta, incluindo os sumos de fruta fabricados a partir de concentrados,os sumos de fruta concentrados e os néctares de fruta tal como definidos nos anexos I e II da Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 58).
+
+> ([^47^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0047)) As bebidas espirituosas tal como definidas no artigo 1.º do Regulamento (CEE) n.º 1576/89 do Conselho, de 29 de Maio de 1989, que estabelece as regras gerais relativas à definição, à designação e à apresentação das bebidas espirituosas (JO L 160 de 12.06.1989, p. 1) com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3378/94 do Parlamento Europeu e do Conselho (JO L 366 de 31.12.1994, p. 1).
+
+> ([^48^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0048)) Os lactentes e as crianças jovens (ou crianças de tenra idade) tal como definidos no artigo 1.º da Directiva 91/321/CEE da Comissão, de 14 de Maio de 1991, relativa às fórmulas para lactentes e fórmulas de transição (JO L 175 de 4.7.1991, p. 35), com a última redacção que lhe foi dada pela Directiva 2003/14/CE (JO L 41 de 14.2.2003, p. 37) e no artigo 1.º da Directiva 96/5/CE, Euratom da Comissão, de 16 de Fevereiro de 1996, relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens (JO L 49 de 28.02.1996, p. 17) com a última redacção que lhe foi dada pela Directiva 2003/13/CE (JO L 41 de 14.2.2003, p. 33).
+
+> ([^49^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0049)) Será validado um método de análise por meio de um teste circular colaborativo internacional, que será realizado antes de 1 de Novembro de 2003, a fim de demonstrar que o teor de 10 μg/kg de patulina pode ser determinado de forma fiável. Se, até 1 de Novembro de 2003, não existirem provas de que o teor de 10 μg/kg de patulina pode ser determinado de forma fiável, aplicar-se-á o teor de 25 μg/kg.
+
+> ([^50^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0050)) Alimentos para bebés que não sejam à base de cereais, referidos na Directiva 96/5/CE da Comissão, de 16 de Fevereiro de 1996, relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens (JO L 49 de 28.2.1996, p. 17), com a última redacção que lhe foi dada pela Directiva 2003/13/CE (JO L 41 de 14.2.2003, p. 33).
+
+> ([^51^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0051)) Ver página 16 do presente Jornal Oficial.
+
+> ([^52^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0052)) Alimentos para bebés e alimentos à base de cereais destinados a lactentes, como definidos no artigo 1.º da Directiva 96/5/CE.
+
+> ([^53^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0053)) Fórmulas para lactentes e fórmulas de transição, como definidas no artigo 1.º da Directiva 91/321/CEE. O nível máximo refere-se ao produto tal como é vendido.
+
+> ([^54^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0054)) Alimentos dietéticos destinados a fins medicinais específicos, como definidos no n.º 2 do artigo 1.º da Directiva 1999/21/CE da Comissão, de 25 de Março de 1999, relativa aos alimentos dietéticos destinados a fins medicinais específicos (JO L 91 de 7.4.1999, p. 29). O nível máximo refere-se ao produto tal como é vendido.
+
+> ([^55^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0055)) Alimentos para bebés e alimentos à base de cereais destinados a lactentes e a crianças jovens, como definidos no artigo 1.º da Directiva 96/5/CE relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens. O teor máximo aplica-se aos produtos propostos prontos para consumo ou reconstituídos de acordo com as instruções dos fabricantes.
+
+> ([^56^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0056)) A Comissão reanalisará os teores máximos de nitratos presentes nos alimentos para lactentes e crianças jovens até 1 de Abril de 2006, tendo em consideração o progresso em termos de conhecimentos científicos e tecnológicos.
+
+> ([^57^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0057)) Alimentos para bebés e alimentos à base de cereais destinados a lactentes e crianças jovens, definidos no artigo 1.º da Directiva 96/5/CE, Euratom da Comissão, de 16 de Fevereiro de 1996, relativa aos alimentos à base de cereais e aos alimentos para bebés destinados a lactentes e crianças jovens (JO L 49 de 28.2.1996, p. 17), com a última redacção que lhe foi dada pela Directiva 2003/13/CE (JO L 41 de 14.2.2003, p. 33).
+
+> O teor máximo relativo a alimentos para bebés e alimentos à base de cereais destinados a lactentes e crianças jovens refere-se à matéria seca, que é determinada de acordo com o disposto nas Directivas 98/53/CE e 2002/26/CE da Comissão.
+
+> ([^58^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0058)) Fórmulas para lactentes e fórmulas de transição, tal como se encontram definidas no artigo 1.º da Directiva 91/321/CEE da Comissão, de 14 de Maio de 1991, relativa às fórmulas para lactentes e fórmulas de transição (JO L 175 de 4.7.1991, p. 35), com a última redacção que lhe foi dada pela Directiva 2003/14/CE (JO L 41 de 14.2.2003, p. 37).
+
+> O teor máximo relativo a fórmulas para lactentes e fórmulas de transição refere-se ao produto pronto a usar (comercializado como tal ou após reconstituição segundo as instruções do fabricante).
+
+> ([^59^](http://publications.europa.eu/resource/cellar/0e5f6f6a-f1bf-47f0-a015-d02ce8b28762.0010.03/DOC_1#src.E0059)) Alimentos dietéticos destinados a fins medicinais específicos, tal como se encontram definidos no n.º2 do artigo 1.º da Directiva 1999/21/CE da Comissão, de 25 de Março de 1999, relativa aos alimentos dietéticos destinados a fins medicinais específicos (JO L 91 de 7.4.1999, p. 29).
+
+> O teor máximo relativo a alimentos dietéticos destinados a fins medicinais específicos especificamente destinados a bebés refere-se:
+
+> — no caso do leite e dos produtos lácteos, aos produtos prontos a usar (comercializados como tal ou reconstituídos segundo as instruções do fabricante).
+
+> — no caso de outros produtos que não o leite e os produtos lácteos, à matéria seca, determinada de acordo com o disposto nas Directivas 98/53/CE e 2002/26/CE da Comissão.
