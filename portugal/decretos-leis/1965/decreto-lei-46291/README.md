@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-04-24 | Decreto-Lei n.º 46291 |
+| 1979-11-16 | leis-portugal (ato por identificar) |
