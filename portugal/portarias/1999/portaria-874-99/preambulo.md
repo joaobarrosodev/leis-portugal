@@ -80,6 +80,8 @@ A autorização e reconhecimento operados pelo presente diploma não prejudicam,
 
 Vagas para 1999-2000
 
-O número de vagas para a candidatura à matrícula e inscrição no ano lectivo de 1999-2000 é fixado em 50.
+O número de vagas para a candidatura à matrícula e inscrição no ano lectivo de 1999-2000 é fixado em 32.
+
+> Alterado pelo/a [Portaria n.º 1007/99](https://diariodarepublica.pt/dr/detalhe/portaria/1007-1999-682833), publicado em 1999-11-12.
 
 Pelo Ministro da Educação, Alfredo Jorge Silva, Secretário de Estado do Ensino Superior, em 16 de Setembro de 1999.
