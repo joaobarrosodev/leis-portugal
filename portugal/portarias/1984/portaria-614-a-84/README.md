@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-08-20 | Portaria n.º 614-A/84 |
+| 1984-09-29 | leis-portugal (ato por identificar) |
