@@ -1,0 +1,9 @@
+###### Artigo 5º — Domínio de actividade
+
+1. Sob reserva dos nºs 2 e 3, o advogado que exerça com o título profissional de origem desenvolve as mesmas actividades profissionais que o advogado que exerça com o título profissional adequado do Estado-membro de acolhimento, podendo, nomeadamente, dar consultas jurídicas em matéria de direito do seu Estado-membro de origem, de direito comunitário, de direito internacional e de direito do Estado-membro de acolhimento. Deverá respeitar, em todos os casos, as regras de processo aplicáveis nos órgãos jurisdicionais nacionais.
+
+2. Os Estados-membros que, no seu território, autorizem uma categoria determinada de advogados a elaborar documentos que confiram poderes para administrar os bens de pessoas falecidas ou digam respeito à constituição ou à transferência de direitos reais sobre imóveis, documentos que noutros Estados-membros são reservados a profissões diferentes da de advogado, podem excluir dessas actividades o advogado que exerça com o título profissional de origem obtido num destes últimos Estados-membros.
+
+3. Para o exercício das actividades relativas à representação e defesa de um cliente em juízo e na medida em que o direito do Estado-membro de acolhimento reserve essas actividades aos advogados que exerçam com o título profissional desse Estado, este último pode exigir que os advogados que exerçam com o título profissional de origem actuem de concerto quer com um advogado que exerça perante a jurisdição competente e que será, se necessário, responsável perante essa jurisdição, quer com um «avoué» que exerça perante essa jurisdição.
+
+No entanto, a fim de assegurar o bom funcionamento do sistema judicial, os Estados-membros podem prever regras específicas de acesso aos tribunais supremos, tais como o recurso a advogados especializados.
