@@ -1,6 +1,23 @@
-**83/247/CEE: Decisão da Comissão, de 11 de Maio de 1983, que institui um Comité Consultivo da Política Comunitária para o Sector das Madeiras** *Jornal Oficial nº L 137 de 26/05/1983 p. 0031 - 0032 Edição especial finlandesa: Capítulo 13 Fascículo 12 p. 0183 Edição especial espanhola: Capítulo 13 Fascículo 14 p. 0061 Edição especial sueca: Capítulo 13 Fascículo 12 p. 0183 Edição especial portuguesa: Capítulo 13 Fascículo 14 p. 0061*
+1983D0247 — PT — 09.12.1997 — 001.001
 
-DECISÃO DA COMISSÃO de 11 de Maio de 1983 que institui um Comité Consultivo da Política Comunitária para o Sector das Madeiras
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31983D0247:PT:NOT) [DECISÃO DA COMISSÃO de 11 de Maio de 1983 que institui um Comité Consultivo da Política Comunitária para o Sector das Madeiras (83/247/CEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31983D0247:PT:NOT) (JO L 137, 26.5.1983, p.31)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31997D0837:PT:NOT) | [Decisão da Comissão de 9 de Dezembro de 1997](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31997D0837:PT:NOT) | L 346 | 95 | 17.12.1997 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31983D0247:PT:NOT)
+
+DECISÃO DA COMISSÃO
+
+de 11 de Maio de 1983
+
+que institui um Comité Consultivo da Política Comunitária para o Sector das Madeiras
 
 (83/247/CEE)
 
@@ -19,3 +36,5 @@ Considerando que, para o efeito, e com base nos trabalhos já realizados pelos s
 Considerando que o meio mais adequado de organizar estes contactos é instituir, junto da Comissão, um «Comité Consultivo da Política Comunitária para o Sector das Madeiras», no qual estarão representados aqueles sectores; que, por outro lado, é conveniente prever a presença neste Comité de personalidades qualificadas, que possam contribuir com a sua experiência técnica e os seus conhecimentos de economia do sector das madeiras ao nível comunitário,
 
 DECIDE:
+
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31997D0837:PT:NOT)
