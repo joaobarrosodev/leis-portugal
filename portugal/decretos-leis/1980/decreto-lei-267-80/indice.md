@@ -152,6 +152,8 @@
 
 [Artigo 59.º — (Liberdade de reunião)](artigo-0061.md)
 
+[Artigo 60.º — (Proibição da divulgação de sondagens)](artigo-0060-2.md)
+
 ### Capítulo II — Propaganda eleitoral
 
 [Artigo 61.º — (Propaganda eleitoral)](artigo-0062.md)
@@ -182,13 +184,25 @@
 
 [Artigo 74.º — (Arrendamento)](artigo-0075.md)
 
+### Capítulo III — Finanças eleitorais
+
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-12-01
+
+[Artigo 75.º — (Contabilização de receitas e despesas)](artigo-0075-2.md)
+
+[Artigo 76.º — (Contribuições de valor pecuniário)](artigo-0076.md)
+
+[Artigo 77.º — (Limite de despesas)](artigo-0077.md)
+
+[Artigo 78.º — (Fiscalização das contas)](artigo-0078.md)
+
 ## Título V — Eleição
 
 ### Capítulo I — Sufrágio
 
 #### Secção I — Exercício do direito de sufrágio
 
-[Artigo 79.º — (Pessoalidade e presencialidade do voto)](artigo-0076.md)
+[Artigo 79.º — (Pessoalidade e presencialidade do voto)](artigo-0079.md)
 
 [Artigo 80.º — (Unicidade do voto)](artigo-0082.md)
 
@@ -296,6 +310,8 @@
 
 [Artigo 125.º — (Suspensão de direitos políticos)](artigo-0128.md)
 
+[Artigo 126.º — (Prescrição)](artigo-0126-2.md)
+
 [Artigo 127.º — (Constituição dos partidos políticos como assistentes)](artigo-0129.md)
 
 ### Capítulo II — Infracções eleitorais
@@ -332,37 +348,109 @@
 
 [Artigo 141.º — (Propaganda depois de encerrada a campanha eleitoral)](artigo-0143.md)
 
+[Artigo 142.º — (Revelação ou divulgação de resultados de sondagens)](artigo-0142-2.md)
+
+[Artigo 143.º — (Não contabilização de despesas e despesas ilícitas)](artigo-0143-2.md)
+
+[Artigo 144.º — (Receitas ilícitas das candidaturas)](artigo-0144.md)
+
+[Artigo 145.º — (Não prestação de contas)](artigo-0145.md)
+
 #### Secção III — Infracções relativas à eleição
 
-[Artigo 146.º — (Violação do direito de voto)](artigo-0144.md)
+[Artigo 146.º — (Violação do direito de voto)](artigo-0146-2.md)
 
-[Artigo 147.º — (Admissão ou exclusão abusiva do voto)](artigo-0145.md)
+[Artigo 147.º — (Admissão ou exclusão abusiva do voto)](artigo-0147-2.md)
 
 [Artigo 148.º — (Impedimento do sufrágio por abuso de autoridade)](artigo-0146.md)
 
+[Artigo 149.º — (Voto plúrimo)](artigo-0149-2.md)
+
 [Artigo 150.º — (Mandatário infiel)](artigo-0147.md)
 
-[Artigo 153.º — (Abuso de funções públicas ou equiparadas)](artigo-0148.md)
+[Artigo 151.º — (Violação do segredo de voto)](artigo-0148.md)
 
-[Artigo 156.º — (Não exibição da urna)](artigo-0149.md)
+[Artigo 152.º — (Coacção e artifício fraudulento sobre o eleitor ou o candidato)](artigo-0149.md)
+
+[Artigo 153.º — (Abuso de funções públicas ou equiparadas)](artigo-0153-2.md)
+
+[Artigo 154.º — (Despedimento ou ameaça de despedimento)](artigo-0151.md)
+
+[Artigo 155.º — (Corrupção eleitoral)](artigo-0152.md)
+
+[Artigo 156.º — (Não exibição da urna)](artigo-0156-2.md)
 
 [Artigo 157.º — (Introdução do boletim na urna e desvio desta ou de boletins de voto)](artigo-0150.md)
 
-[Artigo 158.º — (Fraudes da mesa de assembleia de voto e da assembleia de apuramento geral)](artigo-0152.md)
+[Artigo 158.º — (Fraudes da mesa de assembleia de voto e da assembleia de apuramento geral)](artigo-0158-2.md)
 
 [Artigo 159.º — (Obstrução à fiscalização)](artigo-0153.md)
 
 [Artigo 160.º — (Recusa de receber reclamações, protestos ou contraprotestos)](artigo-0154.md)
 
+[Artigo 161.º — (Obstrução dos candidatos ou dos delegados das listas)](artigo-0158.md)
+
+[Artigo 162.º — (Perturbação das assembleias eleitorais)](artigo-0162.md)
+
 [Artigo 163.º — (Não comparência da força armada)](artigo-0155.md)
 
 [Artigo 164.º — (Não cumprimento do dever de participação no processo eleitoral)](artigo-0156.md)
 
+[Artigo 165.º — (Falsificação de cadernos, boletins, actas ou documentos relativos à eleição)](artigo-0165.md)
+
 [Artigo 166.º — (Denúncia caluniosa)](artigo-0157.md)
 
-[Artigo 167.º — (Reclamação e recurso de má fé)](artigo-0158.md)
+[Artigo 167.º — (Reclamação e recurso de má fé)](artigo-0167.md)
 
 [Artigo 168.º — (Não cumprimento de outras obrigações impostas por lei)](artigo-0159.md)
+
+## Título VII — Regime aplicável fora do território regional
+
+[Artigo 169.º](artigo-0169.md)
+
+### Capítulo I — Organização do processo eleitoral
+
+[Artigo 170.º — (Apresentação de candidaturas)](artigo-0170.md)
+
+[Artigo 171.º — (Publicação das listas)](artigo-0171.md)
+
+[Artigo 172.º — (Campanha eleitoral)](artigo-0172.md)
+
+[Artigo 173.º — (Promoção e realização da campanha eleitoral)](artigo-0173.md)
+
+### Capítulo II — Processo de eleição
+
+[Artigo 174.º — (Exercício do direito de voto. Requisitos)](artigo-0174.md)
+
+[Artigo 175.º — (Ordem nos boletins de voto)](artigo-0175.md)
+
+[Artigo 176.º — (Relações dos naturais da Região)](artigo-0176.md)
+
+[Artigo 177.º — (Remessa dos boletins de voto)](artigo-0177.md)
+
+[Artigo 178.º — (Modo como vota o eleitor)](artigo-0178.md)
+
+[Artigo 179.º — (Voto em branco ou nulo)](artigo-0179.md)
+
+[Artigo 180.º — (Edital sobre as assembleias de recolha e contagem de votos)](artigo-0180.md)
+
+[Artigo 181.º — (Mesa das assembleias de recolha e contagem de votos)](artigo-0181.md)
+
+[Artigo 182.º — (Delegados das listas)](artigo-0182.md)
+
+[Artigo 183.º — (Designação dos delegados das listas)](artigo-0183.md)
+
+[Artigo 184.º — (Designação dos membros das mesas)](artigo-0184.md)
+
+[Artigo 185.º — (Constituição das mesas)](artigo-0185.md)
+
+[Artigo 186.º — (Listas dos naturais da Região)](artigo-0186.md)
+
+[Artigo 187.º — (Outros elementos de trabalho da mesa)](artigo-0187.md)
+
+[Artigo 188.º — (Operações das assembleias de recolha e contagem de votos)](artigo-0188.md)
+
+[Artigo 189.º — (Apuramento geral da eleição nos círculos eleitorais)](artigo-0189.md)
 
 ## Título VIII — Disposições finais e transitórias
 
@@ -370,7 +458,13 @@
 
 [Artigo 191.º — (Isenções)](artigo-0161.md)
 
-[Artigo 192.º — (Termo de prazos)](artigo-0162.md)
+[Artigo 192.º — (Termo de prazos)](artigo-0192.md)
+
+[Artigo 193.º — (Eleição nos círculos fora do território da Região)](artigo-0193.md)
+
+[Artigo 194.º — (Marcação da data das primeiras eleições)](artigo-0194.md)
+
+[Artigo 195.º — (Relação dos naturais da Região já inscritos no recenseamento)](artigo-0195.md)
 
 [Artigo 196.º — (Entrada em vigor)](artigo-0164.md)
 

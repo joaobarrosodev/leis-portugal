@@ -8,4 +8,6 @@
 
 4 - Se até uma hora após a hora marcada para abertura da assembleia for impossível constituir a mesa por não estarem presentes os membros indispensáveis ao seu funcionamento, o presidente da junta de freguesia designa, mediante acordo unânime dos delegados de lista presentes, substitutos dos membros ausentes, de entre cidadãos eleitores de reconhecida idoneidade inscritos nessa assembleia ou secção, considerando-se sem efeito a partir deste momento a designação dos anteriores membros da mesa que não tenham comparecido.
 
-5 - Os membros das mesas de assembleias eleitorais são dispensados do dever de comparência ao respectivo emprego ou serviço no dia das eleições ou no dia seguinte, sem prejuízo de todos os seus direitos e regalias, incluindo o direito à retribuição, devendo, para o efeito, fazer prova bastante dessa qualidade.
+5 - Os membros das mesas de assembleias eleitorais são dispensados do dever de comparência ao respectivo emprego ou serviço no dia das eleições e no dia seguinte , sem prejuízo de todos os seus direitos e regalias, incluindo o direito à retribuição, devendo, para o efeito, fazer prova bastante dessa qualidade.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 224/1980, Série I de 1980-09-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-461657)

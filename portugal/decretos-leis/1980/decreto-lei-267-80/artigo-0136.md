@@ -1,8 +1,8 @@
 ###### Artigo 134.º — (Suspensão do direito de antena)
 
-1 - A suspensão prevista no número anterior será determinada pela Comissão Nacional de Eleições, por iniciativa própria ou a requerimento justificado e devidamente instruído da administração da estação da rádio ou televisão em que o facto tiver ocorrido, ou de qualquer autoridade civil ou militar.
+1 - A suspensão prevista no artigo anterior será determinada pela Comissão Nacional de Eleições, por iniciativa própria ou a requerimento justificado e devidamente instruído da administração da estação da rádio ou televisão em que o facto tiver ocorrido, ou de qualquer autoridade civil ou militar.
 
-2 - Para efeito da eventual suspensão do conteúdo de quaisquer emissões relativas ao exercício do direito de antena conferido aos partidos políticos, devem as estações de rádio e televisão registar e arquivar o registo dessas emissões, com obrigação de o facultar à Comissão Nacional de Eleições.
+2 - Para efeito da eventual prova do conteúdo de quaisquer emissões relativas ao exercício do direito de antena conferido aos partidos políticos, devem as estações de rádio e televisão registar e arquivar o registo dessas emissões, com obrigação de o facultar à Comissão Nacional de Eleições.
 
 3 - A Comissão Nacional de Eleições proferirá decisão até ao momento em que esteja previsto novo tempo de emissão em qualquer estação de rádio ou de televisão para o partido político a que pertença o infractor, salvo se tiver conhecimento da infracção menos de vinte e quatro horas antes, hipótese em que decidirá dentro deste prazo.
 
@@ -11,3 +11,5 @@
 5 - Apenas é admitida a produção de prova documental, que deve ser entregue na Comissão Nacional de Eleições, dentro do prazo concedido para a resposta.
 
 6 - A decisão da Comissão Nacional de Eleições tem de ser tomada por maioria absoluta dos seus membros.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 224/1980, Série I de 1980-09-27](https://diariodarepublica.pt/dr/detalhe/declaracao/1980-461657)

@@ -1,5 +1,7 @@
-###### Artigo 156.º — (Não exibição da urna)
+###### Artigo 152.º — (Coacção e artifício fraudulento sobre o eleitor ou o candidato)
 
-1 - O presidente da mesa de assembleia ou secção de voto que não exibir a urna perante os eleitores antes do início da votação será punido com multa de 1000$00 a 10000$00.
+1 - Aquele que usar de violência ou ameaça sobre qualquer eleitor ou que usar de enganos, artifícios fraudulentos, falsas notícias ou de qualquer outro meio ilícito para o constranger ou induzir a votar em determinada lista ou a abster-se de votar será punido com prisão de seis meses a dois anos.
 
-2 - Se se verificar que na urna não exibida se encontravam boletins de voto, será o presidente punido também com pena de prisão até seis meses, sem prejuízo do disposto no artigo seguinte.
+2 - Aquele que usar de violência ou ameaça sobre qualquer candidato ou usar de enganos, artifícios fraudulentos, falsas notícias ou de qualquer outro meio ilícito para o constranger ou induzir a desistir de se candidatar em determinada lista será punido com prisão de seis meses a dois anos.
+
+3 - Será agravada a pena prevista nos números anteriores se a ameaça for cometida com uso de arma ou a violência for exercida por duas ou mais pessoas.
