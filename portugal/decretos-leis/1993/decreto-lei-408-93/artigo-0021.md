@@ -20,8 +20,10 @@ h) Elaborar o balanço social.
 
 2 - A DSGRH compreende as seguintes unidades orgânicas:
 
-a) Divisão de Gestão de Pessoal, que exerce as competências a que se referem as alíneas a), b), e) e i) do número anterior;
+a) Divisão de Gestão de Pessoal, que exerce as competências a que se referem as alíneas a), b) e e) do número anterior;
 
 b) Divisão de Recrutamento e Selecção, que exerce as competências a que se referem as alíneas c) e d) do número anterior;
 
 c) Repartição de Administração de Pessoal, que exerce as competências a que se referem as alíneas f), g) e h) do número anterior e compreende a Secção de Pessoal, a Secção de Expediente e Cadastro e a Secção de Assiduidade e Aposentação e ainda duas Secções de Pessoal, a funcionar uma junto das áreas funcionais dos impostos sobre o rendimento, dos impostos sobre o património e da informática tributária e outra junto da área funcional do imposto sobre o valor acrescentado.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 22/94](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1994-165071), publicado em 1994-02-28.
