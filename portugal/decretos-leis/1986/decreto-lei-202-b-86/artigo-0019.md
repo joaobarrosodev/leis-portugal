@@ -4,17 +4,25 @@ Constituem receitas do INH:
 
 a) As receitas resultantes da sua actividade;
 
-b) Os recursos obtidos pela contracção de empréstimos internos e externos, incluindo a emissão de obrigações hipotecárias, previamente autorizados pelo Ministro das Finanças;
+b) As receitas resultantes da alienação do seu património
 
-c) O reembolso das bonificações concedidas;
+c) As receitas resultantes da cobrança de rendas;
 
-d) As receitas provenientes de acções de formação ou apoio técnico;
+d) As receitas resultantes da cobrança de taxas e comissões por serviços prestados;
 
-e) As dotações atribuídas pelo Orçamento do Estado;
+e) Os recursos obtidos pela contracção de empréstimos internos ou externos, incluindo a emissão de obrigações hipotecárias ou outros títulos, previamente autorizados pelo Ministro das Finanças;
 
-f) As heranças, legados ou doações de que venha a ser beneficiário;
+f) O reembolso das bonificações concedidas;
 
-g) Outras receitas que lhe venham a ser atribuídas por lei.
+g) As receitas provenientes de acções de formação ou apoio técnico;
+
+h) As dotações atribuídas pelo Orçamento do Estado;
+
+i) As heranças, legados ou doações de que venha a ser beneficiário;
+
+j) Outras receitas que lhe venham a ser atribuídas por lei.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 243/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2002-424731), em vigor a partir de 2003-02-03
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 305/91 - Diário da República n.º 187/1991, Série I-A de 1991-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-1991-674051), em vigor a partir de 1991-08-21
 

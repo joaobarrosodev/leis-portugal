@@ -8,12 +8,18 @@ b) Um representante do Ministério das Finanças;
 
 c) Um representante do Ministério das Obras Públicas, Transportes e Comunicações;
 
-d) Um representante dos municípios;
+d) Por um representante da Associação Nacional de Municípios Portugueses;
 
 e) Um representante das cooperativas de habitação;
 
 f) Um representante do sector da construção civil.
 
-2 - Os membros do conselho consultivo referidos nas alíneas d), e) e f) serão designados por despacho do Ministro das Obras Públicas, Transportes e Comunicações, ouvidos os ministros que tutelam as actividades que aqueles representam.
+g) Por um representante de cada uma das entidades que detêm títulos de participação.
 
-3 - O mandato dos membros nomeados é de três anos, renovável.
+2 - Os membros do conselho consultivo referidos nas alíneas d), e) e f) serão designados por despacho do Ministro das Obras Públicas, Transportes e Habitação.
+
+3 - Os membros do conselho consultivo referidos na alínea g) são designados por despacho do Ministro das Obras Públicas, Transportes e Habitação, por proposta das entidades cujos interesses representam.
+
+4 - O mandato dos membros nomeados é de três anos, renovável.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 243/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2002-424731), em vigor a partir de 2003-02-03

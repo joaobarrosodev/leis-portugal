@@ -2,7 +2,7 @@
 
 1 - Compete ao conselho directivo:
 
-a) Assegurar a gestão de desenvolvimento das actividades do INH;
+a) Assegurar a gestão e o desenvolvimento das actividades do INH, incluindo a aquisição e a alienação de imóveis;
 
 b) Elaborar e submeter à apreciação da tutela os planos de actividade e financeiros plurianuais, os projectos de orçamento anuais e os relatórios de actividade;
 
@@ -24,6 +24,8 @@ j) Elaborar os regulamentos internos necessários ao bom funcionamento dos servi
 
 l) Exercer os demais actos da competência do INH nos termos do presente diploma.
 
-2 - O conselho directivo poderá delegar o exercício de parte da sua competência em qualquer dos seus membros.
+2 - O conselho directivo pode delegar o exercício de parte da sua competência em qualquer dos seus membros ou noutro pessoal dirigente do INH.
 
 3 - A delegação e distribuição de pelouros não afectam a colegialidade e a solidariedade dos membros do conselho directivo.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 243/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2002-424731), em vigor a partir de 2003-02-03

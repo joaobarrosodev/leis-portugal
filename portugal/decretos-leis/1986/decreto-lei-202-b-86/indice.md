@@ -36,7 +36,7 @@
 
 [Artigo 13.º — (Composição)](artigo-0013.md)
 
-[Artigo 14.º — (Atribuições)](artigo-0014.md)
+[Artigo 14.º — Competências](artigo-0014.md)
 
 [Artigo 15.º — (Funcionamento)](artigo-0015.md)
 
@@ -50,15 +50,17 @@
 
 [Artigo 18.º — Capital](artigo-0018.md)
 
+[Artigo 18.º-A — Património](artigo-0018-a.md)
+
 [Artigo 19.º — Outras receitas](artigo-0019.md)
 
 [Artigo 20.º — (Instrumentos de previsão e controle)](artigo-0020.md)
 
 ### Capítulo V — Pessoal
 
-[Artigo 21.º — (Quadro)](artigo-0021.md)
+[Artigo 21.º — Quadros de pessoal](artigo-0021.md)
 
-[Artigo 22.º — (Estatuto)](artigo-0022.md)
+[Artigo 22.º — Estatuto do pessoal](artigo-0022.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
