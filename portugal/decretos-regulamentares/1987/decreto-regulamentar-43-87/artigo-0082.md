@@ -8,7 +8,7 @@ a) Exercer a pesca sem para tal dispor das necessárias autorizações e dos lic
 
 b) Utilizar artes de pesca proibidas ou não licenciadas;
 
-c) Utilizar artes de pesca cuja malhagem seja inferior aos mínimos estabelecidos ou fixar dispositivos que possam obstruir ou reduzir essas malhagens;
+c) Utilizar artes de pesca cuja malhagem seja inferior aos mínimos estabelecidos ou usar dispositivos ou sistemas que possam obstruir ou reduzir essas malhagens;
 
 d) Exercer a pesca em áreas proibidas ou temporariamente vedadas ao seu exercício;
 
@@ -24,11 +24,11 @@ h) Deter, transportar, manter a bordo ou exercer a pesca com armas de fogo, subs
 
 a) Manter a bordo, transbordar, desembarcar, transportar, armazenar, vender, expor ou colocar à venda peixes, crustáceos e moluscos, cuja pesca seja proibida ou que não tenham o tamanho ou o peso mínimos exigidos;
 
-b) Manter a bordo espécies em percentagens superiores às legalmente fixadas;
+b) Manter a bordo espécies capturadas em percentagens superiores às legalmente fixadas;
 
 c) Utilizar artes de pesca cujo número, dimensões ou características técnicas, não referidas na alínea c) do n.º 1, não obedeçam às normas estabelecidas;
 
-d) Transportar, deter, manter a bordo, depositar ou abandonar no mar, no cais ou nas margens dos leitos das águas artes de pesca proibidas, não licenciadas ou cujas malhagens e estantes características técnicas não se conformem com as legalmente estabelecidas;
+d) Transportar, deter, manter a bordo, depositar ou abandonar no mar, no cais ou nas margens dos leitos das águas artes de pesca proibidas, não licenciadas ou cujas malhagens e restantes características técnicas não se conformem com as legalmente estabelecidas;
 
 e) Abandonar artes de pesca ou mantê-las em operação por tempo superior ao fixado;
 
@@ -89,6 +89,10 @@ b) De 10 dias a um ano, no caso das contra-ordenações tipificadas nas restante
 9 - As artes e apetrechos de pesca ilegais ou em operação ilegal, quando não identificados, devem ser sempre apreendidos.
 
 10 - Os bens apreendidos nos termos do número anterior são considerados perdidos a favor do Estado, desde que não seja possível identificar o seu proprietário.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
+
+> Retificado pelo/a [Declaração - Diário da República n.º 252/1990, 2º Suplemento, Série I de 1990-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-624208), produz efeitos a partir de 1990-09-16
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 28/90 - Diário da República n.º 210/1990, Série I de 1990-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-1990-557856), em vigor a partir de 1990-09-16
 
