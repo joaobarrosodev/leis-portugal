@@ -42,11 +42,15 @@ Art. 34.º - 1. A apreciação do curriculum vitae dos candidatos será feita pe
 
 3. Terminada a apreciação do curriculum vitae de todos os candidatos, o júri afixará a respectiva classificação em mérito relativo, sem atribuição de valores. Quando for necessário desempatar o mérito dos candidatos, será condição de preferência a maior antiguidade no lugar de assistente.
 
-Art. 35.º - 1. O júri será constituído por um presidente e seis vogais, todos com categoria de director de serviço de hospital central.
+Art. 35.º - 1. O júri será constituído por um presidente e quatro vogais, todos com categoria de director de serviço de hospital central.
+
+> Alterado pelo/a [Portaria n.º 33/70](https://diariodarepublica.pt/dr/detalhe/portaria/33-1970-227268), publicado em 1970-01-14.
 
 2. O presidente é, por norma, o director clínico do estabelecimento onde se efectua o concurso, podendo, no entanto, delegar esse cargo num dos directores de serviço com maior antiguidade no lugar. Nos Hospitais Civis de Lisboa a presidência do júri cabe ao presidente da respectiva comissão médica.
 
-3. Dos seis vogais, três pertencerão a hospitais diversos daquele em que se realiza o concurso, não devendo cada um destes estabelecimentos designar mais do que um elemento para o mesmo júri.
+3. Dos quatro vogais, dois pertencerão a hospitais diversos daquele em que se realiza o concurso.
+
+> Alterado pelo/a [Portaria n.º 33/70](https://diariodarepublica.pt/dr/detalhe/portaria/33-1970-227268), publicado em 1970-01-14.
 
 4. Os elementos dos júris são propostos pela direcção clínica do estabelecimento onde se efectua o concurso, ouvida a respectiva comissão médica. No caso dos vogais previstos no número anterior, as direcções clínicas dos hospitais em causa ajustarão entre si quais os elementos a propor.
 

@@ -46,9 +46,11 @@ Art. 22.º - 1. Três dias após o encerramento do prazo do concurso, será afix
 
 2. No terceiro dia subsequente ao decurso do prazo concedido no número anterior será afixada lista definitiva dos candidatos admitidos ao concurso, bem como a composição definitiva dos júris.
 
-Art. 23.º - 1. Cada um dos júris será presidido por um director de serviço hospitalar e terá seis ou quatro vogais, conforme se trate de concurso para medicina interna e cirurgia geral ou para outras especialidades, que serão médicos dos quadros hospitalares com categoria não inferior a assistente de hospital central.
+Art. 23.º - 1. Cada um dos júris será presidido por um director de serviço hospitalar e terá quatro ou dois vogais, conforme se trate de concurso para medicina interna e cirurgia geral ou para outras especialidades, que serão médicos dos quadros hospitalares com categoria não inferior a assistente de hospital central.
 
-2. Todos os membros dos júris deverão pertencer, sempre que possível, ao ramo clínico ou especialidade a que respeitam as provas. O presidente e dois vogais pertencerão ao quadro do hospital interessado. Os restantes vogais devem ser escolhidos nos quadros de outros hospitais centrais, mas cada hospital não dará para o mesmo júri mais de um vogal. Nos júris dos concursos para medicina interna e cirurgia geral serão três os vogais pertencentes ao quadro do hospital interessado.
+2. Todos os membros dos júris deverão pertencer, sempre que possível, ao ramo clínico ou especialidade a que respeitam as provas. O presidente e um dos vogais pertencerão ao quadro do hospital interessado. Os restantes vogais devem ser, de preferência, escolhidos nos quadros de outros hospitais centrais.
+
+> Alterado pelo/a [Portaria n.º 33/70](https://diariodarepublica.pt/dr/detalhe/portaria/33-1970-227268), publicado em 1970-01-14.
 
 3. Os médicos que hão-de constituir os júris serão propostos por cada estabelecimento, ouvida a respectiva comissão médica.
 

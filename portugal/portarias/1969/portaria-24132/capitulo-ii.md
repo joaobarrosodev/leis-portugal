@@ -48,9 +48,11 @@ Art. 8.º - 1. Três dias após o encerramento do prazo do concurso será afixad
 
 2. No terceiro dia subsequente ao decurso do prazo fixado nos números anteriores será afixada a lista definitiva dos candidatos admitidos. Simultâneamente, o júri afixará a data do início das provas, que deverá realizar-se em prazo não superior a dez dias, bem como o número de candidatos que em cada dia efectuam provas.
 
-Art. 9.º - 1. Cada um dos júris será presidido por um director de serviço hospitalar e terá quatro vogais, todos médicos dos quadros hospitalares, dois dos quais serão de categoria não inferior a assistente de hospital central, e os restantes, graduados com, pelo menos, três anos na categoria.
+Artigo 9.º - 1. Cada um dos júris será presidido por um director de serviço hospitalar e terá dois vogais, com as categorias de assistente ou graduado.
 
-2. Todos os membros do júri deverão, sempre que possível, pertencer ao ramo clínico ou especialidade a que respeitam as provas. O presidente e dois vogais pertencerão ao quadro do estabelecimento ou serviço interessado. Os restantes devem ser escolhidos dos quadros de outros hospitais centrais, mas cada hospital não dará para o mesmo júri mais de um vogal.
+2. Os membros do júri deverão, de preferência pertencer ao ramo clínico ou especialidade a que respeitam as provas. O presidente pertencerá ao quadro do estabelecimento ou serviço interessado. Os vogais devem ser escolhidos nos quadros de outros hospitais centrais, sempre que possível.
+
+> Alterado pelo/a [Portaria n.º 33/70](https://diariodarepublica.pt/dr/detalhe/portaria/33-1970-227268), publicado em 1970-01-14.
 
 3. Os médicos que hão-de constituir os júris serão propostos por cada hospital, ouvida a respectiva comissão médica.
 
