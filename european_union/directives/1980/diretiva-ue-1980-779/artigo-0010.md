@@ -1,0 +1,13 @@
+###### Artigo 10º.
+
+1. Para efeitos da aplicação da presente directiva, os Estados-membros utilizarão, quer os métodos de referência de amostragem e de análise mencionados no Anexo III, quer qualquer outro método de amostragem e de análise em relação ao qual demonstrem à Comissão, com intervalos regulares: - que assegura uma correlação satisfatória dos resultados com os resultados obtidos pelo método de referência,
+
+- ou que medidas efectuadas em paralelo com o método de referência numa série de estações representativas, escolhidas em conformidade com as condições previstas no artigo 6º., mostrem uma relação razoavelmente estável entre os resultados obtidos utilizando este método e os resultados obtidos utilizando o método de referência.
+
+2. Sem prejuízo das disposições da presente directiva, um Estado-membro pode igualmente utilizar, enquanto aguarda a decisão do Conselho sobre as propostas da Comissão referidas no nº. 4, os métodos de amostragem e de análise definidos no Anexo IV bem como os valores ligados a esses métodos e definidos igualmente no Anexo IV em vez dos valores-limite definidos no Anexo I.
+
+3. O Estado-membro que decidir fazer uso do disposto do nº. 2 deve contudo efectuar medidas em paralelo numa série de estações de medida representativas, escolhidas em conformidade com as condições previstas no artigo 6º., a fim de verificar o rigor correspondente entre os valores-limite definidos no Anexo IV e no Anexo I. Os resultados destas medidas paralelas, incluindo em especial os casos em que os valores-limite definidos no Anexo I foram ultrapassados bem como as concentrações registadas serão transmitidos regularmente à Comissão pelo menos duas vezes por ano, para serem inseridos no relatório anual previsto no artigo 8º.
+
+4. A Comissão, no termo de um período de cinco anos, mas no sexto ano seguinte ao termo do prazo de vinte e quatro meses referido no nº. 1 do artigo 15º., submeterá ao Conselho um relatório sobre os resultados das medidas paralelas efectuadas por força do nº. 3 e, tendo em conta nomeadamente estes resultados e a necessidade de evitar disposições discriminatórias, submeterá propostas relativas ao nº. 2 e ao Anexo IV. A Comissão indicará no seu relatório previsto no artigo 8º., se verificou a existência de casos em que tenham sido ultrapassados repetida e significativamente os valores-limite do Anexo I.
+
+5. A Comissão efectuará, em locais seleccionados nos Estados-membros e em colaboração com estes últimos, estudos sobre a amostragem e a análise, por um lado, do dióxido de enxofre e, por outro lado, dos fumos negros e das partículas em suspensão. Estes estudos destinar-se-ão nomeadamente a favorecer a harmonização dos métodos de amostragem e de análise destes poluentes.
