@@ -18,7 +18,7 @@
 
 [Artigo 5.º — (Quota para a aposentação)](estatuto-da-aposentacao/artigo-0005.md)
 
-[Artigo 6.º — (Incidência da quota)](estatuto-da-aposentacao/artigo-0006.md)
+[Artigo 6.º — Incidência da quota](estatuto-da-aposentacao/artigo-0006.md)
 
 [Artigo 7.º — (Desconto da quota)](estatuto-da-aposentacao/artigo-0007.md)
 
@@ -28,11 +28,11 @@
 
 [Artigo 10.º — (Pagamento directo da quota)](estatuto-da-aposentacao/artigo-0010.md)
 
-[Artigo 11.º — (Comissão e serviço militar)](estatuto-da-aposentacao/artigo-0011.md)
+[Artigo 11.º — Comissão e serviço militar](estatuto-da-aposentacao/artigo-0011.md)
 
 [Artigo 12.º — (Comissão no ultramar)](estatuto-da-aposentacao/artigo-0012.md)
 
-[Artigo 13.º — (Regularização e pagamento de quotas)](estatuto-da-aposentacao/artigo-0013.md)
+[Artigo 13.º — Regularização e pagamento de quotas](estatuto-da-aposentacao/artigo-0013.md)
 
 [Artigo 14.º — (Isenção de quotas por tempo contado para a aposentação ultramarina)](estatuto-da-aposentacao/artigo-0014.md)
 
@@ -106,7 +106,7 @@
 
 [Artigo 46.º — (Direito à pensão)](estatuto-da-aposentacao/artigo-0046.md)
 
-[Artigo 47.º — (Remuneração mensal)](estatuto-da-aposentacao/artigo-0047.md)
+[Artigo 47.º — Remuneração mensal](estatuto-da-aposentacao/artigo-0047.md)
 
 [Artigo 48.º — (Remunerações a considerar)](estatuto-da-aposentacao/artigo-0048.md)
 
@@ -114,7 +114,7 @@
 
 [Artigo 50.º — (Sucessão de cargos)](estatuto-da-aposentacao/artigo-0050.md)
 
-[Artigo 51.º — (Aposentação pela média das remunerações do decénio)](estatuto-da-aposentacao/artigo-0051.md)
+[Artigo 51.º — Regimes especiais](estatuto-da-aposentacao/artigo-0051.md)
 
 [Artigo 52.º — (Subscritores em serviço nos organismos de coordenação económica e na administração ultramarina)](estatuto-da-aposentacao/artigo-0052.md)
 
@@ -174,7 +174,7 @@
 
 [Artigo 79.º — Exercício de funções publicas por aposentados](estatuto-da-aposentacao/artigo-0079.md)
 
-[Artigo 80.º — (Nova aposentação)](estatuto-da-aposentacao/artigo-0080.md)
+[Artigo 80.º — Nova aposentação e revisão da pensão](estatuto-da-aposentacao/artigo-0080.md)
 
 [Artigo 81.º — (Contagem de tempo aos ex-aposentados)](estatuto-da-aposentacao/artigo-0081.md)
 
