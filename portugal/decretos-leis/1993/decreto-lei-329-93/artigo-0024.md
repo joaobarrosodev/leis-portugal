@@ -1,5 +1,5 @@
-###### Artigo 24.º — Antecipação da idade de acesso à pensão em função da natureza da actividade exercida
+###### Artigo 24.º — Antecipação da idade de pensão por velhice por motivo da natureza da actividade exercida
 
-1 - A lei pode estabelecer a antecipação da idade de acesso à pensão de velhice, atentas as particularidades de exercício de actividades profissionais específicas, designadamente das que impliquem penosidade especial e daquelas que, por razões conjunturais, mereçam protecção específica.
+A antecipação da idade de pensão por velhice, prevista na alínea b) do n.º 2 do artigo 22.º, é estabelecida por lei própria, que define as respectivas condições, designadamente a natureza especialmente penosa ou desgastante da actividade profissional exercida pelo beneficiário e as particularidades específicas relevantes no seu exercício.
 
-2 - Não se integram no disposto no número anterior as profissões cujo exercício pressuponha qualidades físicas próprias de determinadas faixas etárias.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 9/99 - Diário da República n.º 6/1999, Série I-A de 1999-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1999-489988), em vigor a partir de 1999-04-01

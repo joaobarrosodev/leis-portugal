@@ -60,15 +60,15 @@
 
 [Artigo 21.º — Prazo de garantia](artigo-0021.md)
 
-[Artigo 22.º — Idade normal de pensão de velhice](artigo-0022.md)
+[Artigo 22.º — Idade da pensão por velhice](artigo-0022.md)
 
-[Artigo 23.º — Antecipação da idade de acesso à pensão nas situações de desemprego de longa duração](artigo-0023.md)
+[Artigo 23.º — Flexibilização da idade de pensão por velhice](artigo-0023.md)
 
-[Artigo 24.º — Antecipação da idade de acesso à pensão em função da natureza da actividade exercida](artigo-0024.md)
+[Artigo 24.º — Antecipação da idade de pensão por velhice por motivo da natureza da actividade exercida](artigo-0024.md)
 
-[Artigo 25.º — Limite etário da antecipação](artigo-0025.md)
+[Artigo 25.º — Limite etário da antecipação da idade de pensão por velhice por razões conjunturais](artigo-0025.md)
 
-[Artigo 26.º — Financiamento específico da antecipação da idade de acesso à pensão de velhice](artigo-0026.md)
+[Artigo 26.º — Suporte financeiro da antecipação da idade da pensão por velhice](artigo-0026.md)
 
 #### Secção IV — Condições de atribuição do subsídio por assistência de terceira pessoa
 
@@ -101,6 +101,10 @@
 [Artigo 37.º — Contagens de tempo particulares](artigo-0037.md)
 
 [Artigo 38.º — Contagens especiais de períodos de actividade](artigo-0038.md)
+
+[Artigo 38.º-A — Montante da pensão antecipada por velhice](artigo-0038-a.md)
+
+[Artigo 38.º-B — Montante da pensão de velhice com aplicação de bonificação](artigo-0038-b.md)
 
 [Artigo 39.º — Pensão proporcional](artigo-0039.md)
 
@@ -295,3 +299,5 @@
 [Artigo 111.º — Apuramento anual da gestão financeira das pensões](artigo-0111.md)
 
 [Artigo 112.º — Início de vigência](artigo-0112.md)
+
+[Assinatura](assinatura.md)

@@ -1,7 +1,9 @@
-###### Artigo 26.º — Financiamento específico da antecipação da idade de acesso à pensão de velhice
+###### Artigo 26.º — Suporte financeiro da antecipação da idade da pensão por velhice
 
-1 - A antecipação da idade para atribuição da pensão de velhice depende de financiamento específico estabelecido para o efeito, designadamente através de contribuições adicionais ou de transferências financeiras estabelecidas na lei.
+1 - A antecipação da idade de acesso à pensão por velhice pressupõe a existência de adequado suporte financeiro para o efeito.
 
-2 - O financiamento a que se refere o n.º 1 é regulado em diploma próprio, que pode estabelecer para o efeito a criação de um fundo nacional de solidariedade.
+2 - No regime de flexibilização da idade de pensão por velhice, previsto na alínea a) do n.º 2 do artigo 22.º, o suporte financeiro da antecipação da pensão é garantido pela aplicação de adequado factor de redução da pensão de velhice.
 
-> Nota: [Artigo 1.º, Decreto-Lei n.º 125/2005 - Diário da República n.º 148/2005, Série I-A de 2005-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2005-240378) suspende a vigência da norma constante do n.º 2 do presente artigo. Esta suspensão não prejudica a aplicação das normas relativas ao cálculo da pensão estatutária constantes do artigo 38.º-A do presente diploma, quando essa aplicação seja prevista, por remissão, noutros diplomas.
+3 - Nos restantes regimes e medidas de antecipação da idade da pensão por velhice, previstos nas alíneas b), c) e d) do n.º 2 do artigo 22.º, o suporte financeiro da antecipação da pensão por velhice é previsto em lei especial que estabeleça o respectivo financiamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 9/99 - Diário da República n.º 6/1999, Série I-A de 1999-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1999-489988), em vigor a partir de 1999-04-01
