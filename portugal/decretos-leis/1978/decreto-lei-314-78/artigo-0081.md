@@ -3,3 +3,5 @@
 1 - Os centros exercem as atribuições conferidas pelo artigo 76.º dentro das áreas de jurisdição do tribunal de menores da sua sede, sem prejuízo de a sua actividade poder ser alargada a outras áreas, por portaria do Ministro da Justiça.
 
 2 - Os centros podem instalar núcleos de acção local ou subcentros em zonas onde se verifique uma maior incidência de casos de delinquência ou inadaptação.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

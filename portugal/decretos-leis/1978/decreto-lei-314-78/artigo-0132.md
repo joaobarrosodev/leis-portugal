@@ -1,3 +1,5 @@
 ###### Artigo 132.º — (Nomeação do director)
 
 A nomeação do director do estabelecimento compete à entidade administrante e está sujeita a homologação do Ministro da Justiça, devendo ser publicada no Diário da República.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

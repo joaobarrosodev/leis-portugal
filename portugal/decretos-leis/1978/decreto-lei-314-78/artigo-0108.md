@@ -1,3 +1,5 @@
 ###### Artigo 108.º — (Disposições subsidiárias)
 
 Aplicam-se aos estabelecimentos de reeducação, com as necessárias adaptações, as disposições constantes do n.º 2 do artigo 85.º e dos artigos 86.º a 90.º e 94.º a 97.º
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

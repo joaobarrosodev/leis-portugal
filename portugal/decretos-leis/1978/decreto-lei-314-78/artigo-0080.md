@@ -11,3 +11,5 @@ c) Dar apoio aos restantes estabelecimentos tutelares, nomeadamente colaborando 
 d) Cooperar com quaisquer organismos públicos ou privados que se ocupem da protecção de menores.
 
 2 - No exercício das suas atribuições, os centros deverão recolher indicadores sócio-culturais e fornecer aos estabelecimentos competentes para definição da política criminal as informações que a estes interessarem.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

@@ -1,3 +1,5 @@
 ###### Artigo 135.º — (Correspondência e relatório)
 
 A entidade a quem tiver sido confiada a administração pode corresponder-se directamente com a Direcção-Geral dos Serviços Tutelares de Menores e com os tribunais de menores, devendo apresentar anualmente, até 31 de Março, um relatório circunstanciado das actividades do ano anterior, particularmente nos aspectos educativo, escolar e da aprendizagem profissional.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

@@ -374,31 +374,43 @@
 
 ### Capítulo II — Processos
 
-#### Secção I — Adopção
+[Secção I — Consentimento prévio](seccao-i.md)
 
 [Artigo 162.º — Petição](artigo-0162.md)
 
-[Artigo 163.º — Inquérito](artigo-0163.md)
+[Artigo 163.º — Suprimento do exercício do poder paternal na confiança administrativa](artigo-0163.md)
 
-[Artigo 164.º — Diligências subsequentes](artigo-0164.md)
+[Artigo 164.º — Requerimento inicial e citação no processo de confiança judicial](artigo-0164.md)
 
-[Artigo 165.º — (Sentença)](artigo-0165.md)
+[Artigo 165.º — Instrução e decisão no processo de confiança judicial](artigo-0165.md)
 
-[Artigo 166.º — Processo de confiança judicial](artigo-0166.md)
+[Artigo 166.º — Guarda provisória](artigo-0166.md)
 
-[Artigo 167.º — (Suprimento transitório do poder paternal)](artigo-0167.md)
+[Artigo 167.º — Suprimento do exercício do poder paternal](artigo-0167.md)
 
-[Artigo 168.º — (Pedido de entrega pelos progenitores)](artigo-0168.md)
+[Artigo 168.º — Petição inicial](artigo-0168.md)
 
-[Artigo 169.º — Consentimento prévio](artigo-0169.md)
+[Artigo 169.º — Inquérito](artigo-0169.md)
 
-[Artigo 170.º — Carácter secreto](artigo-0170.md)
+[Artigo 170.º — Diligências subsequentes](artigo-0170.md)
 
-[Artigo 171.º — (Conversão)](artigo-0171.md)
+[Artigo 171.º — Averiguação dos pressupostos da dispensa do consentimento](artigo-0171.md)
 
-[Artigo 172.º — Revogação e revisão](artigo-0172.md)
+[Artigo 172.º — Sentença](artigo-0172.md)
 
-[Artigo 173.º — Carácter urgente](artigo-0173.md)
+[Artigo 173.º — Conversão](artigo-0173.md)
+
+[Artigo 173.º-A — Revogação e revisão](artigo-0173-a.md)
+
+[Artigo 173.º-B — Carácter secreto](artigo-0173-b.md)
+
+[Artigo 173.º-C — Consulta e notificações no processo](artigo-0173-c.md)
+
+[Artigo 173.º-D — Carácter urgente](artigo-0173-d.md)
+
+[Artigo 173.º-E — Averbamento](artigo-0173-e.md)
+
+[Artigo 173.º-F — Prejudicialidade](artigo-0173-f.md)
 
 #### Secção II — Regulação do exercício do poder paternal e resolução de questões a este respeitantes
 

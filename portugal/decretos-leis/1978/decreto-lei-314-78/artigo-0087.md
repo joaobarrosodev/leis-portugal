@@ -15,3 +15,5 @@ e) Elaborar e submeter a apreciação superior o relatório anual de actividades
 f) Executar e fazer executar as disposições legais relativas à organização e ao funcionamento do centro e as deliberações tomadas pelos respectivos órgãos;
 
 g) Executar as funções que lhe sejam conferidas por lei ou pelo regulamento interno e as que, devendo ser prosseguidas pelo centro, não pertençam a outros órgãos.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

@@ -3,3 +3,5 @@
 1 - O pessoal dos estabelecimentos administrados em regime de cooperação que, por acordo, for mantido ao serviço continua a gozar dos direitos e garantias que a lei lhe confere.
 
 2 - O pessoal que não continuar ao serviço nos próprios estabelecimentos será afectado a outros estabelecimentos, por despacho do Ministro da Justiça.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

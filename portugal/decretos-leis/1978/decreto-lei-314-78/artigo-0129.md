@@ -1,3 +1,5 @@
 ###### Artigo 129.º — (Disposições subsidiárias)
 
 Aos estabelecimentos previstos nesta secção aplicam-se os artigos 114.º a 116.º e 119.º
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

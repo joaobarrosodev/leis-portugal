@@ -5,3 +5,5 @@ Ao conselho pedagógico incumbe:
 a) Pronunciar-se sobre as actividades dos serviços técnicos, respectivos programas e horários e sobre os inquéritos e estudos psico-sociais realizados;
 
 b) Efectuar o diagnóstico e o prognóstico de cada caso e elaborar a respectiva proposta de tratamento.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

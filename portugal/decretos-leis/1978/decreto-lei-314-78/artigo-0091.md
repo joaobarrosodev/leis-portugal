@@ -3,3 +3,5 @@
 1 - A comissão de protecção é constituída pelo director, pelo psicólogo, por um curador junto do tribunal de menores com jurisdição na área do centro, por um representante dos serviços de menores do Ministério dos Assuntos Sociais e por um representante do Ministério da Educação e Cultura.
 
 2 - Os representantes dos Ministérios serão designados pelos respectivos Ministros por períodos de dois anos, renováveis.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)

@@ -3,3 +3,5 @@
 1 - A direcção dos estabelecimentos de reeducação pode autorizar os menores a visitar as famílias nos fins-de-semana, nos períodos das férias escolares do Natal, Páscoa e Verão e quando razões ponderosas o justifiquem.
 
 2 - As visitas são concedidas de harmonia com as circunstâncias particulares de cada caso e cuidadosamente ponderadas nas suas consequências para o menor.
+
+> Revogado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 58/95 - Diário da República n.º 77/1995, Série I-A de 1995-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313)
