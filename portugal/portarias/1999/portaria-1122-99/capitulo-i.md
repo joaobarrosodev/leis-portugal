@@ -28,9 +28,21 @@ a) Encontrarem-se regularmente constituídas à data de apresentação da candid
 
 b) Terem a sua situação regularizada perante a administração fiscal e a segurança social;
 
-c) Respeitarem os requisitos aplicáveis de pequena e média empresa (PME), nos termos definidos pela recomendação da Comissão Europeia de 3 de Abril de 1996;
+c) Não se encontrarem em situação de incumprimento no que respeita a apoios comunitários ou nacionais, independentemente da sua natureza e objectivos, designadamente os concedidos pelo Instituto do Emprego e Formação Profissional (IEFP), pelos gestores de intervenções operacionais ou por entidades gestoras de regimes de incentivos;
 
-d) Disporem de contabilidade organizada de acordo com o Plano Oficial de Contabilidade (POC) ou comprometerem-se a proceder à respectiva adaptação em conformidade com aquele Plano até à data de assinatura do contrato de concessão de incentivos.
+d) Não se encontrarem em situação de não pagamento pontual da retribuição devida aos seus trabalhadores;
+
+e) Cumprir as disposições, de natureza legal ou convencional, aplicáveis ao trabalho de menores e à não discriminação no trabalho e no emprego, nomeadamente em função do sexo;
+
+f) Cumprir as condições ambientais e de higiene e segurança no trabalho, designadamente as obrigações previstas no Decreto-Lei n.º109/2000, de 30 de Junho;
+
+g) Respeitarem os requisitos aplicáveis de pequena e média empresa (PME), nos termos definidos pela recomendação da Comissão Europeia de 3 de Abril de 1996;
+
+h) Disporem de contabilidade organizada de acordo com o Plano Oficial de Contabilidade (POC) ou comprometerem-se a proceder à respectiva adaptação em conformidade com aquele Plano até à data de assinatura do contrato de concessão de incentivos.
+
+i) Terem a situação económico-financeira equilibrada.
+
+> Alterado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
 
 4.º
 
@@ -78,13 +90,25 @@ b) Não ter sido iniciada a respectiva execução, à data de apresentação da 
 
 c) Assegurar a manutenção ou criação líquida de postos de trabalho, aferida pela diferença entre o número total de trabalhadores vinculados à entidade antes de ter sido dado início à execução do projecto e 12 meses após a celebração do contrato de concessão de incentivos;
 
-d) Ter viabilidade económico-financeira.
+d) Encontrar-se garantida a manutenção da respectiva localização por período não inferior a quatro anos, contado a partir da data de assinatura do contrato de concessão de incentivos;
+
+e) Ter viabilidade económico-financeira.
+
+> Alterado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
 
 4 - A data de início do projecto, nos termos do disposto na alínea b) do n.º 3, é determinada considerando, para o efeito, a data da factura mais antiga relativa a investimentos elegíveis em activos corpóreos.
 
-5 - O projecto deve ser executado no prazo de um ano a contar a partir da data de assinatura do contrato de concessão de incentivos.
+5 - O projecto deve ser executado, na sua totalidade, no prazo de um ano contado a partir da data de assinatura do contrato de concessão de incentivos.
 
-6 - Para efeitos do disposto na alínea c) do n.º 3, o número total de postos de trabalho existentes antes de se ter dado início ao projecto corresponde ao nível mais elevado verificado durante os meses de Janeiro, Julho e Dezembro do ano anterior ou do mês anterior ao da realização do investimento ou do mês anterior ao da apresentação da candidatura, caso não tenha havido lugar ao início do projecto.
+> Alterado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
+
+6 - Para efeitos do disposto na alínea c) do n.º 3, o número total de postos de trabalho existentes antes de se ter dado início ao projecto corresponde ao nível mais elevado verificado durante os meses de Janeiro, Julho e Dezembro do ano anterior e do mês anterior ao da realização do investimento ou do mês anterior ao da apresentação da candidatura, caso não tenha havido lugar ao início do projecto.
+
+> Alterado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
+
+7 - Nos casos em que a actividade principal do promotor seja de natureza essencialmente sazonal, os acréscimos no volume de emprego, que decorram manifestamente de necessidades sazonais de mão-de-obra, podem não ser considerados, por determinação, devidamente fundamentada, da unidade de gestão do FAIA.
+
+> Aditado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
 
 7.º
 
@@ -106,11 +130,15 @@ f) Equipamento social;
 
 g) Equipamento destinado à protecção do ambiente e ao cumprimento de normas específicas de exercício da actividade;
 
-h) Material de carga e transporte;
+h) Outro imobilizado corpóreo;
 
-i) Formação profissional;
+i) Material de carga e transporte;
 
-j) Estudos e projectos, desde que não hajam sido realizados há mais de um ano em relação à data de apresentação da candidatura e se encontrem directamente ligados à realização do investimento.
+j) Formação profissional;
+
+k) Estudos e projectos, desde que não hajam sido realizados há mais de um ano em relação à data de apresentação da candidatura e se encontrem directamente ligados à realização do investimento.
+
+> Alterado pelo/a [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), publicado em 2001-06-28.
 
 2 - As despesas elegíveis previstas no número anterior serão consideradas até aos seguintes limites máximos em termos de investimento elegível:
 
