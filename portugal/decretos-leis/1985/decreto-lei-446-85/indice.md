@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Cláusulas contratuais gerais](artigo-0001.md)
+[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — (Forma, extensão, conteúdo e autoria)](artigo-0002.md)
 
@@ -68,7 +68,7 @@
 
 [Artigo 22.º — Cláusulas relativamente proibidas](artigo-0022.md)
 
-[Artigo 23.º — Limitação do efeito da escolha da lei](artigo-0023.md)
+[Artigo 23.º — Direito aplicável](artigo-0023.md)
 
 ### Capítulo VI — Disposições processuais
 
