@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia da Madalena, município de Tomar, com uma área de 2891,6250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia da Madalena, município de Tomar, com a área de 2081,3840 ha.
+
+> Alterado pelo/a [Portaria n.º 485/98](https://diariodarepublica.pt/dr/detalhe/portaria/485-1998-435197), publicado em 1998-08-07.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 485/98](https://diariodarepublica.pt/dr/detalhe/portaria/485-1998-435197), publicado em 1998-08-07.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caçadores da Freguesia da Madalena (registo na Direcção-Geral das Florestas n.º 3.1060.91), com sede na Madalena, Porto da Laje, Tomar, a zona de caça associativa da Madalena (processo n.º 1250 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00160017.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/08/181b00/38233823.pdf)
