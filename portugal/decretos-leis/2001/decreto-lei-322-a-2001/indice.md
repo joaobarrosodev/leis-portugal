@@ -14,6 +14,12 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Artigo 7.º — Isenções e reduções emolumentares](artigo-0007.md)
+
+[Artigo 8.º — Actos gratuitos](artigo-0008.md)
+
+[Artigo 9.º — Aplicação da lei no tempo](artigo-0009.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — REGULAMENTO EMOLUMENTAR DOS REGISTOS E NOTARIADO
@@ -28,7 +34,7 @@
 
 [Artigo 4.º — Isenções e reduções emolumentares](anexo/artigo-0004.md)
 
-[Artigo 5.º — Normas de interpretação](anexo/artigo-0005.md)
+[Artigo 5.º — Interpretação e integração de lacunas](anexo/artigo-0005.md)
 
 [Artigo 6.º — Publicidade](anexo/artigo-0006.md)
 
@@ -40,7 +46,7 @@
 
 [Artigo 8.º — Preparos](anexo/artigo-0008.md)
 
-[Artigo 9.º — Emolumentos pessoais](anexo/artigo-0009.md)
+[Artigo 9.º — Emolumentos pessoais e outros encargos](anexo/artigo-0009.md)
 
 #### Secção II — Actos de registo civil e da nacionalidade
 
@@ -66,7 +72,19 @@
 
 [Artigo 16.º — Actos gratuitos](anexo/artigo-0016.md)
 
-#### Secção VII — Actos de identificação civil
+#### Secção VII — Actos de registo nacional de pessoas colectivas
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
+
+[Artigo 16.º-A — Actos gratuitos](anexo/artigo-0016-a.md)
+
+#### Secção VIII — Actos de registo de automóveis
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
+
+[Artigo 16.º-B — Actos gratuitos](anexo/artigo-0016-b.md)
+
+#### Secção IX — Actos de identificação civil
 
 [Artigo 17.º — Actos gratuitos](anexo/artigo-0017.md)
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-12-14 | Decreto-Lei n.º 322-A/2001 |
 | 2003-01-01 | Lei n.º 32-B/2002 |
+| 2003-09-22 | Declaração de Rectificação n.º 11-I/2003 e mais 1 ato |
