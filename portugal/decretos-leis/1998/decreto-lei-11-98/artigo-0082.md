@@ -13,3 +13,5 @@ Exceptuam-se os exames de sexologia forense, que são realizados, sempre que pos
 5 - Aos médicos contratados para o exercício de funções periciais é aplicável o disposto no artigo 42.º, n.º 2.
 
 6 - Aos médicos contratados para o exercício de funções periciais é correspondentemente aplicável o disposto nos artigos 45.º, n.º 1, e 52.º, n.º 1, alínea c).
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 45/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519), em vigor a partir de 2004-08-20

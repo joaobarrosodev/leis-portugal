@@ -13,3 +13,5 @@ c) Forma de contactar cada perito durante o respectivo período de disponibilida
 3 - Os peritos constantes da escala prevista no n.º 1 têm, pela disponibilidade permanente, direito a um acréscimo salarial mensal de 20% sobre o vencimento base da categoria de assistente de medicina legal, o qual não é cumulável com a remuneração eventualmente devida por actos individualmente praticados nem com a remuneração por trabalho extraordinário ou em dias de descanso semanal, descanso complementar e feriados.
 
 4 - Excepcionalmente, sempre que se verificar o impedimento de todos os peritos, pode a autoridade judiciária nomear médico de reconhecida competência para a realização dos actos periciais urgentes.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 45/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519), em vigor a partir de 2004-08-20

@@ -9,3 +9,5 @@ a) Comunicar o facto, no mais curto prazo, à autoridade judiciária competente,
 b) Assegurar a permanência do corpo em local apropriado e providenciar pela preservação dos vestígios que importe examinar.
 
 2 - O modelo do boletim de informação clínica a que se refere o n.º 1, alínea a), é aprovado por portaria conjunta dos Ministros da Administração Interna, da Justiça e da Saúde.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 45/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519), em vigor a partir de 2004-08-20

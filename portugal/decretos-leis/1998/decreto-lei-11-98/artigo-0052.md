@@ -21,3 +21,5 @@ b) Por determinação da autoridade judiciária competente.
 4 - Para o efeito dos dois números anteriores, as entidades policiais podem requisitar a colaboração dos bombeiros, dos serviços médico-legais ou dos serviços de saúde.
 
 5 - As despesas inerentes são satisfeitas pelo Cofre Geral dos Tribunais, através da sua delegação junto do tribunal territorialmente competente, e valem como custas do processo.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 45/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519), em vigor a partir de 2004-08-20

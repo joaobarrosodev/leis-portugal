@@ -7,3 +7,5 @@
 3 - Compete à autoridade judiciária autorizar a remoção do corpo com vista à realização da autópsia médico-legal.
 
 4 - As remoções efectuadas nas condições previstas no número anterior não estão sujeitas a averbamento nos assentos de óbito nem a licenças ou a taxas especiais.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 45/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519), em vigor a partir de 2004-08-20
