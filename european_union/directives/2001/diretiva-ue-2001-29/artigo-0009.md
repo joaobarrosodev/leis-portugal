@@ -1,0 +1,3 @@
+###### Artigo 9.º — Continuação da aplicação de outras disposições legais
+
+O disposto na presente directiva não prejudica as disposições relativas nomeadamente às patentes, marcas registadas, modelos de utilidade, topografias de produtos semi-condutores, caracteres tipográficos, acesso condicionado, acesso ao cabo de serviços de radiodifusão, protecção dos bens pertencentes ao património nacional, requisitos de depósito legal, legislação sobre acordos, decisões ou práticas concertadas entre empresas e concorrência desleal, segredo comercial, segurança, confidencialidade, protecção dos dados pessoais e da vida privada, acesso aos documentos públicos e o direito contratual.
