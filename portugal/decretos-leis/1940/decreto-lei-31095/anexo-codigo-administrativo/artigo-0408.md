@@ -10,7 +10,7 @@
 
 5.º Conceder passaportes nos termos das leis e regulamentos, visar os que para êsse fim lhe forem apresentados, depois de informados pela secretaria, e tomar providências para obstar à emigração clandestina;
 
-6.º Providenciar sôbre lotarias e rifas autorizadas pelo Govêrno, casas públicas de jôgo, hotéis, hospedarias, estalagens, pensões, botequins e semelhantes;
+6.º (Revogado);
 
 7.º Providenciar sôbre músicos ambulantes e filarmónicas, fogueiras e fogos de artifício;
 
@@ -49,6 +49,10 @@
 § 6.º As competências do governador civil previstas nos §§ 2.º a 5.º são delegáveis nos termos gerais.
 
 § 7.º Os regulamentos carecem de ratificação do Governo e serão publicados no Diário da República, entrando em vigor nos prazos fixados para a vigência das leis, se eles próprios não fixarem outros.
+
+> Nota: [Artigo 16.º, Decreto-Lei n.º 215/87 - Diário da República n.º 123/1987, Série I de 1987-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775) A ratificação dos regulamentos de polícia a que se refere o § 7.º do artigo 408.º do Código Administrativo, na redacção que lhe foi dada pelo Decreto-Lei n.º 103/84, de 30 de Março, é efectuada por despacho do Ministro da Administração cuja competência poderá ser delegada.
+
+> Alterado pelo/a Artigo 81.º do/a [Decreto-Lei n.º 167/97 - Diário da República n.º 152/1997, Série I-A de 1997-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-1997-156001), em vigor a partir de 1997-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 103/84 - Diário da República n.º 76/1984, Série I de 1984-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-1984-661737)
 
