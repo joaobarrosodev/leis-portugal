@@ -16,7 +16,7 @@ f) As sociedades gestoras de patrimónios;
 
 g) As sociedades de desenvolvimento regional;
 
-h) As sociedades de capital de risco;
+h) [Revogada.]
 
 i) As agências de câmbios;
 
@@ -29,5 +29,7 @@ l) Outras empresas que sejam como tal qualificadas pela lei.
 3 - Para os efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros e as sociedades gestoras de fundos de pensões.
 
 4 - Rege-se por legislação especial a actividade das casas de penhores.
+
+> Alterado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 319/2002 - Diário da República n.º 300/2002, Série I-A de 2002-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-2002-391198), em vigor a partir de 2003-01-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
