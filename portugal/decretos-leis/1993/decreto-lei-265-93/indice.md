@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 ## Estatuto dos Militares da Guarda Nacional Republicana
 
 ## Título I — Parte comum
@@ -91,6 +93,10 @@
 [Artigo 20.º — Detenção e prisão](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0020.md)
 
 [Artigo 21.º — Transporte e alojamento](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0021.md)
+
+[Artigo 21.º-A — Alojamento](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0021-a.md)
+
+[Artigo 21.º-B — Inexistência do direito a suplemento de residência](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0021-b.md)
 
 [Artigo 22.º — Outros direitos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0022.md)
 
