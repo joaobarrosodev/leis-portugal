@@ -10,4 +10,6 @@ c) Com a pena de multa de 10000$00 a 60000$00, as infracções do disposto nos a
 
 d) Com a pena de muita de 1000$00 a 10000$00 e a perda do produto, as infracções do disposto no artigo 17.º
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 58/84 - Diário da República n.º 44/1984, Série I de 1984-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498), em vigor a partir de 1984-05-21
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 61/79 - Diário da República n.º 216/1979, Série I de 1979-09-18](https://diariodarepublica.pt/dr/detalhe/lei/61-1979-369838), em vigor a partir de 1979-09-23
