@@ -11,3 +11,5 @@
 [Artigo 4.º — Meios de identificação](artigo-0004.md)
 
 [Artigo 5.º — Normas processuais penais](artigo-0005.md)
+
+[Assinatura](assinatura.md)
