@@ -1,11 +1,5 @@
-###### ARTIGO 49.º — (Empréstimos)
+###### Artigo 49.º — (Empréstimos)
 
-A contratação e aplicação de empréstimos obedecerá às seguintes condições:
+(Revogado.)
 
-a) Nenhum empréstimo poderá ser contraído sem prévia aprovação dos projectos, orçamentos e planos de financiamento da obra ou serviço a que se destina;
-
-b) Os encargos com amortizações e juros não poderão exceder 25% das receitas ordinárias totais, salvo os destinados a custear serviços que possam autofinanciar-se;
-
-c) Para pagamento de juros e amortizações, as respectivas verbas serão discriminadas em nota anexa ao orçamento;
-
-d) O produto dos empréstimos não poderá ter aplicação diferente daquela para que forem contraídos.
+> Alterado pelo/a [Lei n.º 1/79](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), publicado em 1979-01-02.
