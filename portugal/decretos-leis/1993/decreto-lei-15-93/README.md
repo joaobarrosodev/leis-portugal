@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-02-25 | Decreto-Lei n.º 69/2001 |
 | 2001-08-30 | Lei n.º 101/2001 e mais 1 ato |
 | 2002-01-01 | Decreto-Lei n.º 323/2001 |
+| 2003-01-16 | Lei n.º 3/2003 |
