@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-08-30 | Decreto Legislativo Regional n.º 16/89/A |
+| 2000-06-22 | Decreto Legislativo Regional n.º 16/2000/A |
