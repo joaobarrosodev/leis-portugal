@@ -41,3 +41,5 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 32/2002, de 20 de Dezembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-G/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-g-2003-647727), em vigor a partir de 2003-10-01
