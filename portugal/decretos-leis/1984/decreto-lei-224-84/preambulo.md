@@ -38,6 +38,8 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a [Portaria n.º 38/2002 - Diário da República n.º 8/2002, Série I-B de 2002-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/38-2002-585180), em vigor a partir de 2002-01-15
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 322-A/2001 - Diário da República n.º 288/2001, Suplemento n.º 1, Série I-A de 2001-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632), em vigor a partir de 2002-01-01
