@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1977-08-10 | Decreto Regulamentar n.º 48/77 |
 | 1979-02-14 | Decreto n.º 14/79 |
 | 1980-09-24 | Decreto n.º 85/80 |
+| 1981-06-30 | Portaria n.º 509/81 |
