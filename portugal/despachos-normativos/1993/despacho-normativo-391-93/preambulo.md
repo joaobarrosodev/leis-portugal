@@ -1,4 +1,6 @@
-Considerando que em 29 de Maio de 1993 cessou a comissão de serviço da licenciada Áurea Bebiano e Moura, à data chefe de divisão na extinta Direcção-Geral da Qualidade do Ambiente;
+Considerando que em 29 de Maio de 1993 cessou a comissão de serviço da licenciada Áurea Bebiano Costa e Moura, à data chefe de divisão na extinta Direcção-Geral da Qualidade do Ambiente;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 265/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/265-1993-151483), publicado em 1993-12-31.
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, na redacção que lhe foi dada pelo artigo 1.º daquele diploma:
 
