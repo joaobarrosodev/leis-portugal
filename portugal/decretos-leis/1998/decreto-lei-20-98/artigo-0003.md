@@ -4,6 +4,10 @@ O produto das coimas aplicadas nos termos do presente diploma reverte a favor da
 
 a) 60% para o Estado;
 
-b) 30% para a Direcção-Geral das Florestas ou, nos casos previstos no n.º 2 do artigo 2.º, para o ICN;
+b) 20% para a Direcção-Geral das Florestas ou, nos casos previstos no n.º 2 do artigo 2.º, para o ICN;
 
-c) 10% para a entidade autuante.
+c) 10% para a entidade instrutora;
+
+d) 10% para a entidade autuante.
+
+> Alterado pelo/a [Decreto-Lei n.º 253/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-1998-438175), publicado em 1998-08-11.
