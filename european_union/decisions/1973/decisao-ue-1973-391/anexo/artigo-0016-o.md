@@ -1,0 +1,5 @@
+###### Artigo 16o
+
+Um Estado-membro pode perguntar a um outro Estado-membro se tem conhecimento de uma operação que não foi objecto até esse momento de consulta e, nomeadamente, das condições de crédito apresentados por um exportador ou por uma instituição financeira. Se não for dada resposta a estes pedidos de precisões no prazo de sete dias-calendário o Estado-membro requerente pode considerar que o Estado-membro consultado tem conhecimento do assunto e que as condições de crédito apresentadas são tidas como existentes. O Estado-membro requerente pode fazer uma consulta nos termos do procedimento previsto no titulo I, referindo expressamente que aquela se fundamenta numa situação concorrencial tida como adquirida.
+
+Se já tiver sido feita uma consulta por um Estado-membro e se um outro Estado-membro chamado a dar o seu apoio à mesma operação consultar o primeiro sobre a sua posição definitiva, a falta de resposta a tal consulta no termo do prazo de cinco dias úteis permite que o Estado-membro requerente considere que o Estado-membro consultado apoiou a operação nas condições indicadas na consulta.
