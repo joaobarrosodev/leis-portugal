@@ -34,6 +34,8 @@
 
 [Artigo 16.º](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTOS DA RNIP - RODOVIÁRIA NACIONAL, INVESTIMENTOS E PARTICIPAÇÕES, S. A.](anexo-i/anexo.md)
 
 ### Capítulo I — Denominação, duração, sede e objecto

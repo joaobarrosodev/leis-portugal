@@ -19,5 +19,3 @@ Foi ouvida a comissão de trabalhadores.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 10.º, Decreto-Lei n.º 309/94 - Diário da República n.º 293/1994, Série I-A de 1994-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-1994-571603) É extinta a RNIP - Rodoviária Nacional, Investimentos e Participações, SGPS, SA.
