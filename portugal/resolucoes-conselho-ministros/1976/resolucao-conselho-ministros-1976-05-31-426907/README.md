@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-05-31 | Resolução do Conselho de Ministros |
+| 1976-06-18 | Declaração |
