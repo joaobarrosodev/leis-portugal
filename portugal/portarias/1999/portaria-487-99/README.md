@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-06 | Portaria n.º 487/99 |
+| 1999-12-12 | Portaria n.º 1066/99 |
