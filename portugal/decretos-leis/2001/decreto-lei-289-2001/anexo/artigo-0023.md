@@ -26,14 +26,16 @@ k) Até três individualidades de reconhecida idoneidade, independência e compe
 
 2 - Os membros referidos nas alíneas anteriores serão designados:
 
-a) Nos casos referidos nas alíneas b) e c), pelas entidades que representam;
+a) Nos casos referidos nas alíneas b) a e), pelas entidades que representam;
 
-b) Nos casos referidos nas alíneas e) a g), pelas respectivas associações, excepto quando não exista acordo quanto ao representante, caso em que a designação será feita pelo conselho directivo do ISP de entre aqueles que lhe sejam indicados pelas associações;
+b) Nos casos referidos nas alíneas g) a j), pelas respectivas associações, excepto quando não exista acordo quanto ao representante, caso em que a designação será feita pelo conselho directivo do ISP de entre aqueles que lhe sejam indicados pelas associações;
 
-c) No caso da alínea h), por despacho do Ministro das Finanças.
+c) No caso da alínea k), por despacho do Ministro das Finanças.
 
 3 - O presidente do conselho consultivo designa o membro que o substituirá na sua falta ou impedimento.
 
 4 - Cada um dos membros do conselho consultivo tem um mandato de três anos e pode ser substituído, até ao termo do mandato, pela entidade que o designou.
 
 5 - Os membros do conselho consultivo podem ser remunerados através de senhas de presença, de montante a definir por despacho do Ministro das Finanças, sob proposta do conselho directivo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 20-AQ/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-aq-2001-203231), produz efeitos a partir de 2001-11-21

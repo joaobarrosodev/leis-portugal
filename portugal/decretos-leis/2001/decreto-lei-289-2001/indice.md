@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DO INSTITUTO DE SEGUROS DE PORTUGAL
 
 ### Capítulo I — Da denominação, natureza, regime e sede
