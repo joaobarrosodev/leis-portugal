@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-04-12 | Decreto n.º 17/97 |
+| 1997-11-29 | Declaração de Rectificação n.º 21-C/97 |
