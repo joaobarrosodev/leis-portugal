@@ -10,4 +10,6 @@ c) Tipos C e E - 150 mil euros;
 
 d) Tipo D - 4 milhões de euros;
 
-e) Tipo F - 10 milhões de euros.
+e) Tipo F - 15 milhões de euros.
+
+> Alterado pelo/a [Portaria n.º 678/2004](https://diariodarepublica.pt/dr/detalhe/portaria/678-2004-272609), publicado em 2004-06-19.

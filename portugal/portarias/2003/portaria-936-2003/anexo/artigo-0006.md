@@ -32,6 +32,8 @@ ii) Outras entidades com particular vocação e experiência na gestão, desenvo
 
 iii) Organismos da administração central;
 
-e) Projectos do tipo F - organismos da administração central.
+e) Projectos do tipo F - sociedade gestora do Fundo de Contragarantia Mútuo.
 
 2 - Podem, ainda, beneficiar de ajudas no âmbito de projectos tipo B os proprietários de prédios rústicos ou de prédios urbanos integrados nos prédios mistos em que aqueles se integrem, que permutem esse prédios por unidades de participação do fundo imobiliário.
+
+> Alterado pelo/a [Portaria n.º 678/2004](https://diariodarepublica.pt/dr/detalhe/portaria/678-2004-272609), publicado em 2004-06-19.
