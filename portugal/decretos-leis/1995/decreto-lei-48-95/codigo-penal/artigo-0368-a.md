@@ -2,7 +2,7 @@
 
 1 - Para efeitos do disposto nos números seguintes, consideram-se vantagens os bens provenientes da prática, sob qualquer forma de comparticipação, dos factos ilícitos típicos de lenocínio, abuso sexual de crianças ou de menores dependentes, extorsão, tráfico de estupefacientes e substâncias psicotrópicas, tráfico de armas, tráfico de órgãos ou tecidos humanos, tráfico de espécies protegidas, fraude fiscal, tráfico de influência, corrupção e demais infracções referidas no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro, e dos factos ilícitos típicos puníveis com pena de prisão de duração mínima superior a 6 meses ou de duração máxima superior a 5 anos, assim como os bens que com eles se obtenham.
 
-2 - Quem converter, transferir, auxiliar ou facilitar alguma operação de conversão ou transferência de vantagens, por si ou por terceiro, directa ou indirectamente, com o fim de dissimular a sua origem ilícita, ou de evitar que o autor ou participante dessas infracções seja criminalmente perseguido ou submetido a uma reacção criminal, é punido com pena de prisão de 2 a 12 anos.
+2 - Quem converter, transferir, auxiliar ou facilitar alguma operação de conversão ou transferência de vantagens, obtidas por si ou por terceiro, directa ou indirectamente, com o fim de dissimular a sua origem ilícita, ou de evitar que o autor ou participante dessas infracções seja criminalmente perseguido ou submetido a uma reacção criminal, é punido com pena de prisão de 2 a 12 anos.
 
 3 - Na mesma pena incorre quem ocultar ou dissimular a verdadeira natureza, origem, localização, disposição, movimentação ou titularidade das vantagens, ou os direitos a ela relativos.
 
@@ -19,5 +19,7 @@
 9 - A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura dos responsáveis pela prática dos factos ilícitos típicos de onde provêm as vantagens.
 
 10 - A pena aplicada nos termos dos números anteriores não pode ser superior ao limite máximo da pena mais elevada de entre as previstas para os factos ilícitos típicos de onde provêm as vantagens.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 45/2004 - Diário da República n.º 132/2004, Série I-A de 2004-06-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/45-2004-277845), em vigor a partir de 2004-04-01
 
 > Aditado pelo/a Artigo 53.º do/a [Lei n.º 11/2004 - Diário da República n.º 74/2004, Série I-A de 2004-03-27](https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422), em vigor a partir de 2004-04-01

@@ -21,3 +21,5 @@ h) Subtracção ou destruição injustificadas de bens patrimoniais de grande va
 é punido com pena de prisão de 10 a 20 anos.
 
 2 - A pena é agravada de um quarto nos seus limites mínimo e máximo quando os actos referidos no número anterior forem praticados sobre membros de instituição humanitária.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 31/2004 - Diário da República n.º 171/2004, Série I-A de 2004-07-22](https://diariodarepublica.pt/dr/detalhe/lei/31-2004-507438), em vigor a partir de 2004-08-21

@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-12-22 | Decreto-Lei n.º 323/2001 |
 | 2003-08-27 | Lei n.º 52/2003 |
 | 2004-04-01 | Declaração de Rectificação n.º 45/2004 e mais 1 ato |
+| 2004-08-21 | Lei n.º 31/2004 |
