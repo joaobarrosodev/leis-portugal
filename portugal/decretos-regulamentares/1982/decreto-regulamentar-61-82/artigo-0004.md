@@ -50,7 +50,7 @@ a) Às categorias de operário de 1.ª classe, por progressão;
 
 b) Às categorias de capataz, por concurso de prestação de provas;
 
-c) Às categorias de encarregado, de entre os operários das categorias previstas no n.º 1 do artigo 13.º do Decreto-Lei n.º 271/71, de 26 de Setembro, por concurso de prestação de provas.
+c) Às categorias de encarregado, de entre os operários das categorias previstas no n.º 1 do artigo 13.º do Decreto-Lei n.º 271/81, de 26 de Setembro, por concurso de prestação de provas.
 
 10 - O recrutamento para ingresso na carreira de alimentação (cozinha) far-se-á por concurso de prestação de provas.
 
@@ -161,3 +161,5 @@ b) Às categorias de encarregado, por escolha de entre os contínuos, guardas e 
 37 - O recrutamento para ingresso na carreira de motorista de embarcações salva-vidas far-se-á na modalidade estabelecida por despacho dos respectivos CEMs.
 
 38 - O acesso na carreira referida no número anterior far-se-á, à categoria de 1.ª classe, por progressão.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 251/1982, Série I de 1982-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-378170), em vigor a partir de 1982-10-29

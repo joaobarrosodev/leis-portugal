@@ -17,3 +17,5 @@
 [Artigo 7.º — (Competência)](artigo-0007.md)
 
 [Artigo 8.º — (Disposições transitórias)](artigo-0008.md)
+
+[Assinatura](assinatura.md)
