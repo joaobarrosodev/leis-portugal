@@ -6,6 +6,28 @@
 
 [Artigo 2.º — Norma revogatória](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — ESTATUTO DOS FUNCIONÁRIOS DE JUSTIÇA
+
+## Parte I — Pessoal
+
+### Capítulo I — Funcionários de justiça
+
+[Artigo 1.º — Definição](anexo/artigo-0001.md)
+
+[Artigo 2.º — Grupos de pessoal](anexo/artigo-0002.md)
+
+[Artigo 3.º — Pessoal oficial de justiça](anexo/artigo-0003.md)
+
+[Artigo 4.º — Pessoal técnico-profissional de arquivo](anexo/artigo-0004.md)
+
+[Artigo 5.º — Pessoal auxiliar](anexo/artigo-0005.md)
+
+[Artigo 6.º — Conteúdos funcionais](anexo/artigo-0006.md)
+
+### Capítulo II — Preenchimento de lugares das carreiras de oficial de justiça
+
 #### Secção I — Requisitos
 
 ##### Subsecção I — Requisitos de ingresso
@@ -52,19 +74,19 @@
 
 [Artigo 22.º — Regulamento](anexo/artigo-0022.md)
 
-[Artigo 23.º — Procedimento supletivo de admissão](anexo/artigo-0023.md)
+[Artigo 23.º — Curso de habilitação](anexo/artigo-0023.md)
 
 [Artigo 24.º — Prova de aptidão](anexo/artigo-0024.md)
 
 [Artigo 25.º — Publicitação](anexo/artigo-0025.md)
 
-[Artigo 26.º — Colocação no estágio](anexo/artigo-0026.md)
+[Artigo 26.º — Colocação na fase de formação](anexo/artigo-0026.md)
 
-[Artigo 27.º — Duração do estágio](anexo/artigo-0027.md)
+[Artigo 27.º — Duração da fase de formação](anexo/artigo-0027.md)
 
-[Artigo 28.º — Realização e matérias ministradas no estágio](anexo/artigo-0028.md)
+[Artigo 28.º — Realização e matérias ministradas na fase de formação](anexo/artigo-0028.md)
 
-[Artigo 29.º — Conclusão do estágio](anexo/artigo-0029.md)
+[Artigo 29.º — Conclusão da fase de formação](anexo/artigo-0029.md)
 
 [Artigo 30.º — Prova final](anexo/artigo-0030.md)
 
@@ -124,11 +146,15 @@
 
 [Artigo 50.º — Cessação de funções](anexo/artigo-0050.md)
 
+### Capítulo III — Disponibilidade, supranumerários e licenças
+
 [Artigo 51.º — Disponibilidade](anexo/artigo-0051.md)
 
 [Artigo 52.º — Supranumerários](anexo/artigo-0052.md)
 
 [Artigo 53.º — Licenças](anexo/artigo-0053.md)
+
+### Capítulo IV — Comissão de serviço, requisição e destacamento
 
 [Artigo 54.º — Comissão de serviço](anexo/artigo-0054.md)
 
@@ -137,6 +163,8 @@
 [Artigo 56.º — Destacamento excepcional](anexo/artigo-0056.md)
 
 [Artigo 57.º — Restrições à mobilidade](anexo/artigo-0057.md)
+
+### Capítulo V — Direitos, deveres e incompatibilidades
 
 #### Secção I — Direitos
 
@@ -164,6 +192,8 @@
 
 [Artigo 67.º — Incompatibilidades](anexo/artigo-0067.md)
 
+### Capítulo VI — Classificações
+
 #### Secção I — Disposição geral
 
 [Artigo 68.º — Classificação dos funcionários de justiça](anexo/artigo-0068.md)
@@ -182,6 +212,8 @@
 
 [Artigo 74.º — Audiência prévia](anexo/artigo-0074.md)
 
+### Capítulo VII — Antiguidade
+
 [Artigo 75.º — Antiguidade na categoria](anexo/artigo-0075.md)
 
 [Artigo 76.º — Interinidade](anexo/artigo-0076.md)
@@ -191,6 +223,8 @@
 [Artigo 78.º — Reclamação](anexo/artigo-0078.md)
 
 [Artigo 79.º — Correcção oficiosa de erros materiais](anexo/artigo-0079.md)
+
+## Parte II — Estatuto remuneratório
 
 [Artigo 80.º — Escala salarial](anexo/artigo-0080.md)
 
@@ -210,9 +244,15 @@
 
 [Artigo 88.º — Suplementos](anexo/artigo-0088.md)
 
+## Parte III — Estatuto disciplinar
+
+### Capítulo I — Disposições gerais
+
 [Artigo 89.º — Responsabilidade disciplinar](anexo/artigo-0089.md)
 
 [Artigo 90.º — Infracção disciplinar](anexo/artigo-0090.md)
+
+### Capítulo II — Penas
 
 [Artigo 91.º — Suspensão](anexo/artigo-0091.md)
 
@@ -220,13 +260,21 @@
 
 [Artigo 93.º — Promoção de oficiais de justiça](anexo/artigo-0093.md)
 
-[Artigo 94.º — Competência para a instauração do processo](anexo/artigo-0094.md)
+### Capítulo III — Procedimento disciplinar
+
+[Artigo 94.º — Instauração e instrução do processo](anexo/artigo-0094.md)
 
 [Artigo 95.º — Autonomia do procedimento disciplinar](anexo/artigo-0095.md)
 
 [Artigo 96.º — Suspensão preventiva](anexo/artigo-0096.md)
 
 [Artigo 97.º — Nomeação de defensor](anexo/artigo-0097.md)
+
+[Artigo 97.º-A — Notificação da decisão](anexo/artigo-0097-a.md)
+
+## Parte IV — Conselho dos oficiais de justiça
+
+### Capítulo I — Noção, estrutura e organização
 
 [Artigo 98.º — Noção](anexo/artigo-0098.md)
 
@@ -254,6 +302,8 @@
 
 [Artigo 110.º — Estatuto dos vogais](anexo/artigo-0110.md)
 
+### Capítulo II — Competências e funcionamento
+
 [Artigo 111.º — Competência](anexo/artigo-0111.md)
 
 [Artigo 112.º — Delegação de poderes](anexo/artigo-0112.md)
@@ -268,15 +318,21 @@
 
 [Artigo 117.º — Distribuição de processos](anexo/artigo-0117.md)
 
-[Artigo 118.º — Impugnação administrativa](anexo/artigo-0118.md)
+### Capítulo III — Recursos
+
+[Artigo 118.º — Recursos](anexo/artigo-0118.md)
 
 [Artigo 119.º — Impugnação contenciosa](anexo/artigo-0119.md)
+
+### Capítulo IV — Serviços de inspecção
 
 [Artigo 120.º — Estrutura](anexo/artigo-0120.md)
 
 [Artigo 121.º — Competência](anexo/artigo-0121.md)
 
 [Artigo 122.º — Inspectores e secretários de inspecção](anexo/artigo-0122.md)
+
+## Parte V — Disposições finais e transitórias
 
 [Artigo 123.º — Regime supletivo](anexo/artigo-0123.md)
 
@@ -301,3 +357,7 @@
 [Artigo 133.º — Processo de admissão pendente](anexo/artigo-0133.md)
 
 [Artigo 134.º — Encargos](anexo/artigo-0134.md)
+
+[MAPA I](mapa-i/anexo.md)
+
+[MAPA II](mapa-ii/anexo.md)

@@ -1,13 +1,15 @@
 ###### Artigo 99.º — Composição
 
-1 - O Conselho dos Oficiais de Justiça é composto pelo director-geral dos Serviços Judiciários, que preside, e pelos seguintes vogais:
+O Conselho dos Oficiais de Justiça é composto pelo director-geral da Administração da Justiça, que preside, e pelos seguintes vogais:
 
-a) Dois designados pela Direcção-Geral dos Serviços Judiciários, sendo um oficial de justiça;
+a) Dois designados pelo director-geral da Administração da Justiça, um dos quais magistrado judicial, que exercerá as funções de vice-presidente;
 
 b) Um designado pelo Conselho Superior da Magistratura;
 
-c) Um designado pela Procuradoria-Geral da República;
+c) Um designado pelo Conselho Superior dos Tribunais Administrativos e Fiscais;
 
-d) Um oficial de justiça por cada distrito judicial, eleito pelos seus pares, e que à data do termo do prazo de apresentação das candidaturas preste serviço num tribunal sediado no distrito judicial pelo qual concorre.
+d) Um designado pela Procuradoria-Geral da República;
 
-2 - Um dos vogais a que se refere a alínea a) do número anterior exerce as funções de vice-presidente, por designação do presidente.
+e) Um oficial de justiça por cada distrito judicial, eleito pelos seus pares, e que à data do termo do prazo de apresentação das candidaturas preste serviço num tribunal sediado no distrito judicial pelo qual concorre.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2002-303195), em vigor a partir de 2002-04-17
