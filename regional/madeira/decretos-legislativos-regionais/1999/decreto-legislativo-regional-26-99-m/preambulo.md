@@ -1,0 +1,15 @@
+Regulamenta a gestão de documentos na posse dos serviços dos órgãos de governo da Região Autónoma da Madeira e organismos sob sua tutela.
+
+A inexistência de um regime que permita a gestão da documentação existente e produzida a nível dos serviços dos órgãos de governo da Região Autónoma da Madeira tem vindo a gerar situações de difícil sustentação, quer por razões de excessiva acumulação de documentos nos arquivos, já sobrelotados, quer ainda, vista a inexistência de critérios definidores da selecção dos mesmos, pela manutenção, em situação de paridade, de documentação com muito diverso nível de interesse; de resto, sem a existência de um regime que o permita e preveja não é efectuada a eliminação de documentos; o resultado: arquivos que abarrotam em espaços que, por força do vazio regulamentar, não têm hipóteses de ser libertados para dispor da documentação que de facto é necessário conservar.
+
+Prosseguindo na necessidade de criar normativos sobre a gestão de arquivos, tem o legislador a nível nacional aprovado regimes que procuram responder a estas questões, embora restem por aprovar os regulamentos que nesses diplomas se referem. Por essa razão, muitos serviços da administração central, directa e indirecta, continuam a manter as portarias que eram possibilitadas pelo [Decreto-Lei n.º 447/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/447-1988-356515), de 10 de Dezembro.
+
+Outros diplomas surgiram, preconizando, em vão, até ao presente, a aprovação de regulamentação sobre, designadamente, prazos de conservação de documentos, o último dos quais é o [Decreto-Lei n.º 16/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1993-584777), de 23 de Janeiro, diploma que fixa o regime geral dos arquivos e do património arquivístico. De acordo com o dito diploma legal, estabelece-se que venham a ser regulamentados os critérios de avaliação e de selecção, bem como os prazos de conservação e a forma de eliminação de documentos, regulamentação ainda inexistente.
+
+A recente constituição do Arquivo Regional da Madeira como órgão de gestão dos arquivos da Região Autónoma da Madeira, através do [Decreto Legislativo Regional n.º 9/98/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-1998-524042), de 22 de Maio, contribui para tornar oportuna a aprovação de critérios para a gestão da documentação dos serviços que compõem esta administração regional autónoma.
+
+Urge, portanto, regulamentar o regime geral dos arquivos e do património arquivístico, na parte relativa ao sistema de gestão de documentos na posse dos serviços dos órgãos de governo da Região Autónoma da Madeira, assim como as formas de incorporação no arquivo definitivo público regional.
+
+Assim:
+
+A Assembleia Legislativa Regional da Madeira decreta, ao abrigo da alínea d) do n.º 1 do artigo 227.º da Constituição da República, da alínea l) do n.º 1 do artigo 29.º da [Lei n.º 13/91](https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666), de 5 de Junho, e do n.º 2 do artigo 15.º e do artigo 16.º, ambos do [Decreto-Lei n.º 16/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1993-584777), de 23 de Janeiro, o seguinte:
