@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-07-01 | Resolução do Conselho de Ministros n.º 103/97 |
+| 1997-07-31 | Declaração de Rectificação n.º 14-L/97 |
