@@ -1,0 +1,7 @@
+###### Artigo 9.º — Medidas de inspecção e controlo
+
+1. Os Estados-Membros devem assegurar a realização de inspecções e a aplicação de outras medidas de controlo, incluindo colheitas de amostras e análises (qualitativas e quantitativas), se necessário, para garantir o cumprimento do disposto no presente regulamento. As medidas de inspecção e controlo podem também incluir a inspecção e controlo da detenção de um produto.
+
+2. Antes da aplicação dos artigos 1.o a 7.o, a Comissão deve, nos termos do n.o 3 do artigo 10.o, elaborar e publicar orientações técnicas sobre a colheita de amostras e a realização de análises a fim de facilitar uma abordagem coordenada para a aplicação do presente artigo. Ao elaborar estas orientações técnicas, a Comissão deve ter em conta os trabalhos das autoridades nacionais competentes, do comité referido no n.o 1 do artigo 58.o do Regulamento (CE) n.o 178/2002 e do Laboratório Comunitário de Referência instituído pelo Regulamento (CE) n.o 1829/2003.
+
+3. A fim de ajudar os Estados-Membros a cumprir os requisitos estabelecidos nos n.os 1 e 2, a Comissão deve assegurar a criação de um registo central a nível comunitário, contendo todas as informações sequenciais e material de referência disponíveis em relação aos OGM cuja colocação no mercado comunitário tenha sido autorizada. As autoridades competentes dos Estados-Membros devem ter acesso a tal registo. O registo deve incluir também, sempre que estejam disponíveis, informações relevantes sobre os OGM não autorizados na União Europeia.
