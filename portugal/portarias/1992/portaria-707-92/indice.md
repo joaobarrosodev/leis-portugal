@@ -88,6 +88,8 @@
 
 [Artigo 38.º — 2.ª fase da candidatura](artigo-0038.md)
 
+[Artigo 38.º-A — Par 0802 021](artigo-0038-a.md)
+
 ### CAPÍTULO VI — Matrícula e inscrição
 
 [Artigo 39.º — Matrícula e inscrição](artigo-0039.md)
