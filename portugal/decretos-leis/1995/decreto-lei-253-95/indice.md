@@ -41,3 +41,5 @@
 [Artigo 15.º — Elementos orientadores da acção do Sistema Nacional para a Busca e Salvamento Aéreo](artigo-0015.md)
 
 [Artigo 16.º — Procedimentos a adoptar em tempo de guerra ou perante circunstâncias especiais](artigo-0016.md)
+
+[Assinatura](assinatura.md)
