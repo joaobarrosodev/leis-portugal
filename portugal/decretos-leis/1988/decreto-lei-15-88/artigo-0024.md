@@ -2,9 +2,9 @@
 
 1 - Constituem contra-ordenações as seguintes infracções ao disposto no presente diploma:
 
-a) O aluguer de veículos com a licença cancelada ou apreendida;
+a) [Revogada];
 
-b) O aluguer de veículos sem a respectiva licença, quando os veículos não sejam propriedade dos titulares do alvará a que se refere o artigo 1.º;
+b) O aluguer de veículos que não sejam propriedade dos titulares do alvará a que se refere o artigo 1.º;
 
 c) A sublocação dos veículos fora dos casos previstos no artigo 30.º;
 
@@ -27,5 +27,7 @@ a) De 100000$00 a 200000$00, nos casos previstos nas alíneas a), b), c) e d);
 b) De 50000$00 a 100000$00, nos casos previstos nas alíneas e) e f);
 
 c) De 10000$00 a 20000$00, nos casos previstos nas alíneas g), h) e i).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/99 - Diário da República n.º 133/1999, Série I-A de 1999-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-1999-310795), em vigor a partir de 1999-06-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 306/94 - Diário da República n.º 291/1994, Série I-A de 1994-12-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-1994-571178), em vigor a partir de 1994-12-24
