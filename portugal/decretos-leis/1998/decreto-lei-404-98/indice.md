@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Denominação, natureza e regime aplicável](artigo-0009.md)
 
-[Artigo 10.º — Continuação da personalidade jurídica](artigo-0010.md)
+[Artigo 10.º — Continuação de personalidade jurídica](artigo-0010.md)
 
 [Artigo 11.º — Estatutos](artigo-0011.md)
 
@@ -67,6 +67,8 @@
 [Artigo 27.º — Efeitos de natureza fiscal](artigo-0027.md)
 
 [Artigo 28.º — Norma revogatória](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo I — ESTATUTOS DA NAV, E. P.
 
