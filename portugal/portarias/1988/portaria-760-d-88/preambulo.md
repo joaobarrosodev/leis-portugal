@@ -8,11 +8,15 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Fica sujeita ao regime cinegético especial a propriedade denominada «Herdade de Santo Isidro», situada na freguesia de Nossa Senhora da Graça de Póvoa e Meadas, concelho de Castelo de Vide, com uma área total de 2227 ha, constante da planta anexa a este diploma.
 
-2.º Nesta área é concedida à Sociedade Agro-Florestal do Rodão, S. A., a exploração de uma zona de caça turística (processo n.º 13 da Direcção-Geral das Florestas) por um período de doze anos.
+2.º Nesta área é concedida à Casa da Meada - Sociedade de Desenvolvimento Agro-Turismo, S. A., a exploração de uma zona de caça turística (processo n.º 13 da Direcção-Geral das Florestas) por um período de doze anos.
+
+> Alterado pelo/a [Portaria n.º 893/99](https://diariodarepublica.pt/dr/detalhe/portaria/893-1999-673586), publicado em 1999-10-11.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 
-4.º Nesta zona de caça, a Sociedade Agro-Florestal do Rodão, S. A., entidade responsável pela sua gestão, fica obrigada a cumprir e fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos, processos e meios de caça respectivos.
+4.º Nesta zona de caça, a Casa da Meada - Sociedade de Desenvolvimento Agro-Turismo, S. A., entidade responsável pela sua gestão, fica obrigada a cumprir e fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos, processos e meios de caça respectivos.
+
+> Alterado pelo/a [Portaria n.º 893/99](https://diariodarepublica.pt/dr/detalhe/portaria/893-1999-673586), publicado em 1999-10-11.
 
 5.º A entidade concessionária fica obrigada a fazer cumprir as disposições legais e regulamentares da legislação da caça e as regras do plano de ordenamento e exploração, respondendo pelo cumprimento dessas normas, sem prejuízo da responsabilidade pessoal dos infractores.
 
