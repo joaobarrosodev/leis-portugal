@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Legislação revogada)
+###### Artigo 20.º — (Legislação revogada)
 
 Ficam revogados:
 

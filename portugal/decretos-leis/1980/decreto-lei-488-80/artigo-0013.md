@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Competência da comissão executiva)
+###### Artigo 13.º — (Competência da Comissão Executiva)
 
 Compete à comissão executiva:
 
@@ -8,7 +8,7 @@ b) Organizar as contas e elaborar o relatório anual de gerência;
 
 c) Deliberar sobre todos os assuntos de gestão corrente da Comissão Regional em conformidade com os planos e orçamentos aprovados;
 
-d) Inspeccionar o exercício das profissões e actividades relacionadas com o turismo, comunicando as faltas verificadas às entidades competentes;
+d) Inspeccionar o exercício das profissões e actividades relacionadas com o turismo, ordenando as medidas urgentes que julgue inadiáveis, sem prejuízo de posterior ratificação pelas entidades competentes;
 
 e) Realizar a promoção turística da Região, de acordo com os planos aprovados, e em estreita colaboração e coordenação com a Secretaria de Estado do Turismo;
 
@@ -25,3 +25,5 @@ j) Exercer as competências que sejam delegadas na Comissão Regional pela Secre
 l) Submeter a aprovação do Ministro do Comércio e Turismo o quadro de pessoal dos serviços da Comissão Regional e respectivas alterações;
 
 m) Sem prejuízo da competência da Direcção-Geral das Contribuições e Impostos e das câmaras municipais, fiscalizar a liquidação e cobrança do imposto de turismo nos concelhos da Região.
+
+> Alterado pelo/a [Lei n.º 13/81](https://diariodarepublica.pt/dr/detalhe/lei/13-1981-579352), publicado em 1981-07-29.

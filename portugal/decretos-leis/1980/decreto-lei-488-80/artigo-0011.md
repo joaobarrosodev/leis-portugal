@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Funcionamento do Conselho Regional)
+###### Artigo 11.º — (Funcionamento do Conselho Regional)
 
 1 - O Conselho Regional funcionará desde que esteja presente a maioria dos membros.
 

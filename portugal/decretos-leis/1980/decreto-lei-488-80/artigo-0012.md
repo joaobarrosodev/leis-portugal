@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Da comissão executiva)
+###### Artigo 12.º — (Da Comissão Executiva)
 
 1 - A comissão executiva é constituída pelo presidente da Comissão Regional, que presidirá, e por cinco vogais.
 
@@ -14,8 +14,10 @@ Um pelas associações sindicais representadas no Conselho Regional.
 
 3 - O presidente designará um dos vogais para o substituir nas suas faltas ou impedimentos.
 
-4 - Por deliberação do Conselho Regional, o presidente e dois vogais poderão exercer funções em regime de tempo inteiro.
+4 - Por deliberação do Conselho Regional, o presidente e dois vogais poderão exercer funções em regime de tempo inteiro, sendo um destes vogais necessariamente um dos designados pelos municípios.
 
-5 - Os vencimentos do presidente e dos vogais referidos no número anterior serão fixados pelo Ministro do Comércio e Turismo, sob proposta do Conselho Regional, não podendo auferir vencimentos superiores aos equivalentes, no funcionalismo público, às letras C e E, respectivamente.
+5 - O presidente e os vogais referidos no número anterior auferirão vencimentos equivalentes, respectivamente, às letras C e E do funcionalismo público.
 
 6 - Por decisão do Conselho Regional, os vogais referidos no n.º 2 poderão ter direito a abono para transportes e ajudas de custo, em termos semelhantes aos estabelecidos para o funcionalismo público de categoria correspondente à letra E.
+
+> Alterado pelo/a [Lei n.º 13/81](https://diariodarepublica.pt/dr/detalhe/lei/13-1981-579352), publicado em 1981-07-29.

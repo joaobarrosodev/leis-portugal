@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Competência do presidente da Comissão Regional)
+###### Artigo 6.º — (Competência do presidente da Comissão Regional)
 
 1 - Compete ao presidente da Comissão Regional:
 

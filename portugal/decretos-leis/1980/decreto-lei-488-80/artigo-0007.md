@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Do Conselho Regional)
+###### Artigo 7.º — (Do Conselho Regional)
 
 1 - O Conselho Regional tem a seguinte composição:
 
@@ -40,6 +40,8 @@ s) Um representante de cada um dos sindicatos dos trabalhadores da indústria ho
 
 t) Um representante da empresa concessionária do jogo do Algarve.
 
+u) Os capitães dos portos do Algarve.
+
 2 - O Conselho Regional, quando julgar conveniente, poderá convocar para assistir às suas reuniões pessoas ou entidades a ele estranhas, para nelas participarem sem direito a voto.
 
 3 - A designação dos vogais do Conselho Regional é feita sem limitação de tempo, podendo no entanto o respectivo mandato ser revogado em qualquer momento pela entidade representada.
@@ -49,3 +51,5 @@ t) Um representante da empresa concessionária do jogo do Algarve.
 5 - Por cada reunião a que assistirem os vogais do Conselho Regional poderão ter direito a senhas de presença, de montante a fixar pelo Conselho, nos termos legais.
 
 6 - Por decisão do Conselho Regional, os seus vogais poderão ter igualmente direito a abono para transportes e ajudas de custo, nos termos estabelecidos para os funcionários públicos de categoria correspondente à letra E.
+
+> Alterado pelo/a [Lei n.º 13/81](https://diariodarepublica.pt/dr/detalhe/lei/13-1981-579352), publicado em 1981-07-29.
