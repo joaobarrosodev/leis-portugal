@@ -12,17 +12,19 @@
 
 1.4 - Pelo assento de transcrição de casamento lavrado no estrangeiro, perante autoridade estrangeira, respeitante a nacional português ... 68
 
-2 - Convenções antenupciais - pela menção ou averbamento de convenção antenupcial ou de alteração de regime de bens de assento de casamento ... 10
+1.5 - Por cada assento de nascimento, ocorrido no estrangeiro, atributivo de nacionalidade portuguesa, desde que o interessado seja de maioridade ... 68
+
+2 - Convenções antenupciais: pela menção ou averbamento de convenção antenupcial ou de alteração de regime de bens de assento de casamento ... 40
 
 3 - Nacionalidade:
 
-3.1 - Por cada declaração de nascimento, ocorrido no estrangeiro, atributiva da nacionalidade portuguesa ou por cada declaração para atribuição da nacionalidade portuguesa, desde que o interessado seja de maioridade ... 92
+3.1 - Por cada declaração de nascimento ocorrido no estrangeiro, atributiva de nacionalidade portuguesa, ou por cada declaração para atribuição da nacionalidade portuguesa, desde que o interessado seja maior ... 92
 
 3.2 - Por cada declaração de aquisição ou perda da nacionalidade ... 75
 
-3.3 - Por cada assento de nascimento, ocorrido no estrangeiro, atributivo da nacionalidade portuguesa ou por cada registo de atribuição da referida nacionalidade, desde que o interessado seja de maioridade ... 68
+3.3 - Por cada registo de atribuição de nacionalidade, desde que o interessado seja de maioridade ... 68
 
-3.4 - Por cada registo de aquisição ou perda da nacionalidade ... 56
+3.4 - Por cada registo de aquisição ou perda de nacionalidade ... 56
 
 4 - Processo de casamento:
 
@@ -30,7 +32,7 @@
 
 4.2 - Ao emolumento do n.º 4.1 acrescem:
 
-4.2.1 - Por cada nota de substituição de certidão lançada no processo nos termos do artigo 138.º do Código do Registo Civil o emolumento correspondente à certidão dispensada;
+4.2.1 - Por cada nota de substituição de certidão lançada no processo nos termos do artigo 138.º do Código do Registo Civil o emolumento correspondente à certidão dispensada.
 
 4.2.2 - Pela nova publicação de editais nos termos do artigo 145.º do Código do Registo Civil ... 17
 
@@ -58,9 +60,9 @@
 
 6.4 - Pelo processo de divórcio e de separação de pessoas e bens por mútuo consentimento ... 250
 
-6.5 - Pelo processo de conversão de separação de pessoas e bens em divórcio ... 107
+6.5 - Pelo processo de conversão de separação de pessoas e de bens em divórcio ... 107
 
-6.6 - Pelo termo de reconciliação, no processo de separação, previsto no n.º 2 do artigo 1795.º-C do Código Civil ... 107
+6.6 - Pela homologação do acordo de reconciliação ... 107
 
 6.7 - Pelo processo de alteração de nome ... 196
 
@@ -70,21 +72,23 @@
 
 7.1 - Pelo certificado de exactidão de tradução de documento feita por tradutor ajuramentado ... 24
 
-7.2 - Por cada certidão de registo ... 15
+7.2 - Certidões:
 
-7.2.1 - Por cada certidão negativa de registo ... 23
+7.2.1 - Por cada certidão de registo ... 15
 
-7.2.2 - Sendo a certidão para fins de abono de família ou de segurança social e de nascimento para bilhete de identidade ... 8
+7.2.2 - Sendo a certidão para fins de abono de família, segurança social, e de nascimento para bilhete de identidade ... 8
 
-7.2.3 - As certidões referidas no n.º 7.2.2 devem mencionar o fim a que se destinam, único para que podem ser utilizadas.
+7.2.3 - As certidões referidas no número anterior devem mencionar o fim a que se destinam, único para que podem ser utilizadas.
 
-7.3 - Pela certidão de documento, além do emolumento previsto no n.º 7.2, acresce, por cada página ... 2,50
+7.2.4 - Por cada certidão negativa de registo ... 23
+
+7.3 - Pela certidão de documento, além do emolumento previsto no n.º 7.2.1 acresce, por cada página ... 2,50
 
 7.4 - Por cada certificado de nacionalidade ... 34
 
-7.5 - Por cada página ou fracção de fotocópia não certificada ... 2,50
+7.5 - Por cada página ou fracção de fotocópia não certificada ... 0,50
 
-7.6 - Pela emissão de novo boletim de nascimento, casamento, óbito ou morte fetal ... 9
+7.6 - Pela emissão de novo boletim de nascimento, casamento, óbito ou morte fetal ... 15
 
 8 - Exame de registos:
 
@@ -94,17 +98,17 @@
 
 9 - Bilhete de identidade:
 
-9.1 - Pela requisição de cada bilhete de identidade, além do custo dos impressos respectivos ... 2,50
+9.1 - Pela requisição de cada bilhete de identidade ... 3
 
 10 - Por cada consulta de nome que envolva a emissão de parecer onomástico ... 50
 
 11 - Registo central de escrituras e testamentos:
 
-11.1 - São devidos à conservatória dos registos centrais:
+11.1 - São devidos à Conservatória dos Registos Centrais:
 
 11.1.1 - Pela transcrição de cada escritura ou testamento outorgado no estrangeiro ... 43
 
-11.1.2 - Por cada boletim de informação ou certidão referente à existência de testamento ... 23
+11.1.2 - Por cada boletim de informação ou certidão referente à existência de escritura ou testamento ... 23
 
 12 - Dos procedimentos perante o conservador:
 
@@ -121,3 +125,5 @@
 12.6 - Autorização de uso de apelidos de ex-cônjuge ... 150
 
 12.7 - Declaração de dispensa de prazo internupcial ... 25
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22

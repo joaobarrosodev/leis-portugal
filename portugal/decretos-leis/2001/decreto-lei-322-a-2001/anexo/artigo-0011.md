@@ -2,7 +2,7 @@
 
 1 - Quando uma escritura contiver mais de um acto, cobram-se por inteiro os emolumentos devidos por cada um deles.
 
-2 - Há pluralidade de actos se a denominação correspondente a cada um dos negócios jurídicos cumulados for diferente ou se os respectivos sujeitos activos e passivos não forem os mesmos.
+2 - Há pluralidade de actos sempre que a denominação correspondente a cada um dos negócios jurídicos cumulados for diferente, ou quando os respectivos sujeitos activos e passivos não forem os mesmos.
 
 3 - Não são considerados novos actos:
 
@@ -10,7 +10,7 @@ a) As intervenções, aquiescências e renúncias de terceiro, necessárias à p
 
 b) As garantias entre os mesmos sujeitos;
 
-c) As garantias e obrigações constituídas por sociedades, agrupamentos complementares de empresas e agrupamentos europeus de interesse económico prestadas pelos sócios e pelos membros dos agrupamentos no mesmo instrumento em que a dívida tenha sido contraída.
+c) As garantias a obrigações constituídas por sociedades, agrupamentos complementares de empresas e agrupamentos europeus de interesse económico prestadas pelos sócios e pelos membros dos agrupamentos no mesmo instrumento em que a dívida tenha sido contraída.
 
 4 - Contar-se-ão como um só acto:
 
@@ -28,4 +28,10 @@ f) As diversas garantias de terceiros a obrigações entre os mesmos sujeitos pr
 
 g) As diversas garantias a obrigações entre os mesmos sujeitos em título posterior àquele em que estas foram constituídas.
 
+h) As partilhas de heranças em que sejam autores marido e mulher;
+
+i) As diversas notificações para efeitos do artigo 99.º do Código do Notariado, quando efectuadas no mesmo local.
+
 5 - O disposto nos números anteriores é igualmente aplicável aos instrumentos avulsos que contenham mais de um acto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
