@@ -1,0 +1,35 @@
+# Portaria n.º 1102-D/2000
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Definição da arte](artigo-0002.md)
+
+[Artigo 3.º — Tipos](artigo-0003.md)
+
+### Capítulo II — Pesca por armadilhas de abrigo
+
+[Artigo 4.º — Caracterização](artigo-0004.md)
+
+[Artigo 5.º — Condicionalismos ao exercício da pesca](artigo-0005.md)
+
+### Capítulo III — Pesca por armadilha de gaiola
+
+[Artigo 6.º — Caracterização](artigo-0006.md)
+
+[Artigo 7.º — Classes de malhagem](artigo-0007.md)
+
+[Artigo 8.º — Condicionalismos ao exercício da pesca](artigo-0008.md)
+
+[Artigo 9.º — Pesca do camarão-branco-legítimo, navalheira e polvo](artigo-0009.md)
+
+[Artigo 10.º — Pesca do camarão da Madeira](artigo-0010.md)
+
+[Artigo 11.º — Pesca da lagosta e do lavagante](artigo-0011.md)
+
+[Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
