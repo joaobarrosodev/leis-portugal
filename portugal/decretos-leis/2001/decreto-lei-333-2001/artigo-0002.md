@@ -9,3 +9,7 @@
 4 - Entende-se por warrant, incluindo o warrant coberto, um instrumento que confere ao seu detentor o direito de adquirir, até à data ou na data em que expira o warrant, um activo subjacente, a um determinado preço, podendo a sua liquidação efectuar-se mediante entrega do próprio activo subjacente ou do seu equivalente em numerário.
 
 5 - Entende-se por financiamento de existências as posições em que as existências físicas são objecto de uma venda a prazo e o custo de financiamento se encontra fixado até à data dessa venda.
+
+6 - Para os efeitos do presente diploma, são equiparadas a empresas de investimento as sociedades gestoras de fundos de investimento mobiliário que sejam autorizadas a exercer a actividade de gestão discricionária e individualizada de carteiras por conta de outrem, com base em mandato conferido pelos investidores.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 252/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), publicado em 2003-10-17.
