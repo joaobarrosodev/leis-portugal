@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Divisão de Gestão de Pessoal e Apoio Técnico)
+###### Artigo 19.º — (Divisão de Gestão de Pessoal e Apoio Técnico)
 
 Compete à Divisão de Gestão de Pessoal e Apoio Técnico:
 

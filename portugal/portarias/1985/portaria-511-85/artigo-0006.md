@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Direcção de Serviços de Regimes de Segurança Social)
+###### Artigo 6.º — (Direcção de Serviços de Regimes de Segurança Social)
 
 1 - A Direcção de Serviços de Regimes de Segurança Social compreende a Repartição de Identificação, a Repartição de Registo de Remunerações e duas Repartições de Atribuição de Prestações.
 

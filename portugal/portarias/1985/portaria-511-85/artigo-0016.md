@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Repartição de Contabilidade)
+###### Artigo 16.º — (Repartição de Contabilidade)
 
 1 - A Repartição de Contabilidade é constituída por 4 secções.
 

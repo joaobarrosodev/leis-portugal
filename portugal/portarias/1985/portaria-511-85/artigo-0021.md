@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Serviço de Fiscalização)
+###### Artigo 21.º — (Serviço de Fiscalização)
 
 1 - Compete ao Serviço de Fiscalização:
 

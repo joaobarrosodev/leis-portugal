@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Repartições de Atribuição de Prestações)
+###### Artigo 9.º — (Repartições de Atribuição de Prestações)
 
 1 - As Repartições de Atribuição de Prestações são constituídas, cada uma, por 3 secções.
 

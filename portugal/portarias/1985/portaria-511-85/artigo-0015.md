@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Divisão de Gestão Financeira)
+###### Artigo 15.º — (Divisão de Gestão Financeira)
 
 1 - Na Divisão de Gestão Financeira integram-se a Repartição de Contabilidade e a Tesouraria.
 

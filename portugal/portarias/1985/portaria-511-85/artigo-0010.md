@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Direcção de Serviços de Acção Social)
+###### Artigo 10.º — (Direcção de Serviços de Acção Social)
 
 1 - A Direcção de Serviços de Acção Social compreende a Divisão de Acção Social e os estabelecimentos integrados no Centro.
 

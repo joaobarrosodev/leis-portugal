@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Divisão de Organização e Informática)
+###### Artigo 18.º — (Divisão de Organização e Informática)
 
 Compete à Divisão de Organização e Informática:
 
