@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias do Pereiro e da Atalaia, concelho de Pinhel, com uma área de 2994 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias do Pereiro e da Atalaia, município de Pinhel, com a área de 2881 ha.
+
+> Alterado pelo/a [Portaria n.º 796/98](https://diariodarepublica.pt/dr/detalhe/portaria/796-1998-241662), publicado em 1998-09-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 796/98](https://diariodarepublica.pt/dr/detalhe/portaria/796-1998-241662), publicado em 1998-09-22.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores das freguesias do Pereiro e Carvalhal (registo na Direcção-Geral das Florestas n.º 2.908.91), com sede no Pereiro, Pinhel, a zona de caça associativa da Freguesia do Pereiro e Carvalhal (processo n.º 762 da Direcção-Geral das Florestas).
 
@@ -28,4 +34,4 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b01/00420043.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1998/09/219b00/49294929.pdf)
