@@ -12,8 +12,10 @@ d) Pelos valores patrimoniais existentes;
 
 e) Pela importância dos reembolsos de vencimentos perdidos por doença e subsídios que não forem levantados nos prazos estabelecidos;
 
-f) Pelas heranças, legadas ou doações a favor do Cofre;
+f) Pelas heranças, legados ou doações a favor do Cofre;
 
 g) Pelo juro das importâncias depositadas e capitalizadas;
 
 h) Por outras importâncias a que o Cofre tenha direito por disposição especial.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 155/1976, 1º Suplemento, Série I de 1976-07-05](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-353924), em vigor a partir de 1976-07-05

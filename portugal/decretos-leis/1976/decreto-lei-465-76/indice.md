@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Este diploma entra em vigor na data da sua publicação.](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Regime jurídico e atribuições do Cofre
