@@ -10,9 +10,11 @@ Ao abrigo do disposto no n.º 3.º da [Portaria n.º 321/79](https://diariodarep
 
 1 - Os preços do tomate destinado à indústria transformadora para a campanha de 1983 são os seguintes:
 
-1.ª qualidade - 5$00;
+1.ª qualidade - 5$20;
 
-2.ª qualidade - 4$20.
+2.ª qualidade - 4$40.
+
+> Alterado pelo/a [Despacho Normativo n.º 188/83](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/188-1983-441159), publicado em 1983-10-06.
 
 2 - Os preços indicados no número anterior referem-se ao tomate sobre veículo de transporte na plantação.
 
