@@ -14,7 +14,7 @@ c) Tratando-se de mais-valias, obtidas em território português ou fora dele, h
 
 4 - Aos sujeitos passivos de IRC residentes em território português que, em consequência de isenção, não estejam obrigados à entrega da declaração de rendimentos, o imposto retido ou devido nos termos do n.º 1, correspondente aos rendimentos das unidades de participação que tenham subscrito, deve ser restituído pela entidade gestora do fundo e pago conjuntamente com os rendimentos respeitantes a estas unidades.
 
-5 - Relativamente a rendimentos respeitantes a unidades de participação nos fundos referidos no n.º 1 de que sejam titulares entidades não residentes em território português e que não sejam imputáveis a estabelecimento estável situado neste território, os mesmos são isentos de IRS ou de IRC.
+5 - Relativamente a rendimentos respeitantes a unidades de participação nos fundos referidos nos n.os 1 e 13 de que sejam titulares entidades não residentes em território português e que não sejam imputáveis a estabelecimento estável situado neste território, os mesmos são isentos de IRS ou de IRC.
 
 6 - Os rendimentos dos fundos de investimento imobiliário (FII), constituídos de acordo com a legislação nacional, têm o seguinte regime fiscal:
 
@@ -35,6 +35,22 @@ c) Tratando-se de outros rendimentos, há lugar a tributação nos termos mencio
 11 - As sociedades gestoras dos fundos de investimento são obrigadas a publicar o valor do rendimento distribuído, o valor do imposto retido ou devido nos termos do n.º 1 ou do n.º 6 e o valor do crédito de imposto que lhes corresponder para efeitos do disposto do n.º 10.
 
 12 - As sociedades gestoras dos fundos de investimento são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+
+13 - Os rendimentos dos fundos de fundos, constituídos de acordo com a legislação nacional, têm o seguinte regime fiscal:
+
+a) Os rendimentos respeitantes a unidades de participação estão isentos de IRC, não sendo aplicável o disposto no n.º 4 deste artigo;
+
+b) Tratando-se de rendimentos não compreendidos na alínea a), aplicar-se-á um regime fiscal idêntico ao estabelecido para os rendimentos dos fundos de investimento.
+
+14 - Aos rendimentos respeitantes a unidades de participação em fundos de fundos é aplicável o seguinte regime fiscal:
+
+a) Os rendimentos obtidos por sujeitos passivos de IRS que detenham tais unidades de participação fora do âmbito de uma actividade comercial, industrial ou agrícola, bem como os obtidos por sujeitos passivos de IRC que não exerçam a título principal qualquer das referidas actividades, são isentos desses impostos;
+
+b) Os rendimentos de que sejam titulares sujeitos passivos de IRS ou de IRC não abrangidos pela alínea a), residentes em território português ou que sejam imputáveis a um estabelecimento estável de entidade não residente situado nesse território, não estão sujeitos a retenção na fonte, contando apenas por 40% do seu quantitativo para fins de IRS ou de IRC;
+
+c) Aos rendimentos previstos nas alíneas a) e b) anteriores não é aplicável o disposto na última parte do n.º 3 e no n.º 4 deste artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/97 - Diário da República n.º 19/1997, Série I-A de 1997-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1997-581227), em vigor a partir de 1997-01-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 37/96 - Diário da República n.º 105/1996, Série I-A de 1996-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1996-469192), em vigor a partir de 1996-05-11
 
