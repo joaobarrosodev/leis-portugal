@@ -26,7 +26,7 @@ j) Negociar e celebrar convenções colectivas de trabalho;
 
 l) Contratar o pessoal e praticar os demais actos a ele relativos;
 
-m) Deliberar sobre a aquisição, alienação e oneração por qualquer título de bens móveis ou imóveis, mediante parecer favorável da comissão de fiscalização. Fica, no entanto, proibida a alienação dos bens patrimoniais classificados como imóveis de interesse público, referidos no artigo 2.º do [Decreto n.º 47508](https://diariodarepublica.pt/dr/detalhe/decreto/47508-1967-500897), de 24 de Janeiro de 1967;
+m) Deliberar sobre a aquisição, alienação e oneração, por qualquer título, de bens móveis ou imóveis, precedendo, quanto aos imóveis, parecer favorável da comissão de fiscalização.
 
 n) Celebrar contratos de arrendamento;
 
@@ -41,3 +41,5 @@ r) Nomear os representantes da empresa nas sociedades de que seja sócia e fixar
 s) Praticar os demais actos que lhe caibam nos termos da lei, do presente Estatuto e dos regulamentos da empresa.
 
 3. O exercício da competência do conselho de gerência depende, nos casos previstos na lei e neste Estatuto, da autorização ou aprovação do Governo ou do parecer da comissão de fiscalização.
+
+> Alterado pelo/a [Decreto-Lei n.º 543/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/543-1980-457424), publicado em 1980-11-10.
