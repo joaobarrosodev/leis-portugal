@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Acidentes e doença](artigo-0007.md)
 
+[Artigo 7.º-A — Seguro de vida](artigo-0007-a.md)
+
 [Artigo 8.º — Licença especial](artigo-0008.md)
 
 [Artigo 9.º — Privilégios e imunidades em território estrangeiro](artigo-0009.md)
@@ -27,3 +29,5 @@
 [Artigo 12.º — Efeitos](artigo-0012.md)
 
 [Artigo 13.º — Disposição transitória](artigo-0013.md)
+
+[Assinatura](assinatura.md)
