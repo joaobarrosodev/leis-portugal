@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-06-03 | Decreto-Lei n.º 215/87 |
 | 1993-01-02 | Lei n.º 30-C/92 |
 | 1995-11-07 | Decreto-Lei n.º 223/95 |
+| 1997-01-28 | Decreto-Lei n.º 28/97 |
