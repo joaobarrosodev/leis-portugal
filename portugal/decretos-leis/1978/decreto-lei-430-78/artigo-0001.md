@@ -1,3 +1,7 @@
 ###### Artigo 1.º
 
-As empresas que não procederem à reavaliação dos seus bens ao abrigo do Decreto-Lei n.º 126/77, de 2 de Abril, são autorizadas a reavaliar os elementos do seu activo imobilizado corpóreo não totalmente reintegrados, nos termos do presente diploma, desde que tal reavaliação seja reportada a 31 de Dezembro de 1978 e conste do balanço referente à mesma data.
+1 - As empresas que não procederem à reavaliação dos seus bens ao abrigo do Decreto-Lei n.º 126/77, de 2 de Abril, são autorizadas a reavaliar, até 31 de Dezembro de 1979, os elementos do seu activo imobilizado corpóreo não totalmente reintegrados, nos termos do presente diploma, desde que tal reavaliação seja reportada a 31 de Dezembro de 1978.
+
+2 - A reavaliação autorizada pelo número anterior constará do balanço referente a 31 de Dezembro de 1978, salvo se a mesma for efectuada em data que não permita a sua inclusão neste balanço, caso em que figurará no balanço de 31 de Dezembro de 1979.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 202/79 - Diário da República n.º 150/1979, Série I de 1979-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-1979-380356), em vigor a partir de 1979-07-07
