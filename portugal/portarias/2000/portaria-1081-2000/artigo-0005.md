@@ -4,11 +4,13 @@ São condições especiais de acesso a este regime:
 
 1 - Relativamente ao país terceiro previsto no projecto:
 
-a) Existirem adequadas garantias de que o direito internacional será respeitado, nomeadamente no tocante à conservação e gestão dos recursos marinhos e a outros objectivos da política comum de pesca e, ainda, no que se refere às condições de trabalho a bordo;
+a) A existência de um acordo de pescas entre a Comunidade Europeia e esse país, salvo nos casos em que a Comissão haja concedido uma derrogação e o país terceiro em causa não faça parte da lista de países que permitem o exercício da pesca de uma forma que comprometa a eficácia das medidas internacionais de conservação;
 
-b) Não se tratar de um país terceiro candidato à adesão à Comunidade;
+b) Existirem garantias adequadas de que a legislação internacional não será infringida, nomeadamente no que respeita à conservação e à gestão dos recursos marinhos ou outros objectivos da política comum de pescas e, ainda, no que se refere às condições de trabalho dos pescadores;
 
-c) Existir acordo das autoridades competentes do pais terceiro interessado.
+c) Não se tratar de um país terceiro candidato à adesão à Comunidade;
+
+d) Existir acordo das autoridades competentes do país terceiro interessado.
 
 2 - Relativamente à embarcação objecto do projecto:
 
@@ -35,3 +37,5 @@ Em águas comunitárias; e ou
 Em águas de um país terceiro, quer no âmbito de um acordo de pesca com a Comunidade, quer de outro acordo; e ou
 
 Em águas internacionais em que as pescarias são regulamentadas por uma convenção internacional.
+
+> Alterado pelo/a [Portaria n.º 157/2003](https://diariodarepublica.pt/dr/detalhe/portaria/157-2003-197548), publicado em 2003-02-15.
