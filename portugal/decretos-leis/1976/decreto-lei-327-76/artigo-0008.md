@@ -11,3 +11,5 @@ b) Cumprimento de um plano individual de estudos, que poderá comportar exames a
 3. A parte escolar prevista nas alíneas a) e b) do n.º 1 poderá ser cumprida parcialmente, ou mesmo integralmente no caso da alínea b), mediante estudos noutras escolas em conformidade com planos elaborados nos institutos superiores de contabilidade e administração.
 
 4. A via prevista na alínea b) do n.º 1 destina-se só aos bacharéis que, no decurso da sua profissão, por virtude quer de trabalhos determinados, quer da actividade profissional em geral, tenham reconhecidamente elevado o nível da sua qualificação profissional.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 70/88 - Diário da República n.º 52/1988, Série I de 1988-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-1988-287592), em vigor a partir de 1988-08-03
