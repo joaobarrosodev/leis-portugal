@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-12-22 | Decreto do Presidente da República n.º 76-P/97 |
+| 1998-01-31 | Declaração de Rectificação n.º 1/98 |
