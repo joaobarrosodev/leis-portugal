@@ -1,0 +1,43 @@
+## ANEXO III — MODELO
+
+Denominação da autoridade administrativa
+
+ANEXO A FICHA DE RECEPÇÃO CEE DE UM MODELO DE VEÍCULO NO QUE RESPEITA ÀS SUAS SALIÊNCIAS EXTERIORES
+
+(no 2 do artigo 4o e artigo 10o da Directiva do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação de legislações dos Estados-membros respeitantes à recepção dos veículos a motor e seus reboques)
+
+No de recepção...
+
+1. Marca de fabrico ou comercial do veículo a motor...
+
+2. Modelo do veículo...
+
+3. Nome e morada do fabricante...
+
+4. Eventualmente, nome e morada do mandatário de fabricante...
+
+5. Veículo apresentado à recepção em...
+
+6. Serviço técnico encarregado dos ensaios de recepção...
+
+7. Data do relatório emitido por este serviço...
+
+8. Número do relatório emitido por este serviço...
+
+9. A recepção no que respeita às saliências exteriores, é concedida/recusada (1)...
+
+10. Local...
+
+11. Data...
+
+12. Assinatura...
+
+13. São anexados os seguintes documentos que ostentam o número de recepção acima referido:
+
+... fotografias das partes da frente, da retaguarda e laterais do veículo,
+
+... desenhos cotades dos pára-choques e, se for caso disso,
+
+... desenhos de determinadas saliências.
+
+(1) Riscar o que não interessa.
