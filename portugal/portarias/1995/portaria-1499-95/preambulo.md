@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Cultura, ao abrigo do disposto na alínea d) d
 
 2.º Os cartões de identidade terão a menção do gabinete ou outra entidade a que respeitam, sendo a sua numeração privativa de cada serviço.
 
-3.º Os cartões destinados ao pessoal dos gabinetes constantes do n.º 1.º, bem como ao pessoal dirigente por ele abrangido, terão na parte inferior esquerda a menção «Livre trânsito», a vermelho.
+3.º Os cartões de identidade serão de cor branca, com uma faixa diagonal, com as cores verde e vermelha no canto superior esquerdo, mas os destinados ao pessoal dos gabinetes constantes do n.º 1, bem como ao pessoal dirigente por ele abrangido, terão na parte inferior esquerda a menção 'Livre trânsito', a vermelho.
+
+> Alterado pelo/a [Portaria n.º 629/96](https://diariodarepublica.pt/dr/detalhe/portaria/629-1996-178543), publicado em 1996-11-05.
 
 4.º O cartão com a menção «Livre trânsito» confere ao seu titular a faculdade de livre circulação em instalações dos serviços e organismos dependentes ou tutelados pelo Ministério da Cultura e o direito de acesso aos recintos de espectáculos e similares.
 
