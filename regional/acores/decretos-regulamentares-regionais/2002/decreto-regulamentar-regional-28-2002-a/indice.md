@@ -18,4 +18,6 @@
 
 [Artigo 8.º — Apoios técnicos e humanos](artigo-0008.md)
 
-[Artigo 9.º — Ajudas de custo](artigo-0009.md)
+[Artigo 9.º — Encargos](artigo-0009.md)
+
+[Assinatura](assinatura.md)

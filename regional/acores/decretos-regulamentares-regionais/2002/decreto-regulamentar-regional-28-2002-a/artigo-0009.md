@@ -1,3 +1,7 @@
-###### Artigo 9.º — Ajudas de custo
+###### Artigo 9.º — Encargos
 
-O representante a que alude a alínea h) do n.º 1 do artigo 2.º bem como as individualidades referidas na alínea i) do mesmo preceito, sempre que sejam convocados e participem em reuniões do Conselho, têm direito a ajudas de custo, pelo montante mais elevado da tabela em vigor para os funcionários e agentes da Administração Pública.
+1 - As despesas com o transporte e alojamento das individualidades previstas na alínea i) do n.º 1 do artigo 2.º são suportadas, sempre que tal se justifique, pelo Gabinete do Secretário Regional Adjunto da Presidência.
+
+2 - O disposto no número anterior aplica-se, sempre que se justifique, às individualidades convidadas ao abrigo do n.º 2 do artigo 2.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 25/2003/A - Diário da República n.º 191/2003, Série I-B de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2003-654709), em vigor a partir de 2003-08-21, produz efeitos a partir de 2003-01-01
