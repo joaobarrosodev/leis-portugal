@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-08-14 | Portaria n.º 520/98 |
+| 2000-08-28 | leis-portugal (ato por identificar) |
