@@ -4,7 +4,7 @@
 
 a) Para aquisição, desenvolvimento, produção ou co-produção de programas por parte de organismos de radiodifusão e contratos relativos ao tempo de antena;
 
-b) De aquisição de serviços de telefonia vocal, telex, radiotelefonia móvel, chamada de pessoas e comunicações via satélite;
+b) De aquisição de serviços de telefonia vocal, telex, radiotelefonia móvel, chamada de pessoas e comunicações via satélite, com excepção dos celebrados pelo Estado e institutos públicos;
 
 c) De aquisição de serviços de arbitragem e conciliação;
 
@@ -35,3 +35,5 @@ m) Que não se encontrem abrangidos pelo disposto no capítulo XIII do presente 
 5 - O carácter comercial ou industrial dos organismos a que se refere o número anterior deve ser reconhecido por despacho conjunto, devidamente fundamentado, dos ministros das Finanças e da respectiva tutela, o qual é válido pelo período de um ano, podendo ser sucessivamente renovado, desde que se continuem a verificar os pressupostos que conduziram ao reconhecimento do carácter comercial ou industrial do organismo.
 
 6 - Os organismos a que se refere o n.º 4 devem, sempre que possível, adoptar os procedimentos previstos no presente diploma, bem como a respectiva disciplina, incluindo a escolha do procedimento em função do valor, sem prejuízo de procederem à redução dos prazos previstos para apresentação de propostas ou candidaturas e simplificação de algumas formalidades.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 1/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2005-457213), em vigor a partir de 2005-01-19
