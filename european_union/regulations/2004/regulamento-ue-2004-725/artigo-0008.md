@@ -1,0 +1,5 @@
+###### Artigo 8.º — Controlo de protecção nos portos de um Estado-Membro
+
+1. O controlo do certificado previsto no ponto 1.1 da regra 9 (controlo dos navios nos portos) das medidas especiais da Convenção SOLAS para reforçar a protecção do transporte marítimo, é realizado no porto pela autoridade competente para a protecção do transporte marítimo definida no n.o 7 do artigo 2.o do presente regulamento ou pelos inspectores definidos no n.o 5 do artigo 2.o da Directiva 95/21/CE.
+
+2. Quando o funcionário que procede ao controlo do certificado referido no n.o 1 tiver motivos evidentes para crer que o navio não satisfaz as prescrições das medidas especiais da Convenção SOLAS para reforçar a protecção do transporte marítimo ou do Código ISPS, mas não pertence a uma autoridade que, nesse Estado-Membro, é responsável pela aplicação das medidas previstas nos pontos 1.2 e 1.3 da regra 9 das medidas especiais da Convenção SOLAS para reforçar a protecção do transporte marítimo, deverá remeter imediatamente a questão para a referida autoridade.

@@ -1,0 +1,7 @@
+###### Artigo 13.º — Divulgação de informações
+
+1. Sem prejuízo do direito de acesso do público a documentos, previsto no Regulamento (CE) n.o 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão(7), os relatórios de inspecção e as respostas dos Estados-Membros a que se referem o n.o 3 do artigo 4.o, os n.os 2 e 4 do artigo 5.o e o n.o 6 do artigo 9.o são confidenciais e não podem ser publicados; estão apenas à disposição das autoridades competentes, que os transmitirão unicamente às partes interessadas, quando houver necessidade de tomar conhecimento, segundo as disposições nacionais aplicáveis à divulgação de informações sensíveis.
+
+2. Na medida do possível, e segundo a legislação nacional aplicável, os Estados-Membros devem dar um tratamento confidencial às informações resultantes dos relatórios de inspecção e às respostas dos Estados-Membros, sempre que aquelas se refiram a outros Estados-Membros.
+
+3. Se não for claro que os relatórios de inspecção e as respostas podem ser divulgados, os Estados-Membros ou a Comissão consultarão o Estado-Membro em causa.
