@@ -1,6 +1,6 @@
-### CAPÍTULO I — Constituição, estrutura e competência
+###### Artigo 1.º
 
-Artigo 1.º - 1 - A contadoria-geral referida no artigo 19.º da [Lei n.º 23/81](https://diariodarepublica.pt/dr/detalhe/lei/23-1981-576494), de 19 de Agosto, é constituída por:
+1 - A contadoria-geral referida no artigo 19.º da [Lei n.º 23/81](https://diariodarepublica.pt/dr/detalhe/lei/23-1981-576494), de 19 de Agosto, é constituída por:
 
 a) Contadoria de contas;
 
@@ -37,17 +37,3 @@ c) A elaboração das actas das sessões da secção regional;
 d) A execução do serviço de dactilografia e de reprografia;
 
 e) Orientar a actividade do pessoal auxiliar, bem como os serviços relativos à limpeza e conservação das instalações.
-
-Art. 2.º A contadoria-geral remeterá à Direcção-Geral do Tribunal de Contas, devidamente autenticados:
-
-a) Cópias das decisões e pareceres proferidos pela secção regional;
-
-b) Duplicados dos verbetes do registo dos responsáveis;
-
-c) Elementos estatísticos mensais relativos à actividade da secção regional;
-
-d) Cópias dos despachos de execução permanente;
-
-e) Qualquer documentação de interesse respeitante ao funcionamento da secção regional.
-
-Art. 3.º A Direcção-Geral do Tribunal de Contas remeterá às secções regionais os elementos necessários a assegurar uniformidade de critérios e de orientação.
