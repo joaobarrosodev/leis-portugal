@@ -1,25 +1,9 @@
-**Regulamento (CEE) nº 2251/92 da Comissão, de 29 de Julho de 1992, relativo ao controlo de qualidade das frutas e produtos hortícolas frescos** *Jornal Oficial nº L 219 de 04/08/1992 p. 0009 - 0018*
+> 1992R2251 — PT — 13.06.2001 — 002.001
 
-REGULAMENTO (CEE) No 2251/92 DA COMISSÃO de 29 de Julho de 1992 relativo ao controlo de qualidade das frutas e produtos hortícolas frescos
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31992R2251) [REGULAMENTO (CEE) N.º 2251/92 DA COMISSÃO](http://publications.europa.eu/resource/celex/31992R2251) [de 29 de Julho de 1992](http://publications.europa.eu/resource/celex/31992R2251) [relativo ao controlo de qualidade das frutas e produtos hortícolas frescos](http://publications.europa.eu/resource/celex/31992R2251) (JO L 219, 4.8.1992, p.9)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) no 1035/72 do Conselho, de 18 de Maio de 1972, que estabelece a organização comum do mercado no sector das frutas e produtos hortícolas (1), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 1754/92 (2) e, nomeadamente, o no 5 do seu artigo 3o, o seu artigo 8o, o no 1 do seu artigo 10o e o no 3 do seu artigo 12o,
-
-Considerando que, nos termos do Regulamento (CEE) no 1035/72, é necessário verificar, através de um controlo de conformidade realizado por sondagem, que as frutas e produtos hortícolas para as quais existem normas de qualidade, correspondem de facto a essas normas; que parece oportuno estabelecer um conjunto de regras harmonizadas que reuna todas as disposições existentes em matéria de controlo; que é conveniente, portanto, revogar os Regulamentos no 80/63/CEE da Comissão, de 31 de Julho de 1963, relativo ao controlo de qualidade das frutas e produtos hortícolas importados provenientes de países terceiros (3), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 3078/89 (4), no 93/67/CEE da Comissão, de 3 de Maio de 1967, que estabelece as primeiras disposições sobre o controlo de qualidade de frutas e produtos hortícolas comercializados na Comunidade (5), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 2122/86 (6), (CEE) no 2638/69 da Comissão, de 24 de Dezembro de 1969, que estabelece disposições complementares sobre o controlo de qualidade das frutas e produtos hortícolas comercializados na Comunidade (7), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 3078/89, e (CEE) no 496/70 da Comissão, de 17 de Março de 1970, relativo às primeiras disposições sobre o controlo de qualidade de frutos e produtos hortícolas para serem exportados para países terceiros (8), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 3078/89;
-
-Considerando que, independentemente do fim a que se destinam e das etapas que atravessam as frutas e produtos hortícolas produzidos na Comunidade e submetidos a um controlo de conformidade, o método de controlo a adoptar, que agora se define, deve ser sempre o mesmo para todas as etapas; que, em princípio, qualquer lote de mercadorias pode ser objecto de controlo; que é conveniente definir as condições em que será recusada a conformidade;
-
-Considerando que a responsabilidade da execução do controlo de conformidade cabe aos organismos competentes, designados pelos Estados-membros e que, em princípio, são estes que devem levar a cabo o referido controlo; que, no entanto, por uma questão de eficiência e para ter em conta a diversidade das situações prevalecentes nos diferentes Estados-membros, é conveniente prever, sob certas condições, uma transferência desta competência para organismos privados aprovados, ou que sejam utilizadas estruturas centralizadas denominadas centros de controlos, ou ainda que seja possível conceder uma isenção a operadores que forneçam as necessárias garantias;
-
-Considerando que o estabelecimento de um sistema de controlo, bem como a concessão de isenções deste controlo, exige o conhecimento prévio de todos os operadores e importadores do sector; que é conveniente, por conseguinte, prever que se proceda a um registo; que a execução das operações de controlo exige a notificação das referidas operações às autoridades competentes; que, no entanto, as isenções do controlo devem implicar, automaticamente, a isenção da notificação;
-
-Considerando que as disposições comunitárias se aplicam às importações provenientes de países terceiros; que estas importações devem, portanto, respeitar as normas de qualidade comunitárias ou normas equivalentes, e que devem estar sujeitas ao método comunitário de controlo; que alguns países terceiros podem, desde que garantam, em condições satisfatórias, o respeito da conformidade com as normas, efectuar as operações de controlo dos produtos que exportam para a Comunidade através dos seus próprios serviços, quer no local de exportação quer à chegada; que parece, por conseguinte, ser aconselhável para uma boa gestão administrativa e comercial, prever que as autoridades competentes dos países terceiros importadores possam, a seu pedido, ser aprovadas, desde que cumpram determinadas exigências;
-
-Considerando que é conveniente garantir que os produtos, comunitários ou importados, que não tenham que corresponder às normas e sejam destinados à transformação industrial, não possam ser escoados para o mercado dos produtos destinados ao consumo em fresco; que, para tal, é conveniente que estes produtos sejam acompanhados de um certificado de destino industrial que ateste o fim a que se destinam e permita o respectivo controlo;
-
-Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de gestão das frutas e produtos hortícolas,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 1148/2001 da Comissão de 12 de Junho de 2001](http://publications.europa.eu/resource/celex/32001R1148) — L 156 — 9 — 13.6.2001
