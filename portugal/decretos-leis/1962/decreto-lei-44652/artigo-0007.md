@@ -1,6 +1,6 @@
-### CAPÍTULO II — Do ordenamento agrícola e do condicionamento industrial
+###### Artigo 7.º
 
-Art. 7.º Até 30 de Junho de 1963, o Governo procederá à revisão das disposições legais em vigor no continente, ilhas adjacentes e províncias ultramarinas sobre o condicionamento industrial e, tão cedo quanto possível, sobre o ordenamento agrícola.
+Até 30 de Junho de 1963, o Governo procederá à revisão das disposições legais em vigor no continente, ilhas adjacentes e províncias ultramarinas sobre o condicionamento industrial e, tão cedo quanto possível, sobre o ordenamento agrícola.
 
 A revisão visará a simplificar o sistema e, bem assim, a assegurar unidade de critério, tendo em conta os interesses do espaço económico nacional, as necessidades particulares das áreas menos desenvolvidas, o aperfeiçoamento da divisão inter-regional do trabalho, o processo de unificação dos mercados portugueses e, ainda, as condições criadas pelo alargamento da cooperação económica internacional.
 

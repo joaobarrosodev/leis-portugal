@@ -1,0 +1,3 @@
+###### Artigo 1.º
+
+Na prossecução da sua política de desenvolvimento económico, o Governo procurará fomentar o crescimento económico e social dos territórios e regiões menos desenvolvidos do espaço português, facilitando uma sã concorrência nos diversos mercados nacionais, sem prejuízo de protecção adequada e pelo prazo necessário aos novos sectores de actividade, quando ela não colida com as obrigações internacionais assumidas pelo País e se conforme com o disposto no § único do artigo 5.º do [Decreto-Lei n.º 44016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44016-1961-182232), de 8 de Novembro de 1961.
