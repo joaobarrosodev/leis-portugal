@@ -1,3 +1,5 @@
 ###### Artigo 5.º
 
 O presente diploma, com excepção do seu artigo 4.º, entrará em vigor conjuntamente com o diploma regulamentar a que se refere o artigo anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 129/98 - Diário da República n.º 110/1998, Série I-A de 1998-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842), em vigor a partir de 1998-06-12
