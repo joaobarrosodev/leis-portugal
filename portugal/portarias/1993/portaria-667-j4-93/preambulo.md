@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Olival, município de Ourém, com uma área de 1990 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Olival, município de Ourém, com a área de 1660,10 ha.
+
+> Alterado pelo/a [Portaria n.º 635/97](https://diariodarepublica.pt/dr/detalhe/portaria/635-1997-204215), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 635/97](https://diariodarepublica.pt/dr/detalhe/portaria/635-1997-204215), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores Moinhos de Vento (registo no Instituto Florestal n.º 3.1222.92), com sede em Olival, Ourém, a zona de caça associativa da freguesia de Olival (processo n.º 1313 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/00930094.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41294130.pdf)
