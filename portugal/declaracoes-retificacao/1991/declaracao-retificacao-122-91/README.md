@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-05-31 | Declaração de Rectificação n.º 122/91 |
+| 1991-07-31 | Declaração de Rectificação n.º 171/91 |
