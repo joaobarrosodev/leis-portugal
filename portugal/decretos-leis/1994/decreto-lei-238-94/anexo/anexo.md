@@ -56,7 +56,7 @@ A candela é a intensidade luminosa, numa direcção dada, de uma fonte que emit
 
 (ver documento original)
 
-A temperatura celsius t é definida pela diferença t = T - T(índice o) entre duas temperaturas termodinâmicas T e T(índice o) com T(índice o) = 273,15 K. Um intervalo ou uma diferença de temperatura podem exprimir-se quer em kelvin quer em graus celsius. A unidade grau celsius é igual à unidade kelvin.
+A temperatura Celsius t é definida pela diferença t = T - T(índice 0) entre duas temperaturas termodinâmicas T e T(índice 0) com T(índice 0) = 273,15 K. Um intervalo ou uma diferença de temperatura podem exprimir-se quer em kelvins quer em graus Celsius. A unidade grau Celsius é igual à unidade kelvin.
 
 1.2 - Outras unidades SI:
 
@@ -70,11 +70,11 @@ As definições das unidades SI suplementares são as seguintes:
 
 Unidade de ângulo plano:
 
-O radiano é o ângulo plano compreendido entre dois raios que, na circunferência de um círculo, intersectam um arco de comprimento igual ao raio desse círculo.
+O radiano é o ângulo compreendido entre dois raios de um círculo que intersectam, na circunferência, um arco de comprimento igual ao do raio.
 
 Unidade de ângulo sólido:
 
-O esterradiano é o ângulo sólido que, tendo o vértice no centro de uma esfera, intersecta na superfície dessa esfera uma área igual à de um quadrado tendo por lado o raio da esfera.
+O esterradiano é o ângulo sólido de um cone que, tendo o vértice no centro de uma esfera, intersecta na superfície dessa esfera uma área igual à de um quadrado cujo lado tem um comprimento igual ao do raio da esfera.
 
 1.2.2 - Unidades SI derivadas:
 
@@ -150,19 +150,11 @@ m.kg./s(elevado 3)/A
 
 Nota. - Os prefixos e os símbolos mencionados no n.º 1.3 não se aplicam aos nomes e aos símbolos constantes do quadro acima.
 
-3 - Unidades definidas independentemente das sete unidades SI de base:
+3 - Unidades utilizadas com o SI, cujos valores em si são obtidos experimentalmente:
 
-(ver documento original)
+(ver quadro no documento original)
 
-A unidade de massa atómica é igual a 1/12 da massa de um átomo do nuclido 12(índice c.)
-
-O electrão-volt é a energia cinética adquirida por um electrão que passa, no vazio, de um ponto para outro cujo potencial é superior em 1 V.
-
-O valor destas unidades, expresso em unidades SI, é obtido experimentalmente.
-
-Os valores indicados são extraídos do boletim Codata, n.º 63, de 1986, do Conselho Internacional Uniões Científicas.
-
-Nota. - Os prefixos e os símbolos mencionados no n.º 1.3 aplicam-se a estas duas unidades e aos seus símbolos.
+Nota. - Os prefixos e os seus símbolos mencionados no n.º 1.3 aplicam-se a estas duas unidades e aos seus símbolos.
 
 4 - Unidades e nomes de unidade admitidos unicamente em domínios especializados:
 
@@ -172,6 +164,10 @@ Nota. - Os prefixos e os seus símbolos mencionados no n.º 1.3 aplicam-se às u
 
 5 - Unidades compostas: combinando as unidades citadas neste anexo, constituem-se unidades compostas, mas deve evitar-se a combinação das unidades constantes dos n.os 1.4, 2, 3 e 4 com as demais unidades constantes do n.º 1.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 254/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2002-448753) O quadro previsto no n.º 1.3 do presente anexo é substituído pelo quadro previsto no Decreto-Lei n.º 254/2002.
+
 > Nota: [Declaração de Rectificação n.º 2/95 - Diário da República n.º 26/1995, 1º Suplemento, Série I-A de 1995-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-1995-276223) No presente anexo, no n.º 1.2.3, quadro, na col. «Em unidades SI de base ou suplementares», nas l. 2, 3 e 4, onde se lê: «S - 1 m. kg. S(elevado a -2) m. kg. s(elevado a -2)» deve ler-se: «s(elevado a -1) m. kg. s(elevado a -2) m2. kg. s(elevado a -2)» na última linha, onde se lê «m2. s(elevado a -8)» deve ler-se «m2. s(elevado a -2)» e na col. «Grandeza» do mesmo quadro, onde se lê: «[...] Fluxo de indução magnético. [...] Actividades (raios ionizantes). [...]» deve ler-se: «[...] Fluxo de indução magnética. [...] Actividade. [...]» Na l. 7, onde se lê «M(elevado a -1). kg. s(elevado a -1), ou N. s. m2» deve ler-se «m(elevado a -1). kg. s(elevado a -1), ou N. s. m(elevado a -2)». No n.º 1.3, quadro, na última coluna, «Símbolo», onde se lê «(eta)» deve ler-se «(ni)». No n.º 2, na última coluna, «Valor», onde se lê «(pi)» deve ler-se «(Pi)» e na l. 3, onde se lê «(pi)/648800» deve ler-se (Pi)/648000».
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 254/2002 - Diário da República n.º 270/2002, Série I-A de 2002-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2002-448753), em vigor a partir de 2002-11-27
 
 > Retificado pelo/a [Declaração de Rectificação n.º 2/95 - Diário da República n.º 26/1995, 1º Suplemento, Série I-A de 1995-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-1995-276223), em vigor a partir de 1995-01-31
