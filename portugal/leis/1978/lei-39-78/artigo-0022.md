@@ -1,3 +1,5 @@
-###### ARTIGO 22.º — (Disposições regulamentares)
+###### Artigo 22.º — (Disposições regulamentares)
 
-Os trâmites do processo eleitoral não constantes dos artigos anteriores serão estabelecidos em regulamento a publicar no Diário da República.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 348/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1980-464003), publicado em 1980-09-03.
