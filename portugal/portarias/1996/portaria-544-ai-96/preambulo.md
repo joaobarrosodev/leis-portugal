@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia e município da Azambuja, com uma área de 2733,6998 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município da Azambuja, com a área de 2712,1618 ha.
+
+> Alterado pelo/a [Portaria n.º 965/97](https://diariodarepublica.pt/dr/detalhe/portaria/965-1997-649080), publicado em 1997-09-15.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 965/97](https://diariodarepublica.pt/dr/detalhe/portaria/965-1997-649080), publicado em 1997-09-15.
 
 2.º Pelo presente diploma é concessionada, até 28 de Junho de 2006, à Associação Desportiva de Caçadores do Concelho da Azambuja (registo da Direcção-Geral das Florestas n.º 3.707.90), com sede na Rua de Vítor Cordon, 77, Azambuja, a zona de caça associativa da freguesia da Azambuja (processo n.º 1558 da Direcção-Geral das Florestas).
 
