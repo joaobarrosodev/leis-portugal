@@ -1,0 +1,5 @@
+###### Artigo 9.º
+
+1. Cinco anos após a entrada em vigor da presente directiva, ou seja durante uma segunda fase, a potência máxima de entrada do circuito balastro-lâmpada deve respeitar os termos do anexo IV, em especial para efeitos do artigo 2.o
+
+2. Até 31 de Dezembro de 2005, a Comissão deve apresentar, ao Parlamento Europeu e ao Conselho, uma avaliação dos resultados obtidos em função dos resultados previstos. Tendo em vista atingir uma terceira fase de aumento da eficiência energética, a Comissão, em consulta com as partes interessadas, apresentará, se necessário, propostas relativas a posteriores melhorias da eficiência energética dos balastros. A potência máxima de entrada dos circuitos balastro-lâmpada e a data da sua entrada em vigor basear-se-ão em níveis económica e tecnicamente justificados em função das circunstâncias do momento. Deverá ser tida em conta qualquer outra medida considerada adequada para aumentar a eficiência energética inerente dos balastros e para incentivar a utilização de sistemas de controlo de iluminação que economizem energia.
