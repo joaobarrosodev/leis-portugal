@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Serviços locais)
+###### Artigo 19.º — (Serviços locais)
 
 1 - O Centro disporá de serviços locais, com o objectivo de uma maior aproximação entre os serviços e as populações.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Repartição de Atribuição de Prestações)
+###### Artigo 8.º — (Repartição de Atribuição de Prestações)
 
 1 - A Repartição de Atribuição de Prestações é constituída por 5 secções.
 

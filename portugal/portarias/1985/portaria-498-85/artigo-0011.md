@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Divisão de Gestão Financeira)
+###### Artigo 11.º — (Divisão de Gestão Financeira)
 
 1 - Na Divisão de Gestão Financeira integram-se a repartição de Contabilidade e a Tesouraria.
 

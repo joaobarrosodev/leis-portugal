@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Repartição Administrativa)
+###### Artigo 14.º — (Repartição Administrativa)
 
 1 - A Repartição Administrativa é constituída por 4 secções.
 

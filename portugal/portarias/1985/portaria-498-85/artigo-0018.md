@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Serviço de Fiscalização)
+###### Artigo 18.º — (Serviço de Fiscalização)
 
 1 - Compete ao Serviço de Fiscalização:
 

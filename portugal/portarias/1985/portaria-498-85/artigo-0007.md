@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Repartição de Identificação e Registo de Remunerações)
+###### Artigo 7.º — (Repartição de Identificação e Registo de Remunerações)
 
 1 - A Repartição de Identificação e Registo de Remunerações é constituída por 5 secções.
 

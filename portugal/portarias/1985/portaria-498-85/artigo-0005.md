@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Enunciação dos serviços)
+###### Artigo 5.º — (Enunciação dos serviços)
 
 O Centro dispõe dos seguintes serviços:
 
