@@ -6,7 +6,7 @@
 
 3. Deverá ainda constar do processo de candidatura uma declaração do candidato, ilidível a todo o tempo, da qual conste que não está abrangido pelas inelegibilidades fixadas pelo artigo 5.º e de que aceita a candidatura.
 
-4. Os proponentes deverão fazer prova de inscrição no recenseamento e as suas assinaturas serão notarialmente reconhecidas.
+4 - Os proponentes deverão fazer prova de inscrição no recenseamento, indicando, também, o número, data e entidade emitente do respectivo bilhete de identidade ou passaporte.
 
 5. Para efeitos do disposto no n.º 1, devem entender-se por mais elementos de identificação os seguintes:
 
@@ -17,3 +17,5 @@ Idade, número, arquivo de identificação e data do bilhete de identidade, fili
 7. O proponente deverá apresentar o requerimento da certidão referida no n.º 6, em duplicado, indicando expressamente o nome do candidato proposto, devendo o duplicado ser arquivado.
 
 8. Em caso de extravio da certidão devidamente comprovado, poderá ser passada 2.ª via, onde se fará expressamente menção desse facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 110/97 - Diário da República n.º 214/1997, Série I-A de 1997-09-16](https://diariodarepublica.pt/dr/detalhe/lei/110-1997-649170), em vigor a partir de 1997-09-17
