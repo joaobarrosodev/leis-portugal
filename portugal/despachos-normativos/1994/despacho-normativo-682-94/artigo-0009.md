@@ -39,3 +39,7 @@ d) Juros sobre empréstimos e outros encargos financeiros;
 e) Cauções e garantias bancárias;
 
 f) O IVA envolvido, se as entidades beneficiárias forem ressarcidas desse imposto.
+
+7 - As despesas de investimento referidas no n.º 2 do presente artigo para reconversão das instalações licenciadas até à data da outorga dos contratos de concessão das empresas concessionárias de transporte e distribuição de gás natural são elegíveis, sem prejuízo do disposto no artigo 1.º do Decreto-Lei n.º 262/89, de 17 de Agosto, quanto ao respectivo processo de licenciamento.
+
+> Alterado pelo/a Artigo único do/a [Despacho Normativo n.º 36/97](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-1997-149617), publicado em 1997-07-22.
