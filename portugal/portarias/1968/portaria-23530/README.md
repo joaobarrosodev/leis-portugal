@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-08-10 | Portaria n.º 23530 |
+| 1979-08-10 | Portaria n.º 415/79 |

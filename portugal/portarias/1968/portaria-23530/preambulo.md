@@ -8,7 +8,11 @@ Artigo 1.º É instituído na Faculdade de Ciências da Universidade do Porto o 
 
 Art. 2.º O Prémio será atribuído anualmente ao aluno distinto mais classificado na disciplina de Química Física Geral que tenha revelado gosto e aptidões para a investigação.
 
-§ único. Não havendo alunos nas condições referidas, o Prémio será atribuído ao aluno com mais elevada média de classificações nas disciplinas de Química Inorgânica Geral, Química Orgânica Geral e Química Física Geral e com a classificação mínima de 14 valores em cada uma.
+§ 1.º Não havendo alunos nas condições referidas, o Prémio será atribuído ao aluno com maior média de classificações nas disciplinas de Química Inorgânica Geral, Química Orgânica Geral e Química Física Geral e com classificação mínima de 14 valores em cada uma.
+
+§ 2.º No caso de as disciplinas atrás mencionadas deixarem de figurar nos planos de estudo, o conselho científico da Faculdade fixará as disciplinas a considerar para a atribuição do Prémio.
+
+> Alterado pelo/a [Portaria n.º 415/79](https://diariodarepublica.pt/dr/detalhe/portaria/415-1979-377697), publicado em 1979-08-10.
 
 Art. 3.º As importâncias dos prémios que não forem atribuídas em qualquer ano, por falta de candidatos nas condições exigidas, transitarão para o ano seguinte, podendo, deste modo, ser distribuídos vários prémios no mesmo ano.
 
