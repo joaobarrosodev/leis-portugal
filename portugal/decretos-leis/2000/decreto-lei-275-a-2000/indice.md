@@ -437,3 +437,5 @@
 [Artigo 179.º — Norma revogatória](artigo-0179.md)
 
 [Assinatura](assinatura.md)
+
+[ANEXO I ao ANEXO VI](anexo-i-ao-anexo-vi.md)
