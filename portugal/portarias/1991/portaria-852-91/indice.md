@@ -26,7 +26,7 @@
 
 [Artigo 12.º — Conselho técnico](artigo-0012.md)
 
-[Artigo 13.º — Conselho de adjuntos do director clínico](artigo-0013.md)
+[Artigo 13.º — Conselho de directores clínicos adjuntos](artigo-0013.md)
 
 [Artigo 14.º — Comissão médica](artigo-0014.md)
 
@@ -50,7 +50,7 @@
 
 [Artigo 24.º — Conselhos directivos](artigo-0024.md)
 
-[Artigo 25.º — Adjuntos do director clínico](artigo-0025.md)
+[Artigo 25.º — Directores clínicos adjuntos dos hospitais integrados](artigo-0025.md)
 
 [Artigo 26.º — Administradores dos hospitais integrados](artigo-0026.md)
 
