@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-05-23 | Decreto do Presidente da República n.º 32/2003 |
+| 2003-06-05 | Declaração de Rectificação n.º 8/2003 |
