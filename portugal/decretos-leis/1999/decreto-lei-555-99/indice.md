@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições preliminares
 
+[Artigo 1.º — Objecto](artigo-0001.md)
+
 [Artigo 2.º — Definições](artigo-0002.md)
 
 [Artigo 3.º — Regulamentos municipais](artigo-0003.md)
@@ -54,7 +56,7 @@
 
 [Artigo 20.º — Apreciação dos projectos de obras de edificação](artigo-0020.md)
 
-[Artigo 21.º — Apreciação dos projectos de loteamento e de obras de urbanização](artigo-0021.md)
+[Artigo 21.º — Apreciação dos projectos de loteamento, obras de urbanização e trabalhos de remodelação de terrenos](artigo-0021.md)
 
 [Artigo 22.º — Discussão pública](artigo-0022.md)
 
@@ -72,9 +74,9 @@
 
 [Artigo 28.º — Âmbito](artigo-0028.md)
 
-[Artigo 29.º — Decisão final](artigo-0029.md)
+[Artigo 29.º — Apreciação liminar](artigo-0029.md)
 
-[Artigo 30.º — Apreciação liminar](artigo-0030.md)
+[Artigo 30.º — Decisão final](artigo-0030.md)
 
 [Artigo 31.º — Indeferimento do pedido de autorização](artigo-0031.md)
 
@@ -106,7 +108,7 @@
 
 [Artigo 41.º — Localização](artigo-0041.md)
 
-[Artigo 42.º — Parecer da comissão de coordenação regional](artigo-0042.md)
+[Artigo 42.º — Parecer da direcção regional do ambiente e do ordenamento do território](artigo-0042.md)
 
 [Artigo 43.º — Áreas para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos](artigo-0043.md)
 
@@ -298,7 +300,7 @@
 
 [Artigo 118.º — Conflitos decorrentes da aplicação dos regulamentos municipais](artigo-0118.md)
 
-[Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões administrativas e restrições de utilidade pública](artigo-0119.md)
+[Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões e restrições de utilidade pública e outros instrumentos relevantes](artigo-0119.md)
 
 [Artigo 120.º — Dever de informação](artigo-0120.md)
 
@@ -321,3 +323,5 @@
 [Artigo 129.º — Revogações](artigo-0129.md)
 
 [Artigo 130.º — Entrada em vigor](artigo-0130.md)
+
+[Assinatura](assinatura.md)

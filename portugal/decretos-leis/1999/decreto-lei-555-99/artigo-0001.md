@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma estabelece o regime jurídico da urbanização e da edificação.

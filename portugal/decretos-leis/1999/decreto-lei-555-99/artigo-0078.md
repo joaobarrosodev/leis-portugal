@@ -8,6 +8,8 @@ a) Publicação de aviso em boletim municipal ou, quando este não exista, atrav
 
 b) Publicação de aviso num jornal de âmbito local, quando o número de lotes seja inferior a 20, ou num jornal de âmbito nacional, nos restantes casos.
 
-3 - Compete ao Ministro do Equipamento, do Planeamento e da Administração do Território aprovar, por portaria, os modelos dos avisos referidos nos números anteriores.
+3 - Compete ao Ministro do Ambiente e do Ordenamento do Território aprovar, por portaria, os modelos dos avisos referidos nos números anteriores.
 
-4 - Os editais e os avisos previstos nos números anteriores devem mencionar, consoante os casos, as especificações previstas nas alíneas a) a g) do n.º 1 e a) a c) e f) a i) do n.º 3 do artigo 77.º
+4 - Os editais e os avisos previstos nos números anteriores devem mencionar, consoante os casos, as especificações previstas nas alíneas a) a g) do n.º 1 e a) a c) e f) a i) do n.º 4 do artigo 77.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

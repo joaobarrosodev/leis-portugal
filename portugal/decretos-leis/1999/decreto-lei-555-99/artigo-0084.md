@@ -14,4 +14,6 @@ d) Não hajam sido efectuadas as correcções ou alterações que hajam sido int
 
 3 - A câmara municipal pode ainda accionar as cauções referidas nos artigos 25.º e 54.º
 
-4 - Logo que se mostre reembolsada das despesas efectuadas nos termos do presente artigo, a câmara municipal procede ao levantamento do embargo que possa ter sido decretado ou, quando se trate de obras de urbanização, emite oficiosamente novo alvará, competindo ao presidente da câmara dar conhecimento das respectivas deliberações, quando seja caso disso, à comissão de coordenação regional e ao conservador do registo predial.
+4 - Logo que se mostre reembolsada das despesas efectuadas nos termos do presente artigo, a câmara municipal procede ao levantamento do embargo que possa ter sido decretado ou, quando se trate de obras de urbanização, emite oficiosamente novo alvará, competindo ao presidente da câmara dar conhecimento das respectivas deliberações, quando seja caso disso, à direcção regional do ambiente e do ordenamento do território e ao conservador do registo predial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

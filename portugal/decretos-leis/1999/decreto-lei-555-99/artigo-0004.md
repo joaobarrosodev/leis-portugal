@@ -4,11 +4,11 @@
 
 2 - Estão sujeitas a licença administrativa:
 
-a) As operações de loteamento em área não abrangida por plano de pormenor;
+a) As operações de loteamento em área não abrangida por plano de pormenor ou abrangida por plano de pormenor que não contenha as menções constantes das alíneas a), c), d), e) e f) do n.º 1 do artigo 91.º do Decreto-Lei n.º 380/99, de 22 de Setembro;
 
-b) As obras de urbanização e os trabalhos de remodelação de terrenos em área não abrangida por uma operação de loteamento;
+b) As obras de urbanização e os trabalhos de remodelação de terrenos em área não abrangida por operação de loteamento, bem como a criação ou remodelação de infra-estruturas que, não obstante se inserirem em área abrangida por operação de loteamento, estejam sujeitas a legislação específica que exija a intervenção de entidades exteriores ao município no procedimento de aprovação dos respectivos projectos das especialidades;
 
-c) As obras de construção, de ampliação ou de alteração em área não abrangida por operação de loteamento ou plano de pormenor, sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
+c) As obras de construção, de ampliação ou de alteração em área não abrangida por operação de loteamento ou plano de pormenor que contenha as menções referidas na alínea a), sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
 
 d) As obras de reconstrução, ampliação, alteração ou demolição de edifícios classificados ou em vias de classificação e as obras de construção, reconstrução, ampliação, alteração ou demolição de edifícios situados em zona de protecção de imóvel classificado ou em vias de classificação ou em áreas sujeitas a servidão administrativa ou restrição de utilidade pública;
 
@@ -16,11 +16,11 @@ e) A alteração da utilização de edifícios ou suas fracções em área não 
 
 3 - Estão sujeitas a autorização administrativa:
 
-a) As operações de loteamento em área abrangida por plano de pormenor;
+a) As operações de loteamento em área abrangida por plano de pormenor que contenha as menções referidas na parte final da alínea a) do número anterior;
 
-b) As obras de urbanização e os trabalhos de remodelação de terrenos em área abrangida por operação de loteamento;
+b) As obras de urbanização e os trabalhos de remodelação de terrenos em área abrangida por operação de loteamento e que não respeitem à criação ou remodelação de infra-estruturas sujeitas à legislação específica referida na parte final da alínea b) do número anterior;
 
-c) As obras de construção, de ampliação ou de alteração em área abrangida por operação de loteamento, plano de pormenor ou em área urbana consolidada como tal identificada em plano municipal de ordenamento do território para a qual não seja necessária a fixação de novos parâmetros urbanísticos, sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
+c) As obras de construção, de ampliação ou de alteração em área abrangida por operação de loteamento ou por plano de pormenor que contenha as menções referidas na parte final da alínea a) do número anterior, sem prejuízo do disposto na alínea b) do n.º 1 do artigo 6.º;
 
 d) As obras de reconstrução salvo as previstas na alínea d) do número anterior;
 
@@ -29,3 +29,5 @@ e) As obras de demolição de edificações existentes que não se encontrem pre
 f) A utilização de edifícios ou suas fracções, bem como as alterações à mesma que não se encontrem previstas na alínea e) do número anterior;
 
 g) As demais operações urbanísticas que não estejam isentas ou dispensadas de licença ou autorização, nos termos do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02.

@@ -8,14 +8,18 @@ b) Existir declaração de utilidade pública para efeitos de expropriação que
 
 c) Tiver sido objecto de parecer negativo, ou recusa de aprovação ou autorização de qualquer entidade consultada nos termos do presente diploma cuja decisão seja vinculativa para os órgãos municipais.
 
-2 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas nas alíneas a) e b) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
+2 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas nas alíneas a), b), c) e d) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento em:
 
 a) A operação urbanística afectar negativamente o património arqueológico, histórico, cultural ou paisagístico, natural ou edificado;
 
 b) A operação urbanística constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas ou serviços gerais existentes ou implicar, para o município, a construção ou manutenção de equipamentos, a realização de trabalhos ou a prestação de serviços por este não previstos, designadamente quanto a arruamentos e redes de abastecimento de água, de energia eléctrica ou de saneamento.
 
-3 - Quando o pedido de licenciamento tiver por objecto a realização das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º, pode ainda ser indeferido quando a obra seja susceptível de manifestamente afectar a estética das povoações, a sua adequada inserção no ambiente urbano ou a beleza das paisagens, designadamente em resultado da desconformidade com as cérceas dominantes, a volumetria das edificações e outras prescrições expressamente previstas em regulamento.
+3 - Quando o pedido de licenciamento tiver por objecto a realização das operações urbanísticas referidas na alínea b) do n.º 2 do artigo 4.º, o indeferimento pode ainda ter lugar com fundamento na desconformidade com as condições impostas no licenciamento ou autorização da operação de loteamento nos casos em que esta tenha precedido ou acompanhado o pedido.
 
-4 - O pedido de licenciamento das obras referidas na alínea c) do n.º 2 do artigo 4.º deve ser indeferido na ausência de arruamentos ou de infra-estruturas de abastecimento de água e saneamento ou se a obra projectada constituir, comprovadamente, uma sobrecarga incomportável para as infra-estruturas existentes.
+4 - Quando o pedido de licenciamento tiver por objecto a realização das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º, pode ainda ser indeferido quando a obra seja susceptível de manifestamente afectar a estética das povoações, a sua adequada inserção no ambiente urbano ou a beleza das paisagens, designadamente em resultado da desconformidade com as cérceas dominantes, a volumetria das edificações e outras prescrições expressamente previstas em regulamento.
 
-5 - O pedido de licenciamento das operações referidas na alínea e) do n.º 2 do artigo 4.º pode ainda ser indeferido quando se conclua pela não verificação das condições referidas no n.º 1 do artigo 62.º, ou que suscitam sobrecarga incomportável para as infra-estruturas existentes.
+5 - O pedido de licenciamento das obras referidas nas alíneas c) e d) do n.º 2 do artigo 4.º deve ser indeferido na ausência de arruamentos ou de infra-estruturas de abastecimento de água e saneamento.
+
+6 - O pedido de licenciamento das operações referidas na alínea e) do n.º 2 do artigo 4.º pode ainda ser indeferido quando se conclua pela não verificação das condições referidas no n.º 1 do artigo 62.º, ou que suscitam sobrecarga incomportável para as infra-estruturas existentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

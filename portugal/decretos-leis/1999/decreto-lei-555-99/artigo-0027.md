@@ -2,9 +2,9 @@
 
 1 - A requerimento do interessado, podem ser alterados os termos e condições da licença antes do início das obras ou trabalhos a que a mesma se refere.
 
-2 - A licença de operação de loteamento apenas pode ser alterada decorridos três anos após a sua concessão, salvo o disposto no artigo 48.º
+2 - A alteração da licença da operação de loteamento é precedida de discussão pública, a efectuar nos termos estabelecidos no n.º 3 do artigo 22.º, com as necessárias adaptações, salvo se houver consentimento escrito dos proprietários de todos os lotes constantes do alvará, sem prejuízo do disposto no artigo 48.º
 
-3 - A alteração da licença de operação de loteamento antes de decorrido o prazo de três anos previsto no número anterior só pode ser licenciada mediante autorização escrita dos proprietários de dois terços dos lotes abrangidos.
+3 - A alteração da licença de operação de loteamento não pode ser aprovada se ocorrer oposição escrita dos proprietários da maioria dos lotes constantes do alvará, desde que nela se inclua a maioria dos proprietários abrangidos pela alteração.
 
 4 - A alteração à licença obedece ao procedimento estabelecido na presente subsecção, com as especialidades constantes dos números seguintes.
 
@@ -14,6 +14,8 @@
 
 7 - A alteração da licença dá lugar a aditamento ao alvará, que, no caso de operação de loteamento, deve ser comunicado oficiosamente à conservatória do registo predial competente, para efeitos de averbamento.
 
-8 - As alterações à licença de loteamento que se traduzam na variação das áreas de implantação e de construção até 3%, desde que não impliquem aumento do número de fogos ou alteração de parâmetros urbanísticos constantes de plano municipal de ordenamento do território, são aprovadas por simples deliberação da câmara municipal, com dispensa de quaisquer outras formalidades.
+8 - As alterações à licença de loteamento que se traduzam na variação das áreas de implantação e de construção até 3%, desde que não impliquem aumento do número de fogos ou alteração de parâmetros urbanísticos constantes de plano municipal de ordenamento do território, são aprovadas por simples deliberação da câmara municipal, com dispensa de quaisquer outras formalidades, sem prejuízo das demais disposições legais e regulamentares aplicáveis.
 
-9 - Exceptuam-se do disposto nos n.os 2 e 4 a 6 as alterações às condições da licença que se refiram ao prazo de conclusão das operações urbanísticas licenciadas ou ao montante da caução para garantia das obras de urbanização, que se regem pelos artigos 53.º, 54.º e 58.º
+9 - Exceptuam-se do disposto nos n.os 2 a 6 as alterações às condições da licença que se refiram ao prazo de conclusão das operações urbanísticas licenciadas ou ao montante da caução para garantia das obras de urbanização, que se regem pelos artigos 53.º, 54.º e 58.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

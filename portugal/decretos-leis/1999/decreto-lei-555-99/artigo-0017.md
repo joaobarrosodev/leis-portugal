@@ -2,8 +2,10 @@
 
 1 - O conteúdo da informação prévia aprovada vincula as entidades competentes na decisão sobre um eventual pedido de licenciamento ou autorização da operação urbanística a que respeita, desde que tal pedido seja apresentado no prazo de um ano a contar da data da notificação da mesma ao requerente.
 
-2 - Nos casos abrangidos pelo número anterior, é dispensada no procedimento de licenciamento a consulta às entidades exteriores ao município que se tenham pronunciado no âmbito do pedido de informação prévia, desde que esta tenha sido favorável e o pedido de licenciamento com ela se conforme.
+2 - Nos casos abrangidos pelo número anterior, é dispensada no procedimento de licenciamento a consulta às entidades exteriores ao município em matéria sobre a qual se tenham pronunciado no âmbito do pedido de informação prévia, desde que esta tenha sido favorável e o pedido de licenciamento com ela se conforme.
 
-3 - É reduzido para metade o prazo para a decisão sobre o pedido de licenciamento ou autorização, sempre que este tenha sido instruído com informação prévia favorável de carácter vinculativo nos termos do n.º 1.
+3 - Quando a informação prévia favorável respeite a pedido formulado nos termos do n.º 2 do artigo 14.º e tenha carácter vinculativo nos termos do n.º 1 do presente artigo, é reduzido para metade o prazo para decisão sobre o pedido de licenciamento ou autorização.
 
 4 - Não se suspende o procedimento de licenciamento ou autorização nos termos do artigo 13.º sempre que o pedido tenha sido instruído com informação prévia favorável de carácter vinculativo, nos termos do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

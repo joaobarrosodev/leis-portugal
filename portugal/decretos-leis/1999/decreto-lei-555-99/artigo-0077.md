@@ -8,9 +8,9 @@ b) Identificação do prédio objecto da operação de loteamento ou das obras d
 
 c) Identificação dos actos dos órgãos municipais relativos ao licenciamento ou autorização da operação de loteamento e das obras de urbanização;
 
-d) Enquadramento da operação urbanística em plano municipal de ordenamento do território em vigor;
+d) Enquadramento da operação urbanística em plano municipal do ordenamento do território em vigor, bem como na respectiva unidade de execução, se a houver;
 
-e) Número de lotes e indicação da área, localização, finalidade, área de implantação, área de construção, número de pisos e número de fogos de cada um dos lotes;
+e) Número de lotes e indicação da área, localização, finalidade, área de implantação, área de construção, número de pisos e número de fogos de cada um dos lotes, com especificação dos fogos destinados a habitações a custos controlados, quando previstos;
 
 f) Cedências obrigatórias, sua finalidade e especificação das parcelas a integrar no domínio municipal;
 
@@ -53,3 +53,5 @@ c) O uso a que se destina o edifício ou fracção autónoma.
 6 - O alvará de licença ou autorização a que se refere o número anterior deve ainda mencionar, quando for caso disso, que o edifício a que respeita preenche os requisitos legais para a constituição da propriedade horizontal.
 
 7 - No caso de substituição do titular de alvará de licença ou autorização, o substituto deve disso fazer prova junto do presidente da câmara para que este proceda ao respectivo averbamento no prazo de 15 dias a contar da data da substituição.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

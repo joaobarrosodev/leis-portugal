@@ -10,7 +10,7 @@ c) No prazo de 45 dias, no caso de obras previstas nas alíneas c) e d) do n.º 
 
 d) No prazo de 30 dias, no caso de alteração da utilização de edifício ou de sua fracção.
 
-2 - O prazo previsto na alínea a) do número anterior conta-se a partir do termo do período de discussão pública.
+2 - O prazo previsto na alínea a) do número anterior conta-se, consoante os casos, a partir do termo do período de discussão pública ou, quando não haja lugar à sua realização, nos termos previstos no n.º 3.
 
 3 - Os prazos previstos nas alíneas b) e d) do n.º 1 contam-se a partir:
 
@@ -28,6 +28,10 @@ b) Da data da recepção do último dos pareceres, autorizações ou aprovaçõe
 
 c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovações, sempre que alguma das entidades consultadas não se pronuncie até essa data.
 
-5 - No caso das obras previstas nas alíneas c) e d) do n.º 2 do artigo 4.º, a câmara municipal pode, a requerimento do interessado, aprovar uma licença parcial para construção da estrutura, imediatamente após a entrega de todos os projectos das especialidades e desde que se mostrem aprovado o projecto de arquitectura e prestada caução para demolição da estrutura até ao piso de menor cota em caso de indeferimento.
+5 - Quando o pedido de licenciamento de obras de urbanização seja apresentado em simultâneo com o pedido de licenciamento de operação de loteamento, o prazo previsto na alínea b) do n.º 1 conta-se a partir da deliberação que aprove o pedido de loteamento.
 
-6 - Nos casos referidos no número anterior, o deferimento do pedido de licença parcial dá lugar à emissão de alvará.
+6 - No caso das obras previstas nas alíneas c) e d) do n.º 2 do artigo 4.º, a câmara municipal pode, a requerimento do interessado, aprovar uma licença parcial para construção da estrutura, imediatamente após a entrega de todos os projectos das especialidades e desde que se mostrem aprovado o projecto de arquitectura e prestada caução para demolição da estrutura até ao piso de menor cota em caso de indeferimento.
+
+7 - Nos casos referidos no número anterior, o deferimento do pedido de licença parcial dá lugar à emissão de alvará.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

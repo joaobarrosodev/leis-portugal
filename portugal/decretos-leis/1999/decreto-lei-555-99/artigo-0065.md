@@ -4,8 +4,10 @@
 
 2 - A vistoria é efectuada por uma comissão composta, no mínimo, por três técnicos, a designar pela câmara municipal, dos quais pelo menos dois devem ter formação e habilitação legal para assinar projectos correspondentes à obra objecto de vistoria.
 
-3 - O requerente da licença de utilização, os autores dos projectos e o técnico responsável pela direcção técnica da obra participam, sem direito a voto, na vistoria, devendo para o efeito ser convocados pela câmara municipal.
+3 - A data da realização da vistoria é notificada pela câmara municipal às entidades que a ela devem comparecer nos termos de legislação específica, bem como ao requerente da licença de utilização que pode fazer-se acompanhar dos autores dos projectos e pelo técnico responsável pela direcção técnica da obra, que participam, sem direito a voto, na vistoria.
 
 4 - As conclusões da vistoria são obrigatoriamente seguidas na decisão sobre o pedido de licenciamento ou autorização de utilização.
 
 5 - No caso de obras de alteração decorrentes da vistoria, a emissão do alvará depende da verificação da sua adequada realização, através de nova vistoria.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -6,7 +6,7 @@
 
 3 - Quando o pedido respeite a mais de um dos tipos de operações urbanísticas referidos no artigo 2.º directamente relacionadas, o requerimento deve identificar todas as operações nele abrangidas, aplicando-se neste caso a forma de procedimento correspondente ao tipo de operação mais complexa.
 
-4 - O pedido é acompanhado dos elementos instrutórios previstos em portaria aprovada pelo Ministro do Equipamento, do Planeamento e da Administração do Território, para além dos documentos especialmente referidos no presente diploma.
+4 - O pedido é acompanhado dos elementos instrutórios previstos em portaria aprovada pelos Ministros do Equipamento Social e do Ambiente e do Ordenamento do Território, para além dos documentos especialmente referidos no presente diploma.
 
 5 - O município fixa em regulamento o número mínimo de cópias dos elementos que devem instruir cada processo.
 
@@ -17,3 +17,5 @@
 8 - O responsável pela instrução do procedimento regista no processo a junção subsequente de quaisquer novos documentos e a data das consultas a entidades exteriores ao município e da recepção das respectivas respostas, quando for caso disso, bem como a data e o teor das decisões dos órgãos municipais.
 
 9 - No caso de substituição do requerente, do responsável por qualquer dos projectos apresentados ou do director técnico da obra, o substituto deve disso fazer prova junto do presidente da câmara municipal para que este proceda ao respectivo averbamento no prazo de 15 dias a contar da data da substituição.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -16,10 +16,12 @@
 
 8 - O parecer, autorização ou aprovação das entidades consultadas deve ser recebido pelo presidente da câmara municipal ou pelo requerente, consoante quem houver promovido a consulta, no prazo de 20 dias ou do estabelecido na legislação aplicável a contar da data da recepção do processo ou dos elementos a que se refere o n.º 5.
 
-9 - Considera-se haver concordância daquelas entidades com a pretensão formulada se os respectivos pareceres, autorizações ou aprovações não forem recebidos dentro do prazo fixado no número anterior.
+9 - Considera-se haver concordância daquelas entidades com a pretensão formulada se os respectivos pareceres, autorizações ou aprovações não forem recebidos dentro do prazo fixado no número anterior, sem prejuízo do disposto em legislação específica.
 
 10 - As entidades exteriores ao município devem pronunciar-se exclusivamente no âmbito das suas atribuições e competências.
 
-11 - Os pareceres das entidades exteriores ao município só têm carácter vinculativo quando tal resulte da lei, desde que se fundamentem em condicionamentos legais ou regulamentares e sejam recebidos dentro do prazo fixado no n.º 8.
+11 - Os pareceres das entidades exteriores ao município só têm carácter vinculativo quando tal resulte da lei, desde que se fundamentem em condicionalismos legais ou regulamentares e sejam recebidos dentro do prazo fixado no n.º 8, sem prejuízo do disposto em legislação específica.
 
-12 - O presidente da câmara municipal pode delegar nos vereadores as competências referidas nos n.os 1 e 4.
+12 - O presidente da câmara municipal pode delegar nos vereadores ou nos dirigentes dos serviços municipais as competências previstas nos n.os 1 e 4.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

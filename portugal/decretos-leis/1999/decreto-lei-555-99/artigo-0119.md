@@ -1,6 +1,6 @@
-###### Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões administrativas e restrições de utilidade pública
+###### Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões e restrições de utilidade pública e outros instrumentos relevantes
 
-As câmaras municipais devem manter compilados os instrumentos de gestão territorial e as servidões administrativas e restrições de utilidade pública especialmente aplicáveis na área do município, nomeadamente:
+1 - As câmaras municipais devem manter actualizada a relação dos instrumentos de gestão territorial e as servidões administrativas e restrições de utilidade pública especialmente aplicáveis na área do município, nomeadamente:
 
 a) Os referentes a plano regional de ordenamento do território, planos especiais de ordenamento do território, planos municipais e intermunicipais de ordenamento do território, medidas preventivas, áreas de desenvolvimento urbano prioritário, áreas de construção prioritária, áreas críticas de recuperação e reconversão urbanística e alvarás de loteamento em vigor;
 
@@ -21,3 +21,7 @@ h) Parques nacionais, parques naturais, reservas naturais, reservas de recreio, 
 i) Áreas integradas na Reserva Agrícola Nacional, a que se refere o Decreto-Lei n.º 196/89, de 14 de Junho;
 
 j) Áreas integradas na Reserva Ecológica Nacional, a que se refere o Decreto-Lei n.º 93/90, de 19 de Março.
+
+2 - As câmaras municipais mantêm igualmente actualizada a relação dos regulamentos municipais referidos no artigo 3.º, dos programas de acção territorial em execução, bem como das unidades de execução delimitadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02.

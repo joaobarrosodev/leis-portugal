@@ -1,5 +1,7 @@
 ###### Artigo 51.º — Estatísticas dos alvarás
 
-1 - O conservador do registo predial remete mensalmente à comissão de coordenação regional, até ao dia 15 de cada mês, cópia, entregue pelo respectivo titular, dos alvarás de loteamento e respectivos anexos cujos registos tenham sido requeridos no mês anterior.
+1 - O conservador do registo predial remete mensalmente à direcção regional do ambiente e do ordenamento do território, até ao 15.º dia de cada mês, cópia, entregue pelo respectivo titular, dos alvarás de loteamento e respectivos anexos cujos registos tenham sido requeridos no mês anterior.
 
 2 - A falta de entrega dos documentos referidos no número anterior determina a realização do registo como provisório.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

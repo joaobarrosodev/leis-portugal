@@ -1,5 +1,5 @@
 ###### Artigo 41.º — Localização
 
-1 - As operações de loteamento só podem realizar-se em solo urbano.
+As operações de loteamento só podem realizar-se nas áreas situadas dentro do perímetro urbano e em terrenos já urbanizados ou cuja urbanização se encontre programada em plano municipal de ordenamento do território.
 
-2 - Consideram-se como solo urbano, para efeitos do disposto no número anterior, os solos já urbanizados ou cuja urbanização se encontre programada em plano director municipal.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

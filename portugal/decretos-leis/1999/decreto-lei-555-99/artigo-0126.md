@@ -1,5 +1,7 @@
 ###### Artigo 126.º — Elementos estatísticos
 
-1 - A câmara municipal envia mensalmente para o Instituto Nacional de Estatística os elementos estatísticos identificados em portaria do Ministro do Equipamento, do Planeamento e da Administração do Território.
+1 - A câmara municipal envia mensalmente para o Instituto Nacional de Estatística os elementos estatísticos identificados em portaria conjunta dos Ministros do Planeamento e do Ambiente e do Ordenamento do Território.
 
 2 - Os suportes a utilizar na prestação da informação referida no número anterior serão fixados pelo Instituto Nacional de Estatística, após auscultação das entidades envolvidas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -12,8 +12,10 @@
 
 6 - Sem prejuízo do disposto nos números anteriores, o presidente da câmara municipal deve conhecer a qualquer momento, até à decisão final, de qualquer questão que prejudique o desenvolvimento normal do procedimento ou impeça a tomada de decisão sobre o objecto do pedido, nomeadamente a ilegitimidade do requerente e a caducidade do direito que se pretende exercer.
 
-7 - Salvo no que respeita às consultas a que se refere o artigo 19.º, se a decisão final depender da decisão de uma questão que seja da competência de outro órgão administrativo ou dos tribunais, deve o presidente da câmara municipal suspender o procedimento até que o órgão ou o tribunal competente se pronunciem, notificando o requerente desse acto.
+7 - Salvo no que respeita às consultas a que se refere o artigo 19.º, se a decisão final depender da decisão de uma questão que seja da competência de outro órgão administrativo ou dos tribunais, deve o presidente da câmara municipal suspender o procedimento até que o órgão ou o tribunal competente se pronunciem, notificando o requerente desse acto, sem prejuízo do disposto no n.º 2 do artigo 31.º do Código do Procedimento Administrativo.
 
 8 - Havendo rejeição do pedido, nos termos do presente artigo, o interessado que apresente novo pedido para o mesmo fim está dispensado de juntar os documentos utilizados no pedido anterior que se mantenham válidos e adequados.
 
 9 - O presidente da câmara municipal pode delegar nos vereadores com faculdade de subdelegação ou nos dirigentes dos serviços municipais as competências referidas nos n.os 1 a 4 e 7.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

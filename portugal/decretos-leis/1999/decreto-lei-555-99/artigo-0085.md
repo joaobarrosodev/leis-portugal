@@ -22,8 +22,10 @@ c) Quaisquer outros elementos que o requerente entenda necessários para o conhe
 
 8 - Compete ao tribunal judicial da comarca onde se localiza o prédio no qual se devem realizar as obras de urbanização conhecer dos pedidos previstos no presente artigo.
 
-9 - A câmara municipal emite oficiosamente novo alvará, competindo ao seu presidente dar conhecimento das respectivas deliberações à comissão de coordenação regional e ao conservador do registo predial, quando:
+9 - A câmara municipal emite oficiosamente novo alvará, competindo ao seu presidente dar conhecimento das respectivas deliberações à direcção regional do ambiente e do ordenamento do território e ao conservador do registo predial, quando:
 
 a) Tenha havido recepção provisória das obras; ou
 
 b) Seja integralmente reembolsada das despesas efectuadas, caso se verifique a situação prevista no n.º 5.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -1,15 +1,11 @@
-###### Artigo 29.º — Decisão final
+###### Artigo 29.º — Apreciação liminar
 
-1 - O presidente da câmara municipal decide sobre o pedido de autorização:
+1 - Sem prejuízo do disposto nos n.os 2 e 3 do artigo 11.º, o pedido de autorização é liminarmente rejeitado quando se verifique que a operação urbanística a que respeita não se integra na previsão do n.º 3 do artigo 4.º, nem se encontra sujeita ao regime de autorização nos termos do regulamento municipal a que se refere o n.º 2 do artigo 6.º
 
-a) No prazo de 30 dias, no caso de operação de loteamento;
+2 - Aplica-se igualmente o disposto no número anterior quando seja manifesto que:
 
-b) No prazo de 20 dias, no caso das demais operações urbanísticas previstas no n.º 3 do artigo 4.º
+a) O pedido de autorização das operações urbanísticas referidas na alínea a) do n.º 3 do artigo 4.º viola plano de pormenor;
 
-2 - Os prazos previstos no número anterior contam-se a partir da data da recepção do pedido ou dos elementos solicitados nos termos do n.º 4 do artigo 11.º, com excepção do disposto no número seguinte.
+b) Os pedidos de autorização das operações urbanísticas referidas nas alíneas b) e c) do n.º 3 do artigo 4.º violam licença de loteamento ou plano de pormenor.
 
-3 - No caso de pedido de autorização para a utilização de edifício ou de sua fracção, bem como para alteração à utilização nos termos previstos na alínea f) do n.º 3 do artigo 4.º, o prazo para a decisão do presidente da câmara municipal conta-se a partir:
-
-a) Da data da recepção do pedido ou da recepção dos elementos solicitados, nos termos do n.º 4 do artigo 11.º; ou
-
-b) Da data da realização da vistoria, quando a ela houver lugar, nos termos do disposto no artigo 64.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

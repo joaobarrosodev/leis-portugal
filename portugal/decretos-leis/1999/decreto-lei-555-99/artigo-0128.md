@@ -4,7 +4,7 @@
 
 2 - A requerimento do interessado, o presidente da câmara municipal pode autorizar que aos procedimentos em curso se aplique o regime constante do presente diploma, determinando qual o procedimento de controlo prévio a que o procedimento fica sujeito, tendo em conta o disposto no artigo 4.º
 
-3 - Até ao estabelecimento, nos termos do n.º 2 do artigo 43.º, dos parâmetros para o dimensionamento das áreas referidas no n.º 1 do mesmo artigo, continuam os mesmos a ser fixados por portaria do Ministério do Equipamento, do Planeamento e da Administração do Território.
+3 - Até ao estabelecimento, nos termos do n.º 2 do artigo 43.º, dos parâmetros para o dimensionamento das áreas referidas no n.º 1 do mesmo artigo, continuam os mesmos a ser fixados por portaria do Ministro do Ambiente e do Ordenamento do Território.
 
 4 - Até à entrada em vigor do regime de verificação da qualidade e de responsabilidade civil nos projectos e obras de edificação, o requerimento de licença ou autorização de utilização, previsto no n.º 1 do artigo 63.º, deve também ser instruído com as seguintes peças desenhadas:
 
@@ -14,4 +14,6 @@ b) Telas finais dos projectos de especialidades quando exigidos por regulamento 
 
 5 - Para os efeitos do número anterior, consideram-se telas finais as peças escritas e desenhadas que correspondam, exactamente, à obra executada.
 
-6 - Para efeitos das transmissões ao abrigo do artigo 2.º, n.º 2, do Decreto-Lei n.º 281/99, de 26 de Julho, mantém-se em vigor o disposto nos artigos 26.º e 27.º do Decreto-Lei n.º 445/91, de 20 de Novembro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02.

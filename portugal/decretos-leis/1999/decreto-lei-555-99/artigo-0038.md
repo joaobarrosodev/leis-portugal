@@ -1,7 +1,7 @@
 ###### Artigo 38.º — Empreendimentos turísticos
 
-1 - Os empreendimentos turísticos nos quais as unidades de alojamento possam não ser afectas na sua totalidade à exploração turística e cuja propriedade possa ser alienada a terceiros devem ser objecto de operação de loteamento, nos termos do artigo 41.º e seguintes do presente diploma, quando impliquem a realização de obras de urbanização.
+1 - Os empreendimentos turísticos estão sujeitos ao regime jurídico das operações de loteamento nos casos em que se pretenda efectuar a divisão jurídica do terreno em lotes.
 
-2 - Nos casos referidos no número anterior não há lugar a cedências de parcelas nos termos do artigo 44.º
+2 - Nas situações referidas no número anterior não é aplicável o disposto no artigo 41.º, podendo a operação de loteamento realizar-se em áreas em que o uso turístico seja compatível com o disposto nos instrumentos de gestão territorial válidos e eficazes.
 
-3 - O disposto no n.º 1 não impede a instalação de empreendimentos turísticos em áreas de desenvolvimento turístico ou núcleos de desenvolvimento turístico estabelecidos nos termos da lei.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

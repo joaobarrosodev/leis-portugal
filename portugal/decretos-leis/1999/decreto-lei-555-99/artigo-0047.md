@@ -4,4 +4,6 @@
 
 2 - A utilização das áreas concedidas nos termos do número anterior e a execução dos contratos respectivos estão sujeitas a fiscalização da câmara municipal, nos termos a estabelecer no decreto-lei aí referido.
 
-3 - Os contratos referidos no número anterior não podem, sob pena de nulidade das cláusulas respectivas, proibir o acesso e utilização do espaço concessionado por parte do público, sem prejuízo das limitações a tais acesso e utilização que sejam admitidas no decreto regulamentar referido no n.º 1.
+3 - Os contratos referidos no número anterior não podem, sob pena de nulidade das cláusulas respectivas, proibir o acesso e utilização do espaço concessionado por parte do público, sem prejuízo das limitações a tais acesso e utilização que sejam admitidas no no decreto-lei referido no n.º 1.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5-B/2000 - Diário da República n.º 50/2000, 2º Suplemento, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-b-2000-462382), com efeitos a partir de 2000-04-14.

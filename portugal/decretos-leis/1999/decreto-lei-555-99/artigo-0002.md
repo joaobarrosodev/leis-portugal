@@ -20,6 +20,8 @@ h) Obras de urbanização: as obras de criação e remodelação de infra-estrut
 
 i) Operações de loteamento: as acções que tenham por objecto ou por efeito a constituição de um ou mais lotes destinados imediata ou subsequentemente à edificação urbana, e que resulte da divisão de um ou vários prédios, ou do seu emparcelamento ou reparcelamento;
 
-j) Operações urbanísticas: os actos jurídicos ou as operações materiais de urbanização, de edificação ou de utilização do solo e das edificações nele implantadas para fins não exclusivamente agrícolas, pecuários, florestais, mineiros ou de abastecimento público de água;
+j) Operações urbanísticas: as operações materiais de urbanização, de edificação ou de utilização do solo e das edificações nele implantadas para fins não exclusivamente agrícolas, pecuários, florestais, mineiros ou de abastecimento público de água;
 
 l) Trabalhos de remodelação dos terrenos: as operações urbanísticas não compreendidas nas alíneas anteriores que impliquem a destruição do revestimento vegetal, a alteração do relevo natural e das camadas de solo arável ou o derrube de árvores de alto porte ou em maciço para fins não exclusivamente agrícolas, pecuários, florestais ou mineiros.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -6,4 +6,6 @@
 
 3 - A deliberação referida no número anterior é precedida da audiência prévia do titular do alvará e demais interessados, que dispõem do prazo de 30 dias para se pronunciarem sobre o projecto de decisão.
 
-4 - A pessoa colectiva que aprovar os instrumentos de gestão territorial que determine directa ou indirectamente os danos causados ao titular do alvará e demais interessados, em virtude do exercício da faculdade prevista no n.º 1, é responsável pelos mesmos nos termos estabelecidos no Decreto-Lei n.º 48051, de 21 de Novembro de 1967, em matéria de responsabilidade por actos lícitos.
+4 - A pessoa colectiva que aprovar os instrumentos referidos no n.º 1 que determinem directa ou indirectamente os danos causados ao titular do alvará e demais interessados, em virtude do exercício da faculdade prevista no n.º 1, é responsável pelos mesmos nos termos estabelecidos no Decreto-Lei n.º 48051, de 21 de Novembro de 1967, em matéria de responsabilidade por actos lícitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

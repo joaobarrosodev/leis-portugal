@@ -16,8 +16,10 @@ c) Do termo do prazo para a recepção dos pareceres, autorizações ou aprovaç
 
 5 - O presidente da câmara poderá prorrogar o prazo referido no número anterior, por uma só vez e por período não superior a três meses, mediante requerimento fundamentado apresentado antes do respectivo termo.
 
-6 - A falta de apresentação dos projectos das especialidades no prazo estabelecido no n.º 3, ou naquele que resultar da prorrogação concedida nos termos do n.º 4, implica a caducidade do acto que aprovou o projecto de arquitectura e o arquivamento oficioso do processo de licenciamento.
+6 - A falta de apresentação dos projectos das especialidades no prazo estabelecido no n.º 4, ou naquele que resultar da prorrogação concedida nos termos do n.º 5, implica a caducidade do acto que aprovou o projecto de arquitectura e o arquivamento oficioso do processo de licenciamento.
 
 7 - Há lugar a consulta às entidades que, nos termos da lei, devam emitir parecer, autorização ou aprovação sobre os projectos das especialidades, a qual deve ser promovida no prazo de 10 dias a contar da apresentação dos mesmos, ou da data da aprovação do projecto de arquitectura, se o interessado os tiver entregue juntamente com o requerimento inicial.
 
 8 - As declarações de responsabilidade dos autores dos projectos das especialidades que estejam inscritos em associação pública constituem garantia bastante do cumprimento das normas legais e regulamentares aplicáveis aos projectos, excluindo a sua apreciação prévia pelos serviços municipais, salvo quando as declarações sejam formuladas nos termos do n.º 5 do artigo 10.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02.

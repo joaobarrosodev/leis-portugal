@@ -8,7 +8,7 @@ b) Em desconformidade com o respectivo projecto ou com as condições do licenci
 
 c) Em violação das normas legais e regulamentares aplicáveis.
 
-2 - A notificação do embargo é feita ao responsável pela direcção técnica da obra no local, bem como ao titular do alvará de licença ou autorização, sendo suficiente qualquer dessas notificações para obrigar à suspensão dos trabalhos.
+2 - A notificação é feita ao responsável pela direcção técnica da obra, bem como ao titular do alvará de licença ou autorização, sendo suficiente qualquer dessas notificações para obrigar à suspensão dos trabalhos, devendo ainda, quando possível, ser notificado o proprietário do imóvel no qual estejam a ser executadas as obras, ou seu representante.
 
 3 - Após o embargo, é de imediato lavrado o respectivo auto, que contém, obrigatória e expressamente, a identificação do funcionário municipal responsável pela fiscalização de obras, das testemunhas e do notificado, a data, hora e local da diligência e as razões de facto e de direito que a justificam, o estado da obra e a indicação da ordem de suspensão e proibição de prosseguir a obra e do respectivo prazo, bem como as cominações legais do seu incumprimento.
 
@@ -21,3 +21,5 @@ c) Em violação das normas legais e regulamentares aplicáveis.
 7 - No caso de as obras estarem a ser executadas por pessoa colectiva, o embargo e o respectivo auto são ainda comunicados para a respectiva sede social ou representação em território nacional.
 
 8 - O embargo é objecto de registo na conservatória do registo predial, mediante comunicação do despacho que o determinou, procedendo-se aos necessários averbamentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -8,4 +8,6 @@
 
 4 - Os técnicos cuja actividade não esteja abrangida por associação pública podem subscrever os projectos para os quais possuam habilitação adequada, nos termos do disposto no regime da qualificação profissional exigível aos autores de projectos de obras ou em legislação especial relativa a organismo público oficialmente reconhecido.
 
-5 - Os técnicos autores dos projectos podem ainda declarar que não foram observadas na elaboração dos mesmos normas técnicas de construção em vigor, fundamentando as razões da sua não observância.
+5 - Nas situações previstas no artigo 60.º os técnicos autores dos projectos devem declarar quais as normas técnicas ou regulamentares em vigor que não foram observadas na elaboração dos mesmos, fundamentando as razões da sua não observância.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

@@ -1,6 +1,6 @@
 ###### Artigo 76.º — Requerimento
 
-1 - O interessado deve, no prazo de um ano a contar da data da notificação do acto de licenciamento ou autorização, requerer a emissão do respectivo alvará, apresentando para o efeito os elementos previstos em portaria aprovada pelo Ministro do Equipamento, do Planeamento e da Administração do Território.
+1 - O interessado deve, no prazo de um ano a contar da data da notificação do acto de licenciamento ou autorização, requerer a emissão do respectivo alvará, apresentando para o efeito os elementos previstos em portaria aprovada pelo Ministro do Ambiente e do Ordenamento do Território.
 
 2 - Pode ainda o presidente da câmara municipal, a requerimento fundamentado do interessado, conceder prorrogação, por uma única vez, do prazo previsto no número anterior.
 
@@ -10,4 +10,6 @@
 
 5 - O requerimento de emissão de alvará só pode ser indeferido com fundamento na caducidade, suspensão, revogação, anulação ou declaração de nulidade da licença ou autorização ou na falta de pagamento das taxas referidas no número anterior.
 
-6 - O alvará obedece a um modelo tipo a estabelecer por portaria aprovada pelo Ministro do Equipamento, do Planeamento e da Administração do Território.
+6 - O alvará obedece a um modelo tipo a estabelecer por portaria aprovada pelo Ministro do Ambiente e do Ordenamento do Território.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
