@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-04-24 | Portaria n.º 334/2003 |
+| 2003-10-18 | leis-portugal (ato por identificar) |
