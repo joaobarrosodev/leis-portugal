@@ -14,7 +14,7 @@ c) Óleos e gorduras de origem animal ou vegetal não emulsionados;
 
 d) Manteiga;
 
-e) Leite pasteurizado e esterilizado, incluindo a esterilização UHT, e natas, sejam magras, gordas ou meio gordas;
+e) Leite pasteurizado e esterilizado, incluindo a esterilização UHT, e às natas, sejam magras, gordas ou meio gordas;
 
 f) Produtos lácteos não aromatizados, fermentados com fermentos vivos;
 
@@ -30,8 +30,10 @@ l) Massas alimentícias secas;
 
 m) Leitelho natural não aromatizado (com excepção do leitelho esterilizado);
 
-n) Alimentos para lactentes e crianças de tenra idade, incluindo os alimentos para lactentes e crianças doentes, ficando estes géneros alimentícios sujeitos às disposições do anexo VI ao presente diploma e do qual faz parte integrante;
+n) Alimentos para lactentes e crianças de tenra idade, incluindo os alimentos para lactentes e crianças doentes, ficando estes géneros alimentícios sujeitos às disposições do anexo VI;
 
 o) Géneros alimentícios enumerados no anexo II, que apenas podem conter os aditivos indicados nesse anexo e nos anexos III e IV e nas condições neles especificadas.
 
 4 - Os aditivos enumerados nos anexos III e IV apenas podem ser utilizados nos géneros alimentícios indicados nesses anexos e nas condições aí especificadas.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 363/98 - Diário da República n.º 268/1998, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-1998-230699), em vigor a partir de 1998-11-24

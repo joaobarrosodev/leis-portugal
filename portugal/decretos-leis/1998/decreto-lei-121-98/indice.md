@@ -19,3 +19,7 @@
 [Artigo 8.º — Legislação específica sobre aditivos](artigo-0008.md)
 
 [Artigo 9.º — Norma revogatória](artigo-0009.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
