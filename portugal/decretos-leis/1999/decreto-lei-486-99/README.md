@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-11-13 | Decreto-Lei n.º 486/99 |
 | 2000-01-01 | Lei n.º 3-B/2000 |
 | 2000-03-01 | Declaração de Rectificação n.º 1-A/2000 e mais 1 ato |
+| 2002-03-25 | Decreto-Lei n.º 61/2002 |
