@@ -12,8 +12,12 @@ d) A Divisão de Organização e Informática;
 
 e) A Divisão de Apoio Técnico;
 
-f) O Centro de Relações Públicas e Documentação;
+f) A Divisão de Serviço Jurídico, de Contencioso e de Contra-Ordenações;
 
-g) O Serviço de Fiscalização;
+g) O Centro de Relações Públicas e Documentação;
 
-h) Os serviços locais.
+h) O Serviço de Fiscalização;
+
+i) Os serviços locais.
+
+> Alterado pelo/a [Portaria n.º 373/93](https://diariodarepublica.pt/dr/detalhe/portaria/373-1993-675218), publicado em 1993-04-03.

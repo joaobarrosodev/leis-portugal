@@ -40,6 +40,8 @@
 
 [Artigo 16.º — (Divisão de Apoio Técnico)](artigo-0016.md)
 
+[Artigo 16.º-A — Divisão de Serviço Jurídico, de Contencioso e de Contra-Ordenações](artigo-0016-a.md)
+
 [Artigo 17.º — (Centro de Relações Públicas e Documentação)](artigo-0017.md)
 
 [Artigo 18.º — (Serviço de Fiscalização)](artigo-0018.md)

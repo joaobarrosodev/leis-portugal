@@ -6,7 +6,7 @@ a) Promover o estudo dos problemas de pessoal do Centro e orientar as acções d
 
 b) Colaborar, incentivar e apoiar a aplicação dos instrumentos adequados à avaliação no desempenho das funções do pessoal do Centro;
 
-c) Promover a definição de sistemas de controle de assiduidade e pontualidade;
+c) Promover a definição de sistemas de controlo de assiduidade e pontualidade;
 
 d) Promover a definição de índices de gestão em matéria de pessoal;
 
@@ -20,28 +20,16 @@ h) Colaborar e coordenar a participação em acções da iniciativa de outras en
 
 i) Elaborar os planos e programas relativos à actuação do Centro e acompanhar, através de relatórios periódicos de execução, a respectiva realização;
 
-j) Elaborar, de acordo com os planos e orientações estabelecidos, as propostas de programas e projectos de investimentos anuais;
+j) Elaborar, de acordo com os planos e orientações estabelecidos, as propostas de programas e projectos de investimento anuais;
 
 l) Participar na definição dos elementos estatísticos a apurar, coordenar a recolha e proceder à sua análise e difusão;
 
-m) Emitir pareceres e informações, satisfazer consultas e elaborar estudos de natureza jurídica;
+m) Pronunciar-se a respeito da aquisição ou arrendamento de terrenos e edifícios e da realização de obras;
 
-n) Elaborar minutas de escrituras, contratos e outros documentos de carácter legal;
+n) Elaborar projectos e cadernos de encargos destinados aos concursos de adjudicação de obras e acompanhar e fiscalizar a execução dos trabalhos;
 
-o) Apoiar judicamente as instituições particulares de solidariedade social;
+o) Dar parecer sobre as propostas de adjudicação de obras apresentadas pelos serviços e instituições particulares de solidariedade social;
 
-p) Apoiar os serviços competentes na preparação dos processos necessários ao julgamento das questões que impliquem envolvimento do Centro e proceder ao acompanhamento dos processos junto dos tribunais;
+p) Proceder à vistoria de edifícios, tendo em vista informar sobre as condições de segurança, conservação e reparação.
 
-q) Apreciar os processos de dívida de contribuições, multas e juros de mora, promovendo o seu envio aos tribunais de execução fiscal quando for caso disso;
-
-r) Reclamar créditos por dívidas de contribuições em processos de falência, em processos de execução movidos por outros credores, em processos de inventário ou outros;
-
-s) Promover o reembolso de prestações pagas indevidamente sempre que seja necessário o recurso à via judicial;
-
-t) Pronunciar-se a respeito da aquisição ou arrendamento de terrenos e edifícios e da realização de obras;
-
-u) Elaborar projectos e cadernos de encargos destinados aos concursos de adjudicação de obras e acompanhar e fiscalizar a execução dos trabalhos;
-
-v) Dar parecer sobre as propostas de adjudicação de obras apresentadas pelos serviços e instituições particulares de solidariedade social;
-
-x) Proceder à vistoria de edifícios, tendo em vista informar sobre as condições de segurança, conservação e reparação.
+> Alterado pelo/a [Portaria n.º 373/93](https://diariodarepublica.pt/dr/detalhe/portaria/373-1993-675218), publicado em 1993-04-03.
