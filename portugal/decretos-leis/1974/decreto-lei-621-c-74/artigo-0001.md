@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Círculos eleitorais)
+###### Artigo 1.º — (Círculos eleitorais)
 
 1 - O território eleitoral divide-se, para efeito da eleição dos Deputados à Assembleia Constituinte, em círculos eleitorais.
 

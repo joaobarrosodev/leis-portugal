@@ -1,4 +1,4 @@
-###### ARTIGO 52.º — (Poderes dos delegados das listas)
+###### Artigo 52.º — (Poderes dos delegados das listas)
 
 Os delegados das diferentes listas terão os seguintes poderes:
 

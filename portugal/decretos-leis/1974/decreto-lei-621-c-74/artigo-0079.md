@@ -1,3 +1,3 @@
-###### ARTIGO 79.º — (Contribuições de valor pecuniário)
+###### Artigo 79.º — (Contribuições de valor pecuniário)
 
 Os partidos, candidatos e mandatários das listas não podem aceitar quaisquer contribuições de valor pecuniário destinadas à campanha eleitoral provenientes de pessoas singulares ou colectivas não nacionais ou de empresas nacionais.

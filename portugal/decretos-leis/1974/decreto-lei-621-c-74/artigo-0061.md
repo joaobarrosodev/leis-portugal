@@ -1,4 +1,4 @@
-###### ARTIGO 61.º — (Liberdade de reunião)
+###### Artigo 61.º — (Liberdade de reunião)
 
 A liberdade de reunião para fins eleitorais e no período da campanha eleitoral rege-se pelo disposto na lei geral sobre direito de reunião com as seguintes especialidades:
 

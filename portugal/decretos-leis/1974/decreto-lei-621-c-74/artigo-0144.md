@@ -1,4 +1,4 @@
-###### ARTIGO 144.º — (Violação de segredo de voto)
+###### Artigo 144.º — (Violação de segredo de voto)
 
 1 - Aquele que, na assembleia de voto ou nas suas imediações até 500 m, usar de coacção ou artifício de qualquer natureza ou se servir do seu ascendente sobre o eleitor para conhecer em que lista vai votar ou votou qualquer eleitor será punido com prisão até seis meses.
 

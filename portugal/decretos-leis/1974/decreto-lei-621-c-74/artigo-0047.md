@@ -1,4 +1,4 @@
-###### ARTIGO 47.º — (Delegados das listas)
+###### Artigo 47.º — (Delegados das listas)
 
 1 - Em cada assembleia de voto haverá um delegado, e respectivo suplente, de cada lista de candidatos proposta à eleição.
 

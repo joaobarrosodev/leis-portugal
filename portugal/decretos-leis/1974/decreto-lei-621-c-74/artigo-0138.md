@@ -1,4 +1,4 @@
-###### ARTIGO 138.º — (Não prestação de contas)
+###### Artigo 138.º — (Não prestação de contas)
 
 1 - Os dirigentes de partidos que infringirem o disposto no artigo 81.º serão punidos com prisão até dois anos.
 

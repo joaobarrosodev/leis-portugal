@@ -1,4 +1,4 @@
-###### ARTIGO 33.º — (Publicação das listas)
+###### Artigo 33.º — (Publicação das listas)
 
 1 - As listas definitivamente admitidas serão publicadas no prazo de cinco dias por editais do governador civil, afixados à porta dos edifícios do tribunal e do governo civil e de todas as câmaras municipais do círculo.
 

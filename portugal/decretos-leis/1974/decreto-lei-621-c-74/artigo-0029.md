@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — (Rejeição de candidaturas)
+###### Artigo 29.º — (Rejeição de candidaturas)
 
 1 - Serão rejeitados os candidatos inelegíveis.
 

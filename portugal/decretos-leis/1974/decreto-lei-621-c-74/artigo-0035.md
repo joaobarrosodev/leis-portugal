@@ -1,4 +1,4 @@
-###### ARTIGO 35.º — (Recurso para o tribunal da relação)
+###### Artigo 35.º — (Recurso para o tribunal da relação)
 
 1 - Das decisões finais do corregedor relativas à apresentação de candidaturas cabe recurso para o tribunal da relação do distrito judicial respectivo.
 

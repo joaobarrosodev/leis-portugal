@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Competência)
+###### Artigo 16.º — (Competência)
 
 Compete à Comissão Nacional das Eleições:
 

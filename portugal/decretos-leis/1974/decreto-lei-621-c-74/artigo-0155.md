@@ -1,4 +1,4 @@
-###### ARTIGO 155.º — (Perturbação das assembleias de voto)
+###### Artigo 155.º — (Perturbação das assembleias de voto)
 
 1 - Aquele que perturbar o regular funcionamento das assembleias de voto, com insultos, ameaças ou actos de violência, originando tumulto, será punido com prisão até dois anos e multa de 5000$00 a 20000$00.
 

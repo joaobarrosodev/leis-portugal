@@ -1,4 +1,4 @@
-###### ARTIGO 152.º — (Obstrução à fiscalização)
+###### Artigo 152.º — (Obstrução à fiscalização)
 
 1 - Aquele que impedir a entrada ou saída de qualquer dos delegados das listas nas assembleias eleitorais ou que por qualquer modo tentar opor-se a que eles exerçam todos os poderes que lhes são conferidos pela presente lei será punido com prisão de seis meses a dois anos.
 

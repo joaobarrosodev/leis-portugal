@@ -1,4 +1,4 @@
-###### ARTIGO 50.º — (Constituição da mesa)
+###### Artigo 50.º — (Constituição da mesa)
 
 1 - A mesa da assembleia de voto não poderá constituir-se antes da hora marcada para a reunião da assembleia, nem em local diverso do que houver sido determinado, sob pena de nulidade de todos os actos que praticar e da eleição.
 

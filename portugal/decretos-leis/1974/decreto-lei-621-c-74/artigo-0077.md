@@ -1,4 +1,4 @@
-###### ARTIGO 77.º — (Arrendamento)
+###### Artigo 77.º — (Arrendamento)
 
 1 - A partir da data da publicação do decreto a marcar o dia da eleição e até vinte dias após o acto eleitoral, os arrendatários de prédios urbanos poderão, por qualquer meio, incluindo a sublocação por valor não excedente ao da renda, destiná-los, através de partidos ou coligações ou frentes, à preparação e realização da campanha eleitoral, seja qual for o fim do arrendamento e sem embargo de disposição em contrário do respectivo contrato.
 

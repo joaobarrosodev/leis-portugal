@@ -1,4 +1,4 @@
-###### ARTIGO 164.º — (Isenções)
+###### Artigo 164.º — (Isenções)
 
 São isentos de quaisquer taxas, emolumentos, imposto do selo e imposto de justiça, conforme os casos:
 

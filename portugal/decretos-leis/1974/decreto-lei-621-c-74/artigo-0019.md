@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Estatuto dos membros da Comissão)
+###### Artigo 19.º — (Estatuto dos membros da Comissão)
 
 1 - Os membros da Comissão Nacional das Eleições serão independentes do Governo Provisório no exercício das suas funções e inamovíveis.
 

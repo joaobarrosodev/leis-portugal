@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Requisitos formais da apresentação)
+###### Artigo 24.º — (Requisitos formais da apresentação)
 
 1 - A apresentação consiste na entrega da lista contendo os nomes e demais elementos de identificação dos candidatos e a declaração, por todos assinada, de que aceitam a candidatura.
 

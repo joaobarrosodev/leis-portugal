@@ -1,4 +1,4 @@
-###### ARTIGO 84.º — (Dever de votar)
+###### Artigo 84.º — (Dever de votar)
 
 1 - O sufrágio constitui um dever cívico.
 

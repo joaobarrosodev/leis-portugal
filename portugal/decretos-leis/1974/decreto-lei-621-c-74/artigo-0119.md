@@ -1,4 +1,4 @@
-###### ARTIGO 119.º — (Recurso contencioso)
+###### Artigo 119.º — (Recurso contencioso)
 
 1 - As irregularidades ocorridas no decurso da votação e no apuramento parcial e geral podem ser apreciadas em recurso contencioso, desde que hajam sido objecto de reclamação ou protesto apresentados no acto em que se verificaram.
 

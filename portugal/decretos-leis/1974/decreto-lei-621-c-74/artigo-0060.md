@@ -1,4 +1,4 @@
-###### ARTIGO 60.º — (Liberdade de expressão e de informação)
+###### Artigo 60.º — (Liberdade de expressão e de informação)
 
 1 - No decurso da campanha eleitoral não poderá ser imposta qualquer limitação à livre expressão de princípios políticos, económicos e sociais, sem prejuízo de eventual responsabilidade civil e criminal.
 

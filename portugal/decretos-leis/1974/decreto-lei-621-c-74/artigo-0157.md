@@ -1,4 +1,4 @@
-###### ARTIGO 157.º
+###### Artigo 157.º
 
 (Não cumprimento do dever de participação no processo eleitoral)
 

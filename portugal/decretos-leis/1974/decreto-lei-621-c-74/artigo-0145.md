@@ -1,4 +1,4 @@
-###### ARTIGO 145.º — (Coacção e artifício fraudulento sobre o eleitor)
+###### Artigo 145.º — (Coacção e artifício fraudulento sobre o eleitor)
 
 1 - Aquele que usar de violência ou ameaça sobre qualquer eleitor, ou que usar de enganos, artifícios fraudulentos, falsas notícias ou qualquer outro meio ilícito para o constranger ou induzir a votar em determinada lista ou abster-se de votar, será punido com prisão maior de dois a oito anos.
 

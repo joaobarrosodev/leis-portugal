@@ -1,4 +1,4 @@
-###### ARTIGO 99.º — (Modo como vota cada eleitor)
+###### Artigo 99.º — (Modo como vota cada eleitor)
 
 1 - Cada eleitor, apresentando-se perante a mesa, identificar-se-á ao presidente. Este, depois de reconhecer o eleitor como o próprio, dirá o seu nome em voz alta e entregar-lhe-á um boletim de voto.
 

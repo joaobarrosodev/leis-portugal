@@ -1,4 +1,4 @@
-###### ARTIGO 85.º — (Segredo do voto)
+###### Artigo 85.º — (Segredo do voto)
 
 1 - Ninguém pode ser, sob qualquer pretexto, obrigado a revelar o seu voto.
 

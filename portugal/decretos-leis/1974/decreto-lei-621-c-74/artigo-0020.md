@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Poder de apresentação de candidaturas)
+###### Artigo 20.º — (Poder de apresentação de candidaturas)
 
 1 - Só podem apresentar candidaturas os partidos políticos.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Critério de eleição nos colégios plurinominais)
+###### Artigo 7.º — (Critério de eleição nos colégios plurinominais)
 
 A conversão dos votos em mandatos far-se-á em obediência às seguintes regras (método de representação proporcional de Hondt):
 

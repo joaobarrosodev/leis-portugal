@@ -1,4 +1,4 @@
-###### ARTIGO 136.º — (Receitas ilícitas das candidaturas)
+###### Artigo 136.º — (Receitas ilícitas das candidaturas)
 
 1 - Os dirigentes de partidos políticos, os candidatos ou os mandatários de listas propostas à eleição que infringirem o disposto no artigo 72.º serão punidos com prisão até dois anos e multa de 20000$00 a 100000$00.
 

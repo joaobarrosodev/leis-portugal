@@ -1,4 +1,4 @@
-###### ARTIGO 137.º — (Não contabilização de despesas e despesas ilícitas)
+###### Artigo 137.º — (Não contabilização de despesas e despesas ilícitas)
 
 1 - Os partidos que infringirem o disposto no n.º 2 do artigo 78.º, deixando de contabilizar quaisquer despesas de candidatura e campanha eleitoral, pagas ou a pagar por outras pessoas, serão punidos com a multa de 20000$00 a 200000$00.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 104.º — (Contagem dos votos)
+###### Artigo 104.º — (Contagem dos votos)
 
 1 - Um dos escrutinadores desdobrará os boletins, um a um, e anunciará em voz alta qual a lista votada. O outro escrutinador registará numa folha branca ou, de preferência, num quadro bem visível os votos atribuídos a cada lista, bem como os votos em branco ou nulos.
 

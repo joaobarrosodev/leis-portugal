@@ -1,4 +1,4 @@
-###### ARTIGO 110.º — (Assembleia de apuramento geral)
+###### Artigo 110.º — (Assembleia de apuramento geral)
 
 1 - A assembleia de apuramento geral será composta por:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 81.º — (Fiscalização das contas)
+###### Artigo 81.º — (Fiscalização das contas)
 
 1 - No prazo máximo de trinta dias a partir do acto eleitoral, cada partido político deverá prestar contas discriminadas da sua campanha eleitoral à Comissão Nacional das Eleições e fazê-las publicar num dos jornais diários mais lidos no respectivo círculo.
 

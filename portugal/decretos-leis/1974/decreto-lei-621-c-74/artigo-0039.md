@@ -1,4 +1,4 @@
-###### ARTIGO 39.º — (Substituição de candidatos)
+###### Artigo 39.º — (Substituição de candidatos)
 
 1 - Apenas haverá lugar à substituição de candidatos nos seguintes casos:
 

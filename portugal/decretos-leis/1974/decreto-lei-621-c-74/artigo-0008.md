@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Distribuição dos lugares dentro das listas)
+###### Artigo 8.º — (Distribuição dos lugares dentro das listas)
 
 1 - Dentro de cada lista, os mandatos serão conferidos aos candidatos pela ordem de precedência indicada na declaração de candidatura.
 

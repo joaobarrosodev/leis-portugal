@@ -1,4 +1,4 @@
-###### ARTIGO 117.º — (Mapa nacional da eleição)
+###### Artigo 117.º — (Mapa nacional da eleição)
 
 Nos oito dias subsequentes à recepção das actas de apuramento geral de todos os círculos eleitorais, a Comissão Nacional das Eleições elaborará e fará publicar na 1.ª série do Diário do Governo um mapa oficial com o resultado das eleições, de que conste:
 

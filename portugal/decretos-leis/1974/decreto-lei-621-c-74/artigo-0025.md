@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — (Denominações, siglas e símbolos)
+###### Artigo 25.º — (Denominações, siglas e símbolos)
 
 1 - Cada partido utilizará sempre, durante a campanha eleitoral, a sua denominação, sigla e símbolo.
 

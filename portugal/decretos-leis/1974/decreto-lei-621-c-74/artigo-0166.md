@@ -1,4 +1,4 @@
-###### ARTIGO 166.º — (Entrada em vigor)
+###### Artigo 166.º — (Entrada em vigor)
 
 Este diploma entra imediatamente em vigor.
 

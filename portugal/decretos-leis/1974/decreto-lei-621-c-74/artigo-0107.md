@@ -1,4 +1,4 @@
-###### ARTIGO 107.º — (Acta das operações eleitorais)
+###### Artigo 107.º — (Acta das operações eleitorais)
 
 1 - Competirá ao secretário proceder à elaboração da acta das operações de votação e apuramento.
 

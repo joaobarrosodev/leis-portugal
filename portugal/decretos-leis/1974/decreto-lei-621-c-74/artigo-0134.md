@@ -1,4 +1,4 @@
-###### ARTIGO 134.º — (Propaganda depois de encerrada a campanha eleitoral)
+###### Artigo 134.º — (Propaganda depois de encerrada a campanha eleitoral)
 
 1 - Aquele que no dia da eleição ou no anterior fizer propaganda eleitoral por qualquer meio será punido com prisão até seis meses e multa de 500$00 a 5000$00.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 100.º — (Voto em branco ou nulo)
+###### Artigo 100.º — (Voto em branco ou nulo)
 
 Corresponderá a voto branco ou nulo o boletim de voto:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 65.º — (Distribuição dos tempos reservados)
+###### Artigo 65.º — (Distribuição dos tempos reservados)
 
 1 - Os tempos de emissão reservados pela Radiotelevisão Portuguesa, pelos emissores de Lisboa da Emissora Nacional ligada a todos os seus emissores e pelas estações de rádio privadas cujas emissões abranjam todo o continente serão atribuídos aos partidos políticos e às coligações ou frentes que hajam apresentado um mínimo de cinquenta candidatos ou concorrido num mínimo de cinco círculos, e serão repartidos em proporção do número de candidatos apresentados.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 72.º — (Custo da utilização)
+###### Artigo 72.º — (Custo da utilização)
 
 1 - Será gratuita a utilização, nos termos consignados nos artigos precedentes, das emissões das estações públicas e privadas de rádio e de televisão, das publicações de carácter jornalístico e dos edifícios ou recintos públicos.
 

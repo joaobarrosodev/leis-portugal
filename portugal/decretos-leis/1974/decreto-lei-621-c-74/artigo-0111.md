@@ -1,4 +1,4 @@
-###### ARTIGO 111.º — (Elementos do apuramento geral)
+###### Artigo 111.º — (Elementos do apuramento geral)
 
 1 - O apuramento geral será realizado com base nas actas das operações das assembleias de voto, nos cadernos eleitorais e demais documentos que os acompanharem.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 101.º — (Dúvidas, reclamações, protestos e contraprotestos)
+###### Artigo 101.º — (Dúvidas, reclamações, protestos e contraprotestos)
 
 1 - Qualquer eleitor inscrito na assembleia de voto ou qualquer dos delegados das listas poderá suscitar dúvidas e apresentar, por escrito, reclamação, protesto ou contraprotesto relativo às operações eleitorais da mesma assembleia e instruí-lo com os documentos convenientes.
 

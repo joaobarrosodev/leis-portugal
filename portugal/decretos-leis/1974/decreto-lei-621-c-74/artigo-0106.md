@@ -1,4 +1,4 @@
-###### ARTIGO 106.º — (Destino dos restantes boletins)
+###### Artigo 106.º — (Destino dos restantes boletins)
 
 1 - Os restantes boletins de voto serão metidos em pacotes devidamente lacrados e confiados à guarda do juiz de direito da comarca.
 

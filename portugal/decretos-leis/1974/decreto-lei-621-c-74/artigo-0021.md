@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Coligações ou frentes de partidos para fins eleitorais)
+###### Artigo 21.º — (Coligações ou frentes de partidos para fins eleitorais)
 
 1 - É permitido a dois ou mais partidos apresentarem conjuntamente uma lista única, desde que tal coligação ou frente, depois de autorizada pelos órgãos competentes dos partidos, seja anunciada publicamente até ao início do prazo referido no n.º 2 do artigo 23.º
 

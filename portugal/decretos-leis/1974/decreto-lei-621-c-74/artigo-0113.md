@@ -1,4 +1,4 @@
-###### ARTIGO 113.º — (Operações de apuramento geral)
+###### Artigo 113.º — (Operações de apuramento geral)
 
 O apuramento geral consiste:
 

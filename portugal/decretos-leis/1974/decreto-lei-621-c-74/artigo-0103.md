@@ -1,4 +1,4 @@
-###### ARTIGO 103.º — (Contagem dos votantes e dos boletins de voto)
+###### Artigo 103.º — (Contagem dos votantes e dos boletins de voto)
 
 1 - Em seguida, o presidente da assembleia de voto mandará contar os votantes pelas descargas efectuadas nos cadernos eleitorais.
 

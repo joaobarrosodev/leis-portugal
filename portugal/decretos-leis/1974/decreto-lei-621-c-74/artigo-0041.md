@@ -1,4 +1,4 @@
-###### ARTIGO 41.º — (Desistência)
+###### Artigo 41.º — (Desistência)
 
 1 - É lícita a desistência da lista até quarenta e oito horas antes do dia da eleição.
 

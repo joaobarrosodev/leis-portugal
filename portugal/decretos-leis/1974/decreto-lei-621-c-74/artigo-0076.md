@@ -1,4 +1,4 @@
-###### ARTIGO 76.º — (Instalação de telefone)
+###### Artigo 76.º — (Instalação de telefone)
 
 1 - Os partidos políticos terão direito à instalação de um telefone por cada círculo onde apresentem candidatos.
 
