@@ -112,6 +112,16 @@ a) Fixar as regras gerais de avaliação de conhecimentos;
 
 b) Fixar o calendário das 3 épocas de exames finais.
 
+13.º-A
+
+(Estabelecimentos de ensino superior politécnico)
+
+1 - A competência atribuída aos reitores das universidades pelos n.os 8.º e 12.º será, em relação aos estabelecimentos de ensino superior politécnico agrupados em institutos politécnicos, exercida pelos presidentes das comissões instaladoras dos institutos.
+
+2 - A competência atribuída aos reitores das universidades pelos n.os 8.º e 12.º será, em relação aos estabelecimentos de ensino superior politécnico não agrupados em institutos politécnicos, exercida pelo director-geral do Ensino Superior.
+
+> Aditado pelo/a [Portaria n.º 410/86](https://diariodarepublica.pt/dr/detalhe/portaria/410-1986-218566), publicado em 1986-07-29.
+
 14.º
 
 (Estabelecimentos de ensino superior universitário não integrados em universidades e estabelecimentos de ensino superior não universitário)
