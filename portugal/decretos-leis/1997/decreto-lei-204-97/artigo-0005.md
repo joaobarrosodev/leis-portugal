@@ -1,0 +1,29 @@
+###### Artigo 5.º
+
+Os artigos 14.º e 22.º do Regime do IVA nas Transacções Intracomunitárias, aprovado pelo [Decreto-Lei n.º 290/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1992-621714), de 28 de Dezembro, passam a ter a seguinte redacção:
+
+«Artigo 14.º
+
+...
+
+a) ...
+
+b) As transmissões de meios de transporte novos previstas na alínea e) do artigo 1.º;
+
+c) ...
+
+d) ...
+
+Artigo 22.º
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - ...
+
+6 - O pagamento do imposto devido pelas aquisições intracomunitárias referidas nos n.os 4 e 5 será efectuado em simultâneo com o imposto automóvel ou com os impostos especiais de consumo.»
