@@ -116,7 +116,9 @@ A zona TND-8, designada por Estação Agrária do Tojal Mau, na freguesia de Mol
 
 No concelho de Vagos:
 
-A zona VGS-1, designada por Mata Nacional das Dunas de Vagos, incluindo zonas de importância local, com cerca de 227 ha;
+Na zona VGS-1, designada por Mata Nacional das Dunas de Vagos, incluindo zonas de importância local, com cerca de 2227 ha.
+
+> Alterado pelo/a [Portaria n.º 260/94](https://diariodarepublica.pt/dr/detalhe/portaria/260-1994-251862), publicado em 1994-04-30.
 
 No concelho de Vila Nova de Poiares:
 
