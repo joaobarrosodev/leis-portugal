@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-07-11 | Portaria n.º 426-A/75 |
+| 1975-09-11 | Portaria n.º 550-B/75 |
