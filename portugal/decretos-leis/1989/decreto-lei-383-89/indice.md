@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Danos ressarcíveis](artigo-0008.md)
 
-[Artigo 9.º — Limite máximo](artigo-0009.md)
+[Artigo 9.º — Limites](artigo-0009.md)
 
 [Artigo 10.º — Inderrogabilidade](artigo-0010.md)
 
@@ -31,3 +31,5 @@
 [Artigo 14.º — Acidentes nucleares](artigo-0014.md)
 
 [Artigo 15.º — Norma transitória](artigo-0015.md)
+
+[Assinatura](assinatura.md)

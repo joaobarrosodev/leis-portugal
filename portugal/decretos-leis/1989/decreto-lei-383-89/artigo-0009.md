@@ -1,5 +1,5 @@
-###### Artigo 9.º — Limite máximo
+###### Artigo 9.º — Limites
 
-1 - No caso de morte ou lesão de várias pessoas causada por produtos idênticos que apresentem o mesmo defeito, o ressarcimento total não pode ultrapassar o montante de 10000 milhões de escudos.
+Os danos causados em coisas a que se refere o artigo anterior só são indemnizáveis na medida em que excedam o valor de (euro) 500 ou 100241$00.
 
-2 - O juiz pode fixar uma reparação de montante provisório a cada um dos lesados, tendo em conta a eventualidade de novas lesões causadas pelo mesmo facto virem a ser deduzidas em juízo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 131/2001 - Diário da República n.º 96/2001, Série I-A de 2001-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2001-165044), em vigor a partir de 2001-06-23
