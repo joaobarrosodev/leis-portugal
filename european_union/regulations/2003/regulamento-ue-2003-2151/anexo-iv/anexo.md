@@ -1,0 +1,7 @@
+## ANEXO IV — ALTERAÇÕES AO ANEXO IV DO REGULAMENTO (CE) N.o 2195/2002
+
+Tabela de correspondência entre o CPV e a NACE Rev. 1
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
