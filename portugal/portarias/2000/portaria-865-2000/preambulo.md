@@ -10,7 +10,9 @@ Ao abrigo do n.º 2 do artigo 10.º do Decreto-Lei n.º 31/94, de 5 de Fevereiro
 
 Manda o Governo, pelos Ministros da Agricultura, do Desenvolvimento Rural e das Pescas e do Ambiente e do Ordenamento do Território, o seguinte:
 
-1.º As ajudas previstas no regulamento de aplicação do regime de ajudas às medidas agro-ambientais, aprovado pela Portaria n.º 85/98, de 19 de Fevereiro, podem ser transferidas para os herdeiros dos beneficiários cujo óbito tenha ocorrido em 1999.
+1.º As ajudas previstas no regulamento de aplicação do regime de ajudas às medidas agro-ambientais, aprovado pela Portaria n.º 85/98, de 19 de Fevereiro, podem ser transferidas para os herdeiros dos beneficiários cujo óbito tenha ocorrido em 1999 ou 2000.
+
+> Alterado pelo/a [Portaria n.º 1184/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1184-2000-656168), publicado em 2000-12-18.
 
 2.º A transmissão referida no número anterior verifica-se desde que:
 
