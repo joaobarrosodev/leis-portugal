@@ -12,10 +12,12 @@ d) Comunicar à Secretaria-Geral do Ministério da Administração Interna, no p
 
 e) Verificar, a todo o tempo, o cumprimento dos requisitos enunciados no n.º 1 do artigo 7.º, comunicando à Secretaria-Geral do Ministério da Administração Interna todas as ocorrências que impliquem perda de capacidade para o exercício de funções;
 
-f) Organizar e manter actualizados ficheiros individuais do pessoal de vigilância e de acompanhamento, defesa e protecção de pessoas, incluindo todos os documentos comprovativos da observância dos requisitos exigidos pelo artigo 7.º, os quais serão remetidos até 31 de Março de cada ano à Secretaria-Geral do Ministério da Administração Interna;
+f) Organizar e manter actualizados ficheiros individuais do pessoal de vigilância e de acompanhamento, defesa e protecção de pessoas, incluindo todos os documentos comprovativos da observância dos requisitos exigidos pelo artigo 7.º;
 
 g) Organizar e manter actualizado um registo de actividades;
 
 h) Remeter à Secretaria-Geral do Ministério da Administração Interna um relatório anual de actividades até 31 de Março de cada ano.
 
 2 - Constitui ainda dever especial das sociedades de segurança privada mencionar o número e a data do alvará na facturação, correspondência e publicidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 94/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2002-303192), em vigor a partir de 2002-04-13

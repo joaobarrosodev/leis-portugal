@@ -97,3 +97,5 @@
 [Artigo 37.º — Legislação revogada](artigo-0037.md)
 
 [Artigo 38.º — Início de vigência](artigo-0038.md)
+
+[Assinatura](assinatura.md)

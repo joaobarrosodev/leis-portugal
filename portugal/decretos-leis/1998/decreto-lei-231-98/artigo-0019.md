@@ -10,7 +10,7 @@ b) O inspector-geral da Administração Interna;
 
 c) O comandante-geral da Guarda Nacional Republicana;
 
-d) O comandante-geral da Polícia de Segurança Pública;
+d) O director nacional da Polícia de Segurança Pública;
 
 e) O director-geral da Polícia Judiciária;
 
@@ -20,8 +20,12 @@ g) Dois representantes das associações de empresas de segurança privada;
 
 h) Dois representantes das associações representativas do pessoal de segurança privada.
 
+i) Um representante do Conselho Nacional contra a Violência no Desporto, criado pela Lei n.º 38/98, de 4 de Agosto.
+
 3 - As entidades referidas nas alíneas a) a f) do número anterior podem designar ou nomear representantes.
 
 4 - Os membros do CSP referidos nas alíneas g) e h) do número anterior são nomeados pelo Ministro da Administração Interna, mediante proposta das entidades nele representadas.
 
 5 - A Secretaria-Geral do Ministério da Administração Interna presta o apoio técnico e administrativo necessário ao funcionamento do CSP.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 94/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2002-303192), em vigor a partir de 2002-04-13
