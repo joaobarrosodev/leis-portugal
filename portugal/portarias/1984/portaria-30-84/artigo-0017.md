@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Reclamação para o dirigente competente para homologar)
+###### Artigo 17.º — (Reclamação para o dirigente competente para homologar)
 
 1 - O avaliado, após tomar conhecimento da decisão, poderá requerer ao dirigente com competência para homologar, nos 5 dias úteis seguintes, que reaprecie o seu processo.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Notificação da classificação homologada)
+###### Artigo 20.º — (Notificação da classificação homologada)
 
 1 - As classificações de serviço não subirão a homologação antes de decorridos os prazos de reclamação para o avaliador e para o dirigente competente para homologar.
 

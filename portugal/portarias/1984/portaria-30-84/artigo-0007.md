@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Competência para avaliar)
+###### Artigo 7.º — (Competência para avaliar)
 
 1 - A avaliação e a atribuição da classificação de serviço são da competência do director-geral do Tesouro e do director distrital de finanças em relação ao tesoureiro-gerente da Fazenda Pública, ou quem as suas vezes fizer.
 

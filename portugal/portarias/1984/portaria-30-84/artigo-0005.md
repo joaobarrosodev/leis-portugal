@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Publicidade)
+###### Artigo 5.º — (Publicidade)
 
 1 - Nas fichas de avaliação será reservado espaço para que o avaliado mencione expressamente, por ocasião da entrevista em que tomar conhecimento da informação, se autoriza ou a publicitação da respectiva classificação de serviço.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Fichas de avaliação e instruções)
+###### Artigo 4.º — (Fichas de avaliação e instruções)
 
 1 - A classificação de serviço de cada funcionário ou agente, atribuída nos termos do artigo 2.º, exprime-se numa menção quantitativa e numa menção qualitativa.
 

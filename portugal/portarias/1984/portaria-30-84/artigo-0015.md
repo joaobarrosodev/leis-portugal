@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Conhecimento ao interessado)
+###### Artigo 15.º — (Conhecimento ao interessado)
 
 1 - A ficha, depois de devidamente preenchida, será dada a conhecer ao interessado em entrevista individual com o avaliar ou, se isso se mostrar inviável, remetida directamente, sob registo postal e com aviso de recepção, dentro dos mesmos prazos.
 

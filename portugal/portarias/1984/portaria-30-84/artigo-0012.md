@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Confidencialidade)
+###### Artigo 12.º — (Confidencialidade)
 
 1 - O processo de classificação tem carácter confidencial, devendo as fichas de avaliação ser arquivadas no respectivo processo individual.
 

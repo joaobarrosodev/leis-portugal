@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Competência para homologar)
+###### Artigo 9.º — (Competência para homologar)
 
 1 - A competência para homologar as classificações atribuídas pelos avaliadores é exercida pelo director-geral do Tesouro, delegável nos termos do artigo 7.º, n.º 5.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Reclamação)
+###### Artigo 16.º — (Reclamação)
 
 1 - O interessado, após tomar conhecimento da ficha de avaliação, pode apresentar ao avaliador, no prazo de 5 dias úteis, reclamação, por escrito, com indicação dos factos que julgue susceptíveis de fundamentar a revisão da classificação atribuída.
 

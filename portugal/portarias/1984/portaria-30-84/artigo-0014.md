@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Início do processo)
+###### Artigo 14.º — (Início do processo)
 
 1 - O processo de classificação de serviço inicia-se com o preenchimento, pelos avaliados, nos primeiros 15 dias úteis do mês de Janeiro, da rubrica «Elementos biográficos», constante das fichas de avaliação aplicáveis, as quais serão fornecidas atempadamente pelos serviços aos avaliados.
 

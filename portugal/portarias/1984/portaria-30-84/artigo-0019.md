@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Homologação e publicitação das classificações)
+###### Artigo 19.º — (Homologação e publicitação das classificações)
 
 1 - As classificações de serviço deverão ser homologadas até 30 de Maio de cada ano civil.
 

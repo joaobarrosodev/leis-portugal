@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Regras para avaliação dos tesoureiros-gerentes)
+###### Artigo 8.º — (Regras para avaliação dos tesoureiros-gerentes)
 
 1 - O director distrital de finanças dá conhecimento ao tesoureiro-gerente do conteúdo da ficha de avaliação, depois de devidamente preenchida, nos termos do n.º 2 do artigo 15.º
 

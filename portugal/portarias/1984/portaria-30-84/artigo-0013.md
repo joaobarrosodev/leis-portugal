@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Situação de falta e licença)
+###### Artigo 13.º — (Situação de falta e licença)
 
 1 - A situação de falta ou licença dos avaliados ou do avaliador não é impeditiva da atribuição da classificação de serviço e do cumprimento dos prazos fixados.
 
