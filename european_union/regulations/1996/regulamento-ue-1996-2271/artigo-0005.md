@@ -1,0 +1,5 @@
+###### Artigo 5.º
+
+Nenhuma das pessoas referidas no artigo 11.o deve cumprir, directamente ou através de uma filial ou de qualquer outro intermediário, activamente ou por omissão deliberada, qualquer exigência ou proibição, incluindo pedidos de tribunais estrangeiros, baseados ou resultantes, directa ou indirectamente, da legislação referida no anexo ou das medidas nela baseadas ou dela resultantes.
+
+De acordo com o procedimento previsto nos artigos 7.o e 8.o, pode ser autorizado o cumprimento, total ou parcial, das obrigações ou proibições referidas no parágrafo anterior, na medida em que a sua inobservância possa prejudicar seriamente os interesses das pessoas em causa ou da própria Comunidade. Os critérios de aplicação desta disposição serão determinados segundo o procedimento estabelecido no artigo 8.o Quando se prove que a inobservância prejudica seriamente uma pessoa singular ou colectiva, a Comissão apresentará rapidamente um projecto das medidas adequadas a tomar nos termos do presente regulamento ao comité referido no artigo 8.o
