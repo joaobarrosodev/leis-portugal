@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Sardoal e Valhascos, município de Sardoal, com uma área de 1364,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Sardoal e Valhascos, município do Sardoal, com a área de 1188 ha.
+
+> Alterado pelo/a [Portaria n.º 96/98](https://diariodarepublica.pt/dr/detalhe/portaria/96-1998-210474), publicado em 1998-02-23.
+
+1.º A - Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 96/98](https://diariodarepublica.pt/dr/detalhe/portaria/96-1998-210474), publicado em 1998-02-23.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, ao Clube de Caçadores de Cabeça das Mós (registo no Instituto Florestal n.º 3.1217.92), com sede na Cabeça das Mós, Sardoal, a zona de caça associativa de Valhascos e Cabeça das Mós (processo n.º 1513 do Instituto Florestal).
 
