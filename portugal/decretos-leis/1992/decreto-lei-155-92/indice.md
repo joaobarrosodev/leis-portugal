@@ -92,7 +92,7 @@
 
 #### Secção V — Restituições
 
-[Artigo 35.º — Restituições](artigo-0035.md)
+[Artigo 35.º — Restituições ou reembolsos](artigo-0035.md)
 
 #### Secção VI — Reposição de dinheiros públicos
 
