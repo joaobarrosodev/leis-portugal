@@ -1,0 +1,255 @@
+## ANEXO I — Exigências essenciais de saúde e de segurança
+
+1 - Exigências de alcance geral aplicáveis a todos os EPI. - Os EPI devem garantir uma protecção adequada contra os riscos que se destinam a prevenir.
+
+1.1 - Princípios de concepção:
+
+1.1.1 - Ergonomia. - Os EPI devem ser concebidos e fabricados de tal modo que, nas condições de utilização previsíveis a que se destinam, o utilizador possa desenvolver normalmente a actividade que o expõe aos riscos a prevenir, dispondo de protecção de tipo adequado e de nível tão elevado quanto possível.
+
+1.1.2 - Níveis e classes de protecção:
+
+1.1.2.1 - Níveis de protecção tão elevados quanto possível. - O nível de protecção óptimo a ter em conta na concepção é aquele a partir do qual os incómodos resultantes da utilização do EPI se oporiam ao seu uso efectivo durante o tempo de exposição ao risco ou durante o tempo de desenvolvimento normal da actividade.
+
+1.1.2.2 - Classes de protecção adequadas aos diversos níveis do risco. - Sempre que a existência de diversas condições previsíveis de utilização leve à identificação de vários níveis de um mesmo risco, devem ser consideradas classes de protecção adequadas aquando da concepção dos EPI.
+
+1.2 - Inocuidade dos EPI:
+
+1.2.1 - Ausência de riscos e outros factores de perturbação «áutógenos». - Os EPI devem ser concebidos e fabricados de modo a não produzirem riscos e outros factores de perturbação nas condições previsíveis de utilização.
+
+1.2.1.1 - Materiais constitutivos apropriados. - Os materiais constitutivos dos EPI e os seus eventuais produtos de degradação não devem ter efeitos nocivos na higiene ou na saúde do utilizador.
+
+1.2.1.2 - Estado superficial adequado de todas as partes de um EPI em contacto com o utilizador. - Todas as partes de um EPI que estejam ou possam entrar em contacto com o utilizador durante o período de utilização devem ser desprovidos de asperezas, arestas vivas, pontas salientes, etc., susceptíveis de provocar uma irritação excessiva ou ferimentos.
+
+1.2.1.3 - Entraves máximos admissíveis para o utilizador. - Os EPI devem dificultar o menos possível os gestos a realizar, as posturas a adoptar e a percepção dos sentidos. Para além disso, não devem estar na origem de gestos que ponham em perigo o utilizador ou outras pessoas.
+
+1.3 - Factores de conforto e eficácia:
+
+1.3.1 - Adaptação dos EPI à morfologia do utilizador. - Os EPI devem ser concebidos e fabricados de tal modo que possam ser colocados tão facilmente quanto possível no utilizador na posição apropriada, nela se mantendo durante o período necessário previsível de utilização, tendo em conta factores ambientais, gestos a realizar e posturas a adoptar. Para isso, os EPI devem poder adaptar-se o melhor possível à morfologia do utilizador, através de todos os meios apropriados, tais como sistemas de regulação e fixação adequados, ou uma variedade suficiente de dimensões e medidas.
+
+1.3.2 - Leveza e solidez de construção. - Os EPI devem ser leves quanto possível, sem prejuízo da sua solidez de construção e da sua eficácia.
+
+Para além das exigências suplementares específicas, referidas no n.º 3, que os EPI devem satisfazer com vista a garantir uma protecção eficaz contra os riscos a prevenir, devem possuir uma resistência suficiente contra os efeitos dos factores ambientais inerentes às condições previsíveis de utilização.
+
+1.3.3 - Compatibilidade necessária entre os EPI destinados a serem usados simultaneamente pelo utilizador. - Quando vários modelos de EPI, de géneros ou tipos diferentes, são colocados no mercado por um mesmo fabricante com vista a assegurar simultaneamente a protecção de partes vizinhas do corpo, esses modelos devem ser compatíveis.
+
+1.4 - Manual de informações do fabricante. - O manual de informações elaborado e fornecido obrigatoriamente pelo fabricante com os EPI colocados no mercado deve conter, além do nome e endereço do fabricante e ou do seu mandatário estabelecido na Comunidade, todos os dados úteis relativos:
+
+a) Às instruções de armazenamento, utilização, limpeza, manutenção, revisão e desinfecção. Os produtos de limpeza, de manutenção, desinfecção ou esterilização preconizados pelo fabricante não devem ter, no que se refere ao seu modo de emprego, qualquer efeito nocivo sobre os EPI nem sobre o utilizador;
+
+b) Aos resultados obtidos em ensaios de conformidade efectuados para determinar os níveis ou classes de protecção dos EPI;
+
+c) Aos acessórios utilizáveis com os EPI, bem como às características de peças sobresselentes apropriadas;
+
+d) Às classes de protecção adequadas a diferentes níveis de risco e aos limites de utilização correspondente;
+
+e) À data ou ao prazo de validade dos EPI ou de alguns dos seus componentes;
+
+f) Ao género de embalagem apropriado ao transporte dos EPI;
+
+g) Ao significado da marcação, quando existia (v. n.º 2.12).
+
+O manual de informações deve ser redigido de forma precisa, compreensível e, pelo menos, na língua oficial do Estado membro destinatário.
+
+2 - Exigências suplementares comuns a vários géneros ou tipos de EPI:
+
+2.1 - EPI que têm sistemas de regulação. - Quando os EPI tiverem sistemas de regulação, estes devem ser concebidos e fabricados de tal modo que, após terem sido ajustados, não se possam desregular independentemente da vontade do utilizador nas condições previsíveis de utilização.
+
+2.2 - EPI que «envolvem» as partes do corpo a proteger. - Os EPI que «envolvem» as partes do corpo a proteger devem ser suficientemente arejados, na medida do possível, para limitar a transpiração resultante da utilização; se isso não for viável, devem ser dotados, se possível, de dispositivos que permitam absorver o suor.
+
+2.3 - EPI da cara, dos olhos ou das vias respiratórias. - Os EPI da cara, dos olhos e das vias respiratórias devem restringir o menos possível o campo visual e a visão do utilizador.
+
+Os sistemas oculares destes géneros de EPI devem possuir um grau de neutralidade óptica compatível com a natureza das actividades mais ou menos minuciosas e ou prolongadas do utilizador.
+
+Quando necessário, devem ser tratados ou dotados de dispositivos que permitam evitar a formação de embaciamento.
+
+Os modelos de EPI destinados aos utilizadores que são objecto de correcção ocular devem ser compatíveis com a utilização de óculos ou lentes de contacto de correcção.
+
+2.4 - EPI sujeitos a envelhecimento. - Quando os resultados pretendidos pelo projectista para os EPI em estado novo forem reconhecidos como susceptíveis de serem afectados de modo sensível por um fenómeno de envelhecimento, a data de fabrico e ou, se possível, a data limite de validade devem vir marcadas de forma indelével e sem riscos de má interpretação em cada exemplar ou componente intermutável de EPI colocado no mercado, bem como na embalagem.
+
+Caso o fabricante não se possa comprometer relativamente ao «tempo de vida» de um EPI, devem mencionar no seu manual de informações todos os elementos úteis que permitam ao comprador ou ao utilizador determinar um prazo de validade razoavelmente praticável, tendo em conta o nível de qualidade do modelo e as condições reais de armazenamento, de utilização, de limpeza, de revisão e de manutenção.
+
+No caso de se considerar que do envelhecimento imputável à utilização periódica de um processo de limpeza preconizado pelo fabricante resultará uma alteração rápida e sensível do comportamento do EPI, o fabricante deve apor, se possível, a cada exemplar de EPI colocado no mercado uma marcação que indique o número máximo de limpezas acima do qual é necessário proceder a revisão ou a substiuição do equipamento. Na falta disso, o fabricante deve mencionar esse dado no seu manual de informações.
+
+2.5 - EPI susceptíveis de ficarem presos e serem arrastados durante a utilização. - Sempre que as condições de utilização previsíveis impliquem nomeadamente o risco de os EPI ficarem presos e serem arrastados por um objecto em movimento susceptível de constituir por esse facto um perigo para o utilizador, devem aqueles possuir um limite de resistência à tracção, ultrapassado o qual, o perigo é eliminado pela ruptura de um dos seus elementos constituintes.
+
+2.6 - EPI destinados a utilização em atmosferas explosivas. - Os EPI destinados a utilização em atmosferas explosivas devem ser concebidos e fabricados de tal modo que não possam ser origem de quaisquer arcos ou faíscas de origem eléctrica, electrostática ou resultante de choque susceptíveis de inflamar a mistura explosiva;
+
+2.7 - EPI destinados a intervenções rápidas ou que tenham de ser instalados e ou retirados rapidamente. - Os EPI deste género devem ser concebidos e fabricados de modo a poderem ser colocados e ou retirados num período de tempo tão breve quanto possível.
+
+Quando tiverem sistemas de fixação e de extracção destinados a mantê-los ou retirá-los do utilizador, devem poder ser manobrados fácil e rapidamente.
+
+2.8 - EPI para intervenção em situações de grande perigo. - O manual de informações entregue pelo fabricante com os EPI para intervenção em situações de grande perigo deve incluir, em especial, dados destinados ao uso de pessoas competentes, treinadas e qualificadas para os interpretar e os fazer aplicar pelo utilizador.
+
+Para além disso, deve descrever o procedimento a utilizar para verificar no utilizador equipado se o seu EPI está correctamente ajustado e apto a funcionar.
+
+Quando o EPI tiver um dispositivo de alarme para funcionar quando falte, ou na falta do nível de protecção normalmente assegurado, este deve ser concebido e montado de tal modo que o alarme possa ser percebido pelo utilizador nas condições previsíveis de utilização para as quais o EPI é colocado no mercado.
+
+2.9 - EPI que tenham componentes reguláveis pelo utilizador. - Quando os EPI tiverem componentes reguláveis ou removíveis pelo utilizador para efeitos de substituição, tais componentes devem ser concebidos e fabricados de modo a poderem ser regulados, montados e desmontados facilmente sem quaisquer utensílios.
+
+2.10 - EPI que possam ser ligados a um dispositivo complementar externo. - Quando os EPI forem dotados de um sistema que permita a ligação a um dispositivo complementar externo, o seu órgão de ligação deve ser concebido e fabricado de modo a poder apenas ser montado num dispositivo de tipo apropriado.
+
+2.11 - EPI que possuam um sistema de circulação de fluido. - Quando os EPI possuírem um sistema de circulação de fluido, este deve ser escolhido ou concebido e montado de modo a assegurar uma renovação apropriada do fluido na vizinhança do conjunto da parte do corpo a proteger, sejam quais forem os gestos, posição ou movimentos do utilizador nas condições previsíveis de utilização.
+
+2.12 - EPI que contenham uma ou mais marcas de referência ou de sinalização respeitantes, directa ou indirectamente, à saúde e à segurança. - As marcas de referência ou de sinalização respeitantes, directa ou indirectamente, à saúde e à segurança existentes nestes tipos de EPI devem ser preferencialmente pictogramas ou ideogramas harmonizados, perfeitamente legíveis, e assim permanecer ao longo do «tempo de vida» previsível destes EPI. Para além disso, estas marcas devem ser completas, precisas e compreensíveis a fim de evitar qualquer má interpretação; em especial, quando tais marcas incluírem palavras ou frases, estas devem ser redigidas na língua oficial do Estado membro de utilização.
+
+Quando as dimensões reduzidas de um EPI (ou componente de EPI) não permitirem a aposição de toda ou parte da marcação necessária, esta deve ser mencionada na embalagem e no manual de informações do fabricante.
+
+2.13 - EPI de vestir apropriados para a sinalização visual do utilizador. - Os EPI de vestir destinados a condições previsíveis de utilização nas quais seja necessário assinalar individual e visualmente a presença do utilizador devem conter um ou vários dispositivos ou elementos judiciosamente colocados que emitam uma radiação visível, directa ou reflectida e possuam uma intensidade luminosa e propriedades fotométricas e colorimétricas apropriadas.
+
+2.14 - EPI «multirriscos». - Todos os EPI que se destinem a proteger o utilizador contra vários riscos susceptíveis de se verificarem simultaneamente devem ser concebidos e fabricados de modo a satisfazerem em especial as exigências essenciais específicas de cada um desses riscos (v. n.º 3).
+
+3 - Exigências suplementares específicas dos riscos a prevenir:
+
+3.1 - Protecção contra os choques mecânicos:
+
+3.1.1 - Choques resultantes de queda ou projecção de objectos e impactes de uma parte do corpo contra um obstáculo. - Os EPI adequados a este género de riscos devem poder amortecer os efeitos de um choque, evitando quaisquer lesões, em especial esmagamento ou penetração da parte protegida, para valores da energia de choque inferiores ao nível para além do qual as dimensões ou a massa excessivas do dispositivo amortecedor se oporiam à eficaz utilização dos EPI durante o período necessário e previsível da sua utilização.
+
+3.1.2 - Queda de pessoas:
+
+3.1.2.1 - Prevenção das quedas por escorregamento. - As solas dos artigos de calçado adequados à prevenção do escorregamento devem ser concebidas, fabricadas ou dotadas de dispositivos confirmados como adequados, de modo a assegurar uma boa aderência por engrenamento ou por atrito em função da natureza e do estado do solo.
+
+3.1.2.2 - Prevenção das quedas de altura. - Os EPI destinados a prevenir as quedas de altura ou os seus efeitos devem conter um dispositivo de preensão do corpo e um sistema de ligação que possa ser preso a um ponto de fixação seguro. Devem ser concebidos e fabricados de modo que, quando utilizados nas condições previsíveis de utilização, o desnivelamento do corpo seja o mais reduzido possível para evitar qualquer impacte contra um obstáculo, mas sem que a força de travagem atinja o limiar de ocorrência de lesões corporais nem o de abertura ou de ruptura de um componente do EPI susceptível de provocar a queda do utilizador.
+
+Devem, além disso, assegurar, terminada a travagem, uma posição correcta do utilizador, que lhe permita aguardar o tempo razoável necessário para ser socorrido.
+
+O fabricante deve especificar no seu manual de informações os elementos úteis relativos:
+
+Às características exigidas para o ponto de fixação seguro, bem como o «volume de ar» mínimo necessário sob o utilizador;
+
+Ao modo adequado de envergar o dispositivo de preensão do corpo e de prender o seu sistema de ligação ao ponto de fixação seguro.
+
+3.1.3 - Vibrações mecânicas. - Os EPI destinados à prevenção dos efeitos das vibrações mecânicas devem poder atenuar de modo adequado as componentes das vibrações nocivas para a parte do corpo a proteger.
+
+O valor eficaz das acelerações transmitidas ao utilizador por essas vibrações não deve, em caso algum, exceder os valores limite recomendados em função do tempo diário máximo previsível de exposição da parte do corpo a proteger.
+
+3.2 - Protecção contra a compressão (estática) de uma parte do corpo. - Os EPI destinados a proteger uma parte do corpo contra tensões de compressão (estática) devem poder atenuar os seus efeitos de modo a prevenir lesões agudas ou afecções crónicas.
+
+3.3 - Protecção contra as agressões físicas (atrito, picadas, cortes, incisões). - Os materiais constitutivos e outros componentes dos EPI destinados à protecção de todo ou parte do corpo contra agressões mecânicas superficiais como o atrito, picadas, cortes ou incisões devem ser escolhidos ou concebidos e colocados de modo que estes tipos de EPI possuam uma resistência à abrasão, à perfuração e ao corte por golpes (v. também n.º 3.1) adequada às condições previsíveis de utilização.
+
+3.4 - Prevenção do afogamento (coletes de salvação, braçadeiras e fatos de salvação). - Os EPI podem apresentar uma flutuabilidade intrínseca total ou parcial, ou ainda obtida por insuflação bucal ou efectuada por meio de um gás libertado automática ou manualmente.
+
+Nas condições previsíveis de emprego:
+
+Os EPI devem poder resistir, sem prejuízo do seu bom funcionamento, aos efeitos do impacte com o meio líquido, bem como aos factores ambientais inerentes a esse meio;
+
+Os EPI insufláveis devem poder insuflar-se rápida e completamente.
+
+Sempre que tal for exigido por condições previsíveis de utilização específicas, alguns tipos de EPI devem poder ainda satisfazer uma ou várias das seguintes exigências complementares:
+
+Integrar o conjunto dos dispositivos de insuflação mencionados no segundo parágrafo deste número e ou um dispositivo de sinalização luminosa ou sonora;
+
+Integrar um dispositivo de engate e de preensão do corpo que permita retirar o utilizador do meio líquido;
+
+Ser adequados a uma utilização prolongada durante todo o período de actividade que exponha o utilizador eventualmente vestido ao risco de queda no meio líquido ou que requeira que ele mergulhe nesse meio.
+
+3.4.1 - Ajudas à flutuabilidade. - Um fato que garanta um grau de flutuabilidade eficaz em função da sua utilização previsível, de porte seguro e que ofereça um apoio positivo na água. Em condições previsíveis de utilização, esse EPI não deve prejudicar a liberdade de movimentos do utilizador permitindo-lhe nomeadamente nadar ou agir para escapar a um perigo ou socorrer outras pessoas.
+
+3.5 - Protecção contra os efeitos nefastos do ruído. - Os EPI destinados à prevenção dos efeitos nefastos do ruído devem poder atenuá-lo de modo que os níveis sonoros equivalentes recebidos pelo utilizador não excedam em caso algum os valores limite de exposição diária prescritos pela Directiva [86/188/CEE](http://data.europa.eu/eli/dir/1986/188/oj?locale=pt) do Conselho, de 12 de Maio de 1986, relativa à protecção dos trabalhadores contra os riscos devidos à exposição ao ruído durante o trabalho.
+
+Cada EPI deve ostentar um rótulo que indique o nível de amortecimento acústico e o valor do índice de conforto oferecido pelo EPI; em caso de impossibilidade, esse rótulo deve ser aposto na embalagem.
+
+3.6 - Protecção contra o calor e ou o fogo. - Os EPI destinados a preservar todo ou parte do corpo contra os efeitos do calor e ou do fogo devem possuir um poder de isolamento térmico e uma resistência mecânica adequados às condições previsíveis de utilização.
+
+3.6.1 - Materiais constitutivos e outros componentes dos EPI. - Os materiais constitutivos e outros componentes adequados à protecção contra o calor proveniente de radiação e convecção devem ser caracterizados por um coeficiente de transmissão adequado do fluxo térmico incidente e por um grau de incombustibilidade suficientemente elevado para evitar qualquer risco de auto-inflamação nas condições previsíveis de utilização.
+
+Sempre que a parte externa destes materiais e componentes tenha de ter poder reflector, este deve ser adequado ao fluxo de calor emitido por radiação no domínio do infravermelho.
+
+Os materiais e outros componentes de equipamentos destinados a intervenções de curta duração dentro de ambientes quentes e os componentes de EPI susceptíveis de receberem projecções de produtos quentes, como, por exemplo, grandes projecções de matérias em fusão, devem ter, além disso, uma capacidade calorífica suficiente para só restituírem a maior parte do valor armazenado depois de o utilizador se ter afastado do local de exposição aos riscos e retirado o seu EPI.
+
+Os materiais e outros componentes de EPI susceptíveis de receberem grandes projecções de produtos quentes devem, além disso, amortecer suficientemente os choques mecânicos (v. n.º 3.1).
+
+Os materiais e outros componentes de EPI susceptíveis de entrarem em contacto acidental com uma chama e os que entram no fabrico de equipamentos de luta contra o fogo devem ser caracterizados, além disso, por um grau de ininflamabilidade correspondente à classe dos riscos incorridos nas condições previsíveis de utilização. Não devem fundir sob a acção das chamas nem contribuir para a propagação destas.
+
+3.6.2 - EPI completos, prontos para utilização. - Nas condições previsíveis de utilização:
+
+1) A quantidade de calor transmitida ao utilizador através do seu EPI deve ser suficientemente reduzida para que o calor acumulado durante o tempo que dura a sua utilização na parte do corpo a proteger não atinja, em caso algum, o limiar de dor nem o de ocorrência de qualquer perturbação para a saúde;
+
+2) Os EPI devem resistir, se necessário, à penetração de líquidos ou vapores; não devem estar na origem de queimaduras resultantes de contactos pontuais entre a sua cobertura de protecção e o utilizador.
+
+Sempre que os EPI incluírem dispositivos de refrigeração que permitam absorver o calor incidente por evaporação de um líquido ou por sublimação de um sólido, devem ser concebidos de modo que as substâncias voláteis assim libertadas sejam evacuadas para fora da cobertura de protecção e não no sentido do utilizador.
+
+Sempre que os EPI incluírem um aparelho de protecção respiratória, este deve assegurar cabalmente, nas condições previsíveis do emprego, a função de protecção que lhe é atribuída.
+
+O fabricante deve indicar, em especial no manual de informações relativo a cada modelo de EPI destinado a intervenções de curta duração dentro de ambientes quentes, qualquer dado útil à determinação do tempo máximo admissível de exposição do utilizador ao calor transmitido pelos equipamentos quando utilizados em conformidade com o fim a que se destinam.
+
+3.7 - Protecção contra o frio. - Os EPI destinados a preservar o corpo, no todo ou em parte, contra os efeitos do frio devem possuir um poder de isolamento térmico e uma resistência mecânica apropriados às condições previsíveis de utilização para as quais são colocados no mercado.
+
+3.7.1 - Materiais constitutivos e outros componentes dos EPI. -Os materiais constitutivos e outros componentes dos EPI apropriados para a protecção contra o frio devem ser caracterizados por um coeficiente de transmissão do fluxo térmico incidente tão baixo quanto o exijam as condições previsíveis de utilização. Os materiais e outros componentes flexíveis dos EPI destinados a intervenções dentro de ambientes frios devem conservar o grau de flexibilidade apropriado aos gestos a realizar e às posturas a assumir.
+
+Os materiais e outros componentes de EPI susceptíveis de receberem grandes projecções de produtos frios devem, além disso, proporcionar um amortecimento suficiente dos choques mecânicos (v. n.º 3.1).
+
+3.7.2 - EPI completos, prontos a usar, nas condições previsíveis de emprego:
+
+1) O fluxo transmitido ao utilizador através do seu EPI deve ser tal que o frio acumulado durante o tempo que dura a sua utilização em todos os pontos da parte do corpo a proteger, incluindo as extremidades dos dedos no caso das mãos ou dos pés, não atinja, em caso algum, o limiar de dor nem o de ocorrência de qualquer perturbação para a saúde;
+
+2) Os EPI devem resistir à penetração de líquidos como, por exemplo, a água da chuva e não devem estar na origem de lesões resultantes de contactos entre a sua cobertura de protecção fria e o utilizador.
+
+Quando os EPI incluírem um aparelho de protecção respiratória, este deve assegurar cabalmente, nas condições previsíveis do emprego, a função de protecção que lhe é atribuída.
+
+O fabricante deve indicar, em especial, no manual de instruções relativo a cada modelo de EPI, destinado a intervenções de curta duração dentro de ambientes frios, qualquer dado útil à determinação do tempo máximo admissível de exposição do utilizador ao frio transmitido pelos equipamentos.
+
+3.8 - Protecção contra choques eléctricos. - Os EPI destinados a proteger o corpo, no todo ou em parte, contra os efeitos da corrente eléctrica devem possuir um grau de isolamento adequado aos valores de tensão aos quais o utilizador é susceptível de ficar exposto nas condições previsíveis mais desfavoráveis.
+
+Para este efeito, os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos, e colocados de modo que a corrente de fuga média através da cobertura de protecção, em condições de ensaio que utilizem tensões semelhantes às susceptíveis de serem encontradas in situ, seja tão fraca quanto possível e, em qualquer caso, inferior a um valor convencional máximo admissível correlacionado com o limiar de tolerância.
+
+Os tipos de EPI destinados exclusivamente aos trabalhos ou manobras em instalações eléctricas sob tensão ou susceptíveis de ficarem sob tensão devem ostentar, tal como a sua embalagem, uma marcação que indique, nomeadamente, a classe de protecção e ou a tensão de utilização respectiva, o número de série e a data de fabriço; os EPI devem, além disso, incluir, no exterior da cobertura de protecção, um espaço reservado a marcação posterior da data de entrada em serviço e as dos ensaios ou controlos a efectuar periodicamente.
+
+No seu manual de informações, o fabricante deve indicar, em especial, a utilização exclusiva destes tipos de EPI, bem como a natureza e a periodicidade dos ensaios dieléctricos a que estes devem ser submetidos durante o seu «tempo de vida».
+
+3.9 - Protecção contra as radiações:
+
+3.9.1 - Radiações não ionizantes. - Os EPI destinados à prevenção dos efeitos agudos ou crónicos das fontes de radiações não ionizantes sobre os olhos devem poder absorver ou reflectir a maior parte da energia irradiada nos comprimentos de onda nocivos, sem contudo alterarem de modo excessivo a transmissão da parte não nociva do espectro visível, a percepção dos contrastes e a distinção das cores, quando o exigirem as condições de utilização previsíveis.
+
+Para o efeito, os protectores oculares devem ser concebidos e fabricados de modo a disporem, nomeadamente, para cada onda nociva, de um factor espectral de transmissão tal que a densidade de iluminação energética da radiação susceptível de atingir os olhos do utilizador através do filtro seja o mais reduzida possível e não exceda em caso algum o valor limite de exposição máxima admissível.
+
+Além disso, os protectores oculares não devem deteriorar-se nem perder as suas propriedades sob o efeito da radiação emitida nas condições de emprego previsíveis e cada exemplar colocado no mercado deve ser caracterizado pelo número de escala de protecção a que corresponde a curva da distribuição espectral do seu factor de transmissão.
+
+As oculares adequadas a fontes de radiação do mesmo género devem ser classificadas por ordem crescente dos números de escala de protecção e o fabricante deve apresentar, em especial no seu manual de informações, as curvas de transmissão que permitam escolher o EPI mais adequado, tendo em conta factores inerentes às condições de utilização efectivas, tais como a distância em relação à fonte e a distribuição espectral da energia irradiada a esta distância.
+
+Todos os exemplares de oculares filtrantes devem trazer marcado o respectivo número de escala de protecção.
+
+3.9.2 - Radiações ionizantes:
+
+3.9.2.1 - Protecção contra a contaminação radioactiva externa. - Os materiais constitutivos e outros componentes dos EPI destinados a proteger o corpo, no todo ou em parte, contra as poeiras, gases, líquidos radioactivos ou suas misturas devem ser escolhidos, ou concebidos, e estar montados de modo que estes equipamentos resistam eficazmente à penetração dos contaminantes nas condições previsíveis de emprego.
+
+A estanquidade exigida pode ser obtida, segundo a natureza ou o estado dos contaminantes, pela impermeabilidade da cobertura de protecção e ou por qualquer outro meio adequado, como, por exemplo, sistemas de ventilação e de pressurização que se oponham à retrodifusão desses contaminantes.
+
+Quando forem aplicáveis medidas de descontaminação aos EPI, estes devem ser sujeitos a tais medidas de forma que não prejudiquem a sua reutilização durante «o tempo de vida» previsível deste tipo de equipamentos.
+
+3.9.2.2. - Protecção limitada contra a irradiação externa. - Os EPI destinados a proteger totalmente o utilizador contra a irradiação externa ou, se não for possível, a atenuar suficientemente tal irradiação só podem ser concebidos no caso de radiações de electrões (por exemplo, radiação beta) ou fotões (X, gama) de energia relativamente limitada.
+
+Os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos e montados de modo que o nível de protecção dado ao utilizador seja tão elevado quanto o exijam as condições previsíveis de utilização sem que, no entanto, os entraves causados aos gestos, posições ou movimentos de deslocação deste último tenham como consequência um aumento do tempo de exposição (v. n.º 1.3.2).
+
+Os EPI devem ostentar uma marcação de sinalização que indique a natureza e a espessura do(s) material (materiais) constitutivo(s) apropriado(s) às condições previsíveis de utilização.
+
+3.10 - Protecção contra as substâncias perigosas e agentes infecciosos:
+
+3.10.1 - Protecção respiratória. - Os EPI destinados à protecção das vias respiratórias devem permitir fornecer ar respirável ao utilizador quando este estiver exposto a uma atmosfera poluída e ou com uma concentração de oxigénio insuficiente.
+
+O ar respirável fornecido ao utilizador pelo seu EPI é obtido através dos meios adequados, por exemplo, por filtração do ar poluído através do dispositivo ou meio protector, ou por fornecimento suplementar proveniente de uma fonte não poluída.
+
+Os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos, e montados de modo que a função e a higiene respiratórias do utilizador sejam asseguradas de forma adequada durante o período de utilização, nas condições previsíveis de emprego.
+
+O grau de estanquidade da peça facial, as perdas de carga na inspiração e, para os aparelhos filtrantes, o poder de depuração devem ser tais que, no caso de uma atmosfera poluída, a penetração dos contaminantes seja suficientemente fraca para não prejudicar a saúde ou a higiene do utilizador.
+
+OS EPI devem conter uma marcação de identificação do fabricante e a marcação das características próprias de cada tipo de equipamento que permita, juntamente com as instruções de utilização, a sua utilização de modo adequado por todos os utilizadores treinados e qualificados.
+
+Além disso, no caso dos aparelhos filtrantes, o fabricante deve indicar, no seu manual de informações, a data limite de armazenamento do filtro novo, enquanto conservado na sua embalagem de origem.
+
+3.10.2 - Protecção contra os contactos epidérmicos ou oculares. - Os EPI destinados a evitar os contactos superficiais do corpo, no todo ou em parte, com substâncias perigosas e agentes infecciosos devem poder resistir à penetração ou à difusão de tais substâncias através da cobertura de protecção, nas condições de utilização previsíveis para as quais estes EPI são colocados no mercado.
+
+Para o efeito, os materiais constitutivos e outros componentes destes tipos de EPI devem ser escolhidos, ou concebidos, e montados de modo a assegurar, na medida do possível, uma total estanquidade que permita, em caso de necessidade, uma utilização diária eventualmente prolongada ou, se não for possível, uma estanquidade limitada que exija uma restrição do tempo de utilização.
+
+Quando, pela sua natureza e pelas condições previsíveis da sua utilização, certas substâncias perigosas ou agentes infecciosos apresentarem um poder de penetração elevado de que resulte um lapso de tempo de protecção limitado para os EPI adequados, estes devem ser submetidos a ensaios convencionais que permitam classificá-los em função da sua eficácia. Os EPI considerados conformes com as especificações de ensaio devem apresentar uma marcação que indique, nomeadamente, os nomes ou, se não for viável, os códigos das substâncias utilizadas para os ensaios, bem como o tempo de protecção convencional correspondente. Além disso, o fabricante deve mencionar, em especial no seu manual de informações, o significado dos códigos - em caso de necessidade -, a descrição pormenorizada dos ensaios convencionais e quaisquer elementos úteis à determinação do tempo máximo admissível de utilização nas várias condições previsíveis.
+
+3.11 - Dispositivos de segurança dos equipamentos de mergulho:
+
+1) Aparelho respiratório. - O aparelho respiratório deve permitir alimentar o utilizador em mistura gasosa respirável, nas condições previsíveis de utilização e tendo em conta, nomeadamente, a profundidade de imersão máxima.
+
+2) Sempre que as condições previsíveis de utilização o exigirem, os equipamentos devem incluir:
+
+a) Um fato que assegure a protecção do utilizador contra a pressão resultante da profundidade de imersão (v. n.º 3.2) e ou contra o frio (v. n.º 3.7);
+
+b) Um dispositivo de alarme destinado a prevenir oportunamente o utiliador de uma falta ulterior de alimentação de mistura gasosa respirável (v. n.º 2.8);
+
+c) Um fato de salvação que permita trazer à superfície o utilizador (v. 3.4.1).
