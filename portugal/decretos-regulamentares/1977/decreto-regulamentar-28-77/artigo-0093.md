@@ -26,4 +26,6 @@ a) De 1000 tdw a 3000 tdw - um rebocador;
 
 b) De 3001 tdw a 40000 tdw - dois rebocadores;
 
-c) De mais de 40000 tdw - dois rebocadores, garantindo que seja o mínimo de 45 t de esforço de tracção.
+c) De navios de 40000 tdw - dois rebocadores, garantido que seja o mínimo de 45 t de esforço de tracção.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 61/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1977-286329), publicado em 1977-09-08.

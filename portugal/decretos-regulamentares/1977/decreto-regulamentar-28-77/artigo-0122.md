@@ -2,7 +2,7 @@
 
 1 - Pela utilização do plano de querenagem da Administração dos Portos do Douro e Leixões serão cobradas as seguintes taxas de encalhe e estadia:
 
-a) Traineiras ou embarcações de pesca até 600 tAB:
+a) Traineiras ou embarcações de pesca até 60 tAB:
 
 Encalhe ... 3000$00
 
@@ -83,3 +83,5 @@ A partir do 61.º dia ... 400$00/dia
 3 - Quando for levada a efeito apenas uma das operações, encalhe ou lançamento, a tarifa de lançamento é reduzida de 50%.
 
 4 - As embarcações que não sejam de pesca serão objecto de ajuste especial.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 61/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1977-286329), publicado em 1977-09-08.

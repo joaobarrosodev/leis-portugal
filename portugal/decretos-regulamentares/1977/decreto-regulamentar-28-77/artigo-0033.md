@@ -26,7 +26,7 @@ e) Número de contentores descarregados e carregados, com excepção dos que, pa
 
 f) Discriminação da carga por contentor e indicação dos pesos respectivos;
 
-g) Discriminação dos portos, dos contentores carregados e a descarregar fora das instalações portuárias (contentores porta-a-porta);
+g) Discriminação, por portos, dos contentores carregados e a descarregar fora das instalações portuárias (contentores ponta-a-ponta);
 
 h) Indicação de forma visível, e sem intercalação de outras anotações, do peso referente aos volumes de cada conhecimento de embarque.
 
@@ -35,3 +35,5 @@ h) Indicação de forma visível, e sem intercalação de outras anotações, do
 5 - Os manifestos que no seu preenchimento não obedeçam às cláusulas previstas no corpo deste artigo serão rejeitados pelos serviços de cais, admitindo-se que a respectiva substituição se processe no prazo máximo de vinte e quatro horas.
 
 6 - O não cumprimento das disposições contidas neste artigo é passível da suspensão imediata do serviço, até que se concretize a entrega dos elementos corrigidos, independentemente das sanções previstas no presente Regulamento.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 61/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1977-286329), publicado em 1977-09-08.

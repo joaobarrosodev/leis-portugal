@@ -38,7 +38,7 @@ Estropos de aço de diâmetro não superior a 20 mm ... 15$00/dia
 
 Estropos de aço de diâmetro superior a 20 mm ... 25$00/dia
 
-Estropos de mesa ... 15$00/dia
+Estropos de massa ... 15$00/dia
 
 Explosores eléctricos ... 10$00/dia
 
@@ -70,7 +70,7 @@ Jogos de ganchos com cabos de massa ... 35$00/dia
 
 Jogos de patolas para barris ... 35$00/dia
 
-Jogos de peões para contentores ... 60$00/dia
+Jogos de pinos para contentores ... 60$00/dia
 
 Lingas de corrente para 3 t ... 30$00/dia
 
@@ -123,3 +123,7 @@ Tabuleiros de madeira para lingagem ... 15$00/dia
 Tabuleiros metálicos para lingagem ... 25$00/dia
 
 Tirfor ... 30$00/dia
+
+2 - O tempo de aluguer das ferramentas e utensílios é contado à hora, desde a sua saída do respectivo depósito até ao seu regresso ao mesmo, quer o material tenha sido ou não utilizado, não se admitindo fracções das unidades indicadas.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 61/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1977-286329), publicado em 1977-09-08.
