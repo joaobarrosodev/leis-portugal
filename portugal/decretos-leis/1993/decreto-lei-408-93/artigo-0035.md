@@ -18,4 +18,6 @@ g) Assegurar o expediente geral da respectiva direcção de finanças;
 
 h) Assegurar o expediente necessário à execução das actividades que, não cabendo especificamente no âmbito das atribuições da DGCI, lhe são cometidas por lei.
 
-2 - Nas Direcções Distritais de Finanças de Lisboa e Porto a competência a que se refere a alínea h) do número anterior é exercida pela Repartição não Tributária.
+2 - (Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 357/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-1998-229310), publicado em 1998-11-18, com efeitos a partir de 1998-11-23.
