@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-30 | Portaria n.º 1226-AU/2000 |
+| 2001-03-31 | Declaração de Rectificação n.º 9-S/2001 |
