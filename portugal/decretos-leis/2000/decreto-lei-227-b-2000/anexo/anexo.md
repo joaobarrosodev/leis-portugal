@@ -74,7 +74,7 @@ Tordo-ruivo - Turdus iliacus.
 
 Tordeia - Turdus viscivorus.
 
-Estominho-malhado - Sturnus vulgaris.
+Estorninho-malhado - Sturnus vulgaris.
 
 Narceja-comum - Gallinago gallinago.
 

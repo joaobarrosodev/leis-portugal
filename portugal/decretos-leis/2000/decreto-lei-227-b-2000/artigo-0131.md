@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto no número seguinte, a instrução dos processos de contra-ordenação compete às direcções regionais de agricultura, nos termos da lei, e ao Instituto da Conservação da Natureza nas áreas classificadas.
 
-2 - A instrução de processos de contra-ordenação relativos ao não cumprimento das regras previstas no artigo 30.º para a ZCT compete à Direcção-Geral do Turismo.
+2 - A instrução de processos de contra-ordenação relativos ao não cumprimento das regras previstas no artigo 30.º para ZCT compete à Direcção-Geral do Turismo.
 
 3 - A instrução de processos de contra-ordenação não pode ser atribuída ao autuante ou ao participante.
 
