@@ -13,3 +13,5 @@
 [Artigo 5.º — Fiscalização](artigo-0005.md)
 
 [Artigo 6.º — Contra-ordenações](artigo-0006.md)
+
+[Assinatura](assinatura.md)
