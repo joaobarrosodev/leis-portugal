@@ -20,7 +20,9 @@ a) Beneficiários que já constem dos ficheiros de 1992 - mediante simples confi
 
 b) Inscrições novas - mediante elaboração de um processo de habilitação completo.
 
-6.º O período de inscrição, não prorrogável, decorrerá até 16 de Outubro do ano em curso.
+6.º O período de inscrição decorrerá até 16 de Novembro do ano em curso.
+
+> Alterado pelo/a [Portaria n.º 1047-A/92](https://diariodarepublica.pt/dr/detalhe/portaria/1047-a-1992-391824), publicado em 1992-11-09.
 
 7.º Os beneficiários poderão proceder à rectificação das respectivas áreas regadas por bombagem, junto dos serviços regionais onde estiver o seu manifesto, no período de 20 de Abril a 15 de Maio de 1993.
 
