@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Regulamento Geral de Segurança e Higiene do Trabalho nos Estabelecimentos Industriais
+
 ### Capítulo I — Disposições gerais
 
 #### Secção I — Objectivo e campo de aplicação
@@ -10,9 +14,11 @@
 
 [Artigo 2.º — (Campo de aplicação)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0002.md)
 
-#### Secção II — Deveres das entidades patronais e dos trabalhadores
+#### Secção II — Deveres das partes
 
-[Artigo 3.º — (Deveres das entidades patronais)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0003.md)
+> Alterado pelo/a 1.º do/a [Portaria n.º 702/80 - Diário da República n.º 219/1980, Série I de 1980-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/702-1980-460474), em vigor a partir de 1980-10-01
+
+[Artigo 3.º — (Deveres da entidade patronal)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0003.md)
 
 [Artigo 4.º — (Deveres dos trabalhadores)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0004.md)
 
@@ -26,17 +32,23 @@
 
 [Artigo 7.º — (Altura e separação das construções)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0007.md)
 
-[Artigo 8.º — (Altura, superfície e cubagem dos locais de trabalho)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0008.md)
+[Artigo 8.º — (Pé-direito, superfície e cubagem dos locais de trabalho)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0008.md)
 
 [Artigo 9.º — (Paredes)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0009.md)
 
-[Artigo 10.º — (Vias de passagem. Comunicações e saídas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0010.md)
+[Artigo 10.º — (Vias de passagem e saídas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0010.md)
 
 [Artigo 11.º — (Ocupação dos pavimentos)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0011.md)
 
 [Artigo 12.º — (Aberturas nos pavimentos e paredes)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0012.md)
 
 [Artigo 13.º — (Comunicações verticais)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0013.md)
+
+[Artigo 13.º-A — (Escadas de mão móveis)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0013-a.md)
+
+[Artigo 13.º-B — (Escadas duplas ou escadotes)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0013-b.md)
+
+[Artigo 13.º-C — (Plataformas de trabalho)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0013-c.md)
 
 [Artigo 14.º — (Qualidade dos pavimentos)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0014.md)
 
@@ -54,7 +66,7 @@
 
 [Artigo 20.º — (Iluminação artificial)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0020.md)
 
-[Artigo 21.º — (Iluminação de segurança)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0021.md)
+[Artigo 21.º — (Iluminação de emergência de segurança)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0021.md)
 
 #### Secção III — Condições atmosféricas dos locais de trabalho
 
@@ -66,11 +78,13 @@
 
 [Artigo 25.º — (Trabalhos no exterior)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0025.md)
 
-#### Secção IV — Ruído
+#### Secção IV — Ruído e vibrações
 
-[Artigo 26.º — (Protecção contra o ruído)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0026.md)
+> Alterado pelo/a 1.º do/a [Portaria n.º 702/80 - Diário da República n.º 219/1980, Série I de 1980-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/702-1980-460474), em vigor a partir de 1980-10-01
 
-[Artigo 27.º — (Nível sonoro admissível)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0027.md)
+[Artigo 26.º — (Ruído e vibrações)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0026.md)
+
+[Artigo 27.º — (Medidas de prevenção e protecção)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0027.md)
 
 #### Secção V — Radiações ionizantes
 
@@ -84,6 +98,8 @@
 
 [Artigo 31.º — (Sistemas de alarme e de extinção automática)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0031.md)
 
+[Artigo 31.º-A — (Indústria de explosivos e pirotécnica)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0031-a.md)
+
 [Artigo 32.º — (Arrecadação de substâncias explosivas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0032.md)
 
 [Artigo 33.º — (Armazenagem de líquidos inflamáveis com ponto de inflamação inferior a 21ºC)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0033.md)
@@ -95,6 +111,10 @@
 [Artigo 36.º — (Armazenagem de materiais inflamáveis utilizados em embalagem)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0036.md)
 
 [Artigo 37.º — (Proibição de fumar e foguear)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0037.md)
+
+[Artigo 38.º — (Remoção de resíduos)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0038.md)
+
+[Artigo 39.º — (Protecção contra o raio)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0039.md)
 
 ### Capítulo III — Protecção de máquinas
 
@@ -140,6 +160,8 @@
 
 [Artigo 56.º — (Disposições gerais)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0056.md)
 
+[Artigo 56.º-A — (Disposições específicas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0056-a.md)
+
 [Artigo 57.º — (Encravamento dos dispositivos de protecção)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0057.md)
 
 [Artigo 58.º — (Aberturas de alimentação ou de ejecção)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0058.md)
@@ -168,7 +190,7 @@
 
 [Artigo 68.º — (Inspecção)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0068.md)
 
-[Artigo 69.º — (Manutenção das cargas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0069.md)
+[Artigo 69.º — (Manutenção de cargas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0069.md)
 
 #### Secção II — Transportadores pneumáticos, por gravidade, de correia, de cadeias, de rolos e de parafusos sem fim
 
@@ -190,7 +212,9 @@
 
 [Secção III — Carros de transporte mecânico e manual](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/seccao-iii.md)
 
-[Artigo 78.º — (Construção)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0078.md)
+[Artigo 78.º — (Carros de transporte manual e carros de mão)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0078.md)
+
+[Artigo 78.º-A — (Carros de transporte mecânico, tractores, empilhadores e outros)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0078-a.md)
 
 [Artigo 79.º — (Vias de rolamento e vias férreas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0079.md)
 
@@ -266,7 +290,9 @@
 
 [Artigo 104.º — (Uso de equipamento de protecção individual)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0104.md)
 
-### Capítulo VII — Substâncias perigosas e incómodas
+### Capítulo VII — Substâncias e agentes perigosos ou incómodos
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 702/80 - Diário da República n.º 219/1980, Série I de 1980-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/702-1980-460474), em vigor a partir de 1980-10-01
 
 #### Secção I — Disposições gerais
 
@@ -348,6 +374,8 @@
 
 [Artigo 138.º — (Assentos, bancas e mesas de trabalho)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0138.md)
 
+[Artigo 138.º-A — (Caixas de primeiros socorros)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0138-a.md)
+
 #### Secção II — Instalações sanitárias, de vestiário e refeitórios
 
 [Artigo 139.º — (Instalações sanitárias)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0139.md)
@@ -364,7 +392,7 @@
 
 [Artigo 144.º — (Protecção da cabeça)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0144.md)
 
-[Artigo 145.º — (Protecção dos olhos)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0145.md)
+[Artigo 145.º — (Protecção da face e dos olhos)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0145.md)
 
 [Artigo 146.º — (Protecção do ouvido)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0146.md)
 
@@ -372,8 +400,10 @@
 
 [Artigo 148.º — (Protecção dos pés e das pernas)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0148.md)
 
-[Artigo 149.º — (Protecção de outras partes do corpo)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0149.md)
+[Artigo 149.º — (Protecção das vias respiratórias)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0149.md)
 
-[Artigo 150.º — (Protecção das vias respiratórias)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0150.md)
+[Artigo 150.º — (Protecção de outras regiões do corpo)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0150.md)
 
 [Artigo 151.º — (Cintos de segurança)](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/artigo-0151.md)
+
+[Assinatura](regulamento-geral-de-seguranca-e-higiene-do-trabalho-nos-est/assinatura.md)
