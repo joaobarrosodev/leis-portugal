@@ -2,31 +2,33 @@
 
 Carreira técnica superior:
 
-Assessor principal ... 6
+Assessor principal - 6.
 
-Assessor ... 6
+Assessor - 6.
 
-Técnico superior principal ... 17
+Técnico superior principal - 17.
 
-Técnico superior de 1.ª classe ... 19
+Técnico superior de 1.ª classe - 19.
 
-Técnico superior de 2.ª classe ... 15
+Técnico superior de 2.ª classe - 16.
 
 Carreira técnica:
 
-Técnico especialista principal ... 3
+Técnico especialista principal - 2.
 
-Técnico especialista ... 1
+Técnico especialista - 2.
 
-Técnico principal ... 6
+Técnico principal - 6.
 
-Técnico de 1.ª classe ... 15
+Técnico de 1.ª classe - 17.
 
-Técnico de 2.ª classe ... 11
+Técnico de 2.ª classe - 8.
 
 Carreira de técnico-adjunto:
 
-Técnico-adjunto principal ... 4
+Técnico-adjunto principal - 4.
+
+> Alterado pelo/a [Despacho Normativo n.º 205/91](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/205-1991-301622), publicado em 1991-09-20.
 
 2 - Os docentes constantes do anexo ao presente despacho são integrados no quadro aprovado pelo n.º 1, com dispensa de quaisquer formalidades, com efeitos à data da sua entrada em vigor.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-11-30 | Despacho Normativo n.º 159-C/90 |
+| 1991-09-25 | Despacho Normativo n.º 205/91 |
