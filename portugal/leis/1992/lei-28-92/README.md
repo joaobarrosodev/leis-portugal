@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-09-01 | Lei n.º 28/92 |
+| 1993-08-04 | Lei n.º 30-C/92 e mais 1 ato |
