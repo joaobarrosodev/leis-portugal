@@ -92,6 +92,8 @@ c) Se, em aplicação da alínea anterior, a área repartida for inferior a 1 ha
 
 16.º O IVV distribui os novos direitos de plantação até ao final da campanha vitivinícola de 2002-2003.
 
-17.º Ao valor da taxa que incide sobre a concessão de direitos de novas plantações, fixada na alínea a) do n.º 1.º da Portaria n.º 291/97, de 2 de Maio, acresce o valor de 50000$00, a aplicar conforme o estabelecido no n.º 3 do artigo 5.º do Regulamento (CE) n.º [1493/99](http://data.europa.eu/eli/reg/1999/1493/oj?locale=pt), do Conselho, de 17 de Maio.
+17.º Ao valor da taxa que incide sobre a concessão de direitos de novas plantações, fixada na alínea a) do n.º 1.º da Portaria n.º 291/97, de 2 de Maio, acresce o valor de (euro) 249,40, a aplicar conforme o estabelecido no n.º 3 do artigo 5.º do Regulamento (CE) n.º [1493/99](http://data.europa.eu/eli/reg/1999/1493/oj?locale=pt), do Conselho, de 17 de Maio.
+
+> Alterado pelo/a [Portaria n.º 1428/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1428-2001-578087), publicado em 2001-12-15.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Medeiros Vieira, Secretário de Estado dos Mercados Agrícolas e da Qualidade Alimentar, em 28 de Junho de 2000.
