@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-10-17 | Regulamento (CE) nº 2027/97 do Conselho de 9 de Outubro de 1997 |
+| 2002-05-30 | leis-portugal (ato por identificar) |

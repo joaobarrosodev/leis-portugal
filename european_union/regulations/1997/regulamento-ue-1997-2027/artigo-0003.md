@@ -1,9 +1,7 @@
-###### Artigo 3º
+###### Artigo 3.º
 
-1. a) A responsabilidade das transportadoras aéreas comunitárias por danos sofridos em caso de morte, ferimento ou qualquer outra lesão corporal por um passageiro em caso de acidente não está sujeita a quaisquer limites financeiros definidos por lei, convenção ou contrato.
+1. A responsabilidade das transportadoras aéreas comunitárias relativamente aos passageiros e à sua bagagem regula-se por todas as disposições da Convenção de Montreal aplicáveis a essa responsabilidade.
 
-b) Pela obrigatoriedade de seguro constante do artigo 7º do Regulamento (CEE) nº 2407/92, deve entender-se que as transportadoras aéreas comunitárias devem estar seguras até ao limite da responsabilidade exigida nos termos do nº 2 e limites superiores, até um nível razoável.
+2. A obrigatoriedade de seguro constante do artigo 7.o do Regulamento (CEE) n.o 2407/92, na medida em que se refira à responsabilidade pelos passageiros, deve ser entendida como exigindo que as transportadoras aéreas comunitárias estejam seguras até um nível adequado para garantir que todas as pessoas com direito a indemnização recebam o montante total a que têm direito nos termos do presente regulamento.
 
-2. Relativamente a danos até ao montante equivalente em ecus a 100 000 DSE, uma transportadora aérea comunitária não pode excluir ou limitar a sua responsabilidade provando que ela e os seus agentes tomaram todas as medidas necessárias para evitar o dano ou que lhes foi impossível tomar tais medidas.
-
-3. Não obstante o disposto no nº 2, se a transportadora aérea comunitária provar que os danos foram causados pelo passageiro lesado ou falecido, ou que este para eles contribuiu por negligência, essa transportadora poderá, nos termos da legislação aplicável, ser total ou parcialmente exonerada da responsabilidade.
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002R0889:PT:NOT)

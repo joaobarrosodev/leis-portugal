@@ -1,7 +1,7 @@
-###### Artigo 5º
+###### Artigo 5.º
 
-1. A transportadora aérea comunitária pagará, com a maior brevidade, e em todo o caso o mais tardar quinze dias após o estabelecimento da identidade da pessoa com direito a exigir uma indemnização, os adiantamentos que permitam fazer face a necessidades económicas imediatas, numa base proporcional ao dano sofrido.
+1. A transportadora aérea comunitária paga, com a maior brevidade, e em todo o caso o mais tardar 15 dias após o estabelecimento da identidade da pessoa com direito a exigir uma indemnização, os adiantamentos que permitam fazer face a necessidades económicas imediatas, numa base proporcional ao dano sofrido.
 
-2. Sem prejuízo do nº 1, os adiantamentos pagos não deverão ser inferiores ao equivalente em ecus a 15 000 DSE por passageiro, em caso de morte.
+2. Sem prejuízo do n.o 1, qualquer adiantamento não deve ser inferior ao equivalente em euros a 16 000 DSE por passageiro em caso de morte.
 
-3. Os adiantamentos pagos não constituem reconhecimento de responsabilidade e podem ser deduzidos de qualquer quantia a pagar ulteriormente com base na responsabilidade da transportadora aérea comunitária, mas não podem ser devolvidos, a não ser nos casos referidos no nº 3 do artigo 3º, ou em circunstâncias em que posteriormente se prove que a pessoa que recebeu os adiantamentos provocou ou contribuiu para os danos por negligência ou não tinha direito a exigir a indemnização.
+3. Um adiantamento não constitui um reconhecimento de responsabilidade e pode ser deduzido de qualquer montante pago posteriormente com base na responsabilidade da transportadora aérea comunitária, mas não é reembolsável, excepto nos casos referidos no artigo 20.o da Convenção de Montreal ou quando a pessoa que recebeu o adiantamento não era a pessoa com direito a indemnização.

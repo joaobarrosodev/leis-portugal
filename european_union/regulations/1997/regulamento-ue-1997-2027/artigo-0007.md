@@ -1,3 +1,5 @@
-###### Artigo 7º
+###### Artigo 7.º
 
-O mais tardar dois anos após a entrada em vigor do presente regulamento, a Comissão elaborará um relatório sobre a sua aplicação que, designadamente, terá em conta a evolução económica e a evolução verificada nas organizações internacionais. Esse relatório poderá ser acompanhado de propostas de revisão do presente regulamento.
+No prazo de três anos a contar da data de aplicação do Regulamento (CE) n.o 889/2002 ([5](http://publications.europa.eu/resource/cellar/6e1ae25e-b5cd-452a-b610-ba2f4c62401f.0022.02/DOC_1#E0005)), a Comissão elaborará um relatório sobre a aplicação do presente regulamento. A Comissão examinará, nomeadamente, a necessidade de rever os montantes previstos nos artigos pertinentes da Convenção de Montreal à luz da evolução económica e das notificações do depositário da ICAO.
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31997R2027:PT:NOT)
