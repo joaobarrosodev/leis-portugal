@@ -160,7 +160,9 @@ Total ... 20
 
 (Duração normal)
 
-A duração normal do curso nas 3 áreas de especialização é de 3 semestres lectivos.
+A duração normal do curso nas 3 áreas de especialização é de 2 semestres lectivos.
+
+> Alterado pelo/a [Portaria n.º 818/85](https://diariodarepublica.pt/dr/detalhe/portaria/818-1985-177819), publicado em 1985-10-29.
 
 6.º
 
