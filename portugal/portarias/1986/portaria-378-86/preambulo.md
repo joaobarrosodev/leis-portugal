@@ -8,7 +8,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Agricult
 
 1.º A caça às espécies cinegéticas cuja abertura está legalmente prevista para o 1.º domingo de Outubro é retardada para o 3.º domingo de Outubro.
 
-2.º Não há abertura da caça às rolas, retardando-se a abertura da caça às codornizes e patos para o 1.º domingo de Setembro.
+2.º É retardada a abertura da caça às codornizes e patos para o 1.º domingo de Setembro, data a partir da qual é também permitida a caça às rolas nos locais e pelos processos autorizados para aquelas espécies.
+
+> Alterado pelo/a [Portaria n.º 478-C/86](https://diariodarepublica.pt/dr/detalhe/portaria/478-c-1986-656602), publicado em 1986-08-29.
 
 3.º No período que decorre do 1.º ao 3.º domingo de Outubro apenas é permitida a caça das espécies constantes dos editais publicados pela Direcção-Geral das Florestas nos locais e com os condicionamentos legalmente estabelecidos.
 
