@@ -91,3 +91,5 @@
 [Artigo 38.º — Revogações](artigo-0038.md)
 
 [Artigo 39.º — Produção de efeitos](artigo-0039.md)
+
+[Assinatura](assinatura.md)

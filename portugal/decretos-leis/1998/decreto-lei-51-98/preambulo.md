@@ -1,7 +1,3 @@
-Decreto-Lei n.º 51/98
-
-de 11 de Março
-
 A nova Lei Orgânica do Ministério das Finanças, aprovada pelo Decreto-Lei n.º 158/96, de 3 de Setembro, criou a Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros (DGITA), dotada de atribuições no domínio dos sistemas e tecnologia de informação, com vista a apoiar a concepção, desenvolvimento e utilização da infra-estrutura tecnológica ao serviço da Direcção-Geral dos Impostos (DGCI) e da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC).
 
 A Resolução do Conselho de Ministros n.º 119/97, publicada em 14 de Julho, relativa à reforma do sistema fiscal, adopta uma filosofia de gestão progressivamente integrada das três componentes orgânicas da administração tributária, a DGCI e a DGAIEC, de natureza substantiva, e a DGITA, de natureza instrumental.
