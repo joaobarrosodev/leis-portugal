@@ -2,4 +2,6 @@
 
 1 - O capital social das cooperativas é variável, podendo os respectivos estatutos determinar o seu montante mínimo inicial.
 
-2 - Salvo se for outro o mínimo fixado pela legislação complementar aplicável a cada um dos ramos do sector cooperativo, esse montante não pode ser inferior a 400000$00.
+2 - Salvo se for outro o mínimo fixado pela legislação complementar aplicável a cada um dos ramos do sector cooperativo, esse montante não pode ser inferior a 2500 euros.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11

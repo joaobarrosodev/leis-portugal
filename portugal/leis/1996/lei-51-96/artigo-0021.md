@@ -10,4 +10,6 @@
 
 5 - A subscrição de títulos, a realizar em bens ou direitos, trabalho ou serviços, obriga que o valor seja previamente fixado em assembleia de fundadores ou em assembleia geral, sob proposta da direcção.
 
-6 - Quando a avaliação prevista no número anterior for fixada pela assembleia de fundadores ou pela assembleia geral em, pelo menos, 1000000$00 por cada membro, ou em 5000000$00 pela totalidade das entradas, deve ser confirmada por um revisor oficial de contas ou por uma sociedade de revisores oficiais de contas.
+6 - Quando a avaliação prevista no número anterior for fixada pela assembleia de fundadores ou pela assembleia geral em, pelo menos, 7000 euros por cada membro, ou 35000 euros pela totalidade das entradas, deve ser confirmada por um revisor oficial de contas ou por uma sociedade de revisores oficiais de contas.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
