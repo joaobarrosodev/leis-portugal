@@ -38,4 +38,6 @@ r) Quaisquer outras receitas que lhes venham a ser consignadas.
 
 § único. A realização de empréstimos e a alienação de bens imobiliários carecem de autorização do Ministro do Interior.
 
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 44564 - Diário do Governo n.º 209/1962, Série I de 1962-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44564-1962-159548), em vigor a partir de 1962-09-16
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 43421 - Diário do Governo n.º 295/1960, Série I de 1960-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43421-1960-513436), em vigor a partir de 1960-12-27
