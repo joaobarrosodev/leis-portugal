@@ -14,7 +14,9 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Criar uma comissão interministerial para as comemorações da candidatura presidencial de 1958 do general Humberto Delgado.
 
-2 - A comissão será composta por representantes dos Ministros da Defesa Nacional, da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Educação, da Cultura e Adjunto do Primeiro-Ministro, que coordenará.
+2 - A comissão será composta por representantes dos Ministros da Defesa Nacional, das Finanças, da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Educação, da Cultura e Adjunto do Primeiro-Ministro, que coordenará.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 9-L/98](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-l-1998-668500), publicado em 1998-04-30.
 
 3 - A comissão funcionará junto do Ministro Adjunto do Primeiro-Ministro.
 
