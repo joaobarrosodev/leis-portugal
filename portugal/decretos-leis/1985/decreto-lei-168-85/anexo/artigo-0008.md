@@ -4,7 +4,7 @@
 
 2 - Os membros do conselho directivo são designados pelo Primeiro-Ministro.
 
-3 - Além dos membros designados pelo Primeiro-Ministro, são membros do conselho directivo o embaixador dos Estados Unidos da América, ou um representante por este designado, e outro indicado pelo mesmo embaixador.
+3 - Dois dos membros do conselho directivo são indicados pelo embaixador dos Estados Unidos da América, acreditado em Lisboa.
 
 4 - O conselho directivo terá um presidente por ele eleito de entre os seus membros, o qual não pode fazer parte do conselho executivo.
 
@@ -31,5 +31,7 @@ e) Decidir sobre quaisquer outras matérias que respeitem à actividade da Funda
 10 - As deliberações do conselho directivo são tomadas por maioria de votos presentes, tendo o presidente, além do seu voto, direito a voto de desempate.
 
 11 - As funções dos membros do conselho directivo não são remuneradas, podendo, no entanto, ser-lhes atribuídas subvenções de presença e ajudas de custo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/94 - Diário da República n.º 81/1994, Série I-A de 1994-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1994-253856), em vigor a partir de 1994-04-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/88 - Diário da República n.º 35/1988, Série I de 1988-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-1988-283163), em vigor a partir de 1988-02-16
