@@ -1,7 +1,5 @@
 ###### Artigo 88.º — (Mudança de qualificação)
 
-1 - As instituições com fins de solidariedade social anteriormente qualificadas como pessoas colectivas de utilidade pública administrativa deixam de ter essa qualificação e passam a ser consideradas instituições privadas de solidariedade social, pelo que ficam sujeitas ao regime estabelecido no presente Estatuto.
+(Revogado.)
 
-2 - Estas instituições deverão reformar os estatutos de acordo com o novo regime e adoptar a forma que melhor se adapte às suas finalidades.
-
-3 - No prazo de um ano a contar da entrada em vigor deste Estatuto, comunicarão à Direcção-Geral da Segurança Social a forma que adoptaram e enviarão, para registo, os novos estatutos.
+> Revogado pelo/a [Decreto-Lei n.º 298/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1982-397370), publicado em 1982-07-29.
