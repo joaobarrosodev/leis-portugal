@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-09 | Decreto-Lei n.º 179/2000 |
+| 2000-12-20 | Decreto-Lei n.º 320-D/2000 |
