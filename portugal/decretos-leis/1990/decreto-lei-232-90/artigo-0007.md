@@ -7,3 +7,7 @@
 3 - A entrega deve ser feita no prazo de 90 dias contados a partir da data em que a entidade fiscalizadora tenha dado a execução do projecto por concluída.
 
 4 - A concessionária deve conservar em arquivo o cadastro, histórico e actualizado, de todo o processo.
+
+5 - As plantas finais das redes de distribuição não sujeitas a licenciamento prévio devem ser apresentadas, pelas entidades distribuidoras, em suporte informático, até 15 de Janeiro ou até 15 de Julho de cada ano, relativamente às obras efectuadas respectivamente no 1.º ou 2.º semestre, devendo constar devidamente referenciados todos os elementos exigíveis num projecto de detalhe, a sua localização, bem como as eventuais interferências com outras instalações existentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 7/2000 - Diário da República n.º 28/2000, Série I-A de 2000-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2000-406096), em vigor a partir de 2000-02-08

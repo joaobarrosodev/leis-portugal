@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Projectos de construção](artigo-0003.md)
 
+[Artigo 3.º-A — Normas de construção e de segurança das instalações, gasodutos e redes de distribuição](artigo-0003-a.md)
+
 [Artigo 4.º — Normas técnicas aplicáveis](artigo-0004.md)
 
 [Artigo 5.º — Características e controlo dos componentes do sistema](artigo-0005.md)

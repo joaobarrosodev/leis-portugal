@@ -24,58 +24,74 @@ h) Estrutura organizacional.
 
 a) Para o terminal:
 
-i) Estudos geológicos do local;
+I) Estudos geológicos do local;
 
-ii) Diagrama processual de funcionamento;
+II) Diagrama processual de funcionamento;
 
-iii) Diagrama de massas;
+III) Diagrama de massas;
 
-iv) Descrição das áreas destinadas aos serviços técnicos e administrativos de apoio ao funcionamento;
+IV) Descrição das áreas destinadas aos serviços técnicos e administrativos de apoio ao funcionamento;
 
-v) Indicação de que o projecto tem em conta os preceitos do regulamento para o acesso de navios de transporte de gases combustíveis liquefeitos;
+V) Indicação de que o projecto tem em conta as regras aplicáveis ao acesso de navios de transporte de gases combustíveis liquefeitos;
 
-vi) Projecto e programa das dragagens de estabelecimento e manutenção a realizar;
+VI) Projecto e programa das dragagens de estabelecimento e manutenção a realizar;
 
-vii) Indicação do limite máximo do calado dos navios que venham a utilizar o terminal;
+VII) Indicação do limite máximo do calado dos navios que venham a utilizar o terminal;
 
-b) Para os gasodutos:
+b) Para os gasodutos do 1.º e 2.º escalão:
 
-i) Implantação das tubagens e dos diversos equipamentos;
+I) Implantação das tubagens e dos diversos equipamentos;
 
-ii) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
+II) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
 
-iii) Localização dos pontos fixos ou sinalizadores que assinalam a passagem das tubagens;
+III) Localização dos pontos fixos ou sinalizadores que assinalam a presença das tubagens;
 
-iv) Indicação dos diâmetros, espessuras e tipos dos materiais da tubagem, assim como dos dispositivos para a sua protecção;
+IV) Indicação dos diâmetros, espessuras e tipos de materiais da tubagem, assim como dos dispositivos para a sua protecção;
 
-v) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção;
+V) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção;
 
-vi) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+VI) Localização dos dispositivos de regulação e corte de caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-c) Para as redes de distribuição, incluindo os postos de redução de 2.ª classe:
+c) Para as redes de distribuição:
 
-i) Implantação das tubagens e dos diversos equipamentos;
+I) Implantação das tubagens e dos diversos equipamentos;
 
-ii) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
+II) Indicação das cotas do terreno e das profundidades de assentamento das tubagens;
 
-iii) Indicação dos diâmetros, espessuras e tipos dos materiais de toda a tubagem da rede, assim como dos dispositivos para a sua protecção;
+III) Indicação dos diâmetros, espessuras e tipos dos materiais de toda a tubagem da rede, assim como dos dispositivos para a sua protecção;
 
-iv) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+IV) Localização dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-d) Para as estações de compressão, outros postos de redução de pressão e instalações de produção de gás natural de substituição:
+d) Para as estações de compressão, postos de redução de pressão:
 
-i) Diagrama processual de funcionamento;
+I) Diagrama processual de funcionamento;
 
-ii) Implantação das tubagens e dos diversos equipamentos;
+II) Implantação das tubagens e dos diversos equipamentos;
 
-iii) Indicação dos diâmetros, espessuras e tipos dos materiais das tubagens, assim como dos dispositivos para a sua protecção;
+III) Indicação dos diâmetros, espessuras e tipos de materiais das tubagens, assim como dos dispositivos para a sua protecção;
 
-iv) Indicação dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
+IV) Indicação dos dispositivos de regulação e corte do caudal de gás, de segurança, de manutenção e da aparelhagem de medição e controlo;
 
-v) Indicação dos locais e áreas reservados à serventia para construção, inspecção e operações de manutenção.
+V) Indicação dos locais e áreas reservados às serventias para construção, inspecção e operações de manutenção;
 
-4 - O lançamento e início das obras de construção de qualquer dos componentes do sistema pode fazer-se imediatamente após a aprovação do respectivo projecto base pela autoridade competente.
+e) Para as instalações de armazenagem subterrânea:
 
-5 - Os projectos de detalhe relativos às redes de distribuição, bem como às suas extensões e ampliações, podem assumir a natureza de projectos de detalhe tipo, sem prejuízo de as telas finais das obras executadas reflectirem no pormenor a sua efectiva configuração e implantação.
+I) Estudos de prospecção geológica, geofísica e geomecânica;
+
+II) Arquitectura dos poços, designadamente programas e técnicas de perfuração, testes dos testemunhos, cimentação, tubagem e cabeças dos poços;
+
+III) Diagramas mecânicos e eléctricos relativos às instalações;
+
+IV) Especificações dos materiais e equipamentos;
+
+V) Implantação das instalações;
+
+VI) Descrição das instalações auxiliares;
+
+VII) Indicação dos locais e áreas reservadas a serventia para a construção, inspecção e operações de manutenção, quando impliquem utilização de prédios de terceiros;
+
+f) Para as instalações autónomas de gás natural liquefeito e para os postos de enchimento as especificações definidas nos respectivos regulamentos técnicos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 7/2000 - Diário da República n.º 28/2000, Série I-A de 2000-02-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2000-406096), em vigor a partir de 2000-02-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 183/94 - Diário da República n.º 150/1994, Série I-A de 1994-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-1994-291639), em vigor a partir de 1994-07-06
