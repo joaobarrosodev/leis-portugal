@@ -26,7 +26,7 @@ Na enumeração das medidas tutelares, foram suprimidas algumas cujo carácter s
 
 Ao mesmo tempo, instituiu-se uma medida - a da alínea c) do artigo 18.º - que, apelando para a capacidade imaginativa do juiz, acentua o carácter protector e educativo que se pretende imprimir à jurisdição tutelar.
 
-Também em matéria de medidas tutelares foram tomadas em conta as alterações introduzidas ao Código Civil pelo Decreto-Lei n.º 496/77, de 25 de Novembro, no que respeita ao exercício do poder paternal durante o cumprimento das medidas.
+Também em matéria de medidas tutelares foram tomadas em conta as alterações introduzidas ao Código Civil pelo Decreto-Lei n.º 496/77, de 25 de Dezembro, no que respeita ao exercício do poder paternal durante o cumprimento das medidas.
 
 Diligenciou-se ainda um prudente e ligeiro reforço da posição do juiz na fase de execução das medidas, através da permanência do processo no tribunal, da imposição ao estabelecimento a que o menor esteja confiado do dever de informar periodicamente o tribunal da evolução da sua personalidade e comportamento e da possibilidade de o juiz contactar com o menor sempre que o entenda conveniente.
 

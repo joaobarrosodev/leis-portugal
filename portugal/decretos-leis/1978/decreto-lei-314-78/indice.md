@@ -497,3 +497,5 @@
 [Artigo 213.º — (Centros de observação anexos aos tribunais centrais de menores)](artigo-0213.md)
 
 [Artigo 214.º — (Entrada em vigor)](artigo-0214.md)
+
+[Assinatura](assinatura.md)
