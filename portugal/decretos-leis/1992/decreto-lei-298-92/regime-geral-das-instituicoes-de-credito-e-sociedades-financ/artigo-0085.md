@@ -1,6 +1,6 @@
 ###### Artigo 85.º — Crédito a membros dos órgãos sociais
 
-1 - Sem prejuízo do disposto nos n.os 5 e 6, as instituições de crédito não podem conceder crédito, sob qualquer forma ou modalidade, incluindo a prestação de garantias, e quer directa quer indirectamente, aos membros dos seus órgãos de administração ou fiscalização, nem a sociedades ou outros entes colectivos por eles directa ou indirectamente dominados.
+1 - Sem prejuízo do disposto nos n.ºs 5, 6 e 7, as instituições de crédito não podem conceder crédito, sob qualquer forma ou modalidade, incluindo a prestação de garantias, quer directa quer indirectamente, aos membros dos seus órgãos de administração ou fiscalização, nem a sociedades ou outros entes colectivos por eles directa ou indirectamente dominados.
 
 2 - Presume-se o carácter indirecto da concessão de crédito quando o beneficiário seja cônjuge, parente ou afim em 1.º grau de algum membro dos órgãos de administração ou fiscalização ou uma sociedade directa ou indirectamente dominada por alguma ou algumas daquelas pessoas.
 
@@ -8,8 +8,12 @@
 
 4 - Ressalvam-se do disposto nos números anteriores as operações de carácter ou finalidade social ou decorrentes da política de pessoal.
 
-5 - O disposto nos n.os 1 a 4 não se aplica aos membros do conselho geral, aos administradores não executivos das instituições de crédito e a sociedades ou outros entes colectivos por eles dominados.
+5 - Sem prejuízo do número seguinte, o disposto nos n.os 1 a 4 não se aplica aos membros do conselho geral, aos administradores não executivos das instituições de crédito e a sociedades ou outros entes colectivos por eles dominados.
 
-6 - O disposto nos n.os 1 a 4 não se aplica às operações de concessão de crédito de que sejam beneficiárias instituições de crédito, sociedades financeiras ou sociedades gestoras de participações sociais que se encontrem incluídas em supervisão em base consolidada a que esteja sujeita a instituição de crédito em causa.
+6 - O Banco de Portugal poderá determinar a aplicação do artigo 109.º às entidades referidas no número anterior, aos membros de outros orgãos que considere exercerem funções equiparáveis e às sociedades ou outros entes colectivos por eles dominados.
 
-7 - Os membros do órgão de administração ou fiscalização de uma instituição de crédito não podem participar na apreciação e decisão de operações de concessão de crédito a sociedades ou outros entes colectivos não incluídos no n.º 1 de que sejam gestores ou em que detenham participações qualificadas, bem como na apreciação e decisão dos casos abrangidos pelos n.os 5 e 6, exigindo-se em todas estas situações a aprovação por maioria de pelo menos dois terços dos restantes membros do órgão de administração e o parecer favorável do órgão de fiscalização.
+7 - O disposto nos n.os 1 a 4 não se aplica às operações de concessão de crédito de que sejam beneficiárias instituições de crédito, sociedades financeiras ou sociedades gestoras de participações sociais que se encontrem incluídas no perímetro de supervisão em base consolidada a que esteja sujeita a instituição de crédito em causa, nem às sociedades gestoras de fundos de pensões, empresas de seguros, corretoras e outras mediadoras de seguros que dominem ou sejam dominadas por qualquer entidade incluída no mesmo perímetro de supervisão.
+
+8 - Os membros do órgão de administração ou fiscalização de uma instituição de crédito não podem participar na apreciação e decisão de operações de concessão de crédito a sociedades ou outros entes colectivos não incluídos no n.º 1 de que sejam gestores ou em que detenham participações qualificadas, bem como na apreciação e decisão dos casos abrangidos pelos n.ºs 5 e 7, exigindo-se em todas estas situações a aprovação por maioria de pelo menos dois terços dos restantes membros do órgão de administração e o parecer favorável do órgão de fiscalização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

@@ -18,16 +18,16 @@ g) As sociedades de desenvolvimento regional;
 
 h) As sociedades de capital de risco;
 
-i) As sociedades administradoras de compras em grupo;
+i) As agências de câmbios;
 
-j) As agências de câmbio;
+j) As sociedades gestoras de fundos de titularização de créditos;
 
 l) Outras empresas que sejam como tal qualificadas pela lei.
 
 2 - É também sociedade financeira a FINANGESTE - Empresa Financeira de Gestão e Desenvolvimento, S. A.
 
-3 - Para os efeitos deste diploma, não se consideram sociedades financeiras as seguradoras e as sociedades gestoras de fundos de pensões.
+3 - Para os efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros e as sociedades gestoras de fundos de pensões.
 
 4 - Rege-se por legislação especial a actividade das casas de penhores.
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941) A revogação do n.º 2 do presente artigo produz efeitos na data do registo definitivo dos novos estatutos da Finangeste.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

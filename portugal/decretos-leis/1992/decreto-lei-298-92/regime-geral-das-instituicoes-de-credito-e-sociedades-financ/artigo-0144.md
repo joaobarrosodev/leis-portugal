@@ -8,7 +8,7 @@ a) Um revisor oficial de contas designado pelo Banco de Portugal, que presidirá
 
 b) Um elemento designado pela assembleia geral;
 
-c) Um revisor oficial de contas designado pela Câmara dos Revisores Oficiais de Contas.
+c) Um revisor oficial de contas designado pela Ordem dos Revisores Oficiais de Contas.
 
 3 - A falta de designação do elemento referido na alínea b) do número anterior não obsta ao exercício das funções da comissão de fiscalização.
 

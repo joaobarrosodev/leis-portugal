@@ -1,7 +1,3 @@
-###### Artigo 24.º — Âmbito de aplicação
+###### Artigo 24.º
 
-O disposto na secção anterior aplica-se, com as necessárias adaptações, à autorização de instituições de crédito com sede em Portugal relativamente às quais se verifique alguma das seguintes circunstâncias:
-
-a) Se forem filiais de instituições de crédito que tenham a sua sede principal e efectiva de administração em países que não sejam membros da Comunidade Europeia;
-
-b) Se forem dominadas ou se o seu capital ou os direitos de voto a este correspondentes forem maioritariamente detidos por pessoas singulares não nacionais de Estados membros da Comunidade Europeia ou pessoas colectivas que tenham a sua sede principal e efectiva de administração em países que não sejam membros da mesma Comunidade.
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

@@ -1,11 +1,9 @@
 ###### Artigo 33.º — Acumulação de cargos
 
-1 - Os membros dos órgãos de administração das instituições de crédito que, por conta própria ou alheia, pretendam exercer funções de administração noutra sociedade deverão comunicar a sua pretensão ao Banco de Portugal, com a antecedência mínima de 15 dias úteis.
+1 - O Banco de Portugal pode opor-se a que os membros dos órgãos de administração e do conselho geral das instituições de crédito exerçam funções de administração noutras sociedades, se entender que a acumulação é susceptível de prejudicar o exercício das funções que o interessado já desempenhe, nomeadamente por existirem riscos graves de conflito de interesses, ou, tratando-se de pessoas a quem caiba a gestão corrente da instituição, por se verificarem inconvenientes significativos no que respeita à sua disponibilidade para o cargo.
 
-2 - O disposto no número anterior é aplicável aos membros do conselho geral.
+2 - O disposto no número anterior não se aplica ao exercício cumulativo de cargos em órgãos de administração ou no conselho geral de instituições de crédito ou outras entidades que estejam incluídas no mesmo perímetro de supervisão em base consolidada.
 
-3 - No prazo referido no n.º 1, o Banco de Portugal poderá opor-se à pretensão de entender que a acumulação é susceptível de prejudicar o exercício das funções na instituição, nomeadamente por existirem riscos graves de conflito de interesses, ou, tratando-se de pessoas a quem caiba a respectiva gestão corrente, por se verificarem inconvenientes significativos no que respeita à sua disponibilidade para a gestão.
+3 - No caso de funções a exercer em entidade sujeita a registo no Banco de Portugal, o poder de oposição exerce-se no âmbito do processo de registo regulado no artigo 69.º; nos demais casos, os interessados deverão comunicar ao Banco de Portugal a sua pretensão com a antecedência mínima de 30 dias sobre a data prevista para o início das novas funções, entendendo-se, na falta de decisão dentro desse prazo, que o Banco de Portugal não se opõe à acumulação.
 
-4 - O disposto no número anterior não se aplica ao exercício cumulativo de funções em órgãos de administração de outras instituições de crédito ou outras entidades que estejam incluídas na supervisão em base consolidada a que se encontre sujeita a instituição de crédito em causa.
-
-5 - A falta de comunicação ao Banco de Portugal é fundamento de cancelamento do registo previsto no artigo 69.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

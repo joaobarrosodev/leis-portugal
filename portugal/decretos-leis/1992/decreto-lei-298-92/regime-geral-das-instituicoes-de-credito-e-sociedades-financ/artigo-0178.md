@@ -18,6 +18,8 @@ g) Se a sociedade violar as leis ou os regulamentos que disciplinam a sua activi
 
 h) Se a sociedade não cumprir as obrigações decorrentes da sua participação no Sistema de Indemnização aos Investidores.
 
-2 - A revogação da autorização implica dissolução e liquidação da sociedade.
+2 - A revogação da autorização implica dissolução e liquidação da sociedade salvo se, no caso indicado na alínea d) do número anterior, o Banco de Portugal o dispensar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27

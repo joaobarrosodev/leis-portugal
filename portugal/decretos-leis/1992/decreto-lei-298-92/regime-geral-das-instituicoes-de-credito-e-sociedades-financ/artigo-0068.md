@@ -1,7 +1,5 @@
 ###### Artigo 68.º — Instituições não estabelecidas em Portugal
 
-1 - O Banco de Portugal organizará ainda um registo especial de instituições de crédito e instituições financeiras com sede em países da Comunidade Europeia e não estabelecidas em Portugal que prestem serviços no País.
+O Banco de Portugal publicará uma lista das instituições de crédito e instituições financeiras com sede em países da Comunidade Europeia e não estabelecidas em Portugal, habilitadas a prestar serviços no País.
 
-2 - A inscrição no registo faz-se mediante requerimento da entidade interessada, acompanhado de certificado emitido pelas autoridades de supervisão do país de origem, que especifique o seu regime por referência à lei que lhe é aplicável.
-
-3 - Para informação do público, o Banco de Portugal pode publicar lista das entidades registadas nos termos do presente artigo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

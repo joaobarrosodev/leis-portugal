@@ -20,6 +20,8 @@ h) Se a instituição violar as leis e os regulamentos que disciplinam a sua act
 
 2 - A revogação da autorização concedida a uma instituição que tenha sucursais em outros Estados membros da Comunidade Europeia será precedida de consulta às autoridades de supervisão desses Estados, podendo, porém, em casos de extrema urgência, substituir-se a consulta por simples informação, acompanhada de justificação do recurso a este procedimento simplificado.
 
-3 - A revogação da autorização implica dissolução e liquidação da instituição de crédito.
+3 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado na alínea d) do n.º 1, o Banco de Portugal o dispensar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27

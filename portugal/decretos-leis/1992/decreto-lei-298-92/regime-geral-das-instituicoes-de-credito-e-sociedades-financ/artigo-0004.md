@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Actividade das instituições de crédito
 
-1 - Os bancos podem efectuar as operações seguintes e prestar os serviços de investimento a que se refere o artigo 199.º-A não abrangidos por aquelas operações:
+1 - Os bancos podem efectuar as operações seguintes:
 
 a) Recepção de depósitos ou outros fundos reembolsáveis;
 
@@ -10,9 +10,9 @@ c) Operações de pagamento;
 
 d) Emissão e gestão de meios de pagamento, tais como cartões de crédito, cheques de viagem e cartas de crédito;
 
-e) Transacções, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo e opções e operações sobre divisas ou sobre taxas de juro e valores mobiliários;
+e) Transacções, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
 
-f) Participação em emissões e colocações de valores mobiliários e prestação de serviços correlativos;
+f) Participações em emissões e colocações de valores mobiliários e prestação de serviços correlativos;
 
 g) Actuação nos mercados interbancários;
 
@@ -34,13 +34,15 @@ p) Aluguer de cofres e guarda de valores;
 
 q) Locação de bens móveis, nos termos permitidos às sociedades de locação financeira;
 
-r) Outras operações análogas e que a lei lhes não proíba.
+r) Prestação dos serviços de investimento a que se refere o artigo 199.º-A, não abrangidos pelas alíneas anteriores;
 
-2 - A Caixa Geral de Depósitos, Crédito e Previdência pode efectuar todas as operações permitidas aos bancos, sem prejuízo de outras atribuições conferidas pela legislação que lhe é própria.
+s) Outras operações análogas e que a lei lhes não proíba.
 
-3 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
+2 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546) A aquisição da qualidade de membro de um mercado regulamentado continua a ser regulada por lei especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 285/2001 - Diário da República n.º 255/2001, Série I-A de 2001-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2001-589335), em vigor a partir de 2001-11-08
 

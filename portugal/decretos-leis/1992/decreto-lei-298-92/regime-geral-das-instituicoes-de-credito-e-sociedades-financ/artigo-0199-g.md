@@ -1,7 +1,7 @@
-###### Artigo 199.º-G — Detentores de participações qualificadas
+###### Artigo 199.º-G — Remissão
 
-1 - O disposto no n.º 3 do artigo 103.º é também aplicável quando o interessado for uma empresa de investimento autorizada em outro Estado membro da Comunidade Europeia ou empresa-mãe de empresa de investimento nestas condições, ou pessoa singular ou colectiva que domine empresa de investimento autorizada em outro Estado membro.
+O disposto nos artigos 35.º-A, 42.º-A e 102.º a 111.º é também aplicável às empresas de investimento, às sociedades gestoras de fundos de investimento e à tomada de participações nestas mesmas empresas.
 
-2 - O n.º 5 do artigo 103.º é também aplicável à tomada de participações em empresas de investimento.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

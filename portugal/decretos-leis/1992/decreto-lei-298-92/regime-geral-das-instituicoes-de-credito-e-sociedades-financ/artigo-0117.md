@@ -1,11 +1,11 @@
 ###### Artigo 117.º — Sociedades gestoras de participações sociais
 
-1 - Ficam também sujeitas à supervisão do Banco de Portugal as sociedades gestoras de participações sociais relativamente às quais se verifique alguma das seguintes situações:
+1 - Ficam sujeitas à supervisão do Banco de Portugal as sociedades gestoras de participações sociais quando as participações detidas, directa ou indirectamente, lhes confiram a maioria dos direitos de voto em uma ou mais instituições de crédito ou sociedades financeiras.
 
-a) Se o valor total das suas participações em instituições de crédito, sociedades financeiras ou em ambas representar 50% ou mais do montante global das participações que detiverem;
+2 - O Banco de Portugal pode ainda sujeitar à sua supervisão as sociedades gestoras de participações sociais que, não estando incluídas na previsão do número anterior, detenham participação qualificada em instituição de crédito ou em sociedade financeira.
 
-b) Se as participações detidas, directa ou indirectamente, lhes conferirem a maioria dos direitos de voto em uma ou mais instituições de crédito ou sociedades financeiras.
+3 - Exceptuam-se da aplicação do número anterior as sociedades gestoras de participações sociais sujeitas à supervisão do Instituto de Seguros de Portugal.
 
-2 - As sociedades gestoras de participações sociais devem comunicar ao Banco de Portugal as situações referidas no número anterior nos 30 dias subsequentes aos factos que as originem.
+4 - O disposto no artigo 43.º-A é aplicável às sociedades gestoras de participações sociais a que se refere o n.º 1 do presente artigo.
 
-3 - A Inspecção-Geral de Finanças informará o Banco de Portugal das situações referidas no n.º 1 e que sejam do seu conhecimento.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

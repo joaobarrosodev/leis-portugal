@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Idoneidade dos membros dos órgãos de administração e fiscalização
 
-1 - Dos órgãos de administração e fiscalização de uma instituição de crédito, incluindo os membros do conselho geral e os administradores não executivos, apenas poderão fazer parte pessoas cuja idoneidade dê garantias de gestão sã e prudente, tendo em vista, de modo particular, a segurança dos fundos confiados à instituição.
+1 - Dos órgãos de administração e fiscalização de uma instituição de crédito, incluindo os membros do conselho geral e os administradores não executivos, apenas poderão fazer parte pessoas cuja idoneidade e disponibilidade dêem garantias de gestão sã e prudente, tendo em vista, de modo particular, a segurança dos fundos confiados à instituição.
 
 2 - Na apreciação da idoneidade deve ter-se em conta o modo como a pessoa gere habitualmente os negócios ou exerce a profissão, em especial nos aspectos que revelem incapacidade para decidir de forma ponderada e criteriosa, ou tendência para não cumprir pontualmente as suas obrigações ou para ter comportamentos incompatíveis com a preservação da confiança do mercado.
 
@@ -15,3 +15,5 @@ c) Condenada, no País ou no estrangeiro, por crimes de falência dolosa, falên
 d) Condenada, no País ou no estrangeiro, pela prática de infracções às regras legais ou regulamentares que regem a actividade das instituições de crédito, sociedades financeiras ou instituições financeiras, a actividade seguradora e o mercado de valores mobiliários, quando a gravidade ou a reiteração dessas infracções o justifique.
 
 4 - O Banco de Portugal, para os efeitos deste artigo, trocará informações com o Instituto de Seguros de Portugal e a Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

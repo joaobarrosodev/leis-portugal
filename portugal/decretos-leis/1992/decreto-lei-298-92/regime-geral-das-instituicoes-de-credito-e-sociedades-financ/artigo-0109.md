@@ -6,8 +6,10 @@
 
 3 - As operações referidas nos números anteriores dependem da aprovação por maioria qualificada de pelo menos dois terços dos membros do órgão de administração e do parecer favorável do órgão de fiscalização da instituição de crédito.
 
-4 - Os n.os 2 e 3 do artigo 85.º são aplicáveis, com as necessárias adaptações, às operações a que se referem os números anteriores.
+4 - Os n.os 2 e 3 do artigo 85.º são aplicáveis, com as necessárias adaptações, às operações a que se referem os números anteriores, sendo a presunção prevista no n.º 2 do artigo 85.º apenas ilidível nos casos de parentesco e afinidade em 1.º grau ou de cônjuges judicialmente separados de pessoas e bens.
 
-5 - O disposto no presente artigo não se aplica às operações de concessão de crédito de que sejam beneficiárias instituições de crédito, sociedades financeiras ou sociedades gestoras de participações sociais, que se encontrem incluídas na supervisão em base consolidada a que esteja sujeita a instituição de crédito em causa.
+5 - O disposto no presente artigo não se aplica às operações de concessão de crédito de que sejam beneficiárias instituições de crédito, sociedades financeiras ou sociedades gestoras de participações sociais, que se encontrem incluídas no perímetro de supervisão em base consolidada a que esteja sujeita a instituição de crédito em causa, nem às sociedades gestoras de fundos de pensões, empresas de seguros, corretoras e outras mediadoras de seguros que dominem ou sejam dominadas por qualquer entidade incluída no mesmo perímetro de supervisão.
 
 6 - Os montantes de crédito referidos no presente artigo e no n.º 5 do artigo 85.º serão sempre agregados para efeitos do cômputo dos respectivos limites.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

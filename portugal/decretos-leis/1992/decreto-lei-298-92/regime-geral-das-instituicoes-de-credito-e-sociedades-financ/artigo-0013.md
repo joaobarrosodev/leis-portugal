@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Outras definições
 
-Para efeitos do presente diploma, entende-se por:
+Para efeitos deste diploma, entende-se por:
 
 1.º Filial: pessoa colectiva relativamente à qual outra pessoa colectiva, designada por empresa-mãe, se encontre numa relação de domínio, considerando-se que a filial de uma filial é igualmente filial da empresa-mãe de que ambas dependem.
 
@@ -34,7 +34,7 @@ c) Para efeitos da aplicação dos números I) e IV) da alínea a), deverão ser
 
 6.º Agência: sucursal, no país, de instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de instituição de crédito ou instituição financeira com sede no estrangeiro;
 
-7.º Participação qualificada: a participação, directa ou indirecta, que represente percentagem não inferior a 10% do capital ou dos direitos de voto da instituição participada ou que, por qualquer outro motivo, possibilite influência significativa na gestão, considerando-se como equiparados aos direitos de voto do participante, para efeitos da presente definição:
+7.º Participação qualificada: a participação, directa ou indirecta, isolada ou conjunta, que por qualquer motivo possibilite ao seu detentor, por si mesmo ou em virtude de especiais relações existentes com os direitos de voto de outro participante, exercer influência significativa na gestão da entidade participada. Para os efeitos da presente definição, presume-se haver influência significativa na gestão sempre que o participante detenha pelo menos 5% do capital ou dos direitos de voto da entidade participada. O Banco de Portugal só pode considerar ilidida esta presunção, tendo nomeadamente em conta os elementos apresentados pelo interessado, se a participação for inferior a 10%. Em qualquer caso, considerar-se-ão equiparados aos direitos de voto do participante:
 
 a) Os detidos por pessoas ou sociedades referidas no n.º 2 do artigo 447.º do Código das Sociedades Comerciais;
 
@@ -56,24 +56,26 @@ i) Os que, por força de acordo, o participante ou uma das outras pessoas ou ent
 
 j) Os inerentes a acções depositadas junto do participante e que este possa exercer como entender na ausência de instruções específicas dos respectivos detentores;
 
-8.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
+8.º Participação conjunta: qualquer participação que deva considerar-se detida por mais de uma pessoa, por força de situações de comunhão ou contitularidade de direitos ou em virtude da existência de especiais relações que permitam o exercício de uma influência comum na gestão da entidade participada;
 
-9.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
+9.º País ou Estado de origem: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sido autorizadas;
 
-10.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
+10.º País ou Estado de acolhimento: país ou Estado no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham sucursal ou prestem serviços;
 
-11.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
+11.º Autorização: acto emanado das autoridades competentes e que confere o direito de exercer a actividade de instituição de crédito, de sociedade financeira ou de instituição financeira;
 
-12.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
+12.º Sociedade de serviços auxiliares: sociedade cujo objecto principal tenha natureza acessória relativamente à actividade principal de uma ou mais instituições de crédito, nomeadamente a detenção ou gestão de imóveis ou a gestão de serviços informáticos;
+
+13.º Relação de proximidade: relação entre duas ou mais pessoas, singulares ou colectivas:
 
 a) Ligadas entre si através:
 
 a1) De uma participação, entendida como a detenção, directa ou indirecta, de percentagem não inferior a 20% do capital ou dos direitos de voto de uma empresa; ou
 
-a2) De uma relação de domínio;
-
-ou
+a2) De uma relação de domínio; ou
 
 b) Ligadas a uma terceira pessoa através de uma relação de domínio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

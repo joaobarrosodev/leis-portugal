@@ -1,7 +1,9 @@
 ###### Artigo 97.º — Reservas
 
-1 - Uma fracção não inferior a 10% dos lucros líquidos apurados em cada exercício pelas instituições de crédito deve ser destinada à formação de uma reserva legal, até ao limite do capital social.
+1 - Uma fracção não inferior a 10% dos lucros líquidos apurados em cada exercício pelas instituições de crédito deve ser destinada à formação de uma reserva legal, até um limite igual ao valor do capital social ou ao somatório das reservas livres constituídas e dos resultados transitados, se superior.
 
 2 - Devem ainda as instituições de crédito constituir reservas especiais destinadas a reforçar a situação líquida ou a cobrir prejuízos que a conta de lucros e perdas não possa suportar.
 
 3 - O Banco de Portugal poderá estabelecer, por aviso, critérios, gerais ou específicos, de constituição e aplicação das reservas mencionadas no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

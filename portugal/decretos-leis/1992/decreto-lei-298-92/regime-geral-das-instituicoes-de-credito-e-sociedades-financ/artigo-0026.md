@@ -1,9 +1,3 @@
-###### Artigo 26.º — Instrução do pedido
+###### Artigo 26.º
 
-1 - O pedido de autorização é sempre entregue no Banco de Portugal.
-
-2 - A autorização será precedida de parecer do Banco de Portugal, que poderá solicitar informações complementares e efectuar as averiguações que considere necessárias.
-
-3 - O Banco de Portugal remeterá o seu parecer ao Ministério das Finanças no prazo de três meses.
-
-4 - Tratando-se de instituição com sede em Região Autónoma, o Banco de Portugal enviará cópia do processo e do seu parecer ao Governo Regional, que terá o prazo de um mês para se pronunciar.
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

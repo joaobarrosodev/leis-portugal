@@ -1,6 +1,6 @@
 ###### Artigo 116.º — Procedimentos de supervisão
 
-No desempenho das suas funções de supervisão, compete em especial ao Banco de Portugal:
+1 - No desempenho das suas funções de supervisão, compete em especial ao Banco de Portugal:
 
 a) Acompanhar a actividade das instituições de crédito;
 
@@ -11,3 +11,7 @@ c) Emitir recomendações para que sejam sanadas as irregularidades detectadas;
 d) Tomar providências extraordinárias de saneamento;
 
 e) Sancionar as infracções.
+
+2 - O Banco de Portugal pode exigir a realização de auditorias especiais por entidade independente, por si designada, a expensas da instituição auditada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

@@ -24,4 +24,8 @@ g) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º 
 
 5 - Durante o prazo de cinco anos, as instituições de crédito devem manter à disposição do Banco de Portugal os dados pertinentes sobre as transacções relativas a serviços de investimento prestados em outros Estados membros da Comunidade Europeia sobre instrumentos negociados em mercado regulamentado, ainda que tais transacções não tenham sido realizadas em mercado regulamentado.
 
+6 - O Banco de Portugal pode exigir que as instituições de crédito lhe apresentem relatórios de trabalhos relacionados com matérias de supervisão prudencial, realizados por uma entidade devidamente habilitada e para o efeito aceite pelo mesmo Banco.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03

@@ -1,0 +1,9 @@
+###### Artigo 42.º-A — Filiais em países terceiros
+
+1 - As instituições de crédito com sede em Portugal que pretendam constituir quaisquer filiais em países que não sejam membros da União Europeia devem comunicar previamente os seus projectos ao Banco de Portugal, nos termos a definir por aviso.
+
+2 - O Banco de Portugal poderá recusar a pretensão com fundado motivo, nomeadamente por a situação financeira da instituição ser inadequada ao projecto.
+
+3 - A decisão será tomada no prazo de três meses, entendendo-se, em caso de silêncio, que a pretensão foi recusada.
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

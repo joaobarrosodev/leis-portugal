@@ -6,8 +6,10 @@
 
 3 - O valor das coimas reverte integralmente para o Estado, salvo nos casos previstos nos números seguintes.
 
-4 - Reverte para o Fundo de Garantia de Depósitos referido no artigo 154.º o valor das coimas em que forem condenadas as instituições de crédito.
+4 - Reverte integralmente para o Fundo de Garantia de Depósitos o valor das coimas em que forem condenadas as instituições de crédito, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
 
-5 - Reverte para o Sistema de Indemnização aos Investidores o valor das coimas em que forem condenadas as empresas de investimento que sejam participantes daquele Sistema.
+5 - Reverte integralmente para o Sistema de Indemnização aos Investidores o valor das coimas em que sejam condenadas as empresas de investimento que sejam participantes naquele Sistema, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27
