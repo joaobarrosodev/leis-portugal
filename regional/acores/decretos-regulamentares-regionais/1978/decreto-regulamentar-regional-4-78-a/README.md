@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-01-25 | Decreto Regulamentar Regional n.º 4/78/A |
+| 1978-11-14 | leis-portugal (ato por identificar) |
