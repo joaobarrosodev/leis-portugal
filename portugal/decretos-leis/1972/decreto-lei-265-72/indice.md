@@ -54,6 +54,8 @@
 
 [Artigo 23.º — Rebocadores](artigo-0023.md)
 
+[Artigo 23.º-A](artigo-0023-a.md)
+
 [Artigo 24.º — Embarcações auxiliares](artigo-0024.md)
 
 [Artigo 25.º — Classificação das embarcações de comércio quanto à área em que podem operar](artigo-0025.md)
