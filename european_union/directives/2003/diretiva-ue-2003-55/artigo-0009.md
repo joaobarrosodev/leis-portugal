@@ -1,0 +1,13 @@
+###### Artigo 9.º — Separação dos operadores das redes de transporte
+
+1. No caso do operador da rede de transporte fazer parte de uma empresa verticalmente integrada, deve ser independente, pelo menos no plano jurídico, da organização e da tomada de decisões, das outras actividades não relacionadas com o transporte. Estas normas não criam a obrigação de separar a propriedade dos activos da rede de transporte da empresa verticalmente integrada.
+
+2. A fim de assegurar a independência do operador da rede de transporte referido no n.o 1, são aplicáveis os seguintes critérios mínimos:
+
+a) As pessoas responsáveis pela gestão do operador da rede de transporte não podem participar nas estruturas da empresa de gás natural integrada responsáveis, directa ou indirectamente, pela exploração diária da produção, distribuição e fornecimento de gás natural;
+
+b) Devem ser tomadas medidas adequadas para garantir que os interesses profissionais das pessoas responsáveis pela gestão do operador da rede de transporte sejam tidos em conta de maneira a assegurar a sua capacidade de agir de forma independente;
+
+c) O operador da rede de transporte deve dispor de poder de decisão efectivo e independente da empresa de gás integrada no que respeita aos activos necessários para manter, explorar ou desenvolver a rede. Tal não impede que exista um mecanismo de coordenação adequado para assegurar a protecção dos direitos de supervisão económica e de gestão da empresa mãe, regulados indirectamente, nos termos do n.o 2 do artigo 25.o, no que se refere à rentabilidade de uma sua filial. Tal deve permitir, em particular, que a empresa mãe aprove o plano financeiro anual, ou instrumento equivalente, do operador da rede de transporte e estabeleça limites globais aos níveis de endividamento da sua filial. Tal não deve permitir que a empresa-mãe dê instruções relativamente à exploração diária, nem relativamente às decisões específicas sobre a construção ou o melhoramento das condutas de transporte que não excedam os termos do plano financeiro aprovado ou instrumento equivalente;
+
+d) O operador da rede de transporte deve elaborar um programa de conformidade, que enuncie as medidas adoptadas para garantir a exclusão de comportamentos discriminatórios e garanta que a sua observância é controlada de forma adequada. O programa deve definir as obrigações específicas dos empregados com vista à consecução deste objectivo. A pessoa ou entidade responsável pela observância do programa de conformidade deve apresentar à entidade reguladora referida no n.o 1 do artigo 25.o um relatório anual que descreva as medidas adoptadas, o qual deve ser publicado.

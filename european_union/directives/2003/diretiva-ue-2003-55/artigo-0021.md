@@ -1,0 +1,5 @@
+###### Artigo 21.º — Recusa de acesso
+
+1. As empresas de gás natural podem recusar o acesso à rede com base na falta de capacidade, ou se esse acesso à rede as impedir de cumprir as obrigações de serviço público referidas no n.o 2 do artigo 3.o que lhes tenham sido atribuídas, ou ainda com base em sérias dificuldades económicas e financeiras, no âmbito de contratos take or pay, tendo em conta os critérios e procedimentos previstos no artigo 27.o e a alternativa escolhida pelo Estado-Membro de acordo com o n.o 1 do mesmo artigo. Esta recusa deve ser devidamente fundamentada.
+
+2. Os Estados-Membros podem tomar as medidas necessárias para assegurar que as empresas de gás natural que recusem o acesso à rede com base em falta de capacidade ou em falta de ligação efectuem os melhoramentos necessários, na medida em que tal seja economicamente viável e sempre que um potencial cliente esteja interessado em pagar por isso. Nos casos em que apliquem as disposições do n.o 4 do artigo 4.o, os Estados-Membros devem tomar tais medidas.

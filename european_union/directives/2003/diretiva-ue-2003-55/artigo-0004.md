@@ -1,0 +1,9 @@
+###### Artigo 4.º — Procedimento de autorização
+
+1. Nos casos em que é exigida uma autorização (nomeadamente sob a forma de licença, permissão, concessão, consentimento ou aprovação) para a construção ou exploração de instalações de gás natural, os Estados-Membros ou as autoridades competentes por eles designadas devem conceder autorizações de construção e/ou exploração no seu território dessas instalações, gasodutos e equipamento conexo, em conformidade com os n.os 2 a 4. Os Estados-Membros ou as autoridades competentes por eles designadas podem igualmente conceder autorizações nos mesmos termos às empresas de fornecimento de gás natural e aos clientes grossistas.
+
+2. No caso de possuírem um regime de autorização, os Estados-Membros devem estabelecer critérios objectivos e não discriminatórios a cumprir por qualquer empresa que apresente um pedido de autorização de construção e/ou exploração de instalações de gás natural, ou um pedido de autorização para o fornecimento de gás natural. Esses critérios e procedimentos não discriminatórios para a concessão de autorizações devem ser tornados públicos.
+
+3. Os Estados-Membros devem garantir que os motivos de toda e qualquer recusa de concessão de uma autorização sejam objectivos e não discriminatórios e sejam comunicados ao requerente. Os motivos das recusas devem ser comunicados à Comissão, a título informativo. Os Estados-Membros devem estabelecer um procedimento de recurso contra essas recusas.
+
+4. Para efeitos do desenvolvimento de zonas que sejam abastecidas há pouco tempo e para o seu eficaz funcionamento em geral, e sem prejuízo do disposto no artigo 24.o, os Estados-Membros podem não conceder novas autorizações de construção e exploração de redes de gasodutos de distribuição numa determinada zona se tiverem já sido construídas ou estiverem em vias de construção redes de gasodutos de distribuição nessa mesma zona, e se a capacidade existente ou proposta não estiver saturada.

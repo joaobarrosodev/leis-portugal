@@ -1,0 +1,15 @@
+###### Artigo 13.º — Separação dos operadores das redes de distribuição
+
+1. No caso de o operador da rede de distribuição fazer parte de uma empresa verticalmente integrada, deve ser independente, pelo menos no plano jurídico, da organização e da tomada de decisões, das outras actividades não relacionadas com a distribuição. Estas normas não criam a obrigação de separar a propriedade dos activos da rede de distribuição da empresa verticalmente integrada.
+
+2. Para além dos requisitos constantes do n.o 1, o operador da rede de distribuição, nos casos em que fizer parte de uma empresa verticalmente integrada, deve ser independente, nos planos da organização e da tomada de decisões, das outras actividades não relacionadas com a distribuição. Para o efeito, são aplicáveis os seguintes critérios mínimos:
+
+a) As pessoas responsáveis pela gestão do operador da rede de distribuição não podem participar nas estruturas da empresa de gás natural integrada responsáveis, directa ou indirectamente, pela exploração diária da produção, transporte e fornecimento de gás natural;
+
+b) Devem ser tomadas medidas adequadas para garantir que os interesses profissionais das pessoas responsáveis pela gestão do operador da rede de distribuição sejam tidos em conta de maneira a assegurar a sua capacidade de agir de forma independente;
+
+c) O operador da rede de distribuição deve dispor de poder de decisão efectivo e independente da empresa de gás integrada no que respeita aos activos necessários para explorar, manter ou desenvolver a rede. Tal não impede que exista um mecanismo de coordenação adequado para assegurar a protecção dos direitos de supervisão económica e de gestão da empresa-mãe, regulados indirectamente, nos termos do n.o 2 do artigo 25.o, no que se refere à rentabilidade de uma sua filial. Tal deve permitir, em particular, que a empresa-mãe aprove o plano financeiro anual, ou instrumento equivalente, do operador da rede de distribuição e estabeleça limites globais aos níveis de endividamento da sua filial. Tal não deve permitir que a empresa-mãe dê instruções relativamente à exploração diária, nem relativamente às decisões específicas sobre a construção ou o melhoramento das condutas de distribuição que não excedam os termos do plano financeiro aprovado ou instrumento equivalente;
+
+d) O operador da rede de distribuição deve elaborar um programa de conformidade que enuncie as medidas adoptadas para garantir a exclusão de comportamentos discriminatórios e garanta que a sua observância é controlada de forma adequada. O programa deve definir as obrigações específicas dos empregados com vista à consecução deste objectivo. A pessoa ou organismo responsável pela observância do programa de conformidade deve apresentar à entidade reguladora referida no n.o 1 do artigo 25.o um relatório anual que descreva as medidas adoptadas, o qual deve ser publicado.
+
+Os Estados-Membros podem decidir não aplicar os n.os 1 e 2 a empresas de gás natural integradas que abasteçam menos de 100000 clientes ligados à rede.
