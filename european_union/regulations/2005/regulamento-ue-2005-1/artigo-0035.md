@@ -1,0 +1,5 @@
+###### Artigo 35.º — Alteração da Directiva 93/119/CE
+
+No anexo A da Directiva 93/119/CE, o ponto 3 da Parte II passa a ter a seguinte redacção:
+
+3. « Os animais devem ser deslocados com cuidado. As passagens por onde os animais são encaminhados devem ser concebidas de modo a reduzir ao mínimo os riscos de ferimentos dos animais e dispostas de modo a tirar partido da sua natureza gregária. Os instrumentos destinados a conduzir os animais devem ser utilizados apenas para esse fim e unicamente por instantes. O uso de instrumentos destinados a administrar descargas eléctricas deve ser evitado na medida do possível. Em todo o caso, esses instrumentos só podem ser utilizados em bovinos e suínos adultos que recusem mover-se e apenas se estes dispuserem de espaço suficiente para avançar. As descargas não devem durar mais do que um segundo, devendo ser devidamente espaçadas e aplicadas apenas nos músculos dos membros posteriores. As descargas não podem ser utilizadas de forma repetida se o animal não reagir.».

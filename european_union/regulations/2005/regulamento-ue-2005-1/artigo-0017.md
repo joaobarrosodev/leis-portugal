@@ -1,0 +1,5 @@
+###### Artigo 17.º — Cursos de formação e certificados de aptidão profissional
+
+1. Devem ser ministrados ao pessoal dos transportadores e dos centros de agrupamento cursos de formação para fins do disposto no n.º 4 do artigo 6.º e na alínea a) do n.º 2 do artigo 9.º
+
+2. O certificado de aptidão profissional para condutores e tratadores de veículos rodoviários de transporte de equídeos domésticos ou de animais domésticos das espécies bovina, ovina, caprina e suína ou de aves de capoeira referido no n.º 5 do artigo 6.º deve ser concedido em conformidade com o anexo IV. O certificado de aptidão profissional deve ser redigido na língua ou nas línguas oficiais do Estado-Membro de emissão e em inglês quando houver probabilidade de o condutor ou o tratador operarem noutro Estado-Membro. O certificado de aptidão profissional deve ser emitido pela autoridade competente ou pelo organismo designado para este fim pelos Estados-Membros e estar em conformidade com o modelo apresentado no capítulo III do anexo III. O âmbito do certificado de aptidão profissional pode ser restringido a determinada espécie ou grupo de espécies.

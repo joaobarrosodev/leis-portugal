@@ -1,0 +1,5 @@
+###### Artigo 22.º — Atraso durante o transporte
+
+1. A autoridade competente deve tomar as medidas necessárias para evitar ou reduzir ao mínimo qualquer atraso durante o transporte ou qualquer sofrimento dos animais, sempre que circunstâncias imprevisíveis impeçam a aplicação do presente regulamento. A autoridade competente deve garantir a tomada de disposições especiais no local de transferência, nos pontos de saída e nos postos de inspecção fronteiriços no sentido de dar prioridade ao transporte de animais.
+
+2. Não pode ser retida nenhuma remessa de animais durante o transporte, a menos que tal seja estritamente necessário para o bem-estar dos animais ou por motivos de segurança pública. Não pode haver nenhum atraso injustificado entre o fim do carregamento e o momento da partida. Caso alguma remessa de animais tenha de ser retida durante o transporte por mais de duas horas, a autoridade competente deve garantir a tomada de disposições adequadas para o cuidado dos animais e, sempre que necessário, a sua alimentação, o abeberamento, o descarregamento e o alojamento.
