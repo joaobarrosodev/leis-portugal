@@ -15,3 +15,5 @@ b) De que deve indicar nesse acto, se quiser que sejam notificadas, testemunhas 
 5. Se o infractor não for encontrado, é notificado por meio de um edital afixado, pelo menos dez dias antes do julgamento, à ponta da repartição marítima, com indicação da identidade do acusado, da infracção que lhe é imputada, da data do julgamento e de que pode neste apresentar testemunhas para sua defesa.
 
 6. Os tripulantes de embarcações estrangeiras, que devam comparecer, são requisitados à respectiva autoridade consular, sem prejuízo do que fica disposto quanto ao infractor.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

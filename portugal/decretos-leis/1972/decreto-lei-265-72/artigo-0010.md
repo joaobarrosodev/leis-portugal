@@ -120,19 +120,11 @@ mm) Verificar, nos termos do capítulo VII, se as embarcações têm direito ao 
 
 nn) Designar o seu representante para fiscalizar a carga e descarga do lastro das embarcações;
 
-oo) Resolver, nos termos do capítulo XI, os litígios referentes a:
-
-1) Utilização, perda, achado ou apropriação de aparelhos de pesca ou de apanha de mariscos, moluscos e plantas marinhas, ferros, âncoras, amarras, bóias, poitas gatas, ancorotes e fateixas ou por danos produzidos ou sofridos pelo mesmo material;
-
-2) Danos resultantes de violação de zonas legalmente fruídas;
-
-3) Posse de produtos, provenientes ou resultantes das águas ou nelas existentes, quando no domínio público, ou no domínio privado, existindo interesse marítimo;
-
-4) Avarias marítimas e indemnizações devidas por danos produzidos ou sofridos por embarcações ou outros corpos flutuantes;
+oo) (Revogada.)
 
 pp) Decidir questões por motivos de soldadas, serviços ajustados e interesses que se suscitem entre os inscritos marítimos ou entre estes e os consignatários, agentes, afretadores, armadores ou proprietários de embarcações, aparelhos de pesca, de apanha de mariscos, moluscos ou plantas marinhas, quando houver contrato sancionado pela autoridade marítima ou existir contrato colectivo de trabalho aplicável, nas condições referidas no R. I. M.;
 
-qq) Julgar, como presidente do tribunal marítimo, as transgressões marítimas, observando as disposições do capítulo XII deste Regulamento;
+qq) (Revogada.)
 
 rr) Mandar cumprir as sentenças logo que transitem em julgado;
 
@@ -199,5 +191,7 @@ b) Observar, no caso de ocupação abusiva de terrenos dominiais, o disposto na 
 3. O disposto na alínea t) do n.º 1 só é aplicável nos cais das zonas sob jurisdição das autoridades portuárias, quando a segurança da navegação o exigir.
 
 4. O disposto nas subalíneas 1) e 2) da alínea ii) do n.º 1 só é aplicável quando disposições legais atribuam tal competência às capitanias dos portos.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03
 
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

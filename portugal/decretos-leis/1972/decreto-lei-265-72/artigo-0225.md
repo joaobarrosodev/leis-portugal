@@ -9,3 +9,5 @@
 4. Quando o condenado não for conhecido na área de jurisdição do tribunal, ou nela não residir, ou houver fundadas razões para crer que pretende esquivar-se ao pagamento da multa, pode na decisão condenatória ordenar-se que ele a pague imediatamente ou preste caução idónea, sob pena de logo lhe ser substituída por prisão, nos termos do número anterior.
 
 5. O produto das multas constitui receita do Estado, nos termos gerais, arrecadada por meio de guia.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

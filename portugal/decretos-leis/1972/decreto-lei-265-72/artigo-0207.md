@@ -17,3 +17,5 @@ e) Quaisquer outros elementos úteis.
 3. O número de testemunhas a arrolar por cada parte não pode ser superior a cinco.
 
 4. As assinaturas da participação e da resposta devem ser reconhecidas notarialmente, salvo se os seus autores forem conhecidos da autoridade marítima ou exibirem o bilhete de identidade, o que se certificará, ou se estiverem firmadas por mandatário judicial constituído pelo interessado.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

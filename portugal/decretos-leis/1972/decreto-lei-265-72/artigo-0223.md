@@ -7,3 +7,5 @@
 3. Se o infractor for reincidente, a multa será liquidada pelo mínimo que lhe seria aplicável tendo em conta essa circunstância.
 
 4. O pagamento voluntário da multa equivale, para efeitos de reincidência, a condenação pelo competente tribunal marítimo, transitada em julgado, devendo ser comunicada ao registo.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

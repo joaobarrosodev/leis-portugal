@@ -5,3 +5,5 @@
 2. Os limites mínimo e máximo das multas são elevados ao dobro no caso de primeira reincidência, ao triplo, no de segunda, e ao quádruplo, nos demais.
 
 3. Há reincidência quando o infractor, condenado por uma transgressão marítima, cometer transgressão idêntica antes de decorridos seis meses sobre o trânsito em julgado dessa condenação.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

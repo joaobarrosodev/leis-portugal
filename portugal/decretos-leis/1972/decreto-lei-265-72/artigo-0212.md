@@ -7,3 +7,5 @@
 3. Dentro dos quarenta dias posteriores à data da decisão, a entidade a quem ela tiver sido comunicada deve informar a autoridade marítima, quando com ela não se conformar, para os fins dos n.os 2 e 3 do artigo 209.º
 
 4. Estando em causa apenas embarcações do Estado, a questão é decidida, em processo administrativo, pelo Ministro da Marinha.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

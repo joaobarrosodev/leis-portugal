@@ -15,3 +15,5 @@
 7. O julgamento pode ser adiado uma vez por falta justificada, nesse acto, de testemunhas de que se não prescinda, ou de qualquer das partes, cuja presença a autoridade marítima considere indispensável.
 
 8. Tendo de intervir no julgamento comandante, mestre, arrais ou patrão de embarcação estrangeira, deve ser requisitado à respectiva autoridade consular.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

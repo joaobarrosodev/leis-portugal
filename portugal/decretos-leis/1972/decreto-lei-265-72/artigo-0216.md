@@ -5,3 +5,5 @@
 2. Qualquer pessoa que tenha conhecimento de facto que constitua transgressão marítima pode participá-lo à competente autoridade marítima, que levantará auto de noticia, nos termos do artigo 177.º do C. P. D. M. M.
 
 3. Em qualquer dos casos referidos nos números anteriores, quando a infracção for punida ùnicamente com multa, o autuado é avisado do levantamento do auto e este aguardará por oito dias, a contar da data da expedição do aviso, que aquele pague voluntàriamente a respectiva muita, que, nesse caso, será liquidada, sem mais encargos, pelo mínimo aplicável.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

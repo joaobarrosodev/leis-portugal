@@ -13,3 +13,5 @@
 4.º As importâncias liquidadas a favor de outras entidades.
 
 3. No caso de condenação por inobservância de preceitos relativos a embarcações, a decisão condenatória deve ordenar a apreensão da embarcação respectiva, que só não subsistirá se for prestada caução idónea, e na certidão referida no n.º 1 deve ainda identificar-se essa embarcação para o efeito de por ela se começar a penhora.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

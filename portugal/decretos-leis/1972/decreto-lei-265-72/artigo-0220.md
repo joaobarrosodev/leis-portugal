@@ -9,3 +9,5 @@
 4. O réu ausente tem-se por notificado com a publicação da decisão.
 
 5. Só é permitido um adiamento por falta de comparência, devidamente justificada, nesse acto, de pessoa que deva ser ouvida e de que não se prescinda.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

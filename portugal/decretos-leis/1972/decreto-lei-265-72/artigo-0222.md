@@ -7,3 +7,5 @@
 3. O imposto de justiça, as custas e os selos que não forem pagos são inconvertíveis em prisão.
 
 4. Quando se reconhecer necessário, será regulamentado por portaria do Ministro da Marinha o formulário do processo de transgressão.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03

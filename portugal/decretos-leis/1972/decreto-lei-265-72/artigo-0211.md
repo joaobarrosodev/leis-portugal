@@ -7,3 +7,5 @@
 3. O relatório da vistoria é ditado para a acta do julgamento ou, caso isso não seja possível, é elaborado pelos peritos em prazo fixado pela autoridade marítima e junto depois ao processo, suspendendo-se, para tanto, o julgamento.
 
 4. As despesas com a vistoria são pagas em partes iguais pelos interessados.
+
+> Revogado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03
