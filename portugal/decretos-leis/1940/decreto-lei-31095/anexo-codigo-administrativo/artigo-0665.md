@@ -14,7 +14,9 @@ d) Ter ficado deserto o concurso de provimento do cargo.
 
 § 2.º O provimento interino de cargos do quadro geral, salvo o disposto no § 3.º, pertence sempre ao Ministro do Interior, sob proposta dos corpos administrativos interessados, se o cargo lhes respeitar, e recairá de preferência em candidatos aprovados no concurso de habilitação para a categoria e classe do lugar a prover. O Ministro do Interior poderá converter em definitivo o provimento interino de licenciados em Direito, findos cinco anos de bom e efectivo serviço, desde que hajam sido nomeados com observância das condições prescritas no corpo do artigo 460.º
 
-§ 3.º O provimento interino dos lugares de agente do Ministério Público junto das auditorias administrativas pertence ao Presidente do Conselho e recairá de preferência em candidatos habilitados com o competente concurso ou em licenciados em direito com a informação final de bom ou muito bom.
+§ 3.º Revogado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 536-A/75 - Diário do Governo n.º 223/1975, 3º Suplemento, Série I de 1975-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/536-a-1975-240641)
 
 > Alterado pelo/a Artigo 485.º do/a [Decreto-Lei n.º 163/72 - Diário do Governo n.º 114/1972, Série I de 1972-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-1972-681212)
 
