@@ -1392,7 +1392,7 @@
 
 #### Secção VII — Obrigações de juros
 
-[Artigo 559.º — (Taxa de juros)](anexo/artigo-0559.md)
+[Artigo 559.º — (Taxa de juro)](anexo/artigo-0559.md)
 
 [Artigo 560.º — (Anatocismo)](anexo/artigo-0560.md)
 
@@ -2014,7 +2014,7 @@
 
 [Artigo 811.º — (Funcionamento da cláusula penal)](anexo/artigo-0811.md)
 
-[Artigo 812.º — (Redução equitativa da pena)](anexo/artigo-0812.md)
+[Artigo 812.º — (Redução equitativa da cláusula penal)](anexo/artigo-0812.md)
 
 ##### Subsecção III — Mora do credor
 

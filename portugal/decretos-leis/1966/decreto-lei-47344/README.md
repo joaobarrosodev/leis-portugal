@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1976-03-16 | Decreto-Lei n.º 195-A/76 |
 | 1977-07-21 | Decreto-Lei n.º 293/77 |
 | 1978-04-01 | Decreto-Lei n.º 496/77 |
+| 1980-07-18 | Declaração e mais 1 ato |
