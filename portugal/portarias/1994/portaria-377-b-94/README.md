@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-06-15 | Portaria n.º 377-B/94 |
 | 1994-06-30 | Declaração de Rectificação n.º 95/94 |
+| 1996-07-24 | Portaria n.º 268/96 |

@@ -34,8 +34,6 @@ Os países, territórios e regiões a que se refere o n.º 1 do artigo 3.º do D
 
 16) Ilhas Cook;
 
-17) República Dominicana;
-
 18) Granada;
 
 19) Fiji;
@@ -104,6 +102,10 @@ Os países, territórios e regiões a que se refere o n.º 1 do artigo 3.º do D
 
 51) Uruguai;
 
-52) Bolívia.
+52) Bolívia;
+
+53) República de Domínica.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 268/96 - Diário da República n.º 166/1996, Série I-B de 1996-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/268-1996-413212), em vigor a partir de 1996-07-24
 
 > Retificado pelo/a [Declaração de Rectificação n.º 95/94 - Diário da República n.º 149/1994, 4º Suplemento, Série I-B de 1994-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/95-1994-576682), em vigor a partir de 1994-06-30
