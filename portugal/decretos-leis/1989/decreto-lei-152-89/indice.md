@@ -36,6 +36,6 @@
 
 [Assinatura](assinatura.md)
 
-[Tabela I — Imposto automóvel](parte-tabela-i.md)
+[Parte Tabela I — Imposto automóvel](parte-tabela-i.md)
 
 [Tabela II](tabela-ii/anexo.md)
