@@ -1,17 +1,5 @@
-## ANEXO B — Disposições relativas ao material de transporte e ao transporte
+## ANEXO B
 
-ÍNDICE DE ASSUNTOS DO ANEXO B (VOLUME II)
+Disposições do anexo B do Acordo Europeu relativo ao transporte internacional de mercadorias perigosas por estrada (ADR), aplicável a partir de 1 de Janeiro de 2005, entendendo-se que o termo «parte contratante» é substituído por «Estado-Membro».
 
-Marginais Página
-
-Plano do anexo 10 000 427
-
-Aplicabilidade de outros regulamentos nacionais ou internacionais 10 001 427
-
-Aplicabilidade das disposições da I Parte do presente anexo 10 002 428
-
-I Parte. Disposições gerais aplicáveis ao transporte de matérias perigosas de todas as classes
-
-Generalidades Campo de aplicação do presente anexo 10 010 e seguintes 429
-
-Definições 10 014 e seguintes 434
+O texto das alterações da versão de 2005 do anexo B do ADR será publicado logo que se encontre disponível em todas as línguas oficiais da Comunidade.

@@ -1,16 +1,16 @@
-**Directiva 94/55/CE do Conselho, de 21 de Novembro de 1994, relativa à aproximação das legislações dos Estados-membros respeitantes ao transporte rodoviário de mercadorias perigosas** *Jornal Oficial nº L 319 de 12/12/1994 p. 0007 - 0013 Edição especial finlandesa: Capítulo 7 Fascículo 5 p. 0165 Edição especial sueca: Capítulo 7 Fascículo 5 p. 0165 L 275 28/10/1996 P. 0001*
+de 21 de Novembro de 1994
 
-DIRECTIVA 94/55/CE DO CONSELHO de 21 de Novembro de 1994 relativa à aproximação das legislações dos Estados-membros respeitantes ao transporte rodoviário de mercadorias perigosas
+relativa à aproximação das legislações dos Estados-membros respeitantes ao transporte rodoviário de mercadorias perigosas
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 75º,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 75.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0003)),
 
 1. Considerando que o transporte rodoviário nacional e internacional de mercadorias perigosas tem crescido consideravelmente ao longo dos anos, aumentando o risco em caso de acidentes;
 
@@ -22,7 +22,7 @@ Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
 
 5. Considerando que o disposto na presente directiva não prejudica o compromisso assumido pela Comunidade e pelos Estados-membros, de acordo com os objectivos definidos no capítulo 19 da agenda 21 da CNUAD (Conferência das Nações Unidas sobre Desenvolvimento) do Rio de Janeiro, que teve lugar em Junho de 1992, de se empenharem na harmonização futura dos sistemas de classificação das substâncias perigosas;
 
-6. Considerando que não há ainda legislação comunitária específica que regule as condições de segurança em que devem ser transportados os agentes biológicos e os microrganismos geneticamente modificados abrangidos pelas directivas 90/219/CEE (4), 90/220/CEE (5) e 90/679/CEE (6);
+6. Considerando que não há ainda legislação comunitária específica que regule as condições de segurança em que devem ser transportados os agentes biológicos e os microrganismos geneticamente modificados abrangidos pelas directivas 90/219/CEE ([^4^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0004)), 90/220/CEE ([^5^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0005)) e 90/679/CEE ([^6^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0006));
 
 7. Considerando que o disposto na presente directiva toma em consideração outras políticas comunitárias nos domínios da segurança dos trabalhadores, da construção de veículos e da protecção do ambiente;
 
@@ -50,6 +50,6 @@ Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
 
 19. Considerando que deve ser possível adaptar rapidamente a presente directiva ao progresso técnico, de modo a ter em conta as novas disposições estabelecidas no ADR e a decidir da aplicação e execução de medidas urgentes em caso de acidentes ou incidentes; que, para o efeito, é conveniente criar um comité e estabelecer um processo de estreita cooperação entre os Estados-membros e a Comissão no âmbito desse comité;
 
-20. Considerando que os anexos da presente directiva contêm disposições relativas à formação profissional de certos condutores de veículos que transportam mercadorias perigosas por estrada; e que, por essa razão, deve ser revogada a Directiva 89/684/CEE do Conselho, de 21 de Dezembro de 1989, relativa à formação profissional de certos condutores de veículos que transportam mercadorias perigosas por estrada (7),
+20. Considerando que os anexos da presente directiva contêm disposições relativas à formação profissional de certos condutores de veículos que transportam mercadorias perigosas por estrada; e que, por essa razão, deve ser revogada a Directiva 89/684/CEE do Conselho, de 21 de Dezembro de 1989, relativa à formação profissional de certos condutores de veículos que transportam mercadorias perigosas por estrada ([^7^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#E0007)),
 
 ADOPTOU A PRESENTE DIRECTIVA:
