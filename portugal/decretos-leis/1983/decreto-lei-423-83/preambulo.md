@@ -13,3 +13,5 @@ Assim:
 Usando da autorização conferida pela Lei n.º 7/83, de 6 de Agosto:
 
 O Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 485/88 - Diário da República n.º 301/1988, Suplemento n.º 2, Série I de 1988-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/485-1988-401901), em vigor a partir de 1989-01-04

@@ -27,3 +27,51 @@
 [Artigo 12.º](artigo-0012.md)
 
 [Artigo 13.º](artigo-0013.md)
+
+[Artigo 14.º](artigo-0014.md)
+
+[Artigo 15.º](artigo-0015.md)
+
+[Artigo 16.º](artigo-0016.md)
+
+[Artigo 17.º](artigo-0017.md)
+
+[Artigo 18.º](artigo-0018.md)
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+[Artigo 21.º](artigo-0021.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+[Artigo 23.º](artigo-0023.md)
+
+[Artigo 24.º](artigo-0024.md)
+
+[Artigo 25.º](artigo-0025.md)
+
+[Artigo 26.º](artigo-0026.md)
+
+[Artigo 27.º](artigo-0027.md)
+
+[Artigo 28.º](artigo-0028.md)
+
+[Artigo 29.º](artigo-0029.md)
+
+[Artigo 30.º](artigo-0030.md)
+
+[Artigo 31.º](artigo-0031.md)
+
+[Artigo 32.º](artigo-0032.md)
+
+[Artigo 33.º](artigo-0033.md)
+
+[Artigo 34.º](artigo-0034.md)
+
+[Artigo 35.º](artigo-0035.md)
+
+[Artigo 36.º](artigo-0036.md)
+
+[Assinatura](assinatura.md)
