@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
+
 [Artigo 1.º — (Objecto do Acordo)](anexo/artigo-0001.md)
 
 [Artigo 2.º — (Designação das instituições)](anexo/artigo-0002.md)
