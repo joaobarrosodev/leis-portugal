@@ -22,7 +22,7 @@
 
 [Artigo 6.º — Despesas elegíveis](anexo/artigo-0006.md)
 
-[Artigo 7.º — Forma e valor das ajudas](anexo/artigo-0007.md)
+[Artigo 7 — Forma e valor das ajudas](anexo/artigo-0007.md)
 
 ### Capítulo III — Acção n.º 9.2
 
@@ -38,7 +38,7 @@
 
 ### Capítulo IV — Disposições processuais e norma transitória
 
-[Artigo 13.º — Apresentação das candidaturas](anexo/artigo-0013.md)
+[Artigo 13.º — Apresentação de candidaturas](anexo/artigo-0013.md)
 
 [Artigo 14.º — Análise das candidaturas](anexo/artigo-0014.md)
 
