@@ -1,19 +1,21 @@
 ###### Artigo 5º
 
-1. Das contas referidas no nº 1, alínea a), do artigo 4º devem constar:
+1. Das contas referidas no n.º 1, alínea a), do artigo 4.º devem constar:
 
-a) As despesas resumidas por número e posição do orçamento comunitário;
+a) As despesas resumidas por rubrica e sub-rubrica do orçamento comunitário;
 
-b) Um resumo das operações de intervenção e um quadro com as quantidades e a localização das existências no final do exercício financeiro;
+b) Um quadro com as diferenças, por rubrica e sub-rubrica, entre as despesas declaradas na declaração anual e as declaradas na declaração mensal, para o mesmo período, no documento referido no n.º 5 do artigo 3.º do Regulamento (CE) n.º 296/96. Esse quadro deve ser acompanhado de uma explicação de cada diferença, por sub-rubrica;
 
-c) Informações sobre as despesas, ou a confirmação de que os dados relativos a cada operação se encontram registados num ficheiro informático à disposição da Comissão;
+c) O quadro, relativo ao fim do exercício, referido no n.º 6A, alínea a), do artigo 3.º;
 
-d) Confirmação de que os dados relativos a cada movimento das existências de intervenção se encontram registados nos processos do organismo pagador;
+d) Um resumo das operações de intervenção e um quadro com as quantidades e a localização das existências no fim do exercício financeiro;
 
-e) Justificações das diferenças entre as despesas declaradas na conta anual e as declaradas, para o mesmo período, nos documentos referidos no nº 5 do artigo 3º do Regulamento (CEE) nº 2776/88 (5), com as correcções efectuadas nos termos do nº 7 do artigo 9º do mesmo regulamento.
+e) A confirmação de que os dados relativos a cada movimento das existências de intervenção se encontram registados nos processos do organismo pagador;
+
+f) O quadro, relativo ao fim do exercício, referido no n.º 6A, alínea b), do artigo 3.º do Regulamento (CE) n.º 296/96.
 
 2. Dos relatórios referidos no nº 1, alínea a), do artigo 4º do mencionado regulamento devem constar as seguintes informações respeitantes ao organismo de coordenação e a cada organismo pagador:
 
-- eventuais operações de carácter excepcional ou dificuldades técnicas ocorridas no quadro do exercício financeiro em causa,
+— eventuais operações de carácter excepcional ou dificuldades técnicas ocorridas no quadro do exercício financeiro em causa,
 
-- eventuais alterações significativas das informações referidas no nº 7 do artigo 1º, ocorridas após o relatório anterior.
+— eventuais alterações significativas das informações referidas no nº 7 do artigo 1º, ocorridas após o relatório anterior.

@@ -22,4 +22,22 @@
 
 [Artigo 10º](artigo-0010.md)
 
-[ANEXO — Orientações para os critérios de aprovação de um organismo pagador](anexo/anexo.md)
+## ANEXO
+
+[Orientações para os critérios de aprovação de um organismo pagador](anexo/orientacoes-para-os-criterios-de-aprovacao-de-um-organismo-p.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0001)) JO nº L 94 de 28. 4. 1970, p. 13.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0002)) JO nº L 125 de 8. 6. 1995, p. 1.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0003)) JO nº L 186 de 16. 8. 1972, p. 1.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0004)) JO nº L 30 de 2. 2. 1988, p. 7.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0005)) JO nº L 39 de 17. 2. 1996, p. 5.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0006)) JO nº L 182 de 16.7.1994, p. 45.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#src.E0007)) JO nº L 205 de 3. 8. 1985, p. 5.
