@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Parada do Bouro, município de Vieira do Minho, com uma área de 96 ha, e nas freguesias de Rendufinho, Serzedelo, Travassos, Oliveira, Fonte Arcada, Calvos e Frades, município da Póvoa de Lanhoso, com uma área de 1900 ha, perfazendo uma área de 1996 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Rendufinho, Serzedelo, Travassos, Oliveira, Fonte Arcada, Calvos e Frades, município da Póvoa de Lanhoso, com uma área de 1925,6875 ha.
+
+> Alterado pelo/a [Portaria n.º 134/95](https://diariodarepublica.pt/dr/detalhe/portaria/134-1995-198935), publicado em 1995-02-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caça da Póvoa de Lanhoso (registo no Instituto Florestal n.º 1.275.87), com sede na Póvoa de Lanhoso, a zona de caça associativa da Póvoa de Lanhoso (processo n.º 1352 do Instituto Florestal).
 
@@ -30,4 +32,4 @@ Assinada em 1 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b01/00200020.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/02/033b00/07870788.pdf)
