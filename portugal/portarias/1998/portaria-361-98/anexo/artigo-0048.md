@@ -6,7 +6,7 @@ a) Soldadura eléctrica, topo a topo;
 
 b) Soldadura eléctrica, no caso das flanges ou uniões, tês ou cruzetas da classe PN 10, dos tipos slip-on ou welding neck;
 
-c) Uniões roscadas, nos tubos de série pesada de diâmetro exterior igual ou inferior a 60,3 mm.
+c) Uniões roscadas, nos tubos de diâmetro exterior igual ou inferior a 60,3 mm.
 
 2 - Só devem usar-se ligações por juntas mecânicas ou flanges quando haja necessidade de desmontagem futura das tubagens de aço ou o traçado das mesmas a isso obrigue.
 
@@ -37,3 +37,5 @@ c) Serem instaladas de modo a que não fiquem sujeitas a agressões.
 10 - Em tubagens enterradas só é admissível o uso de ligações soldadas ou soldobrasadas.
 
 11 - As juntas mecânicas das tubagens embebidas devem ficar contidas em caixas de visita, cujas tampas devem ser fixadas mecanicamente.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

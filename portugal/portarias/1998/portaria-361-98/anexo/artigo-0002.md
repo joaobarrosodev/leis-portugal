@@ -68,8 +68,6 @@ Para efeitos do presente Regulamento, entende-se por:
 
 «Dispositivo de evacuação de condensados» - acessório da instalação de gás que faz a recolha dos condensados e permite a posterior evacuação dos mesmos;
 
-«Edifício» - prédio urbano incorporado no solo, com os terrenos que lhe sirvam de logradouro;
-
 «Edifício de grande altura» - edifício, classificado pelo Regulamento de Segurança contra Incêndios de altura igual ou superior a 28 m, definidos pela diferença entre a cota do último piso coberto susceptível de ocupação e a cota da via de acesso ao edifício, no local, de cota mais elevada, donde seja possível aos bombeiros lançar eficazmente para todo o edifício operações de salvamento de pessoas e de combate a incêndios;
 
 «Edifício habitado» - local destinado a servir de alojamento ou residência de pessoas;
@@ -157,3 +155,5 @@ b) A pressão a jusante não atinja (por excesso de caudal) ou exceda valores pr
 «União flexível» - v. «Junta flexível»;
 
 «Válvula de ramal» - dispositivo de corte, do tipo um quarto de volta, mais próximo da propriedade ou no seu limite, acessível do exterior desta, facilmente localizável e identificado com a palavra «Gás» em caracteres indeléveis e legíveis.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

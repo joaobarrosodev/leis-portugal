@@ -4,7 +4,7 @@
 
 a) Ser rectilíneo, na horizontal ou na vertical;
 
-b) Nos troços horizontais as tubagens devem ficar situadas até 0,2 m do tecto ou dos elementos da estrutura resistente do edifício;
+b) Nos troços horizontais as tubagens devem ficar situadas na parte superior da parede, a uma distância máxima de 0,2 m do tecto ou dos elementos da estrutura resistente;
 
 c) Os troços verticais devem ficar na prumada das válvulas de corte dos aparelhos que alimentam;
 
@@ -53,3 +53,5 @@ c) Em paredes ou divisórias de estafe de espessura inferior a 10 cm;
 d) Em paredes prefabricadas de espessura inferior a 10 cm;
 
 e) Em divisórias finas, em pavimentos de betão moldado nervurado ou em outras condições similares.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

@@ -2,16 +2,20 @@
 
 EN-437 - Gases de ensaio. Pressões de ensaio. Categorias de aparelhos.
 
-NP EN-751 - Partes 1, 2 e 3 - Meios auxiliares de estanquidade para juntas metálicas roscadas de vedação nos filetes, para tubagens das primeira, segunda e terceira famílias.
+EN-10 226(ver nota 1) - Roscas para tubagens, com junta de estanquidade no filete. Designação, dimensões e tolerâncias.
+
+NP EN-751 - Meios Auxiliares de estanquidade para juntas metálicas roscadas de vedação nos filetes, para tubagens de 1.ª, 2.ª e 3.ª famílias.
 
 NP EN-1057 - Redes de distribuição de gases combustíveis. Tubos de cobre. Características e ensaios.
 
-EN(ver nota *)-10 208-1 - Tubos de aço para tubagens de gases combustíveis. Condições técnicas de entrega. Requisitos das tubagens de classe A.
+NP EN-10 204 - Produtos metálicos. Tipos de documentos de inspecção.
 
-EN(ver nota *)-10 226-1 - Roscas para tubagens, com junta de estanquidade no filete. Designação, dimensões e tolerâncias.
+NP EN-10 208 - Tubos de aço para tubagens de gases combustíveis. Condições de entrega. Requisitos das tubagens de classe A (parte 1).
 
-NP EN-10 204 - Produtos metálicos. Tipos de documentação de inspecção.
+NP EN-10 242 - Acessórios de ferro fundido maleável roscados.
 
-NP-1639 - Redes de distribuição de gases combustíveis. Tubos de chumbo. Características e ensaios.
+NP-1639 - Redes de distribuição de gases de combustíveis. Tubos de chumbo. Características e ensaios.
 
-(nota *) Em fase de projecto EN.
+(nota 1) Em estado de projecto norma.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

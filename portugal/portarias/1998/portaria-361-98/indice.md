@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO TÉCNICO RELATIVO AO PROJECTO, CONSTRUÇÃO, EXPLORAÇÃO E MANUTENÇÃO DAS INSTALAÇÕES DE GÁS COMBUSTÍVEL CANALIZADO EM EDIFÍCIOS.
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)

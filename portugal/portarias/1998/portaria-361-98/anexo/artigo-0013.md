@@ -4,13 +4,13 @@
 
 2 - Podem ser utilizados acessórios em ferro fundido maleável, desde que:
 
-a) Sejam utilizados em instalações cuja pressão de serviço não exceda 50 mbar;
+a) Sejam utilizados em instalações cuja pressão de serviço não exceda 400 mbar;
 
 b) A qualidade do material seja compatível com a da tubagem na qual vão ser inseridos;
 
 c) Sejam submetidos a uma inspecção visual adequada, bem como a ensaios de estanquidade a 100%;
 
-d) As roscas de união, quer internas quer externas, sejam do tipo de rosca cónica e obedeçam aos requisitos da norma EN-10 226 ou de outra tecnicamente equivalente.
+d) Obedeçam aos requisitos da norma NP EN-10 242, símbolo de projecto A, para roscas cónica/cilíndrica, ou símbolo de projecto C, para roscas cónica/cónica, ou de outra tecnicamente equivalente.
 
 3 - Todos os acessórios a utilizar nas instalações de gás devem satisfazer as normas técnicas europeias que sejam aplicáveis ou outras tecnicamente equivalentes, desde que aceites pelas entidades oficiais competentes.
 
@@ -35,3 +35,5 @@ b) Ser produzidas em fábrica.
 11 - As mangas, os canaletes e coquilhas destinadas a assegurar protecção mecânica às tubagens devem ser de material não combustível (M.0), salvo o disposto no n.º 1 do artigo 21.º
 
 12 - As mangas metálicas devem ser protegidas contra a corrosão e electricamente isoladas em relação às tubagens que protegem.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

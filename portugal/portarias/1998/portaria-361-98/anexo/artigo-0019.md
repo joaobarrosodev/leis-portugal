@@ -2,7 +2,7 @@
 
 1 - Nas tubagens à vista:
 
-a) Os troços horizontais devem ficar situados até 0,2 m do tecto ou dos elementos da estrutura resistente do edifício;
+a) Os troços horizontais devem ficar situados na parte superior da parede, a uma distância máxima de 0,2 m do tecto ou dos elementos da estrutura resistente, com excepção dos casos de conversão ou reconversão;
 
 b) Os troços verticais devem ficar na prumada das válvulas de corte dos aparelhos que alimentam.
 
@@ -21,3 +21,5 @@ c) Ser preenchida com uma matéria isolante e não higroscópica no espaço anel
 5 - A forma dos suportes da tubagem e a distância entre estes são da inteira responsabilidade do projectista, o qual deve garantir, na elaboração do projecto, a segurança da instalação.
 
 (ver figura no documento original)
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

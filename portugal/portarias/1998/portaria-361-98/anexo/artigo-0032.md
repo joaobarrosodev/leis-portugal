@@ -10,8 +10,10 @@ b) O mínimo de juntas possível.
 
 3 - Se a configuração dos locais impuser mudanças de secção ou de alinhamento do canalete, este deve satisfazer os requisitos dos n.os 4, 5 e 6 deste artigo.
 
-4 - O canalete deve ser ventilado através de uma entrada de ar na sua parte inferior, por um orifício, com uma secção mínima de 100 cm2, protegida por uma rede corta-chamas, que desemboque num local arejado no exterior do edifício.
+4 - Para ventilação do canalete deverá existir uma entrada de ar, na sua parte inferior, que ofereça uma coroa circular livre, com um mínimo de 2 cm, exterior à parede da tubagem.
 
-5 - No atravessamento dos pavimentos dos pisos, o canalete deve ter uma passagem livre de ar de, no mínimo, 100 cm2.
+5 - No atravessamento do pavimento dos pisos, o canalete deve manter uma passagem livre nas condições referidas no número anterior.
 
-6 - Na parte superior do canalete deve haver uma secção livre de evacuação de, no mínimo, 150 cm2, protegida por forma a impedir a entrada de matérias estranhas e a acção dos agentes atmosféricos.
+6 - Na parte superior do canalete a secção livre de evacuação será protegida por forma a impedir a entrada de matérias estranhas e a acção de agentes atmosféricos.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

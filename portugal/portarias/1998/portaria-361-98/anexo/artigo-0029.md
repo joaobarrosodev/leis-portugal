@@ -6,14 +6,14 @@
 
 3 - Os alvéolos devem possuir os seguintes requisitos:
 
-a) Serem construídos com materiais não combustíveis (M.0) e da classe de resistência ao fogo adequada ao tipo de ocupação do edifício;
+a) Serem construídos com materiais não combustíveis de classe M.0 e de classe de resistência ao fogo adequada ao tipo de ocupação do edifício, quando não encastrados, ou de classe M.1 nos outros casos;
 
 b) Serem ventilados, ao nível superior e inferior, por aberturas permanentes;
 
 c) Possuírem portas metálicas com fecho, abrindo para fora;
 
-d) Serem identificados com a palavra «Gás» em carateres indeléveis e com os sinais de proibição de fumar ou foguear;
+c) Possuírem portas da mesma classe de material, com fecho, abrindo para fora.
 
-e) Permanecerem devidamente limpos, fechados, secos e ventilados.
+4 - No caso de utilização de alvéolo técnico, as tubagens a jusante dos contadores devem ficar protegidas por canaletes nas zonas sujeitas a eventuais agressões mecânicas, satisfazendo o disposto nos n.os 11 e 12 do artigo 13.º
 
-4 - No caso de utilização de alvéolo técnico, as tubagens a jusante dos contadores, desde a saída destes até ao ponto de entrada de cada um dos fogos, devem ficar contidas em canalete, nas condições impostas no artigo 21.º
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

@@ -32,8 +32,12 @@ i) Outros locais com perigo de incêndio.
 
 7 - As tubagens de gás podem ser implantadas entre os tectos falsos e os tectos, se forem simultaneamente cumpridos os seguintes requisitos:
 
-a) Os tectos falsos disponham de, pelo menos, 50% de superfície aberta;
+a) Os tectos falsos disponham de superfície aberta suficiente, de forma a impedir a acumulação de gás;
 
 b) As distâncias mínimas entre tubagens de gás e as outras sejam de 3 cm em percursos paralelos ou de 2 cm nos cruzamentos;
 
 c) O espaço entre o tecto e o tecto falso seja visitável em todo o percurso da tubagem.
+
+8 - As tubagens de gás quando colocadas em parques de estacionamento, colectivos e cobertos, devem ficar protegidas de eventuais impactes acidentais resultantes de manobras inadvertidas de veículos, através da colocação de protecções metálicas adequadamente resistentes que impeçam o contacto de veículos com as mesmas.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15

@@ -8,7 +8,11 @@
 
 4 - O dispositivo de corte referido no número anterior pode ser comum a vários redutores ou reguladores de pressão instalados em paralelo, devendo ficar situado no troço comum.
 
-5 - Quando os redutores ou reguladores de pressão dispuseram de sistema de segurança contra as sobrepressões internas, a eventual libertação de gás por esses sistemas deve ser recolhida por uma tubagem colectora que descarregue em local seguro.
+5 - Quando os redutores ou reguladores de pressão dispuserem de 'sistema de segurança contra sobrepressões internas', deverá ser assegurada a evacuação para lugar seguro do gás eventualmente libertado:
+
+a) Se esses sistemas se encontrarem no interior de edifícios, o gás libertado será evacuado pela caleira ou, se necessário, será recolhido por uma tubagem colectora;
+
+b) Se esses sistemas se encontrarem no exterior do edifício, deverão ser colocados numa caixa ventilada.
 
 6 - A tubagem colectora deve:
 
@@ -19,3 +23,5 @@ b) Nos casos de conversão ou reconversão e sempre que manifestamente não seja
 c) Ser de metal e a sua extremidade protegida contra a entrada de insectos ou corpos estranhos;
 
 d) Ter um diâmetro tal que o sistema não ofereça resistência à passagem do fluxo de gás.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15
