@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Obrigações das empresas)
+###### Artigo 6.º — (Obrigações das empresas)
 
 1 - Nos contratos de desenvolvimento a empresa proponente obrigar-se-á, designadamente:
 

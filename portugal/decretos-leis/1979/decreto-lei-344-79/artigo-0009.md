@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — («Contrôle» da execução do contrato)
+###### Artigo 9.º — («Contrôle» da execução do contrato)
 
 1 - Cabe às empresas contratantes o ónus de provar, até às datas que figurem no contrato de desenvolvimento, a efectiva consecução dos objectivos e metas fixados nos termos do artigo anterior e bem assim, se for caso disso, que lhes não é imputável a sua eventual falta de cumprimento.
 

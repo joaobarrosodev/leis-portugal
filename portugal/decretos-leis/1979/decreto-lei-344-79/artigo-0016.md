@@ -1,4 +1,4 @@
-###### ARTIGO 16.º — (Benefícios a conceder aos adquirentes das habitações)
+###### Artigo 16.º — (Benefícios a conceder aos adquirentes das habitações)
 
 1 - Os adquirentes das casas de renda limitada construídas ao abrigo de contratos de desenvolvimento beneficiam das isenções previstas no artigo 16.º do [Decreto-Lei n.º 608/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/608-1973-621756).
 

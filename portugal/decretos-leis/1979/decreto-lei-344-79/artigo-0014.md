@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Financiamento pelo FFH)
+###### Artigo 14.º — (Financiamento pelo FFH)
 
 1 - O FFH poderá, sempre que o julgue conveniente, participar no financiamento dos projectos, aquisição de terrenos, programas ou medidas abrangidos por contratos de desenvolvimento.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Conceito)
+###### Artigo 1.º — (Conceito)
 
 1 - Os contratos de desenvolvimento para a habitação, adiante designados por «contratos de desenvolvimento», visam apoiar a indústria da construção civil, melhorar as condições e tecnologia da produção e a estrutura organizativa do sector, em ordem a aumentar a oferta de habitação, a preços controlados, nas zonas mais carenciadas.
 

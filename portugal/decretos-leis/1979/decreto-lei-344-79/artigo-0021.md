@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Norma revogatória)
+###### Artigo 21.º — (Norma revogatória)
 
 Sem prejuízo do disposto no número anterior, o presente diploma substitui integralmente o regime jurídico de contratos de desenvolvimento no que se refere à habitação regulado pelo [Decreto-Lei n.º 412-A/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-a-1977-621561), de 29 de Setembro, e disposições regulamentares.
 

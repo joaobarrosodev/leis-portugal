@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Rescisão do contrato por iniciativa do FFH e das entidades financiadoras)
+###### Artigo 17.º — (Rescisão do contrato por iniciativa do FFH e das entidades financiadoras)
 
 1 - O FFH e a entidade financiadora poderão conjuntamente rescindir o contrato:
 

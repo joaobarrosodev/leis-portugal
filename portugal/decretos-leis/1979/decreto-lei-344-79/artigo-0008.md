@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Metas anuais e globais)
+###### Artigo 8.º — (Metas anuais e globais)
 
 1 - O efectivo direito aos benefícios derivados do contrato de desenvolvimento, em especial no que toca aos de natureza financeira e fiscal que nele se clausulem, dependerá da consecução pelas empresas dos objectivos e metas anuais e globais que para o efeito no mesmo contrato se estabeleçam.
 

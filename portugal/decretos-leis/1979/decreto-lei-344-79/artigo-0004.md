@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Investimento anual)
+###### Artigo 4.º — (Investimento anual)
 
 1 - Do programa de investimentos do FFH constará o investimento máximo anual a despender com contratos de desenvolvimento, devidamente discriminado pelas seguintes rubricas:
 
