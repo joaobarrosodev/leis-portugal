@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Mação:
 
 Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é criada a zona de caça municipal de Envendos, Carvoeiro (processo n.º 3172-DGF), pelo período de seis anos, e transferida a sua gestão para a Câmara Municipal de Mação, com sede na Rua da Junta de Freguesia, Benquerença.
+1.º Pela presente portaria é criada a zona de caça municipal de Envendos, Carvoeiro (processo n.º 3172-DGF), pelo período de seis anos, e transferida a sua gestão para a Câmara Municipal de Mação, com sede na Rua do Padre António Pereira Figueiredo, Mação.
+
+> Alterado pelo/a [Portaria n.º 1526/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1526-2002-405511), publicado em 2002-12-21.
 
 2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Envendos e Carvoeiro, município de Mação, com uma área de 8281,65 ha.
 
