@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 492/88
+
+Disciplina a cobrança e reembolsos do IRS e do IRC
+
+- Identificador: `pt:dre:401895:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1988-114509727)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1988/decreto-lei-492-88.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1988-12-30 | Decreto-Lei n.º 492/88 |
