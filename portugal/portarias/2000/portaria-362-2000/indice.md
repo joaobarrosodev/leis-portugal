@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Anexo I — Procedimentos Relativos às Inspecções e à Manutenção das Redes e Ramais de Distribuição e Instalações de Gás
+
 [Artigo 1.º — Objectivo e âmbito](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo-i/artigo-0002.md)

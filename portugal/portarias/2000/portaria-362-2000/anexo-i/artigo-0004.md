@@ -32,10 +32,12 @@ m) A estabilidade das chamas dos aparelhos a gás, incluindo o retorno, o descol
 
 n) A ventilação dos locais e a exaustão dos produtos de combustão.
 
-3 - Se na inspecção forem detectadas anomalias que colidam com a legislação vigente, será a entidade inspeccionada notificada das correcções a introduzir, não sendo emitido o respectivo certificado de inspecção até que as mesmas sejam executadas e verificadas.
+3 - Se na inspecção forem detectadas anomalias que colidam com legislação vigente à data da execução da instalação de gás, será a entidade inspeccionada notificada das correcções a introduzir, não sendo emitido o respectivo certificado de inspecção até que as mesmas sejam executadas e verificadas.
 
 4 - Se as anomalias forem caracterizadas como defeitos críticos, a entidade inspectora deve notificar o promotor da inspecção para que a sua eliminação seja imediata, bem como comunicar à entidade distribuidora para cessar o fornecimento de gás enquanto as mesmas não forem solucionadas.
 
-5 - Se as anomalias forem caracterizadas como defeitos não críticos, a entidade inspectora deve notificar o promotor da inspecção para, dentro do prazo máximo, estabelecido no artigo 11.º do presente anexo, proceder à sua correcção, após a qual deve realizar nova inspecção.
+5 - Se as anomalias forem caracterizadas como defeitos não críticos, a entidade inspectora deve notificar o promotor da inspecção para, dentro do prazo máximo estabelecido no artigo 10.º do presente anexo, proceder à sua correcção, após a qual deve realizar nova inspecção.
 
 6 - As intervenções de correcção das anomalias devem ser realizadas, em todos os casos, por uma entidade instaladora ou montadora credenciada pela DGE.
+
+> Alterado pelo/a 3.º do/a [Portaria n.º 690/2001 - Diário da República n.º 158/2001, Série I-B de 2001-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/690-2001-348550), em vigor a partir de 2001-07-15
