@@ -44,7 +44,9 @@ Disciplinas de opção
 
 Estágio
 
-1 - A Escola organizará um estágio com a duração total não inferior a 39 semanas.
+1 - A Escola organizará um estágio com duração total não inferior a 18 semanas.
+
+> Alterado pelo/a [Portaria n.º 874/92](https://diariodarepublica.pt/dr/detalhe/portaria/874-1992-234909), publicado em 1992-09-08.
 
 2 - O estágio tem carácter escolar, sendo o seu objectivo a aproximação do aluno à realidade da futura actividade profissional.
 
