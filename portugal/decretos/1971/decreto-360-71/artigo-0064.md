@@ -1,23 +1,13 @@
-###### Artigo 64.º — (Condições de remição)
+###### Artigo 64.º — Condições de remição
 
-1. Serão obrigatòriamente remidas as pensões correspondentes a desvalorizações não superiores a 5 por cento, bem como as devidas aos sinistrados ou aos ascendentes, de montantes não superiores a 1200$00 anuais.
+1 - Serão obrigatoriamente remidas as pensões devidas a sinistrados e ascendentes que, cumulativamente, correspondam a desvalorizações não superiores a 10% e não excedam o valor da pensão calculada com base numa desvalorização de 10% sobre o salário mínimo nacional.
 
-2. As pensões correspondentes a desvalorizações superiores a 5 por cento e até 10 por cento, bem como as devidas aos sinistrados ou aos ascendentes, de montantes superiores a 1200$00 até 2400$00 anuais, poderão ser remidas, com autorização do tribunal competente, a requerimento dos pensionistas ou das entidades responsáveis, averiguada a aplicação útil e judiciosa do capital da remição.
+2 - Poderão ser, a requerimento dos pensionistas ou das entidades responsáveis e com autorização do tribunal competente, remidas as pensões devidas a sinistrados e ascendentes que, cumulativamente, correspondam a desvalorizações superiores a 10% e inferiores a 20% e não excedam o valor da pensão calculada com base numa desvalorização de 20% sobre o salário mínimo nacional e desde que haja uma comprovada aplicação útil do capital de remição.
 
-3. É permitida a remição das pensões correspondentes a desvalorizações superiores a 10 por cento e até 20 por cento, bem como das devidas aos sinistrados ou aos ascendentes, de montantes superiores a 2400$00 até 4800$00 anuais, havendo acordo entre as entidades responsáveis e os pensionistas, observando o condicionalismo do n.º 2 e desde que pelo menos 80 por cento do capital se destine:
+3 - Não são remíveis as pensões devidas a incapazes ou a afectados de doenças profissionais, bem como as fixadas ao abrigo do artigo 48.º, enquanto não for dada alta definitiva.
 
-a) A certificados de renda vitalícia, emitidos pela Junta do Crédito Público, que serão assentados em nome do pensionista;
+4 - As remições previstas no n.º 2 podem incidir apenas sobre parte da pensão, se assim for justificadamente requerido pelos interessados ou entre eles acordado.
 
-b) À construção ou aquisição de bens imóveis pelo pensionista ou ainda a ampliação ou beneficiação de bens dessa natureza que ele já possua;
+5 - Pode ser autorizado o pagamento em prestações da parte do capital a receber pelo pensionista, havendo acordo das partes e garantia do respectivo pagamento integral, pela forma que o juiz determinar.
 
-c) À compra de máquinas ou utensílios para exploração agrícola, piscatória ou de pequena indústria doméstica exercida pelo pensionista.
-
-4. Não são remíveis as pensões devidas a incapazes e aos afectados de doenças profissionais, bem como as fixadas ao abrigo do disposto no artigo 48.º, enquanto não for dada alta em definitivo.
-
-5. As remições facultativas podem ser autorizadas em relação sòmente à parte da pensão, se assim for requerido, com justificação, pelos interessados ou entre eles acordado, de harmonia com o disposto nos n.os 2 e 3.
-
-6. A parte do capital que sobejar, depois de satisfeitas as despesas derivadas do cumprimento do disposto no n.º 3, será entregue ao pensionista, na forma legal.
-
-7. Pode ser autorizado o pagamento em prestações da parte do capital a receber pelo pensionista, havendo acordo das partes e garantia do respectivo pagamento integral, pela forma que o juiz determinar.
-
-8. Salvo o disposto no n.º 3 sobre a aplicação de 80 por cento do capital, as remições serão efectuadas mediante certificados de aforro.
+> Alterado pelo/a [Decreto-Lei n.º 459/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/459-1979-367047), publicado em 1979-11-23.

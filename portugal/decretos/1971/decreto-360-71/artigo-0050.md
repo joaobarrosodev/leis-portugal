@@ -1,7 +1,7 @@
-###### Artigo 50.º — (Limites da retribuição-base)
+###### Artigo 50.º — Limites da retribuição-base
 
-1. Na retribuição-base diária sòmente se atenderá a 50 por cento da parte excedente a 100$00.
+1 - Relativamente a todas as incapacidades temporárias e às permanentes inferiores a 50%, na retribuição base diária somente se atenderá a 70% da parte excedente a 1/30 do salário mínimo nacional.
 
-2. É de 300$00 o máximo da retribuição-base diária.
+2 - Em relação às pensões devidas por incapacidades permanentes iguais ou superiores a 50%, ou por morte, na retribuição base diária apenas se atenderá a 80% da parte excedente a 1/30 do salário mínimo nacional.
 
-3. O disposto nos números anteriores não invalida a transferência facultativa da responsabilidade assumida pelas entidades patronais quanto a retribuições-base mais elevadas.
+> Alterado pelo/a [Decreto-Lei n.º 459/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/459-1979-367047), publicado em 1979-11-23.
