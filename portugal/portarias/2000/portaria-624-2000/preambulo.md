@@ -22,7 +22,9 @@ Autorização de funcionamento
 
 Número máximo de alunos
 
-O número de novos alunos a admitir anualmente não pode exceder 35.
+O número máximo de novos alunos a admitir anualmente não pode exceder 60.
+
+> Alterado pelo/a [Portaria n.º 1462/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1462-2004-212212), publicado em 2004-12-11.
 
 3.º
 
