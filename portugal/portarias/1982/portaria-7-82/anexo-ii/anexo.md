@@ -20,7 +20,9 @@ Total ... 16
 
 a) Filologia Românica;
 
-b) Línguas e Literaturas Modernas, variante de Estudos Portugueses;
+b) Línguas e Literaturas Modernas, variantes com estudos portugueses;
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-600161), publicado em 1982-02-19.
 
 c) Línguas e Literaturas Clássicas, variante de Estudos Clássicos e Portugueses.
 
