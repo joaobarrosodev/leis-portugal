@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-11-25 | Decreto n.º 49417 |
+| 1973-08-09 | leis-portugal (ato por identificar) |
