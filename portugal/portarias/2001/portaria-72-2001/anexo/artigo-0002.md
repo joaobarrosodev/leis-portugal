@@ -1,0 +1,3 @@
+###### Artigo 2.º — Âmbito territorial de aplicação
+
+O regime de apoios previsto neste Regulamento aplica-se nos concelhos de Castelo Branco (freguesias de Almaceda, Santo André das Tojeiras, São Vicente da Beira e Sarzedas), Fundão (freguesias de Barroca, Bogas de Baixo, Bogas de Cima, Janeiro de Cima e Silvares), Oleiros, Proença-a-Nova, Sertã, Vila de Rei, Vila Velha de Ródão (freguesias de Fratel, Sarnadas do Ródão e Vila Velha de Ródão), Arganil, Góis, Lousã, Miranda do Corvo, Pampilhosa da Serra, Penela, Tábua, Vila Nova de Poiares, Alvaiázere, Ansião, Castanheira de Pêra, Figueiró dos Vinhos, Pedrógão Grande e Mação.
