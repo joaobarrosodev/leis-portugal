@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Batepé Novo», «Batepé Velho» e «Serra de Portas», sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo, com uma área de 676,0750 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 10 de Abril de 1994, à Associação de Caçadores de Batepé (registo no Instituto Florestal n.º 2.315.88), com sede em Reguengo do Fetal, Batalha, a zona de caça associativa das Herdades de Batepé Novo e Batepé Velho (processo n.º 43 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 10 de Abril de 1995, à Associação de Caçadores de Batepé (registo no Instituto Florestal n.º 2.315.88), com sede em Reguengo do Fetal, Batalha, a zona de caça associativa das Herdades de Batepé Novo e Batepé Velho (processo n.º 43 do Instituto Florestal).
+
+> Alterado pelo/a [Portaria n.º 348/94](https://diariodarepublica.pt/dr/detalhe/portaria/348-1994-301598), publicado em 1994-06-01.
 
 3.º A Associação de Caçadores de Batepé, entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegética aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
