@@ -5,3 +5,5 @@
 2 - Após determinação do valor reavaliado de cada elemento ou grupo homogéneo de elementos do activo imobilizado corpóreo, nos termos do n.º 1 deste artigo, o valor acumulado das respectivas reintegrações será também corrigido pela aplicação do coeficiente usado para actualização do valor de aquisição.
 
 3 - Para efeitos do presente diploma, entende-se por valor de aquisição o definido no § 1.º do n.º 3.º da Portaria n.º 21867, de 12 de Fevereiro de 1966.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 25/1979, Série I de 1979-01-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-392623), em vigor a partir de 1979-01-30
