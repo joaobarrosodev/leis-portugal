@@ -6,8 +6,10 @@ a) Duplicado das declarações para efeitos fiscais tempestivamente apresentadas
 
 b) Cópia autenticada dos mapas do pessoal das empresas em que o interessado tenha exercido a actividade, desde que tempestivamente apresentados aos serviços oficiais competentes;
 
-c) Certidão de sentença ou de acto de conciliação referentes a litígio sobre a relação laboral subjacente;
+c) Certidão de sentença ou de auto de conciliação referentes a litígio sobre a relação laboral subjacente;
 
 d) Certidão de decisão de processo administrativo gracioso, a decorrer no âmbito das instituições, que aprecie outros meios de prova.
 
 2 - Enquanto não se encontrar regulamentado o processo a que se refere a alínea d) do n.º 1, compete às instituições estabelecer os procedimentos administrativos adequados à tomada de decisão.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-261944), publicado em 1989-12-30.
