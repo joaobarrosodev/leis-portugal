@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-04-10 | Decreto-Lei n.º 151/70 |
+| 1971-03-20 | leis-portugal (ato por identificar) |
