@@ -1,0 +1,49 @@
+# Decreto-Lei n.º 86/2003
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Definição de parceria público-privada e âmbito de aplicação](artigo-0002.md)
+
+[Artigo 3.º — Prevalência](artigo-0003.md)
+
+[Artigo 4.º — Fins](artigo-0004.md)
+
+[Artigo 5.º — Repartição de responsabilidades](artigo-0005.md)
+
+[Artigo 6.º — Pressupostos](artigo-0006.md)
+
+[Artigo 7.º — Partilha de riscos](artigo-0007.md)
+
+### Capítulo II — Avaliação das parcerias
+
+[Artigo 8.º — Preparação e estudo de parcerias](artigo-0008.md)
+
+[Artigo 9.º — Comissão de avaliação das propostas](artigo-0009.md)
+
+[Artigo 10.º — Lançamento da parceria](artigo-0010.md)
+
+[Artigo 11.º — Adjudicação e reserva de não atribuição](artigo-0011.md)
+
+### Capítulo III — Fiscalização e acompanhamento das parcerias
+
+[Artigo 12.º — Fiscalização das parcerias](artigo-0012.md)
+
+[Artigo 13.º — Acompanhamento global das parcerias](artigo-0013.md)
+
+[Artigo 14.º — Alterações das parcerias](artigo-0014.md)
+
+### Capítulo IV — Disposições finais
+
+[Artigo 15.º — Delegação e subdelegação](artigo-0015.md)
+
+[Artigo 16.º — Aplicação imediata](artigo-0016.md)
+
+[Artigo 17.º — Alteração ao Decreto-Lei n.º 185/2002, de 20 de Agosto](artigo-0017.md)
+
+[Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Artigo 19.º — Entrada em vigor](artigo-0019.md)
