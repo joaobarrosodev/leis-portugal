@@ -18,6 +18,8 @@
 
 [Artigo 3.º](regulamento-geral-das-edificacoes-urbanas/artigo-0003.md)
 
+[Artigo 3.º-A](regulamento-geral-das-edificacoes-urbanas/artigo-0003-a.md)
+
 [Artigo 4.º](regulamento-geral-das-edificacoes-urbanas/artigo-0004.md)
 
 [Artigo 5.º](regulamento-geral-das-edificacoes-urbanas/artigo-0005.md)

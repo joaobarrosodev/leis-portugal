@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1951-08-07 | Decreto-Lei n.º 38382 |
 | 1962-04-05 | Decreto-Lei n.º 44258 |
+| 1963-05-18 | Decreto-Lei n.º 45027 |
