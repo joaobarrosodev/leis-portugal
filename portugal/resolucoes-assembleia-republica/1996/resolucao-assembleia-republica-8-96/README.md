@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-02-17 | Resolução da Assembleia da República n.º 8/96 |
+| 1996-03-08 | Declaração de Rectificação n.º 4/96 |
