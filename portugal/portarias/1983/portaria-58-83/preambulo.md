@@ -4,45 +4,25 @@ O Regulamento dos Concursos para os Graus e Lugares dos Quadros de Pessoal da Ca
 
 Manda o Governo da República Portuguesa, pelo Ministro dos Assuntos Sociais, aprovar as seguintes alterações à [Portaria n.º 1103/82](https://diariodarepublica.pt/dr/detalhe/portaria/1103-1982-380121), de 23 de Novembro:
 
-1.º O artigo 10.º do Regulamento dos Concursos para os Graus e Lugares do Quadro de Pessoal da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 1103/82](https://diariodarepublica.pt/dr/detalhe/portaria/1103-1982-380121), de 23 de Novembro, passa a ter a seguinte redacção:
+1.º - (Revogado.)
 
-Art. 10.º Podem concorrer ao concurso referido no artigo 9.º:
+> Revogado pelo/a [Portaria n.º 599/84](https://diariodarepublica.pt/dr/detalhe/portaria/599-1984-382418), publicado em 1984-08-11, com efeitos a partir de 1984-08-12.
 
-a) Os médicos habilitados com o grau de assistente hospitalar;
+2.º - (Revogado.)
 
-b) Os médicos que, ocupando já um lugar de assistente hospitalar, o queiram fazer para fins curriculares;
+3.º - (Revogado.)
 
-c) Os médicos cujo currículo seja considerado equiparável ao grau de assistente hospitalar por despacho do Ministro dos Assuntos Sociais, sob parecer favorável de uma comissão técnica.
+4.º - (Revogado.)
 
-2.º É eliminado o n.º 2 do artigo 12.º do referido Regulamento.
+5.º - (Revogado.)
 
-3.º O n.º 2 do artigo 14.º passa a ter a seguinte redacção:
+6.º - (Revogado.)
 
-2 - As decisões são tomadas por maioria.
+7.º - (Revogado.)
 
-4.º A este mesmo artigo é acrescentado um n.º 4, com a seguinte redacção:
+8.º - (Revogado.)
 
-4 - No caso de impossibilidade da constituição dos júris segundo o estipulado no n.º 1, a comissão inter-hospitalar da zona nomeará elementos estranhos ao estabelecimento sob proposta do seu director, obedecendo aos mesmos critérios.
-
-5.º O n.º 4 do artigo 16.º passa a ter a seguinte redacção:
-
-4 - Aplica-se a este concurso curricular o disposto no artigo 18.º deste Regulamento.
-
-6.º É revogado o n.º 8 do artigo 17.º
-
-7.º O artigo 30.º passa a ter a seguinte redacção:
-
-Art. 30.º Podem concorrer ao concurso referido no artigo anterior:
-
-a) Os médicos com o grau de assistente hospitalar há mais de 5 anos, desde que tenham sido aprovados em, pelo menos, 2 concursos públicos com provas práticas eliminatórias;
-
-b) Os médicos que, à data da publicação do [Decreto-Lei n.º 310/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295), de 3 de Agosto, ocupem lugares da carreira como especialistas há, pelo menos, 3 anos, desde que tenham sido aprovados em, pelo menos, 2 concursos públicos com provas práticas eliminatórias.
-
-c) Os médicos cujo currículo seja considerado equiparável ao nível definido na alínea a) do presente artigo, por despacho do Ministro dos Assuntos Sociais, sob parecer favorável da direcção médica de um hospital central e da Direcção-Geral dos Hospitais.
-
-8.º O n.º 2 do artigo 46.º passa a ter a seguinte redacção:
-
-2 - As decisões são tomadas por maioria.
+> Alterado pelo/a [Portaria n.º 231/86](https://diariodarepublica.pt/dr/detalhe/portaria/231-1986-227047), publicado em 1986-05-21.
 
 9.º O n.º 1 do artigo 54.º passa a ter a seguinte redacção:
 
