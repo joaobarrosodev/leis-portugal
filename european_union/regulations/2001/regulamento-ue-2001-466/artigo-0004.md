@@ -6,7 +6,7 @@
 
 a) Misturar produtos conformes com os teores máximos fixados no anexo I com produtos não conformes, ou misturar produtos a submeter a um tratamento de triagem ou a outros métodos físicos com produtos destinados ao consumo humano directo ou como ingrediente de géneros alimentícios;
 
-b) Utilizar produtos não conformes com os teores máximos estabelecidos nos pontos 2.1.1.1, 2.1.2.1[**►M4**](http://publications.europa.eu/resource/celex/32002R0472), 2.1.3, 2.1.4, 2.2.1 e 2.2.2**◄** do anexo I como ingredientes no fabrico de outros géneros alimentícios;
+b) Utilizar produtos não conformes com os teores máximos estabelecidos nos pontos 2.1.1.1, 2.1.2.1[**►M4**](http://publications.europa.eu/resource/celex/32002R0472), 2.1.3, 2.1.4, 2.2.1[**►M14**](http://publications.europa.eu/resource/celex/32005R0123), 2.2.2, 2.2.3, 2.2.4 e 2.2.5**◄** **◄** do anexo I como ingredientes no fabrico de outros géneros alimentícios;
 
 c) Descontaminar produtos por meio de tratamentos químicos.
 

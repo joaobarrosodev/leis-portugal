@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-03-16 | Regulamento (CE) n.° 466/2001 da Comissão, de 8 de Março de 2001 |
 | 2004-11-01 | REGULAMENTO (CE) N. o 2375/2001 e mais 12 atos |
+| 2005-04-01 | REGULAMENTO (CE) N. o 78/2005 e mais 2 atos |
