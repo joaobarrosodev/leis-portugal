@@ -36,7 +36,7 @@ d) Ser possível a recuperação para o cumprimento de funções docentes no pra
 
 6.º A possibilidade de recuperação dentro do prazo a que se refere a alínea d) do n.º 2 deve constar do relatório da primeira junta médica a que o docente se apresenta no âmbito da presente portaria.
 
-7.º A apresentação à junta médica tem lugar por iniciativa do docente mediante requerimento dirigido ao director regional de educação respectivo até 15 de Abril do ano escolar anterior ao que respeita salvo se, por motivos atendíveis, não puder ser respeitada.
+7.º A apresentação à junta médica tem lugar por iniciativa do docente, mediante requerimento dirigido ao director regional de educação respectivo até 15 de Maio do ano escolar anterior ao que respeita, salvo se, por motivos atendíveis, não puder ser respeitado.
 
 8.º Com o requerimento a que se refere o número anterior deve ser apresentada declaração médica relativamente ao disposto nos n.os 3.º e 4.º da presente portaria.
 
@@ -89,3 +89,5 @@ b) Apresentar-se junto daquela com os elementos solicitados.
 30.º A presente portaria entra em vigor no dia seguinte à publicação.
 
 31.º São revogadas as Portarias n.os 622-B/92, de 30 de Junho, e 524/93, de 15 de Maio.
+
+> Alterado pelo/a [Portaria n.º 313-A/2001 - Diário da República n.º 76/2001, 1º Suplemento, Série I-B de 2001-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/313-a-2001-151933), em vigor a partir de 2001-03-30
