@@ -8,8 +8,10 @@
 
 4 - A aquisição do lote far-se-á nos termos e condições a fixar em resolução do Conselho de Ministros.
 
-5 - Nenhuma entidade singular ou colectiva portuguesa ou estrangeira poderá adquirir ao abrigo dos números anteriores mais de 3% do capital da Sociedade.
+5 - Nenhuma entidade singular ou colectiva portuguesa ou estrangeira poderá adquirir ao abrigo dos n.os 1, 2 e 3 mais de 3% do capital da Sociedade.
 
 6 - As propostas de aquisição em condições de serem satisfeitas serão reduzidas à quantidade fixada no número anterior, se a excederem.
 
 7 - Nos 15 dias seguintes ao termo do processo de reprivatização a Sociedade publicará, nos termos prescritos para os anúncios sociais pelo artigo 167.º do Código das Sociedades Comerciais, a lista dos seus accionistas, com indicação da quantidade de acções de que cada um é titular.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 76/91 - Diário da República n.º 99/1991, 1º Suplemento, Série I-A de 1991-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/76-1991-185155), em vigor a partir de 1991-04-30
