@@ -6,10 +6,12 @@
 
 a) Na alínea a) do n.º 2 do artigo 123.º, relativamente aos aspirantes milicianos ou das reservas naval e marítima e ao pessoal que frequente qualquer curso de preparação para oficial miliciano ou das mesmas reservas;
 
-b) Na alínea b) do mesmo número, quanto ao pessoal que frequente qualquer curso de alistamento de sargento dos quadros permanentes ou de preparação para sargento miliciano ou das reservas referidas;
+b) Na alínea b) do mesmo número, quanto ao pessoal que frequenta qualquer curso de alistamento de sargentos dos quadros permanentes ou de preparação para sargentos milicianos ou das reservas referidas ou ainda que frequente qualquer curso comum de preparação e selecção para o curso de oficiais ou de sargentos milicianos.
 
 c) No n.º 1 do citado artigo, para os demais militares.
 
 3. Os interessados não estão sujeitos ao pagamento de quotas relativamente ao tempo de serviço contado, nem ao de indemnizações que sejam inerentes a alterações de vencimentos.
 
 4. Para efeitos de cálculo do grau de desvalorização, atender-se-á à função militar do interessado se não puder averigua-se a sua profissão civil.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 182/84 - Diário da República n.º 123/1984, Série I de 1984-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1984-384381)
