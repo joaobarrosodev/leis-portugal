@@ -1,0 +1,9 @@
+###### Artigo 1.º — Objectivos
+
+1 - O presente diploma procede à revisão da transposição para o direito interno das seguintes directivas comunitárias:
+
+a) Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0409" title="Link para Directiva da Comunidade Europeia">79/409/CEE</a>, do Conselho, de 2 de Abril (directiva aves), alterada pelas Directivas n.os <a href="eurlex.asp?ano=1991&id=391L0244" title="Link para Directiva da Comunidade Europeia">91/244/CEE</a>, da Comissão, de 6 de Março, <a href="eurlex.asp?ano=1994&id=394L0024" title="Link para Directiva da Comunidade Europeia">94/24/CE</a>, do Conselho, de 8 de Junho, e <a href="eurlex.asp?ano=1997&id=397L0049" title="Link para Directiva da Comunidade Europeia">97/49/CE</a>, da Comissão, de 29 de Junho;
+
+b) Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0043" title="Link para Directiva da Comunidade Europeia">92/43/CEE</a>, do Conselho, de 21 de Maio (directiva habitats), com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0062" title="Link para Directiva da Comunidade Europeia">97/62/CE</a>, do Conselho, de 27 de Outubro.
+
+2 - São objectivos deste diploma contribuir para assegurar a biodiversidade, através da conservação e do restabelecimento dos habitats naturais e da flora e fauna selvagens num estado de conservação favorável no território nacional, tendo em conta as exigências económicas, sociais e culturais, bem como as particularidades regionais e locais.
