@@ -1,0 +1,17 @@
+###### Artigo 50.º — Dispensa de notificação prévia
+
+1 - Não há lugar a notificação prévia do procedimento de inspecção quando:
+
+a) O procedimento vise apenas a consulta, recolha ou cruzamento de documentos destinados à confirmação da situação tributária do sujeito passivo ou obrigado tributário;
+
+b) O fundamento do procedimento for participação ou denúncia efectuada nos termos legais e estas contiverem indícios de fraude fiscal;
+
+c) O objecto do procedimento for a inventariação de bens ou valores em caixa, testes por amostragem ou quaisquer actos necessários e urgentes para aquisição e conservação da prova;
+
+d) O procedimento consistir no controlo dos bens em circulação e da posse dos respectivos documentos de transporte;
+
+e) O procedimento se destine a averiguar o exercício de actividade por sujeitos passivos não registados;
+
+f) A notificação antecipada do início do procedimento de inspecção for, por qualquer outro motivo excepcional devidamente fundamentado pela administração tributária, susceptível de comprometer o seu êxito.
+
+2 - Nos casos referidos no número anterior, a carta-aviso e o anexo do folheto são entregues no momento da prática dos actos de inspecção.
