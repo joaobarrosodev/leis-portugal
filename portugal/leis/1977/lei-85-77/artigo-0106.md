@@ -1,4 +1,4 @@
-###### ARTIGO 106.º — (Medida da pena)
+###### Artigo 106.º — (Medida da pena)
 
 1. Na aplicação das penas atende-se ao grau de culpa do agente, à sua personalidade e às circunstâncias que militem contra ou a seu favor.
 

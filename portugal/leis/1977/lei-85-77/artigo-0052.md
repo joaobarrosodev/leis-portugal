@@ -1,4 +1,4 @@
-###### ARTIGO 52.º — (Natureza das comissões)
+###### Artigo 52.º — (Natureza das comissões)
 
 1. As comissões de serviço podem ser ordinárias ou eventuais.
 

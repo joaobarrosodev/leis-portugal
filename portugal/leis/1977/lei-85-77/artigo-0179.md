@@ -1,4 +1,4 @@
-###### ARTIGO 179.º — (Requisitos da petição)
+###### Artigo 179.º — (Requisitos da petição)
 
 1. A petição deve referir a deliberação ou decisão de que se recorre, os fundamentos de facto e de direito, a indicação e o requerimento de citação dos interessados que possam ser directamente prejudicados pela procedência do recurso, com menção das suas residências, quando conhecidas, e a formulação clara e precisa do pedido.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 63.º — (Aposentação)
+###### Artigo 63.º — (Aposentação)
 
 1. A aposentação dos magistrados judiciais rege-se pelas disposições legais que regulam a aposentação na função pública.
 

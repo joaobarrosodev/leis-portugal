@@ -1,4 +1,4 @@
-###### ARTIGO 162.º — (Inspectores e secretários de inspecção)
+###### Artigo 162.º — (Inspectores e secretários de inspecção)
 
 1. Os inspectores judiciais são nomeados em comissão de serviço de entre juízes de relação ou juízes de direito.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 168.º — (Serviços de documentação e relações públicas)
+###### Artigo 168.º — (Serviços de documentação e relações públicas)
 
 1. Os serviços de documentação e relações públicas constituem uma divisão e compete-lhes:
 

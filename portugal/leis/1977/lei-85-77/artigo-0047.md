@@ -1,4 +1,4 @@
-###### ARTIGO 47.º — (Provimento de vagas)
+###### Artigo 47.º — (Provimento de vagas)
 
 1. O provimento de vagas de juízes de relação faz-se por promoção de juízes de direito com classificação não inferior a Bom.
 

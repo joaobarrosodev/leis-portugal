@@ -1,4 +1,4 @@
-###### ARTIGO 182.º — (Citação dos interessados)
+###### Artigo 182.º — (Citação dos interessados)
 
 1. Recebida a resposta do Conselho Superior da Magistratura ou decorrido o prazo a isso destinado, o relator ordenará a citação dos interessados referidos no n.º 1 do artigo 179.º para responderem no prazo mencionado no n.º 1 do artigo anterior.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 51.º — (Autorização para comissões de serviço)
+###### Artigo 51.º — (Autorização para comissões de serviço)
 
 1. Os juízes em exercício não podem ser nomeados para comissões de serviço estranhas à actividade judicial sem autorização do Conselho Superior da Magistratura.
 

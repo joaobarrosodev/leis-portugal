@@ -1,4 +1,4 @@
-###### ARTIGO 184.º — (Julgamento)
+###### Artigo 184.º — (Julgamento)
 
 1. Decorridos os prazos mencionados no artigo anterior, o processo é concluso ao relator, que poderá requisitar os documentos que considere necessários ou notificar as partes para os apresentarem.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 29.º — (Despesas de deslocação)
+###### Artigo 29.º — (Despesas de deslocação)
 
 1. Quando promovidos, transferidos ou colocados por motivo de natureza não disciplinar, os magistrados judiciais têm direito ao reembolso das despesas resultantes da deslocação em viatura própria ou em primeira classe de qualquer transporte público.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 58.º — (Requisitos e prazo da posse)
+###### Artigo 58.º — (Requisitos e prazo da posse)
 
 1. A posse deve ser tomada pessoalmente e no lugar onde o magistrado judicial vai exercer funções.
 

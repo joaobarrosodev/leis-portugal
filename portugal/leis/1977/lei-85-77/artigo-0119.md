@@ -1,4 +1,4 @@
-###### ARTIGO 119.º — (Número de testemunhas na fase de instrução)
+###### Artigo 119.º — (Número de testemunhas na fase de instrução)
 
 1. Na fase de instrução não há limite para o número de testemunhas.
 

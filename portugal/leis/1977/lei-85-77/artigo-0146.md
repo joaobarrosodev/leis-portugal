@@ -1,4 +1,4 @@
-###### ARTIGO 146.º — (Comissão de eleições)
+###### Artigo 146.º — (Comissão de eleições)
 
 1. A fiscalização da regularidade dos actos eleitorais e o apuramento final da votação competem a uma comissão de eleições.
 

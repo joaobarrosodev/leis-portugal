@@ -1,4 +1,4 @@
-###### ARTIGO 54.º — (Comissões de natureza judicial)
+###### Artigo 54.º — (Comissões de natureza judicial)
 
 Consideram-se comissões de serviço de natureza judicial as respeitantes aos cargos de:
 

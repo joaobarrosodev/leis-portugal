@@ -1,4 +1,4 @@
-###### ARTIGO 130.º — (Presunção da intenção de abandono)
+###### Artigo 130.º — (Presunção da intenção de abandono)
 
 1. A ausência injustificada do lugar durante trinta dias úteis seguidos constitui presunção de abandono.
 

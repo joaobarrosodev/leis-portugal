@@ -1,3 +1,3 @@
-###### ARTIGO 197.º — (Providências orçamentais)
+###### Artigo 197.º — (Providências orçamentais)
 
 O Governo fica autorizado a adoptar as providências orçamentais necessárias à execução do presente diploma.

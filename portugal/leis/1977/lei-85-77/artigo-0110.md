@@ -1,3 +1,3 @@
-###### ARTIGO 110.º — (Circunstâncias atenuantes)
+###### Artigo 110.º — (Circunstâncias atenuantes)
 
 São circunstâncias atenuantes as que diminuam a culpabilidade do arguido.

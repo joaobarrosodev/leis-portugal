@@ -1,4 +1,4 @@
-###### ARTIGO 81.º — (Autonomia da jurisdição disciplinar)
+###### Artigo 81.º — (Autonomia da jurisdição disciplinar)
 
 1. O procedimento disciplinar é independente do procedimento criminal.
 

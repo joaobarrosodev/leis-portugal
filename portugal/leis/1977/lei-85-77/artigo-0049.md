@@ -1,4 +1,4 @@
-###### ARTIGO 49.º — (Provimento de vagas)
+###### Artigo 49.º — (Provimento de vagas)
 
 1. Podem ser nomeados juízes do Supremo Tribunal de Justiça juízes de relação, magistrados do Ministério Público professores universitários de direito e advogados.
 

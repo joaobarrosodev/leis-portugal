@@ -1,4 +1,4 @@
-###### ARTIGO 145.º — (Forma de eleição)
+###### Artigo 145.º — (Forma de eleição)
 
 1. A eleição dos membros a que se referem as alíneas c) e d) do artigo 140.º é efectuada mediante listas elaboradas por organizações sindicais de magistrados judiciais e de funcionários de justiça, respectivamente, ou por um mínimo de vinte eleitores e terá lugar dentro dos trinta dias anteriores à cessação dos cargos ou nos primeiros sessenta posteriores à ocorrência da vagatura.
 

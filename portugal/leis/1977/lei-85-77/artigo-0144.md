@@ -1,4 +1,4 @@
-###### ARTIGO 144.º — (Sistema eleitoral)
+###### Artigo 144.º — (Sistema eleitoral)
 
 1. Os membros referidos na alínea a) do n.º 3 do artigo 140.º são designados nos termos do Regimento da Assembleia da República.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 114.º — (Processo disciplinar)
+###### Artigo 114.º — (Processo disciplinar)
 
 1. O processo disciplinar é o meio de efectivar a responsabilidade disciplinar.
 

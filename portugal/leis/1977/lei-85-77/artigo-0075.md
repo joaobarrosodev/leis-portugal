@@ -1,4 +1,4 @@
-###### ARTIGO 75.º — (Disponibilidade)
+###### Artigo 75.º — (Disponibilidade)
 
 1. Consideram-se na situação de disponibilidade os magistrados que aguardem colocação em vaga da sua categoria:
 

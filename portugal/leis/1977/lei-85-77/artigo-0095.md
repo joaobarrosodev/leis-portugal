@@ -1,4 +1,4 @@
-###### ARTIGO 95.º — (Pena de suspensão)
+###### Artigo 95.º — (Pena de suspensão)
 
 A pena de suspensão implica:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 187.º — (Recrutamento e formação de magistrados)
+###### Artigo 187.º — (Recrutamento e formação de magistrados)
 
 1. Até à entrada em funcionamento do Centro de Estudos Judiciários, o recrutamento e a formação dos magistrados judiciais são regulados pelo [Decreto-Lei n.º 102/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1977-350351), de 21 de Março, e normas complementares, com as ressalvas constantes dos números seguintes.
 

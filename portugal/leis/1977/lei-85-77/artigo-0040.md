@@ -1,4 +1,4 @@
-###### ARTIGO 40.º — (Requisitos para o ingresso no cargo)
+###### Artigo 40.º — (Requisitos para o ingresso no cargo)
 
 São requisitos para exercer as funções de juiz de direito:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 42.º — (Primeira nomeação)
+###### Artigo 42.º — (Primeira nomeação)
 
 1. Os juízes de direito são nomeados segundo a graduação obtida nos respectivos cursos ou estágios de ingresso.
 

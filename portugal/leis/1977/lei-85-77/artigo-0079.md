@@ -1,4 +1,4 @@
-###### ARTIGO 79.º — (Prescrição)
+###### Artigo 79.º — (Prescrição)
 
 1. O procedimento disciplinar prescreve passados cinco anos contados da data em que a infracção se tiver consumado.
 

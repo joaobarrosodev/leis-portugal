@@ -1,4 +1,4 @@
-###### ARTIGO 82.º — (Penas disciplinares aplicadas em processo penal)
+###### Artigo 82.º — (Penas disciplinares aplicadas em processo penal)
 
 1. As penas acessórias de natureza disciplinar impostas em processo penal são imediatamente executadas, sem prejuízo da aplicação de pena disciplinar mais grave em processo disciplinar.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Função da magistratura judicial)
+###### Artigo 3.º — (Função da magistratura judicial)
 
 1. É função da magistratura judicial administrar a justiça de acordo com as fontes a que, segundo a lei, deva recorrer e fazer executar as suas decisões.
 

@@ -1,3 +1,3 @@
-###### ARTIGO 87.º — (Pena de multa)
+###### Artigo 87.º — (Pena de multa)
 
 A pena de multa consiste no desconto no vencimento do magistrado da importância correspondente.

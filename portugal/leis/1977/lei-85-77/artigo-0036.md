@@ -1,4 +1,4 @@
-###### ARTIGO 36.º — (Periodicidade das classificações)
+###### Artigo 36.º — (Periodicidade das classificações)
 
 1. Os juízes de direito são classificados, pelo menos, de três em três anos.
 

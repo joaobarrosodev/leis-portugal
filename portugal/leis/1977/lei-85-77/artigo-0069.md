@@ -1,4 +1,4 @@
-###### ARTIGO 69.º — (Tempo de serviço que não conta para a antiguidade)
+###### Artigo 69.º — (Tempo de serviço que não conta para a antiguidade)
 
 Não se conta para efeito de antiguidade:
 

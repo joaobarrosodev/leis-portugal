@@ -1,4 +1,4 @@
-###### ARTIGO 180.º — (Questões prévias)
+###### Artigo 180.º — (Questões prévias)
 
 1. Distribuído o recurso e efectuado o necessário preparo, irão os autos com vista ao Ministério Público por cinco dias, sendo em seguida conclusos ao. relator.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 116.º — (Natureza confidencial do processo disciplinar)
+###### Artigo 116.º — (Natureza confidencial do processo disciplinar)
 
 1. O processo disciplinar é de natureza confidencial.
 

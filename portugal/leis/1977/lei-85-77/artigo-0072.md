@@ -1,4 +1,4 @@
-###### ARTIGO 72.º — (Reclamações)
+###### Artigo 72.º — (Reclamações)
 
 1. Os magistrados que se considerem lesados pela graduação constante da lista de antiguidade podem reclamar, no prazo de sessenta dias, em requerimento isento de selo, dirigido ao Conselho Superior da Magistratura, acompanhado de tantos duplicados quantos os magistrados a quem a reclamação possa prejudicar.
 

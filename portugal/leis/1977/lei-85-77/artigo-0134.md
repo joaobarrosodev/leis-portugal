@@ -1,4 +1,4 @@
-###### ARTIGO 134.º — (Procedência da revisão)
+###### Artigo 134.º — (Procedência da revisão)
 
 1. Se o pedido de revisão for julgado procedente, revogar-se-á ou alterar-se-á a decisão proferida no processo revisto.
 

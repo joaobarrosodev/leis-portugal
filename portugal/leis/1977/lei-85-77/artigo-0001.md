@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Âmbito de aplicação)
+###### Artigo 1.º — (Âmbito de aplicação)
 
 1. Os juízes dos tribunais judiciais formam um corpo único e regem-se por este Estatuto.
 

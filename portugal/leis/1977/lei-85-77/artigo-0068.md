@@ -1,4 +1,4 @@
-###### ARTIGO 68.º — (Tempo de serviço para a antiguidade)
+###### Artigo 68.º — (Tempo de serviço para a antiguidade)
 
 Para efeito de antiguidade não é descontado:
 

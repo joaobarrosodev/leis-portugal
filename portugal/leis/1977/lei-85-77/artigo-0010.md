@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Domicílio necessário)
+###### Artigo 10.º — (Domicílio necessário)
 
 1. Os magistrados judiciais têm domicílio necessário na sede do tribunal onde exercem funções, podendo, todavia, residir em qualquer ponto da circunscrição judicial, desde que eficazmente servido por transporte público regular.
 

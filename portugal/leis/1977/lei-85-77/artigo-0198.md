@@ -1,4 +1,4 @@
-###### ARTIGO 198.º — (Entrada em vigor)
+###### Artigo 198.º — (Entrada em vigor)
 
 1. As normas constantes dos capítulos X e XI entram em vigor trinta dias após a designação prevista na alínea a) do n.º 3 do artigo 140.º, a qual terá lugar dentro dos sessenta dias posteriores à publicação do decreto.
 

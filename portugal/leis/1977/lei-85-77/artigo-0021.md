@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Direito a casa mobilada)
+###### Artigo 21.º — (Direito a casa mobilada)
 
 1. Os magistrados judiciais têm direito a casa mobilada, para sua habitação na sede do tribunal, fornecida pelo Estado, mediante o pagamento de uma renda que não deve exceder um oitavo dos vencimentos orçamentados.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Títulos e relações entre os magistrados)
+###### Artigo 24.º — (Títulos e relações entre os magistrados)
 
 1. Os juízes do Supremo Tribunal de Justiça têm o título de conselheiro e os das relações o de desembargador.
 

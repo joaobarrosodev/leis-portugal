@@ -1,4 +1,4 @@
-###### ARTIGO 71.º — (Lista de antiguidade)
+###### Artigo 71.º — (Lista de antiguidade)
 
 1. A lista de antiguidade dos magistrados judiciais é publicada anualmente no Boletim Oficial do Ministério da Justiça.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 132.º — (Processo)
+###### Artigo 132.º — (Processo)
 
 1. A revisão é requerida ao Conselho Superior da Magistratura pelo interessado.
 

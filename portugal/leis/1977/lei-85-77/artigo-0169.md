@@ -1,4 +1,4 @@
-###### ARTIGO 169.º — (Livros)
+###### Artigo 169.º — (Livros)
 
 É obrigatória a existência dos seguintes livros:
 

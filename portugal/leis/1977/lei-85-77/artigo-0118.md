@@ -1,4 +1,4 @@
-###### ARTIGO 118.º — (Prazo de instrução)
+###### Artigo 118.º — (Prazo de instrução)
 
 1. A instrução do processo disciplinar deve ultimar-se no prazo de trinta dias.
 

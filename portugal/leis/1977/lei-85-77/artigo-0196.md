@@ -1,4 +1,4 @@
-###### ARTIGO 196.º — (Magstrados oriundos do quadro do ultramar)
+###### Artigo 196.º — (Magstrados oriundos do quadro do ultramar)
 
 1. A antiguidade relativa dos magistrados oriundos do extinto quadro do ultramar e dos demais magistrados judiciais conta-se desde a data do ingresso na magistratura, quer se tenha realizado na magistratura judicial, quer na do Ministério Público, ficando os primeiros à esquerda dos magistrados não provenientes daquele quadro que tenham igual ou superior antiguidade e não hajam sofrido preterição de promoção.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 67.º — (Antiguidade na categoria)
+###### Artigo 67.º — (Antiguidade na categoria)
 
 1. A antiguidade dos magistrados na categoria conta-se desde a data da publicação do provimento no Diário da República.
 

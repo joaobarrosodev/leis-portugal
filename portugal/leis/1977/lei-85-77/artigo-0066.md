@@ -1,4 +1,4 @@
-###### ARTIGO 66.º — (Suspensão de funções)
+###### Artigo 66.º — (Suspensão de funções)
 
 Os magistrados judiciais suspendem as respectivas funções:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 50.º — (Nomeação de magistrados do Ministério Público)
+###### Artigo 50.º — (Nomeação de magistrados do Ministério Público)
 
 1. Podem ser nomeados juízes do Supremo Tribunal de Justiça os magistrados do Ministério Público em serviço nos tribunais superiores ou na Procuradoria-Geral da República.
 

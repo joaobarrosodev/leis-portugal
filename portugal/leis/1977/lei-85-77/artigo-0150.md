@@ -1,4 +1,4 @@
-###### ARTIGO 150.º — (Exercício dos cargos)
+###### Artigo 150.º — (Exercício dos cargos)
 
 1. Os cargos dos membros eleitos para o Conselho Superior da Magistratura referidos nas alíneas b), c) e d) do n.º 3 do artigo 140.º são exercidos por um período, não imediatamente renovável, de três anos.
 

@@ -1,3 +1,3 @@
-###### ARTIGO 94.º — (Pena de multa)
+###### Artigo 94.º — (Pena de multa)
 
 A pena de multa implica a perda de noventa dias de antiguidade.

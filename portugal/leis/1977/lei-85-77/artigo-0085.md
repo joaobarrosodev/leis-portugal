@@ -1,4 +1,4 @@
-###### ARTIGO 85.º — (Penas de advertência e censura)
+###### Artigo 85.º — (Penas de advertência e censura)
 
 1. As penas de advertência consistem em mero reparo pela irregularidade praticada.
 

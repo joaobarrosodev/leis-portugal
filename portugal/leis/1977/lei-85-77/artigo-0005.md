@@ -1,4 +1,4 @@
-###### ARTIGO 5.º — (Irresponsabilidade)
+###### Artigo 5.º — (Irresponsabilidade)
 
 1. Os juízes são irresponsáveis pelos seus julgamentos e decisões.
 

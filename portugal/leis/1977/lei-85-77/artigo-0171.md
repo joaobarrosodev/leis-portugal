@@ -1,4 +1,4 @@
-###### ARTIGO 171.º — (Disposição geral)
+###### Artigo 171.º — (Disposição geral)
 
 1. Pode reclamar ou recorrer quem tiver interesse directo, pessoal e legítimo na anulação da deliberação ou da decisão.
 

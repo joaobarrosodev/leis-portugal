@@ -1,4 +1,4 @@
-###### ARTIGO 128.º — (Nulidades e irregularidades)
+###### Artigo 128.º — (Nulidades e irregularidades)
 
 1. Constitui nulidade insuprível a falta de audiência do arguido.
 

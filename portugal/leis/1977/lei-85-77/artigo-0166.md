@@ -1,4 +1,4 @@
-###### ARTIGO 166.º — (Secção de expediente e arquivo)
+###### Artigo 166.º — (Secção de expediente e arquivo)
 
 1. Compete à secção de expediente e arquivo:
 

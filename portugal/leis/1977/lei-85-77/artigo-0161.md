@@ -1,4 +1,4 @@
-###### ARTIGO 161.º — (Competência)
+###### Artigo 161.º — (Competência)
 
 1. Compete aos serviços de inspecção facultar ao Conselho Superior da Magistratura o perfeito conhecimento do estado, necessidades e deficiências dos serviços judiciais, a fim de o habilitar a tomar as providências convenientes.
 

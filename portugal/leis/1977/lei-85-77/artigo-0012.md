@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Faltas)
+###### Artigo 12.º — (Faltas)
 
 1. Quando ocorra motivo imperioso, os magistrados judiciais podem ausentar-se, mediante autorização do Conselho Superior da Magistratura, por número de dias que não exceda três em cada mês e dez em cada ano.
 

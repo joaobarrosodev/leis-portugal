@@ -1,4 +1,4 @@
-###### ARTIGO 4.º — (Independência da magistratura judicial)
+###### Artigo 4.º — (Independência da magistratura judicial)
 
 1. Os juízes julgam apenas segundo a Constituição e a lei e não estão sujeitos a ordens ou instruções, salvo o dever de acatamento pelos tribunais inferiores das decisões proferidas, em via de recurso, pelos tribunais superiores.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 164.º — (Competência)
+###### Artigo 164.º — (Competência)
 
 Compete à secretaria do Conselho Superior da Magistratura:
 

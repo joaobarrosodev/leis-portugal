@@ -1,4 +1,4 @@
-###### ARTIGO 165.º — (Serviços administrativos)
+###### Artigo 165.º — (Serviços administrativos)
 
 Os serviços administrativos constituem uma repartição e compreendem as seguintes secções:
 

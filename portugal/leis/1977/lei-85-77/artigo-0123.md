@@ -1,4 +1,4 @@
-###### ARTIGO 123.º — (Nomeação de defensor)
+###### Artigo 123.º — (Nomeação de defensor)
 
 1. Se o arguido estiver impossibilitado de elaborar a defesa por motivo de ausência, doença, anomalia mental ou incapacidade física, o instrutor nomear-lhe-á defensor.
 

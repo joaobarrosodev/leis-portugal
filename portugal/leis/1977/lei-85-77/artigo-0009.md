@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Garantias da imparcialidade)
+###### Artigo 9.º — (Garantias da imparcialidade)
 
 Aos juízes de direito é vedado:
 

@@ -1,3 +1,3 @@
-###### ARTIGO 96.º — (Pena de inactividade)
+###### Artigo 96.º — (Pena de inactividade)
 
 A pena de inactividade produz os efeitos referidos no artigo anterior, sendo elevado para dois anos o período de impossibilidade de promoção.

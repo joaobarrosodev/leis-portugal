@@ -1,3 +1,3 @@
-###### ARTIGO 78.º — (Extinção da responsabilidade disciplinar)
+###### Artigo 78.º — (Extinção da responsabilidade disciplinar)
 
 A responsabilidade disciplinar extingue-se por morte, prescrição ou amnistia.

@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Direitos especiais dos magistrados judiciais)
+###### Artigo 19.º — (Direitos especiais dos magistrados judiciais)
 
 1. São direitos especiais dos magistrados judiciais:
 

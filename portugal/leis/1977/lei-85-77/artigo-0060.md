@@ -1,4 +1,4 @@
-###### ARTIGO 60.º — (Competência para conferir posse)
+###### Artigo 60.º — (Competência para conferir posse)
 
 1. Os magistrados judiciais tomam posse:
 

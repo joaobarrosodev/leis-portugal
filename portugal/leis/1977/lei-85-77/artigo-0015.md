@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Incompatibilidades)
+###### Artigo 15.º — (Incompatibilidades)
 
 1. É incompatível com o desempenho do cargo de magistrado judicial o exercício de qualquer outra função pública ou privada remunerada.
 

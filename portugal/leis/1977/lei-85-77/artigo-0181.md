@@ -1,4 +1,4 @@
-###### ARTIGO 181.º — (Resposta)
+###### Artigo 181.º — (Resposta)
 
 1. Quando o recurso deva prosseguir, o relator ordenará o envio de cópias ao Conselho Superior da Magistratura, a fim de responder no prazo de dez dias.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 105.º — (Aplicação das penas de aposentação compulsiva e de demissão)
+###### Artigo 105.º — (Aplicação das penas de aposentação compulsiva e de demissão)
 
 1. As penas de aposentação compulsiva e de demissão são aplicáveis quando os magistrados:
 

@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Proibição de actividades políticas)
+###### Artigo 13.º — (Proibição de actividades políticas)
 
 1. É vedada aos magistrados judiciais a prática de actividades político-partidárias de carácter público.
 

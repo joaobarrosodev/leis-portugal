@@ -1,4 +1,4 @@
-###### ARTIGO 34.º — (Critérios de classificação)
+###### Artigo 34.º — (Critérios de classificação)
 
 1. Na classificação dos juízes de direito deve atender-se ao modo como desempenham a função, à sua preparação técnica e à sua categoria intelectual e idoneidade cívica.
 

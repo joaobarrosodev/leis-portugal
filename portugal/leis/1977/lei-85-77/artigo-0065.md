@@ -1,4 +1,4 @@
-###### ARTIGO 65.º — (Cessação de funções)
+###### Artigo 65.º — (Cessação de funções)
 
 1. Os magistrados judiciais cessam funções:
 

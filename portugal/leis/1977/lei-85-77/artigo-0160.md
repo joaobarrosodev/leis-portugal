@@ -1,4 +1,4 @@
-###### ARTIGO 160.º — (Estrutura)
+###### Artigo 160.º — (Estrutura)
 
 1. Junto do Conselho Superior da Magistratura funcionam os serviços de inspecção.
 

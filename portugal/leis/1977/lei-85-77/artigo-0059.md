@@ -1,4 +1,4 @@
-###### ARTIGO 59.º — (Falta de posse)
+###### Artigo 59.º — (Falta de posse)
 
 1. Quando se tratar de primeira nomeação, a falta de posse dentro do prazo legal importa, sem dependência de qualquer formalidade, a anulação da nomeação e inabilita o faltoso para ser nomeado para o mesmo cargo durante dois anos.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — (Trajo profissional)
+###### Artigo 25.º — (Trajo profissional)
 
 1. No exercício das suas funções dentro dos tribunais e, quando o entendam, nas solenidades em que devam participar, os magistrados judiciais usam beca.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 84.º — (Escala de penas)
+###### Artigo 84.º — (Escala de penas)
 
 1. Os magistrados judiciais estão sujeitos às seguintes penas:
 
@@ -22,4 +22,4 @@ i) Demissão.
 
 2. À excepção da pena referida na alínea a) do número anterior, as penas são sempre registadas.
 
-3. As penas previstas nas alíneas a) e b) do número anterior podem ser aplicadas independentemente de processo, mediante simples audiência do arguido.
+3. As penas previstas nas alíneas a) e b) do n.º 1 podem ser aplicadas independentemente de processo, mediante simples audiência do arguido.

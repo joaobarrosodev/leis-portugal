@@ -1,4 +1,4 @@
-###### ARTIGO 167.º — (Secção de quadros da magistratura judicial)
+###### Artigo 167.º — (Secção de quadros da magistratura judicial)
 
 Compete à secção de quadros da magistratura judicial:
 
