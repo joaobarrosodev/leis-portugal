@@ -10,4 +10,8 @@
 
 5 - A ordenação na lista de antiguidade dos alferes mencionados no número anterior com a mesma antiguidade faz-se, em cada quadro, segundo a classificação final, resultante da média ponderada das classificações obtidas na licenciatura e no tirocínio, e, em igualdade de classificação final, de harmonia com o disposto no artigo 28.º
 
-6 - Os militares que ingressarem na categoria de oficial dos quadros da Guarda prestam «juramento de fidelidade», em cerimónia pública.
+6 - As normas de ingresso nos quadros de técnico superior de apoio (SAP), de transmissões, informática e electrónica (TIE), de medicina (MED), de medicina veterinária (VET), de enfermagem e diagnóstico e terapêutica (TEDT) e de juristas (JUR) são definidas por portaria do Ministro da Administração Interna.
+
+7 - Os militares que ingressarem na categoria de oficial dos quadros da Guarda prestam «juramento de fidelidade», em cerimónia pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2002 - Diário da República n.º 24/2002, Série I-A de 2002-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2002-276036), em vigor a partir de 2002-02-03
