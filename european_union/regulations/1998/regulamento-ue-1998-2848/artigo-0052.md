@@ -1,0 +1,3 @@
+###### Artigo 52º
+
+Se o tabaco não transformado não tiver sido entregue nos locais referidos no nº 1, segundo parágrafo, do artigo 16º ou se, no âmbito da transferência das quantidades distintas de tabaco referidas no nº 2 do artigo 47º do centro de compra para o estabelecimento de transformação, o transportador não possuir autorização de transporte, a empresa de transformação que tiver tomado a cargo o tabaco em infracção deve pagar ao Estado-membro um montante igual aos prémios correspondentes à quantidade de tabaco em causa. Esse montante será contabilizado a favor do Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA).
