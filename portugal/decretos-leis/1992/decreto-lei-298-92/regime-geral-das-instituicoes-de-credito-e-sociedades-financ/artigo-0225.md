@@ -8,7 +8,9 @@
 
 4 - Reverte integralmente para o Fundo de Garantia de Depósitos o valor das coimas em que forem condenadas as instituições de crédito, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
 
-5 - Reverte integralmente para o Sistema de Indemnização aos Investidores o valor das coimas em que sejam condenadas as empresas de investimento que sejam participantes naquele Sistema, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+5 - Reverte integralmente para o Sistema de Indemnização aos Investidores o valor das coimas em que forem condenadas as empresas de investimento e as sociedades gestoras de fundos de investimento mobiliário que sejam participantes naquele Sistema, independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 252/2003 - Diário da República n.º 241/2003, Série I-A de 2003-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 

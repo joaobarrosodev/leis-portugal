@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-11-08 | Decreto-Lei n.º 285/2001 |
 | 2002-10-01 | Decreto-Lei n.º 201/2002 |
 | 2003-01-02 | Decreto-Lei n.º 319/2002 |
+| 2004-01-01 | Decreto-Lei n.º 252/2003 |
