@@ -4,6 +4,8 @@ Compete a cada universidade, pelo órgão e nos demais termos constantes dos res
 
 a) Conhecer e decidir das incompatibilidades e suspeições em exames, provas e concursos de natureza académica;
 
-b) Definir o regime de prescrições a praticar relativamente ao direito à matrícula e inscrição nos cursos nela ministrados;
+b) (Revogada.)
 
 c) Fixar o número máximo de vice-reitores e de pró-reitores que podem estar simultaneamente em exercício.
+
+> Alterado pelo/a [Lei n.º 37/2003](https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107), publicado em 2003-08-22.
