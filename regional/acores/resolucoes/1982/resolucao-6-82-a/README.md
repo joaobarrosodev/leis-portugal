@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-08-26 | Resolução n.º 6/82/A |
+| 1982-10-02 | Declaração |
