@@ -14,9 +14,13 @@ Manda o Governo, pelo Ministro da Educação, o seguinte:
 
 1.º
 
-Alteração de denominação
+Curso de Engenharia da Produção Animal
 
-O curso bietápico de licenciatura em Engenharia da Produção da Escola Superior Agrária de Santarém, criado pela [Portaria n.º 495/99](https://diariodarepublica.pt/dr/detalhe/portaria/495-1999-368775), de 12 de Julho, passa a denominar-se Engenharia da Produção Animal.
+1 - É criado na Escola Superior Agrária do Instituto Politécnico de Santarém o curso de Engenharia da Produção Animal.
+
+2 - O curso de Engenharia da Produção da Escola Superior Agrária do Instituto Politécnico de Santarém, criado pela [Portaria n.º 495/99](https://diariodarepublica.pt/dr/detalhe/portaria/495-1999-368775), de 12 de Julho, com as alterações introduzidas pela [Portaria n.º 466-C/2000](https://diariodarepublica.pt/dr/detalhe/portaria/466-c-2000-203470), de 21 de Julho, cessa o seu funcionamento progressivamente.
+
+> Alterado pelo/a [Portaria n.º 540/2004](https://diariodarepublica.pt/dr/detalhe/portaria/540-2004-270436), publicado em 2004-05-20.
 
 2.º
 
