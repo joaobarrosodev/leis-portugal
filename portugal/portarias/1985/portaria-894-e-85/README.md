@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-11-23 | leis-portugal (ato por identificar) |
 | 1986-01-01 | Portaria n.º 968/85 |
+| 1986-01-27 | Portaria n.º 28/86 |
