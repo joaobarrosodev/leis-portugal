@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-06-20 | Aviso n.º 80/92 |
+| 1992-07-31 | Declaração de Rectificação n.º 101/92 |
