@@ -119,3 +119,5 @@
 [Artigo 49.º — Revogação de legislação anterior](artigo-0049.md)
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
+
+[Assinatura](assinatura.md)

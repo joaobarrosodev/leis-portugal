@@ -20,4 +20,6 @@ g) Representar o INIA em juízo, tendo, para o efeito, a devida assessoria.
 
 3 - O presidente é substituído nas suas ausências e impedimentos pelo vice-presidente que para o efeito for designado.
 
-4 - O presidente e os vice-presidentes do INIA são equiparados, para todos os efeitos legais, a director-geral e subdirector-geral, respectivamente.
+4 - O presidente do INIA é equiparado, para todos os efeitos, ao cargo correspondente da Junta Nacional de Investigação Científica e Tecnológica (JNICT), sendo os vice-presidentes equiparados ao cargo de subdirector-geral.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 370/90 - Diário da República n.º 274/1990, Série I de 1990-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/370-1990-564805), em vigor a partir de 1990-12-02
