@@ -1,0 +1,11 @@
+###### Artigo 11.º-A — Impedimento de reconhecimento do direito a benefícios fiscais
+
+1 - Os benefícios fiscais dependentes de reconhecimento não poderão ser concedidos quando o sujeito passivo tenha deixado de efectuar o pagamento de qualquer imposto sobre o rendimento, a despesa ou o património e das contribuições relativas ao sistema da segurança social.
+
+2 - Para efeitos do disposto no número anterior, tal situação só será impeditiva do reconhecimento dos benefícios fiscais enquanto o interessado se mantiver em incumprimento e se a dívida em causa:
+
+a) Sendo exigível, não tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida;
+
+b) For de montante igual ou superior a (euro) 500 e represente, no mínimo, 10% ou 30% da totalidade dos benefícios fiscais no caso de pessoas colectivas ou de pessoas singulares, respectivamente.
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 229/2002 - Diário da República n.º 252/2002, Série I-A de 2002-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2002-425931), em vigor a partir de 2002-11-05

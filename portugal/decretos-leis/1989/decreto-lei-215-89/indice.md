@@ -50,7 +50,7 @@
 
 [Artigo 6.º — Fiscalização](anexo/artigo-0006.md)
 
-[Artigo 7.º — Sanções impeditivas, suspensivas ou extintivas estranhas aos benefícios fiscais](anexo/artigo-0007.md)
+[Artigo 7.º — Medidas impeditivas, suspensivas ou extintivas de benefícios fiscais](anexo/artigo-0007.md)
 
 [Artigo 8.º — Declaração pelos interessados da cessação dos pressupostos dos benefícios fiscais](anexo/artigo-0008.md)
 
@@ -59,6 +59,8 @@
 [Artigo 10.º — Aplicação no tempo das normas sobre benefícios fiscais](anexo/artigo-0010.md)
 
 [Artigo 11.º — Constituição do direito aos benefícios fiscais](anexo/artigo-0011.md)
+
+[Artigo 11.º-A — Impedimento de reconhecimento do direito a benefícios fiscais](anexo/artigo-0011-a.md)
 
 [Artigo 12.º — Extinção dos benefícios fiscais](anexo/artigo-0012.md)
 
@@ -99,6 +101,8 @@
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 [Artigo 22.º — Fundos de investimento](anexo/artigo-0022.md)
+
+[Artigo 22.º-A — Fundos de capital de risco](anexo/artigo-0022-a.md)
 
 [Artigo 23.º — Aplicações a prazo](anexo/artigo-0023.md)
 
@@ -154,7 +158,7 @@
 
 [Artigo 41.º — Casas de renda condicionada](anexo/artigo-0041.md)
 
-[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação](anexo/artigo-0042.md)
+[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0042.md)
 
 [Artigo 43.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0043.md)
 
@@ -209,5 +213,7 @@
 [Artigo 63.º — Sociedades de agricultura de grupo](anexo/artigo-0063.md)
 
 [Artigo 64.º — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0064.md)
+
+[Artigo 65.º — Prédios situados nas áreas de localização empresarial (ALE)](anexo/artigo-0065.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
