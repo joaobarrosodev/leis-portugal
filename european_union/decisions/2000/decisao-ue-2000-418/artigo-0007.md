@@ -1,0 +1,7 @@
+###### Artigo 7.º — Controlo oficial
+
+Os Estados-Membros efectuarão com frequência acções de controlo oficial para verificar a correcta aplicação da presente decisão e zelarão por que sejam tomadas medidas destinadas a evitar contaminações, nomeadamente em matadouros, instalações de corte, unidades de transformação de subprodutos animais, unidades de tratamento de alto risco, instalações autorizadas pelos Estados-Membros em conformidade com o artigo 7.o da Directiva 90/667/CEE do Conselho(13), locais de venda ao consumidor, aterros e outras instalações de armazenagem ou incineração. Os Estados-Membros implantarão, designadamente, um sistema destinado a garantir e verificar:
+
+a) Que as matérias de risco especificadas utilizadas no fabrico dos produtos referidos no n.o 2 do artigo 1.o sejam utilizadas exclusivamente para o fim autorizado;
+
+b) Que as matérias de risco especificadas, em especial quando a remoção tenha lugar em estabelecimentos ou instalações que não sejam matadouros, sejam completamente separadas dos outros subprodutos não destinados a incineração, recolhidas separadamente e eliminadas nas condições previstas no artigo 3.o e no anexo I. Os Estados-Membros podem decidir autorizar a expedição de cabeças ou carcaças que contenham matérias de risco especificadas para outro Estado-Membro depois do acordo deste em relação à recepção dos mesmos e de combinadas com esse Estado-Membro as condições específicas da transferência.
