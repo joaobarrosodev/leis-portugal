@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-07-08 | Lei n.º 12-B/2000 |
+| 2002-08-05 | leis-portugal (ato por identificar) |
