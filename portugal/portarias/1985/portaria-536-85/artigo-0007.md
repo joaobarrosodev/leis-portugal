@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Repartição de Identificação)
+###### Artigo 7.º — (Repartição de Identificação)
 
 1 - A Repartição de Identificação é constituída por 3 secções.
 

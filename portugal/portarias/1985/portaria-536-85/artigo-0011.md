@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Divisão de Acção Social)
+###### Artigo 11.º — (Divisão de Acção Social)
 
 Compete à Divisão de Acção Social:
 

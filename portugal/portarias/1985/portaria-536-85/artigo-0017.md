@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Tesouraria)
+###### Artigo 17.º — (Tesouraria)
 
 Compete à Tesouraria:
 

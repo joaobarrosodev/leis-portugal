@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Repartição de Aprovisionamento e Património)
+###### Artigo 14.º — (Repartição de Aprovisionamento e Património)
 
 1 - A Repartição de Aprovisionamento e Património é constituída por 2 secções.
 

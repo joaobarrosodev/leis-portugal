@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Repartição de Expediente e Pessoal)
+###### Artigo 13.º — (Repartição de Expediente e Pessoal)
 
 1 - A Repartição de Expediente e Pessoal é constituída por 3 secções.
 

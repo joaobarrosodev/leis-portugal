@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Divisão de Informática)
+###### Artigo 18.º — (Divisão de Informática)
 
 Compete à Divisão de Informática:
 

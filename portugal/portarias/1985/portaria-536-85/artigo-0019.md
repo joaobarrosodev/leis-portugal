@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Divisão de Organização e Gestão de Pessoal)
+###### Artigo 19.º — (Divisão de Organização e Gestão de Pessoal)
 
 Compete à Divisão de Organização e Gestão de Pessoal:
 

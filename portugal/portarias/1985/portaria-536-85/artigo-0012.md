@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Direcção de Serviços Administrativos)
+###### Artigo 12.º — (Direcção de Serviços Administrativos)
 
 1 - A Direcção de Serviços Administrativos compreende a Repartição de Expediente e Pessoal e a Repartição de Aprovisionamento e Património.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Repartição de Registo de Remunerações)
+###### Artigo 8.º — (Repartição de Registo de Remunerações)
 
 1 - A Repartição de Registo de Remunerações é constituída por 5 secções.
 
