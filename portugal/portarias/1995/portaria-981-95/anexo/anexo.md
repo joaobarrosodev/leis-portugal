@@ -1,3 +1,5 @@
 ## ANEXO — Modelo e dimensões do cartão de identificação do utente do Serviço Nacional de Saúde
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/08/188b00/50945095.pdf)
+(Revogado.)
+
+> Alterado pelo/a [Portaria n.º 161-A/97](https://diariodarepublica.pt/dr/detalhe/portaria/161-a-1997-426077), publicado em 1997-03-06.
