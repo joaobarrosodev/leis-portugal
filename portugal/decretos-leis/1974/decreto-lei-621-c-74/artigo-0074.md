@@ -1,0 +1,3 @@
+###### ARTIGO 74.º — (Esclarecimento cívico)
+
+Sem prejuízo do disposto nos preceitos anteriores, a Comissão Nacional das Eleições promoverá na Radiotelevisão Portuguesa, na Emissora Nacional e na imprensa programas destinados ao esclarecimento objectivo dos cidadãos sobre o significado da eleição da Assembleia Constituinte para a vida do País, sobre o processo eleitoral e sobre o modo de cada eleitor votar.
