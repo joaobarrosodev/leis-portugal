@@ -6,7 +6,7 @@ a) A inconstitucionalidade de quaisquer normas;
 
 b) A ilegalidade de quaisquer normas constantes de acto legislativo com fundamento em violação de lei com valor reforçado;
 
-c) A ilegalidade de quaisquer normas constantes de diploma regional com fundamento em violação do estatuto da região ou de lei geral da República;
+c) A ilegalidade de quaisquer normas constantes de diploma regional, com fundamento em violação do estatuto da região autónoma;
 
 d) A ilegalidade de quaisquer normas constantes de diploma emanado dos órgãos de soberania com fundamento em violação dos direitos de uma região consagrados no seu estatuto.
 
@@ -24,9 +24,11 @@ e) O Procurador-Geral da República;
 
 f) Um décimo dos Deputados à Assembleia da República;
 
-g) Os Ministros da República, as assembleias legislativas regionais, os presidentes das assembleias legislativas regionais, os presidentes dos governos regionais ou um décimo dos deputados à respectiva assembleia legislativa regional, quando o pedido de declaração de inconstitucionalidade se fundar em violação dos direitos das regiões autónomas ou o pedido de declaração de ilegalidade se fundar em violação do estatuto da respectiva região ou de lei geral da República.
+g) Os Representantes da República, as Assembleias Legislativas das regiões autónomas, os presidentes das Assembleias Legislativas das regiões autónomas, os presidentes dos Governos Regionais ou um décimo dos deputados à respectiva Assembleia Legislativa, quando o pedido de declaração de inconstitucionalidade se fundar em violação dos direitos das regiões autónomas ou o pedido de declaração de ilegalidade se fundar em violação do respectivo estatuto.
 
 3. O Tribunal Constitucional aprecia e declara ainda, com força obrigatória geral, a inconstitucionalidade ou a ilegalidade de qualquer norma, desde que tenha sido por ele julgada inconstitucional ou ilegal em três casos concretos.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 186.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07
 

@@ -1,8 +1,8 @@
 ###### Artigo 167.º — (Iniciativa da lei e do referendo)
 
-1. A iniciativa da lei e do referendo compete aos Deputados, aos grupos parlamentares e ao Governo, e ainda, nos termos e condições estabelecidos na lei, a grupos de cidadãos eleitores, competindo a iniciativa da lei, no respeitante às regiões autónomas, às respectivas assembleias legislativas regionais.
+1. A iniciativa da lei e do referendo compete aos Deputados, aos grupos parlamentares e ao Governo, e ainda, nos termos e condições estabelecidos na lei, a grupos de cidadãos eleitores, competindo a iniciativa da lei, no respeitante às regiões autónomas, às respectivas Assembleias Legislativas.
 
-2. Os Deputados, os grupos parlamentares, as assembleias legislativas regionais e os grupos de cidadãos eleitores não podem apresentar projectos de lei, propostas de lei ou propostas de alteração que envolvam, no ano económico em curso, aumento das despesas ou diminuição das receitas do Estado previstas no Orçamento.
+2. Os Deputados, os grupos parlamentares, as Assembleias Legislativas das regiões autónomas e os grupos de cidadãos eleitores não podem apresentar projectos de lei, propostas de lei ou propostas de alteração que envolvam, no ano económico em curso, aumento das despesas ou diminuição das receitas do Estado previstas no Orçamento.
 
 3. Os Deputados, os grupos parlamentares e os grupos de cidadãos eleitores não podem apresentar projectos de referendo que envolvam, no ano económico em curso, aumento das despesas ou diminuição das receitas do Estado previstas no Orçamento.
 
@@ -12,9 +12,11 @@
 
 6. As propostas de lei e de referendo caducam com a demissão do Governo.
 
-7. As propostas de lei da iniciativa das assembleias legislativas regionais caducam com o termo da respectiva legislatura, caducando apenas com o termo da legislatura da Assembleia da República as que já tenham sido objecto de aprovação na generalidade.
+7. As propostas de lei da iniciativa das Assembleias Legislativas das regiões autónomas caducam com o termo da respectiva legislatura, caducando apenas com o termo da legislatura da Assembleia da República as que já tenham sido objecto de aprovação na generalidade.
 
 8. As comissões parlamentares podem apresentar textos de substituição, sem prejuízo dos projectos e das propostas de lei e de referendo a que se referem, quando não retirados.
+
+> Alterado pelo/a Artigo 23.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 111.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 

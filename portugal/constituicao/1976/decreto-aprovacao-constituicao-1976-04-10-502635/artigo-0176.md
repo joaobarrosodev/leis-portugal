@@ -6,7 +6,9 @@
 
 3. Todos os grupos parlamentares têm direito à determinação da ordem do dia de um certo número de reuniões, segundo critério a estabelecer no Regimento, ressalvando-se sempre a posição dos partidos minoritários ou não representados no Governo.
 
-4. As assembleias legislativas regionais podem solicitar prioridade para assuntos de interesse regional de resolução urgente.
+4. As Assembleias Legislativas das regiões autónomas podem solicitar prioridade para assuntos de interesse regional de resolução urgente.
+
+> Alterado pelo/a Artigo 26.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 118.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 

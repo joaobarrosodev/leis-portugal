@@ -1,34 +1,10 @@
-###### Artigo 228.º — (Autonomia legislativa e administrativa)
+###### Artigo 228.º — (Autonomia legislativa)
 
-Para efeitos do disposto no n.º 4 do artigo 112.º e nas alíneas a) a c) do n.º 1 do artigo 227.º, são matérias de interesse específico das regiões autónomas, designadamente:
+1. A autonomia legislativa das regiões autónomas incide sobre as matérias enunciadas no respectivo estatuto político-administrativo que não estejam reservadas aos órgãos de soberania.
 
-a) Valorização dos recursos humanos e qualidade de vida;
+2. Na falta de legislação regional própria sobre matéria não reservada à competência dos órgãos de soberania, aplicam-se nas regiões autónomas as normas legais em vigor.
 
-b) Património e criação cultural;
-
-c) Defesa do ambiente e equilíbrio ecológico;
-
-d) Protecção da natureza e dos recursos naturais, bem como da sanidade pública, animal e vegetal;
-
-e) Desenvolvimento agrícola e piscícola;
-
-f) Recursos hídricos, minerais e termais e energia de produção local;
-
-g) Utilização de solos, habitação, urbanismo e ordenamento do território;
-
-h) Vias de circulação, trânsito e transportes terrestres;
-
-i) Infra-estruturas e transportes marítimos e aéreos entre as ilhas;
-
-j) Desenvolvimento comercial e industrial;
-
-l) Turismo, folclore e artesanato;
-
-m) Desporto;
-
-n) Organização da administração regional e dos serviços nela inseridos;
-
-o) Outras matérias que respeitem exclusivamente à respectiva região ou que nela assumam particular configuração.
+> Alterado pelo/a Artigo 31.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 152.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 

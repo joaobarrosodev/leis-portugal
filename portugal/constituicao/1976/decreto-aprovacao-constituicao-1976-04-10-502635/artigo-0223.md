@@ -16,11 +16,13 @@ e) Verificar a legalidade da constituição de partidos políticos e suas coliga
 
 f) Verificar previamente a constitucionalidade e a legalidade dos referendos nacionais, regionais e locais, incluindo a apreciação dos requisitos relativos ao respectivo universo eleitoral;
 
-g) Julgar a requerimento dos Deputados, nos termos da lei, os recursos relativos à perda de mandato e às eleições realizadas na Assembleia da República e nas assembleias legislativas regionais;
+g) Julgar a requerimento dos Deputados, nos termos da lei, os recursos relativos à perda do mandato e às eleições realizadas na Assembleia da República e nas Assembleias Legislativas das regiões autónomas;
 
 h) Julgar as acções de impugnação de eleições e deliberações de órgãos de partidos políticos que, nos termos da lei, sejam recorríveis.
 
 3. Compete ainda ao Tribunal Constitucional exercer as demais funções que lhe sejam atribuídas pela Constituição e pela lei.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 147.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05
 

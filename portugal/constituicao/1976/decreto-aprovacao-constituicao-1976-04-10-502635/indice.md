@@ -90,7 +90,7 @@
 
 [Artigo 38.º — (Liberdade de imprensa e meios de comunicação social)](artigo-0038.md)
 
-[Artigo 39.º — (Alta Autoridade para a Comunicação Social)](artigo-0039.md)
+[Artigo 39.º — (Regulação da comunicação social)](artigo-0039.md)
 
 [Artigo 40.º — (Direitos de antena, de resposta e de réplica política)](artigo-0040.md)
 
@@ -564,23 +564,23 @@
 
 [Artigo 225.º — (Regime político-administrativo dos Açores e da Madeira)](artigo-0225.md)
 
-[Artigo 226.º — (Estatutos)](artigo-0226.md)
+[Artigo 226.º — (Estatutos e leis eleitorais)](artigo-0226.md)
 
 [Artigo 227.º — (Poderes das regiões autónomas)](artigo-0227.md)
 
-[Artigo 228.º — (Autonomia legislativa e administrativa)](artigo-0228.md)
+[Artigo 228.º — (Autonomia legislativa)](artigo-0228.md)
 
 [Artigo 229.º — (Cooperação dos órgãos de soberania e dos órgãos regionais)](artigo-0229.md)
 
-[Artigo 230.º — (Ministro da República)](artigo-0230.md)
+[Artigo 230.º — (Representante da República)](artigo-0230.md)
 
-[Artigo 231.º — (Órgãos de governo próprio das regiões)](artigo-0231.md)
+[Artigo 231.º — (Órgãos de governo próprio das regiões autónomas)](artigo-0231.md)
 
-[Artigo 232.º — (Competência da assembleia legislativa regional)](artigo-0232.md)
+[Artigo 232.º — (Competência da Assembleia Legislativa da região autónoma)](artigo-0232.md)
 
-[Artigo 233.º — (Assinatura e veto do Ministro da República)](artigo-0233.md)
+[Artigo 233.º — (Assinatura e veto do Representante da República)](artigo-0233.md)
 
-[Artigo 234.º — (Dissolução dos órgãos regionais)](artigo-0234.md)
+[Artigo 234.º — (Dissolução e demissão dos órgãos de governo próprio)](artigo-0234.md)
 
 ## Título VIII — Poder Local
 
@@ -740,20 +740,12 @@
 
 [Artigo 291.º — (Distritos)](artigo-0291.md)
 
-[Artigo 292.º — (Estatuto de Macau)](artigo-0292.md)
+[Artigo 292.º — (Incriminação e julgamento dos agentes e responsáveis da PIDE/DGS)](artigo-0292.md)
 
-[Artigo 293.º — (Autodeterminação e independência de Timor Leste)](artigo-0293.md)
+[Artigo 293.º — (Reprivatização de bens nacionalizados depois de 25 de Abril de 1974)](artigo-0293.md)
 
-[Artigo 294.º — (Incriminação e julgamento dos agentes e responsáveis da PIDE/DGS)](artigo-0294.md)
+[Artigo 294.º — (Regime aplicável aos órgãos das autarquias locais)](artigo-0294.md)
 
-[Artigo 295.º — (Regra especial sobre partidos)](artigo-0295.md)
-
-[Artigo 296.º — (Reprivatização de bens nacionalizados depois de 25 de Abril de 1974)](artigo-0296.md)
-
-[Artigo 297.º — (Eleição do Presidente da República)](artigo-0297.md)
-
-[Artigo 298.º — (Regime aplicável aos órgãos das autarquias locais)](artigo-0298.md)
-
-[Artigo 299.º — (Data e entrada em vigor da Constituição)](artigo-0299.md)
+[Artigo 295.º — (Data e entrada em vigor da Constituição)](artigo-0295.md)
 
 [Assinatura](assinatura.md)

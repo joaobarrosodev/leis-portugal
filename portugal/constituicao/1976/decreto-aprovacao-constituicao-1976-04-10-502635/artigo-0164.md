@@ -20,7 +20,7 @@ h) Associações e partidos políticos;
 
 i) Bases do sistema de ensino;
 
-j) Eleições dos deputados às Assembleias Legislativas Regionais dos Açores e da Madeira;
+j) Eleições dos deputados às Assembleias Legislativas das regiões autónomas;
 
 l) Eleições dos titulares dos órgãos do poder local ou outras realizadas por sufrágio directo e universal, bem como dos restantes órgãos constitucionais;
 
@@ -43,6 +43,8 @@ t) Regime de finanças das regiões autónomas;
 u) Regime das forças de segurança;
 
 v) Regime da autonomia organizativa, administrativa e financeira dos serviços de apoio do Presidente da República.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29, produz efeitos a partir de 2004-07-29
 
 > Alterado pelo/a Artigo 108.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05, produz efeitos a partir de 1997-10-05
 
