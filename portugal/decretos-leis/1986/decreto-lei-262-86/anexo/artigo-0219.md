@@ -8,11 +8,13 @@
 
 4 - A quota primitiva de um sócio e as que posteriormente adquirir são independentes. O titular pode, porém, unificá-las, desde que estejam integralmente liberadas e lhes não correspondam, segundo o contrato de sociedade, direitos e obrigações diversos.
 
-5 - A unificação deve ser efectuada por escritura pública, registada e comunicada à sociedade.
+5 - A unificação pode ser efectuada por documento particular e deve ser registada e comunicada à sociedade.
 
 6 - A medida dos direitos e obrigações inerentes a cada quota determina-se segundo a proporção entre o valor nominal desta e o do capital, salvo se por força da lei ou do contrato houver de ser diversa.
 
 7 - Não podem ser emitidos títulos representativos de quotas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 237/2001 - Diário da República n.º 201/2001, Série I-A de 2001-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2001-631838), em vigor a partir de 2001-09-04
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
 

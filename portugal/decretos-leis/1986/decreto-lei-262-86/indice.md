@@ -74,7 +74,7 @@
 
 [Artigo 22.º — (Participação nos lucros e perdas)](anexo/artigo-0022.md)
 
-[Artigo 23.º — (Usufruto e penhor de participações)](anexo/artigo-0023.md)
+[Artigo 23.º — Usufruto e penhor de participações](anexo/artigo-0023.md)
 
 [Artigo 24.º — (Direitos especiais)](anexo/artigo-0024.md)
 
@@ -438,7 +438,7 @@
 
 [Artigo 181.º — (Direito dos sócios à informação)](anexo/artigo-0181.md)
 
-[Artigo 182.º — (Transmissão entre vivos de parte social)](anexo/artigo-0182.md)
+[Artigo 182.º — Transmissão entre vivos de parte social](anexo/artigo-0182.md)
 
 [Artigo 183.º — (Execução sobre a parte do sócio)](anexo/artigo-0183.md)
 
@@ -544,7 +544,7 @@
 
 [Artigo 220.º — (Aquisição de quotas próprias)](anexo/artigo-0220.md)
 
-[Artigo 221.º — (Divisão de quotas)](anexo/artigo-0221.md)
+[Artigo 221.º — Divisão de quotas](anexo/artigo-0221.md)
 
 #### Secção II — Contitularidade da quota
 
