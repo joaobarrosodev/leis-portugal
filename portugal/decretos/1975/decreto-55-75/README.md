@@ -1,0 +1,16 @@
+# Decreto n.º 55/75
+
+Aprova o Regulamento do Registo de Automóveis
+
+- Identificador: `pt:dre:159882:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/1975-34433875)
+- Registo no leis-portugal: `data/portugal/decretos/1975/decreto-55-75.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1975-02-12 | Decreto n.º 55/75 |
