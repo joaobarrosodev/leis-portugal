@@ -1,0 +1,11 @@
+### B. PORCAS E MARRÃS
+
+1. Devem ser adoptadas medidas para limitar as agressões no seio dos grupos.
+
+2. As porcas e marrãs grávidas devem, se necessário, ser tratadas contra parasitas externos e internos. Se forem colocadas em gaiolas de parto, as porcas e marrãs prenhes devem ser completamente limpas.
+
+3. Na semana que precede a data prevista de parição, as porcas e marrãs devem dispor de materiais de nidificação em quantidade suficiente, a menos que sejam tecnicamente inviáveis com o sistema de chorume utilizado no estabelecimento.
+
+4. Deve existir uma área desobstruída atrás da porca ou marrã, para facilitar a parição natural ou assistida.
+
+5. As gaiolas de parto em que as porcas se encontram livres devem dispor de alguns meios de protecção dos leitões, como grades.
