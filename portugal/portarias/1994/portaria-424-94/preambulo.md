@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Almargem do Bispo, município de Sintra, com uma área de 660 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Almargem do Bispo, município de Sintra, com a área de 472 ha.
+
+> Alterado pelo/a [Portaria n.º 637/97](https://diariodarepublica.pt/dr/detalhe/portaria/637-1997-204196), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 637/97](https://diariodarepublica.pt/dr/detalhe/portaria/637-1997-204196), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Aruil (registo no Instituto Florestal n.º 3.157.88), com sede no Largo do Rossio, Aruil, Pêro Pinheiro, a zona de caça associativa da freguesia de Almargem do Bispo (processo n.º 1399 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 31 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/148b00/34233423.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41314131.pdf)
