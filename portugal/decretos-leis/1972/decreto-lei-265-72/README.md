@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 265/72
+
+Aprova o Regulamento Geral das Capitanias
+
+- Identificador: `pt:dre:408513:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1972-116957751)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1972/decreto-lei-265-72.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1972-07-31 | Decreto-Lei n.º 265/72 |
