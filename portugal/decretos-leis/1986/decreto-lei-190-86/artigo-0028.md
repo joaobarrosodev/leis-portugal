@@ -1,0 +1,9 @@
+###### Artigo 28.º — (Despesas)
+
+1 - Constituem despesas das DRA as que resultem de encargos e responsabilidades decorrentes da prossecução das suas atribuições.
+
+2 - Na realização das despesas respeitar-se-ão os condicionalismos e imperativos decorrentes do orçamento e dos planos aprovados e, bem assim, as prioridades que vierem a ser fixadas.
+
+3 - Os pagamentos devem ser efectuados, em regra, por meio de cheques, que serão entregues em troca dos respectivos recibos, devidamente legalizados.
+
+4 - O conselho administrativo poderá levantar e manter em tesouraria as importâncias indispensáveis ao pagamento das despesas que devem ser satisfeitas a dinheiro.
