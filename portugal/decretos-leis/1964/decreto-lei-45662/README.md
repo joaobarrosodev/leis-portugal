@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-04-14 | Decreto-Lei n.º 45662 |
+| 1965-03-19 | leis-portugal (ato por identificar) |
