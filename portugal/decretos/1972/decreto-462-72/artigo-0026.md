@@ -1,0 +1,13 @@
+###### Artigo 26.º
+
+1. A participação emolumentar dos funcionários de justiça é integrada mensalmente, não podendo, em cada mês, exceder os limites legalmente estabelecidos, salvo relativamente ao último mês do ano, em que os meses deficitários serão compensados com os excedentes de outros meses do mesmo ano.
+
+2. A participação emolumentar correspondente ao subsídio de renda de casa consiste ùnicamente na diferença entre o abonado pelo orçamento geral da província e o correspondente a 95 por cento do atribuído à categoria fixada na lei como limite da participação emolumentar.
+
+3. Os funcionários abrangidos pelo artigo 14.º do [Decreto n.º 46900](https://diariodarepublica.pt/dr/detalhe/decreto/46900-1966-486753) e os das secretarias das Relações, sempre que pela forma de comparticipação emolumentar em vigor não atinjam os limites efectivamente alcançados pela média dos anos de 1970-1971 para as respectivas categorias, tendo em consideração o disposto no n.º 1 deste artigo, serão pelo Cofre Geral de Justiça integrados da diferença, no último mês do ano, realizando-se a integração das categorias naqueles anos não abonadas de participação emolumentar, segundo uma proporção das então abonadas, a fixar pelo conselho administrativo para cada categoria.
+
+4. A partilha da participação emolumentar pelos funcionários da secretaria dos tribunais administrativos divididos em secções faz-se pela receita emolumentar global de todas as secções, mantendo-se para os aspirantes o limite de participação emolumentar da letra I.
+
+5. Os conselhos administrativos dos Cofres Gerais de Justiça tomarão as medidas necessárias a iniciar a execução do sistema de integração da participação emolumatutar prevista no presente diploma a partir do dia 1 de Janeiro de 1973, mantendo-se até essa data o sistema do [Decreto n.º 46900](https://diariodarepublica.pt/dr/detalhe/decreto/46900-1966-486753), de 12 de Março de 1966, e da tabela de custas anexa ao [Decreto n.º 46252](https://diariodarepublica.pt/dr/detalhe/decreto/46252-1965-238640), de 19 de Março de 1965.
+
+6. Nos processos crimes instruídos pela Polícia Judiciária ou julgados pelos tribunais de polícia, a percentagem do imposto de justiça que pela legislação em vigor é destinada aos Cofres Gerais de Justiça será repartida entre o Cofre da Polícia Judiciária instituído pelo artigo 12.º do [Decreto n.º 43742](https://diariodarepublica.pt/dr/detalhe/decreto/43742-1961-171574), de 21 de Junho de 1961, cabendo a este a percentagem de 10 por cento e ao Cofre Geral de Justiça os 5 por cento restantes da referida participação, acrescendo ainda àquele Cofre a receita proveniente da aplicação de multas, nas mesmas condições e percentagens.
