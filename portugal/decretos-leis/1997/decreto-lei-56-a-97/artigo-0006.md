@@ -1,0 +1,3 @@
+###### Artigo 6.º — Obrigações dos cessionários
+
+Transmitem-se para os cessionários sucessivos todas as obrigações do concorrente vencedor, ficando aqueles vinculados, nos mesmos termos, ao seu cumprimento.
