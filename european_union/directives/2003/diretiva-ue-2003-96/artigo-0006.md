@@ -4,6 +4,6 @@ Os Estados-Membros têm a faculdade de aplicar as isenções ou reduções do n�
 
 a) Directamente,
 
-b) Através de uma taxa diferenciada; ou
+b) Através de uma taxa diferenciada;
 
 c) Através do reembolso da totalidade ou parte do montante do imposto.

@@ -1,8 +1,3 @@
-| 31.10.2003 | PT | Jornal Oficial da União Europeia | L 283/51 |
-| --- | --- | --- | --- |
-
-DIRECTIVA 2003/96/CE DO CONSELHO
-
 de 27 de Outubro de 2003
 
 que reestrutura o quadro comunitário de tributação dos produtos energéticos e da electricidade
@@ -11,7 +6,7 @@ que reestrutura o quadro comunitário de tributação dos produtos energéticos 
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 93.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 93.º,
 
 Tendo em conta a proposta da Comissão,
 
@@ -19,9 +14,7 @@ Tendo em conta o parecer do Parlamento Europeu,
 
 Tendo em conta o parecer do Comité Económico e Social Europeu,
 
-Considerando o seguinte
-
-(1) O âmbito de aplicação das Directivas 92/81/CEE[(1)](http://publications.europa.eu/resource/cellar/592e0011-a77d-4215-8ef9-f0e3d5237d32.0010.05/DOC_1#ntr1-L_2003283PT.01005101-E0001) e 92/82/CEE[(2)](http://publications.europa.eu/resource/cellar/592e0011-a77d-4215-8ef9-f0e3d5237d32.0010.05/DOC_1#ntr2-L_2003283PT.01005101-E0002), de 19 de Outubro de 1992, relativas respectivamente à harmonização das estruturas do imposto especial sobre o consumo de óleos minerais e à aproximação das taxas do imposto especial sobre o consumo de óleos minerais, circunscreve-se aos óleos minerais.
+(1) O âmbito de aplicação das Directivas 92/81/CEE ([^1^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0001)) e 92/82/CEE ([^2^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0002)), de 19 de Outubro de 1992, relativas respectivamente à harmonização das estruturas do imposto especial sobre o consumo de óleos minerais e à aproximação das taxas do imposto especial sobre o consumo de óleos minerais, circunscreve-se aos óleos minerais.
 
 (2) A ausência de disposições comunitárias que sujeitem a uma taxa mínima de tributação da electricidade e dos produtos energéticos que não os óleos minerais poderá ser prejudicial ao bom funcionamento do mercado interno.
 
@@ -31,7 +24,7 @@ Considerando o seguinte
 
 (5) A fixação a níveis adequados das taxas mínimas comunitárias pode permitir reduzir as actuais diferenças entre os níveis nacionais de tributação.
 
-(6) Em conformidade com o artigo 6.o do Tratado, as exigências em matéria de protecção do ambiente devem ser integradas na definição e aplicação das outras políticas comunitárias.
+(6) Em conformidade com o artigo 6.º do Tratado, as exigências em matéria de protecção do ambiente devem ser integradas na definição e aplicação das outras políticas comunitárias.
 
 (7) Como parte signatária da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas, a Comunidade ratificou o Protocolo de Quioto; a tributação dos produtos energéticos e, sendo o caso, da electricidade constitui um dos instrumentos disponíveis para a consecução dos objectivos do Protocolo de Quioto.
 
@@ -73,7 +66,7 @@ Considerando o seguinte
 
 (26) É desejável que se estabeleça um enquadramento comunitário que permita aos Estados-Membros prever isenções ou reduções dos impostos especiais de consumo por forma a promover os bio-combustíveis, contribuindo assim para o melhor funcionamento do mercado interno e proporcionando aos Estados-Membros e operadores económicos um grau suficiente de segurança jurídica. Há que limitar as distorções da concorrência e manter o incentivo de uma redução dos custos básicos dos produtores e distribuidores de bio-combustíveis, nomeadamente, por via de ajustamentos a efectuar pelos Estados-Membros que tenham em conta a variação dos preços das matérias-primas.
 
-(27) As disposições da presente directiva não prejudicam a aplicação das disposições pertinentes da Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo[(3)](http://publications.europa.eu/resource/cellar/592e0011-a77d-4215-8ef9-f0e3d5237d32.0010.05/DOC_1#ntr3-L_2003283PT.01005101-E0003), e da Directiva 92/83/CEE, de 19 de Outubro de 1992, relativa à harmonização das estruturas dos impostos especiais de consumo que incidem sobre o álcool e as bebidas alcoólicas[(4)](http://publications.europa.eu/resource/cellar/592e0011-a77d-4215-8ef9-f0e3d5237d32.0010.05/DOC_1#ntr4-L_2003283PT.01005101-E0004), quando o produto destinado a ser utilizado, colocado à venda ou consumido como carburante ou aditivo para combustíveis for o álcool etílico tal como definido na citada Directiva 92/83/CEE do Conselho.
+(27) As disposições da presente directiva não prejudicam a aplicação das disposições pertinentes da Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo ([^3^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0003)), e da Directiva 92/83/CEE, de 19 de Outubro de 1992, relativa à harmonização das estruturas dos impostos especiais de consumo que incidem sobre o álcool e as bebidas alcoólicas ([^4^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0004)), quando o produto destinado a ser utilizado, colocado à venda ou consumido como carburante ou aditivo para combustíveis for o álcool etílico tal como definido na citada Directiva 92/83/CEE do Conselho.
 
 (28) Outras isenções ou reduções fiscais poderão também tornar-se necessárias, nomeadamente por falta de uma maior harmonização a nível comunitário, na eventualidade de riscos de perda de competitividade no plano internacional ou devido a considerações de ordem social ou ambiental.
 
@@ -83,10 +76,10 @@ Considerando o seguinte
 
 (31) Há que prever um procedimento mediante o qual os Estados-Membros sejam autorizados a introduzir, por um determinado período, outras isenções ou níveis reduzidos de tributação. Deverá proceder-se periodicamente a uma reapreciação dessas isenções e reduções.
 
-(32) É conveniente prever que os Estados-Membros comuniquem à Comissão certas medidas nacionais. Tal comunicação não dispensará os Estados-Membros da obrigação de notificarem certas medidas nacionais prevista no n.o 3 do artigo 88.o do Tratado. O disposto na presente directiva não condiciona os resultados de quaisquer processos relativos a auxílios estatais que possam vir a ser intentados ao abrigo dos artigos 87.o e 88.o do Tratado.
+(32) É conveniente prever que os Estados-Membros comuniquem à Comissão certas medidas nacionais. Tal comunicação não dispensará os Estados-Membros da obrigação de notificarem certas medidas nacionais prevista no n.º 3 do artigo 88.º do Tratado. O disposto na presente directiva não condiciona os resultados de quaisquer processos relativos a auxílios estatais que possam vir a ser intentados ao abrigo dos artigos 87.º e 88.º do Tratado.
 
 (33) O âmbito de aplicação da Directiva 92/12/CEE, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo deve, se for caso disso, ser alargado aos produtos e impostos indirectos abrangidos pela presente directiva.
 
-(34) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão[(5)](http://publications.europa.eu/resource/cellar/592e0011-a77d-4215-8ef9-f0e3d5237d32.0010.05/DOC_1#ntr5-L_2003283PT.01005101-E0005),
+(34) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0005)),
 
 ADOPTOU A PRESENTE DIRECTIVA:

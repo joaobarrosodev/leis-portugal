@@ -4,7 +4,7 @@
 
 a) Produtos tributáveis utilizados sob controlo fiscal no domínio de projectos-piloto para o desenvolvimento tecnológico de produtos mais respeitadores do ambiente ou em relação aos combustíveis provenientes de fontes renováveis;
 
-b) Electricidade: — de origem solar, eólica, das ondas, maremotriz ou geotérmica; — de origem hidráulica produzida em centrais hidroeléctricas; — produzida a partir da biomassa ou de produtos produzidos a partir da biomassa; — produzida a partir do metano emitido por minas de carvão abandonadas. — produzida por pilhas a combustível.
+b) Electricidade:
 
 — de origem solar, eólica, das ondas, maremotriz ou geotérmica;
 
@@ -24,7 +24,7 @@ e) Produtos energéticos e electricidade utilizados para o transporte de mercado
 
 f) Produtos energéticos fornecidos para utilização como combustíveis para a navegação em águas interiores (incluindo a pesca), com excepção da navegação de recreio privada, e electricidade produzida a bordo de embarcações;
 
-g) Gás natural, nos Estados-Membros em que a parte do gás natural não tenha excedido, em 2000, 15 % do consumo de energia final. As isenções, parciais ou totais, ou as reduções podem aplicar-se por um período máximo de dez anos a contar da data de entrada em vigor da presente directiva, ou até que a parte nacional do gás natural no consumo de energia final atinja os 25 %, consoante o que ocorrer primeiro. Contudo, assim que a parte nacional do gás natural no consumo de energia final atingir os 20 %, o Estado-Membro em questão aplicará um nível de tributação estritamente positivo, que aumentará anualmente, a fim de atingir, pelo menos, a taxa mínima no fim do período acima referido; O Reino Unido da Grã-Bretanha e da Irlanda do Norte pode aplicar as reduções ou isenções totais ou parciais para o gás natural separadamente para a Irlanda do Norte.
+g) Gás natural, nos Estados-Membros em que a parte do gás natural não tenha excedido, em 2000, 15 % do consumo de energia final.
 
 h) Electricidade, gás natural, carvão e combustíveis sólidos consumidos pelos agregados familiares e/ou utilizados por organizações de beneficência reconhecidas pelo Estado-Membro interessado. No caso das referidas organizações de beneficência, os Estados-Membros podem limitar a isenção ou redução à utilização para actividades não profissionais. Em caso de utilização mista, a carga tributária a aplicar será proporcional a cada tipo de utilização. Nos casos em que uma das utilizações seja insignificante, essa utilização pode ser considerada nula;
 
@@ -36,7 +36,7 @@ k) Carburantes utilizados para operações de dragagem em portos e vias navegáv
 
 l) Produtos abrangidos pelo código CN 2705 utilizados para fins de aquecimento.
 
-2. Os Estados-Membros podem igualmente reembolsar ao produtor, total ou parcialmente, o montante do imposto pago pelo consumidor sobre a electricidade produzida a partir dos produtos especificados na alínea b) do n.o 1.
+2. Os Estados-Membros podem igualmente reembolsar ao produtor, total ou parcialmente, o montante do imposto pago pelo consumidor sobre a electricidade produzida a partir dos produtos especificados na alínea b) do n.º 1.
 
 3. Os Estados-Membros podem aplicar um nível de tributação que pode descer até zero aos produtos energéticos ou à electricidade utilizados em trabalhos agrícolas, hortícolas ou piscícolas e no domínio da silvicultura.
 
