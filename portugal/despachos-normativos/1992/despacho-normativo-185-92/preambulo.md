@@ -51,3 +51,5 @@ g) A data e assinatura do requerente.
 12 - As faltas dadas ao abrigo do presente despacho são consideradas exclusivamente para efeitos estatísticos.
 
 13 - É revogado o Despacho n.º 38/EAE/82, de 30 de Dezembro, publicado no Diário da República, 2.ª série, n.º 10, de 13 de Janeiro de 1983.
+
+> Alterado pelo/a [Despacho Normativo n.º 8/2005 - Diário da República n.º 24/2005, Série I-B de 2005-02-03](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2005-619366), em vigor a partir de 2005-02-08
