@@ -2,12 +2,18 @@
 
 À direcção do casino compete:
 
-a) Manter em bom estado de conservação todos os bens afectos à exploração, tendo sempre em consideração as observações e os reparos formulados pela Inspecção-Geral de Jogos;
+a) Manter em bom estado de conservação todos os bens afectos à exploração;
 
-b) Até final de cada mês, em relação ao mês seguinte, enviar ao serviço de inspecção, no casino o programa completo das manifestações a que se referem as alíneas b) e c) do n.º 1 do artigo 16.º;
+b) Notificar os empregados que prestem serviço nas salas de jogos dos regulamentos emitidos pela Inspecção-Geral de Jogos ao abrigo do artigo 95.º, quando tais regulamentos, directa ou indirectamente, lhes digam respeito;
 
-c) Anualmente, até ao dia 15 de Janeiro, enviar ao serviço de inspecção no casino relação nominal, por categorias, do pessoal dos quadros a que alude o artigo 78.º, bem com dos restantes empregados que prestam serviço nas salas de jogos, a qual será actualizada logo que se verifiquem quaisquer alterações;
+c) Até final de cada mês, em relação ao mês seguinte, enviar ao serviço de inspecção no casino o programa completo das manifestações, a que se refere a alínea c) do n.º 1 do artigo 16.º;
 
-d) Anualmente, e no prazo máximo de 15 dias após a data da realização da respectiva assembleia geral, enviar à Inspecção-Geral de Jogos um exemplar do relatório e das respectivas contas, bem como nota discriminativa da constituição dos corpos gerentes e da direcção do casino, com indicação do administrador que haja sido designado director do serviço de jogos;
+d) Anualmente, até ao dia 15 de Janeiro, enviar ao serviço de inspecção no casino relação nominal, por categorias, do pessoal dos quadros a que alude o artigo 78.º, bem com dos restantes empregados que prestam serviço nas salas de jogos, a qual será actualizada logo que se verifiquem quaisquer alterações;
 
-e) Colaborar com a Inspecção-Geral de Jogos, designadamente participando as infracções ao presente diploma legal e legislação complementar cometidas por empregados e frequentadores e prestando prontamente ao serviço de inspecção as informações e esclarecimentos que lhe forem solicitados.
+e) Anualmente, e no prazo máximo de 15 dias após a data da realização da respectiva assembleia geral, enviar à Inspecção-Geral de Jogos um exemplar do relatório e das respectivas contas, bem como nota discriminativa da constituição dos corpos gerentes e da direcção do casino, com indicação do administrador que haja sido designado director do serviço de jogos;
+
+f) Participar à Inspecção-Geral de Jogos as infracções ao presente diploma e legislação complementar cometidas por empregados e frequentadores;
+
+g) Prestar todos os esclarecimentos que lhe forem solicitados pelo serviço de inspecção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -1,15 +1,11 @@
-###### Artigo 122.º — Violação das obrigações de índole turística
+###### Artigo 122.º — Violação das obrigações de investimento
 
-As concessionárias que violarem as obrigações de índole turística ficam sujeitas:
+As concessionárias que violarem as obrigações de investimento, salvo casos de força maior, ficam sujeitas:
 
-a) Por cada dia de inobservância do disposto no artigo 16.º, alínea a), a multa até 100000$00;
+a) Pela falta de apresentação, em devido prazo, dos estudos, esbocetos, anteprojectos e projectos respeitantes a obras de construção ou de beneficiação previstas nos respectivos contratos de concessão, a multa até 2500000$00, por cada infracção;
 
-b) Por cada dia de inobservância do disposto no artigo 16.º, alínea b), a multa até 50000$00;
+b) Pela inexecução das obras referidas na alínea anterior nos prazos estabelecidos nos contratos de concessão ou fixados pelo membro do Governo responsável pela área do turismo, a multa até 5000000$00;
 
-c) Pela falta de apresentação nos prazos fixados dos programas das obrigações que deva efectuar, no âmbito do artigo 16.º, alíneas c) e d), a multa até 50000$00;
+c) Por cada dia em que forem excedidos os prazos referidos nas alíneas anteriores e até ao limite de 180 dias, a multa até 50000$00, sem prejuízo da aplicação das multas previstas nessas alíneas.
 
-c) Por cada dia de mora no cumprimento das obrigações referidas na alínea anterior e até ao limite de 180 dias, a multa até 20000$00;
-
-e) Para além de multa aplicável por força do disposto na alínea anterior, por mora superior a 180 dias, a multa até 200000$00 e entrega ao Fundo de Turismo da verba destinada por contrato à obrigação incumprida;
-
-f) Pelo incumprimento das obrigações referidas na anterior alínea c) em desconformidade com os planos dessas mesmas obrigações, a multa até 100000$00.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -1,3 +1,9 @@
-###### Artigo 143.º — Recursos
+###### Artigo 143.º — Sanções
 
-Das penas disciplinares que, ouvido o Conselho Consultivo de Jogos, sejam aplicadas pelo inspecto-geral de Jogos cabe recurso para o membro do Governo da tutela.
+1 - Além da coima aplicável, a prática das contra-ordenações previstas nos artigos anteriores pode implicar a interdição temporária do exercício da profissão, como sanção acessória.
+
+2 - A aplicação da coima e a interdição temporária do exercício da profissão serão feitas pelo inspector-geral de Jogos, ouvido o Conselho Consultivo de Jogos, competindo aos inspectores da Inspecção-Geral de Jogos instruir os respectivos processos.
+
+3 - A decisão do inspector-geral de Jogos que aplica a coima é susceptível de impugnação judicial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

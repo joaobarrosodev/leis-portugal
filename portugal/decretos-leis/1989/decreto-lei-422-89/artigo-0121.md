@@ -1,9 +1,9 @@
-###### Artigo 121.º — Violação das obrigações de investimento
+###### Artigo 121.º — Violação das regras relativas aos capitais próprios
 
-As concessionárias que violarem as obrigações de investimento, salvo casos de força maior, ficam sujeitas:
+Constitui infracção, punível com multa até 5000000$00:
 
-a) Pela falta de apresentação, em devido prazo, dos estudos, esbocetos, anteprojectos e projectos respeitantes a obras de construção ou de beneficiação previstas nos respectivos contratos de concessão, a multa até 500000$00, por cada infracção;
+a) A violação do disposto no n.º 1 do artigo 17.º;
 
-b) Pela inexecução das mesmas obras nos prazos estabelecidos nos contratos de concessão ou fixados pelo membro do Governo da tutela ou pelo inspector-geral de Jogos, a multa até 1000000$00;
+b) A permissão de exercício de direitos sociais por parte de accionistas que hajam adquirido acções sem observância do disposto no n.º 3 do artigo 17.º
 
-c) Por cada dia em que forem excedidos os prazos referidos nas alíneas anteriores e até ao limite de 180 dias, a multa até 20000$00, sem prejuízo da aplicação das multas previstas nas mesmas alíneas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

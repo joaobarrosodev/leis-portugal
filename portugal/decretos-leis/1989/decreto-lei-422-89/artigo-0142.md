@@ -1,13 +1,7 @@
-###### Artigo 142.º — Penas disciplinares
+###### Artigo 142.º — Posse ilegal de valores e solicitação de gratificações
 
-1 - A inobservância dos deveres impostos na alínea a) do artigo 82.º aos empregados que prestam serviço nas salas de jogos constitui infracção disciplinar, a que correspondem as penas seguintes, a aplicar de harmonia com a natureza e gravidade da falta:
+1 - Quem violar o disposto nas alíneas c) e e) do artigo 83.º será punido com coima mínima de 10000$00 e máxima de 100000$00 e interdição do exercício da profissão até 180 dias.
 
-a) Repreensão verbal;
+2 - A negligência e a tentativa são puníveis.
 
-b) Repreensão escrita;
-
-c) Suspensão até 180 dias.
-
-2 - Os casos de violação do disposto na alínea b) do artigo 83.º serão punidos com a pena de suspensão até 365 dias e a quantia mutuada será apreendida, revertendo para o Fundo de Turismo.
-
-3 - A pena de suspensão determina, como únicos efeitos, o não exercício de funções e inerente perda, por tantos dias quantos os do impedimento, da quota-parte da retribuição mensal e, se a elas houver lugar, das gratificações correspondentes.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

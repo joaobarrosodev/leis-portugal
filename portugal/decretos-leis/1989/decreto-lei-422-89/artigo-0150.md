@@ -1,3 +1,5 @@
 ###### Artigo 150.º — Destino das coimas
 
-O produto das coimas previstas nesta secção reverte para o Fundo de Turismo.
+O produto das coimas previstas no presente diploma reverte para o Fundo de Turismo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

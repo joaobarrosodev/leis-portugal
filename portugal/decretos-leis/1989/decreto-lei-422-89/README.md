@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-12-02 | Decreto-Lei n.º 422/89 |
 | 1990-01-01 | Decreto-Lei n.º 10/95 e mais 1 ato |
+| 1999-01-01 | Decreto-Lei n.º 10/95 |

@@ -1,9 +1,7 @@
-###### Artigo 144.º — Sanções
+###### Artigo 144.º — Violação das regras dos jogos
 
-1 - Constituem contra-ordenações as violações de normas do presente diploma previstas nesta secção cometidas pelos frequentadores das salas de jogos.
+1 - Quem, na prática de uma modalidade de jogo, não observar as respectivas regras será punido com coima mínima de 50000$00 e máxima de 500000$00 e proibição de entrada nas salas de jogos até dois anos.
 
-2 - Além da coima aplicável, a prática de contra-ordenações pode implicar a proibição de entrada nas salas de jogos de fortuna ou de azar, como sanção acessória.
+2 - A tentativa é punível.
 
-3 - A aplicação da coima e a interdição de entrada nas salas de jogos serão feitas pelo inspector-geral de Jogos, ouvido o Conselho Consultivo de Jogos, competindo aos inspectores da Inspecção-Geral de Jogos instruir os respectivos processos.
-
-4 - A decisão do inspector-geral de Jogos que aplica a coima é susceptível de impugnação judicial.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

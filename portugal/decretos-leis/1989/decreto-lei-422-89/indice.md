@@ -14,7 +14,7 @@
 
 [Artigo 5.º — Regras dos jogos](artigo-0005.md)
 
-[Artigo 6.º — Exploração de jogos em percursos turísticos e aeroportos](artigo-0006.md)
+[Artigo 6.º — Exploração de jogos em navios ou aeronaves](artigo-0006.md)
 
 [Artigo 7.º — Exploração fora dos casinos de jogos não bancados e de máquinas de jogo](artigo-0007.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 16.º — Obrigações de índole turística](artigo-0016.md)
 
-[Artigo 17.º — Capital social](artigo-0017.md)
+[Artigo 17.º — Capitais próprios](artigo-0017.md)
 
 [Artigo 18.º — Utilidade pública e utilidade turística](artigo-0018.md)
 
@@ -54,7 +54,7 @@
 
 [Artigo 22.º — Substituição de bens móveis](artigo-0022.md)
 
-[Artigo 23.º — Material de jogo](artigo-0023.md)
+[Artigo 23.º — Bens reversíveis para o Estado](artigo-0023.md)
 
 [Artigo 24.º — Benfeitorias](artigo-0024.md)
 
@@ -72,7 +72,7 @@
 
 [Artigo 29.º — Reserva do direito de acesso aos casinos](artigo-0029.md)
 
-[Artigo 30.º — Utilização excepcional das instalações dos casinos](artigo-0030.md)
+[Artigo 30.º — Utilização das instalações dos casinos](artigo-0030.md)
 
 [Artigo 31.º — Suspensão do funcionamento](artigo-0031.md)
 
@@ -84,7 +84,7 @@
 
 [Artigo 34.º — Livre acesso](artigo-0034.md)
 
-[Artigo 35.º — Acesso às salas de jogos](artigo-0035.md)
+[Artigo 35.º — Acesso às salas de jogos tradicionais](artigo-0035.md)
 
 [Artigo 36.º — Restrições de acesso](artigo-0036.md)
 
@@ -92,11 +92,11 @@
 
 [Artigo 38.º — Proibição de acesso](artigo-0038.md)
 
-[Artigo 39.º — Cartões modelos A e B](artigo-0039.md)
+[Artigo 39.º — Documentos de identificação](artigo-0039.md)
 
-[Artigo 40.º — Cartão modelo C](artigo-0040.md)
+[Artigo 40.º — Cartões de acesso às salas de jogos tradicionais e às salas mistas](artigo-0040.md)
 
-[Artigo 41.º — Cartões modelo D](artigo-0041.md)
+[Artigo 41.º — Controlo do acesso às salas de jogos](artigo-0041.md)
 
 [Artigo 42.º — Cartões de aceso às salas de máquinas](artigo-0042.md)
 
@@ -120,7 +120,9 @@
 
 [Artigo 52.º — Equipamento de vigilância e controlo](artigo-0052.md)
 
-### Capítulo V — Da prática dos jogos
+### Capítulo V — Da prática dos jogos nos casinos
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01
 
 [Artigo 53.º — Esquemas de abertura de jogos](artigo-0053.md)
 
@@ -140,7 +142,7 @@
 
 [Artigo 61.º — Caixa vendedora](artigo-0061.md)
 
-[Artigo 62.º — Troca de fichas por cheques nacionais](artigo-0062.md)
+[Artigo 62.º — Troca de fichas por cheques](artigo-0062.md)
 
 [Artigo 63.º — Operações cambiais](artigo-0063.md)
 
@@ -168,7 +170,7 @@
 
 [Artigo 73.º — Competências da direcção do casino](artigo-0073.md)
 
-[Artigo 74.º — Adjuntos à direcção do casino](artigo-0074.md)
+[Artigo 74.º — Adjuntos da direcção do casino](artigo-0074.md)
 
 [Artigo 75.º — Director do serviço de jogos](artigo-0075.md)
 
@@ -272,29 +274,29 @@
 
 #### Secção II — Violação de deveres das concessionárias
 
-[Artigo 118.º — Responsabilidde administrativa](artigo-0118.md)
+[Artigo 118.º — Responsabilidade administrativa e contra-ordenacional](artigo-0118.md)
 
-[Artigo 119.º — Casos de rescisão ou suspensão de funcionamento do casino](artigo-0119.md)
+[Artigo 119.º — Casos de rescisão ou de suspensão do funcionamento do casino](artigo-0119.md)
 
 [Artigo 120.º — Rescisão dos contratos de concessão ou encerramento temporário dos casinos](artigo-0120.md)
 
-[Artigo 121.º — Violação das obrigações de investimento](artigo-0121.md)
+[Artigo 121.º — Violação das regras relativas aos capitais próprios](artigo-0121.md)
 
-[Artigo 122.º — Violação das obrigações de índole turística](artigo-0122.md)
+[Artigo 122.º — Violação das obrigações de investimento](artigo-0122.md)
 
 [Artigo 123.º — Entraves à fiscalização do Estado](artigo-0123.md)
 
 [Artigo 124.º — Violação das regras referentes à exploração dos jogos](artigo-0124.md)
 
-[Artigo 125.º — Responsabilidades por acessos irregulares](artigo-0125.md)
+[Artigo 125.º — Responsabilidade por acessos irregulares](artigo-0125.md)
 
-[Artigo 126.º — Emissão irregular de cartões de acesso às salas de jogos](artigo-0126.md)
+[Artigo 126.º — Emissão irregular de cartões de acesso às salas de jogos tradicionais e às salas mistas](artigo-0126.md)
 
 [Artigo 127.º — Empréstimos](artigo-0127.md)
 
-[Artigo 128.º — Aceitação de cheques nacionais e operações cambiais](artigo-0128.md)
+[Artigo 128.º — Aceitação de cheques e operações cambiais](artigo-0128.md)
 
-[Artigo 129.º — Ausência do directror do serviço de jogos](artigo-0129.md)
+[Artigo 129.º — Ausência do director do serviço de jogos](artigo-0129.md)
 
 [Artigo 130.º — Outras infracções](artigo-0130.md)
 
@@ -312,33 +314,35 @@
 
 [Artigo 137.º — Prescrição](artigo-0137.md)
 
-#### Secção III — Violação dos deveres dos empregados
+#### Secção III — Contra-ordenações praticadas pelos empregados das concessionárias
 
-[Artigo 138.º — Poder disciplinar da Administração](artigo-0138.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01
 
-[Artigo 139.º — Regime](artigo-0139.md)
+[Artigo 138.º — Incumprimento de normas relativas à exploração e prática do jogo](artigo-0138.md)
 
-[Artigo 140.º — Processo disciplinar](artigo-0140.md)
+[Artigo 139.º — Violação de outros deveres](artigo-0139.md)
 
-[Artigo 141.º — Autos de averiguação e processos disciplinares](artigo-0141.md)
+[Artigo 140.º — Participação no jogo ou nas receitas do jogo](artigo-0140.md)
 
-[Artigo 142.º — Penas disciplinares](artigo-0142.md)
+[Artigo 141.º — Empréstimos](artigo-0141.md)
 
-[Artigo 143.º — Recursos](artigo-0143.md)
+[Artigo 142.º — Posse ilegal de valores e solicitação de gratificações](artigo-0142.md)
+
+[Artigo 143.º — Sanções](artigo-0143.md)
 
 #### Secção IV — Contra-ordenações praticadas pelos frequentadores das salas de jogos
 
-[Artigo 144.º — Sanções](artigo-0144.md)
+[Artigo 144.º — Violação das regras dos jogos](artigo-0144.md)
 
-[Artigo 145.º — Violação das regras dos jogos](artigo-0145.md)
+[Artigo 145.º — Violação da privacidade](artigo-0145.md)
 
-[Artigo 146.º — Violação da privacidade](artigo-0146.md)
+[Artigo 146.º — Irregularidades no acesso às salas de jogos](artigo-0146.md)
 
-[Artigo 147.º — Irregularidades no acesso às salas de jogos](artigo-0147.md)
+[Artigo 147.º — Empréstimos](artigo-0147.md)
 
-[Artigo 148.º — Empréstimos](artigo-0148.md)
+[Artigo 148.º — Actos perturbadores da partida](artigo-0148.md)
 
-[Artigo 149.º — Actos perturbadores da partida](artigo-0149.md)
+[Artigo 149.º — Sanções](artigo-0149.md)
 
 [Artigo 150.º — Destino das coimas](artigo-0150.md)
 
@@ -360,14 +364,30 @@
 
 [Artigo 158.º — Fiscalização](artigo-0158.md)
 
-### Capítulo XI — Disposições transitórias e finais
+### Capítulo XI — Das modalidades afins dos jogos de fortuna ou azar e outras formas de jogo
 
-[Artigo 159.º — Norma transitória](artigo-0159.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1999-01-01
 
-[Artigo 160.º — Legislação revogada](artigo-0160.md)
+[Artigo 159.º — Modalidades afins do jogo de fortuna ou azar e outras formas de jogo](artigo-0159.md)
 
-[Artigo 161.º — Aplicação nas regiões autónomas](artigo-0161.md)
+[Artigo 160.º — Condicionantes](artigo-0160.md)
 
-[Artigo 162.º — Entrada em vigor](artigo-0162.md)
+[Artigo 161.º — Proibições](artigo-0161.md)
+
+[Artigo 162.º — Jogos de perícia e aparelhos de venda de produtos](artigo-0162.md)
+
+[Artigo 163.º — Contra-ordenações](artigo-0163.md)
+
+[Artigo 164.º — Competência](artigo-0164.md)
+
+### Capítulo XII — Disposições transitórias e finais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01
+
+[Artigo 165.º — Norma transitória](artigo-0165.md)
+
+[Artigo 166.º — Aplicação nas Regiões Autónomas](artigo-0166.md)
+
+[Artigo 167.º — Entrada em vigor](artigo-0167.md)
 
 [Assinatura](assinatura.md)

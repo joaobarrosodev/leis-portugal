@@ -4,4 +4,6 @@
 
 2 - Na ausência ou impedimento da administração, a direcção do casino assume, através de qualquer dos seus membros e nos termos do número anterior, a representação legal da concessionária.
 
-3 - A designação de director, acompanhada ou não de qualquer qualificativo, só pode ser utilizada pelos membros da administração das concessionárias, da direcção do casino e pelo director do serviço de jogos.
+3 -(Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

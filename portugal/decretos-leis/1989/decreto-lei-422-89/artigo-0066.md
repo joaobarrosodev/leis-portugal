@@ -6,7 +6,7 @@
 
 3 - O montante das paradas abandonadas é constituído pela importância da aposta inicial, acrescida dos ganhos acumulados até ao momento em que, ao procurar individualizar-se o seu dono, se conclua que, efectivamente, aquelas importâncias estão abandonadas.
 
-4 - Caso o legítimo proprietário de alguma das importâncias ou fichas encontradas se faça reconhecer e prove o seu direito até ao fim da partida, deverão as mesmas ser-lhe entregues.
+4 - Caso o legítimo proprietário de alguma das importâncias ou fichas a que alude o n.º 1 se faça reconhecer e prove o seu direito até ao fim da partida, deverão as mesmas ser-lhe entregues.
 
 5 - O disposto neste artigo é aplicável a situações idênticas que se verifiquem nas salas privativas de máquinas e de jogo do bingo.
 
@@ -17,3 +17,5 @@ a) As importâncias encontradas no chão;
 b) O valor das fichas abandonadas, com a indicação do respectivo local;
 
 c) A importância das paradas que não foram pagas por divergência verificada entre os jogadores, com a indicação da respectiva banca.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -1,5 +1,7 @@
-###### Artigo 147.º — Irregularidades no acesso às salas de jogos
+###### Artigo 147.º — Empréstimos
 
-1 - Quem entrar nas salas de jogos sem cartão, ou com cartão cuja validade haja terminado, e ainda quem dentro das salas de jogos não o exibir, quando instado pelo inspector da Inspecção-Geral de Jogos, será punido com coima mínima de 5000$00 e máxima de 50000$00 e proibição de entrada nas salas de jogos até dois anos.
+1 - Quem conceder empréstimos nos casinos e seus anexos será punido com coima mínima de 50000$00 e máxima de 500000$00, perda da quantia mutuada e interdição de acesso às salas de jogos até dois anos.
 
-2 - Em igual coima incorrerá aquele que apresentar cartão que não lhe pertença, com vista a obter acesso, bem como o titular do documento exibido, salvo, quanto a este, se provar não ter havido da sua parte culpa ou dolo.
+2 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -4,4 +4,6 @@
 
 2 - Quando a proibição for meramente preventiva ou cautelar, não excederá dois anos e fundamentar-se-á em indícios reputados suficientes de ser inconveniente a presença dos frequentadores nas salas de jogos.
 
-3 - Das decisões tomadas pelo inspector-geral de Jogos, por força do disposto neste artigo e nos artigos 29.º, 36.º e 37.º, cabe recurso para o membro do Governo da tutela, nos termos da lei geral.
+3 - Das decisões tomadas pelo inspector-geral de Jogos ao abrigo do disposto nos números anteriores e nos artigos 36.º e 37.º cabe recurso para o membro do Governo responsável pela área do turismo, nos termos da lei geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -1,17 +1,21 @@
-###### Artigo 119.º — Casos de rescisão ou suspensão de funcionamento do casino
+###### Artigo 119.º — Casos de rescisão ou de suspensão do funcionamento do casino
 
-Os contratos de concessão poderão ser rescindidos ou determinado o encerramento dos casinos até seis meses, nomeadamente, quando:
+Constituem comportamentos susceptíveis de determinar a rescisão dos contratos de concessão ou o encerramento dos casinos até seis meses, nomeadamente:
 
-a) Haja sonegação de receitas dos jogos;
+a) A sonegação de receitas dos jogos;
 
-b) Haja inobservância dos requisitos relativos ao capital social estabelecidos no artigo 17.º;
+b) A inobservância do disposto no artigo 17.º quanto ao capital social e aos capitais próprios em geral;
 
-c) Não sejam constituídos ou integrados os depósitos ou garantias a que as concessionárias estejam obrigadas;
+c) A não constituição ou integração dos depósitos ou garantias a que as concessionárias se encontrem obrigadas;
 
-d) Decorram mais de 180 dias, nos casos previstos na alínea c) do artigo 121.º;
+d) O decurso de mais de 180 dias, nos casos previstos na alínea c) do artigo 122.º;
 
-e) Se verifique cessão, abandono ou deficiente exploração do jogo ou de actividades essenciais que constituam obrigações contratuais;
+e) A cessão, abandono ou deficiente exploração do jogo ou de actividades essenciais que constituam obrigações contratuais;
 
-f) Haja violações reiteradas da legislação do jogo;
+f) A violação reiterada da legislação do jogo;
 
-g) Haja inexecução continuada das obrigações contratuais assumidas pela concessionária.
+g) A inexecução continuada das obrigações contratuais assumidas pela concessionária;
+
+h) A constituição em mora da concessionária, por dívidas ao Estado, relativas a contribuições ou impostos ou à segurança social.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

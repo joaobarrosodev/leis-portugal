@@ -1,13 +1,7 @@
-###### Artigo 160.º — Legislação revogada
+###### Artigo 160.º — Condicionantes
 
-1 - Sem prejuízo dos direitos aquiridos e das obrigações contraídas ao seu abrigo pelas actuais concessionárias, são revogados:
+1 - A exploração de modalidades afins do jogo de fortuna ou azar e outras formas de jogo referidas no artigo anterior fica dependente de autorização do membro do Governo responsável pela administração interna, que fixará, em cada caso, as condições que tiver por convenientes e determinará o respectivo regime de fiscalização.
 
-a) O Decreto n.º 41812, de 9 de Agosto de 1958;
+2 - Quando haja emissão de bilhetes, a autorização será sempre condicionada à aplicação do correspondente lucro líquido a fins de assistência ou outros de interesse público, bem como à proibição das respectivas operações em estabelecimentos onde se vendam bilhetes das lotarias ou se aceitem boletins de apostas mútuas da Misericórida de Lisboa.
 
-b) O Decreto n.º 44154, de 17 de Janeiro de 1962;
-
-c) O Decreto-Lei n.º 48912, de 18 de Março de 1969, exceptuando o disposto no número seguinte;
-
-d) O Decreto-Lei n.º 235/75, de 20 de Maio.
-
-2 - Mantém-se em vigor o disposto no capítulo VI do Decreto-Lei n.º 48912, de 18 de março de 1969, com a actual redacção do § 1.º do artigo 43.º dada pelo artigo 2.º do Decreto-Lei n.º 22/85, de 17 de Janeiro, bem como o corpo do artigo 59.º e seus §§ 1.º e 2.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

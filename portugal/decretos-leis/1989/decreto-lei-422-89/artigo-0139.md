@@ -1,3 +1,5 @@
-###### Artigo 139.º — Regime
+###### Artigo 139.º — Violação de outros deveres
 
-As normas reguladoras da exploração e prática dos jogos de fortuna ou de azar são de interesse e ordem pública, regendo-se a responsabilidade disciplinar, perante a Inspecção-Geral de Jogos, dos empregados que prestam serviço nas salas de jogos pelo Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local em tudo o que não esteja especialmente estatuído por este diploma.
+Quem violar o disposto nas alíneas b) e c) do artigo 82.º será punido com coima mínima de 10000$00 e máxima de 100000$00 e interdição do exercício da profissão até 90 dias, no caso da alínea b), ou até 60 dias, no caso da alínea c).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -10,7 +10,7 @@ c) Assegurar a exacta escrituração da contabilidade especial do jogo.
 
 2 - Constituem obrigações do director do serviço de jogos, designadamente:
 
-a) Informar, por escrito, o serviço de inspecção no casino, com, pelo menos, 24 horas de antecedência, sobre qualquer alteração à hora de abertura das salas de jogos;
+a) Informar, por escrito, o serviço de inspecção no casino sobre qualquer alteração à hora de abertura das salas de jogos, nos termos previstos no n.º 1 do artigo 50.º;
 
 b) Prestar aos funcionários do serviço de inspecção as informações e esclarecimentos que por estes lhe sejam solicitados, facultando-lhes prontamente os livros e documentos da contabilidade especial do jogo;
 
@@ -27,3 +27,5 @@ a) Diariamente, um mapa com indicação dos jogos bancados e máquinas que funci
 b) Diariamente, uma relação nominativa dos indivíduos a quem tenham sido concedidos cartões de acesso às salas de jogos, com indicação do número de ordem desses cartões;
 
 c) Até ao segundo dia de cada mês, e em relação aos mês anterior, uma mapa donde constem os elementos indicados na alínea a) do n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -6,4 +6,6 @@
 
 3 - Às nomeações dos substitutos do director do serviço de jogos aplica-se o disposto no n.º 1.
 
-4 - O director do serviço de jogos, ou um seu substituto, deve permanecer no casino durante o período de funcionamento das salas de jogos.
+4 - O director do serviço de jogos, ou um seu substituto, deve permanecer no casino durante o período de funcionamento das salas de jogos e aquando das operações de contagem das receitas dos jogos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

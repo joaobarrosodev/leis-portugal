@@ -1,17 +1,13 @@
-###### Artigo 17.º — Capital social
+###### Artigo 17.º — Capitais próprios
 
-1 - As concessionárias devem realizar, em dinheiro, nos três anos subsequentes à celebração do contrato de concessão, o capital social em importância correspondente a, pelo menos, 30% do valor previsional dos investimentos a que se obrigaram e a 60%, pelo menos, até seis anos.
+1 - Os capitais próprios das sociedades concessionárias não poderão ser inferiores a 30% do activo total líquido, devendo elevar-se a 40% deste a partir do sexto ano posterior à celebração do contrato de concessão, sem prejuízo de o respectivo capital social mínimo ser fixado, para cada uma delas, no decreto regulamentar a que se refere o artigo 11.º
 
-2 - São dispensadas as realizações de capital social previstas no número anterior quando as concessionárias preferirem apresentar a caução a que alude a alínea b) do n.º 1 do artigo 105.º
+2 - Pelo menos, 60% do capital social serão sempre representados por acções nominativas ou ao portador, em regime de registo, sendo obrigatória a comunicação à Inspecção-Geral de Jogos pelas empresas concessionárias de todas as transferências da propriedade ou usufruto destas no prazo de 30 dias após o registo no livro próprio da sociedade ou de formalidade equivalente.
 
-3 - Pelo menos, 60% do capital social serão sempre representados por acções nominativas ou ao portador, em regime de registo, sendo obrigatória a comunicação à Inspecção-Geral de Jogos pelas empresas concessionárias de todas as transferências da propriedade ou usufruto destas no prazo de 30 dias após o registo no livro próprio da sociedade ou de formalidade equivalente.
+3 - A aquisição, a qualquer título, da propriedade ou posse de acções que representem mais de 10% do capital ou de que resulte, directa ou indirectamente, alteração do domínio das concessionárias por outrem, pessoa singular ou colectiva, carece de autorização do membro do Governo responsável pela área do turismo, sob pena de os respectivos adquirentes não poderem exercer os respectivos direitos sociais.
 
-4 - Pelo menos, 60% do capital social deverão pertencer a portugueses ou a pessoas colectivas nacionais em que igual percentagem do respectivo capital pertença a portugueses, sem prejuízo das normas constantes de convenções internacionais ratificadas pelo Estado Português.
+4 - Se o adquirente das acções for pessoa colectiva, poderá a autorização condicionar a transmissão à sujeição da entidade adquirente ao regime do presente artigo.
 
-5 - As empresas concessionárias das zonas de jogo, bem como os seus accionistas com mais de 10% do respectivo capital social, não podem ser proprietários de percentagem igual ou superior do capital social de outra empresa concessionária de zona de jogo.
+5 - O decreto regulamentar a que se refere o artigo 11.º poderá impedir ou limitar a participação, directa ou indirecta, no capital social de uma concessionária por parte de outra concessionária ou concessionárias, sendo nulas as aquisições que violem o disposto naquele diploma.
 
-6 - A aquisição, a qualquer título, da propriedade ou posse de acções que representem mais de 5% do capital social ou de que resulte, directa ou indirectamente, alteração do domínio das concessionárias por outrem, pessoa singular ou colectiva, carece de autorização do membro do Governo da tutela, sob pena de os adquirentes não poderem exercer os respectivos direitos sociais.
-
-7 - Se o adquirente das acções for pessoa colectiva, poderá a autorização condicionar a transmissão à sujeição da entidade adquirente ao regime do presente artigo.
-
-8 - As concessionárias têm o dever de assegurar, através do respectivo pacto social, no prazo de seis meses, a observância pelos seus accionistas do disposto no presente artigo, sem prejuízo das posições legalmente existentes à data da entrada em vigor deste diploma.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

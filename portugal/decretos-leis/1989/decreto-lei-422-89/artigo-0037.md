@@ -4,4 +4,10 @@
 
 2 - Sempre que o director do serviço de jogos tenha de exercer o poder que lhe confere o n.º 1, deve comunicar a sua decisão ao serviço de inspecção no prazo de 24 horas, indicando os motivos que a justificam e as testemunhas que possam ser ouvidas sobre os factos, pedindo a confirmação da medida adoptada.
 
-3 - A expulsão das salas de jogos nas condições referidas nos números anteriores implica a interdição preventiva de entrada, seguindo-se processo contra-ordenacional, nos termos do artigo 145.º e seguintes, quando a ocorrência a isso dê lugar, por infracção legalmente tipificada e sancionada.
+3 - A expulsão das salas de jogos por força do disposto nos números anteriores implica a proibição preventiva de acesso a essas salas, a decretar nos termos do artigo seguinte, e dá lugar:
+
+a) A processo contra-ordenacional, nos termos dos artigos 144.º e seguintes, quando a expulsão se funde na prática de contra-ordenação;
+
+b) A processo criminal, quando a expulsão se funde na prática de um crime.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

@@ -23,3 +23,5 @@ d) Passaporte, quando dele conste a residência em Portugal;
 e) Bilhete de identidade para estrangeiros;
 
 3) Em relação a residentes no estrangeiro, bilhete de identidade de cidadão nacional ou qualquer documento que seja suficiente para entrar em Portugal, passado pelas autoridades portuguesas ou do país onde residem, do qual conste tal residência.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01

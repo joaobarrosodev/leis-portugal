@@ -4,6 +4,12 @@
 
 2 - As modificações ou adaptações operadas, nos termos do número anterior, nas profissões, categorias ou conteúdos funcionais serão acompanhadas da definição de equivalência com as actualmente existentes, sempre que isso seja exigido para aplicação de regras ou métodos de valoração.
 
-3 - Compete às concessionárias dotar os quadros de pessoal das salas de jogos com vista a que todos os serviços funcionem normalmente e submetê-los à aprovação da Inspecção-Geral de Jogos, sem prejuízo da competência específica de outras entidades.
+3 - As concessionárias devem dotar os quadros de pessoal das salas de jogos por forma a assegurar o regular funcionamento de todos os serviços, nos termos legal e contratualmente definidos.
 
-4 - A nenhum empregado das empresas concessionárias, ainda que prestando serviço fora das salas de jogos, poderá ser atribuída a designação de inspector ou subinspector, acompanhada ou não de qualquer qualificativo.
+4 - Sempre que a Inspecção-Geral de Jogos considere que o disposto no número anterior não está a ser cumprido, deverá notificar a respectiva concessionária para, no prazo de 15 dias, alterar o quadro de pessoal, nos termos determinados por aquela inspecção, ou fazer prova de que o funcionamento dos serviços está a ser efectuado nos termos legal e contratualmente definidos.
+
+5 - A Inspecção-Geral de Jogos quando, após a diligência a que se refere o número anterior, considere violado o disposto no n.º 3, fixará um prazo de 15 dias para que o quadro de pessoal seja alterado, nos termos previstos no primeiro daqueles números.
+
+6 - A nenhum empregado das empresas concessionárias, ainda que prestando serviço fora das salas de jogos, poderá ser atribuída a designação de inspector ou subinspector, acompanhada ou não de qualquer qualificativo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 10/95 - Diário da República n.º 16/1995, Série I-A de 1995-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-1995-145222), em vigor a partir de 1990-01-01
