@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-02-12 | Decreto Regulamentar Regional n.º 1-B/98/A |
+| 1998-07-07 | Decreto Regulamentar Regional n.º 20/98/A |
