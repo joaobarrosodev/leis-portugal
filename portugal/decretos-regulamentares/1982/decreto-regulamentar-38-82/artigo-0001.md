@@ -1,19 +1,23 @@
 ###### Artigo 1.º
 
-1 - O pessoal dirigente da Direcção-Geral dos Serviços Prisionais tem direito a um suplemento de risco fixado em 20% do índice 100 da respectiva escala remuneratória, para os titulares dos cargos de director-geral e de subdirector-geral, e em 13% da mesma escala, para os titulares dos cargos de director de serviços e de chefe de divisão.
+1 - O pessoal da Direcção-Geral dos Serviços Prisionais (DGSP) tem direito a um suplemento de risco pago 12 vezes por ano com a remuneração mensal, calculado em percentagem do índice 100 da respectiva escala remuneratória, nos termos do presente diploma.
 
-2 - O pessoal da Direcção-Geral dos Serviços Prisionais pertencente às carreiras técnica superior de vigilância e técnica auxiliar de vigilância, bem como o pessoal com a categoria de inspector, têm direito a um suplemento de risco correspondente a 35% do índice 100 da escala salarial do regime geral.
+2 - O pessoal dirigente tem o suplemento calculado em função do índice 100 da escala remuneratória do pessoal dirigente da função pública, nas seguintes percentagens:
 
-3 - Ao pessoal que, a qualquer título, preste serviço na Direcção-Geral dos Serviços Prisionais mas não pertença ao grupo de pessoal de vigilância, quando em serviço efectivo nos estabelecimentos prisionais, é atribuído um suplemento de risco correspondente ao montante calculado nos termos dos números seguintes.
+a) Director-geral e subdirector-geral - 23,4%;
 
-4 - O suplemento de risco para os titulares do cargo de director de estabelecimento prisional é fixado em 15% do índice 100 da escala remuneratória do pessoal dirigente.
+b) Director de estabelecimento prisional - 17,6%;
 
-5 - Os adjuntos e substitutos de director de estabelecimento prisional têm direito a um suplemento de risco correspondente a 13% do índice 100 da escala remuneratória, do pessoal dirigente.
+c) Director de serviços, chefe de divisão, adjuntos e substitutos de director de estabelecimento prisional - 15,2%.
 
-6 - O suplemento de risco para o pessoal pertencente aos grupos de pessoal técnico superior, de pessoal técnico, de pessoal técnico-profissional e de pessoal operário, bem como para aquele que possua a categoria de assistente religioso, é fixado em 35% do índice 100 da escala salarial do regime geral.
+3 - O pessoal da categoria de inspector e das carreiras de técnico superior de vigilância e técnico auxiliar de vigilância tem o suplemento de 41% do índice 100 da respectiva escala remuneratória.
 
-7 - Os docentes do Ministério da Educação que prestem serviço em estabelecimentos prisionais têm direito a um suplemento de risco de montante calculado nos termos do número anterior.
+4 - O pessoal da DGSP, bem como o pessoal de outros ministérios que preste serviço efectivo nos estabelecimentos prisionais, tem direito a um suplemento calculado nas seguintes percentagens do índice 100 da respectiva escala remuneratória:
 
-8 - O suplemento de risco para os grupos de pessoal administrativo e de pessoal auxiliar é fixado em 25% do índice 100 da escala salarial do regime geral.
+a) Pessoal dos grupos de técnico superior, técnico, docente, assistente religioso, técnico profissional e operário - 41%;
+
+b) Chefe de repartição e pessoal dos grupos administrativo e auxiliar - 29,3%.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 237/97 - Diário da República n.º 207/1997, Série I-A de 1997-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1997-643129), em vigor a partir de 1997-09-13, com efeitos a partir de 1997-01-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 300/91 - Diário da República n.º 187/1991, Série I-A de 1991-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1991-674060), em vigor a partir de 1991-08-21.
