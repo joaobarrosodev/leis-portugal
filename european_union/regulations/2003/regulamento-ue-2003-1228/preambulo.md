@@ -1,8 +1,3 @@
-| 15.7.2003 | PT | Jornal Oficial da União Europeia | L 176/1 |
-| --- | --- | --- | --- |
-
-REGULAMENTO (CE) N.o 1228/2003 DO PARLAMENTO EUROPEU E DO CONSELHO
-
 de 26 de Junho de 2003
 
 relativo às condições de acesso à rede para o comércio transfronteiriço de electricidade
@@ -11,19 +6,17 @@ relativo às condições de acesso à rede para o comércio transfronteiriço de
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão[(1)](http://publications.europa.eu/resource/cellar/a11cd3a1-8c11-4319-8c57-261639a0b75b.0010.05/DOC_1#ntr1-L_2003176PT.01000101-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu[(2)](http://publications.europa.eu/resource/cellar/a11cd3a1-8c11-4319-8c57-261639a0b75b.0010.05/DOC_1#ntr2-L_2003176PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado[(3)](http://publications.europa.eu/resource/cellar/a11cd3a1-8c11-4319-8c57-261639a0b75b.0010.05/DOC_1#ntr3-L_2003176PT.01000101-E0003),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A Directiva 96/92/CE do Parlamento Europeu e do Conselho, de 19 de Dezembro de 1996, relativa a regras comuns para o mercado interno da electricidade[(4)](http://publications.europa.eu/resource/cellar/a11cd3a1-8c11-4319-8c57-261639a0b75b.0010.05/DOC_1#ntr4-L_2003176PT.01000101-E0004), constituiu um passo importante para a realização do mercado interno da electricidade.
+(1) A Directiva 96/92/CE do Parlamento Europeu e do Conselho, de 19 de Dezembro de 1996, relativa a regras comuns para o mercado interno da electricidade ([^4^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0004)), constituiu um passo importante para a realização do mercado interno da electricidade.
 
 (2) O Conselho Europeu, reunido em Lisboa, em 23 e 24 de Março de 2000, apelou a uma acção rápida tendo em vista concretizar totalmente o mercado interno nos sectores da electricidade e do gás e acelerar a liberalização nesses sectores, com o objectivo de conseguir um mercado interno plenamente operacional.
 
@@ -65,8 +58,8 @@ Considerando o seguinte:
 
 (21) Os Estados-Membros devem estabelecer regras no que se refere às sanções aplicáveis às infracções ao disposto no presente regulamento e garantir a sua aplicação. Essas sanções devem ser eficazes, proporcionadas e dissuasivas.
 
-(22) Atendendo a que o objectivo da acção encarada, nomeadamente o estabelecimento de um quadro harmonizado para o comércio transfronteiriço de electricidade, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão e aos efeitos da acção prevista, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
+(22) Atendendo a que o objectivo da acção encarada, nomeadamente o estabelecimento de um quadro harmonizado para o comércio transfronteiriço de electricidade, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão e aos efeitos da acção prevista, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
 
-(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão[(5)](http://publications.europa.eu/resource/cellar/a11cd3a1-8c11-4319-8c57-261639a0b75b.0010.05/DOC_1#ntr5-L_2003176PT.01000101-E0005),
+(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0005)),
 
 APROVARAM O PRESENTE REGULAMENTO:
