@@ -1,4 +1,4 @@
-###### Artigo 5º
+###### Artigo 5o
 
 Os Estados-membros tomarão as medidas necessárias para garantir que:
 
@@ -6,9 +6,9 @@ a) Todos os efluentes aquosos provenientes do fabrico de fibrocimento sejam reci
 
 Com este fim:
 
-- é aplicável o valor limite de 30 g do total da matéria em suspensão por m3 de efluente aquoso,
+— e aplicável o valor limite de 30 g do total da matéria em suspensão por m3 de efluente aquoso,
 
-- as autoridades competentes dos Estados-membros devem fixar, para cada instalação em causa, o volume de descargas na água ou a quantidade total de matéria em suspensão expelida por tonelada de produto, tendo em consideração a situação específica da instalação em causa.
+— as autoridades competentes dos Estados-membros devem fixar, para cada instalação em causa, o volume de descargas na água ou a quantidade total de matéria em suspensão expelida por tonelada de produto, tendo em consideração a situação específica da instalação em causa.
 
 Esses valores limite serão medidos no local onde as águas residuais deixam a instalação industrial.
 

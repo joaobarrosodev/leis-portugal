@@ -1,20 +1,20 @@
-###### Artigo 2º
+###### Artigo 2o
 
 Para efeitos da presente directiva entende-se por:
 
 1. Amianto: os seguintes silicatos fibrosos:
 
-- crocodólito (amianto azul),
+— crocodólito (amianto azul),
 
-- actinólito,
+— actinólito,
 
-- antofilita,
+— antofilita,
 
-- crisólita (amianto branco),
+— crisólita (amianto branco),
 
-- amósita (amianto castanho),
+— amósita (amianto castanho),
 
-- tremólita.
+— tremólita.
 
 2. Amianto bruto:
 
@@ -34,4 +34,4 @@ Outras actividades para além da utilização do amianto, susceptíveis de conta
 
 5. Resíduos:
 
-Qualquer substância ou objecto abrangido pela definição do artigo 1º da Directiva 75/442/CEE (1).
+Qualquer substância ou objecto abrangido pela definição do artigo 1o da Directiva 75/442/CEE ([10](http://publications.europa.eu/resource/cellar/5ba44faa-6d8d-4491-9dd8-b32c983d9c73.0018.02/DOC_1#E0010)).

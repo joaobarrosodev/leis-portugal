@@ -1,11 +1,11 @@
-###### Artigo 12º
+###### Artigo 12.º
 
-1. No caso de recurso ao procedimento estabelecido neste artigo, o Comité será convocado pelo seu presidente, quer por sua própria iniciativa quer a pedido do representante de um Estado-membro.
+1. A Comissão é assistida pelo comité para a adaptação da presente directiva ao processo científico e técnico.
 
-2. O representante da Comissão apresenta ao Comité um projecto das medidas a tomar. O Comité formula o seu parecer num prazo que o presidente fixa em função da urgência da questão em causa. O Comité delibera por maioria de 54 votos, sendo os votos dos Estados-membros afectados do coeficiente de ponderação previsto no nº 2 do artigo 148º do Tratado. O presidente não toma parte na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.o e 7.o da decisão 1999/468/CE ([12](http://publications.europa.eu/resource/cellar/5ba44faa-6d8d-4491-9dd8-b32c983d9c73.0018.02/DOC_1#E0012)).
 
-3. a) A Comissão adopta as medidas previstas sempre que estejam em concordância com o parecer do Comité.
+O prazo previsto no n.o 6 do artigo 5.o da Decisão 1999/468/CE é de três meses.
 
-b) Se as medidas previstas não estiverem em conformidade com o parecer do Comité, ou na ausência de parecer, a Comissão apresentará de imediato ao Conselho uma proposta relativa às medidas a tomar. O Conselho delibera por maioria qualificada.
+3. O comité aprovará o regulamento interno.
 
-Se, no termo de um prazo de três meses a contar da data em que o assunto lhe foi submetido, o Conselho não tiver deliberado, as medidas serão adoptadas pela Comissão que as aplica de imediato.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31987L0217:PT:NOT)
