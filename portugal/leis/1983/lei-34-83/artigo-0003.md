@@ -14,7 +14,7 @@ e) O pessoal das missões diplomáticas e consulares, nos termos das respectivas
 
 f) As organizações estrangeiras ou internacionais, nos termos de acordos celebrados pelo Estado Português;
 
-g) Os veículos automóveis com condutor (táxis e letras A e T) e sem condutor;
+g) Os veículos automóveis com condutor com a classificação de táxis e de letras A e T;
 
 h) Os veículos automóveis destinados à instrução, quando propriedade de escolas de condução;
 
@@ -29,5 +29,7 @@ l) Os deficientes cujo grau de invalidez seja igual ou superior a 60%, nos termo
 3 - Ficam dispensadas da observância do condicionalismo referido no número anterior as pessoas colectivas de utilidade pública administrativa a quem já foi concedida a isenção do imposto sobre veículos.
 
 4 - A isenção prevista na alínea l) do n.º 1 deste artigo pode ser usufruída por cada beneficiário em relação a um veículo que utilize como combustível o gasóleo, desde que a respectiva cilindrada não ultrapasse 2500 cm3 e a propriedade esteja registada unicamente em seu nome.
+
+> Alterado pelo/a [Decreto-Lei n.º 154/89 - Diário da República n.º 108/1989, Série I de 1989-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1989-611535), em vigor a partir de 1989-05-16
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 159/87 - Diário da República n.º 78/1987, Série I de 1987-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-1987-666357), em vigor a partir de 1987-04-08
