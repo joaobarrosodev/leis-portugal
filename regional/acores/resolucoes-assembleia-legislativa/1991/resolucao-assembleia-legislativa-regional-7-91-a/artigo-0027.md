@@ -10,4 +10,6 @@
 
 5 - Fora do funcionamento efectivo do Plenário, cada um dos prazos referidos nos números anteriores é de quarenta e oito horas, e a efectividade da renúncia será comunicada ao interessado, aos representantes dos grupos parlamentares ou ao órgão competente dos partidos.
 
-Para efeitos de contagem dos prazos referidos nos n.os 2 a 5 do presente artigo, observar-se-á o disposto no Código de Processo Civil.
+6 - Para efeitos de contagem dos prazos referidos nos n.os 2 a 5 do presente artigo, observar-se-á o disposto no Código de Processo Civil.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 218/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/218-1991-682196), publicado em 1991-09-30.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-08-21 | Resolução da Assembleia Legislativa Regional n.º 7/91/A |
+| 1991-09-30 | Declaração de Rectificação n.º 218/91 |

@@ -8,4 +8,6 @@ b) À emissão de votos de congratulação, saudação, protesto ou pesar propos
 
 c) Ao tratamento pelos deputados, de assuntos de interesse político relevante para a Região.
 
-2 - O período de tempo a atribuir para efeitos do disposto na alínea c) do número anterior não pode exceder uma hora, podendo, uma só vez em cada período legislativo, ser prorrogado por mais uma hora, desde que tal seja requerido por qualquer grupo ou representação parlamentar.
+2 - O período de tempo a atribuir para efeitos do disposto na alínea c) do número anterior não pode exceder uma hora e meia, podendo ser prorrogado por mais uma hora, em cada reunião, desde que tal seja requerido por qualquer grupo ou representação parlamentar
+
+> Alterado pelo/a [Declaração de Rectificação n.º 218/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/218-1991-682196), publicado em 1991-09-30.
