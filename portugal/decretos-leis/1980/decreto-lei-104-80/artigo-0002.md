@@ -12,6 +12,8 @@ d) Apreciar e submeter a aprovação superior os orçamentos dos serviços supor
 
 e) Assegurar o contrôle financeiro da utilização das verbas, e designadamente das aprovadas pelo Ministro da Justiça, para construção, remodelação ou conservação dos edifícios afectos ao serviço do Ministério;
 
-f) Promover o apoio técnico-administrativo necessário ao funcionamento dos Serviços Sociais do Ministério;
+f) (Revogado.)
 
 g) Estudar e propor a aplicação de técnicas e métodos de gestão administrativa e financeira, visando a maximização do rendimento dos meios financeiros a seu cargo.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 235-B/83 - Diário da República n.º 126/1983, 2º Suplemento, Série I de 1983-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-b-1983-245343), em vigor a partir de 1983-06-06
