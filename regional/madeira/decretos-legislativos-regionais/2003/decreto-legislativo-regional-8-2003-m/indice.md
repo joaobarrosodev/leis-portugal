@@ -60,4 +60,6 @@
 
 [Artigo 21.º — Disposição transitória](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
