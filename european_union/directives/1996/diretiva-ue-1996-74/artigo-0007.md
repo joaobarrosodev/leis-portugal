@@ -1,0 +1,3 @@
+###### Artigo 7º
+
+Sem prejuízo das tolerâncias previstas no nº 2 do artigo 4º, no nº 3 do artigo 5º e no nº 4 do artigo 6º, as fibras visíveis e isoláveis destinadas a produzir um efeito puramente decorativo, que não ultrapassem 7 % da massa do produto acabado, bem como as fibras (por exemplo, metálicas) incorporadas a fim de obter um efeito anti-estático e que não ultrapassem 2 % da massa do produto acabado, podem não ser mencionadas nas composições centesimais previstas nos artigos 4º e 6º Em relação aos produtos referidos no nº 3 do artigo 6º, aquelas percentagens devem ser calculadas separadamente para a teia e para a trama e não relativamente à massa total do produto.
