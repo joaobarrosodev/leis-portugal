@@ -26,10 +26,12 @@ l) Cumprir as normas que no futuro entrem em vigor, ainda que estas prescrevam d
 
 m) Garantir, de forma apta e adequada, o funcionamento dos serviços concessionados em situações de crise, emergência ou guerra;
 
-n) Garantir a existência de serviços de apoio ao utilizador, nomeadamente através da disponibilização de um sistema adequado de informação e assistência e da criação de um processo transparente e de fácil acesso que permita um tratamento rápido das reclamações;
+n) Garantir a existência de serviços de apoio ao utilizador, nomeadamente através da disponibilização de um sistema adequado de informação e assistência e da criação de um processo transparente e de fácil acesso que permita um tratamento rápido das reclamações, nomeadamente em casos de extravio, furto ou roubo, deterioração ou não observância das normas de qualidade do serviço, estabelecendo, sempre que necessário, um sistema de reembolso e compensação e incluindo procedimentos que permitam apurar a imputação de responsabilidade nos casos em que esteja envolvido mais de um prestador;
 
 o) Adoptar medidas que garantam facilidades de utilização do serviço por parte de utentes com necessidades especiais, devendo, designadamente, adequar as estruturas onde esse serviço é prestado de molde a assegurar o seu fácil acesso.
 
 2 - Para efeitos do disposto na alínea c) do número anterior, a concessionária obriga-se a tomar todas as medidas necessárias e adequadas ao seu alcance para assegurar e fazer respeitar a inviolabilidade e o sigilo das correspondências, bem como a protecção de dados, nos termos da legislação em vigor, não derivando, porém, para a mesma quaisquer responsabilidades por acções ou omissões que lhe não sejam imputáveis.
 
 3 - Os trabalhadores e outros colaboradores da concessionária ficam obrigados a não revelar o conteúdo das correspondências ou outras informações de que, por causa do exercício das suas funções, fiquem conhecedores, excepto nos casos legalmente admitidos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 116/2003 - Diário da República n.º 135/2003, Série I-A de 2003-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2003-684060), em vigor a partir de 2003-06-17
