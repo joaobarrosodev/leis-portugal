@@ -132,6 +132,26 @@
 
 [Capítulo V — Pessoal](capitulo-v.md)
 
+[Artigo 55.º — Quadros](artigo-0055.md)
+
+[Artigo 56.º — Regime legal](artigo-0056.md)
+
+[Artigo 57.º — Carreiras específicas](artigo-0057.md)
+
+[Artigo 58.º — Provimento](artigo-0058.md)
+
+[Artigo 59.º — Quadros complementares](artigo-0059.md)
+
+[Artigo 60.º — Provimento dos quadros complementares](artigo-0060.md)
+
+[Artigo 61.º — Articulação de carreiras](artigo-0061.md)
+
+[Artigo 62.º — Aposentação](artigo-0062.md)
+
+[Artigo 63.º — Trabalho extraordinário](artigo-0063.md)
+
+[Artigo 64.º — Frequência de cursos de formação](artigo-0064.md)
+
 #### Secção I — Pessoal médico
 
 [Artigo 65.º — Carreiras médicas](artigo-0065.md)
@@ -193,3 +213,9 @@
 [Artigo 90.º — Técnicos de diagnóstico e terapêutica](artigo-0090.md)
 
 [Artigo 91.º — Norma revogatória](artigo-0091.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo MAPA N.º 1 — Área das circunscrições médico-legais, por círculos judiciais](anexo-mapa-n-o-1/anexo.md)
+
+[Anexo MAPA N.º 2 — Área dos institutos de medicina legal e dos gabinetes médico-legais, por comarcas](anexo-mapa-n-o-2/anexo.md)

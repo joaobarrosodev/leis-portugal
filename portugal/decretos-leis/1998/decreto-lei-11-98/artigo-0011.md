@@ -12,4 +12,6 @@ a) Prestar a assessoria que lhe for solicitada pelo Conselho, designadamente ela
 
 b) Assegurar a coordenação da actividade do secretariado, preparando todo o expediente que deva ser apreciado pelo Conselho e elaborando as actas das respectivas reuniões.
 
-5 - Pelo exercício das suas funções o secretário aufere uma remuneração correspondente a um impulso salarial de 20 pontos.
+5 - Pelo exercício das suas funções o secretário aufere um acréscimo salarial correspondente a 20% da sua remuneração base.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 9-B/98 - Diário da República n.º 100/1998, 1º Suplemento, Série I-A de 1998-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-b-1998-276576)
