@@ -1,0 +1,3 @@
+###### Artigo 157.º — Conselho Nacional da Caça e da Conservação da Fauna
+
+Até à publicação do despacho previsto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 166/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2000-335901), de 5 de Agosto (representatividade nos órgãos de natureza consultiva do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas), mantém-se em funcionamento o Conselho Nacional da Caça e da Conservação da Fauna, com a composição que lhe foi conferida pelo [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto.

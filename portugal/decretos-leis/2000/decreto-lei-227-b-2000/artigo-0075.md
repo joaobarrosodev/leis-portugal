@@ -1,0 +1,19 @@
+###### Artigo 75.º — Armas de fogo
+
+1 - Apenas podem ser utilizadas na caça as armas de fogo classificadas, nos termos da lei aplicável, como armas de caça.
+
+2 - As armas semiautomáticas, que correspondem às armas de fogo que se recarregam automaticamente por acção do disparo, apenas podem ser utilizadas no exercício da caça quando estejam previstas ou transformadas de forma que não possam comportar mais de três munições.
+
+3 - No exercício da caça com armas de fogo é proibido o uso ou detenção de:
+
+a) Cartuchos carregados com múltiplos projécteis de diâmetro superior a 4,5 mm, vulgarmente designados por zagalotes;
+
+b) Na caça às espécies de caça menor, cartuchos carregados com um projéctil único, vulgarmente designado por bala;
+
+c) Na caça às espécies de caça maior, cartuchos carregados com múltiplos projécteis, vulgarmente designados por chumbos.
+
+4 - No exercício da caça com armas de fogo os caçadores devem recolher os cartuchos vazios, após a sua utilização.
+
+5 - Fora do exercício da caça ou de actividades de carácter venatório, apenas é permitido o transporte de armas de fogo legalmente classificadas como de caça, quando descarregadas e acondicionadas em estojo ou bolsa.
+
+6 - O disposto no número anterior não é aplicável às deslocações entre locais de espera, desde que a distância entre eles não exceda 100 m.
