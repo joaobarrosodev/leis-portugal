@@ -1,4 +1,6 @@
-Processo n.º 255-A/98
+Processo n.º 2235/2001
+
+> Alterado pelo/a [Declaração de Rectificação n.º 22/2002](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2002-140141), publicado em 2002-06-27.
 
 Acordam no pleno das Secções Criminais do Supremo Tribunal de Justiça:
 
