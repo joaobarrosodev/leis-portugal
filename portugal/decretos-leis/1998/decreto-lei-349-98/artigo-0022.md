@@ -4,6 +4,8 @@
 
 2 - Os pedidos de empréstimo destinados à aquisição, construção, conservação ordinária, extraordinária e beneficiação de fogos para habitação própria ou de terrenos para a construção de habitação própria permanente serão apreciados pelas instituições de crédito, mediante avaliação, salvo se se tratar de fogos construídos ao abrigo de programas habitacionais da administração central ou local, caso em que aquelas instituições a poderão dispensar, aceitando o valor atribuído pelo organismo promotor.
 
-3 - A aprovação de um empréstimo para aquisição de habitação própria permanente, secundária ou para arrendamento e, cumulativamente, para a sua conservação ordinária, extraordinária ou beneficiação apenas pode ter lugar desde que a utilização da parte do empréstimo relativo às obras, bem como o início destas últimas, ocorra após a aquisição do imóvel, devendo a respectiva conclusão ser confirmada pela instituição de crédito mutuante.
+3 - A aprovação de um empréstimo para aquisição de habitação própria permanente, secundária ou para arrendamento e, cumulativamente, para a sua conservação ordinária, extraordinária ou beneficiação, apenas pode ter lugar desde que a utilização da parte do empréstimo relativo às obras, bem como o início destas últimas, ocorra após a aquisição do imóvel, devendo a respectiva conclusão ser confirmada pela instituição de crédito mutuante.
 
 4 - A aprovação dos empréstimos obedecerá ainda às indispensáveis regras de segurança da operação de crédito.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-L/98 - Diário da República n.º 301/1998, Suplemento n.º 7, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-l-1998-570516), em vigor a partir de 1998-11-12

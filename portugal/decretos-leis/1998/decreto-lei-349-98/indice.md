@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Regime de crédito](artigo-0002.md)
+[Artigo 2.º — Regimes de créditos](artigo-0002.md)
 
 [Artigo 3.º — Prazo dos empréstimos e cálculo dos juros](artigo-0003.md)
 
@@ -66,6 +66,8 @@
 
 [Artigo 26.º — Pagamento das bonificações](artigo-0026.md)
 
+[Artigo 26.º-A — Acompanhamento, verificação e obrigações de informação](artigo-0026-a.md)
+
 [Artigo 27.º — Taxa de referência para o cálculo de bonificações](artigo-0027.md)
 
 [Artigo 28.º — Mudança do regime de crédito e de instituição de crédito mutuante](artigo-0028.md)
@@ -85,3 +87,5 @@
 [Artigo 35.º — Situações transitórias](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
