@@ -22,9 +22,9 @@
 
 5 - Às aquisições realizadas ao abrigo do regime de conta poupança-habitação aplica-se a redução emolumentar prevista no n.º 1, se esta for mais favorável do que a prevista naquele regime.
 
-6 - A transmissão isolada de partes indivisas de imóveis rústicos e urbanos, efectuadas nos termos e condições constantes dos n.os 1 e 2, goza das reduções emolumentares aí previstas, se pelo acto de aquisição o adquirente concentrar na sua esfera jurídica a totalidade do direito de propriedade do imóvel.
+6 - A transmissão isolada de partes indivisas de imóveis rústicos e urbanos, efectuadas nos termos e condições constantes dos n.os 1 e 4, goza das reduções emolumentares aí previstas, se pelo acto de aquisição o adquirente concentrar na sua esfera jurídica a totalidade do direito de propriedade do imóvel.
 
-7 - Goza igualmente do benefício previsto no n.º 1 a aquisição simultânea e pelo mesmo sujeito, da sua propriedade e do usufruto de imóveis rústicos e urbanos para habitação própria e permanente, titulada nos termos atrás descritos.
+7 - Goza igualmente do benefício previsto no n.º 1 a aquisição simultânea e pelo mesmo sujeito, da nua propriedade e do usufruto de imóveis rústicos e urbanos para habitação própria e permanente, titulada nos termos atrás descritos.
 
 8 - Para efeitos do disposto no n.º 1, considera-se como valor do acto o preço global ou o valor total atribuído aos imóveis ou a soma dos seus valores patrimoniais, se superior.
 
@@ -40,11 +40,23 @@
 
 11 - Os emolumentos devidos pelo fornecimento de cópias totais do ficheiro central de pessoas colectivas (FCPC) e do registo de pessoas colectivas religiosas (RPCR), quando solicitadas por pessoas colectivas religiosas são reduzidos a metade.
 
-12 - A Comissão da Liberdade Religiosa goza de isenção emolumentar pelo acesso à base de dados do Registo Nacional de Pessoas Colectivas Religiosas, efectuado nos termos previstos no respectivo regime.
+12 - A Comissão da Liberdade Religiosa goza de isenção emolumentar pelo acesso à base de dados do registo de pessoas colectivas religiosas, efectuado nos termos previstos no respectivo regime.
 
-13 - Estão isentos de tributação emolumentar os actos praticados pela Direcção-Geral do Património ou pelos seus legítimos representantes, nos serviços dos registos e do notariado, relacionados com a aquisição e administração dos bens do domínio privado do Estado.
+13 - Estão isentos de tributação emolumentar os actos notariais e de registo relacionados com a aquisição e administração de bens imóveis pertencentes ao domínio privado do Estado em que a Direcção-Geral do Património ou outros serviços da administração directa ou indirecta do Estado tenham intervenção ou sejam por eles requeridos.
 
-14 - A isenção emolumentar prevista no número anterior vigora até ao final de 2004, não abrangendo os emolumentos pessoais nem as importâncias correspondentes à participação emolumentar devida aos notários, conservadores e oficiais de registo e do notariado pela sua intervenção nos actos.
+14 - Estão isentos de tributação emolumentar os actos de registo requeridos pelos institutos públicos relacionados com a regularização extraordinária da situação jurídica dos bens imóveis pertencentes ao seu património próprio nos termos previstos em legislação especial.
+
+15 - Estão isentos de tributação emolumentar os actos de registo requeridos pelos adquirentes de bens imóveis ao Estado ou a instituto público necessários à regularização da situação jurídica dos mesmos nos termos previstos na legislação referida no número anterior, com excepção do registo da aquisição ao Estado ou ao instituto público.
+
+16 - As isenções emolumentares previstas nos n.os 13 a 15 vigoram até ao final de 2008, sendo as previstas no n.º 13 aplicáveis, no que respeita aos actos notariais, apenas aos actos praticados pelos notários públicos durante o período transitório previsto no artigo 106.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de Fevereiro.
+
+17 - Estão isentos de tributação emolumentar os actos notariais e de registo exigidos para execução de providências integradoras ou decorrentes de plano de insolvência judicialmente homologado que visem o saneamento da empresa, através da recuperação do seu titular ou da sua transmissão, total ou parcial, a outra ou outras entidades.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 199/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2004-480709), em vigor a partir de 2004-08-23
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
 

@@ -32,7 +32,7 @@
 
 7.2 - Emissão de certidão ou cópia de registo informático quando requeridas por pessoas colectivas religiosas ... 5
 
-7.3 - Requisição e emissão de certidão ou fotocópia certificada de documentos depositados no Registo Nacional de Pessoas Colectivas Religiosas, além do emolumento previsto no número anterior, acresce, por cada página ... 1
+7.3 - Requisição e emissão de certidão ou fotocópia certificada de documentos depositados no registo de pessoas colectivas religiosas, além do emolumento previsto no número anterior, acresce, por cada página ... 1
 
 7.4 - Fotocópia não certificada dos documentos previstos no número anterior, por cada página ... 0,50
 
@@ -79,5 +79,7 @@ A partir de 201 ... 2
 8.4.1 - A nível nacional ... 500
 
 8.4.2 - A nível concelhio ... 150
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22

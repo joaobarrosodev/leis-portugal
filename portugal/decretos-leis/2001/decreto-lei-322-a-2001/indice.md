@@ -72,13 +72,17 @@
 
 [Artigo 16.º — Actos gratuitos](anexo/artigo-0016.md)
 
-#### Secção VII — Actos de registo nacional de pessoas colectivas
+#### Secção VII — Actos de Registo Nacional de Pessoas Colectivas
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
 
 [Artigo 16.º-A — Actos gratuitos](anexo/artigo-0016-a.md)
 
-#### Secção VIII — Actos de registo de automóveis
+#### Secção VIII — Actos de Registo de Automóveis
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
 
