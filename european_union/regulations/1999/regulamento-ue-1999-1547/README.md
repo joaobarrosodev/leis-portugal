@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-17 | Regulamento (CE) n° 1547/1999 da Comissão de 12 de Julho de 1999 |
+| 2005-02-11 | REGULAMENTO (CE) N. o 334/2000 e mais 9 atos |
