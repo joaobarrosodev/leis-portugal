@@ -4,7 +4,9 @@ Tendo em conta o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://dia
 
 Determina-se o seguinte:
 
-1 - É criado no quadro de pessoal da Direcção-Geral das Contribuições e Impostos um lugar de assessor principal, contingentado nos serviços centrais, a extinguir quando vagar.
+1 - É criado no quadro de pessoal da Direcção-Geral das Contribuições e Impostos um lugar de técnico economista assessor principal, contingentado nos serviços centrais, a extinguir quando vagar.
+
+> Alterado pelo/a [Despacho Normativo n.º 44/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1995-432812), publicado em 1995-08-28.
 
 2 - A criação do lugar referido no número anterior produz efeitos a partir de 19 de Dezembro de 1993.
 
