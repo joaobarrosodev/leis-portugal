@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Progressão nas carreiras em quadros das repartições de finanças](artigo-0008.md)
 
-[Artigo 9.º — Exercício dos cargos de chefia tributária](artigo-0009.md)
+[Artigo 9.º — Exercício dos cargos de chefia tributária em regime de substituição](artigo-0009.md)
 
 [Artigo 10.º — Período de instalação](artigo-0010.md)
 
