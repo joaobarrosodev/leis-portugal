@@ -70,9 +70,11 @@ c) Psicologia do Trabalho e Organizações.
 
 Número máximo de alunos
 
-1 - O número de novos alunos a admitir anualmente não pode exceder 100.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 250.
 
-2 - A frequência global do curso não pode exceder 500 alunos.
+2 - A frequência global do curso não pode exceder 1520 alunos.
+
+> Alterado pelo/a [Portaria n.º 974/2004](https://diariodarepublica.pt/dr/detalhe/portaria/974-2004-501219), publicado em 2004-07-31.
 
 6.º
 
