@@ -2,18 +2,54 @@
 
 Curso de Gestão Financeira e Fiscal
 
-Grau de bacharel - 1.º ciclo
+Grau de bacharel
 
-[(ver quadros n.os 1 a 3 no documento original)](https://files.diariodarepublica.pt/1s/1999/12/300b00/93019304.pdf)
+1.º ciclo
+
+QUADRO N.º 1
+
+1.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
+
+QUADRO N.º 2
+
+2.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
+
+QUADRO N.º 3
+
+3.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
+
+Grau de licenciado
+
+2.º ciclo
 
 Ramo de Finanças Empresariais
 
-Grau de licenciado - 2.º ciclo
+QUADRO N.º 4
 
-[(ver quadros n.os 4 e 5 no documento original)](https://files.diariodarepublica.pt/1s/1999/12/300b00/93019304.pdf)
+1.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
 
 Ramo de Fiscalidade
 
-Grau de licenciado - 2.º ciclo
+QUADRO N.º 5
 
-[(ver quadros n.os 6 e 7 no documento original)](https://files.diariodarepublica.pt/1s/1999/12/300b00/93019304.pdf)
+1.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
+
+Ramo de Instituições e Mercados Financeiros
+
+QUADRO N.º 6
+
+1.º ano
+
+[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)](https://files.diariodarepublica.pt/1s/2002/07/172b00/55335536.pdf)
+
+> Alterado pelo/a [Portaria n.º 892/2002](https://diariodarepublica.pt/dr/detalhe/portaria/892-2002-197532), publicado em 2002-07-27.

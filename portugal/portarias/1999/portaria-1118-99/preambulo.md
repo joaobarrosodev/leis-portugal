@@ -16,6 +16,20 @@ Plano de estudos
 
 É aprovado o plano de estudos do curso bietápico de licenciatura em Gestão Financeira e Fiscal do Instituto de Estudos Superiores Financeiros e Fiscais do Porto, cujo funcionamento foi autorizado pela [Portaria n.º 457-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/457-a-1998-300227), de 29 de Julho, alterada pela [Portaria n.º 680-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/680-a-1998-273989), de 31 de Agosto, nos termos do anexo à presente portaria.
 
+1.º-A
+
+Unidades curriculares de opção
+
+O elenco de unidades curriculares de opção a oferecer é fixado pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+1.º-B
+
+Duração do semestre lectivo
+
+O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
+
+> Aditado pelo/a [Portaria n.º 892/2002](https://diariodarepublica.pt/dr/detalhe/portaria/892-2002-197532), publicado em 2002-07-27.
+
 2.º
 
 Número máximo de alunos
