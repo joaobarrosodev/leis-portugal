@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-01-04 | Decreto-Lei n.º 46826 |
+| 1967-04-15 | leis-portugal (ato por identificar) |
