@@ -8,11 +8,15 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades constantes da planta anexa, denominadas «Herdades da Amieira, Marvila, Taipinhas e Paulinho», situadas nas freguesias de Ponte de Sor e Montargil, concelho de Ponte de Sor, com uma área de 2694,05 ha.
 
-2.º Nesta área, até ao dia 31 de Maio de 2003, é concessionada à Sociedade Turismo Rural e Cinegético das Herdades de Amieira e Marvila, Lda., a exploração de uma zona de caça turística (processo n.º 554 da Direcção-Geral das Florestas).
+2.º Nesta área, até 31 de Maio de 2003, é concessionada à Casa Vaz Monteiro, Agricultura, Turismo Rural e Cinegético, Lda., a exploração de uma zona de caça turística (processo n.º 554 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 254-CS/96](https://diariodarepublica.pt/dr/detalhe/portaria/254-cs-1996-157266), publicado em 1996-07-15.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os caçadores, em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 
-4.º Nesta zona de caça, a Sociedade Turismo Rural e Cinegético das Herdades de Amieira e Marvila, Lda., entidade responsável pela sua gestão, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos, processos e meios de caça respectivos.
+4.º Nesta zona de caça, a Casa Vaz Monteiro, Agricultura, Turismo Rural e Cinegético, Lda., entidade responsável pela sua gestão, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado pela Direcção-Geral das Florestas, nomeadamente no respeitante aos limites anuais de cada uma das espécies, períodos, processos e meios de caça respectivos.
+
+> Alterado pelo/a [Portaria n.º 254-CS/96](https://diariodarepublica.pt/dr/detalhe/portaria/254-cs-1996-157266), publicado em 1996-07-15.
 
 5.º A entidade concessionária fica obrigada a fazer cumprir as disposições legais e regulamentares do exercício da caça, e bem assim as regras constantes do plano de ordenamento e exploração respectivo, sem prejuízo da responsabilidade pessoal dos infractores.
 
