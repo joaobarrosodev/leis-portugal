@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-10-16 | Decreto-Lei n.º 49304 |
+| 1970-12-23 | leis-portugal (ato por identificar) |

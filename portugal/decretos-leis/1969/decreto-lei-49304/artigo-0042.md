@@ -1,0 +1,3 @@
+###### Artigo 42.º
+
+As disponibilidades em moeda estrangeira dos fundos cambiais que não tiverem sido entregues nas respectivas contas de reserva abertas no Banco de Portugal, na medida em que não forem necessárias para assegurar, quer a liquidação de operações com o estrangeiro ou de pagamentos interterritoriais requeridos pela economia da respectiva província ultramarina, quer a regularização de débitos líquidos resultantes de operações interterritoriais, poderão, a pedido dos fundos cambiais e por conta destes, ser aplicadas pelos correspondentes bancos emissores ultramarinos em operações a prazo, liquidáveis até um ano, sendo os rendimentos desta aplicação, deduzidos das inerentes despesas ou encargos, creditados aos ditos fundos.

@@ -1,0 +1,3 @@
+###### Artigo 21.º
+
+Os encargos das inspecções provinciais do comércio bancário serão suportados pelas receitas dos fundos cambiais referidas no capítulo III do presente decreto-lei e pelas receitas mencionadas nos artigos 14.º e 109.º do [Decreto-Lei n.º 45296](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45296-1963-687387), de 8 de Outubro de 1963. Os encargos das inspecções provinciais de crédito e seguros serão suportados não só pelas receitas antes indicadas, mas também por aquelas a que se refere o artigo 2.º do [Decreto n.º 37076](https://diariodarepublica.pt/dr/detalhe/decreto/37076-1948-372792), de 29 de Setembro de 1948.
