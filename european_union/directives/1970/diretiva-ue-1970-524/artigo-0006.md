@@ -1,17 +1,9 @@
-###### Artigo 6º.
+###### Artigo 6.º
 
-1. O Conselho, sob proposta da Comissão e tendo em conta o estado dos conhecimentos científicos e técnicos, - fixará os critérios de pureza dos aditivos referidos na presente directiva,
+1. O Estado-membro relator pode cobrar uma taxa, consoante os grupos de aditivos e a natureza da autorização comunitária requerida, pelo exame dos processos decorrente das obrigações previstas no n.o 2 do artigo 4.o, no n.o 1 do artigo 9.oB, no n.o 3 do artigo 9.oC e no n.o 4 do artigo 9.oG. Essa taxa deverá ser paga no momento da apresentação do processo.
 
-- adoptará as alterações a introduzir no Anexo I.
+[▼M105](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998L0092:PT:NOT)
 
-2. Para a alteração do Anexo I, o Conselho aplicará os seguintes princípios: A. Uma substância só é inscrita no Anexo I, desde que: a) incorporada nos alimentos para animais, a substância tenha um efeito favorável nas características destes alimentos ou na produção animal;
+2. O Conselho, deliberando por maioria qualificada, sob proposta da Comissão adoptará regras para o cálculo do valor da taxa referida no n.o 1, antes de 1 de Abril de 1999.
 
-b) tendo em conta o teor admitido nos alimentos, a substância não tenha influência desfavorável na saúde animal ou humana e não cause prejuízo ao consumidor, alterando as características dos produtos animais;
-
-c) a substância seja controlável, do ponto de vista da sua natureza e do seu teor nos alimentos;
-
-d) tendo em conta o teor admitido nos alimentos, seja excluído um tratamento ou uma prevenção das doenças animais; esta condição não se aplica às substâncias do tipo das que figuram na parte D do Anexo I;
-
-e) por razões sérias relativas à saúde humana ou animal, a substância não deve ser reservada ao uso médico ou veterinário.
-
-B. Uma substância é suprimida do Anexo I, se uma das condições enumeradas no ponto A deixar de ser preenchida.
+[▼M100](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0051:PT:NOT)

@@ -1,5 +1,15 @@
-###### Artigo 7º.
+###### Artigo 7.º
 
-1. No caso do emprego nos alimentos para animais de um dos aditivos enumerados no Anexo I, ou do seu teor máximo fixado ser susceptível de representar um perigo para a saúde animal ou humana, qualquer Estado-membro pode, por um período máximo de quatro meses, suspender a autorização do emprego deste aditivo ou reduzir o seu teor máximo fixado. O Estado-membro informará imediatamente a Comissão, que consultará os Estados-membros, no quadro do Comité Permanente dos Alimentos para Animais, instituído pela Decisão do Conselho de 20 de Julho de 1970 (1).
+1. Os Estados-membros e a Comissão zelarão por que sejam mantidas confidenciais as informações cuja divulgação possa infringir os direitos de propriedade industrial e comercial.
 
-2. Sob proposta da Comissão, o Conselho, deliberando por unanimidade, decidirá, sem demoras, se o Anexo I deve ser modificado e, se for caso disso, adoptará, por meio de directiva, as modificações necessárias. Se necessário, o Conselho, deliberando por maioria qualificada, sob proposta da Comissão, poderá igualmente prolongar por um ano, no máximo, o período mencionado no nº. 1.
+2. A confidencialidade não se aplica:
+
+— às designações e à composição do aditivo,
+
+— às propriedades físico-químicas e biológicas do aditivo,
+
+— à interpretação dos dados farmacológicos, toxicológicos e ecotoxicológicos do aditivo,
+
+— aos métodos de análise para controlo do próprio aditivo e do aditivo nas pré-misturas, nos alimentos e, se necessário, nas matérias-primas,
+
+— aos métodos de controlo dos resíduos do aditivo ou dos seus metabolitos nos produtos animais.

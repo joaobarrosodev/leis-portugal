@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-12-14 | Directiva 70/524/CEE do Conselho, de 23 de Novembro de 1970 |
+| 2003-03-31 | leis-portugal (ato por identificar) |
