@@ -6,6 +6,8 @@
 
 3 - Sem prejuízo do disposto nos números anteriores e no número seguinte, são aplicáveis, com as necessárias adaptações, à dissolução judicial, à liquidação judicial em benefício dos sócios e à falência de empresas de seguros as normas gerais constantes, designadamente, do Código de Processo Civil e do Código dos Processos Especiais de Recuperação da Empresa e de Falência.
 
-4 - Compete ao Instituto de Seguros de Portugal, com autorização do Ministro das Finanças, a nomeação dos liquidatários, judiciais ou extrajudiciais, de empresas de seguros.
+4 - Compete ao Instituto de Seguros de Portugal a nomeação dos liquidatários judiciais ou extrajudiciais de empresas de seguros.
 
 5 - A manifesta insuficiência do activo para satisfação do passivo constitui fundamento de declaração de falência das empresas de seguros.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

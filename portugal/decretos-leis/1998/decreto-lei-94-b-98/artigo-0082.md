@@ -1,33 +1,35 @@
 ###### Artigo 82.º — Taxa técnica de juro
 
-1 - A taxa técnica de juro utilizada, devendo ser escolhida de forma prudente, é fixada de acordo com a regulamentação em vigor para a actividade seguradora, em aplicação dos seguintes princípios:
+1 - A taxa técnica de juro a utilizar no cálculo da provisão matemática do ramo «Vida» deve ser escolhida de forma prudente, tendo em consideração a natureza e a maturidade dos compromissos assumidos, bem como os activos em que a empresa de seguros se propõe investir os valores correspondentes àquela provisão.
 
-a) O Instituto de Seguros de Portugal fixa, em relação a todos os tipos de contratos, uma ou mais taxas de juro máximas, em especial de acordo com as seguintes regras:
+2 - Sem prejuízo do disposto nos n.os 3, 4 e 5, para os contratos que incluem uma garantia de taxa de juro, o Instituto de Seguros de Portugal fixará, por norma regulamentar, uma taxa de juro máxima que pode variar consoante a divisa em que o contrato estiver expresso.
 
-i) Nos contratos que incluem uma garantia de taxa de juro, o Instituto de Seguros de Portugal fixará uma taxa de juro máxima única. Essa taxa pode variar consoante a divisa em que o contrato estiver expresso, desde que não exceda 60% da taxa dos empréstimos obrigacionistas do Estado em cuja moeda o contrato estiver celebrado.
+3 - A fixação de uma taxa de juro máxima não impede que a empresa de seguros utilize uma taxa mais baixa.
 
-Se se tratar de um contrato em ecus, esse limite é fixado por referência aos empréstimos obrigacionistas das instituições comunitárias, expressos em ecus;
+4 - Nas situações em que a empresa de seguros efectue o investimento autónomo das provisões matemáticas, afectando aplicações a determinados contratos de seguro, a taxa técnica de juro a utilizar no cálculo da provisão matemática do ramo «Vida» pode ser determinada em função da rendibilidade dessas aplicações, desde que sejam cumpridas as margens e os requisitos estabelecidos por norma regulamentar do Instituto de Seguros de Portugal.
 
-ii) Se, nos termos do segundo período da subalínea anterior, for fixada uma taxa de juro máxima para os contratos expressos na moeda de um Estado membro, o Instituto de Seguros de Portugal consulta previamente a autoridade competente do Estado membro em cuja divisa o contrato está celebrado;
+5 - A taxa máxima referida no n.º 2 pode, nos termos regulamentares, não se aplicar ainda às seguintes categorias de contratos:
 
-iii) Nos casos em que os activos da empresa não são avaliados pelo seu valor de aquisição, pode ser prevista a possibilidade de se calcular uma ou várias taxas máximas tendo em conta o rendimento dos activos correspondentes em carteira nessa data, deduzido uma margem prudencial e, concretamente, no que se refere aos contratos de prémios periódicos, tendo ainda em conta o rendimento previsível dos activos futuros.
+a) Contratos de seguros e operações ligados a fundos de investimento;
 
-O Instituto de Seguros de Portugal fixa a margem prudencial e a ou as taxas de juro máximas aplicadas ao rendimento previsível dos activos futuros;
+b) Contratos de prémio único com uma duração máxima de oito anos;
 
-b) A fixação de uma taxa de juro máxima não impede que a empresa utilize uma taxa mais baixa;
+c) Contratos sem participação nos resultados.
 
-c) Pode, nos termos da regulamentação em vigor, não se aplicar o disposto na alínea a) às seguintes categorias de contratos:
+Nos casos referidos nas últimas duas alíneas, ao escolher uma taxa de juro prudente, pode tomar-se em conta a moeda em que o contrato está expresso e os activos correspondentes em carteira nessa data, bem como o rendimento previsível dos activos futuros.
 
-i) Contratos em unidades de participação;
+A taxa de juro utilizada nunca pode ser superior ao rendimento dos activos, calculado segundo as regras de contabilidade para a actividade seguradora, após dedução adequada.
 
-ii) Contratos de prémio único com uma duração máxima de oito anos;
+6 - A taxa máxima fixada nos termos do n.º 2 será notificada à Comissão das Comunidades Europeias e às autoridades competentes dos Estados-Membros que o solicitarem.
 
-iii) Contratos sem participação nos resultados.
+7 - Se, num determinado exercício, a taxa de rendibilidade efectiva das aplicações que se encontram a representar as provisões matemáticas do ramo «Vida», com excepção daquelas que estão especificamente afectas a determinados contratos de seguro, for inferior à taxa técnica de juro média ponderada utilizada na determinação das provisões matemáticas dos produtos sem a citada afectação específica, a empresa de seguros deve constituir nas suas contas uma provisão técnica adicional, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal.
 
-Nos casos referidos nas últimas duas subalíneas, ao escolher uma taxa de juro prudente, pode tomar-se em conta a moeda em que o contrato está expresso e os activos correspondentes em carteira nessa data, bem como, nos casos em que os activos da empresa forem avaliados pelo seu valor actual, o rendimento previsível dos activos futuros.
+8 - De igual modo, se uma empresa de seguros não cumprir as margens e os requisitos que permitem a aplicação do disposto no n.º 4, haverá lugar à constituição de uma provisão técnica adicional, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal.
 
-A taxa de juro utilizada nunca pode ser superior ao rendimento dos activos, calculado segundo as regras de contabilidade para a actividade seguradora, após dedução adequada;
+9 - A provisão técnica adicional referida nos n.os 7 e 8, denominada provisão para compromissos de taxa, deve ser incluída na provisão de seguros e operações do ramo «Vida», sendo globalmente calculada para os seguros e operações do ramo «Vida» a que diga respeito.
 
-d) As empresas de seguros devem constituir nas suas contas uma provisão destinada a fazer face aos compromissos de taxa assumidos para com os segurados, a incluir na provisão matemática, sempre que o rendimento actual ou previsível do activo da empresa não seja suficiente para cobrir esses compromissos.
+10 - O disposto nos n.os 7 e 8 não se aplicará se a empresa de seguros demonstrar, com base em critérios razoáveis e prudentes e na situação real da sua carteira de activos e responsabilidades, que a rendibilidade a obter no exercício em curso e nos seguintes será suficiente para garantir os compromissos assumidos.
 
-2 - As taxas máximas fixadas nos termos da alínea a) do número anterior serão notificadas à Comissão da Comunidade Europeia e às autoridades competentes dos Estados membros que o solicitarem.
+11 - Os princípios constantes dos números anteriores aplicam-se, com as devidas adaptações, a todos os seguros relativamente aos quais sejam constituídas provisões matemáticas, nos termos da lei em vigor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

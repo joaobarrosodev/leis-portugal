@@ -1,7 +1,11 @@
 ###### Artigo 185.º — Objecto
 
-1 - As empresas de seguros estabelecidas em Portugal que explorem o ramo «Vida» podem, nos termos das disposições da presente secção, celebrar contratos e operações com expressão em euros ou moeda estrangeira.
+1 - As empresas de seguros estabelecidas em Portugal que explorem o ramo «Vida» podem, nos termos das disposições da presente secção, celebrar contratos e operações com expressão em moeda estrangeira.
 
-2 - Sem prejuízo da possibilidade de conversão em escudos, nos termos do n.º 2 do artigo 245.º, as obrigações pecuniárias, quer do tomador de seguro ou subscritor, quer da empresa de seguros, deverão ser expressas na mesma moeda.
+2 - Sem prejuízo da possibilidade de conversão em euros, nos termos do n.º 4 seguinte, as obrigações pecuniárias, quer do tomador de seguro ou subscritor, quer da empresa de seguros, deverão ser expressas na mesma moeda.
 
 3 - Fica vedada às referidas empresas de seguros a celebração de contratos do ramo «Vida» em espécie.
+
+4 - Em relação aos contratos referidos no n.º 1, a taxa de câmbio do euro será a divulgada pelo Banco de Portugal, nos termos dos n.os 3 a 8 do seu Aviso n.º 1/99, de 4 de Janeiro, no dia anterior àquele em que é emitido o recibo para pagamento do prémio ou prestação ou àquele em que se vence a obrigação por parte da empresa de seguros.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

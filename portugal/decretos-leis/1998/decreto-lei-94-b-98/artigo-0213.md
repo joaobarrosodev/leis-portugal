@@ -26,4 +26,6 @@ l) O incumprimento do dever de utilização de cláusulas ou apólices uniformes
 
 m) O incumprimento dos deveres que à entidade gestora de fundos de pensões incumbem, relativamente à extinção dos fundos que gere;
 
-n) A utilização de interpostas pessoas, tal como definidas no n.º 8 no artigo 648.º do Código do Mercado de Valores Mobiliários, com a finalidade de atingir um resultado cuja obtenção directa implicaria a prática de contra-ordenação.
+n) A utilização de interpostas pessoas com a finalidade de atingir um resultado cuja obtenção directa implicaria a prática de contra-ordenação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

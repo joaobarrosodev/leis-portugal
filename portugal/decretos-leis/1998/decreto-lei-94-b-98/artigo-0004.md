@@ -6,10 +6,12 @@ a) Estatuto que preveja a possibilidade de proceder a reforços de quotizações
 
 b) Actividade que apenas respeite à cobertura de riscos inerentes ao seguro pecuário;
 
-c) Montante anual de quotizações e ou prémios não superior ao contravalor em escudos de 1 milhão de ecus.
+c) Montante anual de quotizações e ou prémios não superior a 1 milhão de euros.
 
 2 - O presente diploma não é igualmente aplicável às sociedades de assistência que apresentem, cumulativamente, as seguintes características:
 
 a) Exercício da actividade restrito ao ramo de seguro referido no n.º 18) do artigo 123.º, com carácter puramente local e limitado a prestações em espécie;
 
-b) Montante anual das receitas processadas não superior ao contravalor em escudos de 200000 ECU.
+b) Montante anual das receitas processadas não superior a (euro) 200000.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

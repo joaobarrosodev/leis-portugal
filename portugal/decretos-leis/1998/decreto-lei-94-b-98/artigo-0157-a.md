@@ -1,0 +1,7 @@
+###### Artigo 157.º-A — Colaboração para o exercício da supervisão
+
+1 - Caso uma empresa de seguros e quer uma instituição de crédito ou uma empresa de investimento, quer ambas, se encontrem em relação de participação, ou tenham uma empresa participante comum, o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários fornecerão ao Instituto de Seguros de Portugal todas as informações necessárias ao exercício por este das suas funções de supervisão.
+
+2 - Às informações recebidas e às trocas de informação nos termos do número anterior aplica-se o disposto na secção II do presente capítulo.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

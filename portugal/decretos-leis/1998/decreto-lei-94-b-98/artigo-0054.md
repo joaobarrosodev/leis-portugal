@@ -12,8 +12,10 @@
 
 6 - Não sendo regularizada a situação no prazo fixado, poderá ser revogada a autorização, nos termos do artigo 19.º, n.º 1, alínea f).
 
-7 - O Instituto de Seguros de Portugal deve, no prazo de 15 dias, analisar os documentos recebidos em cumprimento do disposto nos números anteriores e, quando for caso disso, comunicar ao Ministro das Finanças as irregularidades detectadas, propondo a revogação da autorização.
+7 - O Instituto de Seguros de Portugal deve, no prazo de 15 dias, analisar os documentos recebidos em cumprimento do disposto nos números anteriores.
 
 8 - Sem prejuízo do que resulte de outras disposições legais aplicáveis, a falta de registo não determina, por si só, invalidade dos actos praticados pela pessoa em causa no exercício das suas funções.
 
-9 - O disposto no presente artigo aplica-se, com as necessárias adaptações, aos mandatários gerais, tendo em atenção os requisitos definidos no artigo 37.º
+9 - O disposto no presente artigo aplica-se, com as necessárias adaptações, aos mandatários gerais, tendo em atenção os requisitos definidos no artigo 37.º, e, bem assim, o previsto no n.º 1 do artigo 39.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

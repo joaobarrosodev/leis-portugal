@@ -1,7 +1,5 @@
-###### Artigo 194.º — Contracção de empréstimos subordinados
+###### Artigo 194.º — Princípio
 
-É permitida a contracção e emissão de empréstimos subordinados por empresas de seguros ou de resseguros nos termos previstos no artigo 96.º, n.º 1, alínea g), e n.º 3, e no artigo 98.º, n.º 2, alínea e), desde que observadas, cumulativamente, as seguintes condições:
+As empresas de seguros estão autorizadas a contrair ou emitir empréstimos nos termos do presente diploma.
 
-a) O produto da emissão seja destinado a aquisição de imóveis e bens de equipamento que sejam indispensáveis para a sua instalação ou funcionamento ou à prossecução do seu objecto social;
-
-b) A emissão fica dependente de autorização prévia do Instituto de Seguros de Portugal.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

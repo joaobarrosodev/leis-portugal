@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Instrução do requerimento
 
-1 - O requerimento de autorização é dirigido ao Ministro das Finanças, ou directamente ao Instituto de Seguros de Portugal, se nele tiver sido delegada essa competência, e instruído com os seguintes elementos:
+1 - O requerimento de autorização é dirigido ao Instituto de Seguros de Portugal e instruído com os seguintes elementos:
 
 a) Acta da reunião em que foi deliberada a constituição da sociedade;
 
@@ -46,22 +46,22 @@ iii) Custos de aquisição, explicitando as comissões, e custos administrativos
 
 II) Previsão do número de trabalhadores e respectiva massa salarial;
 
-III) Previsão da situação de tesouraria;
+III) Previsão da demonstração dos fluxos de caixa;
 
 IV) Previsão dos meios financeiros necessários à representação das provisões técnicas;
 
 V) Previsão da margem de solvência e dos meios financeiros necessários à sua cobertura, em conformidade com as disposições legais em vigor.
 
-4 - Quando no capital da empresa de seguros participem pessoas, singulares ou colectivas, nacionais de países não pertencentes à Comunidade Europeia, o requerimento de autorização é ainda instruído, relativamente aos accionistas iniciais que sejam pessoas colectivas, com uma memória explicativa da actividade no âmbito internacional e, nomeadamente, nas relações seguradoras, resseguradoras ou de outro tipo mantidas com empresas ou entidades portuguesas.
+4 - As hipóteses e os pressupostos em que se baseia a elaboração das projecções incluídas no programa previsto no número anterior serão devida e especificamente fundamentadas.
 
-5 - Todos os documentos destinados a instruir o pedido de autorização devem ser apresentados nos termos do artigo 2.º do Decreto-Lei n.º 435/86, de 31 de Dezembro, com a redacção que lhe foi dada pelo artigo único do Decreto-Lei n.º 2/88, de 14 de Janeiro, e redigidos em português ou devidamente traduzidos e legalizados.
+5 - Quando no capital da empresa de seguros participem pessoas, singulares ou colectivas, nacionais de países não pertencentes à Comunidade Europeia, o requerimento de autorização é ainda instruído, relativamente aos accionistas iniciais que sejam pessoas colectivas, com uma memória explicativa da actividade no âmbito internacional e, nomeadamente, nas relações seguradoras, resseguradoras ou de outro tipo mantidas com empresas ou entidades portuguesas.
 
-6 - Os requerentes devem designar quem os representa perante as autoridades encarregadas de apreciar o processo de autorização e indicar os técnicos, nomeadamente o actuário, o financeiro e o jurista, responsáveis, respectivamente, pelas partes técnica, financeira e jurídica do processo.
+6 - Todos os documentos destinados a instruir o pedido de autorização devem ser apresentados nos termos do Decreto-Lei n.º 112/90, de 4 de Abril, rectificado pela Declaração de 30 de Abril de 1990, e redigidos em português ou devidamente traduzidos e legalizados.
 
-7 - Relativamente aos técnicos referidos no número anterior, devem os requerentes apresentar os respectivos currículos profissionais.
+7 - Os requerentes devem designar quem os representa perante as autoridades encarregadas de apreciar o processo de autorização e indicar os técnicos, nomeadamente o actuário, o financeiro e o jurista, responsáveis, respectivamente, pelas partes técnica, financeira e jurídica do processo.
 
-8 - A instrução do processo deve incluir ainda um parecer do actuário responsável sobre a adequação das tarifas, das provisões técnicas e do resseguro.
+8 - Relativamente aos técnicos referidos no número anterior, devem os requerentes apresentar os respectivos currículos profissionais.
 
-9 - A intervenção do actuário prevista no número anterior é igualmente exigível durante o exercício da actividade da seguradora para as empresas a que se refere o artigo 1.º
+9 - A instrução do processo deve incluir ainda um parecer de um actuário, que cumpra os requisitos aplicáveis ao actuário responsável, sobre a adequação das tarifas, das provisões técnicas e do resseguro.
 
-10 - Por portaria do Ministro das Finanças, sob proposta do Instituto de Seguros de Portugal, são fixadas as condições e funções a preencher pelo actuário referido no número anterior.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -1,0 +1,21 @@
+###### Artigo 172.º-B — Âmbito positivo
+
+1 - Sem prejuízo da respectiva supervisão individual, estão sujeitas à supervisão complementar prevista na presente secção as empresas de seguros com sede em Portugal:
+
+a) Que sejam empresas participantes de pelo menos uma empresa de seguros, uma empresa de resseguros ou uma empresa de seguros de um país terceiro;
+
+b) Cuja empresa mãe seja uma sociedade gestora de participações no sector dos seguros, uma empresa de resseguros ou uma empresa de seguros de um país terceiro;
+
+c) Cuja empresa mãe seja uma sociedade gestora de participações mista de seguros.
+
+2 - A supervisão complementar tem em conta:
+
+a) As empresas participadas da empresa de seguros;
+
+b) As empresas participantes da empresa de seguros;
+
+c) As empresas participadas de uma empresa participante da empresa de seguros.
+
+3 - O exercício da supervisão complementar não implica que o Instituto de Seguros de Portugal supervisione as empresas de seguros de um país terceiro, as sociedades gestoras de participações no sector dos seguros, as sociedades gestoras de participações mistas de seguros ou as empresas de resseguros, individualmente consideradas.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -4,7 +4,7 @@
 
 a) Verificar a conformidade técnica, financeira, legal e fiscal da actividade das empresas de seguros e resseguros sob a sua supervisão;
 
-b) Obter informações pormenorizadas sobre a situação das empresas de seguros e o conjunto das suas actividades através, nomeadamente, da recolha de dados, da exigência de documentos relativos ao exercício da actividade seguradora ou de inspecções a efectuar nas instalações da empresa;
+b) Obter informações pormenorizadas sobre a situação das empresas de seguros e o conjunto das suas actividades, através, nomeadamente, da recolha de dados, da exigência de documentos relativos ao exercício da actividade seguradora ou de inspecções a efectuar nas instalações da empresa;
 
 c) Adoptar, em relação às empresas de seguros, seus dirigentes responsáveis ou pessoas que as controlam, todas as medidas adequadas e necessárias não só para garantir que as suas actividades observam as disposições legais e regulamentares que lhes são aplicáveis e, nomeadamente, o programa de actividades, como também para evitar ou eliminar qualquer irregularidade que possa prejudicar os interesses dos segurados e beneficiários;
 
@@ -23,3 +23,5 @@ f) Exercer as demais funções e atribuições previstas no presente diploma e l
 5 - As informações referidas no número anterior podem ser solicitadas a qualquer entidade ou grupo.
 
 6 - No exercício das suas funções de supervisão, o Instituto de Seguros de Portugal emitirá instruções e recomendações para que sejam sanadas as irregularidades detectadas.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-D/98 - Diário da República n.º 148/1998, Suplemento n.º 2, Série I-A de 1998-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-1998-291197), em vigor a partir de 1998-04-22

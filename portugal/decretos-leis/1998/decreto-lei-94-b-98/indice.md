@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Âmbito da autorização](artigo-0010.md)
 
+[Artigo 10.º-A — Registo no Instituto de Seguros de Portugal](artigo-0010-a.md)
+
 #### Secção II — Sociedades anónimas de seguros
 
 [Artigo 11.º — Constituição, denominação e legislação aplicável](artigo-0011.md)
@@ -170,11 +172,15 @@
 
 ## Título III — Condições de exercício da actividade seguradora
 
-### Capítulo I — Garantias financeiras
+### Capítulo I — Garantias prudenciais
 
-#### Secção I — Disposição geral
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
-[Artigo 68.º — Garantias financeiras](artigo-0068.md)
+#### Secção I — Garantias financeiras
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
+
+[Artigo 68.º — Disposição geral](artigo-0068.md)
 
 #### Secção II — Provisões técnicas
 
@@ -188,13 +194,15 @@
 
 [Artigo 72.º — Provisão para riscos em curso](artigo-0072.md)
 
-[Artigo 73.º — Provisão matemática do ramo «Vida»](artigo-0073.md)
+[Artigo 73.º — Provisão para sinistros](artigo-0073.md)
 
-[Artigo 74.º — Provisão para envelhecimento](artigo-0074.md)
+[Artigo 74.º — Provisão para participação nos resultados](artigo-0074.md)
 
-[Artigo 75.º — Provisão para sinistros](artigo-0075.md)
+[Artigo 75.º — Provisão de seguros e operações do ramo «Vida»](artigo-0075.md)
 
-[Artigo 76.º — Provisão para participação nos resultados](artigo-0076.md)
+[Artigo 75.º-A — Outras provisões a constituir para os seguros e operações do ramo «Vida»](artigo-0075-a.md)
+
+[Artigo 76.º — Provisão para envelhecimento](artigo-0076.md)
 
 [Artigo 77.º — Provisão para desvios de sinistralidade](artigo-0077.md)
 
@@ -203,6 +211,8 @@
 [Artigo 78.º — Cálculo das provisões técnicas](artigo-0078.md)
 
 [Artigo 79.º — Cálculo da provisão para prémios não adquiridos](artigo-0079.md)
+
+[Artigo 79.º-A — Cálculo da provisão para riscos em curso](artigo-0079-a.md)
 
 [Artigo 80.º — Cálculo da provisão para sinistros](artigo-0080.md)
 
@@ -266,6 +276,8 @@
 
 [Artigo 105.º — Empresas de seguros com sede em Portugal](artigo-0105.md)
 
+[Artigo 105.º-A — Elementos relativos à situação da margem de solvência e à representação das provisões técnicas](artigo-0105-a.md)
+
 [Artigo 106.º — Sucursais de empresas de seguros com sede no território de outros Estados membros](artigo-0106.md)
 
 [Artigo 107.º — Sucursais de empresas de seguros com sede fora da Comunidade Europeia](artigo-0107.md)
@@ -273,6 +285,8 @@
 [Artigo 108.º — Benefícios a sucursais de empresas de seguros com sede fora da Comunidade Europeia](artigo-0108.md)
 
 #### Secção VI — Insuficiência de garantias financeiras
+
+[Artigo 108.º-A — Risco de insuficiência](artigo-0108-a.md)
 
 [Artigo 109.º — Situação financeira insuficiente e providências de recuperação e saneamento](artigo-0109.md)
 
@@ -302,6 +316,16 @@
 
 [Artigo 122.º — Aplicação de sanções](artigo-0122.md)
 
+#### Secção VII — Outras garantias prudenciais
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
+
+[Artigo 122.º-A — Organização e controlo interno](artigo-0122-a.md)
+
+[Artigo 122.º-B — Actuário responsável](artigo-0122-b.md)
+
+[Artigo 122.º-C — Gestão sã e prudente](artigo-0122-c.md)
+
 ### Capítulo II — Ramos de seguros e supervisão de contratos e tarifas
 
 [Artigo 123.º — Ramos «Não Vida»](artigo-0123.md)
@@ -321,6 +345,10 @@
 [Artigo 130.º — Supervisão dos restantes seguros](artigo-0130.md)
 
 [Artigo 131.º — Registo de apólices](artigo-0131.md)
+
+[Artigo 131.º-A — Publicidade](artigo-0131-a.md)
+
+[Artigo 131.º-B — Intervenção do Instituto de Seguros de Portugal](artigo-0131-b.md)
 
 ### Capítulo III — Co-seguro
 
@@ -386,6 +414,18 @@
 
 [Artigo 157.º — Poderes de supervisão](artigo-0157.md)
 
+[Artigo 157.º-A — Colaboração para o exercício da supervisão](artigo-0157-a.md)
+
+[Artigo 157.º-B — Outras empresas](artigo-0157-b.md)
+
+#### Secção I-A — Da supervisão complementar em especial
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
+
+[Artigo 157.º-C — Acesso à informação relevante para a supervisão complementar](artigo-0157-c.md)
+
+[Artigo 157.º-D — Cooperação internacional para o exercício da supervisão complementar](artigo-0157-d.md)
+
 #### Secção II — Sigilo profissional
 
 [Artigo 158.º — Sigilo profissional](artigo-0158.md)
@@ -422,6 +462,24 @@
 
 [Artigo 172.º — Recurso](artigo-0172.md)
 
+#### Secção V — Supervisão complementar de empresas de seguros com sede em Portugal
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
+
+[Artigo 172.º-A — Definições](artigo-0172-a.md)
+
+[Artigo 172.º-B — Âmbito positivo](artigo-0172-b.md)
+
+[Artigo 172.º-C — Âmbito negativo](artigo-0172-c.md)
+
+[Artigo 172.º-D — Disponibilidade e qualidade da informação](artigo-0172-d.md)
+
+[Artigo 172.º-E — Operações intragrupo](artigo-0172-e.md)
+
+[Artigo 172.º-F — Requisito de solvência corrigido](artigo-0172-f.md)
+
+[Artigo 172.º-G — Supervisão complementar de empresas de seguros que sejam filiais de uma sociedade gestora de participações no sector dos seguros, de uma empresa de resseguros ou de uma empresa de seguros de um país terceiro.](artigo-0172-g.md)
+
 ### Capítulo VI — Regime fiscal
 
 [Artigo 173.º — Regime fiscal](artigo-0173.md)
@@ -429,6 +487,14 @@
 [Artigo 174.º — Cobrança](artigo-0174.md)
 
 [Artigo 175.º — Representante fiscal](artigo-0175.md)
+
+### Capítulo VII — Concorrência
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
+
+[Artigo 175.º-A — Defesa da concorrência](artigo-0175-a.md)
+
+[Artigo 175.º-B — Colaboração do Instituto de Seguros de Portugal](artigo-0175-b.md)
 
 ## Título IV — Disposições aplicáveis ao contrato de seguro
 
@@ -482,21 +548,27 @@
 
 ## Título V — Endividamento
 
-[Artigo 194.º — Contracção de empréstimos subordinados](artigo-0194.md)
+[Artigo 194.º — Princípio](artigo-0194.md)
 
-[Artigo 195.º — Contracção de empréstimos e emissão de títulos de dívida](artigo-0195.md)
+[Artigo 195.º — Regime geral](artigo-0195.md)
 
-[Artigo 196.º — Insuficiência financeira](artigo-0196.md)
+[Artigo 196.º — Regime especial](artigo-0196.md)
 
-[Artigo 197.º — Publicidade](artigo-0197.md)
+[Artigo 197.º — Elementos documentais](artigo-0197.md)
 
-[Artigo 198.º — Papel comercial](artigo-0198.md)
+[Artigo 198.º — Empresas em situação financeira insuficiente](artigo-0198.md)
 
-[Artigo 199.º — Empresas com sede fora do território português](artigo-0199.md)
+[Artigo 199.º — Fundo de amortização](artigo-0199.md)
 
-[Artigo 200.º — Obrigação de informação](artigo-0200.md)
+[Artigo 200.º — Publicidade](artigo-0200.md)
 
-[Artigo 201.º — Norma transitória](artigo-0201.md)
+[Artigo 201.º — Títulos de dívida de curto prazo](artigo-0201.md)
+
+[Artigo 201.º-A — Aquisição de acções próprias](artigo-0201-a.md)
+
+[Artigo 201.º-B — Nulidade](artigo-0201-b.md)
+
+[Artigo 201.º-C — Empresas com sede fora do território da Comunidade Europeia](artigo-0201-c.md)
 
 ## Título VI — Sanções
 
@@ -607,3 +679,5 @@
 [Artigo 246.º — Remissões](artigo-0246.md)
 
 [Artigo 247.º — Legislação revogada](artigo-0247.md)
+
+[Assinatura](assinatura.md)

@@ -2,16 +2,16 @@
 
 1 - O capital social mínimo, inteiramente realizado, para constituição de sociedades anónimas de seguros é de:
 
-a) 500000 contos, no caso de explorar apenas um dos seguintes ramos:
+a) (euro) 2500000, no caso de explorar apenas um dos seguintes ramos: «Doença», «Protecção jurídica» ou «Assistência»;
 
-«Doença», «Protecção jurídica» ou «Assistência»;
+b) (euro) 7500000, no caso de explorar mais de um dos ramos referidos na alínea anterior ou qualquer outro ou outros ramos de seguros «Não vida»;
 
-b) 1500000 contos, no caso de explorar mais de um dos ramos referidos na alínea anterior ou qualquer outro ou outros ramos de seguros «Não Vida»;
+c) (euro) 7500000, no caso de explorar o ramo «Vida»;
 
-c) 1500000 contos, no caso de explorar o ramo «Vida»;
+d) (euro) 15000000, no caso de explorar cumulativamente o ramo «Vida» com um ramo ou ramos «Não vida».
 
-d) 3000000 de contos, no caso de explorar cumulativamente o ramo «Vida» com um ramo ou ramos «Não Vida».
+2 - O capital social mínimo, inteiramente realizado, para constituição de sociedades de assistência é de (euro) 2500000.
 
-2 - O capital social mínimo, inteiramente realizado, para constituição de sociedades de assistência é de 500000 contos.
+3 - O capital mínimo, inteiramente realizado, para constituição de mútuas de seguros é de (euro) 3750000
 
-3 - O capital mínimo, inteiramente realizado, para constituição de mútuas de seguros é de 750000 contos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -54,12 +54,14 @@ c) Os riscos que respeitem aos ramos de seguro referidos nos n.os 3), 8), 9), 10
 
 4 - Os riscos referidos na alínea c) do número anterior só são considerados grandes riscos desde que, relativamente ao tomador, sejam excedidos dois dos seguintes valores:
 
-a) Total do balanço - contravalor em escudos de 6,2 milhões de ecus;
+a) Total do balanço - 6,2 milhões de euros;
 
-b) Montante líquido do volume de negócios - contravalor em escudos de 12,8 milhões de ecus;
+b) Montante líquido do volume de negócios - 12,8 milhões de euros;
 
 c) Número médio de empregados durante o último exercício - 250.
 
 5 - No caso de o tomador estar integrado num conjunto de empresas para o qual sejam elaboradas contas consolidadas, os valores referidos no número anterior são aplicados com base nessas contas.
 
 6 - São considerados riscos de massa os riscos não abrangidos pelos n.os 3 e 4 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

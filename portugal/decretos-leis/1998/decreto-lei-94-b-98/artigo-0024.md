@@ -4,10 +4,12 @@ As empresas de seguros com sede em Portugal que pretendam estabelecer uma sucurs
 
 a) Estado membro em cujo território pretendam estabelecer a sucursal;
 
-b) Programa de actividades, indicando, nomeadamente, o tipo de operações que prevêem realizar, bem como a estrutura organizativa da sucursal;
+b) Programa de actividades, nos termos dos n.os 3 e 4 do artigo 14.º, com as devidas adaptações;
 
 c) Endereço, no Estado membro da sucursal, onde os documentos lhes podem ser reclamados e entregues, entendendo-se que para o mencionado endereço deverão ser enviadas todas as comunicações dirigidas ao mandatário geral da sucursal;
 
 d) Nome e endereço do mandatário geral da sucursal, que deve ter poderes bastantes para obrigar a empresa de seguros perante terceiros e para a representar perante as autoridades e os tribunais do Estado membro da sucursal;
 
 e) Declaração comprovativa de que a empresa se tornou membro do gabinete nacional e do fundo nacional de garantia do Estado membro da sucursal, caso pretenda cobrir por intermédio da sua sucursal os riscos referidos no n.º 10) do artigo 123.º, excluindo a responsabilidade do transportador.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

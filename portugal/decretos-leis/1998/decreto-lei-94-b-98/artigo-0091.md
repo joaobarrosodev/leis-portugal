@@ -7,3 +7,5 @@ a) Pelas empresas de seguros com sede em Portugal relativamente ao conjunto da s
 b) Pelas sucursais de empresas de seguros com sede fora do território da Comunidade Europeia relativamente à actividade exercida em Portugal.
 
 2 - Sem prejuízo do disposto no número anterior, o Instituto de Seguros de Portugal pode, no âmbito das suas atribuições, determinar a apresentação de planos de representação relativos a outras datas.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

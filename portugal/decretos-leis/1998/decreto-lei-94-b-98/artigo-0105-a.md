@@ -1,0 +1,11 @@
+###### Artigo 105.º-A — Elementos relativos à situação da margem de solvência e à representação das provisões técnicas
+
+1 - Os elementos relativos à situação da margem de solvência e à representação das provisões técnicas devem ser comunicados ao Instituto de Seguros de Portugal nas datas e nos termos a definir por norma regulamentar:
+
+a) Pelas empresas de seguros com sede em Portugal relativamente ao conjunto da sua actividade;
+
+b) Pelas sucursais de empresas de seguros com sede fora do território da Comunidade Europeia relativamente à actividade exercida em Portugal.
+
+2 - A informação relativa à situação a 31 de Dezembro deve ser certificada por um revisor oficial de contas ou auditada por um auditor externo.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -1,7 +1,7 @@
 ###### Artigo 12.º — Autorização específica e prévia
 
-1 - A constituição das sociedades referidas no n.º 1 do artigo anterior depende de autorização a conceder caso a caso por despacho do Ministro das Finanças.
+1 - A constituição das sociedades referidas no n.º 1 do artigo anterior depende de autorização do Instituto de Seguros de Portugal.
 
-2 - O Ministro das Finanças pode delegar no conselho directivo do Instituto de Seguros de Portugal, por portaria, a competência a que se refere o número anterior.
+2 - A autorização é sempre precedida de parecer do respectivo Governo Regional, quando se trate da constituição de sociedade com sede numa Região Autónoma.
 
-3 - A autorização é sempre precedida de parecer do Instituto de Seguros de Portugal, bem como do respectivo Governo Regional, quando se trate da constituição de sociedade com sede numa Região Autónoma.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

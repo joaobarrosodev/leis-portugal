@@ -2,7 +2,7 @@
 
 Para efeitos do presente diploma, considera-se ainda:
 
-1) Relação de controlo ou de domínio a relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
+1) Relação de controlo ou de domínio, a relação que se dá entre uma pessoa singular ou colectiva e uma sociedade quando:
 
 a) Se verifique alguma das seguintes situações:
 
@@ -24,7 +24,7 @@ ii) Dos direitos indicados na subalínea anterior deduzem-se os direitos relativ
 
 c) Para efeitos da aplicação das subalíneas i) e iv) da alínea a), deverão ser deduzidos à totalidade dos direitos de voto correspondentes ao capital da sociedade dependente os direitos de voto relativos à participação detida por esta sociedade, por uma sua filial ou por uma pessoa em nome próprio mas por conta de qualquer destas sociedades;
 
-2) Participação qualificada a participação directa ou indirecta que represente percentagem não inferior a 10% do capital ou dos direitos de voto da instituição participada ou que, por qualquer outro motivo, possibilite influência significativa na gestão, considerando-se como equiparados aos direitos de voto do participante, para efeitos da presente definição:
+2) Participação qualificada, a participação directa ou indirecta que represente percentagem não inferior a 10% do capital ou dos direitos de voto da instituição participada ou que, por qualquer outro motivo, possibilite influência significativa na gestão, considerando-se como equiparados aos direitos de voto do participante, para efeitos da presente definição:
 
 a) Os detidos por pessoas ou sociedades referidas no n.º 2 do artigo 447.º do Código das Sociedades Comerciais;
 
@@ -46,7 +46,7 @@ i) Os que, por força de acordo, o participante ou uma das outras pessoas ou ent
 
 j) Os inerentes a acções depositadas junto do participante e que este possa exercer como entender na ausência de instruções específicas dos respectivos detentores;
 
-3) Empresa-mãe a empresa relativamente à qual se verifique qualquer das seguintes situações:
+3) Empresa-mãe, a empresa relativamente à qual se verifique qualquer das seguintes situações:
 
 a) Ter a maioria dos direitos de voto dos accionistas ou sócios de uma empresa;
 
@@ -67,3 +67,5 @@ a) Uma participação, ou seja, o facto de uma deter na outra, directamente ou a
 b) Uma relação de controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, tal como prevista nos n.os 3) e 4) do presente artigo, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 6) Constitui também relação de proximidade entre duas ou mais pessoas singulares ou colectivas a situação em que essas pessoas se encontrem ligadas de modo duradouro a uma mesma entidade através de uma relação de controlo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 11-D/98 - Diário da República n.º 148/1998, Suplemento n.º 2, Série I-A de 1998-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-1998-291197), em vigor a partir de 1998-04-22

@@ -4,9 +4,9 @@
 
 a) Não ter o interessado cumprido a obrigação de comunicação prevista no n.º 1 do artigo 43.º;
 
-b) Ter o interessado adquirido ou aumentado participação qualificada depois de ter procedido à comunicação referida no n.º 1 do artigo 43.º, mas antes de o Ministro das Finanças se ter pronunciado nos termos do n.º 1 do artigo 44.º;
+b) Ter o interessado adquirido ou aumentado participação qualificada depois de ter procedido à comunicação referida no n.º 1 do artigo 43.º, mas antes de o Instituto de Seguros de Portugal se ter pronunciado nos termos do n.º 1 do artigo 44.º;
 
-c) Ter-se o Ministro das Finanças oposto ao projecto de aquisição ou de aumento de participação comunicado.
+c) Ter-se o Instituto de Seguros de Portugal oposto ao projecto de aquisição ou de aumento de participação comunicado. c) Ter-se o Ministro das Finanças oposto ao projecto de aquisição ou de aumento de participação comunicado.
 
 2 - Quando tenha conhecimento de algum dos factos referidos no número anterior, o Instituto de Seguros de Portugal dará conhecimento deles e da consequente inibição ao órgão de administração da empresa de seguros.
 
@@ -17,3 +17,5 @@ c) Ter-se o Ministro das Finanças oposto ao projecto de aquisição ou de aumen
 5 - A deliberação em que sejam exercidos direitos de voto que se encontrem inibidos, nos termos do n.º 1, é anulável, salvo se se demonstrar que a deliberação teria sido tomada e teria sido idêntica ainda que os direitos não tivessem sido exercidos.
 
 6 - A anulabilidade pode ser arguida nos termos gerais ou ainda pelo Instituto de Seguros de Portugal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
