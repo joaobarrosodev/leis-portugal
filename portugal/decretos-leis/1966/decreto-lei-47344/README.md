@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-11-11 | Decreto-Lei n.º 343/98 |
 | 1999-07-30 | Lei n.º 59/99 |
 | 2001-06-27 | Lei n.º 16/2001 |
+| 2002-01-01 | Decreto-Lei n.º 323/2001 e mais 3 atos |
