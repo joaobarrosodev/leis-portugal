@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-03-24 | Decreto n.º 47602 |
+| 1968-12-20 | leis-portugal (ato por identificar) |
