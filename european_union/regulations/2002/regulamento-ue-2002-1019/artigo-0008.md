@@ -6,11 +6,11 @@
 
 a) Pelos serviços competentes da Comissão;
 
-b) Por uma organização de operadores aprovada pelo Estado-Membro em causa, em conformidade com o artigo 4.o A do Regulamento (CE) n.o 1638/98 do Conselho(17);
+b) Por uma organização de operadores aprovada pelo Estado-Membro em causa, em conformidade com o artigo 4.º A do Regulamento (CE) n.º 1638/98 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/75a6c54a-bdb1-4da7-87a8-83cf306fda38.0010.03/DOC_1#E0017));
 
 c) Pelo organismo de controlo de outro Estado-Membro.
 
-3. O pedido referido no n.o 2 será acompanhado de todos os elementos de informação úteis para a verificação pedida, e nomeadamente:
+3. O pedido referido no n.º 2 será acompanhado de todos os elementos de informação úteis para a verificação pedida, e nomeadamente:
 
 a) Da data da colheita ou da compra do azeite ou óleo em causa;
 
@@ -24,4 +24,4 @@ e) Dos resultados da análise ou de outras peritagens contraditórias, com indic
 
 f) Se for caso disso, do nome e do endereço do fornecedor do azeite ou óleo em questão, tal como declarados pelo estabelecimento de venda.
 
-4. Antes do fim do terceiro mês seguinte ao do pedido referido no n.o 2, o Estado-Membro em causa informará o requerente da referência atribuída ao pedido e do seguimento que lhe tenha sido dado.
+4. Antes do fim do terceiro mês seguinte ao do pedido referido no n.º 2, o Estado-Membro em causa informará o requerente da referência atribuída ao pedido e do seguimento que lhe tenha sido dado.

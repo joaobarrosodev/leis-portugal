@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-06-14 | Regulamento (CE) n.° 1019/2002 da Comissão, de 13 de Junho de 2002 |
+| 2004-05-01 | M1 e mais 2 atos |
