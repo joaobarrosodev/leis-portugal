@@ -5,3 +5,7 @@
 2 - Aos encargos previstos no número anterior acrescem, quanto aos actos realizados fora dos cartórios notariais, as despesas efectuadas com o transporte dos funcionários.
 
 3 - A gratuitidade dos actos notariais e, bem assim, a redução ou isenção dos respectivos encargos não abrangem os emolumentos devidos pela saída do notário e pela celebração de actos fora das horas regulamentares.
+
+4 - Pelo acto de transformação ou de modificação de um estabelecimento individual de responsabilidade limitada em sociedade unipessoal por quotas, a todo o tempo, ou de uma sociedade por quotas em sociedade unipessoal por quotas no caso previsto no n.º 2 do artigo 270.º-A do Código das Sociedades Comerciais, neste caso, durante os 12 meses seguintes à data da concentração das quotas, os emolumentos a cobrar nos termos do n.º 1 deste artigo são reduzidos a um quinto.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
