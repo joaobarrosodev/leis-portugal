@@ -376,29 +376,29 @@
 
 #### Secção I — Adopção
 
-[Artigo 162.º — (Petição)](artigo-0162.md)
+[Artigo 162.º — Petição](artigo-0162.md)
 
-[Artigo 163.º — (Inquérito)](artigo-0163.md)
+[Artigo 163.º — Inquérito](artigo-0163.md)
 
-[Artigo 164.º — (Diligências subsequentes)](artigo-0164.md)
+[Artigo 164.º — Diligências subsequentes](artigo-0164.md)
 
 [Artigo 165.º — (Sentença)](artigo-0165.md)
 
-[Artigo 166.º — (Declaração de estado de abandono)](artigo-0166.md)
+[Artigo 166.º — Processo de confiança judicial](artigo-0166.md)
 
 [Artigo 167.º — (Suprimento transitório do poder paternal)](artigo-0167.md)
 
 [Artigo 168.º — (Pedido de entrega pelos progenitores)](artigo-0168.md)
 
-[Artigo 169.º — (Carácter secreto do processo)](artigo-0169.md)
+[Artigo 169.º — Consentimento prévio](artigo-0169.md)
 
-[Artigo 170.º — (Consentimento prévio)](artigo-0170.md)
+[Artigo 170.º — Carácter secreto](artigo-0170.md)
 
 [Artigo 171.º — (Conversão)](artigo-0171.md)
 
-[Artigo 172.º — (Revogação e revisão)](artigo-0172.md)
+[Artigo 172.º — Revogação e revisão](artigo-0172.md)
 
-[Artigo 173.º — (Representação do menor)](artigo-0173.md)
+[Artigo 173.º — Carácter urgente](artigo-0173.md)
 
 #### Secção II — Regulação do exercício do poder paternal e resolução de questões a este respeitantes
 

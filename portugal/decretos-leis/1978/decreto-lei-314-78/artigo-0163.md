@@ -1,5 +1,7 @@
-###### Artigo 163.º — (Inquérito)
+###### Artigo 163.º — Inquérito
 
-1 - Não havendo motivo para indeferimento liminar, será ordenada a realização de inquérito, que incidirá, nomeadamente, sobre a personalidade e a saúde do adoptante e do adoptando, a idoneidade do adoptante para criar e educar o adoptando, a situação familiar e económica do adoptante e as razões determinantes do pedido de adopção.
+1 - Quando o inquérito previsto no n.º 2 do artigo 1973.º do Código Civil não acompanhar a petição, o tribunal solicitá-lo-á ao organismo competente, que o deverá remeter no prazo máximo de 14 dias, prorrogável por igual período, em caso devidamente justificado.
 
-2 - O inquérito pode ser dispensado pelo tribunal se o requerimento for acompanhado por informação que compreenda as matérias referidas no número anterior, prestada pelo serviço público ou particular de assistência que tenha recolhido o menor.
+2 - Se não for junto o inquérito no prazo fixado, o tribunal ordenará que seja realizado pela entidade que considere adequada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/93 - Diário da República n.º 119/1993, Série I-A de 1993-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517), em vigor a partir de 1993-08-22
