@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-06-28 | Regulamento (CE) nº 1467/94 do Conselho, de 20 de Junho de 1994 |
+| 2004-10-07 | leis-portugal (ato por identificar) |
