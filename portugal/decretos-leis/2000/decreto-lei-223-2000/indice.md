@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Natureza](artigo-0002.md)
 
-[Artigo 3.º — Fim](artigo-0003.md)
+[Artigo 3.º — Missão](artigo-0003.md)
 
 [Artigo 4.º — Sucessão nos direitos e obrigações do Centro para a Conservação da Energia](artigo-0004.md)
 
@@ -20,9 +20,11 @@
 
 [Artigo 8.º — Sujeição ao direito privado](artigo-0008.md)
 
-### Capítulo II — Finalidade e objectivos
+### Capítulo II — Âmbito, objectivos e actividades
 
-[Artigo 9.º — Finalidade](artigo-0009.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2001-576275), em vigor a partir de 2001-12-15
+
+[Artigo 9.º — Âmbito](artigo-0009.md)
 
 [Artigo 10.º — Atribuições](artigo-0010.md)
 
@@ -75,3 +77,5 @@
 [Artigo 30.º — Gestão transitória](artigo-0030.md)
 
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
+
+[Assinatura](assinatura.md)
