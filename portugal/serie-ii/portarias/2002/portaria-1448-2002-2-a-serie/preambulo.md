@@ -1,0 +1,41 @@
+Portaria n.º 1448/2002 (2.ª série). - Pelo [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com a redacção conferida pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, confere-se aos conselhos cinegéticos e da conservação da fauna municipais um importante papel no âmbito da definição da política cinegética do concelho.
+
+Determina o n.º 3 do artigo 154.º daquele diploma que, por portaria do Ministério da Agricultura, Desenvolvimento Rural e Pescas, seja fixada a composição de cada conselho.
+
+Com fundamento no disposto no artigo 154.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com a redacção conferida pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro:
+
+Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
+
+1.º O Conselho Cinegético Municipal de Lagoa é constituído pelos seguintes vogais:
+
+Representantes dos caçadores:
+
+Clemente Luís Bentes Camarinha.
+
+José Mendes Pina.
+
+Representantes dos agricultores:
+
+João Francisco Prazeres Bentes.
+
+Manuel Moniz Barreto Romão.
+
+Autarca de freguesia:
+
+Amílcar Manuel dos Santos Charneco.
+
+Representante da Direcção Regional de Agricultura do Argarve:
+
+Carla Alexandra Carvalheiro Jacinto.
+
+Representante das associações de defesa do ambiente:
+
+Nélson Ricardo Feliciano Fonseca.
+
+Representante do Instituto da Conservação da Natureza:
+
+Nuno Grade.
+
+2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
+
+18 de Setembro de 2002. - Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, Fernando António de Miranda Guedes Bianchi de Aguiar, Secretário de Estado do Desenvolvimento Rural.
