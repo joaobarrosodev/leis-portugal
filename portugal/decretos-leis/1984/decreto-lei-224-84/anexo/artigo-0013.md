@@ -2,7 +2,7 @@
 
 1 - Para efeitos desta tabela, o valor do facto registado é, em geral, o dos bens que constituem o seu objecto.
 
-2 - O valor dos prédios é o de 20 vezes o rendimento colectável, ou aquele que as partes lhe atribuírem, se for superior, e, na falta destes elementos, obtém-se segundo as regras gerais da lei processual ou considera-se indeterminado, se não for possível fixá-lo.
+2 - O valor dos prédios é o seu valor fiscal ou aquele que as partes lhes atribuírem, se for superior, e, na falta destes elementos, obtém-se segundo as regras gerais da lei processual ou considera-se indeterminado, se não for possível fixá-lo.
 
 3 - Nos registos de garantia, o valor do facto é o assegurado pelo próprio registo, recorrendo se às regras da lei processual, se necessário, para a sua determinação.
 
@@ -13,5 +13,7 @@
 6 - Os ónus de eventual redução das doações e de indisponibilidade são considerados factos de valor indeterminado.
 
 7 - Na alteração de propriedade horizontal e no reforço de hipoteca, de consignação de rendimentos, de penhora ou de arresto, quando daí resulte aumento de valor, o valor a considerar é o da diferença entre o antigo e o novo, sendo, em qualquer outro caso, as inscrições de alteração ou de reforço consideradas de valor indeterminado.
+
+> Alterado pelo/a [Portaria n.º 486/87 - Diário da República n.º 131/1987, Série I de 1987-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/486-1987-419226), em vigor a partir de 1987-06-13
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

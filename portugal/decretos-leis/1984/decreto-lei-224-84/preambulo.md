@@ -38,6 +38,8 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a [Portaria n.º 486/87 - Diário da República n.º 131/1987, Série I de 1987-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/486-1987-419226), em vigor a partir de 1987-06-13
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 355/85 - Diário da República n.º 201/1985, Série I de 1985-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/355-1985-179344), em vigor a partir de 1985-10-01
 
 > Alterado pelo/a [Declaração - Diário da República n.º 227/1984, Série I de 1984-09-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-399669), em vigor a partir de 1984-09-29

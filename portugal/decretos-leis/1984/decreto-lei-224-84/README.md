@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-08-31 | Declaração |
 | 1984-09-29 | Declaração |
 | 1985-10-01 | Decreto-Lei n.º 355/85 |
+| 1987-06-13 | Portaria n.º 486/87 |
