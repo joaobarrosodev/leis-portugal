@@ -1,22 +1,8 @@
 ###### Artigo 63.º — [...]
 
-1 - São publicados na parte B da 1.ª série do Diário da República os acórdãos do Tribunal de Contas que uniformizem jurisprudência.
+(Revogado.)
 
-2 - ...
-
-a) ...
-
-b) ...
-
-c) ...
-
-d) ...
-
-e) ...
-
-f) O regimento do Tribunal de Contas;
-
-g) As instruções respeitantes ao modo como as contas e os processos devem ser submetidos à sua apreciação.
+> Revogado pelo/a [Lei n.º 13/96](https://diariodarepublica.pt/dr/detalhe/lei/13-1996-572394), publicado em 1996-04-20.
 
 Aprovada em 24 de Fevereiro de 1994.
 

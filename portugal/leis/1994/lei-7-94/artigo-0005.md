@@ -1,7 +1,5 @@
 ###### Artigo 5.º — [...]
 
-1 - As decisões jurisdicionais do Tribunal de Contas são obrigatórias para todas as entidades públicas e privadas e prevalecem sobre as de quaisquer outras entidades.
+(Revogado.)
 
-2 - ...
-
-3 - ...
+> Revogado pelo/a [Lei n.º 13/96](https://diariodarepublica.pt/dr/detalhe/lei/13-1996-572394), publicado em 1996-04-20.

@@ -1,3 +1,5 @@
 ###### Artigo 43.º — [...]
 
-Aos juízes do Tribunal de Contas é aplicável o regime de incompatibilidades previsto na lei para os juízes dos tribunais administrativos e fiscais.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 13/96](https://diariodarepublica.pt/dr/detalhe/lei/13-1996-572394), publicado em 1996-04-20.
