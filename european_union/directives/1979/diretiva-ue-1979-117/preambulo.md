@@ -1,18 +1,18 @@
-**Directiva 79/117/CEE do Conselho, de 21 de Dezembro de 1978, relativa à proibição de colocação no mercado e da utilização de produtos fitofarmacêuticos contendo determinadas substâncias activas** *Jornal Oficial nº L 033 de 08/02/1979 p. 0036 - 0040 Edição especial finlandesa: Capítulo 3 Fascículo 10 p. 0168 Edição especial grega: Capítulo 03 Fascículo 24 p. 0046 Edição especial sueca: Capítulo 3 Fascículo 10 p. 0168 Edição especial espanhola: Capítulo 03 Fascículo 15 p. 0126 Edição especial portuguesa: Capítulo 03 Fascículo 15 p. 0126*
+de 21 de Dezembro de 1978
 
-DIRECTIVA DO CONSELHO de 21 de Dezembro de 1978 relativa à proibição de colocação no mercado e da utilização de produtos fitofarmacêuticos contendo determinadas substâncias activas
+relativa à proibição de colocação no mercado e da utilização de produtos fitofarmacêuticos contendo determinadas substâncias activas
 
 (79/117/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/22a0dd0b-54d7-4014-b67c-bf2e052490d9.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/22a0dd0b-54d7-4014-b67c-bf2e052490d9.0010.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/22a0dd0b-54d7-4014-b67c-bf2e052490d9.0010.03/DOC_1#E0003)),
 
 Considerando que a produção vegetal ocupa um lugar muito importante na Comunidade Económica Europeia;
 

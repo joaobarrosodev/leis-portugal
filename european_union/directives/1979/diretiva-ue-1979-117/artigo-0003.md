@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3.º
 
 Os Estados-membros zelarão por que os produtos fitofamacêuticos que contêm uma ou várias substâncias activas das enumeradas no anexo, não possam ser colocados no mercado nem utilizados.
 

@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 A presente directiva não se aplica aos produtos fitofarmacêuticos destinados:
 
