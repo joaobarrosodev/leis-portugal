@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Matacães, município de Torres Vedras, com uma área de 1345 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Matacães, município de Torres Vedras, com a área de 962,6588 ha.
+
+> Alterado pelo/a [Portaria n.º 951/97](https://diariodarepublica.pt/dr/detalhe/portaria/951-1997-650306), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 951/97](https://diariodarepublica.pt/dr/detalhe/portaria/951-1997-650306), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 13 anos, à Associação de Caçadores da Freguesia de Matacães (registo no Instituto Florestal n.º 3.1090.92), com sede em Matacães, Torres Vedras, a zona de caça associativa de Matacães (processo n.º 1305 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 15 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/164b01/00030004.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48944894.pdf)
