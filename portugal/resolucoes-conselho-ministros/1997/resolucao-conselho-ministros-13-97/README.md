@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-01-25 | Resolução do Conselho de Ministros n.º 13/97 |
 | 1998-05-09 | Resolução do Conselho de Ministros n.º 58-A/98 |
+| 2000-09-30 | Decreto-Lei n.º 231/2000 |

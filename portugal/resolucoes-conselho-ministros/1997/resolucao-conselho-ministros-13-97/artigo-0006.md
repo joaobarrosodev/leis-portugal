@@ -22,4 +22,6 @@ b) Em 12 vezes o valor mais elevado da remuneração mínima nacional garantida 
 
 7 - Consideram-se elegíveis para efeitos de cálculo do incentivo as despesas de investimento corpóreo e incorpóreo, até ao limite de 70000 contos.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2000 - Diário da República n.º 222/2000, Série I-A de 2000-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2000-559631), em vigor a partir de 2000-09-30.
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 58-A/98 - Diário da República n.º 102/1998, 2º Suplemento, Série I-B de 1998-05-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/58-a-1998-432620), em vigor a partir de 1998-05-09.
