@@ -1,0 +1,7 @@
+###### Artigo 35.º
+
+1. Para efeitos do n.º 2, terceiro travessão, do artigo 14.º e do n.º 2, primeiro parágrafo, do artigo 23.º do Regulamento (CE) n.º 1257/1999, entende-se por boas práticas agrícolas correntes as normas que um agricultor diligente aplicaria na região em causa.
+
+Os Estados-Membros definirão nos seus planos de desenvolvimento rural normas passíveis de verificação. Essas normas incluirão, no mínimo, o respeito das exigências ambientais obrigatórias de carácter geral. No que diz respeito ao apoio relativo ao bem-estar dos animais referido na alínea f), segundo parágrafo do artigo 22.º do Regulamento (CE) n.º 1257/1999, essas normas incluem no mínimo o respeito das exigências obrigatórias nesse domínio.
+
+2. Quando um Estado-Membro concede um prazo para o cumprimento de uma nova norma tal como previsto no artigo 1.º do presente regulamento ou um prazo para o respeito das normas mínimas por parte dos jovens agricultores tal como previsto no n.º 2 do artigo 4.º do presente regulamento, o agricultor que beneficie desse prazo continua a ser elegível às indemnizações compensatórias referidas no capítulo V do Regulamento (CE) n.º 1257/1999 e/ou ao apoio agroambiental ou relativo ao bem-estar dos animais mencionado no capítulo VI do mesmo regulamento durante todo esse prazo, sob a condição do respeito das restantes condições para a atribuição destes apoios e de o agricultor estar em conformidade com as normas em causa no fim do prazo concedido.
