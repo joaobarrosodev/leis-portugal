@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Arrifana, Casal de Cinza e Vila Garcia, município da Guarda, com uma área de 2561 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Arrifana, Casal de Cinza e Vila Garcia, município da Guarda, com a área de 2257 ha.
+
+> Alterado pelo/a [Portaria n.º 505/97](https://diariodarepublica.pt/dr/detalhe/portaria/505-1997-147414), publicado em 1997-07-21.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 505/97](https://diariodarepublica.pt/dr/detalhe/portaria/505-1997-147414), publicado em 1997-07-21.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caça e Pesca da Guarda (registo no Instituto Florestal n.º 2.071.87), com sede na Rua de Batalha Reis, 23, Guarda, a zona de caça associativa de Casal de Cinza (processo n.º 1357 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/00990099.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/07/166b00/36573658.pdf)
