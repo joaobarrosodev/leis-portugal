@@ -13,3 +13,5 @@
 6 - Terminado o estágio, o conservador ou notário junto de quem seja efectuado atribuirá uma classificação devidamente fundamentada ao adjunto estagiário e remetê-la-á à Direcção-Geral dos Registos e do Notariado, juntamente com a informação sobre a sua assiduidade.
 
 7 - O director-geral dos Registos e do Notariado pode determinar que os adjuntos estagiários sejam inspeccionados para efeito de classificação sempre que o julgue necessário.
+
+> Revogado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 92/90 - Diário da República n.º 64/1990, Série I de 1990-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164), em vigor a partir de 1990-03-22

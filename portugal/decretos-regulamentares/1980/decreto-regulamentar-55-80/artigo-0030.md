@@ -7,3 +7,5 @@
 3 - A duração do estágio inicial conta-se a partir da posse, seguida de exercício, e a dos restantes desde o ingresso no serviço respectivo.
 
 4 - Os adjuntos estagiários, terminados os estágios, serão exonerados por despacho do Ministro da Justiça.
+
+> Revogado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 92/90 - Diário da República n.º 64/1990, Série I de 1990-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164), em vigor a partir de 1990-03-22

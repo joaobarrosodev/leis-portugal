@@ -9,3 +9,5 @@ b) Aos concorrentes que, possuindo estágio válido feito em serviços da mesma 
 c) Aos que, encontrando-se nas condições previstas na alínea antecedente, possuam maiores habilitações literárias.
 
 2 - Os concorrentes já pertencentes aos quadros têm preferência sobre os demais concorrentes desde que tenham o serviço classificado de Muito bom.
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 92/90 - Diário da República n.º 64/1990, Série I de 1990-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164), em vigor a partir de 1990-03-22

@@ -9,3 +9,5 @@
 4 - Aos adjuntos de conservadores ou notários e aos adjuntos estagiários que não obtiverem aprovação no concurso de habilitação aplicar-se-ão as regras antecedentes, com as necessárias adaptações, a menos que declarem desejar repetir os estágios.
 
 5 - A repetição dos estágios poderá realizar-se apenas uma vez.
+
+> Revogado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 92/90 - Diário da República n.º 64/1990, Série I de 1990-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164), em vigor a partir de 1990-03-22
