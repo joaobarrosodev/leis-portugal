@@ -6,7 +6,7 @@ a) Sem a competente inspecção sanitária;
 
 b) Fora de matadouros licenciados ou recintos a esse efeito destinados pelas autoridades competentes; ou
 
-c) De espécies não habitualmente usadas para alimentação humanas;
+c) De espécies não habitualmente usadas para alimentação humana;
 
 será punido com prisão até 3 anos e multa não inferior a 100 dias.
 
@@ -17,3 +17,5 @@ será punido com prisão até 3 anos e multa não inferior a 100 dias.
 4 - A condenação pelos crimes previstos neste artigo implica sempre a perda dos animais abatidos ou dos respectivos produtos.
 
 5 - A sentença será publicada.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 77/1984, Suplemento n.º 2, Série I de 1984-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-631459), em vigor a partir de 1984-03-31

@@ -199,3 +199,5 @@
 [Artigo 85.º — (Norma revogatória)](artigo-0085.md)
 
 [Artigo 86.º — (Entrada em vigor)](artigo-0086.md)
+
+[Assinatura](assinatura.md)

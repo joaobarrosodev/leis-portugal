@@ -107,3 +107,5 @@ Trata-se de uma pena prevista em algumas legislações europeias e recomendada, 
 Assim:
 
 No uso da autorização legislativa conferida pelos artigos 1.º, alínea a), 2.º e 4.º, alínea a), da Lei n.º 12/83, de 24 de Agosto, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Declaração - Diário da República n.º 77/1984, Suplemento n.º 2, Série I de 1984-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-631459), em vigor a partir de 1984-03-31
