@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Classificação final)
+###### Artigo 7.º — (Classificação final)
 
 1 - A classificação final da licenciatura é a média aritmética ponderada, arredondada às unidades (considerando como unidade a fracção não inferior a cinco décimas), das classificações das disciplinas e estágio que integram cada um dos planos de estudo.
 

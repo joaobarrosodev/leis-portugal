@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Planos de estudo)
+###### Artigo 8.º — (Planos de estudo)
 
 1 - São homologados os planos de estudo que vigoraram entre 1975-1976 e 1980-1981 nos bacharelatos em Produção Agrícola, Produção Animal e Produção Florestal, ministrados no Instituto Politécnico de Vila Real e posteriormente no IUTAD, aos quais se refere o artigo 1.º do [Decreto-Lei n.º 183/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-1978-297448), de 18 de Julho, e que constam dos anexos I a III desta portaria.
 

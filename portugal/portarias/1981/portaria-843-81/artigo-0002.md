@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Licenciatura em Produção Agrícola)
+###### Artigo 2.º — (Licenciatura em Produção Agrícola)
 
 1 - A área científica do curso de licenciatura em Produção Agrícola é a Produção Agrícola.
 
