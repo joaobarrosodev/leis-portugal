@@ -1,0 +1,5 @@
+###### Artigo 7.º — Extinção de carreiras
+
+1 - São extintas, após a transição prevista no artigo 5.º deste diploma, as carreiras de ajudante de creche e jardim-de-infância, vigilante, ajudante de ocupação e ajudante de lar e centro de dia, regulamentadas pelo [Decreto Regulamentar n.º 10/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-1983-311004), de 9 de Fevereiro, de ajudante domiciliária, prevista na Portaria do Governo Regional n.º 203/94, publicada no Jornal Oficial da Região, de 21 de Setembro, e de ajudante familiar, prevista no [Decreto Legislativo Regional n.º 24/98/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1998-241439), de 18 de Fevereiro.
+
+2 - A partir da entrada em vigor do presente diploma, é vedado o ingresso nas carreiras a que se refere o número anterior, ao abrigo das normas constantes do [Decreto Regulamentar n.º 10/83](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-1983-311004), de 9 de Fevereiro, e do [Decreto Legislativo Regional n.º 24/98/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-1998-241439), de 18 de Setembro.
