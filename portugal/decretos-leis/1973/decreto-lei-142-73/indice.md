@@ -16,7 +16,7 @@
 
 [Artigo 5.º — (Inscrição facultativa)](artigo-0005.md)
 
-[Artigo 6.º — (Contribuintes já inscritos no Montepio)](artigo-0006.md)
+[Artigo 6.º — (Contribuinte do regime do Decreto-Lei n.º 24046)](artigo-0006.md)
 
 [Artigo 7.º — (Forma de inscrição)](artigo-0007.md)
 
@@ -138,23 +138,25 @@
 
 [Artigo 60.º — (Consulta do processo)](artigo-0060.md)
 
-### Capítulo VII — Aplicação do Estatuto aos actuais contribuintes
+### Capítulo VII — Aplicação do Estatuto aos contribuintes do regime do Decreto-Lei n.º 24046, de 21 de Junho de 1934
 
-[Artigo 61.º — (Aplicabilidade do regime do Estatuto aos actuais contribuintes)](artigo-0061.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 343/91 - Diário da República n.º 214/1991, Série I-A de 1991-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1991-301459), em vigor a partir de 1991-09-22, produz efeitos a partir de 1991-09-01
 
-[Artigo 62.º — (Termos do pedido)](artigo-0062.md)
+[Artigo 61.º — (Retroacção)](artigo-0061.md)
 
-[Artigo 63.º — (Retroacção)](artigo-0063.md)
+[Artigo 62.º — (Regime aplicável no caso de não ter sido requerida a retroacção)](artigo-0062.md)
 
-[Artigo 64.º — (Inscrição, retroacção e contagem requeridas pelos herdeiros hábeis)](artigo-0064.md)
+[Artigo 63.º — (Cálculo da pensão)](artigo-0063.md)
 
-[Artigo 65.º — (Regime aplicável no caso de não ter sido requerida a retroacção)](artigo-0065.md)
+[Artigo 64.º — (Herdeiros hábeis)](artigo-0064.md)
 
-[Artigo 66.º — (Cálculo da pensão)](artigo-0066.md)
+[Artigo 65.º — (Concorrência de herdeiros hábeis)](artigo-0065.md)
 
-[Artigo 67.º — (Contribuintes na situação de licença ilimitada ou de inactividade)](artigo-0067.md)
+[Artigo 66.º — (Reversão e extinção da qualidade de pensionista)](artigo-0066.md)
 
-[Artigo 68.º — (Regime transitório)](artigo-0068.md)
+[Artigo 67.º — (Subsídio de casamento)](artigo-0067.md)
+
+[Artigo 68.º — (Contribuição na situação de licença ilimitada ou inactividade)](artigo-0068.md)
 
 ### Capítulo VIII — Disposições finais
 

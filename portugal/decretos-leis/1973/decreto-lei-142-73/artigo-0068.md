@@ -1,5 +1,5 @@
-###### Artigo 68.º — (Regime transitório)
+###### Artigo 68.º — (Contribuição na situação de licença ilimitada ou inactividade)
 
-1. Os contribuintes a que, nos termos dos artigos anteriores, não deva aplicar-se o regime do presente Estatuto, ficarão sujeitos, no que respeita à definição dos seus direitos e obrigações perante o Montepio, às disposições actualmente em vigor, e, em tudo o mais, excepto no que com elas for incompatível, aos preceitos deste diploma.
+Os contribuintes que se encontrem na situação de licença ilimitada, licença de longa duração, inactividade ou situação equiparada ficam abrangidos pelo disposto no presente capítulo, sendo-lhes, porém, suspensa a sua inscrição nos termos do artigo 13.º
 
-2. O regime previsto no número anterior é igualmente aplicável aos que forem pensionistas à data da entrada em vigor deste diploma, bem como aos que venham a adquirir a referida qualidade por óbito dos contribuintes indicados no mesmo número.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 343/91 - Diário da República n.º 214/1991, Série I-A de 1991-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1991-301459), em vigor a partir de 1991-09-22, produz efeitos a partir de 1991-09-01
