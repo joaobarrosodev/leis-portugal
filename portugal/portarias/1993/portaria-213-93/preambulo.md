@@ -18,9 +18,11 @@ Os valores das prestações familiares, no âmbito do regime de segurança socia
 
 Abono de família
 
-1 - O montante do abono de família é de 2330$00 por cada descendente, salvo o disposto no número seguinte.
+1 - O montante do abono de família é de 2450$00 por cada descendente, salvo o disposto no número seguinte.
 
-2 - O montante mensal do abono de família relativamente ao terceiro descendente e seguintes é de 3500$00, tratando-se de agregados familiares cujos rendimentos ilíquidos mensais sejam inferiores a uma vez e meia a remuneração mínima garantida à generalidade dos trabalhadores.
+2 - O montante mensal do abono de família relativamente ao terceiro descendente e seguintes é de 3680$00, tratando-se de agregados familiares cujos rendimentos ilíquidos mensais sejam inferiores a uma vez e meia a remuneração mínima garantida à generalidade dos trabalhadores.
+
+> Alterado pelo/a [Portaria n.º 312/94](https://diariodarepublica.pt/dr/detalhe/portaria/312-1994-262851), publicado em 1994-05-19.
 
 3.º
 
