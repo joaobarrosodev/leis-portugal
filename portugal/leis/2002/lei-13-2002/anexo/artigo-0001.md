@@ -1,0 +1,5 @@
+###### Artigo 1.º — Jurisdição administrativa e fiscal
+
+1 - Os tribunais da jurisdição administrativa e fiscal são os órgãos de soberania com competência para administrar a justiça em nome do povo, nos litígios emergentes das relações jurídicas administrativas e fiscais.
+
+2 - Nos feitos submetidos a julgamento, os tribunais da jurisdição administrativa e fiscal não podem aplicar normas que infrinjam o disposto na Constituição ou os princípios nela consagrados.
