@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-09-07 | Decreto-Lei n.º 47908 |
+| 1976-04-22 | leis-portugal (ato por identificar) |
