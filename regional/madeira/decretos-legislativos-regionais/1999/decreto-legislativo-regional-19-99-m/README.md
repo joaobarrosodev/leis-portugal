@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-01 | Decreto Legislativo Regional n.º 19/99/M |
+| 2003-08-23 | Decreto Legislativo Regional n.º 25/2003/M |

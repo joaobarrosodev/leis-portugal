@@ -1,47 +1,79 @@
 ###### Artigo 5.º — Terminal marítimo do Porto Novo
 
-1 - Faixa de terreno do domínio público marítimo onde se insere uma zona de expansão com início na margem norte da foz da ribeira do Porto Novo, delimitada pela linha que une os pontos n.os 1 a 21, cujas coordenadas rectangulares UTM são as seguintes:
+O terminal marítimo do Porto Novo compreende os terrenos da zona de apoio logístico e a faixa de terreno do domínio público marítimo delimitados pela linha que une os pontos n.os 1 a 37, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - x = 330 784,24; y = 3 614 826,08;
+1 - x = 335164,75; y = 3614984,7;
 
-2 - x = 330 783,00; y = 3 614 820,61;
+2 - x = 335949,54; y = 3614436,84;
 
-3 - x = 330 796,01; y = 3 614 810,40;
+3 - x = 336421,35; y = 3615087,73;
 
-4 - x = 330 785,52; y = 3 614 777,01;
+4 - x = 335558,4; y = 3615423,56;
 
-5 - x = 330 781,06; y = 3 614 758,26;
+5 - x = 335098,55; y = 3615332,15;
 
-6 - x = 330 780,72; y = 3 614 744,93;
+6 - x = 335063,44; y = 3615347,97;
 
-7 - x = 330 800,05; y = 3 614 733,60;
+7 - x = 335061,09; y = 3615354,99;
 
-8 - x = 330 837,83; y = 3 614 730,94;
+8 - x = 335025,78; y = 3615371,21;
 
-9 - x = 330 838,02; y = 3 614 734,10;
+9 - x = 334985,10; y = 3615401,30;
 
-10 - x = 330 939,56; y = 3 614 731,95;
+10 - x = 334949,16; y = 3615413,43;
 
-11 - x = 330 939,34; y = 3 614 707,38;
+11 - x = 334908,98; y = 3615410,42;
 
-12 - x = 330 929,50; y = 3 614 707,47;
+12 - x = 334845,90; y = 3615384,42;
 
-13 - x = 330 929,63; y = 3 614 722,29;
+13 - x = 334774,09; y = 3615362,17;
 
-14 - x = 330 811,16; y = 3 614 725,05;
+14 - x = 334752,72; y = 3615359,84;
 
-15 - x = 330 799,15; y = 3 614 726,64;
+15 - x = 334736,00; y = 3615372,54;
 
-16 - x = 330 783,71; y = 3 614 733,89;
+16 - x = 334727,34; y = 3615387,46;
 
-17 - x = 330 770,43; y = 3 614 743,83;
+17 - x = 334718,22; y = 3615395,76;
 
-18 - x = 330 763,07; y = 3 614 753,89;
+18 - x = 334708,06; y = 3615392,34;
 
-19 - x = 330 759,90; y = 3 614 771,49;
+19 - x = 334653,45; y = 3615339,78;
 
-20 - x = 330 762,18; y = 3 614 782,57;
+20 - x = 334663,74; y = 3615317,63;
 
-21 - x = 330 775,50; y = 3 614 821,08.
+21 - x = 334675,06; y = 3615303,40;
 
-2 - A área limitada nos termos do número anterior corresponde ao que se designa de terminal marítimo do Porto Novo.
+22 - x = 334678,16; y = 3615297,86;
+
+23 - x = 334696,59; y = 3615296,80;
+
+24 - x = 334739,07; y = 3615304,60;
+
+25 - x = 334747,40; y = 3615301,97;
+
+26 - x = 334783,01; y = 3615309,88;
+
+27 - x = 334838,49; y = 3615311,90;
+
+28 - x = 334965,26; y = 3615200,08;
+
+29 - x = 335042,84; y = 3615164,39;
+
+30 - x = 335047,92; y = 3615171,06;
+
+31 - x = 334971,72; y = 3615205,99;
+
+32 - x = 334978,50; y = 3615215,65;
+
+33 - x = 334977,49; y = 3615259,87;
+
+34 - x = 335029,56; y = 3615266,61;
+
+35 - x = 335082,58; y = 3615272,55;
+
+36 - x = 335092,55; y = 3615301,51;
+
+37 - x = 335098,71; y = 3615305,72.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

@@ -1,31 +1,21 @@
 ###### Artigo 9.º — Cais da Calheta
 
-1 - Faixa de terreno do domínio público marítimo na qual se insere um molhe para atracação de pequenas embarcações, um varadouro e um parque de estacionamento para viaturas, estando este localizado nos terraplenos adjacentes à margem sul da estrada nacional, delimitada pelos pontos n.os 1 a 13, cujas coordenadas rectangulares locais são as seguintes:
+O cais da Calheta compreende a faixa do domínio público marítimo delimitada pelos pontos n.os 1 a 8, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - M = +23 283,7; P = -4033,7;
+1 - x = 296688,87; y = 3621897,47;
 
-2 - M = +23 487,7; P = -3867,3;
+2 - x = 296873,07; y = 3621812,97;
 
-3 - M = +23 671,9; P = -3782,8;
+3 - x = 297100,94; y = 3621620,55;
 
-4 - M = +23 786,3; P = -3818,3;
+4 - x = 297108,37; y = 3620699,51;
 
-5 - M = +23 701,2; P = -3853,0;
+5 - x = 296091,06; y = 3621041,36;
 
-6 - M = +23 725,4; P = -3894,9;
+6 - x = 296632,17; y = 3621776,87;
 
-7 - M = +23 728,6; P = -3903,4;
+7 - x = 296635,37; y = 3621785,37;
 
-8 - M = +23 714,5; P = -3908,8;
+8 - x = 296659,57; y = 3621827,27.
 
-9 - M = +23 682,7; P = -3832,1;
-
-10 - M = +23 719,1; P = -3920,7;
-
-11 - M = +23 637,5; P = -3955,2;
-
-12 - M = +23 649,7; P = -3973,6;
-
-13 - M = +23 658,1; P = -3968,0.
-
-2 - A área limitada nos termos do número anterior corresponde ao que se designa de cais da Calheta.
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

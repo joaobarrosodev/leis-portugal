@@ -1,35 +1,27 @@
 ###### Artigo 8.º — Cais da Ribeira Brava
 
-1 - Faixa do domínio público marítimo que abrange o túnel de acesso ao porto, molhes e terrapleno adjacente, situado a sudoeste da vila, na ponta baixa do Pico da Cruz, delimitada pelos pontos n.os 1 a 15, cujas coordenadas rectangulares locais são as seguintes:
+O cais da Ribeira Brava compreende a faixa do domínio público marítimo delimitada pelos pontos n.os 1 a 11, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - M = +13 223,7; P = -9337,5;
+1 - x = 306758,32; y = 3616087,86;
 
-2 - M = +13 221,6; P = -9360,7;
+2 - x = 306828,87; y = 3616123,01;
 
-3 - M = +13 363,7; P = -9505,6;
+3 - x = 306808,17; y = 3616141,71;
 
-4 - M = +13 367,6; P = -9514,0;
+4 - x = 306812,67; y = 3616143,72;
 
-5 - M = +13 463,4; P = -9464,5;
+5 - x = 306857,57; y = 3616122,11;
 
-6 - M = +13 465,6; P = -9455,8;
+6 - x = 306878,67; y = 3616102,81;
 
-7 - M = +13 444,4; P = -9377,9;
+7 - x = 306935,77; y = 3616124,11;
 
-8 - M = +13 515,9; P = -9412,7;
+8 - x = 307042,47; y = 3616134,81;
 
-9 - M = +13 439,6; P = -9375,2;
+9 - x = 307047,07; y = 3616153,59;
 
-10 - M = +13 435,2; P = -9372,5;
+10 - x = 307281,33; y = 3615249,36;
 
-11 - M = +13 455,9; P = -9353,8;
+11 - x = 306526,35; y = 3615196,05.
 
-12 - M = +13 451,4; P = -9351,8;
-
-13 - M = +13 406,5; P = -9373,4;
-
-14 - M = +13 385,4; P = -9392,7;
-
-15 - M = +13 328,3; P = -9371,4.
-
-2 - A área limitada nos termos do número anterior corresponde ao que se designa de cais da Ribeira Brava.
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

@@ -26,7 +26,7 @@ k) Deliberar sobre a criação de zonas francas ou de armazéns gerais francos n
 
 l) Administrar o domínio público na sua área de jurisdição, atribuir licenças e concessões para a sua utilização e definir o interesse público do respectivo uso privativo para efeitos de concessão;
 
-m) Atribuir a concessão da exploração de instalações portuárias, de serviços ou de actividades a ela ligadas e, bem assim, de áreas destinadas a instalações industriais ou comerciais;
+m) Atribuir a concessão de exploração de instalações portuárias, de serviços ou de actividades a ela ligadas e, bem assim, de áreas destinadas a instalações industriais e comerciais e exercer os respectivos poderes de fiscalização;
 
 n) Solicitar aos utilizadores dos portos os elementos estatísticos, dados ou previsões referentes às actividades exercidas na área de jurisdição, cujo conhecimento interessa para a avaliação ou determinação do movimento geral dos portos ou para qualquer outro fim estatístico relacionado com a actividade da APRAM, S. A.;
 
@@ -49,3 +49,5 @@ v) Representar a sociedade em juízo e fora dele, activa e passivamente, podendo
 w) Constituir mandatários da sociedade com os poderes que julgue convenientes;
 
 x) Exercer as demais competências que lhe sejam atribuídas por lei ou pela assembleia geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

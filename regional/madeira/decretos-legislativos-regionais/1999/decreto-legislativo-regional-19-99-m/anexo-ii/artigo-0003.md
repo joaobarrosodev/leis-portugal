@@ -1,25 +1,47 @@
 ###### Artigo 3.º — Porto do Porto Santo
 
-1 - Faixa do domínio público marítimo cujo limite a norte se estende da praia do Calhau ao Penedo do Sono, delimitada pela ligação dos pontos n.os 1, 2, 3, 4 e 5 e ainda pelos pontos n.os 6, 7, 8, 9 e 10, cujas coordenadas rectangulares UTM, fuso 28, elipsóide internacional, datum ilha do Porto Santo, são as seguintes:
+O porto do Porto Santo compreende a faixa do domínio público marítimo cujo limite, a norte, se estende da praia do Calhau ao Penedo do Sono, delimitada pela ligação dos pontos n.os 1 a 21, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - x = 3 658 745; y = 337 320;
+1 - x = 3658766,24; y = 379041,28;
 
-2 - x = 3 658 750; y = 337 410;
+2 - x = 3658679,95; y = 379043,45;
 
-3 - x = 3 658 775; y = 337 475;
+3 - x = 3658589,06; y = 379055,78;
 
-4 - x = 3 658 795; y = 337 600;
+4 - x = 3658305,47; y = 379054,44;
 
-5 - x = 3 658 785; y = 338 045;
+5 - x = 3658057,69; y = 379054,72;
 
-6 - x = 3 658 300; y = 338 055;
+6 - x = 3657981,06; y = 379054,77;
 
-7 - x = 3 658 220, y = 337 985;
+7 - x = 3657776,37; y = 379054,93;
 
-8 - x = 3 658 165; y = 337 650;
+8 - x = 3656833,12; y = 379054,93;
 
-9 - x = 3 658 315; y = 337 600;
+9 - x = 3656833,95; y = 378686,85;
 
-10 - x = 3 658 720; y = 337 360.
+10 - x = 3656833,34; y = 378397,11;
 
-2 - A área limitada nos termos dos números anteriores corresponde ao que se designa de porto do Porto Santo.
+11 - x = 3656833,34; y = 377424,11;
+
+12 - x = 3657791,27; y = 377430,88;
+
+13 - x = 3658750,57; y = 378332,88;
+
+14 - x = 3658752,02; y = 378348,02;
+
+15 - x = 3658752,14; y = 378361,06;
+
+16 - x = 3658756,6; y = 378392,51;
+
+17 - x = 3658760,81; y = 378394,67;
+
+18 - x = 3658768,41; y = 378415,87;
+
+19 - x = 3658782,49; y = 378504,88;
+
+20 - x = 3658787,18; y = 378534,56;
+
+21 - x = 3658777,3; y = 378834,45.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

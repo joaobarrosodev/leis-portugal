@@ -1,55 +1,49 @@
 ###### Artigo 6.º — Cais de Machico
 
-1 - Faixa de terreno do domínio público marítimo que abrange um pequeno cais com 50 m de comprimento em frente ao Forte de São João Baptista e uma zona de expansão com início no lado oeste da ribeira de Machico, seguindo todo o traçado da Rua do Leiria, que serve o acesso ao cais, delimitada pela linha que une os pontos n.os 1 a 25, cujas coordenadas rectangulares UTM são as seguintes:
+O cais de Machico compreende a faixa do domínio público marítimo delimitada pela linha que une os pontos n.os 1 a 22, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - x = 335 519,12; y = 3 621 052,78
+1 - x = 335215,860; y = 3620377,030;
 
-2 - x = 335 516,12; y = 3 621 056,02;
+2 - x = 335015,439; y = 3620645,268;
 
-3 - x = 335 499,39; y = 3 621 044,12;
+3 - x = 334991,560; y = 3620700,570;
 
-4 - x = 335 478,40; y = 3 621 010,80;
+4 - x = 334949,448; y = 3620756,211;
 
-5 - x = 335 474,00; y = 3 621 013,80;
+5 - x = 334947,827; y = 3620788,639;
 
-6 - x = 335 494,68; y = 3 621 046,91;
+6 - x = 334969,418; y = 3620842,779;
 
-7 - x = 335 496,05; y = 3 621 049,27;
+7 - x = 334961,105; y = 3620846,879;
 
-8 - x = 335 497,37; y = 3 621 048,51;
+8 - x = 335041,242; y = 3620976,925;
 
-9 - x = 335 506,96; y = 3 621 064,57;
+9 - x = 335031,143; y = 3620985,662;
 
-10 - x = 335 508,22; y = 3 621 071,29;
+10 - x = 335069,463; y = 3621043,168;
 
-11 - x = 335 507,64; y = 3 621 074,89;
+11 - x = 335100,250; y = 3621027,641;
 
-12 - x = 335 501,16; y = 3 621 088,67;
+12 - x = 335135,360; y = 3621070,290;
 
-13 - x = 335 470,42; y = 3 621 115,07;
+13 - x = 335191,114; y = 3621145,625;
 
-14 - x = 335 416,43; y = 3 621 139,30;
+14 - x = 335344,730; y = 3621153,140;
 
-15 - x = 335 315,05; y = 3 621 147,25;
+15 - x = 335397,467; y = 3621147,860;
 
-16 - x = 335 194,06; y = 3 621 141,52;
+16 - x = 335442,310; y = 3621134,415;
 
-17 - x = 335 233,94; y = 3 621 139,74;
+17 - x = 335479,351; y = 3621112,994;
 
-18 - x = 335 206,87; y = 3 621 104,73;
+18 - x = 335503,205; y = 3621089,595;
 
-19 - x = 335 215,72; y = 3 621 099,13;
+19 - x = 335502,428; y = 3621052,588;
 
-20 - x = 335 207,18; y = 3 621 093,66;
+20 - x = 335544,657; y = 3621032,441;
 
-21 - x = 335 200,59; y = 3 621 098,90;
+21 - x = 336142,363; y = 3620654,129;
 
-22 - x = 335 177,68; y = 3 621 065,85;
+22 - x = 336002,526; y = 3619879,112.
 
-23 - x = 335 164,45; y = 3 621 051,35;
-
-24 - x = 335 144,20; y = 3 621 063,95;
-
-25 - x = 335 137,36; y = 3 621 072,75.
-
-2 - A área limitada nos termos do número anterior corresponde ao que se designa de cais de Machico.
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.

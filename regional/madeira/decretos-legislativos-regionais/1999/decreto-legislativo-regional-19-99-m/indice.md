@@ -106,13 +106,13 @@
 
 ## ANEXO II
 
-[Artigo 1.º](anexo-ii/artigo-0001.md)
+[Artigo 1.º — Áreas de jurisdição](anexo-ii/artigo-0001.md)
 
 [Artigo 2.º — Porto do Funchal](anexo-ii/artigo-0002.md)
 
 [Artigo 3.º — Porto do Porto Santo](anexo-ii/artigo-0003.md)
 
-[Artigo 4.º — Terminal marítimo do Caniçal](anexo-ii/artigo-0004.md)
+[Artigo 4.º — Porto do Caniçal](anexo-ii/artigo-0004.md)
 
 [Artigo 5.º — Terminal marítimo do Porto Novo](anexo-ii/artigo-0005.md)
 
@@ -123,3 +123,21 @@
 [Artigo 8.º — Cais da Ribeira Brava](anexo-ii/artigo-0008.md)
 
 [Artigo 9.º — Cais da Calheta](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Porto do Porto Moniz](anexo-ii/artigo-0010.md)
+
+[Artigo 11.º — Terminal da praia Formosa](anexo-ii/artigo-0011.md)
+
+[Artigo 12.º — Terminal dos Socorridos](anexo-ii/artigo-0012.md)
+
+[Artigo 13.º — Cais da Ponta do Sol e lugar de Baixo](anexo-ii/artigo-0013.md)
+
+[Artigo 14.º — Cais de Santa Cruz](anexo-ii/artigo-0014.md)
+
+[Artigo 15.º — Cais da Madalena do Mar](anexo-ii/artigo-0015.md)
+
+[Artigo 16.º — Cais do Seixal](anexo-ii/artigo-0016.md)
+
+[Artigo 17.º — Cais do Porto da Cruz](anexo-ii/artigo-0017.md)
+
+[Artigo 18.º — Cais do Paul do Mar](anexo-ii/artigo-0018.md)

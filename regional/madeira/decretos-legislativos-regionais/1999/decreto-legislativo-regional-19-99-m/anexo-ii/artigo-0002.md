@@ -1,53 +1,91 @@
 ###### Artigo 2.º — Porto do Funchal
 
-1 - Toda a área limitada a norte desde o final da Rua de Carvalho Araújo seguindo a margem sul da Avenida de Francisco de Sá Carneiro e da Avenida do Mar e das Comunidades até ao Forte de São Tiago, delimitada pelos pontos n.os 1 a 24, e cujas coordenadas rectangulares locais são as que a seguir se indicam:
+O porto do Funchal é delimitado, a norte, desde o final da Rua de Carvalho Araújo, abrangendo o prédio delimitado pelos pontos n.os 8 a 22, seguindo a margem sul da Avenida do Dr. Francisco de Sá Carneiro e da Avenida do Mar e das Comunidades Madeirenses até ao Forte de São Tiago, delimitado pelos pontos n.os 1 a 7 e 23 a 44, cujas coordenadas rectangulares UTM são as seguintes:
 
-1 - M = +2052,9; P = -11 885,0;
+1 - x = 322298,46; y = 3613344,45;
 
-2 - M = +2056,1; P = -11 867,6;
+2 - x = 323724,74; y = 3607985,92;
 
-3 - M = +2021,2; P = -11 851,8;
+3 - x = 322627,58; y = 3607235,06;
 
-4 - M = +2017,1; P = -11 862,6;
+4 - x = 318969,72; y = 3607328,77;
 
-5 - M = +1976,3; P = -11 834,5;
+5 - x = 320448,24; y = 3612846,89;
 
-6 - M = +1101,3; P = -20 007,5;
+6 - x = 320444,90; y = 3612887,23;
 
-7 - M = +1235,6; P = -11 851,0;
+7 - x = 320463,61; y = 3612886,05;
 
-8 - M = +1069,7; P = -11 876,5;
+8 - x = 320482,58; y = 3612865,14;
 
-9 - M = +913,2; P = -11 914,6;
+9 - x = 320477,59; y = 3612905,75;
 
-10 - M = +855,1; P = -11 640,0;
+10 - x = 320463,13; y = 3612896,41;
 
-11 - M = +831,8; P = -11 626,5;
+12 - x = 320450,91; y = 3612904,51;
 
-12 - M = +769,0; P = -11 656,8;
+13 - x = 320449,47; y = 3612919,81;
 
-13 - M = +581,0; P = -11 845,5;
+14 - x = 320469,57; y = 3612945,22;
 
-14 - M = +267,5; P = -12 063,6;
+15 - x = 320510,40; y = 3612961,79;
 
-15 - M = +234,1; P = -12 068,5;
+16 - x = 320517,06; y = 3612953,92;
 
-16 - M = +239,5; P = -12 110,0;
+17 - x = 320530,43; y = 3612950,59;
 
-17 - M = +308,0; P = -12 184,5;
+18 - x = 320555,17; y = 3612957,12;
 
-18 - M = +328,1; P = -12 201,2;
+19 - x = 320606,20; y = 3612979,86;
 
-19 - M = +531,2; P = -12 192,1;
+20 - x = 320609,59; y = 3612973,22;
 
-20 - M = +836,1; P = -12 142,2;
+21 - x = 320485,36; y = 3612909,53;
 
-21 - M = +1289,5; P = -14 134,5;
+22 - x = 320490,65; y = 3612899,00;
 
-22 - M = +1298,5; P = -14 118,9;
+23 - x = 320674,22; y = 3612988,83;
 
-23 - M = +1298,7; P = -13 077,4;
+24 - x = 320907,20; y = 3613204,35;
 
-24 - M = +1099,2; P = -12 006,2.
+25 - x = 320913,79; y = 3613204,80;
 
-2 - A área limitada nos termos do número anterior corresponde ao que se designa de porto do Funchal.
+26 - x = 320946,69; y = 3613236,42;
+
+27 - x = 321052,64; y = 3613315,20;
+
+28 - x = 321079,33; y = 3613313,22;
+
+29 - x = 321087,10; y = 3613308,80;
+
+30 - x = 321142,83; y = 3613332,13;
+
+31 - x = 321276,22; y = 3613361,15;
+
+32 - x = 321434,46; y = 3613384,19;
+
+33 - x = 321957,02; y = 3613375,10;
+
+34 - x = 321965,18; y = 3613395,14;
+
+35 - x = 322043,81; y = 3613407,23;
+
+36 - x = 322042,69; y = 3613391,42;
+
+37 - x = 322074,79; y = 3613389,66;
+
+38 - x = 322080,61; y = 3613402,37;
+
+39 - x = 322193,09; y = 3613387,65;
+
+40 - x = 322234,98; y = 3613358,78;
+
+41 - x = 322242,11; y = 3613356,74;
+
+42 - x = 322244,21; y = 3613364,03;
+
+43 - x = 322250,53; y = 3613365,50;
+
+44 - x = 322272,74; y = 3613352,90.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 25/2003/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2003-655964), publicado em 2003-08-23.
