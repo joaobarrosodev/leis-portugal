@@ -16,7 +16,9 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 3.º É revogada a [Portaria n.º 346/2000](https://diariodarepublica.pt/dr/detalhe/portaria/346-2000-288422), de 14 de Junho.
 
-4.º A presente portaria produz efeitos a partir do dia 26 de Novembro de 2000.
+4.º A presente portaria produz efeitos a partir do dia 1 de Junho de 2000.
+
+> Alterado pelo/a [Portaria n.º 480/2001](https://diariodarepublica.pt/dr/detalhe/portaria/480-2001-313806), publicado em 2001-05-10.
 
 Em 15 de Fevereiro de 2001.
 

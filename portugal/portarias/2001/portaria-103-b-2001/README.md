@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-02-16 | Portaria n.º 103-B/2001 |
+| 2001-05-15 | Portaria n.º 480/2001 |
