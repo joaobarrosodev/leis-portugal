@@ -30,7 +30,9 @@ e) A fixação dos preços de garantia e da entrega da carne ao comércio.
 
 2.º A Comissão é constituída por um representante da Junta Nacional dos Produtos Pecuários, que preside, e pelos seguintes vogais:
 
-a) 2 representantes do Ministério da Agricultura, Comércio e Pescas;
+a) 1 representante do Ministério da Agricultura, Florestas e Alimentação e 1 representante do Ministério do Comércio e Turismo;
+
+> Alterado pelo/a [Portaria n.º 239/84](https://diariodarepublica.pt/dr/detalhe/portaria/239-1984-654572), publicado em 1984-04-14.
 
 b) 4 representantes das organizações da produção;
 
