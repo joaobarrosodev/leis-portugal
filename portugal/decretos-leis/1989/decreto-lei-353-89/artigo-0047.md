@@ -1,0 +1,3 @@
+###### Artigo 47.º — Reclassificação de escriturários-dactilógrafos
+
+Os escriturários-dactilógrafos que à data da publicação do presente diploma se encontrem há mais de um ano a prestar serviço na IGF no exercício de funções análogas às definidas no artigo 15.º do [Decreto-Lei n.º 110-A/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-1980-372873), de 10 de Maio, são reclassificados na categoria de operador de registo de dados, nos termos do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, desde que tenham obtido classificação superior a Bom e aprovação em provas a realizar para o efeito.
