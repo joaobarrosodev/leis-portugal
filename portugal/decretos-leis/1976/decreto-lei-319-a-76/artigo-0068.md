@@ -1,3 +1,7 @@
 ###### Artigo 68.º — (Limite de despesas)
 
-Cada candidato não poderá gastar com a respectiva candidatura e campanha eleitoral mais do que a importância global correspondente a 2500 contos, salvo as despesas de correio em montante a fixar pela Comissão Nacional das Eleições.
+1 - Cada candidato não pode gastar com a respectiva candidatura e campanha eleitoral mais do que a importância global correspondente a 25 milhões de escudos, actualizável de acordo com a taxa de inflação anual medida pelo índice de preços no consumidor apurado pelo Instituto Nacional de Estatística.
+
+2 - Em caso de segundo sufrágio, o limite de despesas previsto no número anterior será acrescido de metade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27

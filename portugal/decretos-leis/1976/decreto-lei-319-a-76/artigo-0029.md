@@ -1,7 +1,13 @@
 ###### Artigo 29.º — (Desistência de candidatura)
 
-1. Qualquer candidato pode desistir da candidatura até quarenta e oito horas antes do dia da eleição, mediante declaração por ele subscrita, com a assinatura reconhecida pelo notário.
+1 - Qualquer candidato pode desistir da candidatura até 48 horas antes do dia da eleição, mediante declaração escrita, com a assinatura reconhecida por notário, apresentada ao presidente do Tribunal Constitucional.
 
-2. A desistência deverá ser comunicada pelo candidato ou seu mandatário ao juiz-presidente do Supremo Tribunal de Justiça, o qual a deverá transmitir imediatamente aos governos civis, que lhe darão a máxima publicidade.
+2 - Verificada a regularidade da declaração de desistência, o presidente do Tribunal manda imediatamente afixar cópia à porta do edifício do Tribunal e notifica do facto a Comissão Nacional de Eleições e os governadores civis.
+
+3 - Após a realização do primeiro sufrágio, a eventual desistência de qualquer dos dois candidatos mais votados só pode ocorrer até às 18 horas do segundo dia posterior à primeira votação.
+
+4 - Em caso de desistência nos termos do número anterior são sucessivamente chamados os restantes candidatos, pela ordem de votação, para que, até às 12 horas do terceiro dia posterior à primeira votação, comuniquem a eventual desistência.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/85 - Diário da República n.º 272/1985, 1º Suplemento, Série I de 1985-11-26](https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260), em vigor a partir de 1985-11-27
 
 > Rectificado pelo/a [Rectificação - Diário da República n.º 133/1976, Série I de 1976-06-07](https://diariodarepublica.pt/dr/detalhe/rectificacao/1976-427155)
