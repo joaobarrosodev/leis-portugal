@@ -4,9 +4,9 @@
 
 2 - Para efeitos do disposto no número anterior a comunicação dos serviços postais para levantamento de carta registada remetida pela administração fiscal deve sempre conter de forma clara a identificação do remetente.
 
-3 - As notificações não abrangidas pelo n.º 1 do presente artigo serão efectuadas por carta registada.
+3 - As notificações não abrangidas pelo n.º 1, bem como as relativas às liquidações de tributos que resultem de declarações dos contribuintes ou de correcções à matéria tributável que tenha sido objecto de notificação para efeitos do direito de audição, são efectuadas por carta registada.
 
-4 - As liquidações de impostos periódicos feitas nos prazos previstos na lei serão comunicadas por simples via postal.
+4 - As notificações relativas a liquidações de impostos periódicos feitas nos prazos previstos na lei são efectuadas por simples via postal.
 
 5 - As notificações serão pessoais nos casos previstos na lei ou quando a entidade que a elas proceder o entender necessário.
 
@@ -15,3 +15,5 @@
 7 - O funcionário que emitir qualquer aviso ou notificação indicará o seu nome e mencionará a identificação do procedimento ou processo e o resumo dos seus objectivos.
 
 8 - As notificações referidas nos n.os 3 e 4 do presente artigo poderão ser efectuadas, nos termos do número anterior, por telefax ou via Internet, quando a administração tributária tenha conhecimento da caixa de correio electrónico ou número de telefax do notificando e possa posteriormente confirmar o conteúdo da mensagem e o momento em que foi enviada.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

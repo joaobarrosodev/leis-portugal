@@ -4,6 +4,8 @@
 
 2 - O crédito exequendo não carece de ser reclamado.
 
-3 - O órgão da execução fiscal poderá não proceder à convocação de credores quando a penhora incida apenas sobre abonos, vencimentos ou pensões ou quando, em caso de penhora de dinheiro ou bens móveis sujeitos a registo, dos autos não constar qualquer direito real de garantia e a dívida seja inferior a 100 unidades de conta.
+3 - O órgão da execução fiscal pode não proceder à convocação de credores quando a penhora incida apenas sobre abonos, vencimentos ou pensões ou quando, em caso de penhora de dinheiro ou bens móveis sujeitos a registo, dos autos não constar qualquer direito real de garantia e a dívida seja inferior a 250 unidades de conta.
 
 4 - O disposto no número anterior não obsta a que o credor com garantia real reclame espontaneamente o seu crédito na execução, até à transmissão dos bens penhorados.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

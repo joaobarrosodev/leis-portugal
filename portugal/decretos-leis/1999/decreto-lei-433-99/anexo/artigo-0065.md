@@ -4,6 +4,14 @@
 
 2 - Os pedidos de reconhecimento serão apresentados nos serviços competentes para a liquidação do tributo a que se refere o benefício e serão instruídos de acordo com as normas legais que concedam os benefícios.
 
-3 - O despacho de deferimento fixará as datas do início e do termo do benefício fiscal, dele cabendo recurso hierárquico do indeferimento nos termos do presente Código.
+3 - Os pedidos referidos no número anterior são apresentados nos seguintes prazos:
 
-4 - Sem prejuízo das sanções contra-ordenacionais aplicáveis, a manutenção dos efeitos de reconhecimento do benefício dependem de o contribuinte facultar à administração fiscal todos os elementos necessários ao controlo dos seus pressupostos de que esta não disponha.
+a) Se se tratar de benefícios fiscais relativos a factos tributários sujeitos a retenção na fonte a título definitivo, até ao limite do prazo para entrega do respectivo imposto nos cofres do Estado;
+
+b) Nos restantes casos, até ao limite do prazo para a entrega da declaração de rendimentos relativa ao período em que se verificarem os pressupostos da atribuição do benefício fiscal.
+
+4 - O despacho de deferimento fixará as datas do início e do termo do benefício fiscal, dele cabendo recurso hierárquico do indeferimento nos termos do presente Código.
+
+5 - Sem prejuízo das sanções contra-ordenacionais aplicáveis, a manutenção dos efeitos de reconhecimento do benefício dependem de o contribuinte facultar à administração fiscal todos os elementos necessários ao controlo dos seus pressupostos de que esta não disponha.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
