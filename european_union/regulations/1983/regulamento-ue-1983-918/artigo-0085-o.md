@@ -1,0 +1,7 @@
+###### Artigo 85o
+
+1. Os organismos referidos no artigo 79o que deixem de satisfazer as condições requeridas para beneficiarem da franquia, ou que tenham em vista a utilização das mercadorias admitidas com franquia para fins diferentes dos previstos pelo referido artigo, devem informar desse facto as autoridades competentes.
+
+2. No caso de mercadorias que permaneçam em poder organismos que deixaram de satisfazer as condições requeridas para beneficiarem da franquia, quando as mesmas forem cedidas a um organismo com direito a beneficiar da franquia nos termos do artigo 79o ou, se for caso disso, a um organismo com direito a beneficiar da franquia nos termos do no 1, alínea a), do artigo 65o a franquia manter-se-à desde que o referido organismo utilize as mercadorias em causa para fins que confiram direito à concessão de tais franquias. Nos outros casos, as mercadorias ficam sujeitas aos respectivos direitos de importação segundo a taxa em vigor na data em que as referidas condições deixaram de estar satisfeitas, em conformidade com a sua natureza e valor aduaneiro reconhecidos ou aceites nessa data pelas autoridades competentes.
+
+3. As mercadorias utilizadas pelo organismo beneficiária da franquia para fins diferentes dos previstos no artigo 79o ficam sujeitas aos respectivos direitos de importação segundo a taxa em vigor na data em que tenham sido utilizadas para outros fins, em conformidade com a sua natureza e valor aduaneiro reconhecidos ou aceites nessa data pelas autoridades competentes.

@@ -1,0 +1,3 @@
+###### Artigo 63o
+
+A franquia aplica-se às embalagens especiais indispensáveis para o transporte de substâncias terapêuticas de origem humana ou de reagentes para a determinação dos grupos sanguíneos ou tissulares, assim como aos solventes e acessórios necessários para a sua utilização eventualmente incluídos nas remessas.

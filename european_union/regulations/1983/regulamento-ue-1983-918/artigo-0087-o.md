@@ -1,0 +1,9 @@
+###### Artigo 87o
+
+Sem prejuízo, se for caso disso, do disposto nos artigos 45o a 49o, são admitidos com franquia de direitos de importação, nos termos do disposto nos artigos 88o e 89o, os objectos:
+
+a) Importados no território aduaneiro da Comunidade por pessoas que tenham efectuado uma visita oficial a um país terceiro e que nessa ocasião os tenham recebido como presente das autoridades que os acolheram;
+
+b) Importados por pessoas que venham efectuar uma visita oficial à Comunidade e que tencionem oferecê-los como presente nessa ocasião às autoridades que os acolherem;
+
+c) Enviados como presente, como penhor de amizade ou de boa vontade, por uma autoridade oficial, por uma colectividade pública ou por um group que exerçam actividades de interesse público situados num país terceiro, a uma autoridade oficial, a uma colectividade pública ou a um grupo que exerçam actividades de interesse público situados na Comunidade, aprovados pelas autoridades competentes para receberem tais objectos com franquia.
