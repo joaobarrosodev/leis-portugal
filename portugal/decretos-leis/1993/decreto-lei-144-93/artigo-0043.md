@@ -1,0 +1,3 @@
+###### Artigo 43.º — Requisitos de elegibilidade
+
+São elegíveis para os órgãos de federação desportiva dotado de utilidade pública desportiva os maiores não afectados por qualquer incapacidade de exercício, que não sejam devedores da federação respectiva, nem hajam sido punidos por infracções de natureza criminal, contra-ordenacional ou disciplinar em matéria de violência, corrupção ou dopagem associadas ao desporto, até cinco anos após o cumprimento da pena, nem tenham sido punidos por crimes praticados no exercício de cargos dirigentes em federações desportivas, bem como por crimes contra o património destas, até cinco anos após o cumprimento da pena.

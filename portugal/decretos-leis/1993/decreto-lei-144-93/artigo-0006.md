@@ -1,0 +1,9 @@
+###### Artigo 6.º — Responsabilidade
+
+1 - As federações desportivas respondem civilmente perante terceiros pelos actos ou omissões dos seus órgãos, nos mesmos termos em que os comitentes respondem pelos actos ou omissões dos seus comissários.
+
+2 - Os titulares dos órgãos das federações desportivas respondem civilmente perante estas pelos prejuízos causados pelo incumprimento dos seus deveres legais ou estatutários.
+
+3 - A responsabilidade prevista no número anterior cessa com a aprovação do relatório e contas em assembleia geral, salvo no tocante a factos que a esta hajam sido ocultados ou que, pela sua natureza, não devam constar daqueles documentos.
+
+4 - O disposto nos números anteriores não prejudica a responsabilidade penal ou disciplinar em que eventualmente incorram os titulares dos órgãos das federações desportivas.
