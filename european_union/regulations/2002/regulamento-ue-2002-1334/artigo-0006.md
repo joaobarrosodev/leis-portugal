@@ -14,12 +14,12 @@ e) Diversidade das situações económicas da zona em causa tidas em conta no pr
 
 f) Existência de vários domínios de actividade e importância da participação financeira dos operadores.
 
-O Estado-Membro terá em conta a repartição dos pedidos pelos tipos de organizações de operadores oleícolas referidos no artigo 2.o e a importância oleícola de cada zona.
+O Estado-Membro terá em conta a repartição dos pedidos pelos tipos de organizações de operadores oleícolas referidos no artigo 2.º e a importância oleícola de cada zona.
 
-2. O Estado-Membro excluirá do processo de selecção os programas de actividades incompletos ou que contenham informações inexactas, ou que contemplem uma das actividades não-elegíveis referidas no n.o 5 do artigo 4.o
+2. O Estado-Membro excluirá do processo de selecção os programas de actividades incompletos ou que contenham informações inexactas, ou que contemplem uma das actividades não-elegíveis referidas no n.º 5 do artigo 4.º
 
-3. O mais tardar em 31 de Maio de 2003, o Estado-Membro aprova os programas de actividades aos quais concede o financiamento nacional correspondente. O Estado-Membro informará do facto as organizações de operadores oleícolas em causa.
+3. O mais tardar em [**►M2**](http://publications.europa.eu/resource/celex/32003R0631) 31 de Julho de 2003**◄**, o Estado-Membro aprova os programas de actividades aos quais concede o financiamento nacional correspondente. O Estado-Membro informará do facto as organizações de operadores oleícolas em causa.
 
 A aprovação definitiva de um programa de actividades pode ficar subordinada à introdução das alterações consideradas pertinentes pelo Estado-Membro.
 
-Se o programa de actividades proposto não for aceite, o Estado-Membro liberará imediatamente a garantia referida no n.o 2, alínea g), do artigo 5.o
+Se o programa de actividades proposto não for aceite, o Estado-Membro liberará imediatamente a garantia referida no n.º 2, alínea g), do artigo 5.º
