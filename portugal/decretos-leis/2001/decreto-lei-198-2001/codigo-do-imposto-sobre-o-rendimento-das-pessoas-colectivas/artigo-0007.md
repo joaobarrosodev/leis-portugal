@@ -1,0 +1,3 @@
+###### Artigo 7.º — Rendimentos não sujeitos
+
+Não estão sujeitos a IRC os rendimentos directamente resultantes do exercício de actividade sujeita ao imposto especial de jogo.

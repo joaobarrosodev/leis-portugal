@@ -1,0 +1,7 @@
+###### Artigo 82.º — Competência para a liquidação
+
+A liquidação do IRC é efectuada:
+
+a) Pelo próprio contribuinte, nas declarações a que se referem os artigos 112.º e 114.º;
+
+b) Pela Direcção-Geral dos Impostos, nos restantes casos.

@@ -1,0 +1,7 @@
+###### Artigo 71.º — Fusões, cisões e entradas de activos em que intervenham pessoas colectivas que não sejam sociedades
+
+1 - Às fusões e cisões, efectuadas nos termos legais, de sujeitos passivos do IRC residentes em território português que não sejam sociedades e aos respectivos membros é aplicável, com as necessárias adaptações, o disposto nos artigos 67.º e 70.º, na parte respectiva.
+
+2 - Para efeitos da aplicação dos artigos 68.º e 70.º na parte respeitante às fusões e cisões de sociedades de diferentes Estados membros das Comunidades Europeias, o termo «sociedade» tem o significado que resulta do anexo à Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0434" title="Link para Directiva da Comunidade Europeia">90/434/CEE</a>, de 23 de Julho.
+
+3 - O disposto no artigo 69.º é igualmente aplicável, com as necessárias adaptações, às entradas de activos em que intervenha pessoa colectiva que não seja sociedade, nas condições mencionadas nos números anteriores.

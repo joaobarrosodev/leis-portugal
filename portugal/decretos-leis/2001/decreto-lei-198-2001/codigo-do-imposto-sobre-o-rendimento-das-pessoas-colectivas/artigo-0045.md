@@ -1,0 +1,11 @@
+###### Artigo 45.º — Reinvestimento dos valores de realização
+
+1 - Para efeitos de determinação do lucro tributável, a diferença positiva entre as mais-valias e as menos-valias, calculadas nos termos dos artigos anteriores, realizadas mediante transmissão onerosa de elementos do activo imobilizado corpóreo, ou em consequência de indemnizações por sinistros ocorridos nestes elementos, é considerada por um quinto do seu valor no exercício da respectiva realização e por igual montante em cada um dos quatro exercícios subsequentes, sempre que, no exercício anterior ao da realização, no próprio exercício, ou até ao fim do segundo exercício seguinte, o valor de realização correspondente à totalidade dos referidos elementos seja reinvestido na aquisição, fabricação ou construção de elementos do activo imobilizado corpóreo afectos à exploração.
+
+2 - No caso de se verificar apenas o reinvestimento parcial do valor de realização, o disposto no número anterior é aplicado à parte proporcional da diferença entre as mais-valias e as menos-valias a que o mesmo se refere.
+
+3 - Não é susceptível de beneficiar do regime previsto nos números anteriores o investimento em que tiverem sido utilizadas as provisões referidas nos artigos 37.º e 38.º
+
+4 - Para efeitos do disposto nos n.os 1 e 2, os contribuintes devem mencionar a intenção de efectuar o reinvestimento na declaração a que se refere a alínea c) do n.º 1 do artigo 109.º, do exercício da realização, comprovando na mesma e nas declarações dos dois exercícios seguintes os reinvestimentos efectuados.
+
+5 - Não sendo concretizado o reinvestimento até ao fim do segundo exercício seguinte ao da realização, considera-se como proveito ou ganho desse exercício a parte da diferença prevista no n.º 1 ainda não incluída no lucro tributável, majorada em 15%.

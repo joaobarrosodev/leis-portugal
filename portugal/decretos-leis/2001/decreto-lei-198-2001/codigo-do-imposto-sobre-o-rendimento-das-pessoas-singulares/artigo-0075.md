@@ -1,0 +1,3 @@
+###### Artigo 75.º — Competência para a liquidação
+
+A liquidação do IRS compete à Direcção-Geral dos Impostos.

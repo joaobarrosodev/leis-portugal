@@ -1,0 +1,3 @@
+###### Artigo 76.º — Liquidação de pessoas colectivas que não sejam sociedades
+
+O disposto nos artigos anteriores é aplicável, com as necessárias adaptações, à liquidação de pessoas colectivas que não sejam sociedades.

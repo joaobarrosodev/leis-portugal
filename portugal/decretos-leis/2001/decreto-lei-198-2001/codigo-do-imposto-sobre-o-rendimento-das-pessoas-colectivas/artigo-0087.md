@@ -1,0 +1,5 @@
+###### Artigo 87.º — Pagamento especial por conta
+
+1 - A dedução a que se refere a alínea e) do n.º 2 do artigo 83.º é efectuada ao montante apurado na declaração a que se refere o artigo 112.º do próprio exercício a que respeita ou, se insuficiente, até ao quarto exercício seguinte, depois de efectuadas as deduções referidas nas alíneas a) a d) do n.º 2 e com observância do n.º 7, ambos do artigo 83.º
+
+2 - Em caso de cessação de actividade no próprio exercício ou até ao terceiro exercício posterior àquele a que o pagamento especial por conta respeita, a parte que não possa ter sido deduzida nos termos do número anterior, quando existir, é reembolsada mediante requerimento do sujeito passivo, dirigido ao chefe do serviço de finanças da área da sede, direcção efectiva ou estabelecimento estável em que estiver centralizada a contabilidade, apresentado nos 90 dias seguintes ao da cessação da actividade.

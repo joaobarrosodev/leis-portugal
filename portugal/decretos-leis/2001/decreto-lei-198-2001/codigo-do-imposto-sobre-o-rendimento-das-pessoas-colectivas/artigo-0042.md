@@ -1,0 +1,25 @@
+###### Artigo 42.º — Encargos não dedutíveis para efeitos fiscais
+
+1 - Não são dedutíveis para efeito de determinação do lucro tributável os seguintes encargos, mesmo quando contabilizados como custos ou perdas do exercício:
+
+a) O IRC e quaisquer outros impostos que directa ou indirectamente incidam sobre os lucros;
+
+b) A colecta da contribuição autárquica que for dedutível nos termos do artigo 86.º;
+
+c) Os impostos e quaisquer outros encargos que incidam sobre terceiros que a empresa não esteja legalmente autorizada a suportar;
+
+d) As multas, coimas e demais encargos pela prática de infracções, de qualquer natureza, que não tenham origem contratual, incluindo os juros compensatórios;
+
+e) As indemnizações pela verificação de eventos cujo risco seja segurável;
+
+f) As despesas com ajudas de custo e com compensação pela deslocação em viatura própria do trabalhador, ao serviço da entidade patronal, não facturadas a clientes, escrituradas a qualquer título, na proporção de 20%, e a totalidade das mesmas sempre que a entidade patronal não possua, por cada pagamento efectuado, um mapa através do qual seja possível efectuar o controlo das deslocações a que se referem aquelas despesas, designadamente os respectivos locais, tempo de permanência e objectivo, excepto na parte em que haja lugar a tributação em sede de IRS na esfera do respectivo beneficiário;
+
+g) Os encargos não devidamente documentados e as despesas de carácter confidencial;
+
+h) As importâncias devidas pelo aluguer sem condutor de viaturas ligeiras de passageiros ou mistas, na parte correspondente ao valor das reintegrações dessas viaturas que, nos termos das alíneas c) e e) do artigo 33.º, não sejam aceites como custo;
+
+i) As despesas com combustíveis na parte em que o sujeito passivo não faça prova de que as mesmas respeitam a bens pertencentes ao seu activo ou por ele utilizadas em regime de locação e de que não são ultrapassados os consumos normais;
+
+j) Os juros e outras formas de remuneração de suprimentos e empréstimos feitos pelos sócios à sociedade, na parte em que excedam o valor correspondente à taxa de referência Euribor a 12 meses do dia da constituição da dívida.
+
+2 - Tratando-se de sociedades de profissionais sujeitas ao regime de transparência fiscal, é ainda aplicável aos encargos relacionados com a utilização de viaturas ligeiras de passageiros ou mistas a limitação constante da alínea a) do n.º 1 do artigo 33.º do Código do IRS.

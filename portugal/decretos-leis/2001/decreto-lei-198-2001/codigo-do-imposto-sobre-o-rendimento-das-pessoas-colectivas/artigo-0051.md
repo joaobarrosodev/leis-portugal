@@ -1,0 +1,3 @@
+###### Artigo 51.º — Rendimentos não imputáveis a estabelecimento estável
+
+Os rendimentos, não imputáveis a estabelecimento estável situado em território português, obtidos por sociedades e outras entidades não residentes são determinados de acordo com as regras estabelecidas para as categorias correspondentes para efeitos de IRS.
