@@ -1,0 +1,3 @@
+###### Artigo 15.º
+
+Nos dois meses seguintes ao final de cada exercício financeiro, o director apresenta as contas e o balanço anuais do ano precedente ao Tribunal de Contas das Comunidades Europeias. A fiscalização efectuada pelo Tribunal de Contas far-se-á no local, com base em documentos. O Director apresenta ao Conselho de Administração, para aprovação por maioria de 75 % dos votos, as contas e o balanço anuais, acompanhados do relatório do Tribunal de Contas. O director tem o direito e, a pedido do Conselho de Administração, a obrigação de comentar o relatório. O Tribunal de Contas transmite o seu relatório aos membros da empresa comum.
