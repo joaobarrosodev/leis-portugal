@@ -88,7 +88,9 @@ Art. 50.º - 1. Os guardas de 2.ª classe serão promovidos, por ordem de antigu
 
 Art. 51.º São condições necessárias para a nomeação provisória, recondução e nomeação definitiva, além das que forem exigidas para os restantes funcionários públicos, estar pelo menos na 2.ª classe do comportamento, a aptidão física e a capacidade para o desempenho da função.
 
-Art. 52.º As promoções a segundo-subchefe serão feitas mediante concurso entre os guardas de 1.ª e de 2.ª classes que reúnam as condições previstas no regulamento.
+Art. 52.º As promoções a segundos-subchefes serão feitas por ordem de classificação no curso ou concurso entre guardas de 1.ª e 2.ª classes que reúnam as condições previstas no regulamento.
+
+> Alterado pelo/a [Decreto-Lei n.º 467/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/467-1974-473286), publicado em 1974-09-20.
 
 Art. 53.º As promoções a primeiro-subchefe serão feitas pela ordem de classificação no curso ou concurso para chefes de esquadra e por antiguidade, devendo observar-se o seguinte:
 
@@ -96,7 +98,7 @@ a) A primeira vaga será destinada ao segundo-subchefe melhor classificado no co
 
 b) A segunda vaga será destinada ao segundo-subchefe mais antigo, desde que tenha dois ou mais anos de serviço na categoria e satisfaça às condições gerais de promoção;
 
-c) Para as restantes vagas seguir-se-á o critério indicado nos números anteriores e, quando não houver mais segundos-subchefes aprovados na lista de classificação em vigor para chefe de esquadra, as restantes promoções a efectuar serão feitas nos termos da alínea b).
+c) Para as restantes vagas seguir-se-á o critério indicado nas alíneas anteriores e, quando não houver mais segundos-subchefes aprovados na lista de classificação em vigor para chefe de esquadra, as restantes promoções a efectuar serão feitas nos termos da alínea b).
 
 Art. 54.º - 1. As promoções a subchefes-ajudantes serão feitas entre os primeiros ou segundos-subchefes pela ordem de classificação no curso ou concurso para chefe de esquadra e ainda não promovidos a esta categoria.
 
@@ -112,7 +114,7 @@ Art. 58.º - 1. Ao pessoal das companhias móveis de policia, com bom comportame
 
 2. O ingresso far-se-á nas categorias respectivas, depois de findo o período de comissão ou da sua renovação, mediante requerimento dirigido ao Governador-Geral, observando-se, porém, quanto aos segundos-subchefes e guardas, o seguinte:
 
-a) Os segundos-subchefes ingressarão definitivamente nesta categoria, passando a observar-se para a sua promoção a primeiros-subchefes o disposto no artigo 54.º do presente Estatuto;
+a) Os segundos-subchefes ingressarão definitivamente nesta categoria, passando a observar-se para a sua promoção a primeiros-subchefes o disposto no artigo 53.º do presente Estatuto;
 
 b) Os guardas de 1.ª classe ingressarão definitivamente nessa categoria;
 
