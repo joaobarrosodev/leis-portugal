@@ -122,7 +122,11 @@ A Direcção-Geral dos Serviços Eléctricos poderá mandar introduzir no projec
 
 2. Os elementos referidos no número anterior serão apresentados pelo requerente num prazo que poderá variar de quinze a sessenta dias, conforme a importância dos documentos pedidos. A falta de apresentação dos elementos no prazo fixado poderá dar lugar a que o processo seja arquivado.
 
-3. Sempre que se trate de linhas de alta tensão que cruzem linhas de telecomunicação ou tenham extensão superior a 500 m, consultar-se-ão os Correios e Telecomunicações de Portugal, enviando-se-lhes os elementos para a conveniente apreciação das eventuais interferências.
+3 - Sempre que a linha de alta tensão tenha um comprimento superior a 1000 m, consultar-se-ão aos Correios e Telecomunicações de Portugal, enviando-se-lhes os elementos para a conveniente apreciação das eventuais interferências.
+
+No caso de linhas com comprimento inferior e com cruzamentos com linhas de telecomunicação, deverá ser comunicada aos Correios e Telecomunicações de Portugal a concessão da licença ou a aprovação do projecto, remetendo, para o efeito, um exemplar do perfil com os elementos do cruzamento.
+
+> Alterado pelo/a [Portaria n.º 344/89](https://diariodarepublica.pt/dr/detalhe/portaria/344-1989-611079), publicado em 1989-05-13.
 
 4. No caso de o pedido de licença abranger linhas de alta ou baixa tensão que atravessem caminhos de ferro entre agulhas de estação ou ocupem terrenos dos mesmos, atravessem rios navegáveis ou ocupem a zona de estradas nacionais ou outras sujeitas à jurisdição da Junta Autónoma de Estradas, proceder-se-á a consultas nos termos do [Decreto-Lei n.º 30349](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30349-1940-195638) e do [Decreto n.º 30350](https://diariodarepublica.pt/dr/detalhe/decreto/30350-1940-195639), de 2 de Abril de 1940. Proceder-se-á igualmente a consulta no caso de linhas de alta ou baixa tensão que cruzem caminhos de ferro electrificados.
 
@@ -154,7 +158,9 @@ a) Linhas de alta tensão subterrâneas, de tensão nominal inferior a 60 kV, e 
 
 b) Alterações de tensão ou de número e secção de condutores de linhas de alta tensão aéreas se as novas características já estavam previstas no projecto que serviu de base ao licenciamento;
 
-c) Linhas aéreas de alta tensão, de tensão nominal superior a 1 kV e inferior a 60 kV, com extensão não superior a 500 m, sem cruzamentos nem travessias, quando os terrenos atravessados pertencerem exclusivamente ao proprietário da linha ou da instalação a abastecer;
+c) Linhas aéreas de tensão nominal superior a 1 kV e igual ou inferior a 60 kV, com extensão até 1000 m inclusive, sem travessias e respeitando as condições regulamentares relativas a cruzamentos com linhas de telecomunicação, desde que o distribuidor declare, por escrito, que obteve autorização dos proprietários dos terrenos atravessados pela linha para efectuar os trabalhos ou que se compromete a obter a autorização dos referidos proprietários.
+
+> Alterado pelo/a [Portaria n.º 344/89](https://diariodarepublica.pt/dr/detalhe/portaria/344-1989-611079), publicado em 1989-05-13.
 
 d) Linhas aéreas de alta tensão, de tensão nominal não superior a 1 kV;
 
@@ -234,7 +240,9 @@ Art. 41.º - 1. Findos os trabalhos de estabelecimento de uma instalação eléc
 
 6. Se a instalação diferir do projecto aprovado e as alterações se relacionarem com a segurança da instalação ou colidirem com interesses de terceiros, deverá ser apresentado o projecto rectificativo, com antecedência necessária, para se proceder às formalidades previstas nos artigos 18.º e 19.º
 
-7. Os requerimentos de vistoria referentes a elevadores eléctricos, escadas e tapetes rolantes para transporte de pessoas ou semelhantes, endereçados à respectiva direcção de fiscalização eléctrica, serão acompanhados de peças escritas e desenhadas, indicando as características dos aparelhos e todas as disposições da sua montagem, bem como de uma declaração, passada pelo técnico responsável da entidade instaladora, em que expresse que a instalação está concluída e obedece aos regulamentos em vigor.
+7. (Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 131/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), publicado em 1987-03-17, com efeitos a partir de 1987-05-16.
 
 8. Os pedidos de vistoria relativos a instalações de tubos de descarga de tensão em vazio superior a 1 kV deverão ser dirigidos pelos proprietários aos distribuidores públicos de energia em baixa tensão juntamente com os desenhos, em duplicado, mostrando a disposição e ligação dos tubos, acompanhados de uma declaração de responsabilidade pela execução dos trabalhos passada pelo técnico responsável da entidade instaladora.
 
