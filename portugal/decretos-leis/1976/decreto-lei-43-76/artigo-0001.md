@@ -28,8 +28,10 @@ Incapaz do serviço activo; ou
 
 Incapaz de todo o serviço militar.
 
-3. Não é considerado DFA o militar que contrair ou sofrer doenças ou acidentes intencionalmente provocados pelo próprio, provenientes de acções ou omissões por ele cometidas contra ordens expressas superiores ou em desrespeito das condições de segurança determinadas por autoridades competentes, desde que não justificadas.
+3 - Para efeitos do número anterior é considerado deficiente das Forças Armadas o cidadão português que, sendo militar ou ex-militar, seja portador de perturbação psicológica crónica resultante da exposição a factores traumáticos de stress durante a vida militar.
 
-> Nota: [IV - Decisão, Acórdão n.º 423/2001 - Diário da República n.º 258/2001, Série I-A de 2001-11-07](https://diariodarepublica.pt/dr/detalhe/acordao/423-2001-596143) Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do artigo 1.º, n.º 1, do Decreto-Lei n.º 43/76, de 20 de Janeiro.
+4. Não é considerado DFA o militar que contrair ou sofrer doenças ou acidentes intencionalmente provocados pelo próprio, provenientes de acções ou omissões por ele cometidas contra ordens expressas superiores ou em desrespeito das condições de segurança determinadas por autoridades competentes, desde que não justificadas.
 
 > Nota: [Artigo 1.º, Lei n.º 46/99 - Diário da República n.º 138/1999, Série I-A de 1999-06-16](https://diariodarepublica.pt/dr/detalhe/lei/46-1999-306922) A produção de efeitos financeiros da Lei n.º 46/99, de 16 de junho, inicia-se com a vigência do Orçamento de Estado subsequente, a 01-05-2000.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 46/99 - Diário da República n.º 138/1999, Série I-A de 1999-06-16](https://diariodarepublica.pt/dr/detalhe/lei/46-1999-306922), em vigor a partir de 1999-06-21
