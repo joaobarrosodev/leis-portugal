@@ -5,3 +5,7 @@
 2 - O disposto no número anterior aplicar-se-á, ainda que a coima seja aplicada pelo tribunal comum, nos casos previstos na lei.
 
 O Ministro das Finanças, Miguel José Ribeiro Cadilhe.
+
+> Nota: [Artigo 2.º, Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110) O presente artigo mantém-se em vigor enquanto não for publicada legislação especial sobre a matéria
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

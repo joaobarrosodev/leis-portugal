@@ -8,4 +8,6 @@
 
 4 - No caso de ser intentado processo fiscal gracioso ou contencioso em que se discuta situação tributária de cuja definição dependa a qualificação criminal dos factos praticados, não será encerrado o processo de averiguações enquanto não for praticado acto definitivo ou proferida decisão final sobre a referida situação tributária, suspendendo-se, entretanto, o prazo a que se refere o número anterior.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 > Retificado pelo/a [Declaração - Diário da República n.º 49/1990, 2º Suplemento, Série I de 1990-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-307454), em vigor a partir de 1990-02-28

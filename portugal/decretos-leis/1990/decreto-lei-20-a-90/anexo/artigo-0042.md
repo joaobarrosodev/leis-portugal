@@ -7,3 +7,5 @@
 3 - O disposto no número anterior vale correspondentemente para qualquer autoridade judiciária no decurso de um processo por crime não fiscal, devendo aquela transmitir ao agente da administração fiscal competente os elementos de que disponha e que indiciem a presumível prática de crime fiscal.
 
 4 - O agente da administração fiscal que adquira notícia do crime transmite-a à entidade competente designada no n.º 1 do artigo 44.º
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

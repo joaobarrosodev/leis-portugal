@@ -30,6 +30,8 @@ f) A falta de pagamento, total ou parcial, da prestação tributária devida a t
 
 9 - As coimas a que se referem os números anteriores são também aplicáveis em qualquer caso de não entrega, dolosa ou negligente, da prestação tributária que, embora não tenha sido deduzida, o devesse ser nos termos da lei.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 > Alterado pelo/a Artigo 49.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, 2º Suplemento, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01

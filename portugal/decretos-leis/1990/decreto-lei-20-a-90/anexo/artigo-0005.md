@@ -6,4 +6,6 @@
 
 3 - Em caso de deveres fiscais que possam ser cumpridos em qualquer serviço da administração fiscal ou junto de outros organismos, a competência para o conhecimento das respectivas infracções é estabelecida em função do domicílio ou sede do agente.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 394/93 - Diário da República n.º 275/1993, Série I-A de 1993-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-1993-674024), em vigor a partir de 1994-01-01

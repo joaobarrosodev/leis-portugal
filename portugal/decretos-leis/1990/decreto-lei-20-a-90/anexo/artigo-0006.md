@@ -9,3 +9,5 @@ b) Que o agente pratique o facto no seu próprio interesse e o representante act
 2 - O disposto no número anterior vale ainda que seja ineficaz o acto jurídico fonte dos respectivos poderes.
 
 3 - As sociedades civis e comerciais e qualquer das outras entidades referidas no n.º 1 respondem solidariamente, nos termos da lei civil, pelo pagamento das multas ou coimas em que forem condenados os agentes das infracções previstas no presente Regime Jurídico nos termos do número anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

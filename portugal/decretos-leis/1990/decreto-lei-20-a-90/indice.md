@@ -16,9 +16,15 @@
 
 ## Anexo — REGIME JURÍDICO DAS INFRACÇÕES FISCAIS NÃO ADUANEIRAS
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 ## Parte I — Princípios gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 ### Capítulo I — Disposições comuns
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 1.º — Âmbito de aplicação do diploma](anexo/artigo-0001.md)
 
@@ -40,6 +46,8 @@
 
 ### Capítulo II — Das disposições aplicáveis aos crimes fiscais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 9.º — Penas aplicáveis aos crimes fiscais](anexo/artigo-0009.md)
 
 [Artigo 10.º — Determinação da medida da pena](anexo/artigo-0010.md)
@@ -60,6 +68,8 @@
 
 ### Capítulo III — Das disposições aplicáveis às contra-ordenações fiscais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 [Artigo 18.º — Montantes das coimas](anexo/artigo-0018.md)
 
 [Artigo 19.º — Determinação da medida da coima](anexo/artigo-0019.md)
@@ -72,9 +82,13 @@
 
 ## Parte II — Das infracções fiscais em especial e das infracções contra a segurança social
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
 
 ### Capítulo I — Dos crimes fiscais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 23.º — Fraude fiscal](anexo/artigo-0023.md)
 
@@ -87,6 +101,8 @@
 [Artigo 27.º — Violação de segredo fiscal](anexo/artigo-0027.md)
 
 ### Capítulo II — Dos crimes contra a segurança social
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
 
@@ -101,6 +117,8 @@
 [Artigo 27.º-E — Arquivamento do processo e isenção da pena](anexo/artigo-0027-e.md)
 
 ### Capítulo III — Das contra-ordenações fiscais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 28.º — Recusa de entrega, exibição ou apresentação de escrita e de documentos fiscalmente relevantes](anexo/artigo-0028.md)
 
@@ -130,7 +148,11 @@
 
 ## Parte III — Do processo
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 ### Capítulo I — Processo penal fiscal e de segurança social
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 140/95 - Diário da República n.º 136/1995, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1995-518652), em vigor a partir de 1995-06-19
 
@@ -159,6 +181,8 @@
 [Artigo 51.º-A — Competência no âmbito do processo penal de segurança social](anexo/artigo-0051-a.md)
 
 ### Capítulo II — Processo das contra-ordenações fiscais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 52.º — Direito aplicável](anexo/artigo-0052.md)
 
