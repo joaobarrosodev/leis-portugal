@@ -6,4 +6,6 @@
 
 3 - O administrador, director ou liquidatário que, tendo conhecimento de factos praticados por outrem nas circunstâncias e para os fins descritos no n.º 1, omitir ou fizer omitir por outrem as diligências que forem convenientes para evitar os seus efeitos será punido, se pena mais grave não couber por força de outra disposição legal, com prisão até três meses e multa até 90 dias.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 142-A/91 - Diário da República n.º 83/1991, 1º Suplemento, Série I-A de 1991-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-a-1991-322323), em vigor a partir de 1988-07-09
+
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21

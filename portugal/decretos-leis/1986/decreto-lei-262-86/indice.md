@@ -1230,6 +1230,20 @@
 
 [Artigo 508.º — (Convenção de atribuição de lucros)](anexo/artigo-0508.md)
 
+### Capítulo IV — Apreciação anual da situação de sociedades obrigadas à consolidação de contas
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 238/91 - Diário da República n.º 149/1991, Série I-A de 1991-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1991-649958), em vigor a partir de 1991-07-07, produz efeitos a partir de 1991-01-01
+
+[Artigo 508.º-A — Obrigação de consolidação de contas](anexo/artigo-0508-a.md)
+
+[Artigo 508.º-B — Princípios gerais sobre a elaboração das contas consolidadas](anexo/artigo-0508-b.md)
+
+[Artigo 508.º-C — Relatório consolidado de gestão](anexo/artigo-0508-c.md)
+
+[Artigo 508.º-D — Fiscalização das contas consolidadas](anexo/artigo-0508-d.md)
+
+[Artigo 508.º-E — Depósitos](anexo/artigo-0508-e.md)
+
 ## Título VII — Disposições penais e de mera ordenação social
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 174/1987, 1º Suplemento, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-449770), em vigor a partir de 1987-05-21

@@ -8,6 +8,8 @@
 
 4 - Aquele que revelar ilicitamente a outrem factos de que haja tomado conhecimento em razão de serviço permanente ou temporário prestado à sociedade, ou por ocasião dele, ocorrendo quanto aos factos revelados as circunstâncias descritas nos n.os 1 e 2, será punido com prisão até três meses e multa até 90 dias.
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 142-A/91 - Diário da República n.º 83/1991, 1º Suplemento, Série I-A de 1991-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-a-1991-322323), em vigor a partir de 1988-07-09
+
 > Rectificado pelo/a [Declaração - Diário da República n.º 174/1987, 1º Suplemento, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-449770), em vigor a partir de 1987-05-21
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21
