@@ -221,3 +221,5 @@
 [Artigo 93.º — Contra-ordenações](artigo-0093.md)
 
 [Artigo 94.º — Revogação e entrada em vigor](artigo-0094.md)
+
+[Assinatura](assinatura.md)
