@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Contra-ordenações
 
-1 - São punidas com a coima mínima de (euro) 750 e máxima de (euro) 1870, em caso de negligência, e mínima de (euro) 1870 e máxima de (euro) 3740, em caso de dolo, quando praticadas por pessoas singulares, e com a coima mínima de (euro) 5000 e máxima de (euro) 22445, em caso de negligência, e mínima de (euro) 15000 e máxima de (euro) 44891, em caso de dolo, quando praticadas por pessoas colectivas, as infracções previstas nas alíneas seguintes:
+1 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constituem contra-ordenações muito graves:
 
 a) A emissão, revalidação e renovação de certificados médicos de aptidão por entidades ou médicos que não se encontrem certificados pelo INAC para o exercício dessas funções, nos termos do n.º 1 do artigo 4.º e do n.º 1 do artigo 5.º;
 
@@ -18,12 +18,14 @@ g) A prestação de declarações falsas para a obtenção de certificado de AMC
 
 h) A falsificação ou a introdução de alterações ou aditamentos nos certificados de AMC ou AME ou nos certificados médicos de aptidão.
 
-2 - São punidas com a coima mínima de (euro) 600 e máxima de (euro) 1247, em caso de negligência, e mínima de (euro) 1247 e máxima de (euro) 2990, em caso de dolo, quando praticadas por pessoas singulares, e com a coima mínima de (euro) 3800 e máxima de (euro) 14964, em caso de negligência, e mínima de (euro) 10000 e máxima de (euro) 34915, em caso de dolo, quando praticadas por pessoas colectivas, a emissão, revalidação e renovação de certificados médicos de aptidão por entidades ou médicos cuja certificação pelo INAC para o exercício dessas funções tiver caducado.
+2 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação grave a emissão, revalidação e renovação de certificados médicos de aptidão por entidades ou médicos cuja certificação pelo INAC para o exercício dessas funções tiver caducado.
 
-3 - É punida com a coima mínima de (euro) 350 e máxima de (euro) 750, em caso de negligência, e mínima de (euro) 750 e máxima de (euro) 2245, em caso de dolo, quando praticada por pessoas singulares, e com a coima mínima de (euro) 3000 e máxima de (euro) 7480, em caso de negligência, e mínima de (euro) 5000 e máxima de (euro) 9975, em caso de dolo, quando praticada por pessoas colectivas, a violação do disposto no n.º 6 do artigo 4.º e no n.º 7 do artigo 5.º do presente diploma.
+3 - Para efeitos de aplicação do regime das contra-ordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de Janeiro, constitui contra-ordenação leve a violação do disposto no n.º 6 do artigo 4.º e no n.º 7 do artigo 5.º do presente diploma.
 
-4 - A tentativa e a negligência são puníveis.
+4 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
 
-5 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
+5 - (Revogado.)
 
-6 - O montante das coimas cobradas pelo INAC em execução do presente decreto-lei revertem para o Estado e para esse Instituto, nas percentagens de 60% e 40%, respectivamente.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 208/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), em vigor a partir de 2004-08-24

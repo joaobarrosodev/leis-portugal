@@ -58,4 +58,6 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Normas técnicas JAR](anexo/anexo.md)
