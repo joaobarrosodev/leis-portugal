@@ -9,3 +9,5 @@
 4 - Nos serviços em que, por força do disposto nos protocolos previstos no artigo 1.º, passar a ser ministrado o ensino de qualquer disciplina das faculdades de medicina e de ciências médicas, as situações de direcção de serviço actualmente existentes serão mantidas até ao termo da sua duração.
 
 5 - As regras definidas nos números anteriores serão aplicáveis nos serviços das instituições hospitalares em que se desenvolvam de forma permanente cursos regulares de formação pós-graduada, autorizados e reconhecidos por despacho conjunto dos Ministros da Educação e da Saúde.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 188/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), em vigor a partir de 2003-09-01
