@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 45103
+
+Aprova o Código da Contribuição Industrial - Considera abolidos, a partir de 1 de Janeiro e 1964, determinados regimes
+
+- Identificador: `pt:dre:693240:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1963-899367801)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1963/decreto-lei-45103.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1963-12-05 | leis-portugal (ato por identificar) |

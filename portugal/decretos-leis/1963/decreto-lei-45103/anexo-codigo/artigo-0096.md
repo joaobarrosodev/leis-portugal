@@ -1,0 +1,1 @@
+###### Artigo 96.º — Serão incluídos na liquidação da contribuição industrial os adicionais e outras receitas que devam ser cobradas juntamente com ela, bem como a importância do agravamento a que alude o § 2.º do artigo 75.º
