@@ -1,15 +1,17 @@
 ###### Artigo 22.º
 
-O apoio aos métodos de produção agrícola destinados a proteger o ambiente e a manter o espaço natural (agro-ambiente) deve contribuir para a realização dos objectivos das políticas comunitárias de agricultura e de ambiente.
+O apoio aos métodos agrícolas destinados a proteger o ambiente, a manter o espaço natural (agro-ambiente) ou a melhorar o bem-estar dos animais deve contribuir para a realização dos objectivos das políticas comunitárias em matéria de agricultura, ambiente e bem-estar dos animais.
 
 Esse apoio promoverá:
 
-- formas de exploração das terras agrícolas, compatíveis com a protecção e a melhoria do ambiente, da paisagem e das suas características, dos recursos naturais, dos solos e da diversidade genética,
+a) Formas de exploração das terras agrícolas, compatíveis com a protecção e a melhoria do ambiente, da paisagem e das suas características, dos recursos naturais, dos solos e da diversidade genética,
 
-- uma extensificação da exploração agrícola e manutenção de sistemas de pastagem extensivos, favoráveis em termos de ambiente,
+b) A extensificação dos modos de exploração agrícolas e a gestão de sistemas de pastagem extensivos, favoráveis em termos de ambiente,
 
-- a conservação de espaços cultivados de grande valor natural que se encontrem ameaçados,
+c) A conservação de espaços cultivados de grande valor natural que se encontrem ameaçados,
 
-- a preservação da paisagem e das características históricas e tradicionais nas terras agrícolas,
+d) A preservação da paisagem e das características históricas e tradicionais nas terras agrícolas,
 
-- a utilização do planeamento ambiental nas práticas agrícolas.
+e) A utilização do planeamento ambiental nas práticas agrícolas,
+
+f) A melhoria do bem-estar dos animais.

@@ -1,13 +1,13 @@
 ###### Artigo 24.º
 
-1. O apoio concedido como contrapartida dos compromissos agro-ambientais será anual e calculado com base:
+1. O apoio concedido como contrapartida dos compromissos em matéria de agro-ambiente ou de bem-estar dos animais será concedido anualmente e calculado com base:
 
-- na perda de rendimento,
+a) Na perda de rendimentos,
 
-- nas despesas adicionais resultantes dos compromissos,
+b) Nas despesas adicionais resultantes dos compromissos,
 
-- na necessidade de proporcionar um incentivo.
+c) Na necessidade de proporcionar um incentivo.
 
-O custo de investimentos não produtivos em infra-estruturas necessários para o respeito dos compromissos pode igualmente ser tido em conta no cálculo do nível da ajuda anual.
+Os custos relacionados com investimentos não serão tidos em conta no cálculo do nível de apoio anual. Os custos de investimentos não produtivos necessários para o respeito dos compromissos podem ser tidos em conta no cálculo do nível de apoio anual.
 
-2. Os montantes máximos anuais elegíveis para apoio comunitário constam do anexo. Esses montantes são baseados na área específica da exploração a que dizem respeito os compromissos agro-ambientais.
+2. Os montantes máximos anuais elegíveis para apoio comunitário constam do anexo. Sempre que o apoio seja calculado com base na superfície, esses montantes serão baseados na área específica da exploração a que dizem respeito os compromissos agro-ambientais.

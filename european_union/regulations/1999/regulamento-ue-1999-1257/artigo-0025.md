@@ -4,18 +4,18 @@
 
 2. Esse apoio contribuirá para a realização de um ou mais dos seguintes objectivos:
 
-- orientar a produção em função da evolução previsível dos mercados ou favorecer a criação de novos mercados para a produção agrícola,
+— orientar a produção em função da evolução previsível dos mercados ou favorecer a criação de novos mercados para a produção agrícola,
 
-- melhorar ou racionalizar os circuitos de comercialização ou os processos de transformação,
+— melhorar ou racionalizar os circuitos de comercialização ou os processos de transformação,
 
-- melhorar a apresentação e o acondicionamento dos produtos ou incentivar uma melhor utilização ou a eliminação de subprodutos ou desperdícios,
+— melhorar a apresentação e o acondicionamento dos produtos ou incentivar uma melhor utilização ou a eliminação de subprodutos ou desperdícios,
 
-- aplicar novas tecnologias,
+— desenvolver e aplicar novas tecnologias,
 
-- favorecer investimentos inovadores,
+— favorecer investimentos inovadores,
 
-- melhorar e controlar a qualidade,
+— melhorar e controlar a qualidade,
 
-- melhorar e controlar as condições sanitárias,
+— melhorar e controlar as condições sanitárias,
 
-- proteger o ambiente.
+— proteger o ambiente.
