@@ -12,6 +12,10 @@ a) Aos municípios de Vendas Novas, Redondo e Alandroal;
 
 b) À parte dos municípios de Alcácer do Sal, Viana do Alentejo, Portel, Reguengos de Monsaraz e Mourão não abrangido pela [Portaria n.º 1111/90](https://diariodarepublica.pt/dr/detalhe/portaria/1111-1990-566063), de 8 de Novembro.
 
+c) A parte dos Municípios de Vila Viçosa, Borba, Estremoz, Arraiolos e Montemor-o-Novo.
+
+> Aditado pelo/a [Portaria n.º 843/91](https://diariodarepublica.pt/dr/detalhe/portaria/843-1991-674622), publicado em 1991-08-16.
+
 2.º As áreas compreendidas nas cartas em anexo pertencentes a municípios não mencionados no número anterior não são abrangidas pelo presente diploma.
 
 3.º As dúvidas quanto à inclusão ou não de prédios rústicos nas áreas da RAN delimitadas na carta em anexo, devido ao pequeno pormenor desta, são resolvidas através da emissão de certificados de solos, cuja apresentação deve ser exigida pelas autarquias locais em momento anterior a qualquer licenciamento a eles relativos.
