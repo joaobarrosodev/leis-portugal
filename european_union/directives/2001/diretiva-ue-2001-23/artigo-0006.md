@@ -1,0 +1,11 @@
+###### Artigo 6.º
+
+1. Se a empresa ou estabelecimento ou a parte de empresa ou de estabelecimento, mantiver a sua autonomia, o estatuto e a função dos representantes dos trabalhadores ou da representação dos trabalhadores afectados pela transferência serão mantidos nas mesmas modalidades e condições aplicáveis anteriormente à data da transferência por força de disposições legislativas, regulamentares e administrativas ou por acordo, desde que estejam reunidas as condições necessárias à formação da representação dos trabalhadores.
+
+O primeiro parágrafo não se aplica se, de acordo com as disposições legislativas, regulamentares e administrativas ou com a prática dos Estados-Membros, ou nos termos de um acordo com os representantes dos trabalhadores, estiverem reunidas as condições necessárias para uma nova designação de representantes dos trabalhadores ou de uma nova representação dos trabalhadores.
+
+Se o cedente for objecto de um processo de falência ou de um processo análogo por insolvência que tenha sido instaurado com o objectivo de proceder à liquidação do seu património e esse processo estiver controlado por uma entidade oficial competente (que pode ser um administrador de falências autorizado por uma entidade oficial competente), os Estados-Membros podem tomar as medidas necessárias para assegurar que os trabalhadores transferidos sejam devidamente representados até uma nova eleição ou designação de representantes dos trabalhadores.
+
+Se a empresa ou o estabelecimento, ou a parte de empresa ou de estabelecimento, não mantiver a sua autonomia, os Estados-Membros adoptarão as medidas necessárias para que os trabalhadores transferidos que estavam representados antes da transferência sejam convenientemente representados durante o período necessário à constituição ou designação de uma nova representação dos trabalhadores de acordo com as legislações ou práticas nacionais.
+
+2. Se o mandato dos representantes dos trabalhadores afectados pela transferência, na acepção do n.o 1 do artigo 1.o, cessar por motivo dessa transferência, os referidos representantes continuam a beneficiar das medidas de protecção previstas nas disposições legislativas, regulamentares e administrativas ou na prática dos Estados-Membros.
