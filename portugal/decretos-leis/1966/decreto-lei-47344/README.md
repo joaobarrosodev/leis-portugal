@@ -28,3 +28,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-03-11 | Decreto-Lei n.º 14/96 |
 | 1997-04-01 | Decreto-Lei n.º 35/97 |
 | 1998-05-13 | Lei n.º 21/98 |
+| 1998-08-15 | Lei n.º 47/98 |
