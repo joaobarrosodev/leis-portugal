@@ -1,0 +1,9 @@
+###### Artigo 5.º — [...]
+
+1 - ...
+
+2 - ...
+
+3 - ...
+
+4 - O disposto nas alíneas f) e g) do n.º 1 apenas se aplica às empresas industriais definidas nas alíneas a) e b) do artigo 2.º do diploma que aprova o PRODIBETA.

@@ -1,0 +1,9 @@
+###### Artigo 4.º — [...]
+
+1 - ...
+
+a) Entidades a que se refere o artigo 2.º do diploma que aprova o PRODIBETA;
+
+b) ...
+
+2 - ...

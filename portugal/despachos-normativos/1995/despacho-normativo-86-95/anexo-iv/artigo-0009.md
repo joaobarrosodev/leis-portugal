@@ -1,0 +1,19 @@
+###### Artigo 9.º — [...]
+
+1 - ...
+
+2 - ...
+
+a) ...
+
+b) ...
+
+3 - No que respeita a pequenos projectos de modernização empresarial, previstos na alínea b) do artigo 1.º, a percentagem a que se refere o n.º 1 será de:
+
+a) 45%, no que se refere às aplicações relevantes previstas no n.º 1 do artigo 8.º;
+
+b) 40%, no que se refere às aplicações relevantes previstas no n.º 2 do artigo 8.º;
+
+c) ...
+
+4 - ...
