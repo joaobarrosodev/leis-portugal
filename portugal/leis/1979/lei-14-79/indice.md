@@ -144,7 +144,7 @@
 
 [Artigo 54.º — Promoção, realização e âmbito da campanha eleitoral](artigo-0054.md)
 
-[Artigo 55.º — Denominação, siglas e símbolos](artigo-0055.md)
+[Artigo 55.º — (Denominação, siglas e símbolos)](artigo-0055.md)
 
 [Artigo 56.º — Igualdade de oportunidades das candidaturas](artigo-0056.md)
 
