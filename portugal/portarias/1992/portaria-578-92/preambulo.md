@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias do Azevo e de Cidadelhe, município de Pinhel, com uma área de 2490 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Azevo e Cidadelhe, município de Pinhel, com a área de 2399 ha.
+
+> Alterado pelo/a [Portaria n.º 784/97](https://diariodarepublica.pt/dr/detalhe/portaria/784-1997-197299), publicado em 1997-08-29.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 784/97](https://diariodarepublica.pt/dr/detalhe/portaria/784-1997-197299), publicado em 1997-08-29.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação Desportiva e Cultural dos Caçadores do Azevo (registo da Direcção-Geral das Florestas n.º 2.949.91), com sede no Azevo, Pinhel, a zona de caça associativa do Azevo (processo n.º 878 da Direcção-Geral das Florestas).
 
