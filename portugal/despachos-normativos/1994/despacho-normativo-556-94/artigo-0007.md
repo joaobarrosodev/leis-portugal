@@ -14,13 +14,11 @@ c) Os curricula da entidade que realiza o diagnóstico e análise estratégica e
 
 a) Critério C(índice 1) - a adequação do plano de desenvolvimento às opções estratégicas fundamentadas no diagnóstico e análise estratégica;
 
-b) Critério C(índice 1) - o peso dos capitais próprios na estrutura de financiamento da infra-estrutura;
+b) Critério C(índice 2) - o peso dos capitais próprios na estrutura de financiamento da infra-estrutura;
 
-c) Critério C(índice 3) - o grau de participação dos associados industriais no património associativo e na gestão da entidade promotora;
+c) Critério C(índice 3) - a dominância e interesse para a indústria quanto às actividades desenvolvidas e a desenvolver;
 
-d) Critério C(índice 4) - a relevância industrial da actividade desenvolvida e a desenvolver, nomeadamente para as empresas nacionais;
-
-e) Critério C(índice 5) - a capacidade de transferência tecnológica;
+d) Critério C(índice 4) - a capacidade de transferência tecnológica.
 
 3 - No que se refere à acção B, prevista na alínea b) do n.º 2 do artigo 2.º, os seguintes:
 
@@ -30,10 +28,18 @@ b) A especialização e a capacidade de transferência tecnológica da institui�
 
 4 - No que se refere à acção C, prevista na alínea c) do n.º 2 do artigo 2.º, a adequação dos curricula dos técnicos deslocados ao tipo de trabalho da entidade receptora.
 
-5 - Cada um dos atributos mencionados no n.º 2 deste artigo será valorado em três níveis discretos, 0, 50 ou 100.
+5 - Cada um dos atributos mencionados no n.º 2 será valorado em cinco níveis discretos, 0, 25, 50, 75 ou 100.
 
-A pontuação final (PF) será obtida pela aplicação da fórmula:
+A pontuação final (PF) será obtida pela aplicação da seguinte fórmula:
 
-PF = 0,3 C(índice 1) + 0,1 C(índice 2) + 0,1 C(índice 3) + 0,3 C(índice 4) + 0,2 C(índice 5)
+PF = 0,35 C(índice 1) + 0,1 C(índice 2) + 0,35 C(índice 3) + 0,2 C(índice 4)
 
-Quando a pontuação final for inferior ou igual a 50 ou quando o critério C1 for nulo, não haverá lugar à atribuição do incentivo; quando PF for superior ou igual a 75, dará lugar à atribuição do incentivo máximo.
+Quando PF for superior ou igual a 75, dará lugar à atribuição do incentivo máximo.
+
+Não haverá lugar à atribuição de incentivo, quando a pontuação final for inferior a 50 ou quando se verificar uma das seguintes situações:
+
+a) C(índice 1) ou C(índice 3) com pontuação igual ou inferior a 25;
+
+b) C(índice 2) ou C(índice 4) com pontuação igual a 0.
+
+> Alterado pelo/a [Despacho Normativo n.º 42/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-1998-471158), publicado em 1998-06-12.

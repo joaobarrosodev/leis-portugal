@@ -20,17 +20,21 @@
 
 [Artigo 9.º — Incentivos](artigo-0009.md)
 
-[Artigo 10.º — Segundo diagnóstico](artigo-0010.md)
+[Artigo 10.º — Projectos sucessivos de consolidação](artigo-0010.md)
 
 [Artigo 11.º — Apresentação de candidaturas](artigo-0011.md)
 
-[Artigo 12.º — Competência e prazo de apreciação](artigo-0012.md)
+[Artigo 12.º — Competência e prazos de apreciação](artigo-0012.md)
 
 [Artigo 13.º — Decisão](artigo-0013.md)
 
-[ANEXO A — Índice da estrutura do diagnóstico e análise estratégica para infra-estruturas tecnológicas previsto na alínea a) do n.º 3 do artigo 6.º](anexo-a/anexo.md)
+[Artigo 14.º — Candidaturas pendentes](artigo-0014.md)
 
-[ANEXO B — Estrutura a que deverá presidir a elaboração do projecto de investimento prevista na alínea b) do n.º 4 do artigo 6.º](anexo-b/anexo.md)
+[Artigo 15.º — Produção de efeitos](artigo-0015.md)
+
+[ANEXO A — Índice da estrutura do diagnóstico e análise estratégica prevista na alínea a) do n.º 3 do artigo 6.º](anexo-a/anexo.md)
+
+[ANEXO B — Estrutura a que deverá presidir a elaboração do projecto de consolidação prevista na alínea b) do n.º 4 do artigo 6.º](anexo-b/anexo.md)
 
 [ANEXO C — Estrutura a que deverá presidir a elaboração do projecto de investimento prevista na alínea a) do n.º 5 do artigo 6.º](anexo-c/anexo.md)
 

@@ -6,25 +6,27 @@ Consideram-se aplicações relevantes, para efeitos do cálculo dos incentivos, 
 
 2 - No âmbito da fase 2 da acção A:
 
-a) Remunerações do pessoal contratado cuja actividade recaia exclusivamente nas áreas definidas, bem como os custos de deslocação e comunicações inerentes às actividades de comercialização;
+a) Remunerações do pessoal contratado cuja actividade recaia, exclusiva ou parcialmente, nas áreas de consolidação definidas no primeiro item da lista relativa a esta fase, prevista na alínea a) do n.º 2 do artigo 2.º, bem como os custos de deslocação e comunicações inerentes às actividades de comercialização;
 
-b) Horários dos especialistas estrangeiros, viagens e estada;
+b) Viagens e estada dos quadros superiores das infra-estruturas durante o período dos estágios e missões, bem como encargos com a supervisão por parte das entidades de acolhimento;
 
-c) Viagens e estada dos quadros superiores das infra-estruturas durante o período dos estágios ou missões e outros encargos associados;
+c) Honorários dos especialistas estrangeiros, viagens e estada;
 
 d) Estudos de mercado, de organização e acções de mediação tecnológica contratadas a entidades externas;
 
-e) Inscrição, aluguer de espaço, projecto e montagem do stand e transporte de material para participação em feiras, produção e distribuição de material de divulgação;
+e) Inscrição, aluguer de espaço, projecto, execução e montagem do stand, transporte de material, viagens e estada do pessoal para participação em feiras, bem como produção e distribuição de material de divulgação;
 
-f) Deslocações e estada associadas com reuniões para o estabelecimento da cooperação inter-infra-estruturas;
+f) Deslocações, estadas e outros custos de logística associados a reuniões para o estabelecimento da cooperação interinfra-estruturas;
 
-g) Aquisição de equipamentos e pequenas obras relacionadas com a sua instalação;
+g) Aquisição de equipamentos e pequenas obras complementares;
 
 h) Aplicações informáticas;
 
-i) Acesso a bases de dados internacionais para apoio aos processos de internacionalização das empresas;
+i) Acesso a bases de dados e a redes internacionais de informação, para apoio à actividade do promotor e ao processo de internacionalização das empresas;
 
-j) Acções de formação, desde que integradas no plano de formação de médio prazo, nomeadamente estágios de quadros superiores em infra-estruturas nacionais e estrangeiras, de acordo com o disposto no despacho conjunto dos Ministros da Indústria e Energia e do Emprego e da Segurança Social, a que se refere o artigo 8.º do [Despacho Normativo n.º 555/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/555-1994-231882) (SINFRAPEDIP) (IIDG02);
+j) Aquisição de bibliografia técnica;
+
+l) Acções de formação, desde que integradas no plano de formação de médio prazo, nomeadamente estágios de quadros superiores em infra-estruturas nacionais e estrangeiras, de acordo com o disposto no despacho conjunto que regulamenta os apoios a conceder pelo Fundo Social Europeu no quadro do PEDIP II.
 
 3 - No âmbito da acção B, os custos relacionados com:
 
@@ -44,4 +46,6 @@ d) Acompanhamento da actividade de formação em posto de trabalho decorrida nas
 
 5 - Os montantes de comparticipação referentes aos custos de deslocações e comunicações associados à aplicação relevante referida na alínea a) do n.º 2 serão definidos em função de uma percentagem dos valores das remunerações deste pessoal.
 
-6 - Os critérios para a determinação dos níveis, bem como os limites máximos a consderar nos custos associados às aplicações relevantes referidas nas alíneas a), b), c) e f) do n.º 2, a) e b) do n.º 3 e c) e d) do n.º 4, serão definidos em despacho do Ministro da Indústria e Energia.
+6 - Os critérios para a determinação dos níveis, bem como os limites máximos a considerar nos custos associados às aplicações relevantes referidas nas alíneas a), b), c), e) e f) do n.º 2, a) e b) do n.º 3 e a), c) e d) do n.º 4, relativos a despesas com pessoal, são os definidos pelo [Despacho Normativo n.º 9-A/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-a-1995-143719), de 16 de Fevereiro.
+
+> Alterado pelo/a [Despacho Normativo n.º 42/98](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-1998-471158), publicado em 1998-06-12.
