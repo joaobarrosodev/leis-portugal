@@ -111,3 +111,5 @@ f) A elaboração de provas de exame ou outras provas de avaliação externa do 
 22.º O presente diploma entra em vigor no dia seguinte ao da sua publicação, salvo o disposto no número seguinte.
 
 23.º Consideram-se sem validade, a partir do ano escolar de 1999-2000, as autorizações para acumulação de funções do pessoal docente não conferidas nos termos do presente diploma.
+
+> Alterado pelo/a [Portaria n.º 90-A/2001 - Diário da República n.º 33/2001, 3º Suplemento, Série I-B de 2001-02-08](https://diariodarepublica.pt/dr/detalhe/portaria/90-a-2001-483652), em vigor a partir de 2001-02-13
