@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-04-05 | Lei n.º 2107 |
+| 1987-01-11 | Decreto-Lei n.º 487/71 e mais 3 atos |
