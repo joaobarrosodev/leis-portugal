@@ -7,3 +7,7 @@
 3 - Ao pessoal médico, docente e de investigação aplicam-se as normas dos respectivos estatutos.
 
 4 - O pessoal admitido em regime de administração directa mantém-se a prestar serviço nesse regime.
+
+5 - O disposto nos artigos 6.º, 7.º e 35.º não prejudica os períodos probatórios de duração superior a um ano fixados em leis especiais, aplicando-se-lhes a disciplina daqueles preceitos, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 407/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), em vigor a partir de 1991-10-22

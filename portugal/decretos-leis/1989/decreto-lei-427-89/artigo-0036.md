@@ -4,4 +4,6 @@
 
 2 - Às nomeações previstas no número anterior é aplicável o disposto no artigo 3.º do Decreto-Lei n.º 49031, de 27 de Maio de 1969.
 
-3 - Para efeitos do número anterior, a realização do estágio não se considera interrupção de funções.
+3 - Para efeitos do disposto no número anterior, a realização do estágio não se considera interrupção de funções, podendo o estagiário optar pela remuneração do lugar que ocupava interinamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 407/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), em vigor a partir de 1991-10-22

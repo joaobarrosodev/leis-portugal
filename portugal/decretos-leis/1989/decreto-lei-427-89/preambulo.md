@@ -1,7 +1,3 @@
-Decreto-Lei n.º 427/89
-
-de 7 de Dezembro
-
 Tal como se previa no Decreto-Lei n.º 184/89, de 2 de Junho, que aprovou os princípios gerais sobre salários e gestão de pessoal na função pública, o presente diploma desenvolve e regulamenta os princípios a que obedece a relação jurídica de emprego na Administração Pública.
 
 Definem-se agora como vínculos jurídicos a nomeação e o contrato, reservando para este as modalidades de contrato administrativo de provimento e contrato de trabalho a termo certo. Pela nomeação assegura-se o exercício de funções próprias do serviço público com carácter de permanência, correspondendo à forma estável de prestar serviço à Administração Pública, sendo o contrato, em qualquer das suas modalidades, limitado a situações específicas claramente definidas, com características de excepcionalidade e transitoriedade.

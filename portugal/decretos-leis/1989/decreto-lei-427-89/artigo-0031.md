@@ -20,8 +20,10 @@ b) Participação em comissões ou grupos de trabalho, quando criados por resolu
 
 c) Participação em conselhos consultivos, comissões de fiscalização ou outros órgãos colegiais, quando previstas na lei e no exercício de fiscalização ou controlo de dinheiros públicos.
 
-4 - A acumulação prevista nas alíneas b) e c) do n.º 2 é autorizada por despacho do membro do Governo competente.
+4 - A acumulação prevista nas alíneas b), c) e d) do n.º 2 é autorizada por despacho do membro do Governo competente.
 
 5 - No caso previsto na alínea d) do n.º 2, a acumulação depende de requerimento do interessado e só pode ser autorizada se o horário a praticar como docente for compatível com o que competir ao cargo ou função principal.
 
 6 - É permitida a acumulação de cargos públicos não remunerados quando fundamentada em motivo de interesse público.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 407/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), em vigor a partir de 1991-10-22

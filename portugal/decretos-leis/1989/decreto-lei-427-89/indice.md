@@ -100,7 +100,7 @@
 
 [Artigo 38.º — Processo de regularização](artigo-0038.md)
 
-[Artigo 39.º — Transição de pessoal contratado além do quadro](artigo-0039.md)
+[Artigo 39.º — Transição do pessoal contratado em regime de direito público](artigo-0039.md)
 
 [Artigo 40.º — Transição de pessoal requisitado e destacado](artigo-0040.md)
 
@@ -113,3 +113,5 @@
 [Artigo 44.º — Salvaguarda de regimes especiais](artigo-0044.md)
 
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
+
+[Assinatura](assinatura.md)

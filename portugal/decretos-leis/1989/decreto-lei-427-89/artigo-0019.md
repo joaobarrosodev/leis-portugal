@@ -5,3 +5,7 @@
 2 - Os fundamentos da decisão tomada, bem como os critérios adoptados na decisão, devem constar de acta, que é fornecida em certidão a qualquer candidato que a solicite.
 
 3 - Só pode ser contratado o pessoal que possua as habilitações literárias ou qualificações profissionais adequadas ao desempenho das respectivas funções.
+
+4 - A celebração de contratos a termo certo para a execução de actividades de carácter sazonal por trabalhadores rurais não está sujeita ao disposto nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 407/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), em vigor a partir de 1991-10-22
