@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-02-20 | Decreto-Lei n.º 57-B/84 |
+| 1984-02-29 | Declaração |
