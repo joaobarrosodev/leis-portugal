@@ -14,7 +14,9 @@ Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, ao a
 
 4.º Cada direcção do serviço de pessoal deve controlar os cartões utilizados e bem assim todas as situações que originem a sua substituição ou cancelamento.
 
-5.º O cartão do modelo A é atribuído aos DFA com deficiência de 30% até 60%.
+5.º Aos DFA com deficiência inferior a 60% é atribuído o cartão modelo A.
+
+> Alterado pelo/a [Portaria n.º 884/85](https://diariodarepublica.pt/dr/detalhe/portaria/884-1985-172168), publicado em 1985-11-21.
 
 6.º O cartão do modelo B é atribuído aos DFA com deficiência igual ou superior a 60%.
 
