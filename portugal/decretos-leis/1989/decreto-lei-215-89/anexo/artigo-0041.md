@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Casas de renda condicionada
 
-1 - Os prédios ou parte de prédios arrendados em regime de renda condicionada estão isentos de contribuição autárquica por um período de 15 anos contados a partir da celebração do primeiro contrato de arrendamento no referido regime.
+1 - Os prédios ou parte de prédios arrendados em regime de renda condicionada estão isentos de imposto municipal sobre imóveis por um período de 10 anos contados a partir da celebração do primeiro contrato de arrendamento no referido regime.
 
 2 - A isenção a que se refere o número anterior abrange os arrumos, despensas e garagens, ainda que fisicamente separados, mas integrando o mesmo edifício ou conjunto habitacional, desde que utilizados exclusivamente pelo inquilino ou seu agregado familiar como complemento da habitação isenta.
 
@@ -10,9 +10,11 @@
 
 5 - Nas situações abrangidas pelo número anterior, se o pedido for apresentado para além do prazo referido, a isenção inicia-se a partir do ano imediato, inclusive, ao da sua apresentação, cessando, todavia, no ano em que findaria caso o pedido tivesse sido apresentado em tempo.
 
-6 - Os benefícios fiscais a que se refere este artigo cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários ou os usufrutuários dar cumprimento ao disposto no n.º 1 do artigo 14.º do Código da Contribuição Autárquica.
+6 - Os benefícios fiscais a que se refere este artigo cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários, usufrutuários ou superficiários dar cumprimento ao disposto no n.º 1 do artigo 13.º do Código do Imposto Municipal sobre Imóveis.
 
 7 - As isenções previstas nos números anteriores não são aplicáveis quando o sujeito passivo do imposto tenha o domicílio em país, território ou região, sujeito a um regime fiscal claramente mais favorável, constante de lista aprovada por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01, produz efeitos a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 
