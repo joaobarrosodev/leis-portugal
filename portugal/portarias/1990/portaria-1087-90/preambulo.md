@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte;
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados na freguesia de Famalicão da Nazaré, concelho da Nazaré, com uma área total de 1907,50 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Famalicão da Nazaré, município da Nazaré, com a área de 864,50 ha.
+
+> Alterado pelo/a [Portaria n.º 725/97](https://diariodarepublica.pt/dr/detalhe/portaria/725-1997-195833), publicado em 1997-08-22.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 725/97](https://diariodarepublica.pt/dr/detalhe/portaria/725-1997-195833), publicado em 1997-08-22.
 
 2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada à Associação de Caçadores e Pescadores da Freguesia de Famalicão da Nazaré (registo na Direcção-Geral das Florestas n.º 3.672.90) a exploração de uma zona de caça associativa (processo n.º 469 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 16 de Outubro de 1990.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/10/24900/44494449.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/193b00/43754376.pdf)
