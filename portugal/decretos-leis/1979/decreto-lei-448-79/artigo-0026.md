@@ -8,4 +8,10 @@
 
 4 - Uma vez aprovado nessas provas, ou logo que declarada, nos termos legais, a equivalência ao grau de doutor da habilitação que possuam, os assistentes, desde que optem pelo regime de tempo integral, são imediatamente contratados como professores auxiliares.
 
+5 - Por despacho do reitor, sob proposta do conselho científico da escola, poderão ser prorrogados até ao termo do ano escolar os contratos de assistente cujo termo ocorra no decurso do ano escolar.
+
+6 - Para efeitos do disposto no n.º 5 considera-se o termo do ano escolar coincidente com o fim da época de exames de recurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 381/85 - Diário da República n.º 223/1985, Série I de 1985-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984), em vigor a partir de 1985-10-02
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01

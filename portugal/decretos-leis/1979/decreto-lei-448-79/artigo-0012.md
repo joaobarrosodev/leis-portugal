@@ -22,6 +22,10 @@ II) Titulares de um grau ou diploma conferido por universidade portuguesa ou est
 
 4 - Cabe ao conselho científico do estabelecimento de ensino superior que pretenda recrutar o assistente deliberar, sobre requerimento fundamentado do interessado, quanto à satisfação das condições a que se referem o n.º II) da alínea a) do n.º 1 e o n.º II) da alínea b) do n.º 1.
 
+5 - Os graus e diplomas referidos no n.º 1 devem incidir sobre especialidade adequada à área científica da disciplina ou do grupo de disciplinas em que prestem ou vão prestar serviço.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 381/85 - Diário da República n.º 223/1985, Série I de 1985-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984), em vigor a partir de 1985-10-02
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 316/83 - Diário da República n.º 150/1983, Série I de 1983-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), em vigor a partir de 1983-07-07
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01

@@ -2,15 +2,29 @@
 
 1 - Os vencimentos correspondentes à prestação de serviço em tempo integral são os constantes da tabela anexa ao presente diploma.
 
-2 - A remuneração complementar prevista no n.º 1 do artigo 70.º é de montante correspondente a 35% do vencimento fixado para a respectiva letra.
+2 - Os subsídios previstos nos n.os 1 e 2 do artigo 70.º são expressos em percentagem do valor da letra de vencimento correspondente à categoria em que se tenha provimento, nos termos seguintes:
+
+a) Professor catedrático - 60%;
+
+b) Professor associado com agregação - 60%;
+
+c) Professor associado sem agregação - 50%;
+
+d) Professor auxiliar com agregação - 60%;
+
+e) Professor auxiliar sem agregação - 50%;
+
+f) Assistente - 35%;
+
+g) Assistente estagiário - 30%.
 
 3 - O pessoal docente em regime de tempo parcial aufere uma remuneração compreendida entre 20% e 60% do vencimento fixado para a categoria de que são convidados, em correspondência com os limites estabelecidos no artigo 69.º
 
 4 - Os professores visitantes, desde que prestem serviço em regime de tempo integral, auferem uma remuneração mensal igual à categoria docente a que hajam sido contratualmente equiparados, tendo ainda direito ao abono das passagens entre o país de origem e a localidade onde se situa a escola a que se destinam, ao pagamento da viagem de regresso, findo o contrato, e a um subsídio de deslocação de montante a fixar por despacho conjunto dos Ministros das Finanças e da Educação e do Secretário de Estado da Administração Pública.
 
-5 - O subsídio a que se refere o n.º 2 do artigo 70.º é de montante correspondente a 15% da letra A para os assistentes e 10% da letra A para os assistentes estagiários.
+5 - Os monitores perceberão uma gratificação de montante igual a 40% do vencimento dos assistentes estagiários.
 
-6 - Os monitores perceberão uma gratificação de montante igual a 40% do vencimento dos assistentes estagiários.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 243/85 - Diário da República n.º 157/1985, Série I de 1985-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-1985-182631), em vigor a partir de 1986-05-01
 
 > Retificado pelo/a [Rectificação - Diário da República n.º 162/1980, 1º Suplemento, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/rectificacao/1980-425923), em vigor a partir de 1980-07-16
 

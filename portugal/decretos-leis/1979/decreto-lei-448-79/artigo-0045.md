@@ -1,6 +1,6 @@
 ###### Artigo 45.º — (Júri do concurso para professor catedrático)
 
-1 - Obtido o despacho de admissão dos candidatos a concurso para professor catedrático, a Universidade proporá à Direcção-Geral do Ensino Superior, no prazo de trinta dias, o júri do concurso, de que farão parte:
+1 - Obtido o despacho de admissão dos candidatos a concurso para professor catedrático, o conselho científico submeterá à aprovação do reitor da universidade, no prazo de 30 dias, uma proposta de júri do concurso, do qual farão parte:
 
 a) Professores catedráticos da disciplina ou grupo de disciplinas a que se refere o concurso afectos à Universidade em causa;
 
@@ -13,3 +13,5 @@ b) Professores catedráticos da disciplina ou grupo de disciplinas a que o concu
 4 - Poderão também ser integrados no júri investigadores de reconhecida competência na área científica a que o concurso respeite.
 
 5 - Quando tal se justifique, poderão igualmente ser admitidos a fazer parte do júri professores estrangeiros de reconhecido mérito na área da disciplina ou grupo de disciplinas para que o concurso foi aberto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 381/85 - Diário da República n.º 223/1985, Série I de 1985-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984), em vigor a partir de 1985-10-02
