@@ -36,7 +36,7 @@
 
 [Artigo 15.º — Pagamento dos incentivos](artigo-0015.md)
 
-[Artigo 16.º — Adiantamento de pagamento](artigo-0016.md)
+[Artigo 16.º — Adiantamentos do pagamento](artigo-0016.md)
 
 [Artigo 17.º — Contabilização dos incentivos](artigo-0017.md)
 
