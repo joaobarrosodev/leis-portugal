@@ -26,6 +26,10 @@ g) Um representante do Ministério das Obras Públicas, Transportes e Comunicaç
 
 h) Um representante do Ministério da Saúde;
 
+hh) Um representante da Direcção-Geral dos Recursos Naturais;
+
+> Aditado pelo/a [Portaria n.º 946/91](https://diariodarepublica.pt/dr/detalhe/portaria/946-1991-301575), publicado em 1991-09-17.
+
 i) Um representante das autarquias locais;
 
 j) Um representante das entidades distribuidoras de água;
