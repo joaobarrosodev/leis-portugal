@@ -12,9 +12,11 @@
 
 [Artigo 5.º — Tratamento secundário](artigo-0005.md)
 
-[Artigo 6.º — Tratamento para descarga em zonas sensíveis](artigo-0006.md)
+[Artigo 6.º — Tratamento para descargas em zonas sensíveis](artigo-0006.md)
 
 [Artigo 7.º — Descarga de águas residuais urbanas em zonas menos sensíveis](artigo-0007.md)
+
+[Artigo 7.º-A — Licenciamento de descargas de águas residuais](artigo-0007-a.md)
 
 [Artigo 8.º — Tratamento apropriado](artigo-0008.md)
 
@@ -28,17 +30,17 @@
 
 [Artigo 13.º — Fiscalização](artigo-0013.md)
 
-[Artigo 14.º — Sanções](artigo-0014.md)
+[Artigo 14.º — Contra-ordenações e coimas](artigo-0014.md)
 
 [Artigo 15.º — Programação de execução de medidas e elaboração de relatórios](artigo-0015.md)
 
 [Artigo 16.º — Comissão de acompanhamento](artigo-0016.md)
 
-[Artigo 16.º — Regiões Autónomas](artigo-0017.md)
+[Artigo 17.º — Regiões Autónomas](artigo-0017.md)
 
-[Artigo 17.º — Anexos](artigo-0018.md)
+[Artigo 18.º — Regiões Autónomas](artigo-0018.md)
 
-[Artigo 18.º — Norma revogatória](artigo-0019.md)
+[Artigo 19.º — Norma revogatória](artigo-0019.md)
 
 [Assinatura](assinatura.md)
 

@@ -1,5 +1,9 @@
-###### Artigo 17.º — Anexos
+###### Artigo 18.º — Regiões Autónomas
 
-1 - Os anexos ao presente decreto-lei, que dele fazem parte integrante, podem ser alterados por portaria do membro do Governo responsável pela área do ambiente, dentro dos limites permitidos pelas regras comunitárias.
+1 - O presente diploma aplica-se às Regiões Autónomas dos Açores e da Madeira, sem prejuízo das adaptações decorrentes da estrutura própria da administração regional autónoma.
 
-2 - Os originais das cartas que integram o anexo II ao presente diploma encontram-se depositados na direcção regional do ambiente e recursos naturais territorialmente competente.
+2 - Os serviços e organismos das respectivas administrações regionais autónomas devem enviar ao INAG todos os elementos de informação necessários ao cumprimento do disposto nos artigos 3.º, 7.º, 12.º e 15.º do presente diploma.
+
+3 - O produto das coimas aplicadas pelas Regiões Autónomas constitui receita própria.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 149/2004 - Diário da República n.º 145/2004, Série I-A de 2004-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2004-272036), em vigor a partir de 2004-06-07

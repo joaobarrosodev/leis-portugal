@@ -1,4 +1,4 @@
-###### Artigo 16.º — Regiões Autónomas
+###### Artigo 17.º — Regiões Autónomas
 
 1 - O presente diploma aplica-se às Regiões Autónomas dos Açores e da Madeira, sem prejuízo das adaptações decorrentes da estrutura própria da administração regional autónoma, a introduzir por diploma regional adequado.
 
