@@ -55,3 +55,5 @@
 [Artigo 26.º](artigo-0026.md)
 
 [Artigo 27.º](artigo-0027.md)
+
+[Assinatura](assinatura.md)
