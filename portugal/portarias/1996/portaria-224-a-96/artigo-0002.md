@@ -9,3 +9,5 @@
 3 - No cálculo de PE, os arredondamentos serão feitos ao nível do terceiro algarismo à direita da vírgula ou do cifrão.
 
 4 - O valor de PE é calculado de 14 em 14 dias, em quartas-feiras alternadas.
+
+> Revogado pelo/a Artigo do/a [Portaria n.º 1226-A/2001 - Diário da República n.º 247/2001, 1º Suplemento, Série I-B de 2001-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/1226-a-2001-229517), em vigor a partir de 2001-10-25.

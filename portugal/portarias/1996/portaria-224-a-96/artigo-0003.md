@@ -2,6 +2,8 @@
 
 O factor de correcção para o mercado português (FC) assume o valor de (euro) 0,17 ou 34$00 por litro para a gasolina sem chumbo IO 95, de (euro) 0,01 ou 2$00 por litro para o gasóleo rodoviário e de (euro) 0,015 ou 3$00 por litro para o gasóleo colorido e marcado.
 
+> Revogado pelo/a Artigo do/a [Portaria n.º 1226-A/2001 - Diário da República n.º 247/2001, 1º Suplemento, Série I-B de 2001-10-24](https://diariodarepublica.pt/dr/detalhe/portaria/1226-a-2001-229517), em vigor a partir de 2001-10-25.
+
 > Alterado pelo/a 1.º do/a [Portaria n.º 1179-A/2001 - Diário da República n.º 235/2001, 1º Suplemento, Série I-B de 2001-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/1179-a-2001-147874), em vigor a partir de 2001-10-11
 
 > Alterado pelo/a 1.º do/a [Portaria n.º 1140-A/2001 - Diário da República n.º 224/2001, 1º Suplemento, Série I-B de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/1140-a-2001-265173), em vigor a partir de 2001-09-27
