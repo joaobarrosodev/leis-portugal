@@ -242,9 +242,9 @@ Do tipo B.
 
 3.1.1.1 - Investimentos elegíveis:
 
-A - Modernização das instalações de recepção, secagem e acondicionamento;
+A - Equipamentos para a recepção, secagem e acondicionamento da produção local nas zonas de produção para as quais seja demonstrada a insuficiência desses equipamentos sem aumento da capacidade de armazenagem na região;
 
-B - Aumento da capacidade de secagem nas regiões onde se verifique défice.
+B - Aumento da capacidade de secagem nas unidades localizadas junto das zonas de produção onde se verifique défice.
 
 Restrições:
 
@@ -262,17 +262,9 @@ Todos os investimentos são considerados prioritários.
 
 Comercialização primária:
 
-A - Modernização das instalações de recepção, secagem e acondicionamento;
+A - Equipamentos para a recepção, secagem e acondicionamento da produção local nas zonas de produção para as quais seja demonstrada a insuficiência desses equipamentos, sem aumento de capacidade de armazenagem da região;
 
-B - Aumento da capacidade de secagem nas regiões onde se verifique défice.
-
-Restrições:
-
-Só são admitidos investimentos nas unidades localizadas junto das zonas de produção;
-
-Não são admitidos investimentos que envolvam aumento de capacidade de armazenagem.
-
-Transformação:
+B - Aumento da capacidade de secagem nas unidades localizadas junto das zonas de produção onde se verifique défice.
 
 C - Concentração de unidades;
 
@@ -552,9 +544,9 @@ f) Não previstos no Plano Destinado à Melhoria Estrutural de Sectores da Trans
 
 III - Níveis de ajuda:
 
-a) As ajudas a conceder revestem a forma de subsídio em capital a fundo perdido, fixando-se, para esse efeito, taxas de comparticipação que podem atingir os seguintes níveis:
+a) As ajudas a conceder revestem a forma de subsídio em capital a fundo perdido, que podem atingir os seguintes níveis:
 
-(ver quadro no documento original)
+(ver tabela no documento original)
 
 b) Os níveis de ajuda variam em função do tipo de investimento e da natureza do beneficiário.
 
@@ -579,3 +571,7 @@ c(índice 1) Para o subsector «Frutas e hortícolas transformados», aos invest
 c(índice 2) A todos os projectos de investimento que visem exclusivamente a protecção do ambiente, independentemente do sector e da natureza do beneficiário, é atribuído o nível I de ajuda.
 
 (nota 1) Desde que seja assegurada uma estratégia comercial integrada.
+
+> Alterado pelo/a [Portaria n.º 673-A/99 - Diário da República n.º 194/1999, 3º Suplemento, Série I-B de 1999-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/673-a-1999-352704), em vigor a partir de 1999-08-25
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-O/98 - Diário da República n.º 76/1998, 4º Suplemento, Série I-B de 1998-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-o-1998-139458), em vigor a partir de 1998-03-30
