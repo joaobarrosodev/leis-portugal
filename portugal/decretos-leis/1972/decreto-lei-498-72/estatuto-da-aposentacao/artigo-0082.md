@@ -2,7 +2,7 @@
 
 1. A situação de aposentado extingue-se nos casos de:
 
-a) Demissão ou sanção equivalente;
+a) (Eliminada)
 
 b) Renúncia ao direito à pensão;
 
@@ -18,4 +18,4 @@ e) Falecimento.
 
 4. Os conservadores do registo civil comunicarão à Caixa, nos termos do Código do Registo Civil, o falecimento dos indivíduos acerca dos quais conste que se encontravam na situação de aposentados.
 
-> Nota: [Acórdão n.º 72/2002 - Diário da República n.º 62/2002, Série I-A de 2002-03-14](https://diariodarepublica.pt/dr/detalhe/acordao/72-2002-264919) Declara, com força obrigatória geral, a inconstitucionalidade da norma do artigo 82º, nº 1, alínea d) do Decreto-Lei nº 498/72, de 9 de Dezembro (Estatuto da Aposentação).
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

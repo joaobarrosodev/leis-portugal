@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1972-12-09 | Decreto-Lei n.º 498/72 |
 | 1974-01-01 | Decreto-Lei n.º 543/77 |
 | 1975-09-21 | Decreto-Lei n.º 508/75 |
+| 1979-07-01 | Decreto-Lei n.º 191-A/79 |

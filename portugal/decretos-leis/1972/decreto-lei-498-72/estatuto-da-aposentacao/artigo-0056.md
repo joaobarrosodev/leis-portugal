@@ -1,5 +1,5 @@
-###### Artigo 56.º — (Redução da pensão)
+###### Artigo 56.º — (Não redução da pensão)
 
-1. No caso de aposentação compulsiva, a pensão é reduzida a 75 por cento do seu montante normal, salva o disposto na última parte do n.º 1 do artigo 42.º
+Na aposentação compulsiva a pensão normalmente fixada não terá qualquer redução.
 
-2. A redução incidirá apenas sobre a parcela a que se refere a alínea a) do n.º 2 do artigo 54.º, na hipótese prevista no artigo 55.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

@@ -72,7 +72,7 @@
 
 [Artigo 31.º — (Acumulação de cargos)](estatuto-da-aposentacao/artigo-0031.md)
 
-[Artigo 32.º — (Perda do direito à contagem)](estatuto-da-aposentacao/artigo-0032.md)
+[Artigo 32.º — (Manutenção do direito à contagem)](estatuto-da-aposentacao/artigo-0032.md)
 
 [Artigo 33.º — (Limites da contagem)](estatuto-da-aposentacao/artigo-0033.md)
 
@@ -124,7 +124,7 @@
 
 [Artigo 55.º — (Pensão equiparada à extraordinária)](estatuto-da-aposentacao/artigo-0055.md)
 
-[Artigo 56.º — (Redução da pensão)](estatuto-da-aposentacao/artigo-0056.md)
+[Artigo 56.º — (Não redução da pensão)](estatuto-da-aposentacao/artigo-0056.md)
 
 [Artigo 57.º — (Deduções na pensão)](estatuto-da-aposentacao/artigo-0057.md)
 

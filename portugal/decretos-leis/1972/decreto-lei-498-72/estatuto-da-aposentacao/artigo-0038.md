@@ -1,9 +1,11 @@
 ###### Artigo 38.º — (Aposentação extraordinária)
 
-A aposentação extraordinária verifica-se, independentemente dos pressupostos de idade e tempo de serviço estabelecidos no artigo anterior, e precedendo exame médico, em qualquer dos casos seguintes:
+A aposentação extraordinária verifica-se, independente do pressuposto de tempo de serviço estabelecido no n.º 2 do artigo anterior, e precedendo exame médico, em qualquer dos casos seguintes:
 
 a) Incapacidade permanente e absoluta do subscritor para o exercício das suas funções em virtude de acidente de serviço ou de doença contraída neste e por motivo do seu desempenho;
 
 b) Igual incapacidade em virtude de acidente ou doença resultantes da prática de acto humanitário ou de dedicação à causa pública;
 
 c) Simples desvalorização permanente e parcial na capacidade geral de ganho, devida aos acidentes ou doenças referidos nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

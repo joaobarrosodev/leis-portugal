@@ -8,10 +8,12 @@ b) Seja declarada a incapacidade pela competente junta médica, ou homologado o 
 
 c) O interessado atinja o limite de idade;
 
-d) Se profira decisão que imponha a aposentação compulsiva.
+d) Se profira decisão que imponha pena expulsiva ou se profira condenação penal definitiva da qual resulte a demissão ou que coloque o interessado em situação equivalente.
 
 2. O disposto no n.º 1 não prejudica os efeitos que a lei atribua, em matéria de aposentação, a situações anteriores.
 
 3. É irrelevante qualquer alteração de remunerações ocorrida posteriormente à data a que se refere o n.º 2 do artigo 33.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01
 
 > Rectificado pelo/a [Rectificação - Diário do Governo n.º 11/1973, Série I de 1973-01-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1973-683653), em vigor a partir de 1973-01-01
