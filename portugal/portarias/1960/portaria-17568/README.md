@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-02-02 | Portaria n.º 17568 |
+| 2000-06-25 | leis-portugal (ato por identificar) |
