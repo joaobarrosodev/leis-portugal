@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-11-13 | Directiva 90/547/CEE do Conselho, de 29 de Outubro de 1990 |
+| 2004-07-01 | leis-portugal (ato por identificar) |
