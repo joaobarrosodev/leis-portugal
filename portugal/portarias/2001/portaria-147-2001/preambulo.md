@@ -62,11 +62,9 @@ Grupo Hospitalar dos Hospitais Civis de Lisboa
 
 O Grupo Hospitalar dos Hospitais Civis de Lisboa, constituído pelo Hospital de São José, Hospital de Santo António dos Capuchos, Hospital de Curry Cabral, Hospital de D. Estefânia, Maternidade do Dr. Alfredo da Costa, Hospital de Santa Marta e Hospital do Desterro, e adiante designado por Grupo, rege-se pelo disposto para os grupos de hospitais sob coordenação comum no [Decreto-Lei n.º 284/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-1999-353350), de 27 de Fevereiro, e pelas disposições do presente Regulamento.
 
-2.º
+2.º - (Revogado.)
 
-Subgrupo Hospitalar dos Capuchos e Desterro
-
-O Hospital de Santo António dos Capuchos e o Hospital do Desterro constituem um subgrupo hospitalar sob administração comum, ficando a responsabilidade da administração cometida aos orgãos próprios do Hospital de Santo António dos Capuchos.
+> Alterado pelo/a [Portaria n.º 115-A/2004](https://diariodarepublica.pt/dr/detalhe/portaria/115-a-2004-213619), publicado em 2004-01-30.
 
 3.º
 
