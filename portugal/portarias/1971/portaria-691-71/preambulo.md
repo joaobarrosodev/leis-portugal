@@ -24,13 +24,15 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado do Comérci
 
 2. Os organismos vitivinícolas competentes deverão assegurar o cumprimento do disposto neste número, adoptando as providências que julgarem aconselháveis.
 
-6.º Os vinhos considerados de qualidade, com prévia concordância e sob fiscalização dos organismos vitivinícolas competentes, podem ser engarrafados em recipientes tidos como de luxo com capacidade superior a 7,5 dl e conhecidos pelas designações de magnum e outras, capsulados com rolha de cortiça e rótulo de papel ou alumínio, devendo apresentar ou podendo beneficiar das características estabelecidas no mapa anexo a esta portaria para os vinhos engarrafados em moldes tradicionais em recipientes de capacidade inferior a 1 l.
+6.º - (Revogado.)
 
-7.º Carece de aprovação dos organismos vitivinícolas respectivos o emprego na rotulagem de indicações consagradas comprovativas de qualidade e quaisquer referências, directas ou indirectas, à idade dos produtos, incluindo letras, estrelas ou outros símbolos geralmente usados com o sentido de idade.
+7.º - (Revogado.)
 
-8.º Os vinhos especiais, jeropigas, abafados e aguardentes de origem vínica e vinagres destinados ao consumo só podem ser comercializados no mercado interno quando contidos em recipientes de capacidade até 1 l, convenientemente rotulados e com marcas registadas.
+8.º - (Revogado.)
 
-9.º Para os vinhos comuns contidos em recipientes de capacidade até 5,3 l, exceptuados os vinhos típicos regionais, é obrigatória a indicação na rotulagem do respectivo grau alcoólico volumétrico, admitindo-se a tolerância para mais ou para menos de 0,2.
+9.º - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 376/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1997-421633), publicado em 1997-12-24.
 
 10.º - 1. Qualquer que seja o mercado do destino dos vinhos e derivados, será impedida a sua venda sempre que os mesmos, embora satisfazendo as características analíticas, não revelem à prova uma qualidade conveniente, em particular quanto à vinosidade, para o que poderão ser estabelecidos padrões adequados pelos organismos competentes.
 

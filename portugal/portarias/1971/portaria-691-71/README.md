@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-12-11 | Portaria n.º 691/71 |
+| 1997-12-29 | Decreto-Lei n.º 376/97 |
