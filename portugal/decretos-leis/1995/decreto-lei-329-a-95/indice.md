@@ -44,6 +44,30 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+[Artigo 18.º — Prazos processuais](artigo-0018.md)
+
+[Artigo 19.º — Citações e notificações](artigo-0019.md)
+
+[Artigo 20.º — Marcação de diligências e adiamentos](artigo-0020.md)
+
+[Artigo 21.º — Obstáculos ao exercício do direito de acção](artigo-0021.md)
+
+[Artigo 22.º — Procedimentos cautelares](artigo-0022.md)
+
+[Artigo 23.º — Instrução](artigo-0023.md)
+
+[Artigo 24.º — Registo das audiências](artigo-0024.md)
+
+[Artigo 25.º — Impugnação e efeitos da sentença](artigo-0025.md)
+
+[Artigo 26.º — Acção executiva](artigo-0026.md)
+
+[Artigo 27.º — Moratória forçada](artigo-0027.md)
+
+[Artigo 28.º — Adequação do processado, por acordo das partes](artigo-0028.md)
+
+[Artigo 29.º — Renovação da instância](artigo-0029.md)
+
 [Assinatura](assinatura.md)
 
 [Anexo CÓDIGO DE PROCESSO CIVIL](anexo-codigo-de-processo-civil/anexo.md)
