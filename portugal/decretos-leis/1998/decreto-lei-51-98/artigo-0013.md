@@ -1,0 +1,15 @@
+###### Artigo 13.º — Divisão de Formação e Documentação
+
+À DFD incumbe:
+
+a) Planear, coordenar e realizar as acções tendentes à formação e ao aperfeiçoamento profissional do pessoal;
+
+b) Colaborar com a DGCI e a DGAEIC na formação do pessoal destes serviços, em matérias relativas a informática e sistemas de informações;
+
+c) Assegurar a gestão da biblioteca da DGITA;
+
+d) Propor e coordenar processos de difusão de informação bibliográfica e de documentação técnica.
+
+> Nota: [Artigo 5.º, Decreto-Lei n.º 262/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153) O presente artigo é represtinado.
+
+> Nota: [Artigo 30.º, Decreto-Lei n.º 376/99 - Diário da República n.º 221/1999, Série I-A de 1999-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1999-558205) O presente artigo é tacitamente revogado.
