@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-05-06 | Aviso n.º 5 |
+| 1980-10-23 | Aviso e mais 1 ato |
