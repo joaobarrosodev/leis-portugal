@@ -1,9 +1,5 @@
 ###### Artigo 114.º — Diligências de prova
 
-1 - Não conhecendo logo do pedido, o juiz ordenará as diligências de produção de prova necessárias, incluindo, se for o caso, a remessa do processo aos competentes serviços da administração tributária.
+Não conhecendo logo do pedido, o juiz ordena as diligências de produção de prova necessárias, as quais são produzidas no respectivo tribunal.
 
-2 - Não tendo o impugnante declarado que pretende produzir a prova no serviço periférico local da administração tributária onde a petição deva ser apresentada, será aquela produzida directamente no tribunal.
-
-3 - Realizadas as diligências de produção de prova no serviço periférico local da administração tributária, será o processo devolvido ao tribunal.
-
-4 - O tribunal poderá sempre realizar directamente as diligências da prova quando o órgão periférico local em que a petição deva ser apresentada se situar no concelho da sede.
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

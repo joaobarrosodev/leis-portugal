@@ -11,3 +11,7 @@ b) O tributo estar liquidado ou em fase de liquidação.
 3 - Nos impostos de obrigação única, o imposto considera-se em fase de liquidação a partir do momento da ocorrência do facto tributário.
 
 4 - O representante da Fazenda Pública alegará os factos que demonstrem o tributo ou a sua provável existência e os fundamentos do receio de diminuição de garantias de cobrança de créditos tributários, relacionando, também, os bens que devem ser arrestados, com as menções necessárias ao arresto.
+
+5 - As circunstâncias referidas na alínea a) do n.º 1 presumem-se no caso de dívidas por impostos que o devedor ou responsável esteja obrigado a reter ou a repercutir a terceiros e não haja entregue nos prazos legais.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

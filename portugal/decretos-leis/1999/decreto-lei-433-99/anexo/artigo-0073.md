@@ -6,8 +6,10 @@
 
 3 - Não haverá instrução, caso a entidade referida no número anterior disponha de todos os elementos necessários para a decisão.
 
-4 - Caso a questão a resolver seja de manifesta simplicidade, o órgão periférico local decidirá de imediato após o fim da instrução, caso esta tenha tido lugar.
+4 - Caso o valor do processo não exceda o quíntuplo da alçada do tribunal tributário de 1.ª instância e a questão a resolver seja de manifesta simplicidade, o órgão periférico local decidirá de imediato após o fim da instrução, caso esta tenha tido lugar.
 
 5 - Caso não se verifiquem as circunstâncias referidas no número anterior, o órgão periférico local remeterá de imediato a reclamação para o órgão competente para a decisão.
 
 6 - O dirigente máximo do serviço poderá esclarecer genericamente os casos em que, em virtude da manifesta simplicidade da questão a resolver, o órgão periférico local deve resolver a reclamação.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

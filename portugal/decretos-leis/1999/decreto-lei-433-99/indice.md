@@ -310,15 +310,19 @@
 
 [Artigo 109.º — Despesas com a produção de prova](anexo/artigo-0109.md)
 
-#### Secção III — Da preparação do processo pela administração tributária
+#### Secção III — Da contestação
 
-[Artigo 110.º — Preparação do processo](anexo/artigo-0110.md)
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
-[Artigo 111.º — Apreciação da impugnação](anexo/artigo-0111.md)
+[Artigo 110.º — Contestação](anexo/artigo-0110.md)
 
-#### Secção IV — Da introdução em juízo
+[Artigo 111.º — Organização do processo administrativo](anexo/artigo-0111.md)
 
-[Artigo 112.º — Introdução do processo em juízo Efeitos da não contestação especificada dos factos](anexo/artigo-0112.md)
+#### Secção IV — Do conhecimento inicial do pedido
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
+[Artigo 112.º — Revogação do acto impugnado](anexo/artigo-0112.md)
 
 [Artigo 113.º — Conhecimento imediato do pedido](anexo/artigo-0113.md)
 
@@ -510,7 +514,7 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 178.º — Impossibilidade da coligação de exequentes](anexo/artigo-0178.md)
+[Artigo 178.º — Coligação de exequentes](anexo/artigo-0178.md)
 
 [Artigo 179.º — Apensação de execuções](anexo/artigo-0179.md)
 
@@ -521,6 +525,8 @@
 [Artigo 182.º — Impossibilidade da declaração de falência](anexo/artigo-0182.md)
 
 [Artigo 183.º — Garantia. Local da prestação. Levantamento](anexo/artigo-0183.md)
+
+[Artigo 183.º-A — Caducidade da garantia](anexo/artigo-0183-a.md)
 
 [Artigo 184.º — Registo das execuções fiscais](anexo/artigo-0184.md)
 
@@ -664,7 +670,7 @@
 
 [Artigo 244.º — Realização da venda](anexo/artigo-0244.md)
 
-[Artigo 245.º — Contestação da verificação e graduação de créditos](anexo/artigo-0245.md)
+[Artigo 245.º — Verificação e graduação de créditos](anexo/artigo-0245.md)
 
 [Artigo 246.º — Disposições aplicáveis à reclamação de créditos](anexo/artigo-0246.md)
 
@@ -672,13 +678,13 @@
 
 #### Secção IX — Da venda dos bens penhorados
 
-[Artigo 248.º — Modalidades de venda](anexo/artigo-0248.md)
+[Artigo 248.º — Regra geral](anexo/artigo-0248.md)
 
 [Artigo 249.º — Publicidade da venda](anexo/artigo-0249.md)
 
 [Artigo 250.º — Valor base dos bens para a venda](anexo/artigo-0250.md)
 
-[Artigo 251.º — Local de entrega das propostas e de realização da venda Equiparação da concessão mineira a imóvel](anexo/artigo-0251.md)
+[Artigo 251.º — Local de entrega das propostas e de realização da venda - Equiparação da concessão mineira a imóvel](anexo/artigo-0251.md)
 
 [Artigo 252.º — Outras modalidades de venda](anexo/artigo-0252.md)
 
@@ -688,11 +694,11 @@
 
 [Artigo 255.º — Inexistência de propostas](anexo/artigo-0255.md)
 
-[Artigo 256.º — Formalidades da venda por arrematação ou por propostas em carta fechada](anexo/artigo-0256.md)
+[Artigo 256.º — Formalidades da venda](anexo/artigo-0256.md)
 
 [Artigo 257.º — Prazos de anulação da venda](anexo/artigo-0257.md)
 
-[Artigo 258.º — Remição](anexo/artigo-0258.md)
+[Artigo 258 — Remição](anexo/artigo-0258.md)
 
 #### Secção X — Da extinção da execução
 

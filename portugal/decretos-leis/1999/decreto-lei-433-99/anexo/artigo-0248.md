@@ -1,7 +1,9 @@
-###### Artigo 248.º — Modalidades de venda
+###### Artigo 248.º — Regra geral
 
-1 - A venda será feita por meio de propostas em carta fechada, pelo valor base que for mencionado nas citações, editais e anúncios a que se refere a presente secção.
+1 - A venda é feita por meio de propostas em carta fechada, salvo quando diversamente se disponha na presente lei.
 
-2 - Nas execuções por dívidas até 60 vezes a unidade de conta poderão não se publicar anúncios para a venda.
+2 - (Revogado).
 
-3 - A venda pode efectuar-se por arrematação em hasta pública quando o órgão da execução fiscal em despacho fundamentado entenda haver manifesta vantagem dada a natureza dos bens penhorados e não haver prejuízo para a transparência da operação.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

@@ -4,12 +4,10 @@
 
 a) Quando a modalidade de venda for a de propostas em carta fechada e no dia designado para a abertura de propostas se verificar a inexistência de proponentes ou a existência apenas de propostas de valor inferior ao valor base anunciado;
 
-b) Quando a modalidade de venda for a arrematação em hasta pública e depois da primeira praça seja de prever, em face da escassa concorrência de licitantes ou do baixo preço oferecido, a inutilidade da segunda praça;
+b) Quando os bens a vender forem valores mobiliários admitidos à cotação em bolsa.
 
-c) Quando na mesma modalidade de venda, por suspeita de conluio, a praça tiver sido adiada;
+2 - Quando haja fundada urgência na venda de bens, ou estes sejam de valor não superior a 40 unidades de conta, a venda é feita por negociação particular.
 
-d) Quando os bens a vender forem de créditos com cotação em bolsa.
+3 - Quando tenha lugar a venda por negociação particular, são publicitados na Internet, nos termos definidos em portaria do Ministro das Finanças, o nome ou firma do executado, o órgão por onde corre o processo, a identificação sumária dos bens, o local, o prazo e as horas em que estes podem ser examinados, o valor base da venda e o nome ou firma do negociador, bem como a residência ou sede deste.
 
-2 - Quando haja urgência na venda de bens ou estes sejam de reduzido valor, a venda será feita por negociação particular.
-
-3 - A venda extrajudicial poderá ser igualmente efectuada por negociação particular, nos termos e circunstâncias referidos no n.º 3 do artigo 248.º
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

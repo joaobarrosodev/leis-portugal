@@ -10,7 +10,7 @@ c) Decidir as petições e reclamações e pronunciar-se sobre os recursos hier�
 
 d) Reconhecer isenções ou outros benefícios fiscais e praticar, nos casos previstos na lei, outros actos administrativos em matéria tributária;
 
-e) Receber e autuar as petições iniciais nos processos de impugnação judicial e proceder à instrução que não deva ser realizada no tribunal;
+e) Receber e enviar ao tribunal tributário competente as petições iniciais nos processos de impugnação judicial que neles sejam entregues e dar cumprimento ao disposto nos artigos 111.º e 112.º;
 
 f) Instaurar os processos de execução fiscal e realizar os actos a estes respeitantes, salvo os previstos no n.º 1 do artigo 151.º do presente Código;
 
@@ -29,3 +29,5 @@ j) Realizar os demais actos que lhes sejam cometidos na lei.
 4 - Se a administração tributária não dispuser de órgãos periféricos regionais, as competências atribuídas pelo presente Código a esses órgãos serão exercidas pelo dirigente máximo do serviço ou por aquele em quem ele delegar essa competência.
 
 5 - Salvo disposição expressa em contrário, a competência do serviço determina-se no início do procedimento, sendo irrelevantes as alterações posteriores.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

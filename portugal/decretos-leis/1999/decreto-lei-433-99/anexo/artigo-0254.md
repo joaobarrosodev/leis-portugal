@@ -23,3 +23,5 @@
 11 - A afixação faz-se, tratando-se de prédio urbano, na porta deste e, quando se trate de outra espécie de bens, na do edifício onde deva realizar-se a arrematação.
 
 12 - Não se repete em caso algum a notificação aos preferentes.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
