@@ -1,4 +1,4 @@
-## ANEXO I — Conteúdo dos pedidos [n.o 3, alínea a), do artigo 7.o]
+### Conteúdo dos pedidos [n.º 3, alínea a), do artigo 7.º]
 
 Dos pedidos constarão as seguintes informações:
 
@@ -10,7 +10,7 @@ Dos pedidos constarão as seguintes informações:
 
 4. Análise custo/benefício, incluindo os efeitos directos e indirectos no emprego, que devem ser quantificados se forem quantificáveis;
 
-5. Avaliação de impacto ambiental, similar à avaliação prevista na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente(1);
+5. Avaliação de impacto ambiental, similar à avaliação prevista na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^12^](http://publications.europa.eu/resource/cellar/feb0d205-d11e-4c5e-a0d8-69f93643fd3c.0010.03/DOC_1#E0012));
 
 6. Informações sobre o cumprimento das regras de concorrência e da regulamentação em matéria de contratos públicos;
 
@@ -23,5 +23,3 @@ Dos pedidos constarão as seguintes informações:
 10. (Medidas em matéria de ambiente) Informações sobre o lugar e o grau de prioridade da medida na estratégia nacional em matéria de ambiente, estabelecida no programa nacional de adopção do acervo comunitário;
 
 11. (Medidas em matéria de transportes) Informações sobre a estratégia nacional de desenvolvimento dos transportes e o lugar e o grau de prioridade da medida nessa estratégia, incluindo o grau de coerência com as orientações das redes transeuropeias e com a política paneuropeia de transportes.
-
-(1) JO L 175 de 5.7.1985, p. 40. Directiva com a redacção que lhe foi dada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5.

@@ -1,4 +1,4 @@
-## ANEXO IV — Acompanhamento e avaliação subsequente (artigo 11.o)
+### Acompanhamento e avaliação subsequente (artigo 11.º)
 
 A. O acompanhamento será assegurado por meio de relatórios elaborados segundo procedimentos adoptados de comum acordo, de controlos por amostragem e dos comités instituídos para o efeito. O acompanhamento recorrerá a indicadores físicos e financeiros. Esses indicadores estão relacionados com o carácter específico do projecto e com os seus objectivos. Os indicadores serão estruturados de forma a indicarem o estado de adiantamento da medida relativamente ao plano e aos objectivos inicialmente estabelecidos, bem como os progressos da gestão e eventuais problemas conexos.
 
@@ -7,8 +7,6 @@ B. Os comités serão constituídos por acordo entre o país beneficiário em ca
 C. Para cada medida, a autoridade ou o organismo responsável pela medida enviará à Comissão, nos três meses subsequentes ao termo de cada ano completo de execução, um relatório sobre os progressos realizados.
 
 D. Com base nas indicações do acompanhamento e tendo em conta as observações do Comité de Acompanhamento, a Comissão adaptará, eventualmente sob proposta dos países beneficiários, o volume e as condições de concessão da assistência financeira inicialmente aprovada e o plano de financiamento previsto.
-
-A Comissão adoptará as disposições adequadas para essas adaptações, diferenciando-as segundo a sua natureza e importância.
 
 E. A autoridade ou organismo responsável pela medida apresentará um relatório final à Comissão, nos seis meses subsequentes à conclusão da medida ou da fase de projecto. Esse relatório final incluirá:
 

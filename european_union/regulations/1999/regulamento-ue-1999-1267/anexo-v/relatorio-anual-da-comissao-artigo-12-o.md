@@ -1,4 +1,4 @@
-## ANEXO V — Relatório anual da Comissão (artigo 12.o)
+### Relatório anual da Comissão (artigo 12.º)
 
 O relatório anual incluirá informações sobre os seguintes pontos:
 
@@ -21,3 +21,5 @@ O relatório anual incluirá informações sobre os seguintes pontos:
 9. Resumo dos resultados dos controlos efectuados, irregularidades detectadas e procedimentos administrativos e judiciais em curso;
 
 10. Informações sobre acções de publicidade.
+
+---
