@@ -1,10 +1,10 @@
 ###### Artigo 2.º
 
-Integram o Governo os seguintes Ministros:
+Integram o Governo os seguintes ministros:
 
-a) Ministro de Estado e das Actividades Económicas e do Trabalho;
+a) Ministro de Estado, das Actividades Económicas e do Trabalho;
 
-b) Ministro de Estado e da Defesa Nacional e dos Assuntos do Mar;
+b) Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar;
 
 c) Ministro de Estado e da Presidência;
 
@@ -38,4 +38,6 @@ r) Ministro do Turismo;
 
 s) Ministro Adjunto do Primeiro-Ministro;
 
-t) Ministro dos Assuntos Parlamentares.
+t) (Revogada.)
+
+> Alterado pelo/a [Decreto-Lei n.º 26/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2005-619766), publicado em 2005-02-02.

@@ -1,47 +1,19 @@
 ###### Artigo 33.º
 
-1 - É criado o Conselho de Ministros para os Assuntos Económicos, de que fazem parte o Primeiro-Ministro, que preside, e os seguintes Ministros:
+1 - Todos os serviços e organismos cujo enquadramento ministerial é alterado mantêm a mesma natureza jurídica, modificando-se apenas, conforme os casos, o superior hierárquico ou o órgão que exerce os poderes de superintendência e tutela.
 
-a) Ministro de Estado e das Actividades Económicas e do Trabalho;
+2 - No prazo de 30 dias a contar da data da publicação do presente diploma devem ser submetidos a Conselho de Ministros os projectos de diploma que consagrem, para cada ministério, as alterações que se revelem necessárias e decorram da nova estrutura orgânica do Governo.
 
-b) Ministro de Estado e da Defesa Nacional e dos Assuntos do Mar;
+3 - As alterações na estrutura orgânica resultantes do presente diploma são acompanhadas pelo consequente movimento de pessoal, sem dependência de qualquer formalidade e sem que daí resulte perda de direitos adquiridos.
 
-c) Ministro de Estado e da Presidência;
+4 - Os direitos e as obrigações de que eram titulares os departamentos, serviços ou organismos objecto de alterações por força do presente diploma são automaticamente transferidos para os novos departamentos, serviços ou organismos que os substituem, sem dependência de qualquer formalidade.
 
-d) Ministro das Finanças e da Administração Pública;
+5 - Os encargos relativos aos serviços ou organismos que transitam, no todo ou em parte, para departamentos diferentes continuam a ser processados por conta das verbas que lhes estão afectas.
 
-e) Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas;
+6 - Os encargos com os gabinetes dos membros do Governo reestruturados pelo presente diploma são satisfeitos por conta das verbas dos gabinetes objecto de reestruturação com atribuições correspondentes.
 
-f) Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional;
+7 - Os encargos com os gabinetes dos membros do Governo criados pelo presente diploma são assegurados com recurso às verbas anteriormente afectas aos gabinetes que prosseguiam as respectivas atribuições.
 
-g) Ministro da Agricultura, Pescas e Florestas;
+8 - O Ministro das Finanças e da Administração Pública providenciará a efectiva transferência ou reforço das verbas necessárias ao funcionamento dos novos gabinetes dos membros do Governo dos correspondentes gabinetes extintos ou integrados noutros departamentos.
 
-h) Ministro da Segurança Social, da Família e da Criança;
-
-i) Ministro das Obras Públicas, Transportes e Comunicações;
-
-j) Ministro do Ambiente e do Ordenamento do Território;
-
-l) Ministro do Turismo;
-
-m) Ministro dos Assuntos Parlamentares;
-
-n) Outros ministros que, para cada reunião, sejam convocados por indicação do Primeiro-Ministro.
-
-2 - Salvo determinação em contrário do Primeiro-Ministro, participa ainda nas reuniões, sem direito de voto, o Secretário de Estado da Presidência do Conselho de Ministros.
-
-3 - Podem também participar nas reuniões do Conselho de Ministros para os Assuntos Económicos, sem direito de voto, os secretários de Estado que venham, em cada caso, a ser convocados por indicação do Primeiro-Ministro.
-
-4 - Ao Conselho de Ministros para os Assuntos Económicos compete:
-
-a) Definir as linhas da política económica e financeira do Governo;
-
-b) Definir as linhas da política de desenvolvimento territorial;
-
-c) Acompanhar e coordenar a execução das medidas aprovadas;
-
-d) Apreciar os assuntos de carácter sectorial que lhe sejam apresentados pelos respectivos ministros;
-
-e) Exercer outros poderes que lhe sejam conferidos por lei ou por delegação do Conselho de Ministros;
-
-f) Apreciar todas as matérias do âmbito deste Conselho que lhe sejam submetidas pelo Primeiro-Ministro.
+> Alterado pelo/a [Decreto-Lei n.º 26/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2005-619766), publicado em 2005-02-02.
