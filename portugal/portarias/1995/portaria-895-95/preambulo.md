@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Agricultura e do Ambiente e Recursos Naturais, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Esperança, município de Arronches, com uma área de 2738,8580 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Esperança, município de Arronches, com a área de 2568,3520 ha.
+
+> Alterado pelo/a [Portaria n.º 758/97](https://diariodarepublica.pt/dr/detalhe/portaria/758-1997-194613), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 758/97](https://diariodarepublica.pt/dr/detalhe/portaria/758-1997-194613), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores e Pescadores Os Arraianos de Esperança (registo no Instituto Florestal n.º 4.1324.93), com sede no Café dos Caçadores, Largo do 25 de Abril, Esperança, a zona de caça associativa da freguesia de Esperança (processo n.º 1740 do Instituto Florestal).
 
@@ -30,4 +36,6 @@ Assinada em 26 de Junho de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura. - A Ministra do Ambiente e Recursos Naturais, Maria Teresa Pinto Basto Gouveia.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/07/161b00/45024503.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/11/261b01/00030003.pdf)
+
+> Alterado pelo/a [Portaria n.º 647-D/96](https://diariodarepublica.pt/dr/detalhe/portaria/647-d-1996-253623), publicado em 1996-11-11.
