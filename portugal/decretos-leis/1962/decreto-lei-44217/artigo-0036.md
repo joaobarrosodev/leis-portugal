@@ -1,0 +1,3 @@
+###### Artigo 36.º
+
+Considerar-se-ão realizados em legítima defesa os actos praticados por um voluntário para prevenir ou fazer cessar uma agressão ilícita contra a pessoa ou dignidade próprias ou de outro voluntário ou contra o armamento, equipamento e quaisquer outros artigos destinados à organização a que pertence ou contra o prestígio desta ou de quaisquer outras instituições ou pessoas que o voluntário deva defender, sempre que os meios empregados sejam aqueles que os deveres dos voluntários e as circunstâncias razoàvelmente aconselhem, salvo se o voluntário tiver provocado a agressão por uma atitude contrária aos princípios da referida organização.
