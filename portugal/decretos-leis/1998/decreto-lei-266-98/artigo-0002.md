@@ -1,0 +1,3 @@
+###### Artigo 2.º — Natureza e finalidades do Projecto VIDA
+
+O Projecto VIDA é um programa nacional que visa promover a prevenção da toxicodependência através da dinamização, apoio técnico ou financeiro e articulação de iniciativas públicas e privadas, no quadro de um plano respeitador da autonomia das diferentes instituições, por forma a sensibilizar a sociedade para o problema do uso e abuso de estupefacientes e substâncias psicotrópicas, e tendo em vista a promoção de uma maior operacionalidade e coordenação nos domínios da prevenção primária, do tratamento e da reinserção social de toxicodependentes.
