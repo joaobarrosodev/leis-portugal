@@ -1,5 +1,7 @@
-###### Artigo 23.º — Garantia do Estado
+###### Artigo 23.º — Garantia do tarifário de venda de energia eléctrica
 
-1 - Durante os primeiros oito anos do prazo de amortização do investimento, o Estado garante ao produtor uma receita, pela energia fornecida, igual à que resultaria da aplicação de taxas de potência TP e de energia TE(índice p), TE(índice c) e TE(índice v), iguais a 90% das taxas que vigorarem no dia da efectivação do contrato entre o produtor e a entidade receptora da energia.
+1 - Para os fornecimentos que correspondam a potências mensais facturadas que não ultrapassem 10 MVA, o Estado garante ao produtor, durante o período de retorno do investimento ou durante os oito primeiros anos de exploração da instalação de produção de energia eléctrica, se o período de retorno do investimento for superior, uma receita igual a 90% da receita que seria obtida pela aplicação dos preços em vigor no ano da entrada em exploração da instalação, devidamente corrigidos pelo índice de preços no consumidor total, excepto habitação, publicado pelo Instituto Nacional de Estatística.
 
-2 - Desde que o valor facturado num mês à entidade receptora da energia seja menor do que a receita garantida pelo número anterior, o produtor receberá do Estado, no mês seguinte, a diferença entre a receita garantida e o valor facturado, tomando-se em consideração valores constantes, aferidos no índice de preços no consumidor.
+2 - Para efeitos do disposto no número anterior, o período de retorno do investimento deve ser calculado levando em linha de conta todos os proveitos e custos auferidos, suportados ou evitados pela instalação de produção de energia eléctrica, excluindo os encargos financeiros, nos termos de estudo económico a apresentar aquando da instrução do respectivo processo de autorização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1995-692422), em vigor a partir de 1995-11-29

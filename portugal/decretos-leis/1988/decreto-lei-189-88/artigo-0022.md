@@ -1,51 +1,45 @@
-###### Artigo 22.º — Tarifa de venda
+###### Artigo 22.º — Tarifário de venda de energia eléctrica
 
-1 - A facturação da energia fornecida pelo produtor será feita mensalmente por este, segundo a tarifa praticada para os consumidores da rede receptora correspondente ao nível de tensão imediatamente superior àquele em que é feita a interligação produtor-entidade receptora, com as adaptações constantes dos números seguintes.
+1 - Para potências de ligação até 10 MVA, a energia fornecida pela instalação de produção de energia eléctrica à rede pública é facturada mensalmente, segundo a tarifa aplicada aos clientes abastecidos por esta rede no nível de alta tensão, com as adaptações seguintes:
 
-2 - A potência será facturada pela expressão
+a) A potência (P) é facturada pela expressão:
 
-0,8 x TP x p'
+0,8 x PP x p'
 
 em que:
 
-TP é a taxa mensal de potência da tarifa do nível de tensão imediatamente superior ao da interligação;
+PP é o preço mensal de potência da tarifa de médias utilizações;
 
-p' é o mínimo de dois valores de potência P(índice 1) e P(índice 2), em que
+p' é o mínimo de dois valores de potência, P(índice 1) e P(índice 2), em que:
 
 P(índice 1) = E(índice p)/T(índice p)
 
 P(índice 2) = (E(índice p) + E(índice c))/(T(índice p) + T(índice c))
 
-sendo:
+em que:
 
-E(índice p) a energia mensal fornecida pelo produtor nos períodos de horas de ponta (kWh);
+E(índice p) é a energia eléctrica fornecida mensalmente pelo produtor nos períodos tarifários de horas de ponta, medida em kilowatts-hora;
 
-E(índice c) a energia mensal fornecida pelo produtor nos períodos de horas cheias (kWh);
+E(índice c) é a energia eléctrica fornecida mensalmente pelo produtor nos períodos tarifários de horas cheias, medida em kilowatts-hora;
 
-T(índice p) a duração mensal dos períodos tarifários de horas de ponta (horas);
+T(índice p) é a duração mensal, em horas, dos períodos tarifários de horas de ponta;
 
-T(índice c) a duração mensal dos períodos tarifários de horas cheias (horas).
+T(índice c) é a duração mensal, em horas, dos períodos tarifários de horas cheias;
 
-3 - As taxas de energia aplicáveis à energia activa fornecida pelo produtor nos períodos de horas de ponta (TE(índice p)), nos períodos de horas cheias (TE(índice c)) e nos períodos de horas de vazio (TE(índice v)) serão iguais às praticadas para os consumidores da rede receptora, correspondente ao nível de tensão imediatamente superior àquela em que é feita a interligação.
+b) Os preços de energia aplicáveis à energia activa fornecida pelo produtor nos períodos de horas de ponta (PE(índice p)), nos períodos de horas cheias (PE(índice c)) e nos períodos de horas de vazio (PE(índice v)) são iguais aos das tarifas de médias utilizações;
 
-4 - No caso de a interligação ser efectuada em muito alta tensão (MAT), serão usadas as taxas da tarifa de MAT (TP, TE(índice p), TE(índice c) e TE(índice v)) multiplicadas pelo factor 0,9.
+c) No caso de possibilidade de opção entre diferentes períodos tarifários, o ciclo horário a considerar é o correspondente ao ciclo diário;
 
-5 - A factura total da energia fornecida pelo produtor será acrescida de um adicional, que será encargo do Estado, igual ao eventual subsídio de fuelóleo atribuído às centrais que alimentam a rede pública. Para o efeito será admitido que cada quilowatt-hora corresponde a 300 g de fuelóleo utilizado nas centrais térmicas.
+d) Os produtores devem, nos períodos fora do vazio, fazer acompanhar o fornecimento de energia activa de uma quantidade de energia reactiva correspondente, no mínimo, a 40% da energia activa fornecida;
 
-6 - No caso de serem usados geradores síncronos, a energia activa fornecida à rede será acompanhada dos montantes de energia reactiva que a empresa receptora concede aos seus consumidores sem acréscimo de preço.
+e) Os produtores não devem, nos períodos de vazio, fornecer energia reactiva à rede;
 
-7 - No caso de serem usados geradores assíncronos, é obrigação do produtor não absorver mais energia reactiva à rede pública do que a que corresponde ao factor de potência 0,85 indutivo.
+f) A energia reactiva em défice nas horas fora de vazio e a fornecida nas horas de vazio são pagas pelo produtor aos preços de energia reactiva indutiva e de energia reactiva capacitiva, respectivamente, fixados no tarifário da rede pública para o nível de tensão da interligação.
 
-8 - A energia reactiva em falta fora das horas de vazio e a energia reactiva em excesso nas horas de vazio serão debitadas nos moldes previstos no sistema tarifário em vigor na rede receptora.
+2 - Para potências de ligação superiores a 10 MVA, nos meses em que os fornecimentos correspondam a potências mensais facturadas que ultrapassem 10 MVA, os primeiros 10 MVA são valorizados segundo os critérios referidos no número anterior, sendo os fornecimentos suplementares valorizados, durante 15 anos, pelo critério dos custos evitados totais.
 
-9 - Para efeitos de facturação da energia fornecida pelo produtor e aplicação dos artigos 11.º e 17.º, são definidos os seguintes níveis de tensão:
+3 - Para efeitos do disposto no número anterior, a entidade de planeamento do sistema electroprodutor propõe anualmente os valores ou a fórmula de cálculo dos valores dos custos evitados para os 15 anos subsequentes, competindo ao director-geral de Energia a sua homologação.
 
-Baixa tensão - até 1 kV (exclusive);
+4 - Para efeitos do disposto no n.º 2, os fornecimentos suplementares de um produtor cuja instalação entra em exploração num determinado ano são valorizados, ao longo desse ano e dos 14 anos subsequentes, pelos custos evitados homologados pelo director-geral de Energia no ano imediatamente anterior, nos termos do número antecedente.
 
-Média tensão - de 1 kV a 60 kV (exclusive);
-
-Alta tensão - 60 kV;
-
-Muito alta tensão - Acima de 60 kV.
-
-10 - As tensões indicadas no número anterior são as tensões nominais das redes (valor eficaz da tensão composta do sistema trifásico).
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1995-692422), em vigor a partir de 1995-11-29

@@ -1,15 +1,21 @@
-###### Artigo 7.º — Obras hidroeléctricas
+###### Artigo 7.º — Autorização da instalação
 
-1 - As obras a realizar pelas entidades produtoras de energia hidroeléctrica carecem da autorização do Ministro do Planeamento e da Administração do Território, a ser concedida dentro do prazo de 60 dias úteis a contar da data da entrada do respectivo requerimento.
+1 - As instalações de produção de energia eléctrica carecem de autorização, a conceder nos termos do presente diploma.
 
-2 - Passado o prazo referido no número anterior sem que tenha sido proferida qualquer decisão, considera-se deferido o pedido, sendo exigível à Direcção-Geral dos Recursos Naturais (DGRN) a passagem de certidão comprovativa de licença de obras e utilização dos cursos de água e suas margens.
+2 - Os processos de autorização das instalações de produção de energia eléctrica são instruídos pela Direcção-Geral de Energia (DGE), competindo a respectiva decisão:
 
-3 - O Ministro do Planeamento e da Administração do Território tem competência para autorizar, sob requerimento dos interessados, a utilização da água, dos cursos de água e das suas margens, para os projectos de aproveitamento energético no âmbito deste diploma, sem necessidade de intervenção, mesmo consultiva, de qualquer outro órgão da Administração Pública, mesmo quando estejam em causa bens de domínio público, sendo-lhe aplicável o prazo e o restante regime de deferimento tácito previsto no número anterior.
+a) Ao Ministro da Indústria e Energia, no caso de instalações com potência aparente instalada superior a 1 MVA;
 
-4 - O fundamento para o indeferimento dos pedidos previstos nos números anteriores será, para além de qualquer ilegalidade verificada no processo, o desrespeito pelas normas técnicas de construção, a grave lesão do interesse público, nomeadamente o grave dano para o meio ambiente, em particular no que aos cursos de água concerne, ou a afectação dos recursos a outras finalidades, no âmbito das competências legais ou regulamentares da DGRN.
+b) Ao director-geral de Energia, no caso de instalações com potência até ao valor referido na alínea anterior.
 
-5 - O prazo do deferimento tácito previsto nos n.os 1 e 2 suspende-se por notificação ao requerente por parte da Administração Pública.
+3 - Para efeitos do disposto no número anterior, o interessado deverá apresentar o respectivo pedido na DGE, o qual será acompanhado do projecto das instalações e demais elementos previstos no presente diploma e regulamentação aplicável.
 
-6 - As competências previstas nos n.os 1 e 3 podem ser delegadas no director-geral dos Recursos Naturais.
+4 - A vistoria das instalações de potência até 10 MVA cabe à Delegação Regional do Ministério da Indústria e Energia (DRIE) territorialmente competente, cabendo à DGE a vistoria das instalações de potência superior a 10 MVA.
+
+5 - A entrada em funcionamento das instalações depende de licença de exploração, a conceder pela DGE ou pela DRIE competente, consoante se trate de instalações com potência superior a 10 MVA ou até 10 MVA, respectivamente.
+
+6 - No caso de aproveitamentos hidroeléctricos, a aprovação prevista neste artigo só será concedida depois de obtida a autorização para utilização da água, nos termos do Decreto-Lei n.º 46/94, de 22 de Fevereiro.
 
 > Nota: [Artigo 91.º, Decreto-Lei n.º 46/94 - Diário da República n.º 44/1994, Série I-A de 1994-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1994-515806) determina a não aplicação do presente artigo, na matéria respeitante ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1995-692422), em vigor a partir de 1995-11-29

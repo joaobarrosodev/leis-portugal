@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Actividade de produção de energia eléctrica](artigo-0001.md)
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Imparcialidade](artigo-0002.md)
 
@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Utilização de bens do domínio público](artigo-0006.md)
 
-[Artigo 7.º — Obras hidroeléctricas](artigo-0007.md)
+[Artigo 7.º — Autorização da instalação](artigo-0007.md)
 
 [Artigo 8.º — Servidões administrativas](artigo-0008.md)
 
@@ -26,9 +26,11 @@
 
 #### Secção I — Condições técnicas gerais
 
+[Artigo 9.º — Disposições a observar](artigo-0009.md)
+
 [Artigo 10.º — Ligação à rede receptora](artigo-0010.md)
 
-[Artigo 11.º — Limites de potência](artigo-0011.md)
+[Artigo 11.º — Potência de ligação à rede pública](artigo-0011.md)
 
 [Artigo 12.º — Factor de potência](artigo-0012.md)
 
@@ -60,9 +62,9 @@
 
 [Artigo 21.º — Diagramas previstos](artigo-0021.md)
 
-[Artigo 22.º — Tarifa de venda](artigo-0022.md)
+[Artigo 22.º — Tarifário de venda de energia eléctrica](artigo-0022.md)
 
-[Artigo 23.º — Garantia do Estado](artigo-0023.md)
+[Artigo 23.º — Garantia do tarifário de venda de energia eléctrica](artigo-0023.md)
 
 [Artigo 24.º — Independência de facturações](artigo-0024.md)
 
@@ -77,3 +79,5 @@
 ### Capítulo VII
 
 [Artigo 27.º — Disposições finais](artigo-0027.md)
+
+[Assinatura](assinatura.md)

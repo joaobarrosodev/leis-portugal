@@ -1,19 +1,17 @@
-###### Artigo 11.º — Limites de potência
+###### Artigo 11.º — Potência de ligação à rede pública
 
-1 - A potência aparente nominal total do sistema de produção, desde que satisfeito o disposto no n.º 3 deste artigo, não pode exceder:
+1 - Nos casos em que a interligação à rede pública seja feita em baixa tensão, a potência de ligação não pode exceder 4% da potência de curto-circuito mínima no ponto de interligação, tendo como máximo o valor de 100 kVA.
 
-a) 100 kVA, quando a interligação é feita com a rede pública de baixa tensão;
+2 - Nos casos em que a interligação à rede pública não seja feita em baixa tensão, a potência de ligação não pode exceder 5% da potência de curto-circuito mínima no ponto de interligação.
 
-b) 10000 kVA, quando a interligação é feita em média, alta ou muito alta tensão.
+3 - No caso de geradores assíncronos ligados a redes de médias tensão ou tensão superior, a potência de cada gerador não pode exceder os 5000 kVA.
 
-2 - No caso de geradores assíncronos ligados a redes de média tensão ou tensão superior, a potência de cada gerador não pode exceder 5000 kVA.
+4 - A ligação às redes de média, alta ou muito alta tensão far-se-á sempre através de transformadores em que um dos enrolamentos esteja ligado em triângulo.
 
-3 - A potência aparente do sistema de produção não pode exceder 5% da potência de curto-circuito mínima no ponto de interligação, como forma de evitar excessivas perturbações de tensão na rede, excepto no caso de instalações ligadas a redes públicas de baixa tensão, em que aquele valor não poderá exceder 4%.
+5 - A ligação à rede pública de uma central ou de um conjunto de centrais que injectam a sua produção numa única linha ou subestação e em que o somatório das potências ultrapasse os 10 MVA será objecto de acerto, caso a caso, entre a rede pública e o produtor, tendo em vista a salvaguarda da qualidade de serviço.
 
-4 - A ligação a redes de média, alta ou muito alta tensão far-se-á sempre através de transformadores em que um dos enrolamentos esteja ligado em triângulo.
+6 - Para efeitos do disposto no número anterior, incumbe à DGE arbitrar as divergências entre o produtor e a rede pública, dispondo, para o efeito, de um prazo de 30 dias.
 
-5 - A ligação à rede pública de sistemas de produção com potências superiores aos limites fixados neste artigo será objecto de acerto, caso a caso, entre a rede pública e o produtor.
+7 - O aumento da potência de curto-circuito da rede devido à interligação com o produtor deve ser compatível com as características do equipamento da rede.
 
-6 - Não se conseguindo entendimento entre ambas as partes, irá a matéria litigiosa a parecer da DGE, após o que será todo o processo submetido a despacho do Ministro da Indústria e Energia no prazo de 30 dias contados da data do requerimento de qualquer das partes que tenha invocado o litígio.
-
-7 - O aumento da potência de curto-circuito da rede, devido à interligação com o produtor, deve ser compatível com as características do equipamento da rede.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 313/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-1995-692422), em vigor a partir de 1995-11-29
