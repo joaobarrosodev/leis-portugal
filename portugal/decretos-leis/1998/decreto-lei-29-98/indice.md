@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Reembolso de despesas](artigo-0006.md)
 
-[Artigo 7.º — Contabilização dos emolumentos e despesas](artigo-0007.md)
+[Artigo 7.º — Contabilização de emolumentos e despesas e requerimento de certidões](artigo-0007.md)
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 

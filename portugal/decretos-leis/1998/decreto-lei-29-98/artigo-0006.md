@@ -16,4 +16,4 @@ b) Cadastrais:
 
 (ver tabela no documento original)
 
-Os valores referidos são arredondados para a dezena de escudos imediatamente superior.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 307/2002 - Diário da República n.º 290/2002, Série I-A de 2002-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2002-405757), em vigor a partir de 2002-12-17
