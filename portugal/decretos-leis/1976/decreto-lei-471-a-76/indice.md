@@ -40,13 +40,13 @@
 
 [Artigo 12.º — (Competência do presidente do conselho de gerência)](artigo-0012.md)
 
-#### SECÇÃO IV — Conselho de direcção
+#### SECÇÃO IV — Comissões executivas
 
-[Artigo 13.º — (Composição do conselho de direcção)](artigo-0013.md)
+[Artigo 13.º — (Composição das comissões executivas)](artigo-0013.md)
 
-[Artigo 14.º — (Competência do conselho de direcção)](artigo-0014.md)
+[Artigo 14.º — (Competência das comissões executivas)](artigo-0014.md)
 
-[Artigo 15.º — (Reuniões do conselho de direcção)](artigo-0015.md)
+[Artigo 15.º — (Competência dos presidentes das comissões executivas)](artigo-0015.md)
 
 #### SECÇÃO V — Comissão de fiscalização
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-06-14 | Decreto-Lei n.º 471-A/76 |
+| 1979-11-23 | Decreto-Lei n.º 414-A/77 e mais 1 ato |
