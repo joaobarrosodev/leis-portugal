@@ -20,9 +20,11 @@ Nestes termos, determina-se, ao abrigo do disposto no n.º 3 do artigo 1.º do [
 
 3.º O Fundo de Abastecimento pagará por tonelada de amoníaco consumido na produção de adubos para o continente e Regiões Autónomas dos Açores e da Madeira os seguintes acertos de subsídio:
 
-a) 1292$10 por tonelada, à Quimigal - Química de Portugal, E. P., até ao limite de 44950 t;
+a) 1292$10 por tonelada, à QUIMIGAL - Química de Portugal, E. P., até ao limite de 44950 t;
 
-b) 866$20 por tonelada, à PGP - Petroquímica e Gás de Portugal, E. P., até ao limite de 120068,2 t.
+b) 1123$60 por tonelada, à PGP - Petroquímica e Gás de Portugal, E. P., até ao limite de 120068,2 t.
+
+> Alterado pelo/a [Despacho Normativo n.º 63/85](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1985-179872), publicado em 1985-07-30.
 
 4.º O Fundo de Abastecimento pagará por tonelada de adubo vendido na campanha de 1982-1983, para o continente e Regiões Autónomas dos Açores e da Madeira, os acertos de subsídio constantes do quadro anexo a este despacho.
 
