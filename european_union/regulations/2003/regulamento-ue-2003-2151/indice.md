@@ -4,7 +4,7 @@
 
 [Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — ▼C1](artigo-0002.md)
 
 [ANEXO I — VOCABULÁRIO COMUM PARA OS CONTRATOS PÚBLICOS (CPV)](anexo-i/anexo.md)
 

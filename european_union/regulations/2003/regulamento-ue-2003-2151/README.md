@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-12-17 | Regulamento (CE) n.° 2151/2003 da Comissão de 16 de Dezembro de 2003 |
+| 2003-12-20 | leis-portugal (ato por identificar) |
