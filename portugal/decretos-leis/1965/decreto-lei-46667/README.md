@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-11-24 | Decreto-Lei n.º 46667 |
+| 1967-04-28 | leis-portugal (ato por identificar) |
