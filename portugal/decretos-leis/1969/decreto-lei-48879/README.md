@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-02-22 | Decreto-Lei n.º 48879 |
+| 1971-11-22 | Decreto-Lei n.º 515/71 |
