@@ -1,0 +1,3 @@
+###### Artigo 3° — Obrigações específicas relativas à exportação de substâncias inventariadas enumeradas na categoria 3
+
+Sem prejuízo de obrigações mais específicas a determinar com base em acordos com os países em causa, as exportações de substâncias inventariadas enumeradas na categoria 3 estão sujeitas ao disposto no artigo 4° do regulamento de base, sempre que se destinem a um operador estabelecido num país incluído no anexo III do presente regulamento no que se refere à substância em causa, nos termos do n° 2 do artigo 5oA do regulamento de base, e não haja lugar à autorização geral individual dada nos termos do n° 3 desse artigo.

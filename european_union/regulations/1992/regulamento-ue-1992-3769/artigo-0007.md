@@ -1,0 +1,11 @@
+###### Artigo 7°
+
+O presente regulamento entra em vigor em 1 de Janeiro de 1993.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 21 de Dezembro de 1992. Pela Comissão
+
+Christiane SCRIVENER
+
+Membro da Comissão

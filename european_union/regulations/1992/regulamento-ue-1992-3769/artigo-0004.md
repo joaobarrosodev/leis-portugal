@@ -1,0 +1,9 @@
+###### Artigo 4° — Modelo de autorização de exportação
+
+1. O formulário da autorização de exportação prevista no artigo 4° do regulamento de base deve corresponder ao modelo que constitui o anexo IV do presente regulamento. O formulário deve ser utilizado em conformidade com as prescrições estabelecidas para o efeito, podendo ser impresso numa ou em várias das línguas oficiais da Comunidade. As autorizações de exportação são emitidas numa dessas línguas, devendo obedecer às disposições do direito interno do Estado de exportação; caso sejam emitidas à mão, devem ser preenchidas a tinta e com letra de imprensa.
+
+2. O modelo de autorização deve ser emitido em formato A4, sendo revestido duma impressão de fundo guilhochado que torna visíveis as falsificações por meios mecânicos ou químicos.
+
+3. Os Estados-membros podem imprimir directamente os formulários da autorização de exportação ou confiar essa tarefa a impressores devidamente aprovados. Nesta última hipótese, sobre cada formulário da autorização de exportação deve ser feita referência à aprovação do Estado membro. O formulário da autorização de exportação deve conter a indicação do nome e do endereço da impressora ou dum símbolo que permita identificá-la. O formulário deve ainda conter um número de série, impresso ou não, destinado a individualizá-lo.
+
+4. O formulário da autorização é emitido em três exemplares numerados de 1 a 3: o n° 1 destina-se à autoridade que emitiu a autorização, o n° 2 acompanha as mercadorias para ser apresentado na estância aduaneira em que é feita a declaração de exportação e na estância aduaneira de saída do território aduaneiro da Comunidade das substâncias inventariadas e o n° 3 destina-se ao operador a quem a autorização foi concedida. Podem ser previstos exemplares suplementares se for necessário.
