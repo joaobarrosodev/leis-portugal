@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-09-11 | Lei n.º 150/99 |
 | 2000-05-01 | Lei n.º 176-A/99 |
 | 2001-01-01 | Lei n.º 30-C/2000 |
+| 2002-01-01 | Lei n.º 109-B/2001 e mais 1 ato |

@@ -104,21 +104,23 @@
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
-[Artigo 31.º — Garantias dos contribuintes](anexo-i/artigo-0032.md)
+[Artigo 32.º — Garantias dos contribuintes](anexo-i/artigo-0032.md)
 
-[Artigo 32.º — Matérias não reguladas](anexo-i/artigo-0033.md)
+[Artigo 31.º — Sociedade de capitais](anexo-i/artigo-0031.md)
 
-[Artigo 33.º — Restituição do imposto](anexo-i/artigo-0034.md)
+[Artigo 33.º — Juros compensatórios e indemnizatórios](anexo-i/artigo-0033.md)
 
-[Artigo 34.º — Compensação do imposto](anexo-i/artigo-0035.md)
+[Artigo 34.º — Compensação do imposto](anexo-i/artigo-0034.md)
+
+[Artigo 35.º — Compensação do imposto](anexo-i/artigo-0035.md)
 
 ### Capítulo IX — Disposições diversas
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 176-A/99 - Diário da República n.º 302/1999, 1º Suplemento, Série I-A de 1999-12-30](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), em vigor a partir de 2000-05-01
 
-[Artigo 35.º — Assinatura de documentos](anexo-i/artigo-0036.md)
+[Artigo 36.º — Assinatura de documentos](anexo-i/artigo-0036.md)
 
-[Artigo 36.º — Envio pelo correio](anexo-i/artigo-0037.md)
+[Artigo 37.º — Envio pelo correio](anexo-i/artigo-0037.md)
 
 [Anexo II — Tabela Geral do Imposto do Selo](anexo-ii/anexo.md)
 
