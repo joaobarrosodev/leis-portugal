@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-02-08 | Resolução do Conselho de Ministros n.º 6/99 |
+| 2001-08-15 | Resolução do Conselho de Ministros n.º 109/2001 |

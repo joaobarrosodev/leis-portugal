@@ -48,7 +48,9 @@ m) Preparar a elaboração e divulgação do livro A Segurança Começa em Nós,
 
 6 - O chefe do projecto é nomeado por despacho do Ministro da Administração Interna.
 
-7 - O chefe do projecto é equiparado, para efeitos remuneratórios, a director de serviços.
+7 - O chefe do projecto é equiparado, para efeitos remuneratórios, incluindo a percepção de despesas de representação, a director de serviços.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 109/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-2001-522210), publicado em 2001-08-10.
 
 8 - Para a execução do disposto no n.º 5, podem ser nomeados, em regime de comissão de serviço, requisitados ou destacados, funcionários da administração pública, central, regional e local ou das forças de segurança, podendo ainda, nos termos do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, quando as circunstâncias o aconselhem, haver recurso a contratos de prestação de serviços e a contratos individuais de trabalho, a termo certo, os quais caducarão automaticamente com a extinção da estrutura do projecto.
 
