@@ -1,0 +1,3 @@
+###### Artigo 1.º
+
+A admissão de professores civis para a regência de cadeiras e aulas práticas de carácter académico da Escola Naval, com excepção dos casos previstos no artigo 7.º, é feita, com carácter provisório, por contrato com a duração de dois anos, prorrogável por igual período de tempo mediante despacho do Ministro da Marinha sob proposta do director e 1.º comandante, ouvido o conselho escolar. Findo o segundo período do contrato, é a nomeação convertida em definitiva, se assim for proposto pelo director e 1.º comandante, com base em voto favorável de pelo menos dois terços dos professores efectivos reunidos em conselho escolar.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-10-14 | Decreto-Lei n.º 45304 |
+| 1981-12-30 | leis-portugal (ato por identificar) |
