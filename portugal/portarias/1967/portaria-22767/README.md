@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-07-05 | Portaria n.º 22767 |
+| 1992-04-08 | leis-portugal (ato por identificar) |
