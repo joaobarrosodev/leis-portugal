@@ -1,9 +1,13 @@
-###### Artigo 6.º — Composição
+###### Artigo 6.º — Conselho de patronos
 
-Sem prejuízo da estrutura que vier a ser definida no diploma a que se refere o artigo anterior, a Escola dispõe de um conselho de patronos, constituído por cinco elementos, designados da seguinte forma:
+O conselho de patronos é constituído por cinco elementos designados da seguinte forma:
 
 a) Um pelo Ministro dos Negócios Estrangeiros;
 
 b) Dois pelo Ministro da Educação;
 
-c) Dois pela cooperativa Escola Portuguesa de Maputo - Cooperativa de Ensino, C. R. L.
+c) Um representante da Comunidade Portuguesa em Moçambique, indicado pelo Ministro dos Negócios Estrangeiros;
+
+d) Um representante da Associação de Pais dos Alunos da Escola ou de quem os represente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 120/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2004-270809), em vigor a partir de 2004-05-26

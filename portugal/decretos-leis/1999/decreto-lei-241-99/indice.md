@@ -14,15 +14,19 @@
 
 [Artigo 5.º — Estrutura orgânica](artigo-0005.md)
 
+[Artigo 5.º-A — Órgãos](artigo-0005-a.md)
+
 ### Capítulo II — Conselho de patronos
 
-[Artigo 6.º — Composição](artigo-0006.md)
+[Artigo 6.º — Conselho de patronos](artigo-0006.md)
 
 [Artigo 7.º — Competências](artigo-0007.md)
 
 [Artigo 8.º — Funcionamento e mandato](artigo-0008.md)
 
 [Artigo 9.º — Direitos](artigo-0009.md)
+
+[Artigo 9.º-A — Conselho directivo](artigo-0009-a.md)
 
 ### Capítulo III — Gestão financeira e patrimonial
 
@@ -67,3 +71,5 @@
 [Artigo 24.º — Apoio à comissão instaladora](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)

@@ -15,3 +15,5 @@ e) Proceder à avaliação do pessoal docente e não docente;
 f) Convocar e dirigir as reuniões da comissão instaladora.
 
 2 - O presidente pode delegar em qualquer dos vogais da comissão instaladora a competência para a prática de actos previstos no número anterior, com excepção dos previstos nas alíneas a), b) e f).
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 120/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2004-270809), em vigor a partir de 2004-05-26
