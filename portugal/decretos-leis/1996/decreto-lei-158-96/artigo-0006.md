@@ -4,8 +4,8 @@
 
 a) Conselho Superior de Finanças (CSF);
 
-b) Conselho de Directores-Gerais (CDGMF);
-
-c) Defensor do Contribuinte (DC).
+b) Conselho de Directores-Gerais (CDG).
 
 2 - A composição, competências e modo de funcionamento dos órgãos referidos no número anterior são os definidos no presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 21/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-1999-180473), publicado em 1999-01-28.

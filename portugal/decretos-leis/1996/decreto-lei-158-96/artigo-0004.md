@@ -6,7 +6,7 @@ a) Secretaria-Geral;
 
 b) Inspecção-Geral de Finanças;
 
-c) Instituto de Informática;
+c) (Revogada.)
 
 d) Direcção-Geral de Estudos e Previsão;
 
@@ -25,3 +25,5 @@ j) Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduanei
 l) Direcção-Geral do Tesouro;
 
 m) Direcção-Geral do Património.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 21/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-1999-180473), publicado em 1999-01-28.

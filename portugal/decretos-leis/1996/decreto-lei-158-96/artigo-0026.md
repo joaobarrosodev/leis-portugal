@@ -16,7 +16,7 @@ e) Pronunciar-se sobre a reestruturação do Ministério e coordenar a respectiv
 
 f) Pronunciar-se sobre outras questões que o Ministro das Finanças decida colocar.
 
-3 - Fazem parte do Conselho de Directores-Gerais todos os directores-gerais e responsáveis de categoria equivalente do Ministério das Finanças.
+3 - Fazem parte do Conselho de Directores-Gerais todos os directores-gerais e os responsáveis de categoria equivalente do Ministério das Finanças, bem como os presidentes das entidades referidas no artigo 10.º
 
 4 - O Conselho de Directores-Gerais é presidido pelo Ministro das Finanças ou pelo secretário de Estado em quem este delegar e é secretariado pelo secretário-geral ou, na sua falta, pelo director-geral mais antigo.
 
@@ -31,3 +31,5 @@ f) Pronunciar-se sobre outras questões que o Ministro das Finanças decida colo
 9 - O Conselho reúne ordinariamente uma vez por mês, com ordem de trabalhos prefixada, podendo ser convocado extraordinariamente pelo Ministro das Finanças, sempre que este o entenda necessário.
 
 10 - O apoio administrativo ao Conselho será assegurado pela Secretaria-Geral.
+
+> Alterado pelo/a [Decreto-Lei n.º 21/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-1999-180473), publicado em 1999-01-28.
