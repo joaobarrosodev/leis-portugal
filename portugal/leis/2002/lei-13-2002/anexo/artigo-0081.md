@@ -4,7 +4,7 @@ Compete ao secretário do Conselho:
 
 a) Orientar e dirigir os serviços da secretaria, sob a superintendência do presidente e conforme o regulamento interno;
 
-b) Submeter a despacho do presidente os assuntos da sua competência e os que justifiquem a convocação do Concelho;
+b) Submeter a despacho do presidente os assuntos da sua competência e os que justifiquem a convenção do Conselho;
 
 c) Propor ao presidente a elaboração de instruções de execução permanente;
 
@@ -21,3 +21,5 @@ h) Promover a recolha junto de quaisquer entidades de informações ou outros el
 i) Dar posse ou receber a declaração de aceitação do cargo quanto aos funcionários ao serviço do Conselho;
 
 j) Exercer as demais funções que lhe sejam deferidas por lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14/2002 - Diário da República n.º 67/2002, Série I-A de 2002-03-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-2002-263682), produz efeitos a partir de 2003-02-19

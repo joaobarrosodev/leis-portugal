@@ -40,4 +40,6 @@ s) Elaborar um relatório anual sobre o estado dos serviços;
 
 t) Exercer as demais funções que lhe sejam atribuídas por lei.
 
-2 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e para presidir às sessões do pleno da secção e, no secretário do Tribunal, a competência para a correcção dos processos.
+2 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e para presidir às sessões do pleno da secção e, no secretário do Tribunal, a competência para a correição dos processos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19

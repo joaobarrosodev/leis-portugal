@@ -6,7 +6,7 @@ a) Representar o Tribunal e assegurar as relações deste com os demais órgãos
 
 b) Dirigir o Tribunal, superintender nos seus serviços e assegurar o seu funcionamento normal, emitindo as ordens de serviço que tenha por necessárias;
 
-c) Nomear, no âmbito do contencioso administrativo, os árbitros que, segundo a lei de arbitragem voluntária, são designados pelo presidente do tribunal de relação;
+c) Nomear, no âmbito do contencioso administrativo, os árbitros que, segundo a lei de arbitragem voluntária, são designados pelo presidente do tribunal da relação;
 
 d) Propor ao Conselho Superior dos Tribunais Administrativos e Fiscais os critérios que devem presidir à distribuição, no respeito pelo princípio do juiz natural;
 
@@ -43,3 +43,7 @@ t) Exercer as demais funções que lhe sejam atribuídas por lei.
 2 - O Presidente é apoiado administrativamente por um secretário pessoal, nos termos a fixar em diploma complementar.
 
 3 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e no secretário do Tribunal a competência para a correição dos processos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14/2002 - Diário da República n.º 67/2002, Série I-A de 2002-03-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-2002-263682), produz efeitos a partir de 2003-02-19

@@ -8,6 +8,8 @@ b) Necessidade pontual de reforço do número de juízes no tribunal para acorre
 
 2 - Cabe ao Conselho Superior dos Tribunais Administrativos e Fiscais efectuar a gestão da bolsa de juízes.
 
-3 - O destacamento é feito por período certo a fixar pelo Conselho, renovável enquanto se verifique a necessidade que o ditou, podendo cessar antes do prazo ou da sua renovação a requerimento do interessado ou em consequência de aplicação de pena disciplinar de suspensão ou superior.
+3 - O destacamento é feito por período certo a fixar pelo Conselho, renovável enquanto se verifique a necessidade que o ditou, podendo cessar antes do prazo ou da sua renovação, a requerimento do interessado ou em consequência de aplicação de pena disciplinar de suspensão ou superior.
 
 4 - À matéria do presente artigo é aplicável, com as devidas adaptações, o disposto no domínio da organização e funcionamento dos tribunais judiciais.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14/2002 - Diário da República n.º 67/2002, Série I-A de 2002-03-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-2002-263682), produz efeitos a partir de 2003-02-19

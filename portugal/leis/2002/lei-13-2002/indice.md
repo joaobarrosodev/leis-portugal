@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DOS TRIBUNAIS ADMINISTRATIVOS E FISCAIS
 
 ## Título I — Tribunais administrativos e fiscais

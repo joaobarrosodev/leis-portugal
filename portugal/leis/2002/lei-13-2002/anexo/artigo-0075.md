@@ -12,8 +12,10 @@ c) Quatro juízes eleitos pelos seus pares, de harmonia com o princípio da repr
 
 3 - O mandato dos membros eleitos para o Conselho é de quatro anos, só podendo haver lugar a uma reeleição.
 
-4 - A eleição dos juízes a que se refere a alínea c) do n.º 1 abrange dois juízes suplentes, que substituirão os respectivos titulares nas suas ausências, faltas ou impedimentos.
+4 - A eleição dos juízes a que se refere a alínea c) do n.º 1 abrange dois juízes suplentes, que substituem os respectivos titulares nas suas ausências, faltas ou impedimentos.
 
 5 - Para a eleição dos juízes referidos na alínea c) do n.º 1 têm capacidade eleitoral activa todos os juízes que prestem serviço na jurisdição administrativa e fiscal e capacidade eleitoral passiva só os que nele se encontrem providos a título definitivo ou em comissão de serviço.
 
 6 - Quando necessidades de funcionamento o exijam, o Conselho pode afectar, em exclusivo, ao seu serviço um ou mais dos seus membros referidos na alínea c) do n.º 1, designando para substituir cada um deles, no tribunal respectivo, um juiz auxiliar.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2002-303196), produz efeitos a partir de 2003-02-19
