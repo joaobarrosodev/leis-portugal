@@ -100,7 +100,9 @@ xx) TMDA - tráfego médio diário anual;
 
 zz) VAL - significa o valor actualizado líquido acumulado, apurado nos termos e para os efeitos do disposto no artigo 13 do Contrato de Concessão;
 
-aaa) VAL Máximo - significa o VAL a partir do qual, nos termos do artigo 13 do Contrato de Concessão, se dá o termo da Concessão ((euro) 924531722).
+aaa) VAL Máximo - significa o VAL a partir do qual, nos termos do artigo 13.º do contrato de concessão, se dá o termo da concessão ((euro) 917390085).
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 32/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/32-2005-606286), publicado em 2005-02-22.
 
 1.2 - Os termos definidos no número anterior no singular poderão ser utilizados no plural, e vice-versa, com a correspondente alteração do respectivo significado, salvo se do contexto resultar claramente o inverso.
 

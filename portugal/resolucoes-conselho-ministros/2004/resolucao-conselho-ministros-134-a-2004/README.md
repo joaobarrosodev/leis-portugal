@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-09-16 | Resolução do Conselho de Ministros n.º 134-A/2004 |
+| 2005-02-27 | Resolução do Conselho de Ministros n.º 32/2005 |
