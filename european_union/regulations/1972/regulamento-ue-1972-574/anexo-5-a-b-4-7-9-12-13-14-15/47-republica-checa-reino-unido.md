@@ -1,0 +1,3 @@
+### 47. REPÚBLICA CHECA-REINO UNIDO
+
+Nenhuma.

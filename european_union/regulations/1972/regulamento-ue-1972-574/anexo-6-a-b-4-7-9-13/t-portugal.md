@@ -1,0 +1,3 @@
+### T. PORTUGAL
+
+Pagamento directo.

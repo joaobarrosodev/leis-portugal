@@ -1,0 +1,3 @@
+### 43. REPÚBLICA CHECA-ESLOVÉNIA
+
+Nenhuma.

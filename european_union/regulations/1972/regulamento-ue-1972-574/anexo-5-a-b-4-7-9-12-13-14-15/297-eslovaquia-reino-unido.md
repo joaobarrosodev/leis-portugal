@@ -1,0 +1,3 @@
+### 297. ESLOVÁQUIA-REINO UNIDO
+
+Nenhuma.

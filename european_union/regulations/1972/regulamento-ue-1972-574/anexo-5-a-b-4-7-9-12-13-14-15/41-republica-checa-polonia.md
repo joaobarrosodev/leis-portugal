@@ -1,0 +1,3 @@
+### 41. REPÚBLICA CHECA-POLÓNIA
+
+Nenhuma.

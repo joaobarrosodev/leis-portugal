@@ -1,0 +1,3 @@
+### 42. REPÚBLICA CHECA-PORTUGAL
+
+Sem objecto.

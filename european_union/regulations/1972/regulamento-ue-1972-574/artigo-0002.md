@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Modelos de formulários — informações sobre as legislações — Guias
 
-1. Os modelos de certificados, atestados, declarações, pedidos e outros documentos necessários à aplicação do Regulamento e do Regulamento de execução são estabelecidos pela Comissão Administrativa.
+1. Os modelos de documentos necessários à aplicação do regulamento e do regulamento de execução serão estabelecidos pela Comissão Administrativa.
 
-Dois Estados-membros ou as respectivas autoridades competentes podem adoptar, de comum acordo e após parecer da Comissão Administrativa, modelos simplificados nas suas relações recíprocas.
+Estes documentos podem ser transmitidos entre as instituições através de formulários em papel ou sob outra forma, ou por meio de serviços telemáticos sob a forma de mensagens electrónicas normalizadas, nos termos do título VI A. O intercâmbio de informações por meio de serviços telemáticos ficará sujeito ao acordo das autoridades competentes ou dos órgãos designados pelas autoridades competentes do Estado-Membro expedidor e do Estado-Membro destinatário.
 
 2. A Comissão Administrativa pode recolher, para às autoridades competentes de cada Estado-membro, informações sobre as disposições das legislações nacionais compreendidas no âmbito de aplicação do Regulamento.
 

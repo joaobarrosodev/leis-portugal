@@ -1,5 +1,5 @@
-###### Artigo 117.º — Tratamento electrónico da informação
+###### Artigo 117.º — Tratamento da informação
 
-1. Um ou mais Estados-membros ou as respectivas autoridades competentes podem, após parecer da Comissão Administrativa, adaptar ao tratamento electrónico da informação os modelos de certificados, atestados, declarações, pedidos e outros documentos, bem como as operações e métodos de transmissão dos dados previstos para a aplicação do Regulamento e do Regulamento de execução.
+1. A Comissão Administrativa, com base nos estudos e nas propostas da Comissão Técnica prevista no artigo 117.ºC do regulamento de execução, adaptará às novas técnicas de tratamento da informação os modelos de documentos, bem como as vias e os procedimentos de transmissão dos dados previstos para a aplicação do regulamento e do regulamento de execução.
 
-2. A Comissão Administrativa promoverá os estudos necessários tendo em vista generalizar e unificar as fórmulas de adaptação resultantes do disposto no n.o 1, quando o desenvolvimento do tratamento electrónico da informação nos Estados-membros o permitir.
+2. A Comissão Administrativa adoptará as medidas necessárias para assegurar a aplicação geral desses modelos, vias e procedimentos de transmissão adaptados, tendo em conta a evolução das novas técnicas de tratamento da informação em cada Estado-membro.

@@ -1,0 +1,3 @@
+### 33. REPÚBLICA CHECA-CHIPRE
+
+Nenhuma.
