@@ -17,3 +17,5 @@ No uso da autorização legislativa concedida pelo artigo 1.º da Lei n.º 52/90
 > Alterado pelo/a Artigo 76.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 72.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
+
+> Alterado pelo/a Artigo 79.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, Suplemento n.º 2, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

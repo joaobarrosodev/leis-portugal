@@ -1,14 +1,16 @@
 ###### Artigo 1.º
 
-1 - Às empresas que até 31 de Dezembro de 2004 se reorganizarem em resultado de actos de concentração ou de acordos de cooperação podem ser concedidos os seguintes benefícios:
+1 - Às empresas que exerçam, directamente e a título principal, uma actividade económica de natureza agrícola, comercial, industrial ou de prestação de serviços e que, até 31 de Dezembro de 2006, se reorganizarem, em resultado de actos de concentração ou de acordos de cooperação, podem ser concedidos os seguintes benefícios:
 
-a) Isenção de sisa relativa à transmissão de imóveis necessários à concentração ou à cooperação;
+a) Isenção de imposto municipal sobre as transmissões onerosas de imóveis relativamente aos imóveis, não destinados a habitação, necessários à concentração ou à cooperação;
 
-b) Isenção de imposto do selo relativamente à transmissão de imóveis ou à constituição, aumento de capital ou do activo de uma sociedade de capitais necessários à concentração ou à cooperação.
+b) Isenção de imposto do selo relativamente à transmissão dos imóveis referidos na alínea a) ou à constituição, aumento de capital ou do activo de uma sociedade de capitais necessários à concentração ou à cooperação;
 
-c) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos pela prática de todos os actos inseridos no processo de reorganização.
+c) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos pela prática dos actos inseridos nos processos de concentração ou de cooperação.
 
-2 - O regime previsto no presente diploma é aplicável aos actos de concentração ou acordos de cooperação que envolvam empresas com sede, direcção efectiva ou domicílio em território português, noutro Estado da União Europeia ou, ainda, num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, com excepção das entidades domiciliadas em território sujeito a um regime fiscal privilegiado definido por portaria do Ministro das Finanças.
+2 - O regime previsto no presente diploma é aplicável aos actos de concentração ou aos acordos de cooperação que envolvam empresas com sede, direcção efectiva ou domicílio em território português, noutro Estado da União Europeia ou, ainda, no Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, com excepção das entidades domiciliadas em território sujeito a um regime fiscal privilegiado definido por portaria do Ministro das Finanças e da Administração Pública.
+
+> Alterado pelo/a Artigo 39.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, Suplemento n.º 2, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
 
