@@ -24,6 +24,8 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 ## ESTATUTOS
 
 ### Capítulo I — Firma, duração, sede e objecto
