@@ -6,7 +6,9 @@ Despesa:
 
 Transporte do cereal ... $071
 
-Parte do encargo do saco e arredondamento ... $0066
+Parte do encargo do saco o arredondamento ... $0066
+
+> Alterado pelo/a [Portaria n.º 22010](https://diariodarepublica.pt/dr/detalhe/portaria/22010-1966-472746), publicado em 1966-05-20.
 
 Taxa de moagem ... $389
 
@@ -14,11 +16,13 @@ Taxa de moagem ... $389
 
 Receita:
 
-0,700 kg de farinha para incorporação, a 3$10/kg ... 2$17
+0,630 kg de farinha para incorporação a 3$1992/quilograma ... 2$0155
 
-0,150 kg de farinha forrageira, a 1$85/kg ... $2775
+0,220 kg de farinha forrageira a 2$20/quilograma ... $484
 
-0,150 kg de germe de milho, a 2$4606 ... $3691
+0,150 kg de gérmen a 2$114 02/quilograma ... $3171
+
+> Alterado pelo/a [Portaria n.º 22010](https://diariodarepublica.pt/dr/detalhe/portaria/22010-1966-472746), publicado em 1966-05-20.
 
 ... 2$8166
 
