@@ -21,3 +21,5 @@
 10 - Quando as circunstâncias o exigirem, o director-geral pode determinar, por despacho, que o arquivo central e as conservatórias do registo civil funcionem, temporariamente, em regime de turnos, desde as 8 às 20 horas, para execução de serviços de expedição de certidões e documentos análogos.
 
 11 - O serviço de turno nas conservatórias do registo civil e no arquivo central deve ser organizado por forma que a prestação de serviço pelos funcionários não exceda o número de horas regulamentares.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 145/85 - Diário da República n.º 105/1985, Série I de 1985-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-1985-152365), em vigor a partir de 1985-05-13
