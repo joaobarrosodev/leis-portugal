@@ -5,3 +5,5 @@
 2 - As decisões da comissão não admitem recurso e vinculam apenas a entidade gestora do fundo.
 
 3 - O fundo de garantia que tenha pago qualquer indemnização fica sub-rogado nos direitos do lesado e tem direito ao reembolso das despesas do processo.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

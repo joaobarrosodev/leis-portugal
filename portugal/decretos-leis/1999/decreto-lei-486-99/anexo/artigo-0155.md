@@ -21,3 +21,7 @@ h) Requisitos a que devem obedecer os valores mobiliários que integram a contra
 i) Deveres de informação a cargo das pessoas que beneficiam de derrogação quanto à obrigatoriedade de lançamento de oferta pública de aquisição;
 
 j) Taxas devidas à CMVM pelo registo da oferta ou da recolha de intenções de investimento e pela aprovação de publicidade.
+
+l) Deveres de informação para a distribuição através de oferta pública dos valores mobiliários a que se refere a alínea g) do artigo 1.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

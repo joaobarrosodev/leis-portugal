@@ -2,13 +2,7 @@
 
 1 - A CMVM, através de regulamento, define as regras a que devem obedecer as operações realizadas pelos intermediários financeiros por conta própria, bem como os termos e prazos da comunicação dessas operações à CMVM, tendo especialmente em vista detectar conflitos de interesses e actuações susceptíveis de pôr em risco a regularidade de funcionamento, a transparência e a credibilidade do mercado.
 
-2 - Relativamente às operações de fomento de mercado, a CMVM, através de regulamento, define, nomeadamente:
-
-a) As regras a que ficam sujeitas as ofertas;
-
-b) Os limites de variação de preços;
-
-c) A informação a prestar à CMVM e ao mercado.
+2 - Relativamente às operações de fomento de mercado e de estabilização de preços a CMVM, através de regulamento, define nomeadamente a informação a prestar, à CMVM e ao mercado, pelas entidades referidas no n.º 2 do artigo 348.º e na alínea a) do artigo 349.º
 
 3 - Relativamente às actividades de estabilização de preços, a CMVM, através de regulamento, define, nomeadamente:
 
@@ -25,3 +19,5 @@ b) A exigibilidade de caução em operações realizadas fora de mercado regulam
 c) As regras de registo dos valores mobiliários emprestados e de contabilidade das operações;
 
 d) A informação a prestar pelos intermediários financeiros à CMVM e ao mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

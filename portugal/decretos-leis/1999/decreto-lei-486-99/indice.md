@@ -450,6 +450,8 @@
 
 [Artigo 163.º — Frustração de admissão à negociação](anexo/artigo-0163.md)
 
+[Artigo 163.º-A — Idioma](anexo/artigo-0163-a.md)
+
 #### Secção II — Recolha de intenções de investimento
 
 [Artigo 164.º — Admissibilidade](anexo/artigo-0164.md)
@@ -631,6 +633,8 @@
 [Artigo 236.º — Exigibilidade](anexo/artigo-0236.md)
 
 [Artigo 237.º — Reconhecimento mútuo e cooperação](anexo/artigo-0237.md)
+
+[Artigo 237.º-A — Idioma](anexo/artigo-0237-a.md)
 
 [Artigo 238.º — Conteúdo do prospecto](anexo/artigo-0238.md)
 

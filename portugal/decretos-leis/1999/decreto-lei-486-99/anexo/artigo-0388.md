@@ -10,10 +10,12 @@ c) Entre (Euro) 2500 e (Euro) 250000, quando sejam qualificadas como menos grave
 
 2 - As contra-ordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação como à violação de deveres consagrados em outras leis e sua regulamentação, que digam respeito às seguintes matérias:
 
-a) Valores mobiliários ou outros instrumentos financeiros, ofertas públicas relativas a valores mobiliários, mercados de valores mobiliários ou outros instrumentos financeiros, sistemas de liquidação ou intermediação financeira;
+a) Valores mobiliários ou outros instrumentos financeiros, ofertas públicas relativas a valores mobiliários, mercados de valores mobiliários ou de outros instrumentos financeiros, sistemas de liquidação ou intermediação financeira, sociedades de capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco;
 
 b) Entidades gestoras de mercados de valores mobiliários ou outros instrumentos financeiros, de sistemas de liquidação, de sistemas centralizados de valores mobiliários ou sociedades gestoras de participações sociais nestas entidades.
 
 3 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
 4 - Considera-se como não divulgada a informação cuja divulgação não tenha sido efectuada através dos meios adequados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

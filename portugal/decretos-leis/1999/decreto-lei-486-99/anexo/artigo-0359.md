@@ -2,7 +2,7 @@
 
 1 - No âmbito das actividades relativas a valores mobiliários, estão sujeitas à supervisão da CMVM, sem prejuízo da competência atribuída a outras autoridades, as seguintes entidades:
 
-a) Entidades gestoras de mercados, de sistemas de liquidação e de sistemas centralizados de valores mobiliários;
+a) Entidades gestoras de mercados, de sistemas de liquidação, de sistemas centralizados de valores mobiliários e as entidades a que se refere a alínea c) do n.º 2 do artigo 268.º;
 
 b) Intermediários financeiros e consultores autónomos;
 
@@ -19,3 +19,5 @@ g) Outras pessoas que exerçam, a título principal ou acessório, actividades r
 2 - As pessoas ou entidades que exerçam actividades de carácter transnacional ficam sujeitas à supervisão da CMVM sempre que essas actividades tenham alguma conexão relevante com mercados, operações ou valores mobiliários sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

@@ -20,7 +20,7 @@ h) Limites à assunção de responsabilidades pelas entidades gestoras de mercad
 
 2 - Em relação aos mercados de bolsa e a outros mercados regulamentados, compete à CMVM, sob proposta ou com audiência prévia da entidade gestora do mercado em causa, estabelecer através de regulamento:
 
-a) Requisitos de admissão à negociação de valores mobiliários e respectivo processo, bem como critérios de dispensa de prospecto;
+a) Critérios de dispensa do prospecto;
 
 b) Regras de cada tipo de operação de bolsa;
 
@@ -31,3 +31,5 @@ d) Termos da constituição, controlo e execução extrajudicial das cauções a
 e) Publicações obrigatórias no boletim da bolsa.
 
 3 - Os regulamentos da CMVM não prejudicam o poder conferido pelo artigo 201.º à entidade gestora para a elaboração de regras do mercado, dentro dos limites da lei e dos regulamentos aplicáveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

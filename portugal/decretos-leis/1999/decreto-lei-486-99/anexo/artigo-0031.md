@@ -10,8 +10,10 @@ c) As fundações que tenham por fim a protecção dos investidores em valores m
 
 2 - A sentença condenatória deve indicar a entidade encarregada da recepção e gestão das indemnizações devidas a titulares não individualmente identificados, recaindo a designação, conforme as circunstâncias, em fundo de garantia, associação de defesa dos investidores ou um ou vários titulares de indemnização identificados na acção.
 
-3 - As indemnizações que não sejam pagas em consequência de prescrição ou de impossibilidade de identificação dos respectivos titulares revertem para o fundo de garantia relacionado com a actividade em que se insere o facto gerador da indemnização.
+3 - As indemnizações que não sejam pagas em consequência de prescrição ou de impossibilidade de identificação dos respectivos titulares revertem para:
 
-> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+a) O fundo de garantia relacionado com a actividade em que se insere o facto gerador da indemnização;
 
-> Nota: [Artigo 11.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+b) Não existindo o fundo de garantia referido na alínea anterior, o sistema de indemnização dos investidores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

@@ -13,3 +13,7 @@ d) A informação semestral a prestar quando o primeiro exercício económico da
 e) A obrigatoriedade de prestar informação trimestral, em termos similares aos exigidos nos artigos anteriores;
 
 f) A organização, pelas entidades gestoras dos mercados, de sistemas de informação, acessíveis ao público, contendo dados actualizados relativos a cada um dos emitentes dos valores mobiliários admitidos à negociação.
+
+g) Deveres de informação para a admissão à negociação dos valores mobiliários a que se refere a alínea g) do artigo 1.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

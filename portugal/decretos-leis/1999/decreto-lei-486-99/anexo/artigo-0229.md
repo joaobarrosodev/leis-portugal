@@ -1,6 +1,6 @@
 ###### Artigo 229.º — Admissão de obrigações à negociação
 
-1 - Só podem ser admitidas à negociação obrigações representativas de empréstimo obrigacionista ou de alguma das suas séries cujo montante seja igual ou superior a (Euro) 500000.
+1 - Só podem ser admitidas à negociação obrigações representativas de empréstimo obrigacionista ou de alguma das suas séries cujo montante seja igual ou superior a (euro) 200000.
 
 2 - A admissão de obrigações convertíveis em acções ou com direito de subscrição de acções depende de prévia ou simultânea admissão das acções a que conferem direito ou de acções pertencentes à mesma categoria.
 
@@ -25,5 +25,7 @@ e) Emitidas por pessoas colectivas internacionais de carácter público e por in
 7 - Quando o considerar necessário para a defesa dos investidores, a CMVM pode, através de regulamento, exigir notação de risco para as entidades que solicitem a admissão de obrigações à negociação.
 
 8 - Na admissão à negociação de obrigações nas circunstâncias referidas no n.º 6 do artigo 227.º, o emitente não é obrigado a acompanhar os documentos de prestação de contas de opinião de auditor, excepto se nas últimas contas anuais apresentadas o auditor tenha concluído no sentido de impossibilidade de emissão de opinião, ou emitido opinião adversa ou com reservas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 107/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2003-553421), em vigor a partir de 2003-06-09
