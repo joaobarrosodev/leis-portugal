@@ -1,0 +1,5 @@
+###### Artigo 17.º
+
+1. Os Estados-Membros velarão por que as batatas de semente comercializadas ao abrigo da presente directiva quer obrigatória, quer facultativamente, não sejam sujeitas, no que se refere às suas características, disposições relativas ao exame, marcação e fecho, a quaisquer restrições de comercialização diferentes das estabelecidas na presente directiva ou em qualquer outra directiva.
+
+2. A Comissão, actuando de acordo com o procedimento referido no n.o 2 do artigo 25.o, autorizará, em relação à comercialização de batata de semente na totalidade ou em partes do território de um ou mais Estados-Membros, que sejam adoptadas disposições mais rigorosas que as previstas nos anexos I e II contra organismos prejudiciais que não existam nessas regiões ou se mostrem especialmente nocivos para as culturas nessas mesmas regiões. Quando existir ameaça iminente de introdução ou propagação desses organismos prejudiciais, podem ser tomadas disposições pelo Estado-Membro interessado desde a apresentação do seu pedido até à tomada de posição definitiva da Comissão sobre essa questão.
