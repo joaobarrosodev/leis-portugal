@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Denominação, sede, objecto, regime jurídico e regime de exploração
