@@ -10,12 +10,12 @@ c) Se referir a uma característica ou valor específicos de uma forma que trans
 
 d) Por força da sua similaridade com uma denominação comercial bem conhecida, diferente de uma marca registada ou de uma denominação varietal, sugira que a variedade é uma outra variedade ou transmita uma falsa impressão sobre a identidade do requerente, da pessoa responsável pela manutenção da variedade ou do reprodutor;
 
-e) Consista em, ou contenha: i) Comparativos ou superlativos; ii) O nome botânico, ou parte do nome botânico, de um género ou espécie do reino vegetal; iii) O nome vulgar de um género ou espécie do reino vegetal pertencente quer ao grupo de espécies de plantas agrícolas quer ao de espécies de plantas hortícolas a que a variedade pertence; ou iv) O nome de uma pessoa singular ou colectiva, ou uma referência a esse nome, de forma a transmitir uma falsa impressão quanto à identidade do requerente, da pessoa responsável pela manutenção da variedade ou do reprodutor.
+e) Consista em, ou contenha:
 
 i) Comparativos ou superlativos;
 
-ii) O nome botânico, ou parte do nome botânico, de um género ou espécie do reino vegetal;
+ii) O nome botânico ou o nome vulgar da espécie, pertencente quer ao grupo de espécies de plantas agrícolas quer ao de espécies de plantas hortícolas a que a variedade pertence;
 
-iii) O nome vulgar de um género ou espécie do reino vegetal pertencente quer ao grupo de espécies de plantas agrícolas quer ao de espécies de plantas hortícolas a que a variedade pertence; ou
+iv) O nome de uma pessoa singular ou colectiva, ou uma referência a esse nome, de forma a transmitir uma falsa impressão quanto à identidade do requerente, da pessoa responsável pela manutenção da variedade ou do reprodutor;
 
-iv) O nome de uma pessoa singular ou colectiva, ou uma referência a esse nome, de forma a transmitir uma falsa impressão quanto à identidade do requerente, da pessoa responsável pela manutenção da variedade ou do reprodutor.
+f) Inclui uma denominação geográfica que provavelmente iria induzir o público em erro quanto às características ou valor da variedade.
