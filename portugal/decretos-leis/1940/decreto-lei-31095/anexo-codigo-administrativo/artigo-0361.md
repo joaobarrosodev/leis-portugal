@@ -15,3 +15,5 @@ Poderão fazer-se independentemente de concurso público:
 6.º Os contratos de fornecimento de energia eléctrica, mas só quando assim fôr determinado pelo Govêrno, sob proposta da entidade que superintender nos serviços de electrificação nacional, com fundamento na necessidade de coordenação dos elementos de electrificação geral do País.
 
 § único. Os contratos de fornecimento a que se refere o n.º 1.º dêste artigo só poderão ser adjudicados precedendo consulta a três fornecedores, pelo menos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 390/82 - Diário da República n.º 216/1982, Série I de 1982-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/390-1982-375830)

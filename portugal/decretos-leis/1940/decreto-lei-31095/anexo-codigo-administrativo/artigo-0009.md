@@ -14,4 +14,6 @@ A criação de novas freguesias deverá ser requerida pela maioria absoluta dos 
 
 § 2.º Nenhuma proposta ou projecto do lei sôbre criação de novas freguesias terá seguimento na Assemblea Nacional sem que tenham sido observadas as disposições dêste artigo.
 
+> Revogado pelo/a Artigo 17.º do/a [Lei n.º 11/82 - Diário da República n.º 125/1982, Série I de 1982-06-02](https://diariodarepublica.pt/dr/detalhe/lei/11-1982-391832)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

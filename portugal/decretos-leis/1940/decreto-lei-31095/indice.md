@@ -80,7 +80,7 @@
 
 [Artigo 11.º](anexo-codigo-administrativo/artigo-0011.md)
 
-[Artigo 12.º — É da competência do Governo, ouvidos o governador civil e a junta distrital respectivos:](anexo-codigo-administrativo/artigo-0012.md)
+[Artigo 12.º](anexo-codigo-administrativo/artigo-0012.md)
 
 ## Título II — Do concelho
 

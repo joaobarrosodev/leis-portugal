@@ -16,6 +16,10 @@ Competem aos administradores de bairro, sob a imediata direcção e inspecção 
 
 Da sentença cabe recurso para o auditor administrativo, o qual será processado como agravo, devendo a sentença do auditor ser proferida no prazo de quinze dias. Desta decisão não haverá recurso.
 
+> Nota: [Resolução n.º 14/78 - Diário da República n.º 25/1978, Série I de 1978-01-30](https://diariodarepublica.pt/dr/detalhe/resolucao/14-1978-448772) A Resolução n.º 14/78, de 30 de janeiro, declara com força obrigatória geral a inconstitucionalidade das normas constantes no n.º 4 e do § único do artigo 109.º do Código Administrativo.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 8/81 - Diário da República n.º 135/1981, Série I de 1981-06-15](https://diariodarepublica.pt/dr/detalhe/lei/8-1981-578974)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 38343 - Diário do Governo n.º 150/1951, Série I de 1951-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38343-1951-582832)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

@@ -11,3 +11,5 @@ As deliberações dos corpos administrativos que tiverem por objecto conceder a 
 4.º Em todos os contratos de concessão deve ser previsto o direito de resgaste pela entidade concedente ou pelo Estado, a partir, pelo menos, do décimo ano de exploração.
 
 § único. A concessão dos serviços de distribuïção de energia eléctrica poderá fazer-se, independentemente de concurso público, nos mesmos termos previstos para os contratos de fornecimento de energia eléctrica e ocorrendo as mesmas circunstâncias.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 390/82 - Diário da República n.º 216/1982, Série I de 1982-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/390-1982-375830)

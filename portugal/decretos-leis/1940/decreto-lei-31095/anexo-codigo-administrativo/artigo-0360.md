@@ -18,6 +18,8 @@ As obras serão de preferência feitas por empreitada e, em todos os casos, prec
 
 § 3.º Não poderão fazer-se desdobramentos de trabalhos da mesma obra cujo valor, no conjunto, atinja verba superior à fixada no n.º 1.º do § 1.º deste artigo.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 390/82 - Diário da República n.º 216/1982, Série I de 1982-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/390-1982-375830)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 164/75 - Diário do Governo n.º 74/1975, Série I de 1975-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1975-161502), em vigor a partir de 1975-03-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
