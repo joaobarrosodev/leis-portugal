@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Entrada em vigor
 
-O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+(Revogado.)
 
 Presidência do Conselho de Ministros, 17 de Setembro de 1998.
 
