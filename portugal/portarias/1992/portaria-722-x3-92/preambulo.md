@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Turquel, município de Alcobaça, com uma área de 1920 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Turquel, município de Alcobaça, com a área de 1838,25 ha.
+
+> Alterado pelo/a [Portaria n.º 737/97](https://diariodarepublica.pt/dr/detalhe/portaria/737-1997-193410), publicado em 1997-08-25.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 737/97](https://diariodarepublica.pt/dr/detalhe/portaria/737-1997-193410), publicado em 1997-08-25.
 
 2.º Pelo presente diploma é concessionada, pelo período de 18 anos, à Associação de Caça e Pesca de Turquel (registo na Direcção-Geral das Florestas n.º 3.1958.91), com sede na Rua do Outeiro, 11, Turquel, Alcobaça, a zona de caça associativa de Turquel (parte oeste da freguesia) (processo n.º 1079 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 7 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00820083.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/195b00/43934393.pdf)
