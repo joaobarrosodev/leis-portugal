@@ -8,4 +8,6 @@
 
 4 - Compete à comissão liquidatária assegurar a continuidade da actividade da SILOPOR, S. A., até à data da sua efectiva extinção.
 
+> Reposto em Vigor pelo/a Artigo 11.º do/a [Decreto-Lei n.º 250/2002 - Diário da República n.º 269/2002, Série I-A de 2002-11-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2002-450618), em vigor a partir de 2002-11-22
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 242-A/2001 - Diário da República n.º 202/2001, 2º Suplemento, Série I-A de 2001-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-a-2001-534588), em vigor a partir de 2001-09-01
