@@ -1,0 +1,3 @@
+###### Artigo 40.º — Apresentação dos pedidos, declarações ou recursos
+
+Os pedidos, declarações ou recursos que deveriam ser apresentados, nos termos da legislação de um Estado Contratante, num determinado prazo, a uma autoridade, instituição ou órgão jurisdicional desse Estado são admissíveis se forem apresentados no mesmo prazo a uma autoridade, instituição ou órgão jurisdicional correspondente do outro Estado. Neste caso, a autoridade, instituição ou órgão jurisdicional que tenha recebido o pedido, declaração ou recurso transmite-o sem demora à autoridade, instituição ou órgão jurisdicional competente do primeiro Estado.
