@@ -4,7 +4,9 @@ Considerando que, atentos os termos daquela lei, o [Decreto-Lei n.º 105/93](htt
 
 Considerando a proposta do conselho de administração da RNIP - Rodoviária Nacional - Investimentos e Participações, S. A., baseada nos relatórios dos seus consultores, o parecer da Secção Especializada do Conselho Nacional do Mercado de Valores Mobiliários e o parecer da Comissão de Acompanhamento das Reprivatizações relativamente aos referidos documentos;
 
-Considerando a competência atribuída ao Conselho de Ministros pelo artigo 12.º do [Decreto-Lei n.º 105/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1993-682991), de 7 de Abril:
+Considerando a competência atribuída ao Conselho de Ministros pelo artigo 7.º do [Decreto-Lei n.º 105/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1993-682991), de 7 de Abril:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 128/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/128-1993-225421), publicado em 1993-06-30.
 
 Nos termos das alíneas d) e g) do artigo 202.º da Constituição, o Conselho de Ministros resolveu:
 
