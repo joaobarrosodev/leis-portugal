@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Pessoal
 
-O Centro dispõe de quadro de pessoal próprio, aprovado por portaria conjunta dos Ministros das Finanças e do Planeamento e da Administração do Território.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.

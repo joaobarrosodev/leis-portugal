@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Conselho de administração
 
-O conselho de administração é composto por um presidente e dois vogais, equiparados, para todos os efeitos legais, a, respectivamente, director-geral e subdirector-geral.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.

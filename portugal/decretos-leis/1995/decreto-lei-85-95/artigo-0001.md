@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Centro Científico e Cultural de Macau
 
-É criado o Centro Científico e Cultural de Macau, adiante designado por Centro, pessoa colectiva de direito público, dotado de autonomia administrativa e financeira, no âmbito do Ministério do Planeamento e da Administração do Território.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.

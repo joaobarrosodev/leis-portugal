@@ -1,9 +1,5 @@
 ###### Artigo 13.º — Competência
 
-À comissão de fiscalização compete velar pelo cumprimento das normas legais e regulamentares aplicáveis ao Centro e, especialmente:
+(Revogado.)
 
-a) Emitir parecer sobre as contas do Centro;
-
-b) Acompanhar a gestão e administração do Centro;
-
-c) Pronunciar-se sobre matérias que lhe sejam submetidas pelo conselho de administração.
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.

@@ -1,9 +1,5 @@
 ###### Artigo 6.º — Órgãos
 
-São órgãos do Centro:
+(Revogado.)
 
-a) O conselho de administração;
-
-b) O conselho consultivo;
-
-c) A comissão de fiscalização.
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.

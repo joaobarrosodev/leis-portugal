@@ -1,8 +1,8 @@
 ###### Artigo 25.º — Articulação com o departamento governamental
 
-responsável pela área da cultura
+(Revogado.)
 
-As atribuições cometidas ao Centro nas alíneas c) e e) do n.º 2 do artigo 3.º do presente diploma são exercidas em coordenação com o departamento responsável pela área da cultura.
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.
 
 Visto e aprovado em Conselho de Ministros de 23 de Fevereiro de 1995. - Aníbal António Cavaco Silva - Eduardo de Almeida Catroga - José Manuel de Morais Briosa e Gala - Luís Francisco Valente de Oliveira - Luís Manuel Gonçalves Marques Mendes.
 

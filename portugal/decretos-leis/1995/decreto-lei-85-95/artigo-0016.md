@@ -1,7 +1,5 @@
 ###### Artigo 16.º — Despesas
 
-Constituem despesas do Centro:
+(Revogado.)
 
-a) Os encargos inerentes ao seu funcionamento, nomeadamente com o pessoal, a aquisição de bens e serviços, as transferências e as despesas correntes e de capital;
-
-b) Outros encargos resultantes da actividade de protecção e salvaguarda do património cultural que atesta a presença dos Portugueses em Macau e no Oriente.
+> Revogado pelo/a [Decreto-Lei n.º 496/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1999-684846), publicado em 1999-11-18.
