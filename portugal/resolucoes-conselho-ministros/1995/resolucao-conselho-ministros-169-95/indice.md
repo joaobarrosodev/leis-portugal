@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Regime](artigo-0003.md)
 
-[Artigo 4.º — Prazo de vigência](artigo-0004.md)
+[Artigo 4.º — Revisão](artigo-0004.md)
 
 [Artigo 5.º — Composição](artigo-0005.md)
 
@@ -110,11 +110,11 @@
 
 [Artigo 45.º — Grau de risco de incêndio](artigo-0045.md)
 
-#### SECÇÃO VII — Unidades operativas de planeamento e gestão
+#### SECÇÃO VII — Espaços culturais
 
 [Artigo 46.º — Caracterização](artigo-0046.md)
 
-#### SECÇÃO VIII — Espaços culturais
+#### SECÇÃO VIII — Unidades operativas de planeamento e gestão
 
 [Artigo 47.º — Caracterização](artigo-0047.md)
 

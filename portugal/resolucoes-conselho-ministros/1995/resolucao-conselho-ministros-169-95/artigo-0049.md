@@ -1,31 +1,11 @@
 ###### Artigo 49.º — Cedências de terreno
 
-1 - Quando da emissão do alvará de loteamento, o proprietário e os demais titulares de direitos reais sobre o prédio a lotear cedem gratuitamente à Câmara Municipal parcelas de terreno para espaços verdes públicos e de utilização colectiva, infra-estruturas, designadamente arruamentos viários e pedonais, estacionamento e equipamentos públicos, que, de acordo com a operação de loteamento, devam integrar o domínio público.
+1 - O dimensionamento das parcelas a ceder para espaços verdes e de utilização colectiva, previstas em operações de loteamento ou planos municipais de ordenamento do território, deverá observar o disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro.
 
-2 - São as seguintes as áreas de cedência obrigatórias:
+2 - O dimensionamento das parcelas a ceder para equipamento, previstos em operações de loteamento ou planos municipais de ordenamento do território, deverá observar o disposto na [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389), de 22 de Dezembro.
 
-a) Áreas de arruamentos e estacionamentos públicos;
+3 - Caso não se justifique a localização de qualquer equipamento, não haverá lugar a cedência de parcelas para esse fim, ficando, no entanto, o proprietário obrigado a pagar ao município uma compensação, em numerário ou espécie, nos termos definidos em regulamento municipal.
 
-b) Espaços verdes públicos e de utilização colectiva;
+4 - Se a área a ceder para equipamento for inferior a 500 m2 e não se verificar a hipótese de associação a outra cedência prevista para os terrenos contíguos, a mesma deverá ser substituída por compensação, a estabelecer de acordo com o previsto no número anterior.
 
-c) Áreas para equipamentos públicos.
-
-3 - O valor das cedências para espaços verdes públicos e de utilização colectiva é de:
-
-a) 0,3 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 1, nos espaços industriais e nos espaços para fins turísticos;
-
-b) 0,2 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 2;
-
-c) 0,1 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 3.
-
-4 - O valor das cedências para equipamentos públicos é de:
-
-a) 0,3 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 1, nos espaços industriais e nos espaços de desenvolvimento turístico;
-
-b) 0,2 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 2;
-
-c) 0,1 m2 por cada metro quadrado de área bruta de construção, nos espaços urbanos de tipo 3.
-
-5 - Se o prédio ou parcela a lotear já estiver servido pelas infra-estruturas necessárias ou não se justificar a localização de qualquer equipamento público, não há lugar a cedências para esse fim, ficando, no entanto, o proprietário obrigado a pagar à Câmara Municipal uma compensação em numerário ou espécie.
-
-6 - A fórmula que traduzirá em numerário ou espécie será definida em regulamento aprovado pela Assembleia Municipal.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 28/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-1999-534624), publicado em 1999-04-22.
