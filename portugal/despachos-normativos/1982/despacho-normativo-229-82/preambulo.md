@@ -18,7 +18,9 @@ a) Número mecanográfico, constituído por 6 algarismos, seguido de um dígito 
 
 b) Nome do docente;
 
-c) Datas em que o docente atingirá 5, 11 ou 18 anos de serviço contável para efeitos de fases;
+c) Datas em que o docente atingirá 5, 11 ou 17 anos de serviço contável para efeitos de fases e ainda as datas em que o docente atinge a 5.ª ou 6.ª fase, após 4 anos de bom e efectivo serviço docente prestado na fase imediatamente anterior.
+
+> Alterado pelo/a [Despacho Normativo n.º 79/86](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/79-1986-219076), publicado em 1986-08-30.
 
 d) Bonificações de tempo de serviço que influenciaram as datas referidas na alínea anterior;
 
