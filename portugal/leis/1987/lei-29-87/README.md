@@ -1,0 +1,16 @@
+# Lei n.º 29/87
+
+Estatuto dos Eleitos Locais
+
+- Identificador: `pt:dre:419455:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1987-69738277)
+- Registo no leis-portugal: `data/portugal/leis/1987/lei-29-87.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1987-06-30 | Lei n.º 29/87 |
