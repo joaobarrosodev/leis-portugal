@@ -12,4 +12,6 @@ d) Avaliar se deficiências eventualmente existentes são corrigíveis e identif
 
 2 - As aptidões devem, tanto quanto possível, ser examinadas e avaliadas isoladamente, com o objectivo de evitar a contaminação das avaliações entre si.
 
-3 - Nos casos em que o avaliado seja classificado de Insuficiente ou de Muito bom em qualquer das aptidões ou desempenhos, a avaliação deve ser acompanhada de juízo ampliativo, devidamente fundamentado.
+3 - Nos casos em que o avaliado seja classificado de Insuficiente em qualquer das aptidões ou desempenhos, a avaliação deve ser acompanhada de juízo ampliativo, devidamente fundamentado.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1380/2002 - Diário da República n.º 245/2002, Série I-B de 2002-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/1380-2002-431599), em vigor a partir de 2002-10-28

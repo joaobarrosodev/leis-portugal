@@ -12,7 +12,7 @@ d) Elementos biográficos do avaliado;
 
 e) Base de observação para a avaliação;
 
-f) Classificação e descrição genérica das aptidões e desempenhos avaliados;
+f) Classificação das aptidões e desempenhos avaliados;
 
 g) Opinião geral do primeiro avaliador sobre o avaliado;
 
@@ -35,3 +35,5 @@ m) Informação dos órgãos de gestão do pessoal.
 5 - Os modelos dos impressos a que alude o número anterior são aprovados por despacho do CEMA.
 
 6 - Nos casos indicados no n.º 3 do artigo 18.º, o juízo ampliativo deve ser anexado ao impresso de avaliação individual.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1380/2002 - Diário da República n.º 245/2002, Série I-B de 2002-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/1380-2002-431599), em vigor a partir de 2002-10-28

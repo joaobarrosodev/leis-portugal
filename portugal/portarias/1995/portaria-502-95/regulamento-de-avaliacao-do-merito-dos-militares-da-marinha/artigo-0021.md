@@ -1,15 +1,11 @@
 ###### Artigo 21.º — Notificação
 
-1 - Das avaliações individuais é, obrigatoriamente, dado conhecimento ao militar avaliado, sempre que:
+1 - A avaliação individual e os juízos ampliativos que a envolvem, caso existam, são obrigatoriamente comunicados ao interessado.
 
-a) As avaliações individuais sejam desfavoráveis nos termos do artigo anterior;
+2 - Para efeitos do número anterior, compete:
 
-b) Das avaliações conste referência, parecer ou juízo significativamente favorável ou quando o militar for classificado de Muito bom;
+a) Ao primeiro avaliador dar conhecimento ao militar avaliado, que assinará no impresso de avaliação individual;
 
-c) O avaliado expressamente o requeira.
+b) Ao director do Serviço de Pessoal ou, por sua delegação, aos chefes das competentes repartições da DSP dar conhecimento ao avaliado das respectivas avaliações individuais, sempre que este expressamente o requeira.
 
-2 - Para efeitos do disposto no número anterior, compete:
-
-a) Ao primeiro avaliador, dar conhecimento ao militar avaliado, que assinará, das opiniões expressas no impresso de avaliação individual, nas situações referidas nos n.os 1 e 2 do artigo anterior e na alínea b) do n.º 1 do presente artigo;
-
-b) Ao director do Serviço de Pessoal ou por sua delegação aos chefes das competentes repartições da DSP, dar conhecimento ao avaliado, que assinará, do relatório a que se refere o n.º 4 do artigo anterior e assegurar o acesso às respectivas avaliações individuais nas circunstâncias indicadas na alínea c) do n.º 1.
+> Alterado pelo/a 1.º do/a [Portaria n.º 1380/2002 - Diário da República n.º 245/2002, Série I-B de 2002-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/1380-2002-431599), em vigor a partir de 2002-10-28

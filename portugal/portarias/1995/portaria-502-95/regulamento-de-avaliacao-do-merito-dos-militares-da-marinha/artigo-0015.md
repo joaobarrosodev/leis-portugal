@@ -54,4 +54,6 @@ b) Valor agregado.
 
 8 - As aptidões são sumariamente caracterizadas no anexo A ao presente Regulamento, do qual faz parte integrante, definindo-se, para cada uma, o nível de Insuficiente.
 
-9 - Nas avaliações individuais extraordinárias dos militares em RV, RC ou SEN, por motivo de admissão noutra forma de prestação de serviço ou de passagem à reserva de disponibilidade e licenciamento, devem obrigatoriamente ser apreciadas e classificadas as aptidões indicadas nas alíneas c) e d) do n.º 2, na alínea c) do n.º 3, nas alíneas a), b) e d) do n.º 4 e nas alíneas a) e b) do n.º 5.
+9 - Nas avaliações individuais extraordinárias dos militares em RV, RC ou SEN, por motivo de admissão noutra forma de prestação de serviço ou de passagem à reserva de disponibilidade, devem obrigatoriamente ser apreciadas e classificadas as aptidões indicadas nas alíneas c) e d) do n.º 2, c) do n.º 3, a), b) e d) do n.º 4 e a) e b) do n.º 5.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1380/2002 - Diário da República n.º 245/2002, Série I-B de 2002-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/1380-2002-431599), em vigor a partir de 2002-10-28

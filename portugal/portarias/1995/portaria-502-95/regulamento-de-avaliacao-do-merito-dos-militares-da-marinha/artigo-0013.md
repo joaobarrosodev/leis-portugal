@@ -12,10 +12,12 @@ d) Quando determinado pelo comandante, director ou chefe da unidade ou organismo
 
 2 - A avaliação extraordinária tem lugar ainda para os militares em serviço efectivo normal (SEN), RV e RC:
 
-a) Para efeitos de promoção;
+a) Quando requeiram a admissão noutra forma de prestação de serviço;
 
-b) Quando requeiram a admissão noutra forma de prestação de serviço;
+b) No final da sua permanência em serviço efectivo e antes de passarem à reserva de disponibilidade.
 
-c) No final da sua permanência em serviço efectivo e antes de passarem à reserva de disponibilidade e licenciamento.
+3 - Os militares em serviço efectivo normal (SEN) e RC são igualmente objecto de avaliação extraordinária para efeitos de promoção.
 
-3 - Para além das circunstâncias tipificadas nos n.os 1 e 2 , os militares em RV e RC são ainda sujeitos a avaliação extraordinária para efeitos de prorrogação do RV ou RC, respectivamente.
+4 - Para além das circunstâncias tipificadas nos números anteriores, os militares em RC são sujeitos a avaliação extraordinária para efeitos de prorrogação do contrato.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1380/2002 - Diário da República n.º 245/2002, Série I-B de 2002-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/1380-2002-431599), em vigor a partir de 2002-10-28
