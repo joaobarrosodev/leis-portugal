@@ -60,13 +60,9 @@
 
 [Artigo 22.º — Centro de Informação Científica e Técnica](artigo-0022.md)
 
-[Artigo 23.º](artigo-0023.md)
+[Artigo 23.º — Divisão de Geofísica](artigo-0023.md)
 
-[Divisão de Geofísica](divisao-de-geofisica.md)
-
-[Artigo 24.º](artigo-0024.md)
-
-[Divisão de Sondagens](divisao-de-sondagens.md)
+[Artigo 24.º — Divisão de Sondagens](artigo-0024.md)
 
 ### CAPÍTULO III — Funcionamento
 
@@ -76,7 +72,7 @@
 
 ### CAPÍTULO IV
 
-[Artigo 27.º](artigo-0027.md)
+[Artigo 27.º — Património](artigo-0027.md)
 
 [Artigo 28.º — Receitas](artigo-0028.md)
 

@@ -1,5 +1,7 @@
 ###### Artigo 5.º — Composição
 
-1 - O conselho directivo é constituído por um presidente e três vice-presidentes, nomeados por despacho conjunto do Primeiro-Ministro e do ministro da tutela.
+(Revogado.)
 
-2 - O presidente e vice-presidentes do conselho directivo são equiparados, respectivamente, a director-geral e a subdirectores-gerais para todos os efeitos legais previstos no [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, salvo no que se refere às competências conferidas ao conselho directivo pelo presente diploma.
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 334/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1999-434008), publicado em 1999-08-20.
+
+> Revogado pelo/a [Decreto-Lei n.º 186/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), publicado em 2003-08-20.
