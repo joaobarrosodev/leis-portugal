@@ -8,8 +8,10 @@ M13 e M13a - linha descontínua junto ao limite da faixa de rodagem e linha desc
 
 M14 - linha em ziguezague: significa a proibição de estacionar do lado da faixa de rodagem em que se situa esta linha e em toda a extensão da mesma;
 
-M14a - estacionamento para cargas e descargas: área constituída e delimitada por linhas contínuas de cor amarela; significa a proibição de paragem e estacionamento na área demarcada, excepto para efectuar cargas e descargas.
+M14a - paragem e estacionamento para cargas e descargas: área constituída e delimitada por linhas contínuas de cor amarela; significa a proibição de paragem e estacionamento na área demarcada, excepto para efectuar cargas e descargas.
 
 2 - A proibição imposta pelas marcas M12, M12a, M13 e M13a pode também limitar-se no tempo ou a determinada espécie de veículos, de acordo com as indicações constantes de sinalização vertical.
 
 3 - Para delimitar os lugares destinados ao estacionamento de veículos podem ser utilizadas linhas contínuas ou descontínuas de cor branca, paralelas, perpendiculares ou oblíquas ao eixo da via e definindo espaços com forma de rectângulo ou de paralelogramo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25

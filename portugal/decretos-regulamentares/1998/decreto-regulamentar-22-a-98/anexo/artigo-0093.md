@@ -1,6 +1,6 @@
 ###### Artigo 93.º — Dispositivos complementares
 
-1 - A sinalização temporária deve ser completada com os seguintes dispositivos complementares, representados no quadro XI, em anexo:
+1 - A sinalização temporária deve ser completada com os seguintes dispositivos complementares, representados no quadro XL, em anexo:
 
 ET1 - raquetas de sinalização, a utilizar na regulamentação manual do sentido de circulação, as quais devem ter uma das faces de cor verde e a outra representando o sinal de proibição C1;
 
@@ -35,3 +35,5 @@ ET13 - seta luminosa, a utilizar na sinalização de posição, indicando mudan�
 5 - O pessoal que labora na zona regulada pela sinalização temporária deve utilizar vestuário de alta visibilidade, em cumprimento da legislação em vigor.
 
 6 - Todos os veículos que operam na zona regulada pela sinalização temporária devem ser sinalizados com placas retrorreflectoras e com um ou dois faróis de cor amarela, de acordo com as características previstas nos n.os 20.º e 22.º da Portaria n.º 851/94, de 22 de Setembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25

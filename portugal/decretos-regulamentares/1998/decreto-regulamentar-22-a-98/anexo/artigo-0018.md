@@ -2,13 +2,13 @@
 
 1 - As cores utilizadas nos sinais verticais devem respeitar as coordenadas cromáticas constantes do quadro XIX, em anexo.
 
-2 - Os sinais de selecção e de afectação de vias, bem como os de pré-sinalização, de direcção, de confirmação e os complementares, com excepção das baias e balizas, devem ter cor de fundo de acordo com o quadro XX, em anexo.
+2 - As cores dos sinais de selecção e de afectação de vias, bem como dos de pré-sinalização, de direcção, de confirmação e complementares, com excepção das baias e balizas, são as constantes do quadro XX, em anexo.
 
-3 - Os sinais referidos no número anterior devem obedecer ainda às seguintes características:
+3 - As inscrições e as orlas dos sinais referidos no número anterior devem obedecer às seguintes características:
 
-a) Cor de fundo azul, verde ou vermelha; inscrições e orlas de cor branca;
+a) Sobre fundo azul, verde ou vermelho: inscrições e orlas de cor branca;
 
-b) Cor de fundo branca; inscrições e orlas de cor preta.
+b) Sobre fundo branco: inscrições e orlas de cor preta.
 
 4 - Os sinais de selecção e de afectação de vias, de pré-sinalização, de confirmação e complementares, com excepção das baias e balizas, devem ter cor de fundo correspondente à rede viária em que estão colocados de acordo com o quadro XX, em anexo, entendendo-se, para esse efeito, que:
 
@@ -37,3 +37,5 @@ b) O sinal esteja colocado nas restantes vias e indique localidade servida por i
 11 - Os símbolos utilizados nos sinais de indicação, representados no quadro XXI, em anexo, são de cor preta, inseridos em quadrado de fundo branco, com excepção daqueles cuja cor se indica no referido quadro.
 
 12 - Os destinos associados aos símbolos previstos no quadro XXI podem ser inscritos sobre rectângulo de cor de fundo e inscrições de acordo com o quadro X, em anexo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-10-01 | Decreto Regulamentar n.º 22-A/98 |
+| 2002-08-25 | Decreto Regulamentar n.º 41/2002 |

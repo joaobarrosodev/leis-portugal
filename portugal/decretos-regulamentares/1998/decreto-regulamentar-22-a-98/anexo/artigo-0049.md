@@ -10,4 +10,6 @@ c) Vias de sentido reversível;
 
 d) Vias de trânsito de acesso a portagens;
 
-e) Para permitir a gestão dos fluxos de trânsito ou interrupção de circulação em certas vias ou troços, em situações de alerta ou perigo ou ainda para transmitir aos utentes a interdição ou a obrigação de determinados comportamentos.
+e) Certas vias ou troços, para permitir a gestão dos fluxos de trânsito ou interrupção de circulação em situações de alerta ou de perigo ou ainda para transmitir aos utentes a interdição ou a obrigação de determinados comportamentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25

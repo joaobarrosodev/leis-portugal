@@ -6,7 +6,7 @@ B1 - cedência de passagem: indicação de que o condutor deve ceder passagem a 
 
 B2 - paragem obrigatória no cruzamento ou entroncamento: indicação de que o condutor é obrigado a parar antes de entrar no cruzamento ou entroncamento junto do qual o sinal se encontra colocado e ceder a passagem a todos os veículos que transitem na via em que vai entrar;
 
-B3 - via com prioridade: indicação de que os condutores que circulam na via em que o sinal se encontra colocado têm prioridade de passagem na próxima intersecção;
+B3 - via com prioridade: indicação de que os condutores que circulam na via em que o sinal se encontra colocado têm prioridade de passagem nos sucessivos cruzamentos e entroncamentos;
 
 B4 - fim de via com prioridade: indicação de que a partir do local em que o sinal está colocado a via deixa de ter prioridade;
 
@@ -19,3 +19,5 @@ B7 - aproximação de rotunda: indicação da proximidade de uma praça formada 
 B8 - cruzamento com via sem prioridade: indicação de cruzamento com via em que os condutores que nela transitem devem ceder passagem;
 
 B9a, B9b, B9c e B9d - entroncamento com via sem prioridade: indicação de entroncamento com via em que os condutores que nela transitem devem ceder passagem; os símbolos indicam a configuração do entroncamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25
