@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-05-21 | Resolução do Conselho de Ministros n.º 73/96 |
+| 1996-05-30 | Declaração de Rectificação n.º 10/96 |

@@ -14,7 +14,7 @@ e) No caso de pessoas colectivas, ainda que integrando um agrupamento, documento
 
 f) No caso das entidades a que se refere o n.º 2 do artigo 4.º, e sem prejuízo do disposto na alínea anterior, contas consolidadas do grupo económico a que pertencem relativas ao exercício de 1995, elaboradas nos termos das respectivas disposições legais aplicáveis à consolidação;
 
-g) No caso de instituições de crédito ou de empresas de seguros inseridas em grupos com actimontante de fundos próprios em 31 de Dezembro de 1995, elaborado em termos idênticos ao apresentado à entidade de supervisão bancária do país da respectiva sede;
+g) No caso de instituições de crédito ou de empresas de seguros inseridas em grupos com actividade bancária, documento demonstrativo do montante de fundos próprios em 31 de Dezembro de 1995, elaborado em termos idênticos ao apresentado à entidade de supervisão bancária do país da respectiva sede;
 
 h) No caso de pessoas singulares, declaração de rendimentos dos três últimos anos, relação de bens patrimoniais e, eventualmente, outros elementos que comprovem a capacidade financeira adequada para aquisição das acções a que se propõem;
 
@@ -41,3 +41,5 @@ r) Comprovativo da prestação da caução provisória a que se refere o n.º 1 
 3 - No caso de o concorrente optar pela entrega do instrumento de mandato indicado no número anterior, os actos relativos ao presente concurso podem ser praticados pelo respectivo mandatário.
 
 4 - Os documentos referidos no n.º 1 devem ser rubricados pelos representantes legais do concorrente individual ou pelo mandatário designado nos termos do n.º 2 ou pelo representante comum do agrupamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10/96 - Diário da República n.º 126/1996, Série I-B de 1996-05-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-1996-444769), em vigor a partir de 1996-05-30.
