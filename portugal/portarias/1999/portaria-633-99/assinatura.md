@@ -1,0 +1,1 @@
+Pelo Ministro do Equipamento, do Planeamento e da Administração do Território, José Manuel da Costa Monteiro Consiglieri Pedroso, Secretário de Estado Adjunto do Ministro do Equipamento, do Planeamento e da Administração do Território, em 20 de Julho de 1999.
