@@ -1,10 +1,10 @@
 ###### Artigo 7.º — Validade das licenças
 
-1 - O prazo das licenças é de 10 anos e não é renovável.
+1 - As licenças são inicialmente válidas por cinco anos, renovando-se automaticamente todos os anos, desde que não se verifique o incumprimento das regras estabelecidas no presente diploma e cumprido um nível mínimo de actividade a fixar por portaria do Secretário Regional da Economia.
 
 2 - A contagem dos prazos das licenças inicia-se sempre no dia 1 de Abril.
 
-3 - As licenças caducam imediatamente quando deixem de subsistir os requisitos previstos nas alíneas a) a f) do n.º 3 do artigo 5.º e no artigo 9.º e devem ser cassadas, pela DRT, antes do termo do respectivo prazo e sem direito a indemnização, se:
+3 - As licenças caducam imediatamente quando deixem de subsistir os requisitos previstos nas alíneas a) a f) do n.º 3 do artigo 5.º e no artigo 9.º e devem ser cassadas pela DRT, antes do termo do respectivo prazo e sem direito a indemnização, se:
 
 a) Devido a risco, actual ou potencial, para os cetáceos e ou para a qualidade e imagem do produto turístico, a DRT notificar os titulares da cassação das licenças com a antecedência mínima de um ano;
 
@@ -15,3 +15,5 @@ c) Não forem pagas as taxas devidas;
 d) Os respectivos titulares incorrerem em violação das normas do presente diploma e seus regulamentos.
 
 4 - No caso previsto na alínea a) do número anterior, as taxas pagas pelos titulares são reembolsadas em função do período decorrido desde a emissão até à cassação das licenças.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2004/A - Diário da República n.º 70/2004, Série I-A de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2004-209653), em vigor a partir de 2004-03-24

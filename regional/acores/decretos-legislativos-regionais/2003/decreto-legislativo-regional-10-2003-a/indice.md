@@ -8,7 +8,11 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que faz referência o n.º 1 do artigo 2.º)](anexo-i/anexo.md)
+
+[Anexo II — (republicação a que faz referência o artigo 3.º)](anexo-ii/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
