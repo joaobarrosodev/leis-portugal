@@ -14,56 +14,10 @@ Esta situação, que está em manifesta oposição com os princípios do program
 
 A estabilidade do rendeiro, enquanto não usar do direito de remição, é garantida pela fixação de condições limitadas e taxativas para o despejo por parte do senhorio.
 
-O valor das benfeitorias e da terra é fixado, para efeitos de indemnização ou de remição, por uma comissão arbitral, constituída por um juiz de direito designado pelo Secretário de Estado da Agricultura, que preside, um técnico também designado pelo Secretário de Estado, um representante dos proprietários e outro dos rendeiros.
+O valor das benfeitorias e da terra é fixado, para efeitos de indemnização ou de remição, por uma comissão arbitral, constituída pelo juiz da comarca, que preside e tem voto de desempate, por um técnico designado pelo Secretário de Estado da Agricultura, por um representante dos proprietários e outro dos colonos-rendeiros.
+
+> Retificado pelo/a [Rectificação](https://diariodarepublica.pt/dr/detalhe/rectificacao/1974-309883), publicado em 1974-11-15.
 
 Nestes termos:
 
 Usando da faculdade conferida pelo n.º 1, 3.º, do artigo 16.º da Lei Constitucional n.º 3/74, de 14 de Maio, o Governo Provisório decreta e eu promulgo, para valer como lei, o seguinte:
-
-Artigo 1.º Os casos de arrendamento rural em que as terras foram dadas de arrendamento no estado de incultas ou em mato e se tornaram produtivas mediante o trabalho e investimento do rendeiro regem-se, além do disposto na lei sobre o arrendamento rural, pelas disposições especiais constantes dos artigos seguintes.
-
-Art. 2.º - 1. As benfeitorias feitas pelos rendeiros constituem propriedade destes.
-
-2. Entende-se por benfeitoria, para os efeitos deste diploma, todo e qualquer melhoramento feito pelo rendeiro ou seus sucessores sobre os terrenos incultos ou em mato.
-
-Art. 3.º - 1. Cabe às comissões arbitrais decidir sobre a existência dos factos referidos no artigo 1.º e das benfeitorias e fixar o valor destas.
-
-2. As comissões arbitrais são constituídas por três membros, sendo o presidente o juiz de direito da comarca, outro representante dos proprietários e outro dos colonos-rendeiros, ambos designados pelas respectivas associações, se existirem, ou eleitos em assembleias expressamente convocadas para esse fim pelo Instituto de Reorganização Agrária.
-
-3. Das decisões das comissões arbitrais cabe recurso, com efeito meramente devolutivo, para o tribunal da relação competente, que julga em definitivo.
-
-4. As decisões das comissões arbitrais serão tomadas como base nos meios de prova que as mesmas admitirem como válidos.
-
-5. Os rendeiros estão isentos de quaisquer encargos, quando recorrerem às comissões arbitrais para os efeitos prescritos neste diploma, e não são por eles devidas custas nos recursos interpostos para o tribunal da relação.
-
-Art. 4.º - 1. O senhorio só pode fazer cessar o contrato se o rendeiro não pagar a renda em dois anos seguidos ou se prejudicar gravemente a potencialidade produtiva da terra.
-
-2. Na hipótese da cessação do contrato prevista no número anterior, o rendeiro goza do direito de retenção enquanto não for pago do valor das benfeitorias.
-
-Art. 5.º - 1. O rendeiro tem o direito de remir o contrato, tornando-se dono da terra pelo pagamento do preço que for fixado pela comissão arbitral.
-
-2. Este preço será determinado pelo valor potencial da terra, excluídas as benfeitorias, tendo em conta o estado em que se encontrava a terra no início do contrato.
-
-3. Depositado na Caixa Geral de Depósitos o montante do preço referido no número anterior e paga a respectiva sisa, a comissão arbitral efectuará a transferência, a favor do rendeiro, dos bens remidos.
-
-4. As certidões ou fotocópias notariais da deliberação da comissão referida no número anterior são havidas, para todos os efeitos, como escrituras públicas.
-
-Art. 6.º Ao rendeiro que use do direito facultado no artigo anterior será prestada assistência financeira pelos Fundos de Melhoramentos Agrícolas ou de Reestruturação Fundiária, para pagamento do preço da remição e da sisa.
-
-Art. 7.º - 1. São suspensas as acções de despejo, bem como as acções cíveis cujo objectivo seja o da restituição de terras e aquelas em que se peça a destruição de casas e benfeitorias levadas a efeito pelos rendeiros, de qualquer natureza e em qualquer fase, intentadas contra os rendeiros referidos no artigo 1.º
-
-2. A instância será suspensa com a apresentação de requerimento onde se invoque a existência da situação de arrendamento rural prevista neste diploma.
-
-3. Os processos judiciais assim suspensos transitarão para as comissões arbitrais.
-
-Art. 8.º Os rendeiros que, embora na situação prevista no artigo 1.º, foram judicialmente despejados podem, no prazo de dois anos, requerer à comissão arbitral o regresso às terras, a partir do ano agrícola que então estiver em curso, ou o pagamento das benfeitorias por eles realizadas.
-
-Art. 9.º Constará de portaria do Secretário de Estado da Agricultura o regulamento do processo a seguir pelas comissões arbitrais para a fixação do preço da terra, defesa dos direitos de terceiros, e bem assim do que for necessário à execução do disposto neste decreto-lei.
-
-Art. 10.º Este decreto-lei entra imediatamente em vigor.
-
-Visto e aprovado em Conselho de Ministros. - Vasco dos Santos Gonçalves - Francisco Salgado Zenha - José da Silva Lopes.
-
-Promulgado em 18 de Outubro de 1974, nos termos do n.º 3.º do artigo 10.º da Lei Constitucional n.º 3/74.
-
-O Presidente da República, JOSÉ BAPTISTA PINHEIRO DE AZEVEDO.
