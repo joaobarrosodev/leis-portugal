@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-07-17 | Portaria n.º 413-A/98 |
+| 2004-10-26 | Portaria n.º 533-A/99 e mais 1 ato |

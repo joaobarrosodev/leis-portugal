@@ -62,6 +62,8 @@
 
 [Artigo 27.º — Supranumerários](artigo-0027.md)
 
+[Artigo 27.º-A — Inscrição de estudantes titulares de um curso superior](artigo-0027-a.md)
+
 [Artigo 28.º — Órgão legal e estatutariamente competente](artigo-0028.md)
 
 [Artigo 29.º — Escolas integradas em institutos politécnicos](artigo-0029.md)
