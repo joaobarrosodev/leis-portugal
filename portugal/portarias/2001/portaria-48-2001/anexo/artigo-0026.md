@@ -2,7 +2,7 @@
 
 1 - A decisão das candidaturas compete ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sem prejuízo da faculdade de delegação e subdelegação dessa competência, nos termos do Decreto-Lei n.º 54-A/2000, de 7 de Abril.
 
-2 - As candidaturas serão decididas nos meses de Abril e Outubro, só podendo ser objecto de decisão aquelas que tenham sido apresentadas até ao fim dos meses de Fevereiro e Agosto, respectivamente.
+2 - (Revogado.)
 
 3 - São recusadas as candidaturas que não reúnam todas as condições estabelecidas neste Regulamento, bem como as que não sejam aprovadas, por insuficiência orçamental, em três períodos de decisão consecutivos.
 
@@ -13,3 +13,5 @@
 a) Nível de degradação ambiental da zona onde se pretendem realizar os investimentos;
 
 b) Nível do impacte do projecto de requalificação e adaptação ambiental, medida, nomeadamente, pela importância relativa das explorações agrícolas e das unidades agro-industriais a beneficiar.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1043/2003 - Diário da República n.º 219/2003, Série I-B de 2003-09-22](https://diariodarepublica.pt/dr/detalhe/portaria/1043-2003-499808), em vigor a partir de 2003-09-27.
