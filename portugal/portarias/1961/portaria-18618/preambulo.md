@@ -48,7 +48,9 @@ Os infractores ficarão sujeitos às penalidades previstas nas disposições leg
 
 10.º Os preços referidos nos n.os 8.º e 9.º poderão ser alterados por simples despacho do Secretário de Estado da Agricultura, sob proposta da Direcção-Geral dos Serviços Agrícolas.
 
-11.º A inspecção das culturas para a produção de semente competirá à Estação de Melhoramento de Plantas, que poderá recorrer à colaboração dos organismos produtores da semente-base. A certificação da semente produzida será feita nos termos do que estabelece a [Portaria n.º 16769](https://diariodarepublica.pt/dr/detalhe/portaria/16769-1958-352556), de 17 de Julho de 1958.
+11.º Competirá à Estação de Ensaio de Sementes a inspecção das cultivares para certificação. A certificação de semente produzida será efectuada nos termos da [Portaria n.º 16769](https://diariodarepublica.pt/dr/detalhe/portaria/16769-1958-352556), de 17 de Julho de 1958, e as alterações expressas neste diploma.
+
+> Alterado pelo/a [Portaria n.º 601/75](https://diariodarepublica.pt/dr/detalhe/portaria/601-1975-311823), publicado em 1975-10-11.
 
 12.º Por se reconhecer toda a vantagem em iniciar já em 1961 a produção de híbridos duplos em maior escala, fica a Direcção-Geral dos Serviços Agrícolas, para este ano, autorizada a aceitar inscrições dos produtores sem observância dos prazos legais de inscrição em vigor.
 
