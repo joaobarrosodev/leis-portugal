@@ -13,3 +13,5 @@ Em cada capítulo as despesas serão discriminadas por artigos, com numeração 
 § 2.º Nas despesas com o material devem ser separadamente inscritas as verbas para construções e obras novas, aquisições de utilização permanente, conservação e aproveitamento do material e aquisições de material de consumo corrente, devendo individualizar-se o mais possível as obras a que as verbas se destinem.
 
 § 3.º As despesas de pagamento de serviços e diversos encargos devem ser discriminadas em despesas de higiene, saúde e confôrto, seguros, foros e contribuïções e outr s serviços e encargos, subdividindo-se os respectivos artigos nas alíneas necessárias para suficiente individualização das despesas.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

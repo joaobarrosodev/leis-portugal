@@ -1726,9 +1726,15 @@
 
 ## Parte III — Das finanças locais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ### Capítulo I — Da autonomia financeira dos corpos administrativos
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 668.º](anexo-codigo-administrativo/artigo-0668.md)
 
@@ -1738,6 +1744,8 @@
 
 ### Capítulo II — Da receita e despesa e sua classificação
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 671.º](anexo-codigo-administrativo/artigo-0671.md)
 
 [Artigo 672.º](anexo-codigo-administrativo/artigo-0672.md)
@@ -1745,6 +1753,8 @@
 [Artigo 673.º](anexo-codigo-administrativo/artigo-0673.md)
 
 ### Capítulo III — Do orçamento
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 674.º](anexo-codigo-administrativo/artigo-0674.md)
 
@@ -1769,6 +1779,8 @@
 [Artigo 684.º](anexo-codigo-administrativo/artigo-0684.md)
 
 ### Capítulo IV — Da liquidação e cobrança das receitas
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)
 
@@ -1796,6 +1808,8 @@
 
 ### Capítulo V — Do pagamento das despesas
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 698.º](anexo-codigo-administrativo/artigo-0698.md)
 
 [Artigo 696.º](anexo-codigo-administrativo/artigo-0696.md)
@@ -1806,6 +1820,8 @@
 
 ### Capítulo VI — Da contabilidade e contas de gerência
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 700.º](anexo-codigo-administrativo/artigo-0700.md)
 
 [Artigo 701.º](anexo-codigo-administrativo/artigo-0701.md)
@@ -1814,11 +1830,19 @@
 
 ## Título II — Das finanças municipais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ### Capítulo I — Das receitas
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 #### Secção I — Impostos
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ##### Subsecção I — Impostos directos
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 703.º](anexo-codigo-administrativo/artigo-0703.md)
 
@@ -1844,6 +1868,8 @@
 
 ##### Subsecção II — Impostos indirectos
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 714.º](anexo-codigo-administrativo/artigo-0714.md)
 
 [Artigo 715.º](anexo-codigo-administrativo/artigo-0715.md)
@@ -1860,11 +1886,15 @@
 
 #### Secção II — Rendimentos de bens próprios
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 721.º](anexo-codigo-administrativo/artigo-0721.md)
 
 [Artigo 722.º](anexo-codigo-administrativo/artigo-0722.md)
 
 #### Secção III — Taxas
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 723.º](anexo-codigo-administrativo/artigo-0723.md)
 
@@ -1872,13 +1902,19 @@
 
 #### Secção IV — Multas
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 725.º](anexo-codigo-administrativo/artigo-0725.md)
 
 [Artigo 726.º](anexo-codigo-administrativo/artigo-0726.md)
 
 #### Secção V — Contencioso dos impostos e outros rendimentos municipais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ##### Subsecção I — Tribunais
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 727.º](anexo-codigo-administrativo/artigo-0727.md)
 
@@ -1891,6 +1927,8 @@
 [Artigo 731.º](anexo-codigo-administrativo/artigo-0731.md)
 
 ##### Subsecção II — Reclamações contenciosas
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 732.º](anexo-codigo-administrativo/artigo-0732.md)
 
@@ -1914,6 +1952,8 @@
 
 ##### Subsecção III — Transgressões fiscais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 742.º](anexo-codigo-administrativo/artigo-0742.md)
 
 [Artigo 743.º](anexo-codigo-administrativo/artigo-0743.md)
@@ -1932,6 +1972,8 @@
 
 ### Capítulo II — Das despesas
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 750.º](anexo-codigo-administrativo/artigo-0750.md)
 
 [Artigo 751.º](anexo-codigo-administrativo/artigo-0751.md)
@@ -1947,6 +1989,8 @@
 [Artigo 756.º](anexo-codigo-administrativo/artigo-0756.md)
 
 ### Capítulo III — Do orçamento
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 757.º](anexo-codigo-administrativo/artigo-0757.md)
 
@@ -1966,6 +2010,8 @@
 
 ### Capítulo IV — Da contabilidade municipal
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 [Artigo 765.º](anexo-codigo-administrativo/artigo-0765.md)
 
 [Artigo 766.º](anexo-codigo-administrativo/artigo-0766.md)
@@ -1977,6 +2023,8 @@
 [Artigo 769.º](anexo-codigo-administrativo/artigo-0769.md)
 
 ### Capítulo V — Disposições especiais para as zonas de turismo
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 770.º](anexo-codigo-administrativo/artigo-0770.md)
 
@@ -1994,7 +2042,11 @@
 
 ## Título III — Das finanças paroquiais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ### Capítulo ÚNICO — Das receitas, das despesas, do orçamento e das contas paroquiais
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 777.º](anexo-codigo-administrativo/artigo-0777.md)
 
@@ -2012,9 +2064,13 @@
 
 ## Título IV — Das finanças distritais
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
 
 ### Capítulo ÚNICO — Das receitas, das despesas, do orçamento e das contas distritais
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
 
@@ -2032,7 +2088,11 @@
 
 ## Título V — Dos cofres dos governos civis
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 ### Capítulo ÚNICO — Das receitas, despesas e administração
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
 
 [Artigo 790.º](anexo-codigo-administrativo/artigo-0790.md)
 

@@ -8,6 +8,8 @@ Nas execuções por dívidas aos corpos administrativos servirão de juízes os 
 
 § 3.º Aos escrivães e oficiais de diligências que no final de cada trimestre se apure terem recebido de emolumentos importância total inferior a 900$00 e 450$00, respectivamente, ou, no caso de os lugares serem exercidos em regime de acumulação, 650$00 e 350$00, respectivamente, abonará a câmara as quantias necessárias para perfazer esses mínimos trimestrais.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 30/70 - Diário do Governo n.º 13/1970, Série I de 1970-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236), em vigor a partir de 1970-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

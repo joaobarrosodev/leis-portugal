@@ -1,7 +1,5 @@
 ###### Artigo 734.º
 
-Os interessados podem reclamar com qualquer fundamento, designadamente os seguintes:
-
 1.º Inexistência ou cessação dos factos tributários;
 
 2.º Êrro na determinação da matéria colectável e do seu valor;
@@ -19,3 +17,5 @@ Os interessados podem reclamar com qualquer fundamento, designadamente os seguin
 8.º Incompetência do funcionário que fez a liquidação.
 
 § único. Quando se invoque a ilegalidade do imposto, taxa ou rendimento e haja recurso pendente nos tribunais do contencioso administrativo, sobrestar-se-á no julgamento da reclamação até definitivo julgamento do recurso.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

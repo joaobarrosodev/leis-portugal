@@ -7,3 +7,5 @@ As taxas dos impostos indirectos deverão ser fixadas em escudos ou centavos por
 § 2.º Não poderá exceder 3 por cento do valor do género a taxa lançada sôbre arroz, açúcar, azeite de 1 a 5 graus, azeitonas curtidas, banha, bacalhau, batatas, café, carnes verdes, fumadas e salgadas, carvão, lenha, petróleo, sabão, sal, sardinha, cavala e carapau e queijo de cabra ou de ovelha.
 
 § 3.º A tributação do consumo de vinhos, carnes e leites continua regulada por legislação especial.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

@@ -37,3 +37,5 @@ O imposto de prestação de trabalho, que poderá ser cobrado em dinheiro, corre
 § 5.º O mapa do lançamento do imposto estará patente, durante oito dias, na respectiva secretaria, para os contribuintes o poderem examinar, o que se anunciará por editais.
 
 § 6.º Nos concelhos de Lisboa e do Pôrto não é permitido o lançamento dêste imposto.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

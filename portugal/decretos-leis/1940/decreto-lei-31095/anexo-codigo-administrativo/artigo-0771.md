@@ -25,3 +25,5 @@ São receitas próprias das juntas de turismo:
 § 1.º As receitas enumeradas nos n.os 1.º a 5.º são de carácter ordinário; as do n.º 6.º a 10.º de carácter extraordinário.
 
 § 2.º Do produto das receitas ordinárias entregarão as câmaras nas tesourarias da Fazenda Pública a importância correspondente a 20 por cento, que constituïrá receita do Estado.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

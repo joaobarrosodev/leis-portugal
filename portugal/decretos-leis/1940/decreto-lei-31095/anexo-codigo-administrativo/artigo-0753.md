@@ -11,3 +11,5 @@ As câmaras municipais dotarão obrigatòriamente as obras e melhoramentos das f
 § 4.º As verbas recebidas serão imediatamente depositadas na filial concelhia da Caixa Geral de Depósitos, consignando a cada freguesia o que por direito lhe fôr atribuído. Os levantamentos da Caixa serão efectuados mediante documento, assinado pelo presidente e tesoureiro da junta, na medida dos encargos a saldar.
 
 § 5.º Até 30 de Dezembro de cada ano será, pelo presidente de cada junta de freguesia, entregue na câmara municipal, mediante recibo, uma resenha dos melhoramentos a realizar e dos encargos a saldar no ano imediato com as verbas que lhes hajam de ser distribuídas.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

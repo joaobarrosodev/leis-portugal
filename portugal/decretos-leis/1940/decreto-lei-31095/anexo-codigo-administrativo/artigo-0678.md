@@ -27,3 +27,5 @@ Na organização do orçamento ordinário observar-se-ão as seguintes regras:
 § 1.º Não se consideram incluídos na regra 8.ª dêste artigo os subsídios a receber do Estado para obras determinadas, os quais porém só podem ser inscritos quando no orçamento da despesa se incluam as importâncias que com os referidos melhoramentos devam ser despendidas. A inscrição orçamental será feita em verbas separadas para cada subsídio e obra, não podendo utilizar-se as dotações correspondentes senão à medida que os subsídios sejam concedidos.
 
 § 2.º Quando um corpo administrativo se recuse a inscrever no orçamento, ou a satisfazer, uma despesa obrigatória, será o facto participado à Direcção Geral de Administração Política e Civil para que promova o cumprimento da lei, sob pena de dissolução do mesmo corpo administrativo.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

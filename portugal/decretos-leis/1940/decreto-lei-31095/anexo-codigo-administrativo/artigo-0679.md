@@ -9,3 +9,5 @@ Para o efeito da sua inscrição no orçamento, a importância das receitas ser�
 3.º As receitas cuja variação tenha carácter regular, pela importância da receita efectiva do último ano, corrigida por um coeficiente de aumento ou deminuïção, calculado em face da cobrança dêsse ano e dos dois anteriores.
 
 § único. Em anexo ao orçamento figurarão os cálculos das médias e a justificação dos coeficientes de correcção utilizados para o cômputo das receitas.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

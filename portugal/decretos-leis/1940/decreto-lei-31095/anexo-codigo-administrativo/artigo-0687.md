@@ -9,3 +9,5 @@ A todas as dívidas aos corpos administrativos, por impostos ou quaisquer rendim
 § 3.º Os juros de mora prescrevem pelo lapso de cinco anos.
 
 § 4.º Quando no mesmo documento de cobrança estejam englobadas receitas do Estado e dos corpos administrativos os juros de mora serão liquidados sôbre o total e, no fim de cada mês, divididos proporcionalmente, arredondando-se a parte do Estado para a dezena de centavos imediatamente superior.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

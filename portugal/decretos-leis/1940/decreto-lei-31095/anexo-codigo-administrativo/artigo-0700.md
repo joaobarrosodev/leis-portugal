@@ -11,3 +11,5 @@ As contas serão prestadas por anos económicos.
 § 4.º Na organização das contas deverão observar-se as instruções aprovadas pelo Tribunal de Contas, sendo remetidas à Direcção Geral do mesmo Tribunal ou à entidade que as haja de julgar até 30 de Abril do ano seguinte àquele a que respeitam.
 
 § 5.º Nos casos previstos nos §§ 1.º e 2.º, as respectivas contas serão enviadas ao Tribunal, ou à entidade julgadora, com a conta anual.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

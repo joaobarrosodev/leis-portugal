@@ -17,3 +17,5 @@ Nos concelhos em que existam zonas de turismo ficam igualmente sujeitas ao impos
 § 4.º Os estabelecimentos onde se vendam bebidas ao público e as pastelarias, confeitarias, casas de chá, cafés e leitarias pagarão de imposto de turismo a taxa anual fixa que fôr arbitrada pela câmara, entre 50$00 e 500$00.
 
 § 5.º Estão isentos do imposto de turismo os funcionários do Estado ou administrativos, quando se encontrem na zona por obrigação de serviço público, os membros do corpo diplomático e consular das nações estrangeiras e os portadores de passaporte diplomático ou de missão especial.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

@@ -7,3 +7,5 @@ As juntas de freguesia não podem em caso algum contrair empréstimos, mas é-lh
 § 2.º A derrama será lançada tendo por base os rendimentos da propriedade que tenham servido para a liquidação da contribuïção predial, não podendo exceder 15 por cento das colectas liquidadas para o Estado.
 
 § 3.º A cobrança é feita por uma só vez nos primeiros trinta dias a contar da abertura do cofre, ou nos sessenta dias seguintes com os respectivos juros de mora. Findo êste prazo, será a dívida relaxada para execução nos termos estabelecidos para as receitas municipais.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

@@ -26,4 +26,6 @@ Os corpos administrativos podem elaborar, no decurso do ano económico, orçamen
 
 § 7.º De igual modo, podem ser autorizadas, independentemente de inscrição em orçamento suplementar, as despesas do reembôlso das importâncias pagas por títulos de anulação nas tesourarias da Fazenda Pública e resultantes do pagamento da percentagem devida ao Estado pelo lançamento e cobrança de receitas das autarquias locais feita pelas secções de finanças, bem como do adicional para o Fundo de cadastro, sempre que a previsão orçamental da despesa seja excedida em virtude de se cobrarem receitas superiores às previstas.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

@@ -9,3 +9,5 @@ As despesas dos corpos administrativos são:
 § 1.º São despesas ordinárias todas as de carácter permanente e normal, incluindo os encargos da dívida; são despesas extraordinárias as que hajam de fazer-se com grandes melhoramentos públicos, reparação de prejuízos excepcionais ou para ocorrer a encargos transitórios.
 
 § 2.º São obrigatórias as despesas que resultem do pagamento dos vencimentos aos funcionários e assalariados dos quadros, ou da satisfação de encargos regularmente contraídos, e as demais cuja realização a lei imponha; são facultativas todas as outras.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

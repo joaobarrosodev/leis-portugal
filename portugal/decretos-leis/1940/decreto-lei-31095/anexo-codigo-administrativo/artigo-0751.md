@@ -25,3 +25,5 @@ Serão também satisfeitas obrigatòriamente:
 > Nota: [Decreto-Lei n.º 38/77 - Diário da República n.º 24/1977, Série I de 1977-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1977-138513) São transferidas para o Ministro das Finanças, as competências das câmaras municipais relativas aos serviços de finanças previstas no nº 2 do presente artigo.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 173/73 - Diário do Governo n.º 90/1973, Série I de 1973-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-1973-673810) A partir de 1974, deixa de constituir despesa obrigatória dos concelhos a relativa aos encargos referidos no n.º 7.º do artigo 751.º do Código Administrativo, na base XXXIII da Lei n.º 2120, de 19 de Julho de 1963, e nos artigos 30.º e 34.º do Decreto-Lei n.º 46301, de 27 de Abril de 1965, e cessa a faculdade de lançamento de derramas a que alude a citada base da Lei n.º 2120 e o artigo 18.º do Decreto-Lei n.º 36448, de 1 de Agosto de 1947.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

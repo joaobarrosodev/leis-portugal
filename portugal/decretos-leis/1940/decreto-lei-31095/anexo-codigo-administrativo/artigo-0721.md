@@ -11,3 +11,5 @@ Constituem rendimentos de bens próprios:
 4.º Os juros de depósitos;
 
 5.º Outros rendimentos de natureza análoga.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

@@ -24,6 +24,8 @@ O imposto para o serviço de incêndios destina-se a manter o serviço de preven
 
 § 11.º São aplicáveis ao imposto para o serviço de incêndios directamente cobrado pelas câmaras as disposições do § 5.º do artigo anterior.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 614/71 - Diário do Governo n.º 304/1971, Série I de 1971-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/614-1971-165979), em vigor a partir de 1972-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)

@@ -6,4 +6,6 @@ Os empréstimos dos corpos administrativos, quando não contraídos na Caixa Ger
 
 § 2.º A garantia a que se refere a parte final do parágrafo anterior só pode ser prestada com autorização do Ministro das Finanças.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 614/71 - Diário do Governo n.º 304/1971, Série I de 1971-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/614-1971-165979), em vigor a partir de 1972-01-01

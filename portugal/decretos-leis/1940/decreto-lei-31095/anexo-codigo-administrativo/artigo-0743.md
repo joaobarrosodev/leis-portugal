@@ -9,3 +9,5 @@ Os autos de transgressão só podem ser levantados pelos funcionários municipai
 § 3.º As testemunhas do transgressor deverão ser por êle apresentadas na data marcada para a inquirição.
 
 § 4.º Se o transgressor não pagar nem se defender, será logo condenado e debitada a quantia em dívida ao tesoureiro, para efeito de cobrança coerciva.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

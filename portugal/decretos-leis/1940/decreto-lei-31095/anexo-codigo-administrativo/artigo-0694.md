@@ -7,3 +7,5 @@ As certidões e relações de relaxe serão entregues pelo tesoureiro do corpo a
 § 2.º Nos concelhos fora de Lisboa e Pôrto pertencerão ao chefe da secretaria 50 por cento da importância das taxas e percentagens que lhe forem liquidadas como juiz, revertendo o restante para o respectivo corpo administrativo.
 
 § 3.º O emolumento de §50 referido na alínea b) do artigo 26.º do decreto n.º 7:027-A, de 15 de Outubro de 1920, e o de 20 por cento a que se refere o decreto n.º 10:716, de 27 de Abril de 1925, pertencem integralmente ao corpo administrativo.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

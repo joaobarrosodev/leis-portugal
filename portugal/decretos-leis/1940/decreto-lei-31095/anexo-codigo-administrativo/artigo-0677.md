@@ -7,3 +7,5 @@ A previsão e cômputo das receitas e despesas de cada ano económico constará 
 § 2.º Todas as receitas e despesas serão inscritas pela sua importância total, sem dedução de quaisquer despesas ou receitas a que dêem lugar, inscrevendo-se estas, também pela totalidade, no lugar competente.
 
 § 3.º Existindo serviços autónomos, figurarão no orçamento ordinário as suas receitas e despesas globais, como simples contas de ordem, anexando-se-lhe, porém, os orçamentos próprios dos serviços. Os lucros líquidos que pertençam ao corpo administrativo são levados à receita própria dêste, bem como os encargos de empréstimos por que seja responsável, e, à despesa, os subsídios necessários para preencher os resultados negativos da exploração, se os houver.
+
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01

@@ -16,6 +16,8 @@ A multa aplicável, nos termos do § 4.º do artigo 706.º, às empresas total o
 
 § 5.º O disposto na parte final do corpo deste artigo e nos §§ 1.º, 3.º e 4.º não se aplica relativamente aos contribuintes cuja colecta para o Estado seja, na média dos últimos três anos, igual ou inferior 10000$00.
 
+> Revogado pelo/a Artigo 27.º do/a [Lei n.º 1/79 - Diário da República n.º 1/1979, Série I de 1979-01-02](https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532), em vigor a partir de 1079-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/71 - Diário do Governo n.º 44/1971, Série I de 1971-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1971-446896)
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)
