@@ -1,0 +1,5 @@
+###### Artigo 1.º
+
+1 - O quadro especial de oficiais (QEO), criado pelo [Decreto-Lei n.º 49324](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49324-1969-215517), de 27 de Outubro de 1969, com as alterações introduzidas pelos Decretos-Leis n.os [614/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/614-1970-146500), de 11 de Dezembro, [353/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1973-421424), de 13 de Julho, [686/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/686-1973-195789), de 21 de Outubro, [302/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-1978-328651), de 11 de Outubro, e [557-A/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/557-a-1980-390804), de 2 de Dezembro, mantém-se em progressiva extinção pela continuação do cancelamento de admissões no referido quadro.
+
+2 - À data da entrada em vigor do presente diploma mantêm-se a ordenação dos oficiais do QEO e as respectivas datas de antiguidades e tempos de permanência nos postos.
