@@ -4,7 +4,7 @@
 
 a) Do início de actividade de comerciante individual que adopte firma diferente do seu nome completo ou abreviado, bem como da alteração desta firma ou da mudança de residência para outro concelho;
 
-b) De contrato de sociedade, da alteração da respectiva firma ou objecto, da mudança de sede para concelho diferente ou da fusão, cisão ou transformação de sociedades;
+b) De contrato de sociedade ou de constituição de sociedade anónima europeia, da alteração da respectiva firma ou objecto, da mudança de sede para outro concelho ou da transferência para Portugal da sede de sociedade estrangeira, ou da fusão, cisão ou transformação de sociedades;
 
 c) Da constituição, da alteração da respectiva denominação ou objecto, da mudança da sede para outro concelho ou da fusão, cisão ou transformação de cooperativa;
 
@@ -19,3 +19,5 @@ g) Da denominação de empresário individual não comerciante, da sua alteraç�
 h) Da constituição de associação ou instituição de fundação com personalidade jurídica, bem como da alteração da denominação, do objecto estatutário ou da transferência da sede para outro concelho.
 
 2 - O certificado a que se refere o número anterior deve estar dentro do seu prazo de validade à data da apresentação do pedido de registo, salvo se este tiver sido precedido da celebração, há menos de um ano, de escritura pública ou outro instrumento notarial.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
