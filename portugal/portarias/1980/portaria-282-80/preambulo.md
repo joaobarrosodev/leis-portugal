@@ -10,17 +10,23 @@ a) Domingos e feriados: das 10 às 18 horas;
 
 b) Outros dias: das 12 às 18 horas.
 
-2.º O custo do bilhete de entrada é de 15$00, sendo a entrada livre às quartas-feiras.
+2.º O preço do bilhete de entrada será fixado por despacho do Chefe do Estado-Maior da Armada (CEMA), sendo a entrada livre às quartas-feiras.
+
+> Alterado pelo/a [Portaria n.º 593/82](https://diariodarepublica.pt/dr/detalhe/portaria/593-1982-395885), publicado em 1982-06-17.
 
 3.º Têm entrada livre no AVG todos os dias de exposição:
 
 a) Os oficiais e sargentos dos quadros permanentes das forças armadas e os aspirantes a oficial e cadetes da Escola Naval, da Academia Militar e da Academia da Força Aérea, mediante a apresentação do bilhete de identidade militar;
 
-b) As praças da Armada dos quadros permanentes, mediante a apresentação do bilhete de identidade militar;
+b) As praças dos quadros permanentes das forças armadas, mediante a apresentação do bilhete de identidade militar;
+
+> Alterado pelo/a [Portaria n.º 1/81](https://diariodarepublica.pt/dr/detalhe/portaria/1-1981-570372), publicado em 1981-01-02.
 
 c) Os oficiais e sargentos da Armada não pertencentes aos quadros permanentes na efectividade de serviço, mediante a apresentação do cartão de identificação militar;
 
-d) As praças da Armada não pertencentes aos quadros permanentes, na efectividade do serviço, quando fardadas e mediante a apresentação do cartão de identificação militar;
+d) As praças não pertencentes aos quadros permanentes das forças armadas, na efectividade de serviço, quando fardadas e mediante a apresentação do cartão de identificação militar.
+
+> Alterado pelo/a [Portaria n.º 1/81](https://diariodarepublica.pt/dr/detalhe/portaria/1-1981-570372), publicado em 1981-01-02.
 
 e) O pessoal militarizado e civil da Marinha, mediante a apresentação de documento comprovativo daquela condição, enquanto não forem aprovados os modelos de cartão de identificação respectivos;
 
