@@ -1,0 +1,15 @@
+###### Artigo 11o
+
+1. Os Estados-membros velarão por que sejam aplicadas na zona de protecção as seguintes medidas:
+
+a) Identificação de todas as explorações que detenham animais das espécies sensíveis dentro da zona;
+
+b) Visitas periódicas a todas as explorações que detenham animais das espécies sensíveis, exame clínico dos referidos animais incluindo, se necessário, uma colheita de amostras para análise em laboratório, partindo-se do princípio de que deve ser mantido um registo das visitas e das observações feitas, sendo a frequência dessas visitas proporcional ao carácter de gravidade da epizootia nas explorações que apresentarem maiores riscos;
+
+c) Proibição de circulação e transporte de animais das espécies sensíveis em vias públicas ou privadas, com excepção dos caminhos de serventia das explorações; contudo, a autoridade competente pode derrogar esta proibição para o trânsito rodoviário ou ferroviário de animais em que não haja descargas nem paragens;
+
+d) Manutenção dos animais das espécies sensíveis na exploração em que se encontram, excepto para serem transportados directamente, sob controlo oficial, para abate de emergência num matadouro situado nessa zona ou, se essa zona não incluir matadouros sob controlo veterinário, num matadouro da zona de vigilância designado pela autoridade competente. Esse transporte só pode ser autorizado pela autoridade competente depois de o veterinário oficial ter examinado todos os animais das espécies sensíveis da exploração e de ter confirmado que não há suspeitas de infecção em nenhum desses animais. A autoridade competente responsável pelo matadouro é informada da intenção de enviar animais para o referido matadouro.
+
+2. As medidas aplicadas na zona de protecção são mantidas durante um período pelo menos igual ao período máximo de incubação próprio da doença em questão após eliminação dos animais da exploração infectada, nos termos do artigo 5o e após execução das operações de limpeza e de desinfecção previstas no artigo 16o No entanto, se a doença for transmitida por um insecto vector, a autoridade competente poderá fixar a duração de aplicação das medidas e determinar as disposições relativas a uma eventual introdução de animais-testemunho. Os Estados-membros informarão imediatamente a Comissão e os outros Estados-membros, no âmbito do Comité Veterinário Permanente, das medidas que tiverem tomado.
+
+No termo do período referido no no 2 supra, as regras aplicadas à zona de vigilância aplicar-se-ao também à zona de protecção.
