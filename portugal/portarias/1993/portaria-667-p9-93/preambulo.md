@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Benquerenças, município de Castelo Branco, com uma área de 1756 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Benquerenças, município de Castelo Branco, com a área de 1307,3217 ha.
+
+> Alterado pelo/a [Portaria n.º 955/97](https://diariodarepublica.pt/dr/detalhe/portaria/955-1997-650310), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 955/97](https://diariodarepublica.pt/dr/detalhe/portaria/955-1997-650310), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação Desportiva de Caça e Pesca de Maxiais (registo no Instituto Florestal n.º 2.1164.92), com sede na Rua do Infante D. Henrique, 18, Maxiais, Benquerenças, Castelo Branco, a zona de caça associativa de Maxiais (processo n.º 1345 do Instituto Florestal).
 
@@ -30,4 +36,6 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01820183.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48974897.pdf)
+
+> Alterado pelo/a [Portaria n.º 959/94](https://diariodarepublica.pt/dr/detalhe/portaria/959-1994-624809), publicado em 1994-10-26.
