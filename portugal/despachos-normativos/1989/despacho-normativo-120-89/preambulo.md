@@ -24,17 +24,19 @@ Terão igual tratamento as empresas a que tenham sido concedidas autorizações 
 
 2.2.1 - Sem prejuízo do disposto nos n.os 2.2.2 e 2.2.3, as autorizações a atribuir corresponderão a uma percentagem do parque de veículos de cada empresa e do respectivo índice de utilização, nos termos seguintes:
 
-a) A 70%, com índice igual ou superior a 140;
+a) A 95%, com índice igual ou superior a 140;
 
-b) A 60%, com índice igual ou superior a 120 e inferior a 140;
+b) A 90%, com índice igual ou superior a 120 e inferior a 140;
 
-c) A 50%, com índice igual ou superior a 100 e inferior a 120;
+c) A 80%, com índice igual ou superior a 100 e inferior a 120;
 
-d) A 40%, com índice igual ou superior a 85 e inferior a 100;
+d) A 60%, com índice igual ou superior a 85 e inferior a 100;
 
-e) A 30%, com índice igual ou superior a 65 e inferior a 85;
+e) A 40%, com índice igual ou superior a 65 e inferior a 85;
 
-f) A 20%, com índice igual ou superior a 50 e inferior a 65.
+f) A 30%, com índice igual ou superior a 50 e inferior a 65.
+
+> Alterado pelo/a [Despacho Normativo n.º 35/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-1990-575121), publicado em 1990-06-07.
 
 2.2.2 - As empresas com índice de utilização igual ou superior a 85 terão direito a manter o número de autorizações de que foram titulares anteriormente.
 
