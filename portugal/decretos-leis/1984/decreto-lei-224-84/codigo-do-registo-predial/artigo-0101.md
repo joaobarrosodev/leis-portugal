@@ -36,8 +36,10 @@ e) A nomeação de terceiro, ou a sua não nomeação, em contrato para pessoa a
 
 f) O cancelamento total ou parcial dos registos.
 
-3 - Podem ser feitos provisoriamente por dúvidas os averbamentos referidos no n.º 1 e provisoriamente por natureza os referidos na alínea e) do mesmo número.
+3 - Podem ser feitos provisoriamente por dúvidas os averbamentos referidos no n.º 1 e provisoriamente por natureza os averbamentos de factos constantes do mesmo número que tenham de revestir esse carácter quando registados por inscrição.
 
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 355/85 - Diário da República n.º 201/1985, Série I de 1985-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/355-1985-179344), em vigor a partir de 1985-10-01
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31
