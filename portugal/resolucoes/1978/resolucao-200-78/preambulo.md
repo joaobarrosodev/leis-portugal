@@ -20,7 +20,9 @@ Considerando que se dispõe já da maior parte do equipamento necessário, cuja 
 
 O Conselho de Ministros, reunido em 2 de Novembro de 1978, resolveu:
 
-a) Dar o seu acordo à instalação de uma nova unidade de produção de pasta celulósica, com a capacidade de 25000 t por ano, na região delimitada pelos rios Douro e Tejo, através de uma sociedade anónima de economia mista, cujo capital deverá ser maioritariamente detido pelo sector público;
+a) Dar o seu acordo à instalação de uma nova unidade de produção de pasta celulósica, com a capacidade de 250000 t por ano, na região delimitada pelos rios Douro e Tejo.
+
+> Alterado pelo/a [Resolução n.º 92/79](https://diariodarepublica.pt/dr/detalhe/resolucao/92-1979-382807), publicado em 1979-04-03.
 
 b) Determinar que parte do capital da referida sociedade resulta da conversão dos créditos concedidos pela Sociedade Financeira Portuguesa para a aquisição do equipamento já fabricado, devendo a subscrição da parte restante ser aberta ao público e a empresas privadas nacionais ou estrangeiras;
 
