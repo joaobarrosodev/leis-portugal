@@ -5,3 +5,5 @@
 2 - A declaração de pré-classificação pertence ao órgão de gestão, a quem compete definir o regime a que fica sujeito o documento objecto da pré-classificação.
 
 3 - Os efeitos decorrentes da declaração referida no número anterior caducam decorridos seis meses, podendo, por motivos excepcionais, ser prorrogados, por dois prazos sucessivos de igual período de tempo, por despacho devidamente fundamentado do membro do Governo que superintende na política arquivística.
+
+> Revogado pelo/a Artigo 114.º do/a [Lei n.º 107/2001 - Diário da República n.º 209/2001, Série I-A de 2001-09-08](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), em vigor a partir de 2001-11-07

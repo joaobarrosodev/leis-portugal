@@ -10,10 +10,8 @@ Arquivo regional, quando reúne predominantemente a documentação relativa a um
 
 Arquivo municipal, quando reúne predominantemente a documentação relativa a um município ou proveniente de organismos administrativos do mesmo âmbito;
 
-b) Quanto à sua titularidade, em:
-
-Arquivo público, quando reunido por uma entidade pública;
-
-Arquivo privado, quando reunido por uma entidade privada.
+b) (Revogada).
 
 2 - Os arquivos referidos no número anterior podem ainda ser classificados em função da origem, tema ou suporte da documentação que reúnem.
+
+> Alterado pelo/a Artigo 114.º do/a [Lei n.º 107/2001 - Diário da República n.º 209/2001, Série I-A de 2001-09-08](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), em vigor a partir de 2001-11-07
