@@ -31,3 +31,5 @@
 [Artigo 14.º — Fiscalização](artigo-0014.md)
 
 [Artigo 15.º — Contra-ordenações](artigo-0015.md)
+
+[Assinatura](assinatura.md)

@@ -1,13 +1,9 @@
 ###### Artigo 15.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima:
+1 - Constitui contra-ordenação muito grave a violação do artigo 4.º, dos n.os 1, 2 e 3 e das alíneas a) a e), g) e i) a m) do n.º 4 do artigo 5.º e dos n.os 2 e 3 do artigo 11.º
 
-a) De 80000$00 a 250000$00, a violação do disposto nos artigos 4.º a 6.º;
+2 - Constitui contra-ordenação grave a violação das alíneas f) e h) do n.º 4 do artigo 5.º, dos artigos 6.º, 7.º, 8.º, 9.º e 10.º, dos n.os 1, 4 e 5 do artigo 11.º e dos artigos 12.º e 13.º
 
-b) De 50000$00 a 100000$00, por cada trabalhador abrangido, a violação do disposto no artigo 10.º;
+3 - Constitui contra-ordenação leve a violação do n.º 6 do artigo 11.º
 
-c) De 50000$00 a 200000$00, a violação do disposto nos artigos 11.º e 12.º;
-
-d) De 50000$00 a 100000$00, por cada trabalhador em relação ao qual se verifique a violação do disposto no artigo 13.º
-
-2 - Metade do produto das coimas reverte para o Fundo de Garantia e Actualização de Pensões, destinando-se a outra metade à entidade que as aplica, em conformidade com o disposto no artigo 4.º do Decreto-Lei n.º 491/85, de 26 de Novembro, na redacção dada pelo Decreto-Lei n.º 255/89, de 10 de Agosto.
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 113/99 - Diário da República n.º 179/1999, Série I-A de 1999-08-03](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), em vigor a partir de 1999-12-01
