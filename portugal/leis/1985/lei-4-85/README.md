@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-07-01 | Lei n.º 16/87 |
 | 1988-10-18 | Lei n.º 102/88 |
 | 1995-10-27 | Lei n.º 26/95 |
+| 2001-02-24 | Lei n.º 3/2001 |
