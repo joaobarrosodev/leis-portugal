@@ -16,7 +16,7 @@
 
 #### SECÇÃO I
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Estrutura](artigo-0003.md)
 
 #### SECÇÃO II — Director regional
 
@@ -65,3 +65,5 @@
 [Artigo 17.º — Encargos](artigo-0017.md)
 
 [Artigo 18.º — Regime retributivo](artigo-0018.md)
+
+[Artigo 19.º — Chefes de departamento](artigo-0019.md)

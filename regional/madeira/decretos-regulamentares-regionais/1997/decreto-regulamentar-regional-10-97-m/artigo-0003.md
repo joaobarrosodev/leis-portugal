@@ -1,6 +1,4 @@
-###### Artigo 3.º
-
-Estrutura
+###### Artigo 3.º — Estrutura
 
 A DRCE compreende os seguintes órgãos e serviços:
 
@@ -16,4 +14,6 @@ e) Serviços de Informática;
 
 f) Centro de Informação e Documentação;
 
-g) Repartição dos Serviços Administrativos.
+g) Departamento dos Serviços Administrativos e de Arquivo.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 14/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2000-515269), publicado em 2000-03-21.
