@@ -9,3 +9,5 @@
 4 - Durante um período transitório de três anos, a contar da entrada em vigor do presente Código, as publicações referidas nas alíneas a), b), d), e) e f) do n.º 1 do artigo 70.º do Código devem ser feitas não apenas nas folhas oficiais mencionadas nos n.os 2 e 3 desse artigo 70.º, como ainda num jornal da localidade da sede da sociedade ou, na falta deste, num dos jornais aí mais lidos.
 
 5 - Às publicações a que se refere a parte final do n.º 4 do presente artigo aplica-se o regime dos artigos 71.º e 72.º do Código, cabendo ao interessado indicar, no pedido de registo, o jornal em que pretende seja feita a publicação, com observância do disposto no número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 349/89 - Diário da República n.º 236/1989, Série I de 1989-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1989-548986), em vigor a partir de 1990-01-01

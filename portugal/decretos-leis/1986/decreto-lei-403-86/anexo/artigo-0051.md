@@ -8,4 +8,6 @@
 
 4 - O imposto sobre as sucessões e doações presume-se assegurado desde que se mostre instaurado o respectivo processo de liquidação e dele conste a quota ou parte social a que o registo se refere.
 
-5 - Tendo havido inventário judicial, presume-se assegurado o pagamento dos direitos correspondentes às transmissões nele operadas.
+5 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial e em escrituras de doação, bem como às que tenham ocorrido há mais de vinte anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 349/89 - Diário da República n.º 236/1989, Série I de 1989-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1989-548986), em vigor a partir de 1990-01-01

@@ -2,6 +2,6 @@
 
 1 - As matrículas, inscrições e averbamentos são efectuados por extracto.
 
-2 - O registo da prestação de contas considera-se efectuado com o depósito dos documentos.
+2 - As publicações são anotadas na ficha respectiva.
 
-3 - O depósito e as publicações são sempre anotados na ficha respectiva.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 349/89 - Diário da República n.º 236/1989, Série I de 1989-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1989-548986), em vigor a partir de 1990-01-01
