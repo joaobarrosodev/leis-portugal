@@ -1,4 +1,4 @@
-###### Artigo 33.º — (Indemnização de clientela)
+###### Artigo 33.º — Indemnização de clientela
 
 1 - Sem prejuízo de qualquer outra indemnização a que haja lugar, nos termos das disposições anteriores, o agente tem direito, após a cessação do contrato, a uma indemnização de clientela, desde que sejam preenchidos, cumulativamente, os requisitos seguintes:
 
@@ -9,3 +9,9 @@ b) A outra parte venha a beneficiar consideravelmente, após a cessação do con
 c) O agente deixe de receber qualquer retribuição por contratos negociados ou concluídos, após a cessação do contrato, com os clientes referidos na alínea a).
 
 2 - Em caso de morte do agente, a indemnização de clientela pode ser exigida pelos herdeiros.
+
+3 - Não é devida indemnização de clientela se o contrato tiver cessado por razões imputáveis ao agente ou se este, por acordo com a outra parte, houver cedido a terceiro a sua posição contratual.
+
+4 - Extingue-se o direito à indemnização se o agente ou seus herdeiros não comunicarem ao principal, no prazo de um ano a contar da cessação do contrato, que pretendem recebê-la, devendo a acção judicial ser proposta dentro do ano subsequente a esta comunicação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118/93 - Diário da República n.º 86/1993, Série I-A de 1993-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1993-689622), em vigor a partir de 1993-04-18
