@@ -1,0 +1,49 @@
+###### Artigo 3.º — Composição
+
+1 - O Conselho Económico e Social tem a seguinte composição:
+
+a) Um presidente, eleito pela Assembleia da República nos termos da alínea h) do artigo 166.º da Constituição;
+
+b) Quatro vice-presidentes, eleitos pelo plenário do Conselho;
+
+c) Oito representantes do Governo, a designar por resolução do Conselho de Ministros;
+
+d) Oito representantes das organizações representativas dos trabalhadores, a designar pelas confederações respectivas;
+
+e) Oito representantes das organizações empresariais, a designar pelas associações de âmbito nacional;
+
+f) Dois representantes do sector cooperativo, a designar pelas confederações cooperativas;
+
+g) Dois representantes, a designar pelo Conselho Superior de Ciência e Tecnologia;
+
+h) Dois representantes das profissões liberais, a designar pelas associações do sector;
+
+i) Um representante do sector empresarial do Estado, a designar por resolução do Conselho de Ministros;
+
+j) Dois representantes de cada região autónoma, a designar pela respectiva assembleia regional;
+
+l) Oito representantes das autarquias locais do continente, eleitos pelos conselhos de região das áreas de cada comissão de coordenação regional, sendo um para a do Alentejo, outro para a do Algarve e dois para cada uma das restantes;
+
+m) Um representante das associações nacionais de defesa do ambiente;
+
+n) Um representante das associações nacionais de defesa dos consumidores;
+
+o) Dois representantes das instituições particulares de solidariedade social;
+
+p) Um representante das associações de família;
+
+q) Um representante das universidades, a designar pelo Conselho de Reitores;
+
+r) Um representante das associações de jovens empresários;
+
+s) Três personalidades de reconhecido mérito nos domínios económico e social, designadas pelo plenário.
+
+2 - A designação deve ter em conta a relevância dos interesses representados.
+
+3 - O mandato dos membros do Conselho Económico e Social corresponde ao período de legislatura da Assembleia da República e cessa com a tomada de posse dos novos membros.
+
+4 - Os vice-presidentes referidos na alínea b) do n.º 1 podem ser eleitos de entre os membros do plenário ou fora dele.
+
+5 - Para cada um dos sectores representados haverá um número de suplentes igual ao dos respectivos representantes no Conselho.
+
+6 - Os representantes dos trabalhadores e dos empregadores referidos nas alíneas d) e e) do n.º 1 incluem obrigatoriamente os respectivos representantes na Comissão de Concertação Social.
