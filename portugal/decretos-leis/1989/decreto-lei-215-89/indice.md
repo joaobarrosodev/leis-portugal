@@ -90,6 +90,8 @@
 
 [Artigo 22.º — Caixas de crédito agrícola mútuo](anexo/artigo-0022.md)
 
+[Artigo 22.º-A](anexo/artigo-0022-a.md)
+
 [Artigo 23.º — Sociedades de capital de risco](anexo/artigo-0023.md)
 
 [Artigo 24.º — Sociedades de desenvolvimento regional](anexo/artigo-0024.md)
