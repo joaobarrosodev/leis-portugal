@@ -1,8 +1,8 @@
 ###### Artigo 22.º
 
-1 - Os subsídios a conceder pelo IEFP são fixados em 45%, 60% ou 75% das despesas de funcionamento efectivas, de acordo com as prioridades estabelecidas nos termos do artigo 31.º e tendo em conta as disponibilidades financeiras daquele Instituto.
+1 - Os subsídios a conceder pelo IEFP são fixados em 45%, 60% ou 75% das despesas de funcionamento efectivas, de acordo com as prioridades estabelecidas nos termos do artigo 31.º  e tendo até conta as disponibilidades financeiras daquele Instituto.
 
-2 - As despesas referidas no n.º 1 cobrem exclusivamente o pagamento de:
+2 - Os subsídios referidos no n.º 1 cobrem exclusivamente o pagamento de:
 
 a) Remunerações de estagiários;
 
@@ -43,3 +43,5 @@ a) 50% após a aprovação da acção;
 b) A parte restante após a apresentação pela entidade beneficiária de um relatório final de exercício, justificativo das despesas efectuadas.
 
 5 - O relatório referido na alínea b) do número anterior deverá ser apresentado até 120 dias após o termo da acção correspondente.
+
+> Retificado pelo/a [Declaração - Diário da República n.º 174/1985, 2º Suplemento, Série I de 1985-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-650116), em vigor a partir de 1085-05-16

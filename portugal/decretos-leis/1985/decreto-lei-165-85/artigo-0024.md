@@ -18,4 +18,6 @@ b) Não desviar os apoios obtidos para fins diferentes dos que determinarem a su
 
 c) Arquivar em processo próprio os documentos comprovativos das despesas efectuadas;
 
-d) Prestar contas no final das acções, nos termos do n.º 4 do artigo 22.º
+d) Prestar contas no final das acções, nos termos do n.º 5 do artigo 22.º
+
+> Retificado pelo/a [Declaração - Diário da República n.º 174/1985, 2º Suplemento, Série I de 1985-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-650116), em vigor a partir de 1085-05-16

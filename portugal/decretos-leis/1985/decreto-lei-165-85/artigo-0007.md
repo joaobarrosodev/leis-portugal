@@ -10,4 +10,6 @@ c) Caracterização da acção de formação, nomeadamente quanto à finalidade,
 
 d) Apresentação dos formulários fornecidos pelo IEFP devidamente preenchidos, de acordo com os programas escolhidos.
 
-2 - Os pedidos de apoio devem ser apresentados ao IEFP até 15 de Julho do ano anterior ao do início de execução do(s) respectivo(s) programa(s).
+2 - Os pedidos de apoio devem ser apresentados ao IEFP até 15 de Junho do ano anterior ao do início de execução do(s) respectivo(s) programa(s).
+
+> Retificado pelo/a [Declaração - Diário da República n.º 174/1985, 2º Suplemento, Série I de 1985-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-650116), em vigor a partir de 1085-05-16

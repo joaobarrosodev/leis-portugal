@@ -24,7 +24,7 @@ j) Projectos experimentais e inovadores no domínio da formação profissional;
 
 l) Acções de formação visando as mulheres que desejam retomar uma actividade profissional;
 
-m) Acções de formação visando a inserção dos deficientes no mercado do trabalho;
+m) (Revogada).
 
 n) Acções de formação visando os trabalhadores migrantes;
 
@@ -37,3 +37,5 @@ q) Programas de investigação aplicada no domínio da formação profissional;
 r) Outras acções superiormente consideradas relevantes para o desenvolvimento da formação profissional.
 
 2 - O IEFP exerce o controle pedagógico, técnico e financeiro, sem prejuízo da competência da Inspecção-Geral do Trabalho.
+
+> Alterado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 247/89 - Diário da República n.º 179/1989, Série I de 1989-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1989-618878), em vigor a partir de 1989-08-10
