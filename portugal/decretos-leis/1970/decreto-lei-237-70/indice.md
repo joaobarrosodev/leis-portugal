@@ -2,15 +2,25 @@
 
 [Diploma](preambulo.md)
 
+## a) Imposto de pescado
+
 [Artigo 1.º](artigo-0001.md)
+
+## b) Contribuição industrial
 
 [Artigo 2.º](artigo-0002.md)
 
 [Artigo 3.º](artigo-0003.md)
 
+## c) Imposto profissional
+
 [Artigo 4.º](artigo-0004.md)
 
+## d) Imposto do selo
+
 [Artigo 5.º](artigo-0005.md)
+
+## e) Imposto de transacções
 
 [Artigo 6.º](artigo-0006.md)
 
@@ -36,8 +46,14 @@
 
 [Artigo 17.º](artigo-0017.md)
 
+## f) Fundo de Desemprego
+
 [Artigo 18.º](artigo-0018.md)
+
+## g) Disposições gerais
 
 [Artigo 19.º](artigo-0019.md)
 
 [Artigo 20.º](artigo-0020.md)
+
+[Assinatura](assinatura.md)

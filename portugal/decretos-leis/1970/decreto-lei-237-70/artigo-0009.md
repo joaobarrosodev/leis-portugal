@@ -9,3 +9,5 @@
 4. A falta de entrega da declaração ou a sua entrega fora do prazo estabelecido no n.º 2 será punida nos termos do artigo 107.º do Código.
 
 5. As declarações de que trata este artigo não terão valor jurídico para efeitos do imposto desde que não se encontrem devidamente preenchidas.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 374-B/79 - Diário da República n.º 209/1979, 1º Suplemento, Série I de 1979-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-b-1979-256638), em vigor a partir de 1979-09-15
