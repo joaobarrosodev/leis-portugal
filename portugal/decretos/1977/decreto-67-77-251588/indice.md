@@ -88,7 +88,7 @@
 
 [Artigo 33.º — (Do Ministro da Indústria e Tecnologia)](artigo-0033.md)
 
-[Artigo 34.º — (Dos Ministros das Finanças e da Indústria e Tecnologia)](artigo-0034.md)
+[Artigo 34.º — (Dos Ministros das Finanças e do Plano e da Indústria e Energia)](artigo-0034.md)
 
 [Artigo 35.º — (Dos Ministros da Indústria e Tecnologia e do Trabalho)](artigo-0035.md)
 
