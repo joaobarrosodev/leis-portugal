@@ -27,3 +27,5 @@ QUADRO ANEXO B
 Escalões de competência disciplinar
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 255/95 - Diário da República n.º 227/1995, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1995-575732), em vigor a partir de 1995-10-05

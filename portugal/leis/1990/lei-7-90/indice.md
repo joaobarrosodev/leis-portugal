@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Disposições transitórias](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DISCIPLINAR DA POLÍCIA DE SEGURANÇA PÚBLICA
 
 ## Título I — Princípios fundamentais
