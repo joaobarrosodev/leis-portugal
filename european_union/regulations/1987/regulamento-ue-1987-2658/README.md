@@ -1,0 +1,16 @@
+# Regulamento (CEE) nº 2658/87 do Conselho de 23 de Julho de 1987
+
+Regulamento (CEE) nº 2658/87 do Conselho de 23 de Julho de 1987 relativo à nomenclatura pautal e estatística e à
+
+- Identificador: `eu:celex:31987R2658:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A01987R2658-20260101)
+- Registo no leis-portugal: `data/european_union/regulations/1987/regulamento-ue-1987-2658.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1987-09-07 | Regulamento (CEE) nº 2658/87 do Conselho de 23 de Julho de 1987 |
