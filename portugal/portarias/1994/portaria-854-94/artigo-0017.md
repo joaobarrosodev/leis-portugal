@@ -22,4 +22,6 @@ i) Acompanhar a execução financeira regional da aplicação das ajudas;
 
 j) Praticar os demais actos necessários à regular e plena execução das ajudas.
 
-2 - Para efeitos das alíneas b) e h) do número anterior, devem os serviços regionais efectuar visitas às explorações dos beneficiários e dos novos titulares.
+2 - Para efeitos das alíneas b), g) e h) do número anterior, os serviços regionais devem efectuar visitas às explorações dos beneficiários e dos novos titulares.
+
+> Alterado pelo/a [Portaria n.º 424/98 - Diário da República n.º 166/1998, Série I-B de 1998-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/424-1998-424110), em vigor a partir de 1998-07-22

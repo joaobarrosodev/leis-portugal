@@ -6,10 +6,12 @@
 
 a) Ter pelo menos 55 anos e não ter atingido a idade normal de reforma à data da cessação da actividade agrícola;
 
-b) Estar inscrito na segurança social como cônjuge do produtor agrícola, não auferir pensão de invalidez no âmbito da actividade agrícola e ter contribuído durante um período de pelo menos 60 meses, que lhe permita completar, ao atingir os 70 anos, o prazo mínimo de garantia;
+b) Estar inscrito na segurança social como cônjuge do produtor agrícola, não auferir pensão de invalidez no âmbito da actividade agrícola e ter contribuído durante um período de, pelo menos, 60 meses, que lhe permita completar, ao atingir os 70 anos, o prazo de garantia.
 
 c) Ter consagrado à agricultura na exploração nos últimos quatro anos pelo menos metade do seu tempo de trabalho;
 
 d) Assumir os compromissos referidos no artigo 4.º
 
 3 - Para efeitos do disposto no número anterior considera-se equiparado aquele que à data de apresentação da candidatura ao abrigo deste diploma viva com o empresário agrícola há pelo menos dois anos em condições análogas às dos cônjuges.
+
+> Alterado pelo/a [Portaria n.º 424/98 - Diário da República n.º 166/1998, Série I-B de 1998-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/424-1998-424110), em vigor a partir de 1998-07-22

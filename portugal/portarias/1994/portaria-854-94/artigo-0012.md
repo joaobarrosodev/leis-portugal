@@ -4,4 +4,6 @@
 
 2 - As ajudas referidas no número anterior destinam-se a contribuir para os custos com a actividade de técnicos contratados a tempo inteiro.
 
-3 - Para efeitos de concessão das ajudas, as agências são previamente reconhecidas em termos a definir por despacho do Ministro da Agricultura.
+3 - Para efeitos de concessão das ajudas, as agências são previamente reconhecidas em termos a definir por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+
+> Alterado pelo/a [Portaria n.º 424/98 - Diário da República n.º 166/1998, Série I-B de 1998-07-21](https://diariodarepublica.pt/dr/detalhe/portaria/424-1998-424110), em vigor a partir de 1998-07-22
