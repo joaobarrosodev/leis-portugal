@@ -12,4 +12,6 @@
 
 6 - Sempre que, estando pago o imposto, se determine, em processo gracioso ou judicial, que na liquidação houve erro imputável aos serviços, são liquidados juros indemnizatórios nos termos do artigo 43.º da lei geral tributária.
 
-7 - A faculdade referida no n.º 1 é igualmente aplicável ao pagamento especial por conta previsto no artigo 97.º, nos termos e com os fundamentos estabelecidos no artigo 133.º do Código de Procedimento e de Processo Tributário.
+7 - A faculdade referida no n.º 1 é igualmente aplicável ao pagamento especial por conta previsto no artigo 98.º, nos termos e com os fundamentos estabelecidos no artigo 133.º do Código de Procedimento e de Processo Tributário.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 14-C/2001 - Diário da República n.º 176/2001, 3º Suplemento, Série I-A de 2001-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-c-2001-168629), em vigor a partir de 2001-07-08

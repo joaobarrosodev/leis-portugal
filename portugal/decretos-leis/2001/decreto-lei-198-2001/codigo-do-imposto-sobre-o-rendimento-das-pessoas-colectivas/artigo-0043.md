@@ -12,7 +12,7 @@ b) No caso de expropriações ou de bens sinistrados, o valor da correspondente 
 
 c) No caso de bens afectos permanentemente a fins alheios à actividade exercida, o seu valor de mercado;
 
-d) No caso de fusão ou de cisão, o valor por que os elementos são inscritos na contabilidade da entidade para a qual se transmitem em consequência daqueles actos;
+d) Nos casos de fusão ou cisão, o valor de mercado dos elementos do activo imobilizado transmitidos em consequência daqueles actos;
 
 e) No caso de alienação de títulos de dívida, o valor da transacção, líquido dos juros contáveis desde a data do último vencimento ou da emissão, primeira colocação ou endosso, se ainda não houver ocorrido qualquer vencimento, até à data da transmissão, bem como da diferença pela parte correspondente àqueles períodos, entre o valor de reembolso e o preço da emissão, nos casos de títulos cuja remuneração seja constituída, total ou parcialmente, por aquela diferença;
 
@@ -27,3 +27,5 @@ f) Nos demais casos, o valor da respectiva contraprestação.
 a) Os resultados obtidos em consequência da entrega pelo locatário ao locador dos bens objecto de locação financeira;
 
 b) Os resultados obtidos na transmissão onerosa, ou na afectação permanente nos termos referidos no n.º 1, de títulos de dívida cuja remuneração seja constituída, total ou parcialmente, pela diferença entre o valor de reembolso ou de amortização e o preço de emissão, primeira colocação ou endosso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12

@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Revogação](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## CÓDIGO DO IMPOSTO SOBRE O RENDIMENTO DAS PESSOAS SINGULARES
 
 ### Capítulo I — Incidência
@@ -356,6 +358,8 @@
 
 [Artigo 151.º — Classificação das actividades](codigo-do-imposto-sobre-o-rendimento-das-pessoas-singulares/artigo-0151.md)
 
+## CÓDIGO DO IMPOSTO SOBRE O RENDIMENTO DAS PESSOAS COLECTIVAS
+
 ### Capítulo I — Incidência
 
 [Artigo 1.º — Pressuposto do imposto](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0001.md)
@@ -528,19 +532,21 @@
 
 [Artigo 66.º — Regime aplicável](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0066.md)
 
-##### Subsecção IV — Fusões, cisões, entradas de activos e permutas de acções
+##### Subsecção IV — Regime especial aplicável às fusões, cisões, entradas de activos e permutas de partes sociais.
 
-[Artigo 67.º — Regime especial aplicável às fusões e cisões de sociedades residentes](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0067.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/2001 - Diário da República n.º 182/2001, Série I-A de 2001-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2001-521272), em vigor a partir de 2001-08-12
 
-[Artigo 68.º — Fusões e cisões de sociedades de diferentes Estados membros das Comunidades Europeias](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0068.md)
+[Artigo 67.º — Definições e âmbito de aplicação](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0067.md)
 
-[Artigo 69.º — Regime especial aplicável às entradas de activos](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0069.md)
+[Artigo 68.º — Regime especial aplicável às fusões, cisões e entradas de activos](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0068.md)
+
+[Artigo 69.º — Transmissibilidade dos prejuízos fiscais](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0069.md)
 
 [Artigo 70.º — Regime aplicável aos sócios das sociedades fundidas ou cindidas](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0070.md)
 
-[Artigo 71.º — Fusões, cisões e entradas de activos em que intervenham pessoas colectivas que não sejam sociedades](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0071.md)
+[Artigo 71.º — Regime especial aplicável à permuta de partes sociais](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0071.md)
 
-[Artigo 72.º — Permutas de acções](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0072.md)
+[Artigo 72.º — Obrigações acessórias](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0072.md)
 
 ##### Subsecção V — Liquidação de sociedades e outras entidades
 
@@ -692,6 +698,10 @@
 
 [Artigo 132.º — Classificação das actividades](codigo-do-imposto-sobre-o-rendimento-das-pessoas-colectivas/artigo-0132.md)
 
+## ESTATUTO DOS BENEFÍCIOS FISCAIS
+
+## Parte I — Princípios gerais
+
 [Artigo 1.º — Âmbito de aplicação](estatuto-dos-beneficios-fiscais/artigo-0001.md)
 
 [Artigo 2.º — Conceito de benefício fiscal e de despesa fiscal e respectivo controlo](estatuto-dos-beneficios-fiscais/artigo-0002.md)
@@ -717,6 +727,8 @@
 [Artigo 12.º — Extinção dos benefícios fiscais](estatuto-dos-beneficios-fiscais/artigo-0012.md)
 
 [Artigo 13.º — Transmissão dos benefícios fiscais](estatuto-dos-beneficios-fiscais/artigo-0013.md)
+
+## Parte II — Benefícios fiscais com carácter estrutural
 
 ### Capítulo I — Benefícios de natureza social
 
@@ -819,6 +831,8 @@
 [Artigo 55.º — Sociedades ou associações científicas internacionais](estatuto-dos-beneficios-fiscais/artigo-0055.md)
 
 [Artigo 56.º — Propriedade intelectual](estatuto-dos-beneficios-fiscais/artigo-0056.md)
+
+## Parte III — Benefícios fiscais com carácter temporário
 
 [Artigo 57.º — Obrigações - Imposto sobre as sucessões e doações por avença](estatuto-dos-beneficios-fiscais/artigo-0057.md)
 

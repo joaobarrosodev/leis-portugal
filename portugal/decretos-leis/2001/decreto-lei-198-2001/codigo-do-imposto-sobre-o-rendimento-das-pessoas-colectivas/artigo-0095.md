@@ -2,7 +2,7 @@
 
 1 - A Direcção-Geral dos Impostos procede oficiosamente à anulação, total ou parcial, do imposto que tenha sido liquidado, sempre que este se mostre superior ao devido, nos seguintes casos:
 
-a) Em consequência de correcção da liquidação nos termos dos n.os 8 e 9 do artigo 83.º ou do artigo 92.º;
+a) Em consequência de correcção da liquidação nos termos dos n.os 9 e 10 do artigo 83.º ou do artigo 92.º
 
 b) Em resultado de exame à contabilidade;
 
@@ -13,3 +13,5 @@ d) Por motivos imputáveis aos serviços;
 e) Por duplicação de colecta.
 
 2 - Não se procede à anulação quando o seu quantitativo seja inferior a 5000$00 ((euro) 24,94) ou, no caso de o imposto já ter sido pago, tenha decorrido o prazo de revisão oficiosa do acto tributário previsto no artigo 78.º da lei geral tributária.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 14-C/2001 - Diário da República n.º 176/2001, 3º Suplemento, Série I-A de 2001-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-c-2001-168629), em vigor a partir de 2001-07-08
