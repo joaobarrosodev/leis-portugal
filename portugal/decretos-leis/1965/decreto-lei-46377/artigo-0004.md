@@ -1,0 +1,7 @@
+###### Artigo 4.º
+
+1. Os professores nomeados nos termos das alíneas b) a d) do n.º 1 do artigo 1.º e do n.º 3 do mesmo artigo, enquanto prestarem serviço nos estabelecimentos de ensino dependentes do Ministério do Exército, adquirirão ou manterão os direitos e deveres que teriam se estivessem a prestar serviço em estabelecimento dependente do Ministério da Educação Nacional, na categoria de ordinário ou efectivo, incluindo a concessão de diuturnidade e a faculdade de se apresentarem aos concursos abertos para os quadros do Ministério da Educação Nacional, sendo, porém, graduados em tais concursos segundo a categoria que possuírem neste Ministério.
+
+2. Ao requererem a admissão a concurso, nos termos da parte final do número anterior, os professores em serviço no Ministério do Exército ficam obrigados a declarar expressamente se pretendem, ou não, ocupar o lugar em que venham a ter o direito de ser providos.
+
+3. Quando um professor efectivo do Colégio Militar, do Instituto Técnico Militar dos Pupilos do Exército ou da Escola Central de Sargentos, confirmado em lugar do quadro, adquira o direito de ser nomeado professor ordinário ou auxiliar de um instituto industrial ou comercial, ou professor efectivo ou auxiliar dos liceus ou das escolas técnicas e não tenha declarado pretender ocupar o lugar, o Ministério da Educação Nacional promoverá a sua passagem imediata à situação de além do quadro, recaindo o provimento no candidato a quem o mesmo competiria se o professor em serviço no Ministério do Exército não tivesse concorrido.
