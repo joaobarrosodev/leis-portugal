@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 [Artigo 1.º — Objecto de licenciamento](artigo-0001.md)
 
 [Artigo 2.º — Competência](artigo-0002.md)
@@ -24,9 +26,15 @@
 
 ### Capítulo II — Processo de licenciamento
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 #### Secção I — Em área abrangida por plano de pormenor ou alvará de loteamento
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 ##### Subsecção I — Do pedido de informação prévia
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 10.º — Requerimento](artigo-0010.md)
 
@@ -37,6 +45,8 @@
 [Artigo 13.º — Validade](artigo-0013.md)
 
 ##### Subsecção II — Do pedido de licenciamento
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 14.º — Requerimento](artigo-0014.md)
 
@@ -76,7 +86,11 @@
 
 #### Secção II — Em área abrangida por plano de urbanização
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 ##### Subsecção I — Do pedido de informação prévia
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 31.º — Disposições aplicáveis](artigo-0031.md)
 
@@ -86,6 +100,8 @@
 
 ##### Subsecção II — Do pedido de licenciamento
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 [Artigo 34.º — Disposições aplicáveis](artigo-0034.md)
 
 [Artigo 35.º — Consultas](artigo-0035.md)
@@ -94,13 +110,19 @@
 
 #### Secção III — Em área abrangida por plano director municipal
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 ##### Subsecção I — Do pedido de informação prévia
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 37.º — Disposições aplicáveis](artigo-0037.md)
 
 [Artigo 38.º — Deliberação final](artigo-0038.md)
 
 ##### Subsecção II — Do pedido de licenciamento
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 39.º — Disposições aplicáveis](artigo-0039.md)
 
@@ -110,7 +132,11 @@
 
 #### Secção IV — Em área não abrangida por plano municipal de ordenamento do território ou alvará de loteamento
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 ##### Subsecção I — Do pedido de informação prévia
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 42.º — Disposições aplicáveis](artigo-0042.md)
 
@@ -120,6 +146,8 @@
 
 ##### Subsecção II — Do pedido de licenciamento
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 [Artigo 45.º — Disposições aplicáveis](artigo-0045.md)
 
 [Artigo 46.º — Instrução do processo](artigo-0046.md)
@@ -127,6 +155,8 @@
 [Artigo 47.º — Apreciação do projecto de arquitectura](artigo-0047.md)
 
 #### Secção V — Obras cujo projecto carece de aprovação da administração central
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 48.º — Processo de licenciamento](artigo-0048.md)
 
@@ -136,11 +166,15 @@
 
 #### Secção VI — Licenciamento de obras de demolição
 
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 250/94 - Diário da República n.º 239/1994, Série I-A de 1994-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1994-618126), em vigor a partir de 1995-01-01
 
 [Artigo 50.º-A — Demolições](artigo-0050-a.md)
 
 ### Capítulo III — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 51.º — Competência para fiscalizar](artigo-0051.md)
 
@@ -165,6 +199,8 @@
 [Artigo 60.º — Impedimentos](artigo-0060.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 129.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02
 
 [Artigo 61.º — Actos tácitos](artigo-0061.md)
 
