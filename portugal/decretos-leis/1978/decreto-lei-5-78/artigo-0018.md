@@ -1,3 +1,9 @@
 ###### Artigo 18.º
 
-Cada secção é formada por académicos efectivos em número não inferior a três nem superior a quatro e por sócios correspondentes e académicos associados em número não inferior a cinco nem superior a sete. O número de correspondentes estrangeiros não é limitado por secção, mas o seu conjunto na classe não excederá o limite fixado no artigo 9.º
+1 - Cada secção é formada por quatro sócios efectivos e por oito sócios correspondentes ou associados.
+
+2 - O número máximo de correspondentes estrangeiros por classe é de 24, não havendo delimitações por secção.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 179/96 - Diário da República n.º 222/1996, Série I-A de 1996-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1996-214974), em vigor a partir de 1996-09-29
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 390/87 - Diário da República n.º 300/1987, 2º Suplemento, Série I de 1987-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/390-1987-406124), em vigor a partir de 1987-01-05

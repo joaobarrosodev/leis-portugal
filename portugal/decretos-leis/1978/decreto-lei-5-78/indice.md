@@ -58,6 +58,8 @@
 
 [Artigo 25.º](artigo-0025.md)
 
+[Artigo 25.º-A](artigo-0025-a.md)
+
 [Artigo 26.º](artigo-0026.md)
 
 [Artigo 27.º](artigo-0027.md)
