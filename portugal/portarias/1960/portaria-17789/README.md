@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-07-04 | Portaria n.º 17789 |
+| 1976-08-30 | Portaria n.º 426-A/75 e mais 1 ato |
