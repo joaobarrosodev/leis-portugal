@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo I — Regulamento do Departamento de Economia do Instituto Superior de Economia, da Universidade Técnica de Lisboa
+
 ### Capítulo I — Departamento e secções
 
 [Artigo 1.º](anexo-i/artigo-0001.md)
