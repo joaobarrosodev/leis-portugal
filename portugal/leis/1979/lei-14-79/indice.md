@@ -50,7 +50,7 @@
 
 [Artigo 17.º — Distribuição dos lugares dentro das listas](artigo-0017.md)
 
-[Artigo 18.º — Vagas ocorridas na Assembleia](artigo-0018.md)
+[Artigo 18.º — (Vagas ocorridas na Assembleia)](artigo-0018.md)
 
 ## Título III — Organização do processo eleitoral
 
@@ -76,17 +76,17 @@
 
 [Artigo 25.º — Mandatários das listas](artigo-0025.md)
 
-[Artigo 26.º — Publicação das listas e verificação das candidaturas](artigo-0026.md)
+[Artigo 26.º — (Publicação das listas e verificação das candidaturas)](artigo-0026.md)
 
-[Artigo 27.º — Irregularidades processuais](artigo-0027.md)
+[Artigo 27.º — (Irregularidades processuais)](artigo-0027.md)
 
-[Artigo 28.º — Rejeição de candidaturas](artigo-0028.md)
+[Artigo 28.º — (Rejeição de candidaturas)](artigo-0028.md)
 
 [Artigo 29.º — Publicação das decisões](artigo-0029.md)
 
 [Artigo 30.º — (Reclamações)](artigo-0030.md)
 
-[Artigo 31.º — Sorteio das listas apresentadas](artigo-0031.md)
+[Artigo 31.º — (Sorteio das listas apresentadas)](artigo-0031.md)
 
 #### Secção II — Contencioso da apresentação das candidaturas
 
@@ -98,7 +98,7 @@
 
 [Artigo 35.º — (Decisão)](artigo-0035.md)
 
-[Artigo 36.º — Publicação das listas](artigo-0036.md)
+[Artigo 36.º — (Publicação das listas)](artigo-0036.md)
 
 #### Secção III — Substituição e desistência de candidaturas
 
@@ -122,9 +122,9 @@
 
 [Artigo 45.º — Delegados das listas](artigo-0045.md)
 
-[Artigo 46.º — Designação dos delegados das listas](artigo-0046.md)
+[Artigo 46.º — (Designação dos delegados das listas)](artigo-0046.md)
 
-[Artigo 47.º — Designação dos membros da mesa](artigo-0047.md)
+[Artigo 47.º — (Designação dos membros da mesa)](artigo-0047.md)
 
 [Artigo 48.º — Constituição da mesa](artigo-0048.md)
 
@@ -150,7 +150,7 @@
 
 [Artigo 56.º — Igualdade de oportunidades das candidaturas](artigo-0056.md)
 
-[Artigo 57.º — Neutralidade e imparcialidade das entidades públicas](artigo-0057.md)
+[Artigo 57.º — (Neutralidade e imparcialidade das entidades públicas)](artigo-0057.md)
 
 [Artigo 58.º — Liberdade de expressão e de informação](artigo-0058.md)
 
