@@ -1,0 +1,3 @@
+###### Artigo 792°
+
+Sem prejuízo do disposto no artigo 207°, quando a declaração de exportação for feita com base no documento administrativo único, devem ser utilizados os exemplares 1, 2 e 3. O serviço da estância aduaneira junto da qual foi entregue a declaração de exportação (estância aduaneira de exportação) apõe o respectivo carimbo na casa A e preenche, se for caso disso, a casa D. Quando conceder a autorização de saída, conserva o exemplar 1, envia o exemplar 2 ao serviço da estatística do Estado-membro a que pertence a estância aduaneira de exportação e entrega o exemplar 3 ao interessado.

@@ -1,0 +1,17 @@
+###### Artigo 95°
+
+1. O controlo a posteriori dos certificados de origem, formulário A, e dos formulários APR é efectuado por amostragem ou sempre que as autoridades aduaneiras tenham dúvidas fundadas quanto à autenticidade do documento ou à exactidão das informações respeitantes à verdadeira origem dos produtos em causa.
+
+2. Para efeitos de aplicação do disposto no n° 1, as autoridades aduaneiras da Comunidade reenviam o certificado de origem, formulário A, ou o formulário APR à autoridade governamental competente do país beneficário de exportação, indicando, se for caso disso, os motivos de forma ou de fundo que justificam o inquérito. Caso tenha sido apresentada a factura, ou uma cópia dessa factura, deve ser junta ao formulário APR. As autoridades aduaneiras enviam igualmente quaisquer informações obtidas que indiquem que as menções constantes do certificado ou do formulário em causa são inexactas.
+
+Caso decidam suspender a aplicação das preferências pautais referidas no artigo 66°, na pendência dos resultados do controlo, as autoridades aduaneiras darão a autorização de saída dos produtos, sem prejuízo das medidas cautelares consideradas necessárias.
+
+3. Quando o pedido para um controlo a posteriori tiver sido feito nos termos do disposto no n° 1, esse controlo será efectuado e os seus resultados comunicados às autoridades aduaneiras da Comunidade no prazo máximo de seis meses. Os resultados devem permitir determinar se o certificado de origem, formulário A, ou o formulário APR, objecto do controlo dizem respeito aos produtos efectivamente exportados e se estes podem de facto beneficiar das preferências pautais referidas no artigo 66°
+
+4. No caso de certificados de origem, formulário A, emitidos nos termos do artigo 91°, a resposta deve igualmente incluir as referências aos certificados de origem, formulário A, ou aos formulários APR tomados em consideração.
+
+5. Se, nos casos de dúvidas fundadas, não tiver sido obtida resposta no termo do prazo de seis meses referido no n° 3, ou se a resposta não contiver informações suficientes para a determinação da autenticidade do documento em causa ou da origem verdadeira dos produtos, será enviada às autoridades competentes uma segunda comunicação. Se, após esta segunda comunicação, os resultados do controlo não tiverem sido comunicados às autoridades requerentes no prazo de quatro meses, ou se estes resultados não permitirem a determinação da autenticidade do documento em causa ou da origem verdadeira dos produtos, as autoridades requerentes recusarão, salvo em caso de força maior ou de circunstâncias excepcionais, o benefício das preferências generalizadas.
+
+6. Quando o procedimento de controlo ou quaisquer outras informações disponíveis revelarem que o disposto na presente secção está a ser violado, o país beneficiário de exportação, por sua própria iniciativa ou a pedido da Comunidade, efectuará os inquéritos necessários ou tomará medidas para a realização de tais inquéritos com a devida urgência, a fim de identificar e evitar tais violações, podendo, para o efeito, o país beneficiário em causa convidar a Comunidade a participar nestes inquéritos.
+
+7. Para efeitos do controlo a posteriori dos certificados de origem, formulário A, as cópias dos certificados, bem como, eventualmente, os respectivos documentos de exportação, devem ser conservados pelo menos durante dois anos pelas autoridades governamentais competentes do país beneficiário de exportação.

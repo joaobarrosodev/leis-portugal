@@ -1,0 +1,3 @@
+###### Artigo 635°
+
+O método da chave quantitativa (produtos compensadores) é aplicado quando das operações de aperfeiçoamento activo resultar uma única espécie de produto compensador. Neste caso, a quantidade de mercadorias de importação correspondente à quantidade de produtos compensadores, relativamente à qual pode ser solicitado o reembolso ou a dispensa do pagamento, é calculada aplicando às quantidades totais das referidas mercadorias um coeficiente correspondente à relação entre a quantidade de produtos compensadores para os quais pode ser solicitado o reembolso ou a dispensa do pagamento e a quantidade de produtos compensadores.

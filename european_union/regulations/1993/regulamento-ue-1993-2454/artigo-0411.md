@@ -1,0 +1,5 @@
+###### Artigo 411°
+
+1. Quando a dispensa de apresentação na estância de partida da declaração de trânsito comunitário se aplicar às mercadorias destinadas a serem expedidas a coberto de uma guia de remessa CIM ou de um boletim de entrega TR, de acordo com o disposto nos artigos 413° a 442°, as autoridades aduaneiras determinarão as medidas necessárias para garantir que os exemplares 1, 2 e 3 da guia de remessa CIM ou os exemplares 2, 3A e 3B do boletim de entrega TR sejam providos, consoante o caso, da sigla «T1» ou «T2».
+
+2. Quando as mercadorias transportadas nos termos do disposto nos artigos 413° a 442° forem remetidas para um destinatário autorizado, as autoridades aduaneiras podem determinar que, em derrogação do n° 2 do artigo 406° e do n° 1, alínea b), do artigo 409°, os exemplares 2 e 3 da guia de remessa CIM ou os exemplares 1, 2 e 3A do boletim de entrega TR sejam entregues directamente pela companhia de caminhos-de-ferro ou pela empresa de transporte na estância de destino.

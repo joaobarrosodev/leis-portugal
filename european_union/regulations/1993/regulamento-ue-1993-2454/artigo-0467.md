@@ -1,0 +1,5 @@
+###### Artigo 467°
+
+1. Se a medida referida no n° 2 do artigo 463° previr a prestação de uma garantia, esta deve ser prestada nos casos em que, segundo as indicações constantes do documento aduaneiro, as mercadorias referidas no n° 1 do artigo 463°, circulando entre dois pontos situados no território aduaneiro da Comunidade, deixam esse território no decurso do transporte por via diferente da via aérea.
+
+2. A garantia será prestada na estância em que são cumpridas as formalidades requeridas para a expedição das mercadorias ou junto de um outro organismo designado para esse efeito pelo Estado-membro de que depende essa estância, segundo as regras a determinar pelas autoridades aduaneiras desse Estado-membro. Caso se trate de uma medida que institui um imposto ou outra imposição, não terá de ser prestada a garantia quando o transporte das mercadorias se efectuar ao abrigo do regime do trânsito comunitário ou tiver sido prestada uma garantia que não seja em numerário ou estiver prevista uma dispensa de garantia por razões atinentes à pessoa do responsável principal.

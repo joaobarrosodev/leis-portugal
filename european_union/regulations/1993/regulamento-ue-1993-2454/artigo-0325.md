@@ -1,0 +1,3 @@
+###### Artigo 325°
+
+No âmbito dos métodos de cooperação administrativa referidos no n° 2, primeiro parágrafo, do artigo 10° do Tratado, é instituído um documento T2M. Este documento destina-se a comprovar que produtos da pesca capturados por navios dos Estados-membros e introduzidos no território aduaneiro da Comunidade, quer no seu estado inalterado quer após terem sido sujeitos, a bordo dos navios dos Estados-membros, a um tratamento de que não resulte a exclusão dos produtos obtidos do capítulo 3 ou dos códigos NC 1504 ou 2301, satisfazem as condições previstas no n° 2 do artigo 9° do referido Tratado.

@@ -1,0 +1,5 @@
+###### Artigo 383°
+
+Em relação às remessas que incluam simultaneamente mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, devem ser emitidas listas de carga distintas, que podem ser juntas a um mesmo formulário de declaração de trânsito comunitário.
+
+Neste caso, a sigla «T» deve ser inscrita na subcasa direita da casa n° 1 deste último formulário; o espaço em branco a seguir à sigla «T» deve ser trancado; além disso, as casas n° 15 «País de expedição/de exportação», n° 32 «Adição n°», n° 33 «Código das mercadorias», n° 35 «Massa bruta (kg)», n° 38 «Massa líquida (kg)» e, se for caso disso, n° 44 «Menções especiais, documentos apresentados, certificados e autorizações» devem ser trancadas. Deve ser inscrita na casa n° 31 «Volume e designação das mercadorias» do formulário utilizado uma referência aos números de ordem das listas de carga relativas a cada uma das duas categorias de mercadorias.

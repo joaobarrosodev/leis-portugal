@@ -1,0 +1,3 @@
+###### Artigo 897°
+
+Quando, em vez de incidir sobre um material completo, a exportação, a reexportação ou a inutilização, ou qualquer outro destino autorizado, incida sobre uma ou mais peças separadas ou sobre um ou mais elementos desse material, o reembolso ou a dispensa do pagamento consistem na diferença entre o montante dos direitos de importação referentes ao material completo e o montante dos direitos de importação que teriam sido aplicados ao material remanescente, se este último tivesse sido sujeito, no seu estado inalterado, a um regime aduaneiro que implique a obrigação de pagamento dos referidos direitos na data de sujeição do material completo ao regime.

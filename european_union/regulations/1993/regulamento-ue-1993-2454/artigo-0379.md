@@ -1,0 +1,5 @@
+###### Artigo 379°
+
+1. Quando uma remessa não tiver sido apresentada na estância de destino e não puder ser determinado o local da infracção ou da irregularidade, a estância de partida notificará desse facto o responsável principal no mais curto prazo e, o mais tardar, antes do fim do décimo primeiro mês seguinte à data do registo da declaração de trânsito comunitário.
+
+2. A notificação referida no n° 1 deve, nomeadamente, indicar o prazo dentro do qual a prova da regularidade da operação de trânsito ou do local onde a infracção foi efectivamente cometida pode ser apresentada na estância de partida, a contento das autoridades aduaneiras. Este prazo é de três meses a contar da data da notificação referida no n° 1. No termo deste prazo, se a referida prova não for apresentada, o Estado-membro competente procederá à cobrança dos direitos e demais imposições em causa. Nos casos em que este Estado-membro não é aquele em que se situa a estância de partida, esta última informará desse facto, sem demora, o referido Estado-membro.

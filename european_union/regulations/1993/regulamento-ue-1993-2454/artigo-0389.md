@@ -1,0 +1,3 @@
+###### Artigo 389°
+
+Sem prejuízo da aplicação do disposto no n° 4 do artigo 317°, as autoridades aduaneiras de cada Estado-membro podem autorizar qualquer pessoa, a seguir denominada «expedidor autorizado», que satisfaça as condições previstas no artigo 390° e que pretenda justificar o carácter comunitário das mercadorias através de um documento T2L, em conformidade com o n° 1 do artigo 315°, ou através de um dos documentos previstos no artigo 317°, a seguir designados «documentos comerciais», a utilizar esses documentos sem ter de os apresentar, para aposição de visto, às autoridades aduaneiras do Estado-membro de partida.

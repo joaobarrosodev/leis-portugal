@@ -1,0 +1,21 @@
+###### Artigo 157°
+
+1. Para efeitos do disposto no n° 1, alínea c), do artigo 32° do código, entende-se por direitos de exploração (royalties) e direitos de licença, designadamente o pagamento pelo uso de direitos relativos:
+
+- ao fabrico da mercadoria importada (nomeadamente patentes, desenhos, modelos e conhecimentos (know-how) em matéria de fabrico),
+
+ou
+
+- à venda para exportação da mercadoria importada (nomeadamente marcas comerciais ou industriais, modelos registados),
+
+ou
+
+- à utilização ou à revenda da mercadoria importada (nomeadamente direitos de autor, processos de fabrico inseparavelmente incorporados na mercadoria importada).
+
+2. Independentemente dos casos previstos no n° 5 do artigo 32° do código, quando o valor aduaneiro da mercadoria importada for determinado por aplicação do disposto no artigo 29° do código, os direitos de exploração (royalties) ou o direito de licença só serão acrescentados ao preço efectivamente pago ou a pagar se o pagamento:
+
+- estiver relacionado com a mercadoria a avaliar
+
+e
+
+- constituir uma condição de venda dessa mercadoria.

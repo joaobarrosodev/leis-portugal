@@ -1,0 +1,7 @@
+###### Artigo 50°
+
+1. O formato do certificado é de 210 × 297 milímetros, sendo autorizada uma tolerância máxima de 8 milímetros para mais e de 5 milímetros para menos no que respeita ao comprimento. O papel a utilizar é de cor branca, sem pastas mecânicas, colado para escrita e pesando, no mínimo, 64 gramas por metro quadrado, ou entre 25 e 30 gramas por metro quadrado se for utilizado papel para correio aéreo. O rosto do original está revestido de uma impressão de fundo guilhochado, de cor sépia, tornando visível qualquer falsificação por processos mecânicos ou químicos.
+
+2. O formulário do pedido deve ser impresso na língua oficial ou numa ou em várias das línguas oficiais do Estado-membro de exportação. O formulário do certificado de origem deve ser impresso numa, ou mais, das línguas oficiais da Comunidade ou, dependendo da prática e necessidades do comércio, em qualquer outra língua.
+
+3. Os Estados-membros podem proceder à impressão dos formulários de certificado de origem ou confiarem-na a tipografias que tenham recebido a sua aprovação. Neste caso, em cada formulário de certificado de origem deve ser mencionada essa aprovação. Cada certificado de origem deve conter uma menção indicando o nome e o endereço da tipografia ou um sinal permitindo a sua identificação. Além disso, deve conter um número de série, impresso ou aposto por meio de carimbo, permitindo individualizá-lo.

@@ -1,0 +1,9 @@
+###### Artigo 382°
+
+1. No que diz respeito às remessas que incluem simultaneamente mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, os documentos complementares que ostentem, respectivamente, a sigla «T1 bis» ou a sigla «T2 bis» podem ser juntos ao mesmo formulário de declaração de trânsito comunitário.
+
+Neste caso, a sigla «T» deve ser inscrita na subcasa direita da casa n° 1 deste último formulário; o espaço em branco a seguir à sigla «T» deve ser trancado; além disso, as casas n° 32 «Adição n°», n° 33 «Código das mercadorias», n° 35 «Massa bruta (kg)», n° 38 «Massa líquida (kg)» e n° 44 «Menções especiais, documentos apresentados, certificados e autorizações» devem ser trancadas. Na casa n° 31 «Volume e designação das mercadorias» do formulário da declaração de trânsito comunitário utilizado é inscrita uma referência aos números de ordem dos documentos complementares com a sigla «T1 bis» e dos documentos complementares com a sigla «T2 bis».
+
+2. No caso de não ter sido inscrita na subcasa direita da casa n° 1 do formulário utilizado uma das siglas «T1», «T1 bis», «T2» ou «T2 bis» ou quando, tratando-se de remessas que incluam simultaneamente mercadorias que devam circular ao abrigo do regime de trânsito comunitário externo e mercadorias que devam circular ao abrigo do regime de trânsito comunitário interno, as disposições previstas no n° 1 e no artigo 383° não tiverem sido respeitadas, considera-se que as mercadorias transportadas ao abrigo de tais documentos circulam ao abrigo do regime de trânsito comunitário externo.
+
+Todavia, para efeitos de aplicação dos direitos de exportação ou das medidas previstas para a exportação no âmbito da política comercial comum, considera-se que essas mercadorias circulam ao abrigo do regime de trânsito comunitário interno.

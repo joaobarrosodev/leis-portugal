@@ -1,0 +1,3 @@
+###### Artigo 172°
+
+Quando as autoridades aduaneiras de um Estado-membro autorizarem um declarante a fornecer ou a preencher posteriormente determinados elementos da declaração de introdução em livre prática sob a forma de uma declaração periódica, essa autorização pode, a pedido do declarante, prever que seja considerada uma taxa única para a conversão, na moeda nacional do Estado-membro em causa, dos elementos utilizados para determinar o valor aduaneiro, expressos em determinada moeda. Nesse caso, entre as taxas verificadas nos termos do presente capítulo, é considerada a aplicável no primeiro dia do período abrangido pela declaração.

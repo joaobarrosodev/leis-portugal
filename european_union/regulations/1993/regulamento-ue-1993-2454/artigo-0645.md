@@ -1,0 +1,3 @@
+###### Artigo 645°
+
+Quando os produtos compensadores que resultam de operações de aperfeiçoamento activo no âmbito do sistema de draubaque são expedidos para outra estância de controlo no mesmo ou noutro Estado-membro ao abrigo do regime de trânsito comunitário externo (susceptível de constituir justificação para um pedido de reembolso), e estes produtos são objecto de um pedido de nova autorização de aperfeiçoamento activo, as autoridades aduaneiras habilitadas a quem compete emitir esta nova autorização, quer com o sistema suspensivo quer com o sistema de draubaque, utilizam o boletim INF 1 referido no artigo 611°, com vista a determinar o montante dos direitos de importação a cobrar eventualmente ou o montante da dívida aduaneira susceptível de ser constituída.

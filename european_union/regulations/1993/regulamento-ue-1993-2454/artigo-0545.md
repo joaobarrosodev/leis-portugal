@@ -1,0 +1,9 @@
+###### Artigo 545°
+
+1. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela reexportação desses produtos ou dessas mercadorias, esta processar-se-á de acordo com o procedimento de domiciliação referido no artigo 283°
+
+2. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela introdução em livre prática desses produtos ou mercadorias, esta processar-se-á de acordo com o procedimento de domiciliação referido nos artigos 263° a 267°
+
+3. Quando o apuramento do regime de aperfeiçoamento activo relativo aos produtos compensadores ou às mercadorias no seu estado inalterado ou o apuramento do regime de transformação sob controlo aduaneiro relativo aos produtos transformados ou às mercadorias no seu estado inalterado se efectuar no momento da saída dos locais do entreposto aduaneiro pela sujeição a um regime aduaneiro com excepção da introdução em livre prática ou da reexportação, esta sujeição processar-se-á de acordo com os procedimentos normais ou simplificados previstos para esse efeito.
+
+4. Não é necessário proceder a uma anotação da saída dos produtos compensadores ou das mercadorias no seu estado inalterado ou de produtos transformados ou de mercadorias no seu estado inalterado dos locais do entreposto aduaneiro na contabilidade de existências do entreposto aduaneiro.
