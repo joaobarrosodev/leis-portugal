@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-02-01 | Portaria n.º 61/84 |
 | 1987-01-11 | Decreto-Lei n.º 8/87 |
 | 1988-11-14 | Decreto-Lei n.º 411/88 |
+| 1989-09-26 | Decreto-Lei n.º 314/89 |

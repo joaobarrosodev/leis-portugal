@@ -2,22 +2,26 @@
 
 Estão isentos do pagamento da taxa de estacionamento no porto:
 
-a) Os navios das armadas portuguesa e estrangeiras, em visita oficial, e as de nações que concedam igual regalia;
+a) Os navios da Armada portuguesa;
 
-b) As embarcações do Estado, excepto as de empresas públicas e de empresas nacionalizadas;
+b) Os navios de armadas estrangeiras em visita oficial ou de países que concedam igual isenção aos navios da Armada portuguesa;
 
-c) As embarcações encarregadas de missões científicas;
+c) As embarcações do Estado, excepto as de empresas públicas e de empresas nacionalizadas;
 
-d) Os navios-hospitais;
+d) As embarcações encarregadas de missões científicas;
 
-e) As embarcações que entrem no porto exclusivamente para desembarcar náufragos, feridos, doentes ou tripulantes, apenas pelo tempo em que se mantiver a causa da sua entrada;
+e) Os navios-hospitais;
 
-f) As embarcações de tráfego local e de pesca, até 100 tAB, desde que não ocupem espaço ou obras fora dos locais especificamente destinados às suas actividades;
+f) As embarcações que entrem no porto exclusivamente para desembarcar náufragos, feridos, doentes ou tripulantes, apenas pelo tempo em que se mantiver a causa da sua entrada;
 
-g) As lanchas e os rebocadores nacionais exclusivamente empregados nos serviços do porto;
+g) As embarcações de tráfego local e de pesca até 100 tAB, desde que não ocupem espaço ou obras fora dos locais especificamente destinados às suas actividades;
 
-h) As embarcações para desmantelar e as que estejam efectuando, de uma forma seguida e regular, grandes reparações ou fabricos, enquanto se mantiverem nas instalações privativas dos estaleiros;
+h) As lanchas e os rebocadores nacionais exclusivamente empregados nos serviços do porto;
 
-i) As embarcações ou construções flutuantes destinadas a fins especiais, enquanto permanecerem nos portos no interesse das respectivas administrações portuárias;
+i) As embarcações para desmantelar e as que estejam efectuando, de uma forma seguida e regular, grandes reparações ou fabricos, enquanto se mantiverem nas instalações privativas dos estaleiros;
 
-j) As embarcações de tráfego local afectas, por licença ou contrato de concessão, a carreiras regulares de passageiros, veículos e mercadorias, nas zonas sob jurisdição das administrações portuárias.
+j) As embarcações o construções flutuantes destinadas a fins especiais, enquanto permanecerem nos portos no interesse das respectivas administrações portuárias;
+
+l) As embarcações de tráfego local afectas, por licença ou contrato de concessão, a carreiras regulares de passageiros, veículos e mercadorias, nas zonas sob jurisdição das administrações portuárias.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 314/89 - Diário da República n.º 218/1989, Série I de 1989-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1989-547657), em vigor a partir de 1989-09-26
