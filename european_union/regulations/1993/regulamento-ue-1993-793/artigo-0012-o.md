@@ -1,0 +1,7 @@
+###### Artigo 12o — Obrigações relativas à comunicação de informações complementares e à realização de ensaios complementares
+
+1. Qualquer fabricante ou importador de uma substância incluída nas listas prioritárias referidas no no 1 do artigo 8o que tenha fornecido informações, nos termos dos artigos 3o e 4o, deverá, num prazo estabelecido, fornecer ao relator as informações que possua sobre essa substância, bem como os resultados dos ensaios referidos nos nos 1 e 2 do artigo 9o e no no 2 do artigo 10o
+
+2. Sem prejuízo do no 2 do artigo 7o, sempre que existam razões válidas para considerar que uma substância existente pode representar um risco grave para o homem ou para o ambiente, a decisão de solicitar ao(s) fabricante(s) e ao(s) importador(es) da dita substância que forneçam as informações de que dispõem e/ou que submetam a referida substância a ensaios e apresentem um relatório sobre os resultados obtidos será adoptada em conformidade com o processo previsto no artigo 15o
+
+3. No caso de uma substância produzida ou importada, estreme ou contida numa preparação, por vários fabricantes ou importadores, os ensaios referidos nos nos 1 e 2 podem ser efectuados por um ou mais fabricantes ou importadores em nome de outros fabricantes ou importadores interessados. Os outros fabricantes ou importadores interessados devem fazer referência aos ensaios efectuados por esse(s) fabricante(s) ou importador(es) e devem comparticipar nas despesas numa base justa e equitativa.
