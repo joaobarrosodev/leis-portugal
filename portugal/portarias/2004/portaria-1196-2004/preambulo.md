@@ -10,7 +10,9 @@ Com fundamento no disposto nos artigos 11.º e 12.º e na alínea a) do n.º 2 d
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Turismo, o seguinte:
 
-1.º São anexados à zona de caça turística renovada pela [Portaria n.º 224/2002](https://diariodarepublica.pt/dr/detalhe/portaria/224-2002-265521), de 12 de Março, vários prédios rústicos sitos na freguesia de Pedrógão, município da Vidigueira, com a área de 347,9698 ha, ficando a mesma com a área total de 676 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça turística renovada pela [Portaria n.º 224/2002](https://diariodarepublica.pt/dr/detalhe/portaria/224-2002-265521), de 12 de Março, vários prédios rústicos sitos na freguesia de Pedrógão, município da Vidigueira, com a área de 675,5690 ha, ficando a mesma com a área total de 1003 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 351/2005](https://diariodarepublica.pt/dr/detalhe/portaria/351-2005-564229), publicado em 2005-04-01.
 
 2.º A presente anexação só produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
@@ -18,4 +20,4 @@ Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Turismo
 
 Pelo Ministro da Agricultura, Pescas e Florestas, Luís António Pires Pinheiro, Secretário de Estado das Florestas, em 17 de Agosto de 2004. - O Ministro do Turismo, Telmo Augusto Gomes de Noronha Correia, em 25 de Agosto de 2004.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2004/09/219b00/60226022.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2005/04/064b00/27832783.pdf)
