@@ -1,6 +1,4 @@
-###### Artigo 3.º
-
-Estrutura
+###### Artigo 3.º — Estrutura
 
 A DRCI compreende os seguintes órgãos e serviços:
 
@@ -16,8 +14,8 @@ e) Direcção de Serviços do Comércio;
 
 f) Direcção de Serviços da Indústria;
 
-g) Serviço de Apoio às Pequenas e Médias Empresas e ao Investimento;
+g) Direcção de Serviços de Energia;
 
-h) Direcção de Serviços de Energia;
+h) O Departamento dos Serviços Administrativos.
 
-i) Repartição dos Serviços Administrativos.
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 5/2000/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2000-411355), publicado em 2000-03-15.

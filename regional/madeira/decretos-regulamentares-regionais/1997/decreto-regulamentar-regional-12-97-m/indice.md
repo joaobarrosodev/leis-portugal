@@ -16,7 +16,7 @@
 
 #### SECÇÃO I
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Estrutura](artigo-0003.md)
 
 #### SECÇÃO II — Director regional
 
@@ -60,11 +60,15 @@
 
 [Artigo 13.º — Quadro de pessoal](artigo-0013.md)
 
+[Artigo 13.º-A — Chefes de departamento](artigo-0013-a.md)
+
+[Artigo 13.º-B](artigo-0013-b.md)
+
 [Artigo 14.º — Regime](artigo-0014.md)
 
 #### SECÇÃO II
 
-[Artigo 15.º](artigo-0015.md)
+[Artigo 15.º — Categorias de operador de reprografia e de auxiliar de limpeza](artigo-0015.md)
 
 ### CAPÍTULO IV — Disposições finais e transitórias
 
