@@ -8,7 +8,7 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Agricultura e do Ambiente e Recursos Naturais, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Tuizelo e Santalha, município de Vinhais, com a área de 2978,90 ha.
+1.ºFicam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Tuizelo e Santalha, município de Vinhais, com uma área de 2783,60 ha.
 
 1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
 
@@ -29,5 +29,3 @@ Manda o Governo, pelos Ministros da Agricultura e do Ambiente e Recursos Naturai
 8.º Esta concessão é renovável nos termos do disposto no artigo 73.º do Decreto-Lei n.º 274-A/88.
 
 Ministérios da Agricultura e do Ambiente e Recursos Naturais.
-
-> Alterado pelo/a [Portaria n.º 742/97 - Diário da República n.º 195/1997, Série I-B de 1997-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/742-1997-193413), em vigor a partir de 1997-08-26

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-07-15 | Portaria n.º 722-E14/92 |
 | 1997-08-26 | Portaria n.º 742/97 |
+| 1999-12-21 | Portaria n.º 1082/99 |
