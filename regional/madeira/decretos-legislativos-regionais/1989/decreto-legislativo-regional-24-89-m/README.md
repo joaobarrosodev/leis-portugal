@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 24/89/M
+
+Estabelece a estrutura orgânica da Assembleia Legislativa Regional da Madeira. Revoga o Decreto Regional n.º 19/81/M,
+
+- Identificador: `pt:dre:547059:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/1989-207925281)
+- Registo no leis-portugal: `data/regional/madeira/decretos-legislativos-regionais/1989/decreto-legislativo-regional-24-89-m.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1989-09-07 | Decreto Legislativo Regional n.º 24/89/M |
