@@ -106,7 +106,7 @@
 
 [Artigo 29.º](anexo/artigo-0028.md)
 
-[Artigo 30.º](anexo/artigo-0029.md)
+[Artigo 30.º — Prazo da entrega da declaração de imposto](anexo/artigo-0029.md)
 
 [Artigo 31.º](anexo/artigo-0030.md)
 
