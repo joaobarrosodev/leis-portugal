@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-08-23 | Resolução da Assembleia da República n.º 52/97 |
+| 1997-10-15 | Declaração de Rectificação n.º 16/97 |

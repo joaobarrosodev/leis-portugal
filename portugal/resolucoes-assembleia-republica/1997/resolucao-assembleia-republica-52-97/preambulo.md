@@ -14,7 +14,9 @@ Luís Miguel Kolback da Veiga.
 
 José Miguel Alarcão Júdice.
 
-Margarida Augusto Martins Blasco Telles de Abreu.
+Maria Margarida Blasco Martins Augusto Telles de Abreu.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 16/97](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-1997-667762), publicado em 1997-10-15.
 
 Aprovada em 31 de Julho de 1997.
 
