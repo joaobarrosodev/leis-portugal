@@ -11,35 +11,3 @@ Pretende-se, em conclusão, através do presente decreto-lei, criar as condiçõ
 Nestes termos:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-Artigo 1.º - 1 - O presente diploma autoriza o Estado e as empresas públicas do sector de seguros a transformarem a empresa pública Companhia Portuguesa de Resseguros, E. P. - criada pelo [Decreto-Lei n.º 403/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/403-1979-365530), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 517/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/517-1979-365747), de 28 de Dezembro - em sociedade anónima de capitais públicos, sob a denominação «Companhia Portuguesa de Resseguros, S. A. R. L.».
-
-2 - A Companhia Portuguesa de Resseguros, S. A. R. L., reger-se-á pelos seus estatutos e, subsidiariamente, pelas regras aplicáveis às sociedades anónimas.
-
-Art. 2.º - 1 - A Companhia Portuguesa de Resseguros, S. A. R. L., mantém, nos termos do presente diploma, a personalidade jurídica atribuída à Companhia Portuguesa de Resseguros, E. P., conservando a universalidade dos bens, direitos e obrigações, incluindo as posições contratuais integrantes do activo e passivo desta.
-
-2 - O presente diploma é título bastante para a comprovação do previsto no número anterior, para todos os efeitos legais, incluindo os de registo.
-
-Art. 3.º - 1 - A Companhia Portuguesa de Resseguros, S. A. R. L., tem inicialmente como accionistas as empresas públicas do sector de seguros e os fundos autónomos existentes no âmbito da actividade seguradora.
-
-2 - Poderão igualmente ser accionistas o Estado e empresas públicas de qualquer sector de actividade.
-
-3 - O capital estatutário inicial é de 250000 contos, que se encontra integralmente realizado.
-
-Art. 4.º As acções da Companhia Portuguesa de Resseguros, S. A. R. L., poderão ser utilizadas para representação das provisões técnicas das seguradoras.
-
-Art. 5.º - 1 - Os trabalhadores da Companhia Portuguesa de Resseguros, S. A. R. L., encontram-se submetidos ao contrato colectivo de trabalho para a actividade seguradora e ao regime geral da segurança social.
-
-2 - Os trabalhadores ao serviço da Companhia Portuguesa de Resseguros, E. P., mantêm todos os direitos e regalias emergentes do contrato colectivo de trabalho que detiverem à data da entrada em funcionamento da Companhia Portuguesa de Resseguros, S. A. R. L.
-
-3 - Os funcionários do Estado, de institutos públicos ou de empresas públicas podem ser autorizados pelos respectivos ministros das tutelas a exercer funções na Companhia Portuguesa de Resseguros, S. A. R. L., em regime de requisição, conservando todos os direitos e regalias inerentes ao seu quadro de origem.
-
-Art. 6.º O estatuto inicial da Companhia Portuguesa de Resseguros, S. A. R. L., que deverá constar de escritura pública, será o que for estabelecido em diploma legal, a publicar no prazo de 30 dias a contar da data da publicação do presente diploma.
-
-Visto e aprovado em Conselho de Ministros de 5 de Agosto de 1982. - Francisco José Pereira Pinto Balsemão.
-
-Promulgado em 30 de Setembro de 1982.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
