@@ -5,15 +5,3 @@ Dadas as características nitidamente urbanas do troço da estrada nacional n.º
 Assim:
 
 O Governo decreta, nos termos da alínea g) do artigo 202.º da Constituição, o seguinte:
-
-Artigo único - 1 - O término da estrada nacional n.º 1 é fixado no quilómetro 301,692, sob a passagem superior existente integrada na Rua de Soares dos Reis.
-
-2 - O troço da actual estrada nacional n.º 1, entre os quilómetros 301,692 e 304,192, que constitui a Avenida da República, é transferido do domínio público do Estado para o da Câmara Municipal de Vila Nova de Gaia, deixando de pertencer à rede nacional.
-
-Mário Soares - Henrique Teixeira Queirós de Barros - Joaquim Jorge de Pinho Campinos - Manuel da Costa Brás - João Orlindo de Almeida Pina.
-
-Promulgado em 21 de Dezembro de 1977.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
