@@ -52,7 +52,9 @@ O número de embalagem do lote, entendendo-se por lote de fabrico a quantidade d
 
 8.º Os fabricantes só podem entregar ao organismo de intervenção manteiga da sua própria produção.
 
-9.º O pagamento da manteiga é efectuado no prazo de 60 dias a contar da data da entrega do produto ao organismo de intervenção.
+9.º O pagamento da manteiga é efectuado pelo organismo de intervenção entre os 90 e os 120 dias seguintes à data da entrega do produto no entreposto frigorífico.
+
+> Alterado pelo/a [Portaria n.º 566-A/87](https://diariodarepublica.pt/dr/detalhe/portaria/566-a-1987-345293), publicado em 1987-07-07.
 
 10.º Sempre que o produto apresentado à intervenção não estiver conforme com as normas de qualidade exigidas nos termos desta portaria o vendedor deverá:
 
@@ -120,7 +122,9 @@ O número da embalagem do lote, entendendo-se por lote de fabrico a quantidade d
 
 23.º Os fabricantes só podem entregar ao organismo de intervenção leite em pó magro da sua própria produção.
 
-24.º O pagamento do leite em pó é efectuado num prazo de 60 dias a contar da data da entrega do produto ao organismo de intervenção.
+24.º O pagamento do leite em pó é efectuado pelo organismo de intervenção entre os 90 e os 120 dias seguintes à data da entrega do produto no armazém.
+
+> Alterado pelo/a [Portaria n.º 566-A/87](https://diariodarepublica.pt/dr/detalhe/portaria/566-a-1987-345293), publicado em 1987-07-07.
 
 25.º Sempre que o produto apresentado à intervenção não estiver conforme com as normas de qualidade exigidas nos termos desta portaria o vendedor deverá:
 
@@ -145,6 +149,10 @@ c) Se o pagamento já tiver sido efectuado, as despesas financeiras são calcula
 29.º As ofertas apresentadas com vista a uma adjudicação só serão tomadas em consideração mediante a constituição de uma caução a determinar pelo organismo de intervenção.
 
 30.º O leite em pó só pode ser armazenado em armazéns designados pelo organismo de intervenção.
+
+31.º O Governo, nos despachos referidos nos n.os 7.º e 22.º desta portaria, poderá prever ainda outras condições de aplicação do regime de intervenção que visem suspender a aceitação de pedidos de compra ao organismo de intervenção, designadamente quando forem ultrapassados os limites quantitativos fixados para a compra por aquele organismo de intervenção, sem que, no mercado, os preços tenham descido em correspondência com o excesso de produção verificado.
+
+> Aditado pelo/a [Portaria n.º 566-A/87](https://diariodarepublica.pt/dr/detalhe/portaria/566-a-1987-345293), publicado em 1987-07-07.
 
 Ministérios das Finanças, da Agricultura, Pescas e Alimentação e da Indústria e Comércio.
 
