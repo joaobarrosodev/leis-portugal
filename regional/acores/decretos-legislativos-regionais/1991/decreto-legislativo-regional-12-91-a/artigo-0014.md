@@ -4,6 +4,8 @@
 
 2 - As entidades mencionadas no número anterior deverão entregar ao Governo Regional, até 20 de Outubro, os pareceres a que se refere o n.º 2 do artigo 6.º
 
-3 - O Governo apresentará à Assembleia Legislativa Regional dos Açores, até 25 de Outubro de cada ano, a proposta do Plano Regional ou planos regionais que lhe competir elaborar.
+3 - O Governo Regional apresentará à Assembleia Legislativa Regional dos Açores, até 31 de Outubro de cada ano, a proposta do Plano Regional ou planos regionais que lhe competir elaborar.
 
-4 - Se a realização de eleições para os órgãos de Governo próprio da Região não permitir o cumprimento dos prazos legalmente estabelecidos, a proposta do Plano Regional deverá ser apresentada à Assembleia Legislativa Regional até ao 60.º dia após a aprovação dia após a aprovação do Programa do Governo.
+4 - Se a realização de eleições para os órgãos de Governo próprio da Região não permitir o cumprimento dos prazos legalmente estabelecidos, a proposta do Plano Regional deverá ser apresentada à Assembleia Legislativa Regional até ao 90.º dia após a data de aprovação do Programa do Governo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 1/2001/A - Diário da República n.º 11/2001, Série I-A de 2001-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2001-341431), em vigor a partir de 2001-01-14

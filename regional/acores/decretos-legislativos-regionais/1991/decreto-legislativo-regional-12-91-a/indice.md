@@ -47,3 +47,5 @@
 [Artigo 17.º — Audição das autarquias locais](artigo-0017.md)
 
 [Artigo 18.º — Revogação](artigo-0018.md)
+
+[Assinatura](assinatura.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-08-26 | Decreto Legislativo Regional n.º 12/91/A |
+| 2001-01-14 | Decreto Legislativo Regional n.º 1/2001/A |
