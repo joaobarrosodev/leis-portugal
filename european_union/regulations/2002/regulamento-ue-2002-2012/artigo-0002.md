@@ -1,8 +1,8 @@
 ###### Artigo 2.º
 
-1. A pedido de um Estado-Membro ou de um país cuja adesão à União Europeia esteja em negociação, adiante designado por "Estado beneficiário", a intervenção do Fundo pode ser desencadeada se ocorrer no território desse Estado uma catástrofe natural de grandes proporções com graves repercussões nas condições de vida dos cidadãos, no meio natural ou na economia de uma ou mais regiões ou de um ou mais Estados.
+1. A pedido de um Estado-Membro ou de um país cuja adesão à União Europeia esteja em negociação, adiante designado por «Estado beneficiário»[►C1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002R2012R(01):PT:NOT), a intervenção do Fundo pode ser desencadeada principalmente ◄ se ocorrer no território desse Estado uma catástrofe natural de grandes proporções com graves repercussões nas condições de vida dos cidadãos, no meio natural ou na economia de uma ou mais regiões ou de um ou mais Estados.
 
-2. Na acepção do presente regulamento, entende-se por "catástrofe de grandes proporções" uma catástrofe que provoque prejuízos cuja estimativa, em pelo menos um dos Estados abrangidos, seja superior a mais de 3 mil milhões de euros, a preços de 2002, ou represente mais de 0,6 % do RNB do Estado em causa.
+2. Na acepção do presente regulamento, entende-se por «catástrofe de grandes proporções» uma catástrofe que provoque prejuízos cuja estimativa, em pelo menos um dos Estados abrangidos, seja superior a mais de 3 mil milhões de euros, a preços de 2002, ou represente mais de 0,6 % do RNB do Estado em causa.
 
 Excepcionalmente, também pode beneficiar do auxílio do fundo um Estado-Membro limítrofe, ou outro país vizinho cuja adesão à União Europeia esteja em negociação, que tenha sido atingido pela mesma catástrofe.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-11-14 | Regulamento (CE) n.° 2012/2002 do Conselho, de 11 de Novembro de 2002 |
+| 2002-11-15 | leis-portugal (ato por identificar) |
