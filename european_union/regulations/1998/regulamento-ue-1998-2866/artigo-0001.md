@@ -1,0 +1,25 @@
+###### Artigo 1º
+
+As taxas de conversão irrevogavelmente fixadas entre o euro e as moedas dos Estados-membros que adoptam o euro são as seguintes:
+
+1 euro // = 40,3399 francos belgas
+
+// = 1,95583 marcos alemães
+
+// = 166,386 pesetas espanholas
+
+// = 6,55957 francos franceses
+
+// = 0,787564 libras irlandesas
+
+// = 1 936,27 liras italianas
+
+// = 40,3399 francos luxemburgueses
+
+// = 2,20371 florins neerlandeses
+
+// = 13,7603 xelins austríacos
+
+// = 200,482 escudos portugueses
+
+// = 5,94573 marcas finlandesas
