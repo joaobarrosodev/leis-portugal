@@ -24,6 +24,10 @@ Art. 3.º - 1 - A Sociedade goza de personalidade jurídica desde a data de entr
 
 2 - O registo da Sociedade é isento de quaisquer taxas e emolumentos.
 
+3 - Os donativos, em dinheiro ou em espécie, concedidos à sociedade Lisboa 94 - Sociedade Promotora de Lisboa Capital Europeia da Cultura, S. A., serão abatidos à matéria colectável em IRS ou considerados custos para efeitos de IRC, sem qualquer dos limites referidos no n.º 2 do artigo 56.º do CIRS ou no n.º 1 do artigo 39.º do CIRC, em valor correspondente a 115% do respectivo total.
+
+> Aditado pelo/a [Decreto-Lei n.º 65/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-1993-628039), publicado em 1993-03-10.
+
 Art. 4.º O representante do Estado na assembleia geral é designado por despacho conjunto do Ministro das Finanças e do membro do Governo responsável pela área da cultura.
 
 Visto e aprovado em Conselho de Ministros de 11 de Junho de 1992. - Aníbal António Cavaco Silva - Jorge Braga de Macedo - Luís Francisco Valente de Oliveira - Álvaro José Brilhante Laborinho Lúcio - João de Deus Rogado Salvador Pinheiro - António Fernando Couto dos Santos - Joaquim Martins Ferreira do Amaral - Fernando Manuel Barbosa Faria de Oliveira.
