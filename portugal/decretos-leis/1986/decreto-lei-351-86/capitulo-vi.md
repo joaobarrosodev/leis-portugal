@@ -6,6 +6,4 @@ Art. 27.º Os presentes estatutos produzem efeitos a partir da data da entrada e
 
 Art. 28.º Em todos os casos omissos nestes estatutos serão observadas as disposições gerais de direito aplicáveis a sociedades anónimas de responsabilidade limitada e as especiais que vigorarem sobre os bancos e as suas operações.
 
-Art. 29.º - 1 - A sociedade dissolve-se nos casos e termos legais.
-
-2 - A liquidação da sociedade reger-se-á pelas disposições da lei e destes estatutos e pelas deliberações da assembleia geral.
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.

@@ -6,7 +6,7 @@ Art. 4.º - 1 - O capital social é de 6000000000$00, está integralmente subscr
 
 3 - As acções são livremente transferíveis entre as entidades referidas no número anterior.
 
-4 - Poderá haver acções preferenciais sem voto, nos termos da legislação geral sobre sociedades anónimas, até ao montante de 20% do capital social.
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 Art. 5.º - 1 - A sociedade terá um fundo de reserva sem limite máximo, constituído pela transferência de lucros líquidos apurados em cada exercício, de acordo com a deliberação da assembleia geral.
 

@@ -10,7 +10,9 @@ Art. 10.º - 1 - A assembleia geral é formada pelos accionistas com direito de 
 
 5 - O Estado é representado na assembleia geral pela pessoa que for designada por despacho do Ministro das Finanças.
 
-6 - Os restantes accionistas que sejam pessoas colectivas deverão indicar, por carta dirigida ao presidente da mesa, quem os representará na assembleia geral.
+6 - Os restantes accionistas deverão indicar, por carta dirigida ao presidente da mesa, quem os representará na assembleia geral.
+
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 7 - Nenhum accionista se poderá fazer representar por duas ou mais pessoas.
 
@@ -20,7 +22,9 @@ a) Apreciar o relatório do conselho de administração, discutir e votar o bala
 
 b) Eleger a mesa da assembleia geral, os administradores e os membros do conselho fiscal;
 
-c) Deliberar sobre quaisquer alterações dos estatutos e aumentos de capital;
+c) Deliberar sobre alterações dos estatutos e aumentos de capital em conformidade com o diploma que cria a sociedade anónima;
+
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 d) Autorizar a aquisição e alienação de imóveis, e bem assim investimentos, uns e outros de valor superior a 20% do capital social;
 
@@ -41,6 +45,10 @@ Art. 14.º - 1 - O conselho de administração é composto por um presidente e p
 2 - O mandato dos membros do conselho de administração é de três anos e é renovável.
 
 3 - As vagas ou impedimentos que ocorram no conselho de administração serão preenchidos pelo próprio conselho de administração até que a primeira assembleia geral sobre eles preveja definitivamente.
+
+4 - O disposto nos números anteriores aplicar-se-á com salvaguarda do disposto no artigo 31.º da [Lei n.º 46/79](https://diariodarepublica.pt/dr/detalhe/lei/46-1979-369580), de 12 de Setembro, aumentando correspondentemente, se necessário, o número de vogais previsto no n.º 1 deste artigo.
+
+> Aditado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 Art. 15.º - 1 - Ao conselho de administração compete, além das atribuições gerais que por lei lhe são conferidas:
 
@@ -94,15 +102,13 @@ b) Pela assinatura dos mandatários constituídos no âmbito e nos termos do cor
 
 4 - O conselho de administração poderá deliberar, em termos e dentro dos limites legais, que certos documentos da sociedade sejam assinados por processos mecânicos ou chancela.
 
-Art. 20.º - 1 - A fiscalização da actividade social compete a um conselho fiscal, composto por um presidente, dois vogais efectivos e um suplemente, todos eleitos em assembleia geral.
+Art. 20.º - 1 - A fiscalização da actividade social compete a um conselho fiscal, composto por um presidente, dois vogais efectivos e dois suplentes, sendo um dos efectivos e um dos suplentes eleitos pelos trabalhadores em acto eleitoral para o efeito convocado e os restantes eleitos em assembleia geral.
 
-2 - Um dos vogais efectivos será revisor oficial de contas.
+2 - Um dos vogais efectivos será revisor oficial de contas ou sociedade de revisores oficiais de contas.
 
-3 - A assembleia geral poderá designar como vogal efectivo um representante dos trabalhadores da sociedade que previamente haja sido indicado por estes.
+3 - O mandato dos membros do conselho fiscal é de três anos, renovável.
 
-4 - O mandato dos membros do conselho fiscal é de três anos e é renovável.
-
-5 - Por deliberação da assembleia geral poderão as funções do conselho fiscal ser cometidas a uma sociedade revisora de contas.
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 Art. 21.º - 1 - Ao conselho fiscal compete, em especial:
 
@@ -110,7 +116,9 @@ a) Examinar, sempre que o julgue conveniente e pelo menos uma vez por mês, a es
 
 b) Acompanhar o funcionamento da instituição e o cumprimento das leis, dos estatutos e do regulamento que lhe são aplicáveis;
 
-c) Assistir às reuniões do conselho de administração sempre que o entenda conveniente;
+c) Assistir às reuniões do conselho de administração sempre que o entenda conveniente, sendo obrigatória nas reuniões ordinárias, por escala, a presença de um dos seus membros;
+
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
 
 d) Pedir a convocação extraordinária da assembleia geral sempre que o entenda conveniente;
 

@@ -8,8 +8,12 @@ Art. 24.º O regime jurídico do pessoal é definido:
 
 a) Pelas leis gerais do contrato individual de trabalho;
 
-b) Pelas convenções colectivas de trabalho a que a empresa estiver obrigada;
+b) Pela convenção colectiva de trabalho do sector bancário;
 
-c) Pelas demais normas que integrem o estatuto do pessoal da empresa, elaborado pelo conselho de administração;
+c) Por qualquer outro instrumento de regulamentação colectiva de trabalho a que a empresa estiver obrigada;
 
-d) Pelas normas de cada contrato individual de trabalho.
+d) Pelas demais normas que integrem o estatuto do pessoal da empresa, elaborado pelo conselho de administração;
+
+e) Pelas normas de cada contrato individual de trabalho.
+
+> Alterado pelo/a [Lei n.º 13/87](https://diariodarepublica.pt/dr/detalhe/lei/13-1987-666147), publicado em 1987-04-07.
