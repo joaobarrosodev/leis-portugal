@@ -22,11 +22,11 @@
 
 [Artigo 7.º — (Preenchimento e envio do envelope ao Ministério da Administração Interna)](artigo-0007.md)
 
-[Artigo 8.º — (Remessa dos boletins de voto)](artigo-0008.md)
+[Artigo 8.º — Organização do processo eleitoral no estrangeiro](artigo-0008.md)
 
 [Artigo 9.º — (Modo como vota o eleitor residente no estrangeiro)](artigo-0009.md)
 
-[Artigo 10.º — (Voto em branco ou nulo)](artigo-0010.md)
+[Artigo 10.º — Voto nulo](artigo-0010.md)
 
 [Artigo 11.º — (Edital sobre as assembleias de recolha e contagem de votos)](artigo-0011.md)
 
@@ -55,3 +55,5 @@
 [Artigo 22.º — (Legislação aplicável)](artigo-0022.md)
 
 [Artigo 23.º — (Entrada em vigor)](artigo-0023.md)
+
+[Assinatura](assinatura.md)
