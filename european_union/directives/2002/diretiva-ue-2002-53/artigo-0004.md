@@ -14,12 +14,10 @@ c) Para a admissão de variedades (linhas puras, híbridos) que se destinam excl
 
 4. As variedades geneticamente modificadas, na acepção dos n.os 1 e 2 do artigo 2.o da Directiva 90/220/CEE, só serão aceites se tiverem sido tomadas todas as medidas adequadas para evitar efeitos adversos para a saúde humana e o ambiente.
 
-5. Todavia, sempre que sementes de uma variedade vegetal se destinem a ser utilizadas como alimentos ou ingredientes alimentares incluídos no âmbito do Regulamento (CE) n.o 258/97, esses alimentos ou ingredientes alimentares não devem:
+[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R1829:PT:NOT)
 
-- representar um perigo para o consumidor,
+5. Além disso, quando material derivado de uma variedade vegetal se destine a ser utilizado em géneros alimentícios abrangidos pelo artigo 3.o ou em alimentos para animais abrangidos pelo artigo 15.o do Regulamento (CE) n.o 1829/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003, relativo aos géneros alimentícios e alimentos para animais geneticamente modificados, essa variedade só pode ser aceite se tiver sido aprovada em conformidade com o referido regulamento ([12](http://publications.europa.eu/resource/cellar/b3f5726f-2b2c-4c05-bb01-93102973d820.0018.02/DOC_1#E0012)).
 
-- induzir o consumidor em erro,
-
-- divergir dos alimentos ou ingredientes alimentares que se destinam a substituir de tal modo que o seu consumo normal seja, em termos nutricionais, desvantajoso para o consumidor.
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32002L0053:PT:NOT)
 
 6. No interesse da conservação dos recursos genéticos vegetais tal como especificado no n.o 2 do artigo 20.o, os Estados-Membros podem não respeitar os critérios de admissão constantes da primeira frase do n.o 1, desde que sejam fixadas condições específicas de acordo com o procedimento referido no n.o 2 do artigo 23.o, tendo em consideração os requisitos previstos no n.o 3, alíneas a) e b) do artigo 20.o
