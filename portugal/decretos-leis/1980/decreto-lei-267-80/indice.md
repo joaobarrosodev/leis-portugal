@@ -208,7 +208,7 @@
 
 [Artigo 77.º — Voto antecipado](artigo-0077-2.md)
 
-[Artigo 78.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança e trabalhadores dos transportes](artigo-0078-2.md)
+[Artigo 78.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva](artigo-0078-2.md)
 
 [Artigo 79.º — Modo de exercício do direito de voto por estudantes](artigo-0079.md)
 

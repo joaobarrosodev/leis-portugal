@@ -10,8 +10,10 @@
 
 5 - Aquela autoridade decide a reclamação em vinte e quatro horas e, se a atender, procede imediatamente a nova designação através de sorteio efectuado no edifício da câmara municipal e na presença dos delegados das listas concorrentes à eleição na secção de voto em causa.
 
-6 - Até cinco dias antes do dia das eleições, o presidente da câmara lavra o alvará de nomeação dos membros das mesas das assembleias eleitorais e participa as nomeações ao membro do Governo Regional com competência em matéria eleitoral e às juntas de freguesia competentes.
+6 - Até cinco dias antes do dia das eleições, o presidente da câmara municipal lavra o alvará de nomeação dos membros das mesas das assembleias eleitorais e participa as nomeações ao membro do Governo Regional com competência em matéria eleitoral e às juntas de freguesia competentes.
 
 7 - Os que forem designados membros de mesa de assembleia eleitoral e que até três dias antes das eleições justifiquem, nos termos legais, a impossibilidade de exercerem essas funções são imediatamente substituídos, nos termos do n.º 2, pelo presidente da câmara municipal.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 9/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2000-580786), em vigor a partir de 2000-07-15
 
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15
