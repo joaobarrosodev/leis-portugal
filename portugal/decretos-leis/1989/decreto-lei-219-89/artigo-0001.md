@@ -11,3 +11,5 @@
 5 - Cada um dos vogais terá um substituto designado nos termos do número anterior, sendo o vogal director-geral substituído pelo subdirector-geral da mesma Junta.
 
 6 - O presidente e os vogais da Junta auferirão remuneração a fixar por despacho conjunto do Primeiro-Ministro e do Ministro das Finanças.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 158/96 - Diário da República n.º 204/1996, Série I-A de 1996-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1996-241227), em vigor a partir de 1996-09-08
