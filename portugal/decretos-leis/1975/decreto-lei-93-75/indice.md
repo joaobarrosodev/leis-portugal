@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo](anexo/anexo.md)
+
 [Artigo 1.º](anexo/artigo-0001.md)
 
 [Artigo 2.º](anexo/artigo-0002.md)
@@ -23,3 +25,5 @@
 [Artigo 10.º](anexo/artigo-0010.md)
 
 [Artigo 11.º](anexo/artigo-0011.md)
+
+[Assinatura](anexo/assinatura.md)
