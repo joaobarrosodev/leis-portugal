@@ -1,0 +1,3 @@
+###### Artigo 63.º
+
+Havendo fundada suspeita de transgressão ou delito previstos neste Regulamento, podem os funcionários técnicos das contrastarias encarregados da fiscalização submeter a exame as pessoas e bagagens de presumidos negociantes, industriais ou corretores de ourivesaria ou relojoaria e, bem assim, proceder, durante o dia, a buscas e apreensões na suposta sede dos respectivos negócios, ou em estabelecimentos de venda ou oficina, de qualquer natureza, ou ainda em quaisquer lugares onde se presuma a existência em depósito de falsos punções ou de artefactos, barras ou medalhas comemorativas ou relógios de uso pessoal com eles marcados.
