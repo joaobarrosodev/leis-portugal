@@ -4,8 +4,10 @@
 
 2 - Com a mesma pena será punido aquele que, sendo membro de órgão de administração ou de órgão de fiscalização de sociedade anónima, revelar ilicitamente a outrem factos relativos à fusão desta com outras sociedades, aos quais não tenha sido dada previamente publicidade, e que sejam susceptíveis de influírem no valor dos títulos das sociedades que participarem na fusão, ou de sociedades que com elas estejam em relação de domínio.
 
-3 - Se o facto for cometido com intenção de causar dano, material ou moral, a algum sócio que para o mesmo não concorrer conscientemente, à sociedade, ou a terceiro, a pena será de prisão até um ano e multa até 150 dias.
+3 - Se o facto for cometido com intenção de causar dano, material ou moral, a algum sócio que para o mesmo facto não concorrer conscientemente, à sociedade, ou a terceiro, a pena será de prisão até um ano e multa até 150 dias.
 
 4 - Aquele que revelar ilicitamente a outrem factos de que haja tomado conhecimento em razão de serviço permanente ou temporário prestado à sociedade, ou por ocasião dele, ocorrendo quanto aos factos revelados as circunstâncias descritas nos n.os 1 e 2, será punido com prisão até três meses e multa até 90 dias.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 174/1987, 1º Suplemento, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-449770), em vigor a partir de 1987-05-21
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21

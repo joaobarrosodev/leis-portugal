@@ -1226,7 +1226,9 @@
 
 [Artigo 508.º — (Convenção de atribuição de lucros)](anexo/artigo-0508.md)
 
-## Título VII — Disposições penais
+## Título VII — Disposições penais e de mera ordenação social
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 174/1987, 1º Suplemento, Série I de 1987-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-449770), em vigor a partir de 1987-05-21
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21
 

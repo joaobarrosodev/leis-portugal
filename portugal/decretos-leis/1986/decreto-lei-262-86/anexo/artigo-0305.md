@@ -34,6 +34,8 @@ n) As acções de fruição.
 
 4 - O livro de registo de acções poderá ser substituído por um registo informático, nos termos a fixar por portaria dos Ministros das Finanças e da Justiça.
 
-5 - Ao registo informático previsto no número anterior aplica-se o disposto no n.º 4 do presente artigo.
+5 - Ao registo informático previsto no número anterior aplica-se o disposto no n.º 3 do presente artigo.
+
+> Alterado pelo/a [Declaração - Diário da República n.º 199/1987, 1º Suplemento, Série I de 1987-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239625), em vigor a partir de 1987-07-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1986-11-29 | Declaração |
 | 1987-05-21 | Declaração e mais 1 ato |
 | 1987-07-13 | Declaração e mais 1 ato |
+| 1988-04-21 | Decreto-Lei n.º 184/87 |
