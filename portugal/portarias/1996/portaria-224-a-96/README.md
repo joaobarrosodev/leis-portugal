@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-09-16 | Portaria n.º 799-B/99 |
 | 1999-09-30 | Portaria n.º 840-D/99 |
 | 1999-10-14 | Portaria n.º 907-C/99 |
+| 1999-10-28 | Portaria n.º 948-A/99 |
