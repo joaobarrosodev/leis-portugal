@@ -11,3 +11,5 @@ Tendo a posição assumida por Portugal íntima ligação com o exercício da so
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7/92 - Diário da República n.º 51/1992, 1º Suplemento, Série I-A de 1992-02-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-1992-302360), em vigor a partir de 1992-02-29
