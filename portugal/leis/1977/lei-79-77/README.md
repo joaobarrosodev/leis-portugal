@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-10-25 | Lei n.º 79/77 |
+| 1991-03-09 | Lei n.º 24/78 e mais 7 atos |

@@ -1,6 +1,6 @@
-###### ARTIGO 115.º — (Entrada em vigor)
+###### Artigo 115.º — (Entrada em vigor)
 
-Esta lei entra em vigor trinta dias após a sua publicação.
+(Revogado.)
 
 Aprovada em 29 de Julho de 1977.
 

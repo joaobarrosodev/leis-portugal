@@ -1,4 +1,4 @@
-###### ARTIGO 96.º — (Suspensão do mandato)
+###### Artigo 96.º — (Suspensão do mandato)
 
 1. Os membros dos órgãos das autarquias locais poderão solicitar a suspensão do respectivo mandato.
 
