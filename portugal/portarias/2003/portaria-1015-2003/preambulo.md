@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal de Nelas (processo n.º 3452-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caça e Pesca de Nelas, com o número de pessoa colectiva 501899588, com sede em Nelas, Apartado 117, 3502-062 Nelas.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Aguieira, Canas de Senhorim, Carvalhal Redondo, Moreira, Nelas, Santar, Senhorim e Vilar Seco, município de Nelas, com a área de 7792,4070 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Aguieira, Canas de Senhorim, Carvalhal Redondo, Moreira, Nelas, Santar, Senhorim, Vilar Seco e Lapa do Lobo, município de Nelas, com a área de 7792,4070 ha.
+
+> Alterado pelo/a [Portaria n.º 939/2004](https://diariodarepublica.pt/dr/detalhe/portaria/939-2004-507234), publicado em 2004-07-27.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
