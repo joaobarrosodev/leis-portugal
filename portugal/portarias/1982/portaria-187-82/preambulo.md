@@ -14,7 +14,7 @@ A Universidade de Coimbra, através da Faculdade de Ciências e Tecnologia, conc
 
 a) Biologia Celular;
 
-b) Ciências da Computação;
+> Alterado pelo/a [Portaria n.º 92/88](https://diariodarepublica.pt/dr/detalhe/portaria/92-1988-282970), publicado em 1988-02-10.
 
 c) Física Experimental e Aplicada, com 3 áreas de especialização:
 
@@ -26,11 +26,19 @@ III) Física da Radiação;
 
 d) Física Teórica;
 
-e) Matemática, com 2 áreas de especialização:
+e) Matemática, nas seguintes áreas de especialização:
 
-I) Álgebra Linear e Aplicações;
+I) Álgebra;
 
-II) Física Matemática.
+II) Física Matemática;
+
+III) Análise Numérica e Ciências da Computação;
+
+IV) Investigação Operacional;
+
+V) Ensino.
+
+> Alterado pelo/a [Portaria n.º 92/88](https://diariodarepublica.pt/dr/detalhe/portaria/92-1988-282970), publicado em 1988-02-10.
 
 2.º
 
@@ -64,13 +72,21 @@ A tabela e regime de precedências de cada curso serão fixados pelo conselho ci
 
 6.º
 
-(«Numerus clausus»)
+Limitações quantitativas
 
-1 - O numerus clausus de cada curso será fixado por despacho do Ministro da Educação e das Universidades.
+1 - A matrícula e a inscrição em cada curso estão sujeitas a limitações quantitativas, a fixar anualmente por despacho do reitor da Universidade de Coimbra, ao abrigo do disposto na alínea e) do artigo 2.º do [Decreto-Lei n.º 323/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1984-400032), de 9 de Outubro, sob proposta do conselho científico, ouvido o conselho de departamento ou, caso este não exista, a comissão de grupo.
 
-2 - Uma percentagem do numerus clausus a fixar igualmente no despacho a que se refere o número anterior será reservada a docentes de estabelecimentos de ensino superior.
+2 - O despacho a que se refere o n.º 1 estabelecerá ainda:
 
-3 - No despacho referido no n.º 1 poderá igualmente ser fixado um número mínimo de alunos indispensável para o funcionamento de cada curso.
+a) Qual a percentagem de numerus clausus que será reservada prioritariamente a docentes de estabelecimentos de ensino superior;
+
+b) Qual a percentagem de numerus clausus que será reservada prioritariamente a candidatos que não sejam docentes de estabelecimentos de ensino superior, a qual não poderá ser inferior a 50%;
+
+c) Qual o número mínimo de inscrições indispensável ao funcionamento do curso e de cada área de especialização, que não poderá ser inferior, respectivamente, a vinte e a oito.
+
+3 - O despacho a que se refere o n.º 1 deverá ser publicado na 2.ª série do Diário da República antes do início do prazo de candidatura.
+
+> Alterado pelo/a [Portaria n.º 92/88](https://diariodarepublica.pt/dr/detalhe/portaria/92-1988-282970), publicado em 1988-02-10.
 
 7.º
 

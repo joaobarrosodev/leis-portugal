@@ -1,73 +1,85 @@
 ## ANEXO V — Mestrado em Matemática
 
-1 - A área científica do curso nas áreas de especialização criadas no n.º 1.º da presente portaria é, respectivamente:
+1 - Área científica do curso:
 
-a) Álgebra Linear e Aplicações;
+Matemática.
 
-b) Física Matemática.
+2 - Duração normal do curso:
 
-2 - Áreas científicas e unidades de crédito necessárias à conclusão do curso:
+1 ano lectivo.
 
-2.1 - Áreas de especialização em Álgebra Linear e Aplicações:
+3 - Áreas científicas e unidades de crédito necessárias à conclusão do concurso:
 
-a) Obrigatórias:
+3.1 - Áreas científicas obrigatórias para cada área de especialização:
 
-I) Álgebra ... 6
+3.1.1 - Área de especialização em Álgebra:
 
-II) Análise Numérica ... 3
+a) Álgebra ... 12
 
-III) Análise Combinatória ... 3
+3.1.2 - Área de especialização em Física Matemática:
 
-b) Optativas:
+a) Física Matemática ... 12
 
-I) Análise ... 12
+3.1.3 - Área de especialização em Análise Numérica e Ciências da Computação:
 
-II) Investigação Operacional ... 12
+a) Análise Numérica ... 6
 
-III) Análise Funcional ... 12
+b) Ciências da Computação ... 6
 
-Total ... 24
+3.1.4 - Área de especialização em Investigação Operacional:
 
-2.2 - Áreas de especialização em Física Matemática:
+a) Investigação Operacional ... 12
 
-a) Obrigatórias:
+3.1.5 - Área de especialização em Ensino:
 
-I) Análise ... 6
+a) História da Matemática ... 3
 
-II) Geometria ... 3
+b) Metodologia da Matemática ... 6
 
-III) Mecânica ... 3
+c) Didáctica da Matemática ... 3
 
-b) Optativas:
+3.2 - Áreas científicas optativas comuns a todas as áreas de especialização:
 
-I) Topologia ... 12
+a) Todas as áreas científicas indicadas no n.º 3.1 ... 6
 
-II) Relatividade ... 12
+b) Análise ... 6
 
-III) Física Quântica ... 12
+c) Geometria e Topologia ... 6
 
-Total ... 24
+d) Mecânica ... 6
+
+e) Probabilidades e Estatística ... 6
+
+f) Lógica e Fundamentos ... 6
+
+g) Teoria Combinatória ... 6
+
+h) Relatividade ... 6
 
 4 - Licenciaturas a que se refere o n.º 1 do n.º 5.º:
 
-a) Matemática (ramo de especialização científica).
+a) Matemática.
 
 5 - Ramos e especialidades a que se refere o n.º 10.º:
-
-5.1 - Área de especialização em Álgebra Linear e Aplicações:
 
 a) Doutoramento em Ciências, nas especialidades de:
 
 I) Álgebra;
 
-II) Análise Numérica e Computação.
+II) Análise;
 
-5.2 - Área de especialização em Física Matemática:
+III) Geometria e Topologia;
 
-a) Doutoramento em Ciências, nas especialidades de:
+IV) Mecânica e Física Matemática;
 
-I) Análise;
+V) Astronomia e Geodesia;
 
-II) Geometria e Topologia;
+VI) Análise Numérica e Computação;
 
-III) Mecânica e Física Matemática.
+VII) Probabilidades e Estatística;
+
+VIII) Investigação Operacional;
+
+IX) História e Metodologia da Matemática.
+
+> Alterado pelo/a [Portaria n.º 92/88](https://diariodarepublica.pt/dr/detalhe/portaria/92-1988-282970), publicado em 1988-02-10.
