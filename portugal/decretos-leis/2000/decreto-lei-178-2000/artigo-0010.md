@@ -20,7 +20,7 @@ g) Os 6.º a 10.º Juízos Cíveis do Tribunal da Comarca de Lisboa;
 
 h) Os 1.º a 4.º Juízos Cíveis do Tribunal da Comarca do Porto.
 
-3 - Declaram-se instalados, com efeitos a partir de 1 de Janeiro de 2001:
+3 - Declaram-se instalados, com efeitos a partir de 1 de Fevereiro de 2001:
 
 a) Os Tribunais das Comarcas de Almeirim, Bombarral, Mealhada, Mira e Sever do Vouga;
 
@@ -37,3 +37,5 @@ f) Os 1.º e 2.º Juízos de Pequena Instância Criminal de Loures.
 4 - Até à data da instalação dos novos tribunais e juízos mantêm-se as actuais áreas de competência territorial.
 
 5 - Os restantes juízos criados pelo presente diploma entram em funcionamento na data em que for determinada a respectiva instalação por portaria do Ministro da Justiça.
+
+> Alterado pelo/a [Decreto-Lei n.º 332/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2000-522397), publicado em 2000-12-30.
