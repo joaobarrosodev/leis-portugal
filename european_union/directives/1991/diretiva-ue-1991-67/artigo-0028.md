@@ -1,0 +1,3 @@
+###### Artigo 28°.
+
+Antes de 1 de Julho de 1992, no que se refere à lista das doenças previstas no anexo A, e antes de 1 de Janeiro de 1997, no que se refere ao estatuto sanitário das explorações aprovadas numa zona não aprovada, o Conselho, com base num relatório da Comissão sobre a experiência adquirida elaborado após parecer do Comité Científico Veterinário e acompanhado de eventuais propostas sobre as quais se pronunciará por maioria qualificada, procederá à reanálise das disposições da presente directiva e nomeadamente das relativas à comercialização dos peixes vivos provenientes das explorações aprovadas nas zonas não aprovadas.
