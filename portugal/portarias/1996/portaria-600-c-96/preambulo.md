@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Atalaia, Moita do Norte, Tancos, Vila Nova da Barquinha e Golegã, municípios de Vila Nova da Barquinha e Golegã, com uma área de 1873,4260 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Atalaia, Moita do Norte, Tancos, Vila Nova da Barquinha e Golegã, municípios de Vila Nova da Barquinha e Golegã, com a área de 1778,60 ha.
+
+> Alterado pelo/a [Portaria n.º 1019/97](https://diariodarepublica.pt/dr/detalhe/portaria/1019-1997-659755), publicado em 1997-09-24.
+
+1-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1019/97](https://diariodarepublica.pt/dr/detalhe/portaria/1019-1997-659755), publicado em 1997-09-24.
 
 2.º Pelo presente diploma é concessionada até 15 de Maio de 2001 ao Clube de Caça e Pesca do Concelho de Vila Nova da Barquinha (registo na Direcção-Geral das Florestas n.º 3.1250.92), com sede na Rua de D. Maria II, 70, Vila Nova da Barquinha, a zona de caça associativa de Vila Nova da Barquinha (processo n.º 1728 da Direcção-Geral das Florestas).
 
@@ -40,4 +46,4 @@ Assinada em 18 de Outubro de 1996.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos, Secretário de Estado da Agricultura e do Desenvolvimento Rural.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/10/245b01/00030004.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/221b00/52605261.pdf)
