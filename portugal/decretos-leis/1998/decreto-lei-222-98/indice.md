@@ -28,6 +28,6 @@
 
 [Artigo 13.º — Redes municipais](artigo-0013.md)
 
-[Artigo 14.º — Regime das estradas regionais e municipais](artigo-0014.md)
+[Artigo 14.º — Regime das estradas municipais](artigo-0014.md)
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
