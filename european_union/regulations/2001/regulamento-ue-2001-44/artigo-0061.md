@@ -1,0 +1,3 @@
+###### Artigo 61.º
+
+Sem prejuízo de disposições nacionais mais favoráveis, as pessoas domiciliadas no território de um Estado-Membro e contra quem decorre processo por infracção involuntária nos tribunais com competência penal de outro Estado-Membro de que não sejam nacionais podem entregar a sua defesa a pessoas para tanto habilitadas, mesmo que não compareçam pessoalmente. Todavia, o tribunal a que foi submetida a questão pode ordenar a comparência pessoal; se tal não ocorrer, a decisão proferida na acção cível sem que a pessoa em causa tenha tido a possibilidade de assegurar a sua defesa pode não ser reconhecida nem executada nos outros Estados-Membros.
