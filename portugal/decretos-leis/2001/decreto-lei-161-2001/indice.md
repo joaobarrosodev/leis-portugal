@@ -16,7 +16,7 @@
 
 #### Secção II — Cálculo e quantitativo da pensão
 
-[Artigo 4.º — Cálculo do valor da pensão](artigo-0004.md)
+[Artigo 4.º — Valor da pensão](artigo-0004.md)
 
 [Artigo 5.º — Quantitativo da pensão](artigo-0005.md)
 
@@ -59,3 +59,5 @@
 [Artigo 20.º — Aplicação no tempo](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

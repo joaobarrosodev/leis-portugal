@@ -10,7 +10,7 @@ c) Menção do tempo e demais circunstâncias da detenção.
 
 2 - O requerimento previsto no número anterior deve ser instruído com os seguintes documentos:
 
-a) Documento comprovativo da situação de carência económica (declaração do imposto sobre o rendimento de pessoas singulares relativa ao ano anterior ou certidão emitida pelos serviços de finanças periféricos do domicílio fiscal do interessado comprovativa de que, nesse ano, não foram declarados rendimentos);
+a) (Revogada).
 
 b) Certificado do registo criminal do ex-prisioneiro, e ainda, no caso de falecimento deste, dos demais beneficiários;
 
@@ -19,3 +19,5 @@ c) Folha de matrícula ou documento equivalente do ex-prisioneiro de guerra;
 d) Declaração, sob compromisso de honra, de que o beneficiário não se encontra abrangido por nenhuma das situações previstas no artigo 7.º do presente diploma;
 
 e) Prova de quaisquer outras circunstâncias alegadas, determinantes do direito à pensão.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 170/2004 - Diário da República n.º 166/2004, Série I-A de 2004-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2004-527597), em vigor a partir de 2004-07-21

@@ -2,6 +2,8 @@
 
 1 - O presente diploma aplica-se aos processos iniciados ao abrigo da Lei n.º 34/98, de 18 de Julho, e do Decreto-Lei n.º 466/99, de 6 de Novembro.
 
-2 - Caso se verifique a necessidade de juntar aos processos pendentes alguns dos documentos previstos no presente diploma, deve o órgão instrutor notificar os interessados para que procedam a tal junção.
+2 - (Revogada).
 
-3 - Nos casos previstos neste artigo, a atribuição da pensão de ex-prisioneiro de guerra produz efeitos a partir do 1.º dia do mês seguinte ao da entrega do requerimento solicitando a concessão da pensão nos termos do Decreto-Lei n.º 466/99.
+3 - (Revogada).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 170/2004 - Diário da República n.º 166/2004, Série I-A de 2004-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2004-527597), em vigor a partir de 2004-07-21
