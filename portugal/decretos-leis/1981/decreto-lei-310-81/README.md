@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-11-17 | Decreto-Lei n.º 310/81 |
+| 1981-12-10 | Declaração |

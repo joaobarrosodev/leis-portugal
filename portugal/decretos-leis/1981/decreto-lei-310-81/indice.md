@@ -36,7 +36,7 @@
 
 [Artigo 17.º — (Competência da direcção)](artigo-0017.md)
 
-[Artigo 18.º — (Prerrogativas, isenção e subsídios)](artigo-0018.md)
+[Artigo 18.º — (Prerrogativas, isenções e subsídios)](artigo-0018.md)
 
 [Artigo 19.º — (Outras reservas)](artigo-0019.md)
 
@@ -51,3 +51,5 @@
 [Artigo 24.º — (Órgãos académicos)](artigo-0024.md)
 
 [Artigo 25.º — (Legislação especial)](artigo-0025.md)
+
+[Assinatura](assinatura.md)
