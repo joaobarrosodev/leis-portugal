@@ -27,3 +27,5 @@ h) Auto de fecho do projecto - comprovação da efectiva realização material d
 i) Auto de acompanhamento e avaliação do projecto - confirmação das densidades mínimas, durante o período de atribuição do prémio à manutenção, e aferição do cumprimento do plano de gestão (PG) do projecto no decurso do período de atribuição do prémio por perda de rendimento, com vista a avaliar a eficácia da aplicação das ajudas atribuídas;
 
 j) Povoamentos mistos - povoamentos florestais constituídos utilizando mais de uma espécie e instalados pé a pé, linha a linha, faixa a faixa ou por manchas.
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.

@@ -17,3 +17,5 @@ e) Conformidade com os instrumentos de protecção da floresta contra incêndios
 f) Compatibilidade das áreas objecto da intervenção com o disposto na alínea b) do artigo 5.º
 
 3 - A partir da publicação dos planos regionais de ordenamento florestal, a apreciação das candidaturas deve ter em conta as respectivas normas.
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.

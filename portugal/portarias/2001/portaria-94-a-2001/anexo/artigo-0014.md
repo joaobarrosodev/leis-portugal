@@ -23,3 +23,5 @@ d) Projectos de pessoas singulares ou colectivas de direito privado;
 e) Projectos da administração local e central;
 
 3.º Quanto às características do projecto: projectos que preconizem a constituição de superfícies florestais diversificadas.
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.

@@ -22,13 +22,7 @@ Em arborizações monoespecíficas de resinosas ou folhosas de elevada combustib
 
 8 - As mobilizações do solo não localizadas devem ser executadas segundo as curvas de nível; no entanto, poderá a operação de ripagem não obedecer a essa regra, se seguida de uma operação final de vala e cômoro executada segundo as curvas de nível.
 
-9 - Em silvicultura de menores espaçamentos - entrelinhas =<4 m - e declives superiores a 20%, instalar uma cultura de cobertura ou manter a vegetação espontânea por um período mínimo de dois anos, através de faixas, dispostas em curva de nível, de acordo com uma das seguintes opções:
-
-Manter em todas as entrelinhas uma faixa, sem mobilização do solo ou, quando mobilizada, sem reviramento do solo, com largura mínima de 0,5 m;
-
-Manter de 20 m em 20 m uma faixa, sem mobilização do solo ou, quando mobilizada, sem reviramento do solo, com largura mínima de 4 m.
-
-10 - Em silvicultura de maiores espaçamentos - entrelinhas >=4 m - manter todas as entrelinhas por um período mínimo de dois anos, sem mobilização do solo ou, quando mobilizado, sem reviramento do solo, dispostas em curvas de nível, com largura mínima de 1 m, que preservem a vegetação espontânea.
+9 - Em silvicultura de menores espaçamentos - entrelinhas ==4 m - manter todas as entrelinhas por um período mínimo de dois anos, sem mobilização do solo ou, quando mobilizado, sem reviramento do solo, dispostas em curvas de nível, com largura mínima de 1 m, que preservem a vegetação espontânea.
 
 11 - Nas zonas de elevada susceptibilidade à desertificação aplicam-se as exigências 9 e 10. Nestas zonas, para qualquer declive, deve existir especial cuidado na protecção do solo contra a erosão, nomeadamente evitando o reviramento do solo e a sua permanência sem cobertura.
 
@@ -43,3 +37,5 @@ Manter de 20 m em 20 m uma faixa, sem mobilização do solo ou, quando mobilizad
 16 - Em parceria com as autoridades competentes - autarquias, direcções regionais do ambiente, Instituto dos Resíduos -, proceder à remoção dos depósitos de entulhos e outros resíduos.
 
 (nota 1) Baseiam-se em objectivos ambientais que decorrem dos critérios de gestão florestal sustentável (GFS) aprovados no âmbito da Resolução L 2 da III Conferência Ministerial para a Protecção das Florestas (Lisboa, 1998).
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.

@@ -13,3 +13,5 @@ Níveis de majoração do prémio por perda de rendimento
 2 - No caso dos povoamentos mistos que integrem folhosas de madeira de elevada qualidade, aplica-se a majoração definida para estas espécies, quando as mesmas representem mais de 50% da área ou da densidade do povoamento.
 
 Nos restantes casos, apenas se aplica a majoração para a área ocupada pelas folhosas produtoras de madeira de elevada qualidade.
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.

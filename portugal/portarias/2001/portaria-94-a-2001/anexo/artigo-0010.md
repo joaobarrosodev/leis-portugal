@@ -21,3 +21,5 @@ e) 40% das despesas elegíveis, quando se trate de espécies exploradas em revol
 5 - Em anos de calamidade que afectem as arborizações realizadas poderá ser atribuído um prémio complementar à manutenção, para recuperação e consolidação do povoamento, de valor proporcional à severidade dos danos e até 100% do valor do prémio anual de manutenção, nos termos e condições a fixar em portaria do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 6 - O prémio por perda de rendimento é atribuído, aos beneficiários referidos nas alíneas a), b) e d) do n.º 1 do artigo 7.º, sob a forma de subsídio não reembolsável no valor e pelo período constantes, respectivamente, nos anexos VII e VIII.
+
+> Revogado pelo/a [Portaria n.º 283/2004 - Diário da República n.º 65/2004, Série I-B de 2004-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/283-2004-539188), em vigor a partir de 2004-03-22.
