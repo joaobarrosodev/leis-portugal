@@ -6,4 +6,6 @@
 
 3 - As alfândegas, sempre que tenham dúvidas sobre a efectivação da venda do veículo, susterão o processo de reembolso e tomarão todas as medidas de investigação tendentes a determinar se este condicionalismo legal se verificou ou não.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 40/93 - Diário da República n.º 41/1993, Série I-A de 1993-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1993-656424), em vigor a partir de 1993-02-23, produz efeitos a partir de 1993-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/92 - Diário da República n.º 104/1992, Série I-A de 1992-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1992-500415), em vigor a partir de 1992-05-07

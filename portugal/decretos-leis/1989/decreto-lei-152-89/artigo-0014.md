@@ -16,4 +16,6 @@ c) No período superior a dois anos, mas inferior ou igual a três anos - 25%.
 
 5 - As sedes das alfândegas restituirão o montante do imposto no prazo de 60 dias contados da apresentação da documentação referida no número anterior.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 40/93 - Diário da República n.º 41/1993, Série I-A de 1993-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1993-656424), em vigor a partir de 1993-02-23, produz efeitos a partir de 1993-01-01
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 262/91 - Diário da República n.º 170/1991, Série I-A de 1991-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1991-690984), em vigor a partir de 1991-07-31
