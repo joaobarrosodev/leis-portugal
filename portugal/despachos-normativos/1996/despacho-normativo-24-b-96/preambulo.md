@@ -30,4 +30,10 @@ h) Desbloqueamento de situações financeiras graves dos municípios com efeito 
 
 6 - As entregas das participações financeiras podem fazer-se de uma só vez, após a conclusão da acção, ou parcelarmente, mediante comprovação dos pagamentos efectuados ou comprovação e verificação do grau de realização da acção, conforme o caso.
 
+7 - Tratando-se de projectos plurianuais, as entregas das participações financeiras podem também ser feitas mediante pedidos de adiantamento apresentados pelos municípios, devendo a comprovação das despesas ser efectuada, nos termos do n.º 6 do presente despacho normativo, até 31 de Dezembro de 1997.
+
+8 - A não comprovação das despesas no prazo estabelecido dá lugar a reposição dos montantes recebidos por adiantamento acrescidos de juros, contados a partir da data da disponibilização da verba e calculados de acordo com a taxa média praticada pelas instituições bancárias autorizadas a fazer operações activas de prazo superior a cinco anos.
+
+> Aditado pelo/a [Despacho Normativo n.º 40/96](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/40-1996-233294), publicado em 1996-10-10.
+
 Ministério do Equipamento, do Planeamento e da Administração do Território, 18 de Junho de 1996. - O Ministro do Equipamento, do Planeamento e da Administração do Território, João Cardona Gomes Cravinho.
