@@ -18,6 +18,8 @@ d) Investimento de valor global superior a 25000 euros, excepto no caso de proje
 
 e) Investimento de valor global superior a 375000 euros, no caso de investimentos colectivos, à excepção dos localizados na Região de Lisboa e Vale do Tejo;
 
-f) A execução do projecto não ter sido iniciada antes da apresentação da candidatura, à excepção dos estudos previstos na alínea p) do artigo 7.º, desde que realizados até seis meses antes da apresentação da candidatura.
+f) A execução do projecto não ter sido iniciada antes da apresentação da candidatura, à excepção da construção de novos estabelecimentos que não se encontrem concluídos e dos estudos previstos na alínea p) do artigo 7.º, desde que iniciados até 180 dias antes da data da apresentação da candidatura.
+
+> Alterado pelo/a [Portaria n.º 156/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/156-2003-197552), em vigor a partir de 2003-02-16
 
 > Alterado pelo/a [Portaria n.º 56-I/2001 - Diário da República n.º 24/2001, 2º Suplemento, Série I-B de 2001-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/56-i-2001-163810), em vigor a partir de 2002-02-03

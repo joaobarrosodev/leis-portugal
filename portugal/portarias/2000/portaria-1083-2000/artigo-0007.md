@@ -10,7 +10,7 @@ c) Aquisição e instalação de máquinas e de equipamentos destinados às acti
 
 d) Equipamentos e meios de movimentação interna;
 
-e) Veículos aprovados e certificados nos termos do Acordo Internacional de Transportes de Produtos Perecíveis sob Temperatura Dirigida (ATP) para transporte de produtos da aquicultura em estado refrigerado, até ao máximo de 20% do investimento elegível;
+e) Veículos aprovados e certificados nos termos do Acordo Internacional de Transportes de Produtos Perecíveis sob Temperatura Dirigida (ATP) para transporte de produtos da aquicultura em estado refrigerado e veículos específicos para o transporte de juvenis produzidos em unidades de reprodução, até ao máximo de 20% do investimento elegível;
 
 f) Equipamentos e sistemas informáticos e telemáticos (com excepção de telemóveis) relacionados com a actividade a desenvolver;
 
@@ -30,4 +30,6 @@ n) Equipamentos sociais de que o promotor seja obrigado a dispor por determinaç
 
 o) Embarcações de serviço;
 
-p) Despesas gerais de investimento e imprevistos, nomeadamente com estudos técnico-económicos e de impacte ambiental e os custos associados às garantias exigidas no âmbito da execução do projecto, até ao limite máximo de 12% das despesas elegíveis.
+p) Despesas gerais de investimento e imprevistos, nomeadamente com estudos técnico-económicos e de impacte ambiental, acréscimos de preços e os custos associados às garantias prestadas por bancos ou outras instituições financeiras, exigidas no âmbito da execução do projecto, até ao limite máximo de 12% das despesas elegíveis.
+
+> Alterado pelo/a [Portaria n.º 156/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/156-2003-197552), em vigor a partir de 2003-02-16
