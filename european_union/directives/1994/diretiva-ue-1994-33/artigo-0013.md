@@ -1,0 +1,3 @@
+###### Artigo 13º — Trabalho de adolescentes em caso de força maior
+
+Os Estados-membros podem, por via legislativa ou regulamentar, autorizar derrogações ao disposto no nº 2 do artigo 8º, no nº 1, alínea b), do artigo 9º, no nº 1, alínea b), do artigo 10º e, no que se refere aos adolescentes, no artigo 12º, para a realização de trabalhos nas circunstâncias referidas no nº 4 do artigo 5º da Directiva 89/391/CEE, desde que os trabalhos em questão sejam de carácter passageiro e não possam ser adiados, que não haja trabalhadores adultos disponíveis e que sejam concedidos aos adolescentes, num prazo de três semanas, períodos de descanso compensatório equivalentes.
