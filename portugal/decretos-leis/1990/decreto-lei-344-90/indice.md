@@ -113,3 +113,5 @@
 [Artigo 42.º — Aplicação ao ensino particular e cooperativo](artigo-0042.md)
 
 [Artigo 43.º — Legislação subsequente](artigo-0043.md)
+
+[Assinatura](assinatura.md)
