@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Outeiro da Cabeça, concelho de Torres Vedras, com uma área de 530,7250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Outeiro da Cabeça, município de Torres Vedras, com a área de 371,0582 ha.
+
+> Alterado pelo/a [Portaria n.º 894/97](https://diariodarepublica.pt/dr/detalhe/portaria/894-1997-650087), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 894/97](https://diariodarepublica.pt/dr/detalhe/portaria/894-1997-650087), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 20 anos, à Associação de Caçadores do Outeiro da Cabeça (registo na Direcção-Geral das Florestas n.º 3.718.90), com sede no Outeiro da Cabeça, Torres Vedras, a zona de caça associativa da freguesia do Outeiro da Cabeça (processo n.º 650 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 31 de Maio de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/06/147b00/33333333.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48334834.pdf)
