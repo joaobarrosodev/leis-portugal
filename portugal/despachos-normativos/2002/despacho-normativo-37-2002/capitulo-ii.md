@@ -6,7 +6,9 @@ Aos criadores das raças autóctones constantes do anexo I ao presente despacho 
 
 4.º
 
-O número de fêmeas elegíveis no âmbito deste incentivo não pode ultrapassar, para cada produtor, o total do seu limite individual previsto no artigo 8.º do Regulamento (CE) n.º [2529/2001](http://data.europa.eu/eli/reg/2001/2529/oj?locale=pt).
+(Revogado.)
+
+> Revogado pelo/a [Despacho Normativo n.º 30/2003](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/30-2003-671656), publicado em 2003-07-14, com efeitos a partir de 2003-07-15.
 
 5.º
 
