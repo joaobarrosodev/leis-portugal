@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-21 | Despacho Normativo n.º 45-A/2000 |
+| 2003-09-08 | Despacho Normativo n.º 36/2003 |

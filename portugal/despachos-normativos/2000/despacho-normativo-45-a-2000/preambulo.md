@@ -56,7 +56,9 @@ b) Criação, recuperação ou requalificação de pavilhões de exposições mu
 
 a) A primeira fracção, até 25% do total da comparticipação, sob a forma de adiantamento, com a celebração do contrato-programa;
 
-b) As segunda e terceira fracções, de 25% cada uma, mediante prova da conclusão de 25% e 50%, respectivamente, dos trabalhos executados;
+b) As segunda e terceira fracções, até 25% cada uma, mediante prova da conclusão de 25% e de 50%, respectivamente, dos trabalhos executados.
+
+> Alterado pelo/a [Despacho Normativo n.º 36/2003](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2003-509235), publicado em 2003-09-03.
 
 c) A quarta fracção, do valor remanescente, após a confirmação da conclusão dos trabalhos.
 
