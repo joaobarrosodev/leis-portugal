@@ -1,7 +1,7 @@
 ###### Artigo 5.º — (Rectificações)
 
-1. As rectificações dos erros provenientes de divergências entre o texto original e o texto impresso de qualquer diploma são publicadas na série do Diário da República em que o tiver sido o texto rectificando, devendo obedecer aos requisitos exigidos para a publicação deste e provir do mesmo órgão.
+1. As rectificações dos erros provenientes de divergência entre o texto original e o texto impresso de qualquer diploma publicado na 1.ª série do Diário da República devem ser publicadas nesta série e provir do órgão de soberania que aprovou o texto original.
 
-2. As rectificações de diplomas publicados na 1.ª série correm todas através da Secretaria-Geral da Assembleia da República e só são admitidas até noventa dias após a publicação do texto rectificando.
+2. As rectificações de diplomas publicados na 1.ª série só são admitidas até noventa dias após a publicação do texto rectificando e entram em vigor na data da publicação das mesmas.
 
-3. As rectificações entram em vigor na data da publicação.
+> Alterado pelo/a ARTIGO ÚNICO do/a [Lei n.º 8/77 - Diário da República n.º 26/1977, Série I de 1977-02-01](https://diariodarepublica.pt/dr/detalhe/lei/8-1977-138535), em vigor a partir de 1977-02-06
