@@ -26,7 +26,7 @@ Linha de Cintura: de Braço de Prata (exclusive) a Alcântara-Mar (exclusive), c
 
 Linha do Leste: de Abrantes (exclusive) a Elvas (fronteira).
 
-Ramal de Alcácer: de Torre das Vargens (exclusive) a Marvão-Beirã (fronteira).
+Ramal de Cáceres: de Torre das Vargens (exclusivo) a Marvão-Beirã (fronteira).
 
 Linha do Oeste: do Cacém (exclusive) à Figueira da Foz.
 
@@ -68,11 +68,9 @@ Ramal de Vila Viçosa: de Estremoz (exclusive) a Vila Viçosa.
 
 Linha do Algarve: de Lagos a Vila Real de Santo António.
 
+Linha de Guimarães: de Lousado (exclusive) a Santo Tirso e de Santo Tirso a Guimarães (a transformar)
+
 Via estreita
-
-Linha da Póvoa: do Porto (Trindade) à Póvoa de Varzim.
-
-Linha de Guimarães: de Senhora da Hora (exclusive) a Guimarães.
 
 Ramal de Famalicão: da Póvoa de Varzim (exclusive) a Famalicão (exclusive).
 
@@ -87,3 +85,5 @@ Linha do Sabor: de Pocinho a Duas Igrejas.
 Linha do Vouga: de Espinho a Aveiro, via Sernada do Vouga (exclusive).
 
 Ramal de Viseu: de Sernada do Vouga (exclusive) a Santa Comba Dão.
+
+> Alterado pelo/a [Decreto-Lei n.º 394-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/394-a-1998-324333), publicado em 1998-12-15.
