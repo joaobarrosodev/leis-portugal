@@ -1,0 +1,5 @@
+###### Artigo 5.º
+
+1. Com base nos resultados do controlo efectuado pelos Estados-Membros com vista a assegurar o respeito dos teores máximos em nitratos fixados na secção 1 do anexo I, bem como nos relatórios sobre a aplicação e o aperfeiçoamento de códigos de boas práticas agrícolas destinados a reduzir os teores de nitratos e na avaliação dos dados que tenham estado na base das boas práticas agrícolas adoptadas pelos Estados-Membros, a Comissão efectuará de cinco em cinco anos, e pela primeira vez antes de 1 de Janeiro de 2002, uma revisão dos teores máximos de nitratos com objectivo global de reduzir os referidos teores.
+
+2. Com base nos novos conhecimentos científicos e nos resultados do controlo efectuado pelos Estados-Membros com vista a assegurar o respeito dos teores máximos em metais pesados e em 3-MCPD fixados nas secções 3 e 4 do anexo I, a Comissão efectuará de cinco em cinco anos, e pela primeira vez antes de 5 de Abril de 2003, uma revisão dos teores máximos com o objectivo global de assegurar um elevado nível de protecção de saúde dos consumidores.
