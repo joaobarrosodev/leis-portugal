@@ -10,6 +10,8 @@ b) Chefe de comissariado de embarcações de comércio com lotação máxima de 
 
 a) Ter dezoito meses de embarque;
 
-b) Estar habilitado com o curso de actualização de comissariado.
+b) Estar habilitado com o curso complementar de Comissariado.
 
-3 - O requisito da alínea b) do número anterior é substituído pelo curso complementar de comissariado da ENIDH para os comissários de 2.ª classe habilitados com o curso geral de comissariado da mesma Escola.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1052/91 - Diário da República n.º 237/1991, Série I-B de 1991-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1991-288646), em vigor a partir de 1991-10-15

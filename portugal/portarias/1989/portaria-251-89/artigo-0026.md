@@ -6,7 +6,7 @@ a) Segundo-maquinista de embarcações com máquinas propulsoras de qualquer pot
 
 b) Primeiro-maquinista de embarcações com máquinas propulsoras de potência inferior a 3000 kW;
 
-c) Chefe de máquinas de embarcações de pesca com máquinas propulsoras de potência inferior a 1500 kW.
+c) Chefes de máquinas de embarcações de pesca com máquinas propulsores de potência inferior a 2000 kW.
 
 2 - A categoria de maquinista de 2.ª classe será atribuída ao maquinista de 3.ª classe que prove ter, depois de obtida esta categoria, dezoito meses de embarque em embarcações com máquinas propulsoras de potência não inferior a 750 kW.
 
@@ -19,3 +19,5 @@ a) Sem registo de restrição, quando o maquinista de 3.ª classe possua, em cad
 b) Com registo de restrição, por apostilha, para a modalidade em falta, quando o maquinista de 3.ª classe não satisfaça o disposto na alínea anterior.
 
 5 - A apostilha referida na alínea b) do número anterior será anulada quando o maquinista de 2.ª classe fizer prova de que satisfaz os requisitos mencionados na alínea a) do mesmo número.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1052/91 - Diário da República n.º 237/1991, Série I-B de 1991-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1991-288646), em vigor a partir de 1991-10-15

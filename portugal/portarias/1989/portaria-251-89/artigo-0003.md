@@ -12,7 +12,7 @@ c) Comandante de embarcações com menos de 1600 tAB, desde que tenha efectuado 
 
 a) Ter dezoito meses de embarque;
 
-b) Estar habilitado com o curso de actualização de pilotagem.
+b) Estar habilitado com o curso de estudos superiores especializados em Gestão e Tecnologias Marítimas.
 
 3 - O requisito da alínea b) do número anterior é substituído pelo curso complementar de pilotagem da Escola Náutica Infante D. Henrique (ENIDH) para os pilotos de 2.ª classe habilitados com o curso geral de pilotagem da mesma Escola.
 
@@ -21,3 +21,5 @@ b) Estar habilitado com o curso de actualização de pilotagem.
 a) Seja titular dos certificados previstos no n.º 3 do artigo 4.º;
 
 b) Tenha efectuado os tirocínios estabelecidos no n.º 2 a bordo de embarcações da marinha do comércio.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1052/91 - Diário da República n.º 237/1991, Série I-B de 1991-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1991-288646), em vigor a partir de 1991-10-15

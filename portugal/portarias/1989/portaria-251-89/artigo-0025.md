@@ -10,7 +10,7 @@ b) Chefe de máquinas de embarcações com máquinas propulsoras de potência in
 
 a) Ter dezoito meses de embarque em embarcações com máquinas propulsoras de potência não inferior a 750 kW;
 
-b) Estar habilitado com o curso de actualização de máquinas marítimas.
+b) Estar habilitado com o curso de estudos superiores especializados em Engenharia de Máquinas Marítimas.
 
 3 - A categoria de maquinista de 1.ª classe confere ao respectivo titular o direito de requerer a passagem de um certificado de competência, nos termos e para os efeitos da Convenção STCW, como:
 
@@ -27,3 +27,5 @@ b) Com registo de restrição, por apostilha, para a modalidade em falta, quando
 5 - A apostilha referida na alínea b) do número anterior será anulada quando o maquinista de 1.ª classe fizer prova de que satisfaz os requisitos estabelecidos na alínea a) do número anterior.
 
 6 - O requisito da alínea b) do n.º 2 é substituído pelo curso complementar de máquinas marítimas da ENIDH para os maquinistas de 2.ª classe habilitados com o curso geral de máquinas marítimas da mesma Escola.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1052/91 - Diário da República n.º 237/1991, Série I-B de 1991-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/1052-1991-288646), em vigor a partir de 1991-10-15
