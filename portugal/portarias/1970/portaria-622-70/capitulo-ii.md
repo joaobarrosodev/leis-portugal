@@ -58,9 +58,11 @@ b) Condições especiais:
 
 1.ª A alferes graduado, os aspirantes a oficial graduados, com um ano de serviço, ou no acto de embarque, e sem prejuízo das antiguidades, quando nomeados para prestar serviço fora do território metropolitano ou ultramarino onde os CTT os utilizavam na data em que foram convocados para o S. P. M.;
 
-2.ª A tenente graduado, os alferes graduados com o mínimo de dois anos de permanência no posto;
+2.ª A tenente graduado, os alferes graduados que completem um ano de permanência no posto;
 
-3.ª A capitão graduado, os tenentes graduados com três anos de permanência no posto que, como subalternos, tenham desempenhado as funções de chefia técnico-postal durante pelo menos seis meses e obtido aproveitamento nas provas de aptidão técnica;
+3.ª A capitão graduado, os tenentes graduados que completem três anos de permanência no posto.
+
+> Alterado pelo/a [Portaria n.º 709/75](https://diariodarepublica.pt/dr/detalhe/portaria/709-1975-309524), publicado em 1975-11-29.
 
 4.ª A major graduado, os capitães graduados com cinco anos de permanência no posto que tenham desempenhado as funções de chefe de E. P. M. central ou S. P. M. T. durante pelo menos um ano e obtido aproveitamento nas provas de aptidão técnica;
 
@@ -90,11 +92,13 @@ b) Condições especiais:
 
 2. De entre os militares graduados no mesmo posto com a mesma categoria nos CTT, o acesso ao posto imediato faz-se por ordem de colocação na escala.
 
-17.º A graduação dos militares do S. P. M. nos postos imediatos só pode efectivar-se quando ocorram vagas nos quadros orgânicos do Serviço em relação aos seguintes postos:
+17.º A graduação dos militares do SPM nos postos imediatos só pode efectivar-se quando ocorram vagas nos quadros orgânicos do serviço em relação aos seguintes postos:
 
-a) Oficiais - a partir de capitão, inclusive;
+a) Oficiais - a partir de major, inclusive;
 
-b) Sargentos - a partir de primeiro-sargento, inclusive.
+b) Sargentos - para sargento-ajudante.
+
+> Alterado pelo/a [Portaria n.º 709/75](https://diariodarepublica.pt/dr/detalhe/portaria/709-1975-309524), publicado em 1975-11-29.
 
 18.º A antiguidade e a origem de contagem da permanência, para o efeito de graduação no posto imediato, serão ambas referidas, em cada posto, data da portaria da graduação nesse posto, no caso dos oficiais, e à data da respectiva graduação, quanto aos sargentos.
 
