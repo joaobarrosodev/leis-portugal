@@ -4,6 +4,8 @@
 
 1) Para o ramo médico, o director do HMP (presidente), dois oficiais médicos internistas e dois cirurgiões do HMP;
 
-2) Para o ramo farmacêutico, o director do Laboratório Militar de Produtos Químicos e Farmacêuticos (LMPQF) (presidente) e quatro oficiais farmacêuticos, sendo um especialista em indústria farmacêutica e outro em análises químico-biológicas;
+2) Para o ramo farmacêutico, o director do Laboratório Militar de Produtos Químicos Farmacêuticos (LMPQF), como presidente, e 3 oficiais farmacêuticos, correspondentes às 3 opções da licenciatura em Ciências Farmacêuticas, como vogais.
+
+> Alterado pelo/a [Portaria n.º 372/85](https://diariodarepublica.pt/dr/detalhe/portaria/372-1985-181421), publicado em 1985-06-18.
 
 3) Para o ramo veterinário, o director da Escola do Serviço Veterinário Militar (ESVM) (presidente) e quatro médicos veterinários.
