@@ -24,7 +24,7 @@ h) Da transmissão onerosa, qualquer que seja o título por que se opere, de qua
 
 i) De quaisquer contratos ou acordos relativos à cedência de direitos ou comparticipações de terceiros em direitos ou produtos.
 
-4. São também havidos como proveitos ou ganhos ou valores correspondentes aos produtos entregues a título de pagamento do imposto sobre a produção de petróleo, na exacta medida em que este seja considerado custo.
+4. São também havidos como proveitos ou ganhos os valores correspondentes aos produtos entregues a título de pagamento do imposto sobre a produção de petróleo, na exacta medida em que este seja considerado custo.
 
 5. São ainda havidas como proveitos ou ganhos as indemnizações que, de algum modo, representem compensação dos que deixarem de ser obtidos.
 
@@ -34,7 +34,7 @@ a) Encargos da actividade básica, acessória ou complementar, relativos à prod
 
 b) Encargos de recolha, armazenagem, transporte, entrega, distribuição e venda;
 
-c) Encargos de natureza administrativa, designadamente remunerações, ajudas de custo, material de consumo corrente, transportes e comunicações, deslocações e transferências de pessoal, rendas, contenciosos e seguros, com excepção dos de vida;
+c) Encargos de natureza administrativa, designadamente remunerações, ajudas de custo, material de consumo corrente, transportes e comunicações, deslocações e transferências de pessoal, rendas, contencioso e seguros, com excepção dos de vida;
 
 d) Encargos com análises, racionalização, investigação, consulta e ainda com a especialização do seu pessoal de harmonia com programas aprovados pelo Secretário de Estado da Indústria;
 
@@ -42,7 +42,7 @@ e) Encargos fiscais e parafiscais a que o contribuinte estiver sujeito, incluind
 
 f) Reintegrações das instalações de produção afectas a áreas demarcadas definitivamente, recolha, armazenagem, entrega, transporte e tratamento de petróleo;
 
-g) Reintegrações e amortizações de custo de concessão calculado proporcionalmente às áreas demarcadas definitivamente para produção e às áreas abandonadas;
+g) Reintegrações e amortizações do custo de concessão calculado proporcionalmente às áreas demarcadas definitivamente para produção e às áreas abandonadas;
 
 h) Reintegrações e amortizações de quaisquer elementos do activo sujeitos a deperecimento diferentes dos referidos nas alíneas f) e g);
 
@@ -54,7 +54,7 @@ k) Dívidas incobráveis, resultantes da actividade normal da empresa, quando re
 
 l) Juros e outros encargos relativos a empréstimos quando autorizados pelo Secretário de Estado da Indústria;
 
-m) Donativos concedidos ao Estado e às autarquias locais, bem como os concedidos a instituições portuguesas de ensino ou de investigação científica que pelo Ministro das Finanças, ouvido o da Economia, sejam considerados de interesse para o desenvolvimento industrial do País;
+m) Donativos concedidos ao Estado e às autarquias locais, bem como os concedidos a instituições portuguesas de ensino ou de investigação científica que pelo Ministro das Finanças, ouvido o da Economia, sejam consideradas de interesse para o desenvolvimento industrial do País;
 
 n) 80 por cento dos gastos suportados com a manutenção facultativa de creches, lactários, cantinas, bibliotecas e escolas, bem como outras realizações de utilidade social devidamente reconhecidas pela Direcção-Geral das Contribuições e Impostos em benefício do pessoal da empresa e seus familiares.
 
@@ -85,3 +85,5 @@ k) Os direitos e mais imposições aduaneiras de importação sobre artigos que 
 8. Os prejuízos verificados em determinado exercício serão deduzidos aos rendimentos tributáveis, havendo-os, de um, ou mais, dos cinco anos seguintes.
 
 9. Do imposto liquidado e até à concorrência da respectiva importância, deduzir-se-á a parte do Estado nos impostos sobre o rendimento liquidados ao mesmo contribuinte no ano a que aquele imposto respeita.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 126/1972, Série I de 1972-05-29](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-681846), em vigor a partir de 1972-06-03

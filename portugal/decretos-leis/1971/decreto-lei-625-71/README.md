@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-12-31 | Decreto-Lei n.º 625/71 |
+| 1972-06-03 | Rectificação |
