@@ -30,7 +30,7 @@ n) Na de locação financeira: o prazo e a data do seu início;
 
 o) Na de consignação de rendimentos: o prazo de duração ou, se for por tempo indeterminado, a quantia para cujo pagamento se fez a consignação e a importância a descontar em cada ano, se tiver sido estipulada uma quantia fixa;
 
-p) Na de constituição da propriedade horizontal: o valor relativo de cada fracção expresso em percentagem ou permilagem e os direitos dos condóminos especialmente regulados pelo título; e na de alteração do título constitutivo: a descrição da alteração;
+p) Na de constituição de propriedade horizontal: o valor relativo de cada fracção, expresso em percentagem ou permilagem, e a existência de regulamento, caso este conste do título constitutivo; e na de alteração do título constitutivo: a descrição da alteração;
 
 q) Na de constituição do direito de habitação periódica: o número de fracções temporais com indicação do início e termo de duração em cada ano, bem como o respectivo regime na parte especialmente regulada pelo título;
 
@@ -49,6 +49,8 @@ x) Na de concessão: o conteúdo do direito, na parte especialmente regulada no 
 z) Na que tenha por base um contrato para pessoa a nomear: o prazo para a nomeação e, quando exista, a referência à estipulação que obste à produção dos efeitos do contrato.
 
 2 - As inscrições referidas na alínea s) do número anterior são feitas a favor, respectivamente, do Instituto de Seguros de Portugal e do juiz do tribunal do trabalho competente, e as referidas na alínea u) do mesmo número, a favor da entidade expropriante.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 267/94 - Diário da República n.º 247/1994, Série I-A de 1994-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1994-624626), em vigor a partir de 1995-01-01
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 30/93 - Diário da República n.º 36/1993, Série I-A de 1993-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1993-648374), em vigor a partir de 1993-02-17
 

@@ -12,11 +12,11 @@ d) No caso do n.º 3 do artigo 9.º, a expressa advertência aos interessados da
 
 e) A manifestação da vontade dos interessados que não queiram registar, para os efeitos do disposto no n.º 2 do artigo 39.º
 
+f) A obrigatoriedade de o representante legal do incapaz ou ausente em parte incerta que intervenha na partilha extrajudicial requerer o registo dos direitos sobre imóveis adjudicados.
+
 2 - Os documentos comprovativos da descrição e do teor da inscrição matricial devem ter sido passados com antecedência não superior a seis meses em relação à data do título.
 
-3 - Se o prédio não estiver descrito, deve ser comprovada essa circunstância por certidão passada pela conservatória com antecedência não superior a três meses.
-
-4 - Da certidão dos actos referidos no n.º 1, passada para fins de registo, devem constar todos os elementos aí previstos.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 227/94 - Diário da República n.º 208/1994, Série I-A de 1994-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1994-657045), em vigor a partir de 1995-03-07
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/90 - Diário da República n.º 38/1990, Série I de 1990-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1990-334627), em vigor a partir de 1990-05-01
 
