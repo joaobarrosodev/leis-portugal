@@ -1,26 +1,20 @@
 ###### Artigo 81.º — Cooperação com outras entidades
 
-1 - O disposto nos artigos anteriores não obsta, igualmente, que o Banco de Portugal troque informações com as seguintes entidades:
+1 - O disposto nos artigos anteriores não obsta, igualmente, a que o Banco de Portugal troque informações com a Comissão do Mercado de Valores Mobiliários, o Instituto de Seguros de Portugal, a Caixa Central do Crédito Agrícola Mútuo, com autoridades, organismos e pessoas que exerçam funções equivalentes às destas entidades em outro Estado membro da Comunidade Europeia e ainda com as seguintes entidades igualmente pertencentes a um Estado membro da Comunidade Europeia:
 
-a) Comissão do Mercado de Valores Mobiliários;
+a) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou de protecção dos investidores, quanto às informações necessárias ao cumprimento das suas funções;
 
-b) Instituto de Seguros de Portugal;
+b) Entidades intervenientes em processos de liquidação de instituições de crédito, de sociedades financeiras, de instituições financeiras e autoridades com competência de supervisão sobre aquelas entidades;
 
-c) Caixa Central do Crédito Agrícola Mútuo;
+c) Pessoas encarregadas do controlo legal das contas de instituições de crédito, de sociedades financeiras, de empresas de seguros, de instituições financeiras, e autoridades com competência de supervisão sobre aquelas pessoas;
 
-d) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou de protecção dos investidores, quanto às informações necessárias ao cumprimento das suas funções;
+d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas directivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
 
-e) Autoridades intervenientes em processos de liquidação de instituições de crédito;
+e) No âmbito de acordos de cooperação que o Banco haja celebrado, autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados;
 
-f) Pessoas encarregadas do controlo legal das contas das instituições de crédito;
+f) Bancos centrais e outros organismos de vocação similar, enquanto autoridades monetárias, e outras autoridades com competência para a supervisão dos sistemas de pagamento.
 
-g) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas directivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
-
-h) No âmbito de acordos de cooperação que o Banco haja celebrado, autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados;
-
-i) Bancos centrais e outros organismos de vocação similar, enquanto autoridades monetárias, e outras autoridades com competência para a supervisão dos sistemas de pagamento.
-
-2 - O Banco de Portugal poderá também trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das entidades mencionadas nas alíneas a) a f) do número anterior em Estados membros da Comunidade Europeia ou em outros países, devendo, neste último caso, observar-se o disposto na alínea h) do mesmo número.
+2 - O Banco de Portugal poderá também trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das entidades mencionadas no corpo do número anterior e nas alíneas a) a d) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto na alínea e) do mesmo número.
 
 3 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
 
@@ -36,6 +30,8 @@ d) No âmbito de recursos interpostos de decisões do Ministro das Finanças ou 
 
 e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento.
 
-5 - No caso previsto na alínea i) do n.º 1, o Banco de Portugal só poderá comunicar informações que tenha recebido das entidades referidas na alínea g) do mesmo número com o consentimento expresso dessas entidades.
+5 - O Banco de Portugal só poderá comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia com o consentimento expresso dessas entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2000 - Diário da República n.º 237/2000, Série I-A de 2000-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2000-540866), em vigor a partir de 2000-10-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
