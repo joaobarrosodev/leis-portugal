@@ -4,6 +4,8 @@
 
 2 - Os espaços industriais identificados na carta de ordenamento constituem unidades operativas de planeamento e de gestão e a sua concretização depende de plano de pormenor ou de loteamento industrial.
 
-3 - A concretização da Zona Industrial de Santa Eulália encontra-se condicionada pela construção do IC 5.
+3 - (Número a eliminar.)
 
-4 - A concretização da Área Industrial de Bragadas encontra-se condicionada à concretização da auto-estrada Porto-Famalicão-Chaves.
+4 - (Número a eliminar.)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 63/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-1999-393021), publicado em 1999-06-25.
