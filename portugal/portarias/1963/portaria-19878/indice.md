@@ -36,7 +36,7 @@
 
 ## TÍTULO V — Prestação de serviços
 
-[CAPÍTULO I — Utilização de guindastes e outros aparelhos de carga e descarga](capitulo-i-4.md)
+[CAPÍTULO I — Utilização de guindastes e outros aparelhos de carga](capitulo-i-4.md)
 
 [CAPÍTULO II — Utilização de rebocadores e lanchas](capitulo-ii-4.md)
 
@@ -70,7 +70,7 @@
 
 [CAPÍTULO IV — Fornecimento de pessoal](capitulo-iv-5.md)
 
-[TÍTULO VII — Aluguer do material](titulo-vii.md)
+[TÍTULO VII — Aluguer de material](titulo-vii.md)
 
 [TÍTULO VIII — Licenças e ocupações diversas](titulo-viii.md)
 
