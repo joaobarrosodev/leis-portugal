@@ -82,14 +82,14 @@ As análises das descargas provenientes de lagoas serão efectuadas com amostras
 
 QUADRO N.º 2
 
-Requisitos para as descargas das estações de tratamento de águas residuais urbanas em zonas sensíveis sujeitas a eutrofização
-
 Podem ser aplicados um dos parâmetros ou ambos, consoante a situação local.
 
 Serão aplicados os valores de concentração ou a percentagem de redução.
 
-(ver documento original)
+(ver quadro no documento original)
 
 QUADRO N.º 3
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 348/98 - Diário da República n.º 259/1998, Série I-A de 1998-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1998-223419), em vigor a partir de 1998-11-14

@@ -36,6 +36,10 @@
 
 [Artigo 17.º — Anexos](artigo-0018.md)
 
+[Artigo 18.º — Norma revogatória](artigo-0019.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos de tratamento das águas residuais urbanas](anexo-i/anexo.md)
 
 [Anexo II — Critérios de identificação das zonas sensíveis e menos sensíveis](anexo-ii/anexo.md)
