@@ -92,7 +92,7 @@
 
 [35.º — Subsídio compensatório do trabalho por turnos](35.md)
 
-[36.º — Pensões de aposentação](36.md)
+[36.º — Pensões de aposentação e reforma](36.md)
 
 [37.º — Manutenção do subsídio de turno](37.md)
 
@@ -124,7 +124,9 @@
 
 [51.º — Ajudas de custo e pagamento de despesas com transportes](51.md)
 
-[52.º — Subsídio por isenção de horário de trabalho](52.md)
+[52.º — Condições de isenção de horário de trabalho](52.md)
+
+[52.º-A — Subsídio por isenção de horário de trabalho](52-a.md)
 
 [53.º — Manutenção do desconto](53.md)
 
