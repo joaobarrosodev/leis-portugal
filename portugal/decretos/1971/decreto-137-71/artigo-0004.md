@@ -1,0 +1,13 @@
+###### Artigo 4.º
+
+- 1. Ao subdirector compete:
+
+a) Substituir o director nos seus impedimentos;
+
+b) Exercer, por delegação do director, as funções que por este lhe forem atribuídas;
+
+c) Orientar o serviço da secretaria;
+
+d) Dirigir os cursos e instruções que funcionem a cargo do I. S. N.
+
+2. O subdirector é um oficial superior da classe de marinha dos quadros do activo ou da reserva.
