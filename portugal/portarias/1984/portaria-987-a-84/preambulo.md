@@ -32,11 +32,15 @@ te - taxa semestral equivalente à taxa anual de 15%.
 
 4.º No caso de venda de terrenos, o mutuário procederá à imediata amortização extraordinária do empréstimo, na percentagem do financiamento em relação ao saldo devedor global.
 
-5.º Os empréstimos beneficiarão de uma bonificação à taxa de juro de 6,5% ao ano durante os 3 primeiros anos da sua vigência, sofrendo uma redução de 1% por ano nos anos seguintes.
+5.º Os empréstimos beneficiarão de uma bonificação à taxa de juro de 4,5% ao ano durante os três primeiros anos da sua vigência, sofrendo uma redução de 1% por ano nos anos seguintes.
+
+> Alterado pelo/a [Portaria n.º 489/86](https://diariodarepublica.pt/dr/detalhe/portaria/489-1986-220085), publicado em 1986-09-04.
 
 6.º Os montantes das bonificações são calculados pela aplicação da taxa de bonificação ao saldo devedor (S(índice k)) do empréstimo e deduzidos à prestação determinada de acordo com o n.º 3.º da presente portaria.
 
-7.º As bonificações serão processadas através do Instituto Nacional de Habitação, em condições a acordar entre este e as restantes instituições financiadoras, tendo por base o plano de aplicação elaborado de acordo com as orientações da política habitacional, devendo a taxa de bonificação manter-se fixa, a não ser que venha a verificar-se uma redução da taxa de juro, a qual acarretará uma redução, em igual número de pontos, na taxa de bonificações.
+7.º As bonificações serão processadas através do Instituto Nacional de Habitação, em condições a acordar entre este e as restantes instituições financiadoras, tendo por base o plano de aplicação elaborado de acordo com as orientações da política habitacional.
+
+> Alterado pelo/a [Portaria n.º 489/86](https://diariodarepublica.pt/dr/detalhe/portaria/489-1986-220085), publicado em 1986-09-04.
 
 8.º Para os anos de 1984 e 1985 é estabelecido um montante global de financiamento até ao valor de 2 milhões de contos, não podendo, no primeiro daqueles anos, o valor dos financiamentos exceder 1 milhão de contos.
 
