@@ -1,4 +1,4 @@
-###### Artigo 4 — Competências
+###### Artigo 4.º — Competências
 
 No exercício das suas funções compete, designadamente, às câmaras de comércio e indústria:
 
@@ -12,6 +12,10 @@ d) Intervir, sempre que para tal sejam solicitadas, em diferendos comerciais ent
 
 e) Promover, por intermédio de adequados programas de formação, o desenvolvimento profissional e cultural dos seus associados ou de terceiros, podendo, para o efeito, criar centros de formação;
 
-f) Em geral, prestar serviços aos agentes económicos, nomeadamente no âmbito do comércio externo e na promoção das exportações.
+f) Em geral, prestar serviços aos agentes económicos, nomeadamente no âmbito do comércio externo e na promoção das exportações;
+
+g) Emitir certificados de origem, quando autorizadas por portaria do Ministro da Economia, ficando sujeitas ao regime previsto nos artigos 4.º, 5.º e 6.º do Decreto-Lei n.º 75-A/86, de 23 de Abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2000 - Diário da República n.º 108/2000, Série I-A de 2000-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2000-275463), em vigor a partir de 2000-05-15.
 
 > Retificado pelo/a [Declaração de Rectificação n.º 210/92 - Diário da República n.º 301/1992, 8º Suplemento, Série I-A de 1992-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/210-1992-449952), em vigor a partir de 1992-12-31.
