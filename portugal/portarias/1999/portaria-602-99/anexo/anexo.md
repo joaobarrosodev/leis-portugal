@@ -1,6 +1,8 @@
 ## ANEXO — Vagas
 
-Academia Militar
+Escola Naval
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13-I/99](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-i-1999-431634), publicado em 1999-08-31.
 
 Ciências Militares Navais - Administração Naval ... 8
 
