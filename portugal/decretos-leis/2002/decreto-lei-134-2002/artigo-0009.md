@@ -12,4 +12,6 @@ d) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 
 e) Suspensão de autorizações, licenças e alvarás.
 
-2 - As sanções referidas nas alíneas b) a f) do número anterior têm a duração máxima de dois anos, contados a partir da decisão condenatória definitiva.
+2 - As sanções referidas nas alíneas b) a e) do número anterior têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 243/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2003-482632), em vigor a partir de 2003-10-08
