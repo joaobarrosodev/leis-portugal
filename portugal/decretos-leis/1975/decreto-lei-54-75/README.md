@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-02-12 | Decreto-Lei n.º 54/75 |
 | 1978-09-24 | Decreto-Lei n.º 242/82 e mais 1 ato |
+| 1982-06-27 | Decreto-Lei n.º 242/82 |
