@@ -1,6 +1,6 @@
-### CAPÍTULO V — Competências
+###### Artigo 26.º
 
-Art. 26.º - 1 - Compete ao director dos SSGF, para além da orientação da política geral:
+1 - Compete ao director dos SSGF, para além da orientação da política geral:
 
 a) Mandar estudar e pôr em execução todas as medidas que possam contribuir para a realização dos objectivos dos SSGF, propondo superiormente a adopção das que excederem a sua competência;
 
