@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-01-25 | Decreto Regulamentar n.º 4/83 |
+| 1985-10-07 | leis-portugal (ato por identificar) |
