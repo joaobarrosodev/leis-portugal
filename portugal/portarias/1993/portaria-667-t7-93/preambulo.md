@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Salir do Porto, município das Caldas da Rainha, com uma área de 730 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Salir do Porto, município das Caldas da Rainha, com a área de 311,3260 ha.
+
+> Alterado pelo/a [Portaria n.º 754/97](https://diariodarepublica.pt/dr/detalhe/portaria/754-1997-194588), publicado em 1997-08-28.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 754/97](https://diariodarepublica.pt/dr/detalhe/portaria/754-1997-194588), publicado em 1997-08-28.
 
 2.º Pelo presente diploma é concessionada, pelo período de 20 anos, à Associação de Caçadores das Freguesias de Alfeizerão e São Martinho do Porto (registo no Instituto Florestal n.º 3.511.89), com sede no Largo de Santo Amaro, Alfeizerão, a zona de caça associativa da Freguesia de Salir do Porto (processo n.º 1489 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/163b02/01520152.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/198b00/44834483.pdf)
