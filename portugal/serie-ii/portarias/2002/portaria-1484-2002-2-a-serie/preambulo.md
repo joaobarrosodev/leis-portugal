@@ -46,6 +46,10 @@ q) Ordem dos Engenheiros;
 
 r) Associação Portuguesa de Projectistas e Consultores.
 
+s) Associação Nacional dos Engenheiros Técnicos.
+
+> Aditado pelo/a [Portaria n.º 313/2003 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/313-2003-3400118), publicado em 2003-03-10.
+
 3.º Os representantes da Subcomissão, referida no artigo anterior, serão nomeados por despacho do Ministro das Obras Públicas, Transportes e Habitação.
 
 4.ºA Subcomissão de Regulamentação de Eficiência Energética em Edifícios (REEE) poderá ainda ter a colaboração das seguintes entidades:
