@@ -1,6 +1,6 @@
 ###### Artigo 34.º — Contingentes de vagas
 
-1 - As vagas fixadas para cada curso em cada estabelecimento de ensino superior público são distribuídas por um contingente geral e por contingentes especiais.
+1 - (Revogado.)
 
 2 - Existem contingentes especiais de vagas para:
 
@@ -16,4 +16,6 @@ e) Candidatos que se encontrem a prestar o serviço militar efectivo nos regimes
 
 f) Candidatos portadores de deficiência física ou sensorial.
 
-3 - As vagas dos contingentes especiais que não hajam sido preenchidas revertem para o contingente geral.
+3 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

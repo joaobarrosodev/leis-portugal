@@ -1,5 +1,5 @@
 ###### Artigo 6.º — Comunicação das vagas
 
-1 - Até 15 de Abril de cada ano, deve ser comunicado ao Ministro da Educação o número de vagas fixado ou proposto, consoante os casos, pelas instituições de ensino superior.
+(Revogado.)
 
-2 - Nos casos a que se referem os n.os 2, 3 e 4 do artigo anterior, as propostas apresentadas pelas instituições de ensino superior devem ser acompanhadas da necessária fundamentação.
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Organização, realização e classificação das provas
 
-1 - A organização, realização e classificação das provas específicas são da responsabilidade das instituições de ensino superior.
+(Revogado.)
 
-2 - Para efeito do disposto no número anterior, as instituições de ensino superior beneficiarão de apoio logístico do Ministério da Educação.
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

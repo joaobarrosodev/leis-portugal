@@ -1,3 +1,5 @@
 ###### Artigo 38.º — Fases da candidatura
 
-As fases em que se desdobra a candidatura e as respectivas regras técnicas de execução são objecto de portaria do Ministro da Educação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma estabelece o regime de acesso ao ensino superior.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

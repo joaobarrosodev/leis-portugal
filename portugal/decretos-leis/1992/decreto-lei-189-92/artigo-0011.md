@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Elenco das provas específicas
 
-O elenco das provas específicas é estabelecido de entre as matérias leccionadas no ensino secundário devendo a portaria que o contém ser publicada até 30 de Abril de cada ano.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Caracterização
 
-Para acesso aos cursos em que as aptidões físicas, funcionais ou vocacionais assumem particular relevância, podem as instituições de ensino superior estabelecê-las como pré-requisitos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,5 +1,5 @@
 ###### Artigo 9.º — Natureza
 
-1 - As provas específicas destinam-se a avaliar a capacidade dos candidatos para a frequência de um curso superior, assegurando, conjuntamente com as classificações do ensino secundário, a sua seriação.
+(Revogado.)
 
-2 - As provas específicas são nacionais, escritas e não eliminatórias.
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

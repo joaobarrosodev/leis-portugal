@@ -1,3 +1,5 @@
 ###### Artigo 27.º — Declaração de intenção de candidatura
 
-Os estudantes que pretendam candidatar-se ao ensino superior num determinado ano lectivo através do concurso nacional de acesso deverão declarar obrigatoriamente a sua intenção de candidatura no Gabinete Coordenador do Ingresso no Ensino Superior até 31 de Março desse ano.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Organização
 
-As provas de aferição são organizadas conjuntamente pela Direcção-Geral dos Ensinos Básico e Secundário e pelo Gabinete de Educação Tecnológica, Artística e Profissional e terão lugar após o final das actividades lectivas do 12.º ano de escolaridade.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.

@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Colocação
 
-A colocação dos candidatos é feita tendo em consideração a ordem de preferência que manifestaram na candidatura e a posição que ocupam em cada uma das listas ordenadas referentes aos pares estabelecimento/curso a que se candidatam.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 28-B/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-1996-314396), publicado em 1996-04-04.
