@@ -1,15 +1,5 @@
 ### CAPÍTULO I
 
-1 - O presente Regulamento é aplicado na produção de sementes de variedades pertencentes às seguintes espécies agrícolas:
+1 - (Revogado.)
 
-Trigo mole (Triticum aestivum L.);
-
-Trigo rijo (Triticum turgidum L.);
-
-Cevada (Hordeum vulgare L.);
-
-Aveia (Avena sativa L.);
-
-Arroz (Oryza sativa L.);
-
-Triticale (X Triticosecale).
+> Revogado pelo/a [Portaria n.º 288/94](https://diariodarepublica.pt/dr/detalhe/portaria/288-1994-263886), publicado em 1994-05-13, com efeitos a partir de 1994-05-18.
