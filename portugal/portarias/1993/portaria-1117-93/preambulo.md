@@ -2,13 +2,17 @@ de 3 de Novembro
 
 O [Decreto-Lei n.º 189/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1991-639490), de 17 de Maio, regula a criação, a competência e o funcionamento das comissões de protecção de menores em todas as comarcas do País, determinando que a respectiva instalação seja declarada por portaria do Ministro da Justiça.
 
-Acções de informação e articulação entre todas as entidades públicas e particulares intervenientes foram já desenvolvidas na comarca de Vila Nova de Poiares com vista à instalação da respectiva comissão de protecção.
+Acções de informação e articulação entre todas as entidades públicas e particulares intervenientes foram já desenvolvidas no concelho de Vila Nova de Poiares com vista à instalação da respectiva comissão de protecção.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 241/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/241-1993-661521), publicado em 1993-11-30.
 
 Assim, ao abrigo do n.º 2 do artigo 22.º do [Decreto-Lei n.º 189/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1991-639490), de 17 de Maio:
 
 Manda o Governo, pelo Ministro da Justiça, o seguinte:
 
-1.º É criada a Comissão de Protecção de Menores da Comarca de Vila Nova de Poiares, que fica instalada em edifício da Câmara Municipal.
+1.º É criada a Comissão de Protecção de Menores do Concelho de Vila Nova de Poiares, que fica instalada em edifício da Câmara Municipal.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 241/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/241-1993-661521), publicado em 1993-11-30.
 
 2.º A Comissão de Protecção de Menores é constituída, nos termos do artigo 13.º do [Decreto-Lei n.º 189/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1991-639490), de 17 de Maio, pelos seguintes elementos:
 
