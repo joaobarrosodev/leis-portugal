@@ -1,6 +1,8 @@
 de 30 de Novembro
 
-A ENU - Empresa Nacional de Urânio, E. P., foi criada pelo [Decreto n.º 66/77](https://diariodarepublica.pt/dr/detalhe/decreto/66-1977-251656), de 6 de Maio.
+A ENU - Empresa Nacional de Urânio, E. P., foi criada pelo Decreto n.º 67/77, de 6 de Maio.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-247196), publicado em 1990-12-31.
 
 O presente decreto-lei visa alterar a natureza jurídica da ENU - Empresa Nacional de Urânio, E. P., convertendo-a de pessoa colectiva de direito público em pessoa colectiva de direito privado, com o estatuto de sociedade anónima, que se manterá, no entanto, apesar de aberta a capitais privados, na área do sector empresarial do Estado, pois que a maioria do capital será sempre detida por entes públicos.
 
@@ -14,13 +16,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-Artigo 1.º - 1 - A ENU - Empresa Nacional de Urânio, E. P., criada pelo [Decreto n.º 66/77](https://diariodarepublica.pt/dr/detalhe/decreto/66-1977-251656), de 6 de Maio, é transformada, pelo presente diploma, em sociedade anónima de capitais maioritariamente públicos, passando a denominar-se ENU - Empresa Nacional de Urânio, S. A.
+Artigo 1.º - 1 - A ENU - Empresa Nacional de Urânio, E. P., criada pelo Decreto n.º 67/77, de 6 de Maio, é transformada, pelo presente diploma, em sociedade anónima de capitais maioritariamente públicos, passando a denominar-se ENU - Empresa Nacional de Urânio, S. A.
 
 2 - A ENU - Empresa Nacional de Urânio, S. A., rege-se pelo presente diploma, pelos seus estatutos e pelas normas de direito privado aplicáveis às sociedades anónimas.
 
 Art. 2.º - 1 - A ENU - Empresa Nacional de Urânio, S. A., sucede automática e globalmente à ENU - Empresa Nacional de Urânio, E. P., continuando a personalidade jurídica desta e conservando a universalidade dos direitos e obrigações que integram a sua esfera jurídica no momento da transformação.
 
-2 - O presente diploma é título bastante para a comprovação do disposto no número anterior, para todos os efeitos legais, incluindo os de registo, devendo quaisquer actos necessários à regularização da situação ser realizados pelas repartições competentes, com isenção de quaisquer taxas ou emolumentos, mediante simples comunicado, subscrito por dois membros do conselho de administração da ENU - Empresa Nacional de Urânio, S. A.
+2 - O presente diploma é título bastante para a comprovação do disposto no número anterior, para todos os efeitos legais, incluindo os de registo, devendo quaisquer actos necessários à regularização da situação ser realizados pelas repartições competentes, com isenção de quaisquer taxas ou emolumentos, mediante simples comunicação, subscrita por dois membros do conselho de administração da ENU - Empresa Nacional de Urânio, S. A.
 
 Art. 3.º - 1 - A ENU - Empresa Nacional de Urânio, S. A., tem um capital social de 1000 milhões de escudos, integralmente subscrito e realizado pelo Estado à data da entrada em vigor deste diploma.
 
@@ -58,19 +60,23 @@ Art. 7.º - 1 - Os trabalhadores e pensionistas da ENU - Empresa Nacional de Ur�
 
 4 - Os trabalhadores da ENU - Empresa Nacional de Urânio, S. A., que sejam chamados a ocupar cargos nos órgãos da empresa em nada serão prejudicados por esse facto, regressando aos seus lugares logo que terminem o seu mandato.
 
-Art. 8.º Até ao termo dos correspondentes contratos, o Estado mantém perante as instituições financeiros que celebraram contratos com a ENU - Empresa Nacional de Urânio, E. P., as mesmas relações de suporte que mantinha relativamente àquela empresa pública, não podendo o presente decreto-lei ser considerado como alteração das circunstâncias para efeitos dos referidos contratos.
+Art. 8.º Até ao termo dos correspondentes contratos, o Estado mantém perante as instituições financeiras que celebraram contratos com a ENU - Empresa Nacional de Urânio, E. P., as mesmas relações de suporte que mantinha relativamente àquela empresa pública, não podendo o presente decreto-lei ser considerado como alteração das circunstâncias para efeitos dos referidos contratos.
 
-Art. 9.º - 1 - É, por este forma, convocada a assembleia geral da ENU - Empresa Nacional de Urânio, S. A., a qual deve reunir na sede da sociedade pelas 17 horas do 30.º dia posterior à data de entrada em vigor do presnete diploma ou do 1.º dia útil subsequente, com o objectivo de eleger os titulares dos órgãos sociais e aprovar o respectivo estatuto remuneratório.
+Art. 9.º - 1 - É, por este forma, convocada a assembleia geral da ENU - Empresa Nacional de Urânio, S. A., a qual deve reunir na sede da sociedade pelas 17 horas do 30.º dia posterior à data de entrada em vigor do presente diploma ou do 1.º dia útil subsequente, com o objectivo de eleger os titulares dos órgãos sociais e aprovar o respectivo estatuto remuneratório.
 
 2 - Os actuais membros do conselho de gerência e da comissão de fiscalização da ENU - Empresa Nacional de Urânio, E. P., mantêm-se em funções até à data da posse dos titulares dos órgãos sociais da ENU - Empresa Nacional de Urânio, S. A., com as competências fixadas nos estatutos para o conselho de administração e o conselho fiscal, respectivamente.
 
 Art. 10.º Atenta a natureza específica da sua actividade, a ENU - Empresa Nacional de Urânio, S. A., gozará, sempre que tal se mostre indispensável à prossecução dos seus fins, dos direitos atribuídos por disposições legais e regulamentares à ENU - Empresa Nacional de Urânio, E. P., para efeitos de expropriação por utilidade pública urgente e de protecção das suas instalações.
 
-Art. 11.º - 1 - À ENU - Empresa Nacional de Urânio, S. A., continuará a assistir o regime de exclusivo no exercício das actividades de exploração de jazigos de urânio e de estabelecimento e exploração de instalações de recuperação e tratamento de minerais de urânio, com ressalva dos direitos adquiridos, a favor de terceiros, à data da entrada em vigor do [Decreto n.º 66/77](https://diariodarepublica.pt/dr/detalhe/decreto/66-1977-251656), de 6 de Maio, que aprovou o estatuto da ENU - Empresa Nacional de Urânio, E. P.
+Art. 11.º - 1 - À ENU - Empresa Nacional de Urânio, S. A., assiste o regime de exclusivo no exercício das actividades de exploração de jazigos de urânio e de estabelecimento e exploração de instalações de recuperação e tratamento de minerais de urânio, com a ressalva dos direitos adquiridos, a favor de terceiros, à data da entrada em vigor do Decreto n.º 67/77, de 6 de Maio, que aprovou o estatuto da ENU - Empresa Nacional de Urânio, E. P.
 
-2 - Os bens do domínio público mineiro que se encontrem afectos ao exercício das actividades que constituíam o objecto estatutário da ENU - Empresa Nacional de Urânio, E. P., e os que venham a estar afectos à ENU - Empresa Nacional de Urânio, S. A., são por esta administrados, nos termos previstos no artigo 15.º do [Decreto-Lei n.º 260/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1976-502786), de 8 de Abril.
+2 - O exercício de tais actividades poderá ser permitido a associações, empresas ou sociedades, criadas para esse fim, em que a ENU - Empresa Nacional de Urânio, S. A., participe, desde que a sua constituição seja previamente autorizada por despacho conjunto dos Ministros das Finanças e da Economia.
 
-3 - Continuará a aplicar-se à ENU - Empresa Nacional de Urânio, S. A., o disposto para a ENU - Empresa Nacional de Urânio, E. P., no [Decreto-Lei n.º 105/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1977-141025), de 22 de Março, e no [Decreto-Lei n.º 31/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1990-335238), de 24 de Janeiro.
+3 - Os bens do domínio público mineiro que se encontrem afectos ao exercício das actividades que constituíam o objecto estatutário da ENU - Empresa Nacional de Urânio, E. P., e os que venham a estar afectos à ENU - Empresa Nacional de Urânio, S. A., são por esta administrados, nos termos previstos no artigo 15.º do [Decreto-Lei n.º 260/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1976-502786), de 8 de Abril.
+
+4 - Continuará a aplicar-se à ENU - Empresa Nacional de Urânio, S. A., o disposto para a ENU - Empresa Nacional de Urânio, E. P., no [Decreto-Lei n.º 105/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1977-141025), de 22 de Março, e no [Decreto-Lei n.º 31/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1990-335238), de 24 de Janeiro.
+
+> Alterado pelo/a [Decreto-Lei n.º 468/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1999-693588), publicado em 1999-11-06.
 
 Visto e aprovado em Conselho de Ministros de 27 de Setembro de 1990. - Aníbal António Cavaco Silva - Luís Miguel Couceiro Pizarro Beleza - Álvaro José Brilhante Laborinho Lúcio - Luís Fernando Mira Amaral.
 

@@ -46,7 +46,7 @@ Art. 16.º - 1 - O conselho de administração fixará as datas ou a periodicida
 
 4 - Os administradores podem fazer-se representar nas reuniões do conselho por outro administrador designado por simples carta dirigida ao presidente.
 
-Art. 17.º - 1 - Nas actas do conselho de administração e da comissão executiva mencionar-se-ão, sumariamente mas com clareza, os assuntos tratados nas respectivas reuniões.
+Art. 17.º - 1 - Nas actas do conselho de administração e das comissões executivas mencionar-se-ão, sumariamente mas com clareza, os assuntos tratados nas respectivas reuniões.
 
 2 - As actas são assinadas por todos os membros do conselho de administração que participarem na reunião.
 
