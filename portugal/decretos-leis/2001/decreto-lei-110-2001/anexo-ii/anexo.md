@@ -75,3 +75,5 @@ Trata-se de uma equação geral relativa à fidelidade considerada independente 
 4.5 - Normas de qualidade aplicáveis aos laboratórios - os laboratórios devem obedecer às disposições do Decreto-Lei n.º 132/2000.
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880) Com as alterações produzidas pelo Decreto-Lei n.º 72-I/2003, no quadro constante do n.º 4.3 do presente anexo, a amplitude de concentração «0,01-0,5 (mi)g/kg» relativa à recuperação aflatoxina M(índice 1) deve ser substituída por «0,01-0,05 (mi)g/kg.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880), em vigor a partir de 2003-04-15

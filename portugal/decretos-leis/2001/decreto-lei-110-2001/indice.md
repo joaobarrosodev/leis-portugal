@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Métodos de colheita das amostras para controlo oficial dos teores de aflatoxinas nos géneros alimentícios](anexo-i/anexo.md)
 
 [Anexo II — Preparação das amostras e critérios gerais a que devem obedecer os métodos de análise para o controlo oficial dos teores de aflatoxinas de certos géneros alimentícios.](anexo-ii/anexo.md)
