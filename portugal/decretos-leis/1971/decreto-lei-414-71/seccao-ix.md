@@ -1,0 +1,11 @@
+#### SECÇÃO IX — Carreira de técnicos terapeutas
+
+Art. 34.º - 1. O ingresso na carreira de técnicos terapeutas faz-se por concurso documental, pelos graus 1 e 3, para os indivíduos habilitados com os respectivos cursos.
+
+2. O acesso far-se-á, quanto a cada grau, por selecção dos profissionais do grau imediatamente inferior e de acordo com o seguinte:
+
+a) Do grau 1 ao grau 2 e do grau 3 ao grau 4, por concurso documental, após, pelo menos, três e dois anos de bom e efectivo serviço;
+
+b) Do grau 4 ao grau 5, por concurso de provas públicas, após, pelo menos, três anos de bom e efectivo serviço na classe respectiva;
+
+c) Do grau 5 ao grau 6, por nomeação, sob proposta dos serviços, de entre os profissionais com, pelo menos, três anos de serviço na respectiva classe, classificado de Muito bom.
