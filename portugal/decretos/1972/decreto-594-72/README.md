@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-12-30 | Decreto n.º 594/72 |
+| 1974-12-31 | leis-portugal (ato por identificar) |
