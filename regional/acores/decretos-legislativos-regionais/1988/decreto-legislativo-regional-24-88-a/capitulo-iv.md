@@ -1,0 +1,25 @@
+### CAPÍTULO IV — Funcionamento das CCA
+
+Art. 17.º As CCA funcionarão, em cada caso, com os vogais designados:
+
+a) Pelas associações patronal e sindical representativas do sector de actividade em que se inserir o conflito;
+
+b) Pelas associações que representarem as partes, no caso de num sector de actividade haver mais de uma associação patronal ou sindical;
+
+c) Por qualquer das associações do sector, se, na hipótese da alínea anterior, as partes não estiverem filiadas em nenhuma delas;
+
+d) Pelas associações representativas do sector de actividade com que haja maior afinidade, no caso de no sector em que se inserir o conflito não existirem associações patronais ou sindicais.
+
+Art. 18.º - 1 - As CCA só deverão reunir quando estiverem presentes o presidente e os dois vogais.
+
+2 - Sem prejuízo do disposto em matéria de arbitragem, as CCA poderão funcionar apenas com o presidente ou com o presidente e um dos vogais quando:
+
+a) À hora marcada para as sessões não compareçam os vogais efectivos nem os suplentes e as convocatórias se mostrem regularmente efectuadas;
+
+b) Não existam associações patronais ou sindicais e não seja possível aplicar o disposto na alínea d) do artigo anterior;
+
+c) Não sejam designados vogais por alguma das associações patronais ou sindicais nos prazos estabelecidos.
+
+Art. 19.º - 1 - As decisões e deliberações das CCA serão tomadas por maioria, podendo o membro vencido consignar em acta a sua declaração de voto.
+
+2 - Exceptuam-se do disposto no número anterior os despachos de mero expediente, bem como os casos previstos no artigo anterior, em que o presidente terá voto de qualidade.
