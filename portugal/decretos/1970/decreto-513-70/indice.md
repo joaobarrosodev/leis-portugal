@@ -18,6 +18,38 @@
 
 [Artigo 8.º](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DE SEGURANÇA DE ELEVADORES ELÉCTRICOS
+
+[1 - Generalidades](anexo/1-generalidades.md)
+
+[1.1 - Objectivo](anexo/1-1-objectivo.md)
+
+[Artigo 1.º — Objectivo](anexo/artigo-0001.md)
+
+[1.2 - Campo de aplicação](anexo/1-2-campo-de-aplicacao.md)
+
+[Artigo 2.º — Campo de aplicação](anexo/artigo-0002.md)
+
+[1.3 - Definições](anexo/1-3-definicoes.md)
+
+[Artigo 3.º — Definições](anexo/artigo-0003.md)
+
+[1.4 - Disposições gerais](anexo/1-4-disposicoes-gerais.md)
+
+[Artigo 4.º — Locais de estabelecimento dos elevadores](anexo/artigo-0004.md)
+
+[Artigo 5.º — Resistência mecânica das estruturas](anexo/artigo-0005.md)
+
+[Artigo 6.º — Elementos e materiais](anexo/artigo-0006.md)
+
+[Artigo 7.º — Iluminação dos patamares](anexo/artigo-0007.md)
+
+[Artigo 8.º — Sinalização de presença da cabina dos ascensores nos patamares](anexo/artigo-0008.md)
+
+[2 - Caixa](anexo/2-caixa.md)
+
 [Artigo 9.º — Vedação da caixa](anexo/artigo-0009.md)
 
 [Artigo 10.º — Aberturas de visita ou de socorro da caixa](anexo/artigo-0010.md)
@@ -44,6 +76,8 @@
 
 [Artigo 21.º — Caixa do contrapeso](anexo/artigo-0021.md)
 
+[3 - Casa das máquinas](anexo/3-casa-das-maquinas.md)
+
 [Artigo 22.º — Situação e acessibilidade da casa das máquinas](anexo/artigo-0022.md)
 
 [Artigo 23.º — Construção da casa das máquinas](anexo/artigo-0023.md)
@@ -64,6 +98,8 @@
 
 [Artigo 31.º — Locais de rodas de desvio](anexo/artigo-0031.md)
 
+[4 - Portas de patamar](anexo/4-portas-de-patamar.md)
+
 [Artigo 32.º — Disposições gerais](anexo/artigo-0032.md)
 
 [Artigo 33.º — Constituição e resistência mecânica das partas de patamar](anexo/artigo-0033.md)
@@ -83,6 +119,8 @@
 [Artigo 40.º — Dispositivos de «contrôle» do encravamento e do fecho das portas de patamar](anexo/artigo-0040.md)
 
 [Artigo 41.º — Movimento da cabina com as portas abertas](anexo/artigo-0041.md)
+
+[5 - Cabina e contrapeso](anexo/5-cabina-e-contrapeso.md)
 
 [Artigo 42.º — Dimensões e lotação da cabina dos ascensores](anexo/artigo-0042.md)
 
@@ -112,6 +150,8 @@
 
 [Artigo 55.º — Contrapeso](anexo/artigo-0055.md)
 
+[6 - Órgãos de suspensão e pára-quedas](anexo/6-orgaos-de-suspensao-e-para-quedas.md)
+
 [Artigo 56.º — Natureza da suspensão](anexo/artigo-0056.md)
 
 [Artigo 57.º — Número mínimo de cabos e cadeias de suspensão](anexo/artigo-0057.md)
@@ -138,6 +178,8 @@
 
 [Artigo 68.º — Interrupção do circuito de comando por excesso de velocidade](anexo/artigo-0068.md)
 
+[7 - Guias, pára-choques e dispositivos de paragem](anexo/7-guias-para-choques-e-dispositivos-de-paragem.md)
+
 [Artigo 69.º — Guias](anexo/artigo-0069.md)
 
 [Artigo 70.º — Constituição das guias](anexo/artigo-0070.md)
@@ -162,6 +204,8 @@
 
 [Artigo 80.º — Folga entre a cabina e as paredes da caixa que não comportam acessos](anexo/artigo-0080.md)
 
+[9 - Órgãos de tracção](anexo/9-orgaos-de-traccao.md)
+
 [Artigo 81.º — Freio](anexo/artigo-0081.md)
 
 [Artigo 82.º — Movimento manual da cabina](anexo/artigo-0082.md)
@@ -171,6 +215,8 @@
 [Artigo 84.º — Rodas de veio em consola](anexo/artigo-0084.md)
 
 [Artigo 85.º — Resguardo das máquinas](anexo/artigo-0085.md)
+
+[10 - Instalação eléctrica](anexo/10-instalacao-electrica.md)
 
 [Artigo 86.º — Disposições gerais](anexo/artigo-0086.md)
 
@@ -182,6 +228,8 @@
 
 [Artigo 90.º — Circuito de iluminação](anexo/artigo-0090.md)
 
+[11 - Comandos](anexo/11-comandos.md)
+
 [Artigo 91.º — Comando do movimento da cabina](anexo/artigo-0091.md)
 
 [Artigo 92.º — Dispositivo de comando sobre a cobertura da cabina dos ascensores](anexo/artigo-0092.md)
@@ -189,6 +237,8 @@
 [Artigo 93.º — Dispositivo de paragem na cabina dos ascensores](anexo/artigo-0093.md)
 
 [Artigo 94.º — Dispositivo de alarme dos ascensores](anexo/artigo-0094.md)
+
+[12 - Avisos e instruções](anexo/12-avisos-e-instrucoes.md)
 
 [Artigo 95.º — Disposições gerais](anexo/artigo-0095.md)
 
@@ -212,15 +262,23 @@
 
 [Artigo 105.º — Instruções para o movimento manual da cabina](anexo/artigo-0105.md)
 
+[13 - Ascensores de alçapão](anexo/13-ascensores-de-alcapao.md)
+
 [Artigo 106.º — Ascensores de alçapão](anexo/artigo-0106.md)
 
+[14 - Ascensores utilizados em obras](anexo/14-ascensores-utilizados-em-obras.md)
+
 [Artigo 107.º — Ascensores utilizados em obras](anexo/artigo-0107.md)
+
+[15 - Conservação](anexo/15-conservacao.md)
 
 [Artigo 108.º — Conservação](anexo/artigo-0108.md)
 
 [Artigo 109.º — Substituição dos cabos de suspensão](anexo/artigo-0109.md)
 
 [Artigo 110.º — Registo da conservação](anexo/artigo-0110.md)
+
+[16 - Disposições transitórias](anexo/16-disposicoes-transitorias.md)
 
 [Artigo 111.º — Disposições aplicáveis aos elevadores existentes](anexo/artigo-0111.md)
 

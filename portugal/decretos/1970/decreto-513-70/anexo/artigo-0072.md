@@ -2,7 +2,7 @@
 
 1. Os elevadores deverão possuir pára-choques que suportem sem deformação permanente o impacto da cabina e do contrapeso no fundo da caixa.
 
-2. Nos elevadores de tambor de enrolamento ou de cadeias de suspensão deverão ainda instalar-se pára-choques que suportem sem deformação permanente o impacto da cabina e do contrapeso ao tecto da caixa.
+2. Nos elevadores de tambor de enrolamento ou de cadeias de suspensão deverão ainda instalar-se pára-choques que suportem sem deformação permanente o impacto da cabina e do contrapeso no tecto da caixa.
 
 3. Os pára-choques dos ascensores deverão possuir amortecedores:
 
@@ -23,3 +23,5 @@ a) Promover uma desaceleração instantânea não superior a 2,5 g sendo g a ace
 b) Subordinar o funcionamento do elevador ao retorno dos êmbolos à posição normal;
 
 c) Possuir um dispositivo de verificação do nível do líquido.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 278/1970, 2º Suplemento, Série I de 1970-11-30](https://diariodarepublica.pt/dr/detalhe/rectificacao/1970-226208), em vigor a partir de 1970-11-30
