@@ -12,15 +12,19 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Seguran�
 
 1 - É reconhecido aos trabalhadores inscritos marítimos exercendo a sua actividade na pesca, beneficiários da Caixa de Previdência e Abono de Família dos Profissionais de Pesca, integrados em campanhas por um período mínimo de quinze anos, a pensão por desgaste físico, entrando-se em consideração com os coeficientes referidos no número seguinte, para uma diminuição da idade de reforma fixada para o regime geral da Previdência.
 
-2 - Os coeficientes a considerar segundo os vários tipos de pesca e relativamente ao número de anos de serviço efectivamente prestado são os seguintes:
+2 - Os coeficientes a considerar segundo os vários tipos de pesca relativamente ao número de anos de serviço efectivamente prestado são os seguintes:
+
+> Alterado pelo/a [Portaria n.º 1091/81](https://diariodarepublica.pt/dr/detalhe/portaria/1091-1981-567057), publicado em 1981-12-22.
 
 ... Percentagem
 
-Pesca de bacalhau ... 20
+Pesca do bacalhau ... 33
 
-Pesca do arrasto do alto ou longínqua ... 15
+Pesca do arrasto do alto ou longínqua ... 25
 
-Pesca do arrasto costeiro, sardinha, artesanal, atum ou cetáceos ... 10
+Pesca do arrasto costeiro, sardinha, artesanal, atum ou cetáceos ... 15
+
+> Alterado pelo/a [Portaria n.º 1091/81](https://diariodarepublica.pt/dr/detalhe/portaria/1091-1981-567057), publicado em 1981-12-22.
 
 3 - Para efeitos do disposto nos números anteriores será contado um ano efectivo de serviço aos pescadores que façam parte da campanha num período mínimo de cento e cinquenta dias seguidos ou intercalados, dentro do mesmo ano civil.
 
