@@ -1,8 +1,6 @@
-### CAPÍTULO I — Dos fins e âmbito
+###### Artigo 2.º
 
-Artigo 1.º A Obra Social dos Ministérios das Obras Públicas e das Comunicações (O. S. M. O. P. C.), criada pelo [Decreto-Lei n.º 131/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1971-445691), de 6 de Abril, destina-se a auxiliar a satisfação de necessidades de ordem económica, social e cultural dos servidores dos Ministérios das Obras Públicas e das Comunicações que não estejam ainda abrangidos por organizações assistenciais afins, existentes em departamentos autónomos.
-
-Art. 2.º - 1. A actividade a desenvolver pela Obra Social com vista à realização dos fins próprios abrangerá, em especial, os seguintes campos de acção:
+1. A actividade a desenvolver pela Obra Social com vista à realização dos fins próprios abrangerá, em especial, os seguintes campos de acção:
 
 A) Assistência médica e cirúrgica, através de um centro destinado a dar assistência própria ou completar os benefícios das actividades da Assistência na Doença aos Servidores Civis do Estado, compreendendo os seguintes domínios:
 
@@ -77,7 +75,3 @@ G) Cofre de auxílio:
 Auxílios em casos acidentais e de necessidade urgente, podendo revestir a forma de donativos ou empréstimos.
 
 2. O campo de acção da Obra Social poderá alargar-se a quaisquer outras actividades de reconhecido interesse para os beneficiários e agregados familiares, desde que tal seja autorizado por despacho conjunto dos Ministros das Obras Públicas e das Comunicações.
-
-Art. 3.º Para assegurar a concessão de benefícios ao maior número de funcionários, poderão ser criadas delegações e filiais da Obra Social onde tal se justifique.
-
-Art. 4.º Para o bom desempenho das suas finalidades, a Obra Social poderá promover a colaboração com outras instituições similares, dentro ou fora dos Ministérios das Obras Públicas e das Comunicações, em realizações de interesse comum.
