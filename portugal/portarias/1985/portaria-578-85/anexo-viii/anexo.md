@@ -14,10 +14,18 @@ Literatura Inglesa Moderna.
 
 Literatura Inglesa Contemporânea.
 
-Literatura Norte-Americana.
+Literatura Americana.
+
+> Alterado pelo/a [Portaria n.º 860/90](https://diariodarepublica.pt/dr/detalhe/portaria/860-1990-557603), publicado em 1990-09-19.
 
 Estudos Anglo-Portugueses.
 
+Linguística Inglesa.
+
 Cultura Inglesa.
 
-Linguística Inglesa.
+Cultura Americana.
+
+Estudos Americanos.
+
+> Alterado pelo/a [Portaria n.º 860/90](https://diariodarepublica.pt/dr/detalhe/portaria/860-1990-557603), publicado em 1990-09-19.
