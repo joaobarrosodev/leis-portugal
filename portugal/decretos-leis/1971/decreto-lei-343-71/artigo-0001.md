@@ -1,0 +1,7 @@
+###### Artigo 1.º
+
+1. É declarada a utilidade pública da expropriação, com carácter urgente, dos terrenos, edifícios, servidões ou outros direitos necessários à execução das obras da barragem e central, represamento e derivação das águas, restabelecimento de vias de comunicação, acessos e exploração de pedreiras respeitantes ao 1.º escalão do aproveitamento hidroeléctrico do rio Mondego, ficando a cargo da Companhia Portuguesa de Electricidade - C. P. E., S. A. R. L., com sede no Porto, na Rua de Sá da Bandeira, 567, a liquidação e pagamento das indemnizações, nos termos da legislação aplicável.
+
+2. É garantido à C. P. E. o direito de atravessar ou ocupar prédios particulares, na conformidade dos estudos ou projectos aprovados pelo Ministro das Obras Públicas, com canais, condutas subterrâneas ou caminhos de circulação necessários ou impostos pela realização do empreendimento. Aos proprietários são devidas indemnizações por estes ónus quando deles resulte diminuição do valor ou do rendimento da propriedade, ou redução da sua área, sendo, em tais casos, fixadas as indemnizações pelos tribunais civis, quando não haja acordo entre as partes.
+
+3. A C. P. E. poderá utilizar as estradas, caminhos e cursos de água, bem como terrenos ao longo do caminho de ferro e de quaisquer vias de comunicação do domínio público ou municipal, para o estabelecimento ou passagem das diferentes partes do empreendimento.
