@@ -25,3 +25,5 @@
 [Artigo 11.º — Regime das contra-ordenações](artigo-0011.md)
 
 [Artigo 12.º — Duração da autorização legislativa](artigo-0012.md)
+
+[Assinatura](assinatura.md)
