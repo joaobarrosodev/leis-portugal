@@ -56,6 +56,24 @@
 
 [Artigo 27.º](artigo-0027.md)
 
+[Artigo 27.º-A](artigo-0027-a.md)
+
+[Artigo 27.º-B](artigo-0027-b.md)
+
+[Artigo 27.º-C](artigo-0027-c.md)
+
+[Artigo 27.º-D](artigo-0027-d.md)
+
+[Artigo 27.º-E](artigo-0027-e.md)
+
+[Artigo 27.º-F](artigo-0027-f.md)
+
+[Artigo 27.º-G](artigo-0027-g.md)
+
+[Artigo 27.º-H](artigo-0027-h.md)
+
+[Artigo 27.º-I](artigo-0027-i.md)
+
 [Artigo 28.º](artigo-0028.md)
 
 [Artigo 29.º](artigo-0029.md)
