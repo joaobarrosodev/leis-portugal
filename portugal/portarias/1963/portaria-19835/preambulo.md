@@ -8,7 +8,9 @@ Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
 
 I) No quadro do pessoal extraordinário da Inspectoria da Polícia Judiciária de Macau é criado o lugar de director do laboratório da Polícia Judiciária, com a categoria corresponde à da letra J do artigo 91.º do Estatuto do Funcionalismo Ultramarino.
 
-II) O lugar é provido, por contrato, em diplomado com os cursos de Farmácia ou de Ciências Físico-Químicas, livremente escolhido pelo Ministro do Ultramar ou sob proposta do governador da província.
+II) O lugar será provido, por qualquer das formas previstas na lei, por diplomado com os cursos de Farmácia ou Ciências Físico-Químicas, livremente escolhido pelo Ministro do Ultramar ou mediante proposta do governador da província.
+
+> Alterado pelo/a [Portaria n.º 20111](https://diariodarepublica.pt/dr/detalhe/portaria/20111-1963-687598), publicado em 1963-10-12.
 
 III) O encargo resultante da criação deste lugar será suportado no corrente ano pela verba inscrita no respectivo orçamento provincial no capítulo VI, artigo 177.º, n.º 2).
 
