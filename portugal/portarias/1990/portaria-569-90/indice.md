@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo — Regulamento da Pesca nas Águas Interiores não Oceânicas do Rio Tejo
@@ -55,6 +59,8 @@
 [Artigo 18.º — Condicionamentos ao exercício da pesca com rede de emalhar fundeada de um pano](anexo/artigo-0018.md)
 
 [Artigo 19.º — Redes de emalhar de um pano, de deriva](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Cumulação das artes](anexo/artigo-0019-a.md)
 
 [Artigo 20.º — Trânsito de embarcações](anexo/artigo-0020.md)
 

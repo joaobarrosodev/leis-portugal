@@ -76,11 +76,11 @@ Descrição: arte fixa, do tipo armadilha, desmontável e constituída por um sa
 
 Características:
 
-Comprimento do saco maior - 60 cm;
+Cumprimento do saco maior - 60 cm;
 
-Malhagem mínima da rede - 20 mm;
+Malhagem mínima da rede - 15 mm;
 
-Número máximo de galrichos (por embarcação) -150.
+Número máximo de galrichos (por embarcação) - 150.
 
 8 - Sabogal
 
@@ -125,5 +125,7 @@ Número máximo de redes por caçada - 15;
 Número de caçadas por embarcação - 1.
 
 (nota a) Esta rede, com as mesmas características, pode ser utilizada na modalidade de deriva, nos termos do artigo 19.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 783/91 - Diário da República n.º 181/1991, Série I-B de 1991-08-08](https://diariodarepublica.pt/dr/detalhe/portaria/783-1991-682253), em vigor a partir de 1991-08-13.
 
 > Alterado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), em vigor a partir de 1990-08-31.
