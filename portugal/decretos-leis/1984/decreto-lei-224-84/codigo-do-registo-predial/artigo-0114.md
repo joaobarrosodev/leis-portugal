@@ -4,4 +4,6 @@
 
 2 - As certidões a que se refere o número anterior podem ser substituídas por notas apostas na relação de bens, se estas contiverem os elementos previstos nos n.os 4 e 5 do artigo 111.º
 
-3 - São também passadas em papel isento de selo as certidões requisitadas pelo ministério público ou outras entidades que gozem de isenção emolumentar, sem prejuízo do disposto na parte final do n.º 1.
+3 - São também passadas em papel isento de selo as certidões requisitadas pelo Ministério Público ou outras entidades que gozem de isenção emolumentar, sem prejuízo do disposto na parte final do n.º 1.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

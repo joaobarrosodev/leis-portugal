@@ -4,6 +4,8 @@
 
 2 - As certidões de narrativa e as certidões e fotocópias pedidas com referência a certos actos serão passadas por forma a não induzirem em erro acerca do conteúdo do registo e da posição dos seus titulares e devem referir os factos registados ou os títulos apresentados que alterem o pedido.
 
-3 - As certidões e fotocópias de registo que revelem alguma irregularidade ou deficiência não rectificada devem mencionar esta circunstância.
+3 - As certidões e fotocópias de registo que revele alguma irregularidade ou deficiência não rectificada devem mencionar esta circunstância.
 
 4 - Se for encontrado descrito um prédio que apenas ofereça semelhança com o identificado no pedido, será passada certidão daquele, com menção desta circunstância, devendo, neste caso, os interessados declarar, nos instrumentos ou termos processuais a que a certidão se destine, se existe relação entre ambos os prédios.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

@@ -2,8 +2,10 @@
 
 1 - Por cada prédio ou fracção autónoma é emitido pela conservatória um título de registo destinado à anotação da respectiva descrição e dos registos em vigor.
 
-2 - Os títulos de registo obedecem a modelo aprovado por portaria do Ministro da Justiça e são emitidos ou actualizado a pedido verbal do proprietário inscrito.
+2 - Os títulos de registo obedecem a modelo aprovado por portaria do Ministro da Justiça e são emitidos ou actualizados, a pedido verbal do proprietário inscrito.
 
 3 - Só pode ser passada 2.ª via do título no caso de destruição ou extravio alegado em requerimento do proprietário.
 
 4 - A emissão do título é sempre anotada à descrição.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

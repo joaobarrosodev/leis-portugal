@@ -1,7 +1,9 @@
 ###### Artigo 28.º — (Harmonização com a matriz)
 
-1 - Os prédios rústicos situados nos concelhos onde vigorem o cadastro geométrico e os prédios urbanos não podem ser descritos, nem actualizadas as respectivas descrições, em contradição com a correspondente inscrição matricial ou com o pedido da sua rectificação ou alteração.
+1 - Os prédios rústicos situados nos concelhos onde vigore o cadastro geométrico e os prédios urbanos não podem ser descritos, nem actualizadas as respectivas descrições, em contradição com a correspondente inscrição matricial ou com o pedido da sua rectificação ou alteração.
 
 2 - Na descrição dos prédios rústicos ainda não submetidos ao cadastro geométrico, a exigência da harmonização é limitada aos números dos artigos matriciais e suas alterações e à área dos prédios.
 
 3 - É dispensada a harmonização quanto à área se a diferença entre a descrição e a inscrição matricial não exceder, em relação à área maior, 10% nos prédios rústicos e 5% nos prédios urbanos ou terrenos para construção.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

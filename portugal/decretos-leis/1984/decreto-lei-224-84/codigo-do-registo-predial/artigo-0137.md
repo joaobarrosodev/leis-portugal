@@ -1,9 +1,11 @@
 ###### Artigo 137.º — (Processo de reforma)
 
-1 - O processo de reforma inicia-se com a remessa ao ministério público do auto lavrado pelo conservador, do qual deverão constar as circunstâncias do extravio ou inutilização, a especificação dos livros ou fichas abrangidos e a referência ao período a que correspondem os registos.
+1 - O processo de reforma inicia-se com a remessa ao Ministério Público do auto lavrado pelo conservador, do qual deverão constar as circunstâncias do extravio ou inutilização, a especificação dos livros ou fichas abrangidos e a referência ao período a que correspondem os registos.
 
-2 - O ministério público requererá ao juiz a citação-edital dos interessados para, no prazo de 2 meses, apresentarem na conservatória títulos, certidões e outros documentos de que disponham, indicando-se também nos editais o período a que os registos respeitem.
+2 - Ministério Público requererá ao juiz a citação-edital dos interessados para, no prazo de 2 meses, apresentarem na conservatória títulos, certidões e outros documentos de que disponham, indicando-se também nos editais o período a que os registos respeitem.
 
-3 - Decorrido o prazo dos editais e julgada válida a citação por despacho transitado em julgado, o ministério público promoverá a comunicação do facto ao conservador.
+3 - Decorrido o prazo dos editais e julgada válida a citação por despacho transitado em julgado, o Ministério Público promoverá a comunicação do facto ao conservador.
 
 4 - O termo do prazo a que se refere o n.º 3 será anotado no Diário, procedendo-se, de seguida, à reconstituição dos registos em face dos livros e fichas subsistentes e dos documentos arquivados e apresentados.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

@@ -14,6 +14,8 @@ e) A espécie dos documentos e o seu número.
 
 2 - As indicações para a anotação são extraídas da requisição de registo.
 
-3 - Cada um dos prédios não descrito será identificado pelo número da descrição que lhe vier a corresponder, em anotação complementar, na linha respectiva deixada em branco para esse efeito.
+3 - Cada um dos prédios não descritos será identificado pelo número da descrição que lhe vier a corresponder, em anotação complementar, na linha respectiva deixada em branco para esse efeito.
 
 4 - Na coluna reservada a observações será aposta a data da feitura do último registo em cada dia.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

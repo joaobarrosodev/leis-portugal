@@ -12,4 +12,6 @@
 
 6 - Se o registo recair sobre quota-parte de prédio indiviso, deve declarar-se complementarmente o nome, estado e residência de todos os comproprietários.
 
-7 - Os documentos são relacionados com referência a cada um dos factos pela menção dos elementos que permitam a identificação do original ou pela data e repartição emitente.
+7 - Os documentos são relacionados com referência a cada um dos factos pela menção dos elementos que permitam a identificação do original ou pela sua data e repartição emitente.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

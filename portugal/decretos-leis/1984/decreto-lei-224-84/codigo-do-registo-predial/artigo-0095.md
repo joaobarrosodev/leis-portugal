@@ -10,7 +10,7 @@ c) Na de servidão: o encargo imposto, a duração, quando temporária, e a caus
 
 d) Na de promessa de alienação ou de oneração de bens: o prazo da promessa, se estiver fixado;
 
-e) Na de pacto ou disposição testamentária de preferência: o contrato ou o testemunho a que respeita, a duração da preferência e as demais condições especificadas no título respeitantes às prestações das partes;
+e) Na de pacto ou disposição testamentária de preferência: o contrato ou o testamento a que respeita, a duração da preferência e as demais condições especificadas no título respeitantes às prestações das partes;
 
 f) Na de autorização de loteamento: as condições fixadas;
 
@@ -20,7 +20,7 @@ h) Na de apanágio: as prestações mensais fixas ou, na falta destas, a forma p
 
 i) Na de eventual redução das doações: a indicação dos sujeitos da doação;
 
-j) Na de cessão de bens aos credores: as obrigações dos cessionários especificados no título, a causa, o montante global dos créditos, bem como o prazo e o preço convencionados para a venda, se tiverem sido fixados;
+j) Na de cessão de bens aos credores: as obrigações dos cessionários especificadas no título, a causa, o montante global dos créditos, bem como o prazo e o preço convencionados para a venda, se tiverem sido fixados;
 
 l) Na de penhora, arresto ou apreensão de bens em processo de falência ou insolvência: a data destes factos e a quantia exequenda ou por que se promove o arresto; sendo estas inscrições provisórias nos termos da alínea n) do n.º 1 do artigo 92.º, a data a mencionar é a do despacho que ordenou as diligências e, sendo provisórias nos termos da alínea a) do n.º 2 do mesmo artigo, será ainda mencionado o nome, estado e residência do titular da inscrição;
 
@@ -49,3 +49,5 @@ x) Na de concessão: o conteúdo do direito, na parte especialmente regulada no 
 z) Na que tenha por base um contrato para pessoa a nomear: o prazo para a nomeação e, quando exista, a referência à estipulação que obste à produção dos efeitos do contrato.
 
 2 - As inscrições referidas na alínea s) do número anterior são feitas a favor, respectivamente, do Instituto de Seguros de Portugal e do juiz do tribunal do trabalho competente, e as referidas na alínea u) do mesmo número, a favor da entidade expropriante.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

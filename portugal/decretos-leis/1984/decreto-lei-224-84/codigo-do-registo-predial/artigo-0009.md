@@ -6,8 +6,10 @@
 
 a) A expropriação, a venda executiva, a penhora, o arresto, a apreensão em processo de falência ou insolvência e outras providências que afectem a livre disposição dos imóveis;
 
-b) Os actos de transmissão ou oneração outorgados por quem tenha adquirido, em instrumento lavrado nos mesmos dia e cartório, os bens transmitidos ou onerados;
+b) Os actos de transmissão ou oneração outorgados por quem tenha adquirido, em instrumento lavrado no mesmo dia e no mesmo cartório, os bens transmitidos ou onerados;
 
 c) Os casos de urgência devidamente justificada por perigo de vida dos outorgantes.
 
 3 - Tratando-se de prédio situado em área onde não tenha vigorado o registo obrigatório, o primeiro acto de transmissão a partir da vigência do presente Código pode ser titulado sem a exigência prevista no n.º 1, se for exibido documento comprovativo, ou feita justificação simultânea, do direito da pessoa de quem se adquire.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

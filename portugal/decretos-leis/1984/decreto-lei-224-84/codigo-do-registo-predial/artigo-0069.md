@@ -16,4 +16,6 @@ f) Quando o preparo não tiver sido feito.
 
 2 - Além dos casos previstos no número anterior, o registo só pode ser recusado se, por falta de elementos ou pela natureza do acto, não puder ser feito como provisório por dúvidas.
 
-3 - No caso de recusa anotar-se-á na ficha o acto recusado a seguir aos número e data da respectiva apresentação.
+3 - No caso de recusa anotar-se-á na ficha o acto recusado a seguir ao número e data da respectiva apresentação.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

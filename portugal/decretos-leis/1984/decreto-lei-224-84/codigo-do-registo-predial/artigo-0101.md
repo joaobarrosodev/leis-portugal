@@ -14,7 +14,7 @@ e) A transmissão e o usufruto do direito de algum ou alguns dos titulares da in
 
 f) A transmissão de imóveis por efeito de transferência de património de um ente colectivo para outro;
 
-g) O traspasse do usufruto;
+g) O trespasse do usufruto;
 
 h) A consignação judicial de rendimentos de imóveis objecto de inscrição de penhora;
 
@@ -39,3 +39,5 @@ f) O cancelamento total ou parcial dos registos.
 3 - Podem ser feitos provisoriamente por dúvidas os averbamentos referidos no n.º 1 e provisoriamente por natureza os referidos na alínea e) do mesmo número.
 
 4 - A conversão em definitiva da inscrição de acção em que se julgue modificado ou extinto um facto registado, ou se declare nulo ou anulado um registo, determina o correspondente averbamento oficioso de alteração ou cancelamento.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

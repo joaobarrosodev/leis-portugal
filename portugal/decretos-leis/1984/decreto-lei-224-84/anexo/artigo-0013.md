@@ -12,4 +12,6 @@
 
 6 - Os ónus de eventual redução das doações e de indisponibilidade são considerados factos de valor indeterminado.
 
-7 - Na alteração de propriedade horizontal e no reforço de hipoteca, de consignação de rendimentos, de penhora ou de arresto, quando daí resulte aumento de valor, o valor a considerar é o da diferença entre o antigo e o novo, sendo, em qualquer caso, as inscrições de alteração ou de reforço consideradas de valor indeterminado.
+7 - Na alteração de propriedade horizontal e no reforço de hipoteca, de consignação de rendimentos, de penhora ou de arresto, quando daí resulte aumento de valor, o valor a considerar é o da diferença entre o antigo e o novo, sendo, em qualquer outro caso, as inscrições de alteração ou de reforço consideradas de valor indeterminado.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31

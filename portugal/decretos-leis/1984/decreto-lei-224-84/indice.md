@@ -22,6 +22,8 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## CÓDIGO DO REGISTO PREDIAL
 
 > Nota: [Artigo 9.º, Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550) Onde se lê: «Ministro da Justiça», deve ler-se: «membro do Governo responsável pela área da justiça».
@@ -64,11 +66,11 @@
 
 [Artigo 14.º — (Causas da inexistência)](codigo-do-registo-predial/artigo-0014.md)
 
-[Artigo 15.º — (Regime de inexistência)](codigo-do-registo-predial/artigo-0015.md)
+[Artigo 15.º — (Regime da inexistência)](codigo-do-registo-predial/artigo-0015.md)
 
 [Artigo 16.º — (Causas de nulidade)](codigo-do-registo-predial/artigo-0016.md)
 
-[Artigo 17.º — (Declaração de nulidade)](codigo-do-registo-predial/artigo-0017.md)
+[Artigo 17.º — (Declaração da nulidade)](codigo-do-registo-predial/artigo-0017.md)
 
 [Artigo 18.º — (inexactidão do registo)](codigo-do-registo-predial/artigo-0018.md)
 
@@ -300,6 +302,8 @@
 
 ### Capítulo II — Meios de prova
 
+[Artigo 106.º — (Espécies)](codigo-do-registo-predial/artigo-0106.md)
+
 #### Secção I — Títulos de registo
 
 [Artigo 107.º — (Emissão dos títulos)](codigo-do-registo-predial/artigo-0107.md)
@@ -308,9 +312,9 @@
 
 [Artigo 109.º — (Valor probatório dos títulos)](codigo-do-registo-predial/artigo-0109.md)
 
-#### Secção II — Certidões e fotocópias
-
 [Artigo 110.º — (Conferência com as matrizes)](codigo-do-registo-predial/artigo-0110.md)
+
+#### Secção II — Certidões e fotocópias
 
 [Artigo 111.º — (Requisição)](codigo-do-registo-predial/artigo-0111.md)
 
@@ -319,6 +323,8 @@
 [Artigo 113.º — (Emissão ou recusa)](codigo-do-registo-predial/artigo-0113.md)
 
 [Artigo 114.º — (Certidões para instrução de processos)](codigo-do-registo-predial/artigo-0114.md)
+
+#### Secção III — Notas de registo
 
 [Artigo 115.º — (Conteúdo)](codigo-do-registo-predial/artigo-0115.md)
 
@@ -380,6 +386,8 @@
 
 ## Título VII — Da impugnação das decisões do conservador
 
+### Capítulo I — Disposições gerais
+
 [Artigo 140.º — (Admissibilidade)](codigo-do-registo-predial/artigo-0140.md)
 
 [Artigo 141.º — (Prazo)](codigo-do-registo-predial/artigo-0141.md)
@@ -389,6 +397,8 @@
 [Artigo 143.º — (Efeitos da impugnação)](codigo-do-registo-predial/artigo-0143.md)
 
 [Artigo 144.º — (Registos pendentes)](codigo-do-registo-predial/artigo-0144.md)
+
+### Capítulo II — Recurso contencioso
 
 [Artigo 145.º — (Processamento)](codigo-do-registo-predial/artigo-0145.md)
 
@@ -409,6 +419,12 @@
 [Artigo 152.º — (Isenções)](codigo-do-registo-predial/artigo-0152.md)
 
 [Artigo 153.º — (Responsabilidade civil e criminal)](codigo-do-registo-predial/artigo-0153.md)
+
+[Assinatura](codigo-do-registo-predial/assinatura.md)
+
+## Anexo — Tabela de emolumentos do registo predial
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31
 
 [Artigo 1.º](anexo/artigo-0001.md)
 
@@ -447,3 +463,5 @@
 [Artigo 18.º](anexo/artigo-0018.md)
 
 [Artigo 19.º](anexo/artigo-0019.md)
+
+[Modelos anexos](modelos-anexos/anexo.md)

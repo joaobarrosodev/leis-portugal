@@ -2,7 +2,7 @@
 
 1 - Por cada inscrição - 1200$00.
 
-2 - Sendo a inscrição de valor determinado e superior a 100000$00, acresce, sobre o total do valor, por cada 100$00 ou fracção:
+2 - Sendo a inscrição de valor determinado e superior a 100000$00, acresce, sobre o total do valor, por cada 1000$00 ou fracção:
 
 a) Até 200000$00 - 10$00;
 
@@ -13,3 +13,5 @@ c) De 1000000$00 a 10000000$00 - 4$00;
 d) Acima de 10000000$00, sobre o excedente - 3$00.
 
 3 - O emolumento previsto no n.º 2 não é devido pelas inscrições de aquisição anteriores à daquele que se apresente a requerer o registo em seu nome.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 202/1984, Suplemento n.º 1, Série I de 1984-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520018), em vigor a partir de 1984-08-31
