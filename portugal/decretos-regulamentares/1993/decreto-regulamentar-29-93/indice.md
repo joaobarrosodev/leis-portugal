@@ -26,7 +26,7 @@
 
 [Artigo 12.º — Gabinete de Informática](artigo-0012.md)
 
-[Artigo 13.º — Núcleo de Telefones do Estado](artigo-0013.md)
+[Artigo 13.º — Núcleo dos Telefones do Estado](artigo-0013.md)
 
 [Artigo 14.º — Direcção Regional de Edifícios de Lisboa](artigo-0014.md)
 

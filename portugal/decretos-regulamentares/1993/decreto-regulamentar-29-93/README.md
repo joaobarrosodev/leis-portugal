@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-09-16 | Decreto Regulamentar n.º 29/93 |
 | 1993-10-30 | Declaração de Rectificação n.º 209/93 |
+| 1999-10-28 | Decreto Regulamentar n.º 24/99 |
