@@ -1,9 +1,5 @@
 ###### Artigo 1.º — Âmbito
 
-O presente diploma regula a concessão de financiamentos ao abrigo de contratos de desenvolvimento para habitação (CDH), no que respeita a:
+(Revogado.)
 
-a) Aquisição e ou infra-estruturação de solos;
-
-b) Construção;
-
-c) Equipamento complementar, desde que devidamente justificada a sua afectação ao empreendimento a que se destina.
+> Revogado pelo/a [Decreto-Lei n.º 165/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1993-274243), publicado em 1993-05-07.

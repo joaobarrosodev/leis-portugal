@@ -1,5 +1,5 @@
 ###### Artigo 8.º — Controlo da execução do contrato
 
-1 - Cabe à entidade financiadora acompanhar o desenvolvimento da execução dos projectos e programas objecto do contrato, bem como fiscalizar a execução das obras.
+(Revogado.)
 
-2 - As empresas promotoras devem facultar àquelas entidades todos os elementos necessários à averiguação do efectivo cumprimento do contrato e da aplicação dos créditos.
+> Revogado pelo/a [Decreto-Lei n.º 165/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1993-274243), publicado em 1993-05-07.

@@ -1,3 +1,5 @@
 ###### Artigo 13.º — Registos
 
-O regime das habitações construídas ao abrigo do CDH está sujeito a registo predial.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 165/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1993-274243), publicado em 1993-05-07.

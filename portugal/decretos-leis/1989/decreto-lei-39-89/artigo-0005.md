@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Valores
 
-Os custos de construção por metro quadrado e os valores de venda das habitações são determinados em função dos limites fixados para a habitação a custos controlados por portaria dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações, a publicar anualmente durante o mês de Janeiro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 165/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1993-274243), publicado em 1993-05-07.

@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Conceito
 
-O CDH é um contrato celebrado entre as instituições financiadoras, por si só ou em associação, e as empresas privadas que se dediquem à construção civil, com vista à construção de habitação a custos controlados para venda.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 165/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-1993-274243), publicado em 1993-05-07.
