@@ -10,7 +10,7 @@
 
 [Artigo 4.º — (Isenção de imposto de transacções)](artigo-0004.md)
 
-[Artigo 5.º — (Isenção de contribuição predial e redução de sisa)](artigo-0005.md)
+[Artigo 5.º — Redução da taxa de sisa](artigo-0005.md)
 
 [Artigo 6.º — (Dedução do lucro tributável da contribuição industrial)](artigo-0006.md)
 
