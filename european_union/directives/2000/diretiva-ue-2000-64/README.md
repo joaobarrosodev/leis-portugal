@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-11-17 | Directiva 2000/64/CE do Parlamento Europeu e do Conselho, de 7 de Novembro de 2000 |
+| 2002-12-19 | leis-portugal (ato por identificar) |
