@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-07-21 | Regulamento (CE) n.° 1453/2001 do Conselho, de 28 de Junho de 2001 |
+| 2005-01-01 | REGULAMENTO (CE) N. o 1782/2003 e mais 2 atos |
