@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-03-19 | Decreto-Lei n.º 46909 |
+| 1966-11-21 | leis-portugal (ato por identificar) |

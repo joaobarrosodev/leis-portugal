@@ -1,8 +1,6 @@
-### CAPÍTULO III — Da orgânica de planeamento regional
+###### Artigo 29.º
 
-Art. 28.º Compete ao Conselho de Ministros para os Assuntos Económicos definir as regiões que devam ser objecto de programas regionais de fomento.
-
-Art. 29.º O Governo promoverá a criação dos órgãos encarregados de:
+O Governo promoverá a criação dos órgãos encarregados de:
 
 a) Recolher e preparar as informações de base destinadas à elaboração de programas de desenvolvimento regional;
 
