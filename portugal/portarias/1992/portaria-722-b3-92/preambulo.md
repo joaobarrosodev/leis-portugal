@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Penha Garcia, município de Idanha-a-Nova, com uma área de 1954 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Penha Garcia, município de Idanha-a-Nova, com a área de 1924,3125 ha.
+
+> Alterado pelo/a [Portaria n.º 936/97](https://diariodarepublica.pt/dr/detalhe/portaria/936-1997-650320), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 936/97](https://diariodarepublica.pt/dr/detalhe/portaria/936-1997-650320), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Penha Garcia (registo na Direcção-Geral das Florestas n.º 2.080.87), com sede em Penha Garcia, Medelim, a zona de caça associativa de Penha Garcia (processo n.º 924 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 7 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00670068.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48824883.pdf)
