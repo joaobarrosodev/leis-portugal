@@ -63,3 +63,5 @@
 [Artigo 25.º — Revogação](artigo-0025.md)
 
 [Artigo 26.º — Alteração ao Código do Mercado de Valores Mobiliários](artigo-0026.md)
+
+[Assinatura](assinatura.md)

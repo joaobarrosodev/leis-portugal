@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente diploma, entende-se por:
+1 - Para os efeitos do presente diploma, entende-se por:
 
 a) Empresas de investimento: as empresas como tal definidas no n.º 3 do artigo 199.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, adiante designado por RGIC;
 
@@ -11,3 +11,7 @@ c) Operações de investimento: qualquer serviço de investimento nos termos pre
 d) Investidor: qualquer pessoa que confiou fundos ou instrumentos financeiros a uma empresa de investimento ou a uma instituição de crédito no âmbito de operações de investimento;
 
 e) Operação colectiva de investimento: uma operação de investimento efectuada por conta de duas ou mais pessoas, ou sobre a qual duas ou mais pessoas têm direitos que podem ser exercidos por uma ou mais de entre elas.
+
+2 - Ficam também sujeitas ao regime previsto no presente diploma para as empresas de investimento as sociedades gestoras de fundos de investimento mobiliário autorizadas a exercer a actividade de gestão discricionária e individualizada de carteiras por conta de outrem, com base em mandato conferido pelos investidores.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 252/2003 - Diário da República n.º 241/2003, Série I-A de 2003-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), em vigor a partir de 2004-01-01
