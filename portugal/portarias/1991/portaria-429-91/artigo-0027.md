@@ -18,11 +18,11 @@ b) ...
 
 a) Dos veículos automóveis:
 
-As indicadas na alínea a), 1.º, 2.º, 4.º, 6.º e 7.º, e na alínea b), 1.º, 2.º, 3.º, 4.º, 9.º, este apenas quanto ao número de cilindros, cilindrada e combustível, e 13.º, do n.º 2 do presente artigo.
+As indicadas na alínea a), 1.º, 4.º e 6.º, e na alínea b), 1.º, 2.º, 3.º, 4.º, 9.º, este apenas quanto ao número de cilindros, cilindrada de combustível, e 13.º, do n.º 2 do presente artigo.
 
 b) Dos reboques:
 
-As indicadas na alínea a), 1.º, 2.º, 4.º e 6.º, e na alínea b), 1.º, 2.º, 3.º, 4.º, 5.º, 6.º e 9.º, do n.º 2 do presente artigo.
+As indicadas na alínea a), 1.º e 4.º, e na alínea b), 1.º, 2.º, 3.º, 4.º, 5.º, 6.º e 9.º, do n.º 3 do presente artigo.
 
 5 - ...
 
@@ -31,6 +31,8 @@ As indicadas na alínea a), 1.º, 2.º, 4.º e 6.º, e na alínea b), 1.º, 2.º
 2.º O presente diploma entra imediatamente em vigor.
 
 Ministério das Obras Públicas, Transportes e Comunicações.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 167/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/167-1991-521470), publicado em 1991-07-31.
 
 Assinada em 15 de Maio de 1991.
 
