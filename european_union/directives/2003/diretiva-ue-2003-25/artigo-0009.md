@@ -1,0 +1,9 @@
+###### Artigo 9.º — Exploração sazonal e de curta duração
+
+1. Uma companhia de navegação que preste serviços regulares todo o ano e deseje explorar nesses serviços, por um período de menor duração, navios ro-ro de passageiros suplementares, deve comunicar esse facto à autoridade competente do Estado ou Estados de acolhimento o mais tardar um mês antes de se iniciar a exploração dos referidos navios suplementares nesses serviços. Todavia, sempre que, na sequência de circunstâncias imprevistas, seja necessário introduzir rapidamente um navio ro-ro de passageiros em substituição de outro para assegurar a continuidade do serviço, será aplicável a Directiva 1999/35/CE.
+
+2. Caso uma companhia de navegação deseje efectuar sazonalmente serviços regulares durante um curto período não superior a seis meses por ano, deve comunicá-lo à autoridade competente do Estado ou Estados de acolhimento o mais tardar três meses antes do início desses serviços.
+
+3. Caso essa exploração sazonal se efectue em condições em que a altura significativa de vaga é menor que a estabelecida para a mesma zona marítima para a exploração todo o ano, a autoridade competente pode utilizar o valor da altura significativa de vaga aplicável a esse curto período para determinar a altura da água no convés para efeitos da aplicação dos requisitos específicos de estabilidade constantes do anexo I. O valor da altura significativa de vaga aplicável a esse período curto será acordado entre os Estados-Membros ou, sempre que aplicável e possível, entre o Estado-Membro e o país terceiro em que se inicia e termina a rota.
+
+4. Os navios ro-ro de passageiros cuja exploração, na acepção dos n.os 1 e 2, recebeu o acordo da autoridade competente do Estado ou Estados de acolhimento devem dispor de um certificado de conformidade com as disposições da presente directiva, conforme previsto no n.o 1 do artigo 8.o
