@@ -68,7 +68,7 @@
 
 [Artigo 23.º — (Divisão de Documentação e Informação - Atribuições)](artigo-0023.md)
 
-[Artigo 24.º — (Núcleo de Informática - Atribuições)](artigo-0024.md)
+[Artigo 24.º — (Núcleo de Informática)](artigo-0024.md)
 
 [Artigo 25.º — (Direcção de Serviços de Administração - Estrutura e atribuições)](artigo-0025.md)
 
@@ -150,9 +150,9 @@
 
 [Artigo 58.º — (Inspector-chefe)](artigo-0058.md)
 
-[Artigo 59.º — (Director de serviços)](artigo-0059.md)
+[Artigo 59.º — (Directores de serviços)](artigo-0059.md)
 
-[Artigo 60.º — (Chefe de divisão)](artigo-0060.md)
+[Artigo 60.º — (Chefes de divisão)](artigo-0060.md)
 
 [Artigo 61.º — (Director de laboratório)](artigo-0061.md)
 
@@ -160,7 +160,7 @@
 
 [Artigo 62.º — (Director de alfândega)](artigo-0062.md)
 
-[Artigo 63.º](artigo-0063.md)
+[Artigo 63.º — (Subdirector de alfândega, chefe de serviço de despacho, chefe de serviço de fiscalização e chefe de serviço de contabilidade e pessoal.)](artigo-0063.md)
 
 ##### Subsecção III — Chefes de repartição e secção
 

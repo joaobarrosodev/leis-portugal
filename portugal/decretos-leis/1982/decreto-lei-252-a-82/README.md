@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1982-06-28 | Decreto-Lei n.º 252-A/82 |
 | 1982-09-20 | Declaração |
+| 1985-01-05 | Decreto-Lei n.º 401/84 |
