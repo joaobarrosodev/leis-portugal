@@ -7,3 +7,7 @@
 3 - A transmissão mortis causa opera-se por apresentação do documento comprovativo da qualidade de herdeiro ou de legatário e é averbada, em nome do titular, no livro de registo e nos títulos, que deverão ser assinados por quem obriga a cooperativa e pelo herdeiro ou legatário.
 
 4 - Não podendo operar-se a transmissão mortis causa, os sucessores têm direito a receber o montante dos títulos do autor da sucessão, segundo o valor nominal, corrigido em função da quota-parte dos excedentes ou dos prejuízos e das reservas não obrigatórias.
+
+5 - A transmissão dos títulos de capital escriturais segue, com as adaptações necessárias, o regime de transmissão dos valores mobiliários escriturais previsto no Código dos Valores Mobiliários.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 204/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2004-480515), em vigor a partir de 2004-08-24
