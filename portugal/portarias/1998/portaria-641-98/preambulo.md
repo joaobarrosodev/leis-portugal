@@ -30,6 +30,22 @@ Plano de estudos
 
 É aprovado o plano de estudos do curso, nos termos do anexo à presente portaria.
 
+3.º-A
+
+Unidades curriculares de opção
+
+O elenco das unidades curriculares de opção a oferecer é fixado pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+3.º-B
+
+Duração do ano e semestre lectivos
+
+1 - O número de semanas lectivas efectivas de cada ano lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 30.
+
+2 - O número de semanas lectivas efectivas de cada semestre lectivo, excluindo as destinadas a avaliação de conhecimentos, não pode ser inferior a 15.
+
+> Aditado pelo/a [Portaria n.º 877/2003](https://diariodarepublica.pt/dr/detalhe/portaria/877-2003-654706), publicado em 2003-08-20.
+
 4.º
 
 Grau
