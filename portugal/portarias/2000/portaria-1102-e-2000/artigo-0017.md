@@ -14,9 +14,9 @@ c) O intervalo entre os dentes não pode ser inferior a 15 mm.
 
 4 - Quando dotada de grelha, na sua parte anterior, a distância entre as barras da mesma não pode ser inferior a 8 mm.
 
-5 - Com excepção da pesca da vieira, o saco não poderá ser metálico e a sua malhagem não pode ser inferior a 30 mm quando se destine à captura de amêijoa-branca, pé-de-burrinho e conquilha, 60 mm quando se destine à captura de longueirão ou navalha e 70 mm quando se destine à captura de amêijola.
+5 - Com excepção da pesca da vieira, o saco não poderá ser metálico e a sua malhagem não pode ser inferior a 30 mm quando se destine à captura de amêijoa-branca, pé-de-burrinho e conquilha, 35 mm quando se destine à captura de longueirão ou navalha e 70 mm quando se destine à captura de amêijola.
 
-6 - Em alternativa ao saco de rede, referido no número anterior, poderá ser utilizada uma grelha de retenção, constituída por barras metálicas paralelas dispostas no sentido do comprimento, com as seguintes características:
+6 - Em alternativa ao saco de rede referido no número anterior, poderá ser utilizada uma grelha de retenção, constituída por barras paralelas dispostas no sentido do comprimento, com as seguintes características:
 
 a) Comprimento máximo - 125 cm;
 
@@ -28,6 +28,8 @@ d) Número máximo de estruturas elevatórias ou patins - 3 para a parte anterio
 
 e) Largura máxima das estruturas elevatórias ou patins - 1,5 cm na parte anterior e 10 cm na parte posterior;
 
-f) O espaçamento mínimo entre barras é de 27 mm para a captura dirigida à amêijola, de 12 mm para a captura dirigida à amêijoa-branca e pé-de-burrinho, 8 mm para a captura dirigida à conquilha e 9 mm para a captura dirigida à navalha e longueirão.
+f) O espaçamento entre barras é de 27 mm para a captura dirigida à amêijola, de 12 mm para a captura dirigida à amêijoa-branca e pé-de-burrinho, 8 mm para a captura dirigida à conquilha e 9 mm para a captura dirigida à navalha e longueirão, com uma tolerância de (mais ou menos) 0,5 mm, desde que, em média, em cada uma das faces da grelha, não seja ultrapassado o valor aqui fixado para o espaçamento entre barras.
+
+> Alterado pelo/a [Portaria n.º 1423-B/2003 - Diário da República n.º 301/2003, 3º Suplemento, Série I-B de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1423-b-2003-302512), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a [Portaria n.º 419-B/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2001-468398), em vigor a partir de 2001-04-23
