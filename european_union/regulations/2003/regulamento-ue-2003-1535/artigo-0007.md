@@ -16,6 +16,6 @@ f) O preço a pagar à organização de produtores pelas matérias-primas, que f
 
 g) As indemnizações previstas em caso de incumprimento, por uma ou outra das duas partes contratantes, das obrigações contratuais, nomeadamente no respeitante ao pagamento integral do preço especificado no contrato, ao respeito dos prazos de pagamento e à obrigação de entregar e receber as quantidades objecto de contrato.
 
-Os contratos indicarão, igualmente, o estádio de entrega ao qual o preço referido na alínea f) se aplicar e as condições de pagamento. Os prazos de pagamento não podem exceder dois meses, a contar do final do mês de entrega de cada lote.
+Os contratos indicarão, igualmente, o estádio de entrega ao qual é aplicável o preço referido na alínea f) e as condições de pagamento No caso dos tomates, pêssegos, peras e figos secos, os prazos de pagamento não podem exceder dois meses a contar do final do mês de entrega de cada lote.
 
 2. No caso das ameixas secas e dos figos secos,[**►M2**](http://publications.europa.eu/resource/celex/32004R0444) os preços referidos no n.º 1, alínea f), do presente artigo**◄** e no n.º 3 do artigo 9.º não compreendem, nomeadamente, as despesas de embalagem, carregamento, transporte e descarga, nem o pagamento dos encargos fiscais, que, se for caso disso, serão indicados separadamente. O preço não pode ser inferior ao preço mínimo fixado em conformidade com o artigo 6.ºB do Regulamento (CE) n.º 2201/96.

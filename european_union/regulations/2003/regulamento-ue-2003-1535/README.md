@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-03-14 | REGULAMENTO (CE) N. o 386/2004 e mais 1 ato |
 | 2004-05-01 | REGULAMENTO (CE) N. o 1132/2004 |
 | 2004-12-21 | REGULAMENTO (CE) N. o 2169/2004 |
+| 2005-02-06 | REGULAMENTO (CE) N. o 180/2005 |

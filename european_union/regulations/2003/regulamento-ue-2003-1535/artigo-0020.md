@@ -10,7 +10,7 @@ c) O número de identificação do contrato a que o lote disser respeito;
 
 d) O peso bruto e o peso líquido;
 
-e) Se for caso disso, a taxa de depreciação por falta de requisitos, calculada por aplicação do n.º 3 do artigo 2.º do Regulamento (CE) n.º 217/2002 ([^15^](http://publications.europa.eu/resource/cellar/cf78ac18-93fd-4b2e-a8b0-07372c1005dc.0010.03/DOC_1#E0015)).
+e) Se for caso disso, a taxa de depreciação por falta de requisitos, calculada por aplicação do n.º 3 do artigo 2.º do Regulamento (CE) n.º 217/2002 ([^15^](http://publications.europa.eu/resource/cellar/e44063fc-7673-4274-8980-3323ebd252d3.0010.03/DOC_1#E0015)).
 
 O certificado de entrega será assinado pelo transformador, ou seu representante, e pela organização de produtores, ou seu representante. Cada certificado terá um número de identificação.
 
