@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Pesca com majoeiras](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 5.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 6.º)](anexo-ii/anexo.md)
