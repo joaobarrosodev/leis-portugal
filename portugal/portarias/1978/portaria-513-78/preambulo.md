@@ -66,9 +66,11 @@ A integração no quadro paralelo far-se-á mediante listas nominativas aprovada
 
 1 - Ao pessoal que vier a ser integrado no quadro paralelo será aplicável o regime geral de pessoal estabelecido para idênticas categorias dos serviços dependentes da Direcção-Geral dos Registos e do Notariado.
 
-2 - Os adidos integrados no quadro paralelo serão, porém, considerados concorrentes obrigatórios em todos os concursos da respectiva categoria.
+2 - Os agentes integrados no quadro paralelo têm acesso aos mesmos concursos que os funcionários dos quadros privativos dos cartórios e conservatórias, dos quais passarão a ser opositores obrigatórios dois anos após a publicação da presente portaria.
 
-3 - Nos concursos de provimento de lugares de escriturário-dactilógrafo é reconhecida preferência legal aos funcionários do quadro paralelo apenas sobre candidatos que não façam parte dos quadros dos serviços dos registos e do notariado ou não sejam nestes assalariados à data da publicação da presente portaria.
+3 - Nos concursos a que se refere o número anterior, os funcionários dos quadros privativos dos cartórios e conservatórias têm preferência sobre os agentes integrados no quadro paralelo, gozando de igual preferência os assalariados existentes à data da publicação da presente portaria quanto aos concursos para provimento de lugares de escriturário-dactilógrafo.
+
+> Alterado pelo/a [Portaria n.º 711/78](https://diariodarepublica.pt/dr/detalhe/portaria/711-1978-324520), publicado em 1978-12-06.
 
 4 - Ao pessoal do quadro paralelo será contado, para todos os efeitos, o tempo de serviço prestado nas ex-colónias e no quadro geral de adidos.
 
