@@ -28,7 +28,9 @@ Ter já obtido classificações iguais ou superiores aos limites mínimos fixado
 
 5 - Para que a realização das provas da época de recurso não possa reflectir-se em caso algum num atraso do processo de candidatura ao ensino superior, determina-se que a data de publicação dos resultados definitivos destas provas apenas deve obedecer ao requisito de em cada ano anteceder a data de abertura da última fase de candidatura ao ingresso no ensino superior.
 
-6 - Pela mesma razão acima enunciada, estas provas terão uma única chamada e não são passíveis de recurso.
+6 - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 537/80](https://diariodarepublica.pt/dr/detalhe/portaria/537-1980-471127), publicado em 1980-08-20.
 
 7 - Disposições transitórias:
 
