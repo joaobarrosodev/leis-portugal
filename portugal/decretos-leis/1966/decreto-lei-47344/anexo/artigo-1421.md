@@ -4,11 +4,11 @@
 
 a) O solo, bem como os alicerces, colunas, pilares, paredes mestras e todas as partes restantes que constituem a estrutura do prédio;
 
-b) O telhado ou os terraços de cobertura, ainda que destinados ao uso do último pavimento;
+b) O telhado ou os terraços de cobertura, ainda que destinados ao uso de qualquer fracção;
 
 c) As entradas, vestíbulos, escadas e corredores de uso ou passagem comum a dois ou mais condóminos;
 
-d) As instalações gerais de água, electricidade, aquecimento, ar condicionado e semelhantes.
+d) As instalações gerais de água, electricidade, aquecimento, ar condicionado, gás, comunicações e semelhantes.
 
 2. Presumem-se ainda comuns:
 
@@ -18,6 +18,10 @@ b) Os ascensores;
 
 c) As dependências destinadas ao uso e habitação do porteiro;
 
-d) As garagens;
+d) As garagens e outros lugares de estacionamento;
 
 e) Em geral, as coisas que não sejam afectadas ao uso exclusivo de um dos condóminos.
+
+3 - O título constitutivo pode afectar ao uso exclusivo de um condómino certas zonas das partes comuns.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 267/94 - Diário da República n.º 247/1994, Série I-A de 1994-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1994-624626), em vigor a partir de 1995-01-01

@@ -6,4 +6,8 @@
 
 3. Se os pais nada declararem dentro do prazo fixado, a liberalidade tem-se por aceite, salvo se o tribunal julgar mais conveniente para o menor a rejeição.
 
+4 - No processo em que os pais requeiram autorização judicial para aceitar a herança, quando dela necessitem, poderão requerer autorização para convencionar a respectiva partilha extrajudicial, bem como a nomeação de curador especial para nela outorgar, em representação do menor, quando com ele concorram à sucessão ou a ela concorram vários incapazes por eles representados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 227/94 - Diário da República n.º 208/1994, Série I-A de 1994-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1994-657045), em vigor a partir de 1995-03-01
+
 > Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -3520,7 +3520,7 @@
 
 [Artigo 1417.º — (Princípio geral)](anexo/artigo-1417.md)
 
-[Artigo 1418.º — (Individualização das fracções)](anexo/artigo-1418.md)
+[Artigo 1418.º — Conteúdo do título constitutivo](anexo/artigo-1418.md)
 
 [Artigo 1419.º — (Modificação do título)](anexo/artigo-1419.md)
 
@@ -3531,6 +3531,8 @@
 [Artigo 1421.º — (Partes comuns do prédio)](anexo/artigo-1421.md)
 
 [Artigo 1422.º — (Limitações ao exercício dos direitos)](anexo/artigo-1422.md)
+
+[Artigo 1422.º-A — Junção e divisão de fracções autónomas](anexo/artigo-1422-a.md)
 
 [Artigo 1423.º — (Direitos de preferência e de divisão)](anexo/artigo-1423.md)
 
@@ -3546,6 +3548,8 @@
 
 [Artigo 1429.º — (Seguro obrigatório)](anexo/artigo-1429.md)
 
+[Artigo 1429.º-A — Regulamento do condomínio](anexo/artigo-1429-a.md)
+
 #### Secção IV — Administração das partes comuns do edifício
 
 [Artigo 1430.º — (Órgãos administrativos)](anexo/artigo-1430.md)
@@ -3560,11 +3564,15 @@
 
 [Artigo 1435.º — (Administrador)](anexo/artigo-1435.md)
 
+[Artigo 1435.º-A — Administrador provisório](anexo/artigo-1435-a.md)
+
 [Artigo 1436.º — (Funções do administrador)](anexo/artigo-1436.md)
 
 [Artigo 1437.º — (Legitimidade do administrador)](anexo/artigo-1437.md)
 
 [Artigo 1438.º — (Recurso dos actos do administrador)](anexo/artigo-1438.md)
+
+[Artigo 1438.º-A — Propriedade horizontal de conjuntos de edifícios](anexo/artigo-1438-a.md)
 
 ## Título III — Do usufruto, uso e habitação
 
@@ -5194,7 +5202,7 @@
 
 [Artigo 2052.º — (Espécies de aceitação)](anexo/artigo-2052.md)
 
-[Artigo 2053.º — (Aceitação a benefício de inventário)](anexo/artigo-2053.md)
+[Artigo 2053.º — Aceitação a benefício de inventário](anexo/artigo-2053.md)
 
 [Artigo 2054.º — (Aceitação sob condição, a termo ou parcial)](anexo/artigo-2054.md)
 

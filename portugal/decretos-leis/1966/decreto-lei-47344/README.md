@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1980-07-18 | Declaração e mais 1 ato |
 | 1985-09-21 | Lei n.º 46/85 |
 | 1993-08-22 | Decreto-Lei n.º 185/93 |
+| 1995-01-01 | Decreto-Lei n.º 267/94 |
