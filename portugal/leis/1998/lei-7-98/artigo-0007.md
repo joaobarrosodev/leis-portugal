@@ -27,3 +27,5 @@ h) Condições de amortização.
 5 - A obrigação geral está sujeita a fiscalização prévia do Tribunal de Contas e a publicação no Diário da República.
 
 6 - O Governo, através do Ministro das Finanças, que terá a faculdade de delegar, comunicará ao Tribunal de Contas as condições financeiras específicas caracterizadoras dos empréstimos realizados não constantes da respectiva obrigação geral, no prazo de 15 dias úteis após a emissão dos mesmos.
+
+> Revogado pelo/a Artigo 81.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

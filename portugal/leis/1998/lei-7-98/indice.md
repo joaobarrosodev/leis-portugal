@@ -49,3 +49,7 @@
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
 [Artigo 20.º — Legislação revogada](artigo-0020.md)
+
+[Artigo 1.º — Revisão dos regimes legais das formas específicas da dívida pública](artigo-0001-2.md)
+
+[Assinatura](assinatura.md)

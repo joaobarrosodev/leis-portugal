@@ -12,6 +12,8 @@ d) Conversão de empréstimos existentes, nos termos e condições da emissão o
 
 2 - Em vista igualmente da consecução dos objectivos indicados no número anterior, poderá o Instituto de Gestão do Crédito Público realizar as operações financeiras para o efeito tidas por adequadas, nomeadamente operações envolvendo derivados financeiros, tais como operações de troca (swaps) do regime de taxa de juro, de divisa e de outras condições financeiras, bem como operações a prazo, futuros e opções, tendo por base as responsabilidades decorrentes da dívida pública.
 
-3 - As operações financeiras indicadas no número anterior estão isentas de visto do Tribunal de Contas, devendo o Instituto de Gestão do Crédito Público remeter àquele Tribunal toda a informação relativa às condições financeiras das operações realizadas, no prazo de 10 dias úteis após a sua concretização.
+3 - (Revogado.)
 
 4 - Ao Instituto de Gestão do Crédito Público caberá ainda promover a emissão de novos títulos representativos da dívida pública em substituição dos títulos destruídos, deteriorados ou extraviados, nos termos da lei processual aplicável.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, 5º Suplemento, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01

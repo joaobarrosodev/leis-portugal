@@ -1,0 +1,3 @@
+###### Artigo 1.º — Revisão dos regimes legais das formas específicas da dívida pública
+
+O Governo promoverá a revisão dos regimes legais das formas específicas da dívida pública a que se refere o artigo 11.º, n.º 3.
