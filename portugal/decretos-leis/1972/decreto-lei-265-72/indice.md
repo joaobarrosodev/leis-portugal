@@ -44,6 +44,8 @@
 
 [Artigo 19.º — Classificação das embarcações quanto às actividades a que se destinam](artigo-0019.md)
 
+[Artigo 19.º-A — Embarcações de alta velocidade](artigo-0019-a.md)
+
 [Artigo 20.º — Embarcações de comércio](artigo-0020.md)
 
 [Artigo 21.º — Embarcações de pesca](artigo-0021.md)

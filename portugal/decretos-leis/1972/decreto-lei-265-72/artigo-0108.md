@@ -36,4 +36,8 @@ e) Estado - EST.
 
 2. As embarcações utilizadas na pesca de cetáceos usam a letra B em vez da letra indicativa da área em que podem operar.
 
+3. À excepção das embarcações do Estado, qualquer embarcação de alta velocidade deve usar adicionalmente as iniciais indicativas EAV.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 249/90 - Diário da República n.º 176/1990, Série I de 1990-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1990-573169), em vigor a partir de 1990-08-06
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19
