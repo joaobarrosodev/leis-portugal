@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1967-06-27 | Decreto-Lei n.º 47771 |
 | 1977-06-02 | Lei n.º 33/77 |
+| 1985-12-04 | Decreto-Lei n.º 495/85 |
