@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Universidade Internacional da Figueira da Foz](anexo/anexo.md)
+[ANEXO — (alteração à Portaria n.º 677/97, de 12 de Agosto)](anexo/anexo.md)
