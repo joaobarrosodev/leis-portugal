@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Mudança de local das instalações)
+###### Artigo 21.º — (Mudança de local das instalações)
 
 1. O assinante poderá obter, mediante requisição aos CTT, a mudança do seu posto para outro local que também satisfaça às condições prescritas no artigo 8.º, desde que comprove o seu direito à ocupação deste outro local.
 

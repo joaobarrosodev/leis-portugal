@@ -1,4 +1,4 @@
-###### ARTIGO 36.º — (Exploração do posto)
+###### Artigo 36.º — (Exploração do posto)
 
 1. O assinante deve providenciar para que o seu posto telex se mantenha permanente e eficazmente ligado à rede de energia eléctrica e se encontre aprovisionado de papel e fita de tinta, de modo que possa receber automàticamente qualquer comunicação.
 

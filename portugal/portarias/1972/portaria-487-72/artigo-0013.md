@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Lista dos assinantes)
+###### Artigo 13.º — (Lista dos assinantes)
 
 1. É reservado aos CTT o direito de publicação da lista dos seus assinantes do serviço telex.
 

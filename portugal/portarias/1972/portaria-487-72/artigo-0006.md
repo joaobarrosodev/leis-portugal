@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Confirmação das requisições)
+###### Artigo 6.º — (Confirmação das requisições)
 
 1. Chegada a vez de satisfação de uma requisição, os CTT poderão convidar o requisitante, mediante carta registada com aviso de recepção, a que, dentro de determinado prazo, confirme, actualize, complete ou modifique o pedido e apresente os elementos julgados necessários à decisão dos CTT acerca da aceitação do requisitante como assinante do serviço telex.
 

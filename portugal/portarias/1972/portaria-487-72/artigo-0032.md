@@ -1,4 +1,4 @@
-###### ARTIGO 32.º — (Postos temporários)
+###### Artigo 32.º — (Postos temporários)
 
 1. Os CTT podem instalar, com dispensa das formalidades prescritas nos artigos 5.º e 6.º, postos telex particulares para utilização temporária por ocasião de exposições, feiras, congressos, manifestações desportivas ou reuniões idênticas.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Restrições gerais)
+###### Artigo 15.º — (Restrições gerais)
 
 Não é permitido transmitir pelo serviço telex quaisquer correspondências acerca das quais se verifique:
 

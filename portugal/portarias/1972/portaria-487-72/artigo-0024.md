@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Responsabilidade pelo pagamento de taxas)
+###### Artigo 24.º — (Responsabilidade pelo pagamento de taxas)
 
 1. As taxas devidas aos CTT pela prestação de quaisquer serviços telex são de conta do respectivo assinante.
 

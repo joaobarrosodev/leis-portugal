@@ -1,4 +1,4 @@
-###### ARTIGO 39.º — (Inalterabilidade do material e das instalações)
+###### Artigo 39.º — (Inalterabilidade do material e das instalações)
 
 1. É proibido aos assinantes executar no material e instalações dos CTT quaisquer trabalhos de mudança, modificação, conservação ou reparação, salvo o aprovisionamento de papel, de fita de tinta e de lâmpadas, quer de iluminação interna, quer de sinalização externa.
 

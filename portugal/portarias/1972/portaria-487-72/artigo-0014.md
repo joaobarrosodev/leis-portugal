@@ -1,4 +1,4 @@
-###### ARTIGO 14.º — (Normas técnicas e de exploração)
+###### Artigo 14.º — (Normas técnicas e de exploração)
 
 1. Cumpre aos assinantes ou a outra qualquer pessoa que utilize as instalações telex observar as normas técnicas e de exploração estabelecidas pelos CTT.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 20.º — (Renovação da aparelhagem)
+###### Artigo 20.º — (Renovação da aparelhagem)
 
 1. O material de um posto que não ofereça as necessárias condições de utilização por motivo de desgaste proveniente do uso normal será substituído sem encargo algum para o assinante.
 

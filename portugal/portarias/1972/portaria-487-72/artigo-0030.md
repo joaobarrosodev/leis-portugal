@@ -1,4 +1,4 @@
-###### ARTIGO 30.º — (Abandono das instalações de postos)
+###### Artigo 30.º — (Abandono das instalações de postos)
 
 1. Será considerada caduca a concessão cujo posto se encontre abandonado sem que o assinante haja efectuado a correspondente participação de desistência.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 11.º — (Número do posto)
+###### Artigo 11.º — (Número do posto)
 
 1. O número de selecção individual do posto telex é atribuído pelos CTT.
 

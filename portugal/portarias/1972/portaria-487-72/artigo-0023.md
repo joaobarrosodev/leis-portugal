@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — (Taxas devidas pela prestação de serviços)
+###### Artigo 23.º — (Taxas devidas pela prestação de serviços)
 
 1. Pela prestação de quaisquer serviços previstos no presente Regulamento são devidas aos CTT as correspondentes taxas fixadas no tarifário.
 

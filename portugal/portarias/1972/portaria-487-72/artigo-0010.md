@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Aparelhagem fornecida pelo assinante)
+###### Artigo 10.º — (Aparelhagem fornecida pelo assinante)
 
 1. O assinante poderá ser autorizado a utilizar equipamento de que os CTT não disponham, desde que o funcionamento deste equipamento satisfaça às normas técnicas e de exploração estabelecidas pelos CTT.
 

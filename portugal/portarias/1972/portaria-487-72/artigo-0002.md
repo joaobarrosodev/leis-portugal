@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Concessão do uso do serviço «telex»)
+###### Artigo 2.º — (Concessão do uso do serviço «telex»)
 
 1. Concessão de uso do serviço telex é a forma regida por este Regulamento pela qual os CTT põem um posto telex particular à disposição de quem o requisite e seja aceite como assinante.
 

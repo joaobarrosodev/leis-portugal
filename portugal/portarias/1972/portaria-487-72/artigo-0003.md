@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Intransmissibilidade da concessão)
+###### Artigo 3.º — (Intransmissibilidade da concessão)
 
 1. A concessão do uso do serviço telex é pessoal e intransmissível, não podendo, por isso, ser negociada nem transferida, salvo nos casos expressamente previstos no artigo 29.º
 

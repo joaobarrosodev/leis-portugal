@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Atribuição das concessões)
+###### Artigo 7.º — (Atribuição das concessões)
 
 Completado o pedido do requisitante, os CTT decidirão sobre a concessão de uso do serviço telex, tendo eventualmente em conta:
 
