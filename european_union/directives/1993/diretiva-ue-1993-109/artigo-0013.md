@@ -1,0 +1,3 @@
+###### Artigo 13º
+
+Os Estados-membros procederão ao intercâmbio das informações necessárias para efeitos do artigo 4º Nesse sentido, o Estado-membro de residência, com base na declaração formal prevista nos artigos 9º e 10º, transmitirá ao Estado-membro de origem, num prazo adequado antes de cada acto eleitoral, as informações respeitantes aos nacionais deste último Estado, inscritos nos cadernos eleitorais ou que aí tenham apresentado uma candidatura. O Estado-membro de origem adoptará, nos termos da sua legislação nacional, as medidas adequadas para evitar votos duplos e duplas candidaturas dos seus nacionais.
