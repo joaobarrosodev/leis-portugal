@@ -22,7 +22,11 @@ c) Um representante da Assembleia de Freguesia da Mina;
 
 d) Um representante da Junta de Freguesia da Mina;
 
-e) Cinco cidadãos eleitores da área da nova freguesia de Mina, designados nos termos do disposto nos n.os 3 e 4 do artigo 9.º da Lei n.º 8/93.
+e) Um representante da Assembleia de Freguesia da Falagueira-Venda Nova;
+
+f) Um representante da Junta de Freguesia da Falagueira-Venda Nova;
+
+g) Cinco cidadãos eleitores da área da nova freguesia de São Brás, designados nos termos do disposto nos n.os 3 e 4 do artigo 9.º da Lei n.º 8/93.
 
 3 - A comissão instaladora da freguesia da Venda Nova será constituída por:
 
@@ -35,3 +39,5 @@ c) Um representante da Assembleia de Freguesia da Falagueira-Venda Nova;
 d) Um representante da Junta de Freguesia da Falagueira-Venda Nova;
 
 e) Cinco cidadãos eleitores da área da nova freguesia da Venda Nova, designados nos termos do disposto nos n.os 3 e 4 do artigo 9.º da Lei n.º 8/93.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 14-U/97 - Diário da República n.º 216/1997, 2º Suplemento, Série I-A de 1997-09-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-u-1997-330220), em vigor a partir de 1997-09-18
