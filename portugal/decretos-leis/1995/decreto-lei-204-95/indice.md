@@ -27,3 +27,5 @@
 [Artigo 12.º — Contabilidade e prestação de informações](artigo-0012.md)
 
 [Artigo 13.º — Regime fiscal](artigo-0013.md)
+
+[Assinatura](assinatura.md)
