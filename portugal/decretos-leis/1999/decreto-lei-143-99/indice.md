@@ -181,3 +181,5 @@
 [Artigo 73.º — Remissão legislativa](artigo-0073.md)
 
 [Artigo 74.º — Regime transitório de remição das pensões](artigo-0074.md)
+
+[Assinatura](assinatura.md)

@@ -31,5 +31,3 @@ Foram ouvidos o Instituto de Seguros de Portugal, a Associação Portuguesa de S
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 100/97, de 13 de Setembro, e nos termos das alíneas a) e c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
-
-> Nota: [Artigo 21.º, Lei n.º 99/2003 - Diário da República n.º 197/2003, Série I-A de 2003-08-27](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906) determina a revogação do presente diploma, com a entrada em vigor das normas regulamentares.

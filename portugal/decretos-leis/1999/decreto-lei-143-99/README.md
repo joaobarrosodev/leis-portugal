@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-04-30 | Decreto-Lei n.º 143/99 |
+| 1999-09-27 | Decreto-Lei n.º 382-A/99 |
