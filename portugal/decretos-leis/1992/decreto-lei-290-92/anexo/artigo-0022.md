@@ -10,4 +10,8 @@
 
 5 - Os sujeitos passivos abrangidos pelo disposto no n.º 1 do artigo 5.º que efectuem aquisições intracomunitárias de bens sujeitos a impostos especiais de consumo deverão pagar o imposto devido junto das entidades competentes para a cobrança daqueles impostos.
 
+6 - O pagamento do imposto devido pelas aquisições intracomunitárias referidas nos n.os 4 e 5 será efectuado em simultâneo com o imposto automóvel ou com os impostos especiais de consumo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 204/97 - Diário da República n.º 183/1997, Série I-A de 1997-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1997-203031), em vigor a partir de 1997-08-14
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19

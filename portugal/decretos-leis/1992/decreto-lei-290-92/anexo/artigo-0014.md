@@ -4,10 +4,12 @@ Estão isentas do imposto:
 
 a) As transmissões de bens, efectuadas por um sujeito passivo dos referidos na alínea a) do n.º 1 do artigo 2.º, expedidos ou transportados pelo vendedor, pelo adquirente ou por conta destes, a partir do território nacional para outro Estado membro com destino ao adquirente, quando este seja uma pessoa singular ou colectiva registada para efeitos do imposto sobre o valor acrescentado em outro Estado membro, que tenha utilizado o respectivo número de identificação para efectuar a aquisição e aí se encontre abrangido por um regime de tributação das aquisições intracomunitárias de bens;
 
-b) As transmissões de meios de transporte novos previstas na alínea d) do artigo 1.º;
+b) As transmissões de meios de transporte novos previstas na alínea e) do artigo 1.º;
 
 c) As transmissões de bens referidas no n.º 2 do artigo 7.º que beneficiariam da isenção prevista na alínea a) deste artigo se fossem efectuadas para outro sujeito passivo;
 
 d) As transmissões de bens sujeitos a impostos especiais de consumo, efectuadas por um sujeito passivo dos referidos na alínea a) do n.º 1 do artigo 2.º, expedidos ou transportados pelo vendedor, pelo adquirente ou por conta destes a partir do território nacional para outro Estado membro, com destino ao adquirente, quando este seja um sujeito passivo isento ou uma pessoa colectiva estabelecida ou domiciliada em outro Estado membro que não se encontre registada para feitos de IVA, quando a expedição ou transporte dos bens seja efectuada em conformidade com o disposto no Decreto-Lei n.º 52/93, de 26 de Fevereiro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 204/97 - Diário da República n.º 183/1997, Série I-A de 1997-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1997-203031), em vigor a partir de 1997-08-14
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19
