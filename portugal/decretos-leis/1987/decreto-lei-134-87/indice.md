@@ -15,3 +15,5 @@
 [Artigo 6.º — Disposições finais](artigo-0006.md)
 
 [Artigo 7.º — Revogações](artigo-0007.md)
+
+[Assinatura](assinatura.md)
