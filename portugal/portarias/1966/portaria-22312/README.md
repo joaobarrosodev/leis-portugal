@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-11-14 | Portaria n.º 22312 |
+| 1980-12-26 | Portaria n.º 294/79 e mais 2 atos |
