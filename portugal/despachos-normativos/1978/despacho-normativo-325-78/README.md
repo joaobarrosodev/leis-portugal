@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-12-12 | Despacho Normativo n.º 325/78 |
+| 1979-03-20 | leis-portugal (ato por identificar) |
