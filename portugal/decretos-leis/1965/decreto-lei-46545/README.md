@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-09-23 | Decreto-Lei n.º 46545 |
+| 1967-09-08 | leis-portugal (ato por identificar) |

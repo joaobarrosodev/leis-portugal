@@ -1,0 +1,3 @@
+###### Artigo 5.º
+
+Os indivíduos diplomados com um curso superior que, pela reclassificação referida neste diploma, forem apurados para todo o serviço militar ou julgados aptos para serviços auxiliares serão ordenados, de acordo com a classificação obtida no curso civil, e integrados, dentro da especialidade respectiva, no primeiro curso de oficiais milicianos que teve lugar após a conclusão do curso civil respectivo e graduados, até preenchimento das condições de promoção, no posto que lhes caberia, no caso de terem sido incorporados naquele curso de oficiais milicianos e cumprido o serviço militar normal.
