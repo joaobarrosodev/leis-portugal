@@ -1,4 +1,4 @@
-###### ARTIGO 7.º — (Exercício de funções)
+###### Artigo 7.º — (Exercício de funções)
 
 1 - Os membros do conselho director exercerão as suas funções em tempo inteiro ou em tempo parcial.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 27.º — (Entrada em vigor do diploma)
+###### Artigo 27.º — (Entrada em vigor do diploma)
 
 O presente diploma entra em vigor no dia imediato ao da sua publicação.
 

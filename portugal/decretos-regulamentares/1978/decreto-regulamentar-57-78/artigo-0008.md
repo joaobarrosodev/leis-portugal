@@ -1,4 +1,4 @@
-###### ARTIGO 8.º — (Abonos)
+###### Artigo 8.º — (Abonos)
 
 1 - Os membros do conselho director terão direito às remunerações acessórias e a demais abonos nos mesmos termos e condições que os estabelecidos para a generalidade dos funcionários públicos.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 10.º — (Funcionamento)
+###### Artigo 10.º — (Funcionamento)
 
 1 - O conselho consultivo poderá ser convocado pelo presidente do conselho director para funcionar em plenário ou por secções, consoante os assuntos a tratar.
 

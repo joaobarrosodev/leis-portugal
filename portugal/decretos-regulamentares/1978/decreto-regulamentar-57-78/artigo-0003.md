@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Funcionamento)
+###### Artigo 3.º — (Funcionamento)
 
 1 - O conselho director é convocado pelo seu presidente e reúne, ordinariamente, de quinze em quinze dias, com a presença do delegado do Tribunal de Contas, e, extraordinariamente, sempre que for convocado pelo presidente, quer por iniciativa deste, quer a solicitação de dois membros.
 

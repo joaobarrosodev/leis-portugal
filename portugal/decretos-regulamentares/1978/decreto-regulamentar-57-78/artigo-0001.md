@@ -1,4 +1,4 @@
-###### ARTIGO 1.º — (Definição das atribuições)
+###### Artigo 1.º — (Definição das atribuições)
 
 O Gabinete do Novo Hospital Central de Coimbra, criado pelo [Decreto-Lei n.º 414/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1977-278681), de 30 de Setembro, adiante designado por Gabinete, dispõe das competências necessárias à prossecução dos objectivos definidos naquele diploma, designadamente:
 

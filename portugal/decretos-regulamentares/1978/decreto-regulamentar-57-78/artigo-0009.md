@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Constituição)
+###### Artigo 9.º — (Constituição)
 
 1 - O conselho director é assistido no exercício da sua competência por um conselho consultivo, que terá representantes de cada uma das seguintes entidades:
 

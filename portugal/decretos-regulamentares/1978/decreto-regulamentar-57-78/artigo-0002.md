@@ -1,4 +1,4 @@
-###### ARTIGO 2.º — (Competência)
+###### Artigo 2.º — (Competência)
 
 Ao conselho director, no exercício da competência plena estabelecida no artigo 4.º do [Decreto-Lei n.º 414/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1977-278681), cabe, designadamente, o seguinte:
 

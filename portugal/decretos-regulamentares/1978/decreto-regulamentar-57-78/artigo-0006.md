@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Nomeação de funcionários públicos)
+###### Artigo 6.º — (Nomeação de funcionários públicos)
 
 1 - As nomeações para o conselho director, quando recaiam em funcionários públicos e estes venham exercer as respectivas funções em tempo completo, serão feitas em comissão de serviço.
 
