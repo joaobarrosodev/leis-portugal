@@ -12,7 +12,15 @@ Manda o Governo da República Portuguesa, pelo Ministro da Justiça, o seguinte:
 
 a) Para chefes dos Gabinetes, secretários e adjuntos dos Gabinetes do Ministro e do Secretário de Estado da Justiça, secretário-geral, directores-gerais e inspectores superiores - com a indicação de livre trânsito e assinados pelo Ministro;
 
-b) Para os restantes funcionários, cartões assinados pelo secretário-geral.
+b) Para o pessoal auxiliar de segurança do quadro da Secretaria-Geral do Ministério quando em serviço de segurança das entidades referidas na alínea anterior e, bem assim, das constantes do mapa I anexo ao [Decreto-Lei n.º 250/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-1991-663908), de 16 de Julho, com indicação de livre trânsito e assinado pelo secretário-geral;
+
+c) Para os restantes funcionários, cartões assinados pelo secretário-geral.
+
+> Alterado pelo/a [Portaria n.º 168/93](https://diariodarepublica.pt/dr/detalhe/portaria/168-1993-647898), publicado em 1993-02-15.
+
+3.º-A - O disposto na alínea b) do número anterior é aplicável aos funcionários que, não pertencendo à carreira de auxiliar de segurança, prestem efectivamente esse serviço.
+
+> Aditado pelo/a [Portaria n.º 168/93](https://diariodarepublica.pt/dr/detalhe/portaria/168-1993-647898), publicado em 1993-02-15.
 
 4.º Os cartões deverão ser substituídos quando se verifique qualquer alteração nos elementos deles constantes e serão obrigatoriamente recolhidos quando os seus titulares cessem o exercício das respectivas funções.
 
