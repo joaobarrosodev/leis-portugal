@@ -7,3 +7,5 @@
 3 - O verso da primeira folha conterá o juramento de fidelidade, nos seguintes termos:
 
 Juro, por minha honra, como português e como oficial d... (Exército, Armada ou Força Aérea), guardar e fazer guardar a Constituição da República; cumprir as ordens e deveres militares de acordo com as leis e regulamentos; contribuir com todas as minhas capacidades para o prestígio das forças armadas e servir a minha Pátria em todas as circunstâncias e sem limitações, mesmo com o sacrifício da própria vida.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 203/92 - Diário da República n.º 228/1992, Série I-A de 1992-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-1992-233309), em vigor a partir de 1992-10-07
