@@ -122,7 +122,9 @@ Art. 10.º - 1. O Centro de Estudos de Nutrição ocupará nas instalações do 
 
 3. Também em despacho do Secretário de Estado da Saúde serão definidos os termos em que se processará a colaboração da Escola Nacional de Saúde Pública com o Centro de Estudos de Nutrição.
 
-Art. 11.º O lugar de director do Centro de Estudos de Nutrição é exercido, por inerência de funções, pelo professor da cadeira de Nutrição e Higiene de Alimentação da Escola Nacional de Saúde Pública.
+Art. 11.º O lugar de director do Centro de Estudos de Nutrição é provido, sob proposta do director do Instituto, de entre licenciados em Medicina com preparação em Nutrição pertencentes ao quadro de pessoal do INSA ou de outra instituição de saúde.
+
+> Alterado pelo/a [Portaria n.º 981/82](https://diariodarepublica.pt/dr/detalhe/portaria/981-1982-376233), publicado em 1982-10-18.
 
 Art. 12.º - 1. O Centro de Estudos de Nutrição entra no regime de instalação previsto nos artigos 79.º e seguintes do [Decreto-Lei n.º 413/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1971-632738), de 27 de Setembro, contando-se o início do período de instalação a partir da data de posse da primeira comissão instaladora.
 
