@@ -58,7 +58,9 @@ m) Gabinete de Gestão de Viaturas do Estado;
 
 n) Assistência na Doença aos Servidores do Estado (ADSE).
 
-3 - Na dependência directa do Secretário de Estado do Tesouro funcionarão os seguintes serviços:
+3 - Na dependência directa da Secretaria de Estado do Tesouro funcionarão os seguintes serviços:
+
+> Alterado pelo/a [Despacho Normativo n.º 311/78](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/311-1978-326699), publicado em 1978-11-30.
 
 a) Gabinete do Secretário de Estado;
 
@@ -66,7 +68,11 @@ b) Direcção-Geral do Tesouro;
 
 c) Junta do Crédito Público;
 
-d) Caixa Geral de Aposentações e Montepio dos Servidores do Estado.
+d) Inspecção de Seguros;
+
+e) Caixa Geral de Aposentações e Montepio dos Servidores do Estado.
+
+> Alterado pelo/a [Despacho Normativo n.º 311/78](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/311-1978-326699), publicado em 1978-11-30.
 
 4 - O Secretário de Estado do Tesouro despachará também os assuntos correntes relativos:
 
