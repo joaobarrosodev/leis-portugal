@@ -24,9 +24,9 @@
 
 [Artigo 9.º — Pagamentos com vales postais](artigo-0009.md)
 
-[Artigo 10.º — Cheques sem provisão - Tesourarias](artigo-0010.md)
+[Artigo 10.º — Cheques sem provisão](artigo-0010.md)
 
-[Artigo 11.º — Cheques devolvidos por falta de requisitos - Tesourarias](artigo-0011.md)
+[Artigo 11.º — Cheques devolvidos por falta de requisitos](artigo-0011.md)
 
 [Artigo 12.º — Pagamentos nos correios](artigo-0012.md)
 
@@ -40,7 +40,7 @@
 
 [Artigo 17.º — Obrigações e comunicações das instituições de crédito](artigo-0017.md)
 
-[Artigo 18.º — Prova do pagamento e remessa de recibos](artigo-0018.md)
+[Artigo 18.º — Prova do pagamento](artigo-0018.md)
 
 ### Capítulo III — Dos reembolsos
 
@@ -60,7 +60,7 @@
 
 [Artigo 25.º — Gestão de fundos](artigo-0025.md)
 
-[Artigo 26.º — Regiões autónomas](artigo-0026.md)
+[Artigo 26.º — Transferências de fundos para as regiões autónomas](artigo-0026.md)
 
 [Artigo 27.º — Transferência de fundos](artigo-0027.md)
 
@@ -97,3 +97,5 @@
 [Artigo 40.º — Impressos e livros de registo](artigo-0040.md)
 
 [Artigo 41.º — Transição - Locais de pagamento](artigo-0041.md)
+
+[Assinatura](assinatura.md)

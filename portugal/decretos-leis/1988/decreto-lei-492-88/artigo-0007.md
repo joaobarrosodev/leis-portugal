@@ -4,6 +4,10 @@
 
 2 - Se no continente se pretender utilizar cheque a sacar sobre conta aberta em estabelecimento de crédito situado numa região autónoma ou se numa dessas regiões se pretender utilizar cheque a sacar sobre conta domiciliada em estabelecimento de crédito sito no continente ou noutra região autónoma, o pagamento só pode ser aceite se o cheque estiver visado.
 
-3 - A cada documento de cobrança previsto na lei corresponderá um meio de pagamento, nas condições referidas no n.º 1, salvo quando sejam usados cheque visado, moeda corrente ou vale postal e o total destes últimos seja igual ao do montante a pagar.
+3 - Os pagamentos de um ou vários documentos de cobrança apenas podem ser efectuados com um único tipo de meio de pagamento de valor igual ao somatório das importâncias a entregar, salvo se forem utilizados conjuntamente moeda corrente, cheque visado ou vale postal.
 
-4 - Os pagamentos referidos no n.º 2 do artigo 5.º só podem ser efectuados com moeda corrente, cheque visado ou vale postal.
+4 - Não é permitido o pagamento conjunto de importâncias relativas a impostos sobre o rendimento e contribuição autárquica utilizando um único cheque ou vale postal.
+
+5 - Os pagamentos referidos no n.º 2 do artigo 5.º só podem ser efectuados com moeda corrente, cheque visado ou vale postal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 172-A/90 - Diário da República n.º 125/1990, 1º Suplemento, Série I de 1990-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-1990-293715), em vigor a partir de 1990-06-05
