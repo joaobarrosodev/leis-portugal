@@ -1,0 +1,23 @@
+###### Artigo 80.º — Deduções à colecta
+
+1 - À colecta do IRS devido por sujeitos passivos residentes em território português e até ao seu montante, serão deduzidos:
+
+a) 25500$00 por cada sujeito passivo não casado ou separado judicialmente de pessoas e bens;
+
+b) 19000$00 por cada sujeito passivo casado e não separado judicialmente de pessoas e bens;
+
+c) 14000$00 por cada dependente, que não seja sujeito passivo deste imposto.
+
+2 - ...
+
+3 - ...
+
+4 - ...
+
+5 - ...
+
+6 - ...
+
+7 - ...
+
+8 - ...

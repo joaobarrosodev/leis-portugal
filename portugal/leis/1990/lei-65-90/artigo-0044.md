@@ -1,0 +1,9 @@
+###### Artigo 44.º — Deficientes
+
+1 - ...
+
+2 - ...
+
+3 - Os deficientes poderão possuir uma conta de depósito bancário a qual se aplicará o regime jurídico e fiscal da «Conta poupança-reformados».
+
+4 - ...

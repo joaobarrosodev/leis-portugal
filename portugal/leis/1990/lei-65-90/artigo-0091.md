@@ -1,0 +1,9 @@
+###### Artigo 91.º — Retenção na fonte - Regras gerais
+
+1 - Nos casos previstos nos artigos 92.º a 94.º e noutros estabelecidos na lei, a entidade devedora dos rendimentos sujeitos a retenção na fonte é obrigada, no acto do pagamento, do vencimento, ainda que presumido, da sua colocação à disposição ou do apuramento do respectivo quantitativo, consoante os casos, ou, tratando-se de comissões devidas pela intermediação na celebração de quaisquer contratos, no acto do seu pagamento ou colocação à disposição, a deduzir-lhes as importâncias correspondentes à aplicação das taxas neles previstas por conta do imposto respeitante ao ano em que esses actos ocorrem.
+
+2 - ...
+
+3 - ...
+
+4 - ...
