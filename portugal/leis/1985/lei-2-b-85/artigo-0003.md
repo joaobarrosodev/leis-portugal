@@ -1,6 +1,6 @@
 ###### Artigo 3.º — (Empréstimos)
 
-1 - O Governo fica autorizado, nos termos da alínea h) do artigo 164.º da Constituição, a contrair empréstimos internos a prazo superior a 1 ano até ao montante de 280,059 milhões de contos e a realizar operações externas até perfazerem um endividamento líquido adicional equivalente a 600 milhões de dólares americanos, para fazer face ao défice do Orçamento do Estado, em condições a fixar em decreto-lei.
+1 - O Governo fica autorizado, nos termos da alínea h) do artigo 164.º da Constituição, a contrair empréstimos internos a prazo superior a 1 ano até ao montante de 338,51 milhões de contos e a realizar operações externas até perfazerem um endividamento líquido adicional equivalente a 600 milhões de dólares americanos, para fazer face ao défice do Orçamento do Estado, em condições a fixar em decreto-lei.
 
 2 - A emissão de empréstimos internos de prazo superior a 1 ano subordinar-se-á às seguintes condições gerais:
 
@@ -21,3 +21,5 @@ b) Não serem contraídos em condições mais desfavoráveis do que as correntes
 5 - Os Governos das Regiões Autónomas dos Açores e da Madeira poderão, mediante autorização das respectivas Assembleias Regionais, dentro da programação global do endividamento do sector público e nos termos a fixar pelo Ministro das Finanças e do Plano, contrair empréstimos nas mesmas condições da alínea c) do n.º 2, até ao limite de 5 milhões de contos por cada região, para financiar investimentos dos respectivos planos ou, em parte, amortizar empréstimos vincendos no decurso de 1985.
 
 6 - O Governo informará trimestralmente a Assembleia da República acerca do montante, condições, entidades financiadoras e utilização de todos os empréstimos contraídos ao abrigo das disposições dos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/86 - Diário da República n.º 32/1986, Série I de 1986-02-07](https://diariodarepublica.pt/dr/detalhe/lei/3-1986-194387), em vigor a partir de 1986-02-12
