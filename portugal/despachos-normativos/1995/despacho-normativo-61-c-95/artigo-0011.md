@@ -1,9 +1,7 @@
-###### Artigo 11.º — Subsídios reembolsáveis
+###### Artigo 11.º — Bonificação de juros
 
-1 - Nos protocolos a celebrar entre o IAPMEI e as entidades financiadoras deverão ser estipuladas as regras a aplicar aos serviços da dívida conjuntos, nos casos de atribuição de subsídios reembolsáveis, sem prejuízo do disposto nos números seguintes.
+1 - A bonificação dos juros corresponderá aos encargos que o promotor suporte durante o período de vida do empréstimo, com o limite de sete anos, incluindo o período de utilização e carência.
 
-2 - O esquema de reembolso dos subsídios ao IAPMEI deverá enquadrar-se e respeitar o serviço de dívida convencionado entre o promotor e a entidade financiadora.
+2 - As taxas máximas de juro e as outras condições dos empréstimos a bonificar serão reguladas em protocolos a estabelecer entre o IAPMEI e as instituições de crédito financiadoras.
 
-3 - O serviço de dívida respeitará um período de vida do empréstimo até sete anos, incluindo o período de utilização e carência, sendo os reembolsos efectuados em semestralidades.
-
-4 - Nos casos de inexistência de operação de financiamento por recurso a capitais alheios ou de recurso a entidades financeiras não subscritoras de protocolos com o IAPMEI, o subsídio reembolsado é prestado directamente ao promotor por este organismo, sendo de igual modo aplicável o disposto no número anterior.
+> Alterado pelo/a [Despacho Normativo n.º 22/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1999-532064), publicado em 1999-04-26.

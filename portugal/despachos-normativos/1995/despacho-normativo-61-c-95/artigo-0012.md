@@ -1,7 +1,9 @@
-###### Artigo 12.º — Bonificações de juro
+###### Artigo 12.º — Competência e prazo de apreciação
 
-1 - Poderá ser concedida uma bonificação dos juros suportados pelo promotor durante os três primeiros anos do prazo de operações de financiamento bancário de médio ou longo prazo referidas no artigo anterior.
+1 - Compete ao IAPMEI analisar as candidaturas, emitindo parecer fundamentado no prazo de 60 dias úteis contados a partir da data de apresentação da candidatura.
 
-2 - A parcela do empréstimo bonificada deverá destinar-se à cobertura do investimento aprovado e poderá ainda incluir o financiamento do fundo de maneio permanente necessário a outras acções necessárias à melhoria da competitividade da empresa, devidamente fundamentadas no diagnóstico apresentado.
+2 - Compete à Direcção-Geral da Indústria emitir parecer sobre a verificação da condição de acesso prevista na alínea b) do n.º 1 do artigo 4.º no prazo de 20 dias úteis contados partir da data do envio do projecto pelo IAPMEI.
 
-3 - As taxas máximas de juros e as outras condições dos empréstimos a bonificar serão reguladas em protocolos a estabelecer entre o IAPMEI e as instituições de crédito referidos no n.º 1 do artigo anterior.
+> Revogado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 22/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1999-532064), publicado em 1999-04-26.
+
+> Alterado pelo/a [Despacho Normativo n.º 22/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1999-532064), publicado em 1999-04-26.

@@ -1,5 +1,7 @@
-###### Artigo 13.º — Competência e prazo de apreciação
+###### Artigo 13.º — Projecto com investimento no estrangeiro
 
-1 - Compete ao IAPMEI analisar as candidaturas, emitindo parecer fundamentado no prazo de 60 dias úteis contados a partir da data de apresentação da candidatura.
+Independentemente do nível de decisão relativamente ao projecto, a comissão de selecção deve comprovar e dar parecer sobre os montantes das aplicações relevantes referentes aos projectos de internacionalização que envolvam investimentos no estrangeiro.
 
-2 - Compete à Direcção-Geral da Indústria emitir parecer sobre a verificação da condição de acesso prevista na alínea b) do n.º 1 do artigo 4.º no prazo de 20 dias úteis contados partir da data do envio do projecto pelo IAPMEI.
+Ministério da Indústria e Energia, 16 de Outubro de 1995. - O Ministro da Indústria e Energia, Luís Fernando Mira Amaral.
+
+> Alterado pelo/a [Despacho Normativo n.º 22/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1999-532064), publicado em 1999-04-26.
