@@ -25,3 +25,5 @@
 [Artigo 11.º — Utilização indevida da reserva de reavaliação](artigo-0011.md)
 
 [Artigo 12.º — Fiscalização](artigo-0012.md)
+
+[Assinatura](assinatura.md)
