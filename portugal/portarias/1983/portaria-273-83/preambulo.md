@@ -28,7 +28,9 @@ Lógica.
 
 Filosofia Medieval.
 
-Filosofia de Portugal.
+Filosofia em Portugal.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1983-423439), publicado em 1983-05-31.
 
 Opção.
 
@@ -166,117 +168,11 @@ Teoria da Literatura.
 
 Cultura Portuguesa.
 
-4.º
+4.º - (Revogado.)
 
-(Licenciatura em Línguas e Literaturas Modernas Variante de Estudos Franceses e Portugueses)
+5.º - (Revogado.)
 
-O plano de estudos da variante de Estudos Franceses e Portugueses da licenciatura em Línguas e Literaturas Modernas pela Faculdade de Letras da Universidade de Coimbra passa a ser o seguinte:
-
-1.º ano:
-
-Introdução aos Estudos Linguísticos.
-
-Introdução aos Estudos Literários.
-
-Francês I.
-
-Inglês I.
-
-Cultura Francesa.
-
-2.º ano:
-
-Francês II.
-
-Inglês II.
-
-Linguística Inglesa.
-
-Literatura Francesa I.
-
-Literatura Inglesa I.
-
-Cultura Inglesa.
-
-3.º ano:
-
-Francês III.
-
-Inglês III.
-
-Literatura Francesa II.
-
-Literatura Inglesa II.
-
-Literatura Norte-Americana.
-
-4.º ano:
-
-Francês IV (Língua e Linguística).
-
-Inglês IV.
-
-Literatura Francesa III ou Literatura Inglesa III.
-
-Teoria da Literatura.
-
-Opção.
-
-5.º
-
-(Licenciatura em Línguas e Literaturas Modernas Variante de Estudos Franceses e Alemães)
-
-O plano de estudos da variante de Estudos Franceses e Alemães da licenciatura em Línguas e Literaturas Modernas pela Faculdade de Letras da Universidade de Coimbra passa a ser o seguinte:
-
-1.º ano:
-
-Introdução aos Estudos Linguísticos.
-
-Introdução aos Estudos Literários.
-
-Francês I.
-
-Alemão I.
-
-Cultura Francesa.
-
-2.º ano:
-
-Francês II.
-
-Alemão II.
-
-Literatura Francesa I.
-
-Literatura Alemã I.
-
-Cultura Alemã.
-
-3.º ano:
-
-Francês III.
-
-Alemão III.
-
-Linguística Alemã.
-
-Literatura Francesa II.
-
-Literatura Alemã II.
-
-Opção.
-
-4.º ano:
-
-Francês IV (Língua e Linguística).
-
-Alemão IV.
-
-Literatura Francesa III ou Literatura Alemã III.
-
-Teoria da Literatura.
-
-Opção.
+> Alterado pelo/a [Portaria n.º 547/84](https://diariodarepublica.pt/dr/detalhe/portaria/547-1984-381741), publicado em 1984-08-01.
 
 6.º
 
