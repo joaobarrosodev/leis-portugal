@@ -5,3 +5,5 @@
 2. Compete à mesma Direcção distribuir aquele pessoal pelos organismos da Marinha, de acordo com as lotações que forem estabelecidas por despacho do Chefe do Estado-Maior da Armada.
 
 3. Parte das atribuições a que se refere este artigo podem ser conferidas, relativamente ao pessoal que constitui cada um dos grupos do n.º 1 do artigo 2.º, ao oficial que comandar ou dirigir superiormente o pessoal desse grupo, em condições a definir por despacho do Chefe do Estado-Maior da Armada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191/84 - Diário da República n.º 133/1984, Série I de 1984-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1984-386424), em vigor a partir de 1984-01-01

@@ -1,16 +1,16 @@
 ###### Artigo 2.º
 
-1. O QPMM compreende os seguintes grupos:
+1 - O QPMM compreende o pessoal pertencente aos seguintes grupos:
 
-a) Grupo 1 - Corpo de Polícia Marítima;
+a) Grupo 1 - Polícia Marítima;
 
-b) Grupo 2 - Corpo de Polícia dos Estabelecimentos de Marinha;
+b) Grupo 2 - Polícia dos Estabelecimentos de Marinha;
 
 c) Grupo 3 - Cabos-de-mar;
 
 d) Grupo 4 - Troço do mar;
 
-e) Grupo 5 - Práticos da costa do Algarve;
+e) Grupo 5 - Práticos da Costa do Algarve;
 
 f) Grupo 6 - Faroleiros.
 
@@ -25,5 +25,7 @@ f) Grupo 6 - Faroleiros.
 6. Ao pessoal do grupo 6 compete desempenhar, de acordo com a legislação relativa ao serviço de faróis, funções respeitantes ao assinalamento marítimo, de vigilância e de socorro.
 
 7. Quando todo o pessoal que, à data da entrada em vigor deste decreto-lei, constituir os efectivos do grupo 3 tiver passado à aposentação e, nos termos do n.º 2 do artigo 16.º, as funções cometidas a este grupo estiverem a ser desempenhadas unicamente por pessoal do grupo 1, o grupo 3 será extinto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191/84 - Diário da República n.º 133/1984, Série I de 1984-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1984-386424), em vigor a partir de 1984-01-01
 
 > Retificado pelo/a [Declaração - Diário da República n.º 218/1976, Série I de 1976-09-16](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-408545), em vigor a partir de 1976-04-25
