@@ -1,41 +1,49 @@
 ###### Artigo 30.º
 
-Fica vedada a entrada nas salas de jogos:
+Sem prejuízo do previsto no § 1.º, não é permitida a entrada nas salas em que se pratiquem jogos de fortuna ou azar, aos indivíduos:
 
-1. Em que se efectuar a exploração da generalidade dos jogos de fortuna ou azar:
+a) Nacionais, estrangeiros e apátridas que se encontrem ou residam em Portugal com menos de 23 anos de idade;
 
-a) Aos indivíduos de nacionalidade portuguesa com menos de 25 anos de idade, salvo se, sendo mulheres casadas, se apresentarem acompanhadas dos maridos, possuidores de cartão de acesso às salas de jogos, e aos de qualquer idade que viverem sob tutela ou curatela;
+b) Incapazes e culpados de falência fraudulenta, desde que não tenham sido reabilitados;
 
-b) Aos menores de 21 anos de outras nacionalidades, salvo tratando-se de mulheres casadas acompanhadas dos maridos, possuidores de cartão ou bilhete de ingresso nas salas de jogos;
+c) Membros das Forças Armadas e das corporações paramilitares, de qualquer nacionalidade, quando se apresentem fardados;
 
-c) Aos militares no activo e aos que estiverem na reserva prestando serviço;
+d) Membros das Forças Armadas, funcionários e agentes da administração pública central, regional e local e empregados de entidades públicas, privadas ou cooperativas, que tenham responsabilidades de cobrança ou guarda de valores;
 
-d) Aos funcionários do Estado e dos corpos administrativos e aos empregados das empresas públicas, dos organismos corporativos, de coordenação económica, de assistência e de previdência, salvo quando possuam outros rendimentos superiores aos das funções respectivas ou se encontrem na situação de licença ilimitada ou aposentados;
+e) Empregados da concessionária, quanto às salas de jogos exploradas pela respectiva entidade patronal;
 
-e) Aos despachantes das alfândegas e seus ajudantes;
+f) Condenados a pena superior a 2 anos e os que se encontrem em liberdade provisória, condicional ou submetidos a medidas de segurança;
 
-f) Às pessoas que exerçam corretagem por conta própria ou alheia;
+g) Portadores de armas, engenhos ou matérias explosivas;
 
-g) Aos agentes ou comissários que exerçam actividades no comércio ou na indústria;
+h) Que não observem os registos estabelecidos no § único do artigo 22.º
 
-h) Aos empregados comerciais, industriais e de escritório, salvo quando, por declaração da entidade patronal, se verifique não terem a responsabilidade da cobrança ou guarda de valores;
+§ 1.º Não é permitida a entrada nas salas destinadas aos jogos de bingo e em máquinas automáticas, aos indivíduos:
 
-i) Aos indivíduos em estado de embriaguez ou outro susceptível de provocar escândalo.
+a) Com menos de 18 anos de idade;
 
-2. Naquelas em que se explorem apenas máquinas automáticas, desde que não tenham comunicação com as demais salas de jogos:
+b) Que se encontrem nas condições enunciadas nas alíneas b), c) e e) a h) ao corpo do artigo.
 
-a) Aos indivíduos de qualquer nacionalidade com menos de 21 anos de idade, salvo tratando-se de mulheres casadas abrangidas pelas excepções a que aludem as alíneas a) e b) do número anterior;
+§ 2.º Podem entrar nas salas em que se pratiquem jogos de fortuna ou azar, sendo-lhes vedada a prática do jogo, directamente ou por interposta pessoa:
 
-b) Aos indivíduos em estado de embriaguez ou outro susceptível de provocar escândalo.
+a) Os titulares dos órgãos de soberania;
 
-§ 1.º As proibições a que se referem as alíneas c) a h) n.º 1, são extensivas aos cônjuges dos indivíduos nelas abrangidos.
+b) Os ministros da República para as regiões autónomas;
 
-§ 2.º Exceptuam-se da aplicação deste artigo e do anterior, podendo entrar nas salas de jogos, mas sem que lhes seja permitido jogar, o governador civil do distrito, o presidente e vice-presidente da câmara municipal do concelho onde a zona tenha a sua sede, o presidente e vogais do Conselho de Inspecção de Jogos e o pessoal do serviço de inspecção e, quando em serviço, os magistrados do Ministério Público, as autoridades e agentes policiais, os funcionários da Direcção-Geral do Turismo, do corpo diplomático português, da Inspecção-Geral de Crédito e Seguros e da Inspecção do Trabalho.
+c) Os titulares dos órgãos do Governo próprio das regiões autónomas;
 
-§ 3.º A admissão nas salas de jogos das entidades e funcionários a que se refere a segunda parte do parágrafo anterior poderá fazer-se mediante a apresentação de cartão especial, fornecido pelo Conselho de Inspecção de Jogos a requisição dos respectivos organismos, ou pela exibição do cartão de identidade ou documento passado para esse efeito pelos serviços competentes.
+d) O governador civil da área onde está situada a sala de jogo;
 
-§ 4.º Os membros dos corpos gerentes das empresas concessionárias e os directores dos casinos terão entrada nas salas de jogos da respectiva zona, mas é-lhes vedado jogar.
+e) Os presidentes da assembleia municipal e da câmara municipal em cuja área se localiza a sala de jogo.
 
-§ 5.º O Conselho de Inspecção de Jogos, sempre que haja motivo que o justifique, poderá determinar a proibição de entrada nas salas de jogos de indivíduos que, por lei, não estejam inibidos de as frequentar, designadamente a pedido de parentes ou de quem sobre os frequentadores exerça autoridade.
+§ 3.º Quando no desempenho das suas funções e mediante a exibição de documento comprovativo bastante, podem também entrar nas salas de jogos, ficando-lhes vedada a prática de jogos directamente ou por interposta pessoa e limitado o direito de permanência nas mesmas salas ao tempo necessário:
 
-§ 6.º Os funcionários do serviço de inspecção do Conselho de Inspecção de Jogos podem proibir o acesso às salas de jogos de fortuna ou azar de quaisquer indivíduos cuja presença se considere inconveniente.
+a) Os magistrados judiciais e do ministério público que exerçam funções na área judicial a que pertença o local de situação da sala de jogo, as autoridades policiais e seus agentes, os funcionários autorizados do Ministério dos Negócios Estrangeiros e da Secretaria de Estado do Turismo, os funcionários da Inspecção de Crédito do Banco de Portugal e os funcionários da Inspecção do Trabalho;
+
+b) Os membros das direcções das instituições representativas dos empregados das salas de jogos e, nas salas de jogos do respectivo casino, os delegados sindicais e membros das comissões de trabalhadores.
+
+§ 4.º O inspector-geral de jogos e os funcionários do serviço de inspecção, por sua iniciativa ou a pedido justificado da concessionária, podem proibir o acesso às salas de jogos a quaisquer indivíduos, nos termos da lei geral.
+
+§ 5.º A Inspecção-Geral de Jogos, sempre que haja motivo que o justifique ou a pedido do interessado, pode proibir a entrada nas salas de jogos, por períodos não superiores a 3 anos, a indivíduos que, por lei, não estejam inibidos de as frequentar.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 82/83 - Diário da República n.º 35/1983, Série I de 1983-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1983-310663), em vigor a partir de 1983-02-16
