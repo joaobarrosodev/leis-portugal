@@ -30,15 +30,17 @@ A Creche e Jardim Infantil Abrigo dos Pequeninos;
 
 c) Dependentes do Instituto de Obras Sociais:
 
-A Creche, Jardim Infantil e Colónia de Férias de Matosinhos;
+O Jardim-de-Infância da Póvoa de Varzim;
 
-A Creche e Jardim-de-Infância de S. Mamede de Infesta;
+O Jardim-de-Infância de Lavadores;
 
-A Creche e Jardim-de-Infância de Santo Tirso;
-
-A Colónia de Férias da Praia da Árvore;
+> Alterado pelo/a [Portaria n.º 70/80](https://diariodarepublica.pt/dr/detalhe/portaria/70-1980-678849), publicado em 1980-03-01.
 
 d) A delegação, no distrito do Porto, do Instituto de Apoio ao Retorno de Nacionais;
+
+e) A delegação no Porto do Gabinete de Inspecção do ex-Comissariado para os Desalojados.
+
+> Aditado pelo/a [Portaria n.º 70/80](https://diariodarepublica.pt/dr/detalhe/portaria/70-1980-678849), publicado em 1980-03-01.
 
 2) Integração apenas funcional:
 
@@ -49,6 +51,10 @@ O Lar de Monte dos Burgos;
 O Lar Residencial das Fontainhas;
 
 O Centro de Paralisia Cerebral do Porto.
+
+O Centro de Educação Especial do Porto.
+
+> Aditado pelo/a [Portaria n.º 70/80](https://diariodarepublica.pt/dr/detalhe/portaria/70-1980-678849), publicado em 1980-03-01.
 
 II
 
