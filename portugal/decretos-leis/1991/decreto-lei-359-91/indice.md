@@ -58,6 +58,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Expressão matemática a utilizar no cálculo da taxa anual de encargos efectiva global](anexo-i/anexo.md)
+[Anexo I — Equação de base que traduz a equivalência entre os empréstimos, por um lado, e os reembolsos e encargos, por outro](anexo-i/anexo.md)
 
 [Anexo II — Exemplos de cálculo](anexo-ii/anexo.md)
