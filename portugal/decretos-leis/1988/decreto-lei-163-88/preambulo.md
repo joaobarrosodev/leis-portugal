@@ -9,21 +9,3 @@ Torna-se imperioso reparar, portanto, sem mais delongas, a assimetria assim cria
 Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-Artigo 1.º Os mestres dos quadros dos institutos superiores de engenharia que sejam portadores de habilitação própria, conferida por curso superior ou não, e que se encontravam em exercício de funções docentes ou legalmente equiparadas à data da entrada em vigor do [Decreto-Lei n.º 94/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1982-608189), de 25 de Março, ficam abrangidos pelo regime do [Decreto-Lei n.º 319/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-1984-399788), de 26 de Setembro.
-
-Art. 2.º Enquanto não obtiverem as condições estabelecidas no [Decreto-Lei n.º 311/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1984-399655), de 26 de Setembro, para efeitos de acesso ao 1.º escalão de vencimento os mestres dos quadros dos institutos superiores de engenharia mantêm o escalão de vencimentos que lhes foi atribuído pelo n.º 2 do artigo 2.º do [Decreto-Lei n.º 133/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-1980-474086), de 17 de Maio.
-
-Art. 3.º O curso de complemento de formação a que os mestres dos quadros dos institutos superiores de engenharia se têm de submeter deve ser concluído até 31 de Dezembro de 1989.
-
-Visto e aprovado em Conselho de Ministros de 14 de Abril de 1988. - Aníbal António Cavaco Silva - Miguel José Ribeiro Cadilhe - Roberto Artur da Luz Carneiro.
-
-Promulgado em 29 de Abril de 1988.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 4 de Maio de 1988.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
