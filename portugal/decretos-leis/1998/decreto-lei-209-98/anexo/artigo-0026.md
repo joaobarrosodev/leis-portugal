@@ -10,9 +10,17 @@ c) Técnica, destinada a verificar os conhecimentos do candidato acerca do funci
 
 2 - O exame é único e, salvo a excepção prevista no n.º 1 do artigo 25.º, devem as várias provas que o compõem ser prestadas no mesmo serviço da Direcção-Geral de Viação ou centro privado de exames inicialmente indicado pelo candidato.
 
-3 - A prova prática é composta por duas partes, prestadas sequencialmente e cada uma delas eliminatória, sendo a primeira de destreza e realizada em parque de manobras e a segunda de circulação, urbana e não urbana, realizada em via pública.
+3 - A prova prática é composta por duas partes, prestadas sequencialmente e cada uma delas eliminatória, sendo a primeira de destreza e a segunda de circulação urbana e não urbana, realizadas em via pública, incluindo auto-estrada, sempre que possível.
 
-4 - Por portaria do Ministro da Administração Interna são fixados:
+4 - Por despacho, devidamente justificado, do director-geral de Viação, pode ser fixada a obrigatoriedade de realizar a prova de destreza em parque de manobras, desde que seja assegurada:
+
+a) A igualdade de acesso de todos os candidatos, independentemente da natureza pública ou privada do centro de exame requerente;
+
+b) A realização das provas em prazo não superior a 15 dias contados da data da recepção do requerimento;
+
+c) A não obrigatoriedade de o candidato se deslocar para a realização da prova para fora da área do distrito onde realiza as restantes provas.
+
+5 - Por portaria do Ministro da Administração Interna são fixados:
 
 a) Os conteúdos programáticos das provas de exame;
 
@@ -20,4 +28,6 @@ b) Os meios de avaliação, critérios de selecção e duração das provas de e
 
 c) As características dos veículos para exame.
 
-5 - Por despacho do director-geral de Viação são fixadas as características a que devem obedecer os parques de manobras, bem como a sua área, implementação e condições de aprovação.
+6 - Por despacho do director-geral de Viação são fixadas as características a que devem obedecer os parques de manobras, bem como a sua área, implementação e condições de aprovação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/lei/21-1999-534592), em vigor a partir de 1999-04-26
