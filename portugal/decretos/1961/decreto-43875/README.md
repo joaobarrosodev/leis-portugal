@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1961-08-24 | Decreto n.º 43875 |
+| 1963-08-05 | leis-portugal (ato por identificar) |
