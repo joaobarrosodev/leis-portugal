@@ -204,7 +204,7 @@
 
 [Artigo 94.º — Oposição e concurso de credores](artigo-0094.md)
 
-[Artigo 95.º — Garantia dos credores no caso de desmantelamento](artigo-0095.md)
+[Artigo 95.º — Garantia dos credores nos casos de desmantelamento e equiparados](artigo-0095.md)
 
 [Artigo 96.º — Auto de demolição ou de desmantelamento; abandono à entidade seguradora](artigo-0096.md)
 
