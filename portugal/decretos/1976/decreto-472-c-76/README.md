@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-06-15 | Decreto n.º 472-C/76 |
+| 1980-01-11 | leis-portugal (ato por identificar) |
