@@ -1,9 +1,11 @@
 ###### Artigo 1.º
 
-- 1 - São mantidos em regime de instalação os estabelecimentos de ensino superior constantes do mapa I anexo ao presente diploma.
+1 - São mantidos em regime de instalação os estabelecimentos de ensino superior constantes do mapa I anexo ao presente diploma.
 
 2 - O período de instalação dos estabelecimentos a que se refere o número anterior tem a duração fixada pelos diplomas que procederam à sua criação e legislação complementar.
 
-3 - No caso dos estabelecimentos de ensino que tenham atingido, ou venham a atingir no corrente ano, o termo daquele período, o regime de instalação cessará no final de 1986.
+3 - O termo do período de instalação dos estabelecimentos referidos pode ser diferido ou antecipado, em função da respectiva evolução, mediante despacho conjunto dos Ministros das Finanças e da Educação.
 
 4 - O período de instalação conta-se, para efeitos do presente diploma, a partir da posse das respectivas comissões instaladoras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 419/87 - Diário da República n.º 300/1987, 9º Suplemento, Série I de 1987-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1987-406102), em vigor a partir de 1988-01-01
