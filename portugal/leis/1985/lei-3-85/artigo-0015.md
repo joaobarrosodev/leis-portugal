@@ -1,15 +1,13 @@
 ###### Artigo 15.º — (Deslocações)
 
-1 - No exercício das suas funções, ou por causa delas, os Deputados têm direito à utilização dos transportes colectivos, públicos e privados, em todo o País, mediante a exibição do cartão especial de identificação referido na alínea d) do n.º 1 do artigo 14.º
+1 - No exercício das suas funções, ou por causa delas, os deputados têm direito a subsídios de transporte e ajudas de custo correspondentes.
 
-2 - As empresas fornecedoras dos transportes referidos no número anterior serão reembolsadas dos respectivos custos mediante apresentação, nos serviços competentes da Assembleia da República, do necessário documento comprovativo, do qual constarão, nomeadamente, o nome e a assinatura do Deputado, a data e o percurso efectuado, ou, no caso dos transportes colectivos urbanos da área de Lisboa, mediante a apresentação da prova de emissão de passe a favor do Deputado.
+2 - Os princípios gerais a que obedecem os subsídios de transporte e ajudas de custo são fixados por deliberação da Assembleia.
 
-3 - Aos Deputados eleitos pelos círculos do continente ou pelos círculos dos emigrantes só será permitida a utilização de transportes colectivos para as Regiões Autónomas dos Açores e da Madeira uma vez por ano.
+3 - Quando em missão oficial ao estrangeiro, os deputados terão direito a um seguro de vida, de valor a fixar pelo Conselho de Administração da Assembleia da República.
 
-4 - Os Deputados não residentes nos concelhos de Lisboa, Oeiras, Amadora, Cascais, Loures, Sintra, Vila Franca de Xira, Almada, Seixal e Barreiro que se façam transportar em automóvel próprio entre Lisboa e a sua residência ou o círculo por que tiverem sido eleitos, e volta, têm direito ao reembolso das correspondentes despesas, segundo o regime aplicável aos funcionários públicos, uma vez por semana, por razões de trabalhos parlamentares.
+4 - A Assembleia da República poderá estabelecer, mediante parecer favorável do Conselho de Administração, um seguro que cubra os riscos de deslocação dos deputados no País ou os que decorrem de missões ao estrangeiro.
 
-5 - Os Deputados residentes nos concelhos referidos no número anterior, com excepção do de Lisboa, quando se façam transportar em automóvel próprio entre a sua residência e a Assembleia da República têm direito ao reembolso das correspondentes despesas segundo regime análogo ao dos funcionários públicos, mas tendo em conta os quilómetros efectivamente percorridos.
+5 - A Assembleia da República poderá satisfazer os encargos de assistência médica de emergência aos deputados, quando em viagem oficial ou considerada de interesse parlamentar pela Conferência dos Representantes dos Grupos Parlamentares.
 
-6 - Os Deputados eleitos pelos círculos dos emigrantes têm direito à requisição oficial de transporte colectivo até 3 vezes por sessão legislativa para se deslocarem aos círculos por que tiverem sido eleitos.
-
-7 - Para efeitos de deslocação ao estrangeiro em missão da Assembleia da República, a aquisição da moeda estrangeira ou de divisas proceder-se-á mediante requisição dos serviços competentes da Assembleia, não carecendo de autorização do Ministério das Finanças.
+> Alterado pelo/a [Lei n.º 94/89](https://diariodarepublica.pt/dr/detalhe/lei/94-1989-330437), publicado em 1989-11-29.
