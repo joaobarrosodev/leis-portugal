@@ -30,7 +30,9 @@ a) Docentes de escolas superiores de enfermagem - 10%;
 
 b) Enfermeiros de serviços prestadores de cuidados do Ministério da Saúde - 65%;
 
-c) Enfermeiros da Região Autónoma dos Açores - 10%;
+c) Enfermeiros provenientes da área da prestação directa de cuidados de estabelecimentos de saúde pertencentes a outros ministérios: 10%;
+
+> Alterado pelo/a [Portaria n.º 1455/95](https://diariodarepublica.pt/dr/detalhe/portaria/1455-1995-631804), publicado em 1995-12-07.
 
 d) Enfermeiros de outros serviços dependentes do Ministério da Saúde - 10%;
 
