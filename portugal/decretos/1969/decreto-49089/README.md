@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-27 | Decreto n.º 49089 |
+| 1975-02-19 | leis-portugal (ato por identificar) |
