@@ -12,4 +12,6 @@ O Primeiro-Ministro, Aníbal António Cavaco Silva.
 
 (ver documento original)
 
+> Alterado pelo/a [Portaria n.º 1139/90 - Diário da República n.º 266/1990, Série I de 1990-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/1139-1990-564426), em vigor a partir de 1990-11-22
+
 > Alterado pelo/a [Portaria n.º 852/89 - Diário da República n.º 225/1989, Série I de 1989-09-29](https://diariodarepublica.pt/dr/detalhe/portaria/852-1989-548453), em vigor a partir de 1989-10-04
