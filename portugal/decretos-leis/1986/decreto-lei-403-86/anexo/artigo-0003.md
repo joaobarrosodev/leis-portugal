@@ -2,7 +2,7 @@
 
 Estão sujeitos a registo os seguintes factos relativos às sociedades comerciais e sociedades civis sob forma comercial:
 
-a) O contrato da sociedade;
+a) O contrato de sociedade;
 
 b) A deliberação da assembleia geral, nos casos em que a lei a exige, para aquisição de bens pela sociedade;
 
@@ -41,3 +41,5 @@ s) O encerramento da liquidação ou o regresso à actividade da sociedade;
 t) A deliberação de manutenção do domínio total de uma sociedade por outra, em relação de grupo, bem como o termo dessa situação;
 
 u) O contrato de subordinação, suas modificações e seu termo.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 26/1987, 1º Suplemento, Série I de 1987-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-460388), em vigor a partir de 1987-02-05

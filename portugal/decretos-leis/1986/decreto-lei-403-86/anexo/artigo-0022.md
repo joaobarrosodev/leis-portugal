@@ -8,7 +8,7 @@ b) Quando tiver sido feito com base em títulos insuficientes para a prova legal
 
 c) Quando enfermar de omissões ou inexactidões de que resulte incerteza acerca dos sujeitos ou do objecto da relação jurídica a que o facto registado se refere;
 
-d) Quando tiver sido assinado por pessoa sem competência funcional, salvo o diposto no n.º 2 do artigo 369.º do Código Civil;
+d) Quando tiver sido assinado por pessoa sem competência funcional, salvo o disposto no n.º 2 do artigo 369.º do Código Civil;
 
 e) Quando tiver sido lavrado sem apresentação prévia ou com violação das regras do trato sucessivo.
 
@@ -17,3 +17,5 @@ e) Quando tiver sido lavrado sem apresentação prévia ou com violação das re
 3 - A nulidade do registo só pode, porém, ser invocada depois de declarada por decisão judicial com trânsito em julgado.
 
 4 - A declaração de nulidade do registo não prejudica os direitos adquiridos a título oneroso por terceiro de boa fé, se o registo dos correspondentes factos for anterior ao registo da acção de nulidade.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 26/1987, 1º Suplemento, Série I de 1987-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-460388), em vigor a partir de 1987-02-05

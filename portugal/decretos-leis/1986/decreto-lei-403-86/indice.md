@@ -16,6 +16,8 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DO REGISTO COMERCIAL
 
 ### Capítulo I — Objecto, efeitos e vícios do registo
@@ -78,13 +80,13 @@
 
 ### Capítulo III — Processo de registo
 
-[Artigo 28.º — Princípios da instância](anexo/artigo-0028.md)
+[Artigo 28.º — Princípio da instância](anexo/artigo-0028.md)
 
 [Artigo 29.º — Legitimidade](anexo/artigo-0029.md)
 
 [Artigo 30.º — Representação](anexo/artigo-0030.md)
 
-[Artigo 31.º — Princípios do trato sucessivo](anexo/artigo-0031.md)
+[Artigo 31.º — Princípio do trato sucessivo](anexo/artigo-0031.md)
 
 [Artigo 32.º — Prova documental](anexo/artigo-0032.md)
 
@@ -190,21 +192,21 @@
 
 [Artigo 80.º — Suprimento em caso de arresto penhora ou apreensão](anexo/artigo-0080.md)
 
-[Artigo 82.º — Desconformidade com o título](anexo/artigo-0082.md)
-
 [Artigo 81.º — Rectificação](anexo/artigo-0081.md)
 
-[Artigo 84.º — Registos indevidamente lavrados](anexo/artigo-0084.md)
+[Artigo 82.º — Desconformidade com o título](anexo/artigo-0082.md)
 
 [Artigo 83.º — Deficiências dos títulos](anexo/artigo-0083.md)
+
+[Artigo 84.º — Registos indevidamente lavrados](anexo/artigo-0084.md)
 
 [Artigo 85.º — Efeitos da rectificação](anexo/artigo-0085.md)
 
 [Artigo 86.º — Forma de consentimento](anexo/artigo-0086.md)
 
-[Artigo 88.º — Rectificação judicial](anexo/artigo-0088.md)
-
 [Artigo 87.º — Rectificação em conferência](anexo/artigo-0087.md)
+
+[Artigo 88.º — Rectificação judicial](anexo/artigo-0088.md)
 
 [Artigo 89.º — Petição e remessa a juízo](anexo/artigo-0089.md)
 

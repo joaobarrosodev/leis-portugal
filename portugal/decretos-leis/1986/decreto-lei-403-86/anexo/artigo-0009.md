@@ -14,7 +14,7 @@ e) As acções de declaração de nulidade ou anulação de deliberações socia
 
 f) As acções de reforma, declaração de nulidade ou anulação de um registo ou do seu cancelamento;
 
-g) As decisões finais, com trânsito em jugado, proferidas nas acções e procedimentos cautelares referidos nas alíneas anteriores;
+g) As decisões finais, com trânsito em julgado, proferidas nas acções e procedimentos cautelares referidos nas alíneas anteriores;
 
 h) As acções especiais de recuperação da empresa e protecção dos credores;
 
@@ -23,3 +23,5 @@ i) As deliberações das assembleias de credores de sociedades, cooperativas e a
 j) As sentenças declaratórias da falência de comerciantes individuais e de sociedades comerciais, bem como da insolvência de cooperativas, de agrupamentos complementares de empresas e de agrupamentos europeus de interesse económico e o seu trânsito em julgado;
 
 l) Os despachos, com trânsito em julgado, do levantamento da inibição e reabilitação do falido ou insolvente.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 26/1987, 1º Suplemento, Série I de 1987-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-460388), em vigor a partir de 1987-02-05
