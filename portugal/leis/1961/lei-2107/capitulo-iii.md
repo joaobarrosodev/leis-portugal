@@ -38,10 +38,10 @@ BASE X
 
 BASE XI
 
-1. As câmaras municipais devem submeter à aprovação do Ministério das Obras Públicas, no prazo de 90 dias a contar da data da comunicação pelo Ministério da Educação Nacional dos programas parciais fixados para a realização do Plano, a localização para as construções escolares abrangidas por esses programas.
+1. As câmaras municipais devem submeter à aprovação do Ministério das Obras Públicas, no prazo de noventa dias, a contar da data da comunicação dos programas parciais fixados para a realização do Plano, a localização para as construções escolares abrangidas por esses programas.
 
-2. Os terrenos para as construções escolares a executar pelo Ministério das Obras Públicas devem ser postos à disposição da Delegação para as Obras de Construção de Escolas Primárias no prazo máximo de 180 dias a partir da data em que for comunicada a aprovação a que se refere o número anterior.
+2. Os terrenos para as construções escolares a executar pelo Ministério das Obras Públicas serão adquiridos ou expropriados pelas câmaras municipais, que para o efeito deverão ser habilitadas pela Direcção-Geral das Construções Escolares com a totalidade das quantias necessárias.
 
-3. Findo o prazo fixado no n.º 2, o Ministro das Obras Públicas poderá determinar que a Delegação adquira ou exproprie terrenos pelas dotações orçamentais consignadas às obras do Plano, debitando às câmaras municipais as importâncias que tiver despendido.
+3. Os terrenos deverão ser postos à disposição da Direcção-Geral das Construção Escolares no prazo máximo de cento e oitenta dias, a partir da data em que for comunicada a aprovação a que se refere o n.º 1.
 
-O reembolso far-se-á por uma só vez e na forma estabelecida pela base VI, sem dependência do limite da importância da anuidade a que se refere o n.º 2 da base V.
+> Alterado pelo/a [Decreto-Lei n.º 487/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/487-1971-631263), publicado em 1971-11-09.
