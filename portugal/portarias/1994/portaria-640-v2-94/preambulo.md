@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Odeleite, município de Castro Marim, com uma área de 1433 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Odeleite, município de Castro Marim, com a área de 1287,40 ha.
+
+> Alterado pelo/a [Portaria n.º 862/97](https://diariodarepublica.pt/dr/detalhe/portaria/862-1997-644497), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 862/97](https://diariodarepublica.pt/dr/detalhe/portaria/862-1997-644497), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caçadores e Pescadores das Furnazinhas (registo no Instituto Florestal n.º 5.884.91), com sede em Castro Marim, a zona de caça associativa das Furnazinhas (processo n.º 1677 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 13 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/162b03/00650065.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48014801.pdf)
