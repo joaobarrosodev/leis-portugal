@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1967-05-31 | Decreto n.º 47739 |
+| 1971-05-13 | Decreto-Lei n.º 202/71 |

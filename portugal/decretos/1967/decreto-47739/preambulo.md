@@ -60,13 +60,17 @@ Art. 9.º Para efeitos de compra de algodão-caroço nos mercados e fixação da
 
 Art. 10.º No prazo de 30 dias a contar da publicação da portaria a que alude o artigo 6.º deste Regulamento, os comerciantes de algodão inscritos devem apresentar ao instituto do algodão proposta, em carta lacrada, indicando quais os mercados a que desejam concorrer, bem como os preços que se propõem pagar por unidade de peso de cada qualidade de algodão-caroço. As propostas serão abertas em acto público no trigésimo dia, na sede do instituto.
 
-§ 1.º Havendo nos mesmos mercados mais de um comerciante interessado na compra do algodão-caroço, será dada preferência àquele cujo preço médio, com base em 90 por cento de algodão de 1.ª e 10 por cento de algodão de 2.ª, for mais elevado.
+§ 1.º Havendo nos mesmos mercados mais de um comerciante interessado na compra do algodão-caroço, será dada preferência àquele cujo preço médio ponderado para as diferentes qualidades de algodão-caroço, estabelecidas nos termos do artigo 3.º do presente diploma, for mais elevado.
+
+> Alterado pelo/a [Decreto-Lei n.º 202/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-1971-644532), publicado em 1971-05-13.
 
 § 2.º Não havendo diferença no preço inicialmente oferecido pelos comerciantes compradores do algodão, serão estes convidados a apresentar, no prazo máximo de quinze dias, novas propostas, dirigidas ao director do instituto do algodão, com os novos preços que se propõem pagar.
 
 Se continuar a não haver diferença de preço nesta segunda proposta, o governador da província, ouvido o instituto do algodão, decidirá como for mais conveniente.
 
-§ 3.º Os preços oferecidos pelo algodão-caroço de 2.ª não poderão exceder 90 por cento do preço oferecido pelo algodão-caroço de 1.ª
+§ 3.º Os preços oferecidos pelo algodão-caroço de cada uma das qualidades não poderá exceder 90 por cento do preço oferecido pelo algodão-caroço da qualidade imediatamente superior.
+
+> Alterado pelo/a [Decreto-Lei n.º 202/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-1971-644532), publicado em 1971-05-13.
 
 Art. 11.º Das propostas de compra do algodão-caroço nos mercados deverá constar:
 
