@@ -22,13 +22,19 @@ b) Comprovem, documentalmente e por meio de currículo, experiência prática de
 
 5.º Para efeitos de início de actividade, o requisito de capacidade financeira consiste num capital social mínimo de 50 milhões de escudos.
 
-6.º Durante o exercício da actividade transportadora, as empresas devem ainda dispor de capitais próprios de montante igual ou superior a 600000$00 por cada veículo licenciado ou 30000$00 por lugar sentado dos veículos utilizados pela empresa.
+6.º Durante o exercício da actividade transportadora, as empresas devem ainda dispor de capitais próprios de montante igual ou superior a 600000$00 por cada veículo licenciado ou igual ou superior a 30000$00 por cada lugar sentado.
 
-7.º O requisito de capacidade financeira previsto no número anterior poderá ser substituído por garantia bancária.
+> Alterado pelo/a [Portaria n.º 1129/93](https://diariodarepublica.pt/dr/detalhe/portaria/1129-1993-666165), publicado em 1993-11-03.
+
+7.º A comprovação do disposto no número anterior deverá ser feita por meio de balanço apresentado na repartição de finanças competente para efeitos do imposto sobre o rendimento das pessoas colectivas (IRC) ou, em alternativa, por meio de garantia bancária.
+
+> Alterado pelo/a [Portaria n.º 1129/93](https://diariodarepublica.pt/dr/detalhe/portaria/1129-1993-666165), publicado em 1993-11-03.
 
 8.º A comprovação do disposto no n.º 5.º deverá ser feita por certidão de registo comercial donde conste o respectivo capital social.
 
-9.º A comprovação do disposto no n.º 6.º deverá ser feita por meio de balanço, apresentado na repartição de finanças competente, para efeitos do imposto sobre o rendimento de pessoas colectivas (IRC).
+9.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 1129/93](https://diariodarepublica.pt/dr/detalhe/portaria/1129-1993-666165), publicado em 1993-11-03.
 
 Ministério das Obras Públicas, Transportes e Comunicações.
 
