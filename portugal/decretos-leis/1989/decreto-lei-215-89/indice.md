@@ -130,7 +130,7 @@
 
 [Artigo 33.º — Zona Franca da Madeira e Zona Franca da ilha de Santa Maria](anexo/artigo-0033.md)
 
-[Artigo 34.º — Regime especial da Zona Franca da Madeira](anexo/artigo-0034.md)
+[Artigo 34.º — Regime especial aplicável às entidades licenciadas na zona franca da Madeira a partir de 1 de Janeiro de 2003](anexo/artigo-0034.md)
 
 ### Capítulo V — Benefícios fiscais em razão de relações internacionais
 
@@ -215,5 +215,7 @@
 [Artigo 64.º — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0064.md)
 
 [Artigo 65.º — Prédios situados nas áreas de localização empresarial (ALE)](anexo/artigo-0065.md)
+
+[Artigo 66.º — Dedução à colecta do IRS de IVA suportado](anexo/artigo-0066.md)
 
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
