@@ -1,0 +1,3 @@
+###### Artigo 35.º — Carências de meios de acompanhamento
+
+Nos casos em que por carência dos meios existentes, nomeadamente por impossibilidade de designação do delegado de grupo, subgrupo, disciplina ou especialidade, ou do seu substituto, não for viável proporcionar ao docente em profissionalização acompanhamento eficaz no 2.º ano de formação, no âmbito da escola, os conselhos pedagógicos solicitarão recursos ao círculo de formação em que se integram os respectivos estabelecimentos de ensino, devendo a direcção regional de educação respectiva promover as medidas necessárias para a sua concretização.
