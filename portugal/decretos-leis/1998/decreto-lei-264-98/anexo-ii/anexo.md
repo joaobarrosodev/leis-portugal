@@ -26,42 +26,8 @@ Notas:
 
 O texto completo das notas figura no preâmbulo do anexo I do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas, aprovado pela Portaria n.º 732-A/96, de 11 de Dezembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 330-A/98, de 2 de Novembro.
 
-1 - Substâncias cancerígenas
+(ver quadros no documento original)
 
-Categoria 1
-
-(ver quadro no documento original)
-
-2 - Substâncias mutagénicas
-
-Categoria 2
-
-(ver quadro no documento original)
-
-3 - Substâncias tóxicas para a reprodução
-
-Categoria 1
-
-(ver quadro no documento original)
-
-Categoria 2
-
-(ver quadro no documento original)
-
-4 - Creosoto
-
-(ver quadro no documento original)
-
-5 - Solventes clorados
-
-(ver quadro no documento original)
-
-6 - Hexacloroetano
-
-(ver quadro no documento original)
-
-7 - Substâncias ou preparações líquidas perigosas usadas em objectos decorativos, máscaras, partidas e jogos
-
-(ver quadro no documento original)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 256/2000 - Diário da República n.º 240/2000, Série I-A de 2000-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-2000-532459), em vigor a partir de 2000-10-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 446/99 - Diário da República n.º 256/1999, Série I-A de 1999-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1999-694176), em vigor a partir de 1999-11-04
