@@ -4,7 +4,7 @@
 
 a) Praticou crimes contra a paz, crimes de guerra ou crimes contra a humanidade, nos termos dos instrumentos internacionais que estabelecem disposições relativas a estes crimes;
 
-b) Praticou crime grave de direito comum;
+b) Praticou crime grave;
 
 c) Praticou actos contrários aos objectivos e princípios das Nações unidas enunciados no preâmbulo e nos artigos 1.º e 2.º da Carta das Nações unidas;
 

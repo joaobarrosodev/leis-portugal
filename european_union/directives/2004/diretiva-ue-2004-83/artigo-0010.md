@@ -8,7 +8,7 @@ b) A noção de religião abrange, designadamente, o facto de se ter convicçõe
 
 c) A noção de nacionalidade não se limita à cidadania ou à sua ausência, mas abrange também, designadamente, a pertença a um grupo determinado pela sua identidade cultural, étnica ou linguística, pelas suas origens geográficas ou políticas comuns ou pela sua relação com a população de outro Estado;
 
-d) Um grupo é considerado um grupo social específico nos casos concretos em que: — os membros desse grupo partilham de uma característica inata ou de uma história comum que não pode ser alterada, ou partilham de uma característica ou crença considerada tão fundamental para a identidade ou consciência dos membros do grupo que não se pode exigir que a ela renunciem, e — esse grupo tem uma identidade distinta no país em questão, porque é encarado como diferente pela sociedade que o rodeia. Dependendo das circunstâncias no país de origem, um grupo social específico poderá incluir um grupo baseado numa característica comum de orientação sexual. A orientação sexual não pode ser entendida como incluindo actos considerados criminosos segundo o direito nacional dos Estados-Membros. Poderão ser tidos em consideração os aspectos relacionados com o género, embora este por si só não deva criar uma presunção para a aplicabilidade do presente artigo;
+d) Um grupo é considerado um grupo social específico nos casos concretos em que:
 
 — os membros desse grupo partilham de uma característica inata ou de uma história comum que não pode ser alterada, ou partilham de uma característica ou crença considerada tão fundamental para a identidade ou consciência dos membros do grupo que não se pode exigir que a ela renunciem, e
 

@@ -6,15 +6,13 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, a alínea c) do ponto 1, a alínea a) do ponto 2 e a alínea a) do ponto 3 do seu artigo 63.º,
 
-Tendo em conta a proposta da Comissão [([^1])](http://publications.europa.eu/resource/cellar/c22317ec-43eb-4f6a-955a-c1da055c9913.0010.03/DOC_1#ntr1-L_2004304PT.01001201-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f41a90e4-e969-4696-b232-24e53c2b08f1.0007.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu [([^2])](http://publications.europa.eu/resource/cellar/c22317ec-43eb-4f6a-955a-c1da055c9913.0010.03/DOC_1#ntr2-L_2004304PT.01001201-E0003),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/f41a90e4-e969-4696-b232-24e53c2b08f1.0007.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^3])](http://publications.europa.eu/resource/cellar/c22317ec-43eb-4f6a-955a-c1da055c9913.0010.03/DOC_1#ntr3-L_2004304PT.01001201-E0005),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^3^](http://publications.europa.eu/resource/cellar/f41a90e4-e969-4696-b232-24e53c2b08f1.0007.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité das Regiões [([^4])](http://publications.europa.eu/resource/cellar/c22317ec-43eb-4f6a-955a-c1da055c9913.0010.03/DOC_1#ntr4-L_2004304PT.01001201-E0007),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/f41a90e4-e969-4696-b232-24e53c2b08f1.0007.03/DOC_1#E0004)),
 
 (1) Uma política comum de asilo, que inclua um sistema comum europeu de asilo, faz parte integrante do objectivo da União Europeia de estabelecer progressivamente um espaço de liberdade, de segurança e de justiça aberto às pessoas que, obrigadas pelas circunstâncias, procuram legitimamente protecção na Comunidade.
 
