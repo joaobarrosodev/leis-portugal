@@ -1,3 +1,5 @@
 ###### Artigo 32.º — Transição de pessoal
 
-O pessoal do quadro anterior da DGP e o pessoal dos extintos IPCP, GEPP e IGP transita para o quadro a que se refere o artigo 18.º deste diploma, nos termos da lei geral.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 12/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1997-382200), publicado em 1997-05-02.

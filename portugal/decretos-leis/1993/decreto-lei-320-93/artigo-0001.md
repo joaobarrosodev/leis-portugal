@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-A Direcção-Geral das Pescas, abreviadamente designada por DGP, é um serviço operativo do Ministério do Mar dotado de autonomia administrativa.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 12/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1997-382200), publicado em 1997-05-02.

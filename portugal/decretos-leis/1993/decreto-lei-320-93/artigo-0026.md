@@ -1,19 +1,5 @@
 ###### Artigo 26.º — Princípios e instrumentos de gestão
 
-1 - A DGP deve observar na sua gestão os seguintes princípios:
+(Revogado.)
 
-a) Gestão por objectivos;
-
-b) Controlo interno de gestão;
-
-c) Informação permanente da evolução financeira.
-
-2 - Na previsão e controlo utilizar-se-ão os seguintes instrumentos:
-
-a) Plano de actividades anual;
-
-b) Orçamento anual;
-
-c) Relatório anual de gestão;
-
-d) Conta.
+> Revogado pelo/a [Decreto Regulamentar n.º 12/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1997-382200), publicado em 1997-05-02.

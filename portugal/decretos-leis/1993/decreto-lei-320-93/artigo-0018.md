@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Quadro de pessoal
 
-1 - O quadro de pessoal da DGP é aprovado por portaria conjunta dos Ministros das Finanças e do Mar.
+(Revogado.)
 
-2 - Do quadro a que se refere o número anterior consta a dotação de pessoal a afectar às administrações marítimas, nos termos e condições definidos na respectiva lei orgânica.
+> Revogado pelo/a [Decreto Regulamentar n.º 12/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1997-382200), publicado em 1997-05-02.
