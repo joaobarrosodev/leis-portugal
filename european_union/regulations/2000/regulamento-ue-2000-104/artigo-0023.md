@@ -22,17 +22,17 @@ O montante da ajuda não pode exceder o montante das despesas técnicas e financ
 
 4. Os métodos de transformação a que se refere o presente artigo são:
 
-a) - a congelação,
+— a congelação,
 
-- a salga,
+— a salga,
 
-- a secagem,
+— a secagem,
 
-- a colocação em escabeche,
+— a colocação em escabeche,
 
-e, quando aplicável,
+— e, quando aplicável,
 
-- a cozedura e a pasteurização;
+— a cozedura e a pasteurização;
 
 b) O corte em filetes ou em pedaços e, se adequado, o descabeçamento, quando estas operações forem acompanhadas de um dos processos enunciados na alínea a).
 

@@ -4,9 +4,9 @@
 
 a) A estratégia de comercialização a aplicar pela organização para adaptar o volume e a qualidade da oferta às exigências do mercado;
 
-b) - Um plano de captura para as espécies dos anexos I e IV, em especial para as que sejam objecto de quotas de captura, desde que essas espécies constituam uma parte significativa dos desembarques dos seus membros,
+— Um plano de captura para as espécies dos anexos I e IV, em especial para as que sejam objecto de quotas de captura, desde que essas espécies constituam uma parte significativa dos desembarques dos seus membros,
 
-- um plano de produção para as espécies do anexo V;
+— um plano de produção para as espécies do anexo V;
 
 c) Medidas preventivas especiais de adaptação da oferta para as espécies cuja comercialização enfrente tradicionalmente dificuldades no decurso da campanha de pesca;
 
@@ -24,11 +24,11 @@ a) Caso uma organização de produtores tenha omitido estabelecer um programa op
 
 b) Se uma organização de produtores não tiver aplicado as medidas previstas no seu programa operacional, na campanha de pesca em questão,
 
-- no primeiro caso de não implementação, ser-lhe-á concedida apenas 75 % da ajuda financeira prevista para operações de intervenção executadas ao abrigo do título IV,
+— no primeiro caso de não implementação, ser-lhe-á concedida apenas 75 % da ajuda financeira prevista para operações de intervenção executadas ao abrigo do título IV,
 
-- no segundo caso, ser-lhe-á concedida apenas 50 % da referida ajuda financeira, e
+— no segundo caso, ser-lhe-á concedida apenas 50 % da referida ajuda financeira, e
 
-- após o segundo caso, não lhe será concedida nenhuma das referidas ajudas financeiras.
+— após o segundo caso, não lhe será concedida nenhuma das referidas ajudas financeiras.
 
 As sanções previstas nas alíneas a) e b) não serão aplicáveis até 1 de Janeiro de 2002.
 

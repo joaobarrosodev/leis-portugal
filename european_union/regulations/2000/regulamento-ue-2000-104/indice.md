@@ -128,22 +128,18 @@
 
 [Artigo 43.º](artigo-0043.md)
 
-## ANEXO I — >POSIÇÃO NUMA TABELA>
+[ANEXO I](anexo-i/anexo.md)
 
-## ANEXO II — >POSIÇÃO NUMA TABELA>
+[ANEXO II](anexo-ii/anexo.md)
 
-## ANEXO III — >POSIÇÃO NUMA TABELA>
+[ANEXO III](anexo-iii/anexo.md)
 
-## ANEXO IV — >POSIÇÃO NUMA TABELA>
+[ANEXO IV](anexo-iv/anexo.md)
 
-## ANEXO V — Produtos vivos, frescos ou refrigerados
-
->POSIÇÃO NUMA TABELA>
+[ANEXO V — Produtos vivos, frescos ou refrigerados](anexo-v/anexo.md)
 
 [ANEXO VI — Medidas de suspensão dos direitos da pauta aduaneira comum referidas no artigo 28.o](anexo-vi/anexo.md)
 
 [ANEXO VII — A. Método de cálculo da indemnização no n.o 2, alínea a), do artigo 10.o](anexo-vii/anexo.md)
 
-## ANEXO VIII — Quadro de correspondências
-
->POSIÇÃO NUMA TABELA>
+[ANEXO VIII — Quadro de correspondências](anexo-viii/anexo.md)

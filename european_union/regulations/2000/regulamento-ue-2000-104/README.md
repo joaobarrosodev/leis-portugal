@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-01-21 | Regulamento (CE) n.o 104/2000 do Conselho, de 17 de Dezembro de 1999 |
+| 2004-05-01 | leis-portugal (ato por identificar) |

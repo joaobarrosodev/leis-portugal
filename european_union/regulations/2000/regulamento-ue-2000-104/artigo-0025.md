@@ -16,7 +16,7 @@ a) Tenham sido pescados, congelados a bordo e desembarcados na Comunidade por um
 
 b) Sejam armazenados durante um período mínimo e reintroduzidos no mercado comunitário,
 
-até ao limite de 15 % das quantidades anuais dos produtos em causa colocados à venda pela organização de produtores.
+4. até ao limite de 15 % das quantidades anuais dos produtos em causa colocados à venda pela organização de produtores.
 
 5. O montante da ajuda à armazenagem privada não pode exceder a soma das despesas técnicas e dos juros durante um período máximo de três meses. Esse montante é fixado mensalmente de forma degressiva.
 
