@@ -38,15 +38,17 @@
 
 [ARTIGO 15.º — (Repartição de Aprovisionamento e Património)](artigo-0015.md)
 
+[Artigo 15.º-A — Direcção de Serviços Técnicos](artigo-0015-a.md)
+
+[Artigo 15.º-B](artigo-0015-b.md)
+
+[Divisão de Contra-Ordenações](divisao-de-contra-ordenacoes.md)
+
 [ARTIGO 16.º — (Divisão de Gestão Financeira)](artigo-0016.md)
 
 [ARTIGO 17.º — (Repartição de Contabilidade)](artigo-0017.md)
 
 [ARTIGO 18.º — (Tesouraria)](artigo-0018.md)
-
-[ARTIGO 19.º — (Divisão de Organização, Informática e Gestão de Pessoal)](artigo-0019.md)
-
-[ARTIGO 20.º — (Centro de Relações Públicas e Documentação)](artigo-0020.md)
 
 [ARTIGO 21.º — (Serviço de Fiscalização)](artigo-0021.md)
 
