@@ -1,0 +1,23 @@
+###### Artigo 1.º
+
+Os artigos 1.º e 2.º do Decreto-Lei n.º 104/80, de 10 de Maio, passam a ter a seguinte redacção:
+
+Artigo 1.º O Gabinete de Gestão Financeira do Ministério da Justiça é o órgão do mesmo Ministério ao qual, na dependência do Ministro e com a fiscalização de um conselho administrativo, cabe administrar as receitas do Cofre Geral dos Tribunais, do Cofre Geral dos Conservadores, Notários e Funcionários de Justiça e dos Serviços Sociais do Ministério da Justiça, além das outras receitas próprias dos serviços.
+
+Art. 2.º São atribuições do Gabinete referido no artigo anterior, designadamente:
+
+a) Arrecadar e administrar as receitas do Cofre Geral dos Tribunais, do Cofre dos Conservadores, Notários e Funcionários de Justiça, dos Serviços Sociais do Ministério da justiça e ainda, por integração no Cofre Geral dos Tribunais, as receitas próprias dos serviços dependentes do Ministério da Justiça, podendo expedir para as entidades responsáveis pela cobrança das receitas e pagamento dos encargos, sob a orientação do Ministro, as instruções adequadas à boa execução dessas actividades;
+
+b) ...
+
+c) ...
+
+d) ...
+
+e) ...
+
+f) ...
+
+g) ...
+
+h) Autorizar e promover obras urgentes de conservação ou remodelação dos móveis e imóveis afectos aos serviços dependentes do Ministério da Justiça, com a limitação de custos que o Ministro fixar e sob a orientação deste.
