@@ -1,0 +1,3 @@
+###### Artigo 47.o — Lista de mercados regulamentados
+
+Cada Estado-Membro deve elaborar uma lista dos mercados regulamentados relativamente aos quais constitui o Estado-Membro de origem e transmiti-la aos demais Estados-Membros e à Comissão. Deve ser feita uma comunicação semelhante relativamente a qualquer alteração verificada nessa lista. A Comissão deve publicar uma lista de todos os mercados regulamentados no *Jornal Oficial da União Europeia* e actualizá-la pelo menos uma vez por ano. A Comissão também deve publicar e actualizar a lista no seu sítio *web*, sempre que os Estados-Membros comunicarem alterações às listas respectivas.

@@ -1,0 +1,3 @@
+###### Artigo 69.º — Revogação da Directiva 93/22/CEE
+
+A Directiva 93/22/CEE é revogada com efeitos a partir de[**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29) 30 de Abril de 2006**◄** [**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29) ([^36^](http://publications.europa.eu/resource/cellar/cd47bdad-2304-44ce-a1fd-76c4621edea4.0010.03/DOC_1#E0039))**◄**. Todas as remissões para a Directiva 93/22/CEE devem ser entendidas como remissões para a presente directiva. As remissões para os termos definidos na Directiva 93/22/CEE ou para os artigos desta, devem ser entendidas como remissões para o termo equivalente definido na presente directiva, ou para os seus artigos.
