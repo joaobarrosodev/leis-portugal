@@ -10,6 +10,8 @@
 
 5 - A avaliação individual é sempre fundamentada e deve estar subordinada a juízos de valor precisos e objectivos, de modo a evitar julgamentos preconcebidos, sejam ou não favoráveis.
 
-6 - A avaliação individual desfavorável é obrigatoriamente comunicada ao interessado e a favorável é-lhe comunicada quando ele a requerer.
+6 - A avaliação individual é obrigatoriamente comunicada ao interessado.
 
 7 - A avaliação individual é condicionada pela forma de prestação de serviço militar efectivo, categoria e especificidades dos ramos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

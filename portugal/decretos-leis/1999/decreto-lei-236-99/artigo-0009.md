@@ -1,5 +1,15 @@
 ###### Artigo 9.º
 
-1 - Quando da aplicação das alíneas a) e b) do n.º 1 do artigo 160.º do Estatuto resultar, para os militares que ingressaram nas Forças Armadas em data anterior a 1 de Janeiro de 1990, um montante da pensão de reforma ilíquida inferior à remuneração da reserva, líquida do desconto para a Caixa Geral de Aposentações, a que teriam direito caso a passagem à situação de reforma se verificasse na idade limite estabelecida para o regime geral da função pública, ser-lhes-á abonado, a título de complemento de pensão, o diferencial verificado.
+1 - Quando da aplicação das alíneas a) e b) do n.º 1 do artigo 160.º do Estatuto resultar, para os militares que ingressaram nas Forças Armadas em data anterior a 1 de Janeiro de 1990, um montante da pensão de reforma ilíquida inferior à remuneração da reserva ilíquida a que teriam direito caso a passagem à situação de reforma se verificasse na idade limite estabelecida para o regime geral da função pública, ser-lhe-á abonado, a título de complemento de pensão, o diferencial verificado.
 
-2 - As verbas eventualmente necessárias para fazer face ao abono previsto no número anterior serão anualmente inscritas no orçamento da defesa nacional e serão pagas pelos ramos a que os militares pertencem.
+2 - O direito ao abono do complemento de pensão previsto no número anterior mantém-se até ao mês em que o militar complete 70 anos de idade, momento em que a pensão de reforma será recalculada com base na remuneração de reserva a que o militar teria direito.
+
+3 - Caso a pensão de reforma auferida pelo militar seja inferior à resultante do novo cálculo, ser-lhe-á abonado, a título de complemento de pensão, o diferencial verificado.
+
+4 - A fórmula de cálculo do complemento de pensão estabelecida no n.º 1 é aplicável aos militares abrangidos pelo regime previsto nos artigos 12.º e 13.º do Decreto-Lei n.º 34-A/90, de 24 de Janeiro.
+
+5 - O disposto no n.º 1 é aplicável aos militares reformados ao abrigo das alíneas b) e c) do artigo 174.º do Estatuto aprovado pelo Decreto-Lei n.º 34-A/90, de 24 de Janeiro, na redacção dada pelo artigo 1.º da Lei n.º 15/92, de 5 de Agosto, que não foram abrangidos pelo regime previsto nos artigos 12.º e 13.º daquele diploma.
+
+6 - As verbas eventualmente necessárias para fazer face aos abonos previstos no presente artigo serão anualmente inscritas no orçamento da defesa nacional e pagas pelos ramos a que os militares pertencem, mantendo-se as atribuições do Fundo de Pensões dos Militares das Forças Armadas relativamente ao abono dos complementos de pensão dos militares abrangidos pelo artigo 13.º do Decreto-Lei n.º 34-A/90, de 24 de Janeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

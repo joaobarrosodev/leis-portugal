@@ -12,7 +12,9 @@ d) 25 dias úteis de férias a partir dos 60 anos de idade.
 
 2 - A idade relevante para efeitos da aplicação do número anterior é aquela que o militar completar até 31 de Dezembro do ano em que a licença para férias se vence.
 
-3 - Na concessão da licença para férias deve ter-se em atenção o seguinte:
+3 - Sem prejuízo do disposto nos números anteriores, o militar tem ainda direito a mais um dia útil de férias por cada 10 anos de serviço efectivamente prestado.
+
+4 - Na concessão da licença para férias deve ter-se em atenção o seguinte:
 
 a) Só pode ser concedida a quem tiver 12 meses ou mais de serviço efectivo;
 
@@ -28,6 +30,8 @@ f) É concedida independentemente do gozo anterior de qualquer outra licença ou
 
 g) A sua concessão deve obedecer a um planeamento capaz de assegurar o regular funcionamento dos serviços.
 
-4 - A licença para férias respeitante a determinado ano não gozada por motivo de serviço ou doença pode sê-lo no ano civil imediato, seguida ou não das férias vencidas neste.
+5 - A licença para férias respeitante a determinado ano não gozada por motivo de serviço ou doença pode sê-lo no ano civil imediato, seguida ou não das férias vencidas neste.
 
-5 - No caso de acumulação de férias por motivo de serviço ou doença, o militar não pode ser impedido de gozar os dias de férias respeitantes ao ano anterior mais metade dos dias de férias a que tiver direito no ano a que as mesmas se reportam.
+6 - No caso de acumulação de férias por motivo de serviço ou doença, o militar não pode ser impedido de gozar os dias de férias respeitantes ao ano anterior mais metade dos dias de férias a que tiver direito no ano a que as mesmas se reportam.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

@@ -15,3 +15,7 @@ a) For oficial general;
 b) Estiver directamente subordinado ao Chefe do Estado-Maior-General das Forças Armadas (CEMGFA) ou ao CEM do ramo respectivo;
 
 c) For entidade titular de cargo situado no topo da hierarquia funcional, quando não inserida na estrutura das Forças Armadas.
+
+6 - No âmbito interno das Forças Armadas os avaliadores dos militares do QP são, obrigatoriamente, militares do QP.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28

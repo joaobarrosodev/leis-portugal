@@ -24,8 +24,6 @@
 
 [Artigo 9.º](artigo-0009.md)
 
-[Artigo 9.º-A](artigo-0009-a.md)
-
 ### Capítulo III — Da Marinha
 
 [Artigo 10.º](artigo-0010.md)
@@ -77,6 +75,8 @@
 [Artigo 30.º](artigo-0030.md)
 
 [Artigo 31.º](artigo-0031.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — ESTATUTO DOS MILITARES DAS FORÇAS ARMADAS
 
@@ -306,6 +306,8 @@
 
 [Artigo 94.º — Licença para férias](anexo/artigo-0094.md)
 
+[Artigo 94.º-A — Duração especial de férias](anexo/artigo-0094-a.md)
+
 [Artigo 95.º — Licença por mérito](anexo/artigo-0095.md)
 
 [Artigo 96.º — Licença de junta médica](anexo/artigo-0096.md)
@@ -376,7 +378,9 @@
 
 [Artigo 122.º — Pensão de reforma](anexo/artigo-0122.md)
 
-[Artigo 124.º — Assistência à família](anexo/artigo-0123.md)
+[Artigo 123.º — Situação especial de reforma](anexo/artigo-0123.md)
+
+[Artigo 124.º — Assistência à família](anexo/artigo-0124-2.md)
 
 [Artigo 125.º — Uso e porte de arma](anexo/artigo-0124.md)
 

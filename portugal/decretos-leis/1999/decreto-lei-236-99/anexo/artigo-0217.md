@@ -14,4 +14,6 @@ e) Quatro anos no posto de capitão-de-fragata ou tenente-coronel;
 
 f) Três anos no posto de capitão-de-mar-e-guerra ou coronel.
 
-2 - O tempo mínimo global para acesso ao posto de capitão-de-mar-e-guerra ou coronel, após o ingresso na categoria de oficiais, é de 22 anos de serviço efectivo.
+2 - O tempo mínimo global para acesso ao posto de capitão-de-mar-e-guerra ou de coronel, após o ingresso na categoria de oficiais (do QP), é de 20 anos de serviço efectivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2000 - Diário da República n.º 194/2000, Série I-A de 2000-08-23](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), em vigor a partir de 2000-08-28
