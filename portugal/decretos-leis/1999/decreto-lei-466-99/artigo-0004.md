@@ -6,8 +6,10 @@ a) A prática, por cidadão português, militar ou civil, de feitos em teatro de
 
 b) A prática, por qualquer cidadão, de acto humanitário ou de dedicação à causa pública de que resulte a incapacidade absoluta e permanente para o trabalho ou o falecimento do seu autor;
 
-c) A situação de cidadão português feito prisioneiro ou capturado em combate no decurso da guerra nas ex-colónias.
+c) (Revogada).
 
 2 - Para efeitos do disposto no número anterior, entende-se por exemplar conduta moral e cívica a observância, de modo constante e permanente, do respeito pelos direitos e liberdades individuais e colectivos, bem como pelo prestígio e dignidade do País.
 
-3 - São relevantes, para efeitos do disposto na alínea c) do n.º 1, as situações que se tenham prolongado por um período igual ou superior a 30 dias ou que, independentemente da sua duração, tenham provocado no prisioneiro sequelas físicas ou psicológicas de que resulte desvalorização da sua capacidade para o trabalho.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 161/2001 - Diário da República n.º 118/2001, Série I-A de 2001-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2001-342618), em vigor a partir de 2001-05-23
