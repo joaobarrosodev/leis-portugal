@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-06-30 | Decreto-Lei n.º 201-A/79 |
+| 1979-12-01 | Decreto-Lei n.º 463-A/79 |

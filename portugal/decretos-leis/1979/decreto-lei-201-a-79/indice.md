@@ -30,7 +30,7 @@
 
 [Artigo 14.º — (Aquisição de veículos com motor)](artigo-0014.md)
 
-[Artigo 15.º — (Finanças locais)](artigo-0015.md)
+[Artigo 15.º — Finanças locais](artigo-0015.md)
 
 [Artigo 16.º — (Dotações para encargos com reclusos)](artigo-0016.md)
 
