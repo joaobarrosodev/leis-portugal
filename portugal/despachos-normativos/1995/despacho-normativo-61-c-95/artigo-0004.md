@@ -16,11 +16,11 @@ iii) Um diagnóstico e análise estratégica, aprofundado em função da complex
 
 d) Resultar de uma análise integrada das necessidades de investimento nas diversas áreas funcionais da empresa;
 
-e) Demonstrar que se encontram asseguradas as fontes de financiamento do projecto;
+e) Demonstrar que se encontram asseguradas as fontes de financiamento do projecto, bem como, através de declaração de uma entidade bancária protocolada com o IAPMEI a apresentar no prazo de 45 dias úteis a contar da data da candidatura, que está aprovado um empréstimo bancário com um período de vida até sete anos, os quais incluirão um período de utilização e carência até dois anos, sendo os reembolsos efectuados em semestralidades constantes de capital.
 
-f) Envolver um montante mínimo de investimento em capital fixo de 100000 contos.
+f) Envolver um montante mínimo de investimento em capital fixo de 20000 contos.
 
-3 - Constituem excepções ao previsto na alínea a) do n.º 1:
+2 - Constituem excepções ao previsto na alínea a) do n.º 1:
 
 a) O disposto nos n.os 10.º e 20.º do Regulamento de Aplicação do Programa IMIT;
 
@@ -29,3 +29,5 @@ b) Os estudos, diagnósticos e auditorias concluídos há menos de 60 dias útei
 c) O diagnóstico e análise estratégica concluído há menos de 120 dias úteis relativamente à data de apresentação da candidatura;
 
 d) O adiantamento para sinalização até 50% do custo de cada equipamento, não podendo ultrapassar 25% do custo global dos equipamentos, sempre que os documentos justificativos desse adiamento se refiram aos 60 dias úteis que antecedem a data de apresentação da candidatura.
+
+> Alterado pelo/a [Despacho Normativo n.º 63/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1999-642740), publicado em 1999-11-23.
