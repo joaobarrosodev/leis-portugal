@@ -16,7 +16,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 3.º Às áreas da RAN identificadas na carta publicada em anexo é aplicável o regime jurídico da RAN constante, designadamente, dos artigos 8.º e seguintes do [Decreto-Lei n.º 196/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1989-620361), de 14 de Junho.
 
-4.º A partir do momento da entrada em vigor do presente regulamento caducam todos os certificados de classificação de solos já emitidos.
+4.º A partir do momento da entrada em vigor do presente Regulamento caducam todos os certificados de classificação de solos já emitidos relativos a terrenos não inseridos nas áreas da RAN delimitadas na carta publicada em anexo.
+
+> Alterado pelo/a [Portaria n.º 729/90](https://diariodarepublica.pt/dr/detalhe/portaria/729-1990-574154), publicado em 1990-08-22.
 
 5.º Os pareceres favoráveis emitidos pela Comissão Regional da Reserva Agrícola do Algarve até à entrada em vigor do presente regulamento carecem de confirmação do mesmo órgão.
 
