@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-09-23 | Portaria n.º 17967 |
+| 1962-11-30 | leis-portugal (ato por identificar) |
