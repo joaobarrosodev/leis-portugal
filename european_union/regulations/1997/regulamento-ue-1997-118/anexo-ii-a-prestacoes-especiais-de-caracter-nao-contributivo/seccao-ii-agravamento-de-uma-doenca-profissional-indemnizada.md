@@ -1,0 +1,17 @@
+#### Secção II Agravamento de uma doença profissional indemnizada — Artigo 60º (7) (11)
+
+1. Em caso de agravamento de uma doença profissional, de que resulte para o trabalhador assalariado ou não assalariado ter beneficiado ou beneficiar de uma indemnização nos termos da legislação de um Estado-membro, são aplicáveis as seguintes disposições:
+
+a) Se o interessado, desde que beneficia das prestações, não tiver exercido, nos termos da legislação de outro Estado-membro, uma actividade profissional susceptível de provocar ou agravar a doença em causa, a instituição competente do primeiro Estado deve assumir o encargo das prestações, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada;
+
+b) Se o interessado, desde que beneficia das prestações, tiver exercido tal actividade nos termos da legislação de outro Estado-membro, a instituição competente do primeiro Estado-membro deve assumir o encargo das prestações, sem ter em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada. A instituição competente do segundo Estado-membro concederá ao interessado um suplemento igual à diferença entre o montante das prestações devidas depois do agravamento e o montante das prestações que teriam sido devidas antes do agravamento, em conformidade com as disposições da legislação por ela aplicada, como se a doença em causa tivesse ocorrido nos termos da legislação desse Estado;
+
+c) Se, no caso referido na alínea b), um trabalhador assalariado ou não assalariado, que sofra de pneumoconiose esclerogénica ou de uma doença determinada nos termos do nº 6 do artigo 57º, não tiver direito às prestações, por força da legislação do segundo Estado-membro, a instituição competente do primeiro Estado-membro deve conceder as prestações, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada. Todavia, a instituição competente do segundo Estado-membro suporta o encargo da diferença entre o montante das prestações pecuniárias, incluindo as rendas, devidas pela instituição competente do primeiro Estado-membro, tendo em conta o agravamento, e o montante das prestações correspondentes que eram devidas antes do agravamento.
+
+d) As cláusulas de redução, de suspensão ou de supressão previstas pela legislação de um Estado-membro não são oponíveis ao beneficiário de prestações liquidadas pelas instituições de dois Estados-membros, nos termos da alínea b).
+
+2. Em caso de agravamento de uma doença profissional de que resulte a aplicação do disposto no nº 5 do artigo 57º são aplicáveis as seguintes disposições:
+
+a) A instituição competente que concedeu as prestações nos termos do disposto no nº 1 do artigo 57º, deve concedê-las, tendo em conta o agravamento, em conformidade com as disposições da legislação por ela aplicada;
+
+b) O encargo com as prestações pecuniárias, incluindo as rendas, continua a ser repartido entre as instituições que tiveram a seu cargo as prestações anteriores, nos termos do nº 5 do artigo 57º Todavia, se a vítima exerceu novamente uma actividade susceptível de provocar ou agravar a doença profissional em causa, quer nos termos da legislação de um dos Estados-membros em que já tivesse exercido uma actividade da mesma natureza quer nos termos da legislação de outro Estado-membro, a instituição competente deste Estado suporta o encargo da diferença entre o montante das prestações devidas, tendo em conta o agravamento, e o montante das prestações que eram devidas antes do agravamento.

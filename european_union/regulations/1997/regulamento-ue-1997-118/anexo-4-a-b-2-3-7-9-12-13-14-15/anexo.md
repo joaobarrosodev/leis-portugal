@@ -1,0 +1,33 @@
+## ANEXO 4 (A) (B) (2) (3) (7) (9) (12) (13) (14) (15) — ORGANISMO DE LIGAÇÃO (Nº 1 do artigo 3º, nº 4 do artigo 4º e artigo 122º do Regulamento de execução)
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>
+
+POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
+
+>POSIÇÃO NUMA TABELA>
