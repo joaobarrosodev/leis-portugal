@@ -1,10 +1,10 @@
 ###### Artigo 6.º
 
-1. Após a consulta, pela Comissão, do Comité Científico dos Pesticidas instituído pela Decisão 78/436/CEE ([^4^](http://publications.europa.eu/resource/cellar/22a0dd0b-54d7-4014-b67c-bf2e052490d9.0010.03/DOC_1#E0004)), serão adoptadas segundo o porcedimento previsto no artigo 8.º:
+1. Após a consulta, pela Comissão, do Comité Científico dos Pesticidas instituído pela Decisão 78/436/CEE ([^4^](http://publications.europa.eu/resource/cellar/d18f417a-057a-4367-9acd-b384e6b579a6.0018.03/DOC_1#E0004)), serão adoptadas segundo o porcedimento previsto no artigo 8.º:
 
 a) Todas as alterações aplicadas ao grupo de substâncias A (compostos mercuriais) e B (compostos organoclorados persistentes) da coluna 1, do anexo;
 
-b) Todas as alterações aplicadas à coluna 2, do anexo. Na medida em que uma derrogação deve ser anulada, não se impõe que haja uma consulta prévia ao Comité Científico se todos os Estados-membros informarem a Comissão de que não têm ou já não têm a intenção de utilizar esta derrogação. Esta informação pode ser fornecida ao Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE ([^5^](http://publications.europa.eu/resource/cellar/22a0dd0b-54d7-4014-b67c-bf2e052490d9.0010.03/DOC_1#E0005)).
+b) Todas as alterações aplicadas à coluna 2, do anexo. Na medida em que uma derrogação deve ser anulada, não se impõe que haja uma consulta prévia ao Comité Científico se todos os Estados-membros informarem a Comissão de que não têm ou já não têm a intenção de utilizar esta derrogação. Esta informação pode ser fornecida ao Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE ([^5^](http://publications.europa.eu/resource/cellar/d18f417a-057a-4367-9acd-b384e6b579a6.0018.03/DOC_1#E0005)).
 
 3. Sob proposta da Comissão, o Conselho adoptará todas as modificações ao anexo que não estão previstas no n.º 1.
 

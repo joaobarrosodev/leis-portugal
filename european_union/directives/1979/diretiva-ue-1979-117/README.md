@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1979-02-08 | Directiva 79/117/CEE do Conselho, de 21 de Dezembro de 1978 |
 | 2003-06-05 | DIRECTIVA DA COMISSÃO 83/131/CEE de 14 de Março de 1983 e mais 13 atos |
+| 2004-05-20 | REGULAMENTO (CE) N. o 850/2004 |
