@@ -17,3 +17,5 @@
 [Artigo 7.º — Concessões](artigo-0007.md)
 
 [Artigo 8.º — Comissão de acompanhamento dos concursos públicos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
