@@ -16,6 +16,8 @@ e) A contracção de empréstimos em moeda nacional por prazo superior a sete an
 
 f) O estatuto do pessoal, em particular no que respeita à fixação de remunerações.
 
-3 - Carecem também de autorização ou aprovação dos Ministros do Comércio e Turismo e do Trabalho, respectivamente, as matérias das alíneas e) e f).
+3 - Carece também de autorização ou aprovação do Ministro do Trabalho a matéria referida na alínea f).
 
 4 - Trimestralmente a comissão de fiscalização enviará aos Ministros da tutela e das Finanças e do Plano um relatório sucinto em que se refiram os controles efectuados, as anomalias detectadas, assim como os principais desvios verificados em relação aos orçamentos e respectivas causas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 109/83 - Diário da República n.º 42/1983, Série I de 1983-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1983-311446), em vigor a partir de 1981-07-09
