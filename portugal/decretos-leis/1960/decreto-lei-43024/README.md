@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-06-22 | Decreto-Lei n.º 43024 |
+| 1963-01-01 | leis-portugal (ato por identificar) |
