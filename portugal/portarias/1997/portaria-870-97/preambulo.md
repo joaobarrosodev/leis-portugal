@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º O n.º 1.º da [Portaria n.º 124/90](https://diariodarepublica.pt/dr/detalhe/portaria/124-1990-332774), de 16 de Fevereiro, passa a ter a seguinte redacção:
 
-«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Perais, município de Vila Velha de Ródão, com a área de 1716,4650 ha.»
+«Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Perais, município de Vila Velha de Ródão, com a área de 1810,4650 ha.»
+
+> Alterado pelo/a [Portaria n.º 563/98](https://diariodarepublica.pt/dr/detalhe/portaria/563-1998-444450), publicado em 1998-08-20.
 
 É aditado à [Portaria n.º 124/90](https://diariodarepublica.pt/dr/detalhe/portaria/124-1990-332774), de 16 de Fevereiro, um n.º 1.º-A, com a seguinte redacção:
 
