@@ -75,3 +75,5 @@
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Produção de efeitos](artigo-0030.md)
+
+[Assinatura](assinatura.md)

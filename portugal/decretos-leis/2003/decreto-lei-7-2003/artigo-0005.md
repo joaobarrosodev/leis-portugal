@@ -8,7 +8,9 @@ b) O presidente da assembleia municipal;
 
 c) O vereador responsável pela educação, que assegura a substituição do presidente, nas suas ausências e impedimentos;
 
-d) O director regional de educação com competências na área do município ou quem este designar em sua substituição.
+d) O presidente da junta de freguesia eleito pela assembleia municipal em representação das freguesias do concelho;
+
+e) Um representante do pessoal docente do ensino básico público.
 
 2 - Integram ainda o conselho municipal de educação os seguintes representantes, desde que as estruturas representadas existam no município:
 
@@ -40,4 +42,8 @@ n) Um representante dos serviços públicos da área da juventude e do desporto;
 
 o) Um representante das forças de segurança.
 
-3 - De acordo com a especificidade das matérias a discutir no conselho municipal de educação, pode este deliberar que sejam convidadas a estar presentes nas suas reuniões personalidades de reconhecido mérito na área de saber em análise.
+3 - Os representantes a que se referem as alíneas c), d) e e) do número anterior são eleitos pelos docentes do respectivo grau de ensino.
+
+4 - De acordo com a especificidade das matérias a discutir no conselho municipal de educação, pode este deliberar que sejam convidadas a estar presentes nas suas reuniões personalidades de reconhecido mérito na área de saber em análise.
+
+> Alterado pelo/a [Lei n.º 41/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/41-2003-656120), em vigor a partir de 2003-08-27
