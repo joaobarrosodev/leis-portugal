@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-11-21 | Decreto n.º 43340 |
+| 1961-03-27 | Decreto n.º 43565 |

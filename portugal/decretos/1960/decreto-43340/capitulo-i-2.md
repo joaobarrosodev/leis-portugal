@@ -286,7 +286,9 @@ Art. 38.º Nos serviços de obras públicas e transportes são criados os seguin
 
 1) Pessoal de nomeação:
 
-3 de condutor de automóveis de 1.ª classe.
+3 de condutor de obras públicas de 1.ª classe.
+
+> Alterado pelo/a [Decreto n.º 43565](https://diariodarepublica.pt/dr/detalhe/decreto/43565-1961-559427), publicado em 1961-03-27.
 
 2) Pessoal contratado:
 
