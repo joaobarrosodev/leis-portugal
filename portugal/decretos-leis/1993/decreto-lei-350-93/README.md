@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 350/93
+
+Estabelece normas relativas à actividade cinematográfica e à produção audiovisual
+
+- Identificador: `pt:dre:645305:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-122978971)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1993/decreto-lei-350-93.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1993-10-07 | Decreto-Lei n.º 350/93 |
