@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1966-10-31 | Decreto-Lei n.º 47296 |
+| 1969-05-24 | leis-portugal (ato por identificar) |
