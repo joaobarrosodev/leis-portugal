@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-11-20 | Decreto Legislativo Regional n.º 19/90/A |
+| 1990-12-31 | Declaração |

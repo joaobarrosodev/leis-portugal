@@ -65,3 +65,5 @@
 [Artigo 26.º — Disposição transitória](artigo-0026.md)
 
 [Artigo 27.º — Disposição revogatória](artigo-0027.md)
+
+[Assinatura](assinatura.md)
