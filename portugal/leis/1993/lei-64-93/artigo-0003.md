@@ -8,6 +8,8 @@ b) Gestor público e membro do conselho de administração de sociedade anónima
 
 c) O membro em regime de permanência e a tempo inteiro da entidade pública independente prevista na Constituição ou na lei.
 
-2 - Aos presidentes, vice-presidentes e vogais de direcção de instituto público, fundação pública ou estabelecimento público, bem como aos directores-gerais e subdirectores-gerais e àqueles cujo estatuto lhes seja equiparado em razão da natureza das suas funções é aplicável, em matéria de incompatibilidades e impedimentos, a lei geral da função pública e, em especial, o regime definido para o pessoal dirigente no Decreto-Lei n.º 323/89, de 26 de Setembro.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 12/96 - Diário da República n.º 92/1996, Série I-A de 1996-04-18](https://diariodarepublica.pt/dr/detalhe/lei/12-1996-571650)
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, 2º Suplemento, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1994-01-01

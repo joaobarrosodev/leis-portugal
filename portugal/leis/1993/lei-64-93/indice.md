@@ -22,6 +22,8 @@
 
 [Artigo 9.º — Arbitragem e peritagem](artigo-0009.md)
 
+[Artigo 9.º-A — Actividades anteriores](artigo-0009-a.md)
+
 [Artigo 10.º — Fiscalização pelo Tribunal Constitucional](artigo-0010.md)
 
 [Artigo 11.º — Fiscalização pela Procuradoria-Geral da República](artigo-0011.md)
