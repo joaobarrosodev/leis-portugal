@@ -10,9 +10,11 @@
 
 5 - Para efeitos do disposto nos n.os 1 e 3, o período de isenção a conceder será o determinado em conformidade com a tabela seguinte:
 
-(ver documento original)
+(ver tabela no documento original)
 
 6 - Para efeitos de concessão e cessação, da isenção, aplicam-se os n.os 4, 5 e 6 do artigo 51.º e, no caso previsto no n.º 1 do presente artigo, se a afectação a residência permanente do sujeito passivo ou do seu agregado familiar ocorrer após o decurso do prazo nele previsto, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da verificação de tais pressupostos, cessando, todavia, no ano em que findaria se a afectação se tivesse verificado nos seis meses imediatos ao da conclusão da construção, da ampliação, melhoramentos ou aquisição a título oneroso.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 

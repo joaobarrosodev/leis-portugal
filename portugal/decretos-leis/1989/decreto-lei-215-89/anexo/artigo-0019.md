@@ -1,10 +1,10 @@
 ###### Artigo 19.º — Fundos de investimento
 
-1 - Os rendimentos dos fundos de investimento mobiliário (FIM), bem como dos fundos de investimento de capital de risco (FCR), constituídos de acordo com a legislação nacional, têm o seguinte regime fiscal:
+1 - Os rendimentos dos fundos de investimento mobiliários (FIM), bem como dos fundos de investimento de capital de risco (FCR), constituídos de acordo com a legislação nacional, têm o seguinte regime fiscal:
 
 a) Tratando-se de rendimentos, que não sejam mais-valias, obtidos em território português, há lugar a tributação, autonomamente, por retenção na fonte como se de pessoas singulares residentes em território português se tratasse ou, relativamente a rendimentos não sujeitos a retenção na fonte, autonomamente à taxa de 25% incidente sobre o respectivo valor líquido obtido em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar.
 
-b) Tratando-se de rendimentos obtidos fora do território português que não sejam mais-valias, há lugar a tributação, autonomamente, à taxa de 25%, por cuja entrega é responsável a respectiva entidade gestora, observando-se, quanto a prazos, o disposto no n.º 3 do artigo 91.º do Código do IRS;
+b) Tratando-se de rendimentos obtidos fora do território português, que não sejam mais-valias, há lugar a tributação, autonomamente, por retenção na fonte, nas mesmas condições em que se verificaria se desses rendimentos fossem titulares pessoas singulares residentes em território português ou, não havendo lugar a retenção na fonte, autonomamente, à taxa de 25%, por cuja entrega é responsável a entidade gestora, observando-se, quanto a prazos, o disposto no n.º 3 do artigo 91.º do Código do IRS;
 
 c) Tratando-se de mais-valias, obtidas em território português ou fora dele, há lugar a tributação, autonomamente, nas mesmas condições em que se verificaria se desses rendimentos fossem titulares pessoas singulares residentes em território português, fazendo-se a tributação à taxa de 10% sobre a diferença positiva entre as mais-valias e as menos-valias obtidas em cada ano e sendo o imposto entregue ao Estado pela respectiva entidade gestora, até ao fim do mês de Abril do ano seguinte àquele a que respeitar.
 
@@ -49,6 +49,8 @@ a) Os rendimentos obtidos por sujeitos passivos de IRS que detenham tais unidade
 b) Os rendimentos de que sejam titulares sujeitos passivos de IRS ou de IRC não abrangidos pela alínea a), residentes em território português ou que sejam imputáveis a um estabelecimento estável de entidade não residente situado nesse território, não estão sujeitos a retenção na fonte, contando apenas por 40% do seu quantitativo para fins de IRS ou de IRC;
 
 c) Aos rendimentos previstos nas alíneas a) e b) anteriores não é aplicável o disposto na última parte do n.º 3 e no n.º 4 deste artigo.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 367/97 - Diário da República n.º 295/1997, Série I-A de 1997-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/367-1997-419394), em vigor a partir de 1997-12-28
 

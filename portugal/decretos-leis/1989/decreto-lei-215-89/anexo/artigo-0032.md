@@ -1,6 +1,8 @@
 ###### Artigo 32.º — Acções adquiridas no âmbito das privatizações
 
-Os dividendos de acções adquiridas na sequência de processo de privatização, ainda que resultantes de aumentos de capital por incorporação de reservas, contam relativamente aos cinco primeiros exercícios encerrados após a data de finalização do processo de privatização, apenas por 50% do seu quantitativo, líquido de outros benefícios, para fins de IRS ou de IRC.
+Os dividendos de acções adquiridas na sequência de processo de privatização realizado até ao final do ano 2002, ainda que resultantes de aumentos de capital, contam, desde a data de início do processo até decorridos os cinco primeiros exercícios encerrados após a sua data de finalização, definidas de acordo com o diploma que vier a regulamentar aquele processo, apenas por 50% do seu quantitativo, líquido de outros benefícios, para fins de IRS ou de IRC.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 

@@ -1,8 +1,10 @@
 ###### Artigo 48.º — Colectividades desportivas, de cultura e recreio
 
-1 - Ficam isentos de IRC os rendimentos das colectividades desportivas, de cultura e recreio, abrangidas pelo artigo 10.º do Código do IRC, desde que a totalidade dos seus rendimentos brutos sujeitos a tributação e não isentos nos termos do mesmo Código não exceda o montante de 1250000$00.
+1 - Ficam isentos de IRC os rendimentos das colectividades desportivas, de cultura e recreio, abrangidas pelo artigo 10.º do Código do IRC, desde que a totalidade dos seus rendimentos brutos sujeitos a tributação e não isentos nos termos do Código não exceda o montante de 1500 contos.
 
 2 - As importâncias investidas pelos clubes desportivos em novas infra-estruturas ou por eles despendidas em actividades desportivas de recreação e no desporto de rendimento, não provenientes de subsídios, podem ser deduzidas ao rendimento global até ao limite de 90% da soma algébrica dos rendimentos líquidos previstos no n.º 3 do artigo 10.º do Código do IRC, sendo o eventual excesso deduzido até ao final do segundo exercício seguinte ao do investimento.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 

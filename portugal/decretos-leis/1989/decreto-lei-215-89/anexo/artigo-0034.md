@@ -16,4 +16,14 @@ e) Exercício de 2001 - 90% do seu valor.
 
 3 - Relativamente aos contratos referidos no número anterior, a parte do rendimento líquido negativa não deduzida num exercício pode ser deduzida ao rendimento líquido positivo obtido num ou mais dos cinco exercícios seguintes, aplicando-se, até ao exercício de 2001, ao valor líquido dessa dedução a percentagem referida no n.º 2 que respeita ao exercício em que é feita a dedução.
 
+4 - É permitida a renúncia ao benefício previsto nos n.os 2 e 3, mediante comunicação dirigida ao director-geral dos Impostos, nos casos em que o contribuinte não tenha anteriormente aproveitado do benefício por ter obtido rendimentos líquidos negativos ou por não ter iniciado a sua intervenção no mercado.
+
+5 - A renúncia ao benefício, prevista no número anterior, num dado exercício é definitiva, produzindo efeitos nesse exercício e nos seguintes.
+
+6 - Os contribuintes que tenham iniciado a sua intervenção nos contratos de futuros e opções celebrados em bolsa de valores antes de 1 de Janeiro de 1999 poderão, independentemente de terem aproveitado do benefício previsto nos n.os 2 e 3 em exercícios anteriores, aproveitar da faculdade de renúncia prevista nos n.os 4 e 5 mediante comunicação dirigida ao director-geral dos Impostos até ao dia 31 de Janeiro de 1999.
+
+7 - A renúncia referida no número anterior fica condicionada à reposição do IRC que deixou de ser liquidado nos exercícios anteriores em virtude da utilização do benefício, não havendo, no entanto, lugar à liquidação de juros compensatórios.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257-B/96 - Diário da República n.º 302/1996, Suplemento n.º 1, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-b-1996-276219), em vigor a partir de 1997-01-01

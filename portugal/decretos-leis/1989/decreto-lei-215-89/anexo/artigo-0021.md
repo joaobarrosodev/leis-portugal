@@ -2,9 +2,9 @@
 
 1 - Ficam isentos de IRC os rendimentos dos fundos de poupança-reforma (FPR), constituídos num mínimo de 50% por títulos de dívida pública emitidos por prazo superior a um ano, sob a forma de fundos de investimento, fundos de pensões ou outros equiparados.
 
-2 - Para efeitos de IRS, é dedutível ao rendimento colectável e até à concorrência deste, o valor aplicado, no respectivo ano, em planos individuais de poupança-reforma (PPR), com o limite máximo do menor dos valores seguintes: 20% do rendimento total bruto englobado e 418000$00 por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens.
+2 - São dedutíveis à colecta do IRS, nos termos e condições previstos no artigo 80.º do respectivo Código, 25% do valor aplicado no respectivo ano em planos individuais de poupança-reforma (PPR), com o limite máximo do menor dos seguintes valores: 5% do rendimento total bruto englobado e 107000$00 por sujeito passivo não casado ou por cada um dos cônjuges não separados judicialmente de pessoas e bens.
 
-3 - A usufruição do benefício previsto no número anterior ficará sem efeito, devendo ser acrescidas as importâncias aplicadas e deduzidas, majoradas em 10% por cada ano, ou fracção, decorrido desde aquele em que foi exercido o direito à dedução, ao rendimento colectável de IRS do ano da verificação dos factos, se aos participantes for atribuído qualquer rendimento ou for concedido o reembolso dos certificados, salvo, neste último caso, ocorrendo situações de reforma por velhice, desde que tenham decorrido cinco anos após o início da subscrição, desemprego de longa duração, incapacidade permanente para o trabalho ou doença grave, conforme definido na lei, ou, atingidos os 60 anos de idade, a subscrição se tiver iniciado há pelo menos cinco anos.
+3 - A fruição do benefício previsto nos números anteriores ficará sem efeito, devendo ser acrescidas as importâncias deduzidas, majoradas em 10% por cada ano ou fracção, decorrido desde aquele em que foi exercido o direito à dedução, à colecta do IRS do ano da verificação dos factos, se aos participantes for atribuído qualquer rendimento ou for concedido o reembolso dos certificados, salvo, neste último caso, ocorrendo situações de reforma por velhice, desde que tenham decorrido cinco anos após o início da subscrição, desemprego de longa duração, incapacidade permanente para o trabalho ou doença grave, conforme definido na lei, ou, atingidos os 60 anos de idade, a subscrição se tiver iniciado há pelo menos cinco anos.
 
 4 - As importâncias pagas pelos fundos de poupança-reforma ficam sujeitas a tributação nos seguintes termos:
 
@@ -29,6 +29,8 @@ c) De acordo com as regras estabelecidas nas alíneas anteriores, nos casos em q
 9 - Em caso de inobservância do limite mínimo estabelecido nos n.os 1 e 7, a usufruição do benefício ficará, no respectivo exercício, sem efeito, devendo a sociedade gestora pagar o imposto em dívida no prazo previsto no n.º 1 do artigo 96.º do Código do IRC.
 
 10 - As sociedades gestoras dos fundos de poupança-reforma são solidariamente responsáveis pelas dívidas de imposto dos fundos cuja gestão lhes caiba.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 

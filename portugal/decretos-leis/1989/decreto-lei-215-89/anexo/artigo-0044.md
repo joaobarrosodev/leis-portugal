@@ -2,21 +2,23 @@
 
 1 - Ficam isentos de tributação em IRS os rendimentos das categorias A, B e H auferidos por titulares deficientes, nos termos seguintes:
 
-a) Em 50%, com o limite de 2460 contos, os rendimentos das categorias A e B;
+a) Em 50%, com o limite de 2512 contos, os rendimentos das categorias A e B;
 
 b) Em 30%, os rendimentos da categoria H, com os seguintes limites:
 
-1) De 1388 contos para os deficientes em geral;
+1) De 1418 contos para os deficientes em geral;
 
-2) De 1847 contos para os deficientes das Forças Armadas abrangidos pelos Decretos-Leis n.os 43/76, de 20 de Janeiro, e 314/90, de 13 de Outubro.
+2) De 1886 contos para os deficientes das Forças Armadas abrangidos pelos Decretos-Leis n.os 43/76, de 20 de Janeiro, e 314/90, de 13 de Outubro.
 
-2 - Para apuramento do rendimento colectável em IRS, abater-se-á, nos termos do artigo 55.º do respectivo Código, a totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependente deficientes, bem como a totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários, sem prejuízo da aplicação dos limites estabelecidos nos n.os 2 e 3 do referido artigo às restantes despesas aí mencionadas.
+2 - São dedutíveis à colecta do IRS 30% da totalidade das despesas efectuadas com a educação e reabilitação do sujeito passivo ou dependentes deficientes, bem como 25% da totalidade dos prémios de seguros em que aqueles figurem como primeiros beneficiários.
 
 3 - Os deficientes poderão possuir uma conta de depósito bancário a qual se aplicará o regime jurídico e fiscal da «Conta poupança-reformados».
 
 4 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
 
 5 - Para efeitos do disposto neste artigo, considera-se deficiente aquele que apresente um grau de invalidez permanente, devidamente comprovado pela entidade competente, igual ou superior a 60%.
+
+> Alterado pelo/a Artigo 42.º do/a [Lei n.º 87-B/98 - Diário da República n.º 301/1998, Suplemento n.º 5, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), em vigor a partir de 1999-01-01
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
