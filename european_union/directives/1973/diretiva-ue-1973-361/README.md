@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1973-12-05 | Directiva 73/361/CEE do Conselho, de 19 de Novembro de 1973 |
+| 2003-06-05 | leis-portugal (ato por identificar) |

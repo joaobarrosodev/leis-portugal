@@ -1,129 +1,35 @@
 ## ANEXO
 
-1. Disposições gerais
+1. DISPOSIÇÕES GERAIS
 
-1.1. Cada comprimento de cabo metálico e de corrente, bem como cada gancho, deve possuir uma marca ou, se a marcação não for possível, uma placa ou um anel inamovíveis, que deve conter as referências do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia e o número dos respectivos certificados (ver pontos 2.1, 3.1 e 4.1).
+1.1. Cada comprimento de cabo metálico e de corrente, bem como cada gancho, deve possuir uma marca ou, se a marcação não for possível, uma placa ou um anel inamovíveis que deve conter as referências do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia e identificar o respectivo certificado (ver pontos 2.1, 3.1 e 4.1).
 
-1.2. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia garante que cada comprimento de cabo metálico e de corrente, bem como cada gancho, corresponde às características indicadas nos certificados (ver pontos 2.1, 3.1 e 4.1).
+1.2. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia comprova pelo certificado respectivo que cada comprimento de cabo metálico e de corrente, bem como cada gancho, corresponde às características nele indicadas (ver pontos 2.1, 3.1 e 4.1).
 
-2. Disposições respeitantes aos cabos metálicos
+2. DISPOSIÇÕES RELATIVAS AOS CABOS METÁLICOS
 
-2.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada cabo, um certificado que contenha, pelo menos, as seguintes indicações:
+2.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada cabo metálico, um certificado que contenha, pelo menos, as seguintes indicações: 1. Nome e morada do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia; 2. Diâmetro nominal; 3. Massa nominal por metro linear; 4. O modo (vulgar, Lang e alternado) e o sentido de formação do cabo (à direita ou à esquerda); 5. Preformado ou não preformado; 6. Construção (composição e tipo de cabo metálico, número de cordões, número de fios por cordão, natureza da alma do cabo e composição, se for de aço); 7. Classe(s) de resistência à tracção dos fios; 8. Carga mínima de rotura do cabo (carga mínima que deve ser atingida aquando do ensaio da tracção até à rotura). Se tiver sido efectuado um ensaio de tracção até à rotura, indicar todos os dados relativos ao ensaio; 9. Revestimento de superfície: se o cabo é galvanizado, indicar o grau de galvanização ou a qualidade. No caso de aplicação de outro processo de protecção, fornecer os pormenores; 10. Se os fios não são de aço ao carbono, indicar as especificações; 11. Se o cabo metálico é fabricado de acordo com uma norma nacional ou internacional, indicar essa forma; 12. No caso de terem sido efectuados ensaios dos fios e/ou do cabo, indicar as normas ou especificações a que obedecem. Se tiverem sido efectuados ensaios não conformes a uma norma ou especificação, indicá-los em pormenor, bem como os seus resultados; 13. Se a construção ou a composição do cabo requerem uma manutenção e/ou uma inspecção especiais, fornecer as respectivas instruções; 14. Assinatura do responsável, em conformidade com o ponto 1; 15. Cargo do signatário na empresa fabricante ou representante autorizado do fabricante; 16. Local e data.
 
-a) Indicações obrigatórias:
+3. DISPOSIÇÕES RELATIVAS ÀS CORRENTES EM VARÃO REDONDO DE AÇO
 
-- nome e morada do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia,
+3.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada corrente, um certificado que contenha, pelo menos, as seguintes indicações: 1. Nome e morada do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia; 2. Características da corrente não calibrada: comprimento exterior nominal do elo, largura exterior nominal do elo, diâmetro nominal do varão e indicação da tolerância do diâmetro; juntar um esquema cotado de, pelo menos, dois elos consecutivos, com indicação das dimensões; 3. Características da corrente calibrada: comprimento exterior nominal do elo, largura exterior nominal do elo, diâmetro nominal do varão, passo nominal, bem como a indicação das tolerâncias de todas estas dimensões; juntar um esquema cotado de, pelo menos, dois elos consecutivos, com indicação das dimensões; 4. Massa nominal por metro linear; 5. Método de soldadura dos elos; 6. Valor da carga de ensaio aplicada à totalidade da corrente após tratamento térmico; 7. Carga mínima de rotura de corrente (carga mínima que deve ser atingida aquando do ensaio de tracção até à rotura); 8. Alongamento total mínimo na rotura expresso em percentagem;indicação do comprimento da amostra ou do número dos elos; 9. Propriedades do material da corrente (por exemplo: classe internacional da corrente ou, eventualmente, especificação do aço da corrente); 10. Tipo de tratamento térmico aplicado; 11. Se a corrente é fabricada de acordo com uma norma nacional ou internacional, indicar essa norma; 12. No caso de terem sido efectuados ensaios da corrente, indicar as normas ou especificações a que obedecem. Se tiverem sido efectuados ensaios não conformes a uma norma ou especificação, indicá-los em pormenor, bem como os seus resultados; 13. Se as propriedades da corrente requerem um tratamento, uma manutenção e/ou uma inspecção especiais, fornecer as respectivas indicações ou instruções; 14. Assinatura do responsável, em conformidade com o ponto 1; 15. Cargo do signatário na empresa fabricante ou representante autorizado do fabricante; 16. Local e data.
 
-- diâmetro nominal do cabo,
+3.2. Se as correntes são fabricadas em conformidade com uma norma nacional ou internacional, devem possuir, de forma legível e indelével, as marcas de qualidade conformes à referida norma. Estas marcas de qualidade devem ser apostas em cada comprimento individualizado de corrente. É necessária, pelo menos, uma marca em cada metro ou, pelo menos, uma marca em cada vinte elos, optando pelo menor destes dois intervalos. As marcas devem ter as seguintes dimensões: Diâmetro nominal do varão mm Dimensões mínimas dos algarismos mm Até 8, inclusive 2 Acima de 8 até 12,5, inclusive 3 Acima de 12,5 até 26, inclusive 4,5 Acima de 26 6
 
-- comprimento do cabo fornecido,
+Diâmetro nominal do varão mm Dimensões mínimas dos algarismos mm
 
-- massa média por metro linear,
+Até 8, inclusive 2
 
-- modo e sentido de formação do cabo (enrolamento dos fios à direita ou à esquerda, preformado ou não, cruzado ou «Lang»,...),
+Acima de 8 até 12,5, inclusive 3
 
-- passo de cablagem,
+Acima de 12,5 até 26, inclusive 4,5
 
-- construção (composição do cabo, natureza e comprimento da alma do cabo, número de cordões, número de fios); juntar o esquema cotado da secção,
+Acima de 26 6
 
-- características do aço (classes ou qualidades);
+4. DISPOSIÇÕES RELATIVAS AOS GANCHOS
 
-- a tensão nominal de rotura à tracção do arame,
+4.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada lote de ganchos ou, a pedido do utilizador, para cada gancho, um certificado que contenha, pelo menos, as seguintes indicações: 1. Nome e morada do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia; 2. Se o certificado se referir a um lote de ganchos, indicar o número de ganchos do lote; 3. Tipo de gancho; 4. Características dimensionais: juntar um esquema cotado do gancho com as dimensões principais; 5. Carga máxima de ensaio que pode ser aplicada ao gancho de modo que não haja deformação permanente significativa depois de retirada; em nenhum caso a deformação permanente medida na abertura do gancho pode ultrapassar 0,25 %; 6. Carga a que o gancho se abre ou abrirá a um ponto tal que deixe de estar em condições de a suportar; deve ser aplicada a carga máxima de rotura no caso de um gancho cujo fabrico é tal que se parte ou partirá em vez de deixar escapar a carga em consequência da sua abertura; 7. Propriedades do material do gancho (por exemplo: classe internacional do gancho ou, eventualmente, especificação do aço do gancho); 8. Tipo de tratamento térmico aplicado durante o fabrico do gancho; 9. Se o gancho é fabricado de acordo com uma norma nacional ou internacional, indicar essa norma e identificar o gancho em conformidade com essa norma; 10. No caso de terem sido efectuados ensaios do gancho, indicar as normas ou especificações a que obedecem. Se tiverem sido efectuados ensaios não conformes a uma norma ou especificação, indicá-los em pormenor (no caso de lotes, indicar o número de amostras), bem como os seus resultados; 11. Se as propriedades do gancho requerem um tratamento, uma manutenção e/ou uma inspecção especiais, fornecer as respectivas indicações ou instruções 12. Assinatura do responsável, em conformidade com o ponto 1; 13. Cargo do signatário na empresa fabricante ou representante autorizado do fabricante; 14. Local e data.
 
-- a resistência prática mais baixa à rotura sob tracção do cabo,
+4.2. Se os ganchos são fabricados em conformidade com uma norma nacional ou internacional, devem possuir, de forma legível e indelével, as marcas de qualidade conformes à referida norma.
 
-- a tensão mínima prática de rotura à tracção do cabo,
-
-- pormenores sobre a natureza da protecção contra a corrosão interna e externa (no caso de zincagem, deve ser indicada a qualidade da zincagem),
-
-- certificação de que a cabo é feito de uma só peça e que as suas características são constantes ao longo de todo o comprimento,
-
-- pormenores sobre a natureza e métodos dos ensaios de tracção, torção, flexão, bem como os seus resultados,
-
-- limites de temperatura de utilização do cabo,
-
-- instruções de manutenção e inspecção.
-
-b) Indicação eventual
-
-- se o cabo é fabricado de acordo com uma norma nacional ou internacional, indicar essa norma.
-
-3. Disposições relativas às correntes em varão rendondo de aço
-
-3.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada corrente, um certificado que contenha, pelo menos, as seguintes indicações:
-
-a) Indicações obrigatórias:
-
-- o nome e morada do fabricante ou do seu representante estabelecido na Comunidade Económica Europeia,
-
-- características da corrente (comprimento e largura nominais do elo, tolerâncias máximas, diâmetro do fio, corrente calibrada ou não); juntar um esquema cotado de dois elos, pelo menos,
-
-- comprimento da corrente fornecida,
-
-- massa média por metro linear,
-
-- método de ligação dos elos (por forjagem ou soldadura eléctrica),
-
-- valor da carga de ensaio aplicada à totalidade da corrente após tratamento térmico,
-
-- tensão de rotura efectiva, mínima, à tracção da corrente, à temperatura normal,
-
-- tensão de rotura efectiva mínima à tracção da corrente à temperatura de utilização,
-
-- alongamento proporcional de rotura à tracção,
-
-- características do material da corrente (por exemplo, classe ou qualidade),
-
-- tipo de tratamento térmico aplicado e, se necessário, a aplicar ulteriormente pelo fabricante ou por uma empresa especializada,
-
-- pormenores sobre a natureza e os métodos dos ensaios de tracção e seus resultados,
-
-- limites de temperatura de utilização da corrente,
-
-- instruções de manutenção e de inspecção;
-
-b) Indicações eventuais:
-
-- se a corrente é fabricada de acordo com uma norma nacional ou internacional, indicar essa norma,
-
-- a indicação «para qualquer tratamento térmico, consultar o fabricante ou e seu representante», se se tratar de uma corrente que tenha sido submetida a um tratamento térmico especial.
-
-3.2. Um elo em cada vinte, pelo menos, ou um elo em cada metro, optando pelo menor destes dois intervalos, deve possuir, de forma legível e indelével, uma marca de qualidade de acordo com uma norma nacional ou internacional. As marcas devem ter as seguintes dimensões:
-
-"" ID="1">Até 12,5, inclusive> ID="2">3"> ID="1">Acima de 12,5 até 26, inclusive> ID="2">4,5"> ID="1">Acima de 26> ID="2">6">
-
-4. Disposições relativas aos ganchos
-
-4.1. O fabricante ou o seu representante estabelecido na Comunidade Económica Europeia deve emitir, para cada lote de ganchos ou, a pedido do utilizador, para cada gancho, um certificado que contenha, pelo menos, as seguintes indicações:
-
-a) Indicações obrigatórias:
-
-- nome e morada do fabricante ou de seu representante estabelecido na Comunidade Económica Europeia,
-
-- tipo de gancho,
-
-- características dimensionais
-
-- referências de identificação, se se tratar de um gancho que obedeça a normas nacionais ou internacionais,
-
-- se o gancho não é fabricado de acordo com uma norma nacional ou internacional;
-
-- a carga que provoca uma abertura suficiente para a libertação dessa carga ou a carga de rotura (o fabricante deve precisar se se trata da abertura do gancho ou de rotura),
-
-- a carga máxima que não provoca uma deformação permanente,
-
-- as características do aço (classe ou qualidade),
-
-- o tipo de tratamento térmico aplicado e, se necessário, a aplicar posteriormente pelo fabricante ou por uma empresa especializada,
-
-- pormenores sobre a natureza e os métodos dos ensaios de tracção e seus resultados,
-
-- limites de temperatura de utilização dos ganchos,
-
-- instruções de manutenção e de inspecção;
-
-b) Indicação eventual:
-
-- a indicação« para qualquer tratamento térmico, consultar o fabricante ou o seu representante, se se tratar de ganchos que tenham sido submetidos a um tratamento térmico especial.
-
-4.2. Os ganchos devem possuir, de forma legível e indelével, um marca de qualidade de acordo com una norma nacional ou internacional.
+([1](http://publications.europa.eu/resource/cellar/601ce859-02cf-4e25-820e-46621f1c1eb7.0018.02/DOC_1#src.E0001)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).

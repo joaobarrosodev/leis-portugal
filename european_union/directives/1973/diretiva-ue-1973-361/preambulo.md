@@ -1,12 +1,39 @@
-**Directiva 73/361/CEE do Conselho, de 19 de Novembro de 1973, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à certificação e à marcação de cabos metálicos, correntes e ganchos** *Jornal Oficial nº L 335 de 05/12/1973 p. 0051 - 0055 Edição especial finlandesa: Capítulo 13 Fascículo 3 p. 0168 Edição especial grega: Capítulo 13 Fascículo 2 p. 0140 Edição especial sueca: Capítulo 13 Fascículo 3 p. 0168 Edição especial espanhola: Capítulo 13 Fascículo 3 p. 0093 Edição especial portuguesa: Capítulo 13 Fascículo 3 p. 0093*
+1973L0361 — PT — 05.06.2003 — 005.001
 
-DIRECTIVA DO CONSELHO de 19 de Novembro de 1973 relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à certificação e à marcação de cabos metálicos, correntes e ganchos
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31973L0361:PT:NOT) [DIRECTIVA DO CONSELHO de 19 de Novembro de 1973 relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à certificação e à marcação de cabos metálicos, correntes e ganchos (73/361/CEE)](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31973L0361:PT:NOT) (JO L 335, 5.12.1973, p.51)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31976L0434:PT:NOT) | [Directiva da Comissão 76/434/CEE de 13 de Abril de 1976](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31976L0434:PT:NOT) | L 122 | 20 | 8.5.1976 |
+| [►M2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0368:PT:NOT) | [Directiva do Conselho 91/368/CEE de 20 de Junho de 1991](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31991L0368:PT:NOT) | L 198 | 16 | 22.7.1991 |
+| [►M3](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0807:PT:NOT) | [Regulamento (CE) n.o 807/2003 do Conselho de 14 de Abril de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0807:PT:NOT) | L 122 | 36 | 16.5.2003 |
+
+Alterado por:
+
+| [A1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:11979H:FR:NOT) | [Acto de Adesão da Grécia](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:11979H:FR:NOT) | L 291 | 17 | 19.11.1979 |
+| --- | --- | --- | --- | --- |
+| [A2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:11985I:PT:NOT) |  | L 302 | 23 | 15.11.1985 |
+
+(*) Este acto não existe em língua portuguesa.
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31973L0361:PT:NOT)
+
+DIRECTIVA DO CONSELHO
+
+de 19 de Novembro de 1973
+
+relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à certificação e à marcação de cabos metálicos, correntes e ganchos
 
 (73/361/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.o,
 
 Tendo em conta a proposta da Comissão,
 

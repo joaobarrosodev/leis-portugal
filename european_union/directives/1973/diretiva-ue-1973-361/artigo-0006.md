@@ -1,4 +1,4 @@
-###### Artigo 6o
+###### Artigo 6.º
 
 1. Os Estados-membros porão em vigor as disposições necessárias para darem cumprimento à presente directiva no prazo de dezoito meses a contar da sua notificação e desse facto informarão imediatamente a Comissão.
 
