@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-09-25 | Decreto n.º 39/90 |
+| 2002-03-30 | Decreto n.º 11/95 e mais 1 ato |
