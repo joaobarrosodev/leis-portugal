@@ -14,4 +14,6 @@ b) Entidades não inseridas no âmbito institucional da zona franca da Madeira.
 
 5 - Os navios de bandeira portuguesa que tenham recebido incentivos ao investimento não poderão transferir o seu registo para o MAR antes de satisfazerem os compromissos assumidos para com o Estado Português.
 
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 331/99 - Diário da República n.º 194/1999, Série I-A de 1999-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/331-1999-434012), em vigor a partir de 1999-08-25
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31/97 - Diário da República n.º 23/1997, Série I-A de 1997-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1997-571198), em vigor a partir de 1997-02-02, produz efeitos a partir de 1997-01-01
