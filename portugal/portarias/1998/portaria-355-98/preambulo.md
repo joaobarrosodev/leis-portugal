@@ -8,7 +8,9 @@ Manda o Governo, pelos Ministros da Agricultura, do Desenvolvimento Rural e das 
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Baçal, município de Bragança, com uma área de 1960 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, à Associação de Caçadores Abade de Baçal (registo na Direcção-Geral das Florestas n.º 1.1626.96), com sede em Baçal, Bragança, a zona de caça associativa da Baixa Lombada (processo n.º 1963 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, até 28 de Agosto de 2003, à Associação de Caçadores Abade de Baçal (registo na Direcção-Geral das Florestas n.º 1.1626.96), com sede em Baçal, Bragança, a zona de caça associativa da Baixa Lombada (processo n.º 1963 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 1091/99](https://diariodarepublica.pt/dr/detalhe/portaria/1091-1999-655315), publicado em 1999-12-17.
 
 3.º A Associação de Caçadores Abade de Baçal, como entidade gestora da zona de caça associativa concedida pela presente portaria, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
