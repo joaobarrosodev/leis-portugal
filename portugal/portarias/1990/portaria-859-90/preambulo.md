@@ -8,17 +8,11 @@ Considerando o disposto no artigo 13.º da Lei de Bases do Sistema Educativo ([L
 
 Manda o Governo, pelo Ministro da Educação, aprovar o seguinte:
 
-1.º
+1.º - (Revogado.)
 
-Carta de curso do grau de bacharel
+2.º - (Revogado.)
 
-O modelo de carta de curso do grau de bacharel conferido pelo Instituto Politécnico de Lisboa através das suas escolas superiores é o constante do anexo I à presente portaria.
-
-2.º
-
-Carta de curso do grau de licenciado
-
-O modelo de carta de curso do grau de licenciado conferido pelo Instituto Politécnico de Lisboa através das suas escolas superiores é o constante do anexo II à presente portaria.
+> Alterado pelo/a [Portaria n.º 1466/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1466-2004-218358), publicado em 2004-12-17.
 
 3.º
 
