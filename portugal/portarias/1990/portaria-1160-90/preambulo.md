@@ -32,19 +32,25 @@ A prova geral de acesso realiza-se em duas épocas: normal e especial.
 
 Época especial
 
-1 - Apenas podem realizar a prova na época especial:
+1 - A época especial tem duas chamadas.
+
+2 - Cada estudante pode apresentar-se a ambas as chamadas, prevalecendo a melhor classificação.
+
+3 - A apresentação à 2.ª chamada não carece de outra inscrição.
+
+4 - Apenas podem realizar a prova na época especial:
 
 a) Os estudantes que reúnam as condições para se apresentarem à candidatura pelo contingente especial para emigrantes portugueses e seus familiares, conforme definido no n.º 20.º da presente portaria;
 
-b) Os estudantes, portugueses ou estrangeiros, que tenham feito o ensino secundário numa língua curricular não portuguesa, quer no estrangeiro quer em Portugal;
+b) Os estudantes, portugueses ou estrangeiros, que tenham feito o ensino secundário numa língua curricular não portuguesa, quer no estrangeiro, quer em Portugal;
 
 c) Os estudantes, portugueses ou estrangeiros, que tenham feito o ensino secundário português no estrangeiro.
 
-2 - A época especial tem apenas uma chamada.
+5 - Não podem apresentar-se à época especial os estudantes que se hajam apresentado à época normal.
 
-3 - Não podem apresentar-se à época especial os estudantes que se hajam apresentado à época normal.
+6 - Aos estudantes que, em infracção ao disposto nos números anteriores, realizem a prova em mais de uma época serão anuladas todas as provas realizadas.
 
-4 - Aos estudantes que, em infracção ao disposto nos números anteriores, realizem a prova em mais de uma época, serão anuladas todas as provas realizadas.
+> Alterado pelo/a [Portaria n.º 466/91](https://diariodarepublica.pt/dr/detalhe/portaria/466-1991-631009), publicado em 1991-05-31.
 
 5.º
 
@@ -189,6 +195,10 @@ Data de realização da prova
 2 - A 2.ª chamada da prova na época normal terá lugar no dia 18 de Fevereiro de 1991.
 
 3 - A chamada única da prova na época especial terá lugar no dia 5 de Agosto de 1991.
+
+4 - A 2.ª chamada da prova na época especial terá lugar no dia 9 de Agosto.
+
+> Aditado pelo/a [Portaria n.º 466/91](https://diariodarepublica.pt/dr/detalhe/portaria/466-1991-631009), publicado em 1991-05-31.
 
 15.º
 
