@@ -1060,9 +1060,9 @@ Tendo o solicitador exercido em mais de uma comarca, o juiz da comarca onde exer
 
 Art. 2.º Os mapas II e V anexos ao Estatuto Judiciário são alterados nos termos indicados no final do presente diploma.
 
-Art. 3.º - 1. A circunscrição médico-legal com sede em Lisboa compreende o distrito judicial de Évora.
+Art. 3.º - (Revogado.)
 
-2. Nas comarcas cujos tribunais são constituídos por mais de um juízo, é de três ou mais o número de peritos a que se refere o artigo 1.º do [Decreto-Lei n.º 42216](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42216-1959-585840), de 15 de Abril de 1959; nas restantes comarcas e nos julgados municipais, esse número é de dois ou três.
+> Alterado pelo/a [Decreto-Lei n.º 387-C/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-c-1987-670073), publicado em 1987-12-29.
 
 Art. 4.º Os ajudantes de escrivão são equiparados, para efeitos de participação emolumentar, aos oficiais de diligências do respectivo tribunal.
 
