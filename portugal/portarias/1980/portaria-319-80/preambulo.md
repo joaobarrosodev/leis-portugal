@@ -44,7 +44,9 @@ Os candidatos aptos que ultrapassem as vagas planeadas para os cursos poderão v
 
 9.º Concluído o CFO referido nos números anteriores, o ingresso no quadro permanente é feito de harmonia com o estabelecido no EOFAP e segundo a ordem das classificações obtidas.
 
-10.º O limite de idade referido na alínea c) do n.º 2 é, a título transitório, nos anos lectivos de 1980-1981 e 1981-1982, ampliado para 29 anos.
+10.º O limite de idade referido na alínea c) do n.º 2.º é, a título transitório, no ano lectivo de 1983-1984, idade inferior a 30 anos na data de início do curso.
+
+> Alterado pelo/a [Portaria n.º 628/83](https://diariodarepublica.pt/dr/detalhe/portaria/628-1983-451668), publicado em 1983-05-31.
 
 11.º As dúvidas e casos omissos para execução da presente portaria são resolvidos por despacho do Chefe do Estado-Maior da Força Aérea.
 
