@@ -56,4 +56,6 @@
 
 [Artigo 27.º](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo a que se refere o n.º 4 do artigo 2.º](anexo/anexo.md)
