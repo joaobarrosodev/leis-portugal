@@ -1,0 +1,3 @@
+###### Artigo 5º
+
+Os montantes pecuniários a pagar ou a contabilizar quando se efectua um arredondamento após uma conversão para a unidade euro nos termos do artigo 4º devem ser arredondados, por excesso ou por defeito, para o cent mais próximo. Os montantes pecuniários a pagar ou a contabilizar convertidos para uma unidade monetária nacional devem ser arredondados, por excesso ou por defeito, para a subunidade mais próxima ou, na ausência de uma subunidade, para a unidade mais próximo ou, de acordo com a legislação ou as práticas nacionais, para um múltiplo ou fracção da subunidade ou unidade monetária nacional. Caso a aplicação da taxa de conversão resulte num valor exactamente intermédio, o montante deve ser arredondado por excesso.
