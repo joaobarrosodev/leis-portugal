@@ -20,7 +20,9 @@ b) Acompanhar tecnicamente a execução dos investimentos previstos no plano ou 
 
 a) Caso o plano ou projecto tenha sido elaborado pelos serviços do Ministério da Agricultura, Pescas e Alimentação, o valor máximo elegível é o constane da alínea q) do n.º 1.º da [Portaria n.º 779/88](https://diariodarepublica.pt/dr/detalhe/portaria/779-1988-356732), de 5 de Dezembro;
 
-b) Nos restantes casos, o custo máximo elegível é de 4% do investimento objecto das ajudas, não podendo o seu valor global ultrapassar 3000 ECU.
+b) Nos restantes casos, o custo máximo elegível é de 4% do investimento objecto das ajudas, não podendo o seu valor global ultrapassar 3546 ECU.
+
+> Alterado pelo/a [Despacho Normativo n.º 247/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/247-1994-264749), publicado em 1994-04-18.
 
 6 - A percentagem de subsídio a atribuir à despesa referida no número anterior é a que resulte da média ponderada dos níveis das ajudas consideradas desagregadamente para as componentes do investimento.
 
