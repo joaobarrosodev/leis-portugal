@@ -1,0 +1,16 @@
+# Directiva 66/401/CEE do Conselho, de 14 de Junho de 1966
+
+Directiva 66/401/CEE do Conselho, de 14 de Junho de 1966, relativa à comercialização de sementes de plantas forrageiras
+
+- Identificador: `eu:celex:31966L0401:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A01966L0401-20220901)
+- Registo no leis-portugal: `data/european_union/directives/1966/diretiva-ue-1966-401.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1966-07-11 | Directiva 66/401/CEE do Conselho, de 14 de Junho de 1966 |

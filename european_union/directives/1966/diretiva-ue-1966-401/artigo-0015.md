@@ -1,0 +1,3 @@
+###### Artigo 15°.
+
+Os Estados-membros determinarão que as sementes de plantas forrageiras provenientes directamente de sementes de base certificadas num Estado-membro e produzidas noutro Estado- membro ou num país terceiro são equivalentes às sementes certificadas da primeira multiplicação a partir de sementes de base produzidas no Estado produtor das sementes de base, se tiverem sido submetidas no campo de produção a uma inspecção de campo que satisfaça às condições previstas no Anexo I e se tiver sido verificado através de um exame oficial que se observaram as condições constantes do Anexo II relativamente as sementes certificadas.
