@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1981-05-14 | Decreto-Lei n.º 110-A/81 |
 | 1981-08-29 | Decreto-Lei n.º 245/81 |
+| 1982-01-25 | Decreto-Lei n.º 15-B/82 |
