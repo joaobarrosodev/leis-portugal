@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Amiais de Baixo, município de Santarém, com uma área de 644,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Amiais de Baixo, município de Santarém, com a área de 504,35 ha.
+
+> Alterado pelo/a [Portaria n.º 968/97](https://diariodarepublica.pt/dr/detalhe/portaria/968-1997-649083), publicado em 1997-09-15.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 968/97](https://diariodarepublica.pt/dr/detalhe/portaria/968-1997-649083), publicado em 1997-09-15.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores Amiense (registo no Instituto Florestal n.º 3.913.91), com sede em Amiais de Baixo, Santarém, a zona de caça associativa de Amiais de Baixo (processo n.º 1488 do Instituto Florestal).
 
