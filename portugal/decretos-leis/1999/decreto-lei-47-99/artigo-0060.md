@@ -4,4 +4,6 @@
 
 2 - A aplicação das coimas e das sanções acessórias previstas no diploma que regula as actividades de animação ambiental a que se refere o n.º 3 do artigo 2.º, da competência do Instituto da Conservação da Natureza, é exercida pelo presidente do Instituto da Conservação da Natureza.
 
-3 - A aplicação das coimas e das sanções acessórias previstas no regime jurídico do licenciamento municipal de obras particulares, da competência da câmara municipal, é exercida pelo presidente da câmara.
+3 - A aplicação das coimas e das sanções acessórias previstas no regime jurídico da urbanização e da edificação, da competência da câmara municipal, é exercida pelo presidente da câmara.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

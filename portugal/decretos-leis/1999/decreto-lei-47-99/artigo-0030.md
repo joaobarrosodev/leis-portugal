@@ -1,15 +1,5 @@
-###### Artigo 30.º — Especificações do alvará
+###### Artigo 30.º — Modelo de alvará de licença ou autorização de utilização para casas de natureza
 
-1 - O alvará de licença de utilização turística deve especificar, para além dos elementos referidos no artigo 28.º do Decreto-Lei n.º 445/91, de 20 de Novembro:
+O modelo de alvará de licença ou de autorização de utilização para casas de natureza é aprovado por portaria conjunta dos membros do Governo responsáveis pelas áreas do ambiente e do ordenamento do território e do turismo.
 
-a) A identificação da entidade exploradora da casa de natureza;
-
-b) O nome da casa;
-
-c) A classificação provisoriamente aprovada pela Direcção-Geral do Turismo;
-
-d) A capacidade máxima da casa provisoriamente fixada pela Direcção-Geral do Turismo.
-
-2 - Sempre que haja alteração de qualquer dos elementos constantes do alvará, a entidade titular da licença de utilização turística para casas de natureza ou a entidade exploradora das mesmas deve, para efeitos de averbamento, comunicar o facto à câmara municipal no prazo de 30 dias a contar da data do mesmo, enviando cópia à Direcção-Geral do Turismo.
-
-3 - O modelo de alvará de licença de utilização turística para casas de natureza é aprovado por portaria conjunta dos membros do Governo responsáveis pelas áreas do planeamento e administração do território e do turismo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

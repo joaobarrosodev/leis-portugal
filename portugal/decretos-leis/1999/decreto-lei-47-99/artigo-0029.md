@@ -1,11 +1,15 @@
-###### Artigo 29.º — Alvará de licença de utilização turística para casas de natureza
+###### Artigo 29.º — Especificações do alvará
 
-1 - Com a notificação prevista no artigo anterior, o presidente da câmara municipal comunica ao interessado o montante das taxas devidas nos termos da lei.
+1 - O alvará de licença ou de autorização de utilização para casas de natureza deve especificar, para além dos elementos referidos no n.º 5 do artigo 77.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, os seguintes:
 
-2 - No prazo de cinco dias a contar do pagamento das taxas, o presidente da câmara municipal, com a faculdade de delegação referida no n.º 1 do artigo anterior, emite o alvará de licença de utilização turística para casas de natureza.
+a) A identificação da entidade exploradora das casas de natureza;
 
-3 - Se o pedido de licença de utilização turística para casas de natureza tiver sido deferido tacitamente, o prazo de cinco dias referido no número anterior conta-se da data da apresentação de requerimento do interessado para a emissão do respectivo alvará e liquidação das taxas devidas.
+b) O nome das casas de natureza;
 
-4 - No caso de a câmara municipal recusar o recebimento das taxas devidas ou não proceder à liquidação das mesmas nos termos dos números anteriores, aplica-se o disposto no n.º 8 do artigo 26.º do Decreto-Lei n.º 445/91, de 20 de Novembro.
+c) A classificação quanto à modalidade de hospedagem provisoriamente aprovada pela Direcção-Geral do Turismo;
 
-5 - Na falta ou recusa da emissão do alvará no prazo previsto nos n.os 2 e 3, o interessado pode proceder à abertura da casa, mediante comunicação, por carta registada, à câmara municipal.
+d) A capacidade máxima das casas de natureza provisoriamente fixada pela Direcção-Geral do Turismo.
+
+2 - Sempre que haja alteração de qualquer dos elementos constantes do alvará, a entidade titular da licença ou da autorização de utilização para casas de natureza ou a entidade exploradora das mesmas deve, para efeitos de averbamento, comunicar o facto à câmara municipal no prazo de 30 dias a contar da data do mesmo, enviando cópia à Direcção-Geral do Turismo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

@@ -4,4 +4,6 @@
 
 2 - Quando a classificação ou a capacidade máxima definitivas não coincidam com a classificação ou a capacidade provisórias, a decisão deve ser fundamentada.
 
-3 - A classificação e a capacidade máxima definitivas da casa de natureza são averbadas ao alvará de licença de utilização turística para casas de natureza, devendo para o efeito a Direcção-Geral do Turismo comunicar o facto à câmara municipal.
+3 - A classificação e a capacidade máxima definitivas das casas de natureza são averbadas ao alvará de licença ou de autorização de utilização para casas de natureza, devendo para o efeito a Direcção-Geral do Turismo comunicar o facto à câmara municipal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

@@ -4,10 +4,12 @@
 
 a) Prestar informação prévia sobre a possibilidade de instalação de casas de natureza;
 
-b) Licenciar a construção das casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º;
+b) Licenciar ou autorizar a realização de operações urbanísticas das casas de natureza;
 
-c) Promover a vistoria das casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º, já equipadas em condições de iniciar a sua actividade, para efeitos da emissão da licença de utilização turística para turismo de natureza;
+c) Promover a vistoria das casas de natureza, já equipadas em condições de iniciar a sua actividade, para efeitos da emissão da licença ou da autorização de utilização para casas de natureza;
 
-d) Apreender o alvará e determinar o consequente encerramento das casas de natureza turísticas cuja licença de utilização turística para turismo de natureza tenha caducado nos termos do disposto no presente diploma.
+d) Apreender o alvará de licença ou de autorização de utilização para casas de natureza e determinar o seu encerramento, quando as respectivas licenças ou autorizações tiverem caducado nos termos do disposto no presente diploma.
 
-2 - Para efeitos do presente diploma, compete ao presidente da câmara municipal emitir a licença de utilização turística para turismo de natureza das casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º
+2 - Para efeitos do presente diploma, compete ao presidente da câmara municipal emitir o alvará de licença ou de autorização de utilização para casas de natureza.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

@@ -2,11 +2,11 @@
 
 1 - Às casas e empreendimentos de turismo no espaço rural aplica-se o disposto no Decreto-Lei n.º 169/97, de 4 de Julho, e no Decreto Regulamentar n.º 37/97, de 25 de Setembro.
 
-2 - Os processos respeitantes à instalação de casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º são regulados pelo regime jurídico de licenciamento municipal de obras particulares, com as especificidades estabelecidas nos artigos seguintes, competindo às câmaras municipais o licenciamento respectivo.
+2 - Os processos respeitantes à instalação de casas de natureza são regulados pelo regime jurídico da urbanização e edificação, com as especificidades estabelecidas nos artigos seguintes, competindo às câmaras municipais o seu licenciamento ou a sua autorização.
 
-3 - Quando se prevejam obras de urbanização no presente diploma, aplica-se o regime de licenciamento previsto na lei geral para essa realidade.
+3 - Quando se prevejam obras de urbanização no presente diploma, aplica-se o regime previsto no número anterior.
 
-4 - Os pedidos de informação prévia e de licenciamento relativos à instalação de casas de natureza devem ser instruídos com os elementos constantes do número seguinte, devendo o interessado indicar no pedido a modalidade do serviço de hospedagem, bem como o nome e a classificação pretendidos.
+4 - Os pedidos de informação prévia e de licenciamento ou de autorização de operações urbanísticas relativos à instalação de casas de natureza devem ser instruídos nos termos da legislação referida no n.º 2, e ainda com os elementos constantes no número seguinte, devendo o interessado indicar no pedido a modalidade do serviço de hospedagem, bem como o nome e a classificação pretendidos.
 
 5 - O requerimento referido no número anterior é instruído com os seguintes elementos:
 
@@ -43,3 +43,7 @@ j) A indicação das línguas estrangeiras faladas pelo requerente;
 l) A identificação dos equipamentos de animação e desportivos ou outros de interesse cultural e recreativo disponíveis para utilização pelos hóspedes ou visitantes.
 
 7 - Os estudos e projectos das casas de natureza devem ser subscritos por arquitecto ou por arquitecto em colaboração com engenheiro civil, devidamente identificados.
+
+8 - Para os efeitos do disposto nos n.os 2 e 3 do artigo 19.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, os pareceres da Direcção-Geral do Turismo e do Instituto da Conservação da Natureza, emitidos, respectivamente, ao abrigo do disposto nos artigos 16.º, 18.º, 19.º e 23.º, são obrigatoriamente comunicados por aquelas entidades à câmara municipal competente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

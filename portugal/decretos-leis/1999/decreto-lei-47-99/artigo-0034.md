@@ -1,17 +1,5 @@
-###### Artigo 34.º — Caducidade da licença de utilização turística para casas de natureza
+###### Artigo 34.º — Legitimidade para proceder à intimação judicial para a prática de acto legalmente devido
 
-1 - A licença de utilização turística para casas de natureza caduca:
+Para efeito do disposto no artigo anterior, as associações patronais do sector do turismo que tenham personalidade jurídica podem intentar, em nome dos seus associados, os pedidos de intimação nele previstos.
 
-a) Se a casa não iniciar o seu funcionamento no prazo de um ano a contar da data da emissão do alvará da licença de utilização turística para casas de natureza ou do termo do prazo para a sua emissão;
-
-b) Se a casa se mantiver encerrada por período superior a um ano, salvo por motivo de obras;
-
-c) Quando seja dada à casa uma utilização diferente da prevista no respectivo alvará;
-
-d) Se não for requerida a aprovação da classificação da casa nos termos previstos no artigo seguinte;
-
-e) Quando, por qualquer motivo, a casa não puder ser classificada ou manter a classificação de casa de natureza.
-
-2 - Caducada a licença de utilização turística para casas de natureza, o alvará é apreendido pela câmara municipal, a pedido da Direcção-Geral do Turismo.
-
-3 - A apreensão do alvará tem lugar na sequência de notificação ao respectivo titular, sendo em seguida encerrada a casa.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

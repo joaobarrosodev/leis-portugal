@@ -1,5 +1,5 @@
-###### Artigo 28.º — Prazo para a emissão e deferimento tácito
+###### Artigo 28.º — Funcionamento das casas de natureza
 
-1 - A licença de utilização turística para casas de natureza é emitida pelo presidente da câmara municipal, com a faculdade de delegação nos vereadores ou nos directores de serviço, no prazo de 15 dias a contar da data da realização da vistoria referida no artigo anterior ou do termo do prazo para a sua realização, dela notificando o requerente, por correio registado, no prazo de 8 dias a contar da data da decisão.
+O funcionamento das casas de natureza depende apenas da titularidade do alvará de licença ou de autorização de utilização para casas de natureza, emitido nos termos do disposto no artigo anterior, o qual constitui, relativamente a estes empreendimentos, o alvará de licença ou autorização de utilização previsto nos artigos 62.º e 74.º do Decreto-Lei n.º 555/99, de 16 de Dezembro.
 
-2 - A falta de notificação no prazo de 23 dias a contar da data da realização da vistoria ou do termo do prazo para a sua realização vale como deferimento tácito do pedido de licença de utilização turística para casas de natureza.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

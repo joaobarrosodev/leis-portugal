@@ -2,12 +2,14 @@
 
 Para efeitos do presente diploma, compete à Direcção-Geral do Turismo, sem prejuízo de outras competências atribuídas por lei:
 
-a) Dar parecer, no âmbito dos pedidos de informação prévia, sobre a possibilidade da construção de casas de natureza;
+a) Dar parecer, no âmbito dos pedidos de informação prévia, sobre a possibilidade de licenciamento ou de autorização para a realização de obras de edificação relativas a casas de natureza;
 
-b) Dar parecer sobre os projectos de arquitectura das casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º;
+b) Dar parecer, no âmbito do pedido do licenciamento ou de autorização para a realização de obras de edificação, sobre os projectos de arquitectura das casas de natureza e sobre a localização das mesmas nos termos previstos no presente diploma;
 
-c) Autorizar as obras a realizar no interior das casas de natureza a que se refere a alínea anterior, quando não sujeitas a licenciamento municipal, nos casos previstos no presente diploma;
+c) Autorizar as obras previstas nas alíneas a) e b) do n.º 1 do artigo 6.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, quando as mesmas forem realizadas no interior das casas de natureza, nos termos previstos no presente diploma;
 
-d) Vistoriar as casas de natureza referidas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º, para efeitos da sua classificação, revisão da mesma ou desclassificação como casas de natureza;
+d) Vistoriar as casas de natureza para efeitos da sua classificação, revisão da mesma ou desclassificação como casas de natureza;
 
-e) Aprovar o nome e a classificação das casas de natureza referidas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º
+e) Aprovar o nome e a classificação das casas de natureza.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

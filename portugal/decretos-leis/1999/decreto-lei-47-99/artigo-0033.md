@@ -1,5 +1,5 @@
-###### Artigo 33.º — Utilização turística de edifícios sem anterior licença de utilização
+###### Artigo 33.º — Intimação judicial para a prática de acto legalmente devido
 
-1 - Se se pretender utilizar total ou parcialmente edifícios que não possuam licença de utilização para neles se proceder à instalação e exploração de uma das modalidades de casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º, essa utilização carece de licença de utilização turística para casas de natureza, a qual é precedida de parecer da Direcção-Geral do Turismo e do Instituto da Conservação da Natureza, a emitir, respectivamente, nos termos dos artigos 19.º, 20.º, 22.º e 23.º, com as necessárias adaptações, ainda que ela não implique a realização de obras ou implique apenas a realização de obras não sujeitas a licenciamento municipal.
+Decorridos os prazos para a prática de qualquer acto especialmente regulado no presente diploma sem que o mesmo se mostre praticado, aplica-se às casas de natureza, com as necessárias adaptações, o disposto nos artigos 111.º, 112.º e 113.º do Decreto-Lei n.º 555/99, de 16 de Dezembro.
 
-2 - Nos casos previstos no número anterior aplica-se o disposto no n.º 2 do artigo anterior.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

@@ -1,6 +1,6 @@
-###### Artigo 24.º — Obras não sujeitas a licenciamento municipal
+###### Artigo 24.º — Obras isentas ou dispensadas de licença municipal
 
-1 - Carecem de autorização da Direcção-Geral do Turismo as obras a realizar no interior das casas de natureza, quando não sujeitas a licenciamento municipal, desde que:
+1 - Carecem de autorização da Direcção-Geral do Turismo as obras previstas nas alíneas a) e b) do n.º 1 do artigo 6.º do Decreto-Lei n.º 555/99, de 16 de Dezembro, quando as mesmas forem realizadas no interior das casas de natureza, desde que:
 
 a) Se destinem a alterar a classificação ou a capacidade máxima da casa; ou
 
@@ -10,6 +10,8 @@ b) Sejam susceptíveis de prejudicar os requisitos mínimos exigíveis para a cl
 
 3 - A autorização a que se refere o n.º 1 deve ser emitida no prazo de 15 dias a contar da data da recepção da documentação, sob pena de o requerimento se entender como tacitamente deferido.
 
-4 - A Direcção-Geral do Turismo deve dar conhecimento à câmara municipal das obras que autorize nos termos dos números anteriores e, se for caso disso, da alteração da classificação ou da capacidade máxima da casa, para efeito do seu averbamento ao alvará da licença de utilização turística para casas de natureza.
+4 - A Direcção-Geral do Turismo deve dar conhecimento à câmara municipal das obras que autorize nos termos dos números anteriores e, se for caso disso, da alteração da classificação ou da capacidade máxima da casa, para efeito do seu averbamento ao alvará de licença ou de autorização de utilização para casas de natureza.
 
 5 - Se o interessado pretender realizar as obras referidas no n.º 1 durante a construção da casa, deve requerer previamente à Direcção-Geral do Turismo a respectiva autorização, aplicando-se nesse caso o disposto na parte final do n.º 2 e nos n.os 3 e 4.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

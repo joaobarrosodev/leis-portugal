@@ -8,12 +8,14 @@ b) Se o interessado, na sequência de vistoria efectuada ao empreendimento, não
 
 2 - Em casos excepcionais resultantes da complexidade e morosidade da execução dos trabalhos, o prazo previsto no número anterior pode ser prorrogado por um período não superior a 12 meses, a requerimento do interessado.
 
-3 - Sempre que as obras necessitem de licença camarária, o prazo para a sua realização é o fixado pela câmara municipal na respectiva licença de construção.
+3 - Sempre que as obras necessitem de licença ou autorização camarária, o prazo para a sua realização é o fixado pela câmara municipal na respectiva licença ou autorização.
 
 4 - Caso se verifique, na sequência de vistoria efectuada à casa, que a mesma não reúne os requisitos mínimos para poder ser classificada em qualquer modalidade das casas de natureza, deve ser determinado o seu imediato encerramento temporário até que sejam realizadas as obras ou eliminadas as deficiências que permitam atribuir-lhe uma nova classificação.
 
-5 - No caso previsto no número anterior, o presidente da câmara municipal, oficiosamente ou a solicitação da Direcção-Geral do Turismo, deve apreender o respectivo alvará de licença de utilização turística para casas de natureza enquanto não for atribuída à casa nova classificação.
+5 - No caso previsto no número anterior, o presidente da câmara municipal, oficiosamente ou a solicitação da Direcção-Geral do Turismo, deve apreender o respectivo alvará de licença ou de autorização de utilização para casas de natureza enquanto não for atribuída à casa nova classificação
 
 6 - À alteração da capacidade máxima das casas de natureza aplica-se, com as necessárias adaptações, o disposto no n.º 1.
 
 7 - Quando for requerida a reclassificação da casa de natureza pelo interessado, aplica-se, com as necessárias adaptações, o disposto nos artigos 36.º a 38.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

@@ -1,10 +1,10 @@
 ###### Artigo 18.º — Consulta ao Instituto da Conservação da Natureza
 
-1 - Sempre que o Instituto da Conservação da Natureza deva emitir parecer sobre o licenciamento da construção das casas de natureza, nos termos do disposto no n.º 1 do artigo 23.º, a câmara municipal deve consultar aquela entidade no âmbito da apreciação do pedido de informação prévia, remetendo-lhe para o efeito a documentação necessária no prazo de oito dias após a recepção do requerimento referido no artigo anterior.
+1 - Sempre que o Instituto da Conservação da Natureza deva emitir parecer sobre o licenciamento ou a autorização para a realização de obras de edificação referentes a casas de natureza, nos termos do disposto no n.º 1 do artigo 23.º, a câmara municipal deve consultar aquela entidade no âmbito da apreciação do pedido de informação prévia, remetendo-lhe para o efeito a documentação necessária no prazo de 10 dias após a recepção do requerimento referido no artigo anterior.
 
 2 - O parecer do Instituto da Conservação da Natureza destina-se:
 
-a) A verificar se as casas de natureza previstas nas subalíneas i), ii) e iii) da alínea b) do n.º 1 do artigo 2.º se localizam em áreas protegidas, como tal consideradas nos termos previstos no Decreto-Lei n.º 19/93, de 23 de Janeiro;
+a) A verificar se as casas de natureza se localizam em áreas protegidas como tal consideradas nos termos previstos no Decreto-Lei n.º 19/93, de 23 de Janeiro;
 
 b) A apreciar se os serviços de hospedagem previstos na alínea anterior contribuem, pela sua implantação e características arquitectónicas, para a criação de um produto integrado de valorização turística e ambiental nas áreas protegidas onde se insiram.
 
@@ -13,3 +13,5 @@ b) A apreciar se os serviços de hospedagem previstos na alínea anterior contri
 4 - A não emissão de parecer dentro do prazo fixado no n.º 3 entende-se como parecer favorável.
 
 5 - Quando desfavorável, o parecer do Instituto da Conservação da Natureza é vinculativo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

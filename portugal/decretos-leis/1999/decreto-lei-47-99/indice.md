@@ -52,7 +52,9 @@
 
 [Artigo 18.º — Consulta ao Instituto da Conservação da Natureza](artigo-0018.md)
 
-#### Secção III — Licenciamento da construção
+#### Secção III — Licenciamento ou autorização de operações urbanísticas
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12
 
 [Artigo 19.º — Parecer da Direcção-Geral do Turismo](artigo-0019.md)
 
@@ -64,29 +66,31 @@
 
 [Artigo 23.º — Parecer do Instituto da Conservação da Natureza](artigo-0023.md)
 
-[Artigo 24.º — Obras não sujeitas a licenciamento municipal](artigo-0024.md)
+[Artigo 24.º — Obras isentas ou dispensadas de licença municipal](artigo-0024.md)
 
-#### Secção IV — Licenciamento da utilização
+#### Secção IV — Licenciamento ou autorização da utilização
 
-[Artigo 25.º — Licença de utilização turística para casas de natureza](artigo-0025.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12
 
-[Artigo 26.º — Emissão da licença](artigo-0026.md)
+[Artigo 25.º — Licença ou autorização de utilização para casas de natureza](artigo-0025.md)
 
-[Artigo 27.º — Vistoria](artigo-0027.md)
+[Artigo 26.º — Vistoria](artigo-0026.md)
 
-[Artigo 28.º — Prazo para a emissão e deferimento tácito](artigo-0028.md)
+[Artigo 27.º — Alvará de licença ou de autorização de utilização para casas de natureza](artigo-0027.md)
 
-[Artigo 29.º — Alvará de licença de utilização turística para casas de natureza](artigo-0029.md)
+[Artigo 28.º — Funcionamento das casas de natureza](artigo-0028.md)
 
-[Artigo 30.º — Especificações do alvará](artigo-0030.md)
+[Artigo 29.º — Especificações do alvará](artigo-0029.md)
 
-[Artigo 31.º — Intimação judicial para um comportamento](artigo-0031.md)
+[Artigo 30.º — Modelo de alvará de licença ou autorização de utilização para casas de natureza](artigo-0030.md)
 
-[Artigo 32.º — Alteração ao uso fixado em anterior licença de utilização](artigo-0032.md)
+[Artigo 31.º — Alteração da utilização e concessão de licença ou autorização de utilização em edifícios sem anterior título de utilização](artigo-0031.md)
 
-[Artigo 33.º — Utilização turística de edifícios sem anterior licença de utilização](artigo-0033.md)
+[Artigo 32.º — Caducidade da licença ou da autorização de utilização para casas de natureza](artigo-0032.md)
 
-[Artigo 34.º — Caducidade da licença de utilização turística para casas de natureza](artigo-0034.md)
+[Artigo 33.º — Intimação judicial para a prática de acto legalmente devido](artigo-0033.md)
+
+[Artigo 34.º — Legitimidade para proceder à intimação judicial para a prática de acto legalmente devido](artigo-0034.md)
 
 #### Secção V — Classificação
 
@@ -169,3 +173,5 @@
 [Artigo 70.º — Regiões Autónomas](artigo-0070.md)
 
 [Artigo 71.º — Entrada em vigor](artigo-0071.md)
+
+[Assinatura](assinatura.md)
