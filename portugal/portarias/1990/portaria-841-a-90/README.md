@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-09-15 | Portaria n.º 841-A/90 |
+| 1995-02-27 | Portaria n.º 1113-A/90 e mais 2 atos |
