@@ -26,7 +26,7 @@
 
 [Artigo 7.º — Parecer do governador civil](artigo-0007.md)
 
-[Artigo 8.º — Parecer da Direcção-Geral da Energia](artigo-0008.md)
+[Artigo 8.º — Parecer da entidade competente no âmbito das instalações eléctricas](artigo-0008.md)
 
 [Artigo 9.º — Autorização do Serviço Nacional de Bombeiros](artigo-0009.md)
 
@@ -135,3 +135,5 @@
 [Artigo 56.º — Regiões Autónomas](artigo-0056.md)
 
 [Artigo 57.º — Entrada em vigor](artigo-0057.md)
+
+[Assinatura](assinatura.md)

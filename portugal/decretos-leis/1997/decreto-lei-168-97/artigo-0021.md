@@ -10,12 +10,16 @@ a) Dois técnicos da Direcção-Geral do Turismo;
 
 b) Um representante do órgão regional ou local de turismo;
 
-c) Um representante da FERECA - Federação da Restauração, Cafés, Pastelarias e Similares de Portugal, salvo se o requerente indicar no pedido de vistoria uma associação patronal que o represente.
+c) Um representante da FERECA - Federação da Restauração, Cafés, Pastelarias e Similares de Portugal;
+
+d) Um representante de outra associação patronal do sector, no caso de o requerente o indicar no pedido de vistoria.
 
 4 - O requerente participa na vistoria, sem direito a voto.
 
-5 - Compete ao director-geral do Turismo convocar as entidades referidas nas alíneas b) e c) do n.º 3 e o requerente, com a antecedência mínima de oito dias.
+5 - Compete ao director-geral do Turismo convocar as entidades referidas nas alíneas b) a d) do n.º 3 e o requerente com a antecedência mínima de oito dias.
 
-6 - A ausência dos representantes referidos nas alíneas b) e c) do n.º 3 e do requerente, desde que regularmente convocados, não é impeditiva nem constitui justificação da não realização da vistoria.
+6 - A ausência dos representantes referidos nas alíneas b) a d) do n.º 3 e do requerente, desde que regularmente convocados, não é impeditiva nem constitui justificação da não realização da vistoria.
 
 7 - Depois de proceder à vistoria, a comissão referida no número anterior elabora o respectivo auto, devendo entregar uma cópia ao requerente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 139/99 - Diário da República n.º 96/1999, Série I-A de 1999-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827), em vigor a partir de 1999-04-25
