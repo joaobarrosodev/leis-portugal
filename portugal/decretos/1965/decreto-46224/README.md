@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1965-03-13 | Decreto n.º 46224 |
+| 1965-08-16 | leis-portugal (ato por identificar) |
