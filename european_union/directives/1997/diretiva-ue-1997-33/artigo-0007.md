@@ -1,0 +1,21 @@
+###### Artigo 7º — Princípios aplicáveis aos encargos de interligação e aos sistemas de contabilização dos custos
+
+1. Os Estados-membros assegurarão que o disposto nos nºs 2 a 6 seja aplicável às organizações que operam as redes públicas de telecomunicações e/ou os serviços de telecomunicações acessíveis ao público indicados nas partes 1 e 2 do anexo I, que tenham sido notificadas pelas autoridades reguladoras nacionais como tendo um poder de mercado significativo.
+
+2. Os encargos de interligação seguirão os princípios da transparência e da orientação em função dos custos. A prova de que os encargos decorrem dos custos reais, incluindo uma taxa de compensação do investimento razoável, incumbe à organização que oferece a interligação às suas funcionalidades. As autoridades reguladoras nacionais podem pedir a uma organização que justifique plenamente os seus encargos de interligação e, quando adequado, exigir o ajustamento desses encargos. O disposto no presente número é igualmente aplicável às organizações indicadas na parte 3 do anexo I que tenham sido notificadas pelas autoridades reguladoras nacionais enquanto detentoras de poder de mercado significativo no mercado nacional em matéria de interligação.
+
+3. As autoridades reguladoras nacionais assegurarão a publicação, nos termos do nº 1 do artigo 14º, de uma oferta de interligação de referência. A oferta de interligação de referência incluirá a descrição das interligações oferecidas, discriminadas segundo componentes de acordo com as necessidades do mercado, bem como as respectivas condições de oferta, incluindo tarifas.
+
+Poderão ser estabelecidas diferentes tarifas, termos e condições de interligação para diferentes categorias de organizações autorizadas a fornecer redes e serviços sempre que tais diferenças possam ser objectivamente justificadas com base no tipo de interligação fornecida e/ou nas condições nacionais de licenciamento relevantes. As autoridades reguladoras nacionais deverão assegurar que tais diferenças não dêem origem a distorções de concorrência e, em especial, que a organização aplique tarifas, termos e condições de interligação adequadas ao facultar a interligação com os seus próprios serviços ou aos das suas empresas filiais ou associadas, nos termos da alínea a) do artigo 6º
+
+A autoridade reguladora nacional terá a possibilidade de impor alterações à oferta de interligação de referência sempre que tais alterações se justifiquem.
+
+O anexo IV contém uma lista de elementos exemplificativos que servem de ilustração à forma como poderão ser construídas as taxas de interligação, bem como as estruturas e elementos tarifários. Nos casos em que uma organização introduza alterações à oferta de interligação de referência publicada, as correcções que tenham sido exigidas pela autoridade reguladora nacional poderão ter efeitos retroactivos a contar da data de introdução da alteração.
+
+4. Os encargos de interligação serão suficientemente discriminados, de acordo com a legislação comunitária, de modo a que o requerente nada seja obrigado a pagar que não se relacione estritamente com o serviço pedido.
+
+5. A Comissão elaborará, nos termos do artigo 15º, recomendações sobre os sistemas de contabilidade de custos e separação de contas relativos à interligação. As autoridades reguladoras nacionais assegurarão que os sistemas de contabilização dos custos usados pelas organizações em causa sejam adequados à aplicação dos requisitos constantes do presente artigo e documentados de modo suficientemente pormenorizado, como indicado no anexo V.
+
+As autoridades reguladoras nacionais assegurarão que, mediante pedido, seja apresentada ao requerente uma descrição do sistema de contabilização dos custos na qual sejam indicadas as principais categorias de custos e as regras aplicadas para a imputação destes últimos à interligação. A conformidade com o sistema de contabilização dos custos será verificada pela autoridade reguladora nacional ou outro organismo competente, independente da organização de telecomunicações e aprovado pela autoridade reguladora nacional. Será publicada anualmente uma declaração relativa à conformidade.
+
+6. Caso existam, os encargos relacionados com a repartição dos custos das obrigações de serviço universal descritos no artigo 5º serão discriminados e enumerados separadamente.

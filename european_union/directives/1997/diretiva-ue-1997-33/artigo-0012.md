@@ -1,0 +1,15 @@
+###### Artigo 12º — Numeração
+
+1. Os Estados-membros assegurarão a oferta de números e séries de números adequados a todos os serviços de telecomunicações acessíveis ao público.
+
+2. Para assegurar a plena interoperabilidade das redes e serviços à escala europeia, os Estados-membros tomarão, nos termos do Tratado, todas as medidas necessárias para garantir a coordenação das suas posições nacionais nas organizações e instâncias internacionais onde sejam tomadas decisões sobre numeração, tendo em conta a eventual evolução da numeração na Europa.
+
+3. Os Estados-membros assegurarão que os planos nacionais de numeração das telecomunicações sejam controlados pela autoridade reguladora nacional, por forma a garantir a sua independência em relação às organizações que oferecem redes ou serviços de telecomunicações e a facilitar a portabilidade dos números. Para assegurar uma concorrência efectiva, as autoridades reguladoras nacionais garantirão que os processos de atribuição de números individuais e/ou de séries de números sejam transparentes, equitativos e atempados e ainda que a atribuição seja efectuada de modo objectivo, transparente e não discriminatório. As autoridades reguladoras nacionais podem definir condições para a utilização de determinados prefixos ou códigos abreviados, especialmente quando estes sejam utilizados para serviços de interesse público geral (por exemplo), serviços de número verde, serviços de facturação em quiosque, serviços de listas, serviços de emergência), ou para assegurar um acesso equitativo.
+
+4. As autoridades reguladoras nacionais assegurarão que os principais elementos dos planos nacionais de numeração, bem como todos os subsequentes aditamentos ou alterações, sejam publicados nos termos do nº 1 do artigo 14º, sob reserva unicamente de limitações impostas por motivos de segurança nacional.
+
+5. As autoridades reguladoras nacionais encorajarão a introdução, tão rápida quanto possível, da portabilidade dos números, opção através da qual os utilizadores finais que o desejem podem manter o seu número na rede telefónica pública fixa num determinado local, independentemente da organização que oferece o serviço, e assegurarão que esta opção esteja disponível, pelo menos em todos os grandes centros populacionais, o mais tardar em 1 de Janeiro de 2003.
+
+Para garantir que os encargos para o consumidor sejam razoáveis, as autoridades reguladoras nacionais deverão assegurar que os preços da interligação relacionada com o fornecimento desta funcionalidade sejam razoáveis.
+
+6. As autoridades reguladoras nacionais assegurarão que os planos e processos de numeração sejam aplicados de maneira a proporcionar um tratamento leal e equitativo a todos os fornecedores de serviços de telecomunicações acessíveis ao público. Em particular, os Estados-membros deverão assegurar que uma organização à qual tenha sido atribuída uma série de números evitará discriminações indevidas nas sequências de números utilizadas para dar acesso aos serviços de outros operadores de telecomunicações.
