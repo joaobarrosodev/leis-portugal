@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 269/94
+
+Cria as contas poupança-condomínio
+
+- Identificador: `pt:dre:624628:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1994-854129477)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1994/decreto-lei-269-94.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1994-10-25 | Decreto-Lei n.º 269/94 |
