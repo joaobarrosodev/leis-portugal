@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 272/2001
+
+Ao abrigo da autorização legislativa concedida pela Lei n.º 82/2001, de 3 de Agosto, opera a transferência de competência
+
+- Identificador: `pt:dre:621556:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34554375)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2001/decreto-lei-272-2001.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2001-10-13 | Decreto-Lei n.º 272/2001 |
