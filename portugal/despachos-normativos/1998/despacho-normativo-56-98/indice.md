@@ -15,3 +15,17 @@
 [Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)
+
+[1.º — Concursos](anexo/1.md)
+
+[2.º — Aplicações relevantes](anexo/2.md)
+
+[3.º — Critérios de selecção](anexo/3.md)
+
+[4.º — Critérios de hierarquização](anexo/4.md)
+
+[5.º — Incentivos](anexo/5.md)
+
+[6.º — Apoios à formação profissional](anexo/6.md)
+
+[7.º — Condições de acesso adicionais](anexo/7.md)
