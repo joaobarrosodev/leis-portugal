@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 54/75
+
+Remodela o actual sistema de registo da propriedade automóvel
+
+- Identificador: `pt:dre:159881:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1975-34433775)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1975/decreto-lei-54-75.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1975-02-12 | Decreto-Lei n.º 54/75 |
