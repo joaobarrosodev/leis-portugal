@@ -2,34 +2,40 @@
 
 1 - Serão objecto de concessão em regime de serviço público, precedida de concurso público:
 
-a) A exploração da actividade da SILOPOR, S. A., no porto de Lisboa, com gestão integrada dos terminais da Trafaria e no Beato;
+a) A exploração da actividade da SILOPOR, S. A., no porto de Lisboa, com gestão integrada dos terminais da Trafaria e do Beato, e a exploração do silo do interior de Vale de Figueira;
 
 b) A exploração da actividade da SILOPOR, S. A., no porto de Leixões.
 
-2 - Em conexão com a concessão da exploração dos silos da SILOPOR, será objecto de concessão a exploração do silo do interior de Vale da Figueira, activo da EPAC Comercial, Produtos para a Agricultura e Alimentação, S. A.
+2 - Os programas dos concursos e os respectivos cadernos de encargos são aprovados por portaria dos Ministros de Estado e das Finanças, da Segurança Social e do Trabalho e das Obras Públicas, Transportes e Habitação.
 
-3 - Os programas dos concursos e os respectivos cadernos de encargos são aprovados por portaria conjunta dos Ministros do Equipamento Social, das Finanças e do Trabalho e da Solidariedade.
+3 - Do programa do concurso de cada um dos concursos públicos têm de constar obrigatoriamente:
 
-4 - Dos cadernos de encargos devem constar obrigatoriamente:
+a) Os requisitos respeitantes à capacidade e aptidão dos concorrentes em termos financeiros, económicos e técnicos;
 
-a) Requisitos específicos que os concorrentes devem satisfazer;
+b) Os critérios de apreciação e avaliação das propostas;
 
-b) Condições gerais de exploração e tarifárias;
+c) As normas relativas à tramitação processual dos concursos;
 
-c) Conteúdo mínimo do contrato a celebrar;
+d) O montante das cauções a prestar pelos concorrentes;
 
-d) Duração da concessão;
+e) Os elementos mínimos do contrato de concessão.
 
-e) Montante da caução a prestar pelos concorrentes;
+4 - Do caderno de encargos de cada um dos concursos públicos têm de constar obrigatoriamente:
 
-f) Tramitação processual do concurso;
+a) As condições gerais de exploração e tarifárias;
 
-g) Critérios de apreciação dos concorrentes e das propostas;
+b) A duração da concessão;
 
-h) Regras quanto às contrapartidas a pagar pela concessionária;
+c) O montante da caução a prestar pela concessionária;
 
-i) Indicação de que em anexo serão identificados os trabalhadores afectos à concessão.
+d) As regras quanto às contrapartidas a pagar pela concessionária;
 
-5 - Dos critérios de apreciação das propostas, a que se refere a alínea g) do número anterior, constará obrigatoriamente como factor de avaliação das mesmas as garantias apresentadas pelos concorrentes no sentido de salvaguardar os postos de trabalho transferidos à data da adjudicação das concessões.
+e) A indicação dos trabalhadores da SILOPOR, S. A., afectos à concessão.
+
+5 - Dos critérios de apreciação das propostas, a que se refere a alínea b) do n.º 3 do presente artigo, constam, como factor de avaliação das mesmas, as garantias apresentadas pelos concorrentes no sentido de salvaguardar os postos de trabalho transferidos à data da adjudicação das concessões.
 
 6 - As minutas dos contratos de concessão serão aprovadas por resolução do Conselho de Ministros e as respectivas bases por decreto-lei.
+
+7 - As bases gerais da concessão estabelecem os termos em que devem ser repartidos entre o concedente Estado e as administrações portuárias as contrapartidas financeiras a pagar pela concessionária.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 29/2003 - Diário da República n.º 36/2003, Série I-A de 2003-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2003-198687), em vigor a partir de 2003-02-17
