@@ -205,3 +205,5 @@
 [Artigo 79.º — Norma transitória](artigo-0079.md)
 
 [Artigo 80.º — Norma revogatória](artigo-0080.md)
+
+[Assinatura](assinatura.md)

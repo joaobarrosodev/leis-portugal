@@ -1,7 +1,7 @@
 ###### Artigo 46.º — Concessionária do serviço público
 
-1 - O serviço público de radiodifusão é prestado por um operador de capitais públicos, cujos estatutos são aprovados por decreto-lei.
+1 - A concessão do serviço público de radiodifusão é atribuída à Rádio e Televisão de Portugal, SGPS, S. A., nos termos do contrato de concessão celebrado entre o Estado e a Radiodifusão Portuguesa, S. A.
 
-2 - A concessão do serviço público de radiodifusão é feita pelo prazo de 15 anos, renováveis, nos termos do respectivo contrato.
+2 - Os serviços de programas que integram o serviço público de radiodifusão são explorados pela Radiodifusão Portuguesa, S.A.
 
-3 - Os direitos de concessão são intransmissíveis.
+> Alterado pelo/a Artigo 20.º do/a [Lei n.º 33/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2003-656091), em vigor a partir de 2003-08-27
