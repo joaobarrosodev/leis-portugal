@@ -1,0 +1,29 @@
+###### Artigo 6.º — Tratamento
+
+1. Os Estados-Membros devem tomar as medidas necessárias para garantir que todos os veículos em fim de vida sejam armazenados (incluindo o armazenamento temporário) e tratados de acordo com os requisitos gerais previstos no artigo 4.o da Directiva 75/442/CEE e com os requisitos técnicos mínimos previstos no anexo I da presente directiva, sem prejuízo das regulamentações nacionais em matéria de saúde e ambiente.
+
+2. Os Estados-Membros devem tomar as medidas necessárias para garantir que qualquer estabelecimento ou empresa que efectue operações de tratamento obtenha uma autorização ou esteja inscrito junto das autoridades competentes, nos termos dos artigos 9.o, 10.o e 11.o da Directiva 75/442/CEE.
+
+A dispensa de autorização referida no n.o 1, alínea b), do artigo 11.o da Directiva 75/442/CEE pode ser aplicável às operações de valorização de resíduos de veículos em fim de vida tratados nos termos do ponto 3 do anexo I da presente directiva, desde que, antes da inscrição, as autoridades competentes procedam a uma inspecção, destinada a verificar:
+
+a) O tipo e a quantidade de resíduos a tratar;
+
+b) Os requisitos técnicos gerais a observar; e
+
+c) As precauções de segurança a tomar,
+
+de forma a cumprir os objectivos a que se refere o artigo 4.o da Directiva 75/442/CEE. Esta inspecção deve ser efectuada uma vez por ano, devendo os Estados-Membros que façam uso da dispensa acima referida enviar os respectivos resultados à Comissão.
+
+3. Os Estados-Membros devem tomar as medidas necessárias para garantir que qualquer estabelecimento ou empresa que proceda a operações de tratamento cumpra, no mínimo, as seguintes obrigações, nos termos do anexo I:
+
+a) Os veículos em fim de vida devem ser totalmente despojados antes de se proceder ao seu tratamento subsequente, ou devem ser tomadas disposições equivalentes, a fim de reduzir qualquer impacto ambiental adverso. Os componentes ou materiais rotulados ou de outro modo identificados nos termos do n.o 2 do artigo 4.o devem ser removidos antes de se proceder a qualquer outro tratamento.
+
+b) Os materiais e componentes perigosos devem ser removidos, seleccionados e separados de forma a não contaminarem os resíduos retalhados dos veículos em fim de vida.
+
+c) As operações de despojamento e o armazenamento devem ser efectuados de maneira a garantir a possibilidade de reutilização e valorização, especialmente de reciclagem, dos componentes dos veículos.
+
+As operações de tratamento de despoluição dos veículos em fim de vida referidas no ponto 3 do anexo I devem ser efectuadas com a maior brevidade possível.
+
+4. Os Estados-Membros devem tomar as medidas necessárias para garantir que a autorização ou a inscrição referidas no n.o 2 incluam todas as condições necessárias ao cumprimento dos requisitos previstos nos n.os 1, 2 e 3.
+
+5. Os Estados-Membros devem incentivar os estabelecimentos e empresas que efectuam as operações de tratamento a utilizar sistemas de gestão ambiental devidamente certificados.
