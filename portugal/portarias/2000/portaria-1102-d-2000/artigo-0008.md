@@ -8,4 +8,6 @@ b) As embarcações com mais de 9 m de comprimento de fora a fora (cff) só pode
 
 c) Não podem manter a bordo ou descarregar capturas em cuja composição a percentagem de espécies alvo de referência, relativamente ao total da captura, seja inferior à definida no anexo I ao presente Regulamento.
 
-2 - O disposto na alínea b) do número anterior não se aplica no caso da pesca dirigida à captura do camarão-branco-legítimo.
+2 - O disposto na alínea b) do número anterior não se aplica no caso de pesca dirigida à captura do camarão-branco-legítimo e nas águas da subárea dos Açores da ZEE nacional.
+
+> Alterado pelo/a [Portaria n.º 280/2002 - Diário da República n.º 63/2002, Série I-B de 2002-03-15](https://diariodarepublica.pt/dr/detalhe/portaria/280-2002-264681), em vigor a partir de 2002-03-19
