@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Castelo Rodrigo, município de Figueira de Castelo Rodrigo, com uma área de 1420 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Castelo Rodrigo, município de Figueira de Castelo Rodrigo, com uma área de 1298,5625 ha.
+
+> Alterado pelo/a [Portaria n.º 1427/95](https://diariodarepublica.pt/dr/detalhe/portaria/1427-1995-626982), publicado em 1995-11-27.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à Associação de Caçadores da Nave Redonda (registo no Instituto Florestal n.º 2.1092.92), com sede em Nave Redonda, Figueira de Castelo Rodrigo, a zona de caça associativa de Nave Redonda (processo n.º 1287 do Instituto Florestal).
 
