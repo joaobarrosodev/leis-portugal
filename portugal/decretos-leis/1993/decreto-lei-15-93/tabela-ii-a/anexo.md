@@ -22,6 +22,8 @@ DPT - dipropiltriptamina.
 
 Eticiclidina, PCE - N-etil-1-fenilciclo-hexilamina.
 
+Etriptamina — 3-(2-aminobutil)indol.
+
 Fenciclidina, PCP - 1-(1-fenilciclo-hexi) piperidina.
 
 Lisergida, LSD, LSD-25-(mais ou menos)-N-N-dietilisergamida; dietilamida do ácido dextro-lisérgico.
@@ -31,6 +33,8 @@ MDMA - 3,4-metilenadioxianfetamina.
 Mescalina - 3,4,5-trimetoxifenetilamina.
 
 4-metilaminorex - (mais ou menos)-cis-2-amino-4-metil-5-fenil-2-oxazolina.
+
+Metcatinona — 2-(metilamino)-1-fenilpropan-1-ona.
 
 MMDA - (mais ou menos)-5-metoxi-3,4-metilenodioxi-(alfa) metilfeniletilamina.
 
@@ -53,6 +57,8 @@ Tenociclidina, TCP - 1-[1-(2-tienil) ciclo-hexil] piperidina.
 TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 69/2001 - Diário da República n.º 47/2001, Série I-A de 2001-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2001-385468), em vigor a partir de 2001-02-25
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2000-580787), em vigor a partir de 2000-09-02
 

@@ -6,4 +6,8 @@
 
 3 - No caso do n.º 1, se o agente for consumidor ocasional, pode ser dispensado de pena.
 
+> Nota: [Lei n.º 30/2000 - Diário da República n.º 276/2000, Série I-A de 2000-11-29](https://diariodarepublica.pt/dr/detalhe/lei/30-2000-599720) O artigo 40.º é revogado pela Lei n.º 30/2000, de 29 de Novembro, excepto quanto ao cultivo.
+
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 30/2000 - Diário da República n.º 276/2000, Série I-A de 2000-11-29](https://diariodarepublica.pt/dr/detalhe/lei/30-2000-599720), em vigor a partir de 2001-07-01
+
 > Alterado pelo/a [Declaração de Rectificação n.º 20/93 - Diário da República n.º 43/1993, 1º Suplemento, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823), em vigor a partir de 1993-02-21
