@@ -39,3 +39,5 @@
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
+
+[Assinatura](assinatura.md)
