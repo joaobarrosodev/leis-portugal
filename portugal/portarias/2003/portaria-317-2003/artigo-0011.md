@@ -4,11 +4,7 @@
 
 a) Que tenham dado entrada fora do prazo fixado;
 
-b) Que não forem instruídas com todos os documentos referidos no artigo 9.º
-
-c) De realizador de projectos aprovados pelo ICAM e ainda não concluídos;
-
-d) Apresentadas por requerentes que não tenham a sua situação regularizada perante a administração fiscal e a segurança social.
+b) Apresentadas por requerentes que não tenham a sua situação regularizada perante a administração fiscal e a segurança social.
 
 2 - São admitidas condicionalmente a concurso as candidaturas:
 
@@ -23,3 +19,5 @@ b) Relativas a requerentes que não tenham cumprido obrigações anteriores para
 5 - Os processos de candidatura que não forem regularizados no prazo previsto no n.º 3 são rejeitados pelo ICAM.
 
 6 - Decididas as reclamações ou terminados os prazos para a sua apresentação, o ICAM deve tornar pública a lista das candidaturas admitidas a concurso mediante aviso afixado na sua sede e notificação a todos os candidatos.
+
+> Alterado pelo/a [Portaria n.º 653/2003](https://diariodarepublica.pt/dr/detalhe/portaria/653-2003-651160), publicado em 2003-07-29.

@@ -2,16 +2,12 @@
 
 A apreciação das candidaturas é feita pelo júri, no prazo máximo de 30 dias úteis, com base nos seguintes critérios:
 
-a) Qualidade artística do argumento cinematográfico;
+a) Qualidades artísticas e técnicas do argumento cinematográfico;
 
-b) Currículo do realizador;
+b) Potencialidades de comunicação do argumento com os públicos;
 
-c) Originalidade e capacidade de inovação do projecto;
+c) Currículo do realizador;
 
-d) Potencialidades de comunicação do projecto;
+d) Currículo do produtor.
 
-e) Currículo do produtor e respectiva demonstração de capacidade financeira;
-
-f) Consistência da previsão orçamental do projecto;
-
-g) Currículo dos demais técnicos que integram a equipa técnica.
+> Alterado pelo/a [Portaria n.º 653/2003](https://diariodarepublica.pt/dr/detalhe/portaria/653-2003-651160), publicado em 2003-07-29.

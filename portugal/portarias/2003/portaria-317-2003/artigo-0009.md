@@ -4,34 +4,44 @@
 
 2 - O requerimento a que se refere o número anterior é preenchido em formulário próprio fornecido pelo ICAM, instruído com os seguintes documentos e informações:
 
-a) Certidão do registo comercial do produtor;
+a) Currículo do produtor e dos co-produtores, se os houver;
 
-b) Balanço e demonstração de resultados analíticos dos últimos três anos demonstrativos da sua capacidade financeira;
+b) Currículo do realizador;
 
-c) Declarações comprovativas da regular situação do requerente perante a administração fiscal e a segurança social;
+c) Currículo do argumentista e de outros elementos da equipa técnica que o requerente considere relevantes;
 
-d) Registo do argumento cinematográfico na Inspecção-Geral das Actividades Culturais;
+d) Argumento cinematográfico e demais elementos que o requerente considere relevantes para a caracterização do projecto;
 
-e) Contratos celebrados com o realizador, o argumentista e o eventual autor da obra preexistente relativamente à respectiva adaptação para cinema, em conformidade com o disposto no Código do Direito de Autor e dos Direitos Conexos;
+e) Sinopse;
 
-f) Currículo do produtor;
+f) Datas previstas de rodagem, montagem, sonorização e entrega da cópia síncrona;
 
-g) Currículo do realizador;
+g) Contratos celebrados com o realizador, o argumentista e o eventual autor da obra preexistente relativamente à respectiva adaptação para cinema, em conformidade com o disposto no Código do Direito de Autor e dos Direitos Conexos;
 
-h) Currículo do argumentista, do director de fotografia, do autor da banda sonora e de outros elementos da equipa técnica que o requerente considere relevantes;
+h) Previsão orçamental do projecto, de acordo com o modelo estabelecido pelo ICAM e respectiva montagem financeira;
 
-i) Argumento cinematográfico e demais elementos que o requerente considere relevantes para a caracterização do projecto;
+i) Registo do argumento cinematográfico na Inspecção-Geral das Actividades Culturais;
 
-j) Previsão da composição das equipas técnica e criativa e dos estabelecimentos técnicos a utilizar;
+j) Certidão do registo comercial do produtor;
 
-k) Sinopse;
-
-l) Datas previstas de rodagem, montagem, sonorização e entrega da cópia síncrona;
-
-m) Previsão orçamental do projecto, de acordo com o modelo estabelecido pelo ICAM, e respectiva montagem financeira.
+k) Declarações comprovativas da regular situação do requerente perante a administração fiscal e a segurança social.
 
 3 - No caso de se tratar de candidatura ao sistema de apoio financeiro directo, devem ainda ser apresentados os seguintes documentos:
 
-a) Contratos de distribuição, difusão e edição da obra cinematográfica;
+a) Contratos de distribuição, difusão e edição da obra cinematográfica, se os houver;
 
-b) Contratos-promessa dos outros financiadores ou co-produtores.
+b) Montagem financeira comprovada com contratos de co-produção ou de participação financeira celebrados com os co-produtores ou financiadores e respectivos currículos;
+
+c) Currículos dos principais elementos da equipa técnica;
+
+d) Lista nominativa da equipa artística;
+
+e) Plano estratégico de exploração da obra;
+
+f) Documentos comprovativos do número de espectadores em sala, das duas últimas obras do realizador, bem como a indicação da respectiva difusão em televisão, edição videográfica e em outros suportes.
+
+4 - No caso de o pedido de apoio financeiro ser requerido por um realizador, não é exigida a apresentação dos documentos referidos nas alíneas a), g), j) e k) do n.º 2 do presente artigo.
+
+5 - No caso de o pedido de apoio financeiro ser requerido por um realizador, deverá este apresentar autorizações do argumentista e do autor da obra preexistente relativas à respectiva adaptação para cinema, se a elas houver lugar.
+
+> Alterado pelo/a [Portaria n.º 653/2003](https://diariodarepublica.pt/dr/detalhe/portaria/653-2003-651160), publicado em 2003-07-29.

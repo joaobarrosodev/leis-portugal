@@ -14,4 +14,4 @@ d) A composição do júri;
 
 e) Local e data e hora limites para a apresentação das candidaturas e o número de exemplares a apresentar;
 
-f) A menção de que se encontra disponível, para consulta, a acta da primeira reunião do júri onde se define a ponderação aplicável a cada um dos critérios estabelecidos no artigo 21.º ou 28.º do presente Regulamento.
+> Alterado pelo/a [Portaria n.º 653/2003](https://diariodarepublica.pt/dr/detalhe/portaria/653-2003-651160), publicado em 2003-07-29.

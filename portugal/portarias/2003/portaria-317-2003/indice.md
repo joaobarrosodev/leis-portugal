@@ -50,6 +50,8 @@
 
 [Artigo 21.º — Critérios de selecção](artigo-0021.md)
 
+[Artigo 21.º-A — Condições de atribuição do apoio financeiro](artigo-0021-a.md)
+
 [Artigo 22.º — Acordo de pré-produção](artigo-0022.md)
 
 [Artigo 23.º — Conteúdo do acordo de pré-produção](artigo-0023.md)

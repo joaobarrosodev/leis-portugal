@@ -2,18 +2,14 @@
 
 A apreciação das candidaturas é feita pelo júri, no prazo máximo de 30 dias úteis, com base nos seguintes critérios:
 
-a) Currículo do produtor e respectiva demonstração de capacidade financeira;
+a) Currículo do produtor e dos parceiros do produtor, considerando designadamente a relevância das respectivas participações financeiras;
 
 b) Currículo do realizador;
 
-c) Número de espectadores em sala obtido pelo realizador na sua última obra;
+c) Potencialidade de comunicação do argumento cinematográfico com os públicos;
 
-d) Montagem financeira do projecto;
+d) Número de espectadores em sala das duas últimas obras do realizador, bem como a respectiva difusão em televisão, em edição videográfica e em outros suportes;
 
-e) Currículo dos parceiros do produtor;
+e) Estratégias de distribuição.
 
-f) Potencialidade do argumento cinematográfico para captação de público;
-
-g) Garantias de distribuição;
-
-h) Currículo dos demais técnicos que integram a equipa técnica.
+> Alterado pelo/a [Portaria n.º 653/2003](https://diariodarepublica.pt/dr/detalhe/portaria/653-2003-651160), publicado em 2003-07-29.
