@@ -1,9 +1,5 @@
 ###### Artigo 30.º — (Facturação)
 
-1 - A taxa de instalação será facturada antecipadamente à data da montagem do ETCD.
+(Revogado.)
 
-2 - A taxa de assinatura, devida a partir do início da prestação de serviço, é facturada mensalmente.
-
-3 - O débito correspondente ao número de dias do primeiro mês em que se inicia o serviço será incluído na primeira facturação.
-
-4 - Para efeitos de cálculo do montante a ser debitado, considera-se a taxa diária igual a 1/30 da taxa mensal.
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

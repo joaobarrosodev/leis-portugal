@@ -1,3 +1,5 @@
 ###### Artigo 32.º — (Garantia)
 
-O TRANSDATA pode exigir do assinante, tanto no momento da assinatura do contrato como durante a sua vigência, a constituição de um depósito de garantia para salvaguarda de pagamento dos serviços contratados.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

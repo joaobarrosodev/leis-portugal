@@ -1,3 +1,5 @@
 ###### Artigo 23.º — (Contrato temporário)
 
-O contrato por um período inferior a 3 meses obriga o assinante ao pagamento antecipado das taxas de instalação e assinatura, sendo as demais condições de utilização as aplicáveis aos contratos com duração superior.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

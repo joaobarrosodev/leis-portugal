@@ -1,7 +1,5 @@
 ###### Artigo 35.º — (Direito subsidiário)
 
-Nos casos omissos do presente Regulamento aplicar-se-ão as disposições legais e regulamentares aplicáveis em matéria de telecomunicações.
+(Revogado.)
 
-Anexo II à Portaria n.º 291/85
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1985/05/11400/13431348.pdf)
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

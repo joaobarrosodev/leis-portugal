@@ -1,3 +1,5 @@
 ###### Artigo 18.º — (Sigilo)
 
-O TRANSDATA compromete-se a tomar as possíveis providências no sentido de assegurar e fazer respeitar, nos termos da legislação em vigor, o sigilo das comunicações efectuadas através do SCD-P.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

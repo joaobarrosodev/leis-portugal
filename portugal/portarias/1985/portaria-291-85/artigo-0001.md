@@ -1,3 +1,5 @@
 ###### Artigo 1.º — (Objecto)
 
-O Regulamento de Prestação do Serviço Público de Comunicação de Dados por Pacotes, adiante denominado SCD-P, fixa as normas de acesso à rede pública para dados TELEPAC e define as condições da sua utilização.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

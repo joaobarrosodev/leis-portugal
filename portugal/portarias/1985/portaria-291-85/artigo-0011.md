@@ -1,3 +1,5 @@
 ###### Artigo 11.º — (Casos de força maior)
 
-Em casos de força maior o TRANSDATA poderá assumir o risco de perda ou danificação do seu equipamento e material colocado nas instalações do assinante.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

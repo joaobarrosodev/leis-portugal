@@ -1,7 +1,5 @@
 ###### Artigo 8.º — (Desistência)
 
-1 - A desistência do pedido pelo assinante, após o pagamento da taxa de instalação e antes do início da prestação do serviço, não dá ao assinante direito à restituição da taxa.
+(Revogado.)
 
-2 - A desistência do pedido devida a demora no início da prestação de serviço imputável ao TRANSDATA dará lugar ao reembolso da taxa recebida.
-
-3 - Para efeitos do número anterior, considera-se como prazo máximo para início da prestação de serviço 30 dias após o pagamento da taxa de instalação.
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

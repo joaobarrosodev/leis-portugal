@@ -1,3 +1,5 @@
 ###### Artigo 25.º — (Alteração de nome)
 
-A alteração de nome, firma ou denominação social do assinante deve ser comunicada no prazo máximo de 2 meses ao TRANSDATA.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

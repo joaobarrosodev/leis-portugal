@@ -1,5 +1,5 @@
 ###### Artigo 22.º — (Duração)
 
-1 - O contrato normal terá uma duração mínima de 3 meses a contar da data do início da prestação de serviço.
+(Revogado.)
 
-2 - O contrato é renovável automaticamente por sucessivos períodos de 1 mês, salvo se houver denúncia por uma das partes.
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

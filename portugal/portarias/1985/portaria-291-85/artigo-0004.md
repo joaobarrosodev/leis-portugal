@@ -1,7 +1,5 @@
 ###### Artigo 4.º — (Âmbito)
 
-1 - O SCD-P é disponível ao assinante nas condições previstas no presente Regulamento
+(Revogado.)
 
-2 - O SCD-P cobre o território nacional.
-
-3 - No âmbito internacional são asseguradas as interligações com outros países.
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.

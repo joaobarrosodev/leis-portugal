@@ -1,5 +1,5 @@
 ###### Artigo 7.º — (Instalação)
 
-1 - A instalação do material e equipamento necessário à utilização do SCD-P fica condicionada pelo pagamento da taxa de instalação e assinatura do contrato de prestação de serviço.
+(Revogado.)
 
-2 - Quando a instalação exigir trabalhos especiais, cobrar-se-ão as importâncias adicionais que forem acordadas para cada caso.
+> Revogado pelo/a [Portaria n.º 930/92](https://diariodarepublica.pt/dr/detalhe/portaria/930-1992-232344), publicado em 1992-09-24.
