@@ -18,11 +18,9 @@ Incentivos
 
 1 - Os incentivos a conceder no âmbito deste Regime podem revestir as seguintes formas:
 
-a) Bonificação da taxa de juro, através do pagamento dos juros devidos pelos promotores às instituições de crédito protocoladas;
+a) Bonificação da taxa de juro, através do pagamento de juros devidos pelos promotores às instituições de crédito protocolares, acrescidos do respectivo imposto do selo, resultantes dos empréstimos bancários obtidos para as componentes do projecto de investimento a que se referem as alíneas a) a h), k) e l) do n.º 1 e o n.º 2 do artigo anterior;
 
-b) Acrescidos do respectivo imposto do selo, resultantes dos empréstimos bancários obtidos para as componentes do projecto de investimento a que se referem as alíneas a) a h), k) e l) do n.º 1 e o n.º 2 do artigo anterior;
-
-c) Subsídio a fundo perdido para as restantes componentes, não directamente produtivas do projecto, consideradas no artigo anterior.
+b) Subsídio a fundo perdido para as restantes componentes não directamente produtivas do projecto, consideradas no artigo anterior.
 
 2 - Poderá ainda ser objecto de bonificação da taxa de juro o valor excedente a que se refere a alínea c) do n.º 2 do artigo 10.º, com o limite aí referido.
 
@@ -61,3 +59,5 @@ Bonificação de juros
 1 - A bonificação dos juros corresponderá aos encargos que o promotor suporte durante o período de vida do empréstimo, com o limite de sete anos, incluindo o período de utilização e carência.
 
 2 - As taxas máximas de juro e as outras condições dos empréstimos a bonificar serão reguladas em protocolos a estabelecer entre o IAPMEI e as instituições de crédito financiadoras.»
+
+> Alterado pelo/a [Declaração de Rectificação n.º 10-AM/99](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-am-1999-347302), publicado em 1999-05-31.
