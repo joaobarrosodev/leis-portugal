@@ -18,6 +18,12 @@ Manda o Governo da República Portuguesa, pelo Ministro dos Assuntos Sociais, o 
 
 4. É acrescentada a seguinte observação às constantes da [Portaria n.º 690/74](https://diariodarepublica.pt/dr/detalhe/portaria/690-1974-472275):
 
+(p) O pessoal com seis anos de exercício profissional transita para a letra L, conforme dispõe o artigo 3.º do [Decreto n.º 534/76](https://diariodarepublica.pt/dr/detalhe/decreto/534-1976-431440), de 8 de Julho.
+
+Em consequência, no quadro 1.5 «De enfermagem» a observação (o) deve entender-se substituída por (p).
+
+> Alterado pelo/a [Portaria n.º 227/78](https://diariodarepublica.pt/dr/detalhe/portaria/227-1978-425550), publicado em 1978-04-22.
+
 5. Na colocação do pessoal nos lugares abrangidos pelo n.º 1 da presente portaria observar-se-á o preceituado nos n.os 1, 2 e 3 do artigo 65.º do [Decreto-Lei n.º 413/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1971-632738), de 27 de Setembro, por força do disposto no artigo 12.º do [Decreto-Lei n.º 692/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/692-1970-414417), de 31 de Dezembro.
 
 Ministério dos Assuntos Sociais, 16 de Dezembro de 1976. - O Ministro dos Assuntos Sociais, Armando Bacelar.
