@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 427/89
+
+Define o regime de constituição, modificação e extinção da relação jurídica de emprego na Administração Pública
+
+- Identificador: `pt:dre:550586:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1989-169831604)
+- Registo no leis-portugal: `data/portugal/decretos-leis/1989/decreto-lei-427-89.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1989-12-07 | Decreto-Lei n.º 427/89 |
