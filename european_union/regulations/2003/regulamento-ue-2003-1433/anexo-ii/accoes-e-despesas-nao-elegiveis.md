@@ -1,16 +1,16 @@
-## ANEXO II — Acções e despesas não elegíveis
+### Acções e despesas não elegíveis
 
 1. Custos de produção de carácter geral, nomeadamente com:
 
-- sementes, micélio e plantas,
+— sementes, micélio e plantas,
 
-- produtos fitofarmacêuticos, incluindo materiais de controlo integrado, fertilizantes e outros factores de produção,
+— produtos fitofarmacêuticos, incluindo materiais de controlo integrado, fertilizantes e outros factores de produção,
 
-- despesas de embalagem, armazenagem e acondicionamento, mesmo no âmbito de novos processos, bem como custos das embalagens,
+— despesas de embalagem, armazenagem e acondicionamento, mesmo no âmbito de novos processos, bem como custos das embalagens,
 
-- despesas de recolha ou transporte (interno ou externo),
+— despesas de recolha ou transporte (interno ou externo),
 
-- despesas de funcionamento (nomeadamente com electricidade, combustível e manutenção).
+— despesas de funcionamento (nomeadamente com electricidade, combustível e manutenção).
 
 2. Despesas gerais.
 
@@ -40,8 +40,6 @@
 
 15. Contratos de subcontratação relativos a acções ou despesas referidas na presente lista.
 
-16. IVA e outros impostos ou encargos, nas condições estabelecidas no ponto 4 da regra n.o 7 do Regulamento (CE) n.o 1685/2000(1).
+16. IVA e outros impostos ou encargos, nas condições estabelecidas no ponto 4 da regra n.º 7 do Regulamento (CE) n.º 1685/2000 ([^22^](http://publications.europa.eu/resource/cellar/89929eee-780d-45f4-b684-daf10cfbd8c8.0010.03/DOC_1#E0022)).
 
 17. Investimentos relativos à transformação de produtos frescos (não são consideradas transformação as operações efectuadas pelas organizações de produtores para a preparação de produtos com vista à sua comercialização, nomeadamente a limpeza, o corte, a apara, a secagem e a embalagem).
-
-(1) JO L 242 de 27.9.2000, p. 18.

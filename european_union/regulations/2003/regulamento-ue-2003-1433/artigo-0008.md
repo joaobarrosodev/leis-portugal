@@ -1,6 +1,4 @@
-### CAPÍTULO IV PROGRAMAS OPERACIONAIS — Artigo 8.o
-
-Teor dos programas operacionais
+###### Artigo 8.º — Teor dos programas operacionais
 
 1. Os programas operacionais incluirão os seguintes elementos:
 
@@ -22,6 +20,6 @@ iii) os dados necessários para justificar níveis diferentes de contribuições
 
 iv) o orçamento e o calendário de execução das acções relativamente a cada ano de execução do programa.
 
-2. Os programas operacionais podem incluir elementos não previstos no n.o 1, nomeadamente os elementos previstos no anexo I.
+2. Os programas operacionais podem incluir elementos não previstos no n.º 1, nomeadamente os elementos previstos no anexo I.
 
-3. Os programas operacionais não incluirão operações ou despesas constantes da lista do anexo II, nem quaisquer outras operações ou despesas incluídas nas medidas adoptadas pelos Estados-Membros nos termos do artigo 25.o
+3. Os programas operacionais não incluirão operações ou despesas constantes da lista do anexo II, nem quaisquer outras operações ou despesas incluídas nas medidas adoptadas pelos Estados-Membros nos termos do artigo 25.º
