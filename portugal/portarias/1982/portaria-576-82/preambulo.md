@@ -98,6 +98,18 @@ c) Passagem do duplicado ou substituição do certificado ... 2500$00
 
 d) Cancelamento do certificado ... 1000$00
 
+3.4 - Inspecção para efeitos de emissão de certificados ADR e RPE:
+
+a) Inspecção dos veículos e passagem do respectivo certificado, por unidade ... 7500$00
+
+b) Revalidação do certificado ... 2500$00
+
+c) Passagem de duplicado ou substituição do certificado ... 2500$00
+
+d) Cancelamento do certificado ... 1000$00
+
+> Aditado pelo/a [Portaria n.º 704/85](https://diariodarepublica.pt/dr/detalhe/portaria/704-1985-177066), publicado em 1985-09-21.
+
 4 - Homologações
 
 4.1 - Visto em catálogos de veículos, motores ou tabelas de pneumáticos ... 1000$00
@@ -120,7 +132,9 @@ b) Projectos de construção ou transformação de caixas ou outros órgãos de 
 
 c) Projectos de publicidade em veículos ... 2500$00
 
-d) Modelos de dispositivos de pré-sinalização, cintos de segurança, capacetes de protecção e outros ... 1000$00
+d) Modelos de dispositivos de pré-sinalização, cintos de segurança, capacetes de protecção e outros acessórios ou componentes ... 2000$00
+
+> Alterado pelo/a [Portaria n.º 704/85](https://diariodarepublica.pt/dr/detalhe/portaria/704-1985-177066), publicado em 1985-09-21.
 
 e) Modelos de dispositivos que permitam consumir gás ou outro carburante especial ... 1250$00
 
@@ -132,11 +146,17 @@ e) Modelos de dispositivos que permitam consumir gás ou outro carburante especi
 
 a) Veículos em quadro para efeitos de carroçamento ... 500$00
 
-b) Máquinas industriais ... 500$00
+b) Máquinas industriais ... 1000$00
+
+> Alterado pelo/a [Portaria n.º 704/85](https://diariodarepublica.pt/dr/detalhe/portaria/704-1985-177066), publicado em 1985-09-21.
 
 c) Veículos cujos pesos e dimensões excedem os previstos nos artigos 18.º e 19.º do Código da Estrada (por veículo e por viagem) ... 1000$00
 
 5.3 - Aprovação de contentores por modelo e passagem do respectivo certificado, de acordo com a resolução n.º 31 do grupo de peritos dos problemas aduaneiros relativos a transportes do Comité dos Transportes Interiores da Comissão Económica para a Europa ... 10500$00
+
+5.4 - Autorização para instalação e uso de luzes avisadoras, azuis ou amarelas ... 1000$00
+
+> Aditado pelo/a [Portaria n.º 704/85](https://diariodarepublica.pt/dr/detalhe/portaria/704-1985-177066), publicado em 1985-09-21.
 
 II - Ensino de condução
 
