@@ -1,5 +1,5 @@
-###### Artigo 1899.º — (Entrega dos bens ao filho)
+###### Artigo 1899.º — (Dispensa de prestação de contas)
 
-1. Os pais devem entregar ao filho logo que este adquira a maioridade ou seja emancipado, não sendo incapaz por outra causa, todos os bens que lhe pertençam, sem prejuízo do disposto no artigo 131.º
+Os pais não são obrigados a prestar contas da sua administração, sem prejuízo do disposto no artigo 1920.º
 
-2. Os móveis devem ser restituídos no estado em que se encontrarem; não existindo, pagarão os pais o valor deles, excepto se houverem sido consumidos em uso comum ao filho ou tiverem perecido por causa não imputável aos progenitores.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

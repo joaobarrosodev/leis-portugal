@@ -1,3 +1,5 @@
-###### Artigo 1856.º — (Alimentos provisórios)
+###### Artigo 1856.º — (Perfilhação de filho falecido)
 
-O filho menor, interdito ou inabilitado tem direito a alimentos provisórios desde a proposição da acção, contanto que o tribunal considere provável o reconhecimento.
+A perfilhação posterior à morte do filho só produz efeitos em favor dos seus descendentes.
+
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,3 +1,5 @@
-###### Artigo 1987.º — (Efeitos)
+###### Artigo 1987.º — (Estabelecimento e prova da filiação natural)
 
-A adopção restrita apenas atribui ao adoptado e aos adoptantes os direitos e deveres estabelecidos na lei.
+Depois de decretada a adopção plena não é possível estabelecer a filiação natural do adoptado nem fazer a prova dessa filiação fora do processo preliminar de publicações.
+
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

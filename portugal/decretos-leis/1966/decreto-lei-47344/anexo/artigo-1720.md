@@ -4,8 +4,8 @@
 
 a) O casamento celebrado sem precedência do processo de publicações;
 
-b) O casamento celebrado por quem tenha completado sessenta anos de idade, sendo do sexo masculino, ou cinquenta, sendo do sexo feminino;
+b) O casamento celebrado por quem tenha completado sessenta anos de idade.
 
-c) O casamento celebrado por quem tenha filhos legítimos, ainda que maiores ou emancipados.
+2. O disposto no número anterior não obsta a que os nubentes façam entre si doações.
 
-2. O disposto no número anterior não obsta a que os nubentes façam entre si doações, ou o futuro marido constitua um dote em benefício da mulher.
+> Alterado pelo/a Artigo 87.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

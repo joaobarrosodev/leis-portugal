@@ -1,6 +1,6 @@
 ###### Artigo 1607.º — (Vínculo de adopção)
 
-1. O impedimento do vínculo de adopção restrita obsta aos seguintes casamentos:
+O impedimento do vínculo de adopção restrita obsta ao casamento:
 
 a) Do adoptante, ou seus parentes na linha recta, com o adoptado ou seus descendentes;
 
@@ -10,4 +10,4 @@ c) Do adoptante com o que foi cônjuge do adoptado;
 
 d) Dos filhos adoptivos da mesma pessoa, entre si.
 
-2. O parentesco ilegítimo só é relevante para o efeito da alínea a) do número precedente quando estiver legalmente reconhecido.
+> Alterado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

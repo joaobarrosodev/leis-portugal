@@ -1,5 +1,5 @@
-###### Artigo 1894.º — (Frutos dos bens usufruídos)
+###### Artigo 1894.º — (Confirmação dos actos pelo tribunal)
 
-1. Os frutos dos bens usufruídos pelos pais pertencem a ambos os progenitores.
+O tribunal pode confirmar os actos praticados pelos pais sem a necessária autorização.
 
-2. Mas, se apenas algum deles tiver o usufruto legal, os frutos só a esse pertencem, qualquer que seja o regime de bens do casamento.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

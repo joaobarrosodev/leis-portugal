@@ -1,5 +1,5 @@
-###### Artigo 1798.º — (Fixação judicial da concepção)
+###### Artigo 1798.º — (Concepção)
 
-1. É admitida, em qualquer caso, acção judicial destinada a provar que o período de gestação do filho foi inferior a cento e oitenta dias ou superior a trezentos.
+O momento da concepção do filho é fixado, para os efeitos legais, dentro dos primeiros cento e vinte dias dos trezentos que precederam o seu nascimento, salvas as excepções dos artigos seguintes.
 
-2. Esta acção pode ser intentada por qualquer interessado ou pelo Ministério Público, devendo o tribunal, no caso de procedência, fixar a época provável da concepção.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,13 +1,9 @@
 ###### Artigo 1950.º — (Exoneração do tutor)
 
-1. O tutor pode ser exonerado do cargo:
+O tutor pode, a seu pedido, ser exonerado do cargo pelo tribunal de menores:
 
 a) Se sobrevier alguma das causas de escusa;
 
-b) Se vier a verificar-se que a função de tutor deveria ter sido atribuída a outro parente do pupilo;
+b) Ao fim de três anos, nos casos em que o tutor se poda ter escusado a aceitar o cargo, se subsistir a causa da escusa.
 
-c) Ao fim de três anos, nos casos em que o tutor tem a liberdade de aceitar ou recusar o cargo;
-
-d) Ao fim de cinco anos, se o tutor tiver sido designado nos termos do artigo 1930.º e existirem parentes do mesmo grau e sexo igualmente idóneos.
-
-2. Compete ao tribunal de menores conceder a exoneração, a requerimento do próprio tutor ou, no caso da alínea b) do número anterior, também a pedido da pessoa que o deva substituir.
+> Alterado pelo/a Artigo 111.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

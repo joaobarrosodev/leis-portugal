@@ -1,5 +1,5 @@
-###### Artigo 1801.º — (Presunção de legitimidade)
+###### Artigo 1801.º — (Exames de sangue e outros métodos científicos)
 
-1. Presume-se legítimo o filho nascido ou concebido na constância do matrimónio da mãe, nos termos dos artigos 1796.º a 1798.º e salvo o disposto nos artigos 1803.º e 1804.º
+Nas acções relativas à filiação são admitidos como meios de prova os exames de sangue e quaisquer outros métodos cientificamente comprovados.
 
-2. O momento da dissolução do casamento por divórcio ou da sua anulação é o do trânsito em julgado da respectiva sentença; o casamento católico, porém, só se considera nulo a partir do registo da sentença proferida pelos tribunais eclesiásticos.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

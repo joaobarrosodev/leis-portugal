@@ -1,13 +1,11 @@
-###### Artigo 1830.º — (Forma)
+###### Artigo 1830.º — (Reinício da presunção de paternidade)
 
-A perfilhação pode fazer-se:
+Para o efeito do disposto no n.º 1 do artigo 1826.º, são equiparados a novo casamento:
 
-a) Por declaração no acto do registo de nascimento do filho;
+a) A reconciliação dos cônjuges separados judicialmente de pessoas e bens;
 
-b) Por declaração prestada perante o funcionário do registo civil posteriormente ao registo de nascimento;
+b) O regresso do ausente;
 
-c) Por testamento;
+c) O trânsito em julgado da sentença que, sem ter decretado o divórcio ou a separação judicial de pessoas e bens, pôs termo ao respectivo processo.
 
-d) Por escritura pública;
-
-e) Por termo lavrado em juízo.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,5 +1,5 @@
-###### Artigo 1976.º — (Espécies de adopção)
+###### Artigo 1976.º — (Adopção pelo tutor ou administrador legal de bens)
 
-1. A adopção é plena ou restrita, consoante a extensão dos seus efeitos.
+O tutor ou administrador legal de bens só pode adoptar o menor depois de aprovadas as contas da tutela ou administração de bens e saldada a sua responsabilidade.
 
-2. A adopção restrita pode a todo o tempo, a requerimento dos adoptantes, ser convertida em adopção plena, desde que se verifiquem os requisitos para esta exigidos.
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,7 +1,5 @@
-###### Artigo 1897.º — (Prestação de caução)
+###### Artigo 1897.º — (Exercício da administração)
 
-1. Os pais não são obrigados a prestar caução como usufrutuários, excepto se passarem a segundas núpcias.
+Os pais devem administrar os bens dos filhos com o mesmo cuidado com que administram os seus.
 
-2. Mas, se ao filho couberem valores móveis cujo usufruto ou administração pertença aos pais, devem estes prestar caução sempre que, considerando o valor dos bens, o tribunal de menores a julgue necessária, a pedido das pessoas com legitimidade para a acção de inibição do poder paternal.
-
-3. Se os pais, sendo exigida a caução, a não prestarem, é aplicável o disposto no artigo 1470.º
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

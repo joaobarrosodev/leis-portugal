@@ -1,11 +1,5 @@
-###### Artigo 1813.º — (Meios de prova. Posse de estado)
+###### Artigo 1813.º — (Improcedência da acção oficiosa)
 
-1. Na acção de vindicação da legitimidade é lícito usar todos os meios de prova.
+A improcedência da acção oficiosa não obsta a que seja intentada nova acção de investigação de maternidade, ainda que fundada nos mesmos factos.
 
-2. Em caso de dúvida, prevalece a presunção da legitimidade, desde que o filho tenha vivido sempre na posse desse estado.
-
-3. Existe posse do estado de filho legítimo, quando se verifiquem, cumulativamente, os seguintes requisitos:
-
-a) Ser a pessoa reputada e tratada como filho legítimo pelos seus progenitores ou por aqueles que pretende fazer reconhecer como tais;
-
-b) Ser reputado como tal nas relações sociais, especialmente nas respectivas famílias.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -186,9 +186,9 @@
 
 [Artigo 55.º — (Separação judicial de pessoas e bens e divórcio)](anexo/artigo-0055.md)
 
-[Artigo 56.º — (Filiação legítima)](anexo/artigo-0056.md)
+[Artigo 56.º — (Constituição da filiação)](anexo/artigo-0056.md)
 
-[Artigo 57.º — (Relações entre pais e filhos legítimos)](anexo/artigo-0057.md)
+[Artigo 57.º — (Relações entre pais e filhos)](anexo/artigo-0057.md)
 
 [Artigo 58.º — (Legitimação)](anexo/artigo-0058.md)
 
@@ -196,7 +196,7 @@
 
 [Artigo 60.º — (Filiação adoptiva)](anexo/artigo-0060.md)
 
-[Artigo 61.º — (Requisitos especiais da legitimação, perfilhação ou adopção)](anexo/artigo-0061.md)
+[Artigo 61.º — (Requisitos especiais da perfilhação ou adopção)](anexo/artigo-0061.md)
 
 ##### Subsecção VI — Lei reguladora das sucessões
 
@@ -368,7 +368,7 @@
 
 [Artigo 131.º — (Pendência de acção de interdição ou inabilitação)](anexo/artigo-0131.md)
 
-[Artigo 132.º — (Factos constitutivos da emancipação)](anexo/artigo-0132.md)
+[Artigo 132.º — (Emancipação)](anexo/artigo-0132.md)
 
 [Artigo 133.º — (Efeitos da emancipação)](anexo/artigo-0133.md)
 
@@ -429,6 +429,8 @@
 [Artigo 157.º — (Campo de aplicação)](anexo/artigo-0157.md)
 
 [Artigo 158.º — (Aquisição da personalidade)](anexo/artigo-0158.md)
+
+[Artigo 158.º-A — (Nulidade do acto de constituição ou instituição)](anexo/artigo-0158-a.md)
 
 [Artigo 159.º — (Sede)](anexo/artigo-0159.md)
 
@@ -506,7 +508,9 @@
 
 [Artigo 194.º — (Efeitos da extinção)](anexo/artigo-0194.md)
 
-### Capítulo III — Associações não reconhecidas e comissões especiais
+### Capítulo III — Associações sem personalidade jurídica e comissões especiais
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 195.º — (Organização e administração)](anexo/artigo-0195.md)
 
@@ -2386,7 +2390,7 @@
 
 [Artigo 969.º — (Revogação da proposta de doação)](anexo/artigo-0969.md)
 
-[Artigo 970.º — (Causas de revogação)](anexo/artigo-0970.md)
+[Artigo 970.º — (Revogação da doação)](anexo/artigo-0970.md)
 
 [Artigo 971.º — (Filhos supervenientes)](anexo/artigo-0971.md)
 
@@ -3978,7 +3982,7 @@
 
 [Artigo 1602.º — (Impedimentos dirimentes relativos)](anexo/artigo-1602.md)
 
-[Artigo 1603.º — (Parentesco ilegítimo não reconhecido)](anexo/artigo-1603.md)
+[Artigo 1603.º — (Prova da maternidade ou paternidade)](anexo/artigo-1603.md)
 
 [Artigo 1604.º — (Impedimentos impedientes)](anexo/artigo-1604.md)
 
@@ -3990,7 +3994,7 @@
 
 [Artigo 1608.º — (Vínculo de tutela, curatela ou administração legal de bens)](anexo/artigo-1608.md)
 
-[Artigo 1609.º — (Dispensas)](anexo/artigo-1609.md)
+[Artigo 1609.º — (Dispensa)](anexo/artigo-1609.md)
 
 ##### Subsecção II — Processo preliminar de publicações
 
@@ -3998,7 +4002,7 @@
 
 [Artigo 1611.º — (Declaração de impedimentos)](anexo/artigo-1611.md)
 
-[Artigo 1612.º — (Oposição dos pais ou do tutor)](anexo/artigo-1612.md)
+[Artigo 1612.º — (Autorização dos pais ou do tutor)](anexo/artigo-1612.md)
 
 [Artigo 1613.º — (Despacho final)](anexo/artigo-1613.md)
 
@@ -4168,19 +4172,27 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 1671.º — (Deveres recíprocos dos cônjuges)](anexo/artigo-1671.md)
+[Artigo 1671.º — (Igualdade dos cônjuges)](anexo/artigo-1671.md)
 
-[Artigo 1672.º — (Residência da mulher)](anexo/artigo-1672.md)
+[Artigo 1672.º — (Deveres dos cônjuges)](anexo/artigo-1672.md)
 
-[Artigo 1673.º — (Dever de assistência)](anexo/artigo-1673.md)
+[Artigo 1673.º — (Residência da família)](anexo/artigo-1673.md)
 
-[Artigo 1674.º — (Poder marital)](anexo/artigo-1674.md)
+[Artigo 1674.º — (Dever de cooperação)](anexo/artigo-1674.md)
 
-[Artigo 1675.º — (Direito ao nome)](anexo/artigo-1675.md)
+[Artigo 1675.º — (Dever de assistência)](anexo/artigo-1675.md)
 
-[Artigo 1676.º — (Outros direitos da mulher)](anexo/artigo-1676.md)
+[Artigo 1676.º — (Dever de contribuir para os encargos da vida familiar)](anexo/artigo-1676.md)
 
-[Artigo 1677.º — (Governo doméstico)](anexo/artigo-1677.md)
+[Artigo 1677.º — (Direito ao nome)](anexo/artigo-1677.md)
+
+[Artigo 1677.º-A — (Viuvez e segundas núpcias)](anexo/artigo-1677-a.md)
+
+[Artigo 1677.º-B — (Divórcio e separação judicial de pessoas e bens)](anexo/artigo-1677-b.md)
+
+[Artigo 1677.º-C — (Privação judicial do uso do nome)](anexo/artigo-1677-c.md)
+
+[Artigo 1677.º-D — (Exercício de profissão ou outra actividade)](anexo/artigo-1677-d.md)
 
 [Artigo 1678.º — (Administração dos bens do casal)](anexo/artigo-1678.md)
 
@@ -4190,7 +4202,11 @@
 
 [Artigo 1681.º — (Exercício da administração)](anexo/artigo-1681.md)
 
-[Artigo 1682.º — (Alienação de bens entre vivos)](anexo/artigo-1682.md)
+[Artigo 1682.º — (Alienação ou oneração de móveis)](anexo/artigo-1682.md)
+
+[Artigo 1682.º-A — (Alienação ou oneração de imóveis e de estabelecimento comercial)](anexo/artigo-1682-a.md)
+
+[Artigo 1682.º-B — (Disposição do direito ao arrendamento)](anexo/artigo-1682-b.md)
 
 [Artigo 1683.º — (Aceitação de doações e sucessões. Repúdio da herança ou do legado)](anexo/artigo-1683.md)
 
@@ -4212,7 +4228,7 @@
 
 [Artigo 1691.º — (Dívidas que responsabilizam ambos os cônjuges)](anexo/artigo-1691.md)
 
-[Artigo 1692.º — (Dívidas da exclusiva responsabilidade de um dos cônjuges)](anexo/artigo-1692.md)
+[Artigo 1692.º — (Dívidas da responsabilidade de um dos cônjuges)](anexo/artigo-1692.md)
 
 [Artigo 1693.º — (Dívidas que oneram doações, heranças ou legados)](anexo/artigo-1693.md)
 
@@ -4318,6 +4334,8 @@
 
 ##### Subsecção V — Regime dotal
 
+> Revogado pelo/a Artigo 88.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
 [Artigo 1738.º — (Disposições aplicáveis)](anexo/artigo-1738.md)
 
 [Artigo 1739.º — (Constituição do dote)](anexo/artigo-1739.md)
@@ -4382,9 +4400,9 @@
 
 [Artigo 1766.º — (Caducidade)](anexo/artigo-1766.md)
 
-### Capítulo XI — Separação dos cônjuges e dos bens
+### Capítulo XI — Simples separação judicial de bens
 
-#### Secção I — Simples separação judicial de bens
+> Alterado pelo/a Artigo 92.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 1767.º — (Fundamento da separação)](anexo/artigo-1767.md)
 
@@ -4398,367 +4416,437 @@
 
 [Artigo 1772.º — (Separação de bens com outros fundamentos)](anexo/artigo-1772.md)
 
-#### Secção II — Separação judicial de pessoas e bens
+### Capítulo XII — Divórcio e separação judicial de pessoas e bens
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+#### Secção I — Divórcio
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 ##### Subsecção I — Disposições gerais
 
-[Artigo 1773.º — (Separação litigiosa e por mútuo consentimento)](anexo/artigo-1773.md)
+> Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1774.º — (Efeitos)](anexo/artigo-1774.md)
+[Artigo 1773.º — (Modalidades)](anexo/artigo-1773.md)
 
-[Artigo 1775.º — (Termo da separação)](anexo/artigo-1775.md)
+[Artigo 1774.º — (Tentativa de conciliação; conversão do divórcio litigioso em divórcio por mútuo consentimento)](anexo/artigo-1774.md)
 
-[Artigo 1776.º — (Reconciliação)](anexo/artigo-1776.md)
+##### Subsecção II — Divórcio por mútuo consentimento
 
-[Artigo 1777.º — (Aplicabilidade aos casamentos católicos)](anexo/artigo-1777.md)
+> Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-##### Subsecção II — Separação litigiosa
+[Artigo 1775.º — (Requisitos)](anexo/artigo-1775.md)
 
-[Artigo 1778.º — (Fundamentos)](anexo/artigo-1778.md)
+[Artigo 1776.º — (Primeira conferência)](anexo/artigo-1776.md)
 
-[Artigo 1779.º — (Circunstâncias atendíveis na decisão)](anexo/artigo-1779.md)
+[Artigo 1777.º — (Segunda conferência)](anexo/artigo-1777.md)
 
-[Artigo 1780.º — (Exclusão do direito de requerer a separação)](anexo/artigo-1780.md)
+[Artigo 1778.º — (Sentença)](anexo/artigo-1778.md)
 
-[Artigo 1781.º — (Legitimidade)](anexo/artigo-1781.md)
+##### Subsecção III — Divórcio litigioso
 
-[Artigo 1782.º — (Caducidade da acção)](anexo/artigo-1782.md)
+> Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1783.º — (Declaração do cônjuge culpado)](anexo/artigo-1783.md)
+[Artigo 1779.º — (Violação culposa dos deveres conjugais)](anexo/artigo-1779.md)
 
-[Artigo 1784.º — (Partilha dos bens)](anexo/artigo-1784.md)
+[Artigo 1780.º — (Exclusão do direito de requerer o divórcio)](anexo/artigo-1780.md)
 
-[Artigo 1785.º — (Benefícios recebidos pelos cônjuges ou que eles hajam de receber)](anexo/artigo-1785.md)
+[Artigo 1781.º — (Ruptura da vida em comum)](anexo/artigo-1781.md)
 
-##### Subsecção III — Separação por mútuo consentimento
+[Artigo 1782.º — (Separação de facto)](anexo/artigo-1782.md)
 
-[Artigo 1786.º — (Requisitos)](anexo/artigo-1786.md)
+[Artigo 1783.º — (Ausência)](anexo/artigo-1783.md)
 
-[Artigo 1787.º — (Desnecessidade de fundamentação)](anexo/artigo-1787.md)
+[Artigo 1784.º — (Alteração das faculdades mentais)](anexo/artigo-1784.md)
 
-[Artigo 1788.º — (Separação provisória)](anexo/artigo-1788.md)
+[Artigo 1785.º — (Legitimidade)](anexo/artigo-1785.md)
 
-### Capítulo XII — Dissolução do casamento
+[Artigo 1786.º — (Caducidade da acção)](anexo/artigo-1786.md)
 
-#### Secção I — Disposições gerais
+[Artigo 1787.º — (Declaração do cônjuge culpado)](anexo/artigo-1787.md)
 
-[Artigo 1789.º — (Causas de dissolução)](anexo/artigo-1789.md)
+##### Subsecção IV — Efeitos do divórcio
 
-[Artigo 1790.º — (Casamentos indissolúveis por divórcio)](anexo/artigo-1790.md)
+> Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1791.º — (Efeitos do divórcio)](anexo/artigo-1791.md)
+[Artigo 1788.º — (Princípio geral)](anexo/artigo-1788.md)
 
-#### Secção II — Divórcio
+[Artigo 1789.º — (Data em que se produzem os efeitos do divórcio)](anexo/artigo-1789.md)
 
-[Artigo 1792.º — (Divórcio litigioso e por mútuo consentimento)](anexo/artigo-1792.md)
+[Artigo 1790.º — (Partilha)](anexo/artigo-1790.md)
 
-[Artigo 1793.º — (Conversão da separação em divórcio)](anexo/artigo-1793.md)
+[Artigo 1791.º — (Benefícios que os cônjuges tenham recebido ou hajam de receber)](anexo/artigo-1791.md)
+
+[Artigo 1792.º — (Reparação de danos não patrimoniais)](anexo/artigo-1792.md)
+
+[Artigo 1793.º — (Casa de morada da família)](anexo/artigo-1793.md)
+
+#### Secção II — Separação judicial de pessoas e bens
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 0978-04-01
 
 [Artigo 1794.º — (Remissão)](anexo/artigo-1794.md)
 
-[Artigo 1795.º — (Remissão)](anexo/artigo-1795.md)
+[Artigo 1795.º — (Reconvenção)](anexo/artigo-1795.md)
+
+[Artigo 1795.º-A — (Efeitos)](anexo/artigo-1795-a.md)
+
+[Artigo 1795.º-B — (Termo da separação)](anexo/artigo-1795-b.md)
+
+[Artigo 1795.º-C — (Reconciliação)](anexo/artigo-1795-c.md)
+
+[Artigo 1795.º-D — (Conversão da separação em divórcio)](anexo/artigo-1795-d.md)
 
 ## Título III — Da filiação
 
-### Capítulo I — Disposições gerais
+### Capítulo I — Estabelecimento da filiação
 
-[Artigo 1796.º — (Concepção)](anexo/artigo-1796.md)
-
-[Artigo 1797.º — (Gravidez anterior)](anexo/artigo-1797.md)
-
-[Artigo 1798.º — (Fixação judicial da concepção)](anexo/artigo-1798.md)
-
-[Artigo 1799.º — (Fecundação artificial)](anexo/artigo-1799.md)
-
-[Artigo 1800.º — (Prova da filiação)](anexo/artigo-1800.md)
-
-### Capítulo II — Filhos legítimos
-
-#### Secção I — Requisitos da legitimidade
-
-[Artigo 1801.º — (Presunção de legitimidade)](anexo/artigo-1801.md)
-
-[Artigo 1802.º — (Casamento putativo)](anexo/artigo-1802.md)
-
-[Artigo 1803.º — (Filhos concebidos antes do casamento)](anexo/artigo-1803.md)
-
-[Artigo 1804.º — (Filhos concebidos depois de finda a coabitação)](anexo/artigo-1804.md)
-
-[Artigo 1805.º — (Restabelecimento da coabitação)](anexo/artigo-1805.md)
-
-[Artigo 1806.º — (Dupla presunção de legitimidade)](anexo/artigo-1806.md)
-
-#### Secção II — Prova e vindicação da legitimidade
-
-[Artigo 1807.º — (Obrigatoriedade da declaração de legitimidade)](anexo/artigo-1807.md)
-
-[Artigo 1808.º — (Rectificação do registo)](anexo/artigo-1808.md)
-
-[Artigo 1809.º — (Rectificação, declaração de nulidade ou cancelamento do registo)](anexo/artigo-1809.md)
-
-[Artigo 1810.º — (Vindicação do estado de filho legítimo)](anexo/artigo-1810.md)
-
-[Artigo 1811.º — (Acumulação de pedidos)](anexo/artigo-1811.md)
-
-[Artigo 1812.º — (Vindicação no caso de segundas núpcias ou bigamia)](anexo/artigo-1812.md)
-
-[Artigo 1813.º — (Meios de prova. Posse de estado)](anexo/artigo-1813.md)
-
-[Artigo 1814.º — (Averiguação oficiosa)](anexo/artigo-1814.md)
-
-#### Secção III — Impugnação da legitimidade
-
-[Artigo 1815.º — (Regra geral)](anexo/artigo-1815.md)
-
-[Artigo 1816.º — (Impugnação da paternidade do filho concebido antes do matrimónio)](anexo/artigo-1816.md)
-
-[Artigo 1817.º — (Impugnação da paternidade do filho concebido durante o matrimónio)](anexo/artigo-1817.md)
-
-[Artigo 1818.º — (Caducidade da acção do marido)](anexo/artigo-1818.md)
-
-[Artigo 1819.º — (Acção de parentes do marido)](anexo/artigo-1819.md)
-
-[Artigo 1820.º — (Acção do Ministério Público)](anexo/artigo-1820.md)
-
-[Artigo 1821.º — (Nomeação de curador especial ao filho menor, interdito ou ausente)](anexo/artigo-1821.md)
-
-[Artigo 1822.º — (Intervenção da mãe)](anexo/artigo-1822.md)
-
-[Artigo 1823.º — (Morte do filho)](anexo/artigo-1823.md)
-
-### Capítulo III — Filhos ilegítimos
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 #### Secção I — Disposições gerais
 
-[Artigo 1824.º — (Noção)](anexo/artigo-1824.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1825.º — (Formas de reconhecimento)](anexo/artigo-1825.md)
+[Artigo 1796.º — (Estabelecimento da filiação)](anexo/artigo-1796.md)
 
-[Artigo 1826.º — (Casos em que não é admitido o reconhecimento)](anexo/artigo-1826.md)
+[Artigo 1797.º — (Atendibilidade da filiação)](anexo/artigo-1797.md)
 
-#### Secção II — Perfilhação
+[Artigo 1798.º — (Concepção)](anexo/artigo-1798.md)
 
-[Artigo 1827.º — (Carácter pessoal e livre)](anexo/artigo-1827.md)
+[Artigo 1799.º — (Gravidez anterior)](anexo/artigo-1799.md)
 
-[Artigo 1828.º — (Capacidade)](anexo/artigo-1828.md)
+[Artigo 1800.º — (Fixação judicial da concepção)](anexo/artigo-1800.md)
 
-[Artigo 1829.º — (Conteúdo defeso)](anexo/artigo-1829.md)
+[Artigo 1801.º — (Exames de sangue e outros métodos científicos)](anexo/artigo-1801.md)
 
-[Artigo 1830.º — (Forma)](anexo/artigo-1830.md)
+[Artigo 1802.º — (Prova da filiação)](anexo/artigo-1802.md)
 
-[Artigo 1831.º — (Tempo da perfilhação)](anexo/artigo-1831.md)
+#### Secção II — Estabelecimento da maternidade
 
-[Artigo 1832.º — (Perfilhação de nascituros)](anexo/artigo-1832.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1833.º — (Perfilhação de filho falecido)](anexo/artigo-1833.md)
+##### Subsecção i — Declaração de maternidade
 
-[Artigo 1834.º — (Perfilhação de maiores)](anexo/artigo-1834.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1835.º — (Irrevogabilidade)](anexo/artigo-1835.md)
+[Artigo 1803.º — (Menção da maternidade)](anexo/artigo-1803.md)
 
-[Artigo 1836.º — (Impugnação)](anexo/artigo-1836.md)
+[Artigo 1804.º — (Nascimento ocorrido há menos de um ano)](anexo/artigo-1804.md)
 
-[Artigo 1837.º — (Anulação por erro ou coacção)](anexo/artigo-1837.md)
+[Artigo 1805.º — (Nascimento ocorrido há um ano ou mais)](anexo/artigo-1805.md)
 
-[Artigo 1838.º — (Anulação por incapacidade)](anexo/artigo-1838.md)
+[Artigo 1806.º — (Registo omisso quanto à maternidade)](anexo/artigo-1806.md)
 
-[Artigo 1839.º — (Morte do perfilhante)](anexo/artigo-1839.md)
+[Artigo 1807.º — (Impugnação da maternidade)](anexo/artigo-1807.md)
 
-[Artigo 1840.º — (Perfilhação posterior a investigação judicial)](anexo/artigo-1840.md)
+##### Subsecção II — Averiguação oficiosa
 
-#### Secção III — Reconhecimento oficioso
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1841.º — (Quando se verifica)](anexo/artigo-1841.md)
+[Artigo 1808.º — (Averiguação oficiosa da maternidade)](anexo/artigo-1808.md)
 
-[Artigo 1842.º — (Declaração de maternidade)](anexo/artigo-1842.md)
+[Artigo 1809.º — (Casos em que não é admitida a averiguação oficiosa da maternidade)](anexo/artigo-1809.md)
 
-[Artigo 1843.º — (Declaração qualificada)](anexo/artigo-1843.md)
+[Artigo 1810.º — (Filho nascido ou concebido na constância do matrimónio)](anexo/artigo-1810.md)
 
-[Artigo 1844.º — (Audiência da mãe)](anexo/artigo-1844.md)
+[Artigo 1811.º — (Valor probatório das declarações prestadas)](anexo/artigo-1811.md)
 
-[Artigo 1845.º — (Averiguação oficiosa)](anexo/artigo-1845.md)
+[Artigo 1812.º — (Carácter secreto da instrução)](anexo/artigo-1812.md)
 
-[Artigo 1846.º — (Impugnação do reconhecimento)](anexo/artigo-1846.md)
+[Artigo 1813.º — (Improcedência da acção oficiosa)](anexo/artigo-1813.md)
 
-[Artigo 1847.º — (Paternidade desconhecida)](anexo/artigo-1847.md)
+##### Subsecção III — Reconhecimento judicial
 
-[Artigo 1848.º — (Averiguação oficiosa da paternidade presumida)](anexo/artigo-1848.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1849.º — (Valor probatório das declarações prestadas)](anexo/artigo-1849.md)
+[Artigo 1814.º — (Investigação de maternidade)](anexo/artigo-1814.md)
 
-[Artigo 1850.º — (Carácter secreto da instrução no tribunal de menores)](anexo/artigo-1850.md)
+[Artigo 1815.º — (Caso em que não é admitido o reconhecimento)](anexo/artigo-1815.md)
 
-[Artigo 1851.º — (Investigação em processo crime)](anexo/artigo-1851.md)
+[Artigo 1816.º — (Prova da maternidade)](anexo/artigo-1816.md)
 
-#### Secção IV — Reconhecimento judicial
+[Artigo 1817.º — (Prazo para a proposição da acção)](anexo/artigo-1817.md)
 
-##### Subsecção I — Disposições gerais
+[Artigo 1818.º — (Prossecução e transmissão da acção)](anexo/artigo-1818.md)
 
-[Artigo 1852.º — (Quando se verifica)](anexo/artigo-1852.md)
+[Artigo 1819.º — (Legitimidade passiva)](anexo/artigo-1819.md)
 
-[Artigo 1853.º — (Improcedência da acção oficiosa)](anexo/artigo-1853.md)
+[Artigo 1820.º — (Coligação de investigantes)](anexo/artigo-1820.md)
 
-[Artigo 1854.º — (Prazo para a proposição da acção)](anexo/artigo-1854.md)
+[Artigo 1821.º — (Alimentos provisórios)](anexo/artigo-1821.md)
 
-[Artigo 1855.º — (Coligação de investigantes e de demandados)](anexo/artigo-1855.md)
+[Artigo 1822.º — (Filho nascido ou concebido na constância do matrimónio)](anexo/artigo-1822.md)
 
-[Artigo 1856.º — (Alimentos provisórios)](anexo/artigo-1856.md)
+[Artigo 1823.º — (Impugnação da presunção de paternidade)](anexo/artigo-1823.md)
 
-##### Subsecção II — Investigação de maternidade ilegítima
+[Artigo 1824.º — (Estabelecimento da maternidade a pedido da mãe)](anexo/artigo-1824.md)
 
-[Artigo 1857.º — (Admissibilidade da acção)](anexo/artigo-1857.md)
+[Artigo 1825.º — (Legitimidade em caso de falecimento do autor ou réus)](anexo/artigo-1825.md)
 
-[Artigo 1858.º — (Legitimidade)](anexo/artigo-1858.md)
+#### Secção III — Estabelecimento da paternidade
 
-##### Subsecção III — Investigação de paternidade ilegítima
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1859.º — (Investigação da paternidade)](anexo/artigo-1859.md)
+##### Subsecção I — Presunção de paternidade
 
-[Artigo 1860.º — (Pressupostos da investigação da paternidade)](anexo/artigo-1860.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1861.º — (Posse de estado)](anexo/artigo-1861.md)
+[Artigo 1826.º — (Presunção de paternidade)](anexo/artigo-1826.md)
 
-[Artigo 1862.º — (Convivência notória)](anexo/artigo-1862.md)
+[Artigo 1827.º — (Casamento putativo)](anexo/artigo-1827.md)
 
-[Artigo 1863.º — (Violência)](anexo/artigo-1863.md)
+[Artigo 1828.º — (Filhos concebidos antes do casamento)](anexo/artigo-1828.md)
 
-[Artigo 1864.º — (Sedução)](anexo/artigo-1864.md)
+[Artigo 1829.º — (Filhos concebidos depois de finda a coabitação)](anexo/artigo-1829.md)
 
-[Artigo 1865.º — (Legitimidade)](anexo/artigo-1865.md)
+[Artigo 1830.º — (Reinício da presunção de paternidade)](anexo/artigo-1830.md)
 
-[Artigo 1866.º — (Valor dos pressupostos de admissibilidade)](anexo/artigo-1866.md)
+[Artigo 1831.º — (Renascimento da presunção de paternidade)](anexo/artigo-1831.md)
 
-#### Secção V — Filhos incestuosos
+[Artigo 1832.º — (Não indicação da paternidade do marido)](anexo/artigo-1832.md)
 
-[Artigo 1867.º — (Noção)](anexo/artigo-1867.md)
+[Artigo 1833.º — (Declaração judicial de inexistência de posse de estado)](anexo/artigo-1833.md)
 
-[Artigo 1868.º — (Regime)](anexo/artigo-1868.md)
+[Artigo 1834.º — (Dupla presunção de paternidade)](anexo/artigo-1834.md)
 
-[Artigo 1869.º — (Reconhecimento)](anexo/artigo-1869.md)
+[Artigo 1835.º — (Menção obrigatória da paternidade)](anexo/artigo-1835.md)
 
-[Artigo 1870.º — (Registo secreto)](anexo/artigo-1870.md)
+[Artigo 1836.º — (Rectificação do registo)](anexo/artigo-1836.md)
 
-[Artigo 1871.º — (Alimentos)](anexo/artigo-1871.md)
+[Artigo 1837.º — (Rectificação, declaração de nulidade ou cancelamento do registo)](anexo/artigo-1837.md)
 
-[Artigo 1872.º — (Efeitos do registo secreto)](anexo/artigo-1872.md)
+[Artigo 1838.º — (Impugnação da paternidade)](anexo/artigo-1838.md)
 
-#### Secção VI — Legitimação dos filhos ilegítimos
+[Artigo 1839.º — (Fundamento e legitimidade)](anexo/artigo-1839.md)
 
-[Artigo 1873.º — (Legitimação pelo casamento)](anexo/artigo-1873.md)
+[Artigo 1840.º — (Impugnação da paternidade do filho concebido antes do matrimónio)](anexo/artigo-1840.md)
 
-[Artigo 1874.º — (Reconhecimento para efeito de legitimação)](anexo/artigo-1874.md)
+[Artigo 1841.º — (Acção do Ministério Público)](anexo/artigo-1841.md)
 
-[Artigo 1875.º — (Efeitos)](anexo/artigo-1875.md)
+[Artigo 1842.º — (Prazos)](anexo/artigo-1842.md)
 
-### Capítulo IV — Efeitos da filiação
+[Artigo 1843.º — (Impugnação antecipada)](anexo/artigo-1843.md)
+
+[Artigo 1844.º — (Prossecução e transmissão da acção)](anexo/artigo-1844.md)
+
+[Artigo 1845.º — (Ausência)](anexo/artigo-1845.md)
+
+[Artigo 1846.º — (Legitimidade passiva)](anexo/artigo-1846.md)
+
+##### Subsecção II — Reconhecimento de paternidade
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+##### Divisão I — Disposições gerais
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1847.º — (Formas de reconhecimento)](anexo/artigo-1847.md)
+
+[Artigo 1848.º — (Casos em que não é admitido o reconhecimento)](anexo/artigo-1848.md)
+
+##### Divisão II — Perfilhação
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1849.º — (Carácter pessoal e livre da perfilhação)](anexo/artigo-1849.md)
+
+[Artigo 1850.º — (Capacidade)](anexo/artigo-1850.md)
+
+[Artigo 1851.º — (Maternidade não declarada)](anexo/artigo-1851.md)
+
+[Artigo 1852.º — (Conteúdo defeso)](anexo/artigo-1852.md)
+
+[Artigo 1853.º — (Forma)](anexo/artigo-1853.md)
+
+[Artigo 1854.º — (Tempo de perfilhação)](anexo/artigo-1854.md)
+
+[Artigo 1855.º — (Perfilhação de nascituro)](anexo/artigo-1855.md)
+
+[Artigo 1856.º — (Perfilhação de filho falecido)](anexo/artigo-1856.md)
+
+[Artigo 1857.º — (Perfilhação de maiores)](anexo/artigo-1857.md)
+
+[Artigo 1858.º — (Irrevogabilidade)](anexo/artigo-1858.md)
+
+[Artigo 1859.º — (Impugnação)](anexo/artigo-1859.md)
+
+[Artigo 1860.º — (Anulação por erro ou coacção)](anexo/artigo-1860.md)
+
+[Artigo 1861.º — (Anulação por incapacidade)](anexo/artigo-1861.md)
+
+[Artigo 1862.º — (Morte do perfilhante)](anexo/artigo-1862.md)
+
+[Artigo 1863.º — (Perfilhação posterior a investigação judicial)](anexo/artigo-1863.md)
+
+##### Divisão III — Averiguação oficiosa da paternidade
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1864.º — (Paternidade desconhecida)](anexo/artigo-1864.md)
+
+[Artigo 1865.º — (Averiguação oficiosa)](anexo/artigo-1865.md)
+
+[Artigo 1866.º — (Casos em que não é admitida a averiguação oficiosa da paternidade)](anexo/artigo-1866.md)
+
+[Artigo 1867.º — (Investigação com base em processo crime)](anexo/artigo-1867.md)
+
+[Artigo 1868.º — (Remissão)](anexo/artigo-1868.md)
+
+##### Divisão IV — Reconhecimento judicial
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1869.º — (Investigação da paternidade)](anexo/artigo-1869.md)
+
+[Artigo 1870.º — (Legitimidade da mãe menor)](anexo/artigo-1870.md)
+
+[Artigo 1871.º — (Presunção)](anexo/artigo-1871.md)
+
+[Artigo 1872.º — (Coligação de investigantes)](anexo/artigo-1872.md)
+
+[Artigo 1873.º — (Remissão)](anexo/artigo-1873.md)
+
+### Capítulo II — Efeitos da filiação
+
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 #### Secção I — Disposições gerais
 
-[Artigo 1876.º — (Dever fundamental dos filhos)](anexo/artigo-1876.md)
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1877.º — (Direito ao nome)](anexo/artigo-1877.md)
+[Artigo 1874.º — (Deveres de pais e filhos)](anexo/artigo-1874.md)
 
-[Artigo 1878.º — (Reconhecimento da filiação ilegítima)](anexo/artigo-1878.md)
+[Artigo 1875.º — (Nome do filho)](anexo/artigo-1875.md)
+
+[Artigo 1876.º — (Atribuição dos apelidos do marido da mãe)](anexo/artigo-1876.md)
 
 #### Secção II — Poder paternal
 
-##### Subsecção I — Poder paternal em relação aos filhos legítimos
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-##### Divisão I — Poder paternal na constância do matrimónio
+##### Subsecção I — Princípios Gerais
 
-[Artigo 1879.º — (Natureza e conteúdo)](anexo/artigo-1879.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1880.º — (Irrenunciabilidade)](anexo/artigo-1880.md)
+[Artigo 1877.º — (Duração do poder paternal)](anexo/artigo-1877.md)
 
-[Artigo 1881.º — (Poderes especiais do pai)](anexo/artigo-1881.md)
+[Artigo 1878.º — (Conteúdo do poder paternal)](anexo/artigo-1878.md)
 
-[Artigo 1882.º — (Poderes especiais da mãe)](anexo/artigo-1882.md)
+[Artigo 1879.º — (Despesas com o sustento, segurança, saúde e educação dos filhos)](anexo/artigo-1879.md)
 
-[Artigo 1883.º — (Abandono do lar)](anexo/artigo-1883.md)
+[Artigo 1880.º — (Despesas com os filhos maiores ou emancipados)](anexo/artigo-1880.md)
 
-[Artigo 1884.º — (Poder de correcção)](anexo/artigo-1884.md)
+[Artigo 1881.º — (Poder de representação)](anexo/artigo-1881.md)
 
-[Artigo 1885.º — (Poder de representação)](anexo/artigo-1885.md)
+[Artigo 1882.º — (Irrenunciabilidade)](anexo/artigo-1882.md)
 
-[Artigo 1886.º — (Exclusão da administração)](anexo/artigo-1886.md)
+[Artigo 1883.º — (Filho concebido fora do matrimónio)](anexo/artigo-1883.md)
 
-[Artigo 1887.º — (Actos cuja validade depende de autorização do tribunal)](anexo/artigo-1887.md)
+[Artigo 1884.º — (Alimentos à mãe)](anexo/artigo-1884.md)
 
-[Artigo 1888.º — (Aceitação e rejeição de liberalidades)](anexo/artigo-1888.md)
+##### Subsecção II — Poder paternal relativamente à pessoa dos filhos
 
-[Artigo 1889.º — (Nomeação de curador especial)](anexo/artigo-1889.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1890.º — (Proibição de adquirir bens dos menores)](anexo/artigo-1890.md)
+[Artigo 1885.º — (Educação)](anexo/artigo-1885.md)
 
-[Artigo 1891.º — (Actos anuláveis)](anexo/artigo-1891.md)
+[Artigo 1886.º — (Educação religiosa)](anexo/artigo-1886.md)
 
-[Artigo 1892.º — (Bens cuja propriedade pertence aos pais)](anexo/artigo-1892.md)
+[Artigo 1887.º — (Abandono do lar)](anexo/artigo-1887.md)
 
-[Artigo 1893.º — (Usufruto legal)](anexo/artigo-1893.md)
+##### Subsecção III — Poder paternal relativamente aos bens dos filhos
 
-[Artigo 1894.º — (Frutos dos bens usufruídos)](anexo/artigo-1894.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1895.º — (Encargos do usufruto legal)](anexo/artigo-1895.md)
+[Artigo 1888.º — (Exclusão da administração)](anexo/artigo-1888.md)
 
-[Artigo 1896.º — (Indisponibilidade do usufruto)](anexo/artigo-1896.md)
+[Artigo 1889.º — (Actos cuja validade depende de autorização do tribunal)](anexo/artigo-1889.md)
 
-[Artigo 1897.º — (Prestação de caução)](anexo/artigo-1897.md)
+[Artigo 1890.º — (Aceitação e rejeição de liberalidades)](anexo/artigo-1890.md)
 
-[Artigo 1898.º — (Dispensa de prestação de contas)](anexo/artigo-1898.md)
+[Artigo 1891.º — (Nomeação de curador especial)](anexo/artigo-1891.md)
 
-[Artigo 1899.º — (Entrega dos bens ao filho)](anexo/artigo-1899.md)
+[Artigo 1892.º — (Proibição de adquirir bens do filho)](anexo/artigo-1892.md)
 
-##### Divisão II — Poder paternal após a cessação da coabitação dos cônjuges
+[Artigo 1893.º — (Actos anuláveis)](anexo/artigo-1893.md)
 
-[Artigo 1900.º — (Viuvez)](anexo/artigo-1900.md)
+[Artigo 1894.º — (Confirmação dos actos pelo tribunal)](anexo/artigo-1894.md)
 
-[Artigo 1901.º — (Segundas núpcias)](anexo/artigo-1901.md)
+[Artigo 1895.º — (Bens cuja propriedade pertence aos pais)](anexo/artigo-1895.md)
 
-[Artigo 1902.º — (Separação de pessoas e bens, divórcio, declaração de nulidade ou anulação do casamento)](anexo/artigo-1902.md)
+[Artigo 1896.º — (Rendimentos dos bens do filho)](anexo/artigo-1896.md)
 
-[Artigo 1903.º — (Separação de facto)](anexo/artigo-1903.md)
+[Artigo 1897.º — (Exercício da administração)](anexo/artigo-1897.md)
 
-##### Subsecção II — Poder paternal em relação aos filhos ilegítimos
+[Artigo 1898.º — (Prestação de caução)](anexo/artigo-1898.md)
 
-[Artigo 1904.º — (Poder paternal dos pais ilegítimos)](anexo/artigo-1904.md)
+[Artigo 1899.º — (Dispensa de prestação de contas)](anexo/artigo-1899.md)
 
-[Artigo 1905.º — (Investidura por decisão judicial)](anexo/artigo-1905.md)
+[Artigo 1900.º — (Fim da administração)](anexo/artigo-1900.md)
 
-[Artigo 1906.º — (Exercício do poder paternal)](anexo/artigo-1906.md)
+##### Subsecção IV — Exercício do poder paternal
 
-[Artigo 1907.º — (Alimentos à mãe ilegítima)](anexo/artigo-1907.md)
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1908.º — (Exclusão do usufruto legal)](anexo/artigo-1908.md)
+[Artigo 1901.º — (Poder paternal na constância do matrimónio)](anexo/artigo-1901.md)
 
-[Artigo 1909.º — (Filhos adulterinos)](anexo/artigo-1909.md)
+[Artigo 1902.º — (Actos praticados por um dos pais)](anexo/artigo-1902.md)
 
-##### Subsecção III — Inibição do poder paternal
+[Artigo 1903.º — (Impedimento de um dos pais)](anexo/artigo-1903.md)
 
-[Artigo 1910.º — (Inibição de pleno direito)](anexo/artigo-1910.md)
+[Artigo 1904.º — (Viuvez)](anexo/artigo-1904.md)
 
-[Artigo 1911.º — (Usufruto legal)](anexo/artigo-1911.md)
+[Artigo 1905.º — (Divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento)](anexo/artigo-1905.md)
 
-[Artigo 1912.º — (Inibição parcial)](anexo/artigo-1912.md)
+[Artigo 1906.º — (Exercício do poder paternal em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento.)](anexo/artigo-1906.md)
 
-[Artigo 1913.º — (Intervenção do tribunal de menores)](anexo/artigo-1913.md)
+[Artigo 1907.º — (Exercício do poder paternal quando o filho é confiado a terceira pessoa ou a estabelecimento de educação ou assistência.)](anexo/artigo-1907.md)
+
+[Artigo 1908.º — (Sobrevivência do progenitor a quem o filho não foi confiado)](anexo/artigo-1908.md)
+
+[Artigo 1909.º — (Separação de facto)](anexo/artigo-1909.md)
+
+[Artigo 1910.º — (Filiação estabelecida apenas quanto a um dos progenitores)](anexo/artigo-1910.md)
+
+[Artigo 1911.º — (Filiação estabelecida quanto a ambos os progenitores não unidos pelo matrimónio)](anexo/artigo-1911.md)
+
+[Artigo 1912.º — (Regulação do exercício do poder paternal)](anexo/artigo-1912.md)
+
+##### Subsecção V — Inibição e limitações ao exercício do poder paternal
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1913.º — (Inibição de pleno direito)](anexo/artigo-1913.md)
 
 [Artigo 1914.º — (Cessação da inibição)](anexo/artigo-1914.md)
 
-[Artigo 1915.º — (Inibição decretada pelo tribunal de menores)](anexo/artigo-1915.md)
+[Artigo 1915.º — (Inibição do exercício do poder paternal)](anexo/artigo-1915.md)
 
-[Artigo 1916.º — (Âmbito da inibição)](anexo/artigo-1916.md)
+[Artigo 1916.º — (Levantamento da inibição)](anexo/artigo-1916.md)
 
-[Artigo 1917.º — (Levantamento da inibição)](anexo/artigo-1917.md)
+[Artigo 1917.º — (Alimentos)](anexo/artigo-1917.md)
 
-[Artigo 1918.º — (Alimentos)](anexo/artigo-1918.md)
+[Artigo 1918.º — (Perigo para a segurança, saúde, formação moral e educação do filho)](anexo/artigo-1918.md)
 
-##### Subsecção IV — Registo das decisões relativas ao poder paternal
+[Artigo 1919.º — (Exercício do poder paternal enquanto se mantiver a providência)](anexo/artigo-1919.md)
 
-[Artigo 1919.º — (Obrigatoriedade do registo)](anexo/artigo-1919.md)
+[Artigo 1920.º — (Protecção dos bens do filho)](anexo/artigo-1920.md)
 
-[Artigo 1920.º — (Consequências da falta de registo)](anexo/artigo-1920.md)
+[Artigo 1920.º-A — (Revogação ou alteração de decisões)](anexo/artigo-1920-a.md)
+
+##### Subsecção VI — Registo das decisões relativas ao poder paternal
+
+> Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1920.º-B — (Obrigatoriedade do registo)](anexo/artigo-1920-b.md)
+
+[Artigo 1920.º-C — (Consequência da falta do registo)](anexo/artigo-1920-c.md)
 
 #### Secção III — Meios de suprir o poder paternal
+
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 ##### Subsecção I — Disposições gerais
 
@@ -4780,7 +4868,7 @@
 
 [Artigo 1927.º — (Pessoas a quem compete a tutela)](anexo/artigo-1927.md)
 
-[Artigo 1928.º — (Tutor designado pelo pai ou mãe)](anexo/artigo-1928.md)
+[Artigo 1928.º — (Tutor designado pelos pais)](anexo/artigo-1928.md)
 
 [Artigo 1929.º — (Designação de vários tutores)](anexo/artigo-1929.md)
 
@@ -4798,7 +4886,7 @@
 
 [Artigo 1935.º — (Princípios gerais)](anexo/artigo-1935.md)
 
-[Artigo 1936.º — (Usufruto legal)](anexo/artigo-1936.md)
+[Artigo 1936.º — (Rendimentos dos bens do pupilo)](anexo/artigo-1936.md)
 
 [Artigo 1937.º — (Actos proibidos ao tutor)](anexo/artigo-1937.md)
 
@@ -4856,9 +4944,11 @@
 
 [Artigo 1961.º — (Quando termina)](anexo/artigo-1961.md)
 
-##### Divisão VI — Especialidade da tutela de filhos ilegítimos e de menores abandonados
+##### Divisão VI — Tutela de menores confiados a estabelecimento de educação ou assistência
 
-[Artigo 1962.º — (Órgãos da tutela)](anexo/artigo-1962.md)
+> Alterado pelo/a Artigo 116.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 1962.º — (Exercício da tutela)](anexo/artigo-1962.md)
 
 [Artigo 1963.º — (Tutor designado pelo pai ou mãe)](anexo/artigo-1963.md)
 
@@ -4890,69 +4980,73 @@
 
 [Artigo 1974.º — (Requisitos gerais)](anexo/artigo-1974.md)
 
-[Artigo 1975.º — (Adopção pelo tutor ou administrador legal de bens)](anexo/artigo-1975.md)
+[Artigo 1975.º — (Proibição de várias adopções do mesmo adoptado)](anexo/artigo-1975.md)
 
-[Artigo 1976.º — (Espécies de adopção)](anexo/artigo-1976.md)
+[Artigo 1976.º — (Adopção pelo tutor ou administrador legal de bens)](anexo/artigo-1976.md)
 
-[Artigo 1977.º — (Apelidos do adoptado)](anexo/artigo-1977.md)
+[Artigo 1977.º — (Espécies de adopção)](anexo/artigo-1977.md)
 
-[Artigo 1978.º — (Registo da adopção e da sua revogação)](anexo/artigo-1978.md)
+[Artigo 1978.º — (Estado de abandono)](anexo/artigo-1978.md)
 
 ### Capítulo II — Adopção plena
 
-[Artigo 1979.º — (Efeitos)](anexo/artigo-1979.md)
+[Artigo 1979.º — (Quem pode adoptar plenamente)](anexo/artigo-1979.md)
 
-[Artigo 1980.º — (Requisitos)](anexo/artigo-1980.md)
+[Artigo 1980.º — (Quem pode ser adoptado plenamente)](anexo/artigo-1980.md)
 
-[Artigo 1981.º — (Quem pode adoptar plenamente)](anexo/artigo-1981.md)
+[Artigo 1981.º — (Consentimento para a adopção)](anexo/artigo-1981.md)
 
-[Artigo 1982.º — (Quem pode ser adoptado plenamente)](anexo/artigo-1982.md)
+[Artigo 1982.º — (Forma e tempo do consentimento)](anexo/artigo-1982.md)
 
-[Artigo 1983.º — (Perfilhação e prova da filiação natural)](anexo/artigo-1983.md)
+[Artigo 1983.º — (Revogação e caducidade do consentimento)](anexo/artigo-1983.md)
 
-[Artigo 1984.º — (Direitos sucessórios e prestação de alimentos)](anexo/artigo-1984.md)
+[Artigo 1984.º — (Audição dos filhos do adoptante)](anexo/artigo-1984.md)
 
-[Artigo 1985.º — (Superveniência de filhos)](anexo/artigo-1985.md)
+[Artigo 1985.º — (Segredo da identidade do adoptante)](anexo/artigo-1985.md)
 
-[Artigo 1986.º — (Irrevogabilidade da adopção)](anexo/artigo-1986.md)
+[Artigo 1986.º — (Efeitos)](anexo/artigo-1986.md)
+
+[Artigo 1987.º — (Estabelecimento e prova da filiação natural)](anexo/artigo-1987.md)
+
+[Artigo 1988.º — (Apelidos do adoptado)](anexo/artigo-1988.md)
+
+[Artigo 1989.º — (Irrevogabilidade da adopção plena)](anexo/artigo-1989.md)
+
+[Artigo 1990.º — (Revisão da sentença)](anexo/artigo-1990.md)
+
+[Artigo 1991.º — (Legitimidade e prazo para a revisão)](anexo/artigo-1991.md)
 
 ### Capítulo III — Adopção restrita
 
-#### Secção I — Efeitos e requisitos da adopção restrita
+[Artigo 1992.º — (Quem pode adoptar restritamente)](anexo/artigo-1992.md)
 
-[Artigo 1987.º — (Efeitos)](anexo/artigo-1987.md)
+[Artigo 1993.º — (Disposições aplicáveis)](anexo/artigo-1993.md)
 
-[Artigo 1988.º — (Requisitos)](anexo/artigo-1988.md)
+[Artigo 1994.º — (O adoptado e a família natural)](anexo/artigo-1994.md)
 
-[Artigo 1989.º — (Proibição de várias adopções do mesmo adoptado)](anexo/artigo-1989.md)
+[Artigo 1995.º — (Apelidos do adoptado)](anexo/artigo-1995.md)
 
-[Artigo 1990.º — (O adoptado e a família natural)](anexo/artigo-1990.md)
+[Artigo 1996.º — (Direitos sucessórios e prestação de alimentos)](anexo/artigo-1996.md)
 
-[Artigo 1991.º — (O adoptado e a família do adoptante)](anexo/artigo-1991.md)
+[Artigo 1997.º — (Poder paternal)](anexo/artigo-1997.md)
 
-[Artigo 1992.º — (Poder paternal)](anexo/artigo-1992.md)
+[Artigo 1998.º — (Rendimentos dos bens do adoptado)](anexo/artigo-1998.md)
 
-[Artigo 1993.º — (Usufruto legal)](anexo/artigo-1993.md)
+[Artigo 1999.º — (Direitos sucessórios)](anexo/artigo-1999.md)
 
-[Artigo 1994.º — (Direitos sucessórios)](anexo/artigo-1994.md)
+[Artigo 2000.º — (Alimentos)](anexo/artigo-2000.md)
 
-[Artigo 1995.º — (Alimentos)](anexo/artigo-1995.md)
+[Artigo 2001.º — (Reconhecimento superveniente)](anexo/artigo-2001.md)
 
-[Artigo 1996.º — (Reconhecimento superveniente ou legitimação do adoptado)](anexo/artigo-1996.md)
+[Artigo 2002.º — (Relação dos bens do adoptado)](anexo/artigo-2002.md)
 
-[Artigo 1997.º — (Relação dos bens do adoptado)](anexo/artigo-1997.md)
+[Artigo 2002.º-A — (Prestação de contas pelo adoptante)](anexo/artigo-2002-a.md)
 
-[Artigo 1998.º — (Prestação de contas pelos adoptantes)](anexo/artigo-1998.md)
+[Artigo 2002.º-B — (Revogação)](anexo/artigo-2002-b.md)
 
-#### Secção II — Revogação da adopção restrita
+[Artigo 2002.º-C — (Revogação a requerimento de outras pessoas)](anexo/artigo-2002-c.md)
 
-[Artigo 1999.º — (Casos de revogação)](anexo/artigo-1999.md)
-
-[Artigo 2000.º — (Revogação)](anexo/artigo-2000.md)
-
-[Artigo 2001.º — (Revogação a requerimento de outras pessoas)](anexo/artigo-2001.md)
-
-[Artigo 2002.º — (Efeitos da revogação)](anexo/artigo-2002.md)
+[Artigo 2002.º-D — (Efeitos da revogação)](anexo/artigo-2002-d.md)
 
 ## Título V — Dos alimentos
 
@@ -4984,11 +5078,9 @@
 
 ### Capítulo II — Disposições especiais
 
-#### Secção I — Obrigação alimentar relativamente a cônjuges
+[Artigo 2015.º — (Obrigação alimentar relativamente a cônjuges)](anexo/artigo-2015.md)
 
-[Artigo 2015.º — (Princípio geral)](anexo/artigo-2015.md)
-
-[Artigo 2016.º — (Separação judicial de pessoas e bens e divórcio)](anexo/artigo-2016.md)
+[Artigo 2016.º — (Divórcio e separação judicial de pessoas e bens)](anexo/artigo-2016.md)
 
 [Artigo 2017.º — (Casamento declarado nulo ou anulado)](anexo/artigo-2017.md)
 
@@ -4996,9 +5088,7 @@
 
 [Artigo 2019.º — (Cessação da obrigação alimentar)](anexo/artigo-2019.md)
 
-#### Secção II — Obrigação alimentar dos parentes
-
-[Artigo 2020.º — (Descendentes e ascendentes)](anexo/artigo-2020.md)
+[Artigo 2020.º — (União de facto)](anexo/artigo-2020.md)
 
 [Artigo 2021.º — (Reconhecimento judicial)](anexo/artigo-2021.md)
 
@@ -5158,7 +5248,7 @@
 
 [Artigo 2086.º — (Remoção do cabeça=de=casal)](anexo/artigo-2086.md)
 
-[Artigo 2087.º — (Bens sujeitos à administração do cabeça=de=casal)](anexo/artigo-2087.md)
+[Artigo 2087.º — (Bens sujeitos à administração do cabeça-de-casal)](anexo/artigo-2087.md)
 
 [Artigo 2088.º — (Entrega de bens)](anexo/artigo-2088.md)
 
@@ -5198,7 +5288,19 @@
 
 [Artigo 2103.º — (Interessado único)](anexo/artigo-2103.md)
 
-#### Secção II — Colação
+#### Secção II — Atribuições preferenciais
+
+> Aditado pelo/a Artigo 135.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 2103.º-A — (Direito de habitação da casa de morada da família e direito de uso do recheio)](anexo/artigo-2103-a.md)
+
+[Artigo 2103.º-B — (Direitos sobre o recheio)](anexo/artigo-2103-b.md)
+
+[Artigo 2103.º-C — (Noção de recheio)](anexo/artigo-2103-c.md)
+
+#### Secção III — Colação
+
+> Alterado pelo/a Artigo 136.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 2104.º — (Noção)](anexo/artigo-2104.md)
 
@@ -5230,13 +5332,17 @@
 
 [Artigo 2118.º — (Ónus real)](anexo/artigo-2118.md)
 
-#### Secção III — Efeitos da partilha
+#### Secção IV — Efeitos da partilha
+
+> Alterado pelo/a Artigo 136.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 2119.º — (Retroactividade da partilha)](anexo/artigo-2119.md)
 
 [Artigo 2120.º — (Entrega de documentos)](anexo/artigo-2120.md)
 
-#### Secção IV — Impugnação da partilha
+#### Secção V — Impugnação da partilha
+
+> Alterado pelo/a Artigo 136.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 2121.º — (Fundamentos da impugnação)](anexo/artigo-2121.md)
 
@@ -5280,35 +5386,41 @@
 
 [Artigo 2138.º — (Direito de representação)](anexo/artigo-2138.md)
 
-### Capítulo II — Sucessão dos descendentes
+### Capítulo II — Sucessão do cônjuge e dos descendentes
 
-[Artigo 2139.º — (Descendentes do primeiro grau)](anexo/artigo-2139.md)
+> Alterado pelo/a Artigo 140.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 2139.º — (Regras gerais)](anexo/artigo-2139.md)
 
 [Artigo 2140.º — (Descendentes do segundo grau e seguintes)](anexo/artigo-2140.md)
 
-### Capítulo III — Sucessão dos ascendentes
+[Artigo 2141.º — (Sucessão do cônjuge, na falta de descendentes)](anexo/artigo-2141.md)
 
-[Artigo 2141.º — (Ascendentes do primeiro grau)](anexo/artigo-2141.md)
+### Capítulo III — Sucessão do cônjuge e dos ascendentes
 
-[Artigo 2142.º — (Ascendentes do segundo grau e seguintes)](anexo/artigo-2142.md)
+> Alterado pelo/a Artigo 145.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
+
+[Artigo 2142.º — (Regras gerais)](anexo/artigo-2142.md)
+
+[Artigo 2143.º — (Acrescer)](anexo/artigo-2143.md)
+
+[Artigo 2144.º — (Sucessão do cônjuge, na falta de descendentes e ascendentes)](anexo/artigo-2144.md)
 
 ### Capítulo IV — Sucessão dos irmãos e seus descendentes
 
-[Artigo 2143.º — (Irmãos legítimos e descendentes legítimos destes)](anexo/artigo-2143.md)
+> Alterado pelo/a Artigo 150.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 2144.º — (Irmãos ilegítimos e descendentes destes)](anexo/artigo-2144.md)
+[Artigo 2145.º — (Regra geral)](anexo/artigo-2145.md)
 
-[Artigo 2145.º — (Irmãos germanos e unilaterais)](anexo/artigo-2145.md)
+[Artigo 2146.º — (Irmãos germanos e unilaterais)](anexo/artigo-2146.md)
 
-### Capítulo V — Sucessão do cônjuge
+### Capítulo V — Sucessão dos outros colaterais
 
-[Artigo 2146.º — (Usufruto do cônjuge sobrevivo)](anexo/artigo-2146.md)
+> Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 2147.º — (Chamamento do cônjuge)](anexo/artigo-2147.md)
+[Artigo 2147.º — (Outros colaterais até ao quarto grau)](anexo/artigo-2147.md)
 
-[Artigo 2148.º — (Cônjuge divorciado ou separado judicialmente de pessoas e bens)](anexo/artigo-2148.md)
-
-### Capítulo VI — Sucessão dos outros colaterais
+[Artigo 2148.º — (Duplo parentesco)](anexo/artigo-2148.md)
 
 [Artigo 2149.º — (Colaterais legítimos)](anexo/artigo-2149.md)
 
@@ -5316,7 +5428,9 @@
 
 [Artigo 2151.º — (Duplo parentesco)](anexo/artigo-2151.md)
 
-### Capítulo VII — Sucessão do Estado
+### Capítulo VI — Sucessão do Estado
+
+> Alterado pelo/a Artigo 158.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030)
 
 [Artigo 2152.º — (Chamamento do Estado)](anexo/artigo-2152.md)
 
@@ -5334,13 +5448,13 @@
 
 [Artigo 2157.º — (Herdeiros legitimários)](anexo/artigo-2157.md)
 
-[Artigo 2158.º — (Legítima dos filhos)](anexo/artigo-2158.md)
+[Artigo 2158.º — (Legítima do cônjuge)](anexo/artigo-2158.md)
 
-[Artigo 2159.º — (Legítima dos descendentes do segundo grau e seguintes)](anexo/artigo-2159.md)
+[Artigo 2159.º — (Legítima do cônjuge e dos filhos)](anexo/artigo-2159.md)
 
-[Artigo 2160.º — (Legítima dos pais)](anexo/artigo-2160.md)
+[Artigo 2160.º — (Legítima dos descendentes do segundo grau e seguintes)](anexo/artigo-2160.md)
 
-[Artigo 2161.º — (Legítima dos ascendentes do segundo grau e seguintes)](anexo/artigo-2161.md)
+[Artigo 2161.º — (Legítima do cônjuge e dos ascendentes)](anexo/artigo-2161.md)
 
 [Artigo 2162.º — (Cálculo da legítima)](anexo/artigo-2162.md)
 
@@ -5680,7 +5794,9 @@
 
 [Artigo 2310.º — (Inadmissibilidade da proibição de impugnar o testamento)](anexo/artigo-2310.md)
 
-#### Secção II — Revogação
+#### Secção II — Revogação e caducidade
+
+> Alterado pelo/a Artigo 172.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 [Artigo 2311.º — (Faculdade de revogação)](anexo/artigo-2311.md)
 
@@ -5693,8 +5809,6 @@
 [Artigo 2315.º — (Inutilização do testamento cerrado)](anexo/artigo-2315.md)
 
 [Artigo 2316.º — (Alienação ou transformação da coisa legada)](anexo/artigo-2316.md)
-
-#### Secção III — Caducidade
 
 [Artigo 2317.º — (Casos de caducidade)](anexo/artigo-2317.md)
 

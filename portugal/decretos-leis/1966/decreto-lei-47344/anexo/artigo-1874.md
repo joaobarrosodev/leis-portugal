@@ -1,11 +1,7 @@
-###### Artigo 1874.º — (Reconhecimento para efeito de legitimação)
+###### Artigo 1874.º — (Deveres de pais e filhos)
 
-1. A legitimação não é invocável para nenhum efeito enquanto o filho não se encontre legalmente reconhecido em relação a ambos os cônjuges.
+1. Pais e filhos devem-se mutuamente respeito, auxílio e assistência.
 
-2. O reconhecimento pode efectuar-se:
+2. O dever de assistência compreende a obrigação de prestar alimentos e a de contribuir, durante a vida em comum, de acordo com os recursos próprios, para os encargos da vida familiar.
 
-a) Por qualquer dos modos admitidos pelos artigos 1825.º a 1866.º, antes ou depois do casamento;
-
-b) Por declaração dos cônjuges no acto do casamento, católico ou civil.
-
-3. Ao reconhecimento feito pela forma prevista na alínea b) do número anterior é aplicável o disposto nos artigos 1827.º e seguintes.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

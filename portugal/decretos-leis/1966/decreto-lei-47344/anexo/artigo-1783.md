@@ -1,3 +1,5 @@
-###### Artigo 1783.º — (Declaração do cônjuge culpado)
+###### Artigo 1783.º — (Ausência)
 
-Na sentença que decretar a separação deve o tribunal declarar se ambos os cônjuges são culpados ou apenas um deles; havendo culpa de ambos, mas sendo a de um deles consideràvelmente superior à do outro, deve ainda declarar qual deles é o principal culpado.
+É aplicável ao divórcio decretado com fundamento em ausência o disposto no n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

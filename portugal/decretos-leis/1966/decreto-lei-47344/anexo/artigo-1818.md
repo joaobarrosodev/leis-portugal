@@ -1,5 +1,5 @@
-###### Artigo 1818.º — (Caducidade da acção do marido)
+###### Artigo 1818.º — (Prossecução e transmissão da acção)
 
-1. O direito de impugnação da paternidade conferido ao marido caduca, se a acção não for proposta no prazo de cento e vinte dias, contado desde o momento em que soube do nascimento do filho.
+O cônjuge não separado judicialmente de pessoas e bens ou os descendentes do filho podem prosseguir na acção, se este falecer na pendência da causa; mas só podem propô-la se o filho, sem a haver intentado, morrer antes de terminar o prazo em que o podia fazer.
 
-2. O decurso do prazo suspende-se no caso previsto no artigo 319.º, e bem assim por efeito da interdição do marido fundada em anomalia psíquica, até que ela seja levantada.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

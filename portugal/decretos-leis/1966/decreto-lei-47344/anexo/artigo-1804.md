@@ -1,17 +1,7 @@
-###### Artigo 1804.º — (Filhos concebidos depois de finda a coabitação)
+###### Artigo 1804.º — (Nascimento ocorrido há menos de um ano)
 
-1. Cessa igualmente a presunção de legitimidade do filho, quando o nascimento ocorra passados trezentos dias depois de finda a coabitação dos cônjuges por alguma das seguintes causas:
+1. No caso de declaração de nascimento ocorrido há menos de um ano, a maternidade indicada considera-se estabelecida.
 
-a) Separação judicial de pessoas e bens;
+2. Lavrado o registo, deve o conteúdo do assento ser comunicado à mãe do registado sempre que possível, mediante notificação pessoal, salvo se a declaração tiver sido feita por ela ou pelo marido.
 
-b) Abandono completo do lar conjugal;
-
-c) Reconhecimento judicial da ausência do marido.
-
-2. Considera-se finda a coabitação:
-
-a) No caso de separação, no dia do trânsito em julgado da sentença, sem prejuízo do disposto na alínea b) deste número;
-
-b) No caso de abandono do lar, no dia que tiver sido fixado como o do abandono em sentença de separação judicial de pessoas e bens ou de divórcio;
-
-c) No caso de ausência, a partir do momento em que deixou de haver notícias do marido, conforme a decisão proferida em acção de nomeação do curador provisório, de justificação de ausência ou de declaração de morte presumida.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

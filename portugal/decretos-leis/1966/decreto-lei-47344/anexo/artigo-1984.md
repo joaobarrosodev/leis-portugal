@@ -1,5 +1,5 @@
-###### Artigo 1984.º — (Direitos sucessórios e prestação de alimentos)
+###### Artigo 1984.º — (Audição dos filhos do adoptante)
 
-1. O adoptado, ou seus descendentes, e os parentes dos adoptantes não são herdeiros legítimos ou legitimários uns dos outros, nem ficam recìprocamente vinculados à prestação de alimentos.
+O juiz deverá ouvir os filhos do adoptante maiores de catorze anos.
 
-2. Concorrendo à sucessão do adoptante descendentes ilegítimos deste e o adoptado ou seus descendentes, não é aplicável o disposto no n.º 2 do artigo 2139.º e no n.º 2 do artigo 2140.º, salvo se concorrerem também à sucessão descendentes legítimos do adoptante.
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,7 +1,5 @@
-###### Artigo 1820.º — (Acção do Ministério Público)
+###### Artigo 1820.º — (Coligação de investigantes)
 
-1. A acção de impugnação pode também ser proposta pelo Ministério Público, a requerimento de quem se declarar pai do filho de cuja legitimidade se trata, se for reconhecida pelo tribunal de menores a viabilidade do pedido.
+Na acção de investigação de maternidade é permitida a coligação de investigantes em relação ao mesmo pretenso progenitor.
 
-2. O requerimento será dirigido ao tribunal de menores dentro dos sessenta dias posteriores ao nascimento do filho; o tribunal procederá às diligências necessárias para averiguar a viabilidade da acção, depois de ouvir, sempre que seja possível, a mãe e o marido.
-
-3. Realizadas as demais diligências que julgue necessárias, o tribunal de menores, se concluir pela viabilidade da acção, ordenará a remessa do processo ao agente do Ministério Público junto do tribunal competente, a fim de que a acção seja proposta.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

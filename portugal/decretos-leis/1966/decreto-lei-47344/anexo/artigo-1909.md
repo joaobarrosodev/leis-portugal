@@ -1,5 +1,5 @@
-###### Artigo 1909.º — (Filhos adulterinos)
+###### Artigo 1909.º — (Separação de facto)
 
-1. O pai ou mãe do filho adulterino não pode introduzi-lo no lar conjugal sem consentimento do seu consorte.
+As disposições dos artigos 1905.º a 1908.º são aplicáveis aos cônjuges separados de facto.
 
-2. É adulterino o filho havido, por pessoa casada durante todo o período legal da concepção, de outra que não seja o seu consorte.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

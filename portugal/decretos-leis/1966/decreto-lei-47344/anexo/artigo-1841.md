@@ -1,3 +1,11 @@
-###### Artigo 1841.º — (Quando se verifica)
+###### Artigo 1841.º — (Acção do Ministério Público)
 
-Se o filho ilegítimo não for perfilhado pelos pais antes do nascimento ou por declaração prestada no acto do registo de nascimento, observar-se-á o disposto nos artigos seguintes, conforme ao caso couber.
+1. A acção de impugnação de paternidade pode ser proposta pelo Ministério Público a requerimento de quem se declarar pai do filho, se for reconhecida pelo tribunal a viabilidade do pedido.
+
+2. O requerimento deve ser dirigido ao tribunal no prazo de sessenta dias a contar da data em que a paternidade do marido da mãe conste do registo.
+
+3. O tribunal procederá às diligências necessárias para averiguar a viabilidade da acção, depois de ouvir, sempre que possível, a mãe e o marido.
+
+4. Se concluir pela viabilidade da acção, o tribunal ordenará a remessa do processo ao agente do Ministério Público junto do tribunal competente para a acção de impugnação.
+
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,5 +1,5 @@
-###### Artigo 1807.º — (Obrigatoriedade da declaração de legitimidade)
+###### Artigo 1807.º — (Impugnação da maternidade)
 
-1. A legitimidade que resulta das presunções estabelecidas na secção anterior constará obrigatòriamente do registo de nascimento do filho, não sendo admitidas menções que a contrariem, salvo no caso previsto no artigo 1803.º
+Se a maternidade estabelecida nos termos dos artigos anteriores não for a verdadeira, pode a todo o tempo ser impugnada em juízo pela pessoa declarada como mãe, pelo registado, por quem tiver interesse moral ou patrimonial na procedência da acção ou pelo Ministério Público.
 
-2. Se o registo do casamento dos pais só vier a ser efectuado depois do registo do nascimento, será a legitimidade averbada oficiosamente.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

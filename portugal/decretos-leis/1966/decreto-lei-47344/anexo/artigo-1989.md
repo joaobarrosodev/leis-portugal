@@ -1,9 +1,5 @@
-###### Artigo 1989.º — (Proibição de várias adopções do mesmo adoptado)
+###### Artigo 1989.º — (Irrevogabilidade da adopção plena)
 
-Ninguém pode ser adoptado, simultânea ou sucessivamente, por mais de uma pessoa, excepto:
+A adopção plena não é revogável nem sequer por acordo do adoptante e do adoptado.
 
-a) Se os adoptantes forem casados um com o outro;
-
-b) Se a adopção primeiramente decretada tiver sido revogada;
-
-c) Se o adoptado tiver ficado ao abandono por morte de um ou de ambos os adoptantes.
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

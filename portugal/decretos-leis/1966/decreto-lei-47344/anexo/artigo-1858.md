@@ -1,9 +1,5 @@
-###### Artigo 1858.º — (Legitimidade)
+###### Artigo 1858.º — (Irrevogabilidade)
 
-1. A acção de investigação de maternidade pode ser proposta pelos representantes legais do investigante durante a menoridade, interdição ou inabilitação deste por anomalia psíquica, ou por ele próprio desde que cesse a incapacidade.
+A perfilhação é irrevogável e, quando feita em testamento, não é prejudicada pela revogação deste.
 
-2. Os descendentes do filho podem prosseguir na acção, se ele falecer na pendência da causa; mas só podem intentá-la se o filho, sem a ter intentado, morrer ou cair em demência antes de terminar o prazo em que o podia fazer.
-
-3. A acção deve ser proposta contra a pretensa mãe ou, se esta tiver falecido, contra as pessoas designadas como seus herdeiros legítimos, mesmo que a herança lhes não tenha sido atribuída; se, porém, existirem herdeiros testamentários ou legatários cujos direitos sejam atingidos pela procedência da acção, esta não produzirá efeitos contra eles se não tiverem sido também demandados.
-
-4. A mãe menor, interdita ou inabilitada por anomalia psíquica é representada no processo por curador especial nomeado pelo tribunal.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

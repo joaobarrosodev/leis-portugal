@@ -1,5 +1,5 @@
-###### Artigo 1855.º — (Coligação de investigantes e de demandados)
+###### Artigo 1855.º — (Perfilhação de nascituro)
 
-1. Na acção de investigação de maternidade ou paternidade é permitida a coligação de investigantes em relação ao mesmo pretenso progenitor.
+A perfilhação de nascituro só é válida se for posterior à concepção e o perfilhante identificar a mãe.
 
-2. A acção pode ser intentada conjuntamente contra os pretensos progenitores, quer o autor seja um só, quer sejam vários irmãos que se apresentem como germanos.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,11 +1,5 @@
-###### Artigo 1882.º — (Poderes especiais da mãe)
+###### Artigo 1882.º — (Irrenunciabilidade)
 
-Compete especialmente à mãe:
+Os pais não podem renunciar ao poder paternal nem a qualquer dos direitos que ele especialmente lhes confere, sem prejuízo do que neste Código se dispõe acerca da adopção.
 
-a) Ser ouvida e participar em tudo o que diga respeito aos interesses do filho;
-
-b) Velar pela sua integridade física e moral;
-
-c) Autorizá-lo a praticar os actos que, por determinação especial da lei, dependam do seu consentimento;
-
-d) Desempenhar relativamente ao filho e aos seus bens as funções pertencentes ao marido, sempre que este se encontre em lugar remoto ou não sabido ou esteja impossibilitado de as exercer por qualquer outro motivo.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

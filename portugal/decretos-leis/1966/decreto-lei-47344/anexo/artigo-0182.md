@@ -12,12 +12,14 @@ d) Pelo falecimento ou desaparecimento de todos os associados;
 
 e) Por decisão judicial que declare a sua insolvência.
 
-2. As associações podem ainda ser extintas pela entidade competente para o reconhecimento:
+2. As associações extinguem-se ainda por decisão judicial:
 
 a) Quando o seu fim se tenha esgotado ou se haja tornado impossível;
 
 b) Quando o seu fim real não coincida com o fim expresso no acto de constituição ou nos estatutos;
 
-c) Quando o seu fim seja sistemàticamente prosseguido por meios ilícitos ou imorais;
+c) Quando o seu fim seja sistematicamente prosseguido por meios ilícitos ou imorais;
 
 d) Quando a sua existência se torne contrária à ordem pública.
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

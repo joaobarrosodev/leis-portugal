@@ -1,7 +1,5 @@
-###### Artigo 1845.º — (Averiguação oficiosa)
+###### Artigo 1845.º — (Ausência)
 
-1. O tribunal de menores ao qual forem enviados os documentos a que se refere o n.º 2 do artigo anterior procederá às diligências necessárias para averiguar a viabilidade da acção de investigação de maternidade.
+No caso de ausência justificada do titular do direito de impugnar a paternidade, a acção a que se refere o artigo 1839.º pode ser intentada pelas pessoas referidas no artigo anterior, no prazo de cento e oitenta dias a contar do trânsito em julgado da sentença.
 
-2. Se o tribunal concluir pela existência de provas seguras da maternidade, que abonem a viabilidade da acção, ordenará a remessa do processo ao agente do Ministério Público junto do tribunal competente, a fim de a acção ser proposta.
-
-3. A acção não pode ser proposta nos termos deste artigo, se tiverem decorrido dois anos sobre a data do nascimento.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

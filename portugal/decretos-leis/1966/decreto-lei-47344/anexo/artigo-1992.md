@@ -1,3 +1,5 @@
-###### Artigo 1992.º — (Poder paternal)
+###### Artigo 1992.º — (Quem pode adoptar restritamente)
 
-Cabe exclusivamente ao adoptante, ou ao adoptante e ao seu cônjuge, se este for pai ou mãe natural do adoptado, o exercício do poder paternal, com todos os direitos e obrigações dos pais legítimos, salvo o disposto no n.º 1 do artigo seguinte.
+Pode adoptar restritamente quem tiver mais de vinte e cinco anos e menos de sessenta.
+
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

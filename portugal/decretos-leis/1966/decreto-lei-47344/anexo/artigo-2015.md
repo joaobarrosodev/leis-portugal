@@ -1,3 +1,5 @@
-###### Artigo 2015.º — (Princípio geral)
+###### Artigo 2015.º — (Obrigação alimentar relativamente a cônjuges)
 
-Na vigência da sociedade conjugal, os cônjuges são recìprocamente obrigados à prestação de alimentos nos termos do artigo 1673.º
+Na vigência da sociedade conjugal, os cônjuges são reciprocamente obrigados à prestação de alimentos, nos termos do artigo 1675.º
+
+> Alterado pelo/a Artigo 123.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

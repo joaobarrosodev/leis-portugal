@@ -1,5 +1,7 @@
-###### Artigo 1790.º — (Casamentos indissolúveis por divórcio)
+###### Artigo 1790.º — (Partilha)
 
-Não podem dissolver-se por divórcio os casamentos católicos celebrados desde 1 de Agosto de 1940, nem tão-pouco os casamentos civis quando, a partir dessa data, tenha sido celebrado o casamento católico entre os mesmos cônjuges.
+O cônjuge declarado único ou principal culpado não pode na partilha receber mais do que receberia se o casamento tivesse sido celebrado segundo o regime da comunhão de adquiridos.
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 > Revogado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 261/75 - Diário do Governo n.º 122/1975, Série I de 1975-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-1975-335965)

@@ -1,3 +1,5 @@
-###### Artigo 1773.º — (Separação litigiosa e por mútuo consentimento)
+###### Artigo 1773.º — (Modalidades)
 
-A separação judicial de pessoas e bens pode ser requerida por um dos cônjuges com fundamento em algum dos factos referidos no artigo 1778.º, ou por ambos de comum acordo: no primeiro caso diz-se litigiosa; no segundo, por mútuo consentimento.
+O divórcio pode ser requerido ao tribunal por ambos os cônjuges, de comum acordo, ou por um deles contra o outro, com algum dos fundamentos previstos nos artigos 1779.º e 1781.º; no primeiro caso, diz-se divórcio por mútuo consentimento; no segundo, divórcio litigioso.
+
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

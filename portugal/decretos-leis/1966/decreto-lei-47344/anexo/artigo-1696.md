@@ -4,8 +4,12 @@
 
 2. Respondem, todavia, ao mesmo tempo que os bens próprios do cônjuge devedor:
 
-a) Os bens que eram exclusiva propriedade sua no momento em que a dívida foi contraída;
+a) Os bens por ele levados para o casal ou posteriormente adquiridos a título gratuito, bem como os respectivos rendimentos;
 
-b) Os móveis comuns de que ele podia dispor, por si só, no momento em que contraiu a dívida.
+b) O produto do trabalho e os direitos de autor do cônjuge devedor;
+
+c) Os bens sub-rogados no lugar dos referidos na alínea a).
 
 3. Não há lugar à moratória estabelecida no n.º 1, se a incomunicabilidade da dívida cujo cumprimento se pretende exigir resulta do disposto na alínea b) do artigo 1692.º
+
+> Alterado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

@@ -1,5 +1,5 @@
-###### Artigo 1917.º — (Levantamento da inibição)
+###### Artigo 1917.º — (Alimentos)
 
-1. A inibição decretada pelo tribunal de menores será levantada pelo mesmo tribunal, quando cessem as causas que lhe deram origem.
+A inibição do exercício do poder paternal em nenhum caso isenta os pais do dever de alimentarem o filho.
 
-2. O levantamento pode ser pedido pelo Ministério Público, a todo o tempo, ou por qualquer dos pais, passados três anos sobre o trânsito em julgado da sentença de inibição ou da que houver desatendido outro pedido de levantamento.
+> Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
