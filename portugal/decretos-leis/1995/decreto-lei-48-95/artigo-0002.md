@@ -4,7 +4,7 @@
 
 2 - São revogadas as seguintes disposições:
 
-a) O n.º 1 do artigo 28.º do Decreto-Lei n.º 78-C/75, de 26 de Fevereiro;
+a) O n.º 1 do artigo 28.º do Decreto-Lei n.º 85-C/75, de 26 de Fevereiro;
 
 b) O artigo 190.º do Decreto-Lei n.º 314/78, de 27 de Outubro;
 
@@ -15,3 +15,5 @@ d) O Decreto-Lei n.º 101-A/88, de 26 de Março;
 e) Os artigos 2.º, 4.º, n.º 2, alínea a), e 5.º, n.º 1, do Decreto-Lei n.º 124/90, de 14 de Abril.
 
 3 - São também revogadas as disposições legais que em legislação penal avulsa proíbem ou restringem a substituição da pena de prisão por multa ou a suspensão da pena de prisão.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73-A/95 - Diário da República n.º 136/1995, 1º Suplemento, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-a-1995-230904), em vigor a partir de 1995-10-01

@@ -8,8 +8,10 @@ a) A imputação for feita para realizar interesses legítimos; e
 
 b) O agente provar a verdade da mesma imputação ou tiver tido fundamento sério para, em boa fé, a reputar verdadeira.
 
-3 - Sem embargo do disposto nas alíneas b), c) e d) do n.º 2 do artigo 31.º deste Código, o disposto no número anterior não se aplica tratando-se da imputação de facto relativo à intimidade da vida privada e familiar.
+3 - Sem prejuízo do disposto nas alíneas b), c) e d) do n.º 2 do artigo 31.º, o disposto no número anterior não se aplica tratando-se da imputação de facto relativo à intimidade da vida privada e familiar.
 
 4 - A boa fé referida na alínea b) do n.º 2 exclui-se quando o agente não tiver cumprido o dever de informação, que as circunstâncias do caso impunham, sobre a verdade da imputação.
 
 5 - Quando a imputação for de facto que constitua crime, é também admissível a prova da verdade da imputação, mas limitada à resultante de condenação por sentença transitada em julgado.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73-A/95 - Diário da República n.º 136/1995, 1º Suplemento, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-a-1995-230904), em vigor a partir de 1995-10-01

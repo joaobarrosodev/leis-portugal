@@ -28,11 +28,21 @@
 
 [Artigo 13.º](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## CÓDIGO PENAL
+
+[I — Introdução (*)](codigo-penal/i.md)
+
+[II — Parte Geral](codigo-penal/ii.md)
+
+[III — Parte especial](codigo-penal/iii.md)
 
 ## Livro I — Parte geral
 
 ## Título I — Da lei criminal
+
+### Capítulo único — Princípios gerais
 
 [Artigo 1.º — Princípio da legalidade](codigo-penal/artigo-0001.md)
 
@@ -182,7 +192,7 @@
 
 [Artigo 63.º — Regime](codigo-penal/artigo-0063.md)
 
-[Artigo 64.º — Revogação e extinção da liberdade condicional](codigo-penal/artigo-0064.md)
+[Artigo 64.º — Revogação da liberdade condicional e extinção da pena](codigo-penal/artigo-0064.md)
 
 ### Capítulo III — Penas acessórias e efeitos das penas
 
@@ -254,7 +264,7 @@
 
 [Artigo 89.º — Plano de readaptação](codigo-penal/artigo-0089.md)
 
-[Artigo 90.º — Liberdade condicional para prova](codigo-penal/artigo-0090.md)
+[Artigo 90.º — Liberdade condicional e liberdade para prova](codigo-penal/artigo-0090.md)
 
 ### Capítulo VI — Medidas de segurança
 
@@ -430,11 +440,11 @@
 
 [Artigo 158.º — Sequestro](codigo-penal/artigo-0158.md)
 
-[Artigo 161.º — Tomada de reféns](codigo-penal/artigo-0161.md)
-
 [Artigo 159.º — Escravidão](codigo-penal/artigo-0159.md)
 
 [Artigo 160.º — Rapto](codigo-penal/artigo-0160.md)
+
+[Artigo 161.º — Tomada de reféns](codigo-penal/artigo-0161.md)
 
 [Artigo 162.º — Privilegiamento](codigo-penal/artigo-0162.md)
 
@@ -458,9 +468,9 @@
 
 [Artigo 170.º — Lenocínio](codigo-penal/artigo-0170.md)
 
-#### Secção II — Crimes contra a autodeterminação sexual
-
 [Artigo 171.º — Actos exibicionistas](codigo-penal/artigo-0171.md)
+
+#### Secção II — Crimes contra a autodeterminação sexual
 
 [Artigo 172.º — Abuso sexual de crianças](codigo-penal/artigo-0172.md)
 
@@ -471,6 +481,8 @@
 [Artigo 175.º — Actos homossexuais com menores](codigo-penal/artigo-0175.md)
 
 [Artigo 176.º — Lenocínio de menor](codigo-penal/artigo-0176.md)
+
+#### Secção III — Disposições comuns
 
 [Artigo 177.º — Agravação](codigo-penal/artigo-0177.md)
 
@@ -610,11 +622,15 @@
 
 ## Título III — Dos crimes contra a paz e a humanidade
 
+### Capítulo I — Dos crimes contra a paz
+
 [Artigo 236.º — Incitamento à guerra](codigo-penal/artigo-0236.md)
 
 [Artigo 237.º — Aliciamento de forças armadas](codigo-penal/artigo-0237.md)
 
 [Artigo 238.º — Recrutamento de mercenários](codigo-penal/artigo-0238.md)
+
+### Capítulo II — Dos crimes contra a humanidade
 
 [Artigo 239.º — Genocídio](codigo-penal/artigo-0239.md)
 
@@ -629,6 +645,8 @@
 [Artigo 244.º — Tortura e outros tratamentos cruéis, degradantes ou desumanos graves](codigo-penal/artigo-0244.md)
 
 [Artigo 245.º — Omissão de denúncia](codigo-penal/artigo-0245.md)
+
+### Capítulo III — Disposição comum
 
 [Artigo 246.º — Incapacidades](codigo-penal/artigo-0246.md)
 
@@ -821,6 +839,10 @@
 [Artigo 319.º — Infidelidade diplomática](codigo-penal/artigo-0319.md)
 
 [Artigo 320.º — Usurpação de autoridade pública portuguesa](codigo-penal/artigo-0320.md)
+
+##### Subsecção II — Dos crimes contra a capacidade militar e a defesa nacionais
+
+[Artigo 321.º — Mutilação para isenção de serviço militar](codigo-penal/artigo-0321.md)
 
 ##### Subsecção III — Dos crimes contra Estados estrangeiros e organizações internacionais
 

@@ -4,10 +4,12 @@
 
 a) Quando se encontrar cumprida metade da pena, no caso do n.º 2 do artigo anterior;
 
-b) Quando se encontrarem cumpridos dois terços da pena, nos casos dos n.os 3 e 4 do artigo anterior.
+b) Quando se encontrarem cumpridos dois terços da pena, nos casos do n.º 4 do artigo anterior.
 
 2 - Nos casos previstos no número anterior, o tribunal decide sobre a liberdade condicional no momento em que possa fazê-lo, de forma simultânea, relativamente à totalidade das penas.
 
 3 - Se a soma das penas que devam ser cumpridas sucessivamente exceder 6 anos de prisão, o tribunal coloca o condenado em liberdade condicional, se dela não tiver antes aproveitado, logo que se encontrarem cumpridos cinco sextos da soma das penas.
 
 4 - O disposto nos números anteriores não é aplicável ao caso em que a execução da pena resultar de revogação da liberdade condicional.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73-A/95 - Diário da República n.º 136/1995, 1º Suplemento, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-a-1995-230904), em vigor a partir de 1995-10-01

@@ -8,4 +8,6 @@ b) Do facto resultar demissão de lugar, perda de posição profissional ou dest
 
 c) Do facto resultar que, em vez do agente, outra pessoa seja condenada pelo crime que aquele praticou.
 
-2 - Se das condutas descritas nos artigos 358.º ou 359.º resultar privação da liberdade de uma pessoa, o agente é punido com pena de prisão de 1 a 8 anos.
+2 - Se das condutas descritas nos artigos 359.º ou 360.º resultar privação da liberdade de uma pessoa, o agente é punido com pena de prisão de 1 a 8 anos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 73-A/95 - Diário da República n.º 136/1995, 1º Suplemento, Série I-A de 1995-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-a-1995-230904), em vigor a partir de 1995-10-01
