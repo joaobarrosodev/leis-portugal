@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-02-12 | Regulamento (CEE) nº 348/81 do Conselho, de 20 de Janeiro de 1981 |
+| 1995-01-01 | leis-portugal (ato por identificar) |

@@ -7,13 +7,3 @@
 3. Enquanto não for tomada essa decisão, os Estados-membros podem adoptar, no respeito do Tratado, as medidas de protecção das espécies respeitantes aos produtos extraídos de cetáceos não abrangidos pelo presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
-
-Feito em Bruxelas em 20 de Janeiro de 1981.
-
-Pelo Conselho
-
-O Presidente
-
-Ch. A. van der KLAAUW
-
-(1) JO n. C 121 de 20. 5. 1980, p. 5.(2) JO n. C 291 de 10. 11. 1980, p. 46.(3) JO n. C 300 de 18. 11. 1980, p. 13.
