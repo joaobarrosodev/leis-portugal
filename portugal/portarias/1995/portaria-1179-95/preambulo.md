@@ -25,3 +25,5 @@ c) Nos 30 dias posteriores à mudança da modalidade adoptada para a organizaç�
 4.º A presente portaria produz efeitos a partir do dia 1 de Julho de 1995.
 
 Ministérios da Saúde e do Emprego e da Segurança Social.
+
+> Alterado pelo/a [Portaria n.º 53/96 - Diário da República n.º 43/1996, Série I-B de 1996-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/53-1996-611314), em vigor a partir de 1996-02-20
