@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-08-24 | Portaria n.º 734-A/90 |
+| 1997-02-26 | leis-portugal (ato por identificar) |
