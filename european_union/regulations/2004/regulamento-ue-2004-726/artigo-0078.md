@@ -1,0 +1,5 @@
+###### Artigo 78.º
+
+1. O Conselho de Administração, em concertação com a Comissão, desenvolve os contactos necessários entre a Agência e os representantes da indústria, dos consumidores, dos doentes e dos profissionais de saúde. Esses contactos podem incluir a participação de observadores em certos trabalhos da Agência, em condições previamente definidas pelo Conselho de Administração, em concertação com a Comissão.
+
+2. Os comités a que se refere o n.o 1 do artigo 56.o e quaisquer grupos de trabalho e de aconselhamento científico criados nos termos do referido artigo devem, em questões de carácter geral, estabelecer contactos, numa base consultiva, com partes interessadas na utilização de medicamentos, em especial organizações de doentes e associações de profissionais de saúde. Os relatores nomeados por estes comités podem estabelecer contactos, numa base consultiva, com representantes de organizações de doentes e associações de profissionais de saúde relevantes para a indicação do medicamento em questão.
