@@ -8,6 +8,10 @@ Assim, tendo em conta o disposto no Regulamento (CE) n.º [2505/95](http://data.
 
 3 - Os pedidos de concessão do prémio serão entregues na direcção regional de agricultura da área da exploração, após o que a mesma procederá, através de visitas ao local, à verificação das informações neles contidas e remetê-los-á, devidamente fundamentados, ao INGA no prazo de 20 dias.
 
+Contudo, em casos excepcionais que impossibilitem o cumprimento do prazo acima referido, a direcção regional de agricultura poderá remeter ao INGA os processos devidamente fundamentados o mais tardar até 15 de Março de 1996.
+
+> Alterado pelo/a [Despacho Normativo n.º 9/96](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-1996-621766), publicado em 1996-02-28.
+
 4 - O INGA decide do seu deferimento e notifica o interessado até 20 dias após o termo do prazo indicado no número anterior, dando conhecimento à respectiva direcção regional de agricultura da sua decisão.
 
 5 - A operação de arranque deverá ser realizada de uma só vez, na totalidade da área prevista, nos dois meses seguintes à notificação referida no número anterior, e o mais tardar até 30 de Abril de 1996. As árvores arrancadas deverão ser destruídas.
