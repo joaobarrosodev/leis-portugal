@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-03-03 | Portaria n.º 144/75 |
+| 1978-07-01 | Decreto Regulamentar n.º 24/78 |

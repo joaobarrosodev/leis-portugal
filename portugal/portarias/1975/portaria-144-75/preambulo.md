@@ -10,7 +10,9 @@ Nestes termos:
 
 Manda o Governo da República Portuguesa, pelo Secretário de Estado da Segurança Social:
 
-1. Os pensionistas de invalidez ou velhice com incapacidade permanente para todo e qualquer trabalho que não possam dispensar a assistência constante de terceira pessoa, abrangidos pela Caixa Nacional de Pensões, terão direito a, uma prestação mensal suplementar igual a 20% do salário mínimo nacional.
+1 - Os pensionistas de invalidez ou velhice com incapacidade permanente para todo e qualquer trabalho que não possam dispensar a assistência constante de terceira pessoa, abrangidos pela Caixa Nacional de Pensões, terão direito a uma prestação mensal suplementar na importância de 1000$00.
+
+> Alterado pelo/a [Decreto Regulamentar n.º 24/78](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-1978-434602), publicado em 1978-07-15.
 
 2. O suplemento referido no número anterior será atribuído a requerimento dos interessados e mediante parecer da junta médica em que sejam confirmados os requisitos referidos no número anterior.
 
