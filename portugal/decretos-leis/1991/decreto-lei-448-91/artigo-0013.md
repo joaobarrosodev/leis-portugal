@@ -16,10 +16,16 @@ e) Constituir comprovadamente uma sobrecarga incomportável para as infra-estrut
 
 3 - A prestação da garantia referida na parte final da alínea e) do número anterior, bem como a execução das obras de urbanização que o interessado se proponha realizar ou sejam consideradas indispensáveis pela câmara municipal, devem ser mencionadas expressamente como condição do deferimento do pedido.
 
-4 - A câmara municipal delibera sobre o pedido de licenciamento no prazo de 45 dias.
+4 - Os encargos a suportar pelo requerente ao abrigo do protocolo previsto na alínea e) do n.º 2 devem ser proporcionais ao acréscimo de construção resultante da operação de loteamento.
 
-5 - O prazo previsto no número anterior conta-se, conforme os casos, a partir:
+5 - A câmara municipal delibera sobre o pedido de licenciamento no prazo de 45 dias.
+
+6 - O prazo previsto no número anterior conta-se, conforme os casos, a partir:
 
 a) Da data de recepção do pedido ou dos elementos a que se refere o n.º 3 do artigo 11.º;
 
-b) Do termo do prazo fixado no n.º 5 do artigo 12.º
+b) Do termo do prazo fixado no n.º 6 do artigo 12.º
+
+7 - As deliberações ou decisões de indeferimento são sempre fundamentadas, indicando os termos em que o acto pode ser revisto, quando for o caso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 334/95 - Diário da República n.º 298/1995, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1995-645280), em vigor a partir de 1996-01-02

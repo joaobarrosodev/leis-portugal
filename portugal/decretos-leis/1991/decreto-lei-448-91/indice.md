@@ -16,7 +16,9 @@
 
 [Artigo 6.º — Direito à informação](artigo-0006.md)
 
-[Artigo 7.º — Pedido de informação](artigo-0007.md)
+[Artigo 7.º — Pedido de informação prévia](artigo-0007.md)
+
+[Artigo 7.º-A — Deliberação final](artigo-0007-a.md)
 
 ### Capítulo II — Do processo de licenciamento em área abrangida por plano municipal de ordenamento do território
 
@@ -86,7 +88,7 @@
 
 [Artigo 37.º — Execução de instrumentos de planeamento territorial](artigo-0037.md)
 
-[Artigo 38.º — Caducidade do alvará](artigo-0038.md)
+[Artigo 38.º — Caducidade das licenças](artigo-0038.md)
 
 [Artigo 39.º — Cancelamento dos registos](artigo-0039.md)
 
@@ -112,7 +114,7 @@
 
 [Artigo 48.º — Execução das obras de urbanização por terceiros](artigo-0048.md)
 
-[Artigo 49.º — Livro de obras](artigo-0049.md)
+[Artigo 49.º — Livro de obra](artigo-0049.md)
 
 [Artigo 50.º — Recepção provisória e definitiva](artigo-0050.md)
 
@@ -122,15 +124,15 @@
 
 [Artigo 53.º — Negócios jurídicos](artigo-0053.md)
 
-[Artigo 54.º — Publicidade à alienação](artigo-0054.md)
+[Artigo 54.º — Publicidade da alienação](artigo-0054.md)
 
 ### Capítulo V — Fiscalização e sanções
 
 [Artigo 55.º — Competência para fiscalizar](artigo-0055.md)
 
-[Artigo 56.º — Nulidades](artigo-0056.md)
+[Artigo 56.º — Invalidade do licenciamento](artigo-0056.md)
 
-[Artigo 57.º — Recurso contencioso](artigo-0057.md)
+[Artigo 57.º — Participação](artigo-0057.md)
 
 [Artigo 58.º — Contra-ordenações](artigo-0058.md)
 
@@ -142,7 +144,7 @@
 
 [Artigo 62.º — Demolição e reposição do terreno](artigo-0062.md)
 
-[Artigo 63.º — Anotação da ordem de embargo e de demolição](artigo-0063.md)
+[Artigo 63.º — Execução de ordem de embargo, demolição e reposição do terreno](artigo-0063.md)
 
 ### Capítulo VI — Disposições gerais
 
@@ -154,15 +156,23 @@
 
 [Artigo 67.º — Deferimento tácito](artigo-0067.md)
 
-[Artigo 68.º — Acções para o reconhecimento de direitos](artigo-0068.md)
+[Artigo 67.º-A — Promoção das consultas](artigo-0067-a.md)
+
+[Artigo 68.º — Intimação judicial para um comportamento](artigo-0068.md)
+
+[Artigo 68.º-A — Regulamentos municipais](artigo-0068-a.md)
 
 [Artigo 69.º — Apoio técnico](artigo-0069.md)
 
 [Artigo 70.º — Dever de informação](artigo-0070.md)
 
+[Artigo 70.º-A — Regime das notificações e comunicações](artigo-0070-a.md)
+
 [Artigo 71.º — Revogações](artigo-0071.md)
 
 [Artigo 72.º — Alvarás anteriores](artigo-0072.md)
+
+[Artigo 72.º-A — Norma de habilitação](artigo-0072-a.md)
 
 [Artigo 73.º — Entrada em vigor](artigo-0073.md)
 

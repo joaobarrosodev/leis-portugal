@@ -2,10 +2,16 @@
 
 1 - Compete ao presidente da câmara apreciar e decidir as questões de ordem formal e processual que possam obstar ao conhecimento do pedido de licenciamento, nomeadamente a legitimidade do requerente e a regularidade formal do requerimento.
 
-2 - O presidente da câmara profere despacho de rejeição liminar do pedido se o requerimento e os respectivos elementos instrutores apresentarem omissões ou deficiências.
+2 - O presidente da câmara municipal profere despacho de rejeição liminar do pedido, no prazo de 15 dias, contado da recepção do processo, se o requerimento e os respectivos elementos instrutores apresentarem omissões ou deficiências.
 
-3 - Quando as omissões ou deficiências sejam supríveis ou sanáveis ou quando forem necessárias cópias adicionais, o presidente da câmara notifica o requerente, no prazo de 15 dias a contar da data de recepção do processo, para completar ou corrigir o requerimento no prazo máximo de 60 dias a contar da data da notificação, sob pena de rejeição do pedido.
+3 - Quando as omissões ou deficiências sejam supríveis ou sanáveis ou quando forem necessárias cópias adicionais, o presidente da câmara notifica o requerente, no prazo de 15 dias a contar da data de recepção do processo, para completar ou corrigir o requerimento, num prazo máximo de 45 dias, sob pena de rejeição do pedido.
 
-4 - A notificação referida no número anterior suspende os termos ulteriores do processo.
+4 - A notificação referida no número anterior suspende os termos ulteriores do processo e dela deve constar a menção de todos os elementos em falta ou a corrigir.
 
-5 - O presidente da câmara pode delegar no vereador responsável pela área do urbanismo o exercício da competência prevista neste artigo.
+5 - Havendo rejeição do pedido nos termos do presente artigo, fica o interessado que requeira novo licenciamento para o mesmo fim dispensado de apresentar os documentos utilizados no pedido anterior que sejam válidos e adequados.
+
+6 - Na ausência do despacho previsto nos n.os 2 e 3, considera-se o pedido de licenciamento correctamente instruído.
+
+7 - O presidente da câmara pode delegar no vereador responsável pela área do urbanismo o exercício da competência prevista neste artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 334/95 - Diário da República n.º 298/1995, Série I-A de 1995-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1995-645280), em vigor a partir de 1996-01-02
