@@ -1,0 +1,3 @@
+#### SECÇÃO 6 Relatórios da Comissão, revisão, países candidatos — Artigo 18.o
+
+Seis meses após a data estabelecida para a transmissão dos relatórios a que se refere o artigo 16.o e tendo em conta todos os relatórios transmitidos nos termos do artigo 16.o, a Comissão, assistida pela Agência Europeia do Ambiente, deve apresentar ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do mecanismo, que reveja a eficácia do mecanismo com o objectivo de providenciar uma base para a tomada de quaisquer decisões sobre a continuidade destas actividades após 2006. Neste propósito, a Comissão é convidada a apresentar uma proposta.
