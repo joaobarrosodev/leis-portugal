@@ -1,5 +1,7 @@
 ###### Artigo 12.º — Reunião com órgãos directivos
 
-1 - As reuniões com os órgãos directivos dos estabelecimentos de educação ou de ensino devem ter uma periodicidade mínima trimestral.
+1 - As reuniões entre as associações de pais e os órgãos de administração e gestão dos estabelecimentos de educação ou de ensino podem ter lugar sempre que qualquer das referidas entidades o julgue necessário.
 
-2 - Sempre que a natureza da agenda o aconselhe, podem os órgãos directivos convocar para as reuniões outros agentes desse estabelecimento de educação ou de ensino.
+2 - Sempre que a matéria agendada para a reunião o aconselhe, pode a associação de pais solicitar aos órgãos de administração e gestão do estabelecimento de educação ou de ensino que sejam convocados para as reuniões outros agentes do mesmo estabelecimento.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 80/99 - Diário da República n.º 63/1999, Série I-A de 1999-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-1999-144996), em vigor a partir de 1999-03-21

@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Deveres dos órgãos directivos dos estabelecimentos de educação ou de ensino](artigo-0014.md)
 
-[Artigo 15.º — Direito especial dos titulares de órgãos de associações de pais](artigo-0015.md)
+[Artigo 15.º — Regime especial de faltas](artigo-0015.md)
 
 [Artigo 16.º — Contratos-programa](artigo-0016.md)
 
@@ -41,3 +41,5 @@
 [Artigo 19.º — Aplicação às regiões autónomas](artigo-0019.md)
 
 [Artigo 20.º — Revogação](artigo-0020.md)
+
+[Assinatura](assinatura.md)
