@@ -1,0 +1,3 @@
+###### Artigo 6.º — Não correcção de deficiências anteriores
+
+Aos veículos afectos ao parque automóvel da ilha de Porto Santo, em caso de verificação que as deficiências constatadas na inspecção ou na reinspecção precedente não foram atempadamente corrigidas, será emitida ficha de inspecção concedendo o prazo de 30 dias para voltarem ao centro de inspecção, com vista à confirmação da correcção das deficiências anotadas, sempre que não seja viável a reparação ou a reinspecção no prazo previsto no n.º 5 do artigo 12.º do [Decreto-Lei n.º 544/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/544-1999-632931), de 16 de Dezembro.

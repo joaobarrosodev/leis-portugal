@@ -1,0 +1,3 @@
+###### Artigo 8.º — Âmbito da actividade
+
+Nos terrenos onde se encontram instalados os centros de inspecção em funcionamento, podem continuar a ser exercidas as actividades de apoio aos utentes dos centros que já eram desenvolvidas antes da entrada em vigor do [Decreto-Lei n.º 550/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1999-655940), de 15 de Dezembro, desde que implantadas fora do edifício onde se realizam as inspecções a veículos e não sejam relacionadas com o fabrico, reparação, aluguer, importação ou comercialização de veículos, seus componentes e acessórios ou com o exercício da actividade de transportes.
