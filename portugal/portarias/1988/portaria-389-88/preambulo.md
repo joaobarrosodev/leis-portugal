@@ -22,7 +22,9 @@ Assim, ao abrigo do disposto no artigo 201.º do [Decreto n.º 45266](https://di
 
 Manda o Governo, pelo Secretário de Estado da Segurança Social, que a tabela inserta na [Portaria n.º 301/87](https://diariodarepublica.pt/dr/detalhe/portaria/301-1987-666135), de 10 de Abril, seja substituída pela seguinte, com efeitos a partir de 1 de Janeiro de 1988:
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1988/06/13800/25012502.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1989/05/11800/20422043.pdf)
+
+> Alterado pelo/a [Portaria n.º 367/89](https://diariodarepublica.pt/dr/detalhe/portaria/367-1989-610903), publicado em 1989-05-23.
 
 Ministério do Emprego e da Segurança Social.
 
