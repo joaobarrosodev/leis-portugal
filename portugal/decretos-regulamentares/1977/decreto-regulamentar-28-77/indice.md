@@ -88,7 +88,7 @@
 
 [Artigo 38.º — Multas por fumar ou foguear](artigo-0038.md)
 
-[Artigo 39.º — Reclamação de facturas](artigo-0039.md)
+[Artigo 39.º — Reclamação de facturas e cobrança coerciva](artigo-0039.md)
 
 [Artigo 40.º — Despacho de mercadorias](artigo-0040.md)
 
@@ -128,7 +128,7 @@
 
 [Artigo 56.º — Avisos de chegada](artigo-0056.md)
 
-[Artigo 57.º — Cais de atracação](artigo-0057.md)
+[Artigo 57.º — Ordem de atracação](artigo-0057.md)
 
 [Artigo 58.º — Prioridades de atracação](artigo-0058.md)
 
@@ -150,7 +150,7 @@
 
 [Artigo 67.º — Largada do navio para o fundeadouro sem terminar as operações](artigo-0067.md)
 
-[Artigo 68.º — Mudança para outro cais, a fim de terminar as operações](artigo-0068.md)
+[Artigo 68.º — Mudança para outro cais a fim de terminar as operações](artigo-0068.md)
 
 [Artigo 69.º — Preparação da embarcação para atracar](artigo-0069.md)
 
@@ -168,7 +168,7 @@
 
 [Artigo 76.º — Obrigações das embarcações](artigo-0076.md)
 
-[Artigo 77.º — Experiência de máquinas](artigo-0077.md)
+[Artigo 77.º — Imobilização e experimentação de máquinas](artigo-0077.md)
 
 [Artigo 78.º — Responsabilidades dos comandantes por avarias](artigo-0078.md)
 
@@ -178,17 +178,15 @@
 
 [Artigo 81.º — Desatracação das embarcações](artigo-0081.md)
 
-### CAPÍTULO II — Estacionamento no porto
+### CAPÍTULO II — Estacionamento e acostagem no porto
 
-[Artigo 82.º — Aplicação das taxas](artigo-0082.md)
+[Artigo 82.º — Aplicação da taxa de estacionamento/acostagem](artigo-0082.md)
 
 [Artigo 83.º — Reduções](artigo-0083.md)
 
 [Artigo 84.º — Isenções](artigo-0084.md)
 
 [Artigo 85.º — Embarcações inactivas](artigo-0085.md)
-
-### CAPÍTULO III — Acostagem
 
 [Artigo 86.º — Obrigatoriedade de acostagem](artigo-0086.md)
 
@@ -199,8 +197,6 @@
 [Artigo 89.º — Avenças](artigo-0089.md)
 
 [Artigo 90.º — Isenções](artigo-0090.md)
-
-### CAPÍTULO IV — Defensas
 
 [Artigo 91.º — Aplicação da taxa](artigo-0091.md)
 
@@ -238,7 +234,7 @@
 
 [Artigo 105.º — Débitos em serviços extraordinários](artigo-0105.md)
 
-[Artigo 106.º — Casos de reboque](artigo-0106.md)
+[Artigo 106.º — Cabos de reboque](artigo-0106.md)
 
 ### CAPÍTULO III — Lanchas
 
@@ -360,13 +356,13 @@
 
 [Artigo 151.º — Normas de utilização do equipamento](artigo-0151.md)
 
-[Artigo 152.º — Cálculo de rendimento horário, em serviço normal](artigo-0152.md)
+[Artigo 152.º — Cálculo do rendimento horário](artigo-0152.md)
 
 [Artigo 153.º — Taxas para máquinas de capacidade superior à requisitada](artigo-0153.md)
 
-[Artigo 154.º — Aluguer de ferramentas e utensílios](artigo-0154.md)
+[Artigo 154.º — Obrigatoriedade de utilização de material de exploração da APDL](artigo-0154.md)
 
-[Artigo 155.º — Utilização de ferramenta estranha à APDL](artigo-0155.md)
+[Artigo 155.º — Utilização de material de exploração estranho à APDL](artigo-0155.md)
 
 ### CAPÍTULO II — Guindastes de cais
 
@@ -420,7 +416,7 @@
 
 [Artigo 176.º — Serviços prestados fora dos portos](artigo-0176.md)
 
-[Artigo 177.º — Serviço para diversos utentes e serviço extraordinário](artigo-0177.md)
+[Artigo 177.º — Serviço para diversos utentes](artigo-0177.md)
 
 ### CAPÍTULO VII — Pesagens
 
@@ -432,7 +428,7 @@
 
 [Artigo 181.º — Pesagens obrigatórias](artigo-0181.md)
 
-[Artigo 182.º — Taxas das pesagens obrigatórias](artigo-0182.md)
+[Artigo 182.º — Taxas de pesagens obrigatórias](artigo-0182.md)
 
 [Artigo 183.º — Pesagens gratuitas](artigo-0183.md)
 
@@ -502,7 +498,7 @@
 
 [Artigo 204.º — Taxas a aplicar](artigo-0204.md)
 
-[Artigo 205.º — Barracas amovíveis para estiva ou tráfego](artigo-0205.md)
+[Artigo 205.º — Terrenos expropriados na zona de expansão da porto de Leixões](artigo-0205.md)
 
 [Artigo 206.º — Pluralidade de pretendentes a terrenos e instalações](artigo-0206.md)
 
