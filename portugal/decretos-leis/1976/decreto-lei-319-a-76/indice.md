@@ -391,3 +391,9 @@
 [Artigo 159.º — (Isenções)](artigo-0159.md)
 
 [Artigo 160.º — (Entrada em vigor)](artigo-0160.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — ELEIÇÃO PARA A PRESIDÊNCIA DA REPÚBLICA](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)

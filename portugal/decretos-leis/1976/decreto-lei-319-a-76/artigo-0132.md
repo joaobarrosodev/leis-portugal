@@ -6,4 +6,6 @@
 
 3. Em ambos os casos responderão solidariamente pelo pagamento das multas os subscritores das candidaturas.
 
-4. Aquele que, tendo feito quaisquer despesas de candidatura e campanha eleitoral, não as comunique à candidatura até quinze dias sobre o da eleição, para efeitos do cumprimento do n.º 3 do artigo 66.º, será punido com prisão até seis meses e multa de 5000$00 a 50000$00.
+4. Aquele que, tendo feito quaisquer despesas de candidatura e campanha eleitoral, não as comunique à Comissão Nacional das Eleições até quinze dias sobre o da eleição, para efeitos do cumprimento do artigo 66.º, será punido com prisão até seis meses e multa de 5000$00 a 50000$00.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 445-A/76 - Diário da República n.º 131/1976, 1º Suplemento, Série I de 1976-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-a-1976-425093), em vigor a partir de 1976-06-05
