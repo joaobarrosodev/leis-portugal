@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-04-25 | Regulamento (CEE) nº 1014/90 da Comissão, de 24 de Abril de 1990 |
+| 1998-10-10 | leis-portugal (ato por identificar) |
