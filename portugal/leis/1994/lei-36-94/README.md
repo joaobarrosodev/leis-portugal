@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-09-29 | Lei n.º 36/94 |
 | 1999-07-15 | Lei n.º 90/99 |
 | 2001-08-30 | Lei n.º 101/2001 |
+| 2002-02-10 | Lei n.º 5/2002 |

@@ -18,4 +18,6 @@
 
 9 - É correspondentemente aplicável o disposto no artigo 86.º, n.º 3, do Código de Processo Penal.
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 5/2002 - Diário da República n.º 9/2002, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-2002-583017), em vigor a partir de 2002-02-10
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 90/99 - Diário da República n.º 159/1999, Série I-A de 1999-07-10](https://diariodarepublica.pt/dr/detalhe/lei/90-1999-375452), em vigor a partir de 1999-07-15
