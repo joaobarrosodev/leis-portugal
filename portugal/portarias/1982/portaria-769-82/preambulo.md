@@ -28,43 +28,39 @@ A área científica do curso é a Psiquiatria.
 
 4.º
 
-(Áreas científicas e unidades de crédito)
+(Áreas científicas)
+
+> Alterado pelo/a [Portaria n.º 414/86](https://diariodarepublica.pt/dr/detalhe/portaria/414-1986-218574), publicado em 1986-07-30.
 
 As áreas científicas e as unidades de crédito necessárias à conclusão do curso são:
 
 a) Obrigatórias:
 
-I) Bioquímica ... 1
+I) Psicopatologia e Psiquiatria ... 3
 
-II) Neurologia Básica, Neurofisiologia e Neuropsiquiatria ... 2
+II) Psiquiatria Especial ... 3
 
-III) Psicofarmacologia ... 1
+III) Medicina Psicossomática ... 3
 
-IV) Psicologia Geral e Psicopatologia ... 2
+IV) Psiquiatria e Comunidade ... 1
 
-V) Psiquiatria Básica ... 6
+V) Terapêuticas Psiquiátricas ... 2
 
-VI) Psiquiatria Especial e Saúde Mental ... 6
+VI) Métodos de Investigação ... 4
+
+> Alterado pelo/a [Portaria n.º 414/86](https://diariodarepublica.pt/dr/detalhe/portaria/414-1986-218574), publicado em 1986-07-30.
 
 b) Optativas:
 
-I) Alcoolismo ... 4
+I) Psiquiatria Forense ... 1
 
-II) Farmacodependências ... 4
+II) Toxicodependências e Alcoolismo ... 1
 
-III) Gerontopsiquiatria ... 4
+c) Estágio e seminário ... 6
 
-IV) Metodologia, Estatística e Estandardização da Descrição ... 4
+Total ... 23
 
-V) Pedopsiquiatria ... 4
-
-VI) Psicoterapia ... 4
-
-VII) Psiquiatria Forense ... 4
-
-c) Estágios e seminários ... 8
-
-Total ... 30
+> Alterado pelo/a [Portaria n.º 414/86](https://diariodarepublica.pt/dr/detalhe/portaria/414-1986-218574), publicado em 1986-07-30.
 
 5.º
 
@@ -82,7 +78,9 @@ A duração normal do curso é de 2 anos lectivos.
 
 (Habilitação de acesso)
 
-1 - São admitidos à candidatura à matrícula no curso os licenciados em Medicina ou habilitação legalmente equivalente com a classificação mínima de 14 valores, que tenham realizado o internato policlínico e concluído o 2.º ano de internamento da especialidade de Psiquiatria ou que tenham equivalência do internato geral e possuam 2 anos de estágio de psiquiatria.
+1 - São admitidos à candidatura à matrícula no curso os licenciados em Medicina ou habilitação legalmente equivalente com a classificação mínima de 14 valores, que tenham realizado o internato policlínico e concluído o 2.º ano de internato da especialidade de psiquiatria ou que tenham equivalência do internato geral e possuam 2 anos de estágio de psiquiatria.
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375864), publicado em 1982-09-21.
 
 2 - Excepcionalmente, em casos devidamente justificados, o conselho científico poderá admitir à candidatura à matrícula candidatos cujo currículo demonstre uma adequada preparação científica de base embora na licenciatura referida no n.º 1 tenham classificação inferior a 14 valores.
 
