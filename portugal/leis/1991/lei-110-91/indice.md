@@ -24,7 +24,7 @@
 
 [Artigo 3.º — Definições](anexo/artigo-0003.md)
 
-[Artigo 4.º — Atribuições da APMD](anexo/artigo-0004.md)
+[Artigo 4.º — Atribuições da OMD](anexo/artigo-0004.md)
 
 [Artigo 5.º — Representação](anexo/artigo-0005.md)
 
@@ -32,13 +32,15 @@
 
 [Artigo 7.º — Liberdade de adesão](anexo/artigo-0007.md)
 
-[Artigo 8.º — Revisão e dissolução](anexo/artigo-0008.md)
+[Artigo 8.º — Intervenção](anexo/artigo-0008.md)
 
-[Artigo 9.º — Interpretação](anexo/artigo-0009.md)
+[Artigo 9.º — Inscrição](anexo/artigo-0009.md)
 
 ### Capítulo II — Inscrição, deveres e direitos
 
-[Artigo 10.º — Inscrição](anexo/artigo-0010.md)
+> Alterado pelo/a [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110), em vigor a partir de 2003-09-06
+
+[Artigo 10.º — Condições do direito de inscrição](anexo/artigo-0010.md)
 
 [Artigo 11.º — Suspensão e anulação da inscrição](anexo/artigo-0011.md)
 
@@ -152,7 +154,7 @@
 
 [Artigo 57.º — Competência disciplinar](anexo/artigo-0057.md)
 
-[Artigo 58.º — Instauração do processo disciplinar](anexo/artigo-0058.md)
+[Artigo 58.º — Instauração de processo disciplinar](anexo/artigo-0058.md)
 
 [Artigo 59.º — Legitimidade](anexo/artigo-0059.md)
 
@@ -162,9 +164,9 @@
 
 [Artigo 62.º — Prescrição](anexo/artigo-0062.md)
 
-[Artigo 63.º — Efeitos do cancelamento ou suspensão da inscrição](anexo/artigo-0063.md)
+[Artigo 63.º — Extinção da responsabilidade disciplinar](anexo/artigo-0063.md)
 
-[Artigo 64.º — Desistência](anexo/artigo-0064.md)
+[Artigo 64.º — Notificações](anexo/artigo-0064.md)
 
 [Artigo 65.º — Recurso das decisões dos membros do conselho deontológico e de disciplina](anexo/artigo-0065.md)
 
@@ -208,7 +210,7 @@
 
 [Artigo 83.º — Novas diligências](anexo/artigo-0083.md)
 
-[Artigo 84.º — Alegações](anexo/artigo-0084.md)
+[Artigo 84.º — Alterações](anexo/artigo-0084.md)
 
 [Artigo 85.º — Prazo para as alegações](anexo/artigo-0085.md)
 
@@ -220,7 +222,7 @@
 
 [Artigo 88.º — Acórdão](anexo/artigo-0088.md)
 
-[Artigo 89.º — Notificação](anexo/artigo-0089.md)
+[Artigo 89.º — Notificação do acórdão](anexo/artigo-0089.md)
 
 [Artigo 90.º — Prazo para julgamento](anexo/artigo-0090.md)
 
@@ -238,23 +240,23 @@
 
 [Artigo 95.º — Receitas](anexo/artigo-0095.md)
 
-[Artigo 96.º — Despesas](anexo/artigo-0096.md)
+[Artigo 96.º — Títulos executivos](anexo/artigo-0096.md)
 
-[Artigo 97.º — Fundo de reserva](anexo/artigo-0097.md)
+[Artigo 97.º — Despesas](anexo/artigo-0097.md)
 
-[Artigo 98.º — Fundo de comparticipação](anexo/artigo-0098.md)
+[Artigo 98.º — Fundo de reserva](anexo/artigo-0098.md)
 
-[Artigo 99.º — Encerramento das contas](anexo/artigo-0099.md)
+[Artigo 99.º — Fundo de comparticipação](anexo/artigo-0099.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09
 
-[Artigo 100.º — Integração dos cirurgiões dentistas](anexo/artigo-0100.md)
+[Artigo 100.º — Encerramento das contas](anexo/artigo-0100.md)
 
-[Artigo 101.º — Inscrição imediata na OMD](anexo/artigo-0101.md)
+[Artigo 101.º — Regulamentação de publicidade obrigatória](anexo/artigo-0101.md)
 
-[Artigo 102.º — Formação contínua](anexo/artigo-0102.md)
+[Artigo 102.º — Isenção de taxas de justiça, preparos, custas e impostos](anexo/artigo-0102.md)
 
 [Artigo 103.º — Secção dos Cirurgiões Dentistas](anexo/artigo-0103.md)
 

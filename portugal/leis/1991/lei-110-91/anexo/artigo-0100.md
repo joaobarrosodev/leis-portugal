@@ -1,13 +1,7 @@
-###### Artigo 100.º — Integração dos cirurgiões dentistas
+###### Artigo 100.º — Encerramento das contas
 
-1 - São candidatos ao título de médico dentista e à consequente inscrição na OMD, com todos os direitos e deveres inerentes àquele título, os cirurgiões dentistas constantes da Portaria n.º 180-A/92, de 4 de Junho, e do memorando de entendimento de 9 de Fevereiro de 1994, desde que reúnam as seguintes condições:
+As contas da APDM são encerradas em 31 de Dezembro de cada ano.
 
-a) Tenham concluído o curso de Odontologia até ao ano de 1993;
-
-b) Façam prova da sua entrada em Portugal antes de 31 de Dezembro de 1993;
-
-c) Possuam inscrição ou capacidade legal para inscrição no Conselho Federal de Odontologia (CFO).
-
-2 - A obtenção do título de médico dentista e a inscrição na OMD depende, sempre, da realização de um curso de formação a ministrar pela OMD sobre os aspectos éticos, deontológicos e legais vigentes em Portugal.
+> Alterado pelo/a [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110), em vigor a partir de 2003-09-06
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 82/98 - Diário da República n.º 284/1998, Série I-A de 1998-12-10](https://diariodarepublica.pt/dr/detalhe/lei/82-1998-221168), em vigor a partir de 1999-01-09

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-08-29 | Lei n.º 110/91 |
 | 1999-01-09 | Lei n.º 82/98 |
+| 2003-09-06 | Lei n.º 44/2003 |

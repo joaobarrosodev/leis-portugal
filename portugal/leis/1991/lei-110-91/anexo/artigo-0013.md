@@ -2,15 +2,15 @@
 
 São direitos dos médicos dentistas:
 
-a) Solicitar ao conselho directivo a sua inscrição na APMD e recorrer da deliberação que a indefira;
+a) Solicitar ao conselho directivo a sua inscrição na OMD e recorrer da deliberação que a indefira;
 
-b) Eleger e ser eleitos para os órgãos da APMD;
+b) Eleger e ser eleitos para os órgãos da OMD;
 
-c) Frequentar as instalações da APMD;
+c) Frequentar as instalações da OMD;
 
-d) Participar na vida da APMD, nomeadamente nas reuniões dos seus grupos de trabalho e nas suas assembleias, discutindo, votando, requerendo e apresentando as moções e propostas que entenderem convenientes;
+d) Participar na vida da OMD, nomeadamente nas reuniões dos seus grupos de trabalho e nas suas assembleias, discutindo, votando, requerendo e apresentando as moções e propostas que entenderem convenientes;
 
-e) Solicitar o patrocínio da APMD sempre que dele careçam para defesa dos seus interesses profissionais ou quando haja ofensa dos seus direitos e garantias, enquanto médicos dentistas, bem como para defesa dos legítimos interesses da classe;
+e) Solicitar o patrocínio da OMD sempre que dele careçam para defesa dos seus interesses profissionais ou quando haja ofensa dos seus direitos e garantias, enquanto médicos dentistas, bem como para defesa dos legítimos interesses da classe;
 
 f) Requerer a convocação das assembleias, nos termos do presente Estatuto;
 
@@ -26,10 +26,12 @@ l) Requerer os títulos de especialidade nos termos deste Estatuto e regulamento
 
 m) Solicitar a comprovação da sua qualificação profissional;
 
-n) Receber informação de toda a actividade da APMD e as publicações, periódicas ou extraordinárias, editadas pela mesma;
+n) Receber informação de toda a actividade da OMD e as publicações, periódicas ou extraordinárias, editadas pela mesma;
 
 o) Beneficiar da isenção de quotas nos períodos de incapacidade total para o trabalho que ultrapassem 60 dias e após a reforma, desde que não exerçam a profissão;
 
 p) Passar receitas e atestados médicos nos termos das disposições legais e regulamentares aplicáveis;
 
 q) Solicitar a anulação ou a suspensão da sua inscrição.
+
+> Alterado pelo/a [Lei n.º 44/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/44-2003-656110), em vigor a partir de 2003-09-06
