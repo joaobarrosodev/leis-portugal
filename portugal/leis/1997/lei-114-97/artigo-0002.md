@@ -69,3 +69,5 @@ b) Pela não rescisão da convenção de cheque, pela celebração de nova conve
 23) Aumentar os montantes mínimos das coimas correspondentes às contra-ordenações referidas no n.º 21), quando praticadas pelos órgãos de pessoa colectiva ou equiparada, no exercício das suas funções, respectivamente para 400000$00 e 800000$00, em caso de dolo, e para 200000$00 e 400000$00, em caso de negligência;
 
 24) Atribuir ao Banco de Portugal parte do produto das coimas aplicadas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 20/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1997-406564), em vigor a partir de 1997-11-25
