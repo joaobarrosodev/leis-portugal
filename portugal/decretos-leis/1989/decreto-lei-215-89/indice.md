@@ -28,9 +28,13 @@
 
 [Artigo 13.º — Regulamentação do Estatuto](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DOS BENEFÍCIOS FISCAIS
 
 ## Parte I — Das disposições gerais
+
+### Capítulo I — Princípios fundamentais
 
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
@@ -44,7 +48,7 @@
 
 [Artigo 6.º — Fiscalização](anexo/artigo-0006.md)
 
-[Artigo 7.º — Sanções impeditivas, suspensivas ou extintas estranhas aos benefícios fiscais](anexo/artigo-0007.md)
+[Artigo 7.º — Sanções impeditivas, suspensivas ou extintivas estranhas aos benefícios fiscais](anexo/artigo-0007.md)
 
 [Artigo 8.º — Declaração pelos interessados da cessação dos pressupostos dos benefícios fiscais](anexo/artigo-0008.md)
 
@@ -58,23 +62,27 @@
 
 [Artigo 13.º — Transmissão dos benefícios fiscais](anexo/artigo-0013.md)
 
+### Capítulo II — Do processo
+
+#### Secção I — Do reconhecimento dos benefícios fiscais
+
 [Artigo 14.º — O princípio da iniciativa dos interessados](anexo/artigo-0014.md)
 
 [Artigo 15.º — Reconhecimento dos benefícios não controlados pela Administração](anexo/artigo-0015.md)
+
+[Artigo 16.º — Pedido de reconhecimento autónomo, fiscalização e recursos](anexo/artigo-0016.md)
+
+#### Secção II — Do processo de consulta prévia
+
+[Artigo 17.º — Definição e efeitos da consulta prévia](anexo/artigo-0017.md)
 
 ## Parte II — Dos benefícios fiscais nos impostos sobre o rendimento
 
 ### Capítulo I — Do sistema financeiro e mercado de capitais
 
-[Artigo 16.º — Pedido de reconhecimento autónomo, fiscalização e recursos](anexo/artigo-0016.md)
-
-[Artigo 17.º — Definição e efeitos da consulta prévia](anexo/artigo-0017.md)
-
 [Artigo 18.º — Mais-valias e menos-valias - reinvestimento dos valores de realização](anexo/artigo-0018.md)
 
 [Artigo 19.º — Fundos de investimento](anexo/artigo-0019.md)
-
-### Capítulo II — Das zonas francas
 
 [Artigo 20.º — Fundos de pensões e equiparáveis](anexo/artigo-0020.md)
 
@@ -118,7 +126,11 @@
 
 [Artigo 40.º — «Contas poupança-emigrantes» e outras](anexo/artigo-0040.md)
 
+### Capítulo II — Das zonas francas
+
 [Artigo 41.º — Zona franca da Madeira e zona franca da ilha de Santa Maria](anexo/artigo-0041.md)
+
+### Capítulo III — Dos outros benefícios
 
 [Artigo 42.º — Isenção do pessoal das missões diplomáticas e consulares e das organizações estrangeiras ou internacionais](anexo/artigo-0042.md)
 
@@ -136,11 +148,13 @@
 
 [Artigo 49.º — Partidos políticos](anexo/artigo-0049.md)
 
+## Parte III — Dos benefícios fiscais na contribuição autárquica
+
 [Artigo 50.º — Isenções](anexo/artigo-0050.md)
 
 [Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
 
-[Artigo 52.º — Prédios urbanos ampliados, melhorados ou adquiridos destinados à habitação](anexo/artigo-0052.md)
+[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos destinados à habitação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
 
@@ -148,4 +162,4 @@
 
 [Artigo 55.º — Famílias de baixos níveis de rendimento](anexo/artigo-0055.md)
 
-## Parte III — Dos benefícios fiscais na contribuição autárquica
+[Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
