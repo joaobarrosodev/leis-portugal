@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-05-18 | Decreto n.º 224/70 |
+| 1970-06-05 | leis-portugal (ato por identificar) |
