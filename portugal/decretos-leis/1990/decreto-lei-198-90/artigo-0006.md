@@ -33,3 +33,5 @@ g) Marca e número do contentor ou vagão, quando se trate de carga consolidada.
 5 - Dentro do mesmo prazo de 30 dias, o adquirente apenas pode afectar as mercadorias a um destino diferente da exportação após estar na posse da factura do fornecedor com a liquidação do IVA respectivo.
 
 6 - Nas transmissões de bens abrangidos pelo presente artigo o vendedor pode exigir do adquirente o montante do IVA, obrigando-se à sua restituição quando lhe for entregue o certificado comprovativo da exportação.
+
+> Alterado pelo/a Artigo 35.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
