@@ -108,11 +108,19 @@
 
 ### Capítulo V — Da administração
 
-[Artigo 47.º — (Constituição)](artigo-0047.md)
+[Secção I — Direcção e conselho administrativo](seccao-i.md)
+
+[Artigo 46.º — Princípio geral](artigo-0046.md)
+
+##### Subsecção I — Direcção
+
+[Artigo 47.º — Constituição](artigo-0047.md)
 
 [Artigo 48.º — (Competências)](artigo-0048.md)
 
-[Artigo 49.º — (Constituição)](artigo-0049.md)
+##### Subsecção II — Conselho administrativo
+
+[Artigo 49.º — Constituição](artigo-0049.md)
 
 [Artigo 50.º — (Competências)](artigo-0050.md)
 
@@ -155,3 +163,5 @@
 [Artigo 66.º — (Revogação de legislação)](artigo-0066.md)
 
 [Artigo 67.º — (Entrada em vigor)](artigo-0067.md)
+
+[Assinatura](assinatura.md)
