@@ -20,7 +20,9 @@
 
 2. Deve sempre solicitar-se aos CTT ou CTTU que proíbam a inutilização das franquias postais afixadas nas correspondências expedidas por militares com marcas do dia que identifiquem a localização da estação postal civil que as aceita.
 
-29.º A correspondência oficial das forças armadas, no seu trânsito pelo S. P. M., deverá ser tratada como o S. E. G. M. I. L. 1 determina para as matérias classificadas de secreto.
+29.º A correspondência oficial das forças armadas, classificada com o grau de confidencial, ou superior, na sua aceitação e trânsito pelos canais do SPM, deverá ser tratada como o SEGMIL 1 determina para as matérias classificadas de secreto.
+
+> Alterado pelo/a [Portaria n.º 750/76](https://diariodarepublica.pt/dr/detalhe/portaria/750-1976-407710), publicado em 1976-12-20.
 
 30.º Ficam revogadas as Portarias n.os 22118, de 18 de Julho de 1966, e 23164, de 24 de Janeiro de 1968.
 
