@@ -23,3 +23,5 @@
 [Artigo 10.º — Destino das verbas](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatório](artigo-0011.md)
+
+[Assinatura](assinatura.md)
