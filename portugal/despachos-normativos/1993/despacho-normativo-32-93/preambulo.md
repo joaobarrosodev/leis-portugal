@@ -1,4 +1,6 @@
-Considerando que, em 7 de Janeiro de 1990, cessou a comissão de serviço do licenciado em Economia Noé Cipriano Rodrigues, à data director de serviços do Instituto Regulador e Orientador dos Mercados Agrícolas;
+Considerando que, em 7 de Janeiro de 1990, cessou a comissão de serviço do licenciado em Finanças Noé Cipriano Fernandes, à data director de serviços do Instituto Regulador e Orientador dos Mercados Agrícolas;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 46/93](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/46-1993-409511), publicado em 1993-03-31.
 
 Considerando o disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, e nos n.os 4 e 5 do mesmo artigo e diploma:
 
