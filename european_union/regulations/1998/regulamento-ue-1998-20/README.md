@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-01-08 | Regulamento (CE) nº 20/98 da Comissão de 7 de Janeiro de 1998 |
+| 2003-11-07 | leis-portugal (ato por identificar) |
