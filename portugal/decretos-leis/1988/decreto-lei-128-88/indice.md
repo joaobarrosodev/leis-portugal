@@ -15,3 +15,5 @@
 [Artigo 6.º — - 1 - A CAF, além de outras que lhe sejam conferidas por lei, tem as seguintes competências:](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
+
+[Assinatura](assinatura.md)

@@ -13,3 +13,5 @@ e) Propor medidas coordenadas de actuação, a observar pelos organismos oficiai
 f) Propor a realização de estudos sectoriais de interesse para o desenvolvimento do subsector florestal;
 
 g) Apreciar os resultados das acções programadas tendo em vista, em especial, a sua avaliação e o seu reajustamento periódico em função da evolução sócio-económica do País e dos espaços mais alargados em que se integra.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 276/97 - Diário da República n.º 233/1997, Série I-A de 1997-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-1997-667167), em vigor a partir de 1997-10-12
