@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1963-12-05 | leis-portugal (ato por identificar) |
 | 1964-10-24 | Decreto-Lei n.º 45977 |
 | 1965-06-12 | Decreto-Lei n.º 46369 |
+| 1967-04-20 | Decreto-Lei n.º 47642 |

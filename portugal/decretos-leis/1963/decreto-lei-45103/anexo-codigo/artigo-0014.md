@@ -44,7 +44,7 @@ Estão isentos de contribuição industrial:
 
 21.º A actividade de pesquisas, feito o registo mineiro, salvo quando exercida por pessoas singulares ou colectivas que explorem a indústria de pesquisas;
 
-22.º Os exploradores de minas, pelos lucros correspondentes à produção de minérios e carvões que vierem a ser aplicados na metalurgia nacional;
+22.º Os exploradores de minas, pelos lucros correspondentes à produção de minérios e carvões para directa aplicação na metalurgia nacional, quando por eles fornecidos aos estabelecimentos metalúrgicos.
 
 23.º Os que exerçam directamente a pesca, embora com auxílio de familiares, mas sem intervenção de capital estranho;
 
@@ -53,3 +53,5 @@ Estão isentos de contribuição industrial:
 25.º Os rendimentos de natureza comercial ou industrial que constituam matéria colectável do imposto sobre a indústria agrícola.
 
 § único. São excluídas da isenção a que se refere o n.º 16.º as concessionárias de produção térmica em centrais que utilizem combustíveis estrangeiros, com inobservância das condições fixadas no § único do artigo 67.º do Decreto-Lei n.º 43335, de 19 de Novembro de 1960.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 47642 - Diário do Governo n.º 90/1967, Série I de 1967-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47642-1967-509833), em vigor a partir de 1967-04-20.
