@@ -10,4 +10,6 @@
 
 5 - O averbamento é feito oficiosamente quando o acto a averbar identifique devidamente o anterior.
 
-6 - Quando não seja oficiosamente efectuado, o averbamento pode realizar-se a pedido de qualquer interessado, depois de se verificar que os dois actos estão nas condições previstas nos artigos 131.º e 132.º, devendo o averbamento a que se refere este último preceito ser requerido por escrito.
+6 - Quando não seja oficiosamente efectuado, o averbamento pode realizar-se a pedido de qualquer interessado, depois de se verificar que os dois actos estão nas condições previstas nos artigos 131.º e 132.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12

@@ -446,6 +446,8 @@
 
 [Artigo 171.º — Públicas-formas](anexo/artigo-0171.md)
 
+[Artigo 171.º-A — Conferência de fotocópias](anexo/artigo-0171-a.md)
+
 ##### Subsecção IV — Traduções
 
 [Artigo 172.º — Em que consistem e como se fazem](anexo/artigo-0172.md)
@@ -514,7 +516,7 @@
 
 [Artigo 197.º — Referência ao registo das contas](anexo/artigo-0197.md)
 
-[Artigo 198.º — Selo dos livros](anexo/artigo-0198.md)
+[Artigo 198.º — Selos dos livros](anexo/artigo-0198.md)
 
 [Artigo 199.º — Selo de diversos actos](anexo/artigo-0199.md)
 

@@ -16,7 +16,7 @@ e) Passar certificados de outros factos que tenha verificado;
 
 f) Certificar, ou fazer e certificar, traduções de documentos;
 
-g) Passar certidões de instrumentos públicos, de registos e de outros documentos arquivados, ou extrair públicas-formas de documentos que, para esse fim, lhe sejam presentes pelos interessados;
+g) Passar certidões de instrumentos públicos, de registos e de outros documentos arquivados, extrair públicas-formas de documentos que, para esse fim, lhe sejam presentes ou conferir com os respectivos originais e certificar as fotocópias extraídas pelos interessados;
 
 h) Lavrar instrumentos para receber a declaração, com carácter solene ou sob juramento, de honorabilidade e de não se estar em situação de falência, nomeadamente, para efeitos do preenchimento dos requisitos condicionantes, na ordem jurídica comunitária, da liberdade de estabelecimento ou de prestação de serviços;
 
@@ -33,3 +33,5 @@ n) Conservar os documentos que por lei devam ficar no arquivo notarial e os que 
 3 - Salvo disposição legal em contrário, o notário pode praticar, dentro da área do concelho em que se encontra sediado o cartório notarial, todos os actos da sua competência que lhe sejam requisitados, ainda que respeitem a pessoas domiciliadas ou a bens situados fora dessa área.
 
 4 - A solicitação dos interessados, o notário pode requisitar por qualquer via, a outros serviços públicos, os documentos necessários à instrução dos actos da sua competência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/96 - Diário da República n.º 106/1996, Série I-A de 1996-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1996-469654), em vigor a partir de 1996-05-12
