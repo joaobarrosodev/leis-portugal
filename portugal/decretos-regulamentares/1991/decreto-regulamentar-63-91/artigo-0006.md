@@ -4,7 +4,7 @@ A memória referida na alínea b) do artigo 2.º deve descrever e justificar a s
 
 a) Superfície total do terreno a lotear;
 
-b) Área dos lotes e áreas destinada à implantação dos edifícios;
+b) Área dos lotes e área destinada à implantação dos edifícios;
 
 c) Área de construção e volumetria dos edifícios com indicação dos índices urbanísticos adoptados, nomeadamente a distribuição percentual das diferentes ocupações propostas para o solo, os índices de implantação e de construção e a densidade populacional, quando for o caso;
 
@@ -25,3 +25,5 @@ j) Solução adoptada para o funcionamento das redes de abastecimento de água, 
 l) Estrutura viária adoptada, especificando as áreas destinadas às vias, acessos e estacionamentos de veículos, incluindo as previstas em cave, quando for o caso;
 
 m) Identificação do técnico responsável.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 8/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-1992-581254), publicado em 1992-02-29.
