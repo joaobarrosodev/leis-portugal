@@ -2,7 +2,9 @@ Tornando-se necessário providenciar no sentido do regular funcionamento dos ser
 
 Manda o Governo da República Portuguesa, pelo Secretário de Estado da Aeronáutica, que se observe o seguinte:
 
-1.º O subdirector do Serviço de Comunicações e Tráfego Aéreo é piloto aviador ou engenheiro electrotécnico com a patente de coronel ou tenente-coronel.
+1.º O subdirector do Serviço de Electricidade e Telecomunicações é engenheiro electrotécnico com a patente de coronel ou tenente-coronel.
+
+> Alterado pelo/a [Portaria n.º 320/75](https://diariodarepublica.pt/dr/detalhe/portaria/320-1975-336139), publicado em 1975-05-20.
 
 2.º O subdirector do Serviço de Infra-Estruturas é engenheiro de aeródromo com a patente de coronel ou tenente-coronel.
 
