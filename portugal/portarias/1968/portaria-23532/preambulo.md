@@ -4,6 +4,8 @@ Manda o Governo da República Portuguesa, pelos Ministros das Finanças e dos Ne
 
 2) Membros da missão - quatro funcionários do quadro do pessoal do serviço diplomático de categoria inferior a ministro plenipotenciário de 1.ª classe, um dos quais poderá ser ministro plenipotenciário de 2.ª classe ou conselheiro de embaixada;
 
-3) Pessoal assalariado - um consultor especial, um encarregado dos serviços de imprensa, quatro funcionários em serviço privativo de qualquer categoria, entre terceiro-oficial, escriturário ou dactilógrafo, e um contínuo.
+3) Pessoal assalariado. - Um consultor especial, dois funcionários do quadro administrativo da Secretaria de Estado, em serviço privativo, de qualquer categoria entre segundo-oficial, terceiro-oficial e escriturário-dactilógrafo de 1.ª ou de 2.ª classe, dois dactilógrafos, um telefonista, um motorista, um porteiro, um contínuo e um servente.
+
+> Alterado pelo/a [Portaria n.º 226/74](https://diariodarepublica.pt/dr/detalhe/portaria/226-1974-412203), publicado em 1974-03-27.
 
 Ministérios das Finanças e dos Negócios Estrangeiros, 12 de Agosto de 1968. - O Ministro das Finanças, Ulisses Cruz de Aguiar Cortês. - O Ministro dos Negócios Estrangeiros, Alberto Marciano Gorjão Franco Nogueira.

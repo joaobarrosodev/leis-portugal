@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-08-12 | Portaria n.º 23532 |
+| 1974-03-27 | Portaria n.º 226/74 |
