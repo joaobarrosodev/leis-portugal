@@ -414,6 +414,12 @@
 
 [Artigo 173.º — Revogação](artigo-0173.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Recibo a que se refere o n.º 11 do artigo 79.º](anexo-i/anexo.md)
 
+[Assinatura](anexo-i/assinatura.md)
+
 [Anexo II — Boletim de voto, a que se refere o n.º 2 do artigo 95.º](anexo-ii/anexo.md)
+
+[Assinatura](anexo-ii/assinatura.md)
