@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-1 - A identificação civil consiste na recolha, tratamento e conservação dos elementos identificadores de cada cidadão com o fim de estabelecer a sua identidade, nos termos e para efeitos da presente lei.
+(Revogado.)
 
-2 - Serão garantidos na identificação civil os princípios da autenticidade, veracidade, univocidade e segurança dos elementos identificadores.
+> Revogado pelo/a [Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/lei/33-1999-322974), publicado em 1999-05-18, com efeitos a partir de 1999-05-23.
