@@ -4,7 +4,7 @@
 
 2 - Relativamente a cada comissão, na primeira reunião efectuada em cada ano serão estabelecidos pelo respectivo presidente, ouvidos os membros da comissão e atento o fixado nas disposições legais aplicáveis, o estabelecido nas presentes normas e ainda as eventuais orientações que o superintendente dos Serviços do Pessoal da Armada tenha previamente definido, os critérios pelos quais os membros da comissão se guiarão nos seus trabalhos.
 
-3 - Para as promoções a realizar ao posto de sargento-mor de cada classe será organizado pela 2.ª Repartição da Direcção do Serviço do Pessoal um processo de escolha, que compreenderá:
+3 - Para as promoções a realizar ao posto de sargento-mor de cada classe será organizado, consoante a classe em causa, pela 2.ª ou 8.ª Repartição da Direcção do Serviço do Pessoal um processo de escolha, que compreenderá:
 
 a) Previsão do número total de vagas a considerar para cada semestre e das datas em que ocorrem e indicação dos motivos que as originam; as vagas a considerar serão acrescidas de um número a atribuir pela DSP, tendo em vista situações inopinadas;
 
@@ -65,5 +65,7 @@ b) As cópias dos mesmos documentos, a serem arquivadas juntamente com os elemen
 19 - O escalonamento a que se refere o número anterior perde eficácia em 1 de Julho e 1 de Janeiro ou em datas anteriores sempre que superiormente determinado por motivo de alteração significativa dos elementos de apreciação do sargento ou sargentos escalonados.
 
 20 - Os processos de escolha e de promoção e as reuniões do CCS são confidenciais. A confidencialidade destes elementos implica que os mesmos só devam ser do conhecimento dos membros das respectivas comissões e dos oficiais que, no exercício das funções que lhes são próprias nos cargos que ocupem, a eles necessitem de ter acesso.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 174/88 - Diário da República n.º 68/1988, Série I de 1988-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/174-1988-285745), em vigor a partir de 1988-03-27
 
 > Retificado pelo/a [Declaração - Diário da República n.º 125/1985, 1º Suplemento, Série I de 1985-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-495134), em vigor a partir de 1985-05-31
