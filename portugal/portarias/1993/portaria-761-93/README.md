@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-08-27 | Portaria n.º 761/93 |
+| 1993-10-30 | Declaração de Rectificação n.º 222/93 |
