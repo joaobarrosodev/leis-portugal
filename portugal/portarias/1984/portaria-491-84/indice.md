@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO I — Licenciatura em economia](anexo-i/anexo.md)
+[ANEXO I — Licenciatura em Economia](anexo-i/anexo.md)

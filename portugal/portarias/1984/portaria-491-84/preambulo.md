@@ -20,6 +20,24 @@ O curso de licenciatura em Economia da Faculdade de Economia da Universidade Nov
 
 Os elementos a que se refere o n.º 2 do artigo 2.º do [Decreto-Lei n.º 173/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-1980-474690), de 29 de Maio, são os constantes do anexo à presente portaria.
 
+2.º-A
+
+Língua estrangeira
+
+Os alunos inscritos no curso a que se refere a presente portaria deverão prestar provas de conhecimento numa língua estrangeira, à sua escolha, dentro daquelas em que a Faculdade oferece formação e nas condições por esta fixadas em regulamento a aprovar pelo conselho científico.
+
+2.º-B
+
+Disciplinas de opção
+
+1 - O número mínimo de alunos necessário ao funcionamento de cada disciplina que integra o plano de estudos como disciplina de opção é de dez.
+
+2 - Exceptuam-se do disposto no n.º 1 os casos em que o docente assegure a docência da disciplina para além do número máximo de horas de serviço de aulas a que é obrigado por lei.
+
+3 - O regime do presente número aplica-se igualmente aos conjuntos de disciplinas inscritos em alternativa no plano de estudos, sem prejuízo de ser assegurado sempre o funcionamento de um deles.
+
+> Aditado pelo/a [Portaria n.º 675/88](https://diariodarepublica.pt/dr/detalhe/portaria/675-1988-354735), publicado em 1988-10-10.
+
 3.º
 
 (Precedências)
