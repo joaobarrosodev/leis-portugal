@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1959-12-31 | Decreto-Lei n.º 42794 |
+| 1960-12-27 | Decreto-Lei n.º 43421 |

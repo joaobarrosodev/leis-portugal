@@ -17,3 +17,5 @@ f) Custas e selos nos processos judiciais, administrativos e fiscais em que fore
 g) Licenças dos governos civis e outras realizações desportivas, de propaganda, culturais e recreativas;
 
 h) Licenças para obras.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 43421 - Diário do Governo n.º 295/1960, Série I de 1960-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43421-1960-513436), em vigor a partir de 1960-12-27

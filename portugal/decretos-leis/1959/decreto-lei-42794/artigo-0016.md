@@ -12,7 +12,7 @@ d) Promover e orientar a elaboração da regulamentação necessária à aplica�
 
 e) Submeter à aprovação superior propostas relativas à nomeação, suspensão ou demissão do pessoal dos órgãos e serviços deles dependentes;
 
-f) Elaborar ou promover a elaboração dos orçamentos, relatórios e contas de gerência, submetendo-os à aprovação superior;
+Elaborar ou promover a elaboração, pelo conselho administrativo dos Serviços Sociais e pelos conselhos administrativos dos órgãos dependentes, dos orçamentos e contas de gerência, sendo estas apresentadas por cada conselho administrativo directamente ao Tribunal de Contas;
 
 g) Fornecer normas de orientação das actividades que, embora não directamente dos Serviços Sociais, respeitem ou possam ser aproveitadas para fins sociais;
 
@@ -21,3 +21,5 @@ h) Inspeccionar ou fazer inspeccionar os órgãos e actividades dos Serviços So
 i) Estudar e propor as medidas destinadas à actualização e aperfeiçoamento dos Serviços Sociais;
 
 j) Delegar no secretário-geral, se assim o entender, as atribuições que julgar convenientes.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 43421 - Diário do Governo n.º 295/1960, Série I de 1960-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43421-1960-513436), em vigor a partir de 1960-12-27
