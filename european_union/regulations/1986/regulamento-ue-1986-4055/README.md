@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-12-31 | Regulamento (CEE) nº 4055/86 do Conselho de 22 de Dezembro de 1986 |
+| 1990-12-17 | leis-portugal (ato por identificar) |

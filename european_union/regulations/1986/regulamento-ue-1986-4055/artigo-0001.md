@@ -1,10 +1,10 @@
-###### Artigo 1g.
+###### Artigo 1.º
 
 1. A liberdade de prestação de serviços de transporte marítimo entre Estados-membros e entre Estados-membros e países terceiros será aplicável aos nacionais dos Estados-membros estabelecidos num Estado-membro que não seja o do destinatário dos serviços.
 
 2. As disposições do presente regulamento aplicam-se igualmente aos nacionais dos Estados-membros estabelecidos fora da Comunidade e às companhias marítimas estabelecidas fora da Comunidade e controladas por nacionais de um Estado-membro, se os seus navios estiverem matriculados nesse Estado-membro de acordo com a respectiva legislação.
 
-3. As disposições dos artigos 55g. a 58g. e do artigo 62g. do Tratado são aplicáveis aos casos abrangidos pelo presente regulamento.
+3. As disposições dos artigos 55.o a 58.o e do artigo 62.o do Tratado são aplicáveis aos casos abrangidos pelo presente regulamento.
 
 4. Para efeitos do presente regulamento, consideram-se «serviços de transporte marítimo entre Estados-membros e entre Estados-membros e países terceiros», se forem normalmente prestados contra remuneração:
 
