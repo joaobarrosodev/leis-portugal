@@ -14,8 +14,10 @@ c) Incidência sobre bens que, não respondendo, nos termos de direito substanti
 
 d) Determinação da prestação de garantia indevida ou superior à devida.
 
-4 - No caso previsto no número anterior, caso não se verificar a circunstância do n.º 2 do artigo 277.º, o órgão de execução fiscal fará subir a reclamação no prazo de 8 dias.
+4 - No caso previsto no número anterior, caso não se verificar a circunstância dos n.os 2 e 3 do artigo 277.º, o órgão da execução fiscal fará subir a reclamação no prazo de oito dias.
 
 5 - A reclamação referida no presente artigo segue as regras dos processos urgentes, tendo a sua apreciação prioridade sobre quaisquer processos que devam ser apreciados no tribunal que não tenham esse carácter.
 
 6 - Considera-se haver má fé, para efeitos de tributação em sanção pecuniária por esse motivo, a apresentação do pedido referido no n.º 3 do presente artigo sem qualquer fundamento razoável.
+
+> Alterado pelo/a Artigo 50.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

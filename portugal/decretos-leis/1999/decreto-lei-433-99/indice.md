@@ -246,7 +246,7 @@
 
 [Artigo 85.º — Prazos. Proibição da moratória e da suspensão da execução](anexo/artigo-0085.md)
 
-[Artigo 86.º — Termo do prazo de pagamento voluntário Pagamentos por conta](anexo/artigo-0086.md)
+[Artigo 86.º — Termo do pagamento voluntário](anexo/artigo-0086.md)
 
 [Artigo 87.º — Dação em pagamento antes da execução fiscal](anexo/artigo-0087.md)
 
@@ -582,7 +582,7 @@
 
 [Artigo 205.º — Duplicação de colecta](anexo/artigo-0205.md)
 
-[Artigo 206.º — Requisitos da petição da oposição à execução](anexo/artigo-0206.md)
+[Artigo 206.º — Requisitos da petição](anexo/artigo-0206.md)
 
 [Artigo 207.º — Local da apresentação da petição da oposição à execução](anexo/artigo-0207.md)
 

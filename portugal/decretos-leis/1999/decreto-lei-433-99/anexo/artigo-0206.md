@@ -1,7 +1,5 @@
-###### Artigo 206.º — Requisitos da petição da oposição à execução
+###### Artigo 206.º — Requisitos da petição
 
-1 - Com a petição em que deduza a oposição, que será elaborada em triplicado, oferecerá o executado todos os documentos, arrolará testemunhas, requererá as demais provas e declarará se pretende que a prova seja produzida no órgão ou no tribunal tributário.
+Com a petição em que deduza a oposição, que será elaborada em triplicado, oferecerá o executado todos os documentos, arrolará testemunhas e requererá as demais provas.
 
-2 - Se o contribuinte nada disser, a prova é produzida no tribunal.
-
-3 - O tribunal pode ordenar que nele se produza directamente a prova nos casos em que a petição deva ser apresentada na área do serviço periférico local do concelho da sede.
+> Alterado pelo/a Artigo 50.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

@@ -37,3 +37,7 @@ b) Os bens dados em pagamento não terem valor superior à dívida exequenda e a
 16 - Autorizada a dação em pagamento, seguir-se-ão, na parte aplicável, as regras previstas nas alíneas c) e d) do artigo 255.º deste Código.
 
 17 - O terceiro a que se refere o n.º 1 só ficará sub-rogado nos direitos da Fazenda Pública nos termos e condições definidos nos artigos 91.º e 92.º do presente Código.
+
+18 - As despesas de avaliação, que compreendem os salários e abonos de transporte dos membros da comissão constituída por promoção do órgão de execução fiscal, serão fixadas por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 50.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
