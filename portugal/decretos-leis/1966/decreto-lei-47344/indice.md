@@ -1386,7 +1386,9 @@
 
 [Artigo 557.º — (Cumprimento em moedas de dois ou mais metais ou de um entre vários metais)](anexo/artigo-0557.md)
 
-##### Subsecção III — Obrigações em moeda estrangeira
+##### Subsecção III — Obrigações em moeda com curso legal apenas no estrangeiro
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 343/98 - Diário da República n.º 257/1998, Série I-A de 1998-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1998-223195), em vigor a partir de 1998-11-11
 
 [Artigo 558.º — (Termos do cumprimento)](anexo/artigo-0558.md)
 
