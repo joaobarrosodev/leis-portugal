@@ -30,6 +30,10 @@ Pessoal inspector
 
 2. É extensivo a essa comissão, na parte aplicável, o disposto nos n.os 2 a 7 do artigo anterior; mas, quanto a remuneração, os interessados conservam os seus vencimentos de professores, a abonar pelos respectivos serviços, e percebem, além disso, as gratificações estabelecidas no quadro constante do artigo 1.º
 
+3. Tratando-se de professor de estabelecimento de ensino das ilhas adjacentes ou do ultramar, a Direcção de Serviços do Ciclo Preparatório do Ensino Secundário abonar-lhe-á não só as gratificações, como também os vencimentos.
+
+> Aditado pelo/a [Portaria n.º 23067](https://diariodarepublica.pt/dr/detalhe/portaria/23067-1967-401716), publicado em 1967-12-19.
+
 4.º Nos lugares de oficiais o Ministro da Educação Nacional proverá pessoas que tenham sido aprovadas em qualquer altura em concurso para lugares da mesma categoria do Ministério.
 
 Ministérios das Finanças e da Educação Nacional, 2 de Outubro de 1967. - O Ministro das Finanças, Ulisses Cruz de Aguiar Cortês. - O Ministro da Educação Nacional, Inocêncio Galvão Teles.
