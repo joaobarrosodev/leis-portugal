@@ -24,6 +24,8 @@
 
 [Artigo 10.º — Cópias e certidões](artigo-0010.md)
 
+### Capítulo II — Taxas relativas a serviços e actividades de supervisão
+
 [Artigo 11.º — Serviços de manutenção do registo de mercados não regulamentados e suas entidades gestoras](artigo-0011.md)
 
 [Artigo 12.º — Serviços de supervisão da informação prestada pelos emitentes](artigo-0012.md)

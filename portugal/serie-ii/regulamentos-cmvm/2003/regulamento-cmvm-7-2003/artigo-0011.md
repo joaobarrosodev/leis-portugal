@@ -1,5 +1,7 @@
 ###### Artigo 11.º — Serviços de manutenção do registo de mercados não regulamentados e suas entidades gestoras
 
-1 - É devida à CMVM, por cada entidade gestora de mercados não regulamentados, uma taxa mensal pela manutenção dos respectivos registos, no valor de Euro 250.
+1 - É devida à CMVM, por cada entidade gestora de mercados não regulamentados, uma taxa mensal pela manutenção dos respectivos registos, no valor de Euro 150.
 
 2 - Estão isentas da taxa prevista no número anterior as entidades gestoras de mercados regulamentados que sejam simultaneamente gestoras de mercados não regulamentados.
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 6/2004 - Diário da República n.º 222/2004, Série II de 2004-09-20](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2004-2799031), em vigor a partir de 2004-10-01

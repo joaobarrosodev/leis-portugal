@@ -1,14 +1,18 @@
 ###### Artigo 5.º — Registo de ofertas
 
-É devida à CMVM, pelo requerente, uma taxa pela concessão ou recusa do registo:
+1 - É devida à CMVM, pelo requerente, uma taxa pela concessão ou recusa do registo:
 
 a) De oferta pública, no valor de Euro 2500;
 
-b) Provisório de oferta pública de distribuição, no valor de Euro 1000;
+b) De oferta pública prevista no artigo 134.º, n.º 2, do Código dos Valores Mobiliários, quando não seja efectivamente divulgado o prospecto, no valor de Euro 500;
 
-c) De recolha de intenções de investimento, no valor de Euro 1000;
+c) Provisório de oferta pública de distribuição, no valor de Euro 1000;
 
-d) De aquisição potestativa, no valor de Euro 5000.
+d) De registo prévio simplificado de oferta pública de papel comercial, no valor de Euro 250;
+
+e) De recolha de intenções de investimento, no valor de Euro 1000;
+
+f) De aquisição potestativa, no valor de Euro 5000.
 
 2 - No caso de concessão do registo de oferta pública de distribuição ou aquisição, a taxa estabelecida na alínea a) do número anterior é acrescida em:
 
@@ -27,3 +31,7 @@ b) Ofertas públicas relativamente às quais seja reconhecido prospecto nos term
 5 - É isento das taxas estabelecidas no presente artigo o registo de oferta pública de distribuição de unidades de participação em fundos de investimento, de titularização de créditos e de capital de risco constituídos nos termos da legislação nacional ou de outros países da União Europeia.
 
 6 - A CMVM pode isentar das taxas estabelecidas no presente artigo o registo de oferta pública em que o requerente demonstre que a operação em causa se destina a promover a recuperação económica ou financeira do emitente dos valores mobiliários em causa.
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 6/2004 - Diário da República n.º 222/2004, Série II de 2004-09-20](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2004-2799031), em vigor a partir de 2004-10-01
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2004 - Diário da República n.º 121/2004, Série II de 2004-05-24](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2004-3449564), em vigor a partir de 2004-01-08
