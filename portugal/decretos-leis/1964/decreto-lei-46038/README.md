@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1964-11-16 | Decreto-Lei n.º 46038 |
+| 1969-12-24 | leis-portugal (ato por identificar) |

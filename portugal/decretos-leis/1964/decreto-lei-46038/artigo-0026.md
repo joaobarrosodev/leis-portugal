@@ -1,6 +1,6 @@
-#### SECÇÃO V — Disposições diversas
+###### Artigo 26.º
 
-Art. 26.º - 1. Dentro do prazo de 90 dias, a contar da publicação deste decreto-lei, o Instituto de Alta Cultura elaborará e submeterá a aprovação ministerial o regulamento ou regulamentos necessários à sua inteira execução.
+1. Dentro do prazo de 90 dias, a contar da publicação deste decreto-lei, o Instituto de Alta Cultura elaborará e submeterá a aprovação ministerial o regulamento ou regulamentos necessários à sua inteira execução.
 
 2. Enquanto não forem publicados esses regulamentos, continuará em vigor, na parte aplicável, a legislação anterior que não contrarie o espírito do presente diploma.
 
