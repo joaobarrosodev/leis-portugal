@@ -1,6 +1,6 @@
 ###### Artigo 10.º
 
-Compete às assembleias distritais:
+1 - Compete às assembleias distritais:
 
 a) Pronunciar-se sobre a nomeação do director;
 
@@ -8,4 +8,10 @@ b) Participar, através de um representante, no conselho técnico consultivo pre
 
 c) Arrecadar as receitas do respectivo arquivo distrital ou biblioteca pública e arquivo distrital;
 
-d) Assumir os encargos com a aquisição e conservação das instalações, bem como com a manutenção dos arquivos distritais e bibliotecas públicas e arquivos distritais.
+d) Assumir os encargos com a aquisição e conservação das instalações, bem como a manutenção dos arquivos distritais e bibliotecas públicas e arquivos distritais.
+
+2 - Poderão os encargos referidos na alínea d) do número anterior ser excepcionalmente suportados pelo Instituto Português do Património Cultural, desde que as instalações ou os terrenos necessários à sua construção sejam propriedade do Estado.
+
+3 - Compete ao Ministro da Cultura definir, por despacho, os casos de excepção previstos no presente artigo.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 206/85 - Diário da República n.º 144/1985, Série I de 1985-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1985-182015), em vigor a partir de 1985-07-01
