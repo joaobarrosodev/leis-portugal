@@ -1,0 +1,3 @@
+###### Artigo 25.º — Revogação
+
+É revogado, no que respeita a portas e fechaduras, o anexo I da Portaria n.º 517-A/96, de 27 de Setembro, com a redacção que lhe foi dada pela Portaria n.º 1080/97, de 29 de Outubro.
