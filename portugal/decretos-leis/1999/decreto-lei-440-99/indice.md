@@ -112,6 +112,8 @@
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura remuneratória do pessoal dirigente do corpo especial de fiscalização e controlo](anexo-i/anexo.md)
 
 [Anexo II — Transição dos técnicos superiores não abrangidos pelos n.os 1 e 2 do artigo 32.º (auditores/consultores)](anexo-ii/anexo.md)

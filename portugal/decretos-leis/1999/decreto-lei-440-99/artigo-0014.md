@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Carreira de auditor
 
-1 - A carreira de auditor integra o corpo especial de fiscalização e controlo e desenvolve-se horizontalmente, por escalões, de acordo com a escala de progressão dos juízes de direito.
+1 - A carreira de auditor integra o corpo especial de fiscalização e controlo e desenvolve-se horizontalmente, por escalões, de acordo com a escala de progressão dos juízes de direito e em conformidade com o disposto no n.º 2 do artigo 18.º
 
 2 - O auditor é recrutado de entre indivíduos habilitados com licenciatura adequada que contem, pelo menos, nove anos de serviço:
 
@@ -13,3 +13,5 @@ c) Em carreira inserida no grupo do pessoal técnico superior dos quadros dos se
 d) Como auditor, gestor ou técnico superior de empresas do sector público ou de auditoria.
 
 3 - O auditor é, para efeitos de recrutamento para cargos dirigentes, equiparado a assessor.
+
+> Alterado pelo/a [Decreto-Lei n.º 184/2001 - Diário da República n.º 142/2001, Série I-A de 2001-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2001-362323), em vigor a partir de 2001-06-26
