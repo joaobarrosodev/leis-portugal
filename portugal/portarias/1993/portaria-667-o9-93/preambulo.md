@@ -10,7 +10,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Viariz, Gesta, Teixeira, Campelo, Loivos do Monte, Ovil, Bustelo e Carneiro, município de Baio, e na freguesia de Carvalho do Rei, município de Amarante, com uma área de 2700 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Viariz, Gestaçô, Teixeira, Campelo, Loivos do Monte e Ovil, município de Baião, e nas freguesias de Bustelo, Carneiro e Carvalho do Rei, município de Amarante, com uma área de 2700 ha.
+
+> Alterado pelo/a [Portaria n.º 1008/93](https://diariodarepublica.pt/dr/detalhe/portaria/1008-1993-670707), publicado em 1993-10-12.
 
 2.º Pelo presente diploma é concessionada, até 25 de Julho de 2004, à Associação de Caçadores e Pescadores de Ovil e Loivos do Monte (registo no Instituto Florestal n.º 1.011.87), com sede em São João de Ovil, Baio, a zona de caça associativa de Ovil e Loivos do Monte (processo n.º 1017 do Instituto Florestal).
 
