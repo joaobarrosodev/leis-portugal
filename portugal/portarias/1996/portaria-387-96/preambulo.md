@@ -14,7 +14,9 @@ Presidência do Conselho de Ministros e Ministérios das Finanças e da Agricult
 
 Assinada em 11 de Julho de 1996.
 
-Pelo Ministro das Finanças, Maria Manuela de Brito Arcanjo Marques da Costa, Secretária de Estado do Orçamento. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Fernando Manuel Van-Zeller Gomes da Silva. - Pelo Ministro Adjunto, Fausto da Fonseca Correia, Secretário de Estado da Administração Pública.
+Pelo Ministro das Finanças, Maria Manuela de Brito Arcanjo Marques da Costa, Secretária de Estado do Orçamento. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Fernando Manuel Van-Zeller Gomes da Silva. - Pelo Ministro Adjunto, Fausto de Sousa Correia, Secretário de Estado da Administração Pública.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 14-H/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-h-1996-516521), publicado em 1996-09-30.
 
 MAPA ANEXO
 
