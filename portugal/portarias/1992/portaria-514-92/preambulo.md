@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Mira, Praia de Mira e Seixo, município de Mira, com uma área de 1722,8750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Mira, Praia de Mira e Seixo, município de Mira, com a área de 1639,9750 ha.
+
+> Alterado pelo/a [Portaria n.º 563/97](https://diariodarepublica.pt/dr/detalhe/portaria/563-1997-144629), publicado em 1997-07-26.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 563/97](https://diariodarepublica.pt/dr/detalhe/portaria/563-1997-144629), publicado em 1997-07-26.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Mira (registo na Direcção-Geral das Florestas n.º 2.246.87), com sede em Mira, a zona de caça associativa de Mira-Norte (processo n.º 856 da Direcção-Geral das Florestas).
 
