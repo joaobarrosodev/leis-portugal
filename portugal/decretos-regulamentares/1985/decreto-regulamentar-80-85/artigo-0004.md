@@ -4,4 +4,6 @@
 
 2 - Aos beneficiários dos regulamentos especiais de segurança social referidos na alínea b) do artigo 2.º é aplicável a garantia do valor mínimo da pensão estabelecido no número anterior.
 
-3 - Em nenhum caso o aumento mensal resultante da actualização das pensões poderá ser superior a 8000$00.
+3 - (Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 38/86](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/38-1986-220135), publicado em 1986-09-08.
