@@ -24,30 +24,34 @@ h) «Seguro de grupo contributivo» - seguro de grupo em que os segurados contri
 
 i) «Seguro de grupo não contributivo» - seguro de grupo em que o tomador do seguro contribui na totalidade para o pagamento do prémio;
 
-j) «Apólice» - documento que titula o contrato celebrado entre o tomador do seguro e a seguradora, de onde constam as respectivas condições gerais, especiais, se as houver, e particulares acordadas;
+j) «Instrumentos de captação de aforro estruturados (ICAE)» - instrumentos financeiros que, embora assumam a forma jurídica de um instrumento original já existente, têm características que não são directamente identificáveis com as do instrumento original, em virtude de terem associados outros instrumentos de cuja evolução depende, total ou parcialmente, a sua rendibilidade, sendo o risco do investimento assumido, ainda que só em parte, pelo tomador de seguro;
 
-l) «Acta adicional» - documento que titula a alteração de uma apólice;
+l) «Apólice» - documento que titula o contrato celebrado entre o tomador do seguro e a seguradora, de onde constam as respectivas condições gerais, especiais, se as houver, e particulares acordadas;
 
-m) «Prémio comercial» - custo teórico médio das coberturas do contrato, acrescido de outros custos, nomeadamente de aquisição e de administração do contrato, bem como de gestão e de cobrança;
+m) «Acta adicional» - documento que titula a alteração de uma apólice;
 
-n) «Prémio bruto» - prémio comercial, acrescido das cargas relacionadas com a emissão do contrato, tais como fraccionamento, custo de apólice, actas adicionais e certificados de seguro;
+n) «Prémio comercial» - custo teórico médio das coberturas do contrato, acrescido de outros custos, nomeadamente de aquisição e de administração do contrato, bem como de gestão e de cobrança;
 
-o) «Prémio ou prémio total» - prémio bruto acrescido das cargas fiscais e parafiscais e que corresponde ao preço pago pelo tomador do seguro à seguradora pela contratação do seguro;
+o) «Prémio bruto» - prémio comercial, acrescido das cargas relacionadas com a emissão do contrato, tais como fraccionamento, custo de apólice, actas adicionais e certificados de seguro;
 
-p) «Prestação» - importância entregue à seguradora pelo subscritor de uma operação de capitalização;
+p) «Prémio ou prémio total» - prémio bruto acrescido das cargas fiscais e parafiscais e que corresponde ao preço pago pelo tomador do seguro à seguradora pela contratação do seguro;
 
-q) «Participação nos resultados» - direito contratualmente definido do tomador do seguro ou do segurado de beneficiar de parte dos resultados técnicos e ou financeiros gerados por contratos de seguro ou operações de capitalização;
+q) «Prestação» - importância entregue à seguradora pelo subscritor de uma operação de capitalização;
 
-r) «Estorno» - devolução ao tomador do seguro de uma parte do prémio do seguro já pago;
+r) «Participação nos resultados» - direito contratualmente definido do tomador do seguro ou do segurado de beneficiar de parte dos resultados técnicos e ou financeiros gerados por contratos de seguro ou operações de capitalização;
 
-s) «Bónus» - redução do prémio de renovação do contrato de seguro, verificadas que forem determinadas circunstâncias fixadas na apólice, nomeadamente a ausência de sinistros;
+s) «Estorno» - devolução ao tomador do seguro de uma parte do prémio do seguro já pago;
 
-t) «Malus» - aumento do prémio de renovação do contrato de seguro, verificadas que forem determinadas circunstâncias fixadas na apólice, nomeadamente a ocorrência de sinistros;
+t) «Bónus» - redução do prémio de renovação do contrato de seguro, verificadas que forem determinadas circunstâncias fixadas na apólice, nomeadamente a ausência de sinistros;
 
-u) «Valor de resgate» - montante entregue ao tomador do seguro em caso de cessação antecipada do contrato ou operação do ramo «Vida», nas condições e modalidades em que tal se encontra previsto;
+u) «Malus» - aumento do prémio de renovação do contrato de seguro, verificadas que forem determinadas circunstâncias fixadas na apólice, nomeadamente a ocorrência de sinistros;
 
-v) «Valor de redução» - montantes ou importâncias seguras redefinidos em função de uma situação contratualmente prevista;
+v) «Valor de resgate» - montante entregue ao tomador do seguro em caso de cessação antecipada do contrato ou operação do ramo «Vida», nas condições e modalidades em que tal se encontra previsto;
 
-x) «Valor de referência» - valor em função do qual se definem, num determinado momento do contrato, as importâncias seguras;
+x) «Valor de redução» - montantes ou importâncias seguras redefinidos em função de uma situação contratualmente prevista;
 
-z) «Âmbito do contrato» - definição das garantias, riscos cobertos e riscos excluídos.
+z) «Valor de referência» - valor em função do qual se definem, num determinado momento do contrato, as importâncias seguras;
+
+aa) «Âmbito do contrato» - definição das garantias, riscos cobertos e riscos excluídos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 60/2004 - Diário da República n.º 69/2004, Série I-A de 2004-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2004-541272), em vigor a partir de 2004-03-27

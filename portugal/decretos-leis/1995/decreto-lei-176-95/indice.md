@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Seguros com exame médico](artigo-0005.md)
 
+[Artigo 5.º-A — Instrumentos de captação de aforro estruturados](artigo-0005-a.md)
+
 [Artigo 6.º — Divulgação das condições tarifárias](artigo-0006.md)
 
 [Artigo 7.º — Publicidade](artigo-0007.md)
