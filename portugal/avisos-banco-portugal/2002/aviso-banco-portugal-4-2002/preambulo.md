@@ -88,9 +88,13 @@ e) ...
 
 3 - A evolução das ponderações deverá ser, ao longo de cada ano do período transitório, objecto de um ajustamento proporcional e linear, com periodicidade trimestral, devendo esse ajustamento ser feito, no que se refere ao ano 2002, com referência a 30 de Junho, 30 de Setembro e 31 de Dezembro.
 
-4 - As provisões constituídas em 2002 e em 2003, no âmbito do presente aviso, poderão ser registadas contra reservas.
+4 - As provisões constituídas em 2002, 2003 e 2004, no âmbito do presente n.º 5.º, poderão ser registadas contra reservas.
 
-5 - O aumento de menos-valias latentes, verificado ao longo do período transitório, relativamente às participações financeiras existentes à data de 31 de Dezembro de 2001, deverá ser absorvido durante o mesmo período.
+> Alterado pelo/a [Aviso do Banco de Portugal n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/4-2004-512621), publicado em 2004-08-11.
+
+5 - O aumento de menos-valias latentes, verificado ao longo do período transitório, deverá ser absorvido durante o mesmo período.
+
+> Alterado pelo/a [Aviso do Banco de Portugal n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/5-2002-171678), publicado em 2002-08-20.
 
 6 - Da redução das mesmas menos-valias latentes não podem resultar menores níveis de provisões ou de dedução a fundos próprios, a menos que estes níveis ultrapassem os que decorreriam da não aplicação do presente regime transitório.
 
