@@ -1,0 +1,3 @@
+###### Artigo 18.º
+
+Na fase inicial da organização da Caixa Económica, e enquanto o volume de depósitos efectuados na mesma Caixa não permitir, com a necessária amplitude, a concessão de empréstimos nos termos dos artigos 9.º e 10.º, será transferida dos fundos à disposição dos Serviços Sociais das Forças Armadas, ou de outros criados para este efeito, a favor da Caixa Económica, a quantia que for julgada necessária. Com essas importâncias se constituirá um fundo de maneio, que será contabilizado no conselho administrativo dos Serviços Sociais das Forças Armadas sob a designação de «Fundo da Caixa Económica».

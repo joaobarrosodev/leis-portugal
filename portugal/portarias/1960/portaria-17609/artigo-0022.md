@@ -1,6 +1,6 @@
-### CAPÍTULO IV — Fundos e haveres que garantem o pagamento dos depósitos
+###### Artigo 22.º
 
-Art. 22.º Os valores pertencentes à Caixa Económica serão constituídos ou representados por:
+Os valores pertencentes à Caixa Económica serão constituídos ou representados por:
 
 a) Empréstimos efectuados aos mutuários nos termos dos artigos 9.º e 10.º do capítulo II;
 
@@ -13,5 +13,3 @@ d) Numerário à disposição da Caixa Económica no conselho administrativo dos
 e) Fundo de reserva, constituído nos termos do artigo 24.º;
 
 f) Imóveis.
-
-Art. 23.º Os valores indicados no artigo 22.º constituem a garantia do pagamento dos depósitos efectuados na Caixa Económica.

@@ -1,8 +1,6 @@
-### CAPÍTULO VI — Do pessoal
+###### Artigo 29.º
 
-Art. 28.º A Caixa Económica será gerida por um oficial do secretariado dos Serviços Sociais das Forças Armadas, a nomear pelo secretário-geral, o qual será assistido pelo pessoal auxiliar que vier a ser posto à sua disposição.
-
-Art. 29.º São atribuições do gerente, entre outras, as seguintes:
+São atribuições do gerente, entre outras, as seguintes:
 
 1.º Dirigir, segundo a orientação do conselho administrativo dos Serviços Sociais das Forças Armadas, enquanto a Caixa depender do mesmo conselho administrativo, a escrita da Caixa, mantendo-a e fazendo-a manter permanentemente em dia;
 

@@ -1,18 +1,6 @@
-#### SECÇÃO I — Depósitos
+###### Artigo 8.º
 
-Art. 5.º A Caixa Económica recebe depósitos à ordem.
-
-§ único. A comissão directiva dos Serviços Sociais das Forças Armadas pode, sob proposta do secretário-geral, autorizar a Caixa Económica a receber também depósitos a prazo ou depósitos com aviso prévio.
-
-Art. 6.º Os limites dos depósitos, bem como as taxas de juros, são fixados pelo Ministro da Defesa Nacional, mediante proposta da comissão directiva.
-
-Art. 7.º Podem constituir depósitos na Caixa Económica:
-
-1.º Os beneficiários dos Serviços Sociais das Forças Armadas e pessoas de família a cargo dos mesmos;
-
-2.º As pessoas de nacionalidade portuguesa, hábeis nos termos da lei, que não estejam compreendidas no número anterior, quando autorizadas pela comissão directiva.
-
-Art. 8.º O levantamento dos depósitos pelos herdeiros ou legatários dos depositantes falecidos far-se-á da forma seguinte:
+O levantamento dos depósitos pelos herdeiros ou legatários dos depositantes falecidos far-se-á da forma seguinte:
 
 1.º O saldo da conta de depósito pode ser entregue aos interessados, mediante requerimento dirigido à comissão directiva dos Serviços Sociais das Forças Armadas, acompanhado de certidão de narrativa completa do óbito do depositante e de documento comprovativo de se haver procedido a habilitação judicial ou a inventário;
 
