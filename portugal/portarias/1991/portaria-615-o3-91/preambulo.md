@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia da Zibreira, concelho de Torres Novas, com uma área de 1064 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Zibreira, município de Torres Novas, com a área de 801,7813 ha.
+
+> Alterado pelo/a [Portaria n.º 901/97](https://diariodarepublica.pt/dr/detalhe/portaria/901-1997-650098), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 901/97](https://diariodarepublica.pt/dr/detalhe/portaria/901-1997-650098), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Zibreira (registo na Direcção-Geral das Florestas n.º 3.990.91), com sede na Rua do Casal, 3, Zibreira, Torres Novas, a zona de caça associativa de Zibreira (processo n.º 780 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 5 de Julho de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/07/154b02/00720072.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48374838.pdf)
