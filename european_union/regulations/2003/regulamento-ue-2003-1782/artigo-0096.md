@@ -6,11 +6,13 @@ Os suplementos de prémio só podem ser concedidos a título de montante supleme
 
 2. Pagamentos complementares: montantes globais expressos em milhões de euros:
 
-|  | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0036) |
+|  | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0036) |
 | --- | --- | --- | --- |
 | Bélgica | 12,12 | 24,30 | 36,45 |
 | Dinamarca | 16,31 | 32,70 | 49,05 |
-| Alemanha | 101,99 | 204,53 | 306,79 |
+| [▼M3](http://publications.europa.eu/resource/celex/32004R2217) |  |  |  |
+| Alemanha | 101,99 | 204,52 | 306,78 |
+| [▼B](http://publications.europa.eu/resource/celex/32003R1782) |  |  |  |
 | Grécia | 2,31 | 4,63 | 6,94 |
 | Espanha | 20,38 | 40,86 | 61,29 |
 | França | 88,70 | 177,89 | 266,84 |
@@ -18,7 +20,9 @@ Os suplementos de prémio só podem ser concedidos a título de montante supleme
 | Itália | 36,34 | 72,89 | 109,33 |
 | Luxemburgo | 0,98 | 1,97 | 2,96 |
 | Países Baixos | 40,53 | 81,29 | 121,93 |
-| Áustria | 10,06 | 20,18 | 30,27 |
+| [▼M3](http://publications.europa.eu/resource/celex/32004R2217) |  |  |  |
+| Áustria | 10,06 | 20,19 | 30,28 |
+| [▼B](http://publications.europa.eu/resource/celex/32003R1782) |  |  |  |
 | Portugal | 6,85 | 13,74 | 20,62 |
 | Finlândia | 8,81 | 17,66 | 26,49 |
 | Suécia | 12,09 | 24,24 | 36,37 |

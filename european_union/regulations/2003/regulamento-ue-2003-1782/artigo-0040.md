@@ -18,6 +18,6 @@ d) Destruição acidental das instalações da exploração destinadas aos anima
 
 e) Epizootia que atinja a totalidade ou parte do efectivo do agricultor.
 
-5. Os n.^os^ 1, 2 e 3 do presente artigo são aplicáveis, *mutatis mutandis*,aos produtores de lúpulo sujeitos, durante o mesmo período, a um compromisso de arranque, nos termos do Regulamento (CE) n.º 1098/98 ([^24^](http://publications.europa.eu/resource/cellar/170ecb3d-6e64-4e34-8626-0e63ea8beca6.0010.03/DOC_1#E0081)).
+5. Os n.^os^ 1, 2 e 3 do presente artigo são aplicáveis, *mutatis mutandis*,aos produtores de lúpulo sujeitos, durante o mesmo período, a um compromisso de arranque, nos termos do Regulamento (CE) n.º 1098/98 ([^24^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0081)).
 
 No caso de as medidas referidas no primeiro parágrafo abrangerem tanto o período de referência como o período referido no n.º 2, os Estados-Membros devem, de acordo com critérios objectivos e de uma forma que assegure a igualdade de tratamento dos agricultores e evite distorções da concorrência e do mercado, determinar um montante de referência segundo regras de execução a estabelecer pela Comissão nos termos do n.º 2 do artigo 144.º.
