@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-05-23 | Decreto-Lei n.º 143/79 |
+| 1986-07-22 | Declaração e mais 3 atos |

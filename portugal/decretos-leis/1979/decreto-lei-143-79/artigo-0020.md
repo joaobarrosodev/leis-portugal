@@ -1,6 +1,6 @@
 ###### ARTIGO 20.º — Carga máxima
 
-1 - O tipo e as características técnicas dos veículos automóveis a utilizar (quadro II), bem como o seu equipamento, variam com a natureza e as quantidades dos produtos a transportar, não podendo, em qualquer caso, a carga máxima, com tais produtos, exceder 90% da carga autorizada para as mercadorias ordinárias, nem os seguintes limites por vagão:
+1 - O tipo e as características técnicas dos veículos automóveis a utilizar (quadro II), bem como o seu equipamento, variam com a natureza e as quantidades dos produtos a transportar, não podendo em qualquer caso a carga máxima com tais produtos exceder 90% da carga autorizada para as mercadorias ordinárias nem os seguintes limites por veículo:
 
 Produtos explosivos:
 
@@ -10,17 +10,19 @@ Veículos sem reboque ... 6000
 
 Veículos com reboque ... 10000
 
-Matérias comburentes (exceptuando os adubos nitrados) ou peróxidos orgânicos (fleumatizados) ... 10000
+Peróxidos orgânicos (fleumatizados) ... 10000
+
+Matérias comburentes (exceptuando os nitratos embalados e os adubos nitrados) ... 15000
 
 Restantes matérias referidas no artigo 6.º ... 15000
 
-Adubos nitrados ... 20000
+Nitratos embalados ou adubos nitrados ... 20000
 
 Matérias comburentes a granel ou em solução ... 25000
 
-Carga máxima nos transportes Internacionais
+> Alterado pelo/a [Portaria n.º 346/84](https://diariodarepublica.pt/dr/detalhe/portaria/346-1984-386401), publicado em 1984-06-07.
 
-2 - Nos transportes internacionais abrangidos pelo ADR os produtos explosivos, com excepção dos pertencentes às 1.ª, 3.ª e 6.ª categorias da classe 1-a e às 1.ª e 2.ª categorias da classe 1-b, poderão ser transportados até aos limites de 9000 kg por veículo sem reboque ou de 15000 kg por veículo com reboque.
+> Alterado pelo/a [Portaria n.º 367/86](https://diariodarepublica.pt/dr/detalhe/portaria/367-1986-228002), publicado em 1986-07-17.
 
 Características dos veículos automóveis de caixa aberta
 

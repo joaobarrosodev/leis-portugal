@@ -20,11 +20,11 @@
 
 [ARTIGO 9.º — Restrições no transporte de produtos explosivos com matérias perigosas](artigo-0009.md)
 
-[ARTIGO 10.º — Transporte de nitroceluloses](artigo-0010.md)
+[ARTIGO 10.º — Transporte de nitroceluloses e de nitroderivados](artigo-0010.md)
 
-[ARTIGO 11.º — Transporte de peróxidos orgânicos fleumatizados](artigo-0011.md)
+[ARTIGO 11.º — Transporte de peróxidos orgânicos sem agente frigorígeno](artigo-0011.md)
 
-[ARTIGO 12.º — Embalagens a utilizar; etiquetas nas embalagens](artigo-0012.md)
+[ARTIGO 12.º — Símbolos de classificação](artigo-0012.md)
 
 [ARTIGO 13.º](artigo-0013.md)
 
@@ -84,4 +84,4 @@
 
 [ARTIGO 41.º — Disposições penais](artigo-0041.md)
 
-[ANEXO IV — Localização dos painéis rectangulares e das etiquetas](anexo-iv/anexo.md)
+[Apêndice IV — Localização dos painéis rectangulares e das etiquetas](apendice-iv.md)
