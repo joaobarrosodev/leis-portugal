@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Edrosa e Penhas Juntas, município de Vinhais, com uma área de 2970 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Edrosa e Penhas Juntas, município de Vinhais, com a área de 2960 ha.
+
+> Alterado pelo/a [Portaria n.º 739/97](https://diariodarepublica.pt/dr/detalhe/portaria/739-1997-193412), publicado em 1997-08-25.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 739/97](https://diariodarepublica.pt/dr/detalhe/portaria/739-1997-193412), publicado em 1997-08-25.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores do Serro de Penhas e Vilar (registo na Direcção-Geral das Florestas n.º 1.654.90), com sede na Rua de 5 de Outubro (Prédio Domingos Lopes), 2-C, Bragança, a zona de caça associativa de Edrosa e Penhas Juntas (processo n.º 1253 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/00330034.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/195b00/43944395.pdf)
