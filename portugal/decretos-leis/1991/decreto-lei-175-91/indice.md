@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Realização de exames](artigo-0010.md)
 
+[Artigo 10.º-A — Elementos de registo](artigo-0010-a.md)
+
 ### Capítulo IV — Dos examinadores de condução automóvel
 
 [Artigo 11.º — Requisitos](artigo-0011.md)
@@ -63,6 +65,8 @@
 [Artigo 24.º — Listas de resultados](artigo-0024.md)
 
 [Artigo 25.º — Conservação dos processos](artigo-0025.md)
+
+[Artigo 25.º-A — Fundo de fiscalização](artigo-0025-a.md)
 
 ### Capítulo VI — Fiscalização
 
