@@ -1,0 +1,7 @@
+###### Artigo 5º
+
+1. Se na sequência de novas informações ou de uma reavaliação das informações existentes efectuada após a adopção da presente directiva, um Estado-membro tiver motivos precisos que permitam estabelecer que o uso nos géneros alimentícios de uma das substâncias referidas no anexo ou a presença nessas substâncias de um ou mais componentes referidos no anexo, ou a presença nessas substâncias de um ou mais componentes referidos no artigo 3º, é susceptível de ser nociva para a saúde humana, embora sejam respeitadas as condições previstas na presente directiva, esse Estado-membro pode suspender ou restringir temporariamente no seu território a aplicação das disposições em causa. O mesmo Estado-membro informará imediatamente os outros Estados-membros e a Comissão desse facto, fornecendo os motivos da sua decisão.
+
+2. A Comissão analisará dentro do mais curto prazo os motivos invocados pelo Estado-membro em questão e consultará o Comité Permanente dos Géneros Alimentícios, emitindo imediatamente um parecer a adoptando medidas adequadas que podem substituir as medidas referidas no nº 1.
+
+3. Se a Comissão considerar que são necessárias alterações à presente directiva para solucionar as dificuldades referidas no nº 1 e garantir a protecção da saúde humana, dará início ao procedimento previsto no artigo 6º a fim de adoptar essas alterações; nesse caso, o Estado-membro que adoptou as medidas de salvaguarda pode aplicá-las até à entrada em vigor dessas alterações no seu território.
