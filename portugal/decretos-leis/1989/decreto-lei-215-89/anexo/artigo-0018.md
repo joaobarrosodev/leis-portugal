@@ -1,4 +1,4 @@
-###### Artigo 18.º — Mais-valias e menos-valias Reinvestimento dos valores de realização
+###### Artigo 18.º — Mais-valias e menos-valias - Reinvestimento dos valores de realização
 
 1 - O disposto no artigo 44.º do Código do IRC é aplicável, com as limitações indicadas nos números seguintes, não só às mais-valias e menos-valias no mesmo mencionadas, mas também às realizadas mediante transmissão onerosa de imobilizações financeiras, sempre que o respectivo valor de realização seja reinvestido, total ou parcialmente, no prazo mencionado naquele artigo, na aquisição, fabricação ou construção de elementos do activo imobilizado corpóreo, na aquisição de quotas ou acções de sociedades comerciais ou civis sob forma comercial com sede ou direcção efectiva em território português ou ainda em títulos do Estado Português.
 
@@ -19,6 +19,14 @@ c) Sem prejuízo do disposto no n.º 2, às transmissões onerosas de quotas, ac
 a) Considera-se data de aquisição das acções para efeitos do disposto na alínea a) do n.º 3 a data de aquisição das quotas que lhes deram origem;
 
 b) Considera-se que as quotas objecto de reinvestimento permaneceram na titularidade do adquirente pelo prazo referido no n.º 4 quando o prazo de detenção daquelas, adicionado ao das acções a que deram origem, satisfaça o aludido período.
+
+6 - O disposto no n.º 4 considera-se verificado nos casos em que as quotas, acções ou títulos do Estado Português objecto do reinvestimento sejam transferidos, antes da data aí mencionada, no âmbito de uma operação de entrada de activos a que se aplique o regime especial previsto no artigo 62.º-B do Código do IRC e seja observado, com as necessárias adaptações, o disposto na parte final daquele n.º 4.
+
+7 - Quando tenha sido aplicado o disposto no artigo 64.º-A do Código do IRC, considera-se, para efeitos do disposto no n.º 4, que as acções dadas em troca permaneceram na titularidade do sócio pelo prazo aí referido quando o período de detenção daquelas adicionado ao das acções recebidas satisfaça o aludido prazo.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 71/93 - Diário da República n.º 277/1993, Suplemento n.º 1, Série I-A de 1993-11-26](https://diariodarepublica.pt/dr/detalhe/lei/71-1993-593710), em vigor a partir de 1993-12-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 6/93 - Diário da República n.º 7/1993, Série I-A de 1993-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1993-283563), em vigor a partir de 1993-01-01
 
 > Alterado pelo/a Artigo 30.º do/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, Suplemento n.º 1, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
 

@@ -8,7 +8,7 @@ b) As instituições de segurança social e, bem assim, as instituições de pre
 
 c) As associações ou organizações de qualquer religião ou culto às quais seja reconhecida personalidade jurídica, quanto aos templos ou edifícios exclusivamente destinados ao culto ou à realização de fins não económicos com este directamente relacionados;
 
-d) Os partidos políticos, as associações sindicais e as associações de agricultores, de comerciantes, de industriais e de profissionais independentes, quanto aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
+d) (Revogada);
 
 e) As pessoas colectivas de utilidade pública administrativa e as de mera utilidade pública, em relação aos prédios ou parte de prédios destinados directamente à realização dos seus fins;
 
@@ -37,6 +37,8 @@ b) No caso previsto na alínea l), no ano, inclusive, em que se verificar a ced�
 5 - Nas situações abrangidas pela primeira parte do número anterior, se o pedido for apresentado para além do prazo referido, a isenção iniciar-se-á a partir do ano imediato, inclusive, ao da sua apresentação.
 
 6 - Os benefícios constantes das alíneas b) a l) do n.º 1 cessam logo que deixem de verificar-se os pressupostos que os determinaram, devendo os proprietários ou usufrutuários dar cumprimento ao disposto no n.º 1 do artigo 14.º do Código da Contribuição Autárquica.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, Suplemento n.º 1, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-11-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 142-B/91 - Diário da República n.º 83/1991, Suplemento n.º 1, Série I-A de 1991-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-b-1991-322324), em vigor a partir de 1991-04-15
 

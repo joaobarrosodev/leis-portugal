@@ -72,6 +72,14 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, Suplemento n.º 1, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-11-30
+
+> Alterado pelo/a [Lei n.º 71/93 - Diário da República n.º 277/1993, Suplemento n.º 1, Série I-A de 1993-11-26](https://diariodarepublica.pt/dr/detalhe/lei/71-1993-593710), em vigor a partir de 1993-12-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/93 - Diário da República n.º 65/1993, Série I-A de 1993-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1993-634689), em vigor a partir de 1993-01-01
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 6/93 - Diário da República n.º 7/1993, Série I-A de 1993-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1993-283563), em vigor a partir de 1993-01-01
+
 > Alterado pelo/a [Lei n.º 30-C/92 - Diário da República n.º 298/1992, Suplemento n.º 1, Série I-A de 1992-12-28](https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447), em vigor a partir de 1993-01-02
 
 > Alterado pelo/a [Decreto-Lei n.º 289/92 - Diário da República n.º 297/1992, Série I-A de 1992-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-1992-621680), em vigor a partir de 1992-12-31
