@@ -1,4 +1,4 @@
-###### Artigo 231.º — (Transcrição)
+###### Artigo 231.º — Transcrição
 
 1. O casamento cujo assento não tenha sido lavrado pelo competente agente diplomático ou consular pode ser directamente transcrito na Conservatória dos Registos Centrais, em face de qualquer dos seguintes documentos:
 
@@ -6,8 +6,10 @@ a) Documento comprovativo da celebração do casamento, remetido, através do Mi
 
 b) Documento comprovativo do casamento, apresentado por qualquer dos cônjuges, seus herdeiros ou outros interessados.
 
-2. A transcrição realizada com base nos documentos previstos no número anterior será precedida do processo de publicações, se este ainda não tiver sido organizado; e será recusada, no caso de se verificar a existência de algum dos impedimentos a que se refere o n.º 3 do artigo 229.º
+2. A transcrição realizada com base nos documentos previstos no número anterior será precedida de processo de publicações, nos termos do n.º 1 do artigo 229.º, se ainda não tiver sido organizado; e será recusada, no caso de se verificar a existência de algum dos impedimentos a que se refere o n.º 3 do mesmo artigo.
 
 3. A prova da prévia organização do processo de publicações, quando este não tenha sido organizado na Conservatória dos Registos Centrais, deve ser feita mediante a apresentação de certidão ou cópia autêntica do respectivo certificado.
 
 4. A transcrição deve ser comunicada ao consulado competente, para nele ser lavrado o registo consular.
+
+> Alterado pelo/a [Decreto-Lei n.º 419/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1974-474744), publicado em 1974-09-07.

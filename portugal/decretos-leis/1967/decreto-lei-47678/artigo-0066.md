@@ -1,4 +1,4 @@
-###### Artigo 66.º — (Assentos lavrados por transcrição)
+###### Artigo 66.º — Assentos lavrados por transcrição
 
 1. São lavrados por transcrição:
 
@@ -16,6 +16,8 @@ f) Os assentos de convenções antenupciais ou de alteração do regime de bens 
 
 g) Os assentos de factos cujo registo tenha sido realizado pelos funcionários ou autoridades a que se referem as alíneas b) e c) do n.º 1 do artigo 11.º ou de factos que devam passar a constar dos livros de conservatória diversa daquela onde os assentos originais foram lavrados.
 
-2. São ainda lavrados por transcrição os assentos ordenados por decisão judicial e, no geral, os assentos de factos ocorridos no estrangeiro ou no ultramar português, cujos registos tenham sido efectuados pelas autoridades locais.
+2. São ainda lavrados por transcrição os assentos ordenados por decisão judicial, os assentos a que se refere o n.º 3 do artigo 12.º e, em geral, os assentos de factos ocorridos no estrangeiro ou no ultramar português, cujos registos tenham sido efectuados pelas autoridades locais.
 
 3. Exceptuam-se do disposto na alínea b) do n.º 1 os casamentos católicos celebrados entre cônjuges já vinculados por casamento civil anterior não dissolvido.
+
+> Alterado pelo/a [Decreto-Lei n.º 419/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1974-474744), publicado em 1974-09-07.

@@ -1,5 +1,5 @@
-###### Artigo 328.º — (Organização e informação do processo)
+###### Artigo 328.º — Despacho final
 
-1. Compete ao conservador dos Registos Centrais organizar o processo com os elementos que acompanharam a comunicação, completar a sua instrução na medida em que o reconheça necessário e informar sobre a viabilidade da rectificação.
+Completada a instrução, o conservador deve proferir despacho fundamentado, quanto à matéria de facto e de direito, concluindo por ordenar ou recusar a rectificação ou cancelamento do registo.
 
-2. As pessoas a quem respeite o registo devem ser ouvidas, sempre que possível, sobre a rectificação que haja sido suscitada oficiosamente pelo conservador.
+> Alterado pelo/a [Decreto-Lei n.º 419/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1974-474744), publicado em 1974-09-07.

@@ -1,4 +1,4 @@
-###### Artigo 116.º — (Fundamentos)
+###### Artigo 116.º — Fundamentos
 
 1. O registo será cancelado nos casos seguintes:
 
@@ -16,4 +16,8 @@ e) Nos demais casos especificados na lei.
 
 3. Quando for cancelado um registo, com fundamento na alínea a) do n.º 1, mas o facto registado for jurìdicamente existente, observar-se-á o disposto no artigo 107.º
 
-4. O cancelamento fundado nas alíneas c) e d) do n.º 1 pode ser ordenado pelo director-geral dos Registos e do Notariado, que, no segundo caso, deve determinar a transcrição do registo nos livros da conservatória competente.
+4. O cancelamento fundado nas alíneas c) e d) do n.º 1 pode ser efectuado pelo conservador, que, no segundo caso, providenciará pela transcrição do registo nos livros da conservatória competente.
+
+5. O cancelamento dos registos juridicamente inexistentes, por falta da assinatura do funcionário, pode ser efectuado, nos termos do número anterior, independentemente da declaração judicial de inexistência, se a omissão de registo do facto que deles conste já se encontrar regularmente suprida.
+
+> Alterado pelo/a [Decreto-Lei n.º 419/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1974-474744), publicado em 1974-09-07.
