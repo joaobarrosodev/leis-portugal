@@ -6,6 +6,8 @@
 
 3 - O Conselho Regional de Saúde será um órgão consultivo e de participação do SRS.
 
-4 - O IGFS exerce as suas competências no domínio da gestão financeira e do planeamento global das infra-estruturas de saúde, relacionando-se com as unidades de saúde através de contratos-programa, fixando o financiamento a atribuir por parte do orçamento regional de acordo com as metas de prestação de cuidados a que cada unidade se obriga.
+4 - A SAUDAÇOR exerce as suas competências no domínio da gestão financeira e do planeamento global das infra-estruturas de saúde, relacionando-se com as unidades de saúde através de contratos de gestão, fixando o financiamento a atribuir por parte do orçamento regional de acordo com as metas de prestação de cuidados a que cada unidade se obriga.
 
 5 - A Inspecção Regional de Saúde é o serviço da secretaria regional da tutela cuja actividade se desenvolve no domínio da auditoria técnica, da inspecção e da fiscalização do cumprimento das normas relativas ao sistema de saúde da Região, gozando, no exercício das suas competências, de autonomia técnica e de independência nos termos do respectivo estatuto, a aprovar por decreto regulamentar regional.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto Legislativo Regional n.º 41/2003/A - Diário da República n.º 257/2003, Série I-A de 2003-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2003-468405), em vigor a partir de 2003-12-06
