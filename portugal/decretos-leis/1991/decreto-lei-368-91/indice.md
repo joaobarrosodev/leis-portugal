@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto da Ordem dos Médicos Veterinários
 
 > Nota: [Artigo 5.º, Lei n.º 125/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/125-2015-70179154) A versão consolidada do Estatuto da Ordem dos Médicos Veterinários deve ser consultada no anexo II da Lei n.º 125/2015, de 3 de setembro, que o republicou.

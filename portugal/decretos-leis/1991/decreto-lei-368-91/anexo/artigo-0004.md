@@ -8,7 +8,7 @@
 
 a) Delegação Regional do Norte - Porto, Viana do Castelo, Braga, Vila Real e Bragança;
 
-b) Delegação Regional do Centro - Aveiro, Coimbra, Viseu, Guarda e Castelo Branco;
+b) Delegação Regional do Centro - Aveiro, Coimbra, Leiria, Viseu, Guarda e Castelo Branco;
 
 c) Delegação Regional do Sul - Lisboa, Santarém, Portalegre, Setúbal, Évora, Beja e Faro.
 
@@ -17,3 +17,5 @@ c) Delegação Regional do Sul - Lisboa, Santarém, Portalegre, Setúbal, Évora
 5 - Enquanto não forem criadas as delegações regionais a que se refere o número anterior, as Regiões Autónomas dos Açores e da Madeira são abrangidas pela Delegação Regional do Sul.
 
 6 - Enquanto o território de Macau se encontrar sob administração portuguesa, o conselho directivo designa um delegado da Ordem para aquele território.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 257/91 - Diário da República n.º 276/1991, 2º Suplemento, Série I-A de 1991-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/257-1991-491884), produz efeitos a partir de 1991-10-09
