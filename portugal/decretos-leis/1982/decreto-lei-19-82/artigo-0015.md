@@ -1,7 +1,5 @@
 ###### Artigo 15.º
 
-- 1 - O exercício dos direitos conferidos pela licença emitida está em todas as circunstâncias dependente de aprovação técnica pela Direcção-Geral da Aviação Civil, dos serviços e meios estabelecidos em cumprimento dos termos da licença.
+O exercício dos direitos conferidos pela licença estará permanente condicionado à posse de um certificado de operador válido.
 
-2 - Para os efeitos do número anterior, a Direcção-Geral da Aviação Civil promoverá, sempre que o entenda necessário, as inspecções, vistorias e verificações de voo apropriadas e, quando decida conceder ou confirmar a aprovação técnica, fará emitir o correspondente certificado.
-
-3 - Sem prejuízo de quaisquer outras disposições normativas aplicáveis, a falta do certificado ou o seu cancelamento por razões de ordem técnica implica a suspensão dos efeitos da licença.
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 111/91 - Diário da República n.º 64/1991, Série I-A de 1991-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1991-475948), em vigor a partir de 1991-03-23

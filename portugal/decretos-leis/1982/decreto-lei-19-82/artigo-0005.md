@@ -16,6 +16,8 @@ IV) Condenação por trânsito em julgado, em pena inferior a 6 meses de prisão
 
 V) Condenação pela prática de concorrência ilícita ou desleal, salvo havendo reabilitação.
 
-2 - Dos requerimentos deverá constar a indicação do meio pelo qual a empresa procederá à manutenção técnica das aeronaves.
+2 - Os requerimentos deverão ser acompanhados dos projectos do «Manual de operações» e seus complementos e do «Manual do serviço de manutenção».
 
 3 - Os requerimentos deverão ainda ser instruídos com o estudo das condições de exploração e avaliação económica e financeira do empreendimento, destinado especificamente a provar a viabilidade do projecto.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 111/91 - Diário da República n.º 64/1991, Série I-A de 1991-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1991-475948), em vigor a partir de 1991-03-23
