@@ -28,6 +28,10 @@ d) 25% aos demais caçadores, conforme é referido na alínea d) do citado artig
 
 7.º A zona de caça municipal será obrigatoriamente sinalizada com tabuletas do modelo n.º 2 e sinal do modelo n.º 10, definidos na [Portaria n.º 1103/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1103-2000-594974), de 23 de Novembro, e obedecer ao disposto no n.º 8.º da [Portaria n.º 1391/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1391-2002-434640), de 25 de Outubro.
 
+8.º É revogada a [Portaria n.º 1355/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1355-2003-431072), de 11 de Dezembro.
+
+> Aditado pelo/a [Portaria n.º 1033-BD/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1033-bd-2004-284085), publicado em 2004-08-10.
+
 Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, João Manuel Alves Soares, Secretário de Estado das Florestas, em 2 de Fevereiro de 2004. - Pelo Ministro das Cidades, Ordenamento do Território e Ambiente, Joaquim Paulo Taveira de Sousa, Secretário de Estado do Ordenamento do Território, em 26 de Março de 2004.
 
 [(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2004/04/095b00/24782479.pdf)
