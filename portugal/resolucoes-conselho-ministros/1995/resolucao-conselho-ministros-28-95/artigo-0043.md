@@ -1,0 +1,3 @@
+###### Artigo 43.º — Áreas destinadas a indústrias extractivas
+
+As áreas de exploração de pedreiras são as que constam da planta de ordenamento, sendo o seu licenciamento e actividades reguladas pelos Decretos-Leis n.os [88/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-1990-333161), [89/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-1990-333156) e [90/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1990-333160), de 16 de Março, e [162/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1990-571472), de 22 de Maio, e pela [Portaria n.º 598/90](https://diariodarepublica.pt/dr/detalhe/portaria/598-1990-573290), de 31 de Julho.
