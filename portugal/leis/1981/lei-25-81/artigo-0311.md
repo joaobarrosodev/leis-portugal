@@ -1,0 +1,9 @@
+###### Artigo 311.º
+
+...
+
+§ 1.º ...
+
+§ 2.º ...
+
+§ 3.º Para conhecer da legalidade de qualquer medida restritiva da liberdade, ordenada em processo crime cuja investigação seja da exclusiva competência da Polícia Judiciária ou quando a investigação tiver sido legalmente deferida à mesma Polícia, é competente o juiz a quem for apresentada a pessoa sujeita à medida.
