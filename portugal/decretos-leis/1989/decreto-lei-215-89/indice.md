@@ -82,7 +82,7 @@
 
 ### Capítulo I — Do sistema financeiro e mercado de capitais
 
-[Artigo 18.º — Mais-valias e menos-valias - reinvestimento dos valores de realização](anexo/artigo-0018.md)
+[Artigo 18.º — Mais-valias e menos-valias - Reinvestimentos dos valores de realização](anexo/artigo-0018.md)
 
 [Artigo 19.º — Fundos de investimento](anexo/artigo-0019.md)
 

@@ -72,6 +72,8 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 8/89, de 22 de Abril, e nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 360/91 - Diário da República n.º 224/1991, Série I-A de 1991-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1991-292879), em vigor a partir de 1991-10-03
+
 > Alterado pelo/a [Decreto-Lei n.º 293/91 - Diário da República n.º 185/1991, Série I-A de 1991-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1991-676040), em vigor a partir de 1991-08-18
 
 > Alterado pelo/a [Lei n.º 36/91 - Diário da República n.º 171/1991, Série I-A de 1991-07-27](https://diariodarepublica.pt/dr/detalhe/lei/36-1991-691435), em vigor a partir de 1991-08-01
