@@ -1,0 +1,5 @@
+###### Artigo 12.º — Valor a liquidar
+
+O valor a liquidar pelo requerente é o constante da tabela do anexo IV desta portaria, o qual é definido por referência ao montante mensal, trimestral, semestral ou anual apurado nos termos do artigo anterior.
+
+> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 275/2026 - Diário da República n.º 66/2026, Série I de 2026-04-06](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/275-2026-1081202647) declara inconstitucional, com força obrigatória geral, o presente artigo, interpretado no sentido segundo o qual a insuficiência económica demonstrada pelo requerente do benefício do apoio judiciário não lhe permite obter o benefício da dispensa de pagamento da taxa de justiça e demais encargos com o processo, mas apenas o respetivo pagamento faseado, quando o rendimento mensal disponível é substancialmente equivalente ao valor da taxa de justiça inicial a suportar no processo e o valor da prestação mensal a suportar na modalidade de pagamento faseado tem como consequência uma diminuição do rendimento mensal líquido do beneficiário para um valor inferior ao da remuneração mínima mensal garantida.
