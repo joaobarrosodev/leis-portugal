@@ -1,22 +1,39 @@
-**Directiva 96/67/CE do Conselho de 15 de Outubro de 1996 relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade** *Jornal Oficial nº L 272 de 25/10/1996 p. 0036 - 0045*
+1996L0067 — PT — 20.11.2003 — 001.001
 
-DIRECTIVA 96/67/CE DO CONSELHO de 15 de Outubro de 1996 relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0067:PT:NOT) [DIRECTIVA 96/67/CE DO CONSELHO de 15 de Outubro de 1996 relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0067:PT:NOT) (JO L 272, 25.10.1996, p.36)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R1882:PT:NOT) | [Regulamento (CE) n.o 1882/2003 do Parlamento Europeu e do Conselho de 29 de Setembro de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R1882:PT:NOT) | L 284 | 1 | 31.10.2003 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31996L0067:PT:NOT)
+
+DIRECTIVA 96/67/CE DO CONSELHO
+
+de 15 de Outubro de 1996
+
+relativa ao acesso ao mercado da assistência em escala nos aeroportos da Comunidade
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o nº 2 do artigo 84º,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do artigo 84.o,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([2](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
+Deliberando nos termos do procedimento previsto no artigo 189.oC do Tratado ([3](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0003)),
 
-(1) Considerando que a Comunidade tem vindo a desenvolver progressivamente uma política comum de transportes aéreos com o objectivo de realizar o mercado interno, nos termos do artigo 7ºA do Tratado e para promover de forma sustentável o progresso económico e social;
+(1) Considerando que a Comunidade tem vindo a desenvolver progressivamente uma política comum de transportes aéreos com o objectivo de realizar o mercado interno, nos termos do artigo 7.oA do Tratado e para promover de forma sustentável o progresso económico e social;
 
-(2) Considerando que o objectivo estabelecido no artigo 59º do Tratado consiste em suprimir as restrições à livre prestação de serviços na Comunidade; que, de acordo com o artigo 61º do Tratado, esse objectivo deve ser alcançado no âmbito da política comum de transportes;
+(2) Considerando que o objectivo estabelecido no artigo 59.o do Tratado consiste em suprimir as restrições à livre prestação de serviços na Comunidade; que, de acordo com o artigo 61.o do Tratado, esse objectivo deve ser alcançado no âmbito da política comum de transportes;
 
-(3) Considerando que, através dos Regulamentos (CEE) nºs 2407/92 (4), 2408/92 (5) e 2409/92 (6), o Conselho concretizou esse objectivo no que respeita aos serviços de transportes aéreos propriamente ditos;
+(3) Considerando que, através dos Regulamentos (CEE) n.os 2407/92 ([4](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0004)), 2408/92 ([5](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0005)) e 2409/92 ([6](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0006)), o Conselho concretizou esse objectivo no que respeita aos serviços de transportes aéreos propriamente ditos;
 
 (4) Considerando que os serviços de assistência em escala são indispensáveis para o bom funcionamento do modo de transporte aéreo e que contribuem decisivamente para uma utilização eficaz das infra-estruturas do transporte aéreo;
 
@@ -24,9 +41,9 @@ Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
 
 (6) Considerando que, à luz do princípio da subsidiariedade, é indispensável que a concretização do acesso ao mercado da assistência em escala se processe num âmbito comunitário, permitindo simultaneamente aos Estados-membros tomarem em consideração a especificidade do sector;
 
-(7) Considerando que, na sua comunicação de Junho de 1994 intitulada «O futuro da aviação civil na Europa», a Comissão manifestou vontade de adoptar, antes do final de 1994, uma iniciativa destinada a concretizar o acesso ao mercado da assistência em escala nos aeroportos comunitários; que, na sua resolução de 24 de Outubro de 1994, relativa à situação da aviação civil na Europa (7), o Conselho confirmou a necessidade de se terem em conta os imperativos ligados à situação dos aeroportos na concretização desta abertura;
+(7) Considerando que, na sua comunicação de Junho de 1994 intitulada «O futuro da aviação civil na Europa», a Comissão manifestou vontade de adoptar, antes do final de 1994, uma iniciativa destinada a concretizar o acesso ao mercado da assistência em escala nos aeroportos comunitários; que, na sua resolução de 24 de Outubro de 1994, relativa à situação da aviação civil na Europa ([7](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0007)), o Conselho confirmou a necessidade de se terem em conta os imperativos ligados à situação dos aeroportos na concretização desta abertura;
 
-(8) Considerando que, na sua resolução de 14 de Fevereiro de 1995, sobre a aviação civil na Europa (8), o Parlamento Europeu recordou a sua preocupação em atender ao impacte do acesso ao mercado da assistência sobre as condições de emprego e de segurança nos aeroportos da Comunidade;
+(8) Considerando que, na sua resolução de 14 de Fevereiro de 1995, sobre a aviação civil na Europa ([8](http://publications.europa.eu/resource/cellar/bb58e6fb-910b-44b2-b378-009c444aa1ec.0018.02/DOC_1#E0008)), o Parlamento Europeu recordou a sua preocupação em atender ao impacte do acesso ao mercado da assistência sobre as condições de emprego e de segurança nos aeroportos da Comunidade;
 
 (9) Considerando que o livre acesso ao mercado da assistência em escala é compatível com o bom funcionamento dos aeroportos comunitários;
 
@@ -66,6 +83,6 @@ Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
 
 (27) Considerando que o Reino de Espanha e o Reino Unido acordaram em Londres, a 2 de Dezembro de 1987, em declaração conjunta dos ministros dos Negócios Estrangeiros dos dois países, num regime de maior cooperação na utilização do aeroporto de Gibraltar; que esse regime ainda não está a ser aplicado;
 
-(28) Considerando que a presente directiva não obsta à aplicação das regras do Tratado, nomeadamente a que a Comissão continue a garantir o cumprimento dessas regras fazendo uso, se necessário, das prerrogativas que lhe são conferidas pelo artigo 90º do Tratado,
+(28) Considerando que a presente directiva não obsta à aplicação das regras do Tratado, nomeadamente a que a Comissão continue a garantir o cumprimento dessas regras fazendo uso, se necessário, das prerrogativas que lhe são conferidas pelo artigo 90.o do Tratado,
 
 ADOPTOU A PRESENTE DIRECTIVA:
