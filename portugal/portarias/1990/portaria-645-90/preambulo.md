@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Fica sujeita ao regime cinegético especial a propriedade englobada pela poligonal constante da planta anexa, denominada «Herdade da Abegoaria», situada na freguesia de Canha, concelho do Montijo, com uma área de 626,7225 ha.
 
-2.º Nesta área, até ao dia 31 de Maio de 2001, é concedida à Associação de Caçadores da Abegoaria (registo na Direcção-Geral das Florestas n.º 3.501.89) a exploração de uma zona de caça associativa (processo n.º 157 da Direcção-Geral das Florestas).
+2.º Nesta área, até ao dia 14 de Outubro de 2001, é concedida à Associação de Caçadores da Abegoaria (registo na Direcção-Geral das Florestas n.º 3.501.89) a exploração de uma zona de caça associativa (processo n.º 157 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 63/2000](https://diariodarepublica.pt/dr/detalhe/portaria/63-2000-402573), publicado em 2000-02-15.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os membros da Associação de Caçadores da Abegoaria, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
