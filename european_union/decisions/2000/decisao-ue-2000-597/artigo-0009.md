@@ -1,0 +1,3 @@
+###### Artigo 9.º
+
+A Comissão procederá, antes de 1 de Janeiro de 2006, a uma reapreciação geral do sistema de recursos próprios, acompanhada, se for caso disso, de propostas adequadas, tendo em conta todos os factores pertinentes, incluindo os efeitos do alargamento sobre o financiamento do orçamento, a possibilidade de alterar a estrutura dos recursos próprios mediante a criação de novos recursos próprios autónomos e a correcção dos desequilíbrios orçamentais concedida ao Reino Unido, bem como a concessão à Áustria, à Alemanha, aos Países Baixos e à Suécia da redução referida no n.o 1 do artigo 5.o
