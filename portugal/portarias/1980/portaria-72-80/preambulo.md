@@ -6,7 +6,13 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado da Seguran�
 
 I
 
-São integrados orgânica e funcionalmente no Centro Regional de Segurança Social de Beja os seguintes órgãos, serviços e instituições oficiais existentes na área do distrito:
+São integrados no Centro Regional de Segurança Social de Beja os seguintes órgãos, serviços e instituições oficiais existentes na área do distrito:
+
+> Alterado pelo/a [Portaria n.º 334/80](https://diariodarepublica.pt/dr/detalhe/portaria/334-1980-472934), publicado em 1980-06-18.
+
+1) Integração completa (orgânica e funcional):
+
+> Aditado pelo/a [Portaria n.º 334/80](https://diariodarepublica.pt/dr/detalhe/portaria/334-1980-472934), publicado em 1980-06-18.
 
 a) Dependentes da Direcção-Geral da Previdência:
 
@@ -21,6 +27,12 @@ c) Dependentes do Instituto de Obras Sociais:
 O Centro Infantil de Ferreira do Alentejo.
 
 d) A extensão, no distrito de Beja, do Instituto de Apoio ao Retorno de Nacionais.
+
+2) Integração apenas funcional:
+
+O Centro de Apoio à Terceira Idade de Beja.
+
+> Aditado pelo/a [Portaria n.º 334/80](https://diariodarepublica.pt/dr/detalhe/portaria/334-1980-472934), publicado em 1980-06-18.
 
 II
 
