@@ -106,6 +106,18 @@
 
 [Artigo 44.º — Imposto municipal sobre veículos](artigo-0044.md)
 
+### Capítulo IX — Benefícios fiscais
+
+[Artigo 45.º — Estatuto dos Benefícios Fiscais](artigo-0045.md)
+
+[Artigo 46.º — Constituição de garantias](artigo-0046.md)
+
+[Artigo 47.º — REFER, E. P. - Isenção de imposto do selo](artigo-0047.md)
+
+[Artigo 48.º — Operações de pré-aprovisionamento de notas e moedas denominadas em euros](artigo-0048.md)
+
+[Artigo 49.º — Incentivos à aquisição de empresas em situação económica difícil](artigo-0049.md)
+
 ### Capítulo X — Procedimento, processo tributário e outras disposições
 
 [Artigo 50.º — Procedimento e processo tributário](artigo-0050.md)
@@ -188,6 +200,30 @@
 
 [Artigo 86.º — Entrada em vigor](artigo-0086.md)
 
+[Assinatura](assinatura.md)
+
+## ANEXO
+
+[MAPA I — Receitas do Estado [Alínea a) do n.º 1 do artigo 1.º]](mapa-i/anexo.md)
+
+[MAPA II — Despesas do Estado especificadas segundo a classificação orgânica, por capítulos](mapa-ii/anexo.md)
+
+[MAPA III — Despesas do Estado especificadas segundo a classificação funcional](mapa-iii/anexo.md)
+
+[MAPA IV — Despesas do Estado especificadas segundo a classificação económica](mapa-iv/anexo.md)
+
+[MAPA V — Receitas globais dos serviços e fundos autónomos, segundo a classificação orgânica](mapa-v/anexo.md)
+
+[MAPA VI — Receitas globais dos serviços e fundos autónomos, especificadas segundo a classificação orgânica](mapa-vi/anexo.md)
+
+[MAPA VII — Despesas globais dos serviços e fundos autónomos, especificadas segundo a classificação funcional](mapa-vii/anexo.md)
+
+[MAPA VIII — Despesas globais dos serviços e fundos autónomos, especificadas segundo a classificação económica](mapa-viii/anexo.md)
+
+[MAPA IX — Orçamento da segurança social - 2002 Receitas Continente e Regiões Autónomas](mapa-ix/anexo.md)
+
+[MAPA IX — Orçamento da segurança social - 2002 Despesas Continente e Regiões Autónomas](mapa-ix-2/anexo.md)
+
 [Anexo I — Subsistema previdencial Financiamento Bipartido - Regime de Repartição](anexo-i/anexo.md)
 
 [Anexo II — Subsistema de protecção à família e políticas activas de emprego e formação profissional Financiamento Tripartido](anexo-ii/anexo.md)
@@ -196,4 +232,8 @@
 
 [Anexo IV — Subsistema previdencial Financiamento Bipartido - Regime de Capitalização](anexo-iv/anexo.md)
 
+[MAPA X — Finanças locais - Participação dos municípios nos impostos do Estado](mapa-x/anexo.md)
+
 [ANEXO AO MAPA X — Participação dos municípios nos impostos do Estado](anexo-ao-mapa-x/anexo.md)
+
+[PIDDAC/2002 — MAPA XI](piddac-2002/anexo.md)

@@ -8,4 +8,6 @@ a) A organização e funcionamento dos serviços de coordenação, de controlo e
 
 b) A tipificação das funções comuns cujo desempenho é assegurado por todos os Ministérios;
 
-c) A racionalização e simplificação dos processos de criação, restruturação, fusão e extinção dos serviços.
+c) A racionalização e simplificação dos processos de criação, reestruturação, fusão e extinção dos serviços.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 10/2002 - Diário da República n.º 55/2002, Série I-A de 2002-03-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-2002-252405), produz efeitos a partir de 2002-01-01

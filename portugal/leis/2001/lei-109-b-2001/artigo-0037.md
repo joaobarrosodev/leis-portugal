@@ -1,6 +1,6 @@
 ###### Artigo 37.º — Imposto do selo
 
-1 - Os artigos 4.º, 6.º, 18.º, 19.º e 34.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de Setembro, passam a ter a seguinte redacção:
+1 - Os artigos 4.º, 6.º, 18.º, 19.º e 35.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de Setembro, passam a ter a seguinte redacção:
 
 «Artigo 4.º
 
@@ -56,7 +56,11 @@ p) ...
 
 q) ...
 
-r) As garantias prestadas ao Estado no âmbito da gestão da respectiva dívida pública directa com a exclusiva finalidade de cobrir a sua exposição a risco de crédito.
+r) ...
+
+s)...
+
+t) As garantias prestadas ao Estado no âmbito da gestão da respectiva dívida pública directa com a exclusiva finalidade de cobrir a sua exposição a risco de crédito
 
 2 - ...
 
@@ -96,7 +100,7 @@ d) O valor do imposto compensado.
 
 5 - ...
 
-Artigo 34.º
+Artigo 35.º
 
 Compensação do imposto
 
@@ -143,3 +147,5 @@ Compensação do imposto
 a) Alterar o Código do Imposto do Selo, aprovado pelo Decreto-Lei n.º 150/99, de 11 de Setembro, bem como a Tabela Geral denominada em euros que constitui o anexo III do referido diploma, no sentido de sujeitar a tributação as operações expressamente previstas no n.º 1 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=1969&id=369L0335" title="Link para Directiva da Comunidade Europeia">69/335/CEE</a> do Conselho, de 17 de Julho, mediante a aplicação, nos termos do n.º 2 do artigo 7.º da referida directiva, na redacção que lhe foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0303" title="Link para Directiva da Comunidade Europeia">83/303/CEE</a> do Conselho, de 15 de Julho, de uma taxa única de 0,4%;
 
 b) Consignar a receita originada pela tributação das referidas operações ao Instituto de Gestão Financeira e Patrimonial da Justiça.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 6/2002 - Diário da República n.º 31/2002, Série I-A de 2002-02-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-2002-272193), produz efeitos a partir de 2002-01-01

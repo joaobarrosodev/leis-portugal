@@ -622,7 +622,7 @@ c) Para os investimentos relativos a seguros de vida em que o risco do investime
 
 d) As correcções a que se referem as alíneas anteriores pressupõem que foram aplicadas pelas empresas de seguros as disposições legais vigentes sobre a determinação do lucro tributável ou, quando não for esse o caso, que a administração fiscal já procedeu às necessárias correcções ao lucro tributável dos exercícios anteriores àquele em que se iniciar a aplicação do novo regime fiscal.
 
-4 - A nova redacção da alínea a) do n.º 4 do artigo 6.º, do artigo 12.º, do n.º 4 do artigo 14.º, dos n.os 2 e 3 do artigo 97.º, do n.º 4 do artigo 128.º e do n.º 5 do artigo 129.º do Código do IRC tem natureza interpretativa.
+4 - A nova redacção da alínea a) do n.º 4 do artigo 6.º, do artigo 12.º, do n.º 4 do artigo 14.º, da alínea c) do n.º 4, da alínea b) do n.º 8 e do n.º 9 do artigo 63.º, do n.º 4 do artigo 66.º, da alínea c) do n.º 1 do artigo 68.º, da alínea a) do n.º 3 do artigo 72.º, dos n.os 2 e 3 do artigo 97.º, do n.º 4 do artigo 128.º e do n.º 5 do artigo 129.º do Código do IRC tem natureza interpretativa.
 
 5 - O n.º 4 do artigo 83.º tem natureza interpretativa da Lei n.º 30-G/2000, de 29 de Dezembro, quanto ao tratamento da contribuição autárquica em prédios arrendados, derivado da alteração do artigo 40.º do Código do IRS.
 
@@ -637,3 +637,5 @@ d) As correcções a que se referem as alíneas anteriores pressupõem que foram
 10 - São revogados os artigo 84.º e 86.º do Código do IRC.
 
 11 - A nova redacção da alínea h) do n.º 1 do artigo 88.º, da alínea d) do n.º 1 do artigo 90.º, e das alíneas a) e b) do n.º 5 do artigo 112.º apenas é aplicável a partir de l de Janeiro de 2003.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, 1º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-06-05
