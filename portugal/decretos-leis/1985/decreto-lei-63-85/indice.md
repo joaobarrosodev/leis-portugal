@@ -32,25 +32,25 @@
 
 [Artigo 8.º — (Compilações e anotações de textos oficiais)](anexo/artigo-0008.md)
 
-[Artigo 9.º — (Reconhecimento do direito de autor)](anexo/artigo-0009.md)
-
 ### Capítulo II — Do direito de autor
 
 #### Secção I — Do conteúdo do direito de autor
 
-[Artigo 10.º — (Conteúdo do direito de autor)](anexo/artigo-0010.md)
+[Artigo 9.º — (Conteúdo do direito de autor)](anexo/artigo-0009.md)
 
-[Artigo 11.º — (Suportes da obra)](anexo/artigo-0011.md)
+[Artigo 10.º — (Suportes da obra)](anexo/artigo-0010.md)
 
 #### Secção II — Da atribuição do direito de autor
 
-[Artigo 12.º — (Titularidade)](anexo/artigo-0012.md)
+[Artigo 11.º — (Titularidade)](anexo/artigo-0011.md)
+
+[Artigo 12.º — (Reconhecimento do direito de autor)](anexo/artigo-0012.md)
 
 [Artigo 13.º — (Obra subsidiada)](anexo/artigo-0013.md)
 
 [Artigo 14.º — (Determinação da titularidade em casos excepcionais)](anexo/artigo-0014.md)
 
-[Artigo 15.º — (Exercício do direito pelo destinatário da obra)](anexo/artigo-0015.md)
+[Artigo 15.º — (Limites à utilização)](anexo/artigo-0015.md)
 
 [Artigo 16.º — (Noção de obra feita em colaboração e de obra colectiva)](anexo/artigo-0016.md)
 
@@ -62,7 +62,7 @@
 
 [Artigo 20.º — (Obra compósita)](anexo/artigo-0020.md)
 
-[Artigo 21.º — (Obra radiofónica)](anexo/artigo-0021.md)
+[Artigo 21.º — (Obra radiodifundida)](anexo/artigo-0021.md)
 
 [Artigo 22.º — (Obra cinematográfica)](anexo/artigo-0022.md)
 
@@ -74,7 +74,9 @@
 
 [Artigo 26.º — (Colaboradores técnicos)](anexo/artigo-0026.md)
 
-### Capítulo III — Do autor e do nome literário e artístico
+### Capítulo III — Do autor e do nome literário ou artístico
+
+> Republicado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
 
 [Artigo 27.º — (Paternidade da obra)](anexo/artigo-0027.md)
 
@@ -84,95 +86,105 @@
 
 [Artigo 30.º — (Obra de autor anónimo)](anexo/artigo-0030.md)
 
-### Capítulo IV — Do regime internacional
+### Capítulo IV — Da duração
+
+> Alterado pelo/a Artigo 25.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
+
+[Artigo 31.º — (Regra geral)](anexo/artigo-0031.md)
+
+[Artigo 32.º — (Obra feita em colaboração e obra colectiva)](anexo/artigo-0032.md)
+
+[Artigo 33.º — (Obra anónima e equiparada)](anexo/artigo-0033.md)
+
+[Artigo 34.º — (Obra fotográfica e equiparada e obra de arte aplicada)](anexo/artigo-0034.md)
+
+[Artigo 35.º — (Obra cinematográfica)](anexo/artigo-0035.md)
+
+[Artigo 36.º — (Protecção de partes ou volumes de obra)](anexo/artigo-0036.md)
+
+[Artigo 37.º — (Contagem do prazo de caducidade)](anexo/artigo-0037.md)
+
+[Artigo 38.º — (Protecção de obra estrangeira)](anexo/artigo-0038.md)
+
+[Artigo 39.º — (Queda no domínio público)](anexo/artigo-0039.md)
+
+### Capítulo V — Da transmissão e oneração do conteúdo patrimonial do direito de autor
+
+> Republicado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
+
+[Artigo 40.º — (Disponibilidade dos poderes patrimoniais)](anexo/artigo-0040.md)
+
+[Artigo 41.º — (Regime da autorização)](anexo/artigo-0041.md)
+
+[Artigo 42.º — (Limites da transmissão e da oneração)](anexo/artigo-0042.md)
+
+[Artigo 43.º — (Transmissão ou oneração parciais)](anexo/artigo-0043.md)
+
+[Artigo 44.º — (transmissão total)](anexo/artigo-0044.md)
+
+[Artigo 45.º — (Usufruto)](anexo/artigo-0045.md)
+
+[Artigo 46.º — (Penhor)](anexo/artigo-0046.md)
+
+[Artigo 47.º — (Penhora e arresto)](anexo/artigo-0047.md)
+
+[Artigo 48.º — (Disposição antecipada do direito de autor)](anexo/artigo-0048.md)
+
+[Artigo 49.º — (Compensação suplementar)](anexo/artigo-0049.md)
+
+[Artigo 50.º — (Penhora e arresto de obra inédita ou incompleta)](anexo/artigo-0050.md)
+
+[Artigo 51.º — (Direito de autor incluído em herança vaga)](anexo/artigo-0051.md)
+
+[Artigo 52.º — (Reedição de obra esgotada)](anexo/artigo-0052.md)
+
+[Artigo 53.º — (Processo)](anexo/artigo-0053.md)
+
+[Artigo 54.º — (Direito de sequência)](anexo/artigo-0054.md)
+
+[Artigo 55.º — (Usucapião)](anexo/artigo-0055.md)
+
+### Capítulo VI — Dos direitos morais
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
+
+> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
+
+[Artigo 56.º — (Definição)](anexo/artigo-0056.md)
+
+[Artigo 57.º — (Exercício)](anexo/artigo-0057.md)
+
+[Artigo 58.º — (Reprodução da obra «ne varietur»)](anexo/artigo-0058.md)
+
+[Artigo 59.º — (Modificações da obra)](anexo/artigo-0059.md)
+
+[Artigo 60.º — (Modificações de projecto arquitectónico)](anexo/artigo-0060.md)
+
+[Artigo 61.º — (Direitos morais no caso de penhora)](anexo/artigo-0061.md)
+
+[Artigo 62.º — (Direito de retirada)](anexo/artigo-0062.md)
+
+### Capítulo VII — Do regime internacional
+
+> Republicado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
 
 > Aditado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
 
-[Artigo 31.º — (Competência da ordem jurídica portuguesa)](anexo/artigo-0063.md)
+[Artigo 63.º — (Competência da ordem jurídica portuguesa)](anexo/artigo-0063.md)
 
-[Artigo 32.º — (Reciprocidade)](anexo/artigo-0064.md)
+[Artigo 64.º — (Protecção das obras estrangeiras)](anexo/artigo-0064.md)
 
-[Artigo 33.º — (País de origem de obra publicada)](anexo/artigo-0065.md)
+[Artigo 65.º — (País de origem de obra publicada)](anexo/artigo-0065.md)
 
-[Artigo 34.º — (País de origem de obra não publicada)](anexo/artigo-0066.md)
+[Artigo 66.º — (País de origem de obra não publicada)](anexo/artigo-0066.md)
 
-### Capítulo V — Da duração
+## Título II — Da utilização da obra
 
-> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
-
-[Artigo 35.º — (Regra geral)](anexo/artigo-0031.md)
-
-[Artigo 36.º — (Obra feita em colaboração e obra colectiva)](anexo/artigo-0032.md)
-
-[Artigo 37.º — (Obra anónima e equiparada)](anexo/artigo-0033.md)
-
-[Artigo 38.º — (Obra fotográfica e equiparada e obra de arte aplicada)](anexo/artigo-0034.md)
-
-[Artigo 39.º — (Obra cinematográfica)](anexo/artigo-0035.md)
-
-[Artigo 40.º — (Protecção de partes ou volumes de obra)](anexo/artigo-0036.md)
-
-[Artigo 41.º — (Contagem do prazo de caducidade)](anexo/artigo-0037.md)
-
-[Artigo 42.º — (Protecção de obra estrangeira)](anexo/artigo-0038.md)
-
-[Artigo 43.º — (Queda no domínio público)](anexo/artigo-0039.md)
-
-### Capítulo VI — Da transmissão e oneração do conteúdo patrimonial do direito de autor
-
-> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
-
-[Artigo 44.º — (Disponibilidade dos poderes patrimoniais)](anexo/artigo-0040.md)
-
-[Artigo 45.º — (Regime da autorização)](anexo/artigo-0041.md)
-
-[Artigo 46.º — (Limites da cessão e da oneração)](anexo/artigo-0042.md)
-
-[Artigo 47.º — (Cessão ou oneração parciais)](anexo/artigo-0043.md)
-
-[Artigo 48.º — (Cessão total)](anexo/artigo-0044.md)
-
-[Artigo 49.º — (Usufruto)](anexo/artigo-0045.md)
-
-[Artigo 50.º — (Penhor)](anexo/artigo-0046.md)
-
-[Artigo 51.º — (Penhora e arresto)](anexo/artigo-0047.md)
-
-[Artigo 52.º — (Disposição antecipada do direito de autor)](anexo/artigo-0048.md)
-
-[Artigo 53.º — (Compensação suplementar)](anexo/artigo-0049.md)
-
-[Artigo 54.º — (Penhora e arresto de obra inédita ou incompleta)](anexo/artigo-0050.md)
-
-[Artigo 55.º — (Direito de autor incluído em herança vaga)](anexo/artigo-0051.md)
-
-[Artigo 56.º — (Reedição de obra esgotada)](anexo/artigo-0052.md)
-
-[Artigo 57.º — (Processo)](anexo/artigo-0053.md)
-
-[Artigo 58.º — (Direito de sequência)](anexo/artigo-0054.md)
-
-[Artigo 59.º — (Usucapião)](anexo/artigo-0055.md)
-
-### Capítulo VII — Dos direitos morais
-
-> Alterado pelo/a [Declaração - Diário da República n.º 99/1985, 2º Suplemento, Série I de 1985-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1985-422599), em vigor a partir de 1985-03-19
-
-[Artigo 60.º — (Definição)](anexo/artigo-0056.md)
-
-[Artigo 61.º — (Exercício)](anexo/artigo-0057.md)
-
-[Artigo 62.º — (Divulgação de obra «ne varietur»)](anexo/artigo-0058.md)
-
-[Artigo 63.º — (Modificações da obra)](anexo/artigo-0059.md)
-
-[Artigo 64.º — (Modificações de projecto arquitectónico)](anexo/artigo-0060.md)
-
-[Artigo 65.º — (Direitos morais no caso de penhora)](anexo/artigo-0061.md)
-
-[Artigo 66.º — (Direito de retirada)](anexo/artigo-0062.md)
-
-## Título II — Da reprodução da obra literária ou artística
+> Alterado pelo/a Artigo 28.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22
 
 ### Capítulo I — Disposições gerais
 
@@ -186,338 +198,332 @@
 
 [Artigo 70.º — (Obras póstumas)](anexo/artigo-0070.md)
 
-[Artigo 71.º — (Faculdade legal da tradução)](anexo/artigo-0071.md)
-
-[Artigo 72.º — (Circunstâncias excepcionais)](anexo/artigo-0072.md)
+[Artigo 71.º — (Faculdade legal de tradução)](anexo/artigo-0071.md)
 
 #### Secção II — Da gestão do direito de autor
 
-[Artigo 73.º — (Poderes de gestão)](anexo/artigo-0073-2.md)
+[Artigo 72.º — (Poderes de gestão)](anexo/artigo-0072.md)
 
-[Artigo 74.º — (Mandatários do autor)](anexo/artigo-0073.md)
+[Artigo 73.º — (Mandatários do autor)](anexo/artigo-0073.md)
 
-[Artigo 75.º — (Registo do mandato)](anexo/artigo-0074.md)
+[Artigo 74.º — (Registo do mandato)](anexo/artigo-0074.md)
 
 ### Capítulo II — Da utilização livre
 
-[Artigo 76.º — (Âmbito)](anexo/artigo-0075.md)
+[Artigo 75.º — (Âmbito)](anexo/artigo-0075.md)
 
-[Artigo 77.º — (Requisitos)](anexo/artigo-0076.md)
+[Artigo 76.º — (Requisitos)](anexo/artigo-0076.md)
 
-[Artigo 78.º — (Comentários, anotações e polémicas)](anexo/artigo-0077.md)
+[Artigo 77.º — (Comentários, anotações e polémicas)](anexo/artigo-0077.md)
 
-[Artigo 79.º — (Publicação de obra não protegida)](anexo/artigo-0078.md)
+[Artigo 78.º — (Publicação de obra não protegida)](anexo/artigo-0078.md)
 
-[Artigo 80.º — (Prelecções)](anexo/artigo-0079.md)
+[Artigo 79.º — (Prelecções)](anexo/artigo-0079.md)
 
-[Artigo 81.º — (Processo Braille)](anexo/artigo-0080.md)
+[Artigo 80.º — (Processo Braille)](anexo/artigo-0080.md)
 
-[Artigo 82.º — (Outras utilizações)](anexo/artigo-0081.md)
+[Artigo 81.º — (Outras utilizações)](anexo/artigo-0081.md)
 
-[Artigo 83.º — (Compensação devida pela reprodução ou gravação de obras)](anexo/artigo-0082.md)
+[Artigo 82.º — (Compensação pela fixação e reprodução)](anexo/artigo-0082.md)
 
 ### Capítulo III — Das utilizações em especial
 
 #### Secção I — Da edição
 
-[Artigo 84.º — (Contrato de edição)](anexo/artigo-0083.md)
+[Artigo 83.º — (Contrato de edição)](anexo/artigo-0083.md)
 
-[Artigo 85.º — (Exclusões)](anexo/artigo-0084.md)
+[Artigo 84.º — (Outros contratos)](anexo/artigo-0084.md)
 
-[Artigo 86.º — (Objecto)](anexo/artigo-0085.md)
+[Artigo 85.º — (Objecto)](anexo/artigo-0085.md)
 
-[Artigo 87.º — (Conteúdo)](anexo/artigo-0086.md)
+[Artigo 86.º — (Conteúdo)](anexo/artigo-0086.md)
 
-[Artigo 88.º — (Forma)](anexo/artigo-0087.md)
+[Artigo 87.º — (Forma)](anexo/artigo-0087.md)
 
-[Artigo 89.º — (Efeitos)](anexo/artigo-0088.md)
+[Artigo 88.º — (Efeitos)](anexo/artigo-0088.md)
 
-[Artigo 90.º — (Obrigações do autor)](anexo/artigo-0089.md)
+[Artigo 89.º — (Obrigações do autor)](anexo/artigo-0089.md)
 
-[Artigo 91.º — (Obrigações do editor)](anexo/artigo-0090.md)
+[Artigo 90.º — (Obrigações do editor)](anexo/artigo-0090.md)
 
-[Artigo 92.º — (Retribuição)](anexo/artigo-0091.md)
+[Artigo 91.º — (Retribuição)](anexo/artigo-0091.md)
 
-[Artigo 93.º — (Exigibilidade do pagamento)](anexo/artigo-0092.md)
+[Artigo 92.º — (Exigibilidade do pagamento)](anexo/artigo-0092.md)
 
-[Artigo 94.º — (Actualização ortográfica)](anexo/artigo-0093.md)
+[Artigo 93.º — (Actualização ortográfica)](anexo/artigo-0093.md)
 
-[Artigo 95.º — (Provas)](anexo/artigo-0094.md)
+[Artigo 94.º — (Provas)](anexo/artigo-0094.md)
 
-[Artigo 96.º — (Modificações)](anexo/artigo-0095.md)
+[Artigo 95.º — (Modificações)](anexo/artigo-0095.md)
 
-[Artigo 97.º — (Prestação de contas)](anexo/artigo-0096.md)
+[Artigo 96.º — (Prestação de contas)](anexo/artigo-0096.md)
 
-[Artigo 98.º — (Identificação do autor)](anexo/artigo-0097.md)
+[Artigo 97.º — (Identificação do autor)](anexo/artigo-0097.md)
 
-[Artigo 99.º — (Impressão)](anexo/artigo-0098.md)
+[Artigo 98.º — (Impressão)](anexo/artigo-0098.md)
 
-[Artigo 100.º — (Venda de exemplares em saldo)](anexo/artigo-0099.md)
+[Artigo 99.º — (Vendo de exemplares em saldo ou a peso)](anexo/artigo-0099.md)
 
-[Artigo 101.º — (Proibição de cessão dos direitos do editor)](anexo/artigo-0100.md)
+[Artigo 100.º — (Transmissão dos direitos do editor)](anexo/artigo-0100.md)
 
-[Artigo 102.º — (Morte ou incapacidade do autor)](anexo/artigo-0101.md)
+[Artigo 101.º — (Morte ou incapacidade do autor)](anexo/artigo-0101.md)
 
-[Artigo 103.º — (Falência do editor)](anexo/artigo-0102.md)
+[Artigo 102.º — (Falência do editor)](anexo/artigo-0102.md)
 
-[Artigo 104.º — (Obras completas)](anexo/artigo-0103.md)
+[Artigo 103.º — (Obras completas)](anexo/artigo-0103.md)
 
-[Artigo 105.º — (Obras futuras)](anexo/artigo-0104.md)
+[Artigo 104.º — (Obras futuras)](anexo/artigo-0104.md)
 
-[Artigo 106.º — (Reedições e edições sucessivas)](anexo/artigo-0105.md)
+[Artigo 105.º — (Reedições e edições sucessivas)](anexo/artigo-0105.md)
 
-[Artigo 107.º — (Rescisão do contrato)](anexo/artigo-0106.md)
+[Artigo 106.º — (Resolução do contrato)](anexo/artigo-0106.md)
 
 #### Secção II — Da representação cénica
 
-[Artigo 108.º — (Noção)](anexo/artigo-0107.md)
+[Artigo 107.º — (Noção)](anexo/artigo-0107.md)
 
-[Artigo 109.º — (Autorização)](anexo/artigo-0108.md)
+[Artigo 108.º — (Autorização)](anexo/artigo-0108.md)
 
-[Artigo 110.º — (Forma, conteúdo e efeitos)](anexo/artigo-0109.md)
+[Artigo 109.º — (Forma, conteúdo e efeitos)](anexo/artigo-0109.md)
 
-[Artigo 111.º — (Retribuição)](anexo/artigo-0110.md)
+[Artigo 110.º — (Retribuição)](anexo/artigo-0110.md)
 
-[Artigo 112.º — (Prova de autorização do autor)](anexo/artigo-0111.md)
+[Artigo 111.º — (Prova de autorização do autor)](anexo/artigo-0111.md)
 
-[Artigo 113.º — (Representação não autorizada)](anexo/artigo-0112.md)
+[Artigo 112.º — (Representação não autorizada)](anexo/artigo-0112.md)
 
-[Artigo 114.º — (Direitos de autor)](anexo/artigo-0113.md)
+[Artigo 113.º — (Direitos do autor)](anexo/artigo-0113.md)
 
-[Artigo 115.º — (Supressão de passos de obra)](anexo/artigo-0114.md)
+[Artigo 114.º — (Supressão de passos da obra)](anexo/artigo-0114.md)
 
-[Artigo 116.º — (Obrigações do empresário)](anexo/artigo-0115.md)
+[Artigo 115.º — (Obrigações do empresário)](anexo/artigo-0115.md)
 
-[Artigo 117.º — (Sigilo de obra inédita)](anexo/artigo-0116.md)
+[Artigo 116.º — (Sigilo de obra inédita)](anexo/artigo-0116.md)
 
-[Artigo 118.º — (Transmissão, reprodução e filmagem da representação)](anexo/artigo-0117.md)
+[Artigo 117.º — (Transmissão, reprodução e filmagem da representação)](anexo/artigo-0117.md)
 
-[Artigo 119.º — (Proibição da cesão dos direitos do empresário)](anexo/artigo-0118.md)
+[Artigo 118.º — (Transmissão dos direitos do empresário)](anexo/artigo-0118.md)
 
-[Artigo 120.º — (Representação de obra não divulgada)](anexo/artigo-0119.md)
+[Artigo 119.º — (Representação de obra não divulgada)](anexo/artigo-0119.md)
 
-[Artigo 121.º — (Rescisão do contrato)](anexo/artigo-0120.md)
+[Artigo 120.º — (Resolução do contrato)](anexo/artigo-0120.md)
 
 #### Secção III — Da recitação e da execução
 
-[Artigo 122.º — (Equiparação à representação)](anexo/artigo-0121.md)
+[Artigo 121.º — (Equiparação à representação)](anexo/artigo-0121.md)
 
-[Artigo 123.º — (Obrigações do promotor)](anexo/artigo-0122.md)
+[Artigo 122.º — (Obrigações do promotor)](anexo/artigo-0122.md)
 
-[Artigo 124.º — (Fraude na organização ou realização do programa)](anexo/artigo-0123.md)
+[Artigo 123.º — (Fraude na organização ou realização do programa)](anexo/artigo-0123.md)
 
 #### Secção IV — Das obras cinematográficas
 
-[Artigo 125.º — (Produção de obra cinematográfica)](anexo/artigo-0124.md)
+[Artigo 124.º — (Produção de obra cinematográfica)](anexo/artigo-0124.md)
 
-[Artigo 126.º — (Autorização dos autores de obra cinematográfica)](anexo/artigo-0125.md)
+[Artigo 125.º — (Autorização dos autores de obra cinematográfica)](anexo/artigo-0125.md)
 
-[Artigo 127.º — (Do produtor)](anexo/artigo-0126.md)
+[Artigo 126.º — (Do produtor)](anexo/artigo-0126.md)
 
-[Artigo 128.º — (Efeitos da autorização)](anexo/artigo-0127.md)
+[Artigo 127.º — (Efeitos da autorização)](anexo/artigo-0127.md)
 
-[Artigo 129.º — (Exclusivo)](anexo/artigo-0128.md)
+[Artigo 128.º — (Exclusivo)](anexo/artigo-0128.md)
 
-[Artigo 130.º — (Transformações)](anexo/artigo-0129.md)
+[Artigo 129.º — (Transformações)](anexo/artigo-0129.md)
 
-[Artigo 131.º — (Conclusão da obra)](anexo/artigo-0130.md)
+[Artigo 130.º — (Conclusão da obra)](anexo/artigo-0130.md)
 
-[Artigo 132.º — (Retribuição)](anexo/artigo-0131.md)
+[Artigo 131.º — (Retribuição)](anexo/artigo-0131.md)
 
-[Artigo 133.º — (Regime aplicável)](anexo/artigo-0133.md)
+[Artigo 132.º — (Co-produção)](anexo/artigo-0132.md)
 
-[Artigo 134.º — (Co-produção)](anexo/artigo-0132.md)
+[Artigo 133.º — (Transmissão dos direitos do produtor)](anexo/artigo-0133.md)
 
-[Artigo 135.º — (Cessão dos direitos do produtor)](anexo/artigo-0135-2.md)
+[Artigo 134.º — (Identificação da obra e do autor)](anexo/artigo-0134.md)
 
-[Artigo 136.º — (Identificação da obra e do autor)](anexo/artigo-0134.md)
+[Artigo 135.º — (Utilização e reprodução separadas)](anexo/artigo-0135.md)
 
-[Artigo 137.º — (Utilização e reprodução separadas)](anexo/artigo-0135.md)
+[Artigo 136.º — (Prazo de cumprimento do contrato)](anexo/artigo-0136.md)
 
-[Artigo 138.º — (Prazo de cumprimento do contrato)](anexo/artigo-0136.md)
+[Artigo 137.º — (Provas, matrizes e cópias)](anexo/artigo-0137.md)
 
-[Artigo 139.º — (Provas, matrizes e cópias)](anexo/artigo-0137.md)
+[Artigo 138.º — (Falência do produtor)](anexo/artigo-0138.md)
 
-[Artigo 140.º — (Falência do produtor)](anexo/artigo-0138.md)
+[Artigo 139.º — (Regime aplicável)](anexo/artigo-0139.md)
 
-[Artigo 141.º — (Obras produzidas por processo análogo à cinematografia)](anexo/artigo-0140.md)
+[Artigo 140.º — (Obras produzidas por processo análogo à cinematografia)](anexo/artigo-0140.md)
 
 #### Secção V — Da fixação fonográfica e videográfica
 
-[Artigo 142.º — (Contrato de fixação fonográfica e videográfica)](anexo/artigo-0141.md)
+[Artigo 141.º — (Contrato de fixação fonográfica e videográfica)](anexo/artigo-0141.md)
 
-[Artigo 143.º — (Identificação da obra e do autor)](anexo/artigo-0142.md)
+[Artigo 142.º — (Identificação da obra e do autor)](anexo/artigo-0142.md)
 
-[Artigo 144.º — (Remissão)](anexo/artigo-0144.md)
+[Artigo 143.º — (Fiscalização)](anexo/artigo-0143.md)
 
-[Artigo 145.º — (Regime)](anexo/artigo-0143.md)
+[Artigo 144.º — (Obras que já foram objecto de fixação)](anexo/artigo-0144.md)
 
-[Artigo 146.º — (Obras que já foram objecto de fixação)](anexo/artigo-0146-2.md)
+[Artigo 145.º — (Transmissão dos direitos do produtor)](anexo/artigo-0145.md)
 
-[Artigo 147.º — (Cessão dos direitos do produtor)](anexo/artigo-0145.md)
+[Artigo 146.º — (Transformações)](anexo/artigo-0146.md)
 
-[Artigo 148.º — (Transformações)](anexo/artigo-0146.md)
+[Artigo 147.º — (Regime aplicável)](anexo/artigo-0147.md)
 
-[Artigo 149.º — (Âmbito)](anexo/artigo-0148.md)
+[Artigo 148.º — (Âmbito)](anexo/artigo-0148.md)
 
 #### Secção VI — Da radiodifusão e outros processos destinados à reprodução dos sinais, dos sons e das imagens
 
-[Artigo 150.º — (Autorização)](anexo/artigo-0149.md)
+[Artigo 149.º — (Autorização)](anexo/artigo-0149.md)
 
-[Artigo 151.º — (Radiodifusão de obra fixada)](anexo/artigo-0150.md)
+[Artigo 150.º — (Radiodifusão de obra fixada)](anexo/artigo-0150.md)
 
-[Artigo 152.º — (Pressupostos técnicos)](anexo/artigo-0151.md)
+[Artigo 151.º — (Pressupostos técnicos)](anexo/artigo-0151.md)
 
-[Artigo 153.º — (Limites)](anexo/artigo-0152.md)
+[Artigo 152.º — (Limites)](anexo/artigo-0152.md)
 
-[Artigo 154.º — (Âmbito)](anexo/artigo-0153.md)
+[Artigo 153.º — (Âmbito)](anexo/artigo-0153.md)
 
-[Artigo 155.º — (Identificação do autor)](anexo/artigo-0154.md)
+[Artigo 154.º — (Identificação do autor)](anexo/artigo-0154.md)
 
-[Artigo 156.º — (Comunicação pública da obra radiodifundida)](anexo/artigo-0155.md)
+[Artigo 155.º — (Comunicação pública da obra radiodifundida)](anexo/artigo-0155.md)
 
-[Artigo 157.º — (Regime aplicável)](anexo/artigo-0156.md)
+[Artigo 156.º — (Regime aplicável)](anexo/artigo-0156.md)
 
 #### Secção VII — Da criação de artes plásticas, gráficas a aplicadas
 
-[Artigo 158.º — (Da exposição)](anexo/artigo-0157.md)
+[Artigo 157.º — (Da exposição)](anexo/artigo-0157.md)
 
-[Artigo 159.º — (Responsabilidade pelas obras expostas)](anexo/artigo-0158.md)
+[Artigo 158.º — (Responsabilidade pelas obras expostas)](anexo/artigo-0158.md)
 
-[Artigo 160.º — (Forma e conteúdo do contrato de reprodução)](anexo/artigo-0159.md)
+[Artigo 159.º — (Forma e conteúdo do contrato de reprodução)](anexo/artigo-0159.md)
 
-[Artigo 161.º — (Identificação da obra)](anexo/artigo-0160.md)
+[Artigo 160.º — (Identificação da obra)](anexo/artigo-0160.md)
 
-[Artigo 162.º — (Estudos e projectos de arquitectura e urbanismo)](anexo/artigo-0161.md)
+[Artigo 161.º — (Estudos e projectos de arquitectura e urbanismo)](anexo/artigo-0161.md)
 
-[Artigo 163.º — (Restituição dos modelos ou elementos utilizados)](anexo/artigo-0162.md)
+[Artigo 162.º — (Restituição dos modelos ou elementos utilizados)](anexo/artigo-0162.md)
 
-[Artigo 164.º — (Extensão de protecção)](anexo/artigo-0163.md)
+[Artigo 163.º — (Extensão de protecção)](anexo/artigo-0163.md)
 
 #### Secção VIII — Da obra fotográfica
 
-[Artigo 165.º — (Condições de protecção)](anexo/artigo-0164.md)
+[Artigo 164.º — (Condições de protecção)](anexo/artigo-0164.md)
 
-[Artigo 166.º — (Direitos do autor)](anexo/artigo-0165.md)
+[Artigo 165.º — (Direitos do autor)](anexo/artigo-0165.md)
 
-[Artigo 167.º — (Alienação do negativo)](anexo/artigo-0166.md)
+[Artigo 166.º — (Alienação do negativo)](anexo/artigo-0166.md)
 
-[Artigo 168.º — (Indicações obrigatórias)](anexo/artigo-0167.md)
+[Artigo 167.º — (Indicações obrigatórias)](anexo/artigo-0167.md)
 
-[Artigo 169.º — (Reprodução de fotografias publicadas)](anexo/artigo-0169.md)
-
-[Artigo 170.º — (Reprodução livre)](anexo/artigo-0170.md)
-
-[Artigo 171.º — (Reprodução de fotografia encomendada)](anexo/artigo-0168.md)
+[Artigo 168.º — (Reprodução de fotografia encomendada)](anexo/artigo-0168.md)
 
 #### Secção IX — Da tradução e outras transformações
 
-[Artigo 172.º — (Autorização do autor)](anexo/artigo-0172.md)
+[Artigo 169.º — (Autorização do autor)](anexo/artigo-0169.md)
 
-[Artigo 173.º — (Regime aplicável)](anexo/artigo-0173.md)
+[Artigo 170.º — (Compensação suplementar)](anexo/artigo-0170.md)
 
-[Artigo 174.º — (Compensação suplementar)](anexo/artigo-0174-2.md)
+[Artigo 171.º — (Indicação do tradutor)](anexo/artigo-0171.md)
 
-[Artigo 175.º — (Indicação do tradutor)](anexo/artigo-0171.md)
-
-[Artigo 176.º — (Licença especial)](anexo/artigo-0176.md)
+[Artigo 172.º — (Regime aplicável às traduções)](anexo/artigo-0172.md)
 
 #### Secção X — Dos jornais e outras publicações periódicas
 
-[Artigo 177.º — (Protecção)](anexo/artigo-0177-2.md)
+[Artigo 173.º — (Protecção)](anexo/artigo-0173.md)
 
-[Artigo 178.º — (Artigos de actualidade)](anexo/artigo-0178.md)
+[Artigo 174.º — (Trabalhos jornalísticos por conta de outrem)](anexo/artigo-0174.md)
 
-[Artigo 179.º — (Trabalhos jornalísticos por conta de outrem)](anexo/artigo-0174.md)
-
-[Artigo 180.º — (Publicação fraccionada e periódica)](anexo/artigo-0175.md)
+[Artigo 175.º — (Publicação fraccionada e periódica)](anexo/artigo-0175.md)
 
 ## Título III — Dos direitos conexos
 
-[Artigo 181.º — (Noção)](anexo/artigo-0181-2.md)
+[Artigo 176.º — (Noção)](anexo/artigo-0176.md)
 
-[Artigo 182.º — (Ressalva dos direitos dos autores)](anexo/artigo-0177.md)
+[Artigo 177.º — (Ressalva dos direitos dos autores)](anexo/artigo-0177.md)
 
-[Artigo 183.º — (Poder de impedir)](anexo/artigo-0183-2.md)
+[Artigo 178.º — (Poder de impedir)](anexo/artigo-0178.md)
 
-[Artigo 184.º — (Autorização para radiodifundir)](anexo/artigo-0179.md)
+[Artigo 179.º — (Autorização para radiodifundir)](anexo/artigo-0179.md)
 
-[Artigo 185.º — (Identificação)](anexo/artigo-0180.md)
+[Artigo 180.º — (Identificação)](anexo/artigo-0180.md)
 
-[Artigo 186.º — (Representação dos artistas)](anexo/artigo-0181.md)
+[Artigo 181.º — (Representação dos artistas)](anexo/artigo-0181.md)
 
-[Artigo 187.º — (Casos excepcionais)](anexo/artigo-0187.md)
+[Artigo 182.º — (Utilizações ilícitas)](anexo/artigo-0182.md)
 
-[Artigo 188.º — (Utilizações ilícitas)](anexo/artigo-0182.md)
+[Artigo 183.º — (Duração)](anexo/artigo-0183.md)
 
-[Artigo 189.º — (Duração)](anexo/artigo-0183.md)
+[Artigo 184.º — (Autorização do produtor)](anexo/artigo-0184.md)
 
-[Artigo 190.º — (Autorização do produtor)](anexo/artigo-0184.md)
+[Artigo 185.º — (Identificação dos fonogramas a videogramas)](anexo/artigo-0185.md)
 
-[Artigo 191.º — (Identificação dos fonogramas a videogramas)](anexo/artigo-0185.md)
+[Artigo 186.º — (Duração)](anexo/artigo-0186.md)
 
-[Artigo 192.º — (Duração)](anexo/artigo-0186.md)
+[Artigo 187.º — (Direitos dos organismos de radiodifusão)](anexo/artigo-0187.md)
 
-[Artigo 193.º — (Direitos dos organismos de radiodifusão)](anexo/artigo-0193-2.md)
+[Artigo 188.º — (Duração)](anexo/artigo-0188.md)
 
-[Artigo 194.º — (Duração)](anexo/artigo-0188.md)
+[Artigo 189.º — (Utilizações livres)](anexo/artigo-0189.md)
 
-[Artigo 195.º — (Utilizações livres)](anexo/artigo-0189.md)
+[Artigo 190.º — (Requisitos da protecção)](anexo/artigo-0190.md)
 
-[Artigo 196.º — (Requisitos da protecção)](anexo/artigo-0190.md)
+[Artigo 191.º — (Presunção de anuência)](anexo/artigo-0191.md)
 
-[Artigo 197.º — (Presunção de anuência)](anexo/artigo-0191.md)
+[Artigo 192.º — (Modos de exercício)](anexo/artigo-0192.md)
 
-[Artigo 198.º — (Modos de exercício)](anexo/artigo-0192.md)
+[Artigo 193.º — (Extensão da protecção)](anexo/artigo-0193.md)
 
-[Artigo 199.º — (Extensão da protecção)](anexo/artigo-0193.md)
-
-[Artigo 200.º — (Não retroactividade)](anexo/artigo-0194.md)
+[Artigo 194.º — (Retroactividade)](anexo/artigo-0194.md)
 
 ## Título IV — Da violação e defesa do direito de autor e dos direitos conexos
 
-[Artigo 201.º — (Violação do direito moral)](anexo/artigo-0201.md)
+[Artigo 195.º — (Usurpação)](anexo/artigo-0195.md)
 
-[Artigo 202.º — (Contrafacção)](anexo/artigo-0196.md)
+[Artigo 196.º — (Contrafacção)](anexo/artigo-0196.md)
 
-[Artigo 203.º — (Usurpação)](anexo/artigo-0203.md)
+[Artigo 197.º — (Penalidades)](anexo/artigo-0197.md)
 
-[Artigo 204.º — (Aproveitamento de obra contrafeita ou usurpada)](anexo/artigo-0199.md)
+[Artigo 198.º — (Violação do direito moral)](anexo/artigo-0198.md)
 
-[Artigo 205.º — (Apreensão e perda de coisas relacionadas com a prática de crime)](anexo/artigo-0205-2.md)
+[Artigo 199.º — (Aproveitamento de obra contrafeita ou usurpada)](anexo/artigo-0199.md)
 
-[Artigo 206.º — (Regime especial de apreensão e destruição em caso de violação do direito moral)](anexo/artigo-0202.md)
+[Artigo 200.º — (Procedimento criminal)](anexo/artigo-0200.md)
 
-[Artigo 207.º — (Regime das contra-ordenações)](anexo/artigo-0204.md)
+[Artigo 201.º — (Apreensão e perda de coisas relacionadas com a prática de crime)](anexo/artigo-0201.md)
 
-[Artigo 208.º — (Das contra-ordenações)](anexo/artigo-0205.md)
+[Artigo 202.º — (Regime especial em caso de violação de direito moral)](anexo/artigo-0202.md)
 
-[Artigo 209.º — (Competência para o processamento das contra-ordenações e aplicação das coimas)](anexo/artigo-0206.md)
+[Artigo 203.º — (Responsabilidade civil)](anexo/artigo-0203.md)
 
-[Artigo 210.º — (Efeito do recurso)](anexo/artigo-0207.md)
+[Artigo 204.º — (Regime das contra-ordenações)](anexo/artigo-0204.md)
 
-[Artigo 211.º — (Destino do produto das coimas)](anexo/artigo-0208.md)
+[Artigo 205.º — (Das contra-ordenações)](anexo/artigo-0205.md)
 
-[Artigo 212.º — (Providências cautelares)](anexo/artigo-0209.md)
+[Artigo 206.º — (Competência para o processamento das contra-ordenações e aplicação das coimas)](anexo/artigo-0206.md)
 
-[Artigo 213.º — (Identificação ilegítima)](anexo/artigo-0210.md)
+[Artigo 207.º — (Efeito do recurso)](anexo/artigo-0207.md)
 
-[Artigo 214.º — (Indemnização)](anexo/artigo-0211.md)
+[Artigo 208.º — (Destino do produto das coimas)](anexo/artigo-0208.md)
 
-[Artigo 215.º — (Concorrência desleal)](anexo/artigo-0212.md)
+[Artigo 209.º — (Providências cautelares)](anexo/artigo-0209.md)
+
+[Artigo 210.º — (Identificação ilegítima)](anexo/artigo-0210.md)
+
+[Artigo 211.º — (Indemnização)](anexo/artigo-0211.md)
+
+[Artigo 212.º — (Concorrência desleal)](anexo/artigo-0212.md)
 
 ## Título V — Do registo
 
 [Tabela a que se refere o n.º 3 do artigo 75.º](anexo/tabela-a-que-se-refere-o-n-o-3-do-artigo-75-o.md)
 
-[Artigo 216.º — (Regra geral)](anexo/artigo-0213.md)
+[Artigo 213.º — (Regra geral)](anexo/artigo-0213.md)
 
-[Artigo 217.º — (Registo constitutivo)](anexo/artigo-0214.md)
+[Artigo 214.º — (Registo constitutivo)](anexo/artigo-0214.md)
 
-[Artigo 218.º — (Objecto do registo)](anexo/artigo-0215.md)
+[Artigo 215.º — (Objecto do registo)](anexo/artigo-0215.md)
 
-[Artigo 219.º — (Nome literário ou artístico)](anexo/artigo-0216.md)
+[Artigo 216.º — (Nome literário ou artístico)](anexo/artigo-0216.md)
 
-[Artigo 220.º — (Litígios)](anexo/artigo-0217.md)
+[Artigo 217.º — (Litígios)](anexo/artigo-0217.md)
 
 [Assinatura](anexo/assinatura.md)
