@@ -1,0 +1,3 @@
+###### Artigo 13.º — Licença excepcional para o comércio com Estados não partes no protocolo
+
+Em derrogação do disposto no artigo 8.o, no n.o 1 do artigo 9.o, no artigo 10.o e nos n.os 2 e 3 do artigo 11.o, a Comissão pode permitir o comércio, com Estados não partes no protocolo, de substâncias regulamentadas e de produtos que contenham ou sejam fabricados com uma ou mais dessas substâncias, na medida em que se reconheça, em reunião das partes, que o Estado em questão cumpre integralmente o protocolo e apresentou documentação nesse sentido nos termos do artigo 7.o do protocolo. A Comissão delibera nos termos do n.o 2 do artigo 18.o do presente regulamento.

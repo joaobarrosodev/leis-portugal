@@ -1,0 +1,3 @@
+###### Artigo 10.º — Importação de produtos fabricados com substâncias regulamentadas de Estados não partes no protocolo
+
+Em função da decisão das partes, o Conselho, sob proposta da Comissão, adoptará as normas aplicáveis à introdução em livre prática na Comunidade de produtos em cuja produção entrem substâncias regulamentadas, mas que não contenham substâncias que possam ser inequivocamente identificadas como tal, e importados de Estados não partes no protocolo. A identificação desses produtos está sujeita a um parecer técnico periódico fornecido às partes. O Conselho deliberará por maioria qualificada.
