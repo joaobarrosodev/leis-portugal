@@ -118,6 +118,10 @@
 
 [Artigo 46.º — Classificações anteriores](artigo-0046.md)
 
+[Artigo 46.º-A — Arquivos de suporte especial e outros](artigo-0046-a.md)
+
 [Artigo 47.º — Arquivos Salazar e Marcello Caetano e PIDE/DGS e LP](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
