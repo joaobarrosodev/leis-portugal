@@ -7,3 +7,5 @@
 3 - O produtor responde pelos danos causados durante a rodagem, assim como nas operações preparatórias ou complementares da mesma, nos termos em que os comitentes respondem pelos danos causados pelos seus comissários.
 
 4 - É obrigatória a transferência para seguradora da responsabilidade civil do produtor prevista no n.º 3, em termos a definir na portaria referida no n.º 2 do artigo 10.º
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14

@@ -31,3 +31,5 @@ n) Coordenar e regulamentar as relações entre o cinema e os restantes meios de
 o) Apoiar os estabelecimentos técnicos, de forma que possam garantir as necessidades da produção cinematográfica e audiovisual, assegurando padrões de qualidade adequados;
 
 p) Certificar a nacionalidade portuguesa dos filmes que preencham os requisitos exigidos na lei.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14

@@ -21,3 +21,5 @@ h) «Videograma» o registo resultante da fixação em suporte material estável
 2 - Para filmes de formato diferentes do de 35 mm, as metragens mencionadas nas alíneas d) e e) do número anterior devem entender-se como referidas àquelas que assegurem tempos de projecção correspondentes.
 
 3 - Salvo indicação expressa em contrário, as referências do presente diploma a obra ou actividade audiovisual não abrangem as produções dos operadores de televisão.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14

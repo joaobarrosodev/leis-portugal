@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Conceitos gerais](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Filme nacional](artigo-0003.md)
 
 ### Capítulo II — Intervenção do Estado
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 4.º — Atribuições](artigo-0004.md)
 
@@ -21,6 +25,8 @@
 [Artigo 7.º — Instituto Português de Cinema e Cinemateca Portuguesa/Museu do Cinema](artigo-0007.md)
 
 ### Capítulo III — Produção cinematográfica
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 8.º — Produção cinematográfica](artigo-0008.md)
 
@@ -36,11 +42,15 @@
 
 ### Capítulo IV — Estabelecimentos técnicos
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 14.º — Apoio](artigo-0014.md)
 
 [Artigo 15.º — Tiragem de cópias, pistagem do comentário e legendagem de filmes estrangeiros](artigo-0015.md)
 
 ### Capítulo V — Distribuição
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 16.º — Quotas de distribuição](artigo-0016.md)
 
@@ -49,6 +59,8 @@
 [Artigo 18.º — Relações com a exibição](artigo-0018.md)
 
 ### Capítulo VI — Exibição
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 19.º — Licença de distribuição](artigo-0019.md)
 
@@ -64,9 +76,13 @@
 
 ### Capítulo VII — Relações entre o cinema, a televisão e o vídeo
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 25.º — Cinema, televisão e vídeo](artigo-0025.md)
 
 ### Capítulo VIII — Filmes e videogramas publicitários
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 26.º — Regime especial](artigo-0026.md)
 
@@ -74,9 +90,13 @@
 
 ### Capítulo IX — Registo público
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 28.º — Registo público da obra cinematográfica ou audiovisual](artigo-0028.md)
 
 ### Capítulo X — Depósito legal
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 29.º — Âmbito](artigo-0029.md)
 
@@ -88,19 +108,27 @@
 
 ### Capítulo XI — Promoção e divulgação
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 33.º — Prémios](artigo-0033.md)
 
 [Artigo 34.º — Apoio à divulgação](artigo-0034.md)
 
 ### Capítulo XII — Taxa de visionamento
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 35.º — Taxa de visionamento](artigo-0035.md)
 
 ### Capítulo XIII — Disposições de mera ordenação social
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
+
 [Artigo 36.º — Contra-ordenações](artigo-0036.md)
 
 ### Capítulo XIV — Disposições diversas e transitórias
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
 
 [Artigo 37.º — Controlo das bilheteiras](artigo-0037.md)
 

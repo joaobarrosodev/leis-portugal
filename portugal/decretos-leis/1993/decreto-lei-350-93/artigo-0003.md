@@ -7,3 +7,5 @@
 a) A fixação de níveis mínimos de participação de nacionais portugueses no desempenho das tarefas fundamentais das equipas técnica e artística;
 
 b) A possibilidade de extensão da qualificação como filme nacional às obras realizadas em co-produção ou co-participação, desde que a participação técnica e artística nas mesmas de pessoas de nacionalidade portuguesa e de nacionais de outros Estados membros da Comunidade Europeia não seja inferior a 30%.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 15/99 - Diário da República n.º 12/1999, Série I-A de 1999-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1999-193582), em vigor a partir de 1999-02-14
