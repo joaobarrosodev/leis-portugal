@@ -1,6 +1,8 @@
 ### CAPÍTULO I — Firma, sede e objecto
 
-Artigo 1.º - 1 - A sociedade anónima que, por força do Decreto-Lei n.º 435/91, de 8 de Novembro, continua a personalidade jurídica da empresa pública Companhia de Seguros Açoriana, E. P., adopta a denominação de Companhia de Seguros Açoriana, S. A.
+Artigo 1.º - 1 - A sociedade anónima que, por força do Decreto-Lei n.º 435/91, de 8 de Novembro, continua a personalidade jurídica da empresa pública Companhia de Seguros Açoreana, E. P., adopta a denominação de Companhia de Seguros Açoreana, S. A.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 1/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-1992-239975), publicado em 1992-01-31.
 
 2 - A sociedade rege-se pelo Decreto-Lei n.º 435/91, de 8 de Novembro, pelas normas reguladoras das sociedades anónimas, pelas normas especiais cuja aplicação decorra do objecto da sociedade e pelos presentes estatutos.
 
