@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-12-17 | Decreto-Lei n.º 398/98 |
 | 1999-07-31 | Lei n.º 100/99 |
 | 2001-01-01 | Declaração de Rectificação n.º 8/2001 e mais 1 ato |
+| 2001-07-05 | Lei n.º 15/2001 |

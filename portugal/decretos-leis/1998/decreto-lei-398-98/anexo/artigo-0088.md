@@ -8,6 +8,8 @@ b) Recusa de exibição da contabilidade e demais documentos legalmente exigidos
 
 c) Existência de diversas contabilidades ou grupos de livros com o propósito de simulação da realidade perante a administração tributária e erros e inexactidões na contabilidade das operações não supridos no prazo legal.
 
-d) Existência de manifesta discrepância entre o valor declarado e o valor de mercado de bens ou serviços, bem como de factos concretamente identificados através dos quais seja patenteada uma capacidade contributiva significativamente menor do que a declarada.
+d) Existência de manifesta discrepância entre o valor declarado e o valor de mercado de bens ou serviços, bem como de factos concretamente identificados através dos quais seja patenteada uma capacidade contributiva significativamente maior do que a declarada.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

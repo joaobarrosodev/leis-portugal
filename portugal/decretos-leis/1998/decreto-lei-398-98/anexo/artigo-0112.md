@@ -9,3 +9,5 @@ b) Pelas multas ou coimas vencidas no período do seu mandato, salvo quando prov
 2 - A responsabilidade subsidiária prevista neste artigo é solidária se forem várias as pessoas a praticar os actos ou omissões culposos de que resulte a insuficiência do património das entidades em causa.
 
 3 - Quem colaborar dolosamente na prática de infracção tributária é solidariamente responsável pelo pagamento das multas e coimas aplicadas ao agente principal da infracção.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

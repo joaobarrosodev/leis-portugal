@@ -7,3 +7,7 @@
 3 - Em caso de ter sido efectuado reporte de prejuízos, o prazo de caducidade é o do exercício desse direito.
 
 4 - O prazo de caducidade conta-se, nos impostos periódicos, a partir do termo do ano em que se verificou o facto tributário e, nos impostos de obrigação única, a partir da data em que o facto tributário ocorreu.
+
+5 - Instaurado o procedimento de inspecção tributária, o direito de liquidar os tributos incluídos no âmbito da inspecção caduca no prazo de seis meses após o termo do prazo fixado para a sua conclusão, sem prejuízo das prorrogações previstas na lei reguladora daquele procedimento, a não ser que antes dessa ocorra a caducidade prevista no prazo geral fixado no n.º 1.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05

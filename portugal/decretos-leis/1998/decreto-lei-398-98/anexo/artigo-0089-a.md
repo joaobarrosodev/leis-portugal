@@ -22,4 +22,6 @@ b) Os bens de que frua no ano em causa o sujeito passivo ou qualquer elemento do
 
 8 - Para a aplicação dos n.os 3 a 4 da tabela, atende-se ao valor médio de mercado, considerando, sempre que exista, o indicado pelas associações dos sectores em causa.
 
+> Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
+
 > Aditado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

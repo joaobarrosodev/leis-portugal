@@ -4,7 +4,7 @@
 
 2 - A fundamentação dos actos tributários pode ser efectuada de forma sumária, devendo sempre conter as disposições legais aplicáveis, a qualificação e quantificação dos factos tributários e as operações de apuramento da matéria tributável e do tributo.
 
-3 - Em caso de existência de operações ou séries de operações sobre bens, direitos ou serviços, ou de operações financeiras, efectuadas entre um sujeito passivo de imposto sobre o rendimento e qualquer outra entidade, sujeita ou não a imposto sobre o rendimento, com a qual aquele esteja em relações especiais, e sempre que haja incumprimento de qualquer obrigação estatuída na lei para essa situação, a determinação da matéria tributável corrigida dos efeitos das relações especiais deve observar os seguintes requisitos:
+3 - Em caso de existência de operações ou séries de operações sobre bens, direitos ou serviços, ou de operações financeiras, efectuadas entre um sujeito passivo de imposto sobre o rendimento e qualquer outra entidade, sujeita ou não a imposto sobre o rendimento, com a qual aquele esteja em situação de relações especiais, e sempre que haja incumprimento de qualquer obrigação estatuída na lei para essa situação, a fundamentação da determinação da matéria tributável corrigida dos efeitos das relações especiais deve observar os seguintes requisitos:
 
 a) Descrição das relações especiais;
 
@@ -19,5 +19,7 @@ d) Quantificação dos respectivos efeitos.
 5 - Em caso de aplicação de métodos indirectos por afastamento dos indicadores objectivos de actividade de base científica a fundamentação deverá também incluir as razões da não aceitação das justificações apresentadas pelo contribuinte nos termos da presente lei.
 
 6 - A eficácia da decisão depende da notificação.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

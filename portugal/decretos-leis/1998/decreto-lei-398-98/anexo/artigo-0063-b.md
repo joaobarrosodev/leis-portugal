@@ -8,9 +8,9 @@ b) Quando o contribuinte usufrua de benefícios fiscais ou de regimes fiscais pr
 
 2 - A administração tributária tem o poder de aceder a todos os documentos bancários, excepto as informações prestadas para justificar o recurso ao crédito, nas situações de recusa de exibição daqueles documentos ou de autorização para a sua consulta:
 
-a) Quando se verificar a impossibilidade de comprovação e quantificação directa e exacta da matéria tributável, nos termos do artigo 88.º da Lei Geral Tributária, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta;
+a) Quando se verificar a impossibilidade de comprovação e quantificação directa e exacta da matéria tributável, nos termos do artigo 88.º, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta;
 
-b) Quando os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A da Lei Geral Tributária;
+b) Quando os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A;
 
 c) Quando existam indícios da prática de crime doloso em matéria tributária, designadamente nos casos de utilização de facturas falsas, e, em geral, nas situações em que existam factos concretamente identificados gravemente indiciadores da falta de veracidade do declarado;
 
@@ -31,5 +31,7 @@ d) Quando seja necessário, para fins fiscais, comprovar a aplicação de subsí
 9 - Os actos praticados ao abrigo da competência prevista no n.º 1 devem ser objecto de comunicação ao Defensor do Contribuinte.
 
 10 - Para os efeitos desta lei, considera-se documento bancário qualquer documento ou registo, independentemente do respectivo suporte, em que se titulem, comprovem ou registem operações praticadas por instituições de crédito ou sociedades financeiras no âmbito da respectiva actividade, incluindo os referentes a operações realizadas mediante utilização de cartões de crédito.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 8/2001 - Diário da República n.º 61/2001, Série I-A de 2001-03-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2001-390238), em vigor a partir de 2001-01-01
 
 > Aditado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, 3º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01, produz efeitos a partir de 2001-01-01

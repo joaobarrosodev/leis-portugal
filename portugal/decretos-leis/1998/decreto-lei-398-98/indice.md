@@ -128,7 +128,7 @@
 
 [Artigo 45.º — Caducidade do direito à liquidação](anexo/artigo-0045.md)
 
-[Artigo 46.º — Suspensão do prazo de caducidade](anexo/artigo-0046.md)
+[Artigo 46.º — Suspensão e interrupção do prazo de caducidade](anexo/artigo-0046.md)
 
 [Artigo 47.º — Fiscalização tributária a solicitação do sujeito passivo](anexo/artigo-0047.md)
 
@@ -298,7 +298,11 @@
 
 ## Título V — Das infracções fiscais
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
+
 ### Capítulo I — Das infracções fiscais
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 106.º — Espécies de infracções](anexo/artigo-0106.md)
 
@@ -325,6 +329,8 @@
 [Artigo 117.º — Redução das coimas](anexo/artigo-0117.md)
 
 ### Capítulo II — Processo das contra-ordenações
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 15/2001 - Diário da República n.º 130/2001, Série I-A de 2001-06-05](https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110), em vigor a partir de 2001-07-05
 
 [Artigo 118.º — Constituição e composição da comissão de infracções fiscais](anexo/artigo-0118.md)
 
