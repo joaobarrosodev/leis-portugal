@@ -1,0 +1,7 @@
+###### Artigo 8º
+
+1. Quando um Estado-membro ou a Comissão considerarem que as normas harmonizadas referidas no nº 1, alínea a), do artigo 7º não obedecem inteiramente aos requisitos constantes do artigo 4º, o Estado-membro ou a Comissão recorrerão ao Comité Permanente instituído pela Directiva 83/189/CEE, a seguir denominado « Comité », expondo as suas razões. O Comité emitirá, com urgência, um parecer.
+
+Perante o parecer do Comité, a Comissão notificará o mais rapidamente possível os Estados-membros sobre se as normas em questão devem ou não ser retiradas, no todo ou em parte, das publicações referidas no nº 1, alínea a), do artigo 7º 2. Após recepção da comunicação referida no nº 2 do artigo 7º, a Comissão consultará o Comité. Perante o parecer deste último, a Comissão notificará o mais rapidamente possível os Estados-membros sobre se a norma em causa deve ou não beneficiar da presunção de conformidade e, em caso afirmativo, ser desde logo objecto de uma publicação nacional de referência.
+
+Se a Comissão ou um Estado-membro considerar que uma norma nacional deixou de preencher as condições necessárias para beneficiar da presunção de conformidade com os requisitos de protecção referidos no artigo 4º, a Comissão consultará o Comité, que emitirá imediatamente o seu parecer. Perante este parecer, a Comissão notificará o mais rapidamente possível os Estados-membros sobre se a norma em causa deve ou não beneficiar da presunção de conformidade e, neste caso, ser retirada, no todo ou em parte, das publicações referidas no nº 2 do artigo 7º
