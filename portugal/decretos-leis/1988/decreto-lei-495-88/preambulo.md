@@ -27,3 +27,5 @@ No uso da autorização legislativa concedida pela Lei n.º 98/88, de 17 de Agos
 > Alterado pelo/a [Declaração - Diário da República n.º 49/1989, Suplemento n.º 1, Série I de 1989-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao/1989-244913), em vigor a partir de 1989-02-28
 
 > Alterado pelo/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29
+
+> Alterado pelo/a [Decreto-Lei n.º 378/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/378-1998-217320), em vigor a partir de 1998-12-02

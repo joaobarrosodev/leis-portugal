@@ -14,8 +14,10 @@ c) Conceder crédito, excepto às sociedades que sejam por ela dominadas nos ter
 
 4 - As SGPS e as sociedades em que estas detenham participações previstas no n.º 2 do artigo 1.º e nas alíneas b) e c) do n.º 3 do artigo 3.º, deverão mencionar, de modo individualizado, nos documentos de prestação de contas, os contratos celebrados ao abrigo da alínea c) do n.º 1 e as respectivas posições credoras ou devedoras no fim do ano civil a que os mesmos documentos respeitam.
 
-5 - O prazo previsto na parte final da alínea b) do n.º 1 é alargado para a data correspondente ao fim do segundo exercício seguinte ao da realização de alienação ou oneração, quando se trate de alienação ou oneração de participação cujo valor de alienação não seja inferior a 1 milhão de contos.
+5 - O prazo previsto na parte final da alínea b) do n.º 1 é alargado para a data correspondente ao fim do segundo exercício seguinte ao da realização da alienação, quando se trate de participação cujo valor de alienação não seja inferior a 1 milhão de contos.
 
 6 - O valor de aquisição inscrito no balanço das SGPS relativo aos bens imóveis destinados à instalação de sociedades em que possuam as participações previstas no n.º 2 do artigo 1.º não pode exceder 25% do capital próprio das SGPS.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 378/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/378-1998-217320), em vigor a partir de 1998-12-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29

@@ -4,12 +4,8 @@
 
 2 - As sociedades referidas no n.º 1 podem manter as suas actuais firmas, desde que indiquem nos actos externos a menção «sociedade gestora de participações sociais» ou a abreviatura «SGPS».
 
-3 - No prazo de 180 dias subsequente à entrada em vigor deste diploma, as sociedades de controlo enviarão à Inspecção-Geral de Finanças:
+3 - (Revogado).
 
-a) Certidões dos respectivos contratos em vigor à data do envio;
-
-b) Certidões do registo da constituição da sociedade;
-
-c) Certidões do registo da designação dos membros dos seus órgãos de administração e de fiscalização.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 378/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/378-1998-217320), em vigor a partir de 1994-12-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29

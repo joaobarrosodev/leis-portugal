@@ -6,7 +6,7 @@
 
 3 - Com excepção do disposto na parte final do n.º 2 do artigo 1.º, as SGPS só podem adquirir e deter acções ou quotas correspondentes a menos de 10% do capital com direito de voto da sociedade participada nos seguintes casos:
 
-a) Até ao montante de 25% do valor total das participações incluídas nos investimentos financeiros constantes do último balanço aprovado, não contando para esse montante as participações subsumíveis às alíneas seguintes;
+a) Até ao montante de 30% do valor total das participações iguais ou superiores a 10% do capital social com direito de voto das sociedades participadas, incluídas nos investimentos financeiros constantes do último balanço aprovado;
 
 b) Quando o valor de aquisição de cada participação não seja inferior a 1 milhão de contos, de acordo com o último balanço aprovado;
 
@@ -14,10 +14,12 @@ c) Quando a aquisição das participações resulte de fusão ou de cisão da so
 
 d) Quando a participação ocorra em sociedade com a qual a SGPS tenha celebrado contrato de subordinação.
 
-4 - No ano civil em que uma SGPS for constituída, a percentagem de 25% referida na alínea a) do número anterior será reportada ao balanço desse exercício.
+4 - No ano civil em que uma SGPS for constituída, a percentagem de 30% referida na alínea a) do número anterior é reportada ao balanço desse exercício.
 
-5 - A ultrapassagem, por qualquer motivo, do limite estabelecido na alínea a) do n.º 3 deverá ser regularizada no prazo de seis meses a contar da sua verificação.
+5 - Sem prejuízo da sanção prevista no n.º 1 do artigo 13.º, a ultrapassagem, por qualquer motivo, do limite estabelecido na alínea a) do n.º 3 deve ser regularizada no prazo de seis meses a contar da sua verificação.
 
 6 - Em casos excepcionais, o Ministro das Finanças, a requerimento da SGPS interessada, poderá, mediante despacho fundamentado, prorrogar o prazo estabelecido no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 378/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/378-1998-217320), em vigor a partir de 1998-12-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 318/94 - Diário da República n.º 296/1994, Série I-A de 1994-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-1994-575291), em vigor a partir de 1994-12-29
