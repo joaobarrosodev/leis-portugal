@@ -1,0 +1,7 @@
+###### Artigo 35.º — (Controlo e estatística)
+
+Até ao dia 15 de cada mês cada universidade ou estabelecimento de ensino superior remeterá à Direcção-Geral do Ensino Superior os seguintes documentos referentes às equivalências reguladas pelos capítulos II, III e IV, e à apreciação regulada pelo capítulo VI:
+
+a) Cópia dos requerimentos apresentados no mês anterior;
+
+b) Cópia dos termos (n.º 1 do artigo 34.º) lavrados no mês anterior, tendo apensas cópias das actas das deliberações.
