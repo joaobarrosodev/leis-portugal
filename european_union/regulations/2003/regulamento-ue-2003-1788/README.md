@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-10-21 | Regulamento (CE) n.° 1788/2003 do Conselho, de 29 de Setembro de 2003 |
 | 2004-04-01 | REGULAMENTO (CE) N. o 2217/2004 |
+| 2004-05-01 | Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia |

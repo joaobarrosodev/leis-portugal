@@ -90,20 +90,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0002)) JO L 90 de 1.4.1984, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0002)) JO L 90 de 1.4.1984, p. 10.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0003)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2028/2002 (JO L 313 de 16.11.2002, p. 3).
+> ([^3^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0003)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2028/2002 (JO L 313 de 16.11.2002, p. 3).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 73.
+> ([^4^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 73.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0005)) JO L 244 de 29.9.2000, p. 27.
+> ([^5^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0005)) JO L 244 de 29.9.2000, p. 27.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^6^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103.
+> ([^7^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0008)) Ver página 1 do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0008)) Ver página 1 do presente Jornal Oficial.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 48.
+> ([^9^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 48.

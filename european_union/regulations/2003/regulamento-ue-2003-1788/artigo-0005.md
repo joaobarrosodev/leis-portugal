@@ -6,7 +6,7 @@ a) «Leite»: o produto proveniente da ordenha de uma ou mais vacas;
 
 b) «Outros produtos lácteos»: quaisquer produtos lácteos, à excepção do leite, nomeadamente leite em pó desnatado, nata, manteiga, iogurte e queijo; quando pertinente, estes produtos serão convertidos em equivalente-leite, mediante a aplicação de coeficientes a determinar nos termos do n.º 2 do artigo 23.º;
 
-c) «Produtor»: o agricultor definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum institui determinados regimes de apoi aos agricultores ([^8^](http://publications.europa.eu/resource/cellar/1c225dbd-5ad3-4f1e-9b8a-ac5037d67b7b.0010.03/DOC_1#E0008)), cuja exploração se situe no território geográfico de um Estado-Membro e que produza e comercialize leite ou pretenda vir a fazê-lo no futuro imediato;
+c) «Produtor»: o agricultor definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum institui determinados regimes de apoi aos agricultores ([^8^](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#E0008)), cuja exploração se situe no território geográfico de um Estado-Membro e que produza e comercialize leite ou pretenda vir a fazê-lo no futuro imediato;
 
 d) «Exploração»: a exploração definida na alínea b) do artigo 2.º do Regulamento (CE) n.º 1782/2003;
 

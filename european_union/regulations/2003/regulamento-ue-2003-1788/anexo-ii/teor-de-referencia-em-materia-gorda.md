@@ -4,9 +4,13 @@ Estado-Membro Teor de referência em matéria gorda (g/kg)
 
 Bélgica 36,91
 
+República Checa 42,10
+
 Dinamarca 43,68
 
 Alemanha 40,11
+
+Estónia 43,10
 
 Grécia 36,10
 
@@ -18,13 +22,27 @@ Irlanda 35,81
 
 Itália 36,88
 
+Chipre 34,60
+
+Letónia 40,70
+
+Lituânia 39,90
+
 Luxemburgo 39,17
+
+Hungria 38,50
 
 Países Baixos 42,36
 
 Áustria 40,30
 
+Polónia 39,00
+
 Portugal 37,30
+
+Eslovénia 41,30
+
+Eslováquia 37,10
 
 Finlândia 43,40
 
