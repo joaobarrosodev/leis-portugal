@@ -54,7 +54,9 @@ e) Cooperar a nível internacional com as entidades com intervenção na seguran
 
 f) Promover a divulgação junto dos portugueses residentes no estrangeiro das medidas de segurança rodoviária que se revistam de interesse nas suas deslocações a Portugal;
 
-4 - O Conselho poderá convidar para nele tomarem assento outras entidades cuja participação julgue conveniente no desenvolvimento dos trabalhos, nomeadamente a Associação Nacional de Municípios, a Associação Nacional de Seguradoras, a Prevenção Rodoviária Portuguesa, o Automóvel Clube de Portugal, a Liga dos Bombeiros Portugueses e a Brisa.
+4 - O Conselho poderá convidar para nele tomarem assento outras entidades cuja participação julgue conveniente no desenvolvimento dos trabalhos, nomeadamente a Associação Nacional de Municípios, a Associação Nacional de Seguradoras, a Prevenção Rodoviária Portuguesa, o Automóvel Clube de Portugal, a Liga dos Bombeiros Portugueses, a BRISA e o Centro Rodoviário Português.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 151/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/151-2001-621509), publicado em 2001-10-11.
 
 5 - Sempre que o considere necessário, o Conselho poderá constituir grupos de trabalho para o adequado desempenho das suas competências.
 
