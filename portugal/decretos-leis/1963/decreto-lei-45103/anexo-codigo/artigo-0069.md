@@ -1,3 +1,7 @@
 ###### Artigo 69.º
 
-O director de finanças poderá autorizar o funcionamento de mais de uma comissão nos concelhos ou bairros onde o elevado número de contribuintes o justifique, devendo, neste caso, designar o presidente e o delegado da Fazenda Nacional para cada comissão e providenciar por que a distribuição do serviço se faça preferentemente com base em ramos de actividade.
+A fixação dos lucros tributáveis deverá ficar concluída até 30 de Junho e 28 de Fevereiro de cada ano, respectivamente para os contribuintes dos grupos B e C.
+
+§ único. No caso de cessação do exercício da actividade, o chefe da repartição de finanças deverá proceder à fixação dos lucros tributáveis no prazo de noventa dias, contados da data da apresentação das declarações, notificando-se seguidamente os contribuintes das respectivas decisões.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 408-A/75 - Diário do Governo n.º 179/1975, 2º Suplemento, Série I de 1975-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-a-1975-321292), em vigor a partir de 1975-08-06.

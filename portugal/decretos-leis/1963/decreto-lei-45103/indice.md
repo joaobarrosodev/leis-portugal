@@ -204,7 +204,7 @@
 
 [Artigo 71.º](anexo-codigo/artigo-0071.md)
 
-[Artigo 72.º — O director-geral das Contribuições e Impostos poderá autorizar o funcionamento de mais de uma comissão distrital de reclamação quando o elevado número de reclamantes o justifique, devendo, neste caso, observar o disposto na segunda parte do artigo 69.º](anexo-codigo/artigo-0072.md)
+[Artigo 72.º](anexo-codigo/artigo-0072.md)
 
 [Artigo 73.º](anexo-codigo/artigo-0073.md)
 

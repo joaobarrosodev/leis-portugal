@@ -1,11 +1,7 @@
 ###### Artigo 78.º
 
-As deliberações das comissões serão tomadas por maioria, tendo o respectivo presidente voto de qualidade no caso de empate.
+O lucro tributável fixado pelo chefe da repartição de finanças ou pela comissão distrital de revisão não é susceptível de reclamação nem de impugnação, nos termos do Código de Processo das Contribuições e Impostos, salvo se tiver havido preterição de formalidades legais, caso em que os contribuintes poderão recorrer para o tribunal de 1.ª instância das contribuições e impostos.
 
-§ 1.º Os delegados dos contribuintes intervirão apenas nas deliberações relativas ao ramo de comércio ou indústria que representem.
+§ único. O recurso não tem efeito suspensivo e deverá ser interposto dentro do prazo de um ano a contar da data da decisão.
 
-Tratando-se de estabelecimentos mistos, intervirá o delegado que representar o ramo exercido em mais larga escala.
-
-§ 2.º A falta de comparência dos delegados dos contribuintes, quando devidamente notificados, não invalidará o funcionamento nem as deliberações das comissões.
-
-§ 3.º Das reuniões lavrar-se-ão actas avulsas, que conterão as deliberações tomadas e os respectivos fundamentos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 408-A/75 - Diário do Governo n.º 179/1975, 2º Suplemento, Série I de 1975-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-a-1975-321292), em vigor a partir de 1975-08-06.
