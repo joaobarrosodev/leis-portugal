@@ -45,3 +45,5 @@
 [Artigo 17.º — Regime transitório](artigo-0017.md)
 
 [Artigo 18.º — Revogações](artigo-0018.md)
+
+[Assinatura](assinatura.md)
