@@ -37,3 +37,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-04-15 | Rectificação n.º 2/95 |
 | 1995-08-10 | Decreto-Lei n.º 204/95 |
 | 1995-11-25 | Decreto-Lei n.º 307/95 |
+| 1996-01-02 | Lei n.º 92-A/95 |
