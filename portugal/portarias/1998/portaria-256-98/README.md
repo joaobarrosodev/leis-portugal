@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-04-24 | Portaria n.º 256/98 |
+| 1998-06-30 | Declaração de Rectificação n.º 11-J/98 |
