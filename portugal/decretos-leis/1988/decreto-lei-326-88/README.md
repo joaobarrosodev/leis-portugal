@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-09-23 | Decreto-Lei n.º 326/88 |
+| 1999-05-26 | leis-portugal (ato por identificar) |
