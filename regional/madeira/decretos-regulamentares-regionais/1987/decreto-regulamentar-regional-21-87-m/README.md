@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-09-05 | Decreto Regulamentar Regional n.º 21/87/M |
+| 1995-12-20 | Decreto Regulamentar Regional n.º 23/95/M |

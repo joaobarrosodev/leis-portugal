@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Vigência](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Regulamento das Actividades Industriais, Comerciais e de Serviços Integradas no Âmbito Institucional da Zona Franca da Madeira.
 
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
