@@ -1,5 +1,5 @@
-###### Artigo 2.º — Definição do serviço de importação, armazenagem e tratamento do gás natural liquefeito, transporte e distribuição de gás natural e dos seus gases de substituição
+###### Artigo 2.º — Definição e forma de exercício
 
-1 - As actividades de armazenagem e tratamento de GNL, transporte e distribuição de GN e dos seus gases de substituição são exercidas em regime de serviço público.
+As actividades abrangidas pelo presente diploma são exercidas, em regime de serviço público e de exclusivo, por empresas legalmente constituídas e para o efeito vocacionadas, mediante concessão.
 
-2 - As actividades referidas no número anterior são exercidas por empresas legalmente constituídas e para o efeito vocacionadas, mediante concessão, em regime de exclusivo, precedida por concurso público.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 274-A/93 - Diário da República n.º 181/1993, 2º Suplemento, Série I-A de 1993-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-a-1993-217371), em vigor a partir de 1993-08-05

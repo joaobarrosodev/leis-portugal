@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Definição do serviço de importação, armazenagem e tratamento do gás natural liquefeito, transporte e distribuição de gás natural e dos seus gases de substituição](artigo-0002.md)
+[Artigo 2.º — Definição e forma de exercício](artigo-0002.md)
 
 ### Capítulo II — Regime da concessão
 
@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Construção, manutenção e reparação das instalações, gasodutos e redes de distribuição](artigo-0005.md)
 
-[Artigo 6.º — Concurso para a atribuição da concesão](artigo-0006.md)
+[Artigo 6.º — Concurso público e ajuste directo](artigo-0006.md)
 
 [Artigo 7.º — Duração da concessão](artigo-0007.md)
 
