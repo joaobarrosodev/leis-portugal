@@ -1,0 +1,13 @@
+###### Artigo 195.º
+
+1. Os directores de 1.ª e 2.ª classes existentes à data da entrada em vigor do presente decreto poderão ocupar qualquer dos cargos estabelecidos na presente orgânica para aquela categoria de funcionários.
+
+2. Enquanto não houver directores de 1.ª e 2.ª classes licenciados em Economia e/ou Finanças ou promovidos a estas categorias a partir de director de 3.ª classe do quadro do pessoal administrativo, poderão os actuais directores de 1.ª e 2.ª classes que hajam ascendido ou venham a ascender, no prazo de dois anos, a estas categorias por via de promoção dos quadros privativos, desempenhar os cargos que, por virtude da presente orgânica, deveriam ser preenchidos por aqueles.
+
+3. Enquanto não houver possibilidade do preenchimento integral dos lugares de director de 3.ª classe do quadro do pessoal administrativo por promoção de funcionários de grau imediatamente inferior na respectiva carreira, poderão os actuais directores de 3.ª classe que hajam transitado para lugares do quadro do pessoal de exploração, se o desejarem, ser transferidos para o quadro do pessoal administrativo.
+
+4. Enquanto se mantiver a situação descrita no número anterior, ao primeiro provimento dos lugares de director de 3.ª classe dos quadros do pessoal administrativo poderão também candidatar-se os funcionários que se encontrarem em condições de se candidatarem ao lugar de director de 3.ª classe do quadro do pessoal de exploração e, bem assim, os primeiros-oficiais administrativos de nomeação ou contratados que satisfaçam as mesmas condições.
+
+5. Enquanto não houver possibilidade do preenchimento integral dos lugares de director de 3.ª classe dos quadros do pessoal de exploração e técnico por promoção de funcionários de categoria imediatamente inferior na respectiva carreira, nos termos das disposições do presente decreto, poderão candidatar-se ao primeiro provimento dos lugares que ficarem vagos os funcionários que à data da entrada em vigor deste diploma se encontravam em condições de promoção a director de 3.ª classe.
+
+6. Os lugares que ficarem vagos nos quadros do pessoal dos C. T. T. U. após a transição dos funcionários e agentes dos mesmos serviços, nos termos das disposições do presente decreto, poderão ser preenchidos por livre escolha do Ministro do Ultramar ou dos Governadores das províncias ultramarinas, sob proposta do conselho de administração dos C. T. T. U. da respectiva província, de entre funcionários de categoria imediatamente inferior, por despacho simplesmente anotado pelo Tribunal de Contas ou pelo Tribunal Administrativo, conforme os casos, com dispensa de concurso, tempo de serviço na categoria, habilitações literárias e quaisquer outras formalidades.

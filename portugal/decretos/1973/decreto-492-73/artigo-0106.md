@@ -1,0 +1,7 @@
+###### Artigo 106.º
+
+1. Os tesoureiros, fiéis de depósito de materiais, chefes de estação de 1.ª e 2.ª classes e chefes das secções especiais de vales são considerados exactores e obrigados a prestar caução por meio de depósito em dinheiro, títulos de dívida pública, hipoteca ou seguro, ou ainda a requerimento dos interessados, por descontos mensais sucessivos e ininterruptos nos seus vencimentos, de montante correspondente a 10% desses vencimentos, até perfazerem a importância total da caução.
+
+2. Nas estações centrais dos serviços dos C. T. T. U., sempre que pelo conselho de administração seja reconhecida essa necessidade, as funções de exactor poderão ser cometidas a funcionários com a categoria de primeiro-oficial de exploração, aos quais incumbirá a arrecadação e entrega de todas as receitas, podendo nas províncias de governo simples ser essas funções cometidas a funcionários com a categoria de segundo-oficial de exploração.
+
+3. As cauções dos exactores das estações centrais e de 1.ª e 2.ª classes, bem como das secções especiais de vales, serão prestadas por descontos mensais sucessivos e ininterruptos nos respectivos vencimentos, os quais começarão obrigatoriamente a partir do mês em que se iniciem as funções, salvo se o interessado requerer e pagar ou prestar a caução integral por qualquer das outras formas previstas no n.º 1 até à data em que tenha de entrar no exercício das respectivas funções.

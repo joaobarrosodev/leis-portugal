@@ -1,0 +1,3 @@
+###### Artigo 37.º
+
+Os capitães ou mestres de navios ou embarcações e os comandantes das aeronaves nacionais de qualquer espécie são obrigados a transportar, nas condições já estabelecidas ou a estabelecer, as malas do correio e encomendas postais que lhes forem confiadas nos portos e aeroportos portugueses de partida, escala ou arribada e a entregá-las no seu destino imediatamente após a visita alfandegária, não sendo permitida a saída das embarcações ou aeronaves pelas autoridades competentes, sem o cumprimento das formalidades de natureza postal legalmente aplicáveis e sendo os mesmos capitães ou mestres e comandantes e, bem assim, os donos, agentes ou consignatários dos navios e aeronaves responsáveis pelas infracções dos regulamentos postais cometidos a bordo.

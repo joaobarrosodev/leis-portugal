@@ -1,0 +1,5 @@
+###### Artigo 71.º
+
+1. Os proprietários ou locatários de terrenos ou edifícios que, depois de avisados, impedirem ou embaraçarem a colocação, reparação ou desmontagem dos receptáculos postais ou de linhas, cabos e outros equipamentos de telecomunicações dos C. T. T. U. ou declaradas de utilidade pública, ou se opuserem aos respectivos estudos, serão punidos como agentes do crime de desobediência qualificada.
+
+2. Os proprietários dos terrenos onde estejam estabelecidas linhas de telecomunicações pertencentes aos C. T. T. U. ou declaradas de utilidade pública e, ainda, os proprietários dos terrenos confinantes com quaisquer vias de comunicação ao longo das quais estejam estabelecidas as mesmas linhas, que consentirem ou conservarem neles plantações ou que, sem observância da formalidade estabelecida na última parte do n.º 3 do artigo 43.º, neles efectuem construções que possam prejudicar aquelas linhas ou a sua exploração e que, intimados, não destruírem as mesmas plantações ou construções, serão processados pelo crime de desobediência qualificada, podendo os C. T. T. U. mandá-las destruir.

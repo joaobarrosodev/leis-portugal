@@ -1,0 +1,3 @@
+###### Artigo 39.º
+
+As patentes de paquete são conferidas pelos directores provinciais ou chefes de repartição provincial dos C. T. T. U., em face de requerimento em que se declare, além dos nomes dos navios e portos de escala, que as autoridades de bordo se sujeitam a todas as prescrições dos regulamentos postais e se obrigam a pôr à disposição do correio o espaço conveniente e apropriado para a arrecadação dos volumes postais e a manipulação, em viagem, das correspondências, quando for necessário, e a reservar, nas condições que forem estabelecidas, transporte e acomodações em 1.ª ou 2.ª classe, conforme a categoria, aos funcionários encarregados do serviço postal a bordo.

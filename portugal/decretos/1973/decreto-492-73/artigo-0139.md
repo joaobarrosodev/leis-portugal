@@ -1,0 +1,7 @@
+###### Artigo 139.º
+
+1. Quando nas províncias de governo simples não existirem funcionários dos C. T. T. U. que reúnam as condições para provimento de lugares de categoria superior à letra Q dos respectivos quadros, ou quando as circunstâncias o recomendarem, poderá o Ministro do Ultramar, sob proposta fundamentada do conselho de administração e parecer favorável do Governador da província em causa, determinar que os lugares vagos sejam preenchidos em comissão de serviço, com a duração de dois anos, por funcionários dos quadros de Angola e Moçambique que possuam as correspondentes categorias.
+
+2. A comissão de serviço referida no número anterior é obrigatória e poderá ser objecto de uma única renovação, por um ano, finda a qual o funcionário regressará ao seu quadro de origem ou, desejando-o, será transferido para o quadro da província em que se encontre a prestar serviço.
+
+3. Enquanto se mantiverem em comissão de serviço, os funcionários a que se refere o presente artigo perceberão todas as remunerações certas a que tinham direito em Angola ou Moçambique e um subsídio diário cujo montante será fixado no despacho que determinar a comissão, cabendo à província em que a comissão se efectuar o abono das remunerações normais que nela estejam fixadas para o lugar desempenhado e do subsídio diário que for fixado, e à província a cujo quadro o funcionário pertença o abono da diferença que se verificar.
