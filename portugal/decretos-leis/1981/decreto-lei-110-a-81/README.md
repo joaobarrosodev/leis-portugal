@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1981-08-29 | Decreto-Lei n.º 245/81 |
 | 1982-01-25 | Decreto-Lei n.º 15-B/82 |
 | 1983-06-22 | Decreto-Lei n.º 269/83 |
+| 1984-02-25 | Decreto-Lei n.º 57-C/84 |

@@ -8,8 +8,10 @@ a) Em casos especiais regulados em diploma próprio;
 
 b) Quando se trate de motoristas, telefonistas e outro pessoal auxiliar que seja indispensável manter ao serviço;
 
-c) Quando se trate de pessoal administrativo e auxiliar que preste serviço nos gabinetes dos membros do Governo e de pessoal da Presidência da República destacado para, normal ou eventualmente, prestar apoio ao Gabinete do Presidente da República.
+c) Quando se trate de pessoal administrativo e auxiliar que preste serviço nos gabinetes dos membros do Governo e de pessoal da Presidência da República, destacado para, normal ou eventualmente, prestar apoio ao Gabinete do Presidente da República.
 
 d) Em circunstâncias excepcionais e delimitadas no tempo, mediante autorização do membro do Governo competente ou, quando não for possível, mediante confirmação da mesma entidade, a proferir nos dez dias posteriores à ocorrência.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 57-C/84 - Diário da República n.º 43/1984, 1º Suplemento, Série I de 1984-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-c-1984-667523), em vigor a partir de 1984-02-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 15-B/82 - Diário da República n.º 16/1982, 1º Suplemento, Série I de 1982-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-b-1982-681662), em vigor a partir de 1982-01-25
