@@ -1,4 +1,4 @@
-### 5. Vigilância de outros animais
+### 6. Vigilância de outros animais
 
 Para além dos programas de vigilância descritos nos pontos 2, 3 e 4, os Estados-Membros podem, a título facultativo, proceder a uma vigilância de outros animais, designadamente:
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-05-31 | Regulamento (CE) n.° 999/2001 do Parlamento Europeu e do Conselho, de 22 de Maio de 2001 |
 | 2005-01-01 | REGULAMENTO (CE) N. o 1248/2001 e mais 17 atos |
+| 2005-02-11 | REGULAMENTO (CE) N. o 36/2005 e mais 1 ato |
