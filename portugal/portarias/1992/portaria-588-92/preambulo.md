@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Carnota, município de Alenquer, com uma área de 1803 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Carnota, município de Alenquer, com a área de 1697,5895 ha.
+
+> Alterado pelo/a [Portaria n.º 916/97](https://diariodarepublica.pt/dr/detalhe/portaria/916-1997-650105), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 916/97](https://diariodarepublica.pt/dr/detalhe/portaria/916-1997-650105), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores da Freguesia de Carnota (registo na Direcção-Geral das Florestas n.º 3.994.91), com sede em Carnota, Alenquer, a zona de caça associativa da freguesia de Carnota (processo n.º 929 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Maio de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/06/146b00/30483049.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48484849.pdf)
