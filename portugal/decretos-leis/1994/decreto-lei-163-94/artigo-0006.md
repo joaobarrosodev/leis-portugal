@@ -6,4 +6,6 @@ a) Subscrição, aquisição ou alienação de quaisquer valores mobiliários, u
 
 b) Aquisição, oneração ou alienação de direitos reais sobre bens imóveis, metais preciosos e mercadorias transacionadas em bolsas de valores;
 
-c) Celebração de contratos de opções, futuros e de outros instrumentos financeiros derivados, bem como de instrumentos do mercado monetário e cambial, para cobertura de riscos de câmbio, de taxa de juro ou outros riscos financeiros, das carteiras por elas geridas.
+c) Celebração de contratos de opções, futuros e de outros instrumentos financeiros derivados, bem como a utilização de instrumentos do mercado monetário e cambial.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 17/97 - Diário da República n.º 17/1997, Série I-A de 1997-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-1997-581625), em vigor a partir de 1997-01-26
