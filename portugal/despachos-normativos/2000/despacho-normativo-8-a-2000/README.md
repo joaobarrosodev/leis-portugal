@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-02-02 | Despacho Normativo n.º 8-A/2000 |
+| 2000-12-26 | Despacho Normativo n.º 41/2000 e mais 1 ato |
