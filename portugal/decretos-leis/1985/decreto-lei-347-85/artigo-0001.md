@@ -4,6 +4,8 @@
 
 2 - Para efeitos do disposto no número anterior, as operações tributáveis considerar-se-ão localizadas no continente ou nas Regiões Autónomas dos Açores e da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
 
-3 - Não obstante o disposto no n.º 2, as prestações de serviços de transporte serão consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efectuadas.
+3 - Não obstante o disposto no n.º 2, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa serão consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efectuadas.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 166/94 - Diário da República n.º 133/1994, Série I-A de 1994-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1994-302276), em vigor a partir de 1994-06-14
 
 > Alterado pelo/a Artigo 41.º do/a [Lei n.º 2/92 - Diário da República n.º 57/1992, 1º Suplemento, Série I-A de 1992-03-09](https://diariodarepublica.pt/dr/detalhe/lei/2-1992-626237), em vigor a partir de 1992-03-14
