@@ -8,7 +8,7 @@
 
 [Artigo 2.º — (Decisões)](artigo-0002.md)
 
-[Artigo 3.º — (Publicação das decisões)](artigo-0003.md)
+[Artigo 3.º — Publicação das decisões](artigo-0003.md)
 
 [Artigo 4.º — (Coadjuvação de outros tribunais e autoridades)](artigo-0004.md)
 
@@ -22,19 +22,19 @@
 
 [Artigo 7.º — (Competência relativa ao Presidente da República)](artigo-0007.md)
 
-[Artigo 8.º — (Competência relativa a processos eleitorais)](artigo-0008.md)
+[Artigo 8.º — Competência relativa a processos eleitorais](artigo-0008.md)
 
-[Artigo 9.º — (Competência relativa a partidos políticos, coligações e frentes)](artigo-0009.md)
+[Artigo 9.º — Competência relativa a partidos políticos, coligações e frentes](artigo-0009.md)
 
 [Artigo 10.º — (Competência relativa a organizações que perfilhem a ideologia fascista)](artigo-0010.md)
 
-[Artigo 11.º — (Competência relativa a consultas directas a nível local)](artigo-0011.md)
+[Artigo 11.º — Competência relativa a referendos e a consultas directas a nível local](artigo-0011.md)
 
 ### Capítulo II — Organização
 
 #### Secção I — Composição e constituição do Tribunal
 
-[Artigo 12.º — (Composição)](artigo-0012.md)
+[Artigo 12.º — Composição](artigo-0012.md)
 
 [Artigo 13.º — (Requisitos de elegibilidade)](artigo-0013.md)
 
@@ -46,9 +46,9 @@
 
 [Artigo 17.º — (Reunião para cooptação)](artigo-0017.md)
 
-[Artigo 18.º — (Relação nominal dos indigitados)](artigo-0018.md)
+[Artigo 18.º — Relação nominal dos indigitados](artigo-0018.md)
 
-[Artigo 19.º — (Votação e designação)](artigo-0019.md)
+[Artigo 19.º — Votação e designação](artigo-0019.md)
 
 [Artigo 20.º — (Posse e juramento)](artigo-0020.md)
 
@@ -59,6 +59,8 @@
 [Artigo 22.º — (Independência e inamovibilidade)](artigo-0022.md)
 
 [Artigo 23.º — (Cessação de funções)](artigo-0023.md)
+
+[Artigo 23.º-A — Regime de previdência e aposentação](artigo-0023-a.md)
 
 [Artigo 24.º — (Irresponsabilidade)](artigo-0024.md)
 
@@ -74,13 +76,15 @@
 
 [Artigo 30.º — (Direitos, categorias, vencimentos e regalias)](artigo-0030.md)
 
+[Artigo 30.º-A — Trajo profissional](artigo-0030-a.md)
+
 [Artigo 31.º — (Abonos complementares)](artigo-0031.md)
 
-[Artigo 32.º — (Ajudas de custo)](artigo-0032.md)
+[Artigo 32.º — Ajudas de custo](artigo-0032.md)
 
 [Artigo 33.º — (Passaporte)](artigo-0033.md)
 
-[Artigo 34.º — (Distribuição de publicações oficiais)](artigo-0034.md)
+[Artigo 34.º — Distribuição de publicações oficiais](artigo-0034.md)
 
 [Artigo 35.º — (Estabilidade de emprego)](artigo-0035.md)
 
@@ -98,7 +102,7 @@
 
 #### Secção I — Funcionamento do Tribunal
 
-[Artigo 40.º — (Sessões)](artigo-0040.md)
+[Artigo 40.º — Sessões](artigo-0040.md)
 
 [Artigo 41.º — (Secções)](artigo-0041.md)
 
@@ -146,13 +150,13 @@
 
 #### Secção II — Processos de fiscalização preventiva
 
-[Artigo 57.º — (Prazos para apresentação e recebimento)](artigo-0057.md)
+[Artigo 57.º — Prazos para apresentação e recebimento](artigo-0057.md)
 
-[Artigo 58.º — (Distribuição)](artigo-0058.md)
+[Artigo 58.º — Distribuição](artigo-0058.md)
 
-[Artigo 59.º — (Formação da decisão)](artigo-0059.md)
+[Artigo 59.º — Formação da decisão](artigo-0059.md)
 
-[Artigo 60.º — (Processo de urgência)](artigo-0060.md)
+[Artigo 60.º — Processo de urgência](artigo-0060.md)
 
 [Artigo 61.º — (Efeitos da decisão)](artigo-0061.md)
 
@@ -164,7 +168,9 @@
 
 [Artigo 64.º — (Pedidos com objecto idêntico)](artigo-0064.md)
 
-[Artigo 65.º — (Decisão)](artigo-0065.md)
+[Artigo 64.º-A — Requisição de elementos](artigo-0064-a.md)
+
+[Artigo 65.º — Formação de decisão](artigo-0065.md)
 
 [Artigo 66.º — (Efeitos da declaração)](artigo-0066.md)
 
@@ -178,37 +184,51 @@
 
 [Artigo 69.º — (Legislação aplicável)](artigo-0069.md)
 
-[Artigo 70.º — (Decisões de que pode recorrer-se)](artigo-0070.md)
+[Artigo 70.º — Decisões de que pode recorrer-se](artigo-0070.md)
 
-[Artigo 71.º — (Âmbito do recurso)](artigo-0071.md)
+[Artigo 71.º — Âmbito do recurso](artigo-0071.md)
 
-[Artigo 72.º — (Legitimidade para recorrer)](artigo-0072.md)
+[Artigo 72.º — Legitimidade para recorrer](artigo-0072.md)
 
 [Artigo 73.º — (Irrenunciabilidade do direito ao recurso)](artigo-0073.md)
 
-[Artigo 74.º — (Extensão do recurso)](artigo-0074.md)
+[Artigo 74.º — Extensão do recurso](artigo-0074.md)
 
-[Artigo 75.º — (Prazo)](artigo-0075.md)
+[Artigo 75.º — Prazo](artigo-0075.md)
 
-[Artigo 76.º — (Decisão sobre a admissibilidade)](artigo-0076.md)
+[Artigo 75.º-A — Interposição do recurso](artigo-0075-a.md)
 
-[Artigo 77.º — (Reclamação do despacho que indefira a admissão de recurso)](artigo-0077.md)
+[Artigo 76.º — Decido sobre a admissibilidade](artigo-0076.md)
+
+[Artigo 77.º — Reclamação do despacho que indefira a admissão do recurso](artigo-0077.md)
 
 [Artigo 78.º — (Efeitos e regime de subida)](artigo-0078.md)
 
+[Artigo 78.º-A — Não conhecimento do objecto do recurso e julgamento de questões simples](artigo-0078-a.md)
+
+[Artigo 78.º-B — Poderes do relator](artigo-0078-b.md)
+
 [Artigo 79.º — (Alegações)](artigo-0079.md)
 
-[Artigo 80.º — (Efeitos da decisão)](artigo-0080.md)
+[Artigo 79.º-A — Intervenção do plenário](artigo-0079-a.md)
+
+[Artigo 79.º-B — Julgamento do objecto do recurso](artigo-0079-b.md)
+
+[Artigo 79.º-C — Poderes de cognição do Tribunal](artigo-0079-c.md)
+
+[Artigo 79.º-D — Recurso para o plenário](artigo-0079-d.md)
+
+[Artigo 80.º — Efeitos da decisão](artigo-0080.md)
 
 [Artigo 81.º — (Registo de decisões)](artigo-0081.md)
 
 [Artigo 82.º — (Processo aplicável à repetição do julgado)](artigo-0082.md)
 
-[Artigo 83.º — (Patrocínio judiciário)](artigo-0083.md)
+[Artigo 83.º — Patrocínio judiciário](artigo-0083.md)
 
-[Artigo 84.º — (Custas, multa e indemnização)](artigo-0084.md)
+[Artigo 84.º — Custas, multa e indemnização](artigo-0084.md)
 
-[Artigo 85.º — (Assistência judiciária)](artigo-0085.md)
+[Artigo 85.º — Apoio judiciário](artigo-0085.md)
 
 ### Capítulo III — Outros processos
 
@@ -227,6 +247,8 @@
 [Artigo 91.º — (Destituição do cargo de Presidente da República)](artigo-0091.md)
 
 ### Subcapítulo II — Processos eleitorais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057)
 
 #### Secção I — Processo relativo à eleição do Presidente da República
 
@@ -254,44 +276,40 @@
 
 [Artigo 100.º — (Tramitação e julgamento)](artigo-0100.md)
 
-##### Subsecção II — Outros processos eleitorais
+#### Secção II
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
 
 [Artigo 101.º — (Contencioso de apresentação de candidaturas)](artigo-0101.md)
 
 [Artigo 102.º — (Contencioso eleitoral)](artigo-0102.md)
 
-##### Subsecção III — Processos relativos a partidos políticos, coligações e frentes
+[Artigo 102.º-A — Parlamento Europeu](artigo-0102-a.md)
 
-[Artigo 103.º — (Registo e contencioso relativos a partidos, coligações e frentes)](artigo-0103.md)
+[Artigo 102.º-B — Recurso de actos de administração eleitoral](artigo-0102-b.md)
 
-#### Secção IV — Processos relativos a organizações que perfilhem a ideologia fascista
+### Subcapítulo III
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
+
+[Artigo 103.º — Registo e contencioso relativos a partidos, coligações e frentes](artigo-0103.md)
+
+### Subcapítulo IV
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
 
 [Artigo 104.º — (Declaração)](artigo-0104.md)
 
-#### Secção V — Processos relativos à verificação da constitucionalidade e da legalidade de consultas directas aos eleitores
+### Subcapítulo V
 
-[Artigo 105.º — (Remissão)](artigo-0105.md)
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
+
+[Artigo 105.º — Remissão](artigo-0105.md)
 
 ## Título IV — Disposições finais e transitórias
 
-[Artigo 106.º — (Processos pendentes no Conselho da Revolução, na Comissão Constitucional e no Supremo Tribunal Administrativo)](artigo-0106.md)
+[Artigo 110.º-A — Vogais da Comissão Constitucional](artigo-0114.md)
 
-[Artigo 107.º — (Registo de partidos)](artigo-0107.md)
-
-[Artigo 108.º — (Comissão Constitucional)](artigo-0108.md)
-
-[Artigo 109.º — (Primeira designação dos juízes)](artigo-0109.md)
-
-[Artigo 110.º — (Pessoal da Comissão Constitucional)](artigo-0110.md)
-
-[Artigo 111.º — (Biblioteca e arquivo da Comissão Constitucional)](artigo-0111.md)
-
-[Artigo 112.º — (Publicação oficial de acórdãos)](artigo-0115.md)
-
-[Artigo 113.º — (Funcionamento durante o ano de 1982)](artigo-0113.md)
-
-[Artigo 114.º — (Providências orçamentais)](artigo-0114.md)
-
-[Artigo 115.º — (Entrada em vigor)](artigo-0115-2.md)
+[Artigo 112.º — Publicação oficial de acórdãos](artigo-0115.md)
 
 [Assinatura](assinatura.md)

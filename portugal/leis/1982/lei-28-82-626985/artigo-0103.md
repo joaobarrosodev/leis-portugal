@@ -1,4 +1,4 @@
-###### Artigo 103.º — (Registo e contencioso relativos a partidos, coligações e frentes)
+###### Artigo 103.º — Registo e contencioso relativos a partidos, coligações e frentes
 
 1 - Os processos respeitantes ao registo e ao contencioso relativos a partidos políticos e coligações ou frentes de partidos, ainda que constituídas para fins meramente eleitorais, regem-se pela legislação aplicável.
 
@@ -11,3 +11,7 @@ a) Do Supremo Tribunal de Justiça previstas no Decreto-Lei n.º 595/74, de 7 de
 b) Da Comissão Nacional de Eleições previstas no n.º 1 do artigo 22.º da Lei n.º 14/79, de 16 de Maio, no artigo 22.º do Decreto-Lei n.º 267/80, de 8 de Agosto, no n.º 2 do artigo 12.º do Decreto-Lei n.º 318-E/76, de 30 de Abril, e no n.º 2 do artigo 16.º do Decreto-Lei n.º 701-B/76, de 29 de Setembro;
 
 c) Dos tribunais comuns de jurisdição ordinária previstas no artigo 21.º do Decreto-Lei n.º 595/74, de 7 de Novembro.
+
+4 - O Tribunal Constitucional exerce ainda as competências previstas no artigo 22.º-A da Lei n.º 14/79, de 16 de Maio, aditado pela Lei n.º 14-A/85, de 10 de Julho, e no artigo 16.º-A do Decreto-Lei n.º 701-B/76, de 29 de Setembro, aditado pela Lei n.º 14-B/85, de 10 de Julho.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
