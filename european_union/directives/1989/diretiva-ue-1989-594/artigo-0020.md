@@ -1,3 +1,3 @@
-###### Artigo 20º
+###### Artigo 20.º
 
-No anexo da Directiva 78/1027/CEE, na versão linguística grega, no primeiro travessão, «2º grupo: ciências clínicas» do capítulo «B) Matérias específicas», o termo «Cheiroyrgiki» é substituído por «Maieftiki».
+No anexo da Directiva 78/1027/CEE, na versao linguística grega, no primeiro travessao, «2.o grupo: ciências clínicas» do capítulo «B) Matérias específicas», o termo «Χειρουργική» é substituído por «Μαιευτική».

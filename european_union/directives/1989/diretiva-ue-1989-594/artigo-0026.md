@@ -1,7 +1,9 @@
-###### Artigo 26º
+###### Artigo 26.º
 
-O artigo 8º da Directiva 80/155/CEE, na versão linguística alemã, passa a ter a seguinte redacção:
+O artigo 8.o da Directiva 80/155/CEE, na versao linguística alema, passa a ter a seguinte redacçao:
 
-«Artigo 8º
+«Artigo 8.o
 
-Spaetestens sechs Jahre nach Bekanntgabe dieser Richtlinie beschliesst der Rat auf Vorschlag der Kommission und nach Stellungnahme des Beratenden Ausschusses, ob die Ausnahme nach Teil B Nummer 3 des Anhangs geaendert oder aufgehoben werden soll.».
+Spätestens sechs Jahre nach Bekanntgabe dieser Richtlinie beschließt der Rat auf Vorschlag der Kommission und nach Stellungnahme des Beratenden Ausschusses, ob die Ausnahme nach Teil B Nummer 3 des Anhangs geändert oder aufgehoben werden soll.»
+
+.
