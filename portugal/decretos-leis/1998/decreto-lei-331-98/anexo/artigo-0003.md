@@ -1,11 +1,7 @@
 ###### Artigo 3.º — Tutela e superintendência
 
-1 - O IMP exerce a sua acção na dependência tutelar e sob a superintendência do Ministro do Equipamento, do Planeamento e da Administração do Território.
+(Revogado.)
 
-2 - Para além de outros poderes de controlo estabelecidos na lei, estão sujeitos à aprovação dos Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território:
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2002-251983), publicado em 2002-03-02.
 
-a) O plano de actividades e o orçamento anual;
-
-b) O relatório anual de gestão e as contas de exercício;
-
-c) Os regulamentos de carreiras e disciplinar, bem como o regime retributivo.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.

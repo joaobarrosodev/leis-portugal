@@ -1,19 +1,7 @@
 ###### Artigo 9.º — Presidente do conselho de administração
 
-1 - Compete ao presidente do conselho de administração do IMP:
+(Revogado.)
 
-a) Convocar e presidir às reuniões do conselho de administração, coordenar a sua actividade e promover a execução das suas deliberações;
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2002-251983), publicado em 2002-03-02.
 
-b) Representar o IMP em juízo e fora dele, incluindo na outorga dos contratos submetidos a um regime de direito público;
-
-c) Assegurar as relações do IMP com o ministro da tutela, apresentando todos os assuntos que devam ser submetidos à sua apreciação;
-
-d) Orientar e coordenar a actividade interna do IMP e prover em tudo o que for necessário à conservação e gestão do seu património;
-
-e) Autorizar despesas dentro dos limites que forem fixados pelo conselho de administração e exercer os demais poderes que lhe forem atribuídos por lei ou regulamento;
-
-f) Aplicar coimas e sanções acessórias em processos de contra-ordenação da competência do IMP.
-
-2 - Sempre que o exijam circunstâncias excepcionais e urgentes e não seja possível reunir extraordinariamente o conselho de administração, o presidente pode praticar quaisquer actos do conselho de administração, os quais deverão, no entanto, ser ratificados na primeira reunião realizada após a sua prática.
-
-3 - O presidente do conselho de administração designará o vogal que o substitui nas suas ausências e impedimentos e, na falta de designação, será substituído pelo vogal mais antigo ou, em caso de igual antiguidade, pelo vogal de mais idade.
+> Revogado pelo/a [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), publicado em 2002-11-22.
