@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1968-05-29 | Decreto-Lei n.º 48405 |
 | 1968-07-27 | Declaração |
+| 1975-12-25 | Decreto-Lei n.º 715/75 |
