@@ -1,23 +1,19 @@
 ###### Artigo 12.º — (Competência do presidente do conselho de gerência)
 
-1. Compete ao presidente do conselho de gerência a coordenação e a orientação geral das actividades da empresa.
+1 - Compete ao presidente do conselho de gerência:
 
-2. Compete, em especial, ao presidente do conselho de gerência:
+a) Coordenar e dirigir as actividades do conselho de gerência;
 
-a) Submeter a despacho ministerial os assuntos que dele careçam;
+b) Presidir às sessões do conselho de gerência e exercer voto de qualidade;
 
-b) Transmitir ao conselho geral as propostas do conselho de gerência;
+c) Fazer cumprir as deliberações do conselho de gerência e, em especial, velar pela execução e pelo cumprimento dos orçamentos dos planos anuais e plurianuais;
 
-c) Representar a empresa em juízo e fora dele, tanto no plano nacional como no internacional, quando outros representantes ou mandatários não hajam sido designados;
+d) Submeter a despacho ministerial os assuntos que dele careçam e, de modo geral, assegurar as relações com o Governo;
 
-d) Convocar reuniões conjuntas do conselho de gerência, do conselho de direcção e da comissão de fiscalização, sempre que o julgue conveniente, e a elas presidir;
+e) Assegurar as relações do conselho de gerência com o conselho geral;
 
-e) Presidir ao conselho de direcção;
+f) Representar a empresa em juízo e fora dele;
 
-f) Exercer os restantes poderes que lhe são conferidos no presente estatuto e nos regulamentos dos serviços;
+g) Exercer os poderes que o conselho de gerência nele delegar.
 
-g) Velar pela correcta execução dos planos anuais e plurianuais;
-
-h) Propor ao conselho de gerência a nomeação das pessoas que hão-de desempenhar as funções de gestores ao nível da estrutura primária da organização da empresa e a sua transferência ou exoneração;
-
-i) Nomear, transferir ou exonerar, sob proposta dos respectivos gestores referidos na alínea anterior, os gestores ao nível das estruturas secundárias da organização da empresa.
+> Alterado pelo/a [Decreto-Lei n.º 460/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1979-367048), publicado em 1979-11-23.
