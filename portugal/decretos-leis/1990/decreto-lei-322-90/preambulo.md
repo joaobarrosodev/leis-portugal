@@ -37,3 +37,5 @@ Ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 28/84, de 14 de Agosto, e nos termos das alíneas a) e c) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a [Declaração - Diário da República n.º 300/1990, Suplemento n.º 5, Série I de 1990-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-247073), em vigor a partir de 1990-12-31
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 141/91 - Diário da República n.º 83/1991, Série I-A de 1991-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1991-616263), em vigor a partir de 1991-07-01
