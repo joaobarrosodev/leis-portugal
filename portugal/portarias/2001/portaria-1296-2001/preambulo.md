@@ -22,9 +22,11 @@ O plano de estudos do curso de Arquitectura ministrado na Universidade Lusófona
 
 Número máximo de alunos
 
-1 - O número de novos alunos a admitir anualmente não pode exceder 120.
+1 - O número de novos alunos a admitir anualmente não pode exceder 150.
 
-2 - A frequência global do curso não pode exceder 720 alunos.
+2 - A frequência global do curso não pode exceder 900 alunos.
+
+> Alterado pelo/a [Portaria n.º 1148/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1148-2002-173890), publicado em 2002-08-28.
 
 3.º
 
