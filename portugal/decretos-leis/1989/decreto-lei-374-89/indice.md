@@ -49,3 +49,5 @@
 ### Capítulo VI — Disposição final
 
 [Artigo 18.º — Regulamentação](artigo-0018.md)
+
+[Assinatura](assinatura.md)

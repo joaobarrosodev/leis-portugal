@@ -18,4 +18,6 @@ d) Pela faixa de 4 m citada na alínea a), terão livre acesso o pessoal e o equ
 
 e) O eixo dos gasodutos deve ser assinalado no terreno pelas formas estabelecidas no regulamento de segurança.
 
-5 - A ocupação temporária de terrenos, para depósitos de materiais e equipamento, necessários à colocação dos gasodutos, sua reparação ou renovação, não poderá exceder 18 m de largura, numa faixa sobre as tubagens.
+5 - A ocupação temporária de terrenos para depósitos de materiais e equipamento necessários à colocação dos gasodutos, sua reparação ou renovação não poderá exceder 36 m de largura numa faixa sobre as tubagens.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 232/90 - Diário da República n.º 162/1990, Série I de 1990-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1990-575770), em vigor a partir de 1990-07-21
