@@ -16,6 +16,8 @@ b) A partir da data da ocupação, se esta for anterior a qualquer dos prazos pr
 
 5.ª [Revogada.]
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 13/86 - Diário da República n.º 19/1986, Série I de 1986-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1986-192247), em vigor a partir de 1986-01-24
+
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 4/81 - Diário da República n.º 95/1981, 1º Suplemento, Série I de 1981-04-24](https://diariodarepublica.pt/dr/detalhe/lei/4-1981-667768), produz efeitos a partir de 1974-08-25
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 445/74 - Diário do Governo n.º 213/1974, Série I de 1974-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1974-473731), em vigor a partir de 1974-09-17
