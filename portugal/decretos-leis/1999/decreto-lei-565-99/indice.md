@@ -68,6 +68,8 @@
 
 [Artigo 26.º — Regiões Autónomas](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Espécies introduzidas em Portugal continental - (I) Invasoras](anexo-i/anexo.md)
 
 [Anexo II — Espécies não indígenas com interesse para a arborização](anexo-ii/anexo.md)

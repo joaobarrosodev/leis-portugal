@@ -13,3 +13,7 @@ Esta regulamentação vem atender às obrigações internacionalmente assumidas 
 Ouvidos os órgãos de governo próprio das Regiões Autónomas dos Açores e da Madeira:
 
 Nos termos do n.º 6 do artigo 15.º e do n.º 3 do artigo 16.º da Lei n.º 11/87, de 7 de Abril, e da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Assinatura do/a [Declaração de Rectificação n.º 4-E/2000 - Diário da República n.º 25/2000, Suplemento n.º 1, Série I-A de 2000-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-2000-596727), em vigor a partir de 1999-12-26
+
+> Alterado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 205/2003 - Diário da República n.º 211/2003, Série I-A de 2003-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), em vigor a partir de 2003-10-12

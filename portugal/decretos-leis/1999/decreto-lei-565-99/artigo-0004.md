@@ -12,7 +12,7 @@ c) Seja precedida da elaboração de um estudo de impacte aprofundado e minucios
 
 3 - O estudo de impacte referido na alínea c) do n.º 1 é da responsabilidade do interessado e deve conter elementos sobre:
 
-a) A taxonomia, teologia e ecologia, nomeadamente habitat, dieta e relações interespecíficas, da espécie em causa;
+a) A taxonomia, etologia e ecologia, nomeadamente habitat, dieta e relações interespecíficas, da espécie em causa;
 
 b) A biologia da reprodução, as patologias, a capacidade de dispersão e os riscos de hibridação com espécies indígenas;
 
@@ -25,3 +25,5 @@ e) As introduções da espécie em causa noutros locais, quando existam, e as su
 f) A identificação da entidade responsável pelo processo de introdução em causa e a descrição dos métodos a utilizar.
 
 4 - A excepção referida no n.º 1, quando referente a introduções em áreas protegidas, zonas de protecção especial, sítios da lista nacional de sítios, ilhas sem população humana residente, lagoas e lagunas naturais, só é aplicável no caso de essa introdução ser a única acção eficaz para a conservação da Natureza ou para a salvaguarda da saúde ou segurança públicas.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 4-E/2000 - Diário da República n.º 25/2000, Suplemento n.º 1, Série I-A de 2000-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-2000-596727)
