@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Pereira e Santo Barão, município de Montemor-o-Velho, com uma área de 1992,6250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Pereira e Santo Barão, município de Montemor-o-Velho, com a área de 884,9664 ha.
+
+> Alterado pelo/a [Portaria n.º 601/97](https://diariodarepublica.pt/dr/detalhe/portaria/601-1997-204059), publicado em 1997-08-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 601/97](https://diariodarepublica.pt/dr/detalhe/portaria/601-1997-204059), publicado em 1997-08-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação Desportiva, Cultural e Recreativa de Pereira (registo no Instituto Florestal n.º 2.094.87), com sede em Pereira, Montemor-o-Velho, a zona de caça associativa de Pereira (processo n.º 1384 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 17 de Julho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/155b00/36273628.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/180b00/40734073.pdf)
