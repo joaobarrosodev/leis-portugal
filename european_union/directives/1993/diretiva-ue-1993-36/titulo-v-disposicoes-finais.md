@@ -1,0 +1,3 @@
+## TÍTULO V DISPOSIÇÕES FINAIS — Artigo 28o
+
+Na adjudicação de contratos públicos pelas entidades adjudicantes referidas no anexo I e, na medida em que tenham sido introduzidas rectificações, alterações ou emendas no referido anexo, pelas entidades que lhes tiverem sucedido, os Estados-membros aplicarão, nas suas relações, condições tão favoráveis como as estabelecidas para países terceiros em aplicação do acordo GATT, especialmente as referidas nos artigos V e VI do referido acordo, relativas aos concursos limitados, à informação e à análise. Para este fim, os Estados-membros devem consultar-se sobre as medidas a tomar em aplicação do acordo, no âmbito do Comité consultivo para os contratos de direito público.
