@@ -1,9 +1,7 @@
-###### Artigo 4.º-C — Competências no exercício de poderes de tutela
+###### Artigo 4.º-C — Poderes junto dos serviços desconcentrados
 
-Compete ao governador civil, no distrito e no exercício de poderes de tutela do Governo:
+Compete ao governador civil acompanhar junto dos serviços desconcentrados de âmbito distrital o andamento de processos ou o tratamento de questões suscitadas no distrito ou com interesse para o mesmo, devendo dar conhecimento ao Governo, nos termos do n.º 1 do artigo 4.º-A.
 
-a) Dar conhecimento às instâncias competentes das situações de incumprimento da lei, dos regulamentos e dos actos administrativos por parte dos órgãos autárquicos;
-
-b) Acompanhar junto dos serviços desconcentrados de âmbito distrital o andamento de processos ou o tratamento de questões suscitadas no distrito ou com interesse para o mesmo, devendo dar conhecimento ao Governo nos termos da alínea c) do n.º 1 do artigo 4.º-A.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 264/2002 - Diário da República n.º 272/2002, Série I-A de 2002-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), em vigor a partir de 2003-01-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 213/2001 - Diário da República n.º 178/2001, Série I-A de 2001-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2001-379708), em vigor a partir de 2001-09-01

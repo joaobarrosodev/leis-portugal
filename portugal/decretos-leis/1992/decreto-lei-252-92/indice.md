@@ -20,7 +20,7 @@
 
 [Artigo 4.º-B — Competências na aproximação entre o cidadão e a Administração](artigo-0004-b.md)
 
-[Artigo 4.º-C — Competências no exercício de poderes de tutela](artigo-0004-c.md)
+[Artigo 4.º-C — Poderes junto dos serviços desconcentrados](artigo-0004-c.md)
 
 [Artigo 4.º-D — Competências no exercício de funções de segurança e de polícia](artigo-0004-d.md)
 
