@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-07-15 | Directiva 88/388/CEE do Conselho de 22 de Junho de 1988 |
+| 2003-11-20 | leis-portugal (ato por identificar) |
