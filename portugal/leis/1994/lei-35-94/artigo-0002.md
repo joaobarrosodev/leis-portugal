@@ -6,7 +6,7 @@ a) Agravar as reacções penais dos crimes cometidos com emprego de meios violen
 
 b) Eliminar assimetrias de punição, essencialmente entre os crimes contra as pessoas e os crimes contra o património;
 
-c) Valorizar a pena de multa e outras reacções não detentivas na punição da pequena e média baixa criminalidade, de modo a optimizar vias de reinserção social do delinquente;
+c) Valorizar a pena de multa e outras reacções não detentivas na punição da pequena e média-baixa criminalidade, de modo a optimizar vias de reinserção social do delinquente;
 
 d) Introduzir a pena acessória da proibição de conduzir e as medidas de segurança de cassação de licença de condução de veículo automóvel e da interdição de concessão de licença, particularmente adequados à prevenção e repressão da criminalidade rodoviária;
 
@@ -23,3 +23,5 @@ i) Alargar os casos em que o procedimento penal depende de queixa, designadament
 j) Reduzir ao máximo o recurso aos conceitos indeterminados ou às cláusulas gerais, em certos tipos de crimes, designadamente os crimes contra o património, assim se procurando consagrar critérios de maior certeza na aplicação das penas e evitar indesejáveis divergências jurisprudenciais;
 
 l) Introduzir novos tipos de crime, face à revelação de novos bens jurídicos ou de novas modalidades de agressão ou de perigo ou à necessidade de respeitar compromissos internacionais assumidos ou em vias de o serem, como a propaganda do suicídio, a perturbação da paz e do sossego, a burla informática, o abuso de cartão de garantia ou de crédito, a tomada de reféns, a tortura e outros tratamentos cruéis, degradantes ou desumanos, a aquisição e posse ilícitas de instrumentos ou de aparelhos destinados à montagem de escutas telefónicas, danos contra a conservação da natureza, a poluição e os atentados contra a vida, a integridade física ou a liberdade de pessoas que gozem de protecção internacional.
+
+> Retificado pelo/a [Rectificação n.º 17/94 - Diário da República n.º 286/1994, Série I-A de 1994-12-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/17-1994-565225), em vigor a partir de 1994-12-13
