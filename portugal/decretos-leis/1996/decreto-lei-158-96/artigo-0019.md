@@ -22,6 +22,10 @@ f) Contribuir para que seja assegurada a coerência interna das várias polític
 
 g) Promover a cooperação com as administrações aduaneiras dos demais Estados membros da União Europeia, com vista à troca regular de informações sobre questões da sua competência, e participar nas negociações sobre matérias comunitárias;
 
-h) Exercer outras funções que lhe sejam atribuídas por lei ou determinadas superiormente.
+h) Assegurar o licenciamento do comércio externo de produtos agrícolas, de produtos industriais, de bens e tecnologias de dupla utilização, exceptuando os bens e tecnologias militares sujeitos a licenciamento pelo Ministério da Defesa Nacional, de estupefacientes e substâncias psicotrópicas e gerir os regimes restritivos do comércio externo desses produtos;
+
+i) Exercer outras funções que lhe sejam atribuídas por lei ou determinadas superiormente.
 
 3 - No desempenho das suas atribuições a DGAIEC actuará em estreita colaboração com os restantes serviços do Ministério das Finanças que intervenham na administração fiscal, em especial com a Direcção-Geral dos Impostos e com a Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros.
+
+> Alterado pelo/a [Decreto-Lei n.º 315/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), publicado em 2001-12-10.
