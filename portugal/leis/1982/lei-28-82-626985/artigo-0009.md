@@ -1,0 +1,9 @@
+###### Artigo 9.º — (Competência relativa a partidos políticos, coligações e frentes)
+
+Compete ao Tribunal Constitucional:
+
+a) Aceitar a inscrição de partidos políticos em registo próprio existente no Tribunal;
+
+b) Apreciar a legalidade das denominações, siglas e símbolos dos partidos políticos e das coligações e frentes de partidos, ainda que constituídas apenas para fins eleitorais, bem como apreciar a sua identidade ou semelhança com as de outros partidos, coligações ou frentes;
+
+c) Proceder às anotações referentes a partidos políticos, coligações ou frentes de partidos exigidas por lei.
