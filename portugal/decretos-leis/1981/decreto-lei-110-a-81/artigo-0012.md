@@ -12,6 +12,8 @@ c) Quando se trate de pessoal administrativo e auxiliar que preste serviço nos 
 
 d) Em circunstâncias excepcionais e delimitadas no tempo, mediante autorização do membro do Governo competente ou, quando não for possível, mediante confirmação da mesma entidade, a proferir nos dez dias posteriores à ocorrência.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
+
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 40-A/85 - Diário da República n.º 35/1985, 1º Suplemento, Série I de 1985-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1985-300402), em vigor a partir de 1985-02-12
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 57-C/84 - Diário da República n.º 43/1984, 1º Suplemento, Série I de 1984-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-c-1984-667523), em vigor a partir de 1984-02-25

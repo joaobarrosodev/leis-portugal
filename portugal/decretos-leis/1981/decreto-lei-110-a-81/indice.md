@@ -40,7 +40,11 @@
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 219/81 - Diário da República n.º 161/1981, Série I de 1981-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1981-579967) As disposições do presente capítulo, não são aplicáveis ao pessoal afecto ao sector de produção das administrações e juntas portuárias até à entrada em vigor do regime especial de trabalho por turnos e trabalho suplementar neste sector, a aprovar no prazo de três meses.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
+
 #### Secção I — Trabalho extraordinário
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
 
 [Artigo 10.º](artigo-0010.md)
 
@@ -58,15 +62,21 @@
 
 #### Secção II — Trabalho nocturno
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
+
 [Artigo 17.º](artigo-0017.md)
 
 #### Secção III — Trabalho em dias de descanso semanal, complementar e feriados
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
 
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
 
 #### Secção IV — Princípios comuns
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
 
 [Artigo 20.º](artigo-0020.md)
 

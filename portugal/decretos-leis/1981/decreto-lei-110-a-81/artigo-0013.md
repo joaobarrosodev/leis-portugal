@@ -19,3 +19,5 @@ b) Acréscimo de retribuição, mediante a aplicação dos seguintes coeficiente
 3 - Na remuneração por trabalho extraordinário apenas são de considerar, em cada dia, períodos completos de horas, sendo o período excedente contado como uma hora, desde que igual ou superior a meia hora.
 
 4 - Nos primeiros oito dias do mês seguinte àquele em que foi realizado trabalho extraordinário, o funcionário ou agente deverá comunicar aos serviços o sistema pelo qual optou.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 187/88 - Diário da República n.º 123/1988, Série I de 1988-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243), em vigor a partir de 1988-06-01
