@@ -1,0 +1,3 @@
+###### Artigo 4o
+
+Até à entrada em vigor de regulamentações comunitárias adoptadas em conformidade com o artigo 8o da Decisão do Conselho, de 13 de Maio de 1965, e sem prejuízo das disposições do Regulamento (CEE) nos 1191/69 e do Regulamento (CEE) no 1192/69, o disposto no artigo 3o não se aplicará aos pagamentos dos Estados e das colectividades públicas às empresas de caminho de ferro, efectuados em virtude da não realização da harmonização, prevista no referido artigo 8o, das regras que regem as relações financeiras entre as empresas de caminho de ferro e os Estados, harmonização essa que tem em vista assegurar a autonomia financeira destas empresas.
