@@ -15,3 +15,5 @@ d) Equipamentos, obras e funcionamento dos serviços do Instituto, designadament
 e) Estudos, reuniões, colóquios, congressos, estágios, acções de formação e representações no País e no estrangeiro.
 
 3 - Poderão ser concedidos apoios financeiros e outros a entidades públicas e particulares que administrem serviços e equipamentos sociais de acolhimento e aprendizagem ou que cooperem em projectos e acções de inserção social e de prevenção da delinquência juvenil.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 95/2002 - Diário da República n.º 86/2002, Série I-A de 2002-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2002-303193), em vigor a partir de 2002-04-17

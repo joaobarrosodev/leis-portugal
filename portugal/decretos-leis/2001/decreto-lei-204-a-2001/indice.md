@@ -30,6 +30,8 @@
 
 ### Capítulo III — Serviços
 
+[Artigo 12.º — Serviços centrais e desconcentrados](artigo-0012.md)
+
 #### Secção I — Dos serviços centrais
 
 [Artigo 13.º — Serviços centrais](artigo-0013.md)
@@ -55,6 +57,8 @@
 [Artigo 23.º — Divisão de Apoio à Gestão](artigo-0023.md)
 
 #### Secção II — Dos serviços desconcentrados
+
+[Artigo 24.º — Serviços desconcentrados](artigo-0024.md)
 
 ##### Subsecção I — Das direcções regionais
 
@@ -183,6 +187,8 @@
 [Artigo 79.º — Norma revogatória](artigo-0079.md)
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Mapa de pessoal dirigente](anexo-i/anexo.md)
 
