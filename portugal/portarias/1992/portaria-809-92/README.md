@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-08-18 | Portaria n.º 809/92 |
+| 1992-08-31 | Declaração de Rectificação n.º 141/92 |
