@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-04-08 | Portaria n.º 379/93 |
 | 1996-10-06 | Portaria n.º 527/96 |
 | 2001-05-16 | Portaria n.º 493/2001 |
+| 2002-01-27 | Portaria n.º 78/2002 |
