@@ -110,23 +110,9 @@ Tarifa especial de detalhe - volumes de peso até 50 kg.
 
 4.º Mantêm-se, transitoriamente, até ao fim do corrente ano os preços de transporte dos diplomas tarifários anulados relativamente aos produtos cujos preços de venda se encontram congelados, por resolução do Conselho de Ministros de 15 de Abril de 1975.
 
-5.º Mantêm-se, também transitoriamente, os preços de transporte da tarifa n.º 8/108, em vigor até ao presente, nos acordos existentes e a efectuar com entidades dos sectores económicos abrangidos que façam pelo menos dois despachos diários em média, para as seguintes categorias de produtos:
+5.º - (Revogado.)
 
-Artigos de plástico;
-
-Calçado;
-
-Chapelaria;
-
-Lanifícios;
-
-Malhas e confecções;
-
-Tecidos;
-
-Têxteis;
-
-Produtos farmacêuticos.
+> Revogado pelo/a [Portaria n.º 601/77](https://diariodarepublica.pt/dr/detalhe/portaria/601-1977-285759), publicado em 1977-09-21.
 
 6.º A nova tarifa geral de transportes (parte II - Mercadorias) e as restantes alterações tarifárias entram em vigor em 1 de Dezembro de 1975.
 
