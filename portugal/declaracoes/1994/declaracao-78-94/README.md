@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-07-05 | Declaração n.º 78/94 |
+| 1994-09-30 | Declaração de Rectificação n.º 145/94 |
