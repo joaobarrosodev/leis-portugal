@@ -6,8 +6,16 @@
 
 3 - A avaliação formativa assume carácter contínuo e sistemático, recorre a uma variedade de instrumentos de recolha de informação, adequados à diversidade das aprendizagens e aos contextos em que ocorrem, tendo como uma das funções principais a regulação do ensino e da aprendizagem.
 
-4 - A avaliação sumativa realiza-se no final de cada período lectivo, utiliza a informação recolhida no âmbito da avaliação formativa e traduz-se na formulação de um juízo globalizante sobre as aprendizagens realizadas pelos alunos.
+4 - A avaliação sumativa traduz-se na formulação de um juízo globalizante sobre as aprendizagens realizadas pelos alunos, tendo como funções principais o apoio ao processo educativo e a sua certificação, e inclui:
 
-5 - No 1.º ciclo do ensino básico, a avaliação sumativa exprime-se de forma descritiva, incidindo sobre as diferentes áreas curriculares.
+a) A avaliação sumativa interna, da responsabilidade dos professores e da escola, que se realiza no final de cada período lectivo utilizando a informação recolhida no âmbito da avaliação formativa;
 
-6 - Nos 2.º e 3.º ciclos do ensino básico, a avaliação sumativa exprime-se numa escala de 1 a 5 nas áreas curriculares disciplinares, assumindo formas de expressão qualitativa nas áreas curriculares não disciplinares.
+b) A avaliação sumativa externa, da responsabilidade dos serviços centrais do Ministério da Educação, que compreende a realização de exames nacionais no 9.º ano, nas disciplinas de Língua Portuguesa e Matemática.
+
+5 - No 1.º ciclo do ensino básico, a avaliação sumativa interna exprime-se de forma descritiva, incidindo sobre as diferentes áreas curriculares.
+
+6 - Nos 2.º e 3.º ciclos do ensino básico, a avaliação sumativa interna exprime-se numa escala de 1 a 5 nas áreas curriculares disciplinares, assumindo formas de expressão qualitativa nas áreas curriculares não disciplinares.
+
+7 - No 3.º ciclo do ensino básico, a avaliação sumativa externa é feita nos termos previstos no n.º 4, alínea b).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 209/2002 - Diário da República n.º 240/2002, Série I-A de 2002-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2002-432450), em vigor a partir de 2002-10-18

@@ -48,9 +48,13 @@
 
 [Artigo 19.º — Grupos de docência e distribuição de serviço](artigo-0019.md)
 
+[Artigo 19.º-A — Regiões Autónomas](artigo-0019-a.md)
+
 [Artigo 20.º — Produção de efeitos](artigo-0020.md)
 
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — 1.º ciclo](anexo-i/anexo.md)
 
