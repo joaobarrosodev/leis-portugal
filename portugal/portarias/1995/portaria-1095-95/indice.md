@@ -22,8 +22,10 @@
 
 [10.º — Acção social escolar](10.md)
 
-[11.º — Gratuitidade de ensino](11.md)
+[11.º — Gratuidade de ensino](11.md)
 
 [12.º — Norma transitória](12.md)
 
 [13.º — Disposições finais](13.md)
+
+[Assinatura](assinatura.md)
