@@ -14,4 +14,6 @@ b) A partir da data da ocupação, se esta for anterior a qualquer dos prazos pr
 
 4.ª A sujeição a contribuição predial urbana dos prédios construídos de novo e destinados a venda começará depois de decorridos seis meses após a construção, se outro prazo não for estabelecido por lei, ou se a não alienação não for imputável ao proprietário.
 
-5.ª Os fogos devolutos ficam sujeitos a contribuição predial decorridos cento e vinte dias depois da cessação do último arrendamento, salvo se o novo arrendamento se não efectuar por motivos estranhos à vontade do senhorio; se a falta de novo arrendamento for imputável ao senhorio, a taxa da contribuição predial é agravada nos termos do artigo 4.º, n.º 4, do presente diploma.
+5.ª [Revogada.]
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 445/74 - Diário do Governo n.º 213/1974, Série I de 1974-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1974-473731), em vigor a partir de 1974-09-17
