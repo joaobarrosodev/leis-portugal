@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Quinta de Martins Pêro, município de Figueira de Castelo Rodrigo, com uma área de 1534,6875 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Quinta de Pêro Martins, município de Figueira de Castelo Rodrigo, com a área de 1465 ha.
+
+> Alterado pelo/a [Portaria n.º 530/97](https://diariodarepublica.pt/dr/detalhe/portaria/530-1997-149441), publicado em 1997-07-23.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 530/97](https://diariodarepublica.pt/dr/detalhe/portaria/530-1997-149441), publicado em 1997-07-23.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca do Pereiro (registo na Direcção-Geral das Florestas n.º 2.929.91), com sede em Pereiro, Avelãs de Cima, Anadia, a zona de caça associativa do Pereiro - processo n.º 1016 da Direcção-Geral das Florestas.
 
