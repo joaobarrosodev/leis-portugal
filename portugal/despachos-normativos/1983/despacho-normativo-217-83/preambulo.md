@@ -42,7 +42,9 @@ b) Financiamentos para capital fixo e circulante, até ao valor global de 3 milh
 
 4.º Em caso de mora do mutuário, deixará de aplicar-se a taxa de juro bonificada, passando a seguir-se o regime previsto no [Decreto-Lei n.º 344/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-1978-325760), de 17 de Novembro.
 
-5.º Os pedidos de apoio financeiro ao abrigo destas linhas de crédito deverão dar entrada nas instituições de crédito até ao dia 31 de Janeiro de 1984.
+5.º Os pedidos de apoio financeiro ao abrigo destas linhas de crédito deverão dar entrada nas instituições de crédito até ao dia 29 de Fevereiro de 1984.
+
+> Alterado pelo/a [Despacho Normativo n.º 28/84](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/28-1984-660955), publicado em 1984-01-31.
 
 6.º O Banco de Portugal e a comissão coordenadora que funciona junto ao Ministério da Administração Interna definirão os mecanismos processuais referentes aos apoios previstos no presente despacho.
 
