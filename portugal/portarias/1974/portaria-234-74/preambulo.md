@@ -20,7 +20,9 @@ Manda o Governo da República Portuguesa, pelo Ministro das Corporações e Segu
 
 4 - Os industriais barbeiros e cabeleireiros admitidos no regime dos fundos de previdência das Casas do Povo ficam obrigados à inscrição nas caixas sindicais de previdência quando deixem de estar abrangidos por aquele regime.
 
-5 - Devem os industriais barbeiros e cabeleireiros apresentar aquando da inscrição nas caixas sindicais de previdência documento comprovativo do efectivo exercício da actividade profissional, o qual deverá ser passado pelo grémio competente.
+5 - Devem os industriais barbeiros e cabeleireiros apresentar, quando da inscrição nas caixas sindicais de previdência, documento comprovativo do efectivo exercício de actividade profissional passado pela associação de classe respectiva, ou documento comprovativo da tributação industrial, ou ainda o título de tributação referente à actividade abrangida pela presente portaria.
+
+> Alterado pelo/a [Portaria n.º 736/78](https://diariodarepublica.pt/dr/detalhe/portaria/736-1978-324734), publicado em 1978-12-13.
 
 6 - As massagistas de estética, manicuras, pedicuros, calistas, esteticistas e posticeiros que trabalhem por conta própria e exerçam a sua actividade em estabelecimento próprio ou no dos industriais barbeiros e cabeleireiros ficam obrigados à inscrição nas caixas sindicais de previdência.
 
@@ -79,3 +81,9 @@ b) Caixa Nacional de Pensões relativamente aos profissionais abrangidos pela al
 22 - A presente portaria entra em vigor em 1 de Maio de 1974.
 
 Ministério das Corporações e Segurança Social, 7 de Março de 1974. - O Ministro das Corporações e Segurança Social, Joaquim Dias da Silva Pinto.
+
+Modelos a que se refere o n.º 18.º
+
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1974/04/09601/00040006.pdf)
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1974-266096), publicado em 1974-04-24.
