@@ -42,8 +42,10 @@ c) A Repartição de Arquivo e Microfilmagem, constituída por duas Secções de
 
 d) A Repartição de Aprovisionamento, constituída pelas Secções de Aprovisionamento e de Gestão de Existências, à qual compete assegurar as actividades previstas nas alíneas n) e o);
 
-e) O Centro Gráfico, coordenado por um funcionário para o efeito designado pelo conselho directivo, ao qual compete assegurar as actividades previstas na alínea p).
+e) O Centro Gráfico é coordenado por um funcionário, remunerado nos termos do artigo 5.º e para o efeito designado pelo conselho directivo, ao qual compete assegurar as actividades previstas na alínea p).
 
 3 - As actividades referidas nas alíneas h) e j) do n.º 1 são asseguradas pelas Secções de Expediente e Apoio em relação ao local ou locais de implantação e funcionamento dos serviços a que estejam afectos.
 
 4 - As actividades referidas nas alíneas l) e m) do n.º 1 são asseguradas, respectivamente, pelas Secções de Arquivo, previstas na alínea c) do n.º 2, e pelo Centro de Microfilmagem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 6/98](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-1998-167189), publicado em 1998-04-14.
