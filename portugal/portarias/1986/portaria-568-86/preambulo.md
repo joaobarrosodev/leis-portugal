@@ -149,7 +149,3 @@ Ministério da Educação e Cultura.
 Assinada em 21 de Agosto de 1986.
 
 Pelo Ministro da Educação e Cultura, Fernando Nunes Ferreira Real, Secretário de Estado do Ensino Superior.
-
-Do ANEXO X ao ANEXO XVIII
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1986/10/22600/28322838.pdf)
