@@ -12,7 +12,7 @@ Feito em duplicado em Seul, no dia 3 do mês de Maio do ano de 1995, em portugu�
 
 Pelo Governo da República Portuguesa:
 
-José Manuel Gervásio Leite.
+Manuel Gervásio Leite.
 
 Pelo Governo da República da Coreia:
 
@@ -226,7 +226,7 @@ Gong Ro Myung.
 
 For the Government of the Portuguese Republic:
 
-José Manuel Gervásio Leite.
+Manuel Gervásio Leite.
 
 PROTOCOL
 
@@ -249,3 +249,5 @@ Gong Ro Myung.
 For the Government of the Portuguese Republic:
 
 José Manuel Gervásio Leite.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 14-A/96](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-a-1996-147846), publicado em 1996-09-30.
