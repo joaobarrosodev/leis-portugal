@@ -35,3 +35,5 @@
 [Artigo 16.º — Vigência](artigo-0016.md)
 
 [Artigo 17.º — Tutela internacional](artigo-0017.md)
+
+[Assinatura](assinatura.md)
