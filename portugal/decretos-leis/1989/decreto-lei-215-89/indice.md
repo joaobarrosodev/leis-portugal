@@ -120,7 +120,7 @@
 
 [Artigo 31.º — Acções cotadas em bolsa](anexo/artigo-0031.md)
 
-[Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
+[Artigo 32.º — Acções adquiridas no âmbito das privatizações](anexo/artigo-0032.md)
 
 [Artigo 32.º-A — Planos de opções de subscrição ou de compra de acções no âmbito de acordos entre empresas e seus trabalhadores](anexo/artigo-0032-a.md)
 
@@ -178,7 +178,7 @@
 
 [Artigo 51.º — Casas de renda condicionada](anexo/artigo-0051.md)
 
-[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos destinados à habitação](anexo/artigo-0052.md)
+[Artigo 52.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos destinados a habitação](anexo/artigo-0052.md)
 
 [Artigo 53.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0053.md)
 

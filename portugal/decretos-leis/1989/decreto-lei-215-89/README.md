@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-08-01 | Lei n.º 36/91 |
 | 1991-08-18 | Decreto-Lei n.º 293/91 |
 | 1991-10-03 | Decreto-Lei n.º 360/91 |
+| 1992-03-14 | Lei n.º 2/92 |
