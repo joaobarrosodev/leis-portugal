@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Alpedriz e Montes, município de Alcobaça, com uma área de 1738 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Alpedriz e Montes, município de Alcobaça, com a área de 791,97 ha.
+
+> Alterado pelo/a [Portaria n.º 914/97](https://diariodarepublica.pt/dr/detalhe/portaria/914-1997-650103), publicado em 1997-09-11.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 914/97](https://diariodarepublica.pt/dr/detalhe/portaria/914-1997-650103), publicado em 1997-09-11.
 
 2.º Pelo presente diploma é concessionada, pelo período de 10 anos, à Associação Recreativa de Alpedriz (registo na Direcção-Geral das Florestas n.º 3.433.89), com sede em Alpedriz, Alcobaça, a zona de caça associativa das freguesias de Alpedriz e Montes (processo n.º 931 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 4 de Junho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/151b00/31793179.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/210b00/48474847.pdf)
