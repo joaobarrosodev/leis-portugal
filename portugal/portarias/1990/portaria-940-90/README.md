@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-10-04 | Portaria n.º 940/90 |
 | 1992-01-18 | Portaria n.º 15/92 |
 | 1993-04-08 | Portaria n.º 379/93 |
+| 1996-10-06 | Portaria n.º 527/96 |
