@@ -1,0 +1,3 @@
+###### ARTIGO 41.º — (Sanções)
+
+A infracção, pelo assinante, do disposto nos artigos 15.º, 16.º, 36.º, 38.º, 39.º e 40.º, bem como a ligação ao seu posto telex particular de qualquer aparelhagem ou de acessórios de sua propriedade ou de linhas estranhas, sem prévia aprovação dos CTT, dada - nos termos deste Regulamento, poderá determinar a aplicação de uma multa de 1000$00 a 5000$00 e a desligação temporária ou a rescisão da concessão do posto telex, obrigando (sempre ao pagamento das indemnizações devidas aos CTT por danos produzidos no seu material, por despesas efectuadas para repor as instalações na situação normal e ainda por prejuízos causados à exploração, independentemente da adopção do procedimento judicial que ao caso couber.
