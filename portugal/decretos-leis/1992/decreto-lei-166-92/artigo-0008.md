@@ -31,3 +31,7 @@ c) Realizem provas públicas de concurso para professor-coordenador, nos termos 
 10 - Os enfermeiros que, à data da publicação deste diploma, se encontrem requisitados para qualquer das categorias da área de docência podem optar, mediante requerimento dirigido ao presidente do órgão directivo da escola superior de enfermagem, no prazo de 30 dias, pela transição para a carreira do pessoal docente do ensino superior politécnico, de acordo com as regras previstas neste artigo.
 
 11 - Os actuais técnicos de enfermagem da área do ensino que preencham os requisitos necessários para transitarem para as novas categorias deverão, no prazo de 30 dias contado da entrada em vigor do presente diploma, apresentar o respectivo requerimento ao órgão directivo da escola superior de enfermagem onde pretendam ser colocados.
+
+12 - Para os efeitos da alínea b) do n.º 5 do presente artigo, são válidos os concursos de acesso às categorias de monitor-chefe, monitor e enfermeiro-director da carreira de ensino de enfermagem que permitiram transitar para a categoria de enfermeiro-professor, nos termos da alínea g) do n.º 1 do artigo 16.º do [Decreto-Lei n.º 305/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-1981-568308), de 12 de Novembro.
+
+> Alterado pelo/a [Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/lei/15-1993-257601), publicado em 1993-06-03.
