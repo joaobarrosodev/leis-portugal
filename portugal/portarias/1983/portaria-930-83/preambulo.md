@@ -30,7 +30,9 @@ d) Durante o prazo do empréstimo vencer-se-ão prestações semestrais, que no 
 
 4.º O montante global dos empréstimos a conceder anualmente será sempre em função das verbas inscritas no Orçamento do Estado do respectivo ano para essas bonificações.
 
-5.º A bonificação a que se refere o n.º 2 do artigo 4.º do [Decreto-Lei n.º 264/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-1982-394514), de 8 de Julho, será de 6,5% ao ano.
+5.º A bonificação a que se refere o n.º 2 do artigo 4.º do [Decreto-Lei n.º 264/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-1982-394514), de 8 de Julho, é de um terço da taxa de juro contratual referida no n.º 1 do mesmo artigo.
+
+> Alterado pelo/a [Portaria n.º 859/84](https://diariodarepublica.pt/dr/detalhe/portaria/859-1984-400822), publicado em 1984-11-15.
 
 6.º O reembolso da bonificação será feito através do FAIH - Fundo de Apoio ao Investimento para a Habitação, em condições a acordar entre este e as restantes instituições financiadoras, de acordo com as verbas previamente destinadas a essa finalidade.
 
