@@ -1,0 +1,7 @@
+###### Artigo 2.º — Agente da cooperação
+
+1 - Para efeitos da presente lei, considera-se agente da cooperação portuguesa o cidadão que, ao abrigo de um contrato, participe na execução de uma acção de cooperação financiada pelo Estado Português, promovida ou executada por uma entidade portuguesa de direito público ou por uma entidade de direito privado de fins não lucrativos em países beneficiários.
+
+2 - Aos cidadãos portugueses ou àqueles que tenham residência fiscal em território português que, ao abrigo de um contrato, participem na execução de uma acção de cooperação financiada por um Estado da União Europeia, por uma organização internacional ou por uma agência especializada ou ainda por outra entidade promotora ou executora que suporte a acção com fundos próprios pode ser reconhecido para todos ou alguns dos efeitos previstos nesta lei, por despacho do Ministro dos Negócios Estrangeiros, precedido de parecer do Instituto Português de Apoio ao Desenvolvimento (IPAD), o estatuto de agente da cooperação, desde que a sua actividade se insira nos objectivos da política externa portuguesa.
+
+3 - Nas demais situações em que um cidadão português participe, ao abrigo de um contrato, na execução de uma acção de cooperação, poderá, a solicitação dos interessados, por despacho do Ministro dos Negócios Estrangeiros, precedido de parecer do IPAD, ser concedida a equiparação a agente da cooperação, desde que a sua acção seja relevante para os fins da política externa portuguesa.
