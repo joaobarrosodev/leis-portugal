@@ -56,7 +56,7 @@
 
 [Artigo 27.º — (Benefícios fiscais a empresas desintervencionadas)](artigo-0027.md)
 
-[Artigo 28.º — (Benefícios fiscais às estruturas de empresas públicas)](artigo-0028.md)
+[Artigo 28.º — Benefícios fiscais às estruturas de empresas públicas](artigo-0028.md)
 
 [Artigo 29.º — (Criação de adicionais)](artigo-0029.md)
 
