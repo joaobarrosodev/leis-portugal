@@ -1,3 +1,3 @@
-###### Artigo 22.º — Procedimento do comité
+###### Artigo 22.º — Comité
 
-As medidas necessárias à execução do presente regulamento relativas aos assuntos indicados nos artigos 4.o, 5.o, 6.o, 8.o, 10.o, 15.o e 21.o são aprovadas pelo procedimento de gestão a que se refere o n.o 2 do artigo 23.o
+As medidas necessárias à execução do presente regulamento relativas aos assuntos indicados nos artigos 8.º, 15.º, 18.º e 21.º são aprovadas pelo procedimento de gestão a que se refere o n.º 2 do artigo 23.º

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-12-30 | Regulamento (CE) n.o 2792/1999 do Conselho, de 17 de Dezembro de 1999 |
+| 2003-01-01 | REGULAMENTO (CE) N.O 1451/2001 e mais 2 atos |

@@ -1,3 +1,3 @@
 ###### Artigo 2.º — Meios
 
-O instrumento financeiro de orientação da pesca (IFOP) pode, nas condições previstas no presente regulamento, contribuir para as acções definidas nos títulos II, III e IV, dentro do âmbito da política comum da pesca definido no artigo 1.o do Regulamento (CEE) n.o 3760/92.
+O Instrumento Financeiro de Orientação da Pesca, a seguir designado FOP pode, nas condições previstas no artigo 16.º do Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas ([^11^](http://publications.europa.eu/resource/cellar/1cee921b-e9dd-4a98-a416-86c95af73186.0010.03/DOC_1#E0011)) contribuir para as acções definidas nos Títulos II, III e IV do presente regulamento, em matérias do âmbito da Política Comum das Pescas, tal como definido no artigo 1.º do Regulamento (CEE) n.º 2371/2002.
