@@ -1,23 +1,27 @@
 ###### Artigo 30.º — Entrepostos fiscais e operadores
 
-1 - A garantia a prestar pela detenção de tabacos manufacturados, prevista na alínea a) do n.º 1 do artigo 13.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, será de 2% do imposto médio mensal pago no ano anterior ou, no caso de início de actividade, do valor médio mensal previsto para o primeiro ano, não podendo aquela ser inferior a 2000000$00.
+1 - A garantia para detenção de tabacos manufacturados, prevista na alínea a) do n.º 1 do artigo 13.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, é equivalente a 2% do imposto médio mensal devido pelas introduções no consumo efectuadas no ano anterior ou, no caso de início de actividade, do valor médio mensal previsto para o primeiro ano, não podendo aquela ser inferior a 5000000$00.
 
-2 - Os entrepostos fiscais de produção e transformação estão dispensados da prestação de garantia.
+2 - Para efeitos do número anterior deve ser considerado o imposto potencial relativo às introduções no consumo isentas.
 
-3 - A garantia pela circulação de tabaco manufacturado, prevista na alínea a) do n.º 1 do artigo 13.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, obedecerá às seguintes regras:
+3 - Os entrepostos fiscais de produção e transformação estão dispensados da prestação de garantia.
 
-a) Poderá ser prestada globalmente para várias operações de circulação intracomunitária ou isoladamente para uma única operação e será válida em todo o território da Comunidade;
+4 - A garantia pela circulação de tabaco manufacturado, prevista na alínea a) do n.º 1 do artigo 13.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, obedece às seguintes regras:
 
-b) O montante da garantia global será igual a 5% da média mensal do imposto devido na circulação intracomunitária realizada no ano anterior ou, no caso de início de actividade, do valor que se espera atingir, sob reserva de o imposto devido por uma operação isolada não poder ser superior ao montante global da garantia;
+a) Pode ser prestada globalmente para várias operações de circulação intracomunitária ou isoladamente para uma única operação, sendo válida em todo o território da Comunidade;
 
-c) O montante da garantia prestada isoladamente será igual ao montante total do imposto devido pelos produtos que vão ser submetidos a uma operação de circulação intracomunitária;
+b) O montante da garantia global é equivalente a 10% da média mensal do imposto devido na circulação intracomunitária realizada no ano anterior ou, no caso de início de actividade, do valor que se espera atingir, sob reserva do imposto devido por uma operação isolada não poder ser superior ao montante global da garantia;
 
-d) A garantia global é prestada numa base anual, sem prejuízo da faculdade de a Administração ajustar o seu montante em função da alteração das circunstâncias, nomeadamente o número e o valor das operações efectuadas;
+c) O montante da garantia prestada isoladamente é igual ao montante total do imposto devido pelos produtos que vão ser submetidos a uma operação de circulação intracomunitária;
 
-e) A garantia prestada isoladamente é válida até ao apuramento do regime de suspensão, nos termos do artigo 19.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro.
+d) A garantia prestada isoladamente é válida até ao apuramento do regime de suspensão, nos termos do artigo 19.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro.
 
-4 - O montante mínimo das garantias previstas na alínea a) do n.º 5 do artigo 9.º, na alínea a) do n.º 3 do artigo 16.º e na alínea a) do n.º 2 do artigo 17.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, será igual a 20% do imposto médio mensal calculado sobre as declarações de introdução no consumo processadas no ano anterior ou, no caso de início de actividade, do valor médio mensal que se espera atingir no primeiro ano, não podendo aquele valor ser inferior a 500000$00.
+5 - O montante mínimo das garantias previstas na alínea a) do n.º 5 do artigo 9.º, na alínea a) do n.º 3 do artigo 16.º e na alínea a) do n.º 2 do artigo 17.º do Decreto-Lei n.º 52/93, de 26 de Fevereiro, é igual a 20% do imposto médio mensal devido pelas introduções no consumo efectuadas no ano anterior ou, no caso de início de actividade, do valor médio mensal previsto para o primeiro ano, não podendo aquele valor ser inferior a 2500000$00.
 
-5 - Nos casos de declarações para livre prática e consumo ou de introdução no consumo por operadores não registados, o montante da garantia será igual ao valor do imposto a pagar.
+6 - As garantias referidas nos n.os 1, 4, alínea b), e 5 são prestadas numa base anual, devendo o director da alfândega ajustar os seus montantes em função da alteração das circunstâncias, nomeadamente o montante do imposto devido.
+
+7 - Nos casos de declarações para livre prática e consumo ou de introduções no consumo por operadores não registados, o montante da garantia é igual ao montante do imposto a pagar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22
 
 > Retificado pelo/a [Declaração de Rectificação n.º 233/93 - Diário da República n.º 280/1993, 3º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/233-1993-428840), em vigor a partir de 1993-11-30

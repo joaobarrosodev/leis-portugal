@@ -1,7 +1,11 @@
 ###### Artigo 27.º — Revogação das autorizações
 
-A atribuição da qualidade de depositário autorizado, de operador registado e de representante fiscal poderá ser revogada:
+1 - As autorizações concedidas são revogadas a pedido dos próprios ou por decisão dos directores das alfândegas sempre que, fundamentadamente, se comprove que os operadores não cumprem as obrigações constantes do presente diploma, sem prejuízo de instauração de procedimento criminal ou contra-ordenacional, consoante o caso.
 
-a) A pedido do interessado;
+2 - Os directores das alfândegas podem também revogar a autorização, sem que tal facto possa constituir fundamento válido para a exigência de qualquer indemnização, quando, fundamentadamente, considerem que o entreposto deixou de ser suficientemente utilizado para justificar a sua manutenção ou que o mesmo não serve os fins para que foi constituído.
 
-b) Por decisão da DGA devidamente fundamentada, nos casos de violação grave de qualquer das obrigações que lhe estão cometidas por lei, sem prejuízo da respectiva responsabilidade penal ou contra-ordenacional.
+3 - A revogação é comunicada ao interessado, através de carta registada, com aviso de recepção, com uma antecedência de 30 dias em relação à data do encerramento efectivo, prazo durante o qual deve ser dado um destino fiscal aos produtos, sob pena de virem a ser considerados fazendas demoradas.
+
+4 - Nos casos em que, devido à prática de infracção fiscal, haja lugar à apreensão dos produtos e à revogação da autorização, esta consumar-se-á imediatamente após o recebimento da respectiva notificação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22

@@ -15,3 +15,9 @@ d) Preço de venda ao público pretendido, com a adequada fundamentação.
 3 - A possibilidade de comercialização das marcas nos termos propostos será sempre recusada quando não se mostrem cumpridos os preceitos legais relativos aos dizeres obrigatórios, aos limites dos teores de condensado e nicotina e quando os preços de venda ao público pretendidos se não enquadrem na política de controlo de preços do Governo.
 
 4 - A DGA comunicará ao interessado a aceitação ou não do quadro de características proposto e a homologação ou não do preço de venda ao público nos termos do número anterior e do artigo 53.º
+
+5 - No caso de determinada marca de tabacos deixar de ser comercializada, o operador económico em causa deve comunicá-lo à DGAIEC, indicando a data em que tal ocorreu, para efeitos de cancelamento da autorização de comercialização e do respectivo preço de venda ao público, homologado nos termos do presente artigo e do artigo 53.º
+
+6 - Na ausência da comunicação referida no número anterior, consideram-se tacitamente revogados a autorização de comercialização e o respectivo preço de venda ao público, se durante 12 meses seguidos não se proceder a qualquer introdução no consumo de determinada marca de tabacos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 221/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1998-424691), em vigor a partir de 1998-07-22
