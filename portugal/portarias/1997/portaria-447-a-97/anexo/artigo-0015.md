@@ -18,6 +18,8 @@ f) Melhor qualidade do plano económico-financeiro.
 
 3 - O ICP procede à análise técnica das candidaturas, bem como às demais actividades que lhe sejam solicitadas pela comissão.
 
-4 - A sociedade a que for atribuída a licença não pode alterar a composição e titularidade do seu capital social durante o prazo de 12 anos, salvo autorização do membro do Governo responsável pela área das comunicações, precedida de parecer do ICP.
+4 - (Revogado.)
 
-5 - A alteração da composição e da titularidade do capital social referida no número anterior consubstancia uma alteração à licença e implica o correspondente averbamento no respectivo título, mediante pagamento da taxa aplicável, a qual constitui receita do Estado.
+5 - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 800/2000](https://diariodarepublica.pt/dr/detalhe/portaria/800-2000-570552), publicado em 2000-09-21.
