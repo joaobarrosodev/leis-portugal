@@ -1,0 +1,5 @@
+###### Artigo 4.º — Direito de recurso
+
+1. Os Estados-Membros deverão assegurar a existência de mecanismos eficazes, a nível nacional, através dos quais qualquer utilizador ou empresa que ofereça redes e/ou serviços de comunicações electrónicas que tenha sido prejudicado/a por uma decisão de uma autoridade reguladora nacional, tenha o direito de interpor recurso contra essa decisão junto de um organismo de recurso, que pode ser um tribunal, independente das partes envolvidas e que disponha dos conhecimentos especializados necessários ao desempenho das suas funções. Os Estados-Membros assegurarão que o mérito da causa seja devidamente apreciado e que exista um mecanismo de recurso efectivo. Enquanto não for reconhecido o resultado do recurso, mantém-se a decisão da autoridade reguladora nacional, a não ser que o organismo de recurso decida em contrário.
+
+2. Se o organismo de recurso referido no n.o 1 não for de carácter judicial, deve fundamentar sempre por escrito as suas decisões. Além disso, nesse caso, a sua decisão deverá poder ser revista por um órgão jurisdicional na acepção do artigo 234.o do Tratado.

@@ -1,0 +1,5 @@
+###### Artigo 27.º — Medidas transitórias
+
+Os Estados-Membros manterão em vigor, nas suas legislações nacionais, todas as obrigações referidas no artigo 7.o da Directiva 2002/19/CE (directiva acesso) e no artigo 16.o da Directiva 2002/22/CE (directiva serviço universal), até ao momento em que a autoridade reguladora nacional se pronuncie a respeito dessas obrigações nos termos do artigo 16.o da presente directiva.
+
+Os operadores de redes telefónicas públicas fixas que tenham sido designados pelas respectivas autoridades reguladoras nacionais como tendo poder de mercado significativo na oferta de redes telefónicas públicas fixas e de serviços, nos termos do anexo I, parte 1, da Directiva 97/33/CE ou da Directiva 98/10/CE deverão continuar a ser considerados "operadores notificados" para efeitos do Regulamento (CE) n.o 2887/2000 até estar concluído o processo de análise do mercado referido no artigo 16.o Seguidamente, deixarão de ser considerados "operadores notificados" para efeitos do referido regulamento.

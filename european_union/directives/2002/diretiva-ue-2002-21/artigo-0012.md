@@ -1,0 +1,5 @@
+###### Artigo 12.º — Partilha de locais e recursos
+
+1. Caso uma empresa que ofereça redes de comunicações electrónicas tenha o direito, nos termos do direito nacional, de instalar recursos em, sobre ou sob propriedade pública ou privada ou possa beneficiar de um procedimento de expropriação ou utilização de um bem imóvel, as autoridades reguladoras nacionais encorajarão a partilha desses recursos ou desse bem.
+
+2. Em especial, quando as empresas não tenham acesso a alternativas viáveis devido à necessidade de proteger o ambiente, a saúde ou a segurança públicas, ou de realizar objectivos urbanísticos ou de ordenamento do território, os Estados-Membros só após um período de consulta pública adequado, durante o qual todas as partes interessadas devem ter a possibilidade de exprimir as suas opiniões, podem impor a partilha de recursos ou de bens imóveis (incluindo a partilha física de locais) a empresas que explorem redes de comunicações electrónicas, ou tomar medidas destinadas a facilitar a coordenação de obras públicas. Essas disposições de partilha ou de coordenação podem incluir regras de repartição dos custos da partilha do recurso ou do bem imóvel.
