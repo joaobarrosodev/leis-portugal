@@ -1,0 +1,3 @@
+###### Artigo 50.º
+
+Para efeitos do disposto no § 2.º do artigo 29.º da lei orgânica do Laboratório, considera-se a posse do lugar de assistente dos quadros do Laboratório, aprovados pelo [Decreto-Lei n.º 36652](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36652-1947-637210), de 6 de Dezembro de 1947, e pelo [Decreto-Lei n.º 39711](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39711-1954-634342), de 29 de Junho de 1954, posteriormente revogados, respectivamente, pelo artigo 46.º do [Decreto-Lei n.º 39711](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39711-1954-634342) e pelo artigo 116.º da actual lei orgânica do Laboratório Nacional de Engenharia Civil, como equivalente à obtenção do certificado de estágio para especialista.
