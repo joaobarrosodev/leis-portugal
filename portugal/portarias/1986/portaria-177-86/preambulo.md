@@ -24,7 +24,11 @@ e) D(índice E) será o valor em escudos das despesas no estrangeiro inerentes �
 
 f) E será o valor nacional acrescentado de exportações a que se refere o n.º 4 do artigo 10.º do [Decreto-Lei n.º 405/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/405-1984-220498), de 31 de Dezembro.
 
-2 - O valor nacional acrescentado a que se reportam o [Decreto-Lei n.º 405/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/405-1984-220498), de 31 de Dezembro, e o n.º 2.º, n.º 1, deste diploma será o valor do produto à saída de fábrica, depois de deduzido o valor dos componentes estrangeiros incorporados e dos descontos, bónus, reembolsos e outras deduções de efeito equivalente.
+2 - O valor nacional acrescentado a que se reportam o [Decreto-Lei n.º 405/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/405-1984-220498), de 31 de Dezembro, e o n.º 2.º, n.º 1, deste diploma será definido pela Direcção-Geral da Indústria com base no valor do produto à saída da fábrica, depois de deduzido o valor dos componentes estrangeiros incorporados e dos descontos, bónus, reembolsos e outras deduções de efeito equivalente.
+
+Sempre que este cálculo conduza a um valor não inferior a 60% do valor do produto à saída da fábrica, deduzidos os descontos, bónus, reembolsos e outras deduções de efeito equivalente, será este o valor considerado como o valor nacional acrescentado para os efeitos supracitados.
+
+> Alterado pelo/a [Portaria n.º 788/86](https://diariodarepublica.pt/dr/detalhe/portaria/788-1986-627227), publicado em 1986-12-31.
 
 3 - Não será considerado para efeitos de incorporação nacional o valor das caixas de carga e sistemas basculantes dos veículos châssis-cabina.
 
