@@ -8,7 +8,9 @@ Nos termos da alínea b) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Autorizar o Instituto de Gestão do Crédito Público a contrair, em nome e representação da República, empréstimos sob as formas de representação indicadas nos números seguintes desta resolução, destinados às finalidades indicadas nos artigos 70.º a 72.º da [Lei n.º 30-C/2000](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), de 29 de Dezembro, até ao montante máximo fixado nesta última disposição.
 
-2 - A emissão de obrigações do Tesouro é autorizada até ao montante máximo de 9 mil milhões de euros, de acordo com o disposto no [Decreto-Lei n.º 280/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1998-241413), de 17 de Setembro, e no respeito pelas seguintes condições complementares:
+2 - A emissão de obrigações do Tesouro é autorizada até ao montante máximo de 9,5 mil milhões de euros, de acordo com o disposto no [Decreto-Lei n.º 280/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1998-241413), de 17 de Setembro, e no respeito pelas seguintes condições complementares:
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 3/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/3-2002-584803), publicado em 2002-01-05.
 
 a) O valor nominal mínimo de cada obrigação do Tesouro é de 1 cêntimo, podendo, todavia, o Instituto de Gestão do Crédito Público estabelecer outro valor nominal;
 
@@ -20,7 +22,9 @@ d) As condições específicas de cada série de obrigações do Tesouro, design
 
 3 - A emissão de certificados de aforro é autorizada até ao montante máximo de 2,5 mil milhões de euros.
 
-4 - A emissão de dívida pública fundada, denominada em moeda com ou sem curso legal em Portugal, sob formas de representação distintas das indicadas nos números anteriores, é autorizada até ao montante máximo de 1000 milhões de euros.
+4 - A emissão de dívida pública fundada, denominada em moeda com ou sem curso legal em Portugal, sob formas de representação distintas das indicadas nos números anteriores, é autorizada até ao montante máximo de 3,5 mil milhões de euros.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 3/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/3-2002-584803), publicado em 2002-01-05.
 
 5 - O montante total das emissões de empréstimos públicos que sejam realizadas nos termos do disposto nos precedentes n.os 2 a 4 não poderá, em caso algum, ultrapassar o limite fixado no artigo 72.º da [Lei n.º 30-C/2000](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), de 29 de Dezembro.
 
