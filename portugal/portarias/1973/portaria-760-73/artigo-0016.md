@@ -1,0 +1,17 @@
+###### Artigo 16.º
+
+1. A efectivação do internato médico obedecerá a programas gerais de actividades, elaborados anualmente pelos estabelecimentos em que se realiza, sob responsabilidade dos respectivos órgãos de direcção técnica e em termos que garantam a consecução das finalidades visadas.
+
+2. Para a elaboração dos programas serão designados, pelos órgãos de direcção técnica dos estabelecimentos, ouvidos os respectivos directores do internato, os membros dos quadros médicos permanentes julgados necessários.
+
+3. Os programas serão presentes, através da direcção técnica dos estabelecimentos, ao Conselho Nacional do Internato Médico, devendo os respeitantes ao internato de policlínica dar entrada na Direcção-Geral dos Hospitais até ao dia 30 de Setembro e os referentes ao internato de especialidades até ao último dia de Fevereiro de cada ano.
+
+4. Os programas devem incluir, entre outras, as seguintes actividades:
+
+a) Estágios em serviços de internamento, consultas externas, serviços domiciliários, serviços de urgência e outros cuja frequência se repute de interesse fundamental para aperfeiçoamento dos internos;
+
+b) Visitas de estudo ou estágios em serviços de saúde pública;
+
+c) Sessões de estudo e de informação sobre temas de medicina;
+
+d) Actividades de investigação clínica e laboratorial em serviços dependentes do Ministério da Saúde e Assistência, do Ministério da Educação Nacional ou do Ministério do Ultramar.
