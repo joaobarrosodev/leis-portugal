@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Disposição revogatória](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
