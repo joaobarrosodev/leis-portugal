@@ -13,5 +13,3 @@ Os factos justificam, pois, a adopção de providências de excepção que, não
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Retificado pelo/a [Declaração de Rectificação n.º 9-G/98 - Diário da República n.º 100/1998, 1º Suplemento, Série I-A de 1998-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-g-1998-276581), em vigor a partir de 1998-04-30
