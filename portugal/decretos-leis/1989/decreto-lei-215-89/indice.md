@@ -108,6 +108,10 @@
 
 [Artigo 30.º — Empresas de seguros](anexo/artigo-0030.md)
 
+[Artigo 30.º-A — Associações de bolsa, associações prestadoras de serviços especializados e associação nacional dos intermediários financeiros do mercado de balcão](anexo/artigo-0030-a.md)
+
+[Artigo 30.º-B — Fundos de garantia](anexo/artigo-0030-b.md)
+
 [Artigo 31.º — Acções cotadas em bolsa](anexo/artigo-0031.md)
 
 [Artigo 32.º — Acções adquiridas no âmbito de privatizações](anexo/artigo-0032.md)
@@ -115,6 +119,8 @@
 [Artigo 33.º — Mais-valias realizadas por entidades não residentes](anexo/artigo-0033.md)
 
 [Artigo 34.º — Mais-valias de acções](anexo/artigo-0034.md)
+
+[Artigo 34.º-A — Operações de contrapartida](anexo/artigo-0034-a.md)
 
 [Artigo 35.º — Transformação de sociedades por quotas em sociedades anónimas e ofertas públicas de aquisição de acções](anexo/artigo-0035.md)
 
