@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Agrupamentos de produção agrícola](artigo-0012.md)
 
+[Artigo 12.º-A — Empresas familiares agrícolas reconhecidas](artigo-0012-a.md)
+
 [Artigo 13.º — Agrupamentos complementares da exploração agrícola](artigo-0013.md)
 
 [Artigo 14.º — Regime especial das SAG](artigo-0014.md)
@@ -35,3 +37,5 @@
 [Artigo 16.º — Disposições finais](artigo-0016.md)
 
 [Artigo 17.º — Disposição revogatória](artigo-0017.md)
+
+[Assinatura](assinatura.md)
