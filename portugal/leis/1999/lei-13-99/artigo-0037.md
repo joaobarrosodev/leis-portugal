@@ -16,7 +16,7 @@ f) Naturalidade;
 
 g) Sexo;
 
-h) Freguesia e concelho ou país de residência conforme o bilhete de identidade;
+h) Freguesia e concelho ou país de residência conforme o bilhete de identidade ou título de residência emitido pela entidade competente;
 
 i) Endereço postal conforme o do verbete de inscrição;
 
@@ -48,8 +48,10 @@ a) A nacionalidade e o endereço no território nacional, o qual deve ser confir
 
 b) Se for caso disso, o caderno eleitoral do círculo ou autarquia local do Estado de origem em que tenha estado inscrito em último lugar;
 
-c) Que não se encontra privado do direito de voto no Estado de origem.
+c) Que não se encontra privado do direito de voto no Estado de origem, exceptuando-se dessa exigência os nacionais da União Europeia que apenas se inscrevam como eleitores dos órgãos das autarquias locais.
 
 5 - No caso de o eleitor da União Europeia não nacional do Estado Português manifestar a vontade de exercer o direito de voto nas eleições para o Parlamento Europeu, a declaração formal especificará ainda que o eleitor apenas exercerá esse direito de voto em Portugal e não se encontra privado do mesmo no Estado membro de origem, sendo tal opção devidamente anotada na BDRE.
 
 6 - Os eleitores que desejem alterar a opção referida no número anterior devem declará-lo junto da comissão recenseadora respectiva, que a comunica à BDRE.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2002 - Diário da República n.º 6/2002, Série I-A de 2002-01-08](https://diariodarepublica.pt/dr/detalhe/lei/3-2002-584982), em vigor a partir de 2002-02-07

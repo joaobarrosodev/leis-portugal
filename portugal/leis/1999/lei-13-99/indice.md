@@ -106,6 +106,8 @@
 
 [Artigo 42.º — Inscrições no estrangeiro](artigo-0042.md)
 
+[Artigo 42.º-A — Informação ao STAPE](artigo-0042-a.md)
+
 [Artigo 43.º — Cartão de eleitor](artigo-0043.md)
 
 [Artigo 44.º — Recenseamento em países da União Europeia](artigo-0044.md)
@@ -261,3 +263,7 @@
 [Artigo 103.º — Modelos de recenseamento](anexo-59-a/artigo-0103.md)
 
 [Artigo 104.º — Revogação](anexo-59-a/artigo-0104.md)
+
+[Assinatura](anexo-59-a/assinatura.md)
+
+[Anexo](anexo/anexo.md)
