@@ -38,7 +38,9 @@ Art. 64.º - 1 - Serão obrigatoriamente remidas as pensões devidas a sinistrad
 
 Art. 65.º O capital da remição será igual a 95% do valor actual da pensão vitalícia remível.
 
-Art. 2.º O presente diploma legislativo produz os seus efeitos a partir do dia 1 de Outubro de 1979, sendo apenas aplicável às incapacidades e remições a partir desta data.
+Art. 2.º O presente diploma produz os seus efeitos a partir de 1 de Outubro de 1979, sendo apenas aplicável às pensões, incapacidades e remições fixadas a partir dessa data.
+
+> Alterado pelo/a [Decreto-Lei n.º 231/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1980-471327), publicado em 1980-07-16.
 
 Maria de Lourdes Ruivo da Silva Matos Pintasilgo - António Luciano Pacheco de Sousa Franco.
 
