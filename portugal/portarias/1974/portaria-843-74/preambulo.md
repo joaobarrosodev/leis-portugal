@@ -36,7 +36,9 @@ Manda o Governo da República Portuguesa, pelos Secretários de Estado do Abaste
 
 6.º Os preços máximos de venda pelo armazenista são os indicados nos n.os 2.º a 5.º para a venda pelo fabricante ou importador acrescidos de 10%.
 
-7.º É consentida a venda ao público nos estabelecimentos retalhistas do ramo alimentar dos produtos referidos nesta portaria, salvo daqueles que, por decisão da Direcção-Geral de Saúde, só possam ser vendidos mediante receita médica.
+7.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 279/78](https://diariodarepublica.pt/dr/detalhe/portaria/279-1978-630669), publicado em 1978-05-19.
 
 8.º - 1. Os fabricantes e importadores de leite em pó e condensado e dos produtos derivados do leite, incluindo os dietéticos, não podem recusar a sua venda aos retalhistas, aos preços máximos estabelecidos nos n.os 2.º a 5.º, em relação a encomendas iguais ou superiores a 50 kg.
 
