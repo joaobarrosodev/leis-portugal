@@ -19,3 +19,5 @@
 [Artigo 8.º — Outras condições](artigo-0008.md)
 
 [Artigo 9.º — Financiamento](artigo-0009.md)
+
+[Assinatura](assinatura.md)
