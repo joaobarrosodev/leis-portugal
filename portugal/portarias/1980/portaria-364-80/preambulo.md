@@ -8,7 +8,9 @@ Manda o Governo da República Portuguesa, pelo Secretário de Estado do Comérci
 
 2.º Os cartões serão de modelo anexo a esta portaria e sobre a assinatura do presidente da direcção do Instituto do Azeite e Produtos Oleaginosos será aposto o selo branco privativo do organismo.
 
-3.º O fundo dos cartões será de cor branca, tendo impresso, a verde claro, a designação «Instituto do Azeite e Produtos Oleaginosos». Terão na frente uma barra oblíqua, que irá do canto inferior esquerdo ao canto superior direito, contendo as cores da bandeira nacional, com a largura de 10 mm, e no verso, no canto inferior esquerdo, a indicação de que o modelo foi aprovado pela presente portaria.
+3.º O fundo dos cartões será de cor branca, tendo impresso a verde-claro a designação «Instituto do Azeite e Produtos Oleaginosos». Terá na frente uma barra oblíqua, que irá do canto superior esquerdo ao canto inferior direito, contendo as cores da bandeira nacional, com a largura de 10 mm, e no verso, no canto inferior esquerdo, a indicação de que o modelo foi aprovado pela presente portaria.
+
+> Alterado pelo/a [Portaria n.º 403/81](https://diariodarepublica.pt/dr/detalhe/portaria/403-1981-573691), publicado em 1981-05-20.
 
 4.º Os cartões serão emitidos pelo Instituto do Azeite e Produtos Oleaginosos e serão assinados, nos locais respectivos, pelo presidente da direcção e pelo portador.
 
