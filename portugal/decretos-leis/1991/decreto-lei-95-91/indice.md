@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+[Artigo 1.º — Objecto](artigo-0001.md)
+
 #### Secção I — Educação Física
 
 [Artigo 2.º — Obrigatoriedade](artigo-0002.md)
@@ -71,5 +73,7 @@
 [Artigo 24.º — Encargos orçamentais](artigo-0024.md)
 
 [Artigo 25.º — Regiões autónomas](artigo-0025.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)

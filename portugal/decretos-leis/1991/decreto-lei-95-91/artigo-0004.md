@@ -6,4 +6,6 @@
 
 3 - Para os efeitos do disposto nos números anteriores, os programas de Educação Física deverão ser desenvolvidos numa sequência vertical, tendo em atenção os interesses e características próprios dos vários níveis etários e estabelecer relações horizontais interdisciplinares com vista à prossecução dos objectivos globais de cada ciclo de escolaridade.
 
-4 - Em consequência do estabelecido no número anterior, serão elaborados programas específicos no âmbito dos sistemas dos ensinos básicos e secundário, conforme definido na Lei n.º 46/86, de 14 de Outubro.
+4 - Em consequência do estabelecido no número anterior, serão elaborados programas específicos no no âmbito dos sistemas dos ensinos básico e secundário, conforme definido na Lei n.º 46/86, de 14 de Outubro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 35/91 - Diário da República n.º 74/1991, 1º Suplemento, Série I-A de 1991-03-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/35-1991-618693), produz efeitos a partir de 1991-03-03

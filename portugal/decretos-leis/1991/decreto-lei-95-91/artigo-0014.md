@@ -7,3 +7,5 @@
 3 - Junto dos órgãos competentes das estruturas de coordenação previstas no n.º 3 do artigo 29.º do Decreto-Lei n.º 361/89, de 18 de Outubro, exercerão funções os coordenadores do desporto escolar, que dependem funcionalmente do respectivo coordenador regional.
 
 4 - No âmbito das competências previstas no artigo 13.º do presente diploma, o director regional de educação respectivo estabelecerá, por despacho, mediante proposta do coordenador regional, as competências a desenvolver pelos coordenadores do desporto escolar, as quais visarão prosseguir os objectivos que, a nível regional, se visem concretizar.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 133/93 - Diário da República n.º 97/1993, Série I-A de 1993-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-1993-665342), em vigor a partir de 1993-05-01
