@@ -4,6 +4,8 @@
 
 2 - As condições de atribuição de compensações de produtividade e outros suplementos, a sua suspensão e redução, a percentagem a que se refere o número anterior, bem como a periodicidade do pagamento, serão definidas por portaria do Ministro das Finanças.
 
-3 - O abono para falhas atribuído ao pessoal das tesourarias da Fazenda Pública é considerado para efeito do valor a que se refere o n.º 1 do presente artigo.
+3 - (Revogado.)
 
 4 - O montante dos suplementos integra, para todos os efeitos, a remuneração dos funcionários e agentes, estando sujeito aos descontos legais, incluindo os respeitantes à aposentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 532/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/532-1999-632721), em vigor a partir de 1999-12-16

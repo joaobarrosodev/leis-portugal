@@ -27,3 +27,5 @@
 [Artigo 12.º — Competências da comissão de fiscalização](artigo-0012.md)
 
 [Artigo 13.º — Apoio e instalações](artigo-0013.md)
+
+[Assinatura](assinatura.md)
