@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Sobral da Abelheira, município de Mafra, com uma área de 1492,1884 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Sobral da Abelheira, município de Mafra, com a área de 1187,5346 ha.
+
+> Alterado pelo/a [Portaria n.º 611/97](https://diariodarepublica.pt/dr/detalhe/portaria/611-1997-204451), publicado em 1997-08-07.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 611/97](https://diariodarepublica.pt/dr/detalhe/portaria/611-1997-204451), publicado em 1997-08-07.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, à Associação de Caçadores do Sobral da Abelheira e Gradil (registo no Instituto Florestal n.º 3.1038.91), com sede no lugar do Codeçal, Sobral da Abelheira, Mafra, a zona de caça associativa de Sobral da Abelheira (processo n.º 1120 do Instituto Florestal).
 
@@ -38,4 +44,4 @@ Assinada em 17 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/156b00/36523653.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/181b00/40884089.pdf)
