@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Sociedades de capital de risco
 
-As sociedades de capital de risco que venham a constituir-se até 31 de Dezembro de 1990 beneficiam de isenção de IRC no ano da sua constituição e nos quatro anos seguintes, com excepção dos juros de depósito, que serão tributados à taxa de 20%.
+Às sociedades de capital de risco aplica-se o regime fiscal das sociedades gestoras de participações sociais.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01

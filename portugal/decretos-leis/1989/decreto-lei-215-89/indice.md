@@ -88,13 +88,13 @@
 
 [Artigo 20.º — Fundos de pensões e equiparáveis](anexo/artigo-0020.md)
 
-[Artigo 20.º-A — Contribuições das entidades patronais para regimes de segurança social](anexo/artigo-0020-a.md)
+[Artigo 20.º-A — Contribuição das entidades patronais para regimes de segurança social](anexo/artigo-0020-a.md)
 
 [Artigo 21.º — Fundos de poupança-reforma, poupança-educação e poupança-reforma/educação](anexo/artigo-0021.md)
 
 [Artigo 21.º-A — Planos de poupança em acções](anexo/artigo-0021-a.md)
 
-[Artigo 22.º — Caixas de crédito agrícola mútuo](anexo/artigo-0022.md)
+[Artigo 22.º — Aplicações por prazo superior a cinco anos](anexo/artigo-0022.md)
 
 [Artigo 22.º-A](anexo/artigo-0022-a.md)
 
@@ -146,11 +146,11 @@
 
 [Artigo 37.º — Certificados de depósito](anexo/artigo-0037.md)
 
-[Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
+[Artigo 38.º — Conta poupança-habitação](anexo/artigo-0038.md)
 
 [Artigo 39.º — Contas poupança-reformados](anexo/artigo-0039.md)
 
-[Artigo 40.º — Contas poupança-emigrantes e outras](anexo/artigo-0040.md)
+[Artigo 40.º — Contas poupança-emigrantes](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos de instituições de crédito não residentes](anexo/artigo-0040-a.md)
 
@@ -194,7 +194,7 @@
 
 [Artigo 49.º-D — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0049-d.md)
 
-[Artigo 49.º-E — Energias renováveis e despesas com aconselhamento jurídico e patrocínio judiciário](anexo/artigo-0049-e.md)
+[Artigo 49.º-E — Despesas com aconselhamento jurídico e patrocínio judiciário](anexo/artigo-0049-e.md)
 
 [Artigo 49.º-F — Entidades gestoras de sistemas de embalagem e resíduos de embalagens](anexo/artigo-0049-f.md)
 

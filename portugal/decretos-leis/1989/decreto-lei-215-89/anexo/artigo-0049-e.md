@@ -1,8 +1,6 @@
-###### Artigo 49.º-E — Energias renováveis e despesas com aconselhamento jurídico e patrocínio judiciário
+###### Artigo 49.º-E — Despesas com aconselhamento jurídico e patrocínio judiciário
 
-1 - São dedutíveis à colecta do IRS 20% das importâncias despendidas com a aquisição de equipamentos novos para utilização de energias renováveis não susceptíveis de serem considerados custos nas categorias B, C ou D, com o limite de 25500$00.
-
-2 - São igualmente dedutíveis à colecta, nos termos e condições previstos no número anterior, 20% das despesas suportadas com a obtenção de aconselhamento jurídico e patrocínio judiciário, com o limite de 25500$00.
+São dedutíveis à colecta do IRS 20% das despesas suportadas com a obtenção de aconselhamento jurídico e patrocínio judiciário, com o limite de 26200$00.
 
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01
 
