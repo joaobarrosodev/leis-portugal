@@ -1,6 +1,6 @@
 ###### Artigo 13.º
 
-1. As instalações eléctricas de 5.ª categoria não necessitam de licença para o estabelecimento, mas ficam permanentemente sujeitas à fiscalização técnica do Governo, bem como à fiscalização exercida pelo respectivo distribuidor público, o qual deverá proceder à vistoria dessas instalações antes da sua entrada em exploração.
+1 - As instalações eléctricas de 5.ª categoria não necessitam de licença para o estabelecimento, mas estão permanentemente sujeitas à fiscalização das delegações regionais do Ministério da Indústria e Energia e à inspecção exercida pelas associações inspectoras de instalações eléctricas antes da sua entrada em exploração.
 
 2. Os elevadores eléctricos, escadas e tapetes rolantes destinados ao transporte de pessoas, ou semelhantes, não poderão entrar em exploração antes de terem sido vistoriados pela respectiva direcção de fiscalização eléctrica.
 
@@ -9,5 +9,7 @@
 § 2.º Todas as instalações desta categoria não abrangidas pelo parágrafo anterior poderão ser ligadas sem necessidade de qualquer autorização prévia desde que satisfaçam às normas de segurança fixadas nos regulamentos em vigor.
 
 § 3.º O estabelecimento das instalações de 5.ª categoria no interior dos prédios poderá ser feito pelos proprietários dêstes ou pelos seus inquilinos; nesta última hipótese o senhorio não poderá opor-se ao estabelecimento nem à exploração da instalação, desde que esta satisfaça às condições de segurança regulamentares e não danifique a construção.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 272/92 - Diário da República n.º 279/1992, Série I-A de 1992-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1992-597570), em vigor a partir de 1993-02-01
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

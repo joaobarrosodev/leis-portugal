@@ -14,6 +14,8 @@ Para linhas ou ramais de tracção eléctrica ... 200$00
 
 Para quaisquer outras instalações ... 50$00
 
-§ 1.º Quando a instalação projectada compreender duas ou mais partes, às quais correspondam taxas suplementares diferentes, cobrar-se-á apenas a taxa mais elevada pelo licenciamento de todo o conjunto.
+§ 1.º (Revogado);
 
 § 2.º Ao mesmo tempo será também enviada ao requerente uma guia de emolumentos na importância fixa de 35$00, conforme o disposto no artigo 17.º; esta guia substitue para todos os efeitos os emolumentos que se cobravam, nos termos do artigo 7.º do decreto n.º 12:445, de 29 de Setembro de 1926, pela entrada dos requerimentos de licença de estabelecimento e de vistoria.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/93 - Diário da República n.º 6/1993, Série I-A de 1993-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1993-283681), em vigor a partir de 1993-03-09
