@@ -1,17 +1,9 @@
-###### Artigo 17º
+###### Artigo 17.º
 
-1. Sempre que seja feita referência ao procedimento previsto no presente artigo, a Comissão será assistida por um Comité denominado Comité Permanente dos Materiais de Propagação de Plantas Ornamentais, presidido por um representante da Comissão.
+1. A Comissão é assistida pelo Comité Permanente dos Materiais de Propagação de Plantas Ornamentais.
 
-2. O representante da Comissão submeterá à apreciação do comité permanente um projecto das medidas a tomar. O comité permanente emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.o e 7.o da Decisão 1999/468/CE ([9](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0009)).
 
-3. a) A Comissão adoptará medidas que são imediatamente aplicáveis.
+O prazo previsto no n.o 3 do artigo 4.o da Decisão 1999/468/CE é de um mês.
 
-b) Todavia, se não forem conformes com o parecer emitido pelo comité, essas medidas serão imediatamente comunicadas pela Comissão ao Conselho.
-
-Nesse caso:
-
-- a Comissão pode diferir por um período de um mês, no máximo, a contar da data dessa comunicação, a aplicação das medidas que aprovou,
-
-- o Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto no primeiro travessão.
-
-4. O comité pode, a pedido do presidente ou de um dos Estados-membros, examinar quaisquer questões relevantes para o assunto objecto da presente directiva.
+3. O comité aprovará o seu regulamento interno.

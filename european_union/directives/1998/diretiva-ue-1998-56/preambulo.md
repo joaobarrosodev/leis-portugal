@@ -1,16 +1,34 @@
-**Directiva 98/56/CE do Conselho de 20 de Julho de 1998 relativa à comercialização de materiais de propagação de plantas ornamentais** *Jornal Oficial nº L 226 de 13/08/1998 p. 0016 - 0023*
+1998L0056 — PT — 10.07.2003 — 002.001
 
-DIRECTIVA 98/56/CE DO CONSELHO de 20 de Julho de 1998 relativa à comercialização de materiais de propagação de plantas ornamentais
+Este documento constitui um instrumento de documentação e não vincula as instituições
+
+[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998L0056:PT:NOT) [DIRECTIVA 98/56/CE DO CONSELHO de 20 de Julho de 1998 relativa à comercialização de materiais de propagação de plantas ornamentais](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998L0056:PT:NOT) (JO L 226, 13.8.1998, p.16)
+
+Alterado por:
+
+|  |  | Jornal Oficial |  |  |
+| --- | --- | --- | --- | --- |
+| No | page | date |  |  |
+| [►M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0806:PT:NOT) | [Regulamento (CE) n.o 806/2003 do Conselho de 14 de Abril de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0806:PT:NOT) | L 122 | 1 | 16.5.2003 |
+| [►M2](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0061:PT:NOT) | [Directiva 2003/61/CE do Conselho de 18 de Junho de 2003](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003L0061:PT:NOT) | L 165 | 23 | 3.7.2003 |
+
+[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31998L0056:PT:NOT)
+
+DIRECTIVA 98/56/CE DO CONSELHO
+
+de 20 de Julho de 1998
+
+relativa à comercialização de materiais de propagação de plantas ornamentais
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 43º,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 43.o,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0003)),
 
 (1) Considerando que a produção de plantas ornamentais ocupa um lugar importante na agricultura da Comunidade;
 
@@ -18,9 +36,9 @@ Tendo em conta o parecer do Comité Económico e Social (3),
 
 (3) Considerando que o estabelecimento de condições harmonizadas a nível comunitário irá garantir que, em toda a Comunidade, os compradores recebam materiais de propagação em bom estado fitossanitário e de boa qualidade;
 
-(4) Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa a medidas de protecção contra a introdução na Comunidade de organismos prejudiciais às plantas e produtos vegetais e contra a sua propagação no interior da Comunidade (4);
+(4) Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa a medidas de protecção contra a introdução na Comunidade de organismos prejudiciais às plantas e produtos vegetais e contra a sua propagação no interior da Comunidade ([4](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0004));
 
-(5) Considerando que é conveniente estabelecer normas comunitárias para todos os géneros e espécies de plantas ornamentais na Comunidade, com excepção dos abrangidos pelo Regulamento (CE) nº 338/97 do Conselho, de 9 de Dezembro de 1996, relativo à protecção de espécies da fauna e flora selvagens através do controlo do seu comércio (5);
+(5) Considerando que é conveniente estabelecer normas comunitárias para todos os géneros e espécies de plantas ornamentais na Comunidade, com excepção dos abrangidos pelo Regulamento (CE) n.o 338/97 do Conselho, de 9 de Dezembro de 1996, relativo à protecção de espécies da fauna e flora selvagens através do controlo do seu comércio ([5](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0005));
 
 (6) Considerando que, sem prejuízo das disposições fitossanitárias contidas na Directiva 77/93/CEE, é conveniente não aplicar as citadas normas comunitárias relativas à comercialização de materiais de propagação quando se provar que esses materiais e plantas se destinam à exportação para países terceiros, uma vez que as disposições em vigor nesses países podem ser diferentes das previstas na presente directiva;
 
@@ -46,13 +64,13 @@ Tendo em conta o parecer do Comité Económico e Social (3),
 
 (17) Considerando que, para facilitar a aplicação eficaz da presente directiva, a Comissão deve ser incumbida da adopção de medidas com esse objectivo; que essas medidas devem ser adoptadas por um processo que implique uma colaboração estreita entre a Comissão e os Estados-membros no âmbito do Comité Permanente dos Materiais de Propagação e das Plantas Ornamentais;
 
-(18) Considerando que a Directiva 91/682/CEE do Conselho, de 19 de Dezembro de 1991, relativa à comercialização de plantas ornamentais e materiais de propagação de plantas ornamentais (6) estabeleceu condições harmonizadas a nível comunitário destinadas a assegurar que os compradores recebem, em toda a Comunidade, materiais de propagação e plantas ornamentais sãos e de boa qualidade;
+(18) Considerando que a Directiva 91/682/CEE do Conselho, de 19 de Dezembro de 1991, relativa à comercialização de plantas ornamentais e materiais de propagação de plantas ornamentais ([6](http://publications.europa.eu/resource/cellar/f5c9950d-f550-4ed1-8df5-e0f8364d507e.0018.02/DOC_1#E0006)) estabeleceu condições harmonizadas a nível comunitário destinadas a assegurar que os compradores recebem, em toda a Comunidade, materiais de propagação e plantas ornamentais sãos e de boa qualidade;
 
 (19) Considerando que os Estados-membros tiveram dificuldades na interpretação e transposição dessa directiva;
 
 (20) Considerando que essa directiva foi considerada adequada para inclusão na iniciativa SLIM (simplificação da legislação do mercado interno) lançada pela Comissão em Maio de 1996;
 
-(21) Considerando que a equipa SLIM - Plantas ornamentais fez várias recomendações destinadas a simplificar a directiva em questão; que essas recomendações constam da comunicação da Comissão ao Conselho e ao Parlamento Europeu sobre a iniciativa SLIM;
+(21) Considerando que a equipa SLIM — Plantas ornamentais fez várias recomendações destinadas a simplificar a directiva em questão; que essas recomendações constam da comunicação da Comissão ao Conselho e ao Parlamento Europeu sobre a iniciativa SLIM;
 
 (22) Considerando que essas recomendações diziam respeito às pessoas a ser controladas pela directiva, às espécies a incluir no âmbito da directiva, à autenticidade varietal, às inter-relações com a Directiva 77/93/CEE, e à equivalência de países terceiros;
 
