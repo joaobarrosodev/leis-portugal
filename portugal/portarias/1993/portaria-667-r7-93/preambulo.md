@@ -6,7 +6,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Vila de Ala, município de Mogadouro, com uma área de 1995 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Vila de Ala, município de Mogadouro, com uma área de 1950 ha.
+
+> Alterado pelo/a [Portaria n.º 319/94](https://diariodarepublica.pt/dr/detalhe/portaria/319-1994-301221), publicado em 1994-05-26.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caça e Pesca de Vila de Ala (registo no Instituto Florestal n.º 1.1299.93), com sede em Vila de Ala, Mogadouro, a zona de caça associativa de Vila de Ala (processo n.º 1478 do Instituto Florestal).
 
