@@ -12,7 +12,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Bárrio e Vestiaria, município de Alcobaça, com uma área de 1975 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Bárrio e Vestiaria, município de Alcobaça, com a área de 1100 ha.
+
+> Alterado pelo/a [Portaria n.º 741/97](https://diariodarepublica.pt/dr/detalhe/portaria/741-1997-193422), publicado em 1997-08-25.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 741/97](https://diariodarepublica.pt/dr/detalhe/portaria/741-1997-193422), publicado em 1997-08-25.
 
 2.º Pelo presente diploma é concessionada, até 15 de Julho de 1998, à Associação de Caça e Pesca da Freguesia do Bárrio (registo no Instituto Florestal n.º 3.1056.91), com sede no Largo de João Soares, Bárrio, Alcobaça, a zona de caça associativa da freguesia do Bárrio (processo n.º 1256 do Instituto Florestal).
 
@@ -38,4 +44,4 @@ Assinada em 31 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/149b00/34473447.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/195b00/43964396.pdf)
