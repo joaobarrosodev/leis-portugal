@@ -1,22 +1,6 @@
-### CAPÍTULO I — Constituição e fins
+###### Artigo 3.º
 
-Artigo 1.º - 1. O Instituto dos Cereais, criado ao abrigo do disposto no artigo 5.º do [Decreto-Lei n.º 283/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1972-676052), de 11 de Agosto, é um organismo de coordenação económica dotado de personalidade jurídica e autonomia financeira.
-
-2. A acção do Instituto exerce-se em toda a área do continente e ilhas adjacentes.
-
-3. O Instituto tem a sua sede em Lisboa, podendo estabelecer delegações onde for julgado necessário.
-
-Art. 2.º São atribuições do Instituto:
-
-a) Coordenar e disciplinar as actividades de produção, transformação e comercialização de cereais, sementes forraginosas, farinhas, sêmolas, pão e produtos afins, massas alimentícias, bolachas, e biscoitos e, em geral, dos produtos e subprodutos das indústrias transformadoras dos sectores coordenados, ficando os respectivos organismos corporativos obrigados a cumprir e a fazer cumprir as instruções regulamentares emanadas do Instituto;
-
-b) Assegurar o abastecimento de cereais e dos produtos das actividades coordenadas, tendo em conta a defesa da produção, as exigências do consumo e os superiores interesses da economia nacional;
-
-c) Realizar estudos técnicos e económicos relativos aos sectores coordenados, suas matérias-primas e respectivos produtos;
-
-d) Certificar a origem e a qualidade dos produtos.
-
-Art. 3.º - 1. Para o desempenho das suas atribuições, compete, em especial, ao Instituto:
+1. Para o desempenho das suas atribuições, compete, em especial, ao Instituto:
 
 a) Propor as condições a que devem obedecer as actividades coordenadas e prestar-lhes assistência técnica, em ordem ao aperfeiçoamento do fabrico, rendibilidade da exploração e melhoria da qualidade dos produtos;
 
