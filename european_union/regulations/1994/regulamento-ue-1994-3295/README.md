@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-12-30 | Regulamento (CE) nº 3295/94 do Conselho, de 22 de Dezembro de 1994 |
+| 2004-07-01 | leis-portugal (ato por identificar) |
