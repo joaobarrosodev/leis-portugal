@@ -22,7 +22,9 @@
 
 [Artigo 5.º — Órgãos](artigo-0005.md)
 
-#### Secção II — Presidente da Assembleia da República
+#### Secção II — Presidente e Mesa da Assembleia da República
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01
 
 [Artigo 6.º — Competência](artigo-0006.md)
 
@@ -36,11 +38,15 @@
 
 [Artigo 11.º — Apoio aos vice-presidentes](artigo-0011.md)
 
+[Artigo 11.º-A — Apoio aos Secretários da Mesa](artigo-0011-a.md)
+
+[Artigo 11.º-B — Ex-Presidentes da Assembleia da República](artigo-0011-b.md)
+
 #### Secção III — Conselho de Administração
 
 [Artigo 12.º — Definição e composição](artigo-0012.md)
 
-[Artigo 13.º — Atribuições](artigo-0013.md)
+[Artigo 13.º — Competências](artigo-0013.md)
 
 [Artigo 14.º — Funcionamento](artigo-0014.md)
 
@@ -74,27 +80,13 @@
 
 [Artigo 24.º — Âmbito funcional e designação](artigo-0024.md)
 
-##### Subsecção III — Assessoria Jurídica
+#### Secção III — Outros serviços
 
-[Artigo 25.º — Âmbito funcional](artigo-0025.md)
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01
 
-##### Subsecção IV — Gabinete de Estudos Parlamentares
+[Artigo 27.º — Unidades orgânicas](artigo-0027.md)
 
-[Artigo 26.º — Âmbito funcional e estruturação](artigo-0026.md)
-
-#### Secção III — Direcções-gerais e outros serviços
-
-##### Subsecção I — Unidades orgânicas
-
-[Artigo 27.º — Estrutura](artigo-0027.md)
-
-##### Subsecção II — Direcção-Geral de Apoio Parlamentar
-
-[Artigo 28.º — Atribuições](artigo-0028.md)
-
-[Artigo 29.º — Competências](artigo-0029.md)
-
-[Artigo 30.º — Estrutura](artigo-0030.md)
+[Artigo 28.º — Centro de Estudos Parlamentares](artigo-0028.md)
 
 [Artigo 31.º — Direcção de Serviços de Apoio Técnico e de Secretariado](artigo-0031.md)
 
@@ -102,29 +94,15 @@
 
 [Artigo 33.º — Depósito legal](artigo-0033.md)
 
-##### Subsecção III — Direcção-Geral de Administração e Informática
-
-[Artigo 34.º — Atribuições](artigo-0034.md)
-
-[Artigo 35.º — Competência](artigo-0035.md)
-
-[Artigo 36.º — Estrutura](artigo-0036.md)
-
 [Artigo 37.º — Direcção de Serviços Administrativos e Financeiros](artigo-0037.md)
 
 [Artigo 38.º — Centro de Informática](artigo-0038.md)
 
-##### Subsecção IV — Direcção de Serviços de Relações Públicas e Internacionais
-
-[Artigo 39.º — Atribuições](artigo-0039.md)
-
-[Artigo 40.º — Competências](artigo-0040.md)
-
-[Artigo 41.º — Estrutura](artigo-0041.md)
-
-##### Subsecção V — Museu da Assembleia da República
+[Artigo 39.º — Gabinete de Relações Públicas e Internacionais](artigo-0039.md)
 
 [Artigo 42.º — Museu](artigo-0042.md)
+
+[Artigo 42.º-A — Gabinete Médico e de Enfermagem](artigo-0042-a.md)
 
 #### Secção IV — Serviço de Segurança
 
@@ -136,7 +114,7 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 45.º — Estatuto do pessoal parlamentar](artigo-0045.md)
+[Artigo 45.º — Estatuto de pessoal da Assembleia da República](artigo-0045.md)
 
 [Artigo 46.º — Quadro de pessoal](artigo-0046.md)
 
@@ -152,15 +130,15 @@
 
 [Artigo 52.º — Regime especial de trabalho](artigo-0052.md)
 
-[Artigo 53.º — Regime remuneratório do pessoal da Assembleia da República e dos gabinetes](artigo-0053.md)
+[Artigo 53.º — Regime remuneratório do pessoal da Assembleia da República e dos Gabinetes](artigo-0053.md)
 
 [Artigo 54.º — Bolsas de estudo](artigo-0054.md)
+
+[Artigo 54.º-A — Estágios](artigo-0054-a.md)
 
 #### Secção II — Pessoal dirigente
 
 [Artigo 55.º — Nomeação](artigo-0055.md)
-
-[Artigo 56.º — Directores-gerais](artigo-0056.md)
 
 [Artigo 57.º — Directores de serviços](artigo-0057.md)
 
@@ -168,17 +146,19 @@
 
 #### Secção III — Requisição, destacamento, prestação de serviços e pessoal além do quadro
 
-[Artigo 59.º — Requisição de técnicos](artigo-0059.md)
+[Artigo 59.º — Requisição e destacamento](artigo-0059.md)
 
-[Artigo 60.º — Prestação de serviços](artigo-0060.md)
+[Artigo 60.º — Contratos de trabalho e de prestação de serviços](artigo-0060.md)
 
-[Artigo 61.º — Pessoal além do quadro](artigo-0061.md)
+### Capítulo VII — Apoio aos partidos, grupos parlamentares e comissões parlamentares.
 
-### Capítulo VII — Apoio aos partidos e grupos parlamentares
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01
 
 [Artigo 62.º — Gabinetes dos grupos parlamentares](artigo-0062.md)
 
 [Artigo 63.º — Subvenções aos partidos e grupos parlamentares](artigo-0063.md)
+
+[Artigo 63.º-A — Apoio às comissões parlamentares](artigo-0063-a.md)
 
 ### Capítulo VIII — Orçamento
 
@@ -210,19 +190,15 @@
 
 ### Capítulo IX — Disposições finais e transitórias
 
-[Artigo 74.º — Instalações dos CTT, TLP e serviço bancário](artigo-0074.md)
+[Artigo 74.º — Instalações de serviços](artigo-0074.md)
 
 [Artigo 75.º — Gratificação ao destacamento da Guarda Nacional Republicana e da Polícia de Segurança Pública](artigo-0075.md)
 
 [Artigo 76.º — Legislação aplicável e direito subsidiário](artigo-0076.md)
 
-[Artigo 77.º — Regularização das situações de acumulação e incompatibilidade](artigo-0077.md)
-
-[Artigo 78.º — Exercício transitório de atribuições](artigo-0078.md)
-
 [Artigo 79.º — Execução orçamental](artigo-0079.md)
 
-[Artigo 80.º — Direito à integração do pessoal dos gabinetes dos grupos e agrupamentos parlamentares](artigo-0080.md)
+[Artigo 80.º — Direito à integração do pessoal dos gabinetes dos grupos parlamentares](artigo-0080.md)
 
 [Artigo 81.º — Norma interpretativa](artigo-0081.md)
 

@@ -4,7 +4,7 @@
 
 a) Propor alterações ao quadro da Assembleia da República, bem como os regulamentos necessários à organização interna e ao funcionamento dos serviços;
 
-b) Propor a abertura de concursos e o provimento do pessoal não dirigente;
+b)  Propor a celebração de contratos de pessoal, a abertura de concursos e nomear o pessoal não dirigente
 
 c) Coordenar a elaboração das propostas referentes aos planos, anuais e plurianuais, de actividades, ao orçamento, ao relatório e à conta;
 
@@ -22,6 +22,10 @@ d) Autorizar ou determinar a movimentação e colocação de funcionários dentr
 
 e) Despachar os requerimentos dos funcionários solicitando a aposentação ou apresentação a junta médica, ordinária ou extraordinária, bem como aqueles em que seja solicitada a exoneração.
 
+f)Conceder licenças aos funcionários segundo os critérios definidos pelo Conselho de Administração.
+
 3 - O secretário-geral da Assembleia da República pode delegar as competências próprias e subdelegar as que lhe tenham sido delegadas com autorização expressa de subdelegação.
 
 4 - Das decisões do secretário-geral da Assembleia da República cabe recurso hierárquico para o Presidente da Assembleia da República.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01

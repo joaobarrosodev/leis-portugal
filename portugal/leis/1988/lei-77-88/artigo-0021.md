@@ -6,8 +6,10 @@
 
 3 - O secretário-geral da Assembleia da República não pode exercer actividades profissionais privadas nem desempenhar outras funções públicas, salvo as que resultem de inerência ou de actividades de reconhecido interesse público cujo exercício seja autorizado por despacho do Presidente da Assembleia da República.
 
-4 - O secretário-geral da Assembleia da República é substituído nas suas faltas e impedimentos pelo director-geral que o Presidente da Assembleia da República designar.
+4-O Secretário-Geral é substituído nas suas faltas e impedimentos pelo director de serviços que o Presidente da Assembleia da República designar.
 
 5 - A remuneração do secretário-geral da Assembleia da República é igual ao vencimento base fixado para o cargo de director-geral, acrescido da diferença entre o vencimento deste e o de subdirector-geral.
 
 6 - Ao secretário-geral da Assembleia da República poderá ser atribuído, a título permanente ou eventual, um abono para despesas de representação, a fixar pelo Presidente da Assembleia da República, ouvido o Conselho de Administração, o qual não poderá exceder os limites estabelecidos para os secretários-gerais dos outros órgãos de soberania.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01

@@ -37,3 +37,5 @@ b) A Divisão de Edições;
 c) A Biblioteca;
 
 d) O Arquivo Histórico-Parlamentar.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01

@@ -4,4 +4,6 @@
 
 2 - Ao chefe de gabinete do Presidente da Assembleia da República pode ser atribuído, nos limites em vigor para o Gabinete do Primeiro-Ministro, a título permanente ou eventual, um abono para despesas de representação, a fixar pelo Presidente, ouvido o Conselho de Administração.
 
-3 - O pessoal do Gabinete do Presidente da Assembleia da República não abrangido por qualquer regime de segurança social beneficiará, a partir da data da sua nomeação, do regime de previdência aplicável ao funcionalismo público, podendo optar por este no caso de ser abrangido por qualquer outro.
+3 - O pessoal do Gabinete do Presidente da Assembleia da República não abrangido por qualquer regime de segurança social beneficiará, a partir da data da sua nomeação, do aplicável aos funcionários da Assembleia da República, podendo optar por este no caso de ser abrangido por qualquer outro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/93 - Diário da República n.º 192/1993, Série I-A de 1993-08-17](https://diariodarepublica.pt/dr/detalhe/lei/59-1993-329986), em vigor a partir de 1993-09-01
