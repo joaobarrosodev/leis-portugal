@@ -8,26 +8,22 @@ Nestes termos:
 
 Manda o Governo da República Portuguesa. pelo Secretário de Estado do Comércio, ao abrigo do disposto no artigo 37.º do [Decreto-Lei n.º 491/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/491-1970-147601), de 22 de Outubro, o seguinte:
 
-1.º É autorizado o fabrico, no arquipélago da Madeira, dos seguintes tipos de farinha de milho destinada a usos culinários:
+1.º (Revogado.)
 
-a) Farinha de milho em rama;
+> Revogado pelo/a [Portaria n.º 642/74](https://diariodarepublica.pt/dr/detalhe/portaria/642-1974-483417), publicado em 1974-10-04.
 
-b) Farinha de milho com desgerminação.
+2.º (Revogado.)
 
-2.º O milho necessário ao fabrico das farinhas será fornecido pela Federação Nacional dos Produtores de Trigo e entregue directamente, no cais de desembarque, aos armazenistas de mercearia ou aos industriais de moagem, ao preço de 1$821 por quilograma.
+3.º (Revogado.)
 
-3.º O teor em gordura da farinha de milho com desgerminação não poderá exceder 1,1 por cento.
+4.º (Revogado.)
 
-4.º A farinha de milho em rama será vendida aos preços seguintes:
+5.º (Revogado.)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1972/11/27000/16941694.pdf)
+> Alterado pelo/a [Portaria n.º 904/73](https://diariodarepublica.pt/dr/detalhe/portaria/904-1973-411168), publicado em 1973-12-20.
 
-5.º A farinha de milho com desgerminação será vendida embalada e aos preços seguintes:
+6.º (Revogado.)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1972/11/27000/16941694.pdf)
-
-6.º O governador do Distrito Autónomo do Funchal fica autorizado a regular os preços das farinhas de milho nos concelhos rurais, tendo exclusivamente em conta os respectivos encargos de transporte.
-
-7.º Fica revogada a determinação constante da nota oficiosa de 3 de Outubro de 1947, emanada do Governo do Distrito Autónomo do Funchal, na parte respeitante a farinhas.
+7.º (Revogado.)
 
 Secretaria de Estado do Comércio, 9 de Novembro de 1972. - O Secretário de Estado do Comércio, Alexandre de Azeredo Vaz Pinto.
