@@ -1,4 +1,4 @@
-###### ARTIGO 15.º — (Divisão de Organização e Informática)
+###### Artigo 15.º — (Divisão de Organização e Informática)
 
 Compete à Divisão de Organização e Informática:
 

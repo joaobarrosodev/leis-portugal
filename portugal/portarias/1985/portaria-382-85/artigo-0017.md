@@ -1,4 +1,4 @@
-###### ARTIGO 17.º — (Centro de Relações Públicas e Documentação)
+###### Artigo 17.º — (Centro de Relações Públicas e Documentação)
 
 1 - Compete ao Centro de Relações Públicas e Documentação:
 

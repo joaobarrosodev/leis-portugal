@@ -1,4 +1,4 @@
-###### ARTIGO 13.º — (Tesouraria)
+###### Artigo 13.º — (Tesouraria)
 
 Compete à Tesouraria:
 

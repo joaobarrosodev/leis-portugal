@@ -1,4 +1,4 @@
-###### ARTIGO 9.º — (Divisão de Acção Social)
+###### Artigo 9.º — (Divisão de Acção Social)
 
 Compete à Divisão de Acção Social:
 

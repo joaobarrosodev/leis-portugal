@@ -1,4 +1,4 @@
-###### ARTIGO 12.º — (Repartição de Contabilidade)
+###### Artigo 12.º — (Repartição de Contabilidade)
 
 1 - A Repartição de Contabilidade é constituída por 3 secções.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 6.º — (Direcção de Serviços de Segurança Social)
+###### Artigo 6.º — (Direcção de Serviços de Segurança Social)
 
 1 - A Direcção de Serviços de Segurança Social compreende a Repartição de Identificação e Registo de Remunerações, a Repartição de Atribuição de Prestações, a Divisão de Acção Social e estabelecimentos integrados no Centro.
 

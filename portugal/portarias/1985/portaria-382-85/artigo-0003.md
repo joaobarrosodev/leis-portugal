@@ -1,4 +1,4 @@
-###### ARTIGO 3.º — (Órgãos)
+###### Artigo 3.º — (Órgãos)
 
 São órgãos do Centro:
 
