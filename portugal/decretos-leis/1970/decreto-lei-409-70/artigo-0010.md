@@ -1,0 +1,3 @@
+###### Artigo 10.º
+
+Sempre que as necessidades do Serviço de Mecanografia e Estatística o aconselharem, poderão ser contratados, além dos quadros, técnicos nacionais ou estrangeiros, nas condições fixadas por despacho do Secretário de Estado da Aeronáutica, com o acordo do Ministro das Finanças, e, quando a urgência ou o volume dos trabalhos o exigir, poderá o mesmo Serviço recorrer a pessoal eventual, ao regime de horas extraordinárias ou também à prestação de serviços por empresas da especialidade, mediante prévia autorização de despesas pelo Secretário de Estado da Aeronáutica, em face das disponibilidades de verbas que serão inscritas anualmente para estes efeitos nos orçamentos da Força Aérea.
