@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-06-19 | Directiva 80/590/CEE da Comissão, de 9 de Junho de 1980 |
+| 2004-12-03 | leis-portugal (ato por identificar) |
