@@ -18,6 +18,10 @@ b) Matemática Aplicada em Ciências Actuariais;
 
 c) Matemática Aplicada em Investigação Operacional;
 
+d) Matemática Aplicada em Ciências Estatísticas.
+
+> Aditado pelo/a [Portaria n.º 945/89](https://diariodarepublica.pt/dr/detalhe/portaria/945-1989-549411), publicado em 1989-10-21.
+
 ministrando, em consequência, o respectivo curso.
 
 2.º
