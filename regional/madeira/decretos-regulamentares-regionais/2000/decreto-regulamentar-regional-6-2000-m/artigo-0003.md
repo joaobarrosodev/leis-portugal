@@ -20,7 +20,7 @@ Artigo 18.º-C
 
 Regras de transição para a carreira de coordenador
 
-1 - Os chefes de secção actualmente afectos à DRTT transitam, independentemente de quaisquer formalidades, para a categoria de coordenador especialista.
+1 - Os chefes de secção actualmente afectos à DRTT transitam, independentemente de quaisquer formalidades, para a categoria de coordenador.
 
 2 - A transição faz-se índice igual ou, na falta de coincidência, índice mais aproximado àquele em que se encontrem posicionados.
 
@@ -47,3 +47,7 @@ Chefes de departamento
 Artigo 21.º-B
 
 Com a entrada em vigor do presente diploma são extintos os lugares de chefe de repartição.»
+
+> Revogado pelo/a Artigo 100.º do/a [Decreto Regulamentar Regional n.º 7/2001/M - Diário da República n.º 109/2001, Série I-B de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2001-314198), em vigor a partir de 2001-05-12
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5-I/2000 - Diário da República n.º 77/2000, 3º Suplemento, Série I-B de 2000-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-i-2000-184044), produz efeitos a partir de 2000-03-16

@@ -115,3 +115,5 @@ Carreira de inspector de viação
 3 - O recrutamento para as categorias de inspector de viação especialista principal, especialista, principal e de 1.ª classe faz-se de acordo com as regras estabelecidas nas alíneas b) e c) do n.º 1 do artigo 6.º do Decreto-Lei n.º 404-A/98, de 18 de Dezembro.
 
 4 - O recrutamento para a categoria de inspector de viação de 2.ª classe faz-se de acordo com o estabelecido na alínea d) do n.º 1 do artigo 6.º do Decreto-Lei n.º 404-A/98, de 18 de Dezembro, ou de entre indivíduos habilitados com o curso complementar do ensino secundário ou equivalente, aprovados em estágio, com classificação não inferior a Bom (14 valores), possuidores de carta de condução que os habilite para a condução de veículos das categorias A, B e C.»
+
+> Revogado pelo/a Artigo 100.º do/a [Decreto Regulamentar Regional n.º 7/2001/M - Diário da República n.º 109/2001, Série I-B de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2001-314198), em vigor a partir de 2001-05-12
