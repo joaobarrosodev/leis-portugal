@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-01-03 | Directiva 85/7/CEE do Conselho, de 19 de Dezembro de 1984 |
+| 2000-05-26 | leis-portugal (ato por identificar) |
