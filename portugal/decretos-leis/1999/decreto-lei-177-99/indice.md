@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Informação de preços](artigo-0009.md)
 
-[Artigo 10.º — Limitações no acesso ao serviço](artigo-0010.md)
+[Artigo 10.º — Limitações no acesso aos serviços](artigo-0010.md)
 
 [Artigo 11.º — Taxas](artigo-0011.md)
 
@@ -33,3 +33,5 @@
 [Artigo 15.º — Processamento e aplicação de coimas](artigo-0015.md)
 
 [Artigo 16.º — Direito transitório](artigo-0016.md)
+
+[Assinatura](assinatura.md)
