@@ -20,6 +20,10 @@ b) Não existam associações patronais ou sindicais e não seja possível aplic
 
 c) Não sejam designados vogais por alguma das associações patronais ou sindicais nos prazos estabelecidos.
 
-Art. 19.º - 1 - As decisões e deliberações das CCA serão tomadas por maioria, podendo o membro vencido consignar em acta a sua declaração de voto.
+Artigo 19.º
 
-2 - Exceptuam-se do disposto no número anterior os despachos de mero expediente, bem como os casos previstos no artigo anterior, em que o presidente terá voto de qualidade.
+1 - Sem prejuízo do disposto em matéria de arbitragem, as diligências de conciliação exprimem o mútuo consentimento das partes ou o seu dissentimento.
+
+2 - O presidente deve opor-se aos acordos de conciliação que entenda violarem a lei, mediante despacho devidamente fundamentado.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 29/96/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-1996-166672), publicado em 1996-11-13.
