@@ -1,7 +1,9 @@
-###### Artigo 19.º — Isenção de pena
+###### Artigo 19.º — Dispensa ou atenuação da pena
 
-1 - O infractor que, nos casos dos artigos anteriores, voluntariamente repudiar oferecimento ou promessa que tenha aceitado ou restituir o que indevidamente tiver recebido antes de praticado o acto ou de consumada a omissão ficará isento de pena.
+1 - Se o agente, nos casos previstos nos artigos 16.º e 17.º, voluntariamente repudiar o oferecimento ou a promessa que aceitara, ou restituir a vantagem, ou, tratando-se de coisa fungível, o seu valor, antes da prática do facto, é dispensado da pena.
 
-2 - Fica igualmente isento de pena o infractor que, nos casos dos artigos 16.º e 17.º, participe o crime às autoridades competentes antes de qualquer outro co-infractor e antes de ter sido iniciado procedimento criminal pelos correspondentes factos, sendo irrelevante a sua participação simultânea.
+2 - A dispensa de pena prevista no número anterior aproveitará ao agente da corrupção activa se o mesmo, voluntariamente, antes da prática do facto, retirar a promessa feita ou solicitar a restituição da vantagem dada.
 
-3 - A isenção de pena prevista no n.º 1 só aproveitará ao agente de corrupção activa se o mesmo voluntariamente aceitar o repúdio da promessa ou a restituição do dinheiro ou vantagem que houver feito ou dado.
+3 - A pena é especialmente atenuada se o agente, nos casos previstos nos artigos 16.º, 17.º e 18.º, auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01

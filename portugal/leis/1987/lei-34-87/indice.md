@@ -42,7 +42,7 @@
 
 [Artigo 18.º — Corrupção activa](artigo-0018.md)
 
-[Artigo 19.º — Isenção de pena](artigo-0019.md)
+[Artigo 19.º — Dispensa ou atenuação da pena](artigo-0019.md)
 
 [Artigo 20.º — Peculato](artigo-0020.md)
 
@@ -111,3 +111,5 @@
 ### Capítulo VI — Disposição final
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)
