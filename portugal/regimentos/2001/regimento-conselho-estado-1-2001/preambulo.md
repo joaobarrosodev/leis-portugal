@@ -10,7 +10,9 @@ Primeira alteração ao Regimento do Conselho de Estado, publicado no Diário da
 
 4 - As actas do Conselho de Estado não podem ser consultadas nem divulgadas, durante um período de 30 anos a contar do final do mandato presidencial em que se realizaram as reuniões a que respeitam.
 
-5 - Ficam ressalvadas a consulta e divulgação das actas, no todo em parte, em casos excepcionais por decisão do Presidente da República.
+5 - Ficam ressalvadas a consulta e divulgação das actas, no todo ou em parte, em casos excepcionais por decisão do Presidente da República.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 13/2001](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2001-313841), publicado em 2001-05-10.
 
 6 - Após o referido período de 30 anos, a consulta e a divulgação das actas podem ser efectuadas por solicitação dirigida ao Presidente da República.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-04-26 | Regimento do Conselho de Estado n.º 1/2001 |
+| 2001-05-10 | Declaração de Rectificação n.º 13/2001 |
