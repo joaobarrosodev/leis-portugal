@@ -92,7 +92,7 @@
 
 [Artigo 33.º — Legitimidade](artigo-0033.md)
 
-[Artigo 34.º — Requerimento de interposição do recurso](artigo-0034.md)
+[Artigo 34.º — (Requerimento de interposição do recurso)](artigo-0034.md)
 
 [Artigo 35.º — Decisão](artigo-0035.md)
 
