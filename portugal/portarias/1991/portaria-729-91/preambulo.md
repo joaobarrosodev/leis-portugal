@@ -1,6 +1,8 @@
 de 31 de Julho
 
-Encontrando-se a exercer funções há mais de um ano no Gabinete para a Pesquisa e Exploração de Petróleo, em regime de destacamento, a funcionária do quadro de efectivos interdepartamental do Ministério da Indústria e Energia;
+Encontrando-se a exercer funções há mais de um ano no Gabinete para a Pesquisa e Exploração de Petróleo, em regime de destacamento, a funcionária do quadro de efectivos interdepartamental do Ministério da Indústria e Energia Aurora Antónia Pais Pinção Costa;
+
+> Alterado pelo/a [Declaração de Rectificação n.º 206/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/206-1991-682182), publicado em 1991-09-30.
 
 Havendo interesse, por parte daquele Gabinete, na integração da referida funcionária:
 
