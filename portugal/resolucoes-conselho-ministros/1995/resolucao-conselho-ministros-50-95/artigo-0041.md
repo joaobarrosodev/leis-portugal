@@ -1,0 +1,3 @@
+###### Artigo 41.º — Área de protecção do Parque Natural da Ria Formosa
+
+Nos espaços agrícolas localizados na área de protecção do Parque Natural da Ria Formosa são aplicáveis os condicionamentos à edificação estabelecidos no artigo 39.º, sem prejuízo do disposto no [Decreto Regulamentar n.º 2/91](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-1991-507807), de 24 de Janeiro.
