@@ -1,0 +1,3 @@
+###### Artigo 6o
+
+As modificações necessárias para adaptar ao progresso técnico a lista dos parâmetros, o modo de expressão e os seus algarismos significativos especificados no Anexo II serão adoptados em conformidade com o procedimento estipulado no artigo 8o, desde que os aditamentos à lista não incluam parâmetros que sejam objecto da legislação comunitária e relativamente aos quais os dados estejam disponiveis em todas as estações de colheita de amostras ou de medida dos Estados-membros. As modificações do modo de expressão e dos algarismos significativos não devem acarretar modificações dos métodos de medida utilizados pelos Estados-membros nas diferentes estações do Anexo I.
