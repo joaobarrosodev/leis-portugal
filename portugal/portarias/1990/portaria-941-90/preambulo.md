@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados nas freguesias de Moçarria, Várzea e Almoster, concelho de Santarém, com uma área total de 676 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Moçarria, Várzea e Almoster, município de Santarém, com a área de 637,5420 ha.
+
+> Alterado pelo/a [Portaria n.º 642/97](https://diariodarepublica.pt/dr/detalhe/portaria/642-1997-204224), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 642/97](https://diariodarepublica.pt/dr/detalhe/portaria/642-1997-204224), publicado em 1997-08-08.
 
 2.º Nesta área, até ao dia 31 de Maio de 2000, é concessionada ao Clube de Caça e Pesca de Secorio (registo na Direcção-Geral das Florestas n.º 3.540.89) a exploração de uma zona de caça associativa (processo n.º 377 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 21 de Setembro de 1990.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/10/23000/41244124.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41344135.pdf)
