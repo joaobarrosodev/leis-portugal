@@ -1,6 +1,6 @@
-###### Artigo 97.º — (Morte ou incapacidade permanente de candidato)
+###### Artigo 97.º — Morte ou incapacidade permanente do candidato
 
-1 - Cabe ao procurador-geral da República promover a verificação da morte ou a declaração de incapacidade de qualquer candidato a Presidente da República, para os efeitos do n.º 3 do artigo 127.º da Constituição.
+1 - Cabe ao Procurador-Geral da República promover a verificação da morte ou a declaração de incapacidade de qualquer candidato a Presidente da República, para os efeitos do n.º 3 do artigo 124.º da Constituição.
 
 2 - O procurador-geral da República deve apresentar prova do óbito ou requerer a designação de 3 peritos médicos para verificarem a incapacidade do candidato, fornecendo neste caso ao Tribunal todos os elementos de prova de que disponha.
 
@@ -9,3 +9,5 @@
 4 - Os peritos apresentam o seu relatório no prazo de 1 dia se outro não for fixado pelo Tribunal, após o que este, em plenário, decide sobre a capacidade do candidato.
 
 5 - Verificado o óbito ou declarada a incapacidade do candidato, o presidente do Tribunal comunica imediatamente ao Presidente da República a correspondente declaração.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 13-A/98 - Diário da República n.º 48/1998, 1º Suplemento, Série I-A de 1998-02-26](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), em vigor a partir de 1998-02-27

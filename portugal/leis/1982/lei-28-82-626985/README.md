@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1985-11-27 | Lei n.º 143/85 |
 | 1989-09-12 | Lei n.º 85/89 |
 | 1995-09-06 | Lei n.º 88/95 |
+| 1998-02-27 | Lei n.º 13-A/98 |

@@ -1,7 +1,9 @@
-###### Artigo 46.º — (Secretaria)
+###### Artigo 46.º — Pessoal do Tribunal
 
-1 - A secretaria é dirigida por um secretário, sob a superintendência do presidente do Tribunal.
+1 - A secretaria e os serviços de apoio, salvo os gabinetes, são coordenados por um secretário-geral, sob a superintendência do presidente do Tribunal.
 
-2 - O secretário tem categoria idêntica à do secretário do Supremo Tribunal de Justiça.
+2 - Os direitos, deveres e regalias do pessoal do Tribunal constam de decreto-lei.
 
 3 - O pessoal da secretaria tem os direitos e regalias e está sujeito aos deveres e incompatibilidades do pessoal da secretaria do Supremo Tribunal de Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 13-A/98 - Diário da República n.º 48/1998, 1º Suplemento, Série I-A de 1998-02-26](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), em vigor a partir de 1998-02-27

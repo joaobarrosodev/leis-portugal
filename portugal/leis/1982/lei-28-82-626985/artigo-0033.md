@@ -1,3 +1,5 @@
-###### Artigo 33.º — (Passaporte)
+###### Artigo 33.º — Passaporte
 
-O presidente do Tribunal Constitucional tem direito a passaporte diplomático e os restantes juízes a passaporte especial, nos termos da respectiva legislação.
+Os juízes do Tribunal Constitucional têm direito a passaporte diplomático.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 13-A/98 - Diário da República n.º 48/1998, 1º Suplemento, Série I-A de 1998-02-26](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), em vigor a partir de 1998-02-27
