@@ -4,7 +4,7 @@
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/1986/05/11600/12171225.pdf)
 
-(nota a) Os bens de equipamento adquiridos em estado de uso deverão igualmente constar de listagem individualizada de idêntico modelo, a anexar.
+(nota a) Os bens de equipamento adquiridos em estado de uso, bem como os restantes elementos do activo fixo corpóreo, deverão igualmente constar de listagem individualizada de idêntico modelo, a anexar.
 
 2 - Equipamento de origem externa (ver nota a)
 
