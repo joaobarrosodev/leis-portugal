@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Depositantes](artigo-0002.md)
 
-[Artigo 3.º — Isenção de imposto sobre sucessões e doações](artigo-0003.md)
+[Artigo 3.º — Isenção de imposto sobre as sucessões e doações](artigo-0003.md)
 
 [Artigo 4.º — (Prazo contratual e montantes)](artigo-0004.md)
 
