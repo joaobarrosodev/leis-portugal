@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente despacho regulamenta, nos termos do [Decreto-Lei n.º 195/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1994-299449), de 19 de Julho, e da [Resolução do Conselho de Ministros n.º 68/94](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/68-1994-222627), de 11 de Agosto, o regime de apoio ao aproveitamento do potencial de recursos endógenos, adiante designado abreviadamente por regime, apoiando projectos de investimento na construção de centros produtores de energia eléctrica a partir de fontes renováveis e que sejam equiparáveis a infra-estruturas energéticas de serviço público, para o que deverão debitar toda a sua produção exclusivamente na rede pública.
