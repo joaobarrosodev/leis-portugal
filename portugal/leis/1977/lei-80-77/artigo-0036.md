@@ -1,3 +1,5 @@
 ###### Artigo 36.º
 
-Serão fixadas por decreto-lei as restantes condições a que deverão obedecer as diversas formas de mobilização dos títulos representativos do direito às indemnizações previstas nos artigos anteriores, bem como os sectores económicos produtivos em que, para a realização de capital de empresas, poderá ser usada a faculdade conferida no artigo 32.º e no n.º 1 do artigo 33.º
+Serão fixadas por portaria do Ministro das Finanças e do Plano as restantes condições a que deverão obedecer as diversas formas de mobilização dos títulos representativos do direito às indemnizações previstas nos artigos anteriores.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 343/80 - Diário da República n.º 202/1980, Série I de 1980-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1980-463997), em vigor a partir de 1980-09-07

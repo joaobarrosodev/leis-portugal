@@ -6,8 +6,8 @@
 
 3. No caso de se revelar insuficiente o seu montante total para assegurar o cumprimento dos deveres assumidos pelo Estado relativamente aos titulares de direitos a indemnizações, poderão ser autorizadas pela Assembleia da República novas emissões por montantes suplementares, sendo as restantes condições gerais idênticas às fixadas na presente lei e nos diplomas que a regulamentam.
 
-4. O serviço deste empréstimo é confiado à Junta do Crédito Público, que poderá contratar com a banca nacionalizada a prática de operações a ele relativas.
+4 - O serviço deste empréstimo é confiado à Junta de Crédito Público, que poderá contratar com a banca nacionalizada a prática de operações a ele relativas.
 
-5. Os títulos representativos do direito à indemnização não poderão ser objecto de isenção de imposto sobre sucessões e doações, de actualização do valor do capital e de prémios de amortização e reembolso. O Governo fixará por decreto-lei os restantes aspectos do regime fiscal a que os títulos ficam sujeitos, devendo estabelecer critérios que favoreçam as pequenas poupanças e podendo determinar a obrigatoriedade do registo dos títulos.
+5 - O Governo regulará por decreto-lei as restantes condições deste empréstimo.
 
-6. O Governo regulará por decreto-lei as restantes condições deste empréstimo.
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 343/80 - Diário da República n.º 202/1980, Série I de 1980-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1980-463997), em vigor a partir de 1980-09-07

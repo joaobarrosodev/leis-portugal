@@ -1,5 +1,5 @@
 ###### Artigo 15.º
 
-1. O valor da indemnização definitiva devida pela nacionalização e expropriação de prédios ao abrigo da legislação sobre reforma agrária será fixado por despacho conjunto dos Ministros das Finanças e da Agricultura e Pescas, de acordo com os princípios e regras a definir pelo Governo, nos termos do n.º 2 do artigo 37.º
+O valor da indemnização definitiva devida pela nacionalização e expropriação de prédios ao abrigo da legislação sobre reforma agrária será fixado por despacho conjunto dos Ministros das Finanças e do Plano e da Agricultura e Pescas, de acordo com os princípios e regras a definir pelo Governo, nos termos do n.º 2 do artigo 37.º
 
-2. O despacho referido no n.º 1 será precedido de parecer de uma comissão composta por um representante do Ministério das Finanças, que presidirá, por um representante do Ministério da Agricultura e Pescas e por um representante do titular ou titulares do direito à indemnização.
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 343/80 - Diário da República n.º 202/1980, Série I de 1980-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1980-463997), em vigor a partir de 1980-09-07

@@ -102,4 +102,6 @@
 
 [Artigo 42.º](artigo-0042.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro referido no artigo 19.º](anexo/anexo.md)

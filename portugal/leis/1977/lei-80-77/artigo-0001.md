@@ -10,10 +10,14 @@
 
 a) As indemnizações devidas pelas nacionalizações operadas pelos Decretos-Leis n.os 450/74, 451/74 e 452/74, de 13 de Setembro;
 
-b) As indemnizações por expropriações não expressamente referidas no n.º 2.
+b) As indemnizações devidas pela nacionalização operada pelo Decreto-Lei n.º 539/76, de 9 de Julho;
 
-5. Os valores das indemnizações a que têm direito os ex-titulares de direitos de participação no Fundo de Investimento para o Desenvolvimento Económico e Social (FIDES) e no Fundo de Investimento Atlântico (FIA), nacionalizados pelo Decreto-Lei n.º 539/76, de 9 de Julho, são os estabelecidos no seu artigo 4.º, salvo disposição mais favorável da presente lei.
+c) As indemnizações por expropriações não expressamente referidas no n.º 2.
 
-6. Na atribuição de indemnização nenhuma discriminação poderá fazer-se entre nacionais e estrangeiros, salvo o disposto na presente lei.
+5 - Na atribuição de indemnização nenhuma discriminação poderá fazer-se entre nacionais e estrangeiros, salvo o disposto na presente lei.
 
-7. O disposto na alínea a) do n.º 4 não impede a mobilização, por qualquer das formas previstas nos artigos 29.º e seguintes, dos títulos entregues em pagamento das indemnizações devidas pelas nacionalizações nele referidas.
+6 - O disposto nas alíneas a) e b) do n.º 4 não impede a mobilização, por qualquer das formas previstas nos artigos 29.º e seguintes, dos títulos entregues em pagamento das indemnizações devidas pelas nacionalizações nele referidas.
+
+.
+
+> Alterado pelo/a Artigo do/a [Decreto-Lei n.º 343/80 - Diário da República n.º 202/1980, Série I de 1980-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1980-463997), em vigor a partir de 1980-09-07
