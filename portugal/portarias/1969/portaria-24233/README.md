@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-08-13 | Portaria n.º 24233 |
+| 1979-05-03 | leis-portugal (ato por identificar) |

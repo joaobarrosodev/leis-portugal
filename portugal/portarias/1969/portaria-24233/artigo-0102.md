@@ -1,0 +1,3 @@
+###### Artigo 102.º
+
+Na Escola funcionará um conselho de disciplina, constituído pelo comandante, pelo 2.º comandante, pelos capitães com função de comando ou chefia, por um comissário-chefe e pelo comissário mais antigo, servindo, respectivamente, de presidente, relator, vogais e secretário sem voto. A sua competência e funcionamento regem-se pelos artigos 67.º e 68.º do Regulamento Disciplinar do Pessoal da Polícia de Segurança Pública, na parte aplicável. Quando não existam na Escola, pelo menos, dois oficiais e um comissário-chefe em condições de tomarem parte no conselho disciplinar, os elementos em falta serão pedidos ao Comando-Geral.
