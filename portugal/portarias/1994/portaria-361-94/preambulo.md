@@ -10,7 +10,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Pedrógão, município de Torres Novas, com uma área de 1999,75 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Pedrógão, município de Torres Novas, com a área de 1660,4515 ha.
+
+> Alterado pelo/a [Portaria n.º 1142/97](https://diariodarepublica.pt/dr/detalhe/portaria/1142-1997-687792), publicado em 1997-11-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1142/97](https://diariodarepublica.pt/dr/detalhe/portaria/1142-1997-687792), publicado em 1997-11-10.
 
 2.º Pelo presente diploma é concessionada, até 8 de Julho de 2006, ao Clube de Caça de Pedrógão (registo no Instituto Florestal n.º 3.792.90), com sede em Pedrógão, Torres Novas, a zona de caça associativa de Pedrógão (processo n.º 757 do Instituto Florestal).
 
@@ -36,4 +42,4 @@ Assinada em 16 de Maio de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/06/132b00/29872987.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/260b00/61346134.pdf)
