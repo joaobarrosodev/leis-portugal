@@ -1,0 +1,16 @@
+# Lei n.º 15-A/98
+
+Aprova a Lei Orgânica do Regime do Referendo
+
+- Identificador: `pt:dre:186934:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1998-34437975)
+- Registo no leis-portugal: `data/portugal/leis/1998/lei-15-a-98.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 1998-04-03 | Lei n.º 15-A/98 |
