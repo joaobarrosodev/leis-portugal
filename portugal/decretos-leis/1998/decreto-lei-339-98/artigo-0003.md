@@ -16,6 +16,8 @@ e) Protecção das suas instalações e do seu pessoal;
 
 f) Uso público dos serviços inerentes à actividade portuária e sua fiscalização.
 
+g) Assunção da responsabilidade em matéria de segurança marítima e portuária na sua área de jurisdição, definindo as condições de segurança de funcionamento do porto, em todas as suas vertentes, tendo em atenção a necessidade de garantir, de forma adequada, a sua exploração comercial.
+
 3 - No exercício das competências referidas no número anterior, o pessoal da APA, S. A., pode:
 
 a) Solicitar o auxílio das autoridades administrativas e policiais, quando for necessário para o desempenho das suas funções;
@@ -23,3 +25,5 @@ a) Solicitar o auxílio das autoridades administrativas e policiais, quando for 
 b) Usar armas para defesa própria, dos objectos de serviço e das instalações ou valores à sua guarda, quando devidamente autorizado, nos termos gerais.
 
 4 - A livre entrada a bordo dos navios fundeados no porto de Aveiro ou atracados aos cais será sempre facultada aos funcionários da APA, S. A., encarregados da superintendência ou fiscalização de serviços portuários que disso tenham necessidade, mediante a apresentação de documento de identificação emitido pela APA, S. A., acreditando-os para aquela missão.
+
+> Alterado pelo/a [Decreto-Lei n.º 46/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2002-251873), publicado em 2002-03-02.
