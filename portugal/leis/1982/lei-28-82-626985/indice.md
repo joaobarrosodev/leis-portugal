@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Competência relativa a referendos e a consultas directas a nível local](artigo-0011.md)
 
+[Artigo 11.º-A — Competência relativa a declarações de titulares de cargos políticos](artigo-0011-a.md)
+
 ### Capítulo II — Organização
 
 #### Secção I — Composição e constituição do Tribunal
@@ -288,11 +290,17 @@
 
 [Artigo 102.º-B — Recurso de actos de administração eleitoral](artigo-0102-b.md)
 
+[Artigo 102.º-C — Recurso de aplicação de coima](artigo-0102-c.md)
+
 ### Subcapítulo III
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057), em vigor a partir de 1989-09-12
 
 [Artigo 103.º — Registo e contencioso relativos a partidos, coligações e frentes](artigo-0103.md)
+
+[Artigo 103.º-A — Aplicação de coimas em matéria de contas dos partidos políticos](artigo-0103-a.md)
+
+[Artigo 103.º-B — Não apresentação de contas pelos partidos políticos](artigo-0103-b.md)
 
 ### Subcapítulo IV
 
@@ -306,10 +314,34 @@
 
 [Artigo 105.º — Remissão](artigo-0105.md)
 
+### Subcapítulo VI — Processos relativos a declarações de rendimentos e património dos titulares de cargos públicos
+
+> Aditado pelo/a Artigo 1.º do/a [Lei n.º 88/95 - Diário da República n.º 202/1995, Série I-A de 1995-09-01](https://diariodarepublica.pt/dr/detalhe/lei/88-1995-546980), em vigor a partir de 1995-09-06
+
+[Artigo 106.º — Registo e arquivo das declarações](artigo-0106.md)
+
+[Artigo 107.º — Oposição à divulgação das declarações](artigo-0107.md)
+
+[Artigo 108.º — Modo de acesso](artigo-0108.md)
+
+[Artigo 109.º — Não apresentação da declaração](artigo-0109.md)
+
+[Artigo 110.º — Comunicação ao Tribunal Constitucional de decisões condenatórias](artigo-0110.md)
+
+### Subcapítulo VII — Processo relativo a declarações de incompatibilidades e impedimentos de titulares de cargos políticos
+
+> Aditado pelo/a Artigo 1.º do/a [Lei n.º 88/95 - Diário da República n.º 202/1995, Série I-A de 1995-09-01](https://diariodarepublica.pt/dr/detalhe/lei/88-1995-546980), em vigor a partir de 1995-09-06
+
+[Artigo 111.º — Registo e arquivo das declarações](artigo-0111.md)
+
+[Artigo 112.º — Apreciação das declarações](artigo-0112.md)
+
+[Artigo 113.º — Não apresentação da declaração](artigo-0113.md)
+
 ## Título IV — Disposições finais e transitórias
 
-[Artigo 110.º-A — Vogais da Comissão Constitucional](artigo-0114.md)
+[Artigo 114.º — Vogais da Comissão Constitucional](artigo-0114.md)
 
-[Artigo 112.º — Publicação oficial de acórdãos](artigo-0115.md)
+[Artigo 115.º — Publicação oficial de acórdãos](artigo-0115.md)
 
 [Assinatura](assinatura.md)
