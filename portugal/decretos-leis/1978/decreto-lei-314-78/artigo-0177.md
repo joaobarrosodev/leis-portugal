@@ -7,3 +7,5 @@
 3 - A conferência não pode ser adiada mais de uma vez por falta dos pais ou seus representantes.
 
 4 - A conferência já iniciada pode ser suspensa, estabelecendo-se, por período e condições determinadas, um regime provisório quando o tribunal o entenda conveniente para os interesses do menor.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07

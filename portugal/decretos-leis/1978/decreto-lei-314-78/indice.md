@@ -32,7 +32,9 @@
 
 [Artigo 11.º — (Envio de mapas)](artigo-0011.md)
 
-### Capítulo IV — Medidas aplicáveis pelos tribunais de menores
+### Capítulo IV — Medidas aplicáveis
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07
 
 [Artigo 12.º — (Medidas e sua individualização)](artigo-0012.md)
 
@@ -210,7 +212,7 @@
 
 [Artigo 92.º — (Atribuições da comissão de protecção)](artigo-0092.md)
 
-[Artigo 93.º — (Funcionamento da comissão de protecção a menores)](artigo-0093.md)
+[Artigo 93.º — (Funcionamento da comissão de protecção)](artigo-0093.md)
 
 [Artigo 94.º — (Conselho administrativo)](artigo-0094.md)
 

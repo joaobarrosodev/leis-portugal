@@ -2,8 +2,10 @@
 
 Compete aos tribunais de menores decretar medidas relativamente a menores que, tendo completado 12 anos e antes de perfazerem 16, se encontrem em alguma das seguintes situações:
 
-a) Mostrem dificuldade séria de adaptação a uma vida social normal, pela sua situação, pelo seu comportamento ou pelas tendências que haja revelado;
+a) Mostrem dificuldade séria de adaptação a uma vida social normal, pela sua situação, pelo seu comportamento ou pelas tendências que hajam revelado;
 
 b) Se entreguem à mendicidade, vadiagem, prostituição, libertinagem, abuso de bebidas alcoólicas ou uso ilícito de estupefacientes;
 
 c) Sejam agentes de algum facto qualificado pela lei penal como crime ou contravenção.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07

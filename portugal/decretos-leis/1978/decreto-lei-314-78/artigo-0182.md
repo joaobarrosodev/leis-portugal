@@ -6,8 +6,10 @@
 
 3 - O requerido é citado para, no prazo de oito dias, alegar o que tiver por conveniente.
 
-4 - Junta a alegação ou findo o prazo para a sua apresentação, o juiz, se considerar o pedido infundado, ou desnecessária a alteração, mandará arquivar o processo, condenando em custas o requerente; no caso contrário, ordenará o prosseguimento dos autos, observando-se, na parte aplicável, o disposto nos artigos 174.º e 179.º.
+4 - Junta a alegação ou findo o prazo para a sua apresentação, o juiz, se considerar o pedido infundado, ou desnecessária a alteração, mandará arquivar o processo, condenando em custas o requerente; no caso contrário, ordenará o prosseguimento dos autos, observando-se, na parte aplicável, o disposto nos artigos 175.º a 180.º.
 
 5 - Antes de mandar arquivar os autos ou de ordenar o seu prosseguimento, pode o juiz determinar a realização das diligências que considere necessárias.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 32/1979, Série I de 1979-02-07](https://diariodarepublica.pt/dr/detalhe/declaracao/1979-393182), em vigor a partir de 1979-02-07
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 286/1978, Série I de 1978-12-14](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-324708), em vigor a partir de 1978-12-14
