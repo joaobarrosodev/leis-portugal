@@ -1,0 +1,5 @@
+###### Artigo 7o.
+
+1. Quando greves ou outras circunstâncias imprevisíveis impeçam a aplicação do disposto na presente directiva, os Estados-membros diligenciarão no sentido de que sejam tomadas todas as medidas necessárias para evitar ou reduzir ao mínimo qualquer atraso durante o transporte, bem como o sofrimento dos animais. Devem ser tomadas medidas especiais nos portos, nos aeroportos, nas estações de caminhos-de-ferro, nas estações de triagem e nos postos de inspecção fronteiriços, referidos no artigo 6o. da Directiva 91/496/CEE, para acelerar o transporte dos animais em condições conformes com o disposto na presente directiva.
+
+2. Sem prejuízo de outras disposições comunitárias de polícia sanitária, nenhuma remessa de animais deve ser retida durante o transporte, a não ser que tal seja estritamente necessário para o bem-estar dos animais. Se uma remessa de animais for retida por mais de duas horas, deverão ser tomadas as medidas adequadas para que os animais possam receber tratamento e, se necessário, ser descarregados e alojados.
