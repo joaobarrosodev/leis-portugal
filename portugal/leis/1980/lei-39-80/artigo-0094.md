@@ -1,3 +1,5 @@
-###### Artigo 90.º
+###### Artigo 94.º — Linhas de orientação específica
 
-A política de desenvolvimento económico da Região terá linhas de orientação específica que assentarão nas características intrínsecas do arquipélago.
+A política de desenvolvimento económico e social da Região terá linhas de orientação específica, que assentarão nas características intrínsecas do arquipélago.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

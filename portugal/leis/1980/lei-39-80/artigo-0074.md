@@ -1,17 +1,19 @@
-###### Artigo 74.º
+###### Artigo 43.º — Comissão Permanente
 
-Tendo em vista o exercício efectivo dos direitos de audição e participação conferidos à Região, o Governo da República e o Governo Regional elaborarão protocolos de colaboração permanente sobre matéria de interesse comum ao Estado e à Região, designadamente sobre:
+1 - Fora do período de funcionamento em Plenário da Assembleia Legislativa Regional, durante o período em que se encontrar dissolvida e nos restantes casos previstos na Constituição e no Estatuto funciona a Comissão Permanente da Assembleia Legislativa Regional.
 
-a) Situação económica e financeira nacional;
+2 - A Comissão Permanente é presidida pelo Presidente da Assembleia Legislativa Regional e composta pelos Vice-Presidentes e por Deputados indicados por todos os partidos, de acordo com a respectiva representatividade na Assembleia.
 
-b) Definição das políticas fiscal, monetária e financeira;
+3 - Compete à Comissão Permanente:
 
-c) Adesão ou integração do País em organizações económicas internacionais;
+a) Vigiar pelo cumprimento da Constituição, do Estatuto e das leis e apreciar os actos do Governo e da administração regional;
 
-d) Trabalhos preparatórios, acordos, tratados e textos de direito internacional;
+b) Pronunciar-se, por sua iniciativa ou sob consulta dos órgãos de soberania, relativamente às questões de competência destes que respeitarem à Região;
 
-e) Benefícios decorrentes de tratados ou de acordos internacionais que digam directamente respeito à Região;
+c) Exercer os poderes da Assembleia relativamente ao mandato dos Deputados;
 
-f) Lançamento de empréstimos internos;
+d) Promover a convocação da Assembleia sempre que tal seja necessário;
 
-g) Prestação de apoios técnicos.
+e) Preparar a abertura da sessão legislativa.
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

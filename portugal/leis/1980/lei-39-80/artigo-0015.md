@@ -1,5 +1,7 @@
-###### Artigo 13.º
+###### Artigo 15.º — Condições de elegibilidade;
 
-São elegíveis os cidadãos portugueses eleitores, salvas as restrições que a lei estabelecer, desde que tenham residência habitual na Região.
+São elegíveis os cidadãos portugueses eleitores, salvo as restrições que a lei estabelecer.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31

@@ -1,7 +1,5 @@
-###### Artigo 21.º
+###### Artigo 110.º — Legalidade das despesas públicas
 
-1 - Os Deputados não respondem civil, criminal ou disciplinarmente pelos votos e opiniões que emitirem no exercício das suas funções.
+A apreciação de legalidade das despesas públicas será feita, na Região, por uma secção regional do Tribunal de Contas, com os poderes e funções atribuídos pela lei.
 
-2 - Nenhum Deputado pode ser detido ou preso sem autorização da Assembleia, salvo por crime punível com pena maior e em flagrante delito.
-
-3 - Movido procedimento criminal contra algum Deputado, e indiciado este por despacho de pronúncia ou equivalente, salvo no caso de crime punível com pena maior, a Assembleia decidirá se o Deputado deve ou não ser suspenso para efeito de seguimento do processo.
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

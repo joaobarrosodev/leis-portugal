@@ -1,3 +1,5 @@
-###### Artigo 44.º
+###### Artigo 49.º — Responsabilidade política
 
 O Governo Regional é politicamente responsável perante a Assembleia Regional.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

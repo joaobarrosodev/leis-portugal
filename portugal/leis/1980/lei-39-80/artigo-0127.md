@@ -1,4 +1,4 @@
-###### Artigo 88.º
+###### Artigo 92.º — Quadros regionais e estatuto dos funcionários
 
 1 - Haverá quadros regionais de funcionalismo nos diversos departamentos dependentes do Governo Regional, e quadros únicos interdepartamentais nos serviços, funções e categorias em que tal seja conveniente.
 
@@ -7,3 +7,5 @@
 3 - As habilitações literárias, a formação técnica e o regime de quadros e carreiras dos funcionários dos serviços regionais reger-se-ão pelos princípios fundamentais estabelecidos para os funcionários do Estado.
 
 4 - O número e a dimensão dos quadros regionais devem obedecer a critérios de economia de meios, de qualificação e de eficiência profissional.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

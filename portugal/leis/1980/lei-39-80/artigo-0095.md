@@ -1,3 +1,5 @@
-###### Artigo 91.º
+###### Artigo 95.º — Plano de desenvolvimento económico e social
 
-O desenvolvimento económico e social da Região deve processar-se dentro das linhas definidas pelo Plano Regional, que visará o aproveitamento das potencialidades regionais e a promoção do bem-estar, do nível e da qualidade de vida de todo o povo açoriano, com vista à realização dos princípios constitucionais.
+O desenvolvimento da Região deve processar-se dentro das linhas definidas pelo plano de desenvolvimento económico e social e pelo Orçamento regionais.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

@@ -1,23 +1,33 @@
-###### Artigo 75.º
+###### Artigo 44.º — Grupos parlamentares e representações parlamentares
 
-Constituem, designadamente, matérias de direito internacional, geral ou comum, respeitando directamente à Região, para efeitos do artigo anterior:
+1 - Os Deputados eleitos por cada partido ou coligação de partidos podem constituir-se em grupo parlamentar ou representação parlamentar.
 
-a) Utilização do território regional por entidades estrangeiras, em especial para bases militares;
+2 - Constituem direitos dos grupos parlamentares:
 
-b) Protocolos celebrados com a NATO e outras organizações internacionais, em especial sobre instalações de natureza militar ou paramilitar;
+a) Participar nas comissões da Assembleia em função do número dos seus membros, indicando os seus representantes nelas;
 
-c) Adesão de Portugal à Comunidade Económica Europeia;
+b) Ser ouvido na fixação da ordem do dia e interpor recurso para o Plenário da ordem do dia fixada;
 
-d) Lei do mar;
+c) Provocar, com a presença do Governo, o debate de questões de interesse público actual e urgente;
 
-e) Utilização da zona económica exclusiva;
+d) Provocar, por meio de interpelação ao Governo, a abertura de dois debates em cada sessão legislativa sobre assuntos de política geral ou sectorial;
 
-f) Plataforma continental;
+e) Solicitar à Comissão Permanente que promova a convocação da Assembleia;
 
-g) Poluição do mar;
+f) Requerer a constituição de comissões parlamentares de inquérito;
 
-h) Conservação e exploração de espécies vivas;
+g) Exercer iniciativa legislativa;
 
-i) Navegação aérea;
+h) Apresentar moções de rejeição do Programa do Governo;
 
-j) Exploração do espaço aéreo controlado.
+i) Apresentar moções de censura ao Governo;
+
+j) Ser informado, regular e directamente, pelo Governo sobre o andamento dos principais assuntos de interesse público.
+
+3 - Constituem direitos das representações parlamentares os previstos nas alíneas a), b), d), g) e j) do número anterior.
+
+4 - Cada grupo parlamentar ou representação parlamentar tem direito a dispor de locais de trabalho na sede e restantes instalações da Assembleia Legislativa Regional, bem como de pessoal técnico e administrativo da sua confiança, nos termos que a lei determinar.
+
+5 - Aos Deputados não integrados em grupos parlamentares ou representações parlamentares são assegurados direitos e garantias mínimos, nos termos do Regimento.
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

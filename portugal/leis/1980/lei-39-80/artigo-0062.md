@@ -1,7 +1,7 @@
-###### Artigo 58.º
+###### Artigo 62.º — Assinatura do Ministro da República
 
-1 - Os decretos regulamentares regionais são enviados ao Ministro da República para por ele serem assinados e mandados publicar.
+Os decretos regulamentares regionais são enviados ao Ministro da República para por ele serem assinados e mandados publicar, nos termos do disposto na alínea b) do artigo 65.º
 
-2 - No prazo de vinte dias, contados da recepção de qualquer decreto do Governo Regional que lhe tenha sido enviado para assinatura, deve o Ministro da República assiná-lo ou recusar a assinatura, comunicando por escrito o sentido desta recusa ao Governo Regional, o qual poderá converter o decreto em proposta a apresentar à Assembleia Regional.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31

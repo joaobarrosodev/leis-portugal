@@ -11,3 +11,5 @@ c) As coisas e direitos afectos a serviços estaduais transferidos para a Regiã
 d) Os bens adquiridos pela Região, dentro ou fora do seu território, ou que por lei lhe pertençam;
 
 e) Os bens abandonados e os que integrem heranças declaradas vagas para o Estado, desde que uns e outros se situem dentro dos limites territoriais da Região.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

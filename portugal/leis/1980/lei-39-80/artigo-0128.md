@@ -1,3 +1,5 @@
-###### Artigo 79.º
+###### Artigo 87.º — Conselho de ilha
 
-Nas ilhas em que exista mais de um município funcionará um órgão de natureza consultiva denominado Conselho de Ilha.
+Em cada uma das ilhas funcionará um órgão de natureza consultiva, denominado conselho de ilha.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

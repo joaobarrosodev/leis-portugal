@@ -1,25 +1,35 @@
-###### Artigo 20.º
+###### Artigo 23.º — Poderes dos Deputados
 
 1 - Os Deputados têm o poder de:
 
-a) Apresentar projectos que respeitem à iniciativa legislativa da Assembleia e projectos de decreto regional;
+a) Apresentar projectos que respeitem à iniciativa legislativa da Assembleia;
 
-b) Apresentar propostas de alteração e de resolução;
+b) Apresentar projectos de decreto legislativo regional;
 
-c) Apresentar propostas de moção;
+c) Apresentar propostas de alteração;
 
-d) Requerer e obter do Governo Regional ou dos órgãos de qualquer entidade pública regional os elementos, informações e publicações oficiais que considerem úteis para o exercício do seu mandato;
+d) Apresentar propostas de resolução;
 
-e) Formular perguntas ao Governo Regional sobre quaisquer actos deste ou da Administração Pública Regional;
+e) Apresentar moções;
 
-f) Provocar, por meio de interpelação ao Governo Regional, a abertura de dois debates em cada sessão legislativa sobre assuntos de política regional;
+f) Requerer e obter do Governo Regional ou dos órgãos de qualquer entidade pública regional os elementos, informações e publicações oficiais que considerem úteis para o exercício do seu mandato;
 
-g) Requerer a constituição de comissões parlamentares regionais de inquérito.
+g) Formular perguntas ao Governo Regional sobre quaisquer actos deste ou da administração pública regional;
 
-2 - Os Deputados não podem apresentar projectos de decreto regional ou propostas de alteração que envolvam aumento de despesas ou diminuição de receitas da Região previstas no orçamento.
+h) Provocar, por meio de interpelação ao Governo Regional, a abertura de dois debates em cada sessão legislativa sobre assuntos de política regional;
+
+i) Requerer a constituição de comissões parlamentares regionais de inquérito;
+
+j) Requerer ao Tribunal Constitucional a declaração de inconstitucionalidade ou ilegalidade de quaisquer normas, nos termos constitucionais.
+
+2 - Os Deputados não podem apresentar projectos de decreto legislativo regional ou propostas de alteração que envolvam aumento de despesas ou diminuição de receitas da Região previstas no Orçamento.
 
 3 - Os Deputados que tiverem subscrito uma proposta de moção de censura ao Governo Regional que não haja sido aprovada não poderão subscrever outra durante a mesma sessão legislativa.
 
-4 - Os poderes referidos nas alíneas c), f) e g) do n.º 1 só podem ser exercidos conjuntamente por um mínimo de cinco deputados.
+4 - Os poderes referidos nas alíneas e), h) e i) do n.º 1 só podem ser exercidos conjuntamente por um mínimo de cinco Deputados ou por um grupo parlamentar.
+
+5 - O poder referido na alínea j) do n.º 1 só pode ser exercido, no mínimo, por um décimo dos Deputados.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31

@@ -1,4 +1,4 @@
-###### Artigo 95.º
+###### Artigo 102.º — Receitas da Região
 
 Constituem receitas da Região:
 
@@ -8,14 +8,20 @@ b) Todos os impostos, taxas, multas, coimas e adicionais cobrados no seu territ�
 
 c) Os impostos incidentes sobre mercadorias destinadas à Região e liquidadas fora do seu território, incluindo o imposto sobre o valor acrescentado e o imposto sobre a venda de veículos;
 
-cI) Outros impostos que devam pertencer-lhe nos termos do presente Estatuto e da lei, nomeadamente em função do lugar da ocorrência do facto gerador da obrigação do imposto.
+d) Outros impostos que devam pertencer-lhe, nos termos do presente Estatuto e da lei, nomeadamente em função do lugar da ocorrência do facto gerador da obrigação do imposto;
 
-d) As participações mencionadas no artigo 84.º;
+e) As participações mencionadas no artigo 98.º;
 
-e) O produto de empréstimos;
+f) O produto de empréstimos;
 
-f) O apoio financeiro do Estado a que a Região tem direito, de harmonia com o princípio da solidariedade nacional;
+g) O apoio financeiro do Estado a que a Região tem direito, de harmonia com o princípio da solidariedade nacional;
 
-g) O produto da emissão de selos e de moedas com interesse numismático.
+h) O produto da emissão de selos e de moedas com interesse numismático;
+
+i) As comparticipações financeiras da União Europeia;
+
+j) O produto das privatizações, reprivatizações e venda de participações financeiras.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31

@@ -1,7 +1,5 @@
-###### Artigo 84.º
+###### Artigo 84.º — Participação e representação da Região em acordos e tratados internacionais
 
-1 - Em cada ilha podem funcionar delegações das Secretarias Regionais.
+A participação nas negociações de tratados e acordos internacionais que digam respeito à Região realizar-se-á através de representação efectiva na delegação nacional que negociar o tratado ou acordo, bem como nas respectivas comissões de execução ou fiscalização.
 
-2 - Os serviços de apoio geral às diversas delegações podem ser comuns e ficarão na dependência do delegado do Governo Regional.
-
-3 - As delegações das Secretarias Regionais podem ser, em cada ilha, aglutinadas, na medida em que o volume das suas actividades o justifique, e, nesse caso, funcionarão na dependência do delegado do Governo Regional.
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

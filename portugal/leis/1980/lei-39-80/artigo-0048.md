@@ -1,21 +1,9 @@
-###### Artigo 35.º
+###### Artigo 35.º — Assinatura do Ministro da República
 
-1 - Os decretos da Assembleia Regional são enviados ao Ministro da República para serem assinados e publicados.
+Os decretos da Assembleia Legislativa Regional são enviados ao Ministro da República para serem assinados e publicados.
 
-2 - Se entender que o diploma é inconstitucional, o Ministro da República poderá, no prazo de cinco dias a contar da sua recepção, requerer ao Tribunal Constitucional a apreciação preventiva da constitucionalidade de qualquer norma constante de decreto legislativo regional ou de decreto regulamentar de lei geral da República que lhe tenham sido enviados para assinatura.
+> Nota: [Acórdão n.º 183/89 - Diário da República n.º 40/1989, Série I de 1989-02-17](https://diariodarepublica.pt/dr/detalhe/acordao/183-1989-612448) declara a inconstitucionalidade, com força obrigatória geral, das seguintes normas do presente artigo: a) A norma do n.º 4 do artigo 35.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, segundo o texto resultante da revisão da Lei n.º 39/80, de 5 de Agosto, pela Lei n.º 9/87, de 26 de Março (mas só na parte em que torna obrigatória para o Ministro da República a assinatura dos decretos da Assembleia Regional que - apesar de haverem sido objecto, relativamente a qualquer norma, de juízo de inconstitucionalidade do Tribunal Constitucional - vierem a ser confirmados por maioria de dois terços dos deputados em efectividade de funções); b) E a norma do n.º 5
 
-3 - O Ministro da República deve, em caso de pronúncia pela inconstitucionalidade, e pode, nos demais casos, no prazo de quinze dias a contar da recepção do diploma do Tribunal Constitucional ou da Assembleia Regional, exceder o direito de veto, em mensagem fundamentada, solicitando nova apreciação do mesmo diploma.
-
-4 - Se a Assembleia Regional confirmar o voto por maioria de dois terços - em caso de inconstitucionalidade - ou por maioria absoluta dos seus membros em efectividade de funções - nos demais casos -, a assinatura não poderá ser recusada.
-
-5 - Esgotado o prazo de quinze dias sobre a recepção do diploma após a primeira votação pela Assembleia Regional, ou sobre a publicação da decisão do Tribunal Constitucional que se não pronuncie pela inconstitucionalidade de norma dele constante, e de oito dias a contar da recepção do diploma após segunda votação, sem que o Ministro da República o assine e mande publicar, pode o Presidente da Assembleia Regional fazê-lo.
-
-6 - Pode ainda ser declarada pelo Tribunal Constitucional, relativamente a normas constantes de diplomas:
-
-a) A inconstitucionalidade de quaisquer normas, com fundamento em violação dos direitos da Região, a requerimento da Assembleia Regional ou do Presidente do Governo Regional;
-
-b) A ilegalidade de quaisquer normas constantes de diploma regional, com fundamento em violação do presente Estatuto ou de lei geral da República, a requerimento do Presidente da República, do Presidente da Assembleia da República, do Primeiro-Ministro, do Provedor de Justiça, do procurador-geral da República, de um décimo dos deputados à Assembleia da República, do Ministro da República para a Região, da Assembleia Regional ou do Presidente do Governo Regional;
-
-c) A ilegalidade de qualquer norma constante de diploma emanado dos órgãos de soberania, com fundamento em violação dos direitos da Região consagrados no presente Estatuto, a requerimento do Presidente da República, do Presidente da Assembleia da República, do Primeiro-Ministro, do Provedor de Justiça, do procurador-geral da República, de um décimo dos deputados à Assembleia da República, da Assembleia Regional, do Presidente da Assembleia Regional, do Presidente do Governo Regional ou de um décimo dos deputados à Assembleia Regional.
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31
