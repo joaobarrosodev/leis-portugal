@@ -1,0 +1,1 @@
+Ministérios do Interior, Obras Públicas e Saúde e Assistência, 16 de Janeiro de 1961. - O Ministro do Interior, Arnaldo Schulz. - O Ministro das Obras Públicas, Eduardo de Arantes e Oliveira. - O Ministro da Saúde e Assistência, Henrique de Miranda Vasconcelos Martins de Carvalho.
