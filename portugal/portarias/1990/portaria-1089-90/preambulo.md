@@ -4,7 +4,13 @@ Manda o Governo, pelo Ministro da Justiça, ao abrigo do disposto no n.º 2 do a
 
 a) Nas conservatórias dos registos predial e comercial submetidas a tratamento informático, o livro «Diário» pode ser substituído pela listagem diária das anotações de apresentação dos pedidos de registo, obtida por meios informáticos e rubricada pelo conservador.
 
-b) Nas mesmas conservatórias, as fichas do modelo em uso podem ser substituídas pela impressão, por meios informáticos, dos actos de registo, assinados pelo conservador.
+b) Nas mesmas conservatórias, a introdução em suporte magnético dos actos de registos confirmados pelo conservador substitui a utilização das fichas actualmente em uso.
+
+> Alterado pelo/a [Portaria n.º 1306/93](https://diariodarepublica.pt/dr/detalhe/portaria/1306-1993-167821), publicado em 1993-12-27.
+
+c) A confirmação prevista na alínea anterior, com indicação da qualidade e do nome do interveniente, equivale, para todos os efeitos, à assinatura do registo.
+
+> Aditado pelo/a [Portaria n.º 1306/93](https://diariodarepublica.pt/dr/detalhe/portaria/1306-1993-167821), publicado em 1993-12-27.
 
 Ministério da Justiça.
 
