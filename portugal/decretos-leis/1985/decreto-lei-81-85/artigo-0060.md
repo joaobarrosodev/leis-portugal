@@ -1,0 +1,3 @@
+###### Artigo 60.º — (Prestações por evento anterior)
+
+A concessão de prestações determinada por evento ocorrido antes da entrada em vigor do presente diploma será regulada pelas normas aplicáveis nesta data, independentemente da data da entrada do respectivo requerimento no centro regional de segurança social.
