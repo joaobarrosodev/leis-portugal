@@ -11,3 +11,5 @@
 5 - Após a publicação do plano sectorial referido no n.º 5 do artigo 7.º do Decreto-Lei n.º 140/99, de 24 de Abril, as decisões de sujeição a AIA deverão obedecer aos critérios nele definidos relativamente a esta matéria.
 
 6 - Para efeitos do disposto no n.º 4, o Ministério do Ambiente deverá, no prazo de 30 dias, comunicar ao promotor a decisão sobre sujeição a AIA.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 49/2005 - Diário da República n.º 39/2005, Série I-A de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), em vigor a partir de 2005-02-25
