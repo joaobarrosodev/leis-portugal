@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-15 | Regulamento (CE) n.°445/2002 da Comissão de 26 de Fevereiro de 2002 |
+| 2004-05-07 | leis-portugal (ato por identificar) |
