@@ -11,3 +11,5 @@ Os funcionários administrativos são obrigados a apresentar-se pessoalmente a s
 § 4.º No caso de reintegração de algum funcionário por decisão dos tribunais ou do Govêrno, o prazo de trinta dias para a nova posse conta-se desde a notificação ou publicação da decisão.
 
 § 5.ª As prorrogações de prazo para a posse são, para efeitos fiscais, equiparadas às licenças.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 409/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869)

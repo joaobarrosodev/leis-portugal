@@ -11,3 +11,5 @@ Para assegurar o exercício de atribuïções que, por exigirem conhecimentos es
 § 4.º Os serviços especiais a que êste artigo se refere terão regulamento próprio elaborado pela câmara, no qual se atenderá às suas relações com os demais serviços municipais.
 
 > Nota: [Artigo 28.º, Decreto-Lei n.º 293/92 - Diário da República n.º 300/1992, Série I-A de 1992-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/293-1992-408880) Revogado, a partir de 28.02.1993, na parte em que remete para o regime disciplinar dos bombeiros sapadores, o § 3.º do art. 163.º do Código Administrativo
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 32/94 - Diário da República n.º 199/1994, Série I-A de 1994-08-29](https://diariodarepublica.pt/dr/detalhe/lei/32-1994-219370)
