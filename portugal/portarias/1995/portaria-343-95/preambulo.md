@@ -32,7 +32,9 @@ b) Enfermeiros de serviços prestadores de cuidados do Ministério da Saúde - 6
 
 c) Enfermeiros da Região Autónoma dos Açores - 10%;
 
-d) Enfermeiros de outros serviços dependentes do Ministério da Saúde - 10%;
+d) Enfermeiros provenientes da área de prestação directa de cuidados de estabelecimentos de saúde pertencentes a outros Ministérios - 10%;
+
+> Alterado pelo/a [Portaria n.º 1435/95](https://diariodarepublica.pt/dr/detalhe/portaria/1435-1995-626976), publicado em 1995-11-27.
 
 e) Outros enfermeiros - 10%.
 
