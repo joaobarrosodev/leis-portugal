@@ -62,7 +62,7 @@
 
 #### Secção II — Das contra-ordenações
 
-[Artigo 23.º — Coimas](artigo-0023.md)
+[Artigo 23.º — Contra-ordenações](artigo-0023.md)
 
 [Artigo 24.º — Sanções acessórias](artigo-0024.md)
 
@@ -83,3 +83,5 @@
 [Artigo 30.º — Direito subsidiário](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
