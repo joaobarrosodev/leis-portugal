@@ -8,9 +8,11 @@ Relativamente às vendas de cimento em parcelas inferiores ao saco completo de 5
 
 Manda o Governo da República Portuguesa, pelos Secretários de Estado do Comércio Interno e da Energia e Indústrias de Base, ao abrigo do disposto no n.º 1 do [Decreto-Lei n.º 75-Q/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-q-1977-509026), de 28 de Fevereiro, e do n.º 4 do artigo 13.º do [Decreto-Lei n.º 260/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1976-502786), de 8 de Abril, o seguinte:
 
-1 - Ficam submetidas ao regime de margens de comercialização a que se refere o n.º 1 do artigo 1.º do [Decreto-Lei n.º 329-A/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-a-1974-560231), de 10 de Junho, as vendas de cimento portland normal embalado em sacos de 50 kg de três folhas, bem como as vendas ao consumidor final de cimento portland normal em quantidades inferiores a 50 kg.
+1 - (Revogado.)
 
-2 - As margens a que se refere a norma anterior serão fixadas por despacho conjunto dos Secretários de Estado do Comércio Interno e da Energia e Indústrias de Base.
+2 - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 899/83](https://diariodarepublica.pt/dr/detalhe/portaria/899-1983-442930), publicado em 1983-09-27.
 
 3 - Fica revogada a norma 1.ª da [Portaria n.º 658/77](https://diariodarepublica.pt/dr/detalhe/portaria/658-1977-277275), mantendo-se em vigor as restantes disposições do referido diploma.
 
