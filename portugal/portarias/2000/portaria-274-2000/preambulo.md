@@ -48,4 +48,6 @@ e) Curso Técnico de Gestão e Recuperação de Espaços Verdes, nível 3, aprov
 
 Em 29 de Fevereiro de 2000.
 
-Pelo Ministro da Educação, Joaquim Manuel dos Santos Vigário Pacheco, Secretário de Estado do Orçamento. - O Ministro da Educação, Guilherme d'Oliveira Martins.
+Pelo Ministro das Finanças, Fernando Manuel dos Santos Vigário Pacheco, Secretário de Estado do Orçamento. - O Ministro da Educação, Guilherme d'Oliveira Martins.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 6-M/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-m-2000-522259), publicado em 2000-05-31.
