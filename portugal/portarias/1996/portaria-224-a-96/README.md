@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-02-01 | Portaria n.º 65-A/2001 |
 | 2001-03-01 | Portaria n.º 136-A/2001 |
 | 2001-03-15 | Portaria n.º 210-A/2001 |
+| 2001-03-29 | Portaria n.º 281-A/2001 |
