@@ -1,3 +1,13 @@
-###### Artigo 11.º — Contratos com terceiros
+###### Artigo 11.º — Órgãos
 
-Os contratos que, eventualmente, a Fundação entenda celebrar com terceiros e que envolvam a responsabilidade directa destes na gestão cultural estão obrigatoriamente sujeitos ao plano de actividades previsto no artigo anterior.
+São órgãos da Fundação:
+
+a) O presidente;
+
+b) O conselho directivo;
+
+c) O conselho de administração;
+
+d) O conselho fiscal.
+
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

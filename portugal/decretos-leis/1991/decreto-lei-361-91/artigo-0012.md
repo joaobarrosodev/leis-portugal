@@ -1,13 +1,5 @@
-###### Artigo 12.º — Órgãos
+###### Artigo 12.º — Nomeação e mandato
 
-São órgãos da Fundação:
+O presidente da Fundação é designado por despacho do Ministro da Cultura e exerce o seu mandato por um período de três anos, renovável.
 
-a) O presidente;
-
-b) O conselho directivo;
-
-c) O conselho de administração;
-
-d) O conselho de mecenas;
-
-e) O conselho fiscal.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

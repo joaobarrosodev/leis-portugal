@@ -1,19 +1,23 @@
-###### Artigo 28.º — Competência
+###### Artigo 28.º — Fundadores iniciais
 
-1 - Ao conselho de mecenas compete, designadamente:
+Os fundadores iniciais da Fundação, para além do Estado, são:
 
-a) Eleger três membros para o conselho directivo;
+Banco Comercial Português, S. A.;
 
-b) Dar parecer sobre as políticas e orientação de investimento da Fundação;
+Banco Totta & Açores, S. A.;
 
-c) Dar parecer sobre o plano trienal de actividades culturais da Fundação;
+Caixa Geral de Depósitos;
 
-d) Dar parecer sobre o orçamento e o plano anual de actividades da Fundação;
+Crédito Predial Português;
 
-e) Dar parecer sobre a alienação ou oneração do património da Fundação;
+Companhia de Seguros Mundial Confiança, S. A.;
 
-f) Aprovar propostas de alteração dos estatutos ou de transformação ou extinção da Fundação.
+Petróleos de Portugal - PETROGAL, S. A.;
 
-2 - Os pareceres previstos nas alíneas b), c), d) e e) do número anterior são facultativos.
+Siderurgia Nacional, E. P.;
 
-3 - O conselho de mecenas poderá dirigir ao conselho directivo recomendações sobre quaisquer matérias relativas ao funcionamento da Fundação.
+Tabaqueira - Empresa Industrial de Tabacos, S. A.;
+
+TAP-Air Portugal, S. A.
+
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

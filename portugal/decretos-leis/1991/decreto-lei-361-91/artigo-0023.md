@@ -1,7 +1,5 @@
-###### Artigo 23.º — Funcionamento
+###### Artigo 23.º — Vinculação
 
-1 - O conselho de administração reúne-se, ordinariamente, de 15 em 15 dias e, extraordinariamente, quando convocado pelo presidente.
+A Fundação fica obrigada em quaisquer actos ou contratos pela assinatura conjunta de dois membros do conselho de administração ou pela assinatura de um ou mais mandatários, nos termos dos respectivos mandatos.
 
-2 - As deliberações do conselho de administração são tomadas por maioria, sem prejuízo do disposto no artigo 14.º, n.os 2 e 3.
-
-3 - Poderá o conselho de administração delegar no presidente ou, sob proposta deste, em qualquer vogal a administração corrente de alguma ou algumas das actividades da Fundação.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

@@ -1,9 +1,5 @@
-###### Artigo 29.º — Funcionamento
+###### Artigo 29.º — Referências ao terreno de construção e aos módulos
 
-1 - De entre os membros que o compõem, o conselho de mecenas elege um presidente e um vice-presidente, cujo mandato terá a duração de dois anos.
+As referências dos presentes estatutos ao terreno afecto à construção do Centro Cultural de Belém e aos módulos que o integram consideram-se realizadas ao terreno que se encontra afecto à sua construção, nos termos do n.º 5 da [Resolução do Conselho de Ministros n.º 3/88](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/3-1988-583811), de 12 de Janeiro, e aos cinco módulos que o integram, nos termos do estudo prévio vencedor do concurso aberto na sequência do n.º 3 da referida resolução do Conselho de Ministros.
 
-2 - O presidente e o vice-presidente não poderão exercer funções no conselho de administração.
-
-3 - O conselho de mecenas reunirá, ordinariamente, uma vez por ano e, extraordinariamente, sempre que convocado pelo seu presidente, por sua iniciativa ou a pedido do presidente da Fundação, ou de, pelo menos, 20% dos seus membros.
-
-4 - Às reuniões do conselho de mecenas poderão assistir e participar, sem direito a voto, os membros dos outros órgãos sociais.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

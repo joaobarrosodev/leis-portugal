@@ -1,3 +1,5 @@
-###### Artigo 10.º — Plano trienal de actividades culturais
+###### Artigo 10.º — Contratos com terceiros
 
-A Fundação deve apresentar ao Governo o seu plano trienal de actividades culturais, o qual deverá ser aprovado pelo conselho directivo, ouvido o conselho de mecenas.
+Os contratos que, eventualmente, a Fundação entenda celebrar com terceiros e que envolvam a responsabilidade directa destes na gestão cultural estão obrigatoriamente sujeitos ao plano de actividades previsto no artigo anterior.
+
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

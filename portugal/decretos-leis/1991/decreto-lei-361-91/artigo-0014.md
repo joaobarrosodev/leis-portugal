@@ -1,27 +1,13 @@
-###### Artigo 14.º — Funções e competência
+###### Artigo 14.º — Constituição
 
-1 - O presidente da Fundação é, por inerência, presidente do conselho directivo e do conselho de administração.
+1 - O conselho directivo é composto por sete membros.
 
-2 - O presidente da Fundação tem o direito de vetar as deliberações do conselho directivo e do conselho de administração que considere contrárias aos interesses da Fundação, respeitantes às seguintes matérias:
+2 - Os vogais do conselho directivo são designados do seguinte modo:
 
-a) Programa trienal de actividades;
+a) Cinco pelo Ministro da Cultura;
 
-b) Nomeação do director dos espaços culturais;
+b) Um pelo Ministro das Finanças.
 
-c) Alteração do objecto do museu permanente;
+3 - O conselho directivo elegerá, no início do seu mandato e de entre os seus membros, um vice-presidente.
 
-d) As construções, cessões de gestão e concessões de exploração referidas no artigo 8.º, n.º 3, dos presentes estatutos;
-
-e) Fixação das regras de transmissão, alienação ou oneração do património da Fundação;
-
-f) Contracção de empréstimos e prestação de garantias;
-
-g) Valor do fundo permanente de investimento;
-
-h) Alteração dos estatutos;
-
-i) Transformação ou extinção da Fundação.
-
-3 - Quando o presidente exercer o direito referido no número anterior, deverá a deliberação ser submetida a parecer do conselho de mecenas e, posteriormente, reapreciada no órgão respectivo.
-
-4 - Reapreciada a questão nos termos do número anterior, não poderá haver novo veto, salvo nos casos das alíneas a), b), f), g) e i) do n.º 2.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

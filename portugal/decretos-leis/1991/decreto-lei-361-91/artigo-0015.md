@@ -1,15 +1,5 @@
-###### Artigo 15.º — Constituição
+###### Artigo 15.º — Mandato
 
-1 - O conselho directivo é composto por nove membros.
+O mandato do conselho directivo é de três anos.
 
-2 - Os vogais do conselho directivo são designados do seguinte modo:
-
-a) Três nomeados pelo Governo, mediante resolução do Conselho de Ministros;
-
-b) Três eleitos pelo conselho de mecenas;
-
-c) Um nomeado pela Câmara Municipal de Lisboa.
-
-3 - É também vogal do conselho directivo, por inerência, o director dos espaços culturais.
-
-4 - O conselho directivo elegerá, no início do seu mandato e de entre os seus membros, um vice-presidente.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.

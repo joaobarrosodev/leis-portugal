@@ -1,5 +1,5 @@
-###### Artigo 18.º — Funcionamento
+###### Artigo 18.º — Constituição
 
-1 - O conselho directivo reúne-se, ordinariamente, na primeira semana de cada trimestre e, extraordinariamente, quando convocado pelo presidente ou pelo vice-presidente, em representação do presidente.
+O conselho de administração é constituído por três membros, sendo os vogais designados por despacho do Ministro da Cultura.
 
-2 - As deliberações do conselho directivo são tomadas por maioria, sem prejuízo do disposto no artigo 14.º, n.os 2 e 3.
+> Alterado pelo/a [Decreto-Lei n.º 391/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1999-667921), publicado em 1999-09-30.
