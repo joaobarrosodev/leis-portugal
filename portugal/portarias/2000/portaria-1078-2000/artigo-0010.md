@@ -23,3 +23,9 @@ b) 50 pontos, em qualquer das valências.
 a) Projectos localizados na região de Lisboa e Vale do Tejo;
 
 b) Projectos localizados nas restantes regiões do continente.
+
+5 - A apreciação económica e financeira não é exigível no caso de candidaturas cujo investimento seja inferior a (euro) 50000, caso em que a AF será a resultante da seguinte fórmula:
+
+AF = 0,4 AT + 0,6 AS.
+
+> Alterado pelo/a [Portaria n.º 56-G/2001 - Diário da República n.º 24/2001, 2º Suplemento, Série I-B de 2001-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/56-g-2001-163808), em vigor a partir de 2001-02-03
