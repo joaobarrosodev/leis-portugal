@@ -4,7 +4,7 @@
 
 2 - A concessionária obriga-se a expropriar e a recuperar, nos termos referidos no n.º 3, a área designada «Salinas do Samouco», indicada em planta anexa ao segundo contrato de concessão.
 
-3 - Para recuperação da área referida no número anterior, a concessionária implementará, pelo menos, as seguintes medidas: recuperação de compostos, remoção de lixo, recuperação de desassoreamento de salinas e recuperação de caminhos, muros, portas e vedações.
+3 - Para recuperação da área referida no número anterior, a concessionária implementará, pelo menos, as seguintes medidas: recuperação de comportas, remoção do lixo, recuperação e desassoreamento de salinas e recuperação de caminhos, muros e vedações.
 
 4 - A concessionária obriga-se a cumprir as medidas previstas no estudo de impacte ambiental nos termos aprovados pelo concedente.
 
@@ -19,3 +19,5 @@ b) As acções de mitigação e compensação entretanto efectuadas;
 c) Os impactes ambientais previstos e as subsequentes medidas de mitigação e ou compensação, de acordo com o estudo de impacte ambiental.
 
 7 - A periodicidade dos relatórios mencionados no número anterior poderá ser alterada por comunicação dirigida pelo concedente à concessionária.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 88/94 - Diário da República n.º 149/1994, 3º Suplemento, Série I-A de 1994-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/88-1994-345970), em vigor a partir de 1994-06-30

@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I
 
 ### Capítulo I — Objecto e tipo da concessão
@@ -132,7 +134,7 @@
 
 [Base XL — Requisitos](anexo-i/base-xl.md)
 
-[Base XLI — Subconcessões](anexo-i/base-xli.md)
+[Base XLI — Subconcessões e subcontratações](anexo-i/base-xli.md)
 
 [Base XLII — Extinção dos contratos relativos à área de serviços](anexo-i/base-xlii.md)
 
@@ -184,7 +186,7 @@
 
 [Base LXII — Participações às autoridades públicas](anexo-i/base-lxii.md)
 
-[Base LXIII — Subcontratação da exploração](anexo-i/base-lxiii.md)
+[Base LXIII — Subcontratação da operação](anexo-i/base-lxiii.md)
 
 ### Capítulo IX — Manutenção e conservação do empreendimento concessionado
 

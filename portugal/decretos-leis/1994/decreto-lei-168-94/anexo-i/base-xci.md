@@ -14,7 +14,7 @@ e) Recusa ou impossibilidade da concessionária em retomar a concessão nos term
 
 f) Perda do controlo da concessionária pelos membros do agrupamento, nos termos da base XV, excepto caso o controlo da concessionária seja assumido pelos bancos financiadores nos termos a estabelecer em anexo ao segundo contrato de concessão;
 
-g) Oneração de acções da concessionária sem prévia autorização do concedente durante o período referido no n.º 4 da base XVIII, sem prejuízo do disposto no n.º 2 da base XVIII;
+g) Onerações de acções da concessionária sem prévia autorização do concedente durante o período referido no n.º 3 da base XVIII, sem prejuízo do disposto no n.º 2 da base XVIII;
 
 h) Trespase da concessão sem prévia autorização do concedente;
 
@@ -41,3 +41,5 @@ p) Incumprimento de decisões judiciais ou arbitrais.
 5 - Em casos de fundamentada urgência, o concedente poderá, sem prejuízo da observância do processo de sanação do incumprimento regulado no n.º 3, antes de proceder à rescisão da concessão, proceder de imediato ao sequestro da concessão notificando a concessionária para, no prazo que lhe for fixado, disponibilizar ao concedente o empreendimento concessionado.
 
 6 - A rescisão da concessão no âmbito do segundo contrato de concessão origina o dever de indemnizar por parte da concessionária, devendo a indemnização ser calculada nos termos gerais de direito.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 88/94 - Diário da República n.º 149/1994, 3º Suplemento, Série I-A de 1994-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/88-1994-345970), em vigor a partir de 1994-06-30
