@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-## TÍTULO I — DISPOSIÇÕES GERAIS
+## TÍTULO I
+
+### DISPOSIÇÕES GERAIS
 
 [Artigo 1.º](artigo-0001.md)
 
@@ -32,15 +34,21 @@
 
 [Artigo 14.º](artigo-0014.md)
 
-## TÍTULO II — CONSTITUIÇÃO
+## TÍTULO II
 
-#### Secção 1 — Generalidades
+### CONSTITUIÇÃO
+
+## Secção 1
+
+### Generalidades
 
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
 
-#### Secção 2 — Constituição de uma SE por meio de fusão
+## Secção 2
+
+### Constituição de uma SE por meio de fusão
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -72,7 +80,9 @@
 
 [Artigo 31.º](artigo-0031.md)
 
-#### Secção 3 — Constituição de uma SE «holding»
+## Secção 3
+
+### Constituição de uma SE «holding»
 
 [Artigo 32.º](artigo-0032.md)
 
@@ -80,21 +90,29 @@
 
 [Artigo 34.º](artigo-0034.md)
 
-#### Secção 4 — Constituição de uma SE «filial»
+## Secção 4
 
-[Artigo 35.º — Uma SE pode ser constituída nos termos do n.o 3 do artigo 2.o](artigo-0035.md)
+### Constituição de uma SE «filial»
+
+[Artigo 35.º](artigo-0035.md)
 
 [Artigo 36.º](artigo-0036.md)
 
-#### Secção 5 — Transformação de uma sociedade anónima em SE
+## Secção 5
+
+### Transformação de uma sociedade anónima em SE
 
 [Artigo 37.º](artigo-0037.md)
 
-## TÍTULO III — ESTRUTURA DA SE
+## TÍTULO III
+
+### ESTRUTURA DA SE
 
 [Artigo 38.º](artigo-0038.md)
 
-#### Secção 1 — Sistema dualista
+## Secção 1
+
+### Sistema dualista
 
 [Artigo 39.º](artigo-0039.md)
 
@@ -104,7 +122,9 @@
 
 [Artigo 42.º](artigo-0042.md)
 
-#### Secção 2 — Sistema monista
+## Secção 2
+
+### Sistema monista
 
 [Artigo 43.º](artigo-0043.md)
 
@@ -112,7 +132,9 @@
 
 [Artigo 45.º](artigo-0045.md)
 
-#### Secção 3 — Regras comuns aos sistemas monista e dualista
+## Secção 3
+
+### Regras comuns aos sistemas monista e dualista
 
 [Artigo 46.º](artigo-0046.md)
 
@@ -126,7 +148,9 @@
 
 [Artigo 51.º](artigo-0051.md)
 
-#### Secção 4 — Assembleia geral
+## Secção 4
+
+### Assembleia geral
 
 [Artigo 52.º](artigo-0052.md)
 
@@ -146,13 +170,17 @@
 
 [Artigo 60.º](artigo-0060.md)
 
-## TÍTULO IV — CONTAS ANUAIS E CONTAS CONSOLIDADAS
+## TÍTULO IV
+
+### CONTAS ANUAIS E CONTAS CONSOLIDADAS
 
 [Artigo 61.º](artigo-0061.md)
 
 [Artigo 62.º](artigo-0062.md)
 
-## TÍTULO V — DISSOLUÇÃO, LIQUIDAÇÃO, INSOLVÊNCIA E CESSAÇÃO DE PAGAMENTOS
+## TÍTULO V
+
+### DISSOLUÇÃO, LIQUIDAÇÃO, INSOLVÊNCIA E CESSAÇÃO DE PAGAMENTOS
 
 [Artigo 63.º](artigo-0063.md)
 
@@ -162,11 +190,15 @@
 
 [Artigo 66.º](artigo-0066.md)
 
-## TÍTULO VI — DISPOSIÇÕES COMPLEMENTARES E TRANSITÓRIAS
+## TÍTULO VI
+
+### DISPOSIÇÕES COMPLEMENTARES E TRANSITÓRIAS
 
 [Artigo 67.º](artigo-0067.md)
 
-## TÍTULO VII — DISPOSIÇÕES FINAIS
+## TÍTULO VII
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 68.º](artigo-0068.md)
 
@@ -174,6 +206,34 @@
 
 [Artigo 70.º](artigo-0070.md)
 
-[ANEXO I — SOCIEDADES ANÓNIMAS REFERIDAS NO N.o 1 DO ARTIGO 2.o](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — SOCIEDADES ANÓNIMAS E SOCIEDADES DE RESPONSABILIDADE LIMITADA REFERIDAS NO N.o 2 DO ARTIGO 2.o](anexo-ii/anexo.md)
+[SOCIEDADES ANÓNIMAS REFERIDAS NO N.º 1 DO ARTIGO 2.º](anexo-i/sociedades-anonimas-referidas-no-n-o-1-do-artigo-2-o.md)
+
+## ANEXO II
+
+[SOCIEDADES ANÓNIMAS E SOCIEDADES DE RESPONSABILIDADE LIMITADA REFERIDAS NO N.º 2 DO ARTIGO 2.º](anexo-ii/sociedades-anonimas-e-sociedades-de-responsabilidade-limitad.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0001)) JO C 263 de 16.10.1989, p. 41 e JO C 176 de 8.7.1991, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0002)) Parecer de 4 de Setembro de 2001 (ainda não publicado no Jornal Oficial).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0003)) JO C 124 de 21.5.1990, p. 34.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0004)) Ver p. 22 do presente Jornal Oficial.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0005)) JO L 395 de 30.12.1989, p. 40. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0006)) JO L 65 de 14.3.1968, p. 8. Directiva com a última redacção que lhe foi dada pela Acto de Adesão de 1994.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0007)) Terceira Directiva 78/855/CEE do Conselho, de 9 de Outubro de 1978, fundada na alínea g) do n.º 3, do artigo 54.º, do Tratado e relativa à fusão das sociedades anónimas. (JO L 295 de 20.10.1978, p. 36). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0008)) Directiva 77/91/CEE do Conselho, de 13 de Dezembro de 1976, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 26 de 31.1.1977, p. 1). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0009)) JO L 126 de 26.5.2000, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0010)) JO L 374 de 31.12.1991, p. 7.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0011)) Directiva 90/604/CEE do Conselho, de 8 de Novembro de 1990, que altera a Directiva 78/660/CEE, relativa às contas anuais, e a Directiva 83/349/CEE, relativa às contas consolidadas, no que se refere às derrogações a favor das pequenas e médias sociedades, bem como à publicação das contas em ecus (JO L 317 de 16.11.1990, p. 57).

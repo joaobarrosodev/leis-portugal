@@ -1,31 +1,24 @@
-| 10.11.2001 | PT | Jornal Oficial das Comunidades Europeias | L 294/1 |
-| --- | --- | --- | --- |
-
-REGULAMENTO (CE) N.o 2157/2001 DO CONSELHO
-
 de 8 de Outubro de 2001
 
 relativo ao estatuto da sociedade europeia (SE)
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 308.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 308.º,
 
-Tendo em conta a proposta da Comissão[(1)](http://publications.europa.eu/resource/cellar/638400a7-710a-4784-b45c-2eb2ac7f608f.0010.05/DOC_1#ntr1-L_2001294PT.01000101-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu[(2)](http://publications.europa.eu/resource/cellar/638400a7-710a-4784-b45c-2eb2ac7f608f.0010.05/DOC_1#ntr2-L_2001294PT.01000101-E0002),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social[(3)](http://publications.europa.eu/resource/cellar/638400a7-710a-4784-b45c-2eb2ac7f608f.0010.05/DOC_1#ntr3-L_2001294PT.01000101-E0003),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0003)),
 
 (1) A realização do mercado interno e a consequente melhoria da situação económica e social no conjunto da Comunidade, implicam, além da eliminação dos entraves às trocas comerciais, uma adaptação das estruturas de produção à escala da Comunidade. Para esse efeito, é indispensável que as empresas cuja actividade não se limite à satisfação de necessidades puramente locais possam conceber e promover a reorganização das suas actividades a nível comunitário.
 
 (2) Essa reorganização pressupõe que lhes seja proporcionada a possibilidade de congregar o seu potencial, através de operações de fusão. No entanto, essas operações só se podem realizar na observância das regras de concorrência do Tratado.
 
-(3) A realização de operações de reestruturação e de cooperação que envolvam empresas de Estados-Membros diferentes depara com dificuldades de ordem jurídica, fiscal e psicológica. A aproximação do direito das sociedades dos Estados-Membros através de directivas baseadas no artigo 44.o do Tratado pode remediar algumas dessas dificuldades. Essa aproximação não dispensa, no entanto, as empresas sujeitas a legislações diferentes de optar por uma forma de sociedade regulada por uma determinada legislação nacional.
+(3) A realização de operações de reestruturação e de cooperação que envolvam empresas de Estados-Membros diferentes depara com dificuldades de ordem jurídica, fiscal e psicológica. A aproximação do direito das sociedades dos Estados-Membros através de directivas baseadas no artigo 44.º do Tratado pode remediar algumas dessas dificuldades. Essa aproximação não dispensa, no entanto, as empresas sujeitas a legislações diferentes de optar por uma forma de sociedade regulada por uma determinada legislação nacional.
 
-(4) O quadro jurídico em que as empresas devem exercer as suas actividades na Comunidade, continua a basear-se, sobretudo, nas legislações amplamente nacionais, e não se coaduna com o quadro económico em que devem desenvolver-se para permitir a realização dos objectivos enunciados no artigo 18.o do Tratado. Essa situação pode constituir um entrave considerável ao agrupamento de sociedades de Estados-Membros diferentes.
+(4) O quadro jurídico em que as empresas devem exercer as suas actividades na Comunidade, continua a basear-se, sobretudo, nas legislações amplamente nacionais, e não se coaduna com o quadro económico em que devem desenvolver-se para permitir a realização dos objectivos enunciados no artigo 18.º do Tratado. Essa situação pode constituir um entrave considerável ao agrupamento de sociedades de Estados-Membros diferentes.
 
 (5) Os Estados-Membros são obrigados a assegurar que as disposições aplicáveis às sociedades europeias por força do presente regulamento não resultem numa discriminação das sociedades europeias em relação às sociedades anónimas em virtude de um tratamento injustificadamente diferente, nem em restrições desproporcionadas à formação de uma sociedade europeia ou à transferência da sua sede.
 
@@ -55,7 +48,7 @@ Considerando o seguinte:
 
 (18) Cada Estado-Membro é obrigado a aplicar às infracções ao disposto no presente regulamento as sanções relativas às sociedades anónimas sujeitas à sua legislação.
 
-(19) As regras relativas ao envolvimento dos trabalhadores na SE constam da Directiva 2001/86/CE do Conselho, de 8 de Outubro de 2001, que completa o estatuto da Sociedade Europeia no que respeita ao envolvimento dos trabalhadores[(4)](http://publications.europa.eu/resource/cellar/638400a7-710a-4784-b45c-2eb2ac7f608f.0010.05/DOC_1#ntr4-L_2001294PT.01000101-E0004). Essas disposições constituem consequentemente um complemento indissociável do presente regulamento e devem poder ser aplicadas concomitantemente.
+(19) As regras relativas ao envolvimento dos trabalhadores na SE constam da Directiva 2001/86/CE do Conselho, de 8 de Outubro de 2001, que completa o estatuto da Sociedade Europeia no que respeita ao envolvimento dos trabalhadores ([^4^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0004)). Essas disposições constituem consequentemente um complemento indissociável do presente regulamento e devem poder ser aplicadas concomitantemente.
 
 (20) O presente regulamento não abrange outras áreas do direito, como a fiscalidade, a concorrência, a propriedade intelectual e a insolvência. Por conseguinte, as disposições do direito dos Estados-Membros e do direito comunitário são aplicáveis nessas áreas bem como noutras não abrangidas pelo presente regulamento.
 
@@ -73,8 +66,8 @@ Considerando o seguinte:
 
 (27) Dada a natureza específica e comunitária da SE, o regime da sede real escolhido para a SE pelo presente regulamento não prejudica as legislações dos Estados-Membros nem antecipa as opções a fazer quanto a outros textos comunitários em matéria de direito das sociedades.
 
-(28) O Tratado não prevê, para a aprovação do presente regulamento, outros poderes de acção para além dos do artigo 308.o
+(28) O Tratado não prevê, para a aprovação do presente regulamento, outros poderes de acção para além dos do artigo 308.º
 
-(29) Como os objectivos da acção proposta, enunciados supra, não podem ser suficientemente realizados pelos Estados-Membros, na medida em que se trata da criação da SE a nível europeu, e podem, pois, devido à sua dimensão e aos seus efeitos, ser melhor realizados ao nível comunitário, a Comunidade pode tomar medidas, nos termos do princípio da subsidiariedade previsto nesse artigo 5.o do Tratado. Segundo o princípio da proporcionalidade, previsto no mesmo artigo, o presente regulamento não excede o necessário para alcançar aqueles objectivos,
+(29) Como os objectivos da acção proposta, enunciados supra, não podem ser suficientemente realizados pelos Estados-Membros, na medida em que se trata da criação da SE a nível europeu, e podem, pois, devido à sua dimensão e aos seus efeitos, ser melhor realizados ao nível comunitário, a Comunidade pode tomar medidas, nos termos do princípio da subsidiariedade previsto nesse artigo 5.º do Tratado. Segundo o princípio da proporcionalidade, previsto no mesmo artigo, o presente regulamento não excede o necessário para alcançar aqueles objectivos,
 
 APROVOU O PRESENTE REGULAMENTO:
