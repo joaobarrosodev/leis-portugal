@@ -8,6 +8,12 @@ Manda o Governo, pelo Ministro da Educação, o seguinte:
 
 2.º Os programas a considerar para a elaboração das provas de exame são os oficialmente em vigor no curso concluído pelo estudante, quer no caso das disciplinas do 12.º ano de escolaridade e dos cursos complementares diurnos e nocturnos, quer no caso das disciplinas do 12.º ano dos cursos ministrados nas escolas profissionais.
 
+2.º-A. Os estudantes titulares de habilitação estrangeira equivalente a um curso do 12.º ano de escolaridade ou a outro curso português do mesmo nível prestarão prova de aferição na disciplina correspondente ao curso a que lhes tenha sido concedida equivalência.
+
+2.º-B. Os titulares de dois ou mais cursos de entre os referidos no anexo a esta portaria prestarão prova de aferição na disciplina correspondente ao curso cuja classificação pretendam utilizar na candidatura ao ensino superior.
+
+> Aditado pelo/a [Portaria n.º 243/93](https://diariodarepublica.pt/dr/detalhe/portaria/243-1993-485580), publicado em 1993-02-27.
+
 3.º O modo de inscrição e demais condições de realização da prova de aferição são fixados em regulamento a publicar no Diário da República.
 
 Ministério da Educação.
