@@ -1,14 +1,14 @@
 ###### Artigo 1.º — Património cultural subaquático
 
-1 - O património cultural subaquátio é constituído por todos os bens móveis ou imóveis, testemunhos de uma presença humana, que possuam valor histórico, arqueológico, artístico ou científico, situados inteiramente ou em parte:
+1 - O património cultural subaquático é constituído por todos os bens móveis ou imóveis, testemunhos de uma presença humana, que possuam valor histórico, arqueológico, artístico ou científico, situados inteiramente ou em parte:
 
-a) No mar territorial, seus leitos e margens;
+a) No mar territorial, seus leitos e margens, e na plataforma continental;
 
 b) Nos cursos de água, seus leitos e margens;
 
 c) Nos lagos e lagoas;
 
-d) Nos cais e valas, seus leitos e margens;
+d) Nos canais e valas, seus leitos e margens;
 
 e) Nas águas sujeitas à influência das marés nos rios, lagos e lagoas, seus leitos e margens;
 
@@ -21,3 +21,7 @@ h) Nas águas dos poços e reservatórios;
 i) Nas zonas inundadas periodicamente ou actualmente assoreadas.
 
 2 - Integram ainda o património cultural subaquático os bens que sejam arrojados ou se encontrem no subsolo das águas referidas no número anterior.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 259/93 - Diário da República n.º 304/1993, 6º Suplemento, Série I-A de 1993-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/259-1993-430423), produz efeitos a partir de 1993-09-20
+
+> Retificado pelo/a [Declaração de Rectificação n.º 177/93 - Diário da República n.º 230/1993, 2º Suplemento, Série I-A de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/177-1993-316882), produz efeitos a partir de 1993-09-20

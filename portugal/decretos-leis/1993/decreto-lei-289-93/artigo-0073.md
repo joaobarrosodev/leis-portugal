@@ -2,8 +2,10 @@
 
 1 - A Comissão reúne-se em pleno quando para tal for convocada pelo seu presidente e, em comissão executiva, uma vez por semana.
 
-2 - A comissão executiva da Comissão é composta pelo respectivo presidente e por dois dos membros designados pelo membro do Governo responsável pela área da cultura, pelo membro designado pelo Ministro do Mar e pelo presidente do Instituto Português do Património Arquitectónico e Arqueológico ou o seu representante.
+2 - A comissão executiva da Comissão é composta pelo respectivo presidente, pelos dois membros designados pelo membro do Governo responsável pela área da cultura, por um dos membros designados pelo Ministro da Defesa Nacional, por um dos membros designados pelo Ministro do Mar e pelo presidente do Instituto Português do Património Arquitectónico e Arqueológico ou o seu representante, cabendo ao presidente voto de qualidade.
 
-3 - O quórum deliberativo da Comissão, quando reunida em pleno, é de sete elementos, e, quando reunida em comissão executiva, de três.
+3 - O quórum deliberativo da Comissão, quando reunida em pleno, é de oito elementos ou, quando reunida em comissão executiva, de três.
 
 4 - A Comissão, reunida em pleno, pode delegar na comissão executiva a generalidade das suas atribuições e competências.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 85/94 - Diário da República n.º 75/1994, Série I-A de 1994-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1994-258991), em vigor a partir de 1994-04-04

@@ -58,7 +58,9 @@
 
 [Artigo 23.º — Anúncio público](artigo-0023.md)
 
-#### Secção III — Instrução do precedimento
+#### Secção III — Instrução do procedimento
+
+> Retificado pelo/a [Declaração de Rectificação n.º 177/93 - Diário da República n.º 230/1993, 2º Suplemento, Série I-A de 1993-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/177-1993-316882), produz efeitos a partir de 1993-09-20
 
 [Artigo 24.º — Capacidade científica](artigo-0024.md)
 
@@ -213,3 +215,5 @@
 [Artigo 84.º — Receitas](artigo-0084.md)
 
 [Artigo 85.º — Entrada em vigor](artigo-0085.md)
+
+[Assinatura](assinatura.md)
