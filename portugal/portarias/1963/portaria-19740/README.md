@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1963-03-04 | Portaria n.º 19740 |
+| 1970-12-30 | Portaria n.º 19925 e mais 1 ato |
