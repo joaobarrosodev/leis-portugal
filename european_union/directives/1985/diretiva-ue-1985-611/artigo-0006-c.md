@@ -1,0 +1,25 @@
+###### Artigo 6.º-C
+
+1. Os Estados-Membros de acolhimento podem exigir, para fins estatísticos, que todas as sociedades de gestão que possuam sucursais no seu território enviem às suas autoridades competentes informação periódica sobre as transacções efectuadas no seu território.
+
+2. Para o exercício das responsabilidades que lhes incumbem por força da presente directiva, os Estados-Membros de acolhimento podem exigir às sucursais de sociedades de gestão as mesmas informações que as exigidas, para o mesmo efeito, às sociedades de gestão nacionais.
+
+Os Estados-Membros de acolhimento podem exigir às sociedades de gestão que exercem actividades no seu território no âmbito da livre prestação de serviços as informações de que necessitam para fiscalizar o cumprimento por estas sociedades das normas estabelecidas pelos Estados-Membros de acolhimento que lhes são aplicáveis; no entanto, tal exigência não pode ser mais rigorosa do que a imposta por estes mesmos Estados-Membros, para efeitos de controlo do cumprimento dessas mesmas normas, às sociedades de gestão nacionais.
+
+3. Sempre que as autoridades competentes do Estado-Membro de acolhimento verificarem que uma sociedade de gestão, que possui uma sucursal ou que presta serviços no seu território, não observa as disposições legislativas ou regulamentares, adoptadas nesse Estado-Membro em aplicação das disposições da presente directiva, que atribuem competências às autoridades competentes do Estado-Membro de acolhimento, exigirão à sociedade de gestão em causa que ponha termo a essa situação irregular.
+
+4. Se a sociedade de gestão não tomar as devidas providências, as autoridades competentes do Estado-Membro de acolhimento comunicarão esse facto às autoridades competentes do Estado-Membro de origem. Estas adoptarão, com a maior brevidade possível, todas as medidas necessárias para que a sociedade de gestão ponha termo a essa situação irregular. A natureza dessas medidas será comunicada às autoridades competentes do Estado-Membro de acolhimento.
+
+5. Se, não obstante as medidas adoptadas pelo Estado-Membro de origem ou se, devido ao facto de essas medidas se revelarem inadequadas ou não puderem ser aplicadas no Estado-Membro em causa, a sociedade de gestão continuar a infringir as disposições legislativas ou regulamentares referidas no n.º 2, em vigor no Estado-Membro de acolhimento, este último poderá, após ter informado as autoridades competentes do Estado-Membro de origem, tomar as necessárias providências para evitar ou sancionar novas irregularidades e mesmo, se necessário, proibir a sociedade de gestão de efectuar novas transacções no seu território. Os Estados-Membros assegurarão que os documentos necessários à adopção dessas medidas possam ser notificados, no seu território, às sociedades de gestão.
+
+6. As disposições precedentes em nada prejudicam as competências dos Estados-Membros de acolhimento a nível da adopção de medidas adequadas para prevenir ou sancionar irregularidades praticadas no seu território que infrinjam disposições legislativas ou regulamentares adoptadas por razões de interesse general. Estas competências incluirão a possibilidade de impedir que as sociedades de gestão infractoras efectuem novas transacções no seu território.
+
+7. Quaisquer medidas adoptadas em aplicação do disposto nos n.^os^ 4, 5 e 6 que impliquem sanções ou restrições das actividades de uma sociedade de gestão devem ser devidamente fundamentadas e comunicadas à sociedade de gestão em causa. Qualquer medida deste tipo poderá ser objecto de recurso judicial no Estado-Membro que a tenha adoptado.
+
+8. Antes de aplicar o processo previsto nos n.^os^ 3, 4 e 5, as autoridades competentes do Estado-Membro de acolhimento podem, em situações com carácter de urgência, adoptar as medidas cautelares que tenham por necessárias para proteger os interesses dos investidores ou de outras pessoas a quem são prestados os serviços. A Comissão e as autoridades competentes dos outros Estados-Membros afectados devem ser informadas dessas medidas com a maior brevidade possível.
+
+Após ter consultado as autoridades competentes dos Estados-Membros afectados, a Comissão pode decidir que o Estado-Membro em causa deve alterar ou suprimir essas medidas.
+
+9. Se a autorização for revogada, as autoridades competentes do Estado-Membro de acolhimento serão informadas desse facto e tomarão as medidas pertinentes para evitar que a sociedade de gestão afectada efectue novas transacções no seu território e de salvaguardar os interesses dos investidores. A Comissão apresentará um relatório bienal sobre estes casos ao Comité de Contacto criado em conformidade com o artigo 53.º
+
+10. Os Estados-Membros comunicarão à Comissão o número e natureza dos casos em que o pedido de autorização foi recusado, nos termos do artigo 6.º-A, ou em que foram adoptadas as medidas previstas no n.º 5. A Comissão apresentará um relatório bienal sobre estes casos ao Comité de Contacto criado em conformidade com o artigo 53.º da presente directiva.
