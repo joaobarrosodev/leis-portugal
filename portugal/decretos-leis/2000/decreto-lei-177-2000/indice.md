@@ -17,3 +17,5 @@
 [Artigo 7.º — Serviços de apoio](artigo-0007.md)
 
 [Artigo 8.º — Disposição transitória](artigo-0008.md)
+
+[Assinatura](assinatura.md)
