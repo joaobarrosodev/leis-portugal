@@ -40,7 +40,7 @@
 
 [Artigo 10.º — (Elaboração dos estatutos)](anexo/artigo-0010.md)
 
-[Artigo 11.º — (Modificação dos estatutos)](anexo/artigo-0011.md)
+[Artigo 11.º — (Dispensa de escritura pública)](anexo/artigo-0011.md)
 
 [Subsecção II — Dos corpos gerentes](anexo/subseccao-ii.md)
 
