@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Regulamento de Avaliação do Mérito dos Militares da Marinha
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Natureza e objectivos](regulamento-de-avaliacao-do-merito-dos-militares-da-marinha/artigo-0001.md)
@@ -127,3 +129,11 @@
 [Artigo 54.º — Confidencialidade](regulamento-de-avaliacao-do-merito-dos-militares-da-marinha/artigo-0054.md)
 
 [Artigo 55.º — Reclamação e recurso](regulamento-de-avaliacao-do-merito-dos-militares-da-marinha/artigo-0055.md)
+
+[ANEXO A — Caracterização das aptidões](anexo-a/anexo.md)
+
+[ANEXO B — Caracterização do desempenho](anexo-b/anexo.md)
+
+[ANEXO C](anexo-c/anexo.md)
+
+[ANEXO D — Instruções para o preenchimento dos impressos de avaliação individual](anexo-d/anexo.md)

@@ -27,3 +27,5 @@ l) Cargos desempenhados fora do âmbito da Marinha;
 m) Realização de trabalhos ou participação em reuniões, comissões ou grupos de trabalho ou de projecto, no âmbito militar ou fora dele, decorrentes de despacho superior;
 
 n) Trabalhos realizados no âmbito civil e com eventual interesse para a instituição militar.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/95 - Diário da República n.º 149/1995, 2º Suplemento, Série I-B de 1995-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-1995-386255), em vigor a partir de 1995-06-30

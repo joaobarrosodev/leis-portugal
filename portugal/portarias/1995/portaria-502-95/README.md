@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-05-26 | Portaria n.º 502/95 |
+| 1995-06-30 | Declaração de Rectificação n.º 89/95 |

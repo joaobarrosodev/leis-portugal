@@ -17,3 +17,5 @@ c) Os sargentos-mores, e os sargentos-chefes com pelo menos dois anos de serviç
 5 - Sempre que, por força da aplicação da matriz a que alude o n.º 3 e da sua transposição directa para uma situação particular, a designação do primeiro avaliador recaia sobre um militar que não satisfaça as condições do n.º 1, será este substituído nessa qualidade pelo segundo avaliador previsto na matriz, sendo este, por sua vez, substituído pelo oficial de quem depende directamente.
 
 6 - Quando os militares estiverem a desempenhar cargos ou a exercer funções fora da estrutura das Forças Armadas, compete às entidades situadas na correspondente estrutura hierárquico-funcional proceder à sua avaliação individual.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/95 - Diário da República n.º 149/1995, 2º Suplemento, Série I-B de 1995-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-1995-386255), em vigor a partir de 1995-06-30
