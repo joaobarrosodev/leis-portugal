@@ -12,7 +12,7 @@ d) A data a partir da qual essas acções conferem o direito de participação n
 
 e) A data a partir da qual as operações das cooperativas que se fundem são consideradas, do ponto de vista contabilístico, como efectuadas por conta da SCE;
 
-f) As condições ou vantagens especiais referentes às obrigações ou títulos com excepção de acções que, nos termos do artigo 66.o, não confiram a qualidade de membro;
+f) As condições ou vantagens especiais referentes às obrigações ou títulos com excepção de acções que, nos termos do artigo 64.º, não confiram a qualidade de membro;
 
 g) Os direitos conferidos pela SCE aos accionistas que gozem de direitos especiais e aos portadores de títulos diferentes das acções, ou as medidas previstas em relação aos mesmos;
 

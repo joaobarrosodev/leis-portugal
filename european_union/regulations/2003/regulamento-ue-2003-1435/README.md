@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-08-18 | Regulamento (CE) n.° 1435/2003 do Conselho, de 22 de Julho de 2003 |
+| 2003-08-21 | leis-portugal (ato por identificar) |
