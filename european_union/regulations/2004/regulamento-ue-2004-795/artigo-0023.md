@@ -1,0 +1,5 @@
+###### Artigo 23.º — Reconversão da produção
+
+1. Um agricultor que tenha participado, durante o período de referência e o mais tardar até 29 de Setembro de 2003, em programas nacionais de reorientação da produção para os quais poderia ter sido concedido um pagamento directo a título do regime de pagamento único, nomeadamente programas de reconversão da produção, receberá direitos ao pagamento calculados dividindo um montante de referência estabelecido pelo Estado-Membro, de acordo com critérios objectivos e de uma forma que assegure a igualdade de tratamento dos agricultores e evite distorções do mercado e da concorrência, por um número de hectares inferior ou igual ao número de hectares que declare no primeiro ano de aplicação do regime de pagamento único.
+
+2. O n.º 1 é aplicável aos agricultores que tenham reconvertido, durante o período de referência e o mais tardar até 29 de Setembro de 2003, a sua produção de leite numa outra produção de um sector referido no anexo VI do Regulamento (CE) n.º 1782/2003.

@@ -1,0 +1,3 @@
+###### Artigo 40.º — Aplicação do n.º 5 do artigo 42.º do Regulamento (CE) n.º 1782/2003 no caso de um número de hectares inferior aos direitos ao pagamento
+
+Sempre que um Estado-Membro utilize a possibilidade prevista no artigo 59.º do Regulamento (CE) n.º 1782/2003 e decidir aplicar o artigo 7.º do presente regulamento, para efeitos da atribuição de direitos ao pagamento em conformidade com esse artigo 7.º, o número de direitos ao pagamento a que está ligada a autorização prevista no artigo 60.º do Regulamento (CE) n.º 1782/2003 será igual ao número inicial de direitos ao pagamento ligados à autorização e, se for caso disso, não superior ao número de direitos ao pagamento atribuídos.

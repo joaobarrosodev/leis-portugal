@@ -1,0 +1,15 @@
+###### Artigo 10.º — Cláusula dos ganhos inesperados
+
+1. Nos casos referidos no n.º 9 do artigo 42.º do Regulamento (CE) n.º 1782/2003, reverterão para a reserva nacional:
+
+a) No caso de venda, até 90 % do montante de referência a estabelecer, em conformidade com o artigo 37.º do Regulamento (CE) n.º 1782/2003, para o vendedor no que respeita às unidades de produção e aos hectares da exploração ou parte de exploração transferidos;
+
+b) No caso de arrendamento por seis anos, até 50 % do montante de referência a estabelecer, em conformidade com o artigo 37.º do Regulamento (CE) n.º 1782/2003, para o arrendador no que respeita às unidades de produção e aos hectares da exploração ou parte de exploração transferidos;
+
+c) No caso de arrendamento por mais de seis anos, 5 % por ano após o sexto ano mas sem que sejam ultrapassados 20 % do montante de referência a estabelecer, em conformidade com o artigo 37.º do Regulamento (CE) n.º 1782/2003, para o arrendador no que respeita às unidades de produção e aos hectares da exploração ou parte de exploração transferidos.
+
+2. Os direitos ao pagamento a estabelecer para o vendedor ou para o arrendador serão calculados em conformidade com o artigo 43.º do Regulamento (CE) n.º 1782/2003 com base nos restantes montante de referência e hectares.
+
+3. O n.º 1 não é aplicável nos casos em que, no período de um ano a seguir à venda ou ao arrendamento mas não após de 30 de Abril 2004, o vendedor ou o arrendador compre ou arrende por seis ou mais anos a totalidade ou parte de outra exploração. Neste caso, o vendedor ou o arrendador conservará um número de direitos ao pagamento pelo menos igual ao número de direitos ao pagamento que o agricultor pode utilizar na nova exploração a título do artigo 44.º do Regulamento (CE) n.º 1782/2003.
+
+4. O n.º 1 não é aplicável nos casos em que o agricultor apresente provas suficientes às autoridades do Estado-Membro de que o preço da venda ou do arrendamento corresponde ao valor da exploração ou, no caso de transferência parcial, da parte da exploração sem direitos ao pagamento.

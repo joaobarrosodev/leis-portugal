@@ -1,0 +1,3 @@
+###### Artigo 19.º — Produtores de produtos lácteos
+
+Para efeitos do estabelecimento do montante de referência de um produtor de produtos lácteos que se encontre numa situação referida no artigo 40.º do Regulamento (CE) n.º 1782/2003 e que, devido a essa situação, arrende a sua quantidade de referência individual ou parte dela, em conformidade com o artigo 16.º do Regulamento (CE) n.º 1782/2003, durante o período de doze meses com termo no dia 31 de Maio do primeiro ano de aplicação do regime de pagamento único aos prémios aos produtos lácteos e aos pagamentos complementares, essa quantidade de referência individual será considerada como disponível na exploração desse agricultor durante esse ano civil.

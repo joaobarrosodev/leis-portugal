@@ -1,0 +1,7 @@
+###### Artigo 5.º — Prémios aos produtos lácteos e pagamentos complementares
+
+1. A percentagem de redução fixada pelos Estados-Membros em conformidade com o n.º 1 do artigo 42.º do Regulamento (CE) n.º 1782/2003 é aplicável em 2007 aos montantes resultantes dos prémios aos produtos lácteos e dos pagamentos complementares a incluir no regime de pagamento único.
+
+2. Sempre que um Estado-Membro utilize a possibilidade, prevista no primeiro parágrafo do artigo 62.º do Regulamento (CE) n.º 1782/2003, de incluir a totalidade dos montantes resultantes dos prémios aos produtos lácteos e dos pagamentos complementares no regime de pagamento único, aplicará a percentagem de redução referida no n.º 1 do presente artigo no ano em que utilizar essa possibilidade. Nos anos seguintes, o Estado-Membro em causa aplicará a redução no limite do aumento dos montantes previsto no n.º 2 do artigo 95.º e no n.º 2 do artigo 96.º do Regulamento (CE) n.º 1782/2003.
+
+3. Sempre que um Estado-Membro utilize a possibilidade, prevista no primeiro parágrafo do artigo 62.º do Regulamento (CE) n.º 1782/2003, de incluir parte dos montantes resultantes dos prémios aos produtos lácteos e dos pagamentos complementares no regime de pagamento único, aplicará a percentagem de redução referida no n.º 1 do presente artigo aos montantes correspondentes incluídos no regime de pagamento único no ano em que utilizar essa possibilidade, tendo em conta o aumento dos montantes previsto no n.º 2 do artigo 95.º e no n.º 2 do artigo 96.º do Regulamento (CE) n.º 1782/2003.
