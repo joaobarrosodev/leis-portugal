@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-03-13 | Lei n.º 3/85 |
+| 1990-01-03 | Lei n.º 94/89 e mais 1 ato |

@@ -46,6 +46,10 @@
 
 [Artigo 19.º — (Incompatibilidades)](artigo-0019.md)
 
+[Artigo 19.º-A — (Impedimentos)](artigo-0019-a.md)
+
+[Artigo 19.º-B — (Dever de declaração)](artigo-0019-b.md)
+
 [Artigo 20.º — (Faltas)](artigo-0020.md)
 
 [Artigo 21.º — (Ausências)](artigo-0021.md)
