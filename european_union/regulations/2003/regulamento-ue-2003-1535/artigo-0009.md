@@ -12,6 +12,6 @@ Esses aditamentos terão o número de identificação do contrato a que disserem
 
 2. Os aditamentos referidos no n.º 1 não poderão abranger mais de 30 % da quantidade inicialmente prevista no contrato.
 
-Todavia, até à campanha de 2003/2004, e no respeitante aos contratos relativos a figos secos não-transformados destinados à produção de pasta de figo, os aditamentos poderão ser celebrados até ao dia 31 de Maio, inclusive, e abranger até 100 % das quantidades inicialmente previstas nos contratos.
+Todavia, no respeitante aos contratos relativos a figos secos não transformados destinados à produção de pasta de figo, os aditamentos poderão ser celebrados até ao dia 31 de Maio, inclusive, e abranger até 100 % das quantidades inicialmente previstas nos contratos.
 
 3. O preço da quantidade suplementar estabelecida por aditamento pode ser diferente do preço referido no n.º 1, alínea f) do primeiro parágrafo, do artigo 7.º.
