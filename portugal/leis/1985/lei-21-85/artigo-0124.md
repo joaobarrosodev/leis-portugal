@@ -1,0 +1,5 @@
+###### Artigo 124.º — (Nulidades e irregularidades)
+
+1 - Constitui nulidade insuprível a falta de audiência do arguido com possibilidade de defesa e a omissão de diligências essenciais para a descoberta da verdade que ainda possam utilmente realizar-se.
+
+2 - As restantes nulidades e irregularidades consideram-se sanadas se não forem arguidas na defesa ou, a ocorrerem posteriormente, no prazo de cinco dias contados da data do seu conhecimento.
