@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-05-31 | Regulamento (CE) n° 1073/1999 do Parlamento Europeu e do Conselho, de 25 de Maio de 1999 |
+| 1999-06-01 | leis-portugal (ato por identificar) |
