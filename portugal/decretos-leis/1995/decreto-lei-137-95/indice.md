@@ -24,4 +24,6 @@
 
 [Artigo 11.º](artigo-0011.md)
 
+[Artigo 12.º](artigo-0012.md)
+
 [Assinatura](assinatura.md)
