@@ -2,19 +2,27 @@ Na sequência da elaboração do Plano para 1978, e nos termos do n.º 2 do arti
 
 1 - Consideram-se incluídos no Programa de Investimentos do Sector Empresarial do Estado para 1978 os projectos da Tabaqueira, E. P., a seguir discriminados:
 
-Projectos: ... Formação bruta de capital fixo em 1978 - Milhares de contos de 1977
+Projectos:
 
-Fábrica de filtros ... 2
+... Formação bruta de capital fixo em 1978 - Milhares de Contos de 1977
+
+Centros de cura ... 48
+
+Fábrica de processamento ... 1
 
 Fábrica de cigarros e picados de Albarraque ... 48
 
-Fábrica de cigarros e picado de Cabo Ruivo ... 8
+Fábrica de cigarros e picados de Cabo Ruivo ... 8
+
+Fábrica de filtros ... 2
 
 Tipografia - impressão de embalagens ... 3
 
-Melhoramentos logísticos ... 27
+Melhoramentos logísticos ... 44
 
-Total ... 88
+Total ... 154
+
+> Alterado pelo/a [Despacho Normativo n.º 81/79](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/81-1979-382469), publicado em 1979-04-12.
 
 2 - No corrente ano, para além das operações necessárias à respectiva actividade, fica vedado à empresa e às instituições de crédito lançar e financiar qualquer novo projecto de investimento não incluído no número anterior.
 
