@@ -38,7 +38,9 @@ Em 15 de Julho de 1999, 614500 obrigações da série I;
 
 Em 15 de Julho de 2000, 614500 obrigações da série J.
 
-9.º Os encargos deste empréstimo, que serão suportados pelo orçamento da Região Autónoma da Madeira, beneficiam do aval do Estado, conforme Resolução do Conselho de Ministros de 1 de Agosto de 1985, publicada no 2.º suplemento ao Diário da República, 2.ª série, n.º 185, de 13 de Agosto de 1985.
+9.º Os encargos deste empréstimo, que serão suportados pelo orçamento da Região Autónoma da Madeira, beneficiam do aval do Estado, conforme a [Resolução do Conselho de Ministros n.º 4/86](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/4-1986-616405), de 26 de Dezembro de 1985, publicada no Diário da República, 1.ª série, n.º 7, de 9 de Janeiro de 1986.
+
+> Alterado pelo/a [Portaria n.º 186/86](https://diariodarepublica.pt/dr/detalhe/portaria/186-1986-227460), publicado em 1986-05-08.
 
 Ministério das Finanças e do Plano.
 
