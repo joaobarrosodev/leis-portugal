@@ -1,5 +1,5 @@
 ###### Artigo 24.º — (Doenças profissionais)
 
-1. As participações das doenças profissionais ao tribunal competente devem ser feitas no prazo de oito dias a contar do diagnóstico inequívoco da doença.
+(Revogado.)
 
-2. No mesmo prazo será efectuada a participação à Inspecção do Trabalho prevista na base XXX.
+> Revogado pelo/a [Decreto-Lei n.º 2/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1982-553389), publicado em 1982-01-05.
