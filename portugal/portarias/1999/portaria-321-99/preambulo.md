@@ -16,6 +16,14 @@ Plano de estudos
 
 É aprovado o plano de estudos do curso bietápico de licenciatura em Jornalismo e Comunicação da Escola Superior de Educação de Portalegre, criado pela [Portaria n.º 413-E/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-e-1998-429593), de 17 de Julho, alterada pela [Portaria n.º 680-C/98](https://diariodarepublica.pt/dr/detalhe/portaria/680-c-1998-273991), de 31 de Agosto, nos termos do anexo à presente portaria.
 
+1.º-A
+
+Estágio
+
+As unidades curriculares denominadas 'Estágio' realizam-se nos termos fixados por regulamento a aprovar pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Aditado pelo/a [Portaria n.º 1301/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1301-2003-445526), publicado em 2003-11-20.
+
 2.º
 
 Norma revogatória
