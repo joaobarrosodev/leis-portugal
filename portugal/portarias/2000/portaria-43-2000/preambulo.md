@@ -24,7 +24,9 @@ A admissão ao CFMCO é feita mediante concurso, aberto a militares habilitados 
 
 Duração do curso
 
-O CFMCO tem a duração de cerca de 20 semanas úteis.
+O CFMCO tem a duração de 11 semanas.
+
+> Alterado pelo/a [Portaria n.º 1298/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1298-2001-570104), publicado em 2001-11-21.
 
 4.º
 
