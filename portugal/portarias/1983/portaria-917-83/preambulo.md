@@ -8,39 +8,49 @@ Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrange
 
 1.º É aprovado o quadro do pessoal da Missão de Portugal junto das Comunidades Europeias, criada por despacho ministerial de 14 de Maio de 1962 da Presidência do Conselho de Ministros, com a seguinte composição:
 
-1) Chefe da Missão - o embaixador de Portugal;
+1) Chefe da Missão, 1 funcionário do quadro do pessoal do serviço diplomático com a categoria de embaixador;
 
-2) Chefe-adjunto da Missão - funcionário do quadro do pessoal do serviço diplomático com a categoria de ministro plenipotenciário de 1.ª classe ou de 2.ª classe;
+2) Chefe adjunto da Missão, 1 funcionário do quadro do pessoal do serviço diplomático com a categoria de ministro plenipotenciário de 1.ª classe ou de 2.ª classe;
 
-3) Membros da Missão:
+3) Pessoal diplomático:
 
-a) 3 funcionários do quadro do pessoal do serviço diplomático de qualquer categoria;
+15 funcionários do quadro do pessoal do serviço diplomático de qualquer categoria;
 
-b) 1 conselheiro técnico principal;
+4) Pessoal especializado:
 
-c) 4 conselheiros técnicos;
+25 funcionários do quadro do pessoal especializado com a categoria de conselheiro técnico principal, conselheiro ou adido técnico;
 
-d) 2 adidos técnicos;
+5) Pessoal administrativo:
 
-4) Pessoal assalariado:
+2 funcionários do quadro do pessoal administrativo;
 
-1 chanceler;
+6) Pessoal assalariado:
 
-1 arquivista;
+3 chanceleres;
 
-2 secretários-tradutores;
+3 arquivistas;
+
+11 assistentes tradutores;
 
 3 secretários de 1.ª classe;
 
 2 secretários de 2.ª classe;
 
-1 escriturário-dactilógrafo;
+2 escriturários-dactilógrafos;
 
-1 motorista;
+3 telefonistas;
 
-1 contínuo;
+3 motoristas;
 
-2 auxiliares de serviço.
+1 porteiro;
+
+3 contínuos;
+
+3 guardas;
+
+3 auxiliares de serviço.
+
+> Alterado pelo/a [Portaria n.º 768/85](https://diariodarepublica.pt/dr/detalhe/portaria/768-1985-178358), publicado em 1985-10-12.
 
 2.º A presente portaria produz efeitos a partir de 1 de Janeiro de 1983 e revoga a [Portaria n.º 829/83](https://diariodarepublica.pt/dr/detalhe/portaria/829-1983-454324), de 8 de Agosto.
 
