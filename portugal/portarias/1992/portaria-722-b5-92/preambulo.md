@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades da Abegoaria», «Ameada», «Cerejeirinha» e outras, sitos na freguesia e município de Mourão, com uma área de 3984,0175 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 31 de Maio de 2006, à Sociedade Turística Abegoaria e Anexas, Lda., com o número de pessoa colectiva 971418225 e sede na Quinta da Abegoaria, Mourão, a zona de caça Turística da Herdade da Abegoaria e outras (processo n.º 530 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, até 31 de Maio de 2008 à Sociedade Turística Abegoaria e Anexas, Lda., com o número de pessoa colectiva 971418225 e sede na Quinta da Abegoaria, Mourão, a zona de caça turística da Herdade da Abegoaria e outras (processo n.º 530 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 1148/92](https://diariodarepublica.pt/dr/detalhe/portaria/1148-1992-616222), publicado em 1992-12-15.
 
 3.º A Sociedade Turística Abegoaria e Anexas, Lda., como entidade gestora da zona de caça Turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
