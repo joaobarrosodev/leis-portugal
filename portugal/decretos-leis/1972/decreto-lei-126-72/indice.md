@@ -4,7 +4,11 @@
 
 ### Capítulo I — Da atribuição do estatuto de igualdade, sua extinção e seu conteúdo
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 #### Secção I — Da atribuição do estatuto de igualdade
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 1.º](artigo-0001.md)
 
@@ -32,13 +36,19 @@
 
 #### Secção II — Da extinção do estatuto de igualdade
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 14.º](artigo-0014.md)
 
 #### Secção III — Do conteúdo do estatuto de igualdade
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 ##### Subsecção I — Do conteúdo do estatuto geral de igualdade
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 15.º](artigo-0015.md)
 
@@ -52,6 +62,8 @@
 
 ##### Subsecção II — Do conteúdo do estatuto especial de igualdade de direitos políticos
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 [Artigo 20.º](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
@@ -59,6 +71,8 @@
 [Artigo 22.º](artigo-0022.md)
 
 ##### Subsecção III — Disposições gerais
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 23.º](artigo-0023.md)
 
@@ -70,7 +84,11 @@
 
 ### Capítulo III — Do registo
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 #### Secção I — Do registo dos factos respeitantes a cidadãos brasileiros em Portugal
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 27.º](artigo-0027.md)
 
@@ -94,6 +112,8 @@
 
 #### Secção II — Do registo dos factos respeitantes a cidadãos portugueses no Brasil
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 [Artigo .º](artigo-o.md)
 
 [Artigo 38.º](artigo-0038.md)
@@ -101,6 +121,8 @@
 [Artigo 39.º](artigo-0039.md)
 
 #### Secção III — Disposições comuns
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 40.º](artigo-0040.md)
 
@@ -114,11 +136,15 @@
 
 ### Capítulo III — Da comunicação às autoridades brasileiras dos factos que interessam à execução da Convenção
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
+
 [Artigo 45.º](artigo-0045.md)
 
 [Artigo 46.º](artigo-0046.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 154/2003 - Diário da República n.º 161/2003, Série I-A de 2003-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), em vigor a partir de 2003-07-20.
 
 [Artigo 47.º](artigo-0047.md)
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-07-12 | leis-portugal (ato por identificar) |
+| 2003-07-20 | Decreto-Lei n.º 154/2003 |
