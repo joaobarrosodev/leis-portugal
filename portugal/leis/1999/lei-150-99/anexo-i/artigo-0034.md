@@ -1,12 +1,12 @@
-###### Artigo 34.º — Compensação do imposto
+###### Artigo 34.º — Suspensão do processo por litígio judicial
 
-1 - Sem prejuízo do disposto nos artigos anteriores, o Ministro das Finanças pode ordenar o reembolso do imposto pago nos últimos quatro anos, quando o considere indevidamente cobrado.
+1 - Se estiver pendente litígio judicial acerca da qualidade de herdeiro, validade ou objecto da transmissão, ou processo de expropriação por utilidade pública de bens pertencentes à herança ou doação, o cabeça-de-casal, o testamenteiro ou os donatários podem requerer, em qualquer altura, a suspensão do processo de liquidação, apresentando certidão do estado da causa.
 
-2 - Para efeitos do disposto no número anterior, os interessados apresentam, juntamente com o pedido, os documentos comprovativos da liquidação e pagamento do imposto.
+2 - A suspensão refere-se apenas aos bens que forem objecto do litígio.
 
-3 - A compensação do imposto referida nos números anteriores deve ser efectuada no prazo de um ano, contado a partir da data em que o imposto se torna devido.
+3 - Transitada em julgado a decisão, devem os interessados declarar o facto dentro de 30 dias no serviço de finanças competente, juntando certidão da decisão, prosseguindo o processo de liquidação ou reformando-se no que for necessário, conforme o que houver sido julgado.
 
-4 - A compensação do imposto só poderá ser efectuada se devidamente evidenciada na contabilidade, nos termos da alínea d) do n.º 3 do artigo 19.º
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

@@ -1,10 +1,10 @@
-###### Artigo 18.º — Declaração anual
+###### Artigo 18.º — Avaliação indirecta
 
-1 - Os sujeitos passivos do imposto ou os seus representantes legais são obrigados a apresentar anualmente declaração discriminativa do imposto do selo liquidado.
+1 - O valor dos estabelecimentos comerciais, industriais ou agrícolas obrigados a possuir contabilidade organizada e das sociedades comerciais que não sejam por acções, sempre que se verifique uma das situações previstas no artigo 88.º da LGT, é determinado pela aplicação dos factores previstos no n.º 2 do artigo 16.º do presente Código, aplicáveis a um rendimento presumido para esse efeito, se ainda o não tiver sido para efeitos da tributação sobre o rendimento, com base nos elementos previstos no artigo 90.º da mesma lei.
 
-2 - A declaração a que se refere o número anterior é de modelo oficial e constitui um anexo à declaração anual de informação contabilística e fiscal prevista no artigo 96.º-A do Código do IRC e no artigo 105.º-A do Código do Imposto sobre o Rendimento das Pessoas Singulares (IRS), devendo ser apresentada nos prazos aí previstos.
+2 - O disposto no número anterior é igualmente aplicável aos estabelecimentos comerciais, industriais ou agrícolas e aos espaços previstos no artigo 17.º que não sejam obrigados a possuir contabilidade organizada e que, nos três exercícios anteriores ao da transmissão já apurados, apresentem uma média negativa de rendimento tributável para efeitos de IRS.
 
-3 - Sempre que aos serviços da administração fiscal se suscitem dúvidas sobre quaisquer elementos constantes das declarações, notificarão os contribuintes para prestarem por escrito, no prazo que lhes for fixado, nunca inferior a 10 dias, os esclarecimentos necessários.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

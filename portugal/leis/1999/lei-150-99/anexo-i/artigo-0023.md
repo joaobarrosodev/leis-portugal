@@ -1,5 +1,11 @@
-###### Artigo 23.º — Cautela fiscal
+###### Artigo 23.º — Competência para a liquidação
 
-Quando, em processo judicial, se mostre não terem sido cumpridas quaisquer obrigações previstas no presente Código directa ou indirectamente relacionadas com a causa, deve o secretário judicial, no prazo de 10 dias, comunicar a infracção ao serviço local da área da ocorrência do facto tributário, para efeitos da aplicação do presente Código.
+1 - A liquidação do imposto compete aos sujeitos passivos referidos no n.º 1 do artigo 2.º
 
-> Nota: [Artigo 206.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) As alterações introduzidas pela presente lei aos artigos 5.º, 8.º, 23.º, 41.º, 42.º, 44.º e 60.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, apenas produzem efeitos a partir de 1 de abril de 2015.
+2 - Tratando-se de imposto devido por operações de crédito ou garantias prestadas por um conjunto de instituições de crédito ou de sociedades financeiras, a liquidação do imposto pode ser efectuada globalmente por qualquer daquelas entidades, sem prejuízo da responsabilidade, nos termos gerais, de cada uma delas em caso de incumprimento.
+
+3 - O imposto devido pelas operações aduaneiras é liquidado pelos serviços da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo e pago junto destes serviços, observando-se o disposto na regulamentação comunitária relativa aos direitos aduaneiros, quer estes sejam ou não devidos, designadamente no que respeita à liquidação, às condições e prazos de pagamento, ao prazo de caducidade do direito à liquidação, à cobrança a posteriori, ao reembolso e à dispensa de pagamento.
+
+4 - Nos documentos, títulos e livros sujeitos a imposto, são mencionados o valor do imposto e a data da liquidação.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

@@ -1,5 +1,15 @@
-###### Artigo 25.º — Legalização dos livros
+###### Artigo 25.º — Competência
 
-Não podem ser legalizados os livros sujeitos a imposto do selo enquanto não for liquidado o respectivo imposto, nem efectuada a menção a que obriga o n.º 2 do artigo 17.º
+1 - A liquidação do imposto devido pelas transmissões gratuitas compete aos serviços centrais da DGCI, sendo promovida pelo serviço de finanças da residência do autor da transmissão ou do usucapiente, sempre que os mesmos residam em território nacional.
+
+2 - Na falta de residência em território nacional, a liquidação do imposto é promovida pelo serviço de finanças da residência do cabeça-de-casal ou do beneficiário, conforme o caso.
+
+3 - Havendo vários beneficiários pela mesma transmissão, nos casos previstos na parte final do número anterior, a liquidação é promovida pelo serviço de finanças onde residir o beneficiário de mais idade ou, caso sejam transmitidos bens situados em território nacional, onde estiverem os bens de maior valor.
+
+4 - Sendo vários os doadores, todos ou alguns domiciliados em território nacional, a liquidação é promovida pelo serviço de finanças do local onde tenha domicílio o doador residente neste território que dispôs de bens de maior valor e, se os bens forem de igual valor, pelo serviço de finanças de qualquer dos locais em que residir o doador de mais idade.
+
+5 - Encontrando-se todos os doadores domiciliados fora do território nacional, aplicam-se as regras dos n.os 2 e 3, consoante o caso.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, 2º Suplemento, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01

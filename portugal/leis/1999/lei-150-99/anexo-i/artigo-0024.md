@@ -1,3 +1,5 @@
-###### Artigo 24.º — Títulos de crédito passados no estrangeiro
+###### Artigo 24.º — Processo individual
 
-Os títulos de crédito passados no estrangeiro não podem ser sacados, aceites, endossados, pagos ou por qualquer modo negociados em território nacional sem que se mostre cobrado o respectivo imposto.
+No serviço de finanças competente, organiza-se em relação a cada sujeito passivo um processo em que se incorporam as declarações e outros elementos que se relacionem com o mesmo.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
