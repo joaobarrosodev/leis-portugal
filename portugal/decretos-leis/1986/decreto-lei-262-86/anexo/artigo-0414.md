@@ -10,7 +10,7 @@ a) Os beneficiários de vantagens particulares da própria sociedade;
 
 b) Os que exercem funções de administração da própria sociedade ou as exerceram nos últimos três anos;
 
-c) Os membros dos órgãos de administração e de fiscalização de sociedade que se encontre em relação de domínio ou de grupo com a sociedade fiscalizada;
+c) Os membros do órgão de administração de sociedade que se encontre em relação de domínio ou de grupo com a sociedade fiscalizada;
 
 d) O sócio de sociedade em nome colectivo que se encontre em relação de domínio com a sociedade fiscalizada;
 
@@ -35,5 +35,7 @@ j) Os interditos, os inabilitados, os insolventes, os falidos e os condenados a 
 7 - A sociedade de advogados que fizer parte do conselho fiscal deve, para os efeitos do número anterior, designar um dos seus sócios.
 
 8 - Os revisores designados nos termos do n.º 6 e os sócios de sociedades de advogados, designados nos termos do n.º 7, ficam sujeitos às incompatibilidades previstas no n.º 3.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 238/91 - Diário da República n.º 149/1991, Série I-A de 1991-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1991-649958), em vigor a partir de 1991-07-07, produz efeitos a partir de 1991-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13
