@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-01-12 | Decreto Regulamentar n.º 3/84 |
 | 1984-01-31 | Declaração |
+| 1988-12-14 | Decreto-Lei n.º 446-A/88 |
