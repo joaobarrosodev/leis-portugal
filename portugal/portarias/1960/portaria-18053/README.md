@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-11-11 | Portaria n.º 18053 |
+| 1975-12-16 | Portaria n.º 745/75 |
