@@ -1,0 +1,5 @@
+###### Artigo 4.º
+
+Os sistemas de gestão e de controlo incluirão procedimentos para verificação do fornecimento de bens e serviços co-financiados e da veracidade das despesas objecto de pedidos, bem como garantirão a conformidade com os termos da decisão pertinente da Comissão a título do artigo 28.o do Regulamento (CE) n.o 1260/1999 e com as regras nacionais e comunitárias aplicáveis relativas, nomeadamente, à elegibilidade das despesas para o apoio dos Fundos estruturais a título da intervenção em causa, aos contratos públicos, aos auxílios estatais (incluindo as regras sobre a acumulação de auxílios), à protecção do ambiente e à igualdade de oportunidades.
+
+Os procedimentos deverão prever a conservação da documentação relativa às verificações no local de operações individuais. Dos registos constará o trabalho efectuado, os resultados das verificações e as medidas tomadas relativamente a discrepâncias. No caso de verificações físicas ou administrativas não exaustivas, baseadas numa amostra de operações, os registos identificarão as operações seleccionadas e descreverão o método de amostragem adoptado.
