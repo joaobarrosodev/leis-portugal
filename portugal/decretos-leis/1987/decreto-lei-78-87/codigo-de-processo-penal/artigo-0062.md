@@ -2,7 +2,7 @@
 
 1 - O arguido pode constituir advogado em qualquer altura do processo.
 
-2 - Nos casos em que a lei determinar que o arguido seja assistido por defensor e aquele o não tiver constituído ou o não constituir, o juiz nomeia-lhe advogado ou advogado estagiário, mas o defensor nomeado cessa funções logo que o arguido constituir advogado. Excepcionalmente, em caso de urgência e não sendo possível a nomeação de advogado ou de advogado estagiário, poderá ser nomeada pessoa idónea, de preferência licenciado em Direito, a qual cessa funções logo que seja possível nomear advogado ou advogado estagiário.
+2 - Nos casos em que a lei determinar que o arguido seja assistido por defensor e aquele o não tiver constituído ou o não constituir, o juiz nomeia-lhe advogado ou advogado estagiário, mas o defensor nomeado cessa funções logo que o arguido constituir advogado.
 
 3 - A nomeação referida no número anterior pode ser feita:
 
@@ -11,5 +11,7 @@ a) Nos casos previstos no artigo 64.º, n.º 1, alínea c), pelo Ministério Pú
 b) Nos casos previstos nos artigos 64.º, n.º 3, e 143.º, n.º 2, pelo Ministério Público.
 
 4 - Tendo o arguido mais do que um defensor constituído, as notificações são feitas àquele que for indicado em primeiro lugar no acto de constituição.
+
+> Alterado pelo/a Artigo 56.º do/a [Lei n.º 30-E/2000 - Diário da República n.º 292/2000, 3º Suplemento, Série I-A de 2000-12-20](https://diariodarepublica.pt/dr/detalhe/lei/30-e-2000-315338), em vigor a partir de 2001-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15
