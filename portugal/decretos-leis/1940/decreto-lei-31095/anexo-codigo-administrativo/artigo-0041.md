@@ -1,4 +1,4 @@
-###### Artigo 41.º
+###### Artigo 41.º — Perdem o mandato os vereadores:
 
 Perdem o mandato os vereadores:
 
@@ -9,3 +9,5 @@ Perdem o mandato os vereadores:
 3.º Que, sendo eleitos vogais das juntas de freguesia ou de província, optem por qualquer destas.
 
 § único. Não podem ser chamados a servir efectivamente os substitutos em relação aos quais se verifique alguma das incompatibilidades previstas neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

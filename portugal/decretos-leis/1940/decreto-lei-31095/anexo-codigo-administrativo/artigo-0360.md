@@ -4,7 +4,7 @@ As obras serão de preferência feitas por empreitada e, em todos os casos, prec
 
 § 1.º Poderão ser feitas por administração directa:
 
-1.º As obras municipais cujo valor não exceda 50 contos, as paroquiais cujo valor não exceda 10 contos e as provinciais de valor inferior a 25 contos;
+1.º As obras municipais cujo valor não exceda 100 contos, as paroquiais cujo valor não exceda 20 contos e as distritais de valor inferior a 50 contos;
 
 2.º As obras de construção e grande reparação, quando haja extrema urgência;
 
@@ -17,3 +17,5 @@ As obras serão de preferência feitas por empreitada e, em todos os casos, prec
 § 2.º As obras a que se refere o n.º 1.º, quando de valor superior a metade das importâncias nêle fixadas só poderão ser adjudicadas precedendo consulta a três empreiteiros, pelo menos.
 
 § 3.º Não poderão fazer-se desdobramentos de empreitadas que no conjunto atinjam verba superior à fixada no corpo dêste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

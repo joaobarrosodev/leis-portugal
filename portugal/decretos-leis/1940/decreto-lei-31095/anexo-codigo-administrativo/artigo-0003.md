@@ -1,4 +1,4 @@
-###### Artigo 3.º
+###### Artigo 3.º — Os concelhos, com excepção dos de Lisboa e Porto, podem ser de 1.ª, 2.ª e 3.ª ordem.
 
 Os concelhos, com excepção dos de Lisboa e Pôrto, podem ser de 1.ª, 2.ª e 3.ª ordem.
 
@@ -27,3 +27,5 @@ a) Os concelhos com 20:000 ou mais habitantes e menos de 55:000;
 b) Os concelhos com menos de 20:000 habitantes em que o montante das contribuïções directas anualmente liquidadas para o Estado seja igual ou superior a 1:000 e inferior a 2:500 contos.
 
 3.º São de 3.ª ordem os concelhos não compreendidos em qualquer dos números anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39447 - Diário do Governo n.º 260/1953, Série I de 1953-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39447-1953-648771)

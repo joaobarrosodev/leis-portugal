@@ -1,4 +1,4 @@
-###### Artigo 2.º
+###### Artigo 2.º — Os concelhos classificam-se em urbanos e rurais.
 
 Os concelhos classificam-se em urbanos e rurais.
 
@@ -9,3 +9,7 @@ Os concelhos classificam-se em urbanos e rurais.
 2.º Os concelhos obrigatòriamente federados com os de Lisboa e Pôrto.
 
 § 2.º São concelhos rurais os concelhos não compreendidos em qualquer dos números do parágrafo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39447 - Diário do Governo n.º 260/1953, Série I de 1953-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39447-1953-648771)

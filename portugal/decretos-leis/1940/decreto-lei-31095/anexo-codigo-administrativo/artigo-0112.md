@@ -10,4 +10,6 @@ Compete à comissão municipal de higiene:
 
 4.º Coadjuvar o presidente da câmara na execução das deliberações ou decisões tomadas em matéria sanitária, quando lhe seja determinado.
 
-§ único. Se a comissão der parecer desfavorável à aprovação de um projecto de regulamento ou postura sanitária, o presidente da câmara, o delegado de saúde e o veterinário municipal poderão recorrer para o Conselho Superior de Higiene ou para a Junta Sanitária de Águas, conforme os casos.
+§ único. Se a comissão der parecer desfavorável à aprovação de um projecto de regulamento ou postura sanitária, o presidente da câmara, o delegado ou subdelegado de saúde e o veterinário municipal poderão recorrer para o Conselho Superior de Higiene e Assistência Social ou para a Junta Sanitária de Águas, conforme os casos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

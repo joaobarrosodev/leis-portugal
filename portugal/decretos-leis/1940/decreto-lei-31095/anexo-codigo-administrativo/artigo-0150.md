@@ -22,10 +22,12 @@ Incumbe obrigatòriamente aos médicos municipais:
 
 10.º Auxiliar gratuitamente as intervenções cirúrgicas operadas nos hospitais existentes na área dos seus partidos, quando os doentes sejam pobres e o operador solicite o auxílio;
 
-11.º Auxiliar o delegado de saúde, cooperando com êle para o cabal desempenho dos serviços sanitários;
+11.º Auxiliar o delegado ou subdelegado de saúde, cooperando com ele para o cabal desempenho dos serviços sanitários;
 
 12.º Auxiliarem-se e substituírem-se recìprocamente os do mesmo concelho;
 
 13.º Exercer todas as demais atribuïções que lhes sejam conferidas pelas leis e regulamentos.
 
 § único. As câmaras determinarão, ouvidos os médicos municipais, as condições de assistência clínica gratuita aos pobres da área dos respectivos partidos, fixando horas de consulta especial, que serão tornadas públicas, por tabuleta ou letreiro, à porta do consultório ou centro sanitário onde devam realizar-se.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

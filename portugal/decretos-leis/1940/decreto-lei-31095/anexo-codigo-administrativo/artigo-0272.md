@@ -1,3 +1,7 @@
 ###### Artigo 272.º
 
-Em cada freguesia haverá um regedor e um substituto dêste, ambos nomeados pelo presidente da câmara municipal e por êle livremente demitidos, salvo nos concelhos de Lisboa e Pôrto, em que a sua nomeação e demissão pertencem ao governador civil.
+Em cada freguesia, salvo nos concelhos de Lisboa e Porto, haverá um regedor e um substituto deste, ambos nomeados pelo presidente da câmara municipal e por ele livremente exonerados.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2102 - Diário do Governo n.º 57/1960, Série I de 1960-03-10](https://diariodarepublica.pt/dr/detalhe/lei/2102-1960-281861)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42178 - Diário do Governo n.º 53/1959, Série I de 1959-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42178-1959-587184)

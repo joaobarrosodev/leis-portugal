@@ -1,4 +1,4 @@
-###### Artigo 18.º
+###### Artigo 18.º — Não podem ser eleitos ou por qualquer modo designados para fazer parte do conselho municipal:
 
 Não podem ser eleitos ou por qualquer modo designados para fazer parte do conselho municipal:
 
@@ -39,3 +39,5 @@ Não podem ser eleitos ou por qualquer modo designados para fazer parte do conse
 18.º Os que tenham adquirido a nacionalidade portuguesa, por naturalização ou casamento, há menos de dez anos.
 
 § único. Não são compreendidos nas disposições dos n.os 2.º e 5.º a 7.º os funcionários na situação de licença ilimitada, aposentados ou reformados, nem na do n.º 4.º os funcionários em qualquer dessas situações que não dependam da câmara municipal do concelho nem pelos seus cofres sejam pagos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

@@ -16,7 +16,7 @@ Incumbe ao regedor de freguesia:
 
 7.º Prestar às autoridades sanitárias todo o auxílio de que carecerem para o exercício das suas funções;
 
-8.º Participar imediatamente ao delegado de saúde e ao presidente da câmara os factos perturbadores da saúde pública de que tenha conhecimento, a aparição de moléstias epidémicas ou suspeitas e as transgressões das leis, regulamentos e posturas sanitárias;
+8.º Participar imediatamente ao delegado ou subdelegado de saúde e ao presidente da câmara os factos perturbadores da saúde pública de que tenha conhecimento, a aparição de moléstias epidémicas ou suspeitas e as transgressões das leis, regulamentos e posturas sanitárias.
 
 9.º Impedir que se enterrem cadáveres fora dos cemitérios públicos;
 
@@ -27,3 +27,5 @@ Incumbe ao regedor de freguesia:
 12.º Convocar os vizinhos para a extinção de incêndios e dirigir os respectivos serviços, quando não estiver presente algum técnico;
 
 13.º Exercer quaisquer outras funções de que seja encarregado pelo presidente da câmara ou que as leis e os regulamentos lhe confiram.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

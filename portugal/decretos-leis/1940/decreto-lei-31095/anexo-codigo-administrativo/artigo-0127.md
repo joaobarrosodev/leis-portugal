@@ -24,4 +24,8 @@
 
 11.º Sôbre a iluminação pública das povoações sujeitas à sua jurisdição.
 
+12.º Sobre tudo o mais que possa contribuir para o melhoramento da zona e esteja compreendido nas atribuições das câmaras municipais.
+
 § único. As câmaras municipais poderão encarregar as juntas de turismo da execução de quaisquer deliberações municipais tomadas sôbre matérias de interêsse das respectivas zonas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39286 - Diário do Governo n.º 155/1953, Série I de 1953-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39286-1953-642200)

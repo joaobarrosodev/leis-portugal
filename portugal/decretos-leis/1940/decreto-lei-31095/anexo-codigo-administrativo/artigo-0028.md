@@ -1,6 +1,6 @@
 ###### Artigo 28.º
 
-Nos anos em que deva proceder-se à constituïção de novo conselho municipal reünir-se-á êste no dia 25 de Novembro só para o efeito da verificação dos poderes dos seus vogais e da eleição dos secretários e da câmara municipal, continuando porém o antigo conselho, para tudo o mais, em exercício de funções até 31 de Dezembro.
+Nos anos em que deva proceder-se à constituição de novo conselho municipal reunir-se-á este no dia 2 de Dezembro só para o efeito da verificação dos poderes dos seus vogais e da eleição dos secretários e da câmara municipal, continuando porém o antigo conselho, para tudo o mais, em exercício de funções até 31 de Dezembro.
 
 § 1.º A convocação da reünião será feita pelo presidente da câmara com cinco dias do antecedência, pelo menos, por meio de avisos enviados pelo correio, sob registo e com aviso de recepção, e publicados em jornais locais, se os houver.
 
@@ -9,3 +9,5 @@ Nos anos em que deva proceder-se à constituïção de novo conselho municipal r
 § 3.º A eleição dos vereadores far-se-á em lista completa e por escrutínio secreto, e cada boletim de voto conterá os nomes votados para vereadores efectivos e substitutos e terá a forma rectangular com as dimensões do 0m,16 x 0m,20, podendo ser manuscrito, dactilografado, litografado ou impresso em papel liso, branco, não transparente, sem marca ou sinal exterior.
 
 § 4.º Na eleição dos vereadores o presidente da câmara não tem voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

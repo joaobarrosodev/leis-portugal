@@ -22,7 +22,7 @@ São requisitos essenciais para a admissão aos concursos:
 
 § 1.º Os candidatos que anteriormente tenham exercido qualquer função pública ou administrativa deverão provar a quitação com a Fazenda Nacional ou com a autarquia que serviram.
 
-§ 2.º No caso de os candidatos serem funcionários do Estado ou administrativos à data do concurso, ficam dispensados, mediante a prova dessa qualidade, da junção dos documentos comprovativos dos requisitos dos n.os 1.º a 6.º e 9.º
+§ 2.º No caso de os candidatos serem funcionários do Estado ou administrativos à data do concurso, ficam dispensados, mediante a prova dessa qualidade, da junção dos documentos comprovativos dos requisitos dos n.os 1.º a 6.º
 
 § 3.º Os candidatos que não sejam ainda funcionários devem juntar ao requerimento de admissão ao concurso os documentos comprovativos dos requisitos dos n.os 1.º, 2.º, 5.º e 7.º a 9.º, ficando porém, quando aprovados, dependente o provimento da junção dos documentos restantes, para o que serão notificados por aviso publicado no Diário do Govêrno.
 
@@ -31,3 +31,5 @@ São requisitos essenciais para a admissão aos concursos:
 § 5.º Os documentos juntos aos requerimentos para admissão aos concursos poderão ser restituídos aos candidatos não aprovados e aos que, tendo sido aprovados, desistam do provimento ou não o tenham obtido durante o prazo de validade dos mesmos concursos.
 
 § 6.º O certificado do registo criminal e policial faz prova de bom comportamento moral e civil e substitue, em todos os casos, os atestados que dêsse comportamento sejam exigidos nas leis administrativas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

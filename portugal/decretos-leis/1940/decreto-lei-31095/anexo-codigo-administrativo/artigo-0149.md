@@ -4,4 +4,8 @@ Os médicos municipais terão domicílio necessário e residência obrigatória 
 
 § 1.º Quando se verifique que o médico municipal não reside no centro do seu partido será notificado pelo presidente da câmara para aí fixar residência dentro do prazo de trinta dias e se, findo êsse prazo, a não tiver fixado considerar-se-á o facto como abandono de lugar.
 
-§ 2.º O Ministro do Interior, sob proposta da respectiva câmara municipal, e com o parecer concordante do governador civil do distrito e da comissão a que se refere o artigo 145.º, poderá autorizar o médico municipal de um partido rural a residir na sede do concelho quando se mostre que assim facilita o acesso a todas as povoações do partido e que não há melhor forma de delimitar as áreas dos partidos existentes.
+§ 2.º O Ministro do Interior, sob proposta da respectiva câmara municipal, ouvido o delegado de saúde e com o parecer concordante do governador civil do distrito e da comissão a que se refere o § 4.º do artigo 145.º, poderá autorizar o médico municipal de um partido rural a residir na sede do concelho, quando se mostre que assim facilita o acesso a todas as povoações do partido e que não há melhor forma de delimitar as áreas dos partidos existentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2102 - Diário do Governo n.º 57/1960, Série I de 1960-03-10](https://diariodarepublica.pt/dr/detalhe/lei/2102-1960-281861)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42178 - Diário do Governo n.º 53/1959, Série I de 1959-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42178-1959-587184)

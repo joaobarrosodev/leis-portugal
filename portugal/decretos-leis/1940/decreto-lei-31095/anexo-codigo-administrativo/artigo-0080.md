@@ -20,7 +20,7 @@ O presidente da câmara, salvo o disposto nos §§ 1.º e 2.º, é também autor
 
 9.º Exercer a polícia relativa às prostitutas;
 
-10.ª Colaborar, no que lhe fôr requerido ou por sua iniciativa, com a polícia de vigilância e defesa do Estado;
+10.º Colaborar, no que lhe for requerido ou por sua iniciativa, com os organismos de polícia internacional e de defesa do Estado;
 
 11.º Exercer, por si ou seus agentes, as atribuïções da polícia judiciária relativa à investigação dos crimes públicos e à captura dos criminosos, sem prejuízo da competência dos tribunais ordinários e de outras autoridades da mesma polícia;
 
@@ -39,3 +39,5 @@ O presidente da câmara, salvo o disposto nos §§ 1.º e 2.º, é também autor
 2.º Nos concelhos em que haja secção de polícia de segurança pública, ao respectivo comandante.
 
 § 2.º A concessão de licenças para uso e porte de arma de defesa pertence em toda a área dos distritos aos comandantes de polícia de segurança pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

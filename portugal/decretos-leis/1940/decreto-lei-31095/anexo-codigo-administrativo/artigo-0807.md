@@ -1,9 +1,11 @@
 ###### Artigo 807.º
 
-As funções de chefe de secretaria das auditorias serão desempenhadas por um oficial da secretaria do govêrno civil, designado pelo governador civil.
+O pessoal de secretaria das auditorias será constituído por um chefe de secretaria e por um escriturário de 2.ª classe.
 
-§ 1.º O chefe da secretaria pode ter um ajudante, por êle pago e nomeado pelo Ministro do Interior, sob proposta sua e informação favorável do auditor.
+§ 1.º O lugar de chefe de secretaria será provido em chefes de secretaria ou de secção dos tribunais do trabalho ou em funcionários em condições de serem providos nesses cargos.
 
-§ 2.º Na falta ou impedimento do chefe da secretaria será êste substituído pelo ajudante, se o tiver, ou por um funcionário da secretaria do govêrno civil, requisitado pelo auditor ao governador civil.
+§ 2.º Os escriturários serão providos pela forma estabelecida para os funcionários da mesma categoria dos quadros dos tribunais do trabalho.
 
-> Nota: [Portaria n.º 26-R/80 - Diário da República n.º 7/1980, 3º Suplemento, Série I de 1980-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/26-r-1980-508666) Os quadros de pessoal das secretarias do Supremo Tribunal Administrativo e das Auditorias Administrativas de Lisboa e Porto, a que se refere o artigo 807.º do , são aumentados dos lugares constantes dos quadros I e II, anexos à Portaria n.º 26-R/80 de 9 de Janeiro.
+§ 3.º Na falta ou impedimento do chefe de secretaria será este substituído pelo escriturário ou, se este lugar estiver vago, por um funcionário de secretaria do governo civil, requisitado pelo auditor ao governador civil.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39493 - Diário do Governo n.º 289/1953, Série I de 1953-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39493-1953-649948)

@@ -1,13 +1,15 @@
 ###### Artigo 711.º
 
-As taxas de licença de estabelecimento comercial ou industrial não poderão exceder 10 por cento da importância da colecta da contribuïção industrial liquidada ou liquidável para o Estado, ou 5 por cento tratando-se de sociedades anónimas.
+A taxa do imposto de comércio e indústria não poderá exceder 10 por cento da colecta do imposto liquidado ou liquidável para o Estado no ano anterior, ou 45 por cento em Lisboa e Porto.
 
-§ 1.º O disposto neste artigo não se aplica ao concelho de Lisboa, cujas taxas de licença poderão ser fixadas até aos seguintes limites:
+§ 1.º Será aplicável o limite fixado para os concelhos de Lisboa e Porto aos concelhos cujas câmaras não cobrem ou deliberem suprimir a cobrança de impostos indirectos a que se refere o artigo 714.º deste Código, salvo os que incidam sobre géneros ou artigos cuja tributação esteja regulada por legislação especial.
 
-55 por cento, para as colectas do grupo A da contribuïção industrial;
+§ 2.º O imposto de comércio e indústria devido pelas empresas que cessem totalmente a sua actividade será calculado com base nas colectas da contribuição industrial liquidadas para o Estado no ano anterior e no próprio ano.
 
-20 por cento para as colectas do grupo B;
+§ 3.º Sobre o imposto de comércio e indústria incidirá um adicional, para o Estado, de 8 por cento, não sendo devido selo de conhecimento.
 
-45 por cento para as colectas do grupo C.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)
 
-§ 2.º Serão aplicáveis os limites fixados no parágrafo anterior aos concelhos cujas câmaras, cobrando impostos indirectos à data da publicação dêste Código, deliberem suprimir toda a tributação do consumo público, desde que essa deliberação seja aprovada, bem como as novas taxas de licença de estabelecimento comercial e industrial, por despacho do Ministro das Finanças publicado no Diário do Govêrno.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 37573 - Diário do Governo n.º 216/1949, Série I de 1949-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37573-1949-265736)
+
+> Alterado pelo/a [Decreto-Lei n.º 36022 - Diário do Governo n.º 282/1946, Série I de 1946-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36022-1946-148660)

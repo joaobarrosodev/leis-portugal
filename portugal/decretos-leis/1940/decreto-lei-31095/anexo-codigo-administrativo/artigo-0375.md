@@ -1,4 +1,4 @@
-###### Artigo 375.º
+###### Artigo 375.º — Em matéria de inspecção administrativa, compete aos governadores civis:
 
 Em matéria de inspecção administrativa, compete aos governadores civis:
 
@@ -9,3 +9,5 @@ Em matéria de inspecção administrativa, compete aos governadores civis:
 3.º Enviar ao Govêrno, no final de cada ano civil, um relatório sôbre a vida administrativa no distrito;
 
 4.º Auxiliar, por si e pelos funcionários e agentes sob as suas ordens, os inspectores em serviço no distrito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

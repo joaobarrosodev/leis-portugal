@@ -1,7 +1,11 @@
 ###### Artigo 453.º
 
-As associações religiosas que, além de fins religiosos, se propuserem também fins de assistência ou beneficência, em cumprimento de deveres estatutários ou de encargos que onerem heranças, legados ou doações por elas aceites, ficam obrigadas à prestação de contas perante a junta de província, relativamente à sua actividade beneficente ou de assistência.
+As associações religiosas que, além de fins religiosos, se propuserem também fins de assistência ou beneficiência, em cumprimento de deveres estatutários ou de encargos que onerem heranças, legados ou doações por elas aceites, ficam obrigadas a prestação de contas relativamente à sua actividade beneficente ou de assistência nos mesmos termos prescritos para as associações de beneficência.
 
 § 1.º As contas serão apresentadas até 1 de Abril do ano seguinte àquele a que disserem respeito.
 
-§ 2.º Da decisão proferida pela junta de província cabe recurso para o Tribunal de Contas, interposto no prazo de dez dias a contar da notificação.
+§ 2.º As contas da actividade beneficente das associações religiosas da Igreja Católica serão prestadas através do Ordinário competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

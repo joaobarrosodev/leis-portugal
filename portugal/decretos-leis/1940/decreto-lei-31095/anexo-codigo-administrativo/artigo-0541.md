@@ -2,6 +2,8 @@
 
 Os vencimentos de exercício que deixarem de ser abonados aos funcionários administrativos terão o seguinte destino:
 
-a) O sexto do ordenado constitue receita da entidade a cujo serviço esteja o funcionário;
+a) O sexto do ordenado constitui receita da entidade a cujo serviço esteja o funcionário, salvo se, por despacho ministerial ou deliberação do corpo administrativo, conforme os casos, se autorize a sua reversão para os que o substituírem;
 
-b) Os restantes proventos que porventura a lei conceda serão abonados ao funcionário ou funcionários que tenham desempenhado as funções do cargo em substituïção do ausente.
+b) Os restantes proventos que porventura a lei conceda serão abonados ao funcionário ou funcionários que tenham desempenhado as funções do cargo em substituição do ausente.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 45230 - Diário do Governo n.º 210/1963, Série I de 1963-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45230-1963-686262)

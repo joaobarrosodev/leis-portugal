@@ -1,6 +1,6 @@
 ###### Artigo 307.º
 
-As funções de vogal da junta de província são obrigatórias e gratuitas.
+As funções de vogal da junta distrital são obrigatórias e gratuitas.
 
 § 1.º Constituem motivo de escusa:
 
@@ -12,4 +12,6 @@ As funções de vogal da junta de província são obrigatórias e gratuitas.
 
 4.º Denegação de autorização do Ministro respectivo quando o eleito seja funcionário e por lei careça dessa autorização para o exercício de cargos alheios às suas funções.
 
-§ 2.º Aplica-se ao pedido de escusa das funções de vogal da junta de província o disposto quanto aos vogais do conselho municipal.
+§ 2.º Aplica-se ao pedido de escusa das funções de vogal da junta distrital o disposto quanto aos vogais do conselho municipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

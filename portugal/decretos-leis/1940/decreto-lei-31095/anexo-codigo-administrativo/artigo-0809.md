@@ -2,4 +2,4 @@
 
 Em cada auditoria haverá um oficial de diligências.
 
-§ único. As funções de oficial de diligências serão desempenhadas por um contínuo do governo civil, designado pelo governador civil, ao qual incumbirão as atribuïções dos funcionários de igual categoria dos tribunais judiciais.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 39493 - Diário do Governo n.º 289/1953, Série I de 1953-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39493-1953-649948)

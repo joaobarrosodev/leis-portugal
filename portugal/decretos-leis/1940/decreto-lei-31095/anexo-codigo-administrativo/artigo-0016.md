@@ -1,4 +1,4 @@
-###### Artigo 16.º
+###### Artigo 16.º — Compõem o conselho municipal:
 
 Compõem o conselho municipal:
 
@@ -33,3 +33,7 @@ Quando o número de Misericórdias existentes no concelho seja igual ou superior
 § 6.º Os representantes das juntas de freguesia e das Misericórdias podem ser eleitos de entre quaisquer munícipes, mesmo alheios aos corpos representados.
 
 § 7.º Quando na mesma pessoa recaiam duas ou mais representações, deverá o vogal declarar, até ao momento da posse, ao presidente da câmara, por qual delas opta, a fim de se ordenar a repetição da eleição ou designação de novo vogal pela representação abandonada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 38027 - Diário do Governo n.º 223/1950, Série I de 1950-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38027-1950-486526)

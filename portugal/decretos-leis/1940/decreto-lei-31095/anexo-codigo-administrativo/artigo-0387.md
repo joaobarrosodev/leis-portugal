@@ -4,4 +4,6 @@ Se, terminado o período de tutela, não fôr possível reünir os órgãos elec
 
 1.º Tratando se de concelho ou de freguesia, serão extintos e anexados aos concelhos e freguesias vizinhos;
 
-2.º Tratando-se de província, será a respectiva capital mudada para a sede de outro distrito da circunscrição, ou, se na província houver um só distrito, para outra cidade, ou ainda, na impossibilidade de aplicação de qualquer destas sanções, será estabelecido o regime de tutela por cinco anos.
+2.º Tratando-se de distrito, será estabelecido o regime de tutela até final do quadriénio seguinte.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

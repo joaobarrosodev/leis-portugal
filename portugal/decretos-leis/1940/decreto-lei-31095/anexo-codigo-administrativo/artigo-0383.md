@@ -2,8 +2,10 @@
 
 O Govêrno decretará o regime de tutela:
 
-1.º Se não fôr possível constituir o conselho municipal ou o conselho provincial, por insuficiência do número de vogais eleitos;
+1.º Se não for possível constituir o conselho municipal ou o conselho do distrito por insuficiência do número de vogais eleitos;
 
-2.º Se, por falta de número, devida a culpa dos respectivos vogais, não se realizarem as sessões ordinárias do conselho municipal ou a do conselho provincial;
+2.º Se, por falta de número, devido a culpa dos respectivos vogais, não se realizarem as sessões ordinárias do conselho municipal ou do conselho do distrito;
 
-3.º Se as câmaras municipais, as juntas de freguesia ou de província não forem eleitas por impossibilidade de realização do acto eleitoral.
+3.º Se as câmaras municipais, as juntas de freguesia ou distritais não forem eleitas por impossibilidade de realização do acto eleitoral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

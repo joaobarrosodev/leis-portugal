@@ -22,14 +22,18 @@ Carecem de aprovação do conselho municipal, para se tornarem executórias, as 
 
 10.º Que respeitem à criação ou adesão a uma federação de municípios, ou à sua dissolução e ao destino a dar aos respectivos bens.
 
-§ 1.º As posturas e regulamentos relativos a polícia sanitária e ao trânsito na via pública carecem de aprovação do Govêrno, pelos Ministérios do Interior e das Obras Públicas e Comunicações, respectivamente.
+§ 1.º As posturas e regulamentos relativos a polícia sanitária e ao trânsito na via pública carecem de aprovação do Governo, pelos Ministérios da Saúde e Assistência e das Comunicações, respectivamente.
 
-§ 2.º As deliberações que respeitem a municipalização de serviços, concessão de exclusivos por prazo superior a um ano e criação do novos partidos médicos, depois de aprovadas pelo conselho municipal, carecem de aprovação do Govêrno, pelo Ministério do Interior.
+§ 2.º As deliberações que respeitem à municipalização de serviços, concessão de exclusivos por prazo superior a um ano e criação, remodelação ou supressão de partidos, depois de aprovadas pelo conselho municipal, carecem de aprovação do Governo, pelo Ministério do Interior, ouvido o Ministério respectivo quando se trate de deliberações sobre partidos.
 
-§ 3.º As deliberações sôbre instalação de geradoras de energia eléctrica, sôbre municipalização ou concessão do serviço de distribuïção de energia eléctrica e aprovação das respectivas tarifas carecem ùnicamento de aprovação do Govêrno, pelo serviço que superintender nos serviços eléctricos nacionais.
+§ 3.º As deliberações sobre instalação de geradoras de energia eléctrica, sobre municipalização ou concessão do serviço de distribuição de energia eléctrica e aprovação das respectivas tarifas e sobre a dissolução de federação de municípios que tenha por objecto a produção, o transporte ou a distribuição de energia eléctrica, carecem ùnicamente de aprovação do Governo, pelo Ministério da Economia.
 
 § 4.º As deliberações sôbre empréstimos, depois de aprovadas pelo conselho municipal, carecem de aprovação do Govêrno, pelo Ministério das Finanças.
 
 § 5.º A aprovação a que se referem os parágrafos anteriores será pedida pelo presidente da câmara aos Ministérios respectivos, por intermédio do governador civil.
 
 § 6.º Quanto à matéria dos §§ 1.º e 2.º, considerar-se á aprovada a deliberação se, dentro do prazo de trinta dias, contados da data da entrada do processo, devidamente organizado, no Ministério a que tenha sido solicitada a aprovação, não fôr publicada portaria concedendo-a ou negando-a.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 2102 - Diário do Governo n.º 57/1960, Série I de 1960-03-10](https://diariodarepublica.pt/dr/detalhe/lei/2102-1960-281861)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42178 - Diário do Governo n.º 53/1959, Série I de 1959-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42178-1959-587184)

@@ -6,4 +6,6 @@ As deliberações que envolvam alienação de bens próprios imobiliários dos c
 
 § 2.º O produto da alienação deverá converter-se em fundos ou outros bens que constituam património do corpo administrativo.
 
-§ 3.º Exceptuam-se do disposto neste artigo as cessões para alinhamento permitidas às câmaras municipais, a venda dos terrenos que sobrem das expropriações por utilidade pública, a adjudicação de moradias para classes pobres, a alienação a favor do Estado ou de outras pessoas colectivas de direito público e quaisquer outras alienações exceptuadas por lei.
+§ 3.º Exceptuam-se do disposto neste artigo e parágrafos as cessões para alinhamento permitidas às câmaras municipais, a venda dos terrenos que sobrem das expropriações por utilidade pública, a adjudicação de moradias para classes pobres, a alienação a favor do Estado ou de outras pessoas colectivas de direito público e quaisquer outras alienações exceptuadas por lei ou autorizadas pelo Governo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)

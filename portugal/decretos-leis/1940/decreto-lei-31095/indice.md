@@ -46,15 +46,27 @@
 
 [Artigo 22.º](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
+
+[Anexo](anexo-2/anexo.md)
+
+## Anexo CÓDIGO ADMINISTRATIVO
+
+## Parte I — Da organização administrativa
+
+## Título I — Da divisão do território
+
 [Artigo 1.º](anexo-codigo-administrativo/artigo-0001.md)
 
-[Artigo 2.º](anexo-codigo-administrativo/artigo-0002.md)
+[Artigo 2.º — Os concelhos classificam-se em urbanos e rurais.](anexo-codigo-administrativo/artigo-0002.md)
 
-[Artigo 3.º](anexo-codigo-administrativo/artigo-0003.md)
+[Artigo 3.º — Os concelhos, com excepção dos de Lisboa e Porto, podem ser de 1.ª, 2.ª e 3.ª ordem.](anexo-codigo-administrativo/artigo-0003.md)
 
 [Artigo 4.º](anexo-codigo-administrativo/artigo-0004.md)
 
-[Artigo 5.º](anexo-codigo-administrativo/artigo-0005.md)
+[Artigo 5.º — Os distritos podem ser de 1.ª, 2.ª e 3.ª ordem.](anexo-codigo-administrativo/artigo-0005.md)
 
 [Artigo 6.º](anexo-codigo-administrativo/artigo-0006.md)
 
@@ -68,7 +80,11 @@
 
 [Artigo 11.º](anexo-codigo-administrativo/artigo-0011.md)
 
-[Artigo 12.º](anexo-codigo-administrativo/artigo-0012.md)
+[Artigo 12.º — É da competência do Governo, ouvidos o governador civil e a junta distrital respectivos:](anexo-codigo-administrativo/artigo-0012.md)
+
+## Título II — Do concelho
+
+### Capítulo I — Dos órgãos da administração municipal
 
 [Artigo 13.º](anexo-codigo-administrativo/artigo-0013.md)
 
@@ -76,11 +92,15 @@
 
 [Artigo 15.º](anexo-codigo-administrativo/artigo-0015.md)
 
-[Artigo 16.º](anexo-codigo-administrativo/artigo-0016.md)
+### Capítulo II — Do conselho municipal
+
+#### Secção I — Composição
+
+[Artigo 16.º — Compõem o conselho municipal:](anexo-codigo-administrativo/artigo-0016.md)
 
 [Artigo 17.º](anexo-codigo-administrativo/artigo-0017.md)
 
-[Artigo 18.º](anexo-codigo-administrativo/artigo-0018.md)
+[Artigo 18.º — Não podem ser eleitos ou por qualquer modo designados para fazer parte do conselho municipal:](anexo-codigo-administrativo/artigo-0018.md)
 
 [Artigo 19.º](anexo-codigo-administrativo/artigo-0019.md)
 
@@ -98,7 +118,11 @@
 
 [Artigo 26.º](anexo-codigo-administrativo/artigo-0026.md)
 
+#### Secção II — Competência
+
 [Artigo 27.º](anexo-codigo-administrativo/artigo-0027.md)
+
+#### Secção III — Constituïção, sessões, reüniões e deliberações
 
 [Artigo 28.º](anexo-codigo-administrativo/artigo-0028.md)
 
@@ -116,6 +140,10 @@
 
 [Artigo 35.º](anexo-codigo-administrativo/artigo-0035.md)
 
+### Capítulo III — Da câmara municipal
+
+#### Secção I — Composição
+
 [Artigo 36.º](anexo-codigo-administrativo/artigo-0036.md)
 
 [Artigo 37.º](anexo-codigo-administrativo/artigo-0037.md)
@@ -126,11 +154,15 @@
 
 [Artigo 40.º](anexo-codigo-administrativo/artigo-0040.md)
 
-[Artigo 41.º](anexo-codigo-administrativo/artigo-0041.md)
+[Artigo 41.º — Perdem o mandato os vereadores:](anexo-codigo-administrativo/artigo-0041.md)
 
 [Artigo 42.º](anexo-codigo-administrativo/artigo-0042.md)
 
 [Artigo 43.º](anexo-codigo-administrativo/artigo-0043.md)
+
+#### Secção II — Atribuïções e competência
+
+##### Subsecção I — Disposições gerais
 
 [Artigo 44.º](anexo-codigo-administrativo/artigo-0044.md)
 
@@ -156,9 +188,13 @@
 
 [Artigo 55.º](anexo-codigo-administrativo/artigo-0055.md)
 
+[Artigo 56.º](anexo-codigo-administrativo/artigo-0056.md)
+
 [Artigo 57.º](anexo-codigo-administrativo/artigo-0057.md)
 
 [Artigo 58.º](anexo-codigo-administrativo/artigo-0058.md)
+
+##### Subsecção II — Concelhos urbanos
 
 [Artigo 59.º](anexo-codigo-administrativo/artigo-0059.md)
 
@@ -168,11 +204,15 @@
 
 [Artigo 62.º](anexo-codigo-administrativo/artigo-0062.md)
 
+##### Subsecção III — Concelhos rurais
+
 [Artigo 63.º](anexo-codigo-administrativo/artigo-0063.md)
 
 [Artigo 64.º](anexo-codigo-administrativo/artigo-0064.md)
 
 [Artigo 65.º](anexo-codigo-administrativo/artigo-0065.md)
+
+#### Secção III — Constituïção, reüniões e deliberações
 
 [Artigo 66.º](anexo-codigo-administrativo/artigo-0066.md)
 
@@ -183,6 +223,8 @@
 [Artigo 69.º](anexo-codigo-administrativo/artigo-0069.md)
 
 [Artigo 70.º](anexo-codigo-administrativo/artigo-0070.md)
+
+### Capítulo IV — Do presidente da câmara
 
 [Artigo 71.º](anexo-codigo-administrativo/artigo-0071.md)
 
@@ -209,6 +251,12 @@
 [Artigo 82.º](anexo-codigo-administrativo/artigo-0082.md)
 
 [Artigo 83.º](anexo-codigo-administrativo/artigo-0083.md)
+
+### Capítulo V — Dos concelhos do Lisboa e Pôrto
+
+#### Secção I — Câmara municipal
+
+##### Subsecção I — Composição o eleição
 
 [Artigo 84.º](anexo-codigo-administrativo/artigo-0084.md)
 
@@ -238,6 +286,8 @@
 
 [Artigo 97.º](anexo-codigo-administrativo/artigo-0097.md)
 
+##### Subsecção II — Atribuïções, competência, reüniões e deliberações
+
 [Artigo 98.º](anexo-codigo-administrativo/artigo-0098.md)
 
 [Artigo 99.º](anexo-codigo-administrativo/artigo-0099.md)
@@ -245,6 +295,8 @@
 [Artigo 100.º](anexo-codigo-administrativo/artigo-0100.md)
 
 [Artigo 101.º](anexo-codigo-administrativo/artigo-0101.md)
+
+#### Secção II — Presidente da câmara e serviços municipais
 
 [Artigo 102.º](anexo-codigo-administrativo/artigo-0102.md)
 
@@ -258,23 +310,41 @@
 
 [Artigo 107.º](anexo-codigo-administrativo/artigo-0107.md)
 
+#### Secção III — Administrações dos bairros
+
 [Artigo 108.º](anexo-codigo-administrativo/artigo-0108.md)
 
 [Artigo 109.º](anexo-codigo-administrativo/artigo-0109.md)
 
+### Capítulo VI — Dos órgãos municipais consultivos
+
+#### Secção I — Disposições gerais
+
 [Artigo 110.º](anexo-codigo-administrativo/artigo-0110.md)
+
+#### Secção II — Comissão municipal de higiene
 
 [Artigo 111.º](anexo-codigo-administrativo/artigo-0111.md)
 
 [Artigo 112.º](anexo-codigo-administrativo/artigo-0112.md)
 
+#### Secção III — Comissão municipal de arte e arqueologia
+
 [Artigo 113.º](anexo-codigo-administrativo/artigo-0113.md)
 
 [Artigo 114.º](anexo-codigo-administrativo/artigo-0114.md)
 
+#### Secção IV — Comissão venatória concelhia
+
 [Artigo 115.º](anexo-codigo-administrativo/artigo-0115.md)
 
+#### Secção V — Grémios e sindicatos nacionais
+
 [Artigo 116.º](anexo-codigo-administrativo/artigo-0116.md)
+
+### Capítulo VII — Das zonas do turismo
+
+#### Secção I — Disposições gerais
 
 [Artigo 117.º](anexo-codigo-administrativo/artigo-0117.md)
 
@@ -286,6 +356,8 @@
 
 [Artigo 121.º](anexo-codigo-administrativo/artigo-0121.md)
 
+#### Secção II — Zonas de turismo administradas pelas câmaras municipais
+
 [Artigo 122.º](anexo-codigo-administrativo/artigo-0122.md)
 
 [Artigo 123.º](anexo-codigo-administrativo/artigo-0123.md)
@@ -293,6 +365,8 @@
 [Artigo 124.º](anexo-codigo-administrativo/artigo-0124.md)
 
 [Artigo 125.º](anexo-codigo-administrativo/artigo-0125.md)
+
+#### Secção III — Zonas de turismo administradas pelas juntas de turismo
 
 [Artigo 126.º](anexo-codigo-administrativo/artigo-0126.md)
 
@@ -310,6 +384,12 @@
 
 [Artigo 133.º](anexo-codigo-administrativo/artigo-0133.md)
 
+### Capítulo VIII — Dos serviços municipais
+
+#### Secção I — Secretaria e tesouraria
+
+##### Subsecção I — Secretaria
+
 [Artigo 134.º](anexo-codigo-administrativo/artigo-0134.md)
 
 [Artigo 135.º](anexo-codigo-administrativo/artigo-0135.md)
@@ -320,6 +400,8 @@
 
 [Artigo 138.º](anexo-codigo-administrativo/artigo-0138.md)
 
+##### Subsecção II — Tesouraria
+
 [Artigo 139.º](anexo-codigo-administrativo/artigo-0139.md)
 
 [Artigo 140.º](anexo-codigo-administrativo/artigo-0140.md)
@@ -328,7 +410,13 @@
 
 [Artigo 142.º](anexo-codigo-administrativo/artigo-0142.md)
 
+#### Secção II — Serviços especiais
+
+##### Subsecção I — Disposições gerais
+
 [Artigo 143.º](anexo-codigo-administrativo/artigo-0143.md)
+
+##### Subsecção II — Partidos médicos
 
 [Artigo 144.º](anexo-codigo-administrativo/artigo-0144.md)
 
@@ -344,6 +432,8 @@
 
 [Artigo 150.º](anexo-codigo-administrativo/artigo-0150.md)
 
+##### Subsecção III — Partidos veterinários
+
 [Artigo 151.º](anexo-codigo-administrativo/artigo-0151.md)
 
 [Artigo 152.º](anexo-codigo-administrativo/artigo-0152.md)
@@ -352,7 +442,11 @@
 
 [Artigo 154.º](anexo-codigo-administrativo/artigo-0154.md)
 
+##### Subsecção IV — Outros partidos
+
 [Artigo 155.º](anexo-codigo-administrativo/artigo-0155.md)
+
+##### Subsecção V — Serviços de Incêndios
 
 [Artigo 156.º](anexo-codigo-administrativo/artigo-0156.md)
 
@@ -368,7 +462,13 @@
 
 [Artigo 162.º](anexo-codigo-administrativo/artigo-0162.md)
 
+##### Subsecção VI — Outros serviços
+
 [Artigo 163.º](anexo-codigo-administrativo/artigo-0163.md)
+
+### Capítulo IX — Dos serviços municipalizados
+
+#### Secção I — Instituïção, objecto e fim
 
 [Artigo 164.º](anexo-codigo-administrativo/artigo-0164.md)
 
@@ -377,6 +477,8 @@
 [Artigo 166.º](anexo-codigo-administrativo/artigo-0166.md)
 
 [Artigo 167.º](anexo-codigo-administrativo/artigo-0167.md)
+
+#### Secção II — Administração
 
 [Artigo 168.º](anexo-codigo-administrativo/artigo-0168.md)
 
@@ -395,6 +497,10 @@
 [Artigo 175.º](anexo-codigo-administrativo/artigo-0175.md)
 
 [Artigo 176.º](anexo-codigo-administrativo/artigo-0176.md)
+
+### Capítulo X — Das federações de municípios
+
+#### Secção I — Disposições comuns
 
 [Artigo 177.º](anexo-codigo-administrativo/artigo-0177.md)
 
@@ -416,7 +522,11 @@
 
 [Artigo 186.º](anexo-codigo-administrativo/artigo-0186.md)
 
+#### Secção II — Federações voluntárias
+
 [Artigo 187.º](anexo-codigo-administrativo/artigo-0187.md)
+
+#### Secção III — Federações obrigatórias
 
 [Artigo 188.º](anexo-codigo-administrativo/artigo-0188.md)
 
@@ -434,11 +544,19 @@
 
 [Artigo 195.º](anexo-codigo-administrativo/artigo-0195.md)
 
+## Título III — Da freguesia
+
+### Capítulo I — Dos órgãos da administração paroquial
+
 [Artigo 196.º](anexo-codigo-administrativo/artigo-0196.md)
 
 [Artigo 197.º](anexo-codigo-administrativo/artigo-0197.md)
 
 [Artigo 198.º](anexo-codigo-administrativo/artigo-0198.md)
+
+### Capítulo II — Da eleição da junta de freguesia
+
+#### Secção I — Eleitores e elegíveis
 
 [Artigo 199.º](anexo-codigo-administrativo/artigo-0199.md)
 
@@ -447,6 +565,8 @@
 [Artigo 201.º](anexo-codigo-administrativo/artigo-0201.md)
 
 [Artigo 202.º](anexo-codigo-administrativo/artigo-0202.md)
+
+#### Secção II — Recenseamento eleitoral
 
 [Artigo 203.º](anexo-codigo-administrativo/artigo-0203.md)
 
@@ -463,6 +583,8 @@
 [Artigo 209.º](anexo-codigo-administrativo/artigo-0209.md)
 
 [Artigo 210.º](anexo-codigo-administrativo/artigo-0210.md)
+
+#### Secção III — Operações de recenseamento
 
 [Artigo 211.º](anexo-codigo-administrativo/artigo-0211.md)
 
@@ -498,9 +620,13 @@
 
 [Artigo 227.º](anexo-codigo-administrativo/artigo-0227.md)
 
+#### Secção IV — Apresentação de listas
+
 [Artigo 228.º](anexo-codigo-administrativo/artigo-0228.md)
 
 [Artigo 229.º](anexo-codigo-administrativo/artigo-0229.md)
+
+#### Secção V — Eleição e assembleas ou secções de voto
 
 [Artigo 230.º](anexo-codigo-administrativo/artigo-0230.md)
 
@@ -511,6 +637,8 @@
 [Artigo 233.º](anexo-codigo-administrativo/artigo-0233.md)
 
 [Artigo 234.º](anexo-codigo-administrativo/artigo-0234.md)
+
+#### Secção VI — Votação e apuramento
 
 [Artigo 235.º](anexo-codigo-administrativo/artigo-0235.md)
 
@@ -536,6 +664,10 @@
 
 [Artigo 246.º](anexo-codigo-administrativo/artigo-0246.md)
 
+### Capítulo III — Da junta de freguesia
+
+#### Secção I — Composição
+
 [Artigo 247.º](anexo-codigo-administrativo/artigo-0247.md)
 
 [Artigo 248.º](anexo-codigo-administrativo/artigo-0248.md)
@@ -548,6 +680,8 @@
 
 [Artigo 252.º](anexo-codigo-administrativo/artigo-0252.md)
 
+#### Secção II — Atribuïções e competência
+
 [Artigo 253.º](anexo-codigo-administrativo/artigo-0253.md)
 
 [Artigo 254.º](anexo-codigo-administrativo/artigo-0254.md)
@@ -558,6 +692,8 @@
 
 [Artigo 257.º](anexo-codigo-administrativo/artigo-0257.md)
 
+#### Secção III — Constituïção, reüniões e deliberações
+
 [Artigo 258.º](anexo-codigo-administrativo/artigo-0258.md)
 
 [Artigo 259.º](anexo-codigo-administrativo/artigo-0259.md)
@@ -566,13 +702,19 @@
 
 [Artigo 261.º](anexo-codigo-administrativo/artigo-0261.md)
 
+#### Secção IV — Presidente da junta
+
 [Artigo 262.º](anexo-codigo-administrativo/artigo-0262.md)
+
+#### Secção V — Serviços paroquiais
 
 [Artigo 263.º](anexo-codigo-administrativo/artigo-0263.md)
 
 [Artigo 264.º](anexo-codigo-administrativo/artigo-0264.md)
 
 [Artigo 265.º](anexo-codigo-administrativo/artigo-0265.md)
+
+#### Secção VI — Uniões de freguesias
 
 [Artigo 266.º](anexo-codigo-administrativo/artigo-0266.md)
 
@@ -585,6 +727,8 @@
 [Artigo 270.º](anexo-codigo-administrativo/artigo-0270.md)
 
 [Artigo 271.º](anexo-codigo-administrativo/artigo-0271.md)
+
+### Capítulo IV — Do regedor
 
 [Artigo 272.º](anexo-codigo-administrativo/artigo-0272.md)
 
@@ -610,11 +754,25 @@
 
 [Artigo 283.º](anexo-codigo-administrativo/artigo-0283.md)
 
+## Título IV — Do distrito
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+### Capítulo I — Dos órgãos da administração distrital
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
 [Artigo 284.º](anexo-codigo-administrativo/artigo-0284.md)
 
-[Artigo 285.º](anexo-codigo-administrativo/artigo-0285.md)
+[Artigo 285.º — São órgãos da administração provincial:](anexo-codigo-administrativo/artigo-0285.md)
 
 [Artigo 286.º](anexo-codigo-administrativo/artigo-0286.md)
+
+### Capítulo II — Do conselho do distrito
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+#### Secção I — Composição
 
 [Artigo 287.º](anexo-codigo-administrativo/artigo-0287.md)
 
@@ -632,7 +790,11 @@
 
 [Artigo 294.º](anexo-codigo-administrativo/artigo-0294.md)
 
+#### Secção II — Competência
+
 [Artigo 295.º](anexo-codigo-administrativo/artigo-0295.md)
+
+#### Secção III — Constituïção, sessões, reüniões e deliberações
 
 [Artigo 296.º](anexo-codigo-administrativo/artigo-0296.md)
 
@@ -650,6 +812,12 @@
 
 [Artigo 303.º](anexo-codigo-administrativo/artigo-0303.md)
 
+### Capítulo III — Da junta distrital
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+#### Secção I — Composição
+
 [Artigo 304.º](anexo-codigo-administrativo/artigo-0304.md)
 
 [Artigo 305.º](anexo-codigo-administrativo/artigo-0305.md)
@@ -658,9 +826,13 @@
 
 [Artigo 307.º](anexo-codigo-administrativo/artigo-0307.md)
 
+[Artigo 308.º](anexo-codigo-administrativo/artigo-0308.md)
+
 [Artigo 309.º](anexo-codigo-administrativo/artigo-0309.md)
 
 [Artigo 310.º](anexo-codigo-administrativo/artigo-0310.md)
+
+#### Secção II — Atribuïções e competência
 
 [Artigo 311.º](anexo-codigo-administrativo/artigo-0311.md)
 
@@ -682,6 +854,8 @@
 
 [Artigo 320.º](anexo-codigo-administrativo/artigo-0320.md)
 
+#### Secção III — Constituïção, reüniões e deliberações
+
 [Artigo 321.º](anexo-codigo-administrativo/artigo-0321.md)
 
 [Artigo 322.º](anexo-codigo-administrativo/artigo-0322.md)
@@ -692,9 +866,19 @@
 
 [Artigo 325.º](anexo-codigo-administrativo/artigo-0325.md)
 
+### Capítulo IV — Dos serviços distritais
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
 [Artigo 326.º](anexo-codigo-administrativo/artigo-0326.md)
 
 [Artigo 327.º](anexo-codigo-administrativo/artigo-0327.md)
+
+## Título V — Dos governos civis
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+### Capítulo I — Da constituïção dos corpos administrativos
 
 [Artigo 328.º](anexo-codigo-administrativo/artigo-0328.md)
 
@@ -705,6 +889,10 @@
 [Artigo 331.º — nhar fielmente as funções que me são confiadas».](anexo-codigo-administrativo/artigo-0331.md)
 
 [Artigo 332.º](anexo-codigo-administrativo/artigo-0332.md)
+
+### Capítulo II — Do funcionamento dos corpos administrativos
+
+#### Secção I — Reüniões
 
 [Artigo 333.º](anexo-codigo-administrativo/artigo-0333.md)
 
@@ -725,6 +913,8 @@
 [Artigo 341.º](anexo-codigo-administrativo/artigo-0341.md)
 
 [Artigo 342.º](anexo-codigo-administrativo/artigo-0342.md)
+
+#### Secção II — Deliberações
 
 [Artigo 343.º](anexo-codigo-administrativo/artigo-0343.md)
 
@@ -756,7 +946,13 @@
 
 [Artigo 357.º](anexo-codigo-administrativo/artigo-0357.md)
 
+#### Secção III — Especialidades de algumas deliberações
+
+##### Subsecção I — Alienação dos bens próprios
+
 [Artigo 358.º](anexo-codigo-administrativo/artigo-0358.md)
+
+##### Subsecção II — Empreitadas e fornecimentos
 
 [Artigo 359.º](anexo-codigo-administrativo/artigo-0359.md)
 
@@ -764,7 +960,11 @@
 
 [Artigo 361.º](anexo-codigo-administrativo/artigo-0361.md)
 
+##### Subsecção III — Concessão de obras ou serviços
+
 [Artigo 362.º](anexo-codigo-administrativo/artigo-0362.md)
+
+#### Secção IV — Sanção das deliberações ilegais
 
 [Artigo 363.º](anexo-codigo-administrativo/artigo-0363.md)
 
@@ -776,23 +976,31 @@
 
 [Artigo 367.º](anexo-codigo-administrativo/artigo-0367.md)
 
+#### Secção V — Acções em que os corpos administrativos tenham interêsse
+
 [Artigo 368.º](anexo-codigo-administrativo/artigo-0368.md)
 
 [Artigo 369.º](anexo-codigo-administrativo/artigo-0369.md)
 
 [Artigo 371.º](anexo-codigo-administrativo/artigo-0371.md)
 
+### Capítulo III — Da intervenção do Govêrno no funcionamento dos corpos administrativos
+
+#### Secção I — Inspecção administrativa
+
 [Artigo 372.º](anexo-codigo-administrativo/artigo-0372.md)
 
-[Artigo 373.º](anexo-codigo-administrativo/artigo-0373.md)
+[Artigo 373.º — À inspecção a exercer pelo Ministério do Interior competirá:](anexo-codigo-administrativo/artigo-0373.md)
 
 [Artigo 374.º](anexo-codigo-administrativo/artigo-0374.md)
 
-[Artigo 375.º](anexo-codigo-administrativo/artigo-0375.md)
+[Artigo 375.º — Em matéria de inspecção administrativa, compete aos governadores civis:](anexo-codigo-administrativo/artigo-0375.md)
 
 [Artigo 376.º](anexo-codigo-administrativo/artigo-0376.md)
 
 [Artigo 377.º](anexo-codigo-administrativo/artigo-0377.md)
+
+#### Secção II — Dissolução
 
 [Artigo 378.º](anexo-codigo-administrativo/artigo-0378.md)
 
@@ -801,6 +1009,8 @@
 [Artigo 380.º](anexo-codigo-administrativo/artigo-0380.md)
 
 [Artigo 381.º](anexo-codigo-administrativo/artigo-0381.md)
+
+#### Secção III — Regime de tutela
 
 [Artigo 382.º](anexo-codigo-administrativo/artigo-0382.md)
 
@@ -811,6 +1021,12 @@
 [Artigo 385.º](anexo-codigo-administrativo/artigo-0385.md)
 
 [Artigo 386.º](anexo-codigo-administrativo/artigo-0386.md)
+
+## Título VI — Dos baldios
+
+### Capítulo ÚNICO — Da classificação e aproveitamento dos baldios
+
+#### Secção I — Classificação e inventário
 
 [Artigo 387.º](anexo-codigo-administrativo/artigo-0387.md)
 
@@ -824,25 +1040,43 @@
 
 [Artigo 392.º](anexo-codigo-administrativo/artigo-0392.md)
 
+#### Secção II — Baldios indispensáveis ao logradouro comum
+
 [Artigo 393.º](anexo-codigo-administrativo/artigo-0393.md)
+
+[Artigo 394.º](anexo-codigo-administrativo/artigo-0394.md)
+
+#### Secção III — Baldios dispensáveis do logradouro comum
+
+##### Subsecção I — Disposições comuns
 
 [Artigo 395.º](anexo-codigo-administrativo/artigo-0395.md)
 
 [Artigo 396.º](anexo-codigo-administrativo/artigo-0396.md)
 
+##### Subsecção II — Baldios próprios para cultura
+
 [Artigo 397.º](anexo-codigo-administrativo/artigo-0397.md)
 
 [Artigo 398.º](anexo-codigo-administrativo/artigo-0398.md)
 
+##### Subsecção III — Baldios Impróprios para cultura
+
 [Artigo 399.º](anexo-codigo-administrativo/artigo-0399.md)
 
 [Artigo 400.º](anexo-codigo-administrativo/artigo-0400.md)
+
+#### Secção IV — Baldios destinados à arborização
 
 [Artigo 401.º](anexo-codigo-administrativo/artigo-0401.md)
 
 [Artigo 402.º](anexo-codigo-administrativo/artigo-0402.md)
 
 [Artigo 403.º](anexo-codigo-administrativo/artigo-0403.md)
+
+## Título VII — Do distrito
+
+### Capítulo I — Do governador civil
 
 [Artigo 404.º](anexo-codigo-administrativo/artigo-0404.md)
 
@@ -862,11 +1096,19 @@
 
 [Artigo 412.º](anexo-codigo-administrativo/artigo-0412.md)
 
+### Capítulo II — Da secretaria do govêrno civil
+
 [Artigo 413.º](anexo-codigo-administrativo/artigo-0413.md)
 
 [Artigo 414.º](anexo-codigo-administrativo/artigo-0414.md)
 
 [Artigo 415.º](anexo-codigo-administrativo/artigo-0415.md)
+
+## Título VIII — Das pessoas colectivas de utilidade pública administrativa
+
+### Capítulo I — Disposições comuns
+
+#### Secção I — Regime geral e tutelar
 
 [Artigo 416.º](anexo-codigo-administrativo/artigo-0416.md)
 
@@ -886,13 +1128,19 @@
 
 [Artigo 424.º](anexo-codigo-administrativo/artigo-0424.md)
 
+#### Secção II — Pessoal
+
 [Artigo 425.º](anexo-codigo-administrativo/artigo-0425.md)
 
 [Artigo 426.º](anexo-codigo-administrativo/artigo-0426.md)
 
+#### Secção III — Orçamento, contabilidade e tesouraria
+
 [Artigo 427.º](anexo-codigo-administrativo/artigo-0427.md)
 
 [Artigo 428.º](anexo-codigo-administrativo/artigo-0428.md)
+
+#### Secção IV — Dissolução e extinção
 
 [Artigo 429.º](anexo-codigo-administrativo/artigo-0429.md)
 
@@ -901,6 +1149,10 @@
 [Artigo 431.º](anexo-codigo-administrativo/artigo-0431.md)
 
 [Artigo 432.º](anexo-codigo-administrativo/artigo-0432.md)
+
+### Capítulo II — Das associações beneficentes ou humanitárias
+
+#### Secção I — Misericórdias
 
 [Artigo 433.º](anexo-codigo-administrativo/artigo-0433.md)
 
@@ -914,15 +1166,21 @@
 
 [Artigo 438.º](anexo-codigo-administrativo/artigo-0438.md)
 
+#### Secção II — Outras associações de beneficência
+
 [Artigo 439.º](anexo-codigo-administrativo/artigo-0439.md)
 
 [Artigo 440.º](anexo-codigo-administrativo/artigo-0440.md)
+
+#### Secção III — Associações humanitárias
 
 [Artigo 441.º](anexo-codigo-administrativo/artigo-0441.md)
 
 [Artigo 442.º](anexo-codigo-administrativo/artigo-0442.md)
 
 [Artigo 443.º](anexo-codigo-administrativo/artigo-0443.md)
+
+### Capítulo III — Dos Institutos de utilidade local
 
 [Artigo 444.º](anexo-codigo-administrativo/artigo-0444.md)
 
@@ -933,6 +1191,8 @@
 [Artigo 447.º](anexo-codigo-administrativo/artigo-0447.md)
 
 [Artigo 448.º](anexo-codigo-administrativo/artigo-0448.md)
+
+## Título IX — Das associações religiosas e sua actividade beneficente ou de assistência
 
 [Artigo 449.º](anexo-codigo-administrativo/artigo-0449.md)
 
@@ -946,6 +1206,12 @@
 
 [Artigo 454.º](anexo-codigo-administrativo/artigo-0454.md)
 
+## Parte II — Dos funcionários administrativos e dos assalariados
+
+## Título I — Dos funcionários de carteira das secretarias e tesourarias
+
+### Capítulo I — Das categorias e quadros
+
 [Artigo 455.º](anexo-codigo-administrativo/artigo-0455.md)
 
 [Artigo 456.º](anexo-codigo-administrativo/artigo-0456.md)
@@ -956,9 +1222,17 @@
 
 [Artigo 459.º](anexo-codigo-administrativo/artigo-0459.md)
 
+### Capítulo II — Do recrutamento e provimento
+
+#### Secção I — Disposições comuns
+
 [Artigo 460.º](anexo-codigo-administrativo/artigo-0460.md)
 
 [Artigo 461.º](anexo-codigo-administrativo/artigo-0461.md)
+
+#### Secção II — Quadros privativos
+
+##### Subsecção I — Ingresso nos quadros
 
 [Artigo 462.º](anexo-codigo-administrativo/artigo-0462.md)
 
@@ -978,7 +1252,13 @@
 
 [Artigo 470.º](anexo-codigo-administrativo/artigo-0470.md)
 
+##### Subsecção II — Promoção
+
 [Artigo 471.º](anexo-codigo-administrativo/artigo-0471.md)
+
+#### Secção III — Quadro geral administrativo
+
+##### Subsecção I — Ingresso no quadro
 
 [Artigo 472.º](anexo-codigo-administrativo/artigo-0472.md)
 
@@ -998,6 +1278,8 @@
 
 [Artigo 480.º](anexo-codigo-administrativo/artigo-0480.md)
 
+##### Subsecção II — Promoção
+
 [Artigo 481.º](anexo-codigo-administrativo/artigo-0481.md)
 
 [Artigo 482.º](anexo-codigo-administrativo/artigo-0482.md)
@@ -1006,9 +1288,11 @@
 
 [Artigo 484.º](anexo-codigo-administrativo/artigo-0484.md)
 
-[Artigo 485.º](anexo-codigo-administrativo/artigo-0485.md)
+[Artigo 485.º — Só podem ser admitidos aos concursos de habilitação para promoção:](anexo-codigo-administrativo/artigo-0485.md)
 
 [Artigo 486.º](anexo-codigo-administrativo/artigo-0486.md)
+
+##### Subsecção III — Provimento
 
 [Artigo 487.º](anexo-codigo-administrativo/artigo-0487.md)
 
@@ -1017,6 +1301,8 @@
 [Artigo 489.º](anexo-codigo-administrativo/artigo-0489.md)
 
 [Artigo 490.º](anexo-codigo-administrativo/artigo-0490.md)
+
+### Capítulo III — Posse
 
 [Artigo 491.º](anexo-codigo-administrativo/artigo-0491.md)
 
@@ -1034,6 +1320,10 @@
 
 [Artigo 498.º](anexo-codigo-administrativo/artigo-0498.md)
 
+### Capítulo IV — Serviço dos funcionários e sua aposentação
+
+#### Secção I — Deveres dos funcionários
+
 [Artigo 499.º](anexo-codigo-administrativo/artigo-0499.md)
 
 [Artigo 500.º](anexo-codigo-administrativo/artigo-0500.md)
@@ -1050,6 +1340,10 @@
 
 [Artigo 506.º](anexo-codigo-administrativo/artigo-0506.md)
 
+#### Secção II — Faltas e licenças
+
+##### Subsecção I — Faltas ao serviço
+
 [Artigo 507.º](anexo-codigo-administrativo/artigo-0507.md)
 
 [Artigo 508.º](anexo-codigo-administrativo/artigo-0508.md)
@@ -1059,6 +1353,8 @@
 [Artigo 510.º](anexo-codigo-administrativo/artigo-0510.md)
 
 [Artigo 511.º](anexo-codigo-administrativo/artigo-0511.md)
+
+##### Subsecção II — Licenças
 
 [Artigo 512.º](anexo-codigo-administrativo/artigo-0512.md)
 
@@ -1074,6 +1370,10 @@
 
 [Artigo 518.º](anexo-codigo-administrativo/artigo-0518.md)
 
+#### Secção III — Situações dos funcionários
+
+##### Subsecção I — Quadro geral
+
 [Artigo 519.º](anexo-codigo-administrativo/artigo-0519.md)
 
 [Artigo 520.º](anexo-codigo-administrativo/artigo-0520.md)
@@ -1082,6 +1382,8 @@
 
 [Artigo 522.º](anexo-codigo-administrativo/artigo-0522.md)
 
+##### Subsecção II — Quadros privativos
+
 [Artigo 523.º](anexo-codigo-administrativo/artigo-0523.md)
 
 [Artigo 524.º](anexo-codigo-administrativo/artigo-0524.md)
@@ -1089,6 +1391,8 @@
 [Artigo 525.º](anexo-codigo-administrativo/artigo-0525.md)
 
 [Artigo 520.º](anexo-codigo-administrativo/artigo-0520-2.md)
+
+#### Secção IV — Vencimentos
 
 [Artigo 527.º](anexo-codigo-administrativo/artigo-0527.md)
 
@@ -1122,6 +1426,8 @@
 
 [Artigo 542.º](anexo-codigo-administrativo/artigo-0542.md)
 
+#### Secção V — Incompatibilidades e acumulações
+
 [Artigo 543.º](anexo-codigo-administrativo/artigo-0543.md)
 
 [Artigo 544.º](anexo-codigo-administrativo/artigo-0544.md)
@@ -1131,6 +1437,8 @@
 [Artigo 546.º](anexo-codigo-administrativo/artigo-0546.md)
 
 [Artigo 547.º](anexo-codigo-administrativo/artigo-0547.md)
+
+#### Secção VI — Antiguidade e informações
 
 [Artigo 548.º](anexo-codigo-administrativo/artigo-0548.md)
 
@@ -1146,11 +1454,17 @@
 
 [Artigo 554.º](anexo-codigo-administrativo/artigo-0554.md)
 
+#### Secção VII — Aposentações
+
 [Artigo 555.º](anexo-codigo-administrativo/artigo-0555.md)
 
 [Artigo 556.º](anexo-codigo-administrativo/artigo-0556.md)
 
 [Artigo 557.º](anexo-codigo-administrativo/artigo-0557.md)
+
+### Capítulo V — Da disciplina
+
+#### Secção I — Responsabilidade disciplinar
 
 [Artigo 558.º](anexo-codigo-administrativo/artigo-0558.md)
 
@@ -1163,6 +1477,8 @@
 [Artigo 562.º](anexo-codigo-administrativo/artigo-0562.md)
 
 [Artigo 563.º](anexo-codigo-administrativo/artigo-0563.md)
+
+#### Secção II — Penas disciplinares e seus efeitos
 
 [Artigo 564.º](anexo-codigo-administrativo/artigo-0564.md)
 
@@ -1178,6 +1494,8 @@
 
 [Artigo 570.º](anexo-codigo-administrativo/artigo-0570.md)
 
+#### Secção III — Competência disciplinar
+
 [Artigo 571.º](anexo-codigo-administrativo/artigo-0571.md)
 
 [Artigo 572.º](anexo-codigo-administrativo/artigo-0572.md)
@@ -1189,6 +1507,8 @@
 [Artigo 575.º](anexo-codigo-administrativo/artigo-0575.md)
 
 [Artigo 576.º](anexo-codigo-administrativo/artigo-0576.md)
+
+#### Secção IV — Aplicação das penas
 
 [Artigo 577.º](anexo-codigo-administrativo/artigo-0577.md)
 
@@ -1204,6 +1524,10 @@
 
 [Artigo 583.º](anexo-codigo-administrativo/artigo-0583.md)
 
+#### Secção V — Processo disciplinar
+
+##### Subsecção I — Disposições gerais
+
 [Artigo 584.º](anexo-codigo-administrativo/artigo-0584.md)
 
 [Artigo 585.º](anexo-codigo-administrativo/artigo-0585.md)
@@ -1215,6 +1539,8 @@
 [Artigo 588.º](anexo-codigo-administrativo/artigo-0588.md)
 
 [Artigo 589.º](anexo-codigo-administrativo/artigo-0589.md)
+
+##### Subsecção II — Instrução do processo
 
 [Artigo 590.º](anexo-codigo-administrativo/artigo-0590.md)
 
@@ -1232,11 +1558,15 @@
 
 [Artigo 597.º](anexo-codigo-administrativo/artigo-0597.md)
 
+##### Subsecção III — Defesa do argüido
+
 [Artigo 598.º](anexo-codigo-administrativo/artigo-0598.md)
 
 [Artigo 599.º](anexo-codigo-administrativo/artigo-0599.md)
 
 [Artigo 600.º](anexo-codigo-administrativo/artigo-0600.md)
+
+##### Subsecção IV — Decisão disciplinar e sua execução
 
 [Artigo 601.º](anexo-codigo-administrativo/artigo-0601.md)
 
@@ -1250,6 +1580,8 @@
 
 [Artigo 607.º](anexo-codigo-administrativo/artigo-0607.md)
 
+##### Subsecção V — Processos especiais por abandono de lugar e por falta de assiduïdade
+
 [Artigo 608.º](anexo-codigo-administrativo/artigo-0608.md)
 
 [Artigo 609.º](anexo-codigo-administrativo/artigo-0609.md)
@@ -1259,6 +1591,8 @@
 [Artigo 611.º](anexo-codigo-administrativo/artigo-0611.md)
 
 [Artigo 612.º](anexo-codigo-administrativo/artigo-0612.md)
+
+##### Subsecção VI — Revisão dos processos disciplinares
 
 [Artigo 613.º](anexo-codigo-administrativo/artigo-0613.md)
 
@@ -1271,6 +1605,10 @@
 [Artigo 617.º](anexo-codigo-administrativo/artigo-0617.md)
 
 [Artigo 618.º](anexo-codigo-administrativo/artigo-0618.md)
+
+## Título II — Dos funcionários dos serviços especiais
+
+### Capítulo I — Disposições gerais
 
 [Artigo 619.º](anexo-codigo-administrativo/artigo-0619.md)
 
@@ -1298,6 +1636,8 @@
 
 [Artigo 631.º](anexo-codigo-administrativo/artigo-0631.md)
 
+### Capítulo II — Dos médicos municipais de partido
+
 [Artigo 632.º](anexo-codigo-administrativo/artigo-0632.md)
 
 [Artigo 633.º](anexo-codigo-administrativo/artigo-0633.md)
@@ -1318,7 +1658,9 @@
 
 [Artigo 641.º](anexo-codigo-administrativo/artigo-0641.md)
 
-[Artigo 642.º — As funções de médico municipal são incompatíveis com:](anexo-codigo-administrativo/artigo-0642.md)
+[Artigo 642.º](anexo-codigo-administrativo/artigo-0642.md)
+
+### Capítulo III — Dos veterinários municipais de partido
 
 [Artigo 643.º](anexo-codigo-administrativo/artigo-0643.md)
 
@@ -1334,11 +1676,17 @@
 
 [Artigo 649.º](anexo-codigo-administrativo/artigo-0649.md)
 
+## Título III — Do pessoal menor, especializado e operário
+
+### Capítulo I — Da composição do quadro e forma de provimento
+
 [Artigo 650.º](anexo-codigo-administrativo/artigo-0650.md)
 
 [Artigo 651.º](anexo-codigo-administrativo/artigo-0651.md)
 
 [Artigo 652.º](anexo-codigo-administrativo/artigo-0652.md)
+
+### Capítulo II — Dos contratados
 
 [Artigo 653.º](anexo-codigo-administrativo/artigo-0653.md)
 
@@ -1349,6 +1697,8 @@
 [Artigo 656.º](anexo-codigo-administrativo/artigo-0656.md)
 
 [Artigo 657.º](anexo-codigo-administrativo/artigo-0657.md)
+
+### Capítulo III — Dos assalariados
 
 [Artigo 658.º](anexo-codigo-administrativo/artigo-0658.md)
 
@@ -1362,6 +1712,8 @@
 
 [Artigo 663.º](anexo-codigo-administrativo/artigo-0663.md)
 
+## Título IV — Dos interinos
+
 [Artigo 664.º](anexo-codigo-administrativo/artigo-0664.md)
 
 [Artigo 665.º](anexo-codigo-administrativo/artigo-0665.md)
@@ -1370,17 +1722,27 @@
 
 [Artigo 667.º](anexo-codigo-administrativo/artigo-0667.md)
 
+## Parte III — Das finanças locais
+
+## Título I — Disposições gerais
+
+### Capítulo I — Da autonomia financeira dos corpos administrativos
+
 [Artigo 668.º](anexo-codigo-administrativo/artigo-0668.md)
 
 [Artigo 669.º](anexo-codigo-administrativo/artigo-0669.md)
 
 [Artigo 670.º](anexo-codigo-administrativo/artigo-0670.md)
 
+### Capítulo II — Da receita e despesa e sua classificação
+
 [Artigo 671.º](anexo-codigo-administrativo/artigo-0671.md)
 
 [Artigo 672.º](anexo-codigo-administrativo/artigo-0672.md)
 
 [Artigo 673.º](anexo-codigo-administrativo/artigo-0673.md)
+
+### Capítulo III — Do orçamento
 
 [Artigo 674.º](anexo-codigo-administrativo/artigo-0674.md)
 
@@ -1404,6 +1766,10 @@
 
 [Artigo 684.º](anexo-codigo-administrativo/artigo-0684.md)
 
+### Capítulo IV — Da liquidação e cobrança das receitas
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45676 - Diário do Governo n.º 98/1964, Série I de 1964-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45676-1964-472524)
+
 [Artigo 685.º](anexo-codigo-administrativo/artigo-0685.md)
 
 [Artigo 686.º](anexo-codigo-administrativo/artigo-0686.md)
@@ -1426,6 +1792,8 @@
 
 [Artigo 695.º](anexo-codigo-administrativo/artigo-0695.md)
 
+### Capítulo V — Do pagamento das despesas
+
 [Artigo 698.º](anexo-codigo-administrativo/artigo-0698.md)
 
 [Artigo 696.º](anexo-codigo-administrativo/artigo-0696.md)
@@ -1434,11 +1802,21 @@
 
 [Artigo 699.º](anexo-codigo-administrativo/artigo-0699.md)
 
+### Capítulo VI — Da contabilidade e contas de gerência
+
 [Artigo 700.º](anexo-codigo-administrativo/artigo-0700.md)
 
 [Artigo 701.º](anexo-codigo-administrativo/artigo-0701.md)
 
 [Artigo 702.º](anexo-codigo-administrativo/artigo-0702.md)
+
+## Título II — Das finanças municipais
+
+### Capítulo I — Das receitas
+
+#### Secção I — Impostos
+
+##### Subsecção I — Impostos directos
 
 [Artigo 703.º](anexo-codigo-administrativo/artigo-0703.md)
 
@@ -1462,6 +1840,8 @@
 
 [Artigo 713.º](anexo-codigo-administrativo/artigo-0713.md)
 
+##### Subsecção II — Impostos indirectos
+
 [Artigo 714.º](anexo-codigo-administrativo/artigo-0714.md)
 
 [Artigo 715.º](anexo-codigo-administrativo/artigo-0715.md)
@@ -1476,17 +1856,27 @@
 
 [Artigo 720.º](anexo-codigo-administrativo/artigo-0720.md)
 
+#### Secção II — Rendimentos de bens próprios
+
 [Artigo 721.º](anexo-codigo-administrativo/artigo-0721.md)
 
 [Artigo 722.º](anexo-codigo-administrativo/artigo-0722.md)
+
+#### Secção III — Taxas
 
 [Artigo 723.º](anexo-codigo-administrativo/artigo-0723.md)
 
 [Artigo 724.º](anexo-codigo-administrativo/artigo-0724.md)
 
+#### Secção IV — Multas
+
 [Artigo 725.º](anexo-codigo-administrativo/artigo-0725.md)
 
 [Artigo 726.º](anexo-codigo-administrativo/artigo-0726.md)
+
+#### Secção V — Contencioso dos impostos e outros rendimentos municipais
+
+##### Subsecção I — Tribunais
 
 [Artigo 727.º](anexo-codigo-administrativo/artigo-0727.md)
 
@@ -1497,6 +1887,8 @@
 [Artigo 730.º](anexo-codigo-administrativo/artigo-0730.md)
 
 [Artigo 731.º](anexo-codigo-administrativo/artigo-0731.md)
+
+##### Subsecção II — Reclamações contenciosas
 
 [Artigo 732.º](anexo-codigo-administrativo/artigo-0732.md)
 
@@ -1518,6 +1910,8 @@
 
 [Artigo 741.º](anexo-codigo-administrativo/artigo-0741.md)
 
+##### Subsecção III — Transgressões fiscais
+
 [Artigo 742.º](anexo-codigo-administrativo/artigo-0742.md)
 
 [Artigo 743.º](anexo-codigo-administrativo/artigo-0743.md)
@@ -1534,6 +1928,8 @@
 
 [Artigo 749.º](anexo-codigo-administrativo/artigo-0749.md)
 
+### Capítulo II — Das despesas
+
 [Artigo 750.º](anexo-codigo-administrativo/artigo-0750.md)
 
 [Artigo 751.º](anexo-codigo-administrativo/artigo-0751.md)
@@ -1547,6 +1943,8 @@
 [Artigo 755.º](anexo-codigo-administrativo/artigo-0755.md)
 
 [Artigo 756.º](anexo-codigo-administrativo/artigo-0756.md)
+
+### Capítulo III — Do orçamento
 
 [Artigo 757.º](anexo-codigo-administrativo/artigo-0757.md)
 
@@ -1564,6 +1962,8 @@
 
 [Artigo 764.º](anexo-codigo-administrativo/artigo-0764.md)
 
+### Capítulo IV — Da contabilidade municipal
+
 [Artigo 765.º](anexo-codigo-administrativo/artigo-0765.md)
 
 [Artigo 766.º](anexo-codigo-administrativo/artigo-0766.md)
@@ -1573,6 +1973,8 @@
 [Artigo 768.º](anexo-codigo-administrativo/artigo-0768.md)
 
 [Artigo 769.º](anexo-codigo-administrativo/artigo-0769.md)
+
+### Capítulo V — Disposições especiais para as zonas de turismo
 
 [Artigo 770.º](anexo-codigo-administrativo/artigo-0770.md)
 
@@ -1588,6 +1990,10 @@
 
 [Artigo 776.º](anexo-codigo-administrativo/artigo-0776.md)
 
+## Título III — Das finanças paroquiais
+
+### Capítulo ÚNICO — Das receitas, das despesas, do orçamento e das contas paroquiais
+
 [Artigo 777.º](anexo-codigo-administrativo/artigo-0777.md)
 
 [Artigo 778.º](anexo-codigo-administrativo/artigo-0778.md)
@@ -1602,6 +2008,14 @@
 
 [Artigo 783.º](anexo-codigo-administrativo/artigo-0783.md)
 
+## Título IV — Das finanças distritais
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
+### Capítulo ÚNICO — Das receitas, das despesas, do orçamento e das contas distritais
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)
+
 [Artigo 784.º](anexo-codigo-administrativo/artigo-0784.md)
 
 [Artigo 785.º](anexo-codigo-administrativo/artigo-0785.md)
@@ -1614,6 +2028,10 @@
 
 [Artigo 789.º](anexo-codigo-administrativo/artigo-0789.md)
 
+## Título V — Dos cofres dos governos civis
+
+### Capítulo ÚNICO — Das receitas, despesas e administração
+
 [Artigo 790.º](anexo-codigo-administrativo/artigo-0790.md)
 
 [Artigo 791.º](anexo-codigo-administrativo/artigo-0791.md)
@@ -1625,6 +2043,12 @@
 [Artigo 794.º](anexo-codigo-administrativo/artigo-0794.md)
 
 [Artigo 795.º](anexo-codigo-administrativo/artigo-0795.md)
+
+## Parte IV — Do contencioso administrativo
+
+## Título I — Dos tribunais do contencioso administrativo
+
+### Capítulo I — Da organização
 
 [Artigo 796.º](anexo-codigo-administrativo/artigo-0796.md)
 
@@ -1656,6 +2080,8 @@
 
 [Artigo 810.º](anexo-codigo-administrativo/artigo-0810.md)
 
+### Capítulo II — Do funcionamento
+
 [Artigo 811.º](anexo-codigo-administrativo/artigo-0811.md)
 
 [Artigo 812.º](anexo-codigo-administrativo/artigo-0812.md)
@@ -1663,6 +2089,10 @@
 [Artigo 813.º](anexo-codigo-administrativo/artigo-0813.md)
 
 [Artigo 814.º](anexo-codigo-administrativo/artigo-0814.md)
+
+## Título II — Da competência contenciosa
+
+### Capítulo I — Disposições gerais
 
 [Artigo 815.º](anexo-codigo-administrativo/artigo-0815.md)
 
@@ -1673,6 +2103,8 @@
 [Artigo 818.º](anexo-codigo-administrativo/artigo-0818.md)
 
 [Artigo 819.º](anexo-codigo-administrativo/artigo-0819.md)
+
+### Capítulo II — Da competência contenciosa dos auditores
 
 [Artigo 830.º](anexo-codigo-administrativo/artigo-0830.md)
 
@@ -1700,7 +2132,15 @@
 
 [Artigo 832.º](anexo-codigo-administrativo/artigo-0832.md)
 
+### Capítulo III — Da competência contenciosa do Supremo Tribunal Administrativo
+
 [Artigo 833.º](anexo-codigo-administrativo/artigo-0833.md)
+
+## Título III — Do processo nas auditorias
+
+### Capítulo I — Dos recursos da competência dos auditores
+
+#### Secção I — Articulados
 
 [Artigo 834.º](anexo-codigo-administrativo/artigo-0834.md)
 
@@ -1722,6 +2162,8 @@
 
 [Artigo 843.º](anexo-codigo-administrativo/artigo-0843.md)
 
+#### Secção II — Prova
+
 [Artigo 844.º](anexo-codigo-administrativo/artigo-0844.md)
 
 [Artigo 845.º](anexo-codigo-administrativo/artigo-0845.md)
@@ -1730,15 +2172,21 @@
 
 [Artigo 847.º](anexo-codigo-administrativo/artigo-0847.md)
 
+#### Secção III — Discussão e julgamento
+
 [Artigo 848.º](anexo-codigo-administrativo/artigo-0848.md)
 
 [Artigo 849.º](anexo-codigo-administrativo/artigo-0849.md)
 
 [Artigo 850.º](anexo-codigo-administrativo/artigo-0850.md)
 
+### Capítulo II — Das acções
+
 [Artigo 851.º](anexo-codigo-administrativo/artigo-0851.md)
 
 [Artigo 852.º](anexo-codigo-administrativo/artigo-0852.md)
+
+### Capítulo III — Dos recursos das decisões dos auditores
 
 [Artigo 853.º](anexo-codigo-administrativo/artigo-0853.md)
 
@@ -1758,11 +2206,29 @@
 
 [Artigo 861.º](anexo-codigo-administrativo/artigo-0861.md)
 
+### Capítulo IV — Direito subsidiário
+
 [Artigo 862.º](anexo-codigo-administrativo/artigo-0862.md)
+
+[Assinatura](anexo-codigo-administrativo/assinatura.md)
+
+[Anexo TABELA A — Ordenados e quadros](anexo-tabela-a/anexo.md)
+
+[Anexo TABELA B — Taxas](anexo-tabela-b/anexo.md)
+
+[Anexo TABELA C — Serviços de incêndios](anexo-tabela-c/anexo.md)
+
+## Anexo — Estatuto dos distritos autónomos das ilhas adjacentes
+
+## Título I — Da divisão do território
 
 [Artigo 1.º](anexo-3/artigo-0001.md)
 
 [Artigo 2.º](anexo-3/artigo-0002.md)
+
+## Título II — Dos distritos autónomos
+
+### Capítulo I — Dos órgãos da administração distrital
 
 [Artigo 3.º](anexo-3/artigo-0003.md)
 
@@ -1773,6 +2239,10 @@
 [Artigo 6.º](anexo-3/artigo-0006.md)
 
 [Artigo 7.º](anexo-3/artigo-0007.md)
+
+### Capítulo II — Da junta geral
+
+#### Secção I — Composição, constituïção, sessões e reüniões
 
 [Artigo 8.º](anexo-3/artigo-0008.md)
 
@@ -1787,6 +2257,8 @@
 [Artigo 13.º](anexo-3/artigo-0013.md)
 
 [Artigo 14.º](anexo-3/artigo-0014.md)
+
+#### Secção II — Atribuïções e competência
 
 [Artigo 15.º](anexo-3/artigo-0015.md)
 
@@ -1816,6 +2288,10 @@
 
 [Artigo 28.º](anexo-3/artigo-0028.md)
 
+### Capítulo III — Da comissão executiva
+
+#### Secção I — Composição, atribuïções e funcionamento
+
 [Artigo 29.º](anexo-3/artigo-0029.md)
 
 [Artigo 30.º](anexo-3/artigo-0030.md)
@@ -1830,6 +2306,8 @@
 
 [Artigo 35.º](anexo-3/artigo-0035.md)
 
+#### Secção II — Competência
+
 [Artigo 36.º](anexo-3/artigo-0036.md)
 
 [Artigo 37.º](anexo-3/artigo-0037.md)
@@ -1837,6 +2315,10 @@
 [Artigo 38.º](anexo-3/artigo-0038.md)
 
 [Artigo 39.º](anexo-3/artigo-0039.md)
+
+### Capítulo IV — Dos serviços distritais
+
+#### Secção I — Secretaria
 
 [Artigo 40.º](anexo-3/artigo-0040.md)
 
@@ -1846,11 +2328,15 @@
 
 [Artigo 43.º](anexo-3/artigo-0043.md)
 
+#### Secção II — Tesouraria
+
 [Artigo 44.º](anexo-3/artigo-0044.md)
 
 [Artigo 45.º](anexo-3/artigo-0045.md)
 
 [Artigo 46.º](anexo-3/artigo-0046.md)
+
+#### Secção III — Serviços agrícolas
 
 [Artigo 47.º](anexo-3/artigo-0047.md)
 
@@ -1864,11 +2350,15 @@
 
 [Artigo 52.º](anexo-3/artigo-0052.md)
 
+#### Secção IV — Serviços pecuários
+
 [Artigo 53.º](anexo-3/artigo-0053.md)
 
 [Artigo 54.º](anexo-3/artigo-0054.md)
 
 [Artigo 55.º](anexo-3/artigo-0055.md)
+
+#### Secção V — Serviços de saúde
 
 [Artigo 56.º](anexo-3/artigo-0056.md)
 
@@ -1877,6 +2367,8 @@
 [Artigo 58.º](anexo-3/artigo-0058.md)
 
 [Artigo 59.º](anexo-3/artigo-0059.md)
+
+#### Secção VI — Serviços de obras públicas
 
 [Artigo 60.º](anexo-3/artigo-0060.md)
 
@@ -1890,6 +2382,8 @@
 
 [Artigo 65.º](anexo-3/artigo-0065.md)
 
+#### Secção VII — Serviços industriais e eléctricos
+
 [Artigo 66.º](anexo-3/artigo-0066.md)
 
 [Artigo 67.º](anexo-3/artigo-0067.md)
@@ -1898,17 +2392,23 @@
 
 [Artigo 69.º](anexo-3/artigo-0069.md)
 
+#### Secção VIII — Serviços de viação
+
 [Artigo 70.º](anexo-3/artigo-0070.md)
 
 [Artigo 71.º](anexo-3/artigo-0071.md)
 
 [Artigo 72.º](anexo-3/artigo-0072.md)
 
+#### Secção IX — Laboratório distrital
+
 [Artigo 73.º](anexo-3/artigo-0073.md)
 
 [Artigo 74.º](anexo-3/artigo-0074.md)
 
 [Artigo 75.º](anexo-3/artigo-0075.md)
+
+### Capítulo V — Dos funcionários e assalariados distritais
 
 [Artigo 76.º](anexo-3/artigo-0076.md)
 
@@ -1923,6 +2423,10 @@
 [Artigo 81.º](anexo-3/artigo-0081.md)
 
 [Artigo 82.º](anexo-3/artigo-0082.md)
+
+## Título III — Das finanças distritais
+
+### Capítulo I — Da receita e despesa, orçamento e contabilidade
 
 [Artigo 83.º](anexo-3/artigo-0083.md)
 
@@ -1942,6 +2446,8 @@
 
 [Artigo 91.º](anexo-3/artigo-0091.md)
 
+### Capítulo II — Da comissão distrital de contas
+
 [Artigo 92.º](anexo-3/artigo-0092.md)
 
 [Artigo 93.º](anexo-3/artigo-0093.md)
@@ -1954,6 +2460,10 @@
 
 [Artigo 97.º](anexo-3/artigo-0097.md)
 
+## Título IV — Dos governadores dos distritos autónomos
+
+### Capítulo ÚNICO — Designação e competência
+
 [Artigo 98.º](anexo-3/artigo-0098.md)
 
 [Artigo 99.º](anexo-3/artigo-0099.md)
@@ -1961,6 +2471,12 @@
 [Artigo 100.º](anexo-3/artigo-0100.md)
 
 [Artigo 101.º](anexo-3/artigo-0101.md)
+
+## Título V — Dos concelhos e freguesias
+
+### Capítulo I — Dos concelhos
+
+#### Secção I — Disposições gerais
 
 [Artigo 102.º](anexo-3/artigo-0102.md)
 
@@ -1982,6 +2498,8 @@
 
 [Artigo 111.º](anexo-3/artigo-0111.md)
 
+#### Secção II — Disposições especiais para as ilhas de Pôrto Santo e do Corvo
+
 [Artigo 112.º](anexo-3/artigo-0112.md)
 
 [Artigo 113.º](anexo-3/artigo-0113.md)
@@ -1998,17 +2516,25 @@
 
 [Artigo 119.º](anexo-3/artigo-0119.md)
 
+### Capítulo II — Das freguesias
+
+#### Secção I — Freguesias do Arquipélago dos Açôres
+
 [Artigo 120.º](anexo-3/artigo-0120.md)
 
 [Artigo 121.º](anexo-3/artigo-0121.md)
 
 [Artigo 122.º](anexo-3/artigo-0122.md)
 
+#### Secção II — Freguesias do Arquipélago da Madeira
+
 [Artigo 123.º](anexo-3/artigo-0123.md)
 
 [Artigo 124.º](anexo-3/artigo-0124.md)
 
 [Artigo 125.º](anexo-3/artigo-0125.md)
+
+## Título VI — Disposições finais e transitórias
 
 [Artigo 126.º](anexo-3/artigo-0126.md)
 
@@ -2023,3 +2549,5 @@
 [Artigo 131.º](anexo-3/artigo-0131.md)
 
 [Artigo 132.º](anexo-3/artigo-0132.md)
+
+[Assinatura](anexo-3/assinatura.md)

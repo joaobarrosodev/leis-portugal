@@ -1,7 +1,9 @@
 ###### Artigo 119.º
 
-As câmaras municipais e as juntas de turismo submeterão à aprovação do Secretariado da Propaganda Nacional até 30 de Novembro de cada ano, o plano anual da sua actividade turística.
+As câmaras municipais e as juntas de turismo submeterão à aprovação dos serviços centrais de turismo, até 15 de Outubro de cada ano, o plano anual da sua actividade turística, ao qual será junto projecto do respectivo orçamento.
 
 § 1.º Os planos das juntas de turismo serão remetidos por intermédio do presidente da câmara e acompanhados de informação dêste.
 
-§ 2.º Quando o Secretariado da Propaganda Nacional não se pronuncie até 15 de Dezembro seguinte, sôbre o plano apresentado dentro do prazo fixado neste artigo considerar-se-á o plano aprovado.
+§ 2.º Consideram-se aprovados os planos de actividade sempre que os serviços centrais de turismo sobre eles se não pronunciarem dentro dos quarenta e cinco dias seguintes ao da sua apresentação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 41214 - Diário do Governo n.º 174/1957, Série I de 1957-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41214-1957-280000)

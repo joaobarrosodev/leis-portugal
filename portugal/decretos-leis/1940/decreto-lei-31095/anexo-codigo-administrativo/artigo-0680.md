@@ -18,10 +18,12 @@ Os corpos administrativos podem elaborar, no decurso do ano económico, orçamen
 
 5.º O saldo em dinheiro apurado na conta de gerência anterior.
 
-§ 4.º As receitas a que se referem os n.os 2.º e 3.º do parágrafo anterior, quando se verifique que a cobrança das receitas, excluídas as provenientes de reembolsos e reposições, das consignadas e das extraordinárias, não atinge a importância da sua previsão no orçamento ordinário, só podem servir de base à elaboração de orçamentos suplementares na parte necessária para cobrir as diferenças previstas até ao fim do ano económico.
+§ 4.º As receitas a que se referem os n.os 2.º e 3.º do parágrafo anterior, quando se verifique que a cobrança das receitas, excluídas as provenientes de reembolsos e reposições, das consignadas e das extraordinárias, não atinge a importância da sua previsão no orçamento ordinário, não podem servir de base à elaboração de orçamentos suplementares na parte necessária para cobrir as diferenças previstas até ao fim do ano económico.
 
 § 5.º O saldo em dinheiro apurado na gerência anterior não pode ser utilizado para ocorrer a outras despesas emquanto não estiverem previstas as verbas necessárias para pagamento dos encargos, assumidos, vencidos e não pagos em conta do ano anterior.
 
 § 6.º As despesas a fazer pelas verbas do capítulo «Pagamentos a diversas entidades por consignação de receitas» consideram-se autorizadas, independentemente de orçamento suplementar, até à concorrência das importâncias cobradas pelas correspondentes verbas do capítulo «Consignação de receitas» do orçamento ordinário das receitas.
 
 § 7.º De igual modo, podem ser autorizadas, independentemente de inscrição em orçamento suplementar, as despesas do reembôlso das importâncias pagas por títulos de anulação nas tesourarias da Fazenda Pública e resultantes do pagamento da percentagem devida ao Estado pelo lançamento e cobrança de receitas das autarquias locais feita pelas secções de finanças, bem como do adicional para o Fundo de cadastro, sempre que a previsão orçamental da despesa seja excedida em virtude de se cobrarem receitas superiores às previstas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42536 - Diário do Governo n.º 223/1959, Série I de 1959-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42536-1959-429818)

@@ -1,5 +1,5 @@
 ###### Artigo 121.º
 
-As receitas especiais das zonas de turismo ficam consignadas às respectivas despesas, devendo umas e outras ser anualmente avaliadas pelas câmaras ou juntas de turismo, conforme os casos, em orçamento separado, que será anexado ao orçamento municipal.
+§ único. Os serviços centrais de turismo têm competência para transmitir instruções sobre a organização dos orçamentos das zonas de turismo.
 
-§ único. O Secretariado da Propaganda Nacional tem competência para transmitir instruções sobre a organização dos orçamentos das zonas de turismo.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 41214 - Diário do Governo n.º 174/1957, Série I de 1957-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41214-1957-280000)

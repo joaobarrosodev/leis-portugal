@@ -16,6 +16,8 @@ Os impostos indirectos consistem em determinadas taxas lançadas sôbre os gados
 
 5.º As máquinas agrícolas ou destinadas à indústria;
 
-6.º Os automóveis e seus acessórios, a gasolina, o petróleo e os óleos minerais;
+6.º Os automóveis e seus acessórios, a gasolina e os óleos minerais.
 
 7.º As águas mínero-medicinais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31386 - Diário do Govêrno n.º 161/1941, Série I de 1941-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31386-1941-330634)
