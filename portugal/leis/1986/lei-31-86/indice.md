@@ -26,9 +26,9 @@
 
 [Artigo 10.º — (Impedimentos e recusas)](artigo-0010.md)
 
-[Artigo 11.º — (Constituição tribunal)](artigo-0011.md)
+[Artigo 11.º — Constituição do tribunal](artigo-0011.md)
 
-[Artigo 12.º — (Nomeação de árbitros e determinação do objecto do litígio pelo tribunal judicial)](artigo-0012.md)
+[Artigo 12.º — Nomeação de árbitros pelo presidente do tribunal da relação](artigo-0012.md)
 
 [Artigo 13.º — (Substituição dos árbitros)](artigo-0013.md)
 
@@ -97,3 +97,5 @@
 [Artigo 39.º — (Direito revogado)](artigo-0039.md)
 
 [Artigo 40.º — (Entrada em vigor)](artigo-0040.md)
+
+[Assinatura](assinatura.md)
