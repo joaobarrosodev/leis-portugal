@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1960-12-30 | Decreto-Lei n.º 43457 |
+| 1961-12-27 | leis-portugal (ato por identificar) |
