@@ -16,12 +16,14 @@ f) Alteração substancial dos factos: aquela que tiver por efeito a imputação
 
 g) Relatório social: documento elaborado por serviços de reinserção social, com competência de apoio técnico aos tribunais na aplicação e na execução de sanções criminais, que tem por objectivo auxiliar o tribunal ou o juiz no conhecimento da personalidade do arguido, e eventualmente também da vítima, incluída a sua inserção familiar e sócio-profissional;
 
-h) Unidade de conta processual penal (UC): quantia em dinheiro equivalente a um quarto do salário mínimo nacional mais elevado, garantido no momento da aplicação da sanção, arredondado, quando necessário, para a centena de escudos imediatamente superior.
+h) (Revogada).
 
 2 - Para efeitos do disposto no presente Código, apenas podem considerar-se como casos de terrorismo, criminalidade violenta ou altamente organizada as condutas que:
 
 a) Integrarem os crimes previstos nos artigos 287.º, 288.º ou 289.º do Código Penal; ou
 
 b) Dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a cinco anos.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 212/89 - Diário da República n.º 148/1989, Série I de 1989-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-1989-620954), em vigor a partir de 1989-06-12
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 75/1987, 1º Suplemento, Série I de 1987-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-523426), em vigor a partir de 1987-02-17
