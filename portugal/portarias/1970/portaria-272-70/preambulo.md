@@ -40,7 +40,9 @@ V
 
 VI
 
-O estatuto da Caixa de Previdência e Abono de Família dos Empregados Bancários deverá entrar em vigor até ao dia 1 de Março de 1971.
+O estatuto da Caixa de Previdência e Abono de Família dos Empregados Bancários deverá entrar em vigor até ao dia 1 de Julho de 1971.
+
+> Alterado pelo/a [Portaria n.º 107/71](https://diariodarepublica.pt/dr/detalhe/portaria/107-1971-446897), publicado em 1971-02-23.
 
 VII
 
