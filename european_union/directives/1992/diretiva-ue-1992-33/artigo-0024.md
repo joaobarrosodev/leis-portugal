@@ -1,4 +1,4 @@
-###### Artigo 24o.
+###### Artigo 24.º
 
 1. Os Estados-membros velarão por que o material de propagação e plantação de produtos hortícolas produzido no seu território e destinado à comercialização satisfaça as exigências previstas na presente directiva.
 

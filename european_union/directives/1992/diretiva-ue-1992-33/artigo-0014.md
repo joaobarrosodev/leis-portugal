@@ -1,4 +1,4 @@
-###### Artigo 14o.
+###### Artigo 14.º
 
 1. Os materiais de propagação e plantação de produtos hortícolas que satisfaçam as exigências e condições previstas na presente directiva não serão sujeitos a quaisquer restrições à comercialização no que se refere a fornecedor, estado fitossanitário, meio de cultura e condições de inspecção para além das previstas na presente directiva.
 

@@ -1,26 +1,26 @@
-**Directiva 92/33/CEE do Conselho, de 28 de Abril de 1992, relativa à comercialização de material de propagação e plantação de produtos hortícolas, com excepção das sementes** *Jornal Oficial nº L 157 de 10/06/1992 p. 0001 - 0009 Edição especial finlandesa: Capítulo 3 Fascículo 42 p. 0107 Edição especial sueca: Capítulo 3 Fascículo 42 p. 0107*
+de 28 de Abril de 1992
 
-DIRECTIVA 92/33/CEE DO CONSELHO de 28 de Abril de 1992 relativa à comercialização de material de propagação e plantação de produtos hortícolas, com excepção das sementes
+relativa à comercialização de material de propagação e plantação de produtos hortícolas, com excepção das sementes
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43o.,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/38055dbe-c8fd-4b37-8b05-f25e4affee2d.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/38055dbe-c8fd-4b37-8b05-f25e4affee2d.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/38055dbe-c8fd-4b37-8b05-f25e4affee2d.0017.03/DOC_1#E0003)),
 
 Considerando que a produção de produtos hortícolas ocupa um lugar importante na agricultura da Comunidade;
 
-Considerando que a obtenção de resultados satisfatórios na cultura de produtos hortícolas depende em larga medida da qualidade e estado fitossanitário não apenas das sementes já objecto da Directiva 70/458/CEE do Conselho, de 29 de Setembro de 1970, relativa à comercialização de sementes de produtos hortícolas (4), mas também desses produtos e dos materiais de propagação utilizados; que, consequentemente, determinados Estados-membros estabeleceram regras destinadas a garantir a qualidade e o bom estado fitossanitário do material de propagação e plantação de produtos hortícolas colocado no mercado;
+Considerando que a obtenção de resultados satisfatórios na cultura de produtos hortícolas depende em larga medida da qualidade e estado fitossanitário não apenas das sementes já objecto da Directiva 70/458/CEE do Conselho, de 29 de Setembro de 1970, relativa à comercialização de sementes de produtos hortícolas ([^4^](http://publications.europa.eu/resource/cellar/38055dbe-c8fd-4b37-8b05-f25e4affee2d.0017.03/DOC_1#E0004)), mas também desses produtos e dos materiais de propagação utilizados; que, consequentemente, determinados Estados-membros estabeleceram regras destinadas a garantir a qualidade e o bom estado fitossanitário do material de propagação e plantação de produtos hortícolas colocado no mercado;
 
 Considerando que as diferenças no tratamento dispensado aos materiais de propação e plantação nos vários Estados-membros podem criar entraves ao comércio e dessa forma impedir a livre circulação desses produtos na Comunidade; que, tendo em vista a realização do mercado interno, os referidos entraves devem ser eliminados através da adopção de disposições comunitárias que substituam as disposições nacionais;
 
 Considerando que o estabelecimento de condições harmonizadas a nível comunitário irá garantir que, em toda a Comunidade, os compradores recebam materiais de propagação e plantação em bom estado fitossanitário e de boa qualidade;
 
-Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa às medidas de protecção contra a introdução nos Estados-membros de organismos prejudiciais às plantas ou produtos vegetais (5);
+Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes à Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa às medidas de protecção contra a introdução nos Estados-membros de organismos prejudiciais às plantas ou produtos vegetais ([^5^](http://publications.europa.eu/resource/cellar/38055dbe-c8fd-4b37-8b05-f25e4affee2d.0017.03/DOC_1#E0005));
 
 Considerando que, sem prejuízo das disposições fitossanitárias contidas na Directiva 77/93/CEE, não é conveniente aplicar as citadas normas comunitárias relativas à comercialização de material de propagação e plantação quando se provar que esses materiais e plantas se destinam à exportação para países terceiros, uma vez que as disposições em vigor nesses países podem ser diferentes das previstas na presente directiva;
 

@@ -1,0 +1,7 @@
+###### Artigo 19.º
+
+1. Se, por ocasião da fiscalização e dos controlos previstos no n.º 4 do artigo 6.º, da inspecção oficial prevista no artigo 17.º ou dos ensaios previstos no artigo 20.º, se verificar que o material de propagação ou plantação de produtos hortícolas não respeita as exigências da presente directiva, o organismo oficial responsável do Estado-membro envolvido tomará as medidas adequadas para garantir a sua conformidade com o disposto na presente directiva ou, caso tal não seja possível, para proibir a comercialização desse material de propagação ou plantação na Comunidade.
+
+2. Caso se verifique que o material de propagação ou plantação de produtos hortícolas comercializado por um determinado fornecedor não respeita as exigências e condições previstas na presente directiva, o Estado-membro em causa deverá assegurar que sejam tomadas medidas adequadas contra esse fornecedor. Caso o fornecedor seja proibido de comercializar material de propagação e plantação de produtos hortícolas, o Estado-membro notificará desse facto a Comissão e os organismos nacionais competentes dos Estados-membros.
+
+3. As medidas adoptadas ao abrigo do n.º 2 serão revogadas logo que se verifique, com suficiente rigor, que o material de propagação ou plantação de produtos hortícolas destinado a ser comercializado pelo referido fornecedor passou a respeitar as exigências e condições da presente directiva.
