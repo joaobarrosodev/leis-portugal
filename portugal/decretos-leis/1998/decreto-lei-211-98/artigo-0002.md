@@ -12,6 +12,6 @@ d) Prestação de serviços de consultoria de empresas, aos accionistas benefici
 
 2 - Para além dos valores mobiliários emitidos pelos accionistas beneficiários, as sociedades de garantia mútua podem participar na colocação de valores mobiliários que, nos termos das respectivas condições de emissão, confiram direito à subscrição, sejam convertíveis ou permutáveis por acções representativas do capital social de accionistas beneficiários.
 
-3 - As sociedades de garantia mútua não podem tomar firme, total ou parcialmente, colocações de valores mobiliários em que participem, só podendo adquirir para carteira própria os valores mobiliários referidos na alínea a) do n.º 1 do artigo 292.º e no n.º 1 do artigo 294.º, ambos do Código do Mercado de Valores Mobiliários, e, de acordo com as regras que venham a ser estabelecidas pelo Banco de Portugal, outros que este autorize.
+3 - As sociedades de garantia mútua não podem tomar firme, total ou parcialmente, colocações de valores mobiliários em que participem, só podendo adquirir para carteira própria os valores mobiliários referidos no n.º 5 do artigo 229.º do Código dos Valores Mobiliários e, de acordo com as regras que venham a ser estabelecidas pelo Banco de Portugal, outros que este autorize.
 
-4 - As sociedades de garantia mútua só podem realizar operações e prestar serviços em benefício de accionistas beneficiários, para o desenvolvimento das respectivas actividades económicas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 19/2001 - Diário da República n.º 25/2001, Série I-A de 2001-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2001-315158), em vigor a partir de 2001-01-31

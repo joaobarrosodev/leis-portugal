@@ -49,3 +49,5 @@
 [Artigo 19.º — Início de funcionamento do sistema de caucionamento mútuo](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)
