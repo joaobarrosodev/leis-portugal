@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Igreja Nova e Cheleiros, município de Mafra, com uma área de 1890 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Igreja Nova e Cheleiros, município de Mafra, com a área de 1495,8154 ha.
+
+> Alterado pelo/a [Portaria n.º 1137/97](https://diariodarepublica.pt/dr/detalhe/portaria/1137-1997-685026), publicado em 1997-11-07.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 1137/97](https://diariodarepublica.pt/dr/detalhe/portaria/1137-1997-685026), publicado em 1997-11-07.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, à Associação de Caçadores de Igreja Nova e Cheleiros (registo no Instituto Florestal n.º 3.1253.92), com sede em Igreja Nova, Mafra, a zona de caça associativa de Igreja Nova e Cheleiros, zona A (processo n.º 1416 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 14 de Julho de 1993.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1993/07/164b01/00090009.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/11/258b00/61176118.pdf)
