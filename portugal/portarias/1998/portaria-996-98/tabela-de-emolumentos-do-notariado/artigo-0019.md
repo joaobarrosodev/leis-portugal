@@ -27,3 +27,7 @@ e) A outorga de poderes de representação ou o seu substabelecimento por marido
 f) As diversas garantias de terceiros a obrigações entre os mesmos sujeitos prestadas no título em que estas são constituídas, sem prejuízo do disposto na alínea c) do número anterior;
 
 g) As diversas garantias a obrigações entre os mesmos sujeitos em título posterior àquele em que estas foram constituídas.
+
+5 - O disposto nos números anteriores é igualmente aplicável aos instrumentos avulsos que contenham mais de um acto.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 684/99 - Diário da República n.º 197/1999, Série I-B de 1999-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/684-1999-433812), em vigor a partir de 1999-08-25

@@ -18,7 +18,7 @@ c) Nas de reforço de hipoteca;
 
 3) Em 20%:
 
-a) Nas de modificação parcial de pacto social que não envolvam aumento ou redução do capital social;
+a) Nas de modificação parcial do pacto social, desde que não envolvam aumento de capital apenas com alteração da cláusula directamente determinada pelo aumento, nem redução de capital;
 
 b) Nas de quitação de dívida;
 
@@ -27,3 +27,5 @@ c) Nas de distrate, resolução ou revogação de actos notariais;
 d) Nas de transformação ou de modificação de estabelecimento individual de responsabilidade limitada em sociedade unipessoal por quotas, a todo o tempo, ou de uma sociedade por quotas em sociedade unipessoal por quotas, no caso previsto no n.º 2 do artigo 270.º-A do Código das Sociedades Comerciais, neste caso durante os 12 meses seguintes à data da concentração das quotas;
 
 4) As reduções emolumentares previstas nos números anteriores são igualmente aplicáveis aos instrumentos públicos avulsos, sempre que estes sejam lavrados em substituição de escritura.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 684/99 - Diário da República n.º 197/1999, Série I-B de 1999-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/684-1999-433812), em vigor a partir de 1999-08-25

@@ -4,6 +4,8 @@
 
 b) Acresce, por cada acto de registo além do primeiro - 250$00.
 
-2 - O emolumento previsto no número anterior tem a natureza e segue o regime dos emolumentos pessoais.
+2 - O emolumento previsto no número anterior tem a natureza e segue o regime dos emolumentos pessoais, estando sujeito às regras de distribuição previstas na alínea b) do n.º 2 do artigo 20.º
 
 3 - Ao emolumento previsto no n.º 1 acrescem as despesas de correio.
+
+> Alterado pelo/a 2.º do/a [Portaria n.º 684/99 - Diário da República n.º 197/1999, Série I-B de 1999-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/684-1999-433812), em vigor a partir de 1999-08-25

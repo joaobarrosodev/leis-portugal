@@ -13,3 +13,7 @@ b) De 200000$00 a 1000000$00 - 5$00;
 c) De 1000000$00 a 10000000$00 - 4$00;
 
 d) Acima de 10000000$00, sobre o excedente - 3$00.
+
+4 - Por cada registo efectuado por simples depósito de documentos é devido o emolumento previsto no n.º 2.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 684/99 - Diário da República n.º 197/1999, Série I-B de 1999-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/684-1999-433812), em vigor a partir de 1999-08-25
