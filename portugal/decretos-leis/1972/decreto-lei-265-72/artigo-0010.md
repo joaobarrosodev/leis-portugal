@@ -192,6 +192,8 @@ b) Observar, no caso de ocupação abusiva de terrenos dominiais, o disposto na 
 
 4. O disposto nas subalíneas 1) e 2) da alínea ii) do n.º 1 só é aplicável quando disposições legais atribuam tal competência às capitanias dos portos.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 44/2002 - Diário da República n.º 52/2002, Série I-A de 2002-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), em vigor a partir de 2002-04-01
+
 > Alterado pelo/a Artigo 16.º do/a [Lei n.º 35/86 - Diário da República n.º 203/1986, Série I de 1986-09-04](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), em vigor a partir de 1986-12-03
 
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29

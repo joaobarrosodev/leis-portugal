@@ -36,4 +36,6 @@ p) Organizar, em conformidade com a lei e ordens superiores, e enviar à capitan
 
 2) Mapas, relações, requisições e mais documentos relativos ao serviço a seu cargo.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 44/2002 - Diário da República n.º 52/2002, Série I-A de 2002-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), em vigor a partir de 2002-04-01
+
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 214/1972, Série I de 1972-09-13](https://diariodarepublica.pt/dr/detalhe/rectificacao/1972-688993), produz efeitos a partir de 1972-10-29
