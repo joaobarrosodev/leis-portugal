@@ -1,6 +1,6 @@
-### CAPÍTULO III — Órgãos sociais
+###### Artigo 5.º
 
-Art. 5.º - 1 - São órgãos da sociedade a assembleia geral, o conselho de administração e o conselho fiscal.
+1 - São órgãos da sociedade a assembleia geral, o conselho de administração e o conselho fiscal.
 
 2 - Os membros dos órgãos sociais são eleitos em assembleia geral, tendo os respectivos mandatos a duração de três anos, renováveis por igual período.
 

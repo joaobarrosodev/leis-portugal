@@ -1,6 +1,6 @@
-### CAPÍTULO IV — Aplicação dos resultados
+###### Artigo 16.º
 
-Art. 16.º Os lucros do exercício, devidamente aprovados, terão a seguinte aplicação:
+Os lucros do exercício, devidamente aprovados, terão a seguinte aplicação:
 
 a) Constituição da reserva legal nos termos da lei e a sua eventual reintegração até atingir o montante exigível;
 

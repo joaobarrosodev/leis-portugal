@@ -1,6 +1,6 @@
-### CAPÍTULO II — Capital social, acções e obrigações
+###### Artigo 4.º
 
-Art. 4.º - 1 - O capital social é de 1 milhão de contos e encontra-se integralmente realizado.
+1 - O capital social é de 1 milhão de contos e encontra-se integralmente realizado.
 
 2 - O capital social é dividido em acções com o valor nominal de 1000$00 cada uma.
 
