@@ -4,4 +4,6 @@
 
 2 - Para o efeito do disposto no número anterior, consideram-se artesãos os que utilizem fundamentalmente a criatividade e a perícia manual no processo produtivo.
 
-3 - A utilização de forma cooperativa não isenta da obrigatoriedade da conformidade do exercício da sua actividade com a lei, de obtenção de autorizações e licenças e de outras formalidades exigíveis nos termos legais, devendo as entidades de quem dependam as referidas autorizações e licenças ter em conta a especial natureza e função social das cooperativas.
+3 - A utilização de forma cooperativa não isenta da obrigatoriedade da conformidade do exercício da sua actividade com a lei, da obtenção de autorizações e licenças e de outras formalidades exigíveis nos termos legais, devendo as entidades de quem dependam as referidas autorizações e licenças ter em conta a especial natureza e função social das cooperativas.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 283/1981, Série I de 1981-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao/1981-567413), em vigor a partir de 1981-12-10

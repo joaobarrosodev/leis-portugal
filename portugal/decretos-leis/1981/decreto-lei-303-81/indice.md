@@ -19,3 +19,5 @@
 [Artigo 8.º — (Início de actividade)](artigo-0008.md)
 
 [Artigo 9.º — (Adaptação das entradas mínimas de capital)](artigo-0009.md)
+
+[Assinatura](assinatura.md)

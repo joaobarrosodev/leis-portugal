@@ -4,4 +4,6 @@
 
 2 - A admissão não poderá, em caso algum, ser recusada com base em qualquer dos fundamentos enunciados no número anterior, às pessoas que, em regime de contrato de trabalho, desenvolvam a sua actividade há mais de 2 anos ao serviço da cooperativa.
 
-3 - A admissão também não poderá ser recusada às pessoas que, embora não sendo artesãos em regime de contrato de trabalho, desenvolvam há mais de 1 ano a sua actividade ao serviço da cooperativa, podendo os estatutos prever, quanto a estas, a sua inelegibilidade para os órgãos sociais.
+3 - A admissão também não poderá ser recusada às pessoas que, embora não sendo artesãos, em regime de contrato de trabalho, desenvolvam há mais de 1 ano a sua actividade ao serviço da cooperativa, podendo os estatutos prever, quanto a estas, a sua inelegibilidade para os órgãos sociais.
+
+> Rectificado pelo/a [Declaração - Diário da República n.º 283/1981, Série I de 1981-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao/1981-567413), em vigor a partir de 1981-12-10
