@@ -6,7 +6,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Sabacheira, município de Tomar, com uma área de 1900 ha.
+1.º - 1 - Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Sabacheira, município de Tomar, com uma área de 1861,3440 ha.
+
+2 - Exceptuam-se os prédios delimitados na planta, que substitui a anexa à [Portaria n.º 569-G/96](https://diariodarepublica.pt/dr/detalhe/portaria/569-g-1996-534407), os quais constituem enclaves e correspondem aos identificados na lista apensa ao presente diploma e aos já identificados na lista apensa à portaria acima referida.
+
+> Alterado pelo/a [Portaria n.º 693-F/96](https://diariodarepublica.pt/dr/detalhe/portaria/693-f-1996-469245), publicado em 1996-11-27.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Grupo Desportivo Recreativo e de Caça da Sabacheira (Serra) (registo no Instituto Florestal n.º 3.845.91), com sede na Serra de Cima, Sabacheira, Tomar, a zona de caça associativa de Sabacheira (Serra) (processo n.º 1599 do Instituto Florestal).
 
@@ -30,4 +34,4 @@ Assinada em 30 de Junho de 1994.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1994/07/159b00/37133713.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1996/11/275b01/00040004.pdf)
