@@ -10,13 +10,11 @@ Apresentação das candidaturas
 
 14.º
 
-Prazos
+Confirmação ou rectificação das declarações
 
-1 - A apresentação de candidaturas é efectuada durante o mês de Janeiro de cada ano.
+Em cada um dos anos seguintes ao da formalização da candidatura, o beneficiário deve confirmar ou rectificar as declarações constantes do formulário de inscrição.
 
-2 - As candidaturas apresentadas serão objecto de análise e decisão até 30 de Março de cada ano.
-
-3 - Em cada um dos quatro anos seguintes ao da formalização da candidatura, o beneficiário deve confirmar ou rectificar as declarações constantes do formulário de inscrição durante os meses de Fevereiro e Março, devendo a respectiva decisão ter lugar até 30 de Maio.
+> Alterado pelo/a [Portaria n.º 108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/108-2000-413396), publicado em 2000-02-25.
 
 15.º
 
