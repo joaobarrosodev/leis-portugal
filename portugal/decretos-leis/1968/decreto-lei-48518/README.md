@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-08-06 | Decreto-Lei n.º 48518 |
+| 1985-05-07 | leis-portugal (ato por identificar) |
