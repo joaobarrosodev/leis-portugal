@@ -166,6 +166,8 @@
 
 [Artigo 59.º — Cessação de funções](artigo-0059.md)
 
+[Artigo 59.º-A — Membros dos órgãos de gestão da Escola Superior de Enfermagem](artigo-0059-a.md)
+
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
 
 [ANEXO I](anexo-i/anexo.md)
