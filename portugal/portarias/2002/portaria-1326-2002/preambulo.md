@@ -12,13 +12,15 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
-a) 25%, relativamente aos caçadores referidos na alínea a) do citado artigo 16.º;
+a) 55% relativamente aos caçadores referidos na alínea a) do citado artigo 16.º;
 
-b) 25%, relativamente aos caçadores referidos na alínea b) do citado artigo 16.º;
+b) 25% relativamente aos caçadores referidos na alínea b) do citado artigo 16.º;
 
-c) 15%, relativamente aos caçadores referidos na alínea c) do citado artigo 16.º;
+c) 15% relativamente aos caçadores referidos na alínea c) do citado artigo 16.º;
 
-d) 5%, aos demais caçadores conforme é referido na alínea d) do citado artigo 16.º
+d) 5% aos demais caçadores, conforme é referido na alínea d) do citado artigo 16.º
+
+> Alterado pelo/a [Portaria n.º 1486/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1486-2002-447912), publicado em 2002-11-26.
 
 4.º As regras de funcionamento da zona de caça municipal não constantes desta portaria serão divulgadas pela entidade gestora nos locais do costume e, pelo menos, num jornal de expansão nacional.
 
