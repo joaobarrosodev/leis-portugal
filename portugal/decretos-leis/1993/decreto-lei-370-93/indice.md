@@ -17,3 +17,5 @@
 [Artigo 7.º — Destino do montante das coimas](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)

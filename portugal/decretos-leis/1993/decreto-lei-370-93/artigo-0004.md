@@ -1,7 +1,5 @@
 ###### Artigo 4.º — Recusa de venda de bens ou de prestações de serviços
 
-1 - É proibido recusar a venda de bens ou a prestação de serviços, segundo os usos normais da respectiva actividade ou de acordo com as disposições legais ou regulamentares aplicáveis, ainda que se trate de bens ou de serviços não essenciais e que da recusa não resulte prejuízo para o regular abastecimento do mercado.
-
 2 - É equiparada à recusa de venda a subordinação da venda de um bem ou da prestação de um serviço à aquisição de outro bem ou serviço.
 
 3 - São consideradas causas justificativas de recusa:
@@ -20,4 +18,6 @@ f) A existência de débitos vencidos e não liquidados referentes a forneciment
 
 g) A ocorrência de qualquer outra circunstância inerente às condições concretas da transacção que, segundo os usos normais da respectiva actividade, tornaria a venda do bem ou a prestação do serviço anormalmente prejudicial para o vendedor.
 
-4 - Incumbe ao vendedor a prova das causas justificativas a que se refere o número anterior.
+4 - Incumbe ao vendedor a prova das causas justificativas a que se refere o número anterior.1 - É proibido a um agente económico recusar a venda de bens ou a prestação de serviços a outro agente económico, segundo os usos normais da respectiva actividade ou de acordo com as disposições legais ou regulamentares aplicáveis, ainda que se trate de bens ou de serviços não essenciais e que da recusa não resulte prejuízo para o regular abastecimento do mercado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 140/98 - Diário da República n.º 113/1998, Série I-A de 1998-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1998-521596), em vigor a partir de 1998-07-01
