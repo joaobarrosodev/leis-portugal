@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-09-01 | Decreto-Lei n.º 344-B/82 |
+| 1992-02-10 | leis-portugal (ato por identificar) |
