@@ -12,8 +12,10 @@ c) Propor medidas tendo em vista a prevenção e o combate à dopagem, à violê
 
 d) Propor e pronunciar-se sobre a adopção de normas de segurança e de qualidade das infra-estruturas desportivas, no âmbito dos procedimentos de construção e de licenciamento de empreendimentos desportivos;
 
-e) Assegurar, no domínio do desporto, as relações com as organizações internacionais competentes e com a União Europeia, com excepção das matérias que se relacionem com a área da formação no desporto;
+e) Assegurar, no domínio do desporto, as relações com organizações internacionais competentes e com a União Europeia, com excepção das matérias que se relacionam com as áreas da cooperação e formação no desporto, sem prejuízo das atribuições próprias do Ministério dos Negócios Estrangeiros;
 
 f) Exercer outras atribuições previstas no diploma que aprove a respectiva orgânica.
 
 3 - O IDP é dirigido por um presidente, coadjuvado por dois vice-presidentes, equiparados, para todos os efeitos legais, respectivamente, a director-geral e a subdirector-geral.
+
+> Alterado pelo/a [Decreto-Lei n.º 79/2002 - Diário da República n.º 72/2002, Série I-A de 2002-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2002-300611), em vigor a partir de 2002-03-31

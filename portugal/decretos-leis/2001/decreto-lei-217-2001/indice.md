@@ -66,4 +66,6 @@
 
 [Artigo 32.º — Legislação orgânica complementar](artigo-0032.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (mapa a que se refere o artigo 20.º, n.º 1)](anexo/anexo.md)

@@ -14,8 +14,10 @@ d) Promover a realização de cursos, colóquios, conferências e seminários no
 
 e) Conceber, produzir e difundir informação relativa ao sistema desportivo, designadamente no que respeita a materiais auxiliares de ensino, apoio à formação contínua e difusão de estudos;
 
-f) Assegurar, no domínio da formação no desporto, as relações com as organizações internacionais competentes e com a União Europeia;
+f) Assegurar, nos domínios da cooperação e formação no desporto, as relações com a União Europeia, com as organizações internacionais competentes e com outros países, sem prejuízo das atribuições próprias do Ministério dos Negócios Estrangeiros;
 
 g) Exercer outras atribuições previstas no diploma que aprove a respectiva orgânica.
 
 3 - O INED é dirigido por um presidente, equiparado para todos os efeitos legais a director-geral.
+
+> Alterado pelo/a [Decreto-Lei n.º 79/2002 - Diário da República n.º 72/2002, Série I-A de 2002-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2002-300611), em vigor a partir de 2002-03-31
