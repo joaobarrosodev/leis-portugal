@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-10-17 | Despacho Normativo n.º 61-C/95 |
+| 1999-11-28 | Despacho Normativo n.º 22/99 e mais 1 ato |

@@ -22,13 +22,11 @@
 
 [Artigo 10.º — Limites do incentivo](artigo-0010.md)
 
-[Artigo 11.º — Subsídios reembolsáveis](artigo-0011.md)
+[Artigo 11.º — Bonificação de juros](artigo-0011.md)
 
-[Artigo 12.º — Bonificações de juro](artigo-0012.md)
+[Artigo 12.º — Competência e prazo de apreciação](artigo-0012.md)
 
-[Artigo 13.º — Competência e prazo de apreciação](artigo-0013.md)
-
-[Artigo 14.º — Projecto com investimento no estrangeiro](artigo-0014.md)
+[Artigo 13.º — Projecto com investimento no estrangeiro](artigo-0013.md)
 
 [ANEXO A — Metodologia para a determinação da valia industrial](anexo-a/anexo.md)
 
