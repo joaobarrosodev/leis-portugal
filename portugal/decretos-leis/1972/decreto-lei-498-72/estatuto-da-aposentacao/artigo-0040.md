@@ -1,10 +1,6 @@
-###### Artigo 40.º — (Aposentação de antigo subscritor)
+###### Artigo 40.º — Aposentação de antigo subscritor
 
-1 - A eliminação da qualidade de subscritor não extingue o direito de requerer a aposentação:
-
-a) Nos casos previstos no n.º 1 e nas alíneas a) e b) do n.º 2 do artigo 37.º, quando a cessação definitiva de funções ocorra após cinco anos de subscritor;
-
-b) Nos casos previstos no artigo 38.º, dentro do prazo de um ano a contar da cessação definitiva de funções.
+1 - A eliminação da qualidade de subscritor não extingue o direito de requerer a aposentação nos casos previstos no n.º 1 e nas alíneas a) e b) do n.º 2 do artigo 37.º, quando a cessação definitiva de funções ocorra após cinco anos de subscritor.
 
 2 - Quando a eliminação da qualidade de subscritor tiver resultado de demissão, mesmo com expresso fundamento em infracção penal ou disciplinar, a aposentação só poderá ser concedida, a requerimento do interessado, dois anos após a aplicação da pena desde que ele conte, pelo menos, 5 anos de serviço e observada uma das seguintes condições:
 
@@ -13,5 +9,7 @@ a) Seja declarado, em exame médico, absoluta e permanentemente incapaz;
 b) Tenha atingido o limite de idade.
 
 3 - Se, porém, a eliminação for consequência de infracção penal pela qual o ex-subscritor seja condenado a pena superior a dois anos, a concessão da pensão de aposentação apenas poderá ter lugar findo o cumprimento da pena, se contar 5 anos de serviço e nos termos das alíneas a) ou b) do número anterior.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

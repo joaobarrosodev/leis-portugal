@@ -1,8 +1,8 @@
-###### Artigo 37.º — (Aposentação ordinária)
+###### Artigo 37.º — Condições de aposentação
 
-1 - A aposentação ordinária pode verificar-se, independentemente de qualquer outro requisito, quando o subscritor contar, pelo menos, 60 anos de idade e 36 de serviço.
+1 - A aposentação pode verificar-se, independentemente de qualquer outro requisito, quando o subscritor contar, pelo menos, 60 anos de idade e 36 de serviço.
 
-2 - Há ainda lugar a aposentação ordinária quando o subscritor, tendo, pelo menos, 5 anos de serviço:
+2 - Há ainda lugar a aposentação quando o subscritor, tendo, pelo menos, cinco anos de serviço:
 
 a) Seja declarado, em exame médico, absoluta e permanentemente incapaz para o exercício das suas funções;
 
@@ -13,5 +13,7 @@ c) Seja punido com pena expulsiva de natureza disciplinar ou, por condenação p
 3 - O Governo poderá fixar, em diploma especial, limites de idade e de tempo de serviço inferiores aos referidos nos números anteriores, os quais prevalecerão sobre estes últimos.
 
 4. O tempo de inscrição nas instituições de previdência referidas no n.º 2 do artigo 4.º, quer anterior, quer posterior ao tempo de inscrição na Caixa, contar-se-á também para o efeito de se considerar completado o prazo de garantia que resultar do disposto nos n.os 2 e 3 do presente artigo.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01

@@ -10,6 +10,8 @@
 
 5 - A junta referida no número anterior terá a mesma composição, sendo necessariamente constituída por médicos que não tenham tido intervenção na junta precedente.
 
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 241/98 - Diário da República n.º 181/1998, Série I-A de 1998-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1998-435237), em vigor a partir de 1998-08-12
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 101/83 - Diário da República n.º 40/1983, Série I de 1983-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-1983-311059), em vigor a partir de 1983-02-23

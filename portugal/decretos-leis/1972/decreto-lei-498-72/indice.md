@@ -82,15 +82,15 @@
 
 [Artigo 35.º — (Fundamento do direito de aposentação)](estatuto-da-aposentacao/artigo-0035.md)
 
-[Artigo 36.º — (Formas de aposentação)](estatuto-da-aposentacao/artigo-0036.md)
+[Artigo 36.º — Formas de aposentação](estatuto-da-aposentacao/artigo-0036.md)
 
-[Artigo 37.º — (Aposentação ordinária)](estatuto-da-aposentacao/artigo-0037.md)
+[Artigo 37.º — Condições de aposentação](estatuto-da-aposentacao/artigo-0037.md)
 
 [Artigo 38.º — (Aposentação extraordinária)](estatuto-da-aposentacao/artigo-0038.md)
 
-[Artigo 39.º — (Aposentação voluntária)](estatuto-da-aposentacao/artigo-0039.md)
+[Artigo 39.º — Aposentação voluntária](estatuto-da-aposentacao/artigo-0039.md)
 
-[Artigo 40.º — (Aposentação de antigo subscritor)](estatuto-da-aposentacao/artigo-0040.md)
+[Artigo 40.º — Aposentação de antigo subscritor](estatuto-da-aposentacao/artigo-0040.md)
 
 [Artigo 41.º — (Aposentação obrigatória por incapacidade ou por limite de idade)](estatuto-da-aposentacao/artigo-0041.md)
 
@@ -110,7 +110,7 @@
 
 [Artigo 48.º — (Remunerações a considerar)](estatuto-da-aposentacao/artigo-0048.md)
 
-[Artigo 49.º — (Subscritores em serviço militar)](estatuto-da-aposentacao/artigo-0049.md)
+[Artigo 49.º — Subscritores em serviço militar](estatuto-da-aposentacao/artigo-0049.md)
 
 [Artigo 50.º — (Sucessão de cargos)](estatuto-da-aposentacao/artigo-0050.md)
 
@@ -196,7 +196,7 @@
 
 [Artigo 88.º — (Suprimento da prova de tempo de serviço)](estatuto-da-aposentacao/artigo-0088.md)
 
-[Artigo 89.º — (Exame médico)](estatuto-da-aposentacao/artigo-0089.md)
+[Artigo 89.º — Exame médico](estatuto-da-aposentacao/artigo-0089.md)
 
 [Artigo 90.º — (Junta médica da Caixa)](estatuto-da-aposentacao/artigo-0090.md)
 
@@ -220,7 +220,7 @@
 
 [Artigo 100.º — (Publicação da aposentação)](estatuto-da-aposentacao/artigo-0100.md)
 
-[Artigo 101.º — (Revisão das resoluções)](estatuto-da-aposentacao/artigo-0101.md)
+[Artigo 101.º — Revisão das resoluções](estatuto-da-aposentacao/artigo-0101.md)
 
 [Artigo 102.º — (Revogação e rectificação das resoluções)](estatuto-da-aposentacao/artigo-0102.md)
 

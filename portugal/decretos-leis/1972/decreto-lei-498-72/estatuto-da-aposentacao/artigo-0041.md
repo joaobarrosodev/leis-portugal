@@ -4,4 +4,6 @@
 
 2. A aposentação por limite de idade, a que se refere a alínea b) do n.º 2 do artigo 37.º, será promovida pelo serviço a que o subscritor estiver adstrito.
 
-3. Poderá também ser promovida pelo serviço a que se refere o número anterior a aposentação extraordinária prevista nas alíneas a) e b) do artigo 38.º
+3. (Revogado).
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01

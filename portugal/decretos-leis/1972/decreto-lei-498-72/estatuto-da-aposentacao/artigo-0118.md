@@ -1,10 +1,10 @@
 ###### Artigo 118.º — Casos de reforma
 
-1. Transitam para a situação de reforma os subscritores que estejam nas condições do n.º 1 do artigo 37.º e o requeiram e aqueles que, verificados os requisitos mínimos de idade e de tempo de serviço exigidos pelo n.º 2 do artigo 37.º:
+Transitam para a situação de reforma os subscritores que estejam nas condições do n.º 1 do artigo 37.º e o requeiram e aqueles que, verificados os requisitos mínimos de idade e de tempo de serviço exigidos pelo n.º 2 do artigo 37.º:
 
 a) Atinjam o limite de idade;
 
-b) Sejam julgados incapazes de todo o serviço militar mediante exame da junta médica dos competentes serviços de saúde militar;
+b) Sejam julgados incapazes de todo o serviço militar, mediante exame da junta médica dos competentes serviços de saúde militar;
 
 c) Revelem incapacidade para o desempenho das funções do seu posto, mediante o exame médico referido na alínea anterior;
 
@@ -12,12 +12,8 @@ d) Sejam punidos com a pena disciplinar de separação do serviço ou de reforma
 
 e) Sejam mandados reformar por deliberação do Conselho de Ministros, nos termos de lei especial;
 
-f) Devam ser reformados, segundo a lei, por efeito da aplicação de outra pena.
+f) Devam ser reformados, segundo a lei, por efeito da aplicação de outra pena.»
 
-2. A reforma extraordinária tem lugar, independentemente dos requisitos mínimos de idade e tempo de serviço, quando o subscritor:
-
-a) For julgado incapaz nos termos da alínea b) do número anterior, pelas causas previstas no artigo 38.º;
-
-b) Sofrer a desvalorização prevista na alínea c) do artigo 38.º, que afecte a sua aptidão apenas para o desempenho de alguns cargos ou funções, salvo se o mesmo subscritor, nos termos de lei especial, requerer a sua continuação no serviço activo em regime que dispense plena validez.
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 241/98 - Diário da República n.º 181/1998, Série I-A de 1998-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1998-435237), em vigor a partir de 1998-08-12

@@ -9,3 +9,5 @@ b) De simplesmente reclamar, por meio de ofício, até ao julgamento do mesmo pr
 c) De obter sentença de condenação dos réus no pagamento, a seu favor, da indemnização mencionada e de a executar, beneficiando do privilégio de que gozam os créditos emergentes do contrato de trabalho, mas com prioridade sobre estes.
 
 2. Sempre que o lesado seja subscritor da Caixa, deverá o tribunal por onde corra o processo referido na alínea a) do número anterior notificá-la oficiosamente do despacho que designar o dia do julgamento.
+
+> Revogado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 503/99 - Diário da República n.º 271/1999, Série I-A de 1999-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), em vigor a partir de 2000-05-01
