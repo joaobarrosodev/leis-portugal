@@ -1,0 +1,3 @@
+###### Artigo 3º
+
+Aquando da classificação das quantidades desembarcadas de um navio de um produto determinado, as quantidades totais dos lotes considerados como sendo de pouco volume na acepção do nº 1 do artigo 7º e do nº 3 do artigo 8º do Regulamento (CEE) nº 103/76, não devem ultrapassar 100 quilogramas do produto em questão (desembarcado desse navio e destinado a ser comercializado em relação a uma venda determinada). Todavia, as autoridades competentes dos Estados-membros são autorizadas a fixar uma quantidade inferior a 100 quilogramas desde que as condições específicas da produção e da comercialização o exijam.
