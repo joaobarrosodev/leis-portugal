@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Salvador, Santa Iria e Póvoa de Santarém, concelho de Santarém, com uma área de 488,0510 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Salvador, Santa Iria e Póvoa de Santarém, município de Santarém, com a área de 406,7610 ha.
+
+> Alterado pelo/a [Portaria n.º 629/97](https://diariodarepublica.pt/dr/detalhe/portaria/629-1997-204222), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 629/97](https://diariodarepublica.pt/dr/detalhe/portaria/629-1997-204222), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 12 anos, ao Clube de Caçadores da Portela das Padeiras (registo na Direcção-Geral das Florestas n.º 3.740.90), com sede na Estrada Nacional n.º 3, Portela das Padeiras, Santarém, a zona de caça associativa da Portela das Padeiras (processo n.º 620 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 31 de Maio de 1991.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1991/06/143b00/32223223.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41254125.pdf)
