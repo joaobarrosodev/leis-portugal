@@ -28,7 +28,9 @@ g) Um psicólogo;
 
 h) Um médico, em representação do Centro de Saúde;
 
-i) Um representante da Guarda Nacional Republicana;
+i) Um representante da Guarda Nacional Republicana e um representante da Polícia de Segurança Pública.
+
+> Alterado pelo/a [Portaria n.º 925/99](https://diariodarepublica.pt/dr/detalhe/portaria/925-1999-667502), publicado em 1999-10-20.
 
 j) Um representante das associações de pais.
 
