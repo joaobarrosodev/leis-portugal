@@ -34,8 +34,12 @@ c) Direcção de Serviços de Protecção à Produção Animal (DSPPA);
 
 d) Direcção de Serviços de Apoio às Estruturas (DSAE);
 
-e) Divisão de Protecção à Produção Vegetal (DPPV);
+e) Direcção de Serviços de Vitivinicultura (DSV);
+
+f) Divisão de Protecção à Produção Vegetal (DPPV);
 
 4) Serviços operativos de âmbito local:
+
+> Alterado pelo/a [Decreto-Lei n.º 184/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1990-574931), publicado em 1990-06-06.
 
 Divisão da Zona Agrária.

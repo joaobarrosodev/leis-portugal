@@ -6,7 +6,7 @@ a) Experimentação e Fomento da Produção Agrária (DEFPA);
 
 b) Experimentação e Fomento da Produção Animal (DEFPAn);
 
-c) Vitivinicultura (DV).
+c) (Revogada.)
 
 2 - À DEFPA, também designada por Centro de Experimentação Agrária da Beira Litoral, compete:
 
@@ -32,16 +32,6 @@ e) Promover a divulgação, junto dos produtores, dos conhecimentos adquiridos a
 
 f) Colaborar com as Circunscrições Florestais de Coimbra e Viseu nas acções de fomento do regime silvo-pastoril, apícola, aquícola e cinegético.
 
-4 - À DV, também designada por Estação Vitivinícola da Beira Litoral, compete:
+4 - (Revogado.)
 
-a) Assegurar o estudo e promover a implementação de medidas destinadas ao desenvolvimento e melhoria da produção de vinhos regionais, incluindo os referentes à reconversão e ao condicionamento da vinha;
-
-b) Assegurar o estudo dos processos de fabrico e conservação dos vinhos regionais e promover a divulgação das suas características;
-
-c) Promover o aproveitamento dos subprodutos da vinificação;
-
-d) Promover o fornecimento de material de propagação vegetativo com garantia varietal e sanitária;
-
-e) Assegurar a gestão das unidades experimentais da DRABL, no âmbito da vitivinicultura;
-
-f) Colaborar na manutenção e controle da qualidade dos vinhos regionais e no levantamento do cadastro vitícola da região.
+> Alterado pelo/a [Decreto-Lei n.º 184/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1990-574931), publicado em 1990-06-06.
