@@ -10,7 +10,7 @@ ii) Ter licença de exploração, quando se trate da modernização de estabelec
 
 iii) Ter licença de laboração, quando respeite à modernização de unidades de acondicionamento e embalagem de pescado;
 
-b) O projecto deve estar de acordo com a autorização de instalação e a licença de exploração ou de laboração, consoante os casos;
+b) Estarem devidamente autorizadas, pela Direcção-Geral das Pescas e Aquicultura, as alterações previstas no projecto à autorização de instalação, à licença de exploração ou à licença de laboração;
 
 c) Comprovar a propriedade do terreno ou o direito ao seu uso por um período mínimo de 10 anos, salvo se se tratar de terrenos do domínio público marítimo, em que aquele período é de 5 anos;
 
@@ -19,3 +19,5 @@ d) Investimento de valor global superior a 25000 euros, excepto no caso de proje
 e) Investimento de valor global superior a 375000 euros, no caso de investimentos colectivos, à excepção dos localizados na Região de Lisboa e Vale do Tejo;
 
 f) A execução do projecto não ter sido iniciada antes da apresentação da candidatura, à excepção dos estudos previstos na alínea p) do artigo 7.º, desde que realizados até seis meses antes da apresentação da candidatura.
+
+> Alterado pelo/a [Portaria n.º 56-I/2001 - Diário da República n.º 24/2001, 2º Suplemento, Série I-B de 2001-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/56-i-2001-163810), em vigor a partir de 2002-02-03
