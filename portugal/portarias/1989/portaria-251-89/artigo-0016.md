@@ -23,3 +23,11 @@ b) Marinheiro pescador que prove satisfazer cumulativamente as seguintes condiç
 1) Ter dois anos de embarque;
 
 2) Estar habilitado com o curso de qualificação para contramestre pescador.
+
+3 - A categoria de contramestre pescador será ainda atribuída aos marítimos que, tendo inscrição válida na categoria de pescador à data da entrada em vigor da presente portaria, provem satisfazer cumulativamente as seguintes condições:
+
+a) Ter cinco anos de embarque e a escolaridade que era obrigatória à data da inscrição na categoria de pescador;
+
+b) Estar habilitado com o curso de qualificação para contramestre pescador.
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 570/89 - Diário da República n.º 167/1989, Série I de 1989-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/570-1989-619924), em vigor a partir de 1989-07-22
