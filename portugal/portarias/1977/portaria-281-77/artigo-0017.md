@@ -1,6 +1,6 @@
-### CAPÍTULO III — Condições de eliminação dos alunos
+###### Artigo 17.º
 
-Art. 17.º - 1. São eliminados da Academia Militar:
+1. São eliminados da Academia Militar:
 
 a) Os alunos dos cursos com duração escolar de cinco anos que percam dois anos seguidos ou alternados;
 
@@ -29,19 +29,3 @@ j) Os cadetes-alunos que contraiam matrimónio sem autorização superior.
 4. Os alunos dos cursos de pilotagem aeronáutica que forem considerados inaptos para a pilotagem durante a frequência da Academia Militar ou no tirocínio podem requerer a transição no ano lectivo imediato para outro curso para o qual reúnam as necessárias condições. Estes alunos, no caso de o requerimento ser deferido, não repetem frequências, promovendo-se todos os ajustamentos viáveis, a fim de que possam concluir o curso no menor tempo possível.
 
 5. As decisões do comandante da Academia Militar sobre a eliminação de alunos são definitivas.
-
-Art. 18.º Os alunos eliminados da frequência dos cursos da Academia Militar nos termos das alíneas d), f), g), i) e j) do n.º 1 do artigo anterior ficam obrigados para com o Estado a indemnização financeira, a propor pela Academia Militar para cada caso e a aprovar pelo Chefe do Estado-Maior do Exército, embora não superior a 50% da totalidade dos abonos percebidos durante a frequência do curso.
-
-Art. 19.º Compete às Direcções do Serviço de Pessoal do Exército e da Força Aérea dar destino aos alunos da Academia Militar eliminados, incluindo os oficiais de complemento, sargentos dos quadros permanente e de complemento e praças, tendo em consideração as causas determinantes da eliminação, assim como a sua situação militar anterior.
-
-Art. 20.º Para efeitos de prestação de serviço militar, aos cadetes-alunos com a frequência completa dos 2.os anos dos cursos ministrados na Academia é dada equivalência ao 1.º ciclo dos cursos de oficiais milicianos.
-
-Art. 21.º De harmonia com o disposto no artigo 83.º do Decreto-Lei n.º 678/76, de 1 de Setembro, com a publicação da presente portaria são revogadas as correspondentes disposições insertas nos Decretos-Leis n.os 42151 e 42152, de 12 de Fevereiro de 1959, com a redacção que lhes foi fixada por força de outros diplomas legais posteriores.
-
-Estados-Maiores do Exército e da Força Aérea, 21 de Março de 1977. - O Chefe do Estado-Maior do Exército, Vasco Joaquim Rocha Vieira, general. - O Chefe do Estado-Maior da Força Aérea, José Lemos Ferreira, general.
-
-Quadro a que se refere o artigo 16.º
-
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1977/05/11800/11771181.pdf)
-
-O Chefe do Estado-Maior do Exército, Vasco Joaquim Rocha Vieira, general. - O Chefe do Estado-Maior da Força Aérea, José Lemos Ferreira, general.
