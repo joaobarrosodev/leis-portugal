@@ -1,0 +1,5 @@
+###### Artigo 17.º
+
+1. O produto da liquidação de operações de invisíveis correntes que impliquem pagamentos por residentes em Angola a residentes noutros territórios nacionais poderá, com dispensa do preceituado no artigo 15.º do [Decreto-Lei n.º 44698](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44698-1962-237460), ser, total ou parcialmente, utilizado na aquisição de obrigações emitidas ao abrigo do presente diploma, desde que ambos os intervenientes naquela operação solicitem a competente autorização à Inspecção de Crédito e Seguros de Angola.
+
+2. Os intervenientes em operações de invisíveis correntes que ficarem constituídos credores de um residente na província de Angola e pretendam prevalecer-se das facilidades consignadas no n.º 1 do presente artigo deverão igualmente solicitar à entidade que, no seu território de residência, estiver encarregada do licenciamento das operações de capital a necessária autorização, nos termos do artigo 22.º do [Decreto-Lei n.º 44698](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44698-1962-237460).

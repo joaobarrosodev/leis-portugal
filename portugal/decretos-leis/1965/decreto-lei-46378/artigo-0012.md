@@ -1,0 +1,3 @@
+###### Artigo 12.º
+
+Fica o Ministro do Ultramar autorizado, atendendo à evolução dos mercados monetário e financeiro da província de Angola, sob parecer do banco emissor prestado nos termos do § 3.º do artigo 25.º do [Decreto-Lei n.º 45296](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45296-1963-687387), e ouvido o Conselho Nacional de Crédito, a alterar por portaria as condições determinantes, segundo os n.os 2 e 3 do artigo anterior, do montante dos empréstimos a conceder pelo Banco de Angola às instituições de crédito mencionadas naquele artigo, bem como o quantitativo máximo da taxa de juro a que o delegado do Governo poderá dar o seu acordo nos termos do n.º 4 da mesma disposição.
