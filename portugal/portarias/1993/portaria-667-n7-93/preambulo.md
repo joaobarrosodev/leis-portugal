@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Lardosa, município de Castelo Branco, com uma área de 2934,3750 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Lardosa, município de Castelo Branco, com a área de 2606,5975 ha.
+
+> Alterado pelo/a [Portaria n.º 621/97](https://diariodarepublica.pt/dr/detalhe/portaria/621-1997-204213), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 621/97](https://diariodarepublica.pt/dr/detalhe/portaria/621-1997-204213), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de 15 anos, ao Centro Popular de Cultura e Desporto de Lardosa (registo no Instituto Florestal n.º 2.585.90), com sede no Largo dos Olivais, Lardosa, Alcains, a zona de caça associativa de São Martinho (processo n.º 1480 do Instituto Florestal).
 
