@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-12-27 | Directiva 90/667/CEE do Conselho, de 27 de Novembro de 1990 |
+| 2003-04-30 | leis-portugal (ato por identificar) |
