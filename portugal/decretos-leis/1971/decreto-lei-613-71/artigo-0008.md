@@ -1,5 +1,5 @@
-###### ARTIGO 8.º
+###### Artigo 8.º
 
-1. O presidente do conselho de administração e os vogais receberão ordenado mensal.
+O presidente e os vogais do conselho de administração receberão ordenado mensal, tendo ainda direito aos subsídios e às regalias sociais correspondentes aos gestores públicos.
 
-2. No caso de os vogais exercerem cumulativamente funções em serviços do Estado, em institutos públicos ou em autarquias locais, o ordenado será substituído por gratificação mensal.
+> Alterado pelo/a [Decreto-Lei n.º 437/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1980-461474), publicado em 1980-10-03.

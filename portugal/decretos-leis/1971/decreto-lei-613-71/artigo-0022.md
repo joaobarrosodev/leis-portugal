@@ -1,5 +1,5 @@
-###### ARTIGO 22.º
+###### Artigo 22.º
 
-1. Os ordenados ou gratificações dos membros do conselho de administração e as gratificações dos membros do conselho fiscal serão fixados pelo Ministro do Interior, dentro de limites estabelecidos em Conselho de Ministros.
+Os ordenados dos membros do conselho de administração e as gratificações dos membros do conselho fiscal serão fixados pelo Ministro da Administração Interna, dentro dos limites estabelecidos para as restantes empresas públicas.
 
-2. Os membros dos mesmos conselhos poderão participar nos lucros da Empresa, nos termos do presente estatuto.
+> Alterado pelo/a [Decreto-Lei n.º 437/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1980-461474), publicado em 1980-10-03.
