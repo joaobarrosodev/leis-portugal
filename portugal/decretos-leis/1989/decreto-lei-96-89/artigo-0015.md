@@ -13,3 +13,5 @@ b) Entidades não inseridas no âmbito institucional da zona franca da Madeira.
 4 - Os navios registados no MAR não poderão beneficiar de quaisquer apoios ou regimes proteccionistas, os quais são exclusivamente reservados à restante frota sob bandeira nacional.
 
 5 - Os navios de bandeira portuguesa que tenham recebido incentivos ao investimento não poderão transferir o seu registo para o MAR antes de satisfazerem os compromissos assumidos para com o Estado Português.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31/97 - Diário da República n.º 23/1997, Série I-A de 1997-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1997-571198), em vigor a partir de 1997-02-02, produz efeitos a partir de 1997-01-01
