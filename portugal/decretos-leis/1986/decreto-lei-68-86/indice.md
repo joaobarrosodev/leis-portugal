@@ -8,6 +8,10 @@
 
 [Artigo 2.º — (Subsídio de renda - regime geral)](artigo-0002.md)
 
+[Artigo 2.º-A — Subsídios por aumentos resultantes de obras ou realojamentos](artigo-0002-a.md)
+
+[Artigo 2.º-B — Contra-ordenações](artigo-0002-b.md)
+
 [Artigo 3.º — (Subsídio especial para arrendatários deficientes)](artigo-0003.md)
 
 [Artigo 4.º — (Subsídio especial de carência)](artigo-0004.md)
