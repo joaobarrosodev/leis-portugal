@@ -1,7 +1,7 @@
 ###### Artigo 3.º — Proibições
 
-Sem prejuízo do que se ncontra estabelecido no Decreto-Lei n.º 440/89, de 27 de Dezembro, que aprovou o Regulamento do Fabrico, Comercialização e Utilização de Aditivos nos Alimentos para Animais, não é permitido:
+(Revogado.)
 
-a) Colocar no mercado ou deter, com vista a administrar a animais de qualquer espécie e por qualquer meio, estilbenos, seus derivados e seus sais e ésteres, bem como substâncias de acção tireostática;
+> Alterado pelo/a [Decreto-Lei n.º 290/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1993-324148), publicado em 1993-08-24.
 
-b) Administrar a animais de engorda qualquer das substâncias de efeito hormonal referidas no n.º 1 do artigo 4.º
+> Revogado pelo/a [Decreto-Lei n.º 150/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1999-330845), publicado em 1999-05-07, com efeitos a partir de 1999-05-08.

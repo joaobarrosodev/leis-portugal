@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-02-01 | Decreto-Lei n.º 62/91 |
+| 1999-06-29 | Decreto-Lei n.º 290/93 e mais 3 atos |

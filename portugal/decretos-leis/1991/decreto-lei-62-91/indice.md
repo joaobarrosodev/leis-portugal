@@ -8,13 +8,13 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-### CAPÍTULO II — Proibições e condições de utilização de certas substâncias de efeito hormonal e tireostático
+### CAPÍTULO II — Proibições e condições de utilização de certas substâncias de efeito hormonal, tireostático e anabolizante.
 
 [Artigo 3.º — Proibições](artigo-0003.md)
 
 [Artigo 4.º — Condições de utilização](artigo-0004.md)
 
-### CAPÍTULO III — Trocas comerciais de animais de exploração e de produtos deles provenientes
+### CAPÍTULO III — Detenção e trocas comerciais de animais de exploração e de produtos deles provenientes
 
 [Artigo 5.º — Comércio e abate](artigo-0005.md)
 
