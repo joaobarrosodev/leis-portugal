@@ -26,7 +26,7 @@ Nestes termos, é decidido o seguinte:
 
 1.2.1 - Estarem registados na conservatória do registo predial em nome do vendedor identificado no pedido de financiamento.
 
-Na impossibilidade ou dificuldade do registo do prédio ou prédios, poderá a garantia ser dada por outro ou outros prédios da sociedade registados na conservatória e livres de quaisquer ónus, encargos e responsabilidades e de valor nunca inferior ao do prédio ou prédios em transacção;
+> Alterado pelo/a [Despacho Normativo n.º 62/85](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/62-1985-183260), publicado em 1985-07-24.
 
 1.2.2 - Estarem livres de quaisquer ónus, encargos ou responsabilidades à data da celebração da escritura de venda;
 
