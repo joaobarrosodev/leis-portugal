@@ -28,8 +28,8 @@ m) Designar o secretário da sociedade;
 
 n) Exercer as demais competências decorrentes da lei e destes estatutos.
 
-2 - O conselho poderá delegar em algum ou alguns dos seus membros ou numa comissão executiva composta por três a cinco administradores os poderes de gestão, nos termos da lei.
+2 - O conselho de administração poderá delegar em algum ou alguns dos seus membros os poderes de gestão, nos termos da lei.
 
-3 - Só os membros da comissão executiva referida no número anterior têm direito a remuneração, fixada nos termos da alínea f) do n.º 1 do artigo 10.º
+3 - Compete ao presidente do conselho de administração a coordenação das actividades do conselho, a convocação das suas reuniões e zelar pela correcta execução das deliberações do conselho.
 
-4 - Compete ao presidente do conselho de administração a coordenação das actividades do conselho, a convocação das suas reuniões e zelar pela correcta execução das deliberações do conselho.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2002 - Diário da República n.º 117/2002, Série I-A de 2002-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2002-158620), em vigor a partir de 2002-06-30.

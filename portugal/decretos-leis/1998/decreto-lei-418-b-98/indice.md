@@ -82,4 +82,4 @@
 
 [Artigo 23.º — Dissolução e liquidação](anexo/artigo-0023.md)
 
-[Artigo 24.º — Mandatos dos órgãos sociais](anexo/artigo-0024.md)
+[Artigo 24.º — Mandato dos órgãos sociais](anexo/artigo-0024.md)

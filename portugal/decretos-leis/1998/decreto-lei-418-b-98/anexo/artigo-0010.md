@@ -20,4 +20,6 @@ h) Fixar os limites máximos de obrigações a emitir em cada ano;
 
 i) Deliberar sobre qualquer outro assunto para que tenha sido convocada.
 
-2 - As deliberações são tomadas por maioria de votos dos accionistas presentes ou representados na assembleia geral, sempre que a lei não exija maior número, sem prejuízo do disposto no artigo 5.º do Decreto-Lei n.º 418-B/98.
+2 - As deliberações são tomadas por maioria de votos dos accionistas presentes ou representados na assembleia geral, sempre que a lei não exija maior número.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 147/2002 - Diário da República n.º 117/2002, Série I-A de 2002-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2002-158620), em vigor a partir de 2002-06-30.
