@@ -1,0 +1,3 @@
+###### Artigo 9.º — Financiamento no que respeita aos REEE provenientes de outros utilizadores que não os particulares
+
+"Registando que foram suscitadas preocupações quanto às eventuais implicações financeiras, para os produtores, da actual formulação do artigo 9.o, o Parlamento Europeu, o Conselho e a Comissão vêm exprimir a intenção, que lhes é comum, de apreciar essas questões logo que haja oportunidade. Caso tais preocupações tenham fundamento, a Comissão declara ter a intenção de propor que o artigo 9.o da directiva seja alterado. O Parlamento Europeu e o Conselho comprometem-se a reagir com celeridade a qualquer proposta nesse sentido, de acordo com os respectivos procedimentos internos.".

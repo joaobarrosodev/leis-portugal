@@ -1,0 +1,3 @@
+###### Artigo 4.º — Concepção dos produtos
+
+Os Estados-Membros incentivarão a concepção e produção de equipamentos eléctricos e electrónicos que tenham em conta e facilitem o desmantelamento e valorização, em especial a reutilização e reciclagem de REEE, seus componentes e materiais. A esse propósito, os Estados-Membros tomarão medidas adequadas para que os produtores não impeçam, através de características de concepção ou processos de fabrico específicos, a reutilização dos REEE, a menos que essas características ou processos de fabrico específicos apresentem vantagens de maior relevo, por exemplo no que respeita à protecção do ambiente e/ou aos requisitos de segurança.
