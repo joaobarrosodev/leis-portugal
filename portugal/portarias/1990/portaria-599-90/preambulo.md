@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa, situados nas freguesias de Medelim e Proença-a-Velha, concelho de Idanha-a-Nova, com uma área total de 1954 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Quadrazais, município de Idanha-a-Nova, com a área de 1373,6450 ha.
+
+> Alterado pelo/a [Portaria n.º 875/97](https://diariodarepublica.pt/dr/detalhe/portaria/875-1997-644501), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 875/97](https://diariodarepublica.pt/dr/detalhe/portaria/875-1997-644501), publicado em 1997-09-10.
 
 2.º Nesta área, até ao dia 31 de Maio de 2002, é concessionada à Associação de Caçadores de Medelim (registo na Direcção-Geral das Florestas n.º 2.286.88) a exploração de uma zona de caça associativa (processo n.º 288 da Direcção-Geral das Florestas).
 
@@ -28,4 +34,4 @@ Assinada em 6 de Julho de 1990.
 
 Pelo Ministro da Agricultura, Pescas e Alimentação, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1990/07/17500/31323133.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/209b00/48104811.pdf)
