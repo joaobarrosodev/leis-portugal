@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+### I Parte — Da contra-ordenação e da coima em geral
+
 ### Capítulo I — Âmbito de vigência
 
 [Artigo 1.º — (Definição)](artigo-0001.md)
@@ -44,7 +46,7 @@
 
 [Artigo 18.º — (Determinação da medida da coima)](artigo-0018.md)
 
-[Artigo 19.º — (Concurso de contra-ordenação)](artigo-0019.md)
+[Artigo 19.º — (Concurso de contra-ordenações)](artigo-0019.md)
 
 [Artigo 20.º — (Concurso de infracções)](artigo-0020.md)
 
@@ -75,6 +77,8 @@
 ### Capítulo V — Do direito subsidiário
 
 [Artigo 32.º — (Do direito subsidiário)](artigo-0032.md)
+
+## II Parte — Do processo de contra-ordenação
 
 ### Capítulo I — Da competência
 
@@ -117,6 +121,8 @@
 [Artigo 49.º — (Identificação pelas autoridades administrativas e policiais)](artigo-0049.md)
 
 [Artigo 50.º — (Direito de audição do arguido)](artigo-0050.md)
+
+[Artigo 50.º-A — Pagamento voluntário](artigo-0050-a.md)
 
 [Artigo 51.º — (Processo de advertência)](artigo-0051.md)
 
@@ -223,3 +229,5 @@
 ### Capítulo X — Disposição final
 
 [Artigo 96.º — (Revogação)](artigo-0096.md)
+
+[Assinatura](assinatura.md)
