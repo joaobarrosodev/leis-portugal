@@ -10,11 +10,15 @@ Manda o Governo, pelo Ministro da Defesa Nacional, para efeitos do disposto nos 
 
 a) Oficiais:
 
-Pilotos (PIL); navegadores (NAV); técnicos de informática (TINF), de operações de meteorologia (TOMET), de operações de circulação aérea e radar de tráfego (TOCART), de operações de detecção e conduta de intercepção (TODCI), de manutenção de material aéreo (TMMA), de manutenção de material terrestre (TMMT), de manutenção de material electrotécnico (TMMEL), de manutenção de armamento e equipamento (TMAEQ), de abastecimento (TABST) e de pessoal e apoio administrativo (TPAA); e polícia aérea (PA);
+Pilotos (PIL); pára-quedistas (PARAQ); navegadores (NAV); técnicos de informática (TINF), de operações de meteorologia (TOMET), de operações de circulação aérea e radar de tráfego (TOCART), de operações de detecção e conduta de intercepção (TODCI), de manutenção de material aéreo (TMMA), de manutenção de material terrestre (TMMT), de manutenção de material electrotécnico (TMMEL), de manutenção de armamento e equipamento (TMAEQ), de abastecimento (TABST) e de pessoal e apoio administrativo (TPAA); e polícia aérea (PA);
+
+> Alterado pelo/a [Declaração de Rectificação n.º 245/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/245-1991-406734), publicado em 1991-10-31.
 
 b) Sargentos e praças:
 
-Operadores de comunicações (OPCOM), de meteorologia (OPMET), de circulação aérea e radarista de tráfego (OPCART), radarista de detecção (OPDET), de informática (OPINF) e de sistemas de assistência e socorro (OPSAS); mecânicos de material aéreo (MMA), de material terrestre (MMT), de electricidade (MELECT), de electrónica (MELECA), de electricidade e instrumentos de avião (MELIAV) e armamento e equipamento (MARME); abastecimentos (ABST); construção e manutenção de infra-estruturas (CMI); serviço de saúde (SS); polícia aérea (PA); secretariado e apoio de serviços (SAS); e músicos (MUS).
+Pára-quedistas (PARAQ); operadores de comunicações (OPCOM), de meteorologia (OPMET), de circulação aérea e radarista de tráfego (OPCART), radarista de detecção (OPDET), de informática (OPINF) e de sistemas de assistência e socorro (OPSAS); mecânicos de material aéreo (MMA), de material terrestre (MMT), de electricidade (MELECT), de electrónica (MELECA), de electricidade e instrumentos de avião (MELIAV) e armamento e equipamento (MARME); abastecimentos (ABST); construção e manutenção de infra-estruturas (CMI); serviço de saúde (SS); polícia aérea (PA); secretariado e apoio de serviços (SAS); e músicos (MUS).
+
+> Alterado pelo/a [Declaração de Rectificação n.º 245/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/245-1991-406734), publicado em 1991-10-31.
 
 2.º As operações de recrutamento e selecção dos candidatos do sexo feminino que voluntariamente se proponham prestar serviço efectivo na força aérea realizar-se-ão em conformidade com as disposições vigentes para os candidatos do sexo masculino.
 
