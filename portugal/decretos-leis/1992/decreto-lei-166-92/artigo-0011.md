@@ -10,6 +10,8 @@
 
 5 - As escolas superiores de enfermagem devem elaborar a respectiva proposta de quadro transitório, no prazo previsto no n.º 3, do qual constarão os lugares, a extinguir quando vagarem, de enfermeiro-professor, enfermeiro assistente e enfermeiro-monitor correspondentes aos enfermeiros destas categorias que não reúnam condições para transitar, nos termos do artigo 8.º
 
-6 - Para efeitos do disposto nos n.os 7, 9 e 10 do artigo 8.º devem ser criados, se necessário, os correspondentes lugares no quadro.
+6 - Para efeitos do disposto nos n.os 7, 10 e 11 do artigo 8.º devem ser criados, se necessário, os correspondentes lugares no quadro.
 
 7 - Na adequação dos quadros referida no n.º 3 deverão ainda ser previstos lugares de professor-adjunto ou de professor-coordenador em número igual ao que resultar da extinção de lugares operada por força da aplicação do disposto nos n.os 2 e 5, só podendo aqueles ser preenchidos à medida que estes últimos se forem extinguindo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 168/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/168-1992-340874), publicado em 1992-10-31.
