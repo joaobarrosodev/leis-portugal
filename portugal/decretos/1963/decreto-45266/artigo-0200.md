@@ -1,0 +1,5 @@
+###### Artigo 200
+
+1. Às instituições regidas por este decreto são aplicáveis, em tudo o que não contrarie o que nele se encontre estabelecido expressamente, as disposições legais e regulamentares em vigor sobre as caixas sindicais de previdência actualmente constituídas.
+
+2. Não são, porém, aplicáveis às caixas regidas pelo presente diploma o [Decreto n.º 25935](https://diariodarepublica.pt/dr/detalhe/decreto/25935-1935-536415), de 12 de Outubro de 1935, os Decretos-Leis n.os 33533, de 21 de Fevereiro de 1944, e 37426, de 23 de Maio de 1949, os Decretos n.os 37749 e 37762, de 2 e 24 de Fevereiro de 1950, 38775, de 5 de Junho de 1952, 39365, de 21 de Setembro de 1953, e 40775, de 8 de Setembro de 1956, os artigos 1.º a 9.º e 30.º e seguintes do [Decreto-Lei n.º 32674](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32674-1943-594099), de 20 de Fevereiro de 1943, e os artigos 11.º e seguintes do [Decreto-Lei n.º 35611](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35611-1946-340652), de 23 de Abril de 1946.

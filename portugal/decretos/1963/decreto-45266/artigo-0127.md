@@ -1,0 +1,7 @@
+###### Artigo 127.º
+
+1. Os beneficiários que, antes de preenchido o correspondente prazo de garantia, se invalidarem nos termos previstos no n.º 5 do artigo 77.º, ou cessarem o exercício de profissão abrangida pela caixa havendo completado 70 anos, poderão requerer o reembolso das contribuições creditadas na parte respeitante às modalidades de invalidez e velhice. Se, porém, o capital do reembolso for superior ao correspondente ao limite das pensões remíveis nos termos estatutários, o reembolso será substituído pela constituição de uma renda vitalícia com base em tabela anexa ao estatuto da caixa, sem prejuízo do disposto no n.º 3.
+
+2. Quando os beneficiários falecerem antes de preenchido o prazo de garantia relativo ao subsídio por morte, será concedido aos familiares que a este teriam direito o reembolso das contribuições creditadas àqueles, na parte respeitante a essa modalidade.
+
+3. Poderá ser autorizada a aplicação do capital de reembolso a que se refere o n.º 1 na constituição facultativa de rendas, mediante integralização, pelas entidades patronais ou pelos beneficiários, da respectiva reserva matemática, com base na tabela referida naquele n.º 1, não podendo as rendas a constituir exceder nem ser inferiores aos limites fixados no estatuto. Esta autorização poderá ser tornada extensiva à formação de subsídios por morte superiores aos constituídos, com base nas contribuições creditadas para esta modalidade, nos termos determinados no estatuto.
