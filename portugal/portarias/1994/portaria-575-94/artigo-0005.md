@@ -13,3 +13,7 @@ d) Entrepostos frigoríficos vocacionados para a melhoria das redes de distribui
 e) Veículos de transporte de produtos da pesca e da aquicultura em regime de temperatura dirigida;
 
 f) Iniciativas de investigação ou de formação directamente relacionadas com o projecto.
+
+g) Encargos gerais e despesas imprevistas de investimento até ao montante máximo de 12% do investimento elegível orçamentado.
+
+> Alterado pelo/a [Portaria n.º 446/98](https://diariodarepublica.pt/dr/detalhe/portaria/446-1998-429208), publicado em 1998-07-28.

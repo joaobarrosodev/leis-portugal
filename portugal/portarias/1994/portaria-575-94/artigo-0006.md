@@ -21,3 +21,7 @@ h) Investimentos não comprovados documentalmente e insusceptíveis de verifica�
 i) Trabalhos iniciados antes da apresentação do projecto;
 
 j) Imposto sobre o valor acrescentado (IVA) recuperável pelo beneficiário.
+
+l) Aquisição de material em segunda mão.
+
+> Alterado pelo/a [Portaria n.º 446/98](https://diariodarepublica.pt/dr/detalhe/portaria/446-1998-429208), publicado em 1998-07-28.

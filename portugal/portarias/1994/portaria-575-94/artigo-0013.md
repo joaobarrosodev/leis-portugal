@@ -1,7 +1,5 @@
-###### Artigo 13.º — Disposições transitórias
+###### Artigo 13.º — Data limite para apresentação de candidaturas
 
-1 - No ano de 1994 os processos de candidatura serão apresentados até 15 de Setembro.
+A data limite para apresentação de candidaturas é 30 de Junho de 1999.
 
-2 - Os processos de candidatura apresentados a partir de 1 de Janeiro de 1994 são enquadrados no presente Regime de Apoio.
-
-3 - Os trabalhos iniciados antes da apresentação da candidatura mas após 1 de Janeiro de 1994 são elegíveis durante este ano civil.
+> Alterado pelo/a [Portaria n.º 446/98](https://diariodarepublica.pt/dr/detalhe/portaria/446-1998-429208), publicado em 1998-07-28.

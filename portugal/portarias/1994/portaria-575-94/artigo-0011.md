@@ -1,9 +1,13 @@
 ###### Artigo 11.º — Obrigações dos beneficiários
 
-Para os efeitos dos artigos 5.º e 6.º do [Decreto-Lei n.º 189/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1994-291604), de 5 de Julho, constarão do contrato de atribuição de apoio, nomeadamente, as seguintes obrigações dos beneficiários:
+Para os efeitos dos artigos 5.º e 6.º do [Decreto-Lei n.º 189/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1994-291604), de 5 de Julho, constarão do contrato de atribuição do apoio, nomeadamente, as seguintes obrigações:
 
-a) Iniciar a execução dos projectos no prazo máximo de 180 dias a contar da data de notificação para início de execução;
+a) Iniciar a execução dos projectos no prazo máximo de 180 dias a contar da data da outorga do contrato referido no artigo anterior;
 
 b) Executar os projectos de acordo com os prazos e condições previstos no contrato de concessão de apoio;
 
 c) Fornecer todos os elementos que forem solicitados pela DGP, pelo IFADAP ou por entidade por estes mandatada para fiscalização, acompanhamento e avaliação do resultado dos projectos.
+
+d) Constituir um seguro pelo montante mínimo correspondente ao valor das ajudas concedidas, sempre que esteja em causa a construção ou aquisição de edifícios ou instalações.
+
+> Alterado pelo/a [Portaria n.º 446/98](https://diariodarepublica.pt/dr/detalhe/portaria/446-1998-429208), publicado em 1998-07-28.

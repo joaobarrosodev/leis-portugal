@@ -1,6 +1,6 @@
-###### Artigo 4.º — Critérios de selecção
+###### Artigo 4.º — Critérios de prioridade
 
-Para efeitos de concessão de apoio aos projectos de transformação e comercialização, será dada prioridade às candidaturas que satisfaçam as seguintes condições:
+Para efeitos de concessão de apoio aos projectos de transformação e comercialização, será dada prioridade às candidaturas que satisfaçam uma ou mais das seguintes condições:
 
 a) Sejam apresentadas colectivamente por várias empresas ou organizações de produtores;
 
@@ -17,3 +17,5 @@ f) Sejam apresentadas por organizações de produtores ou por empresas industria
 g) Aumentem o valor acrescentado dos produtos da pesca e da aquicultura e melhorem a sua qualidade;
 
 h) Reduzam a necessidade de utilização de consumo energético ou optem pela utilização de energias alternativas.
+
+> Alterado pelo/a [Portaria n.º 446/98](https://diariodarepublica.pt/dr/detalhe/portaria/446-1998-429208), publicado em 1998-07-28.
