@@ -56,3 +56,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-05-10 | Portaria n.º 469-A/2001 |
 | 2001-05-24 | Portaria n.º 517-A/2001 |
 | 2001-07-19 | Portaria n.º 738-A/2001 |
+| 2001-08-02 | Portaria n.º 946-A/2001 |
