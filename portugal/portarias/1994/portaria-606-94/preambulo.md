@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Bico, Castanheira, Cunha, Resende e Vascões, município de Paredes de Coura, com uma área de 1953 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante na planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Bico, Castanheira, Cunha, Resende e Vascões, município de Paredes de Coura, com a área de 1750 ha.
+
+> Alterado pelo/a [Portaria n.º 619/97](https://diariodarepublica.pt/dr/detalhe/portaria/619-1997-204211), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 619/97](https://diariodarepublica.pt/dr/detalhe/portaria/619-1997-204211), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação de Caçadores do Alto Minho (registo no Instituto Florestal n.º 1.1276.92), com sede na Rua de Custódio José Vieira, 19, Paredes de Coura, a zona de caça associativa de Travanca (processo n.º 1615 do Instituto Florestal).
 
