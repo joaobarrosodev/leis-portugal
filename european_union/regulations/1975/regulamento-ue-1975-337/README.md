@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-02-13 | Regulamento (CEE) nº 337/75 do Conselho, de 10 de Fevereiro de 1975 |
+| 2004-12-21 | REGULAMENTO (CEE) N o 1946/93 e mais 8 atos |
