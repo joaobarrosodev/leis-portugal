@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Regime Geral das Instituições de Crédito e Sociedades Financeiras
 
 > Nota: [Artigo 12.º, Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111) As referências feitas no presente regime, ao Código do Mercado de Valores Mobiliários, à Câmara dos Revisores Oficiais de Contas, à Comissão da Comunidade Europeia e às Directivas n.os 77/780/CEE e 89/646/CEE são substituídas, respectivamente, por referências ao Código dos Valores Mobiliários, à Ordem dos Revisores Oficiais de Contas, à Comissão Europeia e à Directiva n.º 2000/12/CE.
@@ -54,6 +56,8 @@
 
 ### Capítulo II — Processo de autorização
 
+#### Secção I — Regime geral
+
 [Artigo 16.º — Autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0016.md)
 
 [Artigo 17.º — Instrução do pedido](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0017.md)
@@ -69,6 +73,8 @@
 [Artigo 22.º — Revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0022.md)
 
 [Artigo 23.º — Competência e forma da revogação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0023.md)
+
+#### Secção II — Regime especial
 
 [Artigo 24.º — Âmbito de aplicação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0024.md)
 
@@ -206,11 +212,9 @@
 
 [Artigo 76.º — Critério de diligência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0076.md)
 
-### Capítulo II — Segredo profissional
-
 [Artigo 77.º — Códigos de conduta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077.md)
 
-### Capítulo III — Conflitos de interesses
+### Capítulo II — Segredo profissional
 
 [Artigo 78.º — Dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0078.md)
 
@@ -226,11 +230,13 @@
 
 [Artigo 84.º — Violação do dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0084.md)
 
-### Capítulo IV — Defesa da concorrência e publicidade
+### Capítulo III — Conflitos de interesses
 
 [Artigo 85.º — Crédito a membros dos órgãos sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0085.md)
 
 [Artigo 86.º — Outras operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086.md)
+
+### Capítulo IV — Defesa da concorrência e publicidade
 
 [Artigo 87.º — Defesa da concorrência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0087.md)
 
@@ -402,11 +408,11 @@
 
 [Artigo 163.º — Aplicação de recursos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0163.md)
 
-[Artigo 164.º — Depósitos excluídos da garantia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0164.md)
+[Artigo 164.º — Depósitos garantidos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0164.md)
 
-[Artigo 165.º — Limites da garantia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0165.md)
+[Artigo 165.º — Depósitos excluídos da garantia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0165.md)
 
-[Artigo 166.º — Recusa do reembolso](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0166.md)
+[Artigo 166.º — Limites da garantia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0166.md)
 
 [Artigo 167.º — Efectivação do reembolso](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0167.md)
 

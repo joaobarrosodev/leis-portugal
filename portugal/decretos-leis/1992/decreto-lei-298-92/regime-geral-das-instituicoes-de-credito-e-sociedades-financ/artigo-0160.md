@@ -1,11 +1,7 @@
 ###### Artigo 160.º — Contribuições iniciais
 
-1 - As instituições de crédito participantes e em actividade à data da entrada em vigor deste diploma entregarão ao Fundo uma contribuição inicial no prazo de 120 dias a contar da mesma data.
+1 - No prazo de 30 dias a contar do registo do início da sua actividade, as instituições de crédito participantes entregarão ao Fundo uma contribuição inicial cujo valor será fixado por aviso do Banco de Portugal, sob proposta do Fundo.
 
-2 - O valor da contribuição inicial de cada instituição de crédito será fixado por portaria do Ministro das Finanças, sob proposta da comissão directiva, em função do valor médio dos saldos mensais dos depósitos dos 12 meses anteriores à data da entrada em vigor do presente diploma, não considerando os depósitos excluídos nos termos do artigo 164.º
+2 - São dispensadas de contribuição inicial as instituições de crédito que resultem de operações de fusão, cisão ou transformação de participantes no Fundo.
 
-3 - O Banco de Portugal fixará o valor da contribuição inicial das instituições de crédito participantes e em actividade à data da entrada em vigor deste diploma, às quais, em virtude da data do início da actividade, não seja possível aplicar o disposto no número anterior.
-
-4 - O Banco de Portugal pagará ao Fundo, no prazo referido no n.º 1, uma contribuição de valor igual à soma das contribuições mencionadas nos números anteriores.
-
-5 - As instituições de crédito que de futuro venham a integrar o Fundo entregar-lhe-ão, no prazo de 60 dias a contar do início da sua actividade, uma contribuição inicial, cujo valor o Banco de Portugal fixará caso a caso, tendo em conta as contribuições iniciais das instituições de crédito de dimensão similar.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 246/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1995-563978), em vigor a partir de 1995-09-19, produz efeitos a partir de 1995-07-01

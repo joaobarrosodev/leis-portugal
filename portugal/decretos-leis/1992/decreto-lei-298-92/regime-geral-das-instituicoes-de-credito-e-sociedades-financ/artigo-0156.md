@@ -4,16 +4,18 @@
 
 a) As instituições de crédito com sede em Portugal autorizadas a receber depósitos;
 
-b) As instituções de crédito com sede noutros Estados membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, a menos que esses depósitos estejam cobertos por um sistema de garantia do país de origem;
+b) As instituições de crédito com sede em países que não sejam membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, salvo se esses depósitos estiverem cobertos por um sistema de garantia do país de origem em termos que o Banco de Portugal considere equivalentes aos proporcionados pelo Fundo e sem prejuízo de acordos bilaterais existentes sobre a matéria;
 
-c) As instituições de crédito com sede em países que não sejam membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, salvo se esses depósitos estiverem cobertos por um sistema de garantia do país de origem em termos que o Banco de Portugal considere adequados e sem prejuízo de acordos bilaterais existentes sobre a matéria.
+c) Até 31 de Dezembro de 1999, as instituições de crédito constantes do anexo III da Directiva n.º 94/19/CE, do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativamente aos depósitos captados pelas suas sucursais em Portugal.
 
-2 - Relativamente às instituições de crédito referidas na alínea a) do número anterior, a garantia abrange:
+2 - Em complemento da garantia prevista no sistema do país de origem, podem participar no Fundo as instituições de crédito com sede noutros Estados membros da Comunidade Europeia, relativamente aos depósitos captados pelas suas sucursais em Portugal, se o nível ou o âmbito daquela garantia forem inferiores aos proporcionados pelo Fundo.
 
-a) Os depósitos captados em Portugal;
+3 - As instituições de crédito referidas no número anterior ficarão sujeitas às normas legais e regulamentares relativas ao Fundo.
 
-b) Os depósitos captados por sucursais em outro Estado membro da Comunidade Europeia, a menos que o país de acolhimento imponha como obrigatória a participação no respectivo sistema de garantia;
+4 - O Banco de Portugal definirá, por aviso e com observância dos princípios estabelecidos nos artigos 160.º a 162.º, as condições segundo as quais as instituições de crédito referidas no n.º 2 poderão participar no Fundo e dele ser excluídas.
 
-c) Os depósitos captados em outro Estado membro da Comunidade Europeia em regime de prestação de serviços.
+5 - Se uma das instituições de crédito mencionadas no n.º 2 for excluída do Fundo, os depósitos efectuados nas suas sucursais anteriormente à data da exclusão continuarão por ele garantidos até à data dos seus próximos vencimentos.
 
-3 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+6 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 246/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1995-563978), em vigor a partir de 1995-09-19, produz efeitos a partir de 1995-07-01

@@ -1,19 +1,19 @@
-###### Artigo 165.º — Limites da garantia
+###### Artigo 165.º — Depósitos excluídos da garantia
 
-1 - O Fundo garante o reembolso da totalidade do valor global dos saldos em dinheiro de cada depositante, sempre que esse valor não ultrapasse o montante fixado por portaria do Ministro das Finanças, ouvido o Banco de Portugal.
+Excluem-se da garantia de reembolso:
 
-2 - No caso de depósitos cujo saldo global ultrapasse o montante fixado nos termos do número anterior, serão consideradas parcelas iguais a esse montante, no máximo de três, garantindo o Fundo o reembolso de 100% da primeira, 75% da segunda e 50% da terceira.
+a) Os depósitos constituídos em seu nome e por sua própria conta por instituições de crédito, sociedades financeiras, instituições financeiras, empresas seguradoras, sociedades gestoras de fundos de pensões ou entidades do sector público administrativo;
 
-3 - Para os efeitos dos números anteriores, considerar-se-ão os saldos existentes à data em que se verificar a indisponibilidade dos depósitos.
+b) Os depósitos decorrentes de operações em relação às quais tenha sido proferida uma condenação penal, transitada em julgado, pela prática de actos de branqueamento de capitais;
 
-4 - O valor global referido nos números anteriores será determinado com observância dos seguintes critérios:
+c) Os depósitos constituídos em nome de fundos de investimento, fundos de pensões ou outras instituições de investimento colectivo;
 
-a) Considerar-se-á o conjunto das contas de depósito de que o interessado seja titular na instituição em causa, independentemente da sua modalidade;
+d) Os depósitos de que sejam titulares membros dos órgãos de administração ou fiscalização da instituição de crédito, accionistas que nela detenham participações qualificadas, revisores oficiais de contas ao serviço da instituição, auditores externos que lhe prestem serviços de auditoria ou pessoas com estatuto semelhante noutras empresas que se encontrem em relação de domínio ou de grupo com a instituição;
 
-b) Incluir-se-ão nos saldos dos depósitos os respectivos juros, contados até à data referida no n.º 3;
+e) Os depósitos de que sejam titulares cônjuge, parentes ou afins em 1.º grau ou terceiros que actuem por conta de depositantes referidos na alínea anterior;
 
-c) Serão convertidos em escudos, ao câmbio da mesma data, os saldos dos depósitos expressos em moeda estrangeira constituídos nos estabelecimentos da instituição em Portugal;
+f) Os depósitos de que sejam titulares empresas que se encontrem em relação de domínio ou de grupo com a instituição de crédito;
 
-d) Presumir-se-á inelidivelmente que pertencem em partes iguais aos titulares os saldos das contas colectivas, quer conjuntas, quer solidárias;
+g) Os depósitos relativamente aos quais o titular tenha injustificadamente obtido da instituição de crédito, a título individual, taxas ou outras vantagens financeiras que tenham contribuído para agravar a situação financeira da instituição de crédito.
 
-e) Pressumir-se-á inelidivelmente que pertencem aos representados as contas abertas em nome de representantes, legais ou voluntários.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 246/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1995-563978), em vigor a partir de 1995-09-19, produz efeitos a partir de 1995-07-01
