@@ -16,8 +16,10 @@ Para ser presente a Assembleia Nacional.
 
 Lista dos direitos fiscais
 
-(Artigo 6.º da Convenção da Associação Europeia do Comércio Livre)
+(Artigo 6.º da Convenção da Associação Europeia de Comércio Livre)
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1965/01/00100/00010008.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1966/12/29800/23192324.pdf)
 
-Ministério das Finanças, 2 de Janeiro de 1965. - O Ministro das Finanças, António Manuel Pinto Barbosa.
+Ministério das Finanças, 26 de Dezembro de 1966. - O Ministro das Finanças, Ulisses Cruz de Aguiar Cortês.
+
+> Alterado pelo/a [Decreto-Lei n.º 47417](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47417-1966-477836), publicado em 1966-12-26.
