@@ -1,0 +1,5 @@
+#### Secção II — Transição clássica
+
+SUBSECÇÃO 1
+
+Âmbito de aplicação
