@@ -3,3 +3,5 @@
 [Diploma](preambulo.md)
 
 [Artigo](artigo.md)
+
+[Assinatura](assinatura.md)
