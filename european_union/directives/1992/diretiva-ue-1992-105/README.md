@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-01-08 | Directiva 92/105/CEE da Comissão, de 3 de Dezembro de 1992 |
+| 2005-03-23 | DIRECTIVA 2005/17/CE DA COMISSÃO de 2 de Março de 2005 |
