@@ -4,9 +4,9 @@
 
 a) Constituição das entidades beneficiárias;
 
-b) Instalações, equipamentos e meios de transporte;
+b) Instalações, equipamentos e viaturas;
 
-c) Arranque da organização, recursos humanos e outras despesas de funcionamento por um período máximo de cinco anos;
+c) Recursos humanos e outras despesas de funcionamento por um período máximo de cinco anos;
 
 d) Garantias exigidas no âmbito da análise de risco do projecto até à libertação da última parcela do incentivo.
 
@@ -22,6 +22,8 @@ d) Outras despesas de funcionamento: 5000 euros/ano;
 
 e) Despesas com garantias: 7750 euros.
 
-3 - As despesas com viaturas só são consideradas quando resultantes de um contrato de leasing, não podendo essa despesa exceder 50% do montante máximo elegível para o conjunto das despesas referidas na alínea b) do número anterior.
+3 - As despesas com viaturas só são elegíveis quando resultantes de um contrato de leasing, não podendo essa despesa exceder 20% do montante elegível da candidatura, até ao limite de (euro) 30000.
 
-4 - Os recursos humanos para a área administrativa são elegíveis na proporção máxima de um administrativo por cada dois técnicos com formação florestal.
+4 - As despesas com a contratação de recursos humanos para a área administrativa, com excepção da primeira, são elegíveis desde que seja respeitada a relação de, pelo menos, um administrativo para mais dois técnicos com formação florestal.
+
+> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.

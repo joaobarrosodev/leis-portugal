@@ -10,7 +10,9 @@ c) Dispor de contabilidade e comprometer-se a manter registos e comprovativos da
 
 d) Apresentar um plano de acção, reportado ao período da candidatura, devidamente fundamentado, quantificado e calendarizado;
 
-e) No caso da constituição de um núcleo de uma organização de produtores florestais, aquela deve decorrer de uma decisão tomada em assembleia geral e terá de contar com meios humanos afectos à sua actividade, de acordo com o disposto no n.º 4 do artigo 6.º
+e) Ter ao seu serviço, a tempo inteiro, pelo menos um técnico com formação florestal;
+
+f) No caso da constituição de um núcleo de uma organização de produtores florestais, aquela deve decorrer de uma decisão tomada em assembleia geral e o requisito referido na alínea anterior deve ser observado relativamente ao núcleo.
 
 2 - O plano de acção a que se refere a alínea d) do número anterior deve incluir, no mínimo, os seguintes elementos:
 
@@ -33,3 +35,5 @@ h) Número actual e perspectivas futuras de novos associados e área florestal a
 3 - O plano de acção deve ser plurianual e abranger, pelo menos, o período de tempo correspondente à execução dos investimentos a apoiar.
 
 4 - Durante o período de execução do projecto, os beneficiários devem apresentar relatórios anuais de actividades com o balanço entre as actividades programadas e as executadas e a justificação de eventuais desvios.
+
+> Alterado pelo/a [Portaria n.º 1103-B/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304), publicado em 2001-09-15.
