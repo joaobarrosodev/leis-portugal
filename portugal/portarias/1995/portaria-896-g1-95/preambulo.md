@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia da Foz do Arelho, município das Caldas da Rainha, com uma área de 430 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Foz do Arelho, município das Caldas da Rainha, com a área de 245 ha.
+
+> Alterado pelo/a [Portaria n.º 850/97](https://diariodarepublica.pt/dr/detalhe/portaria/850-1997-642891), publicado em 1997-09-06.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 850/97](https://diariodarepublica.pt/dr/detalhe/portaria/850-1997-642891), publicado em 1997-09-06.
 
 2.º Pelo presente diploma é concessionada, pelo período de 20 anos, à Associação de Caçadores da Freguesia da Serra do Bouro (registo no Instituto Florestal n.º 3.1153.92), com sede na Estrada de Aviela, Cidade, Serra do Bouro, Caldas da Rainha, a zona de caça associativa da freguesia da Foz do Arelho (processo n.º 1877 do Instituto Florestal).
 
@@ -30,4 +36,4 @@ Assinada em 13 de Julho de 1995.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/07/162b02/00270027.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/206b00/47274728.pdf)
