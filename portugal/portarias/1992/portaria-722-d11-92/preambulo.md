@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Vale, São Jorge e Ermelo, município de Arcos de Valdevez, com uma área de 1990 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Vale, São Jorge e Ermelo, município de Arcos de Valdevez, com a área de 1365 ha.
+
+> Alterado pelo/a [Portaria n.º 938/97](https://diariodarepublica.pt/dr/detalhe/portaria/938-1997-650322), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 938/97](https://diariodarepublica.pt/dr/detalhe/portaria/938-1997-650322), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, à Associação Cultural e Recreativa de São Jorge (registo na Direcção-Geral das Florestas n.º 1.1036.91), com sede em São Jorge, Arcos de Valdevez, a zona de caça associativa do Gião (processo n.º 1049 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 1 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02070207.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/09/211b00/48844884.pdf)
