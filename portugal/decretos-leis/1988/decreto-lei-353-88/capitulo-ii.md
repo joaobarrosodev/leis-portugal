@@ -4,7 +4,9 @@ Art. 4.º - 1 - O capital social será, em qualquer momento, representado por ac
 
 a) As acções do tipo A serão nominativas e só podem ser detidas pelo Estado, por pessoas colectivas públicas ou por outras entidades que, por imposição legal, devam pertencer ao sector público;
 
-b) As acções do tipo B serão nominativas ou ao portador, podendo ser detidas por entidades públicas ou privadas.
+b) As acções do tipo B são nominativas ou ao portador em regime de registo, podendo delas ser titulares entidades públicas ou privadas.
+
+> Alterado pelo/a [Decreto-Lei n.º 71/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1989-612829), publicado em 1989-03-03.
 
 2 - Serão obrigatoriamente do tipo A:
 
