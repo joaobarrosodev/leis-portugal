@@ -25,3 +25,5 @@ d) Doutor.
 8 - O ensino universitário e o ensino politécnico são articulados entre si pelo reconhecimento mútuo do valor da formação e competências adquiridas em cada unidade e ainda através de um sistema de créditos baseado na análise dos planos de estudo.
 
 9 - A duração dos cursos superiores que conferem graus deve ser regulamentada de forma a garantir o nível científico da formação adquirida.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 115/97 - Diário da República n.º 217/1997, Série I-A de 1997-09-19](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), em vigor a partir de 1997-09-24

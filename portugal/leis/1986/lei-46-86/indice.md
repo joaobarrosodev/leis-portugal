@@ -2,6 +2,8 @@
 
 [Diploma — Lei de Bases do Sistema Educativo](preambulo.md)
 
+### Capítulo I — Âmbito e princípios
+
 [Artigo 1.º — (Âmbito e definição)](artigo-0001.md)
 
 [Artigo 2.º — (Princípios gerais)](artigo-0002.md)
@@ -9,6 +11,8 @@
 [Artigo 3.º — (Princípios organizativos)](artigo-0003.md)
 
 ### Capítulo II — (Organização do sistema educativo)
+
+[Artigo 4.º — (Organização geral do sistema educativo)](artigo-0004.md)
 
 #### Secção I — Educação pré-escolar
 
@@ -157,3 +161,5 @@
 [Artigo 63.º — (Disposições finais)](artigo-0066.md)
 
 [Artigo 64.º — (Norma revogatória)](artigo-0067.md)
+
+[Assinatura](assinatura.md)
