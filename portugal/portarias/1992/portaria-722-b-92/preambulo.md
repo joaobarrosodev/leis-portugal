@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Vilar Formoso, São Pedro de Rio Seco e Naves, município de Almeida, com uma área de 2998 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Vilar Formoso, São Pedro de Rio Seco e Naves, município de Almeida, com a área de 2719,25 ha.
+
+> Alterado pelo/a [Portaria n.º 932/97](https://diariodarepublica.pt/dr/detalhe/portaria/932-1997-650332), publicado em 1997-09-12.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 932/97](https://diariodarepublica.pt/dr/detalhe/portaria/932-1997-650332), publicado em 1997-09-12.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caça e Pesca de Vilar Formoso (registo na Direcção-Geral das Florestas n.º 2.075.87), com sede em Vilar Formoso, Almeida, a zona de caça associativa das freguesias de Vilar Formoso, São Pedro de Rio Seco e Naves (processo n.º 936 da Direcção-Geral das Florestas).
 
