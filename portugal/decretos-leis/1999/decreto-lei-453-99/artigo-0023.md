@@ -8,8 +8,10 @@ b) Os valores mobiliários adquiridos por conta do fundo, nos termos do n.º 2 d
 
 c) Os montantes resultantes de empréstimos contraídos pela sociedade gestora por conta do fundo, de acordo com o artigo 13.º, desde que o regulamento de gestão o permita.
 
-2 - Podem ser depositárias as instituições de crédito referidas nas alíneas a) a f) do artigo 3.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, que disponham de fundos próprios não inferiores a 1,5 milhões de contos.
+2 - Podem ser depositárias as instituições de crédito referidas nas alíneas a) a f) do artigo 3.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, que disponham de fundos próprios não inferiores a (euro) 7500000.
 
-3 - O depositário deve ter a sua sede em Portugal ou, se tiver a sua sede em outro Estado membro da Comunidade Europeia, deve estar estabelecido em Portugal através de sucursal.
+3 - O depositário deve ter a sua sede em Portugal ou, se tiver a sua sede em outro Estado-Membro da Comunidade Europeia, deve estar estabelecido em Portugal através de sucursal.
 
 4 - As relações entre a sociedade gestora e o depositário são regidas por contrato escrito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

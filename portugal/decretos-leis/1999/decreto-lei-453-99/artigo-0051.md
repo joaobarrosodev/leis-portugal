@@ -1,9 +1,7 @@
-###### Artigo 51.º — Regulamentação
+###### Artigo 51.º — Caducidade da autorização
 
-A CMVM pode estabelecer, por regulamento:
+1 - A autorização caduca se a sociedade de titularização de créditos não iniciar a actividade no prazo de nove meses a contar da sua notificação.
 
-a) Regras sobre o registo de ofertas de valores mobiliários por sociedades de titularização de créditos;
+2 - A CMVM pode, a pedido dos interessados, prorrogar o prazo referido no número anterior por igual período.
 
-b) Regras relativas à utilização de instrumentos financeiros derivados por sociedades de titularização de créditos;
-
-c) As condições em que os credores obrigacionistas, em caso de incumprimento, podem ter acesso à chave do código a que alude o n.º 4 do artigo 48.º
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

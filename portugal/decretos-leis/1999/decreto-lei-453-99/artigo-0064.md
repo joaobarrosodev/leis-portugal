@@ -1,0 +1,5 @@
+###### Artigo 64.º — Limites da emissão
+
+As emissões de obrigações titularizadas não estão sujeitas aos limites estabelecidos no artigo 349.º do Código das Sociedades Comerciais.
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

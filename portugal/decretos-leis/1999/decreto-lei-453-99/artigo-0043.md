@@ -1,15 +1,11 @@
-###### Artigo 43.º — Recursos financeiros
+###### Artigo 43.º — Fundos próprios
 
-1 - As sociedades de titularização de créditos só podem financiar a sua actividade com fundos próprios e através da emissão de obrigações, de acordo com os artigos 46.º e seguintes.
+1 - Os fundos próprios das sociedades de titularização de créditos não podem ser inferiores às seguintes percentagens do valor líquido das obrigações titularizadas por si emitidas que se encontrem em circulação:
 
-2 - As sociedades de titularização de créditos podem:
+a) Até (euro) 75000000 - 0,5%;
 
-a) Realizar as operações cambiais necessárias ao exercício da sua actividade e celebrar contratos sobre derivados para cobertura de riscos;
+b) No excedente - 1(por mil).
 
-b) Adquirir, a título acessório, valores mobiliários cotados em mercado regulamentado, títulos de dívida, pública e privada, de curto prazo.
+2 - A CMVM, por regulamento, fixará os elementos que podem integrar os fundos próprios das sociedades de titularização de créditos.
 
-3 - Às sociedades de titularização de créditos fica vedado:
-
-a) Adquirir obrigações próprias;
-
-b) Emitir obrigações de caixa, nos termos do Decreto-Lei n.º 408/91, de 17 de Outubro.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

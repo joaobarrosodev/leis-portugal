@@ -100,34 +100,80 @@
 
 #### Secção I — Das sociedades de titularização de créditos
 
-[Artigo 39.º — Noção](artigo-0039.md)
+##### Subsecção I — Requisitos gerais
 
-[Artigo 40.º — Objecto](artigo-0040.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
 
-[Artigo 41.º — Transmissão de créditos](artigo-0041.md)
+[Artigo 39.º — Tipo e objecto](artigo-0039.md)
 
-[Artigo 42.º — Firma e capital social](artigo-0042.md)
+[Artigo 40.º — Firma e capital social](artigo-0040.md)
 
-[Artigo 43.º — Recursos financeiros](artigo-0043.md)
+[Artigo 41.º — Idoneidade, disponibilidade e experiência profissional dos membros dos órgãos de administração e de fiscalização](artigo-0041.md)
 
-[Artigo 44.º — Alterações societárias relevantes](artigo-0044.md)
+[Artigo 42.º — Idoneidade dos titulares de participações qualificadas](artigo-0042.md)
 
-[Artigo 45.º — Isenções](artigo-0045.md)
+[Artigo 43.º — Fundos próprios](artigo-0043.md)
 
-[Artigo 46.º — Requisitos gerais](artigo-0046.md)
+[Artigo 44.º — Recursos financeiros](artigo-0044.md)
 
-[Artigo 47.º — Obrigações titularizadas](artigo-0047.md)
+[Artigo 45.º — Transmissão de créditos](artigo-0045.md)
 
-[Artigo 48.º — Princípio da segregação](artigo-0048.md)
+[Artigo 46.º — Actividade](artigo-0046.md)
 
-[Artigo 49.º — Garantias dos credores obrigacionistas](artigo-0049.md)
+##### Subsecção II — Autorização
 
-[Artigo 50.º — Limites de emissão](artigo-0050.md)
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
 
-[Artigo 51.º — Regulamentação](artigo-0051.md)
+[Artigo 47.º — Autorização](artigo-0047.md)
 
-[Artigo 52.º — Actividade de intermediação em valores mobiliários](artigo-0052.md)
+[Artigo 48.º — Instrução do pedido](artigo-0048.md)
 
-#### Secção II — Emissão de obrigações
+[Artigo 49.º — Decisão](artigo-0049.md)
+
+[Artigo 50.º — Recusa de autorização](artigo-0050.md)
+
+[Artigo 51.º — Caducidade da autorização](artigo-0051.md)
+
+[Artigo 52.º — Revogação da autorização](artigo-0052.md)
+
+##### Subsecção III — Registo
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
+
+[Artigo 53.º — Registo](artigo-0053.md)
+
+[Artigo 54.º — Elementos sujeitos a registo](artigo-0054.md)
+
+[Artigo 55.º — Processo de registo](artigo-0055.md)
+
+[Artigo 56.º — Recusa de registo ou de averbamento](artigo-0056.md)
+
+[Artigo 57.º — Cancelamento do registo](artigo-0057.md)
+
+[Artigo 58.º — Registo dos membros dos órgãos de administração e de fiscalização](artigo-0058.md)
+
+[Artigo 59.º — Comunicação e registo de participação qualificada](artigo-0059.md)
+
+#### Secção II — Emissão de obrigações titularizadas
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
+
+[Artigo 60.º — Requisitos gerais](artigo-0060.md)
+
+[Artigo 61.º — Reembolso das obrigações titularizadas](artigo-0061.md)
+
+[Artigo 62.º — Princípio da segregação](artigo-0062.md)
+
+[Artigo 63.º — Garantia dos credores obrigacionistas](artigo-0063.md)
+
+[Artigo 64.º — Limites da emissão](artigo-0064.md)
+
+[Artigo 65.º — Supervisão e regulamentação](artigo-0066.md)
 
 ### Capítulo IV — Disposições finais
+
+[Artigo 66.º — Actividade de intermediação em valores mobiliários](artigo-0067.md)
+
+[Artigo 67.º — Ilícitos de mera ordenação social](artigo-0068.md)
+
+[Assinatura](assinatura.md)

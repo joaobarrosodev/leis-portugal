@@ -1,17 +1,17 @@
-###### Artigo 41.º — Transmissão de créditos
+###### Artigo 41.º — Idoneidade, disponibilidade e experiência profissional dos membros dos órgãos de administração e de fiscalização
 
-1 - Sem prejuízo do disposto no número seguinte, as sociedades de titularização de créditos só podem ceder créditos a fundos de titularização de créditos e a outras sociedades de titularização de créditos.
+1 - Os membros dos órgãos de administração e de fiscalização de sociedade de titularização de créditos devem ser pessoas cuja idoneidade e disponibilidade dêem garantias de gestão sã e prudente e possuir a experiência profissional adequada ao exercício das suas funções.
 
-2 - As sociedades de titularização de créditos podem ainda transmitir os créditos de que sejam titulares nos seguintes casos:
+2 - Na apreciação da idoneidade dos membros dos órgãos de administração e de fiscalização deve atender-se ao modo como a pessoa gere habitualmente os negócios ou exerce a profissão, em especial nos aspectos que revelem incapacidade para decidir de forma ponderada e criteriosa, ou tendência para não cumprir pontualmente as suas obrigações ou para ter comportamentos incompatíveis com a preservação da confiança do mercado.
 
-a) Não cumprimento das obrigações correspondentes aos créditos;
+3 - De entre outras circunstâncias atendíveis, considera-se indiciador de falta de idoneidade o facto de a pessoa ter sido:
 
-b) Revelação de vícios ocultos ao cedente nos termos do respectivo contrato de cessão.
+a) Condenada por crime de branqueamento de capitais, manipulação do mercado, abuso de informação, falsificação, furto, abuso de confiança, roubo, burla, extorsão, infidelidade, usura, frustração de créditos, falência dolosa ou não intencional, favorecimento de credores, receptação, apropriação ilegítima, corrupção ou emissão de cheques sem provisão;
 
-3 - Nos casos previstos no número anterior, os créditos só podem ser transmitidos por valor igual ou superior ao valor nominal se o cessionário for:
+b) Declarada falida ou julgada responsável por falência de pessoa colectiva, nos termos previstos nos artigos 126.º-A e 126.º-B do Código dos Processos Especiais de Recuperação da Empresa e de Falência;
 
-a) Detentor de uma participação qualificada na sociedade de titularização de créditos, nos termos do n.º 7 do artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro;
+c) Condenada em processo de contra-ordenação iniciado pela CMVM, pelo Banco de Portugal ou pelo Instituto de Seguros de Portugal;
 
-b) Membro dos órgãos sociais da sociedade de titularização de créditos;
+d) Afastada do exercício das suas funções por força de suspensão preventiva, total ou parcial, daquelas funções, nos termos da alínea a) do n.º 1 do artigo 412.º do Código dos Valores Mobiliários, e até que cesse essa suspensão.
 
-c) Sociedades em que as pessoas referidas na alínea anterior detenham participação qualificada.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

@@ -1,5 +1,5 @@
-###### Artigo 47.º — Obrigações titularizadas
+###### Artigo 47.º — Autorização
 
-1 - As sociedades de titularização de créditos podem emitir obrigações cujo reembolso seja garantido por créditos que lhe estão exclusivamente afectos, designadas «obrigações titularizadas».
+A constituição de sociedades de titularização de créditos depende de autorização a conceder pela CMVM.
 
-2 - Na emissão de obrigações titularizadas, a sociedade de titularização de créditos afecta uma parte dos créditos por ela adquiridos na medida que se revele necessária ao reembolso do capital e respectivos juros.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

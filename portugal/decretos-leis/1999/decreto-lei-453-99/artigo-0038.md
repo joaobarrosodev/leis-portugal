@@ -2,10 +2,12 @@
 
 1 - Os detentores das unidades de titularização não podem exigir a liquidação e partilha dos fundos.
 
-2 - Os fundos devem ser liquidados e partilhados no termo do prazo da respectiva duração, só podendo ser liquidados e partilhados antes do termo daquele prazo se o respectivo regulamento de gestão o admitir, designadamente caso os activos residuais representem menos de 10% do montante mínimo de créditos detidos pelo fundo desde o momento da respectiva constituição ou em caso de concentração da totalidade das unidades de titularização numa única entidade.
+2 - Os fundos devem ser liquidados e partilhados no termo do prazo da respectiva duração, só podendo ser liquidados e partilhados antes do termo daquele prazo se o respectivo regulamento de gestão o admitir, designadamente em caso de concentração da totalidade das unidades de titularização numa única entidade.
 
 3 - Os fundos podem ainda ser liquidados e partilhados antes do termo do prazo de duração por determinação da CMVM no caso de ser revogada a autorização da sociedade gestora ou de se verificar outra causa de dissolução da sociedade, não sendo esta substituída.
 
 4 - A conta de liquidação do fundo e a aplicação dos montantes apurados deve ser objecto de apreciação por auditor registado na CMVM.
 
 5 - Os créditos que integrem o fundo à data da liquidação devem ser transmitidos nos termos e condições previstos no regulamento de gestão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

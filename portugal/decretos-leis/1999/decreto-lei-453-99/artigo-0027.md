@@ -32,7 +32,7 @@ c) A adequação da estrutura da operação, incluindo os meios necessários par
 
 d) A natureza e adequação das eventuais garantias de que beneficiem os detentores das unidades de titularização;
 
-e) O risco de solvabilidade inerente a cada unidade de titularização emitida pelo fundo.
+e) O risco de insolvência inerente a cada unidade de titularização.
 
 5 - Se a entidade cedente dos créditos a adquirir pelo fundo for instituição de crédito, sociedade financeira, empresa de seguros, fundo de pensões ou sociedade gestora de fundos de pensões, a autorização depende de parecer favorável a emitir pelo Banco de Portugal ou pelo Instituto de Seguros de Portugal, consoante o caso.
 
@@ -43,3 +43,5 @@ e) O risco de solvabilidade inerente a cada unidade de titularização emitida p
 8 - A decisão deve ser notificada pela CMVM à requerente no prazo de 30 dias a contar da data de recepção do pedido ou, se for o caso, da recepção dos pareceres previstos no n.º 3, das informações complementares ou dos documentos alterados a que se refere o número anterior, mas em caso nenhum depois de decorridos 90 dias sobre a data de apresentação do pedido.
 
 9 - Quando a sociedade gestora requeira que a emissão das unidades de titularização se realize por recurso a subscrição pública, a concessão de autorização implica o registo da oferta pública de subscrição.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

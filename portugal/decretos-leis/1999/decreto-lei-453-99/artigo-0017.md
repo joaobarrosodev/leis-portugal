@@ -2,8 +2,10 @@
 
 1 - As sociedades gestoras de fundos de titularização de créditos são sociedades financeiras que adoptam o tipo de sociedade anónima.
 
-2 - O capital social das sociedades gestoras deve encontrar-se obrigatoriamente representado por acções nominativas ou ao portador registadas.
+2 - O capital social das sociedades gestoras deve encontrar-se obrigatoriamente representado por acções nominativas.
 
 3 - A firma das sociedades gestoras deve incluir a expressão «sociedade gestora de fundos de titularização de créditos» ou a abreviatura SGFTC.
 
 4 - É vedado aos membros dos órgãos de administração das sociedades gestoras e às pessoas que com as mesmas mantiverem contrato de trabalho exercer quaisquer funções em outras sociedades gestoras.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10
