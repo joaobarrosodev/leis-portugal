@@ -18,6 +18,4 @@ a) No n.º 2 do artigo 158.º, o agente é punido com pena de prisão de 3 a 15 
 
 b) No n.º 3 do artigo 158.º, o agente é punido com pena de prisão de 8 a 16 anos.
 
-3 - Se a pessoa raptada for menor de 16 anos ou incapaz de se defender ou de opor resistência, as penas previstas nos números anteriores são agravadas de um terço nos seus limites mínimos e máximos.
-
-4 - É correspondentemente aplicável o disposto no n.º 4 do artigo 158.º
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

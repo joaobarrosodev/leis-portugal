@@ -1,5 +1,7 @@
 ###### Artigo 164.º — Violação
 
-1 - Quem tiver cópula com mulher, por meio de violência, ameaça grave, ou depois de, para realizar a cópula, a ter tornado inconsciente ou posto na impossibilidade de resistir, ou, ainda, pelos mesmos meios, a constranger a tê-la com terceiro, é punido com pena de prisão de 3 a 10 anos.
+1 - Quem, por meio de violência, ameaça grave, ou depois de, para esse fim, a ter tornado inconsciente ou posto na impossibilidade de resistir, constranger outra pessoa a sofrer ou a praticar, consigo ou com outrem, cópula, coito anal ou coito oral é punido com pena de prisão de 3 a 10 anos.
 
-2 - Com a mesma pena é punido quem, nos termos previstos no número anterior, tiver coito anal com outra pessoa, ou a constranger a tê-lo com terceiro.
+2 - Quem, abusando de autoridade resultante de uma relação de dependência hierárquica, económica ou de trabalho, constranger outra pessoa, por meio de ordem ou ameaça não compreendida no número anterior, a sofrer ou a praticar cópula, coito anal ou coito oral, consigo ou com outrem, é punido com pena de prisão até 3 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

@@ -296,9 +296,9 @@
 
 [Artigo 100.º — Interdição de actividades](codigo-penal/artigo-0100.md)
 
-[Artigo 101.º — Cassação da licença de condução de veículo motorizado](codigo-penal/artigo-0101.md)
+[Artigo 101.º — Cassação da licença e interdição da concessão da licença de condução de veículo motorizado](codigo-penal/artigo-0101.md)
 
-[Artigo 102.º — Interdição da concessão da licença](codigo-penal/artigo-0102.md)
+[Artigo 102.º — Aplicação de regras de conduta](codigo-penal/artigo-0102.md)
 
 [Artigo 103.º — Extinção das medidas](codigo-penal/artigo-0103.md)
 
@@ -424,7 +424,7 @@
 
 [Artigo 151.º — Participação em rixa](codigo-penal/artigo-0151.md)
 
-[Artigo 152.º — Maus tratos ou sobrecarga de menores, de incapazes ou do cônjuge](codigo-penal/artigo-0152.md)
+[Artigo 152.º — Maus tratos e infracção de regras de segurança](codigo-penal/artigo-0152.md)
 
 ### Capítulo IV — Dos crimes contra a liberdade pessoal
 
@@ -474,13 +474,13 @@
 
 [Artigo 172.º — Abuso sexual de crianças](codigo-penal/artigo-0172.md)
 
-[Artigo 173.º — Abuso sexual de adolescentes e dependentes](codigo-penal/artigo-0173.md)
+[Artigo 173.º — Abuso sexual de menores dependentes](codigo-penal/artigo-0173.md)
 
-[Artigo 174.º — Estupro](codigo-penal/artigo-0174.md)
+[Artigo 174.º — Actos sexuais com adolescentes](codigo-penal/artigo-0174.md)
 
-[Artigo 175.º — Actos homossexuais com menores](codigo-penal/artigo-0175.md)
+[Artigo 175.º — Actos homossexuais com adolescentes](codigo-penal/artigo-0175.md)
 
-[Artigo 176.º — Lenocínio de menor](codigo-penal/artigo-0176.md)
+[Artigo 176.º — Lenocínio e tráfico de menores](codigo-penal/artigo-0176.md)
 
 #### Secção III — Disposições comuns
 
@@ -586,11 +586,11 @@
 
 [Artigo 220.º — Burla para obtenção de alimentos, bebidas ou serviços](codigo-penal/artigo-0220.md)
 
-[Artigo 221.º — Burla informática](codigo-penal/artigo-0221.md)
+[Artigo 221.º — Burla informática e nas comunicações](codigo-penal/artigo-0221.md)
 
-[Artigo 222.º — Extorsão](codigo-penal/artigo-0222.md)
+[Artigo 222.º — Burla relativa a trabalho ou emprego](codigo-penal/artigo-0222.md)
 
-[Artigo 223.º — Extorsão de documento](codigo-penal/artigo-0223.md)
+[Artigo 223.º — Extorsão](codigo-penal/artigo-0223.md)
 
 [Artigo 224.º — Infidelidade](codigo-penal/artigo-0224.md)
 
@@ -602,7 +602,7 @@
 
 [Artigo 227.º — Insolvência dolosa](codigo-penal/artigo-0227.md)
 
-[Artigo 228.º — Falência não intencional](codigo-penal/artigo-0228.md)
+[Artigo 228.º — Insolvência negligente](codigo-penal/artigo-0228.md)
 
 [Artigo 229.º — Favorecimento de credores](codigo-penal/artigo-0229.md)
 
@@ -634,7 +634,7 @@
 
 [Artigo 239.º — Genocídio](codigo-penal/artigo-0239.md)
 
-[Artigo 240.º — Discriminação racial](codigo-penal/artigo-0240.md)
+[Artigo 240.º — Discriminação racial ou religiosa](codigo-penal/artigo-0240.md)
 
 [Artigo 241.º — Crimes de guerra contra civis](codigo-penal/artigo-0241.md)
 
@@ -756,7 +756,7 @@
 
 ### Capítulo IV — Dos crimes contra a segurança das comunicações
 
-[Artigo 287.º — Captura ou desvio de aeronave, navio ou comboio](codigo-penal/artigo-0287.md)
+[Artigo 287.º — Captura ou desvio de aeronave, navio, comboio ou veículo de transporte colectivo de passageiros](codigo-penal/artigo-0287.md)
 
 [Artigo 288.º — Atentado à segurança de transporte por ar, água ou caminho de ferro](codigo-penal/artigo-0288.md)
 
@@ -840,11 +840,11 @@
 
 [Artigo 320.º — Usurpação de autoridade pública portuguesa](codigo-penal/artigo-0320.md)
 
-##### Subsecção II — Dos crimes contra a capacidade militar e a defesa nacionais
+##### Subsecção II — Dos crimes contra Estados estrangeiros e organizações internacionais
 
-[Artigo 321.º — Mutilação para isenção de serviço militar](codigo-penal/artigo-0321.md)
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07
 
-##### Subsecção III — Dos crimes contra Estados estrangeiros e organizações internacionais
+[Artigo 321.º — Entrega ilícita de pessoa a entidade estrangeira](codigo-penal/artigo-0321.md)
 
 [Artigo 322.º — Crimes contra pessoa que goze de protecção internacional](codigo-penal/artigo-0322.md)
 

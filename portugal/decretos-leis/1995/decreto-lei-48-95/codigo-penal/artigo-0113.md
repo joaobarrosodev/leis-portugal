@@ -13,3 +13,7 @@ b) Aos irmãos e seus descendentes e à pessoa que com o ofendido vivesse em con
 4 - Qualquer das pessoas pertencentes a uma das classes referidas nos n.os 2 e 3 pode apresentar queixa independentemente das restantes.
 
 5 - Quando o direito de queixa não puder ser exercido porque a sua titularidade caberia apenas, no caso, ao agente do crime, pode o Ministério Público dar início ao procedimento se especiais razões de interesse público o impuserem.
+
+6 - Quando o procedimento criminal depender de queixa, o Ministério Público pode, nos casos previstos na lei, dar início ao procedimento quando o interesse da vítima o impuser.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

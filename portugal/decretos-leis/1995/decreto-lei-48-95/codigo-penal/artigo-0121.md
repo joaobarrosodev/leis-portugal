@@ -4,10 +4,14 @@
 
 a) Com a constituição de arguido;
 
-b) Com a notificação da acusação ou, não tendo esta sido deduzida, com a notificação da decisão instrutória que pronunciar o arguido ou com a notificação para a audiência em processo sumaríssimo; ou
+b) Com a notificação da acusação ou, não tendo esta sido deduzida, com a notificação da decisão instrutória que pronunciar o arguido ou com a notificação do requerimento para aplicação da sanção em processo sumaríssimo;
 
 c) Com a declaração de contumácia.
+
+d) Com a notificação do despacho que designa dia para audiência na ausência do arguido.
 
 2 - Depois de cada interrupção começa a correr novo prazo de prescrição.
 
 3 - A prescrição do procedimento criminal tem sempre lugar quando, desde o seu início e ressalvado o tempo de suspensão, tiver decorrido o prazo normal de prescrição acrescido de metade. Quando, por força de disposição especial, o prazo de prescrição for inferior a 2 anos o limite máximo da prescrição corresponde ao dobro desse prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

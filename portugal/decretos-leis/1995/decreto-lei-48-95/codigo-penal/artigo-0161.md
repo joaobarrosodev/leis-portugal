@@ -2,10 +2,8 @@
 
 1 - Quem, com intenção de realizar finalidades políticas, ideológicas, filosóficas ou confessionais, sequestrar ou raptar outra pessoa, ameaçando matá-la, infligir-lhe ofensas à integridade física graves ou mantê-la detida, visando desta forma constranger um Estado, uma organização internacional, uma pessoa colectiva, um agrupamento de pessoas ou uma pessoa singular a uma acção ou omissão, ou a suportar uma actividade, é punido com pena de prisão de 2 a 10 anos.
 
-2 - É correspondentemente aplicável o disposto:
-
-a) No n.º 4 do artigo 158.º; e
-
-b) Nos n.os 2 e 3 do artigo 160.º
+2 - É correspondentemente aplicável o disposto no n.º 2 do artigo 160.º
 
 3 - Quem se aproveitar da tomada de reféns cometida por outrem, com a intenção e para as finalidades de constrangimento referidas no n.º 1, é punido com as penas previstas nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07
