@@ -1,11 +1,13 @@
-###### Artigo 1.º
+###### Artigo 1.º — Prazo e conteúdo
 
-Os titulares de cargos políticos devem apresentar, antes do início do exercício das correspondentes funções, ou em caso de urgência, no prazo máximo de 30 dias contados do dia desse mesmo início, uma declaração do seu património e dos seus rendimentos, da qual conste:
+Os titulares de cargos políticos apresentam no Tribunal Constitucional, no prazo de 60 dias contado da data do início do exercício das respectivas funções, declaração dos seus rendimentos, bem como do seu património e cargos sociais, da qual conste:
 
-a) A descrição dos elementos do seu activo patrimonial, ordenados por grandes rubricas, designadamente do património imobiliário, de quotas, acções ou outras partes sociais do capital de sociedades civis ou comerciais, de direitos sobre barcos, aeronaves ou veículos automóveis, de carteiras de títulos, de contas bancárias a prazo e de direitos de crédito de valor superior a 100 salários mínimos, no País ou no estrangeiro;
+a) A indicação total dos rendimentos brutos constantes da última declaração apresentada para efeitos da liquidação do imposto sobre o rendimento das pessoas singulares, ou que da mesma, quando dispensada, devessem constar;
 
-b) A descrição do respectivo passivo, designadamente em relação ao Estado, a instituições de crédito e a quaisquer empresas, públicas ou privadas, no País ou no estrangeiro;
+b) A descrição dos elementos do seu activo patrimonial, existentes no País ou no estrangeiro, ordenados por grandes rubricas, designadamente do património imobiliário, de quotas, acções ou outras partes sociais do capital de sociedades civis ou comerciais, de direitos sobre barcos, aeronaves ou veículos automóveis, bem como de carteiras de títulos, contas bancárias a prazo, aplicações financeiras equivalentes e direitos de crédito de valor superior a 50 salários mínimos;
 
-c) A menção de cargos sociais que exerçam ou tenham exercido nos 2 anos que precederam a declaração em empresas públicas ou privadas, no País ou no estrangeiro;
+c) A descrição do seu passivo, designadamente em relação ao Estado, a instituições de crédito e a quaisquer empresas, públicas ou privadas, no País ou no estrangeiro;
 
-d) A indicação do rendimento colectável bruto, para efeitos de imposto complementar, bem como dos demais rendimentos, isentos ou não sujeitos ao mesmo imposto, sem inclusão dos rendimentos do cônjuge.
+d) A menção de cargos sociais que exerçam ou tenham exercido nos dois anos que precederam a declaração, no País ou no estrangeiro, em empresas, fundações ou associações de direito público e, sendo os mesmos remunerados, em fundações ou associações de direito privado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/25-1995-434633), em vigor a partir de 1995-11-16
