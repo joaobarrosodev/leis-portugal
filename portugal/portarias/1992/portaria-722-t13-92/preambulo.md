@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Ancas, Paredes do Bairro, São Lourenço do Bairro e Mogofores, município de Anadia, com uma área de 1930,8250 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Ancas, Paredes do Bairro, São Lourenço do Bairro e Mogofores, município de Anadia, com a área de 1800,8250 ha.
+
+> Alterado pelo/a [Portaria n.º 632/97](https://diariodarepublica.pt/dr/detalhe/portaria/632-1997-204191), publicado em 1997-08-08.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 632/97](https://diariodarepublica.pt/dr/detalhe/portaria/632-1997-204191), publicado em 1997-08-08.
 
 2.º Pelo presente diploma é concessionada, pelo período de seis anos, ao Clube de Caça, Pesca, Campismo e Caravanismo de Ancas (registo na Direcção-Geral das Florestas n.º 2.866.91), com sede em Ancas, Anadia, a zona de caça associativa de Ancas (processo n.º 1136 da Direcção-Geral das Florestas).
 
@@ -30,4 +36,4 @@ Assinada em 10 de Julho de 1992.
 
 Pelo Ministro da Agricultura, Álvaro dos Santos Amaro, Secretário de Estado da Agricultura.
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1992/07/161b02/02520253.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/1997/08/182b00/41274127.pdf)
