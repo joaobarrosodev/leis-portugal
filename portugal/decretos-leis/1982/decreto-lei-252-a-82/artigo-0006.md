@@ -22,10 +22,16 @@ c) Direcção de Serviços de Administração;
 
 D) Técnico-normativos:
 
-a) Gabinete para as Relações Aduaneiras Internacionais;
+a) Direcção de Serviços de Cooperação Aduaneira Internacional, Regimes Aduaneiros e Procedimentos Administrativos;
 
-b) Direcção de Serviços de Prevenção e Repressão da Fraude;
+b) Direcção de Serviços de Nomenclatura, Política Pautal, Origens e Relações Externas;
 
-c) Direcção de Serviços de Tráfego, Armazenagem e Benefícios Fiscais.
+c) Direcção de Serviços de Circulação de Mercadorias e de Polícia Agrícola;
+
+d) Direcção de Serviços de Prevenção e Repressão da Fraude;
+
+e) Direcção de Serviços de Tráfego, Armazenagem e Benefícios Fiscais.
 
 2 - Junto da DGA funcionam tribunais técnico-aduaneiros, aos quais serão afectos os processos de carácter técnico que se suscitem nas alfândegas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 438/85 - Diário da República n.º 245/1985, Série I de 1985-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/438-1985-178086), em vigor a partir de 1985-10-29

@@ -82,15 +82,23 @@
 
 [Artigo 29.º — (Natureza e atribuições)](artigo-0029.md)
 
-[Artigo 30.º — (Gabinete para as Relações Aduaneiras Internacionais - Estrutura)](artigo-0030.md)
+[Artigo 30.º — (Direcção de Serviços de Cooperação Aduaneira Internacional, Regimes Aduaneiros e Procedimentos Administrativos - Estrutura).](artigo-0030.md)
 
 [Artigo 31.º — (Divisão de Cooperação Aduaneira Internacional - Atribuições)](artigo-0031.md)
 
-[Artigo 32.º — (Divisão da Integração Económica - Atribuições)](artigo-0032.md)
+[Artigo 32.º — (Divisão dos Regimes Aduaneiros e Procedimentos Administrativos - Atribuições)](artigo-0032.md)
 
-[Artigo 33.º — (Divisão da Nomenclatura e Gestão Pautal - Atribuições)](artigo-0033.md)
+[Artigo 33.º — (Direcção de Serviços de Nomenclatura, Política Pautal, Origens e Relações Externas - Estrutura)](artigo-0033.md)
 
-[Artigo 34.º — (Divisão dos Regimes Económico-Aduaneiros - Atribuições)](artigo-0034.md)
+[Artigo 34.º — (Divisão da Nomenclatura e Política Pautal - Atribuições)](artigo-0034.md)
+
+[Artigo 34.º-B — (Direcção de Serviços de Circulação de Mercadorias e de Política Agrícola - Estrutura)](artigo-0034-b.md)
+
+[Artigo 34.º-C — (Divisão de Circulação de Mercadorias - Atribuições)](artigo-0034-c.md)
+
+[Artigo 34.º-D — (Divisão de Política Agrícola - Atribuições)](artigo-0034-d.md)
+
+[Artigo 34.º-E — (Divisão das Origens e das Relações Externas - Atribuições)](artigo-0034-e.md)
 
 [Artigo 35.º — (Direcção de Serviços de Prevenção e Repressão da Fraude - Atribuições)](artigo-0035.md)
 

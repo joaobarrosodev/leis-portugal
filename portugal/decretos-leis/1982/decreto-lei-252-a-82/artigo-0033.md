@@ -1,21 +1,11 @@
-###### Artigo 33.º — (Divisão da Nomenclatura e Gestão Pautal - Atribuições)
+###### Artigo 33.º — (Direcção de Serviços de Nomenclatura, Política Pautal, Origens e Relações Externas - Estrutura)
 
-São atribuições da Divisão da Nomenclatura e Gestão Pautal:
+A Direcção de Serviços de Nomenclatura, Política Pautal, Origens e Relações Externas compreende:
 
-a) Manter actualizada a Pauta dos Direitos de Importação e as respectivas Notas Explicativas;
+a) A Divisão da Nomenclatura e Política Pautal;
 
-b) Estruturar e harmonizar a Pauta dos Direitos de Importação em função da Pauta Exterior Comum da CEE;
+b) A Divisão das Origens e das Relações Externas.
 
-c) Estudar as interligações entre a Pauta Exterior Comum da CEE e a Nomenclatura para as Estatísticas do Comércio Externo da Comunidade e do Comércio entre os Estados Membros (Nimexe);
-
-d) Compilar os elementos necessários à actualização da Pauta de Serviço em colaboração com o Núcleo de Informática;
-
-e) Difundir os pareceres sobre classificação pautal adoptados pelo Conselho de Cooperação Aduaneira no âmbito do Comité da Nomenclatura e do Comité do Sistema Harmonizado;
-
-f) Proceder ao estudo e compilação dos pareceres sobre classificação pautal emitidos pelo Conselho de Cooperação Aduaneira e por outros comités especializados, providênciando pela sua difusão;
-
-g) Estudar as implicações aduaneiras de carácter pautal incidentes sobre os sistemas de contingentação e limitações pautais;
-
-h) Elaborar normas e instruções para os serviços sobre classificação pautal.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 438/85 - Diário da República n.º 245/1985, Série I de 1985-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/438-1985-178086), em vigor a partir de 1985-10-29
 
 > Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20
