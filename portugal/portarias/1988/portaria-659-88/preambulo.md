@@ -72,7 +72,11 @@ Disciplinas em que se realiza o estágio pedagógico
 
 Local de realização do estágio pedagógico
 
-O estágio pedagógico realiza-se em estabelecimento de ensino público que ministre os 7.º ao 12.º anos de escolaridade, sito na área geográfica do estabelecimento de ensino superior.
+1 - O estágio pedagógico realiza-se em estabelecimento de ensino público que ministre os 7.º ao 12.º anos de escolaridade, sito na área geográfica do estabelecimento de ensino superior.
+
+2 - O estágio pedagógico poderá ainda realizar-se em escolas particulares ou cooperativas com paralelismo pedagógico, em condições a fixar por protocolo, a homologar pelo Ministério da Educação.
+
+> Alterado pelo/a [Portaria n.º 718/95](https://diariodarepublica.pt/dr/detalhe/portaria/718-1995-462977), publicado em 1995-07-05.
 
 6.º
 
