@@ -1,0 +1,3 @@
+###### Artigo 2º — Âmbito de aplicação
+
+Os produtos protegidos por uma patente no território de um Estado-membro e sujeitos, enquanto produtos fitofarmacêuticos, antes da sua colocação no mercado, a um processo de autorização administrativa por força do artigo 4º da Directiva 91/414/CEE (6), ou por força de uma disposição equivalente de direito nacional, caso se trate de um produto fitofarmacêutico cujo pedido de autorização tenha sido apresentado antes da transposição da Directiva 91/414/CEE nesse Estado-membro, podem ser objecto de um certificado, nas condições e segundo as regras previstas no presente regulamento.
