@@ -164,7 +164,7 @@
 
 [Artigo 44.º — Prédios adquiridos ou construídos através do sistema «poupança-emigrante»](anexo/artigo-0044.md)
 
-[Artigo 45.º — Prédios de reduzido valor patrimonial](anexo/artigo-0045.md)
+[Artigo 45.º — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos](anexo/artigo-0045.md)
 
 [Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma](anexo/artigo-0046.md)
 
