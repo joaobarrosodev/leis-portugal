@@ -1,0 +1,5 @@
+###### Artigo 1.º
+
+1 - Por cada registo - 4500$00.
+
+2 - Tratando-se de registo de alteração de nome, firma, residência ou sede - 750$00.
