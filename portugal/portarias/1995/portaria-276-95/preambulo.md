@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro do Mar, o seguinte:
 
 2.º A actualização dos montantes dos subsídios de turno e de isenção de horário de trabalho, calculados, respectivamente, nos termos do n.º 1 do n.º 1.º e do n.º 1 do n.º 9.º da [Portaria n.º 493/88](https://diariodarepublica.pt/dr/detalhe/portaria/493-1988-378489), de 27 de Julho, só produzirá efeitos a partir de 1 de Agosto de 1995, mantendo-se até então os valores resultantes da aplicação do n.º 2.º da [Portaria n.º 229/94](https://diariodarepublica.pt/dr/detalhe/portaria/229-1994-266076), de 15 de Abril.
 
-3.º A remuneração horária para efeito de trabalho extraordinário, subsídio de prevenção e subsídio compensatório do trabalho por turnos mantém os valores resultantes da aplicação dos n.os 2.º e 3.º da [Portaria n.º 229/94](https://diariodarepublica.pt/dr/detalhe/portaria/229-1994-266076), de 15 de Abril.
+3.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 239/96](https://diariodarepublica.pt/dr/detalhe/portaria/239-1996-424146), publicado em 1996-07-04.
 
 4.º É aditado o n.º 5 ao n.º 9.º da [Portaria n.º 493/88](https://diariodarepublica.pt/dr/detalhe/portaria/493-1988-378489), de 27 de Julho, que terá a seguinte redacção:
 
