@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitas ao regime cinegético especial as propriedades englobadas pela poligonal constante da planta anexa, denominadas «Herdades dos Machados, Courela D. Joaquina e Vila Ruiva», com uma área de 2918,4750 ha, situadas na freguesia de Santo Agostinho, concelho de Moura.
 
-2.º Nesta área, até ao dia 31 de Maio de 2001, é concedida à Associação de Caçadores e Conservação de Espécies Cinegéticas dos Pequenos e Médios Agricultores da Herdade dos Machados (registo na Direcção-Geral das Florestas n.º 449889), a exploração de uma zona de caça associativa (processo n.º 183 da Direcção-Geral das Florestas).
+2.º Nesta área, até ao dia 20 de Outubro de 2001, é concedida à Associação de Caçadores e Conservação de Espécies Cinegéticas dos Pequenos e Médios Agricultores da Herdade dos Machados (registo na Direcção-Geral das Florestas n.º 449889), a exploração de uma zona de caça associativa (processo n.º 183 da Direcção-Geral das Florestas).
+
+> Alterado pelo/a [Portaria n.º 61/2000](https://diariodarepublica.pt/dr/detalhe/portaria/61-2000-402677), publicado em 2000-02-15.
 
 3.º Nesta zona de caça é facultado o exercício venatório a todos os membros da Associação de Caçadores e Conservação de Espécies Cinegéticas dos Pequenos e Médios Agricultores da Herdade dos Machados, com observância das regras legais e das suas normas estatutárias e regulamentares.
 
