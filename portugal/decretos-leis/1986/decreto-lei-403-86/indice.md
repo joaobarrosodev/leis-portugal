@@ -82,6 +82,8 @@
 
 [Artigo 28.º — Princípio da instância](anexo/artigo-0028.md)
 
+[Artigo 28.º-A — Apresentação por notário](anexo/artigo-0028-a.md)
+
 [Artigo 29.º — Legitimidade](anexo/artigo-0029.md)
 
 [Artigo 30.º — Representação](anexo/artigo-0030.md)
