@@ -6,7 +6,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos nas freguesias de Almeida, Malpartida e Junça, concelho de Almeida, com uma área de 2994 ha.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Almeida, Malpartida e Junça, município de Almeida, com a área de 2739 ha.
+
+> Alterado pelo/a [Portaria n.º 861/97](https://diariodarepublica.pt/dr/detalhe/portaria/861-1997-644496), publicado em 1997-09-10.
+
+1.º-A Exceptuam-se do número anterior as áreas não submetidas ao regime cinegético especial, devidamente assinaladas na planta em anexo.
+
+> Aditado pelo/a [Portaria n.º 861/97](https://diariodarepublica.pt/dr/detalhe/portaria/861-1997-644496), publicado em 1997-09-10.
 
 2.º Pelo presente diploma é concessionada ao Clube de Caça e Pesca de Almeida (registo na Direcção-Geral das Florestas n.º 2.241.88), com sede em Almeida, a zona de caça associativa (processso da Direcção-Geral das Florestas n.º 575) pelo período de seis anos.
 
