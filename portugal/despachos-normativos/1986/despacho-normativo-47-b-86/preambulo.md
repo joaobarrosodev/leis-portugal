@@ -16,7 +16,9 @@ Nestes termos, determina-se, ao abrigo dos artigos 12.º e 13.º do [Decreto-Lei
 
 2 - a) As quotas de descongelamento referentes a cada departamento governamental são estabelecidas, por grupos profissionais, no mapa anexo ao presente despacho, mas estão sujeitas, em qualquer caso, à existência de cobertura orçamental.
 
-b) Não será permitida a utilização da quota de descongelamento para provimento de lugares não cabimentados ou para a admissão de pessoal além do quadro.
+b) Não será permitida a utilização da quota de descongelamento para provimento de lugares não cabimentados ou para a admissão de pessoal além do quadro, com excepção, neste último caso, do pessoal a afectar à fiscalização e administração tributária, nos termos do [Decreto-Lei n.º 200/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-1985-182239), de 15 de Junho.
+
+> Alterado pelo/a [Despacho Normativo n.º 82/86](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/82-1986-220143), publicado em 1986-09-09.
 
 3 - Os departamentos governamentais deverão privilegiar:
 
