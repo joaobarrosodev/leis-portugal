@@ -4,8 +4,10 @@
 
 2 - A verificação in loco das informações necessárias ao exercício da supervisão complementar será feita, pelo Instituto de Seguros de Portugal, directamente ou por intermédio de pessoas que tenha mandatado para o efeito, na empresa de seguros sujeita a essa supervisão e nas respectivas empresas filiais, empresas mãe e empresas filiais das empresas mãe.
 
-3 - Se, no âmbito do exercício da supervisão complementar, o Instituto de Seguros de Portugal carecer de verificar informação importante relativa a empresa cuja sede se situe noutro Estado-Membro da Comunidade Europeia e que seja uma empresa de seguros participada, uma empresa filial, uma empresa mãe ou uma empresa filial de uma empresa mãe da empresa de seguros sujeita à supervisão complementar, solicitá-lo-á à autoridade congénere desse outro Estado-Membro.
+3 - Se, no âmbito do exercício da supervisão complementar, o Instituto de Seguros de Portugal carecer de verificar informação importante relativa a empresa cuja sede se situe noutro Estado-Membro da União Europeia e que seja uma empresa de seguros participada, uma empresa filial, uma empresa mãe ou uma empresa filial de uma empresa mãe da empresa de seguros sujeita à supervisão complementar, solicitá-lo-á à autoridade congénere desse outro Estado-Membro.
 
 4 - No caso de pedido de teor idêntico ao do previsto no número anterior recebido de autoridade congénere de outro Estado-Membro, o Instituto de Seguros de Portugal dar-lhe-á seguimento, quer procedendo ele à verificação solicitada, quer permitindo que a mesma seja efectuada pela requerente ou por revisor ou perito mandatado para o efeito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -4,4 +4,6 @@
 
 2 - A provisão para sinistros deve, em relação a cada co-seguradora, ser calculada e representada de acordo com as regras que se encontrem, para o efeito, em vigor no Estado membro de origem da co-seguradora líder.
 
-3 - As provisões técnicas constituídas pelas diferentes co-seguradoras serão representadas por activos, móveis ou imóveis, e congruentes, localizados em qualquer parte do território da Comunidade Europeia.
+3 - As provisões técnicas constituídas pelas diferentes co-seguradoras serão representadas por activos, móveis ou imóveis, e congruentes, localizados em qualquer parte do território da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

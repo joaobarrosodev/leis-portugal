@@ -10,7 +10,7 @@ c) Deixar de se verificar alguma das condições de acesso e de exercício da ac
 
 d) Irregularidades graves na administração, organização contabilística ou fiscalização interna da empresa, por modo a pôr em risco os interesses dos segurados ou as condições normais de funcionamento do mercado segurador;
 
-e) Os capitais próprios da empresa atingirem, na sua totalidade, um valor inferior a metade dos valores indicados no artigo 40.º para o capital social e, simultaneamente, não cobrirem a margem de solvência da empresa;
+e) Os capitais próprios da empresa atingirem, na sua totalidade, um valor inferior a metade dos valores indicados no artigo 40.º para o capital social e, simultaneamente, não cobrirem a margem de solvência exigida à empresa;
 
 f) Não ser efectuada a comunicação ou ser recusada a designação de qualquer membro da administração ou fiscalização, nos termos do artigo 54.º;
 
@@ -21,3 +21,5 @@ h) A empresa violar as leis ou os regulamentos que disciplinam a sua actividade,
 2 - Ocorre redução significativa da actividade, para efeitos da alínea b) do número anterior, sempre que se verifique uma diminuição de pelo menos 50% do volume de prémios, que não esteja estrategicamente programada nem tenha sido imposta pela autoridade competente, e que ponha em risco os interesses dos segurados e terceiros.
 
 3 - Os factos previstos na alínea f) do n.º 1 não constituem fundamento de revogação se, no prazo estabelecido pelo Instituto de Seguros de Portugal, a empresa tiver procedido à comunicação ou à designação de outro administrador que seja aceite.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

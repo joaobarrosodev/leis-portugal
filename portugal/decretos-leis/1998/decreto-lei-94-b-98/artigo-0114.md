@@ -8,6 +8,8 @@ a) Sendo constituídos por bens móveis, devem ser colocados à ordem do Institu
 
 b) Sendo bens imóveis, só poderão ser onerados ou alienados com expressa autorização do Instituto de Seguros de Portugal, não devendo proceder-se ao acto do registo correspondente sem a mencionada autorização.
 
-3 - O Instituto de Seguros de Portugal informa das medidas tomadas ao abrigo do presente artigo as autoridades competentes dos Estados membros da Comunidade Europeia em cujo território a empresa exerça a sua actividade, solicitando-lhes, se for caso disso, a adopção de idênticas medidas relativamente aos bens situados nos respectivos territórios, indicando quais os que deverão ser objecto das mesmas.
+3 - O Instituto de Seguros de Portugal informa das medidas tomadas ao abrigo do presente artigo as autoridades competentes dos Estados membros da União Europeia em cujo território a empresa exerça a sua actividade, solicitando-lhes, se for caso disso, a adopção de idênticas medidas relativamente aos bens situados nos respectivos territórios, indicando quais os que deverão ser objecto das mesmas.
 
 4 - Os activos localizados em Portugal pertencentes a empresas de seguros com sede no território de outros Estados membros podem ser restringidos ou vedados, nos termos previstos nos números anteriores, desde que as autoridades competentes do Estado membro de origem o solicitem ao Instituto de Seguros de Portugal, indicando quais os que deverão ser objecto de tais medidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

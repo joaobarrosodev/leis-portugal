@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Instrução do requerimento
 
-1 - As empresas de seguros com sede fora do território da Comunidade Europeia que pretendam autorização para a abertura em Portugal de uma sucursal devem apresentar ao Instituto de Seguros de Portugal, e dirigido ao Ministro das Finanças, um requerimento instruído com os seguintes elementos:
+1 - As empresas de seguros com sede fora do território da União Europeia que pretendam autorização para a abertura em Portugal de uma sucursal devem apresentar ao Instituto de Seguros de Portugal, e dirigido ao Ministro das Finanças, um requerimento instruído com os seguintes elementos:
 
 a) Exposição fundamentada das razões justificativas do estabelecimento da empresa de seguros em Portugal;
 
@@ -65,6 +65,8 @@ j) No caso de se pretender cobrir riscos do ramo 'Responsabilidade civil de veí
 3 - O disposto nas alíneas h) e i) do n.º 2 não prejudica a possibilidade de a empresa de seguros, logo no momento do pedido de autorização para a abertura da sucursal, poder solicitar a concessão dos benefícios previstos no artigo 108.º
 
 4 - À instrução do pedido de autorização é aplicável, com as necessárias adaptações, o disposto nos n.os 6 a 9 do artigo 14.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-A/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2003-315884), em vigor a partir de 2003-04-19, produz efeitos a partir de 2003-01-20
 

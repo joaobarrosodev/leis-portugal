@@ -20,7 +20,7 @@ Nos casos referidos nas últimas duas alíneas, ao escolher uma taxa de juro pru
 
 A taxa de juro utilizada nunca pode ser superior ao rendimento dos activos, calculado segundo as regras de contabilidade para a actividade seguradora, após dedução adequada.
 
-6 - A taxa máxima fixada nos termos do n.º 2 será notificada à Comissão das Comunidades Europeias e às autoridades competentes dos Estados-Membros que o solicitarem.
+6 - A taxa máxima fixada nos termos do n.º 2 será notificada à Comissão Europeia e às autoridades competentes dos Estados-Membros que o solicitarem.
 
 7 - Se, num determinado exercício, a taxa de rendibilidade efectiva das aplicações que se encontram a representar as provisões matemáticas do ramo «Vida», com excepção daquelas que estão especificamente afectas a determinados contratos de seguro, for inferior à taxa técnica de juro média ponderada utilizada na determinação das provisões matemáticas dos produtos sem a citada afectação específica, a empresa de seguros deve constituir nas suas contas uma provisão técnica adicional, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal.
 
@@ -31,5 +31,7 @@ A taxa de juro utilizada nunca pode ser superior ao rendimento dos activos, calc
 10 - O disposto nos n.os 7 e 8 não se aplicará se a empresa de seguros demonstrar, com base em critérios razoáveis e prudentes e na situação real da sua carteira de activos e responsabilidades, que a rendibilidade a obter no exercício em curso e nos seguintes será suficiente para garantir os compromissos assumidos.
 
 11 - Os princípios constantes dos números anteriores aplicam-se, com as devidas adaptações, a todos os seguros relativamente aos quais sejam constituídas provisões matemáticas, nos termos da lei em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

@@ -4,13 +4,13 @@
 
 2 - Os activos referidos no número anterior devem estar obrigatoriamente localizados:
 
-a) Em qualquer parte do território da Comunidade Europeia, no que respeita às
+a) Em qualquer parte do território da União Europeia, no que respeita às
 
 actividades aí exercidas pelas empresas de seguros com sede em Portugal;
 
-b) Em qualquer parte do território da Comunidade Europeia ou no território do Estado não membro da Comunidade em que estiverem estabelecidas, no que respeita às actividades neste exercidas pelas empresas de seguros com sede em Portugal;
+b) Em qualquer parte do território da União Europeia ou no território do Estado não membro da União em que estiverem estabelecidas, no que respeita às actividades neste exercidas pelas empresas de seguros com sede em Portugal;
 
-c) Em território português, no que respeita às actividades aí exercidas pelas sucursais das empresas de seguros com sede fora do território da Comunidade Europeia.
+c) Em território português, no que respeita às actividades aí exercidas pelas sucursais das empresas de seguros com sede fora do território da União Europeia.
 
 3 - Os activos representativos das provisões técnicas constituem um património especial que garante especialmente os créditos emergentes dos contratos de seguro, não podendo ser penhorados ou arrestados, salvo para pagamento desses mesmos créditos.
 
@@ -23,3 +23,5 @@ c) Em território português, no que respeita às actividades aí exercidas pela
 7 - As empresas de seguros devem efectuar o inventário permanente dos activos representativos das provisões técnicas.
 
 8 - Devem ser depositados em contas próprias junto de estabelecimentos de crédito os activos representativos das provisões técnicas susceptíveis de depósito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

@@ -1,5 +1,9 @@
 ###### Artigo 93.º — Empresas de seguros com sede em Portugal
 
-1 - As empresas de seguros com sede em Portugal devem dispor de uma margem de solvência suficiente em relação ao conjunto das suas actividades.
+1 - As empresas de seguros com sede em Portugal devem ter, em permanência, uma margem de solvência disponível suficiente em relação ao conjunto das suas actividades.
 
-2 - A margem de solvência de uma empresa de seguros corresponde ao seu património, livre de toda e qualquer obrigação previsível e deduzido dos elementos incorpóreos.
+2 - A margem de solvência disponível de uma empresa de seguros consiste no seu património, correspondente aos elementos referidos no n.º 1 do artigo 96.º e no n.º 1 do artigo 98.º, livre de toda e qualquer obrigação previsível e deduzido dos elementos incorpóreos.
+
+3 - A margem de solvência disponível pode igualmente ser constituída pelos elementos referidos no n.º 2 do artigo 96.º e no n.º 2 do artigo 98.º e, mediante autorização prévia do Instituto de Seguros de Portugal, pelos elementos referidos no n.º 3 do artigo 96.º e no n.º 3 do artigo 98.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

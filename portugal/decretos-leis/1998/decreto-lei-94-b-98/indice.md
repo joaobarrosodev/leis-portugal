@@ -54,7 +54,7 @@
 
 [Artigo 20.º — Competência e forma de revogação](artigo-0020.md)
 
-[Artigo 21.º — Abertura de representações fora do território da Comunidade Europeia](artigo-0021.md)
+[Artigo 21.º — Abertura de representações fora do território da União Europeia](artigo-0021.md)
 
 #### Secção III — Mútuas de seguros
 
@@ -86,7 +86,9 @@
 
 [Artigo 33.º — Contribuição obrigatória](artigo-0033.md)
 
-#### Secção VI — Estabelecimento em Portugal de sucursais de empresas com sede fora do território da Comunidade Europeia
+#### Secção VI — Estabelecimento em Portugal de sucursais de empresas com sede fora do território da União Europeia
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 [Artigo 34.º — Autorização específica e prévia](artigo-0034.md)
 
@@ -248,19 +250,19 @@
 
 [Artigo 93.º — Empresas de seguros com sede em Portugal](artigo-0093.md)
 
-[Artigo 94.º — Sucursais de empresas de seguros com sede fora da Comunidade Europeia](artigo-0094.md)
+[Artigo 94.º — Sucursais de empresas de seguros com sede fora da União Europeia](artigo-0094.md)
 
 [Artigo 95.º — Valorimetria](artigo-0095.md)
 
-[Artigo 96.º — Margem de solvência relativa aos ramos «Não Vida»](artigo-0096.md)
+[Artigo 96.º — Margem de solvência disponível relativa aos ramos 'Não vida'](artigo-0096.md)
 
 [Artigo 97.º — Determinação da margem de solvência para os ramos «Não Vida»](artigo-0097.md)
 
-[Artigo 98.º — Margem de solvência relativa ao ramo «Vida»](artigo-0098.md)
+[Artigo 98.º — Margem de solvência disponível relativa ao ramo 'Vida'](artigo-0098.md)
 
-[Artigo 99.º — Determinação da margem de solvência para o ramo «Vida»](artigo-0099.md)
+[Artigo 99.º — Determinação da margem de solvência exigida para o ramo 'Vida'](artigo-0099.md)
 
-[Artigo 100.º — Determinação da margem de solvência relativamente aos seguros complementares do ramo «Vida»](artigo-0100.md)
+[Artigo 100.º — Determinação da margem de solvência exigida relativamente aos seguros complementares do ramo 'Vida'](artigo-0100.md)
 
 [Artigo 101.º — Exploração cumulativa dos ramos «Não Vida» e «Vida»](artigo-0101.md)
 
@@ -280,9 +282,9 @@
 
 [Artigo 106.º — Sucursais de empresas de seguros com sede no território de outros Estados membros](artigo-0106.md)
 
-[Artigo 107.º — Sucursais de empresas de seguros com sede fora da Comunidade Europeia](artigo-0107.md)
+[Artigo 107.º — Sucursais de empresas de seguros com sede fora da União Europeia](artigo-0107.md)
 
-[Artigo 108.º — Benefícios a sucursais de empresas de seguros com sede fora da Comunidade Europeia](artigo-0108.md)
+[Artigo 108.º — Benefícios a sucursais de empresas de seguros com sede fora da União Europeia](artigo-0108.md)
 
 #### Secção VI — Insuficiência de garantias financeiras
 
@@ -336,7 +338,9 @@
 
 [Artigo 120.º-J — Remissão](artigo-0120-j.md)
 
-##### Subsecção II — Sucursais em Portugal de empresas de seguros com sede fora do território da Comunidade Europeia
+##### Subsecção II — Sucursais em Portugal de empresas de seguros com sede fora do território da União Europeia
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2003 - Diário da República n.º 100/2003, Série I-A de 2003-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2003-571437), em vigor a partir de 2003-05-05, produz efeitos a partir de 2003-04-20
 
@@ -420,13 +424,13 @@
 
 ### Capítulo IV — Transferências de carteira
 
-[Artigo 148.º — Cedente com sede em Portugal e cessionária estabelecida na Comunidade Europeia](artigo-0148.md)
+[Artigo 148.º — Cedente com sede em Portugal e cessionária estabelecida na União Europeia](artigo-0148.md)
 
-[Artigo 149.º — Sucursal de cedente com sede fora da Comunidade Europeia e cessionária estabelecida em Portugal](artigo-0149.md)
+[Artigo 149.º — Sucursal de cedente com sede fora da União Europeia e cessionária estabelecida em Portugal](artigo-0149.md)
 
-[Artigo 150.º — Sucursal de cedente com sede fora da Comunidade Europeia e estabelecida em Portugal e cessionária com sede em outro Estado membro](artigo-0150.md)
+[Artigo 150.º — Sucursal de cedente com sede fora da União Europeia e estabelecida em Portugal e cessionária com sede em outro Estado membro](artigo-0150.md)
 
-[Artigo 151.º — Sucursal de cedente com sede fora da Comunidade Europeia estabelecida em Portugal e de cessionária com sede fora da Comunidade Europeia e estabelecida em outro Estado membro](artigo-0151.md)
+[Artigo 151.º — Sucursal de cedente com sede fora da União Europeia estabelecida em Portugal e de cessionária com sede fora da União Europeia e estabelecida em outro Estado membro](artigo-0151.md)
 
 [Artigo 152.º — Parecer ou acordo das autoridades competentes](artigo-0152.md)
 
@@ -576,6 +580,8 @@
 
 [Artigo 193.º — Seguros obrigatórios](artigo-0193.md)
 
+[Artigo 193.º-A — Língua dos documentos contratuais](artigo-0193-a.md)
+
 ## Título V — Endividamento
 
 [Artigo 194.º — Princípio](artigo-0194.md)
@@ -598,7 +604,7 @@
 
 [Artigo 201.º-B — Nulidade](artigo-0201-b.md)
 
-[Artigo 201.º-C — Empresas com sede fora do território da Comunidade Europeia](artigo-0201-c.md)
+[Artigo 201.º-C — Empresas com sede fora do território da União Europeia](artigo-0201-c.md)
 
 ## Título VI — Sanções
 
@@ -686,7 +692,7 @@
 
 ## Título VII — Disposições finais e transitórias
 
-[Artigo 236.º — Comunicação à Comissão da Comunidade Europeia](artigo-0236.md)
+[Artigo 236.º — Comunicação à Comissão Europeia](artigo-0236.md)
 
 [Artigo 237.º — Dificuldades em países terceiros](artigo-0237.md)
 

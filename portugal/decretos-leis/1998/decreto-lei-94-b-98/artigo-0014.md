@@ -54,7 +54,7 @@ V) Previsão da margem de solvência e dos meios financeiros necessários à sua
 
 4 - As hipóteses e os pressupostos em que se baseia a elaboração das projecções incluídas no programa previsto no número anterior serão devida e especificamente fundamentadas.
 
-5 - Quando no capital da empresa de seguros participem pessoas, singulares ou colectivas, nacionais de países não pertencentes à Comunidade Europeia, o requerimento de autorização é ainda instruído, relativamente aos accionistas iniciais que sejam pessoas colectivas, com uma memória explicativa da actividade no âmbito internacional e, nomeadamente, nas relações seguradoras, resseguradoras ou de outro tipo mantidas com empresas ou entidades portuguesas.
+5 - Quando no capital da empresa de seguros participem pessoas, singulares ou colectivas, nacionais de países não pertencentes à União Europeia, o requerimento de autorização é ainda instruído, relativamente aos accionistas iniciais que sejam pessoas colectivas, com uma memória explicativa da actividade no âmbito internacional e, nomeadamente, nas relações seguradoras, resseguradoras ou de outro tipo mantidas com empresas ou entidades portuguesas.
 
 6 - Todos os documentos destinados a instruir o pedido de autorização devem ser apresentados nos termos do Decreto-Lei n.º 112/90, de 4 de Abril, rectificado pela Declaração de 30 de Abril de 1990, e redigidos em português ou devidamente traduzidos e legalizados.
 
@@ -63,6 +63,8 @@ V) Previsão da margem de solvência e dos meios financeiros necessários à sua
 8 - Relativamente aos técnicos referidos no número anterior, devem os requerentes apresentar os respectivos currículos profissionais.
 
 9 - A instrução do processo deve incluir ainda um parecer de um actuário, que cumpra os requisitos aplicáveis ao actuário responsável, sobre a adequação das tarifas, das provisões técnicas e do resseguro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72-A/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2003-315884), em vigor a partir de 2003-04-19, produz efeitos a partir de 2003-01-20
 

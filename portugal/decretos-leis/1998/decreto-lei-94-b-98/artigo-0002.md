@@ -2,11 +2,11 @@
 
 1 - Para efeitos do presente diploma, considera-se:
 
-a) Estado membro, qualquer Estado que seja membro da Comunidade Europeia, bem como os Estados que são partes contratantes em acordos de associação com a Comunidade Europeia, regularmente ratificados ou aprovados pelo Estado Português, nos precisos termos desses acordos;
+a) Estado membro, qualquer Estado que seja membro da União Europeia, bem como os Estados que são partes contratantes em acordos de associação com a União Europeia, regularmente ratificados ou aprovados pelo Estado Português, nos precisos termos desses acordos;
 
 b) Empresa de seguros, adiante também designada por seguradora ou resseguradora, qualquer empresa que tenha recebido uma autorização administrativa para o exercício da actividade seguradora e ou resseguradora;
 
-c) Sucursal, qualquer agência, sucursal, delegação ou outra forma local de representação de uma empresa de seguros, sendo como tal considerada qualquer presença permanente de uma empresa em território da Comunidade Europeia, mesmo que essa presença, não tendo assumido a forma de uma sucursal ou agência, se exerça através de um simples escritório gerido por pessoal da própria empresa, ou de uma pessoa independente mas mandatada para agir permanentemente em nome da empresa como o faria uma agência;
+c) Sucursal, qualquer agência, sucursal, delegação ou outra forma local de representação de uma empresa de seguros, sendo como tal considerada qualquer presença permanente de uma empresa em território da União Europeia, mesmo que essa presença, não tendo assumido a forma de uma sucursal ou agência, se exerça através de um simples escritório gerido por pessoal da própria empresa, ou de uma pessoa independente mas mandatada para agir permanentemente em nome da empresa como o faria uma agência;
 
 d) Compromisso, qualquer compromisso que se concretize em alguma das formas de seguros ou de operações previstas no artigo 124.º;
 
@@ -63,5 +63,7 @@ c) Número médio de empregados durante o último exercício - 250.
 5 - No caso de o tomador estar integrado num conjunto de empresas para o qual sejam elaboradas contas consolidadas, os valores referidos no número anterior são aplicados com base nessas contas.
 
 6 - São considerados riscos de massa os riscos não abrangidos pelos n.os 3 e 4 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
