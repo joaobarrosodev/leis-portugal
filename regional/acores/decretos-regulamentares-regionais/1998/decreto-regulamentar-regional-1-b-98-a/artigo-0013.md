@@ -1,0 +1,3 @@
+###### Artigo 13.º — Isenção de reposição de saldos de gerência
+
+O disposto no n.º 9 do artigo 4.º do [Decreto Regulamentar Regional n.º 1/84/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-1984-660174), de 16 de Janeiro, não se aplica às verbas consignadas no Orçamento da Região Autónoma dos Açores a serviços e obras sociais, a todos os serviços com autonomia administrativa e autonomia administrativa e financeira compreendidos no âmbito do Serviço Regional de Saúde e, bem assim, a outros casos que mereçam a concordância do Secretário Regional da Presidência para as Finanças e Planeamento, precedendo, quanto aos últimos, parecer da Direcção Regional do Orçamento e Tesouro.
