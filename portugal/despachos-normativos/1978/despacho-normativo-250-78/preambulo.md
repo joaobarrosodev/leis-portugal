@@ -8,4 +8,12 @@ Para o ingresso nas categorias que compõem a carreira de inspectores-adjuntos (
 
 4 - As regras e abertura do concurso referido no n.º 2 serão estabelecidas por despacho do Ministro da Agricultura e Pescas.
 
+5 - O pessoal com as condições exigidas pelo n.º 2 poderá antecipadamente ser submetido, desde que o requeira, à avaliação curricular prevista nesse mesmo número, se se encontrar nas seguintes situações:
+
+a) De ser aposentado, por imposição do limite de idade, em data anterior à da concretização do concurso previsto no referido n.º 2;
+
+b) Se tiver requerido a sua aposentação, com base em incapacidade física, em data anterior à da concretização do mesmo referido concurso, com a condição, neste caso, de o provimento resultante dessa avaliação ser anulado se a entidade legalmente competente não conceder a aposentação requerida.
+
+> Aditado pelo/a [Despacho Normativo n.º 125/79](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1979-383397), publicado em 1979-06-07.
+
 Ministério da Agricultura e Pescas, 4 de Setembro de 1978. - O Ministro da Agricultura e Pescas, Apolinário José Barbosa da Cruz Vaz Portugal.
