@@ -28,6 +28,26 @@ A falta de pagamento da 2.ª prestação até à data indicada terá por consequ
 
 11. A entrega dos documentos para instruir os processos de concurso de bolsas de estudo, isenção e redução de propinas pode ser feita dentro dos trinta primeiros dias a contar da data da inscrição, sem necessidade de requerimento.
 
+12 - (Revogado.)
+
+13 - (Revogado.)
+
+14 - (Revogado.)
+
+15 - (Revogado.)
+
+16 - (Revogado.)
+
+17 - (Revogado.)
+
+18 - (Revogado.)
+
+19 - (Revogado.)
+
+20 - (Revogado.)
+
+> Aditado pelo/a [Portaria n.º 824/85](https://diariodarepublica.pt/dr/detalhe/portaria/824-1985-171482), publicado em 1985-10-31.
+
 2.º - 1. A desistência ou perda de frequência durante o ano lectivo não isenta o aluno do pagamento da 2.ª prestação das propinas de inscrição.
 
 2. O requerimento de desistência não será aceite se não for paga a prestação a que se refere o número anterior.
@@ -64,7 +84,9 @@ Durante este período somente podem ser passadas certidões ou quaisquer documen
 
 3. Quando qualquer prazo termine em sábado, domingo ou dia feriado, o acto a que disser respeito pode ser validamente praticado no primeiro dia útil que se seguir.
 
-9.º Findos os prazos de inscrição, os alunos gozam, ainda, da faculdade concedida pelo artigo 69.º do [Decreto n.º 39001](https://diariodarepublica.pt/dr/detalhe/decreto/39001-1952-669494), de 20 de Novembro de 1952.
+9.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 635/83](https://diariodarepublica.pt/dr/detalhe/portaria/635-1983-451659), publicado em 1983-05-31.
 
 10.º - 1. Decorrido o prazo relativo a determinado acto, este só poderá ser validamente praticado em caso de justo impedimento.
 

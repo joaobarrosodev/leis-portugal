@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1974-04-24 | Portaria n.º 320/74 |
+| 1985-11-05 | Portaria n.º 635/83 e mais 1 ato |
