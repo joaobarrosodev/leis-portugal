@@ -44,6 +44,8 @@ h) Coligir estatísticas de ocupação de pessoal e máquinas para efeitos de c�
 
 i) Executar quaisquer outros trabalhos no campo informático que lhe sejam cometidos.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 49/88 - Diário da República n.º 39/1988, Série I de 1988-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-1988-283118), em vigor a partir de 1988-02-22
+
 > Alterado pelo/a Artigo do/a [Decreto-Lei n.º 401/84 - Diário da República n.º 301/1984, Série I de 1984-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1984-389828), em vigor a partir de 1985-01-05
 
 > Retificado pelo/a [Declaração - Diário da República n.º 218/1982, Série I de 1982-09-20](https://diariodarepublica.pt/dr/detalhe/declaracao/1982-375847), em vigor a partir de 1982-09-20

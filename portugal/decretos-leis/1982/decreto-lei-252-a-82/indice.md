@@ -56,13 +56,21 @@
 
 [Artigo 18.º — (Laboratório - Atribuições)](artigo-0018.md)
 
-[Artigo 19.º — (Direcção de Serviços de Organização e Recursos Humanos - Estrutura e atribuições)](artigo-0019.md)
+[Artigo 19.º — Direcção de Serviços de Gestão de Recursos Humanos - Estrutura e atribuições](artigo-0019.md)
 
 [Artigo 20.º — (Divisão de Organização - Atribuições)](artigo-0020.md)
 
-[Artigo 21.º — (Divisão de Gestão de Recursos Humanos - Atribuições)](artigo-0021.md)
+[Artigo 21.º — Divisão de Regimes de Pessoal - Atribuições](artigo-0021.md)
 
 [Artigo 22.º — (Divisão de Formação - Atribuições)](artigo-0022.md)
+
+[Artigo 22.º-A — Direcção de Serviços de Organização e Informática - Estrutura e atribuições](artigo-0022-a.md)
+
+[Artigo 22.º-B — Divisão de Organização e Desenvolvimento Tecnológico - Atribuições](artigo-0022-b.md)
+
+[Artigo 22.º-C — Divisão de Sistemas Informáticos - Atribuições](artigo-0022-c.md)
+
+[Artigo 22.º-D — Divisão de Exploração - Atribuições](artigo-0022-d.md)
 
 ##### Subsecção III — Serviços de apoio instrumental
 
@@ -104,13 +112,21 @@
 
 [Artigo 36.º — (Divisão de Investigação e Fiscalização - Atribuições)](artigo-0036.md)
 
-[Artigo 37.º — (Divisão do Valor Aduaneiro - Atribuições)](artigo-0037.md)
+[Artigo 37.º — Divisão do Valor Aduaneiro - Atribuições](artigo-0037.md)
 
 [Artigo 38.º — (Direcção de Serviços de Tráfego, Armazenagem e Benefícios Fiscais - Estrutura)](artigo-0038.md)
 
 [Artigo 39.º — (Divisão de Tráfego e Armazenagem - Atribuições)](artigo-0039.md)
 
 [Artigo 40.º — (Divisão de Benefícios Fiscais - Atribuições)](artigo-0040.md)
+
+[Artigo 40.º-A — Direcção de Serviços de Administração dos Impostos Internos - Estrutura](artigo-0040-a.md)
+
+[Artigo 40.º-B — Divisão de Impostos sobre o Consumo - Atribuições](artigo-0040-b.md)
+
+[Artigo 40.º-C — Divisão de Administração do Imposto sobre os Produtos Petrolíferos - Atribuições](artigo-0040-c.md)
+
+[Artigo 40.º-D — Divisão de Regimes Aduaneiros de Importação de Veículos Automóveis - Atribuições](artigo-0040-d.md)
 
 #### Secção III — Do funcionamento
 
@@ -185,6 +201,8 @@
 [Artigo 67.º — (Do pessoal aduaneiro técnico superior)](artigo-0067.md)
 
 [Artigo 68.º — (Admissão de verificadores superiores estagiários)](artigo-0068.md)
+
+[Artigo 68.º-A — Do pessoal técnico superior](artigo-0068-a.md)
 
 [Artigo 69.º — (Do pessoal técnico superior de laboratório)](artigo-0069.md)
 
