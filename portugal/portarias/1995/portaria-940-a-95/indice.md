@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Regulamento de Colónias de Férias
+
 [Artigo 1.º — Âmbito pessoal](regulamento-de-colonias-de-ferias/artigo-0001.md)
 
 [Artigo 2.º — Objectivos](regulamento-de-colonias-de-ferias/artigo-0002.md)
