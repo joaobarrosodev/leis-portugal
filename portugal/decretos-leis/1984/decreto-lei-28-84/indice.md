@@ -58,7 +58,7 @@
 
 ##### Subsecção II — Crimes contra a economia
 
-[Artigo 23.º — (Fraude sobre mercadorias)](artigo-0023.md)
+[Artigo 23.º — Fraude sobre mercadorias](artigo-0023.md)
 
 [Artigo 24.º — (Contra a genuinidade, qualidade ou composição de géneros alimentícios e aditivos alimentares)](artigo-0024.md)
 
@@ -178,7 +178,7 @@
 
 [Artigo 77.º — (Publicidade)](artigo-0077.md)
 
-[Artigo 78.º — (Destino do montante das coimas)](artigo-0078.md)
+[Artigo 78.º — Destino do produto das coimas e sanções acessórias](artigo-0078.md)
 
 [Artigo 79.º — (Recurso)](artigo-0079.md)
 
