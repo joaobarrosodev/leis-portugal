@@ -8,10 +8,16 @@ b) A Divisão de Gestão Financeira;
 
 c) A Divisão de Apoio Técnico;
 
-d) A Repartição Administrativa;
+d) A Divisão de Organização e Informática;
 
-e) O Centro de Relações Públicas e Documentação;
+e) A Divisão de Serviço Jurídico, de Contencioso e de Contra-Ordenações;
 
-f) O Serviço de Fiscalização;
+f) A Repartição Administrativa;
 
-g) Os serviços locais.
+g) O Centro de Relações Públicas e Documentação;
+
+h) O Serviço de Fiscalização;
+
+i) Os serviços locais.
+
+> Alterado pelo/a [Portaria n.º 422/93](https://diariodarepublica.pt/dr/detalhe/portaria/422-1993-692856), publicado em 1993-04-21.

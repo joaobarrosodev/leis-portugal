@@ -32,6 +32,14 @@
 
 [ARTIGO 12.º — (Divisão de Apoio Técnico)](artigo-0012.md)
 
+[Artigo 12.º-A](artigo-0012-a.md)
+
+[Divisão de Organização e Informática](divisao-de-organizacao-e-informatica.md)
+
+[Artigo 12.º-A](artigo-0012-a-2.md)
+
+[Divisão de Serviço Jurídico, de Contencioso e de Contra-Ordenações](divisao-de-servico-juridico-de-contencioso-e-de-contra-orden.md)
+
 [ARTIGO 13.º — (Repartição Administrativa)](artigo-0013.md)
 
 [ARTIGO 14.º — (Centro de Relações Públicas e Documentação)](artigo-0014.md)

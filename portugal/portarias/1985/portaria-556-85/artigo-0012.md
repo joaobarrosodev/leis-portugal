@@ -6,12 +6,8 @@ a) Elaborar e acompanhar a execução dos planos de actividades e dos projectos 
 
 b) Participar na definição dos elementos estatísticos a apurar, coordenar a recolha e proceder à sua análise e difusão;
 
-c) Emitir pareceres e instruir processos de natureza jurídica, proceder a envio aos tribunais de execução fiscal quando for caso disso e acompanhar quaisquer processos junto dos tribunais;
+c) Velar pelas condições de segurança dos edifícios, pronunciar-se sobre a realização de obras, elaborar cadernos de encargos e fiscalizar a execução dos trabalhos;
 
-d) Velar pelas condições de segurança dos edifícios, pronunciar-se sobre a realização de obras, elaborar cadernos de encargos e fiscalizar a execução dos trabalhos;
+d) Realizar as acções necessárias ao recrutamento, integração, formação e controlo do pessoal do Centro.
 
-e) Realizar as acções necessárias ao recrutamento, integração, formação e controle do pessoal do Centro;
-
-f) Proceder a estudos com vista à melhoria do funcionamento dos serviços e acompanhar a sua implementação;
-
-g) Desenvolver, coordenar e controlar o planeamento da actividade de processamento de dados e estudar e executar as acções necessárias ao tratamento computorizado da informação.
+> Alterado pelo/a [Portaria n.º 422/93](https://diariodarepublica.pt/dr/detalhe/portaria/422-1993-692856), publicado em 1993-04-21.
