@@ -260,7 +260,7 @@ O artigo 82.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.
 
 [...]
 
-A penhora e outros actos de apreensão judicial de valores mobiliários escriturais realizam-se preferencialmente mediante comunicação electrónica à entidade registadora, pelo agente de execução, de que os valores mobiliários ficam à ordem deste.»
+A penhora e outros actos de apreensão judicial de valores mobiliários escriturais realizam-se preferencialmente mediante comunicação electrónica à entidade registadora ou depositária, pelo agente de execução, de que os valores mobiliários ficam à ordem deste.»
 
 CAPÍTULO VIII
 
@@ -496,7 +496,11 @@ e) ...
 
 f) ...
 
-g) O custo da citação por funcionário judicial, no caso de o autor declarar pretendê-la, nos termos do n.º 7 do artigo 239.º do Código de Processo Civil, compreendendo, além das despesas, o valor correspondente a um oitavo da taxa de justiça, com o limite de duas unidades de conta.
+g) ...
+
+h) ...
+
+i) O custo da citação por funcionário judicial, no caso de o autor declarar pretendê-la, nos termos do n.º 7 do artigo 239.º do Código de Processo Civil, compreendendo, além das despesas, o valor correspondente a um oitavo da taxa de justiça, com o limite de duas unidades de conta.
 
 2 - ...
 
@@ -585,6 +589,14 @@ Normas transitórias
 1 - As alterações ao Código de Processo Civil, ao Código do Registo Predial, ao Código dos Processos Especiais de Recuperação da Empresa e de Falência, ao Código de Processo do Trabalho, ao Código de Procedimento e de Processo Tributário e ao Decreto-Lei n.º 269/98, de 1 de Setembro, bem como ao artigo 548.º do Código Civil, só se aplicam nos ou relativamente aos processos instaurados a partir do dia 15 de Setembro de 2003.
 
 2 - Exceptuam-se do disposto no número anterior as normas dos artigos 806.º e 807.º do Código de Processo Civil, do artigo 186.º do Código dos Processos Especiais de Recuperação da Empresa e de Falência e do artigo 90.º do Código de Processo do Trabalho.
+
+3 - As normas dos artigos 47.º, n.º 5, 378.º, n.º 2, 380.º, n.os 2, 3 e 4, 380.º-A e 661.º, n.º 2, do Código de Processo Civil aplicam-se nos ou relativamente aos processos declarativos pendentes no dia 15 de Setembro de 2003 em que até essa data não tenha sido proferida sentença em 1.ª instância.
+
+4 - As normas dos artigos 301.º, n.º 2, 678.º, n.º 4, 692.º, 693.º, 740.º, n.º 4, 771.º, alíneas b), d), e) e f), 772.º, n.º 2, alínea a), 773.º, 775.º e 777.º do Código de Processo Civil, bem como a norma revogatória do artigo 4.º, com referência ao artigo 792.º do Código de Processo Civil, aplicam-se aos recursos interpostos, depois de 15 de Setembro de 2003, de decisões proferidas nos processos pendentes ou findos nessa data.
+
+5 - A norma do artigo 257.º, n.º 1, do Código de Processo Civil aplica-se aos processos pendentes em 15 de Setembro de 2003 em que até essa data não tenha sido feita a notificação.
+
+> Aditado pelo/a [Decreto-Lei n.º 199/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2003-511825), publicado em 2003-09-10.
 
 Artigo 22.º
 
@@ -2070,7 +2082,7 @@ Venda antecipada de bens
 
 1 - Pode o juiz autorizar a venda antecipada de bens, quando estes não possam ou não devam conservar-se, por estarem sujeitos a deterioração ou depreciação, ou quando haja manifesta vantagem na antecipação da venda.
 
-2 - A autorização pode ser requerida, tanto pelo exequente ou executado, como pelo depositário; sob o requerimento são ouvidas ambas as partes ou aquela que não for o requerente, excepto se a urgência da venda impuser uma decisão imediata.
+2 - A autorização pode ser requerida, tanto pelo exequente ou executado, como pelo depositário; sobre o requerimento são ouvidas ambas as partes ou aquela que não for o requerente, excepto se a urgência da venda impuser uma decisão imediata.
 
 3 - Salvo o disposto nos artigos 902.º e 903.º, a venda é efectuada pelo depositário, nos termos da venda por negociação particular, ou pelo agente de execução, nos casos em que o executado tenha assumido as funções de depositário.
 
