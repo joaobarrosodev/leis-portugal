@@ -112,7 +112,9 @@
 
 #### SECÇÃO VII — Repartição de Serviços Administrativos e de Contabilidade
 
-[Artigo 23.º — Competências e estrutura](artigo-0023.md)
+[Artigo 23.º — Natureza e atribuições](artigo-0023.md)
+
+[Artigo 23.º-A — Competências](artigo-0023-a.md)
 
 ### CAPÍTULO III — Do pessoal
 
@@ -126,4 +128,6 @@
 
 [Artigo 27.º — Concursos e estágios pendentes](artigo-0027.md)
 
-[Artigo 28.º — Norma revogatória](artigo-0028.md)
+[Artigo 28.º — Regras de transição a chefe de departamento](artigo-0028.md)
+
+[Artigo 29.º](artigo-0029.md)

@@ -14,4 +14,6 @@ d) Direcção de Serviços de Fundos Comunitários;
 
 e) Direcção de Serviços de Acompanhamento, Controlo e Avaliação;
 
-f) Repartição de Serviços Administrativos e de Contabilidade.
+f) Departamento Administrativo, de Pessoal e de Contabilidade.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/99/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-1999-639911), publicado em 1999-11-30.
