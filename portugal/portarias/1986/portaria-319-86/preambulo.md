@@ -74,7 +74,9 @@ c) No caso da alínea d), até 31 de Março do ano em que o contribuinte passe a
 
 2.º O disposto nas alíneas c) e d) do n.º 1 do n.º 4.º da [Portaria n.º 420/76](https://diariodarepublica.pt/dr/detalhe/portaria/420-1976-430433), de 14 de Junho, é aplicável aos pedidos de inscrição apresentados após a entrada em vigor do [Decreto-Lei n.º 474/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/474-1985-171525), de 11 de Novembro.
 
-3.º As pessoas abrangidas pela alínea d) do n.º 1 do n.º 4.º da [Portaria n.º 420/76](https://diariodarepublica.pt/dr/detalhe/portaria/420-1976-430433), de 14 de Julho, deverão requerer a respectiva inscrição até ao fim do segundo mês seguinte ao da entrada em vigor da presente portaria, nos casos em que o facto determinante da inclusão do contribuinte no grupo A tenha ocorrido antes dessa data.
+3.º As pessoas abrangidas pela alínea d) do n.º 1 do n.º 4.º da [Portaria n.º 420/76](https://diariodarepublica.pt/dr/detalhe/portaria/420-1976-430433), de 14 de Julho, deverão requerer a respectiva inscrição até 31 de Outubro próximo, nos casos em que o facto determinante da inclusão do contribuinte no grupo A tenha ocorrido antes dessa data.
+
+> Alterado pelo/a [Portaria n.º 475/86](https://diariodarepublica.pt/dr/detalhe/portaria/475-1986-218960), publicado em 1986-08-29.
 
 4.º É revogada a alínea c) do n.º 1.º da [Portaria n.º 420/76](https://diariodarepublica.pt/dr/detalhe/portaria/420-1976-430433), de 14 de Julho.
 
