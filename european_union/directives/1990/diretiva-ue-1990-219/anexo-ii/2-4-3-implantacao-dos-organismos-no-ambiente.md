@@ -1,0 +1,5 @@
+### 2.4.3. Implantação dos organismos no ambiente
+
+A implantação num determinado ambiente está dependente da natureza do ambiente para onde o MGM se escapar e da sua capacidade de sobreviver à transmissão para o novo ambiente. As potencialidades de implantação num nicho apropriado variam consoante a dimensão da população viável, o tamanho do nicho e a frequência de nichos adequados para a espécie. As probabilidades serão diferentes para cada espécie. Além disso, a resistência ou a sensibilidade às pressões bióticas ou abióticas terá grande influência na implantação de um MGM no ambiente. A subsistência de um MGM no ambiente durante um período significativo está ligada à sua capacidade de sobreviver e de se adaptar às condições ambientais ou de iniciar uma taxa de crescimento competitiva. Estes factores podem ser influenciados pela modificação genética e pelo local de integração. Existem situações em que é pouco provável que a modificação genética produza este efeito, por exemplo quando:
+
+— o produto do gene que contribui para a formação de um metabolito secundário, constituído no fim do crescimento, não pode promover o início do crescimento.

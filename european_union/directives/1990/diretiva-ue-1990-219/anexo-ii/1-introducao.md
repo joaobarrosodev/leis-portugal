@@ -1,0 +1,3 @@
+### 1. INTRODUÇÃO
+
+Os tipos de microrganismos geneticamente modificados (MGM) incluídos na lista da parte C, de acordo com o procedimento previsto no artigo 21.º, encontram-se excluídos do âmbito de aplicação da presente directiva. Os MGM apenas serão adicionados à lista caso a caso e a exclusão só afectará os MGM claramente identificados. Esta exclusão só é aplicável quando o MGM é utilizado em condições de utilização confinada, na acepção da alínea c) do artigo 2.º, não se aplicando à libertação deliberada de MGM. Para um microrganismo geneticamente modificado ser incluído na lista da parte C é necessário provar que preenche os critérios abaixo indicados.
