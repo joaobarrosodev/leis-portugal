@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Obrigações - Imposto sobre as sucessões e doações por avença
 
-Ficam isentas de imposto sobre as sucessões e doações por avença as obrigações emitidas durante o ano de 1997.
+Ficam isentas de imposto sobre as sucessões e doações por avença as obrigações emitidas durante o ano de 1998.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 

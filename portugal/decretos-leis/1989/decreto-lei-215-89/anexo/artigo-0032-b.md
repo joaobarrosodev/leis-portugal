@@ -1,12 +1,12 @@
 ###### Artigo 32.º-B — Aquisição de acções em ofertas públicas de venda realizadas pelo Estado
 
-1 - Para efeitos de IRS, são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes
-
-aplicados na aquisição de acções no âmbito de operações de privatização, com limite de 130 contos por sujeito passivo não casado ou 261 contos por ambos os cônjuges não separados judicialmente de pessoas e bens.
+1 - Para efeitos de IRS são dedutíveis ao rendimento colectável, e até à concorrência deste, 20% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização realizadas até ao final do ano 2002, com limite de 130 contos por sujeito passivo não casado ou 261 contos por ambos os cônjuges não separados judicialmente de pessoas e bens.
 
 2 - Para efeitos de IRS, são dedutíveis ao rendimento colectável, e até à concorrência deste, 30% dos montantes aplicados na aquisição de acções no âmbito de operações de privatização, com limite de 196 contos por sujeito passivo não casado ou 391 contos por ambos os cônjuges não separados judicialmente de pessoas e bens, quando a aquisição seja efectuada pelos próprios trabalhadores da empresa objecto de privatização.
 
 3 - Os benefícios previstos nos números anteriores não são acumuláveis quando se trate das mesmas acções.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 10-B/96 - Diário da República n.º 71/1996, Suplemento n.º 2, Série I-A de 1996-03-23](https://diariodarepublica.pt/dr/detalhe/lei/10-b-1996-477288), em vigor a partir de 1996-03-28
 

@@ -1,10 +1,12 @@
-###### Artigo 40.º — Conta emigrante
+###### Artigo 40.º — Contas poupança-emigrantes e outras
 
-1 - A taxa de IRS incidente sobre os juros de depósitos a prazo produzidos por conta emigrante é de 60% da taxa a que se refere a alínea a) do n.º 3 do artigo 74.º do Código do IRS.
+1 - A taxa do IRS, incidente sobre os juros de depósitos a prazo produzidos por conta emigrante, é de 58% da taxa a que se refere a alínea a) do n.º 3 do artigo 74.º do Código do IRS.
 
 2 - O disposto no número anterior aplica-se às contas constituídas em numerário, títulos da dívida pública, obrigações, acções ou certificados de fundos de investimento, nos termos da respectiva legislação.
 
 3 - Ficam isentos do imposto sobre as sucessões e doações as transmissões por morte a favor dos legítimos herdeiros, os saldos e os certificados de depósito, à data da abertura da herança do titular da conta emigrante, constituídas nos termos legais, com o limite das contas poupança-reformados.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 

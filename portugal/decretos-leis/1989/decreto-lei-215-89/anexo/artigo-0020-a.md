@@ -8,9 +8,11 @@ a) Para o trabalhador ou trabalhadores beneficiados pelo incumprimento, a perda 
 
 b) Para a empresa, a tributação autónoma à taxa de 40% no exercício do incumprimento das contribuições que no exercício, bem como nos dois exercícios anteriores, beneficiaram do regime de isenção previsto no n.º 1 deste artigo.
 
-3 - Verificando-se o disposto na parte final do n.º 3) da alínea c) do n.º 3 do artigo 2.º do Código do IRS, beneficia de isenção o montante correspondente a um terço das importâncias pagas ou colocadas à disposição, com o limite de 2050000$00.
+3 - Verificando-se o disposto na parte final do n.º 3) da alínea c) do n.º 3 do artigo 2.º do Código do IRS, beneficia de isenção o montante correspondente a um terço das importâncias pagas ou colocadas à disposição, com o limite de 2091 contos.
 
 4 - As isenções a que se referem os n.os 1 e 3 não prejudicam respectivamente a obrigatoriedade de declaração dos respectivos rendimentos e o englobamento dos rendimentos isentos para efeitos do disposto no artigo 72.º do Código do IRS e determinação, da taxa aplicável ao restante rendimento colectável.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 127-B/97 - Diário da República n.º 293/1997, Suplemento n.º 2, Série I-A de 1997-12-20](https://diariodarepublica.pt/dr/detalhe/lei/127-b-1997-659563), em vigor a partir de 1998-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 52-C/96 - Diário da República n.º 299/1996, Suplemento n.º 3, Série I-A de 1996-12-27](https://diariodarepublica.pt/dr/detalhe/lei/52-c-1996-583042), em vigor a partir de 1997-01-01
 

@@ -146,9 +146,9 @@
 
 [Artigo 38.º — Conta «Poupança-habitação»](anexo/artigo-0038.md)
 
-[Artigo 39.º — Contas poupança-reformados](anexo/artigo-0039.md)
+[Artigo 39.º — Conta poupança-reformados](anexo/artigo-0039.md)
 
-[Artigo 40.º — Conta emigrante](anexo/artigo-0040.md)
+[Artigo 40.º — Contas poupança-emigrantes e outras](anexo/artigo-0040.md)
 
 [Artigo 40.º-A — Depósitos em moeda estrangeira](anexo/artigo-0040-a.md)
 
@@ -181,6 +181,12 @@
 [Artigo 49.º-A — Benefícios fiscais em regime contratual](anexo/artigo-0049-a.md)
 
 [Artigo 49.º-B — Associações públicas, confederações e associações sindicais e patronais](anexo/artigo-0049-b.md)
+
+[Artigo 49.º-C — Utilização de inventário permanente de existências](anexo/artigo-0049-c.md)
+
+[Artigo 49.º-D — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0049-d.md)
+
+[Artigo 49.º-E — Energias renováveis e despesas com aconselhamento jurídico e patrocínio judiciário](anexo/artigo-0049-e.md)
 
 ## Parte III — Dos benefícios fiscais na contribuição autárquica
 
