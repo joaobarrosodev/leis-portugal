@@ -22,7 +22,7 @@ em que R representa o raio de círculo a que se refere o artigo 3.º
 
 ...
 
-Art. 10.º O imposto de circulação devido pelos veículos de carga a que se refere o § 2.º do artigo 3.º, quando licenciados para as áreas circulares aí mencionadas, será inferior a 50% ao de camionagem que for exigível a veículos de idêntico peso bruto inscritos para áreas de 30 km de raio, sem prejuízo, porém, do mínimo de cobrança estabelecido no § 1.º do artigo 6.º
+Art. 10.º O imposto de circulação devido pelos veículos de carga a que se refere o § 2.º do artigo 3.º, quando licenciados para as áreas circulares aí mencionadas, será inferior em 50% ao de camionagem que for exigível a veículos de idêntico peso bruto inscritos para áreas de 30 km de raio, sem prejuízo, porém, do mínimo de cobrança estabelecido no § 1.º do artigo 6.º
 
 § único. ...
 
@@ -86,9 +86,7 @@ Peso bruto superior a 7000 kg, por cada tonelada, arredondada até às décimas,
 
 b) Carreiras ... 8760$00
 
-6. Tractores agrícolas com caixa de carga comportando carga:
-
-Útil superior a 1500 kg:
+6. Tractores agrícolas com caixa de carga comportando carga útil superior a 1500 kg:
 
 6.1. De cilindrada até 2000 cm3 ... 2100$00
 
@@ -123,3 +121,5 @@ Peso bruto superior a 7000 kg, por cada tonelada, arredondada até às décimas,
 § 3.º O valor do imposto de compensação devido pelos automóveis de carga adstritos ao serviço de aluguer, licenciados para o raio de acção não superior a 30 km e com sede em centros urbanos com população residente superior a 30000 habitantes, será o que resulta da aplicação das taxas referidas no corpo deste artigo, com a redução de 20%.
 
 § 4.º No caso de tractores não agrícolas e de veículos de carga autorizados a transitarem com reboques, o peso bruto a considerar para o cálculo do imposto de compensação compreenderá, além do peso bruto do veículo tractor, o peso bruto que este estiver autorizado a rebocar.
+
+> Retificado pelo/a [Rectificação - Diário do Governo n.º 126/1975, 3º Suplemento, Série I de 1975-06-02](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-443139), em vigor a partir de 1975-06-02
