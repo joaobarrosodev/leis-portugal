@@ -34,7 +34,9 @@ Plano de estudos
 
 Duração
 
-O curso tem a duração de um ano lectivo.
+O curso tem a duração de três semestres lectivos.
+
+> Alterado pelo/a [Portaria n.º 371/2005](https://diariodarepublica.pt/dr/detalhe/portaria/371-2005-563255), publicado em 2005-04-04.
 
 5.º
 
