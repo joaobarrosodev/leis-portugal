@@ -1,0 +1,39 @@
+de 8 de Abril de 2005
+
+que estabelece princípios e directrizes pormenorizadas de boas práticas clínicas no que respeita aos medicamentos experimentais para uso humano, bem como os requisitos aplicáveis às autorizações de fabrico ou de importação desses produtos
+
+(Texto relevante para efeitos do EEE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta a Directiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano [([^1])](http://publications.europa.eu/resource/cellar/d8a4e22f-710e-4062-aaf6-ba9772b6decc.0016.03/DOC_1#ntr1-L_2005091PT.01001301-E0001), nomeadamente o n.º 3 do artigo 1.º, o n.º 1 do artigo 13.º e o n.º 5 do artigo 15.º,
+
+Considerando o seguinte:
+
+(1) A Directiva 2001/20/CE prevê a adopção de princípios de boas práticas clínicas e de directrizes pormenorizadas conformes com esses princípios, requisitos mínimos para a autorização de fabrico e de importação de medicamentos experimentais e directrizes pormenorizadas relativas à documentação sobre os ensaios clínicos destinadas a verificar a sua conformidade com a Directiva 2001/20/CE.
+
+(2) Os princípios e as directrizes de boas práticas clínicas devem garantir que a realização de ensaios clínicos com medicamentos experimentais, tal como definidos na alínea d) do artigo 2.º da Directiva 2001/20/CE, tem por fundamento a protecção dos direitos do Homem e a dignidade do ser humano.
+
+(3) Os requisitos de fabrico a aplicar aos medicamentos experimentais estão previstos na Directiva 2003/94/CE da Comissão, de 8 de Outubro de 2003, que estabelece princípios e directrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano [([^2])](http://publications.europa.eu/resource/cellar/d8a4e22f-710e-4062-aaf6-ba9772b6decc.0016.03/DOC_1#ntr2-L_2005091PT.01001301-E0002). O título IV da Directiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano [([^3])](http://publications.europa.eu/resource/cellar/d8a4e22f-710e-4062-aaf6-ba9772b6decc.0016.03/DOC_1#ntr3-L_2005091PT.01001301-E0003), contém as disposições aplicadas à autorização de fabrico de medicamentos experimentais, como parte dos requisitos necessários a um pedido de autorização de introdução no mercado. O n.º 3 do artigo 3.º daquela directiva especifica que estes requisitos não se aplicam aos medicamentos destinados a experiências de investigação e de desenvolvimento. É, por conseguinte, necessário estabelecer requisitos mínimos relativamente aos pedidos e à gestão das autorizações de fabrico ou de importação de medicamentos experimentais, bem como à concessão e ao conteúdo das autorizações, por forma a garantir a qualidade do medicamento experimental utilizado num ensaio clínico.
+
+(4) No que se refere à protecção dos participantes no ensaio, e no sentido de garantir a não realização de ensaios clínicos desnecessários, importa definir princípios e directrizes pormenorizadas de boas práticas clínicas que permitam que os resultados dos ensaios sejam documentados para utilização numa fase posterior.
+
+(5) Devem ser definidos princípios e directrizes pormenorizadas no sentido de assegurar que todos os peritos e indivíduos envolvidos na concepção, no início, na realização e no registo dos ensaios clínicos aplicam as mesmas normas de boas práticas clínicas.
+
+(6) As disposições relativas ao funcionamento dos comités de ética deverão ser definidas em cada Estado-Membro com base em directrizes pormenorizadas comuns com o intuito de assegurar a protecção do participante no ensaio permitindo, ao mesmo tempo, a aplicação harmonizada nos vários Estados-Membros dos procedimentos a serem utilizados pelos comités de ética.
+
+(7) Com o objectivo de assegurar a conformidade dos ensaios clínicos com as disposições em matéria de boas práticas clínicas, é necessário que existam inspectores que assegurem a eficácia prática de tais disposições. É, por conseguinte, essencial prever directrizes pormenorizadas relativas às qualificações dos inspectores, em especial no respeitante à educação e à formação. Pelo mesmo motivo, devem ser definidas directrizes pormenorizadas para os procedimentos de inspecção, em especial no tocante à cooperação entre as várias agências, e ao seguimento das inspecções.
+
+(8) A Conferência Internacional sobre Harmonização (CIH) alcançou, em 1995, um consenso tendente a uma abordagem harmonizada de boas práticas clínicas. O documento de consenso deve ser tido em conta tal como adoptado pelo Comité dos Medicamentos para Uso Humano (CMUH) da Agência Europeia de Medicamentos (a seguir designada como «Agência») e publicado pela Agência.
+
+(9) É necessário que os promotores, investigadores e outros participantes tenham em conta as directrizes científicas relativas à qualidade, segurança e eficácia dos medicamentos para uso humano, tal como adoptadas pelo CMUH e publicadas pela Agência, bem como as outras directrizes comunitárias no domínio farmacêutico publicadas pela Comissão nos diferentes volumes das regras que regem os produtos farmacêuticos na Comunidade Europeia.
+
+(10) Na realização de ensaios clínicos de medicamentos experimentais para uso humano deve assegurar-se a segurança e a protecção dos direitos dos participantes. As normas detalhadas adoptadas pelos Estados-Membros, nos termos do disposto no n.º 1 do artigo 3.º da Directiva 2001/20/CE, destinadas a proteger contra abusos as pessoas incapazes de darem o seu consentimento esclarecido, devem abranger também os indivíduos temporariamente incapazes de darem o seu consentimento esclarecido, como seja em situações de emergência.
+
+(11) Os ensaios clínicos de natureza não comercial realizados por investigadores sem a participação da indústria farmacêutica podem revestir-se de grande utilidade para os pacientes em causa. A Directiva 2001/20/CE reconhece a especificidade destes ensaios clínicos não comerciais. Sempre que os ensaios sejam efectuados com medicamentos autorizados e em pacientes com características iguais às dos abrangidos pela indicação autorizada, devem ser tidos em consideração, designadamente, os requisitos já cumpridos por estes medicamentos autorizados no que diz respeito ao fabrico ou à importação. No entanto, poderá também ser necessário, devido às condições específicas em que se realizam os ensaios não comerciais, que os Estados-Membros prevejam modalidades específicas a aplicar a estes ensaios noutras circunstâncias que não quando efectuados com medicamentos autorizados e em pacientes com características iguais, para cumprir os princípios impostos pela presente directiva, nomeadamente no atinente aos requisitos para a autorização de fabrico ou de importação e à documentação a ser apresentada e arquivada para o processo permanente do ensaio. As condições em que se realiza a investigação não comercial por investigadores públicos, bem como os locais onde esta é efectuada, tornam a aplicação de alguns dos pormenores das boas práticas clínicas desnecessária ou assegurada por outros meios. Nestes casos, os Estados-Membros devem assegurar o cumprimento dos objectivos em termos de protecção dos direitos dos pacientes participantes no ensaio e, de forma geral, de aplicação correcta dos princípios de boas práticas clínicas. A Comissão irá preparar um projecto de orientações a este respeito.
+
+(12) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Permanente dos Medicamentos de Uso Humano,
+
+ADOPTOU A PRESENTE DIRECTIVA:
