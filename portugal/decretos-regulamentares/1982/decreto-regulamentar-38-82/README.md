@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-08-21 | leis-portugal (ato por identificar) |
 | 1997-09-13 | Decreto-Lei n.º 237/97 |
+| 2005-04-09 | Decreto-Lei n.º 75/2005 |
