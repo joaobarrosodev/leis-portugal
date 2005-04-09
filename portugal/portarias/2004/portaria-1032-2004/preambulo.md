@@ -40,6 +40,8 @@ As regras de transição entre o anterior e o novo plano de estudos são fixadas
 
 Produção de efeitos
 
-O disposto na presente portaria produz efeitos desde o ano lectivo de 2004-2005, inclusive.
+O disposto na presente portaria produz efeitos desde o ano lectivo de 2002-2003, inclusive.
+
+> Alterado pelo/a [Portaria n.º 1520/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1520-2004-350135), publicado em 2004-12-31.
 
 A Ministra da Ciência e do Ensino Superior, Maria da Graça Martins da Silva Carvalho, em 28 de Junho de 2004.
