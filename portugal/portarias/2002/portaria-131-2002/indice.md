@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento de construção e exploração de postos de abastecimento de combustíveis
+
 ### Capítulo I — Disposições gerais
 
 #### Secção I — Âmbito e definições

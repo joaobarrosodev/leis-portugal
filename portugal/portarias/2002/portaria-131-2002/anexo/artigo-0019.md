@@ -10,8 +10,10 @@
 
 5 - A distância mínima entre as paredes de reservatórios enterrados e os edifícios que recebem público deverá ser de 10 m, sendo de 15 m para o caso de reservatórios superficiais de gasóleo.
 
-6 - A distância mínima entre os reservatórios de gasolina ou gasóleo e áreas sensíveis deverá ser de 25 m.
+6 - Pode ser definida uma distância mínima entre os reservatórios de gasolina ou gasóleo e áreas sensíveis, até 25 m, mediante parecer do Serviço Nacional de Bombeiros e Protecção Civil, a solicitar pela entidade licenciadora.
 
 7 - As distâncias mínimas entre as paredes ou os bocais de enchimento dos reservatórios de gasolina ou gasóleo e as unidades de abastecimento de GPL devem ser as indicadas no artigo 34.º
 
 8 - As distâncias mínimas entre as paredes dos reservatórios de gasolina ou gasóleo e as paredes dos reservatórios de GPL devem ser de 6 m.
+
+> Alterado pelo/a [Portaria n.º 362/2005 - Diário da República n.º 65/2005, Série I-B de 2005-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/362-2005-563251), em vigor a partir de 2005-04-09
