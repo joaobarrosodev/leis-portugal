@@ -1,6 +1,8 @@
 ### CAPÍTULO II — Plano de regionalização
 
-8 - O valor dos pagamentos à superfície previstos no regime de apoio depende da categoria de rendimento atribuída às parcelas, semeadas ou em pousio, objecto do pedido de ajuda, e da cultura arvense declarada, de acordo com a descrição dos anexos I e II do presente despacho normativo.
+8 - O valor dos pagamentos à superfície previstos no regime de apoio depende da categoria de rendimento atribuída às parcelas, semeadas ou em pousio, objecto do pedido de ajuda, e da cultura arvense declarada.
+
+> Alterado pelo/a [Despacho Normativo n.º 22/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-2005-562398), publicado em 2005-04-05.
 
 9 - De acordo com o Plano de Regionalização de Culturas Arvenses, aprovado pela Comissão da União Europeia, para aplicação do presente regime de apoio são estabelecidas:
 

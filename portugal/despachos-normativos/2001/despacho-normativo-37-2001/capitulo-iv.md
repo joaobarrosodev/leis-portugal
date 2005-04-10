@@ -1,12 +1,16 @@
 ### CAPÍTULO IV — Disposições relativas à retirada de terras
 
-12 - Entende-se por retirada de terras ou pousio, para efeitos do disposto no presente despacho normativo, o não cultivo de uma parcela elegível ao abrigo do disposto nos n.os 3 e 4 do presente despacho, sem prejuízo do disposto nos n.os 16 e 19.
+12 - A retirada de terras da produção, ou pousio, pode ter carácter obrigatório ou voluntário, e efectua-se nos termos do disposto no artigo 107.º do Regulamento (CE) n.º [1782/2003](http://data.europa.eu/eli/reg/2003/1782/oj?locale=pt), do Conselho, de 21 de Outubro, e nos artigos 64.º a 68.º do Regulamento (CE) n.º [1973/2004](http://data.europa.eu/eli/reg/2004/1973/oj?locale=pt), da Comissão, de 29 de Outubro.
 
-A retirada de terras tem uma natureza obrigatória para os produtores cuja área total declarada seja superior à necessária para produzir 92 t de cereais, em função dos rendimentos atribuídos às parcelas declaradas, conforme o descrito no n.º 7 do presente despacho normativo. A taxa de retirada obrigatória é de 10% do total da área declarada para as campanhas de 2000-2001 até 2006-2007, sem prejuízo de posterior fixação de uma taxa diferente pelo Conselho da União Europeia, tendo em conta a evolução do mercado de cereais.
+> Alterado pelo/a [Despacho Normativo n.º 22/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-2005-562398), publicado em 2005-04-05.
 
-13 - O produtor deverá fazer o pousio obrigatório em cada região de diferente rendimento utilizado para o pagamento a título da retirada de terras, na proporção da respectiva área semeada, de acordo com o anexo I do presente despacho normativo. No entanto, o produtor poderá optar por fazer o pousio noutra região, se as regiões de diferente rendimento forem contíguas. Neste caso, a superfície a retirar deve ser ajustada tendo em conta as diferenças de rendimento entre as regiões em causa. Porém, o número de hectares retirados da produção não pode ser inferior ao estabelecido pela obrigação de retirada.
+13 - Em aplicação do disposto no artigo 68.º do Regulamento (CE) n.º [1973/2004](http://data.europa.eu/eli/reg/2004/1973/oj?locale=pt), da Comissão, de 29 de Outubro, os produtores podem efectuar um pousio voluntário, que consiste na possibilidade de uma retirada de terras superior à sua obrigação.
 
-14 - Os produtores poderão efectuar um pousio voluntário, que consiste na possibilidade de uma retirada de terras superior à sua obrigação. A retirada total de terras, pousio obrigatório e pousio voluntário no caso dos produtores cuja área declarada é superior à necessária para produzir 92 t de cereais, ou pousio voluntário, no caso dos produtores cuja área declarada é inferior ou igual à necessária para produzir 92 t de cereais, não poderá exceder 35% do total de superfície declarada para efeitos de pedido de ajuda. Contudo, a título excepcional e transitório, para a campanha de 2002-2003, é permitida uma retirada total de terras inferior ou igual a 50% do total da superfície declarada para efeitos de pedido de ajuda.
+> Alterado pelo/a [Despacho Normativo n.º 22/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-2005-562398), publicado em 2005-04-05.
+
+14 - A retirada total de terras, pousio obrigatório e pousio voluntário no caso dos produtores cuja área declarada é superior à necessária para produzir 92 t de cereais, ou pousio voluntário, no caso dos produtores cuja área declarada é inferior ou igual à necessária para produzir 92 t de cereais, não pode exceder 35% do total de superfície declarada para efeitos de pedido de ajuda.
+
+> Alterado pelo/a [Despacho Normativo n.º 22/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-2005-562398), publicado em 2005-04-05.
 
 15 - As superfícies retiradas sob qualquer forma de pousio objecto de compensação devem manter-se nessa situação no período de 15 de Janeiro a 31 de Agosto. Todavia:
 
