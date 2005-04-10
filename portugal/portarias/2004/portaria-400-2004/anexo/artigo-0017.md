@@ -26,4 +26,6 @@ k) Garantir o acesso do IAPMEI, das DRE ou de quem por eles for mandatado às in
 
 l) Publicitar os apoios recebidos nos termos regulamentados.
 
-3 - As entidades beneficiárias ficam sujeitas a verificação da utilização dos apoios concedidos, não podendo locar, alienar ou por outro modo onerar, no todo ou em parte, sem autorização prévia do Ministro da Economia os bens adquiridos para a execução do projecto.
+2 - As entidades beneficiárias ficam sujeitas a verificação da utilização dos apoios concedidos, não podendo locar, alienar ou por qualquer outro modo onerar, no todo ou em parte, sem autorização prévia do Ministro de Estado, das Actividades Económicas e do Trabalho, os bens adquiridos para a execução do projecto, durante um período de cinco anos a contar da data da conclusão do projecto.
+
+> Alterado pelo/a [Portaria n.º 381/2005](https://diariodarepublica.pt/dr/detalhe/portaria/381-2005-562403), publicado em 2005-04-05.

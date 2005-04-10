@@ -12,8 +12,8 @@ d) Encargos de estrutura e despesas de funcionamento das entidades beneficiária
 
 e) Juros sobre empréstimos e outros encargos financeiros;
 
-f) Cauções e outras garantias bancárias além das previstas no artigo anterior;
-
-g) Aquisição de veículos automóveis e outro material de transporte.
+f) Aquisição de veículos automóveis e outro material de transporte.
 
 2 - A demonstração que a aquisição é feita a preços de mercado, a que se refere a alínea a) do n.º 1 do presente artigo, deve ser feita mediante a apresentação de, pelo menos, duas avaliações de entidades independentes.
+
+> Alterado pelo/a [Portaria n.º 381/2005](https://diariodarepublica.pt/dr/detalhe/portaria/381-2005-562403), publicado em 2005-04-05.
