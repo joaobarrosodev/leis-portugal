@@ -36,7 +36,9 @@ c) 100% dos pagamentos complementares estabelecidos no Despacho Normativo n.º 3
 
 3 - O prémio por vaca em aleitamento, o prémio nacional suplementar por vaca em aleitamento e o prémio ao abate de vitelos serão concedidos aos produtores de bovinos nos termos do capítulo 12 do título IV do mencionado regulamento.
 
-6.º Será retido 1% do montante a conceder a título do pagamento único relativo aos sectores das culturas arvenses, de arroz, de carne de bovino e de carne de ovino e caprino, para efeitos de financiamento de medidas integradas no Plano Nacional de Desenvolvimento da Agricultura Biológica destinadas aos produtores destes sectores.
+6.º - (Revogado.)
+
+> Alterado pelo/a [Despacho Normativo n.º 23/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2005-568359), publicado em 2005-04-07.
 
 7.º O regime de apoio às sementes, instituído pelo Regulamento (CE) n.º [2358/71](http://data.europa.eu/eli/reg/1971/2358/oj?locale=pt), do Conselho, de 26 de Outubro, não será integrado no regime do pagamento único.
 
