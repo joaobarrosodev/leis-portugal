@@ -1,0 +1,7 @@
+### 2. Outros princípios técnicos
+
+Independentemente do método utilizado para o cálculo dos requisitos de adequação complementar dos fundos próprios das entidades regulamentadas de um conglomerado financeiro, tal como estabelecido no ponto II, o coordenador e, se necessário, as restantes autoridades competentes envolvidas, zelam por que sejam aplicados os seguintes princípios:
+
+i) importa suprimir a utilização múltipla de elementos elegíveis para o cálculo dos fundos próprios a nível do conglomerado financeiro («utilização múltipla de capitais») e a criação inadequada de fundos próprios no âmbito do grupo; para garantir a eliminação da utilização múltipla de capitais e da criação de fundos próprios no âmbito do grupo, as autoridades competentes devem aplicar por analogia os princípios pertinentes estipulados nas regras sectoriais relevantes,
+
+ii) na pendência de uma maior harmonização das regras sectoriais, os requisitos de solvência aplicáveis aos diferentes sectores financeiros representados num conglomerado financeiro devem estar cobertos por elementos de fundos próprios, em conformidade com as regras sectoriais correspondentes; quando se verifique um défice de fundos próprios a nível do conglomerado financeiro, só os elementos de fundos próprios elegíveis ao abrigo de todas as regras sectoriais («fundos próprios intersectoriais»)poderão ser considerados para efeitos de verificação do respeito pelos requisitos complementares de solvência.
