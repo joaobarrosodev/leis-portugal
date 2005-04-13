@@ -12,4 +12,4 @@ b) Esteja estruturada e organizada por forma a minimizar os riscos de os interes
 
 — não poderão investir a totalidade ou parte da carteira de um investidor em partes sociais de fundos comuns de investimento ou sociedades de investimento sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-— ficarão sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 5.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^11^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0012)).
+— ficarão sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 5.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^11^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0012)).

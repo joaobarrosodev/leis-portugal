@@ -22,16 +22,16 @@ b) No que se refere aos OICVM constituídos sob a forma de sociedades de investi
 
 8. «Autoridades competentes», as autoridades designadas por cada Estado-Membro nos termos do disposto no artigo 49.º da presente directiva;
 
-9. «Relações estreitas», uma situação tal como definida no n.º 1 do artigo 2.º da Directiva 95/26/CE ([^4^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0004));
+9. «Relações estreitas», uma situação tal como definida no n.º 1 do artigo 2.º da Directiva 95/26/CE ([^4^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0004));
 
 10. «Participação qualificada», qualquer participação directa ou indirecta numa sociedade de gestão que represente pelo menos 10 % do capital ou dos direitos de voto ou que permita exercer uma influência significativa na gestão da sociedade de gestão em que é detida essa participação.
 
-11. «DSI», a Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^6^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0006));
+11. «DSI», a Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^6^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0006));
 
-12. «Empresa-mãe», uma empresa-mãe na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE ([^7^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0007));
+12. «Empresa-mãe», uma empresa-mãe na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE ([^7^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0007));
 
 13. «Filial», uma empresa filial na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE; qualquer filial de uma empresa filial será igualmente considerada uma filial da empresa-mãe que se situa no topo da hierarquia dessas empresas;
 
-14. «Capital inicial», os elementos 1 e 2 da enumeração constante do n.º 2 do artigo 34.º da Directiva 2000/12/CE ([^8^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0008));
+14. «Capital inicial», os elementos 1 e 2 da enumeração constante do n.º 2 do artigo 34.º da Directiva 2000/12/CE ([^8^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0008));
 
-15. «Fundos próprios», os fundos próprios na acepção do título V, capítulo 2, secção 1 da Directiva 2000/12/CE; esta definição pode, no entanto, ser alterada nas circunstâncias enunciadas no anexo V da Directiva 93/6/CEE ([^9^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0009)).
+15. «Fundos próprios», os fundos próprios na acepção do título V, capítulo 2, secção 1 da Directiva 2000/12/CE; esta definição pode, no entanto, ser alterada nas circunstâncias enunciadas no anexo V da Directiva 93/6/CEE ([^9^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0009)).

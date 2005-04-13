@@ -8,11 +8,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o n.º 2 do seu artigo 57.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/cf809a9f-8cca-4717-ba5a-b7cb508e3e0e.0010.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0003)),
 
 Considerando que as legislações dos Estados-membros em matéria de organismos de investimento colectivo diferem sensivelmente umas das outras, nomeadamente, quanto às obrigações e controlos a que estão sujeitas; que estas diferenças provocam perturbações nas condições de concorrência entre esses organismos e não asseguram uma protecção equivalente dos participantes;
 

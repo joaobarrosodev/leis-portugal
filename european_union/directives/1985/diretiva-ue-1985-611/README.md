@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-12-31 | Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985 |
 | 2004-04-30 | M1 e mais 5 atos |
+| 2005-04-13 | DIRECTIVA 2005/1/CE |

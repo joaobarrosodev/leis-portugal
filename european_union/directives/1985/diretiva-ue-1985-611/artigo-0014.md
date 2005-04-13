@@ -31,5 +31,3 @@ c) Estabelecer o valor líquido de inventário das partes sociais, comunicá-lo 
 Pelo menos duas vezes por mês, um revisor de contas independente deve assegurar que o cálculo do valor das partes sociais é efectuado de acordo com a lei e com os documentos constitutivos da sociedade. Nesta ocasião, o revisor deve certificar-se de que os activos da sociedade são investidos segundo as regras previstas pela lei e pelos documentos constitutivos.
 
 6. Os Estados-membros comunicarão à Comissão a identidade das sociedades que beneficiam das derrogações previstas nos n.^os^ 4 e 5.
-
-A Comissão informará o Comité de Contacto, nos cinco anos seguintes à data da entrada em vigor da presente directiva, sobre a aplicação dos n.^os^ 4 e 5. Após parecer do Comité de Contacto, a Comissão proporá, se necessário, as medidas adequadas.
