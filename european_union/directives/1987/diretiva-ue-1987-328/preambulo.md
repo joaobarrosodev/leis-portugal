@@ -1,8 +1,3 @@
-| 26.6.1987 | PT | Jornal Oficial das Comunidades Europeias | L 167/54 |
-| --- | --- | --- | --- |
-
-DIRECTIVA DO CONSELHO
-
 de 18 de Junho de 1987
 
 relativa à admissão à reprodução de bovinos reprodutores de raça pura
@@ -13,7 +8,7 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
 
-Tendo em conta a Directiva 77/504/CEE do Conselho, de 25 de Julho de 1977, respeitante aos animais da espécie bovina reprodutores de raça pura[(1)](http://publications.europa.eu/resource/cellar/d4cafc70-73f6-4f49-9e1c-d1fb683f4708.0011.05/DOC_1#ntr1-L_1987167PT.01005401-E0001), com a última redacção que lhe foi dada pelo Regulamento (CEE) no. 3768/85[(2)](http://publications.europa.eu/resource/cellar/d4cafc70-73f6-4f49-9e1c-d1fb683f4708.0011.05/DOC_1#ntr2-L_1987167PT.01005401-E0002), e, nomeadamente, o seu artigo 3o.,
+Tendo em conta a Directiva 77/504/CEE do Conselho, de 25 de Julho de 1977, respeitante aos animais da espécie bovina reprodutores de raça pura ([^1^](http://publications.europa.eu/resource/cellar/6779add9-2355-423f-90aa-d900ec15f778.0018.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº. 3768/85 ([^2^](http://publications.europa.eu/resource/cellar/6779add9-2355-423f-90aa-d900ec15f778.0018.03/DOC_1#E0002)), e, nomeadamente, o seu artigo 3º.,
 
 Tendo em conta a proposta da Comissão,
 

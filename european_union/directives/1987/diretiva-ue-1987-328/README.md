@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-06-26 | Directiva 87/328/CEE do Conselho de 18 de Junho de 1987 |
+| 2005-04-13 | DIRECTIVA 2005/24/CE DO CONSELHO de 14 de Março de 2005 |
