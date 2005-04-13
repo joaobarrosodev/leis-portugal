@@ -1,0 +1,3 @@
+###### Artigo 32.º
+
+Durante um período, que expira no momento da entrada em vigor de um acordo concluído, nos termos do artigo 29.º, com um país terceiro e, o mais tardar, no prazo de quatro anos após a notificação da directiva, cada Estados-membro pode manter, a favor das empresas desse país estabelecidas no seu território, o regime que lhes era aplicado em 1 de Janeiro de 1973, no que diz respeito à congruência e à localização das reservas técnicas, desde que informe os outros Estados-membros e a Comissão e desde que não exceda os limites de flexibilização concedidos, ao abrigo do n.º 2 do artigo 15.º, às empresas de Estados-membros estabelecidas no seu território.
