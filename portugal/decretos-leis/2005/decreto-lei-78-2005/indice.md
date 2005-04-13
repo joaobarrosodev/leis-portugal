@@ -1,0 +1,53 @@
+# Decreto-Lei n.º 78/2005
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Regime de concessão e formalidades](artigo-0002.md)
+
+[Artigo 3.º — Alteração e aditamento ao contrato de concessão](artigo-0003.md)
+
+[Artigo 4.º — Sucessão ou substituição do concessionário](artigo-0004.md)
+
+[Artigo 5.º — Entrada em vigor](artigo-0005.md)
+
+## Anexo — Bases da concessão do eixo ferroviário norte-sul
+
+[Base I — Objecto da concessão](anexo/base-i.md)
+
+[Base II — Outras actividades do concessionário](anexo/base-ii.md)
+
+[Base III — Prazo da concessão](anexo/base-iii.md)
+
+[Base IV — Prestações de serviço público](anexo/base-iv.md)
+
+[Base V — Obrigações respeitantes à sociedade concessionária](anexo/base-v.md)
+
+[Base VI — Regime de riscos](anexo/base-vi.md)
+
+[Base VII — Reposição do equilíbrio financeiro](anexo/base-vii.md)
+
+[Base VIII — Tarifas pela utilização da infra-estrutura e outros pagamentos](anexo/base-viii.md)
+
+[Base IX — Tarifário](anexo/base-ix.md)
+
+[Base X — Exclusividade](anexo/base-x.md)
+
+[Base XI — Estabelecimento da concessão](anexo/base-xi.md)
+
+[Base XII — Contratos acessórios](anexo/base-xii.md)
+
+[Base XIII — Material circulante](anexo/base-xiii.md)
+
+[Base XIV — Fiscalização e monitorização](anexo/base-xiv.md)
+
+[Base XV — Penalidades por mora ou cumprimento defeituoso](anexo/base-xv.md)
+
+[Base XVI — Sequestro](anexo/base-xvi.md)
+
+[Base XVII — Resolução](anexo/base-xvii.md)
+
+[Base XVIII — Resgate](anexo/base-xviii.md)
+
+[Base XIX — Lei aplicável e arbitragem](anexo/base-xix.md)
