@@ -1,0 +1,3 @@
+### 2.5. Indisponibilidade da informação necessária
+
+Quando as autoridades competentes não puderem, por qualquer motivo, dispor das informações necessárias para o cálculo da solvência corrigida de uma empresa de seguros, relativas a uma empresa coligada cuja sede se situe num Estado-membro ou num país terceiro, o valor contabilístico desta empresa na empresa de seguros participante é deduzido dos elementos a considerar na margem de solvência corrigida. Nesse caso, nenhuma mais-valia latente associada a essa participação será admitida como elemento a considerar na margem de solvência corrigida.
