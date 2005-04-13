@@ -1,8 +1,6 @@
-## ANEXO I
+### Lista das exclusões referidas no nº. 2 do artigo 7º.
 
-Lista das exclusões referidas no no. 2 do artigo 7o.
-
-1. Depósitos das instituições financeiras, na acepção no no. 6 do artigo 1 da Directiva 89/646/CEE.
+1. Depósitos das instituições financeiras, na acepção no nº. 6 do artigo 1 da Directiva 89/646/CEE.
 
 2. Depósitos das empresas seguradoras.
 
@@ -26,12 +24,10 @@ Lista das exclusões referidas no no. 2 do artigo 7o.
 
 12. Títulos de dívida emitidos pela instituição de crédito e débitos emergentes de aceites próprios e de promissórias em circulação.
 
-13. Depósitos em moedas que não sejam: — moedas dos Estados-membros, — ecus.
+13. Depósitos em moedas que não sejam:
 
 — moedas dos Estados-membros,
 
 — ecus.
 
-14. Depósitos de empresas que, pelas suas dimensões, não estejam autorizadas a elaborar balanços sintéticos nos termos do artigo 11o. da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no no. 3, alínea g), do artigo 54o. do Tratado, relativa às contas anuais de certas formas de sociedades[(1)](http://publications.europa.eu/resource/cellar/32ebcd3d-ba25-44ab-b0c7-9f8ad54d3c52.0011.05/DOC_1#ntr1-L_1994135PT.01001201-E0001).
-
-[(1)](http://publications.europa.eu/resource/cellar/32ebcd3d-ba25-44ab-b0c7-9f8ad54d3c52.0011.05/DOC_1#ntc1-L_1994135PT.01001201-E0001) [JO no. L 222 de 14. 8. 1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 90/605/CEE ([JO no. L 317 de 16 11. 1990, p. 60](http://publications.europa.eu/resource/oj/JOL_1990_317_R_TOC)).
+14. Depósitos de empresas que, pelas suas dimensões, não estejam autorizadas a elaborar balanços sintéticos nos termos do artigo 11º. da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no nº. 3, alínea g), do artigo 54º. do Tratado, relativa às contas anuais de certas formas de sociedades ([^10^](http://publications.europa.eu/resource/cellar/9ccc66ae-6d18-4da3-9059-653a18ff8b89.0018.03/DOC_1#E0010)).

@@ -1,4 +1,4 @@
-###### Artigo 14o.
+###### Artigo 14º.
 
 1. Os Estados-membros adoptarão e publicarão as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva o mais tardar em 1 de Julho de 1995. Do facto informarão imediatamente a Comissão.
 

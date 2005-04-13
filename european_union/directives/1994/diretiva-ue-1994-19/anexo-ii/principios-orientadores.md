@@ -1,6 +1,6 @@
-## ANEXO II — Princípios orientadores
+### Princípios orientadores
 
-Sempre que uma sucursal solicitar a adesão a um sistema no Estado-membro de acolhimento para efeitos de cobertura complementar, o sistema do Estado-membro de acolhimento estabelecerá bilateralmente com o sistema do Estado-membro de origem as regras e procedimentos adequados para o pagamento de indemnizações aos depositantes da referida sucursal. Serão aplicáveis, quer na elaboração desses procedimentos quer na fixação dos requisitos da qualidade de membro que essa sucursal deverá satisfazer (tal como referido no no. 2 do artigo 4o.), os seguintes princípios:
+Sempre que uma sucursal solicitar a adesão a um sistema no Estado-membro de acolhimento para efeitos de cobertura complementar, o sistema do Estado-membro de acolhimento estabelecerá bilateralmente com o sistema do Estado-membro de origem as regras e procedimentos adequados para o pagamento de indemnizações aos depositantes da referida sucursal. Serão aplicáveis, quer na elaboração desses procedimentos quer na fixação dos requisitos da qualidade de membro que essa sucursal deverá satisfazer (tal como referido no nº. 2 do artigo 4º.), os seguintes princípios:
 
 a) O sistema do Estado-membro do acolhimento conservará todos os direitos para impor as suas regras objectivas e genericamente aplicáveis às instituições de crédito participantes; poderá exigir a a prestação de informações pertinentes e terá o direito de verificar essas informações junto das autoridades competentes do Estado-membro de origem;
 
