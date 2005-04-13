@@ -18,7 +18,7 @@ g) Estado-Membro do compromisso, o Estado-Membro em que o tomador reside habitua
 
 h) Estado-Membro de prestação de serviços, o Estado-Membro do compromisso, se o compromisso for assumido por um estabelecimento ou uma sucursal situados noutro Estado-Membro;
 
-i) Controlo, a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/aedf62a3-3628-4044-ac13-ba37695a48dd.0010.03/DOC_1#E0012)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+i) Controlo, a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ef084d40-9b8f-44fe-ae77-31d46f4504d9.0010.03/DOC_1#E0012)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 j) Participação qualificada, a detenção, numa empresa, de forma directa ou indirecta, de pelo menos 10 % do capital ou dos direitos de voto, ou qualquer outra possibilidade de exercer uma influência significativa na gestão da empresa participada.
 
