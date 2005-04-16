@@ -22,4 +22,6 @@ g) Suspensão de autorizações, licenças e alvarás.
 
 4 - São passíveis de apreensão e retirada do mercado, nos termos dos artigos 74.º e seguintes do Decreto-Lei n.º 28/84, de 20 de Janeiro, os produtos que, nos termos do presente diploma, possam ser considerados perigosos.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 69/2005 - Diário da República n.º 54/2005, Série I-A de 2005-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2005-574566), em vigor a partir de 2005-04-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 16/2000 - Diário da República n.º 50/2000, Série I-A de 2000-02-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2000-421023), em vigor a partir de 2000-03-01

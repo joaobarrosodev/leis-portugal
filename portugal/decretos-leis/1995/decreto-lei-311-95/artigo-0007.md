@@ -11,3 +11,5 @@ c) Propor ao membro do Governo responsável pela área da protecção dos consum
 d) Comunicar à entidade competente para a instrução dos respectivos processos os casos de colocação no mercado ou de fornecimento de produtos perigosos de que tenha conhecimento;
 
 e) Pronunciar-se sobre as questões relativas à segurança de produtos que o membro do Governo responsável pela protecção dos consumidores entenda submeter-lhe.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 69/2005 - Diário da República n.º 54/2005, Série I-A de 2005-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2005-574566), em vigor a partir de 2005-04-16

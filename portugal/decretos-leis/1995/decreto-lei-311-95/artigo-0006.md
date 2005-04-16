@@ -25,3 +25,5 @@ g) Dois representantes dos consumidores.
 5 - As deliberações da Comissão têm carácter vinculativo.
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 55/98 - Diário da República n.º 63/1998, Série I-A de 1998-03-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1998-186543) A Comissão de Segurança transita para a Presidência do Conselho de Ministros, de acordo com o Decreto-Lei n.º 55/98, de 16 de março.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 69/2005 - Diário da República n.º 54/2005, Série I-A de 2005-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2005-574566), em vigor a partir de 2005-04-16

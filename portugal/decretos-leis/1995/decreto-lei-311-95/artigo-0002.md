@@ -27,3 +27,5 @@ d) «Distribuidor» - o operador profissional da cadeia de comercialização, cu
 e) «Uso normal ou razoavelmente previsível» - utilização que se mostra adequada à natureza ou características do produto ou que respeita as indicações ou modos de uso aconselhados, de forma clara e evidente, pelo produtor.
 
 2 - Estão excluídos da aplicação do presente diploma os produtos usados, fornecidos como antiguidades ou como produtos que necessitam de reparação ou recuperação antes de poderem ser utilizados, desde que o fornecedor informe claramente a pessoa a quem fornece o produto acerca daquelas características.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 69/2005 - Diário da República n.º 54/2005, Série I-A de 2005-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2005-574566), em vigor a partir de 2005-04-16
