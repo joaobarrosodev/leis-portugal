@@ -1,0 +1,5 @@
+#### SVERIGE
+
+— Konkurs
+
+— Företagsrekonstruktion

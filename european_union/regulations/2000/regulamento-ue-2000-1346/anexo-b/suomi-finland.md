@@ -1,0 +1,3 @@
+#### SUOMI/FINLAND
+
+–– Konkurssi/konkurs

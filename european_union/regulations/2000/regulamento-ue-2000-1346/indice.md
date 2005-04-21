@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO I — DISPOSIÇÕES GERAIS
+## CAPÍTULO I
+
+### DISPOSIÇÕES GERAIS
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
@@ -34,7 +36,9 @@
 
 [Artigo 15.º — Efeitos do processo de insolvência em relação a acções pendentes](artigo-0015.md)
 
-### CAPÍTULO II — Reconhecimento do processo de insolvência
+## CAPÍTULO II
+
+### Reconhecimento do processo de insolvência
 
 [Artigo 16.º — Princípio](artigo-0016.md)
 
@@ -56,7 +60,11 @@
 
 [Artigo 25.º — Reconhecimento e carácter executório de outras decisões](artigo-0025.md)
 
-### CAPÍTULO III — Processo de insolvência secundários
+[Artigo 26.º (^6^) — Ordem pública](artigo-0026-6.md)
+
+## CAPÍTULO III
+
+### Processo de insolvência secundários
 
 [Artigo 27.º — Abertura](artigo-0027.md)
 
@@ -78,9 +86,13 @@
 
 [Artigo 36.º — Abertura posterior do processo principal](artigo-0036.md)
 
+[Artigo 37.º (^7^) — Conversão do processo anterior](artigo-0037-7.md)
+
 [Artigo 38.º — Medidas cautelares](artigo-0038.md)
 
-### CAPÍTULO IV — Informação dos credores e reclamação dos respectivos créditos
+## CAPÍTULO IV
+
+### Informação dos credores e reclamação dos respectivos créditos
 
 [Artigo 39.º — Direito de reclamação de créditos](artigo-0039.md)
 
@@ -90,7 +102,9 @@
 
 [Artigo 42.º — Línguas](artigo-0042.md)
 
-### CAPÍTULO V — Disposições transitórias e finais
+## CAPÍTULO V
+
+### Disposições transitórias e finais
 
 [Artigo 43.º — Aplicação temporal](artigo-0043.md)
 
@@ -102,8 +116,182 @@
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
 
-[ANEXO A — Processos de insolvência a que se refere a alínea a) do artigo 2.o](anexo-a/anexo.md)
+## ANEXO A
 
-[ANEXO B — Processos de liquidação a que se refere a alínea c) do artigo 2.o](anexo-b/anexo.md)
+### Processos de insolvência a que se refere a alínea a) do artigo 2.º
 
-[ANEXO C — Síndicos a que se refere a alínea b) do artigo 2.o](anexo-c/anexo.md)
+[BELGIË/BELGIQUE](anexo-a/belgie-belgique.md)
+
+[ČESKÁ REPUBLIKA](anexo-a/ceska-republika.md)
+
+[DEUTSCHLAND](anexo-a/deutschland.md)
+
+[EESTI](anexo-a/eesti.md)
+
+[ΕΛΛΑΣ](anexo-a/texto.md)
+
+[ESPAÑA](anexo-a/espana.md)
+
+[FRANCE](anexo-a/france.md)
+
+[IRELAND](anexo-a/ireland.md)
+
+[ITALIA](anexo-a/italia.md)
+
+[ΚΥΠΡΟΣ](anexo-a/texto-2.md)
+
+[LATVIJA](anexo-a/latvija.md)
+
+[LIETUVA](anexo-a/lietuva.md)
+
+[LUXEMBOURG](anexo-a/luxembourg.md)
+
+[MAGYARORSZÁG](anexo-a/magyarorszag.md)
+
+[MALTA](anexo-a/malta.md)
+
+[NEDERLAND](anexo-a/nederland.md)
+
+[ÖSTERREICH](anexo-a/osterreich.md)
+
+[POLSKA](anexo-a/polska.md)
+
+[PORTUGAL](anexo-a/portugal.md)
+
+[SLOVENIJA](anexo-a/slovenija.md)
+
+[SLOVENSKO](anexo-a/slovensko.md)
+
+[SUOMI/FINLAND](anexo-a/suomi-finland.md)
+
+[SVERIGE](anexo-a/sverige.md)
+
+[UNITED KINGDOM](anexo-a/united-kingdom.md)
+
+## ANEXO B
+
+### Processos de liquidação a que se refere a alínea c) do artigo 2.º
+
+[BELGIË/BELGIQUE](anexo-b/belgie-belgique.md)
+
+[ČESKÁ REPUBLIKA](anexo-b/ceska-republika.md)
+
+[DEUTSCHLAND](anexo-b/deutschland.md)
+
+[EESTI](anexo-b/eesti.md)
+
+[ΕΛΛΑΣ](anexo-b/texto.md)
+
+[ESPAÑA](anexo-b/espana.md)
+
+[FRANCE](anexo-b/france.md)
+
+[IRELAND](anexo-b/ireland.md)
+
+[ITALIA](anexo-b/italia.md)
+
+[ΚΥΠΡΟΣ](anexo-b/texto-2.md)
+
+[LATVIJA](anexo-b/latvija.md)
+
+[LIETUVA](anexo-b/lietuva.md)
+
+[LUXEMBOURG](anexo-b/luxembourg.md)
+
+[MAGYARORSZÁG](anexo-b/magyarorszag.md)
+
+[MALTA](anexo-b/malta.md)
+
+[NEDERLAND](anexo-b/nederland.md)
+
+[ÖSTERREICH](anexo-b/osterreich.md)
+
+[POLSKA](anexo-b/polska.md)
+
+[PORTUGAL](anexo-b/portugal.md)
+
+[SLOVENIJA](anexo-b/slovenija.md)
+
+[SLOVENSKO](anexo-b/slovensko.md)
+
+[SUOMI/FINLAND](anexo-b/suomi-finland.md)
+
+[SVERIGE](anexo-b/sverige.md)
+
+[UNITED KINGDOM](anexo-b/united-kingdom.md)
+
+## ANEXO C
+
+### Síndicos a que se refere a alínea b) do artigo 2.º
+
+[BELGIË/BELGIQUE](anexo-c/belgie-belgique.md)
+
+[ČESKÁ REPUBLIKA](anexo-c/ceska-republika.md)
+
+[DEUTSCHLAND](anexo-c/deutschland.md)
+
+[EESTI](anexo-c/eesti.md)
+
+[ΕΛΛΑΣ](anexo-c/texto.md)
+
+[ESPAÑA](anexo-c/espana.md)
+
+[FRANCE](anexo-c/france.md)
+
+[IRELAND](anexo-c/ireland.md)
+
+[ITALIA](anexo-c/italia.md)
+
+[ΚΥΠΡΟΣ](anexo-c/texto-2.md)
+
+[LATVIJA](anexo-c/latvija.md)
+
+[LIETUVA](anexo-c/lietuva.md)
+
+[LUXEMBOURG](anexo-c/luxembourg.md)
+
+[MAGYARORSZÁG](anexo-c/magyarorszag.md)
+
+[MALTA](anexo-c/malta.md)
+
+[NEDERLAND](anexo-c/nederland.md)
+
+[ÖSTERREICH](anexo-c/osterreich.md)
+
+[POLSKA](anexo-c/polska.md)
+
+[PORTUGAL](anexo-c/portugal.md)
+
+[SLOVENIJA](anexo-c/slovenija.md)
+
+[SLOVENSKO](anexo-c/slovensko.md)
+
+[SUOMI/FINLAND](anexo-c/suomi-finland.md)
+
+[SVERIGE](anexo-c/sverige.md)
+
+[UNITED KINGDOM](anexo-c/united-kingdom.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0001)) Parecer emitido em 2 de Março de 2000 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0002)) Parecer emitido em 26 de Janeiro de 2000 (ainda não publicado no Jornal Oficial).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0003)) JO L 299 de 31.12.1972, p. 32.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0004)) JO L 204 de 2.8.1975, p. 28.
+
+> JO L 304 de 30.10.1978, p. 1.
+
+> JO L 388 de 31.12.1982, p. 1.
+
+> JO L 285 de 3.10.1989, p. 1.
+
+> JO C 15 de 15.1.1997, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0005)) JO L 166 de 11.6.1998, p. 45.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0006)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/9c41c79c-69a9-4e4c-acf1-8ee3fc0ee0d2.0017.03/DOC_1#src.E0007)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).

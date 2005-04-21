@@ -22,9 +22,33 @@ i) A Convenção entre o Reino Unido e o Reino da Bélgica relativa à execuçã
 
 j) A Convenção entre a Dinamarca, a Finlândia, a Noruega, a Suécia e a Islândia relativa à falência, assinada em Copenhaga, em 7 de Novembro de 1933;
 
-k) A Convenção europeia sobre certos aspectos internacionais da falência, assinada em Istambul, em 5 de Junho de 1990.
+k) A Convenção europeia sobre certos aspectos internacionais da falência, assinada em Istambul, em 5 de Junho de 1990;
 
-2. As convenções referidas no n.o 1 continuarão a produzir efeitos no que respeita aos processos que tenham sido abertos antes da entrada em vigor do presente regulamento.
+l) A Convenção entre a República Socialista Federativa da Jugoslávia e o Reino da Grécia sobre o Reconhecimento Mútuo e a Execução de Decisões, assinada em Atenas em 18 de Junho de 1959;
+
+m) O Acordo entre a República Socialista Federativa da Jugoslávia e a República da Áustria sobre o Reconhecimento Mútuo e a Execução de Sentenças e Transacções Arbitrais em Matéria Comercial, assinado em Belgrado em 18 de Março de 1960;
+
+n) A Convenção entre a República Socialista Federativa da Jugoslávia e a República Italiana relativa à Cooperação Judiciária Mútua em Matéria Civil e Administrativa, assinada em Roma, em 3 de Dezembro de 1960;
+
+o) O Acordo entre a República Socialista Federativa da Jugoslávia e o Reino da Bélgica relativo à Cooperação Judiciária Mútua em Matéria Civil e Administrativa, assinado em Belgrado, em 24 de Setembro de 1971;
+
+p) A Convenção entre a os Governos da Jugoslávia e de França relativa ao Reconhecimento e à Execução de Decisões em Matéria Civil e Comercial, assinada em Paris, em 18 de Maio de 1971;
+
+q) O Acordo entre a República Socialista da Checoslováquia e a República Helénica relativo ao Auxílio Judiciário em Matéria Civil e Penal, assinado em Atenas em 22 de Outubro de 1980, ainda em vigor entre a República Checa e a Grécia;
+
+r) O Acordo entre a República Socialista da Checoslováquia e a República de Chipre relativo ao Auxílio Judiciário em Matéria Civil e Penal, assinado em Nicósia, em 23 de Abril de 1982, ainda em vigor entre a República Checa e Chipre;
+
+s) O Tratado entre o Governo da República Socialista da Checoslováquia e o Governo da República Francesa relativo ao Auxílio Judiciário e ao Reconhecimento e à Execução de Decisões em Matéria Civil, Familiar e Comercial, assinado em Paris em 10 de Maio de 1984, ainda em vigor entre a República Checa e a França;
+
+t) O Tratado entre a República Socialista da Checoslováquia e a República Italiana relativo ao Auxílio Judiciário em Matéria Civil e Penal, assinado em Praga em 6 de Dezembro de 1985, ainda em vigor entre a República Checa e a Itália;
+
+u) O Acordo entre a República da Letónia, a República da Estónia e a República da Lituânia relativo ao Auxílio Judiciário e às Relações Judiciais, assinado em Tallin, em 11 de Novembro de 1992;
+
+v) O Acordo entre a Estónia e a Polónia sobre Auxílio e Relações Judiciárias em Matéria Civil, Penal e Laboral, assinado em Tallin em 27 de Novembro de 1998;
+
+w) O Acordo entre a República da Lituânia e a República da Polónia relativo ao Auxílio e às Relações Judiciárias em Matéria Civil, de Famílias, Laboral e Penal, assinado em Varsóvia, em 26 de Janeiro de 1993.
+
+2. As convenções referidas no n.º 1 continuarão a produzir efeitos no que respeita aos processos que tenham sido abertos antes da entrada em vigor do presente regulamento.
 
 3. O presente regulamento não é aplicável:
 
