@@ -27,3 +27,5 @@
 [Artigo 12.º — Rescisão do contrato](artigo-0012.md)
 
 [Artigo 13.º — Resolução do contrato](artigo-0013.md)
+
+[Assinatura](assinatura.md)
