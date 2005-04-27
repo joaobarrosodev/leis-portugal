@@ -10,7 +10,9 @@ Com fundamento no disposto nos artigos 12.º e 43.º, e na alínea a) do n.º 1 
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Ambiente e do Ordenamento do Território, o seguinte:
 
-1.º São anexados à zona de caça associativa concessionada pela [Portaria n.º 729/98](https://diariodarepublica.pt/dr/detalhe/portaria/729-1998-243757), de 10 de Setembro, vários prédios rústicos sitos nas freguesias de Parada, Rio de Moinhos, Miranda, Padreiro (Santa Cristina) e Rio Frio, município de Arcos de Valdevez, com a área de 2162 ha, e desanexados outros sitos na freguesia de Rio Frio, município de Arcos de Valdevez, com a área de 128 ha, ficando a mesma com a área total de 3792 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça associativa concessionada pela [Portaria n.º 729/98](https://diariodarepublica.pt/dr/detalhe/portaria/729-1998-243757), de 10 de Setembro, vários prédios rústicos sitos nas freguesias de Parada, Rio de Moinhos, Miranda, Padreiro (Santa Cristina), Rio Frio, Senharei e Sabadim, município de Arcos de Valdevez, com a área de 2162 ha, e desanexados outros sitos na freguesia de Rio Frio, município de Arcos de Valdevez, com a área de 128 ha, ficando a mesma com a área total de 3792 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 439/2005](https://diariodarepublica.pt/dr/detalhe/portaria/439-2005-549039), publicado em 2005-04-22.
 
 2.º A presente anexação só produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
