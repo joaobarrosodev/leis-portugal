@@ -1,0 +1,3 @@
+### 7.4. Dados toxicológicos disponíveis relativos a substâncias inertes
+
+Deve ser apresentada cópia da notificação e ficha de segurança apresentadas para cada adjuvante, nos termos da Directiva 67/548/CEE e da Directiva 91/155/CEE da Comissão, de 5 de Março de 1991, que define e estabelece, nos termos do artigo 10.º da Directiva 88/379/CEE do Conselho, as modalidades do sistema de informação específico relativo às preparações perigosas ([^44^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0051)). Devem também ser apresentadas todas as outras informações disponíveis.

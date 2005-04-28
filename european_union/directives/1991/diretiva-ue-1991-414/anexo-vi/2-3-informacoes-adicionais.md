@@ -1,0 +1,3 @@
+### 2.3. Informações adicionais
+
+Não será concedida nenhuma autorização, excepto quando seja fornecida uma informação completa sobre o controlo contínuo de qualidade do método e do processo de produção, bem como do produto fitofarmacêutico. Em especial, devem ser consideradas a ocorrência de alterações espontâneas das principais características do microrganismo e a ausência/presença de organismos contaminantes. Os critérios de garantia de qualidade relativos à produção e às técnicas utilizadas por forma a garantir um produto fitofarmacêutico uniforme devem, na medida do possível, ser descritos e pormenorizados.

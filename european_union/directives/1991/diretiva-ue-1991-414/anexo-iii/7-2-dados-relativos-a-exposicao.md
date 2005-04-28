@@ -1,0 +1,3 @@
+### 7.2. Dados relativos à exposição
+
+A medição da exposição a um produto fitofarmacêutico no ar, no espaço de respiração dos operadores, pessoas estranhas ou trabalhadores, deve ser efectuada tendo em conta as exigências relativas aos métodos de medição descritas na parte A do anexo II da Directiva 80/1107/CEE do Conselho, de 27 de Novembro de 1980 relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho ([^42^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0049)).

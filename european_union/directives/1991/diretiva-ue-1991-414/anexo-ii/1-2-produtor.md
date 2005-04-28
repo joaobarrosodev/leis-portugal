@@ -1,0 +1,3 @@
+### 1.2. Produtor
+
+Devem ser indicados o nome e o endereço do produtor ou produtores do microrganismo, bem como o nome e endereço de cada unidade que o produza. Deve ser indicado um ponto de contacto (de preferência um ponto de contacto central, que inclua o nome e os números de telefone e de fax), com vista a fornecer informações actualizadas e responder a eventuais questões sobre a tecnologia de produção, os procedimentos e a qualidade do produto (incluindo, quando pertinente, lotes individuais). Quando, após a inclusão do microrganismo no anexo I, se registarem alterações na localização ou no número dos produtores, as informações exigidas devem ser de novo notificadas à Comissão e aos Estados-Membros.

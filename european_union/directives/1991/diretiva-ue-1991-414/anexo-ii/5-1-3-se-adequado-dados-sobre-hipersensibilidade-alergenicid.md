@@ -1,0 +1,3 @@
+### 5.1.3. Se adequado, dados sobre hipersensibilidade/alergenicidade
+
+Devem ser apresentados os dados disponíveis em relação à hipersensibilização e respostas alérgicas dos trabalhadores, incluindo os das instalações fabris, os trabalhadores agrícolas e os investigadores expostos ao microrganismo, e, se for caso disso, dados pormenorizados sobre a incidência de hipersensibilidade, nomeadamente de tipo crónico. Deve indicar-se a frequência, o nível e a duração da exposição, bem como os sintomas observados e outros dados clínicos pertinentes. Devem ser apresentados dados sobre se os trabalhadores foram ou não sujeitos a testes de alergia ou interrogados sobre sintomas alérgicos.

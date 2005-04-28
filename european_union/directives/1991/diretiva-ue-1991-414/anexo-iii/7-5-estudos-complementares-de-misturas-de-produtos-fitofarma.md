@@ -1,0 +1,3 @@
+### 7.5. Estudos complementares de misturas de produtos fitofarmacêuticos
+
+Nalguns casos, pode ser necessário efectuar os estudos indicados nos pontos 7.1 a 7.2.3 com uma associação de produtos fitofarmacêuticos que, de acordo com as indicações constantes do rótulo, devam ser misturados com outros produtos fitofarmacêuticos e/ou com adjuvantes, aquando da preparação da calda. A necessidade de estudos complementares deve ser avaliada caso a caso e atender aos resultados dos estudos de toxicidade aguda de cada produto fitofarmacêutico, à possibilidade de exposição à associação de produtos em causa e aos dados disponíveis ou à experiência prática existente em relação aos produtos em causa, ou a produtos semelhantes.

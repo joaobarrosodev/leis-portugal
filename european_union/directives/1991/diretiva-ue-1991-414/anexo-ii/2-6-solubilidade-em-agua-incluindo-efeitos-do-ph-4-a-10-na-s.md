@@ -1,0 +1,3 @@
+### 2.6. Solubilidade em água, incluindo efeitos do pH (4 a 10) na solubilidade
+
+A solubilidade em água das substâncias activas purificadas, à pressão atmosférica, deve ser determinada e indicada em conformidade com o método CEE A 6. Estas determinações da hidrossolubilidade devem ser feitas em meio neutro (isto é, em água destilada em equilíbrio com o dióxido de carbono atmosférico). Quando a substância activa possa formar iões, as determinações devem ser feitas, igualmente, em meio ácido (pH compreendido entre 4 e 6) e alcalino (pH compreendido entre 8 e 10) e indicadas. Quando a estabilidade da substância activa no meio aquoso é tal que a solubilidade na água não pode ser determinada, deve ser fornecida uma justificação com base em dados de ensaio.

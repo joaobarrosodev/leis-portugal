@@ -1,0 +1,7 @@
+### 3.5. Modo de acção
+
+3.5.1. Na medida em que tal esteja esclarecido, deve ser fornecida uma declaração sobre o modo de acção da substância activa em termos, quando pertinente, do(s) mecanismo(s) bioquímico(s) e fisiológico(s) e processo(s) bioquímico(s) envolvido(s). Quando disponíveis, devem ser registados os resultados de ensaios experimentais relevantes.
+
+3.5.2. Quando se saiba que para exercer o efeito pretendido a substância activa deve ser convertida num metabolito ou produto de degradação após a aplicação ou utilização de preparações que a contêm, devem ser fornecidas as informações seguintes — usando referências cruzadas e provenientes das informações fornecidas no contexto dos pontos 5.6, 5.11, 6.1, 6.2, 6.7, 7.1, 7.2 e 9, onde pertinente — relativas ao metabolito activo ou produto de degradação activo: — nome químico de acordo com a nomenclatura IUPAC e CA, — nome vulgar ISO ou nome vulgar proposto, — número CAS, CEE (EINECS ou ELINCS) e CIPAC, se disponíveis, — fórmula molecular e fórmula de estrutura e — massa molecular.
+
+3.5.3. As informações disponíveis sobre a formação de metabolitos activos e de produtos da degradação activos devem ser fornecidas, incluindo o seguinte: — processos, mecanismos e reacções envolvidas, — dados cinéticos e outros dados relativos à velocidade de conversão e, quando conhecido, o passo determinante da velocidade, — factores ambientais e outros que afectam a velocidade e a extensão da conversão.

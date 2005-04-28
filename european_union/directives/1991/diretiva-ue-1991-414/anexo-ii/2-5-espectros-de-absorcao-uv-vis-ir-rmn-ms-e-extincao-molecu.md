@@ -1,0 +1,5 @@
+### 2.5. Espectros de absorção (UV/VIS, IR, RMN, MS) e extinção molecular em comprimentos de onda relevantes
+
+2.5.1. Devem ser obtidos e registados os seguintes espectros, incluindo uma tabela dos sinais característicos necessários à sua interpretação: ultravioleta/visível (UV/VIS), infravermelho (IR), ressonância magnética nuclear (RMN) e espectrometria de massa (MS) da substância activa purificada e extinção molecular em comprimentos de onda adequados. Os comprimentos de onda nos quais ocorre a extinção molecular no UV/VIS devem ser obtidos e indicados e, quando adequado, devem incluir um comprimento de onda obtidos e indicados e, quando adequado, devem incluir um comprimento de onda correspondente ao valor da absorção mais elevado acima de 290 nm. No caso das substâncias activas constituídos por isómeros ópticos resolvidos, deve ser medida e indicada a sua pureza óptica.
+
+2.5.2. Devem ser determinados e indicados os espectros de absorção no UV/VIS, e os espectos IR, RMN e MS, quando tal seja necessário para a identificação das impurezas consideradas significativas do ponto de vista toxicológico, ecotoxicológico ou ambiental.

@@ -1,0 +1,3 @@
+### 2.3. Ponto de inflamabilidade e outras indicações relativas à inflamabilidade ou à ignição espontânea
+
+O ponto de inflamabilidade dos líquidos que contenham solventes inflamáveis deve ser determinado e indicado em conformidade com o método CEE A 9. A inflamabilidade das preparações sólidas e dos gases devem ser determinada e indicada de acordo com o método A 10, a 11 ou A 12, conforme adequado. A auto-inflamabilidade das preparações deve ser determinada e registada de acordo com os métodos A 15 ou A 16, conforme adequado, e/ou, quando necessário, com o «UN Bowes-Cameron-Cage Test» (recomendações das Nações Unidas sobre o transporte de mercadorias perigosas, capítulo 14, n.º 14.3.4).
