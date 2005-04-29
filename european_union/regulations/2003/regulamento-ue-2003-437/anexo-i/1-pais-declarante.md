@@ -31,3 +31,23 @@ Finlândia EF
 Suécia ES
 
 Reino Unido EG
+
+República Checa LK
+
+Estónia EE
+
+Chipre LC
+
+Letónia EV
+
+Lituânia EY
+
+Hungria LH
+
+Malta LM
+
+Polónia EP
+
+Eslovénia LJ
+
+Eslováquia LZ

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-03-11 | Regulamento (CE) n.° 437/2003 do Parlamento Europeu e do Conselho, de 27 de Fevereiro de 2003 |
 | 2003-08-21 | REGULAMENTO (CE) N. o 1358/2003 |
+| 2005-04-29 | REGULAMENTO (CE) N. o 546/2005 |

@@ -17,7 +17,7 @@ que se refere a todos os movimentos de aeronaves civis (com excepção dos voos 
 | Ano de referência | 2 dígitos | Tipo «yy» |  |
 | Período de referência | 2 letras | (2) Explícito (ou Statra) |  |
 | Aeroporto declarante | 4 letras | (3) OACI |  |
-| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/6d6b5bed-746b-4b08-85f2-fd7a7068c361.0010.03/DOC_1#E0020) | 3 letras | (4) Informações sobre a transportadora aérea |  |
+| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/fd0625b4-e984-406f-be12-208cc7490d88.0016.03/DOC_1#E0020) | 3 letras | (4) Informações sobre a transportadora aérea |  |
 | Total dos passageiros transportados | 12 dígitos |  | Passageiro |
 | Total dos passageiros em trânsito directo. | 12 dígitos |  | Passageiro |
 | Total da carga e do correio carregados/descarregados | 12 dígitos |  | Tonelada |
