@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-08-01 | Regulamento (CE) n.° 1358/2003 da Comissão, de 31 de Julho de 2003 |
+| 2005-04-29 | REGULAMENTO (CE) N. o 546/2005 |
