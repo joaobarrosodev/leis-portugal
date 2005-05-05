@@ -8,5 +8,5 @@
 | c) Para efeitos dos artigos 35.º a 59.º do Regulamento de execução em relação a não residentes na Suécia: | Gotlands läns allmänna försäkringskassa, utlandskontoret (Serviço de Seguro Social, agência de Gotland, departamento de relações internacionais) |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | d) Para efeitos dos artigos 60.º a 77.º do Regulamento de execução com excepção de marítimos não residentes na Suécia: | — o serviço do seguro social do local em que ocorreu o acidente de trabalho ou se manifestou a doença profissional, ou — Stockholms läns allmänna försäkringskassa utlandsavdelningen (Serviço de Seguro Social de Estocolmo, Divisão de Estrangeiro). |
-| [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
-| 2. **Prestações de desemprego:** | Inspektionen för arbetslöshetsförsäkringen, IAF (Inspecção do Seguro de Desemprego) |
+| [▼M12](http://publications.europa.eu/resource/celex/32005R0647) |  |
+| 2. **Em relação às prestações de desemprego:** | Inspektionen för arbetslöshetsförsäkringen, IAF (Inspecção do Seguro de Desemprego) |

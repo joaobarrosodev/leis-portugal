@@ -1,3 +1,0 @@
-### M. LITUÂNIA
-
-Nenhum.

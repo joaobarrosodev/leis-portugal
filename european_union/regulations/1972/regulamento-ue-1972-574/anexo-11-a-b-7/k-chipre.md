@@ -1,3 +1,0 @@
-### K. CHIPRE
-
-Nenhum.

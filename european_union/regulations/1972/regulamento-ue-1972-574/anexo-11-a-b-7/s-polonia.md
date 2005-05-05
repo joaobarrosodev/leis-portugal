@@ -1,3 +1,0 @@
-### S. POLÓNIA
-
-Nenhum.

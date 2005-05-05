@@ -1,3 +1,0 @@
-### B. REPÚBLICA CHECA
-
-Nenhum.

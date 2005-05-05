@@ -1,8 +1,9 @@
 ### C. DINAMARCA
 
-| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32005R0647) |  |
 | --- | --- |
-| 1. Para efeitos de aplicação dos artigos 11.º, n.º 1, 11.ºA, n.º 1, 12.ºA, 13.º, n.^os^ 2 e 3, e 14.º, n.^os^ 1, 2 e 3, do regulamento de execução: | Den Sociale Sikringsstyrelse (Administração da Segurança Social), København. |
+| 1. Para efeitos de aplicação do artigo 10.ºC, do n.º 1 do artigo 11.º, do n.º 1 do artigo 11.ºA, do artigo 12.ºA, dos n.^os^ 2 e 3 do artigo 13.º, e dos n.^os^ 1, 2 e 3 do artigo 14.º do regulamento de execução: | Den Sociale Sikringsstyrelse, København. |
+| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
 | Para efeitos de aplicação do artigo 113.º, n.º 2, do regulamento de execução: | Indenrigs- og Sundhedsministeriet (Ministério dos Assuntos Internos e Saúde), København; |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►M2**](http://publications.europa.eu/resource/celex/31998R1223) 2. Para efeitos do n.º 1, alínea b), e do n.º 2, alínea a), do artigo 14.º, do n.º 1, alínea b) do artigo 14.ºA e dos n.^os^ 1 e 2 do artigo 14.ºB do regulamento: **◄** | [**►M2**](http://publications.europa.eu/resource/celex/31998R1223) Den Sociale Sikringsstyrelse (Administração da Segurança Social), Copenhaga**◄** |

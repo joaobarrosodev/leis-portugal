@@ -1,8 +1,8 @@
 ### R. ÁUSTRIA
 
-| [▼M8](http://publications.europa.eu/resource/celex/32002R0410) |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32005R0647) |  |
 | --- | --- |
-| 1. Para efeito de aplicação da alínea b) do n.º 1 do artigo 14.º, da alínea b) do n.º 1 do artigo 14.ºA e do artigo 17.º do regulamento: | Bundesminister für soziale Sicherheit und Generationen (Ministério Federal da Segurança Social e Gerações), no que diz respeito aos regimes especiais para funcionários públicos, de acordo com a administração pública corresponde |
+| 1. Para efeitos de aplicação da alínea b) do n.º 1 do artigo 14.º, da alínea b) do n.º 1 do artigo 14.ºA e do artigo 17.º do regulamento: | Bundesminister für soziale Sicherheit Generationen und Konsumentenschutz (Ministério Federal da Segurança Social, das Gerações e da Protecção dos Consumidores), em consonância com a autoridade pública correspondente, no que diz respeito aos regimes especiais para funcionários públicos, e com a respectiva instituição de pensões, no que diz respeito aos regimes de pensões das associações de profissões liberais (Kammern der Freien Berufe) |
 | [▼M2](http://publications.europa.eu/resource/celex/31998R1223) |  |
 | 2. Para efeitos dos artigos 11.º, 11.ºA, 12.ºA, 13.º e 14.º do regulamento de execução: |  |
 | a) Quando o interessado estiver sujeito à legislação austríaca: | instituição competente de seguro de doença; |

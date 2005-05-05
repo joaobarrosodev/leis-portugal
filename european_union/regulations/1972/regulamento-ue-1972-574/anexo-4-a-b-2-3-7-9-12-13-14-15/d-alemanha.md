@@ -32,3 +32,5 @@
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | 7. **Seguro complementar dos trabalhadores da siderurgia:** | Landesversicherungsanstalt Saarland, Abteilung Hüttenknappschaftliche Pensionsversicherung (Serviço Regional de Seguro do Sarre; diversão «seguro», pensão dos trabalhadores da siderurgia), Saarbrücken |
 | 8. **Prestações de desemprego e prestações familiares:** | Hauptstelle der Bundesanstalt für Arbeit (Sede Central do Serviço Federal do Trabalho), Nuremberga |
+| [▼M12](http://publications.europa.eu/resource/celex/32005R0647) |  |
+| 9. **Regimes de pensões das associações de profissões liberais:** | Arbeitsgemeinschaft Berufsständischer Versorgungseinrichtungen, Köln |

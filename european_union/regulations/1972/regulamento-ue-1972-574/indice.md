@@ -50,13 +50,17 @@
 
 [Artigo 10.ºB (9) — Formalidades previstas em aplicação do n.º 2, alínea f), do artigo 13.º do Regulamento](artigo-0010-b-9.md)
 
+[Artigo 10.ºC — Formalidades previstas para a aplicação da alínea d) do n.º 2 do artigo 13.º do regulamento aos funcionários públicos e pessoal equiparado](artigo-0010-c.md)
+
 [Artigo 11.º — Formalidades em caso de destacamento de um trabalhador assalariado, nos termos do n.º 1 do artigo 14.º e do n.º 1 do artigo 14.ºB do Regulamento, e em caso de acordos celebrados nos termos do artigo 17.º do Regulamento](artigo-0011.md)
 
 [Artigo 11.ºA — Formalidades previstas nos termos do n.º 1 do artigo 14.ºA e do n.º 2 do artigo 14.ºB do Regulamento e em caso de acordos celebrados nos termos do artigo 17.º do Regulamento relativamente a trabalho efectuado no território de um Estado-membro que não seja aquele em cujo território o interessado normalmente exerce uma actividade não assalariada](artigo-0011-a.md)
 
 [Artigo 12.º — Disposições especiais relativas à inscrição dos trabalhadores assalariados no regime alemão de segurança social](artigo-0012.md)
 
-[Artigo 12.ºA (5) — Regras aplicáveis às pessoas referidas no n.º 2, alínea b), do artigo 14.º, no n.º 3 do artigo 14.º, nos n.^os^ 2 a 4 do artigo 14.ºA e no artigo 14.ºC do Regulamento, que normalmente exercem uma actividade assalariada e/ou não assalariada no território de dois ou mais Estados-membros](artigo-0012-a-5.md)
+[Artigo 12.ºA (5)](artigo-0012-a-5.md)
+
+[Regras aplicáveis às pessoas a que se referem os n.^os^ 2 e 3 do artigo 14.º, os n.^os^ 2 a 4 do artigo 14.ºA e o artigo 14.ºC do regulamento, que normalmente exercem uma actividade assalariada ou não assalariada no território de dois ou mais Estados-Membros](regras-aplicaveis-as-pessoas-a-que-se-referem-os-n-os-2-e-3.md)
 
 [Artigo 12.ºB — Regras aplicáveis às pessoas referidas nos artigos 14.ºE e 14.ºF do regulamento](artigo-0012-b.md)
 
@@ -139,8 +143,6 @@
 [Artigo 32.º — Instituições a que podem dirigir-se os trabalhadores das minas e das empresas similares e os membros da sua família em caso de estada ou de residência num Estado-membro que não seja o Estado competente](artigo-0032.md)
 
 ## Aplicação do n.º 2 do artigo 35.º do Regulamento
-
-[Artigo 32.ºA — Regimes especiais aplicáveis a determinados trabalhadores não assalariados](artigo-0032-a.md)
 
 ## Aplicação do n.º 4 do artigo 35.º do Regulamento
 
@@ -1398,78 +1400,16 @@
 
 [Y. REINO UNIDO](anexo-10-a-b-2-3-7-8-9-12-13-14-15/y-reino-unido.md)
 
-## ANEXO 11 (A) (B) (7)
-
-### REGIMES PREVISTOS NO N.º 2 DO ARTIGO 35.º DO REGULAMENTO
-
-### (N.º 11 do artigo 4.º do Regulamento de execução)
-
-[A. BÉLGICA](anexo-11-a-b-7/a-belgica.md)
-
-[B. REPÚBLICA CHECA](anexo-11-a-b-7/b-republica-checa.md)
-
-[C. DINAMARCA](anexo-11-a-b-7/c-dinamarca.md)
-
-[D. ALEMANHA](anexo-11-a-b-7/d-alemanha.md)
-
-[E. ESTÓNIA](anexo-11-a-b-7/e-estonia.md)
-
-### F. GRÉCIA
-
-[G. ESPANHA](anexo-11-a-b-7/g-espanha.md)
-
-[H. FRANÇA](anexo-11-a-b-7/h-franca.md)
-
-[I. IRLANDA](anexo-11-a-b-7/i-irlanda.md)
-
-[J. ITÁLIA](anexo-11-a-b-7/j-italia.md)
-
-[K. CHIPRE](anexo-11-a-b-7/k-chipre.md)
-
-[L. LETÓNIA](anexo-11-a-b-7/l-letonia.md)
-
-[M. LITUÂNIA](anexo-11-a-b-7/m-lituania.md)
-
-[N. LUXEMBURGO](anexo-11-a-b-7/n-luxemburgo.md)
-
-[O. HUNGRIA](anexo-11-a-b-7/o-hungria.md)
-
-[P. MALTA](anexo-11-a-b-7/p-malta.md)
-
-[Q. PAÍSES BAIXOS](anexo-11-a-b-7/q-paises-baixos.md)
-
-[R. ÁUSTRIA](anexo-11-a-b-7/r-austria.md)
-
-[S. POLÓNIA](anexo-11-a-b-7/s-polonia.md)
-
-[T. PORTUGAL](anexo-11-a-b-7/t-portugal.md)
-
-[U. ESLOVÉNIA](anexo-11-a-b-7/u-eslovenia.md)
-
-[V. ESLOVÁQUIA](anexo-11-a-b-7/v-eslovaquia.md)
-
-[W. FINLÂNDIA](anexo-11-a-b-7/w-finlandia.md)
-
-[X. SUÉCIA](anexo-11-a-b-7/x-suecia.md)
-
-[Y. REINO UNIDO](anexo-11-a-b-7/y-reino-unido.md)
-
-## Apêndice ([^5^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#E0005))
-
-[Artigo 95.º (14) — Reembolso das prestações em espécie do seguro de doença-maternidade concedidas aos titulares de pensões ou de rendas e aos membros de uma família que não residam num Estado-membro nos termos de cuja legislação beneficiam de uma pensão ou de uma renda e têm direito às prestações](anexo-11-a-b-7/artigo-0095-14.md)
-
 ## ANEXO B
 
 [ACTOS MODIFICATIVOS](anexo-b/actos-modificativos.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/f97d2074-c278-4d89-a831-2647a21de873.0010.03/DOC_1#src.E0005)) Este texto é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa é aplicável até 1 de Janeiro de 2002.
+> ([^4^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

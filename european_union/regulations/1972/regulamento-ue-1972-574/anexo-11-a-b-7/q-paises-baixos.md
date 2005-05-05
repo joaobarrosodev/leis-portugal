@@ -1,3 +1,0 @@
-### Q. PAÍSES BAIXOS
-
-Nenhum.
