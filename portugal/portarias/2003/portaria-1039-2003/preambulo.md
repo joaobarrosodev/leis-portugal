@@ -8,7 +8,9 @@ Manda o Governo, pelos Ministros da Agricultura, Desenvolvimento Rural e Pescas 
 
 1.º Pela presente portaria é criada a zona de caça municipal de Penedo de São João (processo n.º 3350-DGF) por um período de seis anos e transferida a sua gestão para a Associação de Caçadores e Pescadores de S. Cipriano, com sede em São Cipriano, 4660 Resende.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Resende, Cárquere, São Cipriano, Ovadas, Miomães, Freigil e São Romão, município de Resende, com a área de 3472 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Resende, Cárquere, São Cipriano, Ovadas, Miomães, Freigil, São Romão e Panchorra, município de Resende, com a área de 3472 ha.
+
+> Alterado pelo/a [Portaria n.º 467/2005](https://diariodarepublica.pt/dr/detalhe/portaria/467-2005-533832), publicado em 2005-05-05.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
