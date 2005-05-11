@@ -1,22 +1,22 @@
-**Regulamento (CEE) nº 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário** *Jornal Oficial nº L 302 de 19/10/1992 p. 0001 - 0050 Edição especial finlandesa: Capítulo 2 Fascículo 16 p. 0004 Edição especial sueca: Capítulo 2 Fascículo 16 p. 0004*
+de 12 de Outubro de 1992
 
-REGULAMENTO (CEE) No. 2913/92 DO CONSELHO de 12 de Outubro de 1992 que estabelece o Código Aduaneiro Comunitário
+que estabelece o Código Aduaneiro Comunitário
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os artigos 28o., 100o.A e 113o.,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os artigos 28º, 100ºA e 113º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0003)),
 
 Considerando que a Comunidade se baseia numa união aduaneira; que, no interesse tanto dos operadores económicos da Comunidade como no das administrações aduaneiras, se devem reunir num código as disposições de direito aduaneiro actualmente dispersas por inúmeros regulamentos e directivas comunitárias; que esta tarefa se reveste de primordial importância na perspectiva do mercado interno;
 
 Considerando que o código aduaneiro assim estabelecido, a seguir denominado «código», deve retomar a actual legislação comunitária; que há, no entanto, que introduzir modificações nessa legislação de modo a torná-la mais coerente, simplificá-la e preencher algumas lacunas existentes, a fim de adoptar uma legislação comunitária completa neste domínio;
 
-Considerando que, partindo de ideia de um mercado interno, o código deve conter normas e procedimentos gerais capazes de garantir a aplicação das medidas pautais e outras tomadas no plano comunitário no âmbito das trocas comerciais entre a Comunidade e os países terceiros, incluindo as medidas de política agrícola e de política comercial e tendo em conta as exigências dessas políticas comuns.
+Considerando que, partindo de ideia de um mercado interno, o código deve conter normas e procedimentos gerais capazes de garantir a aplicação das medidas pautais e outras tomadas no plano comunitário no âmbito das trocas comerciais entre a Comunidade e os países terceiros, incluindo as medidas de política agrícola e de política comercial e tendo em conta as exigências dessas políticas comuns;
 
 Considerando que se revela oportuno precisar que o código se aplica sem prejuízo de disposições especiais para outras áreas; que semelhantes disposições especiais podem nomeadamente existir ou ser estabelecidas na área da legislação agrícola, estatística ou de política comercial e dos recursos próprios;
 

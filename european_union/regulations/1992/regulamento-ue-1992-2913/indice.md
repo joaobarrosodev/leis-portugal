@@ -2,592 +2,954 @@
 
 [preambulo](preambulo.md)
 
-[TÍTULO I DISPOSIÇÕES GERAIS — CAPÍTULO 1](titulo-i-disposicoes-gerais.md)
+## TÍTULO I
 
-[Artigo 1o.](artigo-0001-o.md)
+### DISPOSIÇÕES GERAIS
 
-[Artigo 2o.](artigo-0002-o.md)
+## CAPÍTULO 1
 
-[Artigo 3o.](artigo-0003-o.md)
+### ÂMBITO DE APLICAÇÃO E DEFINIÇÕES BÁSICAS
 
-[Artigo 4o.](artigo-0004-o.md)
+[Artigo 1º](artigo-0001.md)
 
-### CAPÍTULO 2 — DISPOSIÇÕES GERAIS DIVERSAS RELATIVAS NOMEADAMENTE AOS DIREITOS E OBRIGAÇÕES DAS PESSOAS FACE À LEGISLAÇÃO ADUANEIRA
+[Artigo 2º](artigo-0002.md)
 
-#### Secção 1 — Direito de representação
+[Artigo 3º](artigo-0003.md)
 
-[Artigo 5o.](artigo-0005-o.md)
+[Artigo 4º](artigo-0004.md)
 
-#### Secção 2 — Decisões relativas à aplicação da legislação aduaneira
+## CAPÍTULO 2
 
-[Artigo 6o.](artigo-0006-o.md)
+### DISPOSIÇÕES GERAIS DIVERSAS RELATIVAS NOMEADAMENTE AOS DIREITOS E OBRIGAÇÕES DAS PESSOAS FACE À LEGISLAÇÃO ADUANEIRA
 
-[Artigo 7o.](artigo-0007-o.md)
+## Secção 1
 
-[Artigo 8o.](artigo-0008-o.md)
+### Direito de representação
 
-[Artigo 9o.](artigo-0009-o.md)
+[Artigo 5º](artigo-0005.md)
 
-[Artigo 10o.](artigo-0010-o.md)
+## Secção 1-A
 
-#### Secção 3 — Informações
+### Operadores económicos autorizados
 
-[Artigo 11o.](artigo-0011-o.md)
+[Artigo 5.ºA](artigo-0005-a.md)
 
-[Artigo 12o.](artigo-0012-o.md)
+## Secção 2
 
-#### Secção 4 — Outras disposições
+### Decisões relativas à aplicação da legislação aduaneira
 
-[Artigo 13o.](artigo-0013-o.md)
+[Artigo 6º](artigo-0006.md)
 
-[Artigo 14o.](artigo-0014-o.md)
+[Artigo 7º](artigo-0007.md)
 
-[Artigo 15o.](artigo-0015-o.md)
+[Artigo 8º](artigo-0008.md)
 
-[Artigo 16o.](artigo-0016-o.md)
+[Artigo 9º](artigo-0009.md)
 
-[Artigo 17o.](artigo-0017-o.md)
+[Artigo 10º](artigo-0010.md)
 
-[Artigo 18o.](artigo-0018-o.md)
+## Secção 3
 
-[Artigo 19o.](artigo-0019-o.md)
+### Informações
 
-### CAPÍTULO 1 — PAUTA ADUANEIRA DAS COMUNIDADES EUROPEIAS E CLASSIFICAÇÃO PAUTAL DAS MERCADORIAS
+[Artigo 11º](artigo-0011.md)
 
-[Artigo 20o.](artigo-0020-o.md)
+[Artigo 12º](artigo-0012.md)
 
-[Artigo 21o.](artigo-0021-o.md)
+## Secção 4
 
-[CAPÍTULO 2 — ORIGEM DAS MERCADORIAS](capitulo-2.md)
+### Outras disposições
 
-[Artigo 22o.](artigo-0022-o.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 23o.](artigo-0023-o.md)
+[Artigo 14º](artigo-0014.md)
 
-[Artigo 24o.](artigo-0024-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 25o.](artigo-0025-o.md)
+[Artigo 16º](artigo-0016.md)
 
-[Artigo 26o.](artigo-0026-o.md)
+[Artigo 17º](artigo-0017.md)
 
-#### Secção 2 — Origem preferencial das mercadorias
+[Artigo 18º](artigo-0018.md)
 
-[Artigo 27o.](artigo-0027-o.md)
+[Artigo 19º](artigo-0019.md)
 
-### CAPÍTULO 3 — VALOR ADUANEIRO DAS MERCADORIAS
+## TÍTULO II
 
-[Artigo 28o.](artigo-0028-o.md)
+### ELEMENTOS COM BASE NOS QUAIS SÃO APLICADOS OS DIREITOS DE IMPORTAÇÃO OU DE EXPORTAÇÃO, BEM COMO AS OUTRAS MEDIDAS PREVISTAS NO ÂMBITO DAS TROCAS DE MERCADORIAS
 
-[Artigo 29o.](artigo-0029-o.md)
+## CAPÍTULO 1
 
-[Artigo 30o.](artigo-0030-o.md)
+### PAUTA ADUANEIRA DAS COMUNIDADES EUROPEIAS E CLASSIFICAÇÃO PAUTAL DAS MERCADORIAS
 
-[Artigo 31o.](artigo-0031-o.md)
+[Artigo 20º](artigo-0020.md)
 
-[Artigo 32o.](artigo-0032-o.md)
+[Artigo 21º](artigo-0021.md)
 
-[Artigo 33o.](artigo-0033-o.md)
+## CAPÍTULO 2
 
-[Artigo 34o.](artigo-0034-o.md)
+### ORIGEM DAS MERCADORIAS
 
-[Artigo 35o.](artigo-0035-o.md)
+## Secção 1
 
-[Artigo 36o.](artigo-0036-o.md)
+### Origem não preferencial das mercadorias
 
-### CAPÍTULO 1 — INTRODUÇÃO DAS MERCADORIAS NO TERRITÓRIO ADUANEIRO DA COMUNIDADE
+[Artigo 22º](artigo-0022.md)
 
-[Artigo 37o.](artigo-0037-o.md)
+[Artigo 23º](artigo-0023.md)
 
-[Artigo 38o.](artigo-0038-o.md)
+[Artigo 24º](artigo-0024.md)
 
-[Artigo 39o.](artigo-0039-o.md)
+[Artigo 25º](artigo-0025.md)
 
-### CAPÍTULO 2 — APRESENTAÇÃO DAS MERCADORIAS À ALFÂNDEGA
+[Artigo 26º](artigo-0026.md)
 
-[Artigo 40o.](artigo-0040-o.md)
+## Secção 2
 
-[Artigo 41o.](artigo-0041-o.md)
+### Origem preferencial das mercadorias
 
-[Artigo 42o.](artigo-0042-o.md)
+[Artigo 27º](artigo-0027.md)
 
-### CAPÍTULO 3 — DECLARAÇÃO SUMÁRIA E DESCARGA DAS MERCADORIAS APRESENTADAS À ALFÂNDEGA
+## CAPÍTULO 3
 
-[Artigo 43o.](artigo-0043-o.md)
+### VALOR ADUANEIRO DAS MERCADORIAS
 
-[Artigo 44o.](artigo-0044-o.md)
+[Artigo 28º](artigo-0028.md)
 
-[Artigo 45o.](artigo-0045-o.md)
+[Artigo 29º](artigo-0029.md)
 
-[Artigo 46o.](artigo-0046-o.md)
+[Artigo 30º](artigo-0030.md)
 
-[Artigo 47o.](artigo-0047-o.md)
+[Artigo 31º](artigo-0031.md)
 
-### CAPÍTULO 4 — OBRIGAÇÃO DE ATRIBUIR UM DESTINO ADUANEIRO ÀS MERCADORIAS APRESENTADAS À ALFÂNDEGA
+[Artigo 32º](artigo-0032.md)
 
-[Artigo 48o.](artigo-0048-o.md)
+[Artigo 33º](artigo-0033.md)
 
-[Artigo 49o.](artigo-0049-o.md)
+[Artigo 34º](artigo-0034.md)
 
-### CAPÍTULO 5 — DEPÓSITO TEMPORÁRIO DE MERCADORIAS
+[Artigo 35º](artigo-0035.md)
 
-[Artigo 50o.](artigo-0050-o.md)
+[Artigo 36º](artigo-0036.md)
 
-[Artigo 51o.](artigo-0051-o.md)
+## TÍTULO III
 
-[Artigo 52o.](artigo-0052-o.md)
+### DISPOSIÇÕES APLICÁVEIS ÀS MERCADORIAS INTRODUZIDAS NO TERRITÓRIO ADUANEIRO DA COMUNIDADE ATÉ QUE LHES SEJA ATRIBUÍDO UM DESTINO ADUANEIRO
 
-[Artigo 53o.](artigo-0053-o.md)
+## CAPÍTULO 1
 
-### CAPÍTULO 6 — DISPOSIÇÕES APLICÁVEIS ÀS MERCADORIAS NAO COMUNITÁRIAS QUE CIRCULAM EM REGIME DE TRÂNSITO
+### INTRODUÇÃO DAS MERCADORIAS NO TERRITÓRIO ADUANEIRO DA COMUNIDADE
 
-[Artigo 54o.](artigo-0054-o.md)
+[Artigo 36.ºA](artigo-0036-a.md)
 
-[Artigo 55o.](artigo-0055-o.md)
+[Artigo 36.ºB](artigo-0036-b.md)
 
-### CAPÍTULO 7 — OUTRAS DISPOSIÇÕES
+[Artigo 36.ºC](artigo-0036-c.md)
 
-[Artigo 56o.](artigo-0056-o.md)
+[Artigo 37º](artigo-0037.md)
 
-[Artigo 57o.](artigo-0057-o.md)
+[Artigo 38º](artigo-0038.md)
 
-[TÍTULO IV DESTINOS ADUANEIROS — CAPÍTULO 1](titulo-iv-destinos-aduaneiros.md)
+[Artigo 39º](artigo-0039.md)
 
-[Artigo 58o.](artigo-0058-o.md)
+## CAPÍTULO 2
 
-### CAPÍTULO 2 — REGIMES ADUANEIROS
+### APRESENTAÇÃO DAS MERCADORIAS À ALFÂNDEGA
 
-#### Secção I — Sujeição das mercadorias a um regime aduaneiro
+[Artigo 40.º](artigo-0040.md)
 
-[Artigo 59o.](artigo-0059-o.md)
+[Artigo 41º](artigo-0041.md)
 
-[Artigo 60o.](artigo-0060-o.md)
+[Artigo 42º](artigo-0042.md)
 
-[Artigo 61o.](artigo-0061-o.md)
+## CAPÍTULO 3
 
-[Artigo 62o.](artigo-0062-o.md)
+### DESCARGA DAS MERCADORIAS APRESENTADAS À ALFÂNDEGA
 
-[Artigo 63o.](artigo-0063-o.md)
+[Artigo 46º](artigo-0046.md)
 
-[Artigo 64o.](artigo-0064-o.md)
+[Artigo 47º](artigo-0047.md)
 
-[Artigo 65o.](artigo-0065-o.md)
+## CAPÍTULO 4
 
-[Artigo 66o.](artigo-0066-o.md)
+### OBRIGAÇÃO DE ATRIBUIR UM DESTINO ADUANEIRO ÀS MERCADORIAS APRESENTADAS À ALFÂNDEGA
 
-[Artigo 67o.](artigo-0067-o.md)
+[Artigo 48º](artigo-0048.md)
 
-[Artigo 68o.](artigo-0068-o.md)
+[Artigo 49º](artigo-0049.md)
 
-[Artigo 69o.](artigo-0069-o.md)
+## CAPÍTULO 5
 
-[Artigo 70o.](artigo-0070-o.md)
+### DEPÓSITO TEMPORÁRIO DE MERCADORIAS
 
-[Artigo 71o.](artigo-0071-o.md)
+[Artigo 50º](artigo-0050.md)
 
-[Artigo 72o.](artigo-0072-o.md)
+[Artigo 51º](artigo-0051.md)
 
-[Artigo 73o.](artigo-0073-o.md)
+[Artigo 52º](artigo-0052.md)
 
-[Artigo 74o.](artigo-0074-o.md)
+[Artigo 53º](artigo-0053.md)
 
-[Artigo 75o.](artigo-0075-o.md)
+## CAPÍTULO 6
 
-[Artigo 76o.](artigo-0076-o.md)
+### DISPOSIÇÕES APLICÁVEIS ÀS MERCADORIAS NÃO COMUNITÁRIAS QUE CIRCULAM EM REGIME DE TRÂNSITO
 
-[Artigo 77o.](artigo-0077-o.md)
+[Artigo 54º](artigo-0054.md)
 
-[Artigo 78o.](artigo-0078-o.md)
+[Artigo 55º](artigo-0055.md)
 
-#### Secção 2 — Introdução em livre prática
+## CAPÍTULO 7
 
-[Artigo 79o.](artigo-0079-o.md)
+### OUTRAS DISPOSIÇÕES
 
-[Artigo 80o.](artigo-0080-o.md)
+[Artigo 56º](artigo-0056.md)
 
-[Artigo 81o.](artigo-0081-o.md)
+[Artigo 57º](artigo-0057.md)
 
-[Artigo 82o.](artigo-0082-o.md)
+## TÍTULO IV
 
-[Artigo 83o.](artigo-0083-o.md)
+### DESTINOS ADUANEIROS
 
-[Secção 3 — Regimes suspensivos e regimes aduaneiros económicos](seccao-3.md)
+## CAPÍTULO 1
 
-[Artigo 84o.](artigo-0084-o.md)
+### GENERALIDADES
 
-[Artigo 85o.](artigo-0085-o.md)
+[Artigo 58º](artigo-0058.md)
 
-[Artigo 86o.](artigo-0086-o.md)
+## CAPÍTULO 2
 
-[Artigo 87o.](artigo-0087-o.md)
+### REGIMES ADUANEIROS
 
-[Artigo 88o.](artigo-0088-o.md)
+## Secção I
 
-[Artigo 89o.](artigo-0089-o.md)
+### Sujeição das mercadorias a um regime aduaneiro
 
-[Artigo 90o.](artigo-0090-o.md)
+[Artigo 59º](artigo-0059.md)
 
-[Artigo 91o.](artigo-0091-o.md)
+[Artigo 60º](artigo-0060.md)
 
-[Artigo 92o.](artigo-0092-o.md)
+[Artigo 61º](artigo-0061.md)
 
-[Artigo 93o.](artigo-0093-o.md)
+## A.
 
-[Artigo 94o.](artigo-0094-o.md)
+### Declarações feitas por escrito
 
-[Artigo 95](artigo-0095.md)
+## I.
 
-[Artigo 96o.](artigo-0096-o.md)
+### Procedimento normal
 
-[Artigo 97o.](artigo-0097-o.md)
+[Artigo 62º](artigo-0062.md)
 
-[Artigo 98o.](artigo-0098-o.md)
+[Artigo 63º](artigo-0063.md)
 
-[Artigo 99o.](artigo-0099-o.md)
+[Artigo 64º](artigo-0064.md)
 
-[Artigo 100o.](artigo-0100-o.md)
+[Artigo 65º](artigo-0065.md)
 
-[Artigo 101o.](artigo-0101-o.md)
+[Artigo 66º](artigo-0066.md)
 
-[Artigo 102o.](artigo-0102-o.md)
+[Artigo 67º](artigo-0067.md)
 
-[Artigo 103o.](artigo-0103-o.md)
+[Artigo 68º](artigo-0068.md)
 
-[Artigo 104o.](artigo-0104-o.md)
+[Artigo 69º](artigo-0069.md)
 
-[Artigo 105o.](artigo-0105-o.md)
+[Artigo 70º](artigo-0070.md)
 
-[Artigo 106o.](artigo-0106-o.md)
+[Artigo 71º](artigo-0071.md)
 
-[Artigo 107o.](artigo-0107-o.md)
+[Artigo 72º](artigo-0072.md)
 
-[Artigo 108o.](artigo-0108-o.md)
+[Artigo 73º](artigo-0073.md)
 
-[Artigo 109o.](artigo-0109-o.md)
+[Artigo 74º](artigo-0074.md)
 
-[Artigo 110o.](artigo-0110-o.md)
+[Artigo 75º](artigo-0075.md)
 
-[Artigo 111o.](artigo-0111-o.md)
+## II.
 
-[Artigo 112o.](artigo-0112-o.md)
+### Procedimentos simplificados
 
-[Artigo 113o.](artigo-0113-o.md)
+[Artigo 76º](artigo-0076.md)
 
-[Artigo 114o.](artigo-0114-o.md)
+## B.
 
-[Artigo 115o.](artigo-0115-o.md)
+### Outras declarações
 
-[Artigo 116o.](artigo-0116-o.md)
+[Artigo 77º](artigo-0077.md)
 
-[Artigo 117o.](artigo-0117-o.md)
+## C.
 
-[Artigo 118o.](artigo-0118-o.md)
+### Controlo a posteriori das declarações
 
-[Artigo 119o.](artigo-0119-o.md)
+[Artigo 78º](artigo-0078.md)
 
-[Artigo 120o.](artigo-0120-o.md)
+## Secção 2
 
-[Artigo 121o.](artigo-0121-o.md)
+### Introdução em livre prática
 
-[Artigo 122o.](artigo-0122-o.md)
+[Artigo 79º](artigo-0079.md)
 
-[Artigo 123o.](artigo-0123-o.md)
+[Artigo 80º](artigo-0080.md)
 
-[Artigo 124o.](artigo-0124-o.md)
+[Artigo 81º](artigo-0081.md)
 
-[Artigo 125o.](artigo-0125-o.md)
+[Artigo 82º](artigo-0082.md)
 
-[Artigo 126o.](artigo-0126-o.md)
+[Artigo 83º](artigo-0083.md)
 
-[Artigo 127o.](artigo-0127-o.md)
+## Secção 3
 
-[Artigo 128o.](artigo-0128-o.md)
+### Regimes suspensivos e regimes aduaneiros económicos
 
-[Artigo 129o.](artigo-0129-o.md)
+## A.
 
-[Artigo 130o.](artigo-0130-o.md)
+### Disposições comuns a diversos regimes
 
-[Artigo 131o.](artigo-0131-o.md)
+[Artigo 84º](artigo-0084.md)
 
-[Artigo 132o.](artigo-0132-o.md)
+[Artigo 85º](artigo-0085.md)
 
-[Artigo 133o.](artigo-0133-o.md)
+[Artigo 86º](artigo-0086.md)
 
-[Artigo 134o.](artigo-0134-o.md)
+[Artigo 87º](artigo-0087.md)
 
-[Artigo 135o.](artigo-0135-o.md)
+[Artigo 87ºA](artigo-0087-a.md)
 
-[Artigo 136o.](artigo-0136-o.md)
+[Artigo 88º](artigo-0088.md)
 
-[Artigo 137o.](artigo-0137-o.md)
+[Artigo 89º](artigo-0089.md)
 
-[Artigo 138o.](artigo-0138-o.md)
+[Artigo 90º](artigo-0090.md)
 
-[Artigo 139o.](artigo-0139-o.md)
+## B.
 
-[Artigo 140o.](artigo-0140-o.md)
+### Trânsito externo
 
-[Artigo 141o.](artigo-0141-o.md)
+## I.
 
-[Artigo 142o.](artigo-0142-o.md)
+### Disposições gerais
 
-[Artigo 143o.](artigo-0143-o.md)
+[Artigo 91º](artigo-0091.md)
 
-[Artigo 144o.](artigo-0144-o.md)
+[Artigo 92.º](artigo-0092.md)
 
-[Artigo 145o.](artigo-0145-o.md)
+## II.
 
-[Artigo 146o.](artigo-0146-o.md)
+### Disposições especiais relativas ao trânsito comunitário externo
 
-[Artigo 147o.](artigo-0147-o.md)
+[Artigo 93º](artigo-0093.md)
 
-[Artigo 148o.](artigo-0148-o.md)
+[Artigo 94.º](artigo-0094.md)
 
-[Artigo 149o.](artigo-0149-o.md)
+[Artigo 95.º](artigo-0095.md)
 
-[Artigo 150o.](artigo-0150-o.md)
+[Artigo 96º](artigo-0096.md)
 
-[Artigo 151o.](artigo-0151-o.md)
+[Artigo 97.º](artigo-0097.md)
 
-[Artigo 152o.](artigo-0152-o.md)
+## C.
 
-[Artigo 153o.](artigo-0153-o.md)
+### Entreposto aduaneiro
 
-[Artigo 154o.](artigo-0154-o.md)
+[Artigo 98º](artigo-0098.md)
 
-[Artigo 155o.](artigo-0155-o.md)
+[Artigo 99º](artigo-0099.md)
 
-[Artigo 156o.](artigo-0156-o.md)
+[Artigo 100º](artigo-0100.md)
 
-[Artigo 157o.](artigo-0157-o.md)
+[Artigo 101º](artigo-0101.md)
 
-[Artigo 158o.](artigo-0158-o.md)
+[Artigo 102º](artigo-0102.md)
 
-[Artigo 159o.](artigo-0159-o.md)
+[Artigo 103º](artigo-0103.md)
 
-[Artigo 160o.](artigo-0160-o.md)
+[Artigo 104º](artigo-0104.md)
 
-#### Secção 4 — Exportação
+[Artigo 105º](artigo-0105.md)
 
-[Artigo 161o.](artigo-0161-o.md)
+[Artigo 106º](artigo-0106.md)
 
-[Artigo 162o.](artigo-0162-o.md)
+[Artigo 107º](artigo-0107.md)
 
-#### Secção 5 — Trânsito interno
+[Artigo 108º](artigo-0108.md)
 
-[Artigo 163o.](artigo-0163-o.md)
+[Artigo 109º](artigo-0109.md)
 
-[Artigo 164o.](artigo-0164-o.md)
+[Artigo 110º](artigo-0110.md)
 
-[Artigo 165o.](artigo-0165-o.md)
+[Artigo 111º](artigo-0111.md)
 
-### CAPÍTULO 3 — OUTROS DESTINOS ADUANEIROS
+[Artigo 112º](artigo-0112.md)
 
-[Secção 1 — Zonas francas e entrepostos francos](seccao-1.md)
+[Artigo 113º](artigo-0113.md)
 
-[Artigo 166o.](artigo-0166-o.md)
+## D.
 
-[Artigo 167o.](artigo-0167-o.md)
+### Aperfeiçoamento activo
 
-[Artigo 168o.](artigo-0168-o.md)
+## I.
 
-[Artigo 169o.](artigo-0169-o.md)
+### Generalidades
 
-[Artigo 170o.](artigo-0170-o.md)
+[Artigo 114º](artigo-0114.md)
 
-[Artigo 171o.](artigo-0171-o.md)
+[Artigo 115º](artigo-0115.md)
 
-[Artigo 172o.](artigo-0172-o.md)
+## II.
 
-[Artigo 173o.](artigo-0173-o.md)
+### Concessão da autorização
 
-[Artigo 174o.](artigo-0174-o.md)
+[Artigo 116º](artigo-0116.md)
 
-[Artigo 175o.](artigo-0175-o.md)
+[Artigo 117º](artigo-0117.md)
 
-[Artigo 176o.](artigo-0176-o.md)
+## III.
 
-[Artigo 177o.](artigo-0177-o.md)
+### Funcionamento do regime
 
-[Artigo 178o.](artigo-0178-o.md)
+[Artigo 118º](artigo-0118.md)
 
-[Artigo 179o.](artigo-0179-o.md)
+[Artigo 119º](artigo-0119.md)
 
-[Artigo 180o.](artigo-0180-o.md)
+[Artigo 120º](artigo-0120.md)
 
-[Artigo 181o.](artigo-0181-o.md)
+[Artigo 121º](artigo-0121.md)
 
-#### Secção 2 — Reexportação, inutilização e abandono
+[Artigo 122º](artigo-0122.md)
 
-[Artigo 182o.](artigo-0182-o.md)
+## IV.
 
-## TÍTULO V MERCADORIAS QUE SAEM DO TERRITÓRIO ADUANEIRO DA COMUNIDADE
+### Operações de aperfeiçoamento a efectuar fora do território aduaneiro da Comunidade
 
-[Artigo 183o.](artigo-0183-o.md)
+[Artigo 123º](artigo-0123.md)
 
-[TÍTULO VI OPERAÇÕES PRIVILEGIADAS — CAPÍTULO 1](titulo-vi-operacoes-privilegiadas.md)
+## V.
 
-[Artigo 184o.](artigo-0184-o.md)
+### Disposições especiais relativas ao sistema de draubaque
 
-### CAPÍTULO 2 — MERCADORIAS DE RETORNO
+[Artigo 124.º](artigo-0124.md)
 
-[Artigo 185o.](artigo-0185-o.md)
+[Artigo 125º](artigo-0125.md)
 
-[Artigo 186o.](artigo-0186-o.md)
+[Artigo 126º](artigo-0126.md)
 
-[Artigo 187o.](artigo-0187-o.md)
+[Artigo 127º](artigo-0127.md)
 
-### CAPÍTULO 3 — PRODUTOS DA PESCA MARÍTIMA E OUTROS PRODUTOS EXTRAÍDOS DO MAR
+[Artigo 128º](artigo-0128.md)
 
-[Artigo 188o.](artigo-0188-o.md)
+## VI.
 
-[TÍTULO VII DÍVIDA ADUANEIRA — CAPÍTULO 1](titulo-vii-divida-aduaneira.md)
+### Outras disposições
 
-[Artigo 189o.](artigo-0189-o.md)
+[Artigo 129º](artigo-0129.md)
 
-[Artigo 190o.](artigo-0190-o.md)
+## E.
 
-[Artigo 191o.](artigo-0191-o.md)
+### Transformação sob controlo aduaneiro
 
-[Artigo 192o.](artigo-0192-o.md)
+[Artigo 130º](artigo-0130.md)
 
-[Artigo 193o.](artigo-0193-o.md)
+[Artigo 131.º](artigo-0131.md)
 
-[Artigo 194o.](artigo-0194-o.md)
+[Artigo 132º](artigo-0132.md)
 
-[Artigo 195o.](artigo-0195-o.md)
+[Artigo 133º](artigo-0133.md)
 
-[Artigo 196o.](artigo-0196-o.md)
+[Artigo 134º](artigo-0134.md)
 
-[Artigo 197o.](artigo-0197-o.md)
+[Artigo 135º](artigo-0135.md)
 
-[Artigo 198o.](artigo-0198-o.md)
+[Artigo 136º](artigo-0136.md)
 
-[Artigo 199o.](artigo-0199-o.md)
+## F.
 
-[Artigo 200o.](artigo-0200-o.md)
+### Importação temporária
 
-### CAPÍTULO 2 — CONSTITUIÇÃO DA DÍVIDA ADUANEIRA
+[Artigo 137º](artigo-0137.md)
 
-[Artigo 201o.](artigo-0201-o.md)
+[Artigo 138º](artigo-0138.md)
 
-[Artigo 202o.](artigo-0202-o.md)
+[Artigo 139º](artigo-0139.md)
 
-[Artigo 203o.](artigo-0203-o.md)
+[Artigo 140º](artigo-0140.md)
 
-[Artigo 204o.](artigo-0204-o.md)
+[Artigo 141º](artigo-0141.md)
 
-[Artigo 205o.](artigo-0205-o.md)
+[Artigo 142.º](artigo-0142.md)
 
-[Artigo 206o.](artigo-0206-o.md)
+[Artigo 143º](artigo-0143.md)
 
-[Artigo 207o.](artigo-0207-o.md)
+[Artigo 144º](artigo-0144.md)
 
-[Artigo 208o.](artigo-0208-o.md)
+## G.
 
-[Artigo 209o.](artigo-0209-o.md)
+### Aperfeiçoamento passivo
 
-[Artigo 210o.](artigo-0210-o.md)
+## I.
 
-[Artigo 211o.](artigo-0211-o.md)
+### Generalidades
 
-[Artigo 212o.](artigo-0212-o.md)
+[Artigo 145º](artigo-0145.md)
 
-[Artigo 213o.](artigo-0213-o.md)
+[Artigo 146º](artigo-0146.md)
 
-[Artigo 214o.](artigo-0214-o.md)
+## II.
 
-[Artigo 215o.](artigo-0215-o.md)
+### Concessão da autorização
 
-[Artigo 216o.](artigo-0216-o.md)
+[Artigo 147º](artigo-0147.md)
 
-### CAPÍTULO 3 — COBRANÇA DO MONTANTE DA DÍVIDA ADUANEIRA
+[Artigo 148º](artigo-0148.md)
 
-#### Secção 1 — Registo de liquidação e comunicação ao devedor do montante dos direitos
+## III.
 
-[Artigo 217o.](artigo-0217-o.md)
+### Funcionamento do regime
 
-[Artigo 218o.](artigo-0218-o.md)
+[Artigo 149º](artigo-0149.md)
 
-[Artigo 219o.](artigo-0219-o.md)
+[Artigo 150º](artigo-0150.md)
 
-[Artigo 220o.](artigo-0220-o.md)
+[Artigo 151º](artigo-0151.md)
 
-[Artigo 221o.](artigo-0221-o.md)
+[Artigo 152º](artigo-0152.md)
 
-#### Secção 2 — Prazo e modalidades de pagamento do montante dos direitos
+[Artigo 153º](artigo-0153.md)
 
-[Artigo 222o.](artigo-0222-o.md)
+## IV.
 
-[Artigo 223o.](artigo-0223-o.md)
+### Aperfeiçoamento passivo com recurso ao sistema de trocas comerciais padrão
 
-[Artigo 224o.](artigo-0224-o.md)
+[Artigo 154º](artigo-0154.md)
 
-[Artigo 225o.](artigo-0225-o.md)
+[Artigo 155º](artigo-0155.md)
 
-[Artigo 226](artigo-0226.md)
+[Artigo 156º](artigo-0156.md)
 
-[Artigo 227o.](artigo-0227-o.md)
+[Artigo 157º](artigo-0157.md)
 
-[Artigo 228o.](artigo-0228-o.md)
+[Artigo 158º](artigo-0158.md)
 
-[Artigo 229o.](artigo-0229-o.md)
+[Artigo 159º](artigo-0159.md)
 
-[Artigo 230o.](artigo-0230-o.md)
+## V.
 
-[Artigo 231o.](artigo-0231-o.md)
+### Outras disposições
 
-[Artigo 232o.](artigo-0232-o.md)
+[Artigo 160º](artigo-0160.md)
 
-### CAPÍTULO 4 — EXTINÇÃO DA DÍVIDA ADUANEIRA
+## Secção 4
 
-[Artigo 233o.](artigo-0233-o.md)
+### Exportação
 
-[Artigo 234o.](artigo-0234-o.md)
+[Artigo 161º](artigo-0161.md)
 
-### CAPÍTULO 5 — REEMBOLSO E DISPENSA DE PAGAMENTO DOS DIREITOS
+[Artigo 162º](artigo-0162.md)
 
-[Artigo 235o.](artigo-0235-o.md)
+## Secção 5
 
-[Artigo 236o.](artigo-0236-o.md)
+### Trânsito interno
 
-[Artigo 237o.](artigo-0237-o.md)
+[Artigo 163º](artigo-0163.md)
 
-[Artigo 238o.](artigo-0238-o.md)
+[Artigo 164º](artigo-0164.md)
 
-[Artigo 239o.](artigo-0239-o.md)
+[Artigo 165º](artigo-0165.md)
 
-[Artigo 240o.](artigo-0240-o.md)
+## CAPÍTULO 3
 
-[Artigo 241o.](artigo-0241-o.md)
+### OUTROS DESTINOS ADUANEIROS
 
-[Artigo 242o.](artigo-0242-o.md)
+## Secção 1
 
-## TÍTULO VIII DIREITO DE RECURSO
+### Zonas francas e entrepostos francos
 
-[Artigo 243o.](artigo-0243-o.md)
+## A.
 
-[Artigo 244o.](artigo-0244-o.md)
+### Generalidades
 
-[Artigo 245o.](artigo-0245-o.md)
+[Artigo 166º](artigo-0166.md)
 
-[Artigo 246o.](artigo-0246-o.md)
+[Artigo 167º](artigo-0167.md)
 
-[TÍTULO IX DISPOSIÇÕES FINAIS — CAPÍTULO 1](titulo-ix-disposicoes-finais.md)
+[Artigo 168º](artigo-0168.md)
 
-[Artigo 247o.](artigo-0247-o.md)
+[Artigo 168.ºA](artigo-0168-a.md)
 
-[Artigo 248o.](artigo-0248-o.md)
+## B.
 
-[Artigo 249o.](artigo-0249-o.md)
+### Entrada de mercadorias nas zonas francas ou nos entrepostos francos
 
-### CAPÍTULO 2 — EFEITOS JURÍDICOS NUM ESTADO-MEMBRO DAS MEDIDAS ADOPTADAS, DOS DOCUMENTOS EMITIDOS E DAS VERIFICAÇÕES EFECTUADAS NOUTRO ESTADO-MEMBRO
+[Artigo 169º](artigo-0169.md)
 
-[Artigo 250o.](artigo-0250-o.md)
+[Artigo 170º](artigo-0170.md)
 
-### CAPÍTULO 3 — OUTRAS DISPOSIÇÕES FINAIS
+## C.
 
-[Artigo 251o.](artigo-0251-o.md)
+### Funcionamento das zonas francas e dos entrepostos francos
 
-[Artigo 252o.](artigo-0252-o.md)
+[Artigo 171º](artigo-0171.md)
 
-[Artigo 253o.](artigo-0253-o.md)
+[Artigo 172º](artigo-0172.md)
+
+[Artigo 173º](artigo-0173.md)
+
+[Artigo 174º](artigo-0174.md)
+
+[Artigo 175º](artigo-0175.md)
+
+[Artigo 176º](artigo-0176.md)
+
+## D.
+
+### Saída das mercadorias das zonas francas e entrepostos francos
+
+[Artigo 177º](artigo-0177.md)
+
+[Artigo 178º](artigo-0178.md)
+
+[Artigo 179º](artigo-0179.md)
+
+[Artigo 180º](artigo-0180.md)
+
+[Artigo 181.º](artigo-0181.md)
+
+## Secção 2
+
+### Reexportação, inutilização e abandono
+
+[Artigo 182º](artigo-0182.md)
+
+## TÍTULO V
+
+### MERCADORIAS QUE SAEM DO TERRITÓRIO ADUANEIRO DA COMUNIDADE
+
+[Artigo 182.ºA](artigo-0182-a.md)
+
+[Artigo 182.ºB](artigo-0182-b.md)
+
+[Artigo 182.ºC](artigo-0182-c.md)
+
+[Artigo 182.ºD](artigo-0182-d.md)
+
+[Artigo 183º](artigo-0183.md)
+
+## TÍTULO VI
+
+### OPERAÇÕES PRIVILEGIADAS
+
+## CAPÍTULO 1
+
+### FRANQUIAS
+
+[Artigo 184º](artigo-0184.md)
+
+## CAPÍTULO 2
+
+### MERCADORIAS DE RETORNO
+
+[Artigo 185º](artigo-0185.md)
+
+[Artigo 186º](artigo-0186.md)
+
+[Artigo 187º](artigo-0187.md)
+
+## CAPÍTULO 3
+
+### PRODUTOS DA PESCA MARÍTIMA E OUTROS PRODUTOS EXTRAÍDOS DO MAR
+
+[Artigo 188º](artigo-0188.md)
+
+## TÍTULO VII
+
+### DÍVIDA ADUANEIRA
+
+## CAPÍTULO 1
+
+### GARANTIA DO MONTANTE DA DÍVIDA ADUANEIRA
+
+[Artigo 189º](artigo-0189.md)
+
+[Artigo 190º](artigo-0190.md)
+
+[Artigo 191º](artigo-0191.md)
+
+[Artigo 192º](artigo-0192.md)
+
+[Artigo 193º](artigo-0193.md)
+
+[Artigo 194º](artigo-0194.md)
+
+[Artigo 195º](artigo-0195.md)
+
+[Artigo 196º](artigo-0196.md)
+
+[Artigo 197º](artigo-0197.md)
+
+[Artigo 198º](artigo-0198.md)
+
+[Artigo 199º](artigo-0199.md)
+
+[Artigo 200º](artigo-0200.md)
+
+## CAPÍTULO 2
+
+### CONSTITUIÇÂO DA DÍVIDA ADUANEIRA
+
+[Artigo 201º](artigo-0201.md)
+
+[Artigo 202º](artigo-0202.md)
+
+[Artigo 203º](artigo-0203.md)
+
+[Artigo 204º](artigo-0204.md)
+
+[Artigo 205º](artigo-0205.md)
+
+[Artigo 206º](artigo-0206.md)
+
+[Artigo 207º](artigo-0207.md)
+
+[Artigo 208º](artigo-0208.md)
+
+[Artigo 209º](artigo-0209.md)
+
+[Artigo 210º](artigo-0210.md)
+
+[Artigo 211º](artigo-0211.md)
+
+[Artigo 212º](artigo-0212.md)
+
+[Artigo 212.ºA](artigo-0212-a.md)
+
+[Artigo 213º](artigo-0213.md)
+
+[Artigo 214º](artigo-0214.md)
+
+[Artigo 215.º](artigo-0215.md)
+
+[Artigo 216º](artigo-0216.md)
+
+## CAPÍTULO 3
+
+### COBRANÇA DO MONTANTE DA DÍVIDA ADUANEIRA
+
+## Secção 1
+
+### Registo de liquidação e comunicação ao devedor do montante dos direitos
+
+[Artigo 217º](artigo-0217.md)
+
+[Artigo 218º](artigo-0218.md)
+
+[Artigo 219º](artigo-0219.md)
+
+[Artigo 220º](artigo-0220.md)
+
+[Artigo 221º](artigo-0221.md)
+
+## Secção 2
+
+### Prazo e modalidades de pagamento do montante dos direitos
+
+[Artigo 222º](artigo-0222.md)
+
+[Artigo 223º](artigo-0223.md)
+
+[Artigo 224º](artigo-0224.md)
+
+[Artigo 225º](artigo-0225.md)
+
+[Artigo 226º](artigo-0226.md)
+
+[Artigo 227º](artigo-0227.md)
+
+[Artigo 228º](artigo-0228.md)
+
+[Artigo 229º](artigo-0229.md)
+
+[Artigo 230º](artigo-0230.md)
+
+[Artigo 231º](artigo-0231.md)
+
+[Artigo 232º](artigo-0232.md)
+
+## CAPÍTULO 4
+
+### EXTINÇÃO DA DÍVIDA ADUANEIRA
+
+[Artigo 233º](artigo-0233.md)
+
+[Artigo 234º](artigo-0234.md)
+
+## CAPÍTULO 5
+
+### REEMBOLSO E DISPENSA DE PAGAMENTO DOS DIREITOS
+
+[Artigo 235º](artigo-0235.md)
+
+[Artigo 236º](artigo-0236.md)
+
+[Artigo 237º](artigo-0237.md)
+
+[Artigo 238º](artigo-0238.md)
+
+[Artigo 239º](artigo-0239.md)
+
+[Artigo 240º](artigo-0240.md)
+
+[Artigo 241º](artigo-0241.md)
+
+[Artigo 242º](artigo-0242.md)
+
+## TÍTULO VIII
+
+### DIREITO DE RECURSO
+
+[Artigo 243º](artigo-0243.md)
+
+[Artigo 244º](artigo-0244.md)
+
+[Artigo 245º](artigo-0245.md)
+
+[Artigo 246º](artigo-0246.md)
+
+## TÍTULO IX
+
+### DISPOSIÇÕES FINAIS
+
+## CAPÍTULO 1
+
+### COMITÉ DO CÓDIGO ADUANEIRO
+
+[Artigo 247.º](artigo-0247.md)
+
+[Artigo 247.ºA](artigo-0247-a.md)
+
+[Artigo 248.º](artigo-0248.md)
+
+[Artigo 248.ºA](artigo-0248-a.md)
+
+[Artigo 249.º](artigo-0249.md)
+
+## CAPÍTULO 2
+
+### EFEITOS JURÍDICOS NUM ESTADO-MEMBRO DAS MEDIDAS ADOPTADAS, DOS DOCUMENTOS EMITIDOS E DAS VERIFICAÇÕES EFECTUADAS NOUTRO ESTADO-MEMBRO
+
+[Artigo 250º](artigo-0250.md)
+
+## CAPÍTULO 3
+
+### OUTRAS DISPOSIÇÕES FINAIS
+
+[Artigo 251º](artigo-0251.md)
+
+[Artigo 252º](artigo-0252.md)
+
+[Artigo 253º](artigo-0253.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0001)) JO nº C 128 de 23. 5. 1990, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0002)) JO nº C 72 de 18. 3. 1991, p. l76 e decisão de 16 de Setembro de 1992 (ainda não publicada no Jornal Oficial).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0003)) JO nº C 60 de 8. 3. 1991, p. 5.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0004)) JO nº 172 de 30. 9. 1966, p. 3025/66. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) nº 3290/94 (JO nº L 349 de 31. 12. 1994, p. 105).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0051)) JO L 281 de 23.11.1995, p. 31. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0052)) JO L 8 de 12.1.2001, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0005)) JO L 256 de 7.9.1987, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0006)) JO nº L 148 de 28. 6. 1968, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0007)) JO nº L 54 de 28. 2. 1991, p. 4.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0008)) JO nº L 89 de 2. 4. 1976, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0009)) JO nº L 105 de 22. 4. 1986, p. 1.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0010)) JO nº L 333 de 30. 11. 1978, p. 5.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0011)) JO nº L 33 de 4. 2. 1984, p. 2.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0012)) JO nº L 175 de 12. 7. 1979, p. 1.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0013)) JO nº L 186 de 30. 6. 1989, p. 1.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0014)) JO nº L 197 de 3. 8. 1979, p. 1.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0015)) JO nº L 186 de 30. 6. 1989, p. 1.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0016)) JO nº L 205 de 13. 8. 1979, p.19.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0017)) JO nº L 281 de 12. 10. 1990, p. 28.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0018)) JO nº L 134 de 31. 5. 1980, p. 1.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0019)) JO nº L 388 de 30. 12. 1989, p.24.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0020)) JO nº L 83 de 30. 3. 1981, p. 40.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0021)) JO nº L 186 de 30. 6. 1989, p. 1.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0022)) JO nº L 376 de 31. 12. 1982, p. 1.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0023)) JO nº L 155 de 14. 6. 1985, p. 54.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0024)) JO nº L 272 de 5. 10. 1985, p. 54.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0025)) JO nº L 78 de 26. 3. 1991, p. 9.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0026)) JO nº L 197 de 27. 7. 1984, p. 1.
+
+> ([^29^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0027)) JO nº L 188 de 20. 7. 1985, p. 1.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0028)) JO nº L 350 de 27. 12. 1985, p. 1.
+
+> ([^31^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0029)) JO nº L 212 de 2. 8. 1986, p. 1.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0030)) JO nº L 201 de 22. 7. 1987, p. 15.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0031)) JO nº L 361 de 29. 12. 1988, p. 2.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0032)) JO nº L 102 de 21. 4. 1988, p. 5.
+
+> ([^35^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0033)) JO nº L 160 de 26. 6. 1990, p. 6.
+
+> ([^36^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0034)) JO nº L 174 de 6. 7. 1988, p. 1.
+
+> ([^37^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0035)) JO nº L 225 de 15. 8. 1988, p. 1.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0036)) JO nº L 246 de 10. 9. 1990, p. 1.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0037)) JO nº L 225 de 15. 8. 1988, p. 8.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0038)) JO nº L 173 de 26. 6. 1992, p. 30.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0039)) JO nº L 367 de 31. 12. 1988, p. 1.
+
+> ([^42^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0040)) JO nº L 186 de 30. 6. 1989, p. 1.
+
+> ([^43^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0041)) JO nº L 186 de 30. 6. 1989, p. 8.
+
+> ([^44^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0042)) JO nº L 321 de 4. 11. 1989, p. 5.
+
+> ([^45^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0043)) JO nº L 388 de 30. 12. 1989, p. 1.
+
+> ([^46^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0044)) JO nº L 160 de 26. 6. 1990, p. 1.
+
+> ([^47^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0045)) JO nº L 262 de 26. 9. 1990, p. 1.
+
+> ([^48^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0046)) JO nº L 78 de 26. 3. 1991, p. 1.
+
+> ([^49^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0047)) JO nº L 78 de 26. 3. 1991, p. 6.
+
+> ([^50^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0048)) JO nº L 105 de 23. 4. 1983, p. 1.
+
+> ([^51^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0049)) JO nº L 256 de 7. 9. 1987, p. 1.
+
+> ([^52^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#src.E0050)) JO nº L 328 de 30. 11. 1991, p. 80.

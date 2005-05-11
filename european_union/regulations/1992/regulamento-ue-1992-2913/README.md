@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-10-19 | Regulamento (CEE) nº 2913/92 do Conselho, de 12 de Outubro de 1992 |
+| 2005-05-11 | REGULAMENTO (CE) N o 82/97 e mais 5 atos |
