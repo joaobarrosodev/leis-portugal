@@ -24,9 +24,15 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 ### Capítulo I — Aptidão física, mental e psicológica
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 #### Secção I — Classificação
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 1.º — Classificação dos condutores](anexo/artigo-0001.md)
 
@@ -34,7 +40,11 @@
 
 #### Secção II — Avaliação dos examinandos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 ##### Subsecção I — Exames médicos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 5.º — Inspecções normais](anexo/artigo-0005.md)
 
@@ -60,6 +70,8 @@
 
 ##### Subsecção II — Exames psicológicos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 [Artigo 16.º — Submissão a exames psicológicos](anexo/artigo-0016.md)
 
 [Artigo 17.º — Realização dos exames psicológicos](anexo/artigo-0017.md)
@@ -72,11 +84,15 @@
 
 #### Secção III — Disposições complementares
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 [Artigo 21.º — Documentos necessários](anexo/artigo-0021.md)
 
 [Artigo 22.º — Atestados emitidos no estrangeiro](anexo/artigo-0022.md)
 
 ### Capítulo II — Aptidão técnica
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 23.º — Admissão a exame de condução](anexo/artigo-0023.md)
 
@@ -102,11 +118,17 @@
 
 ### Capítulo III — Títulos de condução
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 #### Secção I — Aprendizagem da condução
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 34.º — Licença de aprendizagem](anexo/artigo-0034.md)
 
 #### Secção II — Emissão dos títulos de condução
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 35.º — Cartas e licenças de condução](anexo/artigo-0035.md)
 
@@ -122,17 +144,23 @@
 
 #### Secção III — Registo dos títulos de condução
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 [Artigo 41.º — Registo de cartas de condução](anexo/artigo-0041.md)
 
 [Artigo 42.º — Registo de licenças de condução](anexo/artigo-0042.md)
 
 #### Secção IV — Validade e revalidação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 [Artigo 43.º — Validade dos títulos de condução](anexo/artigo-0043.md)
 
 [Artigo 44.º — Revalidação dos títulos de condução](anexo/artigo-0044.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
 
 [Artigo 45.º — Títulos de condução de tractor agrícola](anexo/artigo-0045.md)
 

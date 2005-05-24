@@ -5,3 +5,5 @@
 2 - O candidato ou condutor da categoria B cujas limitações físicas, mentais ou psicológicas lhe não permitam pertencer ao grupo 2 pode ser aprovado para o grupo 1, devendo constar no atestado médico a informação de não estar apto para aquele grupo.
 
 3 - Quando a aprovação em inspecção especial for feita ao abrigo de alguma ou algumas das limitações constantes da tabela do anexo I ao presente diploma, que dele faz parte integrante, o médico que a efectuou pode determinar o período para reinspecção que julgar adequado face à condição de saúde do examinado.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

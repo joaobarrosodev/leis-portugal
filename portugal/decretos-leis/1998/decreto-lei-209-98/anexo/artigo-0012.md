@@ -7,3 +7,5 @@
 3 - Os médicos que, no decorrer da sua actividade clínica, tratem condutores que tenham sido atingidos por doença ou deficiência, crónica ou progressiva, ou detectem perturbações do foro psicológico susceptíveis de afectar a segurança na condução devem aconselhá-los a solicitar inspecção especial à autoridade de saúde da área da sua residência e notificar do facto aquela autoridade, sob a forma de relatório clínico fundamentado e confidencial.
 
 4 - As autoridades de saúde devem mandar apresentar à inspecção especial os condutores residentes na área da sua jurisdição, a respeito dos quais surjam dúvidas sobre a aptidão física, mental e psicológica para o exercício da condução.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

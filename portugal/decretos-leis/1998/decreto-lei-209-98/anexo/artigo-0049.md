@@ -5,3 +5,5 @@
 2 - Os titulares de licença de condução de ciclomotores, cuja habilitação tenha sido obtida até 30 de Março de 1998, consideram-se habilitados para a condução de motociclos de cilindrada não superior a 50 c. c.
 
 3 - Quem, sendo titular de carta de condução que não habilite a conduzir veículos da categoria A ou não se encontrando habilitado nos termos dos números anteriores, conduzir ciclomotor ou motociclo de cilindrada não superior a 50 c. c. é sancionado com a coima prevista no n.º 8 do artigo 124.º do Código da Estrada.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

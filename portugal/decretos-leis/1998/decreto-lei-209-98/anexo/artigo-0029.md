@@ -14,4 +14,6 @@
 
 7 - O requerimento de exame referido no n.º 4 deve ser instruído com fotocópia do bilhete de identidade.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 315/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-1999-423058), em vigor a partir de 1999-08-16

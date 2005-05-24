@@ -43,3 +43,5 @@ c) Sindactilia ou polidactilia nas mãos desde que haja suficiente presa em cada
 d) Ausência de dedos dos pés.
 
 3 - Se o examinado for aprovado nos termos da alínea a) do número anterior, deve exibir, juntamente com o seu título de condução, atestado emitido por médico oftalmologista, há menos de dois anos, comprovativo de que as lentes são bem toleradas e de que possui visão compatível com a condução de veículos do grupo a que pertence.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

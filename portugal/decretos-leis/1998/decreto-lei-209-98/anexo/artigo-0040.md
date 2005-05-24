@@ -13,3 +13,5 @@
 6 - A mudança de residência do titular de licença de condução deve ser averbada no respectivo título pela câmara municipal da área da nova residência.
 
 7 - Quem conduzir qualquer dos veículos referidos no n.º 4 sem o averbamento da menção «Grupo 2», na respectiva carta de condução é sancionado com a coima prevista no n.º 9 do artigo 123.º do Código da Estrada.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

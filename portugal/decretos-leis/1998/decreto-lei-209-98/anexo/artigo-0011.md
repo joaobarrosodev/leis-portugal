@@ -23,3 +23,5 @@ d) Percepção de profundidade e de avaliação das distâncias compatível com 
 5 - O examinando aprovado na inspecção especial a que se referem os n.os 2 e 3 do presente artigo, bem como o aprovado ao abrigo da tolerância prevista na alínea a) do n.º 2 do artigo 6.º, apenas deve conduzir veículos com pára-brisas inamovível ou, no caso de o não possuir, deve usar capacete provido de viseira ou óculos de protecção.
 
 6 - O examinando aprovado em inspecção especial nos termos dos n.os 1 a 3 pode ficar sujeito a novas inspecções com a periodicidade determinada pela autoridade de saúde que o inspeccionou.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

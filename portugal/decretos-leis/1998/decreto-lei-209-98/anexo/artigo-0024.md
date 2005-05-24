@@ -16,4 +16,6 @@ d) Relatório do exame psicológico para os candidatos a exame de condução de 
 
 4 - Os candidatos membros do corpo diplomático acreditado junto do Governo Português e das missões militares estrangeiras acreditadas em Portugal que, por intermédio dos Ministérios dos Negócios Estrangeiros ou da Defesa, respectivamente, requeiram a admissão a exame são dispensados da apresentação dos documentos referidos nas alíneas a) e c) do n.º 2.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/lei/21-1999-534592), em vigor a partir de 1999-04-26

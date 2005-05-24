@@ -9,3 +9,5 @@ b) Tendo sido reprovados em inspecção especial recorram da decisão para a Dir
 c) A Direcção-Geral da Saúde mande examinar por lhe suscitarem fundadas dúvidas sobre a sua aptidão para o exercício da condução.
 
 2 - Os processos dos examinandos aprovados em junta médica e cujas limitações não se encontrem contempladas na tabela constante do anexo I ao presente diploma, que dele faz parte integrante, ou que ultrapassem as tolerâncias nele contempladas devem ser remetidos à Direcção-Geral da Saúde para decisão final.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

@@ -13,3 +13,5 @@
 6 - Durante o período de validade da licença de aprendizagem o candidato está dispensado da repetição de prova na qual já tenha obtido aprovação.
 
 7 - Os candidatos já titulares de carta de condução válida para uma das categorias de veículos A ou B ou da subcategoria A1 ficam dispensados da prestação da prova teórica quando da realização do exame para obtenção de outra daquelas categorias ou subcategoria.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

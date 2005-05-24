@@ -30,4 +30,6 @@ c) As características dos veículos para exame.
 
 6 - Por despacho do director-geral de Viação são fixadas as características a que devem obedecer os parques de manobras, bem como a sua área, implementação e condições de aprovação.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/lei/21-1999-534592), em vigor a partir de 1999-04-26

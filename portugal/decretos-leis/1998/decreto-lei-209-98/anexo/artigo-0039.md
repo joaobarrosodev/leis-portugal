@@ -25,3 +25,5 @@ b) Tenha sido furtado ou extraviado, sendo a troca feita mediante a apresentaç�
 7 - Na carta de condução concedida por troca, bem como em qualquer revalidação ou substituição posterior, deve ser averbado o número do título estrangeiro que lhe deu origem e o Estado emissor.
 
 8 - A concessão de carta portuguesa nos termos do presente artigo depende do preenchimento, pelo respectivo titular, dos requisitos de idade previstos no Código da Estrada.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

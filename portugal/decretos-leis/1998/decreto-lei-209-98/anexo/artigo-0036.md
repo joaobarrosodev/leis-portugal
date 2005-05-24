@@ -15,3 +15,5 @@ c) Cônjuges e descendentes em 1.º grau na linha recta dos membros a que se ref
 4 - As licenças especiais de condução apenas são emitidas para a condução de veículos das categorias A, B e B + E, devem referir o título de condução estrangeiro que justificou a sua emissão e ser com ele exibidas sempre que para tal o seu titular seja solicitado pelos serviços da Direcção-Geral de Viação e autoridades de fiscalização do trânsito.
 
 5 - No termo da sua missão em Portugal, o titular da licença de condução emitida ao abrigo deste artigo deve devolvê-la aos Ministérios dos Negócios Estrangeiros ou da Defesa, que a deve remeter à Direcção-Geral de Viação para cancelamento.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

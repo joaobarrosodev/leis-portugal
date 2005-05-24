@@ -24,4 +24,6 @@ d) Apresentem certificado escolar comprovativo da frequência, no mínimo, do 7.
 
 8 - O título caducado deve ser arquivado no respectivo processo dos serviços competentes das câmaras municipais.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 570/99 - Diário da República n.º 298/1999, Série I-A de 1999-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/570-1999-661365), em vigor a partir de 1999-12-29

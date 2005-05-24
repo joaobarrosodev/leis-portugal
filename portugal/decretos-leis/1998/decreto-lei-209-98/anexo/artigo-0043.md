@@ -16,6 +16,8 @@ c) Condutores de veículos das categorias D e D+E: 40, 45, 50, 55, 60 e 65 anos.
 
 5 - As licenças especiais de condução devem ter a validade correspondente à do título estrangeiro que lhes serviu de base, até ao limite máximo de três anos.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/99 - Diário da República n.º 93/1999, Série I-A de 1999-04-21](https://diariodarepublica.pt/dr/detalhe/lei/21-1999-534592), em vigor a partir de 1999-04-26
 
 > Retificado pelo/a [Declaração de Rectificação n.º 19-E/98 - Diário da República n.º 252/1998, 2º Suplemento, Série I-A de 1998-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/19-e-1998-610739), em vigor a partir de 1998-11-05

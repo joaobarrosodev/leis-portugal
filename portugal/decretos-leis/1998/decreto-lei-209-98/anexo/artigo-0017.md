@@ -17,3 +17,5 @@ c) Determinados nos termos do n.º 5 do presente artigo.
 5 - A Direcção-Geral de Viação pode, em qualquer altura, mandar submeter a novo exame psicológico o condutor ou candidato a condutor acerca do qual surjam fundadas dúvidas sobre a sua aptidão para o exercício da condução com segurança.
 
 6 - O resultado de exame psicológico efectuado pela Direcção-Geral de Viação ou por entidade com a qual esta tenha celebrado protocolo para o efeito e que conclua por parecer desfavorável é vinculativo.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

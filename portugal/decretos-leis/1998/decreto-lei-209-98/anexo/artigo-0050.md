@@ -9,3 +9,5 @@
 4 - Por despacho conjunto dos directores-gerais de Viação e da Saúde são aprovados os modelos do atestado médico e do boletim de inspecção médica a que se refere o presente diploma.
 
 5 - Por despacho do director-geral de Viação são fixados os modelos a que devem obedecer o requerimento de exame e o relatório do exame psicológico.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24

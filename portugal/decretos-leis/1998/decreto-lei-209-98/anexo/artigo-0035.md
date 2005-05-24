@@ -7,3 +7,5 @@
 3 - A emissão de carta de condução nos termos do n.º 1 do artigo 128.º do Código da Estrada depende de aprovação em exame de condução, realizada em veículo da categoria correspondente à habilitação pretendida, sempre que não houver equivalência de categorias da habilitação entre o título estrangeiro e as previstas no n.º 1 do artigo 123.º do mesmo Código.
 
 4 - No caso de equivalência relativa a categoria para a qual o Código da Estrada exija idade superior, o requerimento só pode ser apresentado a partir da data em que o requerente atinja a idade prevista naquele Código.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 45/2005 - Diário da República n.º 38/2005, Série I-A de 2005-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2005-608744), em vigor a partir de 2005-05-24
