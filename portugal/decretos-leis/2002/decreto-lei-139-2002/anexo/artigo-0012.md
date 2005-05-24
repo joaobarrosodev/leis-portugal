@@ -2,7 +2,7 @@
 
 1 - A zona de segurança de um estabelecimento fabril ou de armazenagem é a área de terreno exterior aos edifícios que o constituem, delimitada por uma linha que dista de cada edifício pelo valor das respectivas distâncias de segurança para edifícios habitados, determinada nos termos do disposto nos artigos seguintes.
 
-2 - A linha de delimitação referida no número anterior não pode distar menos de 60 m de qualquer construção que possa conter produtos explosivos ou substâncias perigosas.
+2 - (Revogado.)
 
 3 - O disposto no número anterior pode não ser exigível quando, por parecer da Comissão de Explosivos, se entenda que a morfologia do terreno ou o baixo risco em concreto, designadamente a ausência de risco de projecções, permite garantir condições aceitáveis de segurança a quem se situe fora da zona de segurança definida nos termos do n.º 1.
 
@@ -23,3 +23,5 @@
 11 - Ao paiol provisório fixo instalado fora de um estabelecimento, não é aplicável o disposto no n.º 7.
 
 12 - Ao paiolim fixo instalado fora de um estabelecimento aplica-se o disposto no presente artigo, com excepção dos n.os 7 e 8 quanto à obrigatoriedade de possuir vigilância permanente.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 87/2005 - Diário da República n.º 99/2005, Série I-A de 2005-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2005-692396), em vigor a partir de 2005-05-24, produz efeitos a partir de 2005-05-17
