@@ -1,4 +1,6 @@
-Criação de serviços, modalidade e contenção de efectivos
+Criação de serviços, mobilidade e contenção de efectivos
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1987-239629), publicado em 1987-08-31.
 
 Foi considerado oportuno alterar o [Decreto Legislativo Regional n.º 16/83/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-1983-311595), de 28 de Abril, que consagra os princípios gerais do recrutamento e selecção do pessoal da administração regional dos Açores, decorrente da aplicação do [Decreto-Lei n.º 44/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-1984-367853), de 3 de Fevereiro.
 
