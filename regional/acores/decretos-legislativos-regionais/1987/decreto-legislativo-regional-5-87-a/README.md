@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1987-05-26 | Decreto Legislativo Regional n.º 5/87/A |
+| 2005-06-01 | Decreto Legislativo Regional n.º 21/88/A e mais 2 atos |
