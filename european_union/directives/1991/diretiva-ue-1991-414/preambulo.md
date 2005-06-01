@@ -8,11 +8,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0003)),
 
 Considerando que a produção vegetal ocupa uma posição muito importante na Comunidade;
 
@@ -54,11 +54,11 @@ Considerando que a presente directiva completa as disposições comunitárias re
 
 Considerando que é necessário manter a coerência entre a presente directiva e as regulamentações comunitárias relativas aos resíduos de produtos fitofarmacêuticos nos produtos agrícolas e à livre circulação destes na Comunidade; que a presente directiva completa as disposições comunitárias relativas aos níveis máximos aceitáveis para os resíduos de pesticidas e facilitará a adopção desses níveis na Comunidade; que, em conjunto com essas disposições, melhora consideravelmente a protecção dos consumidores de vegetais e de produtos vegetais;
 
-Considerando que as divergências entre as legislações dos Estados-membros não devem implicar o desperdício de recursos consagrados à realização de ensaios em animais vertebrados e que tanto considerações de interesse público como a Directiva 86/609/CEE, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares, e administrativas dos Estados-membros respeitantes à protecção dos animais vertebrados utilizados para fins experimentais e outros fins científicos ([^4^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0004)), são contrárias à repetição indevida de ensaios sobre os animais;
+Considerando que as divergências entre as legislações dos Estados-membros não devem implicar o desperdício de recursos consagrados à realização de ensaios em animais vertebrados e que tanto considerações de interesse público como a Directiva 86/609/CEE, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares, e administrativas dos Estados-membros respeitantes à protecção dos animais vertebrados utilizados para fins experimentais e outros fins científicos ([^4^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0004)), são contrárias à repetição indevida de ensaios sobre os animais;
 
 Considerando que, a fim de garantir que as exigências estabelecidas são satisfeitas, os Estados-membros devem tomar medidas para a realização de um controlo adequado e para a realização de inspecções relativamente à comercialização e utilização de produtos fitofarmacêuticos;
 
-Considerando que os processos previstos pela presente directiva para avaliar os riscos que apresentam para o ambiente os produtos fitofarmacêuticos constituídos por organismos geneticamente modificados ou que os contêm, correspondem, em princípio, aos prevsitos na Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^5^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0005)); que, contudo, na medida em que, no que diz respeito aos dados a fornecer nos termos da parte B dos anexos II e III, se poderão revelar necessárias, no futuro, exigências específicas, é de prever uma alteração da presente directiva;
+Considerando que os processos previstos pela presente directiva para avaliar os riscos que apresentam para o ambiente os produtos fitofarmacêuticos constituídos por organismos geneticamente modificados ou que os contêm, correspondem, em princípio, aos prevsitos na Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^5^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0005)); que, contudo, na medida em que, no que diz respeito aos dados a fornecer nos termos da parte B dos anexos II e III, se poderão revelar necessárias, no futuro, exigências específicas, é de prever uma alteração da presente directiva;
 
 Considerando que a aplicação da presente directiva e a adaptação dos seus anexos à evolução dos conhecimentos técnicos e científicos exigem uma cooperação estreita entre a Comissão e os Estados-membros; que o procedimento do Comité Fitossanitário Permanente oferece uma base adequada para este efeito,
 

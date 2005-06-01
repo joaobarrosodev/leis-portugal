@@ -4,7 +4,7 @@ i) A presente parte estabelece os requisitos respeitantes aos dados para a autor
 
 ii) Sempre que necessário, os dados devem ser analisados por meio de métodos estatísticos adequados. Devem ser relatados todos os pormenores de análise estatística (por exemplo, todas as estimativas pontuais devem ser indicadas com intervalos de confiança e valores-p exactos, em vez da indicação de significativo ou não significativo).
 
-iii) Na pendência da aceitação de directrizes específicas a nível internacional, as informações exigidas serão obtidas por meio dos métodos de ensaio existentes aceites pela autoridade competente [por exemplo, método USEPA ([^47^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0054)); se for caso disso, os métodos de ensaio descritos na parte A do anexo II devem ser adaptados de modo a torná-los adequados para os microrganismos. Os ensaios devem incluir microrganismos viáveis e, se for caso disso, não viáveis, bem como um ensaio em branco.
+iii) Na pendência da aceitação de directrizes específicas a nível internacional, as informações exigidas serão obtidas por meio dos métodos de ensaio existentes aceites pela autoridade competente [por exemplo, método USEPA ([^47^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0054)); se for caso disso, os métodos de ensaio descritos na parte A do anexo II devem ser adaptados de modo a torná-los adequados para os microrganismos. Os ensaios devem incluir microrganismos viáveis e, se for caso disso, não viáveis, bem como um ensaio em branco.
 
 iv) Sempre que um ensaio implique a utilização de diferentes doses, deve ser indicada a relação entre as doses e os efeitos adversos.
 

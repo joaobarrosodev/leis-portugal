@@ -8,7 +8,7 @@ Devem ser apresentados dados relativos à exposição real, para a(s) via(s) per
 
 — e/ou
 
-— os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos da Directiva 80/1107/CEE do Conselho e da Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho ([^43^](http://publications.europa.eu/resource/cellar/1121a2f8-0cbf-45db-88e6-22b1843dbca6.0010.03/DOC_1#E0050))
+— os valores limite para a substância activa e/ou para o(s) composto(s) de interesse toxicológico contido(s) no produto fitofarmacêutico, estabelecidos nos termos da Directiva 80/1107/CEE do Conselho e da Directiva 90/394/CEE do Conselho, de 28 de Junho de 1990, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos durante o trabalho ([^43^](http://publications.europa.eu/resource/cellar/e96aa062-55e7-4f7d-bd5f-497c32f9f477.0010.03/DOC_1#E0050))
 
 podem ser excedidos.
 
