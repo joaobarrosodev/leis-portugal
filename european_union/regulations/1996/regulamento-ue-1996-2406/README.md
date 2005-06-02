@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-12-23 | Regulamento (CE) nº 2406/96 do Conselho de 26 de Novembro de 1996 |
+| 2005-06-02 | M1 e mais 4 atos |

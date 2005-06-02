@@ -1,16 +1,16 @@
-**Regulamento (CE) nº 2406/96 do Conselho de 26 de Novembro de 1996 relativo à fixação de normas comuns de comercialização para certos produtos da pesca** *Jornal Oficial nº L 334 de 23/12/1996 p. 0001 - 0015*
+de 26 de Novembro de 1996
 
-REGULAMENTO (CE) Nº 2406/96 DO CONSELHO de 26 de Novembro de 1996 relativo à fixação de normas comuns de comercialização para certos produtos da pesca
+relativo à fixação de normas comuns de comercialização para certos produtos da pesca
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CEE) nº 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura (1) e, nomeadamente, o nº 3 do seu artigo 2º,
+Tendo em conta o Regulamento (CEE) n.º 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^1^](http://publications.europa.eu/resource/cellar/9e7930c8-61f9-4f8e-8b65-ccbcfeea30d5.0018.03/DOC_1#E0001)) e, nomeadamente, o n.º 3 do seu artigo 2.º,
 
 Tendo em conta a proposta da Comissão,
 
-Considerando que foram fixadas normas comuns de comercialização, por um lado, para certas espécies de peixes, pelo Regulamento (CEE) nº 103/76 (2) e, por outro, para certas espécies de crustáceos, pelo Regulamento (CEE) nº 104/76 (3); que estes regulamentos devem ser nova e substancialmente alterados para ter em conta a evolução do mercado e das práticas comerciais; que é necessário, por conseguinte, reformular o conjunto das suas disposições num instrumento jurídico único, a fim de assegurar a sua clareza e correcta aplicação; que é, portanto, conveniente substituir os Regulamentos (CEE) nº 103/76 e (CEE) nº 104/76;
+Considerando que foram fixadas normas comuns de comercialização, por um lado, para certas espécies de peixes, pelo Regulamento (CEE) n.º 103/76 ([^2^](http://publications.europa.eu/resource/cellar/9e7930c8-61f9-4f8e-8b65-ccbcfeea30d5.0018.03/DOC_1#E0002)) e, por outro, para certas espécies de crustáceos, pelo Regulamento (CEE) n.º 104/76 ([^3^](http://publications.europa.eu/resource/cellar/9e7930c8-61f9-4f8e-8b65-ccbcfeea30d5.0018.03/DOC_1#E0003)); que estes regulamentos devem ser nova e substancialmente alterados para ter em conta a evolução do mercado e das práticas comerciais; que é necessário, por conseguinte, reformular o conjunto das suas disposições num instrumento jurídico único, a fim de assegurar a sua clareza e correcta aplicação; que é, portanto, conveniente substituir os Regulamentos (CEE) n.º 103/76 e (CEE) n.º 104/76;
 
 Considerando que as normas comuns de comercialização dos produtos da pesca têm por objectivo, principalmente, melhorar a qualidade dos produtos e facilitar o seu escoamento, tanto em benefício dos produtores como dos consumidores; que, tratando-se de produtos não transformados, comercializados no estado fresco ou refrigerado, a qualidade é, em grande parte, determinada pelo grau de frescura, cuja apreciação é feita com base em critérios objectivos através de um exame organoléptico; que a homogeneidade dos lotes de produtos da pesca, no referente à frescura, implica que os lotes só incluam produtos da mesma espécie, que só podem ser provenientes do mesmo pesqueiro e do mesmo navio;
 
@@ -27,5 +27,3 @@ Considerando que, dadas as práticas existentes na maioria dos Estados-membros, 
 Considerando que, para efeitos de informação mútua, é conveniente que cada Estado-membro comunique aos outros Estados-membros e à Comissão uma lista dos nomes e endereços dos peritos e organizações profissionais em causa,
 
 ADOPTOU O PRESENTE REGULAMENTO:
-
-A. Disposições gerais
