@@ -1,6 +1,8 @@
 ###### Artigo 9.º
 
-Cada uma das classes académicas é constituída por 30 sócios efectivos ou de número e por 60 sócios correspondentes, distribuídos pelas secções, nos termos, respectivamente, dos artigos 28.º e 29.º, e ainda por sócios correspondentes estrangeiros, até ao limite de 60, não sendo o seu número limitado por secção.
+Cada uma das classes académicas é constituída pelo número de sócios efectivos (ou de número) e de sócios correspondentes, distribuídos pelas secções, nos termos, respectivamente, dos artigos 10.º, 28.º e 29.º, e ainda por sócios correspondentes estrangeiros, até ao limite de 70, não sendo o seu número limitado por secção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/2005 - Diário da República n.º 107/2005, Série I-A de 2005-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2005-220170), em vigor a partir de 2005-06-04
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 179/96 - Diário da República n.º 222/1996, Série I-A de 1996-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1996-214974), em vigor a partir de 1996-09-29
 
