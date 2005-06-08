@@ -70,6 +70,8 @@
 
 [Artigo 28.º — Âmbito e natureza](artigo-0028.md)
 
+[Artigo 28.º-A — Avaliações de alto nível](artigo-0028-a.md)
+
 [Artigo 29.º — Factores de avaliação](artigo-0029.md)
 
 ### Capítulo V — Disposições finais
@@ -79,3 +81,5 @@
 [Artigo 31.º — Leis orgânicas](artigo-0031.md)
 
 [Artigo 32.º — Instituições militares](artigo-0032.md)
+
+[Assinatura](assinatura.md)

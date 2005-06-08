@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Factores de avaliação
 
-1 - Para as avaliações referidas no artigo anterior serão considerados, em cada domínio científico ou tecnológico, os seguintes factores:
+1 - Para as avaliações referidas no artigo 28.º serão considerados, em cada domínio científico ou tecnológico, os seguintes factores:
 
 a) Os resultados e o sucesso da actividade científica ou tecnológica desenvolvida, bem como a eficiência da instituição na obtenção desses resultados com os recursos disponíveis;
 
@@ -18,6 +18,4 @@ g) A difusão dos resultados da actividade da instituição junto dos utilizador
 
 2 - Os elementos curriculares dos investigadores só podem contribuir para a avaliação da instituição em que formalmente se integrem.
 
-3 - Em função dos resultados das avaliações periódicas das instituições ou de avaliações excepcionais poderão ser decididas correcções ao financiamento público inicialmente estabelecido.
-
-4 - Quando o processo de avaliação conduzir à conclusão que a qualidade das actividades de investigação é insuficiente, poderá ser determinada a suspensão dos financiamentos públicos que, para esse fim, estejam atribuídos.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 91/2005 - Diário da República n.º 107/2005, Série I-A de 2005-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2005-220171), em vigor a partir de 2005-06-08
