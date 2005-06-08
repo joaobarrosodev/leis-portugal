@@ -23,3 +23,5 @@
 [Artigo 10.º — Receitas e despesas](artigo-0010.md)
 
 [Artigo 11.º — Disposições finais](artigo-0011.md)
+
+[Assinatura](assinatura.md)
