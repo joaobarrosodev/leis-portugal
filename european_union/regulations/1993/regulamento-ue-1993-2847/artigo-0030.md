@@ -4,7 +4,7 @@
 
 2. Se a Comissão considerar que se verificaram irregularidades na aplicação do presente regulamento ou que as disposições e métodos de controlo em vigor não são eficazes, informará do facto o ou os Estados-membros em causa que, subsequentemente, desencadearão um inquérito administrativo no qual podem participar funcionários da Comissão.
 
-O Estado-membro ou os Estados-membros em causa informarão a Comissão da evolução e dos resultados desse inquérito e facultarão à Comissão uma cópia das conclusões do inquérito e os principais elementos utilizados na elaboração das mesmas.
+O mais tardar três meses a contar da data do pedido da Comissão, os Estados-membros em causa informarão a Comissão dos resultados do inquérito e fornecer-lhe-ão uma cópia do relatório por si elaborado. Este prazo pode ser alargado pela Comissão por um período razoável, com base num pedido devidamente justificado de um Estado-membro.
 
 Para participar nas inspecções referidas no presente número, os agentes da Comissão apresentarão um mandato escrito indicando a sua identidade e funções.
 

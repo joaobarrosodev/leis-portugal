@@ -6,10 +6,10 @@
 
 Os Estados-membros podem criar bases de dados descentralizadas, desde que estas bases e os processos de recolha e registo de dados sejam uniformizados, de modo a garantir a sua compatibilidade em todo o território do Estado-membro.
 
-3. Se um Estado-membro não puder dar imediatamente cumprimento aos requisitos referidos no nº 2 em relação à totalidade ou a parte do seu esforço de pesca, a Comissão pode, a seu pedido, conceder um período transitório não superior a três anos a contar da data de entrada em vigor do presente regulamento, de acordo com o procedimento previsto no artigo 36º
+3. Os Estados-membros adoptarão as medidas necessárias para garantir que os dados referidos no n.º 1 sejam registados na base de dados o mais rapidamente possível.
 
-4. O Estado-membro que tenha obtido essas derrogações manterá um registo não informatizado dos dados referidos no nº 1, por um período de três anos, e elaborará um plano de amostragem, aprovado pela Comissão, de modo a possibilitar uma verificação no local da exactidão desses dados. A Comissão pode efectuar verificações no local por sua própria iniciativa, para avaliar a eficácia desse plano de amostragem.
+As informações relativas aos recursos regulados a título do artigo 8.º do Regulamento (CEE) n.º 3760/92 ([^7^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0007)), registadas no diário de bordo, na declaração de desembarque, na nota de venda e na declaração de tomada a cargo, serão introduzidas na base de dados referida no n.º 2 num prazo não superior a 15 dias úteis a contar da data da recepção dessas informações pelas autoridades competentes. Se a taxa de utilização de uma quota for superior a 85 %, o prazo não deverá exceder cinco dias úteis.
 
-5. No prazo de doze meses a contar da data de entrada em vigor do presente regulamento, cada Estado-membro apresentará à Comissão um relatório onde se descreva o modo de recolha e verificação dos dados, especificando o seu grau de fiabilidade. A Comissão, em colaboração com os Estados-membros, elaborará uma síntese desses relatórios que lhes será enviada.
+5. Os Estados-membros adoptarão as medidas necessárias para facilitar a recolha de dados, a sua validação e as verificações cruzadas. A Comissão deverá ter acesso remoto a cópias dos ficheiros onde constem as informações relevantes, após apresentação de um pedido específico.
 
 6. As normas de aplicação do presente artigo serão adoptadas de acordo com o procedimento previsto no artigo 36º

@@ -1,9 +1,9 @@
-###### Artigo 36º
+###### Artigo 36.º
 
-Sempre que se deva seguir o procedimento previsto no presente artigo, o Comité de gestão das pescas e da agricultura, instituído no Regulamento (CEE) nº 3760/92, adiante designado « comité », será chamado a pronunciar-se pelo seu presidente, por sua própria iniciativa ou a pedido do representante de um Estado-membro.
+1. A Comissão é assistida pelo Comité de Gestão das Pescas e da Aquicultura, instituído pelo artigo 17.º do Regulamento (CEE) n.º 3760/92.
 
-O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado CEE para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE ([^17^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0016)).
 
-A Comissão adoptará medidas que são imediatamente aplicáveis. Todavia, se não forem conformes com o parecer emitido pelo comité, essas medidas serão imediatamente comunicadas pela Comissão ao Conselho. Nesse caso, a Comissão pode diferir, por um período de um mês, no máximo, a contar da data dessa comunicação, a aplicação das medidas que aprovou.
+O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de um mês.
 
-O Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto no parágrafo anterior.
+3. O comité aprovará o seu regulamento interno.

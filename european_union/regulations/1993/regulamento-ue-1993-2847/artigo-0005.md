@@ -1,19 +1,11 @@
-###### Artigo 5º
+###### Artigo 5.º
 
-Podem ser adoptadas, de acordo com o procedimento previsto no artigo 36º, normas de aplicação dos artigos 2º, 3º e 4º, nomeadamente, no que se refere:
+As regras de execução do presente título serão adoptadas, sempre que necessário e sem prejuízo das competências nacionais, de acordo com o procedimento previsto no artigo 36.º, especialmente em relação:
 
-a) À identificação dos inspectores oficialmente designados e dos navios de inspecção ou outros meios de inspecção similares que possam ser utilizados por um Estado-membro;
+a) À identificação dos inspectores oficialmente designados, bem como dos navios, das aeronaves e de quaisquer outros meios de inspecção que possam ser utilizados por um Estado-membro;
 
-b) Ao procedimento a seguir pelos inspectores e capitães dos navios de pesca quando um inspector pretenda efectuar uma visita a bordo;
+b) Ao processo de inspecção e de vigilância das actividades do sector das pescas;
 
-c) Ao procedimento a seguir pelos inspectores quando, a bordo de um navio de pesca, procederem à inspecção deste, das suas artes ou das suas capturas;
+c) À marcação e identificação dos navios de pesca e das suas artes;
 
-d) Ao relatório que os inspectores devem elaborar após visita a bordo;
-
-e) À marcação e identificação dos navios de pesca e das suas artes;
-
-f) À certificação das características dos navios de pesca relativas ao exercício das actividades de pesca;
-
-g) Ao registo dos dados relativos à localização dos navios de pesca e à transmissão desses dados aos Estados-membros e à Comissão;
-
-h) Ao sistema de comunicação das deslocações e dos produtos da pesca mantidos a bordo, aplicável aos navios que arvorem pavilhão de um país terceiro.
+d) À certificação das características dos navios de pescas que estão relacionadas com o exercício de actividades de pesca.

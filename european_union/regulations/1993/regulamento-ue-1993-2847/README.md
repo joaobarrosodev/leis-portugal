@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-10-20 | Regulamento (CEE) nº 2847/93 do Conselho, de 12 de Outubro de 1993 |
+| 2005-06-10 | Regulamento (CE) n o 2870/95 e mais 9 atos |

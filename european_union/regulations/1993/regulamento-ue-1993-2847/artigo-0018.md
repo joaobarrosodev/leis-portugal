@@ -7,3 +7,5 @@
 As capturas efectuadas no alto mar serão notificadas por referência à menor zona estatística definida pela convenção internacional que regula o local da captura, e por espécie ou grupo de espécies, em relação a todas as unidades populacionais da zona de pesca em causa.
 
 3. Antes de 1 de Outubro de cada ano, a Comissão, porá à disposição dos Estados-membros, as informações que receber nos termos do presente artigo.
+
+4. As regras de execução do presente artigo serão adoptadas de acordo com o procedimento previsto no artigo 36.º

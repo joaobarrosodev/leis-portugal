@@ -1,18 +1,18 @@
-**Regulamento (CEE) nº 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à política comum das pescas** *Jornal Oficial nº L 261 de 20/10/1993 p. 0001 - 0016 Edição especial finlandesa: Capítulo 4 Fascículo 5 p. 0118 Edição especial sueca: Capítulo 4 Fascículo 5 p. 0118*
+de 12 de Outubro de 1993
 
-REGULAMENTO (CEE) Nº 2847/93 DO CONSELHO de 12 de Outubro de 1993 que institui um regime de controlo aplicável à política comum das pescas
+que institui um regime de controlo aplicável à política comum das pescas
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0003)),
 
-Considerando que, nos termos do artigo 12º do Regulamento (CEE) nº 3760/92 do Conselho, de 20 de Dezembro de 1992, que institui um regime comunitário da pesca e da aquicultura (4), o Conselho deve instituir um regime comunitário de controlo;
+Considerando que, nos termos do artigo 12º do Regulamento (CEE) nº 3760/92 do Conselho, de 20 de Dezembro de 1992, que institui um regime comunitário da pesca e da aquicultura ([^4^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0004)), o Conselho deve instituir um regime comunitário de controlo;
 
 Considerando que o êxito da política comum das pescas pressupõe a aplicação de um regime de controlo eficaz que abranja todos os aspectos dessa política;
 
@@ -22,7 +22,7 @@ Considerando que este regime só pode proporcionar os resultados pretendidos se 
 
 Considerando que o controlo é primordialmente da responsabilidade dos Estados-membros; que a Comissão também deve providenciar para que o controlo e a prevenção das infracções sejam efectuados equitativamente pelos Estados-membros; que convém, por consequência, permitir que a Comissão cumpra a sua missão nas melhores condições possíveis, concedendo-lhe para tal os meios financeiros, jurídicos e legislativos necessários;
 
-Considerando que a experiência da aplicação do Regulamento (CEE) nº 2241/87 do Conselho, de 23 de Julho de 1987, que estabelece certas medidas de controlo em relação às actividades piscatórias (5), revelou a necessidade de reforçar o controlo da aplicação das regras de conservação dos recursos haliêuticos;
+Considerando que a experiência da aplicação do Regulamento (CEE) nº 2241/87 do Conselho, de 23 de Julho de 1987, que estabelece certas medidas de controlo em relação às actividades piscatórias ([^5^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0005)), revelou a necessidade de reforçar o controlo da aplicação das regras de conservação dos recursos haliêuticos;
 
 Considerando que o respeito das medidas de conservação e de gestão dos recursos haliêuticos implica uma maior responsabilização de todos os operadores do sector das pescas;
 
@@ -48,7 +48,7 @@ Considerando que, para assegurar o respeito pelas medidas comunitárias de conse
 
 Considerando que as restrições de capturas devem ser geridas tanto a nível dos Estados-membros como da Comunidade; que os Estados-membros deverão registar os desembarques e notificá-los à Comissão por meios informáticos; que, por conseguinte, é necessário prever excepções a esta obrigação para as pequenas quantidades desembarcadas, cuja comunicação informática constituiria um encargo administrativo e financeiro desproporcionado para as autoridades dos Estados-membros;
 
-Considerando que, para assegurar a conservação e a gestão de todos os recursos utilizados, as disposições relativas ao diário de bordo, à declaração de desembarque, à declaração de vendas, e às informações sobre transbordos e registo de capturas podem ser tornadas extensivas às unidades populacionais que não se encontram sujeitas a TACs ou a quotas;
+Considerando que, para assegurar a conservação e a gestão de todos os recursos utilizados, as disposições relativas ao diário de bordo, à declaração de desembarque, à declaração de vendas, e às informações sobre transbordos e registo de capturas podem ser tornadas extensivas às unidades propulacionais (SIC! populacionais) que não se encontram sujeitas a TACs ou a quotas;
 
 Considerando que os Estados-membros devem ser informados dos resultados das actividades dos seus navios em águas sob a jurisdição de países terceiros ou em águas internacionais; que, por conseguinte, os capitães desses navios deverão ficar sujeitos às obrigações relativas ao diário de bordo e às declarações de desembarque e de transbordo; que os dados recolhidos pelos Estados-membros deverão ser enviados à Comissão;
 
@@ -86,6 +86,6 @@ Considerando que o Regulamento (CEE) nº 2241/87 deve ser revogado, à excepçã
 
 Considerando que é necessário estabelecer um período de transição para a aplicação de determinadas disposições específicas, por forma a permitir que as autoridades competentes dos Estados-membros definam e adaptem os respectivos processos aos requisitos do novo regulamento;
 
-Considerando que o disposto em certos artigos, na medida em que diz respeito às operações de pesca no Mediterrâneo, onde a política comum das pescas ainda não foi integralmente aplicada, entrará em vigor em 1 de Janeiro de 1999,
+Considerando que o disposto em certos artigos, na medida em que diz respeito às operações de pesca no Mediterrânio (SIC! Mediterrâneo), onde a política comum das pescas ainda não foi integralmente aplicada, entrará em vigor em 1 de Janeiro de 1999,
 
 ADOPTOU O PRESENTE REGULAMENTO:

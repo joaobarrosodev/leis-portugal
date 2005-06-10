@@ -6,6 +6,6 @@
 
 3. Os Estados-membros efectuarão, com base numa amostragem, o controlo das actividades dos navios de pesca isentos dos requisitos do nº 1, de forma a assegurarem o cumprimento das regras comunitárias em vigor por esses navios.
 
-Para esse efeito, cada Estado-membro estabelecerá um plano de amostragem e comunicá-lo-á à Comissão. Os resultados do controlo serão comunicados periodicamente à Comissão.
+Para esse efeito, cada Estado-membro estabelecerá um plano de amostragem e comunicá-lo-á à Comissão. Os rsultados (SIC! resultados) do controlo serão comunicados periodicamente à Comissão.
 
 4. As normas de aplicação do presente artigo serão adoptadas de acordo com o procedimento previsto no artigo 36º
