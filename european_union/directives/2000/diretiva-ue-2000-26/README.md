@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-07-20 | Directiva 2000/26/CE do Parlamento Europeu e do Conselho, de 16 de Maio de 2000 |
+| 2005-06-11 | DIRECTIVA 2005/14/CE |
