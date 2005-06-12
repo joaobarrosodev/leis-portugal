@@ -1,7 +1,3 @@
-###### Artigo 9.º — Serviços não pedidos
+###### Artigo 9.º
 
-Sem prejuízo das disposições dos Estados-Membros relativas à renovação tácita dos contratos à distância, sempre que essas disposições a permitam, os Estados-Membros tomarão as medidas necessárias para:
-
-- proibir a prestação de serviços financeiros a um consumidor que os não tenha previamente pedido, sempre que essa prestação inclua um pedido de pagamento imediato ou diferido,
-
-- dispensar o consumidor de qualquer obrigação em caso de prestação não pedida, não constituindo consentimento a falta de resposta.
+Tendo em conta a proibição das práticas de fornecimento não solicitado estabelecida na Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno ([^12^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0015)), os Estados-Membros devem tomar as medidas necessárias para dispensar o consumidor de qualquer contraprestação em caso de fornecimento ou prestação não solicitados, não valendo como consentimento a ausência de resposta.

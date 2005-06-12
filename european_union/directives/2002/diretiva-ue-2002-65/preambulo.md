@@ -1,24 +1,18 @@
-**Directiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de Setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE** *Jornal Oficial nº L 271 de 09/10/2002 p. 0016 - 0024*
-
-Directiva 2002/65/CE do Parlamento Europeu e do Conselho
-
 de 23 de Setembro de 2002
 
 relativa à comercialização à distância de serviços financeiros prestados a consumidores e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 47.o e os seus artigos 55.o e 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 47.º e os seus artigos 55.º e 95.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) No contexto da realização dos objectivos do mercado interno importa aprovar medidas destinadas a consolidar progressivamente esse mercado, devendo estas, por outro lado, contribuir para a concretização de um elevado nível de defesa dos consumidores, nos termos dos artigos 95.o e 153.o do Tratado.
+(1) No contexto da realização dos objectivos do mercado interno importa aprovar medidas destinadas a consolidar progressivamente esse mercado, devendo estas, por outro lado, contribuir para a concretização de um elevado nível de defesa dos consumidores, nos termos dos artigos 95.º e 153.º do Tratado.
 
 (2) A comercialização à distância de serviços financeiros constitui, tanto para os consumidores como para os prestadores de serviços financeiros, uma das principais manifestações concretas da realização do mercado interno.
 
@@ -28,17 +22,17 @@ Considerando o seguinte:
 
 (5) Devido à sua natureza desmaterializada, os serviços financeiros prestam-se particularmente à venda à distância; o estabelecimento de um quadro jurídico aplicável à comercialização à distância de serviços financeiros deverá contribuir para aumentar a confiança do consumidor no recurso às novas técnicas de comercialização à distância de serviços financeiros, como o comércio electrónico.
 
-(6) A presente directiva deve ser aplicada nos termos do Tratado e do direito derivado, incluindo a Directiva 2000/31/CE(4) relativa ao comércio electrónico, sendo esta última aplicável unicamente às operações por ela abrangidas.
+(6) A presente directiva deve ser aplicada nos termos do Tratado e do direito derivado, incluindo a Directiva 2000/31/CE ([^4^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0004)) relativa ao comércio electrónico, sendo esta última aplicável unicamente às operações por ela abrangidas.
 
-(7) A presente directiva visa a realização dos objectivos enunciados supra, sem prejuízo da legislação comunitária ou nacional que regula a liberdade de prestação de serviços ou, quando aplicável, os sistemas de controlo pelo Estado-Membro de acolhimento e/ou de autorização ou de supervisão dos Estados-Membros, sempre que tal seja compatível com a legislação comunitária.
+(7) A presente directiva visa a realização dos objectivos enunciados *supra*, sem prejuízo da legislação comunitária ou nacional que regula a liberdade de prestação de serviços ou, quando aplicável, os sistemas de controlo pelo Estado-Membro de acolhimento e/ou de autorização ou de supervisão dos Estados-Membros, sempre que tal seja compatível com a legislação comunitária.
 
-(8) Além disso, a presente directiva, nomeadamente as suas disposições referentes às informações sobre qualquer cláusula contratual relativa à lei aplicável ao contrato e/ou ao tribunal competente, não prejudica a aplicação à comercialização à distância de serviços financeiros do Regulamento (CE) n.o 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial(5) e da Convenção de Roma de 1980 sobre a lei aplicável às obrigações contratuais.
+(8) Além disso, a presente directiva, nomeadamente as suas disposições referentes às informações sobre qualquer cláusula contratual relativa à lei aplicável ao contrato e/ou ao tribunal competente, não prejudica a aplicação à comercialização à distância de serviços financeiros do Regulamento (CE) n.º 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial ([^5^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0005)) e da Convenção de Roma de 1980 sobre a lei aplicável às obrigações contratuais.
 
 (9) A concretização dos objectivos do plano de acção para os serviços financeiros requer um nível mais elevado de protecção do consumidor em determinados sectores, o que implica uma maior convergência, designadamente em matéria de fundos de investimento colectivo não harmonizados, de regras de conduta aplicáveis aos serviços de investimento e de crédito ao consumo. Enquanto se aguarda a concretização dessa convergência, deverá ser mantido um elevado nível de protecção do consumidor.
 
-(10) A Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância(6), estabelece as principais disposições aplicáveis aos contratos à distância relativos a bens ou serviços celebrados entre um prestador e um consumidor. Todavia, os serviços financeiros não são abrangidos por essa directiva.
+(10) A Directiva 97/7/CE do Parlamento Europeu e do Conselho, de 20 de Maio de 1997, relativa à protecção dos consumidores em matéria de contratos à distância ([^6^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0006)), estabelece as principais disposições aplicáveis aos contratos à distância relativos a bens ou serviços celebrados entre um prestador e um consumidor. Todavia, os serviços financeiros não são abrangidos por essa directiva.
 
-(11) No âmbito da análise efectuada para determinar a necessidade de medidas específicas no domínio dos serviços financeiros, a Comissão convidou todas as partes interessadas a transmitirem-lhe as suas observações, nomeadamente por ocasião da elaboração do seu livro verde intitulado "Serviços financeiros: dar reposta às expectativas dos consumidores". Na sequência das consultas feitas neste contexto, concluiu-se pela necessidade de reforçar a protecção do consumidor neste domínio. A Comissão decidiu, por isso, apresentar uma proposta específica relativa à comercialização à distância dos serviços financeiros.
+(11) No âmbito da análise efectuada para determinar a necessidade de medidas específicas no domínio dos serviços financeiros, a Comissão convidou todas as partes interessadas a transmitirem-lhe as suas observações, nomeadamente por ocasião da elaboração do seu livro verde intitulado «Serviços financeiros: dar reposta às expectativas dos consumidores». Na sequência das consultas feitas neste contexto, concluiu-se pela necessidade de reforçar a protecção do consumidor neste domínio. A Comissão decidiu, por isso, apresentar uma proposta específica relativa à comercialização à distância dos serviços financeiros.
 
 (12) A adopção pelos Estados-Membros de disposições de protecção dos consumidores contraditórias ou diferentes em matéria de comercialização à distância de serviços financeiros prestados a consumidores teria uma incidência negativa no funcionamento do mercado interno e na concorrência entre as empresas nesse mesmo mercado. Por conseguinte, é necessário introduzir regras comuns ao nível comunitário neste domínio, sem prejudicar a protecção geral do consumidor nos Estados-Membros.
 
@@ -50,7 +44,7 @@ Considerando o seguinte:
 
 (16) Um mesmo contrato que abranja operações sucessivas ou distintas da mesma natureza, de execução continuada pode ser objecto de qualificações jurídicas diferentes nos diversos Estados-Membros. No entanto, a presente directiva deverá ser aplicada de igual modo em todos os Estados-Membros. Para o efeito, deve considerar-se que a presente directiva se aplica à primeira de uma série de operações sucessivas ou da mesma natureza, de execução continuada e que podem ser consideradas como formando um todo, independentemente de esta operação ou esta série de operações ser objecto de um contrato único ou de contratos distintos sucessivos.
 
-(17) Por "acordo inicial de serviço" entende-se, por exemplo, a abertura de uma conta bancária, a aquisição de um cartão de crédito, a celebração de um contrato de gestão de carteira; por "operações" entende-se, por exemplo, o depósito de dinheiro numa conta bancária ou o levantamento de dinheiro de uma conta bancária, pagamentos efectuados por cartão de crédito, transacções realizadas no âmbito de um contrato de gestão de carteira. O aditamento de novos elementos a um acordo inicial de serviço, como a possibilidade de usar um instrumento de pagamento electrónico juntamente com a conta bancária existente, não constitui "uma operação", mas sim um contrato adicional a que se aplica a presente directiva. A subscrição de novas unidades de participação do mesmo fundo de investimento colectivo é considerada uma das "operações sucessivas da mesma natureza".
+(17) Por «acordo inicial de serviço» entende-se, por exemplo, a abertura de uma conta bancária, a aquisição de um cartão de crédito, a celebração de um contrato de gestão de carteira; por «operações» entende-se, por exemplo, o depósito de dinheiro numa conta bancária ou o levantamento de dinheiro de uma conta bancária, pagamentos efectuados por cartão de crédito, transacções realizadas no âmbito de um contrato de gestão de carteira. O aditamento de novos elementos a um acordo inicial de serviço, como a possibilidade de usar um instrumento de pagamento electrónico juntamente com a conta bancária existente, não constitui «uma operação», mas sim um contrato adicional a que se aplica a presente directiva. A subscrição de novas unidades de participação do mesmo fundo de investimento colectivo é considerada uma das «operações sucessivas da mesma natureza».
 
 (18) Ao fazer referência a um sistema de prestação de serviços organizado pelo prestador de serviços financeiros, a presente directiva pretende excluir do seu âmbito de aplicação as prestações de serviços efectuadas numa base estritamente ocasional e fora de uma estrutura comercial cuja finalidade seja celebrar contratos à distância.
 
@@ -82,8 +76,8 @@ Considerando o seguinte:
 
 (32) A Comunidade e os Estados-Membros assumiram compromissos no âmbito do Acordo Geral sobre o Comércio de Serviços (GATS), da OMC, relativamente à possibilidade de os consumidores comprarem no estrangeiro serviços bancários e serviços de investimento. O GATS permite aos Estados-Membros adoptarem medidas por razões prudenciais, incluindo medidas de protecção dos investidores, dos depositantes, dos segurados ou das pessoas a quem um prestador de serviços financeiros preste um serviço desse tipo. Essas medidas não devem impor restrições superiores às necessárias à garantia da protecção dos consumidores.
 
-(33) Tendo em vista a adopção da presente directiva, deve-se adaptar o âmbito de aplicação da Directiva 97/7/CE e da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores(7), bem como o âmbito de aplicação do prazo de anulação previsto na segunda Directiva 90/619/CE do Conselho, de 8 de Novembro de 1990, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo de vida, que fixa as disposições destinadas a facilitar o exercício efectivo da livre prestação de serviços(8).
+(33) Tendo em vista a adopção da presente directiva, deve-se adaptar o âmbito de aplicação da Directiva 97/7/CE e da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^7^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0007)), bem como o âmbito de aplicação do prazo de anulação previsto na segunda Directiva 90/619/CE do Conselho, de 8 de Novembro de 1990, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo de vida, que fixa as disposições destinadas a facilitar o exercício efectivo da livre prestação de serviços ([^8^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0008)).
 
-(34) Como o objectivo da presente directiva, ou seja o estabelecimento de regras comuns em matéria de comercialização à distância de serviços financeiros prestados a consumidores, não pode ser suficientemente realizado pelos Estados-Membros, podendo, por conseguinte, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas, segundo o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. De acordo com o princípio da proporcionalidade, mencionado no referido artigo, a presente directiva limita-se ao mínimo necessário para alcançar esse objectivo,
+(34) Como o objectivo da presente directiva, ou seja o estabelecimento de regras comuns em matéria de comercialização à distância de serviços financeiros prestados a consumidores, não pode ser suficientemente realizado pelos Estados-Membros, podendo, por conseguinte, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas, segundo o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. De acordo com o princípio da proporcionalidade, mencionado no referido artigo, a presente directiva limita-se ao mínimo necessário para alcançar esse objectivo,
 
 ADOPTARAM A PRESENTE DIRECTIVA:

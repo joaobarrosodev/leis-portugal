@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Directiva 98/27/CE
 
-No anexo da Directiva 98/27/CE é aditado o seguinte ponto: "11. Directiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de Setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores, e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE(14)."
+No anexo da Directiva 98/27/CE é aditado o seguinte ponto:
+
+«11. Directiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de Setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores, e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE ([^15^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0014)).
