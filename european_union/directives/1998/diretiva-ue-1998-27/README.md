@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-06-11 | Directiva 98/27/CE do Parlamento Europeu e do Conselho de 19 de Maio de 1998 |
+| 2005-06-12 | DIRECTIVA 1999/44/CE e mais 3 atos |

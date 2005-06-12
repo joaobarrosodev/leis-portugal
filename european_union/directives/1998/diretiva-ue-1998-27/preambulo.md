@@ -1,16 +1,16 @@
-**Directiva 98/27/CE do Parlamento Europeu e do Conselho de 19 de Maio de 1998 relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores** *Jornal Oficial nº L 166 de 11/06/1998 p. 0051 - 0055*
+de 19 de Maio de 1998
 
-DIRECTIVA 98/27/CE DO PARLAMENTO EUROPEU E DO CONSELHO de 19 de Maio de 1998 relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores
+relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 100º-A,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 100.º-A,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189º-B do Tratado (3),
+Deliberando nos termos do artigo 189.º-B do Tratado ([^3^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0003)),
 
 (1) Considerando que certas directivas, referidas na lista anexa à presente directiva, estabelecem normas de protecção dos interesses dos consumidores;
 
@@ -26,7 +26,7 @@ Deliberando nos termos do artigo 189º-B do Tratado (3),
 
 (7) Considerando que o objectivo da acção prevista só pode ser alcançado pela Comunidade; que, por conseguinte, incumbe à Comunidade agir;
 
-(8) Considerando que o artigo 3ºB, terceiro parágrafo, do Tratado, estipula que a Comunidade não deve exceder o necessário para atingir os objectivos do Tratado; que, segundo esse artigo, se devem ter tanto quanto possível em conta as especificidades das ordens jurídicas internas, deixando aos Estados-membros a possibilidade de escolherem entre diferentes opções de efeitos equivalentes; que os tribunais ou as autoridades administrativas competentes para conhecer os processos referidos no artigo 2º da presente directiva deveriam ter o direito de analisar os efeitos de decisões anteriores;
+(8) Considerando que o artigo 3.ºB, terceiro parágrafo, do Tratado, estipula que a Comunidade não deve exceder o necessário para atingir os objectivos do Tratado; que, segundo esse artigo, se devem ter tanto quanto possível em conta as especificidades das ordens jurídicas internas, deixando aos Estados-membros a possibilidade de escolherem entre diferentes opções de efeitos equivalentes; que os tribunais ou as autoridades administrativas competentes para conhecer os processos referidos no artigo 2.º da presente directiva deveriam ter o direito de analisar os efeitos de decisões anteriores;
 
 (9) Considerando que uma dessas opções deverá consistir na possibilidade de prever que um ou mais organismos públicos independentes, especialmente responsáveis pela protecção dos interesses colectivos dos consumidores, exerçam os direitos de acção previstos na presente directiva; que outra opção deverá consistir na possibilidade de exercício desses direitos por organizações cujo objecto consista na protecção dos interesses colectivos dos consumidores, segundo os critérios definidos na legislação nacional;
 
@@ -34,7 +34,7 @@ Deliberando nos termos do artigo 189º-B do Tratado (3),
 
 (11) Considerando que, para efeitos de infracções intracomunitárias, o princípio do reconhecimento mútuo é aplicável a estes organismos e/ou organizações; que os Estados-membros comunicarão à Comissão, a pedido das respectivas entidades nacionais, o nome e objecto das respectivas entidades nacionais com capacidade para intentar acções no seu próprio país, nos termos da presente directiva;
 
-(12) Considerando que incumbe à Comissão assegurar a publicação de uma lista dessas entidades no Jornal Oficial das Comunidades Europeias; que, enquanto não for publicada nenhuma declaração em contrário, se presume que uma entidade habilitada tem capacidade jurídica se o seu nome estiver incluído nessa lista;
+(12) Considerando que incumbe à Comissão assegurar a publicação de uma lista dessas entidades no *Jornal Oficial das Comunidades Europeias*; que, enquanto não for publicada nenhuma declaração em contrário, se presume que uma entidade habilitada tem capacidade jurídica se o seu nome estiver incluído nessa lista;
 
 (13) Considerando que os Estados-membros deverão poder exigir uma consulta prévia pela parte que pretenda mover a acção inibitória, a fim de permitir à parte requerida fazer cessar a violação em litígio; que os Estados-membros deverão ter a possibilidade de exigir que essa consulta prévia seja realizada em conjunto com o organismo público independente designado por esses Estados-membros;
 
