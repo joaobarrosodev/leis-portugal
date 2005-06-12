@@ -66,22 +66,28 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+## ANEXO
+
+[Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º (^10^)](anexo/lista-das-directivas-e-regulamentos-referidos-na-alinea-a-do.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc1-L_2004364PT.01000101-E0001) [JO C 108 de 30.4.2004, p. 86](http://publications.europa.eu/resource/oj/JOC_2004_108_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0001)) JO C 108 de 30.4.2004, p. 86.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc2-L_2004364PT.01000101-E0002) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Outubro de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Outubro de 2004.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc3-L_2004364PT.01000101-E0003) [JO C 224 de 1.8.1996, p. 3](http://publications.europa.eu/resource/oj/JOC_1996_224_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0003)) JO C 224 de 1.8.1996, p. 3.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc4-L_2004364PT.01000101-E0004) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0004)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc5-L_2004364PT.01000101-E0005) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0005)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc6-L_2004364PT.01000101-E0006) [JO L 5 de 9.1.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC). Decisão alterada dada pela Decisão n.º 786/2004/CE ([JO L 138 de 30.4.2004, p. 7](http://publications.europa.eu/resource/oj/JOL_2004_138_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0006)) JO L 5 de 9.1.2004, p. 1. Decisão alterada dada pela Decisão n.º 786/2004/CE (JO L 138 de 30.4.2004, p. 7).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc7-L_2004364PT.01000101-E0007) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc8-L_2004364PT.01000101-E0008) [JO C 364 de 18.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOC_2000_364_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0008)) JO C 364 de 18.12.2000, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/5e35d0a4-5bbe-44f2-946e-7fd441d23919.0017.03/DOC_1#ntc9-L_2004364PT.01000101-E0009) [JO L 166 de 11.6.1998, p. 51](http://publications.europa.eu/resource/oj/JOL_1998_166_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE ([JO L 271 de 9.10.2002, p. 16](http://publications.europa.eu/resource/oj/JOL_2002_271_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0009)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE (JO L 271 de 9.10.2002, p. 16).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/edaa04f6-ab13-4e76-bef8-060307b6ed0c.0016.03/DOC_1#src.E0010)) As directivas citadas nos pontos 1, 6, 8 e 13 contêm disposições específicas.

@@ -6,7 +6,7 @@
 
 a) Tiver sido já instaurado um processo judicial ou proferida sentença transitada em julgado relativamente às mesmas infracções intracomunitárias e contra os mesmos vendedores ou fornecedores pelas autoridades judiciais do Estado-Membro da autoridade requerida ou da autoridade requerente;
 
-b) Em sua opinião, na sequência de uma investigação adequada pela autoridade requerida, se constatar que não foi cometida qualquer infracção intracomunitária; ou
+b) Em sua opinião, na sequência de uma investigação adequada pela autoridade requerida, se constatar que não foi cometida qualquer infracção intracomunitária;
 
 c) Em sua opinião, a autoridade requerente não tiver fornecido informações suficientes nos termos do n.º 1 do artigo 12.º, excepto no caso de a autoridade requerida já ter recusado dar seguimento a um pedido nos termos da alínea c) do n.º 3 relativamente à mesma infracção intracomunitária.
 
@@ -14,7 +14,7 @@ c) Em sua opinião, a autoridade requerente não tiver fornecido informações s
 
 a) Em sua opinião, na sequência de uma consulta à autoridade requerente, a informação requerida não for necessária à autoridade requerente para apurar se foi cometida, ou se existe uma suspeita razoável de que possa ser cometida, uma infracção intracomunitária;
 
-b) A autoridade requerente não concordar com o facto de a informação estar sujeita às disposições de confidencialidade e de sigilo profissional previstas no n.º 3 do artigo 13.º; ou
+b) A autoridade requerente não concordar com o facto de a informação estar sujeita às disposições de confidencialidade e de sigilo profissional previstas no n.º 3 do artigo 13.º;
 
 c) Já tiver sido iniciada uma investigação criminal ou uma acção judicial ou proferida sentença transitada em julgado relativamente às mesmas infracções intracomunitárias e contra os mesmos vendedores ou fornecedores pelas autoridades judiciais do Estado-Membro da autoridade requerida ou da autoridade requerente.
 
