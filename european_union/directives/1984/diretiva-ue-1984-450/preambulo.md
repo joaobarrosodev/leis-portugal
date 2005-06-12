@@ -1,18 +1,16 @@
-**Directiva 84/450/CEE do Conselho, de 10 de Setembro de 1984, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de publicidade enganosa** *Jornal Oficial nº L 250 de 19/09/1984 p. 0017 - 0020 Edição especial finlandesa: Capítulo 15 Fascículo 4 p. 0211 Edição especial espanhola: Capítulo 15 Fascículo 5 p. 0055 Edição especial sueca: Capítulo 15 Fascículo 4 p. 0211 Edição especial portuguesa: Capítulo 15 Fascículo 5 p. 0055*
+de 10 de Setembro de 1984
 
-DIRECTIVA DO CONSELHO de 10 de Setembro de 1984 relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros em matéria de publicidade enganosa
-
-(84/450/CEE)
+relativa à publicidade enganosa e comparativa
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100o,
+tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.º,
 
-tendo em conta a proposta da Comissão (1),
+tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7b62740f-572d-423a-8a9b-951e3fe8ae4b.0017.03/DOC_1#E0001)),
 
-tendo em conta o parecer do Parlamento Europeu (2),
+tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/7b62740f-572d-423a-8a9b-951e3fe8ae4b.0017.03/DOC_1#E0002)),
 
-tendo em conta o parecer do Comité Económico e Social (3),
+tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/7b62740f-572d-423a-8a9b-951e3fe8ae4b.0017.03/DOC_1#E0003)),
 
 considerando que existem disparidades entre as legislações actualmente em vigor nos Estados-membros em matéria de publicidade enganosa; que a publicidade transpõe as fronteiras dos Estados-membros e que tem, consequentemente, uma incidência directa sobre o estabelecimento e o funcionamento do mercado comum;
 

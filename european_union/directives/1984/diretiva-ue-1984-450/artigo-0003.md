@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3.º
 
 Para determinar se uma publicidade é enganosa, devem ter-se em conta todos os seus elementos e, nomeadamente, todas as indicações que digam respeito:
 

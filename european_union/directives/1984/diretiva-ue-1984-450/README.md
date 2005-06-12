@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-09-19 | Directiva 84/450/CEE do Conselho, de 10 de Setembro de 1984 |
+| 2005-06-12 | DIRECTIVA 97/55/CE e mais 1 ato |
