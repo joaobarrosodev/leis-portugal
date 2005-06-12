@@ -1,7 +1,3 @@
-###### Artigo 9º — Fornecimento ou prestação não solicitados
+###### Artigo 9.º — Fornecimento não solicitado
 
-Os Estados-membros devem tomar as medidas necessárias para:
-
-- proibir o fornecimento de bens ou a prestação de serviços ao consumidor sem que este os tenha previamente encomendado, sempre que esse fornecimento ou prestação incluírem um pedido de pagamento,
-
-- dispensar o consumidor de qualquer contraprestação em caso de fornecimento ou prestação não encomendados, a ausência de resposta não valendo consentimento.
+Tendo em conta a proibição das práticas de fornecimento não solicitado estabelecida na Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno ([^12^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#E0019)), os Estados-Membros devem tomar as medidas necessárias para dispensar o consumidor de qualquer contraprestação em caso de fornecimento ou prestação não solicitados, não valendo como consentimento a ausência de resposta.
