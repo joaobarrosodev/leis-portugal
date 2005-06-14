@@ -20,40 +20,108 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
-## ANEXO I — PRODUÇÃO DE RESÍDUOS
+## ANEXO I
 
-[SECÇÃO 1 — Âmbito](anexo-i/seccao-1.md)
+### PRODUÇÃO DE RESÍDUOS
 
-[SECÇÃO 2 — Categorias de resíduos](anexo-i/seccao-2.md)
+### SECÇÃO 1
 
-[SECÇÃO 3 — Características](anexo-i/seccao-3.md)
+[Âmbito](anexo-i/ambito.md)
 
-[SECÇÃO 4 — Unidade de referência](anexo-i/seccao-4.md)
+### SECÇÃO 2
 
-[SECÇÃO 5 — Primeiro ano de referência e periodicidade](anexo-i/seccao-5.md)
+[Categorias de resíduos](anexo-i/categorias-de-residuos.md)
 
-[SECÇÃO 6 — Transmissão de resultados ao Eurostat](anexo-i/seccao-6.md)
+### SECÇÃO 3
 
-[SECÇÃO 7 — Relatório sobre a cobertura e a qualidade das estatísticas](anexo-i/seccao-7.md)
+[Características](anexo-i/caracteristicas.md)
 
-[SECÇÃO 8 — Apresentação dos resultados](anexo-i/seccao-8.md)
+### SECÇÃO 4
 
-## ANEXO II — VALORIZAÇÃO E ELIMINAÇÃO DE RESÍDUOS
+[Unidade de referência](anexo-i/unidade-de-referencia.md)
 
-[SECÇÃO 1 — Âmbito](anexo-ii/seccao-1.md)
+### SECÇÃO 5
 
-[SECÇÃO 2 — Categorias de resíduos](anexo-ii/seccao-2.md)
+[Primeiro ano de referência e periodicidade](anexo-i/primeiro-ano-de-referencia-e-periodicidade.md)
 
-[SECÇÃO 3 — Características](anexo-ii/seccao-3.md)
+### SECÇÃO 6
 
-[SECÇÃO 4 — Unidade de referência](anexo-ii/seccao-4.md)
+[Transmissão de resultados ao Eurostat](anexo-i/transmissao-de-resultados-ao-eurostat.md)
 
-[SECÇÃO 5 — Primeiro ano de referência e periodicidade](anexo-ii/seccao-5.md)
+### SECÇÃO 7
 
-[SECÇÃO 6 — Transmissão de resultados ao Eurostat](anexo-ii/seccao-6.md)
+[Relatório sobre a cobertura e a qualidade das estatísticas](anexo-i/relatorio-sobre-a-cobertura-e-a-qualidade-das-estatisticas.md)
 
-[SECÇÃO 7 — Relatório sobre a cobertura e a qualidade das estatísticas](anexo-ii/seccao-7.md)
+### SECÇÃO 8
 
-[SECÇÃO 8 — Apresentação dos resultados](anexo-ii/seccao-8.md)
+[Apresentação dos resultados](anexo-i/apresentacao-dos-resultados.md)
 
-[ANEXO III — NOMENCLATURA ESTATÍSTICA DOS RESÍDUOS](anexo-iii/anexo.md)
+## ANEXO II
+
+### VALORIZAÇÃO E ELIMINAÇÃO DE RESÍDUOS
+
+### SECÇÃO 1
+
+[Âmbito](anexo-ii/ambito.md)
+
+### SECÇÃO 2
+
+[Categorias de resíduos](anexo-ii/categorias-de-residuos.md)
+
+### SECÇÃO 3
+
+[Características](anexo-ii/caracteristicas.md)
+
+### SECÇÃO 4
+
+[Unidade de referência](anexo-ii/unidade-de-referencia.md)
+
+### SECÇÃO 5
+
+[Primeiro ano de referência e periodicidade](anexo-ii/primeiro-ano-de-referencia-e-periodicidade.md)
+
+### SECÇÃO 6
+
+[Transmissão de resultados ao Eurostat](anexo-ii/transmissao-de-resultados-ao-eurostat.md)
+
+### SECÇÃO 7
+
+[Relatório sobre a cobertura e a qualidade das estatísticas](anexo-ii/relatorio-sobre-a-cobertura-e-a-qualidade-das-estatisticas.md)
+
+### SECÇÃO 8
+
+[Apresentação dos resultados](anexo-ii/apresentacao-dos-resultados.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0001)) JO C 87 de 29.3.1999, p. 22, JO C 180 E de 26.6.2001, p. 202 e proposta alterada de 10 de Dezembro de 2001 (ainda não publicada no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0002)) JO C 329 de 17.11.1999, p. 17.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 4 de Setembro de 2001 (JO C 72 E de 21.3.2002, p. 32), posição comum do Conselho de 15 de Abril de 2002 (JO C 45 E de 18.6.2002, p. 85) e decisão do Parlamento Europeu de 4 de Julho de 2002. Decisão do Conselho de 14 de Novembro de 2002.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0004)) JO L 52 de 22.2.1997, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0005)) JO L 293 de 24.10.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 29/2002 da Comissão (JO L 6 de 10.1.2002, p. 3).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0007)) (JO L 30 de 6.2.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2557/2001 da Comissão (JO L 349 de 31.12.2001, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0008)) JO L 226 de 6.9.2000, p. 3. Decisão com a última redacção que lhe foi dada pela Decisão 2001/573/CE do Conselho (JO L 203 de 28.7.2001, p. 18).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0009)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE da Comissão (JO L 135 de 6.6.1996, p. 32).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0010)) JO L 365 de 31.12.1994, p. 10.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0011)) JO L 377 de 31.12.1991, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 94/31/CE (JO L 168 de 2.7.1994, p. 28).
+
+> ([^12^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0012)) JO L 332 de 28.12.2000, p. 91.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0013)) JO L 182 de 16.7.1999, p. 1.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0014)) JO L 181 de 28.6.1989, p. 47.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#src.E0015)) JO L 76 de 30.3.1993, p. 1. Regulamento alterado pelo Acto de Adesão de 1994.

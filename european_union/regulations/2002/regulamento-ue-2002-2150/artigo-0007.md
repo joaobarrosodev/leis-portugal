@@ -1,10 +1,10 @@
 ###### Artigo 7.º — Procedimento do comité
 
-1. A Comissão será assistida pelo Comité do Programa Estatístico, criado pela Decisão 89/382/CEE, Euratom do Conselho(14).
+1. A Comissão será assistida pelo Comité do Programa Estatístico, criado pela Decisão 89/382/CEE, Euratom do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c964cda0-bd39-4483-a983-98b686da38ea.0016.03/DOC_1#E0014)).
 
-2. Sempre que se faça referência ao presente número, será aplicável o artigo 5.o da Decisão 1999/468/CE, tendo em conta o disposto no artigo 8.o da mesma.
+2. Sempre que se faça referência ao presente número, será aplicável o artigo 5.º da Decisão 1999/468/CE, tendo em conta o disposto no artigo 8.º da mesma.
 
-O prazo previsto no n.o 6 do artigo 5.o da Decisão 1999/468/CE do Conselho é de três meses.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE do Conselho é de três meses.
 
 3. O comité aprova o seu regulamento interno.
 

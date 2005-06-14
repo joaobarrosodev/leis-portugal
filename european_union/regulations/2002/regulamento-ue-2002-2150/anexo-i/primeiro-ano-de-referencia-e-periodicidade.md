@@ -1,4 +1,4 @@
-#### SECÇÃO 5 — Primeiro ano de referência e periodicidade
+### Primeiro ano de referência e periodicidade
 
 1. O primeiro ano de referência é o segundo ano civil a contar da entrada em vigor do presente regulamento.
 

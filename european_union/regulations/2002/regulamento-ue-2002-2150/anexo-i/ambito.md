@@ -1,4 +1,4 @@
-#### SECÇÃO 1 — Âmbito
+### Âmbito
 
 Serão compiladas estatísticas relativas a todas as actividades classificadas nas secções A a Q, da NACE Rev. 1. Estas secções abrangem todas as actividades económicas.
 
