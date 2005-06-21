@@ -1,0 +1,15 @@
+###### Artigo 28.º — Divisão de Sensibilização e Informação Pública
+
+Compete à Divisão de Sensibilização e Informação Pública (DSIP):
+
+a) Promover e incentivar acções de divulgação sobre protecção civil junto da população com vista à adopção de medidas de autoprotecção e orientar e prestar apoio técnico aos centros distritais de operações de socorro na execução daquelas acções;
+
+b) Estudar e propor os programas das matérias de protecção civil a incluir nos programas oficiais dos vários graus de ensino;
+
+c) Elaborar os textos necessários ao exercício das competências referidas nas alíneas anteriores;
+
+d) Incentivar e apoiar o ensino das matérias de protecção civil ao pessoal das autarquias;
+
+e) Fomentar a aquisição dos adequados conhecimentos de protecção civil pelo pessoal dos serviços e instituições públicas e privadas;
+
+f) Promover a realização periódica de seminários, conferências e reuniões temáticas relacionados com a informação das populações.
