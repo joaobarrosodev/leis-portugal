@@ -1,0 +1,19 @@
+###### Artigo 11.º — Outras características relativas a dimensões
+
+1 - Nos conjuntos veículo a motor-reboque, com excepção dos formados por veículos a motor das categorias europeias M(índice 1) ou N(índice 1) ou tractores agrícolas, ou que incluam reboques das categorias europeias O(índice 1) ou O(índice 2), a distância entre o eixo da retaguarda do veículo a motor e o eixo da frente do reboque não deve ser inferior a 3 m.
+
+2 - As caixas dos veículos a motor e seus reboques não podem prejudicar as suas condições de equilíbrio e estabilidade e:
+
+a) Nos automóveis pesados, a linha vertical que passa pelo centro de gravidade resultante da caixa, carga e passageiros deve estar situada à frente do eixo da retaguarda e a uma distância deste não inferior a 5% da distância entre eixos;
+
+b) Nos automóveis ligeiros, basta que a linha referida na alínea anterior não fique situada atrás do eixo da retaguarda.
+
+3 - As caixas dos automóveis de mercadorias e dos pesados de passageiros só podem prolongar-se além do eixo da retaguarda até uma distância igual a dois terços da distância entre eixos, podendo, nos automóveis equipados com caixas especiais e mediante autorização da Direcção-Geral de Viação, o mesmo limite ser excedido, sem prejuízo do disposto no número anterior.
+
+4 - Nos automóveis equipados com caixas especiais, nenhuma parte do veículo pode passar além de um plano vertical paralelo à face lateral do mesmo e distando desta 1200 mm quando o veículo descreve uma curva com o ângulo de viragem máximo das rodas directrizes.
+
+5 - Por despacho do director-geral de Viação são fixados os valores máximos que as caixas podem exceder relativamente à largura dos rodados mais largos.
+
+6 - Todos os acessórios móveis devem ser fixados de forma a evitar que, em caso de oscilação, passem além do contorno envolvente dos veículos.
+
+7 - Os cubos das rodas e as lanternas dos veículos de tracção animal podem sobressair até ao limite de 200 mm sobre cada uma das faces laterais.

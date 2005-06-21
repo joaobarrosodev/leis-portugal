@@ -1,0 +1,7 @@
+###### Artigo 4.º — Requisitos de manobrabilidade
+
+1 - Qualquer veículo a motor ou conjunto de veículos em movimento deve poder girar dentro de uma coroa circular com um raio exterior de 12,5 m e um raio interior de 5,3 m sem que qualquer ponto extremo do veículo ou conjunto de veículos saia da referida coroa, com excepção das partes salientes em relação à largura previstas no artigo 6.º
+
+2 - Com o veículo estacionado, define-se um plano vertical tangencial ao lado do veículo que se encontra voltado para o exterior do círculo, traçando uma linha no solo, sendo, no caso de veículo articulado, as duas secções rígidas alinhadas pelo plano.
+
+3 - Quando, a partir de uma aproximação em linha recta, o veículo referido no número anterior entra na área circular descrita no n.º 1, nenhum dos seus elementos pode ultrapassar o plano vertical em mais de 0,6 m.
