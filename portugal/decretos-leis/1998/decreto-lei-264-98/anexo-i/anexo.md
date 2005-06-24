@@ -338,9 +338,21 @@ i) Formulante nos pesticidas e biocidas.
 
 15.4 - Os métodos de ensaio necessários à aplicação do disposto nos n.os 15.1 e 15.2 serão publicados após aprovação dos mesmos pela Comissão, de acordo com o disposto no artigo 2.º da Directiva n.º 2003/53/CE, de 18 de Junho.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2005-573912), em vigor a partir de 2005-03-19
+16 - Amianto:
+
+16.1 - É proibida a colocação no mercado e a utilização das substâncias constantes do n.º 18 do anexo II e dos produtos que as contenham adicionadas intencionalmente.
+
+16.2 - A utilização de produtos que contenham fibras de amianto referidas no n.º 16.1 e que já se encontrem instaladas e ou em serviço antes da data de entrada em vigor do presente diploma continua a ser autorizada até à data da sua destruição ou fim de vida útil.
+
+16.3 - Por derrogação, no que se refere ao crisótilo, o disposto no n.º 16.1 não se aplica aos diafragmas destinados a instalações de electrólise já existentes até que estes atinjam o fim da sua vida útil ou até que passem a estar disponíveis substitutos adequados que não contenham amianto, consoante a data que for anterior.
+
+16.4 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem ou rotulagem de substâncias e preparações perigosas, só será autorizada a colocação no mercado e a utilização do crisótilo e dos produtos que o contenham se eles ou a sua embalagem ostentarem um rótulo com as disposições do anexo III do presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2005-226187), em vigor a partir de 2005-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2005-573911), em vigor a partir de 2005-03-19
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2005-573912), em vigor a partir de 2005-03-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2004 - Diário da República n.º 121/2004, Série I-A de 2004-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2004-252837), produz efeitos a partir de 2004-08-15
 
