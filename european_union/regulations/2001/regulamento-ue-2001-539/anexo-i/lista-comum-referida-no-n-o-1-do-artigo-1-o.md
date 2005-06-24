@@ -1,4 +1,4 @@
-## ANEXO I — Lista comum referida no n.o 1 do artigo 1.o
+### Lista comum referida no n.º 1 do artigo 1.º
 
 1. ESTADOS
 
@@ -81,6 +81,8 @@ Domínica
 Egipto
 
 Emiratos Árabes Unidos
+
+Equador
 
 Eritreia
 
@@ -236,6 +238,8 @@ Tajiquistão
 
 Tanzânia
 
+Timor-Leste
+
 Togo
 
 Tonga
@@ -269,5 +273,3 @@ Zimbabué
 Autoridade Palestiniana
 
 Taiwan
-
-Timor-Leste
