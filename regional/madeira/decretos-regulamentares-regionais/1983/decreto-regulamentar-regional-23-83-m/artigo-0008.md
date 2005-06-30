@@ -7,3 +7,5 @@
 3 - Mediante despacho do Presidente do Governo Regional ou do secretário regional competente, sob proposta do dirigente máximo da unidade orgânica, ouvidas as comissões paritárias de avaliação, os diversos serviços e organismos da administração poderão introduzir coeficientes de ponderação, para valoração dos diferentes factores, nas fichas de notação a que se refere o n.º 1, tendo em atenção as funções efectivamente desempenhadas.
 
 4 - A ponderação de factores prevista no número anterior poderá ser diferente para as várias categorias da mesma carreira, utilizando-se sempre o mesmo modelo de ficha de notação.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

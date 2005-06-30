@@ -9,3 +9,5 @@
 4 - Quando no decurso do período em apreciação se verifique alteração de notadores ou o notado haja mudado de serviço, a competência para avaliar e notar pertence aos notadores que reúnam, no decurso desse período, o mínimo de 6 meses de contacto funcional com o notado.
 
 5 - O exercício da competência para avaliar e notar será precedida, sempre que possível, de reunião conjunta dos notadores de cada organismo ou serviço para consenso quanto aos procedimentos a adoptar.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

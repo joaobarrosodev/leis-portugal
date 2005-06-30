@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
+
 [Artigo 1 — (Aplicação à administração regional autónoma)](artigo-0001.md)
 
 [Artigo 2 — (Âmbito de aplicação)](artigo-0002.md)
@@ -32,6 +34,8 @@
 
 ### Capítulo II — Modalidades e relevância
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
+
 [Artigo 14 — (Modalidades)](artigo-0014.md)
 
 [Artigo 15 — (Classificação ordinária)](artigo-0015.md)
@@ -56,6 +60,8 @@
 
 ### Capítulo III — Comissão paritária
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
+
 [Artigo 25 — (Constituição)](artigo-0025.md)
 
 [Artigo 26 — (Designação, eleição e mandato dos vogais)](artigo-0026.md)
@@ -65,6 +71,8 @@
 [Artigo 28 — (Substituição de vogais)](artigo-0028.md)
 
 ### Capítulo IV — Processo
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
 
 [Artigo 29 — (Confidencialidade)](artigo-0029.md)
 
@@ -92,6 +100,8 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
+
 [Artigo 41 — (Adaptação do sistema estabelecido neste diploma)](artigo-0041.md)
 
 [Artigo 42 — (Outros sistemas de classificação)](artigo-0042.md)
@@ -107,3 +117,5 @@
 [Artigo 47 — (Entrada em vigor)](artigo-0047.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

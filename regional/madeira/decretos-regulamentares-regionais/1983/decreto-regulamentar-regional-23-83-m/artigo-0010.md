@@ -25,3 +25,5 @@ C - Insatisfatório.
 a) A classificação de Muito bom só poderá ser atribuída quando, pelo menos, 2 dos factores tiverem sido valorados com o grau A e nenhum deles com o grau C;
 
 b) A classificação de Insatisfatório só poderá ser atribuída nos casos em que ocorrerem, pelo menos, 3 valorações de grau C.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

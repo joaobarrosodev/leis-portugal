@@ -13,3 +13,5 @@
 6 - São válidas as classificações do serviço prestado em 1982 e 1981, atribuídas até à data da entrada em vigor do presente diploma, relativamente a funcionários e agentes que pretendam apresentar a sua candidatura a concursos já abertos para preenchimento de lugares de acesso e que entretanto tenham sido admitidos a concursos da mesma natureza, ainda que provisoriamente.
 
 7 - O mandato das comissões paritárias a eleger termina em 2 de Dezembro de 1983, sem prejuízo do disposto no n.º 5 do artigo 26.º
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

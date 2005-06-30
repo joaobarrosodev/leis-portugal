@@ -9,3 +9,5 @@
 4 - O pessoal dirigente abrangido pelo Decreto-Lei n.º 191-F/79 e os chefes de repartição não podem ser eleitos como vogais representantes dos notados na comissão.
 
 5 - O mandato da comissão paritária inicia-se no dia 1 de Janeiro seguinte e termina a 31 de Dezembro do mesmo ano, sem prejuízo de se entender prorrogado, se necessário, para análise de processos iniciados antes do seu termo.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

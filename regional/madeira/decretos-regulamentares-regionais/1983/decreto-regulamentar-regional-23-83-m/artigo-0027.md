@@ -17,3 +17,5 @@ f) Dispensa dos membros das mesas do exercício dos seus deveres funcionais no d
 2 - A não participação dos trabalhadores na eleição implicará a não constituição da comissão paritária, sem contudo obstar ao prosseguimento do processo de classificação de serviço, entendendo-se como irrelevantes quaisquer pedidos de audição ou de emissão de pareceres por esse órgão.
 
 3 - A eleição deverá ter lugar no mês de Dezembro de cada ano.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

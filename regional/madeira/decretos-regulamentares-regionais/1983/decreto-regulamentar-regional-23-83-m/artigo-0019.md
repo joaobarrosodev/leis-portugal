@@ -5,3 +5,5 @@
 2 - Para os efeitos do número anterior é irrelevante o facto de se ter verificado alteração de categoria ou mudança de quadro ou serviço no ano civil em que ocorreu o provimento.
 
 3 - Para que a nomeação provisória se converta em definitiva, o dirigente máximo de serviço ou organismo deverá confirmar a classificação já atribuída aquando do averbamento, anotado no respectivo termo de posse.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.

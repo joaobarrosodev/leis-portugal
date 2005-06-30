@@ -11,3 +11,5 @@ c) Quando se tiver verificado a circunstância referida no n.º 3 do artigo 30.�
 2 - O disposto no número anterior não exclui a possibilidade de redução do tempo de permanência na categoria inferior permitida pelo n.º 3 do artigo 4.º do Decreto-Lei n.º 191-C/79, de 25 de Junho.
 
 3 - Na ponderação do currículo profissional ter-se-ão em conta, entre outros parâmetros, as habilitações académicas e profissionais do interessado, a sua participação em acções de formação e aperfeiçoamento, bem como o conteúdo das suas funções e o serviço ou organismo em que as exerceu, no período considerado.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 11/2005/M - Diário da República n.º 123/2005, Série I-A de 2005-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2005-233716), em vigor a partir de 2005-06-30.
