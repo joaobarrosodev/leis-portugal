@@ -1,7 +1,13 @@
 ###### Artigo 13.º
 
-1. Os ovos expostos para venda ou colocados à venda no comércio de retalho devem ser apresentados separadamente em função das categorias de qualidade e das classes de peso e, se for o caso, em função da refrigeração ou do modo de conservação utilizado. A categoria de qualidade e a classe de peso, bem como o facto de os ovos terem sido refrigerados ou conservados, se for o caso, devem ser indicados de modo perfeitamente visível e sem equívoco para o consumidor.
+1. Os ovos expostos para venda ou colocados à venda no comércio de retalho devem ser apresentados por categorias de qualidade, classes de peso e em função do modo de criação. As categorias de qualidade e as classes de peso, bem como o modo de criação, devem ser indicados nos expositores de ovos de maneira clara visível e inequívoca para o consumidor.
 
-2. Em caso de venda a granel, devem igualmente ser indicados o número de identificação do centro de inspecção e classificação que classificou os ovos ou, no caso de ovos importados, o país terceiro de origem e a data da classificação.
+2. Os ovos vendidos a granel devem ser expostos para venda com as seguintes informações suplementares:
 
-3. Contudo, os ovos da mesma categoria de qualidade, com excepção dos ovos da categoria A comercializados com a menção "extra" em conformidade com o artigo 12.o, podem ser expostos para venda ou colocados à venda em embalagens pequenas que podem pertencer a diferentes classes de peso, desde que sejam indicados o peso líquido total e a menção "ovos de calibres diferentes" ou as diferentes classes de peso.
+a) O número de identificação do centro de embalagem que classificou os ovos ou, no caso dos ovos importados, o país terceiro de origem;
+
+b) O prazo mínimo de validade, seguido das recomendações de armazenamento adequadas;
+
+c) A indicação, sob forma não codificada, das condições de refrigeração, para os ovos vendidos nos departamentos ultramarinos franceses.
+
+3. Os ovos da categoria A, à excepção dos que forem comercializados com a menção «extra» em conformidade com o artigo 12.º, podem ser colocados à venda em embalagens pequenas sem pertencerem à mesma classe de peso. Nesse caso, as embalagens devem mencionar, a título de informação complementar, o peso líquido total e quer a menção «ovos de calibres diferentes», quer a indicação das diferentes classes de peso.

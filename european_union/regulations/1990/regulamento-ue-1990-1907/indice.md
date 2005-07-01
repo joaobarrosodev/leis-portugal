@@ -46,8 +46,24 @@
 
 [Artigo 22.º](artigo-0022.md)
 
+[Artigo 22.º A](artigo-0022-a.md)
+
 [Artigo 23.º](artigo-0023.md)
 
 [Artigo 24.º](artigo-0024.md)
 
-[ANEXO — Tabela de correspondências](anexo/anexo.md)
+[ANEXO](anexo/anexo.md)
+
+## ANEXO II
+
+[Regiões da Finlândia referidas no n.º 3 do artigo 2.º](anexo-ii/regioes-da-finlandia-referidas-no-n-o-3-do-artigo-2-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#src.E0001)) JO n.º L 282 de 1. 11. 1975, p. 49.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#src.E0002)) JO n.º L 128 de 11. 5. 1989, p. 29.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#src.E0003)) JO n.º L 282 de 1. 11. 1975, p. 56.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#src.E0004)) JO n.º L 212 de 22. 7. 1989, p. 87.

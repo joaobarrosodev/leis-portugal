@@ -1,31 +1,29 @@
-## ANEXO — Tabela de correspondências
+## ANEXO
 
-Regulamento (CEE) n.o 2772/75 | Presente regulamento |
+*Regulamento (CEE) n.º 2772/75* *Presente regulamento*
 
-Artigos 7.o a 10.o | suprimido |
+Artigos 7.º a 10.º suprimido
 
-Artigo 11.o | Artigo 7.o |
+Artigo 11.º Artigo 7.º
 
-Artigos 12.o e 13.o | Artigo 8.o |
+Artigos 12.º e 13.º Artigo 8.º
 
-Artigo 14.o | suprimido |
+Artigo 14.º suprimido
 
-Artigo 15.o | Artigo 9.o |
+Artigo 15.º Artigo 9.º
 
-Artigo 16.o | suprimido |
+Artigo 16.º suprimido
 
-Artigos 17.o e 18.o | Artigo 10.o |
+Artigos 17.º e 18.º Artigo 10.º
 
-(Artigo 17.o, n.o 1, primeiro parágrafo | Artigo 11.o) |
+(Artigo 17.º, n.º 1, primeiro parágrafo Artigo 11.º)
 
-Artigo 19.o | Artigo 12.o |
+Artigo 19.º Artigo 12.º
 
-Artigo 20.o | Artigo 13.o |
+Artigo 20.º Artigo 13.º
 
-Artigo 21.o | Artigo 14.o e n.os 2 e 3 do artigo 10.o |
+Artigo 21.º Artigo 14.º e n.^os^ 2 e 3 do artigo 10.º
 
-Artigo 22.o | suprimido |
+Artigo 22.º suprimido
 
-Artigos 24.o a 32.o | Artigos 16.o a 24.o |
-
---------------------------------------------------
+Artigos 24.º a 32.º Artigos 16.º a 24.º

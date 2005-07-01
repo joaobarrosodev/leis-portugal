@@ -1,8 +1,8 @@
 ###### Artigo 4.º
 
-1. Sem prejuízo do artigo 2.o, o produtor só pode entregar:
+1. Sem prejuízo do artigo 2.º, o produtor só pode entregar:
 
-a) Ovos, aos ajuntadores, aos centros de inspecção e classificação, aos mercados referidos no n.o 2, alínea a), do artigo 2.o, ou à indústria;
+a) Ovos aos ajuntadores, centros de embalagem, mercados, na acepção do n.º 2, alínea a), do artigo 2.º, empresas da indústria alimentar aprovadas nos termos da Directiva 89/437/CEE e à indústria não alimentar;
 
 b) Ovos industriais, com exclusão dos ovos incubados, aos centros de inspecção e classificação ou à indústria, excluindo a indústria de alimentação humana;
 
