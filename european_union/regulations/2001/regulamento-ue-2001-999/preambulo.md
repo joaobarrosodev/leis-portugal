@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, a alínea b) do n.º 4, do seu artigo 152.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0002)),
 
 Após consulta do Comité das Regiões,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0003)),
 
 (1) Sabe-se há já muitos anos que várias encefalopatias espongiformes transmissíveis (EET) distintas ocorrem separadamente no ser humano e nos animais. A encefalopatia espongiforme bovina (EEB) foi inicialmente identificada nos bovinos, em 1986 e nos anos seguintes verificou-se a sua ocorrência noutras espécies animais. Em 1996 foi descrita uma nova variante da doença de Creutzfeldt-Jakob (nv-DCJ) e continuam a acumular-se provas da semelhança do agente da EEB com o do responsável pela nova variante de Creutzfeldt-Jakob.
 
@@ -56,7 +56,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (21) Há que prever as medidas transitórias necessárias, nomeadamente, à regulamentação da utilização das matérias de risco especificadas no contexto do presente regulamento.
 
-(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0004)).
+(22) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0004)).
 
 (23) Para a execução do presente regulamento, devem ser estabelecidos processos que prevejam a cooperação estreita e eficaz entre a Comissão e os Estados-Membros, no âmbito do Comité Veterinário Permanente, do Comité Permanente dos Alimentos para Animais e do Comité Permanente dos Géneros Alimentícios.
 

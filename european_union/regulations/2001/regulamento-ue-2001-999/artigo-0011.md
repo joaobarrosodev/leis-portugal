@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Notificação
 
-Sem prejuízo do disposto na Directiva 82/894/CEE ([^12^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0012)), os Estados-Membros asseguram que a suspeita de infecção de qualquer animal por EET, seja imediatamente notificada às autoridades competentes.
+Sem prejuízo do disposto na Directiva 82/894/CEE ([^12^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0012)), os Estados-Membros asseguram que a suspeita de infecção de qualquer animal por EET, seja imediatamente notificada às autoridades competentes.
 
 Os Estados-Membros informam regularmente os restantes Estados-Membros e a Comissão dos casos de EET notificados.
 

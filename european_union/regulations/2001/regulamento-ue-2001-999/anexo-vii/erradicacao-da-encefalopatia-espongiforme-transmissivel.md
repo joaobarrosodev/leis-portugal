@@ -92,7 +92,7 @@ b) Os ovinos portadores de apenas um alelo ARR poderão abandonar a exploração
 
 — se a autoridade competente assim o decidir, os borregos portadores de apenas um alelo ARR e sem alelo VRQ podem ser transferidos para outras explorações exclusivamente para fins de engorda antes do abate; a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo;
 
-c) Se o Estado-Membro assim o decidir, os ovinos e caprinos com menos de dois meses poderão abandonar a exploração para serem directamente enviados para abate para consumo humano; todavia, a cabeça e os órgãos da cavidade abdominal desses animais serão destruídos em conformidade com o disposto no n.º 2, alíneas a), b) ou c) do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/1c07e6e4-59e8-4494-8bf4-40b3dd516861.0010.03/DOC_1#E0042));
+c) Se o Estado-Membro assim o decidir, os ovinos e caprinos com menos de dois meses poderão abandonar a exploração para serem directamente enviados para abate para consumo humano; todavia, a cabeça e os órgãos da cavidade abdominal desses animais serão destruídos em conformidade com o disposto no n.º 2, alíneas a), b) ou c) do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho ([^28^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0042));
 
 d) Sem prejuízo do disposto na alínea c), os ovinos de genótipos não referidos nas alíneas a) e b) só podem sair da exploração para serem destruídos.
 
