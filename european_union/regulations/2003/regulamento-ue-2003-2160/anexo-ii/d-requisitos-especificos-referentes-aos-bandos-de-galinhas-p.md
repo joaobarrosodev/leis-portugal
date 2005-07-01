@@ -1,0 +1,7 @@
+### D. Requisitos específicos referentes aos bandos de galinhas poedeiras
+
+1. Com efeitos após 72 meses a partir da entrada em vigor do presente regulamento, os ovos só serão utilizados para consumo humano directo (como ovos de consumo) desde que provenham de um bando comercial de galinhas poedeiras sujeito a um programa nacional estabelecido nos termos do artigo 5.º e não abrangido por restrições oficiais.
+
+2. Os ovos originários de bandos com estatuto de saúde desconhecido, que sejam suspeitos de estarem infectados, ou de bandos infectados, só podem ser utilizados para consumo humano se forem tratados por forma a garantir a eliminação de todos os serotipos de salmonela significativos em matéria de saúde pública, de acordo com a legislação comunitária em matéria de higiene dos géneros alimentícios.
+
+3. Quando as aves de bandos infectados forem abatidas ou destruídas, devem ser tomadas medidas para diminuir tanto quanto possível o risco de propagação de zoonoses. O abate deve ser efectuado de acordo com a legislação comunitária em matéria de higiene dos géneros alimentícios. Os produtos derivados das referidas aves poderão ser colocados no mercado, para consumo humano, em conformidade com a legislação comunitária em matéria de higiene alimentar e, logo que tal seja aplicável, em conformidade com a parte E. Caso não se destinem a consumo humano, os referidos produtos deverão ser utilizados ou eliminados em conformidade com o Regulamento (CE) n.º 1774/2002.

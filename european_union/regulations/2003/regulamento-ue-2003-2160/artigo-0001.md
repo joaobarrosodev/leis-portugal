@@ -1,6 +1,4 @@
-### CAPÍTULO I DISPOSIÇÕES INTRODUTÓRIAS — Artigo 1.o
-
-Objecto e âmbito de aplicação
+###### Artigo 1.º — Objecto e âmbito de aplicação
 
 1. O objecto do presente regulamento consiste em assegurar que sejam tomadas medidas adequadas e eficazes para detectar e controlar as salmonelas e outros agentes zoonóticos em todas as fases importantes da produção, transformação e distribuição, especialmente ao nível da produção primária, incluindo na alimentação para animais, a fim de reduzir a sua prevalência e o risco que constituem para a saúde pública.
 
@@ -24,6 +22,6 @@ a) Para uso doméstico privado; ou
 
 b) Que resulta no abastecimento directo, pelo produtor, em pequenas quantidades de produtos primários, do consumidor final ou dos estabelecimentos retalhistas locais que abastecem directamente o consumidor final em produtos primários.
 
-4. Os Estados-Membros estabelecerão, ao abrigo da legislação nacional, normas que regulamentem as actividades referidas na alínea b) do n.o 3. Tais normas nacionais deverão assegurar a consecução dos objectivos do presente regulamento.
+4. Os Estados-Membros estabelecerão, ao abrigo da legislação nacional, normas que regulamentem as actividades referidas na alínea b) do n.º 3. Tais normas nacionais deverão assegurar a consecução dos objectivos do presente regulamento.
 
 5. O presente regulamento é aplicável sem prejuízo de disposições comunitárias mais específicas em matéria de saúde animal, nutrição animal, higiene dos géneros alimentícios, doenças transmissíveis dos seres humanos, saúde e segurança no trabalho, engenharia genética e encefalopatias espongiformes transmissíveis.
