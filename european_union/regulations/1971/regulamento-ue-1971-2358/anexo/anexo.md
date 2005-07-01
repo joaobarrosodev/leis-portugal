@@ -4,11 +4,11 @@
 | --- | --- |
 | 1. CERES |  |
 | 1001 90 10 | *Triticum spelta L.* |
-| 1006 10 10 | *Oryza sativa L.* [(^1^)](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#E1001) — variedades de grãos longos com um comprimento superior a 6,0 milímetros e com uma relação comprimento/largura superior ou igual a 3, — outras variedades de grãos com um comprimento superior, inferior ou igual a 6,0 milímetros e com uma relação comprimento/largura inferior a 3 |
+| 1006 10 10 | *Oryza sativa L.* [(^1^)](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#E1001) — variedades de grãos longos com um comprimento superior a 6,0 milímetros e com uma relação comprimento/largura superior ou igual a 3, — outras variedades de grãos com um comprimento superior, inferior ou igual a 6,0 milímetros e com uma relação comprimento/largura inferior a 3 |
 | 2. OLEAGINEAE |  |
 | ex120400 10 | *Linum usitatissimum L.* (linho têxtil) |
 | ex120400 10 | *Linum usitatissimum L.* (linho oleaginoso) |
-| ex120799 10 | *Cannabis sativa L.* [(^2^)](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#E1002) (variedades com um teor em tetrahidrocanabinol não superior a 0,3 % para a campaha de comercialização de 2000/2001, e 0,2 % para as campanhas de comercialização posteriores) |
+| ex120799 10 | *Cannabis sativa L.* [(^2^)](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#E1002) (variedades com um teor em tetrahidrocanabinol não superior a 0,3 % para a campaha de comercialização de 2000/2001, e 0,2 % para as campanhas de comercialização posteriores) |
 | 3. GRAMINEAE |  |
 | ex120929 10 | *Agrostis canina L.* |
 | ex120929 10 | *Agrostis gigantea Roth.* |
@@ -22,7 +22,7 @@
 | 1209 23 15 | *Festuca rubra L.* |
 | ex120929 80 | *Festulolium* |
 | 1209 25 10 | *Lolium multiflorum Lam.* |
-| 1209 25 90 | *Lolium perenne L.* [(^3^)](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#E1003) |
+| 1209 25 90 | *Lolium perenne L.* [(^3^)](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#E1003) |
 | ex120929 80 | *Lolium x boucheanum Kunth.* |
 | ex120929 80 | *Phleum Bertolinii (DC)* |
 | 1209 26 00 | *Phleum pratense L.* |

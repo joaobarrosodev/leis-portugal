@@ -6,8 +6,6 @@
 
 [Artigo 2º](artigo-0002.md)
 
-[Artigo 3º](artigo-0003.md)
-
 [Artigo 3ºA](artigo-0003-a.md)
 
 [Artigo 4º](artigo-0004.md)
@@ -40,8 +38,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#src.E0001)) JO nº C 11 de 5. 2. 1971, p. 30.
+> ([^1^](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#src.E0001)) JO nº C 11 de 5. 2. 1971, p. 30.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#src.E0002)) JO nº C 36 de 19. 4. 1971, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#src.E0002)) JO nº C 36 de 19. 4. 1971, p. 38.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#src.E0003)) JO nº 117 de 19. 6. 1967, p. 2269/67.
+> ([^3^](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#src.E0003)) JO nº 117 de 19. 6. 1967, p. 2269/67.

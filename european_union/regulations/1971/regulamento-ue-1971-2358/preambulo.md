@@ -8,9 +8,9 @@ Tendo em conta o tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/19d956cf-88ab-47d3-a5f7-6fc9a0a53a49.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/dfb96e1f-7a7f-49f6-af8a-6504012d1c57.0010.03/DOC_1#E0002)),
 
 Considerando que o funcionamento e o desenvolvimento do mercado comum devem, para os produtos agrícolas, acompanhar-se do estabelecimento de uma política agrícola comum e que esta deve, nomeadamente, compreender uma organização comum dos mercados agrícolas, podendo tomar diversas formas conforme os produtos;
 
