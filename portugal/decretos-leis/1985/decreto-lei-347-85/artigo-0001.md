@@ -1,10 +1,14 @@
 ###### Artigo 1.º
 
-1 - São fixadas em 4% e 13%, respectivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a) e b) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de Dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nas mesmas Regiões.
+1 - São fixadas em 4%, 8% e 15%, respectivamente, as taxas do imposto sobre o valor acrescentado a que se referem as alíneas a), b) e c) do n.º 1 do artigo 18.º do Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de Dezembro, a aplicar às transmissões de bens e prestações de serviços que se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira e nas importações cujo desembaraço alfandegário tenha lugar nas mesmas Regiões.
 
 2 - Para efeitos do disposto no número anterior, as operações tributáveis considerar-se-ão localizadas no continente ou nas Regiões Autónomas dos Açores e da Madeira, de acordo com os critérios estabelecidos pelo artigo 6.º do Código do Imposto sobre o Valor Acrescentado, com as devidas adaptações.
 
 3 - Não obstante o disposto no n.º 2, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa serão consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efectuadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 39/2005 - Diário da República n.º 120/2005, Série I-A de 2005-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2005-233946), em vigor a partir de 2005-07-01
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 16-A/2002 - Diário da República n.º 125/2002, 1º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809), em vigor a partir de 2002-04-05
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 39-B/94 - Diário da República n.º 298/1994, 2º Suplemento, Série I-A de 1994-12-27](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), em vigor a partir de 1995-01-01
 
