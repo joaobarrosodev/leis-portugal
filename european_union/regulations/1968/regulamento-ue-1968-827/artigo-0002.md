@@ -1,7 +1,11 @@
-###### Artigo 2º.
+###### Artigo 2º
 
-1. A pauta aduaneira comum é aplicável a partir do dia 1 de Julho de 1986, sem prejuízo das disposições previstas nos acordos de associação.
+1. Salvo disposição em contrário do presente regulamento, as taxas dos direitos da Pauta Aduaneira Comum são aplicáveis aos produtos a que se refere o artigo 1º.
 
-2. Salvo disposições contrárias previstas no presente regulamento, e salvo derrogação decidida pelo Conselho, deliberando sob proposta da Comissão segundo o procedimento de voto previsto no nº. 2 do artigo 43º. do Tratado, e sob reserva das obrigações que resultam de acordos internacionais relativos aos artigos referidos no anexo, são proibidas nas trocas com os países terceiros: - a cobrança de qualquer taxa de efeito equivalente a um direito alfandegário;
+2. Aplicam-se à classificação dos produtos abrangidos pelo presente regulamento as regras gerais para a interpretação da Nomenclatura Combinada e as regras especiais para a sua aplicação; a nomenclatura pautal resultante da aplicação do presente regulamento será integrada na Pauta Aduaneira Comum.
 
-- a aplicação de qualquer restrição quantitativa ou medida de efeito equivalente, sob reserva das disposições do protocolo que diz respeito ao Grão-Ducado do Luxemburgo.
+3. Salvo disposições em contrário do presente regulamento ou adoptadas nos termos de uma das disposições deste, e sob reserva das obrigações decorrentes de acordos internacionais com incidência nos produtos constantes do anexo, são proibidas, nas trocas comerciais com países terceiros:
+
+— a cobrança de qualquer imposição de efeitos equivalente a um direito aduaneiro,
+
+— a aplicação de qualquer restrição quantitativa ou medida de efeito equivalente.
