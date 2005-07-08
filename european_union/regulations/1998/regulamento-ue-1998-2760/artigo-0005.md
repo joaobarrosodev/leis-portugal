@@ -1,4 +1,4 @@
-###### Artigo 5º
+###### Artigo 5.º
 
 1. As acções que podem ser financiadas ao abrigo do presente programa poderão incluir:
 
@@ -29,8 +29,6 @@ l) Desenvolvimento ou criação de infra-estruturas e recursos destinados a melh
 m) Intercâmbio cultural;
 
 n) Iniciativas locais em matéria de emprego, educação e formação.
-
-Contudo, as acções mencionadas nas alíneas j) a n) só podem ser financiadas a título das disposições do nº 2 do presente artigo.
 
 2. Com vista a incentivar os pequenos projectos comuns envolvendo os agentes locais das regiões fronteiriças e a reforçar as capacidades destes últimos em matéria de identificação, elaboração e execução, pode ser criado um fundo em cada região em causa, em relação ao qual pode ser utilizada uma percentagem limitada das dotações afectadas aos programas e iniciativas de cooperação transfronteiriça.
 
