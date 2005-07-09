@@ -30,9 +30,13 @@
 
 [Artigo 12.º — Licenciamento](artigo-0012.md)
 
+[Artigo 12.º-A — Taxas](artigo-0012-a.md)
+
 ### Capítulo III — Fiscalização e regime contra-ordenacional
 
 [Artigo 13.º — Fiscalização](artigo-0013.md)
+
+[Artigo 13.º-A — Plano anual de fiscalização](artigo-0013-a.md)
 
 [Artigo 14.º — Contra-ordenações](artigo-0014.md)
 
@@ -55,3 +59,5 @@
 [Artigo 22.º — Legislação revogada](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
