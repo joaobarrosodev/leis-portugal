@@ -4,7 +4,7 @@
 
 2 - Os juízos sobre a distinção e a não susceptibilidade de confusão ou erro devem ter em conta o tipo de pessoa, o seu domicílio ou sede, a afinidade ou proximidade das suas actividades e o âmbito territorial destas.
 
-3 - Quando, por qualquer causa, deixe de ser associado ou sócio pessoa cujo nome figure na firma ou denominação de pessoa colectiva, deve tal firma ou denominação ser alterada no prazo de um ano, a não ser que o associado ou sócio que se retire ou os herdeiros do que falecer consintam por escrito na continuação da mesma firma ou denominação.
+3 - Não são admitidas denominações constituídas exclusivamente por vocábulos de uso corrente que permitam identificar ou se relacionem com actividade, técnica ou produto, bem como topónimos e qualquer indicação de proveniência geográfica.
 
 4 - A incorporação na firma ou denominação de sinais distintivos registados está sujeita à prova do seu uso legítimo.
 
@@ -13,3 +13,5 @@
 6 - Para que possam prevalecer-se do disposto no número anterior, os titulares de nomes de estabelecimento, insígnias ou marcas devem ter efectuado anteriormente prova do seu direito junto do RNPC.
 
 7 - Sempre que tal contribua para melhor distinção entre as firmas ou denominações de duas pessoas colectivas de tipo diferente, das quais faça parte algum elemento comum, pode o RNPC, oficiosamente ou a requerimento de qualquer das interessadas, determinar que ambas, ou alguma delas, usem por extenso o aditamento que legalmente as caracterize.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13

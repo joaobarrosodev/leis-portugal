@@ -12,8 +12,10 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
 
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2001 - Diário da República n.º 21/2001, Série I-A de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2001-314224), em vigor a partir de 2001-01-26
+> Alterado pelo/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
 
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 12/2001 - Diário da República n.º 21/2001, Série I-A de 2001-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2001-314224), em vigor a partir de 2001-01-26

@@ -8,4 +8,6 @@
 
 4 - O número provisório de identificação é constituído de acordo com o disposto no artigo 13.º mas antecedido da letra «P».
 
-5 - O cartão provisório de identificação é válido durante o prazo de seis meses contado a partir da data da sua emissão, podendo, porém, ser revalidado em caso de impossibilidade de conclusão do processo de constituição ou regularização não imputável ao seu titular.
+5 - O cartão provisório de identificação é válido durante o prazo de três meses contado a partir da data da sua emissão, podendo, porém, ser revalidado em caso de impossibilidade de conclusão do processo de constituição ou regularização não imputável ao seu titular.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
