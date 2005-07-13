@@ -26,14 +26,22 @@
 
 2.2 - Do emolumento referido no n.º 2.1 pertencem dois terços ao cartório notarial e um terço à conservatória do registo comercial.
 
-3 - Impugnação das decisões:
+3 - Regime especial de constituição imediata de sociedades:
 
-3.1 - Por cada processo de recurso hierárquico ... 150
+3.1 - Pela prática dos actos compreendidos no regime especial de constituição imediata de sociedades, com ou sem nomeação de órgãos sociais ou secretário da sociedade - (euro) 330.
 
-3.2 - Em caso de procedência do recurso haverá lugar à devolução do respectivo preparo.
+3.2 - Do emolumento referido no número anterior pertencem dois terços à conservatória do registo comercial e um terço ao Registo Nacional de Pessoas Colectivas.
 
-3.3 - Havendo provimento parcial, o emolumento do n.º 3.1 é reduzido a metade.
+4 - Impugnação das decisões:
 
-4 - Por cada certificado emitido nos termos do artigo 133.º do Regulamento dos Serviços dos Registos e do Notariado ... 50
+4.1 - Por cada processo de recurso hierárquico ... 150
+
+4.2 - Em caso de procedência do recurso haverá lugar à devolução do respectivo preparo.
+
+4.3 - Havendo provimento parcial, o emolumento do n.º 3.1 é reduzido a metade.
+
+5 - Por cada certificado emitido nos termos do artigo 133.º do Regulamento dos Serviços dos Registos e do Notariado ... 50
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
