@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-01-14 | leis-portugal (ato por identificar) |
 | 2004-10-01 | Regulamento da CMVM n.º 6/2004 - 2.ª Série |
+| 2005-07-13 | Regulamento da CMVM n.º 3/2005 - 2.ª Série |
