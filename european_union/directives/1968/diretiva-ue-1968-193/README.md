@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-04-17 | Directiva 68/193/CEE do Conselho, de 9 de Abril de 1968 |
+| 2005-07-14 | DIRECTIVA DO CONSELHO 71/140/CEE de 22 de Março de 1971 e mais 16 atos |

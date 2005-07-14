@@ -1,5 +1,9 @@
-###### Artigo 15º.
+###### Artigo 15.º
 
 1. A presente directiva não se aplicará aos materiais de propagação comprovativamente destinados a ser exportados para países terceiros.
 
-2. Sob proposta da Comissão, o Conselho, deliberando por maioria qualificada, adoptará, o mais tardar em 31 de Dezembro de 1969, as disposições relativas aos materiais de propagação produzidos em países terceiros e comercializados no interior da Comunidade.
+a) O Conselho, deliberando por maioria qualificada sob proposta da Comissão, determina se os materiais de propagação vegetativa da vinha produzidos num país terceiro oferecem, no que diz respeito às suas condições de admissão e às disposições tomadas para assegurar a sua produção com vista à respectiva comercialização, as mesmas garantias que os materiais produzidos na Comunidade e obedecem aos requisitos da presente directiva.
+
+b) Além disso, o Conselho determina igualmente os tipos de materiais e as categorias de materiais de propagação vegetativa da vinha que podem ser admitidos à comercialização no território da Comunidade por força da alínea a).
+
+c) Até o Conselho ter tomado uma decisão nos termos da alínea a) e sem prejuízo do cumprimento do disposto na Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^7^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#E0007)), os Estados-Membros podem ser autorizados a tomar essas decisões nos termos do n.º 2 do artigo 17.º da presente directiva. Nesse âmbito, devem assegurar que os materiais a importar oferecem garantias equivalentes, sob todos os pontos de vista, às dos materiais de propagação vegetativa da vinha produzidos na Comunidade em conformidade com a presente directiva. Esses materiais importados devem, em especial, ser acompanhados de um documento em que figurem as indicações previstas no n.º 2 do artigo 11.º da presente directiva.

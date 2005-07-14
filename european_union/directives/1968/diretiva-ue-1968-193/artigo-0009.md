@@ -1,3 +1,3 @@
-###### Artigo 9º.
+###### Artigo 9.º
 
-Os Estados-membros determinarão que as embalagens e molhos de materiais de propagação sejam fechados pela pessoa responsável de modo a que, aquando da abertura da embalagem ou do molho, o sistema de fecho seja estragado e não possa ser reutilizado.
+Os Estados-Membros devem determinar que as embalagens e os molhos de materiais de propagação sejam fechados oficialmente ou sob controlo oficial, de modo a que não possam ser abertos sem que o sistema de fecho se deteriore ou sem que a etiqueta oficial prevista no n.º 1 do artigo 10.º ou — no caso das embalagens — a embalagem mostre sinais de manuseamento. A fim de assegurar o fecho, o sistema de fecho deve incluir pelo menos a etiqueta oficial ou um selo oficial. Pode ser verificado, nos termos do n.º 2 do artigo 17.º, se um determinado sistema de fecho corresponde às disposições do presente artigo. Quaisquer novas operações de fecho só podem ser efectuadas oficialmente ou sob controlo oficial.

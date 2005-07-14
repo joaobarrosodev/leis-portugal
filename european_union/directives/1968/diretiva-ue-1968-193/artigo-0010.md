@@ -1,5 +1,13 @@
-###### Artigo 10º.
+###### Artigo 10.º
 
-1. Os Estados-membros determinarão que as embalagens e os molhos de materiais de propagação sejam providos pela pessoa responsável pelo fecho, de uma etiqueta exterior em conformidade com o Anexo IV, redigida numa das línguas oficiais da Comunidade; a sua fixação será assegurada pelo sistema de fecho. A etiqueta será branca para os materiais de propagação de base, azul para os materiais de propagação certificados e amarelo torrado para os materiais de propagação standard.
+1. Os Estados-Membros devem determinar que as embalagens e os molhos de materiais de propagação sejam providos de uma etiqueta oficial exterior em conformidade com o anexo IV, redigida numa das línguas oficiais da Comunidade; a sua fixação deve ser assegurada pelo sistema de fecho. A etiqueta é branca com uma barra diagonal roxa para os materiais de propagação iniciais, branca para os materiais de propagação de base, azul para os materiais de propagação certificados e amarelo torrado para os materiais de propagação *standard*.
 
-2. Os Estados-membros poderão determinar que cada lote seja igualmente acompanhado de um documento no qual figuram as indicações da etiqueta.
+2. No entanto, os Estados-Membros podem autorizar os produtores estabelecidos no seu território a comercializar várias embalagens ou molhos de bacelos enxertados ou de bacelos com as mesmas características, marcados com uma só etiqueta em conformidade com o anexo IV. Nesse caso, as embalagens ou molhos são ligados em conjunto de modo a que, no momento da sua separação, a ligação se desfaça e não possa voltar a ser refeita. A fixação da etiqueta é garantida por essa ligação. Não é autorizado qualquer novo fecho.
+
+3. Sem prejuízo do disposto no n.º 2 do artigo 23.º do Regulamento (CE) n.º 1493/1999, os Estados-Membros podem determinar que cada entrega de material produzido no seu território seja igualmente acompanhado de um documento uniforme em que figurem nomeadamente as indicações seguintes: a natureza da mercadoria, a variedade e, eventualmente, o clone, a categoria, a quantidade, o expedidor e o destinatário. As condições a prever relativamente a este documento de acompanhamento são estabelecidas nos termos do n.º 3 do artigo 17.º da presente directiva.
+
+4. A etiqueta oficial referida no n.º 1 pode incluir também os documentos de acompanhamento fitossanitários previstos pela Directiva 92/105/CEE da Comissão ([^6^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#E0006)), que estabelece a normalização dos passaportes fitossanitários. No entanto, todas as condições aplicáveis à rotulagem oficial e aos passaportes fitossanitários são definidas como equivalentes e como tal devem ser reconhecidas.
+
+5. Os Estados-Membros devem determinar que as etiquetas oficiais sejam conservadas pelo destinatário dos materiais de propagação vegetativa da vinha durante pelo menos um ano e mantidas à disposição do serviço oficial de controlo.
+
+6. Até 23 de Fevereiro de 2004, a Comissão deve elaborar um relatório, eventualmente acompanhado de propostas, sobre a circulação dos materiais de propagação da vinha e, em especial, sobre a utilização das etiquetas oficiais e dos documentos de acompanhamento aplicados pelos Estados-Membros.

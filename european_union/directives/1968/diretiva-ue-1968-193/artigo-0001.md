@@ -1,3 +1,3 @@
-###### Artigo 1º.
+###### Artigo 1.º
 
-A presente directiva diz respeito aos materiais de propagação vegetativa da vinha, doravante designados «materiais de propagação», produzidos e comercializados no interior da Comunidade.
+A presente Directiva diz respeito aos materiais de propagação vegetativa da videira, adiante designadas «materiais de propagação», comercializadas na Comunidade.

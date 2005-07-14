@@ -1,11 +1,13 @@
-###### Artigo 17º.
+###### Artigo 17.º
 
-1. No caso de ser feita referência ao procedimento definido no presente artigo, o Comité Permanente das Sementes e Plantas Agrícolas, Hortícolas e Florestais criado pela Decisão do Conselho de 14 de Junho de 1966 (1), doravante designado o «Comité», será convocado pelo seu Presidente, quer por iniciativa deste, quer a pedido do representante de qualquer Estado-membro. (1) JO nº. 125 de 11.7.1966, p. 2289/66.
+1. A Comissão é assistida pelo Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais, a seguir designado por «comité».
 
-2. No seio do Comité, os votos dos Estados-membros serão afectados pela ponderação prevista no nº. 2 do artigo 148º. do Tratado. O Presidente não tomará parte na votação.
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^8^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#E0008)).
 
-3. O representante da Comissão apresentará um projecto das medidas a tomar. O Comité emitirá o seu parecer sobre essas medidas num prazo que o Presidente fixará em função da urgência das questões submetidas a exame. O Comité pronunciar-seá por maioria de doze votos.
+O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de um mês.
 
-4. A Comissão adoptará medidas que serão imediatamente aplicáveis. Todavia, se não estiverem em conformidade com o parecer emitido pelo Comité, essas medidas serão imediatamente comunicadas pela Comissão ao Conselho. Nesse caso, a Comissão poderá adiar por um mês, no máximo, a contar da data dessa comunicação, a aplicação das medidas por ela decididas.
+3. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE.
 
-O Conselho, deliberando por maioria qualificada, poderá tomar uma decisão diferente no prazo de um mês.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de dois meses.
+
+4. O comité aprovará o seu regulamento interno.
