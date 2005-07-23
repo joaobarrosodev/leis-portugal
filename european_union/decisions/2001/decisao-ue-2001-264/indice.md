@@ -12,58 +12,196 @@
 
 [Artigo 5.º](artigo-0005.md)
 
-[ANEXO — REGRAS DE SEGURANÇA DO CONSELHO DA UNIÃO EUROPEIA](anexo/anexo.md)
+## ANEXO
 
-[PARTE I — PRINCÍPIOS DE BASE E NORMAS MÍNIMAS DE SEGURANÇA](anexo/parte-i.md)
+### REGRAS DE SEGURANÇA DO CONSELHO DA UNIÃO EUROPEIA
 
-[PARTE II — SECÇÃO I](anexo/parte-ii.md)
+### SUMÁRIO
 
-[SECÇÃO II — CLASSIFICAÇÕES E MARCAÇÕES](anexo/seccao-ii.md)
+[PARTE I](anexo/parte-i.md)
 
-[SECÇÃO III — GESTÃO DAS CLASSIFICAÇÕES](anexo/seccao-iii.md)
+[PARTE II…](anexo/parte-ii.md)
 
-[SECÇÃO IV — SEGURANÇA FÍSICA](anexo/seccao-iv.md)
+[Apêndices](anexo/apendices.md)
 
-[SECÇÃO V — REGRAS GERAIS SOBRE O PRINCÍPIO DA NECESSIDADE DE TER CONHECIMENTO E SOBRE HABILITAÇÃO DE SEGURANÇA](anexo/seccao-v.md)
+### PARTE I
 
-[SECÇÃO VI — PROCEDIMENTO PARA A HABILITAÇÃO DE SEGURANÇA DOS FUNCIONÁRIOS E OUTROS AGENTES DO SGC](anexo/seccao-vi.md)
+### PRINCÍPIOS DE BASE E NORMAS MÍNIMAS DE SEGURANÇA
 
-[SECÇÃO VII — ELABORAÇÃO, DISTRIBUIÇÃO, TRANSMISSÃO, ARMAZENAGEM E DESTRUIÇÃO DE MATERIAL CLASSIFICADO DA UE](anexo/seccao-vii.md)
+[INTRODUÇÃO](anexo/introducao.md)
 
-[Capítulo I — Elaboração e distribuição de documentos classificados da UE](anexo/capitulo-i.md)
+[PRINCÍPIOS DE BASE](anexo/principios-de-base.md)
 
-[Capítulo II — Transmissão de documentos classificados da UE](anexo/capitulo-ii.md)
+[ORGANIZAÇÃO DA SEGURANÇA](anexo/organizacao-da-seguranca.md)
 
-[Capítulo III — Meios técnicos de transmissão, eléctricos e outros](anexo/capitulo-iii.md)
+[SEGURANÇA DO PESSOAL](anexo/seguranca-do-pessoal.md)
 
-[Capítulo IV — Cópias, traduções e extractos de documentos classificados da UE](anexo/capitulo-iv.md)
+[SEGURANÇA FÍSICA](anexo/seguranca-fisica.md)
 
-[Capítulo V — Inventários e verificações, armazenagem e destruição de documentos classificados da UE](anexo/capitulo-v.md)
+[SEGURANÇA DAS INFORMAÇÕES (INFOSEC)](anexo/seguranca-das-informacoes-infosec.md)
 
-[Capítulo VI — Regras específicas aplicáveis aos documentos destinados ao Conselho](anexo/capitulo-vi.md)
+[MEDIDAS DE LUTA CONTRA A SABOTAGEM E CONTRA OUTRAS FORMAS DE DANOS INTENCIONAIS](anexo/medidas-de-luta-contra-a-sabotagem-e-contra-outras-formas-de.md)
 
-[SECÇÃO VIII — REGISTOS TRÈS SECRET UE/EU TOP SECRET](anexo/seccao-viii.md)
+[DIVULGAÇÃO DE INFORMAÇÕES CLASSIFICADAS A PAÍSES TERCEIROS OU ORGANIZAÇÕES INTERNACIONAIS](anexo/divulgacao-de-informacoes-classificadas-a-paises-terceiros-o.md)
 
-[SECÇÃO IX](anexo/seccao-ix.md)
+### PARTE II
 
-[SECÇÃO X — QUEBRAS DE SEGURANÇA E FUGAS DE INFORMAÇÕES CLASSIFICADAS DA UE](anexo/seccao-x.md)
+#### SECÇÃO I
 
-[SECÇÃO XI — PROTECÇÃO DAS INFORMAÇÕES TRATADAS EM SISTEMAS INFORMÁTICOS E DE COMUNICAÇÃO](anexo/seccao-xi.md)
+[ORGANIZAÇÃO DA SEGURANÇA NO CONSELHO DA UNIÃO EUROPEIA](anexo/organizacao-da-seguranca-no-conselho-da-uniao-europeia.md)
 
-[Capítulo I — Introdução](anexo/capitulo-i-2.md)
+#### SECÇÃO II
 
-[Capítulo II — Definições](anexo/capitulo-ii-2.md)
+[CLASSIFICAÇÕES E MARCAÇÕES](anexo/classificacoes-e-marcacoes.md)
 
-[Capítulo III — Responsabilidades em matéria de segurança](anexo/capitulo-iii-2.md)
+#### SECÇÃO III
 
-[Capítulo IV — Medidas de segurança não técnicas](anexo/capitulo-iv-2.md)
+[GESTÃO DAS CLASSIFICAÇÕES](anexo/gestao-das-classificacoes.md)
 
-[Capítulo V — Medidas de segurança técnicas](anexo/capitulo-v-2.md)
+#### SECÇÃO IV
 
-[Capítulo VI — Segurança durante o tratamento](anexo/capitulo-vi-2.md)
+[SEGURANÇA FÍSICA](anexo/seguranca-fisica-2.md)
 
-[Capítulo VII — Contratos públicos](anexo/capitulo-vii.md)
+#### SECÇÃO V
 
-[Capítulo VIII — Utilização temporária ou ocasional](anexo/capitulo-viii.md)
+[REGRAS GERAIS SOBRE O PRINCÍPIO DA NECESSIDADE DE TER CONHECIMENTO E SOBRE HABILITAÇÃO DE SEGURANÇA](anexo/regras-gerais-sobre-o-principio-da-necessidade-de-ter-conhec.md)
 
-[SECÇÃO XII — DIVULGAÇÃO DE INFORMAÇÕES CLASSIFICADAS DA UE A ESTADOS TERCEIROS OU ORGANIZAÇÕES INTERNACIONAIS](anexo/seccao-xii.md)
+#### SECÇÃO VI
+
+[PROCEDIMENTO PARA A HABILITAÇÃO DE SEGURANÇA DOS FUNCIONÁRIOS E OUTROS AGENTES DO SGC](anexo/procedimento-para-a-habilitacao-de-seguranca-dos-funcionario.md)
+
+#### SECÇÃO VII
+
+[ELABORAÇÃO, DISTRIBUIÇÃO, TRANSMISSÃO, ARMAZENAGEM E DESTRUIÇÃO DE MATERIAL CLASSIFICADO DA UE](anexo/elaboracao-distribuicao-transmissao-armazenagem-e-destruicao.md)
+
+#### SECÇÃO VIII
+
+[REGISTOS TRÈS SECRET UE/EU TOP SECRET](anexo/registos-tres-secret-ue-eu-top-secret.md)
+
+#### SECÇÃO IX
+
+[MEDIDAS DE SEGURANÇA A APLICAR POR OCASIÃO DE REUNIÕES ESPECÍFICAS REALIZADAS FORA DAS INSTALAÇÕES DO CONSELHO E QUE ENVOLVAM QUESTÕES DE ALTA SENSIBILIDADE](anexo/medidas-de-seguranca-a-aplicar-por-ocasiao-de-reunioes-espec.md)
+
+#### SECÇÃO X
+
+[QUEBRAS DE SEGURANÇA E FUGAS DE INFORMAÇÕES CLASSIFICADAS DA UE](anexo/quebras-de-seguranca-e-fugas-de-informacoes-classificadas-da.md)
+
+#### SECÇÃO XI
+
+[PROTECÇÃO DAS INFORMAÇÕES TRATADAS EM SISTEMAS INFORMÁTICOS E DE COMUNICAÇÃO](anexo/proteccao-das-informacoes-tratadas-em-sistemas-informaticos.md)
+
+#### SECÇÃO XII
+
+[DIVULGAÇÃO DE INFORMAÇÕES CLASSIFICADAS DA UE A ESTADOS TERCEIROS OU ORGANIZAÇÕES INTERNACIONAIS](anexo/divulgacao-de-informacoes-classificadas-da-ue-a-estados-terc.md)
+
+## Apêndice 1
+
+### Lista das autoridades nacionais de segurança
+
+[BÉLGICA](anexo/belgica.md)
+
+[REPÚBLICA CHECA](anexo/republica-checa.md)
+
+[DINAMARCA](anexo/dinamarca.md)
+
+[ALEMANHA](anexo/alemanha.md)
+
+[ESTÓNIA](anexo/estonia.md)
+
+[GRÉCIA](anexo/grecia.md)
+
+[ESPANHA](anexo/espanha.md)
+
+[FRANÇA](anexo/franca.md)
+
+[IRLANDA](anexo/irlanda.md)
+
+[ITÁLIA](anexo/italia.md)
+
+[CHIPRE](anexo/chipre.md)
+
+[LETÓNIA](anexo/letonia.md)
+
+[LITUÂNIA](anexo/lituania.md)
+
+[LUXEMBURGO](anexo/luxemburgo.md)
+
+[HUNGRIA](anexo/hungria.md)
+
+[MALTA](anexo/malta.md)
+
+[PAÍSES BAIXOS](anexo/paises-baixos.md)
+
+[ÁUSTRIA](anexo/austria.md)
+
+[POLÓNIA](anexo/polonia.md)
+
+[PORTUGAL](anexo/portugal.md)
+
+[ESLOVÉNIA](anexo/eslovenia.md)
+
+[ESLOVÁQUIA](anexo/eslovaquia.md)
+
+[FINLÂNDIA](anexo/finlandia.md)
+
+[SUÉCIA](anexo/suecia.md)
+
+[REINO UNIDO](anexo/reino-unido.md)
+
+[Apêndice 2](anexo/apendice-2.md)
+
+## Apêndice 3
+
+[Guia práticο de classificação](anexo/guia-pratic-de-classificacao.md)
+
+## Apêndice 4
+
+### Orientações para a divulgação de informações classificadas da UE a Estados terceiros ou organizações internacionais
+
+### Cooperação de nível 1
+
+[PROCEDIMENTOS](anexo/procedimentos.md)
+
+[REGRAS DE SEGURANÇA A APLICAR PELOS BENEFICIÁRIOS](anexo/regras-de-seguranca-a-aplicar-pelos-beneficiarios.md)
+
+## Apêndice 5
+
+### Orientações para a divulgação de informações classificadas da UE a Estados terceiros ou organizações internacionais
+
+### Cooperação de nível 2
+
+[PROCEDIMENTOS](anexo/procedimentos-2.md)
+
+[REGRAS DE SEGURANÇA A APLICAR PELOS BENEFICIÁRIOS](anexo/regras-de-seguranca-a-aplicar-pelos-beneficiarios-2.md)
+
+## Apêndice 6
+
+### Orientações para a divulgação de informações classificadas da UE a Estados terceiros ou organizações internacionais
+
+### Cooperação de nível 3
+
+[PROCEDIMENTOS](anexo/procedimentos-3.md)
+
+[REGRAS DE SEGURANÇA A APLICAR PELOS BENEFICIÁRIOS](anexo/regras-de-seguranca-a-aplicar-pelos-beneficiarios-3.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0001)) JO L 149 de 23.6.2000, p. 21.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0002)) Ver conclusões do Conselho de 10 de Novembro de 2000.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0003)) JO L 140 de 12.5.1998, p. 12.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0004)) JO C 239 de 23.8.2000, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0005)) Consta do apêndice 1 uma lista das ANS responsáveis pela segurança das informações classificadas da UE.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0006)) Sem prejuízo da Convenção de Viena de 1961 sobre as relações diplomáticas.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0007)) Consta do apêndice 2 um quadro comparativo dos graus de segurança da UE, da NATO, da UEO e dos Estados-Membros.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0008)) Desgraduação (*déclassement*) significa uma redução do grau de classificação; desclassificação (*déclassification*) significa a perda da confidencialidade, ou seja, a remoção da classificação.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0011)) Isto implica que a entidade de origem aplique o procedimento definido na secção III, ponto 9, no caso de todas as cópias distribuídas na UE.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0012)) Isto implica que a entidade de origem aplique o procedimento previsto na secção III, ponto 9, a todas as cópias distribuídas na UE.

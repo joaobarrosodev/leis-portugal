@@ -1,0 +1,11 @@
+#### SEGURANÇA FÍSICA
+
+15. O grau das medidas de segurança física a aplicar para assegurar a protecção das informações classificadas da UE deverá ser proporcional à classificação, ao volume e às ameaças para as informações ou para o material existente. Por conseguinte, haverá que evitar com cuidado tanto a sobreclassificação como a sub-classificação, bem como rever regularmente a classificação. Todos os detentores de informações classificadas da UE deverão seguir práticas uniformes em matéria de classificação dessas informações e respeitar normas comuns de protecção em matéria de armazenagem, envio e eliminação de informações e material que necessitem de protecção.
+
+16. Antes de abandonar os locais que contêm informações classificadas da UE, as pessoas responsáveis pela sua guarda devem assegurar que estas informações se encontram guardadas em condições de segurança e que todos os dispositivos de segurança foram activados (fechaduras, alarmes, etc.). Deverão ser efectuados outros controlos independentes após as horas de serviço.
+
+17. Os edifícios que albergam informações classificadas da UE ou sistemas de comunicações e de informação de importância capital para as missões devem ser protegidos contra o acesso não autorizado. A natureza da protecção concedida às informações classificadas da UE, por exemplo janelas com grades, fechaduras nas portas, guardas nas entradas, sistemas automatizados de controlo de acesso, controlos e patrulhas de segurança, sistemas de alarme, sistemas de detecção de intrusos e cães de guarda, dependerão: a) Da classificação, volume e localização no interior do edifício das informações e material a proteger; b) Da qualidade dos contentores de segurança para estas informações e material; e c) Da natureza física e localização do edifício.
+
+18. A natureza da protecção concedida aos sistemas de comunicações e de informação deverá igualmente depender de uma avaliação do que é necessário proteger e dos danos potenciais caso haja uma falha na segurança, consoante a natureza física e a localização do edifício em que o sistema se encontra, e consoante a localização do sistema no interior do edifício.
+
+19. Deverão ser elaborados previamente planos pormenorizados para a protecção das informações classificadas durante uma emergência local ou nacional.

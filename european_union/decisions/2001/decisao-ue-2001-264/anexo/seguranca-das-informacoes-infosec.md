@@ -1,0 +1,3 @@
+#### SEGURANÇA DAS INFORMAÇÕES (INFOSEC)
+
+20. A INFOSEC diz respeito à identificação e aplicação das medidas de segurança destinadas a proteger as informações tratadas, armazenadas ou enviadas através de sistemas de comunicações e informações ou de outros sistemas electrónicos contra a perda de confidencialidade, integridade ou disponibilidade, quer acidental quer intencional. Deverão ser tomadas contramedidas adequadas para impedir o acesso às informações da UE por utentes não autorizados, para impedir a recusa de acesso às informações da UE aos utentes autorizados, e para impedir a deturpação, a alteração ou a supressão não autorizadas de informações da UE.
