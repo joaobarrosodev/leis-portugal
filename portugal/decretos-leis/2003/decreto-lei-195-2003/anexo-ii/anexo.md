@@ -20,6 +20,8 @@ O conceito de «limites mínimos» exige a utilização de zero para o contribut
 
 O conceito de «limites médios» exige a utilização de metade do limite de quantificação calculando o contributo de cada congénere não quantificado para o TEQ.
 
+Exclusivamente para efeitos do presente diploma, o limite específico aceite de quantificação de um congénere individual será a concentração de um analito no extracto de uma amostra que produza uma resposta instrumental a dois iões diferentes, a qual será controlada com uma razão sinal/ruído (SR) de 3:1 para o sinal menos sensível e o cumprimento de requisitos básicos, tais como, por exemplo, o tempo de retenção e a razão isotópica, de acordo com o procedimento de determinação descrito no método EPA 1613, revisão B.
+
 3 - Requisitos de garantia da qualidade a cumprir na preparação da amostra:
 
 Devem ser tomadas medidas para evitar a contaminação cruzada em cada etapa do procedimento de amostragem e de análise;
@@ -135,3 +137,5 @@ O relatório deverá também incluir o teor de lípidos da amostra, bem como o m
 As recuperações de cada padrão interno devem ser disponibilizadas no caso de as recuperações estarem fora da gama mencionada no n.º 6, no caso de o limite máximo ser excedido e noutros casos mediante pedido.
 
 (nota 1) Não foram ainda apresentadas quaisquer provas de kits comercialmente disponíveis com base em bioensaios suficientemente sensíveis e fidedignos para serem utilizados na pré-selecção da presença de dioxinas aos níveis exigidos em amostras de genéros alimentícios e de alimentos para animais.
+
+> Alterado pelo/a [Decreto-Lei n.º 118/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2005-238021), publicado em 2005-07-18.
