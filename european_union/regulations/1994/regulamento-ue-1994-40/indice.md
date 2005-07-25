@@ -132,7 +132,7 @@
 
 ### INVESTIGAÇÃO
 
-[Artigo 39.º — Investigação](artigo-0039.md)
+[Artigo 39º — Investigação](artigo-0039.md)
 
 ## SECÇÃO 3
 
@@ -544,26 +544,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0001)) JO nº C 351 de 31. 12. 1980, p. 1 e JO nº C 230 de 31. 8. 1984, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0001)) JO nº C 351 de 31. 12. 1980, p. 1 e JO nº C 230 de 31. 8. 1984, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0002)) JO nº C 307 de 14. 11. 1983, p. 46 e JO nº C 280 de 28. 10. 1991, p. 153.
+> ([^2^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0002)) JO nº C 307 de 14. 11. 1983, p. 46 e JO nº C 280 de 28. 10. 1991, p. 153.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0003)) JO nº C 310 de 30. 11. 1981, p. 22.
+> ([^3^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0003)) JO nº C 310 de 30. 11. 1981, p. 22.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0004)) JO nº L 319 de 25. 11. 1988, p. 1, e rectificação no JO nº L 241 de 17. 8. 1989, p. 4.
+> ([^4^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0004)) JO nº L 319 de 25. 11. 1988, p. 1, e rectificação no JO nº L 241 de 17. 8. 1989, p. 4.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0005)) JO nº L 144 de 16. 6. 1993, p. 21.
+> ([^5^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0005)) JO nº L 144 de 16. 6. 1993, p. 21.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0006)) JO nº L 197 de 18. 7. 1987, p. 33.
+> ([^6^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0006)) JO nº L 197 de 18. 7. 1987, p. 33.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0011)) Directiva 2001/17/CE do Parlamento Europeu e do Conselho, de 19 de Março de 2001, relativa ao saneamento e à liquidação das empresas de seguros (JO L 110 de 20.4.2001, p. 28).
+> ([^7^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0011)) Directiva 2001/17/CE do Parlamento Europeu e do Conselho, de 19 de Março de 2001, relativa ao saneamento e à liquidação das empresas de seguros (JO L 110 de 20.4.2001, p. 28).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0012)) Directiva 2001/24/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das empresas de seguros (JO L 125 de 5.5.2001, p. 15).
+> ([^8^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0012)) Directiva 2001/24/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa ao saneamento e à liquidação das empresas de seguros (JO L 125 de 5.5.2001, p. 15).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0007)) JO L 145 de 31.5.2001, p. 43.
+> ([^9^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0007)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0008)) JO L 245 de 29.9.2003, p. 36.
+> ([^10^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0008)) JO L 245 de 29.9.2003, p. 36.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^11^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d5f334b5-5a01-4f94-88ee-436db9bfd3de.0017.03/DOC_1#src.E0010)) JO nº L 208 de 24. 7. 1992, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#src.E0010)) JO nº L 208 de 24. 7. 1992, p. 1.
