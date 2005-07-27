@@ -44,7 +44,7 @@ u) «Levedantes químicos» as substâncias ou combinações de substâncias que
 
 v) «Sequestrantes» as substâncias que formam complexos químicos com iões metálicos;
 
-x) «Estabilizadores» as substâncias que tornam possível a manutenção do estado físico-químico dos géneros alimentícios e dos quais fazem parte as substâncias que permitem a manutenção de uma dispersão homogénea de duas ou mais substâncias imiscíveis num género alimentício, bem como as substâncias que estabilizam, retêm ou intensificam a cor natural dos géneros alimentícios;
+x) «Estabilizadores» as substâncias que tornam possível a manutenção do estado físico-químico dos géneros alimentícios e dos quais fazem parte as substâncias que permitem a manutenção de uma dispersão homogénea de duas ou mais substâncias imiscíveis num género alimentício, as substâncias que estabilizam, retêm ou intensificam a cor natural dos géneros alimentícios e as substâncias que aumentam a capacidade de aglomeração do alimento, incluindo a formação de ligações cruzadas entre proteínas que permitem a aglomeração dos elementos alimentares para a formação de um alimento reconstituído;
 
 z) «Espessantes» as substâncias que aumentam a viscosidade dos géneros alimentícios.
 
@@ -53,5 +53,7 @@ z) «Espessantes» as substâncias que aumentam a viscosidade dos géneros alime
 3 - A expressão «quantum satis», constante nos anexos ao presente diploma, significa que não é especificado qualquer teor máximo, sendo, no entanto, os aditivos utilizados de acordo com as boas práticas de fabrico, em quantidade não superior à necessária para a obtenção do resultado pretendido e desde que não induzam em erro o consumidor.
 
 4 - Na acepção do presente diploma, a expressão «não preparados» significa que não foram submetidos a tratamento de que resulte uma alteração substancial do estado original dos géneros alimentícios, que podem, no entanto, ter sido, por exemplo, divididos, separados, cortados em fatias, desossados, picados, pelados, desbastados, descascados, triturados, cortados, limpos, aparados, ultracongelados ou congelados, refrigerados, moídos ou descorticados, e embalados ou não.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2005 - Diário da República n.º 32/2005, Série I-A de 2005-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2005-604193), em vigor a partir de 2005-07-27
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 363/98 - Diário da República n.º 268/1998, Série I-A de 1998-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-1998-230699), em vigor a partir de 1998-11-24
