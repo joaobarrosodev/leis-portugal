@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-07-31 | Regulamento (CE) n.o 1622/2000 da Comissão de 24 de Julho de 2000 |
 | 2004-05-01 | REGULAMENTO (CE) N. o 2451/2000 e mais 7 atos |
 | 2004-08-01 | REGULAMENTO (CE) N. o 1427/2004 e mais 1 ato |
+| 2005-07-27 | REGULAMENTO (CE) N. o 1163/2005 |

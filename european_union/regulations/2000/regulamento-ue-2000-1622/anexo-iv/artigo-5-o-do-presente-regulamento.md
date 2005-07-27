@@ -11,11 +11,11 @@ Os limites máximos de emprego das substâncias referidas no anexo IV do Regulam
 | Ácido metatartárico |  | 100 mg/l |
 | Sulfato cúprico |  | 1 g/hl, desde que o teor de cobre do produto tratado não exceda 1 mg/l |
 | Carvões de uso enológico | 100 g de produto seco por hectolitro | 100 g de produto seco por hectolitro |
-| Sais nutritivos: fosfato diamónico ou sulfato de amónio | 1 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/241ad9f7-6a97-4d88-99bb-8f373ac7631d.0010.03/DOC_1#E1001) | 0,3 g/l (expresso em sal), na elaboração de vinhos espumantes |
-| Sulfito de amónio ou bissulfito de amónio | 0,2 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/241ad9f7-6a97-4d88-99bb-8f373ac7631d.0010.03/DOC_1#E1001) |  |
+| Sais nutritivos: fosfato diamónico ou sulfato de amónio | 1 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/edfac7b4-01c6-4a88-b266-da31dbf3c143.0016.04/DOC_1#E1001) | 0,3 g/l (expresso em sal), na elaboração de vinhos espumantes |
+| Sulfito de amónio ou bissulfito de amónio | 0,2 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/edfac7b4-01c6-4a88-b266-da31dbf3c143.0016.04/DOC_1#E1001) |  |
 | Factores de crescimento: tiamina, sob a forma de cloridrato de tiamina | 0,6 mg/l (expresso em tiamina) | 0,6 mg/l (expresso em tiamina), na elaboração de vinhos espumantes |
 | Polivinilpolipirrolidona | 80 g/hl | 80 g/hl |
 | Tartarato de cálcio |  | 200 g/hl |
 | Fitato de cálcio |  | 8 g/hl |
-| Lisozima | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/241ad9f7-6a97-4d88-99bb-8f373ac7631d.0010.03/DOC_1#E1002) | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/241ad9f7-6a97-4d88-99bb-8f373ac7631d.0010.03/DOC_1#E1002) |
+| Lisozima | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/edfac7b4-01c6-4a88-b266-da31dbf3c143.0016.04/DOC_1#E1002) | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/edfac7b4-01c6-4a88-b266-da31dbf3c143.0016.04/DOC_1#E1002) |
 | (^1^)Estes produtos podem, igualmente, ser utilizados em conjunto, até ao limite global de 1 g/l, sem prejuízo do limite de 0,2 g/l acima indicado. (^2^)Quando a adição for efectuada ao mosto e ao vinho, a quantidade acumulada não pode exceder o limite de 500 mg/l |  |  |
