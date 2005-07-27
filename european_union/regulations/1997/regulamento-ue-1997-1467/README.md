@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-08-02 | Regulamento (CE) nº 1467/97 do Conselho de 7 de Julho de 1997 |
+| 2005-07-27 | REGULAMENTO (CE) N. o 1056/2005 |

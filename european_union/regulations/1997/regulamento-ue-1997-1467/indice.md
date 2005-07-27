@@ -2,13 +2,17 @@
 
 [preambulo](preambulo.md)
 
-#### SECÇÃO 1 — DEFINIÇÕES E AVALIAÇÕES
+## SECÇÃO 1
+
+### DEFINIÇÕES E AVALIAÇÕES
 
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
 
-#### SECÇÃO 2 — ACELERAÇÃO DO PROCEDIMENTO RELATIVO AOS DÉFICES EXCESSIVOS
+## SECÇÃO 2
+
+### ACELERAÇÃO DO PROCEDIMENTO RELATIVO AOS DÉFICES EXCESSIVOS
 
 [Artigo 3.º](artigo-0003.md)
 
@@ -22,13 +26,17 @@
 
 [Artigo 8](artigo-0008.md)
 
-#### SECÇÃO 3 — SUSPENSÃO E ACOMPANHAMENTO
+## SECÇÃO 3
+
+### SUSPENSÃO E ACOMPANHAMENTO
 
 [Artigo 9.º](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
 
-#### SECÇÃO 4 — SANÇÕES
+## SECÇÃO 4
+
+### SANÇÕES
 
 [Artigo 11.º](artigo-0011.md)
 
@@ -42,10 +50,26 @@
 
 [Artigo 16.º](artigo-0016.md)
 
-#### SECÇÃO 5 — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+## SECÇÃO 5
+
+### DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
 
-[ANEXO — PRAZOS APLICÁVEIS AO REINO UNIDO](anexo/anexo.md)
+## ANEXO
+
+[PRAZOS APLICÁVEIS AO REINO UNIDO](anexo/prazos-aplicaveis-ao-reino-unido.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/4b63e431-4896-4a54-87da-f7ef75f9bca5.0018.03/DOC_1#src.E0001)) JO n.º C 368 de 6. 12. 1996, p. 12.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/4b63e431-4896-4a54-87da-f7ef75f9bca5.0018.03/DOC_1#src.E0002)) JO n.º C 380 de 16. 12. 1996, p. 29.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/4b63e431-4896-4a54-87da-f7ef75f9bca5.0018.03/DOC_1#src.E0003)) Ver página 1 do presente Jornal Oficial.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/4b63e431-4896-4a54-87da-f7ef75f9bca5.0018.03/DOC_1#src.E0004)) JO n.º C 236 de 2. 8. 1997, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/4b63e431-4896-4a54-87da-f7ef75f9bca5.0018.03/DOC_1#src.E0005)) JO n.º L 332 de 31. 12. 1993, p. 7.
