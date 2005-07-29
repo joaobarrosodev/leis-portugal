@@ -1,0 +1,3 @@
+###### Artigo 6.º — Sistema informático de apoio à administração tributária
+
+As despesas com a aquisição ou locação, sob qualquer regime, instalação ou operacionalização de bens e serviços de informática que visem o aperfeiçoamento, desenvolvimento ou adaptação dos sistemas de informação de apoio à administração tributária e envolvam dados de natureza confidencial ou que se destinem a assegurar a luta contra a fraude e a evasão fiscal e a arrecadação e controlo das receitas tributárias podem realizar-se com recurso a procedimento por negociação ou ajuste directo, com dispensa de consulta, até aos limites comunitários.
