@@ -1,37 +1,29 @@
 #### PARTE B
 
-DK— Dinamarca, incluindo GL — Groenlândia e FO — ilhas Faroé;
+a) DK — Dinamarca, incluindo GL — Gronelândia e FO — ilhas Faroé
 
-ES— Espanha, incluindo território continental, ilhas Baleares, ilhas Canárias, Ceuta e Melilha;
+b) ES — Espanha, incluindo território continental, ilhas Baleares, ilhas Canárias, Ceuta e Melilha
 
-FR— França, incluindo GF — Guiana Francesa, GP — Guadalupe, MQ — Martinica e RE — Reunião;
+c) FR — França, incluindo GF — Guiana Francesa, GP — Guadalupe, MQ — Martinica e RE — Reunião
 
-GI— Gibraltar;
+d) GI — Gibraltar
 
-PT— Portugal, incluindo território continental, ilhas dos Açores e ilhas da Madeira;
+e) PT — Portugal, incluindo território continental, ilhas dos Açores e ilhas da Madeira
 
-Estados-Membros não referidos na parte A e nas alíneas a), b), c) e e) da presente secção.
+f) Estados-Membros não referidos na parte A e nas alíneas a), b), c) e e) da presente secção
 
-| AD | — | Andorra |
-| --- | --- | --- |
+AD — Andorra
 
-| CH | — | Suíça |
-| --- | --- | --- |
+CH — Suíça
 
-| IS | — | Islândia |
-| --- | --- | --- |
+IS — Islândia
 
-| LI | — | Liechtenstein |
-| --- | --- | --- |
+LI — Liechtenstein
 
-| MC | — | Mónaco |
-| --- | --- | --- |
+MC — Monaco
 
-| NO | — | Noruega |
-| --- | --- | --- |
+NO — Noruega
 
-| SM | — | São Marino |
-| --- | --- | --- |
+SM — São Marino
 
-| VA | — | Estado da Cidade do Vaticano |
-| --- | --- | --- |
+VA — Estado da Cidade do Vaticano

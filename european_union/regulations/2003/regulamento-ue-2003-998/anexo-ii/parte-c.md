@@ -1,105 +1,73 @@
 #### PARTE C
 
-| AC | — | Ilha da Ascensão |
-| --- | --- | --- |
+AC — ilha da Ascensão
 
-| AE | — | Emirados Árabes Unidos |
-| --- | --- | --- |
+AE — Emirados Árabes Unidos
 
-| AG | — | Antígua e Barbuda |
-| --- | --- | --- |
+AG — Antígua e Barbuda
 
-| AN | — | Antilhas Holandesas |
-| --- | --- | --- |
+AN — Antilhas Holandesas
 
-| AU | — | Austrália |
-| --- | --- | --- |
+AR — Argentina
 
-| AW | — | Aruba |
-| --- | --- | --- |
+AU — Austrália
 
-| BB | — | Barbados |
-| --- | --- | --- |
+AW — Aruba
 
-| BH | — | Barém |
-| --- | --- | --- |
+BB — Barbados
 
-| BM | — | Bermudas |
-| --- | --- | --- |
+BH — Barém
 
-| CA | — | Canadá |
-| --- | --- | --- |
+BM — Bermudas
 
-| CL | — | Chile |
-| --- | --- | --- |
+CA — Canadá
 
-| FJ | — | Fiji |
-| --- | --- | --- |
+CL — Chile
 
-| FK | — | Ilhas Falkland |
-| --- | --- | --- |
+FJ — Fiji
 
-| HK | — | Hong Kong |
-| --- | --- | --- |
+FK — Ilhas Falkland
 
-| HR | — | Croácia |
-| --- | --- | --- |
+HK — Hong Kong
 
-| JM | — | Jamaica |
-| --- | --- | --- |
+HR — Croácia
 
-| JP | — | Japão |
-| --- | --- | --- |
+JM — Jamaica
 
-| KN | — | São Cristóvão e Nevis |
-| --- | --- | --- |
+JP — Japão
 
-| KY | — | Ilhas Caimão |
-| --- | --- | --- |
+KN — São Cristóvão e Nevis
 
-| MS | — | Monserrate |
-| --- | --- | --- |
+KY — Ilhas Caimão
 
-| MU | — | Maurícia |
-| --- | --- | --- |
+MS — Monserrate
 
-| NC | — | Nova Caledónia |
-| --- | --- | --- |
+MU — Maurícia
 
-| NZ | — | Nova Zelândia |
-| --- | --- | --- |
+NC — Nova Caledónia
 
-| PF | — | Polinésia Francesa |
-| --- | --- | --- |
+NZ — Nova Zelândia
 
-| PM | — | São Pedro e Miquelon |
-| --- | --- | --- |
+PF — Polinésia Francesa
 
-| RU | — | Rússia |
-| --- | --- | --- |
+PM — São Pedro e Miquelon
 
-| SG | — | Singapura |
-| --- | --- | --- |
+RU — Federação Russa
 
-| SH | — | Santa Helena |
-| --- | --- | --- |
+SG — Singapura
 
-| TW | — | Taiwan |
-| --- | --- | --- |
+SH — Santa Helena
 
-| US | — | Estados Unidos da América |
-| --- | --- | --- |
+TW — Taiwan
 
-| VC | — | São Vicente e Granadinas |
-| --- | --- | --- |
+US — Estados Unidos da América
 
-| VU | — | Vanuatu |
-| --- | --- | --- |
+VC — São Vicente e Granadinas
 
-| WF | — | Wallis e Futuna |
-| --- | --- | --- |
+VU — Vanuatu
 
-| YT | — | Mayotte |
-| --- | --- | --- |
+WF — Wallis e Futuna
+
+YT — Mayotte
 
 ---
