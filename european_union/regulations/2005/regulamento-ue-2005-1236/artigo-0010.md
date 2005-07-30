@@ -1,0 +1,5 @@
+###### Artigo 10.º — Formalidades aduaneiras
+
+1. Ao cumprir as formalidades aduaneiras, o exportador ou importador deve apresentar o formulário que figura no anexo V, devidamente preenchido, como prova de obtenção da autorização necessária para proceder à exportação ou importação em causa. Se o documento não estiver redigido numa língua oficial do Estado-Membro em que são cumpridas as formalidades aduaneiras, poderá ser exigida ao exportador ou importador a apresentação de uma tradução nessa língua oficial.
+
+2. Se for feita uma declaração aduaneira para as mercadorias enumeradas nos anexos II ou III e se verificar que, ao abrigo do presente regulamento, não foi concedida nenhuma autorização para a exportação ou importação prevista, as autoridades aduaneiras apreenderão as mercadorias declaradas e chamarão a atenção para a possibilidade de solicitar uma autorização nos termos do presente regulamento. Se a autorização não for solicitada no prazo de seis meses após a apreensão, ou se a autoridade competente rejeitar o pedido, as autoridades aduaneiras disporão das mercadorias apreendidas nos termos da legislação nacional aplicável.
