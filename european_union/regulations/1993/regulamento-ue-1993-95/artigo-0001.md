@@ -1,6 +1,6 @@
-###### Artigo 1o
+###### Artigo 1.º — Âmbito de aplicação
 
-Âmbito de aplicação 1. O presente regulamento é aplicável à atribuição de faixas horárias nos aeroportos comunitários.
+1. O presente regulamento é aplicável aos aeroportos comunitários.
 
 2. A aplicação do presente regulamento ao aeroporto de Gibraltar entende-se sem prejuízo das disposições jurídicas do Reino de Espanha e do Reino Unido em relação ao diferendo a respeito da soberania sobre o território onde se encontra situado o aeroporto.
 

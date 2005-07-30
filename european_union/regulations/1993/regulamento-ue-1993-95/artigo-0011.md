@@ -1,0 +1,5 @@
+###### Artigo 11.º — Reclamações e direito de recurso
+
+1. Sem prejuízo dos direitos de recurso nos termos da legislação nacional, as reclamações relativas à aplicação do n.º 2 do artigo 7.º, dos artigos 8.º, 8.º-A e 10.º e dos n.^os^ 1 a 4 e 6 do artigo 14.º, devem ser apresentadas ao comité de coordenação. Este deve examinar o assunto no prazo de um mês a contar da apresentação da reclamação e, se possível, fazer propostas ao coordenador para resolução dos problemas. Caso não possa ser dada satisfação às reclamações, o Estado-Membro responsável poderá, no período suplementar de dois meses, prever a mediação de uma organização representativa das transportadoras aéreas ou dos aeroportos ou ainda de terceiros.
+
+2. Os Estados-Membros tomarão medidas apropriadas, de acordo com a legislação nacional, para proteger os coordenadores relativamente ao pagamento de indemnizações por danos relativos às suas funções nos termos do presente regulamento, excepto em casos de negligência grave ou de conduta dolosa.
