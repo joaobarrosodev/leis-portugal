@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Regime da transparência financeira
 
-1 - Sem prejuízo do disposto no artigo 13.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, as empresas públicas devem prestar informação, nos documentos de prestação de contas, em termos a regulamentar por portaria do Ministro das Finanças, sobre as relações financeiras estabelecidas com o Estado ou qualquer entidade pública, que envolvam, nomeadamente:
+1 - Sem prejuízo do disposto no artigo 13.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, as empresas públicas devem prestar informação, nos documentos de prestação de contas, em nota constante dos anexos às demonstrações financeiras, sobre as relações financeiras estabelecidas com o Estado ou qualquer entidade pública que envolvam, nomeadamente:
 
 a) Compensação de perdas de exploração;
 
@@ -21,3 +21,9 @@ a) Concessão de empréstimos à empresa, incluindo os empréstimos a descoberto
 b) Concessão de garantias à empresa, bem como as condições e prémios da respectiva emissão;
 
 c) Dividendos pagos e lucros não distribuídos.
+
+d) As convocatórias das assembleias de sócios e quaisquer outras informações pertinentes.
+
+3 - As informações previstas no número anterior podem ser prestadas em documento autónomo.
+
+> Alterado pelo/a [Decreto-Lei n.º 120/2005 - Diário da República n.º 142/2005, Série I-A de 2005-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2005-240042), em vigor a partir de 2005-07-31

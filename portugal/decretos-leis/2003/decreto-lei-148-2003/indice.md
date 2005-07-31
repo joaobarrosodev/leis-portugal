@@ -15,3 +15,5 @@
 [Artigo 6.º — Regime da transparência financeira](artigo-0006.md)
 
 [Artigo 7.º — Regime de apresentação de contas de exploração separadas](artigo-0007.md)
+
+[Assinatura](assinatura.md)
