@@ -26,9 +26,13 @@ c) Os direitos de crédito ou direitos patrimoniais sobre pessoas singulares ou 
 
 d) As participações sociais quando a sociedade participada tenha a sua sede, direcção efectiva ou estabelecimento estável em território nacional, desde que o adquirente tenha domicílio neste território;
 
-e) Os direitos de propriedade industrial, direitos de autor e direitos conexos registados ou sujeitos a registo em território nacional.
+e) Os valores monetários depositados em instituições com sede, direcção efectiva ou estabelecimento estável em território nacional, ou, não se tratando de valores monetários depositados, o autor da transmissão tenha domicílio, sede, direcção efectiva ou estabelecimento estável neste território;
+
+f) Os direitos de propriedade industrial, direitos de autor e direitos conexos registados ou sujeitos a registo em território nacional.
 
 5 - Nas transmissões gratuitas, consideram-se domiciliadas em território nacional as pessoas referidas no artigo 16.º do Código do IRS.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 

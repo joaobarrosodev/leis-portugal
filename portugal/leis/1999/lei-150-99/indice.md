@@ -56,7 +56,7 @@
 
 [Artigo 14.º — Valor tributável dos bens móveis](anexo-i/artigo-0014.md)
 
-[Artigo 15.º — Valor tributável de participações sociais e títulos de crédito](anexo-i/artigo-0015.md)
+[Artigo 15.º — Valor tributável de participações sociais, títulos de créditos e valores monetários](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Valor tributável dos estabelecimentos comerciais, industriais ou agrícolas](anexo-i/artigo-0016.md)
 
@@ -175,6 +175,8 @@
 [Artigo 62.º — Participação de inventário judicial](anexo-i/artigo-0062.md)
 
 [Artigo 63.º — Obrigações de fiscalização](anexo-i/artigo-0063.md)
+
+[Artigo 63.º-A — Levantamento de depósitos de valores monetários](anexo-i/artigo-0063-a.md)
 
 [Artigo 64.º — Cheques](anexo-i/artigo-0064.md)
 
