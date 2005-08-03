@@ -4,10 +4,12 @@
 
 a) Relativamente aos crimes aduaneiros, no director da direcção de serviços antifraude, nos processos por crimes que venham a ser indiciados no exercício das suas atribuições ou no exercício das atribuições das alfândegas e na Brigada Fiscal da Guarda Nacional Republicana, nos processos por crimes que venham a ser indiciados por estes no exercício das suas atribuições;
 
-b) Relativamente aos crimes fiscais, no director de finanças que exercer funções na área onde o crime tiver sido cometido ou no director da Direcção de Serviços de Prevenção e Inspecção Tributária nos processos por crimes que venham a ser indiciados por aquela no exercício das suas atribuições;
+b) Relativamente aos crimes fiscais, no director de finanças que exercer funções na área onde o crime tiver sido cometido ou no director da Direcção de Serviços de Inspecção Tributária ou no director da Direcção de Serviços de Investigação da Fraude e de Acções Especiais nos processos por crimes que venham a ser indiciados por estas no exercício das suas atribuições;
 
 c) Relativamente aos crimes contra a segurança social, nos presidentes das pessoas colectivas de direito público a quem estejam cometidas as atribuições nas áreas dos contribuintes e dos beneficiários.
 
 2 - Os actos de inquérito para cuja prática a competência é delegada nos termos do número anterior podem ser praticados pelos titulares dos órgãos e pelos funcionários e agentes dos respectivos serviços a quem tais funções sejam especialmente cometidas.
 
 3 - Se o mesmo facto constituir crime tributário e crime comum, pode o Ministério Público determinar a constituição de equipas também integradas por elementos a designar por outros órgãos de polícia criminal para procederem aos actos de inquérito.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, Suplemento n.º 1, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
