@@ -34,6 +34,10 @@
 
 [Artigo 12.º — Registo dos sistemas](artigo-0012.md)
 
-### Capítulo V — Disposição transitória
+### Capítulo V — Regime especial
 
-[Artigo 13.º — Disposição transitória](artigo-0013.md)
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
+
+[Artigo 13.º — Utilização de sistemas de vigilância rodoviária](artigo-0013.md)
+
+[Assinatura](assinatura.md)
