@@ -189,3 +189,7 @@
 [Artigo 78.º — Regime do Decreto-Lei n.º 294/97, de 24 de Outubro](artigo-0078.md)
 
 [Artigo 79.º — Entrada em vigor](artigo-0079.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

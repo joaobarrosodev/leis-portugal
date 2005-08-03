@@ -1,9 +1,5 @@
 ###### Artigo 25.º — Mobilização de activos e recuperação de créditos da segurança social
 
-Fica o Governo autorizado, através do Ministro da Segurança Social, da Família e da Criança, que terá a faculdade de delegar, a proceder:
+Fica o Governo autorizado, através do Ministro do Trabalho e da Solidariedade Social, que tem a faculdade de delegar, a proceder à anulação de créditos detidos pelo Instituto de Gestão Financeira da Segurança Social quando se verifique carecerem os mesmos de justificação ou estarem insuficientemente documentados ou quando a sua irrecuperabilidade decorra da inexistência de bens penhorados do devedor.
 
-a) No âmbito da recuperação de créditos e outros activos financeiros da segurança social, à alienação e à titularização dos créditos originados por dívidas dos contribuintes, bem como à cessão da gestão de créditos e outros activos financeiros, a título remunerado ou não;
-
-b) À contratação que se mostre necessária e mais adequada à realização das operações indicadas na alínea anterior, independentemente do seu valor, podendo ser precedida de procedimento por negociação, com ou sem prévia publicação de anúncio ou realizada por ajuste directo;
-
-c) À anulação de créditos detidos pelo Instituto de Gestão Financeira da Segurança Social, quando se verifique carecerem os mesmos de justificação ou estarem insuficientemente documentados ou quando a sua irrecuperabilidade decorra da inexistência de bens penhoráveis do devedor.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03

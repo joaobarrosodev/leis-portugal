@@ -2,4 +2,6 @@
 
 1 - Os saldos de gerência a que se refere o n.º 2 do artigo 26.º do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo Decreto-Lei n.º 247/85, de 12 de Julho, são transferidos para a segurança social e constituem receita do respectivo orçamento.
 
-2 - Os saldos referidos no número anterior que resultem de receitas provenientes da execução de programas co-financiados maioritariamente pelo Fundo Social Europeu podem ser mantidos no Instituto do Emprego e Formação Profissional, por despacho conjunto dos Ministros de Estado, das Actividades Económicas e do Trabalho e da Segurança Social, da Família e da Criança.
+2 - Os saldos referidos no número anterior que resultem de receitas provenientes da execução de programas co-financiados maioritariamente pelo Fundo Social Europeu podem ser mantidos no Instituto do Emprego e Formação Profissional, por despacho conjunto dos Ministros de Estado e das Finanças e do Trabalho e da Solidariedade Social.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
