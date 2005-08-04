@@ -16,4 +16,4 @@
 
 [Artigo 7.º — Isenção emolumentar](artigo-0007.md)
 
-[Artigo 8.º — Prazo de vigência](artigo-0008.md)
+[Artigo 8.º — Aplicação no tempo](artigo-0008.md)
