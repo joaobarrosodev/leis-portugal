@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-05-30 | Regulamento (CEE) nº 1365/75 do Conselho, de 26 de Maio de 1975 |
+| 2005-08-04 | M1 e mais 6 atos |

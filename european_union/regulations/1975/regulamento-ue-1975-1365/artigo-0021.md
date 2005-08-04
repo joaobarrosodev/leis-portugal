@@ -1,4 +1,4 @@
-###### Artigo 21o
+###### Artigo 21.º
 
 1. A responsabilidade contratual da Fundação será regulada pela lei aplicável ao contrato em causa.
 
