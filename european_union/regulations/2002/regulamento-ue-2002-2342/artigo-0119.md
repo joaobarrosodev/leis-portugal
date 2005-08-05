@@ -1,15 +1,19 @@
-###### Artigo 119.º — Disposições em matéria de publicidade dos contratos não abrangidos pelas directivas relativas a contratos públicos
+###### Artigo 119.º
 
-(Artigo 90.o do Regulamento Financeiro)
+Disposições em matéria de publicidade dos contratos não regidos pela Directiva 2004/18/CE e dos contratos referidos no seu anexo II B
 
-1. Os contratos com valor inferior aos limiares previstos nos artigos 157.o e 158.o e os contratos de serviços referidos no anexo Ia da Directiva 92/50/CEE serão objecto de publicidade adequada por forma a garantir a sua abertura á concorrência e a imparcialidade dos procedimentos de adjudicação de contratos. Esta publicidade incluirá:
+(Artigo 90.º do Regulamento Financeiro)
 
-a) Na ausência de um anúncio de concurso referido no n.o 3 do artigo 118.o, um convite à manifestação de interesse, no caso de contratos com objecto similar de valor igual ou superior ao montante referido no n.o 1 do artigo 128.o;
+1. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) Os contratos com valor inferior aos limiares fixados no artigo 158.º e os contratos de serviços referidos no anexo II B da Directiva 2004/18/CE serão objecto de publicidade adequada por forma a garantir a sua abertura à concorrência e a imparcialidade dos procedimentos de adjudicação de contratos.**◄** Esta publicidade incluirá:
 
-b) A publicação anual de uma lista de contratantes com indicação do objecto e montante do contrato adjudicado.
+a) Na ausência de um anúncio de concurso referido no n.º 3 do artigo 118.º, um convite à manifestação de interesse, no caso de contratos com objecto similar de valor igual ou superior ao montante referido no n.º 1 do artigo 128.º;
 
-2. No caso dos contratos relativos a imóveis, a lista dos Adjudicatárias deve ser objecto de uma publicação anual específica, na qual será referido o objecto e o montante dos contratos adjudicados. Esta lista será comunicada à Autoridade Orçamental; em relação à Comissão, será junta em anexo ao resumo dos relatórios anuais de actividade a que se refere o n.o 7 do artigo 60.o do Regulamento Financeiro.
+b) A publicação anual de uma lista de contratantes com indicação do objecto e montante do contrato adjudicado, relativamente aos contratos de valor igual ou superior a 13 800 euros.
 
-3. As informações relativas aos contratos de valor superior ou igual ao montante referido no n.o 1 do artigo 128.o serão transmitidos ao SPOCE; as listas anuais de adjudicatárias devem ser transmitidas ao SPOCE, o mais tardar, até ao dia 31 de Março subsequente ao encerramento do exercício.
+A publicação prevista na alínea b) do primeiro parágrafo não é obrigatória para os contratos específicos baseados num contrato-quadro.
 
-Para os outros contratos, a publicidade ex ante e a publicidade anual dos adjudicatárias efectuar-se-á através do sítio Internet das Instituições; a publicação ex post terá lugar até 31 de Março do exercício seguinte. Pode igualmente ser objecto de publicação no Jornal Oficial das Comunidades Europeias.
+2. Os contratos relativos a imóveis e os contratos declarados secretos referidos no n.º 1, alínea j), do artigo 126.º, serão unicamente objecto de uma publicação anual específica da lista dos contratantes, especificando o objecto e o montante do contrato adjudicado. Esta lista será comunicada à Autoridade Orçamental. Em relação à Comissão, será junta em anexo ao resumo dos relatórios anuais de actividade a que se refere o n.º 7 do artigo 60.º do Regulamento Financeiro.
+
+3. As informações relativas aos contratos de valor superior ou igual ao montante referido no n.º 1 do artigo 128.º serão transmitidos ao SPOCE; as listas anuais de adjudicatárias devem ser transmitidas ao SPOCE, o mais tardar, até ao dia 31 de Março subsequente ao encerramento do exercício.
+
+Para os outros contratos, a publicidade ex ante e a publicidade anual dos adjudicatárias efectuar-se-á através do sítio Internet das Instituições; a publicação ex post terá lugar até 31 de Março do exercício seguinte. Pode igualmente ser objecto de publicação no *Jornal Oficial das Comunidades Europeias*.

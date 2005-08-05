@@ -1,19 +1,25 @@
-###### Artigo 146.º — Comissão de avaliação das propostas e dos pedidos de participação
+###### Artigo 146.º
 
-(N.o 4 do artigo 98.o do Regulamento Financeiro)
+Comissão de avaliação das propostas e dos pedidos de participação
 
-1. Todos os pedidos de participação e propostas declarados conformes serão objecto de avaliação e classificação por um comité de avaliação com base nos critérios de exclusão, selecção e adjudicação previamente enunciados.
+(N.º 4 do artigo 98.º do Regulamento Financeiro)
 
-Esta comissão será nomeada pelo gestor orçamental competente para efeitos da formulação de um parecer consultivo, no que se refere a contratos de valor superior ao limiar fixado no n.o 2 do artigo 129.o
+1. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) Todos os pedidos de participação e propostas declarados conformes serão objecto de avaliação e classificados por uma comissão de avaliação constituída para cada uma das duas etapas com base, respectivamente, nos critérios de exclusão e de selecção, por um lado, e de adjudicação, por outro lado, previamente enunciados.**◄**
 
-2. A comissão de avaliação será composta, no mínimo, por três pessoas que representem, pelo menos, duas entidades orgânicas da Instituição em causa sem qualquer relação hierarquia entre si. No intuito de prevenir qualquer situação de conflito de interesses, estas pessoas estarão sujeitas às obrigações referidas no artigo 52.o do Regulamento Financeiro.
+Esta comissão será nomeada pelo gestor orçamental competente para efeitos da formulação de um parecer consultivo, no que se refere a contratos de valor superior ao limiar fixado no n.º 2 do artigo 129.º
 
-Nas representações e unidades locais a que se refere o artigo 254.o e na ausência de entidades distintas, não se aplicará a obrigação relativa às entidades orgânicas sem relação hierarquia entre si.
+2. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) A comissão de avaliação será composta, no mínimo, por três pessoas que representem, pelo menos, duas entidades orgânicas da Instituição em causa sem qualquer relação hierárquica entre si, das quais pela menos uma não depende do gestor orçamental competente. No intuito de prevenir qualquer situação de conflito de interesses, estas pessoas estarão sujeitas às obrigações referidas no artigo 52.º do Regulamento Financeiro.
+
+Nas representações e unidades locais a que se refere o artigo 254.º ou isoladas num Estado-Membro e na ausência de entidades distintas, não se aplicará a obrigação relativa às entidades orgânicas sem relação hierárquica entre si.**◄**
 
 A composição desta comissão pode ser idêntica à da comissão de abertura das propostas.
 
+Por decisão do gestor orçamental competente, esta comissão pode ser assistida por peritos externos. O gestor orçamental competente assegurar-se-á de que estes peritos respeitam as obrigações referidas no artigo 52.º do Regulamento Financeiro.
+
 3. Os pedidos de participação e as propostas que não contenham todos os elementos essenciais exigidos nos documentos do contrato ou que não correspondam às exigências específicas neles estabelecidas serão eliminadas.
 
-Contudo, a comissão de avaliação pode convidar os candidatos ou os proponentes a completar ou a explicitar os documentos comprovativos apresentados, relativos aos critérios de exclusão ou de selecção, num prazo por si fixado.
+Contudo, a comissão de avaliação ou a entidade adjudicante podem convidar os candidatos ou os proponentes a completar ou a explicitar os documentos comprovativos apresentados, relativos aos critérios de exclusão e de selecção, num prazo por elas fixado.
 
-4. No caso de propostas anormalmente baixas a que se refere o artigo 139.o, a comissão de avaliação solicitará as precisões que considere oportunas em matéria de composição da proposta.
+Serão consideradas admissíveis as propostas dos candidatos ou dos proponentes que não corresponderem aos casos de exclusão e que preencherem os critérios de selecção.
+
+4. No caso de propostas anormalmente baixas a que se refere o artigo 139.º, a comissão de avaliação solicitará as precisões que considere oportunas em matéria de composição da proposta.

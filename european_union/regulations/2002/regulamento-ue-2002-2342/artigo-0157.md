@@ -1,9 +1,11 @@
-###### Artigo 157.º — Limiares relativos aos anúncios de pré-informação
+###### Artigo 157.º
 
-(Artigo 105.o do Regulamento Financeiro)
+Limiares relativos aos anúncios de pré-informação
 
-Os limiares referidos no artigo 118.o para além dos quais será publicado um anúncio de pré-informação são fixados em:
+(Artigo 105.º do Regulamento Financeiro)
 
-a) 750000 euros, no caso dos contratos de fornecimentos e de serviços que figuram no anexo IA da Directiva 92/50/CEE;
+Os limiares referidos no artigo 118.º para além dos quais será publicado um anúncio de pré-informação são fixados em:
 
-b) 6.242.028 euros, no caso de contratos de obras.
+a) 750 000 euros, no caso dos contratos de fornecimentos e de serviços que figuram no anexo II A da Directiva 2004/18/CE;
+
+b) 5 923 000 euros, no caso de contratos de obras.

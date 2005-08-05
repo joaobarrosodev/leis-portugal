@@ -1,14 +1,86 @@
-**Regulamento (CE, Euratom) n.° 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.° 1605/200 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias** *Jornal Oficial nº L 357 de 31/12/2002 p. 0001 - 0071*
-
-Regulamento (CE, Euratom) n.o 2342/2002 da Comissão
-
 de 23 de Dezembro de 2002
 
-que estabelece as normas de execução do Regulamento (CE, Euratom) n.o 1605/200 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias
+que estabelece as normas de execução do [**►C1**](http://publications.europa.eu/resource/celex/32002R2342R%2801%29) Regulamento (CE, Euratom) n.º 1605/2002 do Conselho**◄**, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias
 
-ÍNDICE
-
->POSIÇÃO NUMA TABELA>
+| ÍNDICE |  |
+| --- | --- |
+|  | *PARTE I* |
+|  | TÍTULO I |
+|  | TÍTULO II |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | *Capítulo 3* |
+|  | *Capítulo 4* |
+|  | *Capítulo 5* |
+|  | *Capítulo 6* |
+|  | *Capítulo 7* |
+|  | TÍTULO III |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | TÍTULO IV |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | *Capítulo 3* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | Secção 3 |
+|  | Secção 4 |
+|  | *Capítulo 4* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | *Capítulo 5* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | Secção 3 |
+|  | Secção 4 |
+|  | Secção 5 |
+|  | *Capítulo 6* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | Secção 3 |
+|  | Secção 4 |
+|  | Secção 5 |
+|  | *Capítulo 7* |
+|  | *Capítulo 8* |
+|  | TÍTULO V |
+|  | *Capítulo 1* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | Secção 3 |
+|  | Secção 4 |
+|  | *Capítulo 2* |
+|  | TÍTULO VI |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | *Capítulo 3* |
+|  | *Capítulo 4* |
+|  | *Capítulo 5* |
+|  | TÍTULO VII |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | Secção 1 |
+|  | Secção 2 |
+|  | Secção 3 |
+|  | Secção 4 |
+|  | Secção 5 |
+|  | Secção 6 |
+|  | *Capítulo 3* |
+|  | *PARTE II* |
+|  | TÍTULO I |
+|  | TÍTULO II |
+|  | TÍTULO III |
+|  | *Capítulo 1* |
+|  | *Capítulo 2* |
+|  | *Capítulo 3* |
+|  | *Capítulo 4* |
+|  | *Capítulo 5* |
+|  | TÍTULO IV |
+|  | TÍTULO V |
+|  | *PARTE III* |
+|  | TÍTULO I |
+|  | TÍTULO II |
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
@@ -16,15 +88,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia da Energia Atómica,
 
-Tendo em conta o Regulamento (CE, Euratom) n.o 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias(1), e, nomeadamente, o seu artigo 183.o,
+Tendo em conta o Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^1^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 183.º,
 
 Após consulta do Parlamento Europeu, do Conselho, do Tribunal de Justiça das Comunidades Europeias, do Tribunal de Contas, do Comité Económico e Social Europeu, do Comité das Regiões, do Provedor de Justiça Europeu e da Autoridade Europeia para a Protecção de Dados,
 
-Considerando o seguinte:
+(1) As disposições do Regulamento (CE, Euratom) n.º 1605/2002 (em seguida, «o Regulamento Financeiro») foram simplificadas por forma a limitá-las aos princípios e definições essenciais relativos à elaboração, execução e controlo do orçamento geral das Comunidades Europeias (em seguida, «o orçamento»).
 
-(1) As disposições do Regulamento (CE, Euratom) n.o 1605/2002 (em seguida, "o Regulamento Financeiro") foram simplificadas por forma a limitá-las aos princípios e definições essenciais relativos à elaboração, execução e controlo do orçamento geral das Comunidades Europeias (em seguida, "o orçamento").
-
-(2) As presentes normas de execução devem, por conseguinte, não só completar o Regulamento Financeiro no que se refere às disposições que remetem expressamente para as normas de execução, como também no que se refere às disposições cuja aplicação exige a definição prévia de medidas de aplicação. É conveniente, com uma preocupação de clareza, substituir o Regulamento (Euratom, CECA, CE) n.o 3418/93 da Comissão, de 9 de Dezembro de 1993, que estabelece normas de execução de algumas disposições do Regulamento Financeiro de 21 de Dezembro de 1977(2), com a última redacção que lhe foi dada pelo Regulamento (CE) n.o 1687/2001(3).
+(2) As presentes normas de execução devem, por conseguinte, não só completar o Regulamento Financeiro no que se refere às disposições que remetem expressamente para as normas de execução, como também no que se refere às disposições cuja aplicação exige a definição prévia de medidas de aplicação. É conveniente, com uma preocupação de clareza, substituir o Regulamento (Euratom, CECA, CE) n.º 3418/93 da Comissão, de 9 de Dezembro de 1993, que estabelece normas de execução de algumas disposições do Regulamento Financeiro de 21 de Dezembro de 1977 ([^2^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0002)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1687/2001 ([^3^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0003)).
 
 (3) Importa, no intuito de assegurar a conformidade da regulamentação sectorial com os princípios orçamentais definidos pelo Regulamento Financeiro, recensear todos os actos regulamentares relativos à execução do orçamento e determinar que este inventário será elaborado pela Comissão e transmitido à Autoridade Orçamental.
 
@@ -38,7 +108,7 @@ Considerando o seguinte:
 
 (8) No caso do princípio da especificidade, convém definir com precisão o cálculo das percentagens das dotações que as Instituições podem transferir por força da sua autonomia e assegurar a plena informação da Autoridade Orçamental mediante uma justificação circunstanciada dos pedidos de transferência que lhe devam ser apresentados.
 
-(9) Em relação ao princípio da boa gestão financeira, é oportuno identificar os objectivos e a periodicidade mínima das avaliações ex ante intermédias e ex post dos programas e actividades, assim como as informações que devem ser incluídas na ficha financeira legislativa.
+(9) Em relação ao princípio da boa gestão financeira, é oportuno identificar os objectivos e a periodicidade mínima das avaliações *ex ante* intermédias e *ex post* dos programas e actividades, assim como as informações que devem ser incluídas na ficha financeira legislativa.
 
 (10) Em matéria de elaboração e de apresentação do orçamento, importa precisar o conteúdo da introdução geral do orçamento, dos documentos de trabalho a apresentar a título de apoio ao orçamento e das observações orçamentais, por forma a assegurar a plena informação da Autoridade Orçamental. No contexto da nova apresentação do orçamento por actividades (OPA), a definição e classificação das dotações administrativas são também precisadas.
 
@@ -62,15 +132,15 @@ Considerando o seguinte:
 
 (20) Uma vez definidas as missões e responsabilidades de cada interveniente, a sua responsabilização só pode ocorrer nas condições previstas no Estatuto aplicável aos funcionários das Comunidades Europeias e no regime aplicável aos outros agentes. Não obstante, deve ser criada uma nova instância especializada, nas condições adequadas a cada Instituição, a fim de caracterizar a existência de uma irregularidade de carácter financeiro. As modalidades segundo as quais o gestor orçamental pode solicitar a confirmação de uma instrução e ficar, deste modo, eximido da sua responsabilidade devem também ser precisadas.
 
-(21) Em matéria de receitas, para além do caso concreto dos recursos próprios previstos no Regulamento (CE, Euratom) n.o 1150/2000 do Conselho, de 22 de Maio de 2000, relativo à aplicação da Decisão 94/728/CE, Euratom relativa ao sistema de recursos próprios das Comunidades(4), convém precisar as tarefas e controlos da responsabilidade dos gestores orçamentais nas diferentes etapas do procedimento: elaboração das previsões de crédito, emissão da ordem de cobrança e envio da nota de débito informando o devedor do apuramento dos créditos, cálculo de eventuais juros de mora e, por fim, decisão de renúncia ao crédito, se for caso disso, no respeito dos critérios que garantem a observância do princípio da boa gestão financeira. O papel do contabilista na cobrança das receitas e na eventual concessão de prazos de pagamento deve ser igualmente precisado.
+(21) Em matéria de receitas, para além do caso concreto dos recursos próprios previstos no Regulamento (CE, Euratom) n.º 1150/2000 do Conselho, de 22 de Maio de 2000, relativo à aplicação da Decisão 94/728/CE, Euratom relativa ao sistema de recursos próprios das Comunidades ([^4^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0004)), convém precisar as tarefas e controlos da responsabilidade dos gestores orçamentais nas diferentes etapas do procedimento: elaboração das previsões de crédito, emissão da ordem de cobrança e envio da nota de débito informando o devedor do apuramento dos créditos, cálculo de eventuais juros de mora e, por fim, decisão de renúncia ao crédito, se for caso disso, no respeito dos critérios que garantem a observância do princípio da boa gestão financeira. O papel do contabilista na cobrança das receitas e na eventual concessão de prazos de pagamento deve ser igualmente precisado.
 
 (22) Em matéria de despesas, importa, antes de mais, definir a articulação entre decisão de financiamento, autorização global e autorização individual, bem como as características destas diferentes etapas. A distinção entre autorização global e individual depende do grau de identificação dos beneficiários e dos montantes em causa. As autorizações provisionais ficam reservadas às despesas administrativas correntes e ás despesas do FEOGA. No intuito de limitar o montante das autorizações pendentes, convém prever a anulação das dotações correspondentes a autorizações que não foram objecto de qualquer pagamento num período de três anos.
 
-(23) Convém, em seguida, clarificar a articulação entre as operações de liquidação, de emissão das ordens de pagamento e de pagamento e os controlos que os gestores orçamentais devem efectuar aquando da liquidação de despesas, mediante a inscrição da menção "Visto; a pagar", e por ocasião da emissão da ordem de pagamento, através da quitação liberatória, pela qual este interveniente passa a ser, doravante, o único responsável. É conveniente referir os documentos comprovativos que devem apoiar os pagamentos e indicar as regras de apuramento de pré-financiamentos e de pagamentos intermédios. Por fim, devem ser precisados os prazos referentes às operações de liquidação e de pagamento, tomando em consideração a Directiva 2000/35/CE do Parlamento Europeu e do Conselho, de 29 de Junho de 2000, que estabelece medidas de luta contra os atrasos de pagamento nas transacções comerciais(5).
+(23) Convém, em seguida, clarificar a articulação entre as operações de liquidação, de emissão das ordens de pagamento e de pagamento e os controlos que os gestores orçamentais devem efectuar aquando da liquidação de despesas, mediante a inscrição da menção «Visto; a pagar», e por ocasião da emissão da ordem de pagamento, através da quitação liberatória, pela qual este interveniente passa a ser, doravante, o único responsável. É conveniente referir os documentos comprovativos que devem apoiar os pagamentos e indicar as regras de apuramento de pré-financiamentos e de pagamentos intermédios. Por fim, devem ser precisados os prazos referentes às operações de liquidação e de pagamento, tomando em consideração a Directiva 2000/35/CE do Parlamento Europeu e do Conselho, de 29 de Junho de 2000, que estabelece medidas de luta contra os atrasos de pagamento nas transacções comerciais ([^5^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0005)).
 
 (24) Em matéria de auditoria interna, convém definir as modalidades de nomeação do auditor e garantir a sua independência no seio da Instituição que o nomeou e à qual deve prestar contas do seu trabalho. A Autoridade Orçamental deve ser informada de qualquer medida associada à respectiva nomeação ou cessação de funções.
 
-(25) Em matéria de contratos públicos, optou-se por inserir no presente regulamento as disposições das Directivas do Conselho 92/50/CEE(6), 93/36/CEE(7) e 93/37/CEE(8), com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão(9), relativas aos processos de adjudicação de contratos públicos de serviços, de fornecimentos e de obras. Tal pressupõe, antes de mais, a definição dos diferentes tipos de contratos, das medidas de publicidade aplicáveis, dos casos de recurso e das principais características dos procedimentos existentes, a especificação dos critérios de selecção e das possíveis modalidades de adjudicação, das modalidades de acesso aos documentos do convite para concorrer e de comunicação com os proponentes ou candidatos, bem como, nos casos em que a Comissão adjudica contratos por sua própria conta, dos diferentes limiares aplicáveis e das modalidades de estimativa do valor dos contratos a adjudicar.
+(25) Em matéria de contratos públicos, optou-se por inserir no presente regulamento as disposições das Directivas do Conselho 92/50/CEE ([^6^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0006)), 93/36/CEE ([^7^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0007)) e 93/37/CEE ([^8^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0008)), com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão ([^9^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0009)), relativas aos processos de adjudicação de contratos públicos de serviços, de fornecimentos e de obras. Tal pressupõe, antes de mais, a definição dos diferentes tipos de contratos, das medidas de publicidade aplicáveis, dos casos de recurso e das principais características dos procedimentos existentes, a especificação dos critérios de selecção e das possíveis modalidades de adjudicação, das modalidades de acesso aos documentos do convite para concorrer e de comunicação com os proponentes ou candidatos, bem como, nos casos em que a Comissão adjudica contratos por sua própria conta, dos diferentes limiares aplicáveis e das modalidades de estimativa do valor dos contratos a adjudicar.
 
 (26) Os procedimentos de adjudicação de contratos têm por finalidade satisfazer nas melhores condições possíveis as necessidades das Instituições, no respeito da igualdade de acesso aos contratos públicos, bem como dos princípios da transparência e da não discriminação. Numa perspectiva de transparência e de igualdade de tratamento dos candidatos, mas também da plena responsabilidade dos gestores orçamentais na escolha final, é conveniente que sejam descritos o procedimento de abertura e, seguidamente, de avaliação dos pedidos de participação e das propostas, de nomeação de uma comissão e da decisão de adjudicação, fundamentada e documentada, que incumbe, em última análise, à entidade adjudicante. As garantias financeiras exigíveis a título da protecção dos interesses financeiros das Comunidades devem ser igualmente especificadas.
 
@@ -100,9 +170,9 @@ Considerando o seguinte:
 
 (39) Em matéria de acções externas, as normas de execução, tal como o próprio Regulamento Financeiro, visam introduzir disposições derrogatórias que tomem em consideração as especificidades operacionais do domínio das acções externas, essencialmente em matéria de adjudicação de contratos e de concessão de subvenções;
 
-(40) No que refere à adjudicação de contratos, as presentes normas de execução retomam a substância das disposições da Decisão da Comissão, de 10 de Novembro de 1999, relativa à simplificação dos sistemas de gestão dos contratos adjudicados no âmbito dos programas de cooperação implementados pelas Direcções-Gerais das Relações Externas(10), pelo que estabelecem disposições em matéria de contratos distintas das do direito comum a nível, designadamente, dos limiares fixados e das modalidades de gestão adaptadas às acções externas.
+(40) No que refere à adjudicação de contratos, as presentes normas de execução retomam a substância das disposições da Decisão da Comissão, de 10 de Novembro de 1999, relativa à simplificação dos sistemas de gestão dos contratos adjudicados no âmbito dos programas de cooperação implementados pelas Direcções-Gerais das Relações Externas ([^10^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0010)), pelo que estabelecem disposições em matéria de contratos distintas das do direito comum a nível, designadamente, dos limiares fixados e das modalidades de gestão adaptadas às acções externas.
 
-(41) No domínio das subvenções, convém discriminar os tipos de acção que podem beneficiar de uma derrogação ao princípio de co-financiamento referido no artigo 109.o do Regulamento Financeiro. Trata-se, concretamente, da ajuda humanitária e de ajudas em situações de crise, bem como de acções que visam a protecção da saúde ou dos direitos fundamentais das populações.
+(41) No domínio das subvenções, convém discriminar os tipos de acção que podem beneficiar de uma derrogação ao princípio de co-financiamento referido no artigo 109.º do Regulamento Financeiro. Trata-se, concretamente, da ajuda humanitária e de ajudas em situações de crise, bem como de acções que visam a protecção da saúde ou dos direitos fundamentais das populações.
 
 (42) Por forma a garantir a boa gestão das dotações comunitárias, importa ainda precisar as condições prévias e o enquadramento convencional a criar em caso de descentralização da gestão das dotações e em caso de recurso a fundos para adiantamentos.
 
@@ -110,7 +180,7 @@ Considerando o seguinte:
 
 (44) No atinente às dotações administrativas, cada Instituição deve informar a Autoridade Orçamental das operações imobiliárias significativas em curso, ou seja, as que implicam um aumento do parque imobiliário.
 
-(45) É conveniente identificar os organismos susceptíveis de beneficiar de subvenções do orçamento e que devem ser objecto de um enquadramento regulamentar nas condições previstas no artigo 185.o do Regulamento Financeiro.
+(45) É conveniente identificar os organismos susceptíveis de beneficiar de subvenções do orçamento e que devem ser objecto de um enquadramento regulamentar nas condições previstas no artigo 185.º do Regulamento Financeiro.
 
 (46) Importa actualizar regularmente os diferentes limiares e montantes referidos no presente regulamento, indexando-os ao índice de inflação registado na Comunidade, à excepção dos limiares aplicáveis no âmbito de contratos públicos,
 

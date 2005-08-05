@@ -1,8 +1,10 @@
-###### Artigo 249.º — Documentos relacionados com o convite a concorrer
+###### Artigo 249.º
 
-(Artigo 167.o do Regulamento Financeiro)
+Documentos relacionados com o convite a concorrer
 
-1. Os documentos do convite a concorrer referidos no artigo 130.o serão elaborados com base nas melhores práticas internacionais e em conformidade com as disposições do presente capítulo, no que se refere ás medidas de publicidade e contactos entre a entidade adjudicante e os proponentes.
+(Artigo 167.º do Regulamento Financeiro)
+
+1. Os documentos do convite a concorrer referidos no artigo 130.º serão elaborados com base nas melhores práticas internacionais e em conformidade com as disposições do presente capítulo, no que se refere ás medidas de publicidade e contactos entre a entidade adjudicante e os proponentes.
 
 2. No caso de contratos de serviços, os documentos do concurso incluirão:
 
@@ -64,7 +66,7 @@ h) Formulários de garantias bancárias ou de instituições semelhantes, para:
 
 i) A apresentação de uma proposta;
 
-ii) Os pagamentos de adiamentos;
+ii) [**►C2**](http://publications.europa.eu/resource/celex/32002R2342R%2802%29) Os pagamentos de pré-financiamentos;**◄**
 
 iii) A boa execução.
 
@@ -98,4 +100,4 @@ ii) Os pagamentos de pré-financiamentos; e
 
 iii) A boa execução.
 
-5. Em caso de contradição, as condições específicas referidas no n.o 2, alínea d), no n.o 3, alínea c), e no n.o 4, alínea c), prevalecem relativamente às condições gerais.
+5. Em caso de contradição, as condições específicas referidas no n.º 2, alínea d), no n.º 3, alínea c), e no n.º 4, alínea c), prevalecem relativamente às condições gerais.

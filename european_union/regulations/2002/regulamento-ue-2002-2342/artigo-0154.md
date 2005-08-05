@@ -1,5 +1,7 @@
-###### Artigo 154.º — Identificação do nível adequado para efeito do cálculo dos limiares
+###### Artigo 154.º
 
-(Artigo 104.o do Regulamento Financeiro)
+Identificação do nível adequado para efeito do cálculo dos limiares
 
-Incumbe aos gestores orçamentais delegados ou subdelegados de cada Instituição avaliar se os limiares referidos no artigo 105.o do Regulamento Financeiro são atingidos.
+(Artigos 104.º e 105.º do Regulamento Financeiro)
+
+Incumbe aos gestores orçamentais delegados ou subdelegados de cada Instituição avaliar se os limiares referidos no artigo 105.º do Regulamento Financeiro são atingidos.

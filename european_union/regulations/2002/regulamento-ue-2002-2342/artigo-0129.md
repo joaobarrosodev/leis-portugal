@@ -1,11 +1,13 @@
-###### Artigo 129.º — Contratos de reduzido valor
+###### Artigo 129.º
 
-(Artigo 91.o do Regulamento Financeiro)
+Contratos de reduzido valor
 
-1. Os contratos de valor inferior a 50000 euros podem ser objecto de um concurso limitado com consulta de pelo menos cinco candidatos, sem convite à manifestação de interesse, sob reserva do disposto nos artigos 126.o e 127.o.
+(Artigo 91.º do Regulamento Financeiro)
 
-2. Os contratos de valor inferior a 13800 euros podem ser objecto de um procedimento por negociação com, pelo menos, três candidatos.
+1. Os contratos de valor inferior a 50 000 euros podem ser objecto de um concurso limitado com consulta de pelo menos cinco candidatos, sem convite à manifestação de interesse, sob reserva do disposto nos artigos 126.º e 127.º.
 
-3. Os contratos de valor inferior à 1050 euros podem ser objecto de uma só proposta, no âmbito de um procedimento por negociação.
+2. Os contratos de valor inferior a 13 800 euros podem ser objecto de um procedimento por negociação com, pelo menos, três candidatos.
 
-4. Os pagamentos efectuados no âmbito de fundos para adiamentos ou os relativos a despesas de comunicação destinadas à cobertura da actualidade comunitária pelas Instituições podem ter lugar mediante simples reembolso de factura, sem aceitação prévia de uma proposta, sempre que as despesas em causa forem inferiores a 200 euros.
+3. Os contratos de valor inferior a 3 500 euros podem ser objecto de uma só proposta.
+
+4. Os pagamentos efectuados relativamente a despesas de montante inferior a 200 euros podem ter lugar mediante simples reembolso de factura, sem que seja necessária a aceitação prévia de uma proposta.

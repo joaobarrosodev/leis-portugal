@@ -1,21 +1,35 @@
-###### Artigo 118.º — Disposições em matéria de publicidade dos contratos regidos pelas Directivas relativas aos contratos públicos
+###### Artigo 118.º
 
-(Artigo 90.o do Regulamento Financeiro)
+Disposições em matéria de publicidade dos contratos regidos pela Directiva 2004/18/CE com excepção dos contratos referidos no seu anexo II B
 
-1. A publicação incluirá um anúncio de informação prévia, um anúncio de contrato e um anúncio de adjudicação.
+(Artigo 90.º do Regulamento Financeiro)
 
-2. O anúncio de informação prévia consiste num anúncio, através do qual as entidades adjudicantes dão a conhecer, a título indicativo, o montante total previsto dos contratos, por categoria de serviços ou grupos de produtos, e as características essenciais dos contratos de obras que tencionam adjudicar durante um exercício orçamental, quando o montante total estimado for igual ou superior aos limiares previstos no artigo 157.o
+1. A publicação para os contratos cujo valor seja igual ou superior aos limiares referidos nos artigos 157.º e 158.º incluirá um anúncio de informação prévia, um anúncio de contrato ou um anúncio de contrato simplificado e um anúncio de adjudicação.
 
-O referido anúncio deve ser enviado ao Serviço das Publicações Oficiais (SPOCE) o mais rapidamente possível e, de qualquer modo, até 31 de Março de cada exercício, no caso dos contratos de fornecimentos e de serviços, e o mais rapidamente possível após a decisão que autoriza o programa, no caso de contratos de obras.
+2. O anúncio de informação prévia consiste num anúncio, através do qual as entidades adjudicantes dão a conhecer, a título indicativo, o montante total previsto dos contratos e contratos-quadro, por categoria de serviços ou grupos de produtos, e as características essenciais dos contratos de obras que tencionam adjudicar durante um exercício orçamental, com exclusão dos contratos que seguem o procedimento por negociação sem publicação prévia de anúncio de contrato. Apenas será obrigatório quando o montante total estimado dos contratos for igual ou superior aos limiares previstos no artigo 157.º e a entidade adjudicante entender recorrer à faculdade de reduzir os prazos de recepção das propostas nos termos do n.º 4 do artigo 140.º.
 
-3. O anúncio de contrato permite às entidades adjudicantes comunicar a sua intenção de lançar um procedimento de adjudicação de um contrato. É obrigatório no caso de contratos cujo valor estimado seja igual ou superior aos limiares fixados no n.o 1, alíneas a) e c), do artigo 158.o
+O anúncio de informação prévia será publicado pelo Serviço das Publicações Oficiais das Comunidades Europeias (SPOCE) ou pelas próprias entidades adjudicantes no respectivo «perfil de adquirente» como referido no ponto 2, alínea b), do anexo VIII da Directiva 2004/18/CE.
 
-Em caso de concurso público, especificará a data, hora e local da reunião da comissão de abertura, que será aberta aos proponentes.
+O anúncio de informação prévia deve ser enviado ao SPOCE ou publicado no perfil de adquirente logo que possível e, de qualquer modo, o mais tardar a 31 de Março de cada exercício, no caso dos contratos de fornecimentos e de serviços, e o mais rapidamente possível após a decisão que autoriza o programa, no caso de contratos de obras.
+
+As entidades adjudicantes que publiquem o anúncio de informação prévia no seu perfil de adquirente enviarão ao SPOCE, por meio electrónico em conformidade com o formato e as modalidades de transmissão indicadas no ponto 3 do anexo VIII da Directiva 2004/18/CE, um anúncio que refira a publicação daquele anúncio de informação prévia no referido perfil de adquirente.
+
+3. O anúncio de contrato permite às entidades adjudicantes comunicar a sua intenção de lançar um procedimento de adjudicação de um contrato ou de um contrato-quadro ou de introdução de um sistema de aquisição dinâmico, em conformidade com o artigo 125.º-A. É obrigatório no caso de contratos cujo valor estimado seja igual ou superior aos limiares fixados no n.º 1, alíneas a) e c) do artigo 158.º, sem prejuízo dos contratos celebrados após um procedimento por negociação referidos no artigo 126.º. Não é obrigatório para os contratos específicos baseados nos contratos-quadro.
+
+As entidades adjudicantes que desejem adjudicar um contrato específico com base num sistema de aquisição dinâmico comunicarão a sua intenção por meio de um anúncio de contrato simplificado.
+
+Em caso de concurso público, o anúncio de contrato especificará as datas, hora e, caso necessário, local da reunião da comissão de abertura, que será aberta aos proponentes.
+
+As entidades adjudicantes especificarão se autorizam ou não as variantes e os níveis mínimos de capacidade exigidos se recorrerem à possibilidade prevista no n.º 2, segundo parágrafo, do artigo 135.º Indicarão os critérios de selecção referidos no artigo 135.º que entendem utilizar, o número mínimo de candidatos que prevêem convidar e, se for caso disso, o respectivo número máximo, bem como os critérios objectivos e não discriminatórios que entendem utilizar para restringir esse número, nos termos do n.º 1, segundo parágrafo, do artigo 123.º.
+
+No caso de a documentação do convite a concorrer ser de acesso livre, directo e completo por meio electrónico, nomeadamente nos sistemas de aquisição dinâmicos referidos no artigo 125.º-A, o endereço internet no qual esses documentos podem ser consultados constará do anúncio de contrato.
 
 As entidades adjudicantes que pretendam organizar um concurso para trabalhos de concepção darão a conhecer a sua intenção mediante um anúncio.
 
-4. O anúncio de adjudicação dará a conhecer os resultados do procedimento de adjudicação de contratos públicos. É obrigatório no caso de contratos cujo valor seja igual ou superior aos limiares fixados no artigo 158.o Este anúncio não é obrigatório para os contratos específicos adjudicados em conformidade com um contrato-quadro.
+4. O anúncio de adjudicação dará a conhecer os resultados do procedimento de adjudicação de contratos, de contratos-quadro ou de contratos com base num sistema de aquisição dinâmico. É obrigatório no caso de contratos cujo valor seja igual ou superior aos limiares fixados no artigo 158.º. Não é obrigatório para os contratos específicos baseados nos contratos-quadro.
 
-Este anúncio deve ser enviado ao SPOCE o mais tardar quarenta e oito dias de calendário após o encerramento do procedimento, ou seja, a contar da data de assinatura do contrato.
+Este anúncio de adjudicação deve ser enviado ao SPOCE o mais tardar quarenta e oito dias de calendário após o encerramento do procedimento, ou seja, a contar da data de assinatura do contrato ou do contrato-quadro. No entanto, os anúncios relativos aos contratos com base num sistema de aquisição dinâmico podem ser agrupados numa base trimestral. Serão depois enviados ao SPOCE o mais tardar quarenta e oito dias após o final de cada trimestre.
 
-5. Os anúncios serão redigidos em conformidade com os modelos anexos à Directiva 2001/78/CE.
+As entidades adjudicantes que organizaram um concurso enviarão ao SPOCE um anúncio relativo aos resultados.
+
+5. Os anúncios serão redigidos em conformidade com os formulários-tipo adoptados pela Comissão em aplicação da Directiva 2004/18/CE.

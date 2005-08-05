@@ -1,9 +1,11 @@
-###### Artigo 13.º — Produto das sanções aplicadas aos Estados-Membros declarados em situação de défice excessivo
+###### Artigo 13.º
 
-[N.o 1, alínea b), do artigo 18.o do Regulamento Financeiro]
+Produto das sanções aplicadas aos Estados-Membros declarados em situação de défice excessivo
 
-A estrutura de acolhimento orçamental para o produto das sanções referidas na secção 4 do Regulamento (CE) n.o 1467/97 do Conselho(12) é a seguinte:
+[N.º 1, alínea b), do artigo 18.º do Regulamento Financeiro]
 
-a) É aberta, no mapa de receitas, uma rubrica orçamental pro memoria destinada à inscrição dos juros referentes a estes montantes;
+A estrutura de acolhimento orçamental para o produto das sanções referidas na secção 4 do Regulamento (CE) n.º 1467/97 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0012)) é a seguinte:
 
-b) Paralelamente, e sem prejuízo do disposto no artigo 74.o do Regulamento Financeiro, a inscrição desses montantes no mapa de receitas dará lugar à abertura, numa rubrica do mapa de despesas, de dotações de autorização e de pagamento. Estas dotações serão executadas em conformidade com o artigo 17.o do Regulamento Financeiro.
+a) É aberta, no mapa de receitas, uma rubrica orçamental *pro memoria* destinada à inscrição dos juros referentes a estes montantes;
+
+b) Paralelamente, e sem prejuízo do disposto no artigo 74.º do Regulamento Financeiro, a inscrição desses montantes no mapa de receitas dará lugar à abertura, numa rubrica do mapa de despesas, de dotações de autorização e de pagamento. Estas dotações serão executadas em conformidade com o artigo 17.º do Regulamento Financeiro.

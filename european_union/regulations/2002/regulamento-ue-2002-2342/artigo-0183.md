@@ -1,13 +1,15 @@
-###### Artigo 183.º — Suspensão e redução do montante de subvenções
+###### Artigo 183.º
 
-(Artigo 119.o do Regulamento Financeiro)
+Suspensão e redução do montante de subvenções
 
-1. O gestor orçamental competente procederá à suspensão dos pagamentos e, consoante o estado de adiantamento do procedimento, ou reduzirá o montante da subvenção, ou solicitará o reembolso do devido montante ao beneficiário ou beneficiários:
+(Artigo 119.º do Regulamento Financeiro)
 
-a) No caso de não execução, de execução incorrecta, de execução parcial ou tardia da acção ou programa de trabalho aprovado;
+O gestor orçamental competente procederá à suspensão dos pagamentos nos seguintes casos:
 
-b) No caso de os montantes pagos terem excedido os limites máximos de financiamento fixados na convenção, nomeadamente se a acção ou o programa de trabalho aprovado tiverem sido executados a custos inferiores aos inicialmente previstos;
+a) No caso de não execução, de execução incorrecta, de execução parcial ou tardia da acção ou do programa de trabalho aprovado;
 
-c) No caso de o orçamento da acção ou do funcionamento revelar um excedente a posteriori.
+b) No caso de os montantes pagos terem excedido os limites máximos de financiamento fixados na convenção;
 
-2. Os pagamentos podem ser igualmente suspensos em caso de presunção de violação de outras cláusulas da convenção. Esta suspensão visa verificar a existência real das violações presumidas e permitir, se for caso disso, a respectiva correcção.
+c) No caso de os montantes pagos nos termos da convenção de subvenção serem superiores aos custos reais incorridos pelo beneficiário para a acção ou no caso de o orçamento de funcionamento revelar um excedente *a posteriori*;
+
+Consoante o estado de adiantamento do procedimento, depois de ter dado ao(s) beneficiário(s) a ocasião de apresentar as suas observações, o gestor orçamental reduzirá o montante da subvenção ou solicitará o reembolso do devido montante ao beneficiário ou beneficiários.

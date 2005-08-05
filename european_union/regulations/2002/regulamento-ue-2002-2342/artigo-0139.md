@@ -1,8 +1,10 @@
-###### Artigo 139.º — Propostas anormalmente baixas
+###### Artigo 139.º
 
-(N.o 2 do artigo 97.o do Regulamento Financeiro)
+Propostas anormalmente baixas
 
-1. Se, em relação a um determinado contrato, houver propostas que se revelem anormalmente baixas, antes de as rejeitar exclusivamente com base neste motivo, a entidade adjudicante solicitará por escrito esclarecimentos que entender necessários sobre os elementos constitutivos da proposta e verificará, de forma contraditória, esses elementos, tendo em conta as justificações fornecidas.
+(N.º 2 do artigo 97.º do Regulamento Financeiro)
+
+1. Se, em relação a um determinado contrato, houver propostas que se revelem anormalmente baixas, antes de as rejeitar exclusivamente com base neste motivo, a entidade adjudicante solicitará por escrito esclarecimentos que entender necessários sobre os elementos constitutivos da proposta e verificará, de forma contraditória, esses elementos, tendo em conta as justificações fornecidas.[**►M1**](http://publications.europa.eu/resource/celex/32005R1261) Estes esclarecimentos podem respeitar, nomeadamente, à observância das disposições relativas à protecção e às condições de trabalho em vigor no local em que a prestação deve ser realizada.**◄**
 
 A entidade adjudicante pode tomar, nomeadamente, em consideração justificações relacionadas com:
 

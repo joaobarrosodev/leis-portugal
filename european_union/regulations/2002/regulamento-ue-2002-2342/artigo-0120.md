@@ -1,9 +1,11 @@
-###### Artigo 120.º — Publicação dos anúncios
+###### Artigo 120.º
 
-(Artigo 90.o do Regulamento Financeiro)
+Publicação dos anúncios
 
-1. O SPOCE publicará no Jornal Oficial das Comunidades Europeias os anúncios referidos nos artigos 118.o e 119.o, o mais tardar doze dias de calendário após o seu envio.
+(Artigo 90.º do Regulamento Financeiro)
 
-Este prazo fica reduzido a cinco dias de calendário no caso dos procedimentos acelerados referidos no artigo 142.o e se os anúncios forem preparados e enviados por meios electrónicos.
+1. O SPOCE publicará no *Jornal Oficial das Comunidades Europeias* os anúncios referidos nos artigos 118.º e 119.º, o mais tardar doze dias de calendário após o seu envio.
+
+O prazo referido no primeiro parágrafo será reduzido para cinco dias de calendário nos procedimentos acelerados referidos no artigo 142.º
 
 2. As entidades adjudicantes devem poder provar a data de envio.

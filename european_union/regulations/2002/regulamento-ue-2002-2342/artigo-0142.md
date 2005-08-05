@@ -1,11 +1,13 @@
-###### Artigo 142.º — Prazos em caso de urgência
+###### Artigo 142.º
 
-(N.o 1 do artigo 98.o do Regulamento Financeiro)
+Prazos em caso de urgência
 
-1. Caso o carácter de urgência devidamente fundamentado torne impraticáveis os prazos mínimos previstos no n.o 3 do artigo 140.o, as entidades adjudicantes podem fixar, em termos de dias de calendário, os prazos seguintes:
+(N.º 1 do artigo 98.º do Regulamento Financeiro)
 
-a) Para a recepção dos pedidos de participação, no mínimo quinze dias a contar da data de envio do anúncio de contrato;
+1. Caso o carácter de urgência devidamente fundamentado torne impraticáveis os prazos mínimos previstos no n.º 3 do artigo 140.º, relativamente aos procedimentos limitados e por negociação com publicação de anúncio de concurso, as entidades adjudicantes podem fixar, em termos de dias de calendário, os prazos seguintes:
 
-b) Para a recepção das propostas, no mínimo dez dias a contar da data do convite à apresentação de propostas.
+a) Para a recepção dos pedidos de participação, no mínimo quinze dias a contar da data de envio do anúncio de contrato ou dez dias se o anúncio for enviado ao SPOCE por via electrónica;
 
-2. Sempre que tiverem sido solicitadas em tempo útil, as informações complementares sobre os cadernos de encargos devem ser comunicadas a todos os candidatos, o mais tardar quatro dias de calendário antes do termo do prazo fixado para a recepção das propostas.
+b) Para a recepção das propostas, no mínimo dez dias a contar da data de envio do convite à apresentação de propostas.
+
+2. No âmbito dos procedimentos limitados e dos procedimentos por negociação acelerados, as informações complementares sobre os cadernos de encargos devem ser comunicadas a todos os candidatos ou proponentes, o mais tardar quatro dias de calendário antes do termo do prazo fixado para a recepção das propostas, sempre que tiverem sido solicitadas em tempo útil.

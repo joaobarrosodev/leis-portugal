@@ -1,18 +1,24 @@
-###### Artigo 156.º — Métodos de cálculo do valor de determinados contratos
+###### Artigo 156.º
 
-(Artigo 105.o do Regulamento Financeiro)
+Métodos de cálculo do valor de determinados contratos
+
+(Artigo 105.º do Regulamento Financeiro)
 
 1. Para efeitos de cálculo do valor estimado de um contrato, a entidade adjudicante deve incluir a remuneração total estimada do proponente.
 
-Sempre que um contrato preveja opções, deve ser tomado como base para o cálculo do valor do contrato o montante máximo autorizado, incluindo o relacionado com o recurso às opções.
+Sempre que um contrato preveja opções ou a sua eventual renovação, deve ser tomado como base para o cálculo do valor do contrato o montante máximo autorizado, incluindo o relacionado com o recurso às opções e à renovação.
+
+Esta estimativa será efectuada no momento do envio do anúncio de concurso ou, quando a referida publicidade não for prevista, no momento em que a entidade adjudicante iniciar o procedimento de adjudicação.
+
+1-A. Relativamente aos contratos-quadro e aos sistemas de aquisição dinâmicos será tomado em conta o valor máximo do conjunto dos contratos previstos durante a duração total do contrato-quadro ou do sistema de aquisição dinâmico.
 
 2. Relativamente aos contratos de serviços, serão tidos em conta:
 
-a) Em relação aos serviços de seguros, o prémio a pagar;
+a) Em relação aos seguros, o prémio a pagar e outros modos de remuneração;
 
 b) Em relação aos serviços bancários e outros serviços financeiros, os honorários, comissões, juros e outros tipos de remuneração;
 
-c) Em relação aos contratos que impliquem trabalhos de concepção, os honorários, os prémios ou as comissões a pagar.
+c) Relativamente aos contratos relativos a trabalhos de concepção, os honorários, as comissões a pagar e outras formas de remuneração.
 
 3. No caso de contratos que não especifiquem um preço total ou contratos de fornecimentos cujo objecto seja a locação financeira, a locação ou a locação-venda de produtos, deve ser tomado como base para o cálculo do valor estimado do contrato:
 

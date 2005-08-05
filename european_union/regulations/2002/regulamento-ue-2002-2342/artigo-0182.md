@@ -1,8 +1,12 @@
-###### Artigo 182.º — Garantias prévias
+###### Artigo 182.º
 
-(Artigo 118.o do Regulamento Financeiro)
+Garantias prévias
+
+(Artigo 118.º do Regulamento Financeiro)
 
 1. O gestor orçamental competente pode exigir ao beneficiário uma garantia prévia a fim de limitar os riscos financeiros associados ao pagamento dos pré-financiamentos.
+
+A referida garantia pode igualmente ser exigida pelo gestor orçamental competente, segundo a sua análise dos riscos, tendo em conta o modo de financiamento escolhido na convenção de subvenção.
 
 2. Sempre que o pré-financiamento representar mais de 80 % do montante total da subvenção, o pagamento só pode ser efectuado se o beneficiário apresentar previamente uma garantia sujeita à apreciação e aprovação do gestor orçamental competente.
 
@@ -10,9 +14,9 @@ No atinente às ONG com actividades no domínio das acções externas, é exigid
 
 Esta garantia deve cobrir um período suficiente para permitir a sua execução.
 
-3. A garantia será prestada por um organismo bancário ou financeiro autorizado e estabelecido num dos Estados-Membros.
+3. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) A garantia será prestada por um organismo bancário ou financeiro autorizado e estabelecido num dos Estados-Membros. Quando o beneficiário estiver estabelecido num país terceiro, o gestor orçamental competente pode aceitar que um organismo bancário ou financeiro estabelecido nesse país terceiro preste a referida garantia, se considerar que esta última oferece garantias e características equivalentes às emitidas por um organismo bancário ou financeiro estabelecido num Estado-Membro.
 
-Esta garantia pode ser substituída por um aval pessoal e solidário de um terceiro ou pela garantia solidária dos beneficiários de uma acção, que sejam partes na mesma convenção de subvenção.
+A pedido do beneficiário, esta garantia pode ser substituída por um aval pessoal e solidário de um terceiro ou pela garantia solidária irrevogável e incondicional dos beneficiários de uma acção, que sejam partes na mesma convenção de subvenção, após aceitação do gestor orçamental competente.**◄**
 
 Esta garantia será constituída em euros.
 
@@ -20,6 +24,8 @@ A garantia deve ter por efeito tornar o organismo, o terceiro ou os outros benef
 
 4. A garantia será liberada progressivamente em paralelo com os apuramentos do pré-financiamento, em dedução dos pagamentos intermédios ou do saldo a favor do beneficiário, nas condições definidas na convenção de financiamento.
 
-5. O gestor orçamental pode aplicar uma derrogação à obrigação prevista no n.o 2 em relação aos organismos públicos e organizações internacionais a que se refere o artigo 43.o
+Nos casos referidos no segundo parágrafo do n.º 1, a garantia será liberada apenas aquando do pagamento do saldo.
 
-O gestor orçamental competente pode igualmente eximir desta obrigação os beneficiários que tenham concluído uma convenção-quadro de parceria em conformidade com o artigo 163.o.
+5. O gestor orçamental pode aplicar uma derrogação à obrigação prevista no n.º 2 em relação aos organismos públicos e organizações internacionais a que se refere o artigo 43.º
+
+O gestor orçamental competente pode igualmente eximir desta obrigação os beneficiários que tenham concluído uma convenção-quadro de parceria em conformidade com o artigo 163.º.

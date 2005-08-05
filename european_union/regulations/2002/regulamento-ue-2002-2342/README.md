@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-31 | Regulamento (CE, Euratom) n.° 2342/2002 da Comissão, de 23 de Dezembro de 2002 |
+| 2005-08-05 | REGULAMENTO (CE, EURATOM) N. o 1261/2005 |
