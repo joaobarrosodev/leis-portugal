@@ -2,13 +2,21 @@
 
 São atribuições do Conselho de Administração:
 
-a) Exercer a gestão financeira da Assembleia, sem prejuízo do disposto no artigo 53.º do presente diploma;
+a) Exercer a gestão orçamental e financeira da Assembleia, sem prejuízo do disposto no artigo 53.º do presente diploma;
 
-b) Elaborar as propostas de orçamento da Assembleia;
+b) Aprovar a proposta de orçamento da Assembleia, submetendo-a ao Presidente da Assembleia;
 
-c) Elaborar o relatório e a conta da Assembleia;
+c) Aprovar o relatório e a conta da Assembleia, submetendo-os ao Presidente da Assembleia e remetendo a conta para parecer do Tribunal de Contas, Secção Regional da Madeira;
 
-d) Pronunciar-se sobre as propostas relativas ao provimento de pessoal.
+d) Exercer os actos de administração relativos ao património da Assembleia no que diz respeito aos bens móveis e, relativamente aos bens imóveis, assegurar a sua conservação e beneficiação, bem como propor a sua aquisição, alienação, troca, cedência, aluguer e arrendamento;
+
+e) Pronunciar-se, sob proposta do Secretário-Geral da Assembleia, relativamente à abertura de concursos de pessoal;
+
+f) Pronunciar-se sobre as propostas relativas ao provimento de pessoal.
+
+g) Pronunciar-se sobre os regulamentos necessários à organização interna e ao funcionamento dos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824), em vigor a partir de 1993-02-21
 

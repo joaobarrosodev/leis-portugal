@@ -1,19 +1,11 @@
-###### Artigo 30.º — Competências
+###### Artigo 30.º — Estatuto do pessoal parlamentar
 
-À Divisão de Documentação e Informação Bibliográfica compete:
+1 - O pessoal da Assembleia Legislativa Regional rege-se por estatuto próprio, nos termos do presente decreto legislativo regional e das resoluções e dos regulamentos da Assembleia Legislativa Regional.
 
-a) Promover a pesquisa e aquisição da informação técnico-científica;
+2 - A legislação referente à Administração Pública, bem como o estatuto do pessoal da Assembleia da República, é aplicável, subsidiariamente, aos funcionários da Assembleia Legislativa Regional, com as necessárias adaptações.
 
-b) Assegurar o apoio documental e bibliográfico;
+3 - O pessoal referido no n.º 1 é portador de um cartão de identidade, conforme o anexo III do presente diploma.
 
-c) Organizar e manter actualizados os ficheiros de legislação, jurisprudência e doutrina;
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 
-d) Analisar, tratar, arquivar e promover a difusão da legislação e outra documentação regional, nacional e estrangeira;
-
-e) Tratar e analisar, em colaboração com o Serviço de Relações Públicas, a informação noticiosa dos órgãos de comunicação social com interesse para a Assembleia;
-
-f) Planificar e promover a edição de publicações com interesse para a Assembleia;
-
-g) Assegurar a gestão da Biblioteca;
-
-h) Inserir e actualizar as bases de dados respeitantes à documentação, informação bibliográfica e gestão da Biblioteca.
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

@@ -1,15 +1,21 @@
-###### Artigo 28.º — Competências
+###### Artigo 28.º — Competência
 
-À Divisão Administrativa e Financeira compete assegurar:
+Compete ao Departamento Financeiro:
 
-a) A gestão dos recursos humanos, realizando as acções relacionadas com o recrutamento, selecção, avaliação, promoção e formação do pessoal;
+a) Elaborar as propostas de orçamento e do relatório e conta de acordo com as orientações expressas pelo Conselho de Administração;
 
-b) A elaboração das propostas de orçamento e do relatório e conta;
+b) Dar execução ao orçamento;
 
-c) A execução do orçamento;
+c) Processar as remunerações e outros abonos;
 
-d) A gestão e manutenção das instalações, dos equipamentos e do parque automóvel;
+d) Assegurar o aprovisionamento e aquisição de bens e serviços;
 
-e) O aprovisionamento e a aquisição de bens e serviços;
+e) Conferir, controlar e processar as despesas;
 
-f) A análise organizacional e o tratamento automático da informação.
+f) Elaborar o inventário geral dos bens, mantendo-o actualizado;
+
+g) Velar pelo cumprimento de serviços relativos à conservação do património.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

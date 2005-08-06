@@ -1,41 +1,7 @@
-###### Artigo 29.º — Estrutura
+###### Artigo 29.º — Depósito legal
 
-1 - A Divisão Administrativa e Financeira compreende:
+Todos os serviços e organismos da administração regional e local, os institutos públicos, empresas públicas e organizações cooperativas ficam obrigados a enviar à Divisão de Documentação da Assembleia Legislativa Regional, sob o regime de depósito legal, um exemplar de todas as publicações oficiais e oficiosas que não sejam de mera circulação interna dos serviços.
 
-a) Serviços de Pessoal e de Assuntos Gerais;
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 
-b) Serviços Financeiros, de Aprovisionamento e Património;
-
-c) Serviços de Informática.
-
-2 - Compete aos Serviços de Pessoal e de Assuntos Gerais:
-
-a) Processar as remunerações e outros abonos;
-
-b) Elaborar e manter actualizado o cadastro de todo o pessoal;
-
-c) Assegurar a recepção e expedição da correspondência;
-
-d) Organizar e manter em funcionamento o arquivo de todo o expediente geral;
-
-e) Assegurar e superintender nos serviços de reprografia e de microfilmagem.
-
-3 - Compete aos Serviços Financeiros, de Aprovisionamento e Património:
-
-a) Conferir, controlar e processar as despesas;
-
-b) Assegurar o expediente relativo às requisições dos duodécimos do Orçamento da Região na parte respeitante à Assembleia Legislativa Regional;
-
-c) Efectuar a requisição, aprovisionamento e conservação de todo o mobiliário e outros materiais necessários aos serviços, elaborando o respectivo inventário geral dos bens;
-
-d) Zelar pela conservação do património e instalações;
-
-e) Coordenar os serviços de limpeza, climatização e iluminação.
-
-4 - Compete aos Serviços de Informática:
-
-a) Implementar e assegurar a conveniente exploração do sistema informático, consoante os programas instalados;
-
-b) Assegurar tecnicamente a ligação com os responsáveis administrativos, para a transmissão em suporte informático da documentação a tratar;
-
-c) Gerir o sistema informático.
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

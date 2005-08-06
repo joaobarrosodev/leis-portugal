@@ -1,5 +1,7 @@
 ###### Artigo 16.º — Cessação de funções
 
-No termo da legislatura ou em caso de dissolução da Assembleia Legislativa Regional, os membros do Conselho de Administração mantêm-se em funções até à primeira reunião da Assembleia da nova legislatura.
+No termo da legislatura ou em caso de dissolução da Assembleia Legislativa Regional os membros do Conselho de Administração mantêm-se em funções até à nomeação do novo Conselho de Administração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/93/M - Diário da República n.º 43/1993, Série I-A de 1993-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-1993-656824)

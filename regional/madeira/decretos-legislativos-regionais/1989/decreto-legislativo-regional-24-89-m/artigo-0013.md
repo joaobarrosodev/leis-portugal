@@ -1,5 +1,7 @@
 ###### Artigo 12.º — Apoio aos vice-presidentes da Assembleia Legislativa Regional
 
-1 - Os vice-presidentes da Assembleia Legislativa Regional podem ser apoiados por um adjunto ou secretário e um motorista da sua livre escolha, nomeação e exoneração, a requisitar aos departamentos da Administração Pública, e serão portadores de um cartão de identidade, conforme anexo II do presente diploma.
+1 - Os Vice-Presidentes da Assembleia Legislativa Regional podem ser apoiados por um adjunto ou secretário pessoal e um motorista de sua livre escolha, nomeação e exoneração, que serão portadores de um cartão de identidade, conforme anexo II do presente diploma.
 
 2 - Ao pessoal referido no número anterior é aplicável o disposto no artigo 11.º do presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

@@ -2,4 +2,8 @@
 
 1 - O presente diploma tem por objecto definir e regulamentar os instrumentos de gestão administrativa, financeira e de apoio técnico e jurídico que permitam à Assembleia Legislativa Regional o desenvolvimento da sua actividade específica.
 
-2 - Para efeitos do disposto no número anterior, a Assembleia Legislativa Regional é dotada de autonomia administrativa e financeira, com património próprio, e dispõe de serviços hierarquizados, conforme o organograma anexo ao presente diploma.
+2 - A Assembleia Legislativa da Região Autónoma da Madeira tem um regime financeiro privado, sendo dotada de personalidade jurídica, autonomia administrativa e financeira e património próprio, nos termos do presente diploma.
+
+3 - Para efeitos do disposto no n.º 1, a Assembleia Legislativa dispõe de serviços hierarquizados, conforme o organograma anexo ao presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06

@@ -1,9 +1,17 @@
 ###### Artigo 23.º — Unidades orgânicas
 
-Os serviços da Assembleia Legislativa Regional compreendem uma Direcção de Serviços, a qual integra as seguintes divisões:
+Os serviços da Assembleia Legislativa compreendem:
 
-a) Divisão de Apoio Parlamentar;
+a) Direcção de Serviços;
 
-b) Divisão Administrativa e Financeira;
+b) Gabinete de Informática;
 
-c) Divisão de Documentação e Informação Bibliográfica.
+c) Arquivo Histórico-Parlamentar;
+
+d) Gabinete de Apoio Audiovisual;
+
+e) Departamento Financeiro.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)

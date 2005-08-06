@@ -10,6 +10,8 @@
 
 [Artigo 2.º — Sede](artigo-0002.md)
 
+[Artigo 2.º-A — Delegações](artigo-0003.md)
+
 [Artigo 3.º — Instalações](artigo-0004.md)
 
 [Artigo 4.º — Segurança](artigo-0005.md)
@@ -78,11 +80,27 @@
 
 [Artigo 20.º — Estatuto](artigo-0025.md)
 
+[Artigo 20.º-A — Secretaria-Geral](artigo-0026.md)
+
 [Artigo 21.º — Competência específicas](artigo-0027.md)
 
-##### Subsecção II — Assessoria Jurídica
+##### Subsecção II — Gabinete Técnico de Assessoria e Estudos
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 [Artigo 22.º — Âmbito funcional](artigo-0028.md)
+
+##### Subsecção III — Gabinete de Relações Públicas e Protocolo
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
+
+[Artigo 22.º-A — Âmbito funcional](artigo-0022-a.md)
+
+##### Subsecção IV — Gabinete de Informação e Comunicação
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
+
+[Artigo 22.º-B — Âmbito funcional](artigo-0022-b.md)
 
 #### Secção III — Organização dos serviços
 
@@ -90,43 +108,89 @@
 
 [Artigo 23.º — Unidades orgânicas](artigo-0029.md)
 
-##### Subsecção II — Divisão de Apoio Parlamentar
+##### Subsecção II — Direcção de Serviços
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 [Artigo 24.º — Atribuições](artigo-0030.md)
 
-[Artigo 25.º — Competências](artigo-0031.md)
+##### Subsecção III — Gabinete de Informática
 
-[Artigo 26.º — Estrutura](artigo-0032.md)
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
-##### Subsecção III — Divisão Administrativa e Financeira
+[Artigo 25.º — Atribuições](artigo-0031.md)
+
+[Artigo 26.º — Competências](artigo-0032.md)
+
+##### Subsecção IV — Arquivo Histórico-Parlamentar
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
+
+[Artigo 26.º-A — Atribuições](artigo-0033.md)
+
+[Artigo 26.º-B — Competências](artigo-0034.md)
+
+##### Subsecção V — Gabinete de Apoio Audiovisual
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
+
+[Artigo 26.º-C — Atribuições](artigo-0035.md)
+
+[Artigo 26.º-D — Competência](artigo-0026-d.md)
+
+##### Subsecção VI — Departamento Financeiro
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858), em vigor a partir de 2005-08-06
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 [Artigo 27.º — Atribuições](artigo-0036.md)
 
-[Artigo 28.º — Competências](artigo-0037.md)
+[Artigo 29.º — Depósito legal](artigo-0038.md)
 
-[Artigo 29.º — Estrutura](artigo-0038.md)
-
-##### Subsecção IV — Divisão de Documentação e Informação Bibliográfica
-
-[Artigo 30.º — Competências](artigo-0039.md)
-
-[Artigo 31.º — Estrutura](artigo-0040.md)
-
-[Artigo 32.º — Depósito legal](artigo-0041.md)
-
-#### Secção IV — Serviço de Relações Públicas
-
-[Artigo 33.º — Âmbito funcional](artigo-0043.md)
+[Artigo 28.º — Competência](artigo-0037.md)
 
 ### Capítulo VI — Pessoal dos serviços da Assembleia Legislativa Regional
 
 #### Secção I — Disposições gerais
 
-[Artigo 34.º — Estatuto do pessoal parlamentar](artigo-0044.md)
+[Artigo 30.º — Estatuto do pessoal parlamentar](artigo-0039.md)
 
-[Artigo 35.º — Quadro de pessoal](artigo-0046.md)
+[Artigo 31.º — Quadro de pessoal](artigo-0040.md)
 
-[Artigo 36.º — Recrutamento, selecção e provimento de lugares](artigo-0047.md)
+[Artigo 32.º — Carreiras](artigo-0041.md)
+
+[Artigo 33.º — Recrutamento, selecção e provimento de lugares](artigo-0043.md)
+
+[Artigo 34.º — Regime dos estágios](artigo-0044.md)
+
+[Artigo 35.º — Carreira técnica superior parlamentar](artigo-0046.md)
+
+[Artigo 36.º — Carreira de especialista de informática parlamentar](artigo-0047.md)
+
+[Artigo 36.º-A — Carreira técnica parlamentar](artigo-0048.md)
+
+[Artigo 36.º-B — Carreira de técnico de informática parlamentar](artigo-0036-b.md)
+
+[Artigo 36.º — Carreira de adjunto parlamentar](artigo-0036-2.md)
+
+[Artigo 36.º-D — Pessoal de chefia](artigo-0036-d.md)
+
+[Artigo 36.º-E — Carreira de administrativo parlamentar](artigo-0036-e.md)
+
+[Artigo 36.º-F — Carreira de tesoureiro](artigo-0036-f.md)
+
+[Artigo 36.º-G — Carreira de ecónomo parlamentar](artigo-0036-g.md)
+
+[Artigo 36.º-H — Encarregado de pessoal auxiliar parlamentar](artigo-0036-h.md)
+
+[Artigo 36.º-I — Carreira de auxiliar parlamentar](artigo-0036-i.md)
+
+[Artigo 36.º-J — Encarregado de cafetaria](artigo-0036-j.md)
+
+[Artigo 36.º-K — Auxiliar de cafetaria](artigo-0036-k.md)
+
+[Artigo 36.º-L — Carreira de jardineiro](artigo-0036-l.md)
 
 [Artigo 37.º — Regime especial de trabalho](artigo-0049.md)
 
@@ -138,11 +202,11 @@
 
 #### Secção II — Pessoal dirigente
 
-[Artigo 40.º — Nomeação](artigo-0053.md)
+[Artigo 40.º — Recrutamento](artigo-0053.md)
 
-[Artigo 41.º — Director de serviços](artigo-0054.md)
+[Artigo 41.º — Provimento](artigo-0054.md)
 
-[Artigo 42.º — Chefes de divisão](artigo-0055.md)
+[Artigo 42.º — Remunerações](artigo-0055.md)
 
 #### Secção III — Requisição, destacamento, prestação de serviços e pessoal além do quadro
 
@@ -160,11 +224,17 @@
 
 [Artigo 48.º — Locais de trabalho](artigo-0061.md)
 
-### Capítulo VIII — Orçamento e regime financeiro
+### Capítulo VIII — Regime financeiro
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
+
+#### Secção I — Orçamento
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
 
 [Artigo 49.º — Elaboração do orçamento](artigo-0063.md)
 
-[Artigo 50.º — Orçamento suplementar](artigo-0064.md)
+[Artigo 50.º — Alterações orçamentais](artigo-0064.md)
 
 [Artigo 51.º — Receitas](artigo-0066.md)
 
@@ -172,11 +242,17 @@
 
 [Artigo 53.º — Autorização de despesas](artigo-0068.md)
 
+#### Secção II — Execução orçamental
+
+> Aditado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
+
+[Artigo 53.º-A — Execução](artigo-0069.md)
+
 [Artigo 54.º — Requisição de fundos](artigo-0070.md)
 
 [Artigo 55.º — Regime duodecimal](artigo-0071.md)
 
-[Artigo 56.º — Fundos permanentes](artigo-0072.md)
+[Artigo 56.º — Fundo de maneio](artigo-0072.md)
 
 [Artigo 57.º — Conta](artigo-0073.md)
 
@@ -185,10 +261,6 @@
 [Artigo 58.º — Transição de pessoal do quadro](artigo-0074.md)
 
 [Artigo 59.º — Integração de pessoal](artigo-0075.md)
-
-[Artigo 60.º — Norma revogatória](artigo-0060-2.md)
-
-[Artigo 61.º — Entrada em vigor](artigo-0061-2.md)
 
 [Assinatura](assinatura.md)
 

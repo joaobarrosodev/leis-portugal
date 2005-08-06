@@ -1,13 +1,11 @@
-###### Artigo 33.º — Âmbito funcional
+###### Artigo 33.º — Recrutamento, selecção e provimento de lugares
 
-O Serviço de Relações Públicas está especialmente encarregado de apoiar e dinamizar as relações externas da Assembleia na dependência directa do Presidente e do secretário-geral da Assembleia Legislativa Regional, competindo-lhe, nomeadamente:
+1 - O recrutamento e selecção de pessoal não dirigente da Assembleia Legislativa Regional é feito mediante concurso público.
 
-a) Coordenar a divulgação junto dos órgãos de comunicação social da informação respeitante ao funcionamento da Assembleia;
+2 - Ao concurso público previsto no número anterior aplica-se, com as necessárias adaptações, o regime previsto para a Administração Pública.
 
-b) Assegurar a divulgação da informação respeitante ao funcionamento da Assembleia junto de instituições nacionais e internacionais;
+3 - O provimento de lugares de pessoal não dirigente é feito por despacho do Secretário-Geral, obtido o parecer favorável do Conselho de Administração.
 
-c) Tratar, arquivar e divulgar a informação produzida pelos órgãos de comunicação social;
+> Alterado pelo/a [Decreto Legislativo Regional n.º 14/2005/M - Diário da República n.º 150/2005, Série I-A de 2005-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2005-241858)
 
-d) Assegurar o serviço de recepção;
-
-e) Planear e colaborar na realização de solenidades, comemorações e visitas à Assembleia e assegurar o respectivo protocolo.
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 10-A/2000/M - Diário da República n.º 98/2000, 2º Suplemento, Série I-A de 2000-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-a-2000-241999)
