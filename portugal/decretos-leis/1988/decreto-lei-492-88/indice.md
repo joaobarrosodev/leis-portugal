@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Documentos, conferência e validação dos pagamentos](artigo-0006.md)
 
-[Artigo 7.º — Pagamento nas tesourarias](artigo-0007.md)
+[Artigo 7 — Pagamento nas tesourarias](artigo-0007.md)
 
 [Artigo 8.º — Requisitos dos cheques para pagamento nas tesourarias](artigo-0008.md)
 
