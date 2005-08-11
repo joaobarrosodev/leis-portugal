@@ -1,9 +1,11 @@
-###### Artigo 9.º — Comité Consultivo
+###### Artigo 9.º
 
-A Comissão será assistida por um comité de natureza consultiva composto por representantes dos Estados-Membros e presidido pelo representante da Comissão.
+Procedimento de comité
 
-O representante da Comissão submeterá à apreciação do comité um projecto de medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão, se necessário procedendo a votação.
+1. A Comissão é assistida por um comité.
 
-Esse parecer deve ser exarado em acta; além disso, cada Estado-Membro tem o direito de solicitar que a sua posição conste da acta.
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/c1b50a78-4ee7-4306-9d09-62ef790a0c87.0018.03/DOC_1#E0014)), tendo-se em conta o disposto no seu artigo 8.º
 
-A Comissão tomará na melhor conta o parecer emitido pelo comité. O comité será por ela informado do modo como esse parecer foi tomado em consideração.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
+
+3. O comité aprovará o seu regulamento interno.
