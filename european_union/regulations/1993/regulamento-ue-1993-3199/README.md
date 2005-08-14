@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-11-23 | Regulamento (CE) nº 3199/93 da Comissão, de 22 de Novembro de 1993 |
 | 2004-12-22 | REGULAMENTO (CE) N. o 2546/95 e mais 2 atos |
+| 2005-08-14 | REGULAMENTO (CE) N. o 1309/2005 |

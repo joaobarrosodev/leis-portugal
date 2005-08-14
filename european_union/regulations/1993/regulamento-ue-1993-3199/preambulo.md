@@ -6,9 +6,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 92/83/CEE do Conselho, de 19 de Outubro de 1992, relativa à harmonização da estrutura dos impostos especiais sobre o consumo de álcool e bebidas alcoólicas ([^1^](http://publications.europa.eu/resource/cellar/50bce654-73de-4d85-8983-7e603f15c444.0010.03/DOC_1#E0001)), e, nomeadamente, o n.º 4 do seu artigo 27.º,
+Tendo em conta a Directiva 92/83/CEE do Conselho, de 19 de Outubro de 1992, relativa à harmonização da estrutura dos impostos especiais sobre o consumo de álcool e bebidas alcoólicas ([^1^](http://publications.europa.eu/resource/cellar/804f4460-522f-4db9-ba08-69d03ee85783.0010.03/DOC_1#E0001)), e, nomeadamente, o n.º 4 do seu artigo 27.º,
 
-Tendo em conta a Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo ([^2^](http://publications.europa.eu/resource/cellar/50bce654-73de-4d85-8983-7e603f15c444.0010.03/DOC_1#E0002)), alterada pela Directiva 92/108/CEE ([^3^](http://publications.europa.eu/resource/cellar/50bce654-73de-4d85-8983-7e603f15c444.0010.03/DOC_1#E0003)), e, nomeadamente, o seu artigo 24.º,
+Tendo em conta a Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo ([^2^](http://publications.europa.eu/resource/cellar/804f4460-522f-4db9-ba08-69d03ee85783.0010.03/DOC_1#E0002)), alterada pela Directiva 92/108/CEE ([^3^](http://publications.europa.eu/resource/cellar/804f4460-522f-4db9-ba08-69d03ee85783.0010.03/DOC_1#E0003)), e, nomeadamente, o seu artigo 24.º,
 
 Tendo em conta o parecer do Comité dos impostos especiais de consumo,
 
