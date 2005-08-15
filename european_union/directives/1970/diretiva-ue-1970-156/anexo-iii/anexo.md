@@ -1,21 +1,9 @@
-## ANEXO III — MODELO CERTIFICADO DE CONFORMIDADE
+## ANEXO III
 
-Eu, abaixo assinado... (apelido e nome(s) próprio(s)
+[**►(^1^) M24**](http://publications.europa.eu/resource/celex/32004L0104)
 
-certifico que o veículo
+[**►(^1^) M21**](http://publications.europa.eu/resource/celex/32003L0097)
 
-1. Classe...
+[**►(^1^) M20**](http://publications.europa.eu/resource/celex/32003L0102)
 
-2. Marca...
-
-3. Modelo...
-
-4. Número de série do modelo...
-
-está completamente em conformidade com o modelo recepcionado... em... por... descrito na ficha de recepção no... e na ficha de informações no...
-
-Feito em... (local), em... (data)
-
-... (assinatura)
-
-... (funções)
+[**►(^1^) M18**](http://publications.europa.eu/resource/celex/32001L0085) [**►(^2^) M25**](http://publications.europa.eu/resource/celex/32005L0049)

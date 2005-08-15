@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-02-23 | Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970 |
+| 2005-08-15 | M1 e mais 29 atos |

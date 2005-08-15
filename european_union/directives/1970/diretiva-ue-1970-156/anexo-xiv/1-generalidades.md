@@ -1,0 +1,7 @@
+### 1. GENERALIDADES
+
+1.1. O funcionamento satisfatório do processo de homologação CE em várias fases exige acções conjuntas por parte de todos os fabricantes envolvidos. Para esse fim, as entidades homologadoras devem assegurar, antes de concederem a homologação da primeira fase e das fases subsequentes, que existem acordos adequados entre os diversos fabricantes no que se refere ao fornecimento e intercâmbio de documentos e informações, de modo que o modelo de veículo completo cumpra os requisitos técnicos constantes de todas as directivas específicas aplicáveis, conforme prescrito no anexo IV e no anexo XI. Tais informações devem incluir pormenores das homologações pertinentes de sistemas, componentes e unidades técnicas e das peças do veículo que fazem parte do veículo incompleto mas ainda não estão homologadas.
+
+1.2. As homologações CE, de acordo com o presente anexo, devem ser concedidas em relação ao estado de acabamento do modelo de veículo nesse momento e devem incluir todas as homologações concedidas em fases anteriores.
+
+1.3. Cada fabricante envolvido num processo de homologação CE em várias fases é responsável pela homologação e pela conformidade da produção de todos os sistemas, componentes ou unidades técnicas fabricados por si ou adicionados por si à fase previamente construída. Não é responsável por elementos que tenham sido homologados numa fase anterior, excepto nos casos em que modifique peças importantes de tal forma que a homologação previamente concedida deixe de ser válida.>
