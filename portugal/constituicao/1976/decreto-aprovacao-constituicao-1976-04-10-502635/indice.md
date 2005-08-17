@@ -746,6 +746,8 @@
 
 [Artigo 294.º — (Regime aplicável aos órgãos das autarquias locais)](artigo-0294.md)
 
-[Artigo 295.º — (Data e entrada em vigor da Constituição)](artigo-0295.md)
+[Artigo 295.º — (Referendo sobre tratado europeu)](artigo-0295.md)
+
+[Artigo 296.º — (Data e entrada em vigor da Constituição)](artigo-0296.md)
 
 [Assinatura](assinatura.md)

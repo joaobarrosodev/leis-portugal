@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-10-05 | Lei Constitucional n.º 1/97 |
 | 2001-12-17 | Lei Constitucional n.º 1/2001 |
 | 2004-07-29 | Lei Constitucional n.º 1/2004 |
+| 2005-08-17 | Lei Constitucional n.º 1/2005 |

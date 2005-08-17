@@ -1,8 +1,8 @@
-###### Artigo 295.º — (Data e entrada em vigor da Constituição)
+###### Artigo 295.º — (Referendo sobre tratado europeu)
 
-1. A Constituição da República Portuguesa tem a data da sua aprovação pela Assembleia Constituinte, 2 de Abril de 1976.
+O disposto no n.º 3 do artigo 115.º não prejudica a possibilidade de convocação e de efectivação de referendo sobre a aprovação de tratado que vise a construção e aprofundamento da união europeia.
 
-2. A Constituição da República Portuguesa entra em vigor no dia 25 de Abril de 1976.
+> Alterado pelo/a Artigo 2.º do/a [Lei Constitucional n.º 1/2005 - Diário da República n.º 155/2005, Série I-A de 2005-08-12](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2005-243729), em vigor a partir de 2005-08-17, produz efeitos a partir de 2005-08-17
 
 > Alterado pelo/a Artigo 43.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29
 
