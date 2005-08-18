@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-11-22 | Directiva 2003/85/CE do Conselho, de 29 de Setembro de 2003 |
 | 2003-12-12 | leis-portugal (ato por identificar) |
+| 2005-08-18 | DECISÃO DA COMISSÃO de 16 de Agosto de 2005 |

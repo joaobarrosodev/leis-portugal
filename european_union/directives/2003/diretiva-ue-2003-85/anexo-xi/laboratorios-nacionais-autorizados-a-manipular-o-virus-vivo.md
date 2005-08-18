@@ -1,14 +1,21 @@
 ### Laboratórios nacionais autorizados a manipular o vírus vivo da febre aftosa
 
-| Estado-Membro em que o Laboratório está situado | Laboratório | Estados-Membros que utilizam os serviços do laboratório |
-| --- | --- | --- |
-| Bélgica | Veterinary and Agrochemical Research Centre CODA-CERVA-VAR, Uccle | Bélgica Luxemburgo |
-| Dinamarca | Danish Veterinary Institute Department of Virology Lindholm | Dinamarca Finlândia Suécia |
-| Alemanha | Bundesforschungsanstalt der Tiere für Viruskrankheiten, — Anstaltsteil Tübingen, — Anstaltsteil Friedrich-Loeffler-Institut, Insel Riems | Alemanha |
-| Grécia | Ινστιτούτο αφθηόδους πυρετού, Αγία Παρασκευή Αττικίς | Grécia |
-| Espanha | Laboratorio Central de Veterinaria Algete, Madrid | Espanha |
-| França | Agence française de sécurité sanitaire des aliments (AFSSA) — Laboratoire d'études et de recherches en pathologie bovine et hygiène des viandes, Lyon — Laboratoire d'études et de recherches en pathologie animale et zoonoses, Maison-Alfort | França |
-| Itália | Istituto zooprofilattico sperimentale della Lombardia e dell'Emilia Romagna, Brescia | Itália |
-| Países Baixos | CIDC-Lelystad, Central Institute for Animal Disease Control, Lelystad | Países Baixos |
-| Áustria | Österreichische Agentur für Gesundheit und Ernährungssicherheit Veterinärmedizinische Untersuchungen Mödling | Áustria |
-| Reino Unido | Institute for Animal Health, Pirbright | Reino Unido Irlanda Suécia Finlândia |
+| Estado-Membro em que o laboratório está situado | Laboratório | Estados-Membros que utilizam os serviços do laboratório |  |
+| --- | --- | --- | --- |
+| Código ISO | Nome |  |  |
+| AT | Áustria | Österreichische Agentur für Gesundheit und Ernährungssicherheit Veterinärmedizinische Untersuchungen Mödling | Austria |
+| BE | Bélgica | Veterinary and Agrochemical Research Centre CODA-CERVA-VAR Uccle | Bélgica Luxemburgo |
+| CZ | República Checa | Statní veterinární ústav Praha, Praha | República Checa |
+| DE | Alemanha | Friedrich-Loeffler-Institut Bundesforschungsinstitut für Tiergesundheit, Greifswald — Insel Riems | Alemanha Eslováquia |
+| DK | Dinamarca | Danish Institute for Food and Veterinary Research, Department of Virology, Lindholm | Dinamarca Finlândia Suécia |
+| ES | Espanha | Laboratorio Central de Sanidad Animal, Madrid | Espanha |
+| FR | França | Agence francaise de sécurité sanitaire des aliments (AFSSA) — Laboratoire d’études et de recherches en pathologie bovine et hygiène des viandes, Lyon — Laboratoire d’études et de recherches en pathologie animale et zoonoses, Maison-Alfort | França |
+| GB | Reino Unido | Institute for Animal Health, Pirbright | Reino Unido Estónia Finlândia Irlanda Malta Suécia |
+| GR | Grécia | Ινστιτούτο αφθώδους πυρετού, Αγία Παρασκευή Αττικής | Grécia |
+| HU | Hungria | Országos Állategészségügyi Intézet (OÁI), Budapest | Hungria |
+| IT | Itália | Istituto zooprofilattico sperimentale della Lombardia e dell'Emilia Romagna, Brescia | Itália Chipre |
+| LT | Lituânia | Nacionalinė veterinarijos laboratorija, Vilnius | Lituânia |
+| LV | Letónia | Valsts veterinārmedicīnas diagnostikas centrs, Rīga | Letónia |
+| NL | Países Baixos | CIDC-Lelystad Central Institute for Animal Disease Control Lelystad | Países Baixos |
+| PL | Polónia | Zaklad Pryszczycy Panstwowego Instytutu Wetrynaryinego – Panstwowego Instytutu Badawczego, Zdunska Wola | Polónia |
+| SI | Eslovénia | Nacionalni veterinarski inštitut, Lubljana | Eslovénia |
