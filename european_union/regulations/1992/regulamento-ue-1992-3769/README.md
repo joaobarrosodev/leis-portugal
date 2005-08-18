@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-29 | Regulamento (CEE) nº 3769/92 da Comissão, de 21 de Dezembro de 1992 |
+| 2005-08-18 | leis-portugal (ato por identificar) |
