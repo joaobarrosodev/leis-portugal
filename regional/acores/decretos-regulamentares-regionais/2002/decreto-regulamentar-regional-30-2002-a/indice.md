@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Conselho consultivo](artigo-0001.md)
+[Artigo 1.º — Objectivos](artigo-0001.md)
 
 [Artigo 2.º — Competências](artigo-0002.md)
 
@@ -15,3 +15,5 @@
 [Artigo 6.º — Regimento interno](artigo-0006.md)
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)
