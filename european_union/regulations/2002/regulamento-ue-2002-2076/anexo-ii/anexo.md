@@ -20,7 +20,7 @@
 | Bromopropilato | Bélgica | Feijão |
 | Itália | Pomóideas, vinhas |  |
 | Espanha | Limões, tomates, pomóideas, vinhas |  |
-| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001)] | Países Baixos | Frutos |
+| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001)] | Países Baixos | Frutos |
 | Cartape | Itália | Pomóideas, prunóideas, tomates, beringelas, pimentos, melões, aboborinhas, plantas ornamentais |
 | Quinometionato | Grécia | Melão, melancia |
 | Espanha | Cucurbitáceas |  |
@@ -42,7 +42,8 @@
 | Dinobutão | Espanha | Pomóideas |
 | Dipropiltiocarbamato de S-etilo (EPTC) | Portugal | Batatas |
 | Fenepropatrina | Reino Unido | Groselhas de cachos negros |
-| Fenurão | Reino Unido | Ervilhas, feijão, espinafres |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) ————— |  |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32003R1336) |  |  |
 | Flumetralina | Portugal | Tabaco |
 | Espanha | Tabaco |  |
 | Fomesafena | Reino Unido | Ervilhas, feijão, tremoços |
@@ -61,10 +62,12 @@
 | Portugal | Terrenos não cultivados |  |
 | Iminoctadina | Grécia | Tomate de estufa |
 | Mepronil | Áustria | Alface |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) |  |  |
 | Metobromurão | Bélgica | Alfaces-de-cordeiro, feijão, batatas |
 | Espanha | Batatas |  |
+| França | Alcachofras, alfaces-de-cordeiro |  |
 | Alemanha | Alfaces-de-cordeiro, feijão, tabaco |  |
-| França | Alfaces-de-cordeiro |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32003R1336) |  |  |
 | Metoxurão | Bélgica | Cenouras, batatas |
 | França | Cenouras |  |
 | Irlanda | Cenouras |  |
@@ -91,7 +94,7 @@
 | França | Aipos, lentilhas, alhos franceses |  |
 | Piridafentião | Espanha | Vinhas, prados, limões |
 | Resmetrina | Reino Unido | Cogumelos |
-| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001) | Áustria | Silvicultura |
+| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001) | Áustria | Silvicultura |
 | Setoxidime | Áustria | Morangos |
 | Bélgica | Alhos franceses, feijão, couves |  |
 | Itália | Produtos hortícolas |  |
@@ -100,7 +103,7 @@
 | Irlanda | Couves, couves-de-bruxelas, couves-galegas |  |
 | Tiossulfato de sódio e prata | Dinamarca | Flores de corte, plantas em vasos |
 | Sulfotepe | Alemanha | Plantas ornamentais e produtos hortícolas em estufa |
-| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/dafbf367-4e1c-4618-9ce1-20caf120fd60.0010.03/DOC_1#E1001) | Irlanda | Como desinfectante |
+| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001) | Irlanda | Como desinfectante |
 | Reino Unido | Como desinfectante |  |
 | Temefos | Espanha | Arroz |
 | Terbacil | Espanha | Hortelãs |
@@ -132,7 +135,8 @@
 | Lituânia | Colza |  |
 | Cicloato | Polónia | Beterraba vermelha, espinafre |
 | Diclorprope | Hungria | Cereais, relvados |
-| Fenurão | Hungria | Girassol |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) ————— |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
 | Furatiocarbe | República Checa | Tratamento de sementes de feijão, trevo violeta, trevo branco, linho, papoila, pepino, luzerna, brássicas |
 | Hexazinona | Hungria | Silvicultura |
 | República Checa | Silvicultura |  |
@@ -157,10 +161,17 @@
 | Polónia | Cenoura, salsa, pastinagas, aipos, endro, alho francês, alho, cebola, ervilhas, favas, lentilhas, coentros, cominhos, granza, hortelã-pimenta e outras plantas herbáceas, gladíolo, tulipa, rosa |  |
 | Lituânia | Ervilhas, feijões, ervilhaca, cominhos, tremoço, cenouras |  |
 | Terbacil | Polónia | Hortelã-pimenta |
-| Terbufos | Hungria | Milho, beterraba sacarina, cereais, girassol, soja |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) |  |  |
+| Terbufos | França | Bananas |
+| Grécia | Beterraba sacarina |  |
+| Hungria | Milho, beterraba sacarina, cereais, girassol, soja |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
 | Terbutrina | Eslováquia | Fava forrageira, ervilhas |
 | Tiociclame | Chipre | Batatas, feijões, aipo, pepinos, melões, melancias, abóboras, plantas ornamentais |
 | Triforina | República Checa | Cebolinho (produção de sementes) e crisântemos |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) |  |  |
+| Clormefos | França | Milho, milho doce |
+| Hexaclorofena | Chipre | Tomates, pimentos, pepinos, abóboras, melancias, melões, plantas ornamentais |
 | (^1^)Na pendência da finalização dos procedimentos da quarta fase do programa de trabalho, iniciada pelo Regulamento (CE) n.º 1112/2002 da Comissão, permite-se que esta substância activa permaneça no mercado, para as utilizações indicadas. |  |  |
 
 ---

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-11-23 | Regulamento (CE) n.° 2076/2002 da Comissão, de 20 de Novembro de 2002 |
 | 2004-05-01 | REGULAMENTO (CE) N. o 1336/2003 e mais 1 ato |
 | 2004-10-21 | REGULAMENTO (CE) N. o 1765/2004 |
+| 2005-08-20 | REGULAMENTO (CE) N. o 1335/2005 |
