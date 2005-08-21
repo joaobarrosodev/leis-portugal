@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Produção de efeitos](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
