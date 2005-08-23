@@ -12,9 +12,11 @@ Manda o Governo da República Portuguesa, pelos Secretários de Estado da Admini
 
 1 - É aprovado o Regulamento do Parque Natural da Arrábida, que se publica em anexo à presente portaria.
 
-2 - As despesas resultantes da execução do presente diploma são suportadas pelas dotações adequadas do orçamento do Serviço Nacional de Parques, Reservas e Património Paisagístico.
+2 - (Revogado.)
 
-3 - As dúvidas suscitadas na aplicação do Regulamento anexo serão resolvidas por despacho do Secretário de Estado do Urbanismo e Ambiente.
+> Revogado pelo/a [Decreto Regulamentar n.º 23/98](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/23-1998-234913), publicado em 1998-10-14, com efeitos a partir de 1998-10-15.
+
+3 - (Revogado.)
 
 Presidência do Conselho de Ministros e Ministério da Habitação e Obras Públicas, 22 de Novembro de 1979. - O Secretário de Estado da Administração Pública, Gabriela Guedes Salgueiro. - O Secretário de Estado do Urbanismo e Ambiente, José Duarte Palma da Silva Bruschy.
 
