@@ -14,6 +14,8 @@ Manda o Governo, pelo Ministro de Estado e da Defesa Nacional, o seguinte:
 
 4.º De acordo com o n.º 5.º da portaria n.º 87/99, de 30 de Dezembro de 1998, publicada no Diário da República, 2.ª série, n.º 23, de 28 de Janeiro de 1999, o militar que integra esta operação desempenha missões em zonas que se configuram na classe C desta portaria.
 
-5.º A missão decorrerá entre 6 de Janeiro e, previsivelmente, 10 de Junho de 2003.
+5.º A missão decorrerá entre 6 de Janeiro de 2003 e, previsivelmente, 23 de Dezembro de 2005.
+
+> Alterado pelo/a [Portaria n.º 813/2005 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/813-2005-3117671), publicado em 2005-08-25.
 
 17 de Abril de 2003. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.
