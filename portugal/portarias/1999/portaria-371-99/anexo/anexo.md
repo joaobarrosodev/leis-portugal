@@ -2,16 +2,10 @@
 
 Escola Superior de Tecnologia e Gestão
 
-Curso: Gestão Estratégica
+Curso de Gestão Empresarial
 
-1.º ciclo
+Do QUADRO N.º 1 ao QUADRO N.º 12
 
-Grau: bacharel
+[(ver quadros no documento original)](https://files.diariodarepublica.pt/1s/2005/08/161b00/48824885.pdf)
 
-[(ver quadros n.os 1 a 3 no documento original)](https://files.diariodarepublica.pt/1s/1999/05/117b00/27232724.pdf)
-
-2.º ciclo
-
-Grau: licenciado
-
-[(ver quadro n.º 4 no documento original)](https://files.diariodarepublica.pt/1s/1999/05/117b00/27232724.pdf)
+> Alterado pelo/a [Portaria n.º 701/2005](https://diariodarepublica.pt/dr/detalhe/portaria/701-2005-246123), publicado em 2005-08-23.
