@@ -10,6 +10,22 @@ Manda o Governo, pela Ministra da Educação, o seguinte:
 
 1.º É autorizada a Universidade Portucalense Infante D. Henrique, reconhecida pelo Despacho n.º 122/MEC/86, de 21 de Junho, a ministrar o curso de Educação Social, de acordo com o plano de estudos anexo à presente portaria, no Porto, nas instalações sitas na Rua de São Tomé, 712.
 
+1.º-A
+
+Número máximo de alunos
+
+1 - O número de novos alunos a admitir anualmente não pode exceder 90.
+
+2 - A frequência global do curso não pode exceder 360 alunos.
+
+1.º-B
+
+Unidades curriculares de opção
+
+O elenco de unidades curriculares de opção a oferecer é fixado pelo órgão legal e estatutariamente competente do estabelecimento de ensino.
+
+> Aditado pelo/a [Portaria n.º 706/2005](https://diariodarepublica.pt/dr/detalhe/portaria/706-2005-246133), publicado em 2005-08-23.
+
 2.º Aos diplomas de conclusão do curso referido no número anterior é reconhecido o grau de licenciatura.
 
 3.º As habilitações mínimas que permitem o ingresso no referido curso de Educação Social são as exigidas legalmente, sem prejuízo de outros requisitos que sejam estabelecidos no regulamento interno da Universidade Portucalense Infante D. Henrique.
