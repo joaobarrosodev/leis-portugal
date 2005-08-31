@@ -12,4 +12,8 @@
 
 [Artigo 5.º — Gestão, controlo e fiscalização](artigo-0005.md)
 
-[Artigo 6.º — Norma transitória](artigo-0006.md)
+[Artigo 6.º — Estruturas de acompanhamento](artigo-0006.md)
+
+[Artigo 7.º — Norma transitória](artigo-0007.md)
+
+[Assinatura](assinatura.md)
