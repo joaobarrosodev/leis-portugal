@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Serviços de supervisão contínua dos mercados e suas entidades gestoras](artigo-0001.md)
 
-[Artigo 2.º — Serviços de supervisão contínua dos sistemas centralizados, de compensação e de liquidação de valores mobiliários](artigo-0002.md)
+[Artigo 2.º — Serviços de supervisão contínua de sistemas de liquidação ou centralizados de valores mobiliários e das câmaras de compensação](artigo-0002.md)
 
 [Artigo 3.º — Serviços de supervisão contínua de intermediários financeiros](artigo-0003.md)
 
