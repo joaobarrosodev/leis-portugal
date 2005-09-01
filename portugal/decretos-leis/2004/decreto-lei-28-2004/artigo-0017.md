@@ -14,4 +14,6 @@ c) Agregado familiar que integre descendentes que beneficiem da bonificação po
 
 4 - O valor monetário referido na alínea a) do n.º 1 e no n.º 2 será periodicamente revisto, tendo por referência a actualização da retribuição mínima mensal.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 146/2005 - Diário da República n.º 164/2005, Série I-A de 2005-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2005-245281), em vigor a partir de 2005-09-01
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 29/2004 - Diário da República n.º 70/2004, Série I-A de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2004-209646), em vigor a partir de 2004-04-01

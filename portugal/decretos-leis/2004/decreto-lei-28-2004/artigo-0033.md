@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Requerimento
 
-1 - A atribuição de subsídio de doença não depende da apresentação de requerimento pelo beneficiário, sem prejuízo da sua apresentação para efeitos do disposto no artigo 17.º do presente diploma.
+1 - A atribuição de subsídio de doença não depende da apresentação de requerimento pelo beneficiário.
 
 2 - A atribuição da prestação compensatória do não pagamento de subsídios de férias, de Natal ou outros de natureza análoga, prevista no n.º 2 do artigo 4.º do presente diploma, depende de requerimento.
 
@@ -9,3 +9,5 @@
 4 - O requerimento deve ser instruído com uma declaração da entidade empregadora, na qual conste a indicação dos quantitativos não pagos e a referência à norma contratual justificativa do não pagamento.
 
 5 - Nas situações de falecimento do beneficiário que, reunindo as condições legais substantivas para a atribuição da prestação compensatória, não a requereu em vida, os familiares com direito ao subsídio por morte podem requerê-la no prazo estabelecido para a apresentação do respectivo requerimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 146/2005 - Diário da República n.º 164/2005, Série I-A de 2005-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2005-245281), em vigor a partir de 2005-09-01
