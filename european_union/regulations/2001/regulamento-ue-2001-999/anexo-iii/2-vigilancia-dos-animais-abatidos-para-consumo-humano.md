@@ -2,7 +2,7 @@
 
 2.1. Todos os bovinos com idade superior a 24 meses:
 
-— submetidos ao «abate especial de emergência», tal como definido na alínea n) do artigo 2.º da Directiva 64/433/CEE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/ba971ee5-4384-485b-9685-6e09cd1754d5.0010.03/DOC_1#E0018)), ou
+— submetidos ao «abate especial de emergência», tal como definido na alínea n) do artigo 2.º da Directiva 64/433/CEE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0018)), ou
 
 — abatidos em conformidade com o disposto na alínea c) do ponto 28 do capítulo VI do anexo I da Directiva 64/433/CEE, com excepção dos animais sem sinais clínicos de doença, abatidos no contexto de uma campanha de erradicação da doença,
 
