@@ -146,6 +146,12 @@
 
 ### Capítulo IV — Dos direitos e deveres
 
+[Artigo 56.º — Princípio geral](artigo-0056.md)
+
+[Artigo 57.º — Reserva e sigilo](artigo-0057.md)
+
+[Artigo 58.º — Residência e domicílio](artigo-0058.md)
+
 #### Secção I — Remunerações
 
 [Artigo 59.º — Estatuto remuneratório](artigo-0059.md)
@@ -217,5 +223,7 @@
 [Artigo 85.º — Norma revogatória](artigo-0085.md)
 
 [Artigo 86.º — Produção de efeitos](artigo-0086.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo A QUE SE REFERE O ARTIGO 59.º](anexo-a-que-se-refere-o-artigo-59-o/anexo.md)
