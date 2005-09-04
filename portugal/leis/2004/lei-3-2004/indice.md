@@ -137,3 +137,5 @@
 [Artigo 54.º — Delegações de serviço público](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)
