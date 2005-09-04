@@ -25,3 +25,5 @@ j) Utilizar as instalações dos contribuintes ou obrigados fiscais, quando as t
 2 - Aqueles que por qualquer forma dificultarem ou se opuserem ao exercício da acção fiscalizadora dos funcionários da Direcção-Geral incorrem no crime de desobediência qualificada previsto no Código Penal.
 
 3 - O exercício das funções previstas no n.º 1 contra a vontade do contribuinte só pode ser realizado quando ordenado pela autoridade judicial competente em pedido fundamentado pelo respectivo funcionário da fiscalização tributária.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332), em vigor a partir de 2005-09-04
