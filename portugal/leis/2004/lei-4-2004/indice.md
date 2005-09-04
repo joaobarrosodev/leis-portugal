@@ -78,7 +78,7 @@
 
 ### Capítulo VII — Estruturas temporárias
 
-[Artigo 28.º — Estruturas de missão](artigo-0028.md)
+[Artigo 28.º — Estruturas de missão, comissões e grupos de trabalho ou de projecto](artigo-0028.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
 
@@ -93,3 +93,5 @@
 [Artigo 33.º — Revogação](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
