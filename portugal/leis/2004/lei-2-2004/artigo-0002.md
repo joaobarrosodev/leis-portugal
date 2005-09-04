@@ -8,6 +8,8 @@
 
 4 - São, designadamente, cargos de direcção intermédia de 1.º grau o de director de serviços e de 2.º grau o de chefe de divisão.
 
-5 - Excluem-se do disposto nos n.os 1 e 2 os cargos de direcção integrados em carreiras, bem como o de secretário-geral da Assembleia da República.
+5 - (Revogado.)
 
 6 - Os diplomas orgânicos ou estatutários dos serviços e organismos referidos nos n.os 1 e 2 do artigo anterior deverão estabelecer expressamente a qualificação e grau dos respectivos cargos dirigentes de acordo com o n.º 2 do presente artigo, bem como a sua designação.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

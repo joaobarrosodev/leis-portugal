@@ -8,7 +8,7 @@ b) Assegurar, controlar e avaliar a execução dos planos de actividades e a con
 
 c) Elaborar os relatórios de actividades com indicação dos resultados atingidos face aos objectivos definidos, bem como o balanço social, nos termos da lei aplicável;
 
-d) Praticar todos os actos necessários ao normal funcionamento dos serviços e organismos, no âmbito da gestão dos recursos humanos, financeiros, materiais e patrimoniais, tendo em conta os limites previstos nos respectivos regimes legais, desde que tal competência não se encontre expressamente cometida a outra entidade e sem prejuízo dos poderes de direcção do membro do Governo respectivo;
+d) Praticar todos os actos necessários ao normal funcionamento dos serviços e organismos no âmbito da gestão dos recursos humanos, financeiros, materiais e patrimoniais, designadamente os mencionados no anexo I, que é parte integrante da presente lei, tendo em conta os limites previstos nos respectivos regimes legais, desde que tal competência não se encontre expressamente cometida a outra entidade e sem prejuízo dos poderes de direcção, superintendência ou tutela do membro do Governo respectivo;
 
 e) Propor ao membro do Governo competente a prática dos actos de gestão do serviço ou organismo para os quais não tenha competência própria ou delegada, assim como as medidas que considere mais aconselháveis para se atingirem os objectivos e metas consagrados na lei e no Programa do Governo;
 
@@ -34,7 +34,7 @@ b) Garantir a elaboração e actualização do diagnóstico de necessidades de f
 
 c) Adoptar os horários de trabalho mais adequados ao funcionamento dos serviços, observados os condicionalismos legais, bem como estabelecer os instrumentos e práticas que garantam o controlo efectivo da assiduidade;
 
-d) Autorizar a acumulação de actividades docentes em estabelecimento de ensino público, assim como de actividades de carácter ocasional e temporário que possam ser consideradas complemento do cargo ou função e ainda a acumulação de funções privadas, nos termos da lei, aos funcionários e agentes do serviço ou organismo;
+d) Autorizar a acumulação de actividades ou funções, públicas ou privadas, nos termos da lei;
 
 e) Exercer a competência em matéria disciplinar prevista na lei.
 
@@ -62,6 +62,6 @@ c) Velar pela existência de condições de saúde, higiene e segurança no trab
 
 d) Gerir de forma eficaz e eficiente a utilização, manutenção e conservação dos equipamentos afectos ao respectivo serviço ou organismo.
 
-5 - Os titulares dos cargos de direcção superior de 2.º grau têm as competências que lhes forem delegadas ou subdelegadas, bem como as que expressamente lhes forem atribuídas pelo diploma orgânico ou estatutário do respectivo serviço ou organismo.
+5 - As competências dos titulares dos cargos de direcção superior de 1.º grau em matéria de gestão de recursos humanos não prejudicam as competências dos dirigentes dos serviços e organismos responsáveis pela gestão centralizada de recursos humanos de cada ministério.
 
-6 - As competências dos titulares dos cargos de direcção superior de 1.º grau em matéria de gestão de recursos humanos não prejudicam as competências dos dirigentes dos serviços e organismos responsáveis pela gestão centralizada de recursos humanos de cada ministério.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

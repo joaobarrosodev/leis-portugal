@@ -8,6 +8,8 @@
 
 4 - O tempo de serviço prestado em regime de substituição e de gestão corrente, nos termos da presente lei, conta para efeitos do disposto no n.º 2.
 
-5 - No caso de ter ocorrido mudança de categoria ou de carreira na pendência do exercício do cargo dirigente, para efeitos do cômputo do tempo de serviço referido no n.º 2, releva apenas o prestado em funções dirigentes a partir da data de provimento na nova categoria.
+5 - No caso de ter ocorrido mudança de categoria ou de carreira na pendência do exercício do cargo dirigente, para efeitos do cômputo do tempo de serviço referido no n.º 2 não releva o tempo prestado em funções dirigentes que tenha sido contado no procedimento que gerou a mudança de categoria ou de carreira.
 
 6 - Os funcionários que beneficiem do disposto no n.º 2 têm direito à remuneração pela nova categoria e escalão desde a data da cessação do exercício de funções dirigentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

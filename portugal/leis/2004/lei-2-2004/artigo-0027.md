@@ -2,7 +2,7 @@
 
 1 - Os cargos dirigentes podem ser exercidos em regime de substituição nos casos de ausência ou impedimento do respectivo titular quando se preveja que estes condicionalismos persistam por mais de 60 dias ou em caso de vacatura do lugar.
 
-2 - A nomeação em regime de substituição é feita, por urgente conveniência de serviço, pela entidade competente, devendo ser observados todos os requisitos legais exigidos para o provimento do cargo.
+2 - A nomeação em regime de substituição é feita pela entidade competente, devendo ser observados todos os requisitos legais exigidos para o provimento do cargo.
 
 3 - A substituição cessa na data em que o titular retome funções ou passados 60 dias sobre a data da vacatura do lugar, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
@@ -11,3 +11,5 @@
 5 - O período de substituição conta, para todos os efeitos legais, como tempo de serviço prestado no cargo anteriormente ocupado, bem como no lugar de origem.
 
 6 - O substituto tem direito à totalidade das remunerações e demais abonos e regalias atribuídos pelo exercício do cargo do substituído, independentemente da libertação das respectivas verbas por este, sendo os encargos suportados pelas correspondentes dotações orçamentais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

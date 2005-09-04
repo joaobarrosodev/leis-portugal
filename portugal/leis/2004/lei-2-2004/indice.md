@@ -44,7 +44,7 @@
 
 [Artigo 15.º — Responsabilidade](artigo-0015.md)
 
-[Artigo 16.º — Exclusividade](artigo-0016.md)
+[Artigo 16.º — Exclusividade e acumulação de funções](artigo-0016.md)
 
 [Artigo 17.º — Incompatibilidades, impedimentos e inibições](artigo-0017.md)
 
@@ -55,6 +55,8 @@
 [Artigo 18.º — Recrutamento para os cargos de direcção superior](artigo-0018.md)
 
 [Artigo 19.º — Provimento nos cargos de direcção superior](artigo-0019.md)
+
+[Artigo 19.º-A — Carta de Missão](artigo-0019-a.md)
 
 #### Secção II — Recrutamento, selecção e provimento dos cargos de direcção intermédia
 
@@ -75,6 +77,8 @@
 [Artigo 25.º — Cessação](artigo-0025.md)
 
 [Artigo 26.º — Indemnização](artigo-0026.md)
+
+[Artigo 26.º-A — Suspensão](artigo-0026-a.md)
 
 #### Secção V — Substituição
 
@@ -111,3 +115,9 @@
 [Artigo 38.º — Norma revogatória](artigo-0038.md)
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)

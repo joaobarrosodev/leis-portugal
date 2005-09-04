@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Indemnização
 
-1 - Os dirigentes têm direito a uma indemnização quando a cessação da comissão de serviço decorra da extinção ou reorganização da unidade orgânica e desde que contem pelo menos 12 meses seguidos de exercício do cargo.
+1 - Quando a cessação da comissão de serviço se fundamente na extinção ou reorganização da unidade orgânica ou na necessidade de imprimir nova orientação à gestão dos serviços, os dirigentes têm direito a uma indemnização desde que contem, pelo menos, 12 meses seguidos de exercício de funções.
 
 2 - A indemnização referida no número anterior será calculada em função do tempo que faltar para o termo da comissão de serviço e no montante que resultar da diferença entre a remuneração base do cargo dirigente cessante e a remuneração da respectiva categoria de origem.
 
@@ -11,3 +11,5 @@
 5 - O exercício das funções referidas no número anterior, no período a que se reporta a indemnização, determina a obrigatoriedade da reposição da importância correspondente à diferença entre o número de meses a que respeite a indemnização percebida e o número de meses que mediar até à nova nomeação.
 
 6 - Para efeitos do disposto no número anterior, a nova nomeação será acompanhada de declaração escrita do interessado, de que não recebeu ou de que irá proceder à reposição da indemnização recebida, a qual será comunicada aos serviços processadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

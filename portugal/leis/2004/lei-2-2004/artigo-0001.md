@@ -8,4 +8,18 @@
 
 4 - A presente lei será aplicada, com as necessárias adaptações, à administração local mediante decreto-lei.
 
-5 - A presente lei não se aplica aos cargos dirigentes próprios das Forças Armadas e das forças de segurança.
+5 - A presente lei não se aplica aos cargos dirigentes:
+
+a) Dos órgãos e serviços de apoio ao Presidente da República, à Assembleia da República e aos tribunais;
+
+b) Das Forças Armadas e das forças de segurança, tal como estas são definidas na Lei de Segurança Interna, bem como do Sistema de Informações da República Portuguesa;
+
+c) Dos órgãos de gestão dos estabelecimentos de ensino;
+
+d) Dos órgãos de gestão dos estabelecimentos do sector público administrativo de saúde;
+
+e) Do Ministério dos Negócios Estrangeiros que, por força de disposição legal própria, tenham de ser providos por pessoal da carreira diplomática;
+
+f) Integrados em carreiras.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

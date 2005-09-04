@@ -2,4 +2,6 @@
 
 1 - A presente lei prevalece sobre quaisquer disposições gerais ou especiais relativas aos diversos serviços ou organismos.
 
-2 - Os regimes de recrutamento e provimento definidos na presente lei não se aplicam aos cargos dirigentes do Ministério dos Negócios Estrangeiros que, por força de disposição legal própria, tenham de ser providos por pessoal da carreira diplomática.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

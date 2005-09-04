@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Formação profissional específica
 
-1 - O exercício de funções dirigentes de nível intermédio implica o prévio aproveitamento em curso específico para alta direcção em Administração Pública.
+1 - O exercício de funções dirigentes implica o aproveitamento em cursos específicos para alta direcção em Administração Pública, diferenciados, se necessário, em função do nível, grau e conteúdo funcional dos cargos dirigentes.
 
 2 - A formação profissional específica incluirá necessariamente as seguintes áreas de competências:
 
@@ -16,12 +16,10 @@ e) Qualidade, inovação e modernização;
 
 f) Internacionalização e assuntos comunitários.
 
-3 - O curso adequado à formação profissional específica a que se refere o presente artigo será assegurado, no âmbito da Administração Pública, pelo Instituto Nacional de Administração (INA), devendo o respectivo regulamento e condições de acesso ser objecto de portaria do membro do Governo responsável pela área da Administração Pública.
+3 - Os cursos adequados à formação profissional específica a que se refere o presente artigo, qualquer que seja a sua designação e duração, são assegurados, no âmbito da Administração Pública, pelo Instituto Nacional de Administração (INA), devendo os respectivos regulamentos e condições de acesso ser objecto de portaria do membro do Governo responsável pela área da Administração Pública.
 
-4 - A formação específica acima referida poderá igualmente ser garantida por instituições de ensino superior ou outras entidades formadoras, cabendo ao INA garantir, através da celebração de protocolos, o reconhecimento da identidade dos conteúdos, a adequação dos programas de formação, bem como o acompanhamento da sua execução e a sua avaliação.
+4 - A formação específica acima referida pode igualmente ser garantida por instituições de ensino superior, em termos fixados em diploma regulamentar que consagre a intervenção no procedimento respectivo de um júri constituído por personalidades independentes.
 
-5 - O processo de equivalência referido no número anterior será objecto de regulamento, a aprovar por despacho do membro do Governo que tem a seu cargo a Administração Pública, sob proposta do presidente do INA.
+5 - Os titulares dos cargos dirigentes frequentam um dos cursos a que se refere o n.º 1 durante os dois primeiros anos de exercício de funções ou, em caso de impossibilidade por causa que não lhes seja imputável, no mais breve prazo.
 
-6 - A habilitação conferida por esta formação específica só será reconhecida quando comprovado o respectivo aproveitamento.
-
-7 - O disposto nos números anteriores far-se-á sem prejuízo das normas vigentes reguladoras da actividade das entidades formadoras.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

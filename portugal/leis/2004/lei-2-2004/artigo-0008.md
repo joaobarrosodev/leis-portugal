@@ -10,6 +10,8 @@ c) Garantir a coordenação das actividades e a qualidade técnica da prestaçã
 
 d) Gerir com rigor e eficiência os recursos humanos, patrimoniais e tecnológicos afectos à sua unidade orgânica, optimizando os meios e adoptando medidas que permitam simplificar e acelerar procedimentos e promover a aproximação à sociedade e a outros serviços públicos.
 
+e) Praticar os actos previstos no anexo II, que é parte integrante da presente lei.
+
 2 - Compete aos titulares dos cargos de direcção intermédia de 2.º grau:
 
 a) Assegurar a qualidade técnica do trabalho produzido na sua unidade orgânica e garantir o cumprimento dos prazos adequados à eficaz prestação do serviço, tendo em conta a satisfação do interesse dos destinatários;
@@ -25,3 +27,7 @@ e) Identificar as necessidades de formação específica dos funcionários da su
 f) Proceder ao controlo efectivo da assiduidade, pontualidade e cumprimento do período normal de trabalho por parte dos funcionários da sua unidade orgânica;
 
 g) Autorizar a passagem de certidões de documentos arquivados na respectiva unidade orgânica, excepto quando contenham matéria confidencial ou reservada, bem como a restituição de documentos aos interessados.
+
+h) Praticar os actos previstos no anexo II, que é parte integrante da presente lei, quando não se encontrem directamente dependentes dos titulares dos cargos dirigentes referidos no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04
