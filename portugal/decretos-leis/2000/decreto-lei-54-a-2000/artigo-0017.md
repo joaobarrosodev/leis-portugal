@@ -8,4 +8,6 @@
 
 4 - Aos gestores das intervenções operacionais incluídas no QCA III incumbirá fornecer os dados ao sistema de informação, de acordo com as normas e instruções emitidas pela comissão de gestão do QCA III.
 
-5 - O sistema de informação do QCA III integra, nos termos dos números anteriores, um subsistema de informação para a gestão, acompanhamento e controlo da execução do QCA III e ainda um subsistema de informação para divulgação, que permita disponibilizar, através de suportes diversos, a informação pertinente para os diferentes destinatários.
+5 - O sistema de informação do QCA III integra, nos termos dos números anteriores, um subsistema de informação para a gestão, acompanhamento e controlo da execução do QCA III e ainda um subsistema de informação para divulgação, que permita disponibilizar, através de suportes diversos, designadamente mediante um endereço na Internet, a informação pertinente para os diferentes destinatários.
+
+> Alterado pelo/a [Lei n.º 20/2000](https://diariodarepublica.pt/dr/detalhe/lei/20-2000-339845), publicado em 2000-08-10.

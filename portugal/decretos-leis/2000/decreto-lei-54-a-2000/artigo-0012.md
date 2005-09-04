@@ -32,12 +32,16 @@ n) O presidente de cada conselho da região;
 
 o) Um representante de cada Governo Regional;
 
-p) Um representante da Associação Nacional de Municípios Portugueses;
+p) Dois representantes da Associação Nacional de Municípios Portugueses;
 
-q) Nove representantes dos parceiros económicos e sociais, designados pelo Conselho Económico e Social (CES), que assegurem a representatividade da respectiva Comissão Permanente de Concertação Social, bem como da área da defesa do ambiente e da promoção da igualdade entre homens e mulheres.
+q) Um representante da Associação Nacional de Freguesias;
+
+r) Nove representantes dos parceiros económicos e sociais, designados pelo Conselho Económico e Social (CES), que assegurem a representatividade da respectiva Comissão Permanente de Concertação Social, bem como da área da defesa do ambiente e da promoção da igualdade entre homens e mulheres.
 
 2 - A comissão de acompanhamento do QCA III integra ainda representantes da Comissão Europeia e do Banco Europeu de Investimento, nos termos do Regulamento (CE) n.º [1260/99](https://data.europa.eu/eli/reg/1999/1260/oj?locale=pt), os quais serão designados por estas entidades.
 
 3 - Um representante da IGF pode participar nas reuniões da comissão de acompanhamento do QCA III na qualidade de observador.
 
 4 - Quando a especificidade das matérias o justificar, a comissão de acompanhamento do QCA III poderá reunir com um número restrito de membros, nos termos previstos no respectivo regulamento interno de funcionamento.
+
+> Alterado pelo/a [Lei n.º 20/2000](https://diariodarepublica.pt/dr/detalhe/lei/20-2000-339845), publicado em 2000-08-10.
