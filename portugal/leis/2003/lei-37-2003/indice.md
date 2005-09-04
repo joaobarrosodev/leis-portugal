@@ -103,3 +103,5 @@
 [Artigo 38.º — Propinas](artigo-0038.md)
 
 [Artigo 39.º — Norma revogatória](artigo-0039.md)
+
+[Assinatura](assinatura.md)
