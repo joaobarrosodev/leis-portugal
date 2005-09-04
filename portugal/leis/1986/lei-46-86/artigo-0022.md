@@ -1,4 +1,4 @@
-###### Artigo 19.º — (Formação profissional)
+###### Artigo 22.º — Formação profissional
 
 1 - A formação profissional, para além de complementar a preparação para a vida activa iniciada no ensino básico, visa uma integração dinâmica no mundo do trabalho pela aquisição de conhecimentos e de competências profissionais, por forma a responder às necessidades nacionais de desenvolvimento e à evolução tecnológica.
 
@@ -39,3 +39,5 @@ e) Criação de instituições específicas.
 7 - A conclusão com aproveitamento de um módulo ou curso de formação profissional confere direito à atribuição da correspondente certificação.
 
 8 - Serão estabelecidos processos que favoreçam a recorrência e a progressão no sistema de educação escolar dos que completarem cursos de formação profissional.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

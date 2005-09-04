@@ -1,4 +1,4 @@
-###### Artigo 40.º — (Estabelecimentos de educação e de ensino)
+###### Artigo 43.º — Estabelecimentos de educação e de ensino
 
 1 - A educação pré-escolar realiza-se em unidades distintas ou incluídas em unidades escolares onde também seja ministrado o 1.º ciclo do ensino básico ou ainda em edifícios onde se realizem outras actividades sociais, nomeadamente de educação extra-escolar.
 
@@ -13,3 +13,5 @@
 6 - As diversas unidades que integram a mesma instituição de ensino superior podem dispersar-se geograficamente, em função da sua adequação às necessidades de desenvolvimento da região em que se inserem.
 
 7 - A flexibilidade da utilização dos edifícios prevista neste artigo em caso algum se poderá concretizar em colisão com o n.º 3 do artigo anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

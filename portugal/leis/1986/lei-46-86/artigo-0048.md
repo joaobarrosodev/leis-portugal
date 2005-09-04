@@ -1,4 +1,4 @@
-###### Artigo 45.º — (Administração e gestão dos estabelecimentos de educação e ensino)
+###### Artigo 48.º — Administração e gestão dos estabelecimentos de educação e ensino
 
 1 - O funcionamento dos estabelecimentos de educação e ensino, nos diferentes níveis, orienta-se por uma perspectiva de integração comunitária, sendo, nesse sentido, favorecida a fixação local dos respectivos docentes.
 
@@ -17,3 +17,5 @@
 8 - As universidades gozam ainda de autonomia financeira, sem prejuízo da acção fiscalizadora do Estado.
 
 9 - A autonomia dos estabelecimentos de ensino superior será compatibilizada com a inserção destes no desenvolvimento da região e do País.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

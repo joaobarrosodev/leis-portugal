@@ -1,4 +1,4 @@
-###### Artigo 39.º — (Edifícios escolares)
+###### Artigo 42.º — Edifícios escolares
 
 1 - Os edifícios escolares devem ser planeados na óptica de um equipamento integrado e ter suficiente flexibilidade para permitir, sempre que possível, a sua utilização em diferentes actividades da comunidade e a sua adaptação em função das alterações dos diferentes níveis de ensino, dos currículos e métodos educativos.
 
@@ -9,3 +9,5 @@
 4 - Na concepção dos edifícios e na escolha do equipamento devem ser tidas em conta as necessidades especiais dos deficientes.
 
 5 - A gestão dos espaços deve obedecer ao imperativo de, também por esta via, se contribuir para o sucesso educativo e escolar dos alunos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

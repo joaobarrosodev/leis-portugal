@@ -1,4 +1,4 @@
-###### Artigo 15.º — (Investigação científica)
+###### Artigo 18.º — Investigação científica
 
 1 - O Estado deve assegurar as condições materiais e culturais de criação e investigação científicas.
 
@@ -9,3 +9,5 @@
 4 - Devem garantir-se as condições de publicação dos trabalhos científicos e facilitar-se a divulgação dos novos conhecimentos e perspectivas do pensamento científico, dos avanços tecnológicos e da criação cultural.
 
 5 - Compete ao Estado incentivar a colaboração entre as entidades públicas, privadas e cooperativas no sentido de fomentar o desenvolvimento da ciência, da tecnologia e da cultura, tendo particularmente em vista os interesses da colectividade.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

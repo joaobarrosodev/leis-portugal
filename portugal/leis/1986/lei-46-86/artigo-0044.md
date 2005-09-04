@@ -1,4 +1,4 @@
-###### Artigo 41.º — (Recursos educativos)
+###### Artigo 44.º — Recursos educativos
 
 1 - Constituem recursos educativos todos os meios materiais utilizados para conveniente realização da actividade educativa.
 
@@ -17,3 +17,5 @@ e) Os equipamentos para educação musical e plástica;
 f) Os centros regionais de recursos educativos.
 
 3 - Para o apoio e complementaridade dos recursos educativos existentes nas escolas e ainda com o objectivo de racionalizar o uso dos meios disponíveis será incentivada a criação de centros regionais que disponham de recursos apropriados e de meios que permitam criar outros, de acordo com as necessidades de inovação educativa.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

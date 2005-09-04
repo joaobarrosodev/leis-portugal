@@ -1,4 +1,4 @@
-###### Artigo 23.º — (Educação extra-escolar)
+###### Artigo 26.º — Educação extra-escolar
 
 1 - A educação extra-escolar tem como objectivo permitir a cada indivíduo aumentar os seus conhecimentos e desenvolver as suas potencialidades, em complemento da formação escolar ou em suprimento da sua carência.
 
@@ -23,3 +23,5 @@ f) Assegurar a ocupação criativa dos tempos livres de jovens e adultos com act
 5 - Compete ao Estado promover a realização de actividades extra-escolares e apoiar as que, neste domínio, sejam da iniciativa das autarquias, associações culturais e recreativas, associações de país, associações de estudantes e organismos juvenis, associações de educação popular, organizações sindicais e comissões de trabalhadores, organizações cívicas e confessionais e outras.
 
 6 - O Estado, para além de atender à dimensão educativa da programação televisiva e radiofónica em geral, assegura a existência e funcionamento da rádio e da televisão educativas, numa perspectiva de pluralidade de programas, cobrindo tempos diários de emissão suficientemente alargados e em horários diversificados.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

@@ -1,4 +1,4 @@
-###### Artigo 30.º — (Princípios gerais sobre a formação de educadores e professores)
+###### Artigo 33.º — Princípios gerais sobre a formação de educadores e professores
 
 1 - A formação de educadores e professores assenta nos seguintes princípios:
 
@@ -19,3 +19,5 @@ g) Formação que favoreça o estimule a inovação e a investigação, nomeadam
 h) Formação participada que conduza a uma prática reflexiva e continuada de auto-informação e auto-aprendizagem.
 
 2 - A orientação e as actividades pedagógicas na educação pré-escolar são asseguradas por educadores de infância, sendo a docência em todos os níveis e ciclos de ensino assegurada por professores detentores de diploma que certifique a formação profissional específica com que se encontram devidamente habilitados para o efeito.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

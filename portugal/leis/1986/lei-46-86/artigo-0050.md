@@ -1,4 +1,4 @@
-###### Artigo 47.º — (Desenvolvimento curricular)
+###### Artigo 50.º — Desenvolvimento curricular
 
 1 - A organização curricular da educação escolar terá em conta a promoção de uma equilibrada harmonia, nos planos horizontal e vertical, entre os níveis de desenvolvimento físico e motor, cognitivo, afectivo, estético, social e moral dos alunos.
 
@@ -13,3 +13,5 @@
 6 - Os planos curriculares do ensino superior respeitam a cada uma das instituições de ensino que ministram os respectivos cursos estabelecidos, ou a estabelecer, de acordo com as necessidades nacionais e regionais e com uma perspectiva de planeamento integrado da respectiva rede.
 
 7 - O ensino-aprendizagem da língua materna deve ser estruturado de forma que todas as outras componentes curriculares dos ensinos básico e secundário contribuam de forma sistemática para o desenvolvimento das capacidades do aluno ao nível da compreensão e produção de enunciados orais e escritos em português.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

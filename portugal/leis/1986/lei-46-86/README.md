@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1986-10-14 | Lei n.º 46/86 |
 | 1997-09-24 | Lei n.º 115/97 |
+| 2005-09-04 | Lei n.º 49/2005 |

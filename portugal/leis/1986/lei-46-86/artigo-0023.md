@@ -1,4 +1,4 @@
-###### Artigo 20.º — (Ensino recorrente de adultos)
+###### Artigo 23.º — Ensino recorrente de adultos
 
 1 - Para os indivíduos que já não se encontram na idade normal de frequência dos ensinos básico e secundário é organizado um ensino recorrente.
 
@@ -13,3 +13,5 @@ b) Ao nível do ensino secundário, a partir dos 18 anos.
 4 - Este ensino atribui os mesmos diplomas e certificados que os conferidos pelo ensino regular, sendo as formas de acesso e os planos e métodos de estudos organizados de modo distinto, tendo em conta os grupos etários a que se destinam, a experiência de vida entretanto adquirida e o nível de conhecimentos demonstrados.
 
 5 - A formação profissional referida no artigo anterior pode ser também organizada de forma recorrente.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

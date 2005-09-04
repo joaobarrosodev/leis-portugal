@@ -1,4 +1,4 @@
-###### Artigo 62.º — (Disposições transitórias)
+###### Artigo 65.º — Disposições transitórias
 
 1 - Serão tomadas medidas no sentido de dotar os ensinos básico e secundário com docentes habilitados profissionalmente, mediante modelos de formação inicial conformes com o disposto na presente lei, de forma a tomar desnecessária a muito curto prazo a contratação em regime permanente de professores sem habilitação profissional.
 
@@ -11,3 +11,5 @@
 5 - O Governo elaborará um plano de emergência de construção e recuperação de edifícios escolares o seu apetrechamento, no sentido de serem satisfeitas as necessidades da rede escolar, com prioridade para o ensino básico.
 
 6 - No 1.º ciclo do ensino básico as funções dos actuais directores de distrito escolar e dos delegados escolares são exclusivamente de natureza administrativa.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

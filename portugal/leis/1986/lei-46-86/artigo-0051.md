@@ -1,4 +1,4 @@
-###### Artigo 48.º — (Ocupação dos tempos livres e desporto escolar)
+###### Artigo 51.º — Ocupação dos tempos livres e desporto escolar
 
 1 - As actividades curriculares dos diferentes níveis de ensino devem ser complementadas por acções orientadas para a formação integral e a realização pessoal dos educandos no sentido da utilização criativa e formativa dos seus tempos livres.
 
@@ -9,3 +9,5 @@
 4 - As actividades de ocupação dos tempos livres devem valorizar a participação e o envolvimento das crianças e dos jovens na sua organização, desenvolvimento e avaliação.
 
 5 - O desporto escolar visa especificamente a promoção da saúde e condição física, a aquisição de hábitos e condutas motoras e o entendimento do desporto como factor de cultura, estimulando sentimentos de solidariedade, cooperação, autonomia e criatividade, devendo ser fomentada a sua gestão pelos estudantes praticantes, salvaguardando-se a orientação por profissionais qualificados.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

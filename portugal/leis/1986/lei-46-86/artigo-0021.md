@@ -1,4 +1,4 @@
-###### Artigo 18.º — (Organização da educação especial)
+###### Artigo 21.º — Organização da educação especial
 
 1 - A educação especial organiza-se preferencialmente segundo modelos diversificados de integração em estabelecimentos regulares de ensino, tendo em conta as necessidades de atendimento específico, e com apoios de educadores especializados.
 
@@ -15,3 +15,5 @@
 7 - Ao ministério responsável pela coordenação da política educativa compete definir as normas gerais da educação especial, nomeadamente nos seus aspectos pedagógicos e técnicos, e apoiar e fiscalizar o seu cumprimento e aplicação.
 
 8 - Ao Estado cabe promover, a nível nacional, acções que visem o esclarecimento, a prevenção e o tratamento precoce da deficiência.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04

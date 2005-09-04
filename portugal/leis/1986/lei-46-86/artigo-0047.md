@@ -1,4 +1,4 @@
-###### Artigo 44.º — (Níveis de administração)
+###### Artigo 47.º — Níveis de administração
 
 1 - Leis especiais regulamentarão a delimitação e articulação de competências entre os diferentes níveis de administração, tendo em atenção que serão da responsabilidade da administração central, designadamente, as funções de:
 
@@ -13,3 +13,5 @@ d) Definição dos critérios gerais de implantação de rede escolar, da tipolo
 e) Garantia da qualidade pedagógica e técnica dos vários meios didácticos, incluindo os manuais escolares.
 
 2 - A nível regional, e com o objectivo de integrar, coordenar e acompanhar a actividade educativa, será criado em cada região um departamento regional de educação, em termos a regulamentar por decreto-lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 49/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), em vigor a partir de 2005-09-04
