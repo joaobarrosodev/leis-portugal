@@ -18,9 +18,9 @@ g) A violação da proibição de importação ou de exportação de substância
 
 h) A importação ou a exportação de substâncias regulamentadas ou de produtos que as contenham sem as licenças exigíveis, a que se referem os artigos 6.º, 12.º e 13.º, ou sem a observância dos limites previstos no artigo 7.º, todos do regulamento;
 
-i) A violação das disposições sobre recuperação de substâncias regulamentadas usadas previstas no artigo 16.º do regulamento, bem como das regras estabelecidas nos sistemas a que se refere o artigo 4.º do presente diploma;
+i) [Revogada.]
 
-j) A violação do disposto no artigo 17.º do regulamento;
+j) [Revogada.]
 
 k) A violação do disposto no n.º 1 do artigo 22.º do regulamento.
 
@@ -35,3 +35,5 @@ c) O incumprimento da obrigação de comunicação de dados prevista nos n.os 2,
 3 - A negligência é punível.
 
 4 - Em função da natureza e da gravidade da infracção, a autoridade competente para a aplicação da coima pode determinar a aplicação de sanções acessórias, nos termos da lei geral.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 152/2005 - Diário da República n.º 167/2005, Série I-A de 2005-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263), em vigor a partir de 2005-09-05

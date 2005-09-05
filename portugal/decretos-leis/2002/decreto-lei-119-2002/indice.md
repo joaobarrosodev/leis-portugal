@@ -23,3 +23,5 @@
 [Artigo 10.º — Produto das coimas](artigo-0010.md)
 
 [Artigo 11.º — Aplicação às Regiões Autónomas](artigo-0011.md)
+
+[Assinatura](assinatura.md)
