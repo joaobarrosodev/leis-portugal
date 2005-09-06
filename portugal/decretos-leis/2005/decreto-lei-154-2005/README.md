@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 154/2005
+
+Actualiza o regime fitossanitário que cria e define as medidas de protecção fitossanitária destinadas a evitar a
+
+- Identificador: `pt:dre:141854:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34431175)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2005/decreto-lei-154-2005.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2005-09-06 | Decreto-Lei n.º 154/2005 |
