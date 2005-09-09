@@ -146,6 +146,8 @@
 
 [Artigo 59.º — Período de inalterabilidade](artigo-0059.md)
 
+[Anexo 59-A — Prazos especiais](anexo-59-a/anexo.md)
+
 #### Secção V — Reclamações e recursos
 
 [Artigo 60.º — Reclamação](anexo-59-a/artigo-0060.md)
