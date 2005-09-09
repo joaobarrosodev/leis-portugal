@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-04-03 | Lei n.º 15-A/98 |
+| 2005-09-09 | Lei Orgânica n.º 4/2005 |

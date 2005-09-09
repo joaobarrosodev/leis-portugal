@@ -28,6 +28,14 @@
 
 #### Secção I — Proposta da Assembleia da República
 
+[Artigo 10.º — Poder de iniciativa](artigo-0010.md)
+
+[Artigo 11.º — Limites da iniciativa](artigo-0011.md)
+
+[Artigo 12.º — Discussão e votação](artigo-0012.md)
+
+[Artigo 13.º — Forma e publicação](artigo-0013.md)
+
 ##### Divisão I — Iniciativa parlamentar ou governamental
 
 [Artigo 14.º — Forma da iniciativa](artigo-0014.md)
@@ -622,4 +630,10 @@
 
 [Artigo 255.º — Revogação](artigo-0255.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexos
+
+[Credencial](credencial/anexo.md)
+
+[Recibo — (a que se refere o n.º 7 do artigo 129.º)](recibo/anexo.md)
