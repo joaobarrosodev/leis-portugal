@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Norma revogatória](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS FARMACÊUTICOS
 
 ## Título I — Disposições gerais

@@ -10,7 +10,7 @@ c) Controlo de qualidade dos medicamentos e dos dispositivos médicos em laborat
 
 d) Armazenamento, conservação e distribuição por grosso dos medicamentos de uso humano e veterinário e dos dispositivos médicos;
 
-e) Preparação, controlo, selecção, aquisição, armazenamento e dispensa de medicamentos de uso humano e veterinário e de dispositivos médicos em farmácias abertas ao público, serviços farmacêuticos hospitalares e serviços farmacêuticos privativos de quaisquer outras entidades públicas e privadas;
+e) Preparação, controlo, selecção, aquisição, armazenamento e dispensa de medicamentos de uso humano e veterinário e de dispositivos médicos em farmácias abertas ao público, serviços farmacêuticos hospitalares e serviços farmacêuticos privativos de quaisquer outras entidades públicas e privadas, sem prejuízo do regime de distribuição ao público de medicamentos não sujeitos a receita médica fora das farmácias, nos termos da legislação respectiva;
 
 f) Preparação de soluções anti-sépticas, de desinfectantes e de misturas intravenosas;
 
@@ -27,3 +27,5 @@ k) Colheita de produtos biológicos, execução e interpretação de análises c
 l) Execução e interpretação de análises toxicológicas, hidrológicas e bromatológicas;
 
 m) Todos os actos ou funções directamente ligados às actividades descritas nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 134/2005 - Diário da República n.º 156/2005, Série I-A de 2005-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2005-243692), em vigor a partir de 2005-09-15
