@@ -37,3 +37,5 @@
 [Artigo 17.º — Legislação especial](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)
