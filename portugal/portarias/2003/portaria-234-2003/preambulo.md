@@ -4,15 +4,21 @@ Ao abrigo do disposto no artigo 6.º do [Decreto-Lei n.º 269/98](https://diario
 
 Manda o Governo, pela Ministra da Justiça, o seguinte:
 
-1.º É aprovado o novo modelo de impresso do requerimento de injunção no âmbito da providência de injunção aprovada pelo [Decreto-Lei n.º 269/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1998-566629), de 1 de Setembro, constante do anexo à presente portaria.
+1.º - (Revogado.)
 
-2.º A existência do modelo referido no número anterior deve ser divulgada aos utentes, de forma adequada, pelas respectivas secretarias judiciais.
+> Revogado pelo/a [Portaria n.º 808/2005](https://diariodarepublica.pt/dr/detalhe/portaria/808-2005-142345), publicado em 2005-09-09, com efeitos a partir de 2005-09-15.
 
-3.º Mediante autorização da Direcção-Geral da Administração da Justiça, o requerimento de injunção pode ser apresentado através de ficheiro informático, em formato e suporte definidos pela mesma.
+2.º - (Revogado.)
 
-4.º Quando o requerimento de injunção for apresentado nos termos do número anterior, o pagamento da taxa de justiça pode ser efectuado através de depósito em conta.
+3.º - (Revogado.)
 
-5.º A autorização referida no n.º 3.º pode ser limitada a determinadas secretarias judiciais, produzindo efeitos a partir da data em que é concedida.
+> Revogado pelo/a [Portaria n.º 809/2005](https://diariodarepublica.pt/dr/detalhe/portaria/809-2005-142346), publicado em 2005-09-09, com efeitos a partir de 2005-09-15.
+
+4.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 810/2005](https://diariodarepublica.pt/dr/detalhe/portaria/810-2005-142347), publicado em 2005-09-09.
+
+5.º - (Revogado.)
 
 6.º É revogada, com efeitos a partir da data fixada no número seguinte, a [Portaria n.º 902/98](https://diariodarepublica.pt/dr/detalhe/portaria/902-1998-235098), de 15 de Outubro.
 
