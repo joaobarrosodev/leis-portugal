@@ -44,7 +44,7 @@
 
 [Artigo 8.º — Secretaria judicial competente](anexo/artigo-0008.md)
 
-[Artigo 9.º — Entrega do requerimento de injunção](anexo/artigo-0009.md)
+[Artigo 9.º — Apresentação do requerimento de injunção](anexo/artigo-0009.md)
 
 [Artigo 10.º — Forma e conteúdo do requerimento](anexo/artigo-0010.md)
 
@@ -56,9 +56,13 @@
 
 [Artigo 13.º — Conteúdo da notificação](anexo/artigo-0013.md)
 
+[Artigo 13.º-A — Frustração da notificação](anexo/artigo-0013-a.md)
+
 [Artigo 14.º — Aposição da fórmula executória](anexo/artigo-0014.md)
 
 [Artigo 15.º — Oposição](anexo/artigo-0015.md)
+
+[Artigo 15.º-A — Desistência do pedido](anexo/artigo-0015-a.md)
 
 [Artigo 16.º — Distribuição](anexo/artigo-0016.md)
 
