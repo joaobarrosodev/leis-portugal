@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 156/2005
+
+Estabelece a obrigatoriedade de disponibilização do livro de reclamações a todos os fornecedores de bens ou prestadores
+
+- Identificador: `pt:dre:143320:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-34431675)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2005/decreto-lei-156-2005.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2005-09-15 | Decreto-Lei n.º 156/2005 |
