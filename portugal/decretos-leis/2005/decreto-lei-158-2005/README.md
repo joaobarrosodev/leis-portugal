@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 158/2005
+
+Aprova o regime jurídico de assistência na doença da GNR e PSP
+
+- Identificador: `pt:dre:150711:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-69812132)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2005/decreto-lei-158-2005.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2005-09-20 | Decreto-Lei n.º 158/2005 |
