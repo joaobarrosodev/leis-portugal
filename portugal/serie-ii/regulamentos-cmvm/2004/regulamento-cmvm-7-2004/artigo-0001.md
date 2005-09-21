@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento estabelece as regras de comercialização em Portugal dos organismos de investimento colectivo domiciliados em Estado membro da União Europeia, que obedeçam ao disposto na Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, mas cujo Estado membro de origem, ao abrigo do disposto no n.º 2 do artigo 2.º da Directiva n.º 2001/108/CE, do Parlamento Europeu e do Conselho, de 21 de Janeiro de 2002, permita transitoriamente a sua comercialização sem a aprovação de um prospecto simplificado.
+O presente regulamento define os requisitos informativos relativos à comercialização em Portugal de organismos de investimento colectivo em valores mobiliários, domiciliados em Estado membro da União Europeia, que obedeçam ao disposto na Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro, e que até 30 de Setembro de 2005 não disponham de prospecto simplificado, elaborado nos termos desta directiva.
+
+> Alterado pelo/a [Regulamento n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/67-2005-2589066), publicado em 2005-09-21.

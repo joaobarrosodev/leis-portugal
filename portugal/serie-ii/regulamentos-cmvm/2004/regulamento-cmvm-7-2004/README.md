@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-12-23 | Regulamento da CMVM n.º 7/2004 |
+| 2005-09-21 | Regulamento n.º 67/2005 |

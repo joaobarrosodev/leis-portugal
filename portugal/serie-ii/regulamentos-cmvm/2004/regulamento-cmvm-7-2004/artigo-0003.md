@@ -1,5 +1,7 @@
-###### Artigo 3.º — Substituição da nota informativa complementar
+###### Artigo 3.º — Prospecto simplificado
 
-1 - As entidades comercializadoras de organismos de investimento colectivo que se encontrem nas condições previstas no artigo 1.º e cuja comunicação prévia para a respectiva comercialização em Portugal se efectuou ao abrigo do disposto no artigo 37.º do [Decreto-Lei n.º 276/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-1994-621311), de 2 de Novembro, enviam à CMVM, até 31 de Dezembro de 2005, a nota informativa complementar alterada em conformidade com o estabelecido no artigo 2.º
+1 - Após 30 de Setembro de 2005, a comunicação à CMVM para efeitos de comercialização de organismos de investimento colectivo em valores mobiliários, efectuada nos termos do artigo 78.º do Regime Jurídico dos Organismos de Investimento Colectivo, aprovado pelo [Decreto-Lei n.º 252/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), de 17 de Outubro, implica o envio do respectivo prospecto simplificado, elaborado nos termos do disposto na Directiva n.º 85/611/CEE, do Conselho, de 20 de Dezembro.
 
-2 - As entidades comercializadoras, cujos organismos de investimento colectivo domiciliados noutro Estado membro adoptem o prospecto simplificado, remetem o mesmo à CMVM para substituição da nota informativa complementar, no prazo de 30 dias após a respectiva aprovação pelas autoridades do Estado membro de origem.
+2 - Os organismos de investimento colectivo em valores mobiliários cuja comunicação prévia para a respectiva comercialização em Portugal tenha implicado a elaboração de uma nota informativa complementar, remetem à CMVM, até 31 de Dezembro de 2005, directamente ou através de uma entidade comercializadora, o prospecto simplificado, para efeitos de substituição da nota informativa complementar, enquanto documento de comercialização.
+
+> Alterado pelo/a [Regulamento n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/67-2005-2589066), publicado em 2005-09-21.
