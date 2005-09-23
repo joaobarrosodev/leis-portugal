@@ -212,9 +212,9 @@ b) Noutros edifícios, em casos de urgência.
 
 10 - Corantes azóicos:
 
-10.1 - Os corantes azóicos capazes de, por clivagem redutora de um ou mais grupos azóicos, libertar uma ou mais das aminas aromáticas constantes do n.º 12 do anexo II, em concentrações detectáveis, isto é, superiores a 30 ppm, nos artefactos acabados ou nas suas partes tingidas, não podem ser utilizados em artigos têxteis ou de couro susceptíveis de entrarem em contacto directo e prolongado com a epiderme ou a cavidade oral humanas, tais como:
+10.1 - Os corantes azóicos que, por clivagem redutora de um ou mais grupos azóicos, possam libertar uma ou mais das aminas aromáticas constantes do n.º 12 do anexo II, em concentrações detectáveis, isto é, superiores a 30 ppm, nos artefactos acabados ou nas suas partes tingidas, conforme os métodos de ensaio constantes do anexo ao presente diploma, não podem ser utilizados em artigos têxteis e de couro susceptíveis de entrarem em contacto directo e prolongado com a pele humana ou a cavidade oral, tais como:
 
-Vestuário, roupa de cama, toalhas, elementos postiços para o cabelo, perucas, chapéus, fraldas e outros artigos sanitários, sacos-cama;
+Vestuário, roupa de cama, toalhas, elementos postiços para o cabelo, perucas, chapéus, fraldas e outros artigos sanitários, sacos-camas;
 
 Calçado, luvas, pulseiras de relógio, sacos de mão, bolsas, porta-moedas, carteiras, pastas, estofos para cadeiras, bolsas para usar ao pescoço;
 
@@ -228,7 +228,11 @@ Fios e tecidos para utilização pelo consumidor final.
 
 10.4 - Os corantes azóicos listados no n.º 12 do anexo II não podem ser colocados no mercado ou utilizados, enquanto substâncias ou componentes de preparações em concentrações superiores a 0,1% em massa, para tingir artigos têxteis ou artigos de couro.
 
-10.5 - Os métodos de ensaio necessários à aplicação dos números anteriores serão publicados após adopção pela Comissão em conformidade com o artigo 2.º da Directiva n.º 2002/61/CE.
+10.5 - A lista dos métodos de ensaio é a constante do seguinte quadro:
+
+Métodos de ensaio
+
+(ver quadro no documento original)
 
 11 - Compostos de arsénio:
 
@@ -347,6 +351,8 @@ i) Formulante nos pesticidas e biocidas.
 16.3 - Por derrogação, no que se refere ao crisótilo, o disposto no n.º 16.1 não se aplica aos diafragmas destinados a instalações de electrólise já existentes até que estes atinjam o fim da sua vida útil ou até que passem a estar disponíveis substitutos adequados que não contenham amianto, consoante a data que for anterior.
 
 16.4 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem ou rotulagem de substâncias e preparações perigosas, só será autorizada a colocação no mercado e a utilização do crisótilo e dos produtos que o contenham se eles ou a sua embalagem ostentarem um rótulo com as disposições do anexo III do presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2005 - Diário da República n.º 183/2005, Série I-A de 2005-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2005-147997), em vigor a partir de 2005-09-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2005-226187), em vigor a partir de 2005-06-24
 
