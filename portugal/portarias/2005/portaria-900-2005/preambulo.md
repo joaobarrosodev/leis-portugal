@@ -1,0 +1,17 @@
+Portaria n.º 900/2005
+
+de 26 de Setembro
+
+O Decreto-Lei n.º 74/2004, de 26 de Março, estabeleceu os princípios orientadores da organização e gestão do currículo, bem como da avaliação e certificação das aprendizagens do nível secundário de educação, definindo a diversidade da oferta formativa do referido nível de educação, na qual se incluem os cursos profissionais vocacionados para a qualificação inicial dos alunos, privilegiando a sua inserção no mundo do trabalho e permitindo o prosseguimento de estudos.
+
+No n.º 5 do seu artigo 5.º, determina o supramencionado decreto-lei que os cursos de nível secundário e os respectivos planos de estudos são criados e aprovados por portaria do Ministro da Educação.
+
+Entretanto, e ainda de acordo com o mesmo diploma, veio a Portaria n.º 550-C/2004, de 21 de Maio, regular, na sua especificidade, os cursos profissionais, definindo, no seu artigo 7.º, os requisitos formais a observar e determinando, no seu artigo 2.º, que a criação e a organização dos mesmos deverão obedecer, quanto às disciplinas, formação em contexto de trabalho e respectivas cargas horárias, à matriz curricular aprovada, bem como aos referenciais de formação das famílias profissionais em que se enquadram, concebidos, validados e aprovados de acordo com o estabelecido no seu artigo 3.º
+
+Assim, no âmbito da revisão curricular do ensino profissional e da racionalização da oferta formativa consagradas nos diplomas acima referidos, importa proceder à reestruturação dos cursos actualmente em vigor, criados ao abrigo da legislação anterior, e, consequentemente, aprovar os novos cursos e planos de estudos, à luz das novas regras e matriz curricular estabelecidas pelos citados Decreto-Lei n.º 74/2004, de 26 de Março, e Portaria n.º 550-C/2004, de 21 de Maio.
+
+Nestes termos:
+
+Atento o disposto no n.º 5 do artigo 5.º do Decreto-Lei n.º 74/2004, de 26 de Março, e ao abrigo dos n.os 1 e 2 do artigo 7.º da Portaria n.º 550-C/2004, de 21 de Maio:
+
+Manda o Governo, pela Ministra da Educação, o seguinte:
