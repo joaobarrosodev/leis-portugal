@@ -2,7 +2,7 @@
 
 1 - Quem, causando prejuízo patrimonial ao tomador do cheque ou a terceiro:
 
-a) Emitir e entregar a outrem cheque para pagamento de quantia superior a (euro) 62,35 que não seja integralmente pago por falta de provisão ou por irregularidade do saque;
+a) Emitir e entregar a outrem cheque para pagamento de quantia superior a (euro) 150 que não seja integralmente pago por falta de provisão ou por irregularidade do saque;
 
 b) Antes ou após a entrega a outrem de cheque sacado pelo próprio ou por terceiro, nos termos e para os fins da alínea anterior, levantar os fundos necessários ao seu pagamento, proibir à instituição sacada o pagamento desse cheque, encerrar a conta sacada ou, por qualquer modo, alterar as condições da sua movimentação, assim impedindo o pagamento do cheque; ou
 
@@ -19,6 +19,8 @@ se o cheque for apresentado a pagamento nos termos e prazos estabelecidos pela L
 5 - A responsabilidade criminal extingue-se pela regularização da situação, nos termos e prazo previstos no artigo 1.º-A.
 
 6 - Se o montante do cheque for pago, com reparação do dano causado, já depois de decorrido o prazo referido no n.º 5, mas até ao início da audiência de julgamento em 1.ª instância, a pena pode ser especialmente atenuada.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2005 - Diário da República n.º 165/2005, Série I-A de 2005-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2005-245299), em vigor a partir de 2005-09-28
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
 
